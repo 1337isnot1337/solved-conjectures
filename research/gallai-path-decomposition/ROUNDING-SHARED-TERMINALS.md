@@ -2,8 +2,7 @@
 
 **Partial result for [Gallai's path decomposition conjecture](README.md).** Retain the notation of [shared-terminal amplification](SHARED-TERMINALS.md). Write $`m=|E(H)\setminus E(H[S])|`$, $`e_S=|E(H[S])|`$, and $`D=1+s+\binom{s}{2}`$ for the number of piece types. The previous asymptotic identity holds with the explicit error
 ```math
-r\lambda-e_S\ \le\ p(H_r)\ \le\
-r\lambda+(D+1)((s+2)m+s+1)+2ms^2D+e_S
+r\lambda-e_S\ \le\ p(H_r)\ \le r\lambda+(D+1)((s+2)m+s+1)+2ms^2D+e_S
 ```
 for every positive integer $`r`$. The upper bound is polynomial in $`s,m`$ and does not depend on the denominator of an optimal LP solution.
 
@@ -21,7 +20,7 @@ Independently for each type, match its slots uniformly without replacement to pi
 
 There is therefore an assignment with at most $`2msD`$ conflicting pairs and at most that many bad patterns. A good pattern lifts to a simple path because its marks are distinct and all its private pieces come from different copies. Replace each bad pattern by its pieces separately, costing at most $`s`$ extra paths per bad pattern. Adding the unused pieces and the shared edges gives the upper bound. The lower bound is unchanged. The method is constructive given the LP and local partitions: conditional expectation can fix one matching assignment at a time while maintaining the same bound on the expected number of conflicts.
 
-For a nonempty marked set, this error bound puts the search on a finite footing even if the LP inequality is violated by a very small amount. If $`\lambda=(h-s)/2+\epsilon`$ with $`\epsilon\gt0`$, the **lower** bound already certifies a violation for every $`r`$ satisfying
+The LP also supplies an explicit counterexample scale if its inequality is violated by a very small amount. If $`\lambda=(h-s)/2+\epsilon`$ with $`\epsilon\gt0`$, the **lower** bound already certifies a violation for every $`r`$ satisfying
 ```math
 r\epsilon\gt e_S+(s+1)/2.
 ```
