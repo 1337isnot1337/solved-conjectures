@@ -30,4 +30,21 @@ First find a path partition of $`B`$ with endpoint multiplicities at most two an
 
 Orient the endpoint multigraph as before, with the extra rule that if $`x`$ is an endpoint, orient its component towards $`x`$. This guarantees that no base path needs a starting spoke at $`x`$. The forced orientation causes at most one additional source in $`C`$. More precisely the number of sources in $`C`$ is at most $`\lfloor(c+1)/2\rfloor`$: except for possibly one source paired with $`x`$, every such source belongs to a component whose two ends are in $`C`$. Use the same labels on all other vertices and the same extensions. This gives $`f=0`$ and $`z\ge\lceil(c-1)/2\rceil`$. Here $`d_u+d_v=N-1+c`$, so the extra one-vertex term exactly pays for the weaker transit threshold. After splitting excess transits as before, the objective is at most $`N/2`$, with denominator at most two. The unresolved one-vertex case for this argument is $`N`$ odd and $`x`$ even in $`B`$; a partition avoiding $`x`$ as an initial vertex could extend the method.
 
+
+## Arbitrarily many odd-degree undominated vertices
+
+More generally, write $`U`$ for the private vertices adjacent to neither mark and $`u_0=|U|`$. The bound still holds if the private graph has a path partition with endpoint multiplicities at most two everywhere and at most one at every vertex of $`U`$. In particular this applies when all vertices of $`U`$ have odd degree in the private graph, by Bucić–Montgomery's endpoint corollary and parity. It also allows one even vertex of $`U`$ when $`N`$ is even, by the preceding parity augmentation.
+
+Orient the endpoint multigraph as follows (its edges represent whole base paths):
+- If a path component has no end in $`U`$, orient as before, starting outside $`C`$ when possible. Cycles orient cyclically; they cannot meet $`U`$.
+- If exactly one end is in $`U`$, orient towards it.
+- If both ends are in $`U`$ and some internal vertex is in $`C`$, orient both arms out of one such pivot. Give the pivot's two outgoing paths different starting labels. Each of its spokes is used once.
+- If both ends are in $`U`$ and no vertex is in $`C`$, remove the first path of either orientation and leave it as a free piece. Orient the rest towards the opposite end.
+
+Thus only $`f`$ components of the final kind produce a free piece, with $`2f\le u_0`$. On the directed arms, choose labels and attach spokes as before, following the starting label of the arm from a pivot. A vertex of $`C`$ supplies a transit whenever it receives an incoming path or is isolated in the endpoint multigraph. The exceptions are: one source for each component ending twice in $`C`$, one source for each component ending in $`C`$ and $`U`$, and one pivot for each two-$`U`$ component that uses a pivot. If the three counts are $`b_1,b_2,b_3`$, these groups use at least $`2b_1+b_2+b_3`$ distinct vertices of $`C`$ and $`b_2+2b_3+2f`$ distinct vertices of $`U`$. Therefore
+```math
+z\ \ge\ c-(b_1+b_2+b_3)\ \ge\ (c-u_0)/2+f.
+```
+Now $`d_u+d_v=N-u_0+c`$ and $`\max(d_u,d_v)\le N-u_0`$. If needed, split transits and average to reduce $`z`$ to $`N/2-f`$. This does not move below the necessary lower bound: $`4f\le2u_0\le N+u_0-c`$. The four terms of the two-mark objective are then all at most $`N/2`$. The same two-copy denominator works: in the half-integer mixing case each mark degree is at most $`N-u_0\le N-2f=2z`$, so no leftover rays need pairing after attaching to transits. The $`f`$ free pieces go to patterns individually. Hence the finite even-copy bound survives too. This leaves open the obstruction from several undominated even-degree vertices, which may have to appear twice in the endpoint multigraph.
+
 [Reproducible checks](verify_endpoint_representatives.py).
