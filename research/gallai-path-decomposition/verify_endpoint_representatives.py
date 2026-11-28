@@ -256,26 +256,26 @@ def dominating_pair(n, edges, labels):
         finite_dominating_lift(n, part, transits, want, r)
 
 
-def finite_dominating_lift(n, part, transits, edge_set, r):
+def finite_dominating_lift(n, part, transits, edge_set, r, free=0):
     def is_transit(p):
         return p[0] >= n and p[-1] >= n
     low, high = part, part
-    while 2*transits > n:
+    while 2*transits > n-2*free:
         high = low
         i = next(i for i,p in enumerate(low) if is_transit(p))
         p = low[i]
         low = low[:i] + [p[:2],p[1:]] + low[i+1:]
         transits -= 1
-    if 2*transits == n or low is part:
+    if 2*transits == n-2*free or low is part:
         high = low
     L = r//2
-    buckets = {n: [], n+1: [], -1: []}
+    buckets = {n: [], n+1: [], -1: [], -2: []}
     for i, local in enumerate((low,high)):
         for p in local:
             marks = [v for v in (p[0],p[-1]) if v >= n]
-            assert marks
-            buckets[-1 if len(marks) == 2 else marks[0]].append((i,p))
-    patterns = []
+            t = -2 if not marks else -1 if len(marks) == 2 else marks[0]
+            buckets[t].append((i,p))
+    patterns = [[p] for p in buckets[-2]]
     while buckets[-1]:
         pat = []
         if buckets[n]:
@@ -315,6 +315,92 @@ def finite_dominating_lift(n, part, transits, edge_set, r):
         want.update(tuple(sorted((idx(u),idx(v)))) for u,v in edge_set)
     assert want == out
     assert len(patterns)*L <= r*n//2
+
+
+def many_undominated(n, edges, labels):
+    from fractions import Fraction
+    C = {v for v, neigh in enumerate(labels) if len(neigh) == 2}
+    U = {v for v, neigh in enumerate(labels) if not neigh}
+    assert all(sum(v in e for e in edges) % 2 for v in U)
+    base = bounded_paths(n, edges)
+    adj = [[] for _ in range(n)]
+    for i,p in enumerate(base):
+        adj[p[0]].append(i)
+        adj[p[-1]].append(i)
+    unused = set(range(len(base)))
+    orient, pivots, free = [], {}, []
+    while unused:
+        endpoints = [v for v in range(n) if len(adj[v]) == 1 and adj[v][0] in unused]
+        cycle = not endpoints
+        a = endpoints[0] if endpoints else base[min(unused)][0]
+        seq = [a]
+        chain = []
+        while (j := next((j for j in adj[seq[-1]] if j in unused), None)) is not None:
+            unused.remove(j)
+            p = base[j] if base[j][0] == seq[-1] else base[j][::-1]
+            chain.append(p)
+            seq.append(p[-1])
+        if cycle:
+            orient.extend(chain)
+            continue
+        endU = sum(v in U for v in (seq[0],seq[-1]))
+        if endU == 2:
+            pivot = next((j for j,v in enumerate(seq) if v in C),None)
+            if pivot is None:
+                free.append(chain.pop(0))
+                orient.extend(chain)
+            else:
+                left = [p[::-1] for p in chain[:pivot][::-1]]
+                right = chain[pivot:]
+                pivots[left[0]] = 0
+                pivots[right[0]] = 1
+                orient.extend(left + right)
+        elif ((endU and seq[0] in U) or
+              (not endU and seq[0] in C and seq[-1] not in C)):
+            orient.extend(p[::-1] for p in chain[::-1])
+        else:
+            orient.extend(chain)
+    start = {p: pivots.get(p, labels[p[0]][0])
+             for p in orient if p in pivots or p[0] not in C}
+    pred = {p[-1]:p for p in orient}
+    waiting = set(orient)-set(start)
+    while waiting:
+        avail = {p for p in waiting if p[0] not in pred or pred[p[0]] in start}
+        if not avail:
+            avail = {min(waiting)}
+        for p in avail:
+            start[p] = start.get(pred.get(p[0]),0)
+        waiting -= avail
+    part, spoke = list(free), set()
+    for p in orient:
+        a = start[p]
+        assert (p[0],a) not in spoke
+        spoke.add((p[0],a))
+        q = (n+a,)+p
+        if p[-1] in C:
+            assert (p[-1],1-a) not in spoke
+            spoke.add((p[-1],1-a))
+            q += (n+1-a,)
+        part.append(q)
+    for v in range(n):
+        if v in C and not adj[v]:
+            part.append((n,v,n+1))
+            spoke.update(((v,0),(v,1)))
+        for a in labels[v]:
+            if (v,a) not in spoke:
+                part.append((v,n+a))
+    f = len(free)
+    z = sum(p[0] >= n and p[-1] >= n for p in part)
+    assert 2*f <= len(U)
+    assert 2*z >= len(C)-len(U)+2*f
+    target = min(z,Fraction(n,2)-f)
+    du,dv = (sum(a in lab for lab in labels) for a in (0,1))
+    assert f+max(target,Fraction(du,2),Fraction(dv,2),Fraction(du+dv,2)-target) <= Fraction(n,2)
+    assert all(len(set(p)) == len(p) for p in part)
+    flat = [tuple(sorted(x)) for p in part for x in zip(p,p[1:])]
+    want = set(edges) | {(v,n+a) for v,l in enumerate(labels) for a in l}
+    assert set(flat) == want and len(flat) == len(want)
+    finite_dominating_lift(n,part,z,want,6,free=f)
 
 
 def main():
@@ -371,6 +457,16 @@ def main():
         dominating_pair(n,edges,labels)
         almost += 1
     print("300 one-exception local constructions and 900 finite lifted covers")
+    for _ in range(600):
+        n = rng.randrange(2, 9)
+        edges = tuple(e for e in combinations(range(n),2)
+                      if rng.random() < (0.5 if n < 7 else 0.3))
+        labels = []
+        for u in range(n):
+            labels.append(rng.choice(((0,), (1,), (0,1), (), ())
+                          if sum(u in e for e in edges) % 2 else ((0,), (1,), (0,1))))
+        many_undominated(n, edges, labels)
+    print("600 local and finite covers with arbitrary odd undominated vertices")
     print(f"{lifts} exact symmetric lifts for universal mark sets")
     print(f"{count} exact Hall-deficiency comparisons; {doubles} exact double cones")
 
