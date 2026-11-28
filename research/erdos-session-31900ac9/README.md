@@ -92,4 +92,4 @@ The fourth statement is from Erdős–Hajnal 1974, p. 272: is $`\omega_2\to(\ome
 
 ## 5. Screened without result
 
-The other problems screened in this session were judged hard, estimation-only, or already reserved. They are listed in `verdicts.tsv` with the reason and source for each.
+The other problems screened in this session were judged hard, estimation-only, or already reserved. They are listed in `verdicts.tsv` with the reason and source for each. The research agents' working notes, with the sources they read, are in [`agent-notes/`](agent-notes/). The script [`erdos1221_kronecker_gaps.py`](erdos1221_kronecker_gaps.py) measures, for the golden-ratio Kronecker sequence, how far $`n M_r`$ exceeds $`r`$ for #1221. The excess grows roughly like $`0.3\log r`$. That problem has an earlier public claim by Korsky.
