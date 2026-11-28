@@ -67,3 +67,5 @@ Splitting a path and joining across an articulation are classical moves; see [Zh
 [Degree-two triangle contacts](DEGREE-TWO-CONTACTS.md) show that the two neighbors of any degree-two vertex in a smallest counterexample have odd degree at least five. Marked Walecki partitions also absorb a new triangle ear on any existing edge of an odd clique with a matching or star deleted, within the stated deletion bound.
 
 [Reserved-tree pairing](RESERVED-TREE-PAIRING.md) removes low-degree vertices in pairs while keeping a spanning tree. If there are two or more such vertices, the core of a smallest counterexample has an edge cut of size at most two and admits a sparse quotient with at most one support per part.
+
+[Two-edge closures and terminal parity](TWO-EDGE-CLOSURES.md) give inductive savings from closing paths on both sides, narrow the tight odd-side case to even-degree ports, and identify when a cut of the core remains a two-edge cut after restoring the low-degree vertices.
