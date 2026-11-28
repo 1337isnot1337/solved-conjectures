@@ -32,6 +32,16 @@ This is a necessary condition for the universal-vertex restriction of Gallai and
 
 If a cone has base components of sizes $`t_1,\ldots,t_j`$ and each $`t_i\le\lceil t/2\rceil`$, the same argument gives its exact path number $`\lceil t/2\rceil`$. After assigning representatives, every component contributes $`t_i`$ spoke paths, including unused spokes as single-edge paths. Pair all but at most one across components, which is possible by maximum matching in the complete multipartite graph of component sizes. The branch sets are disjoint, so those joins are simple. The apex degree gives the matching lower bound. This includes the repeated-base hosts, but the one-copy cone over a connected base need not have such a cross-component matching. The full finite cone problem is not resolved here; see [Chu–Fan–Zhou, Theorem 1.5](https://www.sciencedirect.com/science/article/pii/S0012365X25003334) for a published bound.
 
+## The exact finite obstruction is a compatibility matching
+
+For arbitrary $`A`$ and any supplied base partition, choose a partial endpoint assignment $`M`$ to distinct neighbors of $`w`$. Attach its assigned spokes to those paths. Include every unassigned spoke as a singleton ray. Define the **compatibility graph** on these $`|A|`$ rays by declaring two compatible if they have no common base vertex. Write $`\mu`$ for its maximum matching size, and $`q`$ for the number of unassigned base paths. The exact one-copy path number is
+```math
+p(B+w)=\min_{\mathcal D,M}\left(q+|A|-\mu\right).
+```
+Every compatible matching can be joined at $`w`$, saving one path per pair. Conversely, cut the paths at $`w`$ in any global optimum. The resulting rays can be represented by such a base partition and partial assignment, and each two-spoke original path gives a compatible pair. This proves equality.
+
+For a cone with odd base order $`t`$, the Gallai bound is therefore equivalent to an assignment with $`q=0`$ and a matching of size $`\lfloor t/2\rfloor`$. For even $`t`$ it permits either $`q=0`$ with a matching of size at least $`t/2-1`$ or $`q=1`$ with a perfect matching. In contrast to the shared-apex case, endpoint multiplicity at most two does **not** by itself imply enough compatibility for a supplied partition. For example, take the base consisting of the edge-disjoint paths $`0,1,2,3,4`$ and $`0,2,4,1,3`$. Whatever distinct starts are selected, each nontrivial ray contains all five base vertices and has no compatible partner. This supplied assignment needs four paths after joining spokes. The cone nevertheless admits a three-path partition (checked directly by the verifier). Thus proving the one-copy conjecture needs a choice or adjustment of the base decomposition, not only a Hall certificate on its endpoints.
+
 ## Several universal marks, with arbitrary edges in the private base
 
 Let $`S`$ consist of $`s\ge2`$ vertices, all adjacent to every private vertex of an arbitrary $`t`$-vertex simple graph $`B`$. Ignore edges within $`S`$ in the shared-terminal template. Then the [exact rate](SHARED-TERMINALS.md#an-exact-asymptotic-rate) is **exactly** $`t/2`$, even with arbitrary internal edges of $`B`$.
