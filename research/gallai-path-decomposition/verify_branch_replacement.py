@@ -57,7 +57,7 @@ def main():
         assert direct(two)[0] == d + 2 * q + 1
         two_copy_count += 1
 
-    balanced = dominant = 0
+    balanced = dominant = bridges = 0
     for _ in range(1500):
         branches = rng.choices(stock, k=rng.randrange(2, 6))
         while sum(len(h[1]) for h in branches) > 13:
@@ -65,6 +65,15 @@ def main():
         # Ensure the test covers highly skewed root degrees as well.
         if _ % 4 == 0:
             branches = [rng.choice([h for h in stock if h[2] >= 3]), stock[0]]
+        n_a, edges_a, _, _ = branches[0]
+        n_b, edges_b, _, _ = branches[1]
+        joined = list(edges_a) + [(u + n_a, v + n_a) for u, v in edges_b]
+        joined.append((0, n_a))
+        one_a = (1,) + (0,) * (n_a - 1)
+        one_b = (1,) + (0,) * (n_b - 1)
+        assert direct(joined)[0] == (direct(augment(n_a, edges_a, one_a))[0]
+                                     + direct(augment(n_b, edges_b, one_b))[0] - 1)
+        bridges += 1
         D = sum(h[2] for h in branches)
         expected = direct(make_union(branches))[0]
         cap = (D + 1) // 2
@@ -79,7 +88,8 @@ def main():
         else:
             dominant += 1
     print(f"{two_copy_count} two-copy-plus-leaf fixtures; "
-          f"{balanced} balanced and {dominant} degree-dominant replacements passed")
+          f"{balanced} balanced and {dominant} degree-dominant replacements; "
+          f"{bridges} bridge identities passed")
 
 
 if __name__ == "__main__":
