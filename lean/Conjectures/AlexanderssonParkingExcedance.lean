@@ -3,6 +3,9 @@ import Conjectures.AlexanderssonParkingExcedanceRoots
 
 /-! The length-17 counting certificate and the disproof for the actual polynomial. -/
 
+-- Release completed certificate reductions before elaborating the next table.
+set_option Elab.async false
+
 namespace AlexanderssonParkingExcedance
 
 open Finset Polynomial
