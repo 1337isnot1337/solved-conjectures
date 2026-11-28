@@ -79,3 +79,12 @@ Splitting a path and joining across an articulation are classical moves; see [Zh
 [A dominating pair of marks](DOMINATING-PAIR.md) suffices for the shared-terminal bound even without universal marks. The two-copy profile and cyclic lift prove the finite Gallai ceiling at every even copy count of at least six.
 
 [Dense largest pieces of cones](DENSE-CONES.md) combine rooted Walecki constructions with zero-cost replacement of arbitrary secondary pieces, yielding exact finite path counts.
+
+
+## Mixed terminal neighborhoods and cycle clusters
+
+- [Endpoint gaps](ENDPOINT-GAPS.md) minimize free paths when attaching spokes to a fixed private partition, and make the two-terminal attachment search exact.
+- [Alternating spokes](ALTERNATING-SPOKES.md) lift heterogeneous terminal neighborhoods using two copy types. An exact endpoint-graph shortage formula isolates the remaining obstructions.
+- [Pseudoforests](PSEUDOFORESTS.md) and [matched breakpoints](MATCHED-BREAKPOINTS.md) handle forest and cycle interfaces, including overlap among breakpoint candidates and pooled charges.
+- [Cactus lifts](CACTUS-LIFTS.md) splice across vertex-disjoint cycles without a triangle exception and extend to certain intersecting cycles with disjoint reserves.
+- [Cyclic hub splices](HUB-SPLICES.md) treat bouquets, including overlapping bouquets with disjoint allocations. [Bridge-forest gluing](BOUQUET-BRIDGES.md) removes all forest attachment restrictions when every cycle-edge component is a bouquet or a single cycle.
