@@ -1,6 +1,6 @@
 # Chandran–Di Stefano–Haritha–Thomas–Tuite general-position conjecture
 
-**True.** For every finite graph on $n$ vertices, the independent general-position chromatic numbers of the graph and its complement sum to at most $n+1$ and multiply to at most $((n+1)/2)^2$. The proof gives a stronger mixed bound: the independent general-position chromatic number of the graph plus the ordinary chromatic number of its complement is at most $n+1$.
+**True.** For every finite graph on $n$ vertices, the independent general-position chromatic numbers of the graph and its complement sum to at most $n+1$ and multiply to at most $((n+1)/2)^2$. The proof first bounds the sum of the independent general-position chromatic number of the graph and the ordinary chromatic number of its complement by $n+1$. For one orientation of every complementary pair the two chromatic parameters of the complement coincide, giving the asserted sum bound.
 
 - [Complete written proof](PROOF.md)
 - [Source, priority and review](AUDIT.md)

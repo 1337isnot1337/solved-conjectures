@@ -48,4 +48,4 @@ Thus the first player can win against every sequence of replies. No claim about 
 
 ## Checks and attribution
 
-[Strategy replay](verify_strategy.py) checks the written responses, their legality, all opponent replies (including passes), and the endgame hypotheses with direct graph-neighborhood operations. The proof above is a finite strategy using a general endgame lemma; it does not require running a minimax search to establish a winning move. No Lean verification is claimed. See the [scope and priority audit](AUDIT.md).
+[Strategy replay](verify_strategy.py) checks the written responses, their legality, all opponent replies (including passes), and the endgame hypotheses with direct graph-neighborhood operations. The proof above is a finite strategy using a general endgame lemma; it does not require running a minimax search to establish a winning move. The later [Lean verification record](FORMALIZATION.md) gives the exact checked scope. See the [scope and priority audit](AUDIT.md).
