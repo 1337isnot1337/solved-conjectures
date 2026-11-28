@@ -8,5 +8,6 @@
 - [Approximation in negative curvature](NEGATIVE-APPROXIMATION.md): on any closed negatively curved manifold, a Hölder function has an ε-near-maximizing geodesic of length bounded linearly in the Hölder seminorm divided by ε.
 - [Length on flat tori](LENGTH.md): exact optimizing length is not locally bounded in the smooth topology in dimensions at least three. For band-limited data the optimal length scale is sharp, as is an approximate length bound for Hölder data.
 - [Prior-art audit](AUDIT.md): literature checks and limits of the claims.
+- [Independent review](REVIEW.md)
 
-This settles the hyperbolic extension in the negative and gives a positive qualitative group result, not a classification of all Riemannian manifolds. No Lean verification is included.
+This settles the hyperbolic extension in the negative for smooth functions and gives a positive qualitative group result, not a classification of all Riemannian manifolds. The real-analytic hyperbolic case is open. The independent internal review passed. No Lean verification is included.
