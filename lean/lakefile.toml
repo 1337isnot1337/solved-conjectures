@@ -12,8 +12,7 @@ name = "Solitaire"
 
 [[lean_lib]]
 name = "Conjectures"
-# The largest plane-partition certificate peaks above the former 4.5 GB cap.
-moreLeanArgs = ["-j1", "-M6000"]
+moreLeanArgs = ["-j1", "-M4500"]
 
 [[lean_lib]]
 name = "ProofAudit"

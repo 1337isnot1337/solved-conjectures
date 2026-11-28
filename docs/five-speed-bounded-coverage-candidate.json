@@ -1,7 +1,7 @@
 {
   "configuration_sha256": {
     "lean/lake-manifest.json": "02e7d705d4ea86c9cfdc22f5eceb2b5bbe5a2c14806c1f3b0f6f1c251c6f2953",
-    "lean/lakefile.toml": "4f784317d1a0f4ad93e6be8b51769003bfda27f3b6e66edb67a5cd57516fa7ab",
+    "lean/lakefile.toml": "609df590851cb55d2d2c52fd2037e463273a1a69d3c766a00d486cf81163a089",
     "lean/lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
   },
   "diagnostic_revisions": [

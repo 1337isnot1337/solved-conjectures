@@ -3,6 +3,20 @@
 set -euo pipefail
 export LEAN_NUM_THREADS=1
 cd "$(dirname "${BASH_SOURCE[0]}")/../lean"
+# Keep frozen campaign configurations intact; the full audit needs more headroom.
+verification_config=$(mktemp "$PWD/lakefile.verification.XXXXXX.toml")
+trap 'rm -f "$verification_config"' EXIT
+python3 - "$verification_config" <<'PY'
+from pathlib import Path
+import sys
+
+source = Path("lakefile.toml").read_text()
+old = 'moreLeanArgs = ["-j1", "-M4500"]'
+if source.count(old) != 1:
+    raise SystemExit("Unexpected Lean memory configuration; review the full-audit override")
+Path(sys.argv[1]).write_text(source.replace(old, 'moreLeanArgs = ["-j1", "-M6000"]'))
+PY
+lake() { command lake -f "$verification_config" "$@"; }
 modules=(
   Conjectures.ByrneTaitOddSidon
   Conjectures.SaganWilsonPlacticMode
