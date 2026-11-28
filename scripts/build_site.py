@@ -79,6 +79,7 @@ UNRANKED_SUPPLEMENTS = {
     "benfield-lippard-waring-gap-parity",
     "byrne-tait-odd-sidon",
     "erdos-hajnal-ordinal-square-chromatic",
+    "han-sabag-kostina-hassibi",
     "hkm-ehrhart",
     "sokal-apery-moment-threshold",
     "tight-seven-speeds",

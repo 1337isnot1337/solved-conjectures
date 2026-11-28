@@ -1,5 +1,9 @@
 # History
 
+## 28 November 2026 — Published statement audit
+
+The Lyapunov positivity conjecture follows negatively from Jin, Li, Hara and Chen’s earlier majorization construction. The separate direct rational proof is retained as an unranked supplement. The audit also records exact domains, missing hypotheses, corrected source equations, and the current scope of the Wild-number result. [Statement audit](docs/verification/published-statement-audit-2026-11-28.md) · [Lyapunov derivation](results/han-sabag-kostina-hassibi/PRIOR-CONSEQUENCE.md).
+
 ## 28 November 2026 — Public catalogue statement audit
 
 Reviewed all 231 indexed problem records and 71 linked supplemental claims at `eb42a664`. Corrections cover source and theorem hypotheses, the scope of counterexamples, priority wording and stale formalization summaries. In particular, eventual strict increase of the ordinarization count requires a positive ordinarization number, and the marked two-extra-leaf result requires rational independence of nonzero target heights. [Catalogue](CONTENTS.md) · [Verification guide](docs/verification.md#lean-proofs).
@@ -474,7 +478,7 @@ Lean verifies all six arrays of Conjecture 4.1 for every integer parameter `m �
 
 ## 2026-11-26 — Chandran–Di Stefano–Haritha–Thomas–Tuite general-position conjecture
 
-Both general-position assertions of Conjecture 9.3 are true. A matching that avoids a prescribed vertex in each critical block and a nearest-unused ordering give the stronger mixed sum bound. [Proof](results/general-position-nordhaus-gaddum/PROOF.md) · [Scope and audit](results/general-position-nordhaus-gaddum/AUDIT.md) · [Issue #851](https://github.com/1337isnot1337/solved-conjectures/issues/851).
+Both general-position assertions of Conjecture 9.3 are true. A matching that avoids a prescribed vertex in each critical block and a nearest-unused ordering give the intermediate mixed sum bound. [Proof](results/general-position-nordhaus-gaddum/PROOF.md) · [Scope and audit](results/general-position-nordhaus-gaddum/AUDIT.md) · [Issue #851](https://github.com/1337isnot1337/solved-conjectures/issues/851).
 
 ## 2026-11-26 — Brown–Cameron’s independence-root sector and stability problems
 

@@ -4,4 +4,4 @@ The exact target is [Cyrusian–Kaplan, Remark 3.7](https://doi.org/10.1080/0092
 
 Independent review checked the complete homogeneous sign arrangement, open-dilation count, possible codimension-one supports, and the parity-aware strictly increasing main term. No prior all-genus, all-fixed-number result was located in the targeted review.
 
-No Lean verification, external review or absolute priority claim is made.
+The later [Lean formalization](FORMALIZATION.md) verifies the quasipolynomial degree and eventual monotonicity. No external review or absolute priority claim is made.

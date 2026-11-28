@@ -1,6 +1,6 @@
 # Deterministic Fourier profiles for the circulant permanent argument
 
-This note derandomizes the profile construction in the [quadratic candidate refinement](quadratic-refinement.md). It does not provide an explicit threshold for the analytic permanent estimate.
+This note derandomizes the profile construction in the [quadratic refinement](quadratic-refinement.md). It does not provide an explicit threshold for the analytic permanent estimate.
 
 Fix rational $`\rho=k/p\in[1/3,2/3]`$ and $`a\in[1/24,1/12]`$, and use the twelve sectors and random variables $`Y_\ell`$ from that refinement. Let $`U_j`$ be the selected count in sector $`j`$ minus its mean. The nonnegative score
 ```math

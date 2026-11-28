@@ -4,4 +4,4 @@ The exact target is [Ma–Tang arXiv:2602.05768v2, Problem 4.1](https://arxiv.or
 
 Independent mathematical review checked conditional random-kernel uniformity, independence from the odd factor, occupancy bounds, sign assignment in characteristic three, the fiber identity and the without-replacement transfer. The elementary argument resolves the full conjecture without Yu's preprint. The supplement has an elementary stronger lower bound and then obtains the bounded remainder using [Yu, Theorem 3](https://arxiv.org/html/2510.01300v2), with the base-packing and finite-field transfer independently checked.
 
-No Lean verification, external peer review or absolute priority claim is made.
+The later [Lean scope and verification record](FORMALIZATION.md) documents the checked statements. This review is internal.

@@ -4,4 +4,4 @@ The [published Conjecture 2(3)–(4)](https://cs.uwaterloo.ca/journals/JIS/VOL26
 
 The main argument was independently checked through the simultaneous disjoint-face construction, augmenting paths, strong-orientation recovery, multiplicity-two count and strict equality. A separate review checked the common-fiber strengthening and König completion characterization for fixed matching size. The checker enumerates every connected labeled graph of orders 2 to 5 and seeded graphs of orders 6 to 8: 1,814 exact facet counts and maximum matchings. A second implementation exhausts all 27,475 connected labeled graphs of orders 2 to 6. The checkers test the stronger theorem and are not used as a substitute for either analytic proof.
 
-No Lean verification, external review or absolute priority claim is made.
+The later [Lean formalization](FORMALIZATION.md) verifies both source minimum clauses. The fixed-matching-size extension has a written proof. No external review or absolute priority claim is made.

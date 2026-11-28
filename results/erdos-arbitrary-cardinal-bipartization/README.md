@@ -4,7 +4,7 @@ The written proof passed independent mathematical review within the repository.
 
 For every positive real exponent increment and every infinite
 cardinal, there is a graph whose chromatic number exceeds that
-cardinal, but whose every finite subgraph can be made bipartite
+cardinal, but whose every nonempty finite subgraph can be made bipartite
 by deleting fewer than its order to the power one plus the
 specified increment. This is Erdős's arbitrary-cardinal
 construction, not the separate exact-ℵ₁ question.
