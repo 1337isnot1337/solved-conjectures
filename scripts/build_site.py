@@ -76,6 +76,7 @@ EXTERNAL_CREDIT = {
 UNRANKED_SUPPLEMENTS = {
     "chow-conjecture",
     # Kept as later derivations after a confirmed earlier public resolution.
+    "alexandersson-fuss-catalan",
     "benfield-lippard-waring-gap-parity",
     "byrne-tait-odd-sidon",
     "erdos-hajnal-ordinal-square-chromatic",
