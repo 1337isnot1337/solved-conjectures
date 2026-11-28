@@ -71,3 +71,5 @@ Splitting a path and joining across an articulation are classical moves; see [Zh
 [Two-edge closures and terminal parity](TWO-EDGE-CLOSURES.md) give inductive savings from closing paths on both sides, narrow the tight odd-side case to even-degree ports, and identify when a cut of the core remains a two-edge cut after restoring the low-degree vertices.
 
 [Copy amplifiers](COPY-AMPLIFIERS.md) turn a tight odd side with a simultaneous endpoint lock into a counterexample on twice its order. A patterned one-factorization controls the path count to bounded additive error for an arbitrary list of marked ports, allowing repetitions.
+
+[Shared-terminal amplification](SHARED-TERMINALS.md) identifies several marked vertices across copies rather than adding connector edges. It converts an exterior-endpoint deficit into a finite counterexample and computes the exact asymptotic path count per copy by a finite, rational path-pattern LP.
