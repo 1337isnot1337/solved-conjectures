@@ -80,4 +80,4 @@ Run from the repository root with Python 3.10 or later and a C++20 compiler.
 python3 results/five-speed-spectrum/verify.py
 ```
 
-The verifier reads the nine maps and their proposed line covers, rebuilds the C++ arithmetic search, and recomputes all finite assertions, including the twelve exact values. All prime-product comparisons use unbounded integers. There is no Lean formalization of this result. [Verifier](verify.py) · [Finite-field enumeration](sieve.cpp) · [Line certificates](cover.json)
+The verifier reads the nine maps and their proposed line covers, rebuilds the C++ arithmetic search, and recomputes all finite assertions, including the twelve exact values. All prime-product comparisons use unbounded integers. The later [Lean verification record](README.md#formalization) gives the exact checked scope. [Verifier](verify.py) · [Finite-field enumeration](sieve.cpp) · [Line certificates](cover.json)

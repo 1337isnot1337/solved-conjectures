@@ -2,7 +2,7 @@
 
 [Catalogue](../../CONTENTS.md) · [Theorem B](IMPROVEMENT.md) · [Setting and Theorem A](REPORT.md) · [Exact checks](verify.py) · [Continuation material](continuation/) · [Issue #155](https://github.com/1337isnot1337/solved-conjectures/issues/155)
 
-**Status:** Partial result. Written proof of Conjecture 6.1 of Dawkins, Nappo, Tong and Zimbizi for every `n >= 155`. Together with the paper's own cases `n <= 12`, the conjecture is **open for `13 <= n <= 154`**. Each of the two theorems that make up the proof has been through one independent referee pass by a separate model instance; neither found an error affecting the theorems, and the minor errors they found are corrected in the notes. The notes are otherwise unrefereed.
+**Status:** Partial result. Written proof of Conjecture 6.1 of Dawkins, Nappo, Tong and Zimbizi for every `n >= 155`. The paper proved the cases `3 <= n <= 12`. This written proof leaves `13 <= n <= 154` outside its scope. Each of the two theorems that make up the proof has been through one independent referee pass by a separate model instance; neither found an error affecting the theorems, and the minor errors they found are corrected in the notes. The notes are otherwise unrefereed.
 
 **Contributor:** [@aadrianvv](https://github.com/aadrianvv). Proofs, verifier, referee passes and continuation material submitted by pull request.
 
@@ -15,7 +15,7 @@ An [earlier AFTD report](https://rainwangphy.github.io/aftd-platform/blog/2026-1
 ## Scope and limitations
 
 - **Proved:** for every `n >= 155` and every minimum proper edge colouring `ρ` of `K_n`, the wild number equals the paper's lower bound. Odd `n >= 189` is Theorem A ([REPORT.md](REPORT.md)), odd `155 <= n <= 187` is Theorem B ([IMPROVEMENT.md](IMPROVEMENT.md)), and even `n >= 156` follows from odd `n-1` by a vertex-deletion lemma.
-- **Open:** every `n` with `13 <= n <= 154`. No value in this range is claimed, and Issue #155 stays open.
+- **External follow-up.** @NOELOO6 reports exact Lean proofs for all minimum colorings at every order at least 77 and at additional smaller orders. The submission is under review. [Pinned all-orders-from-77 theorem](https://github.com/NOELOO6/wild-number/blob/1e499a486d3f778e59600c0c92ec9f64357ec25b/cases/sieve/AllLarge.lean#L9) · [Submission](https://github.com/1337isnot1337/solved-conjectures/pull/1102).
 - **Limit of the tested local-lemma criteria.** Both theorems apply a local-lemma-type criterion to a uniformly random partition into triples. The second referee showed rigorously that the Theorem B criterion fails for every weight `a > 1` at every odd `n` from 141 to 153, even with tighter counts than the author's ([`review2/cond.out`](review2/cond.out)). The author's estimate (IMPROVEMENT.md, Section 7) is that any criterion of this form for uniform triple partitions stalls near 150. Closing the gap needs a different argument.
 - **Evidence is not proof.** For every odd `n` from 13 to 169 a random search found an optimal colour-connecting set for every factorization tried: cyclic, Steiner quasigroup, `F_2^k` minus a point, and several Kempe-switched ones (REPORT.md, Section 6). These factorizations are not a uniform or exhaustive sample, and the search proves nothing about other colourings.
 - **Tools for continuing** are in [`continuation/`](continuation/) and are partial work, not results:
@@ -46,7 +46,7 @@ For odd `n` the statement is equivalent to the existence of a partition of the v
 1. [REPORT.md](REPORT.md), Sections 1, 2 and 4: definitions, the seal reformulation, the reduction from even to odd `n`, the fixed block `F`, the event decomposition and Theorem A. Section 10 summarizes the first referee pass.
 2. [IMPROVEMENT.md](IMPROVEMENT.md): Lemma C, the negative-dependency hypothesis (Lemma N), the restriction to connected events (Lemma D), the refined counts, the proof of Theorem B and its verification. Section 7 records what did not work.
 3. [review/REVIEW.md](review/REVIEW.md) and [review2/REVIEW.md](review2/REVIEW.md): the two referee reports, including the coupling proof of negative dependency (first report, G1) and the rigorous tail bound for `n >= 1201` (first report, G2).
-4. [continuation/README.md](continuation/README.md): partial work on the open range.
+4. [continuation/README.md](continuation/README.md): continuation work on smaller orders.
 
 ## Referee passes
 
@@ -86,4 +86,4 @@ Optional checks, not run by CI. Every script below can be run as `python3 result
 - [`theorem-a/`](theorem-a/): the author's original scripts and outputs for Theorem A and the evidence of REPORT.md, Section 6.
 - [`improvement/`](improvement/): the author's scripts, outputs and work log for Theorem B.
 - [`review/`](review/) and [`review2/`](review2/): the two referee reports and their scripts and outputs.
-- [`continuation/`](continuation/): partial work on the open range, with its own [README](continuation/README.md).
+- [`continuation/`](continuation/): continuation work on smaller orders, with its own [README](continuation/README.md).

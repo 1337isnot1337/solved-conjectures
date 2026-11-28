@@ -1,6 +1,6 @@
 # Karp–Vishnyakova–Zhang's gamma-quotient conjecture
 
-The all-order sign-regularity assertion is proved for every positive parameter difference. The proof also gives the exact signature and the integer-parameter rank cutoff. The source's proposed fixed order-three signature is corrected within the same theorem.
+The gamma quotient is sign regular at all orders for every positive parameter difference on grids with positive gamma arguments. The proof also gives the exact signature and the integer-parameter rank cutoff. The source's proposed fixed order-three signature is corrected within the same theorem.
 
 ## Result
 
@@ -22,6 +22,8 @@ is sign regular of every order. If $`\delta`$ is not an integer, every order-$`r
 Here the underlined exponent denotes a falling factorial and its order-zero value is one. For $`\delta=m`$ a positive integer, the signs through order $`m+1`$ are $`(-1)^{\binom r2}`$, and all larger minors vanish.
 
 In particular, the third-order sign is positive when $`0<\delta<1`$, negative when $`\delta>1`$, and zero when $`\delta=1`$. The fixed signature $`(+,-,-)`$ suggested in the source is therefore incorrect on the first interval. This correction is not counted as a separate conjecture resolution.
+
+The positive-argument domain matters. With arbitrary real gamma arguments, the quotient can take both signs even on a grid where every entry is finite. [Exact example and source wording](PROOF.md#1-statement-and-scope).
 
 ## Proof mechanism
 

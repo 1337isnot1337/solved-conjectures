@@ -10,7 +10,7 @@ Section 3, item 11 of Karp, Vishnyakova, and Zhang proposes that
 \frac{\Gamma(c+x+y)}{\Gamma(d+x+y)}
 ```
 
-is sign regular of every order when $`c>d`$, in the positive-argument setting. It separately suggests the fixed third-order signature $`(+,-,-)`$. The complete proof in this directory establishes the all-order statement, gives its parameter-dependent signature, and explains the correction to that subsidiary sign claim.
+is sign regular of every order when $`c>d`$. Item 11 leaves the domain implicit. The surrounding gamma examples motivate the positive-argument domain, where the theorem applies. On arbitrary real grids with finite gamma entries, order-one sign regularity can fail by the example in the [proof](PROOF.md#1-statement-and-scope). It separately suggests the fixed third-order signature $`(+,-,-)`$. The complete proof in this directory establishes the all-order statement, gives its parameter-dependent signature, and explains the correction to that subsidiary sign claim.
 
 No earlier complete resolution of this exact all-order gamma-quotient statement was found in the inspected sources and searches below. This is a bounded literature conclusion, not a guarantee that no earlier proof exists. The gamma convolution identity, power-kernel signs, Wronskian method, and continuous determinant composition are classical ingredients. They are not claimed as new methods.
 
