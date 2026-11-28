@@ -109,6 +109,8 @@ For a $`d`$-regular host with $`\lambda/d\le\sigma/\sqrt2-\eta`$ for fixed $`\si
 
 - [Dense geometric graphs with hereditary holes](DENSE-GEOMETRIC-HOLES.md) realize the exact general hole profile at unbounded degree and without four-cycles. This rules out a density bound from that profile alone. See the [geometric checker](verify_dense_geometric_holes.py).
 
+- [Incidence-grid cycles](INCIDENCE-GRID-CYCLES.md) give explicit cycles of length proportional to the whole balanced geometric example, with chord fraction proportional to grid degree; this confirms the geometry is only a hole-profile obstruction. See the [cycle checker](verify_incidence_grid_cycles.py).
+
 ## Remaining gap
 
 A graph of high average degree has a bipartite subgraph of at least half that average degree, and pruning yields a proportional minimum-degree bound. But it need not satisfy the local sparsity, small-set expansion, or spectral assumptions above. In a potential counterexample the Pósa endpoint set is a small concentrated set with high retained degree. Iterating naively on its support can lose a constant fraction of the minimum or average degree per step. A resolution still needs a way to use that concentration without repeated degree loss, or a different argument.
