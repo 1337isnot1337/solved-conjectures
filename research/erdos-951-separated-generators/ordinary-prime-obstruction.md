@@ -8,13 +8,15 @@ $$
 
 over missing ordinary primes, then every element of $M$ is an ordinary integer. In particular the conjectured count holds at **every** $x$ in this class. The hypothesis is about membership in the full semigroup, so a prime represented by a product also counts as present. For a counterexample to the eventual inequality the missing primes must have divergent reciprocal sum.
 
+This obstruction follows already from [Ruzsa, Theorem 1 (2024)](https://doi.org/10.1556/314.2024.00002), which proves that the lower limit of the gaps is zero. The proof here also gives an exact density for pairs at a prescribed separation when the multiplier is irrational.
+
 Write $S$ for the excluded primes and $B$ for the positive integers with no prime divisor in $S$. By multiplicative closure, $B\subseteq M$. The following arguments construct two elements of $M$ at strictly positive distance below one whenever a noninteger $\alpha>1$ belongs to $M$.
 
 ## Irrational multipliers
 
 Put $v=\lfloor\alpha u\rfloor$. For each fixed squarefree $Q$, the pair $(u,v)$ has uniform joint distribution modulo $Q$ as $u$ ranges over the positive integers. Indeed on each fixed class $u=r+Qk$, the fractional parts of $\alpha u/Q$ are equidistributed by irrational rotation, and its partition into $Q$ equal intervals records $v$ modulo $Q$. The density for which both $u$ and $v$ avoid divisibility by a finite subset $T$ of $S$ is therefore $\prod_{p\in T}(1-1/p)^2$.
 
-For $u\le X$, the numbers $v$ are distinct and at most $\alpha X$. The proportion lost because either $u$ or $v$ is divisible by a prime in $S$ beyond a cutoff $Y$ is at most $(1+\alpha)\sum_{p\in S,\ p>Y}1/p$, by counting multiples. The product over all $S$ is positive and this error tends to zero. A positive density of $u$ thus has both $u,v\in B$. For each such $u$, $0<\alpha u-v<1$.
+For $u\le X$, the numbers $v$ are distinct and at most $\alpha X$. The proportion lost because either $u$ or $v$ is divisible by a prime in $S$ beyond a cutoff $Y$ is at most $(1+\alpha)\sum_{p\in S,\ p>Y}1/p$, by counting multiples. The product over all $S$ is positive and this error tends to zero. More precisely, for each $0<t\le1$ the density of $u$ with $u,v\in B$ and $0<\alpha u-v<t$ is exactly $t\prod_{p\in S}(1-1/p)^2$. To see this, shorten each of the permitted residue intervals for the fractional part of $\alpha u/Q$ to its initial fraction $t$. This multiplies the finite-sieve density by $t$ and the tail bound still applies. In particular arbitrarily small positive distances occur.
 
 ## Rational multipliers
 
