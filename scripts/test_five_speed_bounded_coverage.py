@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import io
 import json
+import shutil
 from pathlib import Path
 import tempfile
 import unittest
@@ -55,6 +56,80 @@ def packet(group, historical, receipt, entries):
         "expired": False, "digest": "sha256:" + group["archive_sha256"],
     }
     return artifact, payload, group, raw
+
+
+class PreservedHistoryTests(unittest.TestCase):
+    def setUp(self):
+        self.model = json.loads((history.ROOT / history.MODEL).read_text())
+        self.original = history.ROOT / "docs/verification/five-speed-bounded-history-44471625352"
+        self.files = {path.name: path.read_bytes() for path in self.original.iterdir()}
+
+    def test_reuses_exact_bytes_without_network(self):
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory) / "output"
+            with patch.object(history.network, "api", side_effect=AssertionError("network")), \
+                    patch.object(history.network, "request", side_effect=AssertionError("network")), \
+                    patch("builtins.print") as printed:
+                history.reuse_preserved(self.model, self.original, output)
+            self.assertEqual({p.name: p.read_bytes() for p in output.iterdir()}, self.files)
+            self.assertEqual(history.history_inventory(output, self.model),
+                             self.model["historical"]["preserved_sha256"])
+            self.assertIn("no new historical archive validation", printed.call_args.args[0])
+        self.assertEqual({p.name: p.read_bytes() for p in self.original.iterdir()}, self.files)
+
+    def test_rejects_mutations_without_output(self):
+        for mutation in ("receipt", "index", "receipt-and-index", "missing", "extra",
+                         "directory", "symlink", "directory-symlink"):
+            with self.subTest(mutation=mutation), tempfile.TemporaryDirectory() as directory:
+                root = Path(directory)
+                preserved = root / "preserved"
+                shutil.copytree(self.original, preserved)
+                receipt = preserved / (self.model["historical"]["groups"][0]["task"] + ".json")
+                index_path = preserved / "index.json"
+                if mutation in ("receipt", "receipt-and-index"):
+                    receipt.write_bytes(receipt.read_bytes() + b"\n")
+                if mutation == "index":
+                    index_path.write_bytes(index_path.read_bytes() + b"\n")
+                if mutation == "receipt-and-index":
+                    index = json.loads(index_path.read_bytes())
+                    for group in index["groups"]:
+                        if group["receipt"] == receipt.name:
+                            group["receipt_sha256"] = history.digest(receipt.read_bytes())
+                    index_path.write_bytes(history.encoded(index))
+                if mutation in ("missing", "symlink"):
+                    receipt.unlink()
+                if mutation == "symlink":
+                    receipt.symlink_to(self.original / receipt.name)
+                if mutation == "extra":
+                    (preserved / "extra").write_bytes(b"extra")
+                if mutation == "directory":
+                    (preserved / "extra").mkdir()
+                if mutation == "directory-symlink":
+                    link = root / "link"
+                    link.symlink_to(preserved, target_is_directory=True)
+                    preserved = link
+                output = root / "output"
+                with self.assertRaises(RuntimeError):
+                    history.reuse_preserved(self.model, preserved, output)
+                self.assertFalse(output.exists())
+
+    def test_semantics_checked_before_output(self):
+        self.model["historical"]["commit"] = "0" * 40
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory) / "output"
+            with self.assertRaisesRegex(RuntimeError, "Historical index identity differs"):
+                history.reuse_preserved(self.model, self.original, output)
+            self.assertFalse(output.exists())
+
+    def test_does_not_overwrite_nonempty_output(self):
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory)
+            sentinel = output / "keep"
+            sentinel.write_bytes(b"original")
+            with self.assertRaisesRegex(RuntimeError, "fresh history directory"):
+                history.reuse_preserved(self.model, self.original, output)
+            self.assertEqual(list(output.iterdir()), [sentinel])
+            self.assertEqual(sentinel.read_bytes(), b"original")
 
 
 class HistoricalTests(unittest.TestCase):

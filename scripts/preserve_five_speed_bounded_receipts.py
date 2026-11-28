@@ -211,6 +211,40 @@ def recover(model, output):
                       "index_sha256": digest((output / "index.json").read_bytes())}), flush=True)
 
 
+def reuse_preserved(model, preserved, output):
+    require(not output.is_symlink() and
+            (not output.exists() or (output.is_dir() and not any(output.iterdir()))),
+            "Use a fresh history directory")
+    historical = model["historical"]
+    expected = historical["preserved_sha256"]
+    names = {"index.json", *(group["task"] + ".json" for group in historical["groups"])}
+    require(len(names) == 9 and set(expected) == names,
+            "Pinned preserved history inventory differs")
+    require(preserved.is_dir() and not preserved.is_symlink(),
+            "Preserved history must be a real directory")
+    paths = list(preserved.iterdir())
+    require({path.name for path in paths} == names and
+            all(not path.is_symlink() and path.is_file() for path in paths),
+            "Preserved history must contain exactly nine regular files")
+    files = {path.name: path.read_bytes() for path in paths}
+    for name, raw in files.items():
+        require(digest(raw) == expected[name], "Pinned preserved history hash differs: " + name)
+    # Validate the authenticated snapshot before creating any output.
+    with tempfile.TemporaryDirectory() as directory:
+        stage = Path(directory)
+        for name, raw in files.items():
+            (stage / name).write_bytes(raw)
+        require(history_inventory(stage, model) == expected,
+                "Preserved history inventory differs")
+    output.mkdir(parents=True, exist_ok=True)
+    for name, raw in files.items():
+        (output / name).write_bytes(raw)
+    print(json.dumps({"reused_preserved_groups": 8, "index_sha256": expected["index.json"],
+                      "scope": "Reused authenticated original receipt bytes; "
+                               "no new historical archive validation or mathematical verification."}),
+          flush=True)
+
+
 def history_inventory(output, model):
     raw = (output / "index.json").read_bytes()
     index = json.loads(raw)
@@ -291,9 +325,14 @@ def publish_files(files, guard_hashes, message):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output-dir", type=Path, required=True)
+    parser.add_argument("--preserved-dir", type=Path,
+                        help="Reuse hash-pinned preserved receipts without downloading archives")
     args = parser.parse_args()
     model = json.loads((ROOT / MODEL).read_text())
-    recover(model, args.output_dir.resolve())
+    if args.preserved_dir is not None:
+        reuse_preserved(model, args.preserved_dir, args.output_dir)
+    else:
+        recover(model, args.output_dir.resolve())
 
 
 if __name__ == "__main__":

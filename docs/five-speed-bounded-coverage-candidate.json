@@ -1272,6 +1272,17 @@
         "task": "bounded-maps-07"
       }
     ],
+    "preserved_sha256": {
+      "bounded-maps-00.json": "50ee2ded7fe44388c6e1ad0f092123e3ba1dcc78e5f505bf8e614a03353025be",
+      "bounded-maps-01.json": "0fc3cd8dbc29dfb9b2ea2030e3ce81545728024f7d4d7277f9e892bc4707b4ee",
+      "bounded-maps-02.json": "db4dee2e4143246b2521026fdaff6bf1476623de81c0d47e5afa65ee1b060835",
+      "bounded-maps-03.json": "149782624d208a1b930c251c40134ab96f8b72d83c7e241df70a0098de4be1e8",
+      "bounded-maps-04.json": "02c533054d1f866d42d16253611d86b206d848767ac4b4e586cfe78eccfe8fba",
+      "bounded-maps-05.json": "b88d187a1699c1abad08a7d6fac7d1ed7d013facd4446ffb480b95dc6ee956d2",
+      "bounded-maps-06.json": "710ab924fd608dca2e7a624ffeb4219c67d9738d1f459c3a4e796dec7a82f32a",
+      "bounded-maps-07.json": "2e176a4b875d2f36b7c063f6fa7815104f6349dd4fffc8cfa6d668c2be3895b7",
+      "index.json": "4be1b5f2dacbffdf3e89344ff354a93d064f44d7fb77b5a44ad04632d830a732"
+    },
     "run_id": 44471625352,
     "source_flags": [
       "-j1",
