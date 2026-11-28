@@ -6,6 +6,12 @@ Curated by [Cinna Davis](https://1337isnot1337.github.io/) and GPT-6.2 Astra. Ex
 
 [Search the collection](https://itsdavis.com/solved-conjectures/) · [Full catalogue](CONTENTS.md) · [Verification](docs/verification.md) · [Lean status](docs/lean-status.md) · [History](HISTORY.md)
 
+## Getting started
+
+Follow the [new contributor setup](docs/setup.md) to clone the repository, install
+the prerequisites, run the local tests, and build the site. Lean is optional for
+this path; result-specific checks are listed in the [verification guide](docs/verification.md).
+
 ## Results
 
 | Problem | Lean verification status | Problem | Lean verification status |
