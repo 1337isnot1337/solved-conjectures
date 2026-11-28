@@ -12,6 +12,8 @@ Choose a permutation $`p`$ of $`[s]`$. A state $`(x,z)`$ stands for a point $`(x
 ```
 uses the incidence from the first state's point to the second state's line. A closed state walk with distinct states apart from its final return gives a simple alternating incidence cycle: for each state use its matching edge, as well as the transition incidence. Distinct states have distinct points and distinct lines because $`p`$ is a permutation.
 
+The identity permutation is not suitable: on every transition between different columns, the potential $`z+x^2/2`$ increases by $`(x-w)^2/2`$. In particular there is no nontrivial directed cycle with that matching. The construction below deliberately gives both signs.
+
 Pair the columns $`(u_j,v_j)=(2j-1,2j)`$ for $`1\le j\le s/2`$. On odd pairs let $`p`$ be the identity; on even pairs swap the two entries. The two-transition loop $`u_j\to v_j\to u_j`$ changes height by
 ```math
 \delta_j=(u_j-v_j)(p(u_j)-p(v_j))=(-1)^{j+1}.
