@@ -39,7 +39,7 @@ number	date	verdict	note
 1070	2026-11-28	resolved-elsewhere	second part no, Ducz-Varga [DuVa26, Thm 1] (formal-conjectures 1070.lean)
 1033	2026-11-28	resolved-elsewhere	no, butterfly-graph blow-up (forum, June-July 2026; formal-conjectures 1033.lean)
 983	2026-11-28	resolved-elsewhere	first part no, Liam Price and GPT-5.5 Pro (forum post 6104)
-887	2026-11-28	resolved-elsewhere	no, m-czech (forum post 7374, July 2026), C = 31
+887	2026-11-28	hard	correction: m-czech forum post 7374 answers only the "is 4 best possible?" sub-question; the absolute-K main statement is still research open in formal-conjectures 887.lean and reduces to Bombieri–Lang-type finiteness (KoishiChan, forum Dec 2025)
 1182	2026-11-28	resolved-elsewhere	third part no, Brandt [Br96] F(n) <= 84n (formal-conjectures 1182.lean)
 1097	2026-11-28	resolved-elsewhere	O(n^{3/2}) prediction disproved via Bourgain sums-differences equivalence (formal-conjectures 1097.lean)
 1054	2026-11-28	resolved-elsewhere	no, Tao and Tao-Kovac small-ratio bound (formal-conjectures 1054.lean)
@@ -47,21 +47,21 @@ number	date	verdict	note
 970	2026-11-28	ruled-out	h(k) << k^2 proved, OpenAI Sep 2026 [OAI26a]; remainder is order-of-magnitude estimation
 687	2026-11-28	ruled-out	Y(x) = o(x^2) follows from OpenAI h(k) << k^2 [OAI26a]; remainder is estimation
 604	2026-11-28	hard	weak form proved by OpenAI [OAI26]; n/sqrt(log n) form is the pinned-distance problem
-33	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
-176	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
-345	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
-567	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
-879	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
-1074	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
-1169	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
-40	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
-188	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
-367	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
-460	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
+33	2026-11-28	hard	yes/no part answered (liminf>1: Moser 1.06, Cilleruelo, Habsieger, Balasubramanian–Ramana >=4/pi); remaining exact constant between 4/pi and 2phi^{5/2}
+176	2026-11-28	hard	N(k,2) and N(k,sqrt k) polynomial (Kitamura Lean Jun 2026; Hunter O(k^3)); N(k,ck)<=C^k for all c>0 open (Fox–Hunter arXiv:2606.02541 context)
+345	2026-11-28	hard	T(n^k) between 2^{k log k} and 2^{(3+o(1))k^2}; comparing consecutive k needs bounds beyond Weyl sums
+567	2026-11-28	hard	needs R(K_{3,3},K_n)=O(n^2) or R(Q_3,K_n)=O(n^2), far from current bounds (arXiv:2409.05931, 2603.25453 checked)
+879	2026-11-28	hard	part II negative for k=3 (Kitamura Lean, formal-conjectures PR #5302); part I needs square-root equidistribution of primes in short intervals near sqrt(n); RH gives only H-n^{5/4+o(1)}
+1074	2026-11-28	hard	density 1 would imply m!+1 composite for almost all m (open folklore)
+1169	2026-11-28	hard	negative relation under CH (Hajnal) and d=aleph_1 (Larson); consistent with MA(sigma-centered)+2^aleph0=aleph_2 (Golshani arXiv:2608.13213); positive consistency needs new forcing
+40	2026-11-28	hard	stronger than #28 (Erdős–Turán): any single g->infinity already implies #28
+188	2026-11-28	hard	exact minimal k; known k>=6 (Tsaturian 2017), k<=10^7 unpublished
+367	2026-11-28	hard	<<_k n^2 disproved for k>=3 (van Doorn, Tao, Nov 2025; Hughes forum Jun 2026); n^{2+o(1)} follows from abc, unconditional needs abc-strength input
+460	2026-11-28	hard	main question = rough sum f(n)->infinity pointwise (Chojecki; divergence on average known); "proper" restriction heuristically bounded on average (blocking lemma: first class element that is rough except q uses q), but average-case sieve errors accumulate over log N scales, giving only E[S_prop] << log log log N
 568	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
-657	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
-736	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
-1082	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
+657	2026-11-28	hard	line case solved (Dumitrescu; Kelley–Meka; Raghavan 2026); in the plane only ~n is known; needs an inverse theorem for distance energy
+736	2026-11-28	hard	Taylor's conjecture: consistent counterexample (Komjáth–Shelah, arXiv math/0212064), site status not provable; consistency of a positive answer open
+1082	2026-11-28	hard	second question disproved (Harborth's H_8; 42-point example); first holds for n<=15 (sallerk Aug 2026) and convex case (Altman 1963); smallest open case n=16 with 7 distances
 122	2026-11-28	ruled-out	open-ended "for which f" question with unsettled wording; literal form fails even for omega (F free on a density-zero set)
 256	2026-11-28	resolved-elsewhere	yes/no part answered no by Belov–Konyagin [BeKo96], log f(n) << (log n)^4; estimating f(n) remains (Tang arXiv:2509.14182)
 400	2026-11-28	hard	active: Li arXiv:2606.23661 density-one lower bound (3(k-1)/log 12) log n, Korsky; existence of c_k open; digit large-deviation heuristic supports (k-1)/log 2
@@ -125,11 +125,9 @@ number	date	verdict	note
 956	2026-11-28	resolved-elsewhere	h(n)=Theta(n^{4/3}) (Valtr construction, Chojecki note), Linmiao Xu Lean PALOMAR-2026-10-04-000008
 1072	2026-11-28	hard	statements about k! mod p for k near p are out of reach; random model predicts Q2 answer no
 1168	2026-11-28	in-progress	reserved in issue 1146 by another session (pcf; open case 2^aleph0 < aleph_omega with failure of SCH)
-879	2026-11-28	claimed-elsewhere	second part disproved for k=3 with a Lean proof by Kenta Kitamura (forum, 2026-09-06; formal-conjectures PR 5302); first part needs prime-gap assumptions Erdos-Van Lint call hopeless
 1221	2026-11-28	claimed-elsewhere	all three parts claimed by Samuel Korsky with GPT Astra (proof-claims page, 2026-09-08): sqrt(log r) one-sided growth via Halasz, ratio via Larcher; arXiv preprint for the ratio part
 172	2026-11-28	claimed-elsewhere	page notes a positive answer "claimed here"; OpenAI preprint (23 Sep 2026), listed solved by Epoch
 693	2026-11-28	claimed-elsewhere	S. Roy, ResearchGate DOI 10.13140/RG.2.2.31922.57287 (29 Sep 2026), unverified; Tenenbaum (arXiv 1908.00488) calls it deep
-736	2026-11-28	hard	status "not provable" (Komjáth–Shelah); what remains is a consistency question of large-cardinal flavour
 766	2026-11-28	ruled-out	reading ambiguity: for the least edge count forcing some (k,l)-subgraph strictness is a one-line argument; the site's min ex(n;G) reading needs unknown Turán constants (k=6: domino vs K_{2,4}, K_{3,3}-e)
 507	2026-11-28	hard	Heilbronn's triangle problem
 712	2026-11-28	hard	hypergraph Turán densities
@@ -144,13 +142,10 @@ number	date	verdict	note
 1160	2026-11-28	claimed-elsewhere	large m: Li–Qiao arXiv 2610.14509 and Su–Xia arXiv 2610.11092 (Oct 2026)
 1199	2026-11-28	claimed-elsewhere	Huang–Lian–Shao–Xiao–Xu–Zhang, arXiv 2607.17333
 174	2026-11-28	claimed-elsewhere	ChatGPT-6 counterexample to Graham's conjecture posted Sep 2026; characterisation part open-ended
-33	2026-11-28	resolved-elsewhere	liminf > 1 proved by Moser (1965); the rest is a constant
 451	2026-11-28	resolved-elsewhere	n_k > k^d proved (van Doorn–Tang 2026); rest is estimation
 743	2026-11-28	claimed-elsewhere	Gyárfás tree packing; claimed proof arXiv 2410.13840
-367	2026-11-28	resolved-elsewhere	the ≪n² form is disproved and the B_r part is done; n^{2+o(1)} would imply Erdős–Mollin–Walsh
 1143	2026-11-28	hard	equivalent to the arithmetic Kakeya conjecture (Green–Ruzsa)
-711	2026-11-28	claimed-elsewhere	part 2 solved (van Doorn, Integers 2026); part 1 morally implies Kakeya (Tao)
-176	2026-11-28	claimed-elsewhere	N(k,2) and N(k,√k) polynomial (Lean, Kitamura); N(k,ck) ≤ C^k is van der Waerden strength
+711	2026-11-28	hard	part 2 solved (van Doorn, Integers 26 (2026) #A7; Kominers); part 1 max f<=n^{1+o(1)} open, Tao: morally implies Kakeya
 20	2026-11-28	hard	Erdős–Rado sunflower conjecture
 503	2026-11-28	claimed-elsewhere	exact reduction to 2-distance problems claimed and vouched on the forum (May 2026)
 1220	2026-11-28	claimed-elsewhere	independence at ℵ_{𝔠⁺} claimed, Bae, Zenodo 10.5281/zenodo.22967785 (Sep 2026)
@@ -179,7 +174,6 @@ number	date	verdict	note
 488	2026-11-28	claimed-elsewhere	counterexample claimed with Lean (D. Gessel, GPT-6 Astra, via Jig), forum proof-claims page, 5 Sep 2026; partial results by shoal-rat
 791	2026-11-28	resolved-elsewhere	g(n) ~ 2√n disproved by Mrose (1979); what remains is a constant
 242	2026-11-28	hard	Erdős–Straus conjecture
-1169	2026-11-28	hard	Baumgartner's long-standing question; Golshani (arXiv 2608.13213) is partial
 802	2026-11-28	hard	Ajtai–Erdős–Komlós–Szemerédi conjecture
 394	2026-11-28	claimed-elsewhere	both parts claimed with Lean (C. Snyder, GPT 5.6, c=1/2048, forum proof-claims 15 Jul 2026); Pickhardt shows c ≤ 1/2, so the c<log 2 strengthening fails
 883	2026-11-28	claimed-elsewhere	Q1 claimed for all n with Lean (Yicheng Pan, building on D. Della Pietra's asymptotic proof), forum proof-claims; Q2 solved by Sárközy 1999
