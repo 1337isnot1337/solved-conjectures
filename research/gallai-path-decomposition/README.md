@@ -69,3 +69,5 @@ Splitting a path and joining across an articulation are classical moves; see [Zh
 [Reserved-tree pairing](RESERVED-TREE-PAIRING.md) removes low-degree vertices in pairs while keeping a spanning tree. If there are two or more such vertices, the core of a smallest counterexample has an edge cut of size at most two and admits a sparse quotient with at most one support per part.
 
 [Two-edge closures and terminal parity](TWO-EDGE-CLOSURES.md) give inductive savings from closing paths on both sides, narrow the tight odd-side case to even-degree ports, and identify when a cut of the core remains a two-edge cut after restoring the low-degree vertices.
+
+[Copy amplifiers](COPY-AMPLIFIERS.md) turn a tight odd side with a simultaneous endpoint lock into a counterexample on twice its order. A patterned one-factorization controls the path count to bounded additive error for an arbitrary list of marked ports, allowing repetitions.
