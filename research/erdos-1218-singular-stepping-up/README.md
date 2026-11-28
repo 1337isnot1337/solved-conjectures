@@ -58,4 +58,4 @@ This looks like the "one singular entry" failure that EHR identified. A solution
 
 ## Status
 
-Open. Literature check and two independent construction attempts are in progress (stepping-up refinements, and pcf or club-guessing methods). Results, including failed approaches, will be recorded here.
+Open. [`tree-colourings.md`](tree-colourings.md) reduces tree-type stepping-up colourings to colourings of comparable node pairs (Lemmas 1–2). It shows that a colour-0 set of size $`\kappa`$ either is a null comb (a null spine of length at least $`\mathrm{cf}\,\kappa`$ carrying teeth of sizes cofinal in $`\kappa`$) or has a tooth of size $`\kappa`$ (Lemma 4). Lemma 5 proves that no rule confining colour 0 to bounded heights on one side can work. A literature check and an independent construction attempt are in progress.
