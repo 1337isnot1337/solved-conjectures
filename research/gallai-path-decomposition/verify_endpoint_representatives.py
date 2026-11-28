@@ -77,7 +77,7 @@ def check(n, edges, allowed):
     return ans
 
 
-def bounded_paths(n, edges):
+def bounded_paths(n, edges, prefer_not_start=frozenset()):
     """Small exact oracle for Letzter's applicable endpoint-cap theorem."""
     allp = enumerate_paths(n, edges)
     by_edge = [[(p, ends) for p, (ends, _) in allp.items() if p >> i & 1]
@@ -109,7 +109,7 @@ def bounded_paths(n, edges):
     unseen = set(range(len(parts)))
     paths = []
     while unseen:
-        root = next((u for u in range(n)
+        root = next((u for u in sorted(range(n), key=lambda u: (u in prefer_not_start,u))
                      if len(adj[u]) == 1 and adj[u][0][1] in unseen),
                     parts[min(unseen)][1][0])
         while (move := next(((v, i) for v, i in adj[root] if i in unseen), None)):
@@ -195,6 +195,57 @@ def universal(n, edges, s):
     assert used == host and count * 2 == d*L*n
 
 
+def dominating_pair(n, edges, labels):
+    both = {u for u, s in enumerate(labels) if len(s) == 2}
+    paths = bounded_paths(n, edges, both)
+    pred = {p[-1]: p[0] for p in paths}
+    succ = {p[0]: p[-1] for p in paths}
+    choice = {u: labels[u][0] for u in range(n) if u not in both}
+    waiting = set(both)
+    while waiting:
+        avail = {u for u in waiting if u not in pred or pred[u] in choice}
+        if not avail:
+            # Each remaining component is a directed cycle within 'both'.
+            avail = {min(waiting)}
+        for u in avail:
+            choice[u] = choice.get(pred.get(u), 0)
+        waiting -= avail
+    part, used = [], set()
+    transits = 0
+    for p in paths:
+        a = choice[p[0]]
+        q = [n+a, *p]
+        used.add((p[0], a))
+        end = p[-1]
+        if end in both:
+            assert choice[end] == a
+            q.append(n+1-a)
+            assert (end, 1-a) not in used
+            used.add((end, 1-a))
+            transits += 1
+        part.append(q)
+    for u in range(n):
+        if u in both and u not in pred and u not in succ:
+            part.append([n, u, n+1])
+            assert (u, 0) not in used and (u, 1) not in used
+            used.update(((u, 0), (u, 1)))
+            transits += 1
+        for s in labels[u]:
+            if (u, s) not in used:
+                part.append([u, n+s])
+    assert 2*transits >= len(both)
+    # Split to one integer or an equal mixture of two adjacent counts.
+    from fractions import Fraction
+    z = min(transits, Fraction(n, 2))
+    d0, d1 = (sum(v in adj for adj in labels) for v in (0,1))
+    assert max(z, Fraction(d0, 2), Fraction(d1, 2),
+               Fraction(d0+d1, 2)-z) <= Fraction(n, 2)
+    assert all(len(p) >= 2 and len(set(p)) == len(p) for p in part)
+    covered = [tuple(sorted(e)) for p in part for e in zip(p,p[1:])]
+    want = set(edges) | {(u,n+s) for u in range(n) for s in labels[u]}
+    assert len(covered) == len(want) and set(covered) == want
+
+
 def main():
     count = doubles = 0
     rng = Random(58300)
@@ -227,6 +278,13 @@ def main():
         for s in (2, 3, 4):
             universal(n, edges, s)
             lifts += 1
+    for _ in range(900):
+        n = rng.randrange(1, 9)
+        edges = tuple(e for e in combinations(range(n), 2)
+                      if rng.random() < (0.5 if n < 7 else 0.3))
+        labels = [rng.choice(((0,), (1,), (0,1))) for _ in range(n)]
+        dominating_pair(n,edges,labels)
+    print("900 dominating-pair constructions with arbitrary private edges")
     print(f"{lifts} exact symmetric lifts for universal mark sets")
     print(f"{count} exact Hall-deficiency comparisons; {doubles} exact double cones")
 
