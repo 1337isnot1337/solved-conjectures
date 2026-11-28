@@ -52,3 +52,8 @@ Splitting a path and joining across an articulation are classical moves; see [Zh
 ## Two-vertex separators
 
 [Exact two-port gluing](TWO-PORT-GLUING.md) classifies possible joins by the two endpoints and keeps one additional disjoint-pair statistic per side. It gives the exact splice value for supplied local decompositions in polynomial time. The [independent checker](verify_two_port_gluing.py) uses direct concatenation instead of the profile formula.
+
+## Obtaining and testing local budgets
+
+- [Tree-decomposition counts](TREEWIDTH-COUNTS.md) optimize over all local edge groupings and count unlabeled optima. The [checker](verify_treewidth_dp.py) independently compares both outputs with exact path enumeration.
+- [Pendant-edge probes](PENDANT-PROBES.md) recover capped and uncapped root budgets via exact ordinary path numbers. Saturated probes transfer Fan's theorem to endpoint bounds outside marked vertices and give a rooted criterion for all branches at one cut vertex. The [checker](verify_pendant_probes.py) tests the transfer and two- and three-copy counts.
