@@ -73,3 +73,5 @@ Splitting a path and joining across an articulation are classical moves; see [Zh
 [Copy amplifiers](COPY-AMPLIFIERS.md) turn a tight odd side with a simultaneous endpoint lock into a counterexample on twice its order. A patterned one-factorization controls the path count to bounded additive error for an arbitrary list of marked ports, allowing repetitions.
 
 [Shared-terminal amplification](SHARED-TERMINALS.md) identifies several marked vertices across copies rather than adding connector edges. It converts an exterior-endpoint deficit into a finite counterexample and computes the exact asymptotic path count per copy by a finite, rational path-pattern LP.
+
+[Universal marks and endpoint representatives](ENDPOINT-REPRESENTATIVES.md) express the exact apex-avoiding path cost by a Hall deficiency. A published Lovász–Letzter endpoint bound makes this deficiency zero for a universal apex. Together with a symmetric template, it proves the sharp shared-terminal rate for any number of universal marks and arbitrary edges among private vertices.
