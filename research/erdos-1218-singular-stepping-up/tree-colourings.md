@@ -118,3 +118,46 @@ The level-based repairs are blocked, for these reasons.
 - **Zero-sets that depend only on levels.** Pigeonholing the at most $`2^\mu=\mu^+`$ level profiles inside one large level gives $`\mu`$ heights with a common profile, and these form a spine.
 
 What remains is the general height-type question of §4, the collapse at limit stages. This matches EHR's remark (p. 131) that "a slight refinement of the methods used in section 14" might suffice but that they could not find it.
+
+## 6. A sufficient condition on a pair colouring of $`\kappa`$
+
+For $`E\subseteq\kappa`$ write $`S(E)=\{x\in\kappa\setminus E:g(e,x)=0\text{ for all }e\in E\}`$ for the set of null one-point extensions of $`E`$.
+
+**Proposition 8.** Assume GCH, let $`\kappa`$ be singular with $`\mathrm{cf}\,\kappa>2^{\aleph_0}`$, and put $`\lambda=\kappa^+`$. Suppose $`g:[\kappa]^2\to\omega`$ satisfies:
+
+- **(a)** every colour $`n\ge1`$ of $`g`$ is triangle-free;
+- **(Z)** $`\lvert S(E)\rvert<\kappa`$ for every countably infinite $`g`$-null set $`E\subseteq\kappa`$.
+
+Then the height-type colouring $`c_G`$, with $`G(s,t)=g(\mathrm{ht}\,s,\mathrm{ht}\,t)`$, witnesses $`\lambda\not\to(\kappa,(4)_{\aleph_0})^3`$. In particular, for $`\kappa=\aleph_{\omega_{\omega+1}}`$ such a $`g`$ answers #1218 in the affirmative.
+
+*Proof.* By (a) and Lemma 1, no colour $`m\ge1`$ of $`c_G`$ has a homogeneous 4-set. Suppose $`H\subseteq{}^\kappa2`$ is homogeneous of colour 0 with $`\lvert H\rvert=\kappa`$. By Lemma 2, any two comparable meet nodes of $`H`$ have $`g`$-null heights.
+
+*Step 1: an $`\omega`$-chain that keeps $`\kappa`$ points.* Let $`T^*`$ be the set of meet nodes $`s`$ of $`H`$ with $`N_H(s)=\kappa`$, ordered by inclusion. Let $`r_0`$ be the meet of $`H`$, so $`r_0\in T^*`$. Each $`s\in T^*`$ has at most two immediate successors in $`T^*`$, one on each side: the meet of the points on that side, when that side carries $`\kappa`$ points.
+
+Suppose every $`\omega`$-chain $`r_0\subsetneq r_1\subsetneq\cdots`$ of immediate successors in $`T^*`$ has $`N_H(\bigcup_nr_n)<\kappa`$. Split each $`x\in H`$ according to the chain of $`T^*`$-nodes on its path below its first $`\omega`$ steps.
+
+- If the chain is finite, with last element $`c`$, then $`x`$ lies on a side of $`c`$ that carries fewer than $`\kappa`$ points. There are only countably many candidates for $`c`$.
+- Otherwise $`x`$ passes the limit of an $`\omega`$-chain. There are at most $`2^{\aleph_0}`$ such chains.
+
+So $`H`$ is a union of at most $`2^{\aleph_0}`$ sets of size less than $`\kappa`$. Since $`\mathrm{cf}\,\kappa>2^{\aleph_0}`$, this gives $`\lvert H\rvert<\kappa`$, a contradiction. Hence some $`\omega`$-chain $`r_0\subsetneq r_1\subsetneq\cdots`$ of meet nodes has $`N_H(r_\omega)=\kappa`$, where $`r_\omega=\bigcup_nr_n`$.
+
+*Step 2: the extensions are too few.* The heights $`E=\{\mathrm{ht}\,r_n:n<\omega\}`$ form a countably infinite $`g`$-null set. Let $`H''`$ be the set of points of $`H`$ through $`r_\omega`$. Each meet node $`t`$ of $`H''`$ extends every $`r_n`$, so $`\mathrm{ht}\,t\in S(E)`$. Distinct points of $`H''`$ first differ at such a height, so $`x\mapsto x\restriction S(E)`$ is injective on $`H''`$. By (Z) and GCH,
+
+```math
+\kappa=\lvert H''\rvert\le2^{\lvert S(E)\rvert}<\kappa ,
+```
+
+a contradiction. ∎
+
+**Equivalent form of (Z).** Assume $`\mathrm{cf}\,\kappa>2^{\aleph_0}`$ and (a). Then (Z) holds if and only if:
+
+**(Z′)** for every countably infinite null set $`R`$, fewer than $`\kappa`$ points $`x`$ have infinitely many $`g`$-zeros on $`R`$.
+
+Indeed, (Z′) implies (Z) because every $`x\in S(E)`$ has all of $`E`$ as zeros. Conversely, assume (Z) and let $`R`$ be countably infinite and null. The points with infinitely many zeros on $`R`$ are covered by the sets $`S(Z)`$ for the at most $`2^{\aleph_0}`$ infinite subsets $`Z\subseteq R`$. Each such $`Z`$ is null, so each $`S(Z)`$ has size less than $`\kappa`$. A union of at most $`2^{\aleph_0}<\mathrm{cf}\,\kappa`$ sets of size less than $`\kappa`$ has size less than $`\kappa`$.
+
+**Status of (Z).** The successor step of §4 (Lemma 6) always succeeds, so (Z) says exactly that the running 0-neighbourhoods of any null $`\omega`$-sequence collapse at the first limit. We have found no obstruction to (Z), but no construction either. Two observations:
+
+- *Pattern classes.* Under (Z′), a pigeonhole argument over the at most $`2^{\aleph_0}`$ colour patterns on $`R`$ gives a pattern class $`C`$ of size $`\kappa`$. Inside $`C`$, triangle-freeness forbids the colours in the range of the pattern. So a colouring satisfying (Z) must keep, at every finite stage of this recursion, infinitely many colours available inside some class of size $`\kappa`$. This does not contradict (Z), because the classes may shrink below $`\kappa`$ at the limit.
+- *Invariant schemes fail.* Suppose $`g`$ is built by recursion on heights so that a pair $`\{p,x\}`$ with $`p<x`$ can be non-null only when some countable-valued invariant $`I`$ satisfies $`I(p)\ne I(x)`$. Examples are a reserved colour of the lower point, a hitting colour of the upper point, or both. Then each class of $`I`$ is null, and some class has size $`\kappa`$. So (Z) needs non-null pairs inside every class of every such invariant.
+
+A natural way to try for (Z) is to imitate the set-mapping proof of EHR's Theorem 10. Enumerate the countable subsets of $`\kappa`$ in type $`\kappa`$, which is possible because $`\kappa^{\aleph_0}=\kappa`$ under GCH. At each height $`x`$, choose a column $`g(\cdot,x)`$ that is non-zero somewhere on every null set enumerated earlier, while keeping every colour class of the column independent in the corresponding colour graph. Whether such a column always exists is the remaining problem.
