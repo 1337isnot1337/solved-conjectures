@@ -5,7 +5,7 @@ Let $\gamma(G)=\chi_{\mathrm{gp},i}(G)$ denote the least number of colors in a p
 \gamma(G)+\gamma(\overline G)\le n+1,\qquad
 \gamma(G)\gamma(\overline G)\le ((n+1)/2)^2.
 ```
-The argument proves the stronger one-sided mixed inequality
+The argument first proves the one-sided mixed inequality
 ```math
 \gamma(G)+\chi(\overline G)\le n+1
 \tag{1}

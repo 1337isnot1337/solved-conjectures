@@ -2,7 +2,11 @@
 
 ## 28 November 2026 — Disjoint-type guessing after small and Cohen forcing
 
-The Lambie-Hanson–Uhrik classification and its tail criteria now persist after any $`\omega_1`$-preserving forcing with a dense subset of size $`\aleph_1`$, and after adding any number of Cohen reals, over a ground model of the restricted proper forcing axiom. Previously only countable forcing was covered. The width obstruction also holds when each forward color prescribes a later tail coordinate. The original Question 6.1 entry keeps its rank and verification level. [Small and Cohen forcing](results/lambie-hanson-uhrik-disjoint-type-guessing/SMALL-FORCING.md) · [Prescribed tail coordinates](results/lambie-hanson-uhrik-disjoint-type-guessing/PRESCRIBED-TAIL-COORDINATES.md) · [Review](results/lambie-hanson-uhrik-disjoint-type-guessing/SMALL-FORCING-REVIEW.md)
+The Lambie-Hanson–Uhrik classification and its tail criteria now persist after any $`\omega_1`$-preserving forcing with a dense subset of size $`\aleph_1`$, and after adding any number of Cohen reals, over a ground model of the restricted proper forcing axiom. Previously only countable forcing was covered. The width obstruction also holds when each forward color prescribes a later tail coordinate. [Small and Cohen forcing](results/lambie-hanson-uhrik-disjoint-type-guessing/SMALL-FORCING.md) · [Prescribed tail coordinates](results/lambie-hanson-uhrik-disjoint-type-guessing/PRESCRIBED-TAIL-COORDINATES.md) · [Review](results/lambie-hanson-uhrik-disjoint-type-guessing/SMALL-FORCING-REVIEW.md)
+
+## 28 November 2026 — Published statement audit
+
+The Lyapunov positivity conjecture follows negatively from Jin, Li, Hara and Chen’s earlier majorization construction. The separate direct rational proof is retained as an unranked supplement. The audit also records exact domains, missing hypotheses, corrected source equations, and the current scope of the Wild-number result. [Statement audit](docs/verification/published-statement-audit-2026-11-28.md) · [Lyapunov derivation](results/han-sabag-kostina-hassibi/PRIOR-CONSEQUENCE.md).
 
 ## 28 November 2026 — Uniform Waring-gap symmetry verification
 
@@ -486,7 +490,7 @@ Lean verifies all six arrays of Conjecture 4.1 for every integer parameter `m �
 
 ## 2026-11-26 — Chandran–Di Stefano–Haritha–Thomas–Tuite general-position conjecture
 
-Both general-position assertions of Conjecture 9.3 are true. A matching that avoids a prescribed vertex in each critical block and a nearest-unused ordering give the stronger mixed sum bound. [Proof](results/general-position-nordhaus-gaddum/PROOF.md) · [Scope and audit](results/general-position-nordhaus-gaddum/AUDIT.md) · [Issue #851](https://github.com/1337isnot1337/solved-conjectures/issues/851).
+Both general-position assertions of Conjecture 9.3 are true. A matching that avoids a prescribed vertex in each critical block and a nearest-unused ordering give the intermediate mixed sum bound. [Proof](results/general-position-nordhaus-gaddum/PROOF.md) · [Scope and audit](results/general-position-nordhaus-gaddum/AUDIT.md) · [Issue #851](https://github.com/1337isnot1337/solved-conjectures/issues/851).
 
 ## 2026-11-26 — Brown–Cameron’s independence-root sector and stability problems
 

@@ -284,4 +284,4 @@ Two further independent reviews also passed:
 
 No reviewer requested a mathematical repair. All three reviews retain the unconditional nature of the counterexample and the bounded scope of the priority search. This is internal mathematical review, not formal verification or external peer review.
 
-No Lean verification was performed.
+The later [Lean verification record](LEAN.md) gives the exact checked scope.

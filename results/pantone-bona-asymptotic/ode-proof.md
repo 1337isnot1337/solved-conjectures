@@ -1,6 +1,6 @@
 # The exact Bóna–Pantone differential equation for $A_{5,5}$
 
-In [§6.4 of Bóna–Pantone, *Permutations avoiding sets of patterns with long monotone subsequences*](https://arxiv.org/html/2103.06918v2#S6.SS4), the authors print a specific differential equation guessed from enumerated terms. We prove that exact equation for
+In [§6.4 of Bóna–Pantone, *Permutations avoiding sets of patterns with long monotone subsequences*](https://arxiv.org/pdf/2103.06918v2#page=10), the authors print a specific differential equation guessed from enumerated terms. We prove that exact equation for
 ```math
 A(z)=\sum_{n\ge0}|\mathop{\mathrm{Av}}\nolimits_n(12354,12453,13452,23451)|z^n.
 ```
