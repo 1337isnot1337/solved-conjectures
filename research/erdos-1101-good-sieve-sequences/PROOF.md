@@ -169,7 +169,7 @@ For the error terms:
 - by (F3), $`k(t+1)\le\log_2^2(t+2)+1`$;
 - hence $`\Lambda'_t\le(t+2)(k(t+1)+1)`$ and $`\log\Lambda'_t\le\log t+O(\log\log t)`$;
 - the bracket is at most $`3\log t+O(\log\log t)`$, so $`M[\cdots]\le 6t\log t+O(t\log\log t)`$;
-- $`A\Lambda_t'^\theta=O(t^{\theta}\log^{2}t)=o(t)`$.
+- $`A\Lambda_t'^\theta=O(t^{\theta}\log^{2}t)=o(t)`$, and $`(t+1)\log2+1=O(t)`$.
 
 Therefore $`\log\mathbb EX_t\le-6\delta t\log t+O(t\log\log t)\le-5\delta t\log t`$ for large $`t`$. So $`\sum_t\Pr(X_t>0)\le\sum_t\mathbb EX_t<\infty`$, and Borel–Cantelli gives the claim. $`\square`$
 
