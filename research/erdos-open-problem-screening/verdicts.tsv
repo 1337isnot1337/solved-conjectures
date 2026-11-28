@@ -57,7 +57,7 @@ number	date	verdict	note
 40	2026-11-28	hard	stronger than #28 (Erdős–Turán): any single g->infinity already implies #28
 188	2026-11-28	hard	exact minimal k; known k>=6 (Tsaturian 2017), k<=10^7 unpublished
 367	2026-11-28	hard	<<_k n^2 disproved for k>=3 (van Doorn, Tao, Nov 2025; Hughes forum Jun 2026); n^{2+o(1)} follows from abc, unconditional needs abc-strength input
-460	2026-11-28	hard	main question = rough sum f(n)->infinity pointwise (Chojecki; divergence on average known); "proper" restriction heuristically bounded on average (blocking lemma: first class element that is rough except q uses q), but average-case sieve errors accumulate over log N scales, giving only E[S_prop] << log log log N
+460	2026-11-28	in-progress	restricted (proper/rough) sums reserved by session 9d37ccc7 in issue 1164; main question = rough sum f(n)->infinity pointwise
 568	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
 657	2026-11-28	hard	line case solved (Dumitrescu; Kelley–Meka; Raghavan 2026); in the plane only ~n is known; needs an inverse theorem for distance energy
 736	2026-11-28	hard	Taylor's conjecture: consistent counterexample (Komjáth–Shelah, arXiv math/0212064), site status not provable; consistency of a positive answer open
@@ -111,13 +111,13 @@ number	date	verdict	note
 554	2026-11-28	hard	n>=4 settled by OpenAI ten-proofs (R_k(K_3) lower bound, Lean) plus ACJMR arXiv:2510.17981; n=2,3 need new exponents
 683	2026-11-28	hard	same problem as #961 (Bloom); only about k log k known
 875	2026-11-28	ruled-out	bounds question; Mazur GPT-5.5 Pro note with Lean (gaps o(n^{3+2 sqrt 2})), github.com/lechmazur/erdos_875
-954	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
+954	2026-11-28	in-progress	reserved in issue 1152 by another session; session 9d37ccc7 numerics to 1e9 (posted there) show E(x)/sqrt(x) rising to 7.5, suggesting the answer is no
 1060	2026-11-28	hard	only constants improved (Kominers; Gyulev Sep 2026); needs a new idea on collisions of k sigma(k)
 1158	2026-11-28	hard	Erdős box problem, open even for t=3, r=2; Chen–Xu–Ye arXiv:2603.00715 blocks the natural route
 1201	2026-11-28	resolved-elsewhere	lower-density form follows from Matomäki–Radziwiłł (Chojecki note ulam.ai/research/erdos1201.pdf, forum 2026-04-30), reading accepted by Bloom and Sawin
 173	2026-11-28	claimed-elsewhere	Plasma AI / Jacob Parish Lean proof (only the equilateral triangle can be missed), PALOMAR-2026-10-19-000008, repo plasma-ai/erdos-173
 332	2026-11-28	claimed-elsewhere	positive upper Banach density suffices (forum, GPT-5.5 Pro); Ghuffy1/erdos-332 Lean criterion (JSP-000276)
-425	2026-11-28	hard	r=2 constant open between 3.499 (Kitamura, Lean) and 13.1 (vilc/Aristotle); r=3 exact O(n^{2/3}) open, polylog loss looks reachable via C4/C6-free unbalanced graphs
+425	2026-11-28	in-progress	second question (all r) reserved by session 9d37ccc7 in issue 1163; r=2 constant question remains hard (3.499 vs 13.1)
 556	2026-11-28	hard	remainder needs explicit thresholds for Kohayakawa–Simonovits–Skokan 2005 and Benevides–Skokan 2009
 628	2026-11-28	hard	Erdős–Lovász Tihany conjecture; only partial results (Song 2026 even-hole-free)
 691	2026-11-28	claimed-elsewhere	characterisation question; Ghuffy1/erdos691 Lean "divisor-closed criterion" (JSP-000563, Nov 2026)
