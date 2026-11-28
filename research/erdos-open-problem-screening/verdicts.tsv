@@ -218,9 +218,6 @@ number	date	verdict	note
 1203	2026-11-28	hard	needs large prime factors of integers in intervals of polylog length; Lau arXiv:2604.15042 Conjecture 2 is the matching conjecture
 1093	2026-11-28	hard	no progress beyond ELS tables; BitterLemma extended search to k<=160 (github bitterlemma/erdos-1093, 2026-08-17); Barreto conditional proof of part 2
 805	2026-11-28	hard	needs a loglog improvement of Alon-Sudakov's c(log n)^3/loglog n bound
-1172	2026-11-28	in-progress	session 31900ac9 set-theory agent until 16:30 CST (issue 1138)
-1170	2026-11-28	in-progress	session 31900ac9 set-theory agent until 16:30 CST (issue 1138)
-592	2026-11-28	in-progress	session 31900ac9 set-theory agent until 16:30 CST (issue 1138)
 723	2026-11-28	hard	prime power conjecture for finite projective planes; open even for order 12
 1146	2026-11-28	hard	Ruzsa (1999): Erdős often asked, "I do not even have a plausible guess"; forum fixes the 0-in-sumset convention only
 761	2026-11-28	hard	Erdős–Neumann-Lara conjecture; forum notes the two questions are equivalent, no proof
@@ -238,3 +235,6 @@ number	date	verdict	note
 483	2026-11-28	hard	exponential upper bound for Schur numbers
 1003	2026-11-28	hard	infinitely many n with φ(n)=φ(n+1)
 1135	2026-11-28	hard	Collatz conjecture ($500)
+1172	2026-11-28	hard	(a) as displayed is trivially true by Erdos-Rado; intended (a) GCH => w3 -> (w2+2)^2_w, (b) and (c) are open per Baumgartner-Hajnal-Todorcevic 1993 (arXiv math/9311207 p.2) and Hajnal-Larson 2010 Q4.5; (d) first half consistent via Foreman-Hajnal 2003 plus GCH forcing
+1170	2026-11-28	hard	best known Laver 1982 (w1*2+1) and Foreman-Hajnal 2003 (w1^2+1); full alpha<w2 consistency open
+592	2026-11-28	hard	remaining case: sums of exactly three indecomposables (Schipperus settles 1-2 and 4+; Darby target 4)
