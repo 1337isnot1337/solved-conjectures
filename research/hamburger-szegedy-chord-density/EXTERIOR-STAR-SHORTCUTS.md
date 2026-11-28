@@ -26,35 +26,7 @@ At a cycle maximizing chord fraction $`\rho=k/L`$ among all cycles of the host, 
 ```math
 \rho(L+2t)\ge t(t-2)+D.
 ```
-This is a boundary constraint on a ratio-optimal cycle, not a lower bound on its length in arbitrary hosts. For example, if # Exterior-star shortcuts
-
-The [exterior rotations](EXTERIOR-ROTATIONS.md) exposed labels not present on a path. This note instead starts with an actual cycle in the [Hamburger–Szegedy conjecture](https://www.erdosproblems.com/642). A vertex outside that cycle can be used to shorten it and at the same time add new chords. The two effects admit separate exact counts.
-
-## Exact accounting
-
-Let $`C`$ have length $`L`$ and $`k`$ chords, and let $`y\notin V(C)`$ have $`t\ge2`$ neighbors on $`C`$. In their cyclic order these neighbors partition $`C`$ into $`t`$ gaps. Suppose every gap has length at least two, as holds automatically in a bipartite graph. Write $`a_i`$ for the length in edges of gap $`i`$, $`U_i`$ for its open interior, and $`c_i`$ for the number of old chords with at least one end in $`U_i`$. Let $`C_i`$ replace the gap by the two-edge path through $`y`$.
-
-Every rim edge lost belongs to the replaced gap. Every old chord survives, still as a chord, exactly when neither endpoint is removed. All $`t`$ marked neighbors survive, and two of their edges to $`y`$ are rim edges. Consequently
-```math
-|C_i|=L-a_i+2,\qquad k(C_i)=k-c_i+t-2.
-```
-In particular, for any $`\alpha\ge0`$,
-```math
-(k(C_i)-\alpha |C_i|)-(k-\alpha L)=t-2-c_i+\alpha(a_i-2).
-```
-Define $`D=2k-\sum_i c_i\ge0`$. A chord contributes zero to $`D`$ if its ends lie in two distinct gap interiors, one if both ends lie in the same interior or exactly one end is marked, and two if both ends are marked. Thus total improvement across the $`t`$ replacements is exactly
-```math
-t(t-2)+\alpha(L-2t)-2k+D.
-```
-Hands-on use of this identity need not assume any chord crossing pattern.
-
-## Density and stock consequences
-
-At a cycle maximizing chord fraction $`\rho=k/L`$ among all cycles of the host, no replacement increases $`k-\rho L`$. Hence every exterior vertex with $`t\ge2`$ satisfies
-```math
-\rho(L+2t)\ge t(t-2)+D.
-```
-This is a boundary constraint on a ratio-optimal cycle, not a lower bound on its length in arbitrary hosts. For example, if \rho\lt1`$, it implies $`t(t-4)+D<L`$ for every such exterior vertex.
+This is a boundary constraint on a ratio-optimal cycle, not a lower bound on its length in arbitrary hosts. For example, if $`\rho\lt1`$, it implies $`t(t-4)+D<L`$ for every such exterior vertex.
 
 A different consequence preserves stock. If
 ```math
