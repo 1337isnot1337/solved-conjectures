@@ -1,6 +1,6 @@
 # Cyrusian–Kaplan’s ordinarization quasipolynomial question
 
-**Answered.** Proves a genus quasipolynomial for every fixed ordinarization number, valid at every positive genus, and eventual strict monotonicity.
+**Answered.** Proves a genus quasipolynomial for every fixed positive ordinarization number, valid at every positive genus, and eventual strict monotonicity.
 
 - [Lean verification and receipts](FORMALIZATION.md)
 - [Complete proof](PROOF.md)

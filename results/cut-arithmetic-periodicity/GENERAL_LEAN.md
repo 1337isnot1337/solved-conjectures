@@ -210,9 +210,11 @@ enumeration. The concrete sequences for `{1,2,8}` and `{1,2,7,8}` use the separa
 specialized option certificates. This construction does not evaluate the large
 general Boolean test on those two inputs.
 
-The construction proves termination. It makes no practical running-time claim.
-Subset construction and the complete short-word search can have large state
-spaces.
+The Boolean test terminates on every supplied candidate and finite cut list.
+Each bounded enumeration terminates too. Increasing the bound until a verified
+candidate appears semidecides existence. It halts for games with an arithmetic
+tail and runs forever if no such candidate exists. Subset construction
+and the complete short-word search can have large state spaces.
 
 The files use the repository's pinned Lean 4.35.0 and Mathlib manifest. From the
 repository root:
