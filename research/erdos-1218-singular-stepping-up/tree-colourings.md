@@ -73,3 +73,48 @@ The same argument applies along any branch of $`T`$, and to the heights of $`T`$
 - In general, for any tree-type $`G`$ and any branch $`b`$, the pairs of heights forced to have non-zero $`G`$-colour along $`b`$ contain no complete graph on $`\aleph_2`$ heights.
 
 What remains open is whether node-dependent information can kill every null comb with $`\mu`$ teeth of unbounded size while satisfying these constraints. That information could be the actual bits of the meet nodes, colourings of $`[\mu]^2`$ applied to levels, or scales. The colouring may also use more than the meet tree, for example a well-order of $`B`$ of type $`\kappa^+`$, as the "+1" results of EHR 1965 do.
+
+## 4. Height-type colourings: an exact criterion
+
+Call $`G`$ *height-type* if $`G(s,t)=g(\mathrm{ht}\,s,\mathrm{ht}\,t)`$ for a colouring $`g:[\kappa]^2\to\omega`$. These are the colourings of the classical negative stepping-up lemma. Condition (i) of §1 then says exactly that every colour $`n\ge1`$ of $`g`$ is triangle-free. For $`e<\kappa`$ write $`N_0(e)=\{x\neq e:g(e,x)=0\}`$.
+
+**Lemma 6 (successor step).** Let $`g`$ have triangle-free colours $`n\ge1`$, and let $`W\subseteq\kappa`$ with $`\lvert W\rvert=\kappa`$. Then some $`e\in W`$ has $`\lvert N_0(e)\cap W\rvert=\kappa`$. The same holds with $`W`$ replaced by $`W\setminus\gamma`$ for any $`\gamma<\kappa`$.
+
+*Proof.* Suppose instead that $`\lvert N_0(e)\cap W\rvert<\kappa`$ for every $`e\in W`$. Choose $`y_\xi\in W`$ for $`\xi<\aleph_2`$ with $`y_\xi\notin\bigcup_{\eta<\xi}N_0(y_\eta)`$ and $`y_\xi\ne y_\eta`$. This is possible because the union has at most $`\aleph_1`$ terms, each of size less than $`\kappa`$, and $`\mathrm{cf}\,\kappa=\mu>\aleph_1`$, so the union has size less than $`\kappa`$. Then all pairs of $`\{y_\xi:\xi<\aleph_2\}`$ have colour at least 1. By GCH and the Erdős–Rado theorem $`\aleph_2\to(\aleph_1)^2_{\aleph_0}`$, some colour $`n\ge1`$ has an uncountable homogeneous set, hence a triangle. This is a contradiction. The second claim is the first applied to $`W\setminus\gamma`$, which still has size $`\kappa`$. ∎
+
+**Proposition 7 (combs from persistent neighbourhoods).** Let $`g`$ be height-type with triangle-free colours $`n\ge1`$. Suppose there is an increasing sequence $`\langle e_\eta:\eta<\mu\rangle`$ such that for every $`\zeta<\mu`$ the set
+
+```math
+W_\zeta=\bigcap_{\eta\le\zeta}N_0(e_\eta)
+```
+
+has size $`\kappa`$, and $`e_\zeta\in\bigcap_{\eta<\zeta}N_0(e_\eta)`$ for every $`\zeta`$. Then $`c_G`$ has a homogeneous set of colour 0 and size $`\kappa`$.
+
+*Proof.* The spine heights $`E=\{e_\eta\}`$ are pairwise $`g`$-null by the second hypothesis. Fix cardinals $`\nu_\zeta<\kappa`$ cofinal in $`\kappa`$. Since $`\lvert W_\zeta\setminus(e_\zeta+1)\rvert=\kappa`$ and $`\kappa`$ is a strong limit, Erdős–Rado gives a set $`X_\zeta\subseteq W_\zeta\setminus(e_\zeta+1)`$ of size $`\nu_\zeta`$ that is homogeneous for $`g`$. It must have colour 0, because the other colours are triangle-free.
+
+Build $`H`$ as follows. Take the spine path that has bit 1 at every height in $`E`$ and bit 0 elsewhere, with nodes $`s_\zeta`$ of height $`e_\zeta`$. Above $`s_\zeta{}^\frown0`$, put the full binary tree that splits exactly at the heights in $`X_\zeta`$, with every other coordinate 0. Let $`H`$ be the set of its branches together with the spine path.
+
+The meet nodes of $`H`$ are the $`s_\zeta`$ and the nodes of the teeth. Comparable pairs are of three kinds: two spine nodes; a spine node $`s_\eta`$ and a node of tooth $`\zeta\ge\eta`$; or two nodes of one tooth. Their heights lie in $`E`$, in $`\{e_\eta\}\times X_\zeta\subseteq\{e_\eta\}\times N_0(e_\eta)`$, or in $`X_\zeta`$ respectively, so all are null. By Lemma 2, $`H`$ is 0-homogeneous, and $`\lvert H\rvert\ge\sup_\zeta2^{\nu_\zeta}=\kappa`$. ∎
+
+So a height-type solution of #1218 exists only if $`g`$ makes every such sequence collapse. By Lemma 6, an adversary can always continue at successor stages. Any collapse must therefore happen at a limit stage $`\zeta<\mu`$, where the intersection of fewer than $`\mu`$ sets of size $`\kappa`$ can drop below $`\kappa`$. This seems to be exactly the point where the EHR stepping-up argument fails for a singular entry. Lemma 5 already rules out the simplest ways to force a collapse: a bounded 0-neighbourhood for every vertex, and any rule that forbids colour 0 on all pairs among $`\aleph_2`$ heights.
+
+**Remark (why more than heights cannot help much).** A colouring may also use the bits of the meet nodes, the free bits of the three points above them, or a well-order of $`{}^\kappa2`$. Against colour-0 sets of size $`\kappa`$ this extra freedom gives little. Every node has $`\kappa^+`$ branches through it. So an adversary can place the meet nodes at distinct heights, choose all bits off the meet heights, and realise any well-ordering pattern of length less than $`\kappa^+`$. We have not turned this into a theorem. It explains why the null comb, a purely height-level configuration, is the natural target.
+
+## 5. Relation to the colourings of EHR 1965
+
+[`literature.md`](literature.md) records the statements, read from the 1965 scan. Two of EHR's results come close to #1218 under GCH.
+
+- **Theorem 14** gives $`\kappa^+\not\to(\kappa,(4)_{\aleph_\omega})^3`$. It colours a monotone triple by the *levels* of its two splitting points along a cofinal sequence of length $`\mu`$. Same-level triples get colour 0. Different-level triples get colours from a triangle-free colouring of $`[\mu]^2`$ with $`\aleph_\omega`$ colours. That colouring exists because $`2^{\aleph_\omega}=\mu`$ (first differences in $`{}^{\aleph_\omega}2`$). "Same level" is an equivalence relation, so a monotone colour-0 set has all its splitting points in one level and has size below $`\kappa`$.
+- **Corollary 8** gives $`\kappa^+\not\to(\kappa,\aleph_0,(4)_{\aleph_0})^3`$. Lemma 5F applies directly and gives $`\kappa^+\not\to(\kappa,\kappa,(4)_{\aleph_0})^3`$. Its second singular colour, the decreasing-split copy, has only finite homogeneous sets.
+
+So #1218 asks for one of two improvements. Either reduce Theorem 14's $`\aleph_\omega`$ colours to $`\aleph_0`$, or remove Corollary 8's extra colour.
+
+The first route has to replace the level colouring by one with a 0-class, since $`\mu\to(3)^2_{\aleph_0}`$. The natural choice is EHR's Theorem 10 colouring $`h`$, which witnesses $`\mu\not\to(\mu,(3)_{\aleph_0})^2`$. Then "same level or $`h`$-null" is no longer transitive. The colour-0 sets of size $`\kappa`$ are then exactly the null combs of §2: a spine inside one level, with teeth in the levels of an unbounded $`h`$-0-neighbourhood, which Lemma 5 forces to exist.
+
+The level-based repairs are blocked, for these reasons.
+
+- **Bounded 0-neighbourhoods.** Lemma 5 rules them out.
+- **Uniformly small zero-sets for lower heights against higher levels.** Hajnal's free-set theorem, applied inside an $`h`$-null set of levels of size $`\aleph_2`$, gives an $`\aleph_2`$-set with all pairs non-zero. This contradicts $`\aleph_2\to(\aleph_1)^2_{\aleph_0}`$.
+- **Zero-sets that depend only on levels.** Pigeonholing the at most $`2^\mu=\mu^+`$ level profiles inside one large level gives $`\mu`$ heights with a common profile, and these form a spine.
+
+What remains is the general height-type question of §4, the collapse at limit stages. This matches EHR's remark (p. 131) that "a slight refinement of the methods used in section 14" might suffice but that they could not find it.
