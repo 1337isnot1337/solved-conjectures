@@ -259,3 +259,9 @@ number	date	verdict	note
 456	2026-11-28	claimed-elsewhere	71-page AI-assisted claimed solution posted May 2026
 1061	2026-11-28	claimed-elsewhere	reportedly resolved by E. Li [Li26]
 561	2026-11-28	claimed-elsewhere	reportedly confirmed by Fu–Luo–Ni [FLN26]
+802	2026-11-28	resolved-elsewhere	proved: OpenAI Math Release, A logarithmic independence bound for clique-free graphs (2026-09-25), abstract names Erdos Problem 802; https://github.com/openai/math/tree/main/preprints/A-Logarithmic-Independence-Bound-for-Clique-Free-Graphs-September-25-2026
+181	2026-11-28	resolved-elsewhere	R(Q_n) <= C 2^n: OpenAI Math Release, The hypercube Ramsey number has linear order (2026-09-23); https://github.com/openai/math/tree/main/preprints/The-hypercube-Ramsey-number-has-linear-order-September-23-2026
+1083	2026-11-28	resolved-elsewhere	f_d(n) >= c_d n^{2/d} for d >= 3: OpenAI Math Release, The higher-dimensional Erdos distinct-distances conjecture (2026-09-23); https://github.com/openai/math/tree/main/preprints/The-higher-dimensional-Erdos-distinct-distances-conjecture-September-23-2026
+172	2026-11-28	resolved-elsewhere	yes (Hindman finite sums and products): OpenAI Math Release, Monochromatic finite sums and products in the positive integers (2026-09-23); https://github.com/openai/math/tree/main/preprints/Monochromatic-finite-sums-and-products-in-the-positive-integers-September-23-2026
+174	2026-11-28	resolved-elsewhere	Ramsey sets classified by a tensor criterion; Leader-Russell-Walters necessity disproved: OpenAI Math Release (2026-09-23); https://github.com/openai/math/tree/main/preprints/A-classification-of-finite-Euclidean-Ramsey-configurations-September-23-2026
+142	2026-11-28	hard	second part r_k(N)=o(N/log N) proved by OpenAI quasipolynomial AP bounds (2026-09-23, also Erdos #3); asymptotic formula part remains, Szemeredi-type
