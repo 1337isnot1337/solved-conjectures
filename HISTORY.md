@@ -1,5 +1,9 @@
 # History
 
+## 28 November 2026 — Stanley reconstruction with one bare vertex
+
+A second reconstruction holds in arbitrary diameter. Exactly one nonleaf vertex may lack leaf neighbors, provided one integer of at least three divides every other nonleaf vertex’s number of leaf neighbors plus one. The proof recovers the rooted core from forests with zero or one singleton component. The general tree-isomorphism conjecture remains open. [Theorem](docs/research-results/stanley-tree-subdivisions/BARE-ROOT.md) · [Scope and review](docs/research-results/stanley-tree-subdivisions/BARE-ROOT-REVIEW.md).
+
 ## 28 November 2026 — Published statement audit
 
 The Lyapunov positivity conjecture follows negatively from Jin, Li, Hara and Chen’s earlier majorization construction. The separate direct rational proof is retained as an unranked supplement. The audit also records exact domains, missing hypotheses, corrected source equations, and the current scope of the Wild-number result. [Statement audit](docs/verification/published-statement-audit-2026-11-28.md) · [Lyapunov derivation](results/han-sabag-kostina-hassibi/PRIOR-CONSEQUENCE.md).
