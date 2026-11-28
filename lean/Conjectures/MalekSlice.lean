@@ -32,7 +32,7 @@ theorem slice_radical_gap (n s : ℝ) (hn : 5 ≤ n) (hs : 0 ≤ s) (hs₁ : s �
   have hs₂ : 0 ≤ 1-s := sub_nonneg.mpr hs₁
   have hid : 4*n*(f 5-f n) = (n-5)*(1-s+2*n*s^3) := by
     dsimp [f]
-    field_simp [ne_of_gt hn₀] <;> ring
+    field_simp [ne_of_gt hn₀]; ring
   have hprod : 0 ≤ 4*n*(f 5-f n) := by
     rw [hid]
     exact mul_nonneg hnn (add_nonneg hs₂ (by positivity))
@@ -85,7 +85,7 @@ theorem normalized_slice_bound (n s d₀ F p u : ℝ)
   have hBudget : n*F ≤ d₀*w := by
     have hm := mul_le_mul_of_nonneg_left hbad.le hn0.le
     have hId : n*(5/(4*n)*d₀) = 5/4*d₀ := by
-      field_simp [hnne] <;> ring
+      field_simp [hnne]
     rw [hId] at hm
     dsimp [w]
     nlinarith only [hm]
@@ -130,7 +130,7 @@ theorem normalized_slice_bound (n s d₀ F p u : ℝ)
     have hI : n*(d₀*((28/45)*((1+(n-1)*s)*(5/(4*n)-s^2/2)))) =
         (1+(n-1)*s)*((28/45)*d₀*w) := by
       dsimp [w]
-      field_simp [hnne] <;> ring
+      field_simp [hnne]
     have hL : n*(p*u) ≤ (1+(n-1)*s)*((28/45)*d₀*w) := by
       nlinarith only [hpm,h1]
     rw [← hI] at hL
