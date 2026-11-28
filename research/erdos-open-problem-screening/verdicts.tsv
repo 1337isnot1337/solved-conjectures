@@ -232,3 +232,4 @@ number	date	verdict	note
 1172	2026-11-28	hard	(a) as displayed is trivially true by Erdos-Rado; intended (a) GCH => w3 -> (w2+2)^2_w, (b) and (c) are open per Baumgartner-Hajnal-Todorcevic 1993 (arXiv math/9311207 p.2) and Hajnal-Larson 2010 Q4.5; (d) first half consistent via Foreman-Hajnal 2003 plus GCH forcing
 1170	2026-11-28	hard	best known Laver 1982 (w1*2+1) and Foreman-Hajnal 2003 (w1^2+1); full alpha<w2 consistency open
 592	2026-11-28	hard	remaining case: sums of exactly three indecomposables (Schipperus settles 1-2 and 4+; Darby target 4)
+824	2026-11-28	resolved-elsewhere	main question: Li-Zhuang Thm 1.3 (github daizisheng/erdos-824, Oct 2026) plus OpenAI smooth-predecessor preprint, Lean proof by cadamcat (FC PR 7315); squarefree variant covered by Li-Zhuang's addendum ("the pairs can be taken squarefree")
