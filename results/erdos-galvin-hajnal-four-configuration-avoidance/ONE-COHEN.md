@@ -2,7 +2,7 @@
 
 ## A single Cohen real suffices
 
-**Theorem.** Over any ZFC ground model, adding one Cohen real forces the existence of an $`\aleph_1`$-chromatic triple system on $`\omega_1`$ simultaneously omitting $`T_1,T_3,T_4,T_9`$. This strengthens the [$`\omega_1`$-Cohen construction](https://github.com/1337isnot1337/solved-conjectures/pull/1082). The proof uses a labelled directed path system, not a claim that a single Cohen algebra has the large product as a complete subalgebra.
+**Theorem.** Over any ZFC ground model, adding one Cohen real forces the existence of an $`\aleph_1`$-chromatic triple system on $`\omega_1`$ simultaneously omitting $`T_1,T_3,T_4,T_9`$. This strengthens the [$`\omega_1`$-Cohen construction](COHEN-PRODUCT.md). The proof uses a labelled directed path system, not a claim that a single Cohen algebra has the large product as a complete subalgebra.
 
 ### A stationary supply of predecessors
 
