@@ -77,7 +77,7 @@ def check(n, edges, allowed):
     return ans
 
 
-def bounded_paths(n, edges, prefer_not_start=frozenset()):
+def bounded_paths(n, edges, prefer_not_start=frozenset(), forbidden=None, force_zero=False):
     """Small exact oracle for Letzter's applicable endpoint-cap theorem."""
     allp = enumerate_paths(n, edges)
     by_edge = [[(p, ends) for p, (ends, _) in allp.items() if p >> i & 1]
@@ -92,7 +92,7 @@ def bounded_paths(n, edges, prefer_not_start=frozenset()):
             if p & mask != p:
                 continue
             us = [j for j in range(n) if ends >> j & 1]
-            if any(endpoints[j] == 2 for j in us):
+            if any(endpoints[j] == 2 or force_zero and j == forbidden for j in us):
                 continue
             updated = tuple(e + (j in us) for j, e in enumerate(endpoints))
             tail = solve(mask ^ p, updated)
@@ -109,7 +109,7 @@ def bounded_paths(n, edges, prefer_not_start=frozenset()):
     unseen = set(range(len(parts)))
     paths = []
     while unseen:
-        root = next((u for u in sorted(range(n), key=lambda u: (u in prefer_not_start,u))
+        root = next((u for u in sorted(range(n), key=lambda u: (u == forbidden, u in prefer_not_start, u))
                      if len(adj[u]) == 1 and adj[u][0][1] in unseen),
                     parts[min(unseen)][1][0])
         while (move := next(((v, i) for v, i in adj[root] if i in unseen), None)):
@@ -197,10 +197,18 @@ def universal(n, edges, s):
 
 def dominating_pair(n, edges, labels):
     both = {u for u, s in enumerate(labels) if len(s) == 2}
-    paths = bounded_paths(n, edges, both)
+    missing = [i for i, s in enumerate(labels) if not s]
+    assert len(missing) <= 1
+    x = missing[0] if missing else None
+    degree_x = sum(x in uv for uv in edges)
+    force_zero = x is not None and degree_x % 2 == 0
+    if force_zero:
+        assert n % 2 == 0
+    paths = bounded_paths(n, edges, both, x, force_zero)
+    assert all(p[0] != x for p in paths)
     pred = {p[-1]: p[0] for p in paths}
     succ = {p[0]: p[-1] for p in paths}
-    choice = {u: labels[u][0] for u in range(n) if u not in both}
+    choice = {u: labels[u][0] for u in range(n) if u not in both and labels[u]}
     waiting = set(both)
     while waiting:
         avail = {u for u in waiting if u not in pred or pred[u] in choice}
@@ -233,7 +241,7 @@ def dominating_pair(n, edges, labels):
         for s in labels[u]:
             if (u, s) not in used:
                 part.append([u, n+s])
-    assert 2*transits >= len(both)
+    assert 2*transits >= len(both)-len(missing)
     # Split to one integer or an equal mixture of two adjacent counts.
     from fractions import Fraction
     z = min(transits, Fraction(n, 2))
@@ -310,7 +318,6 @@ def finite_dominating_lift(n, part, transits, edge_set, r):
 
 
 def main():
-    # Two spanning rays can be isolated despite valid distinct starts.
     obstruction = ((0,1),(1,2),(2,3),(3,4),(0,2),(2,4),(1,4),(1,3))
     assert direct(obstruction + tuple((u,5) for u in range(5)))[0] == 3
     count = doubles = 0
@@ -351,6 +358,19 @@ def main():
         labels = [rng.choice(((0,), (1,), (0,1))) for _ in range(n)]
         dominating_pair(n,edges,labels)
     print("900 dominating-pair local constructions and 2700 finite lifted covers")
+    almost = 0
+    while almost < 300:
+        n = rng.randrange(2, 9)
+        edges = tuple(e for e in combinations(range(n), 2)
+                      if rng.random() < (0.5 if n < 7 else 0.3))
+        x = rng.randrange(n)
+        if n % 2 and sum(x in e for e in edges) % 2 == 0:
+            continue
+        labels = [rng.choice(((0,), (1,), (0,1))) for _ in range(n)]
+        labels[x] = ()
+        dominating_pair(n,edges,labels)
+        almost += 1
+    print("300 one-exception local constructions and 900 finite lifted covers")
     print(f"{lifts} exact symmetric lifts for universal mark sets")
     print(f"{count} exact Hall-deficiency comparisons; {doubles} exact double cones")
 
