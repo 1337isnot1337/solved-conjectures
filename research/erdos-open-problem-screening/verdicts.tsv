@@ -164,3 +164,82 @@ number	date	verdict	note
 1168	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
 879	2026-11-28	claimed-elsewhere	second part disproved for k=3 with a Lean proof by Kenta Kitamura (forum, 2026-09-06; formal-conjectures PR 5302); first part needs prime-gap assumptions Erdos-Van Lint call hopeless
 1221	2026-11-28	claimed-elsewhere	all three parts claimed by Samuel Korsky with GPT Astra (proof-claims page, 2026-09-08): sqrt(log r) one-sided growth via Halasz, ratio via Larcher; arXiv preprint for the ratio part
+172	2026-11-28	claimed-elsewhere	page notes a positive answer "claimed here"; OpenAI preprint (23 Sep 2026), listed solved by Epoch
+693	2026-11-28	claimed-elsewhere	S. Roy, ResearchGate DOI 10.13140/RG.2.2.31922.57287 (29 Sep 2026), unverified; Tenenbaum (arXiv 1908.00488) calls it deep
+736	2026-11-28	hard	status "not provable" (Komjáth–Shelah); what remains is a consistency question of large-cardinal flavour
+766	2026-11-28	ruled-out	reading ambiguity: for the least edge count forcing some (k,l)-subgraph strictness is a one-line argument; the site's min ex(n;G) reading needs unknown Turán constants (k=6: domino vs K_{2,4}, K_{3,3}-e)
+507	2026-11-28	hard	Heilbronn's triangle problem
+712	2026-11-28	hard	hypergraph Turán densities
+714	2026-11-28	hard	Kővári–Sós–Turán lower bound for K_{r,r}
+173	2026-11-28	claimed-elsewhere	page (edited 27 Nov 2026) links a formalised proof covering every non-equilateral triangle
+181	2026-11-28	claimed-elsewhere	page links a PDF claiming R(Q_n) ≪ 2^n
+1181	2026-11-28	hard	needs an empty exceptional set; Kiral, Zenodo 10.5281/zenodo.24596564 (27 Nov 2026), bounds it by X^{c/2+η} and says the problem is open
+167	2026-11-28	hard	Tuza's conjecture
+474	2026-11-28	resolved-elsewhere	forum comment (Aug 2026): Shelah showed independence of ZFC without large cardinals
+620	2026-11-28	resolved-elsewhere	Morris–Sahasrabudhe–Verstraete, arXiv 2607.16118, prove Θ(√(n log n))
+1207	2026-11-28	resolved-elsewhere	main question P₂(n) < n^{1−c} answered by Lee–Pohoata–Zhu [LPZ26]; rest is estimation
+500	2026-11-28	hard	Turán's (3,4) hypergraph conjecture
+1083	2026-11-28	claimed-elsewhere	d=3 reportedly settled, Tidor–Yu–Zakharov arXiv 2608.14454; d≥4 at the frontier
+148	2026-11-28	resolved-elsewhere	log log F(k) ≍ k proved (OpenAI proof; Bloom–van Doorn exposition); rest open-ended
+510	2026-11-28	resolved-elsewhere	answered no; a formal proof is linked on the page
+836	2026-11-28	claimed-elsewhere	Q1 disproved (Alon); Q2 solution claimed on the forum (GPT-5.5 Pro, Apr 2026)
+628	2026-11-28	hard	Erdős–Lovász Tihany conjecture (contains the double-critical conjecture)
+1160	2026-11-28	claimed-elsewhere	large m: Li–Qiao arXiv 2610.14509 and Su–Xia arXiv 2610.11092 (Oct 2026)
+1199	2026-11-28	claimed-elsewhere	Huang–Lian–Shao–Xiao–Xu–Zhang, arXiv 2607.17333
+584	2026-11-28	claimed-elsewhere	forum counterexample to the second statement (GPT-5.4 Pro); Li, arXiv 2606.06522
+554	2026-11-28	claimed-elsewhere	forum: n ≥ 4 settled via OpenAI work; n = 2, 3 tied to growth of R_k(K_3)
+739	2026-11-28	hard	status "not provable" (Komjáth); remaining consistency question is deep set theory
+174	2026-11-28	claimed-elsewhere	ChatGPT-6 counterexample to Graham's conjecture posted Sep 2026; characterisation part open-ended
+415	2026-11-28	claimed-elsewhere	Q1 refuted via Pollack–Pomerance–Treviño; full solution claimed by Chojecki with GPT
+33	2026-11-28	resolved-elsewhere	liminf > 1 proved by Moser (1965); the rest is a constant
+451	2026-11-28	resolved-elsewhere	n_k > k^d proved (van Doorn–Tang 2026); rest is estimation
+612	2026-11-28	resolved-elsewhere	every case settled (Chen–Chen; Cambie/Kitamura with Lean)
+743	2026-11-28	claimed-elsewhere	Gyárfás tree packing; claimed proof arXiv 2410.13840
+956	2026-11-28	claimed-elsewhere	Θ(n^{4/3}) claimed (Chojecki/GPT-5.5 using Valtr's construction)
+367	2026-11-28	resolved-elsewhere	the ≪n² form is disproved and the B_r part is done; n^{2+o(1)} would imply Erdős–Mollin–Walsh
+1143	2026-11-28	hard	equivalent to the arithmetic Kakeya conjecture (Green–Ruzsa)
+995	2026-11-28	resolved-elsewhere	resolved negatively by Ho, arXiv 2604.18535
+870	2026-11-28	claimed-elsewhere	full negative solution with Lean (Turturean), validated by Land
+326	2026-11-28	claimed-elsewhere	resolved with a 15k-line Lean formalisation (Bhalla, Jun 2026)
+279	2026-11-28	claimed-elsewhere	affirmative solution with Lean claimed (Wanfang Chen, Sep 2026)
+1201	2026-11-28	claimed-elsewhere	proved for lower density via Matomäki–Radziwiłł (Chojecki/GPT-5.5); Bloom accepts that reading
+524	2026-11-28	claimed-elsewhere	order of magnitude settled (Chojecki/GPT; Letwin–Sawhney on arXiv); only the constant remains
+711	2026-11-28	claimed-elsewhere	part 2 solved (van Doorn, Integers 2026); part 1 morally implies Kakeya (Tao)
+939	2026-11-28	claimed-elsewhere	Q2 negative for r ≥ 6 (GPT-5.5 Pro, Lean); Q3 done (Nitaj); r = 4, 5 remain
+256	2026-11-28	resolved-elsewhere	crisp question answered no (Belov–Konyagin); rest is estimation
+878	2026-11-28	claimed-elsewhere	main parts proved in Lean (Kitamura) or disproved
+176	2026-11-28	claimed-elsewhere	N(k,2) and N(k,√k) polynomial (Lean, Kitamura); N(k,ck) ≤ C^k is van der Waerden strength
+20	2026-11-28	hard	Erdős–Rado sunflower conjecture
+953	2026-11-28	resolved-elsewhere	M(R) = R^{1/2+o(1)} proved in the forum thread and checked by Kovač
+514	2026-11-28	claimed-elsewhere	all three parts claimed (Wu-based note; Hayman 1960; Eremenko)
+503	2026-11-28	claimed-elsewhere	exact reduction to 2-distance problems claimed and vouched on the forum (May 2026)
+1220	2026-11-28	claimed-elsewhere	independence at ℵ_{𝔠⁺} claimed, Bae, Zenodo 10.5281/zenodo.22967785 (Sep 2026)
+1221	2026-11-28	claimed-elsewhere	Korsky, arXiv 2609.07196, claims all three parts
+117	2026-11-28	claimed-elsewhere	h(n)^{1/n} → √2 claimed, arXiv 2608.20507 and Zenodo
+130	2026-11-28	claimed-elsewhere	Lean-verified solution (Star Fleet); Tomon arXiv 2610.03517
+374	2026-11-28	claimed-elsewhere	Yudin, arXiv 2610.01899
+996	2026-11-28	claimed-elsewhere	forum comment points to a claimed proof in an arXiv preprint (Apr 2026)
+1117	2026-11-28	claimed-elsewhere	negative answer claimed with Lean, Y. Li arXiv 2610.15067
+1122	2026-11-28	claimed-elsewhere	anonymous Zenodo 10.5281/zenodo.22652136 (Sep 2026); arXiv 2610.08424 calls it an AI-assisted proof
+1002	2026-11-28	claimed-elsewhere	Kwon, with Lean (GitHub ronut01/erdos1002-lean); independent proof by S. Wang
+1132	2026-11-28	claimed-elsewhere	anonymous Zenodo 10.5281/zenodo.22646508 (Sep 2026, Lean) claims both parts
+740	2026-11-28	hard	status "not provable" (Shelah consistency, see #1175); finite part reduces to #108
+306	2026-11-28	claimed-elsewhere	Lean-verified affirmative solution claimed (Y. Tang, Zenodo, Jun 2026)
+786	2026-11-28	claimed-elsewhere	distinct-factor version claimed negative with Lean, arXiv 2609.37471; repetition version settled in [ERS73]
+1139	2026-11-28	claimed-elsewhere	GPT Pro proof posted by Price (Jun 2026)
+327	2026-11-28	claimed-elsewhere	Q2 answered by Sawin (arXiv 2607.15419); Q1 positive answer claimed with Lean by D. Della Pietra (GPT 5.6 Sol), forum proof-claims page, 29 Jul 2026
+536	2026-11-28	claimed-elsewhere	forum comments cite Shouqiao Wang's proposed proof of f(N) = o(N)
+1183	2026-11-28	claimed-elsewhere	F(n) < (1+o(1))^n (Mar 2026) and F(n) ≥ n^{ω(n)} (arXiv 2610.02833)
+12	2026-11-28	claimed-elsewhere	Q1 and Q2 settled (DeepMind, Apr 2026); Q3 needs an inverse theorem (Tao)
+501	2026-11-28	resolved-elsewhere	shown independent of ZFC (Glazer)
+906	2026-11-28	claimed-elsewhere	two full solutions posted on the forum (Apr 2026, Gaussian entire functions)
+1062	2026-11-28	claimed-elsewhere	irrationality solved (Conjectures.io, Lean); transcendence also claimed
+1039	2026-11-28	claimed-elsewhere	ρ(f) ≫ 1/n proved (Price/GPT-5.5 Pro, Lean-checked); rest open-ended
+521	2026-11-28	claimed-elsewhere	negative answer claimed (Kovač writeup building on Letwin, Apr 2026)
+488	2026-11-28	claimed-elsewhere	counterexample claimed with Lean (D. Gessel, GPT-6 Astra, via Jig), forum proof-claims page, 5 Sep 2026; partial results by shoal-rat
+791	2026-11-28	resolved-elsewhere	g(n) ~ 2√n disproved by Mrose (1979); what remains is a constant
+242	2026-11-28	hard	Erdős–Straus conjecture
+1168	2026-11-28	hard	ZFC proof needs pcf-level input; only consistency without GCH is known (Garti–Hayut–Shelah, arXiv 2502.16625)
+1169	2026-11-28	hard	Baumgartner's long-standing question; Golshani (arXiv 2608.13213) is partial
+802	2026-11-28	hard	Ajtai–Erdős–Komlós–Szemerédi conjecture
+1178	2026-11-28	hard	Brown–Erdős–Sós conjecture

@@ -82,6 +82,10 @@ anyone with a concrete new idea may override it.
 1. **Read the forum thread** at `https://www.erdosproblems.com/forum/thread/<n>`.
    Full answers and AI-assisted claims are often posted there without any change to
    the problem page or the status database. The `proof_claims` column is only a hint.
+   The thread page shows only a claim count, not the claims: read
+   `https://www.erdosproblems.com/forum/thread/<n>/proof-claims` whenever the count is
+   nonzero. On 2026-11-28 this page held a Lean-checked answer to #327 Q1 and a
+   Lean-checked counterexample to #488 that the thread page did not show.
 2. **Search outside arXiv.** Earlier resolutions of problems in this collection were
    found on Zenodo and GitHub, not arXiv. The DataCite API
    (`https://api.datacite.org/dois?query=...`) gives server-side dates for Zenodo records.
