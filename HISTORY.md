@@ -1,5 +1,9 @@
 # History
 
+## 28 November 2026 — Public catalogue statement audit
+
+Reviewed all 231 indexed problem records and 71 linked supplemental claims at `eb42a664`. Corrections cover source and theorem hypotheses, the scope of counterexamples, priority wording and stale formalization summaries. In particular, eventual strict increase of the ordinarization count requires a positive ordinarization number, and the marked two-extra-leaf result requires rational independence of nonzero target heights. [Catalogue](CONTENTS.md) · [Verification guide](docs/verification.md#lean-proofs).
+
 ## 28 November 2026 — Lean statement scope corrections
 
 The finite CUT test terminates for a supplied candidate. Searching for a valid tail semidecides existence. The rectangle theorem covers the logarithm of the count as both sides grow. The Oravcová–Soták classification uses four explicit loneliness-spectrum hypotheses. Zhang’s shifted-runner certificates attain the maximum for each specific configuration and give strict upper bounds on the global infimum for sizes 18–57. [CUT scope](results/cut-arithmetic-periodicity/GENERAL_LEAN.md) · [Rectangle scope](results/rectangle-partition-asymptotics/LEAN.md) · [Distance-graph hypotheses](results/oravcova-sotak/) · [Shifted-runner scope](results/shifted-lonely-runner-counterexamples/FORMALIZATION.md).
@@ -1559,7 +1563,7 @@ Four later proof packages targeted conjectures already present in the collection
 - [Charlton et al.’s distinct D’Arcais zeros question](results/darcais-distinct-right-half-plane-zeros/): Infinitely many distinct right-half-plane zero values via scaled entire limits, with the inverse-index scale on a positive-density family. Prior non-Hurwitz theorem credited.
 - [Fan–Tringali’s power-monoid length-set conjecture](results/fan-tringali-power-monoid-lengths/): Proof in the full original monoid scope. In the reduced setting, graph maximal cliques also permit arbitrary multiplicities of prescribed lengths.
 - [Burstein’s A218225 enumeration conjecture](results/burstein-a218225-enumeration/): Both previously unresolved avoidance classes have the same maximum-insertion tree and the recorded algebraic generating function. The earlier first class is credited.
-- [Sokal’s Apéry moment threshold](results/sokal-apery-moment-threshold/): Proof of the previously unresolved excluded interval, completing the classical threshold with the earlier positive result. The Hamburger exception at one quarter and a positive alternative proof are included.
+- [Sokal’s Apéry moment threshold](results/sokal-apery-moment-threshold/): The excluded interval combines with the earlier positive result to give the classical threshold. See the 28 November 2026 entry above for the earlier proof of the excluded interval. The Hamburger exception at one quarter and a positive alternative proof are included.
 
 The 2026-11-25 Lean checkpoint verifies the moment continuation, the lower-endpoint obstruction, and exact Hankel exclusions near zero and one quarter. [Scope](results/sokal-apery-moment-threshold/FORMALIZATION.md) · [Receipt](results/sokal-apery-moment-threshold/verification/receipt.json).
 - [Gessel–Zhuang’s pinnacle-set gamma-positivity conjecture](https://github.com/1337isnot1337/solved-conjectures/tree/44dd10073032d24897d2938328eb82e1a9a1a992/results/gessel-zhuang-pinnacle-gamma/): Proof for every fixed pinnacle set by real-rooted height-path refinements. Gives Conjecture 7.2 by summation; Conjecture 7.1 is separate.
