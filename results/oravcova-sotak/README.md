@@ -1,4 +1,4 @@
-# Oravcová–Soták conjecture for five to eight distances
+# Oravcová–Soták conjecture for five to eight distances under the spectrum classifications
 
 [Catalogue](../../CONTENTS.md) · [Proof](PROOF.md) · [Certificates](certificates.json) · [Exact checks](verify.py) · [Issue #109](https://github.com/1337isnot1337/solved-conjectures/issues/109)
 
@@ -16,7 +16,7 @@ Primary source: J. Oravcová and R. Soták, *On a problem concerning integer dis
 
 ## Result
 
-For a set $D$ of positive integers, the distance graph $G(D)$ on $\mathbb Z$ joins $m$ and $n$ when $`|m-n|\in D`$. Its chromatic number is at most $`|D|+1`$. For $`k=|D|\in\{5,6,7,8\}`$ and $\gcd D=1$, the chromatic number equals $k+1$ exactly in the following cases:
+For a set $D$ of positive integers, the distance graph $G(D)$ on $\mathbb Z$ joins $m$ and $n$ when $`|m-n|\in D`$. Its chromatic number is at most $`|D|+1`$. Assume the four loneliness-spectrum classifications `R5` through `R8` above. For $`k=|D|\in\{5,6,7,8\}`$ and $\gcd D=1$, the chromatic number equals $k+1$ exactly in the following cases:
 
 ```math
 D=\{1,2,\ldots,k-1,ks\}\ (s\ge1),\qquad \{1,2,3,5,8\},\ \{1,4,5,6,7\}\ (k=5),\qquad \{1,2,3,4,5,7,12\}\ (k=7).

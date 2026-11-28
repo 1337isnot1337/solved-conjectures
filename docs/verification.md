@@ -1222,6 +1222,8 @@ Run `python3 results/babai-spectrum-paths/verify.py` with assertions enabled. Th
 
 ## Lean proofs
 
+When reviewing a Lean verification claim, compare the source question with the actual statement and definitions of the exported theorem. Check what it quantifies over, which hypotheses remain, and what the conclusion implies. For an explicit formula, inspect the comparison expression as well as the proved limit. A witness defined by the original extremum satisfies a ratio-one check by reflexivity. For an algorithm, check the required inputs and the scope of termination. Kernel replay verifies the proposition that was formalized, so report any remaining source interpretation or independent formula requirement alongside the receipt.
+
 ```bash
 bash scripts/verify_lean.sh
 ```
