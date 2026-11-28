@@ -1,0 +1,176 @@
+{
+  "schema": "target-complete-closure-verification-v1",
+  "root": "Conjectures.WaringGapSymmetry",
+  "project_modules": [
+    "Conjectures.WaringGapSymmetry",
+    "Conjectures.WaringGapSymmetryBridge",
+    "Conjectures.WaringGapSymmetryCore",
+    "Conjectures.WaringGapSymmetryInjective",
+    "Conjectures.WaringGapSymmetryLift",
+    "Conjectures.WaringGapSymmetryMonoid",
+    "Conjectures.WaringGapSymmetryResidues"
+  ],
+  "required_endpoints": [
+    "WaringGapSymmetryCore.exact_monoid64",
+    "WaringGapSymmetryCore.exact_monoid128",
+    "WaringGapSymmetryCore.stable_iff",
+    "WaringGapSymmetryCore.gap_bit_correct",
+    "WaringGapSymmetryCore.benfield_lippard_64",
+    "WaringGapSymmetryCore.benfield_lippard_128",
+    "WaringGapSymmetryCore.not_conjecture10_1",
+    "WaringGapSymmetryCore.not_reflection_conjecture",
+    "WaringGapSymmetryCore.stabilized_matches",
+    "WaringGapSymmetryCore.uniformly_stabilizes_of_cofinite",
+    "WaringGapSymmetryCore.uniformly_stabilized_counterexample",
+    "WaringGapSymmetryCore.stableList_nodup",
+    "WaringGapSymmetryCore.stableList_mem",
+    "WaringGapSymmetryCore.stableList_length",
+    "WaringGapSymmetryCore.stable_list_counterexample64",
+    "WaringGapSymmetryCore.stable_list_counterexample128"
+  ],
+  "source_sha256": {
+    "lean/Conjectures/WaringGapSymmetry.lean": "7e04c2ceaf504323afd04d1f49974391429577faade4ac3429f1f79019067e7b",
+    "lean/Conjectures/WaringGapSymmetryBridge.lean": "0793b58568050a721b0b09fb10f73e1623192642deb2e460c1aba896d28c3562",
+    "lean/Conjectures/WaringGapSymmetryCore.lean": "473eb47df7e303ccf714870856bb04e791d9cdc46227aeb4bd8d4b9a5ea0d549",
+    "lean/Conjectures/WaringGapSymmetryInjective.lean": "0c8283bcf6355a0c38318382204f67049d12d0daca1b7e001a2421edd77dcf11",
+    "lean/Conjectures/WaringGapSymmetryLift.lean": "6d96d01d358998e43ffc14cbae9a6fab66dbcdb00c63fcb98153b5f750d94943",
+    "lean/Conjectures/WaringGapSymmetryMonoid.lean": "4780da249d184fecbd3b7375c0ef7c269b512077b643cda633c3f615dff9789b",
+    "lean/Conjectures/WaringGapSymmetryResidues.lean": "47b304875febf3983b95ebcce41893a989e912e459ebb5e559b7a633244d1b06"
+  },
+  "input_sha256": {
+    "lean/Conjectures/WaringGapSymmetry.lean": "7e04c2ceaf504323afd04d1f49974391429577faade4ac3429f1f79019067e7b",
+    "lean/Conjectures/WaringGapSymmetryBridge.lean": "0793b58568050a721b0b09fb10f73e1623192642deb2e460c1aba896d28c3562",
+    "lean/Conjectures/WaringGapSymmetryCore.lean": "473eb47df7e303ccf714870856bb04e791d9cdc46227aeb4bd8d4b9a5ea0d549",
+    "lean/Conjectures/WaringGapSymmetryInjective.lean": "0c8283bcf6355a0c38318382204f67049d12d0daca1b7e001a2421edd77dcf11",
+    "lean/Conjectures/WaringGapSymmetryLift.lean": "6d96d01d358998e43ffc14cbae9a6fab66dbcdb00c63fcb98153b5f750d94943",
+    "lean/Conjectures/WaringGapSymmetryMonoid.lean": "4780da249d184fecbd3b7375c0ef7c269b512077b643cda633c3f615dff9789b",
+    "lean/Conjectures/WaringGapSymmetryResidues.lean": "47b304875febf3983b95ebcce41893a989e912e459ebb5e559b7a633244d1b06",
+    "lean/lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "scripts/audit_lean_all_owned.py": "53c289baad523164bbef5561910fcdc44bc40efba2b8efe8e7212c30db3a663f",
+    "scripts/replay_lean.py": "ca27aa5f65ad92200842b797e39abf218b19403ae1f83996f7dc4b4d96970e85"
+  },
+  "commands": [
+    {
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Conjectures/WaringGapSymmetryCore.olean",
+        "Conjectures/WaringGapSymmetryCore.lean"
+      ],
+      "exit_code": 0,
+      "log": "WaringGapSymmetryCore.compile.log"
+    },
+    {
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Conjectures/WaringGapSymmetryBridge.olean",
+        "Conjectures/WaringGapSymmetryBridge.lean"
+      ],
+      "exit_code": 0,
+      "log": "WaringGapSymmetryBridge.compile.log"
+    },
+    {
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Conjectures/WaringGapSymmetryInjective.olean",
+        "Conjectures/WaringGapSymmetryInjective.lean"
+      ],
+      "exit_code": 0,
+      "log": "WaringGapSymmetryInjective.compile.log"
+    },
+    {
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Conjectures/WaringGapSymmetryResidues.olean",
+        "Conjectures/WaringGapSymmetryResidues.lean"
+      ],
+      "exit_code": 0,
+      "log": "WaringGapSymmetryResidues.compile.log"
+    },
+    {
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Conjectures/WaringGapSymmetryLift.olean",
+        "Conjectures/WaringGapSymmetryLift.lean"
+      ],
+      "exit_code": 0,
+      "log": "WaringGapSymmetryLift.compile.log"
+    },
+    {
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Conjectures/WaringGapSymmetryMonoid.olean",
+        "Conjectures/WaringGapSymmetryMonoid.lean"
+      ],
+      "exit_code": 0,
+      "log": "WaringGapSymmetryMonoid.compile.log"
+    },
+    {
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        ".lake/build/lib/lean/Conjectures/WaringGapSymmetry.olean",
+        "Conjectures/WaringGapSymmetry.lean"
+      ],
+      "exit_code": 0,
+      "log": "WaringGapSymmetry.compile.log"
+    },
+    {
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "../results/benfield-lippard-waring-gap-symmetry/verification/UniformStabilizationAudit.lean"
+      ],
+      "exit_code": 0,
+      "log": "audit.log"
+    },
+    {
+      "command": [
+        "python3",
+        "../scripts/replay_lean.py",
+        "--root",
+        "Conjectures.WaringGapSymmetry",
+        "--per-module"
+      ],
+      "exit_code": 0,
+      "log": "replay.log"
+    }
+  ],
+  "all_owned_audit": {
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "declarations": 344,
+    "modules": 7,
+    "private_declarations": 115,
+    "raw_declarations": 344,
+    "required": 16,
+    "tag": "passed",
+    "theorems": 257
+  },
+  "lean_toolchain": "leanprover/lean4:v4.35.0",
+  "full_repository_gate": "not run by this core-only target audit",
+  "status": "PASS"
+}

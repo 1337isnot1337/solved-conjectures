@@ -6,4 +6,4 @@ This proves the intended exponential bound in [Conjecture 3.2 of Cioba–Savvas]
 
 [Proof](PROOF.md) · [Audit and priority search](AUDIT.md) · [Exact regression](verify.py) · [Lean formalization](FORMALIZATION.md) · [Receipt](verification/receipt.json) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/905)
 
-**Verification:** Complete written proof with a separate mathematical audit, exact finite regression, and complete four-module Lean 4 formalization passing strict compilation, all-owned axiom audit, and stock-kernel replay. Not externally refereed.
+**Verification.** The four-module Lean proof checks the universal degree inequality and the extended-natural infimum bounds. The finite-valued formulation uses the published existence of a winning graph. The identification of local and global shutout numbers also uses the source paper. The scoped strict build, axiom audit, and kernel replay passed. [Lean scope](FORMALIZATION.md)
