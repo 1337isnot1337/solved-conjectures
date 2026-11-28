@@ -4,4 +4,4 @@ The exact target is [Gravgaard–Lee, arXiv:2506.12513v2, Conjecture 2.6](https:
 
 Two independently derived proofs were cross-audited. The first uses directed gaps with equality allowed in one bridge inequality; its endpoint step excludes all finite tails. It credits Moreira's earlier oriented gap technique in its exact scope. The second uses a linked interval refinement and each time explicitly repairs a possible zero tail. Both establish the ordinary half-open interval, not just its closure or density.
 
-No Lean verification, external review or absolute priority claim is made.
+The later [Lean scope and verification record](FORMALIZATION.md) documents the checked statements. This review is internal.

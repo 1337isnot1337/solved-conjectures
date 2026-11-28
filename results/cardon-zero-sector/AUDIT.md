@@ -6,4 +6,4 @@ Re-read the original preprint page 10, including Question 6.1, and the definitio
 
 Source: Cardon–Forgács–Piotrowski–Sorensen–White, *On zero-sector reducing operators*, [arXiv:1802.02641](https://arxiv.org/abs/1802.02641), Question 6.1.
 
-Research provenance: [original proof](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/rh-transfer/cardon-forgacs-piotrowski-sorensen-white.md), original blob `3a23ebc658b74a55e3df467522164c2cde3d616b`; [issue #136](https://github.com/1337isnot1337/solved-conjectures/issues/136). Earlier review receipts remain in the source note or companion audit. No Lean verification or external referee acceptance is asserted.
+Research provenance: [original proof](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/rh-transfer/cardon-forgacs-piotrowski-sorensen-white.md), original blob `3a23ebc658b74a55e3df467522164c2cde3d616b`; [issue #136](https://github.com/1337isnot1337/solved-conjectures/issues/136). Earlier review receipts remain in the source note or companion audit. The later [Lean verification record](LEAN.md) gives the checked scope. The reviews here are internal.

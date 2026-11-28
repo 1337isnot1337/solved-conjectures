@@ -1,8 +1,8 @@
-# Chromatic symmetric functions: a non-spider counterexample to Li's coefficient-sign prediction
+# Li's connected-partition-count prediction for non-spider trees
 
 [Collection](../../README.md) · [Catalogue](../../CONTENTS.md) · [Verification](../../docs/verification.md) · [Lean status](../../docs/lean-status.md)
 
-**Status:** main counterexample conclusions verified in Lean and registered. The complete 44-module source, literal-statement, owned and raw-proof-occurrence audits, and stock-kernel checks have passed with authenticated artifacts. The note remains unrefereed, and apparent novelty in the *non-spider* class remains subject to independent literature review.
+**Status:** main counterexample conclusions verified in Lean and registered. The complete 44-module source, literal-statement, owned and raw-proof-occurrence audits, and stock-kernel checks have passed with authenticated artifacts. The note remains unrefereed. [Earlier sign witness and the separate count result](NOVELTY.md#correction-to-the-sign-priority-28-november-2026).
 
 A tree on 31 vertices with maximum degree 4 has all 6,842 connected partition types and satisfies
 
@@ -76,4 +76,4 @@ The Lean proofs use leaf elimination, exact interpolation, graph-component certi
 
 **Do not claim that Li's Problems 4.6 and 4.9 had no counterexamples at all.** Older spider examples already falsify the unrestricted coefficient-sign assertion; older arbitrarily vertex-decomposable examples also contradict the one-degree-four-vertex expectation. The contribution here is an explicit **non-spider, non-caterpillar** 31-vertex counterexample with exact coefficient `+29` and eight connected triple-plus-pairs partitions.
 
-No prior explicit non-spider example answering Li's sign question was located in the literature search described in [`NOVELTY.md`](NOVELTY.md), as of 17 November 2026. This negative search is *not* proof of first discovery or independent peer review. For Li's exact wording, cite [Section 4, Problems 4.6 and 4.9](https://arxiv.org/pdf/2503.09484v2).
+Tang, Wang and Wang’s earlier non-spider CPET caterpillar gives a positive sign with coefficient $+5$. The 31-vertex result addresses the separate non-spider count and leaf-neighbor assertions. [Earlier witness and coefficient calculation](NOVELTY.md#correction-to-the-sign-priority-28-november-2026). For Li's exact wording, cite [Section 4, Problems 4.6 and 4.9](https://arxiv.org/pdf/2503.09484v2).

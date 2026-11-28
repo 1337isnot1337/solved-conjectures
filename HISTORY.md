@@ -4,6 +4,10 @@
 
 An explicit smooth periodic counterexample to Steinerberger’s one-sided delay rigidity conjecture is published as an unranked later derivation. The independent review found the proof correct but also found that Garzón–Madrid’s Theorem 1.6(2) ([arXiv:2610.24953](https://arxiv.org/abs/2610.24953), 18 October 2026), combined with the source’s own §3.1 derivation, already refutes the conjecture. The entry is not counted as a new resolution. [Landing page](results/steinerberger-one-sided-delay-rigidity/) · [Review](results/steinerberger-one-sided-delay-rigidity/REVIEW.md)
 
+## 28 November 2026 — Published statement audit
+
+The Lyapunov positivity conjecture follows negatively from Jin, Li, Hara and Chen’s earlier majorization construction. The separate direct rational proof is retained as an unranked supplement. The audit also records exact domains, missing hypotheses, corrected source equations, and the current scope of the Wild-number result. [Statement audit](docs/verification/published-statement-audit-2026-11-28.md) · [Lyapunov derivation](results/han-sabag-kostina-hassibi/PRIOR-CONSEQUENCE.md).
+
 ## 28 November 2026 — Uniform Waring-gap symmetry verification
 
 Lean now verifies the Waring-gap symmetry counterexamples at exponents 64 and 128 with one stabilization cutoff for each entire gap set. The proof uses the published fixed-length Waring formalization and restores the complete verification badge. [Proof scope](results/benfield-lippard-waring-gap-symmetry/LEAN.md) · [Verification receipt](results/benfield-lippard-waring-gap-symmetry/verification/source-symmetry-receipt.json).
@@ -486,7 +490,7 @@ Lean verifies all six arrays of Conjecture 4.1 for every integer parameter `m �
 
 ## 2026-11-26 — Chandran–Di Stefano–Haritha–Thomas–Tuite general-position conjecture
 
-Both general-position assertions of Conjecture 9.3 are true. A matching that avoids a prescribed vertex in each critical block and a nearest-unused ordering give the stronger mixed sum bound. [Proof](results/general-position-nordhaus-gaddum/PROOF.md) · [Scope and audit](results/general-position-nordhaus-gaddum/AUDIT.md) · [Issue #851](https://github.com/1337isnot1337/solved-conjectures/issues/851).
+Both general-position assertions of Conjecture 9.3 are true. A matching that avoids a prescribed vertex in each critical block and a nearest-unused ordering give the intermediate mixed sum bound. [Proof](results/general-position-nordhaus-gaddum/PROOF.md) · [Scope and audit](results/general-position-nordhaus-gaddum/AUDIT.md) · [Issue #851](https://github.com/1337isnot1337/solved-conjectures/issues/851).
 
 ## 2026-11-26 — Brown–Cameron’s independence-root sector and stability problems
 
