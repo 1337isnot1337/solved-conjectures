@@ -54,7 +54,7 @@ Embed $`\omega_{\omega+1}`$ as a set $`X`$ of branches of $`2^{<\mu}`$; every le
 
 **Remark.** No colouring of the form $`c(x,y)=H(x\wedge y)`$ works, where $`H`$ is a function on tree nodes.
 
-1. Triangles have meets $`s\subsetneq t`$, both of which receive colour $`H`$-value of a pair. So the set $`N=H^{-1}(\omega\setminus\{0\})`$ must be a countable union of antichains.
+1. The three pairs of a triangle have meets $`s,s,t`$ with $`s\subsetneq t`$, so their colours are $`H(s),H(s),H(t)`$. Hence each nonzero colour class of $`H`$ is an antichain, and $`N=H^{-1}(\omega\setminus\{0\})`$ is a countable union of antichains.
 2. Then every branch meets $`N`$ in a countable set. When $`\mu=\omega_1`$, that set lies below some level $`\beta_y<\omega_1`$. In general it lies below some level $`\beta_y<\mu`$, since countable sets are bounded in a regular uncountable $`\mu`$.
 3. Pigeonhole over the pairs $`(\beta_y,\ y\restriction\beta_y)`$, of which there are at most $`\mu\cdot\theta<\aleph_{\omega+1}`$, gives $`\aleph_{\omega+1}`$ branches with the same $`\beta`$ that all pass through one node at level $`\beta`$.
 4. Any two of these branches meet at height at least $`\beta`$, so outside $`N`$. That is a colour-0 homogeneous set of size $`\aleph_{\omega+1}`$.
