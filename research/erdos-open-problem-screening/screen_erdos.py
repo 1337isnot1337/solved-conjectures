@@ -16,6 +16,12 @@ Usage (run from anywhere inside a clone of solved-conjectures with `gh` logged i
 directory, one request at a time with a pause. The statement text belongs to
 erdosproblems.com, so it is not committed here.
 
+`formal --repo <clone of google-deepmind/formal-conjectures>` rewrites
+formal_status.tsv: for every problem with a Lean file there, which formalized
+statements are tagged `research open` and which `research solved`. That repository
+records many 2026 resolutions that the status database still lists as open, so
+`tables` excludes a problem whose file has no open statement left.
+
 Needs Python 3.9+, PyYAML, git and the GitHub CLI.
 """
 import argparse
@@ -32,14 +38,15 @@ import urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__))
 YAML_URL = 'https://raw.githubusercontent.com/teorth/erdosproblems/main/data/problems.yaml'
 LINK = r'erdosproblems\.com/(?:latex/|forum/thread/|forum/discuss/)?(\d+)'
+SELF_DIR = 'research/erdos-open-problem-screening/'
 GREP_LINK = r'erdosproblems\.com/(latex/|forum/thread/|forum/discuss/)?[0-9]+'  # same, as a POSIX ERE
 UA = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) research-script'}
 # Verdicts that take a problem off the candidate list.
 BLOCKING = {'claimed-elsewhere', 'resolved-elsewhere', 'in-progress', 'hard', 'ruled-out'}
 
 
-def run(cmd):
-    return subprocess.run(cmd, capture_output=True, text=True, check=True).stdout
+def run(cmd, cwd=None):
+    return subprocess.run(cmd, capture_output=True, text=True, check=True, cwd=cwd).stdout
 
 
 def load_status():
@@ -51,16 +58,20 @@ def load_status():
 def repo_links():
     """number -> set of 'branch:top-level location' that link the problem."""
     out = collections.defaultdict(set)
-    run(['git', 'fetch', 'origin', '--quiet'])
+    # Search from the repository root: inside a subdirectory `git grep -- .` covers only that subdirectory.
+    top_dir = run(['git', 'rev-parse', '--show-toplevel'], cwd=HERE).strip()
+    run(['git', 'fetch', 'origin', '--quiet'], cwd=top_dir)
     for branch in ('main', 'research'):
         try:
-            hits = run(['git', 'grep', '-oE', GREP_LINK, f'origin/{branch}', '--', '.'])
+            hits = run(['git', 'grep', '-oE', GREP_LINK, f'origin/{branch}', '--', '.'], cwd=top_dir)
         except subprocess.CalledProcessError:
             continue
         for line in hits.splitlines():
             m = re.match(r'origin/[^:]+:(.*?):.*?(\d+)$', line)
             if not m:
                 continue
+            if m.group(1).startswith(SELF_DIR):
+                continue  # this directory's own tables link every open problem
             parts = m.group(1).split('/')
             top = '/'.join(parts[:2]) if parts[0] in ('research', 'results', 'docs', 'work') and len(parts) > 1 else parts[0]
             out[int(m.group(2))].add(f'{branch}:{top}')
@@ -95,9 +106,49 @@ def load_verdicts():
     return out
 
 
+def load_formal():
+    """number -> (open statement names, solved statement names) from formal_status.tsv."""
+    out = {}
+    path = os.path.join(HERE, 'formal_status.tsv')
+    if not os.path.exists(path):
+        return out
+    for i, line in enumerate(open(path, encoding='utf8')):
+        cols = line.rstrip('\n').split('\t')
+        if i == 0 or len(cols) < 3:
+            continue
+        out[int(cols[0])] = ([x for x in cols[1].split(' ') if x], [x for x in cols[2].split(' ') if x])
+    return out
+
+
+def formal(args):
+    root = os.path.join(os.path.expanduser(args.repo), 'FormalConjectures', 'ErdosProblems')
+    pat = re.compile(r'@\[category\s+([^\],]*?)(?:,[^\]]*)?\]\s*(?:theorem|lemma)\s+([\w.\']+)', re.S)
+    rows = []
+    for name in os.listdir(root):
+        m = re.fullmatch(r'(\d+)\.lean', name)
+        if not m:
+            continue
+        text = open(os.path.join(root, name), encoding='utf8').read()
+        opened, solved = [], []
+        for cat, thm in pat.findall(text):
+            cat = ' '.join(cat.split())
+            if cat.startswith('research open'):
+                opened.append(thm)
+            elif cat.startswith('research solved'):
+                solved.append(thm)
+        rows.append((int(m.group(1)), opened, solved))
+    rows.sort()
+    with open(os.path.join(HERE, 'formal_status.tsv'), 'w', encoding='utf8') as fh:
+        fh.write('number\topen_statements\tsolved_statements\n')
+        for n, opened, solved in rows:
+            fh.write(f"{n}\t{' '.join(opened)}\t{' '.join(solved)}\n")
+    print(f'{len(rows)} problem files; {sum(1 for r in rows if not r[1])} with no open statement')
+
+
 def tables(_args):
     status = load_status()
     repo, issues, verdicts = repo_links(), issue_links(), load_verdicts()
+    formal_status = load_formal()
     cand, excl = [], []
     for p in status:
         n = int(p['number'])
@@ -113,6 +164,12 @@ def tables(_args):
             locs = sorted(repo[n])
             reasons.append('linked in ' + ', '.join(locs[:4]) + (' ...' if len(locs) > 4 else ''))
         notes = []
+        if n in formal_status:
+            opened, solved = formal_status[n]
+            if not opened and solved:
+                reasons.append('formal-conjectures tags every formalized statement solved: ' + ', '.join(solved[:4]))
+            elif opened:
+                notes.append('open in formal-conjectures: ' + ', '.join(opened[:6]))
         for date, verdict, note in verdicts.get(n, []):
             if verdict in BLOCKING:
                 reasons.append(f'{verdict} ({date}): {note}')
@@ -172,6 +229,9 @@ def main():
     st.add_argument('--out', default='~/erdos-open-problems/statements')
     st.add_argument('--pause', type=float, default=1.5)
     st.set_defaults(func=statements)
+    fm = sub.add_parser('formal')
+    fm.add_argument('--repo', required=True, help='path to a clone of google-deepmind/formal-conjectures')
+    fm.set_defaults(func=formal)
     args = ap.parse_args()
     args.func(args)
 

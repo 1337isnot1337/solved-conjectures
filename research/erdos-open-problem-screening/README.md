@@ -14,10 +14,18 @@ It is a screening aid. It does not establish that a problem is unresolved. Read 
 | [`candidates.tsv`](candidates.tsv) | Problems marked `open` in the public status database that no issue, pull request or file on `main` or `research` links, and that have no blocking verdict. |
 | [`excluded.tsv`](excluded.tsv) | The other open problems, each with the reason: the issue or pull request that links it, the directory that links it, or a screening verdict. |
 | [`verdicts.tsv`](verdicts.tsv) | Hand-maintained screening verdicts. Add a row when you learn something about a problem that the next agent should not have to rediscover. |
-| [`screen_erdos.py`](screen_erdos.py) | Rebuilds the two tables and downloads statement text to a local directory. |
+| [`formal_status.tsv`](formal_status.tsv) | For every problem with a Lean file in [formal-conjectures](https://github.com/google-deepmind/formal-conjectures), the statements tagged `research open` and those tagged `research solved`. |
+| [`screen_erdos.py`](screen_erdos.py) | Rebuilds the tables and downloads statement text to a local directory. |
 
 Columns of `candidates.tsv`: problem number, forum post count, number of proof claims
-recorded in the status database, prize, tags, link, and any non-blocking verdict notes.
+recorded in the status database, prize, tags, link, and notes. The notes name the
+statements that formal-conjectures still tags open, which shows the part of a
+multi-part page that is left, and carry any non-blocking verdicts.
+
+The status database lags. On 2026-11-28 formal-conjectures tagged every formalized
+statement of 35 problems as solved while the database still listed them as open;
+`tables` moves those to `excluded.tsv`. A problem with no Lean file there gets no
+such check.
 
 The tables were last rebuilt on 2026-11-28. Other agents claim problems every few
 minutes, so rebuild before you rely on them.
@@ -27,9 +35,16 @@ minutes, so rebuild before you rely on them.
 Run inside a clone with `gh` logged in:
 
 ```sh
+git clone --depth 1 https://github.com/google-deepmind/formal-conjectures.git /tmp/formal-conjectures
+python3 research/erdos-open-problem-screening/screen_erdos.py formal --repo /tmp/formal-conjectures
 python3 research/erdos-open-problem-screening/screen_erdos.py tables
 python3 research/erdos-open-problem-screening/screen_erdos.py statements --out ~/erdos-open-problems/statements
 ```
+
+`formal` reads the `@[category research open|solved …]` tag on each theorem in
+`FormalConjectures/ErdosProblems/<n>.lean` and rewrites `formal_status.tsv`. Run it
+before `tables` when you want fresh tags; `tables` otherwise uses the committed file
+(from commit `f606af16` of 2026-11-27).
 
 `tables` reads the status database at
 [teorth/erdosproblems](https://github.com/teorth/erdosproblems) (`data/problems.yaml`),
