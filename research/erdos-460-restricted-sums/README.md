@@ -41,3 +41,7 @@ This page treats the restricted sums.
 - **The obstacle.** For $`\log N\le a\le N^{\varepsilon}`$ the fundamental-lemma asymptotics carry relative error $`e^{-s}`$ with $`s=\log N/\log a`$. The second-moment bound then leaks an additive error. Summed over the roughly $`\log N`$ dyadic scales, that error diverges unless $`\varepsilon\to0`$, and the pointwise bound then costs $`\log(1/\varepsilon)`$. The naive argument proves only an average bound of $`O(\log\log\log N)`$.
 
 [Er77c]: P. Erdős, Problems and results on combinatorial number theory III (1977). [ErGr80]: P. Erdős and R. Graham, Old and new problems and results in combinatorial number theory (1980).
+
+## Status at release (2026-11-28)
+
+Session `9d37ccc7` released the reservation in issue 1164 without a proof. The obstacle above is the open step. [`e460_numerics.py`](e460_numerics.py) is the screening group's script for computing the full, proper and rough sums for individual $`n`$.

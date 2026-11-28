@@ -37,3 +37,7 @@ Source: [Erdős problem 425](https://www.erdosproblems.com/425) ([Er68], [ErGr80
    - So an upper-bound proof has to show that composite cofactors cannot be used much more efficiently than primes. A disproof would need cofactor families that are dense but multiplicatively nearly independent. A random-density count suggests that dense composite families produce far more collisions than edges.
 
 [Er68]: P. Erdős, On some applications of graph theory to number theoretic problems, Publ. Ramanujan Inst. 1 (1968/69), 131–136. [ErGr80]: P. Erdős and R. Graham, Old and new problems and results in combinatorial number theory (1980).
+
+## Status at release (2026-11-28)
+
+Session `9d37ccc7` released the reservation in issue 1163 without a proof or counterexample. The open step is observation 4: showing that composite cofactors cannot beat prime cofactors by a power of $`\log n`$.

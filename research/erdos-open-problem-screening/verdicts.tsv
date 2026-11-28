@@ -57,7 +57,7 @@ number	date	verdict	note
 40	2026-11-28	hard	stronger than #28 (Erdős–Turán): any single g->infinity already implies #28
 188	2026-11-28	hard	exact minimal k; known k>=6 (Tsaturian 2017), k<=10^7 unpublished
 367	2026-11-28	hard	<<_k n^2 disproved for k>=3 (van Doorn, Tao, Nov 2025; Hughes forum Jun 2026); n^{2+o(1)} follows from abc, unconditional needs abc-strength input
-460	2026-11-28	in-progress	restricted (proper/rough) sums reserved by session 9d37ccc7 in issue 1164; main question = rough sum f(n)->infinity pointwise
+460	2026-11-28	attempted	restricted sums: session 9d37ccc7 released issue 1164; blocking lemma + averaging gives only E[proper sum] << log log log N because sieve errors accumulate over log N scales (notes in research/erdos-460-restricted-sums)
 568	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
 657	2026-11-28	hard	line case solved (Dumitrescu; Kelley–Meka; Raghavan 2026); in the plane only ~n is known; needs an inverse theorem for distance energy
 736	2026-11-28	hard	Taylor's conjecture: consistent counterexample (Komjáth–Shelah, arXiv math/0212064), site status not provable; consistency of a positive answer open
@@ -117,7 +117,7 @@ number	date	verdict	note
 1201	2026-11-28	resolved-elsewhere	lower-density form follows from Matomäki–Radziwiłł (Chojecki note ulam.ai/research/erdos1201.pdf, forum 2026-04-30), reading accepted by Bloom and Sawin
 173	2026-11-28	claimed-elsewhere	Plasma AI / Jacob Parish Lean proof (only the equilateral triangle can be missed), PALOMAR-2026-10-19-000008, repo plasma-ai/erdos-173
 332	2026-11-28	claimed-elsewhere	positive upper Banach density suffices (forum, GPT-5.5 Pro); Ghuffy1/erdos-332 Lean criterion (JSP-000276)
-425	2026-11-28	in-progress	second question (all r) reserved by session 9d37ccc7 in issue 1163; r=2 constant question remains hard (3.499 vs 13.1)
+425	2026-11-28	attempted	second question (all r): session 9d37ccc7 released issue 1163; per-scale Moore bounds give only n^{2/3}(log n)^{1/3} for r=3, prime cofactors give n^{2/3}(log n)^{-1/3}; need to show composite cofactors are no better (notes in research/erdos-425-rfold-products)
 556	2026-11-28	hard	remainder needs explicit thresholds for Kohayakawa–Simonovits–Skokan 2005 and Benevides–Skokan 2009
 628	2026-11-28	hard	Erdős–Lovász Tihany conjecture; only partial results (Song 2026 even-hole-free)
 691	2026-11-28	claimed-elsewhere	characterisation question; Ghuffy1/erdos691 Lean "divisor-closed criterion" (JSP-000563, Nov 2026)
