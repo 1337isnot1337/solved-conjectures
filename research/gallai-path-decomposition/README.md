@@ -1,0 +1,50 @@
+# Gallai’s path decomposition conjecture
+
+Tracking issue: [#1131](https://github.com/1337isnot1337/solved-conjectures/issues/1131).
+
+The target is the full [Erdős #583](https://www.erdosproblems.com/583): the edges of every finite connected simple graph on $`n`$ vertices partition into at most $`\lceil n/2\rceil`$ nonempty simple paths. Paths are edge-disjoint, not necessarily vertex-disjoint. This is neither Gallai's longest-path intersection question nor the resolved Erdős–Gallai linear cycle-and-edge decomposition problem. The [contemporary catalogue](https://mathworld.wolfram.com/GallaisPathDecompositionConjecture.html), [Chu–Fan–Zhou](https://doi.org/10.1016/j.disc.2025.114725), [Zhang–Liu–Hong](https://arxiv.org/html/2611.21673v1), [Lin–Yang](https://arxiv.org/abs/2610.37173), and [Kim, §7](https://arxiv.org/abs/2610.07840v2) distinguish known partial results from the unrestricted problem. The first two historic and modern names are recorded in #1131 and checked against both branch catalogues, issues and PRs.
+
+## Exact composition across the block-cut tree
+
+Let $`p(G)`$ denote minimum path count. Use the usual blocks of a connected graph, counting each bridge as a two-vertex block. The one-vertex graph has path count zero, and below assume at least one edge. For each block $`B`$ choose an arbitrary path decomposition $`\mathcal D_B`$. For an articulation vertex $`v`$ in $`B`$ let $`e_B(v)`$ be the number of paths of $`\mathcal D_B`$ ending at $`v`$. Set
+```math
+E_v=\sum_{B\ni v}e_B(v),\qquad m_v=\max_{B\ni v}e_B(v),\qquad
+J_v=\min\{\lfloor E_v/2\rfloor,\,E_v-m_v\}.
+```
+Then
+```math
+p(G)=\min_{\{\mathcal D_B\}}\left(\sum_B|\mathcal D_B|-\sum_vJ_v\right).
+```
+The minimum ranges over **joint** endpoint profiles within each block; marginals at different vertices of the same block cannot be optimized independently.
+
+At a fixed $`v`$, endpoint paths in different blocks may be paired. The complete multipartite graph on endpoint tokens, one part per block, has maximum matching size $`J_v`$. The two terms are immediate bounds. If the largest part has more than half the tokens, pair every token outside it with a distinct one inside. Otherwise pair across parts until attaining the floor of half: if a maximum matching leaves two or more unmatched in one part, every matched edge must meet that part, or it could be replaced by two matches to unmatched tokens. In that case this part necessarily has more than half of all tokens, a contradiction.
+
+Take these matchings simultaneously at all cut vertices, concatenating paired paths. To see that the result is a collection of simple paths, read any concatenation as a walk through the block-cut tree: crossing a join changes block, and two successive joins in the same local path are at distinct cut vertices. Therefore the walk has no immediate backtracking and cannot repeat a block or form a cycle. Two distinct visited blocks intersect, if at all, at a cut vertex whose unique block-cut-tree route is the length-two walk between those blocks. If both blocks use that vertex, it is exactly the join between them; neither local simple path uses it elsewhere. Thus there are no repeated graph vertices in a concatenation. Each match saves one path and edges still partition exactly.
+
+Conversely, restricting any global simple path to blocks cuts it into contiguous fragments: leaving and re-entering a block would have to revisit an articulation vertex by the block-cut tree property. The fragments yield local decompositions, and the actual joins form valid multipartite matchings at cut vertices, never exceeding $`J_v`$. This proves equality.
+
+Given finite tables of attainable joint profiles and minimum path counts for each block, the minimization can be done by a tree dynamic program. Root the block-cut tree. A block considers the local table and its child contributions, and sends a minimum cost for each possible endpoint count at its parent cut vertex. A cut vertex aggregates its child choices by keeping the sum and maximum of their endpoint counts as two integer state variables, then adds the parent count and subtracts $`J_v`$. The state variables are bounded by the degree of the cut vertex, so the work beyond the supplied local tables is polynomial. In particular bounded block order allows a polynomial exact algorithm by finite local enumeration, without making a claim about general polynomial-time computation of the path number.
+
+## Optimal splits for prescribed branches of a single articulation
+
+Suppose connected pieces $`G_i`$ meet only in one common vertex $`v`$ and are otherwise disjoint. Start with specified decompositions, with path counts $`p_i`$ and $`e_i`$ paths ending at $`v`$. If an internal path visits $`v`$ one may split it there, gaining two endpoint tokens at cost one path. The available split capacity is $`c_i=(d_{G_i}(v)-e_i)/2`$. Put $`P=\sum_i p_i`$, $`E=\sum_i e_i`$, and take $`j`$ with $`e_j=\max_i e_i`$. The best count obtainable by any such splits followed by cross-piece joins is
+```math
+P-\min\left\{\lfloor E/2\rfloor,\;E-e_j+\sum_{i\ne j}c_i\right\}.
+```
+In fact if $`s_i`$ splits are taken, $`S=\sum_i s_i`$, the saving from $`P`$ is
+```math
+\min\{\lfloor E/2\rfloor,\ E+S-\max_i(e_i+2s_i)\}.
+```
+This is at most the asserted value because the maximum includes $`e_j+2s_j`$. If $`e_j\le\lceil E/2\rceil`$ no splitting is needed. Otherwise take exactly $`\min(e_j-\lceil E/2\rceil,\sum_{i\ne j}c_i)`$ splits outside piece $`j`$. The final endpoint count in any other piece is at most $`E-e_j+2(e_j-\lceil E/2\rceil)\le e_j`$, so the maximum remains $`e_j`$ and the upper bound on savings is attained. This is an exact reassembly result for supplied decompositions, not an assertion that their starting local counts were optimal.
+
+## A rooted reduction for a minimum counterexample
+
+Let $`G_i`$ be the branches at an articulation vertex $`v`$, each including $`v`$. Suppose every branch admits a decomposition into $`p_i\le\lceil n_i/2\rceil`$ paths, where $`n_i=|V(G_i)|`$, with at least
+```math
+w_i=\max(0,\,2p_i-(n_i-1))
+```
+paths ending at $`v`$. Then $`G`$ satisfies the Gallai bound. Indeed $`w_i\le2`$; pair just these designated endpoint tokens across branches. If their total $`W\ge3`$, the largest part has size at most two, so the matching saves $`\lfloor W/2\rfloor`$; this is enough since $`2\sum_i p_i\le n-1+W`$. If $`W\le2`$ that last inequality already gives $`\sum_i p_i\le\lceil n/2\rceil`$.
+
+In a smallest counterexample an even-order branch with odd terminal degree automatically satisfies the rooted requirement by endpoint parity and minimality. An odd-order branch satisfies it if it has a decomposition of at most $`\lfloor n_i/2\rfloor`$ paths, or if it has even terminal degree and its one-leaf augmentation is strictly smaller than $`G`$. For the latter, attach a leaf at $`v`$ and apply minimality. The path containing the added edge is either that edge alone, yielding one unit of slack upon deletion, or leaves an endpoint at $`v`$ in the restriction. With even terminal degree this implies at least two endpoints. This identifies concrete articulation configurations that cannot occur in a smallest counterexample; it does not assert that all articulation configurations are excluded.
+
+Splitting a path and joining across an articulation are classical moves; see [Zhang–Liu–Hong, §2.1](https://arxiv.org/html/2611.21673v1) for recent sharp special-class reductions and the [external endpoint-budget program](https://github.com/xiaoyuyu6420/gallai-path-decomposition) for a different global invariant. No priority is asserted for the elementary moves. The full conjecture remains open.
