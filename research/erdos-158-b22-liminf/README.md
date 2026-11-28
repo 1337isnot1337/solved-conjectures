@@ -73,6 +73,8 @@ So a counterexample follows from an **extension lemma**: there are $`c>0`$ and $
 
 The ratio falls steadily. The local exponent $`\log(a_{4000}/a_{2000})/\log2\approx2.43`$ approaches the value $`5/2`$ predicted by a blocking heuristic. In that heuristic a candidate is blocked when one of its $`n`$ new sums is already saturated, which gives $`a_n\approx n^{5/2}(\log n)^{-1/2}`$. So the greedy sequence is not a counterexample.
 
+Two failed construction experiments are kept for reference. `multiet.py` takes unions of Erdős–Turán Sidon sets over a geometric sequence of primes. `padic.py` builds towers of $`2p^kt+(t^2 \bmod p^k)`$ blocks. Both produce many sums with three or more representations, for example 2666 such sums for 344 elements. This agrees with the random-extension heuristic above.
+
 ## Next steps
 
 1. Prove or refute the extension lemma. A refutation would not by itself settle #158, since a counterexample need not have block form.
