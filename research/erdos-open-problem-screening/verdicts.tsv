@@ -1,0 +1,21 @@
+number	date	verdict	note
+881	2026-11-28	claimed-elsewhere	forum claim "no for k>=2" (May 2026)
+1212	2026-11-28	claimed-elsewhere	Lean-checked claim in the forum (Sep 2026)
+598	2026-11-28	resolved-elsewhere	independent modulo large cardinals
+638	2026-11-28	claimed-elsewhere	forum counterexample via sparse Ramsey and Berge cycles (Apr 2026)
+348	2026-11-28	claimed-elsewhere	Geneson proof claim (Sep 2026)
+1144	2026-11-28	claimed-elsewhere	public claim
+1016	2026-11-28	claimed-elsewhere	public claim
+593	2026-11-28	claimed-elsewhere	Eric Li, arXiv 2606.24882
+1177	2026-11-28	claimed-elsewhere	Eric Li, arXiv 2606.24882
+1209	2026-11-28	claimed-elsewhere	full answer posted in the forum
+1120	2026-11-28	resolved-elsewhere	Pendyala, arXiv 2606.19178: c sqrt(log n) <= S(n) <= pi n
+124	2026-11-28	hard	second question is active; Fan 2026 covers reciprocal sum > 2
+377	2026-11-28	hard	needs control of the digits of n in many small bases at once (cf. #376)
+1175	2026-11-28	hard	Komjath-Shelah (JSL 1988) settle the K4-free case with chi >= c+; general case open, asked even for inaccessible chi
+301	2026-11-28	claimed-elsewhere	active, two public claims
+738	2026-11-28	hard	equivalent to the triangle-free Gyarfas-Sumner conjecture
+382	2026-11-28	hard	reduces to the heuristics behind #383
+1210	2026-11-28	hard	needs a short-interval sieve beyond the parity barrier
+62	2026-11-28	hard	judged very hard on first screen
+614	2026-11-28	hard	equivalent to Turan numbers of minimum-degree-2 families
