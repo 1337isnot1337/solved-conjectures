@@ -47,43 +47,6 @@ number	date	verdict	note
 970	2026-11-28	ruled-out	h(k) << k^2 proved, OpenAI Sep 2026 [OAI26a]; remainder is order-of-magnitude estimation
 687	2026-11-28	ruled-out	Y(x) = o(x^2) follows from OpenAI h(k) << k^2 [OAI26a]; remainder is estimation
 604	2026-11-28	hard	weak form proved by OpenAI [OAI26]; n/sqrt(log n) form is the pinned-distance problem
-1111	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
-805	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
-667	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
-1035	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
-576	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
-627	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
-643	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
-665	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
-1157	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
-1066	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
-1084	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
-668	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
-660	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
-831	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
-827	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
-669	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
-102	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
-1172	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
-1173	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
-1170	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
-592	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
-1203	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
-826	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
-452	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
-1184	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
-462	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
-385	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
-463	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
-413	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
-1093	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
-961	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
-929	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
-1094	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
-1109	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
-1101	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
-1108	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
-938	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
 33	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
 176	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
 345	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
@@ -240,3 +203,21 @@ number	date	verdict	note
 172	2026-11-28	resolved-elsewhere	yes (Hindman finite sums and products): OpenAI Math Release, Monochromatic finite sums and products in the positive integers (2026-09-23); https://github.com/openai/math/tree/main/preprints/Monochromatic-finite-sums-and-products-in-the-positive-integers-September-23-2026
 174	2026-11-28	resolved-elsewhere	Ramsey sets classified by a tensor criterion; Leader-Russell-Walters necessity disproved: OpenAI Math Release (2026-09-23); https://github.com/openai/math/tree/main/preprints/A-classification-of-finite-Euclidean-Ramsey-configurations-September-23-2026
 142	2026-11-28	hard	second part r_k(N)=o(N/log N) proved by OpenAI quasipolynomial AP bounds (2026-09-23, also Erdos #3); asymptotic formula part remains, Szemeredi-type
+1111	2026-11-28	resolved-elsewhere	false for (t,c)=(3,7): Liu and Meng, A disproof of the El-Zahar-Erdos conjecture, arXiv:2611.24735 (2026-11-18); proof checked line by line by a session 31900ac9 agent
+643	2026-11-28	resolved-elsewhere	yes: Huang-Ma-Yang arXiv:2609.37744 (t>=4, exact for large n) and L. Zhang arXiv:2610.34038 (t=3, f_3(n) <= C(n,2)); forum post by Adenwalla 2026-10-03
+665	2026-11-28	hard	Shrikhande-Singhi embedding: a yes needs projective planes of all orders with bounded gaps; a no needs non-existence of planes
+1157	2026-11-28	hard	the general Brown-Erdos-Sos problem for all (r,k,s); page calls it very difficult and general
+385	2026-11-28	hard	parity problem; Tao blog 2024-08-19 shows even RH-strength semiprime gaps fall short; computations to 1e12 find no bad n beyond 267680
+462	2026-11-28	hard	with primes included it follows from RH (Cramer prime gaps); composite-only reading needs a Cramer-type hypothesis per X. Zhang arXiv:2608.24930
+667	2026-11-28	hard	p=4 case is the exponent of the least independence number of girth-5 graphs (ho boon suan, forum 2026-04-18)
+1066	2026-11-28	ruled-out	estimation of lim g(n)/n; AI-assisted lower bounds 7/27 and 6/23 by Tomodovodoo (forum, July 2026) against upper bound 5/16
+1084	2026-11-28	ruled-out	estimate f_d(n); f_2 exact (Harborth), f_3 = 6n - Theta(n^{2/3}) (Bezdek-Reid); general d tied to kissing numbers
+452	2026-11-28	ruled-out	estimate; forum bounds x^{(1+eps)/loglog x} (Artekh, 2026-09-28) and x^{O(1/sqrt(loglog x))} (Sawin)
+1184	2026-11-28	hard	k-smooth numbers in intervals of length k=n^{1/alpha}; Hildebrand gives alpha <= 17/12, beyond needs new short-interval smooth-number input
+826	2026-11-28	hard	Lau arXiv:2604.15042 gives tau(n+k) << k^C; random model says exponent 1 is optimal, so the gap is the whole difficulty
+1203	2026-11-28	hard	needs large prime factors of integers in intervals of polylog length; Lau arXiv:2604.15042 Conjecture 2 is the matching conjecture
+1093	2026-11-28	hard	no progress beyond ELS tables; BitterLemma extended search to k<=160 (github bitterlemma/erdos-1093, 2026-08-17); Barreto conditional proof of part 2
+805	2026-11-28	hard	needs a loglog improvement of Alon-Sudakov's c(log n)^3/loglog n bound
+1172	2026-11-28	in-progress	session 31900ac9 set-theory agent until 16:30 CST (issue 1138)
+1170	2026-11-28	in-progress	session 31900ac9 set-theory agent until 16:30 CST (issue 1138)
+592	2026-11-28	in-progress	session 31900ac9 set-theory agent until 16:30 CST (issue 1138)
