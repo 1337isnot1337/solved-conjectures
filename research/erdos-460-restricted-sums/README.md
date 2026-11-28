@@ -17,7 +17,7 @@ This page treats the restricted sums.
 
 1. **Rough terms are always chosen.** A common prime factor of $`n-a`$ and $`n-a'`$ divides $`a-a'`$. So every $`a`$ with $`P^-(n-a)>a`$ is chosen. The rough sum is therefore Chojecki's
    ```math
-   f(n)=\sum_{a<n}\frac{\mathbf 1_{P^-(n-a)>a}}{a},
+   f(n)=\sum_{a\lt n}\frac{\mathbf 1_{P^-(n-a)>a}}{a},
    ```
    which diverges on average (problem page). Whether $`f(n)\to\infty`$ for every $`n`$ is the main open question.
 2. **Each prime is used once.** Each prime $`q`$ divides $`n-a`$ for at most one chosen $`a`$. Let $`a^*(q)`$ be the first chosen element congruent to $`n`$ modulo $`q`$.
