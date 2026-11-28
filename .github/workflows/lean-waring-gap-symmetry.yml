@@ -49,6 +49,8 @@ jobs:
           --require WaringGapSymmetryCore.not_conjecture10_1
           --require WaringGapSymmetryCore.not_reflection_conjecture
           --require WaringGapSymmetryCore.stabilized_matches
+          --require WaringGapSymmetryCore.uniformly_stabilizes_of_cofinite
+          --require WaringGapSymmetryCore.uniformly_stabilized_counterexample
           --require WaringGapSymmetryCore.stableList_nodup
           --require WaringGapSymmetryCore.stableList_mem
           --require WaringGapSymmetryCore.stableList_length

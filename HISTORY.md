@@ -1,5 +1,9 @@
 # History
 
+## 28 November 2026 — Statement audit follow-up
+
+The catalogue-wide pass records which mathematical statements and Lean endpoints were compared. The Waring symmetry proof now exports a uniform-cutoff theorem under the published cofiniteness premise. The symmetry and parity pages identify the exact pointwise Lean scope. The audit also corrects degree-bound hypotheses, verification labels and candidate scope. Alexandersson’s Fuss–Catalan entry is unranked and credits Ryan Halper’s earlier public proof. [Audit and corrections](docs/verification/statement-audit-20261128/README.md).
+
 ## 28 November 2026 — Public catalogue statement audit
 
 Reviewed all 231 indexed problem records and 71 linked supplemental claims at `eb42a664`. Corrections cover source and theorem hypotheses, the scope of counterexamples, priority wording and stale formalization summaries. In particular, eventual strict increase of the ordinarization count requires a positive ordinarization number, and the marked two-extra-leaf result requires rational independence of nonzero target heights. [Catalogue](CONTENTS.md) · [Verification guide](docs/verification.md#lean-proofs).
