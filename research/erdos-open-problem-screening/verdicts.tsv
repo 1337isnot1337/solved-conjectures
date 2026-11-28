@@ -227,3 +227,5 @@ number	date	verdict	note
 244	2026-11-28	hard	Romanoff second-moment method needs the residues of floor(C^k) mod small primes for every real C>1 (e.g. C=3/2, Mahler-type); proved only for integer C
 1056	2026-11-28	hard	forum: explicit witnesses for k<=14 (OEIS A060427) and an infinite family for four equal factorials (Lean); arbitrary k open
 1101	2026-11-28	claimed-elsewhere	Q2 (u_n <= e^{o(n)}) answered by Peter Li with GPT-5.5 Pro, forum 27 Apr 2026, u_n = exp((1+o(1))sqrt n), proof rechecked in issue 1149; Q1 (polynomial growth) open and contains the squarefree-gap constant problem (Jiang arXiv 2609.09221)
+551	2026-11-28	resolved-elsewhere	R(C_k,K_n)=(k-1)(n-1)+1 for all k>=n>=3 except (3,3): OpenAI Math Release, Cycle-clique Ramsey numbers (2026-09-25), abstract states the EFRS conjecture; https://github.com/openai/math/tree/main/preprints/Cycle-clique-Ramsey-numbers-September-25-2026
+458	2026-11-28	hard	Erdos-Graham say it needs Legendre-strength gaps p_{k+1}-p_k < p_k^{1/2}; RH (Alpoge) gives only sqrt(p) log p
