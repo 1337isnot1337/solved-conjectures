@@ -112,12 +112,12 @@ number	date	verdict	note
 782	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
 928	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
 1004	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
-137	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
-271	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
-408	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
-475	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
-588	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
-663	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
+137	2026-11-28	hard	k=3 contains Erdős–Mollin–Walsh (three consecutive powerful numbers); only abc-conditional finiteness known (forum Jun 2026: Hughes, Bloom, Sawin)
+271	2026-11-28	ruled-out	not a yes/no question (explicit form and growth of Stanley sequences); Sothanaphan arXiv:2512.11983 numerics
+408	2026-11-28	hard	known only under a form of Elliott–Halberstam (EGPS90); needs level of distribution above 1/2 for p-1
+475	2026-11-28	ruled-out	settled for all sufficiently large p (Bedert–Kravitz, Costa–Della Fiore, Pham–Sauermann arXiv:2602.15797, Müyesser–Pokrovskiy); small p is a finite check with no effective threshold
+588	2026-11-28	hard	k=4 is the $100 problem #101; no upper bound beyond trivial n^2/(k(k-1)); Solymosi–Stojaković n^{2-O(1/sqrt(log n))}
+663	2026-11-28	hard	even k=2 implies only finitely many primorials are a product of two consecutive integers (open since Nelson–Penney–Pomerance 1974; not known under abc); CRT data match Tao's random heuristic
 141	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
 279	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
 409	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
