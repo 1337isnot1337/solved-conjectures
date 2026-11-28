@@ -105,6 +105,8 @@ For a $`d`$-regular host with $`\lambda/d\le\sigma/\sqrt2-\eta`$ for fixed $`\si
 
 - [Girth-scale fragmentation](GIRTH-SCALE-FRAGMENTATION.md) combines endpoint capture with the irregular Moore bound. It certifies a witness after sufficiently cheap separator cuts and forces counterexample balls to grow exponentially up to that scale. See the [separator checker](verify_girth_scale_fragmentation.py).
 
+- [Bipartite hole dichotomy](BIPARTITE-HOLE-DICHOTOMY.md) constructs a chord-rich cycle or large opposite-shore anticomplete sets. On the sparse-cycle branch the smaller hole side can be chosen contiguous in the shore order. See the [certificate checker](verify_bipartite_hole_dichotomy.py).
+
 ## Remaining gap
 
 A graph of high average degree has a bipartite subgraph of at least half that average degree, and pruning yields a proportional minimum-degree bound. But it need not satisfy the local sparsity, small-set expansion, or spectral assumptions above. In a potential counterexample the Pósa endpoint set is a small concentrated set with high retained degree. Iterating naively on its support can lose a constant fraction of the minimum or average degree per step. A resolution still needs a way to use that concentration without repeated degree loss, or a different argument.
