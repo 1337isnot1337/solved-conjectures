@@ -1,5 +1,21 @@
 # History
 
+## 28 November 2026 — Uniform Waring-gap symmetry verification
+
+Lean now verifies the Waring-gap symmetry counterexamples at exponents 64 and 128 with one stabilization cutoff for each entire gap set. The proof uses the published fixed-length Waring formalization and restores the complete verification badge. [Proof scope](results/benfield-lippard-waring-gap-symmetry/LEAN.md) · [Verification receipt](results/benfield-lippard-waring-gap-symmetry/verification/source-symmetry-receipt.json).
+
+## 28 November 2026 — Statement audit follow-up
+
+The catalogue-wide pass records which mathematical statements and Lean endpoints were compared. The Waring symmetry proof now exports a uniform-cutoff theorem under the published cofiniteness premise. The symmetry and parity pages identify the exact pointwise Lean scope. The audit also corrects degree-bound hypotheses, verification labels and candidate scope. Alexandersson’s Fuss–Catalan entry is unranked and credits Ryan Halper’s earlier public proof. [Audit and corrections](docs/verification/statement-audit-20261128/README.md).
+
+## 28 November 2026 — Public catalogue statement audit
+
+Reviewed all 231 indexed problem records and 71 linked supplemental claims at `eb42a664`. Corrections cover source and theorem hypotheses, the scope of counterexamples, priority wording and stale formalization summaries. In particular, eventual strict increase of the ordinarization count requires a positive ordinarization number, and the marked two-extra-leaf result requires rational independence of nonzero target heights. [Catalogue](CONTENTS.md) · [Verification guide](docs/verification.md#lean-proofs).
+
+## 28 November 2026 — Lean statement scope corrections
+
+The finite CUT test terminates for a supplied candidate. Searching for a valid tail semidecides existence. The rectangle theorem covers the logarithm of the count as both sides grow. The Oravcová–Soták classification uses four explicit loneliness-spectrum hypotheses. Zhang’s shifted-runner certificates attain the maximum for each specific configuration and give strict upper bounds on the global infimum for sizes 18–57. [CUT scope](results/cut-arithmetic-periodicity/GENERAL_LEAN.md) · [Rectangle scope](results/rectangle-partition-asymptotics/LEAN.md) · [Distance-graph hypotheses](results/oravcova-sotak/) · [Shifted-runner scope](results/shifted-lonely-runner-counterexamples/FORMALIZATION.md).
+
 ## 28 November 2026 — Earlier related work credited on five results
 
 Related-work notes were added to five ranked results whose statements overlap earlier public work in part. The rows stay in the Results table. [Han–Sabag–Kostina–Hassibi](results/han-sabag-kostina-hassibi/PROOF.md) now cites Jin, Li, Hara and Chen, [arXiv:2608.29511](https://arxiv.org/abs/2608.29511). [Bétermin’s FCC/BCC entry](results/betermin-fcc-bcc-cold-spots/PROOF.md) credits [Li and Wang](https://doi.org/10.5281/zenodo.23567522) for the checkerboard lattices in dimension at least four. The [seven-speed](results/seven-speed-spectrum/PROOF.md) and [eight-speed](results/eight-speed-spectrum/PROOF.md) spectrum entries cite [Lee Marshall’s earlier proof](https://github.com/LeeMarshall1113/ai-math-results/tree/a43cb0b9e0b6f762118b2acb8ee62cd31bdcbc89/results/lonely-runner-tight-6-7) of the one-very-fast-runner regime. The [line-size asymptotic](results/erdos-607-line-sizes/PROOF.md) credits the [earlier proof and Lean formalization](https://github.com/manman4/OEIS_04/tree/d4dc4cc68401bc378642ce118fe884f1c6fed5b2/401/401948) of the realizability criterion.
@@ -1448,7 +1464,9 @@ The [Lean proof](lean/Conjectures/GravgaardLeeLargeLuroth.lean) verifies Conject
 
 ## Gessel–Zhuang’s pinnacle-set gamma-positivity conjecture
 
-On 24 November 2026 the [complete Lean formalization](results/gessel-zhuang-pinnacle-gamma/LEAN-AUDIT.md) proved the literal pinnacle-set and peak-count inverse-descent polynomials gamma-positive for every positive size, with the original weight and center. Both source conjectures belong to one existing entry. The actual permutation/history bijection and statistic bridges, fixed-path real splitting and symmetry, and full gamma expansion are proved. All 25 project modules passed strict compilation, the all-owned axiom audit, and stock-kernel replay. Ira M. Gessel and Yan Zhuang are the original proposers; the existing proof credit to Cinna Davis and GPT-6.2 Astra and the prior-art and priority qualifications are preserved.
+The entry was removed from the catalogue on 28 November 2026.
+
+On 24 November 2026 the [complete Lean formalization](https://github.com/1337isnot1337/solved-conjectures/blob/44dd10073032d24897d2938328eb82e1a9a1a992/results/gessel-zhuang-pinnacle-gamma/LEAN-AUDIT.md) proved the literal pinnacle-set and peak-count inverse-descent polynomials gamma-positive for every positive size, with the original weight and center. Both source conjectures belong to one existing entry. The actual permutation/history bijection and statistic bridges, fixed-path real splitting and symmetry, and full gamma expansion are proved. All 25 project modules passed strict compilation, the all-owned axiom audit, and stock-kernel replay. Ira M. Gessel and Yan Zhuang are the original proposers; the existing proof credit to Cinna Davis and GPT-6.2 Astra and the prior-art and priority qualifications are preserved.
 
 ## Hajdu–Sárközy’s shifted-power perturbation conjecture
 
@@ -1553,10 +1571,10 @@ Four later proof packages targeted conjectures already present in the collection
 - [Charlton et al.’s distinct D’Arcais zeros question](results/darcais-distinct-right-half-plane-zeros/): Infinitely many distinct right-half-plane zero values via scaled entire limits, with the inverse-index scale on a positive-density family. Prior non-Hurwitz theorem credited.
 - [Fan–Tringali’s power-monoid length-set conjecture](results/fan-tringali-power-monoid-lengths/): Proof in the full original monoid scope. In the reduced setting, graph maximal cliques also permit arbitrary multiplicities of prescribed lengths.
 - [Burstein’s A218225 enumeration conjecture](results/burstein-a218225-enumeration/): Both previously unresolved avoidance classes have the same maximum-insertion tree and the recorded algebraic generating function. The earlier first class is credited.
-- [Sokal’s Apéry moment threshold](results/sokal-apery-moment-threshold/): Proof of the previously unresolved excluded interval, completing the classical threshold with the earlier positive result. The Hamburger exception at one quarter and a positive alternative proof are included.
+- [Sokal’s Apéry moment threshold](results/sokal-apery-moment-threshold/): The excluded interval combines with the earlier positive result to give the classical threshold. See the 28 November 2026 entry above for the earlier proof of the excluded interval. The Hamburger exception at one quarter and a positive alternative proof are included.
 
 The 2026-11-25 Lean checkpoint verifies the moment continuation, the lower-endpoint obstruction, and exact Hankel exclusions near zero and one quarter. [Scope](results/sokal-apery-moment-threshold/FORMALIZATION.md) · [Receipt](results/sokal-apery-moment-threshold/verification/receipt.json).
-- [Gessel–Zhuang’s pinnacle-set gamma-positivity conjecture](results/gessel-zhuang-pinnacle-gamma/): Proof for every fixed pinnacle set by real-rooted height-path refinements. Gives Conjecture 7.2 by summation; Conjecture 7.1 is separate.
+- [Gessel–Zhuang’s pinnacle-set gamma-positivity conjecture](https://github.com/1337isnot1337/solved-conjectures/tree/44dd10073032d24897d2938328eb82e1a9a1a992/results/gessel-zhuang-pinnacle-gamma/): Proof for every fixed pinnacle set by real-rooted height-path refinements. Gives Conjecture 7.2 by summation; Conjecture 7.1 is separate.
 - [Chappelon–Ramírez Alfonsín–Stamate’s leaf-type conjecture](results/chappelon-ramirez-stamate-leaf-type/): Uniform refutation of the original genus bound. The maximum leaf type at every large genus has leading coefficient two thirds and a sharp square-root-order deficit.
 - [Ferroni–Higashitani’s first-three interior Ehrhart question](results/ferroni-higashitani-early-interior-ehrhart/): A very ample, IDP counterfamily fails at the first three interior counts, answering Question 5.12(a). The already resolved part (b) is distinct.
 - [Ferroni–Morales–Panova’s cylindric Ehrhart-positivity conjecture](results/fmp-cylindric/): Refutes the exact relaxed-seam unpinned conjecture and proves positivity for standard periodic partition boundaries.

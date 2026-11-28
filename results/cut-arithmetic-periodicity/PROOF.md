@@ -2,7 +2,7 @@
 
 Cinna Davis and GPT-6.2 Astra, 18 November 2026
 
-Dailly, Duchêne, Larsson and Paris asked for a generalization of their AP-test to sequences with a preperiod. In Section 3.3 they gave two specific games, with cut sets $`C=\{1,2,8\}`$ and $`C'=\{1,2,7,8\}`$, for which their numerical pattern still required proof. We give a decision test for a proposed sequence for any **finite** cut set and use it to prove the exact sequences of both games. [Original paper, Section 3.3 and Open Problem 4](https://arxiv.org/abs/1803.02621)
+Dailly, Duchêne, Larsson and Paris asked for a generalization of their AP-test to sequences with a preperiod. In Section 3.3 they gave two specific games, with cut sets $`C=\{1,2,8\}`$ and $`C'=\{1,2,7,8\}`$, for which their numerical pattern still required proof. We give a decision test for a proposed sequence for any **finite** cut set and use it to prove the exact sequences of both games. The paper allows infinite cut sets in its general definition of CUT. [Original paper, Section 3.3 and Open Problem 4](https://arxiv.org/abs/1803.02621)
 
 **Result for the two games.** Both have the same Sprague–Grundy function $f$. For pile sizes 1 through 6 its values are $0,1,2,3,1,4$. For $n=7+12q+r$, with $`0\le r<12`$, the value is
 

@@ -1,0 +1,525 @@
+{
+  "schema": "target-complete-closure-verification-v1",
+  "started_at": "2026-11-28T18:13:22.062975+00:00",
+  "finished_at": "2026-11-28T18:16:13.549668+00:00",
+  "root": "Conjectures.WaringGapSymmetryUniform",
+  "project_modules": [
+    "Conjectures.WaringGapSymmetry",
+    "Conjectures.WaringGapSymmetryBridge",
+    "Conjectures.WaringGapSymmetryCore",
+    "Conjectures.WaringGapSymmetryInjective",
+    "Conjectures.WaringGapSymmetryLift",
+    "Conjectures.WaringGapSymmetryMonoid",
+    "Conjectures.WaringGapSymmetryResidues",
+    "Conjectures.WaringGapSymmetryUniform",
+    "Conjectures.WaringUpstream.D5.S3.Arith.Additive.BenfieldLippard.PositiveFixedLength",
+    "Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringCoeffBound",
+    "Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringCount",
+    "Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringDensity",
+    "Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringHolder",
+    "Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringIndStep",
+    "Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringIndStep2",
+    "Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringIndStep2Counting",
+    "Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringIndStep2Estimates",
+    "Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringLemma3",
+    "Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringLemma6",
+    "Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringLemma7",
+    "Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringLemma8Form",
+    "Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringLinnik",
+    "Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringQuadratic",
+    "Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringQuadraticFibers",
+    "Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringTheorem2",
+    "Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringWeylInq"
+  ],
+  "required_endpoints": [
+    "WaringGapSymmetryCore.exact_monoid64",
+    "WaringGapSymmetryCore.exact_monoid128",
+    "WaringGapSymmetryCore.stable_iff",
+    "WaringGapSymmetryCore.gap_bit_correct",
+    "WaringGapSymmetryCore.benfield_lippard_64",
+    "WaringGapSymmetryCore.benfield_lippard_128",
+    "WaringGapSymmetryCore.not_conjecture10_1",
+    "WaringGapSymmetryCore.not_reflection_conjecture",
+    "WaringGapSymmetryCore.stabilized_matches",
+    "WaringGapSymmetryCore.uniformly_stabilizes_of_cofinite",
+    "WaringGapSymmetryCore.uniformly_stabilized_counterexample",
+    "BenfieldLippard.eventual_fixed_length",
+    "WaringGapSymmetryCore.cofinite_representations",
+    "WaringGapSymmetryCore.source_symmetry_counterexample",
+    "WaringGapSymmetryCore.stableList_nodup",
+    "WaringGapSymmetryCore.stableList_mem",
+    "WaringGapSymmetryCore.stableList_length",
+    "WaringGapSymmetryCore.stable_list_counterexample64",
+    "WaringGapSymmetryCore.stable_list_counterexample128"
+  ],
+  "source_sha256": {
+    "lean/Conjectures/WaringGapSymmetry.lean": "7e04c2ceaf504323afd04d1f49974391429577faade4ac3429f1f79019067e7b",
+    "lean/Conjectures/WaringGapSymmetryBridge.lean": "0793b58568050a721b0b09fb10f73e1623192642deb2e460c1aba896d28c3562",
+    "lean/Conjectures/WaringGapSymmetryCore.lean": "473eb47df7e303ccf714870856bb04e791d9cdc46227aeb4bd8d4b9a5ea0d549",
+    "lean/Conjectures/WaringGapSymmetryInjective.lean": "0c8283bcf6355a0c38318382204f67049d12d0daca1b7e001a2421edd77dcf11",
+    "lean/Conjectures/WaringGapSymmetryLift.lean": "6d96d01d358998e43ffc14cbae9a6fab66dbcdb00c63fcb98153b5f750d94943",
+    "lean/Conjectures/WaringGapSymmetryMonoid.lean": "4780da249d184fecbd3b7375c0ef7c269b512077b643cda633c3f615dff9789b",
+    "lean/Conjectures/WaringGapSymmetryResidues.lean": "47b304875febf3983b95ebcce41893a989e912e459ebb5e559b7a633244d1b06",
+    "lean/Conjectures/WaringGapSymmetryUniform.lean": "1226ea9cec2551aa19808eef00d6ff495f656b77d874e436deaf39dad0d0d1b5",
+    "lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/BenfieldLippard/PositiveFixedLength.lean": "399113859ccd82bfaa494ad5b5450956269c28818442402ad97b5ffc5c04c475",
+    "lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringCoeffBound.lean": "63592aeff03fe803b842d1d5622aa6dc2d090e05f8ec7d8a4b79be8754a394c6",
+    "lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringCount.lean": "3de34898a4b3b22a945c58252043c91a89d02c03005b38c669e3ec589f5bd5c1",
+    "lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringDensity.lean": "ec8316ca8c51569c56e6c1bc7aa08bd418d59cc6e734b7907f7a134a9a71c24a",
+    "lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringHolder.lean": "67d2c0921f6e1947337c826db7902f8428f7d0e2a36ca353e344ab7b659fef92",
+    "lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringIndStep.lean": "29484f044c94928c3184b510625461f6c6cd161bb03e10696da3103208aafd4b",
+    "lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringIndStep2.lean": "fe9bc4ef9cd32b22422af4dec05c46d00dd3691a5ffdbfc6c4d9239627fd3731",
+    "lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringIndStep2Counting.lean": "604b94c2b0a47630d46286b2b94885f8a5d0fe28c71c43249c14e3892e54b488",
+    "lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringIndStep2Estimates.lean": "8931b5cfc9b30ee23d6c638f226cc06520f5ada21a621f9fb1df80a309658ebc",
+    "lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringLemma3.lean": "333efd4942b6a354b52f21f7172fb1ae18c886f5530a2beefd4c7d60584ab68a",
+    "lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringLemma6.lean": "797dbf4afa3601ff739e9d7716d2ec819713a68555508b90c8c155d9848e9a79",
+    "lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringLemma7.lean": "79418184d9d30e9a3cbd44a1f1466c246e80326ff8b5e650299b54772b3f683b",
+    "lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringLemma8Form.lean": "1b35c6bb8a33627e6082fdc3da2af25915f404ba25771e3591a11a43a6dd0173",
+    "lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringLinnik.lean": "42e664aa779a2eaa2b8694d271576c94a0e02bbf3b806efecefcd39d395a7b40",
+    "lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringQuadratic.lean": "a208e4e52e417d1bdd51354539756255ef8a51699af7a672dea635c9e38c140e",
+    "lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringQuadraticFibers.lean": "d4b3dfbda85c1f9deb6ce8eb18c3291f5b40b3ebf513cfae532a408a8942e9a5",
+    "lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringTheorem2.lean": "577e0b649dc135a8506fa664dcd560931ae8fc0cb3dedf7a9755014ed9cb5f01",
+    "lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringWeylInq.lean": "d491f33c8974a33ff4b51be42ad97b6ce0fbd1182945ba76932160fdcb355d7d"
+  },
+  "input_sha256": {
+    "lean/Conjectures/WaringGapSymmetry.lean": "7e04c2ceaf504323afd04d1f49974391429577faade4ac3429f1f79019067e7b",
+    "lean/Conjectures/WaringGapSymmetryBridge.lean": "0793b58568050a721b0b09fb10f73e1623192642deb2e460c1aba896d28c3562",
+    "lean/Conjectures/WaringGapSymmetryCore.lean": "473eb47df7e303ccf714870856bb04e791d9cdc46227aeb4bd8d4b9a5ea0d549",
+    "lean/Conjectures/WaringGapSymmetryInjective.lean": "0c8283bcf6355a0c38318382204f67049d12d0daca1b7e001a2421edd77dcf11",
+    "lean/Conjectures/WaringGapSymmetryLift.lean": "6d96d01d358998e43ffc14cbae9a6fab66dbcdb00c63fcb98153b5f750d94943",
+    "lean/Conjectures/WaringGapSymmetryMonoid.lean": "4780da249d184fecbd3b7375c0ef7c269b512077b643cda633c3f615dff9789b",
+    "lean/Conjectures/WaringGapSymmetryResidues.lean": "47b304875febf3983b95ebcce41893a989e912e459ebb5e559b7a633244d1b06",
+    "lean/Conjectures/WaringGapSymmetryUniform.lean": "1226ea9cec2551aa19808eef00d6ff495f656b77d874e436deaf39dad0d0d1b5",
+    "lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/BenfieldLippard/PositiveFixedLength.lean": "399113859ccd82bfaa494ad5b5450956269c28818442402ad97b5ffc5c04c475",
+    "lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringCoeffBound.lean": "63592aeff03fe803b842d1d5622aa6dc2d090e05f8ec7d8a4b79be8754a394c6",
+    "lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringCount.lean": "3de34898a4b3b22a945c58252043c91a89d02c03005b38c669e3ec589f5bd5c1",
+    "lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringDensity.lean": "ec8316ca8c51569c56e6c1bc7aa08bd418d59cc6e734b7907f7a134a9a71c24a",
+    "lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringHolder.lean": "67d2c0921f6e1947337c826db7902f8428f7d0e2a36ca353e344ab7b659fef92",
+    "lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringIndStep.lean": "29484f044c94928c3184b510625461f6c6cd161bb03e10696da3103208aafd4b",
+    "lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringIndStep2.lean": "fe9bc4ef9cd32b22422af4dec05c46d00dd3691a5ffdbfc6c4d9239627fd3731",
+    "lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringIndStep2Counting.lean": "604b94c2b0a47630d46286b2b94885f8a5d0fe28c71c43249c14e3892e54b488",
+    "lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringIndStep2Estimates.lean": "8931b5cfc9b30ee23d6c638f226cc06520f5ada21a621f9fb1df80a309658ebc",
+    "lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringLemma3.lean": "333efd4942b6a354b52f21f7172fb1ae18c886f5530a2beefd4c7d60584ab68a",
+    "lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringLemma6.lean": "797dbf4afa3601ff739e9d7716d2ec819713a68555508b90c8c155d9848e9a79",
+    "lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringLemma7.lean": "79418184d9d30e9a3cbd44a1f1466c246e80326ff8b5e650299b54772b3f683b",
+    "lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringLemma8Form.lean": "1b35c6bb8a33627e6082fdc3da2af25915f404ba25771e3591a11a43a6dd0173",
+    "lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringLinnik.lean": "42e664aa779a2eaa2b8694d271576c94a0e02bbf3b806efecefcd39d395a7b40",
+    "lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringQuadratic.lean": "a208e4e52e417d1bdd51354539756255ef8a51699af7a672dea635c9e38c140e",
+    "lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringQuadraticFibers.lean": "d4b3dfbda85c1f9deb6ce8eb18c3291f5b40b3ebf513cfae532a408a8942e9a5",
+    "lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringTheorem2.lean": "577e0b649dc135a8506fa664dcd560931ae8fc0cb3dedf7a9755014ed9cb5f01",
+    "lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringWeylInq.lean": "d491f33c8974a33ff4b51be42ad97b6ce0fbd1182945ba76932160fdcb355d7d",
+    "lean/lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lean/lake-manifest.json": "02e7d705d4ea86c9cfdc22f5eceb2b5bbe5a2c14806c1f3b0f6f1c251c6f2953",
+    "lean/lakefile.toml": "609df590851cb55d2d2c52fd2037e463273a1a69d3c766a00d486cf81163a089",
+    "scripts/audit_lean_all_owned.py": "53c289baad523164bbef5561910fcdc44bc40efba2b8efe8e7212c30db3a663f",
+    "scripts/replay_lean.py": "ca27aa5f65ad92200842b797e39abf218b19403ae1f83996f7dc4b4d96970e85",
+    "scripts/verify_lean_target.py": "78f83c010458a176183863d3273b0ce7bd547f8000c13cf220e5c02cb96ae065"
+  },
+  "lean_toolchain": "leanprover/lean4:v4.35.0",
+  "manifest_sha256": "02e7d705d4ea86c9cfdc22f5eceb2b5bbe5a2c14806c1f3b0f6f1c251c6f2953",
+  "commands": [
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-waring-uniform/lean/.lake/build/lib/lean/Conjectures/WaringGapSymmetryCore.olean",
+        "Conjectures/WaringGapSymmetryCore.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.WaringGapSymmetryCore.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-waring-uniform/lean/.lake/build/lib/lean/Conjectures/WaringGapSymmetryBridge.olean",
+        "Conjectures/WaringGapSymmetryBridge.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.WaringGapSymmetryBridge.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-waring-uniform/lean/.lake/build/lib/lean/Conjectures/WaringGapSymmetryInjective.olean",
+        "Conjectures/WaringGapSymmetryInjective.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.WaringGapSymmetryInjective.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-waring-uniform/lean/.lake/build/lib/lean/Conjectures/WaringGapSymmetryResidues.olean",
+        "Conjectures/WaringGapSymmetryResidues.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.WaringGapSymmetryResidues.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-waring-uniform/lean/.lake/build/lib/lean/Conjectures/WaringGapSymmetryLift.olean",
+        "Conjectures/WaringGapSymmetryLift.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.WaringGapSymmetryLift.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-waring-uniform/lean/.lake/build/lib/lean/Conjectures/WaringGapSymmetryMonoid.olean",
+        "Conjectures/WaringGapSymmetryMonoid.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.WaringGapSymmetryMonoid.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-waring-uniform/lean/.lake/build/lib/lean/Conjectures/WaringGapSymmetry.olean",
+        "Conjectures/WaringGapSymmetry.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.WaringGapSymmetry.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-waring-uniform/lean/.lake/build/lib/lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringWeylInq.olean",
+        "Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringWeylInq.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringWeylInq.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-waring-uniform/lean/.lake/build/lib/lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringCount.olean",
+        "Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringCount.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringCount.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-waring-uniform/lean/.lake/build/lib/lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringLemma6.olean",
+        "Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringLemma6.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringLemma6.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-waring-uniform/lean/.lake/build/lib/lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringLemma3.olean",
+        "Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringLemma3.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringLemma3.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-waring-uniform/lean/.lake/build/lib/lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringLemma7.olean",
+        "Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringLemma7.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringLemma7.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-waring-uniform/lean/.lake/build/lib/lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringHolder.olean",
+        "Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringHolder.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringHolder.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-waring-uniform/lean/.lake/build/lib/lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringCoeffBound.olean",
+        "Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringCoeffBound.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringCoeffBound.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-waring-uniform/lean/.lake/build/lib/lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringIndStep.olean",
+        "Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringIndStep.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringIndStep.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-waring-uniform/lean/.lake/build/lib/lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringQuadraticFibers.olean",
+        "Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringQuadraticFibers.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringQuadraticFibers.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-waring-uniform/lean/.lake/build/lib/lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringQuadratic.olean",
+        "Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringQuadratic.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringQuadratic.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-waring-uniform/lean/.lake/build/lib/lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringLemma8Form.olean",
+        "Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringLemma8Form.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringLemma8Form.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-waring-uniform/lean/.lake/build/lib/lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringIndStep2Estimates.olean",
+        "Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringIndStep2Estimates.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringIndStep2Estimates.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-waring-uniform/lean/.lake/build/lib/lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringIndStep2Counting.olean",
+        "Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringIndStep2Counting.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringIndStep2Counting.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-waring-uniform/lean/.lake/build/lib/lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringIndStep2.olean",
+        "Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringIndStep2.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringIndStep2.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-waring-uniform/lean/.lake/build/lib/lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringDensity.olean",
+        "Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringDensity.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringDensity.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-waring-uniform/lean/.lake/build/lib/lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringLinnik.olean",
+        "Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringLinnik.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringLinnik.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-waring-uniform/lean/.lake/build/lib/lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringTheorem2.olean",
+        "Conjectures/WaringUpstream/D5/S3/Arith/Additive/Waring/WaringTheorem2.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringTheorem2.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-waring-uniform/lean/.lake/build/lib/lean/Conjectures/WaringUpstream/D5/S3/Arith/Additive/BenfieldLippard/PositiveFixedLength.olean",
+        "Conjectures/WaringUpstream/D5/S3/Arith/Additive/BenfieldLippard/PositiveFixedLength.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.WaringUpstream.D5.S3.Arith.Additive.BenfieldLippard.PositiveFixedLength.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-waring-uniform/lean/.lake/build/lib/lean/Conjectures/WaringGapSymmetryUniform.olean",
+        "Conjectures/WaringGapSymmetryUniform.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.WaringGapSymmetryUniform.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "/home/cinna/.local/state/sc-waring-uniform-20261128/strict/TargetAudit.lean"
+      ],
+      "exit_code": 0,
+      "log": "audit.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "python3",
+        "/home/cinna/sc-waring-uniform/scripts/replay_lean.py",
+        "--root",
+        "Conjectures.WaringGapSymmetryUniform"
+      ],
+      "exit_code": 0,
+      "log": "replay.log"
+    }
+  ],
+  "all_owned_audit": {
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "declarations": 908,
+    "modules": 26,
+    "private_declarations": 136,
+    "raw_declarations": 908,
+    "required": 19,
+    "tag": "passed",
+    "theorems": 745
+  },
+  "full_repository_gate": "not run by this target-scoped helper",
+  "status": "PASS"
+}

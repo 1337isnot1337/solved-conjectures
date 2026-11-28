@@ -18,10 +18,10 @@ For distinct positive integer speeds $`v_1,\ldots,v_n`$ and shifts $`s_1,\ldots,
 
 ```math
 \gamma(\mathbf v;\mathbf s)=\max_t\min_i\|s_i+v_it\|,\qquad
-\Gamma(n)=\min_{\mathbf v}\min_{\mathbf s}\gamma(\mathbf v;\mathbf s),
+\Gamma(n)=\inf_{\mathbf v,\mathbf s}\gamma(\mathbf v;\mathbf s),
 ```
 
-where $`\|x\|`$ is the distance to the nearest integer and the outer minimum runs over all sets of $n$ distinct positive integer speeds. The shifted Lonely Runner Conjecture predicts $`\gamma(\mathbf v;\mathbf s)\ge1/(n+1)`$ for all speeds and shifts. Blanco, Criado and Santos found counterexamples for $`5\le n\le17`$, and Poliakova for all $`n\ge95`$. Zhang's Question 8.5 asks whether $`\Gamma(n)\lt1/(n+1)`$ for every $`n\ge5`$; after those two papers it was open exactly for $`18\le n\le94`$.
+where $`\|x\|`$ is the distance to the nearest integer. The infimum runs over all configurations with $n$ distinct positive integer speeds and shifts in $`[0,1)`$. Zhang writes a minimum, while the strict counterexample question is equivalent to asking whether any configuration lies below the bound. The shifted Lonely Runner Conjecture predicts $`\gamma(\mathbf v;\mathbf s)\ge1/(n+1)`$ for all speeds and shifts. Blanco, Criado and Santos found counterexamples for $`5\le n\le17`$, and Poliakova for all $`n\ge95`$. Zhang's Question 8.5 asks whether $`\Gamma(n)\lt1/(n+1)`$ for every $`n\ge5`$. After those two papers it was open for $`18\le n\le94`$.
 
 **Theorem (computer-certified).** For every $`n\in\{18,\ldots,57\}`$ the file [`certificates.json`](certificates.json) gives $n$ distinct positive integer speeds and rational shifts with $`\gamma(\mathbf v;\mathbf s)\lt1/(n+1)`$, together with the exact value of $`\gamma`$. Hence $`\Gamma(n)\lt1/(n+1)`$ and the shifted conjecture fails for these $n$.
 

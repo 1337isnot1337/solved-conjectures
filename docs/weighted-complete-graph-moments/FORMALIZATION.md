@@ -2,7 +2,7 @@
 
 The Omega Institute published the complete-graph answer to González D’León–Wachs Question 7.1 on 23 November 2026, before this repository’s 24 November publication. Its polynomial factor is the normalized associated Laguerre polynomial in equation (4) here. The Gamma-moment representation, strict coefficient log-concavity and exact real-zero count are the scope of this supplement. [Earlier proof](https://github.com/the-omega-institute/trureturing/pull/33676). The dated checks below describe the repository work.
 
-**Partial.** Lean checks the formal-series and coefficient identities in
+**Complete for the stated equal-variable result.** The [final scope](#boundary-colors-and-complete-stated-scope) includes the actual Gamma moments, strict coefficient log-concavity and real-zero count. The initial checkpoint below checks the formal-series and coefficient identities in
 the [written solution](PROOF.md) to
 [González D’León–Wachs, Question 7.1](https://arxiv.org/html/2608.08692v2#S7.SS1).
 The number of equal variables is `p+2`, and the number of graph

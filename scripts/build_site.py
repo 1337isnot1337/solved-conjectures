@@ -76,6 +76,7 @@ EXTERNAL_CREDIT = {
 UNRANKED_SUPPLEMENTS = {
     "chow-conjecture",
     # Kept as later derivations after a confirmed earlier public resolution.
+    "alexandersson-fuss-catalan",
     "benfield-lippard-waring-gap-parity",
     "byrne-tait-odd-sidon",
     "erdos-hajnal-ordinal-square-chromatic",
@@ -212,7 +213,6 @@ STATUS_LABEL_SLUGS = {
     "Gawron–Miska–Ulas’s Thue–Morse sign-density conjecture": "gawron-miska-ulas-thue-morse-sign-density",
     "Fan–Tringali’s power-monoid length-set conjecture": "fan-tringali-power-monoid-lengths",
     "Sokal’s Apéry moment threshold": "sokal-apery-moment-threshold",
-    "Gessel–Zhuang’s pinnacle-set gamma-positivity conjecture": "gessel-zhuang-pinnacle-gamma",
     "Burstein’s descent-top shape-Wilf conjecture": "burstein-descent-top-shape-wilf",
     "Burstein’s A218225 enumeration conjecture": "burstein-a218225-enumeration",
     "Steinerberger’s quantitative Feldheim-tail conjecture": "steinerberger-feldheim-tail",
@@ -709,7 +709,7 @@ class Builder:
         if target.startswith("../"):
             raise ValueError(f"Source link escapes repository: {source}: {raw}")
         if path.endswith("/") or (ROOT / target).is_dir():
-            landing = target.rstrip("/") + "/README.md"
+            landing = posixpath.normpath(posixpath.join(target, "README.md"))
             if landing in self.documents:
                 target = landing
         suffix = ("?" + parsed.query if parsed.query else "") + ("#" + parsed.fragment if parsed.fragment else "")
