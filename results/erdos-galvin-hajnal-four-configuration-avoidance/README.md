@@ -13,6 +13,6 @@
 
 Coordination: [issue #1059](https://github.com/1337isnot1337/solved-conjectures/issues/1059). No Lean and no external referee report.
 
-[**Cohen forcing strengthening.**](COHEN-PRODUCT.md) In every extension by \(\omega_1\) Cohen reals, the same four-pattern witness exists. The proof uses sealed low pages to obtain complete projections onto countable initial segments.
+[**Cohen forcing strengthening.**](COHEN-PRODUCT.md) In every extension by $`\omega_1`$ Cohen reals, the same four-pattern witness exists. The proof uses sealed low pages to obtain complete projections onto countable initial segments.
 
 [**Preservation under σ-linked forcing.**](https://github.com/1337isnot1337/solved-conjectures/commit/2c86515e0a47dbd4af29b88bbd09879ea35ee25c) The same one-Cohen witness remains uncountably chromatic after σ-linked forcing and arbitrary-length finite-support iterations of such posets. In particular the positive side is consistent with full Martin’s Axiom restricted to σ-linked posets. The supplement does not assert the positive side under unrestricted MA.
