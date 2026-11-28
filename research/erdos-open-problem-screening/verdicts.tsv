@@ -132,16 +132,16 @@ number	date	verdict	note
 836	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
 939	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
 1181	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
-162	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
-312	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
-417	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
-529	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
-626	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
-670	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
-870	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
-953	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
-1055	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
-1156	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
+162	2026-11-28	hard	at alpha=0 it contains existence of lim R(k)^{1/k}; as written false at alpha=1/2 (formal-conjectures variant half)
+312	2026-11-28	hard	active: Korsky arXiv:2607.04157 proves exp(-c sqrt(K log K)); improving to exp(-cK) is the open part
+417	2026-11-28	hard	needs a joint limit law for (v/x, least preimage of v); even the asymptotic for V(x) (#416) is open
+529	2026-11-28	hard	self-avoiding walk: diffusive bounds unproved in d=2,3,4 (Madras 2014 gets N^{4/(3d)})
+626	2026-11-28	hard	existence of the limits is tied to the high-girth extremal problem; even m=4 open
+670	2026-11-28	hard	Ho arXiv:2604.15305 disproves it only for d=n^2-n; fixed d open; distance-density arguments cap at 2/pi in the plane, so a proof needs Sidon-type rigidity
+870	2026-11-28	resolved-elsewhere	disproved for all k>=3 by Turturean, Lean at github.com/davidturturean/erdos-870, checked on the forum by Johan Land (Sep 2026)
+953	2026-11-28	resolved-elsewhere	M(R)=R^{1/2+o(1)}: upper bound Chojecki with GPT-5.5 Pro (checked by Kovac, formalized by Hart), lower bound Sárközy; arXiv:2605.06621
+1055	2026-11-28	hard	class-1 primes are primes 2^a3^b-1, infinitude open (Mersenne-like); every class nonempty is easy
+1156	2026-11-28	hard	Heckel–Riordan exclude short consecutive intervals only for infinitely many n; finer concentration open
 168	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
 326	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
 420	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
@@ -199,7 +199,6 @@ number	date	verdict	note
 367	2026-11-28	resolved-elsewhere	the ≪n² form is disproved and the B_r part is done; n^{2+o(1)} would imply Erdős–Mollin–Walsh
 1143	2026-11-28	hard	equivalent to the arithmetic Kakeya conjecture (Green–Ruzsa)
 995	2026-11-28	resolved-elsewhere	resolved negatively by Ho, arXiv 2604.18535
-870	2026-11-28	claimed-elsewhere	full negative solution with Lean (Turturean), validated by Land
 326	2026-11-28	claimed-elsewhere	resolved with a 15k-line Lean formalisation (Bhalla, Jun 2026)
 279	2026-11-28	claimed-elsewhere	affirmative solution with Lean claimed (Wanfang Chen, Sep 2026)
 1201	2026-11-28	claimed-elsewhere	proved for lower density via Matomäki–Radziwiłł (Chojecki/GPT-5.5); Bloom accepts that reading
@@ -210,7 +209,6 @@ number	date	verdict	note
 878	2026-11-28	claimed-elsewhere	main parts proved in Lean (Kitamura) or disproved
 176	2026-11-28	claimed-elsewhere	N(k,2) and N(k,√k) polynomial (Lean, Kitamura); N(k,ck) ≤ C^k is van der Waerden strength
 20	2026-11-28	hard	Erdős–Rado sunflower conjecture
-953	2026-11-28	resolved-elsewhere	M(R) = R^{1/2+o(1)} proved in the forum thread and checked by Kovač
 514	2026-11-28	claimed-elsewhere	all three parts claimed (Wu-based note; Hayman 1960; Eremenko)
 503	2026-11-28	claimed-elsewhere	exact reduction to 2-distance problems claimed and vouched on the forum (May 2026)
 1220	2026-11-28	claimed-elsewhere	independence at ℵ_{𝔠⁺} claimed, Bae, Zenodo 10.5281/zenodo.22967785 (Sep 2026)
