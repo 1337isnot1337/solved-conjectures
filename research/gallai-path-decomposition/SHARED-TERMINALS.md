@@ -25,8 +25,8 @@ A local partition here covers $`H-E(H[S])`$, with no marked vertex internal to a
 A pattern is either one free path, or a nonempty sequence of distinct marks. Put one transit on each successive pair of marks, and allow one ray at each end. For a sequence of length one this allows one or two rays at the same mark, but rules out a pattern with no pieces. Let $`b_D`$ be the vector of type counts of a local partition $`D`$, and $`t_P`$ the vector of pattern $`P`$. Define $`\lambda`$ by the finite linear program
 ```math
 \begin{aligned}
-\text{minimize}\quad & \sum_P y_P,\\
-\text{subject to}\quad & \sum_D x_D b_D=\sum_P y_P t_P,\qquad
+\text{minimize}\quad & \sum_P y_P,
+\\ \text{subject to}\quad & \sum_D x_D b_D=\sum_P y_P t_P,\qquad
 \sum_D x_D=1,\qquad x_D,y_P\ge0.
 \end{aligned}
 ```
@@ -48,5 +48,11 @@ where $`f`$ counts free pieces, $`t`$ transits, and $`a,b`$ rays at $`u,v`$. Eac
 The LP can be strictly stronger than the exterior count. For $`H`$ the two-edge path with its two ends marked, the all-transit partition has exterior cost zero. Averaging fraction $`x`$ of the transit profile with fraction $`1-x`$ of the two-ray profile gives objective $`\max(x,1-x)`$, with minimum $`1/2`$. This reaches but does not exceed the conjectured threshold. It illustrates the capacity constraint: each simple path can use the shared pair only once.
 
 No violating profile is proved here. The specific next test is whether the two-mark objective can be bounded at a tight odd-order even/even lock, or certified above its threshold for a local graph.
+
+## Two classes of upper certificates
+
+**Contracting the marks.** Delete the shared edges and identify $`S`$ with a single root $`w`$ to form $`Q`$. Suppose no private vertex has two neighbors in $`S`$, so $`Q`$ is simple. A path partition of $`Q`$ projects back to local pieces by splitting at $`w`$, and has no transits: an original path visits $`w`$ at most once. In the fractional template, pair the rays at each mark, at cost one-half per ray, and use every free piece on its own. This gives $`\lambda\le c_Q(\{w\})/2`$. In particular, any single-root theorem giving $`c_Q(\{w\})\le |V(Q)|-1`$ proves the desired bound for this pair $`H,S`$; the contracted graph has only $`h-s+1`$ vertices. This argument does not identify parallel edges silently.
+
+**Marks form a vertex cover.** Each private vertex $`x`$ is the center of a star with $`d\ge1`$ distinct marked neighbors. Solve the LP independently for the star. For odd $`d`$ choose one ray and pair the other neighbors into transits. For even $`d`$ average a partition with no rays and one with two rays. Average these profiles over all permutations of the neighbors. In both cases the average profile has one ray and $`(d-1)/2`$ transits, each uniformly distributed among marks or unordered mark pairs respectively. Half of a pattern traversing all $`d`$ neighbors in a uniformly random order, with a ray at both ends, has precisely this average profile. For $`d=1`$ this is the two-ray pattern at a single mark. Since the star pieces partition distinct edges, independent choices of their local profiles concatenate into a valid local profile for $`H`$ (pieces may share marked vertices). Add their pattern solutions. This proves $`\lambda\le(h-s)/2`$ whenever $`S`$ is a vertex cover. If every private vertex is adjacent to every mark, equality follows from edge count: a simple path in the graph without shared edges has at most $`2s`$ edges, and every copy contributes $`s(h-s)`$ edges.
 
 [Reproducible checks](verify_shared_terminals.py): exact rational primal and dual certificates, explicit path lifts, and independent small exact-cover comparisons. The checker uses SciPy to find candidate LP solutions and verifies them with Python fractions before using them.
