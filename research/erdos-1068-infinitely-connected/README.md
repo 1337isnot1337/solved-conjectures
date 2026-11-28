@@ -222,6 +222,42 @@ A priority (finite-injury) scheme was also tried, in which a colour-$`n`$ witnes
 
 A sufficient target: the colouring argument needs a limit node $`\sigma`$ with $`c(\sigma)\in c(\Lambda(\sigma))`$. Every ladder $`\Lambda(\sigma)`$ is an *admissible chain*, meaning each of its points is registered and fresh at the later ones and is not used by them. So it would suffice to find, for every countable colouring, an admissible chain, built with free extensions in between, that meets every colour.
 
+## Lambie-Hanson–Uhrik's ZFC graph as a candidate counterexample
+
+Lambie-Hanson and Uhrik (arXiv:2312.01828, §3, the ZFC theorem on $`{}^{<\omega_1}\omega`$-HM graphs) build in ZFC an uncountably chromatic graph that is special-cycle-free. By the Hajnal–Komjáth lemma quoted there, it has no $`K_{\omega,\omega}`$. It is therefore a natural candidate for a ZFC counterexample to #1068. By the $`\mathrm{MA}`$ theorem above, under $`\mathrm{MA}_{\aleph_1}`$ all its subgraphs of size $`\aleph_1`$ are countably chromatic. That is consistent with Komjáth's PFA theorem.
+
+**The construction.** Fix $`s`$, an $`n`$ for which the generalized Specker graph $`\mathsf S^n_s`$ has no odd cycle of length at most $`2s+1`$, and their ZFC type-guessing $`C`$-sequence $`\langle C_\alpha\rangle`$. The tree is $`T={}^{<\omega_1}\omega`$ under end-extension. A node of successor length has no smaller neighbours. For $`f`$ of limit length $`\beta`$ and $`k=0,1,\dots`$, let $`\beta^f_k`$ be the least limit $`\alpha<\beta`$ satisfying
+
+1. $`f(\alpha)=k`$;
+2. $`C_\alpha(n)>\max(\{\beta^f_i:i<k\}\cup\{C_\beta(n)\})`$;
+3. $`\alpha>\max(\{\beta^f_i:i<k\}\cup\{C_\beta(k)\})`$;
+4. $`\mathrm{type}(C_\beta[n],C_\alpha[n])\in\{t^n_s,\bar t^n_s\}`$,
+
+if such an $`\alpha`$ exists. The smaller neighbours of $`f`$ are the nodes $`f\restriction\beta^f_k`$. Say that $`f`$ *picks* them, and write $`\varphi(y)=C_{\mathrm{len}(y)}(n)`$.
+
+**Facts.**
+
+- (a) Every edge joins comparable nodes. Nodes of successor length are isolated. A node has only finitely many smaller neighbours below any length shorter than its own.
+- (b) Two distinct nodes have only finitely many common smaller neighbours. For $`x<y`$ these are smaller neighbours of $`y`$ below length $`\mathrm{len}(x)`$. For incomparable $`x,y`$ with meet $`m`$, they are smaller neighbours of $`x`$ below length $`\mathrm{len}(m)+1<\mathrm{len}(x)`$.
+- (c) **Shielding.** If $`f`$ picks $`x`$ and $`y`$ with $`\mathrm{len}(x)<\mathrm{len}(y)`$, then every node picked by $`y`$ is longer than $`x`$. Indeed, condition 2 at $`f`$ gives $`\varphi(y)>\mathrm{len}(x)`$. Condition 2 at $`y`$ gives $`C_{\mathrm{len}(z)}(n)>\varphi(y)`$ for every $`z`$ picked by $`y`$, and $`\mathrm{len}(z)>C_{\mathrm{len}(z)}(n)`$.
+- (d) **Labels.** If $`f`$ picks $`x`$ and $`y`$ with $`\mathrm{len}(x)<\mathrm{len}(y)`$, then $`f(\mathrm{len}(x))<f(\mathrm{len}(y))`$, by conditions 1 and 3.
+
+> **Lemma 10.** This graph has no countable bipartite subgraph with parts $`B`$ (at least two vertices) and $`A`$ such that (i) every two vertices of $`B`$ have infinitely many common neighbours in $`A`$ and (ii) every vertex of $`A`$ has infinitely many neighbours in $`B`$.
+
+So the sufficient structure for infinite connectivity found earlier never occurs here.
+
+*Proof.* Two incomparable nodes have no common neighbour above both, and none between them. So by (b) they have finitely many common neighbours. Hence (i) forces $`B`$ to be a chain. Let $`F`$ be a branch through it.
+
+Fix $`b<b'`$ in $`B`$. By (b), finitely many of their common neighbours lie below $`b`$. At most one lies strictly between them: if $`b'`$ picked $`a_1<a_2`$ that both pick $`b`$, then by (c) every node picked by $`a_2`$ is longer than $`a_1`$, so $`a_2`$ does not pick $`b`$. So infinitely many common neighbours lie above $`b'`$ and pick both, and (c) shows that every node picked by $`b'`$ is longer than $`b`$. Consequently the nodes picked by $`b'`$ lie in the gap $`[\sup\{\mathrm{len}(b):b\in B,\ b<b'\},\mathrm{len}(b'))`$. These gaps are pairwise disjoint, so each vertex of $`A`$ is picked by at most one vertex of $`B`$.
+
+By (ii) and (a), each $`a\in A`$ then picks infinitely many vertices of $`B`$. Those are cofinal in $`\mathrm{len}(a)`$, so $`a=F\restriction\gamma`$ for a limit point $`\gamma`$ of the lengths of elements of $`B`$. In particular $`A`$ lies on $`F`$, and every $`a\in A`$ picks $`b\in B`$ with the same label $`F(\mathrm{len}(b))`$.
+
+For $`b<b'`$ in $`B`$, some $`a\in A`$ above $`b'`$ picks both, so (d) gives $`F(\mathrm{len}(b))<F(\mathrm{len}(b'))`$. The map $`b\mapsto F(\mathrm{len}(b))`$ is thus strictly increasing from $`B`$ into $`\omega`$. Hence $`B`$ has order type at most $`\omega`$, its lengths have at most one limit point, and $`A`$ has at most one vertex. That contradicts (i). $`\square`$
+
+The labels are essential. In the same picture without condition 1, take disjoint "intervals" $`[\varphi(v),\mathrm{len}(v)]`$ with $`B`$ of order type $`\omega^2`$ and one vertex of $`A`$ at each limit point. That satisfies (a)–(c) and (i)+(ii), so it is infinitely connected.
+
+**Open question (it would settle #1068).** Does this ZFC graph contain a countable infinitely connected subgraph? If it does not, the answer to #1068 is negative in ZFC. A proof would have to extend Lemma 10 from the bipartite structure to arbitrary infinitely connected subgraphs, using (c) and (d).
+
 ## Next steps
 
 1. Prove or refute the witness lemma. The obstacle is that each witness uses at most one protected point of each colour but can use one of every colour, while each step protects only one new point.
