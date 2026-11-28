@@ -1,7 +1,10 @@
 import Mathlib.RingTheory.PowerSeries.Exp
 import Mathlib.NumberTheory.ArithmeticFunction.Misc
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
-import Mathlib.Tactic
+import Lean.Elab.Tactic.Omega
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.Positivity
+import Mathlib.Tactic.IntervalCases
 
 /-! Plane-partition coefficients with the divisor-square weight of Heim, Neuhauser and Tröger. -/
 
