@@ -63,3 +63,5 @@ Splitting a path and joining across an articulation are classical moves; see [Zh
 ## Cuts in edges
 
 [Connector rings and bridge trees](CONNECTOR-RINGS.md) give exact gluing costs across edge cuts. The formula applies to ear subdivisions and constrains degree-one and degree-two supports in a smallest counterexample. See the [direct checker](verify_connector_rings.py).
+
+[Degree-two triangle contacts](DEGREE-TWO-CONTACTS.md) show that the two neighbors of any degree-two vertex in a smallest counterexample have odd degree at least five. Marked Walecki partitions also absorb a new triangle ear on any existing edge of an odd clique with a matching or star deleted, within the stated deletion bound.
