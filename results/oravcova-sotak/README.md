@@ -22,7 +22,7 @@ For a set $D$ of positive integers, the distance graph $G(D)$ on $\mathbb Z$ joi
 D=\{1,2,\ldots,k-1,ks\}\ (s\ge1),\qquad \{1,2,3,5,8\},\ \{1,4,5,6,7\}\ (k=5),\qquad \{1,2,3,4,5,7,12\}\ (k=7).
 ```
 
-Consequently, Conjecture 2.7 of Oravcová and Soták holds for five to eight distances (still relative to the four classifications). The conjecture says that $`\chi(D)=|D|+1`$ forces $`D=\{1,4,5,6,7\}`$, a member of their family $`\{1,\ldots,2m-1,2m+1,4m\}`$, or a clique of order $`|D|`$.
+Consequently, Conjecture 2.7 of Oravcová and Soták holds for five to eight distances (still relative to the four classifications). The conjecture assumes $`\gcd D=1`$ and $`\chi(D)=|D|+1`$. It says that $D$ is $`\{1,4,5,6,7\}`$ or a member of the family $`\{1,\ldots,2m-1,2m+1,4m\}`$, or that the integer distance graph has a clique of order at least $`|D|`$.
 
 By Lemma 1, every set with $\chi(D)=k+1$ is near-tight for the lonely runner problem, that is, $L(D)\lt1/k$. The 62 colourable sets in the spectrum tables are then handled by explicit periodic colourings. Four infinite one-parameter families are handled by "loops": proper colouring words whose lengths generate a numerical semigroup. The two-parameter six-speed family is handled by a base-change lemma that transfers periodic colourings between members of the family.
 
