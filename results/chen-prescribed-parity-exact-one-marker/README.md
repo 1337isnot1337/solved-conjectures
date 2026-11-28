@@ -10,4 +10,4 @@ Given an undirected graph and a matching of prescribed demand pairs, with one re
 * [Signed supply edges and shared terminals](SIGNED-EXTENSION.md).
 * [Research issue #1012](https://github.com/1337isnot1337/solved-conjectures/issues/1012).
 
-The proof draft passed an independent AI mathematical re-read. This is not human refereeing or a claim about Chen’s separate moving-core question. No Lean formalization is included.
+Cinna Davis’s written proof passed an independent AI mathematical review. It has no Lean formalization or external human refereeing. Chen’s moving-core question in Problem 6.6 remains open. [First question of Problem 6.5](../chen-parity-free-exact-one-marker/) · [Annular routing replay](verify_annulus.py)

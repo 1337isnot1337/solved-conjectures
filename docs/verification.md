@@ -117,6 +117,10 @@ They check the finite orientation recurrence, the sliding-window map
 and the odd-period queue identities, not the infinite cardinal argument.
 
 
+## Chen’s prescribed-parity exact-one-marker conjecture
+
+Run `python3 results/chen-prescribed-parity-exact-one-marker/verify_annulus.py` to check simple paths, disjoint connections within each demand, and congestion at most two in the annular grid routing. It exhausts 3,036 one-demand arrangements and samples 2,900 mixed arrangements through 30 demands. The full packing–cover theorem for arbitrary finite graphs follows from the [written proof](../results/chen-prescribed-parity-exact-one-marker/PROOF.md). [Independent review](../results/chen-prescribed-parity-exact-one-marker/REVIEW.md)
+
 ## Chen’s parity-free exact-one-marker conjecture
 
 Read the [proof](../results/chen-parity-free-exact-one-marker/PROOF.md) and [independent review](../results/chen-parity-free-exact-one-marker/REVIEW.md).

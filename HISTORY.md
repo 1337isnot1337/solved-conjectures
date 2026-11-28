@@ -1,5 +1,9 @@
 # History
 
+## 28 November 2026 — Chen’s prescribed-parity exact-one-marker conjecture
+
+Cinna Davis’s [prescribed-parity packing and covering theorem](results/chen-prescribed-parity-exact-one-marker/) answers the second question in Chen’s Problem 6.5 for arbitrary finite supply graphs. Each packed path represents a different demand, and the size of the hitting set depends only on the requested packing size. The first question was published separately. [Proof](results/chen-prescribed-parity-exact-one-marker/PROOF.md) · [Independent review](results/chen-prescribed-parity-exact-one-marker/REVIEW.md) · [Original issue #1012](https://github.com/1337isnot1337/solved-conjectures/issues/1012)
+
 ## 28 November 2026 — Published statement audit
 
 The Lyapunov positivity conjecture follows negatively from Jin, Li, Hara and Chen’s earlier majorization construction. The separate direct rational proof is retained as an unranked supplement. The audit also records exact domains, missing hypotheses, corrected source equations, and the current scope of the Wild-number result. [Statement audit](docs/verification/published-statement-audit-2026-11-28.md) · [Lyapunov derivation](results/han-sabag-kostina-hassibi/PRIOR-CONSEQUENCE.md).
@@ -218,7 +222,7 @@ The [countable-host obstruction](results/erdos-galvin-hajnal-rainbow-star-girth/
 
 ## 2026-11-27 UTC — Chen’s parity-free exact-one-marker conjecture
 
-The [prescribed-pair packing theorem](results/chen-parity-free-exact-one-marker/) resolves the first question of Chen’s Problem 6.5 for arbitrary undirected supply graphs. A controlled grid provides a doubled clique for fully attachable pairs; a residual exchange routes parallel pairs. The proof passed independent mathematical review. Prescribed parity remains open in [#1012](https://github.com/1337isnot1337/solved-conjectures/issues/1012). No Lean verification was performed. [Discovery and review issue #1011](https://github.com/1337isnot1337/solved-conjectures/issues/1011).
+The [prescribed-pair packing theorem](results/chen-parity-free-exact-one-marker/) resolves the first question of Chen’s Problem 6.5 for arbitrary undirected supply graphs. A controlled grid provides a doubled clique for fully attachable pairs; a residual exchange routes parallel pairs. The proof passed independent mathematical review. The prescribed-parity sequel was tracked in [#1012](https://github.com/1337isnot1337/solved-conjectures/issues/1012). No Lean verification was performed. [Discovery and review issue #1011](https://github.com/1337isnot1337/solved-conjectures/issues/1011).
 
 ## 2026-11-27 UTC — Cameron–Clow’s 2K₂-free path-perfect conjecture
 
