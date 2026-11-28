@@ -231,6 +231,15 @@ class FreshGateTests(unittest.TestCase):
             with self.assertRaisesRegex(RuntimeError, "Pinned configuration/helper differs: scripts/replay_lean"):
                 gate.preflight(model)
 
+    def test_changed_lake_configuration_is_rejected(self):
+        model = json.loads((gate.ROOT / gate.MODEL).read_text())
+        original_sha = gate.sha
+        configuration = gate.ROOT / "lean/lakefile.toml"
+        with patch.object(gate, "sha", side_effect=lambda path:
+                          "0" * 64 if path == configuration else original_sha(path)):
+            with self.assertRaisesRegex(RuntimeError, "Pinned configuration/helper differs: lean/lakefile"):
+                gate.preflight(model)
+
     def test_named_numeric_private_proofs_are_visible(self):
         model, inventory = named_inventory()
         gate.validate_named_inventory(inventory, model)
