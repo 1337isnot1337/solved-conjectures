@@ -162,3 +162,4 @@ number	date	verdict	note
 956	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
 1072	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
 1168	2026-11-28	in-progress	session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
+879	2026-11-28	claimed-elsewhere	second part disproved for k=3 with a Lean proof by Kenta Kitamura (forum, 2026-09-06; formal-conjectures PR 5302); first part needs prime-gap assumptions Erdos-Van Lint call hopeless
