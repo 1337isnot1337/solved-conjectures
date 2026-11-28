@@ -1,5 +1,9 @@
 # History
 
+## 28 November 2026 — Disjoint-type guessing after small and Cohen forcing
+
+The Lambie-Hanson–Uhrik classification and its tail criteria now persist after any $`\omega_1`$-preserving forcing with a dense subset of size $`\aleph_1`$, and after adding any number of Cohen reals, over a ground model of the restricted proper forcing axiom. Previously only countable forcing was covered. The width obstruction also holds when each forward color prescribes a later tail coordinate. The original Question 6.1 entry keeps its rank and verification level. [Small and Cohen forcing](results/lambie-hanson-uhrik-disjoint-type-guessing/SMALL-FORCING.md) · [Prescribed tail coordinates](results/lambie-hanson-uhrik-disjoint-type-guessing/PRESCRIBED-TAIL-COORDINATES.md) · [Review](results/lambie-hanson-uhrik-disjoint-type-guessing/SMALL-FORCING-REVIEW.md)
+
 ## 28 November 2026 — Uniform Waring-gap symmetry verification
 
 Lean now verifies the Waring-gap symmetry counterexamples at exponents 64 and 128 with one stabilization cutoff for each entire gap set. The proof uses the published fixed-length Waring formalization and restores the complete verification badge. [Proof scope](results/benfield-lippard-waring-gap-symmetry/LEAN.md) · [Verification receipt](results/benfield-lippard-waring-gap-symmetry/verification/source-symmetry-receipt.json).
