@@ -1,6 +1,6 @@
 # Ferroni–Morales–Panova’s cylindric Ehrhart-positivity conjecture
 
-**Scope-dependent resolution.** Refutes the exact relaxed-seam unpinned conjecture and proves positivity for standard periodic partition boundaries.
+**Scope-dependent resolution.** Refutes the relaxed-seam, unpinned reading of Conjecture 7.9 and proves positivity for standard periodic partition boundaries.
 
 - [Complete proof](PROOF.md)
 - [Lean verification of both relaxed-seam unpinned counterexamples](FORMALIZATION.md) (standard-boundary positivity is not formalized)

@@ -1,5 +1,13 @@
 # Full formalization campaign
 
+## Chen–Khare–Sahi’s Jack semiring conjecture
+
+The rank-five counterexample now uses the defining source and target Jack scalar products, including every source-semiring product. [Complete statement](../lean/Conjectures/ChenKhareSahiJackSourceTheorem.lean) · [Proof, attribution and verification](../results/chen-khare-sahi-jack/SOURCE_BRIDGE.md).
+
+## Byrne–Tait’s odd-length Sidon-set question
+
+Lean verifies Cinna Davis’s density estimate for ordered words, the extremal bound at fixed index, the index-one case, and a positive gap uniform over bounded indices. The proof also covers bounded representation counts. [Theorem names and reproducible checks](../results/byrne-tait-odd-sidon/README.md#lean-verification).
+
 ## Cioba–Savvas shutout number conjecture
 
 Complete for Conjectures 3.2 and 3.3 of Cioba–Savvas (2015). Over arbitrary finite `SimpleGraph V`, Lean formalizes the alternating Maker–Breaker shutout game (distinguishing immediate $`s`$-shutout $`\tau(s)`$ from a free $`s`$-star after Breaker's reply $`\sigma(s)`$), Shearer's independence-polynomial risk region $`\mathcal{R}(G)`$, the local linear clique test, and Breaker's endpoint-marking strategy, proving $`\sigma(s) \ge \tau(s) > 2^{s-3}`$ for all $`s \ge 3`$ and $`\sigma(s) \ge 2^s / 8`$ for all $`s \ge 1`$. The four-module closure passed strict compilation, the complete 288-declaration owned axiom audit, and stock-kernel replay. [Lean scope and receipt](../results/cioba-savvas-shutout-number/FORMALIZATION.md).
@@ -363,10 +371,6 @@ For every integer $k\ge2$, the sum of the large-digit Lüroth set with itself co
 $(0,1/(k-1)]$. The witnesses have strictly increasing interleaved digits.
 The development verifies both the convergence of the source's series and the half-open
 digit intervals. See `conjecture_2_12`, `interval_subset_sum` and `interleaved_decomposition`.
-
-## Gessel–Zhuang’s pinnacle-set gamma-positivity conjecture
-
-`GesselZhuang.conjecture_7_3` and `GesselZhuang.conjecture_7_2` prove the complete existing result for the actual finite permutation sums, with exponent inverse descents plus one and gamma center `(N+1)/2`. `pinnacle_gamma_expansion` exposes the coefficients directly. The [source audit](../results/gessel-zhuang-pinnacle-gamma/LEAN-AUDIT.md) checks all labels, statistics, quantifiers, and boundary conventions against the primary article. The history equivalence and polynomial enumeration are proved, as are every root and gamma-factorization input. The separate inverse-peak Conjecture 7.1 is not asserted.
 
 ## Hajdu–Sárközy’s shifted-power perturbation conjecture
 
@@ -2045,7 +2049,7 @@ Complete Lean verification of the original tail-minimum divergence conjecture an
 
 ## Benfield–Lippard’s stable Waring-gap symmetry conjecture
 
-[Complete source-matched formalization](../results/benfield-lippard-waring-gap-symmetry/LEAN.md) of Conjecture 10.1 and intended finite-domain reflection statement 10.2. The seven modules `Conjectures.WaringGapSymmetry*` prove both infinite monoid identifications, actual largest gaps, and strict gap-count defects via double-gap witnesses. Exact scoped strict build, all-owned axiom audit and stock-kernel replay passed; package-wide validation is separate.
+[Complete source-matched formalization](../results/benfield-lippard-waring-gap-symmetry/LEAN.md) of Conjecture 10.1 and intended finite-domain reflection statement 10.2. `WaringGapSymmetryCore.source_symmetry_counterexample` proves uniform stabilization, the actual largest gaps and both strict gap-count defects with reflected witnesses. The [source-matched receipt](../results/benfield-lippard-waring-gap-symmetry/verification/source-symmetry-receipt.json) records strict compilation, all-owned axiom audit and stock-kernel replay of the exact closure.
 
 ## The separable derangement limit
 

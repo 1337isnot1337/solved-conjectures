@@ -1,5 +1,217 @@
 # History
 
+## 28 November 2026 — Uniform Waring-gap symmetry verification
+
+Lean now verifies the Waring-gap symmetry counterexamples at exponents 64 and 128 with one stabilization cutoff for each entire gap set. The proof uses the published fixed-length Waring formalization and restores the complete verification badge. [Proof scope](results/benfield-lippard-waring-gap-symmetry/LEAN.md) · [Verification receipt](results/benfield-lippard-waring-gap-symmetry/verification/source-symmetry-receipt.json).
+
+## 28 November 2026 — Statement audit follow-up
+
+The catalogue-wide pass records which mathematical statements and Lean endpoints were compared. The Waring symmetry proof now exports a uniform-cutoff theorem under the published cofiniteness premise. The symmetry and parity pages identify the exact pointwise Lean scope. The audit also corrects degree-bound hypotheses, verification labels and candidate scope. Alexandersson’s Fuss–Catalan entry is unranked and credits Ryan Halper’s earlier public proof. [Audit and corrections](docs/verification/statement-audit-20261128/README.md).
+
+## 28 November 2026 — Public catalogue statement audit
+
+Reviewed all 231 indexed problem records and 71 linked supplemental claims at `eb42a664`. Corrections cover source and theorem hypotheses, the scope of counterexamples, priority wording and stale formalization summaries. In particular, eventual strict increase of the ordinarization count requires a positive ordinarization number, and the marked two-extra-leaf result requires rational independence of nonzero target heights. [Catalogue](CONTENTS.md) · [Verification guide](docs/verification.md#lean-proofs).
+
+## 28 November 2026 — Lean statement scope corrections
+
+The finite CUT test terminates for a supplied candidate. Searching for a valid tail semidecides existence. The rectangle theorem covers the logarithm of the count as both sides grow. The Oravcová–Soták classification uses four explicit loneliness-spectrum hypotheses. Zhang’s shifted-runner certificates attain the maximum for each specific configuration and give strict upper bounds on the global infimum for sizes 18–57. [CUT scope](results/cut-arithmetic-periodicity/GENERAL_LEAN.md) · [Rectangle scope](results/rectangle-partition-asymptotics/LEAN.md) · [Distance-graph hypotheses](results/oravcova-sotak/) · [Shifted-runner scope](results/shifted-lonely-runner-counterexamples/FORMALIZATION.md).
+
+## 28 November 2026 — Earlier related work credited on five results
+
+Related-work notes were added to five ranked results whose statements overlap earlier public work in part. The rows stay in the Results table. [Han–Sabag–Kostina–Hassibi](results/han-sabag-kostina-hassibi/PROOF.md) now cites Jin, Li, Hara and Chen, [arXiv:2608.29511](https://arxiv.org/abs/2608.29511). [Bétermin’s FCC/BCC entry](results/betermin-fcc-bcc-cold-spots/PROOF.md) credits [Li and Wang](https://doi.org/10.5281/zenodo.23567522) for the checkerboard lattices in dimension at least four. The [seven-speed](results/seven-speed-spectrum/PROOF.md) and [eight-speed](results/eight-speed-spectrum/PROOF.md) spectrum entries cite [Lee Marshall’s earlier proof](https://github.com/LeeMarshall1113/ai-math-results/tree/a43cb0b9e0b6f762118b2acb8ee62cd31bdcbc89/results/lonely-runner-tight-6-7) of the one-very-fast-runner regime. The [line-size asymptotic](results/erdos-607-line-sizes/PROOF.md) credits the [earlier proof and Lean formalization](https://github.com/manman4/OEIS_04/tree/d4dc4cc68401bc378642ce118fe884f1c6fed5b2/401/401948) of the realizability criterion.
+
+## 28 November 2026 — Seven results unranked after confirmed earlier resolutions
+
+A prior-art audit confirmed earlier public resolutions of seven listed results. Their rows are removed from the README Results table, and none counts as a new resolution. The result directories, proofs and checks are kept as later derivations. Each proof now opens with a prior-work note linking the original source, and the entries are registered as unranked supplements.
+
+- Higashitani–Kummer–Michałek conjecture: disproved with the same six-part graph in [Aran S. Ziegler’s Zenodo note](https://doi.org/10.5281/zenodo.23236860), registered 8 October 2026. [Note](results/hkm-ehrhart/PROOF.md)
+- Erdős–Hajnal’s ordinal-square chromatic problem: the order-type transfer appeared, with a Lean proof, in [mnn31/erdos-lean](https://github.com/mnn31/erdos-lean/commit/e7de340be9c1828da18538feb254ee9dfcf3af42) and [google-deepmind/formal-conjectures pull request 7250](https://github.com/google-deepmind/formal-conjectures/pull/7250) on 13 October 2026. [Note](results/erdos-hajnal-ordinal-square-chromatic/PROOF.md)
+- Sokal’s Apéry moment threshold: the excluded interval was settled by [Li and Yeroushalmi](https://doi.org/10.5281/zenodo.24043854), registered 7 November 2026. [Note](results/sokal-apery-moment-threshold/PROOF.md)
+- Byrne–Tait’s odd-length Sidon-set question: answered by [Mengdi Yao](https://doi.org/10.5281/zenodo.22918720), registered 23 September 2026. [Note](results/byrne-tait-odd-sidon/PROOF.md)
+- Benfield–Lippard’s stable Waring-gap parity conjecture: proved by the same argument in the Omega Institute tracker, [issue 23099](https://github.com/the-omega-institute/trureturing/issues/23099) of 28 October 2026. [Note](results/benfield-lippard-waring-gap-parity/PROOF.md)
+- Tight six-speed and seven-speed lonely runner sets: both classifications were published in [Lee Marshall’s ai-math-results](https://github.com/LeeMarshall1113/ai-math-results/tree/a43cb0b9e0b6f762118b2acb8ee62cd31bdcbc89/results/lonely-runner-tight-6-7), released 29 October 2026. [Six-speed note](results/tight-six-speeds/PROOF.md) · [Seven-speed note](results/tight-seven-speeds/PROOF.md)
+
+## 28 November 2026 — Vega templates for Erdős’s triangle-free bipartization conjecture
+
+The sharp weighted deletion bound holds on all Vega templates and homomorphic preimages. This is a partial theorem for the still-open full conjecture, independently AI-reviewed in writing. [Proof](results/erdos-23-vega/PROOF.md) · [Review](results/erdos-23-vega/REVIEW.md).
+
+## 27 November 2026 — Heinig’s Andrásfai bipartification conjecture
+
+A written proof gives the sharp pentagon deletion bound for every graph homomorphic to an Andrásfai graph. It covers every rank and arbitrary vertex product weights. The unrestricted Erdős problem remains open. [Proof](results/heinig-andrasfai-bipartification/PROOF.md) · [Source and review record](results/heinig-andrasfai-bipartification/REVIEW.md)
+
+## 27 November 2026 — Every proper tree of diameter six
+
+The ordinary chromatic symmetric function determines every proper tree of diameter six among all finite trees. Here every nonleaf vertex has a leaf neighbor. Branching and repeated numbers of leaf neighbors are unrestricted. In every diameter the proof recovers the extended generalized degree polynomial of the weighted core of a proper tree. This is a partial theorem under the existing Stanley question. [Proof](docs/research-results/stanley-tree-subdivisions/PROPER-DIAMETER-SIX.md) · [Independent review, sources and checks](docs/research-results/stanley-tree-subdivisions/PROPER-DIAMETER-SIX-REVIEW.md)
+
+## 27 November 2026 — Sharp cofinal-coordinate thresholds for disjoint-type guessing
+
+Cinna Davis established the forward-oriented width obstruction. The role-exchange proof identifies the earliest cofinal coordinate and classifies literal families containing both orientations. It uses the existing stationary-prefix construction. The two interleaving bounds suffice in ZFC when either role is allowed, even at unbounded width. The restricted forcing axiom and its countable forcing extensions supply necessity. The original Question 6.1 entry retains its rank and verification level. [Forward theorem](results/lambie-hanson-uhrik-disjoint-type-guessing/TAIL-COORDINATE.md) · [Mixed-orientation theorem](results/lambie-hanson-uhrik-disjoint-type-guessing/ROLE-EXCHANGE-TAIL.md) · [Review](results/lambie-hanson-uhrik-disjoint-type-guessing/TAIL-REVIEW.md)
+
+## 27 November 2026 — Independent subdivision with arbitrary terminal trees
+
+Fix any reduced tree skeleton with at least two branch vertices and prescribe an arbitrary rooted decoration at each end. Vary all exterior arm orders and any selected internal path lengths independently through $`[1,t]`$. Among the $`p`$-parameter assignments, all except $`O(t^{p-1})`$ give trees identified among all finite trees by the ordinary chromatic symmetric function. The other internal paths may have any fixed positive lengths. The result extends the existing unranked Stanley campaign. [Subdivision theorem](docs/research-results/stanley-tree-subdivisions/DECORATED-SUBDIVISION-DENSITY.md) · [Review and checks](docs/research-results/stanley-tree-subdivisions/DECORATED-SUBDIVISION-REVIEW.md)
+
+## 27 November 2026 — Exact decisions for Bourin’s inequality at bounded input rank
+
+With one input of prescribed bounded rank, a strict violation of any size has a finite-dimensional witness of order quadratic in that rank. At each fixed rational exponent this decides the bounded-rank inequality across all finite dimensions and all unitarily invariant norms. One rank-one input satisfies every comparison. The unrestricted conjecture remains open. Two independent rational checks accompany the written proof. [Theorem](results/bourin-crossed-heinz/FIXED-INPUT-RANK.md) · [Review and source comparison](results/bourin-crossed-heinz/INPUT-RANK-REVIEW.md)
+
+## 27 November 2026 — Sharp ordinal thresholds for graph representations
+
+A new ZFC theorem forces an induced countably infinite matching in one color for every countable edge coloring of either factor of a putative witness on any uncountable subset. It rules out all open representations by countably many well-orders shorter than the square of the first uncountable ordinal. [Induced matching and chromatic equality](results/soukup-complementary-graph-product/DIRECTED-OPEN.md)
+
+For countably many well-orders with an open edge predicate, the semi-open coloring axiom is equivalent to a classification of the uncountable restrictions below the ordinal square of the first uncountable ordinal. At the square every graph on that cardinal is representable. The lower bound uses a grid theorem for Aronszajn lines, which also determines the sharp finite-arity comparison palettes under BPFA. Soukup’s unrestricted graph problem remains open. [Thresholds](results/soukup-complementary-graph-product/SHORT-ORDINALS.md) · [Axiom equivalence](results/soukup-complementary-graph-product/SOCA-CONVERSE.md) · [Reviews and checks](results/soukup-complementary-graph-product/ORDINAL-REVIEW.md)
+
+## 27 November 2026 — Boolean order representations of complementary graph products
+
+Under the bounded proper forcing axiom, a graph represented by any finite Boolean function of order comparisons satisfies the exact chromatic product equality with its complement on every infinite set of size at most the first uncountable cardinal. The proof reduces every such uncountable representation to at most three order types and four unordered pair colors. Galvin and Shelah’s 1973 construction supplies the sharp lower bound. Soukup’s general ZFC problem remains open. [Theorem](results/soukup-complementary-graph-product/BOOLEAN-ORDERS.md) · [Sources and independent review](results/soukup-complementary-graph-product/BOOLEAN-ORDERS-REVIEW.md)
+
+## 27 November 2026 — Tree-distance distributions and rational length relations
+
+If two finite metric trees have the same distribution of distances between uniform arclength samples, the tree with more leaves has at most twice its number of independent rational edge-length relations in extra leaves. A generic tree of any topology is identified against every rival with at most two such relations. For an arbitrary bound $`D`$ on this number, a finite ambiguity test across all topologies and all leaf surpluses needs at most $`4D`$ rival leaves. The integer exceptional-set estimate and the marked height-relation proof are recorded with their checks in the existing Stanley campaign. [Unmarked theorem](docs/research-results/stanley-tree-subdivisions/DISTANCE-CANCELLATION-CODIMENSION.md) · [Marked theorem](docs/research-results/stanley-tree-subdivisions/HEIGHT-RELATION-KERNEL.md) · [Review and checks](docs/research-results/stanley-tree-subdivisions/DISTANCE-NULLITY-REVIEW.md)
+
+## 27 November 2026 — Order representations of Soukup’s complementary graph products
+
+Cinna Davis constructed a graph with the required chromatic numbers in every extension by one Cohen real. The finite-dimensional order obstruction under the bounded proper forcing axiom gives the opposite consistency direction for the restricted representation. A separate ZFC theorem gives a regressive-map normal form on the entire first uncountable ordinal. The original problem remains open. [Results](results/soukup-complementary-graph-product/) · [Independent reviews](results/soukup-complementary-graph-product/REVIEW.md)
+
+## 27 November 2026 — The stable core of Komjáth’s property B problem
+
+Cinna Davis proved that the entire discarded part of the transfinite low-codegree iteration is essentially disjoint and that ordinary two-colorability of its stable core is equivalent to ordinary two-colorability of the full family. The arbitrary nonempty core remains open. The published 1986 single-stage filtration result is credited separately. [Theorem](results/komjath-property-b/LOW-CODEGREE-PEELING.md) · [Independent review](results/komjath-property-b/PEELING-REVIEW.md)
+
+## 27 November 2026 — Effective finite witnesses for Bourin’s inequality
+
+For each fixed rank, the largest additive crossed-Heinz gap per selected singular value can be enclosed to any prescribed rational accuracy over every exponent and finite dimension. The proof bounds the order required to retain a strict violation and gives a terminating real-algebraic test. Bourin’s exact inequality remains open. [Proof](results/bourin-crossed-heinz/EFFECTIVE-GAP.md) · [Source comparison and review](results/bourin-crossed-heinz/FINITE-WITNESS-REVIEW.md)
+
+## 27 November 2026 — A linear bound for tree distance-histogram comparisons
+
+For each fixed surplus in the rival’s number of leaves, generic reconstruction from the ordinary distance histogram across all reduced topologies now has a finite test with linearly many vertices. The proof recovers matching rooted profiles on the original trees whenever the target has at least 97 times the surplus in leaves. A converse gives all-or-none ambiguity at every leaf count above the threshold for the given surplus. Stanley’s broader problem remains open. [Proof](docs/research-results/stanley-tree-subdivisions/LINEAR-LEAF-SURPLUS.md) · [Audit](docs/research-results/stanley-tree-subdivisions/LINEAR-SURPLUS-REVIEW.md)
+
+## 2026-11-27 UTC — Independence of bounded-depth disjoint-type guessing
+
+Cinna Davis’s proof answers Lambie-Hanson and Uhrik’s Question 6.1. Two bounded interleaving parameters give ordinary guessing in ZFC. A strongly proper forcing rules out guessing for a depth-one sequence with unbounded reach in the restricted proper forcing axiom model. Club guessing supplies the opposite consistency direction as in the original paper. The positive construction also gives strong guessing on two stationary sets throughout the same bounded-parameter range. [Theorem and scope](results/lambie-hanson-uhrik-disjoint-type-guessing/) · [Independent review](results/lambie-hanson-uhrik-disjoint-type-guessing/REVIEW.md)
+
+## 27 November 2026 — Lean verification of the Chen–Khare–Sahi Jack counterexample
+
+The existing Jack semiring result now has a complete Lean disproof using the five-variable witness. Leepokai supplied the target and separating functional. WadeDavis with Codex verified the source generators directly from their Hall scalar product. The broader parameter family retains written-proof status. [Scope and verification](results/chen-khare-sahi-jack/SOURCE_BRIDGE.md).
+
+## 2026-11-27 UTC — Bourin’s inequality near every positive definite matrix paired with itself
+
+A second dimension-free theorem gives a quantitative neighbourhood of every positive definite pair of equal matrices, including repeated eigenvalues and every interior exponent. The bound applies at every joint condition number and specifies exactly when a singular-value sum has equality. [Theorem](results/bourin-crossed-heinz/ARBITRARY-CENTRES.md) · [Independent review and primary comparisons](results/bourin-crossed-heinz/ARBITRARY-CENTRES-REVIEW.md)
+
+## 2026-11-27 UTC — Common scalar shifts in Bourin’s crossed-Heinz problem
+
+The crossed-Heinz inequality holds in a common positive spectral interval with endpoint ratio at most √2 for all dimensions, exponents and unitarily invariant norms. [Dimension-free proof](results/bourin-crossed-heinz/UNIFORM-BAND.md). The first deficit coefficient covers spectral multiplicities and distinguishes ranks with persistent equality. This partial theorem appears in the open-problem section. [Proof](results/bourin-crossed-heinz/COMMON-SHIFT.md) · [Source audit and review](results/bourin-crossed-heinz/SHIFT-REVIEW.md)
+
+## 2026-11-27 UTC — Two extra leaves in generic tree reconstruction
+
+The existing Stanley research entry now identifies generic trees with at least 28 leaves from their ordinary distance histogram among all rivals with at most two additional leaves. Its arbitrary-order marked theorem uses a signed height profile, and its unmarked 28-leaf threshold uses an independently reproduced integer degree-and-rank certificate. [Unmarked proof](docs/research-results/stanley-tree-subdivisions/TWO-SURPLUS-TAIL.md) · [Marked proof](docs/research-results/stanley-tree-subdivisions/MARKED-TWO-SURPLUS.md)
+
+
+## 2026-11-27 UTC — Generic trees with the same unlabelled leaf distances
+
+A complete classification of the leaf-distance ambiguity determines total length and recovers generic binary topology. A separate consequence requires every ordinary distance-histogram rival with extra leaves to satisfy an internal-length relation. Both supplement the existing Stanley entry. [Total length](docs/research-results/stanley-tree-subdivisions/LEAF-DECK-LENGTH.md) · [Classification](docs/research-results/stanley-tree-subdivisions/CHERRY-CLASSIFICATION.md) · [Application](docs/research-results/stanley-tree-subdivisions/SCALAR-PENDANT-OBSTRUCTION.md) · [Sources and independent review](docs/research-results/stanley-tree-subdivisions/LEAF-DECK-REVIEW.md)
+
+## 2026-11-27 UTC — Generic exclusion of a single extra leaf
+
+The existing Stanley research entry now includes a proof for arbitrary target and rival degrees. The ordinary histogram of a generic subdivision excludes every different tree with at most one extra leaf. An exact integer partition screen leaves two rank cases, both impossible. [Proof](docs/research-results/stanley-tree-subdivisions/ONE-EXTRA-LEAF.md) · [Independent review](docs/research-results/stanley-tree-subdivisions/ONE-EXTRA-LEAF-REVIEW.md)
+
+## 2026-11-27 UTC — Finite distance-histogram comparisons with bounded extra leaves
+
+A new uniform reduction controls generic histogram reconstruction with a fixed extra-leaf allowance alone. Any failure occurs on a tree with quadratically many leaves in the allowance, irrespective of the maximum degree or number of high-degree vertices. For one high hub of arbitrary degree, a rival cannot have exactly one extra leaf and must have a surplus growing with that degree. The proof and exact profile checks supplement the unranked Stanley research entry. [Theorem and quantitative bounds](docs/research-results/stanley-tree-subdivisions/LEAF-SURPLUS-KERNEL.md) · [Sources and independent review](docs/research-results/stanley-tree-subdivisions/LEAF-SURPLUS-REVIEW.md)
+
+## 2026-11-27 — Six-point triple density and the two asymptotic constants
+
+Cinna Davis characterizes attainment of the Erdős–Galvin–Hajnal finite density bound on the first uncountable ordinal by a two-bounded pair-rainbow relation. The normalized pointwise density tends to one quarter or one half and both outcomes are relatively consistent. The reviewed higher-host transfer gives conditional limits at successors of infinite regular cardinals, including the higher parameter in the original paper. This supplements the link-path entry. [Proofs](results/erdos-galvin-hajnal-link-path-partition/density/) · [Source and review](results/erdos-galvin-hajnal-link-path-partition/density/DENSITY-REVIEW.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1044)
+
+## 2026-11-27 — Erdős–Galvin–Hajnal’s repeated-pair partition problem
+
+Published Cinna Davis’s relative independence proof for Problem 8/D of the 1975 paper. The same forcing model gives negative answers for both the repeated-pair and Pasch arrows while preserving CH over a CH ground model. The positive consistency direction for Pasch has a separate [open issue](https://github.com/1337isnot1337/solved-conjectures/issues/1052). [Proof](results/erdos-galvin-hajnal-repeated-pair-partition/PROOF.md) · [Negative model](results/erdos-galvin-hajnal-repeated-pair-partition/NEGATIVE-MODEL.md) · [Review](results/erdos-galvin-hajnal-repeated-pair-partition/REVIEW.md) · [Discovery issue](https://github.com/1337isnot1337/solved-conjectures/issues/1048)
+
+## 2026-11-27 — Erdős–Galvin–Hajnal’s link-path partition problem
+
+Cinna Davis answers the 1975 Problem 8/E by encoding a triple system that avoids the three-edge tight path using a bounded coloring of pairs. Together with Todorčević’s model and the original authors’ CH example, the encoding gives relative independence over ZFC. [Proof](results/erdos-galvin-hajnal-link-path-partition/PROOF.md) · [Independent review](results/erdos-galvin-hajnal-link-path-partition/REVIEW.md) · [Original issue](https://github.com/1337isnot1337/solved-conjectures/issues/1045)
+
+## 2026-11-27 UTC — Minimum-leaf reconstruction and arbitrary high degrees
+
+The ordinary distance histogram of a generic subdivision identifies its minimum-leaf representative for every fixed topology. A marked comparison recovers a common labelled metric subtree after boundedly many leaf omissions and rules out a single extra leaf. It gives unmarked reconstruction with no bound on the number or degree of the hubs when their incident branches contain sufficiently many leaves. This supplements the existing Stanley research entry. [Proof](docs/research-results/stanley-tree-subdivisions/ROBUST-HUB-DISTANCES.md) · [Sources and contributions](docs/research-results/stanley-tree-subdivisions/ROBUST-HUB-SOURCES.md) · [Independent review](docs/research-results/stanley-tree-subdivisions/ROBUST-HUB-REVIEW.md)
+
+## 2026-11-27 UTC — Distance reconstruction for one four-valent hub
+
+The ordinary unlabelled vertex-distance histogram identifies a density-one set of independent subdivisions of every fixed reduced tree with one four-valent vertex and otherwise trivalent hubs. Marked signed profiles and three necessary path-length equations decide the first positive degree-excess class analytically. Higher classes and Stanley’s full question remain open. [Proof](docs/research-results/stanley-tree-subdivisions/QUARTIC-DISTANCE-RIGIDITY.md) · [Internal review](docs/research-results/stanley-tree-subdivisions/QUARTIC-DISTANCE-REVIEW.md)
+
+## 2026-11-27 — Erdős–Galvin–Hajnal’s half-overlap hypergraphs
+
+Published Cinna Davis’s ZFC solution of the 1975 Problem 11 at aleph-two for all original uniformities. The proof uses a strong coloring of ordinal pairs to select one rectangle per row pair. The full threshold credits the original conditional and impossibility results. [Proof](results/erdos-galvin-hajnal-half-overlap-hypergraphs/PROOF.md) · [Source comparison](results/erdos-galvin-hajnal-half-overlap-hypergraphs/PRIOR-ART.md) · [Independent review](results/erdos-galvin-hajnal-half-overlap-hypergraphs/REVIEW.md) · [Discovery issue](https://github.com/1337isnot1337/solved-conjectures/issues/1040)
+
+## 2026-11-27 — Erdős’s arbitrary-cardinal bipartization conjecture
+
+For every positive exponent increment and every infinite cardinal, the shift-graph construction gives a graph of higher chromatic number in which every finite subgraph can be made bipartite within Erdős’s proposed edge-deletion bound. The proof controls monochromatic edges at each shift center and applies at all finite orders. [Proof](results/erdos-arbitrary-cardinal-bipartization/PROOF.md) · [Independent review](results/erdos-arbitrary-cardinal-bipartization/REVIEW.md) · [Discovery issue](https://github.com/1337isnot1337/solved-conjectures/issues/1015)
+
+## 2026-11-27 — Shelah-graph avoidance is independent over GCH
+
+Cinna Davis’s reduction resolves Problem 4 of Erdős, Galvin and Hajnal. Every graph on the first uncountable ordinal avoiding their Shelah subgraph partitions into countably many induced graphs of Hajnal–Máté type. This gives the negative answer in the Avraham–Devlin–Shelah GCH model, while the original authors supplied a positive example in the constructible universe. [Proof](results/erdos-galvin-hajnal-shelah-graph-avoidance/PROOF.md) · [Independent review](results/erdos-galvin-hajnal-shelah-graph-avoidance/REVIEW.md) · [Discovery issue](https://github.com/1337isnot1337/solved-conjectures/issues/1037)
+
+## 2026-11-27 — Sharp second adjacency eigenvalue sum and Seidel spread
+
+Published the sharp bound and four-block equality case conjectured by Abreu, Brondani, de Lima and Oliveira. The reconstruction of Cinna Davis’s announced Seidel-spread method determines the exact maximum spread of every order, including the odd-order refinement. [Proof](results/abreu-brondani-adjacency-nordhaus-gaddum/PROOF.md) · [Sources and attribution](results/abreu-brondani-adjacency-nordhaus-gaddum/AUDIT.md) · [Review](results/abreu-brondani-adjacency-nordhaus-gaddum/REVIEW.md) · [Original issue](https://github.com/1337isnot1337/solved-conjectures/issues/499)
+
+## 2026-11-27 — Square-root upper gap for normalized complementary connectivities
+
+Published the full written argument for Conjecture 2 of Kempton, Zaitzeff and Muthuprakash. Cinna Davis recorded the projected-row proof strategy, which was reconstructed and independently reviewed in the WadeDavis research session. The original authors’ focus family makes the exponent sharp. [Proof](results/normalized-nordhaus-gaddum/PROOF.md) · [Attribution and prior work](results/normalized-nordhaus-gaddum/AUDIT.md) · [Original issue](https://github.com/1337isnot1337/solved-conjectures/issues/495)
+
+## 2026-11-27 UTC — Radial scales and convex hulls at the pinned-distance barrier
+
+Under a global quadratic bound on isosceles trapezoids, any sequence reaching the mean one-third barrier has a countable family of scales accounting for all site mass. The expected fraction of convex-hull vertices vanishes in every growing independent sample. A positive lower bound for that fraction would rule out such sequences. [Radial decomposition](results/erdos-general-position-pinned-distances/RADIAL-PROFILES.md) · [Recursive argument](results/erdos-general-position-pinned-distances/RADIAL-SCALE-TREE.md) · [Review](results/erdos-general-position-pinned-distances/RADIAL-PROFILES-REVIEW.md)
+
+## 2026-11-27 — Sharp average-degree occupancy in triangle-free graphs
+
+Published the variance-and-entropy proof recorded in Cinna Davis’s research issue. It resolves Buys, van den Heuvel and Kang’s asymptotic Conjecture 12, giving the leading constant one for the mean independent-set size in terms of average degree. The November 27 extension proves the pointwise redux throughout its stated range by a differential comparison. [Pointwise proof](results/buys-van-den-heuvel-kang-occupancy/POINTWISE.md) [Proof](results/buys-van-den-heuvel-kang-occupancy/PROOF.md) · [Review and checks](results/buys-van-den-heuvel-kang-occupancy/REVIEW.md) · [Discovery issue](https://github.com/1337isnot1337/solved-conjectures/issues/497)
+
+## 2026-11-27 UTC — Deciding generic reconstruction at fixed degree excess
+
+The unranked Stanley partial result now gives a finite decision procedure for reconstruction from the distance histogram alone across all reduced trees of each prescribed positive degree excess. A pruning argument bounds the order of a smallest possible obstruction. The signed histogram also determines and is determined by the continuous arclength distance distribution. The decision has not been evaluated for every positive excess. [Proof](docs/research-results/stanley-tree-subdivisions/FIXED-EXCESS-REDUCTION.md) · [Internal independent review](docs/research-results/stanley-tree-subdivisions/FIXED-EXCESS-REVIEW.md)
+
+## 2026-11-27 UTC — How atomic pinned-distance limits can resolve
+
+Under the global quadratic trapezoid bound, at least one child of a nontrivial atomic parent retains an atomic component at a fixed high mass cutoff. If the parent has infinitely many atoms, only finitely many clouds can retain more than two thirds of their mass in a diffuse limit. [Proof](results/erdos-general-position-pinned-distances/ATOMIC-CHILDREN.md) · [Review](results/erdos-general-position-pinned-distances/ATOMIC-CHILDREN-REVIEW.md)
+
+## 2026-11-27 UTC — The first-index boundary for ordinary inverse Kazhdan–Lusztig polynomials
+
+Cinna Davis’s rank-five coalescence family answers Badalov’s remaining question about the first Turán determinant. The determinant is negative for every prime power q ≥ 17 and the ratio is asymptotic to 18/q. Badalov had previously disproved Gao and Xie’s general log-concavity conjecture. The supplement accompanies the existing dual Chow entry, with independent mathematical review and exact checks. [Proof](results/caiolo-ferroni-hoster/FIRST-INDEX.md) · [Audit and attribution](results/caiolo-ferroni-hoster/FIRST-INDEX-REVIEW.md)
+
+## 2026-11-27 — Higher-dimensional cube covering
+
+Cinna Davis used Ajtai’s planar arrangement to prove Dall’Ara and Dumitrescu’s strict covering bound in every dimension at least three. The proof gives finite witnesses and an explicit deficit for each dimension. [Proof](results/dallara-dumitrescu-cube-covering/PROOF.md) · [Independent review and historical credit](results/dallara-dumitrescu-cube-covering/REVIEW.md) · [Discovery issue](https://github.com/1337isnot1337/solved-conjectures/issues/341)
+
+## 2026-11-27 UTC — Atomic limits in the site-centered distance problem
+
+Under a fixed global quadratic bound on isosceles trapezoids, a sequence attaining the one-third mean pinned-distance barrier cannot have a rescaled finite limit mixing point atoms and nonatomic mass. The proof also bounds the concentration of radius and projection fibers. The unrestricted gap remains open. [Proof](results/erdos-general-position-pinned-distances/ATOMIC-LIMITS.md) · [Independent review](results/erdos-general-position-pinned-distances/ATOMIC-LIMITS-REVIEW.md)
+
+## 2026-11-27 UTC — Certifying subdivisions from unlabelled distance counts
+
+The Stanley partial result now includes a reconstruction certificate from the ordinary path counts and vertex degrees. Its success probability tends to one for independent integer lengths on every fixed reduced tree, with a quantitative estimate uniform in the topology. For trivalent reduced targets the histogram alone determines the tree among all competitors. Gutman’s distance-polynomial identities and earlier weighted-path reconstruction results are credited in the review. [Proof](docs/research-results/stanley-tree-subdivisions/PATH-DISTANCE-CERTIFICATE.md) · [Independent review and checks](docs/research-results/stanley-tree-subdivisions/PATH-DISTANCE-REVIEW.md)
+
+## 2026-11-27 UTC — Reconstructing arbitrary internal trees in Stanley’s problem
+
+Extended the existing partial result to cores of unrestricted branching pattern. With separated exterior-arm sums, the ordinary chromatic symmetric function determines every internal split and path length under either of two arm-recovery conditions. The proof gives a density-one corollary for each fixed decorated core. [Proof](docs/research-results/stanley-tree-subdivisions/ARBITRARY-CORE.md) · [Independent review](docs/research-results/stanley-tree-subdivisions/ARBITRARY-CORE-REVIEW.md)
+
+## 2026-11-27 — A finite planar game with nonsemilinear outcomes
+
+Published NHLOCAL’s explicit two-heap game, developed with OpenAI ChatGPT (GPT-6.2). It proves Larsson–Saha–Yokoo’s existence conjecture and refutes Gurvich–Vyalyi’s semilinearity conjecture in the ordinary normal-play model. The independent review checked the full argument. [Result and proof](results/planar-subtraction-games/) · [Original submission](https://github.com/1337isnot1337/solved-conjectures/issues/997)
+
+## 2026-11-27 UTC — Stanley reconstruction at two unmarked hubs
+
+The ordinary chromatic symmetric function recognizes two-hub trees after independently long exterior subdivisions under an explicit condition on cap leaf counts. Separate theorems allow arbitrary rooted terminal shapes under an exterior-order or dominant-arm condition. [Independent lengths](docs/research-results/stanley-tree-subdivisions/TWO-HUB-FREE-LENGTHS.md) · [Dominant arm](docs/research-results/stanley-tree-subdivisions/DOMINANT-ARM.md)
+
+The central length is unrestricted. A second identity detects an exchange of unequal arm orders between different rooted caps at one vertex. The results extend the existing unranked Stanley partial theorem. The general isomorphism question remains open. [Proof](docs/research-results/stanley-tree-subdivisions/TWO-HUB-SUBDIVISIONS.md) · [Independent review and checks](docs/research-results/stanley-tree-subdivisions/TWO-HUB-SUBDIVISIONS-REVIEW.md)
+
+## 2026-11-27 — Erdős–Galvin–Hajnal’s continuum rainbow-star problem
+
+Published Cinna Davis’s ZFC solution of Problem 6 in Erdős, Galvin and Hajnal’s 1975 paper. The graph and edge palette have size continuum, every countable vertex colouring has a monochromatic star realizing every label, and the prescribed odd cycles are absent. A connected abelian Cayley graph also realizes the stronger conclusion with continuum many neighbours for each label. [Proof and scope](results/erdos-galvin-hajnal-continuum-rainbow-star/) · [Independent review](results/erdos-galvin-hajnal-continuum-rainbow-star/REVIEW.md) · [Issue 1021](https://github.com/1337isnot1337/solved-conjectures/issues/1021)
+
+## 2026-11-27 — Erdős–Galvin–Hajnal’s rainbow-star girth problem
+
+The [countable-host obstruction](results/erdos-galvin-hajnal-rainbow-star-girth/) forces a four-cycle in every witness for Problem 7 of the authors’ 1975 paper. The positive construction attains this girth while excluding an infinite balanced biclique. The original triangle-free existence is credited to their Theorem 8.1. [Independent review](results/erdos-galvin-hajnal-rainbow-star-girth/REVIEW.md)
+
 ## 2026-11-27 UTC — Chen’s parity-free exact-one-marker conjecture
 
 The [prescribed-pair packing theorem](results/chen-parity-free-exact-one-marker/) resolves the first question of Chen’s Problem 6.5 for arbitrary undirected supply graphs. A controlled grid provides a doubled clique for fully attachable pairs; a residual exchange routes parallel pairs. The proof passed independent mathematical review. Prescribed parity remains open in [#1012](https://github.com/1337isnot1337/solved-conjectures/issues/1012). No Lean verification was performed. [Discovery and review issue #1011](https://github.com/1337isnot1337/solved-conjectures/issues/1011).
@@ -32,6 +244,10 @@ The [stable domination threshold](results/de-berg-sadhukhan-spieksma-stable-domi
 
 The [two-token chromatic counterexample](results/fernandes-two-token-chromatic/) refutes Conjecture A.1 in the 2026 paper by Fernandes et al. Five cycle factors give a five-coloring of the two-token graph, while the original eleven vertices require six colors. The independently reviewed proof also gives arbitrarily large counterexamples of both parities by complete joins. No Lean formalization was used. [Discovery and review issue #991](https://github.com/1337isnot1337/solved-conjectures/issues/991).
 
+## 2026-11-27 — Lean verification of the Byrne–Tait density gap
+
+Lean verifies Cinna Davis’s proof for every word length at least two, including nonnormal abelian subgroups. The strict build, axiom audit and stock-kernel replay passed. [Proof and verification receipt](results/byrne-tait-odd-sidon/README.md#lean-verification).
+
 ## 2026-11-27 — The sharp complementary algebraic-connectivity constant
 
 The dandelion theorem yields the exact universal lower bound on the larger algebraic connectivity of a graph and its complement. The four-vertex path uniquely attains the constant proposed in Afshari, Akbari, Moghaddamzadeh and Mohar’s 2018 closing question. [Proof and primary-source review](results/barrett-evans-hall-kempton-dandelion/SHARP-MAXIMUM.md)
@@ -51,6 +267,10 @@ The dandelion and its complement minimize the sum of the two algebraic connectiv
 ## 2026-11-27 — de Joannis de Verclos’s projective rigidity conjecture
 
 Adam Benazouz contributed the [reviewed written proof](results/de-verclos-projective-rigidity/PROOF.md), building on Cinna Davis’s secant and incidence arguments. A line-null planar probability measure whose support has Hausdorff dimension greater than one is determined up to projectivity by its finite order-type laws. The sampling measure itself need not have Hausdorff dimension greater than one.
+
+## 2026-11-27 — Sparse exceptional pairs in the site-centered distance problem
+
+A lower-moment bound on reflected pairs away from a chosen carrier gives a positive mean pinned-distance gap under an arbitrary fixed global quadratic bound on isosceles trapezoids. Generic unions of regular polygons show why one cannot simply pass to a positive-density subset satisfying the earlier hereditary hypothesis. [Proof and exact scope](results/erdos-general-position-pinned-distances/THIN-EXCEPTIONAL-PAIRS.md) · [Independent review](results/erdos-general-position-pinned-distances/THIN-EXCEPTIONAL-PAIRS-REVIEW.md)
 
 ## 2026-11-27 UTC — Sparse trapezoids and Erdős’s site-centered question
 
@@ -1244,7 +1464,9 @@ The [Lean proof](lean/Conjectures/GravgaardLeeLargeLuroth.lean) verifies Conject
 
 ## Gessel–Zhuang’s pinnacle-set gamma-positivity conjecture
 
-On 24 November 2026 the [complete Lean formalization](results/gessel-zhuang-pinnacle-gamma/LEAN-AUDIT.md) proved the literal pinnacle-set and peak-count inverse-descent polynomials gamma-positive for every positive size, with the original weight and center. Both source conjectures belong to one existing entry. The actual permutation/history bijection and statistic bridges, fixed-path real splitting and symmetry, and full gamma expansion are proved. All 25 project modules passed strict compilation, the all-owned axiom audit, and stock-kernel replay. Ira M. Gessel and Yan Zhuang are the original proposers; the existing proof credit to Cinna Davis and GPT-6.2 Astra and the prior-art and priority qualifications are preserved.
+The entry was removed from the catalogue on 28 November 2026.
+
+On 24 November 2026 the [complete Lean formalization](https://github.com/1337isnot1337/solved-conjectures/blob/44dd10073032d24897d2938328eb82e1a9a1a992/results/gessel-zhuang-pinnacle-gamma/LEAN-AUDIT.md) proved the literal pinnacle-set and peak-count inverse-descent polynomials gamma-positive for every positive size, with the original weight and center. Both source conjectures belong to one existing entry. The actual permutation/history bijection and statistic bridges, fixed-path real splitting and symmetry, and full gamma expansion are proved. All 25 project modules passed strict compilation, the all-owned axiom audit, and stock-kernel replay. Ira M. Gessel and Yan Zhuang are the original proposers; the existing proof credit to Cinna Davis and GPT-6.2 Astra and the prior-art and priority qualifications are preserved.
 
 ## Hajdu–Sárközy’s shifted-power perturbation conjecture
 
@@ -1349,10 +1571,10 @@ Four later proof packages targeted conjectures already present in the collection
 - [Charlton et al.’s distinct D’Arcais zeros question](results/darcais-distinct-right-half-plane-zeros/): Infinitely many distinct right-half-plane zero values via scaled entire limits, with the inverse-index scale on a positive-density family. Prior non-Hurwitz theorem credited.
 - [Fan–Tringali’s power-monoid length-set conjecture](results/fan-tringali-power-monoid-lengths/): Proof in the full original monoid scope. In the reduced setting, graph maximal cliques also permit arbitrary multiplicities of prescribed lengths.
 - [Burstein’s A218225 enumeration conjecture](results/burstein-a218225-enumeration/): Both previously unresolved avoidance classes have the same maximum-insertion tree and the recorded algebraic generating function. The earlier first class is credited.
-- [Sokal’s Apéry moment threshold](results/sokal-apery-moment-threshold/): Proof of the previously unresolved excluded interval, completing the classical threshold with the earlier positive result. The Hamburger exception at one quarter and a positive alternative proof are included.
+- [Sokal’s Apéry moment threshold](results/sokal-apery-moment-threshold/): The excluded interval combines with the earlier positive result to give the classical threshold. See the 28 November 2026 entry above for the earlier proof of the excluded interval. The Hamburger exception at one quarter and a positive alternative proof are included.
 
 The 2026-11-25 Lean checkpoint verifies the moment continuation, the lower-endpoint obstruction, and exact Hankel exclusions near zero and one quarter. [Scope](results/sokal-apery-moment-threshold/FORMALIZATION.md) · [Receipt](results/sokal-apery-moment-threshold/verification/receipt.json).
-- [Gessel–Zhuang’s pinnacle-set gamma-positivity conjecture](results/gessel-zhuang-pinnacle-gamma/): Proof for every fixed pinnacle set by real-rooted height-path refinements. Gives Conjecture 7.2 by summation; Conjecture 7.1 is separate.
+- [Gessel–Zhuang’s pinnacle-set gamma-positivity conjecture](https://github.com/1337isnot1337/solved-conjectures/tree/44dd10073032d24897d2938328eb82e1a9a1a992/results/gessel-zhuang-pinnacle-gamma/): Proof for every fixed pinnacle set by real-rooted height-path refinements. Gives Conjecture 7.2 by summation; Conjecture 7.1 is separate.
 - [Chappelon–Ramírez Alfonsín–Stamate’s leaf-type conjecture](results/chappelon-ramirez-stamate-leaf-type/): Uniform refutation of the original genus bound. The maximum leaf type at every large genus has leading coefficient two thirds and a sharp square-root-order deficit.
 - [Ferroni–Higashitani’s first-three interior Ehrhart question](results/ferroni-higashitani-early-interior-ehrhart/): A very ample, IDP counterfamily fails at the first three interior counts, answering Question 5.12(a). The already resolved part (b) is distinct.
 - [Ferroni–Morales–Panova’s cylindric Ehrhart-positivity conjecture](results/fmp-cylindric/): Refutes the exact relaxed-seam unpinned conjecture and proves positivity for standard periodic partition boundaries.

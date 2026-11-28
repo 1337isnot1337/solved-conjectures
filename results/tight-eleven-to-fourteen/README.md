@@ -19,4 +19,4 @@ python3 results/tight-eleven-to-fourteen/verify.py --legacy-log /tmp/lonely-runn
 
 ## Lean scope
 
-The displayed equality directions have their exact global values checked in Lean. The norm cutoffs and prime-selection steps are also checked under explicit smaller-dimensional runner bounds. The [exact conditional reduction](../../docs/loneliness-large-norm-lean.md) records the hypotheses and evidence. Those runner bounds, the exhaustive modular classifications and the uniqueness proofs remain open.
+The displayed equality directions have their exact global values checked in Lean. The norm cutoffs and prime-selection steps are also checked under explicit smaller-dimensional runner bounds. The [exact conditional reduction](../../docs/loneliness-large-norm-lean.md) records the hypotheses and evidence. Those runner bounds, the exhaustive modular classifications and the uniqueness proofs are outside this Lean verification.

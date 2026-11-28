@@ -1,7 +1,7 @@
 # Lean scope for Sokal’s Apéry moment threshold
 
-**Status: partial.** The formalization concerns the previously unresolved excluded
-interval of Sokal’s conjecture.
+**Status: partial.** The formalization concerns the excluded interval of Sokal’s conjecture.
+[Earlier proof and attribution](README.md).
 
 - An unshifted Hankel form gives unconditional exclusion for
   $0<x\le 1/40$. A shifted Hankel form gives unconditional exclusion at

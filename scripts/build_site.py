@@ -45,10 +45,16 @@ class ExternalCredit:
 
 
 EXTERNAL_CREDIT = {
+    "planar-subtraction-games": ExternalCredit(
+        "@NHLOCAL",
+        f"{REPOSITORY}/issues/997",
+        "NHLOCAL developed the construction and proof with OpenAI ChatGPT (GPT-6.2).",
+    ),
     "chen-khare-sahi-jack": ExternalCredit(
         "@WadeDavis",
         f"{REPOSITORY}/issues/201",
-        "The contributor developed the counterexample and its written proof with Codex.",
+        "WadeDavis developed the written counterexample with Codex. Leepokai formalized the target and separator, "
+        "and WadeDavis with Codex completed the source-generator verification.",
     ),
     "de-verclos-projective-rigidity": ExternalCredit(
         "@adamben04",
@@ -67,7 +73,18 @@ EXTERNAL_CREDIT = {
         "https://x.com/JesterInABarrel/status/2123233964827812334",
     ),
 }
-UNRANKED_SUPPLEMENTS = {"chow-conjecture"}
+UNRANKED_SUPPLEMENTS = {
+    "chow-conjecture",
+    # Kept as later derivations after a confirmed earlier public resolution.
+    "alexandersson-fuss-catalan",
+    "benfield-lippard-waring-gap-parity",
+    "byrne-tait-odd-sidon",
+    "erdos-hajnal-ordinal-square-chromatic",
+    "hkm-ehrhart",
+    "sokal-apery-moment-threshold",
+    "tight-seven-speeds",
+    "tight-six-speeds",
+}
 SCOPE_LABELS = {"partial": "Partial result on an open problem", "supplement": "Unranked supplement"}
 PARTIAL_CATEGORIES = {
     "circular-index-upper-half-remaining-deltas": "Graph theory and discrete geometry",
@@ -89,7 +106,21 @@ SOURCE_TITLES = {
     "docs/formalization.md": "Lean formalization guide",
 }
 STATUS_LABEL_SLUGS = {
+    "Heinig’s Andrásfai bipartification conjecture": "heinig-andrasfai-bipartification",
+    "Soukup’s complementary graph product problem": "soukup-complementary-graph-product",
+    "Bourin’s crossed-Heinz common-shift theorem": "bourin-crossed-heinz",
+    "Bourin’s crossed-Heinz partial theorems": "bourin-crossed-heinz",
+    "Erdős’s arbitrary-cardinal bipartization conjecture": "erdos-arbitrary-cardinal-bipartization",
+    "Buys–van den Heuvel–Kang’s average-degree occupancy conjecture": "buys-van-den-heuvel-kang-occupancy",
+    "Dall’Ara–Dumitrescu’s higher-dimensional cube covering question": "dallara-dumitrescu-cube-covering",
+    "Lambie-Hanson–Uhrik’s disjoint-type guessing problem": "lambie-hanson-uhrik-disjoint-type-guessing",
+    "Erdős–Galvin–Hajnal’s repeated-pair partition problem": "erdos-galvin-hajnal-repeated-pair-partition",
+    "Erdős–Galvin–Hajnal’s link-path partition problem": "erdos-galvin-hajnal-link-path-partition",
+    "Erdős–Galvin–Hajnal’s half-overlap hypergraph problem": "erdos-galvin-hajnal-half-overlap-hypergraphs",
+    "Erdős–Galvin–Hajnal’s rainbow-star girth problem": "erdos-galvin-hajnal-rainbow-star-girth",
+    "Erdős–Galvin–Hajnal’s continuum rainbow-star problem": "erdos-galvin-hajnal-continuum-rainbow-star",
     "Chen’s parity-free exact-one-marker conjecture": "chen-parity-free-exact-one-marker",
+    "Larsson–Saha–Yokoo’s periodicity and Gurvich–Vyalyi’s semilinearity conjectures": "planar-subtraction-games",
     "Cameron–Clow’s 2K₂-free path-perfect conjecture": "cameron-clow-twok2-free-path-perfect",
     "Cameron–Clow’s claw-free path-perfect conjecture": "cameron-clow-claw-free-path-perfect",
     "Cameron–Clow’s co-diamond path-perfect conjecture": "cameron-clow-co-diamond-path-perfect",
@@ -99,7 +130,10 @@ STATUS_LABEL_SLUGS = {
     "Fernandes et al.’s two-token chromatic conjecture": "fernandes-two-token-chromatic",
     "Frankl–Gehér–Sagdeev–Tóth’s strictly convex coloring conjecture": "frankl-geher-sagdeev-toth-strict-convexity",
     "de Joannis de Verclos’s projective rigidity conjecture": "de-verclos-projective-rigidity",
+    "Erdős–Galvin–Hajnal’s Shelah-graph avoidance problem": "erdos-galvin-hajnal-shelah-graph-avoidance",
     "Erdős–Hajnal’s ordinal-square chromatic problem": "erdos-hajnal-ordinal-square-chromatic",
+    "Abreu–Brondani–de Lima–Oliveira’s adjacency Nordhaus–Gaddum conjecture": "abreu-brondani-adjacency-nordhaus-gaddum",
+    "Kempton–Zaitzeff–Muthuprakash’s normalized Nordhaus–Gaddum conjecture": "normalized-nordhaus-gaddum",
     "Barrett–Evans–Hall–Kempton’s spectrally extreme graph conjecture": "barrett-evans-hall-kempton-se",
     "Barrett–Evans–Hall–Kempton’s dandelion conjecture": "barrett-evans-hall-kempton-dandelion",
     "Barrett–Evans–Hall–Kempton’s dandelion conjecture and connected-complement minimum": "barrett-evans-hall-kempton-dandelion",
@@ -179,7 +213,6 @@ STATUS_LABEL_SLUGS = {
     "Gawron–Miska–Ulas’s Thue–Morse sign-density conjecture": "gawron-miska-ulas-thue-morse-sign-density",
     "Fan–Tringali’s power-monoid length-set conjecture": "fan-tringali-power-monoid-lengths",
     "Sokal’s Apéry moment threshold": "sokal-apery-moment-threshold",
-    "Gessel–Zhuang’s pinnacle-set gamma-positivity conjecture": "gessel-zhuang-pinnacle-gamma",
     "Burstein’s descent-top shape-Wilf conjecture": "burstein-descent-top-shape-wilf",
     "Burstein’s A218225 enumeration conjecture": "burstein-a218225-enumeration",
     "Steinerberger’s quantitative Feldheim-tail conjecture": "steinerberger-feldheim-tail",

@@ -1,3 +1,4 @@
+import Conjectures.ByrneTaitOddSidon
 import Conjectures.SaganWilsonPlacticMode
 import Conjectures.SaganWilsonPlacticModeAlphabet
 import Conjectures.SaganWilsonPlacticModeCardinality
@@ -846,6 +847,20 @@ import Conjectures.CardonZeroSector
 import Conjectures.CardonZeroSectorAnalysis
 import Conjectures.CardonZeroSectorSmallDamping
 import Conjectures.ChappelonRamirezStamateLeafType
+import Conjectures.ChenKhareSahiJackSchur
+import Conjectures.ChenKhareSahiJackMonomials
+import Conjectures.ChenKhareSahiJackFamily
+import Conjectures.ChenKhareSahiJackUnique
+import Conjectures.ChenKhareSahiJackCertificate
+import Conjectures.ChenKhareSahiJackTheorem
+import Conjectures.ChenKhareSahiJackSource
+import Conjectures.ChenKhareSahiJackSourceData
+import Conjectures.ChenKhareSahiJackSourceFamily
+import Conjectures.ChenKhareSahiJackSourceSamples
+import Conjectures.ChenKhareSahiJackSourceBasis
+import Conjectures.ChenKhareSahiJackSourceWitness
+import Conjectures.ChenKhareSahiJackSourceSemiring
+import Conjectures.ChenKhareSahiJackSourceTheorem
 import Conjectures.ChenKhareSahiOrthogonalityData
 import Conjectures.ChenKhareSahiOrthogonalityTransition
 import Conjectures.ChenKhareSahiOrthogonalityGram
@@ -2012,6 +2027,7 @@ import Conjectures.WaringGapSymmetryResidues
 import Conjectures.WaringGapSymmetryLift
 import Conjectures.WaringGapSymmetryMonoid
 import Conjectures.WaringGapSymmetry
+import Conjectures.WaringGapSymmetryUniform
 
 import Conjectures.TomdifCircularIndexCertificates
 import Conjectures.TomdifCircularIndexBounds

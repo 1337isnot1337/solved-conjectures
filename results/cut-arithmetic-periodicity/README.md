@@ -4,7 +4,7 @@
 
 ## Result
 
-Dailly et al., Open Problem 4: finite arithmetic-periodicity test; both examples have preperiod 6, period 12, saltus 8.
+For the finite-cut-set case of Dailly et al.’s Open Problem 4, the test decides whether a supplied prefix and arithmetic tail give the game's actual Sprague–Grundy sequence. Both examples have preperiod 6, period 12 and saltus 8. The paper’s definition also permits infinite cut sets. [Open Problem 4 and the rules of CUT](https://arxiv.org/pdf/1803.02621#page=20).
 
 ## Proof and sources
 
@@ -22,10 +22,11 @@ See [the verification guide](../../docs/verification.md) for dependencies and th
 
 ## Formalization
 
-The general finite decision test, exhaustive candidate enumeration, and both
-concrete games are completely formalized. The decision construction proves exact
-graph, lower-value, and actual-option recognizers for every finite cut set and
-proposed finite-prefix arithmetic sequence.
+Lean verifies the terminating test for each supplied candidate, completeness
+of the finite candidate lists as their size bound increases, and both concrete
+games. Searching the lists with increasing bounds halts if a valid candidate
+exists. The question of whether a given game has any arithmetic tail is a
+separate problem. [Exact test and search scope](GENERAL_LEAN.md).
 
 `CutPeriod.Weight.both_games_exact` identifies the actual recursively defined
 games for cuts `{1,2,8}` and `{1,2,7,8}` with the stated sequence at every pile

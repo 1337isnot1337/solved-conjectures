@@ -4,6 +4,7 @@ set -euo pipefail
 export LEAN_NUM_THREADS=1
 cd "$(dirname "${BASH_SOURCE[0]}")/../lean"
 modules=(
+  Conjectures.ByrneTaitOddSidon
   Conjectures.SaganWilsonPlacticMode
   Conjectures.SaganWilsonPlacticModeAlphabet
   Conjectures.SaganWilsonPlacticModeCardinality
@@ -1569,6 +1570,20 @@ modules=(
   Conjectures.CardonZeroSectorAnalysis
   Conjectures.CardonZeroSectorSmallDamping
   Conjectures.ChappelonRamirezStamateLeafType
+  Conjectures.ChenKhareSahiJackSchur
+  Conjectures.ChenKhareSahiJackMonomials
+  Conjectures.ChenKhareSahiJackFamily
+  Conjectures.ChenKhareSahiJackUnique
+  Conjectures.ChenKhareSahiJackCertificate
+  Conjectures.ChenKhareSahiJackTheorem
+  Conjectures.ChenKhareSahiJackSource
+  Conjectures.ChenKhareSahiJackSourceData
+  Conjectures.ChenKhareSahiJackSourceFamily
+  Conjectures.ChenKhareSahiJackSourceSamples
+  Conjectures.ChenKhareSahiJackSourceBasis
+  Conjectures.ChenKhareSahiJackSourceWitness
+  Conjectures.ChenKhareSahiJackSourceSemiring
+  Conjectures.ChenKhareSahiJackSourceTheorem
   Conjectures.ChenKhareSahiOrthogonalityData
   Conjectures.ChenKhareSahiOrthogonalityTransition
   Conjectures.ChenKhareSahiOrthogonalityGram
@@ -3549,6 +3564,25 @@ modules=(
   Conjectures.WaringGapSymmetryLift
   Conjectures.WaringGapSymmetryMonoid
   Conjectures.WaringGapSymmetry
+  Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringWeylInq
+  Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringCount
+  Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringLemma6
+  Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringLemma3
+  Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringLemma7
+  Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringHolder
+  Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringCoeffBound
+  Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringIndStep
+  Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringQuadraticFibers
+  Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringQuadratic
+  Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringLemma8Form
+  Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringIndStep2Estimates
+  Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringIndStep2Counting
+  Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringIndStep2
+  Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringDensity
+  Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringLinnik
+  Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringTheorem2
+  Conjectures.WaringUpstream.D5.S3.Arith.Additive.BenfieldLippard.PositiveFixedLength
+  Conjectures.WaringGapSymmetryUniform
   Conjectures.TomVailayaColorTrace
   Conjectures.TomVailayaColorGluing
   Conjectures.TomVailayaPathRows
