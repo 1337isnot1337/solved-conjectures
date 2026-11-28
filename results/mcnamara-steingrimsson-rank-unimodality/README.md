@@ -4,7 +4,7 @@
 
 - [Complete proof and witness](PROOF.md)
 - [Exact Python checker](verify.py)
-- [Partial Lean formalization](FORMALIZATION.md)
+- [Complete Lean formalization](FORMALIZATION.md)
 - [Independent review, sources and attribution](AUDIT.md)
 
 **Lean status: complete for the original conjecture.** Lean proves that the literal interval is not weakly rank-unimodal and checks all three rank sizes above. See the [Lean proof and the pinned verification receipt](FORMALIZATION.md). Run `python3 verify.py` for the independent arithmetic check. External refereeing is separate.

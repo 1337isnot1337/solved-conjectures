@@ -217,7 +217,7 @@ All statements here are verified by `verify_part2.py` (standard library; reads `
 
 **7.4 Exhaustively excluded (UNSAT, cyclic ansatz with $`0 \in W_0`$, i.e. complete up to translation):** $`(q,r,g)`$ = (4,3,1), (4,3,2), (5,3,1), (5,4,1), (5,3,2), (5,4,2), (5,4,3), (6,5,1), (6,5,2), (7,4,1), (7,5,1), (7,6,1), (7,5,2), (8,5,1), (8,7,1), (9,5,1), (9,7,1), (9,8,1); undecided in 300 s: (7,4,2), (7,6,2), (8,5,2). Insertion into cyclic $`q=3`$ bases (one block, inserted vertex sets free): UNSAT for $`g = 2,3,4`$ (so no such graph for $`\Delta = 9, 13, 17`$ of this form); $`g = 5`$: $`D = 2, 3`$ UNSAT with blocks 3 colours apart; Family B with $`D = 3`$: UNSAT for $`g = 6, 7`$ (blocks 6 apart); one block on the $`q=4,g=3`$ base ($`\Delta = 19`$): UNSAT. $`K_{2m+1}`$ minus (near-perfect matching + one edge), single-edge classes, value $`\Delta + (m-1)/m`$: no perfect colouring for $`m = 3, 4`$. A fully general SAT search for $`n = 13`$, value $`29/3`$ ($`\Delta = 9`$) did not finish in 200 s.
 
-**Still open after this work, for simple graphs:** the denominator question for $`q \ge 6`$; $`\Delta \equiv 3 \pmod 4`$ (no example found); $`\Delta \in \{9,10,11,13,14,15,17,19,22,23\}`$; Problem 6 (non-trivial reading) for $`d \not\equiv 0 \bmod 4`$, $`d \ne 18`$.
+This paper leaves the simple-graph denominator question for $`q\ge 6`$ and the regular, connected version of Problem 6 for $`d\not\equiv 0\pmod 4`$, $`d\ne18`$, outside its scope. Subsequent constructions establish upper-half examples at every maximum degree from eight. [Combined existence theorem](../circular-index-upper-half-remaining-deltas/FORMALIZATION.md).
 
 
 ### Problem 7: Multigraph qualification
