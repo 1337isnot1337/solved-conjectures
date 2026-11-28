@@ -1,6 +1,6 @@
 # Lean formalization
 
-**Partial for the source formulation of Conjectures 10.1 and 10.2.** The pointwise counterexamples are unconditional. The uniform source formulation uses the published cofinite representation theorem as an explicit premise.
+**Complete for Conjecture 10.1 and the intended finite-domain formulation of Conjecture 10.2.** Lean checks both counterexamples with the uniform stabilization required by the paper.
 
 Brennan Benfield and Oliver Lippard, [Integers That Are Not the Sum of Positive Powers, arXiv:2404.08193v2, Conjecture 10.1](https://arxiv.org/html/2404.08193v2#S10.Thmtheorem1), assert the maximum/cardinality equality for the stabilized exception set at power-of-two exponents. This formalization follows the repository's [existing proof](PROOF.md) (Davis / GPT-6.2 Astra attribution), particularly its independent L-shaped Apéry certificate. The original [bounded prior-resolution search and priority caveat](AUDIT.md) remain unchanged.
 
@@ -15,6 +15,18 @@ The proof of strict inequality does not require a Lean proof of the exact numeri
 ## Uniform source statement
 
 `uniformly_stabilizes_of_cofinite` derives one stabilization cutoff from the existence of a fixed summand length representing all sufficiently large offsets. The argument pads the finite remaining pool of generated offsets up to a common bound. `uniformly_stabilized_counterexample` takes this premise at exponent 64 or 128 and gives a uniformly stabilized duplicate-free list, its maximum, the strict cardinality defect, and an explicit reflected pair of gaps. The premise is the cofinite consequence of [Theorem 1.1, credited to Zenkin](https://arxiv.org/html/2404.08193v2#Thmtheorem1). The source definition uses a single cutoff. [Source definition](https://arxiv.org/html/2404.08193v2#S10.SS2) · [Lean endpoint](../../lean/Conjectures/WaringGapSymmetry.lean) · [Updated scoped receipt](verification/uniform-stabilization-receipt.json).
+
+`source_symmetry_counterexample` discharges that premise through `cofinite_representations`, which converts the published Lean theorem `BenfieldLippard.eventual_fixed_length` to the offset convention. The conclusion gives one cutoff for all offsets at each witness exponent. This uses the [trureturing formalization and its Hilbert–Waring dependency](../../lean/Conjectures/WaringUpstream/PROVENANCE.md). [Source theorem in Lean](../../lean/Conjectures/WaringGapSymmetryUniform.lean) · [Strict scoped verification receipt](verification/source-symmetry-receipt.json) · [Runnable declaration audit](verification/SourceSymmetryAudit.lean).
+
+The pinned Lean 4.35.0 check rebuilt 26 project modules, audited 908 declarations and 19 registered endpoints, and replayed all 26 modules in the stock kernel. The audit allowed only `propext`, `Classical.choice`, and `Quot.sound`.
+
+To rebuild, audit and replay the exact closure with the [pinned toolchain](../../lean/lean-toolchain) and Mathlib cache, run:
+
+```sh
+python3 scripts/verify_lean_target.py --root Conjectures.WaringGapSymmetryUniform \
+  --require WaringGapSymmetryCore.source_symmetry_counterexample \
+  --out .candidate-artifacts/waring-gap-symmetry
+```
 
 ## Historical scoped verification receipt
 
