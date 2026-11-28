@@ -4,6 +4,10 @@
 
 The Lyapunov positivity conjecture follows negatively from Jin, Li, Hara and Chen’s earlier majorization construction. The separate direct rational proof is retained as an unranked supplement. The audit also records exact domains, missing hypotheses, corrected source equations, and the current scope of the Wild-number result. [Statement audit](docs/verification/published-statement-audit-2026-11-28.md) · [Lyapunov derivation](results/han-sabag-kostina-hassibi/PRIOR-CONSEQUENCE.md).
 
+## 28 November 2026 — Uniform Waring-gap symmetry verification
+
+Lean now verifies the Waring-gap symmetry counterexamples at exponents 64 and 128 with one stabilization cutoff for each entire gap set. The proof uses the published fixed-length Waring formalization and restores the complete verification badge. [Proof scope](results/benfield-lippard-waring-gap-symmetry/LEAN.md) · [Verification receipt](results/benfield-lippard-waring-gap-symmetry/verification/source-symmetry-receipt.json).
+
 ## 28 November 2026 — Statement audit follow-up
 
 The catalogue-wide pass records which mathematical statements and Lean endpoints were compared. The Waring symmetry proof now exports a uniform-cutoff theorem under the published cofiniteness premise. The symmetry and parity pages identify the exact pointwise Lean scope. The audit also corrects degree-bound hypotheses, verification labels and candidate scope. Alexandersson’s Fuss–Catalan entry is unranked and credits Ryan Halper’s earlier public proof. [Audit and corrections](docs/verification/statement-audit-20261128/README.md).

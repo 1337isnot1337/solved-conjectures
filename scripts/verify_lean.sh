@@ -3564,6 +3564,25 @@ modules=(
   Conjectures.WaringGapSymmetryLift
   Conjectures.WaringGapSymmetryMonoid
   Conjectures.WaringGapSymmetry
+  Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringWeylInq
+  Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringCount
+  Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringLemma6
+  Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringLemma3
+  Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringLemma7
+  Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringHolder
+  Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringCoeffBound
+  Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringIndStep
+  Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringQuadraticFibers
+  Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringQuadratic
+  Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringLemma8Form
+  Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringIndStep2Estimates
+  Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringIndStep2Counting
+  Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringIndStep2
+  Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringDensity
+  Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringLinnik
+  Conjectures.WaringUpstream.D5.S3.Arith.Additive.Waring.WaringTheorem2
+  Conjectures.WaringUpstream.D5.S3.Arith.Additive.BenfieldLippard.PositiveFixedLength
+  Conjectures.WaringGapSymmetryUniform
   Conjectures.TomVailayaColorTrace
   Conjectures.TomVailayaColorGluing
   Conjectures.TomVailayaPathRows
