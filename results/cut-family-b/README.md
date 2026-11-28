@@ -4,7 +4,7 @@
 
 ## Result
 
-Ellis–Thanatipanonda (2022), Conj. 2: nim-sequence matches the base game iff the least odd cut above 1 exceeds three times the least even cut.
+For CUT Family B, let `x` be the least even cut and `y` the least odd cut above 1. Ellis and Thanatipanonda’s Conjecture 2 asks whether `y > 3x` implies that the nim-sequence agrees with the base game `{1,x}` at every positive pile size. The proof establishes this implication and its converse.
 
 ## Proof and sources
 

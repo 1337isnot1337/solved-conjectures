@@ -1,6 +1,8 @@
 # Alexandersson's Fuss–Catalan conjecture
 
-Proved as a short deduction from classical results. The exact refinement comes from classical Kreweras/cycle-lemma enumeration, and its real-rooted binomial polynomial is already known from Bóna et al. and Wang–Zhang. The contribution recorded here is the positive scalar reduction for every Fuss parameter. The proof has been independently reviewed. Priority is qualified as described in NOVELTY.md; no claim of a new root-preserving method is made.
+**Prior work.** [Ryan Halper’s proof on Alexandersson’s site, 19 November 2026](https://github.com/PerAlexandersson/symmetricfunctions.com/commit/3d056f2a6f5e68d69ca614a7a310e4dbc1d6d96f) already proved the all-parameter formula, scalar reduction and real-rootedness before this repository recorded its proof on 20 November. This page records the later derivation and its explicit simple-root counts. It is unranked.
+
+The exact refinement comes from classical Kreweras and cycle-lemma enumeration. Bóna et al. and Wang–Zhang proved the real-rootedness of the ordinary-Dyck binomial polynomial. This derivation was independently reviewed.
 
 ## The theorem
 
