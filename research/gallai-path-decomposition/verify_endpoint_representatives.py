@@ -244,9 +244,75 @@ def dominating_pair(n, edges, labels):
     covered = [tuple(sorted(e)) for p in part for e in zip(p,p[1:])]
     want = set(edges) | {(u,n+s) for u in range(n) for s in labels[u]}
     assert len(covered) == len(want) and set(covered) == want
+    for r in (6,8,10):
+        finite_dominating_lift(n, part, transits, want, r)
+
+
+def finite_dominating_lift(n, part, transits, edge_set, r):
+    def is_transit(p):
+        return p[0] >= n and p[-1] >= n
+    low, high = part, part
+    while 2*transits > n:
+        high = low
+        i = next(i for i,p in enumerate(low) if is_transit(p))
+        p = low[i]
+        low = low[:i] + [p[:2],p[1:]] + low[i+1:]
+        transits -= 1
+    if 2*transits == n or low is part:
+        high = low
+    L = r//2
+    buckets = {n: [], n+1: [], -1: []}
+    for i, local in enumerate((low,high)):
+        for p in local:
+            marks = [v for v in (p[0],p[-1]) if v >= n]
+            assert marks
+            buckets[-1 if len(marks) == 2 else marks[0]].append((i,p))
+    patterns = []
+    while buckets[-1]:
+        pat = []
+        if buckets[n]:
+            i,p = buckets[n].pop()
+            pat.append((i,p if p[-1] == n else p[::-1]))
+        i,p = buckets[-1].pop()
+        pat.append((i,p if p[0] == n else p[::-1]))
+        if buckets[n+1]:
+            i,p = buckets[n+1].pop()
+            pat.append((i,p if p[0] == n+1 else p[::-1]))
+        patterns.append(pat)
+    for m in (n,n+1):
+        assert len(buckets[m]) % 2 == 0
+        while buckets[m]:
+            i,p = buckets[m].pop()
+            j,q = buckets[m].pop()
+            patterns.append([(i,p if p[-1] == m else p[::-1]),
+                             (j,q if q[0] == m else q[::-1])])
+    out = set()
+    for pattern in patterns:
+        for rep in range(L):
+            seq = []
+            for j,(which,piece) in enumerate(pattern):
+                c = ((rep+j)%L)*2 + which
+                lifted = [v+2+c*n if v < n else v-n for v in piece]
+                if seq:
+                    assert seq[-1] == lifted[0]
+                seq.extend(lifted if not seq else lifted[1:])
+            assert len(set(seq)) == len(seq)
+            es = {tuple(sorted(e)) for e in zip(seq,seq[1:])}
+            assert not out & es
+            out |= es
+    want = set()
+    for i in range(r):
+        def idx(v):
+            return v+2+i*n if v < n else v-n
+        want.update(tuple(sorted((idx(u),idx(v)))) for u,v in edge_set)
+    assert want == out
+    assert len(patterns)*L <= r*n//2
 
 
 def main():
+    # Two spanning rays can be isolated despite valid distinct starts.
+    obstruction = ((0,1),(1,2),(2,3),(3,4),(0,2),(2,4),(1,4),(1,3))
+    assert direct(obstruction + tuple((u,5) for u in range(5)))[0] == 3
     count = doubles = 0
     rng = Random(58300)
     for n in range(1, 5):
@@ -284,7 +350,7 @@ def main():
                       if rng.random() < (0.5 if n < 7 else 0.3))
         labels = [rng.choice(((0,), (1,), (0,1))) for _ in range(n)]
         dominating_pair(n,edges,labels)
-    print("900 dominating-pair constructions with arbitrary private edges")
+    print("900 dominating-pair local constructions and 2700 finite lifted covers")
     print(f"{lifts} exact symmetric lifts for universal mark sets")
     print(f"{count} exact Hall-deficiency comparisons; {doubles} exact double cones")
 
