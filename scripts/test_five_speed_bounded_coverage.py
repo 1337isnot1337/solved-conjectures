@@ -2,7 +2,6 @@
 """Mutation tests for bounded-map evidence and the fresh gate's added checks."""
 from __future__ import annotations
 
-import copy
 import io
 import json
 from pathlib import Path
