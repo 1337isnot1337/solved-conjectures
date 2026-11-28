@@ -69,8 +69,11 @@ class PreservedHistoryTests(unittest.TestCase):
             output = Path(directory) / "output"
             with patch.object(history.network, "api", side_effect=AssertionError("network")), \
                     patch.object(history.network, "request", side_effect=AssertionError("network")), \
+                    patch.object(history, "validate_historical_git",
+                                 wraps=history.validate_historical_git) as validate_git, \
                     patch("builtins.print") as printed:
                 history.reuse_preserved(self.model, self.original, output)
+            validate_git.assert_called_once_with(self.model["historical"])
             self.assertEqual({p.name: p.read_bytes() for p in output.iterdir()}, self.files)
             self.assertEqual(history.history_inventory(output, self.model),
                              self.model["historical"]["preserved_sha256"])
@@ -119,6 +122,16 @@ class PreservedHistoryTests(unittest.TestCase):
             output = Path(directory) / "output"
             with self.assertRaisesRegex(RuntimeError, "Historical index identity differs"):
                 history.reuse_preserved(self.model, self.original, output)
+            self.assertFalse(output.exists())
+
+    def test_historical_git_failure_prevents_output(self):
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory) / "output"
+            with patch.object(history, "validate_historical_git",
+                              side_effect=RuntimeError("Historical Git source differs")) as validate_git:
+                with self.assertRaisesRegex(RuntimeError, "Historical Git source differs"):
+                    history.reuse_preserved(self.model, self.original, output)
+            validate_git.assert_called_once_with(self.model["historical"])
             self.assertFalse(output.exists())
 
     def test_does_not_overwrite_nonempty_output(self):

@@ -236,6 +236,7 @@ def reuse_preserved(model, preserved, output):
             (stage / name).write_bytes(raw)
         require(history_inventory(stage, model) == expected,
                 "Preserved history inventory differs")
+    validate_historical_git(historical)
     output.mkdir(parents=True, exist_ok=True)
     for name, raw in files.items():
         (output / name).write_bytes(raw)
