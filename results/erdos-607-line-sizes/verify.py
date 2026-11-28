@@ -44,12 +44,14 @@ def main():
     parser.add_argument('--table', type=Path, help='OEIS b401948.txt')
     args = parser.parse_args()
     values = counts(10000)
-    assert values[:21] == enumerate_costs(20)
+    if values[:21] != enumerate_costs(20):
+        raise SystemExit('Counts disagree with direct enumeration up to n = 20.')
     print('All subsets of sizes 3..20 enumerated. Counts agree for n = 1..20.')
     if args.table:
         pairs = [tuple(map(int, line.split())) for line in args.table.read_text().splitlines()
                  if line.strip() and not line.lstrip().startswith('#')]
-        assert pairs == list(enumerate(values[1:], 1))
+        if pairs != list(enumerate(values[1:], 1)):
+            raise SystemExit('Index-value pairs disagree with Manyama’s table.')
         print('All 10,000 index-value pairs agree with Manyama’s table.')
     A = pi*pi/12 + log(2)**2/2
     c = 3/(16*sqrt(6*pi)*A**0.25)
