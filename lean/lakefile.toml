@@ -12,8 +12,7 @@ name = "Solitaire"
 
 [[lean_lib]]
 name = "Conjectures"
-# Large kernel-checked plane-partition certificates exceed 4,500 MB.
-moreLeanArgs = ["-j1", "-M6000"]
+moreLeanArgs = ["-j1", "-M4500"]
 
 [[lean_lib]]
 name = "ProofAudit"
