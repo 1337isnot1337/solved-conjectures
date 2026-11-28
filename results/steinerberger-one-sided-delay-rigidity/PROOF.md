@@ -7,7 +7,9 @@ f'(x+1)-f(x+1)=-f'(x-1)-f(x-1)
 \qquad\text{whenever } f(x)<0
 ```
 
-must be a constant plus a single sinusoidal mode. The counterexample below is smooth, periodic, sign-changing and of mean zero. Neither the published theorem about the equation imposed at **all** points of a periodic function nor the separate finite-maximizing-radius conjecture is being refuted.
+must be a constant plus a single sinusoidal mode. The counterexample below is smooth, periodic, sign-changing and of mean zero. Read literally, without periodicity, the statement already fails for any nonnegative non-sinusoid, so the periodic, sign-changing reading is the meaningful one. The published theorem about the equation imposed at **all** points of a periodic function is not contradicted. The separate finite-maximizing-radius conjecture is not addressed here.
+
+**Prior work.** The conjecture already fails by [Carlos Garzón and José Madrid, *On the frequency function of periodic quasianalytic and non-quasianalytic functions*, arXiv:2610.24953](https://arxiv.org/abs/2610.24953), posted 18 October 2026. Their Theorem 1.6(2) gives a smooth, periodic, mean-zero, non-sinusoidal function whose frequency function takes only the values 0 and q. Mean zero forces the value q at every negative point, and Steinerberger's own §3.1 derivation, rescaled by q, turns that function into a counterexample to this conjecture. They do not mention the delay statement. Below is a later and explicit counterexample, dated 27 November 2026, together with the exact classification of possible least periods. It is unranked and is not counted as a new resolution.
 
 ## Counterexample and exact period obstruction
 
@@ -33,4 +35,4 @@ In fact T is the least positive period: the strict minima of f are exactly Tℤ.
 
 ## Scope
 
-The positive plateau, mean-zero normalization and simple zeros rule out a vacuous sign condition or a null-set modification. The conclusion fails for every admissible T above, not just at one specially chosen period. See [coordination issue #1092](https://github.com/1337isnot1337/solved-conjectures/issues/1092).
+The positive plateau, mean-zero normalization and simple zeros rule out a vacuous sign condition or a null-set modification. The conclusion fails for every admissible T above, not just at one specially chosen period. Every counterexample must be non-analytic: for a real-analytic periodic f the identity holds on an open set, hence everywhere, and Theorem 3 of the source then makes f sinusoidal. See [coordination issue #1092](https://github.com/1337isnot1337/solved-conjectures/issues/1092).

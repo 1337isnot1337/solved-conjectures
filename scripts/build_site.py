@@ -82,6 +82,7 @@ UNRANKED_SUPPLEMENTS = {
     "erdos-hajnal-ordinal-square-chromatic",
     "hkm-ehrhart",
     "sokal-apery-moment-threshold",
+    "steinerberger-one-sided-delay-rigidity",
     "tight-seven-speeds",
     "tight-six-speeds",
 }
@@ -106,6 +107,7 @@ SOURCE_TITLES = {
     "docs/formalization.md": "Lean formalization guide",
 }
 STATUS_LABEL_SLUGS = {
+    "Steinerberger’s one-sided delay rigidity conjecture": "steinerberger-one-sided-delay-rigidity",
     "Heinig’s Andrásfai bipartification conjecture": "heinig-andrasfai-bipartification",
     "Soukup’s complementary graph product problem": "soukup-complementary-graph-product",
     "Bourin’s crossed-Heinz common-shift theorem": "bourin-crossed-heinz",
