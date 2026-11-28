@@ -72,7 +72,7 @@ theorem inverse_power_sums_strict (a : ℕ → ℝ) (p q : ℝ)
   have heq : (S ^ (q / p)) ^ (-1 / q) = S ^ (-1 / p) := by
     rw [← Real.rpow_mul hS.le]
     congr 1
-    field_simp [hp.ne', hq.ne'] <;> ring
+    field_simp [hp.ne', hq.ne']
   rw [heq] at hresult
   exact hresult
 
