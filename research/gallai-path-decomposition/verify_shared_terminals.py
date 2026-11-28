@@ -226,6 +226,13 @@ def check_rounding(n, marks, sub, shared, local, patt, x, optimum, r):
 
 def main():
     assert check(3, ((0, 2), (1, 2)), {0, 1})[0] == Fraction(1, 2)
+    # A new mark can decrease the rate by more than half, or increase it.
+    tail = ((0, 4), (1, 2), (1, 3), (1, 4), (2, 3))
+    assert check(5, tail, {4})[0] == 2
+    assert check(5, tail, {2, 4})[0] == 1
+    path = ((0, 1), (0, 3), (2, 3))
+    assert check(4, path, {2})[0] == Fraction(1, 2)
+    assert check(4, path, {0, 2})[0] == 1
     profiles = comparisons = 0
     for n in range(2, 5):
         possible = list(combinations(range(n), 2))
@@ -245,7 +252,7 @@ def main():
                         profiles += 1
                         comparisons += exact
     print(f"{profiles} rational LP optima and lifts; {comparisons} exact-cover comparisons")
-    print(f"{3*(profiles+1)} explicit rounded covers of arbitrary copy counts")
+    print(f"{3*(profiles+5)} explicit rounded covers of arbitrary copy counts")
 
 
 if __name__ == "__main__":
