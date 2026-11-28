@@ -2,6 +2,14 @@
 
 This file records **what the sources establish**, not a claim of exhaustive publication priority. No prior explicit **non-spider** positive-coefficient example was located in the searches below. Independent expert review could identify earlier implicit examples.
 
+## Correction to the sign priority, 28 November 2026
+
+Tang, Wang and Wang’s October preprint gives the non-spider caterpillar $`G_{10}=C(1,0^8,1,2,0^6,1)`$ and proves it has all connected partition types. Its maximum degree is four and its order is 23. Its coefficient $`[e_3 e_2^{10}]X_{G_{10}}`$ is $+5$, so that earlier construction already supplies a non-spider witness for the sign question. The source paper gives the tree and its connected-partition property. The coefficient is evaluated here. [Proposition 5.2 and §6](https://arxiv.org/html/2610.39481v1#S6).
+
+Use the three-color specialization from the [31-vertex proof](PROOF.md#exact-elementary-coefficient). At $`(1+t/2,-1+t/2,-t)`$ the linear term is the desired coefficient because $e_1=0$, $e_2=-1+O(t^2)$ and $e_3=t+O(t^2)$. The bipartition classes have sizes 12 and 11. The two-color contribution is $-1$. Among vertices whose deletion leaves all components of even order, the size-12 class has four degree-two vertices and three leaves. The size-11 class has three degree-two vertices and two leaves. One use of the third color therefore contributes $`4\cdot4+3\cdot2-3\cdot4-2\cdot2=6`$, giving $-1+6=5$. Counting connected partitions with Li’s Theorem 4.1 and evaluating the three-color polynomial both give this value.
+
+The unique degree-four vertex of $G_{10}$ has two leaf neighbors and $G_{10}$ has only one partition into a triple and pairs. The 31-vertex tree in this repository gives a separate non-caterpillar witness with eight such partitions and a unique degree-four vertex adjacent to just one leaf. [The distinct 31-vertex witness](README.md).
+
 ## Li's precise questions (2026)
 
 Ethan Y. H. Li, [*A quantitative way to e-positivity of trees*](https://arxiv.org/abs/2503.09484), version 2 dated 10 February 2026, Section 4 (printed p. 16):

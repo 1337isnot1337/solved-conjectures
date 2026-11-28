@@ -15,6 +15,8 @@ For a real kernel $`K(x,y)`$, sign regularity of all orders means that, at each 
 
 have one common weak sign. Strict sign regularity means that these determinants never vanish. A kernel is strictly totally positive when all these signs are positive.
 
+Item 11 states $`c>d`$ without an explicit domain. The theorem below adopts the positive-argument setting of the neighboring gamma examples. Allowing arbitrary real arguments where the quotient is defined makes even order-one sign regularity false. Take $`c=-1`$, $`d=-3/2`$, and both node sets equal to $`\{5/8,1\}`$. At $`(5/8,5/8)`$ the quotient is $`\Gamma(1/4)/\Gamma(-1/4)\lt0`$, since $`\Gamma(-1/4)=-4\Gamma(3/4)`$. At $`(1,1)`$ it is $`\Gamma(1)/\Gamma(1/2)>0`$. All four entries are finite. [Source, Section 3, item 11](https://arxiv.org/html/2408.01755v2#S3).
+
 Write
 
 ```math
