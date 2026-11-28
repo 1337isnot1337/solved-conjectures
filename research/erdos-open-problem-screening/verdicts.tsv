@@ -19,3 +19,68 @@ number	date	verdict	note
 1210	2026-11-28	hard	needs a short-interval sieve beyond the parity barrier
 62	2026-11-28	hard	judged very hard on first screen
 614	2026-11-28	hard	equivalent to Turan numbers of minimum-degree-2 families
+138	2026-11-28	resolved-elsewhere	lim W(k)^{1/k} = infinity, OpenAI internal model Sep 2026 [OAI26] (formal-conjectures 138.lean)
+371	2026-11-28	resolved-elsewhere	density 1/2 proved, OpenAI internal model Sep 2026 [OAI26a] (formal-conjectures 371.lean)
+416	2026-11-28	resolved-elsewhere	V(2x)/V(x)->2 and an asymptotic formula, OpenAI Math Release Sep 2026 [OAI26a] (formal-conjectures 416.lean)
+431	2026-11-28	resolved-elsewhere	disproved, OpenAI internal model Sep 2026 [OAI26a] (formal-conjectures 431.lean)
+508	2026-11-28	hard	chi(R^2) >= 6 proved by OpenAI Sep 2026 [OAI26]; 6 versus 7 is Hadwiger-Nelson (formal-conjectures 508.lean)
+821	2026-11-28	resolved-elsewhere	proved in [OpenAI26] (formal-conjectures 821.lean)
+952	2026-11-28	resolved-elsewhere	disproved, OpenAI internal model Sep 2026 [OAI26a] (formal-conjectures 952.lean)
+968	2026-11-28	resolved-elsewhere	positive lower density, OpenAI internal model Sep 2026 [OAI26a] (formal-conjectures 968.lean)
+1150	2026-11-28	resolved-elsewhere	disproved, OpenAI internal model Sep 2026 [OAI26a] (formal-conjectures 1150.lean)
+341	2026-11-28	resolved-elsewhere	answer no, Li [Li26] with GPT-5.6 Sol (formal-conjectures 341.lean)
+424	2026-11-28	resolved-elsewhere	positive lower density, Korsky [Ko26] with ChatGPT 5.6 Pro (formal-conjectures 424.lean)
+520	2026-11-28	resolved-elsewhere	answer no, Hoystad [Ho26] with GPT-5.6 Pro and Claude (formal-conjectures 520.lean)
+539	2026-11-28	resolved-elsewhere	Theta(n^{2/3}) answered negatively, [Sc+26, Thm A.1] (formal-conjectures 539.lean)
+675	2026-11-28	resolved-elsewhere	yes, Ho [Ho26]: t_n > exp(n^c) for c < 25/72 (formal-conjectures 675.lean)
+817	2026-11-28	resolved-elsewhere	no, Costa [Co26, Cor 1.2]: liminf g_3(n)/3^n = 0 (formal-conjectures 817.lean)
+635	2026-11-28	resolved-elsewhere	second question yes, ChatGPT-5.2 prompted by Leeham; Tao remark (problem page)
+129	2026-11-28	resolved-elsewhere	disproved as written, Girao: R(n;3,2) >= C^n (problem page)
+1070	2026-11-28	resolved-elsewhere	second part no, Ducz-Varga [DuVa26, Thm 1] (formal-conjectures 1070.lean)
+1033	2026-11-28	resolved-elsewhere	no, butterfly-graph blow-up (forum, June-July 2026; formal-conjectures 1033.lean)
+983	2026-11-28	resolved-elsewhere	first part no, Liam Price and GPT-5.5 Pro (forum post 6104)
+887	2026-11-28	resolved-elsewhere	no, m-czech (forum post 7374, July 2026), C = 31
+1182	2026-11-28	resolved-elsewhere	third part no, Brandt [Br96] F(n) <= 84n (formal-conjectures 1182.lean)
+1097	2026-11-28	resolved-elsewhere	O(n^{3/2}) prediction disproved via Bourgain sums-differences equivalence (formal-conjectures 1097.lean)
+1054	2026-11-28	resolved-elsewhere	no, Tao and Tao-Kovac small-ratio bound (formal-conjectures 1054.lean)
+985	2026-11-28	resolved-elsewhere	yes: GRH result [MTT16] plus finite check; GRH counted as proved since Alpoge 2026-11-20 (formal-conjectures 985.lean)
+970	2026-11-28	ruled-out	h(k) << k^2 proved, OpenAI Sep 2026 [OAI26a]; remainder is order-of-magnitude estimation
+687	2026-11-28	ruled-out	Y(x) = o(x^2) follows from OpenAI h(k) << k^2 [OAI26a]; remainder is estimation
+604	2026-11-28	hard	weak form proved by OpenAI [OAI26]; n/sqrt(log n) form is the pinned-distance problem
+1111	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
+805	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
+667	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
+1035	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
+576	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
+627	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
+643	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
+665	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
+1157	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
+1066	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
+1084	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
+668	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
+660	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
+831	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
+827	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
+669	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
+102	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
+1172	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
+1173	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
+1170	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
+592	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
+1203	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
+826	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
+452	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
+1184	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
+462	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
+385	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
+463	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
+413	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
+1093	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
+961	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
+929	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
+1094	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
+1109	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
+1101	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
+1108	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
+938	2026-11-28	in-progress	session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
