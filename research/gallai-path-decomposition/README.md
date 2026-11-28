@@ -59,3 +59,7 @@ Splitting a path and joining across an articulation are classical moves; see [Zh
 - [Pendant-edge probes](PENDANT-PROBES.md) recover capped and uncapped root budgets via exact ordinary path numbers. Saturated probes transfer Fan's theorem to endpoint bounds outside marked vertices and give a rooted criterion for all branches at one cut vertex. The [checker](verify_pendant_probes.py) tests the transfer and two- and three-copy counts.
 
 - [Exact branch replacement](BRANCH-REPLACEMENT.md) replaces all but one branch at an articulation by leaves and adds one scalar cost per replaced branch. It gives a two-copy rooted-defect test and a minimum-counterexample reduction. The [checker](verify_branch_replacement.py) compares the exact value with direct enumeration.
+
+## Cuts in edges
+
+[Connector rings and bridge trees](CONNECTOR-RINGS.md) give exact gluing costs across edge cuts. The formula applies to ear subdivisions and constrains degree-one and degree-two supports in a smallest counterexample. See the [direct checker](verify_connector_rings.py).
