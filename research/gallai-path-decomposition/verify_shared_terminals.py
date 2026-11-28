@@ -158,7 +158,70 @@ def check(n, edges, marks):
             value = direct(sorted(big))[0] if big else 0
             assert value >= r*opt - len(shared)
             exact += 1
+    for r in (7, 11, 23):
+        check_rounding(n, marks, sub, shared, local, patt, x, opt, r)
     return opt, exact
+
+
+def check_rounding(n, marks, sub, shared, local, patt, x, optimum, r):
+    """One explicit rounding/matching witness, at a non-divisible copy count."""
+    from collections import Counter
+    from random import Random
+    rng = Random(r + len(sub))
+    D = len(next(iter(local)))
+    s = len(marks)
+    m = len(sub)
+    mats = list(joined_maps(n, marks, r))
+    bins = [[] for _ in range(D)]
+    seed = next(iter(local.values()))
+    witnesses = [w for a, w in zip(x, local.values()) for _ in range(int(r*a))]
+    witnesses += [seed] * (r - len(witnesses))
+    for i, w in enumerate(witnesses):
+        for t, v in w:
+            bins[t].append((i, v))
+    planned = [slot for a, (_, slot) in zip(x[len(local):], patt.values())
+               for _ in range(int(r*a))]
+    want = Counter(t for p in planned for t, _ in p)
+    K = sum(a > 0 for a in x[:len(local)])
+    J = sum(a > 0 for a in x[len(local):])
+    assert K + J <= D + 1
+    dropped = 0
+    while bad_types := [t for t in want if want[t] > len(bins[t])]:
+        i = next(i for i, pat in enumerate(planned)
+                 if any(t == bad_types[0] for t, _ in pat))
+        want.subtract(t for t, _ in planned.pop(i))
+        dropped += 1
+    assert dropped <= K*m
+    unused = sum(map(len, bins)) - sum(want.values())
+    assert unused <= K*(s+2)*m + J*(s+1)
+    for b in bins:
+        rng.shuffle(b)
+    output = list(shared)
+    conflicts = 0
+    for slots in planned:
+        parts = [(bins[t].pop(), slot) for t, slot in slots]
+        copies = [i for (i, _), _ in parts]
+        if len(set(copies)) != len(copies):
+            conflicts += 1
+            output.extend(tuple(mats[i][v] for v in path) for (i, path), _ in parts)
+            continue
+        out = []
+        for j, ((i, path), slot) in enumerate(parts):
+            if slot and (path[0] != slot[0] if len(slot) == 2 or j
+                         else path[-1] != slot[0]):
+                path = path[::-1]
+            lifted = [mats[i][v] for v in path]
+            if out:
+                assert out[-1] == lifted[0]
+            out.extend(lifted if not out else lifted[1:])
+        output.append(tuple(out))
+    output.extend(tuple(mats[i][v] for v in path) for b in bins for i, path in b)
+    assert conflicts <= 2*m*s*D
+    assert all(len(p) >= 2 and len(set(p)) == len(p) for p in output)
+    e = [edge_set(p) for p in output]
+    assert sum(map(len, e)) == len(set().union(*e))
+    assert set().union(*e) == host(n, tuple(sub) + tuple(shared), marks, r)
+    assert len(output) <= r*optimum + (D+1)*((s+2)*m+s+1) + 2*m*s*s*D + len(shared)
 
 
 def main():
@@ -182,6 +245,7 @@ def main():
                         profiles += 1
                         comparisons += exact
     print(f"{profiles} rational LP optima and lifts; {comparisons} exact-cover comparisons")
+    print(f"{3*(profiles+1)} explicit rounded covers of arbitrary copy counts")
 
 
 if __name__ == "__main__":
