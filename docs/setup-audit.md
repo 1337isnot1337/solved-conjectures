@@ -60,3 +60,19 @@ The audit covers the newcomer documentation/site path and the Lean bootstrap
 instructions, not every mathematical verifier, full Lean verification, Windows
 native shells, or public-site deployment. No script changes were necessary for
 the observed setup failures.
+
+## Full Lean CI follow-up
+
+The first PR's full Lean job failed on pre-existing plane-partition certificates:
+indices 164–183 and 184–199 terminated with excessive interpreter memory
+consumption (exit 134); the sign checks at indices 247–250 exceeded the kernel's
+memory limit. This is separate from the successful documentation/site path.
+
+The two earlier batches now disable asynchronous declaration elaboration, as the
+240–250 batch already did. The later batch checks each of the four sign
+obligations separately so one kernel reduction does not retain the work for all
+four. The mathematical statements, `decide +kernel` verification, axiom audit,
+full replay, and existing 4,500 MB process memory ceiling are unchanged. These
+are memory-management fixes, not a relaxation of the accepted proof policy.
+Targeted and hosted verification receipts belong to the PR; these edits alone
+are not evidence that the complete Lean gate passed.
