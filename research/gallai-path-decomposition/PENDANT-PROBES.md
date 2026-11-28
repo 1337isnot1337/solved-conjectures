@@ -27,8 +27,7 @@ In particular, to compute the minimum endpoint count outside a selected vertex s
 
 For a single root $`v`$ write $`c_v(\mathcal D)=2p(\mathcal D)-e_v(\mathcal D)`$ and let $`H^{+t}`$ denote adding $`t`$ leaves there. The preceding formula is equivalently
 ```math
-p(H^{+t})=\min_{\mathcal D}\max\left\{p(\mathcal D),\
-\left\lceil\frac{t+c_v(\mathcal D)}2\right\rceil\right\}.
+p(H^{+t})=\min_{\mathcal D}\max\left\{p(\mathcal D), \left\lceil\frac{t+c_v(\mathcal D)}2\right\rceil\right\}.
 ```
 Thus for $`K\ge p(H)`$ the largest probe size with $`p(H^{+t})\le K`$ is
 ```math
