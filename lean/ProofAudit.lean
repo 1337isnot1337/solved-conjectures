@@ -13509,6 +13509,8 @@ run_cmd do
     `WaringGapSymmetryCore.not_conjecture10_1,
     `WaringGapSymmetryCore.not_reflection_conjecture,
     `WaringGapSymmetryCore.stabilized_matches,
+    `WaringGapSymmetryCore.uniformly_stabilizes_of_cofinite,
+    `WaringGapSymmetryCore.uniformly_stabilized_counterexample,
     `WaringGapSymmetryCore.stableList_nodup,
     `WaringGapSymmetryCore.stableList_mem,
     `WaringGapSymmetryCore.stableList_length,

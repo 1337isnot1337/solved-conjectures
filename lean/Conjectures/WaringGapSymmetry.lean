@@ -217,6 +217,45 @@ theorem stabilized_matches (e : Nat) (B : Nat → Prop)
     obtain ⟨hn,K,hK⟩ := hn
     exact (hJ (J+K) (by omega) n).mpr ⟨hn,hK (J+K) (by omega)⟩
 
+/-- The cofinite fixed-length conclusion of Benfield–Lippard Theorem 1.1
+  implies uniform stabilization. A common padding bound handles all
+  representable offsets below the cofinite threshold. -/
+theorem uniformly_stabilizes_of_cofinite (e : Nat)
+    (hcofinite : ∃ j N, ∀ n, N ≤ n → Represents e j n) :
+    Stabilizes e (StableException e) := by
+  have padTo {j n J : Nat} (h : Represents e j n) (hj : j ≤ J) :
+      Represents e J n := by
+    simpa [Nat.add_sub_of_le hj] using rep_pad e j n h (J - j)
+  have bounded (N : Nat) : ∃ j, ∀ n, n < N → Generated e n → Represents e j n := by
+    induction N with
+    | zero => exact ⟨0, fun _ hn => False.elim (Nat.not_lt_zero _ hn)⟩
+    | succ N ih =>
+      obtain ⟨j, hj⟩ := ih
+      by_cases hN : Generated e N
+      · obtain ⟨k, hk⟩ := rep_of_generated e N hN
+        refine ⟨j+k, ?_⟩
+        intro n hn hg
+        by_cases heq : n = N
+        · subst n
+          exact padTo hk (by omega)
+        · exact padTo (hj n (by omega) hg) (by omega)
+      · exact ⟨j, fun n hn hg => hj n (by
+          have hne : n ≠ N := fun heq => hN (heq ▸ hg)
+          omega) hg⟩
+  obtain ⟨j, N, hj⟩ := hcofinite
+  obtain ⟨k, hk⟩ := bounded N
+  refine ⟨j+k, ?_⟩
+  intro J hJ n
+  constructor
+  · intro hs
+    exact ⟨hs.1, fun hr => (stable_iff e n).mp hs (generated_of_rep e J n hr)⟩
+  · rintro ⟨_, hn⟩
+    apply (stable_iff e n).mpr
+    intro hg
+    by_cases hN : N ≤ n
+    · exact hn (padTo (hj n hN) (by omega))
+    · exact hn (padTo (hk n (by omega) hg) (by omega))
+
 theorem count_filter_range (s : Nat → Bool) (N : Nat) :
     ((List.range N).filter (fun n => !(s n))).length=prefixSum (gapBit s) N := by
   induction N with
@@ -248,8 +287,7 @@ theorem stableList_mem (e F n : Nat) (hF : IsLargestStableException e F) :
       fun hs => (stable_iff e n).mp hs ((memberBit_true e n).mp h)
     simp [hs]
 
-/-- Strict inequality for the actual cardinality of the paper's B-set,
-given as a duplicate-free list with precisely its members. -/
+/-- Strict inequality for the cardinality of the pointwise eventual gap set. -/
 theorem stable_list_counterexample64 :
     ∃ F : Nat, ∃ B : List Nat, IsLargestStableException 64 F ∧
       B.Nodup ∧ (∀ n, n∈B ↔ StableException 64 n) ∧
@@ -267,6 +305,29 @@ theorem stable_list_counterexample128 :
   obtain ⟨F,t,hF,ht,h1,h2,hdef⟩ := benfield_lippard_128
   refine ⟨F,stableList 128 F,hF,stableList_nodup 128 F,
     fun n => stableList_mem 128 F n hF,?_⟩
+  rw [stableList_length]
+  exact hdef
+
+/-- Both source conclusions for the paper's uniformly stabilized set.
+  The only external input is the cofinite fixed-length conclusion at the
+  chosen exponent. -/
+theorem uniformly_stabilized_counterexample (e : Nat) (he : e = 64 ∨ e = 128)
+    (hcofinite : ∃ j N, ∀ n, N ≤ n → Represents e j n) :
+    ∃ (F t : Nat) (B : List Nat),
+      Stabilizes e (fun n => n ∈ B) ∧ B.Nodup ∧
+        F ∈ B ∧ (∀ n, n ∈ B → n ≤ F) ∧ t < F ∧ t ∈ B ∧ F-t ∈ B ∧
+        F+1 < 2*B.length := by
+  have hw : Nonempty (DoubleGapWitness (Generated e)) := by
+    rcases he with rfl | rfl
+    · exact ⟨generatedWitness64⟩
+    · exact ⟨generatedWitness128⟩
+  obtain ⟨w⟩ := hw
+  obtain ⟨hF, ht, h1, h2, hdef⟩ := stable_symmetry_defect e w
+  have hmem := fun n => stableList_mem e w.F n hF
+  obtain ⟨J, hJ⟩ := uniformly_stabilizes_of_cofinite e hcofinite
+  refine ⟨w.F, w.t, stableList e w.F, ⟨J, fun j hj n => (hmem n).trans (hJ j hj n)⟩,
+    stableList_nodup e w.F, (hmem _).mpr hF.1, fun n hn => hF.2 n ((hmem _).mp hn),
+    ht, (hmem _).mpr h1, (hmem _).mpr h2, ?_⟩
   rw [stableList_length]
   exact hdef
 

@@ -2,7 +2,7 @@
 
 [Lean module](../../lean/Conjectures/BenfieldLippardParity.lean) · [Written proof](PROOF.md) · [Original source, §10.1](https://arxiv.org/html/2404.08193v2#S10.Thmtheorem4)
 
-The endpoint `BenfieldLippardParity.benfieldLippard_conj10_4` proves both assertions of Conjecture 10.4 for every exponent at least two. It defines representability using a list of exactly `j` positive bases whose powers sum to `j + n`; stability requires this for all sufficiently large `j`. The exact finite set has as members precisely the positive offsets that fail this stability condition. It has an odd largest element and odd cardinality.
+The endpoint `BenfieldLippardParity.benfieldLippard_conj10_4` proves both parities for every exponent at least two using the pointwise eventual gap set. It defines representability using a list of exactly `j` positive bases whose powers sum to `j + n`; stability requires this for all sufficiently large `j`. The exact finite set has as members precisely the positive offsets that fail this stability condition. It has an odd largest element and odd cardinality. The paper uses a common cutoff for the entire set. The [written proof](PROOF.md) identifies the two sets by the published cofinite fixed-length result and finite padding. The parity endpoint here uses the pointwise definition.
 
 Adding the first odd shifted-power generator pairs the even gaps with the odd gaps above that generator. Below it, the odd offsets form a set of odd cardinality. An even largest gap would have a strictly larger odd partner. The stronger two-adic congruences in the written proof are **not** formalized here.
 
