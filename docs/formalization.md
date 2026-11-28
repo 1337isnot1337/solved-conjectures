@@ -100,7 +100,7 @@ Lean checks 43 finite simple graphs from the published colouring records. All 32
 
 Lean verifies the exact maximum at each of the 40 reported sizes, including attainment at a rational time. The upper bound holds at every real time. [Proof and reproduction](../results/shifted-lonely-runner-counterexamples/FORMALIZATION.md).
 
-The fixed-seed weighted extension has a Lean reduction from the finite sweep to the real-time obstruction for seven arbitrary extra runners. The reducer checks seed exclusion, exact phase sweeps, the unbounded-speed tail and weighted subadditivity. The standard-library verifier evaluates the concrete finite sweep. [Weighted proof and receipt](../results/shifted-lonely-runner-counterexamples/WEIGHTED_RESIDUAL.md).
+The fixed-seed weighted extension has a Lean reduction from the finite sweep to the real-time obstruction for seven arbitrary extra runners. The reducer checks seed exclusion, exact phase sweeps, the unbounded-speed tail and weighted subadditivity. The finite sweep itself stays a hypothesis. It was evaluated by `#eval` and cross-checked by the independent standard-library verifier, which uses a separate algorithm and does not discharge `checkFiniteSpeed` in Lean. [Weighted proof and receipt](../results/shifted-lonely-runner-counterexamples/WEIGHTED_RESIDUAL.md).
 
 ## Dukes’s revstack interlacing conjecture
 
