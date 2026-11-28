@@ -90,6 +90,12 @@ jobs:
           python3 results/erdos-galvin-hajnal-link-path-partition/verify_shadow.py
           python3 results/erdos-galvin-hajnal-link-path-partition/density/verify_density.py
 
+      - name: Check the selected-path and amalgamation lemmas for four-configuration avoidance
+        run: |
+          python3 results/erdos-galvin-hajnal-four-configuration-avoidance/check_path_selection.py
+          python3 results/erdos-galvin-hajnal-four-configuration-avoidance/check_amalgamation.py
+          python3 results/erdos-galvin-hajnal-four-configuration-avoidance/check_sealed_projections.py
+
       - name: Check disjoint-type guessing flags
         run: |
           python3 results/lambie-hanson-uhrik-disjoint-type-guessing/check_flags.py

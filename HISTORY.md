@@ -1,5 +1,9 @@
 # History
 
+## 28 November 2026 — Erdős–Galvin–Hajnal’s four-configuration avoidance problem
+
+Cinna Davis’s proofs settle Erdős–Galvin–Hajnal Problem 9/C (1975) by relative independence. Under CH a selected-path triple system on the first uncountable ordinal is uncountably chromatic and omits the four configurations, and one Cohen real gives the same over any ZFC ground. In Todorčević’s rainbow model every such system is countably colorable, a direction that also follows from the published link-path result. It is ranked 29, tied with the Problem 8/D and 8/E entries, which were settled by the same kind of independence proof; its negative half follows from 8/E, so it is not ranked above them. [Landing page](results/erdos-galvin-hajnal-four-configuration-avoidance/) · [Independent review](results/erdos-galvin-hajnal-four-configuration-avoidance/REVIEW.md)
+
 ## 28 November 2026 — Published statement audit
 
 The Lyapunov positivity conjecture follows negatively from Jin, Li, Hara and Chen’s earlier majorization construction. The separate direct rational proof is retained as an unranked supplement. The audit also records exact domains, missing hypotheses, corrected source equations, and the current scope of the Wild-number result. [Statement audit](docs/verification/published-statement-audit-2026-11-28.md) · [Lyapunov derivation](results/han-sabag-kostina-hassibi/PRIOR-CONSEQUENCE.md).
