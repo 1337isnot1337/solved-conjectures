@@ -1,9 +1,7 @@
 import Mathlib.RingTheory.PowerSeries.Exp
 import Mathlib.NumberTheory.ArithmeticFunction.Misc
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
-import Lean.Elab.Tactic.Omega
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Positivity
+import Mathlib.Tactic
 
 /-! The literal sigma-one D’Arcais series and the root-inequality propagation. -/
 

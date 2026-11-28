@@ -1,5 +1,4 @@
 import Conjectures.OrdinaryDarcaisRows
-import Mathlib.Tactic.IntervalCases
 
 /-! Candidate rows for the finite ordinary D’Arcais checks. Each successor
 row is checked against the recurrence before the data are used. -/

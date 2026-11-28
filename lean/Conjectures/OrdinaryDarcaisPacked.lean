@@ -1,8 +1,6 @@
 import Mathlib.Algebra.Polynomial.Inductions
 import Mathlib.Algebra.Polynomial.Eval.Degree
-import Mathlib.Basic.Real.Basic
-import Lean.Elab.Tactic.NormCast
-import Lean.Elab.Tactic.Omega
+import Mathlib.Tactic
 
 /-! Exact coefficientwise comparison by base digits, with an explicit no-carry bound. -/
 

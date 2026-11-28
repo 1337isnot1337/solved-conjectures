@@ -3,9 +3,7 @@ module
 public import Mathlib.Algebra.Polynomial.Coeff
 public import Mathlib.Data.Finset.Powerset
 public import Mathlib.Data.Finset.Card
-public import Mathlib.Basic.Real.Basic
-public import Mathlib.Algebra.BigOperators.Group.Finset.Powerset
-public import Lean.Elab.Tactic.Omega
+public import Mathlib.Tactic
 
 /-! Parking preference words and partial objects for the marked-excedance count. -/
 
