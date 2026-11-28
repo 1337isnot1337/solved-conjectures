@@ -4,4 +4,4 @@
 
 Independent audit checked the paired-peak tail, nearest-pole estimates, derivative criterion, reciprocal symmetry and induction. The exact rational sign solver independently certified every transition from 3→4 through 127→128. This is not a mere bounded verification. The separate general t-revstack real-rootedness conjecture is not claimed.
 
-No Lean, external review or absolute priority claim is made.
+The later [partial Lean formalization](FORMALIZATION.md) verifies the all-order enumeration and the first interlacing transition. The uniform root estimates have a written proof. No external review or absolute priority claim is made.

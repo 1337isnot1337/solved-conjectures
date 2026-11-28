@@ -1,6 +1,6 @@
 # Asgarli–Ghioca–Yip blocking-pencil problem
 
-For a fixed $d\ge2$ and a prime power $q$, let $b_d(q)$ be the least number of translates $y=x^d-s$, $s\in\mathbb F_q$, whose projective closures together meet every rational line. Asgarli, Ghioca and Yip ask for the asymptotic behavior when $x\mapsto x^d$ permutes the field. They obtained logarithmic order when $\gcd(d,q-1)>1$ and a logarithmic upper bound in all characteristics. [Journal paper, Question 5.4](https://doi.org/10.1007/s10623-026-01958-z) · [arXiv v2, §5](https://arxiv.org/abs/2510.15332v2).
+For a fixed $d\ge2$ and a prime power $q$, let $b_d(q)$ be the least number of translates $y=x^d-s$, $s\in\mathbb F_q$, whose projective closures together meet every rational line. Asgarli, Ghioca and Yip ask in Question 5.4 for the exact minimum for given $q$ and $d$. They highlight the asymptotic behavior when $x\mapsto x^d$ permutes the field. The theorem here gives the logarithmic order in that regime. They obtained logarithmic order when $\gcd(d,q-1)>1$ and a logarithmic upper bound in all characteristics. [Journal paper, Question 5.4](https://doi.org/10.1007/s10623-026-01958-z) · [arXiv v2, §5](https://arxiv.org/abs/2510.15332v2).
 
 **Theorem.** For every fixed $d\ge2$, uniformly over all prime powers,
 

@@ -2,7 +2,7 @@
 
 **Exact order spectrum.** There is a circulant of diameter two and monophonic position number two precisely for $`n\in\{4,5,8\}`$ or $`n\ge11`$ with $`n\ne15`$.
 
-The literal [Tuite–Thomas–Chandran Conjecture 4.5](https://oro.open.ac.uk/92086/13/92086final.pdf#page=21) asserted existence for every $`n\ge11`$. [the earlier MathDB manuscript](https://mathdb.com/pdf/2611.00020v1) already disproves that statement by showing that order 15 is impossible, and supplies a finite positive screen through order 40. The new part below is an explicit, uniform existence proof for all remaining orders, not a new disproof or a larger numerical cutoff.
+The literal [Tuite–Thomas–Chandran Conjecture 4.5](https://oro.open.ac.uk/92086/13/92086final.pdf#page=18) asserted existence for every $`n\ge11`$. [the earlier MathDB manuscript](https://mathdb.com/pdf/2611.00020v1) already disproves that statement by showing that order 15 is impossible, and supplies a finite positive screen through order 40. The new part below is an explicit, uniform existence proof for all remaining orders, not a new disproof or a larger numerical cutoff.
 
 ## Reduction to neighborhoods
 

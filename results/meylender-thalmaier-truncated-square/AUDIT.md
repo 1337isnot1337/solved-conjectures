@@ -6,4 +6,4 @@ The optimizer audit checked the support-function normal shapes, cover equivalenc
 
 The strict-bound audit checked lattice coverage from the primary simplex-translation lemma, both exact Steiner symmetrizations, rectangular grid fibers and edge integration, the two overlap bounds, and all possible equality shapes. In the triangle case, the independent replay verified the support normals, both row/sign alternatives and the strict determinant separation. No numerical optimization is used in the universal proof.
 
-A bounded exact source and follow-up search found no prior resolution of either claim. No Lean verification, external review or absolute priority claim is made.
+A bounded exact source and follow-up search found no prior resolution of either claim. The later [Lean scope and verification record](FORMALIZATION.md) documents the checked statements. This review is internal.

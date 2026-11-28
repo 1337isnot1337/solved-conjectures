@@ -139,6 +139,25 @@ class RankedReadme(unittest.TestCase):
                     parse_results("\n" + markdown)
 
 
+class LinkResolution(unittest.TestCase):
+    def test_repository_root_directory_links_use_site_home(self):
+        builder = Builder(Path('/tmp/site-link-test'), 'https://example.test/collection/', 1)
+        builder.documents = {
+            'README.md': Document('README.md', '', {}, 'Home', ''),
+        }
+        for source, href in (
+            ('README.md', './'),
+            ('docs/guide.md', '../'),
+            ('results/example/README.md', '../../'),
+            ('docs/guide.md', '/'),
+        ):
+            with self.subTest(source=source, href=href):
+                self.assertEqual(
+                    builder.resolve_link(href + '?view=all#results', source),
+                    '/collection/?view=all#results',
+                )
+
+
 class MathRendering(unittest.TestCase):
     def test_github_math_also_renders_as_mathml(self):
         ast = read_markdown([], text=r"""Write $`|r|_N=\min(r\bmod N,(-r)\bmod N)`$.

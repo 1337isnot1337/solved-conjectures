@@ -22,8 +22,7 @@ an adjacent-sample information comparison, private tags with endpoint
 rounding, and an adaptive rank code that converts the result to a proper
 threshold without changing its training predictions.
 
-This is one paid mathematical target. The proper and improper variants
-are not counted separately. The general VC-dimension conjecture remains
+The catalogue treats the proper and improper variants as one prize target. The general VC-dimension conjecture remains
 open in this work.
 
 ## Evidence

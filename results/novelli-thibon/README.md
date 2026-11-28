@@ -1,6 +1,6 @@
 # Novelli–Thibon's conjecture
 
-**Status:** complete proposed proof of Conjecture 5.7 for every pair of partitions and all independent parameters. The adjacent hook-coefficient formula is also proved. Two internal mathematical reviews passed; the notes remain unrefereed.
+**Status:** complete proposed proof of the corrected form of Conjecture 5.7 for every pair of partitions and all independent parameters. The adjacent hook-coefficient formula is also proved. Two internal mathematical reviews passed; the notes remain unrefereed.
 
 **Lean status:** partial. Lean verifies the finite commutative monomial product, the Jacobi–Trudi and bialternant identities, and the hook coefficients under the stable alphabet premise. [Precise scope and receipts](FORMALIZATION.md).
 
@@ -20,7 +20,7 @@ Let $`d_\lambda`$ count standard tableaux of shape $`\lambda`$ in which 2 is abo
 =\left(q^{n(\mu')}\prod_{j\ge1}t_j^{\mu_{j+1}}\right)^{d_\lambda}.
 ```
 
-The original equation prints the exponent as $`d_\mu`$. Its own example requires $`d_\lambda`$; the proof explains the correction and establishes the intended formula. It does not treat the printing error as a disproof.
+Equation (88) in the author manuscript prints the exponent as $`d_\mu`$. In the example immediately following it, $`\lambda=(3,2,1)`$ and $`\mu=(2,2,2)`$. The example gives exponent 8, which is $`d_\lambda`$. The printed exponent $`d_\mu`$ is 3. The proof establishes the formula with $`d_\lambda`$. [Source equation and example](https://arxiv.org/html/2502.09072v2#S5.SS7).
 
 ## Argument and scope
 

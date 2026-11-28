@@ -80,6 +80,7 @@ UNRANKED_SUPPLEMENTS = {
     "benfield-lippard-waring-gap-parity",
     "byrne-tait-odd-sidon",
     "erdos-hajnal-ordinal-square-chromatic",
+    "han-sabag-kostina-hassibi",
     "hkm-ehrhart",
     "sokal-apery-moment-threshold",
     "tight-seven-speeds",
@@ -709,7 +710,7 @@ class Builder:
         if target.startswith("../"):
             raise ValueError(f"Source link escapes repository: {source}: {raw}")
         if path.endswith("/") or (ROOT / target).is_dir():
-            landing = target.rstrip("/") + "/README.md"
+            landing = posixpath.normpath(posixpath.join(target, "README.md"))
             if landing in self.documents:
                 target = landing
         suffix = ("?" + parsed.query if parsed.query else "") + ("#" + parsed.fragment if parsed.fragment else "")
