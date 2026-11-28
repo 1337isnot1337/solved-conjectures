@@ -27,6 +27,15 @@ Sources checked:
     A comment by doge-th (2026-11-21) declined to retag because the only check was an AI check on the forum. Still open.
   - PRs #2812, #3013 and #3328 (2026-03-03, closed) concern a variant `erdos_1101.variants.primes_coprime_monotone`. That variant
     is not in the current file.
+- GitHub code search for `erdosproblems.com/1101` (2026-11-28). The relevant hits:
+  - `google-deepmind/superhuman` `leap/README.md`, in the commit of 2026-10-18 "Add latest LEAP results summary". It lists
+    "#1101\*† (part ii): There is a good sequence with sub-exponential growth", where \* means a variant and † means
+    "a formal verification of a known proof". So a Lean check of a variant of Q2 exists; the Lean sources are not public there.
+  - Other hits mention #1101 without new mathematics: `przchojecki/agentic-erdos` `notes/ep1101.md` (numerics only),
+    `techno-optimist/erdos-frontier-atlas`, `rjwalters/lean-genius`, `plby/lean-proofs`, `dust-tt/srchd`, `plasma-ai/erdos` and
+    `grandchallenge/MATH-PROGRAMME`.
+  - primereboot.pages.dev mirror: nothing new.
+  - arXiv API searches found nothing on good sequences.
 - solved-conjectures: issue #1149 (our reservation, 2026-11-28). No earlier issue covers it; issue #1101 is a different problem.
 - Problem 208 page and thread: the strong form asks whether the prime squares are good (see below).
 - arXiv 2609.09221 (Xinyang Jiang, *The density of long runs of non-r-free integers*, v1 2026-09-07, v4 2026-11-23). Directly relevant to Q1:
@@ -73,18 +82,35 @@ $`u_i>L`$.
     This is consistent with Jiang and Grimmett for $`r`$-th powers of primes.
   - For $`\log u_i/\log i\to\infty`$ the $`r!`$ gain is negligible.
 
-## Plan after Phase 1 (coordinator asked to focus on Q2)
-Q2 itself is taken. The strongest clean result within reach goes beyond Li: **any super-polynomial growth suffices**.
-- Target 1: for every $`\psi\to\infty`$ there is a good prime sequence with $`u_n\le n^{\psi(n)}`$.
-- Target 2: for every $`\epsilon>0`$ there is a sequence with $`u_n=O(n^{C(\epsilon)})`$ that is $`\epsilon`$-good, with $`C(\epsilon)=O(1/\epsilon)`$.
+## Results (2026-11-28): PROOF.md
+Q2 is taken, so I proved the strongest clean extension within reach. It goes beyond Li.
 
-Together these show that the threshold in Erdős's two questions is exactly polynomial growth, and that a "no" to Q1 must use the
-uniformity in $`\epsilon`$.
+- **Theorem 1.** For every $`\psi(n)\to\infty`$ there is a good sequence of primes with $`u_n\le n^{\psi(n)}`$ for large $`n`$.
+  So any super-polynomial growth is enough, for example $`u_n\le n^{\log\log n}`$.
+- **Theorem 2.** For every $`C>90`$ there is a prime sequence with $`n^C\le u_n<4(n+1)^C`$ and $`\limsup G(x)D/t_x\le 1+90/C`$.
+  So for every $`\epsilon`$ there is an $`\epsilon`$-good sequence with polynomial growth, and a "no" to Q1 must use the
+  uniformity in $`\epsilon`$.
 
-Method: Li's certificate exclusion, with three changes.
-1. Dyadic blocks: a uniformly random $`m_k`$-subset of the primes in $`[2^k,2^{k+1})`$. This needs only Chebyshev/PNT for dyadic
-   intervals, with no short intervals.
-2. Subset-inclusion probabilities $`(m)_s/(\pi)_s\le(m/\pi)^s`$.
-3. A "$`\theta`$-trick" in place of the saddle point: $`\prod b_{i_r}\le\prod b_{K_0+r}^{1-\theta}\prod b_{i_r}^{\theta}`$.
+**Proof, in brief.**
+- Random block model: $`U_k`$ is a uniform $`m_k`$-subset of the primes in $`[2^k,2^{k+1})`$, with $`T(k)=\lfloor2^{k/\varphi(k)}\rfloor`$
+  terms below $`2^{k+1}`$. The block index $`k(i)`$ of $`u_i`$ is deterministic.
+- Certificate exclusion (Lemma 3):
+  - one certificate has probability at most $`\prod_r\min(1,\Lambda'_t\gamma_{k(i_r)})`$, by subset inclusion and $`\omega_k(N)\le\log N/(k\log2)`$;
+  - the $`\theta`$-trick with $`\theta=\eta/3`$ handles the sum over index tuples;
+  - so $`\log\mathbb EX_t\le-(\eta/3)\log2\cdot k(t+1)t+6t\log t+O(t\log\log t)`$, which is negative when $`\liminf\varphi>18/\eta`$.
+- From gap to certificate: Li's §4, reproduced as Proposition 4.
+- Checks: every step re-derived by hand. `scripts/cert_bound.py` evaluates the explicit inequality chain; run it as
+  `python3 scripts/cert_bound.py C eta Cprime`.
+  - $`C=60,\eta=0.5`$ gives $`\approx-35\,t\log t`$.
+  - $`C=10`$ or $`(C,\eta)=(20,0.2)`$ gives a positive bound, as expected.
 
-Status: in progress (see PROOF.md when written).
+**Precise obstruction for Q1.**
+- **"no":** we need, for every polynomial sequence, $`n\le x`$ whose window is covered by more than $`(1+c)t`$ distinct moduli.
+  - Any such family of $`(1+c)t`$ moduli has product larger than $`x`$, so a CRT or covering-modulus argument cannot place $`n\le x`$.
+    Jiang's Prop. 5.1 makes this precise for prime powers.
+  - Even for the *random* block sequences, a first-moment count over $`n\le x`$ needs equidistribution of CRT solutions beyond the
+    modulus. This is the same barrier.
+  - A tempting computation gives $`\mathbb E Y\ge x^{1/C}`$, but it is wrong: it ignores that each block holds only $`m_k`$ chosen primes.
+    Without-replacement forces $`\prod p_j\ge P_r>x`$.
+- **"yes":** this would need a polynomial sequence that beats the first-moment heuristic $`C/(C-1)`$ at every scale. The method here
+  loses $`O(t\log t)`$, of the same order as the main term $`Ct\log t`$, so it cannot reach exact goodness for fixed $`C`$.

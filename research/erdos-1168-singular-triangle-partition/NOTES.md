@@ -46,3 +46,17 @@ Verdict of Phase 1: no complete earlier resolution and no public proof claim fou
 
 ## Phase 2 — mathematics
 (see below; updated as work proceeds)
+
+## Coordinator note (2026-11-28, 14:00 CST): meet-based colourings cannot work in the non-strong-limit case
+
+Setting: $`2^{\aleph_0}<\aleph_\omega`$ and $`\mu=\aleph_n`$ least with $`2^\mu\ge\aleph_{\omega+1}`$ ($`n\ge1`$). So $`2^{<\mu}=\theta<\aleph_\omega`$.
+Embed $`\omega_{\omega+1}`$ as a set $`X`$ of branches of $`2^{<\mu}`$; every level of the tree has size at most $`\theta`$.
+
+**Remark.** No colouring of the form $`c(x,y)=H(x\wedge y)`$ works, where $`H`$ is a function on tree nodes.
+
+1. Triangles have meets $`s\subsetneq t`$, both of which receive colour $`H`$-value of a pair. So the set $`N=H^{-1}(\omega\setminus\{0\})`$ must be a countable union of antichains.
+2. Then every branch meets $`N`$ in a countable set. When $`\mu=\omega_1`$, that set lies below some level $`\beta_y<\omega_1`$. In general it lies below some level $`\beta_y<\mu`$, since countable sets are bounded in a regular uncountable $`\mu`$.
+3. Pigeonhole over the pairs $`(\beta_y,\ y\restriction\beta_y)`$, of which there are at most $`\mu\cdot\theta<\aleph_{\omega+1}`$, gives $`\aleph_{\omega+1}`$ branches with the same $`\beta`$ that all pass through one node at level $`\beta`$.
+4. Any two of these branches meet at height at least $`\beta`$, so outside $`N`$. That is a colour-0 homogeneous set of size $`\aleph_{\omega+1}`$.
+
+So a ZFC colouring must use the well-order of $`\omega_{\omega+1}`$ (Sierpiński-type comparisons) or scales, not just the tree structure. The same pigeonhole kills every colouring that depends only on $`\Delta(x,y)`$.
