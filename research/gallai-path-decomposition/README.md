@@ -74,6 +74,8 @@ Splitting a path and joining across an articulation are classical moves; see [Zh
 
 [Shared-terminal amplification](SHARED-TERMINALS.md) identifies several marked vertices across copies rather than adding connector edges. It converts an exterior-endpoint deficit into a finite counterexample and computes the exact asymptotic path count per copy by a finite, rational path-pattern LP.
 
-[Universal marks and endpoint representatives](ENDPOINT-REPRESENTATIVES.md) express the exact apex-avoiding path cost by a Hall deficiency. A published Lovász–Letzter endpoint bound makes this deficiency zero for a universal apex. Together with a symmetric template, it proves the sharp shared-terminal rate for any number of universal marks and arbitrary edges among private vertices.
+[Universal marks and endpoint representatives](ENDPOINT-REPRESENTATIVES.md) express the exact apex-avoiding path cost by a Hall deficiency. A published Lovász–Bucić–Montgomery endpoint bound makes this deficiency zero for a universal apex. Together with a symmetric template, it proves the sharp shared-terminal rate for any number of universal marks and arbitrary edges among private vertices.
 
 [A dominating pair of marks](DOMINATING-PAIR.md) suffices for the shared-terminal bound even without universal marks. The two-copy profile and cyclic lift prove the finite Gallai ceiling at every even copy count of at least six.
+
+[Dense largest pieces of cones](DENSE-CONES.md) combine rooted Walecki constructions with zero-cost replacement of arbitrary secondary pieces, yielding exact finite path counts.
