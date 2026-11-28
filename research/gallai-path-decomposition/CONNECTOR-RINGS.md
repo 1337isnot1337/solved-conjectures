@@ -5,8 +5,8 @@
 Take disjoint connected pieces $`H_1,\ldots,H_r`$ with exactly one connector edge from each piece to the next cyclically. The two connectors may meet at the same vertex in a piece; for $`r=2`$ require the two edges to be distinct. For each piece replace its two connectors by two fresh leaf edges. Let $`a_i`$ be the ordinary path number of the augmented piece, $`s_i`$ its minimum with the two stubs on different paths, and $`g_i`$ its minimum with those two paths vertex-disjoint, or infinity if impossible. Then
 ```math
 p(G)=\sum_i a_i-r+
-\min\left\{\min_i(g_i-a_i),\
-\min_{i<j}(s_i-a_i+s_j-a_j)\right\}.
+\min\left\{\min_i(g_i-a_i),
+\ \min_{i\lt j}(s_i-a_i+s_j-a_j)\right\}.
 ```
 The correction lies in $`[0,2]`$, since splitting a path between its two stubs costs just one.
 
@@ -16,7 +16,7 @@ If the quotient of the pieces and connectors is a tree, arbitrary augmented opti
 
 ## Ears and subdivision
 
-Add an ear between two distinct vertices of a connected host $`H`$, with length at least two and all interior vertices new. The ear interior is a piece in a two-piece ring. Its augmented graph is a path, with unrestricted cost one and separated cost two. Two nonempty paths covering a connected augmented path necessarily meet, so the clean separation cost is infinite. The ring formula reduces to
+Add an ear between two distinct vertices of a connected host $`H`$, with length at least two and all interior vertices new. The ear interior is a piece in a two-piece ring. Its augmented graph is a path, with unrestricted cost one and separated cost two. Two nonempty paths covering a connected augmented path necessarily meet, so clean separation costs at least three (and can be impossible when the stubs share their port). The pure ear-side clean penalty is thus at least two; it cannot beat the two-separation term. The ring formula reduces to
 ```math
 p(H+\text{ear})=\min(s_H,g_H-1).
 ```
