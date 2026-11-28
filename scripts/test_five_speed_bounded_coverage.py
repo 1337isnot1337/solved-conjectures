@@ -7,6 +7,7 @@ import json
 from pathlib import Path
 import tempfile
 import unittest
+from unittest.mock import patch
 import warnings
 import zipfile
 
@@ -139,6 +140,22 @@ def named_inventory():
 
 
 class FreshGateTests(unittest.TestCase):
+    def test_current_candidate_preflight(self):
+        model = json.loads((gate.ROOT / gate.MODEL).read_text())
+        modules, required, modern = gate.preflight(model)
+        self.assertEqual(set(modules), set(model["source_sha256"]))
+        self.assertEqual(required, model["required_theorems"])
+        self.assertEqual(set(modern), set(modules))
+
+    def test_changed_replay_helper_is_rejected(self):
+        model = json.loads((gate.ROOT / gate.MODEL).read_text())
+        original_sha = gate.sha
+        helper = gate.ROOT / "scripts/replay_lean.py"
+        with patch.object(gate, "sha", side_effect=lambda path:
+                          "0" * 64 if path == helper else original_sha(path)):
+            with self.assertRaisesRegex(RuntimeError, "Pinned configuration/helper differs: scripts/replay_lean"):
+                gate.preflight(model)
+
     def test_named_numeric_private_proofs_are_visible(self):
         model, inventory = named_inventory()
         gate.validate_named_inventory(inventory, model)
