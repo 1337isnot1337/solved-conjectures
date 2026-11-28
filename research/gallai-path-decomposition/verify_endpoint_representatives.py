@@ -202,8 +202,6 @@ def dominating_pair(n, edges, labels):
     x = missing[0] if missing else None
     degree_x = sum(x in uv for uv in edges)
     force_zero = x is not None and degree_x % 2 == 0
-    if force_zero:
-        assert n % 2 == 0
     paths = bounded_paths(n, edges, both, x, force_zero)
     assert all(p[0] != x for p in paths)
     pred = {p[-1]: p[0] for p in paths}
@@ -321,8 +319,10 @@ def many_undominated(n, edges, labels):
     from fractions import Fraction
     C = {v for v, neigh in enumerate(labels) if len(neigh) == 2}
     U = {v for v, neigh in enumerate(labels) if not neigh}
-    assert all(sum(v in e for e in edges) % 2 for v in U)
-    base = bounded_paths(n, edges)
+    even_U = [v for v in U if sum(v in e for e in edges) % 2 == 0]
+    assert len(even_U) <= 1
+    forced = even_U[0] if even_U else None
+    base = bounded_paths(n, edges, forbidden=forced, force_zero=bool(even_U))
     adj = [[] for _ in range(n)]
     for i,p in enumerate(base):
         adj[p[0]].append(i)
@@ -450,8 +450,6 @@ def main():
         edges = tuple(e for e in combinations(range(n), 2)
                       if rng.random() < (0.5 if n < 7 else 0.3))
         x = rng.randrange(n)
-        if n % 2 and sum(x in e for e in edges) % 2 == 0:
-            continue
         labels = [rng.choice(((0,), (1,), (0,1))) for _ in range(n)]
         labels[x] = ()
         dominating_pair(n,edges,labels)
@@ -467,6 +465,16 @@ def main():
                           if sum(u in e for e in edges) % 2 else ((0,), (1,), (0,1))))
         many_undominated(n, edges, labels)
     print("600 local and finite covers with arbitrary odd undominated vertices")
+    for _ in range(300):
+        n = rng.randrange(2, 9)
+        edges = tuple(e for e in combinations(range(n),2)
+                      if rng.random() < (0.5 if n < 7 else 0.3))
+        even = [u for u in range(n) if sum(u in e for e in edges) % 2 == 0]
+        force = rng.choice(even) if even else None
+        labels = [() if u == force or u not in even and rng.randrange(2)
+                  else rng.choice(((0,), (1,), (0,1))) for u in range(n)]
+        many_undominated(n, edges, labels)
+    print("300 mixed-parity local and finite covers with at most one even exception")
     print(f"{lifts} exact symmetric lifts for universal mark sets")
     print(f"{count} exact Hall-deficiency comparisons; {doubles} exact double cones")
 
