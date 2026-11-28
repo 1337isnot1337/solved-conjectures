@@ -1,6 +1,6 @@
 # Han–Sabag–Kostina–Hassibi's conjecture
 
-**Related earlier work.** Jin, Li, Hara and Chen, [arXiv:2608.29511](https://arxiv.org/abs/2608.29511), 30 August 2026, characterize the same coding problem by majorization and determine the exact minimum total power, without stating the conjecture or a counterexample. Cite it alongside this disproof. [Details](PROOF.md)
+**Earlier result.** The Lyapunov positivity conjecture is false as a consequence of Jin, Li, Hara and Chen’s August 2026 construction. The [derivation](PRIOR-CONSEQUENCE.md) gives a three-mode instance of power 48 against a sparse infimum of 50. This unranked supplement preserves the separate two-mode rational witness and its Lean verification. [Earlier construction](https://arxiv.org/html/2608.29511v1#S4.SS3).
 
 Status: complete written disproof; the full counterexample, exact sparse infimum and open-family gap are [Lean-checked](../../lean/Conjectures/HanSabagCounterexample.lean). The exact infimum for each assignment is also formalized. The standalone source, all-owned axiom audit and stock-kernel replay passed; the merged-package gate is pending.
 

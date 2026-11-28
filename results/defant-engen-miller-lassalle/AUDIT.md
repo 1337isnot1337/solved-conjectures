@@ -4,4 +4,4 @@ The exact target is [Defant–Engen–Miller, Conjecture 7.1](https://arxiv.org/
 
 The audit rederived the bivariate generating function and Bernstein differences. A separate implementation using arbitrary rational intervals verified all 205 enclosure boxes independently of the fixed-point rounding helper. Brute-force West stack sorting through length nine agreed with the generating function. These tests support, rather than replace, the all-order proof.
 
-No Lean verification, external review or absolute priority claim is made.
+The later [partial Lean formalization](FORMALIZATION.md) verifies the row and root results and gives the source theorem under two explicit bridges. No external review or absolute priority claim is made.

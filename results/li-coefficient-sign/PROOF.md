@@ -2,6 +2,8 @@
 
 **Unrefereed research note, 17 November 2026.** See [`proof.pdf`](proof.pdf) for the original three-page typeset manuscript and its embedded verifier. Notation follows Ethan Y. H. Li, [*A quantitative way to e-positivity of trees*](https://arxiv.org/abs/2503.09484v2), Section 4.
 
+The earlier non-spider caterpillar of Tang, Wang and Wang has positive coefficient $+5$ for its corresponding term. The tree below additionally has eight triple-plus-pairs partitions and a degree-four vertex with only one leaf neighbor. [Earlier witness and coefficient calculation](NOVELTY.md#correction-to-the-sign-priority-28-november-2026).
+
 ## Statement
 
 There exists a tree `T` of order 31, maximum degree 4, and all 6,842 connected partition types, such that
