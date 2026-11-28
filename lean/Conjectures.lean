@@ -2027,6 +2027,7 @@ import Conjectures.WaringGapSymmetryResidues
 import Conjectures.WaringGapSymmetryLift
 import Conjectures.WaringGapSymmetryMonoid
 import Conjectures.WaringGapSymmetry
+import Conjectures.WaringGapSymmetryUniform
 
 import Conjectures.TomdifCircularIndexCertificates
 import Conjectures.TomdifCircularIndexBounds

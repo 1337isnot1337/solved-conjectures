@@ -12,4 +12,4 @@ The [parity conjecture](../benfield-lippard-waring-gap-parity/) is separate. No 
 
 ## Lean status
 
-**Partial for the source formulation.** Lean proves both pointwise gap counterexamples and the bridge to uniform stabilization from the fixed-length cofiniteness conclusion of the paper’s Theorem 1.1. The cofinite positive-power representation theorem is a published input. [Exact Lean scope and receipts](LEAN.md)
+**Complete for the source formulation.** Lean proves both counterexamples with one cutoff for the entire gap set at each exponent. The proof uses the published Lean formalization of the fixed-length positive-power representation theorem. [Exact Lean scope and receipts](LEAN.md)

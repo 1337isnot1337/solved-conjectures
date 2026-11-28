@@ -2049,7 +2049,7 @@ Complete Lean verification of the original tail-minimum divergence conjecture an
 
 ## Benfield–Lippard’s stable Waring-gap symmetry conjecture
 
-[Complete source-matched formalization](../results/benfield-lippard-waring-gap-symmetry/LEAN.md) of Conjecture 10.1 and intended finite-domain reflection statement 10.2. The seven modules `Conjectures.WaringGapSymmetry*` prove both infinite monoid identifications, actual largest gaps, and strict gap-count defects via double-gap witnesses. Exact scoped strict build, all-owned axiom audit and stock-kernel replay passed; package-wide validation is separate.
+[Complete source-matched formalization](../results/benfield-lippard-waring-gap-symmetry/LEAN.md) of Conjecture 10.1 and intended finite-domain reflection statement 10.2. `WaringGapSymmetryCore.source_symmetry_counterexample` proves uniform stabilization, the actual largest gaps and both strict gap-count defects with reflected witnesses. The [source-matched receipt](../results/benfield-lippard-waring-gap-symmetry/verification/source-symmetry-receipt.json) records strict compilation, all-owned axiom audit and stock-kernel replay of the exact closure.
 
 ## The separable derangement limit
 
