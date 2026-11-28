@@ -4,4 +4,4 @@
 
 Independent audit checked the full breadth-first layer completion, zero-extension energy comparison, reduction by tridiagonal congruence, marking count and duplicate-mark accounting, treatment of the zero eigenvalue, and sharp infinite family. The rational-inertia checker independently covers all 32,767 ordered layer compositions through 15 vertices and 40 sharp examples. The proof is analytic and does not depend on those checks.
 
-The exact title, generalized statement and source identifier were checked against both repository branches and the public discovery record. The bounded primary-source, MathDB, and indexed external searches located no earlier proof of the full conjecture. No Lean verification, external peer review, or absolute priority certification is claimed.
+The exact title, generalized statement and source identifier were checked against both repository branches and the public discovery record. The bounded primary-source, MathDB, and indexed external searches located no earlier proof of the full conjecture. The later [Lean scope and verification record](FORMALIZATION.md) documents the checked statements. This review is internal.

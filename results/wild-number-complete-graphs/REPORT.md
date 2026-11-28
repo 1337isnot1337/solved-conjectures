@@ -2,7 +2,7 @@
 
 Status: **partial**. Proved for all n ≥ 189 (odd) / n ≥ 190 (even) and for n ∈ {165, 166, 171, 172, 177, 178, 183, 184}; the paper covers 3 ≤ n ≤ 12. Open: 13 ≤ n ≤ 188 except those eight values. One independent model referee pass (Section 10): no error affecting Theorem A; two minor errors corrected below, two gaps closed.
 
-> **Repository note.** This note is kept as written, apart from file paths. Theorem B in [IMPROVEMENT.md](IMPROVEMENT.md) lowers the threshold to every n ≥ 155, so the open range is now 13 ≤ n ≤ 154; see the [landing page](README.md). The scripts named below (`verify.py`, `lll2.py`, `lll_verify.py`, `tail.py`, `lam.py`, `modes.py`, `evid.py`, `fast.py`, `n1f.py`, `core.py`, `peel.py`, `peel2.py`) and `data/` are in [`theorem-a/`](theorem-a/).
+> **Repository note.** This note is kept as written, apart from file paths. Theorem B in [IMPROVEMENT.md](IMPROVEMENT.md) lowers the threshold to every n ≥ 155, leaving 13 ≤ n ≤ 154 outside those proofs. See the [landing page](README.md) for current scope and follow-up results. The scripts named below (`verify.py`, `lll2.py`, `lll_verify.py`, `tail.py`, `lam.py`, `modes.py`, `evid.py`, `fast.py`, `n1f.py`, `core.py`, `peel.py`, `peel2.py`) and `data/` are in [`theorem-a/`](theorem-a/).
 
 ## 1. Statement
 

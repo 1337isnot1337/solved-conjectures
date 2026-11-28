@@ -57,4 +57,4 @@ The pair $`\{z,a\}`$ totally dominates, so $\gamma_t(G)=2$. The four-element set
 
 Run `python3 results/graffiti-pc-318/verify.py` from the repository root. It enumerates all labeled simple graphs on 2–7 vertices with at most $n+1$ missing edges, computes distances and total domination directly, and checks the stronger theorem on every qualifying connected graph. This covers all graphs of these orders that could satisfy the hypothesis (because $\mathop{\mathrm{dist}}_{even}(v)\le n$ forces $q\le n$). The extra missing-edge layer covers the one-unit relaxation. A total of 419,235 graphs are examined, with 7,337 satisfying the original hypothesis; all pass. The explicit sharpness graph is checked separately.
 
-The finite test is not a substitute for the all-order proof, and no Lean formalization or peer review is claimed. An open catalogue status is not proof of absolute historical priority.
+The later [Lean verification record](LEAN.md) gives the exact checked scope. An open catalogue status is not proof of absolute historical priority.
