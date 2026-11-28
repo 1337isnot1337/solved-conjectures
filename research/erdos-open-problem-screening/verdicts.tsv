@@ -236,3 +236,7 @@ number	date	verdict	note
 317	2026-11-28	attempted	Q2 reduces to a congruence: equality forces L_n = +-p (mod p^2) for every prime p in (n/2,n]; strict inequality verified for 5<=n<=4000; full proof needs lcm(1..p-1) mod p control (research/erdos-session-31900ac9 section 2)
 655	2026-11-28	resolved-elsewhere	no: the regular n-gon is valid and has floor(n/2) distances (Zach Hunter; formal-conjectures 655.lean)
 1218	2026-11-28	attempted	issue #1153 (released): reduced to a pair-colouring condition (Proposition 8) in research/erdos-1218-singular-stepping-up; null combs block level-based stepping-up
+655	2026-11-28	attempted	general-position form (formal-conjectures erdos_655.variants.general_position) is still open; issue #1162 (released): with defect q=2D-(n-1), q=0 forces all points onto a circle about the centroid and in general the set lies on a curve of degree 2q+2; a fixed linear gain is not proved; notes in research/erdos-655-centred-circles
+1145	2026-11-28	hard	implies Erdos-Turan (#28) when A=B; a counterexample needs A(x) and B(x) both of order sqrt(x) with matching quantiles, and no de Bruijn digit pair qualifies because the two sets grow in alternating phases
+1073	2026-11-28	hard	heuristically false (about sqrt(x) such composite u), but a disproof needs many small prime factors of n!+1, for instance primes q dividing j!-(-1)^j with q-j prime
+1137	2026-11-28	hard	Cramer model predicts the ratio tends to 1/4, so the answer would be no; nothing is provable without the true size of the maximal prime gap

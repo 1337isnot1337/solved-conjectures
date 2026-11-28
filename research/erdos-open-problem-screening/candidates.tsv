@@ -42,7 +42,7 @@ number	forum_posts	proof_claims	prize	tags	link	notes
 302	2	2	no	number theory, unit fractions	https://www.erdosproblems.com/302	open in formal-conjectures: erdos_302.parts.i
 311	8	0	no	number theory, unit fractions	https://www.erdosproblems.com/311	open in formal-conjectures: erdos_311
 313	3	0	no	number theory, unit fractions	https://www.erdosproblems.com/313	open in formal-conjectures: erdos_313, erdos_313.variants.primary_pseudoperfect_are_infinite
-317	8	0	no	number theory, unit fractions	https://www.erdosproblems.com/317	open in formal-conjectures: erdos_317, erdos_317.variants.claim2
+317	8	0	no	number theory, unit fractions	https://www.erdosproblems.com/317	open in formal-conjectures: erdos_317, erdos_317.variants.claim2; attempted (2026-11-28): Q2 reduces to a congruence: equality forces L_n = +-p (mod p^2) for every prime p in (n/2,n]; strict inequality verified for 5<=n<=4000; full proof needs lcm(1..p-1) mod p control (research/erdos-session-31900ac9 section 2)
 319	0	2	no	number theory, unit fractions	https://www.erdosproblems.com/319	open in formal-conjectures: erdos_319
 322	1	0	no	number theory, powers	https://www.erdosproblems.com/322	open in formal-conjectures: erdos_322
 323	2	0	no	number theory, powers	https://www.erdosproblems.com/323	open in formal-conjectures: erdos_323.parts.i, erdos_323.parts.ii, erdos_323.variants.k_gt_2
@@ -99,7 +99,6 @@ number	forum_posts	proof_claims	prize	tags	link	notes
 627	1	0	no	graph theory, chromatic number	https://www.erdosproblems.com/627	open in formal-conjectures: erdos_627
 629	4	0	no	graph theory, chromatic number	https://www.erdosproblems.com/629	open in formal-conjectures: erdos_629
 634	0	2	$25	geometry	https://www.erdosproblems.com/634	
-655	5	0	no	geometry, distances	https://www.erdosproblems.com/655	open in formal-conjectures: erdos_655.variants.general_position
 660	3	0	no	geometry, distances, convex	https://www.erdosproblems.com/660	open in formal-conjectures: erdos_660, erdos_660.variants.Er75f
 662	4	2	no	geometry, distances	https://www.erdosproblems.com/662	
 668	3	0	no	geometry, distances	https://www.erdosproblems.com/668	open in formal-conjectures: erdos_668.parts.i
@@ -125,7 +124,6 @@ number	forum_posts	proof_claims	prize	tags	link	notes
 809	1	2	no	graph theory, ramsey theory	https://www.erdosproblems.com/809	
 819	2	0	no	additive combinatorics	https://www.erdosproblems.com/819	open in formal-conjectures: erdos_819
 820	3	2	no	number theory	https://www.erdosproblems.com/820	open in formal-conjectures: erdos_820, erdos_820.variants.log_log_exponent, erdos_820.variants.two_pow_upper
-824	2	1	no	number theory	https://www.erdosproblems.com/824	open in formal-conjectures: erdos_824.variants.squarefree
 827	7	0	no	geometry	https://www.erdosproblems.com/827	open in formal-conjectures: erdos_827
 830	0	0	no	number theory	https://www.erdosproblems.com/830	open in formal-conjectures: erdos_830.parts.i, erdos_830.parts.ii
 831	2	0	no	geometry	https://www.erdosproblems.com/831	open in formal-conjectures: erdos_831
@@ -163,7 +161,6 @@ number	forum_posts	proof_claims	prize	tags	link	notes
 1059	0	3	no	number theory, primes	https://www.erdosproblems.com/1059	open in formal-conjectures: erdos_1059
 1063	12	2	no	number theory	https://www.erdosproblems.com/1063	open in formal-conjectures: erdos_1063.better_upper
 1065	1	0	no	number theory	https://www.erdosproblems.com/1065	open in formal-conjectures: erdos_1065.parts.i, erdos_1065.parts.ii
-1073	0	0	no	number theory	https://www.erdosproblems.com/1073	open in formal-conjectures: erdos_1073
 1075	3	1	no	hypergraphs	https://www.erdosproblems.com/1075	open in formal-conjectures: erdos_1075
 1085	1	0	no	geometry, distances	https://www.erdosproblems.com/1085	open in formal-conjectures: erdos_1085.variants.upper_d3
 1086	0	0	no	geometry, distances	https://www.erdosproblems.com/1086	open in formal-conjectures: erdos_1086
@@ -173,9 +170,7 @@ number	forum_posts	proof_claims	prize	tags	link	notes
 1107	1	0	no	number theory, powerful	https://www.erdosproblems.com/1107	open in formal-conjectures: erdos_1107
 1108	2	0	no	number theory, factorials	https://www.erdosproblems.com/1108	open in formal-conjectures: erdos_1108.parts.i, erdos_1108.parts.ii
 1109	3	0	no	number theory	https://www.erdosproblems.com/1109	open in formal-conjectures: erdos_1109, erdos_1109.variants.polylog
-1137	4	0	no	number theory, primes	https://www.erdosproblems.com/1137	open in formal-conjectures: erdos_1137
 1142	5	0	no	number theory, primes	https://www.erdosproblems.com/1142	open in formal-conjectures: erdos_1142
-1145	4	0	no	additive combinatorics, additive basis	https://www.erdosproblems.com/1145	open in formal-conjectures: erdos_1145
 1152	0	1	no	analysis, polynomials	https://www.erdosproblems.com/1152	open in formal-conjectures: erdos_1152
 1155	1	0	no	graph theory	https://www.erdosproblems.com/1155	
 1162	0	2	no	group theory	https://www.erdosproblems.com/1162	open in formal-conjectures: erdos_1162
