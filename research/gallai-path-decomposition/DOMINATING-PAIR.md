@@ -16,4 +16,10 @@ Every nonempty private path received at least its starting spoke, so $`f=0`$. Th
 
 This is a statement about the amplified rate. It does not assert the exact finite Gallai count for a single graph with a dominating pair. Nor does it handle larger non-uniform marked sets.
 
+## An exact finite consequence at even copy counts
+
+The construction uses a local mixture with denominator dividing two. If the chosen transit count is at most $`N/2`$, no mixture is needed. Use integral counts of transits with rays attached at either end up to capacity, then pair the remaining same-mark rays fractionally, with denominator at most two. If the transit count must be lowered to a half-integer $`N/2`$, mix the two adjacent counts. Now each side's ray count is at most the transit count, so every ray attaches and doubling the counts gives integral template coefficients. Thus in both cases the slot-matching template can be built with just two local copies.
+
+For every even $`r\ge6`$, take $`r/2`$ cyclic replicas of this template. Each pattern uses at most three local pieces, so the [cyclic lift](SHARED-TERMINALS.md#an-exact-asymptotic-rate) makes them simple. This gives at most $`rN/2`$ paths before restoring the optional shared edge $`uv`$. Put that edge in a singleton path if present. The whole graph has $`rN+2`$ vertices, so this proves the ordinary Gallai ceiling for these amplified hosts. The proof does not give the one-copy statement.
+
 [Reproducible checks](verify_endpoint_representatives.py).
