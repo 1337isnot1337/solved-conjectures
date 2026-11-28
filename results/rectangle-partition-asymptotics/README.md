@@ -4,7 +4,7 @@
 
 ## Result
 
-Gajdzica–Zakarczemny, Remark 5.9: uniform asymptotic for `log p(h,w)` as `h → ∞`, `w ≥ h`.
+This answers the part of Gajdzica–Zakarczemny’s Remark 5.9 where the shorter side grows. The ratio of the logarithm of the tiling count to the explicit expression in the proof tends to one as `h → ∞`, uniformly for `w ≥ h`. Gajdzica and Zakarczemny treated the fixed-height regime separately in Theorem 1.1 of their follow-up paper. [Remark 5.9](https://arxiv.org/html/2608.08762#S5.Thmthm9) · [Fixed-height theorem](https://arxiv.org/html/2608.22955#S1.Thmthm1).
 
 ## Proof and sources
 
@@ -22,4 +22,4 @@ See [the verification guide](../../docs/verification.md) for dependencies and th
 
 ## Formalization
 
-Complete formalization. Lean proves the uniform asymptotic for every `w ≥ h` as `h → ∞`, counting integer-sided blocks at arbitrary real positions and identifying rotations and arrangements of the same multiset. The real-to-grid bridge, cumulative partition estimate, packing reservations, and exact leading constant are proved internally. See [the complete checked scope](LEAN.md), [the source and verification receipt](lean-verification-receipt.json), and [the status report](../../docs/lean-status.md).
+Complete Lean verification of the uniform logarithmic asymptotic for every `w ≥ h` as `h → ∞`, counting integer-sided blocks at arbitrary real positions and identifying rotations and arrangements of the same multiset. Equivalently, the count is the exponential of the explicit leading term times a factor tending to one **in the exponent**. The real-to-grid bridge, cumulative partition estimate, packing reservations, and exact leading constant are proved internally. [Exact theorem](LEAN.md) · [Verification receipt](lean-verification-receipt.json) · [Status report](../../docs/lean-status.md).
