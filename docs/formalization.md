@@ -372,10 +372,6 @@ $(0,1/(k-1)]$. The witnesses have strictly increasing interleaved digits.
 The development verifies both the convergence of the source's series and the half-open
 digit intervals. See `conjecture_2_12`, `interval_subset_sum` and `interleaved_decomposition`.
 
-## Gessel–Zhuang’s pinnacle-set gamma-positivity conjecture
-
-`GesselZhuang.conjecture_7_3` and `GesselZhuang.conjecture_7_2` prove the complete existing result for the actual finite permutation sums, with exponent inverse descents plus one and gamma center `(N+1)/2`. `pinnacle_gamma_expansion` exposes the coefficients directly. The [source audit](../results/gessel-zhuang-pinnacle-gamma/LEAN-AUDIT.md) checks all labels, statistics, quantifiers, and boundary conventions against the primary article. The history equivalence and polynomial enumeration are proved, as are every root and gamma-factorization input. The separate inverse-peak Conjecture 7.1 is not asserted.
-
 ## Hajdu–Sárközy’s shifted-power perturbation conjecture
 
 The [complete Lean formalization](../results/hajdu-sarkozy-shifted-power-perturbations/FORMALIZATION.md) proves the original conjecture for every exponent at least two and the stronger nonzero-shift symmetric-difference theorem. The actual real-threshold error is little-o of the root scale; arbitrary nontrivial positive-integer product decompositions are excluded after every finite modification. The original root-zero convention is included.

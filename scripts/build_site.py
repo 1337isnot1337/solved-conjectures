@@ -212,7 +212,6 @@ STATUS_LABEL_SLUGS = {
     "Gawron–Miska–Ulas’s Thue–Morse sign-density conjecture": "gawron-miska-ulas-thue-morse-sign-density",
     "Fan–Tringali’s power-monoid length-set conjecture": "fan-tringali-power-monoid-lengths",
     "Sokal’s Apéry moment threshold": "sokal-apery-moment-threshold",
-    "Gessel–Zhuang’s pinnacle-set gamma-positivity conjecture": "gessel-zhuang-pinnacle-gamma",
     "Burstein’s descent-top shape-Wilf conjecture": "burstein-descent-top-shape-wilf",
     "Burstein’s A218225 enumeration conjecture": "burstein-a218225-enumeration",
     "Steinerberger’s quantitative Feldheim-tail conjecture": "steinerberger-feldheim-tail",
