@@ -6,7 +6,15 @@ Tracking issue: #1118.
 
 A graph is *infinitely connected* if every two of its vertices are joined by infinitely many internally disjoint paths. Bowler and Pitz (arXiv:2402.05984, Remark (3)) list the question as open: "Does every uncountably chromatic graph have a countably infinite, infinitely connected subgraph?"
 
-**Status of this file: research notes, no resolution.** The lemmas below are proved. They reduce the problem and isolate a sufficient condition for a counterexample. No counterexample or proof has been found yet.
+**Prior resolution (found 2026-11-28).** Howe, Huffman, Kohlmeyer and Kruer, *A counterexample to Erdős problem 1068* ([hexagon:2611.00756v1](https://hexagonmath.org/2611.00756v1), v1 of 20–21 November 2026, Justin Sun Prize submission JSP-000887, with Lean materials), construct in ZFC a graph on $`2^{\aleph_0}`$ vertices with chromatic number $`\aleph_1`$ in which every infinite induced subgraph is disconnected by deleting finitely many vertices. That answers #1068 negatively.
+
+Their graph is a $`T`$-graph in the sense of Lemma 3 below. Nodes are countable sequences of finite words over $`A=\{0,1\}^{\mathbb N}`$. Each node $`t`$ carries vertices $`(t,b)`$ with $`b\in A^{\mathbb N}`$. The $`n`$-th neighbour of $`(t,b)`$ is $`\varphi_{t,b|n}(b(n))`$, where $`\varphi_{t,s}`$ is a fixed bijection from $`A`$ onto the cone of the child $`t^\frown\langle s\rangle`$.
+- *Chromatic number.* A node is found above which the set of colours used no longer shrinks. A diagonal choice of $`b`$ then points at vertices of every colour, which replaces the witness lemma below.
+- *Separators.* Prefix regions inside a cone have finite boundaries.
+
+I checked both arguments against their source and found no gap. This repository therefore has no original result on #1068. The notes below are kept as a record of the independent attempt. The $`\mathrm{MA}`$ theorem and Lemmas 1–10 are not claimed as a resolution of anything.
+
+**Status of the notes below: research notes written before the prior resolution was found.** The lemmas are proved. They reduce the problem and isolate a sufficient condition for a counterexample, which the paper above realizes.
 
 ## Screening (2026-11-28)
 
