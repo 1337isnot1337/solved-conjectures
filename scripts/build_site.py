@@ -82,6 +82,7 @@ UNRANKED_SUPPLEMENTS = {
     "erdos-hajnal-ordinal-square-chromatic",
     "han-sabag-kostina-hassibi",
     "hkm-ehrhart",
+    "lambie-hanson-uhrik-disjoint-type-guessing",
     "sokal-apery-moment-threshold",
     "steinerberger-one-sided-delay-rigidity",
     "tight-seven-speeds",

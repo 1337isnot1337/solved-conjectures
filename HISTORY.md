@@ -1,5 +1,9 @@
 # History
 
+## 28 November 2026 — Earlier answer to Lambie-Hanson–Uhrik’s Question 6.1
+
+Haoxuan Ye’s Zenodo deposit, created on 19 September 2026 ([doi:10.5281/zenodo.22845536](https://doi.org/10.5281/zenodo.22845536)), already shows that bounded-depth disjoint-type guessing is independent of ZFC. That is 69 days before this repository’s tracking issue. Under the collection’s policy for confirmed earlier resolutions, the entry leaves the ranked table and becomes an unranked later derivation. Its files stay, with a prior-work note crediting Ye. The repository’s two-parameter classification, tail criteria and preservation theorems are stronger than Ye’s statement, but they are not a first answer to the question. [Landing page](results/lambie-hanson-uhrik-disjoint-type-guessing/) · [Corrected prior-art audit](results/lambie-hanson-uhrik-disjoint-type-guessing/PRIOR-ART.md)
+
 ## 28 November 2026 — Zhang’s uncountable triple rainbow problem
 
 Cinna Davis’s proof answers both clauses of Jing Zhang’s Question 5.5 negatively in ZFC. The colour of the two largest points prescribes the only pair of smaller points that may collide, and Todorčević’s strong colouring places that collision inside every uncountable set. The result transfers to every finite arity at least three. It is ranked 38, tied with Chen’s parity-free exact-one-marker conjecture and the other rank-38 entries: it settles a refereed question in ZFC by a short reduction to Todorčević’s 1987 theorem, so it sits below the 1975 Erdős–Galvin–Hajnal problems. [Proof](results/zhang-uncountable-triple-rainbow/PROOF.md) · [Independent review](results/zhang-uncountable-triple-rainbow/REVIEW.md)
