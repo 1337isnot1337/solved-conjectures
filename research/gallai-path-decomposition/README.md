@@ -57,3 +57,5 @@ Splitting a path and joining across an articulation are classical moves; see [Zh
 
 - [Tree-decomposition counts](TREEWIDTH-COUNTS.md) optimize over all local edge groupings and count unlabeled optima. The [checker](verify_treewidth_dp.py) independently compares both outputs with exact path enumeration.
 - [Pendant-edge probes](PENDANT-PROBES.md) recover capped and uncapped root budgets via exact ordinary path numbers. Saturated probes transfer Fan's theorem to endpoint bounds outside marked vertices and give a rooted criterion for all branches at one cut vertex. The [checker](verify_pendant_probes.py) tests the transfer and two- and three-copy counts.
+
+- [Exact branch replacement](BRANCH-REPLACEMENT.md) replaces all but one branch at an articulation by leaves and adds one scalar cost per replaced branch. It gives a two-copy rooted-defect test and a minimum-counterexample reduction. The [checker](verify_branch_replacement.py) compares the exact value with direct enumeration.
