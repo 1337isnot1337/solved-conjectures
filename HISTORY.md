@@ -1,5 +1,9 @@
 # History
 
+## 28 November 2026 — Steinerberger’s closed-geodesic compactness problem
+
+Cinna Davis’s proofs answer Steinerberger’s Question 1.3 (2019) negatively in the hyperbolic setting it names. On every closed orientable hyperbolic surface, a smooth mean-zero function built from a measured lamination with no closed leaf has a maximal absolute closed-geodesic average that no closed geodesic, even a simple one, attains. Continuous functions do attain the supremum on compact flat manifolds, compact connected Lie groups with bi-invariant metrics, and symmetric or Besse products. It is ranked 43, tied with Steinerberger’s small-average eigenfunction norm question and Han’s spherical-harmonic question: a decisive answer in the named geometry with broad positive theorems, for a single-paper analysis question. [Landing page](results/steinerberger-closed-geodesic-compactness/) · [Independent review](results/steinerberger-closed-geodesic-compactness/REVIEW.md)
+
 ## 28 November 2026 — Published statement audit
 
 The Lyapunov positivity conjecture follows negatively from Jin, Li, Hara and Chen’s earlier majorization construction. The separate direct rational proof is retained as an unranked supplement. The audit also records exact domains, missing hypotheses, corrected source equations, and the current scope of the Wild-number result. [Statement audit](docs/verification/published-statement-audit-2026-11-28.md) · [Lyapunov derivation](results/han-sabag-kostina-hassibi/PRIOR-CONSEQUENCE.md).
