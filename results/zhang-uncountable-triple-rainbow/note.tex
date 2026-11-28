@@ -3,7 +3,6 @@
 \usepackage{amsmath,amssymb,amsthm}
 \usepackage[hidelinks]{hyperref}
 \newtheorem{theorem}{Theorem}
-\newcommand{\poly}{\mathrm{poly}}
 \begin{document}
 \begin{center}
 {\LARGE Zhang's uncountable triple rainbow problem}
@@ -34,7 +33,7 @@ In particular, \(f\) has no uncountable rainbow.
 By Todor\v{c}evi\'c's square-bracket theorem \cite{tod}, take
 \(c:[\omega_1]^2\to\omega_1\) taking all values on the pairs of every
 uncountable set. Fix an enumeration
-\(\langle p_\xi:\xi<\omega_1\rangle\) of the pairs of ordinals.
+\(\langle p_\xi:\xi<\omega_1\rangle\) of \([\omega_1]^2\).
 For \(a<b\), the single pair \(p_{c(\{a,b\})}\) instructs the
 matching at \(\{a,b\}\). If that pair is \(\{u,v\}\subseteq a\),
 give the two triples \(\{u,a,b\}\) and \(\{v,a,b\}\) one new common
@@ -46,12 +45,12 @@ colouring is \(2\)-bounded, using at most \(\aleph_1\) colours.
 For \(u,v,X\) as in the statement, choose \(\xi\) with
 \(p_\xi=\{u,v\}\). Some \(a<b\) in \(X\) satisfy \(c(\{a,b\})=\xi\).
 Both \(u,v\) lie below \(a\), so this instruction gives the claimed
-collision. For any uncountable candidate rainbow, take \(u,v\) inside
+collision. For any uncountable candidate rainbow, take distinct \(u<v\) inside
 it and let \(X\) be its tail above them.
 \end{proof}
 
 Thus the proposed relation in \cite[Question 5.5]{zhang} is false in
-ZFC, and in particular PFA cannot imply it. Appending a common tuple
+ZFC; in particular ZFC\(+\)PFA proves its negation, so PFA implies it only if PFA is inconsistent. Appending a common tuple
 of larger vertices to each colliding triple, and recording that tuple
 in the colour, gives the corresponding result for every finite
 arity at least three. This does not decide the separate question
