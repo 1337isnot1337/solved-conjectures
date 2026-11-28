@@ -66,6 +66,7 @@ number	forum_posts	proof_claims	prize	tags	link	reason
 260	9	2	no	irrationality	https://www.erdosproblems.com/260	linked in research:research/erdos-261-binary-representations; formal-conjectures tags every formalized statement solved: erdos_260
 261	3	0	no	number theory	https://www.erdosproblems.com/261	repo #1124 (open); linked in research:research/erdos-261-binary-representations
 264	15	0	no	irrationality	https://www.erdosproblems.com/264	in-progress (2026-11-28): session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
+265	3	1	no	irrationality	https://www.erdosproblems.com/265	claimed-elsewhere (2026-11-28): Lean claim (Sep 2026, GPT-6 assisted) answers the remaining limsup question negatively; rest done by Kovač–Tao
 269	8	0	no	irrationality	https://www.erdosproblems.com/269	repo #1130 (open); linked in research:research/erdos-269-smooth-lcm
 271	8	0	no	additive combinatorics, arithmetic progressions	https://www.erdosproblems.com/271	in-progress (2026-11-28): session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
 272	7	0	no	additive combinatorics, arithmetic progressions	https://www.erdosproblems.com/272	linked in main:docs/research-results, research:research/2026-11-26-named-conjecture-screen
@@ -75,7 +76,7 @@ number	forum_posts	proof_claims	prize	tags	link	reason
 279	12	0	no	number theory, covering systems, primes	https://www.erdosproblems.com/279	in-progress (2026-11-28): session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138; claimed-elsewhere (2026-11-28): affirmative solution with Lean claimed (Wanfang Chen, Sep 2026)
 282	4	0	no	number theory, unit fractions	https://www.erdosproblems.com/282	in-progress (2026-11-28): session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
 288	7	0	no	number theory, unit fractions	https://www.erdosproblems.com/288	repo #1132 (open); linked in research:research/erdos-288-harmonic-intervals
-289	4	5	no	number theory, unit fractions	https://www.erdosproblems.com/289	formal-conjectures tags every formalized statement solved: erdos_289
+289	4	5	no	number theory, unit fractions	https://www.erdosproblems.com/289	formal-conjectures tags every formalized statement solved: erdos_289; claimed-elsewhere (2026-11-28): two proof claims (D. Budden, Sep 2026; Yuren Tang, GPT-5.6 Sol) for intervals of length 2 or 3, forum proof-claims
 295	0	2	no	number theory, unit fractions	https://www.erdosproblems.com/295	repo #237 (open), #811 (open); linked in research:research/erdos-295-unit-fraction-length
 301	6	2	no	number theory, unit fractions	https://www.erdosproblems.com/301	claimed-elsewhere (2026-11-28): active, two public claims
 306	10	2	no	number theory, unit fractions	https://www.erdosproblems.com/306	formal-conjectures tags every formalized statement solved: erdos_306, erdos_306.variants.integer_three_primes; claimed-elsewhere (2026-11-28): Lean-verified affirmative solution claimed (Y. Tang, Zenodo, Jun 2026)
@@ -97,6 +98,7 @@ number	forum_posts	proof_claims	prize	tags	link	reason
 382	1	0	no	number theory	https://www.erdosproblems.com/382	hard (2026-11-28): reduces to the heuristics behind #383
 385	2	0	no	number theory	https://www.erdosproblems.com/385	in-progress (2026-11-28): session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
 389	11	0	no	number theory	https://www.erdosproblems.com/389	repo #232 (open); linked in research:research/bounty-continuation-2026-11-21
+394	9	2	no	number theory	https://www.erdosproblems.com/394	claimed-elsewhere (2026-11-28): both parts claimed with Lean (C. Snyder, GPT 5.6, c=1/2048, forum proof-claims 15 Jul 2026); Pickhardt shows c ≤ 1/2, so the c<log 2 strengthening fails
 400	11	0	no	number theory, factorials	https://www.erdosproblems.com/400	in-progress (2026-11-28): session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
 404	7	0	no	number theory, factorials	https://www.erdosproblems.com/404	repo #1143 (open)
 408	1	0	no	number theory, iterated functions	https://www.erdosproblems.com/408	in-progress (2026-11-28): session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
@@ -116,6 +118,7 @@ number	forum_posts	proof_claims	prize	tags	link	reason
 452	2	0	no	number theory	https://www.erdosproblems.com/452	in-progress (2026-11-28): session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
 454	1	0	no	number theory, primes	https://www.erdosproblems.com/454	repo #1129 (open); linked in research:research/erdos-454-midpoint-primes
 455	0	1	no	number theory	https://www.erdosproblems.com/455	repo #1126 (open); linked in research:research/erdos-455-convex-primes
+456	4	1	no	number theory	https://www.erdosproblems.com/456	claimed-elsewhere (2026-11-28): 71-page AI-assisted claimed solution posted May 2026
 460	22	0	no	number theory	https://www.erdosproblems.com/460	in-progress (2026-11-28): session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
 461	8	0	no	number theory, primes	https://www.erdosproblems.com/461	repo #1114 (open); linked in research:research/bounty-session-2026-11-21
 462	2	0	no	number theory, primes	https://www.erdosproblems.com/462	in-progress (2026-11-28): session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
@@ -125,7 +128,7 @@ number	forum_posts	proof_claims	prize	tags	link	reason
 470	2	0	$10	number theory, divisors	https://www.erdosproblems.com/470	linked in research:research/bounty-continuation-2026-11-21, research:research/bounty-lean-2026-11-21
 472	1	0	no	number theory	https://www.erdosproblems.com/472	linked in research:research/bounty-session-2026-11-21
 486	8	2	no	number theory, primitive sets	https://www.erdosproblems.com/486	formal-conjectures tags every formalized statement solved: erdos_486
-489	3	1	no	number theory	https://www.erdosproblems.com/489	formal-conjectures tags every formalized statement solved: erdos_489, erdos_489.variants.squarefree
+489	3	1	no	number theory	https://www.erdosproblems.com/489	formal-conjectures tags every formalized statement solved: erdos_489, erdos_489.variants.squarefree; claimed-elsewhere (2026-11-28): positive answer claimed with Lean (C. Snyder, GPT 5.6, forum proof-claims 15 Jul 2026)
 495	0	0	no	diophantine approximation, number theory	https://www.erdosproblems.com/495	linked in research:research/bounty-lean-2026-11-21
 500	2	0	$500	graph theory, hypergraphs, turan number	https://www.erdosproblems.com/500	hard (2026-11-28): Turán's (3,4) hypergraph conjecture
 503	16	0	no	geometry, distances	https://www.erdosproblems.com/503	claimed-elsewhere (2026-11-28): exact reduction to 2-distance problems claimed and vouched on the forum (May 2026)
@@ -146,8 +149,10 @@ number	forum_posts	proof_claims	prize	tags	link	reason
 545	16	0	no	graph theory, ramsey theory	https://www.erdosproblems.com/545	linked in research:research/bounty-lean-2026-11-21
 552	1	0	$100	graph theory, ramsey theory	https://www.erdosproblems.com/552	linked in research:research/bounty-lean-2026-11-21, research:research/bounty-session-2026-11-21
 554	4	0	no	graph theory, ramsey theory	https://www.erdosproblems.com/554	in-progress (2026-11-28): session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138; claimed-elsewhere (2026-11-28): forum: n ≥ 4 settled via OpenAI work; n = 2, 3 tied to growth of R_k(K_3)
+561	5	2	no	graph theory, ramsey theory	https://www.erdosproblems.com/561	claimed-elsewhere (2026-11-28): reportedly confirmed by Fu–Luo–Ni [FLN26]
 567	1	0	no	graph theory, ramsey theory	https://www.erdosproblems.com/567	in-progress (2026-11-28): session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
-568	0	0	no	graph theory, ramsey theory	https://www.erdosproblems.com/568	repo #1148 (open); in-progress (2026-11-28): session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
+568	0	0	no	graph theory, ramsey theory	https://www.erdosproblems.com/568	repo #1148 (open); linked in research:research/erdos-568-ramsey-size-linear; in-progress (2026-11-28): session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
+569	3	2	no	graph theory, ramsey theory	https://www.erdosproblems.com/569	claimed-elsewhere (2026-11-28): solution posted in [CF26]
 573	1	0	no	graph theory, turan number	https://www.erdosproblems.com/573	in-progress (2026-11-28): session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
 576	0	0	no	graph theory, turan number	https://www.erdosproblems.com/576	in-progress (2026-11-28): session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
 579	0	0	no	graph theory, turan number	https://www.erdosproblems.com/579	linked in research:research/bounty-lean-2026-11-21
@@ -162,7 +167,7 @@ number	forum_posts	proof_claims	prize	tags	link	reason
 602	1	1	no	combinatorics, set theory	https://www.erdosproblems.com/602	repo #846 (open); linked in main:results/komjath-property-b, research:research/komjath-property-b, research:work/846-komjath-property-b
 604	1	0	$500	geometry, distances	https://www.erdosproblems.com/604	hard (2026-11-28): weak form proved by OpenAI [OAI26]; n/sqrt(log n) form is the pinned-distance problem
 611	0	0	no	graph theory	https://www.erdosproblems.com/611	repo #830 (open); linked in main:CONTENTS.md, main:results/erdos-611-clique-transversals, research:research/erdos-611-clique-transversals
-612	6	0	no	graph theory	https://www.erdosproblems.com/612	repo #1147 (open); in-progress (2026-11-28): session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138; resolved-elsewhere (2026-11-28): every case settled (Chen–Chen; Cambie/Kitamura with Lean)
+612	6	0	no	graph theory	https://www.erdosproblems.com/612	repo #1147 (closed); linked in research:research/erdos-612-odd-clique-diameter; in-progress (2026-11-28): session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138; resolved-elsewhere (2026-11-28): every case settled (Chen–Chen; Cambie/Kitamura with Lean)
 614	1	0	no	graph theory	https://www.erdosproblems.com/614	hard (2026-11-28): equivalent to Turan numbers of minimum-degree-2 families
 616	6	0	no	graph theory	https://www.erdosproblems.com/616	repo #1019 (open); linked in research:research/erdos-hajnal-tuza-local-transversals
 620	2	0	no	graph theory	https://www.erdosproblems.com/620	in-progress (2026-11-28): session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138; resolved-elsewhere (2026-11-28): Morris–Sahasrabudhe–Verstraete, arXiv 2607.16118, prove Θ(√(n log n))
@@ -206,12 +211,15 @@ number	forum_posts	proof_claims	prize	tags	link	reason
 714	0	0	no	graph theory, turan number	https://www.erdosproblems.com/714	hard (2026-11-28): Kővári–Sós–Turán lower bound for K_{r,r}
 719	1	1	no	graph theory, hypergraphs	https://www.erdosproblems.com/719	repo #72 (open); linked in main:docs/erdos-sauer-research.md, research:docs/erdos-sauer-research.md, research:research/erdos-719-clique-decomposition
 726	6	2	no	number theory	https://www.erdosproblems.com/726	linked in research:research/bounty-lean-2026-11-21
+731	9	1	no	number theory, binomial coefficients	https://www.erdosproblems.com/731	claimed-elsewhere (2026-11-28): full solution claimed by E. Li [Li26]
 734	3	0	no	combinatorics	https://www.erdosproblems.com/734	repo #780 (open); linked in main:results/erdos-block-size-multiplicity, research:research/erdos-block-size-multiplicity
 738	1	0	no	graph theory, chromatic number	https://www.erdosproblems.com/738	hard (2026-11-28): equivalent to the triangle-free Gyarfas-Sumner conjecture
 749	12	0	no	additive combinatorics	https://www.erdosproblems.com/749	linked in research:research/bounty-continuation-2026-11-21, research:research/bounty-lean-2026-11-21
 766	0	0	no	graph theory, turan number	https://www.erdosproblems.com/766	ruled-out (2026-11-28): reading ambiguity: for the least edge count forcing some (k,l)-subgraph strictness is a one-line argument; the site's min ex(n;G) reading needs unknown Turán constants (k=6: domino vs K_{2,4}, K_{3,3}-e)
+768	6	2	no	number theory	https://www.erdosproblems.com/768	resolved-elsewhere (2026-11-28): E. Li, arXiv 2606.24872, with two independent Lean formalisations
 770	6	1	no	number theory	https://www.erdosproblems.com/770	linked in research:research/bounty-lean-2026-11-21
 774	2	0	no	number theory	https://www.erdosproblems.com/774	linked in research:research/bounty-lean-2026-11-21
+776	9	3	no	combinatorics	https://www.erdosproblems.com/776	resolved-elsewhere (2026-11-28): n_0(r) ~ 2r proved (He–Tang); Bloom proposes marking it solved
 778	1	2	no	graph theory	https://www.erdosproblems.com/778	repo #893 (open); linked in research:research/erdos-biased-clique-building
 782	1	0	no	number theory	https://www.erdosproblems.com/782	in-progress (2026-11-28): session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
 786	10	2	no	number theory	https://www.erdosproblems.com/786	claimed-elsewhere (2026-11-28): distinct-factor version claimed negative with Lean, arXiv 2609.37471; repetition version settled in [ERS73]
@@ -231,7 +239,7 @@ number	forum_posts	proof_claims	prize	tags	link	reason
 828	2	0	no	number theory	https://www.erdosproblems.com/828	linked in research:research/bounty-lean-2026-11-21
 829	2	0	no	number theory	https://www.erdosproblems.com/829	linked in research:research/bounty-lean-2026-11-21
 831	2	0	no	geometry	https://www.erdosproblems.com/831	in-progress (2026-11-28): session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
-836	3	0	no	graph theory, hypergraphs, chromatic number	https://www.erdosproblems.com/836	repo #1150 (open); formal-conjectures tags every formalized statement solved: erdos_836.parts.i, erdos_836.parts.ii; in-progress (2026-11-28): session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138; claimed-elsewhere (2026-11-28): Q1 disproved (Alon); Q2 solution claimed on the forum (GPT-5.5 Pro, Apr 2026)
+836	3	0	no	graph theory, hypergraphs, chromatic number	https://www.erdosproblems.com/836	repo #1150 (closed); formal-conjectures tags every formalized statement solved: erdos_836.parts.i, erdos_836.parts.ii; in-progress (2026-11-28): session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138; claimed-elsewhere (2026-11-28): Q1 disproved (Alon); Q2 solution claimed on the forum (GPT-5.5 Pro, Apr 2026)
 838	3	0	no	geometry, convex	https://www.erdosproblems.com/838	repo #832 (open); linked in main:results/erdos-hammer-838, research:research/erdos-hammer-838
 839	2	0	no	number theory	https://www.erdosproblems.com/839	repo #1123 (open); linked in research:research/erdos-839-consecutive-sums
 849	0	0	no	number theory, binomial coefficients	https://www.erdosproblems.com/849	linked in research:research/bounty-lean-2026-11-21
@@ -245,6 +253,7 @@ number	forum_posts	proof_claims	prize	tags	link	reason
 878	10	0	no	number theory	https://www.erdosproblems.com/878	in-progress (2026-11-28): session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138; claimed-elsewhere (2026-11-28): main parts proved in Lean (Kitamura) or disproved
 879	2	0	no	number theory	https://www.erdosproblems.com/879	in-progress (2026-11-28): session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138; claimed-elsewhere (2026-11-28): second part disproved for k=3 with a Lean proof by Kenta Kitamura (forum, 2026-09-06; formal-conjectures PR 5302); first part needs prime-gap assumptions Erdos-Van Lint call hopeless
 881	3	0	no	number theory, additive basis	https://www.erdosproblems.com/881	claimed-elsewhere (2026-11-28): forum claim "no for k>=2" (May 2026)
+883	3	3	no	number theory, graph theory	https://www.erdosproblems.com/883	claimed-elsewhere (2026-11-28): Q1 claimed for all n with Lean (Yicheng Pan, building on D. Della Pietra's asymptotic proof), forum proof-claims; Q2 solved by Sárközy 1999
 885	4	0	no	number theory, divisors	https://www.erdosproblems.com/885	linked in research:research/bounty-lean-2026-11-21
 886	4	0	no	number theory, divisors	https://www.erdosproblems.com/886	linked in research:research/bounty-lean-2026-11-21
 887	4	0	no	number theory, divisors	https://www.erdosproblems.com/887	resolved-elsewhere (2026-11-28): no, m-czech (forum post 7374, July 2026), C = 31
@@ -305,6 +314,7 @@ number	forum_posts	proof_claims	prize	tags	link	reason
 1054	36	0	no	number theory, divisors	https://www.erdosproblems.com/1054	formal-conjectures tags every formalized statement solved: erdos_1054.parts.i, erdos_1054.parts.ii, erdos_1054.parts.iii; resolved-elsewhere (2026-11-28): no, Tao and Tao-Kovac small-ratio bound (formal-conjectures 1054.lean)
 1055	0	0	no	number theory, primes	https://www.erdosproblems.com/1055	in-progress (2026-11-28): session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
 1060	8	0	no	number theory	https://www.erdosproblems.com/1060	in-progress (2026-11-28): session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138
+1061	4	1	no	number theory	https://www.erdosproblems.com/1061	claimed-elsewhere (2026-11-28): reportedly resolved by E. Li [Li26]
 1062	14	1	no	number theory	https://www.erdosproblems.com/1062	claimed-elsewhere (2026-11-28): irrationality solved (Conjectures.io, Lean); transcendence also claimed
 1066	4	0	no	graph theory, planar graphs	https://www.erdosproblems.com/1066	in-progress (2026-11-28): session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
 1068	2	0	no	graph theory, set theory, chromatic number	https://www.erdosproblems.com/1068	repo #1118 (open); linked in research:research/erdos-1068-infinitely-connected
@@ -318,11 +328,13 @@ number	forum_posts	proof_claims	prize	tags	link	reason
 1093	3	0	no	number theory, binomial coefficients	https://www.erdosproblems.com/1093	in-progress (2026-11-28): session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
 1094	1	0	no	number theory, binomial coefficients	https://www.erdosproblems.com/1094	in-progress (2026-11-28): session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
 1097	17	0	no	number theory, additive combinatorics	https://www.erdosproblems.com/1097	formal-conjectures tags every formalized statement solved: erdos_1097; resolved-elsewhere (2026-11-28): O(n^{3/2}) prediction disproved via Bourgain sums-differences equivalence (formal-conjectures 1097.lean)
+1100	7	3	no	number theory, divisors	https://www.erdosproblems.com/1100	resolved-elsewhere (2026-11-28): Q1 and Q2 settled by Erdős–Tenenbaum 1989 (per thread); g(k) growth is open-ended
 1101	3	0	no	number theory	https://www.erdosproblems.com/1101	repo #1149 (open); in-progress (2026-11-28): session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
 1104	2	0	no	graph theory, chromatic number	https://www.erdosproblems.com/1104	formal-conjectures tags every formalized statement solved: erdos_1104.variants.lower, erdos_1104.variants.upper
 1106	1	0	no	number theory	https://www.erdosproblems.com/1106	linked in main:docs/research-results, research:research/2026-11-26-named-conjecture-screen
 1108	2	0	no	number theory, factorials	https://www.erdosproblems.com/1108	in-progress (2026-11-28): session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
 1109	3	0	no	number theory	https://www.erdosproblems.com/1109	in-progress (2026-11-28): session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
+1110	4	4	no	number theory	https://www.erdosproblems.com/1110	claimed-elsewhere (2026-11-28): coprime sub-question: certificate proofs for remaining pairs claimed (Ding–Li–Liu–Zhang for (2,5); Bécart for (7,2)), forum proof-claims; density part open-ended
 1111	2	0	no	graph theory	https://www.erdosproblems.com/1111	in-progress (2026-11-28): session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
 1113	1	0	no	number theory, covering systems	https://www.erdosproblems.com/1113	repo #1128 (open); linked in research:research/erdos-1113-sierpinski-covers
 1117	1	1	no	analysis	https://www.erdosproblems.com/1117	claimed-elsewhere (2026-11-28): negative answer claimed with Lean, Y. Li arXiv 2610.15067
@@ -330,7 +342,7 @@ number	forum_posts	proof_claims	prize	tags	link	reason
 1122	1	1	no	number theory	https://www.erdosproblems.com/1122	claimed-elsewhere (2026-11-28): anonymous Zenodo 10.5281/zenodo.22652136 (Sep 2026); arXiv 2610.08424 calls it an AI-assisted proof
 1131	6	0	no	analysis, polynomials	https://www.erdosproblems.com/1131	linked in main:docs/research-results, research:research/2026-11-26-named-conjecture-screen
 1132	2	2	no	analysis, polynomials	https://www.erdosproblems.com/1132	claimed-elsewhere (2026-11-28): anonymous Zenodo 10.5281/zenodo.22646508 (Sep 2026, Lean) claims both parts
-1133	3	1	no	analysis, polynomials	https://www.erdosproblems.com/1133	formal-conjectures tags every formalized statement solved: erdos_1133, erdos_1133.variants.weaker
+1133	3	1	no	analysis, polynomials	https://www.erdosproblems.com/1133	formal-conjectures tags every formalized statement solved: erdos_1133, erdos_1133.variants.weaker; claimed-elsewhere (2026-11-28): GPT-5.5 Pro proof via Beurling interpolation posted on the forum; a preprint refines it
 1139	10	1	no	number theory, primes	https://www.erdosproblems.com/1139	formal-conjectures tags every formalized statement solved: erdos_1139; claimed-elsewhere (2026-11-28): GPT Pro proof posted by Price (Jun 2026)
 1143	6	0	no	number theory, primes	https://www.erdosproblems.com/1143	hard (2026-11-28): equivalent to the arithmetic Kakeya conjecture (Green–Ruzsa)
 1144	1	2	no	number theory, probability	https://www.erdosproblems.com/1144	claimed-elsewhere (2026-11-28): public claim
@@ -343,7 +355,7 @@ number	forum_posts	proof_claims	prize	tags	link	reason
 1167	3	0	no	set theory, ramsey theory	https://www.erdosproblems.com/1167	repo #1091 (open); linked in research:research/erdos-hajnal-rado-negative-stepping-up
 1170	1	0	no	set theory, ramsey theory	https://www.erdosproblems.com/1170	in-progress (2026-11-28): session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
 1172	2	0	no	set theory, ramsey theory	https://www.erdosproblems.com/1172	in-progress (2026-11-28): session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
-1173	1	0	no	set theory, combinatorics	https://www.erdosproblems.com/1173	repo #1145 (open); in-progress (2026-11-28): session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
+1173	1	0	no	set theory, combinatorics	https://www.erdosproblems.com/1173	repo #1145 (open); linked in research:research/erdos-1173-almost-disjoint-set-mappings; in-progress (2026-11-28): session 31900ac9 deep-dive agent until 14:00 CST, see issue 1138 comment of 16:33Z
 1175	1	0	no	set theory, chromatic number	https://www.erdosproblems.com/1175	hard (2026-11-28): Komjath-Shelah (JSL 1988) settle the K4-free case with chi >= c+; general case open, asked even for inaccessible chi
 1177	2	1	no	set theory, chromatic number, hypergraphs	https://www.erdosproblems.com/1177	formal-conjectures tags every formalized statement solved: erdos_1177.parts.i, erdos_1177.parts.ii, erdos_1177.parts.iii; claimed-elsewhere (2026-11-28): Eric Li, arXiv 2606.24882
 1178	1	0	no	graph theory, hypergraphs	https://www.erdosproblems.com/1178	in-progress (2026-11-28): session 9d37ccc7 screening agents until about 12:30 CST, see issue 1138; hard (2026-11-28): Brown–Erdős–Sós conjecture
@@ -361,5 +373,6 @@ number	forum_posts	proof_claims	prize	tags	link	reason
 1209	9	0	no	number theory	https://www.erdosproblems.com/1209	claimed-elsewhere (2026-11-28): full answer posted in the forum
 1210	3	0	no	number theory	https://www.erdosproblems.com/1210	hard (2026-11-28): needs a short-interval sieve beyond the parity barrier
 1212	3	1	no	number theory, primes	https://www.erdosproblems.com/1212	formal-conjectures tags every formalized statement solved: erdos_1212; claimed-elsewhere (2026-11-28): Lean-checked claim in the forum (Sep 2026)
+1218	1	2	no	ramsey theory, set theory	https://www.erdosproblems.com/1218	repo #1153 (open)
 1220	0	1	no	ramsey theory, set theory	https://www.erdosproblems.com/1220	claimed-elsewhere (2026-11-28): independence at ℵ_{𝔠⁺} claimed, Bae, Zenodo 10.5281/zenodo.22967785 (Sep 2026)
 1221	0	2	no	analysis, distribution	https://www.erdosproblems.com/1221	claimed-elsewhere (2026-11-28): all three parts claimed by Samuel Korsky with GPT Astra (proof-claims page, 2026-09-08): sqrt(log r) one-sided growth via Halasz, ratio via Larcher; arXiv preprint for the ratio part; claimed-elsewhere (2026-11-28): Korsky, arXiv 2609.07196, claims all three parts

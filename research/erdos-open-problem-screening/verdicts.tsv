@@ -243,3 +243,19 @@ number	date	verdict	note
 1169	2026-11-28	hard	Baumgartner's long-standing question; Golshani (arXiv 2608.13213) is partial
 802	2026-11-28	hard	Ajtai–Erdős–Komlós–Szemerédi conjecture
 1178	2026-11-28	hard	Brown–Erdős–Sós conjecture
+394	2026-11-28	claimed-elsewhere	both parts claimed with Lean (C. Snyder, GPT 5.6, c=1/2048, forum proof-claims 15 Jul 2026); Pickhardt shows c ≤ 1/2, so the c<log 2 strengthening fails
+883	2026-11-28	claimed-elsewhere	Q1 claimed for all n with Lean (Yicheng Pan, building on D. Della Pietra's asymptotic proof), forum proof-claims; Q2 solved by Sárközy 1999
+489	2026-11-28	claimed-elsewhere	positive answer claimed with Lean (C. Snyder, GPT 5.6, forum proof-claims 15 Jul 2026)
+289	2026-11-28	claimed-elsewhere	two proof claims (D. Budden, Sep 2026; Yuren Tang, GPT-5.6 Sol) for intervals of length 2 or 3, forum proof-claims
+1110	2026-11-28	claimed-elsewhere	coprime sub-question: certificate proofs for remaining pairs claimed (Ding–Li–Liu–Zhang for (2,5); Bécart for (7,2)), forum proof-claims; density part open-ended
+768	2026-11-28	resolved-elsewhere	E. Li, arXiv 2606.24872, with two independent Lean formalisations
+114	2026-11-28	resolved-elsewhere	Tao proved it for large n; only an explicit finite range remains
+731	2026-11-28	claimed-elsewhere	full solution claimed by E. Li [Li26]
+776	2026-11-28	resolved-elsewhere	n_0(r) ~ 2r proved (He–Tang); Bloom proposes marking it solved
+1100	2026-11-28	resolved-elsewhere	Q1 and Q2 settled by Erdős–Tenenbaum 1989 (per thread); g(k) growth is open-ended
+265	2026-11-28	claimed-elsewhere	Lean claim (Sep 2026, GPT-6 assisted) answers the remaining limsup question negatively; rest done by Kovač–Tao
+569	2026-11-28	claimed-elsewhere	solution posted in [CF26]
+1133	2026-11-28	claimed-elsewhere	GPT-5.5 Pro proof via Beurling interpolation posted on the forum; a preprint refines it
+456	2026-11-28	claimed-elsewhere	71-page AI-assisted claimed solution posted May 2026
+1061	2026-11-28	claimed-elsewhere	reportedly resolved by E. Li [Li26]
+561	2026-11-28	claimed-elsewhere	reportedly confirmed by Fu–Luo–Ni [FLN26]
