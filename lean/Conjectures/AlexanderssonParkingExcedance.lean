@@ -1,5 +1,6 @@
 import Conjectures.AlexanderssonParkingExcedanceEnumeration
 import Conjectures.AlexanderssonParkingExcedanceRoots
+import Mathlib.Tactic.IntervalCases
 
 /-! The length-17 counting certificate and the disproof for the actual polynomial. -/
 
@@ -109,7 +110,9 @@ private def certifiedTable1 : CountTable 17 :=
 set_option maxRecDepth 10000 in
 set_option maxHeartbeats 8000000 in
 private theorem table1_certified : table 17 1 = certifiedTable1 := by
-  decide +kernel
+  apply Vector.ext
+  intro i hi
+  interval_cases i <;> decide +kernel +revert
 
 
 private def certifiedTable2 : CountTable 17 :=
@@ -139,7 +142,9 @@ set_option maxHeartbeats 8000000 in
 private theorem table2_certified : table 17 2 = certifiedTable2 := by
   change nextTable 1 (table 17 1) = _
   rw [table1_certified]
-  decide +kernel
+  apply Vector.ext
+  intro i hi
+  interval_cases i <;> decide +kernel +revert
 
 
 private def certifiedTable3 : CountTable 17 :=
@@ -169,7 +174,9 @@ set_option maxHeartbeats 8000000 in
 private theorem table3_certified : table 17 3 = certifiedTable3 := by
   change nextTable 2 (table 17 2) = _
   rw [table2_certified]
-  decide +kernel
+  apply Vector.ext
+  intro i hi
+  interval_cases i <;> decide +kernel +revert
 
 
 private def certifiedTable4 : CountTable 17 :=
@@ -199,7 +206,9 @@ set_option maxHeartbeats 8000000 in
 private theorem table4_certified : table 17 4 = certifiedTable4 := by
   change nextTable 3 (table 17 3) = _
   rw [table3_certified]
-  decide +kernel
+  apply Vector.ext
+  intro i hi
+  interval_cases i <;> decide +kernel +revert
 
 
 private def certifiedTable5 : CountTable 17 :=
@@ -229,7 +238,9 @@ set_option maxHeartbeats 8000000 in
 private theorem table5_certified : table 17 5 = certifiedTable5 := by
   change nextTable 4 (table 17 4) = _
   rw [table4_certified]
-  decide +kernel
+  apply Vector.ext
+  intro i hi
+  interval_cases i <;> decide +kernel +revert
 
 
 private def certifiedTable6 : CountTable 17 :=
@@ -259,7 +270,9 @@ set_option maxHeartbeats 8000000 in
 private theorem table6_certified : table 17 6 = certifiedTable6 := by
   change nextTable 5 (table 17 5) = _
   rw [table5_certified]
-  decide +kernel
+  apply Vector.ext
+  intro i hi
+  interval_cases i <;> decide +kernel +revert
 
 
 private def certifiedTable7 : CountTable 17 :=
@@ -289,7 +302,9 @@ set_option maxHeartbeats 8000000 in
 private theorem table7_certified : table 17 7 = certifiedTable7 := by
   change nextTable 6 (table 17 6) = _
   rw [table6_certified]
-  decide +kernel
+  apply Vector.ext
+  intro i hi
+  interval_cases i <;> decide +kernel +revert
 
 
 private def certifiedTable8 : CountTable 17 :=
@@ -319,7 +334,9 @@ set_option maxHeartbeats 8000000 in
 private theorem table8_certified : table 17 8 = certifiedTable8 := by
   change nextTable 7 (table 17 7) = _
   rw [table7_certified]
-  decide +kernel
+  apply Vector.ext
+  intro i hi
+  interval_cases i <;> decide +kernel +revert
 
 
 private def certifiedTable9 : CountTable 17 :=
@@ -349,7 +366,9 @@ set_option maxHeartbeats 8000000 in
 private theorem table9_certified : table 17 9 = certifiedTable9 := by
   change nextTable 8 (table 17 8) = _
   rw [table8_certified]
-  decide +kernel
+  apply Vector.ext
+  intro i hi
+  interval_cases i <;> decide +kernel +revert
 
 
 private def certifiedTable10 : CountTable 17 :=
@@ -379,7 +398,9 @@ set_option maxHeartbeats 8000000 in
 private theorem table10_certified : table 17 10 = certifiedTable10 := by
   change nextTable 9 (table 17 9) = _
   rw [table9_certified]
-  decide +kernel
+  apply Vector.ext
+  intro i hi
+  interval_cases i <;> decide +kernel +revert
 
 
 private def certifiedTable11 : CountTable 17 :=
@@ -409,7 +430,9 @@ set_option maxHeartbeats 8000000 in
 private theorem table11_certified : table 17 11 = certifiedTable11 := by
   change nextTable 10 (table 17 10) = _
   rw [table10_certified]
-  decide +kernel
+  apply Vector.ext
+  intro i hi
+  interval_cases i <;> decide +kernel +revert
 
 
 private def certifiedTable12 : CountTable 17 :=
@@ -439,7 +462,9 @@ set_option maxHeartbeats 8000000 in
 private theorem table12_certified : table 17 12 = certifiedTable12 := by
   change nextTable 11 (table 17 11) = _
   rw [table11_certified]
-  decide +kernel
+  apply Vector.ext
+  intro i hi
+  interval_cases i <;> decide +kernel +revert
 
 
 private def certifiedTable13 : CountTable 17 :=
@@ -469,7 +494,9 @@ set_option maxHeartbeats 8000000 in
 private theorem table13_certified : table 17 13 = certifiedTable13 := by
   change nextTable 12 (table 17 12) = _
   rw [table12_certified]
-  decide +kernel
+  apply Vector.ext
+  intro i hi
+  interval_cases i <;> decide +kernel +revert
 
 
 private def certifiedTable14 : CountTable 17 :=
@@ -499,7 +526,9 @@ set_option maxHeartbeats 8000000 in
 private theorem table14_certified : table 17 14 = certifiedTable14 := by
   change nextTable 13 (table 17 13) = _
   rw [table13_certified]
-  decide +kernel
+  apply Vector.ext
+  intro i hi
+  interval_cases i <;> decide +kernel +revert
 
 
 private def certifiedTable15 : CountTable 17 :=
@@ -529,7 +558,9 @@ set_option maxHeartbeats 8000000 in
 private theorem table15_certified : table 17 15 = certifiedTable15 := by
   change nextTable 14 (table 17 14) = _
   rw [table14_certified]
-  decide +kernel
+  apply Vector.ext
+  intro i hi
+  interval_cases i <;> decide +kernel +revert
 
 
 private def certifiedTable16 : CountTable 17 :=
@@ -559,7 +590,9 @@ set_option maxHeartbeats 8000000 in
 private theorem table16_certified : table 17 16 = certifiedTable16 := by
   change nextTable 15 (table 17 15) = _
   rw [table15_certified]
-  decide +kernel
+  apply Vector.ext
+  intro i hi
+  interval_cases i <;> decide +kernel +revert
 
 
 set_option maxRecDepth 10000 in

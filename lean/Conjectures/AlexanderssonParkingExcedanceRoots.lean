@@ -1,7 +1,10 @@
 module
 
 public import Mathlib.Analysis.Complex.Polynomial.Basic
-public import Mathlib.Tactic
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Positivity
+public import Mathlib.Tactic.Ring
+public import Lean.Elab.Tactic.NormCast
 
 /-! An exact Laguerre-inequality certificate for the displayed length-17 row. -/
 
