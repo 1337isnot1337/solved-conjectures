@@ -120,6 +120,7 @@ STATUS_LABEL_SLUGS = {
     "Lambie-Hanson–Uhrik’s disjoint-type guessing problem": "lambie-hanson-uhrik-disjoint-type-guessing",
     "Steinerberger’s closed-geodesic compactness problem": "steinerberger-closed-geodesic-compactness",
     "Erdős–Galvin–Hajnal’s repeated-pair partition problem": "erdos-galvin-hajnal-repeated-pair-partition",
+    "Erdős–Galvin–Hajnal’s four-configuration avoidance problem": "erdos-galvin-hajnal-four-configuration-avoidance",
     "Erdős–Galvin–Hajnal’s link-path partition problem": "erdos-galvin-hajnal-link-path-partition",
     "Erdős–Galvin–Hajnal’s half-overlap hypergraph problem": "erdos-galvin-hajnal-half-overlap-hypergraphs",
     "Erdős–Galvin–Hajnal’s rainbow-star girth problem": "erdos-galvin-hajnal-rainbow-star-girth",

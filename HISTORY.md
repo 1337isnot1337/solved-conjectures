@@ -16,6 +16,10 @@ The Lyapunov positivity conjecture follows negatively from Jin, Li, Hara and Che
 
 An explicit smooth periodic counterexample to Steinerberger’s one-sided delay rigidity conjecture is published as an unranked later derivation. The independent review found the proof correct but also found that Garzón–Madrid’s Theorem 1.6(2) ([arXiv:2610.24953](https://arxiv.org/abs/2610.24953), 18 October 2026), combined with the source’s own §3.1 derivation, already refutes the conjecture. The entry is not counted as a new resolution. [Landing page](results/steinerberger-one-sided-delay-rigidity/) · [Review](results/steinerberger-one-sided-delay-rigidity/REVIEW.md)
 
+## 28 November 2026 — Erdős–Galvin–Hajnal’s four-configuration avoidance problem
+
+Cinna Davis’s proofs settle Erdős–Galvin–Hajnal Problem 9/C (1975) by relative independence. Under CH a selected-path triple system on the first uncountable ordinal is uncountably chromatic and omits the four configurations, and one Cohen real gives the same over any ZFC ground. In Todorčević’s rainbow model every such system is countably colorable, a direction that also follows from the published link-path result. It is ranked 29, tied with the Problem 8/D and 8/E entries, which were settled by the same kind of independence proof; its negative half follows from 8/E, so it is not ranked above them. [Landing page](results/erdos-galvin-hajnal-four-configuration-avoidance/) · [Independent review](results/erdos-galvin-hajnal-four-configuration-avoidance/REVIEW.md)
+
 ## 28 November 2026 — Uniform Waring-gap symmetry verification
 
 Lean now verifies the Waring-gap symmetry counterexamples at exponents 64 and 128 with one stabilization cutoff for each entire gap set. The proof uses the published fixed-length Waring formalization and restores the complete verification badge. [Proof scope](results/benfield-lippard-waring-gap-symmetry/LEAN.md) · [Verification receipt](results/benfield-lippard-waring-gap-symmetry/verification/source-symmetry-receipt.json).
