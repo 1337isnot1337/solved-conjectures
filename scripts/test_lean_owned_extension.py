@@ -2,7 +2,6 @@
 """Protocol checks for scoped modern-module audit ownership and completeness."""
 from __future__ import annotations
 
-import copy
 import json
 import unittest
 import audit_lean_owned_extension as audit

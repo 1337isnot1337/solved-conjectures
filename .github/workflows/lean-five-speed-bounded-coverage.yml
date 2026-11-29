@@ -6,6 +6,7 @@ on:
     paths:
       - '.github/workflows/lean-five-speed-bounded-coverage.yml'
       - 'docs/five-speed-bounded-coverage-candidate.json'
+      - 'docs/verification/five-speed-bounded-history-44471625352/**'
       - 'lean/Conjectures/BinaryAutomata.lean'
       - 'lean/Conjectures/FiniteCertificate.lean'
       - 'lean/Conjectures/HaralambisCounting.lean'
@@ -362,7 +363,7 @@ on:
       - 'scripts/verify_lean_candidate.py'
 
 permissions:
-  contents: write
+  contents: read
   actions: read
 
 concurrency:
@@ -385,10 +386,11 @@ jobs:
         run: python3 scripts/test_five_speed_bounded_coverage.py
       - name: Confirm the exact current source closure
         run: python3 scripts/verify_five_speed_bounded_coverage.py --plan
-      - name: Recover the eight immutable historical receipts
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: python3 scripts/preserve_five_speed_bounded_receipts.py --output-dir .candidate-artifacts/five-speed-bounded-coverage/history
+      - name: Authenticate the eight preserved historical receipts
+        run: >-
+          python3 scripts/preserve_five_speed_bounded_receipts.py
+          --preserved-dir docs/verification/five-speed-bounded-history-44471625352
+          --output-dir .candidate-artifacts/five-speed-bounded-coverage/history
       - name: Preserve historical recovery evidence
         if: always()
         uses: actions/upload-artifact@v4
@@ -408,7 +410,6 @@ jobs:
       - name: Fresh source, all declarations, private proofs and exact stock replay
         run: python3 scripts/verify_five_speed_bounded_coverage.py
       - name: Preserve the complete candidate evidence
-        id: proof-upload
         if: always()
         uses: actions/upload-artifact@v4
         with:
@@ -417,8 +418,3 @@ jobs:
           include-hidden-files: true
           if-no-files-found: error
           retention-days: 14
-      - name: Publish exact receipts with source guards
-        if: success()
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: python3 scripts/verify_five_speed_bounded_coverage.py --publish --artifact-id ${{ steps.proof-upload.outputs.artifact-id }}

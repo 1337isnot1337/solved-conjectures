@@ -1,5 +1,9 @@
 # Verification
 
+New to the repository? Complete the [setup and local smoke tests](setup.md) first.
+Run the result-specific commands below from the repository root; their additional
+dependencies and proof scope are separate from the site checks.
+
 ## Erdős’s triangle-free bipartization conjecture (Vega partial theorem)
 
 Read the [written proof](../results/erdos-23-vega/PROOF.md) and [independent mathematical review](../results/erdos-23-vega/REVIEW.md). Run `python3 results/erdos-23-vega/verify.py` for exact scalar checks. No graph-order search or Lean formalization is used.
@@ -53,9 +57,17 @@ Run `python3 results/lambie-hanson-uhrik-disjoint-type-guessing/check_tail_flags
 
 Run `python3 results/erdos-galvin-hajnal-repeated-pair-partition/verify_amalgamation.py` to enumerate the placements of both forbidden configurations in a finite amalgam, including one newly added marked triple. The infinite forcing, preservation and positive consistency arguments are in the [negative-model proof](../results/erdos-galvin-hajnal-repeated-pair-partition/NEGATIVE-MODEL.md), [independence proof](../results/erdos-galvin-hajnal-repeated-pair-partition/PROOF.md) and [independent review](../results/erdos-galvin-hajnal-repeated-pair-partition/REVIEW.md).
 
+## Erdős–Galvin–Hajnal’s four-configuration avoidance problem
+
+Read the [CH proof](../results/erdos-galvin-hajnal-four-configuration-avoidance/CH-WITNESS.md), the [one-Cohen proof](../results/erdos-galvin-hajnal-four-configuration-avoidance/ONE-COHEN.md) and the [independent review](../results/erdos-galvin-hajnal-four-configuration-avoidance/REVIEW.md). Run `python3 results/erdos-galvin-hajnal-four-configuration-avoidance/check_path_selection.py` to check, on every ordered system of up to seven vertices, that the base and top selection rules with unique paths exclude all four configurations (2,268 systems), plus 5,000 seeded record-selection tests. `check_amalgamation.py` checks free unions and marked-triple extensions on small supports, and `check_sealed_projections.py` checks the projection union used in the Cohen-product note. None of them tests a stationary-set, forcing or transfinite step.
+
 ## Erdős–Galvin–Hajnal’s link-path partition problem
 
 Read the [proof](../results/erdos-galvin-hajnal-link-path-partition/PROOF.md) and [review of the two consistency directions](../results/erdos-galvin-hajnal-link-path-partition/REVIEW.md). Run `python3 results/erdos-galvin-hajnal-link-path-partition/verify_encoding.py` to check the bounded encoding on every path-free labeled triple system of orders one through six. The [shadow transfer](../results/erdos-galvin-hajnal-link-path-partition/SHADOW-TRANSFER.md) has a [separate load and sharpness checker](../results/erdos-galvin-hajnal-link-path-partition/verify_shadow.py). Run `python3 results/erdos-galvin-hajnal-link-path-partition/density/verify_density.py` for the six-point matching and top-pair constructions in the [density review](../results/erdos-galvin-hajnal-link-path-partition/density/DENSITY-REVIEW.md).
+
+## Zhang’s uncountable triple rainbow problem
+
+Read the [proof](../results/zhang-uncountable-triple-rainbow/PROOF.md) and the [independent review](../results/zhang-uncountable-triple-rainbow/REVIEW.md). Run `python3 results/zhang-uncountable-triple-rainbow/check_ordered_matching.py` to check, exhaustively for 896 matching instructions and on 5,000 seeded cases, that the grouped triples are disjoint, every colour class has at most two members, and appending larger points preserves this. It does not test Todorčević’s square-bracket theorem or any infinite step.
 
 ## Erdős–Galvin–Hajnal’s half-overlap hypergraph problem
 
@@ -116,6 +128,10 @@ Run the two Python standard-library replays from the repository root:
 They check the finite orientation recurrence, the sliding-window map
 and the odd-period queue identities, not the infinite cardinal argument.
 
+
+## Chen’s prescribed-parity exact-one-marker conjecture
+
+Run `python3 results/chen-prescribed-parity-exact-one-marker/verify_annulus.py` to check simple paths, disjoint connections within each demand, and congestion at most two in the annular grid routing. It exhausts 3,036 one-demand arrangements and samples 2,900 mixed arrangements through 30 demands. The full packing–cover theorem for arbitrary finite graphs follows from the [written proof](../results/chen-prescribed-parity-exact-one-marker/PROOF.md). [Independent review](../results/chen-prescribed-parity-exact-one-marker/REVIEW.md)
 
 ## Chen’s parity-free exact-one-marker conjecture
 

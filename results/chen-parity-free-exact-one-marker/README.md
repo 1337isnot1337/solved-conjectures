@@ -9,8 +9,7 @@ of bounded size hits all such paths. The bound is independent
 of the size of the host graph and the number of demands.
 
 This resolves the first question in Chen’s Problem 6.5. The
-separate [prescribed-parity question](https://github.com/1337isnot1337/solved-conjectures/issues/1012)
-remains open. No Lean formalization was performed.
+[prescribed-parity theorem](../chen-prescribed-parity-exact-one-marker/) answers the second question. No Lean formalization was performed.
 
 - [Proof](PROOF.md)
 - [Fractional multicut lemma](FRACTIONAL-MULTICUT.md)

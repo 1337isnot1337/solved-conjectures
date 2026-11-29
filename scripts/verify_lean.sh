@@ -3,6 +3,26 @@
 set -euo pipefail
 export LEAN_NUM_THREADS=1
 cd "$(dirname "${BASH_SOURCE[0]}")/../lean"
+# Keep frozen campaign configurations intact; the full audit needs more headroom.
+verification_config=$(mktemp "$PWD/lakefile.verification.XXXXXX.toml")
+trap 'rm -f "$verification_config"' EXIT
+python3 - "$verification_config" <<'PY'
+from pathlib import Path
+import sys
+
+source = Path("lakefile.toml").read_text()
+old = 'moreLeanArgs = ["-j1", "-M4500"]'
+if source.count(old) != 1:
+    raise SystemExit("Unexpected Lean memory configuration; review the full-audit override")
+audit = 'name = "ProofAudit"\n'
+if source.count(audit) != 1:
+    raise SystemExit("Unexpected ProofAudit configuration; review the full-audit override")
+source = source.replace(old, 'moreLeanArgs = ["-j1", "-M8192"]')
+source = source.replace(audit, audit +
+                        'moreLeanArgs = ["-j1", "-M8192", "-DmaxRecDepth=65536"]\n')
+Path(sys.argv[1]).write_text(source)
+PY
+lake() { command lake -f "$verification_config" "$@"; }
 modules=(
   Conjectures.ByrneTaitOddSidon
   Conjectures.SaganWilsonPlacticMode
@@ -3706,7 +3726,7 @@ for module in "${prebuilds[@]}"; do
   lake build "$module"
 done
 lake build
-lake env lean -DwarningAsError=true ProofAudit.lean
+lake env lean -j1 -M8192 -DmaxRecDepth=65536 -DwarningAsError=true ProofAudit.lean
 # Stage exactly the accepted objects, then use the unchanged pinned checker
 # on the two project namespaces. This avoids one full path scan per module.
 lake env python3 ../scripts/replay_lean.py "${modules[@]}"
