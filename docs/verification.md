@@ -57,6 +57,10 @@ Run `python3 results/erdos-galvin-hajnal-repeated-pair-partition/verify_amalgama
 
 Read the [proof](../results/erdos-galvin-hajnal-link-path-partition/PROOF.md) and [review of the two consistency directions](../results/erdos-galvin-hajnal-link-path-partition/REVIEW.md). Run `python3 results/erdos-galvin-hajnal-link-path-partition/verify_encoding.py` to check the bounded encoding on every path-free labeled triple system of orders one through six. The [shadow transfer](../results/erdos-galvin-hajnal-link-path-partition/SHADOW-TRANSFER.md) has a [separate load and sharpness checker](../results/erdos-galvin-hajnal-link-path-partition/verify_shadow.py). Run `python3 results/erdos-galvin-hajnal-link-path-partition/density/verify_density.py` for the six-point matching and top-pair constructions in the [density review](../results/erdos-galvin-hajnal-link-path-partition/density/DENSITY-REVIEW.md).
 
+## Zhang’s uncountable triple rainbow problem
+
+Read the [proof](../results/zhang-uncountable-triple-rainbow/PROOF.md) and the [independent review](../results/zhang-uncountable-triple-rainbow/REVIEW.md). Run `python3 results/zhang-uncountable-triple-rainbow/check_ordered_matching.py` to check, exhaustively for 896 matching instructions and on 5,000 seeded cases, that the grouped triples are disjoint, every colour class has at most two members, and appending larger points preserves this. It does not test Todorčević’s square-bracket theorem or any infinite step.
+
 ## Erdős–Galvin–Hajnal’s half-overlap hypergraph problem
 
 Run `python3 results/erdos-galvin-hajnal-half-overlap-hypergraphs/verify_rectangles.py` from the repository root. The checks cover mixed-width intersections, single-vertex trimming and finite row-color witnesses. The infinite cardinal and strong-coloring arguments are in the [proof](../results/erdos-galvin-hajnal-half-overlap-hypergraphs/PROOF.md) and [independent review](../results/erdos-galvin-hajnal-half-overlap-hypergraphs/REVIEW.md).

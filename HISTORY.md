@@ -1,8 +1,8 @@
 # History
 
-## 28 November 2026 — Steinerberger’s closed-geodesic compactness problem
+## 28 November 2026 — Zhang’s uncountable triple rainbow problem
 
-Cinna Davis’s proofs answer Steinerberger’s Question 1.3 (2019) negatively in the hyperbolic setting it names. On every closed orientable hyperbolic surface, a smooth mean-zero function built from a measured lamination with no closed leaf has a maximal absolute closed-geodesic average that no closed geodesic, even a simple one, attains. Continuous functions do attain the supremum on compact flat manifolds, compact connected Lie groups with bi-invariant metrics, and symmetric or Besse products. It is ranked 43, tied with Steinerberger’s small-average eigenfunction norm question and Han’s spherical-harmonic question: a decisive answer in the named geometry with broad positive theorems, for a single-paper analysis question. [Landing page](results/steinerberger-closed-geodesic-compactness/) · [Independent review](results/steinerberger-closed-geodesic-compactness/REVIEW.md)
+Cinna Davis’s proof answers both clauses of Jing Zhang’s Question 5.5 negatively in ZFC. The colour of the two largest points prescribes the only pair of smaller points that may collide, and Todorčević’s strong colouring places that collision inside every uncountable set. The result transfers to every finite arity at least three. It is ranked 38, tied with Chen’s parity-free exact-one-marker conjecture and the other rank-38 entries: it settles a refereed question in ZFC by a short reduction to Todorčević’s 1987 theorem, so it sits below the 1975 Erdős–Galvin–Hajnal problems. [Proof](results/zhang-uncountable-triple-rainbow/PROOF.md) · [Independent review](results/zhang-uncountable-triple-rainbow/REVIEW.md)
 
 ## 28 November 2026 — Published statement audit
 
@@ -11,6 +11,10 @@ The Lyapunov positivity conjecture follows negatively from Jin, Li, Hara and Che
 ## 28 November 2026 — Uniform Waring-gap symmetry verification
 
 Lean now verifies the Waring-gap symmetry counterexamples at exponents 64 and 128 with one stabilization cutoff for each entire gap set. The proof uses the published fixed-length Waring formalization and restores the complete verification badge. [Proof scope](results/benfield-lippard-waring-gap-symmetry/LEAN.md) · [Verification receipt](results/benfield-lippard-waring-gap-symmetry/verification/source-symmetry-receipt.json).
+
+## 28 November 2026 — Steinerberger’s closed-geodesic compactness problem
+
+Cinna Davis’s proofs answer Steinerberger’s Question 1.3 (2019) negatively in the hyperbolic setting it names. On every closed orientable hyperbolic surface, a smooth mean-zero function built from a measured lamination with no closed leaf has a maximal absolute closed-geodesic average that no closed geodesic, even a simple one, attains. Continuous functions do attain the supremum on compact flat manifolds, compact connected Lie groups with bi-invariant metrics, and symmetric or Besse products. It is ranked 43, tied with Steinerberger’s small-average eigenfunction norm question and Han’s spherical-harmonic question: a decisive answer in the named geometry with broad positive theorems, for a single-paper analysis question. [Landing page](results/steinerberger-closed-geodesic-compactness/) · [Independent review](results/steinerberger-closed-geodesic-compactness/REVIEW.md)
 
 ## 28 November 2026 — Statement audit follow-up
 
