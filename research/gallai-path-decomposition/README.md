@@ -111,3 +111,4 @@ Splitting a path and joining across an articulation are classical moves; see [Zh
 - [Fixed endpoint links in marked bridge forests](BRIDGE-LINKS.md) optimize re-pairings even when fixed paths couple distinct variable trees.
 - [Selectable marks in bridge-forest splices](BRIDGE-MARK-PROFILES.md) optimize all three terminal labels and the order of cycles sharing an anchor.
 - [Three-state shortage for bridge splices](BRIDGE-MARK-SHORTAGE.md) gives a label priority, canonical local order, and smaller direct optimizer.
+- [Closed local pairing for bridge splices](BRIDGE-LOCAL-PAIRING.md) consolidates E marks and removes the recursive stock search per incoming count vector.

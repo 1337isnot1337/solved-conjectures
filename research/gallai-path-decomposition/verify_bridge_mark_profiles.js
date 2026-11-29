@@ -1,6 +1,6 @@
 /* Run with Node.js. Comparison with direct endpoint-word enumeration. */
 "use strict";
-const {reduced,append,close,words} = require("./bridge_mark_shortage");
+const {reduced,append,close,words,local} = require("./bridge_mark_shortage");
 const masks=[0,1,2,3], pop=[0,1,1,2], neg=-Infinity;
 const ok=(l,a,b)=> l===0 ? !(a|b) : l===1 ? !(a&b) : (a|b)!==3;
 const profiles=masks.map(i=>masks.map(j=>i===j?0:neg));
@@ -275,3 +275,43 @@ for(let u=0;u<=3;u++)for(let e=0;e<=3;e++){
   }
 }
 console.log(joins+" word joins and "+canon+" canonical-order checks passed.");
+
+const pairMemo=new Map();
+function refPair(c,u,e){
+  const key=[...c,u,e].join();
+  if(pairMemo.has(key))return pairMemo.get(key);
+  const a=c.findIndex(x=>x);
+  if(a<0)return u||e?Infinity:0;
+  c[a]--;let best=Infinity;
+  for(let b=a;b<3;b++)if(c[b]){
+    c[b]--;
+    for(let j=0;j<=u;j++)for(let k=0;k<=e;k++)for(const w of words(j,k)){
+      const [p,z]=append(a,w);
+      best=Math.min(best,z+close(p,b)+refPair(c,u-j,e-k));
+    }
+    c[b]++;
+  }
+  c[a]++;pairMemo.set(key,best);return best;
+}
+let paired=0,opening=0;
+for(let c0=0;c0<=9;c0++)for(let c1=0;c1<=9;c1++)for(let c2=0;c2<=9;c2++)
+  for(let u=0;u<=9;u++)for(let e=0;e<=1;e++){
+    const c=[c0,c1,c2];
+    if((c0+c1+c2)%2===0){
+      if(local(c,u,e,false)!==refPair(c,u,e))throw Error("local paired mismatch");
+      paired++;
+    }else{
+      const expected=Array(3).fill(Infinity);
+      for(let a=0;a<3;a++)if(c[a]){
+        c[a]--;
+        for(let j=0;j<=u;j++)for(let k=0;k<=e;k++)for(const w of words(j,k)){
+          const [p,z]=append(a,w);
+          expected[p]=Math.min(expected[p],z+refPair(c,u-j,e-k));
+        }
+        c[a]++;
+      }
+      if(local(c,u,e,true).join()!==expected.join())throw Error("local outgoing mismatch");
+      opening++;
+    }
+  }
+console.log(paired+" local closed and "+opening+" local outgoing profiles passed.");

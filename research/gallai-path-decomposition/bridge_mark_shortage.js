@@ -15,6 +15,68 @@ function words(u,e){
   if(!e)return [U];
   return u===1?[[0,...E],[...E,0]]:[[0,...E,...U.slice(1)]];
 }
+
+// Each of at most two special arms takes 0, 1, or >=2 U marks.
+// With ordinary pairs, pick the regime minimum. With none, force total stock.
+function stocksFor(u,k,ordinary,visit) {
+  function rec(a){
+    if(a.length<k){for(let i=0;i<=2;i++)rec([...a,i]);return;}
+    const spent=a.reduce((s,x)=>s+x,0);
+    if(spent>u)return;
+    if(!ordinary&&spent<u){
+      const d=a.indexOf(2);
+      if(d<0)return;
+      a=a.slice();a[d]+=u-spent;
+    }
+    visit(a,ordinary?u-spent:0);
+  }
+  rec([]);
+}
+function transfers(s,u,e){
+  const U=(a,n)=>n?[2,a+2*(n-1)]:[a,0];
+  if(!e)return [U(s,u)];
+  if(!u)return [addLabel(s,2)];
+  const [m,x]=U(s,1), [t,y]=addLabel(m,2),[b,z]=U(t,u-1);
+  if(u>1)return [[b,x+y+z]];
+  const [p,h]=addLabel(s,2),[q,j]=U(p,1);
+  return [[b,x+y],[q,h+j]];
+}
+function local(c,u,e,out,label){
+  const size=c.reduce((a,b)=>a+b,0);
+  const ans=Array(3).fill(inf);let best=inf;
+  for(const a of out?[0,1,2]:[-1]){
+    if(a>=0&&!c[a])continue;
+    if(a>=0)c[a]--;
+    const exceptional=e?[...(out?["out"]:[]),"pair"]:["none"];
+    for(const kind of exceptional){
+      const types=kind==="pair"?[[0,0],[0,1],[0,2],[1,1],[1,2],[2,2]]:[[]];
+      for(const [x,y] of types){
+        if(x!==undefined){
+          if(!c[x]||c[y]<=Number(x===y))continue;
+          c[x]--;c[y]--;
+        }
+        const ordinary=size-Number(out)-2*Number(kind==="pair")>0;
+        stocksFor(u,Number(out)+Number(kind==="pair"),ordinary,(allocation,remain)=>{
+          const normal=Math.max(0,c[2]+2*remain-c[0]);
+          const extra=kind==="pair"?transfers(x,allocation.at(-1),1):[[0,0]];
+          for(const [t,yCost] of extra){
+            const cost=normal+yCost+(kind==="pair"?close(t,y):0);
+            if(out){
+              for(const [p,z] of transfers(a,allocation[0],Number(kind==="out"))){
+                const [q,w]=label===undefined?[p,0]:addLabel(p,label);
+                ans[q]=Math.min(ans[q],cost+z+w);
+              }
+            }else best=Math.min(best,cost);
+          }
+        });
+        if(x!==undefined){c[x]++;c[y]++;}
+      }
+    }
+    if(a>=0)c[a]++;
+  }
+  return out?ans:best;
+}
+
 function reduced(V,F,l,r){
   const n=l.length, comp=Array(n).fill(-1), roots=[], links=[], seen=new Set();
   function flood(v,i){comp[v]=i;for(const w of V[v])if(comp[w]<0)flood(w,i);}
@@ -22,7 +84,7 @@ function reduced(V,F,l,r){
     roots.push(v);links.push([]);flood(v,roots.length-1);
   }
   const token=v=>V[v].length%2, unary=l.map(()=>Array(3).fill(inf));
-  const stocks=r.map(x=>[x.filter(k=>!(k&6)).length,x.filter(k=>!(k&2)&&(k&4)).length]);
+  const stocks=r.map(x=>[x.filter(k=>!(k&6)).length,Number(x.some(k=>!(k&2)&&(k&4)))]);
   let constant=0;
   for(let v=0;v<n;v++)if(F[v].length<2&&!seen.has(v)){
     const chain=[v];seen.add(v);
@@ -64,38 +126,12 @@ function reduced(V,F,l,r){
       }
       for(const w of V[v])if(w!==p)merge(tree(w,v));
       if(token(v)&&v!==up)merge(rows.get(v)??unary[v]);
-      const cache=new Map();
-      function pair(c,u,e){
-        const key=[...c,u,e].join();if(cache.has(key))return cache.get(key);
-        const a=c.findIndex(x=>x);if(a<0)return u||e?inf:0;
-        c[a]--;let z=inf;
-        for(let b=a;b<3;b++)if(c[b]){
-          c[b]--;
-          for(let j=0;j<=u;j++)for(let k=0;k<=e;k++){
-            const rem=pair(c,u-j,e-k);
-            if(rem!==inf)for(const w of words(j,k)){
-              const [s,x]=append(a,w);z=Math.min(z,x+close(s,b)+rem);
-            }
-          }
-          c[b]++;
-        }
-        c[a]++;cache.set(key,z);return z;
-      }
       const [u,e]=stocks[v], out=Array(3).fill(inf);let best=inf;
       for(const [key,val] of states){
-        const c=key.split(",").map(Number);
-        if(p<0&&up<0)best=Math.min(best,val+pair(c,u,e));
-        else for(let a=0;a<3;a++)if(c[a]){
-          c[a]--;
-          for(let j=0;j<=u;j++)for(let k=0;k<=e;k++){
-            const rem=pair(c,u-j,e-k);
-            if(rem!==inf)for(const w of words(j,k)){
-              const [s,x]=append(a,p<0?[...w,l[v]]:w);
-              out[s]=Math.min(out[s],val+x+rem);
-            }
-          }
-          c[a]++;
-        }
+        const c=key.split(",").map(Number), opening=p>=0||up>=0;
+        const scores=local(c,u,e,opening,p<0?l[v]:undefined);
+        if(opening)for(let j=0;j<3;j++)out[j]=Math.min(out[j],val+scores[j]);
+        else best=Math.min(best,val+scores);
       }
       return p<0&&up<0?best:out;
     }
@@ -104,4 +140,4 @@ function reduced(V,F,l,r){
   for(let i=0;i<roots.length;i++)if(!visited.has(i))constant+=network(i);
   return constant;
 }
-if(typeof module!=="undefined")module.exports={reduced,append,close,words};
+if(typeof module!=="undefined")module.exports={reduced,append,close,words,local};
