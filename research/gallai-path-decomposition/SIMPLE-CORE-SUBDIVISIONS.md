@@ -24,8 +24,19 @@ If all pieces are exceptional and there are at least two, start with two interse
 
 The resulting cap-two partition satisfies the shortage budget after gluing. The alternating-spoke construction proves the stated lift bound. More generally, the insertion itself works for any fresh cycle whose contacts with the two halves can be separated by arcs from the split vertex to an even-F U mark, provided another unused even-F U reserve is available. A triangle with one midpoint per edge guarantees the separation even at three contacts. The argument does not give such a certificate for arbitrary unsubdivided private graphs.
 
+## Allowing unsubdivided edges
+
+A different insertion rule removes the need for a median contact. Orient a current host path arbitrarily and take its first contact v with the exceptional cycle. Suppose v has an incident cycle edge to a fresh interior midpoint x (the first interior on that route is enough). Attach the single edge vx to the half of the host that may contain other cycle contacts. Attach the rest of the cycle, a simple long arc from v to x, to the other half, which has no other contact. This works for any number of contacts. It again adds one U endpoint subdivision and leaves the other two even-F U interiors available, one as spare. If the entire partition is exceptional, seed it with any one cycle. That first cycle may use all of its vertices as candidates for the initial two-mark rule, because no other base piece uses any of its endpoints or credits. Later insertions use only interiors of their own routes as new marks and credits. An exceptional simple core cycle has at least four lift vertices, so the seed rule applies. This single-cycle seed can also replace the two-triangle seed above.
+
+Consequently the theorem also applies with some routes of length one whenever the core path-and-cycle partition has the following properties:
+
+1. Each cycle has at least three route interiors.
+2. In an exceptional cycle (exactly three interiors, all even in F and U), every core vertex is incident to a subdivided route of that cycle.
+
+Property 2 ensures the fresh midpoint is available at the first contact. The same bridge argument applies as before. For example, both properties hold if the core has girth at least five and the unsubdivided edges form a matching. A cycle of length k then has at least ceil(k/2) subdivided edges and each of its vertices touches at least one. This proves a mixed subdivision extension without needing the private core to be sparse.
+
 ## Scope and checks
 
 The ordinary Gallai bound for subdivisions follows already from the [2-degenerate theorem of Anto and Basavaraju](https://dmtcs.episciences.org/11392). Arbitrary terminal neighborhoods in this lift statement do not preserve 2-degeneracy: a lift can contain a complete bipartite graph between the terminals and private vertices. The unrestricted conjecture remains open.
 
-Run [the checker](verify_simple_core_subdivisions.py) with Python 3. It verified 5,000 sampled inputs, 57,056 final paths, 19,671 bridge splices, and all three contact counts. Two forced fixtures exercise an all-exceptional partition of a subdivided K7 and insertion at the middle of three contacts. The samples use bridge leaves; the proof uses arbitrary bridge forests. Tests check the construction, not the published status or priority of the result.
+Run [the checker](verify_simple_core_subdivisions.py) with Python 3. It verified 5,000 sampled inputs, 57,056 final paths, 19,671 bridge splices, and all three contact counts. Forced fixtures exercise an all-exceptional partition of a subdivided K7 and insertion into a path with three contacts. The checker uses the first-contact variant, also tested over 3,500 mixed-subdivision inputs (17,883 unsubdivided edges, 29,812 final paths, 6,816 bridge splices) and a forced alternately subdivided six-cycle. The samples use bridge leaves; the proof uses arbitrary bridge forests. Tests check the construction, not the published status or priority of the result.
