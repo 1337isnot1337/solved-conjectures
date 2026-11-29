@@ -1,5 +1,9 @@
 # Full formalization campaign
 
+## Chen–Khare–Sahi’s Jack semiring conjecture
+
+The rank-five counterexample now uses the defining source and target Jack scalar products, including every source-semiring product. [Complete statement](../lean/Conjectures/ChenKhareSahiJackSourceTheorem.lean) · [Proof, attribution and verification](../research/chen-khare-sahi/jack-disproof/SOURCE_BRIDGE.md).
+
 ## Sagan–Wilson’s plactic coefficient-mode conjecture
 
 Lean disproves Conjecture 7.3(d) from the insertion tableaux of actual centralizing words. For length ten the fifth and sixth binomial coefficients are 75,095 and 88,704. The asymptotic mode theorem remains in the written proof. [Real coefficient theorem](../lean/Conjectures/SaganWilsonPlacticModeReal.lean) · [Research receipt](verification/lean-sagan-wilson-plactic-mode-20261126/receipt.json).
@@ -95,6 +99,8 @@ Lean checks 43 finite simple graphs from the published colouring records. All 32
 ## Shifted Lonely Runner counterexamples
 
 Lean verifies the exact maximum at each of the 40 reported sizes, including attainment at a rational time. The upper bound holds at every real time. [Proof and reproduction](../results/shifted-lonely-runner-counterexamples/FORMALIZATION.md).
+
+The fixed-seed weighted extension has a Lean reduction from the finite sweep to the real-time obstruction for seven arbitrary extra runners. The reducer checks seed exclusion, exact phase sweeps, the unbounded-speed tail and weighted subadditivity. The finite sweep itself stays a hypothesis. It was evaluated by `#eval` and cross-checked by the independent standard-library verifier, which uses a separate algorithm and does not discharge `checkFiniteSpeed` in Lean. [Weighted proof and receipt](../results/shifted-lonely-runner-counterexamples/WEIGHTED_RESIDUAL.md).
 
 ## Dukes’s revstack interlacing conjecture
 
@@ -302,6 +308,10 @@ and [`loneliness-75df-component-receipts.json`](loneliness-75df-component-receip
 Those receipts did not by themselves discharge the geometric assembly or the
 lower-speed classification inputs. The later checkpoints below record the
 accepted scope, including the conditional critical-seven assembly.
+
+## Byrne–Tait’s odd-length Sidon-set question
+
+Aflah formalized the individual and uniform bounds in Cinna Davis’s proof. The [scope and verification receipt](../research/byrne-tait-odd-sidon/FORMALIZATION.md) cover the exact module, eight endpoints and all owned declarations.
 
 ## Chen–Khare–Sahi fixed-parameter stable Hall checkpoint
 

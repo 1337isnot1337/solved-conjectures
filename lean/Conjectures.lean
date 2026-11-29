@@ -1,4 +1,5 @@
 import Conjectures.PomeranceSarkozyDensityOneSet
+import Conjectures.ByrneTaitOddSidon
 import Conjectures.SaganWilsonPlacticMode
 import Conjectures.SaganWilsonPlacticModeAlphabet
 import Conjectures.SaganWilsonPlacticModeCardinality
@@ -735,6 +736,20 @@ import Conjectures.ChenKhareSahiParameter
 import Conjectures.ChenKhareSahiUnique
 import Conjectures.ChenKhareSahiShiftUnique
 import Conjectures.ChenKhareSahiCovers
+import Conjectures.ChenKhareSahiJackSchur
+import Conjectures.ChenKhareSahiJackMonomials
+import Conjectures.ChenKhareSahiJackFamily
+import Conjectures.ChenKhareSahiJackUnique
+import Conjectures.ChenKhareSahiJackCertificate
+import Conjectures.ChenKhareSahiJackTheorem
+import Conjectures.ChenKhareSahiJackSource
+import Conjectures.ChenKhareSahiJackSourceData
+import Conjectures.ChenKhareSahiJackSourceFamily
+import Conjectures.ChenKhareSahiJackSourceSamples
+import Conjectures.ChenKhareSahiJackSourceBasis
+import Conjectures.ChenKhareSahiJackSourceWitness
+import Conjectures.ChenKhareSahiJackSourceSemiring
+import Conjectures.ChenKhareSahiJackSourceTheorem
 import Conjectures.GilmoreCrossingNesting
 import Conjectures.DospolovaGermanskovZaporozhets
 import Conjectures.LopezPousoSegura
@@ -790,6 +805,7 @@ import Conjectures.JohnsonPfaffianOuter
 import Conjectures.BariczPogany
 import Conjectures.ZhangDeletion
 import Conjectures.ShiftedLonelyRunner
+import Conjectures.ShiftedLonelyRunnerWeighted
 import Conjectures.SunZhao
 import Conjectures.FangZhangZhao
 import Conjectures.HadamardLegendreQuotientData

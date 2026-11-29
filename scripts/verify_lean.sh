@@ -4,6 +4,7 @@ set -euo pipefail
 export LEAN_NUM_THREADS=1
 cd "$(dirname "${BASH_SOURCE[0]}")/../lean"
 modules=(
+  Conjectures.ByrneTaitOddSidon
   Conjectures.PomeranceSarkozyGrowingCutoffs
   Conjectures.PomeranceSarkozySourceSample
   Conjectures.PomeranceSarkozyMovingTail
@@ -910,6 +911,20 @@ modules=(
   Conjectures.ChenKhareSahiUnique
   Conjectures.ChenKhareSahiShiftUnique
   Conjectures.ChenKhareSahiCovers
+  Conjectures.ChenKhareSahiJackSchur
+  Conjectures.ChenKhareSahiJackMonomials
+  Conjectures.ChenKhareSahiJackFamily
+  Conjectures.ChenKhareSahiJackUnique
+  Conjectures.ChenKhareSahiJackCertificate
+  Conjectures.ChenKhareSahiJackTheorem
+  Conjectures.ChenKhareSahiJackSource
+  Conjectures.ChenKhareSahiJackSourceData
+  Conjectures.ChenKhareSahiJackSourceFamily
+  Conjectures.ChenKhareSahiJackSourceSamples
+  Conjectures.ChenKhareSahiJackSourceBasis
+  Conjectures.ChenKhareSahiJackSourceWitness
+  Conjectures.ChenKhareSahiJackSourceSemiring
+  Conjectures.ChenKhareSahiJackSourceTheorem
   Conjectures.FussCatalan
   Conjectures.BrownMolGeneralRoot
   Conjectures.BrownMolRootTargets
@@ -991,6 +1006,13 @@ modules=(
   Conjectures.ShiftedLonelyRunnerData48To52
   Conjectures.ShiftedLonelyRunnerData53To57
   Conjectures.ShiftedLonelyRunner
+  Conjectures.ShiftedLonelyRunnerWeightedSeed
+  Conjectures.ShiftedLonelyRunnerWeightedData
+  Conjectures.ShiftedLonelyRunnerWeightedSweep
+  Conjectures.ShiftedLonelyRunnerWeightedWindow
+  Conjectures.ShiftedLonelyRunnerWeightedBand
+  Conjectures.ShiftedLonelyRunnerWeightedFinite
+  Conjectures.ShiftedLonelyRunnerWeighted
   Conjectures.ZhuJacobiStirling
   Conjectures.AgnosticVC.Exchangeability
   Conjectures.AgnosticVC.Information

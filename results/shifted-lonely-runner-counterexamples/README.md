@@ -43,6 +43,8 @@ The [fixed-seed extension theorem](FROZEN_EXTENSION.md) gives the exact optimum 
 
 [Compatible replacement recipes](compatible-replacements/README.md) give all-size quantitative bounds by combining Poliakova's rules with sixteen exact overlap certificates.
 
+The [weighted residual certificate](WEIGHTED_RESIDUAL.md) excludes coverage at radius 1/59 by the fixed 57-runner seed and any seven extra runners. A 58-runner cover at that radius can retain at most 50 of the original speed–phase pairs.
+
 ## Verification
 
 Run from the repository root with Python 3 and no other dependencies:

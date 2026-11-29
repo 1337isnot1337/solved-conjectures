@@ -1,6 +1,44 @@
 # Stanley’s tree-isomorphism conjecture
 
+## Path counts and arbitrary reduced topologies
+
+The ordinary invariant determines the distributions of unions of arbitrary randomly prescribed paths. Even when every tree has the same diameter, the numbers of pairs of maximum-length paths with a common endpoint cannot be extracted by a universal linear transformation. [Research obstruction and exact check](CORRELATED-PATHS.md)
+
+The ordinary chromatic symmetric function determines every proper tree of diameter six among all finite trees. Here every nonleaf vertex has a leaf neighbor. Branching and repeated numbers of leaf neighbors are unrestricted. In every diameter the proof recovers the extended generalized degree polynomial of the weighted core of a proper tree. [Proof](PROPER-DIAMETER-SIX.md) · [Independent review, sources and checks](PROPER-DIAMETER-SIX-REVIEW.md)
+
+Fix any reduced tree skeleton with at least two branch vertices and prescribe an arbitrary rooted decoration at each end. Vary all exterior arm orders and any selected internal path lengths independently through $`[1,t]`$. Among the $`p`$-parameter assignments, all except $`O(t^{p-1})`$ give trees identified among all finite trees by the ordinary chromatic symmetric function. The other internal paths may have any fixed positive lengths. [Subdivision theorem](DECORATED-SUBDIVISION-DENSITY.md) · [Review and checks](DECORATED-SUBDIVISION-REVIEW.md)
+
+If two finite metric trees have the same distribution of distances between uniform arclength samples, the tree with more leaves has at most twice its number of independent rational edge-length relations in extra leaves. A generic tree of any topology is identified against every rival with at most two such relations. For an arbitrary bound $`D`$ on this number, a finite ambiguity test across all topologies and all leaf surpluses needs at most $`4D`$ rival leaves. [Unmarked theorem](DISTANCE-CANCELLATION-CODIMENSION.md) · [Marked theorem](HEIGHT-RELATION-KERNEL.md) · [Review and checks](DISTANCE-NULLITY-REVIEW.md)
+
+For a rival with $`c`$ extra leaves, an ordinary distance histogram matching a generic tree with at least $`97c`$ leaves forces matching signed profiles at two parents and a common labelled subtree on all but at most $`4c`$ target leaves. Across all tree topologies it suffices to test targets with fewer than $`97c`$ leaves for an ambiguity of that surplus. A marked test through $`4c+1`$ leaves decides whether ambiguities occur at every target leaf count at or above $`97c`$, or at none. Its uniform outcome remains open. [Proof](LINEAR-LEAF-SURPLUS.md) · [Sources, review and checks](LINEAR-SURPLUS-REVIEW.md)
+
+For every fixed reduced tree with at least 28 leaves, the ordinary distance histogram of a generic subdivision identifies it among all trees with at most two more leaves. An analytic bound and an exhaustive finite degree-and-rank certificate prove the unmarked threshold. [Proof](TWO-SURPLUS-TAIL.md) · [Exact certificate](verify_two_surplus_tail.py)
+
+A marked tree with rationally independent nonzero vertex heights is identified against every rival with exactly two extra leaves by its signed height and pair-distance measures. In the unmarked problem this excludes any full-dimensional two-extra-leaf comparison admitting a freely variable rival pendant. [Proof](MARKED-TWO-SURPLUS.md) · [Independent review and sources](MARKED-TWO-SURPLUS-REVIEW.md) · [Exact checks](verify_marked_two_surplus.py)
+
+A finite test controlled only by the maximum number of surplus rival leaves decides the generic histogram comparison across all topologies, with unrestricted degrees and arbitrarily many high-degree vertices. For a single high hub of arbitrary degree all single-extra-leaf competitors are excluded, and its degree forces a linear lower bound on every possible surplus. [Proof and bounds](LEAF-SURPLUS-KERNEL.md) · [Sources and independent review](LEAF-SURPLUS-REVIEW.md) · [Exact checks](verify_leaf_surplus.py)
+
+For any fixed reduced tree, generic subdivisions are the unique minimum-leaf representatives of their ordinary distance histograms. The histogram alone determines trees with any degrees when each direction at each high-degree vertex contains sufficiently many leaves. A rival otherwise must retain a large common leaf-labelled subtree whenever free-pendant trimming applies. [Proof](ROBUST-HUB-DISTANCES.md) · [Sources and attribution](ROBUST-HUB-SOURCES.md) · [Independent review](ROBUST-HUB-REVIEW.md) · [Exact finite checks](verify_marked_visibility.py)
+
+Every fixed reduced tree with one four-valent vertex and otherwise trivalent hubs is generically determined among all trees by its ordinary distance histogram alone. For independently chosen subdivision lengths from 1 through t the exceptional proportion is at most a topology-dependent constant divided by t. This settles the first positive degree-excess class. [Proof](QUARTIC-DISTANCE-RIGIDITY.md) · [Marked rigidity](MARKED-QUARTIC-RIGIDITY.md) · [Independent review and checks](QUARTIC-DISTANCE-REVIEW.md)
+
+A certificate using only degree counts and the ordinary unlabelled histogram of vertex distances recognizes a density-one fraction of independent subdivisions of every fixed reduced tree. The conclusion holds uniformly on sufficiently slowly growing cores. For trivalent reduced trees the histogram alone suffices against every tree. [Proof and exact bounds](PATH-DISTANCE-CERTIFICATE.md) · [Independent review and prior work](PATH-DISTANCE-REVIEW.md) · [Finite checks](verify_path_distance_certificate.py)
+
+A finite linear-algebra decision procedure determines whether almost every subdivision of any specified core can be recovered using the histogram alone. [Decision criterion](PATH-HISTOGRAM-DECISION.md)
+
+At each fixed degree excess, a failure of generic reconstruction has a witness on at most twelve times the excess minus two reduced vertices. [Finite reduction](FIXED-EXCESS-REDUCTION.md) · [Independent review](FIXED-EXCESS-REVIEW.md) · [Continuous arclength distribution](METRIC-TREE-DISTRIBUTION.md)
+
+A finite collision-space calculation tests the removal of the degree hypothesis beyond trivalent trees. It excludes all competing topologies for a generic subdivision of the four-arm star. [Research argument and exact checker](FOUR-ARM-FLATS.md)
+
+## Reconstruction with an arbitrary internal tree
+
+For any fixed internal tree and arbitrary fixed terminal caps, the ordinary chromatic symmetric function identifies the decorated tree for a proportion tending to one of the independently chosen exterior orders in the stated intervals. The proof recovers the internal topology and every internal path length from the split sizes. [Theorem and exact hypotheses](ARBITRARY-CORE.md) · [Review and prior work](ARBITRARY-CORE-REVIEW.md) · [Split reconstruction check](verify_core_splits.py)
+
 ## Independent subdivisions at a branch vertex
+
+The two-hub results allow arbitrary independent subdivision lengths when terminal shape is determined by its leaf count and the stated leaf-count bound holds. A second theorem covers a dominant arm with arbitrary rooted ends. [Free lengths](TWO-HUB-FREE-LENGTHS.md) · [Dominant arm](DOMINANT-ARM.md)
+
+A two-hub reconstruction recovers the exterior arms, their division between the hubs and the joining path for arbitrary fixed caps under an explicit condition on the exterior orders. The central length is unrestricted. [Proof](TWO-HUB-SUBDIVISIONS.md) · [Review](TWO-HUB-SUBDIVISIONS-REVIEW.md) · [Checks](verify_two_hub_subdivisions.py)
 
 Sufficiently long independent subdivisions of all edges at any fixed branch vertex give identifiability among all trees. [Proof](HUB-SUBDIVISIONS.md) · [Review](HUB-SUBDIVISIONS-REVIEW.md) · [Structural check](verify_hub_fringe_recognition.py) · [Cap assignment](verify_hub_assignment.py)
 

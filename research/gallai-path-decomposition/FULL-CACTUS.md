@@ -1,0 +1,27 @@
+# Gallai lifts with arbitrary private cacti
+
+Partial result for [Gallai's path decomposition conjecture](README.md), [Erdős #583](https://www.erdosproblems.com/583). A cactus is a graph in which each block is a bridge or a simple cycle.
+
+**Theorem.** Let a connected host have a nonempty set of shared terminals and a cactus on its $`N`$ private vertices. Its shared-terminal rate is at most $`N/2`$, with no restriction on terminal neighborhoods. Specifically, before restoring the edges between terminals, the lift on $`r`$ copies has a partition into at most $`rN/2`$ simple paths whenever $`r`$ is even and $`r\ge2(\lfloor\max_x d_x/2\rfloor+1)`$, where $`d_x`$ is the number of terminal neighbors of private vertex $`x`$. If the terminal-induced graph itself has a Gallai partition, adding those paths gives the ordinary Gallai bound for the entire finite lift. The empty private graph is immediate without the maximum-degree expression.
+
+This extends the [bouquet](BOUQUET-BRIDGES.md) and [cycle-chain](CYCLE-CHAINS.md) results. The claim is about lifts with arbitrary spokes, not just the ordinary path number of the cactus itself.
+
+## Simple segments from an Euler circuit
+
+Let $`F`$ consist of the private bridge edges. A single cycle component after deleting the bridges uses the [existing single-cycle repairs](CACTUS-LIFTS.md), including the special repair for an even-forest-degree all-undominated triangle. A singleton needs no local paths. Consider a remaining component with at least two cycles.
+
+The block-cut tree of the component has cycle nodes and articulation nodes; each leaf is a cycle with a single articulation. Choose one of its at least two nonarticulation vertices as a mark. Prefer an odd-degree vertex of $`F`$, then a vertex with a terminal neighbor, then any other candidate. Candidate sets for distinct leaves are disjoint. These marks are private vertices, not shared terminals.
+
+Orient each cycle consistently and take a directed Euler circuit of the component. Relative to any articulation $`v`$, each branch of the block-cut tree after deleting $`v`$ is entered by exactly one directed edge from $`v`$ and exited by exactly one directed edge to $`v`$. These are the two incidences at $`v`$ of the cycle adjacent to that branch. In the circular circuit, a branch visit uses all its edges: after the unique exit, no unused entrance is available. In particular, each visit contains the mark of some leaf cycle in that branch. Between any consecutive circular occurrences of $`v`$ the circuit takes one such branch visit, so that interval contains a mark. Every nonarticulation occurs just once in the circular circuit, as its directed outdegree is one. Consequently the arcs of the circuit between consecutive marks are nonempty simple paths. They partition all local edges. Their endpoint multigraph is one cycle on the marks, a parallel pair when there are two.
+
+## Paying the exact shortage
+
+Use U, O and E for vertices with zero, positive odd and positive even terminal degree. The [bridge-forest gluing rule](BOUQUET-BRIDGES.md#gluing-across-bridges) splices at every odd forest vertex that is a local endpoint. It is enough to pay the [exact alternating-spoke shortage](ALTERNATING-SPOKES.md#exact-shortage-for-a-cap-two-endpoint-graph) with distinct U credits. A final endpoint path uses at most one unit per U plus one per internal U.
+
+- **Some mark is odd in the forest.** The bridge splice breaks the local endpoint cycle. A remaining internal U mark must be even in the forest. Its leaf has only even U candidates, by the priority rule, so another candidate in that leaf pays its extra unit. This spare has no local endpoint and no forest endpoint. Distinct leaves have disjoint charges.
+- **All marks are even in the forest and some are U.** The local endpoint cycle remains intact and costs two per U mark. As above, a second even U candidate in each of those leaves pays the extra unit.
+- **All marks are even in the forest and none is U.** The local cycle costs the parity of the E count. If the count is odd, spend one even U vertex anywhere in the component if available; it is not a mark. Otherwise at a marked E leaf, every candidate is dominated and even in the forest. Switch to an O candidate if possible. If not, add a second E mark from that leaf. In either case the E count becomes even. Insertion only subdivides an already simple Euler segment. Switching still leaves a mark on every leaf, preserving the simplicity proof.
+
+Spares are isolated in the endpoint multigraph before and after forest splicing. Charges in different components are independent. The single-cycle and singleton treatments cover the remaining components, so the final endpoint shortage is at most the number of private U vertices. The [alternating-spoke construction](ALTERNATING-SPOKES.md#two-copy-types) gives the stated rate and finite bound.
+
+The construction is algorithmic: it uses the block-cut tree, an Euler circuit, forest pairing and at most one mark repair per multicycle component. [Reproducible checks](verify_full_cactus.py) verify edge coverage, simplicity, the endpoint cap and the exact budget in 7,000 sampled fixtures plus a forced parity-repair example. The sampled fixtures produced 77,372 final paths, 13,410 bridge splices, 1,294 parity repairs and 12,072 components with a cycle meeting at least three articulations. This does not settle the conjecture for arbitrary private graphs.
