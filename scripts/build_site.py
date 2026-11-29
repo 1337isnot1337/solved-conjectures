@@ -137,6 +137,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős–Galvin–Hajnal’s continuum rainbow-star problem": "erdos-galvin-hajnal-continuum-rainbow-star",
     "Chen’s prescribed-parity exact-one-marker conjecture": "chen-prescribed-parity-exact-one-marker",
     "Chen’s parity-free exact-one-marker conjecture": "chen-parity-free-exact-one-marker",
+    "Bardakov–Kozlovskaya’s even-order multivalued-group conjecture": "bardakov-kozlovskaya-even-coefficients",
     "Larsson–Saha–Yokoo’s periodicity and Gurvich–Vyalyi’s semilinearity conjectures": "planar-subtraction-games",
     "Cameron–Clow’s 2K₂-free path-perfect conjecture": "cameron-clow-twok2-free-path-perfect",
     "Cameron–Clow’s claw-free path-perfect conjecture": "cameron-clow-claw-free-path-perfect",

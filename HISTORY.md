@@ -1,5 +1,9 @@
 # History
 
+## 29 November 2026 — Bardakov–Kozlovskaya’s even-order multivalued-group conjecture
+
+External contribution by Atharvsinh Jadav ([@Atharvsinh-codez](https://github.com/Atharvsinh-codez), with Gemini 4 Neon Extra High; [Zenodo DOI 10.5281/zenodo.24601452](https://doi.org/10.5281/zenodo.24601452)): a computer-assisted proof of Bardakov–Kozlovskaya Conjecture 3.3(2) for all even integers $`n = 2m \ge 2`$ establishing the universal sign law $`\mathrm{sgn}(c_{a,b,c}^{(2m)}) = (-1)^{b(c+1)+c}`$ (first observed in [Issue #174](https://github.com/1337isnot1337/solved-conjectures/issues/174)) and simple real-rootedness of every interior $`c`$-slice for $`n \ge 132`$, combining exact integer certification through $`n = 130`$, closed-form boundary proofs for all even $`n \ge 2`$, a 50-digit outward-rounded Regime 1 proof ($`\kappa \ge 2.5`$), and 50-digit outward-rounded `mpmath.iv` certification across all five overlapping Regime 2 sub-regimes with self-contained written derivations; packaged for independent repository review. [Proof](results/bardakov-kozlovskaya-even-coefficients/PROOF.md) · [Regime 2 derivations](results/bardakov-kozlovskaya-even-coefficients/REGIME2_DERIVATIONS.md) · [Audit record](results/bardakov-kozlovskaya-even-coefficients/AUDIT.md)
+
 ## 1 December 2026 — Shiu’s harmonic denominator counting conjecture
 
 For every fixed ratio greater than one, there are arbitrarily large intervals of that ratio in which every reduced harmonic denominator is smaller than the corresponding least common multiple. These intervals contradict Shiu’s quantitative prediction. The infinitude question in Erdős 291 remains open. [Result and sources](results/shiu-harmonic-denominators/)
