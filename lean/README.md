@@ -45,15 +45,30 @@ checked internally without unformalized mathematical lemmas as premises.
 
 ## Reproduce
 
-Requires Lean 4.35.0 through elan and the pinned Mathlib revision in
-`lake-manifest.json`:
+First complete the [basic repository setup](../docs/setup.md). Full Lean
+verification additionally needs Bash, Git, Python 3, network access for downloads,
+and [elan](https://github.com/leanprover/elan#installation). Install elan using its
+official instructions, then open a new shell or run `. "$HOME/.elan/env"` so
+`lake` is on PATH. The committed `lean-toolchain` selects Lean 4.35.0; do not
+substitute a globally installed Lean version.
+
+Starting from the **repository root**:
 
 ```sh
+cd lean
+lake --version
 MATHLIB_NO_CACHE_ON_UPDATE=1 lake update
 lake exe cache get
 cd ..
 bash scripts/verify_lean.sh
 ```
+
+The pinned Mathlib revision is recorded in `lake-manifest.json`. Dependency and
+cache downloads need network access. This is a substantial full-package build,
+axiom audit, and kernel replay, not a quick setup test. Even when module arguments
+are supplied to `verify_lean.sh`, they only select initial prebuilds; the full
+build and audit still run. Use the basic setup's site tests for a lightweight
+first successful run.
 
 The final declaration's `#print axioms` reports `propext`, `Classical.choice`,
 and `Quot.sound`, the standard Lean axioms; it does not depend on `sorryAx`,

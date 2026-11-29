@@ -6,12 +6,15 @@ The generator reads the repository's current Markdown. It publishes a complete H
 
 ## Build and check
 
+Start with the [new contributor setup](../docs/setup.md) for clone and dependency
+installation commands. Run the commands below from the repository root.
+
 Use Python 3.12 or later and Pandoc 3.x. No Python packages or network requests are needed during the build.
 
 ```sh
-python3 scripts/check_readme_verification.py
-python3 scripts/test_build_site.py
-python3 scripts/build_site.py --base-url https://itsdavis.com/solved-conjectures/
+python3 scripts/check_readme_verification.py &&
+python3 scripts/test_build_site.py &&
+python3 scripts/build_site.py --base-url https://itsdavis.com/solved-conjectures/ &&
 python3 scripts/check_site.py _site
 ```
 

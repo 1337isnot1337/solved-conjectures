@@ -223,6 +223,10 @@ These notes have no DOI or peer-reviewed publication.
 
 ## Verification
 
+Follow the [new contributor setup](docs/setup.md) to clone the repository, install
+the prerequisites, run the local tests, and build the site. Lean is optional for
+this path; result-specific checks are listed in the [verification guide](docs/verification.md).
+
 The [verification guide](docs/verification.md) gives commands, compiler requirements, and the scope of each check.
 
 ## Precise scope
