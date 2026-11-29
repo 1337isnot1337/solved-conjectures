@@ -42,7 +42,7 @@ class VerificationConfigTests(unittest.TestCase):
         self.assertEqual(result.returncode, 73, result.stderr)
         expected = source.replace('"-M4500"', '"-M8192"').replace(
             'name = "ProofAudit"\n', 'name = "ProofAudit"\n'
-            'moreLeanArgs = ["-j1", "-M8192", "-DmaxRecDepth=65536"]\n')
+            'moreLeanArgs = ["-j1", "-M12288", "-DmaxRecDepth=65536"]\n')
         self.assertEqual(captured, expected)
 
     def test_full_gate_keeps_root_audit_and_replay(self):
@@ -51,7 +51,7 @@ class VerificationConfigTests(unittest.TestCase):
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertEqual(commands[-3], "build")
         self.assertEqual(commands[-2],
-                         "env lean -j1 -M8192 -DmaxRecDepth=65536 -DwarningAsError=true ProofAudit.lean")
+                         "env lean -j1 -M12288 -DmaxRecDepth=65536 -DwarningAsError=true ProofAudit.lean")
         self.assertTrue(commands[-1].startswith("env python3 ../scripts/replay_lean.py "))
 
     def test_unexpected_default_fails_closed(self):

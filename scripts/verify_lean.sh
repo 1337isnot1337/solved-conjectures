@@ -19,7 +19,7 @@ if source.count(audit) != 1:
     raise SystemExit("Unexpected ProofAudit configuration; review the full-audit override")
 source = source.replace(old, 'moreLeanArgs = ["-j1", "-M8192"]')
 source = source.replace(audit, audit +
-                        'moreLeanArgs = ["-j1", "-M8192", "-DmaxRecDepth=65536"]\n')
+                        'moreLeanArgs = ["-j1", "-M12288", "-DmaxRecDepth=65536"]\n')
 Path(sys.argv[1]).write_text(source)
 PY
 lake() { command lake -f "$verification_config" "$@"; }
@@ -3726,7 +3726,7 @@ for module in "${prebuilds[@]}"; do
   lake build "$module"
 done
 lake build
-lake env lean -j1 -M8192 -DmaxRecDepth=65536 -DwarningAsError=true ProofAudit.lean
+lake env lean -j1 -M12288 -DmaxRecDepth=65536 -DwarningAsError=true ProofAudit.lean
 # Stage exactly the accepted objects, then use the unchanged pinned checker
 # on the two project namespaces. This avoids one full path scan per module.
 lake env python3 ../scripts/replay_lean.py "${modules[@]}"
