@@ -133,6 +133,9 @@ jobs:
       - name: Check the planar subtraction game
         run: python3 results/planar-subtraction-games/check_planar_game.py
 
+      - name: Replay prescribed-parity annular routes
+        run: python3 results/chen-prescribed-parity-exact-one-marker/verify_annulus.py
+
       - name: Replay the exact-one-marker flow exchanges
         run: |
           python3 -m pip install networkx==3.6.1

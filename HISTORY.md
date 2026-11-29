@@ -1,5 +1,9 @@
 # History
 
+## 28 November 2026 — Chen’s prescribed-parity exact-one-marker conjecture
+
+Cinna Davis’s [prescribed-parity packing and covering theorem](results/chen-prescribed-parity-exact-one-marker/) answers the second question in Chen’s Problem 6.5 for arbitrary finite supply graphs. Each packed path represents a different demand, and the size of the hitting set depends only on the requested packing size. The first question was published separately. [Proof](results/chen-prescribed-parity-exact-one-marker/PROOF.md) · [Independent review](results/chen-prescribed-parity-exact-one-marker/REVIEW.md) · [Original issue #1012](https://github.com/1337isnot1337/solved-conjectures/issues/1012)
+
 ## 28 November 2026 — Earlier answer to Lambie-Hanson–Uhrik’s Question 6.1
 
 Haoxuan Ye’s Zenodo deposit, created on 19 September 2026 ([doi:10.5281/zenodo.22845536](https://doi.org/10.5281/zenodo.22845536)), already shows that bounded-depth disjoint-type guessing is independent of ZFC. That is 69 days before this repository’s tracking issue. Under the collection’s policy for confirmed earlier resolutions, the entry leaves the ranked table and becomes an unranked later derivation. Its files stay, with a prior-work note crediting Ye. The repository’s two-parameter classification, tail criteria and preservation theorems are stronger than Ye’s statement, but they are not a first answer to the question. [Landing page](results/lambie-hanson-uhrik-disjoint-type-guessing/) · [Corrected prior-art audit](results/lambie-hanson-uhrik-disjoint-type-guessing/PRIOR-ART.md)
@@ -242,7 +246,7 @@ The [countable-host obstruction](results/erdos-galvin-hajnal-rainbow-star-girth/
 
 ## 2026-11-27 UTC — Chen’s parity-free exact-one-marker conjecture
 
-The [prescribed-pair packing theorem](results/chen-parity-free-exact-one-marker/) resolves the first question of Chen’s Problem 6.5 for arbitrary undirected supply graphs. A controlled grid provides a doubled clique for fully attachable pairs; a residual exchange routes parallel pairs. The proof passed independent mathematical review. Prescribed parity remains open in [#1012](https://github.com/1337isnot1337/solved-conjectures/issues/1012). No Lean verification was performed. [Discovery and review issue #1011](https://github.com/1337isnot1337/solved-conjectures/issues/1011).
+The [prescribed-pair packing theorem](results/chen-parity-free-exact-one-marker/) resolves the first question of Chen’s Problem 6.5 for arbitrary undirected supply graphs. A controlled grid provides a doubled clique for fully attachable pairs; a residual exchange routes parallel pairs. The proof passed independent mathematical review. The prescribed-parity sequel was tracked in [#1012](https://github.com/1337isnot1337/solved-conjectures/issues/1012). No Lean verification was performed. [Discovery and review issue #1011](https://github.com/1337isnot1337/solved-conjectures/issues/1011).
 
 ## 2026-11-27 UTC — Cameron–Clow’s 2K₂-free path-perfect conjecture
 
