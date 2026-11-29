@@ -104,3 +104,4 @@ Splitting a path and joining across an articulation are classical moves; see [Zh
 - [Interior anchors in an unsubdivided forest](FOREST-ANCHORS.md) enlarge the pooled optimizer's host choices, with an exact compatibility test for consecutive arcs.
 - [One-contact cycle insertions](ONE-CONTACT-ANCHORS.md) allow host paths to reenter the same direct-edge tree, using greedy arc orientations to retain independent placement.
 - [Standalone splice fallbacks](SPLICE-FALLBACKS.md) let the pooled optimizer consider incompatible options without needing more than one splice per final edge.
+- [Grouped fallback hubs](GROUPED-FALLBACKS.md) remove reserve exclusivity for forest cycles and optimize fixed leftovers by an incidence-forest recursion.
