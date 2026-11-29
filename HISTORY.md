@@ -1,5 +1,9 @@
 # History
 
+## 28 November 2026 — Stanley reconstruction with one bare vertex
+
+A second reconstruction holds in arbitrary diameter. Exactly one nonleaf vertex may lack leaf neighbors, provided one integer of at least three divides every other nonleaf vertex’s number of leaf neighbors plus one. The proof recovers the rooted core from forests with zero or one singleton component. The general tree-isomorphism conjecture remains open. [Theorem](docs/research-results/stanley-tree-subdivisions/BARE-ROOT.md) · [Scope and review](docs/research-results/stanley-tree-subdivisions/BARE-ROOT-REVIEW.md).
+
 ## 28 November 2026 — Chen’s prescribed-parity exact-one-marker conjecture
 
 Cinna Davis’s [prescribed-parity packing and covering theorem](results/chen-prescribed-parity-exact-one-marker/) answers the second question in Chen’s Problem 6.5 for arbitrary finite supply graphs. Each packed path represents a different demand, and the size of the hitting set depends only on the requested packing size. The first question was published separately. [Proof](results/chen-prescribed-parity-exact-one-marker/PROOF.md) · [Independent review](results/chen-prescribed-parity-exact-one-marker/REVIEW.md) · [Original issue #1012](https://github.com/1337isnot1337/solved-conjectures/issues/1012)

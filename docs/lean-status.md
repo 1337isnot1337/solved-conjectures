@@ -26,6 +26,8 @@ The generic leaf-distance classification and its rational obstruction for every 
 
 The proper diameter-six reconstruction theorem and extended weighted-core invariant have an independently reviewed written proof and exact finite checks. Neither is Lean-formalized. [Proof](research-results/stanley-tree-subdivisions/PROPER-DIAMETER-SIX.md) · [Independent review, sources and checks](research-results/stanley-tree-subdivisions/PROPER-DIAMETER-SIX-REVIEW.md)
 
+A second reconstruction holds in arbitrary diameter. Exactly one nonleaf vertex may lack leaf neighbors, provided one integer of at least three divides every other nonleaf vertex’s number of leaf neighbors plus one. [Written proof](research-results/stanley-tree-subdivisions/BARE-ROOT.md) · [Independent review and finite checks](research-results/stanley-tree-subdivisions/BARE-ROOT-REVIEW.md).
+
 The decorated-subdivision density theorem for arbitrary fixed rooted caps and any choice of varying internal edges has an independently reviewed written proof and finite checks. The theorem has no Lean formalization. [Subdivision theorem](research-results/stanley-tree-subdivisions/DECORATED-SUBDIVISION-DENSITY.md) · [Review and checks](research-results/stanley-tree-subdivisions/DECORATED-SUBDIVISION-REVIEW.md)
 
 The metric-tree leaf bound, the two-relation uniqueness theorem and the finite marked and unmarked decisions have internally reviewed written proofs and finite checks. No Lean proof is registered. [Unmarked theorem](research-results/stanley-tree-subdivisions/DISTANCE-CANCELLATION-CODIMENSION.md) · [Marked theorem](research-results/stanley-tree-subdivisions/HEIGHT-RELATION-KERNEL.md) · [Review and checks](research-results/stanley-tree-subdivisions/DISTANCE-NULLITY-REVIEW.md)
