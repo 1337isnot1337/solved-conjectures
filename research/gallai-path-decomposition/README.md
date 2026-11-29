@@ -98,3 +98,4 @@ Splitting a path and joining across an articulation are classical moves; see [Zh
 - [Short mixed subdivision cycles](SHORT-SUBDIVISION-CYCLES.md) admit core triangles with two interiors and isolate the fixed-mark obstruction at a square.
 - [Multigraph-core subdivisions](MULTIGRAPH-SUBDIVISIONS.md) cover all routes with at least one interior (two on loops), closing the short parallel-pair and loop cases.
 - [Matching of unsubdivided edges](MATCHING-SUBDIVISIONS.md) covers every simple core, repairing the two-interior square using a core path endpoint or disjoint core reserves.
+- [Forest of unsubdivided edges](FOREST-SUBDIVISIONS.md) permits adjacent direct edges under a core-parity condition, and replaces global matching by a cycle reserve test.
