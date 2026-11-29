@@ -1,12 +1,16 @@
 # History
 
-## 28 November 2026 — Steinerberger one-sided delay counterexample (unranked)
+## 28 November 2026 — Zhang’s uncountable triple rainbow problem
 
-An explicit smooth periodic counterexample to Steinerberger’s one-sided delay rigidity conjecture is published as an unranked later derivation. The independent review found the proof correct but also found that Garzón–Madrid’s Theorem 1.6(2) ([arXiv:2610.24953](https://arxiv.org/abs/2610.24953), 18 October 2026), combined with the source’s own §3.1 derivation, already refutes the conjecture. The entry is not counted as a new resolution. [Landing page](results/steinerberger-one-sided-delay-rigidity/) · [Review](results/steinerberger-one-sided-delay-rigidity/REVIEW.md)
+Cinna Davis’s proof answers both clauses of Jing Zhang’s Question 5.5 negatively in ZFC. The colour of the two largest points prescribes the only pair of smaller points that may collide, and Todorčević’s strong colouring places that collision inside every uncountable set. The result transfers to every finite arity at least three. It is ranked 38, tied with Chen’s parity-free exact-one-marker conjecture and the other rank-38 entries: it settles a refereed question in ZFC by a short reduction to Todorčević’s 1987 theorem, so it sits below the 1975 Erdős–Galvin–Hajnal problems. [Proof](results/zhang-uncountable-triple-rainbow/PROOF.md) · [Independent review](results/zhang-uncountable-triple-rainbow/REVIEW.md)
 
 ## 28 November 2026 — Published statement audit
 
 The Lyapunov positivity conjecture follows negatively from Jin, Li, Hara and Chen’s earlier majorization construction. The separate direct rational proof is retained as an unranked supplement. The audit also records exact domains, missing hypotheses, corrected source equations, and the current scope of the Wild-number result. [Statement audit](docs/verification/published-statement-audit-2026-11-28.md) · [Lyapunov derivation](results/han-sabag-kostina-hassibi/PRIOR-CONSEQUENCE.md).
+
+## 28 November 2026 — Steinerberger one-sided delay counterexample (unranked)
+
+An explicit smooth periodic counterexample to Steinerberger’s one-sided delay rigidity conjecture is published as an unranked later derivation. The independent review found the proof correct but also found that Garzón–Madrid’s Theorem 1.6(2) ([arXiv:2610.24953](https://arxiv.org/abs/2610.24953), 18 October 2026), combined with the source’s own §3.1 derivation, already refutes the conjecture. The entry is not counted as a new resolution. [Landing page](results/steinerberger-one-sided-delay-rigidity/) · [Review](results/steinerberger-one-sided-delay-rigidity/REVIEW.md)
 
 ## 28 November 2026 — Uniform Waring-gap symmetry verification
 
