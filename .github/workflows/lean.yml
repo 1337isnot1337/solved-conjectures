@@ -15,7 +15,9 @@ jobs:
         with:
           fetch-depth: 0
       - name: Check accepted-source selection controls
-        run: python3 -m unittest discover -s scripts -p 'test_plan_accepted_lean.py'
+        run: |
+          python3 -m unittest discover -s scripts -p 'test_plan_accepted_lean.py'
+          python3 scripts/test_verify_lean_config.py
       - name: Check conservative diff and layout controls
         run: python3 scripts/plan_accepted_lean.py --self-test
       - id: plan

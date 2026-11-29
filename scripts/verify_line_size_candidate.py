@@ -11,7 +11,6 @@ import argparse
 from graphlib import TopologicalSorter
 import json
 import os
-from pathlib import Path
 import subprocess
 
 from plan_lean_candidates import changed_sources

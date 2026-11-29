@@ -13,7 +13,6 @@ import json
 import os
 from pathlib import Path
 import shutil
-import subprocess
 import time
 
 import audit_lean_all_owned as audit
