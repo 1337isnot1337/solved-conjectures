@@ -99,3 +99,4 @@ Splitting a path and joining across an articulation are classical moves; see [Zh
 - [Multigraph-core subdivisions](MULTIGRAPH-SUBDIVISIONS.md) cover all routes with at least one interior (two on loops), closing the short parallel-pair and loop cases.
 - [Matching of unsubdivided edges](MATCHING-SUBDIVISIONS.md) covers every simple core, repairing the two-interior square using a core path endpoint or disjoint core reserves.
 - [Forest of unsubdivided edges](FOREST-SUBDIVISIONS.md) permits adjacent direct edges under a core-parity condition, and replaces global matching by a cycle reserve test.
+- [One-interior cycle capacity](ONE-INTERIOR-CAPACITY.md) uses exact endpoint-word costs and capacitated matching to assign undominated midpoints without external spares.
