@@ -2,11 +2,11 @@
 
 Let $p_n$ be the prime of index $n$. There are infinitely many indices $n$ at which, **simultaneously for every** $1\le i\lt n$,
 
-$$
+```math
 p_{n+i}+p_{n-i}-2p_n>
 n\left((1+t)\log(1+t)+(1-t)\log(1-t)\right)\ge i^2/n,
 \qquad t=i/n.
-$$
+```
 
 At these same centers any radius witnessing a margin at most $K$ must be strictly less than $\sqrt{Kn}$. In particular every radius $i\ge w(n)\sqrt n$ has margin tending uniformly to infinity for any $w(n)\to\infty$. The small radii at these centers still matter for [Erdős #454](https://www.erdosproblems.com/454). The statement for every sufficiently large center with a much larger cutoff is a different result. [Previous growing-window analysis](https://www.erdosproblemaday.com/report/454)
 

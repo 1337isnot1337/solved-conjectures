@@ -12,9 +12,9 @@ The same independence holds with polynomial coefficients. Indeed, substitute $z=
 
 **Projection onto one class.** Let $\zeta$ be a primitive root of unity of order $q$. The Taylor projection of $F=f-w$ onto residue $r$ is
 
-$$
+```math
 F_r(z)=\frac1q\sum_{j=0}^{q-1}\zeta^{-jr}P(\zeta^jz)\exp(g(\zeta^jz)).
-$$
+```
 
 Two exponents here have constant difference exactly when they agree, by evaluation at zero. Their rotations then differ by an element of the subgroup of order $d$ fixing $g$. Group terms by cosets of this subgroup. In the identity coset the polynomial multiplier before the factor $1/q$ is $dP_{d,r}(z)$, where $P_{d,r}$ keeps the monomials of $P$ in class $r$ modulo $d$. The other cosets have the same multiplier rotated and multiplied by nonzero constants.
 

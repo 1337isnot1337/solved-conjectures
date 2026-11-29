@@ -121,7 +121,7 @@ Note that $`b_i`$ is nonincreasing in $`i`$, by (F2).
 *Step 2: summing.* There are at most $`N_t+1`$ choices of $`n`$ and at most $`(C't)^M`$ choices of positions. Hence
 
 ```math
-\mathbb E X_t\le (N_t+1)(C't)^M S_t,\qquad S_t=\sum_{K_0<i_1<\cdots<i_M}\ \prod_{r=1}^M b_{i_r}.
+\mathbb E X_t\le (N_t+1)(C't)^M S_t,\qquad S_t=\sum_{K_0\lt i_1<\cdots\lt i_M}\ \prod_{r=1}^M b_{i_r}.
 ```
 
 *Step 3: the $`\theta`$-trick.*

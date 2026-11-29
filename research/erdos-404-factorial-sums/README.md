@@ -21,9 +21,9 @@ For $n=mp+i$ with $0\le i\le p-1$, $`v_p(n!)=V_m:=m+v_p(m!)`$, and $`n!=(mp)!\,\
 
 Let $`W_m=(mp)!/p^{V_m}`$ and let $`\sigma_m=\sum_{i\in I_m}\Pi_m(i)`$ be the contribution of the chosen set $I_m$ in block $m$. Then $`\sum_{n\in S}n!=\sum_m p^{V_m}W_m\sigma_m`$. The total is $0$ iff every partial sum $`T_m=\sum_{m'\le m}p^{V_{m'}}W_{m'}\sigma_{m'}`$ satisfies $`T_m\equiv0\pmod{p^{V_{m+1}}}`$. With carries $`c_m=T_{m-1}/p^{V_m}`$ the condition reads $`c_m+W_m\sigma_m\equiv0\pmod{p^{1+v_p(m+1)}}`$.
 
-Ordinary blocks ($p\nmid m+1$) need only one residue mod $p$, which is reachable whenever the subset sums of $\{i!\bmod p: 0\le i<p\}$ cover $`\mathbb Z/p`$. The obstruction is the block before a multiple of $p^{s+1}$, where $s+1$ digits must vanish at once; one block cannot do this once $2^p<p^{s+1}$. A counting heuristic says that leftover freedom in about $(s+1)\log p/(p\log2-\log p)$ preceding blocks should suffice. Proving this for every $s$ needs an equidistribution or structure statement for the products $\Pi_m(i)$ modulo high powers of $p$.
+Ordinary blocks ($p\nmid m+1$) need only one residue mod $p$, which is reachable whenever the subset sums of $`\{i!\bmod p: 0\le i<p\}`$ cover $`\mathbb Z/p`$. The obstruction is the block before a multiple of $p^{s+1}$, where $s+1$ digits must vanish at once; one block cannot do this once $2^p<p^{s+1}$. A counting heuristic says that leftover freedom in about $(s+1)\log p/(p\log2-\log p)$ preceding blocks should suffice. Proving this for every $s$ needs an equidistribution or structure statement for the products $\Pi_m(i)$ modulo high powers of $p$.
 
-**Telescoping identities.** $n!+(n+1)!=n!(n+2)$ and $n!+(n+1)!+(n+2)!=n!(n+2)^2$. Runs of consecutive integers in $S$ therefore contribute $n!\,P_k(n)$ with $P_1=n+2$, $P_2=(n+2)^2$, $P_3=(n+2)(n^2+5n+5)$. A run ending at a multiple of $p^K$ produces a controllable high-valuation piece; for example the run $x,x+1,x+2$ with $x+2=(m+1)p$ sums to $x!\,(x+2)^2$.
+**Telescoping identities.** $n!+(n+1)!=n!(n+2)$ and $n!+(n+1)!+(n+2)!=n!(n+2)^2$. Runs of consecutive integers in $S$ therefore contribute $`n!\,P_k(n)`$ with $P_1=n+2$, $P_2=(n+2)^2$, $P_3=(n+2)(n^2+5n+5)$. A run ending at a multiple of $p^K$ produces a controllable high-valuation piece; for example the run $x,x+1,x+2$ with $x+2=(m+1)p$ sums to $`x!\,(x+2)^2`$.
 
 ## What remains
 

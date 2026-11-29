@@ -16,7 +16,7 @@ finite, is far beyond exhaustive search.
 Problem page: https://www.erdosproblems.com/436 (second question of Erdős Problem #436; [ErGr80]; asked by Lehmer and Lehmer [LeLe62]).
 
 For a prime $p$ and $k,m\ge 2$ let $r(k,m,p)$ be the least $r\ge 1$ such that $r,r+1,\dots,r+m-1$ are all
-$k$th power residues modulo $p$, and let $`\Lambda(k,m)=\limsup_{p\to\infty} r(k,m,p)`$.
+$`k`$th power residues modulo $p$, and let $`\Lambda(k,m)=\limsup_{p\to\infty} r(k,m,p)`$.
 Erdős–Graham ask: is $\Lambda(k,2)$ finite for all $k$? **Is $\Lambda(k,3)$ finite for all odd $k$?** How large
 are they? This note is about the second question.
 
@@ -26,7 +26,7 @@ $\Lambda(4,2)=1224$, $\Lambda(5,2)=7888$, $\Lambda(6,2)=202124$, $\Lambda(7,2)=1
 (Lehmer–Lehmer–Mills–Selfridge 1962, by machine); $\Lambda(k,3)=\infty$ for even $k$ (Lehmer–Lehmer); and
 $\Lambda(k,m)=\infty$ for $m\ge 4$ (Graham 1964). The odd case $k\ge 5$ of the second question is open.
 
-Notation. $`\mu_k`$ is the group of $k$th roots of unity, $`\zeta=e^{2\pi i/k}`$. For a completely multiplicative
+Notation. $`\mu_k`$ is the group of $`k`$th roots of unity, $`\zeta=e^{2\pi i/k}`$. For a completely multiplicative
 $`f:\mathbb N\to\mu_k`$ let
 
 ```math
@@ -89,37 +89,37 @@ None of this decides whether $\Lambda(5,3)$ is finite.
 
 ### Theorem 1
 
-*Upper bound.* Let $`p>k`$ be prime and $d=\gcd(k,p-1)$. The $k$th powers in $`\mathbb F_p^{*}`$ are exactly
-the $d$th powers, a subgroup of index $d$ with cyclic quotient, so there is a surjective homomorphism
-$`\psi:\mathbb F_p^{*}\to\mu_d\subseteq\mu_k`$ whose kernel is the set of $k$th power residues. Put
+*Upper bound.* Let $`p>k`$ be prime and $d=\gcd(k,p-1)$. The $`k`$th powers in $`\mathbb F_p^{*}`$ are exactly
+the $`d`$th powers, a subgroup of index $d$ with cyclic quotient, so there is a surjective homomorphism
+$`\psi:\mathbb F_p^{*}\to\mu_d\subseteq\mu_k`$ whose kernel is the set of $`k`$th power residues. Put
 $`g_p(n)=\psi(n\,p^{-v_p(n)} \bmod p)`$; this is completely multiplicative $`\mathbb N\to\mu_k`$, and for
-$`1\le n<p`$, $n$ is a $k$th power residue iff $`g_p(n)=1`$. If $`S=\sup_f r(f)<\infty`$ and $`p>S+2`$, the run
+$`1\le n<p`$, $n$ is a $`k`$th power residue iff $`g_p(n)=1`$. If $`S=\sup_f r(f)<\infty`$ and $`p>S+2`$, the run
 $`r(g_p),r(g_p)+1,r(g_p)+2`$ lies below $p$, so $`r(k,3,p)\le r(g_p)\le S`$. Hence $\Lambda(k,3)\le S$.
 
 *Lower bound.* Fix $f$ and an integer $R$ with $R\le r(f)$. Let $`\ell_1,\dots,\ell_s`$ be the primes $\le R+2$
 and $`K=\mathbb Q(\zeta_k)`$.
 
-*Lemma (Kummer independence; uses $k$ odd).* If $`a=\prod\ell_i^{e_i}`$ is a $d$th power in $K$ for an odd
-$d\mid k$, then $a$ is a $d$th power in $\mathbb Q$. In particular the classes of $`\ell_1,\dots,\ell_s`$ in
+*Lemma (Kummer independence; uses* $`k`$ *odd).* If $`a=\prod\ell_i^{e_i}`$ is a $`d`$th power in $K$ for an odd
+$d\mid k$, then $a$ is a $`d`$th power in $\mathbb Q$. In particular the classes of $`\ell_1,\dots,\ell_s`$ in
 $`K^{*}/K^{*k}`$ are independent of order $k$ each.
 
 *Proof.* Induction on $d$. Let $\ell\mid d$ be prime and $`a=\gamma^\ell`$, $\gamma\in K$. If $a$ were not an
-$\ell$th power in $\mathbb Q$, $`x^\ell-a`$ would be irreducible over $\mathbb Q$, so $[\mathbb Q(\gamma):\mathbb Q]=\ell$;
+$`\ell`$th power in $\mathbb Q$, $`x^\ell-a`$ would be irreducible over $\mathbb Q$, so $[\mathbb Q(\gamma):\mathbb Q]=\ell$;
 as $K/\mathbb Q$ is abelian, $\mathbb Q(\gamma)/\mathbb Q$ is Galois, hence contains $`\zeta_\ell`$, forcing
 $(\ell-1)\mid\ell$, impossible for $\ell\ge3$. So $`a=b^\ell`$ with $`b>0`$ rational. From $`b^\ell=\beta^d`$
 ($\beta\in K$) we get $`b=\eta\,\beta^{d/\ell}`$ with $`\eta\in\mu_\ell`$; since $`\mu_d\subseteq K`$ and
 $`\mu_d\to\mu_\ell`$, $`x\mapsto x^{d/\ell}`$, is onto, $`\eta=\theta^{d/\ell}`$ with $`\theta\in\mu_d`$, so
-$`b=(\theta\beta)^{d/\ell}`$ is a $(d/\ell)$th power in $K$, hence in $\mathbb Q$ by induction, and $`a=b^\ell`$ is a
-$d$th power in $\mathbb Q$. For $d=k$ and $`0\le e_i<k`$ unique factorisation gives all $`e_i=0`$. $\square$
+$`b=(\theta\beta)^{d/\ell}`$ is a $`(d/\ell)`$th power in $K$, hence in $\mathbb Q$ by induction, and $`a=b^\ell`$ is a
+$`d`$th power in $\mathbb Q$. For $d=k$ and $`0\le e_i<k`$ unique factorisation gives all $`e_i=0`$. $\square$
 
 By Kummer theory, $`L=K(\ell_1^{1/k},\dots,\ell_s^{1/k})`$ has $`\mathrm{Gal}(L/K)\cong\mu_k^s`$ via
 $`\sigma\mapsto(\sigma(\alpha_i)/\alpha_i)_i`$ ($`\alpha_i^k=\ell_i`$); the lemma makes this injection onto. By
 Chebotarev there are infinitely many degree-one primes $\mathfrak p$ of $K$, unramified in $L$ and prime to
 $`k\ell_1\cdots\ell_s`$, with Frobenius $\sigma$ satisfying $`\sigma(\alpha_i)/\alpha_i=f(\ell_i)`$ for all $i$. For such
 $\mathfrak p$ over $p$ we have $p\equiv1\pmod k$, $`O_K/\mathfrak p=\mathbb F_p`$, and the power residue symbol
-$`x\mapsto(x/\mathfrak p)_k`$ (the $k$th root of unity $`\equiv x^{(p-1)/k}`$ mod $\mathfrak p$) is a surjective
-homomorphism $`\mathbb F_p^{*}\to\mu_k`$ with kernel the $k$th powers, equal to $`\sigma(\alpha_i)/\alpha_i=f(\ell_i)`$ at
-$`x=\ell_i`$. By multiplicativity it agrees with $f$ on $1,\dots,R+2$, so no run of three $k$th power residues
+$`x\mapsto(x/\mathfrak p)_k`$ (the $`k`$th root of unity $`\equiv x^{(p-1)/k}`$ mod $\mathfrak p$) is a surjective
+homomorphism $`\mathbb F_p^{*}\to\mu_k`$ with kernel the $`k`$th powers, equal to $`\sigma(\alpha_i)/\alpha_i=f(\ell_i)`$ at
+$`x=\ell_i`$. By multiplicativity it agrees with $f$ on $1,\dots,R+2$, so no run of three $`k`$th power residues
 starts below $R$: $r(k,3,p)\ge R$ for infinitely many $p$, whence $\Lambda(k,3)\ge R$. Letting $R\to r(f)$ gives
 $`\Lambda(k,3)\ge\sup_f r(f)`$.
 
@@ -133,10 +133,10 @@ First, $\chi$ has odd order: $`\chi^k(p)=1`$ for every prime $p\nmid q$ outside 
 character differs from $1$ on a set of primes of infinite $\sum1/p$ (Dirichlet), so $`\chi^k`$ is principal.
 Hence $`\chi(-1)^2=1=\chi(-1)^k`$, and as $k$ is odd, $\chi(-1)=1$.
 
-*Finite $E$.* Put $`Q=q\prod_{p\in E}p`$ and $`n=Q^k`$. Then $`f(n)=f(Q)^k=1`$, and $n\pm1$ are coprime to $q$ and
+*Finite* $`E`$. Put $`Q=q\prod_{p\in E}p`$ and $`n=Q^k`$. Then $`f(n)=f(Q)^k=1`$, and $n\pm1$ are coprime to $q$ and
 to every prime of $E$, so $f(n\pm1)=\chi(n\pm1)=\chi(\pm1)=1$. Thus $r(f)\le n-1$.
 
-*General $E$.* Let $M$ be the set of $m\equiv1\pmod q$ with no prime factor in $E$, and
+*General* $`E`$. Let $M$ be the set of $m\equiv1\pmod q$ with no prime factor in $E$, and
 $`c_1=q^{-1}\prod_{p\in E}(1-1/p)>0`$. For each $y$ the $m\equiv1\ (q)$ free of primes of $E\cap[1,y]$ form a
 periodic set of density $`q^{-1}\prod_{p\in E,\,p\le y}(1-1/p)\ge c_1`$ (CRT; $E$ avoids the primes of $q$),
 and at most $`X\sum_{p\in E,\,p>y}1/p`$ of the $m\le X$ have a prime factor in $E\cap(y,\infty)$; so the lower
@@ -154,7 +154,7 @@ is at most $`2\varepsilon_y<c_1/2`$, the set $M\setminus B$ has lower density $`
 
 Let $`H=\{j\in\mathbb Z/k:\ f^j \text{ pretends to some Dirichlet character}\}`$. By the triangle inequality
 for the pretentious distance, $`\mathbb D(f^{a+b},\chi_a\chi_b)\le\mathbb D(f^a,\chi_a)+\mathbb D(f^b,\chi_b)`$, and
-$`f^{-a}=\overline{f^a}`$, so $H$ is a subgroup, $H=d\,\mathbb Z/k$ with $d\mid k$. Expanding
+$`f^{-a}=\overline{f^a}`$, so $H$ is a subgroup, $`H=d\,\mathbb Z/k`$ with $d\mid k$. Expanding
 $`\mathbf 1_{f(n)=1}=k^{-1}\sum_{j\in\mathbb Z/k}f(n)^j`$,
 
 ```math
@@ -215,7 +215,7 @@ All scripts are in this directory; Python is the prepared venv (`python-sat` wit
 *Shape of the extremal functions.* The SAT models for $k=5,7$ have $f(3)=\zeta$ and $f(p)=1$ for most other
 small primes, i.e. they are perturbations of $`\zeta^{v_3(n)}`$, whose only runs sit at multiples of $`3^k`$
 (Theorem 4(d)). For $k=5$, up to $`10^5`$ the value $f(p)\ne1$ occurs at $8/25$ primes below $100$,
-$85/143$ in $[100,1000)$, $155/501$ in $[1000,5000)$ and $2$–$3\%$ of the primes above $20000$; $f=1$ on $40\%$ of
+$85/143$ in $[100,1000)$, $155/501$ in $[1000,5000)$ and $2$–$`3\%`$ of the primes above $20000$; $f=1$ on $`40\%`$ of
 $`[1,10^5]`$. By Theorem 2 such perturbations must eventually fail, so these models point to a very large
 finite $\Lambda(5,3)$ (or to a non-pretentious counterexample), not to a pattern that can be continued.
 
@@ -248,8 +248,8 @@ Theorem 3 and the lower bounds of Theorem 4(b)–(d) were not found elsewhere.
 
 * The question itself: whether every completely multiplicative $`f:\mathbb N\to\mu_k`$, $k$ odd, $k\ge5$,
   has $f(n)=f(n+1)=f(n+2)=1$ somewhere. By Theorem 2 only non-pretentious $f$ remain.
-* Take $f$ with no nontrivial power $f^j$ pretending to a character (the case $H=\{0\}$ in the proof of
-  Theorem 3; the mixed case $H\ne\{0\}$ only adds surviving terms). Expand the run indicator into the $`k^3`$
+* Take $f$ with no nontrivial power $f^j$ pretending to a character (the case $`H=\{0\}`$ in the proof of
+  Theorem 3; the mixed case $`H\ne\{0\}`$ only adds surviving terms). Expand the run indicator into the $`k^3`$
   logarithmic correlations $`\mathbb E\, f^{j_1}(n)f^{j_2}(n+1)f^{j_3}(n+2)`$. Halász, Tao's two-point theorem
   and the Tao–Teräväinen odd-order theorem dispose of every term except those with $`j_1,j_2,j_3\ne0`$ and
   $`f^{j_1+j_2+j_3}`$ weakly pretentious (in particular all with $`j_1+j_2+j_3\equiv0`$). These cannot be dropped by

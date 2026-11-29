@@ -12,7 +12,7 @@ In particular if $2M\le k\le(3-\delta)M$, the union of the surviving set with it
 
 ## Modular solutions and the three free real coordinates
 
-Write $s=k\bmod p$ and $t=g^k\in\mathbb F_p^*$. The equation modulo $M$ is equivalent to
+Write $s=k\bmod p$ and $`t=g^k\in\mathbb F_p^*`$. The equation modulo $M$ is equivalent to
 ```math
  x+y+z-w=s,\qquad xyz/w=t.
 ```

@@ -2,9 +2,9 @@
 
 For each positive integer $R$ there are $c_R,d_R>0$ such that, for every sufficiently large $X$, a proportion at least $d_R$ of the primes $p_n\in[X,2X]$ satisfy
 
-$$
+```math
 p_{n+i}+p_{n-i}-2p_n>c_R\log X\qquad(1\le i\le R).
-$$
+```
 
 Here the proportion is among primes, and both constants may depend on the full window size. The argument also yields the simultaneous negative inequalities with the same interpretation. The unbounded window in [Erdős #454](https://www.erdosproblems.com/454) remains outside this conclusion.
 
@@ -20,10 +20,10 @@ Fix $i\ge1$. We show that $S_i+S_{-i}-2S_0$ has no atom at zero. For $T\ge1$ the
 
 For fixed positive $a,b\le T\log X$, the uniform upper-bound sieve for the three translates $0,a,a+b$ gives at most
 
-$$
+```math
 C\frac{X}{(\log X)^3}G(a)G(b)G(a+b),\qquad
 G(h)=\prod_{p\mid h}(1+C/p)
-$$
+```
 
 prime triples in this range, for a sufficiently large absolute $C$ and $X$ sufficiently large for fixed $T$. This follows from the usual sieve product since every prime outside the divisors of $ab(a+b)$ sees three different translates. The finitely many primes up to three are absorbed into the constant; an inadmissible tuple has no triples in this large range. [Uniform Selberg sieve bound, Lemma 2 of A power lower bound for runs of distinct prime gaps](https://www.ulam.ai/research/erdos852.pdf)
 

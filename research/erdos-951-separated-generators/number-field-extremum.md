@@ -8,9 +8,9 @@ There is a field constant $0<c_K<1$ such that the largest possible number of ind
 
 For a prime ideal $P$ of the ring of integers, let $H(P)$ be the smallest distinguished value of a totally positive element of $P$ whose other embeddings are at most one. Discreteness of the embedded ring gives attainment once nonemptiness is shown. We have
 
-$$
+```math
 NP\le H(P)\le C_K NP
-$$
+```
 
 for a fixed constant $C_K$. The lower bound follows by taking norms. For the upper bound fix an integral ideal $J$ in the inverse narrow class of $P$, using one choice per class. The ideal $PJ$ has a totally positive generator $z$. The vectors $(-\log\sigma_j(u))_{j=2}^d$ for totally positive units $u$ form a full lattice $\Lambda$ in $\mathbb R^{d-1}$ by Dirichlet's unit theorem. Multiplying $z$ by a suitable unit puts the vector of its other negative logarithms in a fixed bounded positive box. Indeed first reduce to a bounded fundamental domain and translate that domain by a lattice vector deep in the positive orthant. The distinguished value is now $NP\cdot NJ$ times the exponential of the sum of those bounded coordinates. This proves the uniform bound.
 
@@ -24,18 +24,18 @@ For clarity, a nontrivial torus character pulls back on totally positive princip
 
 To describe the height, define $h(v)$ as the least coordinate sum among nonnegative representatives of $v$ modulo $\Lambda$. It is bounded, and on a bounded fundamental domain only finitely many lattice translates can attain the minimum. Therefore $h$ is Riemann integrable: off finitely many affine hyperplanes it is piecewise affine. For each integral ideal $I$ in the class of $J_g$ with $NI\le C_K$, fix a totally positive generator of $I/J_g$ and denote its negative-log phase by $w_I$. Set
 
-$$
+```math
 W_g(v)=\min_I NI\exp(h(v+w_I)).
-$$
+```
 
 The list is nonempty upon enlarging $C_K$ to include all $NJ_g$. The preceding norm bound shows that $H(P)=NP W_g(v(P))$: every minimizer generates some $P I$ on this list, and conversely the unit translates in the definition give the least permissible generator of $P I$. Each $W_g$ is bounded and Riemann integrable. It is at least one, with equality possible only for $I$ the unit ideal and $v+w_I=0$ on the torus. Since $d\ge2$, this exceptional set has zero volume.
 
 Normalize Haar measure on the torus to have mass one. Then
 
-$$
+```math
 \frac{T(X)}{\pi(X)}\longrightarrow c_K
 =\frac1{h^+}\sum_g\int \frac1{W_g(v)}dv.
-$$
+```
 
 Indeed the joint limiting law of $NP/X$ and the phase for $NP\le X$ is the product of Lebesgue measure on $[0,1]$ and uniform phase within each class. This follows by applying the prime ideal theorem at $tX$ for fixed $0<t\le1$, using $\pi(tX)/\pi(X)\to t$. The condition counted by $T(X)$ is $(NP/X)W_g(v)\le1$, a continuity set for that product law. Positivity and strict inequality $c_K<1$ follow from the bounds for $W_g$. This proves the eventual Erdős comparison throughout this class, with a strict proportional deficit.
 
@@ -43,8 +43,8 @@ Indeed the joint limiting law of $NP/X$ and the phase for $NP\le X$ is the produ
 
 For $K=\mathbb Q(\sqrt5)$ the constant is particularly simple. Its ring of integers has class number one by the Minkowski bound $\sqrt5/2<2$, and a norm-minus-one unit $\phi=(1+\sqrt5)/2$ makes the narrow class number one too. The smallest totally positive unit above one is $u=\phi^2=(3+\sqrt5)/2$: any such unit has integral trace $u+u^{-1}>2$, and trace three is attained here. Hence the unit period is $\log u$. The prime $2$ is inert since $T^2-T-1$ is irreducible modulo two. In particular there is no integral ideal of norm two. All nonunit ideals have norm at least three, greater than $u$. Normalizing a positive generator of $P$ gives a distinguished value in $[NP,u NP)$, so no auxiliary ideal improves it. Consequently
 
-$$
+```math
 c_{\mathbb Q(\sqrt5)}=\frac{1-u^{-1}}{\log u}.
-$$
+```
 
 This gives an explicit nonintegral, unit-separated system of prime-order generator count. The wider question for arbitrary separated real systems remains open.

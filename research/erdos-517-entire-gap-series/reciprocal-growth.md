@@ -2,9 +2,9 @@
 
 Let $S$ be the positive Taylor support of a transcendental entire function $f$. Write $H_S(x)=\sum_{n\in S,\ n\le x}1/n$ and $M_f(r)=\max_{|z|=r}|f(z)|$. If a complex value of $f$ has finitely many preimages, then
 
-$$
+```math
 \liminf_{r\to\infty}\frac{H_S(\log M_f(r))}{\log r}\ge1.
-$$
+```
 
 The constant is sharp: $f(z)=\exp(z^d)$ gives equality for every positive integer $d$. The criterion quantifies the growth required of a putative counterexample to [Erdős #517](https://www.erdosproblems.com/517).
 
@@ -12,19 +12,19 @@ The constant is sharp: $f(z)=\exp(z^d)$ gives equality for every positive intege
 
 For a polynomial $A$, let $J_A(r)$ be the circle average of $\log|A|$ at radius $r$. If $A$ has degree $n$, then
 
-$$
+```math
 J_{A-zA'/n}(r)\le J_A(r).
-$$
+```
 
 Indeed, set $B(z)=A(rz)$, reverse it to $z^nB(1/z)$, differentiate and divide by $n$, and reverse using exponent $n-1$. The result is $B-zB'/n$. Reversal preserves the unit-circle logarithmic mean, including when it inserts a monomial factor. The derivative step is [Mahler's inequality for the measure of a derivative](https://carmamaths.org/resources/mahler/docs/144.pdf). Apply it with the degree bound $n$ if reversal drops the degree; the derivative of a constant gives the zero polynomial.
 
 For $F=f-w$ and its section $F_N$ through degree $N$, fix any $m\in S$ with $m\le N$. Apply the inequality in decreasing order to all support indices above $m$. Each surviving coefficient in degree $j$ gets multiplied by $1-j/n$ at step $n$. Jensen's formula bounds the logarithmic mean of the final polynomial of degree $m$ below by the logarithm of its leading term on the circle. Thus, with $a_m$ the original coefficient,
 
-$$
+```math
 J_{F_N}(r)\ge \log|a_m|+m\log r+
 \sum_{n\in S,\ m\lt n\le N}\log(1-m/n)
 \ge m\log r-m H_S(N)-O_{f,m}(1).
-$$
+```
 
 The last error is bounded for fixed $m$ because the quadratic and higher terms of the logarithm are summable over $n>2m$.
 
@@ -34,9 +34,9 @@ Suppose $F=P e^g$, where $P$ is a polynomial of degree $t$ and $g$ is entire. Pu
 
 Cauchy's estimate at radius $2r$ gives $|F_N-F|\le M_F(2r)2^{-N}$ on $|z|=r$. Choosing $N=\lceil C_2 L\rceil$ with $C_2$ sufficiently large yields $|F_N|\le 2|F|$ there. The mean of $\Re g$ is $\Re g(0)$ and all the roots of $P$ are inside this circle eventually. Consequently
 
-$$
+```math
 J_{F_N}(r)\le J_F(r)+\log 2=t\log r+O_f(1).
-$$
+```
 
 Combining estimates gives $H_S(N)\ge(1-t/m)\log r-O_{f,m}(1)$. Replacing $N$ by $\log M_f(4r)$ costs a bounded amount since the harmonic sum over a fixed multiplicative interval is bounded. Replace $4r$ by the independent radius variable, take the lower limit, and let $m\in S$ tend to infinity.
 
@@ -44,10 +44,10 @@ Combining estimates gives $H_S(N)\ge(1-t/m)\log r-O_{f,m}(1)$. Replacing $N$ by 
 
 For $n_k\ge (c+o(1))k\log k$, an exceptional value requires
 
-$$
+```math
 \liminf_{r\to\infty}
 \frac{\log\log\log M_f(r)}{\log r}\ge c.
-$$
+```
 
 Indeed $H_S(x)\le(c^{-1}+o(1))\log\log x$ for $c>0$. Additional iterated logarithms in the denominator of the reciprocal sum give corresponding bounds with further iterated logarithms of $M_f$. For arbitrary Fabry gaps $H_S(x)=o(\log x)$, so any exceptional function would have infinite lower order. Finite reciprocal sum excludes an exceptional value for all growth rates, as in Biernacki's earlier theorem.
 

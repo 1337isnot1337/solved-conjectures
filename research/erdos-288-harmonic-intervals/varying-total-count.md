@@ -8,23 +8,23 @@ Write the intervals as $[a,b]$ and $[c,d]$, their total as $m$, and the upper ha
 
 Use the integer coordinates $x=a-1$, $y=b$, and put $\rho=e^{-m}$. Terms with small $x$, including zero, will be counted directly. For $n\to\infty$ the formal asymptotic series for $\exp(H_n-\gamma)/n$ is
 
-$$
+```math
 h(s)=\exp\left(s/2-\sum_{k\ge1}B_{2k}s^{2k}/(2k)\right),\qquad s=1/n.
-$$
+```
 
 Throughout, an expansion to degree $J$ has remainder $O_J(s^{J+1})$. This follows from Euler–Maclaurin. As a formal series $h$ is transcendental over $\mathbb R(s)$. Otherwise it would converge near the origin by the convergence theorem for algebraic power series. Its logarithm would also converge, whereas the Bernoulli coefficients in that logarithm grow factorially. [Harmonic asymptotics](https://dlmf.nist.gov/5.11). [Bernoulli asymptotics](https://dlmf.nist.gov/24.11).
 
 Define the formal series $V(s,\rho)$ with constant term one by
 
-$$
+```math
 V(s,\rho) h(\rho s/V(s,\rho))=h(s).
-$$
+```
 
 Comparison of coefficients recursively determines each successive coefficient of $V$ with multiplier one. These coefficients are polynomials in $\rho$, and $V(s,0)=h(s)$. Write $V_J$ for its truncation at degree $J$. Uniformly in all $m\ge1$, every solution with large $x$ satisfies
 
-$$
+```math
 \frac{\rho y}{x}=V_J(1/x,\rho)+O_J(x^{-J-1}).
-$$
+```
 
 Indeed $\exp(H_y-\gamma)=\rho^{-1}\exp(H_x-\gamma)e^{-r}$. The harmonic asymptotic first makes $v=\rho y/x$ tend to one uniformly as $x\to\infty$. The truncated equation $v h_J(\rho s/v)=h_J(s)+O_J(s^{J+1})$ then follows since $r=o(y^{-J-1})$ and $y\ge x$. On $1/2\le v\le2$ the derivative of its left side in $v$ is $1+O_J(s)$, uniformly for $0\le\rho\le1/e$. The truncated formal solution has the same residual, proving the estimate by subtraction.
 
