@@ -1,5 +1,6 @@
 /* Run with Node.js. Comparison with direct endpoint-word enumeration. */
 "use strict";
+const {reduced,append,close,words} = require("./bridge_mark_shortage");
 const masks=[0,1,2,3], pop=[0,1,1,2], neg=-Infinity;
 const ok=(l,a,b)=> l===0 ? !(a|b) : l===1 ? !(a&b) : (a|b)!==3;
 const profiles=masks.map(i=>masks.map(j=>i===j?0:neg));
@@ -217,6 +218,7 @@ if(exact(two,nil,[1,2],[[4,1],[]])!==1||
 const countWord=word=>2*(word.length-1)-table(word)[0][0];
 if(countWord([1,0,2,2])!==1||countWord([1,2,0,2])!==2)
   throw Error("forced label words mismatch");
+for (const [v,f,l,r,w] of [[a,b,...fixture,direct(a,b,...fixture)],[one,tails,...ex,4],[two,nil,[1,2],[[4,1],[]],1]])if(reduced(v,f,l,r)!==w)throw Error("reduced fixture");
 let seed=6137583;
 const rnd=d=>(((seed=(Math.imul(seed,1664525)+1013904223)>>>0)>>>8)%d);
 let count=0, linked=0, selectable=0, multi=0;
@@ -227,7 +229,8 @@ while(count<2200){
   const labels=a.map(()=>rnd(3)), marks=a.map(row=>Array.from({length:row.length?rnd(3):0},()=>1+rnd(7)));
   if(marks.reduce((x,y)=>x+y.length,0)>4)continue;
   const x=exact(a,b,labels,marks),y=direct(a,b,labels,marks);
-  if(x!==y)throw Error(JSON.stringify({a,b,labels,marks,x,y}));
+  const z=reduced(a,b,labels,marks);
+  if(x!==y||y!==z)throw Error(JSON.stringify({a,b,labels,marks,x,y,z}));
   const seen=new Set();
   for(let v=0;v<n;v++)if(a[v].length%2&&b[v].length){
     let p=-1,q=v;
@@ -239,3 +242,36 @@ while(count<2200){
   count++;
 }
 console.log(count+" forest profiles agreed; "+linked+" had a two-token fixed link, "+selectable+" had choices, "+multi+" had colocated marks.");
+
+function all(n){
+  const out=[[]];
+  for(let i=0;i<n;i++)for(const w of out.filter(x=>x.length===i))
+    for(let j=0;j<3;j++)out.push([...w,j]);
+  return out;
+}
+const pathCost=w=>{
+  const lo=w.indexOf(0),hi=w.lastIndexOf(0);
+  return lo<0?0:2*(w.filter(x=>x===0).length-1)+
+    Number(w.slice(0,lo).includes(2))+Number(w.slice(hi+1).includes(2));
+};
+let joins=0,canon=0;
+for(const a of all(5))for(const b of all(5)){
+  const [sa,ca]=append(0,a),[sb,cb]=append(0,b);
+  if(ca+cb+close(sa,sb)!==pathCost(a.concat(b.slice().reverse())))
+    throw Error("three-state word join mismatch");
+  joins++;
+}
+function orders(u,e,w,out){
+  if(!u&&!e)out.push(w);
+  if(u)orders(u-1,e,[...w,0],out);
+  if(e)orders(u,e-1,[...w,2],out);
+}
+for(let u=0;u<=3;u++)for(let e=0;e<=3;e++){
+  const allOrders=[];orders(u,e,[],allOrders);
+  for(const a of all(3))for(const b of all(3)){
+    const loss=W=>Math.min(...W.map(w=>pathCost(a.concat(w,b))));
+    if(loss(allOrders)!==loss(words(u,e)))throw Error("canonical order mismatch");
+    canon++;
+  }
+}
+console.log(joins+" word joins and "+canon+" canonical-order checks passed.");
