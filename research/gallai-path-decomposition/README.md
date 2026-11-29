@@ -95,3 +95,4 @@ Splitting a path and joining across an articulation are classical moves; see [Zh
 - [Once-subdivided cores](ONCE-SUBDIVIDED.md) handle all triangle-free simple cores at the one-interior boundary, with repairs for some triangle-rich cores.
 - [Rooted cactus insertion](ROOTED-CACTUS.md) absorbs cycle trees at a single root by subdividing an existing endpoint edge without overspending its budget.
 - [Simple-core subdivisions](SIMPLE-CORE-SUBDIVISIONS.md) remove the triangle condition at the one-interior boundary by absorbing exceptions into paths at a median contact.
+- [Short mixed subdivision cycles](SHORT-SUBDIVISION-CYCLES.md) admit core triangles with two interiors and isolate the fixed-mark obstruction at a square.
