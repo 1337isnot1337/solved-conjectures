@@ -105,3 +105,4 @@ Splitting a path and joining across an articulation are classical moves; see [Zh
 - [One-contact cycle insertions](ONE-CONTACT-ANCHORS.md) allow host paths to reenter the same direct-edge tree, using greedy arc orientations to retain independent placement.
 - [Standalone splice fallbacks](SPLICE-FALLBACKS.md) let the pooled optimizer consider incompatible options without needing more than one splice per final edge.
 - [Grouped fallback hubs](GROUPED-FALLBACKS.md) remove reserve exclusivity for forest cycles and optimize fixed leftovers by an incidence-forest recursion.
+- [Joint splice and fallback optimization](JOINT-FACTORS.md) uses a bounded-weight bipartite general factor to choose splices and group-only hubs together.

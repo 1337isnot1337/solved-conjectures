@@ -1,0 +1,23 @@
+# Joint splice and grouped fallback optimization
+
+Partial result for [Gallai's path decomposition conjecture](README.md), [Erdős #583](https://www.erdosproblems.com/583). Fix the baseline paths and bridge splices and the allowed options for pending cycles as in [grouped fallbacks](GROUPED-FALLBACKS.md). The pending cycles are edge-disjoint and pairwise share at most one vertex, and each carries its own fresh even-bridge U mark. Each cycle may choose an eligible fallback hub or a final endpoint edge with a witnessing legal splice. Give each final edge capacity one unless its supplied splice options are certified jointly realizable up to a higher capacity. Different final baseline edges represent separate glued paths, so the capacities are independent. A capacity is at most the total number n of cycles.
+
+A feasible assignment has exact net cost n plus two per paid U singleton hub, minus the earned [endpoint discounts](POOLED-INSERTIONS.md). A group-only hub cannot have exactly one assignment. Occupying any eligible final edge earns its slot's reward, counted once per slot, even if several edges qualify there. Each final edge qualifies for at most one slot. We minimize this cost by a bounded-weight general factor, a subgraph specified by allowed degrees at every vertex.
+
+## Simple bipartite factor construction
+
+A cycle vertex has degree exactly one and neighbors representing its allowed hubs and final edge inputs. A discount slot has degree zero or one. Dominated singleton hubs allow all degrees; group-only hubs allow any degree except one. All degree lists are truncated to available degrees.
+
+At a paid U singleton hub use the group-only degree list and add a private selector of degree one. The selector can choose the hub at weight zero or its own optional leaf at weight two. If exactly one cycle chooses this hub, the selector must choose the hub to make its factor degree two. If no cycle chooses it, the selector must use the leaf. If at least two choose it, using the leaf is feasible and is strictly better. Relative to a constant two per such hub this pays precisely the surcharge of a U singleton.
+
+Represent a final edge of capacity b by an input and an output, both of degree b. Add b private intermediate connectors, each adjacent to the input and output and allowing degree zero or two. Thus each active connector consumes one unit at both ends and forces their external degrees to agree. Add b optional private leaves on the output side and, if the final edge qualifies, an output-to-slot edge of weight equal to its reward. Any unused rewards can be replaced by private leaves. All remaining edges have weight zero. Cycle, connector, selector and slot vertices are on one side of a bipartition, and hubs, inputs, outputs and private leaves on the other.
+
+## Exactness and scope
+
+Given a placement, the input degree records the number assigned to that edge. Activate exactly the number of connectors needed to fill its capacity. For each earned discount choose a witnessing occupied final edge and use its reward edge, filling other exits with leaves. Use each paid selector as above. Conversely, a feasible factor gives a legal hub or final-edge choice for every cycle, obeys capacities and forbidden singleton constraints, and its selected rewards are earned by those choices. A placement inferred from a nonoptimal factor can earn additional unclaimed rewards, which can only improve its cost.
+
+Writing W for maximum factor weight and u for the count of eligible paid U hubs, the minimum net cost is exactly n+2u−W. All degree lists have at most one missing integer between consecutive allowed degrees. Feasibility and polynomial optimization follow from the algorithms in [Dudycz and Paluch, *Optimal General Matchings*, §§4–5](https://arxiv.org/html/1706.07418v3); weights are only 0, 1 and 2. The reduction size is linear in the option graph plus the capacities. It does not optimize the baseline decomposition or validate arbitrary multi-splice capacities.
+
+For example, two cycles share a group-only hub and one has a reward-two splice. Taking the discount greedily strands the other cycle; the optimal feasible choice groups both at net cost two. If both have a splice option on the same host with a certified capacity of two, putting both there has net cost zero, since the reward is counted once.
+
+The [checker](verify_joint_factors.py) exhaustively enumerates factor edge sets and independently enumerates feasible placements on 2,200 generated instances, including 678 feasible ones and the two forced cases. It tests the reduction rather than implementing the published general-factor algorithm. The unrestricted Gallai conjecture remains open.
