@@ -201,6 +201,8 @@ jobs:
         run: |
           python3 results/shifted-lonely-runner-counterexamples/generate_weighted_lean.py --check
           python3 results/shifted-lonely-runner-counterexamples/verify_weighted_residual.py
+      - name: Verify the compatible-replacement shifted-runner bounds
+        run: python3 results/shifted-lonely-runner-counterexamples/compatible-replacements/verify.py
       - name: Verify the seven-speed loneliness spectrum
         run: python3 results/seven-speed-spectrum/verify.py
       - name: Verify the eight-speed loneliness spectrum

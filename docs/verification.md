@@ -492,6 +492,8 @@ Run `python3 results/shifted-lonely-runner-counterexamples/verify_frozen_extensi
 
 The [weighted residual certificate](../results/shifted-lonely-runner-counterexamples/WEIGHTED_RESIDUAL.md) also has a standard-library check. Run `python3 results/shifted-lonely-runner-counterexamples/verify_weighted_residual.py` to replay the fixed-seed weighted obstruction.
 
+The [compatible-replacement bounds](../results/shifted-lonely-runner-counterexamples/compatible-replacements/README.md) have a standard-library checker. Run `python3 results/shifted-lonely-runner-counterexamples/compatible-replacements/verify.py` to check the primitive-center covers of all sixteen recipes, the 476-runner cover at radius 1/481 by a full-circle rational sweep, and the finite and limiting counting bounds. The composition across cores and the infinite-layer argument are written proofs only.
+
 ## Baricz–Pogány coefficient positivity
 
 The existing result package's standard-library diagnostic is `python3 results/baricz-pogany-coefficients/verify.py`. It checks the formal-series identities and finite source fixtures described in its [landing page](../results/baricz-pogany-coefficients/). The full coefficient theorem and source-recurrence endpoint are Lean-verified; the [local receipt](verification/lean-named-20261121/baricz-receipt.json) records strict source compilation, the all-owned axiom audit, and stock-kernel replay.

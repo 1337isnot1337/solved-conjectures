@@ -15,8 +15,10 @@ Poliakova proved $`E_n\ge\lfloor n/287\rfloor`$ and $`E_n\ge1`$ for
 $`n\ge95`$. Her best single-rule coefficient in Table 1 is $`1/224`$.
 The first MathLab release gave $`\lfloor n/150\rfloor`$ and liminf
 $`513079/69470921`$ by merging shared speeds with matching phases.
+The stronger bounds proved here first appeared in the revised MathLab
+manuscript of 27 November 2026, 11:10 UTC.
 The new bounds leave the remaining sizes 58–94 in Zhang's Question 8.5 open.
-[Poliakova v1](https://arxiv.org/html/2609.23952v1) · [MathLab v1.0.0](https://github.com/F1Justin/MathLab/blob/ef98c0707e3a9e1b6b66f905aadd24ea6e38cadc/papers/runners/compatible-replacements.pdf) · [Zhang, Question 8.5](https://arxiv.org/html/2608.13599v3#S8)
+[Poliakova v1](https://arxiv.org/html/2609.23952v1) · [MathLab v1.0.0](https://github.com/F1Justin/MathLab/blob/ef98c0707e3a9e1b6b66f905aadd24ea6e38cadc/papers/runners/compatible-replacements.pdf) · [Revised MathLab manuscript, 27 November](https://github.com/F1Justin/MathLab/blob/8c3c5cf75840fe262464baa5437f9921dd17255e/papers/runners/compatible-replacements.tex) · [Zhang, Question 8.5](https://arxiv.org/html/2608.13599v3#S8)
 
 ## Checking a recipe
 
@@ -55,12 +57,14 @@ $`\lvert z/2-1/2\rvert\le1`$ for $`z\in[-1,1]`$. [Recipe data](recipes.json)
 
 ## Counting the savings
 
-Every recipe speed is supported on $`2,3,5`$. Dilation by a positive
-integer $`c`$ coprime to 30 preserves the interval ratios. Because
+Every recipe speed is supported on $`2,3,5`$. Dilation by any positive
+odd integer $`c`$ preserves the interval ratios. Because
 $`4\mid q`$, a primitive numerator for $`qc`$ is still odd and the
-same two residues modulo four suffice. Removing the factors $`2,3,5`$
-from a scaled speed recovers $`c`$. Distinct cores have disjoint
-supports and their recipes compose.
+same two residues modulo four suffice. So every odd dilation, including
+the dilations by 5 and by powers of 9 used below, gives a valid recipe.
+Coprimality to 30 is needed only for the cores: for such $`c`$, removing
+the factors $`2,3,5`$ from a scaled speed recovers $`c`$, so distinct
+cores have disjoint supports and their recipes compose.
 
 Let $`H`$ be the first thirteen thresholds and $`B=(12000,15000,21600)`$
 the last three. Rule $`A`$ at dilations $`1,9,81`$ has pairwise disjoint
