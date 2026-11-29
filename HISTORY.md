@@ -20,6 +20,10 @@ An explicit smooth periodic counterexample to Steinerberger’s one-sided delay 
 
 Lean now verifies the Waring-gap symmetry counterexamples at exponents 64 and 128 with one stabilization cutoff for each entire gap set. The proof uses the published fixed-length Waring formalization and restores the complete verification badge. [Proof scope](results/benfield-lippard-waring-gap-symmetry/LEAN.md) · [Verification receipt](results/benfield-lippard-waring-gap-symmetry/verification/source-symmetry-receipt.json).
 
+## 28 November 2026 — Steinerberger’s closed-geodesic compactness problem
+
+Cinna Davis’s proofs answer Steinerberger’s Question 1.3 (2019) negatively in the hyperbolic setting it names. On every closed orientable hyperbolic surface, a smooth mean-zero function built from a measured lamination with no closed leaf has a maximal absolute closed-geodesic average that no closed geodesic, even a simple one, attains. Continuous functions do attain the supremum on compact flat manifolds, compact connected Lie groups with bi-invariant metrics, and symmetric or Besse products. It is ranked 44, tied with Steinerberger’s small-average eigenfunction norm question and Han’s spherical-harmonic question: a decisive answer in the named geometry with broad positive theorems, for a single-paper analysis question. [Landing page](results/steinerberger-closed-geodesic-compactness/) · [Independent review](results/steinerberger-closed-geodesic-compactness/REVIEW.md)
+
 ## 28 November 2026 — Statement audit follow-up
 
 The catalogue-wide pass records which mathematical statements and Lean endpoints were compared. The Waring symmetry proof now exports a uniform-cutoff theorem under the published cofiniteness premise. The symmetry and parity pages identify the exact pointwise Lean scope. The audit also corrects degree-bound hypotheses, verification labels and candidate scope. Alexandersson’s Fuss–Catalan entry is unranked and credits Ryan Halper’s earlier public proof. [Audit and corrections](docs/verification/statement-audit-20261128/README.md).
