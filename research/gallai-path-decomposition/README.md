@@ -88,3 +88,4 @@ Splitting a path and joining across an articulation are classical moves; see [Zh
 - [Pseudoforests](PSEUDOFORESTS.md) and [matched breakpoints](MATCHED-BREAKPOINTS.md) handle forest and cycle interfaces, including overlap among breakpoint candidates and pooled charges.
 - [Cactus lifts](CACTUS-LIFTS.md) splice across vertex-disjoint cycles without a triangle exception and extend to certain intersecting cycles with disjoint reserves.
 - [Cyclic hub splices](HUB-SPLICES.md) treat bouquets, including overlapping bouquets with disjoint allocations. [Bridge-forest gluing](BOUQUET-BRIDGES.md) removes all forest attachment restrictions when every cycle-edge component is a bouquet or a single cycle.
+- [Cycle-chain lifts](CYCLE-CHAINS.md) add an arbitrary chain of cycles as another bridgeless component, using a three-path parity repair when its end neighborhoods disagree.
