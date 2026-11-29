@@ -2,10 +2,10 @@
 
 For a single increasing convex sequence of integers $u_n$, it is possible to have simultaneously
 
-$$
+```math
 \frac{u_n}{n^2}\longrightarrow1,\qquad
 \liminf_{n\to\infty}\frac{P^-(u_n)}{\log u_n}\ge1,
-$$
+```
 
 where $P^-(m)$ is the least prime divisor. The construction still permits independent binary choices at one index pair out of every 15 indices. This strengthens the [fixed-prime construction](finite-prime-avoidance.md) by making the set of avoided primes grow along a single sequence. It does not give a sequence of primes.
 
@@ -13,15 +13,15 @@ where $P^-(m)$ is the least prime divisor. The construction still permits indepe
 
 **Joining the quadratics.** Put $N_j=2^j$ for $j\ge10$ and let $W_j$ be the largest primorial at most $N_j^2/j^4$. Start with the line $L_9(x)=1$ of slope $s_9=0$. Choose increasing slopes by setting
 
-$$
+```math
 d_j=30\left\lceil\frac{N_j}{30j^2}\right\rceil,\qquad s_j=s_{j-1}+d_j.
-$$
+```
 
 Let $L_j(x)=s_jx+a_j$. In the compatible residue class for slope $s_j$ modulo $W_j$, choose the largest $a_j$ at most $a_{j-1}-d_jN_j$, with $a_9=1$. The first primorial used already contains 30. The intersection $T_j$ of the new line and its predecessor satisfies
 
-$$
+```math
 N_j\le T_j < N_j+W_j/d_j \le N_j(1+j^{-2}).
-$$
+```
 
 In particular $T_j<T_{j+1}$. Hence the upper envelope $L(x)$ of these lines equals $L_j(x)$ throughout $[T_j,T_{j+1}]$. This follows by comparing each adjacent pair of lines on the appropriate side of its intersection. The envelope is convex and nondecreasing.
 

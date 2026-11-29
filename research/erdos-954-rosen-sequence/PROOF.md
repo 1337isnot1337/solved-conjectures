@@ -13,7 +13,7 @@ The computed data put that constant term far from $`-\frac{\sqrt2}{4}`$, and mov
 Let $`a_0=0`$ and $`a_1=1`$. For $`k\ge1`$, $`a_{k+1}`$ is the least $`n`$ such that
 
 ```math
-R_k(n):=\#\{(i,j):0\le i\le j\le k,\ j\ge1,\ a_i+a_j\le n\}<n .
+R_k(n):=\#\{(i,j):0\le i\le j\le k,\ j\ge1,\ a_i+a_j\le n\}\lt n .
 ```
 
 Write $`A(x)=\#\{k\ge1:a_k\le x\}`$ and $`R(x)=\#\{(i,j):0\le i\le j,\ j\ge1,\ a_i+a_j\le x\}`$. Let $`B(x)=R(x)-A(x)`$ count the pairs with $`i\ge1`$, and set $`D(x)=R(x)-x`$. Let $`r(x)=R(x)-R(x-1)`$. Write $`F(z)=\sum_{k\ge0}z^{a_k}`$ and $`g(z)=\sum_{x\ge1}D(x)z^x`$.

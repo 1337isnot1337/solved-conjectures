@@ -2,17 +2,17 @@
 
 For an integer $m$, let $s_y(m)$ be its largest divisor supported on primes at most $y$. Let $I$ be any interval of $M$ positive integers and $2\le y\le M$. There is a matching of distinct elements of $[1,M]$ to distinct elements of $I$ preserving the **entire value** of $s_y$, with at most
 
-$$
+```math
 E(M,y)=\sum_{v\le My,\ P^+(v)\le y}2^{\omega(v)}
-$$
+```
 
 unmatched source elements. The sum includes $1$. In particular, for any fixed $1\lt B\lt2$ and $y=(\log M)^B$, there are at most $M^{1-1/B+o(1)}=o(\sqrt M/\log M)$ unmatched elements, uniformly in the position of the target.
 
 For [Erdős #708](https://www.erdosproblems.com/708), let $A\subseteq[2,M]$ consist of $n$ distinct inputs with maximum $M$. Let $r(a)$ count the **distinct** primes above $y$ dividing $a$. The following bound holds for the number of target positions needed:
 
-$$
+```math
 g(A,I)\le n+\sum_{a\in A}r(a)+E(M,y)\log_2 M.
-$$
+```
 
 In particular the coefficient two holds asymptotically whenever the mean of $r(a)$ is at most $1+o(1)$ for some fixed $1\lt B\lt2$ as above. This allows arbitrary powers on both sides of the cutoff. The conclusion covers sparse inputs too, using the known quadratic-range theorem when $M\ge(n+3)^2$. [Quadratic-range theorem](https://aixiv.science/abs/aixiv.261127.000002)
 
@@ -20,9 +20,9 @@ In particular the coefficient two holds asymptotically whenever the mean of $r(a
 
 Fix a possible smooth part $d\le M$. Its exact-profile indicator is zero off multiples of $d$. At $b=dk$ it is the indicator that no prime up to $y$ divides $k$. Expand this last indicator by inclusion–exclusion as a tree of squarefree divisors $e$ with prime factors appended in strictly decreasing order. At each nonempty even-depth node discard the entire subtree if $de>M$. All discarded subtrees are nonnegative: for a root with smallest prime $q$ their exact values on $k$ are
 
-$$
+```math
 1_{e\mid k}\prod_{p\lt q}(1-1_{p\mid k}).
-$$
+```
 
 The resulting signed divisor polynomial $L_d(b)$ minorizes the exact-profile indicator everywhere. It equals that indicator on $[1,M]$, since $de>M$ makes the root and all its descendants vanish there. Every term kept uses a modulus $de\le My$. Indeed an even node that survives has $de\le M$, and each odd node is its parent's product times a prime at most $y$, including the case of the empty parent.
 
@@ -30,10 +30,10 @@ Write $N_J(d)$ for the number of elements of $J$ with smooth part exactly $d$. C
 
 For $y=(\log M)^B$ and each fixed $0\lt t\lt 1/B$, Rankin's inequality gives
 
-$$
+```math
 E(M,y)\le (My)^{1-t}
 \prod_{p\le y}\left(1+\frac{2p^{t-1}}{1-p^{t-1}}\right).
-$$
+```
 
 The logarithm of the product is $O_t(y^t)=o(\log M)$ by summing over all integers up to $y$. Letting $t$ approach $1/B$ proves the exponent quoted above. General Kubilius-model estimates also compare distributions of small prime factors. The direct sieve here gives a one-sided profile count for shifts of unrestricted size. [Gorodetsky, A Kubilius model for sieve-theoretic sequences](https://arxiv.org/abs/2608.14190)
 

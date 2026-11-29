@@ -10,9 +10,9 @@ Fix $m$. Each letter $e$ acts on the finite set of pairs $(x,g)$ modulo $m$ by t
 
 For any prescribed lower bound $B$, choose $r=|G|$ successive prefix returns $t_1,\ldots,t_r>B$, as follows. At step $j$ take $t_j$ greater than the sum of the previous return times, and require that the word after $t_j$ agree with the initial word for at least that sum of letters. This is possible by hypothesis. For $s$ a sum of any earlier return times we then have
 
-$$
+```math
 T(t_j+s)=T(s)T(t_j).
-$$
+```
 
 In particular, for $1\le i\le j\le r$, the action at time $t_i+\cdots+t_j$ is $T(t_i)\cdots T(t_j)$, by induction. Among the $r+1$ group elements consisting of the identity and the initial products through $T(t_1),\ldots,T(t_r)$, two coincide. The intervening product is the identity. Its return time exceeds $B$. In particular the original pair $(x_0,g_0)$ reappears modulo $m$ arbitrarily far along the sequence.
 

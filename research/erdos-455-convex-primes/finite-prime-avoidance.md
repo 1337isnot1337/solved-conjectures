@@ -6,9 +6,9 @@
 
 For an odd prime $p\ge7$, choose $D$ such that $D$ and $D-8$ are both quadratic nonresidues modulo $p$. To see existence, write $\chi$ for the quadratic character with $\chi(0)=0$. The number of such $D$ is
 
-$$
+```math
 \frac{p-3+\chi(8)+\chi(-8)}4>0.
-$$
+```
 
 Indeed, expand $(1-\chi(D))(1-\chi(D-8))$ over $D\ne0,8$. The sum of $\chi(D(D-8))$ is $-1$, since the solutions of $y^2=(D-4)^2-16$ are parametrized by the $p-1$ ordered factor pairs of 16. Choose $a$ modulo $p$ by $1-4a=D$. Both quadratics $n(n+1)+a$ and $n(n+1)+a+2$ then have no root modulo $p$.
 

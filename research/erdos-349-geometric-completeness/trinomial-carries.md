@@ -14,10 +14,10 @@ Delete the selected triples and call the other indices the retained ones. At any
 
 The original total of terms before $m$, divided by $t\alpha^m$, tends to $1/(\alpha-1)$, since all floor errors together are $O(m)$. Therefore along indices in the retained set $R$
 
-$$
+```math
 \liminf\frac{\sum_{n\in R, n\lt m}s_n}{t\alpha^m}
 \ge \frac1{\alpha-1}-\frac2\alpha>1 .
-$$
+```
 
 The last strict inequality is exactly $\alpha^2<2$. Every sufficiently late retained term is at most the sum of the previous retained terms, even after a fixed finite prefix is dropped.
 

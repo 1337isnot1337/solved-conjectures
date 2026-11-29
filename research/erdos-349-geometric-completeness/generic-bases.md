@@ -28,9 +28,9 @@ Such polynomial roots are dense. For $1<b<2$ form the greedy expansion $1=\sum_{
 
 Fix $t>0$ and a tail cutoff $N$. Let $U_N$ be the open set of bases for which some disjoint subsets of even indices beyond $N$ give a switch of size one, with all participating floor arguments strictly between consecutive integers. To prove density it suffices to work arbitrarily near $\alpha_0=\sqrt{\beta_0}$, where $\beta_0$ is one of the dense roots. Take its recurrent intervals and boundary margin. Vary $\beta$ from $\beta_0$ to $\beta_0+\eta/(t\beta_0^n)$, with $\eta>0$ small and $n$ large. The parameter $z=t\beta^n$ ranges over an interval of length at least $n\eta/\beta_0$, tending to infinity. For each fixed exponent $i\le d$,
 
-$$
+```math
 |z\beta^i-z\beta_0^i|\le C_{\beta_0,d}\eta
-$$
+```
 
 uniformly for large $n$, because $z/(t\beta_0^n)\to1$ over the chosen interval. Choose $\eta$ so this error is less than half the boundary margin. Choose $z$ inside one of the recurrent switch intervals for $\beta_0$ and take the corresponding $\beta$. All floors at $z\beta^i=t\beta^{n+i}$ agree with those at $z\beta_0^i$, so this supplies a switch using even indices $2(n+i)$ for $\alpha=\sqrt\beta$. They exceed $N$ and the floors are locally constant. Hence $U_N$ is dense.
 

@@ -4,7 +4,7 @@
 
 **Partial theorem.** For every function $`\psi(n)\to\infty`$ there is a good sequence of primes with $`u_n\le n^{\psi(n)}`$ for all large $`n`$. So any growth faster than polynomial admits a good sequence. Quasi-polynomial growth such as $`u_n\le n^{\log\log n}`$ is enough. For every $`C>90`$ there is also a sequence of primes with $`n^C\le u_n<4(n+1)^C`$ and
 ```math
-\limsup_{x\to\infty}\frac{\max_{a_k<x}(a_{k+1}-a_k)}{t_x\prod_i(1-1/u_i)^{-1}}\le 1+\frac{90}{C}.
+\limsup_{x\to\infty}\frac{\max_{a_k\lt x}(a_{k+1}-a_k)}{t_x\prod_i(1-1/u_i)^{-1}}\le 1+\frac{90}{C}.
 ```
 Here $`a_1<a_2<\cdots`$ are the integers divisible by no $`u_i`$, and $`t_x`$ is the number of initial terms whose product is at most $`x`$.
 

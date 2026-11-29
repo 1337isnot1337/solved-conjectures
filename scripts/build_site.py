@@ -41,7 +41,11 @@ EXTERNAL_CREDIT = {
         "https://x.com/JesterInABarrel/status/2123233964827812334",
     ),
 }
-UNRANKED_SUPPLEMENTS = {"chow-conjecture"}
+UNRANKED_SUPPLEMENTS = {
+    "chow-conjecture",
+    # Kept as later derivations after a confirmed earlier public resolution.
+    "byrne-tait-odd-sidon",
+}
 SCOPE_LABELS = {"partial": "Partial result on an open problem", "supplement": "Unranked supplement"}
 PARTIAL_CATEGORIES = {
     "circular-index-upper-half-remaining-deltas": "Graph theory and discrete geometry",
@@ -63,6 +67,8 @@ SOURCE_TITLES = {
     "docs/formalization.md": "Lean formalization guide",
 }
 STATUS_LABEL_SLUGS = {
+    "Chen–Khare–Sahi’s Jack semiring conjecture": "chen-khare-sahi-jack",
+    "Byrne–Tait’s odd-length Sidon-set question": "byrne-tait-odd-sidon",
     "Erdős’s one-third pinned-distance conjecture": "erdos-general-position-pinned-distances",
     "The Steiner triple system sail problem": "steiner-triple-system-sail",
     "Erdős–Gyárfás point-degree spectrum conjecture": "erdos-gyarfas-point-degree-spectrum",

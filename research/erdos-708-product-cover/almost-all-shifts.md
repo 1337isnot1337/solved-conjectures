@@ -2,9 +2,9 @@
 
 For $n$ distinct integers $A\subseteq[2,M]$ with largest element $M$, write $g(A,x)$ for the least number of elements of $[x+1,x+M]$ whose product is divisible by $\prod_{a\in A}a$. There exist absolute sequences $\epsilon_n,\eta_n\to0$ such that, for **every** such $A$, the shifts $x\ge0$ satisfying
 
-$$
+```math
 g(A,x)\le(2+\epsilon_n)n
-$$
+```
 
 have natural density at least $1-\eta_n$. The exceptional shifts may depend on $A$. The numbered [Erdős problem #708](https://www.erdosproblems.com/708) requires the same size bound at every shift.
 
@@ -18,9 +18,9 @@ Apply the completion and marking construction with $A_0$. For a residue $b$ let 
 
 Use $\mathbb E$ for expectation at a uniform residue, and select $x_b$ fractionally at each of the $M$ sites of a random shift $I$. The mean cost is $M\mathbb E x_b\le m$. Let
 
-$$
+```math
 e_p=\sum_{j:p^j\le M}\max\left(0,M\mathbb E h_{p,j}-\sum_{b\in I}h_{p,j}(b)\right).
-$$
+```
 
 The expected positive excess of cost over $m$ is $O(\sqrt{n\log\log(3M)})$. Also $\mathbb E\sum_p e_p=o(n)$ uniformly in $A$, as follows. Let $D_{p,j}$ count the inputs in $A_0$ divisible by $p^j$. The variance lemma and Cauchy–Schwarz bound each expected positive deviation by $O(\sqrt{D_{p,j}\log\log(3M)})$, since $M\mathbb E h_{p,j}\le D_{p,j}$. For primes up to $n^{1/4}$ there are $O(n^{1/4}L)$ levels and their $D_{p,j}$ sum to $O(nL)$. For larger primes through $8n$, there are $O(n/\log n)$ levels since each prime has a bounded number of powers through $M$. The sum of their $D_{p,j}$ is $O(n)$ by the logarithm of each input. Applying Cauchy–Schwarz separately proves the estimate. Markov's inequality now gives a set of shifts of density $1-o(1)$ where both the cost excess and $\sum e_p$ are $o(n)$, with uniform error sequences. Fix such a shift.
 
@@ -28,17 +28,17 @@ The expected positive excess of cost over $m$ is $O(\sqrt{n\log\log(3M)})$. Also
 
 The completion lemma gives $\delta_a\ll(1+W(a))/L$. Write $\Omega(a)$ for the total number of prime factors with multiplicity. In the range $H\le L^{1/3}$, handle every prime-power atom of the residual mass $\delta_a$ individually, treating $p^{v_p(a)}$ as one atom. Their combined fractional cost is bounded by
 
-$$
+```math
 \sum_{a\in A_0}\delta_a\omega(a)\ll \frac1L\sum_{a\in A}(1+\Omega(a))^2=o(n).
-$$
+```
 
 Indeed the mean of $(3/2)^{\Omega(b)}$ on $[1,M]$ is at most a fixed power of $\log(3M)$. To see this, expand by divisors with the nonnegative multiplicative coefficients whose value at $p^j$ is $(3/2)^j-(3/2)^{j-1}$. Counting multiples by $M/d$ gives the claimed bound by an Euler product, as $3/2\lt2$. Markov's inequality gives on $A$ a tail bound $\min(1,C\exp(H+C\log\log(3M)-t\log(3/2)))$ for $\Omega\ge t$. Summing the tail gives a mean square of $O((1+H+\log\log(3M))^2)=o(L)$.
 
 In the range $H>L^{1/3}$ put $T=M/(8n)$. Separate each atom greater than $T$. Group the remaining atoms of each input in successive bins of product at most $T$, starting a new bin whenever the next atom would exceed $T$. Products of consecutive complete pairs of bins exceed $T$. Therefore the number of separated atoms plus bins per input is $O(1+L/\log T)=O(L/H)$. Their total fractional cost is
 
-$$
+```math
 O\left(\frac1H\sum_{a\in A}(1+W(a))\right)=o(n).
-$$
+```
 
 For every fixed $t>0$, the mean of $\exp(tW(b))$ on $[1,M]$ is $O_t((\log(3M))^{C_t})$. Indeed $W(p^j)=1+1/2+\cdots+1/j$, so the values at $p^j$ grow at most polynomially in $j$ after exponentiation. The same nonnegative divisor expansion bounds the mean by an Euler product. Each local factor is $1+O_t(1/p)$, including the convergent factor at $2$. Jensen's inequality on $A$ gives a mean for $W$ at most $(H+C_t\log\log(3M)+O_t(1))/t$. Divide by $H$, take a limit superior, and then let $t$ tend to infinity. This proves the uniform little-oh claim.
 

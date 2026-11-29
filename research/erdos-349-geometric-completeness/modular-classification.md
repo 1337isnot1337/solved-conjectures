@@ -2,10 +2,10 @@
 
 Consider [Erdős–Graham #349](https://www.erdosproblems.com/349). Suppose $1<\beta<2$ satisfies
 
-$$
+```math
 \beta^d=\sum_{j\in J}\beta^j,
 \qquad J\subseteq[0,d-1],\quad 0\in J,\quad r=|J|\ge2 .
-$$
+```
 
 Set $\alpha=\sqrt\beta$ and $M=\mathrm{lcm}(1,\ldots,r-1)$. For **every** $t>0$ and every tail of the sequence $s_n=\lfloor t\alpha^n\rfloor$, its subset sums are ultimately periodic modulo $M$. More precisely, if $R$ is the set of residues of all finite subset sums of that tail modulo $M$, then its subset sums contain every sufficiently large integer with residue in $R$. In particular the tail is complete if and only if some finite prefix of it represents every residue modulo $M$. The same statement holds after any finite deletion. The bases covered here are dense in $(1,\sqrt2)$ by the [greedy expansion argument](generic-bases.md).
 
@@ -15,11 +15,11 @@ This criterion uses a modulus fixed by the base, independent of both the multipl
 
 Put $w_n=s_{2n}$ and $u_n=t\beta^n-w_n$. Then
 
-$$
+```math
 c_n=w_{n+d}-\sum_{j\in J}w_{n+j}
 =\left\lfloor\sum_{j\in J}u_{n+j}\right\rfloor
 \quad\text{belongs to }[0,r-1].
-$$
+```
 
 The positive values cannot all cease. Otherwise $u_{n+d}=\sum_{j\in J}u_{n+j}$ eventually. Summing from $N$ to $K$ and translating index intervals gives $(r-1)\sum_{n=N}^K u_n=O(rd)$, so $u_n\to0$. The same recurrence and $0\in J$ give $u_{n+d}\ge u_n$, forcing every sufficiently late $u_n=0$. Consecutive positive integers $t\beta^n,t\beta^{n+1}$ would make $\beta$ rational, whereas the monic equation with constant coefficient $-1$ has no rational root in $(1,2)$.
 

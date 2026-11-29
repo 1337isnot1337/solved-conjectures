@@ -2,9 +2,9 @@
 
 Let $M$ be the multiplicative semigroup of generalized integers in [Erdős #951](https://www.erdosproblems.com/951), including $1$. If the distinct real numbers in $M$ are at least one apart and
 
-$$
+```math
 \sum_{p\notin M}\frac1p<\infty
-$$
+```
 
 over missing ordinary primes, then every element of $M$ is an ordinary integer. In particular the conjectured count holds at **every** $x$ in this class. The hypothesis is about membership in the full semigroup, so a prime represented by a product also counts as present. For a counterexample to the eventual inequality the missing primes must have divergent reciprocal sum.
 

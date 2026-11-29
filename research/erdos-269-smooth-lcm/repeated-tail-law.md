@@ -2,23 +2,23 @@
 
 Let $P$ be any finite set of $d\ge2$ primes. Write $b_j=\log p_j$, $B=\prod_jp_j$, and $\alpha_j=1/b_j$. In log coordinates the smooth numbers occur at the times $u\cdot b$ for nonnegative integer vectors $u$. Define
 
-$$
+```math
 L(t)=\prod_jp_j^{\lfloor t/b_j\rfloor},\qquad
 T(t)=L(t)\sum_{u\cdot b>t}\frac1{L(u\cdot b)},\qquad
 c=\frac1{(d-1)!\prod_j b_j}.
-$$
+```
 
 Thus $T$ is the normalized tail of the actual series of [Erdős #269](https://www.erdosproblems.com/269), with every smooth number counted even when its running LCM repeats. Define on the closed unit cube
 
-$$
+```math
 G(z)=\int_0^\infty\prod_jp_j^{-\lfloor z_j+s/b_j\rfloor} ds .
-$$
+```
 
 If $z(t)$ denotes the vector of fractional parts of $t\alpha$, then
 
-$$
+```math
 T(t)=c t^{d-1}G(z(t))+o(t^{d-1}).
-$$
+```
 
 Along the smooth-number cutoffs, the exact lower and upper limits after division by $t^{d-1}$ are $cG(0)/B$ and $cG(0)$. More precisely the empirical law along **all smooth numbers up to a cutoff** tends to the image under $cG$ of Haar probability on the closure of $t\alpha$ in the torus. This law is absolutely continuous, has support the whole interval between those limits, and has density bounded by $c^{-1}\sum_j 1/b_j$. No independence assumption on three or more reciprocal logarithms is required.
 

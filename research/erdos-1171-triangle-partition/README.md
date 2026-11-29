@@ -144,7 +144,7 @@ $`r(\alpha)\cap r(\beta)=\rho`$ for distinct $`\alpha,\beta\in Q'`$. Let $`Q''=Q
 finite set
 
 ```math
-\{\alpha_m:m<n\}\ \cup\ \bigcup_{m<n}r(\alpha_m)\ \cup\ \{\beta\in Q'': \exists m<n\ \ \alpha_m\in r(\beta)\}.
+\{\alpha_m:m\lt n\}\ \cup\ \bigcup_{m\lt n}r(\alpha_m)\ \cup\ \{\beta\in Q'': \exists m\lt n\ \ \alpha_m\in r(\beta)\}.
 ```
 
 The last set is finite: $`\alpha_m\notin\rho`$, so $`\alpha_m\in r(\beta)`$ forces $`\alpha_m\in r(\beta)\setminus\rho`$, and these
@@ -259,7 +259,7 @@ These notes record why the obvious CH constructions fail, to save time for anyon
   say a counterexample must exhibit.
 * **Splitting colours by a colouring of pairs of rows.** One can fix $`\chi:[\omega_1]^2\to m`$ and let colour $c$ live only on
   pairs of rows with $`\chi=c`$. By Ramsey's theorem it then suffices that colour $c$ kills every $`\omega_1\omega`$-like set on
-  infinite $`\chi`$-$c$-homogeneous sets of rows. With the Erdős–Hajnal "minimum-row target" recursion this works for colour $c$
+  infinite $`\chi`$-$`c`$-homogeneous sets of rows. With the Erdős–Hajnal "minimum-row target" recursion this works for colour $c$
   if $\chi$ has no $c$-homogeneous set of type $`\omega+1`$. But $`\omega_1\to(\omega+1)^2_m`$ for every finite $m$, so this needs
   infinitely many colours. More generally, any scheme in which each row may be hit, in each colour, by only finitely many
   "target rows" fails: a free set for the resulting finite set mapping contains an infinite homogeneous set that nobody can kill.
@@ -278,7 +278,7 @@ These notes record why the obvious CH constructions fail, to save time for anyon
 ## What remains
 
 * **The case $k=2$ under CH (or ◇).** By Theorem A and Theorem B, a CH counterexample must be built from Erdős–Hajnal graphs for
-  $`\omega_1\omega\not\to(\omega_1\omega,3)^2`$ sitting inside the colour-$i$ neighbourhoods. By (B3) they must be present
+  $`\omega_1\omega\not\to(\omega_1\omega,3)^2`$ sitting inside the colour-$`i`$ neighbourhoods. By (B3) they must be present
   robustly in every $`\omega_1^2`$-like subset, and by Proposition C they cannot be organised along any fixed partition of the rows
   into countable blocks. A negative answer for **any single** $k$, even a very large one, in some model would show the statement
   is independent of ZFC.
