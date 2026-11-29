@@ -92,3 +92,4 @@ Splitting a path and joining across an articulation are classical moves; see [Zh
 - [Full private-cactus theorem](FULL-CACTUS.md) covers all arrangements of private cycles by cutting a directed Euler circuit at leaf-cycle marks, then repairing the endpoint parity as needed.
 - [Generalized theta blocks](THETA-LIFTS.md) go beyond cacti by routing unused paths between two common hubs, with exact reserve and parity repairs.
 - [Private subdivisions](SUBDIVISION-LIFTS.md) handle arbitrary multigraph core topology by pairing arms through one core vertex at a time, with a mixed-length corollary.
+- [Once-subdivided cores](ONCE-SUBDIVIDED.md) handle all triangle-free simple cores at the one-interior boundary, with repairs for some triangle-rich cores.
