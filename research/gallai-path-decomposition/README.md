@@ -102,3 +102,4 @@ Splitting a path and joining across an articulation are classical moves; see [Zh
 - [One-interior cycle capacity](ONE-INTERIOR-CAPACITY.md) uses exact endpoint-word costs and capacitated matching to assign undominated midpoints without external spares.
 - [Pooled insertion budget](POOLED-INSERTIONS.md) optimizes all allowed midpoint placements jointly with two ordinary bipartite matching steps.
 - [Interior anchors in an unsubdivided forest](FOREST-ANCHORS.md) enlarge the pooled optimizer's host choices, with an exact compatibility test for consecutive arcs.
+- [One-contact cycle insertions](ONE-CONTACT-ANCHORS.md) allow host paths to reenter the same direct-edge tree, using greedy arc orientations to retain independent placement.
