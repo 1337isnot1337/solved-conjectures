@@ -99,7 +99,7 @@ $`r(g_p),r(g_p)+1,r(g_p)+2`$ lies below $p$, so $`r(k,3,p)\le r(g_p)\le S`$. Hen
 *Lower bound.* Fix $f$ and an integer $R$ with $R\le r(f)$. Let $`\ell_1,\dots,\ell_s`$ be the primes $\le R+2$
 and $`K=\mathbb Q(\zeta_k)`$.
 
-*Lemma (Kummer independence; uses $k$ odd).* If $`a=\prod\ell_i^{e_i}`$ is a $`d`$th power in $K$ for an odd
+*Lemma (Kummer independence; uses* $`k`$ *odd).* If $`a=\prod\ell_i^{e_i}`$ is a $`d`$th power in $K$ for an odd
 $d\mid k$, then $a$ is a $`d`$th power in $\mathbb Q$. In particular the classes of $`\ell_1,\dots,\ell_s`$ in
 $`K^{*}/K^{*k}`$ are independent of order $k$ each.
 
@@ -133,10 +133,10 @@ First, $\chi$ has odd order: $`\chi^k(p)=1`$ for every prime $p\nmid q$ outside 
 character differs from $1$ on a set of primes of infinite $\sum1/p$ (Dirichlet), so $`\chi^k`$ is principal.
 Hence $`\chi(-1)^2=1=\chi(-1)^k`$, and as $k$ is odd, $\chi(-1)=1$.
 
-*Finite $E$.* Put $`Q=q\prod_{p\in E}p`$ and $`n=Q^k`$. Then $`f(n)=f(Q)^k=1`$, and $n\pm1$ are coprime to $q$ and
+*Finite* $`E`$. Put $`Q=q\prod_{p\in E}p`$ and $`n=Q^k`$. Then $`f(n)=f(Q)^k=1`$, and $n\pm1$ are coprime to $q$ and
 to every prime of $E$, so $f(n\pm1)=\chi(n\pm1)=\chi(\pm1)=1$. Thus $r(f)\le n-1$.
 
-*General $E$.* Let $M$ be the set of $m\equiv1\pmod q$ with no prime factor in $E$, and
+*General* $`E`$. Let $M$ be the set of $m\equiv1\pmod q$ with no prime factor in $E$, and
 $`c_1=q^{-1}\prod_{p\in E}(1-1/p)>0`$. For each $y$ the $m\equiv1\ (q)$ free of primes of $E\cap[1,y]$ form a
 periodic set of density $`q^{-1}\prod_{p\in E,\,p\le y}(1-1/p)\ge c_1`$ (CRT; $E$ avoids the primes of $q$),
 and at most $`X\sum_{p\in E,\,p>y}1/p`$ of the $m\le X$ have a prime factor in $E\cap(y,\infty)$; so the lower

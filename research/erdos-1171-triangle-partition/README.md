@@ -173,7 +173,7 @@ $`u^m_\eta`$ and $`u^n_\xi`$ with $`m\ne n`$, the one chosen later avoids the ne
 Let $`c:[\omega_1\times\omega_1]^2\to\{0,\dots,k\}`$ have colours $`1,\dots,k`$ triangle-free. We find a 0-homogeneous set of type
 $`\omega_1\omega`$.
 
-*Case 1: $`S_i(u)`$ is infinite for some vertex $u$ and colour $`i\ge1`$.* Pick $`\alpha_0<\alpha_1<\cdots`$ in $`S_i(u)`$ and
+*Case 1:* $`S_i(u)`$ *is infinite for some vertex* $`u`$ *and colour* $`i\ge1`$. Pick $`\alpha_0<\alpha_1<\cdots`$ in $`S_i(u)`$ and
 let $`Z=\bigcup_n(N_i(u)\cap R_{\alpha_n})`$. It has order type $`\omega_1\omega`$. No pair inside $Z$ has colour $i$, since such a
 pair together with $u$ would form a triangle of colour $i$. So $c$ restricted to $`[Z]^2`$ uses colour 0 and the $k-1$ colours
 in $`\{1,\dots,k\}\setminus\{i\}`$, all of them triangle-free. Transport this colouring to $`\omega_1\omega`$ by an order
