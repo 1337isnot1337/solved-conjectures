@@ -1,5 +1,16 @@
 # Exact quotient profiles for bordered Hadamard searches
 
+This contribution supports Alexander Kolpakov's
+[Butson Towers constructions](https://github.com/sashakolpakov/butson_towers/tree/hexagon-2611.01070-v4-code).
+The accompanying [manuscript](https://github.com/sashakolpakov/butson_towers/blob/hexagon-2611.01070-v4-code/manuscript/hadamard_7572_announcement.tex)
+constructs real Hadamard matrices at **49 orders new to the best of the
+author's knowledge** and gives **17 explicit infinite families**, with
+complete source recipes. These are completed existence results. The
+[H2396 campaign](../../../results/hadamard-2396/README.md) supplies useful
+structural restrictions and conditional constructions while leaving its
+order-2396 target unresolved. We are adapting those reductions to seek
+further matrices beyond our existing constructions.
+
 This supplement provides a portable catalogue of small abelian quotient
 data before a binary core search. It adapts the campaign's
 [index-four variance argument](../../../results/hadamard-2396/BORDER.md)
