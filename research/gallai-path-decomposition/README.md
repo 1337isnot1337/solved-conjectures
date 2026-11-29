@@ -109,3 +109,4 @@ Splitting a path and joining across an articulation are classical moves; see [Zh
 - [Bridge-only host contacts](BRIDGE-HOSTS.md) allow pending cycles to split finished paths that have no local path in the cycle block.
 - [Bridge pairing with marked cycles](BRIDGE-PAIRINGS.md) gives an exact one-hub shortage and optimizes interacting bridge pairings on a tree.
 - [Fixed endpoint links in marked bridge forests](BRIDGE-LINKS.md) optimize re-pairings even when fixed paths couple distinct variable trees.
+- [Selectable marks in bridge-forest splices](BRIDGE-MARK-PROFILES.md) optimize all three terminal labels and the order of cycles sharing an anchor.
