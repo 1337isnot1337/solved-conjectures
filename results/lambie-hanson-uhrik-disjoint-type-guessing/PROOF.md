@@ -1,6 +1,8 @@
 # Lambie-Hanson and Uhrik’s disjoint-type guessing problem
 
-**Status:** written proof of the relative independence of Question 6.1. [Independent review](REVIEW.md) · [Prior-resolution search](PRIOR-ART.md).
+**Prior work.** Question 6.1 was already answered by Haoxuan Ye, *Depth-one disjoint-type guessing and Kunen's interval-hitting principle*, Zenodo, registered 19 September 2026, [doi:10.5281/zenodo.22845536](https://doi.org/10.5281/zenodo.22845536). Ye constructs an explicit depth-one sequence of disjoint types such that any ladder system guessing it yields a witness to Kunen's interval-hitting principle. Published consistency results for the failure of that principle, together with club guessing in the positive direction, then make bounded-depth guessing independent of ZFC. Cite that deposit for the answer to Question 6.1. This page records a later and stronger derivation, dated 27 November 2026: the two-parameter classification of ordinary guessing under the restricted proper forcing axiom, strong guessing on stationary sets, the tail-coordinate criteria and the preservation theorems. It is unranked and is not counted as a new resolution.
+
+**Status:** written proof of the relative independence of Question 6.1, later than Ye's deposit above. [Independent review](REVIEW.md) · [Prior-resolution search](PRIOR-ART.md).
 
 [Lambie-Hanson–Uhrik (2024), Question 6.1](https://doi.org/10.1112/mtk.12261) asks whether bounded depth suffices for disjoint-type guessing. The answer is independent of ZFC, relative to the consistency of ZFC. In fact there is a two-parameter classification of the families which always work.
 

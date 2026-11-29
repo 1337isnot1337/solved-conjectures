@@ -4,13 +4,37 @@
 
 Cinna Davis’s [prescribed-parity packing and covering theorem](results/chen-prescribed-parity-exact-one-marker/) answers the second question in Chen’s Problem 6.5 for arbitrary finite supply graphs. Each packed path represents a different demand, and the size of the hitting set depends only on the requested packing size. The first question was published separately. [Proof](results/chen-prescribed-parity-exact-one-marker/PROOF.md) · [Independent review](results/chen-prescribed-parity-exact-one-marker/REVIEW.md) · [Original issue #1012](https://github.com/1337isnot1337/solved-conjectures/issues/1012)
 
+## 28 November 2026 — Earlier answer to Lambie-Hanson–Uhrik’s Question 6.1
+
+Haoxuan Ye’s Zenodo deposit, created on 19 September 2026 ([doi:10.5281/zenodo.22845536](https://doi.org/10.5281/zenodo.22845536)), already shows that bounded-depth disjoint-type guessing is independent of ZFC. That is 69 days before this repository’s tracking issue. Under the collection’s policy for confirmed earlier resolutions, the entry leaves the ranked table and becomes an unranked later derivation. Its files stay, with a prior-work note crediting Ye. The repository’s two-parameter classification, tail criteria and preservation theorems are stronger than Ye’s statement, but they are not a first answer to the question. [Landing page](results/lambie-hanson-uhrik-disjoint-type-guessing/) · [Corrected prior-art audit](results/lambie-hanson-uhrik-disjoint-type-guessing/PRIOR-ART.md)
+
+## 28 November 2026 — Zhang’s uncountable triple rainbow problem
+
+Cinna Davis’s proof answers both clauses of Jing Zhang’s Question 5.5 negatively in ZFC. The colour of the two largest points prescribes the only pair of smaller points that may collide, and Todorčević’s strong colouring places that collision inside every uncountable set. The result transfers to every finite arity at least three. It is ranked 38, tied with Chen’s parity-free exact-one-marker conjecture and the other rank-38 entries: it settles a refereed question in ZFC by a short reduction to Todorčević’s 1987 theorem, so it sits below the 1975 Erdős–Galvin–Hajnal problems. [Proof](results/zhang-uncountable-triple-rainbow/PROOF.md) · [Independent review](results/zhang-uncountable-triple-rainbow/REVIEW.md)
+
+## 28 November 2026 — Disjoint-type guessing after small and Cohen forcing
+
+The Lambie-Hanson–Uhrik classification and its tail criteria now persist after any $`\omega_1`$-preserving forcing with a dense subset of size $`\aleph_1`$, and after adding any number of Cohen reals, over a ground model of the restricted proper forcing axiom. Previously only countable forcing was covered. The width obstruction also holds when each forward color prescribes a later tail coordinate. [Small and Cohen forcing](results/lambie-hanson-uhrik-disjoint-type-guessing/SMALL-FORCING.md) · [Prescribed tail coordinates](results/lambie-hanson-uhrik-disjoint-type-guessing/PRESCRIBED-TAIL-COORDINATES.md) · [Review](results/lambie-hanson-uhrik-disjoint-type-guessing/SMALL-FORCING-REVIEW.md)
+
 ## 28 November 2026 — Published statement audit
 
 The Lyapunov positivity conjecture follows negatively from Jin, Li, Hara and Chen’s earlier majorization construction. The separate direct rational proof is retained as an unranked supplement. The audit also records exact domains, missing hypotheses, corrected source equations, and the current scope of the Wild-number result. [Statement audit](docs/verification/published-statement-audit-2026-11-28.md) · [Lyapunov derivation](results/han-sabag-kostina-hassibi/PRIOR-CONSEQUENCE.md).
 
+## 28 November 2026 — Steinerberger one-sided delay counterexample (unranked)
+
+An explicit smooth periodic counterexample to Steinerberger’s one-sided delay rigidity conjecture is published as an unranked later derivation. The independent review found the proof correct but also found that Garzón–Madrid’s Theorem 1.6(2) ([arXiv:2610.24953](https://arxiv.org/abs/2610.24953), 18 October 2026), combined with the source’s own §3.1 derivation, already refutes the conjecture. The entry is not counted as a new resolution. [Landing page](results/steinerberger-one-sided-delay-rigidity/) · [Review](results/steinerberger-one-sided-delay-rigidity/REVIEW.md)
+
+## 28 November 2026 — Erdős–Galvin–Hajnal’s four-configuration avoidance problem
+
+Cinna Davis’s proofs settle Erdős–Galvin–Hajnal Problem 9/C (1975) by relative independence. Under CH a selected-path triple system on the first uncountable ordinal is uncountably chromatic and omits the four configurations, and one Cohen real gives the same over any ZFC ground. In Todorčević’s rainbow model every such system is countably colorable, a direction that also follows from the published link-path result. It is ranked 29, tied with the Problem 8/D and 8/E entries, which were settled by the same kind of independence proof; its negative half follows from 8/E, so it is not ranked above them. [Landing page](results/erdos-galvin-hajnal-four-configuration-avoidance/) · [Independent review](results/erdos-galvin-hajnal-four-configuration-avoidance/REVIEW.md)
+
 ## 28 November 2026 — Uniform Waring-gap symmetry verification
 
 Lean now verifies the Waring-gap symmetry counterexamples at exponents 64 and 128 with one stabilization cutoff for each entire gap set. The proof uses the published fixed-length Waring formalization and restores the complete verification badge. [Proof scope](results/benfield-lippard-waring-gap-symmetry/LEAN.md) · [Verification receipt](results/benfield-lippard-waring-gap-symmetry/verification/source-symmetry-receipt.json).
+
+## 28 November 2026 — Steinerberger’s closed-geodesic compactness problem
+
+Cinna Davis’s proofs answer Steinerberger’s Question 1.3 (2019) negatively in the hyperbolic setting it names. On every closed orientable hyperbolic surface, a smooth mean-zero function built from a measured lamination with no closed leaf has a maximal absolute closed-geodesic average that no closed geodesic, even a simple one, attains. Continuous functions do attain the supremum on compact flat manifolds, compact connected Lie groups with bi-invariant metrics, and symmetric or Besse products. It is ranked 44, tied with Steinerberger’s small-average eigenfunction norm question and Han’s spherical-harmonic question: a decisive answer in the named geometry with broad positive theorems, for a single-paper analysis question. [Landing page](results/steinerberger-closed-geodesic-compactness/) · [Independent review](results/steinerberger-closed-geodesic-compactness/REVIEW.md)
 
 ## 28 November 2026 — Statement audit follow-up
 
