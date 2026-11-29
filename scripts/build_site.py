@@ -83,6 +83,7 @@ UNRANKED_SUPPLEMENTS = {
     "han-sabag-kostina-hassibi",
     "hkm-ehrhart",
     "sokal-apery-moment-threshold",
+    "steinerberger-one-sided-delay-rigidity",
     "tight-seven-speeds",
     "tight-six-speeds",
 }
@@ -113,6 +114,7 @@ STATUS_LABEL_SLUGS = {
     "Bourin’s crossed-Heinz common-shift theorem": "bourin-crossed-heinz",
     "Bourin’s crossed-Heinz partial theorems": "bourin-crossed-heinz",
     "Erdős’s arbitrary-cardinal bipartization conjecture": "erdos-arbitrary-cardinal-bipartization",
+    "Steinerberger’s one-sided delay rigidity conjecture": "steinerberger-one-sided-delay-rigidity",
     "Buys–van den Heuvel–Kang’s average-degree occupancy conjecture": "buys-van-den-heuvel-kang-occupancy",
     "Dall’Ara–Dumitrescu’s higher-dimensional cube covering question": "dallara-dumitrescu-cube-covering",
     "Lambie-Hanson–Uhrik’s disjoint-type guessing problem": "lambie-hanson-uhrik-disjoint-type-guessing",
