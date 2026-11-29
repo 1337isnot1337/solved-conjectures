@@ -106,3 +106,4 @@ Splitting a path and joining across an articulation are classical moves; see [Zh
 - [Standalone splice fallbacks](SPLICE-FALLBACKS.md) let the pooled optimizer consider incompatible options without needing more than one splice per final edge.
 - [Grouped fallback hubs](GROUPED-FALLBACKS.md) remove reserve exclusivity for forest cycles and optimize fixed leftovers by an incidence-forest recursion.
 - [Joint splice and fallback optimization](JOINT-FACTORS.md) uses a bounded-weight bipartite general factor to choose splices and group-only hubs together.
+- [Bridge-only host contacts](BRIDGE-HOSTS.md) allow pending cycles to split finished paths that have no local path in the cycle block.
