@@ -2,12 +2,13 @@
 """Mutation tests for bounded-map evidence and the fresh gate's added checks."""
 from __future__ import annotations
 
-import copy
 import io
 import json
+import shutil
 from pathlib import Path
 import tempfile
 import unittest
+from unittest.mock import patch
 import warnings
 import zipfile
 
@@ -55,6 +56,93 @@ def packet(group, historical, receipt, entries):
         "expired": False, "digest": "sha256:" + group["archive_sha256"],
     }
     return artifact, payload, group, raw
+
+
+class PreservedHistoryTests(unittest.TestCase):
+    def setUp(self):
+        self.model = json.loads((history.ROOT / history.MODEL).read_text())
+        self.original = history.ROOT / "docs/verification/five-speed-bounded-history-44471625352"
+        self.files = {path.name: path.read_bytes() for path in self.original.iterdir()}
+
+    def test_reuses_exact_bytes_without_network(self):
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory) / "output"
+            with patch.object(history.network, "api", side_effect=AssertionError("network")), \
+                    patch.object(history.network, "request", side_effect=AssertionError("network")), \
+                    patch.object(history, "validate_historical_git",
+                                 wraps=history.validate_historical_git) as validate_git, \
+                    patch("builtins.print") as printed:
+                history.reuse_preserved(self.model, self.original, output)
+            validate_git.assert_called_once_with(self.model["historical"])
+            self.assertEqual({p.name: p.read_bytes() for p in output.iterdir()}, self.files)
+            self.assertEqual(history.history_inventory(output, self.model),
+                             self.model["historical"]["preserved_sha256"])
+            self.assertIn("no new historical archive validation", printed.call_args.args[0])
+        self.assertEqual({p.name: p.read_bytes() for p in self.original.iterdir()}, self.files)
+
+    def test_rejects_mutations_without_output(self):
+        for mutation in ("receipt", "index", "receipt-and-index", "missing", "extra",
+                         "directory", "symlink", "directory-symlink"):
+            with self.subTest(mutation=mutation), tempfile.TemporaryDirectory() as directory:
+                root = Path(directory)
+                preserved = root / "preserved"
+                shutil.copytree(self.original, preserved)
+                receipt = preserved / (self.model["historical"]["groups"][0]["task"] + ".json")
+                index_path = preserved / "index.json"
+                if mutation in ("receipt", "receipt-and-index"):
+                    receipt.write_bytes(receipt.read_bytes() + b"\n")
+                if mutation == "index":
+                    index_path.write_bytes(index_path.read_bytes() + b"\n")
+                if mutation == "receipt-and-index":
+                    index = json.loads(index_path.read_bytes())
+                    for group in index["groups"]:
+                        if group["receipt"] == receipt.name:
+                            group["receipt_sha256"] = history.digest(receipt.read_bytes())
+                    index_path.write_bytes(history.encoded(index))
+                if mutation in ("missing", "symlink"):
+                    receipt.unlink()
+                if mutation == "symlink":
+                    receipt.symlink_to(self.original / receipt.name)
+                if mutation == "extra":
+                    (preserved / "extra").write_bytes(b"extra")
+                if mutation == "directory":
+                    (preserved / "extra").mkdir()
+                if mutation == "directory-symlink":
+                    link = root / "link"
+                    link.symlink_to(preserved, target_is_directory=True)
+                    preserved = link
+                output = root / "output"
+                with self.assertRaises(RuntimeError):
+                    history.reuse_preserved(self.model, preserved, output)
+                self.assertFalse(output.exists())
+
+    def test_semantics_checked_before_output(self):
+        self.model["historical"]["commit"] = "0" * 40
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory) / "output"
+            with self.assertRaisesRegex(RuntimeError, "Historical index identity differs"):
+                history.reuse_preserved(self.model, self.original, output)
+            self.assertFalse(output.exists())
+
+    def test_historical_git_failure_prevents_output(self):
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory) / "output"
+            with patch.object(history, "validate_historical_git",
+                              side_effect=RuntimeError("Historical Git source differs")) as validate_git:
+                with self.assertRaisesRegex(RuntimeError, "Historical Git source differs"):
+                    history.reuse_preserved(self.model, self.original, output)
+            validate_git.assert_called_once_with(self.model["historical"])
+            self.assertFalse(output.exists())
+
+    def test_does_not_overwrite_nonempty_output(self):
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory)
+            sentinel = output / "keep"
+            sentinel.write_bytes(b"original")
+            with self.assertRaisesRegex(RuntimeError, "fresh history directory"):
+                history.reuse_preserved(self.model, self.original, output)
+            self.assertEqual(list(output.iterdir()), [sentinel])
+            self.assertEqual(sentinel.read_bytes(), b"original")
 
 
 class HistoricalTests(unittest.TestCase):
@@ -140,6 +228,31 @@ def named_inventory():
 
 
 class FreshGateTests(unittest.TestCase):
+    def test_current_candidate_preflight(self):
+        model = json.loads((gate.ROOT / gate.MODEL).read_text())
+        modules, required, modern = gate.preflight(model)
+        self.assertEqual(set(modules), set(model["source_sha256"]))
+        self.assertEqual(required, model["required_theorems"])
+        self.assertEqual(set(modern), set(modules))
+
+    def test_changed_replay_helper_is_rejected(self):
+        model = json.loads((gate.ROOT / gate.MODEL).read_text())
+        original_sha = gate.sha
+        helper = gate.ROOT / "scripts/replay_lean.py"
+        with patch.object(gate, "sha", side_effect=lambda path:
+                          "0" * 64 if path == helper else original_sha(path)):
+            with self.assertRaisesRegex(RuntimeError, "Pinned configuration/helper differs: scripts/replay_lean"):
+                gate.preflight(model)
+
+    def test_changed_lake_configuration_is_rejected(self):
+        model = json.loads((gate.ROOT / gate.MODEL).read_text())
+        original_sha = gate.sha
+        configuration = gate.ROOT / "lean/lakefile.toml"
+        with patch.object(gate, "sha", side_effect=lambda path:
+                          "0" * 64 if path == configuration else original_sha(path)):
+            with self.assertRaisesRegex(RuntimeError, "Pinned configuration/helper differs: lean/lakefile"):
+                gate.preflight(model)
+
     def test_named_numeric_private_proofs_are_visible(self):
         model, inventory = named_inventory()
         gate.validate_named_inventory(inventory, model)
