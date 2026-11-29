@@ -99,6 +99,9 @@ jobs:
       - name: Check repeated-pair and Pasch amalgamation configurations
         run: python3 results/erdos-galvin-hajnal-repeated-pair-partition/verify_amalgamation.py
 
+      - name: Check the ordered matching rule for 2-bounded triple colourings
+        run: python3 results/zhang-uncountable-triple-rainbow/check_ordered_matching.py
+
       - name: Check half-overlap hypergraph rectangles and monochromatic witnesses
         run: python3 results/erdos-galvin-hajnal-half-overlap-hypergraphs/verify_rectangles.py
 
