@@ -133,13 +133,17 @@ a\ge0,\quad \mathop{\mathrm{genus}}(\varphi_1)\le1. \tag{13}
 ```
 The function $`e^{-z^4}`$ does not satisfy (13). Indeed any such zero-free $`\varphi_1`$ has an exponential polynomial of degree at most one, which cannot supply the quartic term. Cardon's theorem is therefore unaffected.
 
+Omitting (13) is the purpose of Conjecture 3.6, not an oversight in it. The abstract of Csordas and Vishnyakova's paper states its goal as showing that the Laguerre-type sufficient conditions for membership in $`\mathcal{LP}`$ “do not require the a priori assumptions about the order and type of φ(x).” Their Theorem 2.3 removes the genus hypothesis from the generalized real Laguerre inequalities, and their Theorem 3.2 removes the corresponding hypothesis (9) from the complex Laguerre inequalities. They then state Cardon's criterion as Theorem 3.5, with the genus hypothesis, and introduce Conjecture 3.6 with the sentence “We expect that appropriate modifications of the techniques adopted in this paper, may lead to a proof of the following conjecture.” Conjecture 3.6 is Theorem 3.5 with the genus hypothesis deleted and nothing else changed.
+
+The counterexample shows that this extension fails. For $`p(z)=1+z^2`$ the paper notes that $`A_{2k+1}\equiv0`$ and $`A_{2k}=L_k`$, the generalized real Laguerre expressions, so Conjecture 3.6 holds for that polynomial by Theorem 2.3. For $`p(z)=z^4+z^2+1`$ a growth hypothesis cannot be dropped.
+
 The mechanism is visible in (7): a quartic exponential can grow in the particular complex directions selected by $`p`$, making every tested coefficient nonnegative, while it decays on the imaginary axis. The selected product does not force the quadratic growth structure required by $`\mathcal{LP}`$.
 
 This problem was reached through the Laguerre–Pólya and generalized Laguerre criteria used for the Riemann $`\Xi`$-function. That connection is standard; for example [Dimitrov and Xu](https://arxiv.org/pdf/1606.05011), Introduction and Section 3, explain RH in terms of LP membership and discuss the Csordas–Vishnyakova criteria. No RH assumption is needed for this counterexample. The final result concerns the proposed general extension of the criterion, rather than a new assertion about zeros of $`\zeta`$.
 
 ## 5. Statement and prior-art audit
 
-The primary conjecture and its surrounding definitions were checked directly in the publisher PDF. The theorem immediately preceding it retains the genus hypothesis; the conjecture does not. This distinction is essential to the counterexample.
+The primary conjecture and its surrounding definitions were checked directly in the publisher PDF. The theorem immediately preceding it, Cardon's criterion, retains the genus hypothesis. The conjecture omits it on purpose, as Section 4 explains, and the counterexample depends on that omission.
 
 The following sources and followups were checked:
 
