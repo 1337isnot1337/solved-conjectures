@@ -31,6 +31,48 @@ def kind(P):
     return str(a)+str(int(1-a in P))
 
 
+TYPES=('00','01','10','11','T')
+
+
+def compat(a,b):
+    return any((a=='T' or a.startswith(p)) and (b=='T' or b.startswith(p))
+               and (a==p+'0' or b==p+'0') for p in ('0','1'))
+
+
+NEIGHBORS=tuple(tuple(j for j,b in enumerate(TYPES) if compat(a,b)) for a in TYPES)
+
+
+def residual(A,B,x,y):
+    # Counts ('00','01','10','11','T'); x centers on A, y on B.
+    return ([A[0]-y,A[1],A[2]-y,A[3],A[4]-x],
+            [B[0]-x,B[1],B[2]-x,B[3],B[4]-y])
+
+
+def cut_match(L,R):
+    best=sum(L)
+    for mask in range(32):
+        inside=[i for i in range(5) if mask>>i&1]
+        nbr={j for i in inside for j in NEIGHBORS[i]}
+        best=min(best,sum(L[i] for i in range(5) if not (mask>>i&1))
+                      +sum(R[j] for j in nbr))
+    return best
+
+
+def profile_formula(A,B,ba,bb):
+    x,y=min(A[4],bb),min(B[4],ba)
+    return 2*(x+y)+cut_match(*residual(A,B,x,y))
+
+
+def profile_reference(A,B,ba,bb):
+    best=0
+    for x,y in product(range(min(A[4],bb)+1),range(min(B[4],ba)+1)):
+        L,R=(tuple(k for k,n in zip(TYPES,row) for _ in range(n))
+             for row in residual(A,B,x,y))
+        best=max(best,2*(x+y)+matching(range(len(L)),range(len(R)),
+                                      lambda a,b:compat(L[a],R[b])))
+    return best
+
+
 def formula(P,Q):
     groups=[]
     caps=[]
@@ -40,23 +82,8 @@ def formula(P,Q):
             g[kind(path)].append(i)
         groups.append(g)
         caps.append(matching(g['00'],g['10'],lambda i,j:not (set(paths[i])&set(paths[j]))))
-    best=0
-    for x,y in product(range(min(len(groups[0]['T']),caps[1])+1),
-                       range(min(len(groups[1]['T']),caps[0])+1)):
-        inv=[]
-        for g,C,E in [(groups[0],x,y),(groups[1],y,x)]:
-            inv.append([k for k in g for _ in g[k][C if k=='T' else E if k in ('00','10') else 0:]])
-
-        def compat(a,b):
-            for p in ('0','1'):
-                is_end=lambda t:t=='T' or t.startswith(p)
-                if is_end(a) and is_end(b) and (a==p+'0' or b==p+'0'):
-                    return True
-            return False
-
-        L,R=inv
-        best=max(best,2*x+2*y+matching(range(len(L)),range(len(R)),lambda a,b:compat(L[a],R[b])))
-    return best
+    A,B=([len(g[k]) for k in TYPES] for g in groups)
+    return profile_formula(A,B,*caps)
 
 
 def exact(P,Q):
@@ -104,12 +131,25 @@ def main():
     Qb=[(0,3,5),(1,4,5,6),(3,4)]
     assert formula(P,Qa)==exact(P,Qa)==2
     assert formula(P,Qb)==exact(P,Qb)==1
+    # A maximum old matching loses all 3 edges after the chosen deletion;
+    # the old partner of the center restores one edge at port 0.
+    A=[(0,2,1),(0,3,1,4),(1,5,0,6)]
+    B=[(0,7),(0,8),(1,9),(7,9)]
+    assert formula(A,B)==exact(A,B)==3
+    old=((0,1),(1,0),(2,2)) # (left index, right index)
+    assert all(compat(kind(A[i]),kind(B[j])) for i,j in old)
+    assert all(i==0 or j in (0,2) for i,j in old)
+    assert compat(kind(A[1]),kind(B[1]))
     rng=Random(583)
-    for _ in range(2000):
+    for _ in range(12000):
+        A,B=([rng.randrange(7) for _ in TYPES] for _ in range(2))
+        ba,bb=rng.randrange(min(A[0],A[2])+1),rng.randrange(min(B[0],B[2])+1)
+        assert profile_formula(A,B,ba,bb)==profile_reference(A,B,ba,bb)
+    for _ in range(5000):
         P=random_side(rng,[0,1,2,3,4,5],False)
         Q=random_side(rng,[0,1,6,7,8,9],True)
         assert formula(P,Q)==exact(P,Q)
-    print("Checked 2,002 two-port splice instances against direct concatenation")
+    print("Checked 12,000 profiles and 5,003 direct two-port splice instances")
 
 
 if __name__=='__main__':
