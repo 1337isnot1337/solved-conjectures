@@ -39,3 +39,5 @@ These reductions do not prove the conjecture. Distinct lengths could be few whil
 [Pinned-palette curves](palette-curves.md) gives a different approach: pins whose palettes differ by boundedly many colors from a common palette lie on a bounded-degree algebraic curve. It also gives the additive lower bound n+c(log n)^α. It does not settle superlinearity.
 
 [Near-floor limits](near-floor-limits.md) classifies diameter-normalized limits at Δ(A)/n→1 and rules out alternating-gap polygons by zooming into pairs of clusters. For regular polygon limits with at least three vertices, a further rescaling exposes an antipodal pair inside a largest cluster along a subsequence. This does not exclude multiscale sequences.
+
+[Finite-limit exclusion](finite-near-floor-limits.md) eliminates all finite polygonal limits when Δ(A)/n tends to 1, including the antipodal pair at an anisotropic scale. Any remaining near-floor sequence must converge to a uniform circle. The full problem remains open.
