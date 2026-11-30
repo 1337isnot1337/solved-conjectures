@@ -1,0 +1,43 @@
+{
+  "name": "Sagan–Swanson asymptotic normality of type A and B q-Stirling coefficients",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "probability"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeQStirlingNormality.four_normal_limits",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeQStirlingNormality",
+      "title": "Sagan–Swanson asymptotic normality of type A and B q-Stirling coefficients — definitions",
+      "file": "Definitions/Def_Prove2MeQStirlingNormality.lean",
+      "natural_language_statement": "The four polynomials are elementary or complete homogeneous symmetric expressions of degree n−k in the source’s q-integers. Normalize coefficients by P(1). Mean and variance are computed from this finite law, and the CDF counts mass at standardized values at most its argument.",
+      "source": "Bruce Sagan and Joshua Swanson, q-Stirling numbers in type B, Conjecture 7.8, pp. 31–32, https://users.math.msu.edu/users/bsagan/Papers/Old/qStB-pub.pdf",
+      "tags": [
+        "probability",
+        "enumerative-combinatorics",
+        "stirling-numbers"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "9adf1c300f34eacef67127380785a9d93c171e86604fe61d945431ae22469af0"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeQStirlingNormality.four_normal_limits",
+      "title": "Normal limit for each of the four q-Stirling families",
+      "file": "missions/sagan-swanson-q-stirling-normality/goal.lean",
+      "natural_language_statement": "For arbitrary sequences of indices n and k tending to infinity with k ≤ n and k/n tending to α strictly between zero and one, every one of the four Stirling coefficient distributions, centered at its own mean and scaled by its own standard deviation, has CDF converging at every real x to the standard Gaussian CDF. [Original source](https://users.math.msu.edu/users/bsagan/Papers/Old/qStB-pub.pdf) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/sagan-swanson-normality/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/sagan-swanson-normality/LOCAL-LIMIT-AUDIT.md)",
+      "source": "Bruce Sagan and Joshua Swanson, q-Stirling numbers in type B, Conjecture 7.8, pp. 31–32, https://users.math.msu.edu/users/bsagan/Papers/Old/qStB-pub.pdf",
+      "tags": [
+        "probability",
+        "enumerative-combinatorics",
+        "stirling-numbers"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "d0d3cc01e2c1086770de2233e901d468ae0ff21e5a047c7eaed0f57379b2f08f"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Brown–Cameron independence-root stability in random graphs",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeIndependenceRoots.instability_and_log_concavity",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeIndependenceRoots",
+      "title": "Brown–Cameron independence-root stability in random graphs — definitions",
+      "file": "Definitions/Def_Prove2MeIndependenceRoots.lean",
+      "natural_language_statement": "Potential edges are pairs in strictly increasing vertex order. Independence coefficients count vertex subsets of size k containing no edge. The polynomial uses these coefficients. The event probability sums the independent Bernoulli weights of precisely the edge subsets satisfying the event.",
+      "source": "Brown–Cameron, On the Stability of Independence Polynomials, §5, Problem 2; arXiv:1709.08236v1, Conjecture 3.2, https://arxiv.org/abs/1802.02478",
+      "tags": [
+        "graph-theory",
+        "random-graphs",
+        "polynomial-roots"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "861903948ea7d968c1c9b0b6e99a6f455555fd579762d08ec63876d478be6bdb"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeIndependenceRoots.instability_and_log_concavity",
+      "title": "Quantitative limsup bounds at every fixed edge density",
+      "file": "missions/brown-cameron-random-independence/goal.lean",
+      "natural_language_statement": "For every 0 < p < 1 with q = 1−p, the limsup of the probability that the independence polynomial of the random labelled graph has a zero with positive real part is at least 1−exp(−q²). The limsup of the probability that the coefficient sequence is not log-concave is at least 1−exp(−q). [Original source](https://arxiv.org/abs/1802.02478) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/brown-cameron-stability/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/brown-cameron-stability/REVIEW.md)",
+      "source": "Brown–Cameron, On the Stability of Independence Polynomials, §5, Problem 2; arXiv:1709.08236v1, Conjecture 3.2, https://arxiv.org/abs/1802.02478",
+      "tags": [
+        "graph-theory",
+        "random-graphs",
+        "polynomial-roots"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "e3855e6e5721ce2337e4c0e105a5a72e0f10b1382ac6d5d5a9e0ab6d258a00c8"
+    }
+  ]
+}

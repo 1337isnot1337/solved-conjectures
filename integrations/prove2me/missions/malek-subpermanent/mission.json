@@ -1,0 +1,59 @@
+{
+  "name": "Malek’s negative-transform inequality for every subpermanent degree",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "linear-algebra"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeMalek.negative_transform",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeMalek",
+      "title": "Malek’s negative-transform inequality for every subpermanent degree — definitions",
+      "file": "Definitions/Def_Prove2MeMalek.lean",
+      "natural_language_statement": "Doubly stochastic matrices are nonnegative and have unit row and column sums. The subpermanent sum takes all pairs of k-element row and column choices. The endpoint transform replaces each entry a by (1−a)/(n−1).",
+      "source": "M. Malek’s endpoint conjecture; Cheon and Wanless, permanents survey, §5, p. 324; Minc Conjecture 3 discussion, https://users.monash.edu.au/~iwanless/papers/permsurveyLAA.pdf",
+      "tags": [
+        "linear-algebra",
+        "permanents",
+        "doubly-stochastic-matrices"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "3b207b3517ea1d65a956f1f91986dddbe3e90b418869d06bb1ca625879e16b85"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeMalek.negative_transform",
+      "title": "All-degree inequality for the negative endpoint transform",
+      "file": "missions/malek-subpermanent/goal.lean",
+      "natural_language_statement": "For n ≥ 2, every entrywise nonnegative doubly stochastic n-by-n matrix A and every k ≤ n satisfy σₖ(Tₙ(A)) ≤ σₖ(A), where σₖ is the sum of the k-by-k subpermanents and Tₙ(A) has entries (1−Aᵢⱼ)/(n−1). [Original source](https://users.monash.edu.au/~iwanless/papers/permsurveyLAA.pdf) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/malek-subpermanent/proof.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/malek-subpermanent/review-inequalities.md)",
+      "source": "M. Malek’s endpoint conjecture; Cheon and Wanless, permanents survey, §5, p. 324; Minc Conjecture 3 discussion, https://users.monash.edu.au/~iwanless/papers/permsurveyLAA.pdf",
+      "tags": [
+        "linear-algebra",
+        "permanents",
+        "doubly-stochastic-matrices"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "6bc88bbadfa74685c5d09edf4d743fb749f84bdb2343d30b2aa5b872a0bcc6b1"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeMalek.proper_degree_equality",
+      "title": "Equality for every proper degree at least two",
+      "file": "missions/malek-subpermanent/proper-degree-equality.lean",
+      "natural_language_statement": "For 2 ≤ k < n, equality in the transform inequality holds exactly when A is the constant doubly stochastic matrix with entries 1/n. [Original source](https://users.monash.edu.au/~iwanless/papers/permsurveyLAA.pdf) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/malek-subpermanent/proof.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/malek-subpermanent/review-inequalities.md)",
+      "source": "M. Malek’s endpoint conjecture; Cheon and Wanless, permanents survey, §5, p. 324; Minc Conjecture 3 discussion, https://users.monash.edu.au/~iwanless/papers/permsurveyLAA.pdf",
+      "tags": [
+        "linear-algebra",
+        "permanents",
+        "doubly-stochastic-matrices"
+      ],
+      "readback": "proper-degree-equality-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "125f6707abdcb19633d33c9f8607809e2049e6321427c7226433f77392ecbb11"
+    }
+  ]
+}

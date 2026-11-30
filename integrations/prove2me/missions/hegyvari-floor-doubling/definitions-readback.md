@@ -1,0 +1,5 @@
+A real number $x$ is dyadic exactly when there are an integer $a$ and a natural number $b$ with $x=a/2^b$, with the arithmetic taken in the reals. The exponent $b$ may be zero, and $a$ may be zero or negative.
+
+For any real numbers $\alpha$ and $\beta$, the associated set of natural numbers consists exactly of the positive $m$ for which there is a natural number $n$ with $m=\max(0,\lfloor 2^n\alpha\rfloor)$ or $m=\max(0,\lfloor 2^n\beta\rfloor)$. The exponent $n$ may be zero, and a value of zero from either floor is excluded.
+
+A set $A$ of natural numbers is strongly complete exactly when for every finite set $F$ of natural numbers there exists a natural number $N$ such that each natural number $m\ge N$ is the sum of the elements of some finite set $S$ of natural numbers with every element in $A$ and outside $F$. Elements of $S$ occur at most once. The set $F$ may be empty or contain numbers outside $A$. The set $S$ may be empty, in which case its sum is zero, and the threshold $N$ may be zero.

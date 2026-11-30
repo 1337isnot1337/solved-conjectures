@@ -1,0 +1,43 @@
+{
+  "name": "Gawron–Ulas nonperiodicity of restricted partition signs",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MePartitionSigns.nonperiodic_signs",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MePartitionSigns",
+      "title": "Gawron–Ulas nonperiodicity of restricted partition signs — definitions",
+      "file": "Definitions/Def_Prove2MePartitionSigns.lean",
+      "natural_language_statement": "Unordered partitions are represented by finite multiplicity functions over parts 3j+1. Weight is the sum of part values with multiplicity, length is the sum of multiplicities, and the signed count sums +1 and −1 for even and odd lengths respectively.",
+      "source": "Filip Gawron and Maciej Ulas, Sign behaviour of sums of weighted numbers of partitions, Conjecture 4.3, https://arxiv.org/pdf/2202.05221#page=11",
+      "tags": [
+        "number-theory",
+        "partitions",
+        "generating-functions"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "bcfd70c9235f1dc1447c6ab644bd026fbc0353cde604d2d2ecc0670cfea11034"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MePartitionSigns.nonperiodic_signs",
+      "title": "The restricted partition signs are not eventually periodic",
+      "file": "missions/gawron-ulas-partition-signs/goal.lean",
+      "natural_language_statement": "There is no positive period q and natural threshold N such that for every n ≥ N the sign of the even-length minus odd-length partition count of n+q equals that of n. [Original source](https://arxiv.org/pdf/2202.05221#page=11) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/gawron-ulas-partition-signs/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/gawron-ulas-partition-signs/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/lean/Conjectures/GawronUlasPartitionSigns.lean)",
+      "source": "Filip Gawron and Maciej Ulas, Sign behaviour of sums of weighted numbers of partitions, Conjecture 4.3, https://arxiv.org/pdf/2202.05221#page=11",
+      "tags": [
+        "number-theory",
+        "partitions",
+        "generating-functions"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "d58de2d5ee4dd45c8a459d7b5a64e92f560ad09ae4be77d8b6ac1043baccf13f"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+For any natural number $n$, an edge family is any finite set of ordered pairs whose two entries are natural numbers less than $n$. The pairs may have equal entries and may include both orders of the same two indices. At $n=0$ the empty edge family is the only one.
+
+For any natural number $n$, the possible-edge set consists of all ordered pairs $(i,j)$ of natural numbers with $i<j<n$. It is empty for $n=0$ and $n=1$.
+
+For any natural number $n$, any finite set $E$ of ordered pairs of indices less than $n$, and any natural number $k$, the coefficient of order $k$ is the number of $k$-element subsets $S$ of the natural numbers less than $n$ such that for every $(i,j)\in E$ the two endpoints do not both belong to $S$. A pair $(i,i)$ therefore excludes any subset containing $i$. The coefficient is one at $k=0$ and zero for $k>n$.
+
+For any natural number $n$ and finite set $E$ of ordered pairs of indices less than $n$, the complex independence polynomial is $\sum_{k=0}^n a_k z^k$, where $a_k$ is the number of $k$-element subsets of the indices less than $n$ that contain both endpoints of no pair in $E$, viewed as a complex number. Its constant coefficient is one. At $n=0$ the polynomial is the constant one.
+
+For any natural number $n$ and finite set $E$ of ordered pairs of indices less than $n$, the positive-real-part root property holds exactly when there exists a complex number $z$ with $`\mathop{\mathrm{Re}}(z)>0`$ such that $\sum_{k=0}^n a_k z^k=0$, where $a_k$ counts the $k$-element subsets of the indices less than $n$ containing both endpoints of no pair in $E$. The constant polynomial at $n=0$ has no such root.
+
+For any natural number $n$ and finite set $E$ of ordered pairs of indices less than $n$, let $a_k$ count the $k$-element subsets of the indices less than $n$ that contain both endpoints of no pair in $E$. The failure-of-log-concavity property holds exactly when there exists a natural number $k$ with $0<k<n$ such that $a_k^2<a_{k-1}a_{k+1}$. For $n=0$ or $n=1$ there is no eligible index.
+
+For any natural number $n$, real number $p$, and predicate $Q$ on finite sets of ordered pairs of indices less than $n$, let $D$ consist of the pairs $(i,j)$ of natural numbers with $i<j<n$. The event probability is the real sum of $p^{|E|}(1-p)^{|D|-|E|}$ over all subsets $E$ of $D$ satisfying $Q(E)$. The exponents are natural numbers and $|D|-|E|$ is nonnegative for every summand. The formula accepts all real $p$, with a zeroth power equal to one even at a zero base. For $n=0$ or $n=1$ the only possible summand comes from the empty set and has weight one if it satisfies $Q$.

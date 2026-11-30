@@ -1,0 +1,5 @@
+For triangle-free graphs, the expected fraction occupied by a hard-core independent set is bounded below by a function of average degree and fugacity. The pointwise bound handles average degree two by its continuous value. A second theorem states the uniform asymptotic lower bound as the product of fugacity and degree grows.
+
+Ewan Davies, Matthew Jenssen, Will Perkins and Barnaby Roberts developed the hard-core occupancy method. Pjotr Buys, Jan van den Heuvel and Ross J. Kang posed these conjectures. The Solved Conjectures proofs are recorded with credit to Cinna Davis and the WadeDavis and Codex review.
+
+[Original source](https://arxiv.org/pdf/2503.10002v2#page=10) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/buys-van-den-heuvel-kang-occupancy/POINTWISE.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/buys-van-den-heuvel-kang-occupancy/REVIEW.md)

@@ -1,0 +1,59 @@
+{
+  "name": "Erdős–Galvin–Hajnal rainbow stars have sharp girth four",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeRainbowStarGirth.four_cycle_required",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeRainbowStarGirth",
+      "title": "Erdős–Galvin–Hajnal rainbow stars have sharp girth four — definitions",
+      "file": "Definitions/Def_Prove2MeRainbowStarGirth.lean",
+      "natural_language_statement": "A rainbow-star labeling forces one vertex in every vertex coloring to have a same-color neighbor on each label. The cycle predicate disallows a simple cycle with the specified length. Labels on unordered nonedges are immaterial.",
+      "source": "Erdős, Galvin and Hajnal, On set systems having large chromatic number and not containing prescribed subsystems (1975), Definition 6.3 and Problem 7, p. 466, https://users.renyi.hu/~p_erdos/1975-24.pdf#page=42",
+      "tags": [
+        "graph-theory",
+        "infinite-combinatorics",
+        "graph-coloring"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "545fd9bef837e37a73a2ed339d9791439af16d090465a6aaecf2bb9cee836bb3"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeRainbowStarGirth.four_cycle_required",
+      "title": "Two colors prevent a rainbow star in every C₄-free countable graph",
+      "file": "missions/rainbow-star-girth-obstruction/goal.lean",
+      "natural_language_statement": "For every countable simple graph with no four-cycle and every labeling of its edges by natural numbers, there is a two-coloring in which every vertex misses at least one incident label among neighbors of its own color. [Original source](https://users.renyi.hu/~p_erdos/1975-24.pdf#page=42) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-galvin-hajnal-rainbow-star-girth/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-galvin-hajnal-rainbow-star-girth/REVIEW.md)",
+      "source": "Erdős, Galvin and Hajnal, On set systems having large chromatic number and not containing prescribed subsystems (1975), Definition 6.3 and Problem 7, p. 466, https://users.renyi.hu/~p_erdos/1975-24.pdf#page=42",
+      "tags": [
+        "graph-theory",
+        "infinite-combinatorics",
+        "graph-coloring"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "53901d027c569012a94b80e4c5979696e83e9c7080b2b1aeeb081f1b002ef889"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeRainbowStarGirth.triangle_free_without_infinite_biclique",
+      "title": "Sharp triangle-free witness without an infinite biclique",
+      "file": "missions/rainbow-star-girth-obstruction/triangle-free-without-infinite-biclique.lean",
+      "natural_language_statement": "There exists a countable triangle-free labeled graph in which every finite vertex coloring has a vertex with same-color neighbors on every natural-number label, and which contains no complete bipartite subgraph with two countably infinite parts. [Original source](https://users.renyi.hu/~p_erdos/1975-24.pdf#page=42) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-galvin-hajnal-rainbow-star-girth/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-galvin-hajnal-rainbow-star-girth/REVIEW.md)",
+      "source": "Erdős, Galvin and Hajnal, On set systems having large chromatic number and not containing prescribed subsystems (1975), Definition 6.3 and Problem 7, p. 466, https://users.renyi.hu/~p_erdos/1975-24.pdf#page=42",
+      "tags": [
+        "graph-theory",
+        "infinite-combinatorics",
+        "graph-coloring"
+      ],
+      "readback": "triangle-free-without-infinite-biclique-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "e7bd5de8349c5a14ad8c78e8d9ac0a338aa6a5b039f39b38fe5dc95002f2ee37"
+    }
+  ]
+}

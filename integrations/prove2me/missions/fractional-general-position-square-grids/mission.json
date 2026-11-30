@@ -1,0 +1,43 @@
+{
+  "name": "Exact fractional general position numbers of square grids",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeFractionalGrid.exact_fractional_value",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeFractionalGrid",
+      "title": "Exact fractional general position numbers of square grids — definitions",
+      "file": "Definitions/Def_Prove2MeFractionalGrid.lean",
+      "natural_language_statement": "The grid joins vertices whose coordinatewise integer distance sum is one. The value is the supremum of total nonnegative vertex weight over assignments having weight sum at most two along every walk of length equal to the taxicab distance of its endpoints. The checkerboard value is the stated rational function of n and the cutoff.",
+      "source": "General position survey, arXiv:2501.19385v5, Theorem 5.37 and Conjecture 5.38, https://arxiv.org/html/2501.19385v5#S5.SS4",
+      "tags": [
+        "graph-theory",
+        "linear-programming",
+        "grids"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "79c3357bd80dacc613c9919352399aae941ecdfdfda4d656d625b48699466a37"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeFractionalGrid.exact_fractional_value",
+      "title": "Exact square-grid value with the source parity thresholds",
+      "file": "missions/fractional-general-position-square-grids/goal.lean",
+      "natural_language_statement": "At each even n ≥ 4, the fractional general position number equals the maximum of 2(n²−2t(t+1))/(2n−2t−1) over integer t from zero to n/2 inclusive. At each odd n ≥ 3 it equals the maximum of the two checkerboard values with corner cutoff s = t and t+1, where t = n−1−floor(sqrt((n²−1)/2)). [Original source](https://arxiv.org/html/2501.19385v5#S5.SS4) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/fractional-general-position-square-grids/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/fractional-general-position-square-grids/AUDIT.md)",
+      "source": "General position survey, arXiv:2501.19385v5, Theorem 5.37 and Conjecture 5.38, https://arxiv.org/html/2501.19385v5#S5.SS4",
+      "tags": [
+        "graph-theory",
+        "linear-programming",
+        "grids"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "eb9a41e58f9b0c97a58aa395b4531fe9e19621f8009e51e6be67dfc49ebcafe7"
+    }
+  ]
+}

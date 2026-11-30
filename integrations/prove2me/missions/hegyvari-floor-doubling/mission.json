@@ -1,0 +1,59 @@
+{
+  "name": "Hegyvári’s strong completeness conjecture for two floor-doubling rays",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeFloorDoubling.strong_completeness",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeFloorDoubling",
+      "title": "Hegyvári’s strong completeness conjecture for two floor-doubling rays — definitions",
+      "file": "Definitions/Def_Prove2MeFloorDoubling.lean",
+      "natural_language_statement": "A dyadic number is an integer divided by a nonnegative integer power of two. The two rays form a set of the positive floor values. Strong completeness means that after deleting any finite set, every sufficiently large natural number is a sum of distinct surviving values.",
+      "source": "Steve Fan, Strongly Complete sets and a conjecture of Erdős, arXiv:2607.14071v6, introduction and Remark 4.2, https://arxiv.org/html/2607.14071v6#S1",
+      "tags": [
+        "number-theory",
+        "additive-combinatorics",
+        "subset-sums"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "7be0328bbf010da8cb8d7fe799488fd3a6c1082b552f124891b787b5f93ea6da"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeFloorDoubling.strong_completeness",
+      "title": "Strong completeness for two floor-doubling rays",
+      "file": "missions/hegyvari-floor-doubling/goal.lean",
+      "natural_language_statement": "If α and β are positive reals, α/β is not an integer power of two, and α and β are not both dyadic, their positive floor-doubling values form a strongly complete set. [Original source](https://arxiv.org/html/2607.14071v6#S1) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/hegyvari-floor-doubling/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/hegyvari-floor-doubling/AUDIT.md)",
+      "source": "Steve Fan, Strongly Complete sets and a conjecture of Erdős, arXiv:2607.14071v6, introduction and Remark 4.2, https://arxiv.org/html/2607.14071v6#S1",
+      "tags": [
+        "number-theory",
+        "additive-combinatorics",
+        "subset-sums"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "51da73baa27b37275fdc8eb9a7a2ed7feeb28d45fd5040db7a25c01597754576"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeFloorDoubling.rational_ratio",
+      "title": "Strong completeness on every eligible rational-ratio line",
+      "file": "missions/hegyvari-floor-doubling/rational-ratio.lean",
+      "natural_language_statement": "For positive α and β with rational ratio other than an integer power of two and with at least one nondyadic parameter, their positive floor-doubling values remain complete after every finite deletion. [Original source](https://arxiv.org/html/2607.14071v6#S1) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/hegyvari-floor-doubling/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/hegyvari-floor-doubling/AUDIT.md)",
+      "source": "Steve Fan, Strongly Complete sets and a conjecture of Erdős, arXiv:2607.14071v6, introduction and Remark 4.2, https://arxiv.org/html/2607.14071v6#S1",
+      "tags": [
+        "number-theory",
+        "additive-combinatorics",
+        "subset-sums"
+      ],
+      "readback": "rational-ratio-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "795177a6e0cb5ccfff98663af8b67e36b0da9c36aed27d712b2bd67eda7901f2"
+    }
+  ]
+}

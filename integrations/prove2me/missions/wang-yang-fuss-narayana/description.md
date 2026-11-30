@@ -1,0 +1,5 @@
+The four ordinary and row-reversed type A and B Fuss–Narayana triangles have all finite minors nonnegative. The two corresponding squares have all finite minors positive. All six assertions hold for every integer Fuss parameter at least two. This mission is a completed-proof example.
+
+Yi Wang and Arthur L. B. Yang posed Conjecture 4.1. Cinna Davis and GPT-6.2 Astra developed the written proof. Adam Benazouz contributed the complete Lean formalization.
+
+[Original source](https://cfc.nankai.edu.cn/_upload/article/files/ca/07/264e89bc4d9bb418a6d91d482b90/ef62459f-bec2-470d-8199-b57a790de20a.pdf) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/wang-yang-fuss-narayana/proof.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/wang-yang-fuss-narayana/README.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/lean/Conjectures/WangYangFussNarayana.lean)

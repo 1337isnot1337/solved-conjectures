@@ -1,0 +1,59 @@
+{
+  "name": "Pula–Song–Wanless permanent-minimizer threshold and equality",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "linear-algebra"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MePermanentFace.threshold_unique_minimizer",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MePermanentFace",
+      "title": "Pula–Song–Wanless permanent-minimizer threshold and equality — definitions",
+      "file": "Definitions/Def_Prove2MePermanentFace.lean",
+      "natural_language_statement": "The face consists of doubly stochastic matrices with zero entries at off-diagonal positions of the top-left n-by-n block. The candidate minimizer uses (n−m)/n on that diagonal, 1/n on both rectangular off-diagonal blocks, and zero on the bottom-right m-by-m block.",
+      "source": "Pula–Song–Wanless, Minimum permanents on two faces of the polytope of doubly stochastic matrices, Conjecture 2.1, https://cs.du.edu/~mathfiles/preprints/nsm-math-preprint-1022.pdf",
+      "tags": [
+        "linear-algebra",
+        "permanents",
+        "optimization"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "dbad34734353a1622697fabc15aba0ca4d32eab0d995b1e5b0b6fc6c78b9d9f7"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MePermanentFace.threshold_unique_minimizer",
+      "title": "Unique permanent minimizer at and above the threshold",
+      "file": "missions/pula-song-wanless-permanent-threshold/goal.lean",
+      "natural_language_statement": "For positive m and n > 1 with n ≥ m + √m, the displayed block matrix lies on the doubly stochastic face with top-left diagonal support and all other positions allowed. It uniquely minimizes the permanent there and has the stated factorial permanent. [Original source](https://cs.du.edu/~mathfiles/preprints/nsm-math-preprint-1022.pdf) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/pula-song-wanless/proof.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/pula-song-wanless/review-sign-matrices.md)",
+      "source": "Pula–Song–Wanless, Minimum permanents on two faces of the polytope of doubly stochastic matrices, Conjecture 2.1, https://cs.du.edu/~mathfiles/preprints/nsm-math-preprint-1022.pdf",
+      "tags": [
+        "linear-algebra",
+        "permanents",
+        "optimization"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "d200e7a2e47d08cd45ff7d05eb5f33c83cad93b449906ede8b48d5bd1f0d6231"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MePermanentFace.cohesive_below_threshold",
+      "title": "Full-support minimizer below the threshold",
+      "file": "missions/pula-song-wanless-permanent-threshold/cohesive-below-threshold.lean",
+      "natural_language_statement": "For positive m and n > 1 with n < m + √m, there is a minimizing doubly stochastic matrix on the specified face that is strictly positive at every supported position. [Original source](https://cs.du.edu/~mathfiles/preprints/nsm-math-preprint-1022.pdf) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/pula-song-wanless/proof.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/pula-song-wanless/review-sign-matrices.md)",
+      "source": "Pula–Song–Wanless, Minimum permanents on two faces of the polytope of doubly stochastic matrices, Conjecture 2.1, https://cs.du.edu/~mathfiles/preprints/nsm-math-preprint-1022.pdf",
+      "tags": [
+        "linear-algebra",
+        "permanents",
+        "optimization"
+      ],
+      "readback": "cohesive-below-threshold-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "8987052a4b949442a42c2c6418c9c45d22e27c60a6fdd2b151b5d92c3e0a565a"
+    }
+  ]
+}

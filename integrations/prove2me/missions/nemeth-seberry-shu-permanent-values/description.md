@@ -1,0 +1,5 @@
+The number of distinct permanent values of binary circulants of prime order p grows faster than p. The written quadratic refinement gives a uniform lower bound of order p². Existing Lean work covers spectral, congruence and counting reductions, with the analytic separation still to formalize.
+
+Németh, Seberry and Shu posed the conjecture. The Solved Conjectures proof applies the permanent asymptotic in Divoux and Wang. See the formalization record for the checked components and the independent confirmation linked by the result.
+
+[Original source](https://documents.uow.edu.au/~jennie/WEBPDF/071_1979.pdf) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/docs/nss/quadratic-refinement.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/docs/nemeth-seberry-shu-status-search.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/nemeth-seberry-shu/FORMALIZATION.md)

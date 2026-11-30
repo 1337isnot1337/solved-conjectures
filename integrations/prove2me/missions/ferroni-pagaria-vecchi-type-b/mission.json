@@ -1,0 +1,43 @@
+{
+  "name": "Ferroni–Pagaria–Vecchi type B real-rootedness and interlacing",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeTypeB.negative_simple_roots",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeTypeB",
+      "title": "Ferroni–Pagaria–Vecchi type B real-rootedness and interlacing — definitions",
+      "file": "Definitions/Def_Prove2MeTypeB.lean",
+      "natural_language_statement": "The type A polynomials start with 1 at indices zero and one and follow the first quadratic recurrence of Theorem 4.10. The type B polynomials start with 1 at index zero and follow the two-sum recurrence of Theorem 4.11, including the power-of-two factor in the mixed term.",
+      "source": "Ferroni–Pagaria–Vecchi, arXiv:2603.01956v3, Conjecture 4.13 and Theorems 4.10–4.11, https://arxiv.org/html/2603.01956v3#S4.SS4",
+      "tags": [
+        "combinatorics",
+        "real-rootedness",
+        "algebraic-geometry"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "311c28831f3d05f22192cbcf406a9d11d650568543050a4fb8903b0a599de319"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeTypeB.negative_simple_roots",
+      "title": "Negative simple roots and strict consecutive-rank interlacing",
+      "file": "missions/ferroni-pagaria-vecchi-type-b/goal.lean",
+      "natural_language_statement": "There is a list of rank minus one strictly increasing negative real roots at every positive rank. They factor the type B polynomial with its nonzero leading coefficient. For every pair of consecutive ranks, each root at the lower rank lies strictly between the corresponding consecutive roots at the higher rank. [Original source](https://arxiv.org/html/2603.01956v3#S4.SS4) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/ferroni-pagaria-vecchi-type-b/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/ferroni-pagaria-vecchi-type-b/AUDIT.md)",
+      "source": "Ferroni–Pagaria–Vecchi, arXiv:2603.01956v3, Conjecture 4.13 and Theorems 4.10–4.11, https://arxiv.org/html/2603.01956v3#S4.SS4",
+      "tags": [
+        "combinatorics",
+        "real-rootedness",
+        "algebraic-geometry"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "15fdf8c98e1de97de56ef998d59569e1baa46d8163837e5b30e34006d1011786"
+    }
+  ]
+}

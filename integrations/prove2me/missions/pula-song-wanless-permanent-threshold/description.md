@@ -1,0 +1,5 @@
+Above and at the threshold n ≥ m + √m, a doubly stochastic face has a unique permanent minimizer, which vanishes on its bottom-right block. Below the threshold some minimizer is positive at every allowed entry. The source also discusses barycentricity. The first mission item covers the previously missing threshold direction and equality case.
+
+Pula, Song and Wanless posed Conjecture 2.1. The source and priority audit credits the previously known cohesive direction, small cases and prior non-barycentricity progress. The Solved Conjectures proof establishes the remaining all-parameter unique-minimizer statement.
+
+[Original source](https://cs.du.edu/~mathfiles/preprints/nsm-math-preprint-1022.pdf) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/pula-song-wanless/proof.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/pula-song-wanless/review-sign-matrices.md)

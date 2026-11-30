@@ -1,0 +1,1 @@
+For any type E in any universe and any natural number n, a finite cluster is a nonempty finite subset A of E with at most n elements. At n = 0 there are no clusters. If E is empty, there are no clusters for any n.

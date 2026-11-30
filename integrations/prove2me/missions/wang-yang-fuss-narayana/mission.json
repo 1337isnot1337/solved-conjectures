@@ -1,0 +1,43 @@
+{
+  "name": "Wang–Yang total positivity of the Fuss–Narayana arrays",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeFussNarayana.fuss_narayana_conjecture",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeFussNarayana",
+      "title": "Wang–Yang total positivity of the Fuss–Narayana arrays — definitions",
+      "file": "Definitions/Def_Prove2MeFussNarayana.lean",
+      "natural_language_statement": "The source binomial formulas define A and B, with zero above the triangle. Reversal takes column n−k within row n. The squares take row n+k and column k. Strict total positivity means every finite minor with strictly increasing row and column selectors has positive determinant.",
+      "source": "Yi Wang and Arthur L. B. Yang, Total positivity of Narayana matrices, Conjecture 4.1, Discrete Mathematics 341 (2018), https://cfc.nankai.edu.cn/_upload/article/files/ca/07/264e89bc4d9bb418a6d91d482b90/ef62459f-bec2-470d-8199-b57a790de20a.pdf",
+      "tags": [
+        "combinatorics",
+        "total-positivity",
+        "linear-algebra"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "7b54e0badd8ed55c4173ec27097418e136b6c59b6da352aab996f2fcc1434429"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeFussNarayana.fuss_narayana_conjecture",
+      "title": "Four totally nonnegative triangles and two strictly totally positive squares",
+      "file": "missions/wang-yang-fuss-narayana/goal.lean",
+      "natural_language_statement": "For every integer m ≥ 2, the A and B Fuss–Narayana triangles and their row reversals are totally nonnegative, and the two arrays with row index shifted by the column index are strictly totally positive. [Original source](https://cfc.nankai.edu.cn/_upload/article/files/ca/07/264e89bc4d9bb418a6d91d482b90/ef62459f-bec2-470d-8199-b57a790de20a.pdf) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/wang-yang-fuss-narayana/proof.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/wang-yang-fuss-narayana/README.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/lean/Conjectures/WangYangFussNarayana.lean)",
+      "source": "Yi Wang and Arthur L. B. Yang, Total positivity of Narayana matrices, Conjecture 4.1, Discrete Mathematics 341 (2018), https://cfc.nankai.edu.cn/_upload/article/files/ca/07/264e89bc4d9bb418a6d91d482b90/ef62459f-bec2-470d-8199-b57a790de20a.pdf",
+      "tags": [
+        "combinatorics",
+        "total-positivity",
+        "linear-algebra"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "e3be3722bde6d31270402be82b412e3f1ebb047e4a447b16ad81f9eb904550ed"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Németh–Seberry–Shu distinct permanent values of binary circulants",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "linear-algebra"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeCirculantPermanents.quadratically_many_values",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeCirculantPermanents",
+      "title": "Németh–Seberry–Shu distinct permanent values of binary circulants — definitions",
+      "file": "Definitions/Def_Prove2MeCirculantPermanents.lean",
+      "natural_language_statement": "For a support of residues modulo p, put a one in row i and column j precisely when j−i lies in the support and a zero otherwise. Take the finite image of all supports under the permanent of their matrices.",
+      "source": "Németh, Seberry and Shu (1979), p. 181, conjectured O(p) distinct permanent values at prime order, https://documents.uow.edu.au/~jennie/WEBPDF/071_1979.pdf",
+      "tags": [
+        "linear-algebra",
+        "permanents",
+        "number-theory"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "08a814fc6820f985224cef74f589fb08ce88b25da24f0a0a33f479ecadbd9ce8"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeCirculantPermanents.quadratically_many_values",
+      "title": "Quadratic lower bound on distinct permanent values",
+      "file": "missions/nemeth-seberry-shu-permanent-values/goal.lean",
+      "natural_language_statement": "There is a positive real c and a natural threshold P₀ such that for every prime p ≥ P₀, the number of distinct permanent values of binary circulants of order p is at least c p². [Original source](https://documents.uow.edu.au/~jennie/WEBPDF/071_1979.pdf) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/docs/nss/quadratic-refinement.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/docs/nemeth-seberry-shu-status-search.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/nemeth-seberry-shu/FORMALIZATION.md)",
+      "source": "Németh, Seberry and Shu (1979), p. 181, conjectured O(p) distinct permanent values at prime order, https://documents.uow.edu.au/~jennie/WEBPDF/071_1979.pdf",
+      "tags": [
+        "linear-algebra",
+        "permanents",
+        "number-theory"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "c6b72a8ebb128e0bee563ba23a057135aed0c98600e77447bc0857530c55aa67"
+    }
+  ]
+}

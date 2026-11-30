@@ -1,0 +1,7 @@
+For any natural number $n$ and real square matrix $A$ with rows and columns indexed by the natural numbers less than $n$, $A$ is doubly stochastic exactly when every entry is nonnegative, each row sums to one, and each column sums to one. All three conditions are vacuous for the unique matrix of size zero.
+
+For natural numbers $n$ and $k$, the index type consists of all $k$-element subsets of the natural numbers less than $n$. It consists of the empty subset alone when $k=0$ and has no members when $k>n$.
+
+For any natural number $n$, real $n$-by-$`n`$ matrix $A$ indexed by the natural numbers less than $n$, and natural number $k$, the sum of the order-$`k`$ subpermanents is obtained by independently choosing a $k$-element row subset $S$ and a $k$-element column subset $T$, taking the permanent of the submatrix of $A$ with those rows and columns in increasing index order, and summing the result over all such pairs $(S,T)$. For $k=0$ the sum is one, the permanent of the empty matrix. For $k>n$ it is zero, the sum over no pairs.
+
+For any natural number $n$ and real $n$-by-$`n`$ matrix $A$ indexed by the natural numbers less than $n$, the negative transform is the real matrix of the same size whose entry at every row $i$ and column $j$ is $(1-A_{ij})/(n-1)$, with subtraction in the denominator taken in the reals. At $n=1$ the denominator is zero and real division by zero gives a zero entry. At $n=0$ there are no entries.

@@ -1,0 +1,5 @@
+For any natural number n and any real array w indexed by ordered pairs from 0 through n − 1, the complement has diagonal entries 0 and entries 1 − w(i,j) at every pair of distinct indices i,j. At n = 0 the array is empty.
+
+For any natural number n and any real array w indexed by ordered pairs from 0 through n − 1, its algebraic connectivity is the real infimum of the values `½ Σᵢ Σⱼ w(i,j)(uᵢ − uⱼ)²`, with the two sums taken over all ordered pairs of indices. The infimum ranges over real vectors u indexed from 0 through n − 1 such that `Σᵢ uᵢ = 0` and `Σᵢ uᵢ² = 1`. At n = 0 or n = 1 the set of such values is empty, which has infimum 0 under the real-number convention used here.
+
+For any natural number n and any real array w indexed by ordered pairs from 0 through n − 1, the predicate holds exactly when there exist distinct indices i,j with `0 < w(i,j) < 1` such that for every index k distinct from both i and j, `w(i,k) = 0` and `w(j,k) = 1`. For n = 2 the condition on other indices is vacuous. For n below 2 there can be no distinct witnesses.

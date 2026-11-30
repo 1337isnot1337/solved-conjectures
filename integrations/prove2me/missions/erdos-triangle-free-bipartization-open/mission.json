@@ -1,0 +1,43 @@
+{
+  "name": "Erdős Problem 23 on bipartization of triangle-free graphs",
+  "mission_type": "OpenProblem",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeTriangleFreeCut.triangle_free_bipartization",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeTriangleFreeCut",
+      "title": "Erdős Problem 23 on bipartization of triangle-free graphs — definitions",
+      "file": "Definitions/Def_Prove2MeTriangleFreeCut.lean",
+      "natural_language_statement": "Count ordered adjacent pairs whose endpoints have the same Boolean color. Each undirected monochromatic edge contributes twice.",
+      "source": "Erdős, triangle-free bipartization conjecture, Erdős Problems #23, https://www.erdosproblems.com/23",
+      "tags": [
+        "graph-theory",
+        "erdos-problems",
+        "max-cut"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "a7f9cedfad894d958aaf6a1f268d2393630e89243d43031ace7db9bcbb992465"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeTriangleFreeCut.triangle_free_bipartization",
+      "title": "The one-twenty-fifth cut bound for every finite triangle-free graph",
+      "file": "missions/erdos-triangle-free-bipartization-open/goal.lean",
+      "natural_language_statement": "Each finite triangle-free simple graph on n vertices has a two-coloring for which at most n²/25 unordered edges have endpoints of the same color. [Original source](https://www.erdosproblems.com/23) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-23-vega/README.md)",
+      "source": "Erdős, triangle-free bipartization conjecture, Erdős Problems #23, https://www.erdosproblems.com/23",
+      "tags": [
+        "graph-theory",
+        "erdos-problems",
+        "max-cut"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "94e72290f6357da5b80f156397488a21cc626878d2b0ec790b219d17fa756eac"
+    }
+  ]
+}

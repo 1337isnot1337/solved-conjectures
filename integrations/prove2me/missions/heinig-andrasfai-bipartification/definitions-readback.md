@@ -1,0 +1,3 @@
+For any natural number $k$, put $L=\max(0,3k-1)$. For any ordered pair of indices $a,b$ taken from the natural numbers less than $L$, the template adjacency predicate holds exactly when the remainder $d=\max(0,b+L-a)\bmod L$ satisfies $k\le d\le \max(0,2k-1)$. At $k=0$ the index set is empty, so there is no pair of arguments.
+
+For any vertex type $V$ equipped with a finite enumeration, a simple graph $G$ on $V$, a real weight function $w$ on $V$, and a Boolean-valued function $c$ on $V$, the monochromatic weight is half the sum over all ordered pairs $(u,v)\in V\times V$, with summand $w(u)w(v)$ when $u$ and $v$ are adjacent in $G$ and $c(u)=c(v)$, and summand zero otherwise. The weights may have either sign or be zero. For empty $V$ the value is zero.

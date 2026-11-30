@@ -1,0 +1,43 @@
+{
+  "name": "Dall’Ara–Dumitrescu disjoint cube covering in every dimension",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "discrete-geometry"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeCubeCovering.strict_cube_covering",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeCubeCovering",
+      "title": "Dall’Ara–Dumitrescu disjoint cube covering in every dimension — definitions",
+      "file": "Definitions/Def_Prove2MeCubeCovering.lean",
+      "natural_language_statement": "A closed cube with corner a and side s is the coordinatewise interval between a and the point obtained by adding s to every coordinate.",
+      "source": "Dall’Ara–Dumitrescu, arXiv:2604.17509v3, §7.2(6); survey Theorem 5.1 gives Ajtai’s planar input, https://arxiv.org/pdf/2604.17509v3",
+      "tags": [
+        "discrete-geometry",
+        "covering",
+        "measure-theory"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "5177ced184547cd3bb7763d500e9f4be3066d7a168856fea56da104f93d52581"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeCubeCovering.strict_cube_covering",
+      "title": "An explicit deficit below the fraction two to the negative dimension",
+      "file": "missions/dallara-dumitrescu-cube-covering/goal.lean",
+      "natural_language_statement": "For every d ≥ 3 there exists a nonempty finite family of positive-side closed coordinate cubes in real d-space with positive finite union volume. For every subfamily of pairwise disjoint cubes, its union volume is at most the full union volume times 1/2^d − (1/1088)(2/7)^(d−2). [Original source](https://arxiv.org/pdf/2604.17509v3) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/dallara-dumitrescu-cube-covering/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/dallara-dumitrescu-cube-covering/REVIEW.md)",
+      "source": "Dall’Ara–Dumitrescu, arXiv:2604.17509v3, §7.2(6); survey Theorem 5.1 gives Ajtai’s planar input, https://arxiv.org/pdf/2604.17509v3",
+      "tags": [
+        "discrete-geometry",
+        "covering",
+        "measure-theory"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "1f9e457192467f6c9e7ddc8d3acd840e3de3a3a438451bb6f10f9f8b7db8eba4"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "name": "Féray’s conjugate-power word mixes to a uniform permutation",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "probability"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeConjugatePower.total_variation_mixing",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeConjugatePower",
+      "title": "Féray’s conjugate-power word mixes to a uniform permutation — definitions",
+      "file": "Definitions/Def_Prove2MeConjugatePower.lean",
+      "natural_language_statement": "The word is the ordered product σ τ σ² τ². Its finite probability mass at a permutation counts the ordered pairs yielding that permutation, divided by the squared group size. Total variation is half the sum of the absolute deviations from uniform mass. Cycle lengths count every label in the orbit, including fixed points. Rank the cycle lengths with multiplicity and pad with zeros. The comparison law ranks stick lengths from independent uniform fractions of the remaining stick.",
+      "source": "Valentin Féray, Words in random permutations, Oberwolfach Report 2/2026, Problem 5, pp. 146–147, https://ems.press/content/serial-article-files/53596?nt=1#page=66",
+      "tags": [
+        "probability",
+        "permutations",
+        "word-measures"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "568b6c6a4c8021e43031d7bbf2be4b5257529c450bf4d3163d730db82f945484"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeConjugatePower.total_variation_mixing",
+      "title": "Total variation tends to zero for the specified word",
+      "file": "missions/feray-conjugate-power-mixing/goal.lean",
+      "natural_language_statement": "The total-variation distance between the law of σ τ σ² τ², with σ and τ independent uniform permutations on n letters, and the uniform law on the symmetric group tends to zero as n tends to infinity. [Original source](https://ems.press/content/serial-article-files/53596?nt=1#page=66) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/feray-conjugate-power-word/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/feray-conjugate-power-word/AUDIT.md)",
+      "source": "Valentin Féray, Words in random permutations, Oberwolfach Report 2/2026, Problem 5, pp. 146–147, https://ems.press/content/serial-article-files/53596?nt=1#page=66",
+      "tags": [
+        "probability",
+        "permutations",
+        "word-measures"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "d8c58a053bac4ba42281246c9fdd623d3681310de28df4593c2e91a8cb2e4239"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeConjugatePower.sharp_rate",
+      "title": "Sharp leading term with an order n⁻² error",
+      "file": "missions/feray-conjugate-power-mixing/mixing-rate.lean",
+      "natural_language_statement": "There are a positive constant C and an integer N at least two such that for every n ≥ N the absolute difference between the total-variation distance and exp(−1)/(n−1) is at most C/n². [Sharp-rate proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/feray-conjugate-power-word/SHARP-RATE.md)",
+      "source": "Valentin Féray, Words in random permutations, Oberwolfach Report 2/2026, Problem 5, pp. 146–147, https://ems.press/content/serial-article-files/53596?nt=1#page=66 Sharp-rate strengthening from the linked repository proof.",
+      "tags": [
+        "probability",
+        "permutations",
+        "word-measures"
+      ],
+      "readback": "mixing-rate-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "f3f54719fe45021e0648cfac11bf7d6bc7f53ae5984770e8c27ccb5589e53e20"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeConjugatePower.marked_cycle_uniform",
+      "title": "Conjecture 1 — The normalized marked cycle converges to uniform",
+      "file": "missions/feray-conjugate-power-mixing/marked-cycle-uniform.lean",
+      "natural_language_statement": "The CDF of the length of the cycle containing the first label, divided by the number of letters, converges at every real x to the uniform [0,1] CDF. [Original source](https://ems.press/content/serial-article-files/53596?nt=1#page=66) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/feray-conjugate-power-word/PROOF.md)",
+      "source": "Valentin Féray, Words in random permutations, Oberwolfach Report 2/2026, Problem 5, pp. 146–147, https://ems.press/content/serial-article-files/53596?nt=1#page=66",
+      "tags": [
+        "probability",
+        "permutations",
+        "word-measures"
+      ],
+      "readback": "marked-cycle-uniform-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "d3311a9ab6e30de9451b60d424244421f673a42b4e8d441c7d8a5450d7bf9d68"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeConjugatePower.ranked_cycles_poisson_dirichlet",
+      "title": "Conjecture 2 — Ranked normalized cycles converge to PD(1)",
+      "file": "missions/feray-conjugate-power-mixing/ranked-cycles-poisson-dirichlet.lean",
+      "natural_language_statement": "For every bounded continuous real test function on countable real sequences with the product topology, its expectation on the descending, normalized and zero-padded cycle lengths converges to its expectation on the Poisson–Dirichlet(1) law. The latter is defined by ranking the stick masses obtained by independent uniform fractions of the remaining mass. [Original source](https://ems.press/content/serial-article-files/53596?nt=1#page=66) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/feray-conjugate-power-word/PROOF.md)",
+      "source": "Valentin Féray, Words in random permutations, Oberwolfach Report 2/2026, Problem 5, pp. 146–147, https://ems.press/content/serial-article-files/53596?nt=1#page=66",
+      "tags": [
+        "probability",
+        "permutations",
+        "word-measures"
+      ],
+      "readback": "ranked-cycles-poisson-dirichlet-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "d0c27146c38b77b80aea7305e1622a6fc1b3e24e7013917fce544b8bd52773ff"
+    }
+  ]
+}
