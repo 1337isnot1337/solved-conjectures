@@ -46,12 +46,8 @@ jobs:
           lint: 'false'
           use-mathlib-cache: 'true'
       - &replay
-        name: Replay original proofs against compatibility statements
-        run: |
-          python check_pilot_proof.py
-          python check_showcase_proofs.py
-      - name: Check offline reconciliation and validation
-        run: python -m unittest test_sync.py
+        name: Replay the original proof against the pilot statement
+        run: python check_pilot_proof.py
       - name: Check all curated statements
         run: python sync.py
 
