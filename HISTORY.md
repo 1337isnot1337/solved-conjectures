@@ -1,5 +1,9 @@
 # History
 
+## 29 November 2026 — Csordas–Vishnyakova conjecture scope
+
+The [result page](results/csordas-vishnyakova/) and [proof](results/csordas-vishnyakova/PROOF.md#4-scope-and-the-role-of-the-growth-assumption) now explain that Conjecture 3.6 omits the genus hypothesis on purpose. The paper removes that hypothesis for the generalized real and complex Laguerre inequalities and conjectures the same for Cardon’s criterion. The counterexample shows that the extension fails for p(z)=z⁴+z²+1, while the paper’s Theorem 2.3 already covers p(z)=1+z². The result, its rank and its verification status are unchanged.
+
 ## 28 November 2026 — Stanley reconstruction with one bare vertex
 
 A second reconstruction holds in arbitrary diameter. Exactly one nonleaf vertex may lack leaf neighbors, provided one integer of at least three divides every other nonleaf vertex’s number of leaf neighbors plus one. The proof recovers the rooted core from forests with zero or one singleton component. The general tree-isomorphism conjecture remains open. [Theorem](docs/research-results/stanley-tree-subdivisions/BARE-ROOT.md) · [Scope and review](docs/research-results/stanley-tree-subdivisions/BARE-ROOT-REVIEW.md).
