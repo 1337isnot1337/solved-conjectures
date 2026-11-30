@@ -1,5 +1,7 @@
 # Hegyvári’s conjecture
 
+**Related earlier work.** The irrational-ratio case taken as input below was proved earlier, with a Lean formalization, by Yingzhe Yu and Kani Chen in [Andrewyzzz/erdos354](https://github.com/Andrewyzzz/erdos354), a repository created on 12 September 2026, before Kohlmeyer and Kruer's paper. Wouter van Doorn's comments on the [erdosproblems.com forum](https://www.erdosproblems.com/forum/thread/354) prove plain completeness, not strong completeness, when $`\min(\alpha,\beta)<2`$ and $`\max(\alpha,\beta)<3`$, which includes some rational ratios. Strong completeness for the rational ratios treated here is in neither source.
+
 **Theorem.** Let `α,β>0`, suppose `α/β∉2^ℤ`, and suppose at least one of `α,β` is not a dyadic rational. The set of positive values
 `A={⌊2ⁿα⌋,⌊2ⁿβ⌋: n≥0}\setminus{0}`
 is strongly complete: for every finite set `F`, every sufficiently large integer is a sum of pairwise distinct elements of `A\setminus F`.

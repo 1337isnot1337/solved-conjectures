@@ -1,5 +1,9 @@
 # History
 
+## 29 November 2026 — Earlier related work credited on five results
+
+The [prior-resolution audit](docs/verification/prior-art-audit-20261129/README.md) found earlier partial work that five ranked entries did not yet credit. The rows stay in the Results table. The [Cyrusian–Kaplan](results/cyrusian-kaplan-ordinarization/) page now credits Akul Kumar's eventual-monotonicity theorem. The [Elizalde–Rivera–Zhuang](results/erz-big-descent-schur/) page credits Ryutaro Yonezu's length-three case. The [six-speed spectrum](results/six-speed-spectrum/) page credits Lee Marshall's Theorem B1. The [Hegyvári](results/hegyvari-floor-doubling/) page credits Yu and Chen's earlier irrational-ratio proof and Wouter van Doorn's completeness proposition. The [Lángi–Wang](results/langi-wang-convex-tiling/) page no longer calls the general Steinhaus problem open, since John Seamons answered it negatively.
+
 ## 29 November 2026 — Eight results unranked after confirmed earlier resolutions
 
 A [prior-resolution audit of all 198 ranked results](docs/verification/prior-art-audit-20261129/README.md) found earlier public resolutions of eight. Their rows are removed from the README Results table, and none counts as a new resolution. The result directories, proofs, checks and Lean files are kept as later derivations. Each proof now opens with a prior-work note linking the original source, and the entries are registered as unranked supplements.

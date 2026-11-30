@@ -1,5 +1,7 @@
 # Elizalde–Rivera–Zhuang conjecture (Conjecture 4.9)
 
+**Related earlier work.** Ryutaro Yonezu, *An Explicit Schur Expansion for Big-Descent Quasisymmetric Functions of 123-Avoiding Permutations*, Zenodo, created 8 November 2026, [doi:10.5281/zenodo.24053986](https://doi.org/10.5281/zenodo.24053986), proves the length-three case of Conjecture 4.9 with an explicit Schur expansion. Cite that preprint for that case. Longer increasing patterns and the refinement by exact longest increasing subsequence are not in it.
+
 The written proof covers the original symmetry and Schur-positivity assertion and gives a refinement by exact longest increasing subsequence length. [Independent mathematical review](AUDIT.md)
 
 ## Statement and provenance
