@@ -1,0 +1,31 @@
+# Discrete phase stability tolerates ambiguous chord offsets
+
+Partial result for [Erdős problem 657](https://www.erdosproblems.com/657), tracked in [issue #1182](https://github.com/1337isnot1337/solved-conjectures/issues/1182). It strengthens [finite phase stability](finite-phase-stability.md), replacing full chord-band separation by a bound on the number of ambiguous offsets.
+
+**Partial-law lemma.** Let S be a finite nonempty subset of a finite abelian group, and let B be a symmetric set of bad offsets. Suppose that for each offset d outside B the count of the two entries x+d and x−d lying in S is independent of x∈S. Count both entries if they coincide. If |S|>14|B|, then S is the union of at most two cosets of its period subgroup.
+
+Write P={t:S+t=S}. Call a difference h between two pins good if h is outside B. If such h is not in P, its two-neighbor count is one: it is positive by realization as a difference, and count two would make h a period. In particular, each h-orbit intersects S in runs of at most two points in the cyclic h-order. A full h-orbit is impossible, since any vertex of a full orbit would have count two.
+
+Take pins p,q with h=q−p good and not in P. Translate by −p and let f be the resulting indicator. For v outside B, equality of the two counts at p and q says
+~~~text
+f(v)+f(−v)=f(v+h)+f(h−v).
+~~~
+As in the [exact reflection argument](multiscale-phase-structure.md#a-compact-group-rigidity-lemma), the defect D(v)=f(v)−f(h−v) satisfies D(v+h)=D(v) whenever v is outside B. A run of D=+1 along the h-order has length at most two because it lies inside the occupied set. Its last position must be in B; otherwise the defect could not change on the next step. There are at most |B| such runs in the entire group, and hence at most 2|B| positive defect positions. Reflection interchanges positive and negative positions. Undoing the translation, reflection x↦p+q−x therefore changes at most 4|B| elements in symmetric difference.
+
+Suppose there are at least three distinct P-cosets in S. For three independent uniform draws p,q,r from S, the probability of distinct cosets is at least 2/9, since each class has the same size. The probability that any of the three differences lies in B is at most 3|B|/|S|, since at a fixed pin each bad offset identifies at most one other element. This is less than 2/9 under the stated hypothesis. Thus choose p,q,r in distinct period classes with all differences good. Composing the two approximate reflections for (p,q) and (p,r) implies that translation by q−r changes at most 8|B| elements of S, by the triangle inequality for symmetric difference. But q−r is good and not in P. Count one at each pin gives |S∩(S+(q−r))|=|S|/2, since the number of positive and negative steps is the same. Its symmetric difference therefore has size |S|, a contradiction.
+
+## Application with overlapping distance bands
+
+Suppose the geometric hypotheses of the [previous grid proposition](finite-phase-stability.md#application-holes-in-a-microscopic-angular-grid) hold except that the accuracy η only satisfies
+~~~text
+η K² = o(number of occupied slots).
+~~~
+Keep K→infinity, K=o(n), occupied slot count tending to infinity, and s=o(m_max), where m_max is the largest slot size and s=Δ−n+1. Then this sequence is still impossible. In particular if a fixed positive fraction of the K slots is occupied, accuracy o(1/K) suffices. This permits overlap of unboundedly many chord bands near the diameter.
+
+To prove the proposition, an unsigned offset whose two adjacent ideal chord gaps (or the sole one at an endpoint) exceed 4η has an exclusive band. Treat as bad both signs of every other unsigned offset. There are O(1+ηK²) bad signed offsets: for the ideal chords d_k=2 sin(πk/K), the adjacent gap at index k is bounded below by a constant times (K/2−k−1/2)/K², on the range k+1≤floor(K/2). This follows from the sine subtraction formula and the linear lower bound for sine on [0,π/2]; a gap at most 4η can only occur within O(1+ηK²) indices of the diameter. The folded offset zero is good eventually, as η=o(1/K).
+
+For each good offset d, its band contains distances precisely for pairs whose signed slot offset is ±d. At any pin, the mass of this band in the uniform pinned law is the corresponding folded count with occupancy weights. Zero is included as the common self label. The pinned law differences between any two pins are at most s/n in total variation, from the shared global palette. At offset zero this implies that all occupied slot weights are within s/n of the largest, so their slot sizes are within s of m_max. At other good offsets the pinned band count determines its unweighted two-neighbor count exactly: if one row has one occupied partner and the other has two, their weighted band masses differ by at least (m_max−2s)/n, a contradiction; a 0-versus-1 or 0-versus-2 difference is also impossible. When the two signs coincide (offset zero or the antipodal offset), just multiply the exclusive band mass by two; the counts there are 0 or 2 and the same conclusion holds. Thus the partial-law lemma applies, since the number of bad offsets is o(number of occupied slots).
+
+If the occupied set is a single coset, regrid to the occupied regular polygon and apply the [unbalanced cluster obstruction](unbalanced-cluster-rigidity.md). If it is two cosets not forming a single larger coset, pick the same two bulk cross-coset offsets approaching π/3 and 2π/3 in the [previous grid proposition](finite-phase-stability.md#application-holes-in-a-microscopic-angular-grid). All offsets in fixed bulk intervals are good eventually, as their gaps are bounded below by constants times 1/K. Each pin has a unique partner at either length band. The two partner directions are nonparallel uniformly, and s=o(m_max), so the previous comparison of exact pinned means at the largest cluster's diameter still gives the contradiction.
+
+**Remaining gap.** The result can only discard o(number of occupied slots) ambiguous offsets. It requires a fitted regular angular grid and individual slot sizes larger than the palette slack. It does not handle multislot ambiguity through a positive proportion of bulk offsets or the general circle limit. The [supporting checker](verify_partial_phase_stability.py) tests the exact count and reflection rules in finite cyclic groups.
