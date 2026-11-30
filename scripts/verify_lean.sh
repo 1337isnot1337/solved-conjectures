@@ -3706,10 +3706,32 @@ modules=(
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
-# Optional arguments select only the sequential prebuilds. The root build,
-# full axiom audit and full kernel replay below are always performed.
+# CI prebuild shards are checkpoints, not verification. Finalization always
+# checks the complete roots, axiom audit and kernel replay.
 prebuilds=("${modules[@]}")
-if (( $# > 0 )); then
+prebuild_only=false
+if [[ "${1:-}" == --prebuild-shard ]]; then
+  if (( $# != 3 )) || [[ ! "$2" =~ ^[0-9]{1,6}$ || ! "$3" =~ ^[0-9]{1,6}$ ]]; then
+    echo 'Usage: --prebuild-shard INDEX COUNT (zero-based)' >&2
+    exit 2
+  fi
+  index=$((10#$2))
+  count=$((10#$3))
+  if (( count < 1 || count > ${#modules[@]} || index >= count )); then
+    echo 'Invalid prebuild shard range' >&2
+    exit 2
+  fi
+  start=$(( ${#modules[@]} * index / count ))
+  end=$(( ${#modules[@]} * (index + 1) / count ))
+  prebuilds=("${modules[@]:start:end-start}")
+  prebuild_only=true
+elif [[ "${1:-}" == --finalize ]]; then
+  if (( $# != 1 )); then
+    echo '--finalize takes no arguments' >&2
+    exit 2
+  fi
+  prebuilds=()
+elif (( $# > 0 )); then
   prebuilds=("$@")
   for requested in "${prebuilds[@]}"; do
     found=false
@@ -3725,6 +3747,10 @@ fi
 for module in "${prebuilds[@]}"; do
   lake build "$module"
 done
+if [[ "$prebuild_only" == true ]]; then
+  echo 'Prebuild checkpoint complete; full verification is still required.'
+  exit 0
+fi
 lake build
 lake env lean -j1 -M12288 -DmaxRecDepth=65536 -DwarningAsError=true ProofAudit.lean
 # Stage exactly the accepted objects, then use the unchanged pinned checker
