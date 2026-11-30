@@ -1,5 +1,7 @@
 # Cyrusian–Kaplan’s ordinarization quasipolynomial question
 
+**Related earlier work.** Akul Kumar, *Monotonicity and Enumeration at Fixed Ordinarization Number*, Zenodo, created 22 November 2026, [doi:10.5281/zenodo.24430898](https://doi.org/10.5281/zenodo.24430898), proves eventual monotonicity in the genus at every fixed ordinarization number, two days before this result was posted. Cite that preprint for eventual monotonicity. The quasipolynomial valid at every positive genus is not in it.
+
 **Theorem.** For every fixed positive integer $r$, the number $n_{g,r}$ of numerical semigroups of genus $`g`$ and ordinarization number $r$ is a quasipolynomial of degree $2r$ on **all** positive integers $`g`$. Moreover, for every fixed $r$ one has $n_{g+1,r}>n_{g,r}$ for all sufficiently large $`g`$.
 
 The exact quasipolynomial assertion answers [Cyrusian–Kaplan, Remark 3.7](https://doi.org/10.1080/00927872.2026.2615092), after their eventual quasipolynomiality theorem. The monotonicity conclusion is only eventual at each fixed $r$; it does not settle the full Bras-Amorós monotonicity conjecture.

@@ -1,5 +1,7 @@
 # Elizalde–Rivera–Zhuang’s big-descent Schur-positivity conjecture
 
+**Related earlier work.** Ryutaro Yonezu, *An Explicit Schur Expansion for Big-Descent Quasisymmetric Functions of 123-Avoiding Permutations*, Zenodo, created 8 November 2026, [doi:10.5281/zenodo.24053986](https://doi.org/10.5281/zenodo.24053986), proves the length-three case of Conjecture 4.9 with an explicit Schur expansion. Cite that preprint for that case. Longer increasing patterns and the refinement by exact longest increasing subsequence are not in it.
+
 **Lean status:** none.
 
 For all $`n\ge0`$ and $`m\ge1`$, the big-descent fundamental quasisymmetric function of permutations avoiding the increasing pattern of length $`m`$ is symmetric and Schur-positive. The same holds when the length of the longest increasing subsequence is fixed exactly. This proves Conjecture 4.9 in *Counting Pattern-Avoiding Permutations by Big Descents*. [Original conjecture](https://arxiv.org/pdf/2408.15111#page=29) · [Journal article](https://doi.org/10.1007/s00026-026-00805-1)

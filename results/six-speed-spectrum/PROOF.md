@@ -1,5 +1,7 @@
 # The complete six-speed loneliness spectrum below one sixth
 
+**Related earlier work.** The lowest level of this classification was established earlier as Theorem B1 in Lee Marshall's [ai-math-results](https://github.com/LeeMarshall1113/ai-math-results/tree/a43cb0b9e0b6f762118b2acb8ee62cd31bdcbc89/results/lonely-runner-tight-6-7), released 29 October 2026: a six-speed set with loneliness at most 1/7 is a dilate of a permutation of the consecutive speeds. Cite that work for that level.
+
 For distinct positive integer speeds $`v_1,\ldots,v_6`$, put $`L(v)=\max_t\min_i\|tv_i\|`$, where $`\|x\|`$ is distance to the nearest integer. Call $v$ near-tight when $`L(v)<1/6`$. Divide the speeds by their gcd to obtain a primitive tuple.
 
 **Theorem.** The six-speed values strictly below $1/6$ are exactly

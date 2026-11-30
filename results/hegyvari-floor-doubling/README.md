@@ -1,5 +1,7 @@
 # Hegyvári’s conjecture
 
+**Related earlier work.** The irrational-ratio case taken as input below was proved earlier, with a Lean formalization, by Yingzhe Yu and Kani Chen in [Andrewyzzz/erdos354](https://github.com/Andrewyzzz/erdos354), a repository created on 12 September 2026, before Kohlmeyer and Kruer's paper. Wouter van Doorn's comments on the [erdosproblems.com forum](https://www.erdosproblems.com/forum/thread/354) prove plain completeness, not strong completeness, when $`\min(\alpha,\beta)<2`$ and $`\max(\alpha,\beta)<3`$, which includes some rational ratios. Strong completeness for the rational ratios treated here is in neither source.
+
 **Proved.** Proves strong completeness of the two-ray set across the remaining rational ratios that are not powers of two, with exact strong-completeness obstructions.
 
 - [Complete proof](PROOF.md)

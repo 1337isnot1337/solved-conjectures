@@ -2,6 +2,8 @@
 
 [Collection](../../README.md) · [Catalogue](../../CONTENTS.md) · [Verification](../../docs/verification.md) · [Lean status](../../docs/lean-status.md)
 
+**Related earlier work.** The lowest level of this classification was established earlier as Theorem B1 in Lee Marshall's [ai-math-results](https://github.com/LeeMarshall1113/ai-math-results/tree/a43cb0b9e0b6f762118b2acb8ee62cd31bdcbc89/results/lonely-runner-tight-6-7), released 29 October 2026: a six-speed set with loneliness at most 1/7 is a dilate of a permutation of the consecutive speeds. Cite that work for that level.
+
 ## Result
 
 The values below 1/6 are exactly (P−1)/(6P) for P ≥ 7 congruent to ±1 modulo 6. Cordella’s nine sporadic sextuples exhaust the exceptions to the three known families.
