@@ -203,13 +203,14 @@
     {
       "id": "hegyvari-floor-doubling",
       "title": "Hegyvári’s strong completeness conjecture for two floor-doubling rays",
-      "status": "written_unformalized",
+      "status": "written_lean_incomplete",
       "source": "https://arxiv.org/html/2607.14071v6#S1",
-      "scope": "If α and β are positive reals, α/β is not an integer power of two, and α and β are not both dyadic, their positive floor-doubling values form a strongly complete set.",
+      "scope": "If α and β are positive reals, α/β is not an integer power of two, and α and β are not both dyadic, their positive floor-doubling values form a strongly complete set. Yu and Chen formalized the irrational-ratio subcase. The mission also states the remaining rational-ratio subcase separately.",
       "difficulty": "advanced",
       "mission": "hegyvari-floor-doubling",
       "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/hegyvari-floor-doubling/PROOF.md",
-      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/hegyvari-floor-doubling/AUDIT.md"
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/hegyvari-floor-doubling/AUDIT.md",
+      "formalization": "https://github.com/Andrewyzzz/erdos354/blob/c735d9389a79a2aa20fc04103d8890dd330b531e/formalization/Dyadic354/Main.lean"
     },
     {
       "id": "heinig-andrasfai-bipartification",
