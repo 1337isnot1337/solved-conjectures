@@ -27,3 +27,7 @@ The number of noncentral points mapped back into A by rotation about c through a
 These reductions do not prove the conjecture. Distinct lengths could be few while the rigid motions accounting for repeated lengths use many exact angles and many centers. Pointwise estimates in these two parameters do not control their aggregate. The next useful target is a uniform incidence or inverse theorem exploiting the matching property of every distance class; merely summing the per-angle or per-center estimate loses too much.
 
 [Exact checker](verify_rigid_motion_energy.py): 400 motion inventories, including 109 isosceles-free samples, check the counting identities and the absence of nonidentity rotation centers at points of A. The asymptotic conclusions use the proof above, not computation.
+
+## Follow-up
+
+[Planar nonconcentration](motion-planes.md) strengthens the fixed-angle bound: no bounded number of affine planes in center/half-angle motion coordinates can carry a positive fraction of the energy of a hypothetical counterexample. This includes all rotations with centers on one line, even with varying angles.
