@@ -1,5 +1,7 @@
 # Heim–Neuhauser's ordinary D’Arcais root conjecture
 
+**Prior work (note added 29 November 2026).** Heim and Neuhauser's Conjecture 2 already had a public proof when this one was written. Haoyuan Wu, *Sun and Chern–Fu–Tang inequalities for fractional partitions*, Zenodo, created 15 November 2026, [doi:10.5281/zenodo.24246361](https://doi.org/10.5281/zenodo.24246361), Theorem 2, proves $`P_n(x)^{n+1}>P_{n+1}(x)^n`$ for every real $`x\ge1`$ and every integer $`n\ge6`$. The proof goes through strict log-concavity from index 26, the same threshold as below. Priority belongs to that preprint, and it should be cited as the original source. The proof below was first posted on 24 November 2026 in [issue #393](https://github.com/1337isnot1337/solved-conjectures/issues/393), and the repository's search at that time did not find the preprint. It is kept as a later derivation, together with its partial Lean formalization. It is not a first resolution, and it is not counted as one.
+
 This note gives an exact computer-assisted proof of [Conjecture 2 in Heim–Neuhauser, *Polynomization of Sun's conjecture*](https://doi.org/10.1007/s11139-026-01435-0), replayed locally and independently reviewed. The analytic bounds cover all real parameters; the computational steps check integer polynomial coefficients and rational enclosures, not sampled real inequalities.
 
 Put $g(k)=\sigma_1(k)=\sum_{d\mid k}d$, $H(z)=\sum_{k\ge1}g(k)z^k/k$, and $P_n(x)=[z^n]\exp(xH(z))$. The exact conjecture is

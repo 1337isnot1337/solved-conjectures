@@ -2,6 +2,8 @@
 
 [Catalogue](../../CONTENTS.md) · [Proof](PROOF.md) · [Exact checks](verify.py) · [Issue #130](https://github.com/1337isnot1337/solved-conjectures/issues/130)
 
+**Prior work.** Zhang's Question 8.4 was already answered by a Lean proof merged in the Omega Institute's `trureturing` tracker on 6 October 2026 ([pull request 13635](https://github.com/the-omega-institute/trureturing/pull/13635)), and by Yancheng Jason Peng, Zenodo, created 19 November 2026, [doi:10.5281/zenodo.24363090](https://doi.org/10.5281/zenodo.24363090). Cite those sources for the answer. This page records a later derivation first posted on 20 November 2026. It is unranked and is not counted as a new resolution. [Details](PROOF.md)
+
 **Status:** Complete elementary proof. The answer to Question 8.4 of Zhang's *Tight instances of the Lonely Runner Conjecture* is yes for all `n >= 4`. The note is unrefereed.
 
 **Contributor:** [@aadrianvv](https://github.com/aadrianvv). Original proof, verifier, and result package submitted in [PR #143](https://github.com/1337isnot1337/solved-conjectures/pull/143).
