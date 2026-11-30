@@ -2,6 +2,8 @@
 
 [Catalogue](../../CONTENTS.md) · [Proof and search record](PROOF.md) · [Certificates](certificates.json) · [Exact checks](verify.py) · [Issue #110](https://github.com/1337isnot1337/solved-conjectures/issues/110)
 
+**Related earlier work (note added 29 November 2026).** Xavier Callens published exact counterexample certificates for every $`18\le n\le38`$ on Zenodo on 31 October 2026 ([doi:10.5281/zenodo.23842167](https://doi.org/10.5281/zenodo.23842167)) and for $`n=63`$ on 8 November 2026 ([doi:10.5281/zenodo.24051700](https://doi.org/10.5281/zenodo.24051700)). Both came before this result. Cite those notes for those sizes. The sizes $`39\le n\le57`$ were first settled here. MV2 settled $`n=79`$ later ([doi:10.5281/zenodo.24637916](https://doi.org/10.5281/zenodo.24637916)). Statements below that every size from 58 to 94 is open are superseded for 63 and 79.
+
 **Status:** Computer-assisted partial answer, unrefereed. For every `n` with `18 <= n <= 57` an explicit exact certificate shows that the shifted Lonely Runner Conjecture fails for `n` runners. The range `58 <= n <= 94` stays open.
 
 **Contributors:** [@aadrianvv](https://github.com/aadrianvv): certificates for 18 ≤ n ≤ 54, verifier and search tools. [@tomdif](https://github.com/tomdif): certificates for n = 55, 56, 57, found with the same search tools (see [PROOF.md](PROOF.md#n--55-56-and-57)).

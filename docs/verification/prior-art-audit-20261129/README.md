@@ -43,10 +43,21 @@ Earlier partial work found by this audit and not yet credited in the entry files
 - Van Doorn's Proposition 2 on the erdosproblems.com forum, and Yu and Chen's earlier irrational-ratio proof, for the Hegyvári entry.
 - Seamons, [doi:10.5281/zenodo.23288280](https://doi.org/10.5281/zenodo.23288280). This contradicts the Lángi–Wang page's remark that the general nonconvex Steinhaus problem remains open.
 
+## Partial results
+
+The same venues were checked for the 32 entries in the README list of partial results on open problems. For each entry the screen asked three questions: whether someone had published the same partial theorem earlier, whether the full problem had been resolved, and whether earlier work covered part of the claim. Per-entry outcomes are in [`partial-verdicts.tsv`](partial-verdicts.tsv).
+
+- **Removed from the list:** Bourin's crossed-Heinz conjecture. [Tian and Xu](https://arxiv.org/abs/2611.35532) proved it in full on 26 November 2026, the day before the partial theorems here were published.
+- **Later derivation within an entry:** the Stanley page on proper trees of diameter six. [Kyf-eng](https://github.com/Kyf-eng/diameter-six-chromatic-trees) proved the result for every tree of diameter six about twelve hours earlier, with a Lean proof.
+- **Resolved later:** Komjáth's property B problem was answered affirmatively by a Lean proof merged on 28 November 2026, after our partial results.
+- **Earlier partial work now credited:** shifted Lonely Runner (Callens), Erdős's four-cycle threshold (Walters et al.), Hadamard 2396 (Kumar; Blackthorn), Erdős–Hammer (Savova), wild number (AFTD), two-speed insertion (Allikvere), and Stanley tree reconstruction (Carptopus; Atwell).
+
+Not resolved by this pass: the screen suggested that the Erdős–Sauer asymptotic statement can be derived from Basit et al., arXiv:2110.10095, Theorem 1.10, together with Rödl, Schacht, Siggers and Tokushige. That derivation has not been checked independently, so the page is unchanged.
+
 ## Limits
 
 - The journal version of the Babai-spectra source, Discrete Math. 349 (2026) 114721, could not be read. Its abstract and arXiv version leave Conjecture 2.1 open.
 - Lazzarini's 2015 thesis and the March 2026 revision of Steinerberger's problem list could not be retrieved.
 - Forward citations of Erdős–Galvin–Hajnal (1975) and Gyárfás (2002) are not indexed.
 - Search indexes miss unindexed and private work. A clean result is not a certificate of priority.
-- The unranked partial-results list was not part of this pass.
+- ResearchGate pages and posts on X were not readable by the screens.

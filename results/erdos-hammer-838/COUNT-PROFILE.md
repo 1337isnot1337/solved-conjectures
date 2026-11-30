@@ -1,5 +1,7 @@
 # Exact counting recurrences and size profile for steep substitution
 
+**Related earlier work (note added 29 November 2026).** Nikol Savova's [`erdos-838-convex-subsets`](https://github.com/NikolSavova/erdos-838-convex-subsets), created 24 September 2026, already proves the upper coefficient one half, $`\limsup\log_2 f(N)/(\log_2 N)^2\le1/2`$. Its iterated order-type blow-ups come with exact substitution formulas for caps, cups and convex subsets. Cite it for that coefficient and the substitution counts. The binary-limit probability and the density exponent in this folder are not in it.
+
 This note uses the steep replacement $`B[Q]`$ and notation of
 [STEEP-SUBSTITUTION.md](STEEP-SUBSTITUTION.md). It concerns only that
 explicit construction, not the global extremum.

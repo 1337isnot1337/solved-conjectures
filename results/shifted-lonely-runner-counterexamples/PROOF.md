@@ -1,5 +1,7 @@
 # Shifted Lonely Runner: exact counterexample certificates for 18 <= n <= 57
 
+**Related earlier work (note added 29 November 2026).** Xavier Callens published exact counterexample certificates for every $`18\le n\le38`$ on Zenodo on 31 October 2026 ([doi:10.5281/zenodo.23842167](https://doi.org/10.5281/zenodo.23842167)) and for $`n=63`$ on 8 November 2026 ([doi:10.5281/zenodo.24051700](https://doi.org/10.5281/zenodo.24051700)). Both came before this result. Cite those notes for those sizes. The sizes $`39\le n\le57`$ were first settled here. MV2 settled $`n=79`$ later ([doi:10.5281/zenodo.24637916](https://doi.org/10.5281/zenodo.24637916)). Statements below that every size from 58 to 94 is open are superseded for 63 and 79.
+
 **Status.** Lean verifies the forty stated counterexamples and their exact maxima. The mathematical result is unrefereed. [Formalization](FORMALIZATION.md) · [Landing page and scope](README.md) · [Certificates](certificates.json) · [Independent verifier](verify.py).
 
 ## Question

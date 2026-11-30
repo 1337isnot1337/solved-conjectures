@@ -1,5 +1,7 @@
 # Exact finite tests for Bourin's inequality at bounded input rank
 
+**Prior work (note added 29 November 2026).** Bourin's crossed-Heinz conjecture was proved in full by Yulong Tian and Jinli Xu, *A proof of Bourin's crossed-Heinz conjecture*, [arXiv:2611.35532](https://arxiv.org/abs/2611.35532), version 1 of 26 November 2026. Their Theorem 1.1 gives the inequality for positive semidefinite matrices of every order, every unitarily invariant norm and every exponent in $`(0,1)`$. That preprint appeared before the partial theorems in this folder were published on 27 November 2026, and it implies all of their inequalities. They are kept as later partial results and are no longer listed as progress on an open problem. The preprint is unrefereed.
+
 For positive semidefinite complex matrices $`X,Y`$, put
 ```math
 C_t(X,Y)=X^tY^{1-t}+Y^tX^{1-t},\qquad 0\lt t\lt 1.

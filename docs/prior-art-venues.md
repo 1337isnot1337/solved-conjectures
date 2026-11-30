@@ -55,8 +55,19 @@ The audits behind this list are the [26 November audit](https://github.com/1337i
 - `Andrewyzzz/erdos354` (Yu–Chen, Erdős 354)
 - `WanfangChen/Erdos` (Erdős 279)
 - `manman4/OEIS_04` (A401948)
+- `Kyf-eng/diameter-six-chromatic-trees` (Stanley, diameter six, with Lean)
+- `AnctyEnly453/tree-csf-research` (written diameter-six draft)
+- `vatskishan03/Hadamard` (Kumar's order-2396 search notes)
+- `NikolSavova/erdos-838-convex-subsets` (Erdős–Hammer coefficient one half)
+- `rjwalters/lean-genius` (Erdős 85 Lean development)
+- `rainwangphy/aftd-platform` (AFTD Lean results, with a blog of announcements)
+- `munimtechnologies/shifted-lonely-runner` and `NOELOO6/wild-number` (later results that credit earlier ones)
 
 **The conjecture authors' own sites and repositories.** Ryan Halper's proof of Alexandersson's Fuss–Catalan conjecture was first posted on Alexandersson's site, `PerAlexandersson/symmetricfunctions.com`. Problem lists maintained by the authors can also mark solutions.
+
+**AI-proof registries with Lean checks.** `lefttosolve2/open-math-agents` merges sorry-free Lean proofs of `formal-conjectures` statements. A full answer to Komjáth's property B problem appeared there two days after our partial result. Search its pull requests with `gh search prs --repo lefttosolve2/open-math-agents "<terms>"`.
+
+**Recent arXiv preprints on the same problem.** A full proof of Bourin's crossed-Heinz conjecture appeared on arXiv a day before our partial theorems. Search recent arXiv submissions by the conjecture's name and by the authors who published earlier partial results, not only forward citations.
 
 **Later papers that imply the result without stating it.**
 
@@ -86,6 +97,7 @@ These have produced partial overlaps or later duplicates, or hold many AI-assist
   - `10m-u/open-problems-catalog`.
   - `suvrit/count-ex-machina`.
   - Valency Hub deposits, DataCite prefix 10.83295.
+- **Other forums and preprint servers.** erdosproblemaday.com reports and aixiv.online preprints.
 - **The source itself.** Check later arXiv versions of the source paper, its journal version, and the conjecture authors' later papers. Also check OEIS entry histories for OEIS conjectures and the Kourovka notebook marks for group-theory problems.
 - **Named conjectures.** Check the "problems solved since 2015" section of Wikipedia's list of unsolved problems.
 - **Social media.** The Graffiti.pc 318 proof was first posted on X.
@@ -102,5 +114,7 @@ These have produced partial overlaps or later duplicates, or hold many AI-assist
 
 - GitHub's search API allows about 30 requests a minute, shared by all agents on the account.
 - The arXiv export API throttles under parallel load. DataCite's arXiv records (prefix 10.48550) and OpenAlex search are substitutes.
+- In DataCite queries, do not mix `OR` and `AND` in one query string, which can make one term mandatory and hide matches. Run separate queries instead, and also search by creator name (`creators.name:<surname>`).
+- For a partial result, also check whether the full problem has since been resolved, before or after our date, and update any "remains open" wording.
 - Do not work around publisher bot protection. Record an unreadable source as a limit.
 - Links to third-party GitHub issues or pull requests in a pull-request description or issue comment create backlinks on their pages. Put such links in repository files.
