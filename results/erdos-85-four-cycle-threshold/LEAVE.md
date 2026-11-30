@@ -1,5 +1,7 @@
 # The size of a leave component
 
+**Related earlier work (note added 29 November 2026).** Walters and collaborators' Erdős 85 Lean development, [release `erdos85-paper-v1`](https://github.com/rjwalters/lean-genius/blob/erdos85-paper-v1/proofs/Proofs/Erdos85BinarySquareRegularParity.lean) of 12 October 2026, already proves without `sorry` that in a regular candidate every component of the leave, their second-order defect graph, has order divisible by $`q`$ and contains exactly $`|C|/q`$ neighbors of every vertex. Cite that work for these component-balance identities. The affine-polarity deletion bound is not in it.
+
 **The complete-component case is impossible, without a completion theorem.** Suppose a simple $`q`$-regular $`C_4`$-free graph $`G`$ on $`q^2`$ vertices exists, with $`q\ge2`$ even. Form its leave $`M`$ by joining distinct vertices with no common neighbor in $`G`$. Then every component of $`M`$ has order at least $`2q`$. In particular, the earlier reduction about many complete components is strictly superseded.
 
 ## Component balance

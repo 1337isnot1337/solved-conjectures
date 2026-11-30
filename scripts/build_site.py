@@ -78,6 +78,7 @@ UNRANKED_SUPPLEMENTS = {
     # Kept as later derivations after a confirmed earlier public resolution.
     "alexandersson-fuss-catalan",
     "benfield-lippard-waring-gap-parity",
+    "bourin-crossed-heinz",
     "byrne-tait-odd-sidon",
     "cut-family-b",
     "erdos-hajnal-ordinal-square-chromatic",

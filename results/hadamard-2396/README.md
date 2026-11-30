@@ -1,5 +1,7 @@
 # Hadamard order 2396 — partial results
 
+**Related earlier work (note added 29 November 2026).** Kumar's public search notes, [`search/NOTES.md` §92](https://github.com/vatskishan03/Hadamard/blob/3e0edac64ae6836da319a12f9e3842b3cfbbaafd/search/NOTES.md) in `vatskishan03/Hadamard`, were pushed on 24 October 2026. They had already found the Spence construction over $`\mathbb Z_2\times\mathbb Z_{13}\times\mathbb F_{23}`$ with trivial $`H_K`$ to be empty, the order-598 structure fixed by an order-eleven multiplier. Cite them for that statement; the Lean proof here is later. Benedek Blackthorn's prime-square multiplier obstruction for Legendre pairs, Zenodo, 26 July 2026, [doi:10.5281/zenodo.21602892](https://doi.org/10.5281/zenodo.21602892), gives one step of the length-1197 multiplier bound.
+
 **Open.** The Hadamard conjecture asks whether a sign matrix with mutually orthogonal rows exists at every order divisible by four. Both the November survey and the subsequent construction table list 2396 as the smallest unresolved order. [Egan, Kotsireas, London and Ó Catháin, Table 5](https://arxiv.org/html/2610.27175v2) · [Kumar, updated table](https://github.com/vatskishan03/Hadamard/blob/d885022/FRONTIER.md)
 
 **Automorphism obstruction for the whole order.** Any real Hadamard matrix of order 2396 must have an automorphism group of order coprime to 479, allowing signed row and column permutations. The proof rules out a cyclotomic norm in two ways. [Proof and arithmetic certificate](AUTOMORPHISMS.md)

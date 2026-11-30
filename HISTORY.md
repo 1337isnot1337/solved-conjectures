@@ -1,5 +1,23 @@
 # History
 
+## 29 November 2026 — Partial results checked for earlier work
+
+The prior-resolution audit also screened the 32 entries listed as partial results on open problems.
+
+- **Bourin's crossed-Heinz conjecture.** The conjecture was proved in full by [Yulong Tian and Jinli Xu, arXiv:2611.35532](https://arxiv.org/abs/2611.35532), on 26 November 2026. That was before the partial theorems here were published on 27 November. The entry leaves the partial-results list. It is kept as an unranked supplement with a prior-work note. [Note](results/bourin-crossed-heinz/README.md)
+- **Proper trees of diameter six.** Kyf-eng's Lean-verified paper had proved that the chromatic symmetric function determines every tree of diameter six. It appeared about twelve hours before the [proper diameter-six page](docs/research-results/stanley-tree-subdivisions/PROPER-DIAMETER-SIX.md), and an earlier written draft also exists. The page is now a later derivation. The rest of the Stanley entry stands.
+- **Komjáth's property B problem.** The problem was answered affirmatively after our partial results, by a Lean proof merged in `lefttosolve2/open-math-agents` on 28 November 2026. [Note](results/komjath-property-b/README.md)
+- **Credits for earlier partial work.** These cover parts of entries that remain listed.
+  - Shifted Lonely Runner: Xavier Callens's counterexamples for 18–38 and 63. The open range is corrected.
+  - Erdős's four-cycle threshold: the component-balance identities of Walters et al.
+  - Hadamard order 2396: Kumar's order-598 search and Blackthorn's multiplier step.
+  - Erdős–Hammer: Nikol Savova's coefficient one half.
+  - Wild number of complete graphs: the AFTD case n = 279.
+  - Two-speed insertion: Allikvere's fifteen-runner theorem.
+  - Stanley tree reconstruction: Carptopus and Atwell.
+
+[Audit record](docs/verification/prior-art-audit-20261129/README.md#partial-results)
+
 ## 29 November 2026 — Earlier related work credited on five results
 
 The [prior-resolution audit](docs/verification/prior-art-audit-20261129/README.md) found earlier partial work that five ranked entries did not yet credit. The rows stay in the Results table. The [Cyrusian–Kaplan](results/cyrusian-kaplan-ordinarization/) page now credits Akul Kumar's eventual-monotonicity theorem. The [Elizalde–Rivera–Zhuang](results/erz-big-descent-schur/) page credits Ryutaro Yonezu's length-three case. The [six-speed spectrum](results/six-speed-spectrum/) page credits Lee Marshall's Theorem B1. The [Hegyvári](results/hegyvari-floor-doubling/) page credits Yu and Chen's earlier irrational-ratio proof and Wouter van Doorn's completeness proposition. The [Lángi–Wang](results/langi-wang-convex-tiling/) page no longer calls the general Steinhaus problem open, since John Seamons answered it negatively.

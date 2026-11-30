@@ -1,5 +1,7 @@
 # Komjáth’s property B problem
 
+**Later resolution (note added 29 November 2026).** Komjáth's question was answered affirmatively after the results on this page. A Lean proof of the `formal-conjectures` statement of Erdős Problem 602 was merged in [`lefttosolve2/open-math-agents` pull request 43816](https://github.com/lefttosolve2/open-math-agents/pull/43816) on 28 November 2026. It is AI-generated and has not been reviewed by people. The results here were posted first, on 26 November 2026. If that proof is correct, every such family has property B, so the stable-core reduction is no longer needed. The two-occurrence obstruction is unaffected.
+
 **Lean status:** none.
 
 For the ordinary property B question, repeatedly discard an edge if every infinite subset of it contains a finite pattern occurring in at most countably many remaining edges. Cinna Davis proved that the whole family admits a proper two-coloring exactly when the surviving core does. This applies through arbitrary ordinal stages. The question for an arbitrary nonempty core remains open. [Core theorem](LOW-CODEGREE-PEELING.md) · [Independent review and sources](PEELING-REVIEW.md) · [Finite recoloring checks](verify_core_repair.py)

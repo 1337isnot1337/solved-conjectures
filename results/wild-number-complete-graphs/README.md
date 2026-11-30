@@ -2,6 +2,8 @@
 
 [Catalogue](../../CONTENTS.md) · [Theorem B](IMPROVEMENT.md) · [Setting and Theorem A](REPORT.md) · [Exact checks](verify.py) · [Continuation material](continuation/) · [Issue #155](https://github.com/1337isnot1337/solved-conjectures/issues/155)
 
+**Related earlier work (note added 29 November 2026).** The AFTD platform's Lean proof of the case $`n=279`$ ([file](https://github.com/rainwangphy/aftd-platform/blob/86faa26c/lean/AFTD/Kb/Tcs/WildNumberCompleteGraph279MinProperColoringEq.lean), committed 25 October 2026) lies inside the range treated here and came first. So does its result for every $`n\ge30{,}000{,}001`$, already credited below. Cite them for those cases.
+
 **Status:** Partial result. Written proof of Conjecture 6.1 of Dawkins, Nappo, Tong and Zimbizi for every `n >= 155`. The paper proved the cases `3 <= n <= 12`. This written proof leaves `13 <= n <= 154` outside its scope. Each of the two theorems that make up the proof has been through one independent referee pass by a separate model instance; neither found an error affecting the theorems, and the minor errors they found are corrected in the notes. The notes are otherwise unrefereed.
 
 **Contributor:** [@aadrianvv](https://github.com/aadrianvv). Proofs, verifier, referee passes and continuation material submitted by pull request.
