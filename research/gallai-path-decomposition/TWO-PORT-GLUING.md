@@ -58,3 +58,33 @@ The [checker](verify_two_port_gluing.py) compares the maximal-triple, 32-cut eva
 Take $`H_1`$ with its one path $`u-e-v`$. In the first version of $`H_2`$ choose the three paths $`u-a-c`$, $`v-b-d`$ and $`c-d`$. In the second choose $`u-a-c`$, $`v-b-c-d`$ and $`a-b`$. Here a dash means a consecutive edge and all seven vertex names are distinct. Both sides are connected and the two versions have identical type counts and path counts. But only in the first version do the clean $`u,v`$ paths on side two avoid each other. The first admits a triple saving two paths; the second has no triple and saves only one. This is a separation for supplied decompositions, not a claim about the optimally redrawn local decompositions in these two small graphs.
 
 Previous separator methods in [Botler et al.](https://doi.org/10.1016/j.disc.2019.01.020) and [Zhang–Liu–Hong](https://arxiv.org/html/2611.21673v1) use local path modifications in restricted classes. The formula here keeps the local path pieces fixed and separates all legal concatenations from the harder problem of obtaining suitable local profiles. It does not show that every two-separator supplies enough saving for the Gallai bound; the conjecture remains open.
+
+## Boundary deficits near the Gallai ceiling
+
+The 32-cut minimum reduces to nine explicit linear forms. Write the residual counts in order (U0,V0,U1,V1,T) as (a,b,c,d,t) and (A,B,C,D,T). In the table, S is the source-side set of left types.
+
+| S | Cut value |
+| --- | --- |
+| ∅ | a+b+c+d+t |
+| U1 | a+b+d+t+A |
+| V1 | a+b+c+t+B |
+| U0,U1 | b+d+t+A+C+T |
+| V0,V1 | a+c+t+B+D+T |
+| U1,V1,T | a+b+A+B |
+| U0,U1,V1,T | b+A+B+C+T |
+| V0,U1,V1,T | a+A+B+D+T |
+| All five | A+B+C+D+T |
+
+To derive the table, enlarge S by every type whose neighbor set is contained in N(S). This leaves N(S) unchanged and can only lower the cost outside S. The five neighbor sets, in order, are {U0,U1,T}, {V0,V1,T}, {U0}, {V0}, {U0,V0}. Their closed subsets under the stated enlargement are exactly the nine rows: with neither U0 nor V0 selected, the closure is one of ∅, {U1}, {V1}, {U1,V1,T}; with one selected, its corresponding single-port dirty type is automatically selected, and the other two dirty/transit types are either both present or both absent. With both clean types selected the closure is the full set. The minimum of these values is therefore exact for every residual inventory.
+
+A particularly small version applies when the supplied side partitions already satisfy their respective Gallai ceilings. Put nᵢ = |V(Hᵢ)| and let sᵢ = ceil(nᵢ/2) − |Pᵢ| be the nonnegative slack. Because two vertices are shared, the number of joins needed for the global ceiling is
+
+~~~text
+max(0, 1 + [n₁ odd and n₂ odd] − s₁ − s₂).
+~~~
+
+This follows by separating the parity cases in the three ceilings. At most two joins are needed. A feasible triple therefore suffices immediately. With no feasible triple, success for demand one is exactly the presence of a compatible pair. For demand two, success is exactly the presence of two disjoint compatible pairs. Equivalently, failure for demand two means the compatibility graph is empty or all of its edges meet one actual piece. Indeed, fix any compatible edge. If there is no disjoint edge, every other edge meets one of its ends; an edge meeting only its left end and one meeting only its right end would themselves be disjoint. This also explains why one nonempty compatibility type does not by itself imply a single bottleneck: it may contain several actual pieces.
+
+Even optimal local path counts do not force that required saving for arbitrary chosen profiles. Take two 4-cycles sharing exactly their opposite vertices u,v. Each has path number two and can be partitioned into its two u–v arcs. These supplied profiles contain only T paths, hence no triple or single join. The union is the complete bipartite graph with parts {u,v} and {a,b,c,d}; redraw it as a–u–b–v–c and c–u–d–v–a. It thus obeys the Gallai ceiling despite the total failure of the chosen merger. This obstruction is about **choosing** local profiles, not a counterexample to Gallai or a computational special-case claim.
+
+The checker compares the nine cuts against all 32 cuts for all 59,049 profiles with counts at most two on each side, repeats the triple-count tests at larger counts, and verifies the two-cycle obstruction and redrawn edge cover.

@@ -58,9 +58,20 @@ def cut_match(L,R):
     return best
 
 
+
+def nine_cuts(L,R):
+    a,c,b,d,t=L
+    A,C,B,D,T=R
+    return min(a+b+c+d+t, A+B+C+D+T,
+               a+b+d+t+A, a+b+c+t+B,
+               b+d+t+A+C+T, a+c+t+B+D+T,
+               a+b+A+B, b+A+B+C+T, a+A+B+D+T)
+
 def profile_formula(A,B,ba,bb):
     x,y=min(A[4],bb),min(B[4],ba)
-    return 2*(x+y)+cut_match(*residual(A,B,x,y))
+    L,R=residual(A,B,x,y)
+    assert nine_cuts(L,R)==cut_match(L,R)
+    return 2*(x+y)+nine_cuts(L,R)
 
 
 def profile_reference(A,B,ba,bb):
@@ -140,6 +151,19 @@ def main():
     assert all(compat(kind(A[i]),kind(B[j])) for i,j in old)
     assert all(i==0 or j in (0,2) for i,j in old)
     assert compat(kind(A[1]),kind(B[1]))
+    # Both sides are optimal local C4 partitions, yet all pieces are T.
+    A=[(0,2,1),(0,3,1)]
+    B=[(0,4,1),(0,5,1)]
+    assert formula(A,B)==exact(A,B)==0
+    redrawn=[(2,0,3,1,4),(4,0,5,1,2)]
+    edges=lambda P:sorted(tuple(sorted((a,b))) for p in P for a,b in zip(p,p[1:]))
+    assert all(len(p)==len(set(p)) for p in redrawn)
+    assert edges(A+B)==edges(redrawn)
+    # Verify every residual profile with counts from zero through two.
+    profiles=list(product(range(3),repeat=5))
+    for L in profiles:
+        for R in profiles:
+            assert nine_cuts(L,R)==cut_match(L,R)
     rng=Random(583)
     for _ in range(12000):
         A,B=([rng.randrange(7) for _ in TYPES] for _ in range(2))
@@ -149,7 +173,7 @@ def main():
         P=random_side(rng,[0,1,2,3,4,5],False)
         Q=random_side(rng,[0,1,6,7,8,9],True)
         assert formula(P,Q)==exact(P,Q)
-    print("Checked 12,000 profiles and 5,003 direct two-port splice instances")
+    print("Checked 59,049 nine-cut profiles, 12,000 triple profiles, and 5,004 direct splice instances")
 
 
 if __name__=='__main__':
