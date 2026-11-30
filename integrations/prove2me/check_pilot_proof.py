@@ -9,8 +9,47 @@ import tempfile
 from sync import ROOT, lean_env, load_mission
 
 
+STANDARD_AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
+
+
+def compile_lean(build, env, file, *args, capture_output=False):
+    return subprocess.run(["lean", "-j2", f"--root={build}", *args, str(file)],
+                          cwd=ROOT, env=env, check=True, text=True, capture_output=capture_output)
+
+
+def build_original_module(build, env, name):
+    destination = build / "Conjectures" / f"{name}.lean"
+    compiled = destination.with_suffix(".olean")
+    if compiled.exists():
+        return
+    source = (ROOT.parents[1] / "lean" / "Conjectures" / destination.name).read_text(encoding="utf-8")
+    for dependency in re.findall(r"^import Conjectures\.(\w+)$", source, re.MULTILINE):
+        build_original_module(build, env, dependency)
+    # Syntax and import names on the pinned compatibility toolchain.
+    source = source.replace("import Mathlib.Basic.Real.Basic", "import Mathlib.Data.Real.Basic")
+    if name == "GawronUlasPartitionCusps":
+        source = source.replace("ite_eq_left h", "if_pos h").replace("ite_eq_right h", "if_neg h")
+        source = source.replace("      dsimp [a]\n", "      try dsimp [a]\n")
+    if name == "GawronUlasPartitionSigns":
+        source = source.replace("  simp [root, ZMod.stdAddChar_apply]",
+                                "  simpa only [root, ZMod.stdAddChar_apply] using "
+                                "Circle.norm_coe (ZMod.toCircle j)")
+    destination.write_text(source, encoding="utf-8")
+    print(f"Replaying {name}", flush=True)
+    compile_lean(build, env, destination, "-DwarningAsError=true", "-o", str(compiled))
+
+
+def check_axioms(output, theorem):
+    print(output.strip(), flush=True)
+    axioms = re.search(r"depends on axioms: \[([^\]]*)\]", output)
+    if axioms:
+        if set(axioms[1].split(", ")) - STANDARD_AXIOMS:
+            raise ValueError(f"Unexpected axioms for {theorem}: {axioms[1]}")
+    elif "does not depend on any axioms" not in output:
+        raise ValueError(f"Missing axiom audit output for {theorem}")
+
+
 def main():
-    repo_modules = ROOT.parents[1] / "lean" / "Conjectures"
     mission = load_mission(ROOT / "missions" / "caiolo-ferroni-hoster" / "mission.json")
     goal = mission["items"][mission["goal"]]
     definitions = mission["items"]["CaioloFerroniHosterRankFive"]
@@ -18,32 +57,13 @@ def main():
         build = Path(directory)
         env = lean_env(build)
         (build / "Conjectures").mkdir()
-        compiled = set()
-
-        def lean(file, *args, capture_output=False):
-            return subprocess.run(["lean", "-j2", f"--root={build}", *args, str(file)],
-                                  cwd=ROOT, env=env, check=True, text=True, capture_output=capture_output)
-
-        def build_module(name):
-            if name in compiled:
-                return
-            source = (repo_modules / f"{name}.lean").read_text(encoding="utf-8")
-            for dependency in re.findall(r"^import Conjectures\.(\w+)$", source, re.MULTILINE):
-                build_module(dependency)
-            if name == "CaioloFerroniHosterArithmetic":
-                source = source.replace("import Mathlib.Basic.Real.Basic", "import Mathlib.Data.Real.Basic", 1)
-            file = build / "Conjectures" / f"{name}.lean"
-            file.write_text(source, encoding="utf-8")
-            print(f"Replaying {name}", flush=True)
-            lean(file, "-o", str(file.with_suffix(".olean")))
-            compiled.add(name)
-
-        build_module("CaioloFerroniHoster")
+        build_original_module(build, env, "CaioloFerroniHoster")
         # Separate the uploaded definitions by namespace so Lean can compare them with the original ones.
         bundle = build / "PilotDefinitions.lean"
         bundle.write_text(definitions["definition"].replace("namespace CaioloFerroniHoster", "namespace PilotModel")
                           .replace("end CaioloFerroniHoster", "end PilotModel") + "\n", encoding="utf-8")
-        lean(bundle, "-DautoImplicit=false", "-DwarningAsError=true", "-o", str(bundle.with_suffix(".olean")))
+        compile_lean(build, env, bundle, "-DautoImplicit=false", "-DwarningAsError=true",
+                     "-o", str(bundle.with_suffix(".olean")))
         preamble = goal["preamble"].replace("import Definitions.Def_CaioloFerroniHosterRankFive",
                                             "import PilotDefinitions\nimport Conjectures.CaioloFerroniHoster")
         preamble = preamble.replace("open CaioloFerroniHoster", "open PilotModel")
@@ -52,11 +72,9 @@ def main():
         proof = build / "PilotReplay.lean"
         proof.write_text(f"{preamble}\n\n{statement}:= {mission['goal']} q hprime hq\n\n"
                          "#print axioms pilot_replay\n", encoding="utf-8")
-        result = lean(proof, "-DautoImplicit=false", "-DwarningAsError=true", capture_output=True)
-        print(result.stdout.strip())
-        axioms = re.search(r"depends on axioms: \[([^\]]*)\]", result.stdout)
-        if axioms is None or set(axioms[1].split(", ")) - {"propext", "Classical.choice", "Quot.sound"}:
-            raise SystemExit("Unexpected axiom audit output for the pilot theorem")
+        result = compile_lean(build, env, proof, "-DautoImplicit=false", "-DwarningAsError=true",
+                              capture_output=True)
+        check_axioms(result.stdout, "pilot_replay")
 
 
 if __name__ == "__main__":

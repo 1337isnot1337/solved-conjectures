@@ -1,25 +1,36 @@
 # Solved Conjectures on Prove2Me
 
-The collection is for exact Lean statements sourced to this repository. It includes genuinely open conjectures, written results awaiting formalization, and original results with existing Lean proofs. Each curated target gets its own mission. The submission queue is the set of reviewed mission manifests merged into `main`. The Caiolo–Ferroni–Hoster pilot links to the written proof and reuses the repository’s formal statement for the rank-five family. [Pilot proof record](https://github.com/1337isnot1337/solved-conjectures/tree/4207a936b7bc1b722ad3f8d1b0fa090e8763b048/results/caiolo-ferroni-hoster)
+The [mission inventory](inventory.json) maps stable result IDs to mission slugs, source links, written proofs, and existing Lean work. It prioritizes reviewed written results awaiting formalization. [Statement reviews](SOURCE-REVIEW.md) record the source comparison with independently written Lean read-backs. Open mathematical questions use `OpenProblem`. Completed Lean examples link to their actual proofs.
 
-This Lake package pins Lean 4.33.1 and Mathlib `0df444a360eaa60ab8c11dca51a86af692955474` for Prove2Me. From this directory, with Elan and Python 3.11 or later installed, run:
+This isolated Lake package pins Lean 4.33.1 and Mathlib `0df444a360eaa60ab8c11dca51a86af692955474` for Prove2Me. From this directory, with Elan and Python 3.11 or later installed, run:
 
 ```sh
 lake exe cache get
 python3 sync.py
 python3 check_pilot_proof.py
+python3 check_showcase_proofs.py
+python3 -m unittest test_sync.py
 ```
 
-`sync.py` elaborates the exact definition and theorem payloads. The theorem payload has the intentional proof placeholder required by Prove2Me. `check_pilot_proof.py` rebuilds the original proof’s import closure with the compatibility import path and applies that proof to the mission statement. It checks the resulting theorem’s axiom list.
+`sync.py` elaborates the exact payload of each mission in a separate build directory. Each theorem payload ends with Prove2Me's intentional proof placeholder. The replay scripts separately compile original proof sources, apply their theorems to the mission statements, and audit the resulting axioms. The Wang–Yang example's statement elaborates with a local total-nonnegativity predicate. Full proof replay there requires newer Mathlib lemmas.
 
-## Add a mission to the queue
+## Maintain the queue
 
-1. Add a directory under `missions/` with `mission.json`, its Lean statement, source-linked introduction, and independent read-backs. Use the pilot as a template. List Lean definition dependencies before the statements that import them. Keep original source and proof links on each item, and use `OpenProblem` only for a conjecture that remains open.
-2. Run `python3 sync.py MISSION-SLUG`. The tool checks every selected payload and uses a stable mission title and declaration names to reconcile the same proposal on reruns. Use stable titles for all queued missions.
-3. Run `python3 sync.py --apply --username YOUR_USERNAME MISSION-SLUG` with a local `PROVE2ME_API_KEY` or pass `--key-file /path/to/key`. A run with no slug stages the whole queue. Write mode checks the files against upstream `main`, then checks the account and platform pin before making changes. The account holder confirms each item and submits the proposal from [My Missions](https://prove2.me/my-missions). After moderation, `--collection SOLVED-CONJECTURES-SLUG` attaches reviewed public missions if that account has collection editor access. [Prove2Me proposal workflow](https://prove2.me/references/mission_captain.md)
+1. Add a directory under `missions/` and assign it a stable slug, proposal title, and result ID in `inventory.json`. A single source may have distinct mathematical claims. Give each its own exact locator and retain the same IDs and title across revisions. Use inventory-only records for deferred targets.
+2. List Lean definitions before the theorem files that import them. Link the primary source, exact written proof and review, and Lean verification when available. Record mathematical and verification scope in the statement review.
+3. Obtain a blind read-back of each item from its Lean code and definitions, then compare it with the source. Put the read-back and auditor in the manifest. Each `readback_sha256` binds that read-back to the Lean code and preceding definition bundles. After a fresh audit, run `sync.py` for the expected digest and update the manifest.
+4. Run `python3 sync.py MISSION-SLUG`. The loader checks the whole queue for conflicting identities and missing audit data. Lean elaborates the selected files. For quick repeat checks, `python3 sync.py --incremental` reuses successful local receipts under `.lake/prove2me/validation/` when the Lean input and environment fingerprints match. A changed preamble, statement or definition bundle invalidates the receipt. The checker reports changed declarations and names each failed mission and item.
+
+## Stage and publish after approval
+
+1. Review the draft PR, the [statement reviews](SOURCE-REVIEW.md), and the PR validation run. Before merging, obtain approval for the published main workflow to stage the full queue as private Prove2Me proposals. On the approved `main` revision, the existing Actions workflow stages the drafts. A repository maintainer can also stage selected published slugs from this directory with `python3 sync.py --apply --username YOUR_USERNAME MISSION-SLUG` and an authorized local key supplied through `PROVE2ME_API_KEY` or `--key-file`. Omitting slugs selects the full queue.
+2. In [My Missions](https://prove2.me/my-missions), inspect the proposed goal, supporting theorem items, source metadata, and all read-backs. Curate the visible milestone list where appropriate. Keep open questions and completed-proof examples labeled by their actual status. The account holder confirms each item and uses **Submit Proposal** to start platform compilation and moderation. [Prove2Me proposal workflow](https://prove2.me/references/mission_captain.md)
+3. Obtain editor access to the public Solved Conjectures collection and set `PROVE2ME_COLLECTION` to its real slug. Once moderators approve the proposals, run the Prove2Me workflow manually on `main` to attach reviewed public missions. The importer checks editor access and current membership before adding entries. [Prove2Me collections](https://prove2.me/references/collections.md)
+
+Write mode freshly checks the integration against upstream `main`, elaborates the selected payloads, and verifies the account and environment pin. It matches owned proposals by stable title and draft items by declaration name. On interruption, rerun the same selection with the same account after resolving the reported error. The tool reads saved proposals, item IDs, and collection membership before resuming, so an acknowledged or completed write is reused. Changed draft items go back through human confirmation. Use one staging writer at a time.
 
 ## GitHub Actions
 
-Pull requests check the Lean payloads. Relevant pushes to `main` and manual runs on `main` sync private drafts. The GitHub Actions environment `prove2me` allows only the `main` branch and holds the `PROVE2ME_API_KEY` environment secret. The repository variable `PROVE2ME_USERNAME` specifies the proposal owner. Once the collection exists, set the repository variable `PROVE2ME_COLLECTION` to its slug. Use a manual run on `main` to reconcile after a moderation decision. Rotate the Prove2Me key before expiry. [Prove2Me authentication](https://prove2.me/references/setup.md)
+The PR job checks offline reconciliation, statement elaboration, and proof replays. The production job uses the `prove2me` environment, its environment-scoped `PROVE2ME_API_KEY`, and the main branch restriction. The `PROVE2ME_USERNAME` repository variable specifies the account. [Prove2Me authentication](https://prove2.me/references/setup.md)
 
 If you use a mission, please credit the authors named in its result record and cite the original source, [itsdavis.com](https://itsdavis.com/), and the [repository or exact proof](https://github.com/1337isnot1337/solved-conjectures) you used.
