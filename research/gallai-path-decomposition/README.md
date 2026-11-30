@@ -112,3 +112,4 @@ Splitting a path and joining across an articulation are classical moves; see [Zh
 - [Selectable marks in bridge-forest splices](BRIDGE-MARK-PROFILES.md) optimize all three terminal labels and the order of cycles sharing an anchor.
 - [Three-state shortage for bridge splices](BRIDGE-MARK-SHORTAGE.md) gives a label priority, canonical local order, and smaller direct optimizer.
 - [Closed local pairing for bridge splices](BRIDGE-LOCAL-PAIRING.md) consolidates E marks and removes the recursive stock search per incoming count vector.
+- [Quadratic bridge-splice joins](BRIDGE-QUADRATIC-JOIN.md) aggregate weighted child rows using a signed surplus and the distinguished arm roles.

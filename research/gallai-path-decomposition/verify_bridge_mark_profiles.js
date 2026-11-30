@@ -1,6 +1,6 @@
 /* Run with Node.js. Comparison with direct endpoint-word enumeration. */
 "use strict";
-const {reduced,append,close,words,local} = require("./bridge_mark_shortage");
+const {reduced,append,close,words,local,joinRows} = require("./bridge_mark_shortage");
 const masks=[0,1,2,3], pop=[0,1,1,2], neg=-Infinity;
 const ok=(l,a,b)=> l===0 ? !(a|b) : l===1 ? !(a&b) : (a|b)!==3;
 const profiles=masks.map(i=>masks.map(j=>i===j?0:neg));
@@ -315,3 +315,33 @@ for(let c0=0;c0<=9;c0++)for(let c1=0;c1<=9;c1++)for(let c2=0;c2<=9;c2++)
     }
   }
 console.log(paired+" local closed and "+opening+" local outgoing profiles passed.");
+
+function vectorJoin(rows,u,e,out,label){
+  let counts=new Map([["0,0,0",0]]);
+  for(const row of rows){
+    const next=new Map();
+    for(const [key,base] of counts)for(let j=0;j<3;j++)if(row[j]!==Infinity){
+      const c=key.split(",").map(Number);c[j]++;
+      const k=c.join();
+      next.set(k,Math.min(next.get(k)??Infinity,base+row[j]));
+    }
+    counts=next;
+  }
+  let best=Infinity;const ans=[Infinity,Infinity,Infinity];
+  for(const [key,base] of counts){
+    const z=local(key.split(",").map(Number),u,e,out,label);
+    if(out)for(let j=0;j<3;j++)ans[j]=Math.min(ans[j],base+z[j]);
+    else best=Math.min(best,base+z);
+  }
+  return out?ans:best;
+}
+for(let i=0;i<4500;i++){
+  const n=rnd(19),u=rnd(23),e=rnd(2),out=Boolean(n%2),
+    label=rnd(4), rows=Array.from({length:n},()=>Array.from({length:3},()=>{
+      const x=rnd(18);return x>=13?Infinity:x;
+    }));
+  const tail=label<3?label:undefined;
+  if(String(joinRows(rows,u,e,out,tail))!==String(vectorJoin(rows,u,e,out,tail)))
+    throw Error("weighted row mismatch");
+}
+console.log("4500 weighted row profiles passed.");

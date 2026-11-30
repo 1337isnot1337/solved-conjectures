@@ -77,6 +77,62 @@ function local(c,u,e,out,label){
   return out?ans:best;
 }
 
+
+function evaluate(normalCount,d,a,x,y,kind,u,label,accept){
+  const out=a>=0, specialPair=kind==="pair";
+  stocksFor(u,Number(out)+Number(specialPair),normalCount>0,(allocation,remain)=>{
+    const normal=Math.max(0,d+2*remain);
+    const extra=specialPair?transfers(x,allocation.at(-1),1):[[0,0]];
+    for(const [t,yCost] of extra){
+      const cost=normal+yCost+(specialPair?close(t,y):0);
+      if(out){
+        for(const [p,z] of transfers(a,allocation[0],Number(kind==="out"))){
+          const [q,w]=label===undefined?[p,0]:addLabel(p,label);
+          accept(q,cost+z+w);
+        }
+      }else accept(-1,cost);
+    }
+  });
+}
+function joinRows(rows,u,e,out,label){
+  const ans=Array(3).fill(inf);let best=inf;
+  const accept=(p,c)=>{if(p<0)best=Math.min(best,c);else ans[p]=Math.min(ans[p],c);};
+  for(const kind of e?[...(out?["out"]:[]),"pair"]:["none"]){
+    const roleCount=Number(out)+2*Number(kind==="pair");
+    const ordinary=rows.length-roleCount;
+    if(ordinary<0||ordinary%2)continue;
+    // Base four role digits, 3 meaning unset; ordinary imbalance in [-i,i].
+    const space=4**roleCount, open=space-1, n=rows.length;
+    let cur=new Float64Array((2*n+1)*space).fill(inf);
+    cur[n*space+open]=0;
+    for(let i=0;i<n;i++){
+      const next=new Float64Array((2*n+1)*space).fill(inf);
+      for(let d=-i;d<=i;d++)for(let code=0;code<space;code++){
+        const val=cur[(n+d)*space+code];
+        if(val===inf)continue;
+        for(let j=0;j<3;j++)if(rows[i][j]!==inf){
+          const w=val+rows[i][j], ordinaryKey=(n+d+j-1)*space+code;
+          next[ordinaryKey]=Math.min(next[ordinaryKey],w);
+          for(let k=0;k<roleCount;k++)if(((code>>(2*k))&3)===3){
+            const key=(n+d)*space+code-((3-j)<<(2*k));
+            next[key]=Math.min(next[key],w);
+          }
+        }
+      }
+      cur=next;
+    }
+    for(let d=-ordinary;d<=ordinary;d++)for(let code=0;code<space;code++){
+      const base=cur[(n+d)*space+code];
+      if(base===inf)continue;
+      const types=Array.from({length:roleCount},(_,i)=>(code>>(2*i))&3);
+      if(types.includes(3))continue;
+      const a=out?types.shift():-1, [x,y]=types;
+      evaluate(ordinary,d,a,x,y,kind,u,label,(p,c)=>accept(p,base+c));
+    }
+  }
+  return out?ans:best;
+}
+
 function reduced(V,F,l,r){
   const n=l.length, comp=Array(n).fill(-1), roots=[], links=[], seen=new Set();
   function flood(v,i){comp[v]=i;for(const w of V[v])if(comp[w]<0)flood(w,i);}
@@ -115,29 +171,15 @@ function reduced(V,F,l,r){
       rows.set(x,row);
     }
     function tree(v,p){
-      let states=new Map([["0,0,0",0]]);
-      function merge(row){
-        const next=new Map();
-        for(const [key,val] of states)for(let j=0;j<3;j++)if(row[j]!==inf){
-          const c=key.split(",").map(Number);c[j]++;
-          const k=c.join();next.set(k,Math.min(next.get(k)??inf,val+row[j]));
-        }
-        states=next;
-      }
-      for(const w of V[v])if(w!==p)merge(tree(w,v));
-      if(token(v)&&v!==up)merge(rows.get(v)??unary[v]);
-      const [u,e]=stocks[v], out=Array(3).fill(inf);let best=inf;
-      for(const [key,val] of states){
-        const c=key.split(",").map(Number), opening=p>=0||up>=0;
-        const scores=local(c,u,e,opening,p<0?l[v]:undefined);
-        if(opening)for(let j=0;j<3;j++)out[j]=Math.min(out[j],val+scores[j]);
-        else best=Math.min(best,val+scores);
-      }
-      return p<0&&up<0?best:out;
+      const arms=[];
+      for(const w of V[v])if(w!==p)arms.push(tree(w,v));
+      if(token(v)&&v!==up)arms.push(rows.get(v)??unary[v]);
+      const [u,e]=stocks[v];
+      return joinRows(arms,u,e,p>=0||up>=0,p<0?l[v]:undefined);
     }
     return tree(up<0?roots[i]:up,-1);
   }
   for(let i=0;i<roots.length;i++)if(!visited.has(i))constant+=network(i);
   return constant;
 }
-if(typeof module!=="undefined")module.exports={reduced,append,close,words,local};
+if(typeof module!=="undefined")module.exports={reduced,append,close,words,local,joinRows};
