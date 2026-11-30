@@ -35,3 +35,5 @@ These reductions do not prove the conjecture. Distinct lengths could be few whil
 [Very rich motions](very-rich-motions.md) uses noncommutative additive combinatorics to rule out concentration on motions matching a fixed fraction of the points, even without a linear-distances hypothesis. A supplementary status check found no planar resolution or recorded claim at [Cairn Commons](https://cairn-commons.com/problems/erdos-657), whose catalogue and Formal Conjectures checks were dated Nov. 15, 2026.
 
 [Bounded-degree motion surfaces](motion-surfaces.md) combines overlap-moment pruning with contained-line estimates. It proves o(n³) rotation energy on every fixed-degree zero set, even without assuming O(n) distinct distances. The remaining difficulty is the energy in three-dimensional cells across lower overlap scales.
+
+[Pinned-palette curves](palette-curves.md) gives a different approach: pins whose palettes differ by boundedly many colors from a common palette lie on a bounded-degree algebraic curve. It also gives the additive lower bound n+c(log n)^α. It does not settle superlinearity.
