@@ -12,7 +12,7 @@ python3 check_showcase_proofs.py
 python3 -m unittest test_sync.py
 ```
 
-`sync.py` elaborates the exact payload of each mission in a separate build directory. Each theorem payload ends with Prove2Me's intentional proof placeholder. The replay scripts separately compile original proof sources, apply their theorems to the mission statements, and audit the resulting axioms. The Wang–Yang example's statement elaborates with a local total-nonnegativity predicate. Full proof replay there requires newer Mathlib lemmas.
+`sync.py` elaborates the exact payload of each mission in a separate build directory. Each theorem payload ends with Prove2Me's intentional proof placeholder. The replay scripts separately compile original proof sources, apply their theorems to the mission statements, and audit the resulting axioms. The Wang–Yang replay uses a small total-nonnegativity backport from newer Mathlib. The replay scripts adapt only temporary copies of the original Lean sources.
 
 ## Maintain the queue
 

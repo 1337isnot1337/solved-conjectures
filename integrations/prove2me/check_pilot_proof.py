@@ -34,6 +34,16 @@ def build_original_module(build, env, name):
         source = source.replace("  simp [root, ZMod.stdAddChar_apply]",
                                 "  simpa only [root, ZMod.stdAddChar_apply] using "
                                 "Circle.norm_coe (ZMod.toCircle j)")
+    if name.startswith("WangYangFussNarayana"):
+        source = source.replace("dite_eq_left", "dif_pos").replace("dite_eq_right", "dif_neg")
+        source = source.replace("ite_eq_left", "if_pos").replace("ite_eq_right", "if_neg")
+    if name == "WangYangFussNarayanaMatrix":
+        helper = build / "Compat" / "MatrixTotallyNonneg.lean"
+        helper.parent.mkdir(exist_ok=True)
+        helper.write_bytes((ROOT / "Compat" / helper.name).read_bytes())
+        compile_lean(build, env, helper, "-DwarningAsError=true", "-o", str(helper.with_suffix(".olean")))
+        source = source.replace("import Mathlib.LinearAlgebra.Matrix.Determinant.TotallyNonneg",
+                                "import Compat.MatrixTotallyNonneg")
     destination.write_text(source, encoding="utf-8")
     print(f"Replaying {name}", flush=True)
     compile_lean(build, env, destination, "-DwarningAsError=true", "-o", str(compiled))

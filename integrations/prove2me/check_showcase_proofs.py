@@ -22,6 +22,11 @@ SHOWCASES = {
         "GawronUlasPartitionSigns",
         {"nonperiodic_signs": "GawronUlasPartitionSigns.gawron_ulas_partition_signs"},
     ),
+    "wang-yang-fuss-narayana": (
+        "WangYangFussNarayana",
+        {"fuss_narayana_conjecture":
+         "Conjectures.WangYangFussNarayana.wang_yang_fuss_narayana_conjecture hm"},
+    ),
 }
 
 
