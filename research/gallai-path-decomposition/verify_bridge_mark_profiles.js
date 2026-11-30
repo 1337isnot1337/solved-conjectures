@@ -1,6 +1,6 @@
 /* Run with Node.js. Comparison with direct endpoint-word enumeration. */
 "use strict";
-const {reduced,append,close,words,local,joinRows} = require("./bridge_mark_shortage");
+const {reduced,append,close,words,local,joinRows,quadraticJoinRows} = require("./bridge_mark_shortage");
 const masks=[0,1,2,3], pop=[0,1,1,2], neg=-Infinity;
 const ok=(l,a,b)=> l===0 ? !(a|b) : l===1 ? !(a&b) : (a|b)!==3;
 const profiles=masks.map(i=>masks.map(j=>i===j?0:neg));
@@ -345,3 +345,25 @@ for(let i=0;i<4500;i++){
     throw Error("weighted row mismatch");
 }
 console.log("4500 weighted row profiles passed.");
+
+for(let i=0;i<9000;i++){
+  const n=rnd(31), u=rnd(41), e=rnd(2), out=Boolean(n%2),
+    label=rnd(4), rows=Array.from({length:n},()=>{
+      const x=rnd(24)-6;
+      switch(rnd(6)){
+        case 0:return [x+1,Infinity,x];
+        case 1:return [x+1,x+2,x];
+        case 2:return [x,Infinity,Infinity];
+        case 3:return [Infinity,x,Infinity];
+        case 4:return [Infinity,Infinity,x];
+        default:return [x+rnd(8),x+rnd(8),x+rnd(8)];
+      }
+    });
+  const tail=label<3?label:undefined;
+  if(String(joinRows(rows,u,e,out,tail))!==String(quadraticJoinRows(rows,u,e,out,tail)))
+    throw Error("linear join mismatch");
+}
+const fractional=[[1.2,2,0.6],[0,1,2]];
+if(joinRows(fractional,1,1,false)!==quadraticJoinRows(fractional,1,1,false))
+  throw Error("fractional fallback mismatch");
+console.log("9000 additional linear vs quadratic join checks passed.");

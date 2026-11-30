@@ -94,7 +94,7 @@ function evaluate(normalCount,d,a,x,y,kind,u,label,accept){
     }
   });
 }
-function joinRows(rows,u,e,out,label){
+function quadraticJoinRows(rows,u,e,out,label){
   const ans=Array(3).fill(inf);let best=inf;
   const accept=(p,c)=>{if(p<0)best=Math.min(best,c);else ans[p]=Math.min(ans[p],c);};
   for(const kind of e?[...(out?["out"]:[]),"pair"]:["none"]){
@@ -131,6 +131,82 @@ function joinRows(rows,u,e,out,label){
     }
   }
   return out?ans:best;
+}
+
+function joinRows(rows,u,e,out,label){
+  const answer=Array(3).fill(inf);
+  let best=inf, baselineCost=0, baselineSurplus=0, flexibleCount=0;
+  if(rows.some(row=>row.some(x=>x!==inf&&!Number.isSafeInteger(x))))
+    return quadraticJoinRows(rows,u,e,out,label);
+  function classify(costs){
+    const feasible=[0,1,2].filter(s=>costs[s]!==inf);
+    if(!feasible.length)return null;
+    const survivors=feasible.filter(s=>!feasible.some(t=>
+      t<s?costs[t]<=costs[s]:t>s&&costs[t]+t-s<=costs[s]));
+    const s=survivors[0], flexible=Number(survivors.length===2);
+    return {s,flexible};
+  }
+  for(const costs of rows){
+    const choice=classify(costs);
+    if(!choice)return out?answer:best;
+    const {s,flexible}=choice;
+    baselineCost+=costs[s];
+    baselineSurplus+=s-1;
+    flexibleCount+=flexible;
+  }
+  for(const kind of e?[...(out?["out"]:[]),"pair"]:["none"]){
+    const pair=kind==="pair", roleCount=Number(out)+2*Number(pair);
+    const ordinary=rows.length-roleCount;
+    if(ordinary<0||ordinary%2)continue;
+    const roleSpace=4**roleCount, open=roleSpace-1;
+    let states=new Map([[((3*4)*roleSpace+open),{code:open,removed:0,flex:0,cost:0}]]);
+    for(const row of rows){
+      const {s,flexible}=classify(row);
+      const next=new Map(states);
+      for(const state of states.values()){
+        for(let role=0;role<roleCount;role++){
+          if(((state.code>>(2*role))&3)!==3)continue;
+          for(let type=0;type<3;type++){
+            if(row[type]===inf)continue;
+            const code=state.code-((3-type)<<(2*role));
+            const removed=state.removed+s-1;
+            const flex=state.flex+flexible;
+            const cost=state.cost+row[type]-row[s];
+            const key=((removed+3)*4+flex)*roleSpace+code;
+            if(!next.has(key)||cost<next.get(key).cost){
+              next.set(key,{code,removed,flex,cost});
+            }
+          }
+        }
+      }
+      states=next;
+    }
+    for(const {code,removed,flex,cost} of states.values()){
+      const types=Array.from({length:roleCount},(_,i)=>(code>>(2*i))&3);
+      if(types.includes(3))continue;
+      const a=out?types.shift():-1,[x,y]=types;
+      const available=flexibleCount-flex;
+      stocksFor(u,Number(out)+Number(pair),ordinary>0,(allocation,remain)=>{
+        const deficit=baselineSurplus-removed+2*remain;
+        const below=Math.max(0,Math.min(available,Math.floor(-deficit/2)));
+        const above=Math.min(available,below+1);
+        const ordinaryCost=Math.min(
+          Math.max(0,deficit+2*below)-below,
+          Math.max(0,deficit+2*above)-above);
+        const base=baselineCost+cost+ordinaryCost;
+        const special=pair?transfers(x,allocation.at(-1),1):[[0,0]];
+        for(const [state,specialCost] of special){
+          const score=base+specialCost+(pair?close(state,y):0);
+          if(!out)best=Math.min(best,score);
+          else for(const [p,z] of transfers(a,allocation[0],Number(kind==="out"))){
+            const [q,w]=label===undefined?[p,0]:addLabel(p,label);
+            answer[q]=Math.min(answer[q],score+z+w);
+          }
+        }
+      });
+    }
+  }
+  return out?answer:best;
 }
 
 function reduced(V,F,l,r){
@@ -182,4 +258,4 @@ function reduced(V,F,l,r){
   for(let i=0;i<roots.length;i++)if(!visited.has(i))constant+=network(i);
   return constant;
 }
-if(typeof module!=="undefined")module.exports={reduced,append,close,words,local,joinRows};
+if(typeof module!=="undefined")module.exports={reduced,append,close,words,local,joinRows,quadraticJoinRows};
