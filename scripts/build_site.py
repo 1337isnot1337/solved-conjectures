@@ -27,7 +27,7 @@ import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
 REPOSITORY = "https://github.com/1337isnot1337/solved-conjectures"
-DEFAULT_URL = "https://1337isnot1337.github.io/solved-conjectures/"
+DEFAULT_URL = "https://itsdavis.com/solved-conjectures/"
 SITE_NAME = "Solved conjectures"
 READER = "markdown+gfm_auto_identifiers+autolink_bare_uris+tex_math_single_backslash+tex_math_dollars+task_lists-smart"
 STATUS_LABELS = {
@@ -836,7 +836,7 @@ class Builder:
 </main>
 <footer class="site-footer">
   <div class="container footer-inner">
-    <p>Maintained by <a href="https://1337isnot1337.github.io/">Cinna Davis</a>. Research with GPT-6.2 Astra. External contributions are credited individually.</p>
+    <p>Maintained by <a href="https://itsdavis.com/">Cinna Davis</a>. Research with GPT-6.2 Astra. External contributions are credited individually.</p>
     <nav aria-label="Footer navigation">{source_link}<a href="{self.url('catalogue/#primary-sources')}">Primary sources</a><a href="{self.url('history/')}">History</a>{revision}</nav>
   </div>
 </footer>

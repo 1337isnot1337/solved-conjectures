@@ -2,7 +2,7 @@
 
 Mathematical proofs, counterexamples, and partial results in combinatorics, number theory, graph theory, and discrete geometry. Includes Lean 4 formalizations and reproducible verification code.
 
-Curated by [Cinna Davis](https://1337isnot1337.github.io/) and GPT-6.2 Astra. External contributions have separate result-level credit.
+Curated by [Cinna Davis](https://itsdavis.com/) and GPT-6.2 Astra. External contributions have separate result-level credit.
 
 [Search the collection](https://itsdavis.com/solved-conjectures/) · [Full catalogue](CONTENTS.md) · [Verification](docs/verification.md) · [Lean status](docs/lean-status.md) · [History](HISTORY.md)
 

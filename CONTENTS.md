@@ -1,6 +1,6 @@
 # Mathematical conjectures: catalogue of results
 
-[Home](README.md) · [Search the collection](https://1337isnot1337.github.io/solved-conjectures/) · [Verification](docs/verification.md) · [Lean status](docs/lean-status.md)
+[Home](README.md) · [Search the collection](https://itsdavis.com/solved-conjectures/) · [Verification](docs/verification.md) · [Lean status](docs/lean-status.md)
 
 Each entry links to the mathematical argument and its accompanying checks. The claims below retain the scope stated in the notes; formalization status is tracked separately.
 

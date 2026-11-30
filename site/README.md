@@ -1,6 +1,6 @@
 # Research site
 
-The public reading site is [1337isnot1337.github.io/solved-conjectures](https://itsdavis.com/solved-conjectures/).
+The public reading site is [itsdavis.com/solved-conjectures](https://itsdavis.com/solved-conjectures/).
 
 The generator reads the repository's current Markdown. It publishes a complete HTML catalogue, individual result pages, proofs, supporting notes, verification guidance, and history. Search works in the browser. Every result and proof remains readable without JavaScript.
 
@@ -66,6 +66,6 @@ The root README Results table is ranked by mathematical significance and supplie
 
 Check the [live catalogue provenance](https://itsdavis.com/solved-conjectures/catalogue-provenance.json) and [live build manifest](https://itsdavis.com/solved-conjectures/build-manifest.json) after publication. A current-mode deployment must contain the published commit or a newer commit that includes it. A dated fallback is not a current release. Record and resolve pending or failed deployments instead of declaring synchronization.
 
-The generated `sitemap.xml` belongs to the project path. The host's root sitemap must reference it. Crawler policy belongs in `https://1337isnot1337.github.io/robots.txt`; a project-level `robots.txt` would not control crawling.
+The generated `sitemap.xml` belongs to the project path. The host's root sitemap must reference it. Crawler policy belongs in `https://itsdavis.com/robots.txt`; a project-level `robots.txt` would not control crawling.
 
 The canonical URL and source slugs remain stable when display titles change. Source file links point to GitHub; proof PDFs and images are copied into the site.
