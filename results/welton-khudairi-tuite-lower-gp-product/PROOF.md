@@ -1,5 +1,7 @@
 # Welton–Khudairi–Tuite lower general position product conjecture
 
+**Prior work (note added 29 November 2026).** The conjecture refuted below already had a public counterexample when this proof was written. River Zhang, *A sharp lower general-position bound for Cartesian products*, Zenodo, created 15 October 2026, [doi:10.5281/zenodo.23383004](https://doi.org/10.5281/zenodo.23383004), constructs for every $`r\ge6`$ two connected graphs of diameter two, with lower general position numbers $`r`$ and at least $`r`$, whose Cartesian product has lower general position number 5. This refutes the same inequality, Conjecture 3 of the journal version and Conjecture 2.10 of arXiv:2404.19451v1, by an unbounded margin. Priority belongs to that preprint, and it should be cited as the original source. The different counterexample below was first posted on 26 November 2026 in [issue #854](https://github.com/1337isnot1337/solved-conjectures/issues/854), and the repository's search at that time did not find the preprint. It is kept as a later derivation. It is not a first resolution, and it is not counted as one.
+
 **Disproved.** For every integer $M\ge7$ there are finite connected graphs $G_M,H_M$ with
 ```math
 \mathop{\mathrm{gp}}\nolimits^{-}(G_M)=M,\qquad

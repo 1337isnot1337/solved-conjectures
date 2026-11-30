@@ -1,5 +1,7 @@
 # Nuttall's conjecture
 
+**Prior work (note added 29 November 2026).** Nuttall's Conjecture 1 already had a public proof when this one was written. Felix Cristiano Paim Kessler, *Eventual Sign-Regularity of Nuttall Cumulants: Finiteness in Conjecture 1*, Zenodo, created 17 August 2026, [doi:10.5281/zenodo.21986959](https://doi.org/10.5281/zenodo.21986959), Theorem 6.2, proves that for every order $`r>1`$ there is an $`M_r`$ such that the kernel $`K_m`$ is sign-reverse regular of order $`r`$ for every $`m\ge M_r`$. Hence the least index $`m(r)`$ is finite, which is Conjecture 1 as Nuttall states it, with Karlin's sign-reverse regularity. Priority belongs to that preprint, and it should be cited as the original source. The proof below was first posted on 20 November 2026 in [issue #121](https://github.com/1337isnot1337/solved-conjectures/issues/121), and the repository's search at that time did not find the preprint. It is kept as a later derivation, together with its strict-sign statement and Lean formalization. It is not a first resolution, and it is not counted as one.
+
 Status, 20 November 2026: complete proof of the full cumulant conjecture, with an independent internal mathematical review and a bounded primary-source prior-art audit recorded below. The argument is unconditional and uses no computation or Lean. It arose from the Riemann-hypothesis applications campaign. Internal review is not external peer review, and priority is not certified.
 
 ## 1. Exact target

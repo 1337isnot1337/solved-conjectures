@@ -79,14 +79,22 @@ UNRANKED_SUPPLEMENTS = {
     "alexandersson-fuss-catalan",
     "benfield-lippard-waring-gap-parity",
     "byrne-tait-odd-sidon",
+    "cut-family-b",
     "erdos-hajnal-ordinal-square-chromatic",
     "han-sabag-kostina-hassibi",
+    "heim-neuhauser-ordinary-darcais-root",
     "hkm-ehrhart",
+    "juhnke-lattice-paths",
     "lambie-hanson-uhrik-disjoint-type-guessing",
+    "ma-tang-random-subset-sums",
+    "nuttall-cumulants",
     "sokal-apery-moment-threshold",
     "steinerberger-one-sided-delay-rigidity",
     "tight-seven-speeds",
     "tight-six-speeds",
+    "wang-yang",
+    "welton-khudairi-tuite-lower-gp-product",
+    "zhang-deletion-values",
 }
 SCOPE_LABELS = {"partial": "Partial result on an open problem", "supplement": "Unranked supplement"}
 PARTIAL_CATEGORIES = {

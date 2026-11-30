@@ -1,5 +1,7 @@
 # Source, priority and review
 
+**Correction (29 November 2026).** The prior-resolution search recorded below missed an earlier public disproof: River Zhang, Zenodo, created 15 October 2026, [doi:10.5281/zenodo.23383004](https://doi.org/10.5281/zenodo.23383004). Any statement below that no earlier resolution was found is superseded. See the prior-work note in the [proof](PROOF.md).
+
 ## Exact target
 
 Eartha Kruft Welton, Sharif Khudairi and James Tuite, [*Lower General Position in Cartesian Products*](https://doi.org/10.22049/cco.2024.29171.1879), Communications in Combinatorics and Optimization 10 (2025), 110–125, [journal Conjecture 3, p. 117](https://oro.open.ac.uk/98050/9/98050final.pdf), [arXiv:2404.19451, Conjecture 2.10](https://arxiv.org/html/2404.19451#S2). The conjecture compares the least size of a maximal general position set in the Cartesian product to the smaller corresponding factor invariant. All constructed graphs are finite, connected and simple. The family runs over every integer parameter at least seven.

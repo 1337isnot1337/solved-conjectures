@@ -1,5 +1,18 @@
 # History
 
+## 29 November 2026 — Eight results unranked after confirmed earlier resolutions
+
+A [prior-resolution audit of all 198 ranked results](docs/verification/prior-art-audit-20261129/README.md) found earlier public resolutions of eight. Their rows are removed from the README Results table, and none counts as a new resolution. The result directories, proofs, checks and Lean files are kept as later derivations. Each proof now opens with a prior-work note linking the original source, and the entries are registered as unranked supplements.
+
+- Nuttall's conjecture: Conjecture 1 was proved in [Felix Kessler's Zenodo preprint](https://doi.org/10.5281/zenodo.21986959), created 17 August 2026. [Note](results/nuttall-cumulants/PROOF.md)
+- Ma–Tang’s random subset-sum threshold conjecture: Problem 4.1 was answered in [Akihiro Koide's figshare preprint](https://doi.org/10.6084/m9.figshare.34528845.v1), created 15 October 2026. [Note](results/ma-tang-random-subset-sums/PROOF.md)
+- Heim–Neuhauser’s ordinary D’Arcais root conjecture: proved in [Haoyuan Wu's Zenodo preprint](https://doi.org/10.5281/zenodo.24246361), created 15 November 2026. [Note](results/heim-neuhauser-ordinary-darcais-root/PROOF.md)
+- Juhnke’s arbitrary-step lattice-path log-concavity conjecture: proved, with a Lean proof, in [Principia Math's MathDB problem 405093](https://github.com/PrincipiaMathOrg/math-solutions/blob/d666d137cffe0919704062a655d41d3bd86bce6f/mathdb/Principia/MathDB/Problem405093.lean), pushed 26 October 2026. [Note](results/juhnke-lattice-paths/PROOF.md)
+- Welton–Khudairi–Tuite lower general position product conjecture: refuted in [River Zhang's Zenodo preprint](https://doi.org/10.5281/zenodo.23383004), created 15 October 2026. [Note](results/welton-khudairi-tuite-lower-gp-product/PROOF.md)
+- Zhang's Question 8.4: answered by a Lean proof merged in the Omega Institute tracker, [pull request 13635](https://github.com/the-omega-institute/trureturing/pull/13635) of 6 October 2026, and by [Yancheng Jason Peng's Zenodo preprint](https://doi.org/10.5281/zenodo.24363090) of 19 November 2026. [Note](results/zhang-deletion-values/PROOF.md)
+- CUT Family B: Ellis and Thanatipanonda's Conjecture 2 was proved by the same argument in the Omega Institute tracker, [issue 19829](https://github.com/the-omega-institute/trureturing/issues/19829) of 21 October 2026, which leaves one finite residue range to the first-period table. [Note](results/cut-family-b/PROOF.md)
+- Wang–Yang's conjecture: implied by [Domingos Salazar's arXiv:2607.09868](https://arxiv.org/abs/2607.09868) of 10 July 2026, whose §7.3 answers the open problem stated after Conjecture 1.10. The representation in his proof and Hardy's theorem refute Conjecture 1.10, though the paper does not state it. [Note](results/wang-yang/PROOF.md)
+
 ## 29 November 2026 — Csordas–Vishnyakova conjecture scope
 
 The [result page](results/csordas-vishnyakova/) and [proof](results/csordas-vishnyakova/PROOF.md#4-scope-and-the-role-of-the-growth-assumption) now explain that Conjecture 3.6 omits the genus hypothesis on purpose. The paper removes that hypothesis for the generalized real and complex Laguerre inequalities and conjectures the same for Cardon’s criterion. The counterexample shows that the extension fails for p(z)=z⁴+z²+1, while the paper’s Theorem 2.3 already covers p(z)=1+z². The result, its rank and its verification status are unchanged.

@@ -1,5 +1,7 @@
 # Juhnke’s conjecture
 
+**Prior work (note added 29 November 2026).** Juhnke's Conjecture 6 already had a public proof when this one was written. Principia Math's MathDB problem 405093 proves that the same path counts are log-concave and unimodal for every $`d\ge4`$. GitHub's push records date its [Lean formalization](https://github.com/PrincipiaMathOrg/math-solutions/blob/d666d137cffe0919704062a655d41d3bd86bce6f/mathdb/Principia/MathDB/Problem405093.lean) in `PrincipiaMathOrg/math-solutions` to 26 October 2026 and its [written solution](https://github.com/PrincipiaMathOrg/math-solutions/blob/34b8b155d7db464ad7306f70b16d3af9cee34501/site-backup/mathdb-405093/mathdb-405093-solution.tex) to 27 October 2026. Priority belongs to that work, and it should be cited as the original source. The proof below was first posted on 24 November 2026 in [issue #463](https://github.com/1337isnot1337/solved-conjectures/issues/463), and the repository's search at that time did not find it. The remaining cases $`d=2,3`$ are immediate. It is kept as a later derivation, together with its Lean formalization. It is not a first resolution, and it is not counted as one.
+
 **Result:** The sequence of arbitrary-step east/north lattice paths by number of steps, with the two endpoints in Juhnke's stated Conjecture 6, is log-concave and hence unimodal in every dimension. This is the lattice-path conjecture in the 2026 Oberwolfach report, not the distinct coherent-path Conjecture 5.
 
 ## Exact statement and reduction to runs

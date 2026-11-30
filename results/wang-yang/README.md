@@ -1,5 +1,7 @@
 # Wang–Yang's conjecture
 
+**Prior work.** The failure of Conjecture 1.10 follows from Domingos S. P. Salazar, [arXiv:2607.09868](https://arxiv.org/abs/2607.09868), 10 July 2026, §7.3, which answers the open problem that Wang and Yang pose after the conjecture: by the proof of his Theorem 7.3, completely monotone coefficients would make the generating function positive on the real line, while Hardy's theorem gives it real zeros. Salazar does not state this consequence. Cite that paper for the implication. This page records a later derivation first posted on 20 November 2026, with a stronger fixed-index sign oscillation. It is unranked and is not counted as a new resolution. [Details](PROOF.md)
+
 Complete proposed disproof of the author-manuscript Conjecture 1.10: for every fixed coefficient index, the signed forward differences of the Xi coefficients have infinitely many values of each strict sign. Final journal wording has not been checked; the adjacent logarithmic conjecture is separate.
 
 **Status:** complete proposed result for the stated scope; internally reviewed, not Lean-formalized or externally refereed. Prior-art findings are bounded; exclusive priority is not claimed.

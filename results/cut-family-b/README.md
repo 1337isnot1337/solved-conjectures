@@ -2,6 +2,8 @@
 
 [Collection](../../README.md) · [Catalogue](../../CONTENTS.md) · [Verification](../../docs/verification.md) · [Lean status](../../docs/lean-status.md)
 
+**Prior work.** Ellis and Thanatipanonda's Conjecture 2 was already proved, by the same argument, in the Omega Institute's `trureturing` tracker, [issue 19829](https://github.com/the-omega-institute/trureturing/issues/19829), opened on 21 October 2026. Cite that proof for the conjecture. This page records a later derivation first committed on 18 November 2026, with the converse for every $`y<3x`$ and a Lean proof. It is unranked and is not counted as a new resolution. [Details](PROOF.md)
+
 ## Result
 
 For CUT Family B, let `x` be the least even cut and `y` the least odd cut above 1. Ellis and Thanatipanonda’s Conjecture 2 asks whether `y > 3x` implies that the nim-sequence agrees with the base game `{1,x}` at every positive pile size. The proof establishes this implication and its converse.

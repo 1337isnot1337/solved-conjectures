@@ -1,0 +1,199 @@
+path	screen_verdict	disposition	earliest_overlapping_source	source_date
+results/abreu-brondani-adjacency-nordhaus-gaddum	CLEAR	kept		
+results/alexandersson-graphical-dist	CLEAR	kept		
+results/alexandersson-parking-excedance	CLEAR	kept		
+results/alexandersson-transportation	LATER-ONLY	kept	https://github.com/PerAlexandersson/RealRooted/issues/2627#issuecomment (2026-11-27T07:09:52Z)	2026-11-27T07:09:52Z
+results/almiron-moyano-wilf-module-questions	CLEAR	kept		
+results/asgarli-ghioca-yip-blocking-pencil	CLEAR	kept		
+results/athanasiadis-chapoton-polar-duality	CLEAR	kept		
+results/babai-spectrum-paths	CLEAR	kept		
+results/baricz-pogany-coefficients	CLEAR	kept		
+results/barrett-evans-hall-kempton-dandelion	CLEAR	kept		
+results/barrett-evans-hall-kempton-se	PARTIAL-OVERLAP	kept	https://doi.org/10.5281/zenodo.21350056	2026-07-14T04:52:09Z
+results/batista-egyptian-fractions	CLEAR	kept		
+results/benfield-lippard-waring-gap-symmetry	CLEAR	kept		
+results/bernardi-morales-delta	CLEAR	kept		
+results/betermin-fcc-bcc-cold-spots	PARTIAL-OVERLAP	kept	https://doi.org/10.5281/zenodo.23567522	2026-10-22T14:14:05Z
+results/braun-bruegge-bicyclic-facets	CLEAR	kept		
+results/braun-bruegge-minimum-facets	PARTIAL-OVERLAP	kept	https://arxiv.org/abs/2312.11287	2023-12-18
+results/brown-cameron-stability	CLEAR	kept		
+results/brown-mol	LATER-ONLY	kept	https://github.com/the-omega-institute/trureturing/issues/34339	2026-11-26T01:23:19Z
+results/builder-blocker-general-position-complexity	CLEAR	kept		
+results/burstein-a218225-enumeration	CLEAR	kept		
+results/burstein-descent-top-shape-wilf	CLEAR	kept		
+results/buys-van-den-heuvel-kang-occupancy	LATER-ONLY	kept	https://doi.org/10.5281/zenodo.24625423	2026-11-28T10:41:07Z
+results/caiolo-ferroni-hoster	LATER-ONLY	kept	https://doi.org/10.5281/zenodo.24573344	2026-11-27T00:15:16Z
+results/cameron-clow-claw-free-path-perfect	CLEAR	kept		
+results/cameron-clow-co-diamond-path-perfect	CLEAR	kept		
+results/cameron-clow-twok2-free-path-perfect	CLEAR	kept		
+results/cardon-zero-sector	CLEAR	kept		
+results/chappelon-ramirez-stamate-leaf-type	CLEAR	kept		
+results/chaudhary-khmiri-mazhouda	CLEAR	kept		
+results/chen-khare-sahi-jack	CLEAR	kept		
+results/chen-khare-sahi-macdonald	CLEAR	kept		
+results/chen-kitaev-zhang-records	LATER-ONLY	kept	https://doi.org/10.5281/zenodo.24607138	2026-11-27T21:53:31Z
+results/chen-parity-free-exact-one-marker	CLEAR	kept		
+results/chen-prescribed-parity-exact-one-marker	CLEAR	kept		
+results/chern-fu-lin-joint-eulerian	CLEAR	kept		
+results/chern-fu-lin-three-statistic	CLEAR	kept		
+results/cioba-savvas-shutout-number	CLEAR	kept		
+results/circular-index-complete-minus-edge	CLEAR	kept		
+results/circular-index-complete-minus-edges	CLEAR	kept		
+results/circular-index-upper-half-circulants	CLEAR	kept		
+results/claesson-dukes-steingrimsson-stack-sorting	CLEAR	kept		
+results/coffey-smith	CLEAR	kept		
+results/constant-weight-strong-wom	CLEAR	kept		
+results/coulangeon-lazzarini-two-shells	CLEAR	kept		
+results/csordas-vishnyakova	CLEAR	kept		
+results/curgus-mascioni-frechet	CLEAR	kept		
+results/currie-conjecture-19	CLEAR	kept		
+results/cut-arithmetic-periodicity	CLEAR	kept		
+results/cut-family-b	LIKELY-PRIOR	unranked: earlier resolution	https://github.com/the-omega-institute/trureturing/issues/19829	2026-10-21T06:29:58Z
+results/cyrusian-kaplan-ordinarization	PARTIAL-OVERLAP	kept	https://doi.org/10.5281/zenodo.24430898	2026-11-22T00:29:22Z
+results/dallara-dumitrescu-cube-covering	CLEAR	kept		
+results/darcais-distinct-right-half-plane-zeros	CLEAR	kept		
+results/de-berg-sadhukhan-spieksma-one-stable-domination	CLEAR	kept		
+results/de-berg-sadhukhan-spieksma-stable-domination-threshold	CLEAR	kept		
+results/de-verclos-projective-rigidity	CLEAR	kept		
+results/defant-engen-miller-lassalle	CLEAR	kept		
+results/distance-graph-densities	CLEAR	kept		
+results/dospolova-germanskov-zaporozhets	PARTIAL-OVERLAP	kept	https://arxiv.org/abs/2305.13428v3	2023
+results/dukes-revstack	CLEAR	kept		
+results/eight-speed-spectrum	PARTIAL-OVERLAP	kept	https://github.com/LeeMarshall1113/ai-math-results/tree/a43cb0b9e0b6f762118b2acb8ee62cd31bdcbc89/results/lonely-runner-tight-6-7	2026-10-29T09:48:12Z
+results/ekhad-zeilberger-unfair-bet	CLEAR	kept		
+results/erdos-607-line-sizes	PARTIAL-OVERLAP	kept	https://github.com/manman4/OEIS_04/tree/d4dc4cc68401bc378642ce118fe884f1c6fed5b2/401/401948	2026-11-10T00:57:36Z
+results/erdos-arbitrary-cardinal-bipartization	PARTIAL-OVERLAP	kept	https://arxiv.org/abs/1902.08177	2019-02-21
+results/erdos-galvin-hajnal-continuum-rainbow-star	CLEAR	kept		
+results/erdos-galvin-hajnal-four-configuration-avoidance	CLEAR	kept		
+results/erdos-galvin-hajnal-half-overlap-hypergraphs	CLEAR	kept		
+results/erdos-galvin-hajnal-link-path-partition	CLEAR	kept		
+results/erdos-galvin-hajnal-rainbow-star-girth	CLEAR	kept		
+results/erdos-galvin-hajnal-repeated-pair-partition	CLEAR	kept		
+results/erdos-galvin-hajnal-shelah-graph-avoidance	CLEAR	kept		
+results/erdos-general-position-pinned-distances	CLEAR	kept		
+results/erdos-gyarfas-point-degree-spectrum	CLEAR	kept		
+results/erz-big-descent-schur	PARTIAL-OVERLAP	kept	https://doi.org/10.5281/zenodo.24053986	2026-11-08T13:45:23Z
+results/fan-interval-riesz-capacity	CLEAR	kept		
+results/fan-tringali-power-monoid-lengths	PARTIAL-OVERLAP	kept	https://arxiv.org/abs/2508.10209	2025-08-13
+results/feldheim-weighted-tail	CLEAR	kept		
+results/feray-conjugate-power-word	CLEAR	kept		
+results/fernandes-two-token-chromatic	CLEAR	kept		
+results/ferreira-simon-beta-prime	CLEAR	kept		
+results/ferreira-simon-diagonal	CLEAR	kept		
+results/ferreira-simon-stochastic	CLEAR	kept		
+results/ferreira-simon-wright	CLEAR	kept		
+results/ferroni-higashitani-early-interior-ehrhart	PARTIAL-OVERLAP	kept	https://arxiv.org/abs/2609.10513	2026-09-09
+results/ferroni-pagaria-vecchi-type-b	CLEAR	kept		
+results/fiscus-grid-game	CLEAR	kept		
+results/five-speed-spectrum	LATER-ONLY	kept	https://doi.org/10.5281/zenodo.24358071	2026-11-19T03:18:33Z
+results/fmp-cylindric	CLEAR	kept		
+results/fractional-general-position-square-grids	LATER-ONLY	kept	https://doi.org/10.5281/zenodo.24612792	2026-11-27T23:39:33Z
+results/frankl-geher-sagdeev-toth-strict-convexity	CLEAR	kept		
+results/gajser-mohar-polynomial-normal-cover	CLEAR	kept		
+results/gawron-miska-ulas-thue-morse-sign-density	CLEAR	kept		
+results/gawron-miska-ulas-thue-morse-valuation	CLEAR	kept		
+results/gawron-ulas-partition-signs	CLEAR	kept		
+results/general-position-nordhaus-gaddum	CLEAR	kept		
+results/general-position-oriented-trees	CLEAR	kept		
+results/gilmore-crossing-nesting	CLEAR	kept		
+results/graffiti-pc-318	LATER-ONLY	kept	https://github.com/DomTheDeveloper/formal-conjectures/pull/296	2026-11-24T20:17:44Z
+results/gravgaard-lee-diameter-condition	CLEAR	kept		
+results/gravgaard-lee-large-luroth	CLEAR	kept		
+results/gravgaard-lee-mixed-luroth	CLEAR	kept		
+results/gravgaard-lee-upper-lower-luroth	CLEAR	kept		
+results/gyarfas-planar-degree-repetition	CLEAR	kept		
+results/hajdu-sarkozy-shifted-power-perturbations	PARTIAL-OVERLAP	kept	https://arxiv.org/abs/2501.16620	2025
+results/hajdu-sarkozy-shifted-products	CLEAR	kept		
+results/han-spherical-harmonic-saturation	CLEAR	kept		
+results/haralambis-three-differences	CLEAR	kept		
+results/hartke-stolee-west-yancey-matching-excess	CLEAR	kept		
+results/hegyvari-floor-doubling	PARTIAL-OVERLAP	kept	https://www.erdosproblems.com/forum/thread/354	2025-09-20
+results/heim-neuhauser-ordinary-darcais-root	CONFIRMED-PRIOR	unranked: earlier resolution	https://doi.org/10.5281/zenodo.24246361	2026-11-15T13:04:05Z
+results/heim-neuhauser-plane-partition-polynomization	CLEAR	kept		
+results/heim-neuhauser-troeger-plane-partition-turan	CLEAR	kept		
+results/heinig-andrasfai-bipartification	CLEAR	kept		
+results/hornak-wozniak	CLEAR	kept		
+results/johnson-pfaffian	CLEAR	kept		
+results/juhnke-lattice-paths	CONFIRMED-PRIOR	unranked: earlier resolution	https://github.com/PrincipiaMathOrg/math-solutions/blob/d666d137cffe0919704062a655d41d3bd86bce6f/mathdb/Principia/MathDB/Problem405093.lean	2026-10-26T12:47:29Z
+results/kauers-koutschan-recurrence	CLEAR	kept		
+results/kovalev-hardy-duality	CLEAR	kept		
+results/kovalev-lipschitz-clustering	CLEAR	kept		
+results/kvz-gamma-quotient	CLEAR	kept		
+results/l-solitaire-limit-shapes	CLEAR	kept		
+results/langi-wang-convex-tiling	CLEAR	kept		
+results/li-coefficient-sign	PARTIAL-OVERLAP	kept	https://arxiv.org/abs/2610.39481v1	2026-10-29
+results/liang-03123-slice	CLEAR	kept		
+results/liang-slice-period	CLEAR	kept		
+results/loneliness-on-a-hyperplane	CLEAR	kept		
+results/lopez-pouso-segura-bessel	CLEAR	kept		
+results/lopez-pouso-segura-quadrature	CLEAR	kept		
+results/lower-oriented-general-position-np-hardness	CLEAR	kept		
+results/lyon-gamma-median	CLEAR	kept		
+results/ma-tang-random-subset-sums	CONFIRMED-PRIOR	unranked: earlier resolution	https://doi.org/10.6084/m9.figshare.34528845.v1	2026-10-15T09:59:33Z
+results/malek-subpermanent	CLEAR	kept		
+results/mallik-diwan-kothari-degree-count	LATER-ONLY	kept	https://github.com/lefttosolve2/open-math-agents/pull/5521	2026-11-27T11:01:13Z
+results/mccrea-single-crossover	CLEAR	kept		
+results/mcnamara-steingrimsson-rank-unimodality	CLEAR	kept		
+results/merlini-sala-sala	CLEAR	kept		
+results/meylender-thalmaier-truncated-square	CLEAR	kept		
+results/misere-domination-game	CLEAR	kept		
+results/mobile-general-position-complexity	CLEAR	kept		
+results/monophonic-product-nordhaus-gaddum	PARTIAL-OVERLAP	kept	https://doi.org/10.5281/zenodo.23915320	2026-11-03T17:10:01Z
+results/nathanson-sidon-systems	CLEAR	kept		
+results/nemeth-seberry-shu	CLEAR	kept		
+results/nonmixed-gap-packing	CLEAR	kept		
+results/normalized-nordhaus-gaddum	CLEAR	kept		
+results/novelli-thibon	CLEAR	kept		
+results/nuttall-cumulants	CONFIRMED-PRIOR	unranked: earlier resolution	https://doi.org/10.5281/zenodo.21986959	2026-08-17T23:57:23Z
+results/oravcova-sotak	CLEAR	kept		
+results/oriented-general-position-spectrum-nonconstancy	CLEAR	kept		
+results/pantone-bona-asymptotic	CLEAR	kept		
+results/pantone-bona-second-largest-terminal	CLEAR	kept		
+results/pantone-bona-second-smallest-terminal	CLEAR	kept		
+results/pantone-bona-third-largest-terminal	CLEAR	kept		
+results/permutation-digraph-general-position	CLEAR	kept		
+results/perron-root-permanental-compounds	CLEAR	kept		
+results/pham-denominator-degree	CLEAR	kept		
+results/plambeck-siegel-03312	CLEAR	kept		
+results/planar-subtraction-games	CLEAR	kept		
+results/pomerance-sarkozy-fluctuations	CLEAR	kept		
+results/pula-song-wanless	PARTIAL-OVERLAP	kept	https://doi.org/10.1016/j.laa.2010.08.015	2010-09-21
+results/rectangle-partition-asymptotics	CLEAR	kept		
+results/revised-tan-zhou-luroth	CLEAR	kept		
+results/roos-seiringer-kernel	CLEAR	kept		
+results/rossi-permutohedron-roots	LATER-ONLY	kept	https://doi.org/10.5281/zenodo.24569714	2026-11-26T19:34Z
+results/sagan-swanson-normality	CLEAR	kept		
+results/sagan-wilson-plactic	PARTIAL-OVERLAP	kept	https://arxiv.org/abs/2512.21401	2025-12-24
+results/sagan-wilson-plactic-mode	CLEAR	kept		
+results/separable-derangements-asymptotic	CLEAR	kept		
+results/separable-derangements-limit	CLEAR	kept		
+results/seven-speed-spectrum	PARTIAL-OVERLAP	kept	https://github.com/LeeMarshall1113/ai-math-results/tree/a43cb0b9e0b6f762118b2acb8ee62cd31bdcbc89/results/lonely-runner-tight-6-7	2026-10-29T09:48:12Z
+results/shumyatsky-conjugate-prime-spectrum	PARTIAL-OVERLAP	kept	https://www.mathnet.ru/eng/timm977	2013
+results/simmons-weiss-hausdorff	CLEAR	kept		
+results/simon-stable-infimum	CLEAR	kept		
+results/six-speed-spectrum	PARTIAL-OVERLAP	kept	https://github.com/LeeMarshall1113/ai-math-results/tree/a43cb0b9e0b6f762118b2acb8ee62cd31bdcbc89/results/lonely-runner-tight-6-7	2026-10-29T09:48:12Z
+results/sobolewski-ulas-exception-regularity	CLEAR	kept		
+results/sonntag-teichert	CLEAR	kept		
+results/spivey-multiplayer-war	LATER-ONLY	kept	https://doi.org/10.5281/zenodo.24662281	2026-11-29T20:12:10Z
+results/steiner-triple-system-sail	LATER-ONLY	kept	https://github.com/Udongein9961/steiner-sail-bounds	2026-11-28T05:07:17Z
+results/steinerberger-closed-geodesic-compactness	CLEAR	kept		
+results/steinerberger-feldheim-tail	CLEAR	kept		
+results/steinerberger-greedy-fourier	CLEAR	kept		
+results/steinerberger-small-average-eigenfunction-norms	CLEAR	kept		
+results/steinke-zakynthinou-thresholds	CLEAR	kept		
+results/symmetric-four-point-density	CLEAR	kept		
+results/tight-eight-speeds	CLEAR	kept		
+results/tight-eleven-to-fourteen	CLEAR	kept		
+results/tight-nine-speeds	CLEAR	kept		
+results/tom-vailaya-weighted-trace	CLEAR	kept		
+results/two-difference-motzkin	PARTIAL-OVERLAP	kept	https://doi.org/10.1016/j.dam.2026.02.005	2026-02-14
+results/ulas-disjoint-square-blocks	PARTIAL-OVERLAP	kept	https://doi.org/10.1016/j.indag.2011.11.002	2012-01-28
+results/vishnyakova-root-radius	PARTIAL-OVERLAP	kept	https://github.com/the-omega-institute/trureturing/issues/5907	2026-09-06T17:50:26Z
+results/wang-yang	PARTIAL-OVERLAP	unranked: earlier resolution	https://arxiv.org/abs/2607.09868	2026-07-10T18:01:41Z
+results/wang-yang-fuss-narayana	CLEAR	kept		
+results/welton-khudairi-tuite-lower-gp-product	CONFIRMED-PRIOR	unranked: earlier resolution	https://doi.org/10.5281/zenodo.23383004	2026-10-15T04:10:30Z
+results/xu-zhou-laplacian-diameter	CLEAR	kept		
+results/zeng-unscaled-interlacing	CLEAR	kept		
+results/zhang-deletion-values	CONFIRMED-PRIOR	unranked: earlier resolution	https://github.com/the-omega-institute/trureturing/pull/13635	2026-10-06T00:19:10Z
+results/zhang-uncountable-triple-rainbow	CLEAR	kept		
+results/zhu-jacobi-stirling	LATER-ONLY	kept	https://doi.org/10.5281/zenodo.24332239	2026-11-21T06:36:14Z
