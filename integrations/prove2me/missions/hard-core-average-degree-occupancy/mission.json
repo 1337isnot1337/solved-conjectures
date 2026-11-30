@@ -1,0 +1,59 @@
+{
+  "name": "Buys–van den Heuvel–Kang hard-core occupancy at average degree",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeAverageDegreeOccupancy.pointwise",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeAverageDegreeOccupancy",
+      "title": "Buys–van den Heuvel–Kang hard-core occupancy at average degree — definitions",
+      "file": "Definitions/Def_Prove2MeAverageDegreeOccupancy.lean",
+      "natural_language_statement": "The triangle predicate excludes three pairwise adjacent vertices. Average degree counts ordered adjacent pairs per vertex. The occupancy is weighted cardinality over total weight and vertex count, summing only over independent vertex subsets. W is the supremum of the nonnegative solutions to w exp(w) = x, the principal branch for nonnegative x.",
+      "source": "Buys–van den Heuvel–Kang, Triangle-free graphs with the fewest independent sets, Conjecture 12 and Conjecture 12 redux, https://arxiv.org/pdf/2503.10002v2#page=10",
+      "tags": [
+        "graph-theory",
+        "probability",
+        "independent-sets"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "a5a299ec9ebe0a63e74517b1eaa4a41bde37397ff264d13db9f90f6139ca0a0e"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeAverageDegreeOccupancy.pointwise",
+      "title": "Pointwise Lambert W bound including average degree two",
+      "file": "missions/hard-core-average-degree-occupancy/goal.lean",
+      "natural_language_statement": "For a nonempty finite triangle-free simple graph and fugacity 0 < t ≤ 1, the hard-core occupancy fraction is at least the divided difference of W(td) and W(2t) at the average degree d and 2. At d = 2 the lower bound is t exp(−W(2t))/(1 + W(2t)). [Original source](https://arxiv.org/pdf/2503.10002v2#page=10) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/buys-van-den-heuvel-kang-occupancy/POINTWISE.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/buys-van-den-heuvel-kang-occupancy/REVIEW.md)",
+      "source": "Buys–van den Heuvel–Kang, Triangle-free graphs with the fewest independent sets, Conjecture 12 and Conjecture 12 redux, https://arxiv.org/pdf/2503.10002v2#page=10",
+      "tags": [
+        "graph-theory",
+        "probability",
+        "independent-sets"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "db5138d3abe03cbde9cc11d64ad9af2eb354e6c0c9a3954e3515a1704807eb92"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeAverageDegreeOccupancy.uniform_asymptotic",
+      "title": "Uniform asymptotic occupancy lower bound",
+      "file": "missions/hard-core-average-degree-occupancy/uniform-asymptotic.lean",
+      "natural_language_statement": "For every ε > 0 there is a real threshold M > 0 such that for every nonempty finite triangle-free graph and every 0 < t ≤ 1 with t times its average degree d at least M, its occupancy fraction is at least (1−ε) log(td)/d. [Original source](https://arxiv.org/pdf/2503.10002v2#page=10) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/buys-van-den-heuvel-kang-occupancy/POINTWISE.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/buys-van-den-heuvel-kang-occupancy/REVIEW.md)",
+      "source": "Buys–van den Heuvel–Kang, Triangle-free graphs with the fewest independent sets, Conjecture 12 and Conjecture 12 redux, https://arxiv.org/pdf/2503.10002v2#page=10",
+      "tags": [
+        "graph-theory",
+        "probability",
+        "independent-sets"
+      ],
+      "readback": "uniform-asymptotic-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "349acc3d1cd25df268e11cb8d4239f862c9642d83424baa188ea359af7805360"
+    }
+  ]
+}

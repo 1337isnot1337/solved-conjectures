@@ -1,0 +1,59 @@
+{
+  "name": "The vanishing proportion of separable derangements",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeSeparableDerangements.vanishing_derangements",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeSeparableDerangements",
+      "title": "The vanishing proportion of separable derangements — definitions",
+      "file": "Definitions/Def_Prove2MeSeparableDerangements.lean",
+      "natural_language_statement": "A separable permutation has neither pattern 2413 nor pattern 3142 in an increasing selection of positions. The proportion divides the cardinality of the separable permutations with no fixed positions by the number of separable permutations.",
+      "source": "Dougherty-Bliss–Galván–Polley–Shuster, Enumerating separable derangements, Conjectures 14 and 15, https://arxiv.org/html/2608.27583v1#S7",
+      "tags": [
+        "combinatorics",
+        "permutations",
+        "asymptotics"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "7a5b3ffeff26e10bf2183147f6d838408d253876f33e33f065277a30f5ceeaa4"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeSeparableDerangements.vanishing_derangements",
+      "title": "The proportion of derangements tends to zero",
+      "file": "missions/separable-derangement-limit/goal.lean",
+      "natural_language_statement": "As n tends to infinity, the proportion of separable permutations of length n, equivalently permutations avoiding 2413 and 3142, that fix no positions tends to zero. [Original source](https://arxiv.org/html/2608.27583v1#S7) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/separable-derangements-limit/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/separable-derangements-limit/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/separable-derangements-limit/FORMALIZATION.md)",
+      "source": "Dougherty-Bliss–Galván–Polley–Shuster, Enumerating separable derangements, Conjectures 14 and 15, https://arxiv.org/html/2608.27583v1#S7",
+      "tags": [
+        "combinatorics",
+        "permutations",
+        "asymptotics"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "3759a0b0e833b03778c8469af329f5334f74b095f42d9d8522f54c4646108585"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeSeparableDerangements.slower_than_every_power",
+      "title": "The proportion decays more slowly than every inverse power",
+      "file": "missions/separable-derangement-limit/slower-than-every-power.lean",
+      "natural_language_statement": "For every positive real ε, n^ε times the proportion of separable permutations of length n with no fixed point tends to positive infinity. [Original source](https://arxiv.org/html/2608.27583v1#S7) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/separable-derangements-limit/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/separable-derangements-limit/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/separable-derangements-limit/FORMALIZATION.md)",
+      "source": "Dougherty-Bliss–Galván–Polley–Shuster, Enumerating separable derangements, Conjectures 14 and 15, https://arxiv.org/html/2608.27583v1#S7",
+      "tags": [
+        "combinatorics",
+        "permutations",
+        "asymptotics"
+      ],
+      "readback": "slower-than-every-power-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "dbc52c093ff3bb1914072bd36c2483ea2576d11ce0181392fd54e19032358bdb"
+    }
+  ]
+}

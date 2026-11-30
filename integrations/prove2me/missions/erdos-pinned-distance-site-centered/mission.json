@@ -1,0 +1,43 @@
+{
+  "name": "Erdős’s site-centered one-third pinned-distance question",
+  "mission_type": "OpenProblem",
+  "fields": [
+    "discrete-geometry"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeSiteCenteredDistances.max_gap",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeSiteCenteredDistances",
+      "title": "Erdős’s site-centered one-third pinned-distance question — definitions",
+      "file": "Definitions/Def_Prove2MeSiteCenteredDistances.lean",
+      "natural_language_statement": "The plane is real Euclidean two-space and a pinned count is the number of distinct distances after deleting the pin itself.",
+      "source": "Erdős (1987), §1, proposed relaxation after display (4), https://users.renyi.hu/~p_erdos/1987-27.pdf#page=2",
+      "tags": [
+        "discrete-geometry",
+        "erdos-problems",
+        "pinned-distances"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "4d68529c552c1f9500f844d23c7319467a499ab482cfa375e96c3851358de459"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeSiteCenteredDistances.max_gap",
+      "title": "One-third gap with only site-centered circle caps",
+      "file": "missions/erdos-pinned-distance-site-centered/goal.lean",
+      "natural_language_statement": "There exist absolute η > 0 and n₀ such that any n-point planar set with n ≥ n₀ and at most three other sites on every positive-radius circle centered at a site has a site seeing more than (1/3 + η)n distinct positive distances. [Original source](https://users.renyi.hu/~p_erdos/1987-27.pdf#page=2) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-general-position-pinned-distances/UNRESTRICTED-SOURCES.md)",
+      "source": "Erdős (1987), §1, proposed relaxation after display (4), https://users.renyi.hu/~p_erdos/1987-27.pdf#page=2",
+      "tags": [
+        "discrete-geometry",
+        "erdos-problems",
+        "pinned-distances"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "008d92873e5c14641438bbd3ce086ef3d1a17746f4aafe722486e92341be02c5"
+    }
+  ]
+}

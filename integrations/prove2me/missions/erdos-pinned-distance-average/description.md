@@ -1,0 +1,5 @@
+Two planar theorems give the same uniform improvement for the average number of distances seen from a point. One assumes no three points are collinear. The other assumes no four points are cocircular and permits arbitrary collinearities. The latter implies the positive-gap maximum bound in Erdős Problem 654.
+
+Erdős posed the questions. The Solved Conjectures research team developed the no-three-collinear proof. The WadeDavis research session with Codex developed the arbitrary-collinearity proof.
+
+[Original source](https://users.renyi.hu/~p_erdos/1987-27.pdf#page=2) · [No-three-collinear proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-general-position-pinned-distances/PROOF.md) · [No-four-cocircular proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-general-position-pinned-distances/ARBITRARY-COLLINEARITIES.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-general-position-pinned-distances/UNRESTRICTED-REVIEW.md)

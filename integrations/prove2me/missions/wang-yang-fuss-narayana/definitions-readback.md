@@ -1,0 +1,19 @@
+**Type B entry.** For natural numbers $m,n,k$, the entry $B_m(n,k)$ is the real number $\binom{n}{k}\binom{mn}{n-k}$ when $k\le n$ and is zero when $k>n$. Binomial coefficients are natural numbers interpreted in the reals and equal zero when the lower index exceeds the upper index. In row $n=0$, the only nonzero entry is $B_m(0,0)=1$.
+
+**Type A entry.** For natural numbers $m,n,k$, the entry $A_m(n,k)$ is the real number $\binom{n+1}{k}\binom{m(n+1)}{n-k}/(n+1)$ when $k\le n$ and is zero when $k>n$. Binomial coefficients are natural numbers interpreted in the reals and equal zero when the lower index exceeds the upper index. The denominator $n+1$ is positive. In row $n=0$, the only nonzero entry is $A_m(0,0)=1$.
+
+**Type B triangle.** Each natural $m$ defines a real matrix with rows and columns indexed by the natural numbers. At row $n$ and column $k$ the entry is $\binom{n}{k}\binom{mn}{n-k}$ for $k\le n$, and it is zero for $k>n$. The binomial coefficients are viewed as reals, and $\binom{r}{s}=0$ for natural $s>r$.
+
+**Type A triangle.** Each natural $m$ defines a real matrix with rows and columns indexed by the natural numbers. At row $n$ and column $k$ the entry is $\binom{n+1}{k}\binom{m(n+1)}{n-k}/(n+1)$ for $k\le n$, and it is zero for $k>n$. The binomial coefficients are viewed as reals, with $\binom{r}{s}=0$ for natural $s>r$, and the real denominator is positive.
+
+**Row-reversed Type B triangle.** Each natural $m$ defines a real matrix with rows and columns indexed by the natural numbers. At row $n$ and column $k$ the entry is $\binom{n}{n-k}\binom{mn}{k}$ for $k\le n$, and it is zero for $k>n$. The binomial coefficients are viewed as reals, and $\binom{r}{s}=0$ for natural $s>r$.
+
+**Row-reversed Type A triangle.** Each natural $m$ defines a real matrix with rows and columns indexed by the natural numbers. At row $n$ and column $k$ the entry is $\binom{n+1}{n-k}\binom{m(n+1)}{k}/(n+1)$ for $k\le n$, and it is zero for $k>n$. The binomial coefficients are viewed as reals, with $\binom{r}{s}=0$ for natural $s>r$, and the real denominator is positive.
+
+**Type B square.** Each natural $m$ defines a real matrix with rows and columns indexed by the natural numbers, with entry $\binom{n+k}{k}\binom{m(n+k)}{n}$ at every row $n$ and column $k$. The binomial coefficients are viewed as reals, with $\binom{r}{s}=0$ for natural $s>r$. The entire row at $n=0$ consists of ones.
+
+**Type A square.** Each natural $m$ defines a real matrix with rows and columns indexed by the natural numbers, with entry $\binom{n+k+1}{k}\binom{m(n+k+1)}{n}/(n+k+1)$ at every row $n$ and column $k$. The binomial coefficients are viewed as reals, with $\binom{r}{s}=0$ for natural $s>r$, and the real denominator is positive. The entire row at $n=0$ consists of ones.
+
+**Total nonnegativity.** A real matrix $M$ with rows and columns indexed by the natural numbers is totally nonnegative exactly when, for every natural number $\ell$ and any two strictly increasing maps $r,c$ from $`\{i\in\mathbb N:0\le i<\ell\}`$ to the natural numbers, $`\det\!\bigl((M_{r(i),c(j)})_{0\le i,j<\ell}\bigr)\ge0`$. At $\ell=0$ the maps are empty and satisfy strict increase vacuously, and the determinant is one.
+
+**Strict total positivity.** For any partially ordered index type $I$ and any partially ordered type $R$ with a commutative ring structure, a matrix $M$ with both index types equal to $I$ and entries in $R$ is strictly totally positive exactly when, for every natural number $\ell$ and any two strictly increasing maps $r,c$ from $`\{i\in\mathbb N:0\le i<\ell\}`$ into $I$, $`\det\!\bigl((M_{r(i),c(j)})_{0\le i,j<\ell}\bigr)>0`$ in the specified order on $R$. At $\ell=0$ the maps are empty and satisfy strict increase vacuously, and the determinant is one, so this size imposes $1>0$ in $R$.

@@ -1,0 +1,43 @@
+{
+  "name": "Erdős’s arbitrary-cardinal bipartization conjecture",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeCardinalBipartization.small_finite_bipartization",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeCardinalBipartization",
+      "title": "Erdős’s arbitrary-cardinal bipartization conjecture — definitions",
+      "file": "Definitions/Def_Prove2MeCardinalBipartization.lean",
+      "natural_language_statement": "Count the ordered pairs of vertices in a finite vertex set that are adjacent in the original simple graph and have the same Boolean color. Each relevant undirected edge contributes twice.",
+      "source": "Erdős, Problems and results on finite and infinite combinatorial analysis II (1982 reprint), §3, p. 137, https://users.renyi.hu/~p_erdos/1982-24.pdf#page=7",
+      "tags": [
+        "graph-theory",
+        "set-theory",
+        "infinite-graphs"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "696635a198c4ffec81ad72f8739476a74156fc0c10693dc2e19ca56b9bdabd73"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeCardinalBipartization.small_finite_bipartization",
+      "title": "Strict all-orders deletion bound above every infinite cardinal",
+      "file": "missions/erdos-arbitrary-cardinal-bipartization/goal.lean",
+      "natural_language_statement": "For every positive real ε and every infinite cardinal κ, there exists a simple graph with no proper coloring by a type of cardinality κ such that every nonempty finite vertex subset admits a two-coloring with fewer than n^(1+ε) monochromatic edges. [Original source](https://users.renyi.hu/~p_erdos/1982-24.pdf#page=7) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-arbitrary-cardinal-bipartization/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-arbitrary-cardinal-bipartization/REVIEW.md)",
+      "source": "Erdős, Problems and results on finite and infinite combinatorial analysis II (1982 reprint), §3, p. 137, https://users.renyi.hu/~p_erdos/1982-24.pdf#page=7",
+      "tags": [
+        "graph-theory",
+        "set-theory",
+        "infinite-graphs"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "ce02053c551b0c9582f04e209da24923aa743b5135d35d697c113cb3ad596cea"
+    }
+  ]
+}

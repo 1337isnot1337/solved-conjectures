@@ -1,0 +1,43 @@
+{
+  "name": "Ferreira–Simon beta-prime self-convolution identity",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "probability"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeBetaPrimeConvolution.self_convolution",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeBetaPrimeConvolution",
+      "title": "Ferreira–Simon beta-prime self-convolution identity — definitions",
+      "file": "Definitions/Def_Prove2MeBetaPrimeConvolution.lean",
+      "natural_language_statement": "The beta and beta-prime laws are measures with the respective Gamma-normalized densities on (0,1) and (0,∞) and zero density elsewhere.",
+      "source": "Rui A. C. Ferreira and Thomas Simon, Convolution of beta prime distribution, Conjecture 1, arXiv:2108.09244v2, https://arxiv.org/pdf/2108.09244v2",
+      "tags": [
+        "probability",
+        "distributions",
+        "special-functions"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "2b0f46ef8f215bd2a8d1e8662b5b67bb15a397e0e44c24de0df29f566590c90d"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeBetaPrimeConvolution.self_convolution",
+      "title": "The full distributional identity",
+      "file": "missions/ferreira-simon-beta-prime-convolution/goal.lean",
+      "natural_language_statement": "For every a > 0 and 0 < b < 1/2, the sum of two independent beta-prime(a,b) variables equals in law the product of a beta-prime(2a,b) variable and one plus the square root of the quotient of a beta(a,1/2) variable by a beta(b,1/2−b) variable. The three variables on the product side are independent. [Original source](https://arxiv.org/pdf/2108.09244v2) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/ferreira-simon-beta-prime/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/ferreira-simon-beta-prime/ROOT_REVIEW.md)",
+      "source": "Rui A. C. Ferreira and Thomas Simon, Convolution of beta prime distribution, Conjecture 1, arXiv:2108.09244v2, https://arxiv.org/pdf/2108.09244v2",
+      "tags": [
+        "probability",
+        "distributions",
+        "special-functions"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "4fb06f7869bc421bab1e9df18fefbb734f9cc78cec41f6c2cc6d9f05211d4b10"
+    }
+  ]
+}

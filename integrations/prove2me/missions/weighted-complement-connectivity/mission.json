@@ -1,0 +1,43 @@
+{
+  "name": "Barrett–Evans–Hall–Kempton weighted spectral complement bound",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeWeightedComplement.weighted_sharp_bound",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeWeightedComplement",
+      "title": "Barrett–Evans–Hall–Kempton weighted spectral complement bound — definitions",
+      "file": "Definitions/Def_Prove2MeWeightedComplement.lean",
+      "natural_language_statement": "The complement subtracts each off-diagonal weight from one. Algebraic connectivity is the Rayleigh minimum of the weighted Laplacian on the unit sphere perpendicular to constants. Spectrally extreme means a distinguished pair with mutual weight in (0,1) and the indicated zero and one arms.",
+      "source": "Barrett–Evans–Hall–Kempton, arXiv:2201.04225, Conjecture 6 and its equality remark, https://arxiv.org/pdf/2201.04225#page=24",
+      "tags": [
+        "graph-theory",
+        "spectral-graph-theory",
+        "linear-algebra"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "6b9946f7f43c7bef811d36186285888066f68d81b4fc41649fd53365190fa307"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeWeightedComplement.weighted_sharp_bound",
+      "title": "Sharp weighted inequality and classification below one",
+      "file": "missions/weighted-complement-connectivity/goal.lean",
+      "natural_language_statement": "For every n ≥ 5 and every symmetric edge weight matrix with zero diagonal and entries in [0,1], let x and y be the algebraic connectivities of the graph and its complement. Then x+y−2xy/n ≥ 1. If x<1 and y<1, equality holds exactly when a pair of vertices has mutual weight strictly between zero and one, with every other edge incident to the first having weight zero and every other edge incident to the second having weight one. [Original source](https://arxiv.org/pdf/2201.04225#page=24) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/barrett-evans-hall-kempton-se/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/barrett-evans-hall-kempton-se/AUDIT.md)",
+      "source": "Barrett–Evans–Hall–Kempton, arXiv:2201.04225, Conjecture 6 and its equality remark, https://arxiv.org/pdf/2201.04225#page=24",
+      "tags": [
+        "graph-theory",
+        "spectral-graph-theory",
+        "linear-algebra"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "84b281a3e2407a1cba5a5c2da28389575d832a4d1bf3b1a88a3f8bcb3fff5350"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Erdős–Galvin–Hajnal half-overlap hypergraphs on aleph two",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeHalfOverlap.uniform_half_overlap",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeHalfOverlap",
+      "title": "Erdős–Galvin–Hajnal half-overlap hypergraphs on aleph two — definitions",
+      "file": "Definitions/Def_Prove2MeHalfOverlap.lean",
+      "natural_language_statement": "The vertex type represents aleph two and the color type represents aleph one. A coloring is proper if every finite hyperedge has two vertices of different colors.",
+      "source": "Erdős, Galvin and Hajnal, On set systems having large chromatic number and not containing prescribed subsystems (1975), Problem 11, §15, https://users.renyi.hu/~p_erdos/1975-24.pdf",
+      "tags": [
+        "combinatorics",
+        "set-theory",
+        "hypergraphs"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "6b171bf3835daf485999ca52edcf6ecbd7eed29a0962303c5864678ad6a47616"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeHalfOverlap.uniform_half_overlap",
+      "title": "Uniform hypergraph with bounded edge overlap and exact chromatic number",
+      "file": "missions/half-overlap-hypergraphs/goal.lean",
+      "natural_language_statement": "For each n ≥ 2, there is a set of aleph two edges on aleph two vertices, each edge of cardinality 2n and any two different edges intersecting in at most n vertices. Some coloring by aleph one colors has no monochromatic edge and every coloring by natural numbers has one. [Original source](https://users.renyi.hu/~p_erdos/1975-24.pdf) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-galvin-hajnal-half-overlap-hypergraphs/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-galvin-hajnal-half-overlap-hypergraphs/REVIEW.md)",
+      "source": "Erdős, Galvin and Hajnal, On set systems having large chromatic number and not containing prescribed subsystems (1975), Problem 11, §15, https://users.renyi.hu/~p_erdos/1975-24.pdf",
+      "tags": [
+        "combinatorics",
+        "set-theory",
+        "hypergraphs"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "dceda55bf6922cf7a3a266027dcba3b70dab998313196cd6b361d3a97b74dc0e"
+    }
+  ]
+}

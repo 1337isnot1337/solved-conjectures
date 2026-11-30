@@ -1,0 +1,43 @@
+{
+  "name": "Erdős–Galvin–Hajnal continuum rainbow stars avoiding short odd cycles",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeContinuumRainbow.continuum_rainbow_stars",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeContinuumRainbow",
+      "title": "Erdős–Galvin–Hajnal continuum rainbow stars avoiding short odd cycles — definitions",
+      "file": "Definitions/Def_Prove2MeContinuumRainbow.lean",
+      "natural_language_statement": "A labeled graph has the rainbow-star property if every coloring by a prescribed color type leaves some vertex with same-color neighbors for all labels. A length is forbidden when no simple closed cycle in the graph has that length.",
+      "source": "Erdős, Galvin and Hajnal, On set systems having large chromatic number and not containing prescribed subsystems (1975), Definition 6.3 and Problem 6, p. 462, https://users.renyi.hu/~p_erdos/1975-24.pdf#page=38",
+      "tags": [
+        "graph-theory",
+        "infinite-combinatorics",
+        "graph-coloring"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "ba16c370dde7f8f0a9104f7c6927a903746a28e5901eb2dd711f3b62e4d3176b"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeContinuumRainbow.continuum_rainbow_stars",
+      "title": "Countable-color rainbow stars with no short odd cycles",
+      "file": "missions/continuum-rainbow-stars/goal.lean",
+      "natural_language_statement": "For each positive integer n there is a simple graph whose vertices and edge labels are indexed by reals, with no cycle of any odd length from 3 to 2n+1, such that every coloring with natural-number colors has a vertex with a same-color neighbor on every real label. [Original source](https://users.renyi.hu/~p_erdos/1975-24.pdf#page=38) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-galvin-hajnal-continuum-rainbow-star/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-galvin-hajnal-continuum-rainbow-star/REVIEW.md)",
+      "source": "Erdős, Galvin and Hajnal, On set systems having large chromatic number and not containing prescribed subsystems (1975), Definition 6.3 and Problem 6, p. 462, https://users.renyi.hu/~p_erdos/1975-24.pdf#page=38",
+      "tags": [
+        "graph-theory",
+        "infinite-combinatorics",
+        "graph-coloring"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "1bfc8754a1bd5539c1a8bc51d01190f09a788a4f4f1bb7e9501abbb3c1b1a7c9"
+    }
+  ]
+}

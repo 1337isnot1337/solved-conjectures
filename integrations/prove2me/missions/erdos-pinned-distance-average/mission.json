@@ -1,0 +1,43 @@
+{
+  "name": "A positive gap above one third for mean pinned distances",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "discrete-geometry"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MePinnedDistance.mean_gap",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MePinnedDistance",
+      "title": "A positive gap above one third for mean pinned distances — definitions",
+      "file": "Definitions/Def_Prove2MePinnedDistance.lean",
+      "natural_language_statement": "The plane is real Euclidean two-space. A pinned count is the cardinality of the set of distances to every other site. The two predicates say that no three distinct sites are collinear and that every circle contains at most three sites.",
+      "source": "Erdős, Some combinatorial and metric problems in geometry (1987), §1, equations (3)–(5); Erdős Problems #654, https://users.renyi.hu/~p_erdos/1987-27.pdf#page=2",
+      "tags": [
+        "discrete-geometry",
+        "erdos-problems",
+        "pinned-distances"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "80ec35c8bb43530e4ab56c18a12a6320d540407fa36756ebaa20511259e6e4e9"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MePinnedDistance.mean_gap",
+      "title": "The mean pinned-distance gap under either general-position hypothesis",
+      "file": "missions/erdos-pinned-distance-average/goal.lean",
+      "natural_language_statement": "There are absolute constants η > 0 and n₀ such that for every planar n-point set with n ≥ n₀ and either no three collinear or no four cocircular, the sum over pins of the number of distinct positive distances exceeds (1/3 + η)n². [Original source](https://users.renyi.hu/~p_erdos/1987-27.pdf#page=2) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-general-position-pinned-distances/ARBITRARY-COLLINEARITIES.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-general-position-pinned-distances/UNRESTRICTED-REVIEW.md)",
+      "source": "Erdős, Some combinatorial and metric problems in geometry (1987), §1, equations (3)–(5); Erdős Problems #654, https://users.renyi.hu/~p_erdos/1987-27.pdf#page=2",
+      "tags": [
+        "discrete-geometry",
+        "erdos-problems",
+        "pinned-distances"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "5de9c6e821b83503c44a1ea7c97b529bdf7a89ab5abd6ec515a16a4703e7f920"
+    }
+  ]
+}

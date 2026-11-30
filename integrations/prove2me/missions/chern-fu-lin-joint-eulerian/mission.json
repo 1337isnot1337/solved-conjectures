@@ -1,0 +1,43 @@
+{
+  "name": "Chern–Fu–Lin joint descent and inverse-descent equidistribution",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeJointEulerian.joint_equidistribution",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeJointEulerian",
+      "title": "Chern–Fu–Lin joint descent and inverse-descent equidistribution — definitions",
+      "file": "Definitions/Def_Prove2MeJointEulerian.lean",
+      "natural_language_statement": "A pattern occurs if an increasing choice of positions preserves every strict value comparison of the pattern. The two class predicates exclude the six listed patterns in their corresponding triples. The statistics count adjacent strictly decreasing or increasing values for a permutation and its inverse.",
+      "source": "Chern–Fu–Lin, arXiv:2209.12137, Conjecture 6.2, https://arxiv.org/html/2209.12137#S6",
+      "tags": [
+        "combinatorics",
+        "permutations",
+        "enumeration"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "601553b7fc06557bf2303fc9f5de12b6695cb4ec505c16dc5bd90d0f6b40168a"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeJointEulerian.joint_equidistribution",
+      "title": "Equality of every bivariate Eulerian coefficient",
+      "file": "missions/chern-fu-lin-joint-eulerian/goal.lean",
+      "natural_language_statement": "For all lengths n and nonnegative counts d and e, the number of permutations avoiding 2134, 42153 and 24153 with d descents and e inverse descents equals the number avoiding 2143, 42135 and 24135 with d ascents and e inverse ascents. [Original source](https://arxiv.org/html/2209.12137#S6) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/chern-fu-lin-joint-eulerian/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/chern-fu-lin-joint-eulerian/AUDIT.md)",
+      "source": "Chern–Fu–Lin, arXiv:2209.12137, Conjecture 6.2, https://arxiv.org/html/2209.12137#S6",
+      "tags": [
+        "combinatorics",
+        "permutations",
+        "enumeration"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "e79c77fb2fb6bce55e11d0e1d3c132c63f94b5995cf41f10977709e5463ea6d7"
+    }
+  ]
+}

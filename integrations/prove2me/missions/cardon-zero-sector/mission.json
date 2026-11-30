@@ -1,0 +1,59 @@
+{
+  "name": "Cardon–Forgács–Piotrowski–Sorensen–White zero-sector counterexample",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "analysis"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeZeroSector.question_false",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeZeroSector",
+      "title": "Cardon–Forgács–Piotrowski–Sorensen–White zero-sector counterexample — definitions",
+      "file": "Definitions/Def_Prove2MeZeroSector.lean",
+      "natural_language_statement": "The diagonal multiplies the k-th coefficient by exp(−α k^p). A sector consists of zero and complex numbers of absolute argument at most its angle. Reduction means every angle strictly between zero and π/2 has a common strictly smaller nonnegative angle containing the zeros of the transformed polynomials whose zeros were all in the original sector.",
+      "source": "Cardon–Forgács–Piotrowski–Sorensen–White, On zero-sector reducing operators, Question 6.1, arXiv:1802.02641, https://arxiv.org/pdf/1802.02641#page=10",
+      "tags": [
+        "analysis",
+        "polynomial-roots",
+        "linear-operators"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "8c4a8c35fa404ffb30f8907b8b3b3e99ce7476799d18f2b6b7a4c17671cf74a4"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeZeroSector.question_false",
+      "title": "The proposed universal threshold characterization is false",
+      "file": "missions/cardon-zero-sector/goal.lean",
+      "natural_language_statement": "It is false that for every positive α and positive p the diagonal operator reduces every nonzero zero sector below angle π/2 exactly when p ≥ 2. [Original source](https://arxiv.org/pdf/1802.02641#page=10) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/cardon-zero-sector/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/cardon-zero-sector/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/lean/Conjectures/CardonZeroSector.lean)",
+      "source": "Cardon–Forgács–Piotrowski–Sorensen–White, On zero-sector reducing operators, Question 6.1, arXiv:1802.02641, https://arxiv.org/pdf/1802.02641#page=10",
+      "tags": [
+        "analysis",
+        "polynomial-roots",
+        "linear-operators"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "1cd2414bcb752b8a81e068ed5dc32804559c77326c8599db295f91ae3de5e5a8"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeZeroSector.cubic_witness",
+      "title": "Explicit failure at exponent three",
+      "file": "missions/cardon-zero-sector/cubic-witness.lean",
+      "natural_language_statement": "At α = log(16/15)/6 and p = 3, multiplying the k-th coefficient of every real polynomial by exp(−α k^p) does not reduce zero sectors. [Original source](https://arxiv.org/pdf/1802.02641#page=10) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/cardon-zero-sector/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/cardon-zero-sector/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/lean/Conjectures/CardonZeroSector.lean)",
+      "source": "Cardon–Forgács–Piotrowski–Sorensen–White, On zero-sector reducing operators, Question 6.1, arXiv:1802.02641, https://arxiv.org/pdf/1802.02641#page=10",
+      "tags": [
+        "analysis",
+        "polynomial-roots",
+        "linear-operators"
+      ],
+      "readback": "cubic-witness-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "c323304ccf83c6d562834da062e1d5c2b0734c5bf3b3cf383f299daa897f923c"
+    }
+  ]
+}

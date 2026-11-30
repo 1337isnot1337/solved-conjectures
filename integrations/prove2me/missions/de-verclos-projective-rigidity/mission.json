@@ -1,0 +1,43 @@
+{
+  "name": "Projective rigidity of planar order-type laws",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "discrete-geometry"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeProjectiveRigidity.projective_equivalence",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeProjectiveRigidity",
+      "title": "Projective rigidity of planar order-type laws — definitions",
+      "file": "Definitions/Def_Prove2MeProjectiveRigidity.lean",
+      "natural_language_statement": "Use real coordinate pairs. Line-null measures give mass zero to each nondegenerate affine line and their support consists of points whose every open ball has positive mass. A labeled orientation array records the sign of each triple determinant, with iid sampling represented by a finite product measure. A projective map multiplies homogeneous coordinates by a real matrix and divides by its last coordinate.",
+      "source": "Goaoc, Hubard, de Joannis de Verclos, Sereni and Volec, Limits of Order Types, Conjecture 5; de Joannis de Verclos thesis, Conjecture 1.38, https://arxiv.org/html/1811.02236v1#Thmtheorem5",
+      "tags": [
+        "discrete-geometry",
+        "probability",
+        "projective-geometry"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "53172cc0f20b380702338c2fbab1ffec6ded7cf348517c5a5b2539ec7c915c1d"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeProjectiveRigidity.projective_equivalence",
+      "title": "Projectivity from equality of all finite order-type laws",
+      "file": "missions/de-verclos-projective-rigidity/goal.lean",
+      "natural_language_statement": "Let two Borel probability measures on the plane give zero mass to every affine line and have identical law of the labeled triple-orientation array for every iid sample size. If the first support has Hausdorff dimension greater than one, there is an invertible real projectivity defined off a null line whose pushforward of the first measure equals the second. [Original source](https://arxiv.org/html/1811.02236v1#Thmtheorem5) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/de-verclos-projective-rigidity/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/de-verclos-projective-rigidity/AUDIT.md)",
+      "source": "Goaoc, Hubard, de Joannis de Verclos, Sereni and Volec, Limits of Order Types, Conjecture 5; de Joannis de Verclos thesis, Conjecture 1.38, https://arxiv.org/html/1811.02236v1#Thmtheorem5",
+      "tags": [
+        "discrete-geometry",
+        "probability",
+        "projective-geometry"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "11aa1c5e0a8098e81af4d46a12c70786bcbe0db7391afdb8c2626b7cc34f8fcb"
+    }
+  ]
+}

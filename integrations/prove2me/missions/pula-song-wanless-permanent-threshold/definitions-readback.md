@@ -1,0 +1,7 @@
+For any natural number $n$ and real square matrix $A$ with rows and columns indexed by the natural numbers less than $n$, $A$ is doubly stochastic exactly when every entry is nonnegative, each row sums to one, and each column sums to one. All three conditions are vacuous for the unique matrix of size zero.
+
+For natural numbers $k,n$ and indices $i,j$ among the natural numbers less than $k$, the position $(i,j)$ is allowed exactly when $i\ge n$, $j\ge n$, or $i=j$. When $n=0$ every position is allowed. When $n\ge k$ only diagonal positions are allowed, and when $k=0$ there are no positions.
+
+For any natural numbers $m,n$ and real square matrix $A$ with rows and columns indexed by the natural numbers less than $n+m$, $A$ belongs to the specified face exactly when its entries are all nonnegative, every row and column sums to one, and $A_{ij}=0$ for every pair $i,j<n$ with $i\ne j$. At $n=0$ the entry restrictions are vacuous, and at $n=m=0$ the empty matrix also meets the row and column conditions.
+
+For any natural numbers $m,n$, the specified real matrix has rows and columns indexed by the natural numbers less than $n+m$. Its entry at $(i,j)$ is $(n-m)/n$ when $i=j<n$, zero when $i,j<n$ and $i\ne j$, $1/n$ when exactly one of $i,j$ is less than $n$, and zero when both $i,j$ are at least $n$. Both divisions and the subtraction $n-m$ are in the reals. If $n=0$ every entry falls in the last case and is zero. If $m=0$ the blocks involving indices at least $n$ are empty.

@@ -1,0 +1,43 @@
+{
+  "name": "Zeng’s strict interlacing for the unscaled row polynomials",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeZengUnscaled.unscaled_root_separation",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeZengUnscaled",
+      "title": "Zeng’s strict interlacing for the unscaled row polynomials — definitions",
+      "file": "Definitions/Def_Prove2MeZengUnscaled.lean",
+      "natural_language_statement": "A finite q-Pochhammer symbol multiplies 1−a qʲ over j from zero to k−1. The normalizer bₖ is the product of the symbols at a=q and a=c. The unscaled row has the literal coefficients from the source.",
+      "source": "Jiang Zeng, arXiv:2610.28691v2, equations (1.3), (9.1)–(9.2), Theorem 9.3 and concluding Question 1, https://arxiv.org/abs/2610.28691v2",
+      "tags": [
+        "combinatorics",
+        "real-rootedness",
+        "q-series"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "d46f5a4b6369dc4775f13f9eefdf25d2fb229250d6ba908c3370005cdd823217"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeZengUnscaled.unscaled_root_separation",
+      "title": "Strict interlacing with a uniform factor q²",
+      "file": "missions/zeng-unscaled-interlacing/goal.lean",
+      "natural_language_statement": "For every 0 < q < 1 and θ > −1, each row of order n factors into n simple negative roots with strictly increasing positive magnitudes. Each root magnitude in row n lies strictly between the corresponding magnitude in row n+1 and q² times the following magnitude in row n+1. [Original source](https://arxiv.org/abs/2610.28691v2) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/zeng-unscaled-interlacing/proof.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/zeng-unscaled-interlacing/README.md)",
+      "source": "Jiang Zeng, arXiv:2610.28691v2, equations (1.3), (9.1)–(9.2), Theorem 9.3 and concluding Question 1, https://arxiv.org/abs/2610.28691v2",
+      "tags": [
+        "combinatorics",
+        "real-rootedness",
+        "q-series"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "da072c02d613ece52fc41dcb5ddc4cbc81d60f5948599ad928125ab8a9f40fa8"
+    }
+  ]
+}

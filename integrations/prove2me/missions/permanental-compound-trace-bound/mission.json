@@ -1,0 +1,43 @@
+{
+  "name": "A uniform trace bound for permanental compounds",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "linear-algebra"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeCompoundTrace.compound_trace_bounds",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeCompoundTrace",
+      "title": "A uniform trace bound for permanental compounds — definitions",
+      "file": "Definitions/Def_Prove2MeCompoundTrace.lean",
+      "natural_language_statement": "The compound of degree k indexes rows and columns by k-element subsets. Its entries are permanents of the corresponding k-by-k submatrices in increasing order. The radius is the supremum of absolute values in the spectrum of the complexified matrix.",
+      "source": "Henryk Minc, Research problems: permanental compounds (1986), Problem 18; Solved Conjectures proof, equation (1), https://yair-lavi.com/mincs-list/problem-18/index.html",
+      "tags": [
+        "linear-algebra",
+        "permanents",
+        "approximation-algorithms"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "966839b74393d57ab3fb10b15361cba015a52205c831884362627aa056e42a48"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeCompoundTrace.compound_trace_bounds",
+      "title": "Two-sided trace estimate with all degrees and powers",
+      "file": "missions/permanental-compound-trace-bound/goal.lean",
+      "natural_language_statement": "For every positive matrix order, every real entrywise nonnegative square matrix, and every integer power t ≥ 1, the sum of the traces of the t-th powers of all permanental compounds lies between n!/nⁿ and 2ⁿ times the maximum compound spectral radius to power t. [Original source](https://yair-lavi.com/mincs-list/problem-18/index.html) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/perron-root-permanental-compounds/proof.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/perron-root-permanental-compounds/review-inequalities.md)",
+      "source": "Henryk Minc, Research problems: permanental compounds (1986), Problem 18; Solved Conjectures proof, equation (1), https://yair-lavi.com/mincs-list/problem-18/index.html",
+      "tags": [
+        "linear-algebra",
+        "permanents",
+        "approximation-algorithms"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "1a3634ca074ba1e333130446de40f5b4b940c97520207fadf526c22584b67118"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Frankl–Gehér–Sagdeev–Tóth countable coloring in a strictly convex norm",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "discrete-geometry"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeStrictConvexColoring.strict_convex_counterexample",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeStrictConvexColoring",
+      "title": "Frankl–Gehér–Sagdeev–Tóth countable coloring in a strictly convex norm — definitions",
+      "file": "Definitions/Def_Prove2MeStrictConvexColoring.lean",
+      "natural_language_statement": "A strictly convex norm is a nonnegative, definite, absolutely homogeneous and subadditive real function whose midpoint of any two distinct unit vectors has norm strictly below one.",
+      "source": "Frankl–Gehér–Sagdeev–Tóth, question after Theorem 2.1 and §3.2, https://doi.org/10.1007/s00454-024-00702-5",
+      "tags": [
+        "discrete-geometry",
+        "ramsey-theory",
+        "normed-spaces"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "bb4be4605aac618e0b67b6f40b660e7fec28de0d7d51c51f32b12fd3887931bc"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeStrictConvexColoring.strict_convex_counterexample",
+      "title": "A bounded countable configuration with no polychromatic coloring",
+      "file": "missions/strictly-convex-polychromatic-coloring/goal.lean",
+      "natural_language_statement": "There exist a strictly convex norm on real five-space and an injectively enumerated bounded sequence of points such that every natural-number coloring has a distance-preserving copy of that sequence whose image omits some natural-number color. [Original source](https://doi.org/10.1007/s00454-024-00702-5) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/frankl-geher-sagdeev-toth-strict-convexity/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/frankl-geher-sagdeev-toth-strict-convexity/AUDIT.md)",
+      "source": "Frankl–Gehér–Sagdeev–Tóth, question after Theorem 2.1 and §3.2, https://doi.org/10.1007/s00454-024-00702-5",
+      "tags": [
+        "discrete-geometry",
+        "ramsey-theory",
+        "normed-spaces"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "fb7476613c8045cff4f786639b1a086af319c111b28f8eb0a353b3e1320b1afc"
+    }
+  ]
+}

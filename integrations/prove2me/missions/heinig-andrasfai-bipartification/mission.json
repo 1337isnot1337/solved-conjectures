@@ -1,0 +1,43 @@
+{
+  "name": "Heinig’s sharp weighted Andrásfai bipartification bound",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeAndrasfai.weighted_bipartification",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeAndrasfai",
+      "title": "Heinig’s sharp weighted Andrásfai bipartification bound — definitions",
+      "file": "Definitions/Def_Prove2MeAndrasfai.lean",
+      "natural_language_statement": "The rank-k template joins cyclic residues whose clockwise difference is between k and 2k−1 inclusive. The monochromatic weight sums vertex-weight products over monochromatic edges, counting each unordered edge once.",
+      "source": "Peter Christian Heinig, The Erdős bipartification conjecture is true in the special case of Andrásfai graphs, Conjecture 6, p. 7 (2009), https://arxiv.org/pdf/0907.3928#page=7",
+      "tags": [
+        "graph-theory",
+        "extremal-combinatorics",
+        "max-cut"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "7df278774978c500b77628231bbfb9dd6644791726b5a02d316e4942c4d1f24c"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeAndrasfai.weighted_bipartification",
+      "title": "The weighted one-twenty-fifth bound at every template rank",
+      "file": "missions/heinig-andrasfai-bipartification/goal.lean",
+      "natural_language_statement": "For every positive template rank and every finite simple graph mapping to that template, every nonnegative real vertex weight admits a two-coloring whose total product weight of monochromatic edges is at most the square of the total vertex weight divided by 25. [Original source](https://arxiv.org/pdf/0907.3928#page=7) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/heinig-andrasfai-bipartification/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/heinig-andrasfai-bipartification/REVIEW.md)",
+      "source": "Peter Christian Heinig, The Erdős bipartification conjecture is true in the special case of Andrásfai graphs, Conjecture 6, p. 7 (2009), https://arxiv.org/pdf/0907.3928#page=7",
+      "tags": [
+        "graph-theory",
+        "extremal-combinatorics",
+        "max-cut"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "a7252dc35b8382f81656cb56dc3e277bb61c476009347758b3591741d7fdb7db"
+    }
+  ]
+}

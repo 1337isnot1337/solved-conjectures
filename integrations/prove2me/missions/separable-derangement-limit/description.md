@@ -1,0 +1,5 @@
+Among permutations avoiding 2413 and 3142, the derangement proportion tends to zero. The written companion proof shows that it decays more slowly than any negative power, refuting the proposed asymptotic form in Conjecture 14. Existing Lean checks cover the direct and skew displacement recurrences and diagonal counts.
+
+Dougherty-Bliss, Galván, Polley and Shuster posed the conjectures. Vincent Vatter independently asked about the limit. The Solved Conjectures proofs and their source audits record the argument and prior occupation-project work.
+
+[Original source](https://arxiv.org/html/2608.27583v1#S7) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/separable-derangements-limit/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/separable-derangements-limit/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/separable-derangements-limit/FORMALIZATION.md)
