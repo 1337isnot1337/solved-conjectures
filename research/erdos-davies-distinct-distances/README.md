@@ -33,3 +33,5 @@ These reductions do not prove the conjecture. Distinct lengths could be few whil
 [Planar nonconcentration](motion-planes.md) strengthens the fixed-angle bound: no bounded number of affine planes in center/half-angle motion coordinates can carry a positive fraction of the energy of a hypothetical counterexample. This includes all rotations with centers on one line, even with varying angles.
 
 [Very rich motions](very-rich-motions.md) uses noncommutative additive combinatorics to rule out concentration on motions matching a fixed fraction of the points, even without a linear-distances hypothesis. A supplementary status check found no planar resolution or recorded claim at [Cairn Commons](https://cairn-commons.com/problems/erdos-657), whose catalogue and Formal Conjectures checks were dated Nov. 15, 2026.
+
+[Bounded-degree motion surfaces](motion-surfaces.md) combines overlap-moment pruning with contained-line estimates. It proves o(n³) rotation energy on every fixed-degree zero set, even without assuming O(n) distinct distances. The remaining difficulty is the energy in three-dimensional cells across lower overlap scales.
