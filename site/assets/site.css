@@ -124,7 +124,8 @@ main { min-height: 55vh; }
 .catalogue-tools noscript, noscript .collection-note { display: block; padding-top: 14px; font-size: 0.875rem; color: var(--muted); }
 
 .result-list { margin: 0; padding: 0; list-style: none; }
-.result-row { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) 190px; gap: 28px; padding: 27px 0 29px; border-bottom: 1px solid var(--rule); transition: border-color 180ms ease; }
+/* The status column fits the longest label, "Lean: formalized stated result", and grows with the text size. */
+.result-row { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) 13.5rem; gap: 28px; padding: 27px 0 29px; border-bottom: 1px solid var(--rule); transition: border-color 180ms ease; }
 .result-row:first-child { border-top: 1px solid var(--rule); }
 .result-row:hover { border-bottom-color: var(--rule-strong); }
 .result-main { min-width: 0; }
@@ -147,6 +148,8 @@ main { min-height: 55vh; }
 .result-links svg { width: 12px; height: 12px; margin-left: 4px; }
 .status { display: inline-flex; align-items: center; width: fit-content; gap: 7px; padding: 5px 9px; border-radius: 3px; background: var(--neutral-wash); color: #59615b; font: 400 0.8125rem/1.5 var(--sans); white-space: nowrap; }
 .status::before { content: ""; flex: 0 0 auto; width: 5px; height: 5px; border: 1px solid currentColor; border-radius: 50%; }
+/* In a fallback typeface a label can be wider than its column. It then wraps instead of leaving the row. */
+.result-side .status { white-space: normal; }
 .status[data-status="full"], .status-full { background: var(--green-wash); color: var(--green); }
 .status[data-status="full"]::before, .status-full::before { background: currentColor; }
 .status[data-status="partial"], .status-partial { background: var(--violet-wash); color: var(--violet); }
@@ -237,7 +240,7 @@ main { min-height: 55vh; }
 @media (max-width: 1000px) {
   .site-nav { column-gap: 18px; }
   .catalogue-tools form, form.catalogue-tools, .filter-fields { grid-template-columns: minmax(200px, 1.15fr) minmax(140px, 0.9fr) minmax(150px, 0.9fr); gap: 15px; }
-  .result-row { grid-template-columns: minmax(0, 1fr) 170px; gap: 24px; }
+  .result-row { gap: 24px; }
   .article-layout { grid-template-columns: 180px minmax(0, 1fr); gap: 32px; }
 }
 

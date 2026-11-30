@@ -147,8 +147,9 @@ uses 13px. Proof prose is 19px on desktop and 18px on mobile. Code and tables us
 ## Layout
 
 The page container has a maximum width of 1180px. The index is a list of ruled
-rows, with a content column and a narrow status column. Below 720px, each result
-flows into one column. Below 480px, search and both filters stack vertically.
+rows, with a content column and a narrow status column. The status column is
+13.5rem wide, which holds the longest status label on one line and grows with
+the reader's text size. Below 720px, each result flows into one column. Below 480px, search and both filters stack vertically.
 
 Proof pages pair a narrow, sticky navigation column with a reading column of at
 most 74 characters. On mobile, navigation becomes ordinary content above the
