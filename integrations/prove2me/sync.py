@@ -276,6 +276,7 @@ class Client:
         self.token = self.request("/agent/refresh", "POST", {"api_key": key})["access_token"]
 
     def request(self, path, method="GET", body=None):
+        log_path = re.sub(r"(/mission-proposals/)[^/?]+", r"\1<proposal>", path)
         headers = {"Accept": "application/json"}
         if self.token:
             headers["Authorization"] = f"Bearer {self.token}"
@@ -289,9 +290,9 @@ class Client:
                 content = response.read()
         except HTTPError as error:
             detail = error.read().decode(errors="replace")[:800] if self.token else ""
-            raise ValueError(f"{method} {path} returned HTTP {error.code}. {detail}") from None
+            raise ValueError(f"{method} {log_path} returned HTTP {error.code}. {detail}") from None
         except (URLError, TimeoutError) as error:
-            raise ValueError(f"{method} {path} did not return a response: {error}") from None
+            raise ValueError(f"{method} {log_path} did not return a response: {error}") from None
         return json.loads(content) if content else None
 
     def list(self, path, key, **query):
@@ -343,7 +344,7 @@ def sync_mission(client, mission, revision, matches, fields, collection_path, me
             members.add(mission_id)
             print(f"Collected {name} ({mission_id})", flush=True)
     if proposal["status"] != "Draft":
-        print(f"{proposal['status']}: {name} ({proposal['id']})", flush=True)
+        print(f"{proposal['status']}: {name}", flush=True)
         return
 
     existing_items = draft_items(proposal)
@@ -368,7 +369,7 @@ def sync_mission(client, mission, revision, matches, fields, collection_path, me
         updates["field_ids"] = meta["field_ids"]
     if any(proposal.get(key) != value for key, value in updates.items()):
         client.request(path, "PATCH", updates)
-    print(f"Draft: {name} ({proposal['id']})", flush=True)
+    print(f"Draft: {name}", flush=True)
 
 
 def sync_queue(client, missions, revision, fields, collection_path, members):

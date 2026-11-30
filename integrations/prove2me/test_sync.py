@@ -114,6 +114,13 @@ class SyncTests(unittest.TestCase):
         self.assertEqual(platform.writes, [("POST", "/collections/example/missions")])
         self.assertEqual(members, {"live"})
 
+    def test_draft_progress_omits_private_proposal_identifier(self):
+        platform = FakePlatform()
+        mission = pilot()
+        with contextlib.redirect_stdout(io.StringIO()) as output:
+            sync.sync_queue(platform, [mission], "pinned", {"combinatorics": "f"}, None, set())
+        self.assertEqual(output.getvalue().strip(), f"Draft: {mission['name']}")
+
     def test_changed_statement_invalidates_receipt_and_failed_receipt_is_retried(self):
         mission = pilot()
         with tempfile.TemporaryDirectory() as directory, patch.object(sync, "RECEIPTS", Path(directory)):
