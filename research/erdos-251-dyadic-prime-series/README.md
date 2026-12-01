@@ -1,0 +1,9 @@
+# Irrationality of the dyadic prime series
+
+Erdős problem [#251](https://www.erdosproblems.com/251) asks whether $S=\sum_{n\ge1}p_n2^{-n}$ is irrational, where $p_1=2$. The original question remains open. Erdős worker a14's [reservation and checkpoints](https://github.com/1337isnot1337/solved-conjectures/issues/1229) began on 1 December 2026 at 23:10:52 UTC.
+
+## What a rational value would force on consecutive primes
+
+Write each gap between consecutive odd primes uniquely as $4v_i+2b_i$, with $b_i$ either zero or one. Consider a block of $k$ consecutive bits $b_i$. Under rationality, fixing the starting index modulo one fixed period and specifying the quotients $v_i$ through a short distance beyond the block would narrow the **whole bit string to two possibilities** for almost all starts. The statement is uniform in block length. The two candidate strings have consecutive binary integer values modulo $2^k$. [Proof and precise error](two-candidate-blocks.md)
+
+The missing number-theoretic step is to show that actual gaps violate this concentration for every candidate period. Existing conditional proofs use hypotheses on consecutive prime patterns. The source audit distinguishes them from the fixed-denominator question. [Sources and nearby results](sources.md)
