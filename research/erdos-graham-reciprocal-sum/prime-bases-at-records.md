@@ -44,4 +44,23 @@ Set $T=2N$, $Y_0=2^T$, and choose the exceptional primes once, using $v_T,Y_0$. 
 
 The last logarithm is $O_K(N)$, while $\log G_T=o(N)$. For $Y=c2^j$ the prime count bounds the right side by $O_K(c2^j)+o(N)$ uniformly on this interval. Take $c$ small in terms of $\kappa,K$. For $Y=2^j/j$ it is $O_K(2^j/j)+o(N)=o(\log a_j)$ uniformly. There are at most $K-1$ marked entries, and using dyadic $N$ proves the final count.
 
-This argument permits large prime factors at every step and unbounded record increments in the original conjecture. It establishes a necessary condition in the bounded-record case; the full conjecture remains open.
+## A finite alternative under the original hypotheses
+
+Drop the bounded-record assumption entirely. Let $Y_n$ be the largest prime factor of $v_n$ (which exceeds one eventually). Let $t_n$ be the first future index at which $R$ reaches $R_n+\lceil 2^{n^2/4}\rceil$, and put $J_n=\max_{n\le i<t_n}(R_{i+1}-R_i)$. On **every** non-Sylvester orbit under the original hypotheses,
+
+```math
+ \log_2 Y_n+J_n\ \ge\ n-\log_2 n-O(1).
+```
+
+More precisely, write $Y=Y_n$ and let $k=\lfloor n-\log_2Y-\log_2 n-A\rfloor$, for a sufficiently large constant $A$ depending only on the orbit. If $k\ge1$, an increment of at least $k+1$ occurs by the first passage to $R_n+Y^k$. In particular, along any subsequence with $\log Y_n=o(n)$, a future record increment of at least $(1-o(1))n$ occurs within that height range. The statement controls the height of a passage; its elapsed number of steps can be large.
+
+To prove it, suppose that all increments up to the shorter passage are at most $k$. Use the first-crossing argument above with $K=k$ for just that finite interval. Each choice of $k$ primes in $v_n$ has product at most $Y^k$, so the relevant crossing occurs in the interval. Consequently all but at most $k-1$ primes dividing $v_n$ have primary part at most $2(R_n+Y^k)$. If there are fewer than $k$ primes, mark them all. The same LCM accounting, with $k-1$ entries removed, gives
+
+```math
+ \log D_{n-k+1}-\log G_n-O(1)
+ \le \pi(Y)\log(2(R_n+Y^k)).
+```
+
+The $O(1)$ is uniform in $k$: $q$ is fixed and the sequence is increasing. Without any record bound, $\log R_n=o(n)$ since $u_i\le C_i$ and $\log C_i=o(i)$. Also $k\le n$. Thus the right side is $O(nY)$ by $\pi(Y)\ll Y/\log(2Y)$, uniformly even for $Y=2$. On the left $n-k\to\infty$ and $2^{n-k}\ge 2^A nY$, so $\log D_{n-k+1}\sim\kappa2^{n-k+1}$ makes the inequality impossible for large enough $A$, since $\log G_n=o(n)$. Finally $k\log_2Y\le(n-\log_2Y)\log_2Y\le n^2/4$, which gives the universal passage height. When $k<1$ the displayed alternative follows already from the size of $Y$.
+
+Large prime factors and large record increments are both compatible with the original growth assumption. The alternative gives no contradiction in their common range.
