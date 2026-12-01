@@ -6,4 +6,6 @@ Does every infinite set of positive integers give an irrational sum of the recip
 
 - [Prior art, exact scope and collision check](prior-art.md)
 - [Dyadic targets surviving synchronized blocks](synchronized-blocks.md)
-- [Exact arithmetic checks](check_blocks.py)
+- [Polynomial gaps between carry resets](polynomial-reset-gaps.md)
+- [Full-weight prefix survival for every sufficiently large scale](full-series-carries.md)
+- [Exact synchronized-block checks](check_blocks.py) and [carry comparisons against the full-weight greedy algorithm](check_carries.py)
