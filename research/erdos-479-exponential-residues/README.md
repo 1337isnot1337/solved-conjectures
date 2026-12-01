@@ -11,3 +11,5 @@ The [prime-cofactor extension theorem](prime-cofactor.md) constructs infinitely 
 The [bounded-interval multiplicity theorem](clustered-solutions.md) produces actual solutions. For any requested multiplicity and lower ratio of modulus to residue, infinitely many varying odd residues have that many solutions in a fixed-width interval above that ratio. Infinitude for a fixed outstanding residue remains open.
 
 These [genuine solution clusters occur in every prescribed residue progression](prescribed-residues.md), with a counting lower bound. This includes progressions around any fixed target residue.
+
+An [elementary second-moment theorem](normal-order.md) finds a growing number of semiprime solutions for a density-one set of input residues, above every fixed power of the input smaller than its square root.
