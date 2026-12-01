@@ -20,6 +20,8 @@ Put $G_H=\alpha H(\log H+\log\log H+\log(2\alpha/\pi))$. For any fixed $\delta>0
 
 If also $\log X\ge 3G_H+\delta H$, the count of actual pairs $(n,k)$ with $1\le n\le X$ and $H<k\le K$ satisfies the same lower bound multiplied by $X$. In the notation $H\sim c\log X/\log\log X$ and $K=X^\beta$, the latter lower bound applies when $d=\alpha c<1/3$ and $\beta>d$.
 
+The average of the natural joint densities has a matching upper bound when $\log K\ge 2G_H-2\alpha H+\delta H$. In this range it is $(1+o(1))\Delta_H^2$ over the shifts $H<k\le K$.
+
 ## Generic shifts
 
 Use the [least-witness decomposition](finite-range-density.md#the-small-prime-phase-and-the-least-witnesses) with $W=H^{3/4}$ and $Q=\prod_{p\le W}p^2$. In every phase of $n$ modulo $Q$, each window has $\alpha H+o(H/\log H)$ surviving offsets, uniformly in the two phases. The sharpened estimate follows by the small prime sieve up to $(\log H)/8$ and a union bound for primes between there and $W$.
@@ -74,6 +76,33 @@ Expand the exclusions into even and odd Bonferroni sums up to orders $J$ and $J+
 
 For the finite count of actual starts $n$, additionally require $M_\cup\le X\exp(-\delta H/2)$. This still retains a fraction $1-o(1)$ of the independent weight. In each nonnegative Bonferroni term, for fixed compatible $k$ the extra congruences for $n$ use a modulus at most $M_\cup Y^{2(J+1)}$. Counting the $n$ residues in $[1,X]$ now has uniform relative error exponentially small in $H$. The same averaging and summation prove the stated joint lower bound for actual pairs.
 
-The remaining second-moment obstacle is an upper bound for the contribution of pairs of assignments with unusually large shared moduli. Their model weight is small, but class-by-class rounding in an interval of shifts can amplify it by the ratio of the shared modulus to the interval length. The generic-shift bound alone gives no such upper estimate.
+## A matching upper bound from the shared modulus moment
+
+For the independent assignments, the first moment of $M_\cap$ is much larger than its typical size. Uniformly in the phases it satisfies
+
+```math
+\log\mathbb E[M_\cap]=2G_H-2\alpha H+o(H).
+```
+
+To see this, start with independent unrestricted product weights on sets of the same size $m$. The expectation without the factor $Q$ is exactly
+
+```math
+\mathbb E\left[\prod_{p\in A_1\cap A_2}p^2\right]
+=\frac{1}{e_m^2}\sum_{j=0}^m\frac{(m+j)!}{(m-j)!(j!)^2}\,e_{m+j}.
+```
+
+Indeed, multiplying the two set weights by the product of the shared prime squares leaves the weight of the union. For a union of size $m+j$, the two single-window parts have size $j$ each and the shared part has size $m-j$. The $j=0$ term gives $1/e_m$. At the saddle $y$ for cardinality $m$, Jiang's coefficient estimate gives $e_{m+j}\le O(\sqrt m)e_m y^{-2j}$. Since $(m+j)!/(m-j)!\le (2m)^{2j}$ and $m/y=O(1/\log H)$, the whole expectation is $O(\sqrt m)/e_m$.
+
+For unequal phase sizes $m_1,m_2$, the kernel $\prod_{p\in A_1\cap A_2}p^2$ expands as $\sum_{C\subseteq A_1\cap A_2}\prod_{p\in C}(p^2-1)$. Cauchy–Schwarz bounds its mixed expectation by the geometric mean of the equal-size expectations. For a lower bound assume $m_1\le m_2$ and count just the pairs with $A_1\subseteq A_2$. Their contribution is $\binom{m_2}{m_1}/e_{m_1}$. For either size the saddle estimate gives $\log e_m=2m-2m\log y+o(H)$ and $m\log y=G_H+o(H)$. The factor $Q$ and the least-assignment reweighting change the logarithm by $o(H)$. This proves the formula for the moment.
+
+For the upper bound retain the same pairs as in the lower proof. For any discarded pair, its averaged joint density is at most its independent weight times
+
+```math
+\exp(O(H^{1/4}))\left(1+\frac{M_\cap}{K}\right).
+```
+
+This ignores the exclusions and counts $k$ in its shared CRT class. Ignoring the independent exclusions costs at most $\exp(O(H^{1/4}))$. The independent weight of discarded pairs decays faster than this factor grows, by concentration for the shared modulus and by the large-prime tail for the assigned primes. The remaining sum with $M_\cap/K$ is bounded by $\Delta_H^2\exp(O(H^{1/4}))\mathbb E[M_\cap]/K=o(\Delta_H^2)$ in the stated range. Thus the retained pair estimate gives the matching upper bound.
+
+The first moment loses an exponential factor of order $\exp(G_H)$ relative to the typical shared modulus. Extending the upper estimate to the lower-bound scale requires a bound on which oversized CRT classes actually have representatives in the interval of shifts. The pair calculation concerns natural joint densities and gives no maximum-gap bound.
 
 Run [the exact diagnostic](check_pair_density.py) with Python 3 to check the shared-class formula over complete periods and the finite two-variable counts.

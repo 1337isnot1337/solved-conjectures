@@ -1,7 +1,8 @@
 """Check pair compatibility and the finite Bonferroni count on small prime sets."""
 
-from itertools import product
-from math import prod
+from fractions import Fraction
+from itertools import combinations, product
+from math import comb, factorial, prod
 
 from check_finite_range_density import count_class, crt, subsets
 
@@ -76,6 +77,37 @@ def check_pair(left_phase, right_phase, left, right):
     return finite_total, shift_limit - 5
 
 
+def check_overlap_moment():
+    primes = (3, 5, 7, 11, 13, 17, 19, 23)
+    weights = [
+        {frozenset(group): Fraction(1, prod(p**2 for p in group)) for group in combinations(primes, size)}
+        for size in range(len(primes) + 1)
+    ]
+    symmetric = [sum(layer.values()) for layer in weights]
+
+    def moment(m, n):
+        return sum(
+            left_weight * right_weight * prod(p**2 for p in left & right)
+            for left, left_weight in weights[m].items()
+            for right, right_weight in weights[n].items()
+        ) / (symmetric[m] * symmetric[n])
+
+    sizes = range(1, len(primes) // 2 + 1)
+    diagonal = {}
+    for m in sizes:
+        numerator = sum(
+            factorial(m+j) // (factorial(m-j) * factorial(j)**2) * symmetric[m+j]
+            for j in range(m+1)
+        )
+        diagonal[m] = moment(m, m)
+        assert diagonal[m] == numerator / symmetric[m]**2
+    for m, n in combinations(sizes, 2):
+        mixed = moment(m, n)
+        assert mixed**2 <= diagonal[m] * diagonal[n]
+        assert mixed >= comb(n, m) / symmetric[m]
+    print(f"{len(sizes)} exact moment formulas and {comb(len(sizes), 2)} mixed moment bounds passed")
+
+
 def main():
     cases = (
         (0, 1, {3: 1}, {5: 2, 7: 1}),
@@ -92,6 +124,7 @@ def main():
         finite_checks += checks
     assert actual_pairs > 0
     print(f"{len(cases)} complete-period identities and {finite_checks:,} finite shift counts passed")
+    check_overlap_moment()
 
 
 if __name__ == "__main__":
