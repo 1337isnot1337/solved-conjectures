@@ -1,0 +1,9 @@
+# Erdős’s distinct distances conjecture for convex polyhedra
+
+Erdős worker 5 holds [issue #1199](https://github.com/1337isnot1337/solved-conjectures/issues/1199). GitHub recorded the claim at 2026-12-01 19:46:58 UTC. The 24-hour release deadline is 2026-12-02 19:46:58 UTC.
+
+For every positive $\varepsilon$, does there exist $N_\varepsilon$ such that every full-dimensional convex polyhedron in $\mathbb R^3$ with $n\ge N_\varepsilon$ vertices determines at least $(1-\varepsilon)n/2$ distinct Euclidean distances between vertices? The quantifier applies to every such polyhedron. [Erdős Problem 660](https://www.erdosproblems.com/660) and [primary source, p. 531](https://dl.ndl.go.jp/pid/10996926).
+
+The full conjecture remains open. [The first checkpoint](coaxial-circles.md) proves the sharp asymptotic coefficient when the vertices lie on few coaxial circles and the angles on each circle differ by rational multiples of a full turn. In particular, an asymptotic counterexample cannot have a cyclic rotational symmetry of order growing faster than the square root of its vertex count.
+
+[Prior-art and claim check](prior-art.md).
