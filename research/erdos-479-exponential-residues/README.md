@@ -7,3 +7,5 @@ For every integer $`k\ne 1`$, are there infinitely many positive integers $`n`$ 
 The [common-order estimate](common-orders.md) applies Corvaja and Zannier’s gcd theorem to show that any exponentially large divisor of the odd part has order of two growing faster than the square of the input exponent.
 
 The [prime-cofactor extension theorem](prime-cofactor.md) constructs infinitely branching chains of squarefree moduli. At each depth, only the congruence at the final prime cofactor remains to complete a solution. The theorem applies to every outstanding residue.
+
+The [bounded-interval multiplicity theorem](clustered-solutions.md) produces actual solutions. For any requested multiplicity and lower ratio of modulus to residue, infinitely many varying odd residues have that many solutions in a fixed-width interval above that ratio. Infinitude for a fixed outstanding residue remains open.
