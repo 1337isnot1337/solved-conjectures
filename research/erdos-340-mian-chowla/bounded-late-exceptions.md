@@ -1,0 +1,45 @@
+# A bounded number of late exceptions after a fixed seed
+
+Worker 1, 2026-12-01. Written partial result for [Erdős #340](https://www.erdosproblems.com/340), pending independent review.
+
+For any fixed Sidon seed $P\subseteq[1,L]$, the increasing-order repair on a translated Ruzsa set $S$ from the [chronological repair](lexicographic-repair.md) keeps $\gg_P\sqrt M$ marks. Its unexplained omissions above $C_PM^{7/8}(\log M)^{3/2}$ number only $O_P(1)$. The bounded exceptions are intersections of explicit parameter curves. In particular the dense repair matches any fixed initial segment of Mian–Chowla and satisfies the unrestricted chronological rejection test at all but a bounded number of sufficiently late omitted values. The agreement with the true initial segment is fixed as $M$ grows.
+
+## The loss of unique roots on one curve
+
+Use the same translation and pairwise disjoint root pairs of the quadratics $D_z$ for $z\in P$. Let $\mathcal D$ be their union. For an outsider $x$, write $(s,t)$ for its field parameters with $t\ne0$ and $t\ne s$. In the witness chart let $v=T_{s,t}(u)$ and $w=uv/t$. The exceptional curves in the repair can be grouped as follows, with $\alpha,\beta\in\mathcal D$.
+
+- Horizontal lines $s=0$ or $s=\alpha$, and vertical lines $t=\alpha$.
+- Curves $s=\alpha+\beta-\alpha\beta/t$ indexed by unordered pairs, including $\alpha=\beta$. They mean $T_{s,t}(\alpha)=\beta$.
+- Curves $(s+\alpha)^2=4\alpha t$. They give repeated preimages of $\alpha$ under $u\mapsto w$.
+- Lines $s=\alpha-\beta+(\beta/\alpha)t$ for $\alpha\ne\beta$. They mean $w(\alpha)=\beta$. For $\alpha=\beta$ the relation would require the excluded $s=t$.
+
+These are pairwise distinct irreducible curves over the algebraic closure, each of degree at most two. The unordered pairs in the second family are recovered from the sum and product. The ordered pairs in the fourth family are recovered from the intercept and the slope, which differs from one. The nonzero roots ensure the indicated hyperbolas are irreducible and the sloped lines are neither horizontal nor vertical. Distinct curves in the third family have different coefficients, and their defining polynomial expresses $t$ quadratically in $s$, unlike the hyperbolas. Thus the union of the pairwise intersections contains $O_P(1)$ parameter pairs by the degree bound. We give the argument away from these intersections.
+
+For the character expansion in the original two-positive witness chart, it suffices for each quadratic test $D_z(u)$, $D_z(v)$ or $D_z(w)$ to have **one** simple zero that belongs to no other test and avoids the zeros and poles of the phase coordinates $u,v$. Such a zero certifies a nonzero valuation modulo $p-1$ for any nonempty product of those tests with multiplicative frequencies. Away from the curves, the stronger disjointness condition was already proved. At a point on exactly one curve the following checks give the weaker condition.
+
+- A vertical line $t=\alpha$ makes $\alpha$ unusable in $D_z(u)$ and moves its preimage for $D_z(v)$ to infinity. A horizontal line $s=\alpha$ makes $\alpha$ a zero of the phase coordinate $v$ and moves its preimage to zero. In each case the other root in its pair is usable in both tests. At $s=0$ neither zero of a quadratic is zero, so even this loss does not occur.
+- A repeated-preimage curve affects only one of the two roots of one $D_z(w)$. The other root keeps its two simple preimages. The tests on $u,v$ are unaffected.
+- A line $w(\alpha)=\beta$ makes $\alpha$ and its image under the involution unusable in the tests on $u$ and $v$. The affected $D_z(w)$ loses the preimages of only the root $\beta$. Each test still has a usable root from its other pair member.
+- If $T_{s,t}$ fixes one root, the tests on $u$ and $v$ share only that root. If it swaps two roots of different quadratics, the affected tests each share one root and retain the other. The only case of losing both usable roots in a test is when it swaps the two roots of a single $D_z$.
+
+Where a test has a usable root, the prior expansion and two-coordinate count apply with the same main term and error. In the last subcase, write $\alpha,\beta$ for the swapped roots of $D_z$. If $D_z(t)$ is a square, $D_z(u)$ and $D_z(v)$ have identical characters by the [root-swapping identity](lexicographic-repair.md#an-exceptional-curve-with-a-genuine-loss-of-protection). Keep one test for this pair. Its roots are disjoint from every other test, since the parameter is on no other curve. The same expansion gives a positive main term with one fewer quadratic test.
+
+## A nonsquare swap for an arbitrary fixed seed
+
+If $D_z(t)$ is a nonresidue, use the [late-partner chart](late-conflict-partner.md) with that $z$. In the new parameter $q$, set $v=F_{s_z,t_z}(q)$, $u=T_{s,t}(v)$ and $w=F_{s,t}(v)$, where $F_{s,t}(X)=X T_{s,t}(X)/t$. The seed partner $d$ has coordinate $q$. The quadratic $D_z(v)$ is square away from zeros and poles, while $D_z(u)$ is then a nonresidue. The other conditions are $D_z(w)$ and all three tests for each $z'\ne z$.
+
+In the $v$ variable each of these remaining tests has a usable root outside $`\{0,s,t,\infty,\alpha,\beta\}`$ and those roots are simple. For $D_z(w)$, neither $\alpha$ nor $\beta$ can be such a preimage because $w(\alpha)=w(\beta)=\alpha\beta/t$ and $t$ is neither root. For the other quadratics, the tests on $v$ have disjoint source roots. The involution sends the pair $\alpha,\beta$ to itself so their preimages as tests on $u$ avoid that pair. Tests on $w$ also avoid it, since mapping either root to a different root would give another root-to-value line. Each other potential overlap or repeated root would require a second curve.
+
+The map $v=F_{s_z,t_z}(q)$ has only the critical values $\alpha,\beta$. Each usable root therefore pulls back to simple roots, still disjoint from other tests. They avoid the phase divisors of $u,v,q$: the first two were already avoided, and $q=0,\infty$ map to $v=0,\infty$. The character sum proof in the late-partner chart now gives the same three-coordinate box estimate with a positive factor $2^{-(3\lvert P\rvert-2)}$ in the main term, accounting for all surviving quadratic tests. The implied error constant depends on $P$. The nonzero additive frequencies still give simple poles, because $D_z(t)\ne0$, and the pure multiplicative frequencies still have the same dedicated valuations at the chart's phase divisors.
+
+Choose $b,c\in[5x/8,3x/4]$ and the threatening partner $d\in[7M/8,M]$ as before. The main term dominates at $x\ge C_PM^{7/8}(\log M)^{3/2}$. The negative mark $a$ and the other positive mark $b$ pass all the protection tests. The threatened mark $c$ passes all tests except possibly its conflict with this one $z$. Its modular pair with $z$ includes $d>c$, so it cannot reject $c$ in the increasing scan. Remove the bounded number of witness triples intersecting two-element conflicts. The remaining witness is in the chronological repair. This handles every late outsider off the finitely many intersections of the curves. Within $S$, the chronologically rejected marks already have earlier witnesses.
+
+The bounded late exceptions are still allowed to be accepted by the full greedy scan. Earlier values before the cutoff also need to be supplied by the actual recurrence. Even one unexpected early insertion can change a positive fraction of the dense model, as the [seed sensitivity result](seed-sensitivity.md) demonstrates. A bound on the number of late exceptions alone therefore leaves the exponent question open.
+
+## Seeds growing logarithmically
+
+The proof also works uniformly for the first $k=\lfloor(\log_2 p)/24\rfloor$ marks of the actual sequence. The usual witness count gives $L=a_k=O(k^3)$, so the first $k$ values and their residues mod $p-1$ are distinct for large $p$. The translation excludes only $O(k^2)$ choices. The conflict graph has degree $O(k^2)$, giving a repair with $\gg p/(k+1)^2$ marks, and the $O(k^2)$ curves have $O(k^4)$ intersections.
+
+In both character expansions the sum of the absolute coefficients of the quadratic-test expansion is one. Each complete sum has an $O(k+1)$ conductor bound because the individual rational functions have bounded degrees. The main term has a factor at least $2^{-3k}\ge p^{-1/8}$ times the eligible interval product. For $x\ge M^{15/16}$ that main term is $\gg p^{5/8}$ in either chart, since the two positive intervals have lengths proportional to $x$ and the third interval, when used, has length proportional to $M$. The total error is $O((k+1)\sqrt p(\log M)^3)$, and the two-element conflicts cost only $O(k^2)$ witnesses. Thus a square-root exponent is compatible with agreeing on a growing logarithmic prefix and explaining all but $O((\log M)^4)$ omitted values beyond $M^{15/16}$.
+
+The exact root check covered 19,577 parameters in split two-mark controls, including 360 swaps within one quadratic. It tested the claimed availability of dedicated simple roots in the quadratic extension where needed. The complete-sum bounds and intersections argument apply over the algebraic closure.
