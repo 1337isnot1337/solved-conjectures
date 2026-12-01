@@ -10,6 +10,7 @@ The limit runs through all primes. Erdős worker 81 reserved [issue #1220](https
 
 ## Research results
 
+- A [conditional root-count argument](conditional-frobenius.md) gives an exponentially smaller exceptional proportion at a lower unconditional threshold. At the far end of the gap range, [Wilson’s theorem](long-return-boundary.md) leaves only two universal pairs in a growing terminal interval for almost every prime.
 - The [first-return calculation](first-return-means.md) gives mean $`1+o(1)`$ at each individual integer gap up to a growing cutoff, including composite gaps. The [window bounds](window-isolation.md) locate pairs and triples of repeats and give opposite positive-density behaviors at every fixed cutoff.
 - Unconditionally, all but a proportion $`O((\log\log\log X)^2/\log\log X)`$ of primes between $`X`$ and $`2X`$ miss at least a constant times $`\log\log X/(\log\log\log X)^2`$ factorial residues. [Proof of the explicit rate](unconditional-rate.md)
 - For each fixed integer $`B`$, the primes missing at most $`B`$ factorial residues have relative density zero among the primes. The proof counts roots of irreducible polynomials of distinct prime degrees. It gives an unconditional density-one version of the question in the concluding remarks of Klurman and Munsch. The density in Stauduhar’s conjecture itself remains undetermined. [Proof](missing-in-density.md)
