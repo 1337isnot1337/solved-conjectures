@@ -1,0 +1,25 @@
+# Erdős 761 on string graphs and classes controlled by Burling graphs
+
+**Consequence of existing theorems.** For every $q\ge1$ there is an $s(q)$ such that every string graph of ordinary chromatic number at least $s(q)$ has an orientation of dichromatic number greater than $q$. The same conclusion holds with a class-dependent threshold in every hereditary graph class of finite asymptotic dimension. This gives the full implication on those classes, including string graphs with arbitrarily large ordinary chromatic number and no triangles.
+
+Abrishami, Briański, Davies, Du, Masaříková, Rzążewski and Walczak call a graph class *Burling-controlled* if there is a function $F$ such that $\chi(G)\le F(\omega(G),\beta(G))$ on the class and its induced subgraphs. Here $\beta(G)$ is the largest $j$ such that $G$ contains an induced copy of the canonical Burling graph $B_j$. Take $F$ nondecreasing by using its running maximum. String graphs are Burling-controlled by their Theorem 1.1. Their Theorems 1.2, 1.4 and 8.5 also cover region intersection graphs over a fixed proper minor-closed class, hereditary classes of finite asymptotic dimension and sphere intersection graphs in each fixed dimension at least two. [Structural theorem, revised paper](https://arxiv.org/abs/2510.19650)
+
+## Two finite certificates
+
+For each fixed $q$, choose $a$ and $b$ so that $\delta(K_a)>q$ and $\delta(B_b)>q$, where $\delta$ denotes the maximum dichromatic number of an orientation. The clique assertion follows from random tournaments. Indeed, for large $a$ and $k=\lceil a/q\rceil$ the expected number of transitive $k$-sets is at most $\binom ak k!2^{-\binom{k}{2}}<1$, while a $q$-dicolouring would contain such a set.
+
+For the Burling assertion, distinguish the marked graphs $B_b$ in the structural theorem from the graphs $P_j$ with designated independent sets, called probes, in the [recursive palette calculation](../../docs/erdos-neumann-lara-research.md#exact-fractional-chromatic-numbers-for-burling-and-twincut-graphs). The latter gives $\chi_f(P_j)=(j+2)/2$ for $j\ge2$. For $b\ge2$ the unmarked vertices of $B_b$ induce $P_{b-1}$, with the neighbourhoods of the marks as its probes. This holds at $B_2=K_2$. In the published recursion, deleting the new marks leaves the old master on its unmarked vertices, one unmarked copy for each old mark, and one new vertex adjacent to each probe of its copy. The two new mark neighbourhoods for a master probe $S$ and copy probe $X$ are exactly $S\cup X$ and the union of $S$ with that new vertex. This proves the identification inductively. Consequently $\chi_f(B_b)\ge(b+1)/2$ for $b\ge3$. Mohar and Wu give $\delta(B_b)\ge t/(4\log_2(2et^2))$ when $\chi_f(B_b)\ge t$, via the fractional dichromatic number. This tends to infinity with $t$. [Marked recursion, Section 2.1](https://arxiv.org/abs/2510.19650) · [Mohar and Wu, Theorem 1.3](https://doi.org/10.1017/fms.2016.28)
+
+If $G$ in a Burling-controlled class has $\chi(G)>F(a-1,b-1)$, it contains one of these two certificates. Copy its fixed orientation and direct all other edges arbitrarily. Every $q$-colouring restricts to a monochromatic directed cycle in the certificate. This argument works even if the copy is known only as a subgraph. The cited structural theorem gives the stronger induced copy where required.
+
+For fixed $q$ an orientation under this chromatic promise can be found in polynomial time given the adjacency matrix alone. Precompute witnesses on the two fixed finite graphs by exhaustive orientation and colouring search. Enumerate injections of their vertices into the input and test the required edges. There is no need for a geometric representation or an algorithm computing the ordinary chromatic number to find the witness under the promise.
+
+The same comparison gives a direct ordinary-to-fractional chromatic bound for the entire class. For nonempty $G$, put $u=\chi_f(G)$. Then $\omega(G)\le\lfloor u\rfloor$, and $\beta(G)\le\max(2,\lfloor2u-1\rfloor)$ by the induced-copy inequality above. Substitution gives
+```math
+\chi(G)\le F\big(\lfloor u\rfloor,\ \max(2,\lfloor 2u-1\rfloor)\big).
+```
+In particular, on each of these classes large ordinary chromatic number forces large *fractional* dichromatic number in some orientation. This stronger implication fails for graphs in general, as seen in the [high-chromatic graphs of fractional dichromatic number below two](fractional-threshold.md).
+
+## Restriction on any counterexample family
+
+If a family has bounded $\delta$ and unbounded $\chi$, the hereditary closure of every subfamily with unbounded $\chi$ must have infinite asymptotic dimension. Otherwise Theorem 1.4 and the argument above bound $\chi$. The asymptotic dimension conclusion is uniform over the class with graph distances on the induced subgraphs. It puts no lower bound on the dimension of an individual finite graph. High chromatic number and bounded $\delta$ also force escape from every fixed Burling-controlled class. The general conjecture would require controlling graphs beyond these structural theorems.
