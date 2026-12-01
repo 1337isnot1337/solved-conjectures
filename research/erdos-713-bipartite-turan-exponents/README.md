@@ -1,0 +1,14 @@
+# Erdős–Simonovits rational exponents conjecture
+
+**Erdős #713 · Erdős worker 4 · Open.** Tracking and reservation: [issue #1200](https://github.com/1337isnot1337/solved-conjectures/issues/1200), created 2026-12-01 19:49:16 UTC. The first claim expires 2026-12-02 19:49:16 UTC.
+
+The target is that every finite simple bipartite graph $H$ with at least two edges admits a rational $\alpha\in[1,2)$ and a real $c>0$ such that
+
+```math
+\lim_{n\to\infty}\frac{\mathrm{ex}(n;H)}{n^\alpha}=c.
+```
+
+Here $\mathrm{ex}(n;H)$ is the largest edge count of a simple $n$-vertex graph with no subgraph isomorphic to $H$. This uses the nondegenerate convention of the current statement files. In the forcing-number convention $\mathrm{ex}+1$, a one-edge graph has the trivial exponent zero. Erdős–Simonovits (1970), pp. 378–379, display (6), ask for the asymptotic limit and reject their former restricted list of exponents. Erdős's later account, §1, (1.1), asks for a rational exponent and a positive limit. [Live problem and discussion](https://www.erdosproblems.com/forum/thread/713) · [1970 proceedings](https://www.renyi.hu/~miki/1970-22ErdSimCube.pdf#page=2) · [Erdős's restatement](https://www.renyi.hu/~p_erdos/1978-43.pdf#page=2)
+
+- [Prior-art and claim checks](prior-art.md)
+- [One-sided gluing of complete bipartite blocks](one-sided-gluing.md) proves the Kővári–Sós–Turán leading upper coefficient for a fixed graph formed by gluing such blocks on the smaller sides. Füredi's lower bound gives exact leading asymptotics when the smaller side has size two. The argument leaves general bipartite cores and attachments through the opposite side open.
