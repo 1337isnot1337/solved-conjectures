@@ -20,7 +20,94 @@ Suppose there were a full square. Its two even vertices $y,y'$ have the same val
 
 At $y$, the two directions must consist of one $i\in X\cap Z$ toward $c$ and one $j\in D\setminus(X\cup Z)$ toward $d$. Flipping these two bits leaves the distance to each of $c,d$ unchanged. Therefore both are also nearest centers at $y'$, and, since $y'$ uses the modified rule, it has exactly these two nearest centers. The fixed bits outside $D$ have not changed. Its Johnson vertex is $X-i+j$. That vertex is outside the auxiliary union of balls by the three-layer argument, so it cannot be good. This contradiction proves square avoidance.
 
-Flagging exactly two nearest centers is what decouples the choices made in the different Johnson slices. The density bound would give a counterexample to Erdős #86 if a center family made its right-hand side uniformly greater than one half. A fixed list of centers cannot do this. For any fixed pair with difference size $d$, an even uniform vertex ties their distances with probability $O(d^{-1/2})$ by the central binomial coefficient bound, with at most a factor two from parity conditioning. Summing the size-weighted contributions gives $\mathbb E b(y)=O(\lvert C\rvert^2\sqrt n)$. Also the nearest distance averages at most $n/2$ by comparison with any one center.
+Flagging exactly two nearest centers is what decouples the choices made in the different Johnson slices. The density bound originally suggested looking for a center family that would make its right-hand side uniformly greater than one half. The half-crossing estimate below rules this out for the chosen radius, including correlated center families. For comparison, a fixed list of centers already gives a direct obstruction. For any fixed pair with difference size $d$, an even uniform vertex ties their distances with probability $O(d^{-1/2})$ by the central binomial coefficient bound, with at most a factor two from parity conditioning. Summing the size-weighted contributions gives $\mathbb E b(y)=O(\lvert C\rvert^2\sqrt n)$. Also the nearest distance averages at most $n/2$ by comparison with any one center.
+
+## The radius used above cannot give a fixed density gain
+
+Let $g(y)$ be the number of downward crossing edges at $y$ from the [parity calculation](nearest-center-parity.md#crossing-edges-and-parity). The total number of directions toward one or more nearest centers is $f(y)+g(y)$. Write $I_e,I_o$ for the sums of $f$ over the even and odd vertices, and $B_e,B_o$ for the corresponding sums of $g$. With $E=n2^{n-1}$, the identities there give
+
+```math
+I_e+\frac{B_e}{2}-\frac E2
+=\frac12\left(\frac{B_e-B_o}{n-1}-B_o\right)
+\le \frac{E}{2(n-1)}.
+```
+
+In particular any rule with retained degree at each even vertex at most $f(y)+g(y)/2+C$ has density at most $1/2+1/(2(n-1))+C/n$, for $n\ge2$. This bound does not require square avoidance.
+
+At an exactly-two tie with difference set of size $2k$, the crossing quantity is $g(y)=k$. The modified rule above adds $k-2\lfloor k/4\rfloor\le k/2+2$ edges at any good tie vertex and adds none elsewhere. Thus for every choice of centers and every auxiliary Johnson-ball configuration, the actual density is at most $1/2+1/(2(n-1))+2/n$. The lower expression with coefficient $2/(81e)$ also cannot exceed one half by a fixed amount, since $b(y)=2g(y)$ at eligible vertices and $4/(81e)<1/2$. Correlating the centers alone cannot remove this obstruction to the fixed-radius rule.
+
+## The boundary needed for a different exactly-two rule
+
+Consider any square-free rule retaining only directions toward nearest centers at the even vertices. At ineligible vertices restrict it to directions toward one center. At eligible vertices with exactly two nearest centers $c,d$, allow an arbitrary selection from their union. Let $D_e$ be the total of $g$ over the eligible vertices. As above, fix the two centers and the exterior bits, and let $T$ be the eligible vertices in this section of the Johnson graph on $k$-subsets of their difference set. Let $\partial T$ count the exchanges from $T$ to the rest of that Johnson graph.
+
+At an eligible $X$, let $A\subseteq X$ and $B\subseteq D\setminus X$ be the respective retained directions within the difference set. Relative to the degree $f$, its gain is at most $|A|+|B|-k$. Each pair in $A\times B$ selects an outgoing exchange. Their number is at least $k(|A|+|B|-k)$, because $|A|,|B|\le k$. A Johnson edge inside $T$ can have at most one outgoing selection along it. Selecting both would retain the four cube edges of the exchange square at its two even vertices. On the boundary there can be one selection per edge. Since there are $|T|k^2$ exchanges out of all vertices in $T$ before testing eligibility of their neighbors, this gives
+
+```math
+\sum_{X\in T}\bigl(\deg_H(X)-f(X)\bigr)
+\le \frac{k|T|}{2}+\frac{|\partial T|}{2k}.
+```
+
+Consequently
+
+```math
+e(H)\le I_e+\frac{D_e}{2}+\sum_T\frac{|\partial T|}{2k_T}
+\le \frac E2+\frac{E}{2(n-1)}
+   -\frac{B_o+B_e-D_e}{2}+\sum_T\frac{|\partial T|}{2k_T}.
+```
+
+This bound holds without choosing Johnson balls. An exchange from a section that uses all the exact nearest pairs of its eligible type can leave that section only by reaching a larger nearest list. Indeed, the distance to both specified centers is unchanged under the exchange. If a different center became strictly closer at the other even endpoint, it would be at least two closer by parity, so it already would have been nearest at the starting endpoint. Thus both specified centers are nearest at the other endpoint too. In a section with no such boundaries, the total gain is at most half of its crossing quantity. Any fixed excess by a different exactly-two rule would need the weighted boundaries to outweigh the crossing penalty in the displayed bound.
+
+## Paying all boundaries for exactly-two rules
+
+For any center family, a square-free rule of the preceding kind has density at most $1/2+O(1/n)$. There is no bound on the largest nearest list. We may restrict attention to eligible pairs at separation at least eight. At a pair of separation less than eight, deleting at most three edges at that even vertex restricts the rule to directions toward one center and keeps it square-free.
+
+Consider a boundary exchange from an eligible vertex $y$ with pair $c,d$ to a vertex $y'$ with a larger nearest list. Write $2k=d(c,d)$ and $G=g(y')$. The two exchanged directions must be singleton mismatches for $c$ and $d$ at $y'$. No nearest center at $y'$ can mismatch both exchanged bits, since it would become closer at $y$. Every center mismatching exactly one stays nearest at $y$. The only such centers are $c,d$, one in each direction.
+
+At $y'$ let $m_c$ be the number of singleton mismatch directions for each center $c$ of its list. Put $M=\sum_c m_c$. For a pair $c,d$ there can be at most $m_c m_d$ boundary records arriving at $y'$. Set
+
+```math
+\Lambda=\frac{M^2-\sum_c m_c^2}{G}
+```
+
+at vertices receiving boundary records. Both its numerator and denominator are positive there. For each record pay $\min(1/(2k),1/\Lambda)$ at $y'$. The total payment at that even vertex is at most $G/2$ by the bound on the number of records for each pair.
+
+Let $H$ count the exterior directions that mismatch some nearest center at $y'$ but match both $c,d$. The union of the mismatches of $c,d$ has size $f(y')+k$, hence $G=k+H$. Write $x=m_c+m_d$. Inside the difference set there is exactly one mismatch from $c,d$ in each direction. Outside it, singleton mismatches from centers other than $c,d$ number at most $H$. Thus $x\le2k$ and $M\le x+H$.
+
+Take any third center in the nearest list at $y'$. It is two farther at $y$ than $c,d$, since it matches both exchanged directions at $y'$. Its exterior mismatches number at most $f(y')-k+H$. Its mismatches inside the difference set at $y$ therefore number at least $k+2-H$. The exchange removes two, so at $y'$ there are at least $k-H$ such mismatches, none of which can be a singleton mismatch from $c$ or $d$. This proves $x\le k+H$. We have obtained
+
+```math
+\Lambda\le\frac{x^2/2+2xH+H^2}{k+H}.
+```
+
+Indeed, $M\le x+H$ and $m_c^2+m_d^2\ge x^2/2$. If $H=0$, the bound $x\le k+H$ gives $\Lambda\le2k$, so the whole record is paid at the even vertex.
+
+For $H>0$, spread the unpaid part of the record equally among the $H$ exterior directions. In such a direction, pay it to the edge $yz$ where $z$ is obtained by the exterior flip. The distances to $c,d$ increase by one. At least one additional center that was nearest at $y'$ mismatches this exterior bit, and its distance from $y$ decreases from $f(y)+2$ to $f(y)+1$. No center can be closer at $z$. By parity it would be at most $f(y)-1$ away, and hence nearest at $y$, whose only nearest centers are $c,d$. Thus $z$ is odd, $f(z)=f(y)+1$, and its nearest list contains $c,d$ and at least one additional center. The edge $zy$ is downward and its smaller list consists of exactly $c,d$.
+
+We bound the payments received by each such odd edge. Fix it and write $q=|M(z)|-2$. Its contribution to $g(z)/2$ is $q/[2(q+2)]$. Every boundary record paying this edge comes from one of the $k^2$ exchanges at its even endpoint $y$. With $t=H/k$, the payment from a single record is
+
+```math
+\frac{1}{k^2}\frac{(1-2k/\Lambda)_+}{2t}.
+```
+
+For $q\ge2$ it is enough to bound this by $1/(4k^2)$. Using $x\le k+H$ gives $\Lambda/k\le A(t)=1/2+5t/2+t^2/(1+t)$. For $t\ge2$ the factor after $1/k^2$ is at most $1/4$. For $0<t<2$ use $A(t)(1-t/2)\le2$. After clearing denominators this is equivalent to $6-3t-8t^2+7t^3\ge0$. With $u=t-1$, the left side is $2+2u+u^2(13+7u)$, which is nonnegative for $u\ge-1$. This gives the desired per-record bound, and the whole edge receives at most $1/4\le q/[2(q+2)]$.
+
+When $q=1$, let $e$ be the unique third nearest center at $z$. Every record paying this edge has $e$ nearest at its $y'$, since it needs a center realizing the exterior mismatch. Let $a,b$ be the numbers of mismatches of $e$ at $y$ within the two groups of size $k$ in the difference set. There are at most $ab$ exchanges contributing to this edge, since they must flip two mismatches of $e$. If $a+b\le k+2$, their total payment is at most $(k+2)^2/(16k^2)\le9/64<1/6$, using the per-record bound and $k\ge4$. If $a+b>k+2$, then $x\le2k-a-b+2<k$, since $e$ still has $a+b-2$ mismatches on the difference set at $y'$. The bound on $\Lambda$ gives
+
+```math
+\Lambda/k\le\frac{1/2+2t+t^2}{1+t}<1+t.
+```
+
+The factor after $1/k^2$ is then at most $(t-1)_+/[2t(t+1)]\le1/8$. Since there are at most $k^2$ records, their total is at most $1/8<1/6$. The odd edge again receives no more than its contribution to $g(z)/2$.
+
+We have distributed the full weighted boundary with load at most $g(y')/2$ on ineligible even vertices and at most $g(z)/2$ on odd vertices. Summing gives
+
+```math
+\sum_T\frac{|\partial T|}{2k_T}\le\frac{B_o+B_e-D_e}{2}.
+```
+
+The preceding degree bound now gives density at most $1/2+1/(2(n-1))$ for the eligible separations of at least eight. Restoring the options at the smaller separations costs at most $3/n$. This closes arbitrary exactly-two choices within the nearest-center approach. A different rule could still use multiple nearest centers at vertices with three or more nearest centers.
+
+The unrestricted class of downhill subsets is as broad asymptotically as Erdős #86 itself. In dimensions $n=2^m$, use the [extended Hamming code](hamming-center-templates.md) as the even center family. If an even vertex $y$ is outside the code, its syndrome $h$ is nonzero. For every direction $i$, choose $j=i+h$. The even vertex $y+e_i+e_j$ belongs to the code and has distance two, which is the minimum distance to the code. Thus every direction is toward a nearest center at $y$. Only the $1/n$ fraction of edges incident to codewords is lost when treating an arbitrary graph as a downhill subset. Each noncenter even vertex in this example has $n/2$ nearest centers, leaving the many-center case essential.
 
 ## Independent random centers do not suffice for exactly-two modifications
 
