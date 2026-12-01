@@ -1,0 +1,62 @@
+{
+  "name": "Arbitrarily many nonreal roots of the ordered graphical dist polynomial",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeAlexanderssonGraphicalDist.arbitrarily_many_roots",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeAlexanderssonGraphicalDist",
+      "title": "Arbitrarily many nonreal roots of the ordered graphical dist polynomial — definitions",
+      "file": "Definitions/Def_Prove2MeAlexanderssonGraphicalDist.lean",
+      "natural_language_statement": "Each acyclic orientation is counted once. At each vertex count earlier incoming arcs and form the set of distinct positive counts. Its cardinality is the exponent. A width-two perfect elimination order has later neighbors forming a clique of size at most two, and a triangle supplies the lower-width bound. The polynomial always uses the separate numeric vertex order.",
+      "source": "Per Alexandersson, graphical dist conjecture for acyclic orientations, https://github.com/PerAlexandersson/RealRooted/issues/2641",
+      "tags": [
+        "acyclic-orientations",
+        "chordal-graphs",
+        "treewidth",
+        "polynomial-roots"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "35e919a3bb3d144244729f0fc05d631b705ac78bc119fff14ae4a6495f8a0846"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeAlexanderssonGraphicalDist.arbitrarily_many_roots",
+      "title": "Connected width-two chordal graphs with arbitrarily many distinct nonreal zeros",
+      "file": "missions/alexandersson-graphical-dist/goal.lean",
+      "natural_language_statement": "For each even r≥2 there is an ordered connected simple graph with a width-two perfect elimination ordering and a triangle, hence chordal of treewidth two, whose graphical dist polynomial has r distinct nonreal roots. [Original source](https://github.com/PerAlexandersson/RealRooted/issues/2641) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/alexandersson-graphical-dist/proof.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/alexandersson-graphical-dist/review.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/alexandersson-graphical-dist/FORMALIZATION.md)",
+      "source": "Per Alexandersson, graphical dist conjecture for acyclic orientations, https://github.com/PerAlexandersson/RealRooted/issues/2641",
+      "tags": [
+        "acyclic-orientations",
+        "chordal-graphs",
+        "treewidth",
+        "polynomial-roots"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "38036664c6cc7ba6edbe219ae9a499dec751fa33fd95ec4599ea62238ad8d4a7"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeAlexanderssonGraphicalDist.explicit_witness",
+      "title": "The explicit 71-vertex graph is also a counterexample",
+      "file": "missions/alexandersson-graphical-dist/explicit-witness.lean",
+      "natural_language_statement": "The ordered graph on 71 vertices described in the source, with two hubs and an attached clique with independent adjacent vertices, has a nonreal graphical dist root. [Original source](https://github.com/PerAlexandersson/RealRooted/issues/2641) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/alexandersson-graphical-dist/proof.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/alexandersson-graphical-dist/review.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/alexandersson-graphical-dist/FORMALIZATION.md)",
+      "source": "Per Alexandersson, graphical dist conjecture for acyclic orientations, https://github.com/PerAlexandersson/RealRooted/issues/2641",
+      "tags": [
+        "acyclic-orientations",
+        "chordal-graphs",
+        "treewidth",
+        "polynomial-roots"
+      ],
+      "readback": "explicit-witness-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "543e614e1a075db5ec054272f7fd4bfc5be5d28cfb42f809f8a9ff25238f0f29"
+    }
+  ]
+}

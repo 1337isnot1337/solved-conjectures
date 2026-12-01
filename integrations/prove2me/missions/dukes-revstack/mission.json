@@ -1,0 +1,45 @@
+{
+  "name": "Strict interlacing of the penultimate-pass revstack descent polynomials",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeDukesRevstack.negative_roots_interlace",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeDukesRevstack",
+      "title": "Strict interlacing of the penultimate-pass revstack descent polynomials — definitions",
+      "file": "Definitions/Def_Prove2MeDukesRevstack.lean",
+      "natural_language_statement": "Revstack splits a word at its maximum, recursively processes the right then left part, and appends the maximum. The recursion fuel n suffices for a permutation of n distinct values. The polynomial sums X to one plus the number of adjacent descents over the permutations sorted after n−2 passes.",
+      "source": "Mark Dukes, Conjecture 5.6, https://doi.org/10.37236/3583",
+      "tags": [
+        "permutations",
+        "sorting-operators",
+        "polynomial-roots",
+        "eulerian-polynomials"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "a1e04605570f49ec2cf6c6b1fc644847ce872dcf6a911fa1f53155c73901b961"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeDukesRevstack.negative_roots_interlace",
+      "title": "Distinct negative roots and strict interlacing at every nondegenerate size",
+      "file": "missions/dukes-revstack/goal.lean",
+      "natural_language_statement": "For n=m+1≥3, the size-n polynomial is X times the product over m distinct negative roots, and the size-(n+1) polynomial is X times the product over m+1 distinct negative roots. In increasing order each size-n root lies strictly between its two neighbors in the larger set. [Original source](https://doi.org/10.37236/3583) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/dukes-revstack/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/dukes-revstack/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/dukes-revstack/FORMALIZATION.md)",
+      "source": "Mark Dukes, Conjecture 5.6, https://doi.org/10.37236/3583",
+      "tags": [
+        "permutations",
+        "sorting-operators",
+        "polynomial-roots",
+        "eulerian-polynomials"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "ec75ef12e113c875ea9e5a1b4da012c531ec547c12ca1526f73fcbdda3e4296b"
+    }
+  ]
+}

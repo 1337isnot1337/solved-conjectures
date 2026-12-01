@@ -1,0 +1,62 @@
+{
+  "name": "One- and two-block circular index constructions for two degree classes",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeCircularUpperHalfTwoResidues.insertion_families",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeCircularUpperHalfTwoResidues",
+      "title": "One- and two-block circular index constructions for two degree classes — definitions",
+      "file": "Definitions/Def_Prove2MeCircularUpperHalfTwoResidues.lean",
+      "natural_language_statement": "The circular index is the infimum over radii r≥1 with all edge colors in [0,r) and incident distinct colors at absolute distance between 1 and r−1. Maximum degree is counted in the actual graph and attained at a vertex. Upper-half means the index is strictly between maximum degree plus one half and maximum degree plus one.",
+      "source": "Mazák and Zrubák, Section 8, remark after Problem 7, https://arxiv.org/html/2603.08822v1#S8",
+      "tags": [
+        "graph-theory",
+        "circular-coloring",
+        "edge-coloring",
+        "graph-constructions"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "b669b28c587864246f09a79ba265ee98c36b76682c0c12f87d071f786ebeedba"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeCircularUpperHalfTwoResidues.insertion_families",
+      "title": "Exact indices in the one- and two-block families",
+      "file": "missions/circular-index-upper-half-delta-2-mod-4/goal.lean",
+      "natural_language_statement": "For each g≥7 there is a simple graph on 6g+1 vertices with maximum degree 4g+2 and circular index 4g+2+2/3. For each g≥6 there is such a graph with maximum degree 4g+1 and index 4g+1+2/3. [Original source](https://arxiv.org/html/2603.08822v1#S8) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/circular-index-upper-half-delta-2-mod-4/PROOF.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/circular-index-upper-half-delta-2-mod-4/FORMALIZATION.md)",
+      "source": "Mazák and Zrubák, Section 8, remark after Problem 7, https://arxiv.org/html/2603.08822v1#S8",
+      "tags": [
+        "graph-theory",
+        "circular-coloring",
+        "edge-coloring",
+        "graph-constructions"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "def5d77a94bcd8f1004321047b15dc5bf10e268e9a52ccc8e292625e23491c44"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeCircularUpperHalfTwoResidues.covered_degrees",
+      "title": "All even degrees from eight and degrees congruent to one from 21",
+      "file": "missions/circular-index-upper-half-delta-2-mod-4/covered-degrees.lean",
+      "natural_language_statement": "Every even d≥8 and every d≥21 that is one modulo four occurs as the maximum degree of a graph with index strictly in the upper half of [d,d+1]. [Original source](https://arxiv.org/html/2603.08822v1#S8) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/circular-index-upper-half-delta-2-mod-4/PROOF.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/circular-index-upper-half-delta-2-mod-4/FORMALIZATION.md)",
+      "source": "Mazák and Zrubák, Section 8, remark after Problem 7, https://arxiv.org/html/2603.08822v1#S8",
+      "tags": [
+        "graph-theory",
+        "circular-coloring",
+        "edge-coloring",
+        "graph-constructions"
+      ],
+      "readback": "covered-degrees-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "c01bb88e38d800f1a3aaf5c6835bc87eaf7aa2236e53433f1458cee445a6fb81"
+    }
+  ]
+}

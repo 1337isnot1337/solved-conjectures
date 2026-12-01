@@ -1,0 +1,45 @@
+{
+  "name": "Lyon’s strict monotonicity conjecture for the scaled gamma median",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "probability"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeLyonGammaMedian.strict_decrease",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeLyonGammaMedian",
+      "title": "Lyon’s strict monotonicity conjecture for the scaled gamma median — definitions",
+      "file": "Definitions/Def_Prove2MeLyonGammaMedian.lean",
+      "natural_language_statement": "The cumulative distribution is the integral of t^(a−1) exp(−t) from zero to x, divided by the real gamma function, which gives the unit-scale law. Its positive median is where this cumulative distribution equals one half.",
+      "source": "Richard F. Lyon, Tight bounds for the median of a gamma distribution, 2023; also arXiv:2611.14429v1, §3, https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0288601",
+      "tags": [
+        "gamma-distribution",
+        "quantiles",
+        "medians",
+        "monotonicity"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "4c174d102a9c610ac2fdc75c66854c0adf6ff37c9078f8703875e68fb80c340f"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeLyonGammaMedian.strict_decrease",
+      "title": "Exact strict decrease on the positive half-line",
+      "file": "missions/lyon-gamma-median/goal.lean",
+      "natural_language_statement": "Every positive gamma shape parameter has a unique positive median. For 0<a<b, the adjusted value 2^(1/b)m(b)−b is strictly less than 2^(1/a)m(a)−a. [Original source](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0288601) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/lyon-gamma-median/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/lyon-gamma-median/ROOT_REVIEW.md)",
+      "source": "Richard F. Lyon, Tight bounds for the median of a gamma distribution, 2023; also arXiv:2611.14429v1, §3, https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0288601",
+      "tags": [
+        "gamma-distribution",
+        "quantiles",
+        "medians",
+        "monotonicity"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "a0fe80fc659ca94558412adb3d1e10d3b906f4c8fc383665c1e5c113695b295d"
+    }
+  ]
+}

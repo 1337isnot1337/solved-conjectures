@@ -1,0 +1,45 @@
+{
+  "name": "Gap-module Wilf values can all be negative at semigroup threshold two",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeAlmironMoyanoWilfGap.threshold_two_family",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeAlmironMoyanoWilfGap",
+      "title": "Gap-module Wilf values can all be negative at semigroup threshold two — definitions",
+      "file": "Definitions/Def_Prove2MeAlmironMoyanoWilfGap.lean",
+      "natural_language_statement": "A numerical semigroup contains zero, is closed under addition, and contains every sufficiently large integer. The conductor is the first start of a full tail, the multiplicity is the least positive element, and the left count counts elements strictly below the conductor. The Wilf value at k is k times the left count minus the conductor. The gap module joins the semigroup and one additive translate by a gap.",
+      "source": "Almirón–Moyano-Fernández, Question 4.8, https://arxiv.org/html/2012.01358v3#S4.SS1",
+      "tags": [
+        "numerical-semigroups",
+        "wilf-function",
+        "semigroup-modules",
+        "frobenius-number"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "7dc9d7f5474d89e458ba7e63d2d6cb62800362df9b9658a7aaaf5162e133abbc"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeAlmironMoyanoWilfGap.threshold_two_family",
+      "title": "The maximum over all gaps is exactly 4−m",
+      "file": "missions/almiron-moyano-wilf-gap/goal.lean",
+      "natural_language_statement": "For every m≥5, the exhibited numerical semigroup has multiplicity m and least positive Wilf threshold two. Over all its gaps g, the largest value of the gap module’s Wilf function at two is the strictly negative integer 4−m. [Original source](https://arxiv.org/html/2012.01358v3#S4.SS1) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/almiron-moyano-wilf-module-questions/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/almiron-moyano-wilf-module-questions/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/almiron-moyano-wilf-module-questions/LEAN.md)",
+      "source": "Almirón–Moyano-Fernández, Question 4.8, https://arxiv.org/html/2012.01358v3#S4.SS1",
+      "tags": [
+        "numerical-semigroups",
+        "wilf-function",
+        "semigroup-modules",
+        "frobenius-number"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "18a6f0058db6e4ab20c9e26bc16ee442942ba2e53830b8516888b300b407ef54"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "name": "Liang’s fixed slice-period conjecture fails for the $0.3102$ misère game",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeLiang03102.bulk_formula_and_failure",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeLiang03102",
+      "title": "Liang’s fixed slice-period conjecture fails for the $0.3102$ misère game — definitions",
+      "file": "Definitions/Def_Prove2MeLiang03102.lean",
+      "natural_language_statement": "Positions are lists of nonnegative heap sizes, with zero serving as an inert place holder. A move replaces exactly one size according to the specified rule. The player with no legal move wins in misère play. Every move decreases the sum, which is a sufficient recursion bound. Whole heaps of size 1 or 2 may be removed; a subtraction of 1 or 4 must leave a positive heap. The fixed zero heap is omitted.",
+      "source": "Kai Liang, Conjecture 4.3 and Definition 4.2, three-heap slice of game 0.3102, https://arxiv.org/pdf/2611.29198v1#page=9",
+      "tags": [
+        "misere-games",
+        "octal-games",
+        "periodicity",
+        "finite-certificates"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "2ef92ac1df4325a408cc9db43608710141594b42793eca8ee60958989e7283ae"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeLiang03102.bulk_formula_and_failure",
+      "title": "Exact bulk losing positions and arbitrarily late violations of period five",
+      "file": "missions/liang-slice-period/goal.lean",
+      "natural_language_statement": "When the smaller variable heap m is at least 12, the position with fixed heap two and gap g loses precisely if g=2 and m is 0 or 1 modulo four, or if g≥3 and g is 2 modulo five. In particular every k≥3 gives a losing position at (4k+1,4k+3) and a winning position after adding five to both sizes. [Original source](https://arxiv.org/pdf/2611.29198v1#page=9) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/liang-slice-period/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/liang-slice-period/AUDIT.md)",
+      "source": "Kai Liang, Conjecture 4.3 and Definition 4.2, three-heap slice of game 0.3102, https://arxiv.org/pdf/2611.29198v1#page=9",
+      "tags": [
+        "misere-games",
+        "octal-games",
+        "periodicity",
+        "finite-certificates"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "8886f1aa622fec7397c359e2d7b70be88ffbfffa049b20b14f3c7ce35305ba3b"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeLiang03102.exact_periods",
+      "title": "Least bulk diagonal and eventual edge periods",
+      "file": "missions/liang-slice-period/exact-periods.lean",
+      "natural_language_statement": "For the fixed prefix, the least positive bulk diagonal period is four, uniformly over gaps. Along the edge with the smaller variable size two the least positive eventual gap period is five. [Original source](https://arxiv.org/pdf/2611.29198v1#page=9) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/liang-slice-period/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/liang-slice-period/AUDIT.md)",
+      "source": "Kai Liang, Conjecture 4.3 and Definition 4.2, three-heap slice of game 0.3102, https://arxiv.org/pdf/2611.29198v1#page=9",
+      "tags": [
+        "misere-games",
+        "octal-games",
+        "periodicity",
+        "finite-certificates"
+      ],
+      "readback": "exact-periods-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "e6faaf6c98cc6a84ba21fea71cc9d05a4068ffe33b8bf6c641b0b80b2cc75481"
+    }
+  ]
+}

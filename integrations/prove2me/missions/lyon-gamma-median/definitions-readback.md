@@ -1,0 +1,3 @@
+For real numbers a and x define F(a,x) as the oriented real integral from 0 to x of t to the real power a − 1 multiplied by exp(−t), divided by the real Gamma function Γ(a). For x < 0 the integral is the negative of the integral from x to zero, using the total real-power convention even on negative bases. At x = 0 the integral is zero, and division by zero gives zero if Γ(a) vanishes.
+
+For real numbers a and x define F(a,x) as the oriented real integral from 0 to x of t to the real power a − 1 multiplied by exp(−t), divided by the real Gamma function Γ(a). For arbitrary real a and m the median condition is exactly m > 0 and F(a,m) = 1/2. In particular, when Γ(a) = 0 the real quotient is zero and the condition cannot hold.

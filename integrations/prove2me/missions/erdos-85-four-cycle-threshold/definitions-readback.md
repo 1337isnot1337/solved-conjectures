@@ -1,0 +1,3 @@
+**Polarity graph.** For every field F, take the simple graph on the ordered pairs F × F. Two vertices (a,b) and (c,d) are adjacent exactly when they are distinct and b + d = ac in F. The distinctness condition excludes a loop even when the equation holds at equal vertices.
+
+**Four-cycle exclusion.** For any vertex type V and simple graph G on V, the property holds exactly when there is no ordered sequence of four pairwise distinct vertices x₀,x₁,x₂,x₃ having all four edges x₀x₁, x₁x₂, x₂x₃ and x₃x₀. These four edges would violate the property regardless of any additional edges among the vertices. If V has fewer than four vertices the property is vacuous.

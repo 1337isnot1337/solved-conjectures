@@ -1,0 +1,45 @@
+{
+  "name": "One spherical-harmonic basis simultaneously saturates every sharp $L^p$ estimate",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "analysis"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeHanSphericalHarmonics.simultaneous_bases",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeHanSphericalHarmonics",
+      "title": "One spherical-harmonic basis simultaneously saturates every sharp $L^p$ estimate — definitions",
+      "file": "Definitions/Def_Prove2MeHanSphericalHarmonics.lean",
+      "natural_language_statement": "The sphere is the Euclidean unit sphere with normalized area measure. Real spherical harmonics of degree k are represented by homogeneous real polynomials of degree k with zero sum of coordinate second derivatives. Their evaluations on the sphere define the integrals and Lp norms. Orthonormality and polynomial spanning define a basis. The Sogge exponent is the maximum of the beam and zonal exponents, with reciprocal exponent zero at infinity.",
+      "source": "Xiaolong Han, Problem 1 and equation (1.1), https://arxiv.org/html/2609.14023v3",
+      "tags": [
+        "harmonic-analysis",
+        "spherical-harmonics",
+        "orthonormal-bases",
+        "eigenfunctions"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "6f6be19ca8c710fa728f834065d8e84750c6f1251680aac8780f2fb529ed216b"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeHanSphericalHarmonics.simultaneous_bases",
+      "title": "Simultaneous strong norm growth for a single choice of bases",
+      "file": "missions/han-spherical-harmonic-saturation/goal.lean",
+      "natural_language_statement": "For every sphere dimension n≥2, there are real orthonormal bases of each positive degree k so that, for each p in (2,∞], the Lp norm of every basis vector is between two positive constants depending only on n and p times k to the sharp Sogge exponent. [Original source](https://arxiv.org/html/2609.14023v3) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/han-spherical-harmonic-saturation/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/han-spherical-harmonic-saturation/AUDIT.md)",
+      "source": "Xiaolong Han, Problem 1 and equation (1.1), https://arxiv.org/html/2609.14023v3",
+      "tags": [
+        "harmonic-analysis",
+        "spherical-harmonics",
+        "orthonormal-bases",
+        "eigenfunctions"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "2a4ebd7f79dbbbf3d0a298d15461b2bfa1ce5a4ce4544401d83f220567164a5f"
+    }
+  ]
+}

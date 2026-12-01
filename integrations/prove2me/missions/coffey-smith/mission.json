@@ -1,0 +1,62 @@
+{
+  "name": "The Coffey–Smith positive-density coefficient conjecture fails",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeCoffeySmith.named_conjecture_false",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeCoffeySmith",
+      "title": "The Coffey–Smith positive-density coefficient conjecture fails — definitions",
+      "file": "Definitions/Def_Prove2MeCoffeySmith.lean",
+      "natural_language_statement": "The germ uses the zeta function at 1/(1−z) and the analytic logarithm whose value at zero is zero after removing the pole. Real Taylor coefficients are derivatives at zero divided by factorials. Positive fraction means a positive uniform lower counting proportion for all sufficiently large initial intervals.",
+      "source": "Warren D. Smith, February 2005 revision, p. 5, named Coffey–Smith conjecture, https://rangevoting.org/WarrenSmithPages/homepage/riemann2.pdf#page=5",
+      "tags": [
+        "riemann-zeta",
+        "analytic-number-theory",
+        "taylor-coefficients",
+        "natural-density"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "40eb60fb4ee464cd93a426cea028529bd87bc25d139433c182e1d5783afe224a"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeCoffeySmith.named_conjecture_false",
+      "title": "The full named conjecture is false",
+      "file": "missions/coffey-smith/goal.lean",
+      "natural_language_statement": "There is a positive ε for which the three named conclusions do not all hold. These are the stated power upper bound and positive lower natural density in each of the positive and negative threshold sets. [Original source](https://rangevoting.org/WarrenSmithPages/homepage/riemann2.pdf#page=5) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/coffey-smith/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/coffey-smith/AUDIT.md)",
+      "source": "Warren D. Smith, February 2005 revision, p. 5, named Coffey–Smith conjecture, https://rangevoting.org/WarrenSmithPages/homepage/riemann2.pdf#page=5",
+      "tags": [
+        "riemann-zeta",
+        "analytic-number-theory",
+        "taylor-coefficients",
+        "natural-density"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "b7c66d4ff0a65757a5a9662e1d6c961fcd27e5fc44bf51a0e47d89e1b5594d39"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeCoffeySmith.dyadic_energy_bound",
+      "title": "Riemann hypothesis yields a dyadic square-sum bound",
+      "file": "missions/coffey-smith/dyadic-energy-bound.lean",
+      "natural_language_statement": "Assuming RH there is C>0 so that, for every integer N≥2, the sum of squared absolute coefficients over N≤n≤2N is at most C·N^(−1/2)·log(N+2)^3. [Original source](https://rangevoting.org/WarrenSmithPages/homepage/riemann2.pdf#page=5) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/coffey-smith/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/coffey-smith/AUDIT.md)",
+      "source": "Warren D. Smith, February 2005 revision, p. 5, named Coffey–Smith conjecture, https://rangevoting.org/WarrenSmithPages/homepage/riemann2.pdf#page=5",
+      "tags": [
+        "riemann-zeta",
+        "analytic-number-theory",
+        "taylor-coefficients",
+        "natural-density"
+      ],
+      "readback": "dyadic-energy-bound-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "a14d2bbd450fd502b8445e9a5d38c8b06cd3fab1222707f935411614b918e9f3"
+    }
+  ]
+}

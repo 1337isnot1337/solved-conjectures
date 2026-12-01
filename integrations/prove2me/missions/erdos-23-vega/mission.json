@@ -1,0 +1,62 @@
+{
+  "name": "The weighted Erdős bipartization bound for Vega-template preimages",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdos23VegaTemplate.weighted_bound",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdos23VegaTemplate",
+      "title": "The weighted Erdős bipartization bound for Vega-template preimages — definitions",
+      "file": "Definitions/Def_Prove2MeErdos23VegaTemplate.lean",
+      "natural_language_statement": "There are three core colors in cyclic order, six crown labels, and two apex labels. Within the core the cyclic orientation has strictly increasing integer ranks. The other possible edges are exactly the crown, its equal-color attachments, the two apex-to-crown stars, and the apex edge. Labels may repeat and admissible edges may be missing. Divide the ordered pair sum by two to count unordered edge mass.",
+      "source": "Erdős Problem 23, Vega template and the ordered-core generalization, https://www.erdosproblems.com/23",
+      "tags": [
+        "extremal-graph-theory",
+        "graph-homomorphisms",
+        "bipartization",
+        "erdos-problems"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "323e9fe94c2eea918b2d524ce83b72886a4d4446b7a0247c56a45545a4727af3"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdos23VegaTemplate.weighted_bound",
+      "title": "Weighted monochromatic-edge bound 1/25 of mass squared",
+      "file": "missions/erdos-23-vega/goal.lean",
+      "natural_language_statement": "For every finite simple graph with the ordered-core crown template, and any nonnegative weights, a bipartition leaves at most the square of the total vertex mass divided by 25 as monochromatic edge mass. [Original source](https://www.erdosproblems.com/23) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-23-vega/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-23-vega/REVIEW.md)",
+      "source": "Erdős Problem 23, Vega template and the ordered-core generalization, https://www.erdosproblems.com/23",
+      "tags": [
+        "extremal-graph-theory",
+        "graph-homomorphisms",
+        "bipartization",
+        "erdos-problems"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "acf25fbb9b2fec7f724b147584094cd99f220b5282c7305c4d4bab564fc88566"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdos23VegaTemplate.sparse_improvement",
+      "title": "Improved bound at edge mass at most 4/25",
+      "file": "missions/erdos-23-vega/sparse-improvement.lean",
+      "natural_language_statement": "Under the same hypotheses with total weight one and unordered edge mass at most 4/25, some bipartition leaves monochromatic mass at most 399/10000. [Original source](https://www.erdosproblems.com/23) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-23-vega/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-23-vega/REVIEW.md)",
+      "source": "Erdős Problem 23, Vega template and the ordered-core generalization, https://www.erdosproblems.com/23",
+      "tags": [
+        "extremal-graph-theory",
+        "graph-homomorphisms",
+        "bipartization",
+        "erdos-problems"
+      ],
+      "readback": "sparse-improvement-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "07d689ed9c9c79c195085a175c497572a83971071cbc84a123d23881ec151dd6"
+    }
+  ]
+}

@@ -16,6 +16,96 @@
       ]
     },
     {
+      "id": "alexandersson-fuss-catalan",
+      "title": "Exact simple-root count for the refined Fuss–Dyck enumerator",
+      "status": "lean_complete",
+      "source": "https://www.symmetricfunctions.com/realRootedOpenProblems.htm",
+      "scope": "For m,n≥1 and 1≤k<n, the enumerator is a positive scalar times X times a monic product of min(k−1,n−k−1) distinct negative linear factors.",
+      "difficulty": "advanced",
+      "mission": "alexandersson-fuss-catalan",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/alexandersson-fuss-catalan/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/alexandersson-fuss-catalan/NOVELTY.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/FussRoots.lean",
+      "catalogue": [
+        "alexandersson-fuss-catalan"
+      ]
+    },
+    {
+      "id": "alexandersson-graphical-dist",
+      "title": "Arbitrarily many nonreal roots of the ordered graphical dist polynomial",
+      "status": "written_lean_incomplete",
+      "source": "https://github.com/PerAlexandersson/RealRooted/issues/2641",
+      "scope": "For each even r≥2 there is an ordered connected simple graph with a width-two perfect elimination ordering and a triangle, hence chordal of treewidth two, whose graphical dist polynomial has r distinct nonreal roots.",
+      "difficulty": "advanced",
+      "mission": "alexandersson-graphical-dist",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/alexandersson-graphical-dist/proof.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/alexandersson-graphical-dist/review.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/alexandersson-graphical-dist/FORMALIZATION.md",
+      "catalogue": [
+        "alexandersson-graphical-dist"
+      ]
+    },
+    {
+      "id": "alexandersson-parking-excedance",
+      "title": "A nonreal root of the length-17 parking-function excedance polynomial",
+      "status": "lean_complete",
+      "source": "https://www.symmetricfunctions.com/realRootedOpenProblems.htm",
+      "scope": "With every parking word of length 17 counted once and weighted by z to the number of positions i with a_i>i, its enumerator vanishes at a complex number with nonzero imaginary part.",
+      "difficulty": "advanced",
+      "mission": "alexandersson-parking-excedance",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/alexandersson-parking-excedance/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/alexandersson-parking-excedance/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/alexandersson-parking-excedance/FORMALIZATION.md",
+      "catalogue": [
+        "alexandersson-parking-excedance"
+      ]
+    },
+    {
+      "id": "alexandersson-transportation",
+      "title": "Nonreal roots of actual transportation Ehrhart numerators",
+      "status": "lean_complete",
+      "source": "https://github.com/PerAlexandersson/RealRooted/issues/2627",
+      "scope": "The transportation polytope with row margins (1,1,12) and thirteen column margins (2,1,…,1) has exactly two nonreal Ehrhart numerator roots counted with multiplicity.",
+      "difficulty": "advanced",
+      "mission": "alexandersson-transportation",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/alexandersson-transportation/proof.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/alexandersson-transportation/sources.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/alexandersson-transportation/FORMALIZATION.md",
+      "catalogue": [
+        "alexandersson-transportation"
+      ]
+    },
+    {
+      "id": "almiron-moyano-wilf-gap",
+      "title": "Gap-module Wilf values can all be negative at semigroup threshold two",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/html/2012.01358v3#S4.SS1",
+      "scope": "For every m≥5, the exhibited numerical semigroup has multiplicity m and least positive Wilf threshold two. Over all its gaps g, the largest value of the gap module’s Wilf function at two is the strictly negative integer 4−m.",
+      "difficulty": "advanced",
+      "mission": "almiron-moyano-wilf-gap",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/almiron-moyano-wilf-module-questions/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/almiron-moyano-wilf-module-questions/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/almiron-moyano-wilf-module-questions/LEAN.md",
+      "catalogue": [
+        "almiron-moyano-wilf-module-questions"
+      ]
+    },
+    {
+      "id": "almiron-moyano-wilf-module-questions",
+      "title": "Sharp uniform Wilf thresholds for normalized numerical-semigroup modules",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/html/2012.01358v3#S4.SS2",
+      "scope": "For any numerical semigroup S, the smallest positive integer k for which every normalized S-module has nonnegative Wilf value at k is the multiplicity of S.",
+      "difficulty": "advanced",
+      "mission": "almiron-moyano-wilf-module-questions",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/almiron-moyano-wilf-module-questions/MODULE-THRESHOLDS.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/almiron-moyano-wilf-module-questions/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/almiron-moyano-wilf-module-questions/LEAN.md",
+      "catalogue": [
+        "almiron-moyano-wilf-module-questions"
+      ]
+    },
+    {
       "id": "asgarli-ghioca-yip-blocking-pencil",
       "title": "Asgarli–Ghioca–Yip sharp logarithmic order for blocking pencils",
       "status": "lean_complete",
@@ -392,6 +482,20 @@
       ]
     },
     {
+      "id": "chaudhary-khmiri-mazhouda",
+      "title": "A unitary twist refutes monotonicity of the real parts of automorphic Li coefficients",
+      "status": "written_unformalized",
+      "source": "https://files.ele-math.com/articles/jca-28-07.pdf#page=10",
+      "scope": "For the completed primitive modulo-three Dirichlet function shifted by 8i, the symmetric-cutoff real part of the difference between its second and first Li sums converges to a real number strictly less than −3/2.",
+      "difficulty": "advanced",
+      "mission": "chaudhary-khmiri-mazhouda",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/chaudhary-khmiri-mazhouda/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/chaudhary-khmiri-mazhouda/AUDIT.md",
+      "catalogue": [
+        "chaudhary-khmiri-mazhouda"
+      ]
+    },
+    {
       "id": "chen-khare-sahi-jack",
       "title": "Normalized Jack differences outside the source Schur semiring",
       "status": "written_lean_incomplete",
@@ -567,6 +671,49 @@
       ]
     },
     {
+      "id": "circular-index-upper-half-delta-2-mod-4",
+      "title": "One- and two-block circular index constructions for two degree classes",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/html/2603.08822v1#S8",
+      "scope": "For each g≥7 there is a simple graph on 6g+1 vertices with maximum degree 4g+2 and circular index 4g+2+2/3. For each g≥6 there is such a graph with maximum degree 4g+1 and index 4g+1+2/3.",
+      "difficulty": "advanced",
+      "mission": "circular-index-upper-half-delta-2-mod-4",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/circular-index-upper-half-delta-2-mod-4/PROOF.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/circular-index-upper-half-delta-2-mod-4/FORMALIZATION.md",
+      "catalogue": [
+        "circular-index-upper-half-delta-2-mod-4"
+      ]
+    },
+    {
+      "id": "circular-index-upper-half-delta-3-mod-4",
+      "title": "Exact circular index for the degree-three-mod-four insertion family",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/html/2603.08822v1#S8",
+      "scope": "For every g≥6 there exists a simple graph on 6g+1 vertices with maximum degree 4g+3 and circular chromatic index exactly 4g+3+2/3.",
+      "difficulty": "advanced",
+      "mission": "circular-index-upper-half-delta-3-mod-4",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/circular-index-upper-half-delta-3-mod-4/PROOF.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/circular-index-upper-half-delta-3-mod-4/FORMALIZATION.md",
+      "catalogue": [
+        "circular-index-upper-half-delta-3-mod-4"
+      ]
+    },
+    {
+      "id": "circular-index-upper-half-remaining-deltas",
+      "title": "Upper-half circular chromatic index in every maximum degree from eight",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/html/2603.08822v1#S8",
+      "scope": "For every integer d≥8 there exists a finite simple graph of actual maximum degree d and circular chromatic index strictly between d+1/2 and d+1.",
+      "difficulty": "advanced",
+      "mission": "circular-index-upper-half-remaining-deltas",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/circular-index-upper-half-remaining-deltas/FORMALIZATION.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/circular-index-upper-half-remaining-deltas/REVIEW.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/CircularIndexAllDegrees.lean",
+      "catalogue": [
+        "circular-index-upper-half-remaining-deltas"
+      ]
+    },
+    {
       "id": "claesson-dukes-steingrimsson-stack-sorting",
       "title": "Claesson–Dukes–Steingrímsson’s exact count of near-maximal stack-sorting passes",
       "status": "written_unformalized",
@@ -578,6 +725,20 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/claesson-dukes-steingrimsson-stack-sorting/AUDIT.md",
       "catalogue": [
         "claesson-dukes-steingrimsson-stack-sorting"
+      ]
+    },
+    {
+      "id": "coffey-smith",
+      "title": "The Coffey–Smith positive-density coefficient conjecture fails",
+      "status": "written_unformalized",
+      "source": "https://rangevoting.org/WarrenSmithPages/homepage/riemann2.pdf#page=5",
+      "scope": "There is a positive ε for which the three named conclusions do not all hold. These are the stated power upper bound and positive lower natural density in each of the positive and negative threshold sets.",
+      "difficulty": "advanced",
+      "mission": "coffey-smith",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/coffey-smith/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/coffey-smith/AUDIT.md",
+      "catalogue": [
+        "coffey-smith"
       ]
     },
     {
@@ -825,6 +986,21 @@
       ]
     },
     {
+      "id": "dukes-revstack",
+      "title": "Strict interlacing of the penultimate-pass revstack descent polynomials",
+      "status": "written_lean_incomplete",
+      "source": "https://doi.org/10.37236/3583",
+      "scope": "For n=m+1≥3, the size-n polynomial is X times the product over m distinct negative roots, and the size-(n+1) polynomial is X times the product over m+1 distinct negative roots. In increasing order each size-n root lies strictly between its two neighbors in the larger set.",
+      "difficulty": "advanced",
+      "mission": "dukes-revstack",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/dukes-revstack/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/dukes-revstack/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/dukes-revstack/FORMALIZATION.md",
+      "catalogue": [
+        "dukes-revstack"
+      ]
+    },
+    {
       "id": "eight-speed-spectrum",
       "title": "Exact eight-speed loneliness spectrum below one eighth",
       "status": "written_lean_incomplete",
@@ -839,6 +1015,35 @@
       ]
     },
     {
+      "id": "ekhad-zeilberger-unfair-bet",
+      "title": "Exact leading advantage and maximizers in the most unfair bet",
+      "status": "written_lean_incomplete",
+      "source": "https://sites.math.rutgers.edu/~zeilberg/mamarim/mamarimhtml/litt.html",
+      "scope": "For q,k≥2 and each ordered pair A≠B, the gap P(A wins)−P(B wins), multiplied by √n, has a real limit at text length n→∞. Its upper bound is q^(k/2)/(2√π) times the sum of q^(-d) from d=1 through k−1. Equality holds exactly for the winning word with one endpoint mismatch against a constant losing word.",
+      "difficulty": "advanced",
+      "mission": "ekhad-zeilberger-unfair-bet",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/ekhad-zeilberger-unfair-bet/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/ekhad-zeilberger-unfair-bet/REVIEW.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/ekhad-zeilberger-unfair-bet/FORMALIZATION.md",
+      "catalogue": [
+        "ekhad-zeilberger-unfair-bet"
+      ]
+    },
+    {
+      "id": "erdos-23-vega",
+      "title": "The weighted Erdős bipartization bound for Vega-template preimages",
+      "status": "written_unformalized",
+      "source": "https://www.erdosproblems.com/23",
+      "scope": "For every finite simple graph with the ordered-core crown template, and any nonnegative weights, a bipartition leaves at most the square of the total vertex mass divided by 25 as monochromatic edge mass.",
+      "difficulty": "advanced",
+      "mission": "erdos-23-vega",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-23-vega/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-23-vega/REVIEW.md",
+      "catalogue": [
+        "erdos-23-vega"
+      ]
+    },
+    {
       "id": "erdos-607-line-sizes",
       "title": "Kotesovec’s sharp asymptotic for the number of planar line-size records",
       "status": "lean_complete",
@@ -850,6 +1055,20 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/LineSizeCoefficientAsymptotic.lean",
       "catalogue": [
         "erdos-607-line-sizes"
+      ]
+    },
+    {
+      "id": "erdos-85-four-cycle-threshold",
+      "title": "A superlinear affine-polarity deletion barrier for Erdős Problem 85",
+      "status": "written_unformalized",
+      "source": "https://www.erdosproblems.com/85",
+      "scope": "Let F be a finite field with q=2^k≥1024 elements. For every q-regular simple graph G on F×F without four-cycles, the number of edges of the graph b+d=ac missing from G is strictly greater than q^(3/2)/100.",
+      "difficulty": "advanced",
+      "mission": "erdos-85-four-cycle-threshold",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-85-four-cycle-threshold/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-85-four-cycle-threshold/AUDIT.md",
+      "catalogue": [
+        "erdos-85-four-cycle-threshold"
       ]
     },
     {
@@ -1437,6 +1656,20 @@
       ]
     },
     {
+      "id": "han-spherical-harmonic-saturation",
+      "title": "One spherical-harmonic basis simultaneously saturates every sharp $L^p$ estimate",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/html/2609.14023v3",
+      "scope": "For every sphere dimension n≥2, there are real orthonormal bases of each positive degree k so that, for each p in (2,∞], the Lp norm of every basis vector is between two positive constants depending only on n and p times k to the sharp Sogge exponent.",
+      "difficulty": "advanced",
+      "mission": "han-spherical-harmonic-saturation",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/han-spherical-harmonic-saturation/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/han-spherical-harmonic-saturation/AUDIT.md",
+      "catalogue": [
+        "han-spherical-harmonic-saturation"
+      ]
+    },
+    {
       "id": "haralambis-three-differences",
       "title": "Haralambis’s exact density for three missing differences",
       "status": "lean_complete",
@@ -1642,6 +1875,20 @@
       ]
     },
     {
+      "id": "l-solitaire-limit-shapes",
+      "title": "L-solitaire fixed-scale counterexample and diverging-scale limit theorem",
+      "status": "lean_complete",
+      "source": "https://combinatorialpress.com/article/ojac/vol15/192.pdf",
+      "scope": "For every n≥3 use the first floor(n/2)+1 layers. The one-pile state of mass n is recurrent and the explicit stable reference has largest stable mass at most n. At scale one, its pointwise limiting heights are 3/4 on (0,1), 1/4 on [1,2), and zero thereafter. The one-pile limit has height one on (0,1) and zero thereafter.",
+      "difficulty": "advanced",
+      "mission": "l-solitaire-limit-shapes",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/l-solitaire-limit-shapes/PROOF.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Solitaire/GeneralTheorem.lean",
+      "catalogue": [
+        "l-solitaire-limit-shapes"
+      ]
+    },
+    {
       "id": "langi-wang-convex-tiling",
       "title": "Lángi–Wang lower and upper circular side averages for convex tilings",
       "status": "written_unformalized",
@@ -1653,6 +1900,34 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/langi-wang-convex-tiling/REVIEW.md",
       "catalogue": [
         "langi-wang-convex-tiling"
+      ]
+    },
+    {
+      "id": "liang-03123-slice",
+      "title": "Complete bulk and normalized edge rule for Liang’s $0.3123$ slice",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/2611.29198#page=13",
+      "scope": "For m=min(x,y)≥13 and d=max(x,y)−m, the player to move loses exactly when d>0 and the residue-pair rule holds. When d≡0,1,2,3,4,5,6 modulo seven the respective allowed residues of m are {1}, {5}, {0,1}, {3,4}, empty, {2,3,6}, empty.",
+      "difficulty": "advanced",
+      "mission": "liang-03123-slice",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/liang-03123-slice/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/liang-03123-slice/AUDIT.md",
+      "catalogue": [
+        "liang-03123-slice"
+      ]
+    },
+    {
+      "id": "liang-slice-period",
+      "title": "Liang’s fixed slice-period conjecture fails for the $0.3102$ misère game",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/2611.29198v1#page=9",
+      "scope": "When the smaller variable heap m is at least 12, the position with fixed heap two and gap g loses precisely if g=2 and m is 0 or 1 modulo four, or if g≥3 and g is 2 modulo five. In particular every k≥3 gives a losing position at (4k+1,4k+3) and a winning position after adding five to both sizes.",
+      "difficulty": "advanced",
+      "mission": "liang-slice-period",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/liang-slice-period/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/liang-slice-period/AUDIT.md",
+      "catalogue": [
+        "liang-slice-period"
       ]
     },
     {
@@ -1711,6 +1986,20 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/LopezPousoSegura.lean",
       "catalogue": [
         "lopez-pouso-segura-quadrature"
+      ]
+    },
+    {
+      "id": "lyon-gamma-median",
+      "title": "Lyon’s strict monotonicity conjecture for the scaled gamma median",
+      "status": "written_unformalized",
+      "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0288601",
+      "scope": "Every positive gamma shape parameter has a unique positive median. For 0<a<b, the adjusted value 2^(1/b)m(b)−b is strictly less than 2^(1/a)m(a)−a.",
+      "difficulty": "advanced",
+      "mission": "lyon-gamma-median",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/lyon-gamma-median/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/lyon-gamma-median/ROOT_REVIEW.md",
+      "catalogue": [
+        "lyon-gamma-median"
       ]
     },
     {
@@ -2116,6 +2405,20 @@
       ]
     },
     {
+      "id": "rectangle-partition-asymptotics",
+      "title": "Uniform logarithmic asymptotic for partitions of growing rectangles",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/pdf/2608.08762#page=16",
+      "scope": "For every ε>0 there exists H≥2 such that for all h≥H and w≥h, the ratio of log p(h,w) to √(hw log min(h,(hw)^(1/4))) differs by less than ε from π√(2/3).",
+      "difficulty": "advanced",
+      "mission": "rectangle-partition-asymptotics",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/rectangle-partition-asymptotics/PROOF.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/rectangle-partition-asymptotics/LEAN.md",
+      "catalogue": [
+        "rectangle-partition-asymptotics"
+      ]
+    },
+    {
       "id": "revised-tan-zhou-luroth",
       "title": "The full revised Tan–Zhou Hausdorff dimension formula",
       "status": "lean_complete",
@@ -2420,6 +2723,20 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/SteinerbergerGreedy.lean",
       "catalogue": [
         "steinerberger-greedy-fourier"
+      ]
+    },
+    {
+      "id": "steinerberger-small-average-eigenfunction-norms",
+      "title": "Sharp small cumulative $L^1$ norms for an eigenbasis of the round three-sphere",
+      "status": "written_unformalized",
+      "source": "https://faculty.washington.edu/steinerb/openproblems.pdf",
+      "scope": "An eigenvalue-ordered real orthonormal Laplace eigenbasis on the round three-sphere has cumulative L¹ norm at most C·N^(5/6) for all N≥1. Every such basis has cumulative L¹ norm at least c·N^(5/6) for all N≥1.",
+      "difficulty": "advanced",
+      "mission": "steinerberger-small-average-eigenfunction-norms",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steinerberger-small-average-eigenfunction-norms/LOG-FREE.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steinerberger-small-average-eigenfunction-norms/AUDIT.md",
+      "catalogue": [
+        "steinerberger-small-average-eigenfunction-norms"
       ]
     },
     {
