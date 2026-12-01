@@ -94,9 +94,9 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 
 ## Denominators of harmonic numbers
 
-| Problem | Result | Verification |
-| --- | --- | --- |
-| [Shiu’s harmonic denominator counting conjecture](results/shiu-harmonic-denominators/) | There are arbitrarily large multiplicative intervals of any fixed ratio on which the full-denominator count is constant. This contradicts the proposed two-sided order of growth. Erdős 291 remains open. | [Proof](results/shiu-harmonic-denominators/PROOF.md) · [Independent review and prior art](results/shiu-harmonic-denominators/REVIEW.md) |
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Shiu’s harmonic denominator counting conjecture](results/shiu-harmonic-denominators/) | There are arbitrarily large multiplicative intervals of any fixed ratio on which the full-denominator count is constant. This contradicts the proposed two-sided order of growth. Erdős 291 remains open. | ⬜ Not formalized | [Proof](results/shiu-harmonic-denominators/PROOF.md) · [Independent review and prior art](results/shiu-harmonic-denominators/REVIEW.md) |
 
 ## All-orders graph classifications
 
