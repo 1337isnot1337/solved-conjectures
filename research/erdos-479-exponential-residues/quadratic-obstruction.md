@@ -1,5 +1,7 @@
 # A global character can rule out the whole cone above a local core
 
+For residue three, [Peter L. Montgomery (1999)](https://web.cs.ucla.edu/~klinger/newno.html) explicitly applied the quadratic character of discriminant 24 to the prime factors of his terminal difference. His choice of core 485 yielded a 65-digit solution. Here the same character detects an entire branch without a solution.
+
 Suppose $`k`$ is odd, has an odd prime divisor, and $`n\in A(k)`$. Then $`n`$ is odd and coprime to $`k`$. Each prime $`p\mid n`$ satisfies $`(2k/p)=1`$, since $`2k\equiv2^{n+1}\pmod p`$ is a nonzero square. Consequently $`\chi(n)=1`$, where $`\chi`$ is the primitive quadratic character of $`\mathbb Q(\sqrt{2k})`$, of conductor $`F`$. This extension is quadratic since $`k`$ is odd. The same argument gives $`\chi(m)=1`$ at any admissible odd core $`m`$, by taking an odd prime cofactor in its admissible class.
 
 Let $`m`$ be such a core, with exponent class $`r`$ and period $`L`$ as in the [extension theorem](prime-cofactor.md). If $`F\mid L`$ and $`\chi(r)=-1`$, **no multiple of $`m`$ is a full solution**. Indeed $`n=mt\in A(k)`$ would require $`t\equiv r\pmod L`$ even for composite $`t`$, so $`\chi(n)=\chi(m)\chi(t)=-1`$.
