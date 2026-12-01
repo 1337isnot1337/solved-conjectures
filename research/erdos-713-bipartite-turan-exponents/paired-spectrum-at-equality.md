@@ -11,7 +11,7 @@ The [split-edge penalty](signed-quotient.md#the-penalty-for-split-cross-edges) t
 In the physical paired part, change to an orthonormal basis with one even and one odd vector for each pair. These are the normalized sum and difference of its two vertex vectors, with an arbitrary ordering inside each pair. Write the internal paired adjacency in this basis as
 
 ```math
- \begin{pmatrix}D&K\ K^{\mathsf T}&S\end{pmatrix}.
+ \begin{pmatrix}D&K\\ K^{\mathsf T}&S\end{pmatrix}.
 ```
 
 In the same basis the cross adjacency has an even block $\sqrt2 C$ and a zero odd block. Here $C$ is the zero-one quotient cross matrix, and write $B$ for the singleton adjacency matrix.
