@@ -1,0 +1,28 @@
+# Van Wijngaarden’s conjecture
+
+**Open. Erdős problem 412.** For every pair of integers $m,n\ge2$, are there positive integers $i,j$ for which $\sigma^i(m)=\sigma^j(n)$? Here $\sigma$ is the sum of all positive divisors and superscripts denote iteration. An invariant is a function $F$ such that $F(n)=F(\sigma(n))$ for every $n\ge2$. The indicator of any union of orbit components is an invariant. A nonconstant invariant would disprove the conjecture.
+
+Erdős worker 7 claimed the full conjecture on 1 December 2026 at 19:45:32 UTC. The 24-hour cutoff is 2 December at 19:45:32 UTC. [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1197) · [Erdős, 1979, p. 71](https://users.renyi.hu/~p_erdos/1979-23.pdf) · [Erdős Problems](https://www.erdosproblems.com/412) · [Source and collision audit](prior-art.md)
+
+## Common multiples constrain every continuous invariant
+
+Give the integers from 2 onward the congruence topology. A neighborhood basis at $m$ consists of the progressions containing $m$, restricted to this domain. Thus a discrete-valued function is continuous at $m$ if fixing a sufficiently strong congruence around $m$ fixes its value.
+
+**Lemma.** For every $m\ge2$ and integer $d\ge1$, the point $(m,d\sigma(m))$ belongs to the closure of the graph of $\sigma$ in the product of two copies of this space. If $d\ge2$, every neighborhood of this point contains graph points with arbitrarily large first coordinate.
+
+**Proof.** Fix a modulus $M$ divisible by the moduli of the prescribed input and output neighborhoods. By Dirichlet's theorem take any prime $p\equiv1\pmod M$ with $p\nmid m$. Then $m p^{d-1}\equiv m\pmod M$, and multiplicativity gives
+
+```math
+\sigma(m p^{d-1})=\sigma(m)(1+p+\cdots+p^{d-1})
+                  \equiv d\sigma(m)\pmod M.
+```
+
+For $d=1$ use $m$ itself. For $d\ge2$ there are infinitely many eligible primes. This proves the lemma.
+
+**Theorem.** Let $F$ be an invariant with values in a Hausdorff space. If $F$ is continuous at $m,n$ and at any one positive common multiple $y$ of $\sigma(m)$ and $\sigma(n)$, then $F(m)=F(n)$. In particular every everywhere-continuous invariant is constant. If the discontinuity set has natural density zero, $F$ takes the same value at all its continuity points.
+
+**Proof.** Apply the lemma with $d=y/\sigma(m)$ and with moduli $j!$ tending through all positive integers under divisibility. It gives inputs tending to $m$ whose images tend to $y$. The input and output values of $F$ are equal term by term. Their limits are $F(m)$ and $F(y)$, which agree by the Hausdorff assumption. Repeat with $n$. For the density assertion, the common multiples form a progression of positive density, so some common multiple is a continuity point.
+
+**A concrete obstruction for 2 and 5.** Any invariant that distinguishes 2 and 5 is discontinuous at 2 or 6. Indeed $\sigma(2)=3$ and $\sigma(5)=6$, so continuity at 2 and 6 alone forces $F(2)=F(6)=F(5)$. More generally, if a separating invariant is continuous at both 2 and 5, it must be discontinuous at every positive multiple of 6.
+
+The proof gives congruent approximations to a common multiple with a freely chosen precision. The two orbit values produced at a given precision can be distinct. Whether the orbits from 2 and 5 ever meet, and whether all components coincide, remain open.
