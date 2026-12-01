@@ -85,6 +85,32 @@ def check_inversion_coefficients():
     return len(values)**2
 
 
+def check_changed_weights():
+    primes = (5, 7, 11, 13, 17, 19)
+    checks = 0
+    for size in range(1, len(primes)):
+        products = [prod(group) for group in combinations(primes, size)]
+        normalizer = sum(Fraction(1, modulus**2) for modulus in products)
+        moderate_cutoff = sorted(products)[len(products) // 2]
+        for exponent in range(3, 8):
+            tilted_normalizer = sum(Fraction(1, modulus**exponent) for modulus in products)
+            expected_tilt = sum(
+                Fraction(1, modulus**2) * Fraction(1, modulus**(exponent-2))
+                for modulus in products
+            ) / normalizer
+            assert expected_tilt == tilted_normalizer / normalizer
+            direct_tail = sum(
+                Fraction(1, modulus**2) for modulus in products if modulus <= moderate_cutoff
+            ) / normalizer
+            untilted_tail = sum(
+                Fraction(modulus**(exponent-2), modulus**exponent)
+                for modulus in products if modulus <= moderate_cutoff
+            ) / tilted_normalizer
+            assert direct_tail == expected_tilt * untilted_tail
+            checks += 1
+    return checks
+
+
 def main():
     count = 0
     for primes in PRIME_SETS:
@@ -96,6 +122,7 @@ def main():
     stopped = check_stopped_expansion()
     coefficients = check_inversion_coefficients()
     print(f"{stopped:,} exact sieve expansions and {coefficients} inversion checks passed")
+    print(f"{check_changed_weights()} exact changes of weight passed")
 
 
 if __name__ == "__main__":
