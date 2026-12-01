@@ -1,0 +1,62 @@
+{
+  "name": "Exact arithmetic tails for the two CUT games with preperiod",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeCutArithmeticPeriodicity.both_games_exact",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeCutArithmeticPeriodicity",
+      "title": "Exact arithmetic tails for the two CUT games with preperiod — definitions",
+      "file": "Definitions/Def_Prove2MeCutArithmeticPeriodicity.lean",
+      "natural_language_statement": "A legal cut of size d>0 replaces n by d+1 positive piles with total n. The option value is the bitwise XOR of their single-pile values. A Sprague–Grundy function has value zero at zero and the least excluded option value at every positive pile size. The explicit sequence starts with a six-term positive prefix and then repeats twelve residue classes with additive increment eight.",
+      "source": "Dailly–Duchêne–Larsson–Paris, §3.3 and Open Problem 4, https://arxiv.org/abs/1803.02621",
+      "tags": [
+        "combinatorial-games",
+        "sprague-grundy",
+        "periodicity",
+        "finite-automata"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "10032853e80d6c18fa60e4efb5d8022b4c413a002d07cca2d326397f82b7c5da"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeCutArithmeticPeriodicity.both_games_exact",
+      "title": "One exact Grundy function for both cut sets",
+      "file": "missions/cut-arithmetic-periodicity/goal.lean",
+      "natural_language_statement": "For both cut sets {1,2,8} and {1,2,7,8}, pile sizes 1 through 6 have values 0,1,2,3,1,4. For n=7+12q+r with 0≤r<12, the value is 8q+B_r, with B=(3,2,4,5,6,7,8,9,7,11,9,8). [Original source](https://arxiv.org/abs/1803.02621) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/cut-arithmetic-periodicity/PROOF.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/cut-arithmetic-periodicity/README.md)",
+      "source": "Dailly–Duchêne–Larsson–Paris, §3.3 and Open Problem 4, https://arxiv.org/abs/1803.02621",
+      "tags": [
+        "combinatorial-games",
+        "sprague-grundy",
+        "periodicity",
+        "finite-automata"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "d275ee5f8b87a85d4670c46212033fd8624d25bc1fa5ba471e166b9f75982887"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeCutArithmeticPeriodicity.optimal_period",
+      "title": "Least eventual period and earliest start",
+      "file": "missions/cut-arithmetic-periodicity/optimal-period.lean",
+      "natural_language_statement": "The positive pile sequence has least positive eventual additive period 12. Period 12 uses additive increment 8 and can start at pile 7, which is its earliest positive start. [Original source](https://arxiv.org/abs/1803.02621) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/cut-arithmetic-periodicity/PROOF.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/cut-arithmetic-periodicity/README.md)",
+      "source": "Dailly–Duchêne–Larsson–Paris, §3.3 and Open Problem 4, https://arxiv.org/abs/1803.02621",
+      "tags": [
+        "combinatorial-games",
+        "sprague-grundy",
+        "periodicity",
+        "finite-automata"
+      ],
+      "readback": "optimal-period-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "70462c24f1b8e25f16fadfd3c7f0df39c1a1c58845cea1370c1c339ae5334413"
+    }
+  ]
+}

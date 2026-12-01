@@ -1,0 +1,11 @@
+The density at real x is (1 + x/100)·exp(−x − x²/200) for x ≥ 0 and zero for x < 0. The formula includes x = 0, where the density is one.
+
+The density at real x is (1 + x/100)·exp(−x − x²/200) for x ≥ 0 and zero for x < 0. The law is Lebesgue measure on the real line weighted by the nonnegative part of this density, viewed in the extended nonnegative reals.
+
+The density at real x is (1 + x/100)·exp(−x − x²/200) for x ≥ 0 and zero for x < 0. Let μ be Lebesgue measure on the real line weighted by the nonnegative part of the density, viewed in the extended nonnegative reals. The mean is the real integral of x ↦ x with respect to μ. The real integral is assigned zero for a nonintegrable integrand.
+
+For every real number z, use the following measure μ. The density at real x is (1 + x/100)·exp(−x − x²/200) for x ≥ 0 and zero for x < 0. Let μ be Lebesgue measure on the real line weighted by the nonnegative part of the density, viewed in the extended nonnegative reals. The numerator N(z) is the mass under μ × μ of pairs (x,y) with x + y ≥ 2z and min(x,y) ≤ z. That mass is converted to a real number, with infinite mass converted to zero. Both event inequalities include equality.
+
+For every real number z, use the following measure μ. The density at real x is (1 + x/100)·exp(−x − x²/200) for x ≥ 0 and zero for x < 0. Let μ be Lebesgue measure on the real line weighted by the nonnegative part of the density, viewed in the extended nonnegative reals. The denominator D(z) is the mass under μ × μ of pairs (x,y) with x + y ≥ 2z and z ≤ min(x,y). That mass is converted to a real number, with infinite mass converted to zero. Both event inequalities include equality.
+
+For every real z, use the following measure μ and two masses. The density at real x is (1 + x/100)·exp(−x − x²/200) for x ≥ 0 and zero for x < 0. Let μ be Lebesgue measure on the real line weighted by the nonnegative part of the density, viewed in the extended nonnegative reals. The numerator N(z) is the mass under μ × μ of pairs (x,y) with x + y ≥ 2z and min(x,y) ≤ z. The denominator D(z) is the mass under μ × μ of pairs (x,y) with x + y ≥ 2z and z ≤ min(x,y). The two masses are converted to real numbers, with infinite mass converted to zero. The ratio is the real quotient N(z)/D(z), with value zero if D(z) = 0 by the real division convention.

@@ -1,0 +1,62 @@
+{
+  "name": "The permutation-digraph general-position conjecture fails throughout its domain",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MePermutationDigraphGP.strict_improvement",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MePermutationDigraphGP",
+      "title": "The permutation-digraph general-position conjecture fails throughout its domain — definitions",
+      "file": "Definitions/Def_Prove2MePermutationDigraphGP.lean",
+      "natural_language_statement": "A directed walk of length n is given by n+1 successive vertices and n forward arcs. A general-position set has no three distinct vertices on one shortest directed walk. The general-position number is the maximum cardinality of such a set. An orientation gives each undirected edge exactly one direction. Vertices are injective k-letter words. An arc drops the first letter, shifts all surviving letters down one place, and appends a letter absent from the entire old word.",
+      "source": "Chandran–Di Stefano–Erskine–Haritha–Thomas–Tuite, conjecture after Theorem 3.6, https://arxiv.org/html/2604.15909#S3.SS3",
+      "tags": [
+        "graph-theory",
+        "directed-graphs",
+        "general-position",
+        "permutation-digraphs"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "d35d25c572a0283fce7e7784210bc4c3d8f2ba186e172776c441298d589b65da"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MePermutationDigraphGP.strict_improvement",
+      "title": "The marker lower bound strictly beats the conjectured value",
+      "file": "missions/permutation-digraph-general-position/goal.lean",
+      "natural_language_statement": "For k≥3, d≥2k, and N=k+d, the directed general-position number of the permutation digraph is at least 3(N−3) falling k−1 and is strictly larger than 2(N−2) falling k−1. [Original source](https://arxiv.org/html/2604.15909#S3.SS3) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/permutation-digraph-general-position/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/permutation-digraph-general-position/AUDIT.md)",
+      "source": "Chandran–Di Stefano–Erskine–Haritha–Thomas–Tuite, conjecture after Theorem 3.6, https://arxiv.org/html/2604.15909#S3.SS3",
+      "tags": [
+        "graph-theory",
+        "directed-graphs",
+        "general-position",
+        "permutation-digraphs"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "9f01381abb24f8d976e70eaccad411645903953dda7cb7465c0bc51114a5ef33"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MePermutationDigraphGP.density_bounds",
+      "title": "Uniform lower and upper general-position density bounds",
+      "file": "missions/permutation-digraph-general-position/density-bounds.lean",
+      "natural_language_statement": "On the same domain, the ratio of the general-position number to the vertex count (N) falling k lies between 2/(3 e k) and 2/(2k+1), inclusive. [Original source](https://arxiv.org/html/2604.15909#S3.SS3) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/permutation-digraph-general-position/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/permutation-digraph-general-position/AUDIT.md)",
+      "source": "Chandran–Di Stefano–Erskine–Haritha–Thomas–Tuite, conjecture after Theorem 3.6, https://arxiv.org/html/2604.15909#S3.SS3",
+      "tags": [
+        "graph-theory",
+        "directed-graphs",
+        "general-position",
+        "permutation-digraphs"
+      ],
+      "readback": "density-bounds-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "fbfd48bc9924c4e9b55580239dbc0f3578627d63f029ab471a810ef8d4dce545"
+    }
+  ]
+}

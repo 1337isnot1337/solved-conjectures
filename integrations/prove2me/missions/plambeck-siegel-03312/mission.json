@@ -1,0 +1,62 @@
+{
+  "name": "The infinite misère quotient for Plambeck–Siegel game $0.3312$",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MePlambeckSiegel03312.infinite_quotient",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MePlambeckSiegel03312",
+      "title": "The infinite misère quotient for Plambeck–Siegel game $0.3312$ — definitions",
+      "file": "Definitions/Def_Prove2MePlambeckSiegel03312.lean",
+      "natural_language_statement": "A move chooses one heap and either removes a whole heap of size 1, 2 or 3, or subtracts 1, 2 or 4 leaving a positive heap. Positions are lists, and size zero serves as an inert heap. The sum bounds play length, and no legal move is a win for the player to move under misère convention.",
+      "source": "Plambeck–Siegel, Appendix A.4 and Figure 7; restated as Liang Open Problem 6.1 (https://arxiv.org/abs/2611.29198v1), https://arxiv.org/abs/math/0609825",
+      "tags": [
+        "misere-games",
+        "octal-games",
+        "misere-quotients",
+        "periodicity"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "df2f26bb7653d55591afc141c864766d4542ea62d9d9d3b0c3638f0273d07d8b"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MePlambeckSiegel03312.infinite_quotient",
+      "title": "Infinitely many inequivalent singletons with concrete contexts",
+      "file": "missions/plambeck-siegel-03312/goal.lean",
+      "natural_language_statement": "For i<j and h_i=21+6i, the context (h_i,h_i) makes singleton h_i+1 winning and singleton h_j+1 losing, so these singletons are pairwise inequivalent under all-context equivalence. [Original source](https://arxiv.org/abs/math/0609825) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/plambeck-siegel-03312/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/plambeck-siegel-03312/AUDIT.md)",
+      "source": "Plambeck–Siegel, Appendix A.4 and Figure 7; restated as Liang Open Problem 6.1 (https://arxiv.org/abs/2611.29198v1), https://arxiv.org/abs/math/0609825",
+      "tags": [
+        "misere-games",
+        "octal-games",
+        "misere-quotients",
+        "periodicity"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "f833b033105096502152d5db8a6c6a185ee2ccf24beb18426194f8e298a5e045"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MePlambeckSiegel03312.gap_normalization",
+      "title": "Exact normalization of all triple-heap positions",
+      "file": "missions/plambeck-siegel-03312/gap-normalization.lean",
+      "natural_language_statement": "For all nonnegative gap coordinates (a,d,e) representing the sorted heaps (a,a+d,a+d+e), the outcome is unchanged by separate threshold-period normalizations at (19,6), (15,3), and (8,3). Zero-size heaps are allowed as padding. [Original source](https://arxiv.org/abs/math/0609825) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/plambeck-siegel-03312/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/plambeck-siegel-03312/AUDIT.md)",
+      "source": "Plambeck–Siegel, Appendix A.4 and Figure 7; restated as Liang Open Problem 6.1 (https://arxiv.org/abs/2611.29198v1), https://arxiv.org/abs/math/0609825",
+      "tags": [
+        "misere-games",
+        "octal-games",
+        "misere-quotients",
+        "periodicity"
+      ],
+      "readback": "gap-normalization-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "91a63c39e4f5c3773a8da1d5587fcf77f7b11c055f168487f6db8e20c087aeb4"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Factorial intrinsic-volume sequences violate the Dospolova–Germanskov–Zaporozhets characterization",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "discrete-geometry"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeIntrinsicVolumeCounterexamples.factorial_sequences_impossible",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeIntrinsicVolumeCounterexamples",
+      "title": "Factorial intrinsic-volume sequences violate the Dospolova–Germanskov–Zaporozhets characterization — definitions",
+      "file": "Definitions/Def_Prove2MeIntrinsicVolumeCounterexamples.lean",
+      "natural_language_statement": "In a finite Euclidean space, the parallel body consists of points within distance r of the convex compact. Its volume equals the Steiner polynomial with the standard Euclidean unit-ball constants. Each finite section maps into K by an affine isometry. The Hilbert-space kth intrinsic volume is the supremum of the kth coefficients over all such sections.",
+      "source": "Dospolova, Germanskov and Zaporozhets, On Steiner entire function, Conjecture 3.6, https://arxiv.org/html/2507.11626v1#S3.SS4",
+      "tags": [
+        "intrinsic-volumes",
+        "gaussian-processes",
+        "convex-geometry"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "d5abfed26a9d05a3948d29df51a5808768c7c614337bcc8e9d2631bc485cb98f"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeIntrinsicVolumeCounterexamples.factorial_sequences_impossible",
+      "title": "No Gaussian-bounded compact convex body realizes the factorial sequence",
+      "file": "missions/dospolova-germanskov-zaporozhets/goal.lean",
+      "natural_language_statement": "For every c>0 and every nonempty compact convex subset K of a separable real Hilbert space with finite first intrinsic volume, some intrinsic volume Vₖ(K) differs from c^k/k!. The finite-dimensional intrinsic volumes are the Steiner coefficients and the Hilbert-space volumes take the supremum over all finite-dimensional compact convex subsets. [Original source](https://arxiv.org/html/2507.11626v1#S3.SS4) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/dospolova-germanskov-zaporozhets/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/dospolova-germanskov-zaporozhets/ROOT_REVIEW.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/DospolovaGermanskovZaporozhets.lean)",
+      "source": "Dospolova, Germanskov and Zaporozhets, On Steiner entire function, Conjecture 3.6, https://arxiv.org/html/2507.11626v1#S3.SS4",
+      "tags": [
+        "intrinsic-volumes",
+        "gaussian-processes",
+        "convex-geometry"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "2402012b7f8af851e029c00d04a0171e41fd9927fc35714acd846d74106c87e8"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeIntrinsicVolumeCounterexamples.all_necessary_inequalities",
+      "title": "Strict positivity and equality in every proposed test",
+      "file": "missions/dospolova-germanskov-zaporozhets/all-necessary-inequalities.lean",
+      "natural_language_statement": "For every c>0 the sequence c^k/k! is positive at every k, equals one at zero, and satisfies the conjectured ultra-log-concavity inequality with equality at every positive k. [Original source](https://arxiv.org/html/2507.11626v1#S3.SS4) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/dospolova-germanskov-zaporozhets/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/dospolova-germanskov-zaporozhets/ROOT_REVIEW.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/DospolovaGermanskovZaporozhets.lean)",
+      "source": "Dospolova, Germanskov and Zaporozhets, On Steiner entire function, Conjecture 3.6, https://arxiv.org/html/2507.11626v1#S3.SS4",
+      "tags": [
+        "intrinsic-volumes",
+        "gaussian-processes",
+        "convex-geometry"
+      ],
+      "readback": "all-necessary-inequalities-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "83487a01b1a74b0b4f200881400b72a17bfd2c32ce7dbfb967f512c155c060dc"
+    }
+  ]
+}

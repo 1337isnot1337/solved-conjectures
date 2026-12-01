@@ -1,0 +1,1 @@
+For every positive real number c, put a(k) equal to c to the natural-number power k divided by k! in the reals. Then a(0) = 1 and a(k) > 0 for every natural number k. For every positive natural number k, a(k)² = ((k + 1)/k)·a(k − 1)·a(k + 1), with the quotient computed in the reals.

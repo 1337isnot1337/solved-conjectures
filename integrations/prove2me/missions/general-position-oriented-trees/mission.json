@@ -1,0 +1,65 @@
+{
+  "name": "Chain partition and edge-label formulas for general position in oriented trees",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeOrientedTreeGP.minimum_chain_partition",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeOrientedTreeGP",
+      "title": "Chain partition and edge-label formulas for general position in oriented trees — definitions",
+      "file": "Definitions/Def_Prove2MeOrientedTreeGP.lean",
+      "natural_language_statement": "A directed walk of length n is given by n+1 successive vertices and n forward arcs. A general-position set has no three distinct vertices on one shortest directed walk. The general-position number is the maximum cardinality of such a set. An orientation gives each undirected edge exactly one direction. Blocks are nonempty chains and form a partition. A path-capacity constraint counts selected vertices on every injective directed walk. The labels respect the same capacity using one inequality per arc.",
+      "source": "Chandran–Di Stefano–Erskine–Haritha–Thomas–Tuite, Problem 5.2, oriented-tree clause, https://arxiv.org/html/2604.15909#S5",
+      "tags": [
+        "graph-theory",
+        "oriented-graphs",
+        "trees",
+        "general-position",
+        "partially-ordered-sets"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "7f922ba957cf186f6c96abf74797fedad37889570d3b8484a6bb823d2b9aa9c8"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeOrientedTreeGP.minimum_chain_partition",
+      "title": "General position is a minimum cost reachability chain partition",
+      "file": "missions/general-position-oriented-trees/goal.lean",
+      "natural_language_statement": "For every orientation of a finite tree, gp is the minimum over reachability-chain partitions of the sum of min(2,|C|) over blocks C. [Original source](https://arxiv.org/html/2604.15909#S5) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/general-position-oriented-trees/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/general-position-oriented-trees/AUDIT.md)",
+      "source": "Chandran–Di Stefano–Erskine–Haritha–Thomas–Tuite, Problem 5.2, oriented-tree clause, https://arxiv.org/html/2604.15909#S5",
+      "tags": [
+        "graph-theory",
+        "oriented-graphs",
+        "trees",
+        "general-position",
+        "partially-ordered-sets"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "77b9807885c9069be7efecf55a4f318c12924c1c4dc2c47b0a1efaf97787aba4"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeOrientedTreeGP.weighted_edge_labels",
+      "title": "Weighted selection with a path capacity equals the edge-label optimum",
+      "file": "missions/general-position-oriented-trees/weighted-edge-labels.lean",
+      "natural_language_statement": "For an oriented finite tree, any k≥1 and real vertex weights, the supremum weight of a vertex set meeting each directed path in at most k vertices equals the supremum label weight. Labels 0≤a_v≤b_v≤k satisfy b_v−a_v≤1 and b_u≤a_v on each arc u→v. [Original source](https://arxiv.org/html/2604.15909#S5) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/general-position-oriented-trees/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/general-position-oriented-trees/AUDIT.md)",
+      "source": "Chandran–Di Stefano–Erskine–Haritha–Thomas–Tuite, Problem 5.2, oriented-tree clause, https://arxiv.org/html/2604.15909#S5",
+      "tags": [
+        "graph-theory",
+        "oriented-graphs",
+        "trees",
+        "general-position",
+        "partially-ordered-sets"
+      ],
+      "readback": "weighted-edge-labels-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "8b176982629616f5b4ab623d509528ff80ff8c7d840b43f5d095629d5d8a08b7"
+    }
+  ]
+}

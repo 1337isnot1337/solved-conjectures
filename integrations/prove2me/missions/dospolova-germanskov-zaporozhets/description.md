@@ -1,0 +1,5 @@
+Every positive exponential-over-factorial sequence satisfies the proposed inequalities with equality. None is the intrinsic-volume sequence of a nonempty compact convex set with finite first intrinsic volume in any separable real Hilbert space.
+
+Maria Dospolova, Mikhail Germanskov and Dmitry Zaporozhets proposed the characterization. The Solved Conjectures proof uses Richard Vitale’s normalization and a strict comparison of Gaussian ranges. The attached Lean source covers the companion arithmetic and the final Gaussian comparison under explicit assumptions.
+
+[Original source](https://arxiv.org/html/2507.11626v1#S3.SS4) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/dospolova-germanskov-zaporozhets/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/dospolova-germanskov-zaporozhets/ROOT_REVIEW.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/DospolovaGermanskovZaporozhets.lean)

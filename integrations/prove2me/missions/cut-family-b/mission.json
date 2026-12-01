@@ -1,0 +1,45 @@
+{
+  "name": "Sharp threshold in Ellis–Thanatipanonda CUT Family B",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeCutFamilyBSharpThreshold.sharp_threshold",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeCutFamilyBSharpThreshold",
+      "title": "Sharp threshold in Ellis–Thanatipanonda CUT Family B — definitions",
+      "file": "Definitions/Def_Prove2MeCutFamilyBSharpThreshold.lean",
+      "natural_language_statement": "A legal cut of size d>0 replaces n by d+1 positive piles with total n. The option value is the bitwise XOR of their single-pile values. A Sprague–Grundy function has value zero at zero and the least excluded option value at every positive pile size. Neither even nor odd cut set is assumed finite.",
+      "source": "Ellis–Thanatipanonda, §7 Conjecture 2, sharp converse and formalization, https://arxiv.org/abs/2203.02457",
+      "tags": [
+        "combinatorial-games",
+        "sprague-grundy",
+        "integer-partitions",
+        "thresholds"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "1a4061b44f034b51657b750c8b77611fbe07af3a523bb626be106701b8400cb4"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeCutFamilyBSharpThreshold.sharp_threshold",
+      "title": "Exact threshold and bounded counterexample below it",
+      "file": "missions/cut-family-b/goal.lean",
+      "natural_language_statement": "Let X be a set of even cuts at least four with least element x and Y a set of odd cuts at least five with least element y. For any actual Sprague–Grundy functions, the function for {1}∪X∪Y agrees with the function for {1,x} at every positive pile size if and only if 3x<y. If y<3x they differ at a positive size at most 4x. [Original source](https://arxiv.org/abs/2203.02457) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/cut-family-b/PROOF.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/cut-family-b/README.md)",
+      "source": "Ellis–Thanatipanonda, §7 Conjecture 2, sharp converse and formalization, https://arxiv.org/abs/2203.02457",
+      "tags": [
+        "combinatorial-games",
+        "sprague-grundy",
+        "integer-partitions",
+        "thresholds"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "848c76824612612605d96da5d832a9be98cbb6e2f42b229956399e5c0ccf6a7e"
+    }
+  ]
+}

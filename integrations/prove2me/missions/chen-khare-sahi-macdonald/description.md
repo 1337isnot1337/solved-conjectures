@@ -1,0 +1,5 @@
+At q=1/10 and t=9/10, the normalized standard monic Macdonald difference for the two named three-variable partitions lies outside the entire Muirhead semiring. The family statement covers all common rectangular translates. The characterization uses the stable Hall form before specialization to three variables.
+
+Hong Chen, Apoorva Khare and Siddhartha Sahi posed the question. The Solved Conjectures proof gives a separating functional. The existing Lean work identifies the base witness in the stable Hall-orthogonal model and documents the manuscript’s truncated finite-variable pairing separately.
+
+[Original source](https://arxiv.org/html/2509.19649v2#S5) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/chen-khare-sahi-macdonald/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/chen-khare-sahi-macdonald/ROOT_REVIEW.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/ChenKhareSahiOrthogonality.lean)
