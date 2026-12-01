@@ -38,6 +38,8 @@ The missing step is to rule out these two alternatives jointly. Integrality allo
 
 [A bound on reciprocal divisibility through a prime shift](reciprocal-shifts.md) gives a size test at every prime of exact exponent one. If too much of the complementary factor divides the shift, an even perfect factor splits off. A simultaneous valuation inequality bounds how much can pass back along the same pair of primes.
 
+[The part one prime-power row cannot supply](single-row-deficit.md) extends Pomerance’s 1975 analysis of an exactly supplied complement. At every row the uncovered complement has at least half as many prime factors with multiplicity as the whole number has distinct primes, up to a logarithmic error.
+
 ## Priority and scope
 
 - Erdős's 1956 counting theorem bounds how many multiply perfect integers can occur. A sparse sequence can still attain a positive fraction of the maximal order of abundancy. Luca and Varona explicitly state the multiplicity conjecture and settle restricted families on lines of Pascal's triangle. [Erdős](https://doi.org/10.1007/BF02411879) · [Luca and Varona](https://doi.org/10.1016/j.jnt.2008.10.003)

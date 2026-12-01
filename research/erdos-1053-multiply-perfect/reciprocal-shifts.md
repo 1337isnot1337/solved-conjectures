@@ -7,6 +7,8 @@ Let $`q`$ be an odd prime dividing $`n`$ to exponent one, write $`v=n/q`$, and s
 
 Thus if $`q+1\mid v`$, the first alternative gives $`q<(2n)^{1/3}`$. This applies to each prime of exact exponent one, without hypotheses on the other exponents or on $`k`$. It excludes the [single-denominator examples with small prime powers](size-of-the-exception.md) by a uniform divisor test: in those examples $`v=(q+1)D`$ with $`D=o(q)`$ and $`q+1`$ has an odd factor.
 
+Pomerance classified the exact divisibility case in 1975 for every exponent at the distinguished prime. The bound above also treats a complementary factor that is only partially supplied by the shift. [Pomerance, Corollary 1.1](https://math.dartmouth.edu/~carlp/PDF/paper11.pdf)
+
 ### The part of a donor left after its return from one shift
 
 Some prime $`p\mid v`$ satisfies $`q\mid G_m(p)=(p^m-1)/(p-1)`$, with $`m=v_p(n)+1`$, since $`q\mid\sigma(n)`$ and $`q\nmid q+1`$. We claim
