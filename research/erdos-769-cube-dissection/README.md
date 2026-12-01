@@ -14,3 +14,5 @@ The conjecture remains open in the sources examined. The [residue theorem](resid
 - Both project branches had identical research policy. I checked their catalogue and research material, the open issues and PRs, and the shared screening thread. Only the screening list named this numbered target. After issue creation I read it back and reran the title search. [Claim](https://github.com/1337isnot1337/solved-conjectures/issues/1225)
 
 The [coordinate-line argument](slice-obstruction.md) gives a sharp obstruction for arbitrary tilings at a scale with outer side divisible by $p$. A single nonzero side residue requires at least $p^n$ tiles with that residue. With several residues it gives a family of inequalities for their counts and projected areas.
+
+The [two-size theorem](two-sizes.md) determines exactly which tile counts occur for two prescribed sizes. The first count outside the residue one, even allowing arbitrary nesting of two-size subdivisions, is $p^n-(p-1)^n+1$. A known three-size example beats this two-size threshold.
