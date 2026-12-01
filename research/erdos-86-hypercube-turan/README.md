@@ -11,5 +11,6 @@ Let $Q_n$ be the graph on $`\{0,1\}^n`$ with edges between bit strings differing
 - [Ordered group products and variable coordinate slices](ordered-group-products.md)
 - [Arbitrary Boolean labels with endpoint-pair rules](two-endpoint-labels.md)
 - [Vertex labels from bounded-degree polynomials](polynomial-labels.md)
+- [Stationary face obstruction for three endpoint labels](three-label-face-obstruction.md)
 
 The current bounds exclude lifts based on ordered products in small groups, arbitrary Boolean endpoint labels, and bounded-degree labels over finite abelian groups. The unrestricted conjecture remains open. The next step is to study arbitrary endpoint labels with three or more values and determine which square constraints survive without a polynomial or product representation.
