@@ -13,3 +13,5 @@ The [finite interval argument](upper-density.md) gives an unconditional proof of
 [Large cancellation primes](large-primes.md) removes all primes above $n f(n)/(\log n)^2$ on a set of logarithmic density one for every $f(n)\to\infty$. Only intermediate primes remain on simultaneous small-prime avoidance windows.
 
 [Growing small-prime windows](growing-window.md) gives a divergent reciprocal sum of indices on which both prime cutoffs tend to infinity, with an explicit lower bound for their logarithmic mass.
+
+[Positive logarithmic density](positive-density.md) characterizes positivity by convergence of the sum of the single-prime weights. The proof uses Waldschmidt’s hyperplane theorem to control rational dependencies among reciprocal prime logarithms.
