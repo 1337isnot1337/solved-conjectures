@@ -22,3 +22,5 @@ or that $`a_j=\Theta(j^2/\log j)`$. [Erdős #271](https://www.erdosproblems.com/
 [Transitive automata](transitive-automata.md) proves a strict square-root exponent bound for arbitrary strongly connected digit rules. It also shows that finite-automaton Stanley sequences in any base cannot have Type 2 growth.
 
 [Subset sums](subset-sums.md) proves Type 1 growth for all finite modifications of a finite union of translates of a subset-sum set. Under exact equality it forces the weights to triple eventually and the sequence to be modular.
+
+[Leading digit rules](prefix-cones.md) excludes every base-four square-root construction that assigns a fixed pair of allowed tail digits separately to each of arbitrarily many starting prefixes. A short reproducible carry calculation gives an uncovered integer for each mask.
