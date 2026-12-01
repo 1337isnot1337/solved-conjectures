@@ -53,3 +53,5 @@ Removing the largest prime gives the prefix an extra congruence modulo its resid
 Even at the single exceptional prime, every prescribed power-residue test can hold with its full index. The same nested supports can satisfy growing external moduli and arbitrarily small real errors while containing only the two starting finite solutions. [Chebotarev construction and explicit eighth root](power-residue-tests.md)
 
 Outside a window of width proportional to the square root of $`\log\log X\,\log\log\log X`$ around twice $\log\log X$, the number of solutions saves any prescribed power of $\log\log X$ over the square-root bound, with a suitable proportionality constant. [Factor-count estimate and its scope](factor-count-window.md)
+
+Quadratic seed families that repeat by one or two polynomial prime candidates have an explicit classification. A balanced split into two irreducible quadratics cannot return to the same quadratic family. The constant-gap exceptions reduce to $t(t+1)/d$. [Classification and integrality obstruction](repeating-quadratic-seeds.md)
