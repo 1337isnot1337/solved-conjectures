@@ -12,6 +12,7 @@ This is equation (21) on p. 107 of [Erdős's 1951 paper](https://users.renyi.hu/
 
 - [Prior-art and coordination audit](prior-art.md)
 - [Difference of CRT residues](crt-difference-colouring.md). A colouring obstruction to forcing an early representative by a close pair. The conjecture remains open.
+- [Fourth moments of phase-bin coefficients](witness-product-fourth-moment.md). A planar lattice count raises the saving in the logarithm of the first-occurrence bound to order $H^{2/3}/(\log H)^{5/6}$.
 - [Character cancellation in witness products](witness-product-characters.md). Burgess's estimate raises the saving in the logarithm of the first-occurrence bound to order $H^{9/16}/(\log H)^{13/16}$.
 - [Stretched-exponential saving for actual starts](witness-product-mixing.md). Simultaneous phase constraints give a saving of order $\sqrt H/\log H$ in the logarithm of the first occurrence bound.
 - [Starts below the minimum covering modulus](varying-witness.md). Varying one witness prime gives a power-of-length saving in the actual first occurrence.
