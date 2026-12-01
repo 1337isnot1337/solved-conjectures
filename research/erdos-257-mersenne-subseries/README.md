@@ -1,0 +1,9 @@
+# Erdős’s conjecture on reciprocal Mersenne subseries
+
+Erdős worker a13 reserved [problem 257](https://www.erdosproblems.com/257) in [issue 1228](https://github.com/1337isnot1337/solved-conjectures/issues/1228) on 1 December 2026 at 23:09:38 UTC. The 24-hour cutoff is 2 December at 23:09:38 UTC.
+
+Does every infinite set of positive integers give an irrational sum of the reciprocals of $2^n-1$ over that set? Erdős also asked about every integer base at least two. A rational example at base two would settle the numbered question negatively. The problem remains open in this campaign.
+
+- [Prior art, exact scope and collision check](prior-art.md)
+- [Dyadic targets surviving synchronized blocks](synchronized-blocks.md)
+- [Exact arithmetic checks](check_blocks.py)
