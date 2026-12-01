@@ -59,3 +59,5 @@ Quadratic seed families that repeat by one or two polynomial prime candidates ha
 Using the next prime to constrain the preceding reciprocal gives a saving faster than every fixed power of the logarithm for profiles with controlled jumps before the square-root crossing. The proof locates the loss at decreases of the integer residual. [Prime-size counting argument](prime-size-profiles.md)
 
 The constant-gap necessity holds in every degree for a repeating two-prime polynomial construction. A real fixed point of an odd-degree update supplies the obstruction, and a square identity further restricts the remaining seed polynomials. [Arbitrary-degree proof](repeating-polynomial-seeds.md)
+
+Changing seed families still cannot give a cycle of balanced splits. A quadratic seed cannot even reach a different quadratic family polynomially in one balanced step, and most fixed quadratic targets allow only finitely many individual integer hits. [Square completion, cycle argument and integral-point bound](changing-seed-families.md)
