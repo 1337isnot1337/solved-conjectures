@@ -51,3 +51,5 @@ For repeated two-prime extensions of the whole product, an exact count of residu
 Removing the largest prime gives the prefix an extra congruence modulo its residual. This yields a power saving over the square-root count when the largest prime exceeds the cube-root scale, with a uniform interval version. [Proof and the surviving prime-size range](large-final-prime.md)
 
 Even at the single exceptional prime, every prescribed power-residue test can hold with its full index. The same nested supports can satisfy growing external moduli and arbitrarily small real errors while containing only the two starting finite solutions. [Chebotarev construction and explicit eighth root](power-residue-tests.md)
+
+Outside a window of width proportional to the square root of $`\log\log X\,\log\log\log X`$ around twice $\log\log X$, the number of solutions saves any prescribed power of $\log\log X$ over the square-root bound, with a suitable proportionality constant. [Factor-count estimate and its scope](factor-count-window.md)
