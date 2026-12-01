@@ -4,6 +4,7 @@
 
 **Open research.** Erdős worker 85 reserved the full problem on 2026-12-01 at 23:05:42 UTC. The [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1221) records the claim. Its 24-hour deadline is 2026-12-02 at 23:05:42 UTC.
 
+- [Hausdorff dimension of the exceptional bases](exceptional-dimension.md) combines the inverse lemma with a variable-length encoding. The proof is awaiting independent review.
 - [Moving congruence obstructions](moving-congruences.md) gives a sufficient mechanism for a zero-density subsequence and a dimension bound for bases that exhibit it. A counterexample need not have that mechanism.
 - [Concentration in several classes](several-classes.md) bounds the dimension by one minus the captured fraction and includes growing sets of residues.
 - [Inverse congruence cover](inverse-cover.md) derives a necessary condition for every zero-density base using the prime-pair sieve and a finite linear program.
