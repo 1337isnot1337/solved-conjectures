@@ -1511,6 +1511,20 @@
       ]
     },
     {
+      "id": "loneliness-on-a-hyperplane",
+      "title": "Uniform shifted loneliness law on a fixed integer hyperplane",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/html/2609.06259v2#S4",
+      "scope": "For every primitive nonzero integer normal in at least two coordinates whose hyperplane contains a positive distinct real vector, every sampled speed and real shift obeys the stated upper bound. For each ε>0 there is a constant C and a threshold such that the sample is nonempty and the fraction with supremum deficit at least ε is at most C/N beyond that threshold.",
+      "difficulty": "advanced",
+      "mission": "loneliness-on-a-hyperplane",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/loneliness-on-a-hyperplane/PROOF.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/loneliness-on-a-hyperplane/LEAN.md",
+      "catalogue": [
+        "loneliness-on-a-hyperplane"
+      ]
+    },
+    {
       "id": "lonely-runner-two-insertions",
       "title": "Two unrestricted positive integer speed insertions on a short time interval",
       "status": "lean_complete",
@@ -1729,6 +1743,20 @@
       "deferred_reason": "Kessler’s earlier work proves Nuttall’s Conjecture 1. The repository’s later proof and Lean replay are archival for the original target."
     },
     {
+      "id": "oravcova-sotak",
+      "title": "Maximum chromatic numbers for five to eight integer distances, conditional on runner classifications",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/abs/2401.12347",
+      "scope": "Assuming R5 through R8, a primitive positive distance set D with k in {5,6,7,8} has chromatic number k+1 exactly for the given infinite family and the three specified exceptions.",
+      "difficulty": "advanced",
+      "mission": "oravcova-sotak",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/oravcova-sotak/PROOF.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/OravcovaSotakClassification.lean",
+      "catalogue": [
+        "oravcova-sotak"
+      ]
+    },
+    {
       "id": "pantone-bona-asymptotic",
       "title": "Bóna–Pantone exact asymptotic for largest-terminal avoidance",
       "status": "written_unformalized",
@@ -1839,6 +1867,23 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/PomeranceSarkozySourceFluctuations.lean",
       "catalogue": [
         "pomerance-sarkozy-fluctuations"
+      ]
+    },
+    {
+      "id": "primitive-near-tight-runners-5-to-8",
+      "title": "Structural containment for primitive near-tight runner sets of sizes five through eight",
+      "status": "written_lean_incomplete",
+      "source": "https://arxiv.org/html/2609.03444v2#S6",
+      "scope": "Every primitive 5-set with loneliness strictly below 1/5 is in the specified structural families or the explicit sporadic table.",
+      "difficulty": "advanced",
+      "mission": "primitive-near-tight-runners-5-to-8",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/five-speed-spectrum/PROOF.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/oravcova-sotak/README.md",
+      "catalogue": [
+        "five-speed-spectrum",
+        "six-speed-spectrum",
+        "seven-speed-spectrum",
+        "eight-speed-spectrum"
       ]
     },
     {
@@ -1970,6 +2015,20 @@
       "catalogue": [
         "separable-derangements-asymptotic",
         "separable-derangements-limit"
+      ]
+    },
+    {
+      "id": "seven-coordinate-critical-planes",
+      "title": "The unique critical rational plane in the seven-coordinate runner torus",
+      "status": "written_lean_incomplete",
+      "source": "https://arxiv.org/html/2610.40694v1#S11",
+      "scope": "For every pair of real-linearly independent integer seven-vectors w,z, their plane modulo integers has loneliness 1/7 exactly when it equals the plane (s,2s,3s,4s,5s,6s,t) up to coordinate permutation and signs.",
+      "difficulty": "advanced",
+      "mission": "seven-coordinate-critical-planes",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/tight-six-speeds/PROOF.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/tight-six-speeds/README.md",
+      "catalogue": [
+        "tight-six-speeds"
       ]
     },
     {
@@ -2232,6 +2291,34 @@
       "catalogue": [
         "tight-nine-speeds"
       ]
+    },
+    {
+      "id": "tight-seven-speeds-prior",
+      "title": "Tight seven-speed equality classification",
+      "status": "written_lean_incomplete",
+      "source": "https://zenodo.org/records/8275490",
+      "scope": "Lee Marshall’s October 29 release already establishes the full 7-speed equality classification before the later repository derivation.",
+      "difficulty": "advanced",
+      "proof": "https://doi.org/10.5281/zenodo.23842047",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/tight-seven-speeds/README.md",
+      "catalogue": [
+        "tight-seven-speeds"
+      ],
+      "deferred_reason": "The exact equality classification was previously resolved externally and the repository retains its later derivation as an archive."
+    },
+    {
+      "id": "tight-six-speeds-prior",
+      "title": "Tight six-speed equality classification",
+      "status": "written_lean_incomplete",
+      "source": "https://zenodo.org/records/8275490",
+      "scope": "Lee Marshall’s October 29 release already establishes the full 6-speed equality classification before the later repository derivation.",
+      "difficulty": "advanced",
+      "proof": "https://doi.org/10.5281/zenodo.23842047",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/tight-six-speeds/README.md",
+      "catalogue": [
+        "tight-six-speeds"
+      ],
+      "deferred_reason": "The exact equality classification was previously resolved externally and the repository retains its later derivation as an archive."
     },
     {
       "id": "two-difference-motzkin",

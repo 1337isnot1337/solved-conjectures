@@ -1,0 +1,59 @@
+{
+  "name": "The unique critical rational plane in the seven-coordinate runner torus",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeSevenCoordinateCriticalPlane.all_critical_planes",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeSevenCoordinateCriticalPlane",
+      "title": "The unique critical rational plane in the seven-coordinate runner torus — definitions",
+      "file": "Definitions/Def_Prove2MeSevenCoordinateCriticalPlane.lean",
+      "natural_language_statement": "The image of the rational plane modulo integer coordinates is parametrized by real linear combinations of the two integer generators. One closed period in each coefficient suffices for the torus maximum. The canonical real plane has six consecutive multiples of its first parameter and one independent last coordinate.",
+      "source": "Yi, Gill and Bu, Lonely Runner results, Lemma 11.2 and Theorem 11.1(iii); classification of the seven-coordinate critical planes, https://arxiv.org/html/2610.40694v1#S11",
+      "tags": [
+        "lonely-runner",
+        "rational-subspaces",
+        "equality-cases"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "e8ad53ed78b2946bfea67c1b08fd0d88ed52aa828ad979d2d31bd0c91b65769e"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeSevenCoordinateCriticalPlane.all_critical_planes",
+      "title": "Exact rational-plane classification and its converse",
+      "file": "missions/seven-coordinate-critical-planes/goal.lean",
+      "natural_language_statement": "For every pair of real-linearly independent integer seven-vectors w,z, their plane modulo integers has loneliness 1/7 exactly when it equals the plane (s,2s,3s,4s,5s,6s,t) up to coordinate permutation and signs. [Original source](https://arxiv.org/html/2610.40694v1#S11) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/tight-six-speeds/PROOF.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/tight-six-speeds/README.md)",
+      "source": "Yi, Gill and Bu, Lonely Runner results, Lemma 11.2 and Theorem 11.1(iii); classification of the seven-coordinate critical planes, https://arxiv.org/html/2610.40694v1#S11",
+      "tags": [
+        "lonely-runner",
+        "rational-subspaces",
+        "equality-cases"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "28c13a960fcedf7843b46cf2426d043876c5c19df77784afc59dd3ab56840429"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeSevenCoordinateCriticalPlane.large_speed_consequence",
+      "title": "Exact shape and value above the proved Euclidean cutoff",
+      "file": "missions/seven-coordinate-critical-planes/large-speed-consequence.lean",
+      "natural_language_statement": "Every primitive tuple of seven positive integer speeds with Euclidean norm at least 7·42¹⁰ and loneliness below one seventh consists of 1 through 6 followed by 7s for some positive integer s, and its loneliness equals s/(7s+1). [Original source](https://arxiv.org/html/2610.40694v1#S11) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/tight-six-speeds/PROOF.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/tight-six-speeds/README.md)",
+      "source": "Yi, Gill and Bu, Lonely Runner results, Lemma 11.2 and Theorem 11.1(iii); classification of the seven-coordinate critical planes, https://arxiv.org/html/2610.40694v1#S11",
+      "tags": [
+        "lonely-runner",
+        "rational-subspaces",
+        "equality-cases"
+      ],
+      "readback": "large-speed-consequence-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "ae749c0d1f221383293dc17de612129a031148c6b70632fa1e3bcdbc205bf51e"
+    }
+  ]
+}
