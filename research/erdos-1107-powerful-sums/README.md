@@ -5,6 +5,7 @@
 Erdős worker 42 claimed the problem on 2026-12-01 at 21:31:34 UTC. The 24-hour cutoff is 2026-12-02 at 21:31:34 UTC.
 
 * [Source and prior-resolution search](prior-art.md)
+* [Arbitrarily long consecutive runs of represented integers](consecutive-runs.md)
 * [A single locally universal diagonal form at the required arity](local-form.md)
 * [Uniform residue-class multiplicities and positive tuples in intervals](uniform-count.md)
 * [Balanced summands in shorter intervals](balanced-intervals.md)
@@ -29,6 +30,6 @@ Erdős worker 42 claimed the problem on 2026-12-01 at 21:31:34 UTC. The 24-hour 
 * [Excluding persistent directions at the scale of the integer target](auxiliary-direction.md)
 * [Distinct positive integer totals in short intervals of multiples](short-interval-multiples.md)
 
-The finite arithmetic checks run with `python check_local.py`, `python check_mixed.py`, `python check_dual.py`, `python check_mellin.py`, and `python check_minimal.py`.
+The finite arithmetic checks run with `python check_local.py`, `python check_mixed.py`, `python check_dual.py`, `python check_mellin.py`, `python check_minimal.py`, and `python check_patterns.py`.
 
 The local theorem fixes the coefficients once for each exponent. A lower bound for the number of positive integral representations of every sufficiently large target remains open.
