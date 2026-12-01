@@ -50,7 +50,7 @@ Indeed, each denominator is the product of differences between distinct integer 
 
 ## Quadratic and cubic critical factors
 
-Let $F\in\mathbb Z[T]$ have degree $d$, and suppose $G_i^2\mid F+c_i$ for $m$ distinct integer offsets $c_i$ in an interval of length $H$. Here $G_i$ is a positive-degree primitive irreducible integer polynomial. Put $`A_i=\mathop{\mathrm{lc}}(G_i)`$ and $`D_i=\mathop{\mathrm{disc}}(G_i)`$, with $D_i=1$ in degree one.
+Let $F\in\mathbb Z[T]$ be nonconstant of degree $d$, and suppose $G_i^2\mid F+c_i$ for $m$ distinct integer offsets $c_i$ in an interval of length $H$. Here $G_i$ is a positive-degree primitive irreducible integer polynomial. Put $`A_i=\mathop{\mathrm{lc}}(G_i)`$ and $`D_i=\mathop{\mathrm{disc}}(G_i)`$, with $D_i=1$ in degree one.
 
 Fix an odd prime $p$ with $p^3>H$. For each $i$ with $p\nmid A_iD_i$, reduce $G_i$ modulo $p$ and choose one monic irreducible factor $\phi_i$ of the reduction. The $\phi_i$ are distinct. Indeed, suppose $\phi_i=\phi_j=\phi$ and take any monic lift $\Phi$ of $\phi$. In the ring
 
