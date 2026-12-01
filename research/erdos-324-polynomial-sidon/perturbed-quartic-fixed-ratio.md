@@ -2,7 +2,7 @@
 
 [Erdős #324 research](README.md) · [Quadratic-family proof](perturbed-quartic-quadratic-families.md) · [issue #1202](https://github.com/1337isnot1337/solved-conjectures/issues/1202)
 
-For $`f(X)=X^4+2X`$, consider polynomial collision identities over $`\mathbb Q`$ with four distinct inputs that are eventually nonnegative as the parameter tends to positive infinity. Suppose the two adjacent gaps are proportional with constant ratio $`\rho\gt1`$. If such a family exists, then $`\rho`$ is a rational cube, the degree of either gap is smaller than the common degree of the doubled midpoints, and the projective image has even degree. These restrictions apply in every degree.
+For $`f(X)=X^4+2X`$, consider nonconstant polynomial collision identities over $`\mathbb Q`$ with four distinct inputs that are eventually nonnegative as the parameter tends to positive infinity. Suppose the two adjacent gaps are proportional with constant ratio $`\rho\gt1`$. If such a family exists, then $`\rho`$ is a rational cube, the degree of either gap is smaller than the common degree of the doubled midpoints, and the projective image has even degree at least four. These restrictions apply in every degree.
 
 ## A torsion condition from the cubic surface
 
@@ -51,10 +51,44 @@ If $`P`$ had order four, $`P+(e,0)=-P`$. The chord formula for translation by $`
 
 That last square is impossible for $`a\gt b\gt0`$. If it were $`c_0^2`$, then $`((a/b)^2,ac_0/b^3)`$ would be a rational point on $`v^2=u^3-u^2+u`$, Cremona $`24a4`$. This curve has rank zero and torsion order four, all accounted for by infinity, $`(0,0)`$ and $`(1,\pm1)`$. PARI/GP 2.19.1 on `ellinit([0,-1,0,1,0])` returns `[0,0,0,[]]` for `ellrank` and `[4,[4],[[1,1]]]` for `elltors`. This completes the torsion bound. [Cremona's data](https://raw.githubusercontent.com/JohnCremona/ecdata/master/allcurves/allcurves.00000-09999) · [PARI/GP descent documentation](https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html#ellrank).
 
+## There is no rational 3-torsion
+
+The absence of 3-torsion holds even on the larger family $`y^2=x^3-3x-(t+t^{-1})`$ with rational $`t\gt1`$. Suppose $`P=(x,y)`$ had order three. Put $`A=t+t^{-1}`$. The tangent condition from the quadratic-family proof gives $`x^4-6x^2-4Ax-3=0`$ and $`y^2=3(x^2-1)^2/(4x)`$. Thus $`x=3u^2`$ for some positive rational $`u`$. Also $`A^2-4=(t-t^{-1})^2`$ is a square. Substituting $`A=(x^4-6x^2-3)/(4x)`$ gives
+
+```math
+16x^2(A^2-4)=(x+1)^3(x-3)(x-1)^3(x+3).
+```
+
+Here $`x\gt2`$ since the cubic has its unique real root above 2. Cancel the nonzero square factors and put $`v=u^2=x/3`$. It follows that $`(v^2-1)(9v^2-1)`$ is a rational square. If $`v\ne1`$ and $`q^2=(v^2-1)(9v^2-1)`$, then the change
+
+```math
+U=2+\frac4{v-1},\qquad V=\frac{2q}{(v-1)^2}
+```
+
+gives $`V^2=U(U+1)(U+4)`$. This is Cremona $`24a1`$ after translating $`U`$ by 2 to get its minimal model. Its rank is zero and it has eight rational points: infinity, $`(0,0),(-1,0),(-4,0),(-2,\pm2),(2,\pm6)`$ in these coordinates. The finite values of $`v`$ obtained from the inverse map, also allowing $`v=1`$, are $`0,\pm1/3,\pm1`$. As $`v=x/3\gt2/3`$, only $`v=1`$ is possible. But then $`x=3`$ in the tangent condition forces $`A=2`$, impossible for $`t\gt1`$.
+
+For reproducibility, PARI/GP 2.19.1 on `ellinit([0,5,0,4,0])` returns `[0,0,0,[]]` from `ellrank` and `[8,[4,2],[[-2,2],[-1,0]]]` from `elltors`. Hence $`E_\rho(\mathbb Q)_{\mathrm{tors}}`$ is now determined: it is trivial except at rational-cube ratios, where it consists of infinity and the rational point of order two. [Cremona's data](https://raw.githubusercontent.com/JohnCremona/ecdata/master/allcurves/allcurves.00000-09999).
+
+## No rational lines or conics on the cubic surface
+
+Any rational line on $`S`$ would project to the tangent at a rational flex of $`E`$. With 3-torsion excluded, only $`O=[0:0:1]`$ is a rational flex. Its tangent is $`m^3X=n^3Y`$. Restricting $`H=C_0W^3`$ to that tangent would make the following quantity a rational cube:
+
+```math
+\left(\frac{Y}{W}\right)^3
+=\frac{4(m-n)m^8}{n(m^8-n^8)}
+=\frac{4m^8}{n(m+n)(m^2+n^2)(m^4+n^4)}.
+```
+
+For each odd prime dividing $`m`$ or $`n`$, its valuation in the respective integer must be a multiple of three, since it is coprime to the other factors. Also, every odd prime factor of $`m^4+n^4`$ is coprime to the rest of the denominator. In fact a common prime with $`m+n`$ or $`m^2+n^2`$ would divide $`2n^4`$. Thus the odd part of $`m^4+n^4`$ is a cube as well.
+
+If both $`m,n`$ are odd then $`m=a^3,\ n=b^3`$ and $`m^4+n^4=2c^3`$ for positive integers $`a,b,c`$. This would express 2 as the sum of the two distinct rational cubes $`(a^4/c)^3`$ and $`(b^4/c)^3`$. If one of $`m,n`$ is even, its 2-adic valuation is $`2\bmod3`$ by the displayed fraction. Thus the even integer is $`4a^3`$, the odd integer is $`b^3`$, and $`256a^{12}+b^{12}=c^3`$. This would express 4 as the sum of $`(c/(4a^4))^3`$ and $`(-b^4/(4a^4))^3`$.
+
+For $`N\ne0`$ and $`s^3+t_0^3=N`$, the point $`(12N/(s+t_0),36N(s-t_0)/(s+t_0))`$ lies on $`y^2=x^3-432N^2`$. For $`N=2`$ and $`N=4`$ these are Cremona $`36a3`$ and $`108a2`$, respectively, up to scaling. The first has rank zero and its only affine rational point is $`(12,0)`$, which forces $`s=t_0=1`$. The second has rank zero and trivial torsion, hence no affine rational point. PARI/GP returns rank bounds $`[0,0]`$ and torsion orders 2 and 1 on `ellinit([0,-1728])` and `ellinit([0,-6912])` respectively. This proves that $`S`$ has no rational line in either parity case. A geometrically integral conic defined over $`\mathbb Q`$ would span a rational plane with a residual rational line in its cubic section, so there is none. [Cremona's data](https://raw.githubusercontent.com/JohnCremona/ecdata/master/allcurves/allcurves.00000-09999) · [PARI/GP descent documentation](https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html#ellrank).
+
 ## Consequence for families
 
-The two doubled midpoints have the same degree: since the gap degrees agree and each midpoint is at least its corresponding width on the positive tail, comparing the degrees of $`g(X^3+g^2X+4)`$ and $`h(Y^3+h^2Y+4)`$ gives this. If $`B`$ has that degree too, then $`P`$ has $`X\geq mB\gt0`$ and $`Y\gt0`$. The real arc calculation in the [quadratic-family proof](perturbed-quartic-quadratic-families.md#the-positive-direction-cannot-have-order-dividing-six) excludes all points killed by 6 on this arc. This contradicts the rational torsion condition.
+The two doubled midpoints have the same degree: since the gap degrees agree and each midpoint is at least its corresponding width on the positive tail, comparing the degrees of $`g(X^3+g^2X+4)`$ and $`h(Y^3+h^2Y+4)`$ gives this. If $`B`$ has that degree too, then $`P`$ has $`X\geq mB\gt0`$ and $`Y\gt0`$. Such a point has a finite Weierstrass coordinate with nonzero second coordinate, so it is neither infinity nor a point of order two. This contradicts the rational torsion condition.
 
-If $`B`$ has lower degree, $`P`$ is the point with $`B=0`$ and $`X,Y\gt0`$, namely $`(e,0)`$ on $`E_\rho`$. Its rationality requires $`\rho`$ to be a rational cube. The relation $`3dP=O`$ forces $`d`$ even. This leaves fixed cube ratios with a gap of lower degree, ratios that vary, and isolated collisions.
+If $`B`$ has lower degree, $`P`$ is the point with $`B=0`$ and $`X,Y\gt0`$, namely $`(e,0)`$ on $`E_\rho`$. Its rationality requires $`\rho`$ to be a rational cube. The relation $`3dP=O`$ forces $`d`$ even. The absence of rational conics gives $`d\geq4`$. This leaves fixed cube ratios with a gap of lower degree, ratios that vary, and isolated collisions.
 
 The reduction and torsion conclusions were also checked with PARI/GP on the 3,043 reduced ratios with `1 ≤ n < m ≤ 100`.
