@@ -58,3 +58,25 @@ The new endpoint separates $p/t$ from $x$, so $|x-p/t|\ge 1/(tE')$. Also $\log t
 For eventual alternation, the endpoint about to move has $E=a_n^{1/3+o(1)}$ and the opposite one has denominator $a_n^{2/3+o(1)}$. Hence $t\ge a_n^{2/3-o(1)}$ and $E'\le a_n^{4/3+o(1)}\le t^{2+o(1)}$. The same separation gives an upper exponent of three. This proves the exact formula. For the periodic example the smallest limiting same-digit sum divided by $2^n$ is $1/(2^h+1)$ at the first digit after each change, by summing a geometric series. Within a run this fraction increases under $z\mapsto(1+z)/2$.
 
 This argument gives another exact test relevant to the original question. At every $n$ the reduced numerator of $T_n$ divides $K_n$, since its reduced denominator divides $B_nD_n$. Thus one occurrence of $K_n=1$ at a sufficiently late index, for any choice of the prefix digits, forces a unit-fraction tail and hence the Sylvester recurrence by [diagonal absorption](few-prime-numerators.md). The general bound $K_n=\exp(o(n))$ still permits all these determinants to grow.
+
+## Finite alphabets of rational weights
+
+More generally take any noneventually constant sequence $w_n$ of weights in a fixed finite subset of $\mathbb Q$. If $M\ge2$ weights recur infinitely often, then $x=\sum w_n/a_n$ is transcendental, with
+
+```math
+ \mu(x)\ \ge\ \frac{2(2^M-1)}{2^M-2}.
+```
+
+Dropping a finite prefix and multiplying through by a common denominator lets us use $M$ distinct integer weights. These operations preserve the irrationality exponent of an irrational number by transforming rational approximants in both directions with denominators changed by at most a fixed factor.
+
+For $\lambda=w_n$, the rational approximant
+
+```math
+ z_n=\lambda R+\sum_{j\lt n,\ w_j\ne\lambda}(w_j-\lambda)/a_j
+```
+
+has reduced denominator at most $q\prod_{j<n,w_j\ne\lambda}a_j$. The error is $\sum_{j>n}(w_j-\lambda)/a_j$, of size $O(1/a_{n+1})$. It is nonzero eventually: the first unequal weight contributes at least the reciprocal of its denominator in absolute value, and the bounded coefficients on all later terms contribute less than half that amount at sufficiently late indices. In particular the limiting sum cannot coincide with any of the late approximants.
+
+Let $p_n=\sum_{j<n,w_j=w_n}2^{j-n}$. Infinitely often $p_n\ge1/(2^M-1)-o(1)$. Indeed if a repeat at distance less than $M$ occurs infinitely then $p_n\ge2^{-(M-1)}$ there. Otherwise every sufficiently late consecutive block of $M$ weights consists of all $M$ symbols, and comparison of overlapping blocks gives eventual period $M$. The geometric series of previous occurrences then gives $p_n\to1/(2^M-1)$. The denominator upper bound has logarithm at most $\kappa2^n(1-p_n)+o(n)$, and the negative logarithm of the error is at least $\kappa2^{n+1}-O(1)$. This proves the stated approximation bound. The approximants are distinct along a subsequence because their nonzero errors tend to zero. The rational separation estimate and Roth's theorem again give transcendence.
+
+Consequently, for any finite partition of the indices into infinite classes, a rational linear combination of the class subseries has an algebraic value exactly when all its coefficients agree. In that case it equals a rational multiple of $R$. In particular the class sums span dimension $M-1$ over $\mathbb Q$ modulo the real algebraic numbers (here $M$ denotes the number of classes).
