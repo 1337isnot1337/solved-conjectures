@@ -53,3 +53,33 @@ It follows that at least
 g\frac{\binom{3m}{2}}{m+1}
 ```
 edges must be deleted from the outer layer. For $m\ge2$ this exceeds the gain $2mg$ whenever $g\gt0$. The same uniqueness condition that keeps the middle-layer gain square-free prevents different centers from sharing a repair edge in the next layer. A construction exploiting overlapping centers would have to control the middle squares and the outer repairs at the same time.
+
+## Two mirrored constructions cannot share away the repair cost
+
+Consider five consecutive edge ranks, beginning with the baseline that retains ranks one, three, and five. Apply the construction to ranks one and two, and its reflected version to ranks four and five. Both constructions now seek to repair their extra squares by deleting edges from rank three. Allow an arbitrary set of centers and a separate radius for each center on either side.
+
+For the lower construction, write $k$ for the weight at a good middle vertex and $q=n-k$. Give each center $Z$ of weight $k$ a radius $m_Z$. A vertex $X$ is good at $Z$ if it has Johnson distance exactly $m_Z$ from $Z$ and exceeds distance $m_{Z'}+1$ from every other center $Z'$. Consider only radii $0\le m_Z<q/2$, which give positive gain. Keep the same downward and upward edges as before. At $X$ the gain is $q-2m_Z$ relative to keeping every downward edge and no upward edge. The upward directions form a set of size $q-m_Z$.
+
+The third rank must break $\binom{q-m_Z}{2}$ forks for this vertex. As in the fixed-radius argument, if two such forks incident to one candidate deleted edge come from different good vertices, those vertices differ by one Johnson exchange. They must have the same center. Otherwise one lies within the other center's enlarged radius, contrary to goodness. At their common top $Y$ the directions in all these forks lie in $Y\setminus Z$, which has size $m_Z+2$. Thus each deleted edge can absorb at most $m_Z+1$ forks in its one center. Counting separately by center shows that the lower construction requires at least
+
+```math
+\sum_{X\text{ good at }Z} \frac{\binom{q-m_Z}{2}}{m_Z+1}
+```
+
+deletions in rank three. For all $q\ge20$ and $0\le m<q/2$,
+
+```math
+\frac{\binom{q-m}{2}}{m+1}-2(q-2m)
+=\frac{(q-3m)^2-5q+9m}{2(m+1)}
+\ge-15 .
+```
+
+For $m<q/6$ the numerator is nonnegative. For $m\ge q/6$ use the lower bound $-5q$ on the numerator and $q/3$ on the denominator. The equality of leading terms at $m/q=1/3$ explains why changing the radius cannot reduce the necessary deletion cost below twice the gain by a fixed proportion of ambient edges.
+
+Let $G_-,G_+$ be the gains in the two end constructions. Reflection gives the same lower bound on the required repair count for the upper construction. Even if the two deletion requirements overlap completely, the number of deletions is at least
+
+```math
+\max\{2G_- - O(V),\,2G_+ - O(V)\}\ge G_-+G_+-O(V),
+```
+
+where $V$ is the number of vertices in the two good-vertex ranks. In five central ranks, $V$ is of order $1/n$ times a rank's ambient edge count, and the ambient edge counts of all five ranks have ratio $1+o(1)$. Thus the sum of retained rank densities is at most $3+o(1)$ for this scheme. Its gains do not reach the strict threshold of the [band criterion](weight-band-transplantation.md). The argument permits sharing every repair edge between the two sides. A different construction could use interactions within one of the end bands that are absent under the unique-center condition.
