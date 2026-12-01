@@ -11,3 +11,5 @@ At [finite level](finite-level.md), the rank has an exact product formula, and t
 The [value bound at several places](places-of-convergence.md) uses Lambrinoudis’s written determinant estimates. It gives an exact local valuation, the signed real height region, and a bound on how much of the denominator could give the same local value as a hypothetical rational real sum.
 
 The [two-term cusp expansion](pairwise-independence.md) also proves algebraic independence over the rational function field for every pair of distinct rotations or dilations in this family.
+
+The [exact pole at zero](zero-place.md) proves an unavoidable arithmetic cost for every shift of the determinant. It computes the full leading coefficient and puts a uniform lower bound of 1/15 on the ratio of the pole cost to the decay exponent.
