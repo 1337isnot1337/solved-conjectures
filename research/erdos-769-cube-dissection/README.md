@@ -16,3 +16,5 @@ The conjecture remains open in the sources examined. The [residue theorem](resid
 The [coordinate-line argument](slice-obstruction.md) gives a sharp obstruction for arbitrary tilings at a scale with outer side divisible by $p$. A single nonzero side residue requires at least $p^n$ tiles with that residue. With several residues it gives a family of inequalities for their counts and projected areas.
 
 The [two-size theorem](two-sizes.md) determines exactly which tile counts occur for two prescribed sizes. The first count outside the residue one, even allowing arbitrary nesting of two-size subdivisions, is $p^n-(p-1)^n+1$. A known three-size example beats this two-size threshold.
+
+The [prime-board bound](prime-board.md) applies to any integral dissection of a cube of prime side, with any number of distinct side lengths. In dimension $p-1$ a board of side $p$ forces $p^{p-1}\exp(-o(p))$ unit pieces as a lower bound. The primitive integer scaling of an arbitrary dissection can have composite outer side.
