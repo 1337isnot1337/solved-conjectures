@@ -9,6 +9,7 @@ Let $Q_n$ be the graph on $`\{0,1\}^n`$ with edges between bit strings differing
 - [Eligibility and prior work](prior-art.md)
 - [Bound for rules based on block weights](block-weight-bound.md)
 - [Ordered group products and variable coordinate slices](ordered-group-products.md)
+- [Edge rules on labels from ordered branching programs](ordered-branching-programs.md)
 - [Arbitrary Boolean labels with endpoint-pair rules](two-endpoint-labels.md)
 - [Vertex labels from bounded-degree polynomials](polynomial-labels.md)
 - [Stationary face obstruction for three endpoint labels](three-label-face-obstruction.md)
