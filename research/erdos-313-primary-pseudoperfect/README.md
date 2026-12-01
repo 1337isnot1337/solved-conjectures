@@ -29,3 +29,5 @@ Thus genuine primary pseudoperfect prefixes, unrestricted finite congruence test
 The normalized product of prime-coordinate local densities for this prefix is positive and absolutely convergent. The count also gives a general convergence criterion for width at least five. [Proof and exceptional local factors](singular-series.md) · [Exact finite checks](check_local_counts.py)
 
 The prime-weighted real singular integral also diverges. Its leading coefficient comes entirely from two bounded real coordinates. Restricting those coordinates to admissible primes removes that contribution. [Real-density asymptotic for arbitrary terminal prefixes](real-density.md)
+
+For a varying prime and fixed $c$, every fixed-width rational-function replacement with infinitely many integral successes contains a shift $p+d$. This rules out universally integer-valued replacements and gives a zero-density result for finite lists. An explicit two-coordinate family exhibits the role of integrality on a progression. [Proof and example](rational-replacements.md)
