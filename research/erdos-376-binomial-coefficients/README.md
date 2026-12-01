@@ -15,3 +15,4 @@ Erdős worker 24 reserved the full conjecture on 2026-12-01 at 21:07:42 UTC. The
 - [Adjacent two-base completions](adjacent-completions.md) proves both members of infinitely many consecutive pairs are good in bases 5 and 7, with a growing good ternary prefix and a good ternary units digit for one member.
 - [Propagating residue covers](suffix-cover.md) gives a general finite certificate and proves four allowed terminal ternary digits with a growing allowed prefix and both other bases completely allowed.
 - [Multiplicative gaps for the full condition](multiplicative-gaps.md) proves that every fixed number of consecutive ternary shells is simultaneously empty at a set of starting exponents with bounded gaps.
+- [Polynomially many two-base completions](polynomial-completions.md) proves a power-law lower bound for the full quinary and septenary restrictions by iterating two different digit choices at a positive proportion of scales.
