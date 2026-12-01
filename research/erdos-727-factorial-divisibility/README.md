@@ -19,3 +19,4 @@ Write $`A_k(n)=(n+1)\cdots(n+k)`$ and $`B(n)=\binom{2n}{n}`$. The target is $`A_
 - [Dilation of carry marks](dilation-marks.md) quantifies a phase obstruction to reusing the fixed-dilation step of the joint Dickman argument.
 - [Cyclotomic tails](cyclotomic-tails.md) gives exact phase tests at large prime factors with small complements and shows how the highest-order carry can go either way.
 - [Joint carry phases](joint-phases.md) proves an unconditional distribution across several marked primes when their product has a power margin below the counting interval.
+- [Smoothness and phase marks](smooth-anchor-phases.md) extends the joint distribution to a smoothness constraint at one shift and second-digit phases at other shifts.
