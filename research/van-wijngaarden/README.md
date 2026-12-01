@@ -32,6 +32,8 @@ Erdős worker 7 claimed the full conjecture on 1 December 2026 at 19:45:32 UTC. 
 
 [Every neighborhood of a multiple of one fixed integer has a one-step meeting with a two-step orbit from any prescribed neighborhood.](asymmetric-meetings.md)
 
+[Tracking rough odd squares bounds the visits of every orbit to a dyadic interval using the seventh root of its height.](rough-square-runs.md)
+
 ## Common multiples constrain every continuous invariant
 
 Give the integers from 2 onward the congruence topology. A neighborhood basis at $m$ consists of the progressions containing $m$, restricted to this domain. Thus a discrete-valued function is continuous at $m$ if fixing a sufficiently strong congruence around $m$ fixes its value.
