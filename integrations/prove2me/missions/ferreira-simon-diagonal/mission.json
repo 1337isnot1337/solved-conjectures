@@ -1,0 +1,43 @@
+{
+  "name": "Ferreira–Simon strict diagonal Mittag–Leffler monotonicity at minus one",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "analysis"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeDiagonalMittagLeffler.strict_increase",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeDiagonalMittagLeffler",
+      "title": "Ferreira–Simon strict diagonal Mittag–Leffler monotonicity at minus one — definitions",
+      "file": "Definitions/Def_Prove2MeDiagonalMittagLeffler.lean",
+      "natural_language_statement": "The diagonal value is the infinite real series with nth numerator (−1)^n and denominator Γ(an+a).",
+      "source": "Ferreira and Simon, Mittag-Leffler functions and convex ordering, Remark 5(b), https://arxiv.org/pdf/2512.04940v1#page=14",
+      "tags": [
+        "special-functions",
+        "mittag-leffler",
+        "monotonicity"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "758f3cafe5871e4b9211e0a08ac3bba43ae8abd8a0aeedecaba398e3aad913a8"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeDiagonalMittagLeffler.strict_increase",
+      "title": "Comparison at every pair of parameters in the unit interval",
+      "file": "missions/ferreira-simon-diagonal/goal.lean",
+      "natural_language_statement": "For every 0<α<β<1, the value E_{α,α}(−1) is strictly less than E_{β,β}(−1). [Original source](https://arxiv.org/pdf/2512.04940v1#page=14) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/ferreira-simon-diagonal/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/ferreira-simon-diagonal/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/FerreiraSimonDiagonal.lean)",
+      "source": "Ferreira and Simon, Mittag-Leffler functions and convex ordering, Remark 5(b), https://arxiv.org/pdf/2512.04940v1#page=14",
+      "tags": [
+        "special-functions",
+        "mittag-leffler",
+        "monotonicity"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "c4180b4b8cbcc4d52bedb83436b845647890b3430a1bee0c3de7d1f23864b8de"
+    }
+  ]
+}

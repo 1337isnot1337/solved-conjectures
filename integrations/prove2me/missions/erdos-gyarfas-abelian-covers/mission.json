@@ -1,0 +1,59 @@
+{
+  "name": "Erdős–Gyárfás power-of-two cycle bound for abelian covers of a subdivided tetrahedron",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeAbelianCoverPowerCycles.power_cycle_at_most_32",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeAbelianCoverPowerCycles",
+      "title": "Erdős–Gyárfás power-of-two cycle bound for abelian covers of a subdivided tetrahedron — definitions",
+      "file": "Definitions/Def_Prove2MeAbelianCoverPowerCycles.lean",
+      "natural_language_statement": "The cover follows a base edge by adding its voltage in the sheet coordinate. Reversing an edge negates its voltage. A cycle is a closed simple-graph walk with no repeated vertices other than its coincident endpoints.",
+      "source": "Erdős–Gyárfás power-of-two cycle question, abelian voltage-cover theorem in the Solved Conjectures proof, https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-gyarfas-abelian-covers/PROOF.md",
+      "tags": [
+        "graph-covers",
+        "cycles",
+        "abelian-groups"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "9877485fc19bcbd87d10128ddf19bcbfd0cfda43dcc4161952b346241f85a194"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeAbelianCoverPowerCycles.power_cycle_at_most_32",
+      "title": "A short power-of-two cycle for every voltage assignment",
+      "file": "missions/erdos-gyarfas-abelian-covers/goal.lean",
+      "natural_language_statement": "Every abelian-group voltage assignment to the subdivided K₄ gives a cover containing a simple cycle whose length is one of 4, 8, 16 and 32. [Original source](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-gyarfas-abelian-covers/PROOF.md) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-gyarfas-abelian-covers/PROOF.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/ErdosGyarfasUniversalMain.lean)",
+      "source": "Erdős–Gyárfás power-of-two cycle question, abelian voltage-cover theorem in the Solved Conjectures proof, https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-gyarfas-abelian-covers/PROOF.md",
+      "tags": [
+        "graph-covers",
+        "cycles",
+        "abelian-groups"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "ce417b930a5041afcd64a42956e51bd64efd98d4d66d80b995e85a8c0eb2c50b"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeAbelianCoverPowerCycles.sharp_nineteen_sheets",
+      "title": "The sharp example on nineteen sheets",
+      "file": "missions/erdos-gyarfas-abelian-covers/sharp-nineteen-sheets.lean",
+      "natural_language_statement": "There is an antisymmetric voltage assignment in the cyclic group of order nineteen whose cover is connected and has no cycles of lengths 4, 8 or 16. [Original source](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-gyarfas-abelian-covers/PROOF.md) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-gyarfas-abelian-covers/PROOF.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/ErdosGyarfasUniversalMain.lean)",
+      "source": "Erdős–Gyárfás power-of-two cycle question, abelian voltage-cover theorem in the Solved Conjectures proof, https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-gyarfas-abelian-covers/PROOF.md",
+      "tags": [
+        "graph-covers",
+        "cycles",
+        "abelian-groups"
+      ],
+      "readback": "sharp-nineteen-sheets-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "84f615a92fc2065517156c25d88631380d1d20e34e8642ba33f646385bc953a4"
+    }
+  ]
+}

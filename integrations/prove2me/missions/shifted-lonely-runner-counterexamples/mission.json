@@ -1,0 +1,43 @@
+{
+  "name": "Exact shifted Lonely Runner counterexamples for every size 18 through 57",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeShiftedRunnerCertificates.uniform_margin_each_size",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeShiftedRunnerCertificates",
+      "title": "Exact shifted Lonely Runner counterexamples for every size 18 through 57 — definitions",
+      "file": "Definitions/Def_Prove2MeShiftedRunnerCertificates.lean",
+      "natural_language_statement": "Distance to the nearest integer is the smaller of the fractional part and one minus the fractional part. Time ranges over all real numbers.",
+      "source": "Zhang, Tight instances of the Lonely Runner Conjecture, Appendix A and its reference [5, Conjecture 1], https://arxiv.org/abs/2608.13599",
+      "tags": [
+        "lonely-runner",
+        "rational-certificates",
+        "modular-distances"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "ace7afaca3cc4820c89d7b44310476cd119ce0e222867a5f4ab9fa35a26ff8b4"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeShiftedRunnerCertificates.uniform_margin_each_size",
+      "title": "Exact quantified certificate scope for forty sizes",
+      "file": "missions/shifted-lonely-runner-counterexamples/goal.lean",
+      "natural_language_statement": "For every integer n from 18 through 57 there exist n distinct positive integer speeds and n rational shifts in [0,1), with a uniform strict margin below 1/(n+1). At every real t at least one shifted runner has distance to an integer at most this margin. [Original source](https://arxiv.org/abs/2608.13599) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/shifted-lonely-runner-counterexamples/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/shifted-lonely-runner-counterexamples/REVIEW.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/shifted-lonely-runner-counterexamples/FORMALIZATION.md)",
+      "source": "Zhang, Tight instances of the Lonely Runner Conjecture, Appendix A and its reference [5, Conjecture 1], https://arxiv.org/abs/2608.13599",
+      "tags": [
+        "lonely-runner",
+        "rational-certificates",
+        "modular-distances"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "7d23c81a032c3b870a643082c37bb5ec17396d5dda59748c5dead0079f08be7a"
+    }
+  ]
+}

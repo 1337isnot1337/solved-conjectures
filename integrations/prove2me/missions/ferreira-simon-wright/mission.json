@@ -1,0 +1,43 @@
+{
+  "name": "Ferreira–Simon Wright log-concavity counterexamples at boundary and interior parameters",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "analysis"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeWrightLogConcavityCounterfamily.boundary_and_interior",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeWrightLogConcavityCounterfamily",
+      "title": "Ferreira–Simon Wright log-concavity counterexamples at boundary and interior parameters — definitions",
+      "file": "Definitions/Def_Prove2MeWrightLogConcavityCounterfamily.lean",
+      "natural_language_statement": "The Wright density and threshold use the reciprocal gamma function, with value zero at its poles under the real gamma convention. The symmetric midpoint test uses two positive points around one half.",
+      "source": "Ferreira and Simon, On the log-concavity of the Wright function, §6.4, first implication, https://arxiv.org/pdf/2212.07974v2",
+      "tags": [
+        "special-functions",
+        "log-concavity",
+        "wright-functions"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "f3a040843f8d39020997787c96fb69f4d3041714d589b584d4cae9f72ca9944f"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeWrightLogConcavityCounterfamily.boundary_and_interior",
+      "title": "Strict midpoint failures for both full small-parameter families",
+      "file": "missions/ferreira-simon-wright/goal.lean",
+      "natural_language_statement": "For all sufficiently small t>0, the densities with parameters (1−t,0) and (1−3t,t) both have a strict midpoint log-concavity violation about x=1/2. The interior pair satisfies the positive gamma expression associated with the threshold criterion. [Original source](https://arxiv.org/pdf/2212.07974v2) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/ferreira-simon-wright/PROOF.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/FerreiraSimonWright.lean)",
+      "source": "Ferreira and Simon, On the log-concavity of the Wright function, §6.4, first implication, https://arxiv.org/pdf/2212.07974v2",
+      "tags": [
+        "special-functions",
+        "log-concavity",
+        "wright-functions"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "d8756178c81658204fb8d7c743c917124f84e51744791f99a2340ca9e4869920"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+For each stated size there are distinct positive integer speeds and rational shifts whose simultaneous separation is strictly below the conjectured threshold for every real time.
+
+Zhang recorded the shifted conjecture and its earlier formulation. Xavier Callens published earlier exact certificates for sizes 18 through 38. The Solved Conjectures proof certifies all forty sizes and supplies sizes 39 through 57 in its documented comparison.
+
+[Original source](https://arxiv.org/abs/2608.13599) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/shifted-lonely-runner-counterexamples/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/shifted-lonely-runner-counterexamples/REVIEW.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/shifted-lonely-runner-counterexamples/FORMALIZATION.md)

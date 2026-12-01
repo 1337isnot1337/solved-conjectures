@@ -460,6 +460,20 @@
       "deferred_reason": "The headline statement concerns consistency and forcing over a formal theory. A direct compatibility payload needs a representation of the theory, sentence and model or proof translations. An ordinary combinatorial theorem inside one specified model would capture only one part."
     },
     {
+      "id": "erdos-gyarfas-abelian-covers",
+      "title": "Erdős–Gyárfás power-of-two cycle bound for abelian covers of a subdivided tetrahedron",
+      "status": "lean_complete",
+      "source": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-gyarfas-abelian-covers/PROOF.md",
+      "scope": "Every abelian-group voltage assignment to the subdivided K₄ gives a cover containing a simple cycle whose length is one of 4, 8, 16 and 32.",
+      "difficulty": "advanced",
+      "mission": "erdos-gyarfas-abelian-covers",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-gyarfas-abelian-covers/PROOF.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/ErdosGyarfasUniversalMain.lean",
+      "catalogue": [
+        "erdos-gyarfas-abelian-covers"
+      ]
+    },
+    {
       "id": "erdos-gyarfas-point-degree-spectrum",
       "title": "Erdős–Gyárfás’s linear deficit in the point-degree spectrum",
       "status": "lean_complete",
@@ -597,6 +611,21 @@
       ]
     },
     {
+      "id": "ferreira-simon-diagonal",
+      "title": "Ferreira–Simon strict diagonal Mittag–Leffler monotonicity at minus one",
+      "status": "written_lean_incomplete",
+      "source": "https://arxiv.org/pdf/2512.04940v1#page=14",
+      "scope": "For every 0<α<β<1, the value E_{α,α}(−1) is strictly less than E_{β,β}(−1).",
+      "difficulty": "advanced",
+      "mission": "ferreira-simon-diagonal",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/ferreira-simon-diagonal/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/ferreira-simon-diagonal/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/FerreiraSimonDiagonal.lean",
+      "catalogue": [
+        "ferreira-simon-diagonal"
+      ]
+    },
+    {
       "id": "ferreira-simon-stochastic",
       "title": "Ferreira–Simon stochastic monotonicity for normalized Mittag–Leffler laws",
       "status": "written_unformalized",
@@ -608,6 +637,20 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/ferreira-simon-stochastic/SOURCES.md",
       "catalogue": [
         "ferreira-simon-stochastic"
+      ]
+    },
+    {
+      "id": "ferreira-simon-wright",
+      "title": "Ferreira–Simon Wright log-concavity counterexamples at boundary and interior parameters",
+      "status": "written_lean_incomplete",
+      "source": "https://arxiv.org/pdf/2212.07974v2",
+      "scope": "For all sufficiently small t>0, the densities with parameters (1−t,0) and (1−3t,t) both have a strict midpoint log-concavity violation about x=1/2. The interior pair satisfies the positive gamma expression associated with the threshold criterion.",
+      "difficulty": "advanced",
+      "mission": "ferreira-simon-wright",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/ferreira-simon-wright/PROOF.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/FerreiraSimonWright.lean",
+      "catalogue": [
+        "ferreira-simon-wright"
       ]
     },
     {
@@ -902,6 +945,20 @@
       ]
     },
     {
+      "id": "kvz-gamma-quotient",
+      "title": "Karp–Vishnyakova–Zhang’s all-order gamma-quotient determinant signs",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/html/2408.01755v2",
+      "scope": "For every positive real shift δ, every r≥1 and every increasing real grid xᵢ,yⱼ with xᵢ+yⱼ>0, the determinant of Γ(xᵢ+yⱼ+δ)/Γ(xᵢ+yⱼ) has exactly the sign of (−1)^(r(r−1)/2) times the product of the falling factorials δ^(underlined j) for 0≤j<r.",
+      "difficulty": "advanced",
+      "mission": "kvz-gamma-quotient",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/kvz-gamma-quotient/PROOF.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/KVZGamma.lean",
+      "catalogue": [
+        "kvz-gamma-quotient"
+      ]
+    },
+    {
       "id": "langi-wang-convex-tiling",
       "title": "Lángi–Wang lower and upper circular side averages for convex tilings",
       "status": "written_unformalized",
@@ -913,6 +970,35 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/langi-wang-convex-tiling/REVIEW.md",
       "catalogue": [
         "langi-wang-convex-tiling"
+      ]
+    },
+    {
+      "id": "lonely-runner-two-insertions",
+      "title": "Two unrestricted positive integer speed insertions on a short time interval",
+      "status": "lean_complete",
+      "source": "https://zenodo.org/records/8275490",
+      "scope": "For every p≥3 and every two positive integer speeds b,c there is t in [1/(p+2),1/p] at which both bt and ct have distance at least 1/(p+2) to the nearest integer.",
+      "difficulty": "intermediate",
+      "mission": "lonely-runner-two-insertions",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/lonely-runner-two-insertions/PROOF.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/LonelinessTwoInsertions.lean",
+      "catalogue": [
+        "lonely-runner-two-insertions"
+      ]
+    },
+    {
+      "id": "lopez-pouso-segura-bessel",
+      "title": "López Pouso–Segura’s three Bessel weight-sequence conjectures",
+      "status": "written_lean_incomplete",
+      "source": "https://doi.org/10.1186/s13660-025-03283-w",
+      "scope": "Starting at i=0, Cᵢ is positive, strictly increasing, and converges to π²/12.",
+      "difficulty": "advanced",
+      "mission": "lopez-pouso-segura-bessel",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/lopez-pouso-segura-bessel/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/lopez-pouso-segura-bessel/ROOT_REVIEW.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/lopez-pouso-segura-bessel/README.md",
+      "catalogue": [
+        "lopez-pouso-segura-bessel"
       ]
     },
     {
@@ -1187,6 +1273,21 @@
       "catalogue": [
         "separable-derangements-asymptotic",
         "separable-derangements-limit"
+      ]
+    },
+    {
+      "id": "shifted-lonely-runner-counterexamples",
+      "title": "Exact shifted Lonely Runner counterexamples for every size 18 through 57",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/abs/2608.13599",
+      "scope": "For every integer n from 18 through 57 there exist n distinct positive integer speeds and n rational shifts in [0,1), with a uniform strict margin below 1/(n+1). At every real t at least one shifted runner has distance to an integer at most this margin.",
+      "difficulty": "intermediate",
+      "mission": "shifted-lonely-runner-counterexamples",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/shifted-lonely-runner-counterexamples/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/shifted-lonely-runner-counterexamples/REVIEW.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/shifted-lonely-runner-counterexamples/FORMALIZATION.md",
+      "catalogue": [
+        "shifted-lonely-runner-counterexamples"
       ]
     },
     {

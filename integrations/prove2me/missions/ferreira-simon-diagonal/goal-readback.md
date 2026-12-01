@@ -1,0 +1,1 @@
+Let a and b be real numbers with 0 < a < b < 1. For a real parameter t, define D(t) to be the real infinite sum over all natural n starting at zero of (−1)ⁿ/Γ(tn + t), where Γ is the real gamma function and n is viewed as a real in its argument. The assertion is D(a) < D(b). Both choices of parameter give strictly positive gamma arguments in every summand.

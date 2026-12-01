@@ -1,0 +1,1 @@
+For any real x, let f = x − ⌊x⌋, where ⌊x⌋ is the greatest integer at most x. The phase distance D(x) is min(f, 1 − f), the distance from x to the nearest integer. This applies also for negative x, and gives 0 at integer x.
