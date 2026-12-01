@@ -12,3 +12,5 @@ Given a finite nonempty set of nonnegative integers containing no nonconstant th
 or that $`a_j=\Theta(j^2/\log j)`$. [Erdős #271](https://www.erdosproblems.com/271) asks about every two-element seed $`\{0,n\}`$. The [1978 memorandum](https://math.mit.edu/~rstan/papers/od.pdf) treats these seeds. The general finite-seed dichotomy is written explicitly in [Moy and Rolnick, Conjecture 1.2](https://arxiv.org/abs/1502.06013).
 
 [Exact residue blocks](blocks.md) proves Type 1 growth for a sequence that has a fixed residue pattern in every occupied block at a single sufficiently large scale. The set of occupied blocks is arbitrary in the hypothesis. The unresolved step is to control sequences that use several patterns at every large scale. The [prior-art audit](prior-art.md) gives the scope of earlier results.
+
+[Finite recognition](finite-recognition.md) gives a condition on four consecutive initial blocks that forces the entire sequence to be modular, with no prescribed block cardinality.
