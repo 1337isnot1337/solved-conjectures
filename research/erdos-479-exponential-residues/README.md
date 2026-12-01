@@ -5,3 +5,5 @@ For every integer $`k\ne 1`$, are there infinitely many positive integers $`n`$ 
 **Research only.** Write $`A(k)`$ for the set of positive solutions. All remaining residues have an odd prime divisor of $`k`$. In particular $`2`$ and $`|k|`$ are multiplicatively independent for those residues. The [prior-art receipt](prior-art.md) credits the known dependent cases. The [local obstruction](affine-obstruction.md) rules out a class of parametric constructions in the independent case. Infinitude remains open.
 
 The [common-order estimate](common-orders.md) applies Corvaja and Zannier’s gcd theorem to show that any exponentially large divisor of the odd part has order of two growing faster than the square of the input exponent.
+
+The [prime-cofactor extension theorem](prime-cofactor.md) constructs infinitely branching chains of squarefree moduli. At each depth, only the congruence at the final prime cofactor remains to complete a solution. The theorem applies to every outstanding residue.
