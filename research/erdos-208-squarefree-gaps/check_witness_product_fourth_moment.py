@@ -38,7 +38,7 @@ def check_intervals() -> tuple[int, int]:
             count = sum(length <= radius**2 for length in lengths.values())
             assert count <= 16 * radius**2
             vectors_checked += 1
-        for width in (p, 2 * p, min(p * p - 1, 4 * p + 1)):
+        for width in (1, p // 2, p - 1, p, 2 * p, min(p * p - 1, 4 * p + 1)):
             for start in (-width // 3, 0, 13, modulus - width // 2):
                 units = [x % modulus for x in range(start, start + width) if x % p]
                 inverses = [pow(x, -1, modulus) for x in units]
@@ -47,6 +47,8 @@ def check_intervals() -> tuple[int, int]:
                 assert sum(ratios.values()) == len(units)**2
                 energy = sum(count**2 for count in ratios.values())
                 assert energy == sum(count**2 for count in products.values())
+                if width <= p:
+                    assert energy <= 32 * width**2 * p.bit_length()
                 scaled_variance = sum(
                     (order * ratios[multiplier] - len(units)**2)**2
                     for multiplier in lengths
