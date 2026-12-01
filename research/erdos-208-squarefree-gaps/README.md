@@ -13,8 +13,8 @@ This is equation (21) on p. 107 of [Erdős's 1951 paper](https://users.renyi.hu/
 - [Prior-art and coordination audit](prior-art.md)
 - [Difference of CRT residues](crt-difference-colouring.md). A colouring obstruction to forcing an early representative by a close pair. The conjecture remains open.
 - [Polynomial square factors](polynomial-square-factors.md). Rational critical points force a height bound on a class of polynomial gap constructions.
-- [Higher-degree triple determinant bound](higher-degree-triple-determinant.md). The finite-range upper count has exponent floor $`1-a_*`$, where $`a_*=(25+4\sqrt{10})/93`$.
-- [Relative finite-range density](finite-range-density.md). The density expansion transfers with relative error when $`(6/\pi^2)c<a_*`$. Includes exact gaps, shorter subintervals, and a conditional extension under abc.
+- [Two determinants for triple factors](quadratic-triple-factors.md). The finite-range upper count has exponent floor $11891/20000$.
+- [Relative finite-range density](finite-range-density.md). The density expansion transfers with relative error when $`(6/\pi^2)c<8109/20000`$. Includes exact gaps, shorter subintervals, and a conditional extension under abc.
 - [Relative densities within small-prime phases](phase-density.md). Witness assignments are usually unique. This gives extension probabilities and a Gaussian approximation for the modulus cutoff in the arithmetic lower bound.
 - [Higher-order density expansion](density-expansion.md). A uniform small-square count gives the next terms in the log density and the first-moment prediction for the length.
 - [Small witness products](witness-product-tail.md). A lower-tail rate extends the arithmetic lower count to the smallest possible second-order modulus threshold.

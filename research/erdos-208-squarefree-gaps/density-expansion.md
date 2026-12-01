@@ -77,7 +77,7 @@ Substitution gives
 +O\!\left(\frac{m(\log\ell)^2}{\ell^2}\right).
 ```
 
-Putting $m=\lfloor\alpha H\rfloor$ proves the expansion. The [relative arithmetic theorem](finite-range-density.md) transfers it to the log of the actual finite count after adding $\log X$, when $H\sim c\log X/\log\log X$ and $\alpha c<(25+4\sqrt{10})/93$.
+Putting $m=\lfloor\alpha H\rfloor$ proves the expansion. The [relative arithmetic theorem](finite-range-density.md) transfers it to the log of the actual finite count after adding $\log X$, when $H\sim c\log X/\log\log X$ and $\alpha c<8109/20000$.
 
 ## First-moment prediction for the length
 
