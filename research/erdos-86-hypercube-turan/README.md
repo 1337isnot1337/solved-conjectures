@@ -30,5 +30,6 @@ Let $Q_n$ be the graph on $`\{0,1\}^n`$ with edges between bit strings differing
 - [A bound for three consecutive edge ranks](three-edge-rank-band.md)
 - [Rank-dependent selectors on a linear syndrome](rank-dependent-syndromes.md)
 - [Rank-dependent polynomial selectors on adjacent layers](polynomials-on-adjacent-ranks.md)
+- [A rational upper certificate for three edge ranks](three-rank-edge-moments.md)
 
 The current bounds exclude several families of lifts, including bit-ordered selectors that approximately use a linear state space with at most a linear number of states. The three-layer construction gives a fixed density excess only within its band. The nearest-center construction works across the whole cube, but independent random centers with exactly-two-tie modifications have capacity below one half. The full conjecture remains open. The next construction question is whether correlated center sets or larger ties can avoid that deficit.
