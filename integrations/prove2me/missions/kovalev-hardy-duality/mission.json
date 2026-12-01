@@ -1,0 +1,43 @@
+{
+  "name": "Uniform diagonal counterexamples to Kovalev’s spherical Hardy-norm lower bound",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "analysis"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeKovalevHardyDuality.uniform_diagonal_violation",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeKovalevHardyDuality",
+      "title": "Uniform diagonal counterexamples to Kovalev’s spherical Hardy-norm lower bound — definitions",
+      "file": "Definitions/Def_Prove2MeKovalevHardyDuality.lean",
+      "natural_language_statement": "The standard Gaussian vector has independent unit-variance coordinates. Normalizing by its Euclidean length gives the spherical direction. The trace pairing is the sum of entrywise matrix products divided by the dimension.",
+      "source": "Leonid V. Kovalev, Hardy-type norms of matrices, Conjecture 6.1, printed page 9, https://arxiv.org/abs/2607.17373",
+      "tags": [
+        "hardy-norms",
+        "gaussian-integrals",
+        "matrix-norms"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "9f7b79b56618e0cf002d6e29915aa695b6e05176cbfcb623eb8ccad805af034b"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeKovalevHardyDuality.uniform_diagonal_violation",
+      "title": "A strict lower-bound violation at every sufficiently large order",
+      "file": "missions/kovalev-hardy-duality/goal.lean",
+      "natural_language_statement": "For every n≥500001 there is a diagonal matrix with strictly positive diagonal entries for which the normalized-trace dual of its spherical H¹ norm is strictly smaller than the stated constant times its spherical H⁴ norm. [Original source](https://arxiv.org/abs/2607.17373) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/kovalev-hardy-duality/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/kovalev-hardy-duality/ROOT_REVIEW.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/kovalev-hardy-duality/FORMALIZATION.md)",
+      "source": "Leonid V. Kovalev, Hardy-type norms of matrices, Conjecture 6.1, printed page 9, https://arxiv.org/abs/2607.17373",
+      "tags": [
+        "hardy-norms",
+        "gaussian-integrals",
+        "matrix-norms"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "af86e341f408df3e31936e960bd73d288a8a8dc2da99c7faa522ca387c01bc54"
+    }
+  ]
+}

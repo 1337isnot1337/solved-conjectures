@@ -1,0 +1,65 @@
+{
+  "name": "The mixed ordinal order spectrum for chromatic incompactness",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdosHajnalMixedOrdinalChromatic.mixed_orders",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdosHajnalMixedOrdinalChromatic",
+      "title": "The mixed ordinal order spectrum for chromatic incompactness — definitions",
+      "file": "Definitions/Def_Prove2MeErdosHajnalMixedOrdinalChromatic.lean",
+      "natural_language_statement": "Use the well-order of the canonical type of an ordinal. A coloring maps vertices properly into a type of the specified cardinality. Exact global colorability excludes every smaller cardinal. An ordinal witness colors all induced subgraphs of smaller inherited order type, while a cardinal-local witness tests smaller cardinalities. All powers and products in the conclusion are ordinal operations.",
+      "source": "Erdős–Hajnal, Erdős Problem 919, later conditional mixed-order classification, https://users.renyi.hu/~p_erdos/1969-13.pdf#page=3",
+      "tags": [
+        "ordinal-graphs",
+        "chromatic-numbers",
+        "order-types",
+        "incompactness",
+        "erdos-problems"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "2d34bd0965a4ba414ae2e7246a534b9d1014121b7eb195afa6f8b4590a2f2962"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosHajnalMixedOrdinalChromatic.mixed_orders",
+      "title": "Two successive cardinals and the exact mixed ordinal powers",
+      "file": "missions/erdos-hajnal-ordinal-square-chromatic/goal.lean",
+      "natural_language_statement": "For any infinite μ, let λ be its successor cardinal and κ the successor of λ. On any ordinal τ of cardinality κ, a witness of global chromatic number λ exists exactly if a cardinal-local witness on κ exists and τ=κ^d·λ^e as an ordinal for positive d and nonnegative e. [Original source](https://users.renyi.hu/~p_erdos/1969-13.pdf#page=3) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-hajnal-ordinal-square-chromatic/MIXED-ORDER-SPECTRUM.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-hajnal-ordinal-square-chromatic/MIXED-ORDER-REVIEW.md)",
+      "source": "Erdős–Hajnal, Erdős Problem 919, later conditional mixed-order classification, https://users.renyi.hu/~p_erdos/1969-13.pdf#page=3",
+      "tags": [
+        "ordinal-graphs",
+        "chromatic-numbers",
+        "order-types",
+        "incompactness",
+        "erdos-problems"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "c81e0d84c45ffc1c4fda0ba77c1528ca1acea71c524ff21845f463cbdf42cdd6"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosHajnalMixedOrdinalChromatic.pure_powers",
+      "title": "At regular κ only positive finite powers occur",
+      "file": "missions/erdos-hajnal-ordinal-square-chromatic/pure-powers.lean",
+      "natural_language_statement": "For any regular uncountable cardinal κ and infinite μ<κ, an ordinal τ of size κ has a witness of global chromatic number κ exactly if there is a cardinal-local witness on κ and τ is a positive finite ordinal power of κ. [Original source](https://users.renyi.hu/~p_erdos/1969-13.pdf#page=3) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-hajnal-ordinal-square-chromatic/MIXED-ORDER-SPECTRUM.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-hajnal-ordinal-square-chromatic/MIXED-ORDER-REVIEW.md)",
+      "source": "Erdős–Hajnal, Erdős Problem 919, later conditional mixed-order classification, https://users.renyi.hu/~p_erdos/1969-13.pdf#page=3",
+      "tags": [
+        "ordinal-graphs",
+        "chromatic-numbers",
+        "order-types",
+        "incompactness",
+        "erdos-problems"
+      ],
+      "readback": "pure-powers-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "81ff898dba572b562cce97cf7f821588efd17485ad5bf4985474b3f59831ae55"
+    }
+  ]
+}

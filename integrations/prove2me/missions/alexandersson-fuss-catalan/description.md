@@ -1,0 +1,5 @@
+Count Fuss–Dyck words with a fixed number of adjacent NE patterns by the number of NNE patterns. The later refinement gives the exact number and simplicity of the negative zeros, including the constant boundary.
+
+Per Alexandersson posed the question. Ryan Halper’s earlier proof establishes the all-parameter formula, scalar reduction, and real-rootedness (https://github.com/PerAlexandersson/symmetricfunctions.com/commit/3d056f2a6f5e68d69ca614a7a310e4dbc1d6d96f). The Solved Conjectures later derivation records the simple-root count and Lean proof.
+
+[Original source](https://www.symmetricfunctions.com/realRootedOpenProblems.htm) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/alexandersson-fuss-catalan/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/alexandersson-fuss-catalan/NOVELTY.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/FussRoots.lean)

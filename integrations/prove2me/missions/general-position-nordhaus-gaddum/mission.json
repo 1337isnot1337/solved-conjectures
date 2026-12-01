@@ -1,0 +1,59 @@
+{
+  "name": "Independent general-position Nordhaus–Gaddum bounds",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeIndependentGeneralPosition.sum_and_product",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeIndependentGeneralPosition",
+      "title": "Independent general-position Nordhaus–Gaddum bounds — definitions",
+      "file": "Definitions/Def_Prove2MeIndependentGeneralPosition.lean",
+      "natural_language_statement": "Both colorings are proper. The second additionally forbids a same-color triple along a shortest path. Reachability keeps disconnected pairs out of the shortest-path test.",
+      "source": "Chandran, Di Stefano, Haritha, Thomas and Tuite, Conjecture 9.3, https://arxiv.org/html/2408.13494v2#S9",
+      "tags": [
+        "colorings",
+        "general-position",
+        "graph-complements"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "7ef836fc647d98468bb01a9c6b3c95ceeb0138964f578cc496c25ceaa81b4846"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeIndependentGeneralPosition.sum_and_product",
+      "title": "Both independent general-position inequalities",
+      "file": "missions/general-position-nordhaus-gaddum/goal.lean",
+      "natural_language_statement": "For every finite simple graph G of order n, the independent general-position chromatic numbers of G and its simple complement have sum at most n+1 and product at most ((n+1)/2)². [Original source](https://arxiv.org/html/2408.13494v2#S9) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/general-position-nordhaus-gaddum/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/general-position-nordhaus-gaddum/AUDIT.md)",
+      "source": "Chandran, Di Stefano, Haritha, Thomas and Tuite, Conjecture 9.3, https://arxiv.org/html/2408.13494v2#S9",
+      "tags": [
+        "colorings",
+        "general-position",
+        "graph-complements"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "3a61f5be0dfd3698e03dbe49a84cb286791f215aae56e7226cdafb0c7b1f00b3"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeIndependentGeneralPosition.mixed_color_bound",
+      "title": "Mixed bound with ordinary complement chromatic number",
+      "file": "missions/general-position-nordhaus-gaddum/mixed-color-bound.lean",
+      "natural_language_statement": "The independent general-position chromatic number of G plus the ordinary chromatic number of its complement is at most n+1. [Original source](https://arxiv.org/html/2408.13494v2#S9) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/general-position-nordhaus-gaddum/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/general-position-nordhaus-gaddum/AUDIT.md)",
+      "source": "Chandran, Di Stefano, Haritha, Thomas and Tuite, Conjecture 9.3, https://arxiv.org/html/2408.13494v2#S9",
+      "tags": [
+        "colorings",
+        "general-position",
+        "graph-complements"
+      ],
+      "readback": "mixed-color-bound-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "6b7cb2e0f0f2a98b91767a646bec41da5a49982050a3b09feb8639f751e917ab"
+    }
+  ]
+}

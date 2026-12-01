@@ -1,0 +1,5 @@
+The written result treats every suffix permutation. On the explicit Ferrers board, the empty descent-top fiber differs by one. Its complementary full ascent-bottom fiber has the same discrepancy. The existing Lean proof refutes both conjectures using the length-one suffix.
+
+Alexander Burstein posed the conjectures and specified the board separation rules. The Solved Conjectures proof supplies the uniform family of counterexamples.
+
+[Original source](https://arxiv.org/html/2306.08065v6#S4) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/burstein-descent-top-shape-wilf/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/burstein-descent-top-shape-wilf/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/burstein-descent-top-shape-wilf/FORMALIZATION.md)

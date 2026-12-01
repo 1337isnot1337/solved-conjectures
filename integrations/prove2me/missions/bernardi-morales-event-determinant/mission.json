@@ -1,0 +1,43 @@
+{
+  "name": "Bernardi–Morales cyclic event determinant factorization",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeCyclicEventDeterminant.event_factorization",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeCyclicEventDeterminant",
+      "title": "Bernardi–Morales cyclic event determinant factorization — definitions",
+      "file": "Definitions/Def_Prove2MeCyclicEventDeterminant.lean",
+      "natural_language_statement": "The cyclic interval is open at its first endpoint and closed at its second. It is empty for equal endpoints. Ordinary, modified and root rows use I, the preceding-row version of J, and all ones respectively. The left sum includes full subsets.",
+      "source": "Bernardi and Morales, Some probabilistic trees with algebraic roots, Conjecture 28, https://doi.org/10.37236/4954",
+      "tags": [
+        "enumeration",
+        "determinants",
+        "cyclic-processes"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "913660a04e20ef44f172f9c5a868f33a1ec927a68b7fe6e425354e03f9fdc7f4"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeCyclicEventDeterminant.event_factorization",
+      "title": "All rows, surjections and subset tuples in Conjecture 28",
+      "file": "missions/bernardi-morales-event-determinant/goal.lean",
+      "natural_language_statement": "For k≥2 and 1≤r<k, every surjection f from nonroot vertices to subset labels, every set D of modified nonroot rows, and all integer weights xᵢ, the weighted sum of the cyclic event determinants equals F(x)^(r−1) times the product of xᵢ over D times the product of 1+xᵢ over all other nonroot indices, with F(x)=∏(1+xᵢ)−∏xᵢ. [Original source](https://doi.org/10.37236/4954) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/bernardi-morales-delta/EVENT_PROOF.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/BernardiMorales.lean)",
+      "source": "Bernardi and Morales, Some probabilistic trees with algebraic roots, Conjecture 28, https://doi.org/10.37236/4954",
+      "tags": [
+        "enumeration",
+        "determinants",
+        "cyclic-processes"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "0aefb1f1848770eea43dc66164f6c6a582d40c02f9622d6d8ff42deb12f358de"
+    }
+  ]
+}

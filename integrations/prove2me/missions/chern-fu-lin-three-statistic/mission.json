@@ -1,0 +1,43 @@
+{
+  "name": "Chern–Fu–Lin left minima positions, right maxima and inverse descents",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeChernThreeStatisticEquidistribution.joint_fibres",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeChernThreeStatisticEquidistribution",
+      "title": "Chern–Fu–Lin left minima positions, right maxima and inverse descents — definitions",
+      "file": "Definitions/Def_Prove2MeChernThreeStatisticEquidistribution.lean",
+      "natural_language_statement": "Containment uses increasing positions and relative order. Left-to-right minima retain their actual positions, while right-to-left maxima and inverse descents are counted.",
+      "source": "Chern, Fu and Lin, Conjecture 6.1, https://arxiv.org/html/2209.12137#S6",
+      "tags": [
+        "permutation-patterns",
+        "equidistribution",
+        "enumeration"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "b3ff3f06553df7c6def6cef0ba70ce07ef8908bd1689c725536d9420fb487e0b"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeChernThreeStatisticEquidistribution.joint_fibres",
+      "title": "The full joint distribution at every length",
+      "file": "missions/chern-fu-lin-three-statistic/goal.lean",
+      "natural_language_statement": "For every length, set of positions, and two nonnegative counts, the number of permutations avoiding 2134, 42153 and 24153 with that set of left-to-right minimum positions, that number of right-to-left maxima and that number of inverse descents equals the corresponding number replacing forbidden 2134 by 3124. [Original source](https://arxiv.org/html/2209.12137#S6) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/chern-fu-lin-three-statistic/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/chern-fu-lin-three-statistic/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/ChernFuLinThreeStatistic.lean)",
+      "source": "Chern, Fu and Lin, Conjecture 6.1, https://arxiv.org/html/2209.12137#S6",
+      "tags": [
+        "permutation-patterns",
+        "equidistribution",
+        "enumeration"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "dc8eec1183504c4e9d2a87836e5b18967b843087418a9958be44a361bb4c54f8"
+    }
+  ]
+}

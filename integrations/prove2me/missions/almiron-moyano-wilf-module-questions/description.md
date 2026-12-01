@@ -1,0 +1,5 @@
+The sharp Wilf threshold for all normalized modules over a fixed numerical semigroup is its multiplicity. For each admissible fixed generator count the sharp uniform threshold across all semigroups of that multiplicity is also the multiplicity.
+
+Patricio Almirón and Julio José Moyano-Fernández posed the normalized-module questions. The written constructions and complete corresponding Lean work are recorded in Solved Conjectures.
+
+[Original source](https://arxiv.org/html/2012.01358v3#S4.SS2) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/almiron-moyano-wilf-module-questions/MODULE-THRESHOLDS.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/almiron-moyano-wilf-module-questions/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/almiron-moyano-wilf-module-questions/LEAN.md)

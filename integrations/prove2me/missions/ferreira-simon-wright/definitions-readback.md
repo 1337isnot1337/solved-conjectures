@@ -1,0 +1,5 @@
+For all real numbers a, b, and x, the quantity F(a,b,x) is Γ(a + b) times the unordered real sum over natural numbers n of (−x)ⁿ divided by n!·Γ(b − an), where Γ is the real Gamma function. A zero denominator gives a zero term by the real division convention, and the sum is assigned zero for a nonsummable family. The zeroth power is one even when x = 0, so at x = 0 the value is Γ(a + b)/Γ(b).
+
+For every pair of real numbers a and b, the threshold expression is (1/Γ(b − a))² − 1/(Γ(b)·Γ(b − 2a)), with Γ the real Gamma function. Each reciprocal uses real arithmetic, in which the reciprocal of zero is zero.
+
+For any real numbers a and b, write F(x) for Γ(a + b) times the unordered real sum, over natural numbers n, of (−x)ⁿ divided by n!·Γ(b − an), with Γ the real Gamma function. Division by zero gives zero, and a nonsummable family is assigned sum zero. The midpoint-failure condition holds exactly when there exists a real number h with 0 < h < 1/2 for which F(1/2)² < F(1/2 − h)·F(1/2 + h). Both bounds on h and the comparison of the products are strict.

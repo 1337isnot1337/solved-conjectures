@@ -1,0 +1,43 @@
+{
+  "name": "Bernardi–Morales fixed-map tree count for the cyclic delta process",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeCyclicDeltaTrees.fixed_map_count",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeCyclicDeltaTrees",
+      "title": "Bernardi–Morales fixed-map tree count for the cyclic delta process — definitions",
+      "file": "Definitions/Def_Prove2MeCyclicDeltaTrees.lean",
+      "natural_language_statement": "The vertex order is cyclic with the last vertex as root. Membership in S produces a self-loop. A vertex outside S moves to the next vertex outside S by a positive cyclic step, possibly itself after one turn.",
+      "source": "Bernardi and Morales, Some probabilistic trees with algebraic roots, Conjecture 27, https://doi.org/10.37236/4954",
+      "tags": [
+        "enumeration",
+        "trees",
+        "cyclic-processes"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "5655fa3da1860242a4270aa14244e6cc2df2999f9d9ec31b7e7bd02ddc6ae592"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeCyclicDeltaTrees.fixed_map_count",
+      "title": "Tree count for every fixed map and all admissible sizes",
+      "file": "missions/bernardi-morales-delta/goal.lean",
+      "natural_language_statement": "Let k≥2 and r≥1, and fix any map f from the nonroot vertices to the r subset labels. For every vector p of membership counts, the number of ordered r-tuples of proper subsets with counts p for which all cyclic delta orbits reach the root equals the number of proper-subset tuples with the same counts and length r−1. [Original source](https://doi.org/10.37236/4954) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/bernardi-morales-delta/PROOF.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/BernardiMorales.lean)",
+      "source": "Bernardi and Morales, Some probabilistic trees with algebraic roots, Conjecture 27, https://doi.org/10.37236/4954",
+      "tags": [
+        "enumeration",
+        "trees",
+        "cyclic-processes"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "ca4e42986d0fb5ffff43c209045dd0eb999c8efda7ecec4de854c609551cae43"
+    }
+  ]
+}

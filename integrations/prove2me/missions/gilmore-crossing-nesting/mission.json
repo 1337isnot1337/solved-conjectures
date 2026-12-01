@@ -1,0 +1,43 @@
+{
+  "name": "Gilmore’s crossing, nesting and alignment polynomial in the tree matrix",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeGilmoreWeightedMatchings.weighted_first_column",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeGilmoreWeightedMatchings",
+      "title": "Gilmore’s crossing, nesting and alignment polynomial in the tree matrix — definitions",
+      "file": "Definitions/Def_Prove2MeGilmoreWeightedMatchings.lean",
+      "natural_language_statement": "Each triangular factor begins after an identity block of size i+1. The fold multiplies factors from the left in increasing i. Perfect matchings are fixed-point-free involutions, with each pair of arcs counted once in start-index order.",
+      "source": "Gilmore, Trees, forests, and total positivity I, published Conjecture 6.16 and arXiv v2 Conjecture 6.11, https://arxiv.org/abs/2106.00656v2",
+      "tags": [
+        "perfect-matchings",
+        "polynomial-identities",
+        "enumeration"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "0c35deb783f16b910f221ec2eb0ffe6a801210cf244eb79992f9c396d53327e4"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeGilmoreWeightedMatchings.weighted_first_column",
+      "title": "First-column identity including alignment weights",
+      "file": "missions/gilmore-crossing-nesting/goal.lean",
+      "natural_language_statement": "For every n≥2, the entry in row n and column one of the leading block of the product Bₙ₋₁⋯B₀ at y=1 equals the weighted enumeration of perfect matchings of 2(n−1) ordered points, with a factor r for each crossing, s for each nesting and μ for each alignment. [Original source](https://arxiv.org/abs/2106.00656v2) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/gilmore-crossing-nesting/PROOF.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/GilmoreCrossingNesting.lean)",
+      "source": "Gilmore, Trees, forests, and total positivity I, published Conjecture 6.16 and arXiv v2 Conjecture 6.11, https://arxiv.org/abs/2106.00656v2",
+      "tags": [
+        "perfect-matchings",
+        "polynomial-identities",
+        "enumeration"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "3a1db2d0961b134f687de0792262608d89ca1d1a5cd0c8fcb51978aae7bf22fe"
+    }
+  ]
+}

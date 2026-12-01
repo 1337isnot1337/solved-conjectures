@@ -1,0 +1,45 @@
+{
+  "name": "Exact leading advantage and maximizers in the most unfair bet",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "probability"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeEkhadZeilbergerMostUnfairBet.leading_advantage",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeEkhadZeilbergerMostUnfairBet",
+      "title": "Exact leading advantage and maximizers in the most unfair bet — definitions",
+      "file": "Definitions/Def_Prove2MeEkhadZeilbergerMostUnfairBet.lean",
+      "natural_language_statement": "A word occurs at a start when every letter matches an actual text position. The count ranges over all starts and includes overlaps. The uniform probability divides the cardinality of texts where one count is larger by q^n. The score has the winning word first. A maximizing word differs from its constant opponent at exactly one endpoint.",
+      "source": "Shalosh B. Ekhad and Doron Zeilberger, original binary challenge and rankings, https://sites.math.rutgers.edu/~zeilberg/mamarim/mamarimhtml/litt.html",
+      "tags": [
+        "word-patterns",
+        "overlapping-occurrences",
+        "asymptotic-probability",
+        "equality-cases"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "97a42165dd180869f264231040687e3ec4cf33fcc99a117ec67b76bd684df186"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeEkhadZeilbergerMostUnfairBet.leading_advantage",
+      "title": "The leading win-probability gap and every maximizing ordered pair",
+      "file": "missions/ekhad-zeilberger-unfair-bet/goal.lean",
+      "natural_language_statement": "For q,k≥2 and each ordered pair A≠B, the gap P(A wins)−P(B wins), multiplied by √n, has a real limit at text length n→∞. Its upper bound is q^(k/2)/(2√π) times the sum of q^(-d) from d=1 through k−1. Equality holds exactly for the winning word with one endpoint mismatch against a constant losing word. [Original source](https://sites.math.rutgers.edu/~zeilberg/mamarim/mamarimhtml/litt.html) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/ekhad-zeilberger-unfair-bet/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/ekhad-zeilberger-unfair-bet/REVIEW.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/ekhad-zeilberger-unfair-bet/FORMALIZATION.md)",
+      "source": "Shalosh B. Ekhad and Doron Zeilberger, original binary challenge and rankings, https://sites.math.rutgers.edu/~zeilberg/mamarim/mamarimhtml/litt.html",
+      "tags": [
+        "word-patterns",
+        "overlapping-occurrences",
+        "asymptotic-probability",
+        "equality-cases"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "583a8ea853dfb5e5b9725c00d341ba2586a3f42500904eb8ec31f331d498d4c0"
+    }
+  ]
+}

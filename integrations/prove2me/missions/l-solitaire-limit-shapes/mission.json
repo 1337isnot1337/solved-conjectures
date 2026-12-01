@@ -1,0 +1,62 @@
+{
+  "name": "L-solitaire fixed-scale counterexample and diverging-scale limit theorem",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeLSolitaireLimitShapes.fixed_scale_counterexample",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeLSolitaireLimitShapes",
+      "title": "L-solitaire fixed-scale counterexample and diverging-scale limit theorem — definitions",
+      "file": "Definitions/Def_Prove2MeLSolitaireLimitShapes.lean",
+      "natural_language_statement": "A state is a decreasing list of positive piles. A turn removes the number of chosen layers within each pile, gathers all removed cards as one new pile, discards zeros, and sorts. A recurrent state returns after a positive number of turns. The stable reference has the largest fixed-point mass at most n. The profile scales horizontally by the index floor(ax) and vertically by a divided by its own mass.",
+      "source": "Eriksson–Jonsson–Sjöstrand, Conjecture 1 and Definitions 2–4, https://combinatorialpress.com/article/ojac/vol15/192.pdf",
+      "tags": [
+        "bulgarian-solitaire",
+        "integer-partitions",
+        "limit-shapes",
+        "recurrence"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "d3a541b95b79ba566a9a8f40c7f47af2fd4573c814dd04701b6b30a188f712bd"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeLSolitaireLimitShapes.fixed_scale_counterexample",
+      "title": "Conjecture 1 fails at the permitted constant scale",
+      "file": "missions/l-solitaire-limit-shapes/goal.lean",
+      "natural_language_statement": "For every n≥3 use the first floor(n/2)+1 layers. The one-pile state of mass n is recurrent and the explicit stable reference has largest stable mass at most n. At scale one, its pointwise limiting heights are 3/4 on (0,1), 1/4 on [1,2), and zero thereafter. The one-pile limit has height one on (0,1) and zero thereafter. [Original source](https://combinatorialpress.com/article/ojac/vol15/192.pdf) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/l-solitaire-limit-shapes/PROOF.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Solitaire/GeneralTheorem.lean)",
+      "source": "Eriksson–Jonsson–Sjöstrand, Conjecture 1 and Definitions 2–4, https://combinatorialpress.com/article/ojac/vol15/192.pdf",
+      "tags": [
+        "bulgarian-solitaire",
+        "integer-partitions",
+        "limit-shapes",
+        "recurrence"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "dcaca1732e5d6d30b77ff3b6153d891a28c681d46db1c2067bb6f6011e4e9898"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeLSolitaireLimitShapes.uniform_profile_bound",
+      "title": "Uniform profile comparison at every admissible large scale",
+      "file": "missions/l-solitaire-limit-shapes/uniform-profile-bound.lean",
+      "natural_language_statement": "For any positive deck size, any layer set containing one, any recurrent state of that mass and any largest-mass admissible stable reference, the absolute profile difference at x≥ε>0 is at most 4/(aε²)+√2/(ε√n), provided aε≥2. [Original source](https://combinatorialpress.com/article/ojac/vol15/192.pdf) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/l-solitaire-limit-shapes/PROOF.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Solitaire/GeneralTheorem.lean)",
+      "source": "Eriksson–Jonsson–Sjöstrand, Conjecture 1 and Definitions 2–4, https://combinatorialpress.com/article/ojac/vol15/192.pdf",
+      "tags": [
+        "bulgarian-solitaire",
+        "integer-partitions",
+        "limit-shapes",
+        "recurrence"
+      ],
+      "readback": "uniform-profile-bound-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "3464ff1b970d28765d67aeb6b87e745ade64e7d0e00d01e23bc8ce151d7fcbab"
+    }
+  ]
+}

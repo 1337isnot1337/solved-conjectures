@@ -1,0 +1,5 @@
+Classify the possible least positive periods for sign-changing solutions of the one-sided equation. Every nonresonant period admits a smooth mean-zero counterexample with exactly two simple zeros and a positive plateau. At a resonant period a negative value forces a constant function.
+
+Stefan Steinerberger posed the rigidity conjecture. Carlos Garzón and José Madrid gave earlier counterexamples through frequency functions (https://arxiv.org/abs/2610.24953). The Solved Conjectures later proof gives the exact period classification and an explicit smooth family.
+
+[Original source](https://www.impan.pl/shop/en/publication/transaction/download/product/91307#page=13) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steinerberger-one-sided-delay-rigidity/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steinerberger-one-sided-delay-rigidity/AUDIT.md)

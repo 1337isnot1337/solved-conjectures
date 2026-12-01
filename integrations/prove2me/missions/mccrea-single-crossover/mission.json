@@ -1,0 +1,43 @@
+{
+  "name": "McCrea’s unique crossover for fixed-perimeter partition statistics",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeFixedPerimeter.unique_crossover",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeFixedPerimeter",
+      "title": "McCrea’s unique crossover for fixed-perimeter partition statistics — definitions",
+      "file": "Definitions/Def_Prove2MeFixedPerimeter.lean",
+      "natural_language_statement": "Represent partitions of perimeter n by multiplicities of part sizes 1 through n, each at most n. The perimeter is the largest occurring part plus the total multiplicity minus one. FD counts distinct sizes occurring at least k times; FO counts distinct occurring sizes divisible by k.",
+      "source": "Marcus McCrea, Fixed-Perimeter Franklin Statistics and an Eventual Inequality, Conjecture 9.2, https://arxiv.org/abs/2609.12005v2",
+      "tags": [
+        "combinatorics",
+        "partitions",
+        "asymptotics"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "08714198b37d430eccc66012565b25c51b588b3792f1ab189c9fcc322abbef4e"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeFixedPerimeter.unique_crossover",
+      "title": "Unique linear-density threshold at every modulus at least three",
+      "file": "missions/mccrea-single-crossover/goal.lean",
+      "natural_language_statement": "For every integer k at least three there is exactly one real c strictly between 2 raised to −k−1 and 1/(4k) at which the comparison changes. For every fixed density x below c in that interval, FD exceeds FO eventually at the index floor(xn). Above c the strict inequality reverses eventually. [Original source](https://arxiv.org/abs/2609.12005v2) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/mccrea-single-crossover/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/mccrea-single-crossover/REVIEW.md)",
+      "source": "Marcus McCrea, Fixed-Perimeter Franklin Statistics and an Eventual Inequality, Conjecture 9.2, https://arxiv.org/abs/2609.12005v2",
+      "tags": [
+        "combinatorics",
+        "partitions",
+        "asymptotics"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "c520ce36cd0fcdcbf60ac2e59e8a48068d762305452c413ac7788a1d6b4b3bd4"
+    }
+  ]
+}

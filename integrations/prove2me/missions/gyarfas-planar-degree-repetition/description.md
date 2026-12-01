@@ -1,0 +1,5 @@
+For every n≥16 there is a noncollinear rational planar point arrangement in which each point degree occurs at most twice. The degree counts distinct affine lines spanned by the arrangement and containing the point. The result also specifies the entire spectrum of the constructed arrangement.
+
+András Gyárfás recorded the point-degree problem and credited Paul Erdős for the original irregularity questions. The Solved Conjectures result gives the all-order construction and its spectrum.
+
+[Original source](https://users.renyi.hu/~gyarfas/Cikkek/101_Gyarfas_ErdosProblemsOnIrregularitiesOfLineSizesAndPointDegrees.pdf) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/gyarfas-planar-degree-repetition/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/gyarfas-planar-degree-repetition/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/gyarfas-planar-degree-repetition/FORMALIZATION.md)

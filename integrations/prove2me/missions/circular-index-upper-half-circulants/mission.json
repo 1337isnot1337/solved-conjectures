@@ -1,0 +1,62 @@
+{
+  "name": "Highly connected circulants with upper-half circular chromatic index",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeCircularUpperHalfCirculants.uniform_circulant",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeCircularUpperHalfCirculants",
+      "title": "Highly connected circulants with upper-half circular chromatic index — definitions",
+      "file": "Definitions/Def_Prove2MeCircularUpperHalfCirculants.lean",
+      "natural_language_statement": "An admissible radius r is at least one. A circular edge coloring assigns each edge a real number in [0,r). Two distinct edges sharing a vertex must have absolute color difference between 1 and r−1. The index is the infimum of admissible radii. Each allowed length gives both orientations of the cyclic difference. Regularity counts distinct neighbors. Vertex connectivity uses the actual induced graph after deleting any set of fewer than d vertices.",
+      "source": "Mazák and Zrubák, Section 8, Problems 6 and 7, denominators three and four, https://arxiv.org/html/2603.08822v1#S8",
+      "tags": [
+        "graph-theory",
+        "circular-coloring",
+        "circulants",
+        "vertex-connectivity"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "9e5b0528b6c6437afa5102298b0ff30abb54989325a67f53fb7c09d695861476"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeCircularUpperHalfCirculants.uniform_circulant",
+      "title": "The 4g-regular, 4g-connected circulant of index 4g+2/3",
+      "file": "missions/circular-index-upper-half-circulants/goal.lean",
+      "natural_language_statement": "For g≥2, put n=6g+1 and join two vertices of Z/nZ when their difference is plus or minus one of 1 through 2g−2, 2g+1, or 3g. The graph is 4g-regular, is connected after deletion of fewer than 4g vertices, and has circular index 4g+2/3. [Original source](https://arxiv.org/html/2603.08822v1#S8) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/circular-index-upper-half-circulants/PROOF.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/circular-index-upper-half-circulants/FORMALIZATION.md)",
+      "source": "Mazák and Zrubák, Section 8, Problems 6 and 7, denominators three and four, https://arxiv.org/html/2603.08822v1#S8",
+      "tags": [
+        "graph-theory",
+        "circular-coloring",
+        "circulants",
+        "vertex-connectivity"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "f7131cd5bb6ac9285ae5692acfe94410eb5678cc43a73172bef8463502be5fc7"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeCircularUpperHalfCirculants.denominator_four",
+      "title": "The 18-connected circulant of index 75/4",
+      "file": "missions/circular-index-upper-half-circulants/denominator-four.lean",
+      "natural_language_statement": "The circulant on Z/25Z with lengths 1, 2, 3 and 7 through 12 is 18-regular and connected after deletion of fewer than 18 vertices. Its circular index is 75/4. [Original source](https://arxiv.org/html/2603.08822v1#S8) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/circular-index-upper-half-circulants/PROOF.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/circular-index-upper-half-circulants/FORMALIZATION.md)",
+      "source": "Mazák and Zrubák, Section 8, Problems 6 and 7, denominators three and four, https://arxiv.org/html/2603.08822v1#S8",
+      "tags": [
+        "graph-theory",
+        "circular-coloring",
+        "circulants",
+        "vertex-connectivity"
+      ],
+      "readback": "denominator-four-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "6d946a7d10570530f3b6838de5d32f7659fde886e818e33ef2cb34909d41ba3e"
+    }
+  ]
+}

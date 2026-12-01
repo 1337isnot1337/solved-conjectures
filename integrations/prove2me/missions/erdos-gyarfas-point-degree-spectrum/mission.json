@@ -1,0 +1,59 @@
+{
+  "name": "Erdős–Gyárfás’s linear deficit in the point-degree spectrum",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MePointDegreeSpectrum.uniform_linear_deficit",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MePointDegreeSpectrum",
+      "title": "Erdős–Gyárfás’s linear deficit in the point-degree spectrum — definitions",
+      "file": "Definitions/Def_Prove2MePointDegreeSpectrum.lean",
+      "natural_language_statement": "A line has at least two points and omits at least one. Every distinct pair lies on exactly one line. The degree spectrum counts distinct counts of lines through a point.",
+      "source": "András Gyárfás, Erdős Problems on Irregularities of Line Sizes and Point Degrees, §3, Problems 2 and 3, https://users.renyi.hu/~gyarfas/Cikkek/101_Gyarfas_ErdosProblemsOnIrregularitiesOfLineSizesAndPointDegrees.pdf",
+      "tags": [
+        "finite-linear-spaces",
+        "incidence-geometry",
+        "extremal-combinatorics"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "f2cb085fcb05e0a83e4b92037eb699b8fb721292726d05bf30b37f868f3135f9"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MePointDegreeSpectrum.uniform_linear_deficit",
+      "title": "Explicit point-degree bound in every finite linear space",
+      "file": "missions/erdos-gyarfas-point-degree-spectrum/goal.lean",
+      "natural_language_statement": "For every nontrivial finite linear space with n≥3 points and f distinct point degrees, 17f+13≤16n. [Original source](https://users.renyi.hu/~gyarfas/Cikkek/101_Gyarfas_ErdosProblemsOnIrregularitiesOfLineSizesAndPointDegrees.pdf) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-gyarfas-point-degree-spectrum/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-gyarfas-point-degree-spectrum/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/ErdosGyarfasSpectrumTheorems.lean)",
+      "source": "András Gyárfás, Erdős Problems on Irregularities of Line Sizes and Point Degrees, §3, Problems 2 and 3, https://users.renyi.hu/~gyarfas/Cikkek/101_Gyarfas_ErdosProblemsOnIrregularitiesOfLineSizesAndPointDegrees.pdf",
+      "tags": [
+        "finite-linear-spaces",
+        "incidence-geometry",
+        "extremal-combinatorics"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "354e982e9a8c26b4ed341830f452f1a72e6b9bda022c23b20840a66c3260c126"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MePointDegreeSpectrum.planar_linear_deficit",
+      "title": "Degree deficit for actual planar configurations",
+      "file": "missions/erdos-gyarfas-point-degree-spectrum/planar-linear-deficit.lean",
+      "natural_language_statement": "For every finite set V of at least three real planar points, the number of distinct degrees among its points, with degree counting determined lines through a point, satisfies seventeen times that number plus thirteen at most sixteen times the number of points. [Original source](https://users.renyi.hu/~gyarfas/Cikkek/101_Gyarfas_ErdosProblemsOnIrregularitiesOfLineSizesAndPointDegrees.pdf) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-gyarfas-point-degree-spectrum/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-gyarfas-point-degree-spectrum/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/ErdosGyarfasSpectrumTheorems.lean)",
+      "source": "András Gyárfás, Erdős Problems on Irregularities of Line Sizes and Point Degrees, §3, Problems 2 and 3, https://users.renyi.hu/~gyarfas/Cikkek/101_Gyarfas_ErdosProblemsOnIrregularitiesOfLineSizesAndPointDegrees.pdf",
+      "tags": [
+        "finite-linear-spaces",
+        "incidence-geometry",
+        "extremal-combinatorics"
+      ],
+      "readback": "planar-linear-deficit-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "8ddb6bd9839de6d8b956ddef7b48f08cae2df0f4ed5d804cf5eba4bc49341c33"
+    }
+  ]
+}

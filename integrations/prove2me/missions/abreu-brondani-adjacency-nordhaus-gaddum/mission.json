@@ -1,0 +1,41 @@
+{
+  "name": "Abreu–Brondani–de Lima–Oliveira’s sharp adjacency Nordhaus–Gaddum bound",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeAdjacencyNordhausGaddum.sharp_bound",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeAdjacencyNordhausGaddum",
+      "title": "Abreu–Brondani–de Lima–Oliveira’s sharp adjacency Nordhaus–Gaddum bound — definitions",
+      "file": "Definitions/Def_Prove2MeAdjacencyNordhausGaddum.lean",
+      "natural_language_statement": "Real adjacency entries are zero or one. Eigenvalues are listed in nonincreasing order with multiplicity. Equality uses four parts of size n/4, with all edges between consecutive labels and all within distinct vertices of the endpoints.",
+      "source": "Abreu, Brondani, de Lima and Oliveira, Conjecture 17 and Proposition 16, https://pefmath.etf.bg.ac.rs/vol11num1/AADM-Vol11-No1-123-135.pdf#page=11",
+      "tags": [
+        "spectral-graph-theory",
+        "equality-cases"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "2e09877c94918fb2bf91ec29297ce82a3acfb59776be41d49ccf3a62ae735dee"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeAdjacencyNordhausGaddum.sharp_bound",
+      "title": "Sharp bound with every equality case",
+      "file": "missions/abreu-brondani-adjacency-nordhaus-gaddum/goal.lean",
+      "natural_language_statement": "For every simple graph on n ≥ 2 vertices, the sum of the second-largest adjacency eigenvalues of the graph and its complement is at most −1 + √(n²/2 − n + 1). Equality holds exactly for the blowup of the four-vertex path with four equal parts, clique endpoints and independent inner parts. [Original source](https://pefmath.etf.bg.ac.rs/vol11num1/AADM-Vol11-No1-123-135.pdf#page=11) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/abreu-brondani-adjacency-nordhaus-gaddum/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/abreu-brondani-adjacency-nordhaus-gaddum/REVIEW.md)",
+      "source": "Abreu, Brondani, de Lima and Oliveira, Conjecture 17 and Proposition 16, https://pefmath.etf.bg.ac.rs/vol11num1/AADM-Vol11-No1-123-135.pdf#page=11",
+      "tags": [
+        "spectral-graph-theory",
+        "equality-cases"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "8a7433280554fff59804810d22ca88854774e7555465d9afda645955361112a6"
+    }
+  ]
+}

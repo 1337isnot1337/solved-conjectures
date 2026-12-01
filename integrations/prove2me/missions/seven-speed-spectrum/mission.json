@@ -1,0 +1,43 @@
+{
+  "name": "Exact seven-speed loneliness spectrum below one seventh",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeSevenSpeedSpectrum.exact_value_spectrum",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeSevenSpeedSpectrum",
+      "title": "Exact seven-speed loneliness spectrum below one seventh — definitions",
+      "file": "Definitions/Def_Prove2MeSevenSpeedSpectrum.lean",
+      "natural_language_statement": "The positive integer speeds are strictly increasing, which labels each set once. The time supremum is over a full closed period. At each time the objective is the least distance to an integer among the moving speeds. A spectrum value requires a speed tuple attaining it.",
+      "source": "Fan and Sun, Amending the Lonely Runner Spectrum Conjecture, seven-speed case, https://arxiv.org/abs/2306.10417",
+      "tags": [
+        "lonely-runner",
+        "diophantine-approximation",
+        "exact-spectra"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "67f3b6495cc9875a1fe66b0e17ee35877f1d50f9b974e35a93442c57d2202a99"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeSevenSpeedSpectrum.exact_value_spectrum",
+      "title": "All realized values strictly below the threshold",
+      "file": "missions/seven-speed-spectrum/goal.lean",
+      "natural_language_statement": "The values below one seventh are s/(7s+1) for positive integers s, together with 3/23, 5/37 and 9/65. [Original source](https://arxiv.org/abs/2306.10417) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/seven-speed-spectrum/PROOF.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/seven-speed-spectrum/README.md)",
+      "source": "Fan and Sun, Amending the Lonely Runner Spectrum Conjecture, seven-speed case, https://arxiv.org/abs/2306.10417",
+      "tags": [
+        "lonely-runner",
+        "diophantine-approximation",
+        "exact-spectra"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "652f0929cbf37c2a50dc80894582b2c64466279702a8f805b5866d98f770203e"
+    }
+  ]
+}

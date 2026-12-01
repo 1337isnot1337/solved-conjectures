@@ -1,0 +1,43 @@
+{
+  "name": "Exact six-speed loneliness spectrum below one sixth",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeSixSpeedSpectrum.exact_value_spectrum",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeSixSpeedSpectrum",
+      "title": "Exact six-speed loneliness spectrum below one sixth — definitions",
+      "file": "Definitions/Def_Prove2MeSixSpeedSpectrum.lean",
+      "natural_language_statement": "The positive integer speeds are strictly increasing, which labels each set once. The time supremum is over a full closed period. At each time the objective is the least distance to an integer among the moving speeds. A spectrum value requires a speed tuple attaining it.",
+      "source": "Fan and Sun, Amending the Lonely Runner Spectrum Conjecture, six-speed case and Cordella Conjecture 6.2, https://arxiv.org/abs/2306.10417",
+      "tags": [
+        "lonely-runner",
+        "diophantine-approximation",
+        "exact-spectra"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "4a9e47a5d9722cdf1683b694e29ffbac56856a79da157f9a38704a51511234a5"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeSixSpeedSpectrum.exact_value_spectrum",
+      "title": "All realized values strictly below the threshold",
+      "file": "missions/six-speed-spectrum/goal.lean",
+      "natural_language_statement": "The values below one sixth are exactly (P−1)/(6P) for P≥7 congruent to 1 or 5 modulo 6. [Original source](https://arxiv.org/abs/2306.10417) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/six-speed-spectrum/PROOF.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/six-speed-spectrum/README.md)",
+      "source": "Fan and Sun, Amending the Lonely Runner Spectrum Conjecture, six-speed case and Cordella Conjecture 6.2, https://arxiv.org/abs/2306.10417",
+      "tags": [
+        "lonely-runner",
+        "diophantine-approximation",
+        "exact-spectra"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "2a3a5eebddf1324b7bca40c9d5e0c395dc92097ced218c602268eb5878b17a4d"
+    }
+  ]
+}

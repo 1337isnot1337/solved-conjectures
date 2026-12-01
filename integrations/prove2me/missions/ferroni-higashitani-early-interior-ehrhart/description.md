@@ -1,0 +1,5 @@
+A full-dimensional lattice polytope with the integer decomposition property disproves log-concavity at the very first three interior counts. Lean verifies the dimension-170 witness. The companion written theorem proves that the ratio of the product of the outer counts to the square of the middle count is unbounded. The companion remains a formalization task.
+
+Luis Ferroni and Akihiro Higashitani posed the question. The proof follows Ferroni’s prior Cayley-box idea and uses a six-coset lattice refinement to preserve integer decomposition.
+
+[Original source](https://arxiv.org/html/2307.10852v4#S5.SS2) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/ferroni-higashitani-early-interior-ehrhart/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/ferroni-higashitani-early-interior-ehrhart/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/ferroni-higashitani-early-interior-ehrhart/FORMALIZATION.md)

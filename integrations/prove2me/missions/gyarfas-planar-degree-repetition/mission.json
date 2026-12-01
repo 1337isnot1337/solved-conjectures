@@ -1,0 +1,43 @@
+{
+  "name": "Optimal point-degree multiplicities in planar point arrangements",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeGyarfasPlanarDegree.exact_spectrum_and_multiplicity",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeGyarfasPlanarDegree",
+      "title": "Optimal point-degree multiplicities in planar point arrangements — definitions",
+      "file": "Definitions/Def_Prove2MeGyarfasPlanarDegree.lean",
+      "natural_language_statement": "Two distinct rational points determine the affine line given by the vanishing determinant. For point p, each other point determines a line through p, and the degree counts the distinct sets obtained. The corresponding distinct real affine lines are in bijection with these rational lines.",
+      "source": "András Gyárfás, Erdős problems on irregularities of line sizes and point degrees, §4, Problem 4, https://users.renyi.hu/~gyarfas/Cikkek/101_Gyarfas_ErdosProblemsOnIrregularitiesOfLineSizesAndPointDegrees.pdf",
+      "tags": [
+        "incidence-geometry",
+        "planar-points",
+        "degree-spectrum"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "378d022606ef9ced85cc4ce4077166c7412e529d8094168c1a3341834672a487"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeGyarfasPlanarDegree.exact_spectrum_and_multiplicity",
+      "title": "The all-order construction with exact degree counts",
+      "file": "missions/gyarfas-planar-degree-repetition/goal.lean",
+      "natural_language_statement": "For all n≥16 there is a noncollinear n-point set in the rational affine plane. Each incident line-count degree occurs at most twice, and one occurs exactly twice. Writing k=floor(n/2) and e=n mod 2, the degree spectrum is the inclusive interval from k+1−floor(k/2) to 2k+e−3. [Original source](https://users.renyi.hu/~gyarfas/Cikkek/101_Gyarfas_ErdosProblemsOnIrregularitiesOfLineSizesAndPointDegrees.pdf) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/gyarfas-planar-degree-repetition/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/gyarfas-planar-degree-repetition/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/gyarfas-planar-degree-repetition/FORMALIZATION.md)",
+      "source": "András Gyárfás, Erdős problems on irregularities of line sizes and point degrees, §4, Problem 4, https://users.renyi.hu/~gyarfas/Cikkek/101_Gyarfas_ErdosProblemsOnIrregularitiesOfLineSizesAndPointDegrees.pdf",
+      "tags": [
+        "incidence-geometry",
+        "planar-points",
+        "degree-spectrum"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "6abcc59e9f34ea03ab02f813269125493e82e647f7ba7f71e352021437748bd3"
+    }
+  ]
+}

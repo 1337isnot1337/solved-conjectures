@@ -1,0 +1,75 @@
+{
+  "name": "López Pouso–Segura’s three Bessel weight-sequence conjectures",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "analysis"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeBesselWeightLimits.c_positive_increasing",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeBesselWeightLimits",
+      "title": "López Pouso–Segura’s three Bessel weight-sequence conjectures — definitions",
+      "file": "Definitions/Def_Prove2MeBesselWeightLimits.lean",
+      "natural_language_statement": "The Bessel functions J₀ and J₁ use their entire Taylor series. The increasing sequence enumerates all positive J₀ zeros, at which J₁ is nonzero. Its index zero is the first positive zero. C uses source indexing, while the indices of E and K are shifted back by one.",
+      "source": "López Pouso and Segura, Uniform relations between the Gauss–Legendre nodes and weights, Conjectures 2, 5 and 8, https://doi.org/10.1186/s13660-025-03283-w",
+      "tags": [
+        "bessel-functions",
+        "quadrature",
+        "monotonicity"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "b23924cda97a4fa5a7c70ca7049945eb763fc7821a267ad56d4f626a608b2380"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeBesselWeightLimits.c_positive_increasing",
+      "title": "Conjecture 2 for the sequence C",
+      "file": "missions/lopez-pouso-segura-bessel/goal.lean",
+      "natural_language_statement": "Starting at i=0, Cᵢ is positive, strictly increasing, and converges to π²/12. [Original source](https://doi.org/10.1186/s13660-025-03283-w) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/lopez-pouso-segura-bessel/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/lopez-pouso-segura-bessel/ROOT_REVIEW.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/lopez-pouso-segura-bessel/README.md)",
+      "source": "López Pouso and Segura, Uniform relations between the Gauss–Legendre nodes and weights, Conjectures 2, 5 and 8, https://doi.org/10.1186/s13660-025-03283-w",
+      "tags": [
+        "bessel-functions",
+        "quadrature",
+        "monotonicity"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "ac4b72865d75a214253e0c3d0751c11bed36999504ea1ca9925307f605615bf6"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeBesselWeightLimits.e_negative_decreasing",
+      "title": "Conjecture 5 for the sequence E",
+      "file": "missions/lopez-pouso-segura-bessel/e-negative-decreasing.lean",
+      "natural_language_statement": "Starting at the source index i=1, Eᵢ is negative, strictly decreasing, and converges to −π²/6. [Original source](https://doi.org/10.1186/s13660-025-03283-w) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/lopez-pouso-segura-bessel/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/lopez-pouso-segura-bessel/ROOT_REVIEW.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/lopez-pouso-segura-bessel/README.md)",
+      "source": "López Pouso and Segura, Uniform relations between the Gauss–Legendre nodes and weights, Conjectures 2, 5 and 8, https://doi.org/10.1186/s13660-025-03283-w",
+      "tags": [
+        "bessel-functions",
+        "quadrature",
+        "monotonicity"
+      ],
+      "readback": "e-negative-decreasing-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "8931b6b0dc04b846546b20b04dc4d61d022f9dcd3e3a1d8d24abf8d5f59c836d"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeBesselWeightLimits.k_positive_increasing",
+      "title": "Conjecture 8 for the sequence K",
+      "file": "missions/lopez-pouso-segura-bessel/k-positive-increasing.lean",
+      "natural_language_statement": "Starting at the source index i=1, Kᵢ is positive, strictly increasing, and converges to π²/12. [Original source](https://doi.org/10.1186/s13660-025-03283-w) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/lopez-pouso-segura-bessel/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/lopez-pouso-segura-bessel/ROOT_REVIEW.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/lopez-pouso-segura-bessel/README.md)",
+      "source": "López Pouso and Segura, Uniform relations between the Gauss–Legendre nodes and weights, Conjectures 2, 5 and 8, https://doi.org/10.1186/s13660-025-03283-w",
+      "tags": [
+        "bessel-functions",
+        "quadrature",
+        "monotonicity"
+      ],
+      "readback": "k-positive-increasing-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "566f537d980288e2239e1ec00a766df7606e85150904561e80faa4fc6e1f8401"
+    }
+  ]
+}

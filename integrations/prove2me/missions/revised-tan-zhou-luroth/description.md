@@ -1,0 +1,5 @@
+The Hausdorff dimension for approximation by infinitely many Lüroth convergents uses the lower order of an arbitrary positive nonincreasing approximation function bounded by one. The denominator is the standard unreduced Lüroth denominator.
+
+Bo Tan and Qinglong Zhou posed the earlier formulation. Ying Wai Lee refuted the unrestricted version, posed the monotone revision and proved its upper bound. The Solved Conjectures proof establishes the full revised formula.
+
+[Original source](https://math.colgate.edu/~integers/aa45/aa45.pdf#page=7) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/revised-tan-zhou-luroth/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/revised-tan-zhou-luroth/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/revised-tan-zhou-luroth/FORMALIZATION.md)

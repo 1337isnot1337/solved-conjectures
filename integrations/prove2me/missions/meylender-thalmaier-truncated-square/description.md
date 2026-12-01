@@ -1,0 +1,5 @@
+Use the equivalent four-shape covering formulation of the source’s capacity problem. For every fixed first truncation leg, the explicit parallelogram beats the proposed trapezoid whenever the second leg is sufficiently close to one. A companion written theorem gives strict ratio below one for every convex body.
+
+Lou Meylender and Thomas Thalmaier proposed the optimizer. Alexey Balitskiy, Ivan Mitrofanov and Alexander Polyanskii provide the covering equivalence and the trapezoid formula. The Solved Conjectures proof supplies the competitors and the strict bound.
+
+[Original source](https://arxiv.org/pdf/2603.12495v2#page=25) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/meylender-thalmaier-truncated-square/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/meylender-thalmaier-truncated-square/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/meylender-thalmaier-truncated-square/FORMALIZATION.md)

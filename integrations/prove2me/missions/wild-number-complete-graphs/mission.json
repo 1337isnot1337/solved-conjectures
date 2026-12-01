@@ -1,0 +1,45 @@
+{
+  "name": "The wild number of complete graphs of order at least 155",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeCompleteGraphWildNumber.large_complete_graphs",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeCompleteGraphWildNumber",
+      "title": "The wild number of complete graphs of order at least 155 — definitions",
+      "file": "Definitions/Def_Prove2MeCompleteGraphWildNumber.lean",
+      "natural_language_statement": "The original graph is complete. A proper minimum coloring assigns distinct colors to incident distinct edges and has the established minimum number of colors for the parity of n. A common unordered edge set W is added to each color graph on the original vertex type, and every resulting graph must be connected.",
+      "source": "Dawkins–Nappo–Tong–Zimbizi, Conjecture 6.1, proved range n≥155, https://arxiv.org/html/2610.22142v1",
+      "tags": [
+        "graph-theory",
+        "spanning-trees",
+        "edge-coloring",
+        "wild-number"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "42396ec3a1be7b2212c0831dfcaa7b24ae79b92dc5f8d867e18ce1218767dfb4"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeCompleteGraphWildNumber.large_complete_graphs",
+      "title": "The exact wild number for every minimum proper edge coloring",
+      "file": "missions/wild-number-complete-graphs/goal.lean",
+      "natural_language_statement": "For n≥155 and every proper edge coloring of K_n using n−1 colors at even n and n colors at odd n, the least number of edges added to every color class to make them all spanning connected is floor(4·ceil(n/2)/3). [Original source](https://arxiv.org/html/2610.22142v1) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/wild-number-complete-graphs/IMPROVEMENT.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/wild-number-complete-graphs/README.md)",
+      "source": "Dawkins–Nappo–Tong–Zimbizi, Conjecture 6.1, proved range n≥155, https://arxiv.org/html/2610.22142v1",
+      "tags": [
+        "graph-theory",
+        "spanning-trees",
+        "edge-coloring",
+        "wild-number"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "11b49da6042098edd5badf6f22f01c6c9ba7b21ac1b5c94dd11bc78e709bd4df"
+    }
+  ]
+}

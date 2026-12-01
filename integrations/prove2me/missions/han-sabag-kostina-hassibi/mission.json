@@ -1,0 +1,62 @@
+{
+  "name": "A rational two-mode encoder with a strict sparse-power gap",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "information-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeHanSabagRationalTwoModeGap.exact_rational_gap",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeHanSabagRationalTwoModeGap",
+      "title": "A rational two-mode encoder with a strict sparse-power gap — definitions",
+      "file": "Definitions/Def_Prove2MeHanSabagRationalTwoModeGap.lean",
+      "natural_language_statement": "The two stable diagonal values are fixed at four fifths and three fifths. Entrywise solving the source’s Lyapunov equation gives the displayed unique matrix. Diagonal power must be nonnegative and every nonzero vector must have a positive quadratic form. Sparse means each column has exactly one nonzero entry, and the power is the trace.",
+      "source": "Han–Sabag–Kostina–Hassibi, Conjecture 1, equations (23)–(24), later two-mode witness, https://arxiv.org/pdf/2406.17196v2",
+      "tags": [
+        "lyapunov-equations",
+        "matrix-optimization",
+        "kalman-filtering",
+        "rational-counterexamples"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "12d4aa63023ab6e379b181929b9f464fca040aa9231d9d1dae429cf3482897d1"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeHanSabagRationalTwoModeGap.exact_rational_gap",
+      "title": "The actual rational encoder beats the exact infimum of all sparse encoders",
+      "file": "missions/han-sabag-kostina-hassibi/goal.lean",
+      "natural_language_statement": "At channel gains (7/4,1), the explicit rational encoder and power satisfy the positivity constraints. Their trace is 23825/22491, while the infimum trace over all feasible encoders with one nonzero per column is exactly 481/441. [Original source](https://arxiv.org/pdf/2406.17196v2) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/han-sabag-kostina-hassibi/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/han-sabag-kostina-hassibi/ALGEBRA_REVIEW.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/HanSabagCounterexample.lean)",
+      "source": "Han–Sabag–Kostina–Hassibi, Conjecture 1, equations (23)–(24), later two-mode witness, https://arxiv.org/pdf/2406.17196v2",
+      "tags": [
+        "lyapunov-equations",
+        "matrix-optimization",
+        "kalman-filtering",
+        "rational-counterexamples"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "56e0764b0b95f4b507179d04758ce3ebdefb60601c3075a5898b69b39946548d"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeHanSabagRationalTwoModeGap.open_gain_family",
+      "title": "The strict gap persists across the explicit interval",
+      "file": "missions/han-sabag-kostina-hassibi/open-gain-family.lean",
+      "natural_language_statement": "For every positive h with 1360/567<h²<4675/1296, the same encoder with channel gains (h,1) remains feasible and has power strictly below the sparse infimum. [Original source](https://arxiv.org/pdf/2406.17196v2) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/han-sabag-kostina-hassibi/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/han-sabag-kostina-hassibi/ALGEBRA_REVIEW.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/HanSabagCounterexample.lean)",
+      "source": "Han–Sabag–Kostina–Hassibi, Conjecture 1, equations (23)–(24), later two-mode witness, https://arxiv.org/pdf/2406.17196v2",
+      "tags": [
+        "lyapunov-equations",
+        "matrix-optimization",
+        "kalman-filtering",
+        "rational-counterexamples"
+      ],
+      "readback": "open-gain-family-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "2a867c371f4b04baec1a2425a14fb62e83dabde74edbe2d9a52c576d2f76b579"
+    }
+  ]
+}

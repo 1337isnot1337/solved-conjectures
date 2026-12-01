@@ -1,0 +1,59 @@
+{
+  "name": "Two unrestricted positive integer speed insertions on a short time interval",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeTwoLonelyRunnerInsertions.two_insertions",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeTwoLonelyRunnerInsertions",
+      "title": "Two unrestricted positive integer speed insertions on a short time interval — definitions",
+      "file": "Definitions/Def_Prove2MeTwoLonelyRunnerInsertions.lean",
+      "natural_language_statement": "The distance uses the smaller of the fractional part and its distance to one. The base speed r=i+1 is multiplied by mᵢ. The gcd condition ranges over the interval from p−r through mᵢ(p−r)−1.",
+      "source": "Goddyn and Wong, Tight instances of the lonely runner, simultaneous acceleration family, https://zenodo.org/records/8275490",
+      "tags": [
+        "lonely-runner",
+        "diophantine-approximation",
+        "modular-distances"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "c97b37865fafac0edb5932bb0abbeb415a2bc419a4e2e6823d78f62db16d8cba"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeTwoLonelyRunnerInsertions.two_insertions",
+      "title": "Common good time for every pair of positive integer speeds",
+      "file": "missions/lonely-runner-two-insertions/goal.lean",
+      "natural_language_statement": "For every p≥3 and every two positive integer speeds b,c there is t in [1/(p+2),1/p] at which both bt and ct have distance at least 1/(p+2) to the nearest integer. [Original source](https://zenodo.org/records/8275490) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/lonely-runner-two-insertions/PROOF.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/LonelinessTwoInsertions.lean)",
+      "source": "Goddyn and Wong, Tight instances of the lonely runner, simultaneous acceleration family, https://zenodo.org/records/8275490",
+      "tags": [
+        "lonely-runner",
+        "diophantine-approximation",
+        "modular-distances"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "9313f11eb1f216fe55cbaaf3c9edf6f8921561f02cdab3de293bf801b2b910f5"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeTwoLonelyRunnerInsertions.simultaneous_acceleration",
+      "title": "The same separation after two additions to an accelerated base",
+      "file": "missions/lonely-runner-two-insertions/simultaneous-acceleration.lean",
+      "natural_language_statement": "For each valid simultaneous acceleration of the speeds 1 through p−1, and any two positive integer extras, some time in the same closed interval gives separation at least 1/(p+2) for every accelerated and added speed. [Original source](https://zenodo.org/records/8275490) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/lonely-runner-two-insertions/PROOF.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/LonelinessTwoInsertions.lean)",
+      "source": "Goddyn and Wong, Tight instances of the lonely runner, simultaneous acceleration family, https://zenodo.org/records/8275490",
+      "tags": [
+        "lonely-runner",
+        "diophantine-approximation",
+        "modular-distances"
+      ],
+      "readback": "simultaneous-acceleration-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "4cea41ed99724db114d9fcbc8a3217da98d270bdf1ff554def418394c2e95309"
+    }
+  ]
+}

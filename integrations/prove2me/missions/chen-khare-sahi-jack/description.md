@@ -1,0 +1,5 @@
+The target Jack parameter is strictly above the source parameter one and strictly below two. In every rank at least five the two partitions give a normalized difference outside the full source semiring. The exact rank-five witness already has a complete Lean proof.
+
+Hong Chen, Apoorva Khare and Siddhartha Sahi posed the conjecture. @WadeDavis and Codex developed the written counterexample. Leepokai formalized the rank-five target and separator, and WadeDavis with Codex completed the source identification.
+
+[Original source](https://arxiv.org/html/2509.19649v2#S4.SS2) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/chen-khare-sahi-jack/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/chen-khare-sahi-jack/REVIEW.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/chen-khare-sahi-jack/SOURCE_BRIDGE.md)

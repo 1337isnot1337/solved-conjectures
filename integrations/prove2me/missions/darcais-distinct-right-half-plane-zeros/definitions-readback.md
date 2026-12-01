@@ -1,0 +1,3 @@
+For every complex x, define F₀(x) = 1. For each positive natural number j, let σ(j) be the sum of the positive divisors of j. For every positive natural number n, Fₙ(x) is x/n times the sum over k = 0,…,n − 1 of the product of σ(k + 1) and F evaluated at x with index n − 1 − k. The scalar arithmetic is complex and every coefficient index is a natural number. At x = 0 the value is 0 for every n > 0.
+
+For a set S of natural numbers, its lower density is the real limit inferior, as N tends to infinity through the natural numbers, of the number of elements of S from 0 through N − 1 divided by N. At N = 0 the count is 0 and the quotient is 0 by the convention for real division by zero.

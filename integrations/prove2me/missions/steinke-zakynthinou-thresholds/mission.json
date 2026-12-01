@@ -1,0 +1,43 @@
+{
+  "name": "Steinke–Zakynthinou’s proper agnostic threshold learner",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "information-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeAgnosticThresholdLearning.proper_agnostic_learner",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeAgnosticThresholdLearning",
+      "title": "Steinke–Zakynthinou’s proper agnostic threshold learner — definitions",
+      "file": "Definitions/Def_Prove2MeAgnosticThresholdLearning.lean",
+      "natural_language_statement": "A labeled observation consists of a real feature and a Boolean label. The paired pool has 2n independent draws. The selector is uniform over all n-bit strings. Conditional information integrates the Kullback–Leibler divergence from the conditional joint law to the conditional product of the marginals. Empirical loss is the fraction of wrong threshold predictions.",
+      "source": "Steinke and Zakynthinou, Reasoning About Generalization via Conditional Mutual Information, COLT 2020, §3, separately rewarded proper case of Conjecture 6, https://proceedings.mlr.press/v125/steinke20b/steinke20b.pdf",
+      "tags": [
+        "learning-theory",
+        "conditional-mutual-information",
+        "thresholds"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "ff3910bf6a8ac414bd6a77b714e94b7098956b4023397bf8bf1aaa2f64598f2e"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeAgnosticThresholdLearning.proper_agnostic_learner",
+      "title": "One proper learner with both distribution-independent bounds",
+      "file": "missions/steinke-zakynthinou-thresholds/goal.lean",
+      "natural_language_statement": "For every sample size n≥1 there is a Borel Markov kernel returning a real threshold. For every labeled observation law D, the original paired-supersample conditional mutual information of its output is at most 300 nats. For every individual labeled sample its expected empirical loss is at most the comparator infimum over all real thresholds and the constant-zero rule, plus 512/√n. [Original source](https://proceedings.mlr.press/v125/steinke20b/steinke20b.pdf) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steinke-zakynthinou-thresholds/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steinke-zakynthinou-thresholds/LEAN_REVIEW.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/SteinkeZakynthinou.lean)",
+      "source": "Steinke and Zakynthinou, Reasoning About Generalization via Conditional Mutual Information, COLT 2020, §3, separately rewarded proper case of Conjecture 6, https://proceedings.mlr.press/v125/steinke20b/steinke20b.pdf",
+      "tags": [
+        "learning-theory",
+        "conditional-mutual-information",
+        "thresholds"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "6dc96e3203701fb76766d897dda94a47543c0b1a5db592babfba62bce7e6f0ec"
+    }
+  ]
+}

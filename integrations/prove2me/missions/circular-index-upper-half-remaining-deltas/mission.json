@@ -1,0 +1,45 @@
+{
+  "name": "Upper-half circular chromatic index in every maximum degree from eight",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeCircularUpperHalfAllDegrees.every_degree",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeCircularUpperHalfAllDegrees",
+      "title": "Upper-half circular chromatic index in every maximum degree from eight — definitions",
+      "file": "Definitions/Def_Prove2MeCircularUpperHalfAllDegrees.lean",
+      "natural_language_statement": "The circular index is the infimum over radii r≥1 with all edge colors in [0,r) and incident distinct colors at absolute distance between 1 and r−1. Maximum degree is counted in the actual graph and attained at a vertex. Upper-half means the index is strictly between maximum degree plus one half and maximum degree plus one.",
+      "source": "Mazák and Zrubák, Section 8, degree-gap question, https://arxiv.org/html/2603.08822v1#S8",
+      "tags": [
+        "graph-theory",
+        "circular-coloring",
+        "edge-coloring",
+        "extremal-graphs"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "e7381523b045b480a602e92e477ae6b30c4735a0f765c01bcbc911aaa18804dc"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeCircularUpperHalfAllDegrees.every_degree",
+      "title": "Every integer degree at least eight occurs in the upper half",
+      "file": "missions/circular-index-upper-half-remaining-deltas/goal.lean",
+      "natural_language_statement": "For every integer d≥8 there exists a finite simple graph of actual maximum degree d and circular chromatic index strictly between d+1/2 and d+1. [Original source](https://arxiv.org/html/2603.08822v1#S8) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/circular-index-upper-half-remaining-deltas/FORMALIZATION.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/circular-index-upper-half-remaining-deltas/REVIEW.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/CircularIndexAllDegrees.lean)",
+      "source": "Mazák and Zrubák, Section 8, degree-gap question, https://arxiv.org/html/2603.08822v1#S8",
+      "tags": [
+        "graph-theory",
+        "circular-coloring",
+        "edge-coloring",
+        "extremal-graphs"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "1f4080b2671a42165a293aa8b15dd32801d5e9bc3c5f5567a1571343f56f3d11"
+    }
+  ]
+}

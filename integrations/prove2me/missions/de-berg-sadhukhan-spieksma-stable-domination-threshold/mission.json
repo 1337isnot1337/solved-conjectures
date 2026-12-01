@@ -1,0 +1,59 @@
+{
+  "name": "The maximum-degree threshold for stable online domination",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeStableDominationThreshold.degree_two_scheme",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeStableDominationThreshold",
+      "title": "The maximum-degree threshold for stable online domination — definitions",
+      "file": "Definitions/Def_Prove2MeStableDominationThreshold.lean",
+      "natural_language_statement": "Vertices are labeled by their arrival order. The graph on the previous prefix is the induced graph on the first n labels. The selected vertex set is compared after embedding it into the next prefix. Each added or removed membership counts once. The optimum is the minimum size of an ordinary dominating set for the full current prefix. The degree bound here uses all neighbors in the prefix, including any that arrived after the vertex being measured.",
+      "source": "de Berg, Sadhukhan and Spieksma, concluding remarks on domination at fixed maximum degree, https://arxiv.org/html/2412.13358v1#S5",
+      "tags": [
+        "online-algorithms",
+        "domination",
+        "dynamic-graphs"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "d991f95e11d7c186215ac8af4c46e9c0a0c31606683e0468d40cee4843574436"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeStableDominationThreshold.degree_two_scheme",
+      "title": "Uniformly bounded recourse at any tolerance for degree two",
+      "file": "missions/de-berg-sadhukhan-spieksma-stable-domination-threshold/goal.lean",
+      "natural_language_statement": "For every positive ε a deterministic strategy maintains a dominating set of size at most (1+ε) times optimum on every prefix of maximum degree two, with a bound on the number of membership changes independent of the number of vertices. [Original source](https://arxiv.org/html/2412.13358v1#S5) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/de-berg-sadhukhan-spieksma-stable-domination-threshold/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/de-berg-sadhukhan-spieksma-stable-domination-threshold/REVIEW.md)",
+      "source": "de Berg, Sadhukhan and Spieksma, concluding remarks on domination at fixed maximum degree, https://arxiv.org/html/2412.13358v1#S5",
+      "tags": [
+        "online-algorithms",
+        "domination",
+        "dynamic-graphs"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "9f0332c7dc232c4a78c179b83c19f2274d05df30179e4fce3e8c1832d2b6e58b"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeStableDominationThreshold.subcubic_barrier",
+      "title": "Linear recourse at a fixed tolerance on bipartite subcubic inputs",
+      "file": "missions/de-berg-sadhukhan-spieksma-stable-domination-threshold/subcubic-barrier.lean",
+      "natural_language_statement": "Some positive ε and c work for every deterministic strategy attaining ratio 1+ε on all bipartite degree-three inputs. For every size threshold it has a bipartite subcubic arrival at a prefix beyond that threshold with membership changes at least c times the current number of vertices. [Original source](https://arxiv.org/html/2412.13358v1#S5) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/de-berg-sadhukhan-spieksma-stable-domination-threshold/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/de-berg-sadhukhan-spieksma-stable-domination-threshold/REVIEW.md)",
+      "source": "de Berg, Sadhukhan and Spieksma, concluding remarks on domination at fixed maximum degree, https://arxiv.org/html/2412.13358v1#S5",
+      "tags": [
+        "online-algorithms",
+        "domination",
+        "dynamic-graphs"
+      ],
+      "readback": "subcubic-barrier-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "bb99eb040096653133b0884b53c6e557ed2802b0438a9945e082d5d935c31f27"
+    }
+  ]
+}

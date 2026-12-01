@@ -1,0 +1,11 @@
+**Block.** A block specifies two real coordinates x,y, a natural height a and a natural width b. The dimensions may be zero.
+
+**Closed rectangle.** For any block with real coordinates x,y and natural height a and width b, take the product [x,x + a] × [y,y + b], using real arithmetic for the endpoints. A zero dimension makes the corresponding interval a singleton.
+
+**Open rectangle.** For any block with real coordinates x,y and natural height a and width b, take the product (x,x + a) × (y,y + b), using real arithmetic for the endpoints. If either dimension is zero the set is empty.
+
+**Tiling condition.** Let h and w be natural numbers. For a finite multiset of pairs of natural numbers, require a finite list of blocks with real lower coordinates x,y and positive natural dimensions a,b. Each block has closed rectangle [x,x + a] × [y,y + b] and open rectangle (x,x + a) × (y,y + b). The open rectangles must be pairwise disjoint, the union of the closed rectangles must be exactly [0,h] × [0,w], and the multiset of pairs (min(a,b),max(a,b)) of the blocks must equal the given multiset. The condition holds exactly when such a list exists. No tiling qualifies if either h or w is zero, and the empty block list has empty union.
+
+**Rectangle count.** Let h and w be natural numbers. For a finite multiset of pairs of natural numbers, require a finite list of blocks with real lower coordinates x,y and positive natural dimensions a,b. Each block has closed rectangle [x,x + a] × [y,y + b] and open rectangle (x,x + a) × (y,y + b). The open rectangles must be pairwise disjoint, the union of the closed rectangles must be exactly [0,h] × [0,w], and the multiset of pairs (min(a,b),max(a,b)) of the blocks must equal the given multiset. Let C(h,w) be the natural cardinality of the set of multisets satisfying those conditions, using zero for an infinite set. The value is zero if h = 0 or w = 0.
+
+**Scale.** Let h and w be natural numbers. Put A = hw in real arithmetic and let B be the smaller of real h and A raised to the real power 1/4. The scale is the real square root of A log B, with log the natural logarithm. The real logarithm is zero at zero, and the real square root is zero for nonpositive input. The scale is zero when hw = 0.

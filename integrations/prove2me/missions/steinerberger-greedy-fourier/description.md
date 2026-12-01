@@ -1,0 +1,5 @@
+For greedy periodic Bernoulli energy on a circle, the weighted Fourier statistic grows at squared logarithmic scale. The exact limsup holds under every singleton initialization and every minimizer choice.
+
+Stefan Steinerberger posed the logarithmic bound. The Solved Conjectures proof derives the exact Fourier magnitudes and sharp limsup. The existing Lean proof refutes the original logarithmic bound. The exact limsup and the formulas for all initializations and tie choices are the formalization targets here.
+
+[Archived original source](https://web.archive.org/web/20250520163530id_/https://faculty.washington.edu/steinerb/openproblems.pdf#page=25) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steinerberger-greedy-fourier/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steinerberger-greedy-fourier/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/SteinerbergerGreedy.lean)

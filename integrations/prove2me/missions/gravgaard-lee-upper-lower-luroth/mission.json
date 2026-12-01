@@ -1,0 +1,43 @@
+{
+  "name": "Gravgaard–Lee’s exact upper/lower Lüroth sum interval",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeUpperLowerLurothInterval.exact_interval",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeUpperLowerLurothInterval",
+      "title": "Gravgaard–Lee’s exact upper/lower Lüroth sum interval — definitions",
+      "file": "Definitions/Def_Prove2MeUpperLowerLurothInterval.lean",
+      "natural_language_statement": "The value is the convergent infinite Lüroth series over digits starting at index zero. The current digit contributes its reciprocal and each preceding digit contributes the reciprocal product d(d−1). A set sum selects one value from each set.",
+      "source": "Gravgaard and Lee, Decomposition of real numbers into sums of Lüroth sets, Conjecture 2.6, https://arxiv.org/html/2506.12513v2#S2.SS1",
+      "tags": [
+        "luroth-expansions",
+        "sumsets",
+        "cantor-sets"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "4301364498d6c4be83342f54b4584b6b61e45ec48c52bdcb89d52aa9efdb6304"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeUpperLowerLurothInterval.exact_interval",
+      "title": "Exact upper/lower interval for every threshold",
+      "file": "missions/gravgaard-lee-upper-lower-luroth/goal.lean",
+      "natural_language_statement": "For every natural k≥2, the sum of the sets with all Lüroth digits at most k and at least k is exactly (a,1+a], where a=(k−1)/(k(k−1)−1). [Original source](https://arxiv.org/html/2506.12513v2#S2.SS1) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/gravgaard-lee-upper-lower-luroth/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/gravgaard-lee-upper-lower-luroth/LEAN_REVIEW.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/GravgaardLeeUpperLower.lean)",
+      "source": "Gravgaard and Lee, Decomposition of real numbers into sums of Lüroth sets, Conjecture 2.6, https://arxiv.org/html/2506.12513v2#S2.SS1",
+      "tags": [
+        "luroth-expansions",
+        "sumsets",
+        "cantor-sets"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "3fc6842af49de7558ae5e1833575711524ee76b51348827c7bc75445bb2a25fd"
+    }
+  ]
+}

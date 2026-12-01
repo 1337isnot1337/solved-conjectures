@@ -1,0 +1,59 @@
+{
+  "name": "Decreasing roots of the plane-partition polynomials",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MePlanePartitionRoots.both_parameter_ranges",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MePlanePartitionRoots",
+      "title": "Decreasing roots of the plane-partition polynomials — definitions",
+      "file": "Definitions/Def_Prove2MePlanePartitionRoots.lean",
+      "natural_language_statement": "The coefficients use the divisor-square recurrence. The nth root is a real power with exponent 1/n.",
+      "source": "Heim and Neuhauser, Polynomization of Sun’s conjecture, Conjecture 1, https://arxiv.org/abs/2601.11226",
+      "tags": [
+        "partitions",
+        "root-monotonicity",
+        "turan-inequality"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "1bbd74b352d488d1fc5f506ff168c89e37f444120a787fa4ad385e01dd24cd6a"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MePlanePartitionRoots.both_parameter_ranges",
+      "title": "Both real-parameter clauses",
+      "file": "missions/heim-neuhauser-plane-partition-polynomization/goal.lean",
+      "natural_language_statement": "The successive roots decrease strictly at every n≥1 when x>5, and at every n≥6 when x≥1. [Original source](https://arxiv.org/abs/2601.11226) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/heim-neuhauser-plane-partition-polynomization/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/heim-neuhauser-plane-partition-polynomization/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/heim-neuhauser-plane-partition-polynomization/FORMALIZATION.md)",
+      "source": "Heim and Neuhauser, Polynomization of Sun’s conjecture, Conjecture 1, https://arxiv.org/abs/2601.11226",
+      "tags": [
+        "partitions",
+        "root-monotonicity",
+        "turan-inequality"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "c3cc48a15b75d0f0bc5e26db4dfc74d9b465bf67ad4cb041efbfe0362781e2e2"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MePlanePartitionRoots.sharp_first_comparison",
+      "title": "The exact threshold at the first index",
+      "file": "missions/heim-neuhauser-plane-partition-polynomization/sharp-first-comparison.lean",
+      "natural_language_statement": "Among positive real parameters, the second root is strictly smaller than the first exactly when x>5. [Original source](https://arxiv.org/abs/2601.11226) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/heim-neuhauser-plane-partition-polynomization/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/heim-neuhauser-plane-partition-polynomization/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/heim-neuhauser-plane-partition-polynomization/FORMALIZATION.md)",
+      "source": "Heim and Neuhauser, Polynomization of Sun’s conjecture, Conjecture 1, https://arxiv.org/abs/2601.11226",
+      "tags": [
+        "partitions",
+        "root-monotonicity",
+        "turan-inequality"
+      ],
+      "readback": "sharp-first-comparison-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "6abd723b8d4decf68ff750df6a86e950e4d7a622d387fdb6a7306f65819285d5"
+    }
+  ]
+}

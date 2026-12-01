@@ -1,0 +1,5 @@
+For every positive fixed ordinarization number, a single period works for the count at all positive genera. The polynomial in each residue has degree exactly twice the fixed ordinarization number. At each fixed ordinarization number, strict increase begins at some genus.
+
+Sogol Cyrusian and Nathan Kaplan posed the exact all-genus question and developed the encoding, which also credits Maria Bras-Amorós. Akul Kumar independently proved eventual monotonicity earlier. The Solved Conjectures proof supplies exact quasipolynomiality and a second monotonicity argument.
+
+[Original source](https://arxiv.org/html/2506.10222) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/cyrusian-kaplan-ordinarization/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/cyrusian-kaplan-ordinarization/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/cyrusian-kaplan-ordinarization/FORMALIZATION.md)

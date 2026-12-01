@@ -1,0 +1,47 @@
+{
+  "name": "A superlinear affine-polarity deletion barrier for Erdős Problem 85",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdos85AffinePolarityBarrier.affine_deletion_barrier",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdos85AffinePolarityBarrier",
+      "title": "A superlinear affine-polarity deletion barrier for Erdős Problem 85 — definitions",
+      "file": "Definitions/Def_Prove2MeErdos85AffinePolarityBarrier.lean",
+      "natural_language_statement": "The affine polarity graph joins distinct field pairs when the sum of their second coordinates is the product of their first coordinates. An injective four-vertex cycle is forbidden even when it has additional chords. The difference counts unordered missing edges.",
+      "source": "Erdős Problem 85, regular candidates and affine polarity partial theorem, https://www.erdosproblems.com/85",
+      "tags": [
+        "extremal-graph-theory",
+        "affine-polarity",
+        "finite-fields",
+        "four-cycles",
+        "erdos-problems"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "dfce7bb6c6d2bd3975fa67ea0a0ef89728179040f79cac737961c1570fc8fc05"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdos85AffinePolarityBarrier.affine_deletion_barrier",
+      "title": "Every regular four-cycle-free graph requires superlinear deletion distance",
+      "file": "missions/erdos-85-four-cycle-threshold/goal.lean",
+      "natural_language_statement": "Let F be a finite field with q=2^k≥1024 elements. For every q-regular simple graph G on F×F without four-cycles, the number of edges of the graph b+d=ac missing from G is strictly greater than q^(3/2)/100. [Original source](https://www.erdosproblems.com/85) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-85-four-cycle-threshold/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-85-four-cycle-threshold/AUDIT.md)",
+      "source": "Erdős Problem 85, regular candidates and affine polarity partial theorem, https://www.erdosproblems.com/85",
+      "tags": [
+        "extremal-graph-theory",
+        "affine-polarity",
+        "finite-fields",
+        "four-cycles",
+        "erdos-problems"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "c60f19be7108b7f6730f4545450441910f24ca2d0abead3315508b380ec5c371"
+    }
+  ]
+}

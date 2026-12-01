@@ -55,7 +55,7 @@ jobs:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && github.repository == '1337isnot1337/solved-conjectures'
     environment: prove2me
     runs-on: ubuntu-24.04
-    timeout-minutes: 25
+    timeout-minutes: 60
     steps:
       - *checkout
       - *python

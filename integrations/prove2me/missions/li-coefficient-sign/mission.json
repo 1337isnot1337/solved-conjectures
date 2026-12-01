@@ -1,0 +1,45 @@
+{
+  "name": "A non-spider tree with unexpected elementary coefficient and eight triple-plus-pairs partitions",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeLiChromaticCoefficient.literal_tree_and_coefficients",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeLiChromaticCoefficient",
+      "title": "A non-spider tree with unexpected elementary coefficient and eight triple-plus-pairs partitions — definitions",
+      "file": "Definitions/Def_Prove2MeLiChromaticCoefficient.lean",
+      "natural_language_statement": "The literal tree is built from the five source paths. A connected partition has nonempty blocks covering each vertex exactly once, with each induced block connected. The chromatic polynomial sums over all actual proper colorings. For every alphabet of size at least 31, its expansion into products of elementary symmetric polynomials uses the same integer coefficient map.",
+      "source": "Ethan Y. H. Li, Problems 4.6 first question and 4.9, https://arxiv.org/abs/2503.09484v2",
+      "tags": [
+        "chromatic-symmetric-functions",
+        "trees",
+        "connected-partitions",
+        "elementary-basis"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "49a445a7bc78f488450117167f9756051ca6f37ff3df0706a755669a4665caa7"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeLiChromaticCoefficient.literal_tree_and_coefficients",
+      "title": "The actual 31-vertex tree and its two elementary coefficients",
+      "file": "missions/li-coefficient-sign/goal.lean",
+      "natural_language_statement": "The exhibited graph is a tree with unique degree-four vertex 0, exactly one leaf neighbor at that vertex, and at least two vertices of degree above two. It realizes every integer partition of 31 as a connected block-size multiset. There are eight of triple-plus-pairs type, whose elementary coefficient is 29, and the coefficient at eight pairs and five triples is −6304. [Original source](https://arxiv.org/abs/2503.09484v2) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/li-coefficient-sign/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/li-coefficient-sign/NOVELTY.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/li-coefficient-sign/LEAN.md)",
+      "source": "Ethan Y. H. Li, Problems 4.6 first question and 4.9, https://arxiv.org/abs/2503.09484v2",
+      "tags": [
+        "chromatic-symmetric-functions",
+        "trees",
+        "connected-partitions",
+        "elementary-basis"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "7be433dd5552f1f8479d61022eff7cf192f18956cf7cf013299a35ff35b730b6"
+    }
+  ]
+}

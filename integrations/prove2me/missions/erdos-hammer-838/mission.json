@@ -1,0 +1,65 @@
+{
+  "name": "Binary Erdős–Szekeres convex probability and balanced-substitution density",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "discrete-geometry"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdosHammerConvexDensities.binary_probability",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdosHammerConvexDensities",
+      "title": "Binary Erdős–Szekeres convex probability and balanced-substitution density — definitions",
+      "file": "Definitions/Def_Prove2MeErdosHammerConvexDensities.lean",
+      "natural_language_statement": "Finite words give the binary order type by lexicographic order and the first splitting bit of each increasing triple. A selected point must be outside every triangle of three other points. Distinct ordered samples are counted once. The cup and two-chain sequences are the displayed recurrences. For the planar extremum, general position excludes all collinear triples and convex position means every selected point is outside the convex hull of the rest. The supremum of fixed-size extremal densities is their limit by subsampling.",
+      "source": "Erdős–Hammer problem and Goaoc et al., arXiv:1811.02236, Proposition 17, https://www.erdosproblems.com/838",
+      "tags": [
+        "convex-position",
+        "order-types",
+        "erdos-szekeres",
+        "extremal-density",
+        "erdos-problems"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "e1eedde200a6ecd976464498a8395791f05622bcb7d9856b9fd51290e7b37ea7"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosHammerConvexDensities.binary_probability",
+      "title": "The actual binary order-type limit has the exact recurrence and exponent",
+      "file": "missions/erdos-hammer-838/goal.lean",
+      "natural_language_statement": "For every k≥2 the fraction of convex ordered k-samples from finite binary words converges to the stated two-chain recurrence. As k grows, its base-two logarithm differs from −k²/4 by at most C k log₂(k+1) for an absolute C. [Original source](https://www.erdosproblems.com/838) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-hammer-838/BINARY-LIMIT.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-hammer-838/DENSITY.md)",
+      "source": "Erdős–Hammer problem and Goaoc et al., arXiv:1811.02236, Proposition 17, https://www.erdosproblems.com/838",
+      "tags": [
+        "convex-position",
+        "order-types",
+        "erdos-szekeres",
+        "extremal-density",
+        "erdos-problems"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "7493a9835cb6202827382a65ac9fbcc996a2b4044547fe3ef5bbbd5fd76e8a27"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosHammerConvexDensities.extremal_density",
+      "title": "Minimum limiting density has decay exponent at least one half",
+      "file": "missions/erdos-hammer-838/extremal-density.lean",
+      "natural_language_statement": "For each k≥3, the minimum fraction of convex k-subsets among n planar points in general position converges as n tends to infinity. For every ε>0 and sufficiently large k the limiting density is at most 2^(-(1/2−ε)k²). [Original source](https://www.erdosproblems.com/838) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-hammer-838/BINARY-LIMIT.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-hammer-838/DENSITY.md)",
+      "source": "Erdős–Hammer problem and Goaoc et al., arXiv:1811.02236, Proposition 17, https://www.erdosproblems.com/838",
+      "tags": [
+        "convex-position",
+        "order-types",
+        "erdos-szekeres",
+        "extremal-density",
+        "erdos-problems"
+      ],
+      "readback": "extremal-density-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "73e3c4abdb82f6531b133fb79e31538f5637b5d30ceaeb375711ae414cac25d1"
+    }
+  ]
+}

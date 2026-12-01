@@ -1,0 +1,43 @@
+{
+  "name": "Chappelon–Ramírez Alfonsín–Stamate leaf-type counterexamples at infinitely many genera",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeNumericalSemigroupLeafType.infinite_counterfamily",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeNumericalSemigroupLeafType",
+      "title": "Chappelon–Ramírez Alfonsín–Stamate leaf-type counterexamples at infinitely many genera — definitions",
+      "file": "Definitions/Def_Prove2MeNumericalSemigroupLeafType.lean",
+      "natural_language_statement": "The genus counts gaps among the naturals. The type counts the actual pseudo-Frobenius integers. Above every gap each positive element of a leaf decomposes into a sum of two positive semigroup elements.",
+      "source": "Chappelon, Ramírez Alfonsín and Stamate, Numerical semigroup tree: type-representation, Conjecture 4.4, https://arxiv.org/html/2507.15006v2#S4.Thmconjecture4",
+      "tags": [
+        "numerical-semigroups",
+        "frobenius-numbers",
+        "extremal-combinatorics"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "90e9a7f8d61a008650527de7fde2f7a1b2a2b684a039b2fda859ace527cd8a78"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeNumericalSemigroupLeafType.infinite_counterfamily",
+      "title": "Uniform infinite counterexample family with exact genus and type",
+      "file": "missions/chappelon-ramirez-stamate-leaf-type/goal.lean",
+      "natural_language_statement": "For every natural s≥5, some leaf numerical semigroup has genus 3s²−2s+1 and type 2s²−4s+3, exceeding the ceiling of Conjecture 4.4 at that genus. [Original source](https://arxiv.org/html/2507.15006v2#S4.Thmconjecture4) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/chappelon-ramirez-stamate-leaf-type/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/chappelon-ramirez-stamate-leaf-type/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/ChappelonRamirezStamateLeafType.lean)",
+      "source": "Chappelon, Ramírez Alfonsín and Stamate, Numerical semigroup tree: type-representation, Conjecture 4.4, https://arxiv.org/html/2507.15006v2#S4.Thmconjecture4",
+      "tags": [
+        "numerical-semigroups",
+        "frobenius-numbers",
+        "extremal-combinatorics"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "4890f3b289e4bdee3a15b5614d908796abbf1de5f75daa718e81b888ab287e79"
+    }
+  ]
+}

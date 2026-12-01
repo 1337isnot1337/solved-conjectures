@@ -1,0 +1,59 @@
+{
+  "name": "Steinerberger’s sharp greedy-energy Fourier growth",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "analysis"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeGreedyFourier.quadratic_log_limsup",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeGreedyFourier",
+      "title": "Steinerberger’s sharp greedy-energy Fourier growth — definitions",
+      "file": "Definitions/Def_Prove2MeGreedyFourier.lean",
+      "natural_language_statement": "The periodic potential evaluates the quadratic Bernoulli polynomial at the fractional part. Each point after the first minimizes its total potential against all earlier points. The weighted Fourier sum runs over frequencies 1 through n, and distance to the nearest integer is the smaller of the fractional part and its complement.",
+      "source": "Stefan Steinerberger, Some Open Problems, §20 in the March 31, 2026 revision and §23, p. 25 in the archived January 6, 2025 revision, https://web.archive.org/web/20250520163530id_/https://faculty.washington.edu/steinerb/openproblems.pdf#page=25",
+      "tags": [
+        "analysis",
+        "fourier-analysis",
+        "greedy-sequences"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "3de7cb7cc7cb9bebd2c2eb02778fcac9ccc1664744c6071e278f9a28e7ecef10"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeGreedyFourier.quadratic_log_limsup",
+      "title": "The exact squared-logarithmic Fourier limsup",
+      "file": "missions/steinerberger-greedy-fourier/goal.lean",
+      "natural_language_statement": "For any sequence starting at one circle point and thereafter choosing an energy minimizer, the limsup of the weighted Fourier sum divided by the square of the natural logarithm of the sample size equals 1/(6 log 2). [Archived original source](https://web.archive.org/web/20250520163530id_/https://faculty.washington.edu/steinerb/openproblems.pdf#page=25) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steinerberger-greedy-fourier/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steinerberger-greedy-fourier/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/SteinerbergerGreedy.lean)",
+      "source": "Stefan Steinerberger, Some Open Problems, §20 in the March 31, 2026 revision and §23, p. 25 in the archived January 6, 2025 revision, https://web.archive.org/web/20250520163530id_/https://faculty.washington.edu/steinerb/openproblems.pdf#page=25",
+      "tags": [
+        "analysis",
+        "fourier-analysis",
+        "greedy-sequences"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "7d3c285bf3f748fd73dc39c8902aea591c5af7fcb810281adeedb10c9ed2e8ed"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeGreedyFourier.exact_frequency",
+      "title": "Exact Fourier magnitude for every positive frequency",
+      "file": "missions/steinerberger-greedy-fourier/exact-frequency.lean",
+      "natural_language_statement": "At every positive integer frequency l with dyadic valuation k, the absolute Fourier sum through the first n points equals 2^(k+1) times the distance from n/2^(k+1) to the nearest integer. [Archived original source](https://web.archive.org/web/20250520163530id_/https://faculty.washington.edu/steinerb/openproblems.pdf#page=25) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steinerberger-greedy-fourier/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steinerberger-greedy-fourier/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/SteinerbergerGreedy.lean)",
+      "source": "Stefan Steinerberger, Some Open Problems, §20 in the March 31, 2026 revision and §23, p. 25 in the archived January 6, 2025 revision, https://web.archive.org/web/20250520163530id_/https://faculty.washington.edu/steinerb/openproblems.pdf#page=25",
+      "tags": [
+        "analysis",
+        "fourier-analysis",
+        "greedy-sequences"
+      ],
+      "readback": "exact-frequency-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "75726173035febaf2d07953a5c84dd8633f9ee90fc3248a8b0b82c4b4213a6c4"
+    }
+  ]
+}

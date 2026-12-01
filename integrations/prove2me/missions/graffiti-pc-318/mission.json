@@ -1,0 +1,43 @@
+{
+  "name": "Graffiti.pc 318 on total domination and even graph distances",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeGraffiti318.conjecture_318",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeGraffiti318",
+      "title": "Graffiti.pc 318 on total domination and even graph distances — definitions",
+      "file": "Definitions/Def_Prove2MeGraffiti318.lean",
+      "natural_language_statement": "Total domination requires a neighbor for each vertex, including vertices in the chosen set. The missing edges are unordered complement edges. Even distance includes zero.",
+      "source": "Ermelinda DeLaViña, Written on the Wall II, Graffiti.pc Conjecture 318, https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/conjectures.json",
+      "tags": [
+        "graph-theory",
+        "domination",
+        "graph-distance"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "aa396684eb199731f381ba68b1afaa9f95d192cd55c96090628e097e45b8e84c"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeGraffiti318.conjecture_318",
+      "title": "Total dominating pairs and the common minimum size",
+      "file": "missions/graffiti-pc-318/goal.lean",
+      "natural_language_statement": "If a graph is connected of order at least two and the number of missing edges is at most the number of vertices at even distance from some vertex, every total dominating set contains a totally dominating edge, each inclusion-minimal total dominating set has size two, and the total domination number is two. [Original source](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/conjectures.json) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/graffiti-pc-318/PROOF.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/Graffiti318.lean)",
+      "source": "Ermelinda DeLaViña, Written on the Wall II, Graffiti.pc Conjecture 318, https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/conjectures.json",
+      "tags": [
+        "graph-theory",
+        "domination",
+        "graph-distance"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "166ba82a347d7be64966bed7475df2679028c63b185516a48238a096288a590c"
+    }
+  ]
+}

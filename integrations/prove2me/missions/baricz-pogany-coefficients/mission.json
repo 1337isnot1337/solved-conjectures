@@ -1,0 +1,43 @@
+{
+  "name": "Strict positivity of the Baricz–Pogány asymptotic coefficient differences",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "analysis"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeBariczPogany.positivity_and_bound",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeBariczPogany",
+      "title": "Strict positivity of the Baricz–Pogány asymptotic coefficient differences — definitions",
+      "file": "Definitions/Def_Prove2MeBariczPogany.lean",
+      "natural_language_statement": "The signed raw coefficient is the product over the first n positive odd integers divided by the displayed normalization. The formal quotient divides the order-ν series by the order-(ν+1) series. Each series has constant term one.",
+      "source": "Baricz and Pogány, Probabilistic and Analytical Aspects of the Symmetric and Generalized Kaiser–Bessel Window Function, §4.4, https://link.springer.com/article/10.1007/s00365-023-09627-3",
+      "tags": [
+        "bessel-functions",
+        "asymptotic-expansions",
+        "formal-power-series"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "8cd378a03cf653f5133209ef20fffeb504b21a4a441a4ccd61f4f5e9c584eae2"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeBariczPogany.positivity_and_bound",
+      "title": "The strict inequality and a positive explicit lower bound",
+      "file": "missions/baricz-pogany-coefficients/goal.lean",
+      "natural_language_statement": "For every real ν with absolute value below one half and every n≥2, the nth quotient coefficient minus (ν+1/2)^n is at least (n−1) times the signed raw asymptotic coefficient at ν and n−1, and that lower bound is positive. [Original source](https://link.springer.com/article/10.1007/s00365-023-09627-3) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/baricz-pogany-coefficients/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/baricz-pogany-coefficients/NOVELTY.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/BariczPogany.lean)",
+      "source": "Baricz and Pogány, Probabilistic and Analytical Aspects of the Symmetric and Generalized Kaiser–Bessel Window Function, §4.4, https://link.springer.com/article/10.1007/s00365-023-09627-3",
+      "tags": [
+        "bessel-functions",
+        "asymptotic-expansions",
+        "formal-power-series"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "4a662a66ea5e35a3acd8a3e38d307f01142f2bda8d3acbcb088227d924c84c04"
+    }
+  ]
+}

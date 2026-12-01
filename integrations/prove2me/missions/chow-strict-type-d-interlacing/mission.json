@@ -1,0 +1,59 @@
+{
+  "name": "Strict consecutive interlacing of type-D Eulerian polynomials",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeChowStrictTypeD.strict_interlacing",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeChowStrictTypeD",
+      "title": "Strict consecutive interlacing of type-D Eulerian polynomials — definitions",
+      "file": "Definitions/Def_Prove2MeChowStrictTypeD.lean",
+      "natural_language_statement": "A sign choice selects the negative entries of a permutation of the absolute values one through n. Sum the descent monomials over exactly the sign choices with even parity. The statistic counts adjacent decreases and the additional test that the first two entries sum to a negative number.",
+      "source": "Chow, §§2 and 5, strict strengthening of the consecutive interlacing question, https://doi.org/10.1016/j.jmaa.2022.126019",
+      "tags": [
+        "eulerian-polynomials",
+        "signed-permutations",
+        "interlacing"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "4bead0a320c0b7694bb14538ba9937a55e52b360ff064c0bf46892a066f1324e"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeChowStrictTypeD.strict_interlacing",
+      "title": "Strict consecutive interlacing from rank three",
+      "file": "missions/chow-strict-type-d-interlacing/goal.lean",
+      "natural_language_statement": "For every rank n≥3, Dₙ and Dₙ₊₁ have n and n+1 ordered distinct real zeros, respectively, with each zero of Dₙ strictly between the corresponding adjacent pair for Dₙ₊₁. [Original source](https://doi.org/10.1016/j.jmaa.2022.126019) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/chow-conjecture/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/chow-conjecture/NOVELTY.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/chow-conjecture/README.md)",
+      "source": "Chow, §§2 and 5, strict strengthening of the consecutive interlacing question, https://doi.org/10.1016/j.jmaa.2022.126019",
+      "tags": [
+        "eulerian-polynomials",
+        "signed-permutations",
+        "interlacing"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "1201343e4d71f53795ff32903e8f7db0de2a874dbcbaaf9d8c649609866b8693"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeChowStrictTypeD.common_root_rank_two",
+      "title": "The rank-two boundary has a common root",
+      "file": "missions/chow-strict-type-d-interlacing/common-root-rank-two.lean",
+      "natural_language_statement": "At rank two the polynomial equals (X+1)², and the rank-three polynomial also vanishes at −1. [Original source](https://doi.org/10.1016/j.jmaa.2022.126019) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/chow-conjecture/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/chow-conjecture/NOVELTY.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/chow-conjecture/README.md)",
+      "source": "Chow, §§2 and 5, strict strengthening of the consecutive interlacing question, https://doi.org/10.1016/j.jmaa.2022.126019",
+      "tags": [
+        "eulerian-polynomials",
+        "signed-permutations",
+        "interlacing"
+      ],
+      "readback": "common-root-rank-two-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "9f70af250a93f7ecec94043e05bf05c9e7b7d2ef3cd772f6058a2b3f0273b43d"
+    }
+  ]
+}

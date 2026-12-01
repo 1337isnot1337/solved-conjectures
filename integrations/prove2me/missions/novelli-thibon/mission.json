@@ -1,0 +1,45 @@
+{
+  "name": "The signed Schur-coefficient monomial product of Novelli–Thibon",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "algebra"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeNovelliThibonMonomialProduct.monomial_product",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeNovelliThibonMonomialProduct",
+      "title": "The signed Schur-coefficient monomial product of Novelli–Thibon — definitions",
+      "file": "Definitions/Def_Prove2MeNovelliThibonMonomialProduct.lean",
+      "natural_language_statement": "The French diagram has weakly decreasing row lengths from bottom to top. An attack is left to right on a row or from an upper cell to a strictly left cell in the next lower row. The actual filling formula subtracts the arms of strict vertical descents from the attack inversion count and supplies an independent leg parameter at every such descent. The Schur functions count semistandard tableaux. The exponent vectors are signed Laurent exponent vectors, with the coefficients determined by all finite-alphabet evaluations at independent positive parameters. The auxiliary tableau count uses bijective labels with the first two in the prescribed vertical pair.",
+      "source": "Novelli and Thibon, Conjecture 5.7 and equation (88), with the index corrected by the source example, https://arxiv.org/html/2502.09072v2#S5.SS7",
+      "tags": [
+        "symmetric-functions",
+        "macdonald-polynomials",
+        "schur-functions",
+        "tableaux"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "0e21b46c41eb165290d6ec7abf59c97e309a3d7c3ca287a7797e1af143e0d520"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeNovelliThibonMonomialProduct.monomial_product",
+      "title": "The q and t exponents of every signed monomial product",
+      "file": "missions/novelli-thibon/goal.lean",
+      "natural_language_statement": "For every partition μ of n≥1, the finite-alphabet modified Macdonald family has Laurent Schur coordinates. For each Schur index λ, the signed q-exponent sum is the tableau count d_λ times the sum of binomial(μ_r,2). The signed t_j-exponent sum is d_λ times μ_(j+1) for every leg parameter j. [Original source](https://arxiv.org/html/2502.09072v2#S5.SS7) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/novelli-thibon/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/novelli-thibon/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/novelli-thibon/FORMALIZATION.md)",
+      "source": "Novelli and Thibon, Conjecture 5.7 and equation (88), with the index corrected by the source example, https://arxiv.org/html/2502.09072v2#S5.SS7",
+      "tags": [
+        "symmetric-functions",
+        "macdonald-polynomials",
+        "schur-functions",
+        "tableaux"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "2fad522ed9ad7febacb9ba92bad70682f3073ec0df606ec35f31cdc9dbd8c4cc"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+A single finite subset realizes any prescribed nonempty finite set of lengths at least two simultaneously in the ordinary and unit-meeting finitary power monoids of every Dedekind-finite monoid with infinitely many distinct positive powers of some element.
+
+Yushuang Fan and Salvatore Tringali posed the conjecture and established the transfer principles. The Solved Conjectures proof constructs all finite spectra and formalizes the transfers.
+
+[Original source](https://imsc.uni-graz.at/tringali/docs/Fan%26Tringali_-_PMs.pdf) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/fan-tringali-power-monoid-lengths/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/fan-tringali-power-monoid-lengths/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/fan-tringali-power-monoid-lengths/LEAN.md)

@@ -1,0 +1,5 @@
+**Induced pattern.** Let V be a vertex type, k a natural number, G a simple graph on V, and P a relation on the labels {i ∈ ℕ ∣ i < k}. G induces P exactly when there exists an injection f from the labels into V with f(i) adjacent to f(j) in G if and only if P(i,j) holds, for every ordered pair of labels i,j, including i = j. If k = 0, the empty injection and absence of pairs make the condition hold.
+
+**Path span.** For any simple graph G on a vertex type V, its path span is the supremum in ℕ ∪ {∞} of the chromatic numbers obtained by taking every finite walk between any vertices u and v whose vertex list has no repeats, and inducing a subgraph of G on the set of that walk's vertices. The induced subgraph includes every G-edge between its vertices. Walks of length zero are included. For a graph with no vertices the supremum is zero, and an unbounded set of chromatic numbers has supremum ∞.
+
+**Co-diamond pattern.** For labels i,j ∈ {0,1,2,3}, the relation holds exactly when i = 0 and j = 1, or i = 1 and j = 0. Its only undirected edge is between 0 and 1, and labels 2 and 3 are isolated.

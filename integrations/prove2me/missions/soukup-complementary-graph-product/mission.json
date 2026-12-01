@@ -1,0 +1,62 @@
+{
+  "name": "The exact connected components of the two-pair matching-step graph",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeSoukupMatchingComponents.matching_components",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeSoukupMatchingComponents",
+      "title": "The exact connected components of the two-pair matching-step graph — definitions",
+      "file": "Definitions/Def_Prove2MeSoukupMatchingComponents.lean",
+      "natural_language_statement": "Pairs use two distinct endpoints on one shore. The auxiliary relation is symmetric and allows either matching of a pair to an opposite-shore pair. Ordering the stored endpoints has no effect on these tests or the component result for matchable pairs. The component comparison considers both endpoint bijections in the original bipartite relation.",
+      "source": "Soukup, Problem 1.4, ZFC matching-component lemma, https://arxiv.org/html/2610.08027v1#S1",
+      "tags": [
+        "infinite-graphs",
+        "categorical-products",
+        "matchings",
+        "connected-components"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "f5c423639ebb1409604da80c88409c210ca813a3117a15020431217f664d1243"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeSoukupMatchingComponents.matching_components",
+      "title": "Matchable pairs are classified by the unordered pair of original components",
+      "file": "missions/soukup-complementary-graph-product/goal.lean",
+      "natural_language_statement": "For every bipartite relation R on arbitrary sets, any two matchable same-shore pairs are in the same matching-step auxiliary component if and only if their original endpoint components agree under one of the two bijections of the endpoints. [Original source](https://arxiv.org/html/2610.08027v1#S1) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/soukup-complementary-graph-product/COMPONENTS.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/soukup-complementary-graph-product/REVIEW.md)",
+      "source": "Soukup, Problem 1.4, ZFC matching-component lemma, https://arxiv.org/html/2610.08027v1#S1",
+      "tags": [
+        "infinite-graphs",
+        "categorical-products",
+        "matchings",
+        "connected-components"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "5ffdfc2233a3fee045b4189290f7c233eda53e00f8eff1a43b5ab248dcad3895"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeSoukupMatchingComponents.leaf_obstruction",
+      "title": "The only unmatchable pair with nonisolated endpoints has one common sole neighbor",
+      "file": "missions/soukup-complementary-graph-product/leaf-obstruction.lean",
+      "natural_language_statement": "For distinct x,y in the first shore, assume each has a neighbor. Their pair is unmatchable exactly when both have the same unique neighbor. [Original source](https://arxiv.org/html/2610.08027v1#S1) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/soukup-complementary-graph-product/COMPONENTS.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/soukup-complementary-graph-product/REVIEW.md)",
+      "source": "Soukup, Problem 1.4, ZFC matching-component lemma, https://arxiv.org/html/2610.08027v1#S1",
+      "tags": [
+        "infinite-graphs",
+        "categorical-products",
+        "matchings",
+        "connected-components"
+      ],
+      "readback": "leaf-obstruction-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "00f603b8f55a4e650d82d68f7c21e83df2cb7ec351937c6ec02eea2b0412302c"
+    }
+  ]
+}

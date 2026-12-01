@@ -1,0 +1,5 @@
+For any vertex type V in any universe, simple graph G on V, and finite subset S of V, the independence condition is as follows. A finite subset is independent when every pair of vertices in it is nonadjacent. The empty subset qualifies.
+
+For any vertex type V in any universe and simple graph on V, use the following criterion. A finite subset is independent when every pair of vertices in it is nonadjacent. A graph is nearly bipartite when for every natural number t, every finite subset of exactly 2t vertices has an independent subset of exactly t vertices. At t = 0 the empty subset is witnessed by itself, and a value of t for which there is no subset of size 2t imposes no condition.
+
+For any vertex type V in any universe and simple graph on V, use the following criterion. The deletion condition holds when some finite set D of at most five vertices and some Boolean coloring of all vertices make every adjacent pair outside D receive different colors. The set D may be empty, and if the graph has at most five vertices one may take all vertices in D.

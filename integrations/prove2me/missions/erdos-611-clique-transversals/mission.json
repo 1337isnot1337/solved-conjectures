@@ -1,0 +1,62 @@
+{
+  "name": "Near-linear maximal-independent-set transversals and a sublinear bound with no induced biclique",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeBollobasErdosTuzaTransversals.near_linear_lower_bound",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeBollobasErdosTuzaTransversals",
+      "title": "Near-linear maximal-independent-set transversals and a sublinear bound with no induced biclique — definitions",
+      "file": "Definitions/Def_Prove2MeBollobasErdosTuzaTransversals.lean",
+      "natural_language_statement": "A maximal independent set is independent and every vertex outside it has a neighbor in it. Transversals must meet every such set at or above the given real size cutoff. An induced biclique has all cross edges and no edges within either side.",
+      "source": "Bollobás–Erdős–Tuza, Erdős Problem 611, maximal-independent-set formulation, https://www.erdosproblems.com/611",
+      "tags": [
+        "extremal-graph-theory",
+        "independent-sets",
+        "transversals",
+        "erdos-problems"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "68a3eafcf6b707ff4b67606d48e0ff6e95e04effec693c969aa8d44572eb1e56"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeBollobasErdosTuzaTransversals.near_linear_lower_bound",
+      "title": "No fixed power saving in a transversal bound",
+      "file": "missions/erdos-611-clique-transversals/goal.lean",
+      "natural_language_statement": "For every real c with 0<c<1 there are C>0 and N so that for every n≥N an n-vertex graph has every maximal independent set of size at least cn, yet any transversal of those sets has size at least n exp(−C√(log n·log log n)). [Original source](https://www.erdosproblems.com/611) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-611-clique-transversals/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-611-clique-transversals/AUDIT.md)",
+      "source": "Bollobás–Erdős–Tuza, Erdős Problem 611, maximal-independent-set formulation, https://www.erdosproblems.com/611",
+      "tags": [
+        "extremal-graph-theory",
+        "independent-sets",
+        "transversals",
+        "erdos-problems"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "a0af447d1ef37360a900f0618d81c924829b3aa4c4a6345927c7075e4200b80c"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeBollobasErdosTuzaTransversals.induced_biclique_upper_bound",
+      "title": "A sublinear transversal bound for induced-biclique-free graphs",
+      "file": "missions/erdos-611-clique-transversals/induced-biclique-upper-bound.lean",
+      "natural_language_statement": "For every s,t≥2 and 0<c<1, all sufficiently large graphs with no induced K_(s,t) have a transversal meeting every maximal independent set of size at least cn, with at most C n / log log n vertices. [Written upper bound](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-611-clique-transversals/INDUCED-BICLIQUES.md) [Original source](https://www.erdosproblems.com/611) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-611-clique-transversals/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-611-clique-transversals/AUDIT.md)",
+      "source": "Bollobás–Erdős–Tuza, Erdős Problem 611, maximal-independent-set formulation, https://www.erdosproblems.com/611",
+      "tags": [
+        "extremal-graph-theory",
+        "independent-sets",
+        "transversals",
+        "erdos-problems"
+      ],
+      "readback": "induced-biclique-upper-bound-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "8c9385be36545c0ad23c0b452ca8c0a681e89422a74f00625178873d10ccbd61"
+    }
+  ]
+}

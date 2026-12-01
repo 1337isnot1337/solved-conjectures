@@ -1,0 +1,62 @@
+{
+  "name": "Maximum chromatic numbers for five to eight integer distances, conditional on runner classifications",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeOravcovaSotakConditional.relative_classification",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeOravcovaSotakConditional",
+      "title": "Maximum chromatic numbers for five to eight integer distances, conditional on runner classifications — definitions",
+      "file": "Definitions/Def_Prove2MeOravcovaSotakConditional.lean",
+      "natural_language_statement": "The list represents a finite set of distinct positive speeds with gcd one. Loneliness is the maximum over one period of the least distance to an integer. The four structural hypotheses give the explicit permitted families and complete sporadic tables in each size. The actual distance graph joins integers whose positive absolute difference is in the list.",
+      "source": "Oravcová and Soták, On a problem concerning integer distance graphs, Conjecture 2.7, https://arxiv.org/abs/2401.12347",
+      "tags": [
+        "distance-graphs",
+        "graph-coloring",
+        "lonely-runner",
+        "conditional-theorem"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "d9fb51c6fac3ec5d5aa0064bdb077ca37f16b7ad336212d4bc8cd0d706a2f0c7"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeOravcovaSotakConditional.relative_classification",
+      "title": "The exact conditional classification at all four sizes",
+      "file": "missions/oravcova-sotak/goal.lean",
+      "natural_language_statement": "Assuming R5 through R8, a primitive positive distance set D with k in {5,6,7,8} has chromatic number k+1 exactly for the given infinite family and the three specified exceptions. [Original source](https://arxiv.org/abs/2401.12347) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/oravcova-sotak/PROOF.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/OravcovaSotakClassification.lean)",
+      "source": "Oravcová and Soták, On a problem concerning integer distance graphs, Conjecture 2.7, https://arxiv.org/abs/2401.12347",
+      "tags": [
+        "distance-graphs",
+        "graph-coloring",
+        "lonely-runner",
+        "conditional-theorem"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "6605eac7113c7ccd44a554557ebac8e970285a80395f916c4e699932791e2fc1"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeOravcovaSotakConditional.relative_clique_conclusion",
+      "title": "The original conclusion on the four sizes",
+      "file": "missions/oravcova-sotak/relative-clique-conclusion.lean",
+      "natural_language_statement": "Under the same hypotheses, a primitive k-distance set with chromatic number k+1 is the exceptional five-element set, an instance of the Oravcová–Soták family, or contains a k-clique in the integer distance graph. [Original source](https://arxiv.org/abs/2401.12347) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/oravcova-sotak/PROOF.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/OravcovaSotakClassification.lean)",
+      "source": "Oravcová and Soták, On a problem concerning integer distance graphs, Conjecture 2.7, https://arxiv.org/abs/2401.12347",
+      "tags": [
+        "distance-graphs",
+        "graph-coloring",
+        "lonely-runner",
+        "conditional-theorem"
+      ],
+      "readback": "relative-clique-conclusion-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "d43ea2caf4db0f2a1ff2b0a885b68afed60c5b40a8b5f9d6ae2237a3732774f9"
+    }
+  ]
+}

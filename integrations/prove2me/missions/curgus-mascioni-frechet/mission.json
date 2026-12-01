@@ -1,0 +1,91 @@
+{
+  "name": "Extremizers for differential perturbations of complex polynomial roots",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "analysis"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeCurgusMascioniFrechet.attainment",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeCurgusMascioniFrechet",
+      "title": "Extremizers for differential perturbations of complex polynomial roots — definitions",
+      "file": "Definitions/Def_Prove2MeCurgusMascioniFrechet.lean",
+      "natural_language_statement": "The operator is the sum of constant multiples of the iterated formal derivative. Match the two root multisets including every multiplicity by choosing simultaneous labels. For each match take the largest distance, then minimize over all matches. The diameter uses all pairs of roots of the input polynomial.",
+      "source": "Ćurgus and Mascioni, Perturbations of roots under linear transformations of polynomials, §8 and Example 12.3, https://arxiv.org/abs/math/0502027",
+      "tags": [
+        "polynomials",
+        "complex-analysis",
+        "bottleneck-matching"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "1cacccec723758d66b197cf75a12f8883577c480401853ca221de50c889c86c8"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeCurgusMascioniFrechet.attainment",
+      "title": "Attainment in every nontrivial degree-at-most space",
+      "file": "missions/curgus-mascioni-frechet/goal.lean",
+      "natural_language_statement": "For every n≥1 and every differential operator of order at most n with nonzero constant term, some complex polynomial of positive degree at most n attains the maximum possible root bottleneck distance from its image. [Original source](https://arxiv.org/abs/math/0502027) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/curgus-mascioni-frechet/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/curgus-mascioni-frechet/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/curgus-mascioni-frechet/FORMALIZATION.md)",
+      "source": "Ćurgus and Mascioni, Perturbations of roots under linear transformations of polynomials, §8 and Example 12.3, https://arxiv.org/abs/math/0502027",
+      "tags": [
+        "polynomials",
+        "complex-analysis",
+        "bottleneck-matching"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "fcad95553738ddb3096cafa9ad00fccf175d9ba4f9b04eb78f262c443a1e54f9"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeCurgusMascioniFrechet.loss_at_infinity",
+      "title": "Exact lower-degree bound at large root diameter",
+      "file": "missions/curgus-mascioni-frechet/loss-at-infinity.lean",
+      "natural_language_statement": "For n≥2, the supremum for exact-degree-n polynomials with root diameter at least R tends, as R tends to positive infinity, to the optimum for polynomials of positive degree at most n−1 under the same operator. [Original source](https://arxiv.org/abs/math/0502027) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/curgus-mascioni-frechet/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/curgus-mascioni-frechet/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/curgus-mascioni-frechet/FORMALIZATION.md)",
+      "source": "Ćurgus and Mascioni, Perturbations of roots under linear transformations of polynomials, §8 and Example 12.3, https://arxiv.org/abs/math/0502027",
+      "tags": [
+        "polynomials",
+        "complex-analysis",
+        "bottleneck-matching"
+      ],
+      "readback": "loss-at-infinity-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "d752f3a0b7d115f8112219960d1305b9bde953e64c410701deec2e4156e026c4"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeCurgusMascioniFrechet.quadratic_nonuniqueness",
+      "title": "A continuum of maximizing root diameters",
+      "file": "missions/curgus-mascioni-frechet/quadratic-nonuniqueness.lean",
+      "natural_language_statement": "For the quadratic operator I plus one half of the second derivative, the maximum distance is one. Every polynomial X²−w for real w in [0,1] attains it, with root diameter 2√w. [Original source](https://arxiv.org/abs/math/0502027) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/curgus-mascioni-frechet/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/curgus-mascioni-frechet/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/curgus-mascioni-frechet/FORMALIZATION.md)",
+      "source": "Ćurgus and Mascioni, Perturbations of roots under linear transformations of polynomials, §8 and Example 12.3, https://arxiv.org/abs/math/0502027",
+      "tags": [
+        "polynomials",
+        "complex-analysis",
+        "bottleneck-matching"
+      ],
+      "readback": "quadratic-nonuniqueness-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "509a4230b3d6318aa5c678fe5798d25e18b06bd8823c6a66d36166003dda932c"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeCurgusMascioniFrechet.cubic_example",
+      "title": "The original cubic operator’s exact value and equality cases",
+      "file": "missions/curgus-mascioni-frechet/cubic-example.lean",
+      "natural_language_statement": "For I+(2/3)D+(2/9)D²−(4/27)D³, the degree-at-most-three maximum is two. A nonconstant polynomial of degree at most three attains it exactly when it is a nonzero scalar multiple of a translate of (X−1)²(X+1). [Original source](https://arxiv.org/abs/math/0502027) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/curgus-mascioni-frechet/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/curgus-mascioni-frechet/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/curgus-mascioni-frechet/FORMALIZATION.md)",
+      "source": "Ćurgus and Mascioni, Perturbations of roots under linear transformations of polynomials, §8 and Example 12.3, https://arxiv.org/abs/math/0502027",
+      "tags": [
+        "polynomials",
+        "complex-analysis",
+        "bottleneck-matching"
+      ],
+      "readback": "cubic-example-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "dd58de923c8710295fb5fb881239723a3cf776f8d98387d0ba6768bd7cd03f15"
+    }
+  ]
+}

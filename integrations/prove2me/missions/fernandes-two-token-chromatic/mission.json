@@ -1,0 +1,43 @@
+{
+  "name": "Fernandes et al.’s two-token chromatic conjecture has a counterexample",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeTokenChromatic.counterexample",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeTokenChromatic",
+      "title": "Fernandes et al.’s two-token chromatic conjecture has a counterexample — definitions",
+      "file": "Definitions/Def_Prove2MeTokenChromatic.lean",
+      "natural_language_statement": "The vertices are unordered two-element subsets. Adjacency is a single token move along an original edge.",
+      "source": "Fernandes, Lintzmayer, Peña, Santos, Trujillo-Negrete and Zamora, Conjecture A.1, https://doi.org/10.1016/j.disc.2025.114951",
+      "tags": [
+        "graph-theory",
+        "graph-coloring",
+        "token-graphs"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "f42eb3e3cdb809f99ff0ec001f91c2b07869fce9807fdaa63a68284284f6c67b"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeTokenChromatic.counterexample",
+      "title": "An eleven-vertex graph with a strictly lower two-token chromatic number",
+      "file": "missions/fernandes-two-token-chromatic/goal.lean",
+      "natural_language_statement": "There is a graph on eleven vertices with chromatic number six whose graph of unordered two-token configurations has chromatic number five. [Original source](https://doi.org/10.1016/j.disc.2025.114951) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/fernandes-two-token-chromatic/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/fernandes-two-token-chromatic/REVIEW.md)",
+      "source": "Fernandes, Lintzmayer, Peña, Santos, Trujillo-Negrete and Zamora, Conjecture A.1, https://doi.org/10.1016/j.disc.2025.114951",
+      "tags": [
+        "graph-theory",
+        "graph-coloring",
+        "token-graphs"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "4de4dfb8d21cbeb3801f52886a9fc33e36416907d89dddbca25db0b7a1dc9b71"
+    }
+  ]
+}

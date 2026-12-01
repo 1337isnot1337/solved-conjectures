@@ -1,0 +1,59 @@
+{
+  "name": "Hausdorff-null badly approximable points after irrational continued-fraction translations",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeSimmonsWeissHausdorff.irrational_translation",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeSimmonsWeissHausdorff",
+      "title": "Hausdorff-null badly approximable points after irrational continued-fraction translations — definitions",
+      "file": "Definitions/Def_Prove2MeSimmonsWeissHausdorff.lean",
+      "natural_language_statement": "The finite approximants are evaluated from the last positive digit backward. The digit set contains the limits of all infinite streams of allowed digits. Bad approximation is one positive lower bound on the denominator-squared error over every rational fraction.",
+      "source": "Simmons and Weiss, Random walks on homogeneous spaces and Diophantine approximation on fractals, Example 9.2, https://eprints.whiterose.ac.uk/id/eprint/145241/1/BQ_and_BA.pdf#page=33",
+      "tags": [
+        "diophantine-approximation",
+        "continued-fractions",
+        "hausdorff-measure"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "b2a7da5aa4b52f08e3b41c784c883a68710065b96c424359db7dab2bb059565c"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeSimmonsWeissHausdorff.irrational_translation",
+      "title": "The natural Hausdorff measure in every irrational translate",
+      "file": "missions/simmons-weiss-hausdorff/goal.lean",
+      "natural_language_statement": "For each N≥2, let K be the set of real infinite continued fractions with leading term zero and every subsequent digit between one and N. For every irrational θ, the intersection of K+θ with the badly approximable reals has Hausdorff measure zero in dimension dimH K. [Original source](https://eprints.whiterose.ac.uk/id/eprint/145241/1/BQ_and_BA.pdf#page=33) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/simmons-weiss-hausdorff/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/simmons-weiss-hausdorff/AUDIT.md)",
+      "source": "Simmons and Weiss, Random walks on homogeneous spaces and Diophantine approximation on fractals, Example 9.2, https://eprints.whiterose.ac.uk/id/eprint/145241/1/BQ_and_BA.pdf#page=33",
+      "tags": [
+        "diophantine-approximation",
+        "continued-fractions",
+        "hausdorff-measure"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "b885bdccd1404cb8349616724a2366a5eebcffd255812fe4c2ca14fcc4ac1ba1"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeSimmonsWeissHausdorff.mobius_extension",
+      "title": "The same nullity for non-projectively-rational maps",
+      "file": "missions/simmons-weiss-hausdorff/mobius-extension.lean",
+      "natural_language_statement": "For each N≥2, the same critical-dimensional Hausdorff nullity holds after applying any invertible real fractional-linear map that cannot be represented by a rational matrix up to a common nonzero real factor. The pole is removed. [Original source](https://eprints.whiterose.ac.uk/id/eprint/145241/1/BQ_and_BA.pdf#page=33) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/simmons-weiss-hausdorff/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/simmons-weiss-hausdorff/AUDIT.md)",
+      "source": "Simmons and Weiss, Random walks on homogeneous spaces and Diophantine approximation on fractals, Example 9.2, https://eprints.whiterose.ac.uk/id/eprint/145241/1/BQ_and_BA.pdf#page=33",
+      "tags": [
+        "diophantine-approximation",
+        "continued-fractions",
+        "hausdorff-measure"
+      ],
+      "readback": "mobius-extension-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "ba4ced9a4d65190acece2a34a88d6f701f826f4dfcbf4fb52152109de7548826"
+    }
+  ]
+}

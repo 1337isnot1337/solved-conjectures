@@ -1,0 +1,62 @@
+{
+  "name": "Exact simple-root count for the refined Fuss–Dyck enumerator",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeAlexanderssonFussCatalanSimpleRoots.simple_negative_roots",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeAlexanderssonFussCatalanSimpleRoots",
+      "title": "Exact simple-root count for the refined Fuss–Dyck enumerator — definitions",
+      "file": "Definitions/Def_Prove2MeAlexanderssonFussCatalanSimpleRoots.lean",
+      "natural_language_statement": "True is a north step and false is an east step. Every prefix stays on or above the diagonal by having at most m times as many east steps as north steps. The polynomial selects words with the given exact NE count and weights them by the number of contiguous NNE patterns.",
+      "source": "Per Alexandersson, refined Fuss–Catalan question and the later exact simple-root count, https://www.symmetricfunctions.com/realRootedOpenProblems.htm",
+      "tags": [
+        "dyck-paths",
+        "fuss-catalan",
+        "polynomial-roots",
+        "pattern-enumeration"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "d5ab13c07b44115ae8c42aa074f12151ee81a4f9993a47a5973c489028b4e733"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeAlexanderssonFussCatalanSimpleRoots.simple_negative_roots",
+      "title": "The nonconstant enumerator has one simple zero and a prescribed number of simple negative zeros",
+      "file": "missions/alexandersson-fuss-catalan/goal.lean",
+      "natural_language_statement": "For m,n≥1 and 1≤k<n, the enumerator is a positive scalar times X times a monic product of min(k−1,n−k−1) distinct negative linear factors. [Original source](https://www.symmetricfunctions.com/realRootedOpenProblems.htm) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/alexandersson-fuss-catalan/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/alexandersson-fuss-catalan/NOVELTY.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/FussRoots.lean)",
+      "source": "Per Alexandersson, refined Fuss–Catalan question and the later exact simple-root count, https://www.symmetricfunctions.com/realRootedOpenProblems.htm",
+      "tags": [
+        "dyck-paths",
+        "fuss-catalan",
+        "polynomial-roots",
+        "pattern-enumeration"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "627236bfc1ef1a7d81fe4c7d3ec261819fe396e8f86bcacfc409f501a27c80df"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeAlexanderssonFussCatalanSimpleRoots.constant_boundary",
+      "title": "The peak count equal to n gives the positive constant",
+      "file": "missions/alexandersson-fuss-catalan/constant-boundary.lean",
+      "natural_language_statement": "For m,n≥1, the enumerator with n NE patterns is the positive constant binomial(mn+1,n)/(mn+1). [Original source](https://www.symmetricfunctions.com/realRootedOpenProblems.htm) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/alexandersson-fuss-catalan/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/alexandersson-fuss-catalan/NOVELTY.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/FussRoots.lean)",
+      "source": "Per Alexandersson, refined Fuss–Catalan question and the later exact simple-root count, https://www.symmetricfunctions.com/realRootedOpenProblems.htm",
+      "tags": [
+        "dyck-paths",
+        "fuss-catalan",
+        "polynomial-roots",
+        "pattern-enumeration"
+      ],
+      "readback": "constant-boundary-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "fea5a374907dc50026a2cded5f2f02d50c7072060662ea90fdf6242017c8e86e"
+    }
+  ]
+}

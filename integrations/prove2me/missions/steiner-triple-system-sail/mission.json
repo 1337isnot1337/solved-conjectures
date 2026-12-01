@@ -1,0 +1,43 @@
+{
+  "name": "Monochromatic sails in all two-colored Steiner triple systems",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeSteinerSailSupersaturation.monochromatic_sail_bound",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeSteinerSailSupersaturation",
+      "title": "Monochromatic sails in all two-colored Steiner triple systems — definitions",
+      "file": "Definitions/Def_Prove2MeSteinerSailSupersaturation.lean",
+      "natural_language_statement": "Each pair lies in a unique three-point block. A center outside a transversal and its three spoke blocks determine a sail. Count each center–transversal pair once when all four blocks have the transversal color.",
+      "source": "Granath, Gyárfás, Hardee, Watson and Wu, pp. 3 and 9, and Gyárfás Question 2.8, https://users.renyi.hu/~gyarfas/Cikkek/182_jcd1.pdf",
+      "tags": [
+        "design-theory",
+        "ramsey-theory",
+        "hypergraphs"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "a8cfa211a2bb1f65c9760687e5a4ab5070fa750afb1843205d1d5726f8a08a89"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeSteinerSailSupersaturation.monochromatic_sail_bound",
+      "title": "Quantitative all-orders monochromatic sail bound",
+      "file": "missions/steiner-triple-system-sail/goal.lean",
+      "natural_language_statement": "Let n>1 and let L be the number of monochromatic sails in any two-coloring of the blocks of a Steiner triple system of order n. Then (294n−288)L≥n(n−1)[n(n−3)−81(n−1)]. [Original source](https://users.renyi.hu/~gyarfas/Cikkek/182_jcd1.pdf) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steiner-triple-system-sail/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steiner-triple-system-sail/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/SteinerSailTheorems.lean)",
+      "source": "Granath, Gyárfás, Hardee, Watson and Wu, pp. 3 and 9, and Gyárfás Question 2.8, https://users.renyi.hu/~gyarfas/Cikkek/182_jcd1.pdf",
+      "tags": [
+        "design-theory",
+        "ramsey-theory",
+        "hypergraphs"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "c687027e5e94eb7436a1f5ea2f5b25dc35072fea466eaa8eb5f59087cdb8febf"
+    }
+  ]
+}

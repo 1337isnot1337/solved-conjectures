@@ -1,0 +1,45 @@
+{
+  "name": "A nonreal root of the length-17 parking-function excedance polynomial",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeAlexanderssonParkingExcedance.nonreal_length_seventeen",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeAlexanderssonParkingExcedance",
+      "title": "A nonreal root of the length-17 parking-function excedance polynomial — definitions",
+      "file": "Definitions/Def_Prove2MeAlexanderssonParkingExcedance.lean",
+      "natural_language_statement": "The indices and letters are zero based. A word is a parking word when at least i+1 of its entries are at most i for every i. Each strict excedance contributes one to the monomial exponent.",
+      "source": "Per Alexandersson’s real-rooted open-problem list, parking-function excedances, https://www.symmetricfunctions.com/realRootedOpenProblems.htm",
+      "tags": [
+        "parking-functions",
+        "excedances",
+        "enumerative-combinatorics",
+        "polynomial-roots"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "8c01d38d05ed59356d3dfc48e7f81695183e33d5d812b2c554e90d40b0f5c437"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeAlexanderssonParkingExcedance.nonreal_length_seventeen",
+      "title": "The actual parking-word enumerator has a nonreal root",
+      "file": "missions/alexandersson-parking-excedance/goal.lean",
+      "natural_language_statement": "With every parking word of length 17 counted once and weighted by z to the number of positions i with a_i>i, its enumerator vanishes at a complex number with nonzero imaginary part. [Original source](https://www.symmetricfunctions.com/realRootedOpenProblems.htm) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/alexandersson-parking-excedance/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/alexandersson-parking-excedance/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/alexandersson-parking-excedance/FORMALIZATION.md)",
+      "source": "Per Alexandersson’s real-rooted open-problem list, parking-function excedances, https://www.symmetricfunctions.com/realRootedOpenProblems.htm",
+      "tags": [
+        "parking-functions",
+        "excedances",
+        "enumerative-combinatorics",
+        "polynomial-roots"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "69bde2a81b3a68ffd673d54174170297fde79afb54832996dc201c4fc8f56c82"
+    }
+  ]
+}

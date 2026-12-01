@@ -18,15 +18,19 @@ def compile_lean(build, env, file, *args, capture_output=False):
 
 
 def build_original_module(build, env, name):
-    destination = build / "Conjectures" / f"{name}.lean"
+    module = Path(*name.split(".")).with_suffix(".lean")
+    destination = build / "Conjectures" / module
     compiled = destination.with_suffix(".olean")
     if compiled.exists():
         return
-    source = (ROOT.parents[1] / "lean" / "Conjectures" / destination.name).read_text(encoding="utf-8")
-    for dependency in re.findall(r"^import Conjectures\.(\w+)$", source, re.MULTILINE):
+    source = (ROOT.parents[1] / "lean" / "Conjectures" / module).read_text(encoding="utf-8")
+    for dependency in re.findall(r"^(?:public )?import Conjectures\.(\w+(?:\.\w+)*)$",
+                                 source, re.MULTILINE):
         build_original_module(build, env, dependency)
     # Syntax and import names on the pinned compatibility toolchain.
     source = source.replace("import Mathlib.Basic.Real.Basic", "import Mathlib.Data.Real.Basic")
+    if name == "BabaiPathSpectrum":
+        source = source.replace("ite_eq_right", "if_neg")
     if name == "GawronUlasPartitionCusps":
         source = source.replace("ite_eq_left h", "if_pos h").replace("ite_eq_right h", "if_neg h")
         source = source.replace("      dsimp [a]\n", "      try dsimp [a]\n")
@@ -34,6 +38,13 @@ def build_original_module(build, env, name):
         source = source.replace("  simp [root, ZMod.stdAddChar_apply]",
                                 "  simpa only [root, ZMod.stdAddChar_apply] using "
                                 "Circle.norm_coe (ZMod.toCircle j)")
+    if name == "FeldheimWeightedTail":
+        source = source.replace(
+            "  have hh := tailRatio_limsup_eq_top",
+            "  let _ := P.isProbabilityMeasure_map hX.aemeasurable\n"
+            "  let _ := P.isProbabilityMeasure_map hY.aemeasurable\n"
+            "  have hh := tailRatio_limsup_eq_top",
+        )
     if name.startswith("WangYangFussNarayana"):
         source = source.replace("dite_eq_left", "dif_pos").replace("dite_eq_right", "dif_neg")
         source = source.replace("ite_eq_left", "if_pos").replace("ite_eq_right", "if_neg")
@@ -44,6 +55,7 @@ def build_original_module(build, env, name):
         compile_lean(build, env, helper, "-DwarningAsError=true", "-o", str(helper.with_suffix(".olean")))
         source = source.replace("import Mathlib.LinearAlgebra.Matrix.Determinant.TotallyNonneg",
                                 "import Compat.MatrixTotallyNonneg")
+    destination.parent.mkdir(parents=True, exist_ok=True)
     destination.write_text(source, encoding="utf-8")
     print(f"Replaying {name}", flush=True)
     compile_lean(build, env, destination, "-DwarningAsError=true", "-o", str(compiled))
@@ -53,7 +65,8 @@ def check_axioms(output, theorem):
     print(output.strip(), flush=True)
     axioms = re.search(r"depends on axioms: \[([^\]]*)\]", output)
     if axioms:
-        if set(axioms[1].split(", ")) - STANDARD_AXIOMS:
+        reported = {axiom.strip() for axiom in axioms[1].split(",")}
+        if reported - STANDARD_AXIOMS:
             raise ValueError(f"Unexpected axioms for {theorem}: {axioms[1]}")
     elif "does not depend on any axioms" not in output:
         raise ValueError(f"Missing axiom audit output for {theorem}")

@@ -1,0 +1,59 @@
+{
+  "name": "Exact independence densities for integer distance graphs of gap 7",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeDistanceGraphGap7.complete_density",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeDistanceGraphGap7",
+      "title": "Exact independence densities for integer distance graphs of gap 7 — definitions",
+      "file": "Definitions/Def_Prove2MeDistanceGraphGap7.lean",
+      "natural_language_statement": "The integer density counts points in symmetric integral intervals and takes the limit superior. The circle value maximizes the least of the listed distances to the nearest integer over one period. The rational table uses the stated small cases and otherwise selects by the residue of k.",
+      "source": "Carraher, Galvin, Hartke, Radcliffe and Stolee, Conjecture 39 in the arXiv preprint, https://arxiv.org/pdf/1401.7183#page=34",
+      "tags": [
+        "distance-graphs",
+        "density",
+        "lonely-runner"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "83ed34de1872bd41464216bf4806f9b62d4ff6ab2331319b5a74e84c92301152"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeDistanceGraphGap7.complete_density",
+      "title": "Exact independence and circle values over the full family",
+      "file": "missions/distance-graph-gap-7/goal.lean",
+      "natural_language_statement": "For every positive integer k, the maximal upper density avoiding differences 1, k and k+7 equals the stated table, and so does the optimal circle value with those three labels. [Original source](https://arxiv.org/pdf/1401.7183#page=34) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/distance-graph-densities/CLASSIFICATION.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/distance-graph-densities/LEAN.md)",
+      "source": "Carraher, Galvin, Hartke, Radcliffe and Stolee, Conjecture 39 in the arXiv preprint, https://arxiv.org/pdf/1401.7183#page=34",
+      "tags": [
+        "distance-graphs",
+        "density",
+        "lonely-runner"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "c890c7f37d317532b681fced401e169d7b2d218564ca10ac0ddc17d2a38f65df"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeDistanceGraphGap7.infinite_disagreement",
+      "title": "The strictly discrepant residue subclass",
+      "file": "missions/distance-graph-gap-7/infinite-disagreement.lean",
+      "natural_language_statement": "For each k≥50 congruent to five modulo nine, the original predicted density exceeds the exact value by (k−41)/(9(k+1)(k+8)). [Original source](https://arxiv.org/pdf/1401.7183#page=34) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/distance-graph-densities/CLASSIFICATION.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/distance-graph-densities/LEAN.md)",
+      "source": "Carraher, Galvin, Hartke, Radcliffe and Stolee, Conjecture 39 in the arXiv preprint, https://arxiv.org/pdf/1401.7183#page=34",
+      "tags": [
+        "distance-graphs",
+        "density",
+        "lonely-runner"
+      ],
+      "readback": "infinite-disagreement-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "9f6b255305a230e478e6eceb3bfddbab263480244845c3b93fa11be6b9165e0b"
+    }
+  ]
+}

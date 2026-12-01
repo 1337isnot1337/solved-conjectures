@@ -1,0 +1,3 @@
+For any type V in the lowest type universe, a token is a finite subset of V with exactly two elements. The two elements are distinct and form an unordered set. The token type is empty if V has fewer than two elements and contains exactly one token if V has two elements.
+
+For any vertex type V in the lowest type universe with decidable equality and any simple graph G on V, the token graph is the simple graph whose vertices are the two-element subsets of V. Two such subsets S and T are adjacent exactly when there exist vertices u and v of G such that S ∖ T = {u}, T ∖ S = {v}, and u and v are adjacent in G. Equal subsets have empty differences, so adjacency is irreflexive. The token graph has no edges if V has at most two elements.

@@ -1,0 +1,43 @@
+{
+  "name": "Ulas’s products of disjoint consecutive blocks that are squares",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeDisjointSquareBlocks.square_product_families",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeDisjointSquareBlocks",
+      "title": "Ulas’s products of disjoint consecutive blocks that are squares — definitions",
+      "file": "Definitions/Def_Prove2MeDisjointSquareBlocks.lean",
+      "natural_language_statement": "A starting offset a gives the positive integers a+1 through a+ℓ. Collections are finite sets of offsets. Disjointness is checked within each collection.",
+      "source": "Maciej Ulas, On products of disjoint blocks of consecutive integers, Conjecture 4, p. 333, https://www.e-periodica.ch/view/ens-001/2005/51/417",
+      "tags": [
+        "diophantine-equations",
+        "perfect-squares",
+        "consecutive-integers"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "ce21ff8141f7d560599b755188737682afb88a90061625c71eeaa077346b8ece"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeDisjointSquareBlocks.square_product_families",
+      "title": "Every sufficiently large block count for each fixed length",
+      "file": "missions/ulas-disjoint-square-blocks/goal.lean",
+      "natural_language_statement": "For each natural ℓ≥2 there is a threshold R such that every natural r≥R admits infinitely many distinct collections of exactly r disjoint intervals of positive integers, each of length ℓ, with square product. [Original source](https://www.e-periodica.ch/view/ens-001/2005/51/417) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/ulas-disjoint-square-blocks/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/ulas-disjoint-square-blocks/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/UlasDisjointSquareBlocks.lean)",
+      "source": "Maciej Ulas, On products of disjoint blocks of consecutive integers, Conjecture 4, p. 333, https://www.e-periodica.ch/view/ens-001/2005/51/417",
+      "tags": [
+        "diophantine-equations",
+        "perfect-squares",
+        "consecutive-integers"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "97c4067917c1b6d14d60e7d0bf24e3948576a4a0143581e257bd4297060ab4fa"
+    }
+  ]
+}

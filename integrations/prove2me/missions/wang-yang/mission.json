@@ -1,0 +1,45 @@
+{
+  "name": "Both strict signs occur infinitely often in the fixed-index Xi differences",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeWangYangXiFixedIndexOscillation.fixed_index_oscillation",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeWangYangXiFixedIndexOscillation",
+      "title": "Both strict signs occur infinitely often in the fixed-index Xi differences — definitions",
+      "file": "Definitions/Def_Prove2MeWangYangXiFixedIndexOscillation.lean",
+      "natural_language_statement": "The local completed Xi germ at one half uses the original zeta, gamma, and pi factors. The even derivative, factorials, and factor 8·4^n give the stated real coefficients. Apply the forward difference r times and multiply by (−1)^r.",
+      "source": "Larry X. W. Wang and Neil N. Y. Yang, author manuscript, Conjecture 1.10 and equation (1), https://cfc.nankai.edu.cn/_upload/article/files/81/18/f83d37e449ebaf1b2f4141fa59be/9323c2fc-4d6a-4610-a747-1bd985a7be41.pdf",
+      "tags": [
+        "riemann-xi",
+        "finite-differences",
+        "complete-monotonicity",
+        "analytic-number-theory"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "61f5e32c95de42607790a39c2d2de3d84cd502678359b4caff9658e9bee354bb"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeWangYangXiFixedIndexOscillation.fixed_index_oscillation",
+      "title": "Infinite occurrences of each strict sign at every coefficient index",
+      "file": "missions/wang-yang/goal.lean",
+      "natural_language_statement": "For each fixed natural index n, the sets of natural orders r for which (−1)^r Δ^r γ(n) is respectively strictly positive and strictly negative are both infinite. The coefficients match the authors’ normalization Xi(z/2)/8. [Original source](https://cfc.nankai.edu.cn/_upload/article/files/81/18/f83d37e449ebaf1b2f4141fa59be/9323c2fc-4d6a-4610-a747-1bd985a7be41.pdf) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/wang-yang/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/wang-yang/AUDIT.md)",
+      "source": "Larry X. W. Wang and Neil N. Y. Yang, author manuscript, Conjecture 1.10 and equation (1), https://cfc.nankai.edu.cn/_upload/article/files/81/18/f83d37e449ebaf1b2f4141fa59be/9323c2fc-4d6a-4610-a747-1bd985a7be41.pdf",
+      "tags": [
+        "riemann-xi",
+        "finite-differences",
+        "complete-monotonicity",
+        "analytic-number-theory"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "9463d6d1f64bb69f934e3ff1c25a1b8d78c60221bdcaf03ed7ea6ab9b44c225b"
+    }
+  ]
+}

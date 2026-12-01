@@ -1,0 +1,43 @@
+{
+  "name": "Roos–Seiringer radial Dirichlet kernel positivity",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "analysis"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeRadialDirichlet.positive_kernel",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeRadialDirichlet",
+      "title": "Roos–Seiringer radial Dirichlet kernel positivity — definitions",
+      "file": "Definitions/Def_Prove2MeRadialDirichlet.lean",
+      "natural_language_statement": "The normalized radial kernel uses an arccoth-weighted sine-square integral over k>1 and the sine and cosine integrals from zero to twice the radius.",
+      "source": "Barbara Roos and Robert Seiringer, BCS Critical Temperature on Half-Spaces, §5 after Lemma 5.1, https://arxiv.org/pdf/2306.05824v4",
+      "tags": [
+        "analysis",
+        "integral-inequalities",
+        "mathematical-physics"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "4db45cba90a15085f1d22769917cd4b92d18d3382aa46c07c5bf52691f56eee2"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeRadialDirichlet.positive_kernel",
+      "title": "Strict positivity for all positive radii and the continuous value at zero",
+      "file": "missions/roos-seiringer-kernel/goal.lean",
+      "natural_language_statement": "The normalized radial Dirichlet kernel is strictly positive at every positive real x and tends to zero as x approaches zero from above. [Original source](https://arxiv.org/pdf/2306.05824v4) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/roos-seiringer-kernel/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/roos-seiringer-kernel/ROOT_REVIEW.md)",
+      "source": "Barbara Roos and Robert Seiringer, BCS Critical Temperature on Half-Spaces, §5 after Lemma 5.1, https://arxiv.org/pdf/2306.05824v4",
+      "tags": [
+        "analysis",
+        "integral-inequalities",
+        "mathematical-physics"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "efb396ea6e7584915e32a6a119ea45d4f00198cbe95e32bdf6042ca8538e50f5"
+    }
+  ]
+}

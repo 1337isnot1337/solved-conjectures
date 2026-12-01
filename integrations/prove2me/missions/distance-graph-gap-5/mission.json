@@ -1,0 +1,43 @@
+{
+  "name": "Exact independence densities for integer distance graphs of gap 5",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeDistanceGraphGap5.complete_density",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeDistanceGraphGap5",
+      "title": "Exact independence densities for integer distance graphs of gap 5 — definitions",
+      "file": "Definitions/Def_Prove2MeDistanceGraphGap5.lean",
+      "natural_language_statement": "The integer density counts points in symmetric integral intervals and takes the limit superior. The circle value maximizes the least of the listed distances to the nearest integer over one period. The rational table uses the stated small cases and otherwise selects by the residue of k.",
+      "source": "Carraher, Galvin, Hartke, Radcliffe and Stolee, Conjecture 38 in the arXiv preprint, https://arxiv.org/pdf/1401.7183#page=34",
+      "tags": [
+        "distance-graphs",
+        "density",
+        "lonely-runner"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "feae2e5b790c94675238396527cf377effcd51b3f23d9287d1445259c044a9f5"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeDistanceGraphGap5.complete_density",
+      "title": "Exact independence and circle values over the full family",
+      "file": "missions/distance-graph-gap-5/goal.lean",
+      "natural_language_statement": "For every positive integer k, the maximal upper density avoiding differences 1, k and k+5 equals the stated table, and so does the optimal circle value with those three labels. [Original source](https://arxiv.org/pdf/1401.7183#page=34) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/distance-graph-densities/CLASSIFICATION.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/distance-graph-densities/LEAN.md)",
+      "source": "Carraher, Galvin, Hartke, Radcliffe and Stolee, Conjecture 38 in the arXiv preprint, https://arxiv.org/pdf/1401.7183#page=34",
+      "tags": [
+        "distance-graphs",
+        "density",
+        "lonely-runner"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "952f03a43fe0ee3e9a603d44bdb8165b542c1aa734b77296f199f1fa6e66026e"
+    }
+  ]
+}

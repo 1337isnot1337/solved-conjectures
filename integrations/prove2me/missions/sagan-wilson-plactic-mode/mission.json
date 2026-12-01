@@ -1,0 +1,43 @@
+{
+  "name": "Sagan–Wilson asymptotic mode for plactic-centralizer coefficient rows",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MePlacticCentralizerMode.every_mode_limit",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MePlacticCentralizerMode",
+      "title": "Sagan–Wilson asymptotic mode for plactic-centralizer coefficient rows — definitions",
+      "file": "Definitions/Def_Prove2MePlacticCentralizerMode.lean",
+      "natural_language_statement": "A word is packed if all letters from one through k occur. It centralizes one when the two concatenations are related by contextual Knuth moves. The binomial row starts at zero and solves the adjacent-sum identity from the packed counts.",
+      "source": "Sagan and Wilson, Centralizers in the plactic monoid, Conjecture 7.3(d), https://arxiv.org/abs/2410.20460",
+      "tags": [
+        "plactic-monoid",
+        "asymptotic-enumeration",
+        "modes"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "4b4aa154eefb3515ffa06faaa9f61aca12dc35980d27032ac90d043ff116590e"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MePlacticCentralizerMode.every_mode_limit",
+      "title": "All maximizing indices have the same asymptotic proportion",
+      "file": "missions/sagan-wilson-plactic-mode/goal.lean",
+      "natural_language_statement": "For each n≥2 use the binomial-basis coefficients of the count of length-n words centralizing the letter 1. For every sequence selecting a maximal coefficient at each n, its index divided by n tends to 1/(2 log 2). The same limit holds for modal packed-word counts. [Original source](https://arxiv.org/abs/2410.20460) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/sagan-wilson-plactic-mode/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/sagan-wilson-plactic-mode/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/sagan-wilson-plactic-mode/FORMALIZATION.md)",
+      "source": "Sagan and Wilson, Centralizers in the plactic monoid, Conjecture 7.3(d), https://arxiv.org/abs/2410.20460",
+      "tags": [
+        "plactic-monoid",
+        "asymptotic-enumeration",
+        "modes"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "9942f3855bd2249bf3493ad10711c7ac57e571b312e29e2bdd51a137b8f52907"
+    }
+  ]
+}

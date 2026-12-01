@@ -1,0 +1,3 @@
+For any measure μ on the real line and any real number t, the tail is the measure of the open interval (t, ∞), converted from an extended nonnegative real to a real number. Finite values retain their value and infinite measure is converted to zero. An atom at t contributes nothing.
+
+For any measures μ and ν on the real line and any real numbers w and t, the weighted tail is the product measure μ × ν of the set of pairs (x,y) satisfying wx + (1 − w)y > t, converted from an extended nonnegative real to a real number. Finite values retain their value and infinite measure is converted to zero. The definition allows w = 0, w = 1, and w outside [0,1].

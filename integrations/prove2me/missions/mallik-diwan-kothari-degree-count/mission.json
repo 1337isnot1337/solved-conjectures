@@ -1,0 +1,43 @@
+{
+  "name": "Mallik–Diwan–Kothari degree-count counterfamilies for all ranks at least three",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeMinimalExtendableDegreeCount.all_orders_counterexamples",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeMinimalExtendableDegreeCount",
+      "title": "Mallik–Diwan–Kothari degree-count counterfamilies for all k≥3 — definitions",
+      "file": "Definitions/Def_Prove2MeMinimalExtendableDegreeCount.lean",
+      "natural_language_statement": "A k-extendable graph is connected, has enough vertices and has a k-edge matching, and extends each such matching to a spanning perfect matching. In the minimal case deleting any edge destroys extendability.",
+      "source": "Mallik, Diwan and Kothari, Extremal minimal bipartite matching covered graphs, Conjecture 8.9, https://arxiv.org/html/2404.06445v3#S8.SS1",
+      "tags": [
+        "graph-matchings",
+        "bipartite-graphs",
+        "extremal-combinatorics"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "9978e6e14e1e1839429c716cfa4612d80d9eb21bb9386861ab1e349d12ca7d7a"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeMinimalExtendableDegreeCount.all_orders_counterexamples",
+      "title": "Counterexamples for every k and every order in the explicit range",
+      "file": "missions/mallik-diwan-kothari-degree-count/goal.lean",
+      "natural_language_statement": "For every k≥3 and every even n between 4k+4 and 6k−2 inclusive, there is a minimal k-extendable bipartite graph on n vertices. If m counts its edges and d counts its degree-(k+1) vertices, then (2k−1)d < 2(m−n+2k). [Original source](https://arxiv.org/html/2404.06445v3#S8.SS1) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/mallik-diwan-kothari-degree-count/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/mallik-diwan-kothari-degree-count/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/MallikDegreeTheorems.lean)",
+      "source": "Mallik, Diwan and Kothari, Extremal minimal bipartite matching covered graphs, Conjecture 8.9, https://arxiv.org/html/2404.06445v3#S8.SS1",
+      "tags": [
+        "graph-matchings",
+        "bipartite-graphs",
+        "extremal-combinatorics"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "3a975fbb9d13ef96209886a48cc7412bb3b3b7713d719a7d0ce108876a949358"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Gravgaard–Lee’s exact diameter threshold for arbitrarily many large-digit Lüroth sets",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeLurothDiameterThreshold.full_positive_hull",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeLurothDiameterThreshold",
+      "title": "Gravgaard–Lee’s exact diameter threshold for arbitrarily many large-digit Lüroth sets — definitions",
+      "file": "Definitions/Def_Prove2MeLurothDiameterThreshold.lean",
+      "natural_language_statement": "The value is the convergent infinite Lüroth series over digits starting at index zero. The current digit contributes its reciprocal and each preceding digit contributes the reciprocal product d(d−1). A set sum selects one value from each set. The finite indexed sum selects actual values. Covering residues means reaching a real translate of each x by an integer.",
+      "source": "Gravgaard and Lee, Decomposition of real numbers into sums of Lüroth sets, question following Theorem 2.3, https://arxiv.org/html/2506.12513v2#S2.SS1",
+      "tags": [
+        "luroth-expansions",
+        "sumsets",
+        "infinite-series"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "c17bc9f288aa483e7b00815b6491bc77d24c137df1e4c644de104713765668bc"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeLurothDiameterThreshold.full_positive_hull",
+      "title": "Exact positive hull at and above total diameter one",
+      "file": "missions/gravgaard-lee-diameter-condition/goal.lean",
+      "natural_language_statement": "For any finite sequence of thresholds kᵢ≥2 with total a=∑(kᵢ−1)/(kᵢ(kᵢ−1)−1)≥1, the ordinary sum of the corresponding large-digit Lüroth sets is exactly (0,a]. [Original source](https://arxiv.org/html/2506.12513v2#S2.SS1) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/gravgaard-lee-diameter-condition/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/gravgaard-lee-diameter-condition/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/GravgaardLeeDiameter.lean)",
+      "source": "Gravgaard and Lee, Decomposition of real numbers into sums of Lüroth sets, question following Theorem 2.3, https://arxiv.org/html/2506.12513v2#S2.SS1",
+      "tags": [
+        "luroth-expansions",
+        "sumsets",
+        "infinite-series"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "295f3170baa33682d96e4a7e3a14c7dd3c92f8869043f4f5410e1cf57320da6e"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeLurothDiameterThreshold.residue_threshold",
+      "title": "The exact threshold for coverage modulo one",
+      "file": "missions/gravgaard-lee-diameter-condition/residue-threshold.lean",
+      "natural_language_statement": "A finite sequence of large-digit Lüroth sets with all thresholds at least two has a sum meeting every real residue modulo one if and only if the total of their diameters is at least one. [Original source](https://arxiv.org/html/2506.12513v2#S2.SS1) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/gravgaard-lee-diameter-condition/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/gravgaard-lee-diameter-condition/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/GravgaardLeeDiameter.lean)",
+      "source": "Gravgaard and Lee, Decomposition of real numbers into sums of Lüroth sets, question following Theorem 2.3, https://arxiv.org/html/2506.12513v2#S2.SS1",
+      "tags": [
+        "luroth-expansions",
+        "sumsets",
+        "infinite-series"
+      ],
+      "readback": "residue-threshold-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "d72ad07c3a0bbfa8847362f815d7f4f8ba9958c46a8951311715c2feaf331882"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Chen’s half-integral packing and covering theorem for prescribed vertex pairs",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MePrescribedPairCongestion.packing_or_cover",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MePrescribedPairCongestion",
+      "title": "Chen’s half-integral packing and covering theorem for prescribed vertex pairs — definitions",
+      "file": "Definitions/Def_Prove2MePrescribedPairCongestion.lean",
+      "natural_language_statement": "All terminals are distinct and each demand joins its two terminals. A route has no repeated vertices. Congestion counts the selected routes whose full vertex support contains a vertex, including endpoints.",
+      "source": "Shuyan Chen, Problem 6.5, first question, https://arxiv.org/pdf/2609.26158#page=14",
+      "tags": [
+        "disjoint-paths",
+        "erdos-posa",
+        "graph-minors"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "1332ea5cad136a239b3fea8218c3077b6c604bc1dd923e8c44ca3cc96b6f8c8b"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MePrescribedPairCongestion.packing_or_cover",
+      "title": "Half-integral packing or uniform transversal",
+      "file": "missions/chen-parity-free-exact-one-marker/goal.lean",
+      "natural_language_statement": "For every positive integer t there is a bound f(t). For every finite simple graph and every matching of prescribed pairs, either t different pairs admit simultaneous simple paths with no vertex on more than two paths, or at most f(t) vertices meet every simple path joining a prescribed pair. The transversal may include terminals. [Original source](https://arxiv.org/pdf/2609.26158#page=14) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/chen-parity-free-exact-one-marker/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/chen-parity-free-exact-one-marker/REVIEW.md)",
+      "source": "Shuyan Chen, Problem 6.5, first question, https://arxiv.org/pdf/2609.26158#page=14",
+      "tags": [
+        "disjoint-paths",
+        "erdos-posa",
+        "graph-minors"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "481129b0cf7c48bb6d9fffb006d7747cb733c353b44d02ee4ca26e52a78422bb"
+    }
+  ]
+}

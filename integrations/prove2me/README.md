@@ -14,12 +14,16 @@ python3 -m unittest test_sync.py
 
 `sync.py` elaborates the exact payload of each mission in a separate build directory. Each theorem payload ends with Prove2Me's intentional proof placeholder. The replay scripts separately compile original proof sources, apply their theorems to the mission statements, and audit the resulting axioms. The Wang–Yang replay uses a small total-nonnegativity backport from newer Mathlib. The replay scripts adapt only temporary copies of the original Lean sources.
 
+The checker runs up to three independent Lean elaborations at once. Set `--jobs 1` for a memory-constrained runner.
+
 ## Maintain the queue
 
-1. Add a directory under `missions/` and assign it a stable slug, proposal title, and result ID in `inventory.json`. A single source may have distinct mathematical claims. Give each its own exact locator and retain the same IDs and title across revisions. Use inventory-only records for deferred targets.
+1. Add a directory under `missions/` and assign it a stable slug, proposal title, and result ID in `inventory.json`. Set the inventory record's `catalogue` list to its related repository result slugs. A single source may have distinct mathematical claims. Give each its own exact locator and retain the same IDs and title across revisions. Use inventory-only records for deferred targets.
 2. List Lean definitions before the theorem files that import them. Link the primary source, exact written proof and review, and Lean verification when available. Record mathematical and verification scope in the statement review.
 3. Obtain a blind read-back of each item from its Lean code and definitions, then compare it with the source. Put the read-back and auditor in the manifest. Each `readback_sha256` binds that read-back to the Lean code and preceding definition bundles. After a fresh audit, run `sync.py` for the expected digest and update the manifest.
 4. Run `python3 sync.py MISSION-SLUG`. The loader checks the whole queue for conflicting identities and missing audit data. Lean elaborates the selected files. For quick repeat checks, `python3 sync.py --incremental` reuses successful local receipts under `.lake/prove2me/validation/` when the Lean input and environment fingerprints match. A changed preamble, statement or definition bundle invalidates the receipt. The checker reports changed declarations and names each failed mission and item.
+
+Run `python3 catalogue_coverage.py --json` with Pandoc 3 installed to compare the inventory with the current README ranks, catalogue, and Lean status report. Each link records a relationship to the catalogue entry. Read the linked inventory scopes to see which claims the mission covers.
 
 ## Stage and publish after approval
 
@@ -31,6 +35,6 @@ Write mode freshly checks the integration against upstream `main`, elaborates th
 
 ## GitHub Actions
 
-The PR job elaborates the mission payloads and replays the pilot proof. Run the offline reconciliation tests and the additional showcase replays with the local commands above. The production job uses the `prove2me` environment, its environment-scoped `PROVE2ME_API_KEY`, and the main branch restriction. The `PROVE2ME_USERNAME` repository variable specifies the account. [Prove2Me authentication](https://prove2.me/references/setup.md)
+The PR job elaborates the mission payloads and replays the pilot proof. Run the offline reconciliation tests and the additional showcase replays with the local commands above. The production job uses the `prove2me` environment, its environment-scoped `PROVE2ME_API_KEY`, and the main branch restriction. The production job has a 60-minute limit because it runs the full Lean check and then reconciles the drafts and collection through the API. The `PROVE2ME_USERNAME` repository variable specifies the account. [Prove2Me authentication](https://prove2.me/references/setup.md)
 
 If you use a mission, please credit the authors named in its result record and cite the original source, [itsdavis.com](https://itsdavis.com/), and the [repository or exact proof](https://github.com/1337isnot1337/solved-conjectures) you used.

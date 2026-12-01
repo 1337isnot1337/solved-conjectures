@@ -1,0 +1,3 @@
+For any group Γ, finite subset A of Γ, and natural k, a word of length k is an ordered tuple of k elements of A, allowing repetition. Its product uses the order of the tuple. The empty word at k = 0 has product 1.
+
+For any group Γ, finite subset A of Γ, and natural k, a word of length k is an ordered tuple of k elements of A, allowing repetition. Its product uses the order of the tuple. The empty word at k = 0 has product 1. The Sidon condition at length k is that the map sending each such word to its product is injective. At k = 0 the condition holds for any A because there is only one word. At k > 0 it holds vacuously for empty A.

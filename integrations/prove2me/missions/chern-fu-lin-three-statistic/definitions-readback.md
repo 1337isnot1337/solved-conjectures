@@ -1,0 +1,11 @@
+For each natural number n, a permutation of size n is a bijection of the integers from 0 through n − 1 to themselves. At n = 0 there is one permutation, the empty bijection.
+
+For natural numbers n and k, a permutation π of the integers from 0 through n − 1 contains a pattern a of k natural numbers indexed from 0 through k − 1 if and only if there are strictly increasing positions p₀,…,pₖ₋₁ in the permutation such that for every pair of pattern indices i,j, π(pᵢ) < π(pⱼ) if and only if aᵢ < aⱼ. The empty pattern occurs in every permutation. A pattern with k > n or with repeated entries occurs in none.
+
+For each natural number n and each permutation π of the integers from 0 through n − 1, the set of left-to-right minimum positions consists of the indices i such that π(i) < π(j) for every j < i. It contains 0 when n ≥ 1 and is empty when n = 0.
+
+For each natural number n and each permutation π of the integers from 0 through n − 1, the right-to-left maximum count is the number of indices i such that π(j) < π(i) for every j > i. When n ≥ 1 the last index always qualifies. At n = 0 the count is 0.
+
+For each natural number n and each permutation π of the integers from 0 through n − 1, the inverse descent count is the number of ordered pairs (i,j) of integers in that range such that j = i + 1 and the inverse position of j is strictly less than the inverse position of i. At n = 0 or n = 1 there are no such pairs.
+
+Given a natural number n, a four-entry pattern a of natural numbers, a set S of positions from 0 through n − 1, and naturals r,d, the fibre count is the number of permutations π on those positions that avoid each of a, (4,2,1,5,3), and (2,4,1,5,3), and meet the following three conditions. The set of positions i with π(i) < π(j) for every j < i is exactly S. There are exactly r positions i with π(j) < π(i) for every j > i. There are exactly d pairs of consecutive values i,j = i + 1 whose inverse positions satisfy π⁻¹(j) < π⁻¹(i). A pattern b is avoided if there is no strictly increasing list of positions p₀,…,pₘ₋₁, with m the length of b, such that π(pᵢ) < π(pⱼ) if and only if bᵢ < bⱼ for all pattern indices i,j. At n = 0 the count is 1 when S is empty and r = d = 0, and 0 otherwise.

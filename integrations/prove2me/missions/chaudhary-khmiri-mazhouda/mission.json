@@ -1,0 +1,62 @@
+{
+  "name": "A unitary twist refutes monotonicity of the real parts of automorphic Li coefficients",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeChaudharyKhmiriMazhouda.li_difference",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeChaudharyKhmiriMazhouda",
+      "title": "A unitary twist refutes monotonicity of the real parts of automorphic Li coefficients — definitions",
+      "file": "Definitions/Def_Prove2MeChaudharyKhmiriMazhouda.lean",
+      "natural_language_statement": "The character vanishes on zero and is 1 and −1 on the other two residues. Its continued Dirichlet L-function is multiplied by the completed gamma and conductor factors and shifted by 8i. Each zero within the critical strip and the symmetric cutoff contributes with its analytic multiplicity to the Li sum.",
+      "source": "Chaudhary, Khmiri and Mazhouda, A note on the behavior of the Li coefficients for automorphic L-functions, p. 116, https://files.ele-math.com/articles/jca-28-07.pdf#page=10",
+      "tags": [
+        "analytic-number-theory",
+        "dirichlet-l-functions",
+        "li-coefficients",
+        "automorphic-forms"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "9abd8eca1ec8fc6a4eba6e415be80ebc03d036fcb6c7790fec8c1b273ffffe0c"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeChaudharyKhmiriMazhouda.li_difference",
+      "title": "The symmetric zero-cutoff difference has real part below −3/2",
+      "file": "missions/chaudhary-khmiri-mazhouda/goal.lean",
+      "natural_language_statement": "For the completed primitive modulo-three Dirichlet function shifted by 8i, the symmetric-cutoff real part of the difference between its second and first Li sums converges to a real number strictly less than −3/2. [Original source](https://files.ele-math.com/articles/jca-28-07.pdf#page=10) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/chaudhary-khmiri-mazhouda/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/chaudhary-khmiri-mazhouda/AUDIT.md)",
+      "source": "Chaudhary, Khmiri and Mazhouda, A note on the behavior of the Li coefficients for automorphic L-functions, p. 116, https://files.ele-math.com/articles/jca-28-07.pdf#page=10",
+      "tags": [
+        "analytic-number-theory",
+        "dirichlet-l-functions",
+        "li-coefficients",
+        "automorphic-forms"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "2470beb5e621af613d9210b289638a22ff1c0a85c3ccd0757d53ebd839a00f28"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeChaudharyKhmiriMazhouda.local_derivative_bound",
+      "title": "Certified logarithmic derivative at the actual point",
+      "file": "missions/chaudhary-khmiri-mazhouda/local-derivative-bound.lean",
+      "natural_language_statement": "The completed shifted function is nonzero at 1, and the real part of its logarithmic derivative plus the first derivative of that logarithmic derivative at 1 is strictly less than −3/2. [Original source](https://files.ele-math.com/articles/jca-28-07.pdf#page=10) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/chaudhary-khmiri-mazhouda/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/chaudhary-khmiri-mazhouda/AUDIT.md)",
+      "source": "Chaudhary, Khmiri and Mazhouda, A note on the behavior of the Li coefficients for automorphic L-functions, p. 116, https://files.ele-math.com/articles/jca-28-07.pdf#page=10",
+      "tags": [
+        "analytic-number-theory",
+        "dirichlet-l-functions",
+        "li-coefficients",
+        "automorphic-forms"
+      ],
+      "readback": "local-derivative-bound-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "3b3cc959eb507c29946b2d16bb925c6a49713f482232a439394d92a4ff047bc6"
+    }
+  ]
+}

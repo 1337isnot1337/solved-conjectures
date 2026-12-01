@@ -1,0 +1,45 @@
+{
+  "name": "Uniform logarithmic asymptotic for partitions of growing rectangles",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeGrowingRectanglePartitions.uniform_asymptotic",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeGrowingRectanglePartitions",
+      "title": "Uniform logarithmic asymptotic for partitions of growing rectangles — definitions",
+      "file": "Definitions/Def_Prove2MeGrowingRectanglePartitions.lean",
+      "natural_language_statement": "Each block has positive integer side lengths and real coordinates. The closed blocks cover exactly the board and distinct interiors are disjoint. Sort each pair of side lengths to identify rotations and take the cardinality of feasible multisets.",
+      "source": "Gajdzica and Zakarczemny, Remark 5.9, https://arxiv.org/pdf/2608.08762#page=16",
+      "tags": [
+        "asymptotics",
+        "rectangular-tilings",
+        "integer-partitions",
+        "uniform-estimates"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "93d0242041cd8edb63d8c86421a9772bcd18c5ead7fbcae1a29fe3ce84b5e583"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeGrowingRectanglePartitions.uniform_asymptotic",
+      "title": "The count has the sharp leading constant uniformly in width",
+      "file": "missions/rectangle-partition-asymptotics/goal.lean",
+      "natural_language_statement": "For every ε>0 there exists H≥2 such that for all h≥H and w≥h, the ratio of log p(h,w) to √(hw log min(h,(hw)^(1/4))) differs by less than ε from π√(2/3). [Original source](https://arxiv.org/pdf/2608.08762#page=16) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/rectangle-partition-asymptotics/PROOF.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/rectangle-partition-asymptotics/LEAN.md)",
+      "source": "Gajdzica and Zakarczemny, Remark 5.9, https://arxiv.org/pdf/2608.08762#page=16",
+      "tags": [
+        "asymptotics",
+        "rectangular-tilings",
+        "integer-partitions",
+        "uniform-estimates"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "a49dafd58c7c8248164bcb2a331c6d6a25a22fc4b62ce5159b420b5a0055f00f"
+    }
+  ]
+}

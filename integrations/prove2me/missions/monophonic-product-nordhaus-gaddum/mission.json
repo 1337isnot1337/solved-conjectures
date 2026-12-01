@@ -1,0 +1,43 @@
+{
+  "name": "All-order counterexamples to the independent monophonic product bound",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeMonophonicProductCounterfamily.all_prism_lengths",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeMonophonicProductCounterfamily",
+      "title": "All-order counterexamples to the independent monophonic product bound — definitions",
+      "file": "Definitions/Def_Prove2MeMonophonicProductCounterfamily.lean",
+      "natural_language_statement": "An induced path has distinct vertices, with adjacency exactly between consecutive indices within the list. Proper coloring forbids adjacent vertices in a class. The monophonic restriction also forbids three vertices of one class along any induced path.",
+      "source": "Chandran, Di Stefano, Haritha, Thomas and Tuite, Conjecture 9.3, independent monophonic product, https://arxiv.org/html/2408.13494v2#S9",
+      "tags": [
+        "monophonic-position",
+        "graph-colorings",
+        "graph-complements"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "00b23ad21ddce5145d02571de12c2647a47598d141be2c9ffef0e8232d8500ae"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeMonophonicProductCounterfamily.all_prism_lengths",
+      "title": "Exact independent monophonic color counts at every stated order",
+      "file": "missions/monophonic-product-nordhaus-gaddum/goal.lean",
+      "natural_language_statement": "For every s≥3 there is a simple graph G on 15s vertices with independent monophonic chromatic number ceil(13s/2) and complement number 9s. Their product exceeds ((15s+1)/2)². [Original source](https://arxiv.org/html/2408.13494v2#S9) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/monophonic-product-nordhaus-gaddum/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/monophonic-product-nordhaus-gaddum/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/monophonic-product-nordhaus-gaddum/FORMALIZATION.md)",
+      "source": "Chandran, Di Stefano, Haritha, Thomas and Tuite, Conjecture 9.3, independent monophonic product, https://arxiv.org/html/2408.13494v2#S9",
+      "tags": [
+        "monophonic-position",
+        "graph-colorings",
+        "graph-complements"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "6be05f7f1a7270eec89f4d98043ddd8fe50cadf268de8968648a64d040a692dd"
+    }
+  ]
+}

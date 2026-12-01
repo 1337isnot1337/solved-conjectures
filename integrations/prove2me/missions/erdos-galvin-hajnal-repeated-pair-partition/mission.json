@@ -1,0 +1,45 @@
+{
+  "name": "Erdős–Galvin–Hajnal repeated-pair partition, relative independence",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeEGHIndependence.repeated_pair_independent",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeEGHIndependence",
+      "title": "First-order ZFC and Erdős–Galvin–Hajnal graph and triple-system statements",
+      "file": "Definitions/Def_Prove2MeEGHIndependence.lean",
+      "natural_language_statement": "Use closed first-order sentences in a pure binary membership language. Encode countability by injection into the least nonzero limit ordinal, graphs and triple systems by sets of unordered pairs and triples, and containment by injective copies. Compare satisfiability of ZFC with each sentence and its negation, retaining GCH on both sides for Problem 4.",
+      "source": "Paul Erdős, Fred Galvin and András Hajnal, On set-systems having large chromatic number and not containing prescribed subsystems (1975), Problem 8/D and Diagram 5, https://users.renyi.hu/~p_erdos/1975-24.pdf#page=49; Zike Liu, https://github.com/05-02-07/lean-constructible-universe/tree/7f5a7d03d63d9769172f17350bbe8303996e5b53/ConstructibleUniverse/ModelTheory/SetTheory",
+      "tags": [
+        "set-theory",
+        "relative-consistency",
+        "combinatorics",
+        "partition-calculus"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "b8f1a4734e842514ed2d13fe1eac7dd2dc9b4ea28bfd2036db3996da0bead417"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeEGHIndependence.repeated_pair_independent",
+      "title": "Erdős–Galvin–Hajnal repeated-pair partition, relative independence",
+      "file": "missions/erdos-galvin-hajnal-repeated-pair-partition/goal.lean",
+      "natural_language_statement": "Assuming ZFC has a model, ZFC has both a model with and a model without a triple system on the first uncountable ordinal that has no uncountable independent set and omits the four triples abc, abd, cde and aef on six distinct vertices. [Original paper](https://users.renyi.hu/~p_erdos/1975-24.pdf#page=49) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-galvin-hajnal-repeated-pair-partition/PROOF.md) · [Independent written-proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-galvin-hajnal-repeated-pair-partition/REVIEW.md)",
+      "source": "Paul Erdős, Fred Galvin and András Hajnal, On set-systems having large chromatic number and not containing prescribed subsystems (1975), Problem 8/D and Diagram 5, https://users.renyi.hu/~p_erdos/1975-24.pdf#page=49",
+      "tags": [
+        "set-theory",
+        "relative-consistency",
+        "combinatorics",
+        "partition-calculus"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "06adbb922d3d1c9c76c71fa22d4215627b1791b020415966e8404e94983ed352"
+    }
+  ]
+}

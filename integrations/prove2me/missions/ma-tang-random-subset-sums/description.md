@@ -1,0 +1,5 @@
+For the explicit group F₂^d × F₃ of order N=3·2^d, the half-success threshold is log₂N+log₂ log N+O(1). The model draws uniform unordered subsets, and success means their subset sums cover the entire group.
+
+Jie Ma and Quanyu Tang posed the second-order threshold question. Akihiro Koide previously gave the universal worst-case constant-accuracy result (https://doi.org/10.6084/m9.figshare.34528845.v1). The Solved Conjectures derivation verifies the original limsup in Lean and treats the explicit mixed group with Yang Yu’s four-basis theorem.
+
+[Original source](https://arxiv.org/html/2602.05768v2#S4) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/ma-tang-random-subset-sums/BOUNDED-REMAINDER.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/ma-tang-random-subset-sums/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/ma-tang-random-subset-sums/FORMALIZATION.md)

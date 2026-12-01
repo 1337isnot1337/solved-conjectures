@@ -1,0 +1,43 @@
+{
+  "name": "Karp–Vishnyakova–Zhang’s all-order gamma-quotient determinant signs",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "analysis"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeGammaQuotientSign.all_order_signature",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeGammaQuotientSign",
+      "title": "Karp–Vishnyakova–Zhang’s all-order gamma-quotient determinant signs — definitions",
+      "file": "Definitions/Def_Prove2MeGammaQuotientSign.lean",
+      "natural_language_statement": "The matrix uses positive denominator arguments. Each falling factorial begins at δ and ends at δ−j+1, with value one at j=0. All three sign categories are compared exactly.",
+      "source": "Karp, Vishnyakova and Zhang, Unimodality preservation by ratios of functional series and integral transforms, §3, item 11, https://arxiv.org/html/2408.01755v2",
+      "tags": [
+        "gamma-function",
+        "total-positivity",
+        "determinants"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "afd374de93f61f940aaba4de8ee4b959d83be14f075af2664934a26e92429d3c"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeGammaQuotientSign.all_order_signature",
+      "title": "Exact positive, zero and negative cases for each minor",
+      "file": "missions/kvz-gamma-quotient/goal.lean",
+      "natural_language_statement": "For every positive real shift δ, every r≥1 and every increasing real grid xᵢ,yⱼ with xᵢ+yⱼ>0, the determinant of Γ(xᵢ+yⱼ+δ)/Γ(xᵢ+yⱼ) has exactly the sign of (−1)^(r(r−1)/2) times the product of the falling factorials δ^(underlined j) for 0≤j<r. [Original source](https://arxiv.org/html/2408.01755v2) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/kvz-gamma-quotient/PROOF.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/KVZGamma.lean)",
+      "source": "Karp, Vishnyakova and Zhang, Unimodality preservation by ratios of functional series and integral transforms, §3, item 11, https://arxiv.org/html/2408.01755v2",
+      "tags": [
+        "gamma-function",
+        "total-positivity",
+        "determinants"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "a01a1081f05cae7546dd3e660a86f7f6180a56189fde8b6b2f057ca3897d0a97"
+    }
+  ]
+}

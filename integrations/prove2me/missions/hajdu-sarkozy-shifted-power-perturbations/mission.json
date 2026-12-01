@@ -1,0 +1,43 @@
+{
+  "name": "Hajdu–Sárközy multiplicative indecomposability of perturbed shifted powers",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeShiftedPowerPerturbations.sparse_perturbations",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeShiftedPowerPerturbations",
+      "title": "Hajdu–Sárközy multiplicative indecomposability of perturbed shifted powers — definitions",
+      "file": "Definitions/Def_Prove2MeShiftedPowerPerturbations.lean",
+      "natural_language_statement": "The product is over sets of positive integers with two distinct choices in each factor. Finite modifications remain within the positive integers. A positive shifted power is an integer output from a positive integer root.",
+      "source": "Hajdu and Sárközy, On multiplicative decompositions of polynomial sequences III, Conjecture 1.2 and Definition 1.6, https://math.unideb.hu/sites/default/files/inline-files/poly3_revised.pdf",
+      "tags": [
+        "multiplicative-combinatorics",
+        "asymptotic-density",
+        "power-sequences"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "df330d0293aa943964a85ded67b89ddd27bb6b63933adc0a72431706aa310b50"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeShiftedPowerPerturbations.sparse_perturbations",
+      "title": "Sparse perturbations of all nonzero shifted powers",
+      "file": "missions/hajdu-sarkozy-shifted-power-perturbations/goal.lean",
+      "natural_language_statement": "Let k ≥ 2 and let c be a nonzero integer. If a set of positive integers differs from the positive values of mᵏ+c, for positive m, by o(N^(1/k)) elements up to N, every finite modification of it within the positive integers is indecomposable as a product of two sets of positive integers each with at least two distinct elements. [Original source](https://math.unideb.hu/sites/default/files/inline-files/poly3_revised.pdf) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/hajdu-sarkozy-shifted-power-perturbations/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/hajdu-sarkozy-shifted-power-perturbations/LEAN_REVIEW.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/HajduSarkozy.lean)",
+      "source": "Hajdu and Sárközy, On multiplicative decompositions of polynomial sequences III, Conjecture 1.2 and Definition 1.6, https://math.unideb.hu/sites/default/files/inline-files/poly3_revised.pdf",
+      "tags": [
+        "multiplicative-combinatorics",
+        "asymptotic-density",
+        "power-sequences"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "3671ae42c373cbdd602b97edc12b5e0afe592b12fd9d1ac82e314c700bc8cd81"
+    }
+  ]
+}

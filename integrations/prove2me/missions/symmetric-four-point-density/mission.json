@@ -1,0 +1,43 @@
+{
+  "name": "Exact packing and covering densities of symmetric four-point integer sets",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeSymmetricFourTileDensity.packing_and_covering_formula",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeSymmetricFourTileDensity",
+      "title": "Exact packing and covering densities of symmetric four-point integer sets — definitions",
+      "file": "Definitions/Def_Prove2MeSymmetricFourTileDensity.lean",
+      "natural_language_statement": "Each packing has pairwise disjoint translates, and each covering reaches every integer. The packing uses the supremum over upper densities, and the covering uses the infimum over lower densities. The coprime case represents other gaps by normalization.",
+      "source": "Natalchenko and Sagdeev, Packing Density of Sets With Only Two Nonmixed Gaps, Conjecture 1, and the 2004 Liu–Zhu packing conjecture, https://arxiv.org/abs/2407.01101",
+      "tags": [
+        "packing",
+        "covering",
+        "additive-combinatorics"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "e3fcd0e23dd990ec6637a16113e308ae335c1b13da26411a92e23f1ab1966ba5"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeSymmetricFourTileDensity.packing_and_covering_formula",
+      "title": "Sharp formulas for both densities and every coprime pair",
+      "file": "missions/symmetric-four-point-density/goal.lean",
+      "natural_language_statement": "Let 0<a<b be coprime and T={0,a,b,a+b}. With different parities the optimum packing and covering densities both equal 1/4. With both a and b odd, put P=ab+b−a and Q=ab+b+a. The packing density equals (P−1)/(4P) and the covering density equals (Q+1)/(4Q). [Original source](https://arxiv.org/abs/2407.01101) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/symmetric-four-point-density/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/symmetric-four-point-density/LEAN.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/SymmetricFourPointTranslated.lean)",
+      "source": "Natalchenko and Sagdeev, Packing Density of Sets With Only Two Nonmixed Gaps, Conjecture 1, and the 2004 Liu–Zhu packing conjecture, https://arxiv.org/abs/2407.01101",
+      "tags": [
+        "packing",
+        "covering",
+        "additive-combinatorics"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "846449f4c3f92df33e53cb0039503ba32648e4cf802f9ccccb06dddd3b06fa90"
+    }
+  ]
+}

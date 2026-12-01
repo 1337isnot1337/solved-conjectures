@@ -1,0 +1,59 @@
+{
+  "name": "Vishnyakova’s sharp weighted interpolation root disk",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "analysis"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeVishnyakovaWeightedRootDisk.disk_bound",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeVishnyakovaWeightedRootDisk",
+      "title": "Vishnyakova’s sharp weighted interpolation root disk — definitions",
+      "file": "Definitions/Def_Prove2MeVishnyakovaWeightedRootDisk.lean",
+      "natural_language_statement": "The normalized transformed polynomial is the product of factors w+aᵢ. Each coefficient is divided by the positive rising factorial and multiplied by the corresponding falling-factorial polynomial. Monic normalization preserves zeros.",
+      "source": "Vishnyakova, Polynomially Deformed Normalized Pochhammer Sequences Having Generating Functions With Only Real Non-positive Zeros, weighted open problem, and arXiv:2607.06207v1 Open Problem 6.2, https://arxiv.org/abs/2608.03723v1",
+      "tags": [
+        "polynomials",
+        "zeros",
+        "total-positivity"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "ceec9c7e9fc7d1405b521584f4edc61802e88ae2badf0b5cf436174676712c87"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeVishnyakovaWeightedRootDisk.disk_bound",
+      "title": "Uniform sharpened disk for every weight and degree",
+      "file": "missions/vishnyakova-root-radius/goal.lean",
+      "natural_language_statement": "For n≥1 and β>0, let the monic transformed polynomial have arbitrary roots −aᵢ in [−1,0]. Every zero z of the corresponding inverse interpolation polynomial obeys |z+β/2|≤n−1+β/2. [Original source](https://arxiv.org/abs/2608.03723v1) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/vishnyakova-root-radius/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/vishnyakova-root-radius/ROOT_REVIEW.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/VishnyakovaRootRadius.lean)",
+      "source": "Vishnyakova, Polynomially Deformed Normalized Pochhammer Sequences Having Generating Functions With Only Real Non-positive Zeros, weighted open problem, and arXiv:2607.06207v1 Open Problem 6.2, https://arxiv.org/abs/2608.03723v1",
+      "tags": [
+        "polynomials",
+        "zeros",
+        "total-positivity"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "9e1ac0cb95a2a58552547887b3b920ec87900eec133d46526a5fda21859550c4"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeVishnyakovaWeightedRootDisk.sharp_radius",
+      "title": "Attainment of the maximum unshifted root modulus",
+      "file": "missions/vishnyakova-root-radius/sharp-radius.lean",
+      "natural_language_statement": "For each n≥1 and β>0 there are parameters aᵢ in [0,1] and a zero of the inverse interpolation polynomial of modulus n−1+β. [Original source](https://arxiv.org/abs/2608.03723v1) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/vishnyakova-root-radius/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/vishnyakova-root-radius/ROOT_REVIEW.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/VishnyakovaRootRadius.lean)",
+      "source": "Vishnyakova, Polynomially Deformed Normalized Pochhammer Sequences Having Generating Functions With Only Real Non-positive Zeros, weighted open problem, and arXiv:2607.06207v1 Open Problem 6.2, https://arxiv.org/abs/2608.03723v1",
+      "tags": [
+        "polynomials",
+        "zeros",
+        "total-positivity"
+      ],
+      "readback": "sharp-radius-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "9c7e3694a66c3fe0bd1c6461c3dea1493f422442dca0283358b32bfe3da533af"
+    }
+  ]
+}

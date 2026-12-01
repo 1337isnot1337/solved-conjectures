@@ -1,0 +1,43 @@
+{
+  "name": "Bétermin checkerboard Gaussian cold spots are exactly deep holes",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "discrete-geometry"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeCheckerboardColdSpots.universal_cold_spots",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeCheckerboardColdSpots",
+      "title": "Bétermin checkerboard Gaussian cold spots are exactly deep holes — definitions",
+      "file": "Definitions/Def_Prove2MeCheckerboardColdSpots.lean",
+      "natural_language_statement": "The checkerboard uses even integer coordinate sum. Every dual point has either all integer or all half-integer coordinates. Distances use the squared Euclidean norm. Cold spots minimize the lattice sum, and deep holes maximize the nearest squared distance.",
+      "source": "Laurent Bétermin, Minimal Soft Lattice Theta Functions, Remark 5.10, https://doi.org/10.1007/s00365-019-09494-x",
+      "tags": [
+        "lattices",
+        "gaussian-sums",
+        "theta-functions"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "7bc4ec6bc9bb85ac0c869d6a60d1aa7b5fd7bb71d4c8480b4f9f28c6c252da13"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeCheckerboardColdSpots.universal_cold_spots",
+      "title": "Deep-hole characterization for both checkerboard families",
+      "file": "missions/betermin-fcc-bcc-cold-spots/goal.lean",
+      "natural_language_statement": "For every n≥3, every positive Gaussian scale, and both Dₙ and Dₙ*, the global minimizers of the Gaussian lattice sum are precisely the points maximizing the squared distance to the lattice. [Original source](https://doi.org/10.1007/s00365-019-09494-x) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/betermin-fcc-bcc-cold-spots/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/betermin-fcc-bcc-cold-spots/AUDIT.md)",
+      "source": "Laurent Bétermin, Minimal Soft Lattice Theta Functions, Remark 5.10, https://doi.org/10.1007/s00365-019-09494-x",
+      "tags": [
+        "lattices",
+        "gaussian-sums",
+        "theta-functions"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "538eec90eb974b397f62bbc2d7003bce7e86d42bbfe41da334fcfce22565ba64"
+    }
+  ]
+}

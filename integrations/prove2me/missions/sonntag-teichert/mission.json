@@ -1,0 +1,43 @@
+{
+  "name": "Sonntag–Teichert connectivity of minimal dominating sets in tournaments",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeTournamentDominationConnectivity.incident_vertices_connected",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeTournamentDominationConnectivity",
+      "title": "Sonntag–Teichert connectivity of minimal dominating sets in tournaments — definitions",
+      "file": "Definitions/Def_Prove2MeTournamentDominationConnectivity.lean",
+      "natural_language_statement": "Each distinct pair has exactly one directed arc. A dominating set sends an arc to every vertex outside it. Pair adjacency for connectivity is joint membership in any inclusion-minimal dominating set.",
+      "source": "Sonntag and Teichert, Domination hypergraphs of certain digraphs, p. 182, https://doi.org/10.7494/OpMath.2010.30.2.179",
+      "tags": [
+        "tournaments",
+        "domination",
+        "hypergraphs"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "ccfc42a39016a0789d16e59f4600b84be577334062182554dc5963ed1f4d46a5"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeTournamentDominationConnectivity.incident_vertices_connected",
+      "title": "Connectivity of the non-isolated part",
+      "file": "missions/sonntag-teichert/goal.lean",
+      "natural_language_statement": "In every finite tournament, any two vertices that each lie in an inclusion-minimal dominating set are connected by a sequence of vertices with consecutive entries in a common inclusion-minimal dominating set. [Original source](https://doi.org/10.7494/OpMath.2010.30.2.179) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/sonntag-teichert/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/sonntag-teichert/NOVELTY.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/SonntagTeichert.lean)",
+      "source": "Sonntag and Teichert, Domination hypergraphs of certain digraphs, p. 182, https://doi.org/10.7494/OpMath.2010.30.2.179",
+      "tags": [
+        "tournaments",
+        "domination",
+        "hypergraphs"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "b2f4f45aa330d1f1031ddbe87920ad50616654bedc1191e7bd71ba906ef0dc43"
+    }
+  ]
+}

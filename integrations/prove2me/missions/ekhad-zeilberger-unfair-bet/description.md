@@ -1,0 +1,5 @@
+In the uniform word-counting game, characterize the largest positive leading winning-probability difference and its equality cases at every alphabet size and word length at least two. Each maximizing winner is constant except at one endpoint and plays against the constant word.
+
+Shalosh B. Ekhad and Doron Zeilberger posed the binary challenge. The written extension uses Janson–Nica–Segert’s expansion and the equal-autocorrelation fairness theorem.
+
+[Original source](https://sites.math.rutgers.edu/~zeilberg/mamarim/mamarimhtml/litt.html) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/ekhad-zeilberger-unfair-bet/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/ekhad-zeilberger-unfair-bet/REVIEW.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/ekhad-zeilberger-unfair-bet/FORMALIZATION.md)

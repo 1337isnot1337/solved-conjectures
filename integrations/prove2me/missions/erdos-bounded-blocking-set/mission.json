@@ -1,0 +1,47 @@
+{
+  "name": "Uniform bounds on blocking-set secants in finite translation planes",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "discrete-geometry"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdosBlockingTranslationPlanes.spread_plane_bound",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdosBlockingTranslationPlanes",
+      "title": "Uniform bounds on blocking-set secants in finite translation planes — definitions",
+      "file": "Definitions/Def_Prove2MeErdosBlockingTranslationPlanes.lean",
+      "natural_language_statement": "A spread partitions the nonzero vectors into subspaces of the specified dimension. Points are affine vectors or directions at infinity. A completed affine line adds its one direction to a coset. The remaining line is the set of all directions. The blocking condition counts actual intersections with both kinds of lines.",
+      "source": "Erdős Problem 1159, translation planes of bounded kernel dimension and characteristic, https://www.erdosproblems.com/1159",
+      "tags": [
+        "finite-geometry",
+        "projective-planes",
+        "blocking-sets",
+        "spreads",
+        "erdos-problems"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "e436d151c59b8260ffc45a85a1e5b44070fd9cc58f72d50ed8c3352521203624"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosBlockingTranslationPlanes.spread_plane_bound",
+      "title": "A uniform secant bound for every spread",
+      "file": "missions/erdos-bounded-blocking-set/goal.lean",
+      "natural_language_statement": "For a finite field of order p^d and a spread of e-dimensional subspaces of a 2e-dimensional vector space, there is a set of projective points meeting every completed line at least once and at most the stated bound. For d≥e+1 it is 1+p^e(p^(e+1)−1)/(p−1), and otherwise p^(e²)+1. [Original source](https://www.erdosproblems.com/1159) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-bounded-blocking-set/PROOF.md)",
+      "source": "Erdős Problem 1159, translation planes of bounded kernel dimension and characteristic, https://www.erdosproblems.com/1159",
+      "tags": [
+        "finite-geometry",
+        "projective-planes",
+        "blocking-sets",
+        "spreads",
+        "erdos-problems"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "e66e559d28545af1f2751d28f5e41361dd5beeadbebc714905e09418ce6a1baa"
+    }
+  ]
+}

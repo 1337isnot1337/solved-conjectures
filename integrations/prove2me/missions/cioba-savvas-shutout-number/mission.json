@@ -1,0 +1,59 @@
+{
+  "name": "Cioba–Savvas exponential degree lower bound for the shutout game",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeShutoutBreakerStrategy.degree_condition",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeShutoutBreakerStrategy",
+      "title": "Cioba–Savvas exponential degree lower bound for the shutout game — definitions",
+      "file": "Definitions/Def_Prove2MeShutoutBreakerStrategy.lean",
+      "natural_language_statement": "Maker starts and picks any unclaimed edge. Breaker must have a reply on each reachable turn. The free-star check is applied before each turn and when the game ends. The finite search horizon equals the total number of edges.",
+      "source": "Cioba and Savvas, Shutout, Conjectures 3.2–3.3, https://michailsavvas.github.io/documents/Shutout.pdf",
+      "tags": [
+        "maker-breaker-games",
+        "graph-games",
+        "maximum-degree"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "5546797df8a69fb7ca556e1ba15fb5337c05bda87bac39efd2283945ca407024"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeShutoutBreakerStrategy.degree_condition",
+      "title": "The full explicit degree condition for Breaker",
+      "file": "missions/cioba-savvas-shutout-number/goal.lean",
+      "natural_language_statement": "For every finite simple graph with maximum degree D≥1 and every s≥2, if 2/2ˢ≤Dᴰ/(D+1)^(D+1), Breaker can stop Maker from ever owning s incident edges at a vertex that has no Breaker edge. [Original source](https://michailsavvas.github.io/documents/Shutout.pdf) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/cioba-savvas-shutout-number/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/cioba-savvas-shutout-number/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/CiobaSavvasShutout.lean)",
+      "source": "Cioba and Savvas, Shutout, Conjectures 3.2–3.3, https://michailsavvas.github.io/documents/Shutout.pdf",
+      "tags": [
+        "maker-breaker-games",
+        "graph-games",
+        "maximum-degree"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "bce717e086e8feab1524724d549153c259b76d230b4acab3481a6cc4932399e6"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeShutoutBreakerStrategy.exponential_degree_bound",
+      "title": "Every winning Maker host needs the stated exponential degree",
+      "file": "missions/cioba-savvas-shutout-number/exponential-degree-bound.lean",
+      "natural_language_statement": "For positive s, Breaker wins on any finite graph with maximum degree strictly below 2ˢ/8. [Original source](https://michailsavvas.github.io/documents/Shutout.pdf) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/cioba-savvas-shutout-number/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/cioba-savvas-shutout-number/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/CiobaSavvasShutout.lean)",
+      "source": "Cioba and Savvas, Shutout, Conjectures 3.2–3.3, https://michailsavvas.github.io/documents/Shutout.pdf",
+      "tags": [
+        "maker-breaker-games",
+        "graph-games",
+        "maximum-degree"
+      ],
+      "readback": "exponential-degree-bound-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "d3589a8bdeea900c305492c033b5224d75462ea417fcbc62352b5b1ae3cf2d91"
+    }
+  ]
+}

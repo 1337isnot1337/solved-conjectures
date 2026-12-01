@@ -1,0 +1,43 @@
+{
+  "name": "Burstein’s two refined Ferrers avoidance classes differ for every suffix",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeBursteinFerrersRefutation.all_suffixes",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeBursteinFerrersRefutation",
+      "title": "Burstein’s two refined Ferrers avoidance classes differ for every suffix — definitions",
+      "file": "Definitions/Def_Prove2MeBursteinFerrersRefutation.lean",
+      "natural_language_statement": "The first k+3 rows have full width and the remaining widths fall by one each time. The empty-descent-top fiber consists of traversals increasing along the first block. Pattern containment requires every selected value to fit into every selected row, as well as matching the relative order.",
+      "source": "Alexander Burstein, Distribution of sets of descent tops and descent bottoms on restricted permutations, Conjectures 16 and 17, https://arxiv.org/html/2306.08065v6#S4",
+      "tags": [
+        "permutation-patterns",
+        "ferrers-boards",
+        "shape-wilf-equivalence"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "07f21fd215b193cfd219e0f448bd7a2d0d91bfa06790b67c208bfadf3994e954"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeBursteinFerrersRefutation.all_suffixes",
+      "title": "Exact discrepancy for the empty descent-top fiber",
+      "file": "missions/burstein-descent-top-shape-wilf/goal.lean",
+      "natural_language_statement": "For any suffix of length k, set h=k+3 and r=k+1. On the stated Ferrers board, there are h^r−1 traversals avoiding 231 direct-sum the suffix and h^r avoiding 312 direct-sum the suffix, within the fiber with empty descent-top set. [Original source](https://arxiv.org/html/2306.08065v6#S4) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/burstein-descent-top-shape-wilf/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/burstein-descent-top-shape-wilf/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/burstein-descent-top-shape-wilf/FORMALIZATION.md)",
+      "source": "Alexander Burstein, Distribution of sets of descent tops and descent bottoms on restricted permutations, Conjectures 16 and 17, https://arxiv.org/html/2306.08065v6#S4",
+      "tags": [
+        "permutation-patterns",
+        "ferrers-boards",
+        "shape-wilf-equivalence"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "55f0c20e3a6ab035e59b19edd101f718817c1375301fcaf25b38c09d4a699fec"
+    }
+  ]
+}

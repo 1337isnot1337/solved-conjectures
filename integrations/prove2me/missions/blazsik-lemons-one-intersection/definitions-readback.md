@@ -1,0 +1,1 @@
+**Equal partition.** Let V be any type, b a natural number, and P a finite set of finite subsets of V. The condition holds exactly when every member of P has b elements and every point of V belongs to exactly one member of P. At b = 0 the coverage condition can hold only for empty V, where it is vacuous.

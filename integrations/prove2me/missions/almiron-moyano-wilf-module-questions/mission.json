@@ -1,0 +1,62 @@
+{
+  "name": "Sharp uniform Wilf thresholds for normalized numerical-semigroup modules",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeAlmironMoyanoWilfThreshold.uniform_threshold",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeAlmironMoyanoWilfThreshold",
+      "title": "Sharp uniform Wilf thresholds for normalized numerical-semigroup modules — definitions",
+      "file": "Definitions/Def_Prove2MeAlmironMoyanoWilfThreshold.lean",
+      "natural_language_statement": "A numerical semigroup contains zero, is closed under addition, and contains every sufficiently large integer. The conductor is the first start of a full tail, the multiplicity is the least positive element, and the left count counts elements strictly below the conductor. The Wilf value at k is k times the left count minus the conductor. A normalized module contains zero and is closed under addition by the semigroup. A minimal generator cannot be obtained by adding a positive semigroup element to a smaller module element. Zero is counted as a generator.",
+      "source": "Almirón–Moyano-Fernández, Question 4.13, https://arxiv.org/html/2012.01358v3#S4.SS2",
+      "tags": [
+        "numerical-semigroups",
+        "wilf-function",
+        "semigroup-modules",
+        "generator-count"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "d269e21787d2dca5d9a814f08addce43f6c6298e0eab07b6a3c1585e5f9e9c86"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeAlmironMoyanoWilfThreshold.uniform_threshold",
+      "title": "Uniform normalized-module threshold equals multiplicity",
+      "file": "missions/almiron-moyano-wilf-module-questions/goal.lean",
+      "natural_language_statement": "For any numerical semigroup S, the smallest positive integer k for which every normalized S-module has nonnegative Wilf value at k is the multiplicity of S. [Original source](https://arxiv.org/html/2012.01358v3#S4.SS2) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/almiron-moyano-wilf-module-questions/MODULE-THRESHOLDS.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/almiron-moyano-wilf-module-questions/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/almiron-moyano-wilf-module-questions/LEAN.md)",
+      "source": "Almirón–Moyano-Fernández, Question 4.13, https://arxiv.org/html/2012.01358v3#S4.SS2",
+      "tags": [
+        "numerical-semigroups",
+        "wilf-function",
+        "semigroup-modules",
+        "generator-count"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "bdd90e572066d140a547cc06cb0507046c39de0bc5be31350d6f711aacc001a7"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeAlmironMoyanoWilfThreshold.uniform_at_generator_count",
+      "title": "The threshold stays sharp across semigroups at each fixed generator count",
+      "file": "missions/almiron-moyano-wilf-module-questions/uniform-at-generator-count.lean",
+      "natural_language_statement": "For m≥2 and 1≤r≤m, the smallest positive threshold sufficient for every normalized module with exactly r minimal generators over any numerical semigroup of multiplicity m equals m. [Original source](https://arxiv.org/html/2012.01358v3#S4.SS2) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/almiron-moyano-wilf-module-questions/MODULE-THRESHOLDS.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/almiron-moyano-wilf-module-questions/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/almiron-moyano-wilf-module-questions/LEAN.md)",
+      "source": "Almirón–Moyano-Fernández, Question 4.13, https://arxiv.org/html/2012.01358v3#S4.SS2",
+      "tags": [
+        "numerical-semigroups",
+        "wilf-function",
+        "semigroup-modules",
+        "generator-count"
+      ],
+      "readback": "uniform-at-generator-count-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "c999b636a93ee93c49c31c9b4fa7607d7afefea1406d791d3eb7e3192cdbb83b"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "name": "All-point frequency bounds for regular uniform union generators",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeFranklHighGirthFrequencies.high_girth",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeFranklHighGirthFrequencies",
+      "title": "All-point frequency bounds for regular uniform union generators — definitions",
+      "file": "Definitions/Def_Prove2MeFranklHighGirthFrequencies.lean",
+      "natural_language_statement": "The family of unions consists of distinct unions of all subcollections of the finite generator family, including the empty subcollection. A point’s frequency counts each union containing it once. The incidence graph has ground points on one side and actual generators on the other, joined by containment. Girth at least g excludes every injective cyclic sequence of length from three to g−1.",
+      "source": "Frankl’s conjecture, three-regular generator incidence subclasses, https://arxiv.org/abs/2607.24414",
+      "tags": [
+        "union-closed-families",
+        "hypergraphs",
+        "incidence-girth",
+        "frankl-conjecture"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "8fb0a3529b12d38b4d6580c67813eb47e1df9857bdd01d3d5618b0ade90414d0"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeFranklHighGirthFrequencies.high_girth",
+      "title": "All points have frequency at least 518208/1000000",
+      "file": "missions/frankl-generator-high-girth/goal.lean",
+      "natural_language_statement": "In a k-uniform generator family with k≥3, each ground point incident with exactly three generators, and no incidence cycle shorter than sixteen, every point belongs to at least 518208/1000000 of all distinct unions. [Original source](https://arxiv.org/abs/2607.24414) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/frankl-generator-families/HIGH-GIRTH.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/docs/verification/frankl-components-44516856625/high-girth-theorem.json)",
+      "source": "Frankl’s conjecture, three-regular generator incidence subclasses, https://arxiv.org/abs/2607.24414",
+      "tags": [
+        "union-closed-families",
+        "hypergraphs",
+        "incidence-girth",
+        "frankl-conjecture"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "324ed9fa43cd6fa2dcf095ae7680730b5d1555fea0656e9fd7ed95c16de7e91b"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeFranklHighGirthFrequencies.linearity",
+      "title": "All points have frequency at least 657/1000",
+      "file": "missions/frankl-generator-high-girth/linearity.lean",
+      "natural_language_statement": "For k≥15, the same regularity and uniformity with pairwise generator intersections of size at most one imply every point belongs to at least 657/1000 of the unions. [Original source](https://arxiv.org/abs/2607.24414) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/frankl-generator-families/HIGH-GIRTH.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/docs/verification/frankl-components-44516856625/high-girth-theorem.json)",
+      "source": "Frankl’s conjecture, three-regular generator incidence subclasses, https://arxiv.org/abs/2607.24414",
+      "tags": [
+        "union-closed-families",
+        "hypergraphs",
+        "incidence-girth",
+        "frankl-conjecture"
+      ],
+      "readback": "linearity-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "7ef3f8573fa08ba43304e1817f5dc68696155bda58df4b28f8ecdc4f3cdbd3b4"
+    }
+  ]
+}

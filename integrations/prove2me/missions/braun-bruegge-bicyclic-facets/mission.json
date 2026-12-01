@@ -1,0 +1,43 @@
+{
+  "name": "Maximum symmetric edge polytope facets among all bicyclic graphs",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeBraunBrueggeMaximum.global_maximum",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeBraunBrueggeMaximum",
+      "title": "Maximum symmetric edge polytope facets among all bicyclic graphs — definitions",
+      "file": "Definitions/Def_Prove2MeBraunBrueggeMaximum.lean",
+      "natural_language_statement": "The symmetric edge polytope is the convex hull of the oriented edge vectors, one coordinate vector minus the other. Each facet is a maximal proper nonempty exposed face, counted once as a subset of the ambient real vector space. The benchmark is the product of the two balanced odd cycle factors, multiplied by two when the total edge count is odd. At n=4 it evaluates to twelve.",
+      "source": "Braun and Bruegge, Facets of Symmetric Edge Polytopes for Graphs with Few Edges, Definition 12 and Conjectures 13 and 32, https://cs.uwaterloo.ca/journals/JIS/VOL26/Braun/braun6.pdf",
+      "tags": [
+        "graph-theory",
+        "discrete-geometry",
+        "symmetric-edge-polytopes"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "2d55a42ae6c34cb1ac726bc789eede70ef2cfdea367f909cf42c6c716d792185"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeBraunBrueggeMaximum.global_maximum",
+      "title": "Uniform maximum and attainment",
+      "file": "missions/braun-bruegge-bicyclic-facets/goal.lean",
+      "natural_language_statement": "Every connected simple graph on n≥4 vertices with n+1 edges has at most the benchmark number of facets, and such a graph attains the benchmark for every n. [Original source](https://cs.uwaterloo.ca/journals/JIS/VOL26/Braun/braun6.pdf) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/braun-bruegge-bicyclic-facets/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/braun-bruegge-bicyclic-facets/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/BraunBrueggeBicyclicMaximum.lean)",
+      "source": "Braun and Bruegge, Facets of Symmetric Edge Polytopes for Graphs with Few Edges, Definition 12 and Conjectures 13 and 32, https://cs.uwaterloo.ca/journals/JIS/VOL26/Braun/braun6.pdf",
+      "tags": [
+        "graph-theory",
+        "discrete-geometry",
+        "symmetric-edge-polytopes"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "1807cd617fb89e467dc815e524568b23ed4d9057c016fbe8c094330d45d38f5b"
+    }
+  ]
+}

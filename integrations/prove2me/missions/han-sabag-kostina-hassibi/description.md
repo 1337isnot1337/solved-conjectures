@@ -1,0 +1,5 @@
+A feasible two-mode encoder has power 23825/22491, strictly below the infimum 481/441 for every encoder with one nonzero entry per column. The same separation holds throughout an explicit interval of unequal channel gains.
+
+Han, Sabag, Kostina and Hassibi posed the conjecture. Jin, Li, Hara and Chen gave the earlier construction implying its failure (https://arxiv.org/html/2608.29511v1#S4.SS3). The Solved Conjectures proof constructs and formalizes the separate rational two-mode example.
+
+[Original source](https://arxiv.org/pdf/2406.17196v2) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/han-sabag-kostina-hassibi/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/han-sabag-kostina-hassibi/ALGEBRA_REVIEW.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/HanSabagCounterexample.lean)

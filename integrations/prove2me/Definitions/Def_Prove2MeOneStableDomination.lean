@@ -1,0 +1,35 @@
+import Mathlib
+
+namespace Prove2MeOneStableDomination
+
+abbrev Strategy := (n : ℕ) → SimpleGraph (Fin n) → Finset (Fin n)
+
+def Dominates {n : ℕ} (G : SimpleGraph (Fin n)) (D : Finset (Fin n)) : Prop :=
+  ∀ v, v ∈ D ∨ ∃ u ∈ D, G.Adj v u
+
+noncomputable def optimum {n : ℕ} (G : SimpleGraph (Fin n)) : ℕ :=
+  sInf {k : ℕ | ∃ D : Finset (Fin n), Dominates G D ∧ D.card=k}
+
+noncomputable def earlierNeighbors {n : ℕ} (G : SimpleGraph (Fin n)) (v : Fin n) :
+    ℕ := by
+  classical
+  exact (Finset.univ.filter (fun u : Fin n => u<v ∧ G.Adj v u)).card
+
+noncomputable def arrivalDegree {n : ℕ} (G : SimpleGraph (Fin n)) : ℕ :=
+  Finset.univ.sup (earlierNeighbors G)
+
+def previous {n : ℕ} (G : SimpleGraph (Fin (n+1))) : SimpleGraph (Fin n) :=
+  G.comap Fin.castSucc
+
+def lift {n : ℕ} (D : Finset (Fin n)) : Finset (Fin (n+1)) :=
+  D.map ⟨Fin.castSucc, Fin.castSucc_injective _⟩
+
+def recourse (S : Strategy) {n : ℕ} (G : SimpleGraph (Fin (n+1))) : ℕ :=
+  let old := lift (S n (previous G))
+  let new := S (n+1) G
+  (old \ new).card+(new \ old).card
+
+noncomputable def ratio (d : ℕ) : ℝ :=
+  2*(d : ℝ)+1/2+Real.sqrt (3*(d : ℝ)^2+3*(d : ℝ)+1/4)
+
+end Prove2MeOneStableDomination

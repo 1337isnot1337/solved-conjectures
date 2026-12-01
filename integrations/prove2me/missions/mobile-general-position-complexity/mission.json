@@ -1,0 +1,45 @@
+{
+  "name": "PSPACE-completeness of mobile general-position cover problems",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeMobileGeneralPositionComplexity.mobile_cover_complexity",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeMobileGeneralPositionComplexity",
+      "title": "PSPACE-completeness of mobile general-position cover problems — definitions",
+      "file": "Definitions/Def_Prove2MeMobileGeneralPositionComplexity.lean",
+      "natural_language_statement": "The computational model is Mathlib’s deterministic finite-state Post-Turing machine with blank, binary input symbols and a finite work alphabet. Configurations track the actual two-way head coordinate. A polynomial-time reduction halts with its binary output on the right of the final head. Polynomial space bounds all head coordinates along each terminating run. NP uses polynomial-length binary certificates and deterministic polynomial-time verification. Graphs are encoded by a self-delimiting order and their full binary adjacency matrix. General position forbids three distinct members along one shortest walk. Diameter two requires all pairs to be at distance at most two and some pair to be at distance two. In ordinary cover a move relocates one token along an edge to an empty vertex and all vertices must eventually appear in some occupied set. In complete cover persistent robot labels are injectively assigned to vertices at every time. A move changes one label position and every label must visit every vertex. The restricted language requires a strict majority of universal vertices.",
+      "source": "Klavžar and coauthors, Traversing a graph in general position, conclusions; General Position survey §6, https://arxiv.org/html/2501.19385v5#S6",
+      "tags": [
+        "computational-complexity",
+        "graph-theory",
+        "general-position",
+        "reconfiguration"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "992759a9b353db3e33a7d434c69cac4c64c2b949cf55e6109889101f4a3993ba"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeMobileGeneralPositionComplexity.mobile_cover_complexity",
+      "title": "Threshold, prescribed start and completely mobile variants",
+      "file": "missions/mobile-general-position-complexity/goal.lean",
+      "natural_language_statement": "Each of the three binary languages is PSPACE-complete under polynomial-time many-one reductions on diameter-two graphs with more than half of the vertices universal. [Original source](https://arxiv.org/html/2501.19385v5#S6) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/mobile-general-position-complexity/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/mobile-general-position-complexity/AUDIT.md)",
+      "source": "Klavžar and coauthors, Traversing a graph in general position, conclusions; General Position survey §6, https://arxiv.org/html/2501.19385v5#S6",
+      "tags": [
+        "computational-complexity",
+        "graph-theory",
+        "general-position",
+        "reconfiguration"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "9643812dd54cce8fdfe795a75f4604a702efeb22bcf663be2d55e2800c93a127"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Both recurrences for permutations avoiding a two-position rise of two",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeKauersKoutschan.original_order_eight",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeKauersKoutschan",
+      "title": "Both recurrences for permutations avoiding a two-position rise of two — definitions",
+      "file": "Definitions/Def_Prove2MeKauersKoutschan.lean",
+      "natural_language_statement": "A rise uses the entries in increasing position order and compares their actual numerical values. Each row of the original table lists coefficients in ascending polynomial degree. The two rational recurrences encode the published factorization.",
+      "source": "Kauers and Koutschan, Conjecture 10 in §6, and Spahn–Zeilberger Challenge 1, https://arxiv.org/abs/2202.07966",
+      "tags": [
+        "permutations",
+        "recurrences",
+        "enumerative-combinatorics"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "340d21ebeac41b96e92792603c6d9c0bd80dc41e6e4e1c5f49a88c7bf650c738"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeKauersKoutschan.original_order_eight",
+      "title": "The original conjectured operator annihilates the exact count",
+      "file": "missions/kauers-koutschan-recurrence/goal.lean",
+      "natural_language_statement": "For every natural n, the sum of the source’s nine integer polynomial coefficients at n multiplied by the avoidance counts at n through n+8 is zero. [Original source](https://arxiv.org/abs/2202.07966) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/kauers-koutschan-recurrence/PROOF.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/kauers-koutschan-recurrence/FORMALIZATION.md)",
+      "source": "Kauers and Koutschan, Conjecture 10 in §6, and Spahn–Zeilberger Challenge 1, https://arxiv.org/abs/2202.07966",
+      "tags": [
+        "permutations",
+        "recurrences",
+        "enumerative-combinatorics"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "d319bc6bfdc101512c0b86ee8aa5529bf86cc09740f60fbf0ca953a658e82e35"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeKauersKoutschan.alternate_order_thirteen",
+      "title": "The certified alternate recurrence",
+      "file": "missions/kauers-koutschan-recurrence/alternate-order-thirteen.lean",
+      "natural_language_statement": "For every natural n, the factored order-thirteen recurrence applied to the same count has zero residual, including the first four initial indices. [Original source](https://arxiv.org/abs/2202.07966) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/kauers-koutschan-recurrence/PROOF.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/kauers-koutschan-recurrence/FORMALIZATION.md)",
+      "source": "Kauers and Koutschan, Conjecture 10 in §6, and Spahn–Zeilberger Challenge 1, https://arxiv.org/abs/2202.07966",
+      "tags": [
+        "permutations",
+        "recurrences",
+        "enumerative-combinatorics"
+      ],
+      "readback": "alternate-order-thirteen-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "d5c142ba61c62f2281b7bd133b2e15422c94441517101ff76a5ca6315025c70c"
+    }
+  ]
+}

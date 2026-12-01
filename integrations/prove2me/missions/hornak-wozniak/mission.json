@@ -1,0 +1,62 @@
+{
+  "name": "Arbitrary vertex decomposability of admissible tripods and four-arm trees",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeHornakWozniakAVD.admissible_tripods",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeHornakWozniakAVD",
+      "title": "Arbitrary vertex decomposability of admissible tripods and four-arm trees — definitions",
+      "file": "Definitions/Def_Prove2MeHornakWozniakAVD.lean",
+      "natural_language_statement": "Every arm has a−1 vertices beyond the common center. The admissibility predicate applies all five original residue and quotient tests within the stated modulus interval. The signature of each part-size list is its multiset. A realization is a partition of the actual vertices into nonempty connected induced blocks with those exact sizes.",
+      "source": "Horňák and Woźniak, both conjectures in §4 and arithmetic tests in Theorem 12, https://umv.science.upjs.sk/preprints/dokumenty/A3-2006.pdf",
+      "tags": [
+        "graph-theory",
+        "connected-partitions",
+        "trees",
+        "admissibility"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "43f1e680a06d995c43f2e4abe8c39a60c05d56cebdfe858015d8776258ed887c"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeHornakWozniakAVD.admissible_tripods",
+      "title": "Every admissible tripod realizes every positive partition of its order",
+      "file": "missions/hornak-wozniak/goal.lean",
+      "natural_language_statement": "For ordered arm sizes 2≤a≤b≤c, each counting the common center, the source tests imply every prescribed sequence of positive block sizes summing to the order is realized by a connected vertex partition. [Original source](https://umv.science.upjs.sk/preprints/dokumenty/A3-2006.pdf) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/hornak-wozniak/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/hornak-wozniak/NOVELTY.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/HornakGroupGraph.lean)",
+      "source": "Horňák and Woźniak, both conjectures in §4 and arithmetic tests in Theorem 12, https://umv.science.upjs.sk/preprints/dokumenty/A3-2006.pdf",
+      "tags": [
+        "graph-theory",
+        "connected-partitions",
+        "trees",
+        "admissibility"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "a8a47747c96452702951c08be13a4e967b6fcc7382d2bcc5b27cfe4508ce9f75"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeHornakWozniakAVD.admissible_four_arms",
+      "title": "The additional one-edge arm preserves decomposability under the two tests",
+      "file": "missions/hornak-wozniak/admissible-four-arms.lean",
+      "natural_language_statement": "For 2≤a≤b≤c, if both arm sequences (a,b,c) and (2,a,b,c) are admissible over the source modulus range, the four-arm tree realizes every prescribed positive block-size sequence summing to its order. [Original source](https://umv.science.upjs.sk/preprints/dokumenty/A3-2006.pdf) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/hornak-wozniak/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/hornak-wozniak/NOVELTY.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/HornakGroupGraph.lean)",
+      "source": "Horňák and Woźniak, both conjectures in §4 and arithmetic tests in Theorem 12, https://umv.science.upjs.sk/preprints/dokumenty/A3-2006.pdf",
+      "tags": [
+        "graph-theory",
+        "connected-partitions",
+        "trees",
+        "admissibility"
+      ],
+      "readback": "admissible-four-arms-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "43318628ce91ebd314ab46a389bf785aca2bfcc87d2c8f13328058d50bf89a33"
+    }
+  ]
+}

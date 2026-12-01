@@ -1,0 +1,91 @@
+{
+  "name": "A finite planar subtraction game with nonsemilinear outcomes",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MePlanarSubtraction.exact_slice",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MePlanarSubtraction",
+      "title": "A finite planar subtraction game with nonsemilinear outcomes — definitions",
+      "file": "Definitions/Def_Prove2MePlanarSubtraction.lean",
+      "natural_language_statement": "A legal move subtracts one of the listed vectors while keeping both coordinates nonnegative. The player to move wins precisely when some legal move reaches a losing position. Semilinearity means a finite union of base points plus nonnegative integer combinations of finitely many vectors.",
+      "source": "Larsson, Saha and Yokoo, Definition 56 and Conjecture 57, and Gurvich and Vyalyi, Conjecture 2, https://arxiv.org/html/2307.12458v4",
+      "tags": [
+        "combinatorial-games",
+        "subtraction-games",
+        "semilinearity"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "798267ed1aa7d08d1c0eb794c6b50e4e4aecc2d0ac6487d775e14a02ff506ba0"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MePlanarSubtraction.exact_slice",
+      "title": "Binomial parity at every point of the main residue",
+      "file": "missions/planar-subtraction-games/goal.lean",
+      "natural_language_statement": "For all natural n and y, the player to move wins from (69n+55,y) exactly when the binomial coefficient n choose y+1 is odd. [Original source](https://arxiv.org/html/2307.12458v4) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/planar-subtraction-games/PROOF.md)",
+      "source": "Larsson, Saha and Yokoo, Definition 56 and Conjecture 57, and Gurvich and Vyalyi, Conjecture 2, https://arxiv.org/html/2307.12458v4",
+      "tags": [
+        "combinatorial-games",
+        "subtraction-games",
+        "semilinearity"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "bc6f5fbbb924ba98b843de73bf16f3fb33dc6890eb936e7f93d1935c25e0aed1"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MePlanarSubtraction.power_of_two_line",
+      "title": "The precise exceptional line",
+      "file": "missions/planar-subtraction-games/power-of-two-line.lean",
+      "natural_language_statement": "For every natural height y, the player to move at (138y+124,y) wins exactly when y+1 is a power of two. [Original source](https://arxiv.org/html/2307.12458v4) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/planar-subtraction-games/PROOF.md)",
+      "source": "Larsson, Saha and Yokoo, Definition 56 and Conjecture 57, and Gurvich and Vyalyi, Conjecture 2, https://arxiv.org/html/2307.12458v4",
+      "tags": [
+        "combinatorial-games",
+        "subtraction-games",
+        "semilinearity"
+      ],
+      "readback": "power-of-two-line-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "8edd3f43c6418ebc439fdc69892d621236acf4e23ccdb4252d13c88bb95472b6"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MePlanarSubtraction.line_has_no_eventual_period",
+      "title": "The line defeats every proposed eventual period",
+      "file": "missions/planar-subtraction-games/line-has-no-eventual-period.lean",
+      "natural_language_statement": "For every threshold N and every positive shift s in the height coordinate, some height y≥N changes outcome when advanced by s along the line. [Original source](https://arxiv.org/html/2307.12458v4) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/planar-subtraction-games/PROOF.md)",
+      "source": "Larsson, Saha and Yokoo, Definition 56 and Conjecture 57, and Gurvich and Vyalyi, Conjecture 2, https://arxiv.org/html/2307.12458v4",
+      "tags": [
+        "combinatorial-games",
+        "subtraction-games",
+        "semilinearity"
+      ],
+      "readback": "line-has-no-eventual-period-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "2a823300d3e91c0dd0baf13ec38b2e4b667b1161d341cd30123fe7fc4d2b5adb"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MePlanarSubtraction.both_nonsemilinear",
+      "title": "Both full outcome sets fail semilinearity",
+      "file": "missions/planar-subtraction-games/both-nonsemilinear.lean",
+      "natural_language_statement": "Neither the winning set in the nonnegative quadrant nor its complement is a finite union of translates of finitely generated additive submonoids. [Original source](https://arxiv.org/html/2307.12458v4) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/planar-subtraction-games/PROOF.md)",
+      "source": "Larsson, Saha and Yokoo, Definition 56 and Conjecture 57, and Gurvich and Vyalyi, Conjecture 2, https://arxiv.org/html/2307.12458v4",
+      "tags": [
+        "combinatorial-games",
+        "subtraction-games",
+        "semilinearity"
+      ],
+      "readback": "both-nonsemilinear-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "6e258a6555765b3c29dd649e6dd47734569a9ac52c3b470fb09ceb84f5c904b9"
+    }
+  ]
+}

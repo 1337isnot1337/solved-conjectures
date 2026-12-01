@@ -1,0 +1,62 @@
+{
+  "name": "Countable coloring from bounded finite vector chromatic number",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdosHajnalVectorColoring.finite_vector_bound",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdosHajnalVectorColoring",
+      "title": "Countable coloring from bounded finite vector chromatic number — definitions",
+      "file": "Definitions/Def_Prove2MeErdosHajnalVectorColoring.lean",
+      "natural_language_statement": "A vector t-coloring assigns Euclidean unit vectors and bounds the scalar product on every edge by −1/(t−1). The Hall ratio condition uses an independent subset of every nonempty finite vertex set of relative size at least 1/a.",
+      "source": "Erdős–Hajnal–Szemerédi, independence-ratio problem and the vector-coloring strengthening, https://users.renyi.hu/~p_erdos/1982-11.pdf",
+      "tags": [
+        "graph-theory",
+        "vector-chromatic-number",
+        "hall-ratio",
+        "infinite-graphs"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "0cce722ad53ff86b63daae3904c60b2412ff389208200225cc29f9bb1daad268"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosHajnalVectorColoring.finite_vector_bound",
+      "title": "Countable coloring for graphs injecting into the reals",
+      "file": "missions/erdos-hajnal-szemeredi-independence/goal.lean",
+      "natural_language_statement": "Let the vertex set inject into the reals. If one real t>1 permits a vector t-coloring of every finite induced subgraph, then the entire graph admits a proper coloring by natural numbers. [Original source](https://users.renyi.hu/~p_erdos/1982-11.pdf) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-hajnal-szemeredi-independence/PROOF.md)",
+      "source": "Erdős–Hajnal–Szemerédi, independence-ratio problem and the vector-coloring strengthening, https://users.renyi.hu/~p_erdos/1982-11.pdf",
+      "tags": [
+        "graph-theory",
+        "vector-chromatic-number",
+        "hall-ratio",
+        "infinite-graphs"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "b6710ec150f94a09a0e0e38f8733c47b191c6a1a520c44d9e3c1575d40ffe6fe"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosHajnalVectorColoring.hall_separation",
+      "title": "Hall ratio at most 4+ε with growing vector chromatic number",
+      "file": "missions/erdos-hajnal-szemeredi-independence/hall-separation.lean",
+      "natural_language_statement": "There is an absolute c>0 so that for each ε>0 and all sufficiently large n, some graph on at most n vertices has Hall ratio at most 4+ε and has no vector t-coloring for any 1<t<c√log log n. [Finite separation proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-hajnal-szemeredi-independence/vector-hall.md) [Original source](https://users.renyi.hu/~p_erdos/1982-11.pdf) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-hajnal-szemeredi-independence/PROOF.md)",
+      "source": "Erdős–Hajnal–Szemerédi, independence-ratio problem and the vector-coloring strengthening, https://users.renyi.hu/~p_erdos/1982-11.pdf",
+      "tags": [
+        "graph-theory",
+        "vector-chromatic-number",
+        "hall-ratio",
+        "infinite-graphs"
+      ],
+      "readback": "hall-separation-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "7b24c67d267afccbe6d52a1203248c37488f6ef67f50af5f84cb4201b4d42e6f"
+    }
+  ]
+}

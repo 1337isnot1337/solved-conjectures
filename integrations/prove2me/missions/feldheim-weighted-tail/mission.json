@@ -1,0 +1,43 @@
+{
+  "name": "Feldheim–Feldheim’s unbounded weighted tail ratio",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "probability"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeFeldheimWeightedTail.unbounded_weighted_tail_ratio",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeFeldheimWeightedTail",
+      "title": "Feldheim–Feldheim’s unbounded weighted tail ratio — definitions",
+      "file": "Definitions/Def_Prove2MeFeldheimWeightedTail.lean",
+      "natural_language_statement": "The tail is the real-valued mass of the open interval above the threshold. Independence is the product measure, and the event uses the strict tail of w times the first coordinate plus (1−w) times the second.",
+      "source": "N. D. Feldheim and O. N. Feldheim, Mean and Minimum of Independent Random Variables, Conjecture 1, https://arxiv.org/pdf/1609.03004v3#page=2",
+      "tags": [
+        "probability",
+        "tail-probability",
+        "independence"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "66d975173741bf2c65e4302119148ae23ddcbb33078b95f5a811ffce8fcf05eb"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeFeldheimWeightedTail.unbounded_weighted_tail_ratio",
+      "title": "An arbitrarily large simultaneous weighted-tail ratio",
+      "file": "missions/feldheim-weighted-tail/goal.lean",
+      "natural_language_statement": "For each fixed weight λ strictly between zero and one, independent nonnegative laws with positive upper tail at every threshold have arbitrarily large thresholds where the weighted-sum tail exceeds any prescribed positive multiple of the product of the two marginal tails. [Original source](https://arxiv.org/pdf/1609.03004v3#page=2) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/feldheim-weighted-tail/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/feldheim-weighted-tail/STATEMENT_REVIEW.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/FeldheimWeightedTail.lean)",
+      "source": "N. D. Feldheim and O. N. Feldheim, Mean and Minimum of Independent Random Variables, Conjecture 1, https://arxiv.org/pdf/1609.03004v3#page=2",
+      "tags": [
+        "probability",
+        "tail-probability",
+        "independence"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "59dee4fb0861984a7c5666a830dc72f33bc1144a23d136d868d1654cac598d53"
+    }
+  ]
+}

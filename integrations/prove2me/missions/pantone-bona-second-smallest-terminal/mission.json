@@ -1,0 +1,43 @@
+{
+  "name": "Bóna–Pantone exact asymptotic for second-smallest-terminal avoidance",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeSecondSmallestTerminalAvoidance.explicit_leading_term",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeSecondSmallestTerminalAvoidance",
+      "title": "Bóna–Pantone exact asymptotic for second-smallest-terminal avoidance — definitions",
+      "file": "Definitions/Def_Prove2MeSecondSmallestTerminalAvoidance.lean",
+      "natural_language_statement": "The forbidden patterns have increasing entries before the last slot, with every last-entry rank forbidden except the specified rank. Ranks run from one for the smallest to the pattern length for the largest. The limit compares the exact avoidance count with its leading term.",
+      "source": "Bóna and Pantone, Permutations avoiding sets of patterns with long monotone subsequences, Conjecture 6.1, https://arxiv.org/html/2103.06918v2#S6.SS1",
+      "tags": [
+        "permutation-patterns",
+        "asymptotic-enumeration",
+        "monotone-subsequences"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "c93f60cfd070377df11196acc222669b204b965429cd7d7d8c252390f7bfefae"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeSecondSmallestTerminalAvoidance.explicit_leading_term",
+      "title": "Exact leading term for the original length-five conjecture",
+      "file": "missions/pantone-bona-second-smallest-terminal/goal.lean",
+      "natural_language_statement": "The number of length-n permutations avoiding 12345, 12354, 12453 and 23451 is asymptotic to (9√3/(16π))·9ⁿ/n³. [Original source](https://arxiv.org/html/2103.06918v2#S6.SS1) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/pantone-bona-second-smallest-terminal/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/pantone-bona-second-smallest-terminal/AUDIT.md)",
+      "source": "Bóna and Pantone, Permutations avoiding sets of patterns with long monotone subsequences, Conjecture 6.1, https://arxiv.org/html/2103.06918v2#S6.SS1",
+      "tags": [
+        "permutation-patterns",
+        "asymptotic-enumeration",
+        "monotone-subsequences"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "d2029e3ad413b81e35a67d4a062e5ee91fa2b93c765fa2d5c89faf1b02d39446"
+    }
+  ]
+}

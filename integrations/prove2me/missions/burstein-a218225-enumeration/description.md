@@ -1,0 +1,5 @@
+The two remaining avoidance classes have the same counts at every length. The nonempty series is the unique formal solution of the displayed cubic with zero constant term, which specifies the A218225 sequence together with the empty object.
+
+Alexander Burstein posed the conjecture. Chern, Fu and Lin proved the first clause. The Solved Conjectures proof addresses the two remaining clauses, and Carlos Roberto Martim Junior contributed the Lean formalization.
+
+[Original source](https://arxiv.org/html/2209.12137#S1) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/burstein-a218225-enumeration/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/burstein-a218225-enumeration/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/BursteinA218225.lean)

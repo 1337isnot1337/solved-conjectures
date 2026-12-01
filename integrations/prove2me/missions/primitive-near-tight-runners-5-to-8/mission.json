@@ -1,0 +1,91 @@
+{
+  "name": "Structural containment for primitive near-tight runner sets of sizes five through eight",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MePrimitiveNearTightStructures.structure_5",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MePrimitiveNearTightStructures",
+      "title": "Structural containment for primitive near-tight runner sets of sizes five through eight — definitions",
+      "file": "Definitions/Def_Prove2MePrimitiveNearTightStructures.lean",
+      "natural_language_statement": "The list represents a finite set of distinct positive speeds with gcd one. Loneliness is the maximum over one period of the least distance to an integer. The four structural hypotheses give the explicit permitted families and complete sporadic tables in each size.",
+      "source": "Cordella, Sections 4 and 6, and the four written runner classifications, https://arxiv.org/html/2609.03444v2#S6",
+      "tags": [
+        "lonely-runner",
+        "diophantine-approximation",
+        "exact-spectra"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "cd81cf3f4b5ccb932702c9cf30cf3827e7e4ce498fe2e06c7cfbbfb0a27340ef"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MePrimitiveNearTightStructures.structure_5",
+      "title": "Allowed families and sporadics for 5 speeds",
+      "file": "missions/primitive-near-tight-runners-5-to-8/goal.lean",
+      "natural_language_statement": "Every primitive 5-set with loneliness strictly below 1/5 is in the specified structural families or the explicit sporadic table. [Original source](https://arxiv.org/html/2609.03444v2#S6) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/five-speed-spectrum/PROOF.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/oravcova-sotak/README.md)",
+      "source": "Cordella, Sections 4 and 6, and the four written runner classifications, https://arxiv.org/html/2609.03444v2#S6",
+      "tags": [
+        "lonely-runner",
+        "diophantine-approximation",
+        "exact-spectra"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "ad03d2e1c6712ff40574ee7eb74b10a167804f0257eb137eab4adaa872d78351"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MePrimitiveNearTightStructures.structure_6",
+      "title": "Allowed families and sporadics for 6 speeds",
+      "file": "missions/primitive-near-tight-runners-5-to-8/structure-6.lean",
+      "natural_language_statement": "Every primitive 6-set with loneliness strictly below 1/6 is in the specified structural families or the explicit sporadic table. [Original source](https://arxiv.org/html/2609.03444v2#S6) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/five-speed-spectrum/PROOF.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/oravcova-sotak/README.md)",
+      "source": "Cordella, Sections 4 and 6, and the four written runner classifications, https://arxiv.org/html/2609.03444v2#S6",
+      "tags": [
+        "lonely-runner",
+        "diophantine-approximation",
+        "exact-spectra"
+      ],
+      "readback": "structure-6-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "a78fd22ed54daa00f1f85cb59d12c5b6d1a2b069478a9afdf4d6d191a45a12e1"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MePrimitiveNearTightStructures.structure_7",
+      "title": "Allowed families and sporadics for 7 speeds",
+      "file": "missions/primitive-near-tight-runners-5-to-8/structure-7.lean",
+      "natural_language_statement": "Every primitive 7-set with loneliness strictly below 1/7 is in the specified structural families or the explicit sporadic table. [Original source](https://arxiv.org/html/2609.03444v2#S6) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/five-speed-spectrum/PROOF.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/oravcova-sotak/README.md)",
+      "source": "Cordella, Sections 4 and 6, and the four written runner classifications, https://arxiv.org/html/2609.03444v2#S6",
+      "tags": [
+        "lonely-runner",
+        "diophantine-approximation",
+        "exact-spectra"
+      ],
+      "readback": "structure-7-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "63755d0973663e768224b2f57de3fe54f0a649a6b41f733e6caaa850a39f9e80"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MePrimitiveNearTightStructures.structure_8",
+      "title": "Allowed families and sporadics for 8 speeds",
+      "file": "missions/primitive-near-tight-runners-5-to-8/structure-8.lean",
+      "natural_language_statement": "Every primitive 8-set with loneliness strictly below 1/8 is in the specified structural families or the explicit sporadic table. [Original source](https://arxiv.org/html/2609.03444v2#S6) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/five-speed-spectrum/PROOF.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/oravcova-sotak/README.md)",
+      "source": "Cordella, Sections 4 and 6, and the four written runner classifications, https://arxiv.org/html/2609.03444v2#S6",
+      "tags": [
+        "lonely-runner",
+        "diophantine-approximation",
+        "exact-spectra"
+      ],
+      "readback": "structure-8-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "f04396bcb8fc18f5f1e3ca67127ecc961455bd0d5e78419193172992d895555b"
+    }
+  ]
+}

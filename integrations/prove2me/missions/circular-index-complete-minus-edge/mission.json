@@ -1,0 +1,45 @@
+{
+  "name": "Mazák–Zrubák conjecture on complete graphs minus an edge",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeCircularMinusEdge.index_after_one_deletion",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeCircularMinusEdge",
+      "title": "Mazák–Zrubák conjecture on complete graphs minus an edge — definitions",
+      "file": "Definitions/Def_Prove2MeCircularMinusEdge.lean",
+      "natural_language_statement": "An admissible radius r is at least one. A circular edge coloring assigns each edge a real number in [0,r). Two distinct edges sharing a vertex must have absolute color difference between 1 and r−1. The index is the infimum of admissible radii. The graph contains all unordered distinct vertex pairs outside the deleted edge set.",
+      "source": "Mazák and Zrubák, Conjecture 2, https://arxiv.org/html/2603.08822v1#S8",
+      "tags": [
+        "graph-theory",
+        "circular-coloring",
+        "edge-coloring",
+        "complete-graphs"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "6e3f86ad35f4e3d65aec334ecb6800dd01c6c6a91407eeb0881e65997477af3a"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeCircularMinusEdge.index_after_one_deletion",
+      "title": "Circular index equals the order after any one edge deletion",
+      "file": "missions/circular-index-complete-minus-edge/goal.lean",
+      "natural_language_statement": "For every even integer d≥6 and every pair of distinct vertices u,v of K_(d+1), the graph obtained by deleting {u,v} has real circular chromatic index d+1. [Original source](https://arxiv.org/html/2603.08822v1#S8) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/circular-index-complete-minus-edge/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/circular-index-complete-minus-edge/LEAN_REVIEW.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/circular-index-complete-minus-edge/FORMALIZATION.md)",
+      "source": "Mazák and Zrubák, Conjecture 2, https://arxiv.org/html/2603.08822v1#S8",
+      "tags": [
+        "graph-theory",
+        "circular-coloring",
+        "edge-coloring",
+        "complete-graphs"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "970200c86dda80bf2d3469f722fa858f5ac5f71bc053140f2f5baccca0ba7a15"
+    }
+  ]
+}
