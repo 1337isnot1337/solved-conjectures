@@ -23,3 +23,5 @@ The [terminal order theorem](terminal-orders.md) lets the last prime pass every 
 The [initial-gap bound](initial-gaps.md) proves that many integer inputs of both signs have no nontrivial solution through a stretched exponential in the logarithm of the input. It uses the least prime factor, the local lemma and bounded independence for Boolean formulas.
 
 The [forced-factor procedure](forced-factors.md) either rules out every multiple of a prescribed divisor or computes its least admissible multiple, including for even and nonsquarefree divisors.
+
+The [fixed-residue counting bound](frequency.md) transfers Pomerance’s pseudoprime order estimate to Graham’s congruence, uniformly for target residues of polynomial size with an odd prime divisor.
