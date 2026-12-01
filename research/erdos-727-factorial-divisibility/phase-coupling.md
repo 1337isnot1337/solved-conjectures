@@ -79,3 +79,30 @@ The joint success probability for this coupling is
 ```
 
 Two different sufficiently small choices of $`\varepsilon`$ give the asserted difference. Both couplings have positive success probability, by their positive density relative to the product law and by the positive product of one-site success probabilities.
+
+## A perturbation confined to phase marks
+
+A second construction keeps the entire joint unmarked partition law fixed. It also preserves the small-product factorial integrals weighted by arbitrary functions of those unmarked partitions. Within a specified positive-probability part of the partition space, it can suppress simultaneous success altogether.
+
+Under the product partition law, let $`E`$ be the event that at each site the two largest parts lie strictly between $`1/3`$ and $`1/2`$. The event has positive probability. There is an open set of the first two size-biased parts on which both lie between $`2/5`$ and $`9/20`$ and the remaining mass is less than either. On $`E`$, distinguish the second-level phase of each of these two parts at each site. Write $`\sigma_i=1`$ if distinguished phase $`i`$ is at least $`1/2`$ and $`\sigma_i=-1`$ otherwise. Each distinguished part has only one used level, so its success requires $`\sigma_i=1`$.
+
+Relative to the product law on partitions and marks, use the density
+
+```math
+1-\mathbf 1_E\prod_{i=1}^{2k}\sigma_i.
+```
+
+The density is nonnegative. Its conditional integral given the vector of partitions is one, by independence and the zero mean of each $`\sigma_i`$. Every proper subfamily still has product law because at least one distinguished phase lies outside the subfamily. A factorial test of total selected mass less than one must omit at least one distinguished part. Indeed the total mass of the distinguished parts exceeds $`2k/3>1`$. For each term of the factorial integral, fix the partitions and average the omitted phase, which makes the perturbation integrate to zero. This argument allows an arbitrary bounded weight depending on the vector of unmarked partitions.
+
+On $`E`$, all-site success requires all distinguished signs to be positive, where the new density vanishes. Under the product law, all-site success has positive probability on $`E`$ because the distinguished parts have success probability $`1/2`$ each, the remaining mass at each site is less than $`1/3`$, and the product of the remaining success probabilities is positive by summability of the deficits. For $`k\geq3`$ one may instead take $`E`$ to require just the largest part to be in $`(1/3,1/2)`$ at each site and distinguish only its mark. The distinguished mass then exceeds $`k/3\geq1`$. In that version the change from positive to zero occurs inside an event defined only by the largest parts.
+
+## A first-moment condition for positive probability
+
+The preceding suppression uses phases at parts that each fail with probability $`1/2`$. Suppose we know a positive-probability event $`E_\delta`$ on which all $`k`$ partitions have largest part at most $`\delta\leq1/2`$. If, conditional on the partitions on $`E_\delta`$, the phase vector at each individual part has its usual uniform law, then no independence between different parts or sites is needed for a positive conditional probability of all-site success. For a part $`u\leq\delta`$, its failure probability is at most $`4\,2^{-1/u}`$. The function $`t2^{-t}`$ decreases for $`t\geq2`$, so on $`E_\delta`$ the total conditional expectation of the number of failed parts is at most
+
+```math
+\sum_{j=1}^k\sum_{u\in\mathcal P_j}4\,2^{-1/u}
+\leq \frac{4k}{\delta}2^{-1/\delta}.
+```
+
+The union bound gives positive conditional probability once $`\delta`$ is small enough. The same conclusion only needs the corresponding conditional expectation bound, without the full conditional phase law. For integer blocks the missing input along this route is a relative first-moment bound for prime obstructions on deep joint smoothness, with the individual prime-power valuations included. The [high-level calculation](high-carry-phases.md) supplies a relative bound with one smoothness anchor at a different site from the marked primes.
