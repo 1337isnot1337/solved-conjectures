@@ -46,7 +46,7 @@ The [every-colour reduction](every-colour.md) strengthens the construction to al
 
 The [arbitrary-block palette bound](arbitrary-palette-blocks.md) treats the opposite direction. It excludes a direct transfer of the superexponential triangle-Ramsey construction to interval distance colourings, and gives a linear bound for a single stage on prime cyclic groups. A separate [entropy argument](dominant-colour-transfer.md) excludes rounding the last stage by a dominant colour at every distance, even with a polynomially sparse exceptional set.
 
-For arbitrary prime-field colourings, a [Jacobi sum estimate](multiplicative-shifts.md) limits the number of multiplicative shifts that can nearly preserve the entire colouring.
+For arbitrary prime-field colourings, a [Jacobi sum estimate](multiplicative-shifts.md) limits the number of multiplicative shifts that can nearly preserve the entire colouring. A [product-colour prediction bound](product-colour-prediction.md) shows that even the best relabelling exceeds one-third agreement on only polynomially many multipliers. It gives a communication criterion for the full problem.
 
 ## Prior-art and claim receipt, 1 December 2026
 
