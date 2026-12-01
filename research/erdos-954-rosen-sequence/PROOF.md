@@ -191,3 +191,5 @@ The [complex-arc argument](complex-arcs.md) gives a pointwise counting-error and
 The [continuation theorem](continuation.md) shows that along any sequence of scales, sublinear surplus on one initial fraction forces sublinear surplus on every fixed multiple of those scales.
 
 The [finite-scale estimate](finite-continuation.md) bounds the surplus and the gaps between $X$ and $2X$ using only the counting error up to $X$.
+
+The [short-difference inequality](short-pairs.md) relates clustering in intervals of width $\sqrt X$ to the mean squared surplus and gives an infinite-scale disproof criterion.
