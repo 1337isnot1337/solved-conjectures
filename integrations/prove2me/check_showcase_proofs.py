@@ -11,6 +11,27 @@ from sync import ROOT, lean_env, load_mission
 
 # The proof expression is supplied where the mission's intentional sorry ends.
 SHOWCASES = {
+    "babai-spectrum-paths": (
+        "BabaiPathSpectrum",
+        {"spectrum_eq_interval": "BabaiPathSpectrum.spectrum_eq_interval n k _hn _hk _hkn"},
+    ),
+    "graffiti-pc-318": (
+        "Graffiti318",
+        {"conjecture_318": """by
+  classical
+  obtain ⟨v, hv⟩ := _hbound
+  have he : missingEdgeCount G = Graffiti318.missingEdgeCount G := by
+    rw [missingEdgeCount, Graffiti318.missingEdgeCount, ← SimpleGraph.coe_edgeFinset]
+    exact Set.ncard_coe_finset _
+  have hbound : Graffiti318.missingEdgeCount G ≤ Graffiti318.maxEvenDistanceCount G := by
+    rw [← he]
+    exact hv.trans (Finset.le_sup (f := Graffiti318.evenDistanceCount G) (Finset.mem_univ v))
+  obtain ⟨hPair, hMin, _, hCard⟩ := Graffiti318.conjecture318 G _hconnected _horder hbound
+  refine ⟨hPair, fun D hD => hMin D ⟨hD.1, ?_⟩, hCard⟩
+  intro E hE hTot
+  by_contra hne
+  exact hD.2 E (lt_of_le_of_ne hE hne) hTot"""},
+    ),
     "cardon-zero-sector": (
         "CardonZeroSector",
         {

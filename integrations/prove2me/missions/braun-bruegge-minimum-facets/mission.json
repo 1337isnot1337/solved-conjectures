@@ -1,0 +1,43 @@
+{
+  "name": "The balanced complete bipartite graph uniquely minimizes symmetric edge polytope facets",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeBraunBrueggeMinimum.minimum_and_equality",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeBraunBrueggeMinimum",
+      "title": "The balanced complete bipartite graph uniquely minimizes symmetric edge polytope facets — definitions",
+      "file": "Definitions/Def_Prove2MeBraunBrueggeMinimum.lean",
+      "natural_language_statement": "The symmetric edge polytope is the convex hull of the oriented edge vectors, one coordinate vector minus the other. Each facet is a maximal proper nonempty exposed face, counted once as a subset of the ambient real vector space. The bound uses two powers of two with the balanced part sizes.",
+      "source": "Braun and Bruegge, Facets of Symmetric Edge Polytopes for Graphs with Few Edges, Conjecture 2(3)–(4), https://cs.uwaterloo.ca/journals/JIS/VOL26/Braun/braun6.pdf",
+      "tags": [
+        "graph-theory",
+        "discrete-geometry",
+        "symmetric-edge-polytopes"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "cdda2e624535c962cbdefc5f21052b7cd6d3a4ef4dcbaf4a7bd6005cb04cacbc"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeBraunBrueggeMinimum.minimum_and_equality",
+      "title": "Both lower bounds and the unique graph attaining equality",
+      "file": "missions/braun-bruegge-minimum-facets/goal.lean",
+      "natural_language_statement": "For every connected simple graph of order n≥2, the number of facets is at least 2 to the floor of n/2 plus 2 to the ceiling of n/2 minus two. Equality is equivalent to graph isomorphism with the balanced complete bipartite graph. [Original source](https://cs.uwaterloo.ca/journals/JIS/VOL26/Braun/braun6.pdf) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/braun-bruegge-minimum-facets/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/braun-bruegge-minimum-facets/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/braun-bruegge-minimum-facets/FORMALIZATION.md)",
+      "source": "Braun and Bruegge, Facets of Symmetric Edge Polytopes for Graphs with Few Edges, Conjecture 2(3)–(4), https://cs.uwaterloo.ca/journals/JIS/VOL26/Braun/braun6.pdf",
+      "tags": [
+        "graph-theory",
+        "discrete-geometry",
+        "symmetric-edge-polytopes"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "6854a03bfce4ff98266db33081d23fe9c00287a923f63b5d1d70e0a89d9a7d85"
+    }
+  ]
+}

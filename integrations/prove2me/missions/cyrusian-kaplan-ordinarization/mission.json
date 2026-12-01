@@ -1,0 +1,59 @@
+{
+  "name": "Exact fixed-ordinarization quasipolynomial and eventual increase",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeCyrusianKaplanOrdinarization.exact_quasipolynomial",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeCyrusianKaplanOrdinarization",
+      "title": "Exact fixed-ordinarization quasipolynomial and eventual increase — definitions",
+      "file": "Definitions/Def_Prove2MeCyrusianKaplanOrdinarization.lean",
+      "natural_language_statement": "Count the cofinite additive submonoids of the natural numbers by their exact complement cardinality and their number of positive elements at most the genus. Proposition 1.4 identifies the second count with the number of ordinarization steps.",
+      "source": "Cyrusian and Kaplan, Ordinarization numbers of numerical semigroups, Proposition 1.4, Theorem 3.4 and Remark 3.7, https://arxiv.org/html/2506.10222",
+      "tags": [
+        "numerical-semigroups",
+        "quasipolynomials",
+        "ehrhart-theory"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "61e2c0ce17639d13e856f09a5ad997639ab22d5375d2f674e3433b63898af1b5"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeCyrusianKaplanOrdinarization.exact_quasipolynomial",
+      "title": "The count at every positive genus and the degree in every residue",
+      "file": "missions/cyrusian-kaplan-ordinarization/goal.lean",
+      "natural_language_statement": "For every positive r there is a positive period p and a rational polynomial of exact degree 2r for each residue modulo p. At every positive genus g the polynomial for its residue, evaluated at g, equals the exact count. [Original source](https://arxiv.org/html/2506.10222) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/cyrusian-kaplan-ordinarization/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/cyrusian-kaplan-ordinarization/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/cyrusian-kaplan-ordinarization/FORMALIZATION.md)",
+      "source": "Cyrusian and Kaplan, Ordinarization numbers of numerical semigroups, Proposition 1.4, Theorem 3.4 and Remark 3.7, https://arxiv.org/html/2506.10222",
+      "tags": [
+        "numerical-semigroups",
+        "quasipolynomials",
+        "ehrhart-theory"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "8b5f5146ed46d4a3eb9c1174af2a4ee5a67545a47620aeecf994a4a58c73c141"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeCyrusianKaplanOrdinarization.eventually_strict",
+      "title": "Strict increase from a genus depending on r",
+      "file": "missions/cyrusian-kaplan-ordinarization/eventually-strict.lean",
+      "natural_language_statement": "For every positive fixed ordinarization number r, there is a genus threshold after which the genus-g count is strictly smaller than the genus-(g+1) count. [Original source](https://arxiv.org/html/2506.10222) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/cyrusian-kaplan-ordinarization/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/cyrusian-kaplan-ordinarization/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/cyrusian-kaplan-ordinarization/FORMALIZATION.md)",
+      "source": "Cyrusian and Kaplan, Ordinarization numbers of numerical semigroups, Proposition 1.4, Theorem 3.4 and Remark 3.7, https://arxiv.org/html/2506.10222",
+      "tags": [
+        "numerical-semigroups",
+        "quasipolynomials",
+        "ehrhart-theory"
+      ],
+      "readback": "eventually-strict-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "2588a2c19b418747a4b46d3b89335598415a313d0940db128644286ae1a1697b"
+    }
+  ]
+}

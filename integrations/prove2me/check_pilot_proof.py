@@ -29,6 +29,8 @@ def build_original_module(build, env, name):
         build_original_module(build, env, dependency)
     # Syntax and import names on the pinned compatibility toolchain.
     source = source.replace("import Mathlib.Basic.Real.Basic", "import Mathlib.Data.Real.Basic")
+    if name == "BabaiPathSpectrum":
+        source = source.replace("ite_eq_right", "if_neg")
     if name == "GawronUlasPartitionCusps":
         source = source.replace("ite_eq_left h", "if_pos h").replace("ite_eq_right h", "if_neg h")
         source = source.replace("      dsimp [a]\n", "      try dsimp [a]\n")

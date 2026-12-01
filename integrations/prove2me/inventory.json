@@ -130,6 +130,64 @@
       ]
     },
     {
+      "id": "braun-bruegge-bicyclic-facets",
+      "title": "Maximum symmetric edge polytope facets among all bicyclic graphs",
+      "status": "lean_complete",
+      "source": "https://cs.uwaterloo.ca/journals/JIS/VOL26/Braun/braun6.pdf",
+      "scope": "Every connected simple graph on n≥4 vertices with n+1 edges has at most the benchmark number of facets, and such a graph attains the benchmark for every n.",
+      "difficulty": "advanced",
+      "mission": "braun-bruegge-bicyclic-facets",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/braun-bruegge-bicyclic-facets/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/braun-bruegge-bicyclic-facets/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/BraunBrueggeBicyclicMaximum.lean",
+      "catalogue": [
+        "braun-bruegge-bicyclic-facets"
+      ]
+    },
+    {
+      "id": "braun-bruegge-fixed-matching-facets",
+      "title": "Sharp symmetric edge polytope facet bound at fixed matching size",
+      "status": "written_unformalized",
+      "source": "https://cs.uwaterloo.ca/journals/JIS/VOL26/Braun/braun6.pdf",
+      "scope": "For every connected simple graph of order n≥3 whose maximum matching has m edges, the number of facets is at least 2^(n−m)+2^m−2, with equality exactly at the complete bipartite graph with part sizes m and n−m.",
+      "difficulty": "advanced",
+      "mission": "braun-bruegge-fixed-matching-facets",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/braun-bruegge-minimum-facets/FIXED-MATCHING.md",
+      "catalogue": [
+        "braun-bruegge-minimum-facets"
+      ]
+    },
+    {
+      "id": "braun-bruegge-minimum-facets",
+      "title": "The balanced complete bipartite graph uniquely minimizes symmetric edge polytope facets",
+      "status": "lean_complete",
+      "source": "https://cs.uwaterloo.ca/journals/JIS/VOL26/Braun/braun6.pdf",
+      "scope": "For every connected simple graph of order n≥2, the number of facets is at least 2 to the floor of n/2 plus 2 to the ceiling of n/2 minus two. Equality is equivalent to graph isomorphism with the balanced complete bipartite graph.",
+      "difficulty": "advanced",
+      "mission": "braun-bruegge-minimum-facets",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/braun-bruegge-minimum-facets/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/braun-bruegge-minimum-facets/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/braun-bruegge-minimum-facets/FORMALIZATION.md",
+      "catalogue": [
+        "braun-bruegge-minimum-facets"
+      ]
+    },
+    {
+      "id": "braun-bruegge-theta-optimizer",
+      "title": "All maximum-facet theta graphs at each order",
+      "status": "lean_complete",
+      "source": "https://cs.uwaterloo.ca/journals/JIS/VOL26/Braun/braun6.pdf",
+      "scope": "At each n≥10, all positive three-path lengths of total n+1 give at most the facet count of the source’s triple, with equality exactly at the permutations of that triple. The four cases encode the stated parity and balance of the paths.",
+      "difficulty": "advanced",
+      "mission": "braun-bruegge-theta-optimizer",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/braun-bruegge-bicyclic-facets/THETA-MAXIMIZER.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/braun-bruegge-bicyclic-facets/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/BraunBrueggeThetaOptimizer.lean",
+      "catalogue": [
+        "braun-bruegge-bicyclic-facets"
+      ]
+    },
+    {
       "id": "brown-cameron-random-independence",
       "title": "Brown–Cameron independence-root stability in random graphs",
       "status": "written_unformalized",
@@ -373,6 +431,21 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/CsordasVishnyakova.lean",
       "catalogue": [
         "csordas-vishnyakova"
+      ]
+    },
+    {
+      "id": "cyrusian-kaplan-ordinarization",
+      "title": "Exact fixed-ordinarization quasipolynomial and eventual increase",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/html/2506.10222",
+      "scope": "For every positive r there is a positive period p and a rational polynomial of exact degree 2r for each residue modulo p. At every positive genus g the polynomial for its residue, evaluated at g, equals the exact count.",
+      "difficulty": "advanced",
+      "mission": "cyrusian-kaplan-ordinarization",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/cyrusian-kaplan-ordinarization/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/cyrusian-kaplan-ordinarization/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/cyrusian-kaplan-ordinarization/FORMALIZATION.md",
+      "catalogue": [
+        "cyrusian-kaplan-ordinarization"
       ]
     },
     {
@@ -1045,6 +1118,51 @@
       ]
     },
     {
+      "id": "heim-neuhauser-ordinary-darcais-root",
+      "title": "Decreasing roots of ordinary D’Arcais polynomials",
+      "status": "written_lean_incomplete",
+      "source": "https://doi.org/10.1007/s11139-026-01435-0",
+      "scope": "Conjecture 2 was already proved by Haoyuan Wu, Theorem 2. The repository records a later derivation and partial Lean work. Archived prior resolution, with no new mission under the repository’s original-discovery eligibility rule.",
+      "difficulty": "advanced",
+      "proof": "https://doi.org/10.5281/zenodo.24246361",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/heim-neuhauser-ordinary-darcais-root/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/heim-neuhauser-ordinary-darcais-root/FORMALIZATION.md",
+      "catalogue": [
+        "heim-neuhauser-ordinary-darcais-root"
+      ],
+      "deferred_reason": "The authoritative attribution correction identifies Wu’s earlier complete proof. The repository’s later derivation remains archival; the repository eligibility rule excludes this prior external resolution from a new standalone formalization mission."
+    },
+    {
+      "id": "heim-neuhauser-plane-partition-polynomization",
+      "title": "Decreasing roots of the plane-partition polynomials",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/abs/2601.11226",
+      "scope": "The successive roots decrease strictly at every n≥1 when x>5, and at every n≥6 when x≥1.",
+      "difficulty": "advanced",
+      "mission": "heim-neuhauser-plane-partition-polynomization",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/heim-neuhauser-plane-partition-polynomization/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/heim-neuhauser-plane-partition-polynomization/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/heim-neuhauser-plane-partition-polynomization/FORMALIZATION.md",
+      "catalogue": [
+        "heim-neuhauser-plane-partition-polynomization"
+      ]
+    },
+    {
+      "id": "heim-neuhauser-troeger-plane-partition-turan",
+      "title": "Strict Turán inequalities for plane-partition polynomials",
+      "status": "lean_complete",
+      "source": "https://doi.org/10.1007/s00026-022-00604-4",
+      "scope": "The product of the coefficients at n−1 and n+1 is strictly smaller than the square of the coefficient at n, for every real x≥1 and every natural n≥12.",
+      "difficulty": "advanced",
+      "mission": "heim-neuhauser-troeger-plane-partition-turan",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/heim-neuhauser-troeger-plane-partition-turan/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/heim-neuhauser-troeger-plane-partition-turan/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/heim-neuhauser-troeger-plane-partition-turan/FORMALIZATION.md",
+      "catalogue": [
+        "heim-neuhauser-troeger-plane-partition-turan"
+      ]
+    },
+    {
       "id": "heinig-andrasfai-bipartification",
       "title": "Heinig’s sharp weighted Andrásfai bipartification bound",
       "status": "written_unformalized",
@@ -1372,6 +1490,20 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/perron-root-permanental-compounds/review-inequalities.md",
       "catalogue": [
         "perron-root-permanental-compounds"
+      ]
+    },
+    {
+      "id": "pham-denominator-degree",
+      "title": "A primitive length-ten Bulgarian-solitaire orbit with denominator degree five",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/html/2208.14496",
+      "scope": "The word 0001001011 has ten distinct cyclic rotations. The limiting series of exact first-entry counts satisfies the displayed polynomial identity with a coprime numerator and denominator of denominator degree five. Every nonzero polynomial denominator for that series has degree at least five.",
+      "difficulty": "advanced",
+      "mission": "pham-denominator-degree",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/pham-denominator-degree/PROOF.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/DenominatorTheorem.lean",
+      "catalogue": [
+        "pham-denominator-degree"
       ]
     },
     {

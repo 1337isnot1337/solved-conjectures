@@ -1,0 +1,43 @@
+{
+  "name": "A primitive length-ten Bulgarian-solitaire orbit with denominator degree five",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MePhamDenominator.exact_counterexample",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MePhamDenominator",
+      "title": "A primitive length-ten Bulgarian-solitaire orbit with denominator degree five — definitions",
+      "file": "Definitions/Def_Prove2MePhamDenominator.lean",
+      "natural_language_statement": "The repeated necklace determines a finite set of multiset partitions by its phases. The forward move lowers each pile by one, discards emptied piles and inserts a new pile equal to the original number of piles. The level counts the positive-pile partitions whose first entry into the designated set is after exactly n moves. Each level has its own repetition threshold.",
+      "source": "Nhung Pham, Limiting behavior in growth of Bulgarian Solitaire orbits, question on reduced denominator degree in §6, https://arxiv.org/html/2208.14496",
+      "tags": [
+        "bulgarian-solitaire",
+        "generating-functions",
+        "partitions"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "2678b250aee2254e351ae36a3df4a62dcf252d01d980e83bba5083425ce79869"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MePhamDenominator.exact_counterexample",
+      "title": "The primitive word and the actual limiting series",
+      "file": "missions/pham-denominator-degree/goal.lean",
+      "natural_language_statement": "The word 0001001011 has ten distinct cyclic rotations. The limiting series of exact first-entry counts satisfies the displayed polynomial identity with a coprime numerator and denominator of denominator degree five. Every nonzero polynomial denominator for that series has degree at least five. [Original source](https://arxiv.org/html/2208.14496) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/pham-denominator-degree/PROOF.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/DenominatorTheorem.lean)",
+      "source": "Nhung Pham, Limiting behavior in growth of Bulgarian Solitaire orbits, question on reduced denominator degree in §6, https://arxiv.org/html/2208.14496",
+      "tags": [
+        "bulgarian-solitaire",
+        "generating-functions",
+        "partitions"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "bd40a13f66fba23ef8b0e2cbab89a72d871303c2088a6f04e033350ee3245085"
+    }
+  ]
+}

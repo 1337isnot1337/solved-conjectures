@@ -1,0 +1,43 @@
+{
+  "name": "All maximum-facet theta graphs at each order",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeBraunBrueggeTheta.theta_optimizer",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeBraunBrueggeTheta",
+      "title": "All maximum-facet theta graphs at each order — definitions",
+      "file": "Definitions/Def_Prove2MeBraunBrueggeTheta.lean",
+      "natural_language_statement": "The symmetric edge polytope is the convex hull of the oriented edge vectors, one coordinate vector minus the other. Each facet is a maximal proper nonempty exposed face, counted once as a subset of the ambient real vector space. A path of length L has L−1 interior vertices. The graphs join consecutive path positions. All three paths have the same starting and ending vertices. Repeated edges give one edge in the simple graph.",
+      "source": "Braun and Bruegge, Facets of Symmetric Edge Polytopes for Graphs with Few Edges, Conjecture 33, arXiv version 5.3, https://cs.uwaterloo.ca/journals/JIS/VOL26/Braun/braun6.pdf",
+      "tags": [
+        "graph-theory",
+        "discrete-geometry",
+        "symmetric-edge-polytopes"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "017a3c85763675ec7f5ca6d766c4b71941fcd0d8c003b9bb7eaf8bc0875c6c0e"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeBraunBrueggeTheta.theta_optimizer",
+      "title": "Exact facet maximum and every optimal path triple",
+      "file": "missions/braun-bruegge-theta-optimizer/goal.lean",
+      "natural_language_statement": "At each n≥10, all positive three-path lengths of total n+1 give at most the facet count of the source’s triple, with equality exactly at the permutations of that triple. The four cases encode the stated parity and balance of the paths. [Original source](https://cs.uwaterloo.ca/journals/JIS/VOL26/Braun/braun6.pdf) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/braun-bruegge-bicyclic-facets/THETA-MAXIMIZER.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/braun-bruegge-bicyclic-facets/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/BraunBrueggeThetaOptimizer.lean)",
+      "source": "Braun and Bruegge, Facets of Symmetric Edge Polytopes for Graphs with Few Edges, Conjecture 33, arXiv version 5.3, https://cs.uwaterloo.ca/journals/JIS/VOL26/Braun/braun6.pdf",
+      "tags": [
+        "graph-theory",
+        "discrete-geometry",
+        "symmetric-edge-polytopes"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "81209ce47be87cba1ec527425623086c13cfe7b633da8fbab312471067ef27ec"
+    }
+  ]
+}
