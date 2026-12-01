@@ -19,3 +19,4 @@ Here $\mathrm{ex}(n;H)$ is the largest edge count of a simple $n$-vertex graph w
 - [Mixed codegrees](mixed-codegrees.md) include the cross moment and narrow the coefficient interval for the same chain.
 - [Size interpolation](size-interpolation.md) gives a criterion for a leading limit and records the obstruction to ordinary graph products.
 - [Refinement obstruction](refinement-obstruction.md) rules out uniform edge-preserving refinements of growing mixed-chain-free graphs as a source of near-extremal constructions.
+- [Extremal support refinements](extremal-support-refinements.md) show that any bounded-fiber refinement of an asymptotically extremal quadrilateral-free support is capped at the existing lower coefficient.
