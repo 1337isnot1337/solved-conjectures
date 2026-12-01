@@ -40,4 +40,38 @@ For fixed $d\ne0$, a contribution to $r_{S_v-S_v}(d)$ comes from $p,p+d$ with bo
 ```
 All summands on the left are nonnegative. For noneigenaxis $v$ with $r(v)\ge A_\varepsilon n^{1/3}$, a sufficiently large fixed $A_\varepsilon$ makes the diagonal term $nr(v)$ at most half the Cauchy–Schwarz lower bound. Hence the sum of $r(v)^2$ over these shifts is $O_\varepsilon(n^{-2/3}E)$. The [individual overlap bound](two-form-translation-overlaps.md) gives $r(v)=O(n^{5/9})$ for noneigenaxis shifts, so these large shifts contribute $O_\varepsilon(n^{-1/9}E)$ to $E$ itself. The light shifts contribute at most $A_\varepsilon^2 n^{2/3}\sum_v r(v)=O_\varepsilon(n^{8/3})$. The eigenaxis cube sum is $O(n^{5/2})$ by the same overlap bound. Absorbing $O_\varepsilon(n^{-1/9}E)$ for sufficiently large $n$ proves the third moment bound. The second follows by Cauchy–Schwarz using $\sum_v r(v)=n^2$.
 
-For example, if $`r_+(t)=|\{p\in P:t-p\in P\}|`$, the identity $\sum_t r_+(t)^2=\sum_v r(v)^2$ shows that inversion parameters matching at most $n^{2/3}/\log n$ vertices contribute $O_\varepsilon(n^3/\log n)$ to their cube sum. The remaining gap is the contribution from larger central inversions and the lack of a common second form for unrestricted Euclidean distance data.
+## Inversions below and above the intermediate scale
+
+Write $`R_t=\{p\in P:t-p\in P\}`$ and $r_+(t)=|R_t|$. The identity $\sum_t r_+(t)^2=\sum_v r(v)^2$ shows that inversion parameters matching at most $n^{2/3}/\log n$ vertices contribute $O_\varepsilon(n^3/\log n)$ to their cube sum.
+
+For the upper range, let $T$ be any family of parameters with $k\le r_+(t)\lt 2k$ for all $t\in T$, and put $L=|T|$. If $t,u$ are different and $p\in R_t\cap R_u$, then $t-p,u-p\in P$ differ by $u-t$. The map $p\mapsto t-p$ is injective, so $|R_t\cap R_u|\le r(u-t)$. For noneigenaxis differences this is $O(n^{5/9})$. Along any line of possible parameters $u$, the sum of $r_+(u)$ is at most $2n$. For each $p\in P$, the possible partners $u-p$ are on one line and at most two of them can be vertices. Thus for each $t\in T$ there are at most $6n/k$ elements of $T$ distinct from $t$ along the three eigenaxis lines through $t$. For these pairs use $r(u-t)=O(n^{3/4})$ from the [eigenaxis overlap bound](two-form-translation-overlaps.md#eigenaxis-shifts).
+
+Counting intersecting pairs by their common point and applying Cauchy–Schwarz gives
+```math
+\frac{L^2k^2}{n}\le\sum_{t,u\in T}|R_t\cap R_u|
+=O\bigl(Lk+L^2 n^{5/9}+L n^{7/4}/k\bigr).
+```
+If $k\ge B n^{7/9}$ for a sufficiently large absolute $B$, the term $L^2n^{5/9}$ can be absorbed on the left. For a nonempty $T$, multiplying the resulting inequality by $nk/L$ gives $L k^3=O(nk^2+n^{11/4})$. Summing over dyadic levels proves that inversion occupancies in the range from $B n^{7/9}$ to $s$ contribute $O(ns^2+n^{11/4}\log n)$ to the cube sum. This also holds for an arbitrary subfamily with maximum occupancy $s$, so the high range contributes $o(n^3)$ whenever the largest retained overlap is $o(n)$.
+
+Consequently the remaining cubic triangle excess under a fixed triaxial joint deficit must include either a macroscopic central inversion or a cubic total from inversion occupancies between $n^{2/3}/\log n$ and $B n^{7/9}$. The unrestricted Euclidean-distance conjecture also lacks the common second form used in this argument.
+
+## A further gap in the inversion range
+
+Let $0\lt\eta\lt1$ be fixed. For inversions matching between $C_{\varepsilon,\eta}n^{2/3}$ and $n^{17/24}/\log n$ vertices, the sum of the numbers of ordered nonscalar triangles in their matched sets is $O(\eta n^3)+o_{\varepsilon,\eta}(n^3)$. Here $C_{\varepsilon,\eta}$ can be any sufficiently large fixed constant. The upper exponent comes from comparing different inversion sets using the shifted-label bound.
+
+First, the translation estimates give a fourth moment bound. For light noneigenaxis shifts use $r(v)^4\le A_\varepsilon^3nr(v)$, for heavy noneigenaxis shifts use $r(v)=O(n^{5/9})$ and the bound $O_\varepsilon(n^{-2/3}E)=O_\varepsilon(n^2)$ for their second moment, and for eigenaxis shifts use $r(v)=O(n^{3/4})$ and first moment $O(n)$. These give, respectively, $O_\varepsilon(n^3)$, $O_\varepsilon(n^{28/9})$ and $O(n^{13/4})$. In particular
+```math
+E_4=\sum_{v\ne 0}r(v)^4=O_\varepsilon(n^{13/4}).
+```
+
+Write $`A_i=\{p\in P:\ell_i(p)=a_i\}`$ for the two largest scalar layers chosen above, and $U_t=R_t\cap P_0\cap(t-P_0)$. The set $U_t$ is invariant under $p\mapsto t-p$. If $\ell_i(t)\ne 2a_i$, then reflection maps $A_i$ to a different parallel layer, so at most $O(\sqrt n)$ vertices of $R_t$ are in $A_i$, and at most as many are mapped into $A_i$. If $\ell_i(t)=2a_i$, reflection fixes the layer and a point outside it cannot be mapped into it. Hence $|(R_t\cap P_0)\setminus U_t|=O(\sqrt n)$.
+
+The parameters satisfying both $\ell_i(t)=2a_i$ lie on a line. Their first moment is at most $2n$, so their contribution for occupancies at most $n^{17/24}/\log n$ is $o(n^3)$. For a parameter outside this line with $|U_t|\lt\eta r_+(t)$, all but $\eta r_+(t)+O(\sqrt n)$ of its matched vertices are in at most one of the two scalar layers. If neither layer is fixed by the reflection then $r_+(t)\le\eta r_+(t)+O(\sqrt n)$ instead. In either case the number of nonscalar ordered triangles in $R_t$ is $O((\eta r_+(t)+\sqrt n)r_+(t)^2)$. The sum of these bounds is $O(\eta n^3)+O_\varepsilon(n^{17/6})$. For the cubic term, use $\sum_t r_+(t)^3\le n^3+E$: if $a(x,y)$ is the number of ordered triples in $P$ of the form $(p,p+x,p+y)$, the sum moment for inversions counts $\sum_{x,y}a(x,y)a(-x,-y)$ and the translation moment counts $\sum_{x,y}a(x,y)^2$, so the inequality is Cauchy–Schwarz. The quadratic term uses the second moment bound above.
+
+It remains to count the parameters with $|U_t|\ge\eta r_+(t)$. In a dyadic level $[k,2k)$ of inversion occupancies, let $T$ be the set of such retained parameters and set $L=|T|$. For $t,u\in T$ with noneigenaxis difference $v=u-t$, every ordinary cross pair $p\in U_t,q\in U_u$ gives both labels $\mathcal Q(p-q)$ and $\mathcal Q(p-q+v)$. The second label is that of the reflected displacement up to sign. For each $p$, all but $O(\sqrt n)$ choices of $q$ have both labels ordinary, since both $q$ and $u-q$ range injectively over subsets of $P_0$. Consequently $\Omega_\eta(k^2)$ pairs range over $O(J^{4/3})$ distinct $w=p-q$. Cauchy–Schwarz gives
+```math
+\sum_w r_{U_t-U_u}(w)^2\gg_\eta k^4/n^{4/3}.
+```
+When $k\ge C_{\varepsilon,\eta} n^{2/3}$, the diagonal contribution $|U_t||U_u|\le4k^2$ is at most half this lower bound. The remaining part is $\sum_{d\ne0} r_{U_t-U_t}(d)r_{U_u-U_u}(d)$. For each $d\ne0$, one has $\sum_t r_{U_t-U_t}(d)\le r(d)^2$. In fact, if $p,p+d\in U_t$ then $p,t-p-d$ both belong to $S_d$, and these two points determine $p,t$. Squaring this bound and summing over $d$ shows that the sum of all the off-diagonal cross energies over $t,u\in T$ is at most $E_4$.
+
+If $L\le 12n/k+2$, then $Lk^3=O(nk^2)$, since $k\le n$. Otherwise at least $L^2/2$ ordered pairs have noneigenaxis difference by the eigenaxis line bound. The off-diagonal energy estimate gives $L^2 k^4/n^{4/3}=O_{\varepsilon,\eta}(E_4)$, hence $Lk^3=O_{\varepsilon,\eta}(n^{55/24}k)$. Summing these two estimates over dyadic levels through $n^{17/24}/\log n$ gives $o_{\varepsilon,\eta}(n^3)$. For any desired error coefficient in the $n^3$ scale, choose $\eta$ small and then fix the corresponding lower threshold constant $C_{\varepsilon,\eta}$. The band near $n^{2/3}$, the band between $n^{17/24}/\log n$ and $B n^{7/9}$, and macroscopic inversions are still possible sources of the required excess.
