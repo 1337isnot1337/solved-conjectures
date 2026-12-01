@@ -9,4 +9,6 @@ Start with $a_1=1$. Each $a_{n+1}$ is the least integer above $a_n$ for which al
 - [Approximate causal coverage](approximate-causal-coverage.md) gives finite witnesses at both counting exponents $1/3$ and $1/2$ for Sidon sets that account for a proportion tending to one of omitted integers by earlier rejection witnesses. It quantifies how much information the exact recurrence loses when it is relaxed to a global coverage fraction.
 - [Prior-art audit](prior-art.md) records the selection checks and related results.
 
-The next step is to use the **location of the first omission** and the exact new differences it creates. Appending it may delete many later holes and may invalidate the finite surrogate's Sidon property. A proof of a power gap, or an upper exponent of two, needs control of that chronological correction.
+- [Seed sensitivity](seed-sensitivity.md) proves exact greedy coverage above a cutoff for the dense construction and shows that requiring the actual first four marks costs a positive fraction of its marks.
+
+The next step is to analyze repairs that retain a dense subset after enforcing an early mark. This needs information about repeated chronological corrections, since a fixed fractional loss leaves the counting exponent unchanged.
