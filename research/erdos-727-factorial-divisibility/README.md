@@ -20,3 +20,4 @@ Write $`A_k(n)=(n+1)\cdots(n+k)`$ and $`B(n)=\binom{2n}{n}`$. The target is $`A_
 - [Cyclotomic tails](cyclotomic-tails.md) gives exact phase tests at large prime factors with small complements and shows how the highest-order carry can go either way.
 - [Joint carry phases](joint-phases.md) proves an unconditional distribution across several marked primes when their product has a power margin below the counting interval.
 - [Smoothness and phase marks](smooth-anchor-phases.md) extends the joint distribution to a smoothness constraint at one shift and second-digit phases at other shifts.
+- [High carry phases](high-carry-phases.md) uses prime counts in short intervals to bound small-prime obstructions conditional on one smooth shifted integer.
