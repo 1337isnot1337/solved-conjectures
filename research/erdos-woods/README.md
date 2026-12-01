@@ -14,6 +14,7 @@ For every pair of distinct positive integers, must their prime supports differ a
 - Quadratic reciprocity forces the difference to be divisible by every prime power through half the block length and every power of two through the full length. [Proof](prime-power-divisibility.md)
 - A mixed Hilbert symbol excludes every length-three match whose difference is four modulo eight. [Three-term obstruction](mixed-symbols.md)
 - Almost every position of a long match needs a private large prime whose exponent increases by any prescribed fixed factor. [Explicit bound and short-block consequences](valuation-growth.md)
+- Multiplicative orders give a [test for any partner at a fixed start](support-characters.md). A [uniform upper sieve](small-squareclass-sieve.md) bounds all pairs with two small ratio square classes by their smaller start alone.
 
 ## Prior-resolution search, 1 December 2026
 
