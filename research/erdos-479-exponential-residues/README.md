@@ -19,3 +19,5 @@ A [quadratic character obstruction](quadratic-obstruction.md) shows why an admis
 The [two-exponent proof](two-exponents.md) removes the size hypothesis and carries arbitrary compatible congruence conditions at every step, including from the empty initial product. It uses Dirichlet and elementary arithmetic.
 
 The [terminal order theorem](terminal-orders.md) lets the last prime pass every prescribed finite set of multiplicative-order tests, including the full primary component at each tested prime. The set of tests can be chosen after fixing the core.
+
+The [initial-gap bound](initial-gaps.md) proves that many integer inputs of both signs have no nontrivial solution through a stretched exponential in the logarithm of the input. It uses the least prime factor, the local lemma and bounded independence for Boolean formulas.
