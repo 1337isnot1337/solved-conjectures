@@ -27,3 +27,4 @@ Here $\mathrm{ex}(n;H)$ is the largest edge count of a simple $n$-vertex graph w
 - [Complete affine singleton support](complete-singleton-support.md) gives the same bound when the paired edges are unrestricted and all available affine edges meeting singletons are kept.
 - [Complete affine cross edges](complete-affine-cross-edges.md) allow arbitrary graphs inside both parts and still give the same sharp coefficient.
 - [Masked affine cross moments](masked-affine-cross-moments.md) reduce arbitrary affine cross-edge deletions to an optimization using subset degree caps and a shared variance constraint.
+- [Sharpness with arbitrary affine cross-edge deletions](affine-cross-sharpness.md) closes that optimization and proves the same leading coefficient with arbitrary graphs inside both parts.
