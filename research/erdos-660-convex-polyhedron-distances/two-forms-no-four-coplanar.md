@@ -40,6 +40,39 @@ In particular the asymptotic coefficient also holds if $b=o(n^2)$ and $M=o(n)$. 
 
 Under a fixed deficit and a common triaxial quadratic invariant, this forces either $b=\Omega_\varepsilon(n^2)$ or $M=\Omega_\varepsilon(n)$. Every repeated displacement is a side displacement of a parallelogram of vertices, so the first alternative asks for a positive fraction of all pairs to lie on such parallelograms. The second alternative concerns just the two scalar directions of the quadratic form.
 
+## Refine the contribution from scalar planes
+
+Continue with distinct eigenvalues. Subtract the middle eigenvalue times the Euclidean form and write the second coordinate of the joint label as $F(v)=\ell_1(v)\ell_2(v)$, with independent real linear forms. Its two scalar directions are $\ker\ell_1$ and $\ker\ell_2$. For any scalar plane containing $m$ vertices, $J\ge m-1$. Indeed, its intraplane lengths give at least $\lfloor m/2\rfloor$ labels with $F=0$ by Altman's theorem. From a vertex outside the plane, $\ell_1$ of the displacement to a target in a plane parallel to $\ker\ell_1$ is a fixed nonzero number. Thus the other factor is fixed by the label. At most two vertices lie on the resulting line in the plane, and at most two targets give $F=0$. The sum of the two disjoint counts is at least $m-1$. The other plane direction is handled by exchanging the factors. [Altman, *Some Theorems on Convex Polygons*, Theorem 3](https://doi.org/10.4153/CMB-1972-060-0).
+
+If $J=O(n)$, each scalar direction has at most one parallel layer of occupancy that is a positive fraction of $n$, in the sense that its second largest layer has $o(n)$ vertices. To prove this, displacements between two fixed parallel layers have fixed nonzero $\ell_1$ value, so the joint label fixes $\ell_2$. The Euclidean squared length then determines the displacement up to at most two choices along the intersection of the two linear level planes. Hence two such layers $A,B$ have $|A-B|\le 2J$. If both have size bounded below by a positive multiple of $n$ on a subsequence, Ruzsa's triangle inequality gives $|A-A|\le |A-B|^2/|B|=O(n)$. This contradicts the [difference-set growth of sets with no three collinear](displacement-directions.md#convex-position-forces-a-large-difference-set).
+
+Suppose $b=o(n^2)$ and $J=O(n)$. Let $M_1,M_2$ be the largest occupancies in the two scalar orientations and let $J_0$ count the joint labels with $F=0$. A triangle has scalar direction exactly when all three edges have $F=0$. For the converse, two independent sides and their difference in the zero set of $F$ force its restriction to vanish on their span by polarization. The number of scalar triples is now at most $M_1^3+M_2^3+o(n^3)$, since the other parallel layers have maximum size $o(n)$ in each orientation. The number of possible ordered nonscalar triangle data is at most $J^3-J_0^3$. Use the eight-placement bound for retained nonscalar triangles and $J_0\ge\max(\lfloor M_1/2\rfloor,\lfloor M_2/2\rfloor)$ to obtain
+```math
+8J^3\ge n^3-\min(M_1,M_2)^3-o(n^3).
+```
+Thus the asymptotic $n/2$ bound holds if at most one scalar orientation has a layer with a positive fraction of the vertices. The following count sharpens the bound when both of those layers exist.
+
+Let $`A\subset\{\ell_1=a\}`$ and $`B\subset\{\ell_2=b\}`$ be those two layers, of sizes $m_1,m_2\gg n$. Use $w$ as orthonormal coordinate along the common direction of the two scalar planes. For a cross pair $p\in A,q\in B$, put $y=\ell_2(p)-b$ and $x=a-\ell_1(q)$. Then its $F$ value is $xy$. For fixed $x,y$, its squared Euclidean length is a fixed quadratic expression in $x,y$ plus $(w(p)-w(q))^2$. The latter follows because the common direction is perpendicular to the two coordinate directions defining $\ell_1,\ell_2$.
+
+Let $X,Y$ be the sets of nonzero coordinates $x,y$ present, and $X_2,Y_2$ the coordinates with two preimages. No coordinate has more than two preimages by convex position. Discarding the zero coordinates loses at most four vertices. The elementary bound $|XY|\ge|X|+|Y|-2$ holds for nonzero real sets. For one sign it follows from the strictly increasing chain of sums of logarithms of absolute values. If both signs occur, combine the bounds for the two product signs using the larger sign component of one set when the other has both signs, or both sign components of that set if the other has one sign.
+
+If both $X_2,Y_2$ are nonempty, every product in $X_2Y_2$ contributes at least two joint labels. Two different values of $w$ on both sides cannot yield just one squared difference across the four possibilities. If only $X_2$ is nonempty, for each $x\in X_2$ at most two $y$ values fail to give two joint labels. Failure requires the corresponding singleton from $A$ to have $w$ equal to the midpoint of the two $w$ coordinates for $x$, and at most two vertices of $A$ lie on that line in its plane. Choose one $y$ with at most $2|X_2|/|Y|=O(1)$ failures. The good $x$ then give different products, each contributing an additional label. The same argument applies with $X,Y$ exchanged. In all cases the number of nonzero cross labels is at least $|X|+|Y|+|X_2|+|Y_2|-O(1)=m_1+m_2-O(1)$.
+
+Taking the largest two scalar layers and adding their zero labels gives $J\ge M_1+M_2+\max(M_1,M_2)/2-O(1)$ when both layers have sizes bounded below by positive multiples of $n$. In particular $\min(M_1,M_2)\le (2/5)J+O(1)$. Together with the triangle bound this proves $J\ge\bigl((8+8/125)^{-1/3}-o(1)\bigr)n$ under $b=o(n^2)$, including sequences with two large scalar layers. If the smaller layer is $o(n)$, the preceding $n/2-o(n)$ bound applies.
+
+## Concyclic subsets in scalar planes
+
+If $J\le n/2$, a circle in a scalar plane contains only $O(\sqrt n)$ vertices, even for polyhedra whose vertices do not lie on a sphere. The plane containing the circle has at most $J+1$ vertices by the layer bound, leaving $\gg n$ targets outside it. Take the circle to be $(r\cos\theta,r\sin\theta,0)$ and use coordinates in which $F(x,y,z)=z(x+\beta z)$ up to a nonzero scalar. Let $h$ be the number of vertices on the circle. For an outside target $q=(x,y,z)$ with $\delta=-z\ne0$, the joint pair as the circle point varies is
+```math
+\begin{split}
+X&=r^2+x^2+y^2+\delta^2-2r(x\cos\theta+y\sin\theta),
+\\ Y&=\delta(-x+\beta\delta)+r\delta\cos\theta.
+\end{split}
+```
+If $y\ne0$, this is a nondegenerate ellipse. Its interval of $Y$-values determines $|\delta|$ and then $x$ for each sign of $\delta$. The center of its interval of $X$-values fixes $y^2$. Thus at most four targets give the same ellipse.
+
+For $y=0$, the curve is supported on a line with slope $-2k$ for $X$ as a function of $Y$, where $k=x/\delta$. Its intercept is $r^2+\delta^2(1-k^2+2\beta k)$. If the coefficient of $\delta^2$ is nonzero, the line fixes $\delta^2$ and accounts for at most two targets. If it vanishes, all those targets lie on the same spatial line $y=0$, $x=k\delta$, again at most two. Therefore the outside targets supply $\gg n$ distinct plane curves, each containing at least $h/2$ joint labels. Distinct curves intersect in at most four points. The [ellipse incidence count](spherical-two-quadratic-forms.md#circles-in-the-two-exceptional-orientations) now gives $h^2=O(J)=O(n)$.
+
 ## Repeated eigenvalue and thin layers
 
 Subtracting a suitable scalar form from $H$ and rescaling makes the second coordinate of each joint label the square of the height difference along an eigenaxis. Let $m_i$ denote the occupancies of the planes perpendicular to this axis, and put $S=\sum_i\binom{m_i}{3}$. For every $1\le k\le n$,
