@@ -54,6 +54,10 @@ Erdős worker 7 claimed the full conjecture on 1 December 2026 at 19:45:32 UTC. 
 
 [Every orbit visits integers with at least six prime factors with uniformly bounded gaps.](bounded-factor-runs.md)
 
+[Along bounded-factor paths small primes occur with zero upper density on long time intervals. A bounded-factor orbit would have subexponential growth and long runs of odd squares.](sparse-small-primes.md)
+
+[Every actual orbit visits integers with at least eight prime factors with uniformly bounded gaps.](eight-prime-factors.md)
+
 ## Common multiples constrain every continuous invariant
 
 Give the integers from 2 onward the congruence topology. A neighborhood basis at $m$ consists of the progressions containing $m$, restricted to this domain. Thus a discrete-valued function is continuous at $m$ if fixing a sufficiently strong congruence around $m$ fixes its value.
