@@ -34,6 +34,8 @@ The missing step is to rule out these two alternatives jointly. Integrality allo
 
 [Squarefree parts of divisor sums](squarefree-divisor-sums.md) bounds each exponent in terms of its base and the squarefree part of its divisor sum. In odd or square multiply perfect numbers with growing multipliers, a growing sum of prime reciprocals comes from bases whose divisor sums share large products of prime factors to odd multiplicity.
 
+[Unequal exponent successors dividing the one at the largest prime](unequal-divisor-lengths.md) extends the coset argument to varying exponents. A near-maximal sequence in this family would need many more base primes than the largest-prime exponent, and some substantially shorter divisor sums.
+
 ## Priority and scope
 
 - Erdős's 1956 counting theorem bounds how many multiply perfect integers can occur. A sparse sequence can still attain a positive fraction of the maximal order of abundancy. Luca and Varona explicitly state the multiplicity conjecture and settle restricted families on lines of Pascal's triangle. [Erdős](https://doi.org/10.1007/BF02411879) · [Luca and Varona](https://doi.org/10.1016/j.jnt.2008.10.003)
