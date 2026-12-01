@@ -36,6 +36,33 @@ v=2p\cdot u=2q\cdot u.
 ```
 When $u\ne0$, this places both pins in the affine plane of centers that see equal squared-distance sums on $A,B$. When $u=0$, the lifted sums of $(x,\lVert x\rVert^2)$ agree. The conclusion holds for every pair of vertices. The cycle calculation itself gives no lower bound on the number of pin pairs explained by one particular relation.
 
+## Simple cycles for many choices of the two pins
+
+A fixed global deficit forces simple cycles of length at least four for a positive fraction of pin pairs. More precisely, for every fixed $0\lt\varepsilon\lt1/2$ and sufficiently large $n$ with $D\le(1/2-\varepsilon)n$, there are $\Omega_\varepsilon(n^2)$ ordered pairs of distinct pins for which one can delete $O_\varepsilon(n^{5/6})$ target edges to make the two-label graph simple. The resulting graph still has at least $\lfloor\varepsilon n/2\rfloor$ linearly independent cycles of length at most $O_\varepsilon(\log n)$.
+
+For an affine plane $H$ that is the perpendicular bisector of at least one pair of vertices, let $h(H)=|P\cap H|$ and let $b(H)$ count the unordered pairs of distinct vertices whose bisector is $H$. For distinct pins $p,q$, the number of unordered pairs of parallel graph edges is the sum of $b(H)$ over these planes containing both $p$ and $q$. Indeed, the targets of two parallel edges are equidistant at both pins precisely when their bisector contains both pins.
+
+We first bound the total number of incidences of one pin with a target-pair bisector, with multiplicity $b(H)$:
+```math
+\sum_H h(H)b(H)
+=\sum_{p,d}\binom{m_{p,d}}2
+=O(n^{7/3}).
+```
+At occupancies at most $n^{1/3}$, this follows from $\sum_{p,d}m_{p,d}=n(n-1)$. For the remaining shells, use the [rich-shell mass bound](#excess-from-small-and-medium-spheres) on dyadic intervals $[k,2k)$ starting at $k\asymp n^{1/3}$. Their contributions are $O(nk+n^3/k^2)$ per interval. Summing the geometric series up to $k\le n$ gives the asserted bound.
+
+Set $K=\lceil 2\sqrt{n/\varepsilon}\rceil$. Call a bisector plane rich for this count when $h(H)\ge K$. Let $`I=\sum_{H\,\mathrm{rich}}h(H)`$ and let $L$ be the number of rich planes. Two distinct planes have at most two vertices in common by convex position. Writing $d_x$ for the number of rich planes through $x\in P$ gives
+```math
+\frac{I^2}{n}\le\sum_{x\in P}d_x^2\le I+2L(L-1)
+\le I+\frac{2I^2}{K^2}.
+```
+This yields $I\le n/(1-\varepsilon/2)$. Every plane meets $P$ in a planar convex-position set, so Altman's theorem gives $h(H)\le2D+1\le(1-2\varepsilon)n+1$. The total number of ordered pin pairs lying together on any rich bisector plane is at most $`\sum_{H\,\mathrm{rich}}h(H)(h(H)-1)`$, which is at most $(1-\varepsilon)n^2$ for sufficiently large $n$. [Altman, *Some Theorems on Convex Polygons*, Theorem 3](https://doi.org/10.4153/CMB-1972-060-0).
+
+Among the remaining ordered pin pairs, sum their parallel edge pairs. Each plane with $h(H)\lt K$ contributes at most $K h(H)b(H)$, so the sum is $O_\varepsilon(n^{17/6})$. Thus for $\Omega_\varepsilon(n^2)$ ordered pairs the number of parallel edge pairs is $O_\varepsilon(n^{5/6})$. Keeping one edge in each parallel class costs at most that many target edges. In each remaining simple graph, repeat the short-cycle deletion argument above. Even after deleting $\lfloor\varepsilon n/2\rfloor$ cycle edges, at least $(1-\varepsilon)n$ edges remain and the average degree stays above $2+\varepsilon$. The deleted edges again witness independence. Each cycle uses at least two different distance labels on both sides.
+
+For cospherical $P$ this elimination of parallel edges applies to all but $o(n^2)$ pin pairs. Normalize the sphere to be centered at the origin and write $M$ for the maximum number of vertices on a great circle. All the bisector planes pass through the origin. Pairs of antipodal pins number at most $n$ and can be discarded. Project the directions of $P$ to the real projective plane, so each point has weight at most two and planes through the origin correspond to projective lines. Choose an affine chart containing all the projected points. Szemerédi–Trotter bounds the number of planes with at least $k$ vertices by $O(n^2/k^3+n/k)$ for $k\ge4$. Also $b(H)\le n/2$, since reflection across $H$ pairs the targets with bisector $H$. For planes with $h(H)\le n^{1/3}$ use $\sum_H b(H)=\binom n2$ to bound their total parallel-pair contribution by $O(n^{8/3})$. For the other planes sum the bound on the number at each dyadic occupancy, weighted by $n h(H)^2$. This contributes $O(n^{8/3}+n^2M)$. The [large-circle result](large-circle.md#apply-the-rank-bound-to-a-circle-with-arbitrary-angles) gives $M=O(n/\log n)$ under the fixed deficit. Markov's inequality therefore permits deleting $o(n)$ edges to get a simple graph for all but $o(n^2)$ pin pairs. [Szemerédi and Trotter, *Extremal problems in discrete geometry*](https://doi.org/10.1007/BF02579194).
+
+The remaining cycles give the lifted relations just as before. The count excludes reflections producing the same two labels as the sole explanation for the short relations. The argument leaves open whether the abundance of longer simple cycles is itself impossible.
+
 ## A sparse family of sampled pins can miss the obstruction
 
 Fix any sequence of rational points $p_1,p_2,\ldots$ on the unit sphere, for example a dense sequence. There are full-dimensional convex polyhedron vertex sets $P_j$ on that sphere containing the first $j$ prescribed pins, for which the union of their positive pinned distance labels has size $o(|P_j|)$. Every circle contains only $O(|P_j|^{2/3})$ vertices. The prescribed pins can include four affinely independent vertices.

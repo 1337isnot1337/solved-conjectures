@@ -14,6 +14,6 @@ The full conjecture remains open. [The first checkpoint](coaxial-circles.md) pro
 
 [The ellipsoid angular theorem](ellipsoid-angular-rank.md) proves the asymptotic coefficient for sphere and ellipsoid subsets whose latitude and longitude phasors generate a group of small rank, including rational-turn coordinates with arbitrary denominators.
 
-[The pinned deficit reductions](pinned-deficit-constraints.md) give constraints for unrestricted polyhedra and a lattice-sphere control for using prescribed pins.
+[The pinned deficit reductions](pinned-deficit-constraints.md) show that a fixed deficit forces many short cycles in the simple distance-label graphs of a positive fraction of all pin pairs. They also give a lattice-sphere control for using prescribed pins.
 
 [Prior-art and claim check](prior-art.md).
