@@ -12,6 +12,7 @@ This is equation (21) on p. 107 of [Erdős's 1951 paper](https://users.renyi.hu/
 
 - [Prior-art and coordination audit](prior-art.md)
 - [Difference of CRT residues](crt-difference-colouring.md). A colouring obstruction to forcing an early representative by a close pair. The conjecture remains open.
+- [Stretched-exponential saving for actual starts](witness-product-mixing.md). Simultaneous phase constraints give a saving of order $\sqrt H/\log H$ in the logarithm of the first occurrence bound.
 - [Starts below the minimum covering modulus](varying-witness.md). Varying one witness prime gives a power-of-length saving in the actual first occurrence.
 - [Fourier phase crowding](crt-phase-crowding.md). A weighted permanent bound and a short-frequency estimate isolate a condition on the positions of the CRT representatives.
 - [Polynomial square factors](polynomial-square-factors.md). Rational critical points force a height bound on a class of polynomial gap constructions.
