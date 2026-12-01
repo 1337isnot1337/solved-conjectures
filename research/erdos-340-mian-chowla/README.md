@@ -11,5 +11,6 @@ Start with $a_1=1$. Each $a_{n+1}$ is the least integer above $a_n$ for which al
 - [Seed sensitivity](seed-sensitivity.md) proves exact greedy coverage above a cutoff for the dense construction and shows that requiring the actual first four marks costs a positive fraction of its marks.
 
 - [Fixed-prefix coverage](fixed-prefix-coverage.md) enforces any fixed initial Sidon segment while keeping a square-root count and covering almost every omitted value.
+- [Chronological repair](lexicographic-repair.md) greedily keeps a dense subset of the available marks and forces all late unexplained omissions onto explicit algebraic loci of size $O_P(\sqrt M)$.
 
-The next step is to analyze the lexicographic repair of a prescribed prefix. It must explain its deletions in chronological order and still preserve enough witnesses for values outside the cyclic set.
+On one exceptional locus the sufficient protection test really fails. A direct attack needs to control which marks survive successive chronological conflicts, including the positions outside the available set.
