@@ -32,7 +32,7 @@ Let σ be the sum of positive divisors. For every sequence of positive integers 
 
 The missing step is to rule out these two alternatives jointly. Integrality allows a large valuation at a small prime, and an exponent plus one can have a prime divisor larger than every chosen modulus.
 
-[Squarefree parts of divisor sums](squarefree-divisor-sums.md) bounds each exponent in terms of its base and the squarefree part of its divisor sum. In odd or square multiply perfect numbers with growing multipliers, a growing sum of prime reciprocals comes from bases whose divisor sums share large products of prime factors to odd multiplicity.
+[Squarefree parts of divisor sums](squarefree-divisor-sums.md) bounds each exponent in terms of its base and the squarefree part of its divisor sum. In odd or square multiply perfect numbers with growing multipliers, a growing sum of prime reciprocals comes from bases whose divisor sums share large products of prime factors to odd multiplicity. For every multiply perfect number, the same note bounds the total number of extra prime divisors beyond the first in each row and identifies the zero case.
 
 [Unequal exponent successors dividing the one at the largest prime](unequal-divisor-lengths.md) extends the coset argument to varying exponents. A near-maximal sequence in this family would need many more base primes than the largest-prime exponent, and some substantially shorter divisor sums.
 

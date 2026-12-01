@@ -49,3 +49,28 @@ Mark the exceptional rows $`E`$ in the theorem and the at most $`\omega(K)`$ row
 For the second assertion mark the rows with $`U_p>Q`$, the rows with $`D_p\ne U_p`$, and those with $`D_p=1`$. There are at most two rows of the last kind. Ljunggren’s Theorem 1 gives precisely $`(p,m)=(3,5),(7,4)`$ for $`m>2`$. At $`m=2`$, the condition that $`p+1`$ be square gives only $`p=3`$. Each base occurs only once. The unmarked rows satisfy the previous conditions with $`B=\max(1,\log Q/\log2)`$. [Ljunggren, original paper, p. 17](https://msleziak.com/temp/Ljunggren.pdf)
 
 For square $`n`$ we have $`\omega(K)\le\omega(k)`$. For odd $`n`$, each odd exponent contributes a factor two to $`\sigma(n)`$, so $`\omega(K)\le\omega(k)+v_2(k)\ll\log(2k)`$. In both cases the iterated logarithm of $`3+\omega(K)`$ is $`o(\log k)`$ as $`k`$ grows. This yields the stated saturation condition. Arbitrary pairs of divisor sums can share large prime factors to odd multiplicity. The argument gives a necessary lower bound on that sharing in these two families. An unrestricted upper bound sufficient for Erdős's conjecture remains open.
+
+## Counting extra prime divisors without a parity assumption on the number
+
+For every multiply perfect $`n>1`$, put $`N=\omega(n)`$ and let
+
+```math
+E=\sum_{p^a\parallel n}\big(\omega(\sigma(p^a))-1\big),
+\qquad J=\omega(kn).
+```
+
+Then $`N\le 2E-2(J-N)+\omega(k)+4`$. Thus all exponent patterns require $`E\ge N/2-O(\log\log(3N))`$, since $`k\ll\log(2+N)`$. In particular a growing multiplier requires a growing number of prime factors of the divisor sums beyond the first factor in each row.
+
+Count one incidence for each distinct prime in each divisor sum. There are $`F=N+E`$ incidences and $`J`$ different receiving primes. The sum over receivers of their number of incidences minus one is $`D=F-J`$. Let $`t`$ count odd bases with odd exponent, and let $`u`$ be the indicator of $`2\mid n`$. Only those $`t`$ rows supply the prime two, so the corresponding excess over all odd receiving primes is $`D_{\rm odd}=D-\max(0,t-1)`$.
+
+There are $`N-u-t`$ odd bases with even exponent. Their divisor sums are odd, and at most one, $`\sigma(3^4)`$, is square by Ljunggren. In each other row select a prime of odd valuation. If its receiving prime has only one incidence, that prime divides the squarefree part of $`kn`$. There are at most $`t+\omega(k)`$ such odd primes. The remaining choices total at most $`2D_{\rm odd}`$, since each receiver occurring at least twice has degree at most twice its excess. Thus
+
+```math
+N-u-t-1\le t+\omega(k)+2(D-\max(0,t-1)).
+```
+
+Substituting $`D=E-(J-N)`$ gives the result. Counting the prime two separately is what permits the same leading factor for even integers with many odd exponents.
+
+The endpoint $`E=0`$ consists precisely of the even perfect numbers. Each row then supplies a single prime, and all $`N`$ bases must receive at least one incidence. The map from bases to receivers is therefore a permutation of the bases. Each cycle defines a multiply perfect unitary factor, since at each prime in that cycle the incoming exponent is at least the exponent in the number. A cycle on odd primes alone would have only odd divisor sums, hence all its exponents even. For a cycle of length $`l`$, all but at most one of those rows are nonsquare by Ljunggren. Each nonsquare pure prime power has odd exponent at its target, which makes that target divide the block's multiplier. Distinct rows have distinct targets. The multiplier is therefore at least $`3^{l-1}`$, but the block's abundancy is strictly less than $`(3/2)^l`$. This is impossible for $`l\ge2`$, and no prime divides its own geometric sum.
+
+The remaining cycle contains 2. Its row $`2^m-1=q^b`$ must be a Mersenne prime: even $`b`$ is impossible modulo four, and for odd $`b>1`$ the odd integer $`(q^b+1)/(q+1)>1`$ would divide $`2^m`$. The target $`q`$ therefore occurs in $`n`$ to exponent one, and its own row $`q+1=2^m`$ returns to two. This cycle gives the even perfect number $`2^{m-1}(2^m-1)`$. Conversely both of its rows are prime powers.
