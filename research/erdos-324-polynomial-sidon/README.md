@@ -8,7 +8,7 @@ Erdős and Graham ask for an integer-coefficient polynomial whose sums on unorde
 
 [Prior-art search](PRIOR-ART.md) · [Primitive power-sum collisions](primitive-shape.md) · [Fourth-power progressions](fourth-power-progressions.md)
 
-[Affine families for perturbed powers](linear-quartic-families.md) · [High-degree curves](perturbed-power-curves.md) · [Quartic divisor reduction](perturbed-quartic-resultant.md) · [Fixed-gap curves](fixed-gap-curves.md)
+[Affine families for perturbed powers](linear-quartic-families.md) · [High-degree curves](perturbed-power-curves.md) · [Quartic divisor reduction](perturbed-quartic-resultant.md) · [Fixed-gap curves](fixed-gap-curves.md) · [Fixed sum difference span](perturbed-quartic-span.md)
 
 [Dickson squareclass finiteness](dickson-squareclasses.md) · [Dickson gap and norm restrictions](dickson-gap-primes.md)
 
