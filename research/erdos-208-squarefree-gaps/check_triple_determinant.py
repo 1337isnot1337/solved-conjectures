@@ -27,6 +27,64 @@ def determinant(rows):
     return sign * rows[-1][-1]
 
 
+
+def check_higher_degrees():
+    rng = Random(40208)
+    nonzero = 0
+    samples = 0
+    for v_degree in (2, 3, 4):
+        for max_degree in (2*v_degree, 2*v_degree+3):
+            counts = [max_degree-2*(v_degree-j)+1 for j in range(v_degree+1)]
+            exponents = [(i, j) for j, count in enumerate(counts) for i in range(count)]
+            modulus_power = sum((v_degree-j)*count for j, count in enumerate(counts))
+            for _ in range(8):
+                p, q = rng.sample((7, 11, 13, 17, 19, 23), 2)
+                modulus = (p*q)**2
+                center = rng.randrange(100)
+                target = rng.choice([b for b in range(1, 60) if gcd(b, modulus) == 1])
+                eligible = [x for x in range(90) if gcd(center+x, modulus) == 1]
+                rows = []
+                for x in rng.sample(eligible, len(exponents)):
+                    v = target * pow(center+x, -2, modulus) % modulus
+                    v += modulus * rng.randrange(30)
+                    rows.append([x**i * v**j for i, j in exponents])
+                value = determinant(rows)
+                assert value % modulus**modulus_power == 0
+                nonzero += int(value != 0)
+                samples += 1
+
+    assert nonzero == samples
+    # The rational degree ratio 49/9 is within 0.003 of the optimum.
+    ratio = Fraction(49, 9)
+    threshold = (2*ratio**2-5*ratio+Fraction(10, 3))/(5*ratio**2-13*ratio+10)
+    assert threshold == Fraction(2867, 7082)
+    limit_below = Fraction(404829, 10**6)
+    limit_above = Fraction(404830, 10**6)
+    assert 0 < (93*limit_below-25)**2 < 160 < (93*limit_above-25)**2
+
+    v_degree = 10**4
+    max_degree = int(ratio*v_degree)
+    counts = [max_degree-2*(v_degree-j)+1 for j in range(v_degree+1)]
+    p_sum = sum((v_degree-j)*count for j, count in enumerate(counts))
+    q_sum = sum(j*count for j, count in enumerate(counts))
+    s_sum = sum(count*(count-1)//2 for count in counts)
+    assert 0 < p_sum < s_sum and 0 < q_sum < s_sum
+    top = Fraction(20241, 50000)
+    for i in range(1, 251):
+        a = Fraction(2, 5) + (top-Fraction(2, 5))*Fraction(i, 250)
+        b = 1-a
+        capacity = Fraction(2*a*p_sum-(1-a)*q_sum, s_sum)
+        margin = b-3*a/2+capacity/2
+        assert margin > 0
+        for sigma in (2*b/3, a):
+            for gamma in (b/3, a/2):
+                width = Fraction(2*sigma*p_sum-(1-2*gamma)*q_sum, s_sum)-margin/4
+                assert 0 < width < b/3 and 1-2*gamma < 2*sigma
+                assert width*s_sum + (1-2*gamma)*q_sum < 2*sigma*p_sum
+                assert sigma + gamma - width/2 < b
+    print(f"{samples} nonzero higher-degree minors and 1,000 exponent checks passed")
+
+
 def main():
     rng = Random(208)
     nonzero = 0
@@ -65,3 +123,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+    check_higher_degrees()
