@@ -36,3 +36,5 @@ The sparse lift uses the familiar large-girth homomorphism construction, with in
 ## Consequence for the remaining problem
 
 Choosing a random tournament, however favourably, cannot repair the specified colouring on these graphs. A proof for arbitrary graphs needs either an argument for selecting a better colouring or orientation choices that distinguish edges whose endpoints have the same pair of colours. The sparse lift illustrates one way that distinguishing such edges can recover the entire chromatic number.
+
+The obstruction also survives any refinement into at most $b$ sublabels per original label. Number each original class's sublabels separately from 1 to $b$. Within the vertices of any fixed sublabel number, a tournament on the refined labels restricts to an orientation induced by a tournament on the original labels. The latter is acyclic, so the sublabel numbers themselves give a dicolouring with at most $b$ colours. To attain the full dichromatic number $s$ with a tournament on a refinement, at least one original class must therefore be split into at least $s$ sublabels.
