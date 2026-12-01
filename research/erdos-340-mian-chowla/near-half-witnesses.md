@@ -48,3 +48,21 @@ The control enumerated unordered pairs of marks with difference at most $2h$. Fo
 | 1600 | 51824566 | 139002 | 52677 | 3413299 |
 
 The measured share $V(X,h)/X$ falls from about $`36.1\%`$ to $`6.6\%`$ over the table. Even a share tending to zero can satisfy the conjecture. The unproved step is a fixed-power deficit along unbounded scales, or a subpower lower bound at all sufficiently large scales.
+
+## Removing doubles and separating the scales
+
+Count only witnesses with $u>v$ and denote the resulting support by $V_{>}(X,h)$. For every fixed $0<\beta\le2/3$ the full conjecture is equivalent to
+```math
+V_{>}(X,\lfloor X^\beta\rfloor)=X^{3\beta/2-o(1)}.
+```
+The upper bound is $2hF(2h)$ because each strictly positive difference determines its pair. Thus attaining the stated exponent forces $F(2h)\ge X^{\beta/2-o(1)}$, which again gives the original counting bound at general large arguments by monotonicity. In the other direction, set $Y=\lfloor h^{3/2}\rfloor\le X$ and $h'=\lfloor Y^{2/3}\rfloor\le h$. The preceding proposition gives $V(Y,h')=Y^{1-o(1)}$ under the conjecture. Double-positive witnesses by $Y$ account for at most $F(Y)F(2h')=O(Y^{5/6})$ candidates. The remainder already gives $V_{>}(X,h)\ge Y^{1-o(1)}=X^{3\beta/2-o(1)}$.
+
+At $h=\lfloor X^{2/3}\rfloor$, fix any $0<\delta<1/3$ and $0<\sigma<2/3$. Retain only witnesses satisfying
+```math
+x>X^{1-\delta},\qquad z>X^{2/3-\sigma},\qquad d=u-v>X^{2/3-\sigma}.
+```
+The full conjecture still holds exactly when the retained support has size $X^{1-o(1)}$. To see this, small $x$ accounts for at most $X^{1-\delta}$ outputs. Upper-bound the outputs from small $z$ by $F(X^{2/3-\sigma})(2h+F(X))=O(X^{1-\sigma/2})$. Small positive $d$ contributes at most $X^{2/3-\sigma}F(2h)=O(X^{1-\sigma})$, and doubles contribute $O(X^{5/6})$. These discarded classes each have a fixed-power deficit. The reverse implication follows by inclusion in $V(X,h)$.
+
+For any retained witness, both positive marks are at least $x/2-h$, since $u\le x/2+h$ and $v=x-u+z$. Thus both exceed $2h$ for all sufficiently large $X$. The distance $d$ cannot occur among the marks through $2h$, by uniqueness of the late pair. The reflected point $y=2u-x=z+d$ lies at most at $2h$ and is omitted, since accepting it would have used $d$ earlier with $z$. Greed therefore supplies an earlier witness at $y$. This links every retained output near $x$ to an earlier rejection near the scale of $d$. A fixed $d$ can produce at most $F(2h)=O(X^{1/3})$ retained outputs since its pair is unique. If the conjecture holds, there must be $X^{2/3-o(1)}$ such distinct late differences. For any fixed $\gamma>0$, the same lower exponent applies to the number of differences each giving at least $X^{1/3-\gamma}$ reflected outputs, since the discarded differences together give at most $2hX^{1/3-\gamma}$ outputs.
+
+For $\delta=1/6$ and $\sigma=1/12$, the rank-1600 scan gave 3208105 outputs from proper positive pairs and 547599 outputs satisfying all three scale restrictions. The 554404 restricted witness triples used 7551 different positive differences and reflected to 181648 distinct early positions. Independent enumeration of the earlier triples verified rejection at every reflected position. The same original enumeration gave 927, 4753, 25256 and 120415 restricted outputs at ranks 100, 200, 400 and 800, respectively. These counts leave the required asymptotic estimate open.
