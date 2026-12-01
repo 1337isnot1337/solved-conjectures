@@ -28,3 +28,5 @@ or that $`a_j=\Theta(j^2/\log j)`$. [Erdős #271](https://www.erdosproblems.com/
 [Digit carries](digit-carries.md) proves modular three-freeness and an ordered-cover condition for every eventual fixed mask in any radix. A mask contained in the lower half of the digit interval must be an ordinary ternary block.
 
 [All exact block products](all-blocks.md) characterizes which low digit sets and high index sets can generate a Stanley sequence, even below the seed threshold. Both growth alternatives transfer precisely from the high sequence.
+
+[Changing digit rules](prefix-automata.md) gives a state-by-state test even when the permitted tail digits never become stationary. It excludes every two-state, two-branch base-four tail, at any leading cutoff.
