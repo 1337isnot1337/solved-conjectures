@@ -15,4 +15,5 @@ This is equation (21) on p. 107 of [Erdős's 1951 paper](https://users.renyi.hu/
 - [Polynomial square factors](polynomial-square-factors.md). Rational critical points force a height bound on a class of polynomial gap constructions.
 - [Triple determinant bound](triple-determinant.md). The finite-range upper count has exponent floor $423/709$.
 - [Relative finite-range density](finite-range-density.md). The density expansion transfers with relative error when $(6/\pi^2)c<286/709$. Includes exact gaps, shorter subintervals, and a conditional extension under abc.
+- [Joint density of two runs](pair-density.md). The generic-shift joint density is exponentially smaller than the product of the single-run densities. The averaged lower bound comes from pairs that share about half their witness primes.
 - [Earlier exploratory work](../erdos-open-problem-screening/208-triple-lift-average.md). Dot 2 archived a distinct route through finite-range counts and bounded-shift triples.

@@ -1,0 +1,98 @@
+"""Check pair compatibility and the finite Bonferroni count on small prime sets."""
+
+from itertools import product
+from math import prod
+
+from check_finite_range_density import count_class, crt, subsets
+
+
+PRIMES = (3, 5, 7)
+
+
+def exclusions(assignment, prime, shift):
+    return {(-offset - shift) % prime**2 for witness, offset in assignment.items() if prime < witness}
+
+
+def least_assignment(n, phase, assignment):
+    return n % 4 == phase and all(
+        next((p for p in PRIMES if (n + offset) % p**2 == 0), None) == witness
+        for witness, offset in assignment.items()
+    )
+
+
+def check_pair(left_phase, right_phase, left, right):
+    shared = [((left[p] - right[p]) % p**2, p**2) for p in left.keys() & right.keys()]
+    shift_residue, shared_modulus = crt([(right_phase - left_phase, 4), *shared])
+    union = left.keys() | right.keys()
+    unassigned = [p for p in PRIMES if p not in union]
+    period = 4 * prod(p**2 for p in PRIMES)
+
+    def constraints(k):
+        assigned = {p: (-offset - k) % p**2 for p, offset in right.items()}
+        assigned.update({p: -offset % p**2 for p, offset in left.items()})
+        forbidden = {
+            p: (exclusions(left, p, 0) if p not in left else set())
+            | (exclusions(right, p, k) if p not in right else set())
+            for p in PRIMES
+        }
+        if any(assigned[p] in forbidden[p] for p in union):
+            return None
+        return assigned, forbidden
+
+    counts = []
+    for phase, assignment in ((left_phase, left), (right_phase, right)):
+        counts.append(sum(least_assignment(n, phase, assignment) for n in range(period)))
+    full_count = 0
+    for k in range(shift_residue, period, shared_modulus):
+        case = constraints(k)
+        if case is not None:
+            _, forbidden = case
+            full_count += prod(p**2 - len(forbidden[p]) for p in unassigned)
+    assert full_count == prod(counts)
+
+    first, last, shift_limit = 31, 5000, 211
+    left_starts = [n for n in range(first, last + 1) if least_assignment(n, left_phase, left)]
+    finite_total = 0
+    for k in range(6, shift_limit + 1):
+        direct = sum(least_assignment(n + k, right_phase, right) for n in left_starts)
+        if k % shared_modulus != shift_residue:
+            assert direct == 0
+            continue
+        case = constraints(k)
+        if case is None:
+            assert direct == 0
+            continue
+        assigned, forbidden = case
+        base = [(left_phase, 4), *[(residue, p**2) for p, residue in assigned.items()]]
+        partial = 0
+        for picked in subsets(unassigned):
+            terms = sum(
+                count_class(first, last, [*base, *extra])
+                for extra in product(*[[(r, p**2) for r in forbidden[p]] for p in picked])
+            )
+            partial += (-1)**len(picked) * terms
+        assert partial == direct
+        finite_total += direct
+    return finite_total, shift_limit - 5
+
+
+def main():
+    cases = (
+        (0, 1, {3: 1}, {5: 2, 7: 1}),
+        (2, 1, {3: 2, 5: 1}, {3: 3, 7: 2}),
+        (1, 2, {5: 1, 7: 2}, {5: 3}),
+        (1, 0, {5: 2, 7: 4}, {5: 4, 7: 1}),
+        (0, 0, {7: 1}, {7: 3}),
+        (0, 2, {3: 1, 5: 2, 7: 3}, {3: 3, 5: 1, 7: 2}),
+    )
+    actual_pairs = finite_checks = 0
+    for case in cases:
+        found, checks = check_pair(*case)
+        actual_pairs += found
+        finite_checks += checks
+    assert actual_pairs > 0
+    print(f"{len(cases)} complete-period identities and {finite_checks:,} finite shift counts passed")
+
+
+if __name__ == "__main__":
+    main()
