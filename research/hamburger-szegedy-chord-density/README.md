@@ -2,6 +2,8 @@
 
 Tracking issue: [#1121](https://github.com/1337isnot1337/solved-conjectures/issues/1121). This is a partial theorem for [Erdős #642](https://www.erdosproblems.com/642), not a solution to it.
 
+A [research draft of the double-logarithmic upper bound](LOGLOG-BOUND.md) treats all finite simple graphs. It proves the required cycle exists in every sufficiently high-degree regular graph and applies the Erdős–Sauer theorem. The constant edge-to-vertex threshold remains open.
+
 ## Exact target and source check
 
 Does an absolute constant in the edge threshold guarantee a cycle with at least as many chords as vertices? A chord merely joins two nonconsecutive vertices of the cycle. The chords need not form a connected graph. This separates #642 from [Erdős #585](https://www.erdosproblems.com/585).
