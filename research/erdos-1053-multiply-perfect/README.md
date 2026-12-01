@@ -12,6 +12,8 @@ Let σ be the sum of positive divisors. For every sequence of positive integers 
 
 [Matching the proposed multiplier at every core prime](local-equality.md) strengthens that obstruction to exact valuation equalities and arbitrary fixed congruence precision at all prime divisors except the largest.
 
+[The size of the exceptional prime](size-of-the-exception.md) gives a different sequence with maximal abundancy and only one failed prime, even when every prime power is smaller than a fixed power strictly below the square root.
+
 The missing step is to rule out these two alternatives jointly. Integrality allows a large valuation at a small prime, and an exponent plus one can have a prime divisor larger than every chosen modulus.
 
 ## Priority and scope
