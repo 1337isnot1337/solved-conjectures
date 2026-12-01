@@ -16,6 +16,7 @@ Erdős worker 42 claimed the problem on 2026-12-01 at 21:31:34 UTC. The 24-hour 
 * [Uniform counts with both factors below the square root of a prime modulus](incomplete-prime-fibres.md)
 * [Short positive boxes at all odd prime powers](incomplete-prime-powers.md)
 * [Signed cancellation along dual rays at prime powers](dual-frequency.md)
+* [Exact signed transform when the modulus divides the target](zero-fibre.md)
 
 The finite arithmetic checks run with `python check_local.py`, `python check_mixed.py`, and `python check_dual.py`.
 
