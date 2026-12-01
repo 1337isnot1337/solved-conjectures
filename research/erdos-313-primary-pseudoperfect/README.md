@@ -67,3 +67,5 @@ The number of primary pseudoperfect numbers up to $X$ is $O(\sqrt X)$ without an
 A second limit construction keeps every prime except a bounded number of the most recent ones correct at every late prefix, while successive primes grow by a fixed power and the reciprocal sum tends to one. No finite subset solves the equation. [Construction using a uniform short-interval theorem and the exact one-prime threshold](bounded-lag.md)
 
 A modular-hyperbola count and a two-dimensional sieve give a logarithmic saving over the square-root bound for all solutions with a prime above the fourth-root scale by a fixed power. [Exact congruence, uniform distribution and sieve proof](quarter-power-prime.md)
+
+The full count in fact satisfies $A(X)=o(\sqrt X)$. For a typical balanced divisor, differencing twice at each coprime block of its squared modulus gives cancellation below the fourth-root cutoff. The discarded divisors have arbitrarily small density on the square-root scale. [Full counting proof](little-oh-count.md) · [Uniform short inverse-sum lemma](short-inverse-sums.md)
