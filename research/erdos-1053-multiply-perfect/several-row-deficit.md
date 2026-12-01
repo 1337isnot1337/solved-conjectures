@@ -6,7 +6,7 @@ Let $`n=uv`$, $`\gcd(u,v)=1`$, and $`\sigma(n)=kn`$ with $`k`$ integral. Put
 h=\frac{v}{\gcd(v,\sigma(u))},\qquad s=\omega(u)+\omega(h).
 ```
 
-Then, with an absolute implied constant,
+The [large-prime-power root count](counting-long-rows.md) sharpens the bound to $`k\ll(1+s)\log(2+s)`$. The linear-forms argument below first gives, with an absolute implied constant,
 
 ```math
 k\ll(1+s)^2\log(2+s).
