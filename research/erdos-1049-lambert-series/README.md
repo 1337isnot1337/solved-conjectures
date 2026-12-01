@@ -7,3 +7,5 @@ For every rational $`t>1`$, is $`F(1/t)`$ irrational, where $`F(z)=\sum_{n\ge1}\
 The [radial-limit theorem](radial-relations.md) detects every functional linear relation among finitely many root-of-unity rotations and integer dilations of $`F`$, even with rational-function coefficients. It explains a limitation of functional reductions to theta series. The pointwise irrationality question remains open.
 
 At [finite level](finite-level.md), the rank has an exact product formula, and the ordinary prime distribution identities generate all relations. The [rank check](check_rank.py) tests sixteen levels directly from the matrix of radial limits.
+
+The [value bound at several places](places-of-convergence.md) uses Lambrinoudis’s written determinant estimates. It gives an exact local valuation, the signed real height region, and a bound on how much of the denominator could give the same local value as a hypothetical rational real sum.
