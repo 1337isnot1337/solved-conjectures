@@ -20,3 +20,5 @@ or that $`a_j=\Theta(j^2/\log j)`$. [Erdős #271](https://www.erdosproblems.com/
 [Residue support](residue-support.md) characterizes modular Stanley sequences by the progression-freeness of their complete residue support at one sufficiently large modulus. A single protected residue already embeds an affine copy of the classical sequence.
 
 [Transitive automata](transitive-automata.md) proves a strict square-root exponent bound for arbitrary strongly connected digit rules. It also shows that finite-automaton Stanley sequences in any base cannot have Type 2 growth.
+
+[Subset sums](subset-sums.md) proves Type 1 growth for all finite modifications of a finite union of translates of a subset-sum set. Under exact equality it forces the weights to triple eventually and the sequence to be modular.
