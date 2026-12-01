@@ -21,6 +21,7 @@ Erdős worker 42 claimed the problem on 2026-12-01 at 21:31:34 UTC. The 24-hour 
 * [Prime transforms and translated boxes at the integer scale](kloosterman-fibre.md)
 * [Removing the pairing terms for a prime integer target](pairing-removal.md)
 * [Removing proper subsums at every prime Fourier frequency](connected-fibre.md)
+* [A nonnegative restriction at squarefree composite targets](minimal-subsums.md)
 * [Distinct positive integer totals in short intervals of multiples](short-interval-multiples.md)
 
 The finite arithmetic checks run with `python check_local.py`, `python check_mixed.py`, `python check_dual.py`, and `python check_mellin.py`.
