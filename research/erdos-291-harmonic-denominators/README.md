@@ -27,3 +27,5 @@ The [finite interval argument](upper-density.md) gives an unconditional proof of
 [First roots and root clusters](first-roots.md) proves summability of all roots far beyond the first root of their prime, and of roots sufficiently close to two others. It records which obstruction families this leaves.
 
 [Prime and square witnesses](prime-and-square-witnesses.md) compares full denominators at primes with the count at all integers. Divergent reciprocal mass would already yield infinitely many prime examples. The equality set also has the same logarithmic density along squares and every perturbation of squares by a bounded multiple of their spacing.
+
+[Cube-free shortfalls](cube-free-shortfalls.md) proves unconditional positive logarithmic density for cube-free denominator shortfalls, even after excluding any finite list of prime divisors. The same argument proves that almost every harmonic denominator contains the least common multiple through the cube root of its index.
