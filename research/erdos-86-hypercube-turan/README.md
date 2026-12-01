@@ -9,5 +9,7 @@ Let $Q_n$ be the graph on $`\{0,1\}^n`$ with edges between bit strings differing
 - [Eligibility and prior work](prior-art.md)
 - [Bound for rules based on block weights](block-weight-bound.md)
 - [Ordered group products and variable coordinate slices](ordered-group-products.md)
+- [Arbitrary Boolean labels with endpoint-pair rules](two-endpoint-labels.md)
+- [Vertex labels from bounded-degree polynomials](polynomial-labels.md)
 
-The block-weight bound excludes this construction method when the number of coordinate blocks is sublinear in $n$, even if a vanishing fraction of all cube edges depart from the rules. The unrestricted conjecture remains open. The next mathematical question is whether a finite construction can be lifted by using state information that distinguishes individual bits inside large blocks.
+The current bounds exclude lifts based on ordered products in small groups, arbitrary Boolean endpoint labels, and bounded-degree labels over finite abelian groups. The unrestricted conjecture remains open. The next step is to study arbitrary endpoint labels with three or more values and determine which square constraints survive without a polynomial or product representation.
