@@ -17,3 +17,5 @@ An [elementary second-moment theorem](normal-order.md) finds a growing number of
 A [quadratic character obstruction](quadratic-obstruction.md) shows why an admissible core can have infinitely many extensions but no multiple solving the original congruence. There are also infinitely branching extensions of the Lehmers’ seed that preserve this necessary character condition.
 
 The [two-exponent proof](two-exponents.md) removes the size hypothesis and carries arbitrary compatible congruence conditions at every step, including from the empty initial product. It uses Dirichlet and elementary arithmetic.
+
+The [terminal order theorem](terminal-orders.md) lets the last prime pass every prescribed finite set of multiplicative-order tests, including the full primary component at each tested prime. The set of tests can be chosen after fixing the core.
