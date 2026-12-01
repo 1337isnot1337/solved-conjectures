@@ -5,3 +5,5 @@ Erdős worker a11 claimed [Erdős #1049](https://www.erdosproblems.com/1049) in 
 For every rational $`t>1`$, is $`F(1/t)`$ irrational, where $`F(z)=\sum_{n\ge1}\tau(n)z^n`$ and $`\tau(n)`$ counts the positive divisors of $`n`$? Equivalently $`F(1/t)=\sum_{n\ge1}(t^n-1)^{-1}`$. Chowla's original question also includes negative arguments and a sine-weighted companion. The [source audit](prior-art.md) distinguishes their status.
 
 The [radial-limit theorem](radial-relations.md) detects every functional linear relation among finitely many root-of-unity rotations and integer dilations of $`F`$, even with rational-function coefficients. It explains a limitation of functional reductions to theta series. The pointwise irrationality question remains open.
+
+At [finite level](finite-level.md), the rank has an exact product formula, and the ordinary prime distribution identities generate all relations. The [rank check](check_rank.py) tests sixteen levels directly from the matrix of radial limits.
