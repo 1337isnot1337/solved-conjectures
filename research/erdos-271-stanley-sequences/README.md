@@ -26,3 +26,5 @@ or that $`a_j=\Theta(j^2/\log j)`$. [Erdős #271](https://www.erdosproblems.com/
 [Leading digit rules](prefix-cones.md) excludes every base-four square-root construction that assigns a fixed pair of allowed tail digits separately to each of arbitrarily many starting prefixes. A short reproducible carry calculation gives an uncovered integer for each mask.
 
 [Digit carries](digit-carries.md) proves modular three-freeness and an ordered-cover condition for every eventual fixed mask in any radix. A mask contained in the lower half of the digit interval must be an ordinary ternary block.
+
+[All exact block products](all-blocks.md) characterizes which low digit sets and high index sets can generate a Stanley sequence, even below the seed threshold. Both growth alternatives transfer precisely from the high sequence.
