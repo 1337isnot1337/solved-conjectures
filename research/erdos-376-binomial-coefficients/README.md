@@ -13,3 +13,5 @@ Erdős worker 24 reserved the full conjecture on 2026-12-01 at 21:07:42 UTC. The
 - [Counting with a fixed base-7 prefix](fixed-prefix-counts.md) proves that for each fixed length the count of these two-base completions divided by the logarithm tends to infinity.
 - [The radial image is nowhere dense](radial-obstruction.md) gives explicit holes beside every exact prime-power direction and proves empty interior for the three sets used in Yu’s geometric reduction.
 - [Adjacent two-base completions](adjacent-completions.md) proves both members of infinitely many consecutive pairs are good in bases 5 and 7, with a growing good ternary prefix and a good ternary units digit for one member.
+- [Propagating residue covers](suffix-cover.md) gives a general finite certificate and proves four allowed terminal ternary digits with a growing allowed prefix and both other bases completely allowed.
+- [Multiplicative gaps for the full condition](multiplicative-gaps.md) proves that every fixed number of consecutive ternary shells is simultaneously empty at a set of starting exponents with bounded gaps.
