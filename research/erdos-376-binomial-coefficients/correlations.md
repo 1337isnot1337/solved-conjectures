@@ -40,3 +40,21 @@ To prove this, write $w_p(d)$ for the number of nonzero digits of the ordinary f
 In a fixed block divide through by one term. The nondegenerate S-unit equation theorem gives finitely many lists of ratios of its terms, since all terms have prime factors in a fixed finite set, and minimality excludes vanishing proper subsums. A block of two terms has its ratio fixed directly. Each block contains a specified term from each side. Once their coefficients are fixed, the ratio determines $p^a/q^b$, hence determines $a,b$ by unique factorization. The ratios then determine all the other terms in the block. Thus only finitely many whole expansions occur. [Evertse–Schlickewei–Schmidt, Theorem 1.1](https://arxiv.org/abs/math/0409604)
 
 Before wrap, the digits in the overlap identity are precisely the finite balanced digits of $d$, padded with zeros. Each nonzero digit contributes a factor at most $1-1/m_p$. Taking any two of the bases, their combined digit weight tends to infinity with $\lvert d\rvert$, so the product tends to zero uniformly as claimed. This is decay relative to the density of one hit. It supplies neither the rate nor the estimate at the particular translate $T=0$ needed for infinitude.
+
+## Uniform bounds and moments at the matched depths
+
+The Corso–Shmerkin slicing theorem gives, for every positive epsilon, a constant independent of the CRT translate such that
+
+```math
+\max_T Z_H(T)\ll_\varepsilon H^{\delta+\varepsilon}.
+```
+
+For a proof let $C_p\subset[0,1/2]$ be the compact set of real numbers with fractional base-$`p`$ digits between $0$ and $h_p$. This set has dimension $d_p=\log_p m_p$ and is forward invariant under multiplication by $p$ modulo 1. Each finite digit integer $a\in A_p$ gives $a/q_p\in C_p$ by padding the fractional expansion with zeros. Divide $0\le j<H$ at every point where $T+j$ wraps modulo one of the three $q_p$. Each modulus is bigger than $H$, so at most four intervals result. On each interval a hit gives a point $j/H$ in three sets of the form $(q_p/H)C_p+b_p$. The three slopes are at most 21 for $H\ge1$, because $q_p<p(2H+1)$. All these points have spacing at least $1/H$. By Corollary 1.17 of Corso and Shmerkin the covering number at scale $1/(2H)$ is $O_\varepsilon(H^{\delta+\varepsilon})$, uniformly in the three affine maps. The theorem requires only pairwise multiplicative independence, which holds for the three primes. Summing over the intervals proves the bound. [Corso and Shmerkin, Corollary 1.17](https://arxiv.org/abs/2409.04608)
+
+For every fixed real $r\ge1$ it follows that
+
+```math
+\lim_{H\to\infty}\frac{\log\mathbb E[Z_H^r]}{\log H}=r\delta .
+```
+
+Indeed Jensen gives the lower bound $(\mathbb E Z_H)^r$, and the pointwise bound gives $\mathbb E[Z_H^r]\le(\max Z_H)^{r-1}\mathbb E Z_H$. Also, at least a fraction $\gg_\varepsilon H^{-\varepsilon}$ of translates have $Z_H(T)\ge\frac12\mathbb E Z_H$, since the contributions below that threshold account for at most half the mean. Thus even the sharp exponents of every fixed moment permit an exceptional count at $T=0$. There the same slicing estimate gives the unconditional upper bound $O_\varepsilon(H^{\delta+\varepsilon})$ for Graham's actual solutions.
