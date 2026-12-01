@@ -32,6 +32,8 @@ The full conjecture remains open. [The first checkpoint](coaxial-circles.md) pro
 
 [The coordinate-sign argument](two-form-sign-orbits.md) shows that all seven nonidentity sign matrices must give cubic triangle matches. If each matrix has one affine map matching a positive fraction of the vertices, those maps share a fixed point and a positive fraction of the vertices have at least five sign images around it. Otherwise some matrix has linearly many intermediate-size affine overlaps.
 
+[The cross-orbit argument](two-form-cross-sign-orbits.md) rules out a linear joint palette when linearly many two-coordinate sign orbits have at least three of their four vertices present, provided one sign change is along the middle eigenaxis. A fixed triaxial deficit therefore requires the intermediate occupancy alternative for at least three distinct sign matrices.
+
 [The quadric overlap argument](two-form-quadric-overlaps.md) gives the $n/2-O(n/(\log n)^2)$ bound on elliptic paraboloids and single sheets of elliptic two-sheeted hyperboloids when lengths preserve a second quadratic form with distinct eigenvalues. On ellipsoids it bounds the loss from antipodal pairs around the center.
 
 [Prior-art and claim check](prior-art.md).
