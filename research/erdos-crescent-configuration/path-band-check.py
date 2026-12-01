@@ -11,7 +11,7 @@ MEDIUM = [(0,1),(2,3)]
 MERGED = [BANDS[0],MEDIUM,BANDS[2],BANDS[4]]
 
 def inequalities(B,M,delta,edge_loss,rank_loss,max_rank_loss,
-                 bands=BANDS,capped=()):
+                 bands=BANDS,capped=(),degree_one_targets=()):
     low, high=1-delta,1+delta
     rows=[]
     def le(d,r): rows.append((d,r))
@@ -34,6 +34,7 @@ def inequalities(B,M,delta,edge_loss,rank_loss,max_rank_loss,
                 tot={p:-high}
                 for degs in product(range(4),repeat=len(nbr)):
                     if not 0<sum(degs)<=(1 if E==MEDIUM and i in capped else 3): continue
+                    if any(j!=i and j in degree_one_targets and d>=2 for j,d in zip(nbr,degs)): continue
                     x=v; v+=1; tot[x]=1
                     for j,d in zip(nbr,degs):
                         if d: flow[i,j][x]=d
