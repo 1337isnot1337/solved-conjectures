@@ -29,6 +29,7 @@ Let $Q_n$ be the graph on $`\{0,1\}^n`$ with edges between bit strings differing
 - [Perfect matchings in extremizers and a three-template obstruction](perfect-matchings-and-three-templates.md)
 - [Repeating weight bands and excluding finite facet palettes](weight-band-transplantation.md)
 - [A bound for three consecutive edge ranks](three-edge-rank-band.md)
+- [Antipodal shortest paths in square-free cubes](antipodal-chain-counts.md)
 - [Rank-dependent selectors on a linear syndrome](rank-dependent-syndromes.md)
 - [Rank-dependent polynomial selectors on adjacent layers](polynomials-on-adjacent-ranks.md)
 - [A rational upper certificate for three edge ranks](three-rank-edge-moments.md)
