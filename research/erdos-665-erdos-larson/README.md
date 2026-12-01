@@ -40,6 +40,8 @@ q+j+\binom{j}{2}(q+1)
 
 points are forbidden. Uniformly for $j<m$, this is at most $q^2/2+O_C(q^{3/2})$, strictly less than $Q(q)$ for large $q$. Adding these points to $R$ raises the maximum intersection with a line by at most two. This constructs condition 3 with constants independent of $t$.
 
+The [exceptional-line count](exceptional-lines.md) proves the sharp threshold for the extraction step and determines exactly what testing a finite set of displacements from $Q(t)$ can detect.
+
 ## Remaining question
 
 Does the set of orders of planes admitting these bounded intersections have bounded gaps for some fixed $K$? Prime-power orders supply such sets through conics, but have arbitrarily long gaps. The embedding theorem gives a conditional negative answer if all plane orders are prime powers. The equivalence above supplies neither an unconditional gap theorem nor planes of non-prime-power order.
