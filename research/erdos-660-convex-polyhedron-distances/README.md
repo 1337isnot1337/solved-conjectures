@@ -12,4 +12,6 @@ The full conjecture remains open. [The first checkpoint](coaxial-circles.md) pro
 
 [A second angular argument](cyclotomic-height-separation.md) treats vertex sets with arbitrarily many layers on a cylinder and a bounded rational rank for the squared height differences. It allows an arbitrary real scale for arithmetic progressions of heights and shows that a fixed distance deficit in this model requires logarithmically growing collision rank.
 
+[The pinned deficit reductions](pinned-deficit-constraints.md) give constraints for unrestricted polyhedra and a lattice-sphere control for using prescribed pins.
+
 [Prior-art and claim check](prior-art.md).
