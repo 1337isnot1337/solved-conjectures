@@ -25,3 +25,5 @@ The [finite interval argument](upper-density.md) gives an unconditional proof of
 [Triples of harmonic roots](root-clusters.md) yield an average root-count bound by resultants and show that the cancellation-prime set changes at most $O(X^{4/5}/(\log X)^{1/5})$ times through $X$. The location of the first nonterminal root of each prime remains uncontrolled.
 
 [First roots and root clusters](first-roots.md) proves summability of all roots far beyond the first root of their prime, and of roots sufficiently close to two others. It records which obstruction families this leaves.
+
+[Prime and square witnesses](prime-and-square-witnesses.md) compares full denominators at primes with the count at all integers. Divergent reciprocal mass would already yield infinitely many prime examples. The equality set also has the same logarithmic density along squares and every perturbation of squares by a bounded multiple of their spacing.
