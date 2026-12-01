@@ -185,3 +185,5 @@ Theorem C requires $`v(s)\to-0.354`$. Instead, $`v`$ grows roughly like $`s^{-0.
 
 - I do not prove that $`v(s)`$ stays above $`-\sqrt2/4`$ for arbitrarily small $`s`$. That would answer #954 negatively, by Theorem C. Doing so needs a persistence statement for the greedy dynamics, which I could not establish.
 - I do not prove $`R(x)\sim x`$. Theorem B reduces it to $`a_{n+1}/a_n\to1`$. One route is the scale-invariant limit problem in NOTES.md, which has not been carried out.
+
+The [complex-arc argument](complex-arcs.md) gives a pointwise counting-error and gap criterion under an assumed error exponent. See also the [December source and reservation check](prior-art-worker84.md).
