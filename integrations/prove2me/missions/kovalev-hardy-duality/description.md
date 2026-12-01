@@ -1,0 +1,5 @@
+For each n≥500001 a positive diagonal real matrix violates the proposed lower inequality. A standard product Gaussian is normalized to sample the uniform direction of the Euclidean sphere. The existing Lean work proves the final analytic comparison from the written moment and duality identities.
+
+Leonid V. Kovalev posed the two-sided norm conjecture and gave its constant. The Solved Conjectures proof gives positive diagonal counterexamples to the lower bound.
+
+[Original source](https://arxiv.org/abs/2607.17373) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/kovalev-hardy-duality/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/kovalev-hardy-duality/ROOT_REVIEW.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/kovalev-hardy-duality/FORMALIZATION.md)

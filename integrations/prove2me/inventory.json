@@ -494,6 +494,21 @@
       ]
     },
     {
+      "id": "curgus-mascioni-frechet",
+      "title": "Extremizers for differential perturbations of complex polynomial roots",
+      "status": "written_lean_incomplete",
+      "source": "https://arxiv.org/abs/math/0502027",
+      "scope": "For every n≥1 and every differential operator of order at most n with nonzero constant term, some complex polynomial of positive degree at most n attains the maximum possible root bottleneck distance from its image.",
+      "difficulty": "advanced",
+      "mission": "curgus-mascioni-frechet",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/curgus-mascioni-frechet/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/curgus-mascioni-frechet/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/curgus-mascioni-frechet/FORMALIZATION.md",
+      "catalogue": [
+        "curgus-mascioni-frechet"
+      ]
+    },
+    {
       "id": "cyrusian-kaplan-ordinarization",
       "title": "Exact fixed-ordinarization quasipolynomial and eventual increase",
       "status": "lean_complete",
@@ -1266,6 +1281,21 @@
       ]
     },
     {
+      "id": "kovalev-hardy-duality",
+      "title": "Uniform diagonal counterexamples to Kovalev’s spherical Hardy-norm lower bound",
+      "status": "written_lean_incomplete",
+      "source": "https://arxiv.org/abs/2607.17373",
+      "scope": "For every n≥500001 there is a diagonal matrix with strictly positive diagonal entries for which the normalized-trace dual of its spherical H¹ norm is strictly smaller than the stated constant times its spherical H⁴ norm.",
+      "difficulty": "advanced",
+      "mission": "kovalev-hardy-duality",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/kovalev-hardy-duality/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/kovalev-hardy-duality/ROOT_REVIEW.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/kovalev-hardy-duality/FORMALIZATION.md",
+      "catalogue": [
+        "kovalev-hardy-duality"
+      ]
+    },
+    {
       "id": "kovalev-lipschitz-clustering",
       "title": "Kovalev’s linear Lipschitz clustering bounds",
       "status": "written_unformalized",
@@ -1766,6 +1796,34 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/shumyatsky-conjugate-prime-spectrum/FORMALIZATION.md",
       "catalogue": [
         "shumyatsky-conjugate-prime-spectrum"
+      ]
+    },
+    {
+      "id": "simmons-weiss-hausdorff",
+      "title": "Hausdorff-null badly approximable points after irrational continued-fraction translations",
+      "status": "written_unformalized",
+      "source": "https://eprints.whiterose.ac.uk/id/eprint/145241/1/BQ_and_BA.pdf#page=33",
+      "scope": "For each N≥2, let K be the set of real infinite continued fractions with leading term zero and every subsequent digit between one and N. For every irrational θ, the intersection of K+θ with the badly approximable reals has Hausdorff measure zero in dimension dimH K.",
+      "difficulty": "advanced",
+      "mission": "simmons-weiss-hausdorff",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/simmons-weiss-hausdorff/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/simmons-weiss-hausdorff/AUDIT.md",
+      "catalogue": [
+        "simmons-weiss-hausdorff"
+      ]
+    },
+    {
+      "id": "simon-stable-infimum",
+      "title": "Convex ordering of Simon’s normalized stable infima",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/abs/1310.1888v2",
+      "scope": "For 1/2≤β<α<1, the normalized infimum at β is below that at α in convex order, with both laws given by the exact source factorization.",
+      "difficulty": "advanced",
+      "mission": "simon-stable-infimum",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/simon-stable-infimum/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/simon-stable-infimum/AUDIT.md",
+      "catalogue": [
+        "simon-stable-infimum"
       ]
     },
     {

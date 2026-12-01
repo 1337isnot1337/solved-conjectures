@@ -1,0 +1,59 @@
+{
+  "name": "Convex ordering of Simon’s normalized stable infima",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "probability"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeSimonStableInfimum.convex_order",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeSimonStableInfimum",
+      "title": "Convex ordering of Simon’s normalized stable infima — definitions",
+      "file": "Definitions/Def_Prove2MeSimonStableInfimum.lean",
+      "natural_language_statement": "A stable law is a positive probability measure with Laplace transform exp(−t^α). The other factor has the stated positive-real density for α>1/2 and equals one at α=1/2. The normalized law is the pushforward of the independent product under multiplication by the gamma factor and stable variable to power −α.",
+      "source": "Thomas Simon, Comparing Fréchet and positive stable laws, Remark 6, journal DOI 10.1214/EJP.v19-3058, https://arxiv.org/abs/1310.1888v2",
+      "tags": [
+        "stable-laws",
+        "convex-order",
+        "levy-processes"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "be2c6508f7cfe1d4126c0a19bfb10c0c601d4651428e45e2320684f9d287b92e"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeSimonStableInfimum.convex_order",
+      "title": "Every permitted pair of indices and every integrable convex test",
+      "file": "missions/simon-stable-infimum/goal.lean",
+      "natural_language_statement": "For 1/2≤β<α<1, the normalized infimum at β is below that at α in convex order, with both laws given by the exact source factorization. [Original source](https://arxiv.org/abs/1310.1888v2) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/simon-stable-infimum/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/simon-stable-infimum/AUDIT.md)",
+      "source": "Thomas Simon, Comparing Fréchet and positive stable laws, Remark 6, journal DOI 10.1214/EJP.v19-3058, https://arxiv.org/abs/1310.1888v2",
+      "tags": [
+        "stable-laws",
+        "convex-order",
+        "levy-processes"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "aa636d87d9630716bec7f6c8dec8abcf4fa82d52870a0d5c5960934b057b4128"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeSimonStableInfimum.multiplicative_increment",
+      "title": "An independent positive mean-one increment in law",
+      "file": "missions/simon-stable-infimum/multiplicative-increment.lean",
+      "natural_language_statement": "For the same pair, there exists a positive random factor of mean one, independent under the product measure, whose product with the β infimum has the α infimum law. [Original source](https://arxiv.org/abs/1310.1888v2) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/simon-stable-infimum/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/simon-stable-infimum/AUDIT.md)",
+      "source": "Thomas Simon, Comparing Fréchet and positive stable laws, Remark 6, journal DOI 10.1214/EJP.v19-3058, https://arxiv.org/abs/1310.1888v2",
+      "tags": [
+        "stable-laws",
+        "convex-order",
+        "levy-processes"
+      ],
+      "readback": "multiplicative-increment-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "04863dc451fa7888fb7a86f51fdd2c5610e886922fe2765551230b23cdcf9d12"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+The root-matching supremum is attained in the prescribed degree-at-most space. For a fixed exact degree, the best value at large root diameter tends to the lower-degree optimum. The written proof also gives a continuum of inequivalent quadratic extremizers and determines the cubic example’s unique extremizer up to translation and scaling.
+
+Branko Ćurgus and Vania Mascioni asked about existence and uniqueness and supplied the cubic witness. The Solved Conjectures proof gives general attainment, nonuniqueness and the sharp cubic classification.
+
+[Original source](https://arxiv.org/abs/math/0502027) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/curgus-mascioni-frechet/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/curgus-mascioni-frechet/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/curgus-mascioni-frechet/FORMALIZATION.md)
