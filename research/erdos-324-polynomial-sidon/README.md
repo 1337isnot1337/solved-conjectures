@@ -6,7 +6,7 @@ Erdős and Graham ask for an integer-coefficient polynomial whose sums on unorde
 
 **Research status.** The progression criterion and height bound below are unconditional. A geometric argument proves that weak Bombieri–Lang for a single Fermat surface would give a polynomial in the required class. The rational-point input is open.
 
-[Prior-art search](PRIOR-ART.md) · [Primitive power-sum collisions](primitive-shape.md) · [Prime-power obstruction](prime-power-obstruction.md) · [Fourth-power progressions](fourth-power-progressions.md)
+[Prior-art search](PRIOR-ART.md) · [Primitive power-sum collisions](primitive-shape.md) · [Prime-power obstruction](prime-power-obstruction.md) · [Fourth-power progressions](fourth-power-progressions.md) · [Brauer–Manin tests for progressions](brauer-progression.md)
 
 [Affine families for perturbed powers](linear-quartic-families.md) · [Signed rational affine lines](signed-quartic-lines.md) · [Quadratic families for the perturbed quartic](perturbed-quartic-quadratic-families.md) · [Fixed gap ratios in arbitrary degree](perturbed-quartic-fixed-ratio.md) · [Two-point boundary pencil](perturbed-quartic-cusp-pencil.md) · [Zero-scale tangents](perturbed-quartic-tangent-seeds.md) · [Planes through pure quartic collisions](perturbed-quartic-double-tangents.md) · [High-degree curves](perturbed-power-curves.md) · [Wronskian bounds](wronskian-collision-curves.md) · [Quartic divisor reduction](perturbed-quartic-resultant.md) · [Explicit variable-sum span constant](perturbed-quartic-span-constant.md) · [Fixed-gap curves](fixed-gap-curves.md) · [Fixed sum difference span](perturbed-quartic-span.md)
 
