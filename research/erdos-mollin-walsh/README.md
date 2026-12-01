@@ -8,6 +8,8 @@ The conjecture asks whether three consecutive positive integers can all be power
 
 [Granville 1986](https://dms.umontreal.ca/~andrew/PDF/PowerfulFLT.pdf) proved that the conjecture would imply infinitely many ordinary non-Wieferich primes to base 2. His argument uses the same elementary valuation lift in the opposite direction. [Murty–Séguin 2019, Theorems 1.1 and 1.4](https://doi.org/10.1016/j.jnt.2019.02.016) study cyclotomic factor valuations and show that finiteness of super-Wieferich primes implies infinitude of non-Wieferich primes. The result here instead gives an exponent-by-exponent necessary condition for powerful triples, quantitative in the factorization of the exponent.
 
+The [simultaneous Pell conditions](simultaneous-pell.md) use all three pairs and apply to arbitrary centers. Their [source audit](worker-26-sources.md) also checks a claimed full proof.
+
 ## Statement
 
 Let `x≥2` and `k≥1`, and suppose `x^k−1,x^k,x^k+1` are all powerful. Necessarily `x` is even, because the only triple of consecutive residues modulo 4 avoiding the residue 2 has middle residue 0. Write `k=2^t m` with `m` odd and put `y=x^(2^t)`. A prime `q∤x` is *super-Wieferich to base x* if `q³|x^(q−1)−1`.
