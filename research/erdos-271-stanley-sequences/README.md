@@ -14,3 +14,5 @@ or that $`a_j=\Theta(j^2/\log j)`$. [Erdős #271](https://www.erdosproblems.com/
 [Exact residue blocks](blocks.md) proves Type 1 growth for a sequence that has a fixed residue pattern in every occupied block at a single sufficiently large scale. The set of occupied blocks is arbitrary in the hypothesis. The unresolved step is to control sequences that use several patterns at every large scale. The [prior-art audit](prior-art.md) gives the scope of earlier results.
 
 [Finite recognition](finite-recognition.md) gives a condition on four consecutive initial blocks that forces the entire sequence to be modular, with no prescribed block cardinality.
+
+[Eventual digit rules](eventual-digit-rule.md) allow any finite initial set of exceptional rows. In that class the counting exponent is strictly greater than one half.
