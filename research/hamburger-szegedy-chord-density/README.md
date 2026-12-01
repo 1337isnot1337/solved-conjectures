@@ -117,7 +117,7 @@ A [path whose vertices span at least six edges per vertex](TRACEABLE.md) already
 
 ## Irregular incidence graphs
 
-In the [random multipartite model](RANDOM-TRANSVERSALS.md) used to study graphs without regular subgraphs, a cycle attains the largest chord density permitted by the label degrees with high probability.
+In the [random multipartite model](RANDOM-TRANSVERSALS.md) used to study graphs without regular subgraphs, a cycle attains the largest chord density permitted by the label degrees with high probability. A [deterministic obstruction](MATCHING-OBSTRUCTION.md) shows why a perfect matching fixed in advance can miss every witness, even after passing to a balanced Hall core.
 
 ## Remaining gap
 
