@@ -41,4 +41,4 @@ An affine singularity of the plane curve would make both derivatives vanish, req
 
 The affine curve has $\ell\ge3$ distinct points at infinity. Siegel's theorem gives only finitely many points with both coordinates in $\mathbb Z[1/2]$. Finally $b=2^{h/(2\ell)}-2^{-h/(2\ell)}$ is strictly increasing with $h$, so each point yields at most one $h$. There are finitely many allowed $k$, finitely many choices of $\ell$ for each $k$, and finitely many omitted $h\le4k$. This proves the theorem. [Siegel's theorem as stated by Alvanos, Bilu and Poulakis](https://arxiv.org/abs/0907.2097)
 
-The finiteness is pointwise in $n$. The argument gives neither a uniform last period multiple nor existence of a useful multiple at every $n$. It also leaves open composite integer values of the irreducible polynomials.
+The finiteness is pointwise in $n$. A [hyperelliptic refinement](effective-lifts.md) gives an explicit cutoff as a function of $n$ and also handles the two binomial substitutions. Existence of a useful multiple at every $n$ remains open.
