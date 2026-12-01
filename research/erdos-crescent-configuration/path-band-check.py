@@ -1,4 +1,4 @@
-"""Exact rational rejection of the balanced four-cloud path-band relaxation."""
+"""Rank and base-count relaxation; see rank-row-audit.md for withdrawn certificates."""
 from collections import defaultdict
 from fractions import Fraction as F
 from itertools import product, combinations
@@ -48,7 +48,9 @@ def inequalities(B,M,delta,edge_loss,rank_loss,max_rank_loss,
                 a,b=flow[i,j],flow[j,i]
                 if i!=j: eq({**a, **{x:-d for x,d in b.items()}},0)
                 for x,d in a.items():
-                    rank[x]=gaps[i,j][x]=F(d,2) if i==j else d
+                    gaps[i,j][x]=F(d,2) if i==j else d
+                    # One source pattern can contribute on several pairs.
+                    rank[x]=rank.get(x,0)+gaps[i,j][x]
             le({**rank,p:-F(k+1,B)-F(1,M)},0)
             le({**{x:-d for x,d in rank.items()},p:max(0,F(k,B)-max_rank_loss)},0)
         le(cats,F(1,B))
@@ -84,7 +86,18 @@ def exact_margin(rows,v,B,cert,delta):
         for x,e in row.items(): c[x]+=w*e
     return sum((min(0,e) for e in c),F(0))*(1+delta)/B-total
 
+def check_rank_coefficients():
+    """The first-bin pattern with degrees (1, 2) contributes three edges."""
+    rows,_=inequalities(1,1000,F(0),F(0),F(0),F(0),bands=[[(0,1),(0,2)]])
+    rank_p=0
+    pattern=6
+    upper=-(F(1)+F(1,1000))
+    rank_rows=[row for row,b in rows if b==0 and row.get(rank_p)==upper]
+    assert len(rank_rows)==1 and rank_rows[0][pattern]==3
+
+
 if __name__=='__main__':
+    check_rank_coefficients()
     import json
     import sys
     from pathlib import Path
@@ -104,7 +117,8 @@ if __name__=='__main__':
                                 bands=MERGED,capped=capped)
             cert=propose(rows,v) if generate else data[k]
             margin=exact_margin(rows,v,B,cert,delta)
-            assert margin>0
+            if margin<=0:
+                sys.exit(f"Historical medium certificate {capped} fails the corrected rank row ({margin}); see rank-row-audit.md.")
             print(f'medium caps {capped}, deviation {delta}, {len(cert)} weights, exact margin {margin}')
             if generate:
                 data.append(cert)
@@ -125,5 +139,6 @@ if __name__=='__main__':
         assert not sys.argv[1:]
         cert=json.loads(p.read_text())
     margin=exact_margin(rows,v,B,cert,delta)
-    assert margin>0
+    if margin<=0:
+        sys.exit(f"Historical path certificate fails the corrected rank row ({margin}); see rank-row-audit.md.")
     print(f'{len(cert)} rows, {len(rows)} inequalities, {v} variables, exact margin {margin}')

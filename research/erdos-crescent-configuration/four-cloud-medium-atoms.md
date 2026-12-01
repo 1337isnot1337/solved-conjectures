@@ -1,5 +1,7 @@
 # Equal-gap path bands force projection atoms inside the fine clouds
 
+> **Correction (2026-12-01).** All five computer-assisted exclusions in this note are withdrawn. The corrected path row makes all five capped relaxations numerically feasible with their stated allowances. The independent geometric degree-one reduction below is not affected. See [the rank-row audit](rank-row-audit.md).
+
 **Erdős #217, issue #1188. Partial, computer-assisted obstruction.** This concerns the previously surviving equal-gap, triple-long-coincidence template. The medium lengths may genuinely repeat on both sides, as required by the [medium mixing result](four-cloud-equal-gap-mixing.md). But sufficiently diffuse clouds do not provide the degrees that this template needs.
 
 Label the fine clouds $0,1$ and $2,3$ on their two coarse sides. As in the [path model](four-cloud-path-certificate.md), long lengths are supported on the path $02,03,12$ or on the remaining pair $13$, in separate bands. Internal fine-cloud lengths are short. Medium lengths may appear on **both** $01$ and $23$, but not on short or long pairs. Let $m=n/4$. Assume an unbounded sequence of crescents of this type, allowing $o(n)$ outliers. In each medium pair let the center separation be $D_*$ and let both fine-cloud radii be $o(D_*)$.

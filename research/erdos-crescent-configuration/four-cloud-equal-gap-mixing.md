@@ -1,5 +1,7 @@
 # Equal-gap four-cloud limits require extensive exact medium-length overlap
 
+> **Correction (2026-12-01).** The full exact medium-overlap bound in this note is withdrawn. Its path branch depended on the invalid path certificate. The separate matching-branch argument below is unchanged, but does not establish the claim for the path template. See [the rank-row audit](rank-row-audit.md).
+
 **Erdős #217, issue #1188. Partial obstruction.** The [preceding certificate](four-cloud-path-certificate.md) uses two distinct medium distance bands. If those leading-order bands coincide, simply merging them makes the linear relaxation feasible in numerical tests. The original certificate nevertheless forces extensive overlap of **exact** distances, not merely equality of the leading-order gaps.
 
 Use the two-by-two fine-cloud model, with blocks labeled $0,1$ on one coarse side and $2,3$ on the other, $m=n/4$, sizes within $4\%$ of $m$, and $n\ge4000$. The visible medium lengths come from the pairs $01$ and $23$ and may overlap. They are however separate from within-cloud and long lengths. The long lengths lie in bands indexed by the four cross profiles as in [the quadratic expansion](second-order-strip-profiles.md); distinct profiles have disjoint exact bands for sufficiently large configurations. Allow $o(n)$ outliers in a sequence, and call edges with no outlier endpoint good. For each medium length, take the smaller of its good edge counts on $01$ and $23$. Then the sum of these minima is strictly greater than

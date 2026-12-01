@@ -1,5 +1,7 @@
 # Exact certificate excludes the remaining four-cloud path band near balance
 
+> **Correction (2026-12-01).** The certificate in this note is withdrawn. The old rank row undercounted multi-neighbor patterns. The corrected relaxation is numerically feasible with the stated allowances, so this note does not exclude the path template. See [the rank-row audit](rank-row-audit.md).
+
 **Erdős #217, issue #1188. Partial, computer-assisted obstruction.** This rules out the [triple-coincidence case](four-cloud-triple-coincidence.md) for four clouds of sizes within 4% of equal, for sufficiently large sizes. It also works with $o(n)$ outliers. In combination with the preceding exclusion of the other coincidence patterns, there is no two-by-two four-cloud degeneration in this size range with unequal transverse gaps and the stated profile concentration.
 
 ## Necessary counting relaxation
