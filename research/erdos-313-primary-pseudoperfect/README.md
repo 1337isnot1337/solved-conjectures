@@ -35,3 +35,5 @@ For a varying prime and fixed $c$, every fixed-width rational-function replaceme
 For actual iterative two-prime replacements starting at residual numerator one, no bounded recurrent sequence of gaps from the old prime to the first new prime can continue forever. The proof uses a prime permanently present in the growing prefix. [Recurrence obstruction and constant-gap bound](recurrent-gaps.md)
 
 For two-coordinate rational formulas, the exact congruence conditions for prime admissibility can be classified. Gap four works locally for every odd residual numerator, even though it cannot iterate indefinitely from numerator one. [Classification and uniform example](two-prime-formulas.md)
+
+For arbitrary bounded gap schedules and fixed initial numerator, each further successful two-prime step costs two additional powers of the logarithm in an unconditional upper bound on the number of possible seeds. [Polynomial sieve proof](count-seeds.md)
