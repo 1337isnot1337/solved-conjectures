@@ -9,3 +9,5 @@ The [finite interval argument](upper-density.md) gives an unconditional proof of
 [Many distinct cancellation primes](many-primes.md) proves that for each fixed $r$, almost every index along suitable cutoffs has at least $r$ distinct cancellation primes above any prescribed bound.
 
 [Logarithmic density of the equality set](log-density.md) proves that its logarithmic density exists and gives a criterion implying that it is zero.
+
+[Large cancellation primes](large-primes.md) removes all primes above $n f(n)/(\log n)^2$ on a set of logarithmic density one for every $f(n)\to\infty$. Only intermediate primes remain on simultaneous small-prime avoidance windows.
