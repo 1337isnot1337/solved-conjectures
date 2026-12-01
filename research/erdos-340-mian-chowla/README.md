@@ -17,6 +17,7 @@ Start with $a_1=1$. Each $a_{n+1}$ is the least integer above $a_n$ for which al
 - [Least cyclic modulus](least-cyclic-modulus.md) identifies the full growth exponent with the first gap of the two-fold sumset of the prefix differences.
 - [Short-distance transfer](short-distance-transfer.md) gives an early disjoint pair-sum witness for every anchor of each short late difference. Near-quadratic growth would force such witnesses for a power-scale family of late distances.
 - [Birth rows of positive differences](difference-birth-rows.md) gives the exact gap recursion and identifies the decreasing birth-order comparison behind every rejected offset that is absent from the prefix differences.
+- [Backward witness packing](backward-witness-packing.md) gives an ordered difference comparison at every earlier anchor of a late distance and bounds how those anchors can concentrate on a small set of earlier rejections.
 - [Witness forests](witness-forests.md) describes how the earlier witnesses of one omission can share marks and gives a growth criterion in terms of the rank of their earliest root.
 - [Near-half witnesses](near-half-witnesses.md) proves that near-quadratic growth is equivalent to having $X^{1-o(1)}$ rejections by $X$ with an earlier witness whose largest mark lies within $X^{2/3}$ of half the candidate.
 - [Late conflict partners](late-conflict-partner.md) handles the nonsquare part of one exceptional locus with a single prescribed mark. It places the obstructing partner after the mark that needs to survive.
