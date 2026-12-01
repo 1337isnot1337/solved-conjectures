@@ -21,3 +21,5 @@ The [two-exponent proof](two-exponents.md) removes the size hypothesis and carri
 The [terminal order theorem](terminal-orders.md) lets the last prime pass every prescribed finite set of multiplicative-order tests, including the full primary component at each tested prime. The set of tests can be chosen after fixing the core.
 
 The [initial-gap bound](initial-gaps.md) proves that many integer inputs of both signs have no nontrivial solution through a stretched exponential in the logarithm of the input. It uses the least prime factor, the local lemma and bounded independence for Boolean formulas.
+
+The [forced-factor procedure](forced-factors.md) either rules out every multiple of a prescribed divisor or computes its least admissible multiple, including for even and nonsquarefree divisors.
