@@ -1,0 +1,40 @@
+# Hereditary edge bipartization can coexist with full dichromatic number
+
+**Partial result for Erdős 761.** For every integer $s\ge3$, integer $g\ge3$ and real $\epsilon>0$, there is a finite simple graph $G$ with an orientation of dichromatic number exactly $s$, ordinary chromatic number $s$, and girth greater than $g$. Its fractional chromatic number is at most $2+\epsilon$. Every subgraph on $n$ vertices can be made bipartite by deleting at most $\epsilon n$ edges. Its maximum degree is bounded by a function of $s$ alone.
+
+Rödl constructed graphs of unbounded ordinary chromatic number under this hereditary **edge** deletion condition. Harutyunyan and Puig i Surroca proved the full chromatic lower bound for orientations of Borsuk graphs near the antipodal limit. The argument below combines a finite spherical net with a bounded-degree sparse lift. It enforces the edge-deletion, arbitrary girth, and orientation requirements simultaneously. We do not need to identify Rödl's particular graphs with a spherical net. [Rödl](https://doi.org/10.1007/BF02579434) · [Harutyunyan–Puig i Surroca](https://arxiv.org/abs/2309.16565)
+
+## A bounded-degree lift of any base
+
+Let $F$ be any finite graph of chromatic number $s$ and maximum degree $\Delta$. Put $q=s-1$, $\alpha=1/(8q)$, and fix an integer $C>4/\alpha^2$. There is a finite graph mapping to $F$, of maximum degree at most $8C\Delta$ and girth greater than $g$, that has an orientation of dichromatic number $s$.
+
+Replace each vertex by a fibre of $N$ clones for $N$ a large multiple of $8q$. Put no edges within fibres. Between fibres over adjacent vertices, include each potential edge independently with probability $C/N$ and give each included edge an independent fair direction.
+
+With probability tending to one, between every choice of $\alpha N$ vertices on each side of any base edge there is an arc in each direction. The probability of failure is at most
+
+```math
+2|E(F)|4^N(1-C/(2N))^{\alpha^2N^2}
+\le 2|E(F)|\exp\big(N\ln 4-C\alpha^2N/2\big)=o(1).
+```
+
+The sum of all degrees in a fixed fibre is a sum of independent Bernoulli variables of mean at most $C\Delta N$ and variance at most $C\Delta N$. With probability tending to one every fibre has degree sum at most $2C\Delta N$, since $F$ is fixed while $N$ grows. Also the expected number of undirected cycles of lengths three through $g$ is bounded by $\sum_{j=3}^g(C|V(F)|)^j$, independently of $N$. With probability tending to one there are fewer than $N/8$ such cycles.
+
+Choose a realization with all three properties. Delete vertices of degree greater than $8C\Delta$ (at most $N/4$ per fibre) and one vertex from each short cycle (fewer than $N/8$ further deletions in total). Each fibre still has at least $N/2$ vertices. Any choices of surviving subsets inherit the arc property.
+
+If a $q$-dicolouring existed, assign each base vertex a most frequent colour in its fibre. Each assigned colour occupies at least $N/(2q)$ vertices there. Suppose adjacent base vertices choose the same colour. Take $2\alpha N$ vertices of that colour on each side. Were their induced digraph acyclic, linearly order these $4\alpha N$ vertices topologically. In the first half, at least $\alpha N$ are on one side, so in the last half at least $\alpha N$ are on the opposite side. The arc property supplies an arc from this last subset back to the first, a contradiction. The fibre choices would properly $q$-colour $F$. Thus the lift needs at least $s$ acyclic classes. Pulling back a proper colouring of $F$ gives the upper bound for both parameters.
+
+## A base with uniformly inexpensive cuts
+
+Let $d=s-2$ and take a maximal $\eta$-separated net on the unit sphere in $\mathbb R^{d+1}$, with Euclidean chord distance. Join distinct net points $u,v$ when $\lVert u+v\rVert\le 2\eta$. Take $0<\eta<1/2$. All neighbours of $u$ lie within distance $2\eta$ of $-u$. Disjoint open ambient balls of radius $\eta/2$ about them fit into a ball of radius $5\eta/2$, giving maximum degree at most $5^{d+1}$.
+
+This graph has chromatic number $d+2$ for all sufficiently small $\eta$. A proper $(d+1)$-colouring would cover the sphere by $d+1$ closed sets, taking the union of the closed $\eta$-balls about net centres of each colour and restricting to the sphere. By the Lusternik–Schnirelmann antipodal covering theorem one set contains antipodal points, putting two same-coloured centres within $2\eta$ of being antipodal. They are distinct and adjacent. For the matching upper bound use the $d+2$ closed spherical Voronoi cells of a centred regular simplex. No one cell contains antipodes, since a simplex vertex maximizing the inner product both at $x$ and at $-x$ would make all the simplex inner products equal at $x$, impossible for a unit vector. Compactness gives a positive minimum of $\lVert u+v\rVert$ over pairs in each cell. For sufficiently small $\eta$, assigning each net point to any containing cell is a proper colouring.
+
+Apply the lift. Its vertices inherit net positions and its maximum degree is bounded by $M=8C5^{d+1}$ independently of $\eta$. Cut by a hyperplane through the origin with uniformly random unit normal $w$. Every edge has endpoints on the same side with probability at most $2\arcsin(\eta)/\pi$, by the angle formula for the random hyperplane. Hence, on **any fixed** $n$-vertex subgraph, the expected number of same-side edges is at most $Mn\arcsin(\eta)/\pi$. Choose $\eta$ so small that this is at most $\epsilon n$. Some cut witnesses the deletion bound for each subgraph.
+
+For the fractional colouring choose all vertices whose net position $u$ satisfies $\langle w,u\rangle>\eta$. This set is independent, since two selected points would have $\lVert u+v\rVert>2\eta$. Each vertex is selected with the same probability tending to $1/2$ as $\eta$ decreases to zero. Choose $\eta$ sufficiently small also for that probability to be at least $1/(2+\epsilon)$. The distribution on the finitely many independent sets, scaled by its reciprocal inclusion probability, gives the fractional bound.
+
+## Why counting all colourings misses these witnesses
+
+Let $H$ be any $n$-vertex graph with a bipartition leaving $m$ edges inside the two parts. Remove their endpoints temporarily. One of the two clean sides contains a set $Z$ of at least $(n-2m)/2$ vertices. In the original graph $Z$ is independent and its vertices have no edges to their own original side. Start with the two side colours and give any subset of $Z$ a third colour. All $2^{|Z|}$ labelled colourings have the same $m$ monochromatic edges. Orient those edges consistently with any one linear order. This single event, of probability $2^{-m}$ under independent fair edge directions, makes every one of these colourings a dicolouring.
+
+Thus the expected number of labelled three-dicolourings of a uniform orientation is at least $2^{n/2-2m}$. For $\epsilon<1/4$ this is exponentially large on **every** nonempty subgraph of the constructed graphs, even though for $s\ge4$ some orientation of the whole graph has zero such colourings. In particular one cannot always prove the conjecture by extracting a subgraph on which the expected total number of three-dicolourings is below one. Which rare orientations work in a general graph remains open.
