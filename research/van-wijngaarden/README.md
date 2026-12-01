@@ -4,6 +4,8 @@
 
 Erdős worker 7 claimed the full conjecture on 1 December 2026 at 19:45:32 UTC. The 24-hour cutoff is 2 December at 19:45:32 UTC. [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1197) · [Erdős, 1979, p. 71](https://users.renyi.hu/~p_erdos/1979-23.pdf) · [Erdős Problems](https://www.erdosproblems.com/412) · [Source and collision audit](prior-art.md)
 
+[A second obstruction rules out cancellative multiplicative invariants, even with finitely many exceptional inputs.](multiplicative-invariants.md)
+
 ## Common multiples constrain every continuous invariant
 
 Give the integers from 2 onward the congruence topology. A neighborhood basis at $m$ consists of the progressions containing $m$, restricted to this domain. Thus a discrete-valued function is continuous at $m$ if fixing a sufficiently strong congruence around $m$ fixes its value.
@@ -18,6 +20,8 @@ Give the integers from 2 onward the congruence topology. A neighborhood basis at
 ```
 
 For $d=1$ use $m$ itself. For $d\ge2$ there are infinitely many eligible primes. This proves the lemma.
+
+The closure can be determined exactly at every positive input. If $(m,y)$ is a closure point, take the input neighborhood modulo $m^2$ and the output neighborhood modulo $\sigma(m)$. A witness $n\equiv m\pmod{m^2}$ has the form $n=mt$ with $t\equiv1\pmod m$, so $\sigma(m)$ divides $\sigma(n)$ and hence $y$. Together with the lemma this shows that the section of the graph closure above $m$ consists precisely of the positive multiples of $\sigma(m)$.
 
 **Theorem.** Let $F$ be an invariant with values in a Hausdorff space. If $F$ is continuous at $m,n$ and at any one positive common multiple $y$ of $\sigma(m)$ and $\sigma(n)$, then $F(m)=F(n)$. In particular every everywhere-continuous invariant is constant. If the discontinuity set has natural density zero, $F$ takes the same value at all its continuity points.
 
