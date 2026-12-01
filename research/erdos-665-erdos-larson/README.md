@@ -44,6 +44,8 @@ The [exceptional-line count](exceptional-lines.md) proves the sharp threshold fo
 
 An [arithmetic obstruction](symmetry-obstruction.md) eliminates all constructions relying on Singer groups or on point-transitive groups with a bounded number of common stabilizer primes. A [fixed-subplane argument](transitive-orders.md) also excludes every point-transitive plane on at least a quarter of orders in the two residue classes left unrestricted by Bruck and Ryser.
 
+The [normal-subgroup and prime-factor argument](transitive-density.md) strengthens the transitive-order bound to natural density zero. A positive answer to the full conjecture would require a positive lower density of orders having no point-transitive plane.
+
 The [modular partition test](modular-partitions.md) replaces the symmetry assumption by congruences on line intersections. For three classes, the [sharp pencil-profile count](pencil-profiles.md) measures how many lines a proposed partition must repair. Whether the extracted point set forces the required partitions is open.
 
 The [quantitative comparison](plane-gaps.md) bounds the optimal deficit in terms of gaps between actual plane orders. It also bounds what random deletion can guarantee without using coordinates.
