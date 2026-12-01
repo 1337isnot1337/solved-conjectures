@@ -1,0 +1,7 @@
+For any natural number n and any simple undirected graph G on vertices numbered 0 through n − 1, the perfect matching count is the number of subgraphs of G that pair up all vertices of G, with each vertex incident to exactly one selected edge. At n = 0 the empty subgraph is the unique perfect matching.
+
+For any natural numbers n and p, the extremal edge count is the supremum in the natural numbers of the numbers of undirected edges in simple graphs on vertices numbered 0 through 2n − 1 with exactly p perfect matchings. A perfect matching is a subgraph whose edges pair up all vertices, each incident to exactly one selected edge. If there are any such graphs, the supremum is the maximum edge count. If there are none, the supremum is 0. When n = 0 the value is 0 for every p.
+
+For any natural number p, let L be the floor of the base-2 logarithm of p − 1, taking natural subtraction truncated at zero and assigning L = 0 at input 0 to the logarithm. The real lower-bound function is (√(8(1 + L) + 1) − 3)/4. In particular the function has value 0 when p = 0 or p = 1.
+
+For any function c from the natural numbers to the integers and any natural p, the tail value is the infimum in the integers of the set of values c(q) for natural q ≥ p. The set contains c(p). If the set is bounded below the value is its minimum. An unbounded-below set of values has infimum 0 under the integer convention used here.

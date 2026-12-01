@@ -1,0 +1,43 @@
+{
+  "name": "Hartke–Stolee–West–Yancey divergence of the perfect-matching excess tail",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MePerfectMatchingExcess.source_tail_diverges",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MePerfectMatchingExcess",
+      "title": "Hartke–Stolee–West–Yancey divergence of the perfect-matching excess tail — definitions",
+      "file": "Definitions/Def_Prove2MePerfectMatchingExcess.lean",
+      "natural_language_statement": "The extremal count is for actual simple graphs of even order 2n. Perfect matchings are spanning matching subgraphs. The tail minimum considers every later matching count, not only those on a subsequence.",
+      "source": "Hartke, Stolee, West and Yancey, Extremal Graphs with a Given Number of Perfect Matchings, Conjecture 9.15, https://dwest.web.illinois.edu/pubs/perfmat.pdf#page=21",
+      "tags": [
+        "perfect-matchings",
+        "extremal-graph-theory",
+        "asymptotics"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "aeb9f7c8a124c53811ca1219b911d36b08d8f0ba5b638a82988ec66b6620a8de"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MePerfectMatchingExcess.source_tail_diverges",
+      "title": "Eventual max counts, quantitative excess, and tail-minimum divergence",
+      "file": "missions/hartke-stolee-west-yancey-matching-excess/goal.lean",
+      "natural_language_statement": "There is a sequence of integer excesses cₚ whose values give the eventual exact extremal edge count n²+cₚ for graphs on 2n vertices with p>0 perfect matchings. For p≥2 the excess is at least (√(8(1+⌊log₂(p−1)⌋)+1)−3)/4, and the attained minima over all q≥p tend to positive infinity. [Original source](https://dwest.web.illinois.edu/pubs/perfmat.pdf#page=21) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/hartke-stolee-west-yancey-matching-excess/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/hartke-stolee-west-yancey-matching-excess/STATEMENT_REVIEW.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/HartkeMatchingExcess.lean)",
+      "source": "Hartke, Stolee, West and Yancey, Extremal Graphs with a Given Number of Perfect Matchings, Conjecture 9.15, https://dwest.web.illinois.edu/pubs/perfmat.pdf#page=21",
+      "tags": [
+        "perfect-matchings",
+        "extremal-graph-theory",
+        "asymptotics"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "433461892daa9ba99f55d4ca5762a27955eaf0fdb7a89ec3b4ff8afd4e35fce7"
+    }
+  ]
+}

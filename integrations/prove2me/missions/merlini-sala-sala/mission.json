@@ -1,0 +1,43 @@
+{
+  "name": "Merlini–Sala–Sala tiny Li–Keiper coefficients violate subpower growth",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeLiTinyGrowth.unbounded_quarter_power_ratio",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeLiTinyGrowth",
+      "title": "Merlini–Sala–Sala tiny Li–Keiper coefficients violate subpower growth — definitions",
+      "file": "Definitions/Def_Prove2MeLiTinyGrowth.lean",
+      "natural_language_statement": "The analytic factor removes the pole at zero with value one. The analytic logarithm near zero has value zero there. The tiny coefficient equals n times the ordinary Taylor coefficient.",
+      "source": "Merlini, Sala and Sala, A numerical comment on the “tiny” oscillations and a heuristic “conjecture”, conclusion, and arXiv:1907.01903 introduction, https://arxiv.org/pdf/1903.06233",
+      "tags": [
+        "riemann-zeta-function",
+        "li-coefficients",
+        "complex-analysis"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "50635f7943c8092f4a3cdf3b919d6bde2062969a53469e074fb13f115e888057"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeLiTinyGrowth.unbounded_quarter_power_ratio",
+      "title": "Unbounded quarter-power normalized tiny term",
+      "file": "missions/merlini-sala-sala/goal.lean",
+      "natural_language_statement": "For every positive real C and every natural N, there exists n≥N with n>0 such that the modulus of the tiny Li–Keiper coefficient at n exceeds C times the real fourth root of n. [Original source](https://arxiv.org/pdf/1903.06233) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/merlini-sala-sala/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/merlini-sala-sala/AUDIT.md)",
+      "source": "Merlini, Sala and Sala, A numerical comment on the “tiny” oscillations and a heuristic “conjecture”, conclusion, and arXiv:1907.01903 introduction, https://arxiv.org/pdf/1903.06233",
+      "tags": [
+        "riemann-zeta-function",
+        "li-coefficients",
+        "complex-analysis"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "b2d7225af849281709550ba004a431ab2fb98be95a0b4395e65a585e147e270d"
+    }
+  ]
+}

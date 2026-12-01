@@ -1,0 +1,43 @@
+{
+  "name": "Coulangeon–Lazzarini shell-design counterexamples with arbitrarily long initial runs",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "discrete-geometry"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeTwoShellCounterfamily.arbitrarily_many_initial_designs",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeTwoShellCounterfamily",
+      "title": "Coulangeon–Lazzarini shell-design counterexamples with arbitrarily long initial runs — definitions",
+      "file": "Definitions/Def_Prove2MeTwoShellCounterfamily.lean",
+      "natural_language_statement": "Shell levels are squared Euclidean norms. Spherical 2-designs have zero first moments and a covariance sum equal to shell cardinality times squared radius divided by dimension, with off-diagonal entries zero.",
+      "source": "Coulangeon and Lazzarini, Spherical designs and heights of Euclidean lattices, Conjecture 21, §5.3, https://arxiv.org/pdf/1401.2891#page=15",
+      "tags": [
+        "lattices",
+        "spherical-designs",
+        "euclidean-geometry"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "36b971544e829e8743f7a70dddfa95de5f434583a8d55b66739d23a4a777d548"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeTwoShellCounterfamily.arbitrarily_many_initial_designs",
+      "title": "The exact shell sequence of the explicit parity lattice",
+      "file": "missions/coulangeon-lazzarini-two-shells/goal.lean",
+      "natural_language_statement": "For each k≥1, in dimension 4k+2 the lattice of all-even vectors and vectors with first coordinate even and all remaining coordinates odd has its first k squared norms 4,8,…,4k. Those shells are spherical 2-designs. The next shell at squared norm 4k+1 is nonempty and fails the 2-design condition. [Original source](https://arxiv.org/pdf/1401.2891#page=15) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/coulangeon-lazzarini-two-shells/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/coulangeon-lazzarini-two-shells/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/CoulangeonLazzariniRealLattice.lean)",
+      "source": "Coulangeon and Lazzarini, Spherical designs and heights of Euclidean lattices, Conjecture 21, §5.3, https://arxiv.org/pdf/1401.2891#page=15",
+      "tags": [
+        "lattices",
+        "spherical-designs",
+        "euclidean-geometry"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "f9ebf71e45fbf0d8742404c7ee5e2fd356bc04b74f4df41412ec9c177b5df286"
+    }
+  ]
+}

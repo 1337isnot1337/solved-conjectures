@@ -215,6 +215,36 @@
       ]
     },
     {
+      "id": "coulangeon-lazzarini-two-shells",
+      "title": "Coulangeon–Lazzarini shell-design counterexamples with arbitrarily long initial runs",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/pdf/1401.2891#page=15",
+      "scope": "For each k≥1, in dimension 4k+2 the lattice of all-even vectors and vectors with first coordinate even and all remaining coordinates odd has its first k squared norms 4,8,…,4k. Those shells are spherical 2-designs. The next shell at squared norm 4k+1 is nonempty and fails the 2-design condition.",
+      "difficulty": "intermediate",
+      "mission": "coulangeon-lazzarini-two-shells",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/coulangeon-lazzarini-two-shells/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/coulangeon-lazzarini-two-shells/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/CoulangeonLazzariniRealLattice.lean",
+      "catalogue": [
+        "coulangeon-lazzarini-two-shells"
+      ]
+    },
+    {
+      "id": "csordas-vishnyakova",
+      "title": "Csordas–Vishnyakova’s exact counterexample to the generalized Laguerre criterion",
+      "status": "lean_complete",
+      "source": "https://doi.org/10.2478/s11533-013-0269-x",
+      "scope": "The polynomial z⁴+z²+1 has a nonreal root, is the product of four factors z+aᵢ, and for φ(z)=exp(−z⁴) every coefficient of the expansion in t of ∏φ(x+aᵢt) is real nonnegative for every real x. The real entire φ is outside the locally uniform closure of real-rooted real polynomials.",
+      "difficulty": "advanced",
+      "mission": "csordas-vishnyakova",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/csordas-vishnyakova/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/csordas-vishnyakova/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/CsordasVishnyakova.lean",
+      "catalogue": [
+        "csordas-vishnyakova"
+      ]
+    },
+    {
       "id": "dallara-dumitrescu-cube-covering",
       "title": "Dall’Ara–Dumitrescu disjoint cube covering in every dimension",
       "status": "written_unformalized",
@@ -521,6 +551,20 @@
       ]
     },
     {
+      "id": "general-position-nordhaus-gaddum",
+      "title": "Independent general-position Nordhaus–Gaddum bounds",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/html/2408.13494v2#S9",
+      "scope": "For every finite simple graph G of order n, the independent general-position chromatic numbers of G and its simple complement have sum at most n+1 and product at most ((n+1)/2)².",
+      "difficulty": "intermediate",
+      "mission": "general-position-nordhaus-gaddum",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/general-position-nordhaus-gaddum/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/general-position-nordhaus-gaddum/AUDIT.md",
+      "catalogue": [
+        "general-position-nordhaus-gaddum"
+      ]
+    },
+    {
       "id": "gravgaard-lee-diameter-condition",
       "title": "Gravgaard–Lee’s exact diameter threshold for arbitrarily many large-digit Lüroth sets",
       "status": "lean_complete",
@@ -654,6 +698,21 @@
       ]
     },
     {
+      "id": "hartke-stolee-west-yancey-matching-excess",
+      "title": "Hartke–Stolee–West–Yancey divergence of the perfect-matching excess tail",
+      "status": "lean_complete",
+      "source": "https://dwest.web.illinois.edu/pubs/perfmat.pdf#page=21",
+      "scope": "There is a sequence of integer excesses cₚ whose values give the eventual exact extremal edge count n²+cₚ for graphs on 2n vertices with p>0 perfect matchings. For p≥2 the excess is at least (√(8(1+⌊log₂(p−1)⌋)+1)−3)/4, and the attained minima over all q≥p tend to positive infinity.",
+      "difficulty": "advanced",
+      "mission": "hartke-stolee-west-yancey-matching-excess",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/hartke-stolee-west-yancey-matching-excess/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/hartke-stolee-west-yancey-matching-excess/STATEMENT_REVIEW.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/HartkeMatchingExcess.lean",
+      "catalogue": [
+        "hartke-stolee-west-yancey-matching-excess"
+      ]
+    },
+    {
       "id": "hegyvari-floor-doubling",
       "title": "Hegyvári’s strong completeness conjecture for two floor-doubling rays",
       "status": "written_lean_incomplete",
@@ -740,6 +799,21 @@
       ]
     },
     {
+      "id": "mallik-diwan-kothari-degree-count",
+      "title": "Mallik–Diwan–Kothari degree-count counterfamilies for all k≥3",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/html/2404.06445v3#S8.SS1",
+      "scope": "For every k≥3 and every even n between 4k+4 and 6k−2 inclusive, there is a minimal k-extendable bipartite graph on n vertices. If m counts its edges and d counts its degree-(k+1) vertices, then (2k−1)d < 2(m−n+2k).",
+      "difficulty": "intermediate",
+      "mission": "mallik-diwan-kothari-degree-count",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/mallik-diwan-kothari-degree-count/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/mallik-diwan-kothari-degree-count/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/MallikDegreeTheorems.lean",
+      "catalogue": [
+        "mallik-diwan-kothari-degree-count"
+      ]
+    },
+    {
       "id": "mccrea-single-crossover",
       "title": "McCrea’s unique crossover for fixed-perimeter partition statistics",
       "status": "written_unformalized",
@@ -766,6 +840,20 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/McNamaraSteingrimssonRankUnimodalityFalse.lean",
       "catalogue": [
         "mcnamara-steingrimsson-rank-unimodality"
+      ]
+    },
+    {
+      "id": "merlini-sala-sala",
+      "title": "Merlini–Sala–Sala tiny Li–Keiper coefficients violate subpower growth",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/1903.06233",
+      "scope": "For every positive real C and every natural N, there exists n≥N with n>0 such that the modulus of the tiny Li–Keiper coefficient at n exceeds C times the real fourth root of n.",
+      "difficulty": "advanced",
+      "mission": "merlini-sala-sala",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/merlini-sala-sala/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/merlini-sala-sala/AUDIT.md",
+      "catalogue": [
+        "merlini-sala-sala"
       ]
     },
     {
@@ -893,6 +981,20 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/sagan-swanson-normality/LOCAL-LIMIT-AUDIT.md",
       "catalogue": [
         "sagan-swanson-normality"
+      ]
+    },
+    {
+      "id": "sagan-wilson-plactic",
+      "title": "Sagan–Wilson eventual stability of plactic centralizers",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/abs/2410.20460",
+      "scope": "Given a finite word u on positive integers with largest letter m, take any k,l≥m(m+1)/2+2. Every positive-integer word commutes with uᵏ in the plactic monoid if and only if it commutes with uˡ. The empty word uses m=0.",
+      "difficulty": "advanced",
+      "mission": "sagan-wilson-plactic",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/sagan-wilson-plactic/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/sagan-wilson-plactic/AUDIT.md",
+      "catalogue": [
+        "sagan-wilson-plactic"
       ]
     },
     {

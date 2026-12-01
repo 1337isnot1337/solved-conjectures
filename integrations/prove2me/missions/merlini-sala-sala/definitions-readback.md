@@ -1,0 +1,3 @@
+For every complex number z, the analytic factor equals 1 when z = 0, and at every other z it equals z/(1 − z) times ζ(1/(1 − z)), where ζ is the Riemann zeta function and the operations are complex. Complex division by zero gives zero, so the formula gives zero at z = 1.
+
+For every natural number n, define F on the complex numbers by F(0) = 1 and F(z) = z/(1 − z) times ζ(1/(1 − z)) for z ≠ 0, where ζ is the Riemann zeta function and complex division by zero gives zero. The complex number associated to n is n times the nth complex derivative at zero of z ↦ log(F(z)), divided by n!, with the principal complex logarithm and complex arithmetic. The zeroth derivative is the function itself. At n = 0 the result is zero.

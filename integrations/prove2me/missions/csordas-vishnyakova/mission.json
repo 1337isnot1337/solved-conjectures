@@ -1,0 +1,43 @@
+{
+  "name": "Csordas–Vishnyakova’s exact counterexample to the generalized Laguerre criterion",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "analysis"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeLaguerrePolyaCounterexample.full_counterexample",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeLaguerrePolyaCounterexample",
+      "title": "Csordas–Vishnyakova’s exact counterexample to the generalized Laguerre criterion — definitions",
+      "file": "Definitions/Def_Prove2MeLaguerrePolyaCounterexample.lean",
+      "natural_language_statement": "The entire function is exp(−z⁴). The coefficients use derivatives in the complex t variable at zero, divided by factorials. The Laguerre–Pólya class is the locally uniform limit class of real-rooted real polynomials.",
+      "source": "Csordas and Vishnyakova, The generalized Laguerre inequalities and functions in the Laguerre–Pólya class, Conjecture 3.6, p. 1649, https://doi.org/10.2478/s11533-013-0269-x",
+      "tags": [
+        "entire-functions",
+        "laguerre-polya",
+        "polynomials"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "e445c5534d8132132d2d7e50678322a835e04af6098c95296cf34c9655a2b0f4"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeLaguerrePolyaCounterexample.full_counterexample",
+      "title": "The quartic witness satisfies every inequality",
+      "file": "missions/csordas-vishnyakova/goal.lean",
+      "natural_language_statement": "The polynomial z⁴+z²+1 has a nonreal root, is the product of four factors z+aᵢ, and for φ(z)=exp(−z⁴) every coefficient of the expansion in t of ∏φ(x+aᵢt) is real nonnegative for every real x. The real entire φ is outside the locally uniform closure of real-rooted real polynomials. [Original source](https://doi.org/10.2478/s11533-013-0269-x) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/csordas-vishnyakova/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/csordas-vishnyakova/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/CsordasVishnyakova.lean)",
+      "source": "Csordas and Vishnyakova, The generalized Laguerre inequalities and functions in the Laguerre–Pólya class, Conjecture 3.6, p. 1649, https://doi.org/10.2478/s11533-013-0269-x",
+      "tags": [
+        "entire-functions",
+        "laguerre-polya",
+        "polynomials"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "c7a9a5499ac9d0e58b8e1f0476e390a959879a46d9e15f309112653096813f4d"
+    }
+  ]
+}
