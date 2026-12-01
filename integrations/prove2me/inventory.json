@@ -187,6 +187,20 @@
       ]
     },
     {
+      "id": "claesson-dukes-steingrimsson-stack-sorting",
+      "title": "Claesson–Dukes–Steingrímsson’s exact count of near-maximal stack-sorting passes",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/abs/0812.0143v2",
+      "scope": "For every n≥8, sixty times the number of permutations sorted within n−5 West stack passes is (n−5)! times 60n⁵−600n⁴+506n³+11241n²−38369n+34236.",
+      "difficulty": "advanced",
+      "mission": "claesson-dukes-steingrimsson-stack-sorting",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/claesson-dukes-steingrimsson-stack-sorting/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/claesson-dukes-steingrimsson-stack-sorting/AUDIT.md",
+      "catalogue": [
+        "claesson-dukes-steingrimsson-stack-sorting"
+      ]
+    },
+    {
       "id": "continuum-rainbow-stars",
       "title": "Erdős–Galvin–Hajnal continuum rainbow stars avoiding short odd cycles",
       "status": "written_unformalized",
@@ -254,6 +268,21 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-arbitrary-cardinal-bipartization/REVIEW.md",
       "catalogue": [
         "erdos-arbitrary-cardinal-bipartization"
+      ]
+    },
+    {
+      "id": "erdos-gyarfas-point-degree-spectrum",
+      "title": "Erdős–Gyárfás’s linear deficit in the point-degree spectrum",
+      "status": "lean_complete",
+      "source": "https://users.renyi.hu/~gyarfas/Cikkek/101_Gyarfas_ErdosProblemsOnIrregularitiesOfLineSizesAndPointDegrees.pdf",
+      "scope": "For every nontrivial finite linear space with n≥3 points and f distinct point degrees, 17f+13≤16n.",
+      "difficulty": "intermediate",
+      "mission": "erdos-gyarfas-point-degree-spectrum",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-gyarfas-point-degree-spectrum/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-gyarfas-point-degree-spectrum/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/ErdosGyarfasSpectrumTheorems.lean",
+      "catalogue": [
+        "erdos-gyarfas-point-degree-spectrum"
       ]
     },
     {
@@ -404,6 +433,20 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/fractional-general-position-square-grids/AUDIT.md",
       "catalogue": [
         "fractional-general-position-square-grids"
+      ]
+    },
+    {
+      "id": "gajser-mohar-polynomial-normal-cover",
+      "title": "Gajser–Mohar’s optimal polynomial degree for normal graph covers",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/1601.01129#page=15",
+      "scope": "For all positive c,s, any graph admitting a normal cover with clique size at most c and independent-set size at most s has at most ∑ᶜᵢ₌₁sⁱ vertices. If s≥c+1 and b=⌊(s−1)/c⌋+1, a graph with such a cover has at least ∑ᶜᵢ₌₁bⁱ vertices.",
+      "difficulty": "intermediate",
+      "mission": "gajser-mohar-polynomial-normal-cover",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/gajser-mohar-polynomial-normal-cover/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/gajser-mohar-polynomial-normal-cover/REVIEW.md",
+      "catalogue": [
+        "gajser-mohar-polynomial-normal-cover"
       ]
     },
     {
@@ -765,6 +808,36 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/shumyatsky-conjugate-prime-spectrum/FORMALIZATION.md",
       "catalogue": [
         "shumyatsky-conjugate-prime-spectrum"
+      ]
+    },
+    {
+      "id": "sonntag-teichert",
+      "title": "Sonntag–Teichert connectivity of minimal dominating sets in tournaments",
+      "status": "lean_complete",
+      "source": "https://doi.org/10.7494/OpMath.2010.30.2.179",
+      "scope": "In every finite tournament, any two vertices that each lie in an inclusion-minimal dominating set are connected by a sequence of vertices with consecutive entries in a common inclusion-minimal dominating set.",
+      "difficulty": "intermediate",
+      "mission": "sonntag-teichert",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/sonntag-teichert/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/sonntag-teichert/NOVELTY.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/SonntagTeichert.lean",
+      "catalogue": [
+        "sonntag-teichert"
+      ]
+    },
+    {
+      "id": "steiner-triple-system-sail",
+      "title": "Monochromatic sails in all two-colored Steiner triple systems",
+      "status": "lean_complete",
+      "source": "https://users.renyi.hu/~gyarfas/Cikkek/182_jcd1.pdf",
+      "scope": "Let n>1 and let L be the number of monochromatic sails in any two-coloring of the blocks of a Steiner triple system of order n. Then (294n−288)L≥n(n−1)[n(n−3)−81(n−1)].",
+      "difficulty": "intermediate",
+      "mission": "steiner-triple-system-sail",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steiner-triple-system-sail/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steiner-triple-system-sail/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/SteinerSailTheorems.lean",
+      "catalogue": [
+        "steiner-triple-system-sail"
       ]
     },
     {

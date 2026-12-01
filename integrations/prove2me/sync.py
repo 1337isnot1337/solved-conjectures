@@ -251,8 +251,11 @@ def check_missions(missions, environment, incremental=False, jobs=1):
         print(f"Checked {slug}", flush=True)
         return None
 
-    with ThreadPoolExecutor(max_workers=jobs) as workers:
+    workers = ThreadPoolExecutor(max_workers=jobs)
+    try:
         failures = [failure for failure in workers.map(check, pending) if failure]
+    finally:
+        workers.shutdown(cancel_futures=True)
     if failures:
         raise ValueError("Compatibility failures: " + ", ".join(failures))
 

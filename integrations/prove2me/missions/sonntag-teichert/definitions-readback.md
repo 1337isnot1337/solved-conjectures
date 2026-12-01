@@ -1,0 +1,7 @@
+For any natural number n and any binary relation A on the vertices numbered 0 through n − 1, the tournament predicate holds exactly when A has no loops and for each pair of distinct vertices x,y exactly one of A(x,y) and A(y,x) holds. Both conditions are vacuous for the empty vertex set at n = 0.
+
+For any natural number n, binary relation A on the vertices numbered 0 through n − 1, and subset S of those vertices, S is dominating if and only if every vertex x outside S has an incoming arc A(y,x) from some vertex y in S. This holds vacuously for the full vertex set, including the empty vertex set at n = 0.
+
+For any natural number n, binary relation A on the vertices numbered 0 through n − 1, and subset S of those vertices, S is inclusion-minimal dominating if every vertex outside S has an incoming arc from a vertex in S and every proper subset T of S fails the same domination condition. At n = 0 the empty set satisfies both requirements.
+
+For any natural number n, binary relation A on the vertices numbered 0 through n − 1, and vertices x,y in that range, x and y co-occur if and only if some set S contains both and is inclusion-minimal dominating. This means each vertex outside S has an incoming arc from a vertex in S and every proper subset of S fails to dominate. The two vertices may coincide, in which case the condition requires that the common vertex belong to some inclusion-minimal dominating set.

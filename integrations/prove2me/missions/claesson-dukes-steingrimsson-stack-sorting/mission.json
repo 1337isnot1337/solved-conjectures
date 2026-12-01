@@ -1,0 +1,43 @@
+{
+  "name": "Claesson–Dukes–Steingrímsson’s exact count of near-maximal stack-sorting passes",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeStackSortingPassCount.count_at_most_n_minus_five",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeStackSortingPassCount",
+      "title": "Claesson–Dukes–Steingrímsson’s exact count of near-maximal stack-sorting passes — definitions",
+      "file": "Definitions/Def_Prove2MeStackSortingPassCount.lean",
+      "natural_language_statement": "A new entry pops smaller entries from the top until it can be pushed. Remaining entries are popped at the end. The map fixes the increasing list, so being sorted after the stated number of passes is equivalent to being sorted by then.",
+      "source": "Claesson, Dukes and Steingrímsson, Permutations sortable by n−4 passes through a stack, Conjecture 2.4, https://arxiv.org/abs/0812.0143v2",
+      "tags": [
+        "permutation-patterns",
+        "enumeration",
+        "stack-sorting"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "40f64717160812f169e677dcd8a742eab0d8321193bf05f420e99a81c4a52af1"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeStackSortingPassCount.count_at_most_n_minus_five",
+      "title": "Exact formula at every order n≥8",
+      "file": "missions/claesson-dukes-steingrimsson-stack-sorting/goal.lean",
+      "natural_language_statement": "For every n≥8, sixty times the number of permutations sorted within n−5 West stack passes is (n−5)! times 60n⁵−600n⁴+506n³+11241n²−38369n+34236. [Original source](https://arxiv.org/abs/0812.0143v2) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/claesson-dukes-steingrimsson-stack-sorting/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/claesson-dukes-steingrimsson-stack-sorting/AUDIT.md)",
+      "source": "Claesson, Dukes and Steingrímsson, Permutations sortable by n−4 passes through a stack, Conjecture 2.4, https://arxiv.org/abs/0812.0143v2",
+      "tags": [
+        "permutation-patterns",
+        "enumeration",
+        "stack-sorting"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "ce6a7ab2963c61b5498c608111addb03ffcb3585dfdf1942a8a02bf12c9539b8"
+    }
+  ]
+}

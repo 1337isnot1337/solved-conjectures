@@ -18,12 +18,14 @@ def compile_lean(build, env, file, *args, capture_output=False):
 
 
 def build_original_module(build, env, name):
-    destination = build / "Conjectures" / f"{name}.lean"
+    module = Path(*name.split(".")).with_suffix(".lean")
+    destination = build / "Conjectures" / module
     compiled = destination.with_suffix(".olean")
     if compiled.exists():
         return
-    source = (ROOT.parents[1] / "lean" / "Conjectures" / destination.name).read_text(encoding="utf-8")
-    for dependency in re.findall(r"^import Conjectures\.(\w+)$", source, re.MULTILINE):
+    source = (ROOT.parents[1] / "lean" / "Conjectures" / module).read_text(encoding="utf-8")
+    for dependency in re.findall(r"^(?:public )?import Conjectures\.(\w+(?:\.\w+)*)$",
+                                 source, re.MULTILINE):
         build_original_module(build, env, dependency)
     # Syntax and import names on the pinned compatibility toolchain.
     source = source.replace("import Mathlib.Basic.Real.Basic", "import Mathlib.Data.Real.Basic")
@@ -51,6 +53,7 @@ def build_original_module(build, env, name):
         compile_lean(build, env, helper, "-DwarningAsError=true", "-o", str(helper.with_suffix(".olean")))
         source = source.replace("import Mathlib.LinearAlgebra.Matrix.Determinant.TotallyNonneg",
                                 "import Compat.MatrixTotallyNonneg")
+    destination.parent.mkdir(parents=True, exist_ok=True)
     destination.write_text(source, encoding="utf-8")
     print(f"Replaying {name}", flush=True)
     compile_lean(build, env, destination, "-DwarningAsError=true", "-o", str(compiled))

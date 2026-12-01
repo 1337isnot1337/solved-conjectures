@@ -1,0 +1,43 @@
+{
+  "name": "Gajser–Mohar’s optimal polynomial degree for normal graph covers",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeNormalGraphCoverOrder.sharp_polynomial_degree",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeNormalGraphCoverOrder",
+      "title": "Gajser–Mohar’s optimal polynomial degree for normal graph covers — definitions",
+      "file": "Definitions/Def_Prove2MeNormalGraphCoverOrder.lean",
+      "natural_language_statement": "Both families cover every vertex, with the respective size bounds, and every clique meets every stable set. The lower-bound base uses natural quotient, implementing the floor.",
+      "source": "Gajser and Mohar, Minimal Normal Graph Covers, concluding question in §4, https://arxiv.org/pdf/1601.01129#page=15",
+      "tags": [
+        "graph-covers",
+        "cliques",
+        "independent-sets"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "adbc44a579892c344170c93fcda58d8418fa5f0e6d704ce28e20ead8371ef149"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeNormalGraphCoverOrder.sharp_polynomial_degree",
+      "title": "Order upper bound and matching growth degree",
+      "file": "missions/gajser-mohar-polynomial-normal-cover/goal.lean",
+      "natural_language_statement": "For all positive c,s, any graph admitting a normal cover with clique size at most c and independent-set size at most s has at most ∑ᶜᵢ₌₁sⁱ vertices. If s≥c+1 and b=⌊(s−1)/c⌋+1, a graph with such a cover has at least ∑ᶜᵢ₌₁bⁱ vertices. [Original source](https://arxiv.org/pdf/1601.01129#page=15) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/gajser-mohar-polynomial-normal-cover/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/gajser-mohar-polynomial-normal-cover/REVIEW.md)",
+      "source": "Gajser and Mohar, Minimal Normal Graph Covers, concluding question in §4, https://arxiv.org/pdf/1601.01129#page=15",
+      "tags": [
+        "graph-covers",
+        "cliques",
+        "independent-sets"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "0d453beb09399c770621790ac830ab329f9bf7fe5407b58b459b36be321d803d"
+    }
+  ]
+}
