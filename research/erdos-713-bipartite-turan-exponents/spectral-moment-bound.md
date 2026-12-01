@@ -9,6 +9,8 @@
 
 The [previous moment bound](mixed-codegrees.md) gave $\sqrt{11/40}=0.5244044\ldots$. The new ingredient is that a paired graph near equality in either same-side codegree count has concentrated degrees on that side. This limits the negative covariance that would otherwise improve the mixed count.
 
+The [linear deficit bound](linear-codegree-stability.md) strengthens the covariance estimate below and gives a further improvement to $0.524311$.
+
 ## Spectral bounds for both degree covariances
 
 Apply the [paired-vertex reduction](paired-vertices.md) at cost $O(n)$ and use its parts $A$ of physical paired vertices and $B$ of singleton vertices. Put $p=|A|/n$ and $r=|B|/n$. The [degree moments](mixed-codegrees.md#three-moment-bounds) give $\sum_z d(z)^2=O(n^2)$. Delete edges incident to vertices of degree above $n^{3/4}$, costing $O(n^{5/4})$ edges and preserving the paired condition.
