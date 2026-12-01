@@ -78,3 +78,31 @@ Such blocks can be formed by distinct cyclic shifts. Give type one capacity $z_v
 To remove four-cycles while preserving degrees and capacities, give each base edge its own unit vector in $\mathbb F_2^{E(B)}$. Replace every vertex $v$ by vertices $(v,g)$ indexed by that group, and replace a base edge $uv$ by the matching from $(u,g)$ to $(v,g+e_{uv})$. The lift preserves each neighborhood's type counts. A simple four-cycle in the lift would project to a closed nonbacktracking four-step walk in the simple base graph. That walk would be a simple four-cycle and have four distinct edge labels, whose sum is nonzero, contradicting closure in the lift. All counts scale by the same number.
 
 This counterexample concerns the degree constraints. In a cube band the same missing edge must serve compatible forks with different apices, and the links record exactly this incidence. It remains to use that geometry to reach the width-three threshold or find a band whose excess can be copied to the whole cube.
+
+## A middle layer with interchangeable directions
+
+The link cover formula gives a stronger bound when only the middle layer has a block model. Partition the $n$ directions into $b$ nonempty blocks. For direction $i$ in block $C$, allow an arbitrary middle-edge selector depending on all bits outside $C$ and the count of ones in $`C\setminus\{i\}`$. It can vary by direction. Make no assumption on the two outer layers. If the actual middle graph differs from this model on a fraction $\delta$ of its ambient edges, then
+
+```math
+r_-+t+r_+\ \le\ 2-t+O_\eta\left(\sqrt{b/n}+\sqrt\delta\right)
+```
+
+when the middle rank $k$ satisfies $k/n\in[\eta,1-\eta]$ for fixed $\eta>0$. Thus a vanishing fraction of discrepant edges and a sublinear number of blocks force density sum at most $2-t+o(1)$, even with arbitrary optimized repairs outside the middle layer.
+
+At a lower boundary vertex $P$ of weight $k-1$, take a block $C$ and consider the free directions in that block. For each such direction $i$, evaluate its middle selector at the outside bits of $P$ and the within-block count required at middle rank $k$. Treat an infeasible count as rejection. Write $A(P,C)$ for the approved directions. If $i,j\in A(P,C)$ are distinct, the model middle edges from $P+i$ in direction $j$ and from $P+j$ in direction $i$ are both present. Indeed the two bottom profiles have the same outside bits and the relevant within-block counts. Thus $A(P,C)$ is a clique in the model link at $P$.
+
+The fraction of all lower ambient edges approved by these sets differs from the middle model density $t_M$ by at most $O_\eta(\sqrt{b/n})$. For a fixed direction in a block of size $m$, approval depends only on the outside bits at the rank in question. The two outside-bit distributions of a uniform edge in that direction, at ranks $k-1$ and $k$, differ in total variation by $O_\eta(m^{-1/2})$ by the [parallel-slice weight calculation](polynomials-on-adjacent-ranks.md#comparing-the-parallel-slice-weights). The direction distribution is uniform at both ranks. Averaging the errors over the blocks gives $O_\eta(n^{-1}\sum_C\sqrt{|C|})$ and hence the stated bound.
+
+Let $u(P,C)$ count edges at $P$ that are both approved and actually retained in the lower rank. Any pair among these $u(P,C)$ directions forces at least one of its two model middle edges to be missing in the actual graph. If $d(P,C)$ counts the pairs in the whole model clique that have such a missing edge, then $\binom{u(P,C)}2\le d(P,C)$. For a fixed missing middle edge in a block of size $m$, its lower forks in that same block can use at most $m$ distinct choices for the extra coordinate removed from its lower endpoint. Thus, writing $D_C$ for the number of missing model edges in directions of block $C$,
+
+```math
+\sum_P d(P,C)\le |C|D_C .
+```
+
+Put $N_-=\binom{n}{k-1}$ and $D=\sum_C D_C$. Cauchy–Schwarz and $u(P,C)\le1+\sqrt{2d(P,C)}$ give
+
+```math
+\sum_{P,C}u(P,C)\le bN_-+\sqrt{2N_-n D}.
+```
+
+Divide by the lower ambient edge count $(n-k+1)N_-$. The resulting error is $O_\eta(b/n+\sqrt\delta)$ since the middle and lower ambient edge counts are comparable in this range. Hence the lower missing fraction is at least $t_M-O_\eta(\sqrt{b/n}+\sqrt\delta)$. Reflecting all cube bits preserves the model class and gives the same bound on the upper missing fraction. Finally $|t-t_M|\le\delta$, giving the claimed inequality.

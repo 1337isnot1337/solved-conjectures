@@ -32,5 +32,6 @@ Let $Q_n$ be the graph on $`\{0,1\}^n`$ with edges between bit strings differing
 - [Rank-dependent polynomial selectors on adjacent layers](polynomials-on-adjacent-ranks.md)
 - [A rational upper certificate for three edge ranks](three-rank-edge-moments.md)
 - [Larger face marginals alone cannot close the three-rank bound](fixed-marginals-three-ranks.md)
+- [Fixed rooted-face moment matrices leave a three-rank gap](fixed-rooted-moments-three-ranks.md)
 
 The current bounds exclude several families of lifts, including bit-ordered selectors that approximately use a linear state space with at most a linear number of states. The three-layer construction gives a fixed density excess only within its band. The nearest-center construction works across the whole cube, but independent random centers with exactly-two-tie modifications have capacity below one half. The full conjecture remains open. The next construction question is whether correlated center sets or larger ties can avoid that deficit.
