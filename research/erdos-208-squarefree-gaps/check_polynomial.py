@@ -1,7 +1,7 @@
 """Check the cubic divisibility and the variable square construction exactly."""
 
 from fractions import Fraction
-from math import lcm, prod
+from math import factorial, gcd, lcm, prod
 from random import Random
 
 
@@ -93,8 +93,56 @@ def check_prescribed_constant(primes, offsets):
     return checked
 
 
+def check_rational_interpolation():
+    rng = Random(1204)
+    gcd_checks = prime_checks = 0
+    for size in range(2, 17):
+        for t in (*range(-65, 0), *range(size, size + 65)):
+            factors = [t - i for i in range(size)]
+            u = prod(factors)
+            reciprocal = sum(Fraction(1, factor) for factor in factors)
+            derivative_u = u * reciprocal
+            assert derivative_u.denominator == 1
+            assert factorial(size) * lcm(*range(1, size + 1)) % gcd(u, int(derivative_u)) == 0
+            gcd_checks += 1
+
+            coeffs = [rng.randint(-size, size) for _ in range(size)]
+            binomials = [Fraction(prod(factors[:j]), factorial(j)) for j in range(size)]
+            value = sum(c * b for c, b in zip(coeffs, binomials))
+            derivative = sum(
+                coeffs[j] * binomials[j] * sum(Fraction(1, f) for f in factors[:j])
+                for j in range(1, size)
+            )
+            assert value.denominator == 1
+            assert lcm(*range(1, size)) % derivative.denominator == 0
+            correction = derivative / reciprocal
+            rational_value = value - correction
+            for prime in (3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37):
+                if prime <= size or u % prime:
+                    continue
+                i = t % prime
+                assert 0 <= i < size
+                critical_value = sum(
+                    coeffs[j] * Fraction(prod(range(i-j+1, i+1)), factorial(j))
+                    for j in range(i + 1)
+                )
+                difference = rational_value - critical_value
+                assert difference.denominator % prime
+                assert difference.numerator % prime**(2 * valuation(t-i, prime)) == 0
+                assert correction.denominator % prime and correction.numerator % prime == 0
+                # Clear the remaining denominator to obtain an integral output.
+                scale = correction.denominator
+                integral_value = scale * rational_value
+                assert integral_value.denominator == 1
+                assert (integral_value - scale * critical_value) % prime**2 == 0
+                prime_checks += 1
+    assert prime_checks > 0
+    print(f"{gcd_checks:,} rational interpolation checks and {prime_checks:,} prime witnesses passed")
+
+
 def main():
     check_cubic_divisibility()
+    check_rational_interpolation()
     congruences = 0
     for size in range(2, 10):
         offsets = [2*i - (i % 3) for i in range(size)]

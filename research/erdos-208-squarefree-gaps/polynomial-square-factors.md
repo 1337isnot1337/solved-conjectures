@@ -80,3 +80,39 @@ preserves the congruences and makes the constant term $n$. Conversely, evaluatin
 Consequently, rational critical interpolation at these variable factors already accommodates every single CRT representative, and the extra freedom in the polynomial does not locate an early one. Higher-degree square factors and the unrestricted squarefree-gap conjecture remain open.
 
 The [diagnostic](check_polynomial.py) checks the cubic valuation identity, square divisors and prescribed constant term with exact rational and integer arithmetic.
+
+## Rational interpolation on a consecutive grid
+
+Rational functions allow many rational critical points with prescribed integer critical values without the polynomial leading coefficient obstruction. A natural way to construct one is to prescribe integer values on $0,\ldots,m-1$, let $V$ be the polynomial of degree at most $m-1$ interpolating those values, and set
+
+```math
+U(x)=\prod_{i=0}^{m-1}(x-i),\qquad R(x)=V(x)-\frac{U(x)}{U'(x)}V'(x).
+```
+
+The rational function $R$ has $R(i)=V(i)$ and $R'(i)=0$, since $U/U'$ vanishes and has derivative one at $i$. For an integer $t$ outside the grid, take any distinct primes $p>m$ each dividing some $t-i$, and write $P$ for their product. If $R(t)$ is an integer, each such $p$ gives $p^{2v_p(t-i)}\mid R(t)-V(i)$, and
+
+```math
+P\mid V(t)-R(t).
+```
+
+For the square divisibility, $V$ is integer-valued by the Newton binomial expansion, with coefficient denominators dividing $(m-1)!$. The prime $p$ divides exactly one $t-i$, so $U'(t)$ is a unit modulo $p$. The numerator of $R(x)-V(i)$ has a double root at $i$ and has $p$-integral coefficients. Evaluation proves the divisibility. For the second assertion write $g=\gcd(U(t),U'(t))$. The reduced numerator of $U(t)/U'(t)$ is divisible by $P$. Multiplying by $V'(t)$ cannot cancel these primes, since the derivative's denominator is prime to $P$. The resulting difference is an integer. In particular, if $|R(t)|+|V(t)|<P$, then $R(t)=V(t)$ and $V'(t)=0$. A nonzero rational correction cannot produce a small integer output in this size range.
+
+There is also a restriction on the input when the rational correction is nonzero. Suppose $m\asymp H$, $|V(i)|\le H$ on the grid, and $D=\deg V\le(1-\eta)m$ for some fixed $\eta>0$. Then every integral value $R(t)$ off the grid with $V'(t)\ne0$ has $|t|=O_\eta(m)$. To prove this, put $g=\gcd(U(t),U'(t))$. For each prime $p$, at most one $t-i$ has valuation exceeding $\log m/\log p$. If the greatest valuation among the factors is unique, the corresponding term of $U'(t)=\sum_i\prod_{j\ne i}(t-j)$ has strictly smaller valuation than all the others, so that greatest valuation is removed from the gcd. If it is tied, every valuation is at most $\log m/\log p$. Thus
+
+```math
+\log g\le\sum_{p^j\le m}\log p\,\#\{0\le i\lt m:p^j\mid t-i\}\le \log(m!)+O(m).
+```
+
+The bound $`\#\{i\}\le\lfloor m/p^j\rfloor+1`$ in fact gives $g\mid m!\mathop{\mathrm{lcm}}(1,\ldots,m)$, and the Chebyshev bound over prime powers gives the logarithmic estimate. Reflect the grid if necessary and take $t\ge2m$, since smaller absolute inputs already satisfy the bound. The terms of $U'(t)$ have the same sign and $|U'(t)|\ge m(t/2)^{m-1}$. The denominator of $V'(t)$ divides $Q_D=\mathop{\mathrm{lcm}}(1,\ldots,D)$. Indeed, differentiate the polynomial identity for the coefficient of $z^j$ in $(1+z)^x$, giving the coefficient of $(1+z)^x\log(1+z)$ for the derivative of $\binom{x}{j}$. At integer $t$ each shifted binomial coefficient is integral.
+
+The Newton coefficients of $V$ satisfy $|\Delta^j V(0)|\le 2^j H$. For $t\ge2m$, the derivative of $\binom{t}{j}$ is at most $j\binom{t}{j}/(t-m)$. Summing the Newton terms and using $Q_D=\exp(O(D))$ gives $|Q_D V'(t)|\le H\exp(O(m)) D t^{D-1}/D!$. Since $V(t)-R(t)$ is integral, the reduced denominator $U'(t)/g$ divides $Q_D V'(t)$, a nonzero integer. Therefore
+
+```math
+t^{m-D}\le \exp(O(m))\frac{m!}{D!}\le\exp(O(m))m^{m-D},
+```
+
+which proves $t=O_\eta(m)$. The primes above $m$ among the divisors of the $t-i$ are then at most $O_\eta(m/\log m)$ in number. In particular, the direct construction $V(x)=-x$ cannot furnish a positive proportion of the needed distinct large primes by this mechanism. The cases of a stationary interpolating polynomial or a degree approaching $m$ remain outside this bound.
+
+If $D\le(m-1)/3$, the bounded integer data on the grid force $D\le1$ for large $H$. For a nonconstant $V$, let $s=\lfloor(m-1)/D\rfloor$. The highest finite difference of step $s$ equals $s^D\Delta_1^D V(0)$, a nonzero integer multiple of $s^D$. Its absolute value is at most $2^DH$ since all the inputs are on the grid. With $s\ge3$, this first gives $D=O(\log H)$, then $s\gg H/\log H$. Now $(s/2)^D\le H$ precludes $D\ge2$. Thus a stationary point in this degree range is possible only for a constant interpolant, which supplies a single critical value.
+
+The same [diagnostic](check_polynomial.py) checks the exact gcd divisor bound, derivative denominator, and prime-square witnesses for this rational construction.
