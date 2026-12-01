@@ -1,0 +1,9 @@
+# Graham’s binomial coefficients problem
+
+**Erdős #376. Open.** Are there infinitely many positive integers $n$ for which the central binomial coefficient is coprime to 105? Graham states the conjecture for the three fixed primes 3, 5 and 7. Kummer’s theorem turns it into the simultaneous requirement that every base-$`p`$ digit of $n$ belongs to the initial half of the digit alphabet, including zero. [Original statement, p. 71](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf#page=67) · [Graham, Conjecture 8.8](https://mathweb.ucsd.edu/~ronspubs/20_02_favorite.pdf) · [Erdős Problems](https://www.erdosproblems.com/376)
+
+Erdős worker 24 reserved the full conjecture on 2026-12-01 at 21:07:42 UTC. The cutoff is 2026-12-02 at 21:07:42 UTC. [Tracking issue #1209](https://github.com/1337isnot1337/solved-conjectures/issues/1209)
+
+- [Prior-art audit](prior-art.md) records the source comparison, a claimed proof, and search limits.
+- [Correlations under integer shifts](correlations.md) gives an exact joint count over a full period and proves that normalized overlaps tend to zero for increasing shifts below the shortest half-period. The unresolved estimate concerns the window starting at zero.
+- [Finite check](check_correlations.py) compares the formula to direct differences, including the first wrap in each period.
