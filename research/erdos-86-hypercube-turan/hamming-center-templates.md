@@ -61,3 +61,52 @@ A physical square is counted by at most $O(n^{d-1})$ records. In fact, its odd c
 It follows that there are $\Omega(n^3|\mathcal C|)=\Omega(n^2 2^{n-1})$ distinct full squares. Every edge belongs to at most $n-1$ squares, so deleting a positive fraction of cube edges is necessary. This also rules out a positive-density square-free graph whose codeword relations are approximable by a fixed template list with vanishing average edit fraction.
 
 The unrestricted problem imposes no template bound. For an arbitrary assignment, the grid inequality still limits the fraction of codewords simultaneously containing a prescribed rectangle. A remaining problem is to relate these restrictions, across different grids and codeword shifts, to the average directed density.
+
+## Rules that read a bounded number of bits per pair
+
+The half-density bound holds for a larger class. Fix integers $b,r$. For each ordered pair $(i,j)$ of distinct labels, give a list of $r$ Boolean rules. Each rule reads at most $b$ bits of the codeword $c$, with the queried coordinates allowed to change with the pair and the rule. Choose the list index $`\lambda(c)\in\{1,\ldots,r\}`$ arbitrarily at each codeword. All the data may change with $n$. A rule with a bounded-depth decision tree also fits, by querying the union of the labels at its internal nodes.
+
+**If an assignment of this form has density at least $1/2+\epsilon$, then for all sufficiently large $n$ it contains $\Omega(n^2 2^{n-1})$ full squares.** The constant depends on $\epsilon,b,r$. Thus any square-free assignment approximable by these rules with vanishing average edge discrepancy has limiting upper density at most $1/2$. The bound is attained asymptotically within this class by allowing $(i,j)$ exactly when $c_j=1$. In the square constraint, the column bits $j,l$ are complemented between the two centers.
+
+### Conditioning on commonly queried bits
+
+Include $i$ and $j$ in each pair's query set, increasing $b$ by at most two. For a small constant $\mu>0$, let $P$ be the labels queried in more than $\mu n^2$ entries of the list over all pairs and indices. There are at most $rb/\mu$ such labels. Condition on the string $g=c|_P$ and discard pairs with either label in $P$, losing at most $2|P|/n$ in density.
+
+The dual of $\mathcal C$ consists of the evaluation vectors of the affine linear functions on $G$. Every nonzero such vector has weight at least $n/2$. Hence the bits on any set of fewer than $n/2$ coordinates are independent uniform bits under a uniform codeword. Indeed, a proper image of the coordinate projection would have a nonzero linear annihilator supported on those coordinates. The same independence holds on any fixed bounded set disjoint from $P$ after conditioning on $g$, for sufficiently large $n$.
+
+For each rule index $\lambda$ and each $g$, let $F_{\lambda,g}(c)$ be its retained-pair count after the discards, normalized by $n^2$. Write $m_{\lambda,g}$ for its conditional mean. Two terms in the count are conditionally independent when they share no query labels outside $P$. At most $b\mu n^4$ pairs of terms share such a label, by summing squared incidences over the remaining labels. Thus $\mathop{\mathrm{Var}}(F_{\lambda,g}\mid g)\le b\mu$ uniformly. If $\alpha_{\lambda,g}=\Pr(\lambda(c)=\lambda\mid g)$, Cauchy–Schwarz gives
+
+```math
+\left|\mathbb E[F_{\lambda(c),g}(c)\mid g]-\sum_{\lambda=1}^r\alpha_{\lambda,g}m_{\lambda,g}\right|\le r\sqrt{b\mu}.
+```
+
+Choose $\mu$ small enough that the discards and this error cost at most $\epsilon/2$ in total for large $n$. Averaging over $g$ gives a mean of at least $1/2+\epsilon/2$ for the mixture of conditional means. A proportion at least $\epsilon/4$ of the strings $g$ have mixture at least $1/2+\epsilon/4$, since all the means lie in $[0,1]$. For each of these strings some index has $\alpha_{\lambda,g}\ge\epsilon/(8r)$ and $m_{\lambda,g}\ge1/2+\epsilon/8$. To see this, discard the positive excess contributions from indices of smaller mass, losing at most $\epsilon/16$, and compare the remaining excess to the largest individual excess.
+
+### A dense relation with one accepting row
+
+Fix one of these $g,\lambda$. Read the rule for each remaining pair of labels as a Boolean table on $c_i,c_j$ and the extra queried bits outside $P$. Its conditional mean is its acceptance probability under independent uniform bits. A proportion bounded below in terms of $\epsilon$ of the ordered pairs therefore have tables accepting more than half of their inputs.
+
+Color the labels outside $P$ independently with a set of $b+2$ colors. Reserve one color for row labels, one for column labels, and the remaining colors for extra queries. A fixed pair with a table accepting more than half survives with probability bounded below in terms of $b$ if we require $i,j$ to have their respective colors and the extra query labels to have distinct extra colors. Thus some coloring retains a positive fraction of these pairs. Order the extra arguments by color. There are finitely many possible color lists and Boolean tables, so some color list and table $T$ occur on a positive fraction of the pairs, bounded below in terms of $b,\epsilon$. In $T$ fix the extra bits by their colors so the resulting two-bit table accepts at least three inputs. Fix a value $s$ of the row bit for which it accepts both values of the column bit.
+
+### Forcing a square across the codeword class
+
+Choose a fixed grid size $K=2^d$ sufficiently large in terms of $\epsilon,r$. The additive grid count gives a family $\mathcal G$ of $\Omega(n^{d+2})$ grids inside the relation with the chosen color list and table. For a grid $G_0\in\mathcal G$ let $J_{G_0}$ be the event that every extra bit queried on its $K^2$ pairs has its prescribed value. These requirements are consistent, since each bit always has the same color. No extra bit belongs to a row or column of the grid. In particular, $J_{G_0}$ is preserved by the translations $z_a$. Its conditional probability $p_{G_0}$ given $g$ is at least $\tau=2^{-bK^2}$.
+
+A single grid's event may be poorly represented in the codeword class $`U=\{c:\lambda(c)=\lambda\}`$. To average over the grids, put
+
+```math
+Z(c)=\mathbb E_{G_0\in\mathcal G}\frac{\mathbf 1_{J_{G_0}}(c)}{p_{G_0}}.
+```
+
+Conditionally on $g$, this has mean one and variance $O_{b,K,\epsilon}(\mu)$. Here are the details of the variance bound. A prescribed row and column label pair occurs in $O(n^d)$ grids, since specifying its direction space already determines both cosets. Each extra bit outside $P$ is queried on at most $\mu n^2$ pairs for this rule index. Hence the probability that a uniform grid in $\mathcal G$ queries that bit is $O_{b,K,\epsilon}(\mu)$. The extra query sets of two independent grids therefore intersect with probability $O_{b,K,\epsilon}(\mu)$, by a union bound over at most $bK^2$ labels of the first grid. In the other cases, the two normalized indicators are conditionally independent, since their disjoint query sets have bounded size. In all cases their covariance is bounded in absolute value by $\tau^{-2}$. This proves the variance bound.
+
+Now choose a uniform grid and then a uniform $v$ in the codeword class given $g,J_{G_0}$. Write $X(v)$ for the number of indices $a\in W$ for which $c=v+z_a$ has $\lambda(c)=\lambda$ and $c_{x+a}=s$. Write $Y(c)$ for the number of indices $a$ with $c_{x+a}=s$. For the fixed grid and conditioning, the shifts preserve the distribution. Therefore the mean of $X$ equals that of $\mathbf 1_U Y$. The row bits have mean $1/2$ and are pairwise independent under this conditioning, since the extra query set excludes the grid's rows. Thus $Y$ has mean $K/2$ and variance $K/4$. Averaging over the grids gives
+
+```math
+\mathbb E[X]\ge \frac K2\,\mathbb E[\mathbf 1_U Z\mid g]-\frac{\sqrt K}{2}
+\ge \frac K2\bigl(\alpha_{\lambda,g}-\sqrt{\mathop{\mathrm{Var}}(Z\mid g)}\bigr)-\frac{\sqrt K}{2}.
+```
+
+Take $K$ large enough that the final bound is at least $2$ if the standard deviation is at most half of $\epsilon/(8r)$. The choice of $\mu$ can enforce this after $K$ is fixed, because the positive lower bound for the size of $\mathcal G$ depends only on $b,K,\epsilon$. Any two counted indices $a,b$ yield a full square. Indeed, the four relevant pairs read their prescribed extra bits in the two centers, and each of the two row bits is $s$, so all four pairs are accepted regardless of the column bits.
+
+Jensen gives $\mathbb E\binom X2\ge1$ under the joint grid and conditional-codeword draw. Since $p_{G_0}\ge\tau$ on every grid, this yields $`\Omega(n^{d+2}|\{c\in\mathcal C:c|_P=g\}|)`$ square records before conditioning on the grid events. Summing over the good strings, whose classes together contain a positive fraction of all codewords, gives $\Omega(n^{d+2}|\mathcal C|)$ records. Each square fixes its centers and hence the string $g$. The earlier multiplicity bound $O(n^{d-1})$ per square still applies. This proves the stated number of full squares. Each edge destroys at most $n-1$ of them.
