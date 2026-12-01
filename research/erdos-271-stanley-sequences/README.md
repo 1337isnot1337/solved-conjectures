@@ -30,3 +30,5 @@ or that $`a_j=\Theta(j^2/\log j)`$. [Erdős #271](https://www.erdosproblems.com/
 [All exact block products](all-blocks.md) characterizes which low digit sets and high index sets can generate a Stanley sequence, even below the seed threshold. Both growth alternatives transfer precisely from the high sequence.
 
 [Changing digit rules](prefix-automata.md) gives a state-by-state test even when the permitted tail digits never become stationary. It excludes every two-state, two-branch base-four tail, at any leading cutoff.
+
+[Ternary states](ternary-states.md) proves that a strongly connected tail using two consecutive digits at each state must repeat a fixed schedule of digit pairs. The proof handles arbitrarily many states.
