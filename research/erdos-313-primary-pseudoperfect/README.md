@@ -41,3 +41,5 @@ For arbitrary bounded gap schedules and fixed initial numerator, each further su
 For solutions on arbitrary prime supports, cutting off unusually many prime factors improves the global and long-interval upper counts. The tail estimate costs only the square root of the interval length times an arbitrary negative power of its ambient logarithm. [Full-support counting proof and range](full-support-count.md)
 
 A variable-width construction extends any positive-deficit squarefree prefix to an infinite nested sequence with power-small reciprocal error and exactly one exceptional prime factor. Starting from an even prefix, the residual can simultaneously tend to one modulo every fixed integer. [Construction, exponents and exact final-prime gap](one-exception.md)
+
+There is even an infinite set of primes whose reciprocals sum to one and whose local products eventually satisfy the required congruence at every single prime, although none of its finite subsets is a solution. The set can be confined to any reduced arithmetic progression. [Construction and the initial-segment criterion](infinite-support.md)
