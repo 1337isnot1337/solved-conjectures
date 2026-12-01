@@ -1,0 +1,29 @@
+# Hajós joins and the loss from identifying independent vertices
+
+**Structural result for Erdős 761.** Write $\delta(G)$ for the largest dichromatic number of an orientation of a finite simple graph. Let $G_1,G_2$ be disjoint graphs with designated edges $e_i=x_i y_i$. The ordinary Hajós join $H$ deletes these two edges, identifies $x_1$ and $x_2$ to a single vertex $x$, and adds the edge $y_1y_2$. Then
+```math
+\delta(H)=\max\big\{\delta(G_1-e_1),\ \delta(G_2-e_2),\ \min(\delta(G_1),\delta(G_2))\big\}.
+```
+In particular, starting with copies of $K_s$ and taking any number of Hajós joins gives exactly $\delta(K_s)$ throughout. The full undirected Hajós construction also allows identifications of nonadjacent vertices. Those operations can cause a loss at nearly every step of a sequence of $s$ independent-set identifications that keeps chromatic number exactly $s$.
+
+The path argument for the directed Hajós join is due to Bang-Jensen, Bellitto, Schweser and Stiebitz. Their directed construction allows opposite arcs. In the undirected conjecture the final graph must receive a single direction on every edge. [Directed Hajós joins, Theorem 2](https://doi.org/10.37236/8942)
+
+## Computing the maximum over orientations
+
+Both edge-deleted graphs embed into $H$. To prove the lower bound from the minimum, take an integer $q\ge1$ below both $\delta(G_i)$. Choose orientations of the two graphs with no $q$-dicolouring. Reversing all arcs of an operand if necessary, arrange the designated arcs as $y_1\to x_1$ and $x_2\to y_2$. Form the join and direct the new edge $y_1\to y_2$. In any putative $q$-dicolouring of the join, restoring $y_1\to x$ on the first side would create a monochromatic directed cycle, since that side with the restored arc admits no such colouring. Thus it contains a monochromatic path from $x$ to $y_1$. Similarly the second side contains a monochromatic path from $y_2$ to $x$. Both paths have the hue of $x$, so the new arc closes a monochromatic directed cycle. The lower bound by one when the minimum is one is automatic.
+
+For the upper bound, take $q$ equal to the right-hand side of the formula and orient $H$ arbitrarily. Reverse the whole orientation if necessary so the new arc goes from $y_1$ to $y_2$. At least one full operand has $\delta(G_i)\le q$. On that side restore its arc as $y_1\to x$ for the first operand or $x\to y_2$ for the second. Choose a $q$-dicolouring of this restored orientation. On the other side choose a $q$-dicolouring of its edge-deleted orientation. Permute the names of the colours to match at $x$. Any directed cycle meeting both sides must use the new arc, a path from $y_2$ to $x$ on the second side and a path from $x$ to $y_1$ on the first. A monochromatic such path on the restored side would already have formed a monochromatic cycle with its restored arc. Thus the two colourings give a $q$-dicolouring of $H$.
+
+## Nearly one colour lost per identification at fixed chromatic number
+
+Identifying one independent set $X$ to a single vertex can decrease $\delta$ by at most one. The quotient contains the subgraph outside $X$, and a single additional hue colours all of $X$ in every orientation of the original graph. When the vertices of $X$ have pairwise disjoint neighbourhoods the identification cannot decrease $\delta$ at all. Every orientation of the original graph descends to the quotient, and any acyclic colouring there lifts because the image of a directed cycle would be a nonempty closed directed walk.
+
+Fix $s\ge3$. There is a complete $s$-partite graph $P$ with all parts of size $N=O(s\log s)$ and $\delta(P)=s$. Here is a uniform construction that also works for the complete blow-up of any $s$-chromatic base graph. Take $k=\lceil32\log_2(2s)\rceil$ and $N=2sk$. Choose a bipartite tournament on two labelled $N$-sets in which, for any two $k$-subsets on opposite sides, an arc goes in each direction. Independent fair orientations fail with probability at most
+```math
+2\binom{N}{k}^2 2^{-k^2}\le 2(2es)^{2k}2^{-k^2}<1.
+```
+Use the same tournament between every pair of adjacent fibres, choosing which is its first side arbitrarily for each base edge. A putative $(s-1)$-dicolouring gives a most frequent hue on each fibre occurring at least $2k$ times. Adjacent fibres cannot have the same most frequent hue. In a topological order of that hue, the first fibre to contribute $k$ vertices has $k$ vertices from the other fibre later than them, with an arc from the later set to the earlier set. The most frequent hues would therefore properly colour the base with $s-1$ colours, which is impossible. The proper colouring of the base supplies the matching upper bound.
+
+Now identify the entire parts of $P$ one part at a time. The graphs in the sequence are all complete $s$-partite and hence $s$-chromatic. Each quotient is an induced subgraph of its predecessor, because all merged vertices have identical neighbourhoods. Consequently the maximum dichromatic number stays the same or drops by exactly one at each step. The last graph is $K_s$ and satisfies $\delta(K_s)=O(s/\log s)$. Indeed every $m$-vertex tournament contains a transitive subtournament on at least $\lfloor\log_2 m\rfloor+1$ vertices by repeatedly restricting to the larger neighbourhood of a vertex and adjoining that vertex at the appropriate end. Greedily remove such sets while at least $\sqrt{s}$ vertices remain, then colour the rest separately. Thus at least $s-O(s/\log s)$ of the $s$ identifications decrease $\delta$, despite constant ordinary chromatic number and identical neighbourhoods within each set being merged.
+
+This calculation establishes the orientation bound on the subclass built by joins alone. Its identification example begins at a complete multipartite graph and measures the possible loss of the identification operation. It does not assert that this starting graph arises from joins alone, or settle the combined construction in the full conjecture.
