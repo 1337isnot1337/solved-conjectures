@@ -74,6 +74,8 @@ A [simultaneous quadratic-residue sieve](central-collineations.md) rules out eve
 
 The [quadratic divisor sieve](prime-power-fixed-points.md) also handles fixed-point-free actions. At almost every order, every prime-power collineation of every plane fixes an odd number of points.
 
+A [field-representation obstruction](field-representations.md) rules out field or division-ring coordinates at a density-one set of sizes for each fixed deficit. It uses no symmetry of the design.
+
 ## Remaining question
 
 Does the set of orders of planes admitting these bounded intersections have bounded gaps for some fixed $K$? Prime-power orders supply such sets through conics, but have arbitrarily long gaps. The embedding theorem gives a conditional negative answer if all plane orders are prime powers. The equivalence above supplies neither an unconditional gap theorem nor planes of non-prime-power order.
