@@ -18,4 +18,6 @@ The full conjecture remains open. [The first checkpoint](coaxial-circles.md) pro
 
 [The cycle support analysis](cycle-supports.md) limits how many pins can witness a fixed support with different alternating vector sums. An exact spherical construction shows that every cycle at two prescribed pins can have equal alternating sums, even when almost every vertex sees nearly all distances.
 
+[The displacement direction argument](displacement-directions.md) gives at least $(1-o(1))n$ distances whenever the matrices formed by length-preserving displacement collisions span at most three dimensions. It also excludes fixed-deficit right prisms when that span has dimension four and shows that, when $D(P)=O(n)$, almost every edge length occurs in many directions.
+
 [Prior-art and claim check](prior-art.md).
