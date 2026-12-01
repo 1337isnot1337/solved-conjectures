@@ -21,3 +21,4 @@ Here $\mathrm{ex}(n;H)$ is the largest edge count of a simple $n$-vertex graph w
 - [Refinement obstruction](refinement-obstruction.md) rules out uniform edge-preserving refinements of growing mixed-chain-free graphs as a source of near-extremal constructions.
 - [Extremal support refinements](extremal-support-refinements.md) show that any bounded-fiber refinement of an asymptotically extremal quadrilateral-free support is capped at the existing lower coefficient.
 - [Signed quotients](signed-quotient.md) give the exact cycle restrictions on fully shared paired graphs and a penalty for split cross edges.
+- [Dense affine-bilinear constructions](affine-bilinear-templates.md) attain exactly the existing lower coefficient, even with separate coefficients and coordinate domains for finitely many vertex types.
