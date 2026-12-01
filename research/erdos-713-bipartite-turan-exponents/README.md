@@ -32,3 +32,4 @@ Here $\mathrm{ex}(n;H)$ is the largest edge count of a simple $n$-vertex graph w
 - [Linear codegree stability](linear-codegree-stability.md) reduces the upper calculation near its maximum to constant degree profiles and improves the unrestricted coefficient to $0.524311$.
 - [Spectrum at the constant-degree bound](paired-spectrum-at-equality.md) shows that approaching the bound forces shared cross edges and full pair matchings up to lower-order deletions, with a prescribed two-point cross spectrum.
 - [Incidence completion obstruction](plane-incidence-spectrum.md) rules out attaining that bound with cross subgraphs of affine and projective planes, partial spreads, or rectangular incidence graphs saturating the row-degree bound.
+- [Direction-disjoint cross incidence](direction-disjoint-cross-graphs.md) reduces the quadratic-function construction at equality to the plane obstruction and gives a noncollinear reciprocal example with a rectangular completion.
