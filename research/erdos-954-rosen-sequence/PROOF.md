@@ -189,3 +189,5 @@ Theorem C requires $`v(s)\to-0.354`$. Instead, $`v`$ grows roughly like $`s^{-0.
 The [complex-arc argument](complex-arcs.md) gives a pointwise counting-error and gap criterion under an assumed error exponent. See also the [December source and reservation check](prior-art-worker84.md).
 
 The [continuation theorem](continuation.md) shows that along any sequence of scales, sublinear surplus on one initial fraction forces sublinear surplus on every fixed multiple of those scales.
+
+The [finite-scale estimate](finite-continuation.md) bounds the surplus and the gaps between $X$ and $2X$ using only the counting error up to $X$.
