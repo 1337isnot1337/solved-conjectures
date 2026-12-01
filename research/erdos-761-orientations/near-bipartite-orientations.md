@@ -38,3 +38,21 @@ For the fractional colouring choose all vertices whose net position $u$ satisfie
 Let $H$ be any $n$-vertex graph with a bipartition leaving $m$ edges inside the two parts. Remove their endpoints temporarily. One of the two clean sides contains a set $Z$ of at least $(n-2m)/2$ vertices. In the original graph $Z$ is independent and its vertices have no edges to their own original side. Start with the two side colours and give any subset of $Z$ a third colour. All $2^{|Z|}$ labelled colourings have the same $m$ monochromatic edges. Orient those edges consistently with any one linear order. This single event, of probability $2^{-m}$ under independent fair edge directions, makes every one of these colourings a dicolouring.
 
 Thus the expected number of labelled three-dicolourings of a uniform orientation is at least $2^{n/2-2m}$. For $\epsilon<1/4$ this is exponentially large on **every** nonempty subgraph of the constructed graphs, even though for $s\ge4$ some orientation of the whole graph has zero such colourings. In particular one cannot always prove the conjecture by extracting a subgraph on which the expected total number of three-dicolourings is below one. Which rare orientations work in a general graph remains open.
+
+### The same obstruction at two colours, including biased orientations
+
+Fix $0<\tau\le1/2$. The graph can be chosen so that on **each** nonempty subgraph $H$, for **every** independent-edge orientation law in which each of the two directions of each edge has probability at least $\tau$, the expected number of labelled two-dicolourings is at least $2^{c|V(H)|}$. Here $c>0$ depends only on $s$ and $\tau$. This applies at the first unknown threshold, forcing dichromatic number three. The lower bound concerns the expectation of the number of colourings, and the same graph has an orientation of dichromatic number $s$.
+
+To see this, keep the two colours of a bipartition with $m$ same-side edges and condition on those edges all following a prescribed linear order. This event has probability at least $\tau^m$. The original two-colouring is then a dicolouring. At least $n-2m$ vertices touch none of the conditioned edges. Each is a source with conditional probability at least $\tau^M$, since its degree is at most $M$ and all its incident edges remain independent. Write $Y$ for the number of these sources. In each realization, flip the colours on any subset of the sources. A source belongs to no directed cycle, so this produces at least $2^Y$ distinct two-dicolourings. By convexity of the exponential, their unconditional expectation is at least
+
+```math
+\tau^m 2^{(n-2m)\tau^M}.
+```
+
+The degree bound $M$ was fixed before choosing the mesh. In the spherical construction one can therefore impose an edge-deletion budget $m\le\rho n$ smaller than the requested $\epsilon n$, choosing
+
+```math
+0<\rho\le\min\left(\epsilon,\frac{\tau^M}{2(2\tau^M+\log_2(1/\tau))}\right).
+```
+
+The displayed expectation is at least $2^{n\tau^M/2}$, uniformly over the subgraph and the orientation law. A uniform first-moment proof on an extracted subgraph, even with an arbitrary fixed allowance for edge bias, consequently cannot establish the full theorem.
