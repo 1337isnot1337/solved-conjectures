@@ -1,6 +1,6 @@
 """Check the split-field Gauss product identity in finite cyclotomic specializations."""
 
-from math import isqrt
+from math import isqrt, prod
 
 
 def prime_factors(n):
@@ -21,9 +21,9 @@ def generator(prime):
                 if all(pow(g, (prime-1)//d, prime) != 1 for d in factors))
 
 
-def specialization(p, r):
-    a, b, order = r+1, r, p-1
-    assert order % (a*b) == 0
+def specialization(p, degrees):
+    order = p-1
+    assert order % prod(degrees) == 0
     step = p*order
     ell = 1 + step
     while prime_factors(ell) != [ell]:
@@ -35,8 +35,8 @@ def specialization(p, r):
     base = generator(p)
     units = [pow(base, k, p) for k in range(order)]
     log = {x: k for k, x in enumerate(units)}
-    indices = sorted(set(range(0, order, order//a)) | set(range(0, order, order//b)))
-    assert len(indices) == 2*r
+    indices = [k for a in degrees for k in range(0, order, order//a)]
+    indices.remove(0)  # Pair one untwisted Gauss factor with its dual.
 
     kloosterman = [1] + [0]*(order-1)
     denominator = 1
@@ -51,15 +51,22 @@ def specialization(p, r):
                 updated[(k+j) % order] += z*w
         kloosterman = [z % ell for z in updated]
 
-    c = -pow(pow(a, a, p)*pow(b, b, p), -1, p) % p
+    c = -pow(prod(pow(a, a, p) for a in degrees), -1, p) % p
     for t in units:
-        total = sum(psi[(u+v+t*pow(u, a, p)*pow(v, b, p)) % p]
-                    for u in units for v in units)
+        if len(degrees) == 1:
+            affine = 1 + sum(psi[(u+t*pow(u, degrees[0], p)) % p] for u in units)
+        else:
+            a, b = degrees
+            affine = -1 + sum(psi[(u+v+t*pow(u, a, p)*pow(v, b, p)) % p]
+                              for u in units for v in units)
         arg = c*pow(t, -1, p) % p
-        assert (denominator*(total-1) - p*kloosterman[log[arg]]) % ell == 0
+        assert (denominator*affine - p*kloosterman[log[arg]]) % ell == 0
     return order
 
 
 if __name__ == "__main__":
-    total = sum(specialization(p, r) for p, r in ((13, 3), (41, 4), (31, 5), (43, 6)))
-    print(f"Matched {total} torus sums with the Kloosterman formula in four split fields.")
+    cases = ((13, 3), (41, 4), (31, 5), (43, 6))
+    total = sum(specialization(p, (r+1, r)) for p, r in cases)
+    single = sum(specialization(p, (r+1,)) for p, r in cases)
+    print(f"Matched {total} two-variable and {single} one-variable sums "
+          "with their Kloosterman formulas in four split fields.")
