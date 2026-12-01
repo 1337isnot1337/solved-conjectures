@@ -37,3 +37,5 @@ For actual iterative two-prime replacements starting at residual numerator one, 
 For two-coordinate rational formulas, the exact congruence conditions for prime admissibility can be classified. Gap four works locally for every odd residual numerator, even though it cannot iterate indefinitely from numerator one. [Classification and uniform example](two-prime-formulas.md)
 
 For arbitrary bounded gap schedules and fixed initial numerator, each further successful two-prime step costs two additional powers of the logarithm in an unconditional upper bound on the number of possible seeds. [Polynomial sieve proof](count-seeds.md)
+
+For solutions on arbitrary prime supports, cutting off unusually many prime factors improves the global and long-interval upper counts. The tail estimate costs only the square root of the interval length times an arbitrary negative power of its ambient logarithm. [Full-support counting proof and range](full-support-count.md)
