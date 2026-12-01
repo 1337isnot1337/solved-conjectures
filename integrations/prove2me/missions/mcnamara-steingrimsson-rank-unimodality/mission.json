@@ -1,0 +1,43 @@
+{
+  "name": "McNamara–Steingrímsson’s permutation-pattern interval with a rank dip",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MePatternRankUnimodality.rank_dip",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MePatternRankUnimodality",
+      "title": "McNamara–Steingrímsson’s permutation-pattern interval with a rank dip — definitions",
+      "file": "Definitions/Def_Prove2MePatternRankUnimodality.lean",
+      "natural_language_statement": "Permutations are zero-based lists with each allowed value once. Containment means order-isomorphic subsequence. Each distinct intermediate permutation contributes once to the rank determined by its length.",
+      "source": "McNamara and Steingrímsson, On the topology of the permutation pattern poset, Conjecture 9.4, https://doi.org/10.1016/j.jcta.2015.02.009",
+      "tags": [
+        "permutation-patterns",
+        "posets",
+        "rank-unimodality"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "624141318efcf942ea96f3a7f569418171cc153c9e741da0fdf48ce3a4b919a6"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MePatternRankUnimodality.rank_dip",
+      "title": "The explicit interval has the three stated rank counts",
+      "file": "missions/mcnamara-steingrimsson-rank-unimodality/goal.lean",
+      "natural_language_statement": "The pointed layered pattern of composition (1,1,1,2) repeated eight times followed by (1), direct-summed with 1627 copies of the pointed layered pattern of composition (2) repeated 33 times, lies beneath the same pattern with 1628 copies. Relative ranks 44, 45 and 46 of that closed interval have respectively 8,598,793,292,661, 8,598,464,986,146 and 8,599,053,474,845 elements. [Original source](https://doi.org/10.1016/j.jcta.2015.02.009) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/mcnamara-steingrimsson-rank-unimodality/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/mcnamara-steingrimsson-rank-unimodality/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/McNamaraSteingrimssonRankUnimodalityFalse.lean)",
+      "source": "McNamara and Steingrímsson, On the topology of the permutation pattern poset, Conjecture 9.4, https://doi.org/10.1016/j.jcta.2015.02.009",
+      "tags": [
+        "permutation-patterns",
+        "posets",
+        "rank-unimodality"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "115c32abf3e15c10b71f733b3e880e7477b64c7f9a458a0d3bb7064580f3b452"
+    }
+  ]
+}

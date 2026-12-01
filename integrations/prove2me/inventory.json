@@ -16,6 +16,20 @@
       ]
     },
     {
+      "id": "betermin-fcc-bcc-cold-spots",
+      "title": "Bétermin checkerboard Gaussian cold spots are exactly deep holes",
+      "status": "written_unformalized",
+      "source": "https://doi.org/10.1007/s00365-019-09494-x",
+      "scope": "For every n≥3, every positive Gaussian scale, and both Dₙ and Dₙ*, the global minimizers of the Gaussian lattice sum are precisely the points maximizing the squared distance to the lattice.",
+      "difficulty": "advanced",
+      "mission": "betermin-fcc-bcc-cold-spots",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/betermin-fcc-bcc-cold-spots/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/betermin-fcc-bcc-cold-spots/AUDIT.md",
+      "catalogue": [
+        "betermin-fcc-bcc-cold-spots"
+      ]
+    },
+    {
       "id": "brown-cameron-random-independence",
       "title": "Brown–Cameron independence-root stability in random graphs",
       "status": "written_unformalized",
@@ -236,6 +250,20 @@
       "difficulty": "research",
       "mission": "erdos-triangle-free-bipartization-open",
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-23-vega/README.md"
+    },
+    {
+      "id": "fan-interval-riesz-capacity",
+      "title": "Sharp interval Riesz capacity ratios with equality cases",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/html/2609.11186v1#S4.SS1",
+      "scope": "For −1<r<s<1, let K be compact with Cₛ(K)>0. Then Cᵣ(K)/Cₛ(K) is at most Cᵣ([0,1])/Cₛ([0,1]). If s>0, equality holds exactly for nondegenerate closed intervals. If s≤0, equality holds exactly when K contains a nondegenerate interval whose complement within K has zero inner Cₛ-capacity.",
+      "difficulty": "advanced",
+      "mission": "fan-interval-riesz-capacity",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/fan-interval-riesz-capacity/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/fan-interval-riesz-capacity/AUDIT.md",
+      "catalogue": [
+        "fan-interval-riesz-capacity"
+      ]
     },
     {
       "id": "feldheim-weighted-tail",
@@ -483,6 +511,20 @@
       ]
     },
     {
+      "id": "langi-wang-convex-tiling",
+      "title": "Lángi–Wang lower and upper circular side averages for convex tilings",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/2406.10622v4",
+      "scope": "For every such tiling, arbitrarily large centered disks have average geometric side count at most 6+ε for each ε>0. Every tile has finitely many extreme vertices, and infinitely many tiles have at most six geometric sides.",
+      "difficulty": "advanced",
+      "mission": "langi-wang-convex-tiling",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/langi-wang-convex-tiling/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/langi-wang-convex-tiling/REVIEW.md",
+      "catalogue": [
+        "langi-wang-convex-tiling"
+      ]
+    },
+    {
       "id": "malek-subpermanent",
       "title": "Malek’s negative-transform inequality for every subpermanent degree",
       "status": "written_unformalized",
@@ -508,6 +550,21 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/mccrea-single-crossover/REVIEW.md",
       "catalogue": [
         "mccrea-single-crossover"
+      ]
+    },
+    {
+      "id": "mcnamara-steingrimsson-rank-unimodality",
+      "title": "McNamara–Steingrímsson’s permutation-pattern interval with a rank dip",
+      "status": "lean_complete",
+      "source": "https://doi.org/10.1016/j.jcta.2015.02.009",
+      "scope": "The pointed layered pattern of composition (1,1,1,2) repeated eight times followed by (1), direct-summed with 1627 copies of the pointed layered pattern of composition (2) repeated 33 times, lies beneath the same pattern with 1628 copies. Relative ranks 44, 45 and 46 of that closed interval have respectively 8,598,793,292,661, 8,598,464,986,146 and 8,599,053,474,845 elements.",
+      "difficulty": "intermediate",
+      "mission": "mcnamara-steingrimsson-rank-unimodality",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/mcnamara-steingrimsson-rank-unimodality/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/mcnamara-steingrimsson-rank-unimodality/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/McNamaraSteingrimssonRankUnimodalityFalse.lean",
+      "catalogue": [
+        "mcnamara-steingrimsson-rank-unimodality"
       ]
     },
     {

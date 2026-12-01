@@ -34,6 +34,13 @@ def build_original_module(build, env, name):
         source = source.replace("  simp [root, ZMod.stdAddChar_apply]",
                                 "  simpa only [root, ZMod.stdAddChar_apply] using "
                                 "Circle.norm_coe (ZMod.toCircle j)")
+    if name == "FeldheimWeightedTail":
+        source = source.replace(
+            "  have hh := tailRatio_limsup_eq_top",
+            "  let _ := P.isProbabilityMeasure_map hX.aemeasurable\n"
+            "  let _ := P.isProbabilityMeasure_map hY.aemeasurable\n"
+            "  have hh := tailRatio_limsup_eq_top",
+        )
     if name.startswith("WangYangFussNarayana"):
         source = source.replace("dite_eq_left", "dif_pos").replace("dite_eq_right", "dif_neg")
         source = source.replace("ite_eq_left", "if_pos").replace("ite_eq_right", "if_neg")

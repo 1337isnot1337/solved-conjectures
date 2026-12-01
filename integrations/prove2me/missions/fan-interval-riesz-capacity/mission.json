@@ -1,0 +1,43 @@
+{
+  "name": "Sharp interval Riesz capacity ratios with equality cases",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "analysis"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeIntervalRieszCapacityRatios.sharp_ratio",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeIntervalRieszCapacityRatios",
+      "title": "Sharp interval Riesz capacity ratios with equality cases — definitions",
+      "file": "Definitions/Def_Prove2MeIntervalRieszCapacityRatios.lean",
+      "natural_language_statement": "The energy uses two independent draws from a probability measure concentrated on the compact set. Diagonal negative powers and logarithms use the extended conventions. The inner capacity is the supremum over compact subsets.",
+      "source": "Fan, Riesz capacity ratios with negative exponents, Conjecture 4.1, and Clark–Laugesen Conjecture 12, https://arxiv.org/html/2609.11186v1#S4.SS1",
+      "tags": [
+        "potential-theory",
+        "capacity",
+        "sharp-inequalities"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "90b19dd7da0904fc16d9e8eef89d3d1c74a82e9face3ca33a083f3cd3f482df7"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeIntervalRieszCapacityRatios.sharp_ratio",
+      "title": "The full one-dimensional range and both equality cases",
+      "file": "missions/fan-interval-riesz-capacity/goal.lean",
+      "natural_language_statement": "For −1<r<s<1, let K be compact with Cₛ(K)>0. Then Cᵣ(K)/Cₛ(K) is at most Cᵣ([0,1])/Cₛ([0,1]). If s>0, equality holds exactly for nondegenerate closed intervals. If s≤0, equality holds exactly when K contains a nondegenerate interval whose complement within K has zero inner Cₛ-capacity. [Original source](https://arxiv.org/html/2609.11186v1#S4.SS1) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/fan-interval-riesz-capacity/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/fan-interval-riesz-capacity/AUDIT.md)",
+      "source": "Fan, Riesz capacity ratios with negative exponents, Conjecture 4.1, and Clark–Laugesen Conjecture 12, https://arxiv.org/html/2609.11186v1#S4.SS1",
+      "tags": [
+        "potential-theory",
+        "capacity",
+        "sharp-inequalities"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "d8a3969e42a4ed3dea9d8bebc2ddf9739727ebb2646a6d57e8fa3c1cbe4e1fe3"
+    }
+  ]
+}

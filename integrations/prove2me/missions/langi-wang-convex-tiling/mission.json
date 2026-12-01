@@ -1,0 +1,59 @@
+{
+  "name": "Lángi–Wang lower and upper circular side averages for convex tilings",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "discrete-geometry"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeConvexTilingSideAverages.lower_mean",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeConvexTilingSideAverages",
+      "title": "Lángi–Wang lower and upper circular side averages for convex tilings — definitions",
+      "file": "Definitions/Def_Prove2MeConvexTilingSideAverages.lean",
+      "natural_language_statement": "Tiles are compact convex sets covering the Euclidean plane with disjoint interiors and the stated inradius and circumradius bounds. The average counts only tiles wholly in the observation disk. Geometric sides are counted by their extreme vertices, whose finiteness is part of the theorem.",
+      "source": "Lángi and Wang, The Honeycomb Conjecture in Normed Planes and an Alpha-Convex Variant of a Theorem of Dowker, journal Question 5.1, arXiv v4 Question 5.6, https://arxiv.org/pdf/2406.10622v4",
+      "tags": [
+        "tilings",
+        "convex-geometry",
+        "planar-graphs"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "f5b2b147eedb070ff4cb37b63615529b7f29fc6bdb8a2f1990247016a3c9e847"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeConvexTilingSideAverages.lower_mean",
+      "title": "Lower average at most six and infinitely many low-sided polygons",
+      "file": "missions/langi-wang-convex-tiling/goal.lean",
+      "natural_language_statement": "For every such tiling, arbitrarily large centered disks have average geometric side count at most 6+ε for each ε>0. Every tile has finitely many extreme vertices, and infinitely many tiles have at most six geometric sides. [Original source](https://arxiv.org/pdf/2406.10622v4) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/langi-wang-convex-tiling/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/langi-wang-convex-tiling/REVIEW.md)",
+      "source": "Lángi and Wang, The Honeycomb Conjecture in Normed Planes and an Alpha-Convex Variant of a Theorem of Dowker, journal Question 5.1, arXiv v4 Question 5.6, https://arxiv.org/pdf/2406.10622v4",
+      "tags": [
+        "tilings",
+        "convex-geometry",
+        "planar-graphs"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "aa2e1bc44f7b4b75f147bb9ac16fc1060acf3079341c43f04c7e682ef0911cc7"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeConvexTilingSideAverages.unbounded_upper_mean",
+      "title": "An admissible tiling with arbitrarily large circular side averages",
+      "file": "missions/langi-wang-convex-tiling/unbounded-upper-mean.lean",
+      "natural_language_statement": "There is such a tiling with inradius bound one and eccentricity bound twenty for which arbitrarily large disks have average geometric side count greater than any prescribed bound. [Original source](https://arxiv.org/pdf/2406.10622v4) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/langi-wang-convex-tiling/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/langi-wang-convex-tiling/REVIEW.md)",
+      "source": "Lángi and Wang, The Honeycomb Conjecture in Normed Planes and an Alpha-Convex Variant of a Theorem of Dowker, journal Question 5.1, arXiv v4 Question 5.6, https://arxiv.org/pdf/2406.10622v4",
+      "tags": [
+        "tilings",
+        "convex-geometry",
+        "planar-graphs"
+      ],
+      "readback": "unbounded-upper-mean-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "b546329b1256b5f7614d6d9b8530f8fb710f5405f0a982f0a1e62ddd96c72b78"
+    }
+  ]
+}
