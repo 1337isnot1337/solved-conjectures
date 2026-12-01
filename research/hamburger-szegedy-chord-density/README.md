@@ -113,7 +113,7 @@ For a $`d`$-regular host with $`\lambda/d\le\sigma/\sqrt2-\eta`$ for fixed $`\si
 
 ## Dense paths
 
-A [path whose vertices span at least six edges per vertex](TRACEABLE.md) already contains the required witness on a subset of those vertices. The proof covers consecutive path blocks by three cycles in a theta graph.
+A [path whose vertices span at least six edges per vertex](TRACEABLE.md) already contains the required witness on a subset of those vertices. The proof covers consecutive path blocks by three cycles in a theta graph. A [second bound](TWO-PATHS.md) counts edges between disjoint paths by scoring ordered triples of edges.
 
 ## Remaining gap
 
