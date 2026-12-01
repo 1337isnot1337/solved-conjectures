@@ -12,3 +12,4 @@ Here $\mathrm{ex}(n;H)$ is the largest edge count of a simple $n$-vertex graph w
 
 - [Prior-art and claim checks](prior-art.md)
 - [One-sided gluing of complete bipartite blocks](one-sided-gluing.md) proves the Kővári–Sós–Turán leading upper coefficient for a fixed graph formed by gluing such blocks on the smaller sides. Füredi's lower bound gives exact leading asymptotics when the smaller side has size two. The argument leaves general bipartite cores and attachments through the opposite side open.
+- [Mixed-side gluing counterexample](mixed-side-counterexample.md) constructs a three-block quadrilateral chain with a strictly larger leading lower coefficient than any of its blocks.
