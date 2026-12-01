@@ -16,4 +16,6 @@ The full conjecture remains open. [The first checkpoint](coaxial-circles.md) pro
 
 [The pinned deficit reductions](pinned-deficit-constraints.md) show that a fixed deficit forces many short cycles in the simple distance-label graphs of a positive fraction of all pin pairs. They also give a lattice-sphere control for using prescribed pins.
 
+[The cycle support analysis](cycle-supports.md) limits how many pins can witness a fixed support with different alternating vector sums. An exact spherical construction shows that every cycle at two prescribed pins can have equal alternating sums, even when almost every vertex sees nearly all distances.
+
 [Prior-art and claim check](prior-art.md).
