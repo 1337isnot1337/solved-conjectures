@@ -47,3 +47,7 @@ Gao, Ge and Kühne, Theorem 1.1, bound the number of cosets covering the interse
 In the distinct-vertex case these starting values number $2^{d-3}$. For an arbitrary presentation they number at least $(3/2)^{d-3}$ by the chain argument in the [parallel-edge bound](README.md). Taking logarithms proves the result after enlarging the absolute constant.
 
 The reduction uses no uniform estimate for rational points on all genus-two curves. Its remaining arithmetic input for an absolute dimension bound would be a bounded-rank pair among the ratios arising in every square cube. High-rank curves with this torsion structure are known. A finite database of ranks supplies no such uniform bound. [Dujella’s constructions and rank references](https://web.math.pmf.unizg.hr/~duje/pdf/highranktorsion.pdf).
+
+## Earlier work on a single four-square pattern
+
+González-Jiménez and Xarles identified this same elliptic family for primitive symmetric index sets of the form $`\{0,n_1,n_2,n_1+n_2\}`$. Their Corollary 12 characterizes the extra torsion and the progressions it gives, including the zero starting square. This supplies the earlier curve identification for a single four-square pattern. The bound above uses a second translated pattern, its irreducible curve in the product, and uniform Mordell–Lang. [González-Jiménez–Xarles, §3](https://arxiv.org/abs/1301.5122).

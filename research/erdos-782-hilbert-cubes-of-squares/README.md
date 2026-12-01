@@ -31,3 +31,5 @@ For general presentations one has $\tau(h/p^{v_p(h)})\ge(3/2)^{d-2}$ for $d\ge2$
 The [elliptic rank bound](elliptic-rank.md) gives a second obstruction. The dimension is bounded by an absolute constant times one plus the rational rank of the elliptic curve attached to any unequal pair of directions.
 
 The [multiplicative-rank bounds](multiplicative-ranks.md) control dimension by the distinct prime divisors of each direction and by the distinct split prime divisors of the common opposite sum, irrespective of their exponents.
+
+Using a valuation and an interval together [removes the exponents of any two chosen primes](two-prime-valuation.md) from the divisor bound for every edge.
