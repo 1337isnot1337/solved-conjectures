@@ -42,3 +42,5 @@ The position-independent test $`q\mid\mathop{\mathrm{lcm}}(1,\ldots,k)/k`$ has l
 [Exact finite checks](check_position.py) compare the position divisor to Legendre’s formula and check the necessary condition against direct binomial coefficients.
 
 [Two smooth terms in one interval](two-smooth-terms.md) proves that an exception above the exponential height stated there has only one smooth numerator term and forces many prime quotients.
+
+[The square-root height correction](square-root-height.md) improves the classical exponential bound uniformly over all possible exceptions by tracking the order of the prime-power tests.
