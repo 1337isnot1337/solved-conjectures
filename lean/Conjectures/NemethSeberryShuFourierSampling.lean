@@ -61,17 +61,17 @@ private theorem fourier_tail_small (hp : 2 ≤ p) :
 
 /-- Every admissible bias has a single binary support whose Fourier
 coefficients are uniformly within the source sampling error. -/
-theorem approximate_all_fourier_modes (hp : 2 ≤ p) {ρ a : ℝ}
-    (hρ₀ : 1 / 3 ≤ ρ) (hρ₁ : ρ ≤ 2 / 3) (ha₀ : 1 / 24 ≤ a) (ha₁ : a ≤ 1 / 12) :
+theorem approximate_all_fourier_modes_of_admissible (hp : 2 ≤ p) {ρ a : ℝ}
+    (h : ∀ i : ZMod p, inclusionProbability ρ a i ∈ Set.Icc (0 : ℝ) 1) :
     ∃ S : Finset (ZMod p), ∀ l,
       ‖supportFourier S l - inclusionFourier ρ a l‖ ≤ 2 * Real.sqrt ((p : ℝ) * Real.log p) := by
   let q (i : ZMod p) := (inclusionProbability ρ a i).toNNReal
   have hq (i : ZMod p) : (q i : ℝ) = inclusionProbability ρ a i :=
-    Real.coe_toNNReal _ (by linarith [(inclusionProbability_bounds hρ₀ hρ₁ ha₀ ha₁ i).1])
+    Real.coe_toNNReal _ (h i).1
   have hq1 (i : ZMod p) : q i ≤ 1 := by
     apply NNReal.coe_le_coe.1
     rw [hq, NNReal.coe_one]
-    exact (inclusionProbability_bounds hρ₀ hρ₁ ha₀ ha₁ i).2.trans (by norm_num)
+    exact (h i).2
   let t := Real.sqrt (2 * (p : ℝ) * Real.log p)
   have ht : 0 ≤ t := Real.sqrt_nonneg _
   obtain ⟨S, hS⟩ := select_real_modes q hq1 realMode realMode_bound ht (fourier_tail_small hp)
@@ -101,6 +101,15 @@ theorem approximate_all_fourier_modes (hp : 2 ≤ p) {ρ a : ℝ}
     nlinarith [hsquare hre, hsquare him]
   exact le_of_sq_le_sq hs (by positivity)
 
+/-- The sampling statement on the original dense-row parameter rectangle. -/
+theorem approximate_all_fourier_modes (hp : 2 ≤ p) {ρ a : ℝ}
+    (hρ₀ : 1 / 3 ≤ ρ) (hρ₁ : ρ ≤ 2 / 3) (ha₀ : 1 / 24 ≤ a) (ha₁ : a ≤ 1 / 12) :
+    ∃ S : Finset (ZMod p), ∀ l,
+      ‖supportFourier S l - inclusionFourier ρ a l‖ ≤ 2 * Real.sqrt ((p : ℝ) * Real.log p) :=
+  approximate_all_fourier_modes_of_admissible hp fun i =>
+    let hi := inclusionProbability_bounds hρ₀ hρ₁ ha₀ ha₁ i
+    ⟨(by norm_num : (0 : ℝ) ≤ 1 / 6).trans hi.1, hi.2.trans (by norm_num)⟩
+
 private theorem supportFourier_zero (S : Finset (ZMod p)) :
     supportFourier S 0 = (S.card : ℂ) := by
   simp [supportFourier, AddChar.map_zero_eq_one]
@@ -124,13 +133,12 @@ private theorem card_error_real (x y : ℕ) :
 
 /-- A binary support with precisely row sum `k`, Fourier peak amplitude
 `p*a`, and the uniform error of the written sampling argument. -/
-theorem exact_row_fourier_sampling [Fact p.Prime] (k : ℕ) (hk : k ≤ p) {a : ℝ}
-    (hρ₀ : 1 / 3 ≤ (k : ℝ) / p) (hρ₁ : (k : ℝ) / p ≤ 2 / 3)
-    (ha₀ : 1 / 24 ≤ a) (ha₁ : a ≤ 1 / 12) :
+theorem exact_row_fourier_sampling_of_admissible [Fact p.Prime] (k : ℕ) (hk : k ≤ p)
+    {a : ℝ} (h : ∀ i : ZMod p, inclusionProbability ((k : ℝ) / p) a i ∈ Set.Icc (0 : ℝ) 1) :
     ∃ S : Finset (ZMod p), S.card = k ∧ ∀ l,
       ‖supportFourier S l - inclusionFourier ((k : ℝ) / p) a l‖ ≤
         4 * Real.sqrt ((p : ℝ) * Real.log p) := by
-  obtain ⟨U, hU⟩ := approximate_all_fourier_modes (Fact.out : p.Prime).two_le hρ₀ hρ₁ ha₀ ha₁
+  obtain ⟨U, hU⟩ := approximate_all_fourier_modes_of_admissible (Fact.out : p.Prime).two_le h
   let E := 2 * Real.sqrt ((p : ℝ) * Real.log p)
   have hs0 : ‖(U.card : ℂ) - (k : ℂ)‖ ≤ E := by
     simpa only [supportFourier_zero, inclusionFourier_zero] using hU 0
@@ -150,6 +158,18 @@ theorem exact_row_fourier_sampling [Fact p.Prime] (k : ℕ) (hk : k ≤ p) {a : 
   refine hnorm.trans_eq ?_
   dsimp [E]
   ring
+
+
+/-- Exact row sum and uniform Fourier sampling on the original parameter rectangle. -/
+theorem exact_row_fourier_sampling [Fact p.Prime] (k : ℕ) (hk : k ≤ p) {a : ℝ}
+    (hρ₀ : 1 / 3 ≤ (k : ℝ) / p) (hρ₁ : (k : ℝ) / p ≤ 2 / 3)
+    (ha₀ : 1 / 24 ≤ a) (ha₁ : a ≤ 1 / 12) :
+    ∃ S : Finset (ZMod p), S.card = k ∧ ∀ l,
+      ‖supportFourier S l - inclusionFourier ((k : ℝ) / p) a l‖ ≤
+        4 * Real.sqrt ((p : ℝ) * Real.log p) :=
+  exact_row_fourier_sampling_of_admissible k hk fun i =>
+    let hi := inclusionProbability_bounds hρ₀ hρ₁ ha₀ ha₁ i
+    ⟨(by norm_num : (0 : ℝ) ≤ 1 / 6).trans hi.1, hi.2.trans (by norm_num)⟩
 
 end
 

@@ -556,7 +556,7 @@ The complete [scoped receipt](../results/nuttall-cumulants/verification/full/rec
 
 ## Németh–Seberry–Shu conjecture
 
-Separate target receipts cover the strict builds, full owned-axiom audits, and stock replays for the spectral and counting closures. This does not certify the aggregate repository gate. [Lean scope](../results/nemeth-seberry-shu/FORMALIZATION.md).
+The 32-module scoped closure for `Conjectures.NemethSeberryShu` checks strict source compilation, the all-owned transitive axiom audit, and stock-kernel replay. Required endpoints include the prime-order limit, the negation of an eventual linear bound, the quadratic count, and the near-full per-row families. [Lean scope and command](../results/nemeth-seberry-shu/FORMALIZATION.md) · [Receipt](../results/nemeth-seberry-shu/verification/full/receipt.json).
 
 ## Burstein’s descent-top shape-Wilf conjecture
 

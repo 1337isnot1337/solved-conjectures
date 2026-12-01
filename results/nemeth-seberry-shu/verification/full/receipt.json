@@ -1,0 +1,638 @@
+{
+  "schema": "target-complete-closure-verification-v1",
+  "started_at": "2026-12-01T17:26:36.105375+00:00",
+  "finished_at": "2026-12-01T17:30:45.615799+00:00",
+  "root": "Conjectures.NemethSeberryShu",
+  "project_modules": [
+    "Conjectures.NemethSeberryShu",
+    "Conjectures.NemethSeberryShuAlternativePairCoefficient",
+    "Conjectures.NemethSeberryShuAlternativePairContraction",
+    "Conjectures.NemethSeberryShuAlternativePairCounting",
+    "Conjectures.NemethSeberryShuAlternativePairing",
+    "Conjectures.NemethSeberryShuAsymptoticReduction",
+    "Conjectures.NemethSeberryShuConcentration",
+    "Conjectures.NemethSeberryShuCongruence",
+    "Conjectures.NemethSeberryShuCounting",
+    "Conjectures.NemethSeberryShuDeterminant",
+    "Conjectures.NemethSeberryShuExchangeCount",
+    "Conjectures.NemethSeberryShuFourierRepair",
+    "Conjectures.NemethSeberryShuFourierSampling",
+    "Conjectures.NemethSeberryShuFourierSpectral",
+    "Conjectures.NemethSeberryShuFourierTarget",
+    "Conjectures.NemethSeberryShuLogSeparation",
+    "Conjectures.NemethSeberryShuNearFull",
+    "Conjectures.NemethSeberryShuNearFullCounting",
+    "Conjectures.NemethSeberryShuNearFullCountingPrefactor",
+    "Conjectures.NemethSeberryShuPairingGeometric",
+    "Conjectures.NemethSeberryShuPairingGeometricSeries",
+    "Conjectures.NemethSeberryShuPermanentExpansion",
+    "Conjectures.NemethSeberryShuProfile",
+    "Conjectures.NemethSeberryShuQuadratic",
+    "Conjectures.NemethSeberryShuRookCoefficients",
+    "Conjectures.NemethSeberryShuRookComparison",
+    "Conjectures.NemethSeberryShuRookContractionBound",
+    "Conjectures.NemethSeberryShuRookCycleCount",
+    "Conjectures.NemethSeberryShuRookInclusionExclusion",
+    "Conjectures.NemethSeberryShuRookRateBounds",
+    "Conjectures.NemethSeberryShuRookUniformEstimate",
+    "Conjectures.NemethSeberryShuSwapLipschitz"
+  ],
+  "required_endpoints": [
+    "NemethSeberryShu.permanent_modEq_card",
+    "NemethSeberryShu.row_family_count",
+    "NemethSeberryShu.exact_row_fourier_sampling_of_admissible",
+    "NemethSeberryShu.centeredCirculant_det",
+    "NemethSeberryShu.centeredFourier_parseval",
+    "NemethSeberryShu.uniform_logDeterminant_profile_of_admissible",
+    "NemethSeberryShu.normalized_permanent_eq_gamma_integral",
+    "NemethSeberryShu.normalized_permanent_eq_sum_rookCoefficient",
+    "NemethSeberryShu.injective_rook_sum_eq_contractions",
+    "NemethSeberryShu.rookContraction_eq_zero_of_left_fixed",
+    "NemethSeberryShu.rookContraction_eq_zero_of_right_fixed",
+    "NemethSeberryShu.normalized_rook_tail_le",
+    "NemethSeberryShu.rookDerangementsByCycles_pair_card_div_le",
+    "NemethSeberryShu.abs_rookContraction_le",
+    "NemethSeberryShu.abs_rookCoefficient_sub_pairing_le",
+    "NemethSeberryShu.abs_pairingRookCoefficient_le",
+    "NemethSeberryShu.pairingRookCoefficient_even",
+    "NemethSeberryShu.pairingRookCoefficient_odd",
+    "NemethSeberryShu.hasSum_pairingRookCoefficient",
+    "NemethSeberryShu.normalized_permanent_sub_pairing_tsum_le",
+    "NemethSeberryShu.logDeterminantCorrection_dense_exchange_bound",
+    "NemethSeberryShu.exchange_distinct_values_nat_div",
+    "NemethSeberryShu.nearFull_permanentDeterminant_rate",
+    "NemethSeberryShu.nearFull_permanent_families",
+    "NemethSeberryShu.nearFull_permanent_count",
+    "NemethSeberryShu.quadratic_lower_bound",
+    "NemethSeberryShu.eventually_superlinear",
+    "NemethSeberryShu.tendsto_permanentCount_div_prime",
+    "NemethSeberryShu.no_eventual_linear_bound"
+  ],
+  "source_sha256": {
+    "lean/Conjectures/NemethSeberryShu.lean": "efa52960f39896a052fd85aa9f1d02f5a1d561b2e361b2139b6512d2c911c334",
+    "lean/Conjectures/NemethSeberryShuAlternativePairCoefficient.lean": "8b8a8ee3a8a6a5658c64b7e8112aa1b8d06e282cbcc2a89e6711ade82d96f0ac",
+    "lean/Conjectures/NemethSeberryShuAlternativePairContraction.lean": "bff7b2e8a7d396790d6e2e78501a3c3aa466a738bd792218b07dbcde48f5a484",
+    "lean/Conjectures/NemethSeberryShuAlternativePairCounting.lean": "cc092f9d22fcbd9c3837530041d048ca37b90506701a59144c4fdf5a970bd90d",
+    "lean/Conjectures/NemethSeberryShuAlternativePairing.lean": "672b53f47811c93d93236e04660e29f2e47585d7c38a4eb967344ddfc620834a",
+    "lean/Conjectures/NemethSeberryShuAsymptoticReduction.lean": "8c502d7f6390de056d1ff7a6d607abfa77fb4c230162e5d67496e04f2ca7e888",
+    "lean/Conjectures/NemethSeberryShuConcentration.lean": "685e6c22819199f1290031c5a9f6bde39705e33a1f315b03d8d47622d5f6a670",
+    "lean/Conjectures/NemethSeberryShuCongruence.lean": "5f8d00d7d0dc9731c523b272c8e45abb9204d47566cd9ff82eb447988d5d2daa",
+    "lean/Conjectures/NemethSeberryShuCounting.lean": "9a86041e1e05cab7433e7827911675d1c3166607ebcb171f30194c917e061a12",
+    "lean/Conjectures/NemethSeberryShuDeterminant.lean": "5070038430465b8982dbfa4d7cff76fc4c57b9bd931e77a2b1bca9250c9ccf8b",
+    "lean/Conjectures/NemethSeberryShuExchangeCount.lean": "4762cfff58d6a8af37a04f0d901e4c6c34a343458bd974ec7858ebeb494c3b39",
+    "lean/Conjectures/NemethSeberryShuFourierRepair.lean": "f32e984f02678469f198a90ba28ebac3af319cb4d751e9adf72c5bf66fe85554",
+    "lean/Conjectures/NemethSeberryShuFourierSampling.lean": "387bd1b9b260286df35fa7884cb6d07d74c2778e8d73619edb8c2970c2ea5b5b",
+    "lean/Conjectures/NemethSeberryShuFourierSpectral.lean": "516a0ce97dd352e4a15b0e3e097a23b16cfc1fcca72eb0736a055ec7be02a695",
+    "lean/Conjectures/NemethSeberryShuFourierTarget.lean": "ee41ae55582518ada8855f560a876a656b94aff338a1a114f6278cca53898916",
+    "lean/Conjectures/NemethSeberryShuLogSeparation.lean": "bda007fbd6b006539534269692fa6371496bf67683075dc0ed674d8b5cddcac4",
+    "lean/Conjectures/NemethSeberryShuNearFull.lean": "4f07ced47a26899851503d2354a608f651af257aeabae75ccfc6b38429f7b51e",
+    "lean/Conjectures/NemethSeberryShuNearFullCounting.lean": "41b623ca4c820553bd40131965e2a1964dc3eb6d161e2490f33074becfa6ec70",
+    "lean/Conjectures/NemethSeberryShuNearFullCountingPrefactor.lean": "4fac3d27ae01d21dde358399fb53d6b91af40bf3859ecfa64056a839f7c4bccc",
+    "lean/Conjectures/NemethSeberryShuPairingGeometric.lean": "fc4af9f4da516e33b58233a3102718cd69a2894ebb9de6c862956bfda14fcf7f",
+    "lean/Conjectures/NemethSeberryShuPairingGeometricSeries.lean": "316b065442503f082a20d21a21926665bfc79454edb409d2a3603c82095342ba",
+    "lean/Conjectures/NemethSeberryShuPermanentExpansion.lean": "bce04cbc5de2035539959526ef1a77476e2a69482e655e37073177380f7133b1",
+    "lean/Conjectures/NemethSeberryShuProfile.lean": "737bec036e9c30cbfc33070f8791ba4c1c4480c7eeb0c288df815c1051dcb606",
+    "lean/Conjectures/NemethSeberryShuQuadratic.lean": "c51e60180b690646f6924aad46abb6dac39d25bd7b0bfcdf5e1d7c817a2a71af",
+    "lean/Conjectures/NemethSeberryShuRookCoefficients.lean": "d6c77abb4404491719f017597df6da69e99853a63cc7bcf7236fd37013c84035",
+    "lean/Conjectures/NemethSeberryShuRookComparison.lean": "f651fbf2d45ace0e9b719deb7ec02080ee229e37a5d8f8e678c64f4e69b4e695",
+    "lean/Conjectures/NemethSeberryShuRookContractionBound.lean": "5128a3fbc4eeaffece4557027a3a6f6e16feb2d89410a089583461fdcd893699",
+    "lean/Conjectures/NemethSeberryShuRookCycleCount.lean": "d41f9e34f1a4b6f20618247f3677a5dc6557adea4ecfee6ce9f3d22e2a0c52ae",
+    "lean/Conjectures/NemethSeberryShuRookInclusionExclusion.lean": "ed06f5f1c4c405ee09450edca74afa2333b1e66efdb8921f972d0a366636a828",
+    "lean/Conjectures/NemethSeberryShuRookRateBounds.lean": "ac071b1bb50a2632a0770b823ac5869d0671bcbed707fda6698f91c2d92e53a5",
+    "lean/Conjectures/NemethSeberryShuRookUniformEstimate.lean": "a807961fa62a617d17aba29c13f09775683ab325f9c5c7c27888716c4e6ccaef",
+    "lean/Conjectures/NemethSeberryShuSwapLipschitz.lean": "3a4fead0379937f4aa53430cc3a896a2fbdcdd5721a86e192b646d788d721be8"
+  },
+  "input_sha256": {
+    "lean/Conjectures/NemethSeberryShu.lean": "efa52960f39896a052fd85aa9f1d02f5a1d561b2e361b2139b6512d2c911c334",
+    "lean/Conjectures/NemethSeberryShuAlternativePairCoefficient.lean": "8b8a8ee3a8a6a5658c64b7e8112aa1b8d06e282cbcc2a89e6711ade82d96f0ac",
+    "lean/Conjectures/NemethSeberryShuAlternativePairContraction.lean": "bff7b2e8a7d396790d6e2e78501a3c3aa466a738bd792218b07dbcde48f5a484",
+    "lean/Conjectures/NemethSeberryShuAlternativePairCounting.lean": "cc092f9d22fcbd9c3837530041d048ca37b90506701a59144c4fdf5a970bd90d",
+    "lean/Conjectures/NemethSeberryShuAlternativePairing.lean": "672b53f47811c93d93236e04660e29f2e47585d7c38a4eb967344ddfc620834a",
+    "lean/Conjectures/NemethSeberryShuAsymptoticReduction.lean": "8c502d7f6390de056d1ff7a6d607abfa77fb4c230162e5d67496e04f2ca7e888",
+    "lean/Conjectures/NemethSeberryShuConcentration.lean": "685e6c22819199f1290031c5a9f6bde39705e33a1f315b03d8d47622d5f6a670",
+    "lean/Conjectures/NemethSeberryShuCongruence.lean": "5f8d00d7d0dc9731c523b272c8e45abb9204d47566cd9ff82eb447988d5d2daa",
+    "lean/Conjectures/NemethSeberryShuCounting.lean": "9a86041e1e05cab7433e7827911675d1c3166607ebcb171f30194c917e061a12",
+    "lean/Conjectures/NemethSeberryShuDeterminant.lean": "5070038430465b8982dbfa4d7cff76fc4c57b9bd931e77a2b1bca9250c9ccf8b",
+    "lean/Conjectures/NemethSeberryShuExchangeCount.lean": "4762cfff58d6a8af37a04f0d901e4c6c34a343458bd974ec7858ebeb494c3b39",
+    "lean/Conjectures/NemethSeberryShuFourierRepair.lean": "f32e984f02678469f198a90ba28ebac3af319cb4d751e9adf72c5bf66fe85554",
+    "lean/Conjectures/NemethSeberryShuFourierSampling.lean": "387bd1b9b260286df35fa7884cb6d07d74c2778e8d73619edb8c2970c2ea5b5b",
+    "lean/Conjectures/NemethSeberryShuFourierSpectral.lean": "516a0ce97dd352e4a15b0e3e097a23b16cfc1fcca72eb0736a055ec7be02a695",
+    "lean/Conjectures/NemethSeberryShuFourierTarget.lean": "ee41ae55582518ada8855f560a876a656b94aff338a1a114f6278cca53898916",
+    "lean/Conjectures/NemethSeberryShuLogSeparation.lean": "bda007fbd6b006539534269692fa6371496bf67683075dc0ed674d8b5cddcac4",
+    "lean/Conjectures/NemethSeberryShuNearFull.lean": "4f07ced47a26899851503d2354a608f651af257aeabae75ccfc6b38429f7b51e",
+    "lean/Conjectures/NemethSeberryShuNearFullCounting.lean": "41b623ca4c820553bd40131965e2a1964dc3eb6d161e2490f33074becfa6ec70",
+    "lean/Conjectures/NemethSeberryShuNearFullCountingPrefactor.lean": "4fac3d27ae01d21dde358399fb53d6b91af40bf3859ecfa64056a839f7c4bccc",
+    "lean/Conjectures/NemethSeberryShuPairingGeometric.lean": "fc4af9f4da516e33b58233a3102718cd69a2894ebb9de6c862956bfda14fcf7f",
+    "lean/Conjectures/NemethSeberryShuPairingGeometricSeries.lean": "316b065442503f082a20d21a21926665bfc79454edb409d2a3603c82095342ba",
+    "lean/Conjectures/NemethSeberryShuPermanentExpansion.lean": "bce04cbc5de2035539959526ef1a77476e2a69482e655e37073177380f7133b1",
+    "lean/Conjectures/NemethSeberryShuProfile.lean": "737bec036e9c30cbfc33070f8791ba4c1c4480c7eeb0c288df815c1051dcb606",
+    "lean/Conjectures/NemethSeberryShuQuadratic.lean": "c51e60180b690646f6924aad46abb6dac39d25bd7b0bfcdf5e1d7c817a2a71af",
+    "lean/Conjectures/NemethSeberryShuRookCoefficients.lean": "d6c77abb4404491719f017597df6da69e99853a63cc7bcf7236fd37013c84035",
+    "lean/Conjectures/NemethSeberryShuRookComparison.lean": "f651fbf2d45ace0e9b719deb7ec02080ee229e37a5d8f8e678c64f4e69b4e695",
+    "lean/Conjectures/NemethSeberryShuRookContractionBound.lean": "5128a3fbc4eeaffece4557027a3a6f6e16feb2d89410a089583461fdcd893699",
+    "lean/Conjectures/NemethSeberryShuRookCycleCount.lean": "d41f9e34f1a4b6f20618247f3677a5dc6557adea4ecfee6ce9f3d22e2a0c52ae",
+    "lean/Conjectures/NemethSeberryShuRookInclusionExclusion.lean": "ed06f5f1c4c405ee09450edca74afa2333b1e66efdb8921f972d0a366636a828",
+    "lean/Conjectures/NemethSeberryShuRookRateBounds.lean": "ac071b1bb50a2632a0770b823ac5869d0671bcbed707fda6698f91c2d92e53a5",
+    "lean/Conjectures/NemethSeberryShuRookUniformEstimate.lean": "a807961fa62a617d17aba29c13f09775683ab325f9c5c7c27888716c4e6ccaef",
+    "lean/Conjectures/NemethSeberryShuSwapLipschitz.lean": "3a4fead0379937f4aa53430cc3a896a2fbdcdd5721a86e192b646d788d721be8",
+    "lean/lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lean/lake-manifest.json": "02e7d705d4ea86c9cfdc22f5eceb2b5bbe5a2c14806c1f3b0f6f1c251c6f2953",
+    "lean/lakefile.toml": "609df590851cb55d2d2c52fd2037e463273a1a69d3c766a00d486cf81163a089",
+    "scripts/audit_lean_all_owned.py": "53c289baad523164bbef5561910fcdc44bc40efba2b8efe8e7212c30db3a663f",
+    "scripts/replay_lean.py": "ca27aa5f65ad92200842b797e39abf218b19403ae1f83996f7dc4b4d96970e85",
+    "scripts/verify_lean_target.py": "78f83c010458a176183863d3273b0ce7bd547f8000c13cf220e5c02cb96ae065"
+  },
+  "lean_toolchain": "leanprover/lean4:v4.35.0",
+  "manifest_sha256": "02e7d705d4ea86c9cfdc22f5eceb2b5bbe5a2c14806c1f3b0f6f1c251c6f2953",
+  "commands": [
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-nss-publication/lean/.lake/build/lib/lean/Conjectures/NemethSeberryShuConcentration.olean",
+        "Conjectures/NemethSeberryShuConcentration.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.NemethSeberryShuConcentration.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-nss-publication/lean/.lake/build/lib/lean/Conjectures/NemethSeberryShuFourierRepair.olean",
+        "Conjectures/NemethSeberryShuFourierRepair.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.NemethSeberryShuFourierRepair.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-nss-publication/lean/.lake/build/lib/lean/Conjectures/NemethSeberryShuFourierTarget.olean",
+        "Conjectures/NemethSeberryShuFourierTarget.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.NemethSeberryShuFourierTarget.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-nss-publication/lean/.lake/build/lib/lean/Conjectures/NemethSeberryShuFourierSampling.olean",
+        "Conjectures/NemethSeberryShuFourierSampling.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.NemethSeberryShuFourierSampling.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-nss-publication/lean/.lake/build/lib/lean/Conjectures/NemethSeberryShuCongruence.olean",
+        "Conjectures/NemethSeberryShuCongruence.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.NemethSeberryShuCongruence.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-nss-publication/lean/.lake/build/lib/lean/Conjectures/NemethSeberryShuFourierSpectral.olean",
+        "Conjectures/NemethSeberryShuFourierSpectral.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.NemethSeberryShuFourierSpectral.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-nss-publication/lean/.lake/build/lib/lean/Conjectures/NemethSeberryShuDeterminant.olean",
+        "Conjectures/NemethSeberryShuDeterminant.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.NemethSeberryShuDeterminant.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-nss-publication/lean/.lake/build/lib/lean/Conjectures/NemethSeberryShuCounting.olean",
+        "Conjectures/NemethSeberryShuCounting.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.NemethSeberryShuCounting.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-nss-publication/lean/.lake/build/lib/lean/Conjectures/NemethSeberryShuLogSeparation.olean",
+        "Conjectures/NemethSeberryShuLogSeparation.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.NemethSeberryShuLogSeparation.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-nss-publication/lean/.lake/build/lib/lean/Conjectures/NemethSeberryShuQuadratic.olean",
+        "Conjectures/NemethSeberryShuQuadratic.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.NemethSeberryShuQuadratic.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-nss-publication/lean/.lake/build/lib/lean/Conjectures/NemethSeberryShuPermanentExpansion.olean",
+        "Conjectures/NemethSeberryShuPermanentExpansion.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.NemethSeberryShuPermanentExpansion.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-nss-publication/lean/.lake/build/lib/lean/Conjectures/NemethSeberryShuProfile.olean",
+        "Conjectures/NemethSeberryShuProfile.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.NemethSeberryShuProfile.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-nss-publication/lean/.lake/build/lib/lean/Conjectures/NemethSeberryShuAsymptoticReduction.olean",
+        "Conjectures/NemethSeberryShuAsymptoticReduction.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.NemethSeberryShuAsymptoticReduction.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-nss-publication/lean/.lake/build/lib/lean/Conjectures/NemethSeberryShuSwapLipschitz.olean",
+        "Conjectures/NemethSeberryShuSwapLipschitz.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.NemethSeberryShuSwapLipschitz.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-nss-publication/lean/.lake/build/lib/lean/Conjectures/NemethSeberryShuNearFull.olean",
+        "Conjectures/NemethSeberryShuNearFull.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.NemethSeberryShuNearFull.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-nss-publication/lean/.lake/build/lib/lean/Conjectures/NemethSeberryShuExchangeCount.olean",
+        "Conjectures/NemethSeberryShuExchangeCount.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.NemethSeberryShuExchangeCount.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-nss-publication/lean/.lake/build/lib/lean/Conjectures/NemethSeberryShuNearFullCounting.olean",
+        "Conjectures/NemethSeberryShuNearFullCounting.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.NemethSeberryShuNearFullCounting.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-nss-publication/lean/.lake/build/lib/lean/Conjectures/NemethSeberryShuNearFullCountingPrefactor.olean",
+        "Conjectures/NemethSeberryShuNearFullCountingPrefactor.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.NemethSeberryShuNearFullCountingPrefactor.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-nss-publication/lean/.lake/build/lib/lean/Conjectures/NemethSeberryShuRookInclusionExclusion.olean",
+        "Conjectures/NemethSeberryShuRookInclusionExclusion.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.NemethSeberryShuRookInclusionExclusion.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-nss-publication/lean/.lake/build/lib/lean/Conjectures/NemethSeberryShuAlternativePairContraction.olean",
+        "Conjectures/NemethSeberryShuAlternativePairContraction.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.NemethSeberryShuAlternativePairContraction.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-nss-publication/lean/.lake/build/lib/lean/Conjectures/NemethSeberryShuAlternativePairCounting.olean",
+        "Conjectures/NemethSeberryShuAlternativePairCounting.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.NemethSeberryShuAlternativePairCounting.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-nss-publication/lean/.lake/build/lib/lean/Conjectures/NemethSeberryShuAlternativePairing.olean",
+        "Conjectures/NemethSeberryShuAlternativePairing.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.NemethSeberryShuAlternativePairing.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-nss-publication/lean/.lake/build/lib/lean/Conjectures/NemethSeberryShuAlternativePairCoefficient.olean",
+        "Conjectures/NemethSeberryShuAlternativePairCoefficient.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.NemethSeberryShuAlternativePairCoefficient.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-nss-publication/lean/.lake/build/lib/lean/Conjectures/NemethSeberryShuPairingGeometric.olean",
+        "Conjectures/NemethSeberryShuPairingGeometric.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.NemethSeberryShuPairingGeometric.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-nss-publication/lean/.lake/build/lib/lean/Conjectures/NemethSeberryShuPairingGeometricSeries.olean",
+        "Conjectures/NemethSeberryShuPairingGeometricSeries.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.NemethSeberryShuPairingGeometricSeries.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-nss-publication/lean/.lake/build/lib/lean/Conjectures/NemethSeberryShuRookCoefficients.olean",
+        "Conjectures/NemethSeberryShuRookCoefficients.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.NemethSeberryShuRookCoefficients.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-nss-publication/lean/.lake/build/lib/lean/Conjectures/NemethSeberryShuRookContractionBound.olean",
+        "Conjectures/NemethSeberryShuRookContractionBound.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.NemethSeberryShuRookContractionBound.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-nss-publication/lean/.lake/build/lib/lean/Conjectures/NemethSeberryShuRookCycleCount.olean",
+        "Conjectures/NemethSeberryShuRookCycleCount.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.NemethSeberryShuRookCycleCount.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-nss-publication/lean/.lake/build/lib/lean/Conjectures/NemethSeberryShuRookRateBounds.olean",
+        "Conjectures/NemethSeberryShuRookRateBounds.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.NemethSeberryShuRookRateBounds.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-nss-publication/lean/.lake/build/lib/lean/Conjectures/NemethSeberryShuRookComparison.olean",
+        "Conjectures/NemethSeberryShuRookComparison.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.NemethSeberryShuRookComparison.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-nss-publication/lean/.lake/build/lib/lean/Conjectures/NemethSeberryShuRookUniformEstimate.olean",
+        "Conjectures/NemethSeberryShuRookUniformEstimate.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.NemethSeberryShuRookUniformEstimate.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/home/cinna/sc-nss-publication/lean/.lake/build/lib/lean/Conjectures/NemethSeberryShu.olean",
+        "Conjectures/NemethSeberryShu.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.NemethSeberryShu.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "/tmp/sc-nss-complete-audit/TargetAudit.lean"
+      ],
+      "exit_code": 0,
+      "log": "audit.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "python3",
+        "/home/cinna/sc-nss-publication/scripts/replay_lean.py",
+        "--root",
+        "Conjectures.NemethSeberryShu",
+        "--per-module"
+      ],
+      "exit_code": 0,
+      "log": "replay.log"
+    }
+  ],
+  "all_owned_audit": {
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "declarations": 667,
+    "modules": 32,
+    "private_declarations": 243,
+    "raw_declarations": 667,
+    "required": 29,
+    "tag": "passed",
+    "theorems": 577
+  },
+  "full_repository_gate": "not run by this target-scoped helper",
+  "status": "PASS"
+}
