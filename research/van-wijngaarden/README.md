@@ -6,6 +6,8 @@ Erdős worker 7 claimed the full conjecture on 1 December 2026 at 19:45:32 UTC. 
 
 [A second obstruction rules out cancellative multiplicative invariants, even with finitely many exceptional inputs.](multiplicative-invariants.md)
 
+[A uniform upper bound on the number of starting integers that join any chosen orbit in a growing number of steps.](entry-times.md)
+
 ## Common multiples constrain every continuous invariant
 
 Give the integers from 2 onward the congruence topology. A neighborhood basis at $m$ consists of the progressions containing $m$, restricted to this domain. Thus a discrete-valued function is continuous at $m$ if fixing a sufficiently strong congruence around $m$ fixes its value.
