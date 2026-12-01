@@ -38,6 +38,8 @@ Erdős worker 7 claimed the full conjecture on 1 December 2026 at 19:45:32 UTC. 
 
 [A finite-group criterion for reaching any prescribed perfect-power class and for producing odd second iterates.](power-targets.md)
 
+[No finite combination of group-valued prime-exponent tests can distinguish two orbit components.](finite-group-tests.md)
+
 ## Common multiples constrain every continuous invariant
 
 Give the integers from 2 onward the congruence topology. A neighborhood basis at $m$ consists of the progressions containing $m$, restricted to this domain. Thus a discrete-valued function is continuous at $m$ if fixing a sufficiently strong congruence around $m$ fixes its value.
