@@ -8,4 +8,6 @@ The [order sieve](order-sieve.md) bounds how many exceptions can lie in an arbit
 
 For a fixed input, the [period-lift proof](period-lifts.md) and [effective bounds](effective-lifts.md) limit the multiples of the binary period at which centered and endpoint tests can succeed. The [off-center classification](off-center-quadratics.md) determines all possible cofactors permitting a linear or quadratic polynomial factor at any other interior slope.
 
+At two thirds of a period, [cubic factors](off-center-cubics.md) exclude infinitely many new cofactor families. Independently, the [cyclic binary digit theorem](cyclic-digits.md) forces a composite or unit difference for every integer above 105 with at most seven ones in binary and gives a sharp modular obstruction for arbitrary inputs.
+
 The missing step is pointwise. Even an arbitrarily sparse infinite sequence of exceptions could satisfy the counting theorem. A fixed finite collection of local tests also misses all sufficiently large odd multiples of its product. A proof needs either witnesses that move with the integer or additional restrictions on every integer surviving the sieve.
