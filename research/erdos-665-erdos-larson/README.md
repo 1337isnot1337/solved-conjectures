@@ -68,6 +68,8 @@ A [symmetric-group character calculation](character-test.md) makes all indexed p
 
 The [signed permutation construction](integer-permutations.md) proves Barth's two derangement-lattice inclusions in every order. It shows that integer solvability of the ordered-pair equations persists under a bounded-intersection condition on the marked graph.
 
+The [erased-grid theorem](grid-erasures.md) gives a unique plane completion from the pair equations on the retained cells. With at least one row’s worth of bounded erasures this gives another equivalent formulation of the full conjecture.
+
 ## Remaining question
 
 Does the set of orders of planes admitting these bounded intersections have bounded gaps for some fixed $K$? Prime-power orders supply such sets through conics, but have arbitrarily long gaps. The embedding theorem gives a conditional negative answer if all plane orders are prime powers. The equivalence above supplies neither an unconditional gap theorem nor planes of non-prime-power order.
