@@ -6,4 +6,6 @@ Both questions remain open in this package. The [pair-sieve argument](all-expone
 
 A [tail-width argument](tail-width.md) also excludes arbitrarily many terms in a short terminal block after a fixed nonempty prefix, for every fixed exponent greater than two.
 
+The [large-prime obstruction to a local sieve](large-prime-barrier.md) shows that for every fixed $1<b<3/2$ and every large largest index $N$, there are $2^{N-o(N)}$ sums starting with $1!$ and having no prime factor up to $N^b$.
+
 The [source and claim record](sources.md) gives the search and the 24-hour cutoff. [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1224)
