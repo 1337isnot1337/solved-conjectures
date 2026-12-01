@@ -50,7 +50,7 @@ The [quantitative comparison](plane-gaps.md) bounds the optimal deficit in terms
 
 A [direct interpolation theorem](interpolation.md) shows that one design at a sample size controls the worst deficit in a full interval of $2t+2$ consecutive sizes to within three. It also localizes where a negative answer would force long runs of bad sizes.
 
-At sizes [just below squares](below-squares.md), the nearest plane order gives an exact formula for the optimum. In particular, every candidate universal constant for the full conjecture must be at least four.
+At sizes [just below squares](below-squares.md), the nearest plane order gives an exact formula for the optimum. In particular, every candidate universal constant for the full conjecture must be at least four. The [constant and gap bounds](constant-and-gaps.md) show that a constant below five forces every sufficiently large member of an explicit progression to be a plane order.
 
 ## Remaining question
 
