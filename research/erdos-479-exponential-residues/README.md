@@ -15,3 +15,5 @@ These [genuine solution clusters occur in every prescribed residue progression](
 An [elementary second-moment theorem](normal-order.md) finds a growing number of semiprime solutions for a density-one set of input residues, above every fixed power of the input smaller than its square root.
 
 A [quadratic character obstruction](quadratic-obstruction.md) shows why an admissible core can have infinitely many extensions but no multiple solving the original congruence. There are also infinitely branching extensions of the Lehmers’ seed that preserve this necessary character condition.
+
+The [two-exponent proof](two-exponents.md) removes the size hypothesis and carries arbitrary compatible congruence conditions at every step, including from the empty initial product. It uses Dirichlet and elementary arithmetic.
