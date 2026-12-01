@@ -32,6 +32,21 @@ For fixed $m$ and $x\equiv m\pmod {m^2D}$, write $x=ma$ with $a\equiv1\pmod {mD}
 
 Conversely suppose $\sigma(n)/\sigma(m)\in H$. For any $M$, take witnesses $a,b$ at modulus $Mmn$ for this ratio. Then $ma,nb$ represent the desired input residues and $\sigma(ma)=\sigma(nb)$ exactly. Multiplying both starts by the same fresh prime congruent to 1 modulo $M$ makes both starts arbitrarily large. This proves the characterization.
 
+## What an obstruction would imply
+
+The subgroup $H$ contains a positive integer in every prescribed residue class, even with extra congruences imposed simultaneously. Indeed fix $d\ge1$ and a modulus $M$. Take a prime $p\equiv1\pmod {MD}$. Then $p^{d-1}\equiv1\pmod D$, so $\sigma(p^{d-1})\in H$, while $\sigma(p^{d-1})\equiv d\pmod M$. This works at arbitrarily fine precision around every positive integer. Therefore any finite-valued multiplicative character that equals 1 on $H$ and is continuous at every positive integer equals 1 on every positive rational.
+
+There is also an exact test using characters with no assumed continuity. A homomorphism $\chi$ from the positive rationals to a finite multiplicative group is 1 on $H$ if and only if there exists $D_0$ such that $\chi(\sigma(a))=1$ for every $a\equiv1\pmod {D_0}$. One direction uses the stabilizing modulus $D$. For the other, compute $\chi(r)$ from any two witnesses at modulus $D_0$ for $r\in H$.
+
+On the integers coprime to $D_0$, this last condition forces $a\mapsto\chi(\sigma(a))$ to be a group character of the units modulo $D_0$. To see the dependence on the residue, take $u,v$ in the same unit class and choose $t$ in its inverse class, coprime to $uv$, by the Chinese remainder theorem. Then $\chi(\sigma(u))\chi(\sigma(t))=\chi(\sigma(v))\chi(\sigma(t))=1$. To multiply classes, take coprime representatives, again by the Chinese remainder theorem. Writing $\psi$ for this unit character, for every prime $p\nmid D_0$ and every $j\ge1$ we obtain
+
+```math
+\chi(1+p+\cdots+p^j)=\psi(p)^j,\qquad
+\chi(1+p^j)=\psi(p)^j .
+```
+
+The second identity follows by dividing $\sigma(p^{2j-1})$ by $\sigma(p^{j-1})$. Conversely, because $G$ is finite abelian, a ratio $r$ lies outside $H$ precisely when some character satisfying the modulus test has $\chi(r)\ne1$. In particular the congruence-approximation question for starts 2 and 5 is exactly whether any such character can detect 2, since $\sigma(5)/\sigma(2)=2$.
+
 ## Consequences for the full orbit problem
 
 At most $\lvert G\rvert$ distinct orbit components can each contain a full arithmetic progression. In fact, if two such components have progressions through $m,n$ with the same label, the closure theorem produces a one-step meeting between their progressions, so the components coincide.
