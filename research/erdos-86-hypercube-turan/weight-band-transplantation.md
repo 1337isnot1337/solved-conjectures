@@ -1,6 +1,6 @@
 # Repeating weight bands and excluding finite facet palettes
 
-There is an equivalent band formulation of the full Erdős #86 threshold. It uses any fixed number of consecutive edge layers near the center of a large cube. A band with enough edges can be repeated by changing its fixed coordinates and separating the copies by one empty edge layer. The band bound also implies that fully retained layers of positive ambient mass are incompatible with optimal density above half.
+There is an equivalent band formulation of the full Erdős #86 threshold. It uses any fixed odd number of consecutive edge layers near the center of a large cube. A band with enough edges can be repeated by changing its fixed coordinates and separating the copies by one empty edge layer. The band bound also gives a density cost for almost fully retained layers.
 
 ## The band formulation
 
@@ -28,9 +28,21 @@ For each fixed $q$, the available $d$ tends to infinity uniformly over central s
 
 For the reverse inequality, take an extremizer in $Q_N$ and divide its central ranks into intervals of length $q$, discarding at most two short end intervals. In each interval the binomial rank proportions are within a factor $1+o(1)$ of one another because $q$ is fixed and the ranks are central. The discarded ranks and the tails have vanishing mass. Thus $p_N\le s_q(N)/q+o(1)$, which gives $`\liminf_N s_q(N)\ge qp_*`$. Now let $q$ increase.
 
-## Full rank layers have an extremal cost
+### Limits and odd widths
 
-For a square-free $G\subseteq Q_N$ and any set $P$ of fully retained ranks, put
+For fixed $q$, the limit $S_q=\lim_N s_q(N)$ exists. Fix a target dimension $d$ large enough to fit $q$ central ranks and choose their start $t$. From any sufficiently large source dimension $N$, take a maximizing central interval starting at $w$. Restrict to $d$ free coordinates with the fixed bits having weight $w-t$. Averaging the unweighted sum of the rank densities over these restrictions gives exactly $s_q(N)$. At least one restriction achieves this sum or more, so $s_q(d)\ge\limsup_N s_q(N)$. This holds for all sufficiently large $d$ and proves the limit.
+
+Two separate source bands of widths $q$ and $r$ can be restricted to two fixed intervals of the same large target cube. Place the second interval one empty rank after the first, with all $q+r+1$ ranks central. Choose the two restrictions separately to maximize their sums, and retain only the two bands. Any square crossing the seam would use an edge from the empty rank. Taking the source and target dimensions to infinity gives
+
+```math
+S_{q+r+1}\ge S_q+S_r.
+```
+
+In particular $S_{2q+1}/(2q+2)\ge S_q/(q+1)$. The supremum in the band formulation can therefore be taken over odd widths. A proof of $S_q\le(q+1)/2$ at every fixed odd width would settle the full problem. A strict excess at any width produces one at a fixed odd width.
+
+## Almost fully retained layers have an extremal cost
+
+Fix $0\le\delta\le1/4$. For a square-free $G\subseteq Q_N$ and any set $P$ of ranks with density at least $1-\delta$, put
 
 ```math
 \alpha=\sum_{w\in P}2^{-(N-1)}\binom{N-1}{w}.
@@ -39,16 +51,22 @@ For a square-free $G\subseteq Q_N$ and any set $P$ of fully retained ranks, put
 Uniformly over $G,P$, as $N\to\infty$ the graph's density satisfies
 
 ```math
-p(G)\le p_*-(2p_*-1)\alpha+o(1).
+p(G)\le p_*-\bigl(2p_*-1-2\sqrt{2\delta-\delta^2}\bigr)\alpha+o(1).
 ```
 
-Consecutive full ranks are impossible. A full rank forces its neighboring central ranks to have density $O(1/N)$. For the rank immediately above it, two retained downward edges at any upper vertex would form a square with two edges in the full rank. Hence at most one such edge can be retained per upper vertex. For the rank immediately below it use the upward edges at each lower vertex.
+Choose a uniform square with bottom rank $w$. The probability that both of its bottom edges are present is at least $r_w(G)^2-O(1/N)$ for central $w$. Indeed, choose the bottom vertex, then two distinct uniform upward directions among its $d=N-w$ upward directions. Averaging the normalized count of retained pairs gives at least $(d r_w(G)^2-r_w(G))/(d-1)$ by convexity. The same argument at the top vertex uses $d=w+2$ downward directions and gives probability at least $r_{w+1}(G)^2-O(1/N)$ for both top edges. The two events are disjoint, so
+
+```math
+r_w(G)^2+r_{w+1}(G)^2\le1+O(1/N).
+```
+
+Thus central ranks in $P$ cannot be consecutive for large $N$, since $2(1-\delta)^2\ge9/8$. Each central neighbor of a rank in $P$ has density at most $b_N=\sqrt{2\delta-\delta^2}+O(N^{-1/2})$. When $\delta=0$, the stronger $O(1/N)$ bound follows by observing that at any top vertex there is at most one retained downward edge if the entire rank below is retained. The bottom-vertex argument covers the other neighbor.
 
 Fix a large integer $D$ and divide the central region into intervals of length $D$. For a central run of $u$ ranks with $1\le u\le D$, the copying bound gives sum at most $`(u+1)(p_*+\eta_N)`$, where $\eta_N\to0$ for fixed $D$. Put $`a=p_*+\eta_N`$.
 
-Consider one interval and suppose it contains $s\ge1$ full ranks. Between consecutive full ranks separated by $g\ge2$, count the first full rank but leave the next for the following interval. When $g\ge3$, the two neighboring ranks contribute $O(1/N)$ and leave $g-3$ free ranks. The contribution is at most $1+(g-2)a+O(1/N)$ by the copying bound. The formula holds also for $g=2$, when the shared neighboring rank is the only intermediate rank. The bound is $ga-(2a-1)+O(1/N)$. At the left and right boundary of the interval the copying bound and the final full rank cost at most a bounded amount above $a$ times their lengths. Hence the total is at most $Da-(2a-1)s+O(1+D/N)$, with an absolute constant. If $s=0$, this follows directly from the copying bound.
+Consider one interval and suppose it contains $s\ge1$ ranks of $P$. Between consecutive such ranks separated by $g\ge2$, count the first but leave the next for the following interval. When $g\ge3$, the two neighboring ranks contribute at most $2b_N$ and leave $g-3$ free ranks. Including the first rank, the contribution is at most $1+(g-2)a+2b_N$ by the copying bound. This upper bound also holds for $g=2$, when the shared neighboring rank is the only intermediate rank. Rewrite it as $ga-(2a-1-2b_N)$. At the left and right boundary of the interval the copying bound and the final rank of $P$ cost at most a bounded amount above $a$ times their lengths. Hence the total is at most $Da-(2a-1-2b_N)s+O(1)$, with an absolute constant. If $s=0$, this follows directly from the copying bound.
 
-Weight each interval by its ambient mass. Within an interval all binomial weights have ratio $1+o(1)$ for fixed $D$, as in the band formulation. Outside the central full intervals the total mass is $o(1)$. This gives the desired inequality up to $O(1/D)+o(1)$ for fixed $D$. Letting $D$ increase gives the uniform statement. If $`p_*>1/2`$, a sequence attaining $`p_*`$ therefore has vanishing full-layer mass for every choice of cube origin.
+Weight each interval by its ambient mass. Within an interval all binomial weights have ratio $1+o(1)$ for fixed $D$, as in the band formulation. Outside the central full intervals the total mass is $o(1)$. This gives the desired inequality up to $O(1/D)+o(1)$ for fixed $D$. Letting $D$ increase gives the uniform statement. If $`p_*>1/2`$, choose a fixed $\delta>0$ small enough that the coefficient of $\alpha$ is positive. Every sequence attaining $`p_*`$ then has vanishing ambient mass of ranks of density at least $1-\delta$, uniformly over the choice of cube origin. The full-rank cost used below is the case $\delta=0$.
 
 ## No fixed number of accurate facet templates
 
