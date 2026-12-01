@@ -13,3 +13,4 @@ The source is Erdős, Graham, Ruzsa and Straus (1975), p. 90. Read the [original
 Write $`A_k(n)=(n+1)\cdots(n+k)`$ and $`B(n)=\binom{2n}{n}`$. The target is $`A_k(n)^2\mid B(n)`$. One solution for each $`k`$ would already suffice: nested factorial divisibility would give arbitrarily large $`n`$ for each fixed $`k`$, since a witness for length $`K`$ must have $`n\geq K`$.
 
 - [Prime exponents and carry failures](prime-exponents.md) gives an exact first moment for the number of obstructing primes in every fixed power range. It isolates the joint large-prime input needed for the full conjecture.
+- [Smooth blocks with prescribed local carries](smooth-blocks.md) constructs arbitrarily smooth failures even after imposing every obligation in a prescribed finite set of primes.
