@@ -13,5 +13,6 @@ Start with $a_1=1$. Each $a_{n+1}$ is the least integer above $a_n$ for which al
 - [Fixed-prefix coverage](fixed-prefix-coverage.md) enforces any fixed initial Sidon segment while keeping a square-root count and covering almost every omitted value.
 - [Chronological repair](lexicographic-repair.md) greedily keeps a dense subset of the available marks and forces all late unexplained omissions onto explicit algebraic loci of size $O_P(\sqrt M)$.
 - [All-tail witnesses](tail-coverage.md) gives an unconditional restriction on the actual sequence. In each growing block of dyadic scales, all but a bounded number give full coverage modulo any fixed modulus after dropping any fixed seed. Every compact cyclic tail support covers its group by two positives minus one negative.
+- [Late conflict partners](late-conflict-partner.md) handles the nonsquare part of one exceptional locus with a single prescribed mark. It places the obstructing partner after the mark that needs to survive.
 
-On one exceptional locus of the repair the sufficient protection test really fails. The direct all-tail result does not give a power-saving estimate on witness collisions, which is the next issue for distinguishing the exponents.
+The remaining regime is the unrestricted chronological scan, where corrections can involve many early marks and an unbounded set of outside candidates. The all-tail result gives no power-saving estimate on collisions among their witnesses.
