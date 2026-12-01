@@ -12,6 +12,7 @@ This is equation (21) on p. 107 of [Erdős's 1951 paper](https://users.renyi.hu/
 
 - [Prior-art and coordination audit](prior-art.md)
 - [Difference of CRT residues](crt-difference-colouring.md). A colouring obstruction to forcing an early representative by a close pair. The conjecture remains open.
+- [Fourier phase crowding](crt-phase-crowding.md). A weighted permanent bound and a short-frequency estimate isolate a condition on the positions of the CRT representatives.
 - [Polynomial square factors](polynomial-square-factors.md). Rational critical points force a height bound on a class of polynomial gap constructions.
 - [Combined-modulus determinant](combined-modulus-determinant.md). The finite-range upper count has exponent floor $5929/10000$.
 - [Relative finite-range density](finite-range-density.md). The density expansion transfers with relative error when $`(6/\pi^2)c<4071/10000`$. Includes exact gaps, shorter subintervals, and a conditional extension under abc.
