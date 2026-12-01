@@ -63,3 +63,5 @@ The constant-gap necessity holds in every degree for a repeating two-prime polyn
 Changing seed families still cannot give a cycle of balanced splits. A quadratic seed cannot even reach a different quadratic family polynomially in one balanced step, and most fixed quadratic targets allow only finitely many individual integer hits. [Square completion, cycle argument and integral-point bound](changing-seed-families.md)
 
 The number of primary pseudoperfect numbers up to $X$ is $O(\sqrt X)$ without any condition on their prime factors. A large divisor gap requires a concentration of prime factors in one dyadic interval, and those concentrations have a summable tail at the square-root scale. [Proof and bound for triples of comparable primes](square-root-count.md)
+
+A second limit construction keeps every prime except a bounded number of the most recent ones correct at every late prefix, while successive primes grow by a fixed power and the reciprocal sum tends to one. No finite subset solves the equation. [Construction using a uniform short-interval theorem and the exact one-prime threshold](bounded-lag.md)
