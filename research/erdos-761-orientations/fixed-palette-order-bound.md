@@ -68,3 +68,34 @@ For $q=2$, $m$ is of order $K$, so $\rho^m\le\exp(-c_2 K\ln K)$. For $q\ge3$, $m
 ## Returning to the conjecture
 
 If $\delta(G)\le q$, then $u_q(G)=0$. Choose an integer $K$ of order $\ln n/L_q(n)$ with a sufficiently large constant. Since $L_{q-1}(K)/L_q(n)\to1$, the deletion bound is strictly below one, so $\tau_K(G)=0$. Alternatively, taking $K=s-1$ for sufficiently large $s=\chi(G)$ gives $n\ge\exp(c_q(s-1)L_{q-1}(s-1))$. The argument still allows a sufficiently large graph at any chromatic number, leaving the order-independent question open.
+
+## A lower bound when the requested palette grows
+
+There is an explicit consequence when $\chi(G)\ge\epsilon\ln n$ for fixed $\epsilon>0$. With $`\log^* x`$ the least number of applications of the natural logarithm that takes $x$ to at most one, the same argument yields
+
+```math
+\delta(G)\ \ge\ \log^*n-O_\epsilon(1+\log^*(\log^*n)).
+```
+
+Since the fixed-$`q`$ constants above depend on $q$, we give the uniform estimate separately. For $r\ge1$ set $T_1(r)=6$ and, for $q\ge2$, define
+
+```math
+k=T_{q-1}(8qr),\qquad
+T_q(r)=\left\lceil\exp\big(64q(r+1)(k+q+1)\big)\right\rceil .
+```
+
+For all $K\ge T_q(r)$ the deletion bound holds with first term $n e^{-rK}$ and second term $B_q u_q(H)$, taking $B_1=8$ and $B_q=2B_{q-1}$. At $q=1$ the first term can be zero. To verify the constants, take $a=8q$ in the recording argument. For $D\ge e^{100(q+1)}$, the total record size fraction is at most $x=36q\ln D/D\le1/2$. Its log count is at most $2v x\ln(e/x)+vx\ln q\le 6v x\ln D$. Including the exceptions, the factor $B_{q-1}$ and the division by two, one may take $A_q=2^{10q+10}$ in the one-step bound. With the displayed threshold and $D\ge K/2$ we have $A_q(\ln D)^2/D\le2A_q(\ln K)^2/K\le K^{-1/2}\le e^{-8qrk}$. For example the middle inequality follows from $z/2-2\ln z\ge\ln(2A_q)$ for $z=\ln K\ge64q(r+1)(k+q+1)$, where the left side increases. The induction hypothesis at $k$ therefore gives a shrink factor at most $2e^{-8qrk}\le e^{-4qrk}$. There are at least $K/(4qk)$ steps. Summing the geometric error as before gives the claimed uniform bound.
+
+For completeness the tower height of this explicit threshold is at most $`q-1+O_r(1+\log^*q)`$. To see this, expand the recursion, writing $r_q=r$ and $r_{i-1}=8i r_i$. Thus $r_i\le 8^q q!r$. With $M=256(q+1)^2(8^q q!r+1)$, each successive threshold $y$ is at most $\exp(M(y_{\rm old}+1))$, including the ceiling. Start a comparison tower at $E_0=20M$ and put $E_{j+1}=\exp(E_j)$. Initially $M(6+1)\le E_0/2$. If $M(y_{\rm old}+1)\le E_j/2$, then $M(y+1)\le M(\exp(E_j/2)+1)\le E_{j+1}/2$. Hence $T_q(r)\le E_{q-1}$ and $`\log^*(20M)=O_r(1+\log^*q)`$ gives the stated height.
+
+Finally set $q=\delta(G)$ and $r=2+2/\epsilon$. When $s=\chi(G)\ge\epsilon\ln n$ and $n$ is large, $n e^{-r(s-1)}<1$. If $s-1\ge T_q(r)$ the uniform estimate would imply $\tau_{s-1}(G)=0$, a contradiction. Thus $s\le T_q(r)$. Since $n\le e^{s/\epsilon}$, we obtain $`\log^*n\le q+O_\epsilon(1+\log^*q)`$. When $`q\ge\log^*n`$ the stated lower bound already holds, and otherwise substitute $`\log^*q\le\log^*(\log^*n)`$ in the error term.
+
+## Counting disjoint cycles in a possible counterexample
+
+Let $\nu(G)$ be the maximum number of vertex-disjoint undirected cycles in $G$. By Erdős–Pósa there is a set $S$ of at most $O(\nu(G)\ln(2+\nu(G)))$ vertices meeting all cycles. Its complement is a forest, so $\chi(G[S])\ge\chi(G)-2$. If $\delta(G)\le q$, the same orientation hypothesis holds on $G[S]$. Applying the order bound there shows that for fixed $q\ge2$ and sufficiently large $s=\chi(G)$,
+
+```math
+\nu(G)\ge \exp(c'_q sL_{q-1}(s)).
+```
+
+Indeed the size of $S$ must be at least $\exp(\Omega_q(sL_{q-1}(s)))$, and $\nu\ln(2+\nu)$ grows at most quadratically in $\nu$. Thus a hypothetical family of counterexamples must support this many independently orientable vertex-disjoint cycles even on each of its high-chromatic subgraphs. Orienting the packed cycles by themselves forces each to use at least two colours. To force more colours one also needs to use their interactions. [Erdős and Pósa, *On independent circuits contained in a graph*](https://combinatorica.hu/~p_erdos/1965-05.pdf)
