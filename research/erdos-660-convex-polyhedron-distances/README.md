@@ -24,4 +24,6 @@ The full conjecture remains open. [The first checkpoint](coaxial-circles.md) pro
 
 [The triangle placement argument](two-forms-no-four-coplanar.md) gives the conjectured coefficient for convex polyhedra with no four coplanar vertices when Euclidean lengths preserve a second quadratic form. For a form with distinct eigenvalues, a fixed deficit requires a positive fraction of repeated displacements outside its two scalar plane directions, with arbitrary coplanar layer sizes allowed.
 
+[The translation overlap bound](two-form-translation-overlaps.md) limits individual noneigenaxis translations to $O(n^{5/9})$ matches when the joint palette of a triaxial second form has size $O(n)$. It also makes the total contribution of eigenaxis translations to the triangle count subcubic.
+
 [Prior-art and claim check](prior-art.md).
