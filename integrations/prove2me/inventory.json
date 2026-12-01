@@ -271,6 +271,62 @@
       ]
     },
     {
+      "id": "erdos-galvin-hajnal-four-configuration-avoidance",
+      "title": "Erdős–Galvin–Hajnal four-configuration avoidance, relative independence",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1975-24.pdf",
+      "scope": "Problem 9/C. Relative to consistency of ZFC, existence of an aleph-one chromatic triple system on the first uncountable ordinal omitting the four indicated configurations is independent of ZFC.",
+      "difficulty": "advanced",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-galvin-hajnal-four-configuration-avoidance/CH-WITNESS.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-galvin-hajnal-four-configuration-avoidance/REVIEW.md",
+      "catalogue": [
+        "erdos-galvin-hajnal-four-configuration-avoidance"
+      ],
+      "deferred_reason": "The headline statement concerns consistency and forcing over a formal theory. A direct compatibility payload needs a representation of the theory, sentence and model or proof translations. An ordinary combinatorial theorem inside one specified model would capture only one part."
+    },
+    {
+      "id": "erdos-galvin-hajnal-link-path-partition",
+      "title": "Erdős–Galvin–Hajnal tight link-path partition, relative independence",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1975-24.pdf",
+      "scope": "Problem 8/E. Relative to consistency of ZFC, existence of a triple system on the first uncountable ordinal omitting the three-edge tight path and with no uncountable independent set is independent of ZFC.",
+      "difficulty": "advanced",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-galvin-hajnal-link-path-partition/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-galvin-hajnal-link-path-partition/REVIEW.md",
+      "catalogue": [
+        "erdos-galvin-hajnal-link-path-partition"
+      ],
+      "deferred_reason": "The headline statement concerns consistency and forcing over a formal theory. A direct compatibility payload needs a representation of the theory, sentence and model or proof translations. An ordinary combinatorial theorem inside one specified model would capture only one part."
+    },
+    {
+      "id": "erdos-galvin-hajnal-repeated-pair-partition",
+      "title": "Erdős–Galvin–Hajnal repeated-pair partition, relative independence",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1975-24.pdf",
+      "scope": "Problem 8/D. Relative to consistency of ZFC, whether every triple system on the first uncountable ordinal contains either an uncountable independent set or the six-vertex repeated-pair pattern is independent of ZFC.",
+      "difficulty": "advanced",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-galvin-hajnal-repeated-pair-partition/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-galvin-hajnal-repeated-pair-partition/REVIEW.md",
+      "catalogue": [
+        "erdos-galvin-hajnal-repeated-pair-partition"
+      ],
+      "deferred_reason": "The headline statement concerns consistency and forcing over a formal theory. A direct compatibility payload needs a representation of the theory, sentence and model or proof translations. An ordinary combinatorial theorem inside one specified model would capture only one part."
+    },
+    {
+      "id": "erdos-galvin-hajnal-shelah-graph-avoidance",
+      "title": "Erdős–Galvin–Hajnal Shelah graph avoidance, relative independence",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1975-24.pdf",
+      "scope": "Problem 4. Relative to consistency of ZFC, existence of a graph of size and chromatic number aleph one avoiding Shelah graphs is independent over ZFC with GCH.",
+      "difficulty": "advanced",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-galvin-hajnal-shelah-graph-avoidance/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-galvin-hajnal-shelah-graph-avoidance/REVIEW.md",
+      "catalogue": [
+        "erdos-galvin-hajnal-shelah-graph-avoidance"
+      ],
+      "deferred_reason": "The headline statement concerns consistency and forcing over a formal theory. A direct compatibility payload needs a representation of the theory, sentence and model or proof translations. An ordinary combinatorial theorem inside one specified model would capture only one part."
+    },
+    {
       "id": "erdos-gyarfas-point-degree-spectrum",
       "title": "Erdős–Gyárfás’s linear deficit in the point-degree spectrum",
       "status": "lean_complete",
@@ -462,6 +518,66 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/lean/Conjectures/GawronUlasPartitionSigns.lean",
       "catalogue": [
         "gawron-ulas-partition-signs"
+      ]
+    },
+    {
+      "id": "gravgaard-lee-diameter-condition",
+      "title": "Gravgaard–Lee’s exact diameter threshold for arbitrarily many large-digit Lüroth sets",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/html/2506.12513v2#S2.SS1",
+      "scope": "For any finite sequence of thresholds kᵢ≥2 with total a=∑(kᵢ−1)/(kᵢ(kᵢ−1)−1)≥1, the ordinary sum of the corresponding large-digit Lüroth sets is exactly (0,a].",
+      "difficulty": "advanced",
+      "mission": "gravgaard-lee-diameter-condition",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/gravgaard-lee-diameter-condition/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/gravgaard-lee-diameter-condition/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/GravgaardLeeDiameter.lean",
+      "catalogue": [
+        "gravgaard-lee-diameter-condition"
+      ]
+    },
+    {
+      "id": "gravgaard-lee-large-luroth",
+      "title": "Gravgaard–Lee’s large-digit Lüroth two-summand interval",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/html/2506.12513v2#S2.SS2",
+      "scope": "For every natural k≥2 and every real x with 0<x≤1/(k−1), x is a sum of two infinite Lüroth expansions each of whose digits is at least k.",
+      "difficulty": "intermediate",
+      "mission": "gravgaard-lee-large-luroth",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/gravgaard-lee-large-luroth/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/gravgaard-lee-large-luroth/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/GravgaardLeeLargeLuroth.lean",
+      "catalogue": [
+        "gravgaard-lee-large-luroth"
+      ]
+    },
+    {
+      "id": "gravgaard-lee-mixed-luroth",
+      "title": "Gravgaard–Lee’s mixed bounded-digit Lüroth interval",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/html/2506.12513v2#S2.SS1",
+      "scope": "Every real number from 2879/3520 through 2 is the sum of infinite Lüroth expansions with digits in {2,3} and {2,3,4} respectively.",
+      "difficulty": "advanced",
+      "mission": "gravgaard-lee-mixed-luroth",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/gravgaard-lee-mixed-luroth/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/gravgaard-lee-mixed-luroth/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/GravgaardLeeMixedLuroth.lean",
+      "catalogue": [
+        "gravgaard-lee-mixed-luroth"
+      ]
+    },
+    {
+      "id": "gravgaard-lee-upper-lower-luroth",
+      "title": "Gravgaard–Lee’s exact upper/lower Lüroth sum interval",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/html/2506.12513v2#S2.SS1",
+      "scope": "For every natural k≥2, the sum of the sets with all Lüroth digits at most k and at least k is exactly (a,1+a], where a=(k−1)/(k(k−1)−1).",
+      "difficulty": "advanced",
+      "mission": "gravgaard-lee-upper-lower-luroth",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/gravgaard-lee-upper-lower-luroth/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/gravgaard-lee-upper-lower-luroth/LEAN_REVIEW.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/GravgaardLeeUpperLower.lean",
+      "catalogue": [
+        "gravgaard-lee-upper-lower-luroth"
       ]
     },
     {
@@ -897,6 +1013,21 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/UlasDisjointSquareBlocks.lean",
       "catalogue": [
         "ulas-disjoint-square-blocks"
+      ]
+    },
+    {
+      "id": "vishnyakova-root-radius",
+      "title": "Vishnyakova’s sharp weighted interpolation root disk",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/abs/2608.03723v1",
+      "scope": "For n≥1 and β>0, let the monic transformed polynomial have arbitrary roots −aᵢ in [−1,0]. Every zero z of the corresponding inverse interpolation polynomial obeys |z+β/2|≤n−1+β/2.",
+      "difficulty": "advanced",
+      "mission": "vishnyakova-root-radius",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/vishnyakova-root-radius/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/vishnyakova-root-radius/ROOT_REVIEW.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/VishnyakovaRootRadius.lean",
+      "catalogue": [
+        "vishnyakova-root-radius"
       ]
     },
     {

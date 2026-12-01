@@ -1,0 +1,7 @@
+For any natural number n and any real numbers aᵢ indexed by the integers from 0 through n − 1, the transformed real polynomial is the product of the factors (X + aᵢ) over those indices. For n = 0 the empty product is the constant polynomial 1.
+
+For any real b and natural number k, the rising product is the real product of (b + j) for all integers j from 0 through k − 1. It equals 1 when k = 0 and equals 0 when b = −j for some index in the product.
+
+For any natural number k, the falling polynomial is the complex polynomial given by the product of (Z − j) for all integers j from 0 through k − 1, viewing each j as a complex constant. It equals the constant polynomial 1 at k = 0.
+
+For any natural number n, any real b, and any list of real numbers aᵢ indexed from 0 through n − 1, let cₖ be the coefficient of degree k in the real polynomial that is the product of (X + aᵢ) over all i. Define Rₖ as the real product of (b + j) for integers j from 0 through k − 1, and Fₖ(Z) as the complex polynomial obtained by multiplying (Z − j) over the same indices, with both empty products equal to 1. The interpolation polynomial is the sum of (cₖ/Rₖ)·Fₖ(Z) over k from 0 through n, with the ratio computed in the reals and then viewed as a complex coefficient. A term with Rₖ = 0 contributes the zero polynomial under the convention for real division by zero. At n = 0 the interpolation polynomial is the constant 1.

@@ -63,7 +63,8 @@ def check_axioms(output, theorem):
     print(output.strip(), flush=True)
     axioms = re.search(r"depends on axioms: \[([^\]]*)\]", output)
     if axioms:
-        if set(axioms[1].split(", ")) - STANDARD_AXIOMS:
+        reported = {axiom.strip() for axiom in axioms[1].split(",")}
+        if reported - STANDARD_AXIOMS:
             raise ValueError(f"Unexpected axioms for {theorem}: {axioms[1]}")
     elif "does not depend on any axioms" not in output:
         raise ValueError(f"Missing axiom audit output for {theorem}")

@@ -37,6 +37,67 @@ SHOWCASES = {
   exact ⟨t, ht, by simpa only [mul_assoc] using (lt_div_iff₀ hden).mp hr⟩""",
         },
     ),
+    "sonntag-teichert": (
+        "SonntagTeichert",
+        {"incident_vertices_connected": """by
+  classical
+  intro x y hx hy
+  by_contra hxy
+  let reachable := Relation.ReflTransGen (CoOccur A) x
+  let X := Finset.univ.filter reachable
+  let Y := Finset.univ.filter (fun z => ¬ reachable z)
+  have memX (z : Fin n) : z ∈ X ↔ reachable z := by simp [X]
+  have memY (z : Fin n) : z ∈ Y ↔ ¬ reachable z := by simp [Y]
+  have disjoint : Disjoint X Y :=
+    Finset.disjoint_left.mpr (fun z hzX hzY => (memY z).mp hzY ((memX z).mp hzX))
+  have edge (S : Finset (Fin n)) :
+      S ∈ Sonntag.blocker (Sonntag.neighbourhoods A) ↔ MinimalDominating A S := by
+    rw [Sonntag.minimal_domination_blocker]
+    constructor
+    · intro hs
+      refine ⟨hs.1, ?_⟩
+      intro T hsub hne hdom
+      exact hne (Finset.Subset.antisymm hsub (hs.2 hdom hsub))
+    · intro hs
+      refine ⟨hs.1, ?_⟩
+      intro T hdom hsub
+      by_cases heq : T = S
+      · subst T
+        exact le_rfl
+      · exact False.elim (hs.2 T hsub heq hdom)
+  have partition (S : Finset (Fin n))
+      (hs : S ∈ Sonntag.blocker (Sonntag.neighbourhoods A)) : S ⊆ X ∨ S ⊆ Y := by
+    by_cases hAny : ∃ z ∈ S, reachable z
+    · obtain ⟨z, hz, hreach⟩ := hAny
+      left
+      intro w hw
+      exact (memX w).mpr (hreach.tail ⟨S, (edge S).mp hs, hz, hw⟩)
+    · right
+      intro z hz
+      exact (memY z).mpr (fun hreach => hAny ⟨z, hz, hreach⟩)
+  refine Sonntag.tournament_no_separation A ?_ ?_ X Y disjoint partition ?_ ?_
+  · intro u v huv
+    by_cases heq : u = v
+    · subst v
+      exact False.elim (h.1 u huv)
+    · exact (h.2 u v heq).mp huv
+  · intro u v hne
+    by_cases huv : A u v
+    · exact Or.inl huv
+    · exact Or.inr (not_not.mp (fun hvu => huv ((h.2 u v hne).mpr hvu)))
+  · obtain ⟨S, hs, hxS⟩ := hx
+    have he := (edge S).mpr hs
+    refine ⟨S, he, ⟨x, hxS⟩, ?_⟩
+    rcases partition S he with hLeft | hRight
+    · exact hLeft
+    · exact False.elim ((memY x).mp (hRight hxS) Relation.ReflTransGen.refl)
+  · obtain ⟨S, hs, hyS⟩ := hy
+    have he := (edge S).mpr hs
+    refine ⟨S, he, ⟨y, hyS⟩, ?_⟩
+    rcases partition S he with hLeft | hRight
+    · exact False.elim (hxy ((memX y).mp (hLeft hyS)))
+    · exact hRight"""},
+    ),
     "wang-yang-fuss-narayana": (
         "WangYangFussNarayana",
         {"fuss_narayana_conjecture":
