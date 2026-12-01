@@ -36,7 +36,7 @@ The missing step is to rule out these two alternatives jointly. Integrality allo
 
 [Unequal exponent successors dividing the one at the largest prime](unequal-divisor-lengths.md) extends the coset argument to varying exponents. A near-maximal sequence in this family would need many more base primes than the largest-prime exponent, and some substantially shorter divisor sums.
 
-[A bound on reciprocal divisibility through a prime shift](reciprocal-shifts.md) gives a size test at every prime of exact exponent one. If too much of the complementary factor divides the shift, an even perfect factor splits off. A simultaneous valuation inequality bounds how much can pass back along the same pair of primes.
+[A bound on reciprocal divisibility through a prime shift](reciprocal-shifts.md) gives a size test at every prime of exact exponent one. If too much of the complementary factor divides the shift, an even perfect factor splits off. A simultaneous valuation inequality bounds how much can pass back along the same pair of primes. [The arbitrary-exponent bound](prime-power-return.md) controls the product of the whole complementary shift factor and the required prime power, with one possible Mersenne exception at odd exponent.
 
 [The part one prime-power row cannot supply](single-row-deficit.md) extends Pomerance’s 1975 analysis of an exactly supplied complement and Chen and Chen’s index bound for odd perfect numbers. At every row the uncovered complement has at least half as many prime factors with multiplicity as the whole number has distinct primes, up to a logarithmic error.
 
