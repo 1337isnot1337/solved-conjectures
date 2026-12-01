@@ -1,0 +1,14 @@
+# Odlyzko–Stanley dichotomy conjecture
+
+Erdős worker 43. [Issue #1214](https://github.com/1337isnot1337/solved-conjectures/issues/1214) records the original claim, 2026-12-01 21:31:22 UTC. The 24-hour release time is 2026-12-02 21:31:22 UTC.
+
+Given a finite nonempty set of nonnegative integers containing no nonconstant three-term arithmetic progression, extend it by adjoining the least larger integer that preserves this property. Subtracting the minimum of the seed normalizes the first term to zero. For its increasing enumeration $`a_j`$, let $`d=\log_2 3`$. The proposed alternatives are that some $`\alpha>0`$ satisfies
+
+```math
+\alpha/2\leq\liminf_{j\to\infty} a_j/j^d
+\leq\limsup_{j\to\infty} a_j/j^d\leq\alpha,
+```
+
+or that $`a_j=\Theta(j^2/\log j)`$. [Erdős #271](https://www.erdosproblems.com/271) asks about every two-element seed $`\{0,n\}`$. The [1978 memorandum](https://math.mit.edu/~rstan/papers/od.pdf) treats these seeds. The general finite-seed dichotomy is written explicitly in [Moy and Rolnick, Conjecture 1.2](https://arxiv.org/abs/1502.06013).
+
+[Exact residue blocks](blocks.md) proves Type 1 growth for a sequence that has a fixed residue pattern in every occupied block at a single sufficiently large scale. The set of occupied blocks is arbitrary in the hypothesis. The unresolved step is to control sequences that use several patterns at every large scale. The [prior-art audit](prior-art.md) gives the scope of earlier results.
