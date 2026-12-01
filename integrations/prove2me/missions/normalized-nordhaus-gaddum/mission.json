@@ -1,0 +1,41 @@
+{
+  "name": "Kempton–Zaitzeff–Muthuprakash normalized Laplacian complement gap",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeNormalizedNordhausGaddum.square_root_gap",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeNormalizedNordhausGaddum",
+      "title": "Kempton–Zaitzeff–Muthuprakash normalized Laplacian complement gap — definitions",
+      "file": "Definitions/Def_Prove2MeNormalizedNordhausGaddum.lean",
+      "natural_language_statement": "The normalized Laplacian is D⁻¹ᐟ²(D−A)D⁻¹ᐟ² with zero inverse square root at isolated vertices. The eigenvalue is second from the bottom with multiplicity.",
+      "source": "Kempton, Zaitzeff and Muthuprakash, arXiv:2606.12751v1, Conjecture 2, https://arxiv.org/html/2606.12751v1#S4.SS2",
+      "tags": [
+        "spectral-graph-theory",
+        "normalized-laplacian"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "e392205729618ad44e0307a4363613997d48c98dc9aaaa9159853f26b4a975c8"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeNormalizedNordhausGaddum.square_root_gap",
+      "title": "Uniform inverse-square-root gap",
+      "file": "missions/normalized-nordhaus-gaddum/goal.lean",
+      "natural_language_statement": "There exists an absolute real constant c > 0 such that for every n ≥ 3 and every simple n-vertex graph G, the sum of its second-smallest normalized Laplacian eigenvalue and that of its complement is at most 2 − c/√n. [Original source](https://arxiv.org/html/2606.12751v1#S4.SS2) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/normalized-nordhaus-gaddum/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/normalized-nordhaus-gaddum/REVIEW.md)",
+      "source": "Kempton, Zaitzeff and Muthuprakash, arXiv:2606.12751v1, Conjecture 2, https://arxiv.org/html/2606.12751v1#S4.SS2",
+      "tags": [
+        "spectral-graph-theory",
+        "normalized-laplacian"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "6e36d2b5c72e06690a64e0022b7e8a2ecd7dbc12d3e2b729befc8e90332182c7"
+    }
+  ]
+}

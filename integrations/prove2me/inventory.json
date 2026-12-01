@@ -2,6 +2,20 @@
   "schema_version": 1,
   "results": [
     {
+      "id": "abreu-brondani-adjacency-nordhaus-gaddum",
+      "title": "Abreu–Brondani–de Lima–Oliveira’s sharp adjacency Nordhaus–Gaddum bound",
+      "status": "written_unformalized",
+      "source": "https://doiserbia.nb.rs/img/doi/1452-8630/2017/1452-86301701123A.pdf#page=11",
+      "scope": "For every simple graph on n ≥ 2 vertices, the sum of the second-largest adjacency eigenvalues of the graph and its complement is at most −1 + √(n²/2 − n + 1). Equality holds exactly for the blowup of the four-vertex path with four equal parts, clique endpoints and independent inner parts.",
+      "difficulty": "advanced",
+      "mission": "abreu-brondani-adjacency-nordhaus-gaddum",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/abreu-brondani-adjacency-nordhaus-gaddum/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/abreu-brondani-adjacency-nordhaus-gaddum/REVIEW.md",
+      "catalogue": [
+        "abreu-brondani-adjacency-nordhaus-gaddum"
+      ]
+    },
+    {
       "id": "brown-cameron-random-independence",
       "title": "Brown–Cameron independence-root stability in random graphs",
       "status": "written_unformalized",
@@ -156,6 +170,20 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/de-verclos-projective-rigidity/AUDIT.md",
       "catalogue": [
         "de-verclos-projective-rigidity"
+      ]
+    },
+    {
+      "id": "erdos-607-line-sizes",
+      "title": "Kotesovec’s sharp asymptotic for the number of planar line-size records",
+      "status": "lean_complete",
+      "source": "https://oeis.org/A401948",
+      "scope": "Let F(n) count the sets of sizes of lines determined by n distinct points in the real plane. With A=π²/12+(log 2)²/2, the ratio of F(n) to 3 n^(−1/4) exp(2√(An))/(16√(6π) A^(1/4)) tends to one as n tends to infinity.",
+      "difficulty": "advanced",
+      "mission": "erdos-607-line-sizes",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-607-line-sizes/PROOF.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/LineSizeCoefficientAsymptotic.lean",
+      "catalogue": [
+        "erdos-607-line-sizes"
       ]
     },
     {
@@ -324,6 +352,36 @@
       ]
     },
     {
+      "id": "hajdu-sarkozy-shifted-power-perturbations",
+      "title": "Hajdu–Sárközy multiplicative indecomposability of perturbed shifted powers",
+      "status": "lean_complete",
+      "source": "https://math.unideb.hu/sites/default/files/inline-files/poly3_revised.pdf",
+      "scope": "Let k ≥ 2 and let c be a nonzero integer. If a set of positive integers differs from the positive values of mᵏ+c, for positive m, by o(N^(1/k)) elements up to N, every finite modification of it within the positive integers is indecomposable as a product of two sets of positive integers each with at least two distinct elements.",
+      "difficulty": "intermediate",
+      "mission": "hajdu-sarkozy-shifted-power-perturbations",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/hajdu-sarkozy-shifted-power-perturbations/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/hajdu-sarkozy-shifted-power-perturbations/LEAN_REVIEW.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/HajduSarkozy.lean",
+      "catalogue": [
+        "hajdu-sarkozy-shifted-power-perturbations"
+      ]
+    },
+    {
+      "id": "hajdu-sarkozy-shifted-products",
+      "title": "Hajdu–Sárközy multiplicative indecomposability of shifted products of powers",
+      "status": "lean_complete",
+      "source": "https://www.impan.pl/shop/en/publication/transaction/download/product/112684",
+      "scope": "For every pair k,l ≥ 2, every finite modification within the positive integers of the set of xᵏyˡ+1 for positive integers x,y is indecomposable as a product of two positive integer sets with at least two distinct elements each.",
+      "difficulty": "intermediate",
+      "mission": "hajdu-sarkozy-shifted-products",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/hajdu-sarkozy-shifted-products/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/hajdu-sarkozy-shifted-products/LEAN_REVIEW.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/HajduSarkozyProducts.lean",
+      "catalogue": [
+        "hajdu-sarkozy-shifted-products"
+      ]
+    },
+    {
       "id": "half-overlap-hypergraphs",
       "title": "Erdős–Galvin–Hajnal half-overlap hypergraphs on aleph two",
       "status": "written_unformalized",
@@ -481,6 +539,20 @@
       ]
     },
     {
+      "id": "normalized-nordhaus-gaddum",
+      "title": "Kempton–Zaitzeff–Muthuprakash normalized Laplacian complement gap",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/html/2606.12751v1#S4.SS2",
+      "scope": "There exists an absolute real constant c > 0 such that for every n ≥ 3 and every simple n-vertex graph G, the sum of its second-smallest normalized Laplacian eigenvalue and that of its complement is at most 2 − c/√n.",
+      "difficulty": "advanced",
+      "mission": "normalized-nordhaus-gaddum",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/normalized-nordhaus-gaddum/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/normalized-nordhaus-gaddum/REVIEW.md",
+      "catalogue": [
+        "normalized-nordhaus-gaddum"
+      ]
+    },
+    {
       "id": "permanental-compound-trace-bound",
       "title": "A uniform trace bound for permanental compounds",
       "status": "written_unformalized",
@@ -492,6 +564,21 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/perron-root-permanental-compounds/review-inequalities.md",
       "catalogue": [
         "perron-root-permanental-compounds"
+      ]
+    },
+    {
+      "id": "pomerance-sarkozy-fluctuations",
+      "title": "Pomerance–Sárközy arithmetic fluctuation laws",
+      "status": "lean_complete",
+      "source": "https://users.renyi.hu/~p_erdos/1987-15.pdf#page=5",
+      "scope": "For each real t, when n is uniformly chosen from 1 through X, the probability that (g(n)−log log n)/(log log n)^(1/4) is at most t converges to the probability that a centered Gaussian of variance 1/√π is at most t.",
+      "difficulty": "advanced",
+      "mission": "pomerance-sarkozy-fluctuations",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/pomerance-sarkozy-fluctuations/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/pomerance-sarkozy-fluctuations/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/PomeranceSarkozySourceFluctuations.lean",
+      "catalogue": [
+        "pomerance-sarkozy-fluctuations"
       ]
     },
     {
@@ -564,6 +651,21 @@
       "catalogue": [
         "separable-derangements-asymptotic",
         "separable-derangements-limit"
+      ]
+    },
+    {
+      "id": "shumyatsky-conjugate-prime-spectrum",
+      "title": "Shumyatsky’s conjugate pair with the full group prime spectrum",
+      "status": "written_lean_incomplete",
+      "source": "https://arxiv.org/pdf/1401.0300v50#page=123",
+      "scope": "Every finite group G admits conjugate elements a and b such that, for every prime p, p divides the order of the subgroup generated by a and b exactly when p divides the order of G.",
+      "difficulty": "advanced",
+      "mission": "shumyatsky-conjugate-prime-spectrum",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/shumyatsky-conjugate-prime-spectrum/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/shumyatsky-conjugate-prime-spectrum/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/shumyatsky-conjugate-prime-spectrum/FORMALIZATION.md",
+      "catalogue": [
+        "shumyatsky-conjugate-prime-spectrum"
       ]
     },
     {

@@ -1,0 +1,5 @@
+Sparse perturbations of positive values of integer shifted powers are totally multiplicatively primitive. The full proof includes the square case and arbitrary nonzero shifts.
+
+Lajos Hajdu and András Sárközy posed the original conjecture. C. H. Yip proved the nonzero-shift result for exponents at least three. Cinna Davis’s recorded argument covers the square case. The repository links independent Lean and written reviews.
+
+[Original source](https://math.unideb.hu/sites/default/files/inline-files/poly3_revised.pdf) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/hajdu-sarkozy-shifted-power-perturbations/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/hajdu-sarkozy-shifted-power-perturbations/LEAN_REVIEW.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/HajduSarkozy.lean)

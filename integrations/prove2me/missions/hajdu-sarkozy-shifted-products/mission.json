@@ -1,0 +1,41 @@
+{
+  "name": "Hajdu–Sárközy multiplicative indecomposability of shifted products of powers",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeShiftedProducts.full_exponent_range",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeShiftedProducts",
+      "title": "Hajdu–Sárközy multiplicative indecomposability of shifted products of powers — definitions",
+      "file": "Definitions/Def_Prove2MeShiftedProducts.lean",
+      "natural_language_statement": "Finite modifications have finite symmetric difference and remain positive. The product set has no multiplicity. Root variables are positive and the shift is +1.",
+      "source": "Hajdu and Sárközy, On multiplicative decompositions of polynomial sequences II, Conjecture 1 and Problem 2′, https://www.impan.pl/shop/en/publication/transaction/download/product/112684",
+      "tags": [
+        "multiplicative-combinatorics",
+        "power-sequences"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "2596e8e4330d3dc7414b27c1e00519e326d44c35ed51c8541199de7479d0e6f5"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeShiftedProducts.full_exponent_range",
+      "title": "Every exponent pair in the conjecture",
+      "file": "missions/hajdu-sarkozy-shifted-products/goal.lean",
+      "natural_language_statement": "For every pair k,l ≥ 2, every finite modification within the positive integers of the set of xᵏyˡ+1 for positive integers x,y is indecomposable as a product of two positive integer sets with at least two distinct elements each. [Original source](https://www.impan.pl/shop/en/publication/transaction/download/product/112684) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/hajdu-sarkozy-shifted-products/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/hajdu-sarkozy-shifted-products/LEAN_REVIEW.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/HajduSarkozyProducts.lean)",
+      "source": "Hajdu and Sárközy, On multiplicative decompositions of polynomial sequences II, Conjecture 1 and Problem 2′, https://www.impan.pl/shop/en/publication/transaction/download/product/112684",
+      "tags": [
+        "multiplicative-combinatorics",
+        "power-sequences"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "24ee4202ebbfce37acae5d53355056e536aced9e4f42443f2c0c56752571847b"
+    }
+  ]
+}

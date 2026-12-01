@@ -1,0 +1,5 @@
+The quarter-root normalized count converges to a centered Gaussian with variance 1/√π, and the square-root normalization converges in probability to zero. These are the two fully formalized headline distribution limits.
+
+Erdős, Pomerance and Sárközy posed the fluctuation predictions. The Solved Conjectures proof gives the quarter-root limit and the vanishing square-root limit. The linked audit credits the related prior probabilistic number theory.
+
+[Original source](https://users.renyi.hu/~p_erdos/1987-15.pdf#page=5) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/pomerance-sarkozy-fluctuations/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/pomerance-sarkozy-fluctuations/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/PomeranceSarkozySourceFluctuations.lean)

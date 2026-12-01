@@ -1,0 +1,59 @@
+{
+  "name": "Pomerance–Sárközy arithmetic fluctuation laws",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MePrimeFactorFluctuations.quarter_root_gaussian",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MePrimeFactorFluctuations",
+      "title": "Pomerance–Sárközy arithmetic fluctuation laws — definitions",
+      "file": "Definitions/Def_Prove2MePrimeFactorFluctuations.lean",
+      "natural_language_statement": "The arithmetic count uses distinct prime factors and the strict inequality. Empirical probabilities use the first X positive integers. The Gaussian density has mean zero and variance 1/√π.",
+      "source": "Erdős, Pomerance and Sárközy, On locally repeated values of certain arithmetic functions III, §3 after Theorem 3.2, https://users.renyi.hu/~p_erdos/1987-15.pdf#page=5",
+      "tags": [
+        "probabilistic-number-theory",
+        "prime-factors",
+        "gaussian-limit"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "b8052e4bc05e5ac90316258a25ef6a76b401149684f894c05f1b8ecc3fdd2543"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MePrimeFactorFluctuations.quarter_root_gaussian",
+      "title": "Quarter-root fluctuations converge to a Gaussian",
+      "file": "missions/pomerance-sarkozy-fluctuations/goal.lean",
+      "natural_language_statement": "For each real t, when n is uniformly chosen from 1 through X, the probability that (g(n)−log log n)/(log log n)^(1/4) is at most t converges to the probability that a centered Gaussian of variance 1/√π is at most t. [Original source](https://users.renyi.hu/~p_erdos/1987-15.pdf#page=5) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/pomerance-sarkozy-fluctuations/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/pomerance-sarkozy-fluctuations/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/PomeranceSarkozySourceFluctuations.lean)",
+      "source": "Erdős, Pomerance and Sárközy, On locally repeated values of certain arithmetic functions III, §3 after Theorem 3.2, https://users.renyi.hu/~p_erdos/1987-15.pdf#page=5",
+      "tags": [
+        "probabilistic-number-theory",
+        "prime-factors",
+        "gaussian-limit"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "1cc925ea1bd2cca41cf5f0ffa2632d8f76ff24ba8381adfb447f2a33e3c5bd4e"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MePrimeFactorFluctuations.sqrt_probability",
+      "title": "Square-root fluctuations converge in probability to zero",
+      "file": "missions/pomerance-sarkozy-fluctuations/sqrt-probability.lean",
+      "natural_language_statement": "For every positive real ε, the proportion of 1 ≤ n ≤ X with absolute square-root-normalized deviation greater than ε tends to zero. [Original source](https://users.renyi.hu/~p_erdos/1987-15.pdf#page=5) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/pomerance-sarkozy-fluctuations/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/pomerance-sarkozy-fluctuations/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/PomeranceSarkozySourceFluctuations.lean)",
+      "source": "Erdős, Pomerance and Sárközy, On locally repeated values of certain arithmetic functions III, §3 after Theorem 3.2, https://users.renyi.hu/~p_erdos/1987-15.pdf#page=5",
+      "tags": [
+        "probabilistic-number-theory",
+        "prime-factors",
+        "gaussian-limit"
+      ],
+      "readback": "sqrt-probability-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "0a7b6002e139aa4effc8ad26d07e0ddb5ab59ed370e7b65938f9c5dcf49622bf"
+    }
+  ]
+}

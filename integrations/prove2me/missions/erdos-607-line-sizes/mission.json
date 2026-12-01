@@ -1,0 +1,43 @@
+{
+  "name": "Kotesovec’s sharp asymptotic for the number of planar line-size records",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "discrete-geometry"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeLineSizeAsymptotic.sharp_asymptotic",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeLineSizeAsymptotic",
+      "title": "Kotesovec’s sharp asymptotic for the number of planar line-size records — definitions",
+      "file": "Definitions/Def_Prove2MeLineSizeAsymptotic.lean",
+      "natural_language_statement": "Each pair of distinct members determines a line. The record is the set of counts of members on those lines. Each realizable record contributes once.",
+      "source": "Václav Kotesovec, OEIS A401948 comment dated November 13, 2026, https://oeis.org/A401948",
+      "tags": [
+        "asymptotic-enumeration",
+        "incidence-geometry",
+        "generating-functions"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "df1eb8fd8b78d8278775bfbc5a35abdf0247961cabae4cf33e891d56b69c3f32"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeLineSizeAsymptotic.sharp_asymptotic",
+      "title": "Exact growth base and prefactor",
+      "file": "missions/erdos-607-line-sizes/goal.lean",
+      "natural_language_statement": "Let F(n) count the sets of sizes of lines determined by n distinct points in the real plane. With A=π²/12+(log 2)²/2, the ratio of F(n) to 3 n^(−1/4) exp(2√(An))/(16√(6π) A^(1/4)) tends to one as n tends to infinity. [Original source](https://oeis.org/A401948) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-607-line-sizes/PROOF.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/LineSizeCoefficientAsymptotic.lean)",
+      "source": "Václav Kotesovec, OEIS A401948 comment dated November 13, 2026, https://oeis.org/A401948",
+      "tags": [
+        "asymptotic-enumeration",
+        "incidence-geometry",
+        "generating-functions"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "9ce9a13d0d6ccbde9141e5380027d54434c5584b77b0fde28b37d555be3a1dd1"
+    }
+  ]
+}
