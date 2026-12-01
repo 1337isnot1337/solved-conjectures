@@ -31,3 +31,5 @@ The normalized product of prime-coordinate local densities for this prefix is po
 The prime-weighted real singular integral also diverges. Its leading coefficient comes entirely from two bounded real coordinates. Restricting those coordinates to admissible primes removes that contribution. [Real-density asymptotic for arbitrary terminal prefixes](real-density.md)
 
 For a varying prime and fixed $c$, every fixed-width rational-function replacement with infinitely many integral successes contains a shift $p+d$. This rules out universally integer-valued replacements and gives a zero-density result for finite lists. An explicit two-coordinate family exhibits the role of integrality on a progression. [Proof and example](rational-replacements.md)
+
+For actual iterative two-prime replacements starting at residual numerator one, no bounded recurrent sequence of gaps from the old prime to the first new prime can continue forever. The proof uses a prime permanently present in the growing prefix. [Recurrence obstruction and constant-gap bound](recurrent-gaps.md)
