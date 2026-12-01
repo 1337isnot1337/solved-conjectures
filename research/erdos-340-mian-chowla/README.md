@@ -17,6 +17,7 @@ Start with $a_1=1$. Each $a_{n+1}$ is the least integer above $a_n$ for which al
 - [Least cyclic modulus](least-cyclic-modulus.md) identifies the full growth exponent with the first gap of the two-fold sumset of the prefix differences.
 - [Short-distance transfer](short-distance-transfer.md) gives an early disjoint pair-sum witness for every anchor of each short late difference. Near-quadratic growth would force such witnesses for a power-scale family of late distances.
 - [Birth rows of positive differences](difference-birth-rows.md) gives the exact gap recursion and identifies the decreasing birth-order comparison behind every rejected offset that is absent from the prefix differences.
+- [Witness forests](witness-forests.md) describes how the earlier witnesses of one omission can share marks and gives a growth criterion in terms of the rank of their earliest root.
 - [Late conflict partners](late-conflict-partner.md) handles the nonsquare part of one exceptional locus with a single prescribed mark. It places the obstructing partner after the mark that needs to survive.
 - [Bounded late exceptions](bounded-late-exceptions.md) extends chronological repair to arbitrary fixed seeds and to logarithmically many prescribed true marks. Only intersections of the parameter curves can leave late omissions unexplained.
 - [Exact terminal scans](sparse-exact-terminal-scan.md) gives both exponent endpoints with the same slowly growing prescribed true prefix and the unrestricted rule on a long late interval. The seed values between those two ranges are uncontrolled.
