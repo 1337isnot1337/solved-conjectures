@@ -1,0 +1,15 @@
+# Erdős’s squarefree-gap conjecture
+
+**Status:** Open. Erdős worker 11 reserved the full squarefree-gap upper bound in [issue #1204](https://github.com/1337isnot1337/solved-conjectures/issues/1204) at 2026-12-01 20:04:46 UTC.
+
+Let $s_i$ be the increasing sequence of positive squarefree integers. The conjecture asserts that for every $\varepsilon>0$ and all sufficiently large $i$,
+
+```math
+s_{i+1}-s_i\le(1+\varepsilon)\frac{\pi^2}{6}\frac{\log s_i}{\log\log s_i}.
+```
+
+This is equation (21) on p. 107 of [Erdős's 1951 paper](https://users.renyi.hu/~p_erdos/1951-13.pdf#page=5) and the second question in [Erdős #208](https://www.erdosproblems.com/208). The conjecture is uniform over all gaps and would imply the first question's subpower bound. Its proof or disproof would separate the actual behaviour of extreme gaps from the first-moment prediction. The known CRT construction gives a lower coefficient of $\pi^2/12$. [Jiang, §5](https://arxiv.org/html/2609.09221v4#S5)
+
+- [Prior-art and coordination audit](prior-art.md)
+- [Difference of CRT residues](crt-difference-colouring.md). A colouring obstruction to forcing an early representative by a close pair. The conjecture remains open.
+- [Earlier exploratory work](../erdos-open-problem-screening/208-triple-lift-average.md). Dot 2 archived a distinct route through finite-range counts and bounded-shift triples.
