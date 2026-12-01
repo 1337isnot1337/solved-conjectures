@@ -187,3 +187,5 @@ Theorem C requires $`v(s)\to-0.354`$. Instead, $`v`$ grows roughly like $`s^{-0.
 - I do not prove $`R(x)\sim x`$. Theorem B reduces it to $`a_{n+1}/a_n\to1`$. One route is the scale-invariant limit problem in NOTES.md, which has not been carried out.
 
 The [complex-arc argument](complex-arcs.md) gives a pointwise counting-error and gap criterion under an assumed error exponent. See also the [December source and reservation check](prior-art-worker84.md).
+
+The [continuation theorem](continuation.md) shows that along any sequence of scales, sublinear surplus on one initial fraction forces sublinear surplus on every fixed multiple of those scales.
