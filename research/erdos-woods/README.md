@@ -11,6 +11,7 @@ For every pair of distinct positive integers, must their prime supports differ a
 - Størmer’s lemma forces the three ratios of aligned terms in every triple to have pairwise distinct classes modulo rational squares. [Proof](pell-squareclasses.md)
 - A positive proportion of positions in any long match must have odd exponent changes at distinct primes larger than the block length. [Proof of the rank bound](independent-primes.md)
 - The corresponding square-class obstruction at spacing four follows from a classification of the exceptional norm-four solutions. [Proof](four-apart.md)
+- Quadratic reciprocity forces the difference to be divisible by every prime power through half the block length and every power of two through the full length. [Proof](prime-power-divisibility.md)
 
 ## Prior-resolution search, 1 December 2026
 
