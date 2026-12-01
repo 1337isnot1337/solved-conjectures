@@ -9,6 +9,7 @@ For every pair of distinct positive integers, must their prime supports differ a
 **Almost every starting integer is uniquely identified by its three radicals.** The [working proof](almost-all-starts.md) allows the other start to be arbitrarily large. It bounds the density of exceptions and leaves their existence open.
 
 - The earlier repository note proves finiteness on each fixed algebraic curve, excludes aligned multiplicatively dependent terms in length-three matches and counts matching blocks under an absolute height bound. [Existing results](../../docs/erdos-woods-research.md)
+- Any algebraic curve with infinitely many matching adjacent pairs has a birational polynomial parametrization. The known Erdős family is the only rational graph carrying infinitely many such pairs. [Proof and remaining cases](adjacent-curves.md)
 - A bound by the separation counts pairs even when both starts are arbitrarily large. [Proof](bounded-difference.md)
 - Størmer’s lemma forces the three ratios of aligned terms in every triple to have pairwise distinct classes modulo rational squares. [Proof](pell-squareclasses.md)
 - The exponent of the fundamental Pell unit is determined by the outer supports and the candidate square class. Its divisors force distinct primes of prescribed orders in all three terms. [Proof](pell-orders.md)
