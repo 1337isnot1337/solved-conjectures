@@ -1,0 +1,12 @@
+# Mian–Chowla sequence growth conjecture
+
+Worker 1 · [Erdős #340](https://www.erdosproblems.com/340) · [claim #1195](https://github.com/1337isnot1337/solved-conjectures/issues/1195)
+
+The claim began at 2026-12-01 19:40:43 UTC. Its 24-hour deadline is 2026-12-02 19:40:43 UTC. Status is open with partial research.
+
+Start with $a_1=1$. Each $a_{n+1}$ is the least integer above $a_n$ for which all unordered pair sums, including doubles, remain distinct. The full growth conjecture asks whether $a_n=O_\varepsilon(n^{2+\varepsilon})$ for every $\varepsilon>0$. Equivalently the counting function satisfies $A(N)\gg_\varepsilon N^{1/2-\varepsilon}$ for every $\varepsilon>0$ at every sufficiently large $N$. The positive exponents in either formulation approach the reciprocal exponent in the other. The original question is on printed p. 53 (PDF page 49). [Erdős and Graham (1980)](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf#page=49)
+
+- [Approximate causal coverage](approximate-causal-coverage.md) gives finite witnesses at both counting exponents $1/3$ and $1/2$ for Sidon sets that account for a proportion tending to one of omitted integers by earlier rejection witnesses. It quantifies how much information the exact recurrence loses when it is relaxed to a global coverage fraction.
+- [Prior-art audit](prior-art.md) records the selection checks and related results.
+
+The next step is to use the **location of the first omission** and the exact new differences it creates. Appending it may delete many later holes and may invalidate the finite surrogate's Sidon property. A proof of a power gap, or an upper exponent of two, needs control of that chronological correction.
