@@ -34,3 +34,5 @@ or that $`a_j=\Theta(j^2/\log j)`$. [Erdős #271](https://www.erdosproblems.com/
 [Ternary states](ternary-states.md) proves that a strongly connected tail using two consecutive digits at each state must repeat a fixed schedule of digit pairs. The proof handles arbitrarily many states.
 
 [Growth extrema](exact-extrema.md) gives finite formulas for the normalized term liminf and limsup of any prefix automaton with constant branching, allowing the sharp Type 1 condition to be checked for a proposed construction.
+
+[Gap restart](gap-restart.md) describes the terms following any gap from the two endpoint windows. It gives an unconditional local identity and rules out infinitely many almost-maximal jumps under Type 2.
