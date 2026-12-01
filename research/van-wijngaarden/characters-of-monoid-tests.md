@@ -6,9 +6,9 @@ r(p+1)=\alpha(r(p)).
 ```
 The invariant itself can be written $h(n)=g(\alpha(r(n))+\delta(n))$, where $\delta$ is periodic and $g$ is nonconstant.
 
-Say that a character $\chi$ of $A$ belongs to $T$ if $\chi\circ r$ agrees with a Dirichlet character at all primes outside a set of convergent reciprocal sum, disregarding primes dividing the modulus. This is a subgroup of the character group $\widehat A$. Write $\alpha^*\chi=\chi\circ\alpha$.
+Say that a character $\chi$ of $A$ belongs to $T$ if $\chi\circ r$ agrees with a Dirichlet character at all primes outside a set of convergent reciprocal sum, disregarding primes dividing the modulus. This is a subgroup of the character group $\widehat A$. Write $`\alpha^*\chi=\chi\circ\alpha`$.
 
-**Partial theorem.** If $\chi$ and $\alpha^*\chi$ both belong to $T$, then $\chi$ is principal. In particular $|T|^2\le |A|$. In each fixed arithmetic progression the distribution of $r(n)$ is asymptotically invariant under every translation in the subgroup
+**Partial theorem.** If $\chi$ and $`\alpha^*\chi`$ both belong to $T$, then $\chi$ is principal. In particular $|T|^2\le |A|$. In each fixed arithmetic progression the distribution of $r(n)$ is asymptotically invariant under every translation in the subgroup
 ```math
 K=\{a\in A:\chi(a)=1\text{ for all }\chi\in T\},
 \qquad |K|\ge\sqrt{|A|}.
@@ -23,7 +23,7 @@ Now $F(u)=1$ and $J(p)=\eta(-1)$, since $p\equiv-1\pmod D$. Therefore
 ```math
 F(d)=F(du)=F(p+1)=J(p)=\eta(-1).
 ```
-Applying this to $d=2D$ and $d=2Dn$ gives $F(n)=1$ for every $n$. By surjectivity $\chi$ is principal. In particular $T$ and $\alpha^*T$ intersect trivially and their product in $\widehat A$ has size $|T|^2$. For cyclic $A$ every subgroup of $\widehat A$ is preserved by all its automorphisms, forcing $T$ to be trivial.
+Applying this to $d=2D$ and $d=2Dn$ gives $F(n)=1$ for every $n$. By surjectivity $\chi$ is principal. In particular $T$ and $`\alpha^*T`$ intersect trivially and their product in $\widehat A$ has size $|T|^2$. For cyclic $A$ every subgroup of $\widehat A$ is preserved by all its automorphisms, forcing $T$ to be trivial.
 
 ## Distribution in progressions
 
