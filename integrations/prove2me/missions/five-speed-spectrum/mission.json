@@ -1,0 +1,43 @@
+{
+  "name": "Exact five-speed loneliness spectrum below one fifth",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeFiveSpeedSpectrum.exact_value_spectrum",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeFiveSpeedSpectrum",
+      "title": "Exact five-speed loneliness spectrum below one fifth — definitions",
+      "file": "Definitions/Def_Prove2MeFiveSpeedSpectrum.lean",
+      "natural_language_statement": "The positive integer speeds are strictly increasing, which labels each set once. The time supremum is over a full closed period. At each time the objective is the least distance to an integer among the moving speeds. A spectrum value requires a speed tuple attaining it.",
+      "source": "Kravitz, The Lonely Runner Spectrum, Conjecture 1.2, five moving speeds, https://arxiv.org/abs/1912.06034",
+      "tags": [
+        "lonely-runner",
+        "diophantine-approximation",
+        "exact-spectra"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "88f088d3279f03ee50d90b92f63f8376d446e9a182fcbaef19899129c9b80a59"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeFiveSpeedSpectrum.exact_value_spectrum",
+      "title": "All realized values strictly below the threshold",
+      "file": "missions/five-speed-spectrum/goal.lean",
+      "natural_language_statement": "The values below one fifth are exactly s/(5s+1) for positive integer s. [Original source](https://arxiv.org/abs/1912.06034) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/five-speed-spectrum/PROOF.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/five-speed-spectrum/README.md)",
+      "source": "Kravitz, The Lonely Runner Spectrum, Conjecture 1.2, five moving speeds, https://arxiv.org/abs/1912.06034",
+      "tags": [
+        "lonely-runner",
+        "diophantine-approximation",
+        "exact-spectra"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "aa9c70c9f7744f808261b15c2c31e2177beb6759204f0f7d0de802eb1f62fbcc"
+    }
+  ]
+}

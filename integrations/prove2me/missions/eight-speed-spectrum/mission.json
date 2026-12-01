@@ -1,0 +1,43 @@
+{
+  "name": "Exact eight-speed loneliness spectrum below one eighth",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeEightSpeedSpectrum.exact_value_spectrum",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeEightSpeedSpectrum",
+      "title": "Exact eight-speed loneliness spectrum below one eighth — definitions",
+      "file": "Definitions/Def_Prove2MeEightSpeedSpectrum.lean",
+      "natural_language_statement": "The positive integer speeds are strictly increasing, which labels each set once. The time supremum is over a full closed period. At each time the objective is the least distance to an integer among the moving speeds. A spectrum value requires a speed tuple attaining it.",
+      "source": "Kravitz, The Lonely Runner Spectrum, Conjecture 1.2, eight moving speeds, https://arxiv.org/abs/1912.06034",
+      "tags": [
+        "lonely-runner",
+        "diophantine-approximation",
+        "exact-spectra"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "0d42fe3306947fc9e815f46ffd8023d3d7bb67f214e8ae44ef3a72214282d4f5"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeEightSpeedSpectrum.exact_value_spectrum",
+      "title": "All realized values strictly below the threshold",
+      "file": "missions/eight-speed-spectrum/goal.lean",
+      "natural_language_statement": "The values below one eighth are exactly s/(8s+1) for positive integer s. [Original source](https://arxiv.org/abs/1912.06034) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/eight-speed-spectrum/PROOF.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/eight-speed-spectrum/README.md)",
+      "source": "Kravitz, The Lonely Runner Spectrum, Conjecture 1.2, eight moving speeds, https://arxiv.org/abs/1912.06034",
+      "tags": [
+        "lonely-runner",
+        "diophantine-approximation",
+        "exact-spectra"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "2b5b54368b2e56c6027e00bda7a548bcc2b7dd9180cccc65a02c8238fdf63e61"
+    }
+  ]
+}

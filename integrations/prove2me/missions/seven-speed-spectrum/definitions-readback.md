@@ -1,0 +1,7 @@
+**Phase distance.** For every real y let f = y − ⌊y⌋ be its fractional part. The value is min(f, 1 − f), the distance from y to the nearest integer. It is zero at integers and 1/2 halfway between consecutive integers.
+
+**Speed condition.** For every natural number k and every list of natural numbers vᵢ indexed by {i ∈ ℕ ∣ i < k}, the condition holds exactly when vᵢ < vⱼ for every pair i < j of indices and vᵢ > 0 for every index i. The empty list satisfies both conditions vacuously.
+
+**Loneliness.** For every natural number k and every list of natural numbers vᵢ indexed by {i ∈ ℕ ∣ i < k}, take for each real t ∈ [0,1] the real infimum over all indices i of min(fᵢ, 1 − fᵢ), where fᵢ = vᵢt − ⌊vᵢt⌋ and the arithmetic is real. The value is the real supremum of these infima over the closed interval [0,1]. For k > 0 each inner infimum is a minimum. At k = 0 the inner set is empty and its real infimum is defined to be zero, so the value is zero.
+
+**Spectrum below the threshold.** For every natural number k and real x, the property holds exactly when x < 1/k in real arithmetic and there is a list of k strictly increasing positive natural numbers vᵢ, indexed from zero, for which x equals the real supremum over t ∈ [0,1] of the real infimum over the indices i of min(fᵢ, 1 − fᵢ), with fᵢ = vᵢt − ⌊vᵢt⌋. At k = 0 the list is empty and the inner infimum is zero, so this forces x = 0 while the strict bound is x < 0 under real division by zero. Thus the property fails for all x at k = 0.

@@ -1,0 +1,43 @@
+{
+  "name": "All primitive equality configurations for eleven through fourteen lonely runners",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeElevenThroughFourteenTightness.exact_classification",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeElevenThroughFourteenTightness",
+      "title": "All primitive equality configurations for eleven through fourteen lonely runners — definitions",
+      "file": "Definitions/Def_Prove2MeElevenThroughFourteenTightness.lean",
+      "natural_language_statement": "The positive integer speeds are strictly increasing, which labels each set once. The time supremum is over a full closed period. At each time the objective is the least distance to an integer among the moving speeds. Primitive means gcd one. There is one stationary runner, so k moving speeds give k+1 runners.",
+      "source": "Sungkawichai and Trakulthongchai, Eleven, twelve, and thirteen lonely runners, §7.1, and the Goddyn–Wong fourteen-runner example, https://arxiv.org/abs/2604.23906",
+      "tags": [
+        "lonely-runner",
+        "diophantine-approximation",
+        "equality-cases"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "f5532f44037294bcfb3d20a22c87d9e0e61e09de7006026e06c978e4ad5d6f59"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeElevenThroughFourteenTightness.exact_classification",
+      "title": "The complete primitive equality lists at four sizes",
+      "file": "missions/tight-eleven-to-fourteen/goal.lean",
+      "natural_language_statement": "With k=10, 11, 12 or 13 moving speeds and gcd one, loneliness is at most 1/(k+1) exactly for the consecutive set, or when k=13 for the set 1 through 11 together with 13 and 24. Every listed set has exact equality. [Original source](https://arxiv.org/abs/2604.23906) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/tight-eleven-to-fourteen/PROOF.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/tight-eleven-to-fourteen/README.md)",
+      "source": "Sungkawichai and Trakulthongchai, Eleven, twelve, and thirteen lonely runners, §7.1, and the Goddyn–Wong fourteen-runner example, https://arxiv.org/abs/2604.23906",
+      "tags": [
+        "lonely-runner",
+        "diophantine-approximation",
+        "equality-cases"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "39df333741625338e96b9382eddce245842c9346708bc8287d3cb0adf57969c9"
+    }
+  ]
+}

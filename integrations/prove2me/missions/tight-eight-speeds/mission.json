@@ -1,0 +1,43 @@
+{
+  "name": "All equality cases for eight moving lonely runners",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeEightSpeedTightness.all_dilations",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeEightSpeedTightness",
+      "title": "All equality cases for eight moving lonely runners — definitions",
+      "file": "Definitions/Def_Prove2MeEightSpeedTightness.lean",
+      "natural_language_statement": "The positive integer speeds are strictly increasing, which labels each set once. The time supremum is over a full closed period. At each time the objective is the least distance to an integer among the moving speeds. A dilation multiplies every consecutive speed by the same positive integer.",
+      "source": "Goddyn and Wong, Tight Instances of the Lonely Runner, nine-runner census and unrestricted equality question, https://zenodo.org/records/8275490",
+      "tags": [
+        "lonely-runner",
+        "diophantine-approximation",
+        "equality-cases"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "15bb9127aa7b1594fd1a7bad0ac04479594eddf7c1385bf59889782ebbd67360"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeEightSpeedTightness.all_dilations",
+      "title": "Unrestricted classification of equality at one ninth",
+      "file": "missions/tight-eight-speeds/goal.lean",
+      "natural_language_statement": "For any strictly increasing positive integer tuple of eight speeds, loneliness is at most 1/9 exactly when all speeds are a positive integer multiple of 1 through 8. In that case loneliness is exactly 1/9. [Original source](https://zenodo.org/records/8275490) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/tight-eight-speeds/PROOF.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/tight-eight-speeds/README.md)",
+      "source": "Goddyn and Wong, Tight Instances of the Lonely Runner, nine-runner census and unrestricted equality question, https://zenodo.org/records/8275490",
+      "tags": [
+        "lonely-runner",
+        "diophantine-approximation",
+        "equality-cases"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "a896e213bb2360e796098cefb5881df701553a828c98437eaf7caa7e0c0f37ad"
+    }
+  ]
+}

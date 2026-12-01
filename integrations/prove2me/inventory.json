@@ -376,6 +376,20 @@
       ]
     },
     {
+      "id": "eight-speed-spectrum",
+      "title": "Exact eight-speed loneliness spectrum below one eighth",
+      "status": "written_lean_incomplete",
+      "source": "https://arxiv.org/abs/1912.06034",
+      "scope": "The values below one eighth are exactly s/(8s+1) for positive integer s.",
+      "difficulty": "advanced",
+      "mission": "eight-speed-spectrum",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/eight-speed-spectrum/PROOF.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/eight-speed-spectrum/README.md",
+      "catalogue": [
+        "eight-speed-spectrum"
+      ]
+    },
+    {
       "id": "erdos-607-line-sizes",
       "title": "Kotesovec’s sharp asymptotic for the number of planar line-size records",
       "status": "lean_complete",
@@ -665,6 +679,20 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/ferroni-pagaria-vecchi-type-b/AUDIT.md",
       "catalogue": [
         "ferroni-pagaria-vecchi-type-b"
+      ]
+    },
+    {
+      "id": "five-speed-spectrum",
+      "title": "Exact five-speed loneliness spectrum below one fifth",
+      "status": "written_lean_incomplete",
+      "source": "https://arxiv.org/abs/1912.06034",
+      "scope": "The values below one fifth are exactly s/(5s+1) for positive integer s.",
+      "difficulty": "advanced",
+      "mission": "five-speed-spectrum",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/five-speed-spectrum/PROOF.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/five-speed-spectrum/README.md",
+      "catalogue": [
+        "five-speed-spectrum"
       ]
     },
     {
@@ -1363,6 +1391,20 @@
       ]
     },
     {
+      "id": "seven-speed-spectrum",
+      "title": "Exact seven-speed loneliness spectrum below one seventh",
+      "status": "written_lean_incomplete",
+      "source": "https://arxiv.org/abs/2306.10417",
+      "scope": "The values below one seventh are s/(7s+1) for positive integers s, together with 3/23, 5/37 and 9/65.",
+      "difficulty": "advanced",
+      "mission": "seven-speed-spectrum",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/seven-speed-spectrum/PROOF.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/seven-speed-spectrum/README.md",
+      "catalogue": [
+        "seven-speed-spectrum"
+      ]
+    },
+    {
       "id": "shifted-lonely-runner-counterexamples",
       "title": "Exact shifted Lonely Runner counterexamples for every size 18 through 57",
       "status": "lean_complete",
@@ -1390,6 +1432,20 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/shumyatsky-conjugate-prime-spectrum/FORMALIZATION.md",
       "catalogue": [
         "shumyatsky-conjugate-prime-spectrum"
+      ]
+    },
+    {
+      "id": "six-speed-spectrum",
+      "title": "Exact six-speed loneliness spectrum below one sixth",
+      "status": "written_lean_incomplete",
+      "source": "https://arxiv.org/abs/2306.10417",
+      "scope": "The values below one sixth are exactly (P−1)/(6P) for P≥7 congruent to 1 or 5 modulo 6.",
+      "difficulty": "advanced",
+      "mission": "six-speed-spectrum",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/six-speed-spectrum/PROOF.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/six-speed-spectrum/README.md",
+      "catalogue": [
+        "six-speed-spectrum"
       ]
     },
     {
@@ -1494,6 +1550,48 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/SymmetricFourPointTranslated.lean",
       "catalogue": [
         "symmetric-four-point-density"
+      ]
+    },
+    {
+      "id": "tight-eight-speeds",
+      "title": "All equality cases for eight moving lonely runners",
+      "status": "written_lean_incomplete",
+      "source": "https://zenodo.org/records/8275490",
+      "scope": "For any strictly increasing positive integer tuple of eight speeds, loneliness is at most 1/9 exactly when all speeds are a positive integer multiple of 1 through 8. In that case loneliness is exactly 1/9.",
+      "difficulty": "advanced",
+      "mission": "tight-eight-speeds",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/tight-eight-speeds/PROOF.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/tight-eight-speeds/README.md",
+      "catalogue": [
+        "tight-eight-speeds"
+      ]
+    },
+    {
+      "id": "tight-eleven-to-fourteen",
+      "title": "All primitive equality configurations for eleven through fourteen lonely runners",
+      "status": "written_lean_incomplete",
+      "source": "https://arxiv.org/abs/2604.23906",
+      "scope": "With k=10, 11, 12 or 13 moving speeds and gcd one, loneliness is at most 1/(k+1) exactly for the consecutive set, or when k=13 for the set 1 through 11 together with 13 and 24. Every listed set has exact equality.",
+      "difficulty": "advanced",
+      "mission": "tight-eleven-to-fourteen",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/tight-eleven-to-fourteen/PROOF.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/tight-eleven-to-fourteen/README.md",
+      "catalogue": [
+        "tight-eleven-to-fourteen"
+      ]
+    },
+    {
+      "id": "tight-nine-speeds",
+      "title": "All primitive equality cases for nine moving lonely runners",
+      "status": "written_lean_incomplete",
+      "source": "https://zenodo.org/records/8275490",
+      "scope": "For every increasing tuple of nine positive speeds with gcd one, loneliness is at most 1/10 exactly when the tuple is 1 through 9. That tuple has loneliness exactly 1/10.",
+      "difficulty": "advanced",
+      "mission": "tight-nine-speeds",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/tight-nine-speeds/PROOF.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/tight-nine-speeds/README.md",
+      "catalogue": [
+        "tight-nine-speeds"
       ]
     },
     {
