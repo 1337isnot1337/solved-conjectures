@@ -50,6 +50,8 @@ A small cofactor illustrates why allowing the exponent to depend on $h$ matters.
 
 In contrast, $L_5(1)=11$. If $n=(2^h-1)/11>105$ is integral, then $10\mid h$ by the order of 2 modulo 11. With $X=2^{h/10}$, the product $11(n-2^{h/2})=X^{10}-11X^5-1$ has the factor $X^2-X-1$. For $h\ge30$ the latter exceeds 11 and the complementary factor exceeds $X^8/2>11$, since $X\ge8$. The only remaining exponent with $n>105$ is $h=20$. There $n=95325$ and $n-2^5=11\cdot8663$. This excludes the entire cofactor-11 family unconditionally.
 
+For a fixed integer $n$, only [finitely many even multiples of its binary period](period-lifts.md) can give such a factor at any allowed exponent.
+
 The count concerns rational polynomial factors in the displayed substitution. An irreducible polynomial can still take composite integer values. A general candidate also permits other exponent choices, for which this classification supplies no factor.
 
 The [finite cross-check](check_moving_exponent.py) compared the criterion against polynomial factorization in python-flint 0.9.0 for all odd $d\le97$, shifts from $-6$ to 4 and $1\le r\le12$. The two calculations agreed on all 6,468 polynomials, including 77 reducible ones.
