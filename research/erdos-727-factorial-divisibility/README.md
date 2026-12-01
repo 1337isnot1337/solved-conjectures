@@ -22,3 +22,4 @@ Write $`A_k(n)=(n+1)\cdots(n+k)`$ and $`B(n)=\binom{2n}{n}`$. The target is $`A_
 - [Smoothness and phase marks](smooth-anchor-phases.md) extends the joint distribution to a smoothness constraint at one shift and second-digit phases at other shifts.
 - [High carry phases](high-carry-phases.md) uses prime counts in short intervals to bound small-prime obstructions conditional on one smooth shifted integer.
 - [Marked partition couplings](phase-coupling.md) shows that joint smoothness and subunit marked factorial integrals leave the numerical joint governor probability undetermined in the limiting partition model.
+- [Low carry phases](low-carry-phases.md) treats arbitrary fixed levels below a prime-power product cutoff, including at the smooth shift itself, and gives a relative small-prime bound covering all shifts.
