@@ -86,6 +86,20 @@ There are only four possibilities for $C$. Combining the three bounds proves
 ```
 Substituting $T=n^3-O(n^3/\log n)$ into the triangle lower bound yields $J\ge n/2-O(n/\log n)$.
 
+## A fixed deficit rules out agreement on almost all edges
+
+There is also a necessary condition that does apply when the collision span is five-dimensional. Fix $\varepsilon\gt0$ and suppose a cospherical set satisfies $D(P)\le(1/2-\varepsilon)n$. For every nonscalar symmetric $H$ and every function $f$ on the Euclidean squared length labels, there are $\Omega_\varepsilon(n^2)$ unordered pairs $`\{p,q\}`$ such that
+```math
+(p-q)^{\mathsf T}H(p-q)\ne f(\lVert p-q\rVert^2).
+```
+The estimate is uniform in $H$ and $f$. In the case of distinct eigenvalues the lower bound is $c\varepsilon n^2$ for sufficiently large $n$ depending on $\varepsilon$. In the repeated-eigenvalue case the argument gives $c\varepsilon^2 n^2$.
+
+Call an edge good if the displayed equality holds, and write $\eta n^2$ for the number of bad unordered edges. In the repeated-eigenvalue case, pick a nonpole pin among the lowest $`\lceil\sqrt\eta\,n\rceil+1`$ nonpole vertices with a minimum number of bad neighbors. It has $`O(\sqrt\eta\,n)`$ bad neighbors by averaging. For $\eta$ bounded below the asserted estimate holds with a smaller absolute constant. For smaller $\eta$, delete the bad neighbors, the vertices below the pin, and the pin itself. From the pin every remaining positive length on a good edge fixes the nonnegative height difference and therefore has at most two preimages. This gives $`D(P)\ge n/2-O(\sqrt\eta\,n+1)`$.
+
+For distinct eigenvalues fix one scalar plane orientation. In the ellipse argument for a latitude circle with $h$ vertices, each distinct ellipse can still account for at most four targets. There are at most $n$ ellipses, and the available joint labels of good edges number at most $D(P)$. The same Cauchy–Schwarz inequality applied to the total number $I$ of incidences between these labels and the distinct ellipses gives $I^2/D(P)\le I+4n^2$. Thus there are $O(n^{3/2})$ good ordered incidences from the latitude circle to generic targets. Nongeneric targets contribute at most $h(2M+2)$. Under the fixed deficit, the earlier circle bound gives $M=O(n/\log n)$ for sufficiently large $n$. Therefore any latitude with $h$ greater than a sufficiently large constant times $\sqrt n$ has at least $hn/2$ bad ordered incidences from its vertices. Latitudes of one orientation are disjoint, so the total size of all these large latitudes is at most $4\eta n$ per scalar orientation.
+
+Discard the vertices of these latitudes for both orientations. At most $8\eta n$ vertices are lost, and every scalar latitude left has $O(\sqrt n)$ vertices. Use only ordered linearly independent triples of surviving vertices whose three edges are good. There are $n^3-O(\eta n^3+n^3/\log n)$ such triples. In their congruence count, equal Euclidean labels imply equal joint labels, so the number of data classes is at most $2D(P)^3$. The upper bound for the noncommuting rotations is unchanged. It used only the occupancy bound for all circles, the stronger bound for scalar latitudes, and preservation of the quadratic form on the three edges of each counted triangle. Thus the same Cauchy–Schwarz argument yields $D(P)\ge n/2-O(\eta n+n/\log n)$, which proves the claimed disagreement bound.
+
 ## Consequences and scope
 
 The same argument covers points on an ellipsoid if ordinary Euclidean length labels fix the value of the ellipsoid's defining positive definite quadratic form on every displacement. Map the ellipsoid to a sphere by that form's positive square root. The two entries of the new joint label are the defining form and the original Euclidean squared length, so the joint palette has exactly the original number of lengths. For a nonspherical ellipsoid the two forms are independent. For a sphere the defining form is scalar and this ellipsoid consequence gives no extra assertion.
