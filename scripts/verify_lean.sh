@@ -980,6 +980,30 @@ modules=(
   Conjectures.NemethSeberryShuFourierTarget
   Conjectures.NemethSeberryShuFourierSampling
   Conjectures.NemethSeberryShuFourierSpectral
+  Conjectures.NemethSeberryShuDeterminant
+  Conjectures.NemethSeberryShuQuadratic
+  Conjectures.NemethSeberryShuPermanentExpansion
+  Conjectures.NemethSeberryShuProfile
+  Conjectures.NemethSeberryShuAsymptoticReduction
+  Conjectures.NemethSeberryShuSwapLipschitz
+  Conjectures.NemethSeberryShuNearFull
+  Conjectures.NemethSeberryShuExchangeCount
+  Conjectures.NemethSeberryShuNearFullCounting
+  Conjectures.NemethSeberryShuNearFullCountingPrefactor
+  Conjectures.NemethSeberryShuRookInclusionExclusion
+  Conjectures.NemethSeberryShuAlternativePairContraction
+  Conjectures.NemethSeberryShuAlternativePairCounting
+  Conjectures.NemethSeberryShuAlternativePairing
+  Conjectures.NemethSeberryShuAlternativePairCoefficient
+  Conjectures.NemethSeberryShuPairingGeometric
+  Conjectures.NemethSeberryShuPairingGeometricSeries
+  Conjectures.NemethSeberryShuRookCoefficients
+  Conjectures.NemethSeberryShuRookContractionBound
+  Conjectures.NemethSeberryShuRookCycleCount
+  Conjectures.NemethSeberryShuRookRateBounds
+  Conjectures.NemethSeberryShuRookComparison
+  Conjectures.NemethSeberryShuRookUniformEstimate
+  Conjectures.NemethSeberryShu
   Conjectures.BursteinDescentTop
   Conjectures.BenfieldLippardParity
   Conjectures.CsordasVishnyakova

@@ -244,7 +244,7 @@ The shift-indexed theta series is positive termwise and has a summable geometric
 
 ## Németh–Seberry–Shu conjecture
 
-Two scoped closures check the Fourier sampling and spectral identities and the algebraic counting reduction. The scalar profile is strictly increasing in amplitude, and its common gap verifies the final reduction from an explicit uniform normalized-log approximation hypothesis. The existence of such an approximation is not verified. [Lean scope](../results/nemeth-seberry-shu/FORMALIZATION.md).
+The [finite rook proof](nss/near-full-finite-rook.md) gives unconditional Lean theorems for the original prime-order disproof and the absolute quadratic lower bound. Its uniform permanent estimate and exchange argument apply to near-full row sums. The additional per-row claim over the original dense interval remains written. [Lean scope and receipt](../results/nemeth-seberry-shu/FORMALIZATION.md).
 
 ## Burstein’s descent-top shape-Wilf conjecture
 

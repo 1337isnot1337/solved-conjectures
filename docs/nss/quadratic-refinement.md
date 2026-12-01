@@ -2,6 +2,8 @@
 
 **Written refinement.** Yair Lavi reports that his independent audit found no gap in the quadratic bound. [Minc Conjecture 27 audit](https://yair-lavi.com/mincs-list/conjecture-27/index.html).
 
+The [Lean-verified finite rook proof](near-full-finite-rook.md) proves the quadratic bound on the total count using near-full row sums. This note gives the per-row bound throughout the original dense interval.
+
 The [manuscript](manuscript.md) and [fourth-moment refinement](fourth-moment-refinement.md) give simpler proofs of weaker bounds. This note uses the same cited analytic inputs, extracting a sharper error bound. It concerns all row sums collectively, not the fixed-sparse-row-sum conjecture of Resta and Sburlati.
 
 **Claim.** For some absolute $`c>0`$ and all sufficiently large primes $`p`$, the number $`V(p)`$ of distinct permanent values of binary circulants of order $`p`$ satisfies $`V(p)\ge cp^2`$. For every integer $`k`$ with $`p/3\le k\le2p/3`$, the row sum $`k`$ contributes at least $`c'p`$ distinct values, for an absolute $`c'>0`$.

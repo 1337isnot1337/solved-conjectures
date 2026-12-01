@@ -1,6 +1,8 @@
 # Németh–Seberry–Shu conjecture
 
-Let $V(p)$ be the number of distinct permanent values of all binary circulant matrices of prime order $p$. Németh, Seberry and Shu conjectured that $V(p)=O(p)$ ([original paper, p. 181](https://documents.uow.edu.au/~jennie/WEBPDF/071_1979.pdf)). We prove that $V(p)/p\to\infty$ along the primes. This proof uses the uniform permanent asymptotic as stated by Divoux and Wang, not an extracted convergence rate. The [quadratic refinement](../../docs/nss/quadratic-refinement.md) strengthens the bound to $V(p)=\Omega(p^2)$.
+Let $V(p)$ be the number of distinct permanent values of all binary circulant matrices of prime order $p$. Németh, Seberry and Shu conjectured that $V(p)=O(p)$ ([original paper, p. 171](https://documents.uow.edu.au/~jennie/WEBPDF/071_1979.pdf#page=1)). We prove that $V(p)/p\to\infty$ along the primes. This proof uses the uniform permanent asymptotic as stated by Divoux and Wang, not an extracted convergence rate. The [quadratic refinement](../../docs/nss/quadratic-refinement.md) strengthens the bound to $V(p)=\Omega(p^2)$.
+
+The [Lean-verified finite rook proof](../../docs/nss/near-full-finite-rook.md) proves both bounds using near-full row sums.
 
 ## 1. Binary circulants with a prescribed Fourier mode
 
