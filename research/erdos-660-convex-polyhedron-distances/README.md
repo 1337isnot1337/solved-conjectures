@@ -20,4 +20,6 @@ The full conjecture remains open. [The first checkpoint](coaxial-circles.md) pro
 
 [The displacement direction argument](displacement-directions.md) gives at least $(1-o(1))n$ distances whenever the matrices formed by length-preserving displacement collisions span at most three dimensions. It also excludes fixed-deficit right prisms when that span has dimension four and shows that, when $D(P)=O(n)$, almost every edge length occurs in many directions.
 
+[The spherical triangle argument](spherical-two-quadratic-forms.md) gives at least $n/2-O(n/\log n)$ joint labels for any two independent quadratic forms when the points lie on a sphere for one form. In particular it proves the conjectured bound for every cospherical configuration whose Euclidean lengths preserve a second quadratic form, including configurations with no antipodal symmetry.
+
 [Prior-art and claim check](prior-art.md).
