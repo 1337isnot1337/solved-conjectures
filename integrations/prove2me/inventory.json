@@ -31,6 +31,21 @@
       ]
     },
     {
+      "id": "athanasiadis-chapoton-polar-duality",
+      "title": "Ehrhart equivalence of finite preorder polytopes under reversal",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/html/2605.26916v1#S6",
+      "scope": "For every finite ground set and reflexive transitive relation, every nonnegative integral dilation of the polar preorder hull has as many lattice points as the corresponding dilation of the reversed hull. Both sets are finite.",
+      "difficulty": "advanced",
+      "mission": "athanasiadis-chapoton-polar-duality",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/athanasiadis-chapoton-polar-duality/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/athanasiadis-chapoton-polar-duality/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/athanasiadis-chapoton-polar-duality/FORMALIZATION.md",
+      "catalogue": [
+        "athanasiadis-chapoton-polar-duality"
+      ]
+    },
+    {
       "id": "babai-spectrum-paths",
       "title": "The entire Babai spectrum of an n-vertex path",
       "status": "lean_complete",
@@ -552,6 +567,34 @@
       ]
     },
     {
+      "id": "de-berg-sadhukhan-spieksma-one-stable-domination",
+      "title": "One-change online domination with an explicit arrival-degree approximation",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/html/2412.13358v1#S5",
+      "scope": "There exists a deterministic online selection function. At every prefix it dominates and has size at most (2d+1/2+sqrt(3d²+3d+1/4)) times the optimum, where d is the largest number of earlier neighbors of any vertex. The set never loses a vertex and changes at most once when one vertex arrives.",
+      "difficulty": "advanced",
+      "mission": "de-berg-sadhukhan-spieksma-one-stable-domination",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/de-berg-sadhukhan-spieksma-one-stable-domination/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/de-berg-sadhukhan-spieksma-one-stable-domination/REVIEW.md",
+      "catalogue": [
+        "de-berg-sadhukhan-spieksma-one-stable-domination"
+      ]
+    },
+    {
+      "id": "de-berg-sadhukhan-spieksma-stable-domination-threshold",
+      "title": "The maximum-degree threshold for stable online domination",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/html/2412.13358v1#S5",
+      "scope": "For every positive ε a deterministic strategy maintains a dominating set of size at most (1+ε) times optimum on every prefix of maximum degree two, with a bound on the number of membership changes independent of the number of vertices.",
+      "difficulty": "advanced",
+      "mission": "de-berg-sadhukhan-spieksma-stable-domination-threshold",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/de-berg-sadhukhan-spieksma-stable-domination-threshold/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/de-berg-sadhukhan-spieksma-stable-domination-threshold/REVIEW.md",
+      "catalogue": [
+        "de-berg-sadhukhan-spieksma-stable-domination-threshold"
+      ]
+    },
+    {
       "id": "de-verclos-projective-rigidity",
       "title": "Projective rigidity of planar order-type laws",
       "status": "written_unformalized",
@@ -798,6 +841,21 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/fan-interval-riesz-capacity/AUDIT.md",
       "catalogue": [
         "fan-interval-riesz-capacity"
+      ]
+    },
+    {
+      "id": "fan-tringali-power-monoid-lengths",
+      "title": "Every finite atomic length set in both Fan–Tringali power monoids",
+      "status": "lean_complete",
+      "source": "https://imsc.uni-graz.at/tringali/docs/Fan%26Tringali_-_PMs.pdf",
+      "scope": "In any Dedekind-finite monoid containing an element with infinitely many distinct positive powers, for every nonempty finite set S of integers at least two there is one nonempty finite subset A meeting the units whose length set is S in each of the two finitary power monoids.",
+      "difficulty": "advanced",
+      "mission": "fan-tringali-power-monoid-lengths",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/fan-tringali-power-monoid-lengths/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/fan-tringali-power-monoid-lengths/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/fan-tringali-power-monoid-lengths/LEAN.md",
+      "catalogue": [
+        "fan-tringali-power-monoid-lengths"
       ]
     },
     {
@@ -1104,6 +1162,21 @@
       ]
     },
     {
+      "id": "gyarfas-planar-degree-repetition",
+      "title": "Optimal point-degree multiplicities in planar point arrangements",
+      "status": "lean_complete",
+      "source": "https://users.renyi.hu/~gyarfas/Cikkek/101_Gyarfas_ErdosProblemsOnIrregularitiesOfLineSizesAndPointDegrees.pdf",
+      "scope": "For all n≥16 there is a noncollinear n-point set in the rational affine plane. Each incident line-count degree occurs at most twice, and one occurs exactly twice. Writing k=floor(n/2) and e=n mod 2, the degree spectrum is the inclusive interval from k+1−floor(k/2) to 2k+e−3.",
+      "difficulty": "advanced",
+      "mission": "gyarfas-planar-degree-repetition",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/gyarfas-planar-degree-repetition/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/gyarfas-planar-degree-repetition/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/gyarfas-planar-degree-repetition/FORMALIZATION.md",
+      "catalogue": [
+        "gyarfas-planar-degree-repetition"
+      ]
+    },
+    {
       "id": "hajdu-sarkozy-shifted-power-perturbations",
       "title": "Hajdu–Sárközy multiplicative indecomposability of perturbed shifted powers",
       "status": "lean_complete",
@@ -1278,6 +1351,20 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/JohnsonPfaffian.lean",
       "catalogue": [
         "johnson-pfaffian"
+      ]
+    },
+    {
+      "id": "kauers-koutschan-recurrence",
+      "title": "Both recurrences for permutations avoiding a two-position rise of two",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/abs/2202.07966",
+      "scope": "For every natural n, the sum of the source’s nine integer polynomial coefficients at n multiplied by the avoidance counts at n through n+8 is zero.",
+      "difficulty": "advanced",
+      "mission": "kauers-koutschan-recurrence",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/kauers-koutschan-recurrence/PROOF.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/kauers-koutschan-recurrence/FORMALIZATION.md",
+      "catalogue": [
+        "kauers-koutschan-recurrence"
       ]
     },
     {
@@ -1664,6 +1751,21 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-galvin-hajnal-rainbow-star-girth/REVIEW.md",
       "catalogue": [
         "erdos-galvin-hajnal-rainbow-star-girth"
+      ]
+    },
+    {
+      "id": "revised-tan-zhou-luroth",
+      "title": "The full revised Tan–Zhou Hausdorff dimension formula",
+      "status": "lean_complete",
+      "source": "https://math.colgate.edu/~integers/aa45/aa45.pdf#page=7",
+      "scope": "For each positive nonincreasing ψ≤1, the points in (0,1] lying within strict distance ψ(Q)/Q of infinitely many of their standard Lüroth convergents have Hausdorff dimension 1/(1+τ), where τ is the lower limit of −log ψ(q)/log q. Infinite τ gives dimension zero.",
+      "difficulty": "advanced",
+      "mission": "revised-tan-zhou-luroth",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/revised-tan-zhou-luroth/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/revised-tan-zhou-luroth/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/revised-tan-zhou-luroth/FORMALIZATION.md",
+      "catalogue": [
+        "revised-tan-zhou-luroth"
       ]
     },
     {

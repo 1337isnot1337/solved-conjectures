@@ -1,0 +1,43 @@
+{
+  "name": "The full revised Tan–Zhou Hausdorff dimension formula",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeRevisedTanZhou.complete_dimension",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeRevisedTanZhou",
+      "title": "The full revised Tan–Zhou Hausdorff dimension formula — definitions",
+      "file": "Definitions/Def_Prove2MeRevisedTanZhou.lean",
+      "natural_language_statement": "A digit indexed by j is a(j)+2. The standard denominator includes the current digit and the products d(d−1) from all earlier digits. The value of the expansion is the infinite sum of inverse denominators and each convergent is its corresponding finite sum.",
+      "source": "Ying Wai Lee, INTEGERS 26 (2026), A45, Conjecture 2, revised Tan and Zhou conjecture, https://math.colgate.edu/~integers/aa45/aa45.pdf#page=7",
+      "tags": [
+        "luroth-expansions",
+        "diophantine-approximation",
+        "hausdorff-dimension"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "9b7d79cc18ea798409ae59eebe7deec6094b6839b613f9c0f78927de9a324f74"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeRevisedTanZhou.complete_dimension",
+      "title": "Exact dimension for every allowed monotone approximation function",
+      "file": "missions/revised-tan-zhou-luroth/goal.lean",
+      "natural_language_statement": "For each positive nonincreasing ψ≤1, the points in (0,1] lying within strict distance ψ(Q)/Q of infinitely many of their standard Lüroth convergents have Hausdorff dimension 1/(1+τ), where τ is the lower limit of −log ψ(q)/log q. Infinite τ gives dimension zero. [Original source](https://math.colgate.edu/~integers/aa45/aa45.pdf#page=7) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/revised-tan-zhou-luroth/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/revised-tan-zhou-luroth/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/revised-tan-zhou-luroth/FORMALIZATION.md)",
+      "source": "Ying Wai Lee, INTEGERS 26 (2026), A45, Conjecture 2, revised Tan and Zhou conjecture, https://math.colgate.edu/~integers/aa45/aa45.pdf#page=7",
+      "tags": [
+        "luroth-expansions",
+        "diophantine-approximation",
+        "hausdorff-dimension"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "8f3990c4bdbe76c4152a56f9caa7d0c4ebf06e7b8e906e3ca66c6c5772907bd1"
+    }
+  ]
+}

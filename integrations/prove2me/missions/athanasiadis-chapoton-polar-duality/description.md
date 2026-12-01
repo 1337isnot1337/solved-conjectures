@@ -1,0 +1,5 @@
+Every finite preorder and its reverse give polar polytopes with the same lattice-point counts in every dilation. The stronger geometric statement uses one positively homogeneous homeomorphism for all dilations, preserving the integer lattice.
+
+Christos A. Athanasiadis and Frédéric Chapoton posed the duality conjecture. Luo asked for a mutation interpretation. The Solved Conjectures proof gives the lattice-preserving transfer.
+
+[Original source](https://arxiv.org/html/2605.26916v1#S6) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/athanasiadis-chapoton-polar-duality/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/athanasiadis-chapoton-polar-duality/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/athanasiadis-chapoton-polar-duality/FORMALIZATION.md)
