@@ -1,0 +1,45 @@
+{
+  "name": "Linear block-size multiplicity in point-transitive abelian designs",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeErdosPurdyAbelianDesign.abelian_multiplicity",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeErdosPurdyAbelianDesign",
+      "title": "Linear block-size multiplicity in point-transitive abelian designs — definitions",
+      "file": "Definitions/Def_Prove2MeErdosPurdyAbelianDesign.lean",
+      "natural_language_statement": "A proper pairwise balanced design is a collection of proper blocks of size at least two, with exactly one block through every pair of distinct points. The group action is transitive on points and sends every block to another block.",
+      "source": "Erdős–Purdy, Question 734, point-transitive abelian case, https://www.erdosproblems.com/734",
+      "tags": [
+        "design-theory",
+        "finite-linear-spaces",
+        "automorphism-groups",
+        "erdos-problems"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "2d4449d099dcf94f7d73a01f50fd2b4ef38946d56b78d663b6a1c661e1bc5a8d"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeErdosPurdyAbelianDesign.abelian_multiplicity",
+      "title": "One size occurs at least as many times as there are points",
+      "file": "missions/erdos-block-size-multiplicity/goal.lean",
+      "natural_language_statement": "For a proper finite pairwise balanced design and any transitive action of an abelian group preserving the block family, at least v blocks share a common size. [Original source](https://www.erdosproblems.com/734) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-block-size-multiplicity/regularity.md)",
+      "source": "Erdős–Purdy, Question 734, point-transitive abelian case, https://www.erdosproblems.com/734",
+      "tags": [
+        "design-theory",
+        "finite-linear-spaces",
+        "automorphism-groups",
+        "erdos-problems"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "7d90e7e584ee466e6066942be863da684f1516be69c1ad5eb332299d7265fc12"
+    }
+  ]
+}

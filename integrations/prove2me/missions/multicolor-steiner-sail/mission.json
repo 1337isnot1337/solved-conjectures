@@ -1,0 +1,62 @@
+{
+  "name": "Dense monochromatic sails in almost every multicolored Steiner triple system",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeMulticolorSteinerSails.random_steiner_density",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeMulticolorSteinerSails",
+      "title": "Dense monochromatic sails in almost every multicolored Steiner triple system — definitions",
+      "file": "Definitions/Def_Prove2MeMulticolorSteinerSails.lean",
+      "natural_language_statement": "A linear triple system has three-vertex blocks and allows a pair in at most one block. A Steiner system covers every pair. A sail is counted once by its center and transversal block. Each vertex of the transversal joins the center through its unique same-colored spoke, and all vertices lie in the chosen subset. Finite cardinality ratios give the uniform labeled probability.",
+      "source": "Granath–Gyárfás–Hardee–Watson–Wu, multicolor sail question, https://users.renyi.hu/~gyarfas/Cikkek/182_jcd1.pdf",
+      "tags": [
+        "steiner-triple-systems",
+        "ramsey-theory",
+        "random-designs",
+        "hypergraphs"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "7ca6818e031791577cef44318631aae37e9557928ce52962a796ca70dba99b37"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeMulticolorSteinerSails.random_steiner_density",
+      "title": "All colorings and all dense vertex subsets simultaneously",
+      "file": "missions/multicolor-steiner-sail/goal.lean",
+      "natural_language_statement": "For each fixed t≥1 and 0<δ≤1 there is c>0 such that along orders n≡1 or 3 modulo six, the fraction of labeled Steiner triple systems in which every t-coloring and every subset of at least δn vertices has at least cn³ monochromatic sails tends to one. [Original source](https://users.renyi.hu/~gyarfas/Cikkek/182_jcd1.pdf) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/multicolor-steiner-sail/random-systems.md)",
+      "source": "Granath–Gyárfás–Hardee–Watson–Wu, multicolor sail question, https://users.renyi.hu/~gyarfas/Cikkek/182_jcd1.pdf",
+      "tags": [
+        "steiner-triple-systems",
+        "ramsey-theory",
+        "random-designs",
+        "hypergraphs"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "ebe2206acd8e54e4a1d15dc17a6697e96e08ed6b85510b37f359886435185040"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeMulticolorSteinerSails.linear_threshold",
+      "title": "Polynomial independence-number bound for every sail-free colored linear triple system",
+      "file": "missions/multicolor-steiner-sail/linear-threshold.lean",
+      "natural_language_statement": "For every fixed t≥1 there exists C>0 so that if a linear triple system on n vertices has independence number at most a and a t-coloring with no monochromatic sail, then n≤C·a^(2−2^(−t)). [Original source](https://users.renyi.hu/~gyarfas/Cikkek/182_jcd1.pdf) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/multicolor-steiner-sail/random-systems.md)",
+      "source": "Granath–Gyárfás–Hardee–Watson–Wu, multicolor sail question, https://users.renyi.hu/~gyarfas/Cikkek/182_jcd1.pdf",
+      "tags": [
+        "steiner-triple-systems",
+        "ramsey-theory",
+        "random-designs",
+        "hypergraphs"
+      ],
+      "readback": "linear-threshold-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "e3ab01ef12e9d51c88fdbfacf25e5c5179edae05971cd8347bd5308c34a1e8ba"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "name": "Frankl’s bound for generators supported in four consecutive cyclic positions",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeFranklCyclicSpanFour.half_frequency",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeFranklCyclicSpanFour",
+      "title": "Frankl’s bound for generators supported in four consecutive cyclic positions — definitions",
+      "file": "Definitions/Def_Prove2MeFranklCyclicSpanFour.lean",
+      "natural_language_statement": "The family of unions consists of distinct unions of all subcollections of the finite generator family, including the empty subcollection. A point’s frequency counts each union containing it once. A generator fits in the window if each member has offset zero through three from a common anchor modulo n.",
+      "source": "Frankl’s union-closed sets conjecture, arbitrary cyclic span-four subclass, https://arxiv.org/abs/2607.24414",
+      "tags": [
+        "union-closed-families",
+        "frankl-conjecture",
+        "cyclic-order",
+        "local-certificates"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "e0cce087fca35558a5fc9a3aa8a193998b4f4ee2a9c643d1cc11b9ad098b7f90"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeFranklCyclicSpanFour.half_frequency",
+      "title": "An abundant point at every cycle length",
+      "file": "missions/frankl-generator-families/goal.lean",
+      "natural_language_statement": "For any cycle of n vertices, with at least one nonempty generator, if each generator lies in at most four consecutive circular positions then some vertex belongs to at least half of all distinct unions. [Original source](https://arxiv.org/abs/2607.24414) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/frankl-generator-families/PROOF.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/docs/frankl-fc-formalization.md)",
+      "source": "Frankl’s union-closed sets conjecture, arbitrary cyclic span-four subclass, https://arxiv.org/abs/2607.24414",
+      "tags": [
+        "union-closed-families",
+        "frankl-conjecture",
+        "cyclic-order",
+        "local-certificates"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "5aedd3ca264bb587c109515598102cffc44fb6588b866bbd7750a11865fee246"
+    }
+  ]
+}

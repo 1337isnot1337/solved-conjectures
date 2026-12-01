@@ -1,0 +1,45 @@
+{
+  "name": "Strong disjoint-type guessing on two stationary sets under two bounded interleaving parameters",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeLambieHansonUhrikStrongGuessing.stationary_fibers",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeLambieHansonUhrikStrongGuessing",
+      "title": "Strong disjoint-type guessing on two stationary sets under two bounded interleaving parameters — definitions",
+      "file": "Definitions/Def_Prove2MeLambieHansonUhrikStrongGuessing.lean",
+      "natural_language_statement": "The ground type is the actual initial segment of ordinals below ω₁. Clubs are closed under limit points and unbounded. Stationarity means meeting every club. The binary words have equal numbers of zeros and ones and end with one after normalization. Depth counts the ones before the last zero. Lower reach counts the zeros before the last of those ones, with value zero when none exists. The merged prefixes enforce the original order letter by letter.",
+      "source": "Lambie-Hanson–Uhrik, Question 6.1 and Definition 2.6, later ZFC two-parameter theorem, https://arxiv.org/pdf/2312.01828#page=15",
+      "tags": [
+        "ordinals",
+        "stationary-sets",
+        "ladder-systems",
+        "combinatorial-set-theory"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "416fd22388f71f0c6e453f3c53b35381b5b2c7ff7fd0ed9c45967aee802fb70a"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeLambieHansonUhrikStrongGuessing.stationary_fibers",
+      "title": "A single ladder system works for every bounded-parameter sequence and coloring",
+      "file": "missions/lambie-hanson-uhrik-disjoint-type-guessing/goal.lean",
+      "natural_language_statement": "There is a ladder system on the countable limit ordinals that for every sequence of normalized types with uniformly bounded depth and lower reach, and every countable coloring, has two disjoint stationary sets of one color whose full prefixes are fixed and interleave as prescribed up to role exchange. [Original source](https://arxiv.org/pdf/2312.01828#page=15) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/lambie-hanson-uhrik-disjoint-type-guessing/STRONG-GUESSING.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/lambie-hanson-uhrik-disjoint-type-guessing/REVIEW.md)",
+      "source": "Lambie-Hanson–Uhrik, Question 6.1 and Definition 2.6, later ZFC two-parameter theorem, https://arxiv.org/pdf/2312.01828#page=15",
+      "tags": [
+        "ordinals",
+        "stationary-sets",
+        "ladder-systems",
+        "combinatorial-set-theory"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "70bcc1ec061953a4e39b07c13ab48ccedb542b57dd309d2b8ed9297b6607bc7f"
+    }
+  ]
+}

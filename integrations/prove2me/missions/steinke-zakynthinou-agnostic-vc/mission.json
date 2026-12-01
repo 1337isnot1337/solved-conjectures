@@ -1,0 +1,45 @@
+{
+  "name": "Fixed-pairing conditional information and empirical accuracy for proper learners",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "information-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeSteinkeZakynthinouFixedPairing.fixed_pairing_bounds",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeSteinkeZakynthinouFixedPairing",
+      "title": "Fixed-pairing conditional information and empirical accuracy for proper learners — definitions",
+      "file": "Definitions/Def_Prove2MeSteinkeZakynthinouFixedPairing.lean",
+      "natural_language_statement": "Each selector independently chooses one of two labeled points at each fixed position. The learner returns a probability mass on actual hypothesis names. The mutual information is the uniform average of the KL divergence from the selector-conditional output mass to its selector average, using natural logarithms. Empirical error is the fraction of label mismatches.",
+      "source": "Steinke–Zakynthinou, survey framework Definition 1.1 and Conjecture 4.18, https://arxiv.org/pdf/2001.09122v3",
+      "tags": [
+        "learning-theory",
+        "vc-dimension",
+        "conditional-mutual-information",
+        "proper-learning"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "7956e04a4011a9bab1edfa35be14f7043257e20ee1e63334af34365aa2193ee3"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeSteinkeZakynthinouFixedPairing.fixed_pairing_bounds",
+      "title": "The same proper learner meets both exact fixed-pool bounds",
+      "file": "missions/steinke-zakynthinou-agnostic-vc/goal.lean",
+      "natural_language_statement": "For every nonempty hypothesis name type, every predictor of VC dimension at most d, and 1≤d≤n, a single randomized proper learner achieves mutual information between the uniform selector and whole returned hypothesis at most 19,712d for every fixed paired pool. Every training sample has expected error at most the empirical infimum plus 583√(d/n). [Original source](https://arxiv.org/pdf/2001.09122v3) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steinke-zakynthinou-agnostic-vc/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steinke-zakynthinou-agnostic-vc/SCOPE.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/AgnosticVC/FixedPairing.lean)",
+      "source": "Steinke–Zakynthinou, survey framework Definition 1.1 and Conjecture 4.18, https://arxiv.org/pdf/2001.09122v3",
+      "tags": [
+        "learning-theory",
+        "vc-dimension",
+        "conditional-mutual-information",
+        "proper-learning"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "5b0d6daf649c97ffb9767478532c3f9724b09d7ca97271045a5b0853516584e5"
+    }
+  ]
+}

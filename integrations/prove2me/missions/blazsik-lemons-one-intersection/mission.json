@@ -1,0 +1,45 @@
+{
+  "name": "Rainbow weak colorings for hypergraphs with no one-point intersections",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeBlazsikLemonsRainbowBlocks.rainbow_blocks",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeBlazsikLemonsRainbowBlocks",
+      "title": "Rainbow weak colorings for hypergraphs with no one-point intersections — definitions",
+      "file": "Definitions/Def_Prove2MeBlazsikLemonsRainbowBlocks.lean",
+      "natural_language_statement": "Every vertex belongs to exactly one block and each block has the specified size. Weak coloring requires two differently colored vertices in each edge. Rainbow means the restriction to each entire block is a bijection.",
+      "source": "Blázsik and Lemons, Conjecture 3.1, independent edge class with prescribed rainbow blocks, https://arxiv.org/abs/2406.12118",
+      "tags": [
+        "hypergraphs",
+        "weak-coloring",
+        "rainbow-coloring",
+        "independent-transversals"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "3211736209bde1eadbc7379f9bbfd880d10d5a640e3b08acf24f7aa5b437f31e"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeBlazsikLemonsRainbowBlocks.rainbow_blocks",
+      "title": "A proper weak coloring rainbow in every prescribed block",
+      "file": "missions/blazsik-lemons-one-intersection/goal.lean",
+      "natural_language_statement": "For every finite hypergraph with edges of size at least two and no one-point intersection between distinct edges, every partition of the vertex set into blocks of a common size b≥2 admits a b-coloring nonconstant on each hyperedge and bijective on every block. [Original source](https://arxiv.org/abs/2406.12118) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/blazsik-lemons-one-intersection/PROOF.md)",
+      "source": "Blázsik and Lemons, Conjecture 3.1, independent edge class with prescribed rainbow blocks, https://arxiv.org/abs/2406.12118",
+      "tags": [
+        "hypergraphs",
+        "weak-coloring",
+        "rainbow-coloring",
+        "independent-transversals"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "6242aa8d320bc6984a8d3a1df4af0ef05ca009683d1c7c6c4d26f88691dff7d9"
+    }
+  ]
+}

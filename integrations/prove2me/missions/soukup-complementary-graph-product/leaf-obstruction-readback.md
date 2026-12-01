@@ -1,0 +1,1 @@
+Let L and U be arbitrary types, R a relation from L to U, and x,y distinct elements of L. Assume there exists an R-neighbor in U for x and there exists an R-neighbor in U for y. The absence of distinct elements u₁,u₂ of U with R(x,u₁) and R(y,u₂) holds if and only if there is a common neighbor u ∈ U such that every v ∈ U with R(x,v) or R(y,v) equals u.

@@ -1,0 +1,5 @@
+For every deterministic paired supersample, the same proper learner has whole-output selector information at most 19,712d nats and samplewise expected empirical excess at most 583√(d/n). The COLT distribution-specific statement adds ordinary joint measurability of the iid output experiment.
+
+Thomas Steinke and Lydia Zakynthinou posed the learning conjectures. The Solved Conjectures proof and Lean verification establish the exact fixed-pairing theorem.
+
+[Original source](https://arxiv.org/pdf/2001.09122v3) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steinke-zakynthinou-agnostic-vc/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steinke-zakynthinou-agnostic-vc/SCOPE.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/AgnosticVC/FixedPairing.lean)

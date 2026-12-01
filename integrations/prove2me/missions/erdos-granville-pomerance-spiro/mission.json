@@ -1,0 +1,79 @@
+{
+  "name": "Density-zero divisor-sum preimages on three substantial input families",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeDivisorSumPreimages.restricted_preimages",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeDivisorSumPreimages",
+      "title": "Density-zero divisor-sum preimages on three substantial input families — definitions",
+      "file": "Definitions/Def_Prove2MeDivisorSumPreimages.lean",
+      "natural_language_statement": "The aliquot sum is the sum of positive divisors minus the integer itself. The two-largest-prime predicate permits equality when the largest prime occurs with multiplicity. All prime-factor and cofactor ranges are stated explicitly. Natural density uses the initial intervals of the positive integers.",
+      "source": "Erdős–Granville–Pomerance–Spiro, Conjecture 4, and Erdős Problem 955, https://math.dartmouth.edu/~carlp/iterate.pdf",
+      "tags": [
+        "aliquot-sums",
+        "natural-density",
+        "prime-factors",
+        "erdos-problems"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "cd48dd7bbac4e94addc3cc6c7c97002144054bfa33a5d7c1fff45825b995bad2"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeDivisorSumPreimages.restricted_preimages",
+      "title": "Preimage theorem for the stated union of dominant, small-cofactor and third-prime families",
+      "file": "missions/erdos-granville-pomerance-spiro/goal.lean",
+      "natural_language_statement": "For every target set of natural density zero, the inputs in the union of the dominant two-prime family, the stated logarithmic small-cofactor region below the square root, and the stated third-prime family have density zero when their proper-divisor sum lies in the target. [Small-cofactor proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-granville-pomerance-spiro/SMALL-COFACTOR.md) · [Third-prime proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-granville-pomerance-spiro/THIRD-PRIME.md) [Original source](https://math.dartmouth.edu/~carlp/iterate.pdf) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-granville-pomerance-spiro/PROOF.md)",
+      "source": "Erdős–Granville–Pomerance–Spiro, Conjecture 4, and Erdős Problem 955, https://math.dartmouth.edu/~carlp/iterate.pdf",
+      "tags": [
+        "aliquot-sums",
+        "natural-density",
+        "prime-factors",
+        "erdos-problems"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "24fa0fdc83e68893b565b2ad197a5cedfc8d4cb792e4a5cdbd34dac7f1bd26ae"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeDivisorSumPreimages.dominant_family_density",
+      "title": "Natural density of the two dominant primes",
+      "file": "missions/erdos-granville-pomerance-spiro/dominant-family-density.lean",
+      "natural_language_statement": "The family n=pqℓ with p,q prime, p>qℓ and q>ℓ has natural density (log 2)^2. [Original source](https://math.dartmouth.edu/~carlp/iterate.pdf) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-granville-pomerance-spiro/PROOF.md)",
+      "source": "Erdős–Granville–Pomerance–Spiro, Conjecture 4, and Erdős Problem 955, https://math.dartmouth.edu/~carlp/iterate.pdf",
+      "tags": [
+        "aliquot-sums",
+        "natural-density",
+        "prime-factors",
+        "erdos-problems"
+      ],
+      "readback": "dominant-family-density-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "a05cd7cbb05d8230d1f18a251d81249a725987533d4e43e9fa92a703b18073e6"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeDivisorSumPreimages.other_explicit_families",
+      "title": "The power-condition and unsliced third-prime preimage bounds",
+      "file": "missions/erdos-granville-pomerance-spiro/other-explicit-families.lean",
+      "natural_language_statement": "The same preimage conclusion holds for every composite n whose largest prime is at most √n and whose largest two prime factors have product at least n^(6/7). It also holds for all n=pqrw with p>q>r prime, p>√n and r>w³. [Original source](https://math.dartmouth.edu/~carlp/iterate.pdf) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-granville-pomerance-spiro/PROOF.md)",
+      "source": "Erdős–Granville–Pomerance–Spiro, Conjecture 4, and Erdős Problem 955, https://math.dartmouth.edu/~carlp/iterate.pdf",
+      "tags": [
+        "aliquot-sums",
+        "natural-density",
+        "prime-factors",
+        "erdos-problems"
+      ],
+      "readback": "other-explicit-families-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "accf5ece491cfd40a017c475c436c600fc6858470a828fe7d3facd139b677fa6"
+    }
+  ]
+}

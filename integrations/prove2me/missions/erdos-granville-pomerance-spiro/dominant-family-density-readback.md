@@ -1,0 +1,1 @@
+The dominant condition on n means that for some primes p,q and natural ℓ ≥ 1, n = pqℓ, qℓ < p, and ℓ < q. A set S of natural numbers has density a when the real ratio |S ∩ {1,…,N}|/N tends to a as N tends to infinity through the natural numbers. The set of all natural n satisfying the dominant condition has density (log(2))², with log the natural logarithm.

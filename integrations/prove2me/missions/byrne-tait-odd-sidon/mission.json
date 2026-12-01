@@ -1,0 +1,62 @@
+{
+  "name": "Explicit ordered-product density gaps for nonnormal abelian subgroups",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "group-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeByrneTaitNonnormalSidon.explicit_density",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeByrneTaitNonnormalSidon",
+      "title": "Explicit ordered-product density gaps for nonnormal abelian subgroups — definitions",
+      "file": "Definitions/Def_Prove2MeByrneTaitNonnormalSidon.lean",
+      "natural_language_statement": "The product is taken in index order in the actual finite group. Words can repeat letters. The abelian group condition applies only to the given subgroup, with no normality requirement.",
+      "source": "Byrne and Tait, concluding Question (2) in arXiv v1 and Question (1) in the journal, https://arxiv.org/abs/2509.07750",
+      "tags": [
+        "sidon-sets",
+        "ordered-products",
+        "finite-groups",
+        "abelian-subgroups"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "5af71079ec7a8b0897bb1d098bf5cd3332d7ed46e45189ad9c732720bb7d178d"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeByrneTaitNonnormalSidon.explicit_density",
+      "title": "Explicit density bound in any finite group with an abelian subgroup",
+      "file": "missions/byrne-tait-odd-sidon/goal.lean",
+      "natural_language_statement": "Let H have index h≥2 in a finite group Γ, and let A have size m>h with injective ordered k-fold multiplication, k≥2. Then m^k/|Γ| is at most the reciprocal of 1+((1−h/m)/(h−1))^k. [Original source](https://arxiv.org/abs/2509.07750) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/byrne-tait-odd-sidon/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/byrne-tait-odd-sidon/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/ByrneTaitOddSidon.lean)",
+      "source": "Byrne and Tait, concluding Question (2) in arXiv v1 and Question (1) in the journal, https://arxiv.org/abs/2509.07750",
+      "tags": [
+        "sidon-sets",
+        "ordered-products",
+        "finite-groups",
+        "abelian-subgroups"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "526f6aa548a15b983cdfb59950e357c2b8c848cb0911e631200b28b86fabf599"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeByrneTaitNonnormalSidon.uniform_gap",
+      "title": "The explicit large-group threshold and density gap",
+      "file": "missions/byrne-tait-odd-sidon/uniform-gap.lean",
+      "natural_language_statement": "If additionally |Γ|≥2(2h)^k, every ordered k-fold Sidon set satisfies |A|≤(1+[2(h−1)]^(−k))^(−1/k)|Γ|^(1/k). [Original source](https://arxiv.org/abs/2509.07750) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/byrne-tait-odd-sidon/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/byrne-tait-odd-sidon/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/ByrneTaitOddSidon.lean)",
+      "source": "Byrne and Tait, concluding Question (2) in arXiv v1 and Question (1) in the journal, https://arxiv.org/abs/2509.07750",
+      "tags": [
+        "sidon-sets",
+        "ordered-products",
+        "finite-groups",
+        "abelian-subgroups"
+      ],
+      "readback": "uniform-gap-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "efc3c5ad981e4cc104cc09eefee45d98df61823b69f4d851fe2a8cf53c0b20ba"
+    }
+  ]
+}

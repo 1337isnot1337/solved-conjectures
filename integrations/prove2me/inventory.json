@@ -265,6 +265,19 @@
       ]
     },
     {
+      "id": "blazsik-lemons-one-intersection",
+      "title": "Rainbow weak colorings for hypergraphs with no one-point intersections",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/abs/2406.12118",
+      "scope": "For every finite hypergraph with edges of size at least two and no one-point intersection between distinct edges, every partition of the vertex set into blocks of a common size b≥2 admits a b-coloring nonconstant on each hyperedge and bijective on every block.",
+      "difficulty": "advanced",
+      "mission": "blazsik-lemons-one-intersection",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/blazsik-lemons-one-intersection/PROOF.md",
+      "catalogue": [
+        "blazsik-lemons-one-intersection"
+      ]
+    },
+    {
       "id": "blitvic-kammoun-steingrimsson-packing-cutoff",
       "title": "Arbitrarily delayed differences in permutation-pattern packing counts",
       "status": "written_unformalized",
@@ -420,6 +433,21 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/burstein-descent-top-shape-wilf/FORMALIZATION.md",
       "catalogue": [
         "burstein-descent-top-shape-wilf"
+      ]
+    },
+    {
+      "id": "byrne-tait-odd-sidon",
+      "title": "Explicit ordered-product density gaps for nonnormal abelian subgroups",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/abs/2509.07750",
+      "scope": "Let H have index h≥2 in a finite group Γ, and let A have size m>h with injective ordered k-fold multiplication, k≥2. Then m^k/|Γ| is at most the reciprocal of 1+((1−h/m)/(h−1))^k.",
+      "difficulty": "advanced",
+      "mission": "byrne-tait-odd-sidon",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/byrne-tait-odd-sidon/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/byrne-tait-odd-sidon/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/ByrneTaitOddSidon.lean",
+      "catalogue": [
+        "byrne-tait-odd-sidon"
       ]
     },
     {
@@ -1100,6 +1128,20 @@
       ]
     },
     {
+      "id": "erdos-611-clique-transversals",
+      "title": "Near-linear maximal-independent-set transversals and a sublinear bound with no induced biclique",
+      "status": "written_unformalized",
+      "source": "https://www.erdosproblems.com/611",
+      "scope": "For every real c with 0<c<1 there are C>0 and N so that for every n≥N an n-vertex graph has every maximal independent set of size at least cn, yet any transversal of those sets has size at least n exp(−C√(log n·log log n)).",
+      "difficulty": "advanced",
+      "mission": "erdos-611-clique-transversals",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-611-clique-transversals/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-611-clique-transversals/AUDIT.md",
+      "catalogue": [
+        "erdos-611-clique-transversals"
+      ]
+    },
+    {
       "id": "erdos-85-four-cycle-threshold",
       "title": "A superlinear affine-polarity deletion barrier for Erdős Problem 85",
       "status": "written_unformalized",
@@ -1125,6 +1167,32 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-arbitrary-cardinal-bipartization/REVIEW.md",
       "catalogue": [
         "erdos-arbitrary-cardinal-bipartization"
+      ]
+    },
+    {
+      "id": "erdos-block-size-multiplicity",
+      "title": "Linear block-size multiplicity in point-transitive abelian designs",
+      "status": "written_unformalized",
+      "source": "https://www.erdosproblems.com/734",
+      "scope": "For a proper finite pairwise balanced design and any transitive action of an abelian group preserving the block family, at least v blocks share a common size.",
+      "difficulty": "advanced",
+      "mission": "erdos-block-size-multiplicity",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-block-size-multiplicity/regularity.md",
+      "catalogue": [
+        "erdos-block-size-multiplicity"
+      ]
+    },
+    {
+      "id": "erdos-bounded-blocking-set",
+      "title": "Uniform bounds on blocking-set secants in finite translation planes",
+      "status": "written_unformalized",
+      "source": "https://www.erdosproblems.com/1159",
+      "scope": "For a finite field of order p^d and a spread of e-dimensional subspaces of a 2e-dimensional vector space, there is a set of projective points meeting every completed line at least once and at most the stated bound. For d≥e+1 it is 1+p^e(p^(e+1)−1)/(p−1), and otherwise p^(e²)+1.",
+      "difficulty": "advanced",
+      "mission": "erdos-bounded-blocking-set",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-bounded-blocking-set/PROOF.md",
+      "catalogue": [
+        "erdos-bounded-blocking-set"
       ]
     },
     {
@@ -1184,6 +1252,19 @@
       "deferred_reason": "The headline statement concerns consistency and forcing over a formal theory. A direct compatibility payload needs a representation of the theory, sentence and model or proof translations. An ordinary combinatorial theorem inside one specified model would capture only one part."
     },
     {
+      "id": "erdos-granville-pomerance-spiro",
+      "title": "Density-zero divisor-sum preimages on three substantial input families",
+      "status": "written_unformalized",
+      "source": "https://math.dartmouth.edu/~carlp/iterate.pdf",
+      "scope": "For every target set of natural density zero, the inputs in the union of the dominant two-prime family, the stated logarithmic small-cofactor region below the square root, and the stated third-prime family have density zero when their proper-divisor sum lies in the target. [Small-cofactor proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-granville-pomerance-spiro/SMALL-COFACTOR.md) · [Third-prime proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-granville-pomerance-spiro/THIRD-PRIME.md)",
+      "difficulty": "advanced",
+      "mission": "erdos-granville-pomerance-spiro",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-granville-pomerance-spiro/PROOF.md",
+      "catalogue": [
+        "erdos-granville-pomerance-spiro"
+      ]
+    },
+    {
       "id": "erdos-gyarfas-abelian-covers",
       "title": "Erdős–Gyárfás power-of-two cycle bound for abelian covers of a subdivided tetrahedron",
       "status": "lean_complete",
@@ -1210,6 +1291,60 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/ErdosGyarfasSpectrumTheorems.lean",
       "catalogue": [
         "erdos-gyarfas-point-degree-spectrum"
+      ]
+    },
+    {
+      "id": "erdos-hajnal-ordinal-square-chromatic",
+      "title": "The mixed ordinal order spectrum for chromatic incompactness",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1969-13.pdf#page=3",
+      "scope": "For any infinite μ, let λ be its successor cardinal and κ the successor of λ. On any ordinal τ of cardinality κ, a witness of global chromatic number λ exists exactly if a cardinal-local witness on κ exists and τ=κ^d·λ^e as an ordinal for positive d and nonnegative e.",
+      "difficulty": "advanced",
+      "mission": "erdos-hajnal-ordinal-square-chromatic",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-hajnal-ordinal-square-chromatic/MIXED-ORDER-SPECTRUM.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-hajnal-ordinal-square-chromatic/MIXED-ORDER-REVIEW.md",
+      "catalogue": [
+        "erdos-hajnal-ordinal-square-chromatic"
+      ]
+    },
+    {
+      "id": "erdos-hajnal-set-mapping",
+      "title": "The logarithmic upper bound for the Erdős–Hajnal set-mapping threshold",
+      "status": "written_unformalized",
+      "source": "https://www.erdosproblems.com/624",
+      "scope": "There are absolute constants C and N such that for all n≥N an exterior-naming map makes all h-point sets see every name, for some h≤n at most log₂ n+log₂ log₂ n+C.",
+      "difficulty": "advanced",
+      "mission": "erdos-hajnal-set-mapping",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-hajnal-set-mapping/PROOF.md",
+      "catalogue": [
+        "erdos-hajnal-set-mapping"
+      ]
+    },
+    {
+      "id": "erdos-hajnal-szemeredi-independence",
+      "title": "Countable coloring from bounded finite vector chromatic number",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1982-11.pdf",
+      "scope": "Let the vertex set inject into the reals. If one real t>1 permits a vector t-coloring of every finite induced subgraph, then the entire graph admits a proper coloring by natural numbers.",
+      "difficulty": "advanced",
+      "mission": "erdos-hajnal-szemeredi-independence",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-hajnal-szemeredi-independence/PROOF.md",
+      "catalogue": [
+        "erdos-hajnal-szemeredi-independence"
+      ]
+    },
+    {
+      "id": "erdos-hammer-838",
+      "title": "Binary Erdős–Szekeres convex probability and balanced-substitution density",
+      "status": "written_unformalized",
+      "source": "https://www.erdosproblems.com/838",
+      "scope": "For every k≥2 the fraction of convex ordered k-samples from finite binary words converges to the stated two-chain recurrence. As k grows, its base-two logarithm differs from −k²/4 by at most C k log₂(k+1) for an absolute C.",
+      "difficulty": "advanced",
+      "mission": "erdos-hammer-838",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-hammer-838/BINARY-LIMIT.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-hammer-838/DENSITY.md",
+      "catalogue": [
+        "erdos-hammer-838"
       ]
     },
     {
@@ -1479,6 +1614,34 @@
       ]
     },
     {
+      "id": "frankl-generator-families",
+      "title": "Frankl’s bound for generators supported in four consecutive cyclic positions",
+      "status": "written_lean_incomplete",
+      "source": "https://arxiv.org/abs/2607.24414",
+      "scope": "For any cycle of n vertices, with at least one nonempty generator, if each generator lies in at most four consecutive circular positions then some vertex belongs to at least half of all distinct unions.",
+      "difficulty": "advanced",
+      "mission": "frankl-generator-families",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/frankl-generator-families/PROOF.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/docs/frankl-fc-formalization.md",
+      "catalogue": [
+        "frankl-generator-families"
+      ]
+    },
+    {
+      "id": "frankl-generator-high-girth",
+      "title": "All-point frequency bounds for regular uniform union generators",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/abs/2607.24414",
+      "scope": "In a k-uniform generator family with k≥3, each ground point incident with exactly three generators, and no incidence cycle shorter than sixteen, every point belongs to at least 518208/1000000 of all distinct unions.",
+      "difficulty": "advanced",
+      "mission": "frankl-generator-high-girth",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/frankl-generator-families/HIGH-GIRTH.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/docs/verification/frankl-components-44516856625/high-girth-theorem.json",
+      "catalogue": [
+        "frankl-generator-families"
+      ]
+    },
+    {
       "id": "gajser-mohar-polynomial-normal-cover",
       "title": "Gajser–Mohar’s optimal polynomial degree for normal graph covers",
       "status": "written_unformalized",
@@ -1654,6 +1817,19 @@
       ]
     },
     {
+      "id": "gyarfas-nearly-bipartite",
+      "title": "A 330-vertex reduction for Gyárfás’s nearly bipartite graph conjecture",
+      "status": "written_unformalized",
+      "source": "https://www.combinatorics.org/ojs/index.php/eljc/article/view/v4i1r8",
+      "scope": "If some finite simple graph has an independent t-set inside every 2t-set and cannot be made bipartite by deleting at most five vertices, another simple graph of order at most 330 has both properties.",
+      "difficulty": "advanced",
+      "mission": "gyarfas-nearly-bipartite",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/gyarfas-nearly-bipartite/finite.md",
+      "catalogue": [
+        "gyarfas-nearly-bipartite"
+      ]
+    },
+    {
       "id": "gyarfas-planar-degree-repetition",
       "title": "Optimal point-degree multiplicities in planar point arrangements",
       "status": "lean_complete",
@@ -1666,6 +1842,20 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/gyarfas-planar-degree-repetition/FORMALIZATION.md",
       "catalogue": [
         "gyarfas-planar-degree-repetition"
+      ]
+    },
+    {
+      "id": "hadamard-2396",
+      "title": "Automorphism order 479 is impossible for a Hadamard matrix of order 2396",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/html/2610.27175v2",
+      "scope": "For any sign matrix with 2396 rows and columns and pairwise orthogonal distinct rows, the cardinality of the set of pairs of signed row and column permutations that preserve it is coprime to 479.",
+      "difficulty": "advanced",
+      "mission": "hadamard-2396",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/hadamard-2396/AUTOMORPHISMS.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/hadamard-2396/README.md",
+      "catalogue": [
+        "hadamard-2396"
       ]
     },
     {
@@ -1710,6 +1900,21 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-galvin-hajnal-half-overlap-hypergraphs/REVIEW.md",
       "catalogue": [
         "erdos-galvin-hajnal-half-overlap-hypergraphs"
+      ]
+    },
+    {
+      "id": "han-sabag-kostina-hassibi",
+      "title": "A rational two-mode encoder with a strict sparse-power gap",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/pdf/2406.17196v2",
+      "scope": "At channel gains (7/4,1), the explicit rational encoder and power satisfy the positivity constraints. Their trace is 23825/22491, while the infimum trace over all feasible encoders with one nonzero per column is exactly 481/441.",
+      "difficulty": "advanced",
+      "mission": "han-sabag-kostina-hassibi",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/han-sabag-kostina-hassibi/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/han-sabag-kostina-hassibi/ALGEBRA_REVIEW.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/HanSabagCounterexample.lean",
+      "catalogue": [
+        "han-sabag-kostina-hassibi"
       ]
     },
     {
@@ -1890,6 +2095,21 @@
       ]
     },
     {
+      "id": "juhnke-lattice-paths",
+      "title": "Juhnke’s arbitrary-step lattice-path log-concavity conjecture",
+      "status": "lean_complete",
+      "source": "https://ems.press/content/serial-article-files/53596?nt=1#page=69",
+      "scope": "Conjecture 6 counts positive-length east/north walks to both source endpoints. Their sequence by number of steps is log-concave and unimodal in every dimension d at least two.",
+      "difficulty": "advanced",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/juhnke-lattice-paths/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/juhnke-lattice-paths/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/JuhnkePathsTheorem.lean",
+      "catalogue": [
+        "juhnke-lattice-paths"
+      ],
+      "deferred_reason": "The repository records a later derivation and full Lean proof. Principia Math’s MathDB 405093 already formalizes the same general log-concavity and unimodality for d≥4, and d=2,3 are immediate. This later result adds no separate mathematical target for the collection."
+    },
+    {
       "id": "kauers-koutschan-recurrence",
       "title": "Both recurrences for permutations avoiding a two-position rise of two",
       "status": "lean_complete",
@@ -1901,6 +2121,19 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/kauers-koutschan-recurrence/FORMALIZATION.md",
       "catalogue": [
         "kauers-koutschan-recurrence"
+      ]
+    },
+    {
+      "id": "komjath-property-b",
+      "title": "A closed almost-disjoint obstruction to two points of each color per edge",
+      "status": "written_unformalized",
+      "source": "https://www.erdosproblems.com/602",
+      "scope": "There is a family F of infinite subsets of the naturals with finite pairwise intersections, no distinct pair intersecting in a singleton, and a closed characteristic-function representation among infinite subsets. A two-coloring can give one of each color on every edge, but none gives two of each.",
+      "difficulty": "advanced",
+      "mission": "komjath-property-b",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/komjath-property-b/CLOSED-FAMILY.md",
+      "catalogue": [
+        "komjath-property-b"
       ]
     },
     {
@@ -1958,6 +2191,20 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Solitaire/GeneralTheorem.lean",
       "catalogue": [
         "l-solitaire-limit-shapes"
+      ]
+    },
+    {
+      "id": "lambie-hanson-uhrik-disjoint-type-guessing",
+      "title": "Strong disjoint-type guessing on two stationary sets under two bounded interleaving parameters",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/2312.01828#page=15",
+      "scope": "There is a ladder system on the countable limit ordinals that for every sequence of normalized types with uniformly bounded depth and lower reach, and every countable coloring, has two disjoint stationary sets of one color whose full prefixes are fixed and interleave as prescribed up to role exchange.",
+      "difficulty": "advanced",
+      "mission": "lambie-hanson-uhrik-disjoint-type-guessing",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/lambie-hanson-uhrik-disjoint-type-guessing/STRONG-GUESSING.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/lambie-hanson-uhrik-disjoint-type-guessing/REVIEW.md",
+      "catalogue": [
+        "lambie-hanson-uhrik-disjoint-type-guessing"
       ]
     },
     {
@@ -2104,6 +2351,21 @@
       ]
     },
     {
+      "id": "ma-tang-random-subset-sums",
+      "title": "The bounded-error random subset-sum threshold on the mixed binary–ternary group",
+      "status": "written_lean_incomplete",
+      "source": "https://arxiv.org/html/2602.05768v2#S4",
+      "scope": "There exist C>0 and d₀ such that for all d≥d₀, the least sample size whose coverage success fraction is at least one half on (Z/2Z)^d × Z/3Z differs from log₂N+log₂ log N by at most C.",
+      "difficulty": "advanced",
+      "mission": "ma-tang-random-subset-sums",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/ma-tang-random-subset-sums/BOUNDED-REMAINDER.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/ma-tang-random-subset-sums/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/ma-tang-random-subset-sums/FORMALIZATION.md",
+      "catalogue": [
+        "ma-tang-random-subset-sums"
+      ]
+    },
+    {
       "id": "malek-subpermanent",
       "title": "Malek’s negative-transform inequality for every subpermanent degree",
       "status": "written_unformalized",
@@ -2244,6 +2506,19 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/monophonic-product-nordhaus-gaddum/FORMALIZATION.md",
       "catalogue": [
         "monophonic-product-nordhaus-gaddum"
+      ]
+    },
+    {
+      "id": "multicolor-steiner-sail",
+      "title": "Dense monochromatic sails in almost every multicolored Steiner triple system",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~gyarfas/Cikkek/182_jcd1.pdf",
+      "scope": "For each fixed t≥1 and 0<δ≤1 there is c>0 such that along orders n≡1 or 3 modulo six, the fraction of labeled Steiner triple systems in which every t-coloring and every subset of at least δn vertices has at least cn³ monochromatic sails tends to one.",
+      "difficulty": "advanced",
+      "mission": "multicolor-steiner-sail",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/multicolor-steiner-sail/random-systems.md",
+      "catalogue": [
+        "multicolor-steiner-sail"
       ]
     },
     {
@@ -2812,6 +3087,20 @@
       ]
     },
     {
+      "id": "soukup-complementary-graph-product",
+      "title": "The exact connected components of the two-pair matching-step graph",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/html/2610.08027v1#S1",
+      "scope": "For every bipartite relation R on arbitrary sets, any two matchable same-shore pairs are in the same matching-step auxiliary component if and only if their original endpoint components agree under one of the two bijections of the endpoints.",
+      "difficulty": "advanced",
+      "mission": "soukup-complementary-graph-product",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/soukup-complementary-graph-product/COMPONENTS.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/soukup-complementary-graph-product/REVIEW.md",
+      "catalogue": [
+        "soukup-complementary-graph-product"
+      ]
+    },
+    {
       "id": "spivey-multiplayer-war",
       "title": "Standard three-player War has cycles under each winner-first convention",
       "status": "lean_complete",
@@ -2910,6 +3199,21 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steinerberger-small-average-eigenfunction-norms/AUDIT.md",
       "catalogue": [
         "steinerberger-small-average-eigenfunction-norms"
+      ]
+    },
+    {
+      "id": "steinke-zakynthinou-agnostic-vc",
+      "title": "Fixed-pairing conditional information and empirical accuracy for proper learners",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/pdf/2001.09122v3",
+      "scope": "For every nonempty hypothesis name type, every predictor of VC dimension at most d, and 1≤d≤n, a single randomized proper learner achieves mutual information between the uniform selector and whole returned hypothesis at most 19,712d for every fixed paired pool. Every training sample has expected error at most the empirical infimum plus 583√(d/n).",
+      "difficulty": "advanced",
+      "mission": "steinke-zakynthinou-agnostic-vc",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steinke-zakynthinou-agnostic-vc/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steinke-zakynthinou-agnostic-vc/SCOPE.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/AgnosticVC/FixedPairing.lean",
+      "catalogue": [
+        "steinke-zakynthinou-agnostic-vc"
       ]
     },
     {
@@ -3086,6 +3390,20 @@
       ]
     },
     {
+      "id": "wang-yang",
+      "title": "Both strict signs occur infinitely often in the fixed-index Xi differences",
+      "status": "written_unformalized",
+      "source": "https://cfc.nankai.edu.cn/_upload/article/files/81/18/f83d37e449ebaf1b2f4141fa59be/9323c2fc-4d6a-4610-a747-1bd985a7be41.pdf",
+      "scope": "For each fixed natural index n, the sets of natural orders r for which (−1)^r Δ^r γ(n) is respectively strictly positive and strictly negative are both infinite. The coefficients match the authors’ normalization Xi(z/2)/8.",
+      "difficulty": "advanced",
+      "mission": "wang-yang",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/wang-yang/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/wang-yang/AUDIT.md",
+      "catalogue": [
+        "wang-yang"
+      ]
+    },
+    {
       "id": "wang-yang-fuss-narayana",
       "title": "Wang–Yang total positivity of the Fuss–Narayana arrays",
       "status": "lean_complete",
@@ -3112,6 +3430,20 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/barrett-evans-hall-kempton-se/AUDIT.md",
       "catalogue": [
         "barrett-evans-hall-kempton-se"
+      ]
+    },
+    {
+      "id": "welton-khudairi-tuite-lower-gp-product",
+      "title": "An unbounded lower-general-position product gap with a complete factor",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/html/2404.19451#S2",
+      "scope": "For every M≥7, the complete graph on M vertices and a connected graph on 6+6M vertices each have all maximal general-position sets of size at least M. Their product has a maximal set of exactly six vertices.",
+      "difficulty": "advanced",
+      "mission": "welton-khudairi-tuite-lower-gp-product",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/welton-khudairi-tuite-lower-gp-product/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/welton-khudairi-tuite-lower-gp-product/AUDIT.md",
+      "catalogue": [
+        "welton-khudairi-tuite-lower-gp-product"
       ]
     },
     {

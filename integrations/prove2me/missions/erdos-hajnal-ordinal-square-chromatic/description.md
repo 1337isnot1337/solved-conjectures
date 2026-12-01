@@ -1,0 +1,5 @@
+Classify the orders of cardinality κ that can witness the prescribed failure of chromatic compactness. At successors μ<λ<κ and global chromatic number λ the orders are κ^d·λ^e. At a regular κ and global chromatic number κ the orders are κ^d. Both characterizations are conditional on the corresponding cardinal-local witness.
+
+Paul Erdős and András Hajnal posed the ordinal-square question. The earlier mnn31 work formalizes the order-type transfer. The Solved Conjectures later result adds the mixed-order classification and cites the Milner–Rado decomposition.
+
+[Original source](https://users.renyi.hu/~p_erdos/1969-13.pdf#page=3) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-hajnal-ordinal-square-chromatic/MIXED-ORDER-SPECTRUM.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-hajnal-ordinal-square-chromatic/MIXED-ORDER-REVIEW.md)
