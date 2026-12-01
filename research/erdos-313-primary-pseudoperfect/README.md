@@ -55,3 +55,5 @@ Even at the single exceptional prime, every prescribed power-residue test can ho
 Outside a window of width proportional to the square root of $`\log\log X\,\log\log\log X`$ around twice $\log\log X$, the number of solutions saves any prescribed power of $\log\log X$ over the square-root bound, with a suitable proportionality constant. [Factor-count estimate and its scope](factor-count-window.md)
 
 Quadratic seed families that repeat by one or two polynomial prime candidates have an explicit classification. A balanced split into two irreducible quadratics cannot return to the same quadratic family. The constant-gap exceptions reduce to $t(t+1)/d$. [Classification and integrality obstruction](repeating-quadratic-seeds.md)
+
+Using the next prime to constrain the preceding reciprocal gives a saving faster than every fixed power of the logarithm for profiles with controlled jumps before the square-root crossing. The proof locates the loss at decreases of the integer residual. [Prime-size counting argument](prime-size-profiles.md)
