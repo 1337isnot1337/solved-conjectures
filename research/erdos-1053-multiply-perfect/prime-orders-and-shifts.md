@@ -100,3 +100,28 @@ with $`c_2>0`$ absolute. If $`H\le(1-\epsilon)\log L`$, take a fixed $`m>2/\epsi
 Every sifted prime up to $`X`$ that divides $`n`$ divides $`W`$ by the valuation identity. Therefore the missing prime divisors below $`X`$ have reciprocal sum at least $`c_H L-\sum_{q\mid W,\ q\le X}1/q`$. Mertens' theorem, the Euler product for abundancy, and the bound $`\sum_{p\mid n,\ p>X}1/p\le1/\log X`$ give the theorem.
 
 For example, if $`n`$ is odd, at most $`\log k/\log2`$ of its primes have odd exponent because each contributes a factor of 2 to $`\sigma(n)=kn`$. If in addition those primes are at most $`X^D`$ for a fixed $`D`$, then $`\log(2W)\ll_D(1+\log k)\log X`$. The bound $`k\ll\log X`$ follows from the same Euler product. Splitting the prime factors of $`W`$ at $`\max(3,\log(2W))`$ and using Mertens gives $`\sum_{q\mid W}1/q\ll 1+\log\log(3+\log(2W))=o(L)`$. Thus the conclusion also applies with these hypotheses and bounded $`H`$. The unrestricted problem still permits a large set of odd prime factors of exponent successors and large shifted bases.
+
+### When the product of the distinct odd orders is controlled
+
+Put $`M=\prod_{r\in S}r`$. Suppose $`\log(2M)\le (\log X)^C`$ for a fixed $`C>0`$, and set $`T=\exp(L^3)`$ with $`L=\log\log X`$. Then
+
+```math
+\sum_{q\le X,\ q\nmid n}\frac1q+
+\sum_{T\lt q\le X,\ q\mid W}\frac1q+o(1)
+\gg_C \exp\!\left(\sum_{3\le r\le\log X,\ r\nmid M}\frac1r\right)
+```
+
+with primes in all three sums. In particular a multiply perfect square with $`k\ge c\log X`$ has bounded reciprocal sum of the odd primes below $`\log X`$ missing from $`M`$. The same holds when the displayed contribution of $`W`$ is bounded, for example if $`\log(2W)=o(T)`$. The hypothesis on $`M`$ includes a fixed bounded number of different exponent successors, since each is at most $`1+X/\log2`$.
+
+To prove this, let $`z=(\log X)^{C+3}`$ and retain the orders up to $`z`$ in the lower Bonferroni sieve above. Their product of local factors is
+
+```math
+b=\prod_{r\mid M,\ r\le z}\left(1-\frac1{r-1}\right)
+\gg \frac1{\log z}\exp\!\left(\sum_{3\le r\le z,\ r\nmid M}\frac1r\right).
+```
+
+This follows by taking logarithms, using $`-\log(1-1/(r-1))=1/r+O(1/r^2)`$ for odd primes, and applying Mertens' theorem. Use an odd truncation index $`h\ll 1+\log\log z`$ large enough that the exponential series tail in the earlier proof is less than $`b/2`$. For every dyadic interval $`(t,2t]`$ with $`T\le t\le X/2`$, all moduli $`4d`$ in the truncation are at most $`4z^h\le t^{1/4}`$ for sufficiently large $`X`$, since $`\log z=O_C(L)`$. Bombieri–Vinogradov bounds the sum of the absolute progression errors by $`O(t/(\log t)^2)`$. Thus the primes $`q\equiv3\pmod4`$ surviving all retained orders contribute $`\gg b/\log t`$ in reciprocal sum on each interval, since $`b\gg_C 1/L`$. Summation gives $`\gg bL`$ as $`\log\log T=3\log L=o(L)`$.
+
+For the orders $`r>z`$, the reciprocal sum over all integers $`1+jr\le X`$ with $`j\ge1`$ is $`O(\log(2X)/r)`$. There are at most $`\log(2M)/\log z`$ such prime orders, so their combined loss is $`O(\log(2X)\log(2M)/(z\log z))=o(1)`$. The primes $`q>T`$ dividing $`M`$ themselves cost at most $`\log(2M)/(T\log T)=o(1)`$. The [exact valuation identity](#where-the-entire-valuation-comes-from) shows that every surviving prime which divides $`n`$ must divide $`W`$. This proves the estimate. The same count of prime divisors with $`M`$ replaced by $`W`$ verifies the example condition on $`W`$.
+
+For a common odd length $`m`$, meaning $`n=u^{m-1}`$ with $`u`$ squarefree, we have $`W=1`$ and $`M`$ is the radical of $`m`$. A near-maximal multiplier therefore forces $`\varphi(m)/m\ll_c 1/L`$, since the omitted-prime reciprocal sum is bounded and the Mertens product up to $`\log X`$ has size comparable to $`L`$ after inversion. The [largest-prime inequality](common-exponent.md#multiple-copies-of-the-largest-prime) then requires $`\gcd(m,P-1)=m`$ and at least $`(1-O_c(1/L))m`$ elements of its root subgroup to be prime divisors of $`n`$ below $`P`$. Indeed $`m\ge X^\delta`$ in that argument, so $`\sqrt m\log m=o(m/L)`$, and a proper divisor of $`m`$ is at most $`m/2`$. These necessary conditions still allow $`P`$ to grow faster than every fixed power of $`X`$.
