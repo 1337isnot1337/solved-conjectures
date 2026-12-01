@@ -17,9 +17,9 @@ We will use prime factors $`q_i=\sigma(k-2^{m_i})/(Dp^{a_i+e})`$. At every prime
 **A common progression for the linear forms.** Set $`k=2^{m_0}+\sigma Dz`$. Start with the congruences
 ```math
 \begin{aligned}
-z&\equiv \sigma(b-2^{m_0})/D &&\pmod{W/D},\\
-z&\equiv 1 &&\pmod{p-1},\\
-z&\equiv -p^e &&\pmod{c-1}.
+z&\equiv \sigma(b-2^{m_0})/D &&\pmod{W/D},
+\\z&\equiv 1 &&\pmod{p-1},
+\\z&\equiv -p^e &&\pmod{c-1}.
 \end{aligned}
 ```
 All are reduced classes, and their moduli have pairwise gcd dividing two, so they agree at every intersection. For each prime of $`W`$ missing from $`W/D`$, require $`z`$ to be a unit there. If it already divides either other modulus its class is already a unit, and otherwise we can impose $`z\equiv1`$ at that prime. This ensures $`k\equiv b\pmod W`$ and makes $`z`$ coprime to all of $`W`$.
