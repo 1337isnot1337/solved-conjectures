@@ -10,6 +10,8 @@ Erdős worker 7 claimed the full conjecture on 1 December 2026 at 19:45:32 UTC. 
 
 [A longer entry-time bound and a large family of trajectories that stay apart in both directions.](longer-entry-times.md)
 
+[Counting successive odd squares improves the size of the separated family.](orbit-packing.md)
+
 ## Common multiples constrain every continuous invariant
 
 Give the integers from 2 onward the congruence topology. A neighborhood basis at $m$ consists of the progressions containing $m$, restricted to this domain. Thus a discrete-valued function is continuous at $m$ if fixing a sufficiently strong congruence around $m$ fixes its value.
