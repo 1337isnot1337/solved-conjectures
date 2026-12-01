@@ -67,3 +67,23 @@ To transfer the lower tail to the arithmetic count, take $u_0$ strictly below $\
 Count each retained CRT class in $[1,X]$ with the exclusion that no unassigned prime at most $Y$ can hit an interior survivor. These exclusions make the counted injections disjoint. In each class their product is at least $\exp(-O(\sqrt H))$. The elementary Bonferroni count at order $H^{2/3}$ applies with all expanded moduli at most $MY^{O(H^{2/3})}$ and hence exponentially smaller than $X$. The sum of forbidden proportions is $O(\sqrt H)$, and the truncated factorial tail is $\exp(-\Omega(H^{2/3}\log H))$. Thus the exclusions and rounding cost only $\exp(o(H))$ in the lower bound. Summing the retained weights and moving $u_0$ to $\log2-\tau$ gives the stated inequality for actual starts.
 
 The [phase-density diagnostic](check_phase_density.py) checks the change of measure exactly on finite prime sets and product intervals.
+
+## How many different moduli are available
+
+For each fixed $u>-1$, the number of $m$-element prime sets above $W$ with
+
+```math
+\log\prod_{p\in A}p\le m(\log m+\log\log m+u)
+```
+
+is $\exp(m\mathcal S(u)+o(m))$, where
+
+```math
+\mathcal S(u)=\min_{r>1} r(u+1-\log c_r).
+```
+
+For the upper bound, if the product cutoff is $`P_*`$ then the number of sets is at most $`P_*^r e_m^{(r)}`$ for every $r>1$. The saddle formula gives the displayed exponent. The derivative of $r(u+1-\log c_r)$ is $u-\log c_r+(\pi/r)\cot(\pi/r)$, which crosses zero once for $u>-1$. For the lower bound choose $u_0<u$ and its minimizing exponent $r_0$. Under the law with weights $p^{-r_0}$ the sets have $U=u_0+o(1)$ in probability, by the concentration proof above, which applies to any fixed $r_0>1$. On a small fixed interval about $u_0$, remove the weight by multiplying by the product to the power $r_0$. This counts at least $`\exp(m\mathcal S(u_0)-O(m\,\text{width})+o(m))`$ sets below the cutoff. Taking the width to zero and $u_0$ to $u$ proves the formula. In particular, $\mathcal S(\log(2/\pi))=2$.
+
+At the leading-order cutoff $`P_* = H^{(1+\eta)m}`$ with fixed $\eta>0$, the same count is $H^{(\eta+o(1))m}$. The Rankin upper bound gives the upper exponent $r\eta$ for each fixed $r>1$, and we can take $r$ arbitrarily close to one. For the lower bound take $m$ primes from $(H^{1+\eta}/2,H^{1+\eta}]$ and use the prime number theorem and the binomial coefficient. The full prime pool here was unrestricted above $W$.
+
+These estimates isolate the role of the offset assignments. The classwise model near its optimal modulus has only $\exp(O(H))$ distinct prime sets, even allowing arbitrarily large primes subject to the product cutoff. The $m!$ permutations of the offsets account for the extra primary-order factor $\exp((\alpha+o(1))H\log H)$. A union bound over that many frequencies using only the entropy of the distinct moduli, as opposed to facts about their CRT representatives, cannot be obtained from the small-block variation argument in the [interval-variance note](short-interval-variance.md#extending-the-range-by-averaging-the-ratio-of-the-moduli).

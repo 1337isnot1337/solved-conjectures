@@ -93,7 +93,8 @@ def check_changed_weights():
         normalizer = sum(Fraction(1, modulus**2) for modulus in products)
         moderate_cutoff = sorted(products)[len(products) // 2]
         for exponent in range(3, 8):
-            tilted_normalizer = sum(Fraction(1, modulus**exponent) for modulus in products)
+            tilted_weights = [Fraction(1, modulus**exponent) for modulus in products]
+            tilted_normalizer = sum(tilted_weights)
             expected_tilt = sum(
                 Fraction(1, modulus**2) * Fraction(1, modulus**(exponent-2))
                 for modulus in products
@@ -103,10 +104,16 @@ def check_changed_weights():
                 Fraction(1, modulus**2) for modulus in products if modulus <= moderate_cutoff
             ) / normalizer
             untilted_tail = sum(
-                Fraction(modulus**(exponent-2), modulus**exponent)
-                for modulus in products if modulus <= moderate_cutoff
+                weight * modulus**(exponent-2)
+                for modulus, weight in zip(products, tilted_weights) if modulus <= moderate_cutoff
             ) / tilted_normalizer
             assert direct_tail == expected_tilt * untilted_tail
+            count = sum(modulus <= moderate_cutoff for modulus in products)
+            untilted_count = sum(
+                weight * modulus**exponent
+                for modulus, weight in zip(products, tilted_weights) if modulus <= moderate_cutoff
+            ) / tilted_normalizer
+            assert count == tilted_normalizer * untilted_count
             checks += 1
     return checks
 
