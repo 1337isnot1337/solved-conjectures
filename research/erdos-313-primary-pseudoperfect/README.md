@@ -69,3 +69,5 @@ A second limit construction keeps every prime except a bounded number of the mos
 A modular-hyperbola count and a two-dimensional sieve give a logarithmic saving over the square-root bound for all solutions with a prime above the fourth-root scale by a fixed power. [Exact congruence, uniform distribution and sieve proof](quarter-power-prime.md)
 
 The full count in fact satisfies $A(X)=o(\sqrt X)$. For a typical balanced divisor, differencing twice at each coprime block of its squared modulus gives cancellation below the fourth-root cutoff. The discarded divisors have arbitrarily small density on the square-root scale. [Full counting proof](little-oh-count.md) · [Uniform short inverse-sum lemma](short-inverse-sums.md)
+
+Tracking the size of the sieve on each modulus gives $A(X)\ll_\epsilon\sqrt X/(\log X)^{1/2-\epsilon}$ for every fixed $\epsilon>0$. The moduli that require a short sieve have proportionately smaller harmonic mass. [Quantitative full-support proof](logarithmic-count.md)
