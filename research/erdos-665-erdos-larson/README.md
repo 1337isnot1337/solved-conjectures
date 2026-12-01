@@ -46,6 +46,8 @@ An [arithmetic obstruction](symmetry-obstruction.md) eliminates all construction
 
 The [modular partition test](modular-partitions.md) replaces the symmetry assumption by congruences on line intersections. Whether the extracted point set forces such partitions is open.
 
+The [quantitative comparison](plane-gaps.md) bounds the optimal deficit in terms of gaps between actual plane orders. It also bounds what random deletion can guarantee without using coordinates.
+
 ## Remaining question
 
 Does the set of orders of planes admitting these bounded intersections have bounded gaps for some fixed $K$? Prime-power orders supply such sets through conics, but have arbitrarily long gaps. The embedding theorem gives a conditional negative answer if all plane orders are prime powers. The equivalence above supplies neither an unconditional gap theorem nor planes of non-prime-power order.
