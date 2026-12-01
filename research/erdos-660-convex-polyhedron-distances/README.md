@@ -10,6 +10,6 @@ The full conjecture remains open. [The first checkpoint](coaxial-circles.md) pro
 
 [A screw-orbit construction](screw-orbits.md) shows why a linear distance count alone cannot force the requisite circle.
 
-[A second angular argument](cyclotomic-height-separation.md) treats vertex sets with arbitrarily many layers on a cylinder and a bounded-degree condition on the heights.
+[A second angular argument](cyclotomic-height-separation.md) treats vertex sets with arbitrarily many layers on a cylinder and a bounded rational rank for the squared height differences. It allows an arbitrary real scale for arithmetic progressions of heights and shows that a fixed distance deficit in this model requires logarithmically growing collision rank.
 
 [Prior-art and claim check](prior-art.md).

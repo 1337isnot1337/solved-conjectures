@@ -4,7 +4,7 @@ A distinct route toward [Erdős #660](README.md). This gives a bound with a cons
 
 **Cylinder theorem.** Let $P$ be the vertex set of a convex polyhedron on a right circular cylinder of radius $r>0$. Let $p$ be a vertex of minimum height $z_0$. Suppose the angular differences between vertices are rational multiples of a full turn. If all the numbers $(z-z_0)^2/r^2$ for heights $z$ in $P$ are rational, then $p$ determines at least $\lceil(n-120)/2\rceil$ distinct positive distances.
 
-More generally, the rational field in this statement may be replaced by any number field of bounded degree. The loss then depends only on the degree.
+The rational field in this statement may be replaced by any number field of bounded degree. The loss then depends only on the degree. The [rational-rank argument below](#a-bound-from-rational-rank-alone) also allows fixed-dimensional spaces of squared height offsets with no bound on algebraic degree.
 
 ## An order bound for two coincident values
 
@@ -26,8 +26,34 @@ Normalize the cylinder radius to one, translate the minimum height to zero and r
 
 Discard vertices with angular coordinate in $E_d$. A vertical generator of the cylinder contains at most two vertices, since a middle point on a line segment cannot be a vertex. Thus the discarded directions cost at most $2|E_d|$ points, including $p$. The order bound shows that none of the remaining labels can coincide across different heights. In one height a squared-distance label has at most two preimages, since its angular equation is quadratic. The remaining vertices therefore give at least $\lceil(n-2|E_d|)/2\rceil$ distinct positive labels, proving the asserted result.
 
-## Extension and remaining obstacle
+## Extension to varying radii
 
 The same proof applies to a positive-radius point set about an axis when angular differences are rational turns and all normalized radii and squared heights relative to a lowest off-axis pin belong to a number field of bounded degree. The pinned pair $(A,b)$ identifies the radius and the nonnegative height. If at most $L$ vertices occupy any one angular direction, the number excluded is at most $L|E_d|$, plus the at most two axis vertices. The lower bound is then $n/2-O_d(L+1)$. On the cylinder $L\le2$ holds from convexity alone.
 
-The bounded-degree condition is essential to this argument. With arbitrary real heights one can tune the difference of two squared heights to match a prescribed difference of cyclotomic traces of unbounded order. Such a single collision does not disprove the conjecture. Controlling many simultaneous coincidences without a field condition is the unresolved step for general many-layer configurations.
+## A bound from rational rank alone
+
+Let $W\subset\mathbb R$ be a finite-dimensional vector space over $\mathbb Q$, with dimension $r$. Put $T(u)=u+u^{-1}$ and let $M_r$ be the product of the primes at most $4(r+1)$. There is a set $E(W)$ of at most $4rM_r+12$ roots of unity with the following property. If $u,v$ are roots of unity, $a,b$ are positive rational numbers, and $aT(u)-bT(v)\in W$, then either both $u,v$ belong to $E(W)$ or $a=b$ and $u=v^{\pm1}$.
+
+**Nonzero difference.** Select a basis for the span of all nonzero values in $W$ of the form $aT(u)-bT(v)$ with the indicated variables. The basis has at most $r$ elements, each given by one such expression. Let $S$ consist of the at most $4r$ roots appearing in those basis expressions, including inverses.
+
+For a new nonzero difference in $W$, write it as a rational linear combination of these basis values. Move everything to one side, keeping the terms from the new expression and the basis expressions as separately indexed terms, even if some roots coincide. There are at most $4(r+1)$ nonzero terms. Partition them into minimal vanishing subsums. In each subsum the ratio of any two roots belongs to $\mu_{M_r}$ by Mann's theorem. [Mann, *On linear relations between roots of unity*](https://doi.org/10.1112/S0025579300005210).
+
+At least one of the four new terms belongs to a subsum that also contains a term from a basis expression. Otherwise the four new terms would sum to zero on their own. By taking inverses if needed, one of $u,v$ therefore lies in $S\mu_{M_r}$. This set is closed under inversion. Consider the other root and its inverse. If a subsum for either term contains a basis term or a term from the first new root, the ratio bound puts the second root in $S\mu_{M_r}$ as well. In the remaining case the two terms for that root must cancel each other, so it belongs to $\mu_4$.
+
+**Zero difference.** If $a=b$, equality of the traces implies $u=v^{\pm1}$. If $a\ne b$, a minimal four-term relation has all root ratios in $\mu_6$. Using $u/u^{-1}=u^2$ and then $v/u$ puts both roots in $\mu_{12}$. A nonminimal relation consists of two cancelling pairs. No pair can use one term from each of $u$ and $v$, since their coefficient magnitudes differ. Thus both roots have zero trace and belong to $\mu_4$. This proves the claim with $E(W)=S\mu_{M_r}\cup\mu_{12}$. The bound is on its cardinality. Its members can have arbitrarily large order.
+
+**Application to the cylinder.** Let $p$ be the lowest pin as before. It suffices that the differences of the normalized squared height offsets belong to $W$. The slopes in the squared distance are all 1. A coincidence across heights gives a nonzero trace difference in $W$, since the normalized heights from the pin are nonnegative. Discard the at most two vertices in each direction in $E(W)$, then count at most two preimages per label just as in the number-field argument. This gives at least
+```math
+\left\lceil\frac{n-2(4rM_r+12)}{2}\right\rceil
+```
+positive distances. Thus the result applies with constant loss to heights on an arithmetic progression of arbitrary scale. If $z-z_0=jh$ for integer $j$, their normalized squared offsets lie in $`\{q(h/r_{\mathrm{cyl}})^2:q\in\mathbb Q\}`$, where $r_{\mathrm{cyl}}$ is the cylinder radius. This is a rational vector space of dimension one regardless of the scale.
+
+The same argument works when the squared-distance coefficients $b_i$ are positive rational after a common normalization and the intercept differences $A_i-A_j$ lie in $W$. The zero-difference case handles distinct slopes with the same intercept. If each angular direction contains at most $L$ off-axis vertices and the lowest pin distinguishes the parameter pairs for the occupied circles, the loss is at most $L(4rM_r+12)/2$ plus the contribution of any axis vertices.
+
+**Necessary rank under a fixed deficit.** It is enough to let $W$ be the span of the nonzero normalized squared height differences for which there actually is a cross-height collision from the lowest pin. The proof above removes all such coincidences. If the total number of distances is at most $(1/2-\varepsilon)n$, then
+```math
+    \varepsilon n\le 4rM_r+12.
+```
+In particular this collision rank must grow at least on the order of $\log n$ for fixed positive $\varepsilon$. To see the growth estimate, the product of the primes in $(m,2m]$ divides $\binom{2m}{m}$. Multiplying this bound over dyadic intervals gives $M_r\le 2^{16(r+1)}$. Thus even $r=o(\log n)$ yields the conjectured asymptotic coefficient in this cylinder model.
+
+The remaining problem in the model is to control collisions with many rationally independent squared height differences. The proof uses a global rational-turn angular grid and does not imply that a general convex polyhedron has one.
