@@ -24,27 +24,29 @@ def count_class(start, limit, conditions):
     return (limit - residue) // modulus - (start - 1 - residue) // modulus
 
 
-def check_model(offsets, primes):
+def check_model(offsets, primes, endpoints=()):
     total = Fraction(0)
+    avoid_ends = len(endpoints)
     for witnesses in permutations(primes, len(offsets)):
         density = Fraction(1, prod(p**2 for p in witnesses))
         for p in primes:
             if p not in witnesses:
-                avoid = sum(p < w for w in witnesses)
+                avoid = avoid_ends + sum(p < w for w in witnesses)
                 density *= Fraction(p**2 - avoid, p**2)
         total += density
     direct = sum(
         (-1)**len(missing)
-        * prod(Fraction(p**2 - len(missing), p**2) for p in primes)
+        * prod(Fraction(p**2 - len(missing) - avoid_ends, p**2) for p in primes)
         for missing in subsets(offsets)
     )
     assert total == direct
 
 
-def check_finite(start, limit, phase, offsets, witnesses, primes):
+def check_finite(start, limit, phase, offsets, witnesses, primes, endpoints=()):
     certificate = [(phase, 4), *[(-i, p**2) for i, p in zip(offsets, witnesses)]]
     forbidden = [
         [(-i, p**2) for i, w in zip(offsets, witnesses) if p < w]
+        + [(-i, p**2) for i in endpoints]
         for p in primes
         if p not in witnesses
     ]
@@ -54,6 +56,7 @@ def check_finite(start, limit, phase, offsets, witnesses, primes):
             next((p for p in primes if (n + i) % p**2 == 0), None) == w
             for i, w in zip(offsets, witnesses)
         )
+        and all((n + i) % p**2 for p in primes for i in endpoints)
         for n in range(start + (phase - start) % 4, limit + 1, 4)
     )
     partial_sum = 0
@@ -73,16 +76,20 @@ def main():
     model_checks = 0
     for size in range(1, 5):
         for offsets in combinations(range(1, 8), size):
-            check_model(offsets, primes)
-            model_checks += 1
+            for endpoints in ((), (0, 8)):
+                check_model(offsets, primes, endpoints)
+                model_checks += 1
 
     finite_checks = 0
     represented = 0
     for offsets in ((1, 3), (2, 7), (1, 2, 4)):
         for witnesses in permutations(primes, len(offsets)):
             start = 1 + 13 * finite_checks
-            represented += check_finite(start, 350_000, finite_checks % 4, offsets, witnesses, primes)
-            finite_checks += 1
+            for endpoints in ((), (0, 8)):
+                represented += check_finite(
+                    start, 350_000, finite_checks % 4, offsets, witnesses, primes, endpoints
+                )
+                finite_checks += 1
     assert represented > 0
     print(f"{model_checks} exact density identities and {finite_checks} finite CRT counts passed")
 
