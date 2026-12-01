@@ -9,3 +9,5 @@ The [common-order estimate](common-orders.md) applies Corvaja and Zannier’s gc
 The [prime-cofactor extension theorem](prime-cofactor.md) constructs infinitely branching chains of squarefree moduli. At each depth, only the congruence at the final prime cofactor remains to complete a solution. The theorem applies to every outstanding residue.
 
 The [bounded-interval multiplicity theorem](clustered-solutions.md) produces actual solutions. For any requested multiplicity and lower ratio of modulus to residue, infinitely many varying odd residues have that many solutions in a fixed-width interval above that ratio. Infinitude for a fixed outstanding residue remains open.
+
+These [genuine solution clusters occur in every prescribed residue progression](prescribed-residues.md), with a counting lower bound. This includes progressions around any fixed target residue.
