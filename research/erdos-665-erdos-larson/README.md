@@ -62,6 +62,8 @@ The [density bound](density.md) shows that each positive constant below four fai
 
 The [block-size frequency theorem](block-sizes.md) proves that two block sizes account for all blocks at only $O_C(\sqrt X)$ point counts up to $X$ under any fixed deficit. It quantifies the frequency of a third size in candidates for the full conjecture.
 
+A [divisibility obstruction on point profiles](point-profiles.md) limits designs whose points see identical counts of each block size to $X^{1/2+o(1)}$ point counts up to $X$, with a matching exponent from affine planes. On a positive-density set of sizes every prime-order automorphism of a candidate design must fix a point.
+
 ## Remaining question
 
 Does the set of orders of planes admitting these bounded intersections have bounded gaps for some fixed $K$? Prime-power orders supply such sets through conics, but have arbitrarily long gaps. The embedding theorem gives a conditional negative answer if all plane orders are prime powers. The equivalence above supplies neither an unconditional gap theorem nor planes of non-prime-power order.
