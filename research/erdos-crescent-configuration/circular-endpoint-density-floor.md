@@ -45,6 +45,6 @@ After division by \(s\), the right-hand density tends to \(2f^2\) in \(L^1\) by 
 
 ## Consequences and limits
 
-For \(f=1+a\cos(2\pi x)\), \(0<a<1\), the period group is trivial, \(V=4a\), and the density floor is \(1-a\). The obstruction requires \(a\le1/3\); the scalar variation bound alone holds for every \(a\) in this range \(0<a<1\), since \(4a\le2(1+a^2/2)\). More generally for a full-support density with positive floor and peak \(M\), the cyclic variation bound \(V\ge 2(M-\operatorname*{ess\,inf}f)\) also gives \(M\le 2\operatorname*{ess\,inf}f\). If the density actually vanishes on a set of positive measure, the earlier zero-floor result still gives the more specific uniform periodic arc profile.
+For \(f=1+a\cos(2\pi x)\), \(0<a<1\), the period group is trivial, \(V=4a\), and the density floor is \(1-a\). The obstruction requires \(a\le1/3\); the scalar variation bound alone allows \(a\le 2-\sqrt{2}\), by solving \(4a\le 2(1+a^2/2)\). So amplitudes in \((1/3,2-\sqrt{2}]\) illustrate the strict improvement. More generally for a full-support density with positive floor and peak \(M\), the cyclic variation bound \(V\ge 2(M-\operatorname*{ess\,inf}f)\) also gives \(M\le 2\operatorname*{ess\,inf}f\). If the density actually vanishes on a set of positive measure, the earlier zero-floor result still gives the more specific uniform periodic arc profile.
 
 This is a constraint on atomless circle limits, not a reduction from arbitrary crescent configurations. It neither excludes uniform limits nor proves a finite realization of any nonuniform profile.
