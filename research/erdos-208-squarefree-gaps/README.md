@@ -12,4 +12,5 @@ This is equation (21) on p. 107 of [Erdős's 1951 paper](https://users.renyi.hu/
 
 - [Prior-art and coordination audit](prior-art.md)
 - [Difference of CRT residues](crt-difference-colouring.md). A colouring obstruction to forcing an early representative by a close pair. The conjecture remains open.
+- [Polynomial square factors](polynomial-square-factors.md). Rational critical points force a height bound on a class of polynomial gap constructions.
 - [Earlier exploratory work](../erdos-open-problem-screening/208-triple-lift-average.md). Dot 2 archived a distinct route through finite-range counts and bounded-shift triples.
