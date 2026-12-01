@@ -42,6 +42,27 @@ In particular $g_a(u)\le2ad$ since $U\le1$. The weighted inequality can be combi
 
 by Cauchy–Schwarz on the covariance. This tracks both the deletion rate and its concentration on high-degree singleton vertices.
 
+The convexity loss in $g_a$ also pays for some of that covariance. For any $w_0$ strictly inside $[\beta,\beta+a]$, put
+
+```math
+ \kappa=1-\frac{\beta^2}{\min(w_0,1-w_0)^2}>0.
+```
+
+Throughout $0\le w\le1$ one has
+
+```math
+ g_a(w)\ge g_a(w_0)+2(w_0-\beta)(w-w_0)+\kappa(w-w_0)^2.
+```
+
+On the quadratic interval the remainder from the tangent is $(w-w_0)^2$. Below that interval the remainder is reduced by $(w-\beta)^2$, whose ratio to $(w-w_0)^2$ is at most $(\beta/w_0)^2$. Above the interval it is reduced by $(w-\beta-a)^2$, with ratio at most $(\beta/(1-w_0))^2$. Averaging gives an additional term $\kappa\mathop{\rm Var}U$. Use it against the covariance term in the collision bound, via $2a\sqrt{\mathop{\rm Var}U \mathop{\rm Var}(1-Y)}-\kappa\mathop{\rm Var}U\le a^2\mathop{\rm Var}(1-Y)/\kappa$. Thus every $w_0$ as above gives the necessary inequality
+
+```math
+ g_a(w_0)+2(w_0-\beta)(u-w_0)+\kappa(u-w_0)^2
+ \le 2aud+\frac{a^2d(\eta-d)}{\kappa}.
+```
+
+This gives quadratic upper constraints on the mean singleton degree without introducing its variance as another unknown in the optimization.
+
 ## Consequence for small deletion rates
 
 For $d\le1/200$, the inequality implies the pencil mean cap $u\le1-a+ad$ whenever it is needed in the leading-coefficient proof. First, $g_a(u)\ge a(2u-1)$ everywhere, so $u\le1/2+d$. This gives the pencil cap for $a\le49/100$. For $49/100\le a\le9/11$, the pencil ceiling $u_0=1-a+ad$ lies in the quadratic interval of $g_a$, and
