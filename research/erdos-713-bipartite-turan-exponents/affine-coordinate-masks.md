@@ -79,4 +79,4 @@ After substitution $s=(11/29)t$, the smallest degree-nine Bernstein coefficient 
 
 use the partial duplication coefficient at $\lambda=1/6$ in the last step. These cases prove the upper limit. Choosing the unit rule everywhere and omitting the second rule attains $L$ by the [partial duplication construction](affine-bilinear-templates.md#attainment-and-remaining-gap).
 
-The argument uses the common unit rule wherever singletons are involved and a single additional coefficient on the paired part. It leaves open coordinate-dependent changes of the coefficients at singleton edges and designs with other adjacency rules.
+The [full affine support argument](affine-full-edge-support.md) extends this result to arbitrary dense affine vertex sets and choices of individual physical edges, including split cross edges. Both bounds use the common unit rule wherever singletons are involved and a single additional coefficient on the paired part.

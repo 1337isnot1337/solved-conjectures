@@ -23,3 +23,4 @@ Here $\mathrm{ex}(n;H)$ is the largest edge count of a simple $n$-vertex graph w
 - [Signed quotients](signed-quotient.md) give the exact cycle restrictions on fully shared paired graphs and a penalty for split cross edges.
 - [Dense affine-bilinear constructions](affine-bilinear-templates.md) attain exactly the existing lower coefficient, even with separate coefficients and coordinate domains for finitely many vertex types.
 - [Coordinate-dependent edge choices](affine-coordinate-masks.md) show that arbitrary coordinate-pair deletions and additions of a second paired coefficient still cannot improve partial duplication in the affine model with a common singleton rule.
+- [Arbitrary edge choices on two affine supports](affine-full-edge-support.md) extend the bound to any dense affine vertex sets, individual edge deletions and split cross edges, using mixing on triples of coordinates.
