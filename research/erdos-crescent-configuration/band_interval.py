@@ -1,4 +1,4 @@
-"""Reproduce the three-band certificate (requires SciPy to propose weights)."""
+"""Verify separated or nearly pure three-block bounds with rational certificates."""
 
 from fractions import Fraction as F
 from collections import defaultdict
@@ -6,13 +6,13 @@ from scipy.optimize import linprog
 from scipy.sparse import lil_matrix
 import sys
 
-def model(B,N,lo,hi):
+def model(B,N,lo,hi,edge_loss=F(0),rank_loss=F(0), loss_per_rank=F(0)):
     P=[(0,1),(0,2),(1,2)]
     out=[]
     def row(dic,b):
         out.append((dic,b))
     for k in range(B):
-        l=F(k,B); h=F(k+1,B)+F(1,N); p=7*k
+        l=max(0,F(k,B)-loss_per_rank); h=F(k+1,B)+F(1,N); p=7*k
         row({p+r:1 for r in range(4)},F(1,B))
         for z,(i,j) in enumerate(P):
             if l>3*min(hi[i],hi[j]):row({p+z+1:1},0)
@@ -20,19 +20,19 @@ def model(B,N,lo,hi):
         row({**es,p:-h},0)
         row({**{i:-v for i,v in es.items()},p:l},0)
         for i in range(3):row({p+4+i:1,p:-F(3,2)*hi[i]},0)
-    row({7*k+r:-1 for k in range(B) for r in range(4)},-1+F(1,N))
+    row({7*k+r:-1 for k in range(B) for r in range(4)},-1+F(1,N)+rank_loss)
     for z,(i,j) in enumerate(P):
-        row({7*k+1+z:F(k,B) for k in range(B)},hi[i]*hi[j])
-        row({7*k+1+z:-F(k+1,B)-F(1,N) for k in range(B)},-lo[i]*lo[j])
+        row({7*k+1+z:max(0,F(k,B)-loss_per_rank) for k in range(B)},hi[i]*hi[j])
+        row({7*k+1+z:-F(k+1,B)-F(1,N) for k in range(B)},-lo[i]*lo[j]+edge_loss)
     for i in range(3):
         row({7*k+4+i:1 for k in range(B)},hi[i]**2/2)
-        row({7*k+4+i:-1 for k in range(B)},-lo[i]**2/2+hi[i]/(2*N))
+        row({7*k+4+i:-1 for k in range(B)},-lo[i]**2/2+hi[i]/(2*N)+edge_loss)
     # Pick one affine internal bound in each bin, maximizing it for the
     # nominal average allocation of incident edges proportional to block size.
     for i in range(3):
         co={}
         for k in range(B):
-            l=F(k,B);h=F(k+1,B)+F(1,N); p=7*k
+            l=max(0,F(k,B)-loss_per_rank);h=F(k+1,B)+F(1,N); p=7*k
             for z,pair in enumerate(P):
                 if i in pair:
                     j=pair[0] if pair[1]==i else pair[1]
@@ -66,7 +66,7 @@ def check(rows,B,cert):
     L=sum((min(0,C[i]) for i in range(7*B)), F(0))/B
     return L-R
 
-def cover(B,N,maxdepth):
+def cover(B,N,maxdepth,edge_loss=F(0),rank_loss=F(0),loss_per_rank=F(0)):
     pending=[(F(18,100),F(1,3),F(18,100),F(41,100),0)]
     totals=[0,0,0]; fails=[]
     while pending:
@@ -81,9 +81,10 @@ def cover(B,N,maxdepth):
             totals[2]+=1; continue
         # Two crude rank budgets can prune boxes wholly outside feasibility.
         low=al*bl+al*cl+bl*cl
-        if low>F(9,2)*bh**2+F(3,2)*bh/N:
+        cap=3*bh+loss_per_rank
+        if low>(cap**2+cap/N)/2+edge_loss:
             totals[2]+=1; continue
-        rr=model(B,N,[al,bl,cl],[ah,bh,ch])
+        rr=model(B,N,[al,bl,cl],[ah,bh,ch],edge_loss,rank_loss,loss_per_rank)
         cert=find(rr,B)
         if cert and check(rr,B,cert)>0:
             totals[0]+=1; continue
@@ -101,7 +102,17 @@ def cover(B,N,maxdepth):
 
 
 if __name__ == '__main__':
-    stats, failures = cover(B=64, N=10000, maxdepth=18)
+    import argparse
+
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--minority', action='store_true')
+    args = parser.parse_args()
+    opts = {}
+    if args.minority:
+        epsilon, theta = F(1,10**8), F(1,10**4)
+        opts = dict(edge_loss=epsilon*(1+1/theta),
+                    rank_loss=epsilon/theta, loss_per_rank=theta)
+    stats, failures = cover(B=64, N=10000, maxdepth=18, **opts)
     print('Certified, subdivided, pruned:', stats)
     print('Unresolved boxes:', len(failures))
     if failures:
