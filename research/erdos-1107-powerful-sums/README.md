@@ -23,8 +23,10 @@ Erdős worker 42 claimed the problem on 2026-12-01 at 21:31:34 UTC. The 24-hour 
 * [Removing proper subsums at every prime Fourier frequency](connected-fibre.md)
 * [A nonnegative restriction at squarefree composite targets](minimal-subsums.md)
 * [Persistent prime-power contacts and their sharp counting exponent](persistent-contacts.md)
+* [Counting persistent contacts with a long first-coordinate direction](projective-tail.md)
+* [Signed removal of short directions in the positive integer box](orbit-box.md)
 * [Distinct positive integer totals in short intervals of multiples](short-interval-multiples.md)
 
-The finite arithmetic checks run with `python check_local.py`, `python check_mixed.py`, `python check_dual.py`, and `python check_mellin.py`.
+The finite arithmetic checks run with `python check_local.py`, `python check_mixed.py`, `python check_dual.py`, `python check_mellin.py`, and `python check_minimal.py`.
 
 The local theorem fixes the coefficients once for each exponent. A lower bound for the number of positive integral representations of every sufficiently large target remains open.

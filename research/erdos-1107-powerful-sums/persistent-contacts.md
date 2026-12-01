@@ -18,7 +18,7 @@ In the [exact projective formula](zero-fibre.md) restrict $T_j$ to root ratios $
 p^{-hs}K^*_{p^h}(\xi)=\varepsilon_h\left(T^*_h-p^{-1}T^*_{h-1}\right).
 ```
 
-In particular every coordinate must be a unit modulo $p$. Primitivity guarantees some unit at each prime. Chinese remaindering scales the entire frequency vector by a unit at each factor; the ratios and the transform formula are unchanged.
+The [direct count](check_minimal.py) matched this signed formula in 24 exact finite comparisons, including 10 where an admissible contact was lost at the last digit. In particular every coordinate must be a unit modulo $p$ for a nonzero primitive transform. Primitivity guarantees some unit at each prime. Chinese remaindering scales the entire frequency vector by a unit at each factor; the ratios and the transform formula are unchanged.
 
 When all $W_i$ are nonzero form the monic integer polynomial
 
