@@ -27,3 +27,5 @@ There are also unbounded positive real solutions with all five coordinates disti
 Thus genuine primary pseudoperfect prefixes, unrestricted finite congruence tests and real feasibility together do not suffice for a universal five-prime replacement. Wang's prescribed starting prefix is much larger than 42. Whether it has even one infinite chain of successive replacements remains open. The original problem also permits constructions using no such chain. [Prior-art and collision audit](prior-art.md)
 
 The normalized product of prime-coordinate local densities for this prefix is positive and absolutely convergent. The count also gives a general convergence criterion for width at least five. [Proof and exceptional local factors](singular-series.md) · [Exact finite checks](check_local_counts.py)
+
+The prime-weighted real singular integral also diverges. Its leading coefficient comes entirely from two bounded real coordinates. Restricting those coordinates to admissible primes removes that contribution. [Real-density asymptotic for arbitrary terminal prefixes](real-density.md)
