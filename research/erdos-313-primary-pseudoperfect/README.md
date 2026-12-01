@@ -65,3 +65,5 @@ Changing seed families still cannot give a cycle of balanced splits. A quadratic
 The number of primary pseudoperfect numbers up to $X$ is $O(\sqrt X)$ without any condition on their prime factors. A large divisor gap requires a concentration of prime factors in one dyadic interval, and those concentrations have a summable tail at the square-root scale. [Proof and bound for triples of comparable primes](square-root-count.md)
 
 A second limit construction keeps every prime except a bounded number of the most recent ones correct at every late prefix, while successive primes grow by a fixed power and the reciprocal sum tends to one. No finite subset solves the equation. [Construction using a uniform short-interval theorem and the exact one-prime threshold](bounded-lag.md)
+
+A modular-hyperbola count and a two-dimensional sieve give a logarithmic saving over the square-root bound for all solutions with a prime above the fourth-root scale by a fixed power. [Exact congruence, uniform distribution and sieve proof](quarter-power-prime.md)
