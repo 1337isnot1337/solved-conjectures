@@ -49,3 +49,5 @@ For extensions of an entire solution by integer-coefficient polynomial formulas,
 For repeated two-prime extensions of the whole product, an exact count of residue classes bounds even adaptive choices of gaps sharing prime factors. The published six-to-eight-factor extension provably loses both prime divisors of its gap at its very next step. [Counting proof and test on the published seed](whole-seed-iteration.md)
 
 Removing the largest prime gives the prefix an extra congruence modulo its residual. This yields a power saving over the square-root count when the largest prime exceeds the cube-root scale, with a uniform interval version. [Proof and the surviving prime-size range](large-final-prime.md)
+
+Even at the single exceptional prime, every prescribed power-residue test can hold with its full index. The same nested supports can satisfy growing external moduli and arbitrarily small real errors while containing only the two starting finite solutions. [Chebotarev construction and explicit eighth root](power-residue-tests.md)
