@@ -10,4 +10,6 @@ For a fixed input, the [period-lift proof](period-lifts.md) and [effective bound
 
 At two thirds of a period, [cubic factors](off-center-cubics.md) exclude infinitely many new cofactor families. Independently, the [cyclic binary digit theorem](cyclic-digits.md) forces a composite or unit difference for every integer above 105 with at most seven ones in binary and gives a sharp modular obstruction for arbitrary inputs.
 
+Under GRH the [two-prime separation theorem](two-prime-separation.md) excludes every nontrivial small rational relation with a power of two modulo a candidate. The [polynomial-value theorem](polynomial-values.md) treats independently varying exponents under the stated Artin densities. The [short-order mass estimate](short-order-mass.md) gives a [sharp cutoff and pairwise-coprime construction](pairwise-coprime.md) under GRH, including exponentially many inputs with almost all differences composite.
+
 The missing step is pointwise. Even an arbitrarily sparse infinite sequence of exceptions could satisfy the counting theorem. A fixed finite collection of local tests also misses all sufficiently large odd multiples of its product. A proof needs either witnesses that move with the integer or additional restrictions on every integer surviving the sieve.
