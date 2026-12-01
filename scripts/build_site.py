@@ -193,6 +193,7 @@ STATUS_LABEL_SLUGS = {
     "Feldheim–Feldheim’s weighted tail conjecture": "feldheim-weighted-tail",
     "Hajdu–Sárközy’s shifted-power perturbation conjecture": "hajdu-sarkozy-shifted-power-perturbations",
     "Hajdu–Sárközy’s shifted-product total primitivity conjecture": "hajdu-sarkozy-shifted-products",
+    "Shiu’s harmonic denominator counting conjecture": "shiu-harmonic-denominators",
     "Hegyvári’s conjecture": "hegyvari-floor-doubling",
     "Ma–Tang’s random subset-sum threshold conjecture": "ma-tang-random-subset-sums",
     "Féray’s conjugate-power word-measure conjectures": "feray-conjugate-power-word",
