@@ -13,6 +13,7 @@ Erdős worker 42 claimed the problem on 2026-12-01 at 21:31:34 UTC. The 24-hour 
 * [Uniform singular series and a conditional exceptional-set bound](singular-series.md)
 * [Exact arithmetic factors for variable powerful cores](mixed-products.md)
 * [Pointwise major arcs with both factors of each summand varying](primitive-major-arcs.md)
+* [Uniform counts with both factors below the square root of a prime modulus](incomplete-prime-fibres.md)
 
 The finite arithmetic checks run with `python check_local.py` and `python check_mixed.py`.
 
