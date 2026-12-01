@@ -22,6 +22,6 @@ The full conjecture remains open. [The first checkpoint](coaxial-circles.md) pro
 
 [The spherical triangle argument](spherical-two-quadratic-forms.md) gives at least $n/2-O(n/\log n)$ joint labels for any two independent quadratic forms when the points lie on a sphere for one form. In particular it proves the conjectured bound for every cospherical configuration whose Euclidean lengths preserve a second quadratic form, including configurations with no antipodal symmetry.
 
-[The triangle placement argument](two-forms-no-four-coplanar.md) gives the conjectured coefficient for convex polyhedra with no four coplanar vertices when Euclidean lengths preserve a second quadratic form. It also gives a quantitative bound in terms of repeated displacement vectors and large planar layers.
+[The triangle placement argument](two-forms-no-four-coplanar.md) gives the conjectured coefficient for convex polyhedra with no four coplanar vertices when Euclidean lengths preserve a second quadratic form. For a form with distinct eigenvalues, a fixed deficit requires a positive fraction of repeated displacements outside its two scalar plane directions, with arbitrary coplanar layer sizes allowed.
 
 [Prior-art and claim check](prior-art.md).

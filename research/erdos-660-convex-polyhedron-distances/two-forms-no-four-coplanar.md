@@ -60,6 +60,32 @@ If both $X_2,Y_2$ are nonempty, every product in $X_2Y_2$ contributes at least t
 
 Taking the largest two scalar layers and adding their zero labels gives $J\ge M_1+M_2+\max(M_1,M_2)/2-O(1)$ when both layers have sizes bounded below by positive multiples of $n$. In particular $\min(M_1,M_2)\le (2/5)J+O(1)$. Together with the triangle bound this proves $J\ge\bigl((8+8/125)^{-1/3}-o(1)\bigr)n$ under $b=o(n^2)$, including sequences with two large scalar layers. If the smaller layer is $o(n)$, the preceding $n/2-o(n)$ bound applies.
 
+## Count triangles with exactly two zero edges separately
+
+In fact large scalar layers impose no restriction on the asymptotic coefficient when repeated displacements with $F\ne0$ are sparse. Let $b_F$ count the unordered pairs with $F\ne0$ whose displacement is repeated up to sign. For sequences with $J=O(n)$,
+```math
+8J^3\ge n^3-6b_F n+3\max(M_1,M_2)^3-\min(M_1,M_2)^3-o(n^3).
+```
+Thus $b_F=o(n^2)$ implies $J\ge n/2-o(n)$. Conversely, a fixed deficit with a common triaxial invariant requires $\Omega_\varepsilon(n^2)$ repeated-displacement edges outside the zero set of $F$.
+
+For both orientations all but the largest parallel layer have occupancy $o(n)$. Hence there are $o(n^2)$ zero edges outside the two largest layers. A triangle with exactly two zero edges must use a different scalar orientation for each zero edge. Otherwise the two edges would share a layer and their third edge would also have $F=0$. If both zero edges lie in the two largest layers, their common vertex lies on the intersection line of those planes, which contains at most two vertices. This accounts for $O(n^2)$ ordered triples. The triangles using a zero edge outside the two largest layers account for $o(n^3)$ more. In total only $o(n^3)$ triangles have exactly two zero edges.
+
+Now retain triangles with at most one zero edge, deleting any triangle with a repeated displacement on a nonzero edge. This last operation costs at most $6b_F(n-2)$ ordered triples. The eight-placement argument still works for the surviving triangles. Choose a nonzero edge specified by the ordered data as the first edge in the placement argument. Its displacement is unique. If both opposite maps were realized, the resulting parallelogram would repeat the displacements of both other triangle edges, at least one of which has $F\ne0$. This contradicts retention of the triangle.
+
+The retained data are among the $J^3-J_0^3-3J_0^2(J-J_0)$ choices with at most one zero entry. There were at most $M_1^3+M_2^3+o(n^3)$ scalar triangles and only $o(n^3)$ with exactly two zeros. Therefore
+```math
+8J^3\ge n^3-6b_F n-M_1^3-M_2^3+8J_0^3+24J_0^2(J-J_0)-o(n^3).
+```
+Put $`M_*=\max(M_1,M_2)`$. The largest plane gives $`J_0\ge\lfloor M_*/2\rfloor`$, and an outside pin gives $`J-J_0\ge\lceil(M_*-2)/2\rceil`$ by the disjoint cross-label argument. Thus the two positive terms are at least $`4M_*^3-O(n^2)`$ together, proving the first displayed inequality of this section.
+
+There is a sharper way to express what remains when displacements repeat. On the ordered triangles with at most one zero edge, identify two triangles if their vertices differ by a common translation, possibly after central inversion. If $\Delta$ is the number of triangles minus the number of these classes, then
+```math
+8J^3\ge n^3-\Delta+3\max(M_1,M_2)^3-\min(M_1,M_2)^3-o(n^3).
+```
+Indeed, for any common joint data there are at most four target orientations and at most two linear maps up to an overall sign in each. Different placements of either opposite map belong to the same class. This recovers the eight-class bound without requiring unique displacements. Counting the classes and paying for scalar triangles as above gives the inequality. The preceding repeated-edge estimate follows also by retaining only triangles whose nonzero edges have unique displacements, which duplicates no class.
+
+In particular a fixed deficit requires $\Delta=\Omega_\varepsilon(n^3)$. Let $`r_-(t)=|\{p\in P:p+t\in P\}|`$ and $`r_+(t)=|\{p\in P:t-p\in P\}|`$. The excess $\Delta$ is bounded by the number of nonidentity pairs of equivalent triangles, at most $\sum_{t\ne0}r_-(t)^3+\sum_t r_+(t)^3$. Since the first moments of these two representation functions over their full supports are each $n^2$, some nonzero translation or some central inversion must match $\Omega_\varepsilon(\sqrt n)$ vertices. The requirement on $\Delta$ concerns nonscalar triangles with at most one zero edge, and can be stronger than the existence of one such transformation.
+
 ## Concyclic subsets in scalar planes
 
 If $J\le n/2$, a circle in a scalar plane contains only $O(\sqrt n)$ vertices, even for polyhedra whose vertices do not lie on a sphere. The plane containing the circle has at most $J+1$ vertices by the layer bound, leaving $\gg n$ targets outside it. Take the circle to be $(r\cos\theta,r\sin\theta,0)$ and use coordinates in which $F(x,y,z)=z(x+\beta z)$ up to a nonzero scalar. Let $h$ be the number of vertices on the circle. For an outside target $q=(x,y,z)$ with $\delta=-z\ne0$, the joint pair as the circle point varies is
