@@ -8,6 +8,8 @@ Let σ be the sum of positive divisors. For every sequence of positive integers 
 
 [A multiplier bound independent of the size of the number](bounded-multiplier.md) proves that the multiplier is bounded on any family where the sum of the reciprocals of primes of exponent above one fixed threshold is bounded. The estimate removes the growing triple-logarithm factor in Yu’s bound.
 
+[A sieve for growing prime divisors of exponent successors](growing-orders.md) allows the prime dividing an exponent plus one to grow with its base. It yields bounded multipliers even for some families with unbounded exponents, including any fixed sublinear power of the logarithm of the base as an exponent bound.
+
 [Reciprocal-sum bound from repeated divisibility](reciprocal-sieve.md) proves that the prime divisors of exact exponent one contribute at most the fourth iterated logarithm of n, up to an absolute constant. It also treats fixed orders and exponents growing as a power of the prime. This is a restriction on exactly multiply perfect numbers.
 
 [Divisor sums and large exponents in a residue class](donors-and-exponents.md) shows that if a fixed divisor of exponent successors occurs at primes carrying a positive fraction of the reciprocal sum, almost all the reciprocal sum in a corresponding progression at a smaller scale comes from exponents exceeding any prescribed power of that scale.
