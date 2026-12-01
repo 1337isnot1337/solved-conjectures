@@ -2,7 +2,7 @@
 
 **Erdős problem 483 remains open.** Write $S(k)$ for the largest $N$ such that $[1,N]$ has a partition into $k$ sum-free sets. Repeated summands are allowed. The forcing threshold is $f(k)=S(k)+1$. The question is whether some absolute $C$ satisfies $f(k)<C^k$ for every positive integer $k$. Equivalently, is the minimum number of colours at least a constant times $\log N$ for large $N$? The original 1961 account also asks about convergence of the roots. The classical composition bound gives existence of the growth rate in the extended reals, so its finiteness is the issue. [1961 original, item 20](https://users.renyi.hu/~p_erdos/1961-22.pdf#page=13) · [1965 original, p. 188](https://users.renyi.hu/~p_erdos/1965-02.pdf#page=8) · [Erdős Problems](https://www.erdosproblems.com/483) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1210)
 
-The [finite abelian transfer theorem](finite-abelian-transfer.md) identifies the interval growth rate exactly with the supremum of group order to the reciprocal of the minimum colour count. In particular a sublinear-colour construction in binary projective spaces would disprove #483 on the integers.
+The [finite abelian transfer theorem](finite-abelian-transfer.md) identifies the interval growth rate exactly with the supremum of group order to the reciprocal of the minimum colour count. In particular a sublinear-colour construction in binary projective spaces would disprove #483 on the integers. A [binary recursion using partial additive maps](binary-compression.md) has sharp dimension gains for one and two additional colours.
 
 ## Distance graphs and what they can certify
 
