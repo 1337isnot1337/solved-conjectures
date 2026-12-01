@@ -43,3 +43,5 @@ For solutions on arbitrary prime supports, cutting off unusually many prime fact
 A variable-width construction extends any positive-deficit squarefree prefix to an infinite nested sequence with power-small reciprocal error and exactly one exceptional prime factor. Starting from an even prefix, the residual can simultaneously tend to one modulo every fixed integer. [Construction, exponents and exact final-prime gap](one-exception.md)
 
 There is even an infinite set of primes whose reciprocals sum to one and whose local products eventually satisfy the required congruence at every single prime, although none of its finite subsets is a solution. The set can be confined to any reduced arithmetic progression. [Construction and the initial-segment criterion](infinite-support.md)
+
+For extensions of an entire solution by integer-coefficient polynomial formulas, the first two Sylvester steps are forced. All such formulas of width at most four are the usual recursion, and a two-factor finish after an arbitrarily long standard prefix is unique. [Sign argument and irreducibility proof](polynomial-extensions.md)
