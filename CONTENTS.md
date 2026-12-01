@@ -92,6 +92,12 @@ If deleting an edge leaves components of orders $`g\ge h`$, replacing it by a pa
 
 For an internal tree of any topology, separated sums of exterior arm orders identify the internal splits once the decorated arms are recovered. This gives density-one results for independent exterior orders in explicit intervals. [Theorem](docs/research-results/stanley-tree-subdivisions/ARBITRARY-CORE.md) · [Review](docs/research-results/stanley-tree-subdivisions/ARBITRARY-CORE-REVIEW.md)
 
+## Denominators of harmonic numbers
+
+| Problem | Result | Verification |
+| --- | --- | --- |
+| [Shiu’s harmonic denominator counting conjecture](results/shiu-harmonic-denominators/) | There are arbitrarily large multiplicative intervals of any fixed ratio on which the full-denominator count is constant. This contradicts the proposed two-sided order of growth. Erdős 291 remains open. | [Proof](results/shiu-harmonic-denominators/PROOF.md) · [Independent review and prior art](results/shiu-harmonic-denominators/REVIEW.md) |
+
 ## All-orders graph classifications
 
 - [Rather’s book domination-root conjecture](docs/research-results/rather-book-domination-roots/README.md). For every book graph the proof gives the numbers, locations and multiplicities of all its real domination roots.

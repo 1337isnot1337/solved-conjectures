@@ -1,5 +1,9 @@
 # History
 
+## 1 December 2026 — Shiu’s harmonic denominator counting conjecture
+
+For every fixed ratio greater than one, there are arbitrarily large intervals of that ratio in which every reduced harmonic denominator is smaller than the corresponding least common multiple. These intervals contradict Shiu’s quantitative prediction. The infinitude question in Erdős 291 remains open. [Result and sources](results/shiu-harmonic-denominators/)
+
 ## 1 December 2026 — Németh–Seberry–Shu Lean proof
 
 Lean now proves that the number of distinct binary-circulant permanent values divided by the prime order tends to infinity. It also proves the quadratic lower bound for the total number of values through a finite rook expansion and exchanges at near-full row sums. The result's proof page now gives this Lean-checked argument step by step; the original written disproof is kept separately. [Lean scope](results/nemeth-seberry-shu/FORMALIZATION.md) · [Proof](results/nemeth-seberry-shu/PROOF.md) · [Original written disproof](docs/nss/original-disproof.md).
