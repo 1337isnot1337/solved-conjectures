@@ -1,0 +1,45 @@
+# The Erdős–Larson conjecture
+
+**Research checkpoint.** The full conjecture, Erdős problem 665, remains open. We give a necessary condition that matches a previously proved sufficient condition, and a sparse set of design sizes on which the entire question can be tested. [Issue 1205](https://github.com/1337isnot1337/solved-conjectures/issues/1205) · [sources and priority](PRIOR-ART.md)
+
+Write $Q(t)=t^2+t+1$. A plane of order $q$ has $Q(q)$ points and $q+1$ points on each line. Write $D(v,C)$ if there is a pairwise balanced design on $v$ points in which every block is proper, has at least two points, and has size greater than $\sqrt v-C$.
+
+## Equivalent conditions
+
+1. Some constant $C$ gives $D(v,C)$ for every sufficiently large $v$. This is the original conjecture.
+2. Some constant $C$ gives $D(v,C)$ at every sufficiently large size of the form $v=Q(t)+\lfloor\sqrt t\rfloor$, for integer $t$.
+3. There are fixed integers $B,K$ such that every sufficiently large integer $t$ admits a projective plane of some order $q$ between $t$ and $t+B$, containing a set of exactly $q$ points with at most $K$ on each line.
+
+The first condition implies the second. The third implies the first by the pencil truncation of Open Math Agents R2, including its H2 proof. That argument deletes a bounded number of concurrent lines and then enough individual points to achieve the exact requested size. The set of $q$ points controls the loss on surviving lines. Here we prove the second condition implies the third. [Earlier sufficiency reduction](https://github.com/lefttosolve2/open-math-agents/pull/96805/files) · [proof of its truncation lemma](https://github.com/lefttosolve2/open-math-agents/pull/145571/files)
+
+### Recovering the point set
+
+Put $u=\lfloor\sqrt t\rfloor$ and $v=Q(t)+u$. By Shrikhande and Singhi's Theorem 1.1, a design witnessing $D(v,C)$ embeds into a projective plane of order $q=\sqrt v+O_C(1)$. Its point image $S$ has size $v$. Every line meeting $S$ at least twice traces a block, since the two points determine a unique block and a unique line in the plane. Since $Q(q)$ must contain at least $v$ points and $v>Q(t)$, we have $q=t+i$ with $1\le i\le B$ for some fixed integer $B$. [Embedding theorem](https://doi.org/10.1007/BF02579251)
+
+Call points outside $S$ holes. Their number is exactly
+
+```math
+H=Q(q)-Q(t)-u=2iq+i-i^2-u .
+```
+
+A line meeting $S$ at most once contains at least $q$ holes. If there were at least $2i$ such lines, choose $2i$ of them. Any two share at most one hole, so their union contains at least $2iq-\binom{2i}{2}$ holes, by the first two inclusion-exclusion terms. This exceeds $H$ whenever $u>i^2$. Indeed the difference is $u-i^2$. Since $i\le B$ and $t$ tends to infinity, there are at most $2i-1$ such lines.
+
+Remove from the holes all points on these lines and let $R$ be the remainder. Even if each of the lines removes $q+1$ holes, we have
+
+```math
+|R|\ge H-(2i-1)(q+1)=q-u-i^2-i+1 .
+```
+
+Each removed line now meets $R$ in zero points. Every other line meets $S$ in a design block, hence meets $R$ in fewer than $q+1-\sqrt v+C$ points. This gives a constant bound depending only on $C$.
+
+If $R$ has at least $q$ points, choose any $q$ of them. Otherwise let $m=q-|R|$. Then $m\le\sqrt q+O_C(1)$. We can choose $m$ points outside $R$ with no three collinear. After choosing $j$ points, avoid $R$, the $j$ chosen points and the lines through each chosen pair. At most
+
+```math
+q+j+\binom{j}{2}(q+1)
+```
+
+points are forbidden. Uniformly for $j<m$, this is at most $q^2/2+O_C(q^{3/2})$, strictly less than $Q(q)$ for large $q$. Adding these points to $R$ raises the maximum intersection with a line by at most two. This constructs condition 3 with constants independent of $t$.
+
+## Remaining question
+
+Does the set of orders of planes admitting these bounded intersections have bounded gaps for some fixed $K$? Prime-power orders supply such sets through conics, but have arbitrarily long gaps. The embedding theorem gives a conditional negative answer if all plane orders are prime powers. The equivalence above supplies neither an unconditional gap theorem nor planes of non-prime-power order.
