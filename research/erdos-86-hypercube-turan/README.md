@@ -15,5 +15,6 @@ Let $Q_n$ be the graph on $`\{0,1\}^n`$ with edges between bit strings differing
 - [Rooted-triple bound for one three-label rule](three-label-triple-bound.md)
 - [A fixed density excess in three middle layers](middle-three-layers.md)
 - [Additive-square obstruction for linear state spaces](linear-state-square-obstruction.md)
+- [A whole-cube construction using nearest-center ties](nearest-center-ties.md)
 
-The current bounds exclude lifts based on ordered products in small groups, arbitrary Boolean endpoint labels, and bounded-degree labels over finite abelian groups. The unrestricted conjecture remains open. The next step is to study arbitrary endpoint labels with three or more values and determine which square constraints survive without a polynomial or product representation.
+The current bounds exclude several families of lifts, including bit-ordered selectors that approximately use a linear state space with at most a linear number of states. The three-layer construction gives a fixed density excess only within its band. The nearest-center construction works across the whole cube, but independent random centers with exactly-two-tie modifications have capacity below one half. The full conjecture remains open. The next construction question is whether correlated center sets or larger ties can avoid that deficit.
