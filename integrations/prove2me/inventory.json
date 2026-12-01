@@ -45,6 +45,34 @@
       ]
     },
     {
+      "id": "bernardi-morales-delta",
+      "title": "Bernardi–Morales fixed-map tree count for the cyclic delta process",
+      "status": "lean_complete",
+      "source": "https://doi.org/10.37236/4954",
+      "scope": "Let k≥2 and r≥1, and fix any map f from the nonroot vertices to the r subset labels. For every vector p of membership counts, the number of ordered r-tuples of proper subsets with counts p for which all cyclic delta orbits reach the root equals the number of proper-subset tuples with the same counts and length r−1.",
+      "difficulty": "advanced",
+      "mission": "bernardi-morales-delta",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/bernardi-morales-delta/PROOF.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/BernardiMorales.lean",
+      "catalogue": [
+        "bernardi-morales-delta"
+      ]
+    },
+    {
+      "id": "bernardi-morales-event-determinant",
+      "title": "Bernardi–Morales cyclic event determinant factorization",
+      "status": "lean_complete",
+      "source": "https://doi.org/10.37236/4954",
+      "scope": "For k≥2 and 1≤r<k, every surjection f from nonroot vertices to subset labels, every set D of modified nonroot rows, and all integer weights xᵢ, the weighted sum of the cyclic event determinants equals F(x)^(r−1) times the product of xᵢ over D times the product of 1+xᵢ over all other nonroot indices, with F(x)=∏(1+xᵢ)−∏xᵢ.",
+      "difficulty": "advanced",
+      "mission": "bernardi-morales-event-determinant",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/bernardi-morales-delta/EVENT_PROOF.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/BernardiMorales.lean",
+      "catalogue": [
+        "bernardi-morales-delta"
+      ]
+    },
+    {
       "id": "betermin-fcc-bcc-cold-spots",
       "title": "Bétermin checkerboard Gaussian cold spots are exactly deep holes",
       "status": "written_unformalized",
@@ -232,6 +260,21 @@
       ]
     },
     {
+      "id": "cioba-savvas-shutout-number",
+      "title": "Cioba–Savvas exponential degree lower bound for the shutout game",
+      "status": "lean_complete",
+      "source": "https://michailsavvas.github.io/documents/Shutout.pdf",
+      "scope": "For every finite simple graph with maximum degree D≥1 and every s≥2, if 2/2ˢ≤Dᴰ/(D+1)^(D+1), Breaker can stop Maker from ever owning s incident edges at a vertex that has no Breaker edge.",
+      "difficulty": "advanced",
+      "mission": "cioba-savvas-shutout-number",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/cioba-savvas-shutout-number/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/cioba-savvas-shutout-number/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/CiobaSavvasShutout.lean",
+      "catalogue": [
+        "cioba-savvas-shutout-number"
+      ]
+    },
+    {
       "id": "claesson-dukes-steingrimsson-stack-sorting",
       "title": "Claesson–Dukes–Steingrímsson’s exact count of near-maximal stack-sorting passes",
       "status": "written_unformalized",
@@ -315,6 +358,21 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/de-verclos-projective-rigidity/AUDIT.md",
       "catalogue": [
         "de-verclos-projective-rigidity"
+      ]
+    },
+    {
+      "id": "defant-engen-miller-lassalle",
+      "title": "Defant–Engen–Miller strict log-concavity of the Lassalle refinement",
+      "status": "written_lean_incomplete",
+      "source": "https://arxiv.org/pdf/1809.01340#page=18",
+      "scope": "For every k≥0 and 2≤j≤2k, consider permutations of length 2k+1 with exactly one preimage under West’s stack-sorting map. Let A(j) count those starting at j. Then A(j−1)A(j+1)<A(j)².",
+      "difficulty": "advanced",
+      "mission": "defant-engen-miller-lassalle",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/defant-engen-miller-lassalle/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/defant-engen-miller-lassalle/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/defant-engen-miller-lassalle/FORMALIZATION.md",
+      "catalogue": [
+        "defant-engen-miller-lassalle"
       ]
     },
     {
@@ -452,6 +510,20 @@
       "difficulty": "research",
       "mission": "erdos-triangle-free-bipartization-open",
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-23-vega/README.md"
+    },
+    {
+      "id": "erz-big-descent-schur",
+      "title": "Elizalde–Rivera–Zhuang Schur positivity for big descents in increasing-pattern avoidance",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/abs/2408.15111",
+      "scope": "For every nonnegative n and positive m, the sum of fundamental quasisymmetric functions indexed by big descents of length-n permutations avoiding the increasing pattern of length m is a nonnegative integer combination of Schur functions of partitions of n.",
+      "difficulty": "advanced",
+      "mission": "erz-big-descent-schur",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erz-big-descent-schur/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erz-big-descent-schur/AUDIT.md",
+      "catalogue": [
+        "erz-big-descent-schur"
+      ]
     },
     {
       "id": "fan-interval-riesz-capacity",
@@ -607,6 +679,20 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/general-position-nordhaus-gaddum/AUDIT.md",
       "catalogue": [
         "general-position-nordhaus-gaddum"
+      ]
+    },
+    {
+      "id": "gilmore-crossing-nesting",
+      "title": "Gilmore’s crossing, nesting and alignment polynomial in the tree matrix",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/abs/2106.00656v2",
+      "scope": "For every n≥2, the entry in row n and column one of the leading block of the product Bₙ₋₁⋯B₀ at y=1 equals the weighted enumeration of perfect matchings of 2(n−1) ordered points, with a factor r for each crossing, s for each nesting and μ for each alignment.",
+      "difficulty": "advanced",
+      "mission": "gilmore-crossing-nesting",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/gilmore-crossing-nesting/PROOF.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/GilmoreCrossingNesting.lean",
+      "catalogue": [
+        "gilmore-crossing-nesting"
       ]
     },
     {
@@ -1205,6 +1291,20 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/SymmetricFourPointTranslated.lean",
       "catalogue": [
         "symmetric-four-point-density"
+      ]
+    },
+    {
+      "id": "two-difference-motzkin",
+      "title": "Exact two-difference Motzkin density in compact abelian groups",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/abs/2408.09301",
+      "scope": "For any compact Hausdorff abelian group with Haar probability μ and any a,b, the supremum of the measures of measurable subsets avoiding both differences equals the supremum over continuous characters χ of min(‖χ(a)‖,‖χ(b)‖), using the circle norm.",
+      "difficulty": "advanced",
+      "mission": "two-difference-motzkin",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/two-difference-motzkin/PROOF.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/MotzkinCompact.lean",
+      "catalogue": [
+        "two-difference-motzkin"
       ]
     },
     {
