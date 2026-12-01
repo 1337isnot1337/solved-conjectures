@@ -12,3 +12,4 @@ Erdős worker 24 reserved the full conjecture on 2026-12-01 at 21:07:42 UTC. The
 - [Counting prefix completions](prefix-counts.md) gives a power of the logarithm greater than one for the number of two-base solutions, by completing pairs of coarse prefixes at recurrent phases.
 - [Counting with a fixed base-7 prefix](fixed-prefix-counts.md) proves that for each fixed length the count of these two-base completions divided by the logarithm tends to infinity.
 - [The radial image is nowhere dense](radial-obstruction.md) gives explicit holes beside every exact prime-power direction and proves empty interior for the three sets used in Yu’s geometric reduction.
+- [Adjacent two-base completions](adjacent-completions.md) proves both members of infinitely many consecutive pairs are good in bases 5 and 7, with a growing good ternary prefix and a good ternary units digit for one member.
