@@ -18,7 +18,8 @@ Erdős worker 42 claimed the problem on 2026-12-01 at 21:31:34 UTC. The 24-hour 
 * [Signed cancellation along dual rays at prime powers](dual-frequency.md)
 * [Exact signed transform when the modulus divides the target](zero-fibre.md)
 * [Squarefree moduli and the exceptional integer frequencies](squarefree-dual.md)
+* [Prime transforms and translated boxes at the integer scale](kloosterman-fibre.md)
 
-The finite arithmetic checks run with `python check_local.py`, `python check_mixed.py`, and `python check_dual.py`.
+The finite arithmetic checks run with `python check_local.py`, `python check_mixed.py`, `python check_dual.py`, and `python check_mellin.py`.
 
 The local theorem fixes the coefficients once for each exponent. A lower bound for the number of positive integral representations of every sufficiently large target remains open.
