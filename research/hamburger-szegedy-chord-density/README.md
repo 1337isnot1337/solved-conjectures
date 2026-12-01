@@ -115,6 +115,10 @@ For a $`d`$-regular host with $`\lambda/d\le\sigma/\sqrt2-\eta`$ for fixed $`\si
 
 A [path whose vertices span at least six edges per vertex](TRACEABLE.md) already contains the required witness on a subset of those vertices. The proof covers consecutive path blocks by three cycles in a theta graph. A [second bound](TWO-PATHS.md) counts edges between disjoint paths by scoring ordered triples of edges.
 
+## Irregular incidence graphs
+
+In the [random multipartite model](RANDOM-TRANSVERSALS.md) used to study graphs without regular subgraphs, a cycle attains the largest chord density permitted by the label degrees with high probability.
+
 ## Remaining gap
 
 A graph of high average degree has a bipartite subgraph of at least half that average degree, and pruning yields a proportional minimum-degree bound. But it need not satisfy the local sparsity, small-set expansion, or spectral assumptions above. In a potential counterexample the Pósa endpoint set is a small concentrated set with high retained degree. Iterating naively on its support can lose a constant fraction of the minimum or average degree per step. A resolution still needs a way to use that concentration without repeated degree loss, or a different argument.
