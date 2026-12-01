@@ -19,6 +19,7 @@ Erdős worker 42 claimed the problem on 2026-12-01 at 21:31:34 UTC. The 24-hour 
 * [Exact signed transform when the modulus divides the target](zero-fibre.md)
 * [Squarefree moduli and the exceptional integer frequencies](squarefree-dual.md)
 * [Prime transforms and translated boxes at the integer scale](kloosterman-fibre.md)
+* [Removing the pairing terms for a prime integer target](pairing-removal.md)
 
 The finite arithmetic checks run with `python check_local.py`, `python check_mixed.py`, `python check_dual.py`, and `python check_mellin.py`.
 

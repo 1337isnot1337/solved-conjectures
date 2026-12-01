@@ -117,6 +117,24 @@ def check_cone():
           f"at the last digit and {signed} with a nontrivial Gauss sign.")
 
 
+def check_pairings():
+    cases = equal = 0
+    for p, r in ((5, 3), (7, 4), (13, 3)):
+        ratios = [(h, k) for h in range(1, p) for k in range(1, p)
+                  if value(h, k, r, p) == p-1]
+        for a, b in ((1, 1), (2, 1), (1, 2), (p-1, p-1)):
+            for c, e in ((a, b), (1, p-1), (2, 3)):
+                nh = sum((a+h*c) % p == 0 for h, _ in ratios)
+                nl = sum((b+k*e) % p == 0 for _, k in ratios)
+                same = value(a, b, r, p) == value(c, e, r, p)
+                expected = p*p*same - p*(nh+nl) + p-1
+                assert exact_cone_transform(p, p, r, [(a, b), (c, e)]) == expected
+                equal += same
+                cases += 1
+    assert 0 < equal < cases
+    print(f"Matched {cases} pairing transforms, including {equal} equal monomial values.")
+
+
 def main():
     p, r = 5, 3
     duals = [[(4, 3)]*4, [(4, 3)]*3+[(4, 1)], [(4, 3)]*3+[(0, 3)]]
@@ -139,3 +157,4 @@ def main():
 if __name__ == "__main__":
     main()
     check_cone()
+    check_pairings()
