@@ -31,8 +31,7 @@ Let $C_0=1-p^{-s}$. For $h\ge1$ the normalized complete exponential sum in all $
 C_h=B_h^s-(p^{-1}B_{h-r-1})^s .
 ```
 
-These coefficients are nonnegative and vanish if $h\equiv1\pmod r$. They satisfy $C_h\ll_r p^{-h(1+1/[r(r+1)])}$ with an implied constant independent of $p,h$. Indeed the recurrence, or the bound
-$B_h\le 2\Pr((r+1)v_p(u)+r v_p(v)\ge h-1)$ with the boundary term treated separately, gives $B_h\ll_r p^{-h/(r+1)}$. For clarity, iteration of the recurrence yields terms bounded by $p^{-j}p^{-(h-(r+1)j)/r}$ for $0\le j<h/(r+1)$ and a last term $p^{-\lceil h/(r+1)\rceil}$. Reading the sum backwards gives a geometric progression with ratio $p^{-1/r}$, uniformly bounded in $p$. Factoring the difference of $`s`$th powers gives $C_h\le s U_h B_h^{s-1}$, which proves the claim.
+These coefficients are nonnegative and vanish if $h\equiv1\pmod r$. They satisfy $C_h\ll_r p^{-h(1+1/[r(r+1)])}$ with an implied constant independent of $p,h$. Indeed iteration of the recurrence yields terms bounded by $p^{-j}p^{-(h-(r+1)j)/r}$ for $0\le j<h/(r+1)$ and a last term $p^{-\lceil h/(r+1)\rceil}$. Reading the sum backwards gives a geometric progression with ratio $p^{-1/r}$, uniformly bounded in $p$. Factoring the difference of $`s`$th powers gives $C_h\le s U_h B_h^{s-1}$, which proves the claim.
 
 Write $`c_m(n)=\sum_{a\bmod m}^{*}e_m(an)`$. The primitive local density for a positive integer $n$ is
 
