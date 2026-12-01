@@ -11,3 +11,5 @@ The missing number-theoretic step is to show that actual gaps violate this conce
 For a fixed vector of coarsened gaps, the maximum number of individually admissible strings of $k$ discarded bits is exactly $F_{k+3}-1$. If all strings must share an admissible union of offsets from the same start, it is $F_{k+2}$. The lower construction keeps the entire union of candidate positions admissible and allows a prescribed common continuation of coarsened gaps. [Proof and diameter bound](admissible-blocks.md)
 
 [The exact checker](check.py) exercises both decoding cases and exhaustive small Fibonacci counts. Run it with Python 3.
+
+A [three-state test](three-state-test.md) gives a smaller target for the prime-pattern step. If the series is rational, the low bit of the present half-gap is eventually determined by the rank modulo a fixed period and a three-valued function of later gaps. Only the next two half-gaps enter that function with their low bits retained.
