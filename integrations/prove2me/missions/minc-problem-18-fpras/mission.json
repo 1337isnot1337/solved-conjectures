@@ -1,0 +1,45 @@
+{
+  "name": "A full-domain FPRAS for the Perron root of permanental compounds",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "linear-algebra"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeMincFPRAS.compound_perron_root_fpras",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeMincFPRAS",
+      "title": "A full-domain FPRAS for the Perron root of permanental compounds — definitions",
+      "file": "Definitions/Def_Prove2MeMincFPRAS.lean",
+      "natural_language_statement": "Compound rows and columns are k-element subsets. An entry is the permanent of the corresponding submatrix, and the radius is the largest modulus in the spectrum after complexification. Inputs are self-delimiting binary encodings of the dimensions, rational matrix entries, and rational accuracy and failure parameters. The tolerance contributes padding linear in its reciprocal. The seed consists of polynomially many fair bits, and accuracy is counted over all seeds.",
+      "source": "Henryk Minc, Permanental compounds and permanents of (0,1)-circulants (1987), Problem 18; Solved Conjectures approximation theorem, https://yair-lavi.com/mincs-list/problem-18/index.html",
+      "tags": [
+        "linear-algebra",
+        "permanents",
+        "approximation-algorithms",
+        "randomized-algorithms"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "ad4ab1718782fa8afad8ce80d5306099354f2a090c070adca47e4f387e44e9c0"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeMincFPRAS.compound_perron_root_fpras",
+      "title": "Uniform approximation with exact zero detection",
+      "file": "missions/minc-problem-18-fpras/goal.lean",
+      "natural_language_statement": "There is one randomized Turing machine for all entrywise nonnegative rational square matrices and all degrees from zero through the matrix order. For each rational relative tolerance and failure probability strictly between zero and one, it outputs a nonnegative rational within the prescribed relative error with at least the prescribed success probability. Its worst-case bit time is polynomial in the binary input length and reciprocal tolerance. The logarithm of inverse failure probability is already bounded by the binary input length. Zero radius always yields zero output, and a deterministic polynomial-time algorithm decides zero radius exactly. [Problem 18](https://yair-lavi.com/mincs-list/problem-18/index.html) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/perron-root-permanental-compounds/proof.md) · [Independent proof and complexity review](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/perron-root-permanental-compounds/review-inequalities.md)",
+      "source": "Henryk Minc, Permanental compounds and permanents of (0,1)-circulants (1987), Problem 18; Solved Conjectures approximation theorem, https://yair-lavi.com/mincs-list/problem-18/index.html",
+      "tags": [
+        "linear-algebra",
+        "permanents",
+        "approximation-algorithms",
+        "randomized-algorithms"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "0d52583dd789f138a031289597a515a43155f0879af639b0396fc078e904953b"
+    }
+  ]
+}

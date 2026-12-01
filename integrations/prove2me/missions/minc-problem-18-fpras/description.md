@@ -1,0 +1,5 @@
+Formalize a fully polynomial randomized approximation scheme for the Perron root of every permanental compound of a nonnegative rational matrix. A single algorithm works for every matrix order and compound degree, with rational relative tolerance and failure probability in the open unit interval. It returns zero on every seed when the Perron root is zero, and a separate polynomial-time deterministic procedure decides exactly when the root is zero.
+
+Henryk Minc asked for an algorithm in Problem 18. The Solved Conjectures written result gives the full-domain randomized approximation guarantee. It uses Gurvits's coefficient bound and the Jerrum–Sinclair–Vigoda permanent approximation algorithm.
+
+[Problem 18 and historical sources](https://yair-lavi.com/mincs-list/problem-18/index.html) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/perron-root-permanental-compounds/proof.md) · [Independent proof and complexity review](https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/perron-root-permanental-compounds/review-inequalities.md)

@@ -2454,16 +2454,17 @@
     },
     {
       "id": "minc-problem-18-fpras",
-      "title": "Minc Problem 18: randomized approximation of the Perron root",
+      "title": "A full-domain FPRAS for the Perron root of permanental compounds",
       "status": "written_unformalized",
       "source": "https://yair-lavi.com/mincs-list/problem-18/index.html",
-      "scope": "An FPRAS for all nonnegative rational matrices and every permanental compound degree, with deterministic zero detection. The synced mission covers the central trace estimate. A formal cost model for the full algorithm is still needed.",
+      "scope": "A uniform fully polynomial randomized approximation scheme for all nonnegative rational matrices and all permanental compound degrees, with exact deterministic zero detection. The theorem quantifies over every rational relative tolerance and failure probability in the open unit interval and includes a polynomial worst-case bit-time bound.",
       "difficulty": "advanced",
       "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/perron-root-permanental-compounds/proof.md",
-      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/perron-root-permanental-compounds/source-audit.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/perron-root-permanental-compounds/review-inequalities.md",
       "catalogue": [
         "perron-root-permanental-compounds"
-      ]
+      ],
+      "mission": "minc-problem-18-fpras"
     },
     {
       "id": "misere-domination-game",
