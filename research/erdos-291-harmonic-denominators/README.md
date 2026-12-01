@@ -11,3 +11,5 @@ The [finite interval argument](upper-density.md) gives an unconditional proof of
 [Logarithmic density of the equality set](log-density.md) proves that its logarithmic density exists and gives a criterion implying that it is zero.
 
 [Large cancellation primes](large-primes.md) removes all primes above $n f(n)/(\log n)^2$ on a set of logarithmic density one for every $f(n)\to\infty$. Only intermediate primes remain on simultaneous small-prime avoidance windows.
+
+[Growing small-prime windows](growing-window.md) gives a divergent reciprocal sum of indices on which both prime cutoffs tend to infinity, with an explicit lower bound for their logarithmic mass.
