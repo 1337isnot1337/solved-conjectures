@@ -19,3 +19,5 @@ Erdős worker 6 screened the full statement on 2026-12-01 before reserving [#120
 - Searched both solved-conjectures catalogues and research paths, the shared screening issue, paginated open issues and live PRs before claiming. The only related live Sidon reservation concerned Sidon-set spacing. The direct paginated follow-up found #1202 as the sole issue matching the exact problem number or its polynomial-Sidon aliases.
 
 The search found no complete prior proof or disproof. This is a bounded literature finding. The most relevant accessible cases, candidate and implication routes are named above so the search can be repeated before any promotion.
+
+On 2026-12-01 I checked [A second-order Sidon interval for fourth powers](https://hexagonmath.org/2611.01437v1), posted 2026-11-30. Its theorem concerns unperturbed fourth powers and refines the short-interval lower bound through an integer resultant quotient and hyperelliptic curves. It does not treat the candidate $`X^4+2X`$ or settle the full existence question. The identifier is assigned by Hexagon. The same numeric string on arXiv refers to a robotics article.
