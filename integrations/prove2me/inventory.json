@@ -31,6 +31,20 @@
       ]
     },
     {
+      "id": "babai-spectrum-paths",
+      "title": "The entire Babai spectrum of an n-vertex path",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/abs/2409.04869",
+      "scope": "For all n≥2 and 1≤k<n, the k-spectrum of the path on n vertices is the interval of integers from the ceiling of n/(n−k) through k+1.",
+      "difficulty": "advanced",
+      "mission": "babai-spectrum-paths",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/babai-spectrum-paths/PROOF.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/BabaiPathSpectrum.lean",
+      "catalogue": [
+        "babai-spectrum-paths"
+      ]
+    },
+    {
       "id": "barrett-evans-hall-kempton-dandelion",
       "title": "Barrett–Evans–Hall–Kempton’s dandelion connectivity minimum",
       "status": "written_unformalized",
@@ -42,6 +56,35 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/barrett-evans-hall-kempton-dandelion/CONNECTED-REVIEW.md",
       "catalogue": [
         "barrett-evans-hall-kempton-dandelion"
+      ]
+    },
+    {
+      "id": "batista-egyptian-fractions",
+      "title": "Batista’s congruence for three Egyptian fractions of numerator five",
+      "status": "lean_complete",
+      "source": "https://oeis.org/A398581",
+      "scope": "For every positive k not congruent to one modulo five for which a strictly increasing positive denominator triple exists, the lexicographically first such triple has a strictly greater third denominator than each different solution.",
+      "difficulty": "intermediate",
+      "mission": "batista-egyptian-fractions",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/batista-egyptian-fractions/PROOF.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/EgyptianTheorem.lean",
+      "catalogue": [
+        "batista-egyptian-fractions"
+      ]
+    },
+    {
+      "id": "benfield-lippard-waring-gap-symmetry",
+      "title": "Stable Waring gaps violate both Benfield–Lippard symmetry claims",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/html/2404.08193v2#S10.Thmtheorem1",
+      "scope": "For either exponent 64 or 128, the complete stable positive-gap set is a duplicate-free finite list B with largest element F. It contains two reflected positive gaps t and F−t with t<F, and F+1 is strictly smaller than twice the number of gaps.",
+      "difficulty": "advanced",
+      "mission": "benfield-lippard-waring-gap-symmetry",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/benfield-lippard-waring-gap-symmetry/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/benfield-lippard-waring-gap-symmetry/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/WaringGapSymmetryUniform.lean",
+      "catalogue": [
+        "benfield-lippard-waring-gap-symmetry"
       ]
     },
     {
@@ -373,6 +416,34 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/defant-engen-miller-lassalle/FORMALIZATION.md",
       "catalogue": [
         "defant-engen-miller-lassalle"
+      ]
+    },
+    {
+      "id": "distance-graph-gap-5",
+      "title": "Exact independence densities for integer distance graphs of gap 5",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/pdf/1401.7183#page=34",
+      "scope": "For every positive integer k, the maximal upper density avoiding differences 1, k and k+5 equals the stated table, and so does the optimal circle value with those three labels.",
+      "difficulty": "advanced",
+      "mission": "distance-graph-gap-5",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/distance-graph-densities/CLASSIFICATION.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/distance-graph-densities/LEAN.md",
+      "catalogue": [
+        "distance-graph-densities"
+      ]
+    },
+    {
+      "id": "distance-graph-gap-7",
+      "title": "Exact independence densities for integer distance graphs of gap 7",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/pdf/1401.7183#page=34",
+      "scope": "For every positive integer k, the maximal upper density avoiding differences 1, k and k+7 equals the stated table, and so does the optimal circle value with those three labels.",
+      "difficulty": "advanced",
+      "mission": "distance-graph-gap-7",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/distance-graph-densities/CLASSIFICATION.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/distance-graph-densities/LEAN.md",
+      "catalogue": [
+        "distance-graph-densities"
       ]
     },
     {
@@ -797,6 +868,20 @@
       ]
     },
     {
+      "id": "graffiti-pc-318",
+      "title": "Graffiti.pc 318 on total domination and even graph distances",
+      "status": "lean_complete",
+      "source": "https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/conjectures.json",
+      "scope": "If a graph is connected of order at least two and the number of missing edges is at most the number of vertices at even distance from some vertex, every total dominating set contains a totally dominating edge, each inclusion-minimal total dominating set has size two, and the total domination number is two.",
+      "difficulty": "intermediate",
+      "mission": "graffiti-pc-318",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/graffiti-pc-318/PROOF.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/Graffiti318.lean",
+      "catalogue": [
+        "graffiti-pc-318"
+      ]
+    },
+    {
       "id": "gravgaard-lee-diameter-condition",
       "title": "Gravgaard–Lee’s exact diameter threshold for arbitrarily many large-digit Lüroth sets",
       "status": "lean_complete",
@@ -1157,6 +1242,21 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/monophonic-product-nordhaus-gaddum/FORMALIZATION.md",
       "catalogue": [
         "monophonic-product-nordhaus-gaddum"
+      ]
+    },
+    {
+      "id": "nathanson-sidon-systems",
+      "title": "Nathanson’s unrestricted linear-form Sidon systems",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/html/2104.12711v3#S6",
+      "scope": "For any arity at least two and any vector of nonzero integer coefficients, the lower limit of F(N)/N raised to the reciprocal arity is bounded below by the reciprocal-arity power of the ratio of the largest and smallest absolute coefficients. Each output has multiplicity at most one.",
+      "difficulty": "advanced",
+      "mission": "nathanson-sidon-systems",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/nathanson-sidon-systems/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/nathanson-sidon-systems/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/nathanson-sidon-systems/FORMALIZATION.md",
+      "catalogue": [
+        "nathanson-sidon-systems"
       ]
     },
     {
@@ -1708,6 +1808,21 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/zhang-uncountable-triple-rainbow/REVIEW.md",
       "catalogue": [
         "zhang-uncountable-triple-rainbow"
+      ]
+    },
+    {
+      "id": "zhu-jacobi-stirling",
+      "title": "A negative Hankel coefficient for Zhu’s Jacobi–Stirling polynomials",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/pdf/2202.03793#page=24",
+      "scope": "The coefficient of a² b⁰ x⁴ in the determinant from rows and columns zero, one and two is −4, so the full coefficientwise Hankel conjecture fails.",
+      "difficulty": "advanced",
+      "mission": "zhu-jacobi-stirling",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/zhu-jacobi-stirling/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/zhu-jacobi-stirling/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/ZhuJacobiStirling.lean",
+      "catalogue": [
+        "zhu-jacobi-stirling"
       ]
     }
   ]

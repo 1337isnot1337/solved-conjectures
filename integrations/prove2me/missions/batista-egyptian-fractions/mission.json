@@ -1,0 +1,43 @@
+{
+  "name": "Batista’s congruence for three Egyptian fractions of numerator five",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeBatistaEgyptian.batista_congruence",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeBatistaEgyptian",
+      "title": "Batista’s congruence for three Egyptian fractions of numerator five — definitions",
+      "file": "Definitions/Def_Prove2MeBatistaEgyptian.lean",
+      "natural_language_statement": "Solutions are ordered triples of positive denominators in strictly increasing order, with the exact equality over the rationals. Lexicographic comparison uses the first unequal denominator.",
+      "source": "David Batista, conjecture recorded in OEIS A398581, https://oeis.org/A398581",
+      "tags": [
+        "egyptian-fractions",
+        "diophantine-equations",
+        "greedy-algorithm"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "7753d1fd9887307f03fda992e0ac3a8591f921eebbfa2468d2b93325c826463c"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeBatistaEgyptian.batista_congruence",
+      "title": "Lexicographic optimum uniquely maximizes the final denominator",
+      "file": "missions/batista-egyptian-fractions/goal.lean",
+      "natural_language_statement": "For every positive k not congruent to one modulo five for which a strictly increasing positive denominator triple exists, the lexicographically first such triple has a strictly greater third denominator than each different solution. [Original source](https://oeis.org/A398581) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/batista-egyptian-fractions/PROOF.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/EgyptianTheorem.lean)",
+      "source": "David Batista, conjecture recorded in OEIS A398581, https://oeis.org/A398581",
+      "tags": [
+        "egyptian-fractions",
+        "diophantine-equations",
+        "greedy-algorithm"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "baca77c7539d3429f542eec5f691b347845220ad515fbbbebd6b1c45ab4d9896"
+    }
+  ]
+}

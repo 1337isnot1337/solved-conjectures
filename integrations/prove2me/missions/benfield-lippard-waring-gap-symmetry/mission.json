@@ -1,0 +1,43 @@
+{
+  "name": "Stable Waring gaps violate both Benfield–Lippard symmetry claims",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeWaringGapSymmetry.both_counterexamples",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeWaringGapSymmetry",
+      "title": "Stable Waring gaps violate both Benfield–Lippard symmetry claims — definitions",
+      "file": "Definitions/Def_Prove2MeWaringGapSymmetry.lean",
+      "natural_language_statement": "Representation uses exactly j positive integer bases whose e-th powers sum to j+n. One common cutoff in j fixes the whole list of positive unrepresentable offsets.",
+      "source": "Benfield and Lippard, Integers That Are Not the Sum of Positive Powers, Conjectures 10.1 and 10.2, https://arxiv.org/html/2404.08193v2#S10.Thmtheorem1",
+      "tags": [
+        "waring-problem",
+        "numerical-semigroups",
+        "frobenius-number"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "76391202efc3c2ec5d091b80c1018f40383e9cb1a7667a9e4d27fce620ff8c94"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeWaringGapSymmetry.both_counterexamples",
+      "title": "Uniform stable gap sets at exponents 64 and 128",
+      "file": "missions/benfield-lippard-waring-gap-symmetry/goal.lean",
+      "natural_language_statement": "For either exponent 64 or 128, the complete stable positive-gap set is a duplicate-free finite list B with largest element F. It contains two reflected positive gaps t and F−t with t<F, and F+1 is strictly smaller than twice the number of gaps. [Original source](https://arxiv.org/html/2404.08193v2#S10.Thmtheorem1) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/benfield-lippard-waring-gap-symmetry/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/benfield-lippard-waring-gap-symmetry/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/WaringGapSymmetryUniform.lean)",
+      "source": "Benfield and Lippard, Integers That Are Not the Sum of Positive Powers, Conjectures 10.1 and 10.2, https://arxiv.org/html/2404.08193v2#S10.Thmtheorem1",
+      "tags": [
+        "waring-problem",
+        "numerical-semigroups",
+        "frobenius-number"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "4a574b817d50c1a59b5abc69447ec275be63e584b1be444f4c43fca2ea859a52"
+    }
+  ]
+}

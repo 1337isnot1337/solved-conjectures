@@ -1,0 +1,5 @@
+At exponents 64 and 128, all the fixed-length exception sets agree after a common cutoff in the length. Their stable maximum and cardinality violate the proposed equality, and their reflected pair violates the proposed reflection symmetry.
+
+Brennan Benfield and Oliver Lippard posed the conjectures. The Solved Conjectures proof gives the two counterexamples. Its Lean proof uses the trureturing formalization of the large-offset representation theorem, credited in the paper to Zenkin.
+
+[Original source](https://arxiv.org/html/2404.08193v2#S10.Thmtheorem1) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/benfield-lippard-waring-gap-symmetry/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/benfield-lippard-waring-gap-symmetry/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/WaringGapSymmetryUniform.lean)

@@ -1,0 +1,59 @@
+{
+  "name": "A negative Hankel coefficient for Zhu’s Jacobi–Stirling polynomials",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeZhuJacobiStirling.negative_coefficient",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeZhuJacobiStirling",
+      "title": "A negative Hankel coefficient for Zhu’s Jacobi–Stirling polynomials — definitions",
+      "file": "Definitions/Def_Prove2MeZhuJacobiStirling.lean",
+      "natural_language_statement": "The recurrence has row zero equal to one in column zero and zero elsewhere. Each positive-row entry equals the previous row’s preceding entry plus the staying entry with weight ak²+bk. The row polynomial is the ordinary unweighted generating polynomial. Each selected minor uses the sum of its two indices. The property asks for every coefficient of every minor with increasing row and column indices to be nonnegative.",
+      "source": "Bao-Xuan Zhu, Coefficientwise Hankel-total positivity, §5.2 immediately after (5.10), DOI 10.1016/j.aim.2024.109695, https://arxiv.org/pdf/2202.03793#page=24",
+      "tags": [
+        "positivity",
+        "hankel-determinants",
+        "jacobi-stirling"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "7bc55e53055b3bcf9e9ca27a1f399232dbf9479f3dafebe39c36899d52f21cf9"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeZhuJacobiStirling.negative_coefficient",
+      "title": "A negative coefficient in the first three-by-three minor",
+      "file": "missions/zhu-jacobi-stirling/goal.lean",
+      "natural_language_statement": "The coefficient of a² b⁰ x⁴ in the determinant from rows and columns zero, one and two is −4, so the full coefficientwise Hankel conjecture fails. [Original source](https://arxiv.org/pdf/2202.03793#page=24) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/zhu-jacobi-stirling/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/zhu-jacobi-stirling/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/ZhuJacobiStirling.lean)",
+      "source": "Bao-Xuan Zhu, Coefficientwise Hankel-total positivity, §5.2 immediately after (5.10), DOI 10.1016/j.aim.2024.109695, https://arxiv.org/pdf/2202.03793#page=24",
+      "tags": [
+        "positivity",
+        "hankel-determinants",
+        "jacobi-stirling"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "f570827f5538b1ff8b303631536d9b6f9bc2d3f06ffa6de85172a2e155f4f1e4"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeZhuJacobiStirling.determinant_formula",
+      "title": "The exact determinant over any commutative ring",
+      "file": "missions/zhu-jacobi-stirling/determinant-formula.lean",
+      "natural_language_statement": "For all a,b,x in a commutative ring, the first three-by-three Hankel minor is 2x³[(a+b)(2a+b)(3a+b)−2a²x]. [Original source](https://arxiv.org/pdf/2202.03793#page=24) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/zhu-jacobi-stirling/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/zhu-jacobi-stirling/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/ZhuJacobiStirling.lean)",
+      "source": "Bao-Xuan Zhu, Coefficientwise Hankel-total positivity, §5.2 immediately after (5.10), DOI 10.1016/j.aim.2024.109695, https://arxiv.org/pdf/2202.03793#page=24",
+      "tags": [
+        "positivity",
+        "hankel-determinants",
+        "jacobi-stirling"
+      ],
+      "readback": "determinant-formula-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "2acc4a85b4d1f7f28f7082a49ef366425a4254be0dccce1bf22075fd237008b9"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+For every natural number n and finite subset D of the natural numbers, the distance graph has vertices indexed by the natural numbers less than n. Vertices i and j are adjacent exactly when they are distinct and the absolute difference |i − j| is in D. A zero in D produces no edge, and at n = 0 the graph has no vertices.
+
+For every pair of natural numbers n,k, the spectrum is the set of natural numbers r for which there exists a finite set D of exactly k integers from 1 through n − 1 such that the simple graph on the natural numbers less than n, joining distinct i,j exactly when |i − j| ∈ D, has chromatic number equal to the finite value r in the extended natural numbers. At n = 0 the permitted distance set is empty, so the spectrum is {0} for k = 0 and empty for k > 0.
