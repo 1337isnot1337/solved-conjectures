@@ -34,6 +34,8 @@ The full conjecture remains open. [The first checkpoint](coaxial-circles.md) pro
 
 [The cross-orbit argument](two-form-cross-sign-orbits.md) rules out a linear joint palette when linearly many two-coordinate sign orbits have at least three of their four vertices present, provided one sign change is along the middle eigenaxis.
 
+[The outer-eigenaxis argument](two-form-outer-sign-orbits.md) proves the same bound for the remaining two-coordinate sign subgroup, using a distinct-distance estimate for the indefinite planar form on the associated algebraic curves.
+
 [The composition argument](two-form-sign-compositions.md) places the macroscopic signs in a subgroup, leaving at least four intermediate types. A power-saving bound on compatible parameters forces their common-domain triangle counts to concentrate above the nominal $n^{1/3}$ overlap scale.
 
 [The quadric overlap argument](two-form-quadric-overlaps.md) gives the $n/2-O(n/(\log n)^2)$ bound on elliptic paraboloids and single sheets of elliptic two-sheeted hyperboloids when lengths preserve a second quadratic form with distinct eigenvalues. On ellipsoids it bounds the loss from antipodal pairs around the center.
