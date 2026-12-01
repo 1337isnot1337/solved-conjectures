@@ -135,3 +135,35 @@ For any fixed $u>0$, the number of offsets in $[0,H+1]$ carrying a witness prime
 Given $`\beta>\max\{2d,\vartheta+d\}`$, choose constants $d<a<b<\beta-d$ with $2a<\beta$. Choose $\lambda=b-a+d-\epsilon>d$ for sufficiently small $\epsilon>0$ and $0<u<b-a$. A witness prime above $X^\lambda$ at any offset contributes $O(LX^{-d-\delta})$ starts for some $\delta>0$ by the local square-divisor bound. In a remaining certificate with product exceeding $X^a$, write $S$ for the sum of the base-$`X`$ logarithms of witnesses at most $X^u$. These are $(d+o(1))\log X/\log\log X$ distinct primes by the previous paragraph, so their product is at least the factorial of their number. It follows that $S\ge d-o(1)$.
 
 If $S\ge a$, adding those small logarithms until first reaching $a$ gives a subproduct with logarithm in $[a,b]$. If $S<a$, begin with the other logarithms and stop when their sum first reaches $a-S$. The sum is at most $a-S+\lambda\le b-\epsilon+o(1)$. If it is below $a$, add just enough small logarithms to reach $a$, overshooting by at most $u$. Again the subproduct has logarithm in $[a,b]$. The weighted CRT count of all such subproducts is $X^{o(1)}(LX^{-a+a\eta}+X^{b+b\eta})$ for any fixed $\eta>0$, which has a power saving relative to the main density for small enough $\eta$. This argument also covers an augmented endpoint certificate. We can therefore use the retained least assignments with cutoff $X^a$ and run the same relative count, proving the conditional extension. The sharp maximum-gap bound concerns the larger threshold $d=1$ and remains open.
+
+## Second-order boundary for the unconditional lower bound
+
+Let $\ell=\log\log X$ and suppose that $H$ is an integer with
+
+```math
+H=\frac{1}{2\alpha}\frac{\log X}{\ell}
+\left(1+\frac{\tau}{\ell}+o(\ell^{-1})\right)
+```
+
+for a fixed real $\tau$. If $\tau<\log\pi$, then every interval of length $X$ in the positive integers contains at least $(1-o(1))X\Delta_H$ starts of runs of length $H$ without squarefree integers. If $\tau>\log\pi$, the fraction of the model density carried by least assignments with modulus at most $X$ tends to zero. Both statements use the location of the typical modulus to second order.
+
+First sharpen the phase estimate to $m=\alpha H+o(H/\log H)$ uniformly. Sieving by primes up to $z=(\log H)/8$ has period $H^{1/4+o(1)}$. The other primes up to $W$ remove at most $H\sum_{p>z}p^{-2}+W=O(H/(\log H\log\log H)+W)$ positions, and the omitted Euler product tail costs at most the same order. This gives the stated error in $m$.
+
+For a fixed phase, the unrestricted weight of a witness set $A$ of size $m$ is proportional to $\prod_{p\in A}p^{-2}$. It is the law of independent Bernoulli variables $Z_p$ for $p>W$, with means $b_p=(1+(p/y)^2)^{-1}$, conditioned on $\sum_p Z_p=m$. Here $y$ is the unique positive parameter making $\sum_p b_p=m$. [Jiang's Lemma 2.4](https://arxiv.org/html/2609.09221v4#S2) gives conditioning probability at least a constant times $m^{-1/2}$. The prime number theorem gives $y=(2/\pi+o(1))m\log m$ and, with $g_p=\log(p/y)$,
+
+```math
+\sum_{p>W}b_p g_p=o(m),\qquad
+\sum_{p>W}b_p g_p^2 e^{|g_p|/4}=O(m).
+```
+
+For these estimates, scale the prime sums by $y/\log y$ and use the integrals over $t=p/y$. The count integral is $`\int_0^\infty(1+t^2)^{-1}\,dt=\pi/2`$, and the integral with numerator $\log t$ is zero by $t\mapsto1/t$. The integrands for the count and both moments are integrable. Dyadic intervals and the prime counting upper bound control both tails, using $\log p\ge(\log y)/2$ for $p\ge\sqrt y$. The remaining range $p<\sqrt y$ contributes $O(y^{5/8}\log^2 y)=o(y/\log y)$ even for the second-moment weight. Removing primes at most $W$ changes the count by $o(m)$ and the first moment by $O(W\log y)=o(m)$.
+
+For $|t|\le1/4$, the logarithm of the moment generating function of $\sum_p Z_p g_p$ is at most $t\sum_p b_p g_p+O(t^2m)$, by $\log(1+u)\le u$ and Taylor's bound for $e^{tg_p}$. For each fixed $\epsilon>0$, a sufficiently small fixed $|t|>0$ of either sign gives an exponential bound $\exp(-c_\epsilon m)$ for deviations larger than $\epsilon m$ in absolute value. The conditioning costs only $O(\sqrt m)$, and passing to the exact least-assignment weights costs at most $\exp(O(H^{1/4}))$ in each phase. Consequently, for every fixed $\epsilon>0$, all but an exponentially small fraction of the model density has $|\log\prod_{p\in A}p-m\log y|\le\epsilon m$.
+
+Now $\log y=\ell-\log\pi+o(1)$ and $2m\ell=\log X+2m\tau+o(m)$, uniformly over phases. The small-prime modulus contributes $o(m)$ to the logarithm. For any fixed tolerance, the model density thus concentrates exponentially around
+
+```math
+\log M_\sigma=\log X+2m(\tau-\log\pi)+o(m)
+```
+
+in the sense that a deviation larger than that tolerance times $m$ has exponentially small relative weight. For $\tau>\log\pi$ this gives the assertion about oversized moduli. For $\tau<\log\pi$, retain only assignments with $M_\sigma\le X\exp(-\delta H)$ for a suitable fixed $\delta>0$. The earlier large-prime weight bound also allows us to keep all assigned primes at most $Y=\exp(H^{1/3})$ while losing a relative $o(1)$. The Bonferroni expansion adds $O(H^{2/3})=o(H)$ to the log modulus, so the rounding error still has an exponential saving in $H$ and the rest of the count is unchanged. This gives the unconditional lower bound for interior runs. Exact maximal gaps at this boundary would require an additional estimate for the endpoint conditions.
