@@ -90,3 +90,37 @@ In particular, choose $`0<\delta<\alpha/20`$ and let $`H(u)=\lfloor\alpha/(5u)\r
 ```
 
 On bands bounded away from zero, excluding shift valuations at least two costs $`o(X)`$, using the sum of $`O_k(X/q^2+1)`$ over primes up to $`\sqrt{2X+k}`$. The unconditional [small-prime tail estimate](prime-exponents.md), divided by $`\rho(1/\alpha)>0`$, allows the lower endpoint to tend to zero. This calculation includes the smooth shift among the sites at which we count obstructions. An estimate of this kind on an event with several jointly smooth shifts would address the remaining conditioning in the [first-moment criterion](phase-coupling.md#a-first-moment-condition-for-positive-probability).
+
+## A larger range for a single marked prime
+
+When $`r=1`$, write $`(a,b]`$ for the exponent window and $`H`$ for the largest level. The same limiting integral holds under either of these conditions.
+
+- The mark is at the smooth shift, $`(H-1)b<\alpha`$, and $`Hb<1`$.
+- The mark is at another shift, $`H\geq3`$, and $`(H+2)b<\alpha`$.
+
+At an unanchored second-level mark alone, the [square-modulus result](smooth-anchor-phases.md) already covers $`b<2\alpha/9`$. We prove the enlarged range using the prime exponential-sum estimate, so we need no exceptional moduli in the new range.
+
+Put $`e(t)=e^{2\pi i t}`$. For a nonzero integral character $`\boldsymbol c`$ in the phases at $`q`$, let $`h_*`$ be its highest nonzero level. On factorizations $`n+j_0=mp`$ as above, the character is a constant of modulus one times $`e(\xi p)`$, where
+
+```math
+\xi=m\sum_{h=2}^H\frac{c_h}{q^h}.
+```
+
+The numerator of the inner sum when written over $`q^{h_*}`$ is congruent to $`c_{h_*}`$ modulo $`q`$, which is nonzero for large $`X`$. At the smooth shift we have $`q\mid m`$ and may discard $`q^2\mid m`$ as before. The reduced denominator of $`\xi`$ is then $`d=q^{h_*-1}`$. At another shift, $`q\nmid m`$ and we must restrict $`p`$ to one nonzero residue class mod $`q`$. The additive-character expansion of that congruence expresses the sum as an average of $`q`$ prime exponential sums with phases $`\xi+v/q`$. All of those phases have reduced denominator $`d=q^{h_*}`$.
+
+For a reduced rational $`\xi'`$ of denominator $`d`$, Vaughan's estimate for the exponential sum with von Mangoldt weights is
+
+```math
+\left|\sum_{t\leq L}\Lambda(t)e(\xi't)\right|
+\ll\big(Ld^{-1/2}+L^{4/5}+(Ld)^{1/2}\big)(\log(2L))^4.
+```
+
+We use the exact-rational case, as in [Koukoulopoulos, Theorem 23.8](https://dms.umontreal.ca/~koukoulo/documents/publications/primes.pdf). Removing prime powers and partially summing on the interval for $`p`$ gives the corresponding bound for the sum over primes with $`L`$ replaced by the upper endpoint $`U\geq X^\alpha`$, and some fixed logarithmic power. Throughout that interval the prime powers that are removed have total von Mangoldt weight $`O(U^{1/2}(\log U)^2)`$.
+
+At the anchor $`d\geq q`$ and $`d\leq X^{(H-1)b}`$, so each of the three terms saves a fixed power of $`X`$ relative to $`U`$. Summing over $`m`$ divisible by $`q`$ and over the bounded number of $`S`$ per $`m`$ costs at most $`O(X\log X/q)`$ before the saving, and summing over $`q`$ still gives $`o(X)`$.
+
+At another shift and for $`h_*\geq3`$, compare the terms to $`U/q`$. Their ratios, omitting logarithms, are bounded by $`q^{1-h_*/2}`$, $`qU^{-1/5}`$, and $`(q^{h_*+2}/U)^{1/2}`$. All save a fixed power by the inequalities for $`a,b,\alpha,H`$. The bound survives the additive-character average. Summing over all $`m,S`$ and then $`q`$ gives $`o(X)`$ again. At the nonanchor mark, the Fourier modes with $`h_*=2`$ are already handled by the second-level result, since $`b<\alpha/5`$. The zero mode at the nonanchor mark follows from that result as well. The zero mode at the anchor counts smooth cofactors with a specified factor $`q`$ and gives the same Dickman weight as above.
+
+Finally the terms with no selected large prime are covered by the unconditional phase law since $`Hb<1`$. Inclusion-exclusion and approximation of rectangles by trigonometric polynomials complete the enlargement.
+
+In the relative first-moment bound, one can now use $`H(u)=\lfloor\alpha/u\rfloor-3`$ for $`0<\delta<\alpha/6`$. This is at least three and yields the strict margin $`(H(u)+2)u<\alpha`$. With $`\alpha`$ fixed, the contribution of primes up to $`X^\delta`$ to that bound is $`O_\alpha(k(\delta/\alpha)2^{-\alpha/\delta})`$. Indeed $`2^{1-H(u)}\leq32\,2^{-\alpha/u}`$, the Dickman ratio is bounded on this range, and substituting $`t=\alpha/u`$ gives a tail integral of $`2^{-t}/t`$.
