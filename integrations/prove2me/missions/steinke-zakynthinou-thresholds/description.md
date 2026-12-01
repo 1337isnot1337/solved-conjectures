@@ -1,0 +1,5 @@
+A single proper randomized threshold learner for each sample size has bounded original conditional mutual information for every independent identically distributed observation law and pointwise optimal-scale expected empirical excess.
+
+Thomas Steinke and Lydia Zakynthinou posed the proper agnostic threshold problem. The Solved Conjectures proof and Lean formalization give explicit constants. The linked Lean review verifies the literal information and loss interfaces.
+
+[Original source](https://proceedings.mlr.press/v125/steinke20b/steinke20b.pdf) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steinke-zakynthinou-thresholds/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steinke-zakynthinou-thresholds/LEAN_REVIEW.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/SteinkeZakynthinou.lean)

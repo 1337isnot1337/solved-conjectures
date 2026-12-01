@@ -16,6 +16,20 @@
       ]
     },
     {
+      "id": "barrett-evans-hall-kempton-dandelion",
+      "title": "Barrett–Evans–Hall–Kempton’s dandelion connectivity minimum",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/2201.04225",
+      "scope": "At every order n≥4 and for every simple graph G with both G and its complement connected, the sum of second-smallest combinatorial Laplacian eigenvalues is at least the sum for the n-vertex dandelion and its complement. Equality holds exactly when G or its complement is a generalized dandelion.",
+      "difficulty": "advanced",
+      "mission": "barrett-evans-hall-kempton-dandelion",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/barrett-evans-hall-kempton-dandelion/CONNECTED-EXTENSION.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/barrett-evans-hall-kempton-dandelion/CONNECTED-REVIEW.md",
+      "catalogue": [
+        "barrett-evans-hall-kempton-dandelion"
+      ]
+    },
+    {
       "id": "betermin-fcc-bcc-cold-spots",
       "title": "Bétermin checkerboard Gaussian cold spots are exactly deep holes",
       "status": "written_unformalized",
@@ -128,6 +142,34 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/lean/Conjectures/CardonZeroSector.lean",
       "catalogue": [
         "cardon-zero-sector"
+      ]
+    },
+    {
+      "id": "chen-parity-free-exact-one-marker",
+      "title": "Chen’s half-integral packing and covering theorem for prescribed vertex pairs",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/2609.26158#page=14",
+      "scope": "For every positive integer t there is a bound f(t). For every finite simple graph and every matching of prescribed pairs, either t different pairs admit simultaneous simple paths with no vertex on more than two paths, or at most f(t) vertices meet every simple path joining a prescribed pair. The transversal may include terminals.",
+      "difficulty": "advanced",
+      "mission": "chen-parity-free-exact-one-marker",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/chen-parity-free-exact-one-marker/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/chen-parity-free-exact-one-marker/REVIEW.md",
+      "catalogue": [
+        "chen-parity-free-exact-one-marker"
+      ]
+    },
+    {
+      "id": "chen-prescribed-parity-exact-one-marker",
+      "title": "Chen’s half-integral packing and covering theorem for individual path parities",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/2609.26158#page=14",
+      "scope": "For every positive t there is a bound f(t). For every finite simple graph with a matching of demands and a specified parity for each demand, either t different pairs have simultaneous simple paths with their prescribed parities and vertex congestion at most two, or at most f(t) vertices meet every eligible path, with terminals allowed.",
+      "difficulty": "advanced",
+      "mission": "chen-prescribed-parity-exact-one-marker",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/chen-prescribed-parity-exact-one-marker/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/chen-prescribed-parity-exact-one-marker/REVIEW.md",
+      "catalogue": [
+        "chen-prescribed-parity-exact-one-marker"
       ]
     },
     {
@@ -741,6 +783,21 @@
       ]
     },
     {
+      "id": "steinke-zakynthinou-thresholds",
+      "title": "Steinke–Zakynthinou’s proper agnostic threshold learner",
+      "status": "lean_complete",
+      "source": "https://proceedings.mlr.press/v125/steinke20b/steinke20b.pdf",
+      "scope": "For every sample size n≥1 there is a Borel Markov kernel returning a real threshold. For every labeled observation law D, the original paired-supersample conditional mutual information of its output is at most 300 nats. For every individual labeled sample its expected empirical loss is at most the comparator infimum over all real thresholds and the constant-zero rule, plus 512/√n.",
+      "difficulty": "advanced",
+      "mission": "steinke-zakynthinou-thresholds",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steinke-zakynthinou-thresholds/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steinke-zakynthinou-thresholds/LEAN_REVIEW.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/SteinkeZakynthinou.lean",
+      "catalogue": [
+        "steinke-zakynthinou-thresholds"
+      ]
+    },
+    {
       "id": "strictly-convex-polychromatic-coloring",
       "title": "Frankl–Gehér–Sagdeev–Tóth countable coloring in a strictly convex norm",
       "status": "written_unformalized",
@@ -752,6 +809,21 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/frankl-geher-sagdeev-toth-strict-convexity/AUDIT.md",
       "catalogue": [
         "frankl-geher-sagdeev-toth-strict-convexity"
+      ]
+    },
+    {
+      "id": "ulas-disjoint-square-blocks",
+      "title": "Ulas’s products of disjoint consecutive blocks that are squares",
+      "status": "lean_complete",
+      "source": "https://www.e-periodica.ch/view/ens-001/2005/51/417",
+      "scope": "For each natural ℓ≥2 there is a threshold R such that every natural r≥R admits infinitely many distinct collections of exactly r disjoint intervals of positive integers, each of length ℓ, with square product.",
+      "difficulty": "intermediate",
+      "mission": "ulas-disjoint-square-blocks",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/ulas-disjoint-square-blocks/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/ulas-disjoint-square-blocks/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/UlasDisjointSquareBlocks.lean",
+      "catalogue": [
+        "ulas-disjoint-square-blocks"
       ]
     },
     {
@@ -784,6 +856,21 @@
       ]
     },
     {
+      "id": "xu-zhou-laplacian-diameter",
+      "title": "Xu–Zhou’s full Laplacian spectral count by graph diameter",
+      "status": "lean_complete",
+      "source": "https://journals.uwyo.edu/index.php/ela/article/download/8757/6821",
+      "scope": "For a connected simple graph G of order n and diameter d, let 0≤c≤d−2 and max(2,c)≤d≤n−2−c. The number of Laplacian eigenvalues in [n−d+2−c,n], counted with multiplicity, is at most n−d+c.",
+      "difficulty": "intermediate",
+      "mission": "xu-zhou-laplacian-diameter",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/xu-zhou-laplacian-diameter/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/xu-zhou-laplacian-diameter/PRIORITY.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/XuZhouDiameter.lean",
+      "catalogue": [
+        "xu-zhou-laplacian-diameter"
+      ]
+    },
+    {
       "id": "zeng-unscaled-interlacing",
       "title": "Zeng’s strict interlacing for the unscaled row polynomials",
       "status": "written_unformalized",
@@ -795,6 +882,20 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/zeng-unscaled-interlacing/README.md",
       "catalogue": [
         "zeng-unscaled-interlacing"
+      ]
+    },
+    {
+      "id": "zhang-uncountable-triple-rainbow",
+      "title": "Zhang’s two-bounded coloring of uncountable triples with no uncountable rainbow",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/1809.00649#page=15",
+      "scope": "There is a coloring of triples of the first uncountable ordinal by that ordinal with each fiber of size at most two. Given u<v and an uncountable set X above v, there are a<b in X for which the triples (u,a,b) and (v,a,b) get the same color.",
+      "difficulty": "advanced",
+      "mission": "zhang-uncountable-triple-rainbow",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/zhang-uncountable-triple-rainbow/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/zhang-uncountable-triple-rainbow/REVIEW.md",
+      "catalogue": [
+        "zhang-uncountable-triple-rainbow"
       ]
     }
   ]

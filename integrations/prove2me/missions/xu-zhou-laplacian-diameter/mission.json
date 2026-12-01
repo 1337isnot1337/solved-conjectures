@@ -1,0 +1,43 @@
+{
+  "name": "Xu–Zhou’s full Laplacian spectral count by graph diameter",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeLaplacianDiameter.spectral_count",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeLaplacianDiameter",
+      "title": "Xu–Zhou’s full Laplacian spectral count by graph diameter — definitions",
+      "file": "Definitions/Def_Prove2MeLaplacianDiameter.lean",
+      "natural_language_statement": "The combinatorial Laplacian is the degree diagonal minus the adjacency matrix. The count includes each eigenvalue according to its multiplicity, including interval endpoints.",
+      "source": "Leyou Xu and Bo Zhou, Diameter vs. Laplacian Eigenvalue Distribution, Conjecture 1.1, p. 775, https://journals.uwyo.edu/index.php/ela/article/download/8757/6821",
+      "tags": [
+        "spectral-graph-theory",
+        "laplacian",
+        "diameter"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "8bd114c13a37e3f81c4471d642a48a069a3f5ac4ce3546c294724f3a18ac72d7"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeLaplacianDiameter.spectral_count",
+      "title": "All admissible orders, diameters, and parameters",
+      "file": "missions/xu-zhou-laplacian-diameter/goal.lean",
+      "natural_language_statement": "For a connected simple graph G of order n and diameter d, let 0≤c≤d−2 and max(2,c)≤d≤n−2−c. The number of Laplacian eigenvalues in [n−d+2−c,n], counted with multiplicity, is at most n−d+c. [Original source](https://journals.uwyo.edu/index.php/ela/article/download/8757/6821) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/xu-zhou-laplacian-diameter/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/xu-zhou-laplacian-diameter/PRIORITY.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/XuZhouDiameter.lean)",
+      "source": "Leyou Xu and Bo Zhou, Diameter vs. Laplacian Eigenvalue Distribution, Conjecture 1.1, p. 775, https://journals.uwyo.edu/index.php/ela/article/download/8757/6821",
+      "tags": [
+        "spectral-graph-theory",
+        "laplacian",
+        "diameter"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "c13a3fc904455861da30ffa1c95fcb2c6c19f5138fe5a6521baea72932210d14"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Barrett–Evans–Hall–Kempton’s dandelion connectivity minimum",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeDandelionConnectivity.sharp_connectivity_sum",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeDandelionConnectivity",
+      "title": "Barrett–Evans–Hall–Kempton’s dandelion connectivity minimum — definitions",
+      "file": "Definitions/Def_Prove2MeDandelionConnectivity.lean",
+      "natural_language_statement": "The hub is adjacent to every vertex other than itself and the stem tip. The intermediate stem vertex has degree two. The ordinary vertices have no internal edges in the canonical dandelion. Any edges among them are permitted in the generalized equality class.",
+      "source": "Barrett, Evans, Hall and Kempton, arXiv:2201.04225, Conjecture 2 and Lemma 4.2, https://arxiv.org/pdf/2201.04225",
+      "tags": [
+        "spectral-graph-theory",
+        "graph-complements",
+        "equality-cases"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "861969f80c69e5b439c01b5802a14a50d4b7fc5b223c4c5616c80d54b1571eef"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeDandelionConnectivity.sharp_connectivity_sum",
+      "title": "Dandelion minimum among connected complementary pairs",
+      "file": "missions/barrett-evans-hall-kempton-dandelion/goal.lean",
+      "natural_language_statement": "At every order n≥4 and for every simple graph G with both G and its complement connected, the sum of second-smallest combinatorial Laplacian eigenvalues is at least the sum for the n-vertex dandelion and its complement. Equality holds exactly when G or its complement is a generalized dandelion. [Original source](https://arxiv.org/pdf/2201.04225) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/barrett-evans-hall-kempton-dandelion/CONNECTED-EXTENSION.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/barrett-evans-hall-kempton-dandelion/CONNECTED-REVIEW.md)",
+      "source": "Barrett, Evans, Hall and Kempton, arXiv:2201.04225, Conjecture 2 and Lemma 4.2, https://arxiv.org/pdf/2201.04225",
+      "tags": [
+        "spectral-graph-theory",
+        "graph-complements",
+        "equality-cases"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "9a124dcecec4d306325b704f87fcb8aed98f0f34cf545331a96444bc028a9af0"
+    }
+  ]
+}

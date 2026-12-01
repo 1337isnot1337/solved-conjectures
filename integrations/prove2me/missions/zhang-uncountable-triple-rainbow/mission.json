@@ -1,0 +1,43 @@
+{
+  "name": "Zhang’s two-bounded coloring of uncountable triples with no uncountable rainbow",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "set-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeUncountableTripleRainbow.prescribed_pair_collision",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeUncountableTripleRainbow",
+      "title": "Zhang’s two-bounded coloring of uncountable triples with no uncountable rainbow — definitions",
+      "file": "Definitions/Def_Prove2MeUncountableTripleRainbow.lean",
+      "natural_language_statement": "The first uncountable ordinal consists of all smaller ordinals under their usual order. Each unordered triple is represented by its strictly increasing enumeration.",
+      "source": "Jing Zhang, Some remarks on uncountable rainbow Ramsey theory, Question 5.5, https://arxiv.org/pdf/1809.00649#page=15",
+      "tags": [
+        "infinite-combinatorics",
+        "ramsey-theory",
+        "ordinal-colorings"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "0fb248b47a4fc459f32bb93f9c57214201499043b303b839a5740b638edcf237"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeUncountableTripleRainbow.prescribed_pair_collision",
+      "title": "Uncountable triple coloring with collisions for every prescribed pair",
+      "file": "missions/zhang-uncountable-triple-rainbow/goal.lean",
+      "natural_language_statement": "There is a coloring of triples of the first uncountable ordinal by that ordinal with each fiber of size at most two. Given u<v and an uncountable set X above v, there are a<b in X for which the triples (u,a,b) and (v,a,b) get the same color. [Original source](https://arxiv.org/pdf/1809.00649#page=15) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/zhang-uncountable-triple-rainbow/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/zhang-uncountable-triple-rainbow/REVIEW.md)",
+      "source": "Jing Zhang, Some remarks on uncountable rainbow Ramsey theory, Question 5.5, https://arxiv.org/pdf/1809.00649#page=15",
+      "tags": [
+        "infinite-combinatorics",
+        "ramsey-theory",
+        "ordinal-colorings"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "71ee0504356224d593a1e34f00ae86ed6e0dcb44f8bbe47afd50beb5745f8527"
+    }
+  ]
+}

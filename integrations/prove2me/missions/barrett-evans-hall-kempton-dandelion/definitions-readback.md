@@ -1,0 +1,15 @@
+**Adjacency matrix.** For every natural number n and every simple graph G on the labels V = {i ∈ ℕ ∣ i < n}, the matrix with rows and columns indexed by V has real entry 1 at (i,j) when i and j are adjacent and real entry 0 otherwise. The diagonal is zero, and at n = 0 the matrix is empty.
+
+**Degree.** For every natural number n, every simple graph on V = {i ∈ ℕ ∣ i < n}, and every label i ∈ V, sum over all j ∈ V the real indicator that i and j are adjacent. This gives the number of neighbors of i as a real number and gives zero at an isolated vertex. At n = 0 there is no label i to evaluate.
+
+**Laplacian.** For every natural number n and every simple graph G on V = {i ∈ ℕ ∣ i < n}, its real Laplacian is the diagonal matrix of neighbor counts minus the matrix of adjacency indicators, with rows and columns indexed by V. Its diagonal entries are degrees, and an off-diagonal entry is −1 at an adjacent pair and 0 at a nonadjacent pair. At n = 0 the matrix is empty.
+
+**Hermitian property.** For every natural number n and every simple graph on V = {i ∈ ℕ ∣ i < n}, the real matrix with each degree on the diagonal and with off-diagonal entries −1 for adjacent vertices and 0 otherwise equals its conjugate transpose. In the real case this is symmetry. At n = 0 it holds for the empty matrix.
+
+**Algebraic connectivity.** For every natural number n ≥ 2 and every simple graph G on V = {i ∈ ℕ ∣ i < n}, form the real symmetric matrix with each vertex degree on the diagonal and each off-diagonal entry −1 for adjacency and 0 otherwise. List its real eigenvalues with multiplicity in nonincreasing order, starting at index zero. The defined real value is the entry at index n − 2, the second-smallest eigenvalue with multiplicity. When n = 2 this is the entry at index zero.
+
+**Connectivity sum.** For every natural number n ≥ 2 and every simple graph G on V = {i ∈ ℕ ∣ i < n}, take G and the simple complement of G, whose edges are the pairs of distinct vertices that are nonadjacent in G. For each of the two graphs, form the real symmetric matrix with degrees on the diagonal and off-diagonal entries −1 for adjacent pairs and 0 otherwise. For each matrix take the eigenvalue at index n − 2 in the zero-based nonincreasing eigenvalue list with multiplicity. The connectivity sum is the sum of these two real eigenvalues.
+
+**Dandelion graph.** For every natural number n, this is a simple graph on V = {i ∈ ℕ ∣ i < n}. Two labels i and j are adjacent exactly when they are distinct and either one is 2 and the other differs from 0, or the pair is 0 and 1. The graph has no edges for n ≤ 1, has just the edge between 0 and 1 at n = 2, and has the two edges between 0 and 1 and between 1 and 2 at n = 3.
+
+**Generalized dandelion.** For every natural number n and simple graph G on V = {i ∈ ℕ ∣ i < n}, this property holds exactly when there exist three pairwise distinct labels ℓ, w and h in V such that the neighbor set of ℓ is {w}, the neighbor set of w is {ℓ,h}, and the neighbor set of h is V ∖ {h,ℓ}. These are equivalences for adjacency to each of the three labels, tested against every label in V. At n < 3 the required labels do not exist.
