@@ -55,10 +55,12 @@ Use now the integer-valued normalization on $M$. The unit $\beta/Y_a$ differs fr
 
 ## A consequence for units when the triple contains exactly two factors of three
 
-Let $S$ contain the primes of $H_D$ above two and the primes $p\ge5$ dividing the triple. Here take exactly these primes, or any subset of them. When $e=2$, every $S$-unit $v$ satisfies
+Let $S$ consist of any subset of the primes of $H_D$ above two or above primes $p\ge5$ dividing the triple. When $e=2$, every $S$-unit $v$ satisfies
 
 ```math
 v^2\equiv1\pmod{\mathfrak p_3^2},
 ```
 
 where $\mathfrak p_3$ is the unique prime of $H_D$ over three. Indeed its residue field is $\mathbb F_3$, since it has absolute ramification index eight. The local cubic character is nontrivial on $(1+\mathfrak p_3)/(1+\mathfrak p_3^2)$ of order three, and trivial on $1+\mathfrak p_3^2$. Global reciprocity on the principal idele $v$ gives trivial local character at three: primes of $S$ split completely, at every other finite prime the element is a unit in an unramified extension, and the infinite characters are trivial. As $v^2\equiv1\pmod{\mathfrak p_3}$, faithfulness on the order-three group gives the stated congruence. A single $S$-unit violating it excludes this valuation pattern for the given $D$.
+
+As checks of the conductor computation, PARI's relative discriminant calculation on the displayed cubic gave local discriminant exponents $4,0,12$ at three for $n=8,28,4$, respectively. The norms of the relative discriminants were $81,1,531441$ with no other prime factor. These examples represent triple valuations $2,3,1$.
