@@ -699,6 +699,12 @@ modules=(
   Conjectures.GravgaardLeeUpperLowerLinked
   Conjectures.NemethSeberryShuCongruence
   Conjectures.NemethSeberryShuCounting
+  Conjectures.NemethSeberryShuLogSeparation
+  Conjectures.NemethSeberryShuDeterminant
+  Conjectures.NemethSeberryShuPermanentExpansion
+  Conjectures.NemethSeberryShuQuadratic
+  Conjectures.NemethSeberryShuProfile
+  Conjectures.NemethSeberryShuAsymptoticReduction
   Conjectures.FanTringaliSlices
   Conjectures.FanTringaliProducts
   Conjectures.FanTringaliCoordinates

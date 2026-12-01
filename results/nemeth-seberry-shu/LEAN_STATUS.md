@@ -1,6 +1,6 @@
 # Németh–Seberry–Shu conjecture
 
-**Status: incomplete formalization.** Lean verifies the biased Fourier support construction, the Fourier eigenvectors and Parseval identity, the congruence, and the final counting reduction. The permanent asymptotic and within-row separation remain open in Lean. This entry therefore contributes **zero completed results** to the current formalization campaign.
+**Status: partial Lean formalization.** Lean proves the uniform Fourier profile of the actual Gram determinant for all sufficiently large primes, dense row sums and allowed amplitudes. It also proves an exact Gamma-integral expression for the actual permanent. The uniform error bound between these quantities is still a proof obligation. The quadratic refinement needs that bound with a rate and a sharper Fourier construction.
 
 ## Checked statements
 
@@ -28,26 +28,28 @@ of squared unnormalized Fourier magnitudes is exactly $`p\,|S|`$.
 It identifies the Fourier vectors as eigenvectors of the complexification
 of `binaryCirculant S` with the support Fourier coefficients as eigenvalues.
 
-## Remaining obligation
+## Determinant and permanent
 
-The missing theorem is the following statement, already named by the checked interface:
+- [Determinant](../../lean/Conjectures/NemethSeberryShuDeterminant.lean) proves that the row-normalized circulant is doubly stochastic, bounds the centered entries by $2/p$, and factors the real Gram determinant using the exact centered Fourier eigenvalues.
+- [Logarithmic profile](../../lean/Conjectures/NemethSeberryShuProfile.lean) bounds the determinant profile error by the exceptional squared-modulus error plus the sum of bulk fourth powers. [Asymptotic reduction](../../lean/Conjectures/NemethSeberryShuAsymptoticReduction.lean) applies this estimate to the checked samples to prove `uniform_logDeterminant_profile` unconditionally.
+- [Permanent expansion](../../lean/Conjectures/NemethSeberryShuPermanentExpansion.lean) proves the exact Gamma-integral identity behind Divoux–Wang's estimate by expanding Mathlib's `Matrix.permanent`. The profile module specializes it to the actual centered circulant and the same normalized log permanent used in the counting theorem.
+- `UniformLogPermanentDeterminant` states the remaining uniform error estimate for dense circulants whose centered Fourier eigenvalues have modulus at most one half. Assuming that estimate, `eventually_superlinear_of_permanentDeterminant` proves that $V(p)/p$ tends to infinity along the primes and `no_eventual_linear_bound_of_permanentDeterminant` rules out the conjecture. The remaining estimate uses the rook-polynomial approximation and weighted Gamma-tail bounds in [Divoux–Wang, Section 3](https://arxiv.org/html/2610.23755v1#S3).
 
-**Lean excerpt**
+## Quadratic refinement
 
-```lean
-∀ M : ℕ, ∃ N : ℕ, ∀ q : Nat.Primes, N ≤ q.val →
-  NemethSeberryShu.HasDensePermanentFamilies q M
-```
+The [amplitude grid](../../lean/Conjectures/NemethSeberryShuQuadratic.lean) uses a uniform profile slope of at least $1/4096$. Given a uniform profile error of at most $C/p$, it produces a linearly growing family of distinct permanents at every dense row sum. Counting across those row sums gives `quadratic_lower_bound_of_fourier_and_permanentDeterminant` in the asymptotic reduction.
 
-Here `HasDensePermanentFamilies q M` means that for **every** integer row sum `k` in `[ceil(q/3), floor(2q/3)]`, there are `M` binary supports of cardinality exactly `k` with pairwise distinct permanents. The threshold must be uniform over all these row sums.
-
-The remaining proof in §2 uses the uniform permanent asymptotic of McCullagh in the form stated by Divoux–Wang, Proposition 3.1 and Remark 2.1, and a compactness argument giving a uniform positive separation between the selected amplitudes. The stronger quadratic refinement remains open in Lean.
+The two explicit hypotheses of that endpoint are `QuantitativeFourierProfiles` and `QuantitativeLogPermanentDeterminant`. The first requires the combined squared peak and bulk fourth-power error to be at most $C/p$. The second requires a uniform $D/p$ error between the normalized log permanent and the determinant. Both inputs still require Lean proofs. [Written quadratic refinement](../../docs/nss/quadratic-refinement.md).
 
 ## Source and credit
 
-The exact argument formalized is §3 of the existing [written disproof](PROOF.md). The congruence is the binary case of Brualdi and Newman's [Theorem 3.2](https://nvlpubs.nist.gov/nistpubs/jres/69B/jresv69Bn3p159_A1b.pdf). The original conjecture is due to Németh, Seberry and Shu; see their [1979 paper, p. 181](https://documents.uow.edu.au/~jennie/WEBPDF/071_1979.pdf). The repository's existing entry credits the disproof to Cinna Davis and GPT-6.2 Astra and records its external audit. This partial formalization makes no additional claim about priority. The unresolved formal dependency is the uniform asymptotic cited in [Divoux–Wang](https://arxiv.org/html/2610.23755v1#S3).
+The formalization follows the repository's [written disproof](PROOF.md) and quadratic refinement. The congruence is the binary case of Brualdi and Newman's [Theorem 3.2](https://nvlpubs.nist.gov/nistpubs/jres/69B/jresv69Bn3p159_A1b.pdf). The original conjecture is due to Németh, Seberry and Shu; see their [1979 paper, p. 181](https://documents.uow.edu.au/~jennie/WEBPDF/071_1979.pdf). The repository's existing entry credits the disproof to Cinna Davis and GPT-6.2 Astra and records its external audit. This partial formalization makes no additional claim about priority. The unresolved formal dependency is the uniform asymptotic cited in [Divoux–Wang](https://arxiv.org/html/2610.23755v1#S3).
 
 ## Verification
+
+[Current target audit and stock-kernel replay](verification/analytic/receipt.json). The audit covers the new endpoints and the complete local import closure.
+
+### Earlier congruence and counting checkpoint
 
 [Machine-readable receipt](../../docs/verification/lean-nemeth-seberry-shu-20261124/receipt.json). An independent review checked both modules against §3, including Mathlib’s permanent convention, the fixed-point sign, and the uniform dense-row quantifiers; no gap was found within this partial scope.
 
