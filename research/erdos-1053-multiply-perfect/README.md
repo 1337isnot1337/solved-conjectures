@@ -6,7 +6,7 @@ Let σ be the sum of positive divisors. For every sequence of positive integers 
 
 ## Partial results
 
-[A multiplier bound independent of the size of the number](bounded-multiplier.md) proves that the multiplier is bounded on any family where the sum of the reciprocals of primes of exponent above one fixed threshold is bounded. The estimate removes the growing triple-logarithm factor in Yu’s bound.
+[A multiplier bound independent of the size of the number](bounded-multiplier.md) proves that the multiplier is bounded on any family where the sum of the reciprocals of primes of exponent above one fixed threshold is bounded. The estimate removes the growing triple-logarithm factor in Yu’s bound. [A sharper bound](weighted-exceptions.md) reduces the coefficient on the exceptional reciprocal sum and distinguishes its contributions in different residue classes.
 
 [A sieve for growing prime divisors of exponent successors](growing-orders.md) allows the prime dividing an exponent plus one to grow with its base. It yields bounded multipliers even for some families with unbounded exponents, including any fixed sublinear power of the logarithm of the base as an exponent bound.
 
