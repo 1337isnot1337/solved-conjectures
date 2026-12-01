@@ -29,3 +29,5 @@ For general presentations one has $\tau(h/p^{v_p(h)})\ge(3/2)^{d-2}$ for $d\ge2$
 **Remaining gap.** The argument removes the exponent of one prime from the divisor count. A shift can still have many divisors in a short multiplicative interval. The next question is whether the additive rectangles formed by the parallel edges can force a bound that depends only on the number of distinct prime factors, and whether such bounds can be imposed simultaneously across faces.
 
 The [elliptic rank bound](elliptic-rank.md) gives a second obstruction. The dimension is bounded by an absolute constant times one plus the rational rank of the elliptic curve attached to any unequal pair of directions.
+
+The [multiplicative-rank bounds](multiplicative-ranks.md) control dimension by the distinct prime divisors of each direction and by the distinct split prime divisors of the common opposite sum, irrespective of their exponents.
