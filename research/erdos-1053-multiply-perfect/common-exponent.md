@@ -2,10 +2,10 @@
 
 Suppose $`n=u^{m-1}>1`$ with $`u`$ squarefree, $`m\ge2`$, and $`\sigma(n)=kn`$ with $`k`$ integral. Let $`P`$ be the largest prime divisor of $`n`$ and $`X=\log n`$.
 
-1. Uniformly in the exponent, $`k\ll\log(2m)`$. For any fixed $`A>0`$, Erdős's little-o assertion holds on this family if $`P\le X^A`$.
+1. Erdős’s little-o assertion holds for **every odd length** $`m`$, with arbitrary largest prime. Uniformly in the exponent, $`k\ll\log(2m)`$. For any fixed $`A>0`$, Erdős's little-o assertion holds on this family if $`P\le X^A`$.
 2. For all sufficiently large **even** $`m`$, we have $`v_2(m)\in\{1,2\}`$. Every odd prime divisor of $`m`$ is at least $`c\sqrt m/\log m`$ for an absolute $`c>0`$. In particular the odd part of $`m`$ has at most two prime factors counted with multiplicity. For even $`m`$ we also have $`k\ll\log\log(3P)`$, with an absolute constant.
 
-The second statement has no upper bound on $`P`$. The case of prime $`m`$ has already been treated by [Paseman's 2016 argument](https://mathoverflow.net/a/227569) and [Zeraoulia, 2021 version, Section 2](https://arxiv.org/pdf/2102.09941v1), which give 6 as the only example. The conjecture here concerns arbitrary exponent patterns. Even within the common-exponent family the first statement leaves the range of very large $`P`$ open.
+The second statement has no upper bound on $`P`$. The case of prime $`m`$ has already been treated by [Paseman's 2016 argument](https://mathoverflow.net/a/227569) and [Zeraoulia, 2021 version, Section 2](https://arxiv.org/pdf/2102.09941v1), which give 6 as the only example. The conjecture here concerns arbitrary exponent patterns. For even lengths the case of very large $`P`$ remains open.
 
 ### Bounding the number of bases
 
@@ -87,3 +87,20 @@ On the other hand, take any prime power $`r^\nu\parallel m`$. For $`q\ne r`$ out
 ```
 
 If $`\nu\ge3`$, then $`r\ge3`$ and the upper bound on $`R/(m\log P)`$ is at most $`1/[3(1-1/27)]+o(1)\lt1/2`$. Thus on this sequence all sufficiently large odd lengths are **cubefree**. If $`r^2\mid m`$ for primes $`r\to\infty`$, the two bounds further give $`R\sim(m/2)\log P`$. For each fixed $`\epsilon>0`$, all but $`o(m)`$ members of the subgroup then have prime representatives dividing $`u`$ in $`(\sqrt P,P^{1/2+\epsilon}]`$. Indeed almost all representatives already exceed $`\sqrt P`$, and a positive proportion above the upper endpoint would contradict the estimate for $`R`$.
+
+### Cosets of roots of unity exclude the odd-length case
+
+In fact the little-o conjecture holds for every odd common length, without a restriction on $`P`$. The further ingredient is the ordinary integer sum of the least positive representatives of a coset.
+
+For large odd $`m`$ the group at $`P`$ always has order $`g=m`$. Otherwise $`g\le m/3`$, contradicting the [largest-prime inequality](#multiple-copies-of-the-largest-prime) since $`|S|+\varphi(g)\le2g`$. Write $`s`$ and $`r`$ for the smallest and largest prime factors of $`m`$, respectively. Then
+
+```math
+\frac1s\le \frac{\varphi(m)}m+
+ O\!\left(\frac1r+\frac{\log(2m)}{\sqrt m}\right).
+```
+
+To see this, let $`H`$ be the group of $`m`$-th roots modulo $`P`$. Each coset in $`H`$ of its subgroup of order $`s`$ has $`s`$ representatives in $`[1,P-1]`$ whose sum is $`jP`$ for some integer $`1\le j\le s-1`$, by the geometric sum in the field. If all representatives were 1 modulo $`r`$, then $`j\equiv s\pmod r`$ because $`P\equiv1\pmod m`$. This is impossible since $`1\le s-j\lt r`$. At least $`m/s`$ elements of $`H`$ are therefore outside that residue class.
+
+At most $`\varphi(m)+O(\sqrt m\log(2m))`$ elements of $`H`$ lie outside $`S`$ by the largest-prime inequality. Of the elements of $`S`$, at most $`\sqrt{2m}`$ have representative at most $`\sqrt P`$ by the pair-product count. The prime $`r`$ itself costs at most one. For the remaining representatives outside the class 1 modulo $`r`$, their product has logarithm at most $`R/r+\log k/(m-1)`$, where $`R=\log u`$: their $`(m-1)`$-st powers divide $`\sigma(u^{m/r-1})`$ by the preceding quotient argument. The bound on $`R`$ from that argument gives $`R\ll m\log P`$ uniformly, using $`r\ge3`$ and $`k\ll\log(2m)`$. Each representative in this last group has logarithm exceeding $`(\log P)/2`$, so there are $`O(m/r+1)`$ of them. Combining the counts proves the inequality.
+
+Suppose $`k\ge c_0\log X`$ on an unbounded sequence. Then $`m\to\infty`$ by $`k\ll\log(2m)`$, and $`s`$ is bounded because all primes below $`s`$ are missing and their reciprocal sum is bounded in terms of $`c_0`$. The [shifted-prime sieve](prime-orders-and-shifts.md#keeping-track-of-a-growing-set-of-orders) forces $`\sum_{\ell\mid m}1/\ell\to\infty`$ over prime divisors, since $`n`$ is square. Thus $`\varphi(m)/m\to0`$ and $`r\to\infty`$. The right side of the coset inequality tends to zero while the left side is bounded below. This proves the claim for odd common lengths.

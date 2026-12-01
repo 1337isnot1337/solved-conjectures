@@ -28,7 +28,7 @@ Let σ be the sum of positive divisors. For every sequence of positive integers 
 
 [The size of the exceptional prime](size-of-the-exception.md) gives a different sequence with maximal abundancy and only one failed prime, even when every prime power is smaller than a fixed power strictly below the square root.
 
-[A common exponent](common-exponent.md) proves the little-o bound when all exponents agree and the largest prime is polynomial in log n. Without that size hypothesis it also excludes large even exponent successors that have three odd prime factors with multiplicity or are divisible by eight.
+[A common exponent](common-exponent.md) proves the little-o bound whenever all exponents agree and are even. It also treats a common odd exponent when the largest prime is polynomial in log n. Without that size hypothesis it also excludes large even exponent successors that have three odd prime factors with multiplicity or are divisible by eight.
 
 The missing step is to rule out these two alternatives jointly. Integrality allows a large valuation at a small prime, and an exponent plus one can have a prime divisor larger than every chosen modulus.
 
