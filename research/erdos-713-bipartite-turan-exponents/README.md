@@ -30,3 +30,4 @@ Here $\mathrm{ex}(n;H)$ is the largest edge count of a simple $n$-vertex graph w
 - [Sharpness with arbitrary affine cross-edge deletions](affine-cross-sharpness.md) closes that optimization and proves the same leading coefficient with arbitrary graphs inside both parts.
 - [Spectral stability of the paired moments](spectral-moment-bound.md) improves the unrestricted upper coefficient to $0.5243138$ by bounding degree covariance in terms of missing codegrees.
 - [Linear codegree stability](linear-codegree-stability.md) reduces the upper calculation near its maximum to constant degree profiles and improves the unrestricted coefficient to $0.524311$.
+- [Spectrum at the constant-degree bound](paired-spectrum-at-equality.md) shows that approaching the bound forces shared cross edges and full pair matchings up to lower-order deletions, with a prescribed two-point cross spectrum.
