@@ -39,7 +39,7 @@
       ],
       "readback": "goal-readback.md",
       "readback_model": "Codex independent mission auditor",
-      "readback_sha256": "07e7276c0dd723d3a99af5ef73dfa4bd92d2fd5d3542d32d2cebdc98562dd6fa"
+      "readback_sha256": "00382657176d41bf6abbb4c2fddc0cf4f2e4d71c4a793a2c1dad4fc3d0d8d78d"
     },
     {
       "kind": "theorem",

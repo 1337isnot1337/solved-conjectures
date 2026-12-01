@@ -1,0 +1,62 @@
+{
+  "name": "Hereditary induced matchings and the short-order obstruction in Soukup’s problem",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeSoukupInducedMatchingShortOrders.induced_matching",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeSoukupInducedMatchingShortOrders",
+      "title": "Hereditary induced matchings and the short-order obstruction in Soukup’s problem — definitions",
+      "file": "Definitions/Def_Prove2MeSoukupInducedMatchingShortOrders.lean",
+      "natural_language_statement": "The complement excludes loops and the product requires adjacency in both coordinates. The witness requires each factor to lack a natural-number coloring and their product to admit one. A matching is a sequence of disjoint pairs with exactly the prescribed edges among its endpoints. An open decoder is an open set of binary comparison profiles in the product topology. On realized profiles this is exactly relative openness. Each comparison uses an actual well-order shorter than the ordinal square.",
+      "source": "Soukup, Problem 1.4, ZFC induced-matching and short ordinal comparison obstructions, https://arxiv.org/html/2610.08027v1#S1",
+      "tags": [
+        "infinite-graphs",
+        "categorical-products",
+        "induced-matchings",
+        "well-orders"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "626b8b236ec224668f7e8b00c9faa1d46fe855be6efe3dfe385f3ec2ba58bb51"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeSoukupInducedMatchingShortOrders.induced_matching",
+      "title": "Every countable edge coloring contains an induced monochromatic infinite matching",
+      "file": "missions/soukup-induced-matching-short-orders/goal.lean",
+      "natural_language_statement": "If a graph of cardinality ℵ₁ and its complement are uncountably chromatic but their categorical product is countably colorable, then every countable edge coloring on an uncountable induced subset of either factor contains an induced countably infinite matching of one color. [Original source](https://arxiv.org/html/2610.08027v1#S1) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/soukup-complementary-graph-product/DIRECTED-OPEN.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/soukup-complementary-graph-product/ORDINAL-REVIEW.md)",
+      "source": "Soukup, Problem 1.4, ZFC induced-matching and short ordinal comparison obstructions, https://arxiv.org/html/2610.08027v1#S1",
+      "tags": [
+        "infinite-graphs",
+        "categorical-products",
+        "induced-matchings",
+        "well-orders"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "254847037c8d5e44ed128b68e61e170ae8ecf3b14c5acbba9dc0d41bc6f3b5b4"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeSoukupInducedMatchingShortOrders.no_short_open_decoder",
+      "title": "No open comparison decoder below the ordinal square on either induced factor",
+      "file": "missions/soukup-induced-matching-short-orders/no-short-open-decoder.lean",
+      "natural_language_statement": "For a witness on ℵ₁ vertices, no uncountable induced subgraph of either factor can express its adjacency by a relatively open acceptance set of countably many well-order comparisons all of types below ω₁². [Original source](https://arxiv.org/html/2610.08027v1#S1) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/soukup-complementary-graph-product/DIRECTED-OPEN.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/soukup-complementary-graph-product/ORDINAL-REVIEW.md)",
+      "source": "Soukup, Problem 1.4, ZFC induced-matching and short ordinal comparison obstructions, https://arxiv.org/html/2610.08027v1#S1",
+      "tags": [
+        "infinite-graphs",
+        "categorical-products",
+        "induced-matchings",
+        "well-orders"
+      ],
+      "readback": "no-short-open-decoder-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "828c0df1784ffcf84d8352349dc6f1daecd41fdb1110bd7a4b5029f51a7edac0"
+    }
+  ]
+}

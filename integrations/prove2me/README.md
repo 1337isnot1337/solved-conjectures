@@ -35,6 +35,6 @@ Write mode freshly checks the integration against upstream `main`, elaborates th
 
 ## GitHub Actions
 
-The PR job elaborates the mission payloads and replays the pilot proof. Run the offline reconciliation tests and the additional showcase replays with the local commands above. The production job uses the `prove2me` environment, its environment-scoped `PROVE2ME_API_KEY`, and the main branch restriction. The `PROVE2ME_USERNAME` repository variable specifies the account. [Prove2Me authentication](https://prove2.me/references/setup.md)
+The PR job elaborates the mission payloads and replays the pilot proof. Run the offline reconciliation tests and the additional showcase replays with the local commands above. The production job uses the `prove2me` environment, its environment-scoped `PROVE2ME_API_KEY`, and the main branch restriction. The production job has a 60-minute limit because it runs the full Lean check and then reconciles the drafts and collection through the API. The `PROVE2ME_USERNAME` repository variable specifies the account. [Prove2Me authentication](https://prove2.me/references/setup.md)
 
 If you use a mission, please credit the authors named in its result record and cite the original source, [itsdavis.com](https://itsdavis.com/), and the [repository or exact proof](https://github.com/1337isnot1337/solved-conjectures) you used.

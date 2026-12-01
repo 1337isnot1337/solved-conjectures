@@ -13,7 +13,7 @@
       "title": "Abreu–Brondani–de Lima–Oliveira’s sharp adjacency Nordhaus–Gaddum bound — definitions",
       "file": "Definitions/Def_Prove2MeAdjacencyNordhausGaddum.lean",
       "natural_language_statement": "Real adjacency entries are zero or one. Eigenvalues are listed in nonincreasing order with multiplicity. Equality uses four parts of size n/4, with all edges between consecutive labels and all within distinct vertices of the endpoints.",
-      "source": "Abreu, Brondani, de Lima and Oliveira, Conjecture 17 and Proposition 16, https://doiserbia.nb.rs/img/doi/1452-8630/2017/1452-86301701123A.pdf#page=11",
+      "source": "Abreu, Brondani, de Lima and Oliveira, Conjecture 17 and Proposition 16, https://pefmath.etf.bg.ac.rs/vol11num1/AADM-Vol11-No1-123-135.pdf#page=11",
       "tags": [
         "spectral-graph-theory",
         "equality-cases"
@@ -27,8 +27,8 @@
       "name": "Prove2MeAdjacencyNordhausGaddum.sharp_bound",
       "title": "Sharp bound with every equality case",
       "file": "missions/abreu-brondani-adjacency-nordhaus-gaddum/goal.lean",
-      "natural_language_statement": "For every simple graph on n ≥ 2 vertices, the sum of the second-largest adjacency eigenvalues of the graph and its complement is at most −1 + √(n²/2 − n + 1). Equality holds exactly for the blowup of the four-vertex path with four equal parts, clique endpoints and independent inner parts. [Original source](https://doiserbia.nb.rs/img/doi/1452-8630/2017/1452-86301701123A.pdf#page=11) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/abreu-brondani-adjacency-nordhaus-gaddum/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/abreu-brondani-adjacency-nordhaus-gaddum/REVIEW.md)",
-      "source": "Abreu, Brondani, de Lima and Oliveira, Conjecture 17 and Proposition 16, https://doiserbia.nb.rs/img/doi/1452-8630/2017/1452-86301701123A.pdf#page=11",
+      "natural_language_statement": "For every simple graph on n ≥ 2 vertices, the sum of the second-largest adjacency eigenvalues of the graph and its complement is at most −1 + √(n²/2 − n + 1). Equality holds exactly for the blowup of the four-vertex path with four equal parts, clique endpoints and independent inner parts. [Original source](https://pefmath.etf.bg.ac.rs/vol11num1/AADM-Vol11-No1-123-135.pdf#page=11) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/abreu-brondani-adjacency-nordhaus-gaddum/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/abreu-brondani-adjacency-nordhaus-gaddum/REVIEW.md)",
+      "source": "Abreu, Brondani, de Lima and Oliveira, Conjecture 17 and Proposition 16, https://pefmath.etf.bg.ac.rs/vol11num1/AADM-Vol11-No1-123-135.pdf#page=11",
       "tags": [
         "spectral-graph-theory",
         "equality-cases"

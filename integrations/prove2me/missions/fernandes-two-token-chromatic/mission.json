@@ -13,7 +13,7 @@
       "title": "Fernandes et al.’s two-token chromatic conjecture has a counterexample — definitions",
       "file": "Definitions/Def_Prove2MeTokenChromatic.lean",
       "natural_language_statement": "The vertices are unordered two-element subsets. Adjacency is a single token move along an original edge.",
-      "source": "Fernandes, Lintzmayer, Peña, Santos, Trujillo-Negrete and Zamora, Conjecture A.1, https://repositorio.unab.cl/server/api/core/bitstreams/545a6b1b-f821-46c6-b3ee-d832e4f99dda/content#page=12",
+      "source": "Fernandes, Lintzmayer, Peña, Santos, Trujillo-Negrete and Zamora, Conjecture A.1, https://doi.org/10.1016/j.disc.2025.114951",
       "tags": [
         "graph-theory",
         "graph-coloring",
@@ -28,8 +28,8 @@
       "name": "Prove2MeTokenChromatic.counterexample",
       "title": "An eleven-vertex graph with a strictly lower two-token chromatic number",
       "file": "missions/fernandes-two-token-chromatic/goal.lean",
-      "natural_language_statement": "There is a graph on eleven vertices with chromatic number six whose graph of unordered two-token configurations has chromatic number five. [Original source](https://repositorio.unab.cl/server/api/core/bitstreams/545a6b1b-f821-46c6-b3ee-d832e4f99dda/content#page=12) · [Published DOI](https://doi.org/10.1016/j.disc.2025.114951) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/fernandes-two-token-chromatic/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/fernandes-two-token-chromatic/REVIEW.md)",
-      "source": "Fernandes, Lintzmayer, Peña, Santos, Trujillo-Negrete and Zamora, Conjecture A.1, https://repositorio.unab.cl/server/api/core/bitstreams/545a6b1b-f821-46c6-b3ee-d832e4f99dda/content#page=12",
+      "natural_language_statement": "There is a graph on eleven vertices with chromatic number six whose graph of unordered two-token configurations has chromatic number five. [Original source](https://doi.org/10.1016/j.disc.2025.114951) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/fernandes-two-token-chromatic/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/fernandes-two-token-chromatic/REVIEW.md)",
+      "source": "Fernandes, Lintzmayer, Peña, Santos, Trujillo-Negrete and Zamora, Conjecture A.1, https://doi.org/10.1016/j.disc.2025.114951",
       "tags": [
         "graph-theory",
         "graph-coloring",

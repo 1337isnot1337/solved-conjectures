@@ -1,4 +1,4 @@
-A game with thirteen horizontal moves and two diagonal moves has an exact binomial-parity slice, and a line whose winning heights are one less than the powers of two. Both outcome classes fail semilinearity. [Gurvich and Vyalyi, Conjecture 2](https://doi.org/10.3390/a14030071).
+A game with thirteen horizontal moves and two diagonal moves has an exact binomial-parity slice, and a line whose winning heights are one less than the powers of two. Both outcome classes fail semilinearity. [Gurvich and Vyalyi, Conjecture 2](https://mdpi-res.com/d_attachment/algorithms/algorithms-14-00071/article_deploy/algorithms-14-00071.pdf).
 
 NHLOCAL contributed the construction and written proof with assistance from OpenAI ChatGPT (GPT-6.2). Larsson, Saha and Yokoo posed the existence question. Gurvich and Vyalyi posed the opposite universal prediction.
 
