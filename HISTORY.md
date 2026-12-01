@@ -2,7 +2,7 @@
 
 ## 1 December 2026 — Németh–Seberry–Shu Lean proof
 
-Lean now proves that the number of distinct binary-circulant permanent values divided by the prime order tends to infinity. It also proves the quadratic lower bound for the total number of values through a finite rook expansion and exchanges at near-full row sums. [Lean scope](results/nemeth-seberry-shu/FORMALIZATION.md) · [Finite rook proof](docs/nss/near-full-finite-rook.md).
+Lean now proves that the number of distinct binary-circulant permanent values divided by the prime order tends to infinity. It also proves the quadratic lower bound for the total number of values through a finite rook expansion and exchanges at near-full row sums. The result's proof page now gives this Lean-checked argument step by step; the original written disproof is kept separately. [Lean scope](results/nemeth-seberry-shu/FORMALIZATION.md) · [Proof](results/nemeth-seberry-shu/PROOF.md) · [Original written disproof](docs/nss/original-disproof.md).
 
 ## 29 November 2026 — Partial results checked for earlier work
 

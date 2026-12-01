@@ -1,9 +1,10 @@
 # NSS research materials
 
-`../nemeth-seberry-shu-candidate-proof.md` gives the candidate asymptotic disproof of the Nemeth–Seberry–Shu conjecture. `../nemeth-seberry-shu-status-search.md` records literature checks. No Lean files are used.
+The Lean-checked proof is the result's [PROOF.md](../../results/nemeth-seberry-shu/PROOF.md). This folder keeps the research materials. `../nemeth-seberry-shu-candidate-proof.md` gives the candidate asymptotic disproof of the Nemeth–Seberry–Shu conjecture, and `../nemeth-seberry-shu-status-search.md` records literature checks.
 
 ## Proofs and quantitative refinements
 
+- [Original written disproof](original-disproof.md): the first complete proof, which cites the McCullagh–Divoux–Wang permanent asymptotic for row sums between $`p/3`$ and $`2p/3`$.
 - [Manuscript](manuscript.md): candidate disproof with a quantitative rate and a separate qualitative proof.
 - [Fourth-moment refinement](fourth-moment-refinement.md): candidate bound of order at least $`p^{3/2}`$, without the logarithmic loss.
 - [Quadratic refinement](quadratic-refinement.md): written bound of order at least $`p^2`$. It uses cardinality-preserving Fourier adjustments and a centered Taylor expansion in the cited permanent estimate.
