@@ -6,6 +6,6 @@ Let $M(N)$ be the maximum size of a set of squares of positive integers at most 
 
 The full question remains open. The [modular construction obstruction](modular-construction.md) bounds the size of sets obtainable by recursively identifying the two summand classes modulo a prime and distinguishing mixed pairs with one additional base-prime digit. It allows a fresh prime at each node, unequal class sizes, and bounded ambiguity at both stages. The bound concerns this proof strategy. It gives no power-saving upper bound for unrestricted Sidon subsets of the squares.
 
-In every interval of roots from $N$ to $N+H$ with $N^{1/2+\varepsilon}\le H\le N$, one can select at least a constant times $(NH)^{1/3}$ strong Sidon squares. The [window calculation](window-collisions.md) gives matching counts of four-root collisions by primitive difference scale and applies the published hypergraph independence theorem. The [arithmetic check](check_window.py) compares the parametrization to direct enumeration.
+For every interval of roots from $N$ to $N+H$, with $1\le H\le N$, the [uniform window bound](uniform-window-selection.md) gives a strong Sidon subset of size at least an absolute constant times the smaller of $H$ and $(NH)^{1/3}$. It uses the [collision count](window-collisions.md) and a sieve for highly represented sums. The [arithmetic check](check_window.py) compares the parametrization to direct enumeration.
 
 The [source search](prior-art.md) records the relevant previous bounds and the claim checks.
