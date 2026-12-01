@@ -42,6 +42,8 @@ This gives $|X|/(N+1)=O(t^{-1/5})$. For example $\eta=1/100$ works for all suffi
 
 The construction leaves a small set of additional colours. An adaptive proof could exploit one of these colours before inspecting the others. The theorem also leaves open what happens in partitions attaining $S(k)$. A full answer requires either a common-domain argument controlling the whole partition or a family with unbounded $\log N/k$.
 
+The [every-colour reduction](every-colour.md) strengthens the construction to all colours and preserves the original growth rate.
+
 ## Prior-art and claim receipt, 1 December 2026
 
 - Erdős's 1961 item 20 and the 1965 account give the forcing and inverse formulations. The live discussion has four comments and zero registered proof claims at the time of reservation. The number in OEIS A045652 uses the largest avoidable interval convention. [Discussion](https://www.erdosproblems.com/forum/thread/483) · [OEIS](https://oeis.org/A045652)
