@@ -6,6 +6,8 @@ An elementary Wronskian estimate excludes curves of genus zero or one from the n
 
 ## A minimal relation between powers
 
+The homogeneous argument below is the Wronskian estimate of [Salberger, Theorem 9.1(a)](https://doi.org/10.1112/plms.12508) in the case of a single relation. We use the minimal-relation form to also handle a lower-degree perturbation.
+
 For $`r`$ linearly independent sections of a line bundle $`M`$ on a smooth curve of genus $`g`$, the Wronskian is a nonzero section of $`M^r\otimes K_C^{r(r-1)/2}`$. Its zero divisor has degree $`r\deg M+r(r-1)(g-1)`$. Locally it is the determinant with rows of derivatives of orders $`0,\dots,r-1`$. Differentiating to order $`j`$ loses at most $`j`$ from a vanishing order. Changing coordinates or frames multiplies the determinant by the prescribed transition function, since the derivative transformation is triangular. [Laksov, Wronskians and Plücker formulas](https://archive.numdam.org/articles/10.24033/asens.1465/).
 
 Suppose $`n`$ pairwise nonproportional sections $`V_i`$ of the same line bundle have a minimal constant-coefficient linear dependence among $`V_i^d`$, with $`3\leq n\leq4`$. Remove their common zero divisor first, and write $`h'\gt0`$ for the resulting line bundle degree. The Wronskians of the $`n-1`$ powers obtained by omitting any one power agree up to nonzero constant. At each point one can omit a section that does not vanish there. The Wronskian therefore has order at least $`(d-n+2)\sum_i \mathop{\mathrm{ord}}(V_i)`$ there. Taking degrees gives
@@ -50,3 +52,12 @@ The genus of the source $`C_0`$ is fixed. If some subset of distinct representat
 For $`G(X)=\lambda X`$ with positive rational $`\lambda`$, every nontrivial collision of positive rational inputs lies in $`U`$. Two power terms cannot cancel at distinct positive inputs. A vanishing pure three-term subsum would contradict Fermat’s Last Theorem. The vanishing of the four pure terms would force the linear term to vanish, contradicting strict convexity at a fixed pair sum. Every other subsum is handled by taking its complement.
 
 Thus for the linear perturbation, weak Bombieri–Lang for general-type projective varieties of dimensions two and three gives the finiteness deduction of the [earlier note](perturbed-power-curves.md#conditional-finiteness) already at $`d=17`$. A suitable integer translate then gives the required polynomial if $`\lambda`$ is integral. Independently, weak Bombieri–Lang for the single smooth Fermat surface $`X_9`$ suffices in the [progression reduction](README.md#a-conditional-polynomial-from-a-single-surface), using the new genus exclusion and Faltings on the remaining curves. Neither application supplies the required rational-point non-density unconditionally.
+
+
+## A degree-eight consequence of the meromorphic Fermat result
+
+The degree-nine homogeneous bound above is elementary. A stronger input is Corollary 1 of [Li, Yi, and Korhonen, arXiv:2411.01509](https://arxiv.org/abs/2411.01509), which excludes three nonconstant meromorphic functions on the complex plane satisfying $`f^8+g^8+h^8=1`$. It lowers the required single Fermat surface in the conditional progression construction from $`X_9`$ to $`X_8`$.
+
+Indeed, suppose a curve on $`X_8`$ meets the positive locus with four different coordinates and that its normalization has genus at most one. Divide its coordinates by $`u_4`$ and multiply $`u_3/u_4`$ by a constant eighth root of $`-1`$. This gives three functions satisfying the equation in Corollary 1. They are all nonconstant: if one were constant and two varied, the other two eighth powers would sum to a nonzero constant, since a zero constant would give a forbidden proper subsum. Those two functions would then give a nonconstant map to a smooth plane Fermat curve of degree eight and genus 21, contradicting Riemann–Hurwitz. If two functions were constant, all three would be. In genus zero the three ratios restrict to meromorphic functions on the complex plane. In genus one they pull back to meromorphic functions on its universal cover $`\mathbb C`$. Either case contradicts the cited result.
+
+Consequently weak Bombieri–Lang for $`X_8`$, together with the cited meromorphic result, suffices via Faltings and the progression criterion. This records a conditional implication. Rational-point non-density on $`X_8`$ remains the unresolved input.
