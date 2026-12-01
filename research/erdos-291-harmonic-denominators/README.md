@@ -17,3 +17,5 @@ The [finite interval argument](upper-density.md) gives an unconditional proof of
 [Positive logarithmic density](positive-density.md) characterizes positivity by convergence of the sum of the single-prime weights. The proof uses Waldschmidt’s hyperplane theorem to control rational dependencies among reciprocal prime logarithms.
 
 [Summable families of bad digits](summable-digits.md) removes the compulsory final digit, certain extreme digits and all low-weight prime bases simultaneously on a set of positive logarithmic density.
+
+[A limitation of counting bad digits](covering-obstruction.md) constructs a covering of the entire tail using the same reflection rule, at most three bad digits per prime and polynomial-height auxiliary numerators. It isolates the need for arithmetic information about the locations of the true roots.
