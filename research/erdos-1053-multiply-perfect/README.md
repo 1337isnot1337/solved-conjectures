@@ -18,6 +18,8 @@ Let σ be the sum of positive divisors. For every sequence of positive integers 
 
 [Factor chains](factor-chains.md) bounds how much different strongly connected components can supply to one another. All 5,880 archive entries of multiplier at least three have one component. A [prime-perfect construction](prime-perfect-construction.md) shows that strong connectivity and equality of prime supports still allow abundancy of order log log n.
 
+[Where the divisor sums of large prime powers go](where-large-exponents-go.md) bounds the total logarithmic size of prime powers with large exponents by the contribution from large prime bases. In particular, primes above any fixed power of log n strictly below its square root account for at least half of log n, up to a power-saving error.
+
 [Prime exponents and valuations at selected primes](valuation-budget.md) gives a necessary condition in each reduced residue class for an integral abundancy to approach the unrestricted maximal order. It allows arbitrary exponents. A prime divisor whose geometric sum has a factor in a chosen finite set uses up a unit of valuation there. A counterexample sequence must either supply many such units or have many prime divisors whose geometric sums avoid the entire set.
 
 [One exceptional prime at maximal order](one-exceptional-prime.md) shows that a single large prime can be the only failed divisibility test while the abundancy approaches each prescribed large integer to a power-saving error. These examples attain the maximal-order constant.
