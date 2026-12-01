@@ -1,0 +1,45 @@
+{
+  "name": "Arbitrarily delayed differences in permutation-pattern packing counts",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeBKSPackingCutoff.delayed_divergence",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeBKSPackingCutoff",
+      "title": "Arbitrarily delayed differences in permutation-pattern packing counts — definitions",
+      "file": "Definitions/Def_Prove2MeBKSPackingCutoff.lean",
+      "natural_language_statement": "Admissibility means the prefix and suffix after shift have the same relative order. Each packing is an actual permutation in which all prescribed equally spaced windows have comparisons matching the pattern. Extra occurrences are allowed.",
+      "source": "Blitvić–Kammoun–Steingrímsson, Part I, §7 item 8 and Definition 2.6, https://arxiv.org/html/2610.29846v1#S7",
+      "tags": [
+        "permutation-patterns",
+        "packing-counts",
+        "catalan-numbers",
+        "posets"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "44a3c6137a1dddbcd47288533c9438fac7231583410432280b7b89836877549a"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeBKSPackingCutoff.delayed_divergence",
+      "title": "Agreement through L and exact divergence at L+1",
+      "file": "missions/blitvic-kammoun-steingrimsson-packing-cutoff/goal.lean",
+      "natural_language_statement": "For every L≥2 there are two permutations of length K=3L+1 having admissible overlap K−3, with packing counts C_j² for 1≤j≤L. At j=L+1, their counts are respectively C_(L+1)²+C_L² and C_(L+1)². [Original source](https://arxiv.org/html/2610.29846v1#S7) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/blitvic-kammoun-steingrimsson-packing-cutoff/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/blitvic-kammoun-steingrimsson-packing-cutoff/AUDIT.md)",
+      "source": "Blitvić–Kammoun–Steingrímsson, Part I, §7 item 8 and Definition 2.6, https://arxiv.org/html/2610.29846v1#S7",
+      "tags": [
+        "permutation-patterns",
+        "packing-counts",
+        "catalan-numbers",
+        "posets"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "0edd3e50160be8a69743c83e892515a807670eaf5fea1318805d9f31fa605582"
+    }
+  ]
+}

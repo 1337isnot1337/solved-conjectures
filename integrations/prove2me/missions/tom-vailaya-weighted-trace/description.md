@@ -1,0 +1,5 @@
+For any naturally labelled unit interval graph on at least two vertices, the ascent-weighted chromatic quasisymmetric function after identifying its endpoints equals the signed weighted forest-triple matrix trace. The closure keeps every original directed arc, including loops and parallel arcs.
+
+Foster Tom and Aarush Vailaya posed the trace conjecture and defined the weighted matrix. The Solved Conjectures proof identifies the transfer by reflection and two finite-color test matrices.
+
+[Original source](https://arxiv.org/pdf/2503.19344#page=29) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/tom-vailaya-weighted-trace/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/tom-vailaya-weighted-trace/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/tom-vailaya-weighted-trace/FORMALIZATION.md)

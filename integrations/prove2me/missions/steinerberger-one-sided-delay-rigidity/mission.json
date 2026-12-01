@@ -1,0 +1,62 @@
+{
+  "name": "Exact least periods in Steinerberger’s one-sided delay equation",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "analysis"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeSteinerbergerDelayPeriods.all_nonresonant_periods",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeSteinerbergerDelayPeriods",
+      "title": "Exact least periods in Steinerberger’s one-sided delay equation — definitions",
+      "file": "Definitions/Def_Prove2MeSteinerbergerDelayPeriods.lean",
+      "natural_language_statement": "Resonance means a whole-number shift by T gives one. The delay constraint applies at every x with strictly negative value and uses the two shifted derivatives exactly as stated. A mode is a sine and cosine at one frequency plus a real constant.",
+      "source": "Stefan Steinerberger, A rigidity phenomenon for the Hardy–Littlewood maximal function, §3.1, https://www.impan.pl/shop/en/publication/transaction/download/product/91307#page=13",
+      "tags": [
+        "functional-equations",
+        "periodic-functions",
+        "delay-equations",
+        "rigidity"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "aadbd95a2616953ec6594e0d6707ed6c2ac81ad2ec546b6719fd53829c7ae750"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeSteinerbergerDelayPeriods.all_nonresonant_periods",
+      "title": "Smooth counterexamples at every nonresonant period",
+      "file": "missions/steinerberger-one-sided-delay-rigidity/goal.lean",
+      "natural_language_statement": "For every T>0 such that 1 is no integer multiple of T, there is a smooth real function of least positive period T with both signs and mean zero over a period. It solves the one-sided equation at every negative point, is no constant plus one sinusoidal mode, and has exactly two simple zeros per period. [Original source](https://www.impan.pl/shop/en/publication/transaction/download/product/91307#page=13) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steinerberger-one-sided-delay-rigidity/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steinerberger-one-sided-delay-rigidity/AUDIT.md)",
+      "source": "Stefan Steinerberger, A rigidity phenomenon for the Hardy–Littlewood maximal function, §3.1, https://www.impan.pl/shop/en/publication/transaction/download/product/91307#page=13",
+      "tags": [
+        "functional-equations",
+        "periodic-functions",
+        "delay-equations",
+        "rigidity"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "07e7276c0dd723d3a99af5ef73dfa4bd92d2fd5d3542d32d2cebdc98562dd6fa"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeSteinerbergerDelayPeriods.resonant_obstruction",
+      "title": "A resonant-period solution with a negative point is constant",
+      "file": "missions/steinerberger-one-sided-delay-rigidity/resonant-obstruction.lean",
+      "natural_language_statement": "If T>0 divides one as a real period, every continuously differentiable T-periodic solution of the one-sided equation with a negative value is constant. [Original source](https://www.impan.pl/shop/en/publication/transaction/download/product/91307#page=13) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steinerberger-one-sided-delay-rigidity/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steinerberger-one-sided-delay-rigidity/AUDIT.md)",
+      "source": "Stefan Steinerberger, A rigidity phenomenon for the Hardy–Littlewood maximal function, §3.1, https://www.impan.pl/shop/en/publication/transaction/download/product/91307#page=13",
+      "tags": [
+        "functional-equations",
+        "periodic-functions",
+        "delay-equations",
+        "rigidity"
+      ],
+      "readback": "resonant-obstruction-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "9cc3c5c2af1a53f0e51bf6a565f4bddd1b9a147500daca51fed0c2a6b676797e"
+    }
+  ]
+}

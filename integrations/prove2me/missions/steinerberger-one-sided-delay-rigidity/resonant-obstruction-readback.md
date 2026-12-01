@@ -1,0 +1,1 @@
+Let T be a positive real number for which some integer m satisfies mT = 1. Let f be a continuously differentiable real-valued function on ℝ with f(x + T) = f(x) for every real x. At each real x with f(x) < 0 the identity f′(x + 1) − f(x + 1) = −f′(x − 1) − f(x − 1) holds. Assume f is negative at some real point. There exists a real number c such that f(x) = c for every real x.

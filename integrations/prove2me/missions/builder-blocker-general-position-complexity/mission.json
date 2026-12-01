@@ -1,0 +1,45 @@
+{
+  "name": "PSPACE-completeness for both starters of Builder–Blocker general position",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeBuilderBlockerGeneralPosition.both_starters",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeBuilderBlockerGeneralPosition",
+      "title": "PSPACE-completeness for both starters of Builder–Blocker general position — definitions",
+      "file": "Definitions/Def_Prove2MeBuilderBlockerGeneralPosition.lean",
+      "natural_language_statement": "The computational model is Mathlib’s deterministic finite-state Post-Turing machine with blank, binary input symbols and a finite work alphabet. Configurations track the actual two-way head coordinate. A polynomial-time reduction halts with its binary output on the right of the final head. Polynomial space bounds all head coordinates along each terminating run. NP uses polynomial-length binary certificates and deterministic polynomial-time verification. Graphs are encoded by a self-delimiting order and their full binary adjacency matrix. General position forbids three distinct members along one shortest walk. Diameter two requires all pairs to be at distance at most two and some pair to be at distance two. From the empty set, each turn adds one new vertex while maintaining general position. Builder needs the threshold and therefore chooses existentially; Blocker chooses universally for the forcing predicate. The terminal score is the cardinality. At most n turns are possible.",
+      "source": "Klavžar, Tian and Tuite, arXiv Conjecture 5.5 and published Conjecture 11, https://arxiv.org/abs/2310.19949v2",
+      "tags": [
+        "computational-complexity",
+        "general-position",
+        "graph-games",
+        "minimax"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "e0233db4c4157eaebdf577ed273efb7ef996eb30d4f86caaa2a9e9d93dc39723"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeBuilderBlockerGeneralPosition.both_starters",
+      "title": "PSPACE-completeness when Builder starts and when Blocker starts",
+      "file": "missions/builder-blocker-general-position-complexity/goal.lean",
+      "natural_language_statement": "For either starting player, deciding if optimal play from the empty set on a diameter-two graph reaches at least the given final cardinality is PSPACE-complete. [Original source](https://arxiv.org/abs/2310.19949v2) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/builder-blocker-general-position-complexity/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/builder-blocker-general-position-complexity/AUDIT.md)",
+      "source": "Klavžar, Tian and Tuite, arXiv Conjecture 5.5 and published Conjecture 11, https://arxiv.org/abs/2310.19949v2",
+      "tags": [
+        "computational-complexity",
+        "general-position",
+        "graph-games",
+        "minimax"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "49ad9e25ae9c1db2dbe07ca6ead804d83e42b8c284a5adcdc308d33ee1a925b3"
+    }
+  ]
+}

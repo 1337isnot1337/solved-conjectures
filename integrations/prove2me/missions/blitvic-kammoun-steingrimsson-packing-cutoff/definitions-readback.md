@@ -1,0 +1,7 @@
+For any natural numbers K and s and permutation P of the natural numbers less than K, admissibility for step s requires 0 < s < K and preservation of the following comparisons. For each pair of indices i,j < K for which i + s and j + s are both below K, one has P(i) < P(j) if and only if P(i + s) < P(j + s). At K = 0 or K = 1 there is no admissible step.
+
+For any natural numbers K and N, permutations P and w of the natural numbers less than K and N respectively, and natural offset t, the window condition is as follows. For every i,j < K, the positions t + i and t + j must both be below N, and P(i) < P(j) must hold if and only if w(t + i) < w(t + j). When K = 0 the condition is vacuous at every offset, and for K > 0 the specified window must fit entirely among the positions of w.
+
+For any natural K, permutation P of the natural numbers less than K, natural step s, and natural number k of windows, put N = K + (k − 1)s using natural subtraction truncated at zero. The count is the number of permutations w of the natural numbers less than N for which every natural j < k satisfies the window condition at t = js. For every i,j < K, the positions t + i and t + j must both be below N, and P(i) < P(j) must hold if and only if w(t + i) < w(t + j). At k = 0 every permutation of size K qualifies, so the count is K!.
+
+For each natural number j, let C(j) be the binomial coefficient choosing j from 2j, divided by j + 1 using natural-number division. At j = 0 the value is one.

@@ -265,6 +265,20 @@
       ]
     },
     {
+      "id": "blitvic-kammoun-steingrimsson-packing-cutoff",
+      "title": "Arbitrarily delayed differences in permutation-pattern packing counts",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/html/2610.29846v1#S7",
+      "scope": "For every L≥2 there are two permutations of length K=3L+1 having admissible overlap K−3, with packing counts C_j² for 1≤j≤L. At j=L+1, their counts are respectively C_(L+1)²+C_L² and C_(L+1)².",
+      "difficulty": "advanced",
+      "mission": "blitvic-kammoun-steingrimsson-packing-cutoff",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/blitvic-kammoun-steingrimsson-packing-cutoff/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/blitvic-kammoun-steingrimsson-packing-cutoff/AUDIT.md",
+      "catalogue": [
+        "blitvic-kammoun-steingrimsson-packing-cutoff"
+      ]
+    },
+    {
       "id": "bourin-crossed-heinz",
       "title": "Bourin’s crossed-Heinz inequality",
       "status": "written_unformalized",
@@ -362,6 +376,20 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/BrownMolInfiniteFamily.lean",
       "catalogue": [
         "brown-mol"
+      ]
+    },
+    {
+      "id": "builder-blocker-general-position-complexity",
+      "title": "PSPACE-completeness for both starters of Builder–Blocker general position",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/abs/2310.19949v2",
+      "scope": "For either starting player, deciding if optimal play from the empty set on a diameter-two graph reaches at least the given final cardinality is PSPACE-complete.",
+      "difficulty": "advanced",
+      "mission": "builder-blocker-general-position-complexity",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/builder-blocker-general-position-complexity/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/builder-blocker-general-position-complexity/AUDIT.md",
+      "catalogue": [
+        "builder-blocker-general-position-complexity"
       ]
     },
     {
@@ -739,6 +767,20 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/coffey-smith/AUDIT.md",
       "catalogue": [
         "coffey-smith"
+      ]
+    },
+    {
+      "id": "constant-weight-strong-wom",
+      "title": "Uniform deterministic capacity-achieving constant-weight strong WOM codes",
+      "status": "written_unformalized",
+      "source": "https://yaakobi.net.technion.ac.il/files/2015/11/16_RM_Rewriting_IT15.pdf",
+      "scope": "There is one deterministic polynomial-time family for all legal n,S,W. The number of bits never exceeds log₂ binomial(S,W), and is zero at W=0 or W=S. For any fixed fractions 0<w_x<w_s≤1, rounding the two sizes down gives at least S H₂(W/S) minus a constant times n log₂ log₂ n / log₂ n for all sufficiently large n.",
+      "difficulty": "advanced",
+      "mission": "constant-weight-strong-wom",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/constant-weight-strong-wom/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/constant-weight-strong-wom/AUDIT.md",
+      "catalogue": [
+        "constant-weight-strong-wom"
       ]
     },
     {
@@ -1408,6 +1450,21 @@
       ]
     },
     {
+      "id": "fmp-cylindric",
+      "title": "Cylindric order-polynomial positivity and the relaxed-seam counterexample",
+      "status": "written_lean_incomplete",
+      "source": "https://arxiv.org/abs/2503.16403",
+      "scope": "For every nonempty row period with weakly decreasing inner and outer partitions, standard periodic seams and an acyclic cell graph, there is a rational order polynomial with all coefficients nonnegative.",
+      "difficulty": "advanced",
+      "mission": "fmp-cylindric",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/fmp-cylindric/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/fmp-cylindric/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/fmp-cylindric/FORMALIZATION.md",
+      "catalogue": [
+        "fmp-cylindric"
+      ]
+    },
+    {
       "id": "fractional-general-position-square-grids",
       "title": "Exact fractional general position numbers of square grids",
       "status": "written_unformalized",
@@ -1803,6 +1860,21 @@
       "deferred_reason": "Ziegler’s earlier counterexample gives the same six-part graph. The archive records the later full disproof and the scope of its independent Wronskian comparison."
     },
     {
+      "id": "hornak-wozniak",
+      "title": "Arbitrary vertex decomposability of admissible tripods and four-arm trees",
+      "status": "written_lean_incomplete",
+      "source": "https://umv.science.upjs.sk/preprints/dokumenty/A3-2006.pdf",
+      "scope": "For ordered arm sizes 2≤a≤b≤c, each counting the common center, the source tests imply every prescribed sequence of positive block sizes summing to the order is realized by a connected vertex partition.",
+      "difficulty": "advanced",
+      "mission": "hornak-wozniak",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/hornak-wozniak/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/hornak-wozniak/NOVELTY.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/HornakGroupGraph.lean",
+      "catalogue": [
+        "hornak-wozniak"
+      ]
+    },
+    {
       "id": "johnson-pfaffian",
       "title": "Johnson’s matching bound for log-convex Pfaffian kernels",
       "status": "lean_complete",
@@ -1903,6 +1975,21 @@
       ]
     },
     {
+      "id": "li-coefficient-sign",
+      "title": "A non-spider tree with unexpected elementary coefficient and eight triple-plus-pairs partitions",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/abs/2503.09484v2",
+      "scope": "The exhibited graph is a tree with unique degree-four vertex 0, exactly one leaf neighbor at that vertex, and at least two vertices of degree above two. It realizes every integer partition of 31 as a connected block-size multiset. There are eight of triple-plus-pairs type, whose elementary coefficient is 29, and the coefficient at eight pairs and five triples is −6304.",
+      "difficulty": "advanced",
+      "mission": "li-coefficient-sign",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/li-coefficient-sign/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/li-coefficient-sign/NOVELTY.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/li-coefficient-sign/LEAN.md",
+      "catalogue": [
+        "li-coefficient-sign"
+      ]
+    },
+    {
       "id": "liang-03123-slice",
       "title": "Complete bulk and normalized edge rule for Liang’s $0.3123$ slice",
       "status": "written_unformalized",
@@ -1986,6 +2073,20 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/LopezPousoSegura.lean",
       "catalogue": [
         "lopez-pouso-segura-quadrature"
+      ]
+    },
+    {
+      "id": "lower-oriented-general-position-np-hardness",
+      "title": "NP-completeness of deciding whether an orientation has general-position number two",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/html/2604.15909v1#S5.Thmtheorem3",
+      "scope": "The two languages are NP-complete under polynomial-time many-one reductions. The first accepts all graphs with a general-position-number-two orientation. The second requires in addition a planar bipartite graph with exactly two leaves and otherwise degree three.",
+      "difficulty": "advanced",
+      "mission": "lower-oriented-general-position-np-hardness",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/lower-oriented-general-position-np-hardness/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/lower-oriented-general-position-np-hardness/AUDIT.md",
+      "catalogue": [
+        "lower-oriented-general-position-np-hardness"
       ]
     },
     {
@@ -2075,6 +2176,21 @@
       ]
     },
     {
+      "id": "meylender-thalmaier-truncated-square",
+      "title": "A parallelogram beats the proposed truncated-square optimum",
+      "status": "written_lean_incomplete",
+      "source": "https://arxiv.org/pdf/2603.12495v2#page=25",
+      "scope": "For every 0<a<1 there is b₀<1 such that for every b in (b₀,1) with b>0, the displayed parallelogram has covering scale one and inverse ratio (2−ab)/(2−a), strictly below the inverse ratio of the source’s trapezoid.",
+      "difficulty": "advanced",
+      "mission": "meylender-thalmaier-truncated-square",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/meylender-thalmaier-truncated-square/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/meylender-thalmaier-truncated-square/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/meylender-thalmaier-truncated-square/FORMALIZATION.md",
+      "catalogue": [
+        "meylender-thalmaier-truncated-square"
+      ]
+    },
+    {
       "id": "minc-problem-18-fpras",
       "title": "Minc Problem 18: randomized approximation of the Perron root",
       "status": "written_unformalized",
@@ -2099,6 +2215,20 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/misere-domination-game/AUDIT.md",
       "catalogue": [
         "misere-domination-game"
+      ]
+    },
+    {
+      "id": "mobile-general-position-complexity",
+      "title": "PSPACE-completeness of mobile general-position cover problems",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/html/2501.19385v5#S6",
+      "scope": "Each of the three binary languages is PSPACE-complete under polynomial-time many-one reductions on diameter-two graphs with more than half of the vertices universal.",
+      "difficulty": "advanced",
+      "mission": "mobile-general-position-complexity",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/mobile-general-position-complexity/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/mobile-general-position-complexity/AUDIT.md",
+      "catalogue": [
+        "mobile-general-position-complexity"
       ]
     },
     {
@@ -2173,6 +2303,21 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/normalized-nordhaus-gaddum/REVIEW.md",
       "catalogue": [
         "normalized-nordhaus-gaddum"
+      ]
+    },
+    {
+      "id": "novelli-thibon",
+      "title": "The signed Schur-coefficient monomial product of Novelli–Thibon",
+      "status": "written_lean_incomplete",
+      "source": "https://arxiv.org/html/2502.09072v2#S5.SS7",
+      "scope": "For every partition μ of n≥1, the finite-alphabet modified Macdonald family has Laurent Schur coordinates. For each Schur index λ, the signed q-exponent sum is the tableau count d_λ times the sum of binomial(μ_r,2). The signed t_j-exponent sum is d_λ times μ_(j+1) for every leg parameter j.",
+      "difficulty": "advanced",
+      "mission": "novelli-thibon",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/novelli-thibon/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/novelli-thibon/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/novelli-thibon/FORMALIZATION.md",
+      "catalogue": [
+        "novelli-thibon"
       ]
     },
     {
@@ -2711,6 +2856,20 @@
       ]
     },
     {
+      "id": "steinerberger-flat-torus-length",
+      "title": "Attainment and unbounded optimal lengths for closed geodesics on flat tori",
+      "status": "written_unformalized",
+      "source": "https://doi.org/10.1017/S0004972718001636",
+      "scope": "In any positive dimension, every real continuous function periodic under all integer coordinate translations has a primitive integer direction and base point attaining the maximum absolute closed-geodesic average over all nonzero closed directions. [Attainment proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steinerberger-closed-geodesic-compactness/ATTAINMENT.md)",
+      "difficulty": "advanced",
+      "mission": "steinerberger-flat-torus-length",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steinerberger-closed-geodesic-compactness/LENGTH.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steinerberger-closed-geodesic-compactness/REVIEW.md",
+      "catalogue": [
+        "steinerberger-closed-geodesic-compactness"
+      ]
+    },
+    {
       "id": "steinerberger-greedy-fourier",
       "title": "Steinerberger’s sharp greedy-energy Fourier growth",
       "status": "written_lean_incomplete",
@@ -2723,6 +2882,20 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/SteinerbergerGreedy.lean",
       "catalogue": [
         "steinerberger-greedy-fourier"
+      ]
+    },
+    {
+      "id": "steinerberger-one-sided-delay-rigidity",
+      "title": "Exact least periods in Steinerberger’s one-sided delay equation",
+      "status": "written_unformalized",
+      "source": "https://www.impan.pl/shop/en/publication/transaction/download/product/91307#page=13",
+      "scope": "For every T>0 such that 1 is no integer multiple of T, there is a smooth real function of least positive period T with both signs and mean zero over a period. It solves the one-sided equation at every negative point, is no constant plus one sinusoidal mode, and has exactly two simple zeros per period.",
+      "difficulty": "advanced",
+      "mission": "steinerberger-one-sided-delay-rigidity",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steinerberger-one-sided-delay-rigidity/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steinerberger-one-sided-delay-rigidity/AUDIT.md",
+      "catalogue": [
+        "steinerberger-one-sided-delay-rigidity"
       ]
     },
     {
@@ -2854,6 +3027,21 @@
       "deferred_reason": "The exact equality classification was previously resolved externally and the repository retains its later derivation as an archive."
     },
     {
+      "id": "tom-vailaya-weighted-trace",
+      "title": "The weighted forest-triple trace equals the closure chromatic quasisymmetric function",
+      "status": "written_lean_incomplete",
+      "source": "https://arxiv.org/pdf/2503.19344#page=29",
+      "scope": "For every naturally labelled unit interval graph on n≥2 vertices, every finite positive alphabet size, all real color weights and all real ascent parameters, the weighted closure enumerator equals the sum of the signed weighted forest-triple diagonal entries indexed 1 through n−1.",
+      "difficulty": "advanced",
+      "mission": "tom-vailaya-weighted-trace",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/tom-vailaya-weighted-trace/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/tom-vailaya-weighted-trace/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/tom-vailaya-weighted-trace/FORMALIZATION.md",
+      "catalogue": [
+        "tom-vailaya-weighted-trace"
+      ]
+    },
+    {
       "id": "two-difference-motzkin",
       "title": "Exact two-difference Motzkin density in compact abelian groups",
       "status": "lean_complete",
@@ -2924,6 +3112,20 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/barrett-evans-hall-kempton-se/AUDIT.md",
       "catalogue": [
         "barrett-evans-hall-kempton-se"
+      ]
+    },
+    {
+      "id": "wild-number-complete-graphs",
+      "title": "The wild number of complete graphs of order at least 155",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/html/2610.22142v1",
+      "scope": "For n≥155 and every proper edge coloring of K_n using n−1 colors at even n and n colors at odd n, the least number of edges added to every color class to make them all spanning connected is floor(4·ceil(n/2)/3).",
+      "difficulty": "advanced",
+      "mission": "wild-number-complete-graphs",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/wild-number-complete-graphs/IMPROVEMENT.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/wild-number-complete-graphs/README.md",
+      "catalogue": [
+        "wild-number-complete-graphs"
       ]
     },
     {

@@ -1,0 +1,62 @@
+{
+  "name": "NP-completeness of deciding whether an orientation has general-position number two",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeLowerOrientedGeneralPositionComplexity.np_complete",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeLowerOrientedGeneralPositionComplexity",
+      "title": "NP-completeness of deciding whether an orientation has general-position number two — definitions",
+      "file": "Definitions/Def_Prove2MeLowerOrientedGeneralPositionComplexity.lean",
+      "natural_language_statement": "The computational model is Mathlib’s deterministic finite-state Post-Turing machine with blank, binary input symbols and a finite work alphabet. Configurations track the actual two-way head coordinate. A polynomial-time reduction halts with its binary output on the right of the final head. Polynomial space bounds all head coordinates along each terminating run. NP uses polynomial-length binary certificates and deterministic polynomial-time verification. Graphs are encoded by a self-delimiting order and their full binary adjacency matrix. General position forbids three distinct members along one shortest walk. Diameter two requires all pairs to be at distance at most two and some pair to be at distance two. The orientation assigns one direction to each edge. On at least two vertices any two-element set is in general position, so all such sets having at most two elements gives exact value two. A planar drawing uses actual continuous injective arcs with intersections only at common endpoints. The Hamiltonian path is an ordering of all vertices with adjacent successive vertices.",
+      "source": "Chandran–Di Stefano–Erskine–Haritha–Thomas–Tuite, Conjecture 5.3, https://arxiv.org/html/2604.15909v1#S5.Thmtheorem3",
+      "tags": [
+        "computational-complexity",
+        "oriented-graphs",
+        "general-position",
+        "hamiltonian-paths"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "76f2960b338b1a2087f476b5e8efb60dcef6a5599817af197489c8ff600f6d8d"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeLowerOrientedGeneralPositionComplexity.np_complete",
+      "title": "General and planar bipartite two-leaf NP-completeness",
+      "file": "missions/lower-oriented-general-position-np-hardness/goal.lean",
+      "natural_language_statement": "The two languages are NP-complete under polynomial-time many-one reductions. The first accepts all graphs with a general-position-number-two orientation. The second requires in addition a planar bipartite graph with exactly two leaves and otherwise degree three. [Original source](https://arxiv.org/html/2604.15909v1#S5.Thmtheorem3) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/lower-oriented-general-position-np-hardness/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/lower-oriented-general-position-np-hardness/AUDIT.md)",
+      "source": "Chandran–Di Stefano–Erskine–Haritha–Thomas–Tuite, Conjecture 5.3, https://arxiv.org/html/2604.15909v1#S5.Thmtheorem3",
+      "tags": [
+        "computational-complexity",
+        "oriented-graphs",
+        "general-position",
+        "hamiltonian-paths"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "6a7310ace0890dd5c3bde116c28f9fc02e1ae606cb9db30aa0ebc12a1b413069"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeLowerOrientedGeneralPositionComplexity.two_leaf_equivalence",
+      "title": "Two leaves force a spanning Hamiltonian path at value two",
+      "file": "missions/lower-oriented-general-position-np-hardness/two-leaf-equivalence.lean",
+      "natural_language_statement": "For every graph with exactly two leaves, an orientation of directed general-position number two exists exactly when the graph has a spanning Hamiltonian path. [Original source](https://arxiv.org/html/2604.15909v1#S5.Thmtheorem3) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/lower-oriented-general-position-np-hardness/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/lower-oriented-general-position-np-hardness/AUDIT.md)",
+      "source": "Chandran–Di Stefano–Erskine–Haritha–Thomas–Tuite, Conjecture 5.3, https://arxiv.org/html/2604.15909v1#S5.Thmtheorem3",
+      "tags": [
+        "computational-complexity",
+        "oriented-graphs",
+        "general-position",
+        "hamiltonian-paths"
+      ],
+      "readback": "two-leaf-equivalence-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "d35df3e4883a0758fc7ba02826d164327cb85e1b8111b1d90087076e735209cd"
+    }
+  ]
+}

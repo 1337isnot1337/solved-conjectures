@@ -1,0 +1,62 @@
+{
+  "name": "A parallelogram beats the proposed truncated-square optimum",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "discrete-geometry"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeMeylenderThalmaierTruncatedSquare.better_near_boundary",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeMeylenderThalmaierTruncatedSquare",
+      "title": "A parallelogram beats the proposed truncated-square optimum — definitions",
+      "file": "Definitions/Def_Prove2MeMeylenderThalmaierTruncatedSquare.lean",
+      "natural_language_statement": "The cut square is defined by the literal two leg lengths and affine line. Coverage means containing some translate of each scaled unit horizontal segment, unit vertical segment, normal triangle, and its reflection. The source identifies the supremum common scale with capacity for this class. Area is planar Lebesgue measure. The trapezoid expression uses the source’s alpha, beta, and gamma parameters.",
+      "source": "Balitskiy–Mitrofanov–Polyanskii, §6.2 Conjecture 6.1 and Theorem 3.3, https://arxiv.org/pdf/2603.12495v2#page=25",
+      "tags": [
+        "convex-geometry",
+        "symplectic-capacity",
+        "truncated-square",
+        "covering"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "b2d4392a469f2f79fd7869cbcdfa7ddd14af7be4b32433746f3835fe40ca5188"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeMeylenderThalmaierTruncatedSquare.better_near_boundary",
+      "title": "The actual cover has scale one and improves the proposed trapezoid",
+      "file": "missions/meylender-thalmaier-truncated-square/goal.lean",
+      "natural_language_statement": "For every 0<a<1 there is b₀<1 such that for every b in (b₀,1) with b>0, the displayed parallelogram has covering scale one and inverse ratio (2−ab)/(2−a), strictly below the inverse ratio of the source’s trapezoid. [Original source](https://arxiv.org/pdf/2603.12495v2#page=25) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/meylender-thalmaier-truncated-square/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/meylender-thalmaier-truncated-square/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/meylender-thalmaier-truncated-square/FORMALIZATION.md)",
+      "source": "Balitskiy–Mitrofanov–Polyanskii, §6.2 Conjecture 6.1 and Theorem 3.3, https://arxiv.org/pdf/2603.12495v2#page=25",
+      "tags": [
+        "convex-geometry",
+        "symplectic-capacity",
+        "truncated-square",
+        "covering"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "68e7f124f90d15d142fcd8890988702c1cab2f47cd717885d148fc9969d4b642"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeMeylenderThalmaierTruncatedSquare.strict_universal_bound",
+      "title": "Every convex body has ratio strictly below one in a genuine cut",
+      "file": "missions/meylender-thalmaier-truncated-square/strict-universal-bound.lean",
+      "natural_language_statement": "For 0<a,b<1 and any compact convex planar body with nonempty interior, the square of its source-equivalent covering scale is strictly below twice the product of its area and the truncated square’s area. [Written strict bound](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/meylender-thalmaier-truncated-square/STRICT-BOUND.md) [Original source](https://arxiv.org/pdf/2603.12495v2#page=25) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/meylender-thalmaier-truncated-square/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/meylender-thalmaier-truncated-square/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/meylender-thalmaier-truncated-square/FORMALIZATION.md)",
+      "source": "Balitskiy–Mitrofanov–Polyanskii, §6.2 Conjecture 6.1 and Theorem 3.3, https://arxiv.org/pdf/2603.12495v2#page=25",
+      "tags": [
+        "convex-geometry",
+        "symplectic-capacity",
+        "truncated-square",
+        "covering"
+      ],
+      "readback": "strict-universal-bound-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "8de4208c98c412a608bec756846d3b14a951b94f8bfc3e5476d862a81c0f8175"
+    }
+  ]
+}

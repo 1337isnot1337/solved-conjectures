@@ -1,0 +1,7 @@
+For every natural number n, the complete edges are the unordered pairs of distinct indices among the natural numbers less than n. The edge set is empty when n = 0 or n = 1.
+
+For every natural number n the number of colors is n − 1 when n has remainder zero modulo two and n otherwise. The subtraction is truncated at zero, so the value is zero at n = 0 and one at n = 1.
+
+For every natural number n and assignment c from the unordered pairs of distinct indices less than n to the natural-number indices less than the number of colors, the properness condition is as follows. The number of colors is n − 1 for even n and n for odd n, with natural subtraction truncated at zero. An assignment of colors to the unordered pairs of distinct vertex indices is proper when any distinct pairs sharing a vertex have different colors. This is vacuous when the complete graph has no edges.
+
+For every natural number n, assignment c of colors to the complete edges on the indices less than n, and set W of unordered pairs on those indices, the color-connecting condition is as follows. The number of colors is n − 1 for even n and n for odd n, with natural subtraction truncated at zero. For each color index, require that the graph on all n vertices be connected when its edges are exactly the unordered pairs of distinct vertices that belong to W or are assigned that color by c. Pairs with repeated endpoints in W do not create edges. A color index unused by c still has to meet the requirement. At n = 0 the condition is vacuous because there are no color indices.

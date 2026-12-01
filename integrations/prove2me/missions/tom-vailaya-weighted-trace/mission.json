@@ -1,0 +1,45 @@
+{
+  "name": "The weighted forest-triple trace equals the closure chromatic quasisymmetric function",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeTomVailayaWeightedTrace.weighted_trace",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeTomVailayaWeightedTrace",
+      "title": "The weighted forest-triple trace equals the closure chromatic quasisymmetric function — definitions",
+      "file": "Definitions/Def_Prove2MeTomVailayaWeightedTrace.lean",
+      "natural_language_statement": "For the closure, enumerate actual colorings with equal endpoints. Keep one vertex weight for that shared color and keep the ascent and properness check for each original directed arc. For diagonal j append j−1 vertices along a forced path from the original last vertex. Each forest chooses at most one larger parent per original nonterminal vertex. The canonical tree order starts with the smallest available vertex of each component and then repeatedly chooses the least unlisted forest neighbor. Consecutive composition sections encode the parts within each ordered tree. The first part of the first tree is j and the last part of the tree containing the original final vertex is at least j. The sign, inversion exponent, elementary factors and leading q-integers match the published weight.",
+      "source": "Tom–Vailaya, published Conjecture 74 and arXiv Conjecture 5.16, Definition 21, https://arxiv.org/pdf/2503.19344#page=29",
+      "tags": [
+        "chromatic-quasisymmetric-functions",
+        "natural-unit-interval-graphs",
+        "forest-triples",
+        "matrix-traces"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "a2f86600909b84c58c323967f8d1d9a4d28556f1b177b3516b8a47fa43df06eb"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeTomVailayaWeightedTrace.weighted_trace",
+      "title": "Exact weighted trace in every finite color alphabet",
+      "file": "missions/tom-vailaya-weighted-trace/goal.lean",
+      "natural_language_statement": "For every naturally labelled unit interval graph on n≥2 vertices, every finite positive alphabet size, all real color weights and all real ascent parameters, the weighted closure enumerator equals the sum of the signed weighted forest-triple diagonal entries indexed 1 through n−1. [Original source](https://arxiv.org/pdf/2503.19344#page=29) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/tom-vailaya-weighted-trace/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/tom-vailaya-weighted-trace/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/tom-vailaya-weighted-trace/FORMALIZATION.md)",
+      "source": "Tom–Vailaya, published Conjecture 74 and arXiv Conjecture 5.16, Definition 21, https://arxiv.org/pdf/2503.19344#page=29",
+      "tags": [
+        "chromatic-quasisymmetric-functions",
+        "natural-unit-interval-graphs",
+        "forest-triples",
+        "matrix-traces"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "30274e1db2077ccbc80474f7344d2beb0a275d4dc804d4212090f1080abefc9c"
+    }
+  ]
+}
