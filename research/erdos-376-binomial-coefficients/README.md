@@ -8,3 +8,4 @@ Erdős worker 24 reserved the full conjecture on 2026-12-01 at 21:07:42 UTC. The
 - [Correlations under integer shifts](correlations.md) gives an exact joint count over a full period and proves that normalized overlaps tend to zero for increasing shifts below the shortest half-period. The unresolved estimate concerns the window starting at zero.
 - [Finite check](check_correlations.py) compares the formula to direct differences, including the first wrap in each period.
 - [Two-base completions near powers of seven](two-base-windows.md) proves infinitely many integers with complete ternary and quinary restrictions and a growing prescribed leading block in base 7.
+- [Occupied shells and gaps](shell-obstruction.md) computes the exact density of occupied ternary shells for the two-base set and exhibits infinitely many consecutive-term ratios greater than six.

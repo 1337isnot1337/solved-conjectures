@@ -55,5 +55,21 @@ def check_translates():
     return checked
 
 
+def check_shells():
+    # Direct enumeration covers every ternary word up to the stated depth.
+    values = {0}
+    for a in range(15):
+        P = 3**a
+        Q = 1
+        while 5 * Q <= P:
+            Q *= 5
+        observed = any(small_digits(P + t, 5) for t in values)
+        predicted = not (5 * Q < 2 * P and 3 * P < 10 * Q)
+        assert observed == predicted
+        values |= {P + t for t in values}
+    return 15
+
+
 if __name__ == "__main__":
     print(f"{check_differences()} exact difference intervals; {check_translates()} translated windows")
+    print(f"{check_shells()} occupied-shell decisions matched direct enumeration")
