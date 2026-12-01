@@ -64,6 +64,8 @@ The [block-size frequency theorem](block-sizes.md) proves that two block sizes a
 
 A [divisibility obstruction on point profiles](point-profiles.md) limits designs whose points see identical counts of each block size to $X^{1/2+o(1)}$ point counts up to $X$, with a matching exponent from affine planes. On a positive-density set of sizes every prime-order automorphism of a candidate design must fix a point.
 
+A [symmetric-group character calculation](character-test.md) makes all indexed pairwise character matrices positive semidefinite at every sufficiently large order, even with a marked bounded-intersection permutation. The assignments also have actual permutation realizations on all graphs of pair constraints of treewidth at most two.
+
 ## Remaining question
 
 Does the set of orders of planes admitting these bounded intersections have bounded gaps for some fixed $K$? Prime-power orders supply such sets through conics, but have arbitrarily long gaps. The embedding theorem gives a conditional negative answer if all plane orders are prime powers. The equivalence above supplies neither an unconditional gap theorem nor planes of non-prime-power order.
