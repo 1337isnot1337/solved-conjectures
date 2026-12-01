@@ -10,4 +10,5 @@
 - [Inverse congruence cover](inverse-cover.md) derives a necessary condition for every zero-density base using the prime-pair sieve and a finite linear program.
 - [Weighted divisor sums](divisor-energy.md) give a necessary simultaneous condition on differences from a common list of shifts at a candidate base.
 - [Integer-base controls](positive-controls.md) show why a cheap dictionary cannot, by itself, disprove positive density at a particular base.
+- [Short returns for rational bases](rational-returns.md) give a common rational center and a divisibility constraint when exponents revisit a residue.
 - [Prior-work and coordination audit](prior-art.md) records the full quantifier and the scope of earlier results.
