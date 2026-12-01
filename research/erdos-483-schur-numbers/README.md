@@ -42,7 +42,7 @@ This gives $|X|/(N+1)=O(t^{-1/5})$. For example $\eta=1/100$ works for all suffi
 
 The construction leaves a small set of additional colours. An adaptive proof could exploit one of these colours before inspecting the others. The theorem also leaves open what happens in partitions attaining $S(k)$. A full answer requires either a common-domain argument controlling the whole partition or a family with unbounded $\log N/k$.
 
-The [every-colour reduction](every-colour.md) strengthens the construction to all colours and preserves the original growth rate.
+The [every-colour reduction](every-colour.md) strengthens the construction to all colours and preserves the original growth rate. The [uniform progression result](subexponential-steps.md) allows any prescribed subexponential step bound and identifies an upper-bound route with exceptional distances.
 
 ## Prior-art and claim receipt, 1 December 2026
 
