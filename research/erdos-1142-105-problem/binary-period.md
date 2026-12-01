@@ -12,7 +12,7 @@ Let $n>8$ satisfy the all-prime condition in Erdős #1142 and put $K=\lfloor\log
 
 Assume the quantitative Artin conjecture for base 2, which follows from the generalized Riemann hypotheses in Hooley's theorem. Let $A=0.3739558\ldots$ be Artin's constant. For every fixed $\theta$ between $1/2$ and $1-\tfrac12\exp(1/4-A)$, with the upper endpoint excluded, any sufficiently large candidate has $\gg_\theta K^\theta/\log K$ distinct prime factors of $h$ in $(K^\theta,K]$. Their product is at least $\exp(c_\theta K^\theta)$ for some $c_\theta>0$. The exponent $\theta=0.55$ is admissible.
 
-In particular, under that hypothesis, any sufficiently large odd divisor $n$ of $2^m-1$ or $2^m+1$ has an allowed nonprime difference whenever $m$ has no prime factor in $(K^{0.55},K]$. This places no upper bound on $m$. The same conclusion follows if $m\le\exp(K^{0.54})$, regardless of its factorization. An odd divisor of $2^m+1$ has $h\mid 2m$, and an odd divisor of $2^m-1$ has $h\mid m$. The full 105 problem also allows periods containing all the required factors.
+In particular, under that hypothesis, any sufficiently large odd divisor $n$ of $2^m-1$ has an allowed nonprime difference whenever $m$ has no prime factor in $(K^{0.55},K]$. This places no upper bound on $m$. The same conclusion follows if $m\le\exp(K^{0.54})$, regardless of its factorization. Indeed $h\mid m$ for such a divisor. Every divisor above 105 of $2^m+1$ is [excluded unconditionally](dyadic-quotients.md) by the forced divisibility by 15. The full 105 problem also allows periods containing all the required factors.
 
 ## The weight in shifted primitive-root primes
 
