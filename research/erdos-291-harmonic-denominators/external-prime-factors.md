@@ -41,3 +41,24 @@ Every prime contributing to $`u_n/E_n`$ belongs to $`S(X)`$. Multiplying the uni
 The additional exclusion of indices for which $`n+1`$ is prime costs a set of density zero. At every remaining index with $`E_n>1`$, each prime dividing $`E_n`$ generates a nonterminal root. In fact there are $`\gg \log Y/(\log\log Y)^2`$ distinct primes up to $`Y`$ with a nonterminal root for sufficiently large $`Y`$. To see this, sum $`\log E_n`$ over $`X<n\le2X`$ with $`n+1`$ composite. The total is $`\gg X^2`$. Each contributing prime is at most $`e^{C'X}`$ and supplies at most $`O(X\log^2 X)`$ by the valuation estimate. Take $`X=(\log Y)/C'`$.
 
 Even a numerator with a single enormous prime factor can generate very little logarithmic cancellation weight. The argument controls the mass $`\sum v_p(u_n)\log p`$ of the prime factors. A proof of full denominator equality still needs control of their positions in $`[np^a,(n+1)p^a)`$.
+
+## Mean size of the cancellation primes
+
+Let $`\mathop{\mathrm{rad}}(q)`$ be the product of the distinct prime divisors of $`q`$. The external factors just proved to exist give an unconditional lower bound
+```math
+\frac1{\log X}\sum_{n\le X}\frac{\log\mathop{\mathrm{rad}}(q_n)}{n}
+\ \ge\ (2-o(1))\log\log X .
+```
+One copy of the main term comes from the terminal digits, the other from nonterminal ones. This average allows cancellation primes of very different sizes. It gives no bound on how often $`q_n=1`$.
+
+Put $`T=\log X`$. For any bad digit $`d`$ in base $`p`$, complete occupied periods in logarithmic time give at least $`(T-2\log p)\log(1+1/d)`$ toward the integral of $`\log\mathop{\mathrm{rad}}(q_{\lfloor e^t\rfloor})`$ on $`[0,T]`$ whenever $`2\log p\le T`$. Each time a prime occurs it contributes $`\log p`$, and distinct digits of the same base have disjoint intervals. The integral is at most the discrete weighted sum, since $`\log(1+1/n)\le1/n`$. [Logarithmic periods](log-density.md)
+
+For terminal digits $`d=p-1`$, sum this estimate over odd primes $`p\le e^{T/2}`$. The classical prime sums $`\sum_{p\le y}1/p=\log\log y+O(1)`$ and $`\sum_{p\le y}(\log p)/p=O(\log y)`$ give $`T\log T-O(T)`$.
+
+For each integer $`d\ge2`$ with $`E_d>1`$ and $`d+1`$ composite, choose one prime $`p>d+1`$ dividing $`u_d`$. It has $`\log p\le C d`$. Use all such $`d\le T/(2C)`$ and add their nonterminal digit contributions. The indices with $`E_d=1`$ have a convergent reciprocal sum by the exceptional-count bound above. The indices with $`d+1`$ prime cost at most $`O(\log\log(3T))`$ in reciprocal mass. The error from subtracting the initial periods is $`O(\sum_{d\le T/(2C)}d/d)=O(T)`$. This gives a further $`T\log T-O(T\log\log(3T))`$. No digit counted in the terminal contribution is used again. Combining the estimates proves the lower bound.
+
+## What polynomial-size external factors would require
+
+Fix $`1<a<3/2`$ and $`0<b<(6-4a)/5`$. For a set of indices of natural density one, either $`u_n`$ has a prime factor exceeding $`n^a`$, or there exists $`n<p\le n^a`$ with $`v_p(u_n)>n^b`$. In particular Boyd's conjecture that no fourth prime power divides any reduced harmonic numerator would imply that almost every $`u_n`$ has a prime factor larger than $`n^a`$ for each fixed $`a<3/2`$ with $`a>1`$. The disjunction is unconditional. [Carofiglio, Cherubini and Gambini, Conjecture 1.3](https://arxiv.org/abs/2503.15714)
+
+For $`X<n\le2X`$ and $`n<p\le n^a`$, divide the primes into dyadic blocks $`[P,2P]`$ with $`P\asymp X`$ or $`X\ll P\ll X^a`$. A contributing $`n`$ is in $`B_p\cap[1,2X]`$. In the [triple estimate](root-clusters.md) take $`H\asymp(PX)^{1/5}`$ and $`D_p=\min(p-1,\lfloor2X\rfloor)`$. The number of prime-index incidences is $`O((P+(PX)^{4/5})/\log P)`$ per block. After weighting by $`\log p`$ and summing dyadically this is $`O(X^{4(1+a)/5})`$. Capping each exponent at $`(2X)^b`$ consequently yields total logarithmic mass $`O(X^{b+4(1+a)/5})=o(X^2)`$. But $`\log E_n\sim n`$ at natural density one. If neither alternative held, the capped contribution at each such typical index would be at least a constant times $`X`$. Only $`o(X)`$ indices in the block can meet that condition.
