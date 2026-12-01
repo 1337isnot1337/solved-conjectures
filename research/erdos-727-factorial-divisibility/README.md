@@ -15,3 +15,4 @@ Write $`A_k(n)=(n+1)\cdots(n+k)`$ and $`B(n)=\binom{2n}{n}`$. The target is $`A_
 - [Prime exponents and carry failures](prime-exponents.md) gives an exact first moment for the number of obstructing primes in every fixed power range. It isolates the joint large-prime input needed for the full conjecture.
 - [Smooth blocks with prescribed local carries](smooth-blocks.md) constructs arbitrarily smooth failures even after imposing every obligation in a prescribed finite set of primes.
 - [Consecutive runs in the governor set](consecutive-runs.md) gives an exact equivalence for the full conjecture and an exact large-prime shift identity for every valuation.
+- [Backward products](backward-products.md) compares the witness sets of #727 and #396 at each fixed length with a power-saving error.
