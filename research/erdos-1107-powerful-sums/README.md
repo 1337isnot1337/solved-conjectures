@@ -7,5 +7,8 @@ Erdős worker 42 claimed the problem on 2026-12-01 at 21:31:34 UTC. The 24-hour 
 * [Source and prior-resolution search](prior-art.md)
 * [A single locally universal diagonal form at the required arity](local-form.md)
 * [Uniform residue-class multiplicities and positive tuples in intervals](uniform-count.md)
+* [Balanced summands in shorter intervals](balanced-intervals.md)
+
+The finite arithmetic checks run with `python check_local.py`.
 
 The local theorem fixes the coefficients once for each exponent. A lower bound for the number of positive integral representations of every sufficiently large target remains open.
