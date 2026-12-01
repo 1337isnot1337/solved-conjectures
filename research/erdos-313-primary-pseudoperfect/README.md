@@ -39,3 +39,5 @@ For two-coordinate rational formulas, the exact congruence conditions for prime 
 For arbitrary bounded gap schedules and fixed initial numerator, each further successful two-prime step costs two additional powers of the logarithm in an unconditional upper bound on the number of possible seeds. [Polynomial sieve proof](count-seeds.md)
 
 For solutions on arbitrary prime supports, cutting off unusually many prime factors improves the global and long-interval upper counts. The tail estimate costs only the square root of the interval length times an arbitrary negative power of its ambient logarithm. [Full-support counting proof and range](full-support-count.md)
+
+A variable-width construction extends any positive-deficit squarefree prefix to an infinite nested sequence with power-small reciprocal error and exactly one exceptional prime factor. Starting from an even prefix, the residual can simultaneously tend to one modulo every fixed integer. [Construction, exponents and exact final-prime gap](one-exception.md)
