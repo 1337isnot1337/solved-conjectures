@@ -21,7 +21,7 @@ Under the same hypotheses, two distinct vertices of $X$ have at most two common 
 
 Indeed the sum of binomial degree moments in the quotient is at most $\binom{a/2}{2}+2C$. The quotient $X$ degree at a collapsed vertex equals the $A$ degree of either copy, while the quotient $X$ degree at a singleton is half of its $A$ degree. Multiply the quadratic moment by eight and use the linear degree bounds from the [coupled count](coupled-degree-count.md).
 
-For instance, realizing the [rational moment profile](mixed-codegrees.md#a-limitation-of-the-moment-bounds) with asymptotically shared cross edges and full matchings would require
+For instance, within the fully shared, full-matching subclass, a sequence whose normalized quadratic moments tend to the values of the [rational moment profile](mixed-codegrees.md#a-limitation-of-the-moment-bounds) would require
 
 ```math
  C\ge \left(\frac{253}{640000}-o(1)\right)n^2.
@@ -39,7 +39,15 @@ For an arbitrary graph in the paired class, let $d,d'$ be the $B$ degrees of a m
  \le b^2+O(n^{3/2}),\qquad b=|B|.
 ```
 
-Let $s$ be the number of cross edges that appear at just one member of their pair, summed over all pairs. The last sum is at least $s^2/(2a)$ when $a>0$. Each term is at least $((d-c)^2+(d'-c)^2)/2$, and Cauchy–Schwarz over the $a$ summands gives the bound. Thus any sequence approaching equality in the weighted singleton moment has $s=o(n^{3/2})$ and can make its cross edges shared by deleting only that many. No corresponding claim about completing partial matchings between pairs is used.
+Let $s$ be the number of cross edges that appear at just one member of their pair, summed over all pairs. The last sum is at least $s^2/(2a)$ when $a>0$. Each term is at least $((d-c)^2+(d'-c)^2)/2$, and Cauchy–Schwarz over the $a$ summands gives the bound. Thus any sequence approaching equality in the weighted singleton moment has $s=o(n^{3/2})$ and can make its cross edges shared by deleting only that many.
+
+Let $\Delta$ be the sum of the penalties in the displayed inequality. In the [mixed-codegree bound](mixed-codegrees.md#three-moment-bounds), substitute the refined inequality into the weighted sum of squares. With $q=b/n$, $p=1-q$, $k=(15-9q)/20$, and $\mu=(2-k)^2+(1/k-2+k)^2$, it gives
+
+```math
+ \frac{(2e(G))^2}{n^3}\le F(q)-2k^2(p+q\mu)\frac{\Delta}{n^2}+O(n^{-1/2}).
+```
+
+The coefficient of $\Delta/n^2$ is uniformly positive. Thus a sequence reaching the supremum of this Cauchy–Schwarz relaxation, if any such sequence exists, must have a negligible proportion of its edges split between the paired neighborhoods. This step does not address the completion of partial matchings between pairs.
 
 ## Collapsing the full signed affine construction
 
