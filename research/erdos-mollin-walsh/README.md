@@ -14,6 +14,8 @@ The [least-witness theorem](least-witness.md) constructs pairs of powerful outer
 
 A [varying-base construction](large-simple-prime.md) forces a specified larger prime to have exponent one while excluding all such primes up to a constant times the square of the double logarithm.
 
+The [terminal-prime descent](terminal-primes.md) bounds each nonfundamental odd index of a powerful Pell term by ranks of primes that occur at least three times at their first occurrence.
+
 ## Statement
 
 Let `x≥2` and `k≥1`, and suppose `x^k−1,x^k,x^k+1` are all powerful. Necessarily `x` is even, because the only triple of consecutive residues modulo 4 avoiding the residue 2 has middle residue 0. Write `k=2^t m` with `m` odd and put `y=x^(2^t)`. A prime `q∤x` is *super-Wieferich to base x* if `q³|x^(q−1)−1`.
