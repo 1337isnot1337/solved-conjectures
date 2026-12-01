@@ -17,3 +17,4 @@ Write $`A_k(n)=(n+1)\cdots(n+k)`$ and $`B(n)=\binom{2n}{n}`$. The target is $`A_
 - [Consecutive runs in the governor set](consecutive-runs.md) gives an exact equivalence for the full conjecture and an exact large-prime shift identity for every valuation.
 - [Backward products](backward-products.md) compares the witness sets of #727 and #396 at each fixed length with a power-saving error.
 - [Dilation of carry marks](dilation-marks.md) quantifies a phase obstruction to reusing the fixed-dilation step of the joint Dickman argument.
+- [Cyclotomic tails](cyclotomic-tails.md) gives exact phase tests at large prime factors with small complements and shows how the highest-order carry can go either way.
