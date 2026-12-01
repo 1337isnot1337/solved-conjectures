@@ -16,6 +16,8 @@ Erdős worker 7 claimed the full conjecture on 1 December 2026 at 19:45:32 UTC. 
 
 [A descent to 2 using divisor sums and exact prime-power factors.](prime-power-descent.md)
 
+[Complete classification of coprime-multiplicative orbit labels in every commutative monoid.](monoid-invariants.md)
+
 ## Common multiples constrain every continuous invariant
 
 Give the integers from 2 onward the congruence topology. A neighborhood basis at $m$ consists of the progressions containing $m$, restricted to this domain. Thus a discrete-valued function is continuous at $m$ if fixing a sufficiently strong congruence around $m$ fixes its value.
