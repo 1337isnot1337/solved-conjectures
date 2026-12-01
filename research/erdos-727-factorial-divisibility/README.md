@@ -18,3 +18,4 @@ Write $`A_k(n)=(n+1)\cdots(n+k)`$ and $`B(n)=\binom{2n}{n}`$. The target is $`A_
 - [Backward products](backward-products.md) compares the witness sets of #727 and #396 at each fixed length with a power-saving error.
 - [Dilation of carry marks](dilation-marks.md) quantifies a phase obstruction to reusing the fixed-dilation step of the joint Dickman argument.
 - [Cyclotomic tails](cyclotomic-tails.md) gives exact phase tests at large prime factors with small complements and shows how the highest-order carry can go either way.
+- [Joint carry phases](joint-phases.md) proves an unconditional distribution across several marked primes when their product has a power margin below the counting interval.
