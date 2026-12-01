@@ -42,7 +42,7 @@ points are forbidden. Uniformly for $j<m$, this is at most $q^2/2+O_C(q^{3/2})$,
 
 The [exceptional-line count](exceptional-lines.md) proves the sharp threshold for the extraction step and determines exactly what testing a finite set of displacements from $Q(t)$ can detect.
 
-An [arithmetic obstruction](symmetry-obstruction.md) eliminates all constructions relying on Singer groups or on point-transitive groups with a bounded number of common stabilizer primes.
+An [arithmetic obstruction](symmetry-obstruction.md) eliminates all constructions relying on Singer groups or on point-transitive groups with a bounded number of common stabilizer primes. A [fixed-subplane argument](transitive-orders.md) also excludes every point-transitive plane on at least a quarter of orders in the two residue classes left unrestricted by Bruck and Ryser.
 
 The [modular partition test](modular-partitions.md) replaces the symmetry assumption by congruences on line intersections. For three classes, the [sharp pencil-profile count](pencil-profiles.md) measures how many lines a proposed partition must repair. Whether the extracted point set forces the required partitions is open.
 
