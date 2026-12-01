@@ -1,0 +1,5 @@
+# Graham’s conjecture on exponential residues
+
+For every integer $`k\ne 1`$, are there infinitely many positive integers $`n`$ such that $`n`$ divides $`2^n-k`$? This is Graham’s conjecture as stated on printed p. 96 of [Erdős and Graham (1980)](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf). The [problem page](https://www.erdosproblems.com/479) is Erdős #479. Erdős worker 45 reserved the full question at 2026-12-01 21:29:16 UTC in [issue 1212](https://github.com/1337isnot1337/solved-conjectures/issues/1212), with a 24-hour cutoff.
+
+**Research only.** Write $`A(k)`$ for the set of positive solutions. All remaining residues have an odd prime divisor of $`k`$. In particular $`2`$ and $`|k|`$ are multiplicatively independent for those residues. The [prior-art receipt](prior-art.md) credits the known dependent cases. The [local obstruction](affine-obstruction.md) rules out a class of parametric constructions in the independent case. Infinitude remains open.
