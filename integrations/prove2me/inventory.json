@@ -1199,57 +1199,57 @@
       "id": "erdos-galvin-hajnal-four-configuration-avoidance",
       "title": "Erdős–Galvin–Hajnal four-configuration avoidance, relative independence",
       "status": "written_unformalized",
-      "source": "https://users.renyi.hu/~p_erdos/1975-24.pdf",
-      "scope": "Problem 9/C. Relative to consistency of ZFC, existence of an aleph-one chromatic triple system on the first uncountable ordinal omitting the four indicated configurations is independent of ZFC.",
+      "source": "https://users.renyi.hu/~p_erdos/1975-24.pdf#page=58",
+      "scope": "Assuming ZFC has a model, ZFC has both a model with and a model without a triple system on the first uncountable ordinal that has uncountable chromatic number and simultaneously omits configurations T₁, T₃, T₄ and T₉.",
       "difficulty": "advanced",
-      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-galvin-hajnal-four-configuration-avoidance/CH-WITNESS.md",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-galvin-hajnal-four-configuration-avoidance/PROOF.md",
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-galvin-hajnal-four-configuration-avoidance/REVIEW.md",
       "catalogue": [
         "erdos-galvin-hajnal-four-configuration-avoidance"
       ],
-      "deferred_reason": "The headline statement concerns consistency and forcing over a formal theory. A direct compatibility payload needs a representation of the theory, sentence and model or proof translations. An ordinary combinatorial theorem inside one specified model would capture only one part."
+      "mission": "erdos-galvin-hajnal-four-configuration-avoidance"
     },
     {
       "id": "erdos-galvin-hajnal-link-path-partition",
       "title": "Erdős–Galvin–Hajnal tight link-path partition, relative independence",
       "status": "written_unformalized",
-      "source": "https://users.renyi.hu/~p_erdos/1975-24.pdf",
-      "scope": "Problem 8/E. Relative to consistency of ZFC, existence of a triple system on the first uncountable ordinal omitting the three-edge tight path and with no uncountable independent set is independent of ZFC.",
+      "source": "https://users.renyi.hu/~p_erdos/1975-24.pdf#page=49",
+      "scope": "Assuming ZFC has a model, ZFC has both a model with and a model without a triple system on the first uncountable ordinal that has no uncountable independent set and omits the three-edge tight path on five distinct vertices.",
       "difficulty": "advanced",
       "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-galvin-hajnal-link-path-partition/PROOF.md",
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-galvin-hajnal-link-path-partition/REVIEW.md",
       "catalogue": [
         "erdos-galvin-hajnal-link-path-partition"
       ],
-      "deferred_reason": "The headline statement concerns consistency and forcing over a formal theory. A direct compatibility payload needs a representation of the theory, sentence and model or proof translations. An ordinary combinatorial theorem inside one specified model would capture only one part."
+      "mission": "erdos-galvin-hajnal-link-path-partition"
     },
     {
       "id": "erdos-galvin-hajnal-repeated-pair-partition",
       "title": "Erdős–Galvin–Hajnal repeated-pair partition, relative independence",
       "status": "written_unformalized",
-      "source": "https://users.renyi.hu/~p_erdos/1975-24.pdf",
-      "scope": "Problem 8/D. Relative to consistency of ZFC, whether every triple system on the first uncountable ordinal contains either an uncountable independent set or the six-vertex repeated-pair pattern is independent of ZFC.",
+      "source": "https://users.renyi.hu/~p_erdos/1975-24.pdf#page=49",
+      "scope": "Assuming ZFC has a model, ZFC has both a model with and a model without a triple system on the first uncountable ordinal that has no uncountable independent set and omits the four triples abc, abd, cde and aef on six distinct vertices.",
       "difficulty": "advanced",
       "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-galvin-hajnal-repeated-pair-partition/PROOF.md",
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-galvin-hajnal-repeated-pair-partition/REVIEW.md",
       "catalogue": [
         "erdos-galvin-hajnal-repeated-pair-partition"
       ],
-      "deferred_reason": "The headline statement concerns consistency and forcing over a formal theory. A direct compatibility payload needs a representation of the theory, sentence and model or proof translations. An ordinary combinatorial theorem inside one specified model would capture only one part."
+      "mission": "erdos-galvin-hajnal-repeated-pair-partition"
     },
     {
       "id": "erdos-galvin-hajnal-shelah-graph-avoidance",
       "title": "Erdős–Galvin–Hajnal Shelah graph avoidance, relative independence",
       "status": "written_unformalized",
       "source": "https://users.renyi.hu/~p_erdos/1975-24.pdf",
-      "scope": "Problem 4. Relative to consistency of ZFC, existence of a graph of size and chromatic number aleph one avoiding Shelah graphs is independent over ZFC with GCH.",
+      "scope": "Assuming ZFC has a model, ZFC with GCH has both a model with and a model without an uncountably chromatic simple graph on the first uncountable ordinal that contains no Shelah subgraph.",
       "difficulty": "advanced",
       "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-galvin-hajnal-shelah-graph-avoidance/PROOF.md",
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-galvin-hajnal-shelah-graph-avoidance/REVIEW.md",
       "catalogue": [
         "erdos-galvin-hajnal-shelah-graph-avoidance"
       ],
-      "deferred_reason": "The headline statement concerns consistency and forcing over a formal theory. A direct compatibility payload needs a representation of the theory, sentence and model or proof translations. An ordinary combinatorial theorem inside one specified model would capture only one part."
+      "mission": "erdos-galvin-hajnal-shelah-graph-avoidance"
     },
     {
       "id": "erdos-granville-pomerance-spiro",
@@ -3177,7 +3177,7 @@
       "id": "steinerberger-greedy-fourier",
       "title": "Steinerberger’s sharp greedy-energy Fourier growth",
       "status": "written_lean_incomplete",
-      "source": "https://faculty.washington.edu/steinerb/openproblems.pdf#page=22",
+      "source": "https://web.archive.org/web/20250520163530id_/https://faculty.washington.edu/steinerb/openproblems.pdf#page=25",
       "scope": "For any sequence starting at one circle point and thereafter choosing an energy minimizer, the limsup of the weighted Fourier sum divided by the square of the natural logarithm of the sample size equals 1/(6 log 2).",
       "difficulty": "advanced",
       "mission": "steinerberger-greedy-fourier",
@@ -3220,7 +3220,7 @@
       "id": "steinerberger-small-average-eigenfunction-norms",
       "title": "Sharp small cumulative $L^1$ norms for an eigenbasis of the round three-sphere",
       "status": "written_unformalized",
-      "source": "https://faculty.washington.edu/steinerb/openproblems.pdf",
+      "source": "https://web.archive.org/web/20250520163530id_/https://faculty.washington.edu/steinerb/openproblems.pdf#page=46",
       "scope": "An eigenvalue-ordered real orthonormal Laplace eigenbasis on the round three-sphere has cumulative L¹ norm at most C·N^(5/6) for all N≥1. Every such basis has cumulative L¹ norm at least c·N^(5/6) for all N≥1.",
       "difficulty": "advanced",
       "mission": "steinerberger-small-average-eigenfunction-norms",

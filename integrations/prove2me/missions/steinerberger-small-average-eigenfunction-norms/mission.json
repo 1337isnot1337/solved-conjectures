@@ -13,7 +13,7 @@
       "title": "Sharp small cumulative $L^1$ norms for an eigenbasis of the round three-sphere — definitions",
       "file": "Definitions/Def_Prove2MeSteinerbergerSmallAverageNorm.lean",
       "natural_language_statement": "The sphere is the Euclidean unit sphere with normalized area measure. Real spherical harmonics of degree k are represented by homogeneous real polynomials of degree k with zero sum of coordinate second derivatives. Their evaluations on the sphere define the integrals and Lp norms. Ordering by degree orders the sphere Laplace eigenvalues k(k+n−1). Spanning each harmonic degree gives the full spectral basis. The cumulative sum contains the first N elements.",
-      "source": "Stefan Steinerberger, Some Open Problems, March 31 2026 revision, §43 second question, https://faculty.washington.edu/steinerb/openproblems.pdf",
+      "source": "Stefan Steinerberger, Some Open Problems, §43, second question, in the March 31, 2026 revision and §46, p. 46 in the archived January 6, 2025 revision, https://web.archive.org/web/20250520163530id_/https://faculty.washington.edu/steinerb/openproblems.pdf#page=46",
       "tags": [
         "spectral-geometry",
         "laplace-eigenfunctions",
@@ -29,8 +29,8 @@
       "name": "Prove2MeSteinerbergerSmallAverageNorm.optimal_cumulative_bound",
       "title": "Sharp cumulative growth with exponent 5/6",
       "file": "missions/steinerberger-small-average-eigenfunction-norms/goal.lean",
-      "natural_language_statement": "An eigenvalue-ordered real orthonormal Laplace eigenbasis on the round three-sphere has cumulative L¹ norm at most C·N^(5/6) for all N≥1. Every such basis has cumulative L¹ norm at least c·N^(5/6) for all N≥1. [Original source](https://faculty.washington.edu/steinerb/openproblems.pdf) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steinerberger-small-average-eigenfunction-norms/LOG-FREE.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steinerberger-small-average-eigenfunction-norms/AUDIT.md)",
-      "source": "Stefan Steinerberger, Some Open Problems, March 31 2026 revision, §43 second question, https://faculty.washington.edu/steinerb/openproblems.pdf",
+      "natural_language_statement": "An eigenvalue-ordered real orthonormal Laplace eigenbasis on the round three-sphere has cumulative L¹ norm at most C·N^(5/6) for all N≥1. Every such basis has cumulative L¹ norm at least c·N^(5/6) for all N≥1. [Archived original source](https://web.archive.org/web/20250520163530id_/https://faculty.washington.edu/steinerb/openproblems.pdf#page=46) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steinerberger-small-average-eigenfunction-norms/LOG-FREE.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steinerberger-small-average-eigenfunction-norms/AUDIT.md)",
+      "source": "Stefan Steinerberger, Some Open Problems, §43, second question, in the March 31, 2026 revision and §46, p. 46 in the archived January 6, 2025 revision, https://web.archive.org/web/20250520163530id_/https://faculty.washington.edu/steinerb/openproblems.pdf#page=46",
       "tags": [
         "spectral-geometry",
         "laplace-eigenfunctions",
@@ -46,8 +46,8 @@
       "name": "Prove2MeSteinerbergerSmallAverageNorm.two_sphere_bound",
       "title": "Sharp cumulative growth with exponent 7/8 on the two-sphere",
       "file": "missions/steinerberger-small-average-eigenfunction-norms/two-sphere-bound.lean",
-      "natural_language_statement": "An ordered real orthonormal Laplace eigenbasis on the round two-sphere has cumulative L¹ norm at most C·N^(7/8) for all N≥1, and every such basis has cumulative L¹ norm at least c·N^(7/8) for all N≥1. [Two-sphere proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steinerberger-small-average-eigenfunction-norms/TWO-SPHERE.md) [Original source](https://faculty.washington.edu/steinerb/openproblems.pdf) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steinerberger-small-average-eigenfunction-norms/LOG-FREE.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steinerberger-small-average-eigenfunction-norms/AUDIT.md)",
-      "source": "Stefan Steinerberger, Some Open Problems, March 31 2026 revision, §43 second question, https://faculty.washington.edu/steinerb/openproblems.pdf",
+      "natural_language_statement": "An ordered real orthonormal Laplace eigenbasis on the round two-sphere has cumulative L¹ norm at most C·N^(7/8) for all N≥1, and every such basis has cumulative L¹ norm at least c·N^(7/8) for all N≥1. [Two-sphere proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steinerberger-small-average-eigenfunction-norms/TWO-SPHERE.md) [Archived original source](https://web.archive.org/web/20250520163530id_/https://faculty.washington.edu/steinerb/openproblems.pdf#page=46) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steinerberger-small-average-eigenfunction-norms/LOG-FREE.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steinerberger-small-average-eigenfunction-norms/AUDIT.md)",
+      "source": "Stefan Steinerberger, Some Open Problems, §43, second question, in the March 31, 2026 revision and §46, p. 46 in the archived January 6, 2025 revision, https://web.archive.org/web/20250520163530id_/https://faculty.washington.edu/steinerb/openproblems.pdf#page=46",
       "tags": [
         "spectral-geometry",
         "laplace-eigenfunctions",
