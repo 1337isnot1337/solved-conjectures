@@ -21,3 +21,5 @@ The [finite interval argument](upper-density.md) gives an unconditional proof of
 [A limitation of counting bad digits](covering-obstruction.md) constructs a covering of the entire tail using the same reflection rule, at most three bad digits per prime and polynomial-height auxiliary numerators. It isolates the need for arithmetic information about the locations of the true roots.
 
 [Multiplicative gaps](multiplicative-gaps.md) disproves Shiu’s two-sided counting estimate. The written argument passed independent internal review. [Publication handoff](https://github.com/1337isnot1337/solved-conjectures/issues/1216). For each fixed $K$, every integer in $[2R,KR]$ has cancellation at arbitrarily large scales $R$. The qualitative Erdős problem remains open.
+
+[Triples of harmonic roots](root-clusters.md) yield an average root-count bound by resultants and show that the cancellation-prime set changes at most $O(X^{4/5})$ times through $X$. The location of the first nonterminal root of each prime remains uncontrolled.
