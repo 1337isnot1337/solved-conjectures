@@ -72,6 +72,8 @@ The [erased-grid theorem](grid-erasures.md) gives a unique plane completion from
 
 A [simultaneous quadratic-residue sieve](central-collineations.md) rules out even positive fixed-point counts for prime-order collineations at almost all orders. In particular almost no odd order admits a nontrivial elation, and almost no even order admits a nontrivial homology.
 
+The [quadratic divisor sieve](prime-power-fixed-points.md) also handles fixed-point-free actions. At almost every order, every prime-power collineation of every plane fixes an odd number of points.
+
 ## Remaining question
 
 Does the set of orders of planes admitting these bounded intersections have bounded gaps for some fixed $K$? Prime-power orders supply such sets through conics, but have arbitrarily long gaps. The embedding theorem gives a conditional negative answer if all plane orders are prime powers. The equivalence above supplies neither an unconditional gap theorem nor planes of non-prime-power order.
