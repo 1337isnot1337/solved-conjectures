@@ -68,4 +68,27 @@ For the last assertion, fix $`0\lt\delta\lt1`$. Beyond a constant depending on $
 
 The same count quantifies the remaining case. If $`k\ge c_0\log\log n`$ along a sequence, the Euler product requires total reciprocal sum at least $`\log\log X-O_{c_0}(1)`$. For any fixed $`0\lt\delta\lt1`$, the primes whose exponent successor has least prime factor greater than $`\delta\log p`$ must therefore contribute at least $`(1-C_{A,M}\delta)\log\log X-o(\log\log X)`$. This follows by applying the preceding estimate to the complementary primes, without assuming any bound on the exceptional sum.
 
+### Exponent successors with several divisors
+
+There is a further saving when several distinct orders must work for the same base. Fix $`C>0`$ and an integer $`h>C`$. Continue to allow at most $`M`$ primes of exponent above $`q^A`$. Let $`D`$ consist of those $`p\mid n`$ for which $`a_p+1`$ has a divisor $`m\le(\log(3p))^C`$ with at least $`h`$ distinct divisors greater than one. Then
+
+```math
+\sum_{p\in D}\frac1p\le\log\log(2+\log(2k))+O_{A,M,C,h}(1).
+```
+
+For a dyadic interval starting at $`t`$, use the bound $`V=(\log(6t))^C`$ on $`m`$. Pick $`\eta>0`$ so small that $`C(1+h\eta)\lt h`$, and put $`w=\exp(V^\eta)`$. For each fixed choice of $`m`$, take any $`h`$ distinct divisors $`d>1`$. On $`w\lt q\le z=t^{1/K}`$, sieve out the $`\varphi(d)`$ classes of exact order $`d`$ whenever $`q\equiv1\pmod d`$, along with the usual zero classes. Classes of different orders are disjoint. For large $`t`$ one has $`hV+1\lt w\lt z`$. Drop the additional classes at the $`M`$ exceptional moduli.
+
+For all $`d\le V`$ and $`w\le s\le z`$, Siegel–Walfisz and partial summation give, uniformly,
+
+```math
+\varphi(d)\sum_{w\lt q\le s,\ q\equiv1\pmod d}\frac1q
+=\log\frac{\log s}{\log w}+O_{C,h,\eta}(1).
+```
+
+Indeed $`d\le(\log u)^{1/\eta}`$ throughout $`u\ge w`$. In the prime number theorem for progressions take an error $`O(u/(\log u)^J)`$ for $`\vartheta(u;d,1)`$ with $`J>2+1/\eta`$, which absorbs the factor $`\varphi(d)`$ at both endpoints and in the partial summation integral. [Vaughan, Siegel–Walfisz and primes in progressions](https://personal.science.psu.edu/rcv4/Bombieri.pdf)
+
+The normalization is thus $`\gg (\log z)^{1+h}/(\log w)^h`$, with constants uniform in $`m,t`$. At most $`hM`$ is lost from its logarithmic lower bound. The logarithmic mean-index bound is $`O_h(\log z)`$, by the geometric subdivision used above, allowing the constant to depend also on $`C,\eta`$. The number of survivors for this $`m`$ is consequently $`\ll t V^{h\eta}/(\log t)^{1+h}+O(\sqrt t)`$. Choose $`K`$ to handle both the mean index and the same $`q^A`$ valuation allowance. Summation over at most $`V`$ choices of $`m`$ gives a main term $`O(t/(\log t)^{1+\rho})`$ with $`\rho=h-C(1+h\eta)>0`$. The total of the square-root remainders is $`O(t^{2/3})`$. Each base hitting a forbidden class consumes at least one valuation; as before, the number of such bases is $`O(\sqrt t+\log(2k))`$ in total. Summing reciprocals above $`T=\max(C',(1+\log(2k))^2)`$ gives a bounded sum. Mertens' theorem below $`T`$ proves the assertion.
+
+For example, if all $`a_p+1\le C_0(1+\log p)^b`$ for fixed $`1\le b\lt2`$, then prime divisors with **composite** exponent successor have reciprocal sum $`O_{C_0,b}(1)+\log\log(2+\log(2k))`$. Take $`b\lt C\lt2`$, $`h=2`$ and absorb small primes. Every composite integer has two distinct divisors greater than one, including the integer itself. Thus on a putative counterexample in this range, prime exponent successors alone must account for $`\log\log\log n-o(\log\log\log n)`$ in reciprocal sum. The argument places no comparable bound on the prime successors.
+
 The fixed-order forbidden residues come from [Yu](https://doi.org/10.5281/zenodo.24714397). The use of average starting points controls their sieve constants as the orders grow. Primes with exponents above every fixed power of their base, or with exponent successors having no small prime divisors, remain possible for the unrestricted conjecture.
