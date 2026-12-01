@@ -29,3 +29,16 @@ This expression is at least $F$ on any feasible distributions. Bound its contrib
 For a mixture contribution, the coefficient is a linear combination of products of two binomial probability masses with total degree three. The verifier evaluates it exactly at the grid of mesh $1/384$. For a binomial mass of degree $d$, its second derivative in its parameter has absolute value at most $2d(d-1)$, by taking second differences of its Bernstein coefficients. Round each parameter independently to its two neighboring grid points with its mean unchanged. The variance of each rounding is at most $1/(4\cdot384^2)$. Taylor's theorem bounds the change in the mean of a single binomial mass by $d(d-1)/(4\cdot384^2)$. The change for the product is bounded by the sum of the two changes since the individual masses lie between zero and one. Thus the supremum over the continuous domain is bounded by the grid maximum plus the corresponding weighted absolute error. This error is included before the verifier compares the final rational sum to $83/40$.
 
 Every asymptotic sequence of central bands has subsequences with limiting distributions of these types, by compactness of the finite cube pattern spaces and of probability mixtures on $[0,1]^2$. Therefore the bound on each limit gives the stated uniform asymptotic upper bound.
+
+## A feasible point above the target
+
+The constraints above also permit an objective greater than $2073/1000$. The [rational state](three-rank-feasible-state.json) assigns probabilities to the five cube distributions and to the eight vertex-rooted mixtures. Its objective is
+
+```math
+\frac{40129567707489783193}{19353600000000000000}
+=2.073493701817\ldots .
+```
+
+The separate [feasibility checker](verify_three_rank_gap.py) verifies the masses, each square marginal, all vertex count identities, and every edge-rooted matrix exactly. It checks positive semidefiniteness by rational Schur complements, including the off-diagonal tests at zero pivots. The candidate came from an optimization with a positive margin on the nontrivial matrix coordinates, followed by rational correction of the probability and moment equalities.
+
+Together the two certificates put the optimum of this relaxation between $2.073$ and $2.075$. The feasible point is a collection of local distributions. Whether they extend to larger consistent cube distributions is a separate question. A width-three proof at $2$ must use a constraint beyond the ones checked here.
