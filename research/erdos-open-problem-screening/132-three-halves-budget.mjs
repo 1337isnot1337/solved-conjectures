@@ -16,7 +16,7 @@ const cut=(n,r)=>Array.from({length:r},(_,j)=>Math.floor(n/r)+(j<n%r?1:0));
 let cases=0, pairCases=0, branches=[0,0,0,0,0,0];
 const cut3=(n,r)=>Array.from({length:r},(_,j)=>Math.floor(n/r)+(j<n%r?1:0));
 function gain(s,t,w){
-  const k=N-t;assert.ok(s<=t && s*s+3*s*N>N*N && t<N);
+  const k=N-t;assert.ok(s<=t && t*t+3*s*N>N*N && t<N);
   assert.equal(w.reduce((x,y)=>x+y),k);
   const a=Math.max(...w),i=w.indexOf(a),col=new Map();
   for(let x=0;x<w.length;x++)if(w[x])for(let y=0;y<x;y++)if(w[y]){
@@ -27,8 +27,8 @@ function gain(s,t,w){
     const j=w.findIndex((b,r)=>r!==i&&b>0&&d2(i,r)!==R);
     if(j>=0){d=d2(i,j);H=a+2*w[j];type=1;}
     else {assert.equal(col.get(R)??0,a*(k-a));type=2;}
-  } else if(a*9<N){
-    let j=w.findIndex((b,r)=>r!==i&&5*b>=a&&d2(i,r)!==R);
+  } else if(a*7<N){
+    let j=w.findIndex((b,r)=>r!==i&&4*b>=a&&d2(i,r)!==R);
     type=3;
     if(j<0){
       j=w.findIndex((b,r)=>b>0&&r!==i&&d2(i,r)!==R&&d2(i,r)!==3n*R);
@@ -60,8 +60,9 @@ function double(s,t,A,B,g){
   assert.ok(H*N>2*(star+pairs));
   cases++;branches[5]++;
 }
-for(let s=3028;s<5400;s+=49){
+for(let s=2501;s<5400;s+=49){
   for(let t=s;t<9500;t+=149){
+    if(t*t+3*s*N<=N*N)continue;
     const k=N-t;
     gain(s,t,[k]);
     gain(s,t,cut3(k,3));
