@@ -31,4 +31,4 @@ Here $\mathrm{ex}(n;H)$ is the largest edge count of a simple $n$-vertex graph w
 - [Spectral stability of the paired moments](spectral-moment-bound.md) improves the unrestricted upper coefficient to $0.5243138$ by bounding degree covariance in terms of missing codegrees.
 - [Linear codegree stability](linear-codegree-stability.md) reduces the upper calculation near its maximum to constant degree profiles and improves the unrestricted coefficient to $0.524311$.
 - [Spectrum at the constant-degree bound](paired-spectrum-at-equality.md) shows that approaching the bound forces shared cross edges and full pair matchings up to lower-order deletions, with a prescribed two-point cross spectrum.
-- [Balanced incidence completion obstruction](plane-incidence-spectrum.md) rules out attaining that bound with cross subgraphs of affine and projective planes or other balanced extremal quadrilateral-free incidence graphs.
+- [Incidence completion obstruction](plane-incidence-spectrum.md) rules out attaining that bound with cross subgraphs of affine and projective planes, partial spreads, or rectangular incidence graphs saturating the row-degree bound.
