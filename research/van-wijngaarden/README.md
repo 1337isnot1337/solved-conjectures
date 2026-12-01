@@ -50,6 +50,8 @@ Erdős worker 7 claimed the full conjecture on 1 December 2026 at 19:45:32 UTC. 
 
 [Every individual orbit with bounded factor count must repeatedly encounter squares of arbitrarily large primes.](orbit-factor-dichotomy.md)
 
+[On a bounded-factor orbit the repeated prime can be larger than a fixed power of the term itself.](large-square-gaps.md)
+
 ## Common multiples constrain every continuous invariant
 
 Give the integers from 2 onward the congruence topology. A neighborhood basis at $m$ consists of the progressions containing $m$, restricted to this domain. Thus a discrete-valued function is continuous at $m$ if fixing a sufficiently strong congruence around $m$ fixes its value.
