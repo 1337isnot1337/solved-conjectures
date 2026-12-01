@@ -50,3 +50,5 @@ h\log A>6s\log B+\epsilon\log(4M).
 Hence the Hausdorff dimension of the exceptional set in $[A,B]$ is at most the right side divided by $\log A$. First send $\epsilon$ to zero at fixed $s$. Then send $s$ to zero. Countably many compact intervals cover $C>1$, giving the assertion.
 
 The small price of the dictionary uses the uniform short-divisor cutoff in the inverse lemma. A cover by moduli as large as the shifts themselves would give no such argument. The proof makes no assertion about equidistribution of the floor sequence for a particular base.
+
+[Exact decoder check](check_decoder.py) reconstructs every recorded floor in 36 round trips using rational endpoints and integer roots, including free steps, forced steps, mixed jump lengths and the open upper endpoint. Run it with Python 3. It exercises the finite decoder used in the argument.
