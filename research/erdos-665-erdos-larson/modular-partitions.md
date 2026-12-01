@@ -49,3 +49,5 @@ Every $y$ in $U$ is the reduction of $A^{\mathsf T}x$ for a lift $x$ of a sum-ze
 Thus $U$ is totally singular for $F$ and has dimension exactly $d/2$, by nondegeneracy of the polar form. The sum of $(-1)^{F(y)}$ over $W$ must be $2^{d/2}$. On $U$ every sign is positive, and in any other coset the sum cancels because its representative pairs nontrivially with some member of $U=U^\perp$. Directly grouping even-weight vectors by weight gives the same sum as $`\mathop{\mathrm{Re}}(1+\mathrm{i})^\ell`$. This is negative for $\ell$ congruent to three or five modulo eight, precisely the odd primes for which $2$ is a quadratic nonresidue. This contradiction proves the binary test.
 
 The [pencil calculation](pencil-profiles.md) tests a specific attempt to produce the required partitions and gives its exact deficit for three colors.
+
+The [fractional completion](fractional-completion.md) shows why a different incidence test, preserving every line-pair count but allowing fractional exterior points, cannot by itself exclude any orders.
