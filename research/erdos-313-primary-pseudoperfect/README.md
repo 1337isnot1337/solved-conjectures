@@ -47,3 +47,5 @@ There is even an infinite set of primes whose reciprocals sum to one and whose l
 For extensions of an entire solution by integer-coefficient polynomial formulas, the first two Sylvester steps are forced. All such formulas of width at most four are the usual recursion, and a two-factor finish after an arbitrarily long standard prefix is unique. [Sign argument and irreducibility proof](polynomial-extensions.md)
 
 For repeated two-prime extensions of the whole product, an exact count of residue classes bounds even adaptive choices of gaps sharing prime factors. The published six-to-eight-factor extension provably loses both prime divisors of its gap at its very next step. [Counting proof and test on the published seed](whole-seed-iteration.md)
+
+Removing the largest prime gives the prefix an extra congruence modulo its residual. This yields a power saving over the square-root count when the largest prime exceeds the cube-root scale, with a uniform interval version. [Proof and the surviving prime-size range](large-final-prime.md)
