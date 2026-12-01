@@ -1,0 +1,59 @@
+{
+  "name": "Exact and eventual violations of the Gauss–Legendre secondary-node bounds",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "analysis"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeLopezPousoSeguraNodes.two_node_counterexamples",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeLopezPousoSeguraNodes",
+      "title": "Exact and eventual violations of the Gauss–Legendre secondary-node bounds — definitions",
+      "file": "Definitions/Def_Prove2MeLopezPousoSeguraNodes.lean",
+      "natural_language_statement": "The nodal polynomial is the ordinary Legendre polynomial from Rodrigues’ formula. Its n distinct roots in (−1,1) are strictly increasing. The Gauss weights use its derivative. Intermediate nodes accumulate weights from −1, secondary nodes are adjacent midpoints, and partial moments sum the earlier node-weight products.",
+      "source": "López Pouso and Segura, Uniform relations between the Gauss–Legendre nodes and weights, Conjectures 3 and 7, https://link.springer.com/article/10.1186/s13660-025-03283-w",
+      "tags": [
+        "gauss-legendre-quadrature",
+        "legendre-polynomials",
+        "asymptotics"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "390f0e4a2107f4acb67b0900618612a197ec48d3ccb49372f2411fb6363ac966"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeLopezPousoSeguraNodes.two_node_counterexamples",
+      "title": "Both inequalities fail on the exact two-node rule",
+      "file": "missions/lopez-pouso-segura-quadrature/goal.lean",
+      "natural_language_statement": "For the two-node Gauss–Legendre rule, the ratio at the positive secondary node and the partial-moment ratio at the first interior intermediate node are equal, and both excesses over one are strictly larger than π²/75. [Original source](https://link.springer.com/article/10.1186/s13660-025-03283-w) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/lopez-pouso-segura-quadrature/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/lopez-pouso-segura-quadrature/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/LopezPousoSegura.lean)",
+      "source": "López Pouso and Segura, Uniform relations between the Gauss–Legendre nodes and weights, Conjectures 3 and 7, https://link.springer.com/article/10.1186/s13660-025-03283-w",
+      "tags": [
+        "gauss-legendre-quadrature",
+        "legendre-polynomials",
+        "asymptotics"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "79d33c0ea4a504f0c697a66e2a8baed49643f5c41a7f9d9b664e46aea92933c3"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeLopezPousoSeguraNodes.eventual_even_failure",
+      "title": "Violation at the smallest positive node in all sufficiently large even degrees",
+      "file": "missions/lopez-pouso-segura-quadrature/eventual-even-failure.lean",
+      "natural_language_statement": "There is a threshold after which each even degree 2m has a smallest positive root, its secondary node is nonzero, and the excess of the node ratio over one is strictly larger than the proposed π²/[12(2m+1/2)²] bound. [Original source](https://link.springer.com/article/10.1186/s13660-025-03283-w) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/lopez-pouso-segura-quadrature/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/lopez-pouso-segura-quadrature/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/LopezPousoSegura.lean)",
+      "source": "López Pouso and Segura, Uniform relations between the Gauss–Legendre nodes and weights, Conjectures 3 and 7, https://link.springer.com/article/10.1186/s13660-025-03283-w",
+      "tags": [
+        "gauss-legendre-quadrature",
+        "legendre-polynomials",
+        "asymptotics"
+      ],
+      "readback": "eventual-even-failure-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "f541e6ddc45340430b678073604699c55f13f65fba7b9b8dd3f72067740913f0"
+    }
+  ]
+}

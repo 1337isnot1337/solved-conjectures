@@ -103,6 +103,21 @@
       ]
     },
     {
+      "id": "benfield-lippard-waring-gap-parity",
+      "title": "Benfield–Lippard stable Waring-gap parity",
+      "status": "written_lean_incomplete",
+      "source": "https://arxiv.org/html/2404.08193v2#S10.Thmtheorem4",
+      "scope": "The same parity argument was already public in the trureturing tracker. The repository derivation and its Lean checkpoint are archival for this conjecture.",
+      "difficulty": "advanced",
+      "proof": "https://github.com/the-omega-institute/trureturing/issues/23099",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/benfield-lippard-waring-gap-parity/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/benfield-lippard-waring-gap-parity/FORMALIZATION.md",
+      "catalogue": [
+        "benfield-lippard-waring-gap-parity"
+      ],
+      "deferred_reason": "The same parity argument was already public in the trureturing tracker. The repository derivation and its Lean checkpoint are archival for this conjecture."
+    },
+    {
       "id": "benfield-lippard-waring-gap-symmetry",
       "title": "Stable Waring gaps violate both Benfield–Lippard symmetry claims",
       "status": "lean_complete",
@@ -158,6 +173,19 @@
       "catalogue": [
         "betermin-fcc-bcc-cold-spots"
       ]
+    },
+    {
+      "id": "bourin-crossed-heinz",
+      "title": "Bourin’s crossed-Heinz inequality",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/abs/2611.35532",
+      "scope": "Tian and Xu’s earlier full result implies the repository’s partial inequalities. The published repository correction identifies the precise chronology and keeps the partial work as an archive.",
+      "difficulty": "advanced",
+      "proof": "https://arxiv.org/abs/2611.35532",
+      "catalogue": [
+        "bourin-crossed-heinz"
+      ],
+      "deferred_reason": "Tian and Xu’s earlier full result implies the repository’s partial inequalities. The published repository correction identifies the precise chronology and keeps the partial work as an archive."
     },
     {
       "id": "braun-bruegge-bicyclic-facets",
@@ -436,6 +464,21 @@
       ]
     },
     {
+      "id": "chow-strict-type-d-interlacing",
+      "title": "Strict consecutive interlacing of type-D Eulerian polynomials",
+      "status": "lean_complete",
+      "source": "https://doi.org/10.1016/j.jmaa.2022.126019",
+      "scope": "For every rank n≥3, Dₙ and Dₙ₊₁ have n and n+1 ordered distinct real zeros, respectively, with each zero of Dₙ strictly between the corresponding adjacent pair for Dₙ₊₁.",
+      "difficulty": "advanced",
+      "mission": "chow-strict-type-d-interlacing",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/chow-conjecture/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/chow-conjecture/NOVELTY.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/chow-conjecture/README.md",
+      "catalogue": [
+        "chow-conjecture"
+      ]
+    },
+    {
       "id": "cioba-savvas-shutout-number",
       "title": "Cioba–Savvas exponential degree lower bound for the shutout game",
       "status": "lean_complete",
@@ -521,6 +564,20 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/curgus-mascioni-frechet/FORMALIZATION.md",
       "catalogue": [
         "curgus-mascioni-frechet"
+      ]
+    },
+    {
+      "id": "currie-conjecture-19",
+      "title": "Currie’s morphic images with complexity $2n+1$ and minimal critical exponent",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/abs/2507.09387v3",
+      "scope": "For all morphisms in the two journal and two preprint figures, the specified fixed-point image has 2n+1 distinct factors of length n for every n, and critical exponent 2+1/(λ²−1) with λ the root of X³−2X²+X−1 in (1,2). No factor with any positive period attains this exponent.",
+      "difficulty": "advanced",
+      "mission": "currie-conjecture-19",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/currie-conjecture-19/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/issues/148#issuecomment-7057873740",
+      "catalogue": [
+        "currie-conjecture-19"
       ]
     },
     {
@@ -973,6 +1030,20 @@
       ]
     },
     {
+      "id": "fiscus-grid-game",
+      "title": "A first-player win on the 14-vertex ladder domination game",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/html/2504.03448v2#S5",
+      "scope": "In the normal-play domination game on a 2 by 7 ladder, the first player wins from the empty position. An opening is winning exactly when its column is the second or sixth, regardless of its row.",
+      "difficulty": "advanced",
+      "mission": "fiscus-grid-game",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/fiscus-grid-game/PROOF.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/fiscus-grid-game/FORMALIZATION.md",
+      "catalogue": [
+        "fiscus-grid-game"
+      ]
+    },
+    {
       "id": "five-speed-spectrum",
       "title": "Exact five-speed loneliness spectrum below one fifth",
       "status": "written_lean_incomplete",
@@ -1339,6 +1410,21 @@
       ]
     },
     {
+      "id": "hkm-ehrhart",
+      "title": "Higashitani–Kummer–Michałek Ehrhart-root conjecture",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/html/1612.07538v1",
+      "scope": "Ziegler’s earlier counterexample gives the same six-part graph. The archive records the later full disproof and the scope of its independent Wronskian comparison.",
+      "difficulty": "advanced",
+      "proof": "https://doi.org/10.5281/zenodo.23236860",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/hkm-ehrhart/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/hkm-ehrhart/FORMALIZATION.md",
+      "catalogue": [
+        "hkm-ehrhart"
+      ],
+      "deferred_reason": "Ziegler’s earlier counterexample gives the same six-part graph. The archive records the later full disproof and the scope of its independent Wronskian comparison."
+    },
+    {
       "id": "johnson-pfaffian",
       "title": "Johnson’s matching bound for log-convex Pfaffian kernels",
       "status": "lean_complete",
@@ -1454,6 +1540,21 @@
       ]
     },
     {
+      "id": "lopez-pouso-segura-quadrature",
+      "title": "Exact and eventual violations of the Gauss–Legendre secondary-node bounds",
+      "status": "written_lean_incomplete",
+      "source": "https://link.springer.com/article/10.1186/s13660-025-03283-w",
+      "scope": "For the two-node Gauss–Legendre rule, the ratio at the positive secondary node and the partial-moment ratio at the first interior intermediate node are equal, and both excesses over one are strictly larger than π²/75.",
+      "difficulty": "advanced",
+      "mission": "lopez-pouso-segura-quadrature",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/lopez-pouso-segura-quadrature/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/lopez-pouso-segura-quadrature/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/LopezPousoSegura.lean",
+      "catalogue": [
+        "lopez-pouso-segura-quadrature"
+      ]
+    },
+    {
       "id": "malek-subpermanent",
       "title": "Malek’s negative-transform inequality for every subpermanent degree",
       "status": "written_unformalized",
@@ -1469,7 +1570,7 @@
     },
     {
       "id": "mallik-diwan-kothari-degree-count",
-      "title": "Mallik–Diwan–Kothari degree-count counterfamilies for all k≥3",
+      "title": "Mallik–Diwan–Kothari degree-count counterfamilies for all ranks at least three",
       "status": "lean_complete",
       "source": "https://arxiv.org/html/2404.06445v3#S8.SS1",
       "scope": "For every k≥3 and every even n between 4k+4 and 6k−2 inclusive, there is a minimal k-extendable bipartite graph on n vertices. If m counts its edges and d counts its degree-(k+1) vertices, then (2k−1)d < 2(m−n+2k).",
@@ -1611,6 +1712,21 @@
       "catalogue": [
         "normalized-nordhaus-gaddum"
       ]
+    },
+    {
+      "id": "nuttall-cumulants",
+      "title": "Nuttall’s eventual reverse regularity of cumulants",
+      "status": "lean_complete",
+      "source": "https://publish.uwo.ca/~jnuttall/det3CAEXP_2.pdf",
+      "scope": "Kessler’s earlier work proves Nuttall’s Conjecture 1. The repository’s later proof and Lean replay are archival for the original target.",
+      "difficulty": "advanced",
+      "proof": "https://doi.org/10.5281/zenodo.21986959",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/nuttall-cumulants/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/nuttall-cumulants/FORMALIZATION.md",
+      "catalogue": [
+        "nuttall-cumulants"
+      ],
+      "deferred_reason": "Kessler’s earlier work proves Nuttall’s Conjecture 1. The repository’s later proof and Lean replay are archival for the original target."
     },
     {
       "id": "pantone-bona-asymptotic",
@@ -1958,6 +2074,21 @@
       ]
     },
     {
+      "id": "sokal-apery-moment-threshold",
+      "title": "Sokal’s Apéry moment threshold",
+      "status": "written_lean_incomplete",
+      "source": "https://rtca2023.github.io/pages_Paris/DocM6/Sokal.pdf#page=27",
+      "scope": "Li and Yeroushalmi proved the excluded interval before the repository derivation. The record also credits the earlier positive-side proofs and cites the earlier Hamburger classification.",
+      "difficulty": "advanced",
+      "proof": "https://doi.org/10.5281/zenodo.24043854",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/sokal-apery-moment-threshold/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/sokal-apery-moment-threshold/FORMALIZATION.md",
+      "catalogue": [
+        "sokal-apery-moment-threshold"
+      ],
+      "deferred_reason": "Li and Yeroushalmi proved the excluded interval before the repository derivation. The record also credits the earlier positive-side proofs and cites the earlier Hamburger classification."
+    },
+    {
       "id": "sonntag-teichert",
       "title": "Sonntag–Teichert connectivity of minimal dominating sets in tournaments",
       "status": "lean_complete",
@@ -1970,6 +2101,20 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/SonntagTeichert.lean",
       "catalogue": [
         "sonntag-teichert"
+      ]
+    },
+    {
+      "id": "spivey-multiplayer-war",
+      "title": "Standard three-player War has cycles under each winner-first convention",
+      "status": "lean_complete",
+      "source": "https://math.colgate.edu/~integers/kg2/kg2.pdf#page=17",
+      "scope": "The three listed deals are standard and stay live in all rounds. Their first return times are 90 for decreasing rank, 180 for seat order, and 19320 for clockwise order.",
+      "difficulty": "intermediate",
+      "mission": "spivey-multiplayer-war",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/spivey-multiplayer-war/PROOF.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/War.lean",
+      "catalogue": [
+        "spivey-multiplayer-war"
       ]
     },
     {
@@ -2189,6 +2334,20 @@
       "catalogue": [
         "zeng-unscaled-interlacing"
       ]
+    },
+    {
+      "id": "zhang-deletion-values",
+      "title": "Zhang’s lonely-runner deletion values",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/abs/2608.13599v3",
+      "scope": "The independent trureturing proof and Peng preprint predate the repository derivation. The repository formalization is retained as an archived later result.",
+      "difficulty": "advanced",
+      "proof": "https://github.com/the-omega-institute/trureturing/pull/13635",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/zhang-deletion-values/FORMALIZATION.md",
+      "catalogue": [
+        "zhang-deletion-values"
+      ],
+      "deferred_reason": "The independent trureturing proof and Peng preprint predate the repository derivation. The repository formalization is retained as an archived later result."
     },
     {
       "id": "zhang-uncountable-triple-rainbow",

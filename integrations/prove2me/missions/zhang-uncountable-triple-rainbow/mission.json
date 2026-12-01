@@ -2,7 +2,7 @@
   "name": "Zhang’s two-bounded coloring of uncountable triples with no uncountable rainbow",
   "mission_type": "ResearchPaper",
   "fields": [
-    "set-theory"
+    "combinatorics"
   ],
   "description": "description.md",
   "goal": "Prove2MeUncountableTripleRainbow.prescribed_pair_collision",

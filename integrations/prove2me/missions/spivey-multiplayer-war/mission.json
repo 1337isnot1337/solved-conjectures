@@ -1,0 +1,43 @@
+{
+  "name": "Standard three-player War has cycles under each winner-first convention",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeSpiveyWar.three_standard_cycles",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeSpiveyWar",
+      "title": "Standard three-player War has cycles under each winner-first convention — definitions",
+      "file": "Definitions/Def_Prove2MeSpiveyWar.lean",
+      "natural_language_statement": "Each state lists the three queues front to back. Each round removes its three front cards and appends the ordered trick to the winner. A standard state has every rank exactly once and the sizes from round-robin dealing. A cycle returns for the first time at the stated turn and all players have a card at all times.",
+      "source": "Michael Z. Spivey, Cycles in War, Question 5, pp. 762–763, https://math.colgate.edu/~integers/kg2/kg2.pdf#page=17",
+      "tags": [
+        "card-games",
+        "periodicity",
+        "finite-dynamics"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "95aa10ac5c94e3f252cfb14721570903ebed8c5095f2578a37e8bb7083734623"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeSpiveyWar.three_standard_cycles",
+      "title": "Three genuine cycles with their exact first-return times",
+      "file": "missions/spivey-multiplayer-war/goal.lean",
+      "natural_language_statement": "The three listed deals are standard and stay live in all rounds. Their first return times are 90 for decreasing rank, 180 for seat order, and 19320 for clockwise order. [Original source](https://math.colgate.edu/~integers/kg2/kg2.pdf#page=17) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/spivey-multiplayer-war/PROOF.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/War.lean)",
+      "source": "Michael Z. Spivey, Cycles in War, Question 5, pp. 762–763, https://math.colgate.edu/~integers/kg2/kg2.pdf#page=17",
+      "tags": [
+        "card-games",
+        "periodicity",
+        "finite-dynamics"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "8eaad9a83e212c2e1a1df56ba8dcd4d66a07fb5fccef56c061299775322c5c6a"
+    }
+  ]
+}
