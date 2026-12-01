@@ -17,3 +17,4 @@ Here $\mathrm{ex}(n;H)$ is the largest edge count of a simple $n$-vertex graph w
 - [Paired-vertex structure](paired-vertices.md) shows that after a sparse edge deletion all surviving quadrilaterals use one fixed matched pair, and yields stronger lower and upper coefficients for the mixed-side chain.
 - [Coupled degree bounds](coupled-degree-count.md) account for edges of both roles and improve the upper coefficient for the same chain, with linear error.
 - [Size interpolation](size-interpolation.md) gives a criterion for a leading limit and records the obstruction to ordinary graph products.
+- [Refinement obstruction](refinement-obstruction.md) rules out uniform edge-preserving refinements of growing mixed-chain-free graphs as a source of near-extremal constructions.
