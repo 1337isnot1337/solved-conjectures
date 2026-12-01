@@ -18,7 +18,7 @@ uniformly in phase and choice of offsets. The parameter $y$ solves $\sum_{p>W}(1
 
 ## Coefficient ratios at the saddle point
 
-The [small-square estimate](finite-range-density.md#second-order-boundary-for-the-unconditional-lower-bound) gives $m=\alpha H+o(H/\log H)$ uniformly in the phase. The proof there applies with $W\asymp\sqrt H$. In particular, $m\asymp H$. For $p>W$ let $Z_p$ be independent Bernoulli variables with means $b_p=(1+(p/y)^2)^{-1}$. By the prime number theorem $y\sim(2/\pi)m\log m$, using $`\int_0^\infty(1+t^2)^{-1}\,dt=\pi/2`$. The log generating function and coefficient identity are the ones used in [Jiang's saddle point, Lemma 2.4](https://arxiv.org/html/2609.09221v4#S2). With $N=\sum_p Z_p$, the identity is
+The [small-square estimate](density-expansion.md#uniform-small-square-count) gives $m=\alpha H+O(H^{2/3})$ uniformly in the phase for $W\asymp\sqrt H$. In particular, $m\asymp H$. For $p>W$ let $Z_p$ be independent Bernoulli variables with means $b_p=(1+(p/y)^2)^{-1}$. By the prime number theorem $y\sim(2/\pi)m\log m$, using $`\int_0^\infty(1+t^2)^{-1}\,dt=\pi/2`$. The log generating function and coefficient identity are the ones used in [Jiang's saddle point, Lemma 2.4](https://arxiv.org/html/2609.09221v4#S2). With $N=\sum_p Z_p$, the identity is
 
 ```math
 \mathbb P(N=m+j)=\frac{y^{2(m+j)}e_{m+j}}{\prod_{p>W}(1+y^2/p^2)}.

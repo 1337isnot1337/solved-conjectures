@@ -3,6 +3,7 @@
 from fractions import Fraction
 from itertools import combinations, product
 from math import factorial, prod
+from random import Random
 
 
 PRIME_SETS = ((3, 5, 7, 11), (3, 7, 11, 13), (5, 7, 11, 13, 17))
@@ -47,6 +48,43 @@ def check_model(primes, occupied, endpoints):
     assert phase_weight - exactly_once <= total_offsets * residual * phase_weight
 
 
+def check_stopped_expansion():
+    rng = Random(1204)
+    pool = (2, 3, 5, 7, 11, 13, 17, 19)
+    checks = nonzero_remainders = 0
+    for _ in range(48):
+        primes = pool[:rng.randrange(3, len(pool) + 1)]
+        limit = rng.randrange(2, 150)
+        residues = {p: rng.randrange(p * p) for p in primes}
+        all_subsets = [group for size in range(len(primes) + 1) for group in combinations(primes, size)]
+        retained = [group for group in all_subsets if prod(group) <= limit]
+        stopped = [group for group in all_subsets if group and prod(group[:-1]) <= limit < prod(group)]
+        for n in range(1, 137):
+            hits = {p for p in primes if n % (p * p) == residues[p]}
+            prefix = sum((-1)**len(group) for group in retained if hits.issuperset(group))
+            remainder = sum(
+                (-1)**len(group) for group in stopped
+                if hits.issuperset(group) and not any(p > group[-1] for p in hits)
+            )
+            assert int(not hits) == prefix + remainder
+            assert abs(remainder) <= sum(hits.issuperset(group) for group in stopped)
+            nonzero_remainders += bool(remainder)
+            checks += 1
+    assert nonzero_remainders > 0
+    return checks
+
+
+def check_inversion_coefficients():
+    values = tuple(Fraction(n, 3) for n in range(-3, 11))
+    for a, v in product(values, repeat=2):
+        constant = 1 - 2*a
+        first = constant - v
+        second = first**2 + v + 1
+        assert first + v - constant == 0
+        assert second + first*(v-constant) + first + 2*a - 2 == 0
+    return len(values)**2
+
+
 def main():
     count = 0
     for primes in PRIME_SETS:
@@ -55,6 +93,9 @@ def main():
                 check_model(primes, occupied, endpoints)
                 count += 1
     print(f"{count} exact residual-weight and collision bounds passed")
+    stopped = check_stopped_expansion()
+    coefficients = check_inversion_coefficients()
+    print(f"{stopped:,} exact sieve expansions and {coefficients} inversion checks passed")
 
 
 if __name__ == "__main__":
