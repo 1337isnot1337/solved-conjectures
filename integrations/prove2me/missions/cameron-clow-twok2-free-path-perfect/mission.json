@@ -1,0 +1,43 @@
+{
+  "name": "Cameron–Clow path-perfectness counterfamilies for two forbidden subgraphs",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeTwoKTwoPathPerfect.counterfamily",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeTwoKTwoPathPerfect",
+      "title": "Cameron–Clow path-perfectness counterfamilies for two forbidden subgraphs — definitions",
+      "file": "Definitions/Def_Prove2MeTwoKTwoPathPerfect.lean",
+      "natural_language_statement": "An induced copy preserves adjacency and nonadjacency. Two edges joins 0 to 1 and 2 to 3 only. Five-path joins consecutive numbers in a five-element ordered vertex set. Path span takes induced chromatic numbers of all simple-path vertex sets.",
+      "source": "Cameron and Clow, arXiv:2506.19100v1, 2K₂-free clause of Conjecture 7.3 and Conjecture 7.4, https://arxiv.org/html/2506.19100v1#S7",
+      "tags": [
+        "graph-theory",
+        "graph-coloring",
+        "induced-subgraphs"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "b47bd31099d43aec833ba0148d86da6db1a82f999ba0a343fab4bb83b29a0ad2"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeTwoKTwoPathPerfect.counterfamily",
+      "title": "Unbounded-order counterexamples with both forbidden induced graphs",
+      "file": "missions/cameron-clow-twok2-free-path-perfect/goal.lean",
+      "natural_language_statement": "For every natural order bound there is a graph of at least that order containing neither induced 2K₂ nor an induced five-vertex path, and whose chromatic number exceeds its path span by exactly one. [Original source](https://arxiv.org/html/2506.19100v1#S7) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/cameron-clow-twok2-free-path-perfect/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/cameron-clow-twok2-free-path-perfect/REVIEW.md)",
+      "source": "Cameron and Clow, arXiv:2506.19100v1, 2K₂-free clause of Conjecture 7.3 and Conjecture 7.4, https://arxiv.org/html/2506.19100v1#S7",
+      "tags": [
+        "graph-theory",
+        "graph-coloring",
+        "induced-subgraphs"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "2ebc277c5d202293c85b271de167c9c5e46518902ef446f2efa7d41d01f4068b"
+    }
+  ]
+}

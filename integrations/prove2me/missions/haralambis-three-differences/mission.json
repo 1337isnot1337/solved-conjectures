@@ -1,0 +1,43 @@
+{
+  "name": "Haralambis’s exact density for three missing differences",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeThreeDifferences.exact_density",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeThreeDifferences",
+      "title": "Haralambis’s exact density for three missing differences — definitions",
+      "file": "Definitions/Def_Prove2MeThreeDifferences.lean",
+      "natural_language_statement": "Avoidance excludes every indicated positive ordered difference. Upper density is the limsup of counts in initial nonnegative intervals divided by length. Packing density is the supremum over all avoiding sets. Circle value is the supremum over [0,1] of the minimum distance of the three multiples to the nearest integer.",
+      "source": "Haralambis (1977); Liu and Robinson, Conjecture 3, §6 of arXiv:1611.03940, https://arxiv.org/pdf/1611.03940",
+      "tags": [
+        "number-theory",
+        "additive-combinatorics",
+        "lonely-runners"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "b8e554cea5c6441d9d0ff4fee61e246da16ec86a18f769e854dc419cc279d08f"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeThreeDifferences.exact_density",
+      "title": "Exact all-triple density and pair-sum periodic attainment",
+      "file": "missions/haralambis-three-differences/goal.lean",
+      "natural_language_statement": "For each triple of distinct positive integers, the supremum of upper densities of sets of integers avoiding those differences equals the maximum over circle parameters of the minimum distance of any of the three multiples to an integer. A periodic avoiding set attains that density with period the sum of two different entries. [Original source](https://arxiv.org/pdf/1611.03940) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/haralambis-three-differences/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/haralambis-three-differences/LEAN.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/HaralambisTheorem.lean)",
+      "source": "Haralambis (1977); Liu and Robinson, Conjecture 3, §6 of arXiv:1611.03940, https://arxiv.org/pdf/1611.03940",
+      "tags": [
+        "number-theory",
+        "additive-combinatorics",
+        "lonely-runners"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "96574692c9ef1be14a1ad5ac4bbad134e04a9f9b21b075bfe0477f46309e647a"
+    }
+  ]
+}

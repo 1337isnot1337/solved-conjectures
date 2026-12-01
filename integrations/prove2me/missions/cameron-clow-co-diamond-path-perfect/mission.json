@@ -1,0 +1,43 @@
+{
+  "name": "Cameron–Clow co-diamond-free graphs are path-perfect",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeCoDiamondPathPerfect.co_diamond_path_perfect",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeCoDiamondPathPerfect",
+      "title": "Cameron–Clow co-diamond-free graphs are path-perfect — definitions",
+      "file": "Definitions/Def_Prove2MeCoDiamondPathPerfect.lean",
+      "natural_language_statement": "An induced copy preserves both edges and nonedges under an injection. Path span is the supremum of induced chromatic numbers over all simple paths. The co-diamond pattern has a single edge and two isolated vertices.",
+      "source": "Cameron and Clow, arXiv:2506.19100v1, Conjecture 7.3 and §1.2, https://arxiv.org/html/2506.19100v1#S7",
+      "tags": [
+        "graph-theory",
+        "graph-coloring",
+        "induced-subgraphs"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "82d93db902dc55fc2036fb413f275fcdd53bd6ea96db331f131c7eefe3a1f412"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeCoDiamondPathPerfect.co_diamond_path_perfect",
+      "title": "Exact co-diamond-free path-perfect assertion",
+      "file": "missions/cameron-clow-co-diamond-path-perfect/goal.lean",
+      "natural_language_statement": "Every finite graph without an induced copy of one edge and two isolated vertices has the following property for each induced subgraph. The supremum over simple paths of the chromatic number induced on their vertices is the whole subgraph chromatic number. [Original source](https://arxiv.org/html/2506.19100v1#S7) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/cameron-clow-co-diamond-path-perfect/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/cameron-clow-co-diamond-path-perfect/REVIEW.md)",
+      "source": "Cameron and Clow, arXiv:2506.19100v1, Conjecture 7.3 and §1.2, https://arxiv.org/html/2506.19100v1#S7",
+      "tags": [
+        "graph-theory",
+        "graph-coloring",
+        "induced-subgraphs"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "28e2c4c38ce61cc6b420266050c3ecd7fe691495c5db8c0e29b8584e98514f77"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Johnson’s matching bound for log-convex Pfaffian kernels",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "linear-algebra"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeJohnsonPfaffian.all_matchings",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeJohnsonPfaffian",
+      "title": "Johnson’s matching bound for log-convex Pfaffian kernels — definitions",
+      "file": "Definitions/Def_Prove2MeJohnsonPfaffian.lean",
+      "natural_language_statement": "The skew kernel uses f of the positive node difference above the diagonal and its negative transpose below. The Pfaffian uses the signed sum over permutations paired at consecutive positions, divided by 2 to the number of pairs times its factorial.",
+      "source": "William Johnson, Pfaffian Positivity for Convex Kernels and Optimal Matching Bounds, Conjecture 7.1, https://arxiv.org/pdf/2610.24371v1#page=14",
+      "tags": [
+        "linear-algebra",
+        "perfect-matchings",
+        "pfaffians"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "cd2e252ed92b1cf452b02a17d7d86df6d0f4d8340850e01edd18ff1ed17695c1"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeJohnsonPfaffian.all_matchings",
+      "title": "A Pfaffian lower bound for every perfect matching",
+      "file": "missions/johnson-pfaffian/goal.lean",
+      "natural_language_statement": "Given strictly increasing real nodes and a positive, nonincreasing, log-convex function on positive reals, the Pfaffian of the skew-symmetric difference-kernel matrix is at least the product of the upper-triangular entries along any perfect matching. [Original source](https://arxiv.org/pdf/2610.24371v1#page=14) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/johnson-pfaffian/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/johnson-pfaffian/ROOT_REVIEW.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/JohnsonPfaffian.lean)",
+      "source": "William Johnson, Pfaffian Positivity for Convex Kernels and Optimal Matching Bounds, Conjecture 7.1, https://arxiv.org/pdf/2610.24371v1#page=14",
+      "tags": [
+        "linear-algebra",
+        "perfect-matchings",
+        "pfaffians"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "81248cbf28d5a06611600dd165e0436f62a11e55231fc96d445c2db017f01b87"
+    }
+  ]
+}

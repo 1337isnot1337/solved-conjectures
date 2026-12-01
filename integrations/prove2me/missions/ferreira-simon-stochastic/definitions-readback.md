@@ -1,0 +1,3 @@
+For any real a and any measure μ on the real line, the stable law predicate holds if and only if μ((−∞, 0]) = 0 and for every real t ≥ 0 the integral of exp(−tx) over the real line with respect to μ equals exp(−tᵃ). The power uses real exponentiation, so at t = 0 it is 1 when a = 0 and 0 otherwise. The real-valued integral takes value 0 when its integrand is nonintegrable.
+
+For any real a,z and any measure μ on the real line, the scaled tail is the extended nonnegative number μ({x ∈ ℝ : z < x⁻ᵃ/Γ(1 − a)}), where Γ is the real Gamma function. The source set ranges over all real x. For x = 0 the power is 1 when a = 0 and 0 otherwise. For x < 0 the power has the real value |x|⁻ᵃ cos(πa). If Γ(1 − a) = 0, the quotient is 0 by the convention for real division by zero.

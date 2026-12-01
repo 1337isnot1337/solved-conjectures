@@ -2,6 +2,8 @@
 """Elaborate repository mission payloads and optionally stage them on Prove2Me."""
 
 import argparse
+from concurrent.futures import ThreadPoolExecutor
+from functools import cache
 import hashlib
 import json
 import os
@@ -163,9 +165,13 @@ def check_published_inputs():
         raise ValueError("Prove2Me writes require the integration files published on upstream main.")
 
 
+@cache
+def lean_dependency_path():
+    return subprocess.check_output(["lake", "env", "printenv", "LEAN_PATH"], cwd=ROOT, text=True).strip()
+
+
 def lean_env(build):
-    dependencies = subprocess.check_output(["lake", "env", "printenv", "LEAN_PATH"], cwd=ROOT, text=True).strip()
-    return os.environ | {"LEAN_PATH": os.pathsep.join((str(build), dependencies))}
+    return os.environ | {"LEAN_PATH": os.pathsep.join((str(build), lean_dependency_path()))}
 
 
 def compatibility():
@@ -202,8 +208,8 @@ def write_receipt(path, record):
     temporary.replace(path)
 
 
-def check_missions(missions, environment, incremental=False):
-    failures = []
+def check_missions(missions, environment, incremental=False, jobs=1):
+    pending = []
     for mission in missions:
         slug = mission["slug"]
         statements = {
@@ -227,25 +233,37 @@ def check_missions(missions, environment, incremental=False):
         if incremental and old.get("fingerprint") == fingerprint and old.get("result") == "elaborated":
             print(f"Reused {slug}", flush=True)
             continue
-        failed = check_payload(slug, mission)
-        record = dict(fingerprint=fingerprint, statements=statements, definitions=definitions,
-                      result="failed" if failed else "elaborated")
+        record = dict(fingerprint=fingerprint, statements=statements, definitions=definitions)
+        pending.append((mission, receipt, record))
+
+    if not pending:
+        return
+    if jobs > 1:
+        lean_dependency_path()
+
+    def check(task):
+        mission, receipt, record = task
+        slug = mission["slug"]
+        failed = check_payload(slug, mission, lean_threads=2 if jobs == 1 else 1)
+        write_receipt(receipt, record | {"result": "failed" if failed else "elaborated"})
         if failed:
-            failures.append(f"{slug}/{failed}")
-        else:
-            print(f"Checked {slug}", flush=True)
-        write_receipt(receipt, record)
+            return f"{slug}/{failed}"
+        print(f"Checked {slug}", flush=True)
+        return None
+
+    with ThreadPoolExecutor(max_workers=jobs) as workers:
+        failures = [failure for failure in workers.map(check, pending) if failure]
     if failures:
         raise ValueError("Compatibility failures: " + ", ".join(failures))
 
 
-def check_payload(slug, mission):
+def check_payload(slug, mission, lean_threads=2):
     with tempfile.TemporaryDirectory(prefix=f"prove2me-{slug}-") as directory:
         build = Path(directory)
         (build / "Definitions").mkdir()
         env = lean_env(build)
         for name, item in mission["items"].items():
-            args = ["lean", "-j2", "-DautoImplicit=false", f"--root={build}"]
+            args = ["lean", f"-j{lean_threads}", "-DautoImplicit=false", f"--root={build}"]
             if item["kind"] == "definition":
                 source = build / "Definitions" / f"Def_{name}.lean"
                 source.write_text(item["definition"] + "\n", encoding="utf-8")
@@ -402,10 +420,14 @@ def main():
     parser.add_argument("--apply", action="store_true", help="stage private proposals after checking Lean")
     parser.add_argument("--incremental", action="store_true",
                         help="reuse matching successful local Lean validation receipts")
+    parser.add_argument("--jobs", type=int, default=min(3, os.cpu_count() or 1),
+                        help="maximum mission payloads elaborated concurrently (default: up to 3)")
     parser.add_argument("--username", help="expected Prove2Me account, required for --apply")
     parser.add_argument("--key-file", type=Path, help="read key from a local file instead of PROVE2ME_API_KEY")
     parser.add_argument("--collection", help="add approved public missions to an existing collection")
     args = parser.parse_args()
+    if args.jobs < 1:
+        parser.error("--jobs must be positive")
     if args.apply and not args.username:
         parser.error("--apply requires --username")
     if args.apply and args.incremental:
@@ -424,7 +446,7 @@ def main():
         parser.error("unknown mission slugs: " + ", ".join(sorted(unknown)))
     missions = [by_slug[slug] for slug in sorted(args.missions)] if args.missions else all_missions
     revision, environment = compatibility()
-    check_missions(missions, environment, args.incremental)
+    check_missions(missions, environment, args.incremental, args.jobs)
     if not args.apply:
         return
     key = read(args.key_file) if args.key_file else os.getenv("PROVE2ME_API_KEY", "").strip()

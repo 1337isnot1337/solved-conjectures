@@ -1,0 +1,43 @@
+{
+  "name": "Cameron–Clow’s claw-free path-perfectness counterexample",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeClawPathPerfect.claw_counterexample",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeClawPathPerfect",
+      "title": "Cameron–Clow’s claw-free path-perfectness counterexample — definitions",
+      "file": "Definitions/Def_Prove2MeClawPathPerfect.lean",
+      "natural_language_statement": "An induced copy preserves adjacency and nonadjacency. The claw has one center joined to all three other vertices, which are independent. Path span is the supremum over induced chromatic numbers of simple-path vertex sets.",
+      "source": "Cameron and Clow, arXiv:2506.19100v1, Problem 7.1, https://arxiv.org/html/2506.19100v1#S7",
+      "tags": [
+        "graph-theory",
+        "graph-coloring",
+        "induced-subgraphs"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "9fef3eb5586851f7ab8f58c21eed48524092159faa7100650c11ed0936ea31ef"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeClawPathPerfect.claw_counterexample",
+      "title": "Claw-free counterexample at chromatic number four",
+      "file": "missions/cameron-clow-claw-free-path-perfect/goal.lean",
+      "natural_language_statement": "There exists a finite graph with no induced claw, chromatic number four, and maximum induced chromatic number of a simple-path vertex set equal to three. [Original source](https://arxiv.org/html/2506.19100v1#S7) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/cameron-clow-claw-free-path-perfect/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/cameron-clow-claw-free-path-perfect/REVIEW.md)",
+      "source": "Cameron and Clow, arXiv:2506.19100v1, Problem 7.1, https://arxiv.org/html/2506.19100v1#S7",
+      "tags": [
+        "graph-theory",
+        "graph-coloring",
+        "induced-subgraphs"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "25c6966ab304005a9611eb3518947b10179440679e701123973f0bd8af482fcd"
+    }
+  ]
+}

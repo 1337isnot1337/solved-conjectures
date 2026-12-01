@@ -10,7 +10,25 @@
       "difficulty": "advanced",
       "mission": "brown-cameron-random-independence",
       "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/brown-cameron-stability/PROOF.md",
-      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/brown-cameron-stability/REVIEW.md"
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/brown-cameron-stability/REVIEW.md",
+      "catalogue": [
+        "brown-cameron-stability"
+      ]
+    },
+    {
+      "id": "brown-mol",
+      "title": "Brown–Mol inner annulus counterfamily for subtree roots",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/pdf/1810.08655#page=14",
+      "scope": "For every sufficiently large natural r there exists a tree on 5r+1 vertices of diameter four whose subtree polynomial has a nonzero complex root at distance less than one half from −1/2.",
+      "difficulty": "advanced",
+      "mission": "brown-mol",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/brown-mol/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/brown-mol/ROOT_REVIEW.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/BrownMolInfiniteFamily.lean",
+      "catalogue": [
+        "brown-mol"
+      ]
     },
     {
       "id": "caiolo-ferroni-hoster-rank-five",
@@ -22,7 +40,52 @@
       "mission": "caiolo-ferroni-hoster",
       "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/caiolo-ferroni-hoster/PROOF.md",
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/caiolo-ferroni-hoster/README.md",
-      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/lean/Conjectures/CaioloFerroniHoster.lean"
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/lean/Conjectures/CaioloFerroniHoster.lean",
+      "catalogue": [
+        "caiolo-ferroni-hoster"
+      ]
+    },
+    {
+      "id": "cameron-clow-claw-free-path-perfect",
+      "title": "Cameron–Clow’s claw-free path-perfectness counterexample",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/html/2506.19100v1#S7",
+      "scope": "There exists a finite graph with no induced claw, chromatic number four, and maximum induced chromatic number of a simple-path vertex set equal to three.",
+      "difficulty": "intermediate",
+      "mission": "cameron-clow-claw-free-path-perfect",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/cameron-clow-claw-free-path-perfect/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/cameron-clow-claw-free-path-perfect/REVIEW.md",
+      "catalogue": [
+        "cameron-clow-claw-free-path-perfect"
+      ]
+    },
+    {
+      "id": "cameron-clow-co-diamond-path-perfect",
+      "title": "Cameron–Clow co-diamond-free graphs are path-perfect",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/html/2506.19100v1#S7",
+      "scope": "Every finite graph without an induced copy of one edge and two isolated vertices has the following property for each induced subgraph. The supremum over simple paths of the chromatic number induced on their vertices is the whole subgraph chromatic number.",
+      "difficulty": "intermediate",
+      "mission": "cameron-clow-co-diamond-path-perfect",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/cameron-clow-co-diamond-path-perfect/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/cameron-clow-co-diamond-path-perfect/REVIEW.md",
+      "catalogue": [
+        "cameron-clow-co-diamond-path-perfect"
+      ]
+    },
+    {
+      "id": "cameron-clow-twok2-free-path-perfect",
+      "title": "Cameron–Clow path-perfectness counterfamilies for two forbidden subgraphs",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/html/2506.19100v1#S7",
+      "scope": "For every natural order bound there is a graph of at least that order containing neither induced 2K₂ nor an induced five-vertex path, and whose chromatic number exceeds its path span by exactly one.",
+      "difficulty": "intermediate",
+      "mission": "cameron-clow-twok2-free-path-perfect",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/cameron-clow-twok2-free-path-perfect/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/cameron-clow-twok2-free-path-perfect/REVIEW.md",
+      "catalogue": [
+        "cameron-clow-twok2-free-path-perfect"
+      ]
     },
     {
       "id": "cardon-zero-sector",
@@ -34,7 +97,10 @@
       "mission": "cardon-zero-sector",
       "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/cardon-zero-sector/PROOF.md",
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/cardon-zero-sector/AUDIT.md",
-      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/lean/Conjectures/CardonZeroSector.lean"
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/lean/Conjectures/CardonZeroSector.lean",
+      "catalogue": [
+        "cardon-zero-sector"
+      ]
     },
     {
       "id": "chern-fu-lin-joint-eulerian",
@@ -45,7 +111,10 @@
       "difficulty": "intermediate",
       "mission": "chern-fu-lin-joint-eulerian",
       "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/chern-fu-lin-joint-eulerian/PROOF.md",
-      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/chern-fu-lin-joint-eulerian/AUDIT.md"
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/chern-fu-lin-joint-eulerian/AUDIT.md",
+      "catalogue": [
+        "chern-fu-lin-joint-eulerian"
+      ]
     },
     {
       "id": "continuum-rainbow-stars",
@@ -56,7 +125,10 @@
       "difficulty": "advanced",
       "mission": "continuum-rainbow-stars",
       "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-galvin-hajnal-continuum-rainbow-star/PROOF.md",
-      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-galvin-hajnal-continuum-rainbow-star/REVIEW.md"
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-galvin-hajnal-continuum-rainbow-star/REVIEW.md",
+      "catalogue": [
+        "erdos-galvin-hajnal-continuum-rainbow-star"
+      ]
     },
     {
       "id": "dallara-dumitrescu-cube-covering",
@@ -67,7 +139,10 @@
       "difficulty": "intermediate",
       "mission": "dallara-dumitrescu-cube-covering",
       "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/dallara-dumitrescu-cube-covering/PROOF.md",
-      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/dallara-dumitrescu-cube-covering/REVIEW.md"
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/dallara-dumitrescu-cube-covering/REVIEW.md",
+      "catalogue": [
+        "dallara-dumitrescu-cube-covering"
+      ]
     },
     {
       "id": "de-verclos-projective-rigidity",
@@ -78,7 +153,10 @@
       "difficulty": "advanced",
       "mission": "de-verclos-projective-rigidity",
       "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/de-verclos-projective-rigidity/PROOF.md",
-      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/de-verclos-projective-rigidity/AUDIT.md"
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/de-verclos-projective-rigidity/AUDIT.md",
+      "catalogue": [
+        "de-verclos-projective-rigidity"
+      ]
     },
     {
       "id": "erdos-arbitrary-cardinal-bipartization",
@@ -89,7 +167,10 @@
       "difficulty": "advanced",
       "mission": "erdos-arbitrary-cardinal-bipartization",
       "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-arbitrary-cardinal-bipartization/PROOF.md",
-      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-arbitrary-cardinal-bipartization/REVIEW.md"
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-arbitrary-cardinal-bipartization/REVIEW.md",
+      "catalogue": [
+        "erdos-arbitrary-cardinal-bipartization"
+      ]
     },
     {
       "id": "erdos-pinned-distance-average",
@@ -100,7 +181,10 @@
       "difficulty": "advanced",
       "mission": "erdos-pinned-distance-average",
       "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-general-position-pinned-distances/ARBITRARY-COLLINEARITIES.md",
-      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-general-position-pinned-distances/UNRESTRICTED-REVIEW.md"
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-general-position-pinned-distances/UNRESTRICTED-REVIEW.md",
+      "catalogue": [
+        "erdos-general-position-pinned-distances"
+      ]
     },
     {
       "id": "erdos-pinned-distance-site-centered",
@@ -110,7 +194,10 @@
       "scope": "There exist absolute η > 0 and n₀ such that any n-point planar set with n ≥ n₀ and at most three other sites on every positive-radius circle centered at a site has a site seeing more than (1/3 + η)n distinct positive distances.",
       "difficulty": "research",
       "mission": "erdos-pinned-distance-site-centered",
-      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-general-position-pinned-distances/UNRESTRICTED-SOURCES.md"
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-general-position-pinned-distances/UNRESTRICTED-SOURCES.md",
+      "catalogue": [
+        "erdos-general-position-pinned-distances"
+      ]
     },
     {
       "id": "erdos-triangle-free-bipartization-open",
@@ -123,6 +210,21 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-23-vega/README.md"
     },
     {
+      "id": "feldheim-weighted-tail",
+      "title": "Feldheim–Feldheim’s unbounded weighted tail ratio",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/pdf/1609.03004v3#page=2",
+      "scope": "For each fixed weight λ strictly between zero and one, independent nonnegative laws with positive upper tail at every threshold have arbitrarily large thresholds where the weighted-sum tail exceeds any prescribed positive multiple of the product of the two marginal tails.",
+      "difficulty": "advanced",
+      "mission": "feldheim-weighted-tail",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/feldheim-weighted-tail/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/feldheim-weighted-tail/STATEMENT_REVIEW.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/FeldheimWeightedTail.lean",
+      "catalogue": [
+        "feldheim-weighted-tail"
+      ]
+    },
+    {
       "id": "feray-conjugate-power-mixing",
       "title": "Féray’s conjugate-power word mixes to a uniform permutation",
       "status": "written_unformalized",
@@ -131,7 +233,24 @@
       "difficulty": "advanced",
       "mission": "feray-conjugate-power-mixing",
       "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/feray-conjugate-power-word/PROOF.md",
-      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/feray-conjugate-power-word/AUDIT.md"
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/feray-conjugate-power-word/AUDIT.md",
+      "catalogue": [
+        "feray-conjugate-power-word"
+      ]
+    },
+    {
+      "id": "fernandes-two-token-chromatic",
+      "title": "Fernandes et al.’s two-token chromatic conjecture has a counterexample",
+      "status": "written_unformalized",
+      "source": "https://repositorio.unab.cl/server/api/core/bitstreams/545a6b1b-f821-46c6-b3ee-d832e4f99dda/content#page=12",
+      "scope": "There is a graph on eleven vertices with chromatic number six whose graph of unordered two-token configurations has chromatic number five.",
+      "difficulty": "intermediate",
+      "mission": "fernandes-two-token-chromatic",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/fernandes-two-token-chromatic/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/fernandes-two-token-chromatic/REVIEW.md",
+      "catalogue": [
+        "fernandes-two-token-chromatic"
+      ]
     },
     {
       "id": "ferreira-simon-beta-prime-convolution",
@@ -142,7 +261,24 @@
       "difficulty": "advanced",
       "mission": "ferreira-simon-beta-prime-convolution",
       "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/ferreira-simon-beta-prime/PROOF.md",
-      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/ferreira-simon-beta-prime/ROOT_REVIEW.md"
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/ferreira-simon-beta-prime/ROOT_REVIEW.md",
+      "catalogue": [
+        "ferreira-simon-beta-prime"
+      ]
+    },
+    {
+      "id": "ferreira-simon-stochastic",
+      "title": "Ferreira–Simon stochastic monotonicity for normalized Mittag–Leffler laws",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/2512.04940v1#page=18",
+      "scope": "For any 0<a≤b<1, and positive a-stable and b-stable probability laws of unit Laplace scale, the upper tail of the inverse-b power normalized by Gamma(1−b) is at most the corresponding upper tail at a, at every real threshold.",
+      "difficulty": "advanced",
+      "mission": "ferreira-simon-stochastic",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/ferreira-simon-stochastic/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/ferreira-simon-stochastic/SOURCES.md",
+      "catalogue": [
+        "ferreira-simon-stochastic"
+      ]
     },
     {
       "id": "ferroni-pagaria-vecchi-type-b",
@@ -153,7 +289,10 @@
       "difficulty": "advanced",
       "mission": "ferroni-pagaria-vecchi-type-b",
       "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/ferroni-pagaria-vecchi-type-b/PROOF.md",
-      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/ferroni-pagaria-vecchi-type-b/AUDIT.md"
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/ferroni-pagaria-vecchi-type-b/AUDIT.md",
+      "catalogue": [
+        "ferroni-pagaria-vecchi-type-b"
+      ]
     },
     {
       "id": "fractional-general-position-square-grids",
@@ -164,7 +303,10 @@
       "difficulty": "intermediate",
       "mission": "fractional-general-position-square-grids",
       "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/fractional-general-position-square-grids/PROOF.md",
-      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/fractional-general-position-square-grids/AUDIT.md"
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/fractional-general-position-square-grids/AUDIT.md",
+      "catalogue": [
+        "fractional-general-position-square-grids"
+      ]
     },
     {
       "id": "gawron-ulas-partition-signs",
@@ -176,7 +318,10 @@
       "mission": "gawron-ulas-partition-signs",
       "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/gawron-ulas-partition-signs/PROOF.md",
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/gawron-ulas-partition-signs/AUDIT.md",
-      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/lean/Conjectures/GawronUlasPartitionSigns.lean"
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/lean/Conjectures/GawronUlasPartitionSigns.lean",
+      "catalogue": [
+        "gawron-ulas-partition-signs"
+      ]
     },
     {
       "id": "half-overlap-hypergraphs",
@@ -187,7 +332,25 @@
       "difficulty": "advanced",
       "mission": "half-overlap-hypergraphs",
       "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-galvin-hajnal-half-overlap-hypergraphs/PROOF.md",
-      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-galvin-hajnal-half-overlap-hypergraphs/REVIEW.md"
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-galvin-hajnal-half-overlap-hypergraphs/REVIEW.md",
+      "catalogue": [
+        "erdos-galvin-hajnal-half-overlap-hypergraphs"
+      ]
+    },
+    {
+      "id": "haralambis-three-differences",
+      "title": "Haralambis’s exact density for three missing differences",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/pdf/1611.03940",
+      "scope": "For each triple of distinct positive integers, the supremum of upper densities of sets of integers avoiding those differences equals the maximum over circle parameters of the minimum distance of any of the three multiples to an integer. A periodic avoiding set attains that density with period the sum of two different entries.",
+      "difficulty": "advanced",
+      "mission": "haralambis-three-differences",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/haralambis-three-differences/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/haralambis-three-differences/LEAN.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/HaralambisTheorem.lean",
+      "catalogue": [
+        "haralambis-three-differences"
+      ]
     },
     {
       "id": "hard-core-average-degree-occupancy",
@@ -198,7 +361,10 @@
       "difficulty": "advanced",
       "mission": "hard-core-average-degree-occupancy",
       "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/buys-van-den-heuvel-kang-occupancy/POINTWISE.md",
-      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/buys-van-den-heuvel-kang-occupancy/REVIEW.md"
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/buys-van-den-heuvel-kang-occupancy/REVIEW.md",
+      "catalogue": [
+        "buys-van-den-heuvel-kang-occupancy"
+      ]
     },
     {
       "id": "hegyvari-floor-doubling",
@@ -210,7 +376,10 @@
       "mission": "hegyvari-floor-doubling",
       "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/hegyvari-floor-doubling/PROOF.md",
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/hegyvari-floor-doubling/AUDIT.md",
-      "formalization": "https://github.com/Andrewyzzz/erdos354/blob/c735d9389a79a2aa20fc04103d8890dd330b531e/formalization/Dyadic354/Main.lean"
+      "formalization": "https://github.com/Andrewyzzz/erdos354/blob/c735d9389a79a2aa20fc04103d8890dd330b531e/formalization/Dyadic354/Main.lean",
+      "catalogue": [
+        "hegyvari-floor-doubling"
+      ]
     },
     {
       "id": "heinig-andrasfai-bipartification",
@@ -221,7 +390,25 @@
       "difficulty": "advanced",
       "mission": "heinig-andrasfai-bipartification",
       "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/heinig-andrasfai-bipartification/PROOF.md",
-      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/heinig-andrasfai-bipartification/REVIEW.md"
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/heinig-andrasfai-bipartification/REVIEW.md",
+      "catalogue": [
+        "heinig-andrasfai-bipartification"
+      ]
+    },
+    {
+      "id": "johnson-pfaffian",
+      "title": "Johnson’s matching bound for log-convex Pfaffian kernels",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/pdf/2610.24371v1#page=14",
+      "scope": "Given strictly increasing real nodes and a positive, nonincreasing, log-convex function on positive reals, the Pfaffian of the skew-symmetric difference-kernel matrix is at least the product of the upper-triangular entries along any perfect matching.",
+      "difficulty": "advanced",
+      "mission": "johnson-pfaffian",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/johnson-pfaffian/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/johnson-pfaffian/ROOT_REVIEW.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/JohnsonPfaffian.lean",
+      "catalogue": [
+        "johnson-pfaffian"
+      ]
     },
     {
       "id": "kovalev-lipschitz-clustering",
@@ -232,7 +419,10 @@
       "difficulty": "advanced",
       "mission": "kovalev-lipschitz-clustering",
       "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/kovalev-lipschitz-clustering/PROOF.md",
-      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/kovalev-lipschitz-clustering/AUDIT.md"
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/kovalev-lipschitz-clustering/AUDIT.md",
+      "catalogue": [
+        "kovalev-lipschitz-clustering"
+      ]
     },
     {
       "id": "malek-subpermanent",
@@ -243,7 +433,24 @@
       "difficulty": "advanced",
       "mission": "malek-subpermanent",
       "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/malek-subpermanent/proof.md",
-      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/malek-subpermanent/review-inequalities.md"
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/malek-subpermanent/review-inequalities.md",
+      "catalogue": [
+        "malek-subpermanent"
+      ]
+    },
+    {
+      "id": "mccrea-single-crossover",
+      "title": "McCrea’s unique crossover for fixed-perimeter partition statistics",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/abs/2609.12005v2",
+      "scope": "For every integer k at least three there is exactly one real c strictly between 2 raised to −k−1 and 1/(4k) at which the comparison changes. For every fixed density x below c in that interval, FD exceeds FO eventually at the index floor(xn). Above c the strict inequality reverses eventually.",
+      "difficulty": "advanced",
+      "mission": "mccrea-single-crossover",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/mccrea-single-crossover/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/mccrea-single-crossover/REVIEW.md",
+      "catalogue": [
+        "mccrea-single-crossover"
+      ]
     },
     {
       "id": "minc-problem-18-fpras",
@@ -253,7 +460,10 @@
       "scope": "An FPRAS for all nonnegative rational matrices and every permanental compound degree, with deterministic zero detection. The synced mission covers the central trace estimate. A formal cost model for the full algorithm is still needed.",
       "difficulty": "advanced",
       "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/perron-root-permanental-compounds/proof.md",
-      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/perron-root-permanental-compounds/source-audit.md"
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/perron-root-permanental-compounds/source-audit.md",
+      "catalogue": [
+        "perron-root-permanental-compounds"
+      ]
     },
     {
       "id": "nemeth-seberry-shu-permanent-values",
@@ -265,7 +475,10 @@
       "mission": "nemeth-seberry-shu-permanent-values",
       "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/docs/nss/quadratic-refinement.md",
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/docs/nemeth-seberry-shu-status-search.md",
-      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/nemeth-seberry-shu/FORMALIZATION.md"
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/nemeth-seberry-shu/FORMALIZATION.md",
+      "catalogue": [
+        "nemeth-seberry-shu"
+      ]
     },
     {
       "id": "permanental-compound-trace-bound",
@@ -276,7 +489,10 @@
       "difficulty": "advanced",
       "mission": "permanental-compound-trace-bound",
       "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/perron-root-permanental-compounds/proof.md",
-      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/perron-root-permanental-compounds/review-inequalities.md"
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/perron-root-permanental-compounds/review-inequalities.md",
+      "catalogue": [
+        "perron-root-permanental-compounds"
+      ]
     },
     {
       "id": "pula-song-wanless-permanent-threshold",
@@ -287,7 +503,10 @@
       "difficulty": "advanced",
       "mission": "pula-song-wanless-permanent-threshold",
       "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/pula-song-wanless/proof.md",
-      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/pula-song-wanless/review-sign-matrices.md"
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/pula-song-wanless/review-sign-matrices.md",
+      "catalogue": [
+        "pula-song-wanless"
+      ]
     },
     {
       "id": "rainbow-star-girth-obstruction",
@@ -298,7 +517,24 @@
       "difficulty": "advanced",
       "mission": "rainbow-star-girth-obstruction",
       "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-galvin-hajnal-rainbow-star-girth/PROOF.md",
-      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-galvin-hajnal-rainbow-star-girth/REVIEW.md"
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-galvin-hajnal-rainbow-star-girth/REVIEW.md",
+      "catalogue": [
+        "erdos-galvin-hajnal-rainbow-star-girth"
+      ]
+    },
+    {
+      "id": "roos-seiringer-kernel",
+      "title": "Roos–Seiringer radial Dirichlet kernel positivity",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/2306.05824v4",
+      "scope": "The normalized radial Dirichlet kernel is strictly positive at every positive real x and tends to zero as x approaches zero from above.",
+      "difficulty": "advanced",
+      "mission": "roos-seiringer-kernel",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/roos-seiringer-kernel/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/roos-seiringer-kernel/ROOT_REVIEW.md",
+      "catalogue": [
+        "roos-seiringer-kernel"
+      ]
     },
     {
       "id": "sagan-swanson-q-stirling-normality",
@@ -309,7 +545,10 @@
       "difficulty": "advanced",
       "mission": "sagan-swanson-q-stirling-normality",
       "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/sagan-swanson-normality/PROOF.md",
-      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/sagan-swanson-normality/LOCAL-LIMIT-AUDIT.md"
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/sagan-swanson-normality/LOCAL-LIMIT-AUDIT.md",
+      "catalogue": [
+        "sagan-swanson-normality"
+      ]
     },
     {
       "id": "separable-derangement-limit",
@@ -321,7 +560,26 @@
       "mission": "separable-derangement-limit",
       "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/separable-derangements-limit/PROOF.md",
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/separable-derangements-limit/AUDIT.md",
-      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/separable-derangements-limit/FORMALIZATION.md"
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/separable-derangements-limit/FORMALIZATION.md",
+      "catalogue": [
+        "separable-derangements-asymptotic",
+        "separable-derangements-limit"
+      ]
+    },
+    {
+      "id": "steinerberger-greedy-fourier",
+      "title": "Steinerberger’s sharp greedy-energy Fourier growth",
+      "status": "written_lean_incomplete",
+      "source": "https://faculty.washington.edu/steinerb/openproblems.pdf#page=22",
+      "scope": "For any sequence starting at one circle point and thereafter choosing an energy minimizer, the limsup of the weighted Fourier sum divided by the square of the natural logarithm of the sample size equals 1/(6 log 2).",
+      "difficulty": "advanced",
+      "mission": "steinerberger-greedy-fourier",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steinerberger-greedy-fourier/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/steinerberger-greedy-fourier/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/SteinerbergerGreedy.lean",
+      "catalogue": [
+        "steinerberger-greedy-fourier"
+      ]
     },
     {
       "id": "strictly-convex-polychromatic-coloring",
@@ -332,7 +590,10 @@
       "difficulty": "advanced",
       "mission": "strictly-convex-polychromatic-coloring",
       "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/frankl-geher-sagdeev-toth-strict-convexity/PROOF.md",
-      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/frankl-geher-sagdeev-toth-strict-convexity/AUDIT.md"
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/frankl-geher-sagdeev-toth-strict-convexity/AUDIT.md",
+      "catalogue": [
+        "frankl-geher-sagdeev-toth-strict-convexity"
+      ]
     },
     {
       "id": "wang-yang-fuss-narayana",
@@ -344,7 +605,10 @@
       "mission": "wang-yang-fuss-narayana",
       "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/wang-yang-fuss-narayana/proof.md",
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/wang-yang-fuss-narayana/README.md",
-      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/lean/Conjectures/WangYangFussNarayana.lean"
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/lean/Conjectures/WangYangFussNarayana.lean",
+      "catalogue": [
+        "wang-yang-fuss-narayana"
+      ]
     },
     {
       "id": "weighted-complement-connectivity",
@@ -355,7 +619,10 @@
       "difficulty": "advanced",
       "mission": "weighted-complement-connectivity",
       "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/barrett-evans-hall-kempton-se/PROOF.md",
-      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/barrett-evans-hall-kempton-se/AUDIT.md"
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/barrett-evans-hall-kempton-se/AUDIT.md",
+      "catalogue": [
+        "barrett-evans-hall-kempton-se"
+      ]
     },
     {
       "id": "zeng-unscaled-interlacing",
@@ -366,7 +633,10 @@
       "difficulty": "intermediate",
       "mission": "zeng-unscaled-interlacing",
       "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/zeng-unscaled-interlacing/proof.md",
-      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/zeng-unscaled-interlacing/README.md"
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/zeng-unscaled-interlacing/README.md",
+      "catalogue": [
+        "zeng-unscaled-interlacing"
+      ]
     }
   ]
 }

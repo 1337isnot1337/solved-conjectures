@@ -1,0 +1,43 @@
+{
+  "name": "Ferreira–Simon stochastic monotonicity for normalized Mittag–Leffler laws",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "probability"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeMittagLefflerOrder.stochastic_monotonicity",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeMittagLefflerOrder",
+      "title": "Ferreira–Simon stochastic monotonicity for normalized Mittag–Leffler laws — definitions",
+      "file": "Definitions/Def_Prove2MeMittagLefflerOrder.lean",
+      "natural_language_statement": "A positive stable law puts no mass at nonpositive values and has the Laplace transform exp(−t raised to a). The normalized tail is the mass of values whose negative a-th power divided by Gamma(1−a) exceeds the threshold.",
+      "source": "Rui A. C. Ferreira and Thomas Simon, Mittag-Leffler functions and convex ordering, Remark 7(b), https://arxiv.org/pdf/2512.04940v1#page=18",
+      "tags": [
+        "probability",
+        "stochastic-order",
+        "stable-laws"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "533faa3cf48647e62d5ef9cd4e3292b769572906aaf32fc754b58101879612a3"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeMittagLefflerOrder.stochastic_monotonicity",
+      "title": "Stochastic order at every pair of interior parameters",
+      "file": "missions/ferreira-simon-stochastic/goal.lean",
+      "natural_language_statement": "For any 0<a≤b<1, and positive a-stable and b-stable probability laws of unit Laplace scale, the upper tail of the inverse-b power normalized by Gamma(1−b) is at most the corresponding upper tail at a, at every real threshold. [Original source](https://arxiv.org/pdf/2512.04940v1#page=18) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/ferreira-simon-stochastic/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/ferreira-simon-stochastic/SOURCES.md)",
+      "source": "Rui A. C. Ferreira and Thomas Simon, Mittag-Leffler functions and convex ordering, Remark 7(b), https://arxiv.org/pdf/2512.04940v1#page=18",
+      "tags": [
+        "probability",
+        "stochastic-order",
+        "stable-laws"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "ac959971f00b0217cb72affd2e45233280b48b82a8a47651fd7996a94f6025b1"
+    }
+  ]
+}
