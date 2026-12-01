@@ -12,6 +12,8 @@ Let σ be the sum of positive divisors. For every sequence of positive integers 
 
 [Reciprocal-sum bound from repeated divisibility](reciprocal-sieve.md) proves that the prime divisors of exact exponent one contribute at most the fourth iterated logarithm of n, up to an absolute constant. It also treats fixed orders and exponents growing as a power of the prime. This is a restriction on exactly multiply perfect numbers.
 
+[Odd prime factors of exponent successors and shifted primes](prime-orders-and-shifts.md) gives a complementary restriction with no upper bound on any exponent. If the odd prime factors of all exponent successors have bounded reciprocal sum, many of the required valuations must come entirely from the integers one greater than the bases of odd exponent.
+
 [Divisor sums and large exponents in a residue class](donors-and-exponents.md) shows that if a fixed divisor of exponent successors occurs at primes carrying a positive fraction of the reciprocal sum, almost all the reciprocal sum in a corresponding progression at a smaller scale comes from exponents exceeding any prescribed power of that scale.
 
 [Factor chains](factor-chains.md) bounds how much different strongly connected components can supply to one another. All 5,880 archive entries of multiplier at least three have one component. A [prime-perfect construction](prime-perfect-construction.md) shows that strong connectivity and equality of prime supports still allow abundancy of order log log n.
