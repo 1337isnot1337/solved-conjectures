@@ -1,0 +1,43 @@
+{
+  "name": "Asgarli–Ghioca–Yip sharp logarithmic order for blocking pencils",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "discrete-geometry"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeProjectiveBlockingPencil.logarithmic_order",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeProjectiveBlockingPencil",
+      "title": "Asgarli–Ghioca–Yip sharp logarithmic order for blocking pencils — definitions",
+      "file": "Definitions/Def_Prove2MeProjectiveBlockingPencil.lean",
+      "natural_language_statement": "Every nonvertical affine line is checked by its slope and intercept. Every vertical line meets each nonempty translate, and for d≥2 the projective closures contain the common point at infinity, so the nonempty condition supplies the remaining line.",
+      "source": "Asgarli, Ghioca and Yip, Blocking sets from a union of plane curves, Question 5.4, https://arxiv.org/abs/2510.15332v2",
+      "tags": [
+        "finite-fields",
+        "projective-geometry",
+        "blocking-sets"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "cc55b8b1f03546d381e7b65e42ba741c63438070ddb5202ccdc02e349d9084da"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeProjectiveBlockingPencil.logarithmic_order",
+      "title": "Uniform logarithmic order over all finite fields",
+      "file": "missions/asgarli-ghioca-yip-blocking-pencil/goal.lean",
+      "natural_language_statement": "For every fixed d≥2 there are positive constants c,C and a size threshold N such that, over every finite field K of cardinality q≥N, the least number of translates y=xᵈ−s needed to meet every rational projective line is between c log q and C log q. [Original source](https://arxiv.org/abs/2510.15332v2) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/asgarli-ghioca-yip-blocking-pencil/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/asgarli-ghioca-yip-blocking-pencil/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/AsgarliGhiocaYipComplete.lean)",
+      "source": "Asgarli, Ghioca and Yip, Blocking sets from a union of plane curves, Question 5.4, https://arxiv.org/abs/2510.15332v2",
+      "tags": [
+        "finite-fields",
+        "projective-geometry",
+        "blocking-sets"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "58b5d0501c85507d6c4dd821528fbb88dafb177f1f7a5f2d7913a4ead2df677d"
+    }
+  ]
+}

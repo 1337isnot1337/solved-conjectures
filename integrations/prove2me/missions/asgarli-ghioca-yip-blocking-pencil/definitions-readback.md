@@ -1,0 +1,3 @@
+**Blocking property.** Let K be any field, d any natural number, and S any finite subset of K. S has the property exactly when it is nonempty and, for every pair u,v ∈ K, there exist s ∈ S and x ∈ K with xᵈ − s = ux + v in K. The witnesses may vary with u and v. At d = 0 the power xᵈ is one for every x, including zero. Taking u = 0 then requires 1 − v ∈ S for every v ∈ K, forcing S to be all of K.
+
+**Minimum blocking size.** For any field K and natural number d, take the infimum in ℕ of the sizes of nonempty finite sets S ⊆ K such that for every u,v ∈ K there exist s ∈ S and x ∈ K satisfying xᵈ − s = ux + v. This is the least size if one of these sets exists and is zero if the set of sizes is empty. If K is finite, choosing S = K gives a permissible set for every d.

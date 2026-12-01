@@ -16,6 +16,21 @@
       ]
     },
     {
+      "id": "asgarli-ghioca-yip-blocking-pencil",
+      "title": "Asgarli–Ghioca–Yip sharp logarithmic order for blocking pencils",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/abs/2510.15332v2",
+      "scope": "For every fixed d≥2 there are positive constants c,C and a size threshold N such that, over every finite field K of cardinality q≥N, the least number of translates y=xᵈ−s needed to meet every rational projective line is between c log q and C log q.",
+      "difficulty": "advanced",
+      "mission": "asgarli-ghioca-yip-blocking-pencil",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/asgarli-ghioca-yip-blocking-pencil/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/asgarli-ghioca-yip-blocking-pencil/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/AsgarliGhiocaYipComplete.lean",
+      "catalogue": [
+        "asgarli-ghioca-yip-blocking-pencil"
+      ]
+    },
+    {
       "id": "barrett-evans-hall-kempton-dandelion",
       "title": "Barrett–Evans–Hall–Kempton’s dandelion connectivity minimum",
       "status": "written_unformalized",
@@ -145,6 +160,21 @@
       ]
     },
     {
+      "id": "chappelon-ramirez-stamate-leaf-type",
+      "title": "Chappelon–Ramírez Alfonsín–Stamate leaf-type counterexamples at infinitely many genera",
+      "status": "written_lean_incomplete",
+      "source": "https://arxiv.org/html/2507.15006v2#S4.Thmconjecture4",
+      "scope": "For every natural s≥5, some leaf numerical semigroup has genus 3s²−2s+1 and type 2s²−4s+3, exceeding the ceiling of Conjecture 4.4 at that genus.",
+      "difficulty": "advanced",
+      "mission": "chappelon-ramirez-stamate-leaf-type",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/chappelon-ramirez-stamate-leaf-type/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/chappelon-ramirez-stamate-leaf-type/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/ChappelonRamirezStamateLeafType.lean",
+      "catalogue": [
+        "chappelon-ramirez-stamate-leaf-type"
+      ]
+    },
+    {
       "id": "chen-parity-free-exact-one-marker",
       "title": "Chen’s half-integral packing and covering theorem for prescribed vertex pairs",
       "status": "written_unformalized",
@@ -184,6 +214,21 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/chern-fu-lin-joint-eulerian/AUDIT.md",
       "catalogue": [
         "chern-fu-lin-joint-eulerian"
+      ]
+    },
+    {
+      "id": "chern-fu-lin-three-statistic",
+      "title": "Chern–Fu–Lin left minima positions, right maxima and inverse descents",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/html/2209.12137#S6",
+      "scope": "For every length, set of positions, and two nonnegative counts, the number of permutations avoiding 2134, 42153 and 24153 with that set of left-to-right minimum positions, that number of right-to-left maxima and that number of inverse descents equals the corresponding number replacing forbidden 2134 by 3124.",
+      "difficulty": "intermediate",
+      "mission": "chern-fu-lin-three-statistic",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/chern-fu-lin-three-statistic/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/chern-fu-lin-three-statistic/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/ChernFuLinThreeStatistic.lean",
+      "catalogue": [
+        "chern-fu-lin-three-statistic"
       ]
     },
     {
@@ -870,6 +915,21 @@
       ]
     },
     {
+      "id": "monophonic-product-nordhaus-gaddum",
+      "title": "All-order counterexamples to the independent monophonic product bound",
+      "status": "written_lean_incomplete",
+      "source": "https://arxiv.org/html/2408.13494v2#S9",
+      "scope": "For every s≥3 there is a simple graph G on 15s vertices with independent monophonic chromatic number ceil(13s/2) and complement number 9s. Their product exceeds ((15s+1)/2)².",
+      "difficulty": "advanced",
+      "mission": "monophonic-product-nordhaus-gaddum",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/monophonic-product-nordhaus-gaddum/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/monophonic-product-nordhaus-gaddum/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/monophonic-product-nordhaus-gaddum/FORMALIZATION.md",
+      "catalogue": [
+        "monophonic-product-nordhaus-gaddum"
+      ]
+    },
+    {
       "id": "nemeth-seberry-shu-permanent-values",
       "title": "Németh–Seberry–Shu distinct permanent values of binary circulants",
       "status": "written_lean_incomplete",
@@ -882,6 +942,21 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/nemeth-seberry-shu/FORMALIZATION.md",
       "catalogue": [
         "nemeth-seberry-shu"
+      ]
+    },
+    {
+      "id": "nonmixed-gap-packing",
+      "title": "Natalchenko–Sagdeev’s exact packing density for two nonmixed gap lengths",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/abs/2407.01101",
+      "scope": "For positive integers a,b,k,m, divide a and b by their greatest common divisor. Put s=k+m+1 and write a−b=sd+r for the reduced a,b, with 0≤r<s. Then both the supremum of packing upper densities and the circle-rotation bound are 1/s if r=0, (b+kd)/(ka+(m+1)b) if 1≤r≤m, and (a−m(d+1))/((k+1)a+mb) otherwise.",
+      "difficulty": "advanced",
+      "mission": "nonmixed-gap-packing",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/nonmixed-gap-packing/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/nonmixed-gap-packing/LEAN.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/NonmixedGapGeneral.lean",
+      "catalogue": [
+        "nonmixed-gap-packing"
       ]
     },
     {
@@ -998,6 +1073,21 @@
       ]
     },
     {
+      "id": "sagan-wilson-plactic-mode",
+      "title": "Sagan–Wilson asymptotic mode for plactic-centralizer coefficient rows",
+      "status": "written_lean_incomplete",
+      "source": "https://arxiv.org/abs/2410.20460",
+      "scope": "For each n≥2 use the binomial-basis coefficients of the count of length-n words centralizing the letter 1. For every sequence selecting a maximal coefficient at each n, its index divided by n tends to 1/(2 log 2). The same limit holds for modal packed-word counts.",
+      "difficulty": "advanced",
+      "mission": "sagan-wilson-plactic-mode",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/sagan-wilson-plactic-mode/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/sagan-wilson-plactic-mode/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/sagan-wilson-plactic-mode/FORMALIZATION.md",
+      "catalogue": [
+        "sagan-wilson-plactic-mode"
+      ]
+    },
+    {
       "id": "separable-derangement-limit",
       "title": "The vanishing proportion of separable derangements",
       "status": "written_lean_incomplete",
@@ -1100,6 +1190,21 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/frankl-geher-sagdeev-toth-strict-convexity/AUDIT.md",
       "catalogue": [
         "frankl-geher-sagdeev-toth-strict-convexity"
+      ]
+    },
+    {
+      "id": "symmetric-four-point-density",
+      "title": "Exact packing and covering densities of symmetric four-point integer sets",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/abs/2407.01101",
+      "scope": "Let 0<a<b be coprime and T={0,a,b,a+b}. With different parities the optimum packing and covering densities both equal 1/4. With both a and b odd, put P=ab+b−a and Q=ab+b+a. The packing density equals (P−1)/(4P) and the covering density equals (Q+1)/(4Q).",
+      "difficulty": "advanced",
+      "mission": "symmetric-four-point-density",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/symmetric-four-point-density/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/symmetric-four-point-density/LEAN.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/SymmetricFourPointTranslated.lean",
+      "catalogue": [
+        "symmetric-four-point-density"
       ]
     },
     {

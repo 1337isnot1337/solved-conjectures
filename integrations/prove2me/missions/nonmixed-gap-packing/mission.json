@@ -1,0 +1,43 @@
+{
+  "name": "Natalchenko–Sagdeev’s exact packing density for two nonmixed gap lengths",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeNonmixedGapDensity.gap_density_formula",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeNonmixedGapDensity",
+      "title": "Natalchenko–Sagdeev’s exact packing density for two nonmixed gap lengths — definitions",
+      "file": "Definitions/Def_Prove2MeNonmixedGapDensity.lean",
+      "natural_language_statement": "Upper density uses the initial nonnegative intervals. The positive differences are exactly all ia+jb in the rectangle except the origin. Circle distance is to the nearest integer. The quotient and remainder are computed in the integers.",
+      "source": "Natalchenko and Sagdeev, Packing Density of Sets With Only Two Nonmixed Gaps, tightness following Theorem 2 and the circle question in §4, https://arxiv.org/abs/2407.01101",
+      "tags": [
+        "packing",
+        "additive-combinatorics",
+        "motzkin-density"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "11d46b52546cf8227c0a07779306ce16bcd51a94cffac6d6f3e0c96cb1925a04"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeNonmixedGapDensity.gap_density_formula",
+      "title": "Both packing and circle densities for all gap lengths",
+      "file": "missions/nonmixed-gap-packing/goal.lean",
+      "natural_language_statement": "For positive integers a,b,k,m, divide a and b by their greatest common divisor. Put s=k+m+1 and write a−b=sd+r for the reduced a,b, with 0≤r<s. Then both the supremum of packing upper densities and the circle-rotation bound are 1/s if r=0, (b+kd)/(ka+(m+1)b) if 1≤r≤m, and (a−m(d+1))/((k+1)a+mb) otherwise. [Original source](https://arxiv.org/abs/2407.01101) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/nonmixed-gap-packing/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/nonmixed-gap-packing/LEAN.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/NonmixedGapGeneral.lean)",
+      "source": "Natalchenko and Sagdeev, Packing Density of Sets With Only Two Nonmixed Gaps, tightness following Theorem 2 and the circle question in §4, https://arxiv.org/abs/2407.01101",
+      "tags": [
+        "packing",
+        "additive-combinatorics",
+        "motzkin-density"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "5c476fb5fb55fbd6a6e5706fe3b8ed50f3ead588d79c30a85da78b318db087c9"
+    }
+  ]
+}
