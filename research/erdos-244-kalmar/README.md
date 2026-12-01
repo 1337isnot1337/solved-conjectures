@@ -8,5 +8,6 @@
 - [Moving congruence obstructions](moving-congruences.md) gives a sufficient mechanism for a zero-density subsequence and a dimension bound for bases that exhibit it. A counterexample need not have that mechanism.
 - [Concentration in several classes](several-classes.md) bounds the dimension by one minus the captured fraction and includes growing sets of residues.
 - [Inverse congruence cover](inverse-cover.md) derives a necessary condition for every zero-density base using the prime-pair sieve and a finite linear program.
+- [Weighted divisor sums](divisor-energy.md) give a necessary simultaneous condition on differences from a common list of shifts at a candidate base.
 - [Integer-base controls](positive-controls.md) show why a cheap dictionary cannot, by itself, disprove positive density at a particular base.
 - [Prior-work and coordination audit](prior-art.md) records the full quantifier and the scope of earlier results.
