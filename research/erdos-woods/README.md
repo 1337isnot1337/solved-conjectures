@@ -16,6 +16,7 @@ For every pair of distinct positive integers, must their prime supports differ a
 - A positive proportion of positions in any long match must have odd exponent changes at distinct primes larger than the block length. [Proof of the rank bound](independent-primes.md)
 - A binomial Thue inequality shows that common higher powers occupy a vanishing proportion of any block of shifted ratios. In matching blocks the rank modulo every odd prime is asymptotically the full length. [Proof](common-powers.md)
 - Restricting the changing primes at any two positions bounds both starts effectively. Almost every position in a long match requires a large changing prime, and the product of all changing primes above the length has a quantitative lower bound. [Proof](changing-primes.md)
+- The separation divided by the least common multiple of any two aligned gcds can stay bounded in only finitely many three-term matches. The argument uses an S-unit gcd estimate and accounts for its exceptional curves. [Proof](residual-separation.md)
 - The corresponding square-class obstruction at spacing four follows from a classification of the exceptional norm-four solutions. [Proof](four-apart.md)
 - Quadratic reciprocity forces the difference to be divisible by every prime power through half the block length and every power of two through the full length. [Proof](prime-power-divisibility.md)
 - A mixed Hilbert symbol excludes every length-three match whose difference is four modulo eight. [Three-term obstruction](mixed-symbols.md)
