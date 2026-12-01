@@ -25,3 +25,4 @@ Here $\mathrm{ex}(n;H)$ is the largest edge count of a simple $n$-vertex graph w
 - [Coordinate-dependent edge choices](affine-coordinate-masks.md) show that arbitrary coordinate-pair deletions and additions of a second paired coefficient still cannot improve partial duplication in the affine model with a common singleton rule.
 - [Arbitrary edge choices on two affine supports](affine-full-edge-support.md) extend the bound to any dense affine vertex sets, individual edge deletions and split cross edges, using mixing on triples of coordinates.
 - [Complete affine singleton support](complete-singleton-support.md) gives the same bound when the paired edges are unrestricted and all available affine edges meeting singletons are kept.
+- [Complete affine cross edges](complete-affine-cross-edges.md) allow arbitrary graphs inside both parts and still give the same sharp coefficient.
