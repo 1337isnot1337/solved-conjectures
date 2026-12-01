@@ -7,3 +7,5 @@ Write $H_n=u_n/d_n$ in lowest terms, $L_n$ for the least common multiple of the 
 The [finite interval argument](upper-density.md) gives an unconditional proof of upper asymptotic density one for $q_n>1$. Wu and Yan proved that conclusion assuming rational independence of reciprocal prime logarithms. This working proof is a partial result on the original question and awaits independent review. It supplies no unbounded sequence of indices with $q_n=1$. [Wu and Yan, Theorem 2](https://doi.org/10.5802/crmath.282) · [Prior-art search](prior-art.md)
 
 [Many distinct cancellation primes](many-primes.md) proves that for each fixed $r$, almost every index along suitable cutoffs has at least $r$ distinct cancellation primes above any prescribed bound.
+
+[Logarithmic density of the equality set](log-density.md) proves that its logarithmic density exists and gives a criterion implying that it is zero.
