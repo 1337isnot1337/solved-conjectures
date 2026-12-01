@@ -50,3 +50,23 @@ Let $`\mathop{\mathrm{den}}(w)`$ be the positive denominator of a rational numbe
 The two terms $4r_{i+1}$ and $r_i$ have coprime reduced denominators, so their difference has the full product as denominator. Thus a single selected integer determines this product with its explicit factor at two, even though its definition involves two rational tails. Under eventual Sylvester behavior the minimizer is $3/4$ eventually. On any counterexample the minimizers approach $3/4$ with denominators tending to infinity since $u_i\to\infty$.
 
 The minimizers also determine the entire cleared ratio sequence on a sufficiently late tail. Indeed two possible sequences obeying $r_{i+1}=b_i+r_i/4$ and having logarithmic heights $o(i)$ would have differences equal to $4^{-j}$ times their starting difference after $j$ steps. A nonzero difference of rationals of such heights has absolute value at least $\exp(-o(j))$, which rules out a nonzero starting difference. The unresolved question is whether the uniquely determined centers must reach $3/4$.
+
+## Which rational shifts can reuse the prefix primes?
+
+The whole prefix distinguishes one more rational number. For $z\ne a_n$ let $B_n(z)$ denote the product of primes $p$ absent from $P_n=\prod_{j<n}a_j$ for which $\nu_p(a_n-z)$ is odd, including odd negative valuations. Both $z=b_{n-1}$ and $z=r_n$ have height $2^{o(n)}$ and $B_n(z)=2^{o(n)}$. For all other rational $z\ne a_n$,
+
+```math
+ 14848\log_2 H(z)+1024\log_2 B_n(z)\ \ge\ n-o(n).
+```
+
+Thus these are exactly the two shifts of small logarithmic height with small new squarefree part, with a uniform gap to every competitor. They are distinct eventually since their limits are $3/4$ and $1$.
+
+Indeed the first exceptional shift already has small entire squarefree part. For the second, $a_n-r_n=qP_n/C_n$, so all odd-exponent primes outside $P_n$ divide $q C_n$. For every other rational $z=A/B$ in reduced form, the integer $E=BC_{n+1}-AC_n$ is nonzero. The prefix congruence $a_n C_n\equiv C_{n+1}\pmod{P_n}$ implies that any old prime dividing $B a_n-A$ also divides $E$. All old primes in the squarefree part of $a_n-z$ therefore contribute a product at most $B|E|\le 2H(z)^2\max(C_n,C_{n+1})$. Combining this upper bound with the unique-center estimate proves the displayed inequality.
+
+In particular put $z=1$. On an eventual Sylvester tail from index $N$ onward, $a_n-1=(a_N-1)\prod_{N\le j<n}a_j$, so $B_n(1)\le a_N-1$. On a counterexample, the late values $r_n$ never equal one, by diagonal absorption, and $b_{n-1}\to3/4$. Consequently
+
+```math
+ \liminf_{n\to\infty}\frac{\log_2 B_n(1)}{n}\ge\frac1{1024}.
+```
+
+This dichotomy tests only prime factorizations of $a_n-1$ and the preceding selected terms. A counterexample must therefore acquire exponentially large products of new odd-exponent primes in both adjacent integers $a_n-1$ and $a_n$ at every sufficiently late step. These products are coprime at that step. A given prime of $a_n-1$ may still occur in an earlier shifted term $a_j-1$.
