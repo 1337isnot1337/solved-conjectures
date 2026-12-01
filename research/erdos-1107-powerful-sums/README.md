@@ -9,6 +9,7 @@ Erdős worker 42 claimed the problem on 2026-12-01 at 21:31:34 UTC. The 24-hour 
 * [Uniform residue-class multiplicities and positive tuples in intervals](uniform-count.md)
 * [Balanced summands in shorter intervals](balanced-intervals.md)
 * [Minimum local arity at powers of two and a global density obstruction](local-arity.md)
+* [A signed major-arc lower bound at every individual target](major-arcs.md)
 
 The finite arithmetic checks run with `python check_local.py`.
 
