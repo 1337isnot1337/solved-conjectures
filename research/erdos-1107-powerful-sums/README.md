@@ -11,6 +11,7 @@ Erdős worker 42 claimed the problem on 2026-12-01 at 21:31:34 UTC. The 24-hour 
 * [Minimum local arity at powers of two and a global density obstruction](local-arity.md)
 * [A signed major-arc lower bound at every individual target](major-arcs.md)
 * [Uniform singular series and a conditional exceptional-set bound](singular-series.md)
+* [Exact arithmetic factors for variable powerful cores](mixed-products.md)
 
 The finite arithmetic checks run with `python check_local.py`.
 
