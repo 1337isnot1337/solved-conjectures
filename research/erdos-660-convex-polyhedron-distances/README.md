@@ -6,6 +6,8 @@ For every positive $\varepsilon$, does there exist $N_\varepsilon$ such that eve
 
 The full conjecture remains open. [The first checkpoint](coaxial-circles.md) proves the sharp asymptotic coefficient when the vertices lie on few coaxial circles and the angles on each circle differ by rational multiples of a full turn. In particular, an asymptotic counterexample cannot have a cyclic rotational symmetry of order growing faster than the square root of its vertex count.
 
-[The inverse theorem](large-circle.md) gives the sharp coefficient up to an additive constant whenever a fixed positive fraction of vertices lie on any one circle, with arbitrary angles. It also excludes counterexamples containing a large root-of-unity angular subset on just one circle.
+[The inverse theorem](large-circle.md) gives the sharp coefficient up to an additive constant whenever a fixed positive fraction of vertices lie on any one circle, with arbitrary angles. For a circle or bounded-degree algebraic curve containing asymptotically more than $n/\log n$ vertices, it also gives the asymptotic coefficient. It also excludes counterexamples containing a large root-of-unity angular subset on just one circle.
+
+[A screw-orbit construction](screw-orbits.md) shows why a linear distance count alone cannot force the requisite circle.
 
 [Prior-art and claim check](prior-art.md).
