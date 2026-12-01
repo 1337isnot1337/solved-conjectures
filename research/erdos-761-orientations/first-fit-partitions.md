@@ -36,3 +36,49 @@ n!\sum_{a=0}^{n}2^{-\binom a2-\binom{n-a}2}
 ```
 
 with the empty product interpreted as one. The first-fit expectation is approximately $1.27725$ at $n=11$ and $0.46270$ at $n=12$. This is just a check on the expression. Independently enumerating all orientations and all ordered bipartitions of every labelled simple graph on one through four vertices (75 graphs) gave exact agreement with the order-ideal formula throughout.
+
+## A probability bound for sparse balanced cuts
+
+Suppose $G$ is connected on $n$ vertices, has maximum degree at most $\Delta$, and $0<\beta\le1$, $0<\alpha\le1/2$. In the random orientation the probability that there is a first-fit bipartition $(A,B)$ with $|B|\ge\beta n$ and at most $\alpha n$ total monochromatic edges is at most
+
+```math
+2^{1+n H_2(\alpha)}
+\exp\left(-2\beta n\,2^{-2\Delta\alpha/\beta}\right),
+```
+
+where $H_2$ is the binary entropy. The size condition is required only for the later class $B$.
+
+Fix a spanning tree. The colour of its root and the set of monochromatic tree edges determine the entire ordered bipartition. Thus the number of candidate cuts with at most $\alpha n$ monochromatic edges is at most twice the sum of $\binom{n}{j}$ for $0\le j\le\alpha n$, giving the entropy factor above.
+
+For a fixed candidate put $`U=\{u\in A:\deg_{G[A]}(u)>0\}`$ and $r_b=|N(b)\cap U|$. We have $|U|\le2e(A)$ and $\sum_{b\in B}r_b\le 2\Delta\alpha n$. Condition on the internal orientations on both sides. If either is cyclic or some $r_b=0$, this candidate cannot be counted. Otherwise, if all $r_b$ arcs between $b$ and $U$ point the same way, $b$ can join the first class. A path that would obstruct the move must have distinct endpoints incident to edges within $A$. The probability of this all-in or all-out event is $2^{1-r_b}$. The events are independent over $b$, so the conditional probability of first-fit stability is at most
+
+```math
+\prod_{b\in B}(1-2^{1-r_b})
+\le \exp\left(-2|B|\,2^{-\sum_b r_b/|B|}\right)
+\le \exp\left(-2\beta n\,2^{-2\Delta\alpha/\beta}\right).
+```
+
+The first inequality uses convexity of $2^{-x}$. A union bound proves the assertion. In particular, for fixed $\beta>0$ and all sufficiently large $\Delta$, take $\alpha=\beta\log_2(\Delta)/(4\Delta)$. Then $H_2(\alpha)=O_\beta((\log\Delta)^2/\Delta)$ and $2^{-2\Delta\alpha/\beta}=\Delta^{-1/2}$. The failure probability is at most $2\exp(-\beta n/\sqrt{\Delta})$. This gives a logarithmic improvement over the deterministic internal-edge bound for these cuts.
+
+The [degree-weight estimate](fractional-threshold.md) can be imposed on the same random orientation with failure probability at most $(22/32)^n$. When $d$ is the average degree, it forces both classes of every acyclic bipartition to have more than $(d/2-5)n/\Delta$ vertices whenever that expression is positive. On graphs of very uneven degree this size estimate can be small, and the argument also leaves open the range of bipartitions with intermediate numbers of monochromatic edges.
+
+## A necessary sparse partition in any critical counterexample at three
+
+Let $G$ be an $s$-vertex-critical graph on $n$ vertices, let $t=\lfloor(s-1)/2\rfloor\ge10$, and suppose **every** orientation admits an acyclic bipartition. Then there is an ordered bipartition $(A,B)$ with at most $5n$ monochromatic edges satisfying the following compatibility condition. For $b\in B$, let $r_b$ count its neighbours in $A$ that lie in a component of $G[A]$ containing another neighbour of $b$. Every $r_b$ is positive. For **every** edge-disjoint family $\mathcal C$ of undirected cycles wholly inside the two classes,
+
+```math
+\sum_{C\in\mathcal C}2^{1-|C|}
++\sum_{b\in B}2^{1-r_b}
+\le n H_2(5/t)\ln 2+
+\ln\left(\frac{2t}{1-(11/16)^n}\right).
+```
+
+In particular the right side is $O(n\log s/s+\log s)$. This condition on the whole partition includes no maximum-degree or graph-order factor in the coefficient of $n$.
+
+Every nontrivial cut of $G$ has at least $s-1$ edges. Otherwise properly $(s-1)$-colour each side separately, then randomly permute the colours on one side. The expected number of monochromatic crossing edges is less than one, contradicting $\chi(G)=s$. For a partition of the vertices into $h\ge2$ parts, summing the cut bounds and dividing by two gives at least $th$ edges between the parts. The Nash-Williams–Tutte theorem gives $t$ edge-disjoint spanning trees. [Nash-Williams](https://doi.org/10.1112/jlms/s1-36.1.445)
+
+Each bipartition with at most $5n$ monochromatic edges has at most $5n/t$ such edges on one of these trees. The root and tree encoding above bounds its number of possibilities by $`2t\,2^{n H_2(5/t)}`$. Meanwhile, for any fixed bipartition with $h>5n$ monochromatic edges, the probability of being a dicolouring is at most $(1+2h/n)^n2^{-h}$ by indegree sequences on the monochromatic graph. Summing over at most $2^n$ bipartitions bounds the probability of **any** such dense dicolouring by $(11/16)^n$.
+
+Every orientation has a first-fit bipartition by hypothesis. Therefore some specific bipartition with at most $5n$ monochromatic edges has probability at least $`(1-(11/16)^n)/(2t\,2^{nH_2(5/t)})`$ of being first-fit. Fix it. For every $b$, a cycle that prevents its move into $A$ uses two distinct neighbours in one component of $G[A]$. If $r_b=0$ stability would be impossible. Conditional on internally acyclic orientations, the all-in or all-out events on these $r_b$ useful edges bound the probability of stability by $\exp(-\sum_b2^{1-r_b})$ as above. Independently, internal acyclicity requires every cycle of $\mathcal C$ to avoid its two cyclic orientations. Edge-disjointness bounds that internal probability by $\exp(-\sum_C2^{1-|C|})$. Multiplying, and then taking logarithms against the lower bound on the first-fit probability, proves the inequality. The bipartition was fixed before choosing the cycle packing.
+
+What remains is to use high ordinary chromatic number to contradict simultaneous internal sparsity and the cross-neighbour condition, or to exploit additional dependence among the cycle obstructions. High girth can make each summand for an internal cycle small.
