@@ -10,6 +10,8 @@ The conjecture asks whether three consecutive positive integers can all be power
 
 The [simultaneous Pell conditions](simultaneous-pell.md) use all three pairs and apply to arbitrary centers. The [shared-index argument](shared-indices.md) excludes a common factor three and gives finiteness for each fixed divisor at least three. The [relative class group calculation](relative-class-groups.md) measures the simultaneous conditions at primes of the three terms. The [source audit](worker-26-sources.md) also checks a claimed full proof.
 
+The [least-witness theorem](least-witness.md) constructs pairs of powerful outer terms whose centers have no prime of exponent one below a threshold growing faster than the double logarithm of the center.
+
 ## Statement
 
 Let `x≥2` and `k≥1`, and suppose `x^k−1,x^k,x^k+1` are all powerful. Necessarily `x` is even, because the only triple of consecutive residues modulo 4 avoiding the residue 2 has middle residue 0. Write `k=2^t m` with `m` odd and put `y=x^(2^t)`. A prime `q∤x` is *super-Wieferich to base x* if `q³|x^(q−1)−1`.
