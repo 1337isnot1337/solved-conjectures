@@ -41,4 +41,20 @@ The constraints above also permit an objective greater than $2073/1000$. The [ra
 
 The separate [feasibility checker](verify_three_rank_gap.py) verifies the masses, each square marginal, all vertex count identities, and every edge-rooted matrix exactly. It checks positive semidefiniteness by rational Schur complements, including the off-diagonal tests at zero pivots. The candidate came from an optimization with a positive margin on the nontrivial matrix coordinates, followed by rational correction of the probability and moment equalities.
 
-Together the two certificates put the optimum of this relaxation between $2.073$ and $2.075$. The feasible point is a collection of local distributions. Whether they extend to larger consistent cube distributions is a separate question. A width-three proof at $2$ must use a constraint beyond the ones checked here.
+Together the two certificates put the optimum of this relaxation between $2.073$ and $2.075$. The feasible point is a collection of local distributions. A width-three proof at $2$ must use a constraint beyond the ones checked here.
+
+## Four-cube marginals exclude this point
+
+The rational point has no distribution on square-free four-cubes that gives these three-cube marginals. The [four-cube checker](verify_four_cube_obstruction.py) gives two separating inequalities, for four-cube bottom shifts $-1$ and $0$. For each shift the inequality scores the eight coordinate three-faces. It gives weight $-1$ to one distinguished orbit on the side of three-cube shift zero, weight $1$ to eleven specified ranked orbits, and weight $0$ to all other orbits in the rational state's support. Each orbit outside the state's support gets weight $4$.
+
+Every square-free four-cube has total score at least zero. A four-cube with an unsupported face already pays for all possible negative faces, because the negative orbit occurs on only one side, with at most four faces. If all its faces are supported and one has the negative orbit, permute the four axes to put that face on the last coordinate. Permute its remaining three axes to make its mask canonical. The checker enumerates the opposite facet from its support and all the allowed last-direction edges. Those edges are allowed together exactly when their slots are independent in the intersection of the two facet graphs. This exhausts the candidates that could have negative score.
+
+In a uniform four-cube the mean score is four times the sum of the mean scores under the two three-cube marginals. The rational state has negative values
+
+```math
+-\frac{4571764884393305047}{58060800000000000000}
+\quad\text{and}\quad
+-\frac{85074623515629971}{1290240000000000000}
+```
+
+at shifts $-1$ and $0$, respectively. This shows that the larger marginal constraints add information. It addresses this feasible point and does not determine the optimum with all four-cube constraints.
