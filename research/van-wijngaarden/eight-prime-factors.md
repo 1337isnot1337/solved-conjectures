@@ -20,4 +20,8 @@ G(p)F(q)=r^4s^2,
 ```
 the exponent restrictions force $s\nmid F(q)$ and $r\nmid G(p)$. Consequently $G(p)=s^2$, contradicting the pure fourth-power calculation above. This excludes the long bounded-factor blocks and proves the theorem.
 
-The proof forces visits to a specified set on every orbit. Whether two specified starts ever visit the same integer remains [open](README.md).
+## Orbit length and delayed meetings
+
+For the same $H$ one has $\sigma^H(n)\ge n+n^{7/8}$ for every $n\ge2$. Indeed one of the first $H$ terms $v$ has a prime divisor $p\le v^{1/8}$, and $v/p$ is a proper divisor. Hence $\sigma(v)\ge v+v/p\ge n+n^{7/8}$. In particular an orbit has $O(X^{1/8})$ terms in $[X,2X]$, uniformly in the start. To see this directly, group its visits into disjoint blocks of $H$ steps. Each such block starting in the interval advances by at least $X^{7/8}$, and only the last can exit the interval. Dyadic summation bounds the number of visits through height $Y$ by $O(Y^{1/8})$ and gives $\sigma^j(n)\gg (j+1)^8$ uniformly for every start $n\ge2$.
+
+In the [packing argument](orbit-packing.md), the number of possible meeting points on any one prescribed orbit through height $Y=X^{1+o(1)}$ is consequently at most $X^{1/8+o(1)}$. Each admits $X^{o(1)}$ retained histories through the [growing delay](longer-entry-times.md). The conflict graph on a positive proportion of the starts in $[X/2,X]$ has $O(X^{9/8+o(1)})$ edges. Thus one can select $X^{7/8-o(1)}$ starts each of whose initial orbit segments through that delay avoids the full orbits of all the other selected starts. This strengthens the [earlier interval estimate](rough-square-runs.md). Eventual meetings beyond that delay remain possible. [Full conjecture](README.md)
