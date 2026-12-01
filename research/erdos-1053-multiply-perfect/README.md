@@ -6,6 +6,8 @@ Let σ be the sum of positive divisors. For every sequence of positive integers 
 
 ## Partial results
 
+[Reciprocal-sum bound from repeated divisibility](reciprocal-sieve.md) proves that the prime divisors of exact exponent one contribute at most the fourth iterated logarithm of n, up to an absolute constant. It also treats fixed orders and exponents growing as a power of the prime. This is a restriction on exactly multiply perfect numbers.
+
 [Prime exponents and valuations at selected primes](valuation-budget.md) gives a necessary condition in each reduced residue class for an integral abundancy to approach the unrestricted maximal order. It allows arbitrary exponents. A prime divisor whose geometric sum has a factor in a chosen finite set uses up a unit of valuation there. A counterexample sequence must either supply many such units or have many prime divisors whose geometric sums avoid the entire set.
 
 [One exceptional prime at maximal order](one-exceptional-prime.md) shows that a single large prime can be the only failed divisibility test while the abundancy approaches each prescribed large integer to a power-saving error. These examples attain the maximal-order constant.
