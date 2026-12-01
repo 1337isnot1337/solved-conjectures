@@ -6,6 +6,12 @@ Erdős and Graham ask for an integer-coefficient polynomial whose sums on unorde
 
 **Research status.** The progression criterion and height bound below are unconditional. A geometric argument proves that weak Bombieri–Lang for a single Fermat surface would give a polynomial in the required class. The rational-point input is open.
 
+[Prior-art search](PRIOR-ART.md) · [Primitive power-sum collisions](primitive-shape.md) · [Fourth-power progressions](fourth-power-progressions.md)
+
+[Affine families for perturbed powers](linear-quartic-families.md) · [High-degree curves](perturbed-power-curves.md) · [Quartic divisor reduction](perturbed-quartic-resultant.md) · [Fixed-gap curves](fixed-gap-curves.md)
+
+[Dickson squareclass finiteness](dickson-squareclasses.md) · [Dickson gap and norm restrictions](dickson-gap-primes.md)
+
 ## The exact obstruction for a progression of powers
 
 Fix an integer $`e\geq 2`$. Let $`S_e`$ be the set of positive primitive integer vectors $`(x_1,x_2,x_3,x_4)`$ with four distinct coordinates and
