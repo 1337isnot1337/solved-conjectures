@@ -9,3 +9,5 @@ The [radial-limit theorem](radial-relations.md) detects every functional linear 
 At [finite level](finite-level.md), the rank has an exact product formula, and the ordinary prime distribution identities generate all relations. The [rank check](check_rank.py) tests sixteen levels directly from the matrix of radial limits.
 
 The [value bound at several places](places-of-convergence.md) uses Lambrinoudis’s written determinant estimates. It gives an exact local valuation, the signed real height region, and a bound on how much of the denominator could give the same local value as a hypothetical rational real sum.
+
+The [two-term cusp expansion](pairwise-independence.md) also proves algebraic independence over the rational function field for every pair of distinct rotations or dilations in this family.
