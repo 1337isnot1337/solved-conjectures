@@ -104,7 +104,8 @@ Jet reciprocal(const Jet &x) {
     return z;
 }
 
-template <class T> std::array<T, 2> bounds(const std::array<T, 5> &box, bool upper_half) {
+template <bool pencil, class T>
+std::array<T, pencil ? 4 : 2> bounds(const std::array<T, 5> &box, bool upper_half) {
     const auto &[r, s, d, x, y] = box;
     T p = one - r, a = half * p * s, b = r * s;
     T v = root(p * (one - b * (one - two * d + d * y)));
@@ -113,10 +114,17 @@ template <class T> std::array<T, 2> bounds(const std::array<T, 5> &box, bool upp
     T mix = reciprocal(root(s)) + d * (root(p * (one - b * (one - x) * (one - x))) +
                                        root(r * (one - a * (one - y) * (one - y))));
     T mixed = upper_half ? p * mix + (r - p) * u : r * mix + (p - r) * v;
-    return {half * (p * v + r * u + crossing), half * (mixed + crossing)};
+    if constexpr (pencil) {
+        T pencil_u = (one - a * (one - d)) * reciprocal(root(s));
+        T mixed_pencil = upper_half ? p * mix + (r - p) * pencil_u : mixed;
+        return {half * (p * v + r * u + crossing), half * (mixed + crossing),
+                half * (p * v + r * pencil_u + crossing), half * (mixed_pencil + crossing)};
+    } else {
+        return {half * (p * v + r * u + crossing), half * (mixed + crossing)};
+    }
 }
 
-bool centered_proof(const std::array<Interval, 5> &box, bool upper_half) {
+template <bool pencil> bool centered_proof(const std::array<Interval, 5> &box, bool upper_half) {
     std::array<Jet, 5> jets{box[0], box[1], box[2], box[3], box[4]};
     std::array<Interval, 5> center, extents;
     for (int i = 0; i < 5; ++i) {
@@ -126,44 +134,101 @@ bool centered_proof(const std::array<Interval, 5> &box, bool upper_half) {
         extents[i] = box[i] - center[i];
     }
     try {
-        auto derivatives = bounds(jets, upper_half);
-        auto at_center = bounds(center, upper_half);
-        auto combine = [&](Interval weight) {
+        const auto derivatives = bounds<pencil>(jets, upper_half);
+        const auto at_center = bounds<pencil>(center, upper_half);
+        auto combine = [&](int left, int right, Interval weight) {
             // A convex combination remains an upper bound. Apply the
             // first-order mean value formula over the entire closed box.
-            Interval bound = weight * at_center[0] + (one - weight) * at_center[1];
+            Interval bound = weight * at_center[left] + (one - weight) * at_center[right];
             for (int i = 0; i < 5; ++i) {
-                auto gradient = weight * derivatives[0].gradient[i] +
-                                (one - weight) * derivatives[1].gradient[i];
+                auto gradient = weight * derivatives[left].gradient[i] +
+                                (one - weight) * derivatives[right].gradient[i];
                 bound = bound + gradient * extents[i];
             }
             return bound.hi < target.lo;
         };
-        if (combine(rat(0)) || combine(one))
-            return true;
-        // Choose a convex combination by minimizing a floating estimate of
-        // the centered bound. This choice does not participate in the proof.
-        int favorite = 0;
+        for (int i = 0; i < (int)at_center.size(); ++i)
+            if (combine(i, i, one))
+                return true;
+
+        // The floating estimate only chooses a candidate for exact checking.
+        int best_left = 0, best_right = 1, favorite = 0;
         double best_score = 0.;
-        for (int t = 1; t < 8; ++t) {
-            double weight = t / 8.;
-            double score = weight * at_center[0].hi + (1 - weight) * at_center[1].hi;
-            for (int i = 0; i < 5; ++i) {
-                double lo = weight * derivatives[0].gradient[i].lo +
-                            (1 - weight) * derivatives[1].gradient[i].lo;
-                double hi = weight * derivatives[0].gradient[i].hi +
-                            (1 - weight) * derivatives[1].gradient[i].hi;
-                score += std::max(lo * extents[i].lo, hi * extents[i].hi) / S;
-            }
-            if (favorite == 0 || score < best_score) {
-                favorite = t;
-                best_score = score;
-            }
-        }
-        return combine(rat(favorite, 8));
+        for (int left = 0; left < (int)at_center.size(); ++left)
+            for (int right = left + 1; right < (int)at_center.size(); ++right)
+                for (int t = 1; t < 8; ++t) {
+                    double weight = t / 8.;
+                    double score = weight * at_center[left].hi + (1 - weight) * at_center[right].hi;
+                    for (int i = 0; i < 5; ++i) {
+                        double lo = weight * derivatives[left].gradient[i].lo +
+                                    (1 - weight) * derivatives[right].gradient[i].lo;
+                        double hi = weight * derivatives[left].gradient[i].hi +
+                                    (1 - weight) * derivatives[right].gradient[i].hi;
+                        score += std::max(lo * extents[i].lo, hi * extents[i].hi) / S;
+                    }
+                    if (favorite == 0 || score < best_score) {
+                        best_left = left;
+                        best_right = right;
+                        favorite = t;
+                        best_score = score;
+                    }
+                }
+        return combine(best_left, best_right, rat(favorite, 8));
     } catch (DifferentiationDomain) {
         return false;
     }
+}
+
+template <size_t count>
+bool bisect(std::array<Interval, count> box, const std::array<double, count> &weights,
+            std::vector<std::array<Interval, count>> &pending) {
+    size_t motion = 0;
+    for (size_t i = 1; i < count; ++i)
+        if (weights[i] * (box[i].hi - box[i].lo) >
+            weights[motion] * (box[motion].hi - box[motion].lo))
+            motion = i;
+    const auto mid = (box[motion].lo + box[motion].hi) / 2;
+    if (mid == box[motion].lo)
+        return false;
+    auto upper = box;
+    box[motion].hi = mid;
+    upper[motion].lo = mid;
+    pending.push_back(upper);
+    pending.push_back(box);
+    return true;
+}
+
+const Interval pencil_t_lo = rat(17, 100), pencil_t_hi = rat(22, 100);
+const Interval pencil_b_lo = rat(81, 100), pencil_b_hi = rat(87, 100);
+const Interval pencil_d = rat(6, 100), pencil_weight = rat(13, 25);
+
+bool verify_pencil_near() {
+    using Box = std::array<Interval, 3>;
+    std::vector<Box> pending{
+        {{{pencil_t_lo.lo, pencil_t_hi.hi}, {pencil_b_lo.lo, pencil_b_hi.hi}, {0, S}}}};
+    int visited = 0;
+    while (!pending.empty()) {
+        auto box = pending.back();
+        pending.pop_back();
+        ++visited;
+        auto [t, b, x] = box;
+        raise_lower(b, reciprocal(one + t));
+        if (!nonempty(b))
+            continue;
+        auto a = t * b;
+        Interval y{0, std::min<Int>(S, (one + pencil_d - x).hi)};
+        auto v = root(two * a * (one - b * (one - x) * (one - x)));
+        auto u = root(b * (one - a * (one - y) * (one - y)));
+        auto slope = v + u - two * b +
+                     (half * b - a) * (one - pencil_weight +
+                                       half * pencil_weight * (two - x) * root(b / (one - a)));
+        if (slope.hi <= 0)
+            continue;
+        if (!bisect(box, {2., 3., 1.}, pending))
+            return false;
+    }
+    std::cout << "Pencil near maximum: " << visited << " boxes\n";
+    return true;
 }
 
 bool verify_near() {
@@ -186,29 +251,17 @@ bool verify_near() {
             va + ub - two * b + (half * b - a) * b * (two - x) / (two * root(b * (one - a)));
         if (slope.hi <= 0)
             continue;
-        const double weights[] = {2., 3., 1.};
-        int motion = 0;
-        for (int i = 1; i < 3; ++i)
-            if (weights[i] * (box[i].hi - box[i].lo) >
-                weights[motion] * (box[motion].hi - box[motion].lo))
-                motion = i;
-        auto mid = (box[motion].lo + box[motion].hi) / 2;
-        if (mid == box[motion].lo)
+        if (!bisect(box, {2., 3., 1.}, pending))
             return false;
-        auto upper = box;
-        box[motion].hi = mid;
-        upper[motion].lo = mid;
-        pending.push_back(upper);
-        pending.push_back(box);
     }
     std::cout << "Near maximum: " << visited << " boxes\n";
     return true;
 }
-bool verify_rest() {
+template <bool pencil> bool verify_rest() {
     using Box = std::array<Interval, 5>;
     const Interval first_r{rat(11, 29).lo, half.hi}, second_r{half.lo, S};
-    const Interval order{order_floor.lo, rat(29, 20).hi};
-    const Interval deletion{0, rat(27, 100).hi}, unit{0, S};
+    const Interval order{order_floor.lo, (pencil ? rat(29, 11) : rat(29, 20)).hi};
+    const Interval deletion{0, (pencil ? rat(46, 100) : rat(27, 100)).hi}, unit{0, S};
     std::vector<Box> pending{{{first_r, order, deletion, unit, unit}},
                              {{second_r, order, deletion, unit, unit}}};
     int64_t visited = 0, count_near = 0;
@@ -217,17 +270,32 @@ bool verify_rest() {
         pending.pop_back();
         ++visited;
         auto &[r, s, d, x, y] = box;
-        lower_upper(r, two / s - one);
-        if (!nonempty(r))
-            continue;
-        lower_upper(s, two / (one + r));
+        if constexpr (pencil) {
+            lower_upper(r, reciprocal(s));
+            if (!nonempty(r))
+                continue;
+            lower_upper(s, reciprocal(r));
+            raise_lower(s, two / (one + r));
+        } else {
+            lower_upper(r, two / s - one);
+            if (!nonempty(r))
+                continue;
+            lower_upper(s, two / (one + r));
+        }
         raise_lower(s, order_floor / ((one - d) * (one - d)));
         if (!nonempty(s))
             continue;
         const Interval p = one - r;
         const Interval a = p * s * half, b = r * s;
-        if (within(a, near_a_lo, near_a_hi) && within(b, near_b_lo, near_b_hi) &&
-            d.hi <= near_d.lo) {
+        bool near;
+        if constexpr (pencil) {
+            near = within(half * p / r, pencil_t_lo, pencil_t_hi) &&
+                   within(b, pencil_b_lo, pencil_b_hi) && d.hi <= pencil_d.lo;
+        } else {
+            near = within(a, near_a_lo, near_a_hi) && within(b, near_b_lo, near_b_hi) &&
+                   d.hi <= near_d.lo;
+        }
+        if (near) {
             ++count_near;
             continue;
         }
@@ -244,35 +312,24 @@ bool verify_rest() {
             continue;
 
         const bool upper_half = r.lo >= half.hi;
-        const auto ordinary = bounds(box, upper_half);
-        if (ordinary[0].hi < target.lo || ordinary[1].hi < target.lo)
+        const auto ordinary = bounds<pencil>(box, upper_half);
+        if (std::any_of(ordinary.begin(), ordinary.end(),
+                        [](Interval value) { return value.hi < target.lo; }))
             continue;
-        if (centered_proof(box, upper_half))
+        if (centered_proof<pencil>(box, upper_half))
             continue;
 
-        const double weights[] = {1.4, .7, 1., 1.05 * d.hi / S, 1.05 * d.hi / S};
-        int motion = 0;
-        for (int i = 1; i < 5; ++i)
-            if (weights[i] * (box[i].hi - box[i].lo) >
-                weights[motion] * (box[motion].hi - box[motion].lo))
-                motion = i;
-        auto mid = (box[motion].lo + box[motion].hi) / 2;
-        if (mid == box[motion].lo)
+        if (!bisect(box, {1.4, .7, 1., 1.05 * d.hi / S, 1.05 * d.hi / S}, pending))
             return false;
-        auto upper = box;
-        box[motion].hi = mid;
-        upper[motion].lo = mid;
-        pending.push_back(upper);
-        pending.push_back(box);
     }
-    std::cout << "Outside maximum: " << visited << " boxes, " << count_near
-              << " using near bound\n";
+    std::cout << (pencil ? "Pencil outside maximum: " : "Outside maximum: ") << visited
+              << " boxes, " << count_near << " using near bound\n";
     return true;
 }
 int main() {
-    if (!verify_near() || !verify_rest()) {
+    if (!verify_near() || !verify_rest<false>() || !verify_pencil_near() || !verify_rest<true>()) {
         std::cerr << "Certificate did not cover the entire domain\n";
         return 1;
     }
-    std::cout << "Affine deletion bound verified\n";
+    std::cout << "Affine and pencil deletion bounds verified\n";
 }
