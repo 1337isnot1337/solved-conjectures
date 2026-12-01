@@ -52,6 +52,47 @@ def build_evaluator(offsets):
     return slopes, evaluate
 
 
+def check_prescribed_constant(primes, offsets):
+    differences = [abs(p-q) for i, p in enumerate(primes) for q in primes[:i]]
+    slope = lcm(*differences)
+    selectors = []
+    for p in primes:
+        others = [q for q in primes if q != p]
+        value_at_root = prod(p-q for q in others)
+        exponent = 0
+        while slope**exponent % value_at_root:
+            exponent += 1
+        coefficient = slope**exponent // value_at_root
+        inverse = pow(p, -1, slope)
+        intercept = (1-inverse*p)//slope
+        selectors.append((coefficient, exponent, inverse, intercept, others))
+
+    def base(t):
+        def selector(data):
+            c, exponent, inverse, intercept, others = data
+            return c * (intercept+inverse*t)**exponent * prod(slope*t-q for q in others)
+
+        values = map(selector, selectors)
+        return -sum(offset*(3*v*v-2*v**3) for offset, v in zip(offsets, values))
+
+    modulus = prod(p*p for p in primes)
+    target = sum(-offset * (modulus//(p*p)) * pow(modulus//(p*p), -1, p*p)
+                 for p, offset in zip(primes, offsets)) % modulus
+    difference = target-base(0)
+    delta, remainder = divmod(difference, modulus)
+    assert remainder == 0
+
+    checked = 0
+    for t in range(12):
+        value = base(t) + delta*prod((slope*t-p)**2 for p in primes)
+        if t == 0:
+            assert value == target
+        for p, offset in zip(primes, offsets):
+            assert (value+offset)%(slope*t-p)**2 == 0
+            checked += 1
+    return checked
+
+
 def main():
     check_cubic_divisibility()
     congruences = 0
@@ -65,6 +106,8 @@ def main():
             for slope, offset in zip(slopes, offsets):
                 assert (value + offset) % (slope*t - 1)**2 == 0
                 congruences += 1
+    for primes in ((5, 7), (11, 13, 17, 19), (29, 31, 37, 41, 43, 47, 53)):
+        congruences += check_prescribed_constant(primes, list(range(len(primes))))
     print(f"1,600 exact cubic-valuation checks and {congruences} square-divisibility checks passed")
 
 
