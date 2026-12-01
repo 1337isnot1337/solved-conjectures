@@ -54,4 +54,12 @@ Deleting omitted vertices from $H$ loses at most $\Delta(w(H)-w(C))$ edges. Henc
 ```
 This proves the criterion. The threshold $w(H)>16$ alone gives no lower bound of $x_0$ on the weight of a particular cycle. Finding a starting packing or treating the low-mass maximizers directly remains necessary.
 
+## Why the packing condition needs a separate argument
+
+Even the maximizer can fail the three-quarters packing condition. Take $G=K_{a,b}$ with $a\ge32$ and $b\ge4a$. An induced maximizing subgraph uses $xa$ vertices from the small shore and $yb$ from the large shore, with $0<x,y\le1$. Their vertex weights are respectively one and $a/b$. The first assertion of the criterion gives $xy/(x+y)\ge7/16$, forcing each of $x,y$ to be at least $7/9$. Every disjoint cycle family visits equal numbers on the two shores, at most $xa$ apiece. Thus its weight fraction is at most
+```math
+\frac{x(1+a/b)}{x+y}\le\frac{9}{16}(1+a/b)\le45/64<3/4.
+```
+The original graph has many witnesses, for instance a Hamilton cycle of $K_{4,4}$. The obstruction is specifically to forcing the required mass packing in this maximizer. It motivates changing the relative sizes of the shores or measuring the edges inside a candidate packing.
+
 [Full conjecture](https://www.erdosproblems.com/642) · [Research issue](https://github.com/1337isnot1337/solved-conjectures/issues/1121)
