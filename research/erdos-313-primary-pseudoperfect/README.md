@@ -57,3 +57,5 @@ Outside a window of width proportional to the square root of $`\log\log X\,\log\
 Quadratic seed families that repeat by one or two polynomial prime candidates have an explicit classification. A balanced split into two irreducible quadratics cannot return to the same quadratic family. The constant-gap exceptions reduce to $t(t+1)/d$. [Classification and integrality obstruction](repeating-quadratic-seeds.md)
 
 Using the next prime to constrain the preceding reciprocal gives a saving faster than every fixed power of the logarithm for profiles with controlled jumps before the square-root crossing. The proof locates the loss at decreases of the integer residual. [Prime-size counting argument](prime-size-profiles.md)
+
+The constant-gap necessity holds in every degree for a repeating two-prime polynomial construction. A real fixed point of an odd-degree update supplies the obstruction, and a square identity further restricts the remaining seed polynomials. [Arbitrary-degree proof](repeating-polynomial-seeds.md)
