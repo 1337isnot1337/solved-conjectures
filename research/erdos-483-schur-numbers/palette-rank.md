@@ -27,3 +27,22 @@ For an explicit example use the Hamming-weight construction of Geelen and Nelson
 In $\mathbb F_2\times\mathbb F_2^n$ let $D$ consist of $(0,x)$ for $x\in T$ and $(1,y)$ for $|y|\le\lfloor(n-r-1)/2\rfloor$, where $|y|$ denotes Hamming weight. Two elements in the second layer have sum of weight at most $n-r-1$ in the first layer. Together with sum-freeness of $T$ this excludes every triple in $D$. Restriction to the first layer gives $b(D)\ge r+1$. Multiplying the preceding product by $1+z$, where $z$ is the layer bit, gives $b(D)\le r+2$. For $r\to\infty$ with $r=o(\sqrt n)$ the second layer alone has ambient density tending to $1/4$, by symmetry and the $O(n^{-1/2})$ bound for the largest binomial mass. The first layer has density tending to zero. Thus even at density tending to $1/4$ the local degree can be unbounded. The cap construction and its critical-number bounds are due to Geelen and Nelson. [Lemma 3.3](https://arxiv.org/abs/1406.2588)
 
 The endpoint bound gives a necessary degree distribution on the actual linear block indices. The Hamming construction supplies individual sets with high degree. Arranging such sets to serve all pairs and all recursive stages is still open, as is Erdős #483.
+
+## Stability under exceptional differences
+
+Suppose each $D_c$ has a polynomial $p_c$ of degree at most $b$, normalized by $p_c(0)=1$, that may fail to vanish on an exceptional set $E_c\subseteq D_c$. Put $E=\bigcup_c E_c$. If the palettes have at most $t$ entries and all pairs of $V$ have witnesses, then for any positive integer $m\le d$ with $bt<\alpha m$,
+
+```math
+ |E|\ge\frac{2^d-1}{2^m-1}.
+```
+
+Indeed a uniform $m$-dimensional linear subspace $L$ has expected intersection size $|E|(2^m-1)/(2^d-1)$ with $E$, which omits zero. If the asserted inequality failed, some $L$ would miss $E$. Restricting the vertices and polynomials to $L$ gives the endpoint bound there with uniform budget $bt$. Its right side is strictly smaller than $2^m$ by the entropy bound. In particular a negligible proportion of exceptional differences can still matter, but their union must have density at least $2^{-O(bt)}$ when $bt=o(d)$.
+
+This excludes all top-stage witnesses that are linear images in the following precise sense. Suppose each $D_c$ is contained in the inverse image of a two-layer Hamming cap of the preceding form under a linear map from $V$. Let the map to the $n$ Hamming coordinates have rank $m_c$, let its ball radius be $r_c$, and assume $m_c\ge\eta d$ and $r_c\le(1/2-\eta)m_c$ for a fixed $0<\eta<1/2$. The polynomial $1+z_c$ of degree at most one, with $z_c$ the layer coordinate, vanishes on the entire second layer. In the first layer an exception must map into the radius-$`r_c`$ ball at the all-ones vector. Project onto $m_c$ independent Hamming coordinates. These are uniform for uniform input, and any point in the ball has at most $r_c$ zeros on them. Thus the exceptional density is at most
+
+```math
+ 2^{-m_c}\sum_{i=0}^{r_c}\binom{m_c}i
+ \le 2^{-(1-h_2(1/2-\eta))m_c}.
+```
+
+In the linear word construction the number of colours $Ht$ is polynomial in $d$ and $t=o(d)$. The union of those errors then has density $2^{-\Omega_\eta(d)}$, which contradicts the stability bound with $b=1$ and $m=\lfloor t/\alpha\rfloor+1$. This treats the high-degree, high-rank Hamming caps above even after a different linear change for each colour. Low-rank projections on different coordinate groups remain candidates.
