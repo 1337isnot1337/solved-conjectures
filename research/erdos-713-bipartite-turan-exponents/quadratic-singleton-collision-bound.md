@@ -2,7 +2,7 @@
 
 **Partial result toward Erdős #713.** For the [mixed quadrilateral chain](mixed-side-counterexample.md), a quadratic rule for singleton edges forces a quantitative cross-edge loss. In particular the sharp leading coefficient for symmetric rules of degree at most two in each variable is $L=0.5180287852\ldots$ when at most $1/200$ of the available physical cross edges are missing. The general loss inequality also applies at larger deletion densities.
 
-The later [common-neighbor count](quadratic-common-neighbor-supports.md) and [reverse collision bound](constant-quadratic-singleton-rule.md) extend the sharp result for symmetric degree-two rules in this vertical-fiber model to arbitrary deletion densities.
+The later [common-neighbor count](quadratic-common-neighbor-supports.md) and [reverse collision and center-availability bounds](constant-quadratic-singleton-rule.md) extend the sharp result for symmetric degree-two rules to arbitrary point sets and deletion densities.
 
 ## The quadratic rule
 

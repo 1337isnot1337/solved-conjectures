@@ -329,8 +329,17 @@ template <bool pencil> bool verify_rest() {
     return true;
 }
 
+template <class T> std::array<T, 5> singleton_mixed_caps(const std::array<T, 5> &box) {
+    const auto &[r, s, d, xi, eta] = box;
+    const T b = r * s, tau = one - d;
+    const T z = one - two * d + d * xi;
+    const T exterior_ratio = (one - b) * reciprocal(b);
+    return {half, tau - half * b * z, b * tau - half * b * z + half * exterior_ratio,
+            half - d * (b * xi - b + half), half - half * d * (xi - exterior_ratio)};
+}
+
 template <class T>
-std::array<T, 4> quadratic_bounds(const std::array<T, 5> &box) {
+std::array<T, 12> quadratic_bounds(const std::array<T, 5> &box, bool upper_half, size_t cap_index) {
     const auto &[r, s, d, xi, eta] = box;
     const T p = one - r, a = half * p * s, b = r * s;
     const T tau = one - d;
@@ -339,25 +348,29 @@ std::array<T, 4> quadratic_bounds(const std::array<T, 5> &box) {
     const T v2 = p * (one - b * w), u2 = r * (one - a * z);
     const T root_s = root(s);
     const T crossing = two * p * r * root_s * tau;
-    const T discriminant = (one - a) * (one - a) + rat(4) * d * (one - a + eta);
-    const T forward = half + (two * d - one + root(discriminant)) * reciprocal(two * (two - a));
-    const T h = tau - half * b * z;
-    const Interval mu = rat(1, 4);
-    auto dual = [&](const T &singleton_weight, Interval nu) {
+    const T h = singleton_mixed_caps(box)[cap_index];
+    auto dual = [&](const T &singleton_weight, Interval mu, Interval nu) {
         const T x = p - mu * tau, y = singleton_weight - (mu + nu) * tau;
         return half * ((mu + nu * h) * reciprocal(root_s) + root(v2 * (x * x + mu * mu * var_x)) +
                        root(u2 * (y * y + (mu + nu) * (mu + nu) * var_y)) + crossing);
     };
-    return {half * (p * root(v2) + r * root(u2) + crossing),
-            half * (p * root(v2) + r * forward * reciprocal(root_s) + crossing),
-            dual(r, rat(0)), dual(r, rat(3, 20))};
+    const auto prior = bounds<false>(box, upper_half);
+    const T row_cap = (half + b * d * (one - xi) * reciprocal(tau)) * reciprocal(root_s);
+    const T row_bound = half * (p * root(v2) + r * row_cap + crossing);
+    return {prior[0], prior[1], row_bound, dual(r, rat(10, 40), rat(4, 40)),
+            dual(r, rat(9, 40), rat(5, 40)), dual(r, rat(11, 40), rat(3, 40)),
+            dual(r, rat(8, 40), rat(6, 40)), dual(r, rat(12, 40), rat(2, 40)),
+            dual(r, rat(0), rat(16, 40)), dual(r, rat(14, 40), rat(0)),
+            dual(r, rat(10, 40), rat(2, 40)), dual(r, rat(10, 40), rat(0))};
 }
 
 bool verify_quadratic() {
     using Box = std::array<Interval, 5>;
-    const Interval r_range{rat(11, 29).lo, S}, s_range{order_floor.lo, rat(29, 11).hi};
+    const Interval first_r{rat(11, 29).lo, half.hi}, second_r{half.lo, S};
+    const Interval s_range{order_floor.lo, rat(29, 11).hi};
     const Interval d_range{0, rat(46, 100).hi}, unit{0, S};
-    std::vector<Box> pending{{{r_range, s_range, d_range, unit, unit}}};
+    std::vector<Box> pending{{{first_r, s_range, d_range, unit, unit}},
+                             {{second_r, s_range, d_range, unit, unit}}};
     int64_t visited = 0;
     while (!pending.empty()) {
         auto box = pending.back();
@@ -384,14 +397,26 @@ bool verify_quadratic() {
         if (!nonempty(xi) || !nonempty(eta))
             continue;
 
-        const auto upper = quadratic_bounds(box);
+        // Each cap holds throughout the box. This selection only affects running time.
+        const auto caps = singleton_mixed_caps(box);
+        const size_t cap = std::min_element(caps.begin(), caps.end(),
+            [](Interval x, Interval y) { return x.hi < y.hi; }) - caps.begin();
+        const bool upper_half = r.lo >= half.hi;
+        const auto upper = quadratic_bounds(box, upper_half, cap);
         if (std::any_of(upper.begin(), upper.end(),
                         [](Interval value) { return value.hi < target.lo; }))
             continue;
-        if (centered_proof(box, [](const auto &variables) { return quadratic_bounds(variables); }))
+        if (centered_proof(box, [&](const auto &variables) {
+                return quadratic_bounds(variables, upper_half, cap);
+            }))
             continue;
-        if (!bisect(box, {1.4, .7, 1., 1.05 * d.hi / S, 1.05 * d.hi / S}, pending))
+        if (!bisect(box, {1.4, .7, 1., 1.05 * d.hi / S, 1.05 * d.hi / S}, pending)) {
+            std::cerr << "Uncovered quadratic box after " << visited << " boxes";
+            for (Interval coordinate : box)
+                std::cerr << " [" << coordinate.lo << "," << coordinate.hi << "]/" << S;
+            std::cerr << "\n";
             return false;
+        }
     }
     std::cout << "Constant quadratic rule: " << visited << " boxes\n";
     return true;

@@ -4,7 +4,7 @@
 
 ## Pairs that can have a singleton common neighbor
 
-Work over a prime field of odd order $Q$. Write the rule as $c+c'=P(m,m')$ for line parameters $(m,c)$ and $(m',c')$, with $y=mx+c$. By symmetry, put
+Work over a finite field of odd order $Q$. Write the rule as $c+c'=P(m,m')$ for line parameters $(m,c)$ and $(m',c')$, with $y=mx+c$. By symmetry, put
 
 ```math
  P(m,t)=A m^2t^2+B_0(mt^2+m^2t)+C mt+D(m^2+t^2)+E(m+t)+F.
@@ -79,4 +79,4 @@ Apply Cauchy–Schwarz to the first two terms. Their sum is at most $\sqrt{(p^2+
 
 The factored polynomial has derivative $(7-36r+18r^2)/40$, which is negative throughout $11/29\le r\le1$. At $r=11/29$ its value is $253471/975560\lt(51/100)^2$. At $r\le11/29$, the [paired-codegree bound](affine-coordinate-masks.md#optimizing-with-the-deletion-bound) already gives a strict uniform gap below $L$. If either density vanishes, the general paired moments bound the internal coefficient by $1/2$ and the cross coefficient vanishes.
 
-Together with the [pencil theorem](singleton-pencil-bound.md) for affine neighborhoods, this leaves the case $A=B_0=0$ with $D\ne0$ for arbitrary point sets. The [reverse collision bound](constant-quadratic-singleton-rule.md) handles that constant coefficient at larger deletion rates when the paired points form vertical fibers.
+The [reverse collision and center-availability bounds](constant-quadratic-singleton-rule.md) handle the constant coefficient case at arbitrary deletion rates. Together with the [pencil theorem](singleton-pencil-bound.md) for affine neighborhoods, this gives the sharp coefficient for all symmetric degree-two rules.
