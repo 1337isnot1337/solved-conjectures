@@ -26,6 +26,8 @@ The full conjecture remains open. [The first checkpoint](coaxial-circles.md) pro
 
 [The translation overlap bound](two-form-translation-overlaps.md) limits individual noneigenaxis translations to $O(n^{5/9})$ matches when the joint palette of a triaxial second form has size $O(n)$. It also makes the total contribution of eigenaxis translations to the triangle count subcubic.
 
+[The translation moment argument](two-form-translation-moment.md) bounds the total third moment of all nonzero translation occupancies by $O_\varepsilon(n^{8/3})$ under a fixed deficit in the triaxial joint palette. The triangle excess must therefore come from central inversions.
+
 [The quadric overlap argument](two-form-quadric-overlaps.md) gives the $n/2-O(n/(\log n)^2)$ bound on elliptic paraboloids and single sheets of elliptic two-sheeted hyperboloids when lengths preserve a second quadratic form with distinct eigenvalues. On ellipsoids it bounds the loss from antipodal pairs around the center.
 
 [Prior-art and claim check](prior-art.md).
