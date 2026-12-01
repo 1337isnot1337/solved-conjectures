@@ -20,3 +20,4 @@ Here $\mathrm{ex}(n;H)$ is the largest edge count of a simple $n$-vertex graph w
 - [Size interpolation](size-interpolation.md) gives a criterion for a leading limit and records the obstruction to ordinary graph products.
 - [Refinement obstruction](refinement-obstruction.md) rules out uniform edge-preserving refinements of growing mixed-chain-free graphs as a source of near-extremal constructions.
 - [Extremal support refinements](extremal-support-refinements.md) show that any bounded-fiber refinement of an asymptotically extremal quadrilateral-free support is capped at the existing lower coefficient.
+- [Signed quotients](signed-quotient.md) give the exact cycle restrictions on fully shared paired graphs and a penalty for split cross edges.
