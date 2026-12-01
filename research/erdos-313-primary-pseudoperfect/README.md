@@ -61,3 +61,5 @@ Using the next prime to constrain the preceding reciprocal gives a saving faster
 The constant-gap necessity holds in every degree for a repeating two-prime polynomial construction. A real fixed point of an odd-degree update supplies the obstruction, and a square identity further restricts the remaining seed polynomials. [Arbitrary-degree proof](repeating-polynomial-seeds.md)
 
 Changing seed families still cannot give a cycle of balanced splits. A quadratic seed cannot even reach a different quadratic family polynomially in one balanced step, and most fixed quadratic targets allow only finitely many individual integer hits. [Square completion, cycle argument and integral-point bound](changing-seed-families.md)
+
+The number of primary pseudoperfect numbers up to $X$ is $O(\sqrt X)$ without any condition on their prime factors. A large divisor gap requires a concentration of prime factors in one dyadic interval, and those concentrations have a summable tail at the square-root scale. [Proof and bound for triples of comparable primes](square-root-count.md)
