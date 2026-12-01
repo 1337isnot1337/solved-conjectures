@@ -46,3 +46,5 @@ The position-independent test $`q\mid\mathop{\mathrm{lcm}}(1,\ldots,k)/k`$ has l
 [The square-root height correction](square-root-height.md) improves the classical exponential bound uniformly over all possible exceptions by tracking the order of the prime-power tests.
 
 [Simultaneous sieving of candidate divisors](divisor-sieve.md) bounds the fraction surviving several primes just above the bottom index.
+
+[The exponential height constant](half-height.md) combines the 1988 permutation classification with a two-residue sieve to bound the height of every exception by exp((1/2 + o(1))k).
