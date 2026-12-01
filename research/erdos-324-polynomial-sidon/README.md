@@ -8,7 +8,7 @@ Erdős and Graham ask for an integer-coefficient polynomial whose sums on unorde
 
 [Prior-art search](PRIOR-ART.md) · [Primitive power-sum collisions](primitive-shape.md) · [Prime-power obstruction](prime-power-obstruction.md) · [Fourth-power progressions](fourth-power-progressions.md)
 
-[Affine families for perturbed powers](linear-quartic-families.md) · [Quadratic families for the perturbed quartic](perturbed-quartic-quadratic-families.md) · [Fixed gap ratios in arbitrary degree](perturbed-quartic-fixed-ratio.md) · [Two-point boundary pencil](perturbed-quartic-cusp-pencil.md) · [Zero-scale tangents](perturbed-quartic-tangent-seeds.md) · [Planes through pure quartic collisions](perturbed-quartic-double-tangents.md) · [High-degree curves](perturbed-power-curves.md) · [Quartic divisor reduction](perturbed-quartic-resultant.md) · [Fixed-gap curves](fixed-gap-curves.md) · [Fixed sum difference span](perturbed-quartic-span.md)
+[Affine families for perturbed powers](linear-quartic-families.md) · [Quadratic families for the perturbed quartic](perturbed-quartic-quadratic-families.md) · [Fixed gap ratios in arbitrary degree](perturbed-quartic-fixed-ratio.md) · [Two-point boundary pencil](perturbed-quartic-cusp-pencil.md) · [Zero-scale tangents](perturbed-quartic-tangent-seeds.md) · [Planes through pure quartic collisions](perturbed-quartic-double-tangents.md) · [High-degree curves](perturbed-power-curves.md) · [Wronskian bounds](wronskian-collision-curves.md) · [Quartic divisor reduction](perturbed-quartic-resultant.md) · [Fixed-gap curves](fixed-gap-curves.md) · [Fixed sum difference span](perturbed-quartic-span.md)
 
 [Dickson squareclass finiteness](dickson-squareclasses.md) · [Dickson gap and norm restrictions](dickson-gap-primes.md)
 
@@ -67,5 +67,7 @@ Tao raised a Bombieri–Lang route in the [problem discussion](https://www.erdos
 ## Limit of congruences alone
 
 Even at a good prime $`p`$ not dividing $`e`$, there are nontrivial $`p`$-adic collisions with all coordinates congruent to $`1`$ modulo any specified power $`p^j`$. Choose distinct $`u,v`$ in that residue class and set $`x_1=u`$, $`x_2=v`$, $`x_3=u+t`$. For sufficiently $`p`$-adically small nonzero $`t`$, the inverse function theorem at $`v`$ gives a unique $`x_4`$ near $`v`$ satisfying $`x_4^e=u^e+v^e-(u+t)^e`$. Take disjoint neighborhoods of $`u`$ and $`v`$ inside the residue class. The inverse function theorem at $`u`$ also ensures $`(u+t)^e\ne u^e`$, so $`x_4\ne v`$, and all four coordinates are distinct. This rules out disproving all such collisions by a local obstruction on the equation and the residue class alone. It leaves open excluding positive rational points from that class.
+
+The [Wronskian bound](wronskian-collision-curves.md#a-small-lower-degree-perturbation) improves the genus exclusion to every degree at least nine. The same non-density and progression deduction therefore works on the single surface of degree nine.
 
 The remaining direction is to exclude positive rational collisions at one fixed modulus. In particular, the determinant-method statements bounding the number of points up to a growing height do not by themselves give such a fixed modulus. [Browning, *Equal Sums of Like Polynomials*](https://arxiv.org/abs/math/0507541).
