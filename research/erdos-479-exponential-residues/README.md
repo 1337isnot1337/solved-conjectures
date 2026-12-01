@@ -25,3 +25,5 @@ The [initial-gap bound](initial-gaps.md) proves that many integer inputs of both
 The [forced-factor procedure](forced-factors.md) either rules out every multiple of a prescribed divisor or computes its least admissible multiple, including for even and nonsquarefree divisors.
 
 The [fixed-residue counting bound](frequency.md) transfers Pomerance’s pseudoprime order estimate to Graham’s congruence, uniformly for target residues of polynomial size with an odd prime divisor.
+
+A [cyclotomic extension of the two-exponent argument](splitting-primes.md) places the new prime itself in any prescribed progression of the form one modulo a fixed integer. The local discrepancy then has exactly that order.
