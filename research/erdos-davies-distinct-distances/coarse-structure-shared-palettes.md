@@ -1,0 +1,39 @@
+# Coarse additive structure and synchronized distance palettes
+
+Partial result for [Erdős–Davies #657](https://www.erdosproblems.com/657), tracked in [issue #1182](https://github.com/1337isnot1337/solved-conjectures/issues/1182). Starts with the [comparable occupancy band](multiset-offset-decoder.md), and does not assume an isosceles-free property for the coarse cell labels.
+
+Suppose a bounded-offset decoder explains a fixed positive fraction of the ordered pairs in an isosceles-free set with \(O(n)\) exact lengths, as in the preceding note. Pass to a band with occupancies in \([U,AU]\), \(U\to\infty\), and \(\Omega(n^2)\) explained edges between its cells. Write \(X\) for the band labels and \(t=|X|\); then \(Ut\asymp n\), and the band contains \(\Omega(U^2t^2)\) explained edges. All asymptotic constants below can depend on the distance ratio, decoder size, and explained-edge fraction.
+
+## 1. A dense coarse graph has only linearly many offsets
+
+Call an ordered cell pair rich when its explained point edges number at least \(cU^2\), for a sufficiently small fixed \(c>0\). Removing the nonrich ordered cell pairs loses at most \(cU^2t^2\) edges. An ordered cell pair supports at most \(A^2U^2\) point edges, so there are \(\Omega(t^2)\) rich cell pairs.
+
+Let \(D_h=\{d:h\in H_d\}\) be the palette permitted at offset \(h\). Its total budget \(\sum_h|D_h|\) is \(O(Ut)\) by the bounded-offset hypothesis and the linear exact palette bound. Each exact length contributes at most \(AU\) directed edges between a fixed ordered cell pair, because its distance graph is a matching. The offset of a rich pair therefore has \(|D_h|\ge cU/A\). The set of offsets used by the coarse rich graph has size \(O(t)\), even if the decoder allows many more offsets for other cell pairs. Removing loops from this graph is optional. The substantive coarse-graph case is \(t\to\infty\).
+
+## 2. Many shifts have linearly many well-populated palette labels
+
+This statement works also when the group is noncommutative, with right multiplication for offsets. Count heavy incidences \((g,h,d)\) where both cells \(g,gh\) lie in the band, \(h\in H_d\), and their ordered point edges of length \(d\) number at least \(\gamma U\). The total number of allowed \((g,h,d)\) is at most \(t\sum_h |D_h|=O(Ut^2)\). Take \(\gamma>0\) a small enough constant and discard all lighter incidences. They carry at most \(O(\gamma U^2t^2)\) point edges. Each surviving incidence carries at most \(AU\), so there remain \(\Omega(Ut^2)\) heavy incidences.
+
+Let \(I_h\) be the number of heavy incidences at \(h\). It is at most \(A^2Ut/\gamma\): there are at most \(t\) ordered cell pairs at a fixed offset, each with at most \(A^2U^2\) point edges. Delete shifts with \(I_h<\kappa t|D_h|\) for sufficiently small fixed \(\kappa\); the lost total is at most \(\kappa t\sum_h|D_h|=O(\kappa Ut^2)\). Then delete shifts with \(|D_h|>LU\) for sufficiently large fixed \(L\): there are \(O(t/L)\) of these, each carrying at most \(A^2Ut/\gamma\) incidences. Finally delete shifts with \(|D_h|<\lambda U\) for small fixed \(\lambda>0\). Their total incidences are at most \(\lambda U\sum_h |\{g:g,gh\in X\}|=\lambda Ut^2\). The sequential losses can be made less than half the original heavy count.
+
+It follows that \(\Omega(t)\) different shifts survive. At each, the palette has size comparable to \(U\), and \(I_h\ge\kappa t|D_h|\). In particular \(\Omega(U)\) exact labels each occur heavily in \(\Omega(t)\) distinct ordered cell pairs at that shift (discard labels with degree below \(\kappa t/2\); each remaining degree is at most \(t\)). For any fixed integer \(r\ge2\) and \(t\) large, a positive fraction of the ordered \(r\)-tuples of distinct coarse cell pairs at such a shift share \(\Omega_r(U)\) exact labels that are heavy in all \(r\) pairs. Indeed every high-degree label yields \(\Omega_r(t^r)\) such tuples, so total label–tuple incidences are \(\Omega_r(Ut^r)\); each tuple can have at most \(LU\) labels and the number of tuples is at most \(t^r\). The assertion is about distinct sources \(g\) in these tuples. Their target cells are then also distinct, but a target can coincide with another source.
+
+## 3. For abelian labels, two coarse progressions retain a positive fraction of edges
+
+Write the group additively. Take the rich graph of step 1 as a bipartite graph with independent source and target copies of \(X\). Prune sources of degree below \(\alpha t\), for small fixed \(\alpha>0\). This leaves \(\Omega(t^2)\) rich edges with sources in a set \(Y\subset X\); every \(y\in Y\) has degree at least \(\alpha t\). Let \(D\) be its used offset set of size \(O(t)\). Cauchy–Schwarz over \(D\) gives \(\sum_{d\in D}r_{Y,X}(d)^2\gg t^3\), where \(r_{Y,X}(d)=|\{(y,x):x-y=d\}|\) counts all pairs, not just graph edges. Mixed difference energy satisfies
+\[
+ \sum_d r_{Y,X}(d)^2
+ =\sum_s r_{Y,Y}(s)r_{X,X}(s)
+ \le \sqrt{E(Y)E(X)}.
+\]
+Since \(E(X)\le t^3\), the source has \(E(Y)\gg t^3\). The [Balog–Szemerédi–Gowers energy theorem](https://doi.org/10.1007/s00493-024-00092-5) gives \(Y'\subset Y\) of size \(\Omega(t)\) with \(|Y'-Y'|=O(t)\). Using the pruned source set before the energy step ensures that the structured subset still has \(\Omega(t^2)\) rich outgoing edges.
+
+At least \(\Omega(t)\) targets each receive at least \(\alpha' t\) rich edges from \(Y'\) for some fixed \(\alpha'>0\), by the same degree pruning. For each such target \(x\), the set \(D\cap(x-Y')\) has size at least \(\alpha't\). A maximal disjoint family of these sets has at most \(|D|/(\alpha't)=O(1)\) members with targets \(x_j\). Every kept \(x\) has a common difference with some \(x_j\), so \(x\in x_j+Y'-Y'\). One of these boundedly many translates therefore retains \(\Omega(t^2)\) rich edges from \(Y'\). This retains \(\Omega(U^2t^2)\) actual explained edges between the corresponding cells. The target-cover step matters: a small-doubling source subset alone does not show its incoming or outgoing edges connect two structured families.
+
+For labels in \(\mathbb Z^k\), [Green–Ruzsa’s theorem](https://arxiv.org/abs/math/0505198) encloses \(Y'\) in a proper generalized arithmetic progression \(P\) of bounded rank and cardinality \(O(t)\). Equivalently one can use the small-sumset form of BSG and Ruzsa's inequalities. The selected target lies in \(x_j+P-P\), so both endpoints of a positive fraction of the explained edges lie in two translates of the same bounded-rank progression \(P-P\) of cardinality \(O(t)\) (not necessarily proper). For cyclic angular labels, the same source and target small-difference-set conclusion holds; a coset progression can include a finite subgroup.
+
+## What this does and does not buy
+
+The restriction concerns coarse cells, not the actual points inside them. A coarse three-term progression does not force an exact isosceles triple. The earlier [synthetic clustered palette model](synthetic-clustered-palette-barrier.md) also illustrates why matching capacities and shared coarse palettes should not by themselves be treated as a planar contradiction. A useful follow-up is to combine the shared palettes of step 2 with two or more geometrically transverse coarse shifts on the same high-population cells and use their exact distance equations to constrain the point offsets inside a cell. No such transverse compatibility or rigidity is proved here. The full conjecture remains open.
+
+On the synthetic clustered model, I checked the exact incidences at (t,U)=(8,3),(16,5),(32,9),(64,17): 168, 1,200, 8,928 and 68,544 nonzero cross-cell incidences, respectively. Each incidence has exactly U edges, and at each allowed shift each color appears in exactly t/2 cells for nonantipodal shifts and t cells for the antipodal shift. This is an explicit stress test explaining why the shared-palette property is compatible with the non-Euclidean barrier.
