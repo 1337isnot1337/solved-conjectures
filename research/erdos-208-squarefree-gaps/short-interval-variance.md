@@ -10,6 +10,8 @@ G_H=\alpha H(\log H+\log\log H+\log(2\alpha/\pi)).
 
 For any fixed $\delta>0$ and integer lengths $L=o(X)$ such that $\log L\ge 2G_H-4\alpha H+\delta H$, the count of starts of length-$`H`$ runs without squarefree integers is $(1+o(1))L\Delta_H$ in all but an $o(1)$ proportion of the sliding intervals of length $L$ in $[1,X]$. Here $\Delta_H$ is the natural density. The improvement in the second-order term comes from bounding the number of compatible assignments of offsets to shared primes.
 
+A second argument gives a gain of a smaller fixed multiple of $H$ in the logarithm of the interval length throughout $0<\alpha c<286/709$. For $286/709\le\alpha c<1/2$ it gives the corresponding lower bound in almost every interval. It counts pairs of CRT classes by the distribution of the ratio of their moduli, with no restriction on the size of their union modulus.
+
 ## A restricted run indicator
 
 Take $W=\sqrt{H+1}$, $Y=H^4$ and $Q=\prod_{p\le W}p^2$. A phase modulo $Q$ leaves $m=\alpha H+o(H/\log H)$ survivors uniformly. For small fixed $\epsilon>0$, retain runs having exactly one witness in $(W,Y]$ at each surviving offset, and whose set $A$ of witnesses satisfies
@@ -21,6 +23,8 @@ Take $W=\sqrt{H+1}$, $Y=H^4$ and $Q=\prod_{p\le W}p^2$. A phase modulo $Q$ leave
 ```
 
 Let $f$ be this restricted indicator. Its model density is $(1+o(1))\Delta_H$. Indeed, the density in each phase is $(1+O(\log^{-2}H))F_m$ before the restrictions, with $F_m=m!e_m$ and $e_m$ the symmetric function of the weights $p^{-2}$ for $p>W$. This follows from the [no-repetition estimate](phase-density.md#bounds-with-no-repeated-witnesses), which also bounds the loss from requiring uniqueness among the primes at most $Y$. The restrictions on $Y$ and the modulus retain a fraction $1-o(1)$ of the product weight, by the [phase modulus calculation](phase-density.md#gaussian-fluctuations-of-the-witness-modulus). For the final restriction, the product weight on $m$-sets has marginal probability at most $(e_{m-1}/e_m)p^{-2}\ll H^2\log^2 H/p^2$ for each prime $p$. Summing the weighted logarithms gives expectation $O(H^{1-\epsilon}\log^3H)$ and the restriction follows by Markov's inequality. All these bounds hold uniformly in the small-prime phase.
+
+The phase center in that calculation is $2G_H+o(H)$ here. The prime-number integral of $\log t/(1+t^2)$ vanishes, so $\mu_m=m\log y+o(H)$. Substitute $y\sim(2/\pi)m\log m$ and $m=\alpha H+o(H/\log H)$ and use $\log Q=o(H)$.
 
 ## Counting compatible assignments for a shift
 
@@ -67,3 +71,40 @@ For a uniformly sampled sliding interval of length $L$ in $[1,X]$, the count wit
 The gain is in the second-order interval threshold. Control of the maxima of individual gaps, and of near-coincident sets at the shorter first-moment scale, remains open.
 
 The [pair-density diagnostic](check_pair_density.py) checks the bound on compatible shifts for each partial assignment using exact CRT counts.
+
+## Extending the range by averaging the ratio of the moduli
+
+Let $d=\alpha c$ be any fixed number in $(0,1/2)$. There is a fixed $\lambda>0$ depending on $d$ such that the restricted indicator $f$ above satisfies, for any $K$ with $\log K\ge 2G_H-2\lambda H$ and any integer interval $I$ of length comparable to $X$ in the positive integers,
+
+```math
+\sum_{n\in I}\sum_{1\le k\le K} f(n)f(n+k)=(1+o(1))|I|K\Delta_H^2.
+```
+
+The fixed parameter $\epsilon$ defining $f$ is chosen sufficiently small in terms of $d$. We first bound the product weight of exceptional ratios. Write $M_1,M_2$ for the individual witness moduli, and $\tau=(1-2d)/3>0$. Use $F=\lfloor\exp(aH)\rfloor$ for a sufficiently small fixed $a>0$. Call a pair exceptional when both individual moduli pass the cutoffs and
+
+```math
+\|h M_1/M_2\|\le X^{-\tau}
+\quad\text{for some integer }1\le h\le F Y^2,
+```
+
+where $`\|x\|`$ is the distance to the nearest integer. Its independent product weight is at most $\exp(-bH)$ times the unrestricted weight for some fixed $b>0$. The estimate holds uniformly in the two phases.
+
+To prove this, put $y_0=(2\alpha/\pi)H\log H$ and select the deterministic prime band $[y_0,(1+\eta)y_0]$ for small fixed $\eta>0$. It contains $\asymp\eta H$ primes by the prime number theorem. Before conditioning on cardinalities, the two sets are independent Bernoulli selections as in the [phase-density estimate](phase-density.md). On this band all selection probabilities lie in $[1/4,3/4]$ for large $H$. Exclude the primes of $A_2$ from the band and let $N$ be the number available and $t$ the number among these selected by $A_1$. By Chernoff bounds, except for probability $\exp(-c_\eta H)$, the number $N$ is at least one eighth the band size and $N/8\le t\le 7N/8$. Conditioning on the two specified sizes costs $O(H)$ by the saddle-point estimate, so the exception is still exponentially small.
+
+Now fix $A_2$ and the selections of $A_1$ outside the available band. Conditional on these data and the required size, the $t$ varying primes have weights proportional to the product of their inverse squares. The largest conditional weight of a single set is at most $(1+\eta)^{2t}/\binom Nt\le\exp(-c'_{\eta}H)$ for small enough $\eta$, using the entropy bound for the binomial coefficient and $N\asymp\eta H$. The ratio $M_1/M_2$ is a fixed positive constant $C$ times the integer $u$ that is the product of the squares of the varying primes. Different sets give distinct integers $u$. Choose $\eta$ so small that the upper bound on $u$, the product of the squares of all band primes, is at most $X^{\tau/2}$ for large $X$. If any retained pair is possible, then $C\ge e^{-2\epsilon H}X^{-\tau/2}$ by the lower bound $M_1/M_2\ge e^{-2\epsilon H}$.
+
+For any fixed $h$ and integer $j$, the condition $|hCu-j|\le X^{-\tau}$ now restricts $u$ to an interval of length $o(1)$, giving at most one varying set. The individual upper and lower modulus cutoffs imply that the number of pairs $(h,j)$ to consider is at most $\exp((2a+2\epsilon+o(1))H)$, with the $Y^2$ factor in the frequency range costing only a polynomial in $H$. Choose $a,\epsilon$ small relative to the positive entropy constant. This proves the exponential bound on exceptional ratios.
+
+For each nonexceptional pair of assignments, let $n$ run through the left class in $I$, so there are $J=|I|/M_1+O(1)=X^{1-2d+o(1)}$ points. The fraction $n/M_2$ modulo one is a progression with increment $M_1/M_2$. The [Erdős–Turán inequality](https://math.rice.edu/~michael/teaching/426_Spr14/Kuipers_Nied_UD.pdf#page=128) and the geometric sum estimate bound its normalized interval discrepancy by
+
+```math
+O\left(F^{-1}+X^\tau\log F/J\right).
+```
+
+For any right residue modulo $M_2$, the number of shifts $1\le k\le K$ putting $n+k$ in that residue equals $\lfloor K/M_2\rfloor$ plus the indicator of an arc of length $K/M_2-\lfloor K/M_2\rfloor$. The discrepancy is $o(K/M_2)$ if $2\lambda+\epsilon<a$, because $K/M_2\ge\exp(-(2\lambda+\epsilon)H)$. Thus this pair's count is $(1+o(1))|I|K/(M_1M_2)$ uniformly. For an exceptional pair the elementary bound $(|I|/M_1+1)(K/M_2+1)$ incurs amplification at most $O(\exp((2\lambda+\epsilon)H))$ relative to the independent weight. By choosing $2\lambda+\epsilon<b$ as well, all exceptional pairs contribute a relative $o(1)$ to the upper bound.
+
+For the lower bound keep the nonexceptional pairs and remove starts with another witnessing prime at most $Y$ in either window. Adding a prime $p$ from outside one window's assignment multiplies the modulus of that window by $p^2$. The ratio in the discrepancy bound is then multiplied or divided by $p^2$. The frequency range $F Y^2$ for the original ratio covers multiplication. For division use $`\|hx/p^2\|\ge \|hx\|/p^2`$. The geometric-sum bound, and the length $J$ if the left modulus is increased, lose at most powers of $Y$, so the relative count for the augmented pair still holds uniformly. Summing the augmented pair weights costs a relative $O(\log^{-2}H)$ by the [residual-weight identity](phase-density.md#coefficient-ratios-at-the-saddle-point), since each added prime can hit at most one offset in its window and has at most $m_i$ choices of offset. The remaining pairs are distinct and counted by $f$ at both starts. The shape cutoffs retain relative weight $1-o(1)$, so the full restricted pair count follows.
+
+For the sliding-interval law take $\log L\ge 2G_H-\lambda H$ with $L=o(X)$. The first moment for $f$ is unchanged, using single-window counting with $M_A\le X^{2d+o(1)}$ and removal of repeats. For the second moment each pair of actual starts at separation $k$ occurs in at most $L-k$ intervals. Partial summation of the rectangular pair count gives an upper bound $(1+o(1))L^2\Delta_H^2$ after averaging. The part below the minimum shift length $\exp(2G_H-2\lambda H)$ is negligible by positivity and the estimate at that length. Chebyshev's inequality now gives the relative count for $f$. The full global asymptotic is available for $d<286/709$, so the omitted starts can be added back there as before. For $286/709\le d<1/2$ the restricted count gives the one-sided lower estimate. The proof uses a shift length within an exponential factor in $H$ of the individual witness modulus. The first-moment scale and the maximum-gap conjecture remain unresolved.
+
+The same [diagnostic](check_pair_density.py) checks the exact passage between the rectangular congruence count and the arc count for the progression, including the augmented moduli.

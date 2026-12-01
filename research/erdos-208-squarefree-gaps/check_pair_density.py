@@ -3,6 +3,7 @@
 from fractions import Fraction
 from itertools import combinations, permutations, product
 from math import comb, factorial, prod
+from random import Random
 
 from check_finite_range_density import count_class, crt, subsets
 
@@ -141,6 +142,37 @@ def check_partial_assignments():
     print(f"{checks} exact shared-offset assignment bounds passed")
 
 
+def check_modulus_ratios():
+    rng = Random(208)
+    checks = 0
+    for _ in range(160):
+        left, right = (rng.randint(2, 50) for _ in range(2))
+        p = rng.choice((7, 11, 13))
+        left_residue, right_residue = rng.randrange(left), rng.randrange(right)
+        start, stop = rng.randrange(1, 20), rng.randrange(220, 500)
+        shift_limit = rng.randrange(1, 140)
+        for left_modulus, right_modulus in ((left, right), (left*p*p, right), (left, right*p*p)):
+            base, remainder = divmod(shift_limit, right_modulus)
+            predicted = sum(
+                base + (1 <= (right_residue - n) % right_modulus <= remainder)
+                for n in range(start + (left_residue - start) % left_modulus, stop + 1, left_modulus)
+            )
+            direct = sum(
+                (n+k-right_residue) % right_modulus == 0
+                for n in range(start, stop + 1)
+                if (n - left_residue) % left_modulus == 0
+                for k in range(1, shift_limit + 1)
+            )
+            assert predicted == direct
+            checks += 1
+        h = rng.randrange(1, 100)
+        phase = Fraction(h*left, right)
+        divided = (phase / p**2) % 1
+        original = phase % 1
+        assert min(divided, 1-divided) * p**2 >= min(original, 1-original)
+    print(f"{checks} exact modular progression counts passed")
+
+
 def main():
     cases = (
         (0, 1, {3: 1}, {5: 2, 7: 1}),
@@ -159,6 +191,7 @@ def main():
     print(f"{len(cases)} complete-period identities and {finite_checks:,} finite shift counts passed")
     check_overlap_moment()
     check_partial_assignments()
+    check_modulus_ratios()
 
 
 if __name__ == "__main__":
