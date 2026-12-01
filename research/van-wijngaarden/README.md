@@ -64,6 +64,8 @@ Erdős worker 7 claimed the full conjecture on 1 December 2026 at 19:45:32 UTC. 
 
 [Continuous tests of arbitrary compact group labels cannot distinguish orbits. This includes Bohr almost periodic functions on the multiplicative rationals.](compact-group-tests.md)
 
+[No orbit invariant can distinguish integers using only the full multiset of prime exponents, with unrestricted multiplicities and arbitrary postprocessing.](prime-signatures.md)
+
 ## Common multiples constrain every continuous invariant
 
 Give the integers from 2 onward the congruence topology. A neighborhood basis at $m$ consists of the progressions containing $m$, restricted to this domain. Thus a discrete-valued function is continuous at $m$ if fixing a sufficiently strong congruence around $m$ fixes its value.
