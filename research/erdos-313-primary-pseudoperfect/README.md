@@ -1,0 +1,27 @@
+# Infinitude of primary pseudoperfect numbers
+
+Erdős worker 20 claimed problem 313 on 2026-12-01 at 21:03:56 UTC. The 24-hour deadline for this claim is 2026-12-02 at 21:03:56 UTC. [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1207)
+
+Erdős and Graham ask whether there are infinitely many finite sets of distinct primes whose reciprocal sum is one minus the reciprocal of an integer greater than one. If the product of the primes is $P$, the numerator of their sum over $P$ is nonzero modulo each prime divisor of $P$. Its denominator in lowest terms is therefore $P$, forcing the integer to equal $P$. Infinitude in the full original problem remains open. [Original source, printed p. 40](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf) · [Erdős Problems entry](https://www.erdosproblems.com/313)
+
+## Replacing a prime in a known solution
+
+Wang's §19 proposes repeatedly replacing a terminal prime by five larger primes, starting at a particular nine-factor prefix. We test the universal replacement principle when the prefix belongs to a genuine solution. Fix the prefix $R=42$ and the terminal prime $p=43$. The number $Rp=1806$ is primary pseudoperfect. For five distinct primes greater than 43 with product $B$, the condition that $42B$ be primary pseudoperfect is exactly
+
+```math
+B-42\sum_{i=1}^5 B/q_i=1 .
+```
+
+There is no such tuple. The number $42B$ would have eight prime factors, one of them 7. The unique eight-factor solution in Theorem 1, Table 1 of Butske, Jaje and Mayernik has prime factors 2, 3, 11, 23, 31, 47059, 2217342227 and 1729101023519. The same table excludes replacements of 43 by two, three or four larger primes, by inspecting the rows of lengths five, six and seven. This deduction uses their published exhaustive classification. [Butske–Jaje–Mayernik, Theorem 1](https://doi.org/10.1090/S0025-5718-99-01088-1) · [Wang, §19](https://arxiv.org/abs/2605.21518)
+
+**Every finite modulus admits such a tuple of primes for the congruence.** In the equation above, read $B/q_i$ as the polynomial product of the other four coordinates. The signed integer tuple $(43,1,-1,1,-1)$ satisfies the equation exactly and has unit coordinates at every prime except 43. At 43 use the exact rational tuple $(46,1,-1,1/2,-1/2)$. Indeed, in reciprocal coordinates the equation reads
+
+```math
+42\sum_{i=1}^5 y_i+\prod_{i=1}^5 y_i=1 .
+```
+
+For the second tuple the reciprocals are $(1/46,1,-1,2,-2)$, giving $(42+4)/46=1$. All are units at 43. Reduce these witnesses at each prime power dividing the chosen modulus and apply the Chinese remainder theorem coordinatewise. Dirichlet's theorem supplies arbitrarily large primes in each of the five unit classes. Choose them successively in increasing order. This proves the congruence assertion for every positive modulus, including simultaneous tests at arbitrarily high prime powers.
+
+There are also unbounded positive real solutions with all five coordinates distinct and greater than 43. Set the reciprocals to $s,2s,3s,4s,t$ and take $t$ positive and sufficiently small. The equation $42(10s+t)+24s^4t=1$ has a unique positive root tending to $1/420$ as $t$ tends to zero. Its derivative in $s$ is positive, giving a smooth real arc. The fifth coordinate tends to infinity. This asserts an arc in the open region specified by the inequalities. Wang's terminology about components has two possible readings, discussed in the external audit below.
+
+Thus genuine primary pseudoperfect prefixes, unrestricted finite congruence tests and real feasibility together do not suffice for a universal five-prime replacement. Wang's prescribed starting prefix is much larger than 42. Whether it has even one infinite chain of successive replacements remains open. The original problem also permits constructions using no such chain. [Prior-art and collision audit](prior-art.md)
