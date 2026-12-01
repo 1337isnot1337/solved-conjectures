@@ -28,6 +28,8 @@ The full conjecture remains open. [The first checkpoint](coaxial-circles.md) pro
 
 [The translation moment argument](two-form-translation-moment.md) bounds all nonzero translation occupancies in aggregate by a third moment of $O_\varepsilon(n^{8/3})$ under a fixed deficit in the triaxial joint palette. It improves the individual noneigenaxis bound to $O_\varepsilon(n^{1/3})$. A deficit then requires either a macroscopic central inversion or linearly many distinct centers each matching on the order of $n^{2/3}$ vertices.
 
+[The macroscopic inversion argument](two-form-macroscopic-inversion.md) shows that one inversion matching a positive fraction of the vertices leaves only a subcubic contribution from every other center combined. It also sharpens the individual eigenaxis translation bound to $O_\varepsilon(\sqrt n)$.
+
 [The quadric overlap argument](two-form-quadric-overlaps.md) gives the $n/2-O(n/(\log n)^2)$ bound on elliptic paraboloids and single sheets of elliptic two-sheeted hyperboloids when lengths preserve a second quadratic form with distinct eigenvalues. On ellipsoids it bounds the loss from antipodal pairs around the center.
 
 [Prior-art and claim check](prior-art.md).
