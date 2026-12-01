@@ -8,6 +8,8 @@ Let σ be the sum of positive divisors. For every sequence of positive integers 
 
 [Prime exponents and valuations at selected primes](valuation-budget.md) gives a necessary condition in each reduced residue class for an integral abundancy to approach the unrestricted maximal order. It allows arbitrary exponents. A prime divisor whose geometric sum has a factor in a chosen finite set uses up a unit of valuation there. A counterexample sequence must either supply many such units or have many prime divisors whose geometric sums avoid the entire set.
 
+[One exceptional prime at maximal order](one-exceptional-prime.md) shows that a single large prime can be the only failed divisibility test while the abundancy approaches each prescribed large integer to a power-saving error. These examples attain the maximal-order constant.
+
 The missing step is to rule out these two alternatives jointly. Integrality allows a large valuation at a small prime, and an exponent plus one can have a prime divisor larger than every chosen modulus.
 
 ## Priority and scope
