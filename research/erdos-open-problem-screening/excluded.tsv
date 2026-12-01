@@ -87,6 +87,7 @@ number	forum_posts	proof_claims	prize	tags	link	reason
 301	6	2	no	number theory, unit fractions	https://www.erdosproblems.com/301	claimed-elsewhere (2026-11-28): active, two public claims
 306	10	2	no	number theory, unit fractions	https://www.erdosproblems.com/306	formal-conjectures tags every formalized statement solved: erdos_306, erdos_306.variants.integer_three_primes; claimed-elsewhere (2026-11-28): Lean-verified affirmative solution claimed (Y. Tang, Zenodo, Jun 2026)
 312	8	0	no	number theory, unit fractions	https://www.erdosproblems.com/312	hard (2026-11-28): active: Korsky arXiv:2607.04157 proves exp(-c sqrt(K log K)); improving to exp(-cK) is the open part
+324	3	0	no	number theory, powers, sidon sets	https://www.erdosproblems.com/324	repo #1202 (open)
 326	12	0	no	number theory, additive basis	https://www.erdosproblems.com/326	claimed-elsewhere (2026-11-28): Bhalla forum claim 2026-05-20 (minimal basis with A(x)=C sqrt(x)+O(1)), ~15k-line Lean 2026-06-14; Bloom asked for a rewrite
 327	11	3	no	number theory, unit fractions	https://www.erdosproblems.com/327	claimed-elsewhere (2026-11-28): Q2 answered by Sawin (arXiv 2607.15419); Q1 positive answer claimed with Lean by D. Della Pietra (GPT 5.6 Sol), forum proof-claims page, 29 Jul 2026
 332	1	0	no	number theory	https://www.erdosproblems.com/332	claimed-elsewhere (2026-11-28): positive upper Banach density suffices (forum, GPT-5.5 Pro); Ghuffy1/erdos-332 Lean criterion (JSP-000276)
