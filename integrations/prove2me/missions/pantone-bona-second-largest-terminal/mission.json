@@ -1,0 +1,59 @@
+{
+  "name": "Bóna–Pantone exact asymptotic for second-largest-terminal avoidance",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeSecondLargestTerminalAvoidance.explicit_leading_term",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeSecondLargestTerminalAvoidance",
+      "title": "Bóna–Pantone exact asymptotic for second-largest-terminal avoidance — definitions",
+      "file": "Definitions/Def_Prove2MeSecondLargestTerminalAvoidance.lean",
+      "natural_language_statement": "The forbidden patterns have increasing entries before the last slot, with every last-entry rank forbidden except the specified rank. Ranks run from one for the smallest to the pattern length for the largest. The limit compares the exact avoidance count with its leading term.",
+      "source": "Bóna and Pantone, Permutations avoiding sets of patterns with long monotone subsequences, Conjecture 6.3, https://arxiv.org/html/2103.06918v2#S6.SS3",
+      "tags": [
+        "permutation-patterns",
+        "asymptotic-enumeration",
+        "monotone-subsequences"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "f255cda7261c06ba0e7d28e6c4ccee1b5c2559dbb03bca09d5e6b07e54673dbd"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeSecondLargestTerminalAvoidance.explicit_leading_term",
+      "title": "Exact leading term for the original length-five conjecture",
+      "file": "missions/pantone-bona-second-largest-terminal/goal.lean",
+      "natural_language_statement": "The number of length-n permutations avoiding 12345, 12453, 13452 and 23451 is asymptotic to (27√3/(32π))·9ⁿ/n³. [Original source](https://arxiv.org/html/2103.06918v2#S6.SS3) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/pantone-bona-second-largest-terminal/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/pantone-bona-second-largest-terminal/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/pantone-bona-second-largest-terminal/FORMALIZATION.md)",
+      "source": "Bóna and Pantone, Permutations avoiding sets of patterns with long monotone subsequences, Conjecture 6.3, https://arxiv.org/html/2103.06918v2#S6.SS3",
+      "tags": [
+        "permutation-patterns",
+        "asymptotic-enumeration",
+        "monotone-subsequences"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "e92a6406cc638583595fe5ee715b045771147dcfec7fde831f9ff108439d80d2"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeSecondLargestTerminalAvoidance.all_pattern_lengths",
+      "title": "Second-largest-terminal asymptotic for all fixed lengths",
+      "file": "missions/pantone-bona-second-largest-terminal/all-pattern-lengths.lean",
+      "natural_language_statement": "For every d≥2, the A_{d+2,d+1} avoidance count is asymptotic to n times the count of avoiders of an increasing pattern of length d+1, divided by d(d−1). [Original source](https://arxiv.org/html/2103.06918v2#S6.SS3) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/pantone-bona-second-largest-terminal/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/pantone-bona-second-largest-terminal/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/pantone-bona-second-largest-terminal/FORMALIZATION.md)",
+      "source": "Bóna and Pantone, Permutations avoiding sets of patterns with long monotone subsequences, Conjecture 6.3, https://arxiv.org/html/2103.06918v2#S6.SS3",
+      "tags": [
+        "permutation-patterns",
+        "asymptotic-enumeration",
+        "monotone-subsequences"
+      ],
+      "readback": "all-pattern-lengths-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "c183103f79eeb0f71a01538ab9eeb50ce39d7ca7c1e615130f59f435aec2d0f0"
+    }
+  ]
+}

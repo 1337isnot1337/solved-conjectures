@@ -1,0 +1,43 @@
+{
+  "name": "Sobolewski–Ulas binary-partition exception enumeration is nonregular in every base",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeBinaryPartitionExceptionEnumeration.nonregular_in_every_base",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeBinaryPartitionExceptionEnumeration",
+      "title": "Sobolewski–Ulas binary-partition exception enumeration is nonregular in every base — definitions",
+      "file": "Definitions/Def_Prove2MeBinaryPartitionExceptionEnumeration.lean",
+      "natural_language_statement": "Each partition is determined by its multiplicities of powers of two. Integer squares can be represented by nonnegative roots. The base-m kernel consists of all m-power subsequences at every residue, and regularity means its integer span is finitely generated.",
+      "source": "Sobolewski and Ulas, Conjecture 7.1 on regularity of the three-square exception sequence, https://doi.org/10.1007/s00025-023-01966-8",
+      "tags": [
+        "binary-partitions",
+        "automatic-sequences",
+        "regular-sequences"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "6d0811c28f844efd1161f1cde40836be62e4f1be74ea6895ec6525b4d90df79c"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeBinaryPartitionExceptionEnumeration.nonregular_in_every_base",
+      "title": "Complete increasing enumeration and nonregularity",
+      "file": "missions/sobolewski-ulas-exception-regularity/goal.lean",
+      "natural_language_statement": "There is a strictly increasing enumeration f of exactly those n for which the number of partitions of 2n into powers of two is not a sum of three integer squares. For every integer base m≥2, the integer sequence f is not m-regular. [Original source](https://doi.org/10.1007/s00025-023-01966-8) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/sobolewski-ulas-exception-regularity/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/sobolewski-ulas-exception-regularity/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/sobolewski-ulas-exception-regularity/FORMALIZATION.md)",
+      "source": "Sobolewski and Ulas, Conjecture 7.1 on regularity of the three-square exception sequence, https://doi.org/10.1007/s00025-023-01966-8",
+      "tags": [
+        "binary-partitions",
+        "automatic-sequences",
+        "regular-sequences"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "bbb6c0fd0e3b62a33ca56763dfd379f336bad58cce76b8d4db05cb37d7df0fef"
+    }
+  ]
+}

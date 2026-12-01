@@ -1,0 +1,59 @@
+{
+  "name": "Bóna–Pantone exact asymptotic for largest-terminal avoidance",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeLargestTerminalAvoidance.explicit_leading_term",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeLargestTerminalAvoidance",
+      "title": "Bóna–Pantone exact asymptotic for largest-terminal avoidance — definitions",
+      "file": "Definitions/Def_Prove2MeLargestTerminalAvoidance.lean",
+      "natural_language_statement": "The forbidden patterns have increasing entries before the last slot, with every last-entry rank forbidden except the specified rank. Ranks run from one for the smallest to the pattern length for the largest. The limit compares the exact avoidance count with its leading term.",
+      "source": "Bóna and Pantone, Permutations avoiding sets of patterns with long monotone subsequences, Conjecture 6.4, https://arxiv.org/html/2103.06918v2#S6.SS4",
+      "tags": [
+        "permutation-patterns",
+        "asymptotic-enumeration",
+        "monotone-subsequences"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "ee8556726c9c9eafd7caeb903792abd5f8ba75c0a2f2bdc463bb5cc1a9a413a2"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeLargestTerminalAvoidance.explicit_leading_term",
+      "title": "Exact leading term for the original length-five conjecture",
+      "file": "missions/pantone-bona-asymptotic/goal.lean",
+      "natural_language_statement": "The number of length-n permutations avoiding 12354, 12453, 13452 and 23451 is asymptotic to (625√3/(192π))·10ⁿ/n⁴. [Original source](https://arxiv.org/html/2103.06918v2#S6.SS4) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/pantone-bona-asymptotic/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/pantone-bona-asymptotic/AUDIT.md)",
+      "source": "Bóna and Pantone, Permutations avoiding sets of patterns with long monotone subsequences, Conjecture 6.4, https://arxiv.org/html/2103.06918v2#S6.SS4",
+      "tags": [
+        "permutation-patterns",
+        "asymptotic-enumeration",
+        "monotone-subsequences"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "91abdb717c6d72d46b5a78be53c0db21173d767a26bc8cf30169d2b61b00a2f2"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeLargestTerminalAvoidance.all_pattern_lengths",
+      "title": "Largest-terminal asymptotic for every fixed length",
+      "file": "missions/pantone-bona-asymptotic/all-pattern-lengths.lean",
+      "natural_language_statement": "For every d≥1, the count for A_{d+2,d+2} is asymptotic to the number of avoiders of an increasing pattern of length d+1, times ((d²+1)/d²)ⁿ, times (d²/(d²+1))^((1−d²)/2), times (d/(d+1))^d. [Original source](https://arxiv.org/html/2103.06918v2#S6.SS4) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/pantone-bona-asymptotic/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/pantone-bona-asymptotic/AUDIT.md)",
+      "source": "Bóna and Pantone, Permutations avoiding sets of patterns with long monotone subsequences, Conjecture 6.4, https://arxiv.org/html/2103.06918v2#S6.SS4",
+      "tags": [
+        "permutation-patterns",
+        "asymptotic-enumeration",
+        "monotone-subsequences"
+      ],
+      "readback": "all-pattern-lengths-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "ccfecb10bab0e110177dd4698229e95c4839bbf58e25d955c97933d57c2feb6d"
+    }
+  ]
+}

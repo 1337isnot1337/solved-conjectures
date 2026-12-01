@@ -1,0 +1,9 @@
+For every natural number n, a permutation of size n is a bijection from the natural numbers less than n to themselves. At n = 0 there is one such bijection, the empty one.
+
+For every natural number n, permutation p of the natural numbers less than n, natural-number prefix length ℓ, and natural-number rank R, the condition holds exactly when the following implication is true for every choice of ℓ + 1 positions in strictly increasing order. If the first ℓ selected values of p are strictly increasing, then the last selected value has rank R among all ℓ + 1 selected values, where its rank is one plus the number of selected values strictly smaller than it. The condition is vacuous for n < ℓ + 1. At ℓ = 0 the first-value condition is vacuous and every single selected value has rank one.
+
+For every natural number n, natural-number prefix length ℓ, and natural-number rank R, the count is the number of permutations of the natural numbers less than n with this property. In every selection of ℓ + 1 positions in increasing order, if the first ℓ selected values strictly increase, the last selected value has rank R among all selected values, with rank counted upward from one. When n < ℓ + 1 every permutation is counted, so in particular the count is one at n = 0.
+
+For all real numbers c, b, and a and natural number n, the scale is c times b to natural-number power n times the real number n to real power −a. At n = 0 the factor b to power zero is one, and the scale is c if a = 0 and zero otherwise, by the convention for real powers of zero.
+
+For every pair of natural numbers n and d, the increasing-avoidance count is the number of permutations of the natural numbers less than n with no strictly increasing subsequence of length d + 1. A subsequence uses positions in strictly increasing order. Every permutation is counted when d ≥ n, including the empty permutation at n = 0. For d = 0 and n > 0, the count is zero.

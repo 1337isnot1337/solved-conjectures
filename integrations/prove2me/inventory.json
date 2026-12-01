@@ -696,6 +696,36 @@
       ]
     },
     {
+      "id": "gawron-miska-ulas-thue-morse-sign-density",
+      "title": "Gawron–Miska–Ulas positive densities of Thue–Morse sign exceptions",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/pdf/1703.01955",
+      "scope": "For T², the indices n for which the sign at 3n is different from +1 have lower density at least 1/512. The indices for which the sign at 3n+1 is different from −1 have lower density at least 1/256.",
+      "difficulty": "intermediate",
+      "mission": "gawron-miska-ulas-thue-morse-sign-density",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/gawron-miska-ulas-thue-morse-sign-density/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/gawron-miska-ulas-thue-morse-sign-density/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/gawron-miska-ulas-thue-morse-sign-density/LEAN.md",
+      "catalogue": [
+        "gawron-miska-ulas-thue-morse-sign-density"
+      ]
+    },
+    {
+      "id": "gawron-miska-ulas-thue-morse-valuation",
+      "title": "Gawron–Miska–Ulas Thue–Morse valuation block counterexamples",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/pdf/1703.01955",
+      "scope": "For every k≥11 put m=2ᵏ+1 and N=25·2^(k−3). The two Thue–Morse power coefficients at N−1 and N are nonzero and have 2-adic valuations 11 and 10 respectively.",
+      "difficulty": "intermediate",
+      "mission": "gawron-miska-ulas-thue-morse-valuation",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/gawron-miska-ulas-thue-morse-valuation/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/gawron-miska-ulas-thue-morse-valuation/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/gawron-miska-ulas-thue-morse-valuation/README.md",
+      "catalogue": [
+        "gawron-miska-ulas-thue-morse-valuation"
+      ]
+    },
+    {
       "id": "gawron-ulas-partition-signs",
       "title": "Gawron–Ulas nonperiodicity of restricted partition signs",
       "status": "lean_complete",
@@ -1146,6 +1176,63 @@
       ]
     },
     {
+      "id": "pantone-bona-asymptotic",
+      "title": "Bóna–Pantone exact asymptotic for largest-terminal avoidance",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/html/2103.06918v2#S6.SS4",
+      "scope": "The number of length-n permutations avoiding 12354, 12453, 13452 and 23451 is asymptotic to (625√3/(192π))·10ⁿ/n⁴.",
+      "difficulty": "advanced",
+      "mission": "pantone-bona-asymptotic",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/pantone-bona-asymptotic/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/pantone-bona-asymptotic/AUDIT.md",
+      "catalogue": [
+        "pantone-bona-asymptotic"
+      ]
+    },
+    {
+      "id": "pantone-bona-second-largest-terminal",
+      "title": "Bóna–Pantone exact asymptotic for second-largest-terminal avoidance",
+      "status": "written_lean_incomplete",
+      "source": "https://arxiv.org/html/2103.06918v2#S6.SS3",
+      "scope": "The number of length-n permutations avoiding 12345, 12453, 13452 and 23451 is asymptotic to (27√3/(32π))·9ⁿ/n³.",
+      "difficulty": "advanced",
+      "mission": "pantone-bona-second-largest-terminal",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/pantone-bona-second-largest-terminal/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/pantone-bona-second-largest-terminal/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/pantone-bona-second-largest-terminal/FORMALIZATION.md",
+      "catalogue": [
+        "pantone-bona-second-largest-terminal"
+      ]
+    },
+    {
+      "id": "pantone-bona-second-smallest-terminal",
+      "title": "Bóna–Pantone exact asymptotic for second-smallest-terminal avoidance",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/html/2103.06918v2#S6.SS1",
+      "scope": "The number of length-n permutations avoiding 12345, 12354, 12453 and 23451 is asymptotic to (9√3/(16π))·9ⁿ/n³.",
+      "difficulty": "advanced",
+      "mission": "pantone-bona-second-smallest-terminal",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/pantone-bona-second-smallest-terminal/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/pantone-bona-second-smallest-terminal/AUDIT.md",
+      "catalogue": [
+        "pantone-bona-second-smallest-terminal"
+      ]
+    },
+    {
+      "id": "pantone-bona-third-largest-terminal",
+      "title": "Bóna–Pantone exact asymptotic for third-largest-terminal avoidance",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/html/2103.06918v2#S6.SS2",
+      "scope": "The number of length-n permutations avoiding 12345, 12354, 13452 and 23451 is asymptotic to (9√3/(16π))·9ⁿ/n³.",
+      "difficulty": "advanced",
+      "mission": "pantone-bona-third-largest-terminal",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/pantone-bona-third-largest-terminal/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/pantone-bona-third-largest-terminal/AUDIT.md",
+      "catalogue": [
+        "pantone-bona-third-largest-terminal"
+      ]
+    },
+    {
       "id": "permanental-compound-trace-bound",
       "title": "A uniform trace bound for permanental compounds",
       "status": "written_unformalized",
@@ -1303,6 +1390,21 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/shumyatsky-conjugate-prime-spectrum/FORMALIZATION.md",
       "catalogue": [
         "shumyatsky-conjugate-prime-spectrum"
+      ]
+    },
+    {
+      "id": "sobolewski-ulas-exception-regularity",
+      "title": "Sobolewski–Ulas binary-partition exception enumeration is nonregular in every base",
+      "status": "written_lean_incomplete",
+      "source": "https://doi.org/10.1007/s00025-023-01966-8",
+      "scope": "There is a strictly increasing enumeration f of exactly those n for which the number of partitions of 2n into powers of two is not a sum of three integer squares. For every integer base m≥2, the integer sequence f is not m-regular.",
+      "difficulty": "advanced",
+      "mission": "sobolewski-ulas-exception-regularity",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/sobolewski-ulas-exception-regularity/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/sobolewski-ulas-exception-regularity/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/sobolewski-ulas-exception-regularity/FORMALIZATION.md",
+      "catalogue": [
+        "sobolewski-ulas-exception-regularity"
       ]
     },
     {
