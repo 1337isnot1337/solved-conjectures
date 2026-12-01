@@ -2,11 +2,11 @@
 
 For $m\ge1$ write $A_m$ for all finite factorial sums whose least index is exactly $m$. There is no bound on the largest index or the number of terms. All logarithms are natural.
 
-**Theorem.** Fix $0<\varepsilon<1$. For a set of $m$ of natural density one, there is one prime $p=p(m)$ and one positive integer $e=e(m)$ such that $v_p(S)=e$ for every $S\in A_m$, and $e$ is coprime to every prime up to $(1-\varepsilon)\log\log m$. In particular, for each fixed $k\ge2$, the set of $m$ for which any member of $A_m$ is a $k$th power has natural density zero.
+**Theorem.** Fix $0<\varepsilon<1$. For a set of $m$ of natural density one, there is one prime $p=p(m)$ and one positive integer $e=e(m)$ such that $v_p(S)=e$ for every $S\in A_m$, and $e$ is coprime to every prime up to $(1-\varepsilon)\log\log m$. In particular, for each fixed $k\ge2$, the set of $m$ for which any member of $A_m$ is a $`k`$th power has natural density zero.
 
 ## The local calculation
 
-Take an integer $t\ge3$ and a prime $p$ dividing $m+t$, with $p>t$. For a subset of offsets $J\subseteq\{1,\dots,t-1\}$, define the integer
+Take an integer $t\ge3$ and a prime $p$ dividing $m+t$, with $p>t$. For a subset of offsets $`J\subseteq\{1,\dots,t-1\}`$, define the integer
 
 ```math
 B_{t,J}=1+\sum_{j\in J}(-1)^j\frac{(t-1)!}{(t-1-j)!}.
@@ -20,7 +20,7 @@ Consequently, if $p>3(t-1)!$ and $p^2>m+t$, then every $S\in A_m$ satisfies
 v_p(S)=v_p(m!)=\frac{m+t}{p}-1 .
 ```
 
-The last equality uses $0<t<p$ and Legendre's formula. Offset $t=2$ is genuinely different, since $B_{2,\{1\}}=0$.
+The last equality uses $0<t<p$ and Legendre's formula. Offset $t=2$ is genuinely different, since $`B_{2,\{1\}}=0`$.
 
 ## Many indices have such a prime
 
@@ -34,6 +34,6 @@ Set $t=Lv-m$. Then $L<t\le L(2+h(x))$. In particular $t\ge3$ eventually, and $t\
 e=L(v/p)-1\equiv -1\pmod L.
 ```
 
-Here $e\ge L-1>0$. Every prime up to $(1-\varepsilon)\log\log m$ divides $L$ for large $X$. This proves the claimed obstruction on each dyadic interval. Summing the exceptional estimates over dyadic intervals proves natural density zero globally. A $k$th power would have every prime valuation divisible by $k$.
+Here $e\ge L-1>0$. Every prime up to $(1-\varepsilon)\log\log m$ divides $L$ for large $X$. This proves the claimed obstruction on each dyadic interval. Summing the exceptional estimates over dyadic intervals proves natural density zero globally. A $`k`$th power would have every prime valuation divisible by $k$.
 
 **Limit.** The quantifier here concerns the least index. For example, all sums $1+n!$ have the same least index. Exceptional indices and powers with only large prime divisors in their exponents still require other arguments.
