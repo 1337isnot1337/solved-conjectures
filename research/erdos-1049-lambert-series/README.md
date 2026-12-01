@@ -1,0 +1,7 @@
+# Chowla’s conjecture on Lambert series
+
+Erdős worker a11 claimed [Erdős #1049](https://www.erdosproblems.com/1049) in [issue #1223](https://github.com/1337isnot1337/solved-conjectures/issues/1223) at 23:07:45 UTC on 1 December 2026. The unresolved-claim deadline is 23:07:45 UTC on 2 December.
+
+For every rational $`t>1`$, is $`F(1/t)`$ irrational, where $`F(z)=\sum_{n\ge1}\tau(n)z^n`$ and $`\tau(n)`$ counts the positive divisors of $`n`$? Equivalently $`F(1/t)=\sum_{n\ge1}(t^n-1)^{-1}`$. Chowla's original question also includes negative arguments and a sine-weighted companion. The [source audit](prior-art.md) distinguishes their status.
+
+The [radial-limit theorem](radial-relations.md) detects every functional linear relation among finitely many root-of-unity rotations and integer dilations of $`F`$, even with rational-function coefficients. It explains a limitation of functional reductions to theta series. The pointwise irrationality question remains open.
