@@ -29,3 +29,5 @@ The [finite interval argument](upper-density.md) gives an unconditional proof of
 [Prime and square witnesses](prime-and-square-witnesses.md) compares full denominators at primes with the count at all integers. Divergent reciprocal mass would already yield infinitely many prime examples. The equality set also has the same logarithmic density along squares and every perturbation of squares by a bounded multiple of their spacing.
 
 [Cube-free shortfalls](cube-free-shortfalls.md) proves unconditional positive logarithmic density for cube-free denominator shortfalls, even after excluding any finite list of prime divisors. The same argument proves that almost every harmonic denominator contains the least common multiple through the cube root of its index.
+
+[Large prime factors of the numerators](external-prime-factors.md) proves that almost every index is a nonterminal bad digit for some larger prime. It bounds the total log size, with multiplicities, of the numerator factors that are at most their index.
