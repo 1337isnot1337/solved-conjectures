@@ -71,3 +71,5 @@ A modular-hyperbola count and a two-dimensional sieve give a logarithmic saving 
 The full count in fact satisfies $A(X)=o(\sqrt X)$. For a typical balanced divisor, differencing twice at each coprime block of its squared modulus gives cancellation below the fourth-root cutoff. The discarded divisors have arbitrarily small density on the square-root scale. [Full counting proof](little-oh-count.md) · [Uniform short inverse-sum lemma](short-inverse-sums.md)
 
 Tracking the size of the sieve on each modulus gives $A(X)\ll_\epsilon\sqrt X/(\log X)^{1/2-\epsilon}$ for every fixed $\epsilon>0$. The moduli that require a short sieve have proportionately smaller harmonic mass. [Quantitative full-support proof](logarithmic-count.md)
+
+For any block of new primes its reciprocal sum determines the only old prime and common prefix that could have produced it by a terminal replacement. Counting both ways bounds all outputs of two-prime replacement by $X^{1/3+o(1)}$ and gives a growth inequality for chains of arbitrary widths. [Inverse test, count and chain growth](inverse-terminal.md)
