@@ -2,6 +2,8 @@
 
 **Partial result toward Erdős #713.** For the [mixed quadrilateral chain](mixed-side-counterexample.md), a quadratic rule for singleton edges forces a quantitative cross-edge loss. In particular the sharp leading coefficient for symmetric rules of degree at most two in each variable is $L=0.5180287852\ldots$ when at most $1/200$ of the available physical cross edges are missing. The general loss inequality also applies at larger deletion densities.
 
+The later [common-neighbor count](quadratic-common-neighbor-supports.md) and [reverse collision bound](constant-quadratic-singleton-rule.md) extend the sharp result for symmetric degree-two rules in this vertical-fiber model to arbitrary deletion densities.
+
 ## The quadratic rule
 
 Work over prime fields $\mathbb F_Q$. Write a singleton line as $(m,c)$, corresponding to the equation $y=mx+c$. Take any dense subset $B$ of the nonvertical lines. On the paired side select all points with first coordinate in a set $S\subseteq\mathbb F_Q$ and double each. Let $a=\lim |S|/Q$, $b=\lim |B|/Q^2$, and assume $a,b>0$. Keep any subset of the physical cross incidences. Let $d$ be their limiting deletion fraction.
@@ -73,4 +75,4 @@ For $d\le1/200$, the inequality implies the pencil mean cap $u\le1-a+ad$ wheneve
 
 Monotonicity of $g_a$ at this positive value gives $u\le u_0$.
 
-The affine cross-support bound already handles $a+b\lt1$. The [restricted moment bound](affine-coordinate-masks.md#optimizing-with-the-deletion-bound) handles singleton fraction at most $11/29$. On the remaining range, $a/b\le9/11$ and $b\le1$, so the preceding comparison applies. The rest of the [pencil optimization](singleton-pencil-bound.md#degree-bounds) uses the pencil hypothesis only through its cap on $u$. It therefore gives the same upper coefficient for the quadratic model with small deletions. The partial duplication construction uses an affine singleton rule and attains the coefficient for the class covering both affine and quadratic rules. Larger deletion densities and the unrestricted conjecture remain open.
+The affine cross-support bound already handles $a+b\lt1$. The [restricted moment bound](affine-coordinate-masks.md#optimizing-with-the-deletion-bound) handles singleton fraction at most $11/29$. On the remaining range, $a/b\le9/11$ and $b\le1$, so the preceding comparison applies. The rest of the [pencil optimization](singleton-pencil-bound.md#degree-bounds) uses the pencil hypothesis only through its cap on $u$. It therefore gives the same upper coefficient for the quadratic model with small deletions. The partial duplication construction uses an affine singleton rule and attains the coefficient for the class covering both affine and quadratic rules. The unrestricted conjecture remains open.

@@ -124,7 +124,7 @@ std::array<T, pencil ? 4 : 2> bounds(const std::array<T, 5> &box, bool upper_hal
     }
 }
 
-template <bool pencil> bool centered_proof(const std::array<Interval, 5> &box, bool upper_half) {
+template <class Bounds> bool centered_proof(const std::array<Interval, 5> &box, Bounds bounds) {
     std::array<Jet, 5> jets{box[0], box[1], box[2], box[3], box[4]};
     std::array<Interval, 5> center, extents;
     for (int i = 0; i < 5; ++i) {
@@ -134,8 +134,8 @@ template <bool pencil> bool centered_proof(const std::array<Interval, 5> &box, b
         extents[i] = box[i] - center[i];
     }
     try {
-        const auto derivatives = bounds<pencil>(jets, upper_half);
-        const auto at_center = bounds<pencil>(center, upper_half);
+        const auto derivatives = bounds(jets);
+        const auto at_center = bounds(center);
         auto combine = [&](int left, int right, Interval weight) {
             // A convex combination remains an upper bound. Apply the
             // first-order mean value formula over the entire closed box.
@@ -316,7 +316,9 @@ template <bool pencil> bool verify_rest() {
         if (std::any_of(ordinary.begin(), ordinary.end(),
                         [](Interval value) { return value.hi < target.lo; }))
             continue;
-        if (centered_proof<pencil>(box, upper_half))
+        if (centered_proof(box, [&](const auto &variables) {
+                return bounds<pencil>(variables, upper_half);
+            }))
             continue;
 
         if (!bisect(box, {1.4, .7, 1., 1.05 * d.hi / S, 1.05 * d.hi / S}, pending))
@@ -326,10 +328,80 @@ template <bool pencil> bool verify_rest() {
               << " boxes, " << count_near << " using near bound\n";
     return true;
 }
+
+template <class T>
+std::array<T, 4> quadratic_bounds(const std::array<T, 5> &box) {
+    const auto &[r, s, d, xi, eta] = box;
+    const T p = one - r, a = half * p * s, b = r * s;
+    const T tau = one - d;
+    const T z = one - two * d + d * xi, w = one - two * d + d * eta;
+    const T var_x = d * (xi - d), var_y = d * (eta - d);
+    const T v2 = p * (one - b * w), u2 = r * (one - a * z);
+    const T root_s = root(s);
+    const T crossing = two * p * r * root_s * tau;
+    const T discriminant = (one - a) * (one - a) + rat(4) * d * (one - a + eta);
+    const T forward = half + (two * d - one + root(discriminant)) * reciprocal(two * (two - a));
+    const T h = tau - half * b * z;
+    const Interval mu = rat(1, 4);
+    auto dual = [&](const T &singleton_weight, Interval nu) {
+        const T x = p - mu * tau, y = singleton_weight - (mu + nu) * tau;
+        return half * ((mu + nu * h) * reciprocal(root_s) + root(v2 * (x * x + mu * mu * var_x)) +
+                       root(u2 * (y * y + (mu + nu) * (mu + nu) * var_y)) + crossing);
+    };
+    return {half * (p * root(v2) + r * root(u2) + crossing),
+            half * (p * root(v2) + r * forward * reciprocal(root_s) + crossing),
+            dual(r, rat(0)), dual(r, rat(3, 20))};
+}
+
+bool verify_quadratic() {
+    using Box = std::array<Interval, 5>;
+    const Interval r_range{rat(11, 29).lo, S}, s_range{order_floor.lo, rat(29, 11).hi};
+    const Interval d_range{0, rat(46, 100).hi}, unit{0, S};
+    std::vector<Box> pending{{{r_range, s_range, d_range, unit, unit}}};
+    int64_t visited = 0;
+    while (!pending.empty()) {
+        auto box = pending.back();
+        pending.pop_back();
+        ++visited;
+        auto &[r, s, d, xi, eta] = box;
+        lower_upper(r, reciprocal(s));
+        if (!nonempty(r))
+            continue;
+        lower_upper(s, reciprocal(r));
+        raise_lower(s, two / (one + r));
+        raise_lower(s, order_floor / ((one - d) * (one - d)));
+        if (!nonempty(s))
+            continue;
+        lower_upper(d, one - root(order_floor / s));
+        lower_upper(d, xi);
+        lower_upper(d, eta);
+        if (!nonempty(d))
+            continue;
+        raise_lower(xi, d);
+        raise_lower(eta, d);
+        lower_upper(xi, one + d - eta);
+        lower_upper(eta, one + d - xi);
+        if (!nonempty(xi) || !nonempty(eta))
+            continue;
+
+        const auto upper = quadratic_bounds(box);
+        if (std::any_of(upper.begin(), upper.end(),
+                        [](Interval value) { return value.hi < target.lo; }))
+            continue;
+        if (centered_proof(box, [](const auto &variables) { return quadratic_bounds(variables); }))
+            continue;
+        if (!bisect(box, {1.4, .7, 1., 1.05 * d.hi / S, 1.05 * d.hi / S}, pending))
+            return false;
+    }
+    std::cout << "Constant quadratic rule: " << visited << " boxes\n";
+    return true;
+}
+
 int main() {
-    if (!verify_near() || !verify_rest<false>() || !verify_pencil_near() || !verify_rest<true>()) {
+    if (!verify_near() || !verify_rest<false>() || !verify_pencil_near() || !verify_rest<true>() ||
+        !verify_quadratic()) {
         std::cerr << "Certificate did not cover the entire domain\n";
         return 1;
     }
-    std::cout << "Affine and pencil deletion bounds verified\n";
+    std::cout << "Affine, pencil and constant quadratic deletion bounds verified\n";
 }

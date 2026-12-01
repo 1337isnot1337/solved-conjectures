@@ -79,4 +79,4 @@ Apply Cauchy–Schwarz to the first two terms. Their sum is at most $\sqrt{(p^2+
 
 The factored polynomial has derivative $(7-36r+18r^2)/40$, which is negative throughout $11/29\le r\le1$. At $r=11/29$ its value is $253471/975560\lt(51/100)^2$. At $r\le11/29$, the [paired-codegree bound](affine-coordinate-masks.md#optimizing-with-the-deletion-bound) already gives a strict uniform gap below $L$. If either density vanishes, the general paired moments bound the internal coefficient by $1/2$ and the cross coefficient vanishes.
 
-Together with the [pencil theorem](singleton-pencil-bound.md) for affine neighborhoods, this leaves the case $A=B_0=0$ with $D\ne0$, namely a nonzero *constant* quadratic coefficient in the neighbor slope, as the remaining symmetric degree-two rule at larger deletion rates.
+Together with the [pencil theorem](singleton-pencil-bound.md) for affine neighborhoods, this leaves the case $A=B_0=0$ with $D\ne0$ for arbitrary point sets. The [reverse collision bound](constant-quadratic-singleton-rule.md) handles that constant coefficient at larger deletion rates when the paired points form vertical fibers.
