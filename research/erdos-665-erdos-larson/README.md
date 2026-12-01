@@ -52,6 +52,8 @@ A [direct interpolation theorem](interpolation.md) shows that one design at a sa
 
 At sizes [just below squares](below-squares.md), the nearest plane order gives an exact formula for the optimum. In particular, every candidate universal constant for the full conjecture must be at least four. The [constant and gap bounds](constant-and-gaps.md) show that a constant below five forces every sufficiently large member of an explicit progression to be a plane order.
 
+The [fixed-offset growth theorem](offset-growth.md) separates bounded deficits, square-root growth in the offset, and infinite deficits at each fixed offset.
+
 ## Remaining question
 
 Does the set of orders of planes admitting these bounded intersections have bounded gaps for some fixed $K$? Prime-power orders supply such sets through conics, but have arbitrarily long gaps. The embedding theorem gives a conditional negative answer if all plane orders are prime powers. The equivalence above supplies neither an unconditional gap theorem nor planes of non-prime-power order.
