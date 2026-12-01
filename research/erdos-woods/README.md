@@ -6,6 +6,8 @@ For every pair of distinct positive integers, must their prime supports differ a
 
 ## Research
 
+**Almost every starting integer is uniquely identified by its three radicals.** The [working proof](almost-all-starts.md) allows the other start to be arbitrarily large. It bounds the density of exceptions and leaves their existence open.
+
 - The earlier repository note proves finiteness on each fixed algebraic curve, excludes aligned multiplicatively dependent terms in length-three matches and counts matching blocks under an absolute height bound. [Existing results](../../docs/erdos-woods-research.md)
 - A bound by the separation counts pairs even when both starts are arbitrarily large. [Proof](bounded-difference.md)
 - Størmer’s lemma forces the three ratios of aligned terms in every triple to have pairwise distinct classes modulo rational squares. [Proof](pell-squareclasses.md)
