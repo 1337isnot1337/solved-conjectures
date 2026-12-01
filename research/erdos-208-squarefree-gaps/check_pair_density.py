@@ -1,7 +1,7 @@
 """Check pair compatibility and the finite Bonferroni count on small prime sets."""
 
 from fractions import Fraction
-from itertools import combinations, product
+from itertools import combinations, permutations, product
 from math import comb, factorial, prod
 
 from check_finite_range_density import count_class, crt, subsets
@@ -108,6 +108,39 @@ def check_overlap_moment():
     print(f"{len(sizes)} exact moment formulas and {comb(len(sizes), 2)} mixed moment bounds passed")
 
 
+def check_partial_assignments():
+    left_primes = (3, 5, 7, 11)
+    left_offsets = dict(zip(left_primes, (1, 2, 4, 5)))
+    models = (
+        (left_primes, (1, 3, 4, 5)),
+        ((3, 5, 7, 13), (1, 2, 3, 5)),
+        ((3, 7, 11), (2, 3, 5)),
+    )
+    checks = represented = 0
+    for right_primes, right_offsets in models:
+        shared = tuple(p for p in right_primes if p in left_offsets)
+        for fixed in subsets(shared):
+            projection_modulus = 4 * prod(p*p for p in fixed)
+            remaining = len(shared) - len(fixed)
+            for phase_difference in range(4):
+                for shift_limit in (82, 231, 5000, 26000):
+                    exact = sum(
+                        count_class(1, shift_limit, [
+                            (phase_difference, 4),
+                            *[(left_offsets[p] - offset, p*p)
+                              for p, offset in zip(right_primes, permuted) if p in left_offsets],
+                        ])
+                        for permuted in permutations(right_offsets)
+                    )
+                    average = Fraction(exact, factorial(len(right_offsets)))
+                    upper = (Fraction(shift_limit, projection_modulus) + 1) / factorial(remaining)
+                    assert average <= upper
+                    represented += exact
+                    checks += 1
+    assert represented > 0
+    print(f"{checks} exact shared-offset assignment bounds passed")
+
+
 def main():
     cases = (
         (0, 1, {3: 1}, {5: 2, 7: 1}),
@@ -125,6 +158,7 @@ def main():
     assert actual_pairs > 0
     print(f"{len(cases)} complete-period identities and {finite_checks:,} finite shift counts passed")
     check_overlap_moment()
+    check_partial_assignments()
 
 
 if __name__ == "__main__":
