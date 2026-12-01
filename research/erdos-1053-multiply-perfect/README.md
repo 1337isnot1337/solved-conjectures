@@ -32,6 +32,8 @@ Let σ be the sum of positive divisors. For every sequence of positive integers 
 
 The missing step is to rule out these two alternatives jointly. Integrality allows a large valuation at a small prime, and an exponent plus one can have a prime divisor larger than every chosen modulus.
 
+[Squarefree parts of divisor sums](squarefree-divisor-sums.md) bounds each exponent in terms of its base and the squarefree part of its divisor sum. In odd or square multiply perfect numbers with growing multipliers, a growing sum of prime reciprocals comes from bases whose divisor sums share large products of prime factors to odd multiplicity.
+
 ## Priority and scope
 
 - Erdős's 1956 counting theorem bounds how many multiply perfect integers can occur. A sparse sequence can still attain a positive fraction of the maximal order of abundancy. Luca and Varona explicitly state the multiplicity conjecture and settle restricted families on lines of Pascal's triangle. [Erdős](https://doi.org/10.1007/BF02411879) · [Luca and Varona](https://doi.org/10.1016/j.jnt.2008.10.003)
