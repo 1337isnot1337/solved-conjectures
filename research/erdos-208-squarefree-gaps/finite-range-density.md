@@ -93,3 +93,35 @@ The two-sided relative comparison also holds for starts whose two endpoints $n$ 
 In the small-prime phase, retain only classes in which neither endpoint is divisible by a square of a prime at most $W$. An assigned prime above $W$ cannot hit an endpoint because $p^2>H+1$. For an unassigned prime above $W$, add the two endpoint residues to the forbidden residues. In the model this still gives a probability of at least $M_\sigma^{-1}\exp(-O(H^{1/4}))$ per certificate, since now at most $m+2$ residues are forbidden. Thus the model weight bounds discard a relative $o(1)$ of the actual gap density. For the finite inclusion–exclusion use only the primes up to $Y$. In the model the higher endpoint exclusions multiply this truncated probability by $\prod_{p>Y}(1-2/p^2)=1+O(1/Y)$, and the same Bonferroni estimates apply.
 
 It remains to remove the starts with an endpoint divisible by $p^2$ for some $p>Y$. If the product of $p$ with the assigned primes exceeds $X^a$, apply the large-product extraction with the additional witness at offset $0$ or $H+1$. Its proof uses only the product and the number of distinct witnesses, and the enlarged window has length $H+2$. The initial-start cutoff still uses the successful interior window. If the augmented product is at most $X^a$, each augmented CRT class still has modulus at most $X^{2a+o(1)}$. Summing its density over the endpoints and primes above $Y$ costs at most $2\sum_{p>Y}p^{-2}$ times the unrestricted assignment weight after division by $Q$. This is a relative $o(1)$ by the same model lower bound. Jiang's leading exponent for $\alpha_2(H+1)$ absorbs the $X^{1-a+o(1)}$ exceptional starts, including in the stated subinterval range. These comparisons prove the assertion for exact gaps.
+
+## Shorter subintervals
+
+Both relative comparisons also hold uniformly in every subinterval of length at least $X^\beta$ if
+
+```math
+\beta>\max\{3d,\,\vartheta+d\},\qquad \vartheta=1057/4785.
+```
+
+For instance, at $d=1/10$ this covers every fixed $\beta>0.3209$. The improvement comes from bounding the large-product exceptions in the subinterval itself.
+
+For an interval $I=(U,U+L]\subseteq[0,X+H+1]$ and $Z\ge2$, count pairs $n\in I$, $q>Z$ with $q^2\mid n$, allowing all positive integers $q$. The asymmetric divisor estimate used here is [Graham and Kolesnik's bound](https://doi.org/10.4064/aa-49-5-435-447). See [(2) in Tóth's paper](https://arxiv.org/pdf/1711.04257#page=1) for the summatory form:
+
+```math
+\sum_{q^2m\le t}1=\zeta(2)t+\zeta(1/2)\sqrt t+O_\epsilon(t^{\vartheta+\epsilon}+1).
+```
+
+Take the difference at the endpoints and subtract the terms with $q\le Z$, whose count is $L\sum_{q\le Z}q^{-2}+O(Z)$. The term involving $\zeta(1/2)$ is nonpositive. The remaining count is therefore
+
+```math
+\ll_\epsilon L/Z+Z+X^{\vartheta+\epsilon}.
+```
+
+Choose $a>d$ with $2a+d<\beta$, and set $Z=X^a$. For a large-product certificate, a prime above $Z$ at any of the $H+2$ offsets costs at most $X^{o(1)}(L/Z+Z+X^{\vartheta+\epsilon})$ starts by this bound. Otherwise greedy multiplication of the distinct witnesses extracts a squarefree product $t\in(Z,Z^2]$. All the primes of $t$ exceed $W$. In any interval of length $L$ the corresponding witness classes contain at most $(H+2)^{\omega(t)}(L/t^2+1)$ starts. For any fixed $\eta>0$ the sum of $(H+2)^{\omega(t)}t^{-1-\eta}$ over all such squarefree $t$ is $X^{o(1)}$ by the convergent Euler product. Thus the extracted products cost at most
+
+```math
+X^{o(1)}\bigl(L Z^{-1+\eta}+Z^{2+2\eta}\bigr).
+```
+
+Take $\epsilon,\eta>0$ small enough that both bounds are $O(LX^{-d-\delta})$ for some fixed $\delta>0$. The same estimates apply to the products augmented by a prime at an endpoint. Since $\beta>2a$, the relative CRT and Bonferroni count of the retained classes and the small-product large-prime bound work on $I$. This proves both comparisons in the asserted range.
+
+There is also an almost-everywhere form on a shorter scale. For $d<286/709$ and $2d<\beta<1$, let $L=\lfloor X^\beta\rfloor$ and slide intervals of length $L$ through $[1,X]$ at integer starting positions. Both density comparisons hold outside a proportion $O(X^{-\delta})$ of the intervals for some $\delta>0$ depending on $c,\beta$. Indeed, choose $d<a<\min(286/709,(1+d)/3,\beta/2)$. The retained classes have a uniform relative asymptotic in all the intervals, and the small-product classes with large primes have uniform relative $o(1)$ there. The global large-product count, including augmented endpoint certificates, is $X^{1-a+o(1)}$. Each exceptional start belongs to at most $L$ sliding intervals. The mean exceptional count per interval is consequently at most $LX^{-a+o(1)}$. Markov's inequality at threshold $LX^{-(a+d)/2}$ yields an exceptional proportion of at most $X^{-(a-d)/2+o(1)}$. The threshold is relatively negligible for either main density.
