@@ -56,3 +56,19 @@ The degree bound $M$ was fixed before choosing the mesh. In the spherical constr
 ```
 
 The displayed expectation is at least $2^{n\tau^M/2}$, uniformly over the subgraph and the orientation law. A uniform first-moment proof on an extracted subgraph, even with an arbitrary fixed allowance for edge bias, consequently cannot establish the full theorem.
+
+### Full dichromatic number with exponentially high probability
+
+For prescribed $s,g,\epsilon,\tau$ the two phenomena can occur under the **same** orientation law on the same fixed graphs. There are arbitrarily large such graphs for which every independent orientation law with directional probabilities in $[\tau,1-\tau]$ gives dichromatic number $s$ with probability at least $1-\exp(-c'|V(G)|)$, and yet gives exponentially many labelled two-dicolourings in expectation on every nonempty subgraph. Here the bound on maximum degree may depend on $s$ and $\tau$. Both exponential constants are positive and independent of the order along the family. The majority step for blow-ups is also used for dense fibres by Mohar and Wu. [Mohar–Wu, Section 3](https://arxiv.org/abs/1510.05982)
+
+Choose $C$ large enough that $C\tau\alpha^2>\ln4+1$, then set the degree bound and choose the mesh and deletion budget as above. In the random undirected lift over this fixed net, independently mark each included edge with probability $2\tau$ and orient the marked edges fairly. Before conditioning on the undirected host, a particular direction across potential clone vertices has probability $C\tau/N$. The probability that any two prescribed-size opposite subsets anywhere lack a marked arc in some direction, summed over all such choices, is at most
+
+```math
+2|E(F)|\exp\big(N\ln4-C\tau\alpha^2N\big).
+```
+
+Consequently the conditional failure probability given the undirected host is at most $\exp(-N/2)$ for a proportion tending to one of hosts, by Markov's inequality. The undirected degree and short-cycle bounds also hold for a proportion tending to one. Fix a host satisfying all three conditions and make the earlier deletions using the undirected host alone. Every required pair of surviving subsets is also a pair of subsets of the original fibres. Hence with probability at least $1-\exp(-N/2)$ the marked arcs alone rule out a $(s-1)$-dicolouring on the surviving vertices. Every completion of those partial directions retains that conclusion. Since the surviving graph has at most $N|V(F)|$ vertices, one may take $c'=1/(2|V(F)|)$.
+
+For any product law as in the claim, couple the orientations to this same marked experiment. On unmarked edges choose directions independently so that the final probability of one prescribed direction is $p_e$: when $\tau<1/2$ use probability $(p_e-\tau)/(1-2\tau)$. When $\tau=1/2$ all edges are marked already. This gives the specified independent law for each choice of its probabilities. The event certified by the marked arcs is common to all completions. The two-colour expectation lower bound applies separately to every subgraph of this fixed host.
+
+Thus even for the whole graph, the probability that any two-dicolouring exists can be exponentially small while its expected number is exponentially large. Counting distinct labelled colourings gives too much weight to the orientations admitting many of them.
