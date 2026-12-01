@@ -16,3 +16,5 @@ or that $`a_j=\Theta(j^2/\log j)`$. [Erdős #271](https://www.erdosproblems.com/
 [Finite recognition](finite-recognition.md) gives a condition on four consecutive initial blocks that forces the entire sequence to be modular, with no prescribed block cardinality.
 
 [Eventual digit rules](eventual-digit-rule.md) allow any finite initial set of exceptional rows. In that class the counting exponent is strictly greater than one half.
+
+[Residue support](residue-support.md) characterizes modular Stanley sequences by the progression-freeness of their complete residue support at one sufficiently large modulus. A single protected residue already embeds an affine copy of the classical sequence.
