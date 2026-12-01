@@ -7,20 +7,24 @@ from math import comb
 BANDS = [[(i,i) for i in range(4)],[(0,1)],[(1,3)],[(2,3)],
          [(0,2),(0,3),(1,2)]]
 
-def inequalities(B,M,delta,edge_loss,rank_loss,max_rank_loss):
+MEDIUM = [(0,1),(2,3)]
+MERGED = [BANDS[0],MEDIUM,BANDS[2],BANDS[4]]
+
+def inequalities(B,M,delta,edge_loss,rank_loss,max_rank_loss,
+                 bands=BANDS,capped=()):
     low, high=1-delta,1+delta
     rows=[]
     def le(d,r): rows.append((d,r))
     def eq(d,r):
         le(d,r)
         le({k:-v for k,v in d.items()},-r)
-    gaps={edge:{} for band in BANDS for edge in band}
+    gaps={edge:{} for band in bands for edge in band}
     costs=defaultdict(dict)
     all_cats={}
     v=0
     for k in range(4*B):
         cats={}
-        for E in BANDS:
+        for E in bands:
             p=v; v+=1; cats[p]=all_cats[p]=1
             flow={(i,j):{} for i,j in E}
             flow.update({(j,i):{} for i,j in E})
@@ -29,7 +33,7 @@ def inequalities(B,M,delta,edge_loss,rank_loss,max_rank_loss):
                 if not nbr: continue
                 tot={p:-high}
                 for degs in product(range(4),repeat=len(nbr)):
-                    if not 0<sum(degs)<=3: continue
+                    if not 0<sum(degs)<=(1 if E==MEDIUM and i in capped else 3): continue
                     x=v; v+=1; tot[x]=1
                     for j,d in zip(nbr,degs):
                         if d: flow[i,j][x]=d
@@ -83,6 +87,30 @@ if __name__=='__main__':
     import json
     import sys
     from pathlib import Path
+
+    if sys.argv[1:] in (['--medium'],['--generate-medium']):
+        import base64
+        import zlib
+        cases=[(32,F(1,200),cap) for cap in [(0,),(1,)]]
+        cases += [(16,F(1,50),cap) for cap in [(0,2),(0,3),(1,3)]]
+        file=Path(__file__).with_name('path-medium-weights.txt')
+        generate=sys.argv[1]=='--generate-medium'
+        data=[] if generate else json.loads(zlib.decompress(base64.b64decode(file.read_text())))
+        if not generate:
+            assert len(data)==len(cases)
+        for k,(B,delta,capped) in enumerate(cases):
+            rows,v=inequalities(B,1000,delta,F(1,1000),F(1,10000),F(1,10000),
+                                bands=MERGED,capped=capped)
+            cert=propose(rows,v) if generate else data[k]
+            margin=exact_margin(rows,v,B,cert,delta)
+            assert margin>0
+            print(f'medium caps {capped}, deviation {delta}, {len(cert)} weights, exact margin {margin}')
+            if generate:
+                data.append(cert)
+        if generate:
+            file.write_bytes(base64.b64encode(zlib.compress(
+                json.dumps(data,separators=(',',':')).encode(),9))+b'\n')
+        sys.exit(0)
 
     B,M,delta=16,1000,F(1,25)
     eps,rho,theta=F(1,1000),F(1,10000),F(1,10000)
