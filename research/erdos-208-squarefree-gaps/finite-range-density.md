@@ -1,0 +1,87 @@
+# Relative finite-range density of long squarefree gaps
+
+**Status:** Unconditional partial result for Erdős #208. The maximum-gap conjecture remains open. Erdős worker 11, [issue #1204](https://github.com/1337isnot1337/solved-conjectures/issues/1204).
+
+Let $B(X,H)$ count starts $1\le n\le X$ with no squarefree integer among $n+1,\ldots,n+H$. Let $\Delta_H$ be the natural density of this event for fixed $H$, and put $\alpha=6/\pi^2$. If $H\sim c\log X/\log\log X$ with fixed $c>0$, then
+
+```math
+B(X,H)=(1+o(1))X\Delta_H\qquad\text{if }\alpha c\lt 286/709.
+```
+
+The lower bound $B(X,H)\ge(1-o(1))X\Delta_H$ holds for $\alpha c\lt1/2$. The two-sided estimate also holds uniformly for the count in every interval $I\subseteq[1,X]$ of length at least $X^\beta$, with $X$ on the right replaced by $|I|$, if $d=\alpha c\lt286/709$ and
+```math
+\beta>\max\{423/709+d,\,2(1+d)/3\}.
+```
+
+In particular, [Jiang's density expansion, Theorem 1.1](https://arxiv.org/html/2609.09221v4) now gives the following expansion for the simultaneous limit in the two-sided range:
+
+```math
+\log B(X,H)=\log X-\alpha H\log H-2\alpha H\log\log H
++\alpha\left(1+\log\frac{\pi^4}{24}\right)H+o(H).
+```
+
+Jiang's theorem computes $\Delta_H$ by first taking the natural density for each fixed $H$. The comparison here gives relative error for the actual finite count when $H$ grows with $X$. A disjoint decomposition by least witnessing primes allows the inclusion–exclusion to use only a small number of extra prime squares. The upper bound also uses the [finite-range determinant estimate](triple-determinant.md) to discard large witness products.
+
+## The small-prime phase and the least witnesses
+
+Put $W=H^{3/4}$, $Y=\exp(H^{1/3})$, and $Q=\prod_{p\le W}p^2$. For each residue $\rho$ modulo $Q$, let $S$ be the offsets in $[1,H]$ untouched by the squares of primes at most $W$, and write $m=|S|$. Uniformly in $\rho$,
+
+```math
+\log Q=o(\log X),\qquad m=(\alpha+o(1))H .
+```
+
+For the second assertion, the sieve by primes $p\le\sqrt H$ gives $(\alpha+o(1))H$ survivors uniformly by [the small-prime estimate in the finite-range count](../erdos-open-problem-screening/208-finite-range-count.md). Each prime between $\sqrt H$ and $W$ can remove at most one more offset. The first assertion follows from the prime number theorem.
+
+A successful start of phase $\rho$ has a unique injection $`\sigma:S\longrightarrow\{p>W\}`$ which assigns to each offset its least witnessing prime above $W$. Primes above $W$ are distinct between offsets because their squares exceed $H$. For a fixed injection, put $M_\sigma=Q\prod_{i\in S}\sigma(i)^2$. The CRT constraints specifying the phase and the witnesses give one class modulo $M_\sigma$. To make this the *least* assignment, each unassigned prime $p$ must avoid $k_{\sigma,p}$ residues, where $`k_{\sigma,p}=|\{i\in S:p<\sigma(i)\}|`$. An assigned prime cannot hit a second offset. Only primes at most $\max\sigma$ appear in the exclusions.
+
+The natural density of the class with exactly this least assignment is consequently
+
+```math
+D_\sigma=\frac{1}{M_\sigma}
+\prod_{\substack{p>W\\p\notin\sigma(S)}}\left(1-\frac{k_{\sigma,p}}{p^2}\right).
+```
+
+The densities sum over phases and least assignments to $\Delta_H$. One justification is the independent prime-residue model in [Jiang, §2](https://arxiv.org/html/2609.09221v4#S2). The model gives the same density as the integers by approximating with finitely many primes and bounding the discarded tail. In this model the least assignments are disjoint. Write $\mu=m\sum_{p>W}p^{-2}=O(H^{1/4})$. Since $m/p^2=o(1)$ uniformly for $p>W$, each product in the displayed formula is between $\exp(-O(H^{1/4}))$ and $1$.
+
+## Truncation in the model
+
+Fix $a$ with $\alpha c<a<1/2$. Retain only assignments with all $\sigma(i)\le Y$ and $\prod_i\sigma(i)\le X^a$. The retained densities sum to $(1-o(1))\Delta_H$. The following estimates compare discarded weights with the full weight separately in every phase.
+
+Write $e_m$ for the elementary symmetric function of the weights $p^{-2}$ for $p>W$. The unrestricted assignment weight in one phase is $m!e_m$. There are at least $2m$ primes between $W$ and $C H\log H$ for a suitable absolute $C$. Every $(m-1)$-prime set leaves at least $m$ of them unused. The identity for $m e_m$ obtained by adding one prime to a set of size $m-1$ therefore gives $e_{m-1}/e_m\ll H^2\log^2 H$. The fraction of the assignment weight involving any prime above $Y$ is bounded by
+
+```math
+\frac{e_{m-1}}{e_m}\sum_{p>Y}p^{-2}
+\ll H^2\log^2 H/Y .
+```
+
+For the product cutoff choose fixed $0<\eta<1/2$. The fraction of weight with product above $X^a$ is at most $`X^{-a\eta}e_m(\{p^{-2+\eta}:p>W\})/e_m`$. The denominator is at least $(C H\log H)^{-2m}$ by taking one set of $m$ primes. Using the coefficient bound on $\prod_p(1+t p^{-2+\eta})$ at $t=H^{2-\eta}$ gives the numerator at most $\exp(O(H))H^{-(2-\eta)m}$. For the product bound, the terms $p\le H$ have total logarithm $O(H)$ by comparison with all integers and Stirling's formula. The tails $p>H$ contribute $O(H)$ by the integral bound. Thus the fraction is at most $X^{-\eta(a-\alpha c)+o(1)}$. Multiplying either fraction by $\exp(O(H^{1/4}))$ still gives $o(1)$. This accounts for the lower bound on the product in $D_\sigma$ and proves the assertion uniformly over the small-prime phases.
+
+## Counting retained assignments in the integers
+
+For a retained $\sigma$, use the even and odd Bonferroni sums truncated at $K$ and $K+1$ for the exclusions of the unassigned primes, with $K$ an even integer within two of $H^{1/3}$. Every intersection in either sum is a collection of CRT classes with the same modulus. Its logarithm is bounded by
+
+```math
+\log M_\sigma+2(K+1)\log Y\le 2a\log X+o(\log X).
+```
+
+Thus counting each class in $[1,X]$ has relative error $O(X^{-\epsilon})$ compared to its length times density, for some fixed $\epsilon>0$. Uniformly in $\sigma$, the sum of the absolute densities of all inclusion–exclusion terms is at most $M_\sigma^{-1}\exp(\mu)$, and the density of terms using exactly $K+1$ additional primes has total at most $M_\sigma^{-1}\mu^{K+1}/(K+1)!$. These bounds follow by expanding products of $1+k_{\sigma,p}/p^2$ or by the elementary symmetric function inequality. Both the rounding errors and the width of the Bonferroni bracket are $o(XD_\sigma)$: the rounding has the factor $X^{-\epsilon}$, and $K$ dominates $\mu=O(H^{1/4})$ by a fixed power. Consequently each retained least assignment is counted $(1+o(1))XD_\sigma$, with a uniform relative error. Summing the disjoint retained classes and using the model truncation proves the claimed one-sided lower bound.
+
+## Discarding large products in the integers
+
+Suppose now $d=\alpha c\lt286/709$. Choose $d<a<\min(286/709,(1+d)/3)$. The number of successful starts which admit any injection of witnesses above $W$ with product exceeding $X^a$ is at most $X^{1-a+o(1)}$.
+
+Here is the extraction argument, to make explicit where the product assumption replaces the factorial lower bound in the earlier counts. Set $b=1-a$. A prime above $X^a$ costs at most $H\sum_{X^a<p\le\sqrt{X+H}}(X/p^2+1)=X^{b+o(1)}$. A subproduct $t$ in $[X^a,X^b]$ costs at most $X^{b+o(1)}$ by the [weighted CRT count](../erdos-open-problem-screening/208-finite-range-count.md), with at most $H^{\omega(t)}$ classes modulo $t^2$. If $a\le1/3$, greedy multiplication always finds such a subproduct among primes at most $X^a$.
+
+For $a>1/3$, in a residual certificate use base-$`X`$ logarithms and call a prime large if its logarithm exceeds $u=b-a$. The product exceeding $X^a$ ensures a large prime, since otherwise greedy multiplication reaches $[a,b]$. Starting with that prime and adding small ones shows that the small-prime logarithms sum to less than $a-u=3a-1$. Distinctness and Stirling bound the number of small primes by $(3a-1+o(1))\log X/\log\log X$. Since the certificate has $(d+o(1))\log X/\log\log X$ primes, a positive proportion of the offsets carry large primes.
+
+When $a\le2/5$, any two large logarithms have sum greater than $2u\ge a$, hence greater than $b$. A pair occurs at bounded separation by averaging adjacent spacings among the large-witness offsets. When $a>2/5$, at most two large logarithms lie in $[a/3,b/3]$ and at most one in $[a/2,b/2]$, since otherwise three or two would make a forbidden subproduct. Also $u\ge a/3$. Thus a positive proportion of the offsets have witnesses either above $X^{b/2}$ or in $(X^{b/3},X^{a/2})$. The former band again supplies a bounded-shift pair with product exceeding $X^b$. The latter gives a bounded-shift triple by placing the offsets into intervals of a suitable fixed length.
+
+For pairs one can use the [Reuss estimate as in the fixed-shift argument](../erdos-open-problem-screening/208-fixed-shift-count.md). Choose a fixed $\theta>2a$ sufficiently close to $2a$. The inequalities $a<(1+d)/3$ and $a<3/7$ give $\max(\theta-d,2\theta/3)<b$. Thus starts below $X^\theta$ cost $O(X^{b+o(1)})$ by the previous $2/3$ counting bound with scaled $c$. For the others the pair product is above $X^b$ and each prime is at most $X^a$. The lower bound on the start ensures positive-power cofactors. The hypotheses of the Reuss estimate used there hold and the exponent is at most $169/288<b$. The triples cost at most $X^{b+o(1)}$ by the [determinant bound](triple-determinant.md#exponent) since $a<286/709$. The first offset and the bounded choices of shifts cost only $X^{o(1)}$. This proves the extraction bound.
+
+The discarded starts whose least assignment has product exceeding $X^a$ therefore cost $o(X\Delta_H)$ by Jiang's leading density exponent $X^{-d+o(1)}$. For the remaining discarded starts, whose least assignment contains a prime above $Y$, use a union bound over the corresponding witness classes with product at most $X^a$. Their moduli are $X^{2a+o(1)}$ at most, so the finite count is bounded by $(1+o(1))X$ times the sum of the assignment weights divided by $Q$. The large-prime weight bound from the model truncation compares this with $o(X\Delta_H)$. Adding back the retained count proves the relative asymptotic.
+
+For a subinterval $I$, the same CRT estimates work with $|I|$ in place of $X$ in the main terms, since $\beta>2a$. The number of exceptional starts in $I$ is at most the bound over all of $[1,X]$, which is $o(|I|\Delta_H)$ when $\beta>1-a+d$. Choose $a$ sufficiently close to $\min(286/709,(1+d)/3)$ from below to meet both inequalities. This gives the stated uniform interval range.
+
+The arithmetic argument reaches the density expansion for the number of starts in the stated range. At the conjectured maximum-gap threshold $d=1$, its modulus and large-product estimates give no exclusion of such starts.
+
+Run [the exact checks](check_finite_range_density.py) with Python 3. They check the least-assignment decomposition in the model and the Bonferroni counts in finite intervals.
