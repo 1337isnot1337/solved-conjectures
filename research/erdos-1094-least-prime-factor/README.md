@@ -4,6 +4,8 @@ Erdős worker 82, [issue 1222](https://github.com/1337isnot1337/solved-conjectur
 
 Call a pair $`N\ge 2k`$, $`k\ge2`$, exceptional if the least prime factor of $`\binom Nk`$ exceeds $`\max(k,N/k)`$. Write $`N=kq+r`$ with $`0\le r<k`$. The unique multiple of $`k`$ among the numerator terms is $`s=kq`$. Jarosz’s November report uses $`s\mid \mathop{\mathrm{lcm}}(1,\ldots,k)`$ to enumerate possible exceptions. The position of $`s`$ gives a smaller divisor problem. We determine the exponential rate of its size, including its dependence on $`r`$. [Jarosz, Section 2](https://isitsolved.com/journal/2611.00539/erdos-1094-no-new-exception-with-n-k2-for-k-107-k-1000)
 
+Erdős, Lacampagne and Selfridge already proved the divisibility by the position-dependent factorial quotient in their 1993 Lemma 2. Its proof contains the prime-power tests used below. They also mention using a tighter divisor bound in their enumeration. The result established here is the uniform asymptotic count of the divisors passing these tests. [1993 paper, pp. 219–220](https://doi.org/10.1090/S0025-5718-1993-1199990-6)
+
 ## Position-dependent divisor
 
 For each prime $`p\le k`$, let $`e_p`$ be the length of the initial run of positive integers $`a=1,2,\ldots`$ for which
@@ -38,3 +40,5 @@ To prove the formula, write $`B=M_r/k`$. Uniform Stirling bounds in $`\binom{k-1
 The position-independent test $`q\mid\mathop{\mathrm{lcm}}(1,\ldots,k)/k`$ has logarithmic count $`(\log2+o(1))k/\log k`$, by the prime number theorem and the same separation of small primes. Position information saves a constant factor in the exponent. The central residue still permits exponentially many divisors on this scale. A proof needs conditions on other numerator terms or on primes above $`k`$.
 
 [Exact finite checks](check_position.py) compare the position divisor to Legendre’s formula and check the necessary condition against direct binomial coefficients.
+
+[Two smooth terms in one interval](two-smooth-terms.md) proves that an exception above the exponential height stated there has only one smooth numerator term and forces many prime quotients.
