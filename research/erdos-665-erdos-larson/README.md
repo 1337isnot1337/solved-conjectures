@@ -50,6 +50,8 @@ The [quantitative comparison](plane-gaps.md) bounds the optimal deficit in terms
 
 A [direct interpolation theorem](interpolation.md) shows that one design at a sample size controls the worst deficit in a full interval of $2t+2$ consecutive sizes to within three. It also localizes where a negative answer would force long runs of bad sizes.
 
+At sizes [just below squares](below-squares.md), the nearest plane order gives an exact formula for the optimum. In particular, every candidate universal constant for the full conjecture must be at least four.
+
 ## Remaining question
 
 Does the set of orders of planes admitting these bounded intersections have bounded gaps for some fixed $K$? Prime-power orders supply such sets through conics, but have arbitrarily long gaps. The embedding theorem gives a conditional negative answer if all plane orders are prime powers. The equivalence above supplies neither an unconditional gap theorem nor planes of non-prime-power order.
