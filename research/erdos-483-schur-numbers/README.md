@@ -4,7 +4,7 @@
 
 The [finite abelian transfer theorem](finite-abelian-transfer.md) identifies the interval growth rate exactly with the supremum of group order to the reciprocal of the minimum colour count. In particular a sublinear-colour construction in binary projective spaces would disprove #483 on the integers. A [binary recursion using partial additive maps](binary-compression.md) has sharp dimension gains for one and two additional colours. The [zero-error code formulation](additive-codes.md) gives an exact additive-capacity criterion, a prime cyclic separation for ordinary codes and a binary transfer for codes with small doubling.
 
-The [word-palette construction](word-palettes.md) retains the triangle-Ramsey growth rate with linear block indices at every stage. It bounds the probability of recovering the palette difference from a small-doubling labelling.
+The [word-palette construction](word-palettes.md) retains the triangle-Ramsey growth rate with linear block indices at every stage. It bounds the probability of recovering the palette difference from a small-doubling labelling. The [endpoint rank bound](palette-rank.md) shows that single-colour witnesses on these indices require unbounded polynomial degree in almost every palette.
 
 ## Distance graphs and what they can certify
 
