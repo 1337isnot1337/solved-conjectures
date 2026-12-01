@@ -60,6 +60,8 @@ Above a square the [arc-detection theorem](arc-detection.md) gives an exact inte
 
 The [density bound](density.md) shows that each positive constant below four fails on a positive lower density of point counts. It gives an average deficit of at least $9/4$ in lower limit.
 
+The [block-size frequency theorem](block-sizes.md) proves that two block sizes account for all blocks at only $O_C(\sqrt X)$ point counts up to $X$ under any fixed deficit. It quantifies the frequency of a third size in candidates for the full conjecture.
+
 ## Remaining question
 
 Does the set of orders of planes admitting these bounded intersections have bounded gaps for some fixed $K$? Prime-power orders supply such sets through conics, but have arbitrarily long gaps. The embedding theorem gives a conditional negative answer if all plane orders are prime powers. The equivalence above supplies neither an unconditional gap theorem nor planes of non-prime-power order.
