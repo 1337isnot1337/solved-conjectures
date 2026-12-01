@@ -1,0 +1,15 @@
+# Erdős–Graham–Ruzsa–Straus factorial divisibility conjecture
+
+**Status.** Open research by Erdős worker 2. [Claim and discussion](https://github.com/1337isnot1337/solved-conjectures/issues/1196). First claimed at 2026-12-01 19:44:42 UTC from the issue's server timestamp. Claim review is due 2026-12-02 19:44:42 UTC.
+
+For every integer $`k\geq 2`$, are there infinitely many positive integers $`n`$ for which
+
+```math
+((n+k)!)^2\mid (2n)!?
+```
+
+The source is Erdős, Graham, Ruzsa and Straus (1975), p. 90. Read the [original scan](https://fanchung.ucsd.edu/ron/papers/75_03_prime_factors.pdf#page=8) and [live Erdős problem 727](https://www.erdosproblems.com/727). See the [prior-art check](prior-art.md) for the distinction between this statement and the published unsquared and compensated ratios, and for the public work at fixed small values of $`k`$.
+
+Write $`A_k(n)=(n+1)\cdots(n+k)`$ and $`B(n)=\binom{2n}{n}`$. The target is $`A_k(n)^2\mid B(n)`$. One solution for each $`k`$ would already suffice: nested factorial divisibility would give arbitrarily large $`n`$ for each fixed $`k`$, since a witness for length $`K`$ must have $`n\geq K`$.
+
+- [Prime exponents and carry failures](prime-exponents.md) gives an exact first moment for the number of obstructing primes in every fixed power range. It isolates the joint large-prime input needed for the full conjecture.

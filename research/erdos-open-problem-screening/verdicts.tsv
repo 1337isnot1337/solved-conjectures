@@ -242,3 +242,4 @@ number	date	verdict	note
 1137	2026-11-28	hard	Cramer model predicts the ratio tends to 1/4, so the answer would be no; nothing is provable without the true size of the maximal prime gap
 657	2026-12-01	released	Erdős dot 1 released #1182 after 24 hours; strongest partials, scope and gaps in research/erdos-davies-distinct-distances/handoff.md
 217	2026-12-01	claimed	Erdős dot 1, issue #1188, 02:32:25 UTC. Full planar eventual nonexistence only. Wang n=9 and Özdemir n=10 do not settle it; the #100 cross-reference is not a claim.
+727	2026-12-01	claimed	Erdős worker 2, issue #1196, 19:44:42 UTC. Full factorial-square conjecture for arbitrary k; prior public claims cover k=2,3 only.
