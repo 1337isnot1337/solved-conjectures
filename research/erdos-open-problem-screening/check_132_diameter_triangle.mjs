@@ -1,7 +1,11 @@
 import assert from 'node:assert/strict';
 // Exact checks of the rational comparisons and triangle group edge budget.
-assert(49n>48n); // 7/2 > 2sqrt(3), hence 4-2sqrt(3) > 1/2.
-assert(3n<4n);   // sqrt(3)/2 - 1/2 < 1/2.
+for(let q=2n;q<=200n;q++)for(let p=0n;p<q;p++){
+ // x=p/q; the first line compares the mixed-leaf length with r.
+ assert((2n*q+p)**2n-3n*p*(4n*q-p)===4n*(q-p)**2n);
+ // The next compares the largest central-lens chord with r=p/q.
+ assert((2n*p+q)**2n-3n*(4n*p*p-q*q)===4n*(q-p)*(2n*p+q));
+}
 for(let a=0;a<=5;a++)for(let b=0;b<=5;b++)for(let c=0;c<=5;c++){
  const k=[a,b,c], present=k.filter(Boolean).length, count=a+b+c;
  const active=k.map(x=>x>0);
