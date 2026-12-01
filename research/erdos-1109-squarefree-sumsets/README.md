@@ -6,3 +6,4 @@ For $N\ge1$, define $f(N)$ to be the largest cardinality of a set $A\subseteq[1,
 
 * [Prior-art and collision checks](prior-art.md)
 * [Polylogarithmic bound for sets of bounded doubling](bounded-doubling.md). The exponent is at most $2\lfloor\log_2 K\rfloor+o_K(1)$ when the doubling constant is at most a fixed $K$. The proof uses the square-modulus large sieve on progression indices and the Green–Tao covering theorem. The open step is to control sets whose doubling grows with $N$.
+* [Doubling and energy for polynomial-size candidates](growing-doubling.md). A polynomial-size example must have a doubling constant at least exponential in a constant times the fourth root of the logarithm of the ambient size. A separate argument using published results gives a seventh root.
