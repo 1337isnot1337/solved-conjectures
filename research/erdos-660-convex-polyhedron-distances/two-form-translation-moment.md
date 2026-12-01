@@ -53,9 +53,27 @@ Counting intersecting pairs by their common point and applying Cauchy–Schwarz 
 ```
 If $k\ge B n^{7/9}$ for a sufficiently large absolute $B$, the term $L^2n^{5/9}$ can be absorbed on the left. For a nonempty $T$, multiplying the resulting inequality by $nk/L$ gives $L k^3=O(nk^2+n^{11/4})$. Summing over dyadic levels proves that inversion occupancies in the range from $B n^{7/9}$ to $s$ contribute $O(ns^2+n^{11/4}\log n)$ to the cube sum. This also holds for an arbitrary subfamily with maximum occupancy $s$, so the high range contributes $o(n^3)$ whenever the largest retained overlap is $o(n)$.
 
-Consequently the remaining cubic triangle excess under a fixed triaxial joint deficit must include either a macroscopic central inversion or a cubic total from inversion occupancies between $n^{2/3}/\log n$ and $B n^{7/9}$. The unrestricted Euclidean-distance conjecture also lacks the common second form used in this argument.
+## Return the global moment bound to a single shift
+
+Under the same fixed-deficit hypothesis, every noneigenaxis shift satisfies the sharper bound $r(v)=O_\varepsilon(n^{1/3})$. Fix such a shift and set $h=r(v)$. In the identity for $\sum_w m_v(w)^2$, split the nonzero differences $d$ within $S_v$ into the light, heavy and eigenaxis groups used to bound $E$. The light group contributes at most $A_\varepsilon n^{1/3}h(h-1)$ because the total number of internal ordered nonzero differences is $h(h-1)$.
+
+In the heavy noneigenaxis group, the second moment of $r(d)$ is $O_\varepsilon(n^{-2/3}E)=O_\varepsilon(n^2)$. By injectivity of the projection of $S_v$ to planar convex position, each nonzero internal displacement occurs at most twice. Consequently
+```math
+\sum_{d\ne0} r_{S_v-S_v}(d)^2\le 2h(h-1).
+```
+Cauchy–Schwarz bounds the heavy noneigenaxis contribution to $\sum_{d\ne0}r(d)r_{S_v-S_v}(d)$ by $O_\varepsilon(nh)$. In the eigenaxis group, there are at most $3h$ ordered pair representations inside $S_v$. Each point has at most one companion along each eigenaxis by convex position. Using $r(d)\le n$ bounds this last contribution by $3nh$. Including the diagonal term $nh$ and using the ordinary shifted-label lower bound gives
+```math
+c_\varepsilon n^{2/3}h^2\le A_\varepsilon n^{1/3}h^2+C_\varepsilon nh.
+```
+For sufficiently large $n$, absorb the quadratic term on the right, then divide by $h$ when positive. This proves the $O_\varepsilon(n^{1/3})$ bound.
+
+Use this bound in the intersection estimate for the inversion sets $R_t$. The middle term becomes $O_\varepsilon(L^2n^{1/3})$, which can be absorbed for $k\ge B_\varepsilon n^{2/3}$. The eigenaxis term is unchanged. Hence occupancies in the range from $B_\varepsilon n^{2/3}$ to $s$ contribute $O_\varepsilon(ns^2+n^{11/4}\log n)$ to their cube sum, for any retained subfamily with maximum occupancy $s$.
+
+In particular, for a fixed joint deficit there are positive constants $a_\varepsilon,b_\varepsilon,B_\varepsilon$ such that either some inversion matches at least $a_\varepsilon n$ vertices or at least $b_\varepsilon n$ distinct inversions each match between $a_\varepsilon n^{2/3}$ and $B_\varepsilon n^{2/3}$ vertices. Indeed the triangle argument requires a cube sum $\Omega_\varepsilon(n^3)$ for the inversion parameters. Occupancies below $a_\varepsilon n^{2/3}$ contribute only $O_\varepsilon(a_\varepsilon n^3)$ by the second moment. In the absence of a macroscopic inversion the upper tail contributes only $O_\varepsilon(a_\varepsilon^2 n^3+n^{11/4}\log n)$. Take $a_\varepsilon$ small enough that these contributions leave a cubic sum in the middle band. Each parameter in the band contributes at most $B_\varepsilon^3n^2$, giving the asserted number of parameters. The unrestricted Euclidean-distance conjecture also lacks the common second form used in this argument.
 
 ## A further gap in the inversion range
+
+The following earlier estimate is subsumed by the upper-tail bound in the preceding section. It records the cross-energy approach with a fourth translation moment.
 
 Let $0\lt\eta\lt1$ be fixed. For inversions matching between $C_{\varepsilon,\eta}n^{2/3}$ and $n^{17/24}/\log n$ vertices, the sum of the numbers of ordered nonscalar triangles in their matched sets is $O(\eta n^3)+o_{\varepsilon,\eta}(n^3)$. Here $C_{\varepsilon,\eta}$ can be any sufficiently large fixed constant. The upper exponent comes from comparing different inversion sets using the shifted-label bound.
 
