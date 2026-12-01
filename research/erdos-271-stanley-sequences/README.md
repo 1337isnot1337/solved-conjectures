@@ -24,3 +24,5 @@ or that $`a_j=\Theta(j^2/\log j)`$. [Erdős #271](https://www.erdosproblems.com/
 [Subset sums](subset-sums.md) proves Type 1 growth for all finite modifications of a finite union of translates of a subset-sum set. Under exact equality it forces the weights to triple eventually and the sequence to be modular.
 
 [Leading digit rules](prefix-cones.md) excludes every base-four square-root construction that assigns a fixed pair of allowed tail digits separately to each of arbitrarily many starting prefixes. A short reproducible carry calculation gives an uncovered integer for each mask.
+
+[Digit carries](digit-carries.md) proves modular three-freeness and an ordered-cover condition for every eventual fixed mask in any radix. A mask contained in the lower half of the digit interval must be an ordinary ternary block.
