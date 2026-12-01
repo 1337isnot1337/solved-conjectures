@@ -44,7 +44,7 @@ The [exceptional-line count](exceptional-lines.md) proves the sharp threshold fo
 
 An [arithmetic obstruction](symmetry-obstruction.md) eliminates all constructions relying on Singer groups or on point-transitive groups with a bounded number of common stabilizer primes.
 
-The [modular partition test](modular-partitions.md) replaces the symmetry assumption by congruences on line intersections. Whether the extracted point set forces such partitions is open.
+The [modular partition test](modular-partitions.md) replaces the symmetry assumption by congruences on line intersections. For three classes, the [sharp pencil-profile count](pencil-profiles.md) measures how many lines a proposed partition must repair. Whether the extracted point set forces the required partitions is open.
 
 The [quantitative comparison](plane-gaps.md) bounds the optimal deficit in terms of gaps between actual plane orders. It also bounds what random deletion can guarantee without using coordinates.
 

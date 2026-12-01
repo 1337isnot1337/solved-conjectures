@@ -35,3 +35,17 @@ For any fixed $r$, all but a set of orders of upper Banach density zero have mor
 ## The gap for the Erdős–Larson conjecture
 
 The large bounded-intersection set extracted from a design has size $q$. It yields a natural partition into that set and its complement, of unequal sizes. It does not supply the equal point and line classes in the theorem. To turn this order obstruction into a negative resolution one would need, for example, to force at least one of the prohibited partitions from the bounded-intersection hypothesis across an arbitrarily long interval of orders. The covariance argument by itself cannot supply that step.
+
+## The binary case
+
+The same obstruction holds when $p=2$ divides $q$ exactly once and $2$ is a quadratic nonresidue modulo $\ell$. The covariance and determinant arguments still give an image $U$ of dimension at least $d/2$ in the even-weight binary space $W$ of length $\ell$. In characteristic two, use the quadratic form $`F(y)=\mathop{\mathrm{wt}}(y)/2\pmod 2`$ on $W$. Its polar form is the ordinary dot product there, which is nondegenerate since $\ell$ is odd.
+
+Every $y$ in $U$ is the reduction of $A^{\mathsf T}x$ for a lift $x$ of a sum-zero binary vector with coordinate sum exactly zero. Such lifts exist by choosing the last coordinate to enforce the sum. Squares of odd numbers are one modulo four and squares of even numbers are zero, also for fractions with odd denominator. Hence the norm of $x$ is even and
+```math
+\mathop{\mathrm{wt}}(y)\equiv \|A^{\mathsf T}x\|^2
+\equiv q\|x\|^2 \equiv 0 \pmod 4 .
+```
+
+Thus $U$ is totally singular for $F$ and has dimension exactly $d/2$, by nondegeneracy of the polar form. The sum of $(-1)^{F(y)}$ over $W$ must be $2^{d/2}$. On $U$ every sign is positive, and in any other coset the sum cancels because its representative pairs nontrivially with some member of $U=U^\perp$. Directly grouping even-weight vectors by weight gives the same sum as $`\mathop{\mathrm{Re}}(1+\mathrm{i})^\ell`$. This is negative for $\ell$ congruent to three or five modulo eight, precisely the odd primes for which $2$ is a quadratic nonresidue. This contradiction proves the binary test.
+
+The [pencil calculation](pencil-profiles.md) tests a specific attempt to produce the required partitions and gives its exact deficit for three colors.
