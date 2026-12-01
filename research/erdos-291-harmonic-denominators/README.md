@@ -15,3 +15,5 @@ The [finite interval argument](upper-density.md) gives an unconditional proof of
 [Growing small-prime windows](growing-window.md) gives a divergent reciprocal sum of indices on which both prime cutoffs tend to infinity, with an explicit lower bound for their logarithmic mass.
 
 [Positive logarithmic density](positive-density.md) characterizes positivity by convergence of the sum of the single-prime weights. The proof uses Waldschmidt’s hyperplane theorem to control rational dependencies among reciprocal prime logarithms.
+
+[Summable families of bad digits](summable-digits.md) removes the compulsory final digit, certain extreme digits and all low-weight prime bases simultaneously on a set of positive logarithmic density.
