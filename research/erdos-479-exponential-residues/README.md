@@ -27,3 +27,5 @@ The [forced-factor procedure](forced-factors.md) either rules out every multiple
 The [fixed-residue counting bound](frequency.md) transfers Pomerance’s pseudoprime order estimate to Graham’s congruence, uniformly for target residues of polynomial size with an odd prime divisor.
 
 A [cyclotomic extension of the two-exponent argument](splitting-primes.md) places the new prime itself in any prescribed progression of the form one modulo a fixed integer. The local discrepancy then has exactly that order.
+
+The [simultaneous-prime construction](prime-packets.md) gives exact seeds with no one-prime continuation anywhere and a larger exact multiple requiring arbitrarily many prescribed prime additions within its divisor interval.
