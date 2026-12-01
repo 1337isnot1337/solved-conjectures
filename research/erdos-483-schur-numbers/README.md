@@ -44,6 +44,8 @@ The construction leaves a small set of additional colours. An adaptive proof cou
 
 The [every-colour reduction](every-colour.md) strengthens the construction to all colours and preserves the original growth rate. The [uniform progression result](subexponential-steps.md) allows any prescribed subexponential step bound and identifies an upper-bound route with exceptional distances.
 
+The [arbitrary-block palette bound](arbitrary-palette-blocks.md) treats the opposite direction. It excludes a direct transfer of the superexponential triangle-Ramsey construction to interval distance colourings, and gives a linear bound for a single stage on prime cyclic groups.
+
 ## Prior-art and claim receipt, 1 December 2026
 
 - Erdős's 1961 item 20 and the 1965 account give the forcing and inverse formulations. The live discussion has four comments and zero registered proof claims at the time of reservation. The number in OEIS A045652 uses the largest avoidable interval convention. [Discussion](https://www.erdosproblems.com/forum/thread/483) · [OEIS](https://oeis.org/A045652)
