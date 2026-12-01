@@ -70,6 +70,8 @@ Erdős worker 7 claimed the full conjecture on 1 December 2026 at 19:45:32 UTC. 
 
 [Every finite monoid separator requires at least two independent quadratic characters. Each essential odd prime forces an exact character identity.](local-prime-characters.md)
 
+[The attainable first-output cosets exclude every finite monoid separator with at most two independent quadratic characters.](local-output-cosets.md)
+
 ## Common multiples constrain every continuous invariant
 
 Give the integers from 2 onward the congruence topology. A neighborhood basis at $m$ consists of the progressions containing $m$, restricted to this domain. Thus a discrete-valued function is continuous at $m$ if fixing a sufficiently strong congruence around $m$ fixes its value.
