@@ -33,3 +33,5 @@ The prime-weighted real singular integral also diverges. Its leading coefficient
 For a varying prime and fixed $c$, every fixed-width rational-function replacement with infinitely many integral successes contains a shift $p+d$. This rules out universally integer-valued replacements and gives a zero-density result for finite lists. An explicit two-coordinate family exhibits the role of integrality on a progression. [Proof and example](rational-replacements.md)
 
 For actual iterative two-prime replacements starting at residual numerator one, no bounded recurrent sequence of gaps from the old prime to the first new prime can continue forever. The proof uses a prime permanently present in the growing prefix. [Recurrence obstruction and constant-gap bound](recurrent-gaps.md)
+
+For two-coordinate rational formulas, the exact congruence conditions for prime admissibility can be classified. Gap four works locally for every odd residual numerator, even though it cannot iterate indefinitely from numerator one. [Classification and uniform example](two-prime-formulas.md)
