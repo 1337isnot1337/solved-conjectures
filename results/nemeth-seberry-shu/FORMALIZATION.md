@@ -9,7 +9,7 @@ Lean proves both that $V(p)/p\to\infty$ along the primes and that $V(p)\ge cp^2$
 | `quadratic_lower_bound` | There are absolute constants $c>0$ and $N$ such that $V(p)\ge cp^2$ for every prime $p\ge N$. |
 | `nearFull_permanent_families` | Each near-full row sum has at least $\lfloor p/W\rfloor$ pairwise distinct permanents for a fixed positive integer $W$ and all sufficiently large primes. |
 
-The [finite rook proof](../../docs/nss/near-full-finite-rook.md) derives the permanent estimate within Lean on the interval $1-1/8192\le k/p\le1-1/16384$. It evaluates the pairing contribution using the exact Fourier modes, bounds the remaining terms by $O(1/p)$, and uses single-element exchanges to obtain linearly many distinct values at each of linearly many row sums. The prime-order congruence then keeps the row counts disjoint. The original [written proof](PROOF.md) uses the McCullagh–Divoux–Wang asymptotic on a different interval. The [written quadratic refinement](../../docs/nss/quadratic-refinement.md) gives the additional per-row bound for all $p/3\le k\le2p/3$.
+The [proof](PROOF.md) derives the permanent estimate within Lean on the interval $1-1/8192\le k/p\le1-1/16384$. It evaluates the pairing contribution using the exact Fourier modes, bounds the remaining terms by $O(1/p)$, and uses single-element exchanges to obtain linearly many distinct values at each of linearly many row sums. The prime-order congruence then keeps the row counts disjoint. The [original written disproof](../../docs/nss/original-disproof.md) cites the McCullagh–Divoux–Wang asymptotic on a different interval. The [written quadratic refinement](../../docs/nss/quadratic-refinement.md) gives the additional per-row bound for all $p/3\le k\le2p/3$.
 
 Cinna Davis and GPT-6.2 Astra are credited with the original disproof. Evi Németh, Jennifer Seberry and Michael Shu posed the conjecture. The modular congruence is the binary case of Brualdi and Newman's Theorem 3.2. An independent review checked the near-full argument against the original prime-order counting statement, the hypotheses of the uniform estimate, and the two asymptotic endpoints. [Congruence source](https://nvlpubs.nist.gov/nistpubs/jres/69B/jresv69Bn3p159_A1b.pdf) · [Earlier external review by Yair Lavi](https://yair-lavi.com/mincs-list/conjecture-27/index.html).
 
@@ -17,16 +17,41 @@ Cinna Davis and GPT-6.2 Astra are credited with the original disproof. Evi Néme
 
 The pinned target checks rebuild the full 32-module local closure, audit all 667 owned declarations, including 243 private declarations, and replay the closure with the stock Lean kernel. The receipt requires 29 named endpoints. The allowed axioms are `propext`, `Classical.choice`, and `Quot.sound`. [Full verification receipt](verification/full/receipt.json) · [Runnable audit source](verification/full/TargetAudit.lean).
 
-Run from the repository root with the pinned Mathlib cache installed.
+Run from the repository root with the pinned Mathlib cache installed. This command requires the same 29 endpoints as the committed receipt.
 
 ```bash
 python3 scripts/verify_lean_target.py \
   --root Conjectures.NemethSeberryShu \
   --per-module-replay \
+  --require NemethSeberryShu.permanent_modEq_card \
+  --require NemethSeberryShu.row_family_count \
+  --require NemethSeberryShu.exact_row_fourier_sampling_of_admissible \
+  --require NemethSeberryShu.centeredCirculant_det \
+  --require NemethSeberryShu.centeredFourier_parseval \
+  --require NemethSeberryShu.uniform_logDeterminant_profile_of_admissible \
+  --require NemethSeberryShu.normalized_permanent_eq_gamma_integral \
+  --require NemethSeberryShu.normalized_permanent_eq_sum_rookCoefficient \
+  --require NemethSeberryShu.injective_rook_sum_eq_contractions \
+  --require NemethSeberryShu.rookContraction_eq_zero_of_left_fixed \
+  --require NemethSeberryShu.rookContraction_eq_zero_of_right_fixed \
+  --require NemethSeberryShu.normalized_rook_tail_le \
+  --require NemethSeberryShu.rookDerangementsByCycles_pair_card_div_le \
+  --require NemethSeberryShu.abs_rookContraction_le \
+  --require NemethSeberryShu.abs_rookCoefficient_sub_pairing_le \
+  --require NemethSeberryShu.abs_pairingRookCoefficient_le \
+  --require NemethSeberryShu.pairingRookCoefficient_even \
+  --require NemethSeberryShu.pairingRookCoefficient_odd \
+  --require NemethSeberryShu.hasSum_pairingRookCoefficient \
+  --require NemethSeberryShu.normalized_permanent_sub_pairing_tsum_le \
+  --require NemethSeberryShu.logDeterminantCorrection_dense_exchange_bound \
+  --require NemethSeberryShu.exchange_distinct_values_nat_div \
+  --require NemethSeberryShu.nearFull_permanentDeterminant_rate \
+  --require NemethSeberryShu.nearFull_permanent_families \
+  --require NemethSeberryShu.nearFull_permanent_count \
+  --require NemethSeberryShu.quadratic_lower_bound \
+  --require NemethSeberryShu.eventually_superlinear \
   --require NemethSeberryShu.tendsto_permanentCount_div_prime \
   --require NemethSeberryShu.no_eventual_linear_bound \
-  --require NemethSeberryShu.quadratic_lower_bound \
-  --require NemethSeberryShu.nearFull_permanent_families \
   --out /tmp/nemeth-seberry-shu-lean
 ```
 
