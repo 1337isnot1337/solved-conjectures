@@ -18,3 +18,5 @@ or that $`a_j=\Theta(j^2/\log j)`$. [Erdős #271](https://www.erdosproblems.com/
 [Eventual digit rules](eventual-digit-rule.md) allow any finite initial set of exceptional rows. In that class the counting exponent is strictly greater than one half.
 
 [Residue support](residue-support.md) characterizes modular Stanley sequences by the progression-freeness of their complete residue support at one sufficiently large modulus. A single protected residue already embeds an affine copy of the classical sequence.
+
+[Transitive automata](transitive-automata.md) proves a strict square-root exponent bound for arbitrary strongly connected digit rules. It also shows that finite-automaton Stanley sequences in any base cannot have Type 2 growth.
