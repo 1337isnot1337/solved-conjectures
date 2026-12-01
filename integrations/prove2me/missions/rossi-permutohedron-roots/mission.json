@@ -1,0 +1,43 @@
+{
+  "name": "The full real root distribution of the permutohedron characteristic polynomial",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeRossiPermutohedron.positive_root_distribution",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeRossiPermutohedron",
+      "title": "The full real root distribution of the permutohedron characteristic polynomial — definitions",
+      "file": "Definitions/Def_Prove2MeRossiPermutohedron.lean",
+      "natural_language_statement": "Use one monomial contribution for each permutation, with the number of adjacent descents as the exponent of X−1 and the complementary exponent on X. This is Rossi’s Eulerian formula after clearing the substitution denominator.",
+      "source": "Giovanni Rossi, Beyond geometric lattices, Theorem 6.11 and Conjecture 6.16, https://arxiv.org/html/2611.25741v1#S6.SS5",
+      "tags": [
+        "permutohedron",
+        "eulerian-polynomials",
+        "real-rootedness"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "a7bb1094c8e23e9a19daff293a27b7230e6f5c002f0167a857621d3b6f46dec8"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeRossiPermutohedron.positive_root_distribution",
+      "title": "All roots and the exact count in each interval",
+      "file": "missions/rossi-permutohedron-roots/goal.lean",
+      "natural_language_statement": "For n≥3 the degree is n. Each real root is positive. There are n distinct real roots in total, of which n−2 lie strictly between zero and one, one equals one, and one lies strictly above one. [Original source](https://arxiv.org/html/2611.25741v1#S6.SS5) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/rossi-permutohedron-roots/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/rossi-permutohedron-roots/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/rossi-permutohedron-roots/FORMALIZATION.md)",
+      "source": "Giovanni Rossi, Beyond geometric lattices, Theorem 6.11 and Conjecture 6.16, https://arxiv.org/html/2611.25741v1#S6.SS5",
+      "tags": [
+        "permutohedron",
+        "eulerian-polynomials",
+        "real-rootedness"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "bd0abee397b86cdd4f17508aad14590373f224efca1e11d37f021a0a4164052a"
+    }
+  ]
+}

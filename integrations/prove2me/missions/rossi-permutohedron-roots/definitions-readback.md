@@ -1,0 +1,3 @@
+**Descent count.** For every natural number n and permutation p of the labels {i ∈ ℕ ∣ i < n}, count the natural indices i with i + 1 < n and p(i + 1) < p(i). The result is zero at n = 0 and n = 1.
+
+**Characteristic polynomial.** Let n be any natural number. For each permutation p of the labels {i ∈ ℕ ∣ i < n}, let d(p) count the natural indices i with i + 1 < n and p(i + 1) < p(i). The real polynomial P(X) is Xⁿ minus the sum over these permutations of the product of (X − 1) to the power d(p) and X to the power (n − 1 − d(p)). The exponents use natural subtraction, which stops at zero. At n = 0 the unique empty permutation contributes one and the polynomial is zero. At n = 1 the polynomial is X − 1.

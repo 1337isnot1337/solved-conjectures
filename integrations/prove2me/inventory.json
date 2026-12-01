@@ -45,6 +45,21 @@
       ]
     },
     {
+      "id": "baricz-pogany-coefficients",
+      "title": "Strict positivity of the Baricz–Pogány asymptotic coefficient differences",
+      "status": "lean_complete",
+      "source": "https://link.springer.com/article/10.1007/s00365-023-09627-3",
+      "scope": "For every real ν with absolute value below one half and every n≥2, the nth quotient coefficient minus (ν+1/2)^n is at least (n−1) times the signed raw asymptotic coefficient at ν and n−1, and that lower bound is positive.",
+      "difficulty": "advanced",
+      "mission": "baricz-pogany-coefficients",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/baricz-pogany-coefficients/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/baricz-pogany-coefficients/NOVELTY.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/BariczPogany.lean",
+      "catalogue": [
+        "baricz-pogany-coefficients"
+      ]
+    },
+    {
       "id": "barrett-evans-hall-kempton-dandelion",
       "title": "Barrett–Evans–Hall–Kempton’s dandelion connectivity minimum",
       "status": "written_unformalized",
@@ -217,6 +232,36 @@
       ]
     },
     {
+      "id": "burstein-a218225-enumeration",
+      "title": "The two outstanding Burstein A218225 permutation classes",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/html/2209.12137#S1",
+      "scope": "The classes avoiding 2134, 42153 and 24153, and avoiding 2143, 42135 and 24135, have the same size at each length including zero. Their common nonempty ordinary generating series is the unique integer power series P with zero constant coefficient satisfying P=(1+P)(X+(1−X)P²).",
+      "difficulty": "advanced",
+      "mission": "burstein-a218225-enumeration",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/burstein-a218225-enumeration/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/burstein-a218225-enumeration/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/BursteinA218225.lean",
+      "catalogue": [
+        "burstein-a218225-enumeration"
+      ]
+    },
+    {
+      "id": "burstein-descent-top-shape-wilf",
+      "title": "Burstein’s two refined Ferrers avoidance classes differ for every suffix",
+      "status": "written_lean_incomplete",
+      "source": "https://arxiv.org/html/2306.08065v6#S4",
+      "scope": "For any suffix of length k, set h=k+3 and r=k+1. On the stated Ferrers board, there are h^r−1 traversals avoiding 231 direct-sum the suffix and h^r avoiding 312 direct-sum the suffix, within the fiber with empty descent-top set.",
+      "difficulty": "advanced",
+      "mission": "burstein-descent-top-shape-wilf",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/burstein-descent-top-shape-wilf/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/burstein-descent-top-shape-wilf/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/burstein-descent-top-shape-wilf/FORMALIZATION.md",
+      "catalogue": [
+        "burstein-descent-top-shape-wilf"
+      ]
+    },
+    {
       "id": "caiolo-ferroni-hoster-rank-five",
       "title": "Caiolo–Ferroni–Hoster dual Chow real-rootedness counterexamples",
       "status": "lean_complete",
@@ -301,6 +346,21 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/ChappelonRamirezStamateLeafType.lean",
       "catalogue": [
         "chappelon-ramirez-stamate-leaf-type"
+      ]
+    },
+    {
+      "id": "chen-kitaev-zhang-records",
+      "title": "The two Chen–Kitaev–Zhang separable-permutation record conjectures",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/html/2404.18517v1",
+      "scope": "At every length at least three, each of four separable-permutation record distributions increases weakly up to two records and decreases weakly after that.",
+      "difficulty": "advanced",
+      "mission": "chen-kitaev-zhang-records",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/chen-kitaev-zhang-records/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/chen-kitaev-zhang-records/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/CKZBridge.lean",
+      "catalogue": [
+        "chen-kitaev-zhang-records"
       ]
     },
     {
@@ -460,6 +520,20 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/dallara-dumitrescu-cube-covering/REVIEW.md",
       "catalogue": [
         "dallara-dumitrescu-cube-covering"
+      ]
+    },
+    {
+      "id": "darcais-distinct-right-half-plane-zeros",
+      "title": "Infinitely many distinct right-half-plane zeros of D’Arcais polynomials",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/html/2608.18842v2#S4",
+      "scope": "The set of complex numbers in the open right half-plane that are zeros of at least one positive-index D’Arcais polynomial is infinite.",
+      "difficulty": "advanced",
+      "mission": "darcais-distinct-right-half-plane-zeros",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/darcais-distinct-right-half-plane-zeros/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/darcais-distinct-right-half-plane-zeros/AUDIT.md",
+      "catalogue": [
+        "darcais-distinct-right-half-plane-zeros"
       ]
     },
     {
@@ -1507,6 +1581,19 @@
       ]
     },
     {
+      "id": "planar-subtraction-games",
+      "title": "A finite planar subtraction game with nonsemilinear outcomes",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/html/2307.12458v4",
+      "scope": "For all natural n and y, the player to move wins from (69n+55,y) exactly when the binomial coefficient n choose y+1 is odd.",
+      "difficulty": "advanced",
+      "mission": "planar-subtraction-games",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/planar-subtraction-games/PROOF.md",
+      "catalogue": [
+        "planar-subtraction-games"
+      ]
+    },
+    {
       "id": "pomerance-sarkozy-fluctuations",
       "title": "Pomerance–Sárközy arithmetic fluctuation laws",
       "status": "lean_complete",
@@ -1561,6 +1648,21 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/roos-seiringer-kernel/ROOT_REVIEW.md",
       "catalogue": [
         "roos-seiringer-kernel"
+      ]
+    },
+    {
+      "id": "rossi-permutohedron-roots",
+      "title": "The full real root distribution of the permutohedron characteristic polynomial",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/html/2611.25741v1#S6.SS5",
+      "scope": "For n≥3 the degree is n. Each real root is positive. There are n distinct real roots in total, of which n−2 lie strictly between zero and one, one equals one, and one lies strictly above one.",
+      "difficulty": "advanced",
+      "mission": "rossi-permutohedron-roots",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/rossi-permutohedron-roots/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/rossi-permutohedron-roots/AUDIT.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/rossi-permutohedron-roots/FORMALIZATION.md",
+      "catalogue": [
+        "rossi-permutohedron-roots"
       ]
     },
     {

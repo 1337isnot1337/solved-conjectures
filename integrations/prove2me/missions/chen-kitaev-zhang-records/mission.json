@@ -1,0 +1,59 @@
+{
+  "name": "The two Chen–Kitaev–Zhang separable-permutation record conjectures",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeCKZRecordDistributions.unimodal_at_two",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeCKZRecordDistributions",
+      "title": "The two Chen–Kitaev–Zhang separable-permutation record conjectures — definitions",
+      "file": "Definitions/Def_Prove2MeCKZRecordDistributions.lean",
+      "natural_language_statement": "Separable permutations avoid 2413 and 3142. A direct-sum decomposition has a proper nonempty initial block whose entries are the same initial set of values. Each record compares strictly with every entry on its indicated side. The counts include exactly the specified class and number of records.",
+      "source": "Chen, Kitaev and Zhang, Distributions of statistics on separable permutations, Conjectures 1 and 3, https://arxiv.org/html/2404.18517v1",
+      "tags": [
+        "permutation-patterns",
+        "records",
+        "unimodality"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "fbedba501ec9dfc7b9413e41072a85eb27f27a7ce3e33e211b6ed93f9e258f2c"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeCKZRecordDistributions.unimodal_at_two",
+      "title": "Four full distributions with a maximum at two",
+      "file": "missions/chen-kitaev-zhang-records/goal.lean",
+      "natural_language_statement": "At every length at least three, each of four separable-permutation record distributions increases weakly up to two records and decreases weakly after that. [Original source](https://arxiv.org/html/2404.18517v1) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/chen-kitaev-zhang-records/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/chen-kitaev-zhang-records/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/CKZBridge.lean)",
+      "source": "Chen, Kitaev and Zhang, Distributions of statistics on separable permutations, Conjectures 1 and 3, https://arxiv.org/html/2404.18517v1",
+      "tags": [
+        "permutation-patterns",
+        "records",
+        "unimodality"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "6c46bb89ea1f588bf18ff268624610384dde98877af51ddaf3daa2f10671567c"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeCKZRecordDistributions.four_component_distributions",
+      "title": "Four restrictions decreasing from one record",
+      "file": "missions/chen-kitaev-zhang-records/four-component-distributions.lean",
+      "natural_language_statement": "At every positive length and every record count j≥1, the right-maximum and left-minimum counts on reducible permutations, and the left-maximum and right-minimum counts on irreducible permutations, weakly decrease from j to j+1. [Original source](https://arxiv.org/html/2404.18517v1) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/chen-kitaev-zhang-records/PROOF.md) · [Proof review](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/chen-kitaev-zhang-records/AUDIT.md) · [Existing Lean work](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/CKZBridge.lean)",
+      "source": "Chen, Kitaev and Zhang, Distributions of statistics on separable permutations, Conjectures 1 and 3, https://arxiv.org/html/2404.18517v1",
+      "tags": [
+        "permutation-patterns",
+        "records",
+        "unimodality"
+      ],
+      "readback": "four-component-distributions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "8013eac7301f7ed537694bc5a2769d22257812945b22013ea7a17995d2bbd4d7"
+    }
+  ]
+}
