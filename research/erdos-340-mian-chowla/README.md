@@ -16,5 +16,6 @@ Start with $a_1=1$. Each $a_{n+1}$ is the least integer above $a_n$ for which al
 - [Late conflict partners](late-conflict-partner.md) handles the nonsquare part of one exceptional locus with a single prescribed mark. It places the obstructing partner after the mark that needs to survive.
 - [Bounded late exceptions](bounded-late-exceptions.md) extends chronological repair to arbitrary fixed seeds and to logarithmically many prescribed true marks. Only intersections of the parameter curves can leave late omissions unexplained.
 - [Exact terminal scans](sparse-exact-terminal-scan.md) gives both exponent endpoints with the same slowly growing prescribed true prefix and the unrestricted rule on a long late interval. The seed values between those two ranges are uncontrolled.
+- [Large-prefix sparse scan](large-prefix-sparse-scan.md) matches the actual first $\lfloor p/(\log p)^4\rfloor$ terms before a sparse exact terminal scan. A private-group rank estimate controls simultaneous conflicts in the random lift.
 
 The remaining regime is the unrestricted chronological scan, where corrections can involve many early marks and an unbounded set of outside candidates. The all-tail result gives no power-saving estimate on collisions among their witnesses.
