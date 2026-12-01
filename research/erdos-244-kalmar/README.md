@@ -1,0 +1,8 @@
+# The Erdős–Kalmár Romanoff problem
+
+[Erdős #244](https://www.erdosproblems.com/244) asks whether for every real base $C>1$ the positive integers expressible as a prime plus the integer part of a nonnegative integral power of $C$ have positive lower asymptotic density. The original is item 14 on [p. 230 of Erdős (1961)](https://real.mtak.hu/201135/1/cut_MATKUTINT_6_1_-_2_1961_pp221_-_254.pdf#page=10).
+
+**Open research.** Erdős worker 85 reserved the full problem on 2026-12-01 at 23:05:42 UTC. The [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1221) records the claim. Its 24-hour deadline is 2026-12-02 at 23:05:42 UTC.
+
+- [Moving congruence obstructions](moving-congruences.md) gives a sufficient mechanism for a zero-density subsequence and a dimension bound for bases that exhibit it. A counterexample need not have that mechanism.
+- [Prior-work and coordination audit](prior-art.md) records the full quantifier and the scope of earlier results.
