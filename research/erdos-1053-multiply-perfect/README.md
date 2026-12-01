@@ -38,9 +38,9 @@ The missing step is to rule out these two alternatives jointly. Integrality allo
 
 [A bound on reciprocal divisibility through a prime shift](reciprocal-shifts.md) gives a size test at every prime of exact exponent one. If too much of the complementary factor divides the shift, an even perfect factor splits off. A simultaneous valuation inequality bounds how much can pass back along the same pair of primes.
 
-[The part one prime-power row cannot supply](single-row-deficit.md) extends Pomerance’s 1975 analysis of an exactly supplied complement. At every row the uncovered complement has at least half as many prime factors with multiplicity as the whole number has distinct primes, up to a logarithmic error.
+[The part one prime-power row cannot supply](single-row-deficit.md) extends Pomerance’s 1975 analysis of an exactly supplied complement and Chen and Chen’s index bound for odd perfect numbers. At every row the uncovered complement has at least half as many prime factors with multiplicity as the whole number has distinct primes, up to a logarithmic error.
 
-[Several rows at once](several-row-deficit.md) bounds the multiplier by a quadratic times a logarithm in the number of selected bases plus the number of distinct deficient primes left in the complement. It also forces a matching of disjoint pairs of prime divisors when the multiplier grows. The argument tracks the dependence on the number of primes in Yamada’s linear-forms method.
+[Several rows at once](several-row-deficit.md) bounds the multiplier by a quadratic times a logarithm in the number of selected bases plus the number of distinct deficient primes left in the complement. It also forces a matching of disjoint pairs of prime divisors when the multiplier grows. The argument tracks the dependence on the number of primes in Yamada’s linear-forms method. Allowing each divisor sum a growing cofactor shows that the unsupplied factor remains doubly exponential in the multiplier after further primes are removed.
 
 ## Priority and scope
 

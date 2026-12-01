@@ -23,6 +23,8 @@ For Erdős's problem a consequence is that $`k=o(\log\log n)`$ whenever there is
 
 The exact case $`h=1`$ was completely classified in 1975 by Pomerance: the possibilities are the even perfect numbers and 120, 672, and 523776. His Lemma 2.1 and his separation of rows with prime-power divisor sums give the starting point here. We retain the prime factors, with multiplicity, of the uncovered complementary factor when $`h>1`$. [Pomerance, *On multiply perfect numbers with a special property*, Theorem 1.1 and Lemma 2.1](https://math.dartmouth.edu/~carlp/PDF/paper11.pdf)
 
+For odd perfect numbers, Chen and Chen already proved the corresponding count for the prime-power index. If $`I=\\sigma(v)/q^a`$, their Theorem 1.1 gives $`\Omega(I)+\omega(I)\ge N-\log_2 N`$. Indeed, writing $`d=\gcd(v,\sigma(q^a))`$ and $`A=\sigma(q^a)/d`$ gives $`I=kh/A`$, with $`A\mid k`$ since $`\gcd(A,h)=1`$. The separation of pure and mixed prime-power outputs, the lifting step and the divisor count in our proof are also present in that index literature. The estimate above extends this argument to arbitrary integral multipliers, even numbers, and the reduced deficit $`h`$. Broughan, Delbourgo and Zhou sharpened the odd-perfect bounds, distinguishing the Euler prime. [Chen and Chen, Theorem 1.1](https://doi.org/10.1017/S0004972712000032) · [Broughan, Delbourgo and Zhou, Lemmas 2, 6 and 7](https://www.kevinbroughan.nz/papers/chenchenformatted.pdf) · [Dris and Luca, Sections 1–2](https://arxiv.org/abs/1103.1437)
+
 ## Counting the prime-power rows
 
 Write $`G=\sigma(q^a)`$ and $`g=\gcd(v,G)`$. The integer $`t=G/g`$ is coprime to $`h=v/g`$. Since $`q\nmid G`$, $`v_q(\sigma(v))=a+v_q(k)`$. Removing this power from $`\sigma(v)`$ leaves

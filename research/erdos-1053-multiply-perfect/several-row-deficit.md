@@ -81,3 +81,36 @@ k\ll(1+s)^2\log(2+s)+\log(2+s+\log(2k)).
 The final term is $`O(\log(2+s)+\log\log(3k))`$. Absorbing its dependence on $`k`$ proves the theorem.
 
 No bound above restricts how many different moderately sized receiving primes a near-maximal number can use. A matching of the indicated size and substantial deficits at all small collections are necessary conditions, and do not resolve Erdős’s full question.
+
+## Allowing a cofactor that grows with the base
+
+For a set $`S`$ of $`s`$ primes write $`b_S(z)`$ for the largest divisor of $`z`$ coprime to all primes of $`S`$. Fix $`t\ge2`$ and $`1\le H\le t`$. The number of prime bases $`p\in(t,2t]`$ having some $`m\ge2`$ with $`b_S(G_m(p))\le H`$ is at most
+
+```math
+H\exp(C(s+1)^2)\big(\log(2t)\big)^{(2s+3)(s+1)}.
+```
+
+Here the same constant can be used for all $`S,H,t`$ after enlarging it. In particular, fix $`0\le\theta\lt1`$. Across all bases having $`b_S(G_m(p))\le p^\theta`$ for some $`m\ge2`$, the Euler product is at most
+
+```math
+O\!\left(\frac{(s+1)^2}{1-\theta}
+   \log\left(\frac{2+s}{1-\theta}\right)\right).
+```
+
+To prove the dyadic estimate, write $`G_m(p)=b\prod q_j^{e_j}`$ with $`b\le H`$ and group by the exact support of the part on $`S`$. This support is nonempty since $`G_m(p)>p>H`$. In the two applications of Matveev above, replace the argument $`p-1`$ by $`b(p-1)`$. Its logarithmic height is at most $`3\log(2t)`$. The individual form still equals $`-\log(1-p^{-m})`$. In the eliminated form, the largest prime base with nonzero coefficient divides none of the $`b`$ because $`b\le t`$, so its valuation still proves nonvanishing. The minor bound, the number of logarithms and the bound $`W_0`$ are unchanged after adjusting absolute constants. In counting outputs, the choice of $`b`$ costs at most $`H`$. Each $`p`$ still divides the output minus one.
+
+For the Euler product put $`D=(s+1)^2`$, $`\delta=1-\theta`$, and $`T=\exp(C_2 D\delta^{-1}\log((2+s)/\delta))`$ with an absolute $`C_2`$ sufficiently large. For $`t\ge T`$ we have $`(2t)^\theta\le t`$, and the dyadic estimate with $`H=\lfloor(2t)^\theta\rfloor`$ bounds the count by $`t^{1-\delta/2}`$. The sum of the reciprocals in all dyadic intervals beyond $`T`$ is $`O(T^{-\delta/2}/\delta)=O(1)`$. Below $`T`$ the full Euler product is $`O(\log T)`$ by Mertens. This proves the estimate uniformly also when $`\theta`$ varies.
+
+## How large the unsupplied factor remains after deleting more primes
+
+Write $`n=uv`$ as above, and choose any additional set of primes $`T`$. Put $`S=T\cup\{p:p\mid u\}`$, $`s=|S|`$, $`h=v/\gcd(v,\sigma(u))`$, and $`H=b_S(h)`$. Along every sequence of such choices with $`k\to\infty`$ and $`(s+1)^2\log(2+s)=o(k)`$, we have
+
+```math
+\log\log(3H)\ge (e^{-\gamma}-o(1))k.
+```
+
+In particular, a small collection of selected rows and a small collection of discarded receiving primes still leave a doubly exponential deficit in the multiplier. The constant is the reciprocal of the ordinary maximal-order constant for abundancy.
+
+Indeed $`b_S(\sigma(v))\mid kH`$ by the valuation identity in the preceding section. Among the bases of $`v`$, those whose actual cofactor exceeds $`\sqrt p`$ therefore satisfy $`\sum\log p\le2\log(kH)`$. Let $`Y`$ be the maximum of $`\exp(C_3(s+1)^2\log(2+s))`$ and $`\log(3kH)`$, taking $`C_3`$ as large as in the dyadic estimate for $`\theta=1/2`$. Above $`Y`$ the reciprocal sum over bases of $`u`$ is at most $`s/Y`$, that over bases of $`v`$ with cofactor at most $`\sqrt p`$ is $`O(Y^{-1/4})`$, and that over the remaining bases is at most $`2\log(kH)/(Y\log Y)`$. Their total is $`o(1)`$ since $`k\to\infty`$, $`Y\to\infty`$, and $`s=O(\sqrt{\log Y})`$. Mertens' product below $`Y`$ gives $`k\le(e^\gamma+o(1))\log Y`$. The first option for $`\log Y`$ is $`o(k)`$ by hypothesis, proving $`\log\log(3kH)\ge(e^{-\gamma}-o(1))k`$. Removing $`k`$ from the inner logarithm changes this lower bound by $`o(1)`$.
+
+For a near-maximal sequence with $`X=\log n`$ and $`k\ge c\log X`$, the same result gives $`\log(3H)\ge X^{c e^{-\gamma}-o(1)}`$ whenever $`(s+1)^2\log(2+s)=o(k)`$. It still allows the unsupplied factors to be distributed among the other primes in the factorization.
