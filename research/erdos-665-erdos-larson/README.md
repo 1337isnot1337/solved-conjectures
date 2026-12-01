@@ -48,6 +48,8 @@ The [modular partition test](modular-partitions.md) replaces the symmetry assump
 
 The [quantitative comparison](plane-gaps.md) bounds the optimal deficit in terms of gaps between actual plane orders. It also bounds what random deletion can guarantee without using coordinates.
 
+A [direct interpolation theorem](interpolation.md) shows that one design at a sample size controls the worst deficit in a full interval of $2t+2$ consecutive sizes to within three. It also localizes where a negative answer would force long runs of bad sizes.
+
 ## Remaining question
 
 Does the set of orders of planes admitting these bounded intersections have bounded gaps for some fixed $K$? Prime-power orders supply such sets through conics, but have arbitrarily long gaps. The embedding theorem gives a conditional negative answer if all plane orders are prime powers. The equivalence above supplies neither an unconditional gap theorem nor planes of non-prime-power order.
