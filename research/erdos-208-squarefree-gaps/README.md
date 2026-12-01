@@ -11,6 +11,7 @@ s_{i+1}-s_i\le(1+\varepsilon)\frac{\pi^2}{6}\frac{\log s_i}{\log\log s_i}.
 This is equation (21) on p. 107 of [Erdős's 1951 paper](https://users.renyi.hu/~p_erdos/1951-13.pdf#page=5) and the second question in [Erdős #208](https://www.erdosproblems.com/208). The conjecture is uniform over all gaps and would imply the first question's subpower bound. Its proof or disproof would separate the actual behaviour of extreme gaps from the first-moment prediction. The known CRT construction gives a lower coefficient of $\pi^2/12$. [Jiang, §5](https://arxiv.org/html/2609.09221v4#S5)
 
 - [Prior-art and coordination audit](prior-art.md)
+- [Narrow witness band for the upper count](upper-witness-band.md). Outside at most $X^{7/12+o(1)}$ starts, large certificates concentrate almost all their witnesses in a narrow power-scale band around $X^{1/5}$.
 - [Difference of CRT residues](crt-difference-colouring.md). A colouring obstruction to forcing an early representative by a close pair. The conjecture remains open.
 - [Narrow phase bins](narrow-phase-bins.md). Separated pairs improve the logarithmic saving in the first-occurrence bound to order $(H/\log H)^{5/7}$.
 - [Fourth moments of phase-bin coefficients](witness-product-fourth-moment.md). A planar lattice count raises the saving in the logarithm of the first-occurrence bound to order $H^{2/3}/(\log H)^{5/6}$.
