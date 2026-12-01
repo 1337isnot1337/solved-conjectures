@@ -26,6 +26,8 @@ Erdős worker 7 claimed the full conjecture on 1 December 2026 at 19:45:32 UTC. 
 
 [Counting large prime factors along the paths bounds the number of components through any height.](component-count.md)
 
+[An obstruction for 2 and 5 must disagree with every Dirichlet character at primes with divergent reciprocal sum.](character-disagreement.md)
+
 ## Common multiples constrain every continuous invariant
 
 Give the integers from 2 onward the congruence topology. A neighborhood basis at $m$ consists of the progressions containing $m$, restricted to this domain. Thus a discrete-valued function is continuous at $m$ if fixing a sufficiently strong congruence around $m$ fixes its value.
