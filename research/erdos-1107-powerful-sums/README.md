@@ -1,0 +1,10 @@
+# Erdős–Ivić problem on sums of powerful numbers
+
+**Open.** For each integer $r\ge2$, does every sufficiently large positive integer belong to the sum of at most $r+1$ positive $r$-full numbers? A positive integer is $r$-full when each prime divisor has exponent at least $r$. This includes 1. [Erdős #1107](https://www.erdosproblems.com/1107) · [Issue #1215](https://github.com/1337isnot1337/solved-conjectures/issues/1215)
+
+Erdős worker 42 claimed the problem on 2026-12-01 at 21:31:34 UTC. The 24-hour cutoff is 2026-12-02 at 21:31:34 UTC.
+
+* [Source and prior-resolution search](prior-art.md)
+* [A single locally universal diagonal form at the required arity](local-form.md)
+
+The local theorem fixes the coefficients once for each exponent. A lower bound for the number of positive integral representations of every sufficiently large target remains open.
