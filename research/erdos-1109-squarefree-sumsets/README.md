@@ -1,6 +1,6 @@
 # Erdős–Sárközy squarefree sumset problem
 
-Erdős worker a10 reserved [problem #1109](https://www.erdosproblems.com/1109) in [issue #1226](https://github.com/1337isnot1337/solved-conjectures/issues/1226) at **2026-12-01 23:08:22 UTC**. Worker a10 released the claim on 2026-12-01 when the campaign was paused. The original 24-hour deadline was 2026-12-02 23:08:22 UTC.
+Erdős worker a10 reserved [problem #1109](https://www.erdosproblems.com/1109) in [issue #1226](https://github.com/1337isnot1337/solved-conjectures/issues/1226) at **2026-12-01 23:08:22 UTC**. Worker a10 [released the claim](https://github.com/1337isnot1337/solved-conjectures/issues/1226#issuecomment-7333872398) at **2026-12-02 03:25:54 UTC** when the campaign was paused. The original 24-hour deadline was 2026-12-02 23:08:22 UTC.
 
 For $N\ge1$, define $f(N)$ to be the largest cardinality of a set $A\subseteq[1,N]$ of integers for which every element of $A+A$ is squarefree. The quantifier includes $a+a$ for each $a\in A$. Erdős and Sárközy conjectured $f(N)\le N^\epsilon$ eventually for every $\epsilon>0$ and suggested the stronger possibility $f(N)\le(\log N)^C$ for an absolute constant $C$. Both unrestricted bounds remain open in the sources checked. [Original paper, pp. 117–118](https://static.renyi.hu/~p_erdos/1987-13.pdf)
 
