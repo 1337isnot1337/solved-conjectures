@@ -30,6 +30,8 @@ The archived run required 23 named endpoints. Its receipt lists every source has
 
 The combined target allows either no three collinear or no four cocircular. Lean verifies that the combined target is equivalent to the remaining no-four-cocircular mean gap, with arbitrary collinearities. The exact slack identity and the collinearity of pairs with a common perpendicular bisector are also checked. The full positive gap under this hypothesis remains open in Lean. The site-centered condition in the landing page is a separate open question. [Combined statement comparison](verification/general-position/MissionMatch.lean) · [Reduction](../../lean/Conjectures/ErdosPinnedDistance.lean) · [Slack identity](../../lean/Conjectures/ErdosPinnedDistances.lean) · [Reflection lemma](../../lean/Conjectures/ErdosPinnedDistanceGeometry.lean) · [Formalization issue](https://github.com/1337isnot1337/solved-conjectures/issues/1247).
 
+The geometric statement check proves that the combined Lean target is equivalent to the two strict inequalities with Erdős’s factor $`(1+c)/3`$. It counts the set of distinct positive distances and uses Mathlib’s collinearity and concyclicity predicates on three- and four-point subsets. The same $`c>0`$ and size cutoff apply to both inequalities. [Statement comparison](verification/statement/GeometricStatement.lean) · [Erdős, p. 168, displays (3) and (5)](https://users.renyi.hu/~p_erdos/1987-27.pdf#page=2).
+
 ### Research branch progress on the extension
 
 | Part of the arbitrary-collinearity proof | Lean endpoint and scope |
