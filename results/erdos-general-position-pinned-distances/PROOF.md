@@ -50,8 +50,8 @@ Suppose $`K`$ is finite. Every point in $`K`$ is an atom. For each distinct $`x,
 To exclude this, choose a diameter endpoint $`p`$ and translate it to the origin. Let $`R`$ be the diameter and put $`r=R^2`$. If $`p`$ has at least three diameter neighbors, take the two farthest apart among its neighbors, with position vectors $`a,c`$. Choose another neighbor $`b`$. The bounds on the three pairwise distances imply
 
 ```math
-0<a\cdot c\le \min(a\cdot b,c\cdot b),
-\qquad \max(a\cdot b,c\cdot b)<r.
+0\lt a\cdot c\le \min(a\cdot b,c\cdot b),
+\qquad \max(a\cdot b,c\cdot b)\lt r.
 ```
 
 Define $`L=r(a\cdot b)-(a\cdot c)(c\cdot b)`$, $`M=r(c\cdot b)-(a\cdot c)(a\cdot b)`$ and $`D=r^2-(a\cdot c)^2`$. Both $`L`$ and $`M`$ are positive. Expanding in two coordinates gives $`Db=La+Mc`$. Taking the inner product with $`b`$ shows $`D<L+M`$. If $`z`$ is a diameter neighbor of $`b`$, then $`2b\cdot z=\lVert z\rVert^2`$. The diameter bounds from $`a`$ and $`c`$ give $`2a\cdot z\ge\lVert z\rVert^2`$ and $`2c\cdot z\ge\lVert z\rVert^2`$. Consequently $`D\lVert z\rVert^2\ge(L+M)\lVert z\rVert^2`$, forcing $`z=0`$. Thus $`b`$ has only $`p`$ as a diameter neighbor. [Planar diameter lemma](../../lean/Conjectures/ErdosPinnedDistanceDiameter.lean)
