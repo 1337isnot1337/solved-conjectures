@@ -2,7 +2,7 @@
 
 **Unconditional curve obstruction and conditional sharp bound.** For six fixed distinct offsets, every algebraic curve on the simultaneous-square surface contains only finitely many integral points with positive reconstructed $n$. The surface could still carry a Zariski-dense set of such points. Non-density from Bombieri–Lang for surfaces would give the sharp answer $K=5$ to Erdős #887.
 
-The simultaneous-square presentation and the use of a symmetric differential are related to [Vojta's method for Büchi's problem](https://doi.org/10.1090/conm/270/04378). The calculation below allows arbitrary distinct offsets, using the two-point-at-infinity condition in Siegel's theorem. [Xiao's proof claim](https://arxiv.org/abs/2412.16740) treats five consecutive offsets. An arbitrary fixed set of six offsets need not contain five in arithmetic progression.
+The simultaneous-square presentation and the use of a symmetric differential are related to [Vojta's method for Büchi's problem](https://doi.org/10.1090/conm/270/04378). The calculation below allows arbitrary distinct offsets, using the two-point-at-infinity condition in Siegel's theorem. [Xiao's proof claim](https://arxiv.org/abs/2412.16740) treats five consecutive offsets. An arbitrary fixed set of six offsets need not contain five in arithmetic progression. [Pasten's Theorem 3.7](https://arxiv.org/abs/1003.1969) already gives conditional finiteness of nonsquare monic quadratics with square values at any eight fixed offsets, even over number fields. Combined with the offset reduction, it gives $K\le7$ under Bombieri–Lang. Here the integrality of the roots and Siegel's theorem allow the cutoff of six offsets.
 
 ## The curve obstruction
 
