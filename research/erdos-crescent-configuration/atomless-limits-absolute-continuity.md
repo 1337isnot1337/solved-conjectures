@@ -20,7 +20,7 @@ Here X and Y are independent with law mu. The factor one half converts the order
 On the line there are no nonzero translation symmetries, and D equals one beyond the support diameter. For epsilon between zero and one, let s be the greatest nonnegative t for which D(t) is at most epsilon. This maximum exists by lower semicontinuity. As epsilon tends to zero, s tends to zero by compactness and the absence of other zeroes. The pair-mass constraint implies s is positive by atomlessness. It gives
 ```math
 \epsilon-\epsilon^2/2\ \le\ H(s),\qquad
-H(s)=\Pr(0<X-Y\le s),\qquad D(s)\le\epsilon.
+H(s)=\Pr(0\lt X-Y\le s),\qquad D(s)\le\epsilon.
 ```
 
 On the circle, the exact rotation symmetry group is closed since translations are weakly continuous. If infinite, it is the entire circle and the law is uniform. Otherwise quotient by the finite symmetry group. The original law is the uniform lift of its quotient (average any continuous test function over the finite group), so the deficit for a shift equals the quotient deficit: projection cannot increase variation distance, and lifting the common quotient submeasure gives the reverse inequality. On the quotient the law is still atomless and has no nonzero symmetry. Signed differences push forward to signed differences of independent quotient points. Thus the same displayed constraint holds on the quotient, taking s as the greatest admissible minor shift and interpreting the positive difference as the oriented arc from zero to s. Again s is positive and tends to zero. Absolute continuity of the quotient implies absolute continuity of its finite uniform lift. It suffices to work on the line or this quotient.
@@ -31,7 +31,7 @@ Write F_s(x) for the probability of the oriented interval of length s ending at 
 ```math
 \int F_s(x)\,dx=s,\quad
 \int F_s(x)\,d\mu(x)=H(s),\quad
-\operatorname{Var}(F_s)=2D(s).
+\mathop{\mathrm{Var}}(F_s)=2D(s).
 ```
 The first two identities follow by Fubini. The third follows from the distributional derivative of F_s, which is the signed measure mu minus its translate by s. The derivative norm equals the ordinary total variation for the continuous representative. On the line, testing the variation distance on half-lines gives M(s) at most D(s). On a circle of circumference L, testing on arcs gives D(s) at least the oscillation of F_s: the difference of the laws on an arc with endpoints x and y equals F_s(y) minus F_s(x). Its minimum is at most its mean s/L, and therefore M(s) is at most D(s) plus s/L.
 
@@ -41,7 +41,7 @@ Normalize F_s by M(s) and write G_s for the result. Along the s corresponding to
 ```math
 \int G_s\,dx\longrightarrow0,\qquad
 \int G_s\,d\mu\longrightarrow1,\qquad
-\limsup\operatorname{Var}(G_s)\le2.
+\limsup\mathop{\mathrm{Var}}(G_s)\le2.
 ```
 Indeed s/M(s) tends to zero; M(s) is at least H(s), hence at least epsilon minus half its square, while M(s) is at most epsilon on the line and at most epsilon plus s/L on the circle. The extra s/L is little-oh of M(s). This gives the second limit and the variation bound directly.
 
