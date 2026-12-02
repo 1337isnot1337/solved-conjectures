@@ -5,9 +5,9 @@ Use the normalized determinant $`Q_{h,k}(U,X)`$ from the [value-bound note](plac
 Put $`G=k\sum_{v=k}^{k+h-1}v`$ and define
 ```math
 \begin{aligned}
-w(j,r)&=(k+1+2(h-1-r))j-\sum_{v=k}^{k+h-1}\min(j,v),\\
-L_r&=r\quad(r<k),\qquad L_r=k+\lfloor(r-k)/2\rfloor\quad(r\ge k),\\
-A&=G-\sum_{r=0}^{h-1}\min_{j\ge L_r}w(j,r).
+w(j,r)&=(k+1+2(h-1-r))j-\sum_{v=k}^{k+h-1}\min(j,v),
+\\ L_r&=r\quad(r\lt k),\qquad L_r=k+\lfloor(r-k)/2\rfloor\quad(r\ge k),
+\\ A&=G-\sum_{r=0}^{h-1}\min_{j\ge L_r}w(j,r).
 \end{aligned}
 ```
 All minima are over integers. The coefficient of $`U^{-A}`$ in $`Q_{h,k}`$ equals, up to an overall sign, the following polynomial. All lower coefficients vanish.
@@ -56,8 +56,8 @@ For $`h\to\infty`$ with $`k/h\to c\ge0`$ finite, the exact pole cost divided by 
 ```math
 a(c)=
 \begin{cases}
-(2c^3+12c^2+6c+1)/18,&0\le c\le1,\\
-c^2+1/6,&c\ge1 .
+(2c^3+12c^2+6c+1)/18,&0\le c\le1,
+\\ c^2+1/6,&c\ge1 .
 \end{cases}
 ```
 Indeed for scaled slot $`u=r/h`$ the minimizing node $`x=j/h`$ tends to $`u`$ for $`u<c`$. If $`c\le1`$ it is $`(u+c)/2`$ on $`[c,(2+c)/3]`$ and $`2u-1`$ thereafter. The scaled cost per slot is $`(c+1-2u)x`$ before the window, and $`(1-2u)x+x^2/2+c^2/2`$ inside. Integrating over these ranges and subtracting from $`c(c+1/2)`$ gives the formula. The original decay exponent $`T/h^3`$ tends to $`t(c)=c^2+2c+5/6`$. For $`0\le c\le1`$ one has $`15a(c)-t(c)=c(5c^2+27c+9)/3`$. For $`c\ge1`$ the difference is $`(42c^2-6c+5)/3>0`$. Equality in $`a(c)/t(c)\ge1/15`$ occurs at $`c=0`$. If $`k/h\to\infty`$, the exact unique choices $`j_r=r`$ give $`A=hk^2+O(h^3+h^2)`$ and $`T=hk^2+O(kh^2+h^3)`$, so the ratio tends to one.
@@ -65,3 +65,5 @@ Indeed for scaled slot $`u=r/h`$ the minimizing node $`x=j/h`$ tends to $`u`$ fo
 The top coefficient in $`X`$ of $`Q_{h,k}`$ is a unit constant. This follows from the source's augmented determinant by taking its $`X`$ coefficient matrix $`U^{ij}`$ and evaluating the Vandermonde. Thus any scalar factor in $`\mathbb Q(U)`$ clearing all coefficients to polynomials is itself a polynomial and must have degree at least $`A`$. Even if every cyclotomic cost were removed, the criterion comparing the clearing degree with $`T`$ for this family cannot by itself cover rational bases with $`\log b/\log a>14/15`$. This is a limitation of that criterion. It does not exclude more precise arithmetic estimates after specialization or a different determinant.
 
 The [independent integer check](check_zero_place.py) uses the augmented determinant, clears its denominators and uses fraction-free elimination. It checks the predicted leading polynomial up to the same sign at six integer values for each of 72 shapes, including all boundary congruences.
+
+At the source dimensions, [a modular replay](check_source_dimensions.py) evaluates the augmented determinant at $`U=8`$. For $`(h,k)=(60,3)`$ at $`X=0,5`$ it gives pole exponent 15,953 both times. For $`(120,6)`$ at $`X=2`$ it gives 127,684. The odd parts of the augmented determinants are respectively 7, 7 and 1 modulo 8.
