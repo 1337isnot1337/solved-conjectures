@@ -109,6 +109,8 @@ The missing minority pairs detect that ordinary two-edge cut from the seven-port
 
 For each fixed Euler genus g, four-port extension reduces to a finite test. Any nonfull four-edge-connected cap of genus at most g yields one of that genus bound with at most B(g+1) vertices for an explicit universal B. Plane shores first contract to fewer than eight ordinary vertices per boundary edge while preserving their full boundary support. Repeated sections of bounded-width annuli can then be removed while preserving four-edge connectivity, the genus bound, and the four root labels. [Linear genus bound and the finite test](A-LINEAR-GENUS-BOUND-FOR-MINIMUM-FOUR-PORT-OBSTRUCTIONS.md).
 
+Every balanced four-port prescription extends on a four-edge-connected projective-plane cap. Deleting the root and, in the two-cubic case, one more vertex reduces extension to a projective-plane orientation theorem with at most one exceptional cubic vertex. Any intervening three-edge cut with two nonsingleton shores would have a fully extendible planar side of boundary five or six. [Four-port extension in the projective plane](FOUR-PORT-EXTENSION-IN-THE-PROJECTIVE-PLANE.md).
+
 For a [six-port shore supporting at most five balanced types](TENSOR-SECTIONS.md#a-six-port-support-bound-gives-a-four-port-reduction),
 closing a suitable port pair gives a four-port fragment with a
 missing type and a 4-edge-connected cap. In a vertex-minimal
