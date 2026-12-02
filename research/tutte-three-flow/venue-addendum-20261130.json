@@ -1,0 +1,422 @@
+{
+  "checked_utc": "2026-11-30T03:28:59.831091+00:00",
+  "target": "Every 4-edge-connected graph has a nowhere-zero 3-flow (Tutte three-flow conjecture), without degree/cut restrictions.",
+  "policy_delta": "New venues in main f4dc8bea / PR1185 only; prior venue refresh, LTS2 and recent arXiv checks reused and not repeated.",
+  "performed_by": "three-flow agent, independently reading shared snapshots fetched by five-flow agent during the same work cycle",
+  "overall_result": "No full resolution of the exact target identified in the bounded added-venue checks. This is not an exhaustive absence or novelty certificate.",
+  "terms": [
+    "Tutte",
+    "3-flow",
+    "three-flow",
+    "nowhere-zero",
+    "4-edge-connected",
+    "four-edge-connected"
+  ],
+  "venues": [
+    {
+      "venue": "aixiv.online",
+      "urls": [
+        "https://aixiv.online/",
+        "https://aixiv.online/api/v1/frontier?q=Tutte&format=json",
+        "https://aixiv.online/api/v1/frontier?q=five-flow&format=json"
+      ],
+      "cache_files": [
+        "aixiv-frontier-tutte.txt",
+        "aixiv-frontier-five-flow.txt"
+      ],
+      "coverage": "Opened the current homepage; independently inspected teammate-fetched current frontier JSON including every returned three-flow hit.",
+      "related_results": [
+        {
+          "aixiv_id": "2609.01905",
+          "title": "Nowhere-zero $3$-flows in graphs with forbidden edge-cuts",
+          "authors": "Jiaao Li, Xinyuan Li",
+          "date": "2026-09-08",
+          "category": "math.CO",
+          "source": "arXiv",
+          "source_url": "https://arxiv.org/abs/2609.08377",
+          "url": "https://aixiv.online/abs/2609.01905",
+          "standing": "claimed by its authors; no independent check recorded on aiXiv",
+          "withdrawn": false,
+          "lean_formalization": null,
+          "ai_role": "ai-consulted",
+          "impact": 73,
+          "result": "Tutte's 3-flow conjecture holds for 4-edge-connected graphs that admit 5-edge-cuts but no nontrivial edge-cuts of any size from 6 to 40, complementing the Lovász–Thomassen–Wu–Zhang theorem, which covers graphs with no 5-cut. The companion statement — nowhere-zero 3-flows in 4-edge-connected, essentially 41-edge-connected graphs — bears on Jaeger's weak 3-flow conjecture.",
+          "part_of": null,
+          "results": [
+            {
+              "kind": "partial",
+              "statement": "Every 4-edge-connected graph with no edge-cut of any size from 6 to 40 admits a nowhere-zero 3-flow; it suffices that there is no essential (nontrivial) edge-cut of those sizes. 5-edge-cuts are allowed.",
+              "problems": [
+                "tuttes-3-flow-conjecture"
+              ]
+            },
+            {
+              "kind": "theorem",
+              "statement": "Extension theorem: if $G$ is 4-edge-connected and essentially 41-edge-connected, $d(z_0)\\le 42$ and $G-z_0$ is 2-edge-connected, then every preorientation at $z_0$ with imbalance $\\equiv 0 \\pmod 3$ extends to a modulo 3-orientation of $G$.",
+              "problems": [
+                "tuttes-3-flow-conjecture"
+              ]
+            }
+          ],
+          "read_by_index": true
+        }
+      ],
+      "result": "Only already-reviewed Li–Li arXiv:2609.08377 partial restrictions on cuts were identified for the exact target. Flow-reconfiguration and signed-nine-flow entries do not settle universal 4-edge-connected three-flow existence.",
+      "limits": "Ranked frontier queries are not a complete archive census. Dedicated q=3-flow API and target-page requests failed locally (curl DNS failure and web tool inaccessible), so no successful dedicated query is claimed. No already-reviewed partial paper was re-audited."
+    },
+    {
+      "venue": "erdosproblemaday.com",
+      "urls": [
+        "https://erdosproblemaday.com/",
+        "https://erdosproblemaday.com/board",
+        "https://erdosproblemaday.com/progress",
+        "https://erdosproblemaday.com/submissions"
+      ],
+      "cache_files": [
+        "erdos-board.txt",
+        "erdos-progress.txt",
+        "erdos-submissions.txt"
+      ],
+      "coverage": "Opened current homepage and independently scanned all cached board/progress/submission HTML for Tutte, three-flow, 3-flow, nowhere-zero and four-edge-connected terms.",
+      "result": "No target hit found in those three snapshots.",
+      "limits": "Did not crawl all individual problem pages, comments or links. This is a bounded catalogue/attempt-log check, not proof of archive-wide absence."
+    },
+    {
+      "venue": "AnctyEnly453/tree-csf-research",
+      "url": "https://github.com/AnctyEnly453/tree-csf-research",
+      "tree_url": "https://api.github.com/repos/AnctyEnly453/tree-csf-research/git/trees/10594c6942ceac9dd95c1ae29ecf67719c67505f?recursive=1",
+      "snapshot_sha": "10594c6942ceac9dd95c1ae29ecf67719c67505f",
+      "tree_entries": 723,
+      "tree_truncated": false,
+      "path_hits": [],
+      "selected_content_files": [
+        "tree-csf-readme.txt"
+      ],
+      "selected_content_target_hits": {
+        "tree-csf-readme.txt": 0
+      },
+      "result": "No full Tutte three-flow resolution identified in this bounded path/selected-content check.",
+      "limits": "The complete current recursive file-name tree was scanned, not every source body, branch, commit, issue, or PR. Specialized unrelated theorem packages were not re-audited."
+    },
+    {
+      "venue": "Kyf-eng/diameter-six-chromatic-trees",
+      "url": "https://github.com/Kyf-eng/diameter-six-chromatic-trees",
+      "tree_url": "https://api.github.com/repos/Kyf-eng/diameter-six-chromatic-trees/git/trees/2f6dc0b04f3ce33c1e4c7e4ee3843f832499426a?recursive=1",
+      "snapshot_sha": "2f6dc0b04f3ce33c1e4c7e4ee3843f832499426a",
+      "tree_entries": 134,
+      "tree_truncated": false,
+      "path_hits": [],
+      "selected_content_files": [
+        "diameter-readme.txt"
+      ],
+      "selected_content_target_hits": {
+        "diameter-readme.txt": 0
+      },
+      "result": "No full Tutte three-flow resolution identified in this bounded path/selected-content check.",
+      "limits": "The complete current recursive file-name tree was scanned, not every source body, branch, commit, issue, or PR. Specialized unrelated theorem packages were not re-audited."
+    },
+    {
+      "venue": "NOELOO6/wild-number",
+      "url": "https://github.com/NOELOO6/wild-number",
+      "tree_url": "https://api.github.com/repos/NOELOO6/wild-number/git/trees/fa2ec9b3bf7a3ed44a3b7354635ec0641883b89d?recursive=1",
+      "snapshot_sha": "fa2ec9b3bf7a3ed44a3b7354635ec0641883b89d",
+      "tree_entries": 1039,
+      "tree_truncated": false,
+      "path_hits": [],
+      "selected_content_files": [
+        "wild-readme.txt"
+      ],
+      "selected_content_target_hits": {
+        "wild-readme.txt": 0
+      },
+      "result": "No full Tutte three-flow resolution identified in this bounded path/selected-content check.",
+      "limits": "The complete current recursive file-name tree was scanned, not every source body, branch, commit, issue, or PR. Specialized unrelated theorem packages were not re-audited."
+    },
+    {
+      "venue": "NikolSavova/erdos-838-convex-subsets",
+      "url": "https://github.com/NikolSavova/erdos-838-convex-subsets",
+      "tree_url": "https://api.github.com/repos/NikolSavova/erdos-838-convex-subsets/git/trees/52159227983814f01cddb6478234eba2b8d3af15?recursive=1",
+      "snapshot_sha": "52159227983814f01cddb6478234eba2b8d3af15",
+      "tree_entries": 37,
+      "tree_truncated": false,
+      "path_hits": [],
+      "selected_content_files": [
+        "erdos838-readme.txt"
+      ],
+      "selected_content_target_hits": {
+        "erdos838-readme.txt": 0
+      },
+      "result": "No full Tutte three-flow resolution identified in this bounded path/selected-content check.",
+      "limits": "The complete current recursive file-name tree was scanned, not every source body, branch, commit, issue, or PR. Specialized unrelated theorem packages were not re-audited."
+    },
+    {
+      "venue": "munimtechnologies/shifted-lonely-runner",
+      "url": "https://github.com/munimtechnologies/shifted-lonely-runner",
+      "tree_url": "https://api.github.com/repos/munimtechnologies/shifted-lonely-runner/git/trees/b3fea731e072011db89f9860d3ca3fb9a6855659?recursive=1",
+      "snapshot_sha": "b3fea731e072011db89f9860d3ca3fb9a6855659",
+      "tree_entries": 205,
+      "tree_truncated": false,
+      "path_hits": [],
+      "selected_content_files": [
+        "runner-readme.txt"
+      ],
+      "selected_content_target_hits": {
+        "runner-readme.txt": 0
+      },
+      "result": "No full Tutte three-flow resolution identified in this bounded path/selected-content check.",
+      "limits": "The complete current recursive file-name tree was scanned, not every source body, branch, commit, issue, or PR. Specialized unrelated theorem packages were not re-audited."
+    },
+    {
+      "venue": "rainwangphy/aftd-platform",
+      "url": "https://github.com/rainwangphy/aftd-platform",
+      "tree_url": "https://api.github.com/repos/rainwangphy/aftd-platform/git/trees/2247c32ec0976f03787412479da2fcd4aea76a4f?recursive=1",
+      "snapshot_sha": "2247c32ec0976f03787412479da2fcd4aea76a4f",
+      "tree_entries": 29198,
+      "tree_truncated": false,
+      "path_hits": [
+        "lean/AFTD/Kb/Tcs/MatroidTutteEval.lean",
+        "lean/AFTD/Kb/Tcs/NowhereZeroAffineIsConstant.lean",
+        "lean/AFTD/Kb/Tcs/StochasticMstIsTutte.lean",
+        "lean/AFTD/Kb/Tcs/StochasticMstIsTutteAux.lean",
+        "lean/AFTD/Kb/Tcs/TutteStrategySolvesStochasticMst.lean",
+        "lean/AFTD/Kb/Tcs/TutteThreeCommonNeighborsComponentSizes.lean",
+        "web/data/traces/nowhere_zero_affine_is_constant.json",
+        "web/data/traces/tutte_strategy_solves_stochastic_mst.json"
+      ],
+      "selected_content_files": [
+        "aftd-readme.txt"
+      ],
+      "selected_content_target_hits": {
+        "aftd-readme.txt": 0
+      },
+      "result": "No full Tutte three-flow resolution identified in this bounded path/selected-content check.",
+      "limits": "The complete current recursive file-name tree was scanned, not every source body, branch, commit, issue, or PR. Specialized unrelated theorem packages were not re-audited.",
+      "additional_content": [
+        "aftd-MatroidTutteEval.txt",
+        "aftd-TutteThreeCommonNeighborsComponentSizes.txt",
+        "aftd-TutteStrategySolvesStochasticMst.txt",
+        "aftd-StochasticMstIsTutteAux.txt",
+        "aftd-StochasticMstIsTutte.txt",
+        "aftd-NowhereZeroAffineIsConstant.txt"
+      ],
+      "related_hit_assessment": "Read six matching-name Lean sources: Tutte polynomial evaluation, stochastic MST strategy, matching-component arithmetic, and nowhere-zero affine-form algebra over F3. None asserts 4-edge-connected graph three-flow existence. Tutte issue search returned zero."
+    },
+    {
+      "venue": "rjwalters/lean-genius",
+      "url": "https://github.com/rjwalters/lean-genius",
+      "tree_url": "https://api.github.com/repos/rjwalters/lean-genius/git/trees/d8540c5a48f69a9f57b87c549c6e09dad63a0670?recursive=1",
+      "snapshot_sha": "d8540c5a48f69a9f57b87c549c6e09dad63a0670",
+      "tree_entries": 39647,
+      "tree_truncated": false,
+      "path_hits": [],
+      "selected_content_files": [
+        "lean-readme.txt",
+        "lean-proofs-readme.txt"
+      ],
+      "selected_content_target_hits": {
+        "lean-readme.txt": 0,
+        "lean-proofs-readme.txt": 0
+      },
+      "result": "No full Tutte three-flow resolution identified in this bounded path/selected-content check.",
+      "limits": "The complete current recursive file-name tree was scanned, not every source body, branch, commit, issue, or PR. Specialized unrelated theorem packages were not re-audited.",
+      "issue_search": {
+        "query": "repo:rjwalters/lean-genius Tutte",
+        "total_count": 26,
+        "returned": 26,
+        "cache": "lean-issues-tutte.json"
+      },
+      "additional_content": [
+        "lean-sixflow.txt",
+        "lean-flowcount.txt"
+      ],
+      "related_hit_assessment": "Read attributed cycle-double-cover port content: conditional Seymour integer-six-flow to ZMod8 and group-order flow-count invariance. These do not prove the three-flow conjecture."
+    },
+    {
+      "venue": "vatskishan03/Hadamard",
+      "url": "https://github.com/vatskishan03/Hadamard",
+      "tree_url": "https://api.github.com/repos/vatskishan03/Hadamard/git/trees/d885022144ba6bf4efa8315e14871a3736947527?recursive=1",
+      "snapshot_sha": "d885022144ba6bf4efa8315e14871a3736947527",
+      "tree_entries": 3329,
+      "tree_truncated": false,
+      "path_hits": [],
+      "selected_content_files": [
+        "hadamard-readme.txt"
+      ],
+      "selected_content_target_hits": {
+        "hadamard-readme.txt": 0
+      },
+      "result": "No full Tutte three-flow resolution identified in this bounded path/selected-content check.",
+      "limits": "The complete current recursive file-name tree was scanned, not every source body, branch, commit, issue, or PR. Specialized unrelated theorem packages were not re-audited."
+    }
+  ],
+  "shared_cache_manifest": [
+    {
+      "file": "/private/tmp/fiveflow-venue-addendum-20261130/AnctyEnly453--tree-csf-research-tree.json",
+      "sha256": "3a68fa669257d11a8f111efd38f0ae9c28553c9de52acfebd93bcf13813aa4c4",
+      "bytes": 235749
+    },
+    {
+      "file": "/private/tmp/fiveflow-venue-addendum-20261130/Kyf-eng--diameter-six-chromatic-trees-tree.json",
+      "sha256": "80dcdf5d792a50f7fb62b981b4eb4623491cd145eb63bb3c22a19d861e0588e7",
+      "bytes": 43408
+    },
+    {
+      "file": "/private/tmp/fiveflow-venue-addendum-20261130/NOELOO6--wild-number-tree.json",
+      "sha256": "e54c5e1704d5c066d22c36c988cb005e635144778d9c7cbb81f240fc243188d5",
+      "bytes": 311671
+    },
+    {
+      "file": "/private/tmp/fiveflow-venue-addendum-20261130/NikolSavova--erdos-838-convex-subsets-tree.json",
+      "sha256": "dd0d5e320d9717ad30ae5fff047d305660d2d17ce3931ef204561d70d9748cb2",
+      "bytes": 12039
+    },
+    {
+      "file": "/private/tmp/fiveflow-venue-addendum-20261130/aftd-MatroidTutteEval.txt",
+      "sha256": "51cbd791b68683d7a1a4bab29ba2a1e8d86336e6d8010f9547507b65e04a3bd3",
+      "bytes": 882
+    },
+    {
+      "file": "/private/tmp/fiveflow-venue-addendum-20261130/aftd-NowhereZeroAffineIsConstant.txt",
+      "sha256": "0cf7517b9b33fb45d64fbaa321fc2bffcbaacc8824976b95784de7a7a4369162",
+      "bytes": 1072
+    },
+    {
+      "file": "/private/tmp/fiveflow-venue-addendum-20261130/aftd-StochasticMstIsTutte.txt",
+      "sha256": "043ae6efeb86b4b2bafa5734d54fdd6d150ad13d0fc84f16ccfb1a8de10ea8b0",
+      "bytes": 690
+    },
+    {
+      "file": "/private/tmp/fiveflow-venue-addendum-20261130/aftd-StochasticMstIsTutteAux.txt",
+      "sha256": "01839784d75f2c20a54ae7b0270f06d65661403d725edae98f21c7e63d177cdc",
+      "bytes": 1190
+    },
+    {
+      "file": "/private/tmp/fiveflow-venue-addendum-20261130/aftd-TutteStrategySolvesStochasticMst.txt",
+      "sha256": "91621e85f4bf88f73700ac3c8a150266c1bbd6d83fd5de5a6ad67c4ec4b2709e",
+      "bytes": 1613
+    },
+    {
+      "file": "/private/tmp/fiveflow-venue-addendum-20261130/aftd-TutteThreeCommonNeighborsComponentSizes.txt",
+      "sha256": "44443f5c0cdb5cb85addb9f53bd2604ae5b930d857fcb4d82d113a234f58c34f",
+      "bytes": 1413
+    },
+    {
+      "file": "/private/tmp/fiveflow-venue-addendum-20261130/aftd-issues-tutte.json",
+      "sha256": "840185ac69ff01c964c2bfead7f7b8a5a7764c3814155124f82ebe285189a90f",
+      "bytes": 101
+    },
+    {
+      "file": "/private/tmp/fiveflow-venue-addendum-20261130/aftd-readme.txt",
+      "sha256": "a62bcbb28082ff6b4f2a4d4573cb02b37445981674e14047e33ab76d335bc88b",
+      "bytes": 2489
+    },
+    {
+      "file": "/private/tmp/fiveflow-venue-addendum-20261130/aixiv-frontier-five-flow.txt",
+      "sha256": "599bdc9c07313c9e2e1656f471187a7842c47f59ed76e66c6d77de0b2f225c67",
+      "bytes": 19009
+    },
+    {
+      "file": "/private/tmp/fiveflow-venue-addendum-20261130/aixiv-frontier-tutte.txt",
+      "sha256": "981e124d6d9549e24a0675bd6d54be17be4b330a17c715eff4770221c3c9ff24",
+      "bytes": 27676
+    },
+    {
+      "file": "/private/tmp/fiveflow-venue-addendum-20261130/diameter-readme.txt",
+      "sha256": "9e546cd7e7c6abd4e52dd3724cd078f0695875bafdee5e01b2860bed7581763b",
+      "bytes": 4695
+    },
+    {
+      "file": "/private/tmp/fiveflow-venue-addendum-20261130/erdos-board.txt",
+      "sha256": "be4aa959e6b4de37ac08e243bb65f0753555f8fd8d59040a1735303b52533601",
+      "bytes": 157268
+    },
+    {
+      "file": "/private/tmp/fiveflow-venue-addendum-20261130/erdos-progress.txt",
+      "sha256": "9c55bd5c95f41f37ed437d3f87cc623c54ce5dd9cb146da0ccc7fc1f493b50f6",
+      "bytes": 595289
+    },
+    {
+      "file": "/private/tmp/fiveflow-venue-addendum-20261130/erdos-submissions.txt",
+      "sha256": "2124b1fd61bd59dce735f771b95b6e68a1ba1616a52192a83ffa87284dcda74d",
+      "bytes": 55625
+    },
+    {
+      "file": "/private/tmp/fiveflow-venue-addendum-20261130/erdos838-readme.txt",
+      "sha256": "9b34013cdc1824ba4de19e95da1784f00ebf5d5d7a640dedef0a6a344607ce2b",
+      "bytes": 16591
+    },
+    {
+      "file": "/private/tmp/fiveflow-venue-addendum-20261130/hadamard-readme.txt",
+      "sha256": "53912ac2317de1975b49129c3edd2af448b2c748ef1c5ed7e5b2e7f007f49963",
+      "bytes": 31796
+    },
+    {
+      "file": "/private/tmp/fiveflow-venue-addendum-20261130/lean-flowcount.txt",
+      "sha256": "90995867a5e6a14fb3c0fc9818d56fccce0eadc5d7248cb2cd49efed64c446ec",
+      "bytes": 35691
+    },
+    {
+      "file": "/private/tmp/fiveflow-venue-addendum-20261130/lean-issues-tutte.json",
+      "sha256": "9a38f4cc8e1750d077ca9460a1e64bd0500e8508ae4e53d258766c607c4cc45d",
+      "bytes": 168085
+    },
+    {
+      "file": "/private/tmp/fiveflow-venue-addendum-20261130/lean-proofs-readme.txt",
+      "sha256": "678b934c7fdb74c484394f908245793f407b079fd3b37f6c76beebec0658272e",
+      "bytes": 4351
+    },
+    {
+      "file": "/private/tmp/fiveflow-venue-addendum-20261130/lean-readme.txt",
+      "sha256": "dac3f79e79f90ca84e68cf4e5d665bcf17d7943b13ff4dd262810f8038831362",
+      "bytes": 6183
+    },
+    {
+      "file": "/private/tmp/fiveflow-venue-addendum-20261130/lean-sixflow.txt",
+      "sha256": "dc7d4601c40d6d19725dd18ef1963ba10bb967e756f68de0a930af369656349c",
+      "bytes": 6480
+    },
+    {
+      "file": "/private/tmp/fiveflow-venue-addendum-20261130/munimtechnologies--shifted-lonely-runner-tree.json",
+      "sha256": "bf3178078e7ef264cc3e3c499d52176cf35a08d26b088edb656c26b57a86d24b",
+      "bytes": 62379
+    },
+    {
+      "file": "/private/tmp/fiveflow-venue-addendum-20261130/rainwangphy--aftd-platform-tree.json",
+      "sha256": "0aeb36aa3fbfe50c2599f7871b51d60f61022f824aab348150070e6f8279682b",
+      "bytes": 9690932
+    },
+    {
+      "file": "/private/tmp/fiveflow-venue-addendum-20261130/repo-tree-summary.json",
+      "sha256": "ac98092b673ecf8d95dfc94122f2c2c6b2baf5664391abf32d17abba07de077a",
+      "bytes": 4379
+    },
+    {
+      "file": "/private/tmp/fiveflow-venue-addendum-20261130/rjwalters--lean-genius-tree.json",
+      "sha256": "6dd0f6c7cb7036dce6a198d092793870c22a7fe56ba36f0ac6402701ef091da4",
+      "bytes": 12586022
+    },
+    {
+      "file": "/private/tmp/fiveflow-venue-addendum-20261130/runner-readme.txt",
+      "sha256": "c219da90bc5c91302d4f2f9b7b56a70bb08319053499007d55191ec8e52f645d",
+      "bytes": 17395
+    },
+    {
+      "file": "/private/tmp/fiveflow-venue-addendum-20261130/tree-csf-readme.txt",
+      "sha256": "a084f1b1584e86031a8e89da42ffe53c85d1136d2cf585fe76cf0845667d6285",
+      "bytes": 2402
+    },
+    {
+      "file": "/private/tmp/fiveflow-venue-addendum-20261130/vatskishan03--Hadamard-tree.json",
+      "sha256": "2f0f59a6351aea649506b09c87aa9b3aba2ba8aac223dd8d865c09a020bacb54",
+      "bytes": 974678
+    },
+    {
+      "file": "/private/tmp/fiveflow-venue-addendum-20261130/wild-readme.txt",
+      "sha256": "58c1c21e77f44688643c7231b5982d5a754a4702812a10b2649f1652ab5b83cb",
+      "bytes": 14858
+    }
+  ],
+  "external_writes": false,
+  "mathematical_dependency_added": false,
+  "manifest_scope": "Only the listed snapshots actually read/scanned by this agent; no full archive/gzip or in-flight download is included."
+}
