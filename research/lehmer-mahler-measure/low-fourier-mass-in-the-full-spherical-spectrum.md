@@ -95,3 +95,36 @@ For instance, if $`K\|Pe\|_2^2/\bar e^2\ge D^{1/2+\delta}`$ with fixed $`\delta>
       \le D^{1/2+o(1)}+C_B^d D s_{-1/2}^2.                            \tag{LM8}
 ```
 In particular the same large projection forces $`s_{-1/2}\ge D^{-1/4+\delta/2-o(1)}`$. HB3 also puts at least $`\tfrac12 q(v)\bar e`$ of the physical energy at $`U_*\ge (8\pi)^{-d}/v`$ for the threshold just found. This follows by its inverse first gamma moment and disjointness above one. Uniform decay of these low-frequency weights for the arithmetic packet, and estimates below the fourth-root error in LM2, remain open. [Rank and retained span FR3–FR7](frequency-rank-and-the-full-period-spectrum.md).
+
+## Lower bounds down to the covering-height scale
+
+The additive fourth-root loss in LM2 can be removed from its lower bound. There is an absolute $`C`$ such that, eventually along the family,
+```math
+ \sqrt K\,\|Pe\|_2\ge(1-e^{-d})\|M\|_2-C^d K D^{-1/4}\bar e .          \tag{LM9}
+```
+To see this, fix $`Y>1`$, write $`g_Y={\bf1}_{y>Y}g`$, and let $`M_Y`$ be its transform. The disjoint cusp variance gives $`\|Sg_Y\|_2\le\sqrt K\,\|g_Y\|_{L^2(dy/y^2)}`$. Since $`Sg_Y`$ lies in the range of $`P`$, unfolding and $`H_e\ge g`$ give
+```math
+ \|Pe\|_2\,\|Sg_Y\|_2
+ \ge \langle e,Sg_Y\rangle
+ \ge K\int g_Y^2\,\frac{dy}{y^2}-K\bar e\int g_Y\,\frac{dy}{y^2}.
+```
+Cauchy–Schwarz on a set of height measure $`1/Y`$ now gives $`\sqrt K\,\|Pe\|_2\ge\|M_Y\|_2-K\bar e/\sqrt Y`$, including the case $`g_Y=0`$.
+
+For the single log-gamma density $`p_1`$ of the reflected-deep-contribution calculation, $`e^{-v}p_1(v)`$ is bounded and integrable. Young's convolution inequality gives $`e^{-v}p_d(v)\le C^d`$ by taking one $`L^\infty`$ norm and $`d-1`$ $`L^1`$ norms. Thus $`Kg(y)\le C^d y^2\sum_{x_\rho\le X} w_\rho x_\rho`$. By Mellin Plancherel on $`0<y\le Y`$,
+```math
+ \|M-M_Y\|_2\le C^d Y^{3/2}\sum_{x_\rho\le X} w_\rho x_\rho
+              \le C_1^d d^{1/4}(YX)^{3/2}\|M\|_2 .
+```
+Indeed $`\sum w_\rho x_\rho=X^{3/2}\sum b_n (n/(QX))^{3/2}`$. For the bin containing $`\log(QX)`$ and the bin immediately below it bound the last weight by one. In the $`k`$th bin below the top, $`k\ge2`$, it is at most $`\exp[-3(k-1)\sqrt d/2]`$. Cauchy–Schwarz in the bins followed by LM2 proves the estimate, independently of the number of bins. Empty sums cause no difficulty. Now take $`Y=\eta^d/X`$ for a sufficiently small absolute $`\eta>0`$. Then $`Y>1`$ eventually and the discarded relative norm is at most $`e^{-d}`$, proving LM9.
+
+There is a direct bound on each cumulative weight. Set $`g_0=e^{1-\gamma}/(4\pi)`$, $`\sigma^2=\pi^2/6-1`$, and $`u_v=g_0^d e^{-\sigma\sqrt d}/v`$. Whenever $`u_v>1`$,
+```math
+ q(v)\le 2K/u_v+2\sqrt{K/u_v}\,\|Pe\|_2/\bar e .                     \tag{LM10}
+```
+The single shape-two log-gamma variable has mean $`\log g_0`$ and variance $`\sigma^2`$ by two derivatives of its gamma moment at zero. The one-sided Chebyshev inequality gives $`\Pr(G\ge g_0^d e^{-\sigma\sqrt d})\ge1/2`$. A row with $`x_\rho\le v`$ thus puts at least half its weight in $`U_*\ge u_v`$ by HB3. The spherical count there is an indicator of Haar mean $`m=K/u_v`$. Its centering lies in the range of $`P`$ and has norm $`\sqrt{m(1-m)}\le\sqrt m`$. Pairing this indicator with $`e`$ proves LM10. [Logarithmic derivatives of the gamma function](https://dlmf.nist.gov/5.15).
+
+For $`u_0=(\pi/4)^d/D`$, the sufficient count criterion of WM4 is $`\|Pe\|_2^2=o((K/u_0)\bar e^2)`$. Even a bounded ratio forces, simultaneously for every $`1/Q\le v\le D^{-1/2}`$,
+```math
+ q(v)\le C^d K\sqrt{Dv}\le D^{o(1)}\sqrt v .                          \tag{LM11}
+```
+Here $`u_v>1`$ uniformly for large root discriminant. Apply LM10 and $`K\le D^{-1/2+o(1)}`$. LM9 retains the joint Euclidean constraint on the bin masses at the same target. These are necessary mass bounds for the projected-moment method. An upper bound for the whole spectrum at this scale still requires control of the other heights.
