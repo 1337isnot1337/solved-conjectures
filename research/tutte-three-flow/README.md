@@ -852,4 +852,6 @@ The case of exactly two port owners on the triangle also extends. Switching one 
 
 A triangle with one root port also permits the nine outward currents, eliminating both the eight- and thirteen-edge cut alternatives. A remaining failed triangle test must have all three triangle vertices unmarked. [One marked triangle vertex](TRIANGLES-WITH-ONE-ROOT-PORT-ALWAYS-EXTEND.md).
 
+For the unmarked triangle, its eleven-edge shore accepts a single minority current at any chosen port and either global sign. These orientations always extend across the bipartite exterior under the original nine root signs. The remaining cut patterns have width sixteen or three individual width-nine shores. [Sewing the eleven-port triangle shore](SEWING-AN-ELEVEN-PORT-TRIANGLE-SHORE.md).
+
 On the Klein bottle, a one-sided dual loop, or a one-sided digon crossing edges with a common endpoint, permits a projective-plane drawing of the original graph. In a cap with only the root four-cut, a planarizing edge whose endpoint shares a face with the root after deletion can be directed either way while every root prescription extends. [Short dual curves and the cofacial extension](SHORT-DUAL-CURVES-AND-A-COFACIAL-PLANARIZING-EDGE.md).
