@@ -99,6 +99,8 @@ For any number of external ports, a network of four-port fragments each supporti
 
 A least nonfull four-port fragment with a four-edge-connected cap has no nontrivial four-cut and at most three nontrivial five-cuts, using at most fifteen edges. Every nontrivial five-edge shore away from the cap that leaves at least two ordinary vertices outside carries exactly one forbidden minority label and contains at least half the interior. If two such shores occur they are complementary halves and the four-pole supports exactly two types. If two vertices each own two ports, the four-pole supports exactly one type and its six-port remainder supports at least six of the nine possible exchanges. [Marked four- and five-port reductions](FIVE-CUTS-IN-A-LEAST-NONFULL-FOUR-POLE.md).
 
+With two repeated port owners, at least eight of the nine six-port exchanges extend and those owners have at most one common neighbor. A missing exchange with distinct ordinary owners determines a three-edge cut and a single crossing edge that blocks every all-equal extension after contraction. [Eight exchanges and their physical obstruction](EIGHT-EXCHANGES-IN-THE-SIX-PORT-REMAINDER.md).
+
 For a [six-port shore supporting at most five balanced types](TENSOR-SECTIONS.md#a-six-port-support-bound-gives-a-four-port-reduction),
 closing a suitable port pair gives a four-port fragment with a
 missing type and a 4-edge-connected cap. In a vertex-minimal
