@@ -6,6 +6,8 @@ Every feasible cubic cap on eleven labeled ports with at most eleven ordinary ve
 
 A cyclic eleven-cut has at least 109 vertices on each leafless shore and 111 on a shore with a leaf. Minimality forces each shore to extend through every feasible cap of order at most 107, or 109 when the removed shore has a leaf, subject to the exact condition on the retained leaf's two ports. [Girth bounds and compulsory cap tests](ELEVEN-PORT-SHORE-ORDERS-AND-COMPULSORY-CAPS.md).
 
+By switching on disjoint pairs and triples of marked edges, both shores admit simultaneous partial flows on the original cut. A five-parameter obstruction needs at least nine distinct ordinary-edge directions, and a four-parameter obstruction needs at least eight. The same construction tests additional changes of the currents using at most 256 vertex equations. [Marked partial flows, sharp finite covers and vertex equations](COMPATIBLE-PARTIAL-FLOWS-ON-EVERY-MARKED-CUT-BLOCK.md).
+
 For actual flows through a common pair-and-triple cap, a single integral max-flow test decides whether their ordinary integer divergences admit a gluing. Failure after rescaling gives a directed residual cut of capacity at most seven, or six for distinct exceptional positions. The two ordinary shore cuts separate a positive and a negative port in the same cap block. [Residual cut and sharp discrepancy bounds](A-SYNCHRONIZED-RESIDUAL-CUT-ON-BOTH-ELEVEN-PORT-SHORES.md).
 
 For fixed integer divergences on either shore, all terminal cut capacities are ranks of submatrices of a single finite-field matrix. At eleven ports two 33-by-33 matrices suffice to test whether the two specified sections glue. [Terminal matrix construction and rank test](TERMINAL-MATRICES-FOR-FIXED-INTEGER-FLOW-DIVERGENCES.md).
