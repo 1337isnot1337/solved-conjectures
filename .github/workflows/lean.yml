@@ -3,6 +3,10 @@ on:
   push:
   pull_request:
   workflow_dispatch:
+# Serialize the complete artifact chain, not just its final audit.
+concurrency:
+  group: accepted-lean-${{ github.ref }}
+  cancel-in-progress: false
 jobs:
   plan:
     name: Select accepted-source verification
@@ -15,28 +19,62 @@ jobs:
         with:
           fetch-depth: 0
       - name: Check accepted-source selection controls
-        run: python3 -m unittest discover -s scripts -p 'test_plan_accepted_lean.py'
+        run: |
+          python3 -m unittest discover -s scripts -p 'test_plan_accepted_lean.py'
+          python3 scripts/test_verify_lean_config.py
+          python3 scripts/test_lean_workflow.py
       - name: Check conservative diff and layout controls
         run: python3 scripts/plan_accepted_lean.py --self-test
       - id: plan
         run: python3 scripts/plan_accepted_lean.py
-  lean:
+  prebuild-0:
     needs: plan
-    concurrency:
-      group: accepted-lean-${{ github.ref }}
-      cancel-in-progress: false
     # Planner failure or missing output must never skip proof verification.
     if: ${{ !cancelled() && (needs.plan.result != 'success' || needs.plan.outputs.run != 'false') }}
+    uses: ./.github/workflows/lean-prebuild.yml
+    with:
+      shard: 0
+  prebuild-1:
+    needs: prebuild-0
+    uses: ./.github/workflows/lean-prebuild.yml
+    with:
+      shard: 1
+  prebuild-2:
+    needs: prebuild-1
+    uses: ./.github/workflows/lean-prebuild.yml
+    with:
+      shard: 2
+  prebuild-3:
+    needs: prebuild-2
+    uses: ./.github/workflows/lean-prebuild.yml
+    with:
+      shard: 3
+  lean:
+    needs: [plan, prebuild-3]
+    # Run even after a failed prebuild so the required check fails, not skips.
+    if: ${{ !cancelled() && (needs.plan.result != 'success' || needs.plan.outputs.run != 'false') }}
     runs-on: ubuntu-latest
+    timeout-minutes: 360
     env:
       LEAN_NUM_THREADS: "1"
     steps:
+      - name: Require successful prebuild chain
+        env:
+          PREBUILD_RESULT: ${{ needs.prebuild-3.result }}
+        run: test "$PREBUILD_RESULT" = success
       - uses: actions/checkout@v4
       - uses: leanprover/lean-action@v1
         with:
           lake-package-directory: lean
+          use-github-cache: false
           build: false
           test: false
           lint: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: lean-prebuild-${{ github.run_id }}-3
+          path: ${{ runner.temp }}/lean-prebuild
+      - name: Restore project build
+        run: tar -xf "$RUNNER_TEMP/lean-prebuild/build.tar" -C lean
       - name: Audit all project axioms and recheck compiled proofs
-        run: scripts/verify_lean.sh
+        run: scripts/verify_lean.sh --finalize
