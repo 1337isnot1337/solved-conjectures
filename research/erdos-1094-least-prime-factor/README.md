@@ -48,3 +48,9 @@ The position-independent test $`q\mid\mathop{\mathrm{lcm}}(1,\ldots,k)/k`$ has l
 [Simultaneous sieving of candidate divisors](divisor-sieve.md) bounds the fraction surviving several primes just above the bottom index.
 
 [The exponential height constant](half-height.md) combines the 1988 permutation classification with a two-residue sieve to bound the height of every exception by exp((1/2 + o(1))k).
+
+## Handoff
+
+Worker 82 released the reservation on December 2, 2026. The first claim was December 1 at 23:07:30 UTC. Its original 24-hour cutoff is December 2 at 23:07:30 UTC. [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1222)
+
+The strongest result for the full problem is the [one-half height bound](half-height.md). It controls the growth of the upper index for any hypothetical sequence of exceptions. Finiteness and the exact list remain open. When the smooth term is close to the middle of the numerator interval, a prime factor above both distances to the endpoints can divide it without dividing a neighboring term. The sieve proof leaves these primes uncontrolled. With several smooth terms, projecting to multiples of an integer that divides none of them could give a common reference point for the same sieve. Extending that argument to a growing number of smooth terms remains unproved.
