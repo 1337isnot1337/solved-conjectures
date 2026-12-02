@@ -49,3 +49,35 @@ Consequently a cyclic cut of minimum size ten or eleven with a least-order shore
  1000,\ 0100,\ 1100,\ 0010,\ 1010,\ 0001,\ 0101,\ 1012 .
 ```
 Each four-digit string gives its four field entries. The first seven form a growing collection of triangles. The last lies on one of their secants. The coordinate points $`1400,0104,1030,1013`$ are independent, are secant points of the first seven, and satisfy both dual conditions above. This example concerns the incidence requirements. Whether some choice of actual shore flows always admits a simultaneous nowhere-zero projection remains open.
+
+## The interior and routing conclusions at arbitrary cyclic connectivity
+
+Write $`g`$ for the girth of the minimum counterexample. The geometric argument above and the bound $`|N_H|\ge2k-1`$ extend to **every** $`p<g`$, without an upper bound on $`p`$. If $`p=g`$, a shortest cycle itself is a least-order shore.
+
+In fact a shortest cycle is chordless and its $`g`$ external neighbors are distinct. A shared neighbor would close a cycle of length at most $`2+\lfloor g/2\rfloor<g`$ using the shorter arc, since $`g\ge12`$. Its complement has boundary $`g`$ and at least $`g`$ vertices and therefore cannot be a forest. This proves $`p\le g`$ and gives the least-order conclusion at equality.
+
+For $`p<g`$ let $`h=\lfloor g/2\rfloor\ge6`$. Each cyclic shore of a minimum cut contains a cycle, so its order $`n`$ exceeds $`p`$. It is bridgeless with $`p`$ degree-two vertices as before. Put $`b=n-p>0`$. The two edge-rooted nonbacktracking trees through depth $`h-1`$ are disjoint by girth. At a stationary step the chance of branching is $`3b/(2p+3b)`$. If a continuation has $`J`$ branching decisions, then $`2^J\ge1+J`$. Summing in both directions for lengths zero through $`h-1`$ gives
+
+```math
+                n\ge 2h+\frac{3h(h-1)b}{2p+3b}.
+```
+
+If $`n\le3p-2`$, then $`2p+3b\le8p-6\le16h-6\le3h(h-1)`$, since $`p\le2h`$ and $`h\ge6`$. A strict denominator inequality gives $`n>2h+b\ge p+b=n`$. Equality throughout would require $`h=6,p=12,n=34,b=22`$. In a three-step continuation the expected number of branch points is $`3(3b)/(2p+3b)=11/5>1`$. A positive proportion of these continuations have at least two branches, making the inequality $`2^J\ge1+J`$ strict in the tree count. Thus each such shore has order greater than $`3p-2`$. This is the only large-order input needed for the two-mark deletion and the connected-interior argument. For the routing bound when both sides of an internal cut are forests, it gives $`2s=n+2(c_1+c_2)-p>2p`$. The partial-flow closures, the traversal of actual vertex triangles, and the quotient rank estimate now apply as before. At $`p=g`$ the cycle shore has a mark at every vertex.
+
+When the cyclic connectivity is strictly below the girth, suppressing the marked degree-two vertices gives a cubic graph on the unmarked vertices. Color its $`p`$ edges that contain a suppressed mark. These edges form a forest. A cycle of $`t`$ colored edges would lift to an ordinary cycle on $`2t`$ vertices in $`H`$ alternating between marked and unmarked vertices. It uses $`t`$ external ports, and at most $`t`$ further ordinary edges leave it. Its complement in $`H`$ therefore has original boundary at most $`p`$ and order at least $`n-2p>p-2`$, contrary to minimality. The uncolored edges also form a connected spanning subgraph by the connected-interior result. Thus one spanning tree may be chosen to contain all colored edges, and another to avoid all of them.
+
+## Ten directions also fail, and eleven is sharp for the incidence test
+
+At $`k=5`$ a union of ten ordinary directions has only two possibilities. If the least shore uses nine, its set belongs to one of the 105 growth histories. The extra point may be any of the 772 other projective points, but all five physical coordinate axes must already be secants of the nine on the least shore. This gives $`105\cdot772=81{,}060`$ cases. If the least shore uses all ten, its connected traversal has four rank increases, adding eight points besides its starting point. The one remaining point must enter a triple with two old points and is therefore on their secant. This dependent step may occur at any stage and may itself supply a pivot later. Generate every such history and deduplicate its final point sets. There are 11,322 distinct normalized sets.
+
+The same dual coverage and coordinate-witness tests exclude all cases of both kinds. The duals avoiding the ordinary points can be stored in 81 bits. Normalize a dual to have value one at the starting point. At a rank increase the old pivot has nonzero value, and the two new normals exclude exactly two distinct choices for the new scalar among the five possibilities. The dependent step or an external point can only decrease the count. [Complete ten-direction check](verify_ten_connected_normals.cpp).
+
+Thus **at least eleven distinct ordinary directions** are necessary on the union of the two shores of the least-shore cut for $`p=10,11`$. The incidence conditions used in this enumeration permit eleven. Start with the seven normals $`A_{xy}=(1,x,y,1,1)`$ from the projective torus seven-cover, let $`A=A_{11}`$ and $`B=A_{33}`$, and add
+
+```math
+ C=(2,1,1,1,1),\qquad D=(2,1,1,2,1),\qquad C+A,\qquad D+A .
+```
+
+All eleven points have full support and the original seven already cover every parameter vector with all five coordinates nonzero. In the central grid the two triples with $`y=1`$ or $`y=3`$ are joined by the triple at $`x=2`$. The triples $`\{A,C,C+A\}`$ and $`\{A,D,D+A\}`$ connect the remaining four points. The grid supplies coordinate secants in directions two and three. Successive differences along $`A,C,D,2B`$ supply the other three. [The seven covering normals](COMPATIBLE-PARTIAL-FLOWS-ON-EVERY-MARKED-CUT-BLOCK.md#seven-unrestricted-hyperplanes-suffice-but-each-physical-cover-needs-at-least-eight).
+
+There is a further limitation on testing a rule that is homogeneous on each used vector direction and additive on every indicated triple and secant. The grid secants force its values to equal $`c+xz_2+yz_3`$ on $`A_{xy}`$, where $`z_j`$ is the value on the $`j`$th coordinate vector. The path $`A,C,D,2B`$ gives $`2z(B)-z(A)=z_1+z_4+z_5`$. On the grid the left side is $`c`$ in characteristic five. The two added triples determine its values on $`C+A`$ and $`D+A`$. Hence every such rule on this abstract configuration is linear and its scalar values cannot all be nonzero. A physical shore need not impose all these abstract incidences. Establishing whether a choice of actual partial flows can always be changed into a nowhere-zero five-flow remains open.
