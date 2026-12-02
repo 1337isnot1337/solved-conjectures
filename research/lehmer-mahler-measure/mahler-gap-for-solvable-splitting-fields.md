@@ -25,6 +25,8 @@ Choose an ordered tuple of $`k\ge2`$ independent lines and one conjugate on each
 ```
 The height in this theorem is $`h_W`$, so the degree in the numerator after taking roots is the original degree $`n`$. [Amoroso and David, Theorem 1.6](https://iris.unito.it/retrieve/handle/2318/1944852/1212098/Lehmerndim-reprint.pdf).
 
+Amoroso and David already prove a Mahler gap when the entire splitting field has degree polynomial in the degree of the number. Their proof uses reduction of an integral representation modulo three and a norm descent up to torsion. The block argument below applies the height estimate to a smaller tuple field, which can have polynomial degree even when the full splitting field has exponentially large degree. [Amoroso and David, Corollary 1.8 and Section 6](https://doi.org/10.1515/crll.1999.058).
+
 ## The primitive action on a smallest block
 
 For $`r\ge2`$, choose a smallest block $`B`$ containing at least two lines in $`H`$. Here a block is a set whose translates either coincide with it or are disjoint. Let $`b=|B|`$. Its translates partition $`\Omega`$. The group $`P_B`$ induced on $`B`$ by its setwise stabilizer is transitive. It is primitive because any proper nonsingleton block for this stabilizer would be a smaller block for $`H`$.
@@ -79,3 +81,5 @@ Modulo two its reduction $`T^5+T^4+T^3+T^2+1`$ has no linear factor and has rema
 (T^2+3T+4)(T^3+3T^2+2T+2).
 ```
 The quadratic has nonsquare discriminant and the cubic has no root modulo five, so these factors are distinct and irreducible. The two unramified cycle types give a five-cycle and a permutation of type $`(2,3)`$ whose cube is a transposition. Conjugating that transposition by the powers of the five-cycle gives the transpositions along a connected graph on its five labels. They generate $`S_5`$.
+
+Lalande constructs Salem numbers of every even degree at least four with the full group of signed permutations on their reciprocal pairs. Thus the natural symmetric trace action occurs in arbitrarily large degrees. The construction gives no sequence with measures tending to one. [Lalande, *Corps de nombres engendrés par un nombre de Salem*](https://doi.org/10.4064/aa-88-2-191-200).
