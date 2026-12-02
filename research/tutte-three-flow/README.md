@@ -101,6 +101,8 @@ A least nonfull four-port fragment with a four-edge-connected cap has no nontriv
 
 With two repeated port owners, at least eight of the nine six-port exchanges extend and those owners have at most one common neighbor. A missing exchange with distinct ordinary owners determines a three-edge cut and a single crossing edge that blocks every all-equal extension after contraction. [Eight exchanges and their physical obstruction](EIGHT-EXCHANGES-IN-THE-SIX-PORT-REMAINDER.md).
 
+On the smaller side outside that pinned cut, exactly seventeen of the twenty-one seven-port boundary types extend. The two unpinned crossing edges end at the same ordinary vertex and the pinned edge ends elsewhere. [Exact seven-port support and two-copy proof](SEVENTEEN-TYPES-OUTSIDE-A-PINNED-FIVE-CUT.md).
+
 For a [six-port shore supporting at most five balanced types](TENSOR-SECTIONS.md#a-six-port-support-bound-gives-a-four-port-reduction),
 closing a suitable port pair gives a four-port fragment with a
 missing type and a 4-edge-connected cap. In a vertex-minimal
