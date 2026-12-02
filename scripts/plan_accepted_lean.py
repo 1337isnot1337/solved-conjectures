@@ -28,7 +28,6 @@ GATE_INPUTS = {
     "scripts/replay_lean.py", "scripts/plan_accepted_lean.py",
     "scripts/plan_lean_candidates.py", "scripts/verify_lean_candidate.py",
     "scripts/test_plan_accepted_lean.py", "scripts/test_replay_lean.py",
-    "scripts/test_verify_lean_config.py", "scripts/test_lean_workflow.py",
     "lean/lean-toolchain", "lean/lakefile.toml", "lean/lake-manifest.json",
 }
 CONFIG_PATHS = {
@@ -325,7 +324,6 @@ class SelectionTests(unittest.TestCase):
             ".github/workflows/lean.yml", ".github/workflows/lean-candidates.yml",
             "scripts/verify_lean.sh", "scripts/plan_accepted_lean.py",
             "scripts/replay_lean.py", "scripts/test_replay_lean.py",
-            "scripts/test_verify_lean_config.py", "scripts/test_lean_workflow.py",
         }:
             with self.subTest(path=path):
                 self.assertTrue(select(self.repo, [path])["run_full"])
