@@ -4,7 +4,7 @@
 
 ## Error and fix
 
-A local degree pattern is represented by one variable. In a rank category where a cloud can have two higher-numbered neighbor clouds, the same variable can contribute edges to both pairs. The old rank row stored the last contribution instead of adding both. For example, at cloud 0 with neighbors 1 and 2, the local degree vector \((1,2)\) contributes one edge on 01 and two on 02, hence three in the rank row. The old code stored two. Each pair-specific row was correct, but the lower rank inequality could eliminate legally counted realizations.
+A local degree pattern is represented by one variable. In a rank category where a cloud can have two higher-numbered neighbor clouds, the same variable can contribute edges to both pairs. The old rank row stored the last contribution instead of adding both. For example, at cloud 0 with neighbors 1 and 2, the local degree vector $`(1,2)`$ contributes one edge on 01 and two on 02, hence three in the rank row. The old code stored two. Each pair-specific row was correct, but the lower rank inequality could eliminate legally counted realizations.
 
 The corrected [generator](path-band-check.py) adds all pair contributions. It includes a regression check for the two-outgoing-pair example above. The old exact arithmetic only proved infeasibility of the erroneous inequalities, not the claimed geometric exclusion.
 
@@ -22,8 +22,8 @@ These three later certificates are unchanged: in their allowed categories each s
 
 | Verifier | Verified exact margin |
 | --- | --- |
-| [Non-progression collinear star](verify-collinear-star.py) | \(375593127021/800000\) |
-| [Triple sharing in the collinear progression](verify-collinear-triple.py) | \(294554752711/30000000\) |
-| [Axial atoms in the collinear progression](verify-collinear-axial-atoms.py) | \(27527784551491/30000000\) |
+| [Non-progression collinear star](verify-collinear-star.py) | $`375593127021/800000`$ |
+| [Triple sharing in the collinear progression](verify-collinear-triple.py) | $`294554752711/30000000`$ |
+| [Axial atoms in the collinear progression](verify-collinear-axial-atoms.py) | $`27527784551491/30000000`$ |
 
 The subsequent separated balanced matching-palette exclusion uses the analytic saturation, extreme-offset and scale-selection arguments. It does not invoke any of the withdrawn certificates. The unrestricted [Erdős #217](https://www.erdosproblems.com/217) is still open.

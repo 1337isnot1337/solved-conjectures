@@ -68,7 +68,7 @@ Suppose $a+b\ge1$. Use $E\le a+b/2+m/2$. For $a,b\le1$ put $\mu=a+b$ and $\lambd
  {2\sqrt\mu(1+\lambda)^{3/2}}.
 ```
 
-This decreases with $\mu$ on $[1,2]$, since $\mu\lambda(1-\lambda)<1+\lambda$. At $\mu=1$ it is maximized at $\lambda=\lambda_*$, as the derivative has the sign of $1-6\lambda-\lambda^2$. For $a\ge1$ and $a\ge b$, use $m\le b$ to bound the ratio by $(1+w)/(\sqrt a(2+w)^{3/2})$ with $w=b/a\le1$. This increases in $w$ and is at most $2/3^{3/2}<1/2$. For $b\ge1$ and $b\ge a$, use $m\le a$. The ratio is at most $(3a+b)/(2(2a+b)^{3/2})$, which decreases in $a$ for fixed $b$ and is at most $1/(2\sqrt b)$.
+This decreases with $\mu$ on $[1,2]$, since $\mu\lambda(1-\lambda)<1+\lambda$. At $\mu=1$ it is maximized at $`\lambda=\lambda_*`$, as the derivative has the sign of $1-6\lambda-\lambda^2$. For $a\ge1$ and $a\ge b$, use $m\le b$ to bound the ratio by $(1+w)/(\sqrt a(2+w)^{3/2})$ with $w=b/a\le1$. This increases in $w$ and is at most $2/3^{3/2}<1/2$. For $b\ge1$ and $b\ge a$, use $m\le a$. The ratio is at most $(3a+b)/(2(2a+b)^{3/2})$, which decreases in $a$ for fixed $b$ and is at most $1/(2\sqrt b)$.
 
 Suppose $a+b\le1$. Use $E\le a^2+r^2+2b(a-r)+b^2/2$. For $b\ge a/2$ the term $r^2-2br$ is nonpositive, so $E\le a^2+2ab+b^2/2$. Dividing by $(2a+b)^{3/2}$ gives $\sqrt\mu$ times the preceding expression at $\mu=1$, at most $L$. If $b<a/2$ and $a\le1/2$, the bound is convex in $r$ and hence maximized at $r=0$ or $r=a$. The first case gives the same bound $L$. The second gives $E\le2a^2+b^2/2\le((2a)^{3/2}+b^{3/2})/2$, so its ratio is at most $1/2$.
 
@@ -88,6 +88,6 @@ These cases prove $E\le L(2a+b)^{3/2}$.
 
 ## Attainment and remaining gap
 
-Take two types and partition $\mathbb F_q^\times$ into their domains, with the paired fraction tending to $\lambda_*$. Use the single coefficient $1$ on every type pair. The quotient is quadrilateral-free. Given two distinct vertices with different first coordinates, subtraction of their adjacency equations determines the first coordinate of any common neighbor, and then its second. Distinct vertices with equal first coordinate have different second coordinates and have no common neighbor. The lift is therefore valid, and its edge ratio tends to $L$ by counting the three types of edges.
+Take two types and partition $\mathbb F_q^\times$ into their domains, with the paired fraction tending to $`\lambda_*`$. Use the single coefficient $1$ on every type pair. The quotient is quadrilateral-free. Given two distinct vertices with different first coordinates, subtraction of their adjacency equations determines the first coordinate of any common neighbor, and then its second. Distinct vertices with equal first coordinate have different second coordinates and have no common neighbor. The lift is therefore valid, and its edge ratio tends to $L$ by counting the three types of edges.
 
 Any improvement from the signed-quotient route must go outside this dense affine-bilinear model. The cycle test depends on full second-coordinate fibers and a finite set of types with domains bounded below in relative size. The exact leading coefficient for the mixed-side chain and the full Erdős–Simonovits conjecture remain open.

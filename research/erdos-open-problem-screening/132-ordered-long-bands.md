@@ -14,7 +14,7 @@ Take distinct points $a_1,\ldots,a_m$ and distinct points $q_1,\ldots,q_m$ in th
       =-2A\cdot Q\ \le\ 2|A||Q|.
 
 ```
-3. If the points in each of the two lists are pairwise separated by at least $\delta$, then each individual crossed squared deficit at offset $t=|j-i|$ is at least $c\,t(t-1)\delta^2$ for an absolute $c>0$. In particular a row has only $O(1+\sqrt{r\eta}/\delta)$ distances in $[r-\eta,r)$ for $0<\eta\le r$.
+3. If the points in each of the two lists are pairwise separated by at least $\delta$, then each individual crossed squared deficit at offset $t=|j-i|$ is at least $`c\,t(t-1)\delta^2`$ for an absolute $c>0$. In particular a row has only $O(1+\sqrt{r\eta}/\delta)$ distances in $[r-\eta,r)$ for $0<\eta\le r$.
 
 To prove the lemma, use the two inequalities $|a_j-q_i|\le r$ and $|a_i-q_j|\le r$ to get $u_i\cdot A\ge |A|^2/(2r)$ and $u_j\cdot A\le-|A|^2/(2r)$, and $u_i\cdot Q\le-|Q|^2/(2r)$ and $u_j\cdot Q\ge |Q|^2/(2r)$. If $J$ rotates by $\pi/2$ counterclockwise, these signs place $A$ in the cone from $-Ju_i$ to $-Ju_j$ and $Q$ in the opposite cone from $Ju_i$ to $Ju_j$. All chords of each sequence in increasing order lie in one cone of width at most $\pi/3$, and any two chords from the opposite cones have dot product at most minus half their length product. Expanding the crossed squares proves (2).
 
