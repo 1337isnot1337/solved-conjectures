@@ -79,6 +79,8 @@ An [induced wall in a five-regular bipartite graph](BOUNDARY-CURRENTS-ON-INDUCED
 
 Allowing the exterior to vary gives a [positive theorem for nearly bipartite quintic graphs](SMALL-ODD-CYCLE-TRANSVERSALS-IN-QUINTIC-GRAPHS.md). A four-edge-connected quintic graph has a three-flow if deleting two vertices makes it bipartite. Three deleted vertices also suffice when every nontrivial four-edge cut keeps them together. Otherwise failure forces separate four-cuts around two of the three marked vertices, each with at least two balanced boundary types on its isolated-member shore.
 
+In a [globally minimum counterexample, deleting any three vertices leaves an odd cycle](FOUR-VERTICES-NEEDED-TO-HIT-ODD-CYCLES.md), even when four-edge cuts separate the three vertices. Every bipartite four- or five-port shore of a four-edge-connected quintic graph realizes every balanced boundary trace. Consequently both shores of each nontrivial four- or five-edge cut in the minimum contain odd cycles.
+
 For a [six-port shore supporting at most five balanced types](TENSOR-SECTIONS.md#a-six-port-support-bound-gives-a-four-port-reduction),
 closing a suitable port pair gives a four-port fragment with a
 missing type and a 4-edge-connected cap. In a vertex-minimal

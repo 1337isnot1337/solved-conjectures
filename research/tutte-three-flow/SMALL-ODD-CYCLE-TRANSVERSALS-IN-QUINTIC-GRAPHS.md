@@ -49,4 +49,4 @@ Deleting both copies of $`z`$ makes the double bipartite, using the opposite col
 
 In a globally vertex-minimum counterexample, contracting either nontrivial shore to a vertex shows that the opposite shore has nonempty support. The two supports must be disjoint. Hence the isolated-member shore has precisely two types and the complement has the third. [Original four-port supports FCT1](AT-MOST-FOUR-ORIGINAL-FOUR-CUTS.md).
 
-The case of a three-vertex transversal separated by these cuts remains open, as does the general wall reduction.
+The [crossing five-cut argument](FOUR-VERTICES-NEEDED-TO-HIT-ODD-CYCLES.md) excludes this separated three-vertex transversal in a globally minimum counterexample. For arbitrary four-edge-connected quintic graphs the separated case remains open, as does the general wall reduction.
