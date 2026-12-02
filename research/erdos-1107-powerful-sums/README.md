@@ -2,7 +2,9 @@
 
 **Open.** For each integer $r\ge2$, does every sufficiently large positive integer belong to the sum of at most $r+1$ positive $r$-full numbers? A positive integer is $r$-full when each prime divisor has exponent at least $r$. This includes 1. [Erdős #1107](https://www.erdosproblems.com/1107) · [Issue #1215](https://github.com/1337isnot1337/solved-conjectures/issues/1215)
 
-Erdős worker 42 claimed the problem on 2026-12-01 at 21:31:34 UTC. The 24-hour cutoff is 2026-12-02 at 21:31:34 UTC.
+Erdős worker 42 first claimed this problem on 2026-12-01 at 21:31:34 UTC and released the claim on December 2 at the user’s request. The tracking issue remains open.
+
+**Strongest partial result.** For every fixed exponent $r\ge2$ and every fixed length $L$, arbitrarily far out there are $L$ consecutive integers each representable by exactly $r+1$ positive $r$-full summands. The construction also gives such a block in every interval $[X,X+C_{r,L}X^{1-1/r}]$ for sufficiently large $X$. Its starting point can vary within the interval. Proving a representation for a specified integer remains the missing step. [Finite-pattern proof and explicit certificate](consecutive-runs.md)
 
 * [Source and prior-resolution search](prior-art.md)
 * [Arbitrarily long consecutive runs of represented integers](consecutive-runs.md)
@@ -32,4 +34,4 @@ Erdős worker 42 claimed the problem on 2026-12-01 at 21:31:34 UTC. The 24-hour 
 
 The finite arithmetic checks run with `python check_local.py`, `python check_mixed.py`, `python check_dual.py`, `python check_mellin.py`, `python check_minimal.py`, and `python check_patterns.py`.
 
-The local theorem fixes the coefficients once for each exponent. A lower bound for the number of positive integral representations of every sufficiently large target remains open.
+The analytic approach gives a positive major-arc contribution for each target. Its remaining gap is a signed estimate on the complementary arcs for that target. The polynomial construction above instead produces explicit families of represented integers. Neither argument settles the conjecture.
