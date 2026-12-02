@@ -77,6 +77,8 @@ The [remote-wall criterion](REMOTE-WALLS-IN-A-MINIMUM-OBSTRUCTION.md) locates a 
 
 An [induced wall in a five-regular bipartite graph](BOUNDARY-CURRENTS-ON-INDUCED-WALLS.md) can admit arbitrarily many independent two-edge switches in its exterior, with just one extendible boundary trace among all switch choices. Each active switch forces a zero on a separate three-edge wall link, so some realizable exterior traces require arbitrarily many boundary-current changes before they can extend. The ambient graph admits a three-flow and every nontrivial cut has size at least six.
 
+Allowing the exterior to vary gives a [positive theorem for nearly bipartite quintic graphs](SMALL-ODD-CYCLE-TRANSVERSALS-IN-QUINTIC-GRAPHS.md). A four-edge-connected quintic graph has a three-flow if deleting two vertices makes it bipartite. Three deleted vertices also suffice when every nontrivial four-edge cut keeps them together. Otherwise failure forces separate four-cuts around two of the three marked vertices, each with at least two balanced boundary types on its isolated-member shore.
+
 For a [six-port shore supporting at most five balanced types](TENSOR-SECTIONS.md#a-six-port-support-bound-gives-a-four-port-reduction),
 closing a suitable port pair gives a four-port fragment with a
 missing type and a 4-edge-connected cap. In a vertex-minimal
