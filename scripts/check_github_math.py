@@ -3,6 +3,7 @@
 
 import argparse
 from difflib import SequenceMatcher
+from email.parser import HeaderParser
 import html
 import json
 import re
@@ -30,8 +31,27 @@ def rendered_formulas(markup):
 # GitHub's secondary limit allows 900 REST points a minute, and each POST costs 5, so
 # at most 180 renders a minute. Stay below that, and wait out a limit if one is hit anyway.
 MIN_INTERVAL = 0.4
-RATE_LIMIT_WAITS = (60, 120, 180, 240, 300)
+RATE_LIMIT_WAITS = (60, 120, 240, 480)
 _last_request = [0.0]
+
+
+def rate_limit_wait(status, headers, diagnostic, fallback):
+    if status not in ('403', '429'):
+        return None
+    waits = []
+    retry_after = headers.get('Retry-After', '')
+    if retry_after.isdecimal():
+        waits.append(int(retry_after))
+    remaining = headers.get('X-RateLimit-Remaining')
+    reset = headers.get('X-RateLimit-Reset', '')
+    if remaining == '0' and reset.isdecimal():
+        # The reset is a Unix timestamp in seconds. Retry after that second.
+        waits.append(int(reset) - int(time.time()) + 1)
+    if waits:
+        return max(1, *waits)
+    if status == '429' or remaining == '0' or 'rate limit' in diagnostic.lower():
+        return fallback
+    return None
 
 
 def github_markdown(source):
@@ -41,11 +61,21 @@ def github_markdown(source):
         if delay > 0:
             time.sleep(delay)
         _last_request[0] = time.monotonic()
-        result = subprocess.run(['gh', 'api', 'markdown', '--input', '-'],
+        result = subprocess.run(['gh', 'api', '--include', 'markdown', '--input', '-'],
                                 input=payload, text=True, capture_output=True)
+        # text=True normalizes gh's mixed LF/CRLF headers. Split only once so
+        # blank lines and trailing newlines in rendered HTML are preserved.
+        header_block, separator, body = result.stdout.partition('\n\n')
+        status_line, _, header_lines = header_block.partition('\n')
         if result.returncode == 0:
-            return result.stdout
-        if wait is None or 'rate limit' not in result.stderr.lower():
+            if not separator or not status_line.startswith('HTTP/'):
+                raise RuntimeError('Missing HTTP headers from gh api --include')
+            return body
+        status = status_line.partition(' ')[2].partition(' ')[0]
+        headers = HeaderParser().parsestr(header_lines)
+        if wait is not None:
+            wait = rate_limit_wait(status, headers, result.stderr + '\n' + body, wait)
+        if wait is None:
             raise subprocess.CalledProcessError(result.returncode, result.args, result.stdout, result.stderr)
         print(f'GitHub rate limit; retrying in {wait} seconds.', file=sys.stderr, flush=True)
         time.sleep(wait)
