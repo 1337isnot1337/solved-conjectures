@@ -1603,3 +1603,34 @@ property, the finite spine-record counts, the critical offspring and
 spine weights, the exact Schröder enumeration, and the conditional transfer from hit records to the
 finite-instance probabilities.
 [Lean scope and receipt](../results/separable-derangements-limit/FORMALIZATION.md).
+
+## Bardakov–Kozlovskaya’s even-order multivalued-group conjecture
+
+External contribution by Atharvsinh Jadav (`@Atharvsinh-codez`, with Gemini 4 Neon Extra High; no Lean formalization registered in this repository, `⬜`). Requires Python 3 with `mpmath`, `sympy`, `numpy`, and `scipy`. All verification checks use explicit nonzero-exit guards (no `assert` statements or `AssertionError` control flow) and remain active under `python3 -O`. See [PROOF.md](../results/bardakov-kozlovskaya-even-coefficients/PROOF.md), [REGIME2_DERIVATIONS.md](../results/bardakov-kozlovskaya-even-coefficients/REGIME2_DERIVATIONS.md), and [AUDIT.md](../results/bardakov-kozlovskaya-even-coefficients/AUDIT.md).
+
+Fast load-bearing smoke suite (boundary theorems 3.1–3.5, 80-digit Theorem 4.2 identity check, 50-digit outward-rounded Regime 1 at both $`\kappa_0 = 3.0`$ and $`\kappa_0 = 2.5`$, and 50-digit Regime 2 sub-regimes 2A and 2C; ~20 seconds):
+
+```sh
+cd results/bardakov-kozlovskaya-even-coefficients
+python3 -O algebra/probe_depressed_cubic.py
+python3 -O algebra/verify_c1_and_probe_c2.py
+python3 -O algebra/verify_exact_identities_mp.py
+python3 -O algebra/verify_regime1_complete.py
+python3 -O analyst/certify_R2_1_and_2A_iv.py
+python3 -O analyst/certify_R2_3_iv.py
+```
+
+Full certification (exact integer base $`n = 2..60`$ via `engine.py`, $`n = 62..84`$ via `stress_to_84.py`, $`n = 86..130`$ via `fast_certify_140.py`, plus all remaining 50-digit `mpmath.iv` Regime 2 master certifiers G2, G1, G3-ABC, and G3-D):
+
+```sh
+cd results/bardakov-kozlovskaya-even-coefficients
+python3 -O verify/engine.py
+python3 -O verify/stress_to_84.py
+python3 -O verify/fast_certify_140.py
+python3 -O algebra/certify_G2_D0.py
+python3 -O algebra/certify_G1_minor.py
+python3 -O analyst/certify_G3_ABC_full_iv.py
+python3 -O analyst/certify_G3_D_full_iv.py --part all --workers 4
+```
+
+Optional empirical diagnostic (non-load-bearing, outside the proof chain): `python3 -O analyst/verify_G3_empirical_corners.py`.
