@@ -4,6 +4,28 @@ set -euo pipefail
 export LEAN_NUM_THREADS=1
 cd "$(dirname "${BASH_SOURCE[0]}")/../lean"
 modules=(
+  Conjectures.ErdosPinnedDistances
+  Conjectures.ErdosPinnedDistanceQuadruples
+  Conjectures.ErdosPinnedDistanceConcentration
+  Conjectures.ErdosPinnedDistanceWeakCounts
+  Conjectures.ErdosPinnedDistanceDisks
+  Conjectures.ErdosPinnedDistanceWeakNormalize
+  Conjectures.ErdosPinnedDistanceWeakEmpirical
+  Conjectures.ErdosPinnedDistanceWeakLaws
+  Conjectures.ErdosPinnedDistanceDiameter
+  Conjectures.ErdosPinnedDistanceGeometry
+  Conjectures.ErdosPinnedDistanceLimit
+  Conjectures.ErdosPinnedDistanceWeakCompact
+  Conjectures.ErdosPinnedDistanceCritical
+  Conjectures.ErdosPinnedDistanceParaboloid
+  Conjectures.ErdosPinnedDistanceSupport
+  Conjectures.ErdosPinnedDistanceLiftSpan
+  Conjectures.ErdosPinnedDistanceMoments
+  Conjectures.ErdosPinnedDistanceCovariance
+  Conjectures.ErdosPinnedDistanceRigidity
+  Conjectures.ErdosPinnedDistanceWeakConclusion
+  Conjectures.ErdosPinnedDistanceSequence
+  Conjectures.ErdosPinnedDistance
   Conjectures.ByrneTaitOddSidon
   Conjectures.PomeranceSarkozyGrowingCutoffs
   Conjectures.PomeranceSarkozySourceSample
@@ -307,8 +329,6 @@ modules=(
   Conjectures.ErdosGyarfasSpectrumBound
   Conjectures.ErdosGyarfasSpectrumComparison
   Conjectures.ErdosGyarfasSpectrumExtremal
-  Conjectures.ErdosPinnedDistances
-  Conjectures.ErdosPinnedDistanceQuadruples
   Conjectures.ErdosGyarfasSpectrumIncidence
   Conjectures.ErdosGyarfasSpectrumPlane
   Conjectures.ErdosGyarfasSpectrumRealDegrees

@@ -1,5 +1,9 @@
 # History
 
+## 2 December 2026 — Erdős’s one-third pinned-distance conjecture in general position
+
+Lean proves the strict average and single-pin gaps with common absolute constants for every sufficiently large set with no three collinear. The arbitrary-collinearity extension has a reviewed written proof and a partial Lean formalization. [Theorem and verification](results/erdos-general-position-pinned-distances/FORMALIZATION.md).
+
 ## 2026-11-27 UTC — Erdős one-third pinned distances with arbitrary collinearities
 
 The existing entry now includes the independent no-four-cocircular theorem alongside its no-three-collinear companion. Both have written proofs and finite checks. The rank and verification status on this branch are preserved. [Published proof](https://github.com/1337isnot1337/solved-conjectures/blob/f60dd0636c0a83fab066a925ebab1c1e888b77a2/results/erdos-general-position-pinned-distances/ARBITRARY-COLLINEARITIES.md) · [Publication PR #968](https://github.com/1337isnot1337/solved-conjectures/pull/968)

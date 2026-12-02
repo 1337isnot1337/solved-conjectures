@@ -1,5 +1,9 @@
 # Verification
 
+## Erdős’s one-third pinned-distance conjecture
+
+The strict Lean build and kernel replay establish the average and single-pin inequalities under no three collinear. The proof correspondence gives the reproduction command and source hashes. [Proof correspondence](../results/erdos-general-position-pinned-distances/FORMALIZATION.md).
+
 ## Replaying the catalogue’s finite checks
 
 Run each linked Python file from the repository root. These checkers use the standard library. The [Lean status table](lean-status.md) gives the exact scope and verification receipt for each formalized result.

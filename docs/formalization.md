@@ -2,7 +2,7 @@
 
 ## Erdős’s one-third pinned-distance conjecture
 
-The finite stability estimates for both geometric hypotheses and the ordered quadruple counts pass kernel replay. The uniform positive gap remains open in Lean. [Proof correspondence](../results/erdos-general-position-pinned-distances/FORMALIZATION.md).
+Lean proves the strict average and single-pin gaps with common absolute constants for every sufficiently large set with no three collinear. The arbitrary-collinearity extension has a reviewed written proof and a partial Lean formalization. [Proof correspondence](../results/erdos-general-position-pinned-distances/FORMALIZATION.md).
 
 ## Chen–Khare–Sahi’s Jack semiring conjecture
 
