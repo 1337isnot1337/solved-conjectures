@@ -107,6 +107,8 @@ Deleting the common neighbor and the two double port owners leaves seven ports w
 
 The missing minority pairs detect that ordinary two-edge cut from the seven-port support alone: it is present exactly when four missing pairs form a star and the two remaining labels form a missing pair. When the cut is absent, at least ten of twelve pairs from the old double owners to the common neighbor's three labels extend, and at least twelve of twenty-one types extend overall. The two forbidden subgraphs exhaust all four-port tests using at most two added ordinary vertices. [Rewiring tests and the twelve-type bound](THE-SEVEN-PORT-TENSOR-DETECTS-THE-ORDINARY-TWO-CUT.md).
 
+For each fixed Euler genus g, four-port extension reduces to a finite test. Any nonfull four-edge-connected cap of genus at most g yields one of that genus bound with at most B(g+1) vertices for an explicit universal B. Plane shores first contract to fewer than eight ordinary vertices per boundary edge while preserving their full boundary support. Repeated sections of bounded-width annuli can then be removed while preserving four-edge connectivity, the genus bound, and the four root labels. [Linear genus bound and the finite test](A-LINEAR-GENUS-BOUND-FOR-MINIMUM-FOUR-PORT-OBSTRUCTIONS.md).
+
 For a [six-port shore supporting at most five balanced types](TENSOR-SECTIONS.md#a-six-port-support-bound-gives-a-four-port-reduction),
 closing a suitable port pair gives a four-port fragment with a
 missing type and a 4-edge-connected cap. In a vertex-minimal
