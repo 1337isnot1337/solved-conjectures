@@ -44,7 +44,7 @@ Use the positive vertex weight
 \pi(S)=\prod_i\binom{n_i}{s_i}^{-1}.
 ```
 
-The adjoint of $B$ in this weighted inner product has downward transition weights $q_i/s_i$ on the reversed retained edges. Indeed, for an upward edge in class $i$, the ratio of its tail's weight to its head's weight is $(n_i-s_i)/(s_i+1)$. At any state each class contributes at most $q_i$ to each direction of the symmetric row sum. If it is not mixed, it contributes in only one direction. Thus $B+B^*$ has weighted row sums at most $1+\xi$. By the quadratic form inequality for a weighted symmetric nonnegative matrix, $`\langle v,Bv\rangle_\pi\le\beta\|v\|_\pi^2`$ for real $v$.
+The adjoint of $B$ in this weighted inner product has downward transition weights $q_i/s_i$ on the reversed retained edges. Indeed, for an upward edge in class $i$, the ratio of its tail's weight to its head's weight is $(n_i-s_i)/(s_i+1)$. At any state each class contributes at most $q_i$ to each direction of the symmetric row sum. If it is not mixed, it contributes in only one direction. Thus $`B+B^*`$ has weighted row sums at most $1+\xi$. By the quadratic form inequality for a weighted symmetric nonnegative matrix, $`\langle v,Bv\rangle_\pi\le\beta\|v\|_\pi^2`$ for real $v$.
 
 As in the [block-count calculation](antipodal-chain-counts.md#block-count-rules-have-chain-rate-one-half), the inverse of $\theta I-B$ for $\theta>\beta$ has norm at most $1/(\theta-\beta)$, by Cauchy–Schwarz applied to its quadratic form. The inverse expansion is a finite sum of nonnegative powers of $B$. Both endpoints have weight one, so their entry in the expansion gives $`(B^t)_{\emptyset,[t]}\le\theta^{t+1}/(\theta-\beta)`$. Take $\theta=\beta(1+1/t)$ to get the displayed bound.
 
@@ -59,7 +59,7 @@ for $r$ classes. Hence partitions with $r=o(t)$ and $\xi=o(1)$ give exponential 
 
 ## A bound using degree along the retained paths
 
-The maximum over states in the definition of $\xi$ can be replaced by a factor accumulated on each path. Write $d(S)$ for the row sum of $B+B^*$ at $S$, using $d(S)=1$ for a zero row. Let $\mathcal P$ denote a uniform coordinate permutation, let $S_j$ be its prefix sets and let $I$ indicate that all its edges are retained. Then
+The maximum over states in the definition of $\xi$ can be replaced by a factor accumulated on each path. Write $d(S)$ for the row sum of $`B+B^*`$ at $S$, using $d(S)=1$ for a zero row. Let $\mathcal P$ denote a uniform coordinate permutation, let $S_j$ be its prefix sets and let $I$ indicate that all its edges are retained. Then
 
 ```math
 \mathbb E\left[I\prod_{j=1}^{t-1}d(S_j)^{-1}\right]
