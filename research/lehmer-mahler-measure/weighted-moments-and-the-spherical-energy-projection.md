@@ -81,3 +81,59 @@ Assume the bounded-Salem, growing-degree and growing-root-discriminant hypothese
        \frac{(s_f/2-m)_+^2}{m(1-m)}.                                  \tag{WM7}
 ```
 The unfolded first-moment estimate AH1 gives $`K\le D^{-1/2+o(1)}`$, so $`m\le D^{-3/2+o(1)}`$. The lower bound $`s_f\ge c_B^d\kappa'/(LD)`$ of EL3–EL4 is larger than $`m`$ by a factor tending to infinity, since $`L\le\log B`$ and $`1/\kappa'\le C_B^d`$. Thus WM7 bounds the normalized projected energy below by $`c_B^d (D/K)s_f^2`$. If it is at most $`M=K/u`$ for $`u\ge c_0^d/D`$ with fixed $`c_0>0`$, then $`s_f\le D^{-1/2+o(1)}`$. This consequence concerns the sufficient projected-moment criterion in WM4. [Localization and unconditional share estimates EL1–EL4](where-the-adapted-cusp-energy-lives.md#global-moments-forced-by-the-cusp). [Haar first-moment estimate AH1](haar-mass-and-fourier-cost-of-lowering-the-adapted-cusp.md#volume-and-covering).
+
+## How many cusp sectors can overlap
+
+For $`0<u\le1`$ the angular spacing of the lines gives the pointwise bounds
+```math
+ C_u(z)\le\left\lfloor\frac{\pi}{\arcsin u}\right\rfloor .
+ \qquad C_u(z)\ge n\ge2\ \Longrightarrow
+       \ u^{1/d}\le\frac{n^{1/(n-1)}}2 .                               \tag{WM8}
+```
+For $`u>1`$ the count is at most one by AH4. In particular $`C_{1/2}\le6`$ at every degree, and at most two lines can occur for $`u>(\sqrt3/2)^d`$.
+
+For each rational column $`v=(a,c)`$ and each real place $`\sigma`$, take the unoriented angle $`\theta_{v,\sigma}`$ of the nonzero vector $`((a_\sigma-c_\sigma x_\sigma)/\sqrt{y_\sigma},c_\sigma\sqrt{y_\sigma})`$. The real transformation has determinant one. The product of the vector lengths over all places is $`\sqrt D\,N\mathfrak j_v/\sqrt{U_v}`$ by AH4. Hence for distinct lines
+```math
+ \prod_\sigma|\sin(\theta_{v,\sigma}-\theta_{w,\sigma})|
+   =\frac{|N\det(v,w)|}{D\,N\mathfrak j_v\,N\mathfrak j_w}
+                    \sqrt{U_vU_w}\ \ge\ \sqrt{U_vU_w}.
+```
+Indeed $`\det(v,w)\in\mathfrak D\mathfrak j_v\mathfrak j_w`$ is nonzero, including for nonprincipal content ideals. Among lines of height at least $`u`$, angular separations modulo $`\pi`$ at any one embedding are at least $`\arcsin u`$. Packing in that circle proves the first bound. For $`n`$ such lines at one embedding, put $`z_j=e^{2i\theta_j}`$. Hadamard's inequality on the Vandermonde matrix with rows $`(1,z_j,\ldots,z_j^{n-1})`$ gives $`\prod_{i<j}|z_i-z_j|\le n^{n/2}`$. Each difference has modulus twice the corresponding sine. Multiply over all places and use the lower bound $`u`$ on every pair's sine product to prove the second inequality.
+
+## The deep half of the scalar mean square
+
+Under the bounded-Salem hypotheses of EC2 and at its actual finite levels,
+```math
+ H_e(y)\le C\,\frac{\max(1,y)}{K}\bar e,\qquad
+ \sup_{y>0} H_e(y)\le C_B^d\frac{D}{K}\bar e .
+                                                                    \tag{WM9}
+```
+For every intensity and all sufficiently large degrees along the same growing-root-discriminant sequences,
+```math
+ K\int_1^\infty |H_e(y)-\bar e|^2\frac{dy}{y^2}
+                    \le C_B^d\frac{D}{K}\bar e^2 .
+                                                                     \tag{WM10}
+```
+For either of the two EL directions, the left side is at least $`c_B^d(D/K)s_f^2\bar e^2`$. Thus the low normalized horospheres $`0<y<1`$ are the part of the full scalar integral in WM4 still requiring a bound at the scale of WM10.
+
+Dilate all archimedean heights by $`(t/y)^{1/d}`$ for $`t\le y`$. This transports normalized shape measure from one horosphere to the other. In horizontal Parseval the Fourier terms are nonnegative, with the factor $`Y^3`$ and decreasing exponential in each individual imaginary coordinate. Thus $`H_e(t)\ge(t/y)^3 H_e(y)`$. Moreover
+```math
+ K\int_{y/2}^{y}H_e(t)\frac{dt}{t^2}
+   \le\int C_{y/2}e\,d\mu\le\|C_{y/2}\|_\infty\bar e .
+```
+The left side is at least $`3K H_e(y)/(8y)`$. Use $`\arcsin u\ge u`$ in WM8 when $`y\le2`$, and disjointness when $`y>2`$. This proves the first inequality of WM9.
+
+Write $`\mathfrak n=\prod_v\mathfrak p_v^{n_v}`$ for the relative level of EC2. Its norm is at most $`1/\kappa'`$ by the local index formula for $`K_0`$. At each finite place every branch of that cover contains the principal congruence subgroup of level $`\mathfrak n`$ of the maximal lattice stabilizer. This subgroup is normal in that stabilizer and the locally conjugated $`K_0`$ contains it. In the determinant-one basis splitting the lattice as $`I e_1\oplus J e_2`$, the maximal upper translations have ideal $`\mathfrak a_c=IJ^{-1}`$. Parameters in $`\mathfrak n\mathfrak a_c`$ give principal-congruence translations since the deviation maps the lattice into $`\mathfrak n(I e_1\oplus J e_2)`$. Doubling the parameters kills the possible quadratic translation character. Thus $`2\mathfrak n\mathfrak a_c`$ is a common periodicity lattice in WM5. Trace duality gives $`|N\xi|N\mathfrak a_c\ge(2^d D N\mathfrak n)^{-1}`$ for every nonzero branch frequency. This uses fractional ideals and their norms and requires no principal cusp representative. [Actual compact, quadratic character and norm index SU1–SU2](binary-multiplier-and-centered-covariance.md#4-the-actual-adapted-binary-line-fixer).
+
+Put $`Q=2^d D N\mathfrak n`$. At normalized height $`y`$ the product of the physical imaginary parts is $`Y=y N\mathfrak a_c`$. For every Fourier term, arithmetic–geometric mean gives $`\sum_j y_j|\xi_j|\ge d(y/Q)^{1/d}`$. Halving every $`y_j`$ changes the normalized height to $`y/2^d`$ and preserves the shape probability. Splitting the Fourier exponent between that point and its uniform saving gives
+```math
+ H_e(y)\le 2^{3d}\exp\{-2\pi d(y/Q)^{1/d}\} H_e(y/2^d).
+```
+For $`y\ge2^d`$, the first estimate of WM9 at $`y/2^d`$ and $`\sup_{x\ge0}x e^{-2\pi x}=1/(2\pi e)`$ give $`H_e(y)\le C^d Q\,\bar e/K`$. That first estimate already suffices below $`2^d`$. Use $`N\mathfrak n\le1/\kappa'\le C_B^d`$ to finish WM9.
+
+Unfolding and disjointness give $`K\int_1^\infty H_e(y)\,dy/y^2\le\bar e`$. Equality height has zero Haar measure. Multiplying by the supremum in WM9 bounds the same integral of $`H_e^2`$. Subtracting the mean costs at most $`2K\bar e^2`$ in addition to twice this bound. Since $`K\le D^{-1/2+o(1)}`$, this proves WM10. Conversely, at the test height $`t=D/C_B^d`$ of WM7,
+```math
+ K\int_t^\infty |H_e(y)-\bar e|^2\frac{dy}{y^2}
+     \ge \frac{(s_f/2-m)_+^2}{m}\,\bar e^2,\qquad m=K/t .
+```
+Apply Cauchy–Schwarz on the interval with measure $`K\,dy/y^2`$, using the first identity of WM4 and the mass on the localized region. Since $`s_f/m\to\infty`$ for these directions, this proves the lower bound.
