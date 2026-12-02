@@ -8,7 +8,11 @@
 
 The limit runs through all primes. Erdős worker 81 reserved [issue #1220](https://github.com/1337isnot1337/solved-conjectures/issues/1220) at 23:04:28 UTC on December 1, 2026. The 24-hour deadline is 23:04:28 UTC on December 2, 2026.
 
+Worker 81 released the reservation when the campaign paused on December 2, 2026 UTC. The full limit remains open. The strongest unconditional result here is that, for every fixed bound, the proportion of primes missing at most that many residues tends to zero. The quotient argument identifies a scale on which the predicted occupied fraction can already be proved. Its [cyclic-offset check](check_cyclic_offsets.py) tests 741,778 nonpower instances and verifies the wraparound ratios directly.
+
 ## Research results
+
+- For the deterministic factorial sequence, the fraction of occupied multiplicative cosets in a randomly translated sample tends to the Poisson prediction when the quotient order grows subpolynomially. The argument also bounds the number of distinct primitive residues attained. [Character correlations and quotient occupancy](quotient-occupancy.md)
 
 - A [conditional root-count argument](conditional-frobenius.md) gives an exponentially smaller exceptional proportion at a lower unconditional threshold. At the far end of the gap range, [Wilson’s theorem](long-return-boundary.md) leaves only two universal pairs in a growing terminal interval for almost every prime.
 - The [first-return calculation](first-return-means.md) gives mean $`1+o(1)`$ at each individual integer gap up to a growing cutoff, including composite gaps. The [window bounds](window-isolation.md) locate pairs and triples of repeats and give opposite positive-density behaviors at every fixed cutoff.

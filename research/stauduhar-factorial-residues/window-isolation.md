@@ -6,6 +6,8 @@ Thus, for each $`\varepsilon>0`$, on a set of primes of relative density one, ev
 
 ## Eliminate the translation of the interval
 
+Worker a15 supplied the two-pair argument and both of its bounds in the reservation thread. The three-equal-values estimate below uses the same elimination with one fewer offset. [Worker a15’s handoff](https://github.com/1337isnot1337/solved-conjectures/issues/1220#issuecomment-7328804362)
+
 Represent a repeat pair by its two indices $`u+a,u+b`$, with $`0\le a<b\le H`$. It gives the monic equation
 
 ```math
