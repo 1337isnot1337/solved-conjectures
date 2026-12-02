@@ -65,3 +65,45 @@ Orthogonality of the independent slot phases deletes all cross terms between dis
 There is also an exact finite-field test for the families. Give each section its own indeterminate $`u_h`$ or $`v_j`$ and sum $`u_hv_j\det(U_h\mathop{\rm diag}(t_e)V_j^{\mathsf T})`$ over the same equal-total pairs. Different section pairs and slot sets have different tagged monomials, so the polynomial is nonzero exactly when a physical trace is shared. Independent uniform field evaluations of the tags and slots have false-zero probability at most $`(3p+2)/|\mathbb F_{5^k}|`$ whenever the polynomial is nonzero, by the polynomial root bound. The exact generic identities require no random decisions.
 
 For a smallest counterexample the two full families would give the identically zero polynomial in CM4. Showing that the graph forces a positive coefficient for at least one physical trace remains open.
+
+## A quantitative bound from physical trace probabilities
+
+Fix one pair of equal-total sections and real matrices of full row rank. Give all slots at label $`i`$ the same weight $`z_i`$, writing $`D(z)`$ for this diagonal matrix. Normalize
+```math
+ A(z)=\frac{\det(UD(z)U^{\mathsf T})}{\det(UU^{\mathsf T})},\qquad
+ B(z)=\frac{\det(VD(z)V^{\mathsf T})}{\det(VV^{\mathsf T})}.           \tag{CM5}
+```
+By Cauchy–Binet, $`A,B`$ are probability generating polynomials of the physical trace exponents $`q_i=x_i-1`$. Every feasible trace has positive probability. Draw $`X,Y`$ independently from the two resulting laws on the physical currents. Put
+```math
+ {\cal C}=\inf_{z_1,\ldots,z_p>0} A(z)B(1/z).
+```
+Then
+```math
+       (5/16)^{p-1}{\cal C}\ \le\ \Pr[X=Y]\ \le\ {\cal C}.             \tag{CM6}
+```
+Two drawings that use different slots at a label still agree when their physical currents there are equal.
+
+Both determinants in CM5 are real stable. If all $`z_i`$ have positive imaginary part, the imaginary part of $`UD(z)U^{\mathsf T}`$ is positive definite because $`U`$ has full row rank. The same holds for $`V`$. Each polynomial is homogeneous of degree $`r`$ and has degree at most three in every $`z_i`$. Thus
+```math
+       F(z)=A(z)\left(\prod_{i=1}^p z_i^3\right)B(1/z)
+```
+is a polynomial of total degree $`3p`$ and individual degrees at most six. It is real stable since all reciprocals of upper-half-plane arguments lie in the lower half-plane, where the real polynomial $`B`$ also has no zero. Its coefficient at $`z_1^3\cdots z_p^3`$ is exactly $`\Pr[X=Y]`$.
+
+Set $`z_p=1`$. Stability is preserved by this real specialization, since the polynomial is nonzero at the all-ones vector. Homogeneity shows that the coefficient of $`z_1^3\cdots z_{p-1}^3`$ in the specialized polynomial is the same collision probability. Its capacity at the vector of threes is $`{\cal C}`$. Indeed $`A(z)B(1/z)`$ is invariant under common positive dilation, so fixing $`z_p=1`$ does not change its infimum. Apply the stable-polynomial inner product bound of Gurvits and Leake with degree bounds six, target exponents three and second polynomial $`\prod_{i<p}z_i^3`$. Their binomially normalized inner product is the desired coefficient divided by $`\binom63^{p-1}`$. The second polynomial has capacity one, and the factor in their lower bound is $`(3^3 3^3/6^6)^{p-1}`$. Multiplication gives $`(\binom63/64)^{p-1}=(5/16)^{p-1}`$. The upper bound follows because all coefficients of $`F`$ are nonnegative. For $`p=1`$ the common total fixes the entire trace and both sides equal one. [Gurvits and Leake, *Counting matchings via capacity-preserving operators*, Theorem 4.4](https://doi.org/10.1017/S0963548321000122).
+
+If the physical means of $`X,Y`$ agree, Jensen's inequality applied to the exponential with coordinates $`\log z_i`$ gives $`A(z)B(1/z)\ge1`$, and equality holds at $`z=1`$. Thus the two independent section samples match with probability at least $`(5/16)^{10}`$ at eleven ports. For different means CM1 still gives
+```math
+     \delta\le \tfrac12\sum_i|\mathbb EX_i-\mathbb EY_i|,
+     \qquad \delta=\min_{x,y}\tfrac12\sum_i|x_i-y_i|.
+```
+Indeed the mean gap on any subset dominates the respective difference of section extrema in CM1. As $`\delta`$ is an integer, a total absolute mean difference strictly below two guarantees a shared trace.
+
+The factor $`5/16`$ is attained for two labels within this class of homogeneous determinant laws. Use $`U=V=[I_3\mid O]`$ with its two three-slot groups, where $`O`$ is an orthogonal three-by-three matrix with all entries nonzero. Its two-by-two minors are nonzero by the cofactor identity, so every three-slot set is a basis. This gives $`A=B=(z_1+z_2)^3/8`$. The means agree and the collision probability is $`\sum_{j=0}^3\binom3j^2/64=20/64`$. This example concerns the determinant-law estimate.
+
+The same polynomials measure the defect when the capacity vanishes. Let $`(x,y)`$ be a nearest pair, and let $`c>0`$ be the product of its two probabilities. For $`T\ge0`$,
+```math
+       c\,e^{-\delta T}
+       \ \le\ \inf_{1\le z_i\le e^T} A(z)B(1/z)
+       \ \le\ e^{-\delta T}.                                            \tag{CM7}
+```
+The nearest-pair term gives the lower bound since the sum of its negative exponent magnitudes is $`\delta`$. For the upper bound take $`z_i=e^T`$ on a maximizing $`S`$ in CM1 and $`z_i=1`$ outside. Every sample pair has $`x(S)-y(S)\le-\delta`$. Thus the decay exponent of the rescaled positive contraction is exactly the integral discrepancy. CM5–CM7 apply to each pair of fixed sections separately. A common mean obtained by mixing different sections on each shore need not arise for any individual pair.
