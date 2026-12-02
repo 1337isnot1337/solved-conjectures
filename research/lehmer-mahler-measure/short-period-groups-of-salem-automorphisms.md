@@ -94,3 +94,22 @@ print([count,Vec(pairs)]);
 ```
 
 Direct integer Smith forms of the companion matrices at every odd index from 1 through 41 also give (2). The group computation applies at all those odd indices, including any for which the polynomial is reducible.
+
+## A prescribed period for every fixed nonreciprocal Pisot seed
+
+More generally fix any nonconstant monic $`F\in\mathbb Z[x]`$ of degree $`r`$, with $`F(0)\ne0`$ and $`\gcd(F,F^*)=1`$. Put $`G_m=x^m F+\epsilon F^*`$ for $`\epsilon=\pm1`$, and let $`H_m`$ be its complete noncyclotomic part, with multiplicities. For both signs the period $`2m`$ satisfies
+```math
+ \log|\mathop{\mathrm{Res}}(H_m,x^{2m}-1)|
+   =m\log\!\big(M(F+F^*)M(F-F^*)\big)+O_F(\log(2m)).
+```
+The coefficient of $`m`$ is at least $`\log2`$. Both $`F+F^*`$ and $`F-F^*`$ are nonzero integer polynomials, and one has leading coefficient of absolute value $`1+|F(0)|\ge2`$. If $`F`$ is the minimal polynomial of a nonreciprocal Pisot number, $`H_m`$ is a single Salem minimal polynomial for all sufficiently large $`m`$. Its degree is $`n=m+O_F(1)`$, so this gives at least $`2^{n-o(n)}`$ fixed points at the specified period. The error depends on the seed.
+
+To prove the formula, for $`\tau=\pm1`$ take the product of $`|G_m(z)|`$ over $`z^m=\tau`$, omitting its zeros. This equals the product for the fixed polynomial $`A_\tau=\tau F+\epsilon F^*`$ on the same grid. For any fixed nonzero integer polynomial $`A`$ this product has logarithm $`m\log M(A)+O_A(\log(2m))`$. Factor $`A`$ over $`\mathbb C`$. The full product of one root factor with root $`\gamma`$ equals $`|\gamma^m-\tau|`$ in absolute value. Off the unit circle its logarithm is $`m\log^+|\gamma|+O_\gamma(1)`$, with the zero root contributing zero logarithm. For a non-torsion root on the unit circle, Baker's bound for $`|\gamma^{2m}-1|`$, and the upper bound of two for each of $`|\gamma^m\pm1|`$, give a logarithmic error $`O_\gamma(\log(2m))`$. A torsion root outside the grid has finitely many nonzero possible full products. At a torsion root in the grid, omitting the root itself gives $`m`$ by differentiation of $`x^m-\tau`$. The remaining omitted factors are distances between distinct fixed roots and fixed torsion points, and the leading coefficient is omitted at only boundedly many points. This proves the claimed grid estimate, including repeated roots of $`A`$. [Baker estimate, Chothi, Everest and Ward, Lemma 6.1](https://ueaeprints.uea.ac.uk/id/eprint/18601/1/sintdynsys.pdf#page=12).
+
+Write $`G_m=C_m H_m`$. The argument for (3) with degree $`r`$ gives $`\varphi(q)\le2\sqrt{rq}+r`$ for every cyclotomic order $`q`$ in $`C_m`$. The polynomial used in that argument stays nonzero over $`\mathbb Q`$ since $`F,F^*`$ are coprime, nonconstant, and have nonzero constant terms. Only finitely many orders occur. Each torsion root $`\zeta`$ of $`G_m`$ is simple for sufficiently large $`m`$ because $`F(\zeta)\ne0`$ and
+```math
+ G'_m(\zeta)=m\zeta^{m-1}F(\zeta)+O_F(1).
+```
+Consequently $`C_m`$ ranges over a finite set. Its product on the $`2m`$-grid with zeros omitted has logarithm $`O_F(\log(2m))`$, by the fixed-polynomial estimate and $`M(C_m)=1`$. At each omitted point the restored factor $`|H_m(\zeta)|=|G'_m(\zeta)/C'_m(\zeta)|`$ is comparable to $`m`$ with constants depending only on $`F`$. Subtracting the logarithmic contribution of $`C_m`$ and restoring these finitely many factors proves the formula.
+
+For the Pisot case, the same Rouché argument as in the example above gives a unique simple exterior root tending to the Pisot seed. Every remaining monic irreducible factor is cyclotomic by Kronecker, since $`G_m`$ has constant term a unit. The degrees of $`C_m`$ are bounded, so $`H_m`$ eventually has degree greater than two. Reciprocity of the remaining roots gives the Salem property.
