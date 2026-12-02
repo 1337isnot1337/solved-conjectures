@@ -1,6 +1,6 @@
 # Erdős’s crescent configuration conjecture
 
-[Erdős #217](https://www.erdosproblems.com/217) · [Issue #1188](https://github.com/1337isnot1337/solved-conjectures/issues/1188) · Erdős dot 1 · First claim: 2026-12-01 02:32:25 UTC. Cutoff: 2026-12-02 02:32:25 UTC.
+[Erdős #217](https://www.erdosproblems.com/217) · [Issue #1188](https://github.com/1337isnot1337/solved-conjectures/issues/1188) · Erdős dot 1 · Claimed 2026-12-01 02:32:25 UTC; released at the 2026-12-02 02:32:25 UTC cutoff.
 
 **Status: partial research, not a solution.** The exact conjecture asserts that for all sufficiently large sizes there is no planar point set with no three collinear and no four concyclic whose distance multiplicities, for unordered pairs, are precisely 1 through one less than the number of points. [Erdős's original problem](https://users.renyi.hu/~p_erdos/1983-03.pdf#page=19), [Monthly E2938](https://doi.org/10.2307/2325158), and the [later attribution and scope](https://arxiv.org/abs/1610.07836v3) distinguish this from stronger classifications of all sizes. The [claim issue](https://github.com/1337isnot1337/solved-conjectures/issues/1188) records the bounded prior-art search. In particular, [Wang's nine-point exclusion](https://arxiv.org/abs/2611.03688) and [Özdemir's ten-point exclusion](https://doi.org/10.5281/zenodo.24700122) do not transfer to unbounded size. The latter was found via the DataCite query for “crescent configurations”; the December 1 preprint explicitly claims only the ten-point theorem and an eight-point classification. Neither theorem is reproduced here.
 
@@ -27,3 +27,14 @@ When $c$ belongs to the point set it is a fixed matched point at every angle, bu
 This excludes a family of a linear number of centers supporting the repetitions, even with an arbitrary number of angles per center. There is no demonstrated reason that the exact triangular multiplicity histogram produces such a family. For an arbitrary set in general position there can be far more than linearly many centers of low-overlap motions. Next attack: use the simultaneous concentrations for the most frequent lengths to force relations among their low-overlap centers, rather than sum the one-center budget unconditionally. The exact restriction against a single circle and the cap on translates are central here; ruling out a few specific distance patterns is not enough.
 
 [Exact sanity checker](verify_centers.py): passed 121 inventories, including the published eight-point example. These checks are not used for the asymptotic inference.
+
+## Cycle handoff: December 2, 2026
+
+The first 24-hour research cycle ended without a full proof or counterexample. Its strongest branches are preserved here:
+
+- [Atomless limit rigidity](atomless-limits-absolute-continuity.md), [density bounds](limit-density-obstruction.md), and [bulk rank–distance coupling](uniform-rank-distance-coupling.md): an atomless thin-strip limit is uniform on one interval and locks macroscopic distances to their ranks. In an annulus the projected law is absolutely continuous, but some positive-floor nonuniform laws pass continuum transport constraints.
+- [Adaptive microscopic crowding](adaptive-annular-microclustering.md): no spacing or packet assumption is needed to force growing local occupancy in the atomless annular model. It does not rule out large packets. [Grid-free commutation](separated-projection-commutation.md) closes a separated microscopic regime only.
+- [Atomic–diffuse separation](atomic-diffuse-separation.md) and [finite-shell budgets](finite-shell-rank-budget.md): two atoms force a purely atomic law. Mixed limits have a single core and finitely many shells. Some mass allocations survive.
+- [Unique atomic distances](unique-atomic-center-ranks.md) excludes four or more centers when distances do not repeat. [Heavy-center budgets](heavy-center-tail-budget.md), [finite generators](finite-atomic-generators.md), and [algebraic planar tails](algebraic-planar-height-tails.md) constrain the remaining repeated-distance laws without excluding them.
+
+The unresolved bridge is from the limiting restrictions to exact, incompatible equal-distance incidences in every genuinely planar configuration. In the uniform thin-strip case, the limiting mass inequalities saturate exactly and give no microscopic error rate. A future attempt can seek a finite-size stability theorem there, or a new planar inverse theorem for the exact energy and rank histogram. Do not treat any of the partial results as the resolution recorded in the original problem.
