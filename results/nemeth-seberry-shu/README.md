@@ -6,6 +6,7 @@ The 1979 conjecture predicted only $O(p)$ distinct permanent values among all bi
 - [Original written disproof](../../docs/nss/original-disproof.md)
 - [Per-row quadratic refinement](../../docs/nss/quadratic-refinement.md) and [longer manuscript](../../docs/nss/manuscript.md)
 - [Lean Fourier path bound](../../lean/Conjectures/NemethSeberryShuRookPath.lean) and [weighted centered coefficient bound](../../lean/Conjectures/NemethSeberryShuWeightedCoefficient.lean) for the middle-density refinement by Cinna Davis and GPT-6.2 Astra
+- [Lean reconstruction of numbered cycle orders](../../lean/Conjectures/NemethSeberryShuCoreCycleWords.lean) for the rook count in the middle-density refinement by Cinna Davis and GPT-6.2 Astra
 - [Literature check](../../docs/nemeth-seberry-shu-status-search.md)
 - [Finite sanity-check script](../../docs/nss/sanity_check.py)
 - [Research issue #54](https://github.com/1337isnot1337/solved-conjectures/issues/54)
