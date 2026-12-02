@@ -1,5 +1,7 @@
 # Tutte’s 5-flow conjecture
 
+For any graph and any three prescribed edges, if the double covers shifting each pair admit five-flows, the cover shifting all three does too. This classifies every double cover supported on a minimum cyclic cut of size six or seven in a counterexample chosen first by order and then by cyclic connectivity. [Three-edge cover theorem and exact tensor calculation](FIVE-FLOWS-ON-THREE-EDGE-DOUBLE-COVERS.md).
+
 With nine uncut edges, a smallest counterexample must have a cyclic cut of size at most nine or a cyclic **eleven-edge** cut whose inside meets exactly four uncut edges. Six distinct eleven-edge cuts are necessary when the nine uncut edges have disjoint cross-neighbor sets and the smaller cyclic cuts are absent. Each eleven-cut is a bond whose two shores have disjoint boundary supports of at least 45 projective types each. [Uncrossing the paired Hall witnesses](UNCROSSING-THE-TWELVE-EDGE-HALL-CUTS.md).
 
 Every feasible cubic cap on eleven labeled ports with at most eleven ordinary vertices meets each of two disjoint sets of boundary types at least four times. Separate cap-extension tests on the two shores therefore permit disjoint abstract supports. [Cap support bound and partition proof](DISJOINT-SUPPORTS-PASS-EVERY-SMALL-ELEVEN-PORT-CAP.md).
