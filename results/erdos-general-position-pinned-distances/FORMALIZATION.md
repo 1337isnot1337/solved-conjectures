@@ -34,6 +34,8 @@ Lean proves the strict mean and single-pin bounds when no four sites lie on a ci
 
 The companion theorem `erdos_one_third_geometric` proves both strict inequalities with Erdős’s factor $`(1+c)/3`$. It counts the set of distinct positive distances and uses Mathlib’s collinearity and concyclicity predicates on three- and four-point subsets. The same $`c>0`$ and size cutoff apply to both inequalities. [Statement comparison](verification/statement/GeometricStatement.lean) · [Erdős, p. 168, displays (3) and (5)](https://users.renyi.hu/~p_erdos/1987-27.pdf#page=2).
 
+The independent check of this geometric statement audited all 1,800 declarations (1,404 theorems) in its 151 project modules. The stock Lean kernel replayed each module. The axiom audit allowed only `propext`, `Classical.choice`, and `Quot.sound`. [Source hashes and verification scope](verification/statement/receipt.json).
+
 ### Proof of the extension
 
 | Part of the arbitrary-collinearity proof | Lean endpoint and scope |
