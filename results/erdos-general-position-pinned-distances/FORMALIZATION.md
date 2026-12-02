@@ -28,6 +28,8 @@ The archived run required 23 named endpoints. Its receipt lists every source has
 
 ## Arbitrary collinearities
 
+The clean Lean 4.35.0 build and stock kernel replay passed for all 150 modules. The audit covered all 1,787 project declarations, including 1,393 theorems, and found only `propext`, `Classical.choice`, and `Quot.sound`. [Full receipt and source hashes](verification/complete/receipt.json) · [Audit source](verification/complete/TargetAudit.lean).
+
 The revised manuscript follows the Lean proof through the finite descent. The statement comparison derives Formal Conjectures part (ii) directly from the completed theorem. [Written proof](ARBITRARY-COLLINEARITIES.md) · [Catalogue statement in Lean](verification/complete/MissionMatch.lean).
 
 Lean proves the strict mean and single-pin bounds when no four sites lie on a circle, allowing arbitrary collinearities. The declaration `meanGap` combines this result with the no-three-collinear theorem using a common positive improvement and cutoff. The weaker condition on circles centered at a site remains open. [Proof of the no-four and combined theorems](../../lean/Conjectures/ErdosPinnedDistanceTheorem.lean) · [Formalization issue](https://github.com/1337isnot1337/solved-conjectures/issues/1247).
