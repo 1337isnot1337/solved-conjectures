@@ -26,6 +26,14 @@ modules=(
   Conjectures.ErdosPinnedDistanceWeakConclusion
   Conjectures.ErdosPinnedDistanceSequence
   Conjectures.ErdosPinnedDistance
+  Conjectures.ErdosPinnedDistanceIncidence
+  Conjectures.ErdosPinnedDistanceIncidenceCurves
+  Conjectures.ErdosPinnedDistanceIncidenceIntersections
+  Conjectures.ErdosPinnedDistanceIncidenceGrid
+  Conjectures.ErdosPinnedDistanceIncidenceBlocks
+  Conjectures.ErdosPinnedDistanceIncidenceMoment
+  Conjectures.ErdosPinnedDistanceIncidencePlane
+  Conjectures.ErdosPinnedDistanceLineDensity
   Conjectures.ByrneTaitOddSidon
   Conjectures.PomeranceSarkozyGrowingCutoffs
   Conjectures.PomeranceSarkozySourceSample
