@@ -1,0 +1,542 @@
+# A uniform gap for irreducible root trace lattices
+
+**Supporting research theorem, 2026-11-29.** An integral selfadjoint
+operator on an irreducible positive ADE root lattice, with exactly one
+eigenvalue above two and all its other eigenvalues in the closed
+interval between minus two and two, has a uniform gap above two.
+Consequently its expanding reciprocal root satisfies
+
+```math
+\tau\ge 1+2^{-84500}.
+```
+
+The constant is deliberately conservative. The conditional application
+below requires an invariant even integral ADE overlattice of the
+positive cyclic trace lattice of a compatible Lorentz root orbit.
+This is an additional arithmetic realization hypothesis. In fact,
+the cyclic trace lattice itself has all pairings even, which rules
+out its being an irreducible root lattice of rank greater than one.
+Neither universal existence of the required overlattice nor Lehmer's
+full conjecture is proved here. The operator argument does not assume
+that an integral selfadjoint operator on a root lattice has an integer
+symmetric matrix in an orthonormal basis.
+
+## The finite principal witness used here
+
+Call a real symmetric matrix *cyclotomic* if all its eigenvalues belong
+to $`[-2,2]`$. We use the following consequence of
+[McKee–Smyth, arXiv:0907.0371v1, Theorem 1 and Sections 5–6](https://arxiv.org/pdf/0907.0371v1):
+every noncyclotomic integer symmetric matrix has a noncyclotomic
+principal submatrix of order at most ten. The statement applies to all
+integer symmetric matrices, allowing nonzero diagonal entries and both
+signs. The source first handles entries of absolute value at least two;
+its infinite minimal families have orders one or two, and its finite
+list of minimal noncyclotomic matrices ends at order ten. We use this
+classification as an external theorem, not as a new enumeration.
+
+**Finite deletion lemma.** Let $`B`$ be an integer symmetric matrix
+with operator norm at most $`R`$ and at most $`s`$ eigenvalues outside
+$`[-2,2]`$, counted with multiplicity. There is a set of at most
+
+```math
+c\le 10s(1+R^2)
+```
+
+coordinates whose deletion leaves a cyclotomic principal matrix.
+
+**Proof.** Join distinct coordinates when the corresponding entry of
+$`B`$ is nonzero. Each vertex has degree at most $`R^2`$, because
+
+```math
+\sum_j B_{ij}^2=\|Be_i\|^2\le R^2
+```
+
+and every nonzero integer off-diagonal entry contributes at least one.
+Choose a noncyclotomic principal witness on at most ten vertices and
+delete it together with every vertex adjacent to it. Repeat on the
+remaining principal matrix until that matrix is cyclotomic.
+
+The chosen witnesses have no edges between them. Their union therefore
+gives a block diagonal principal matrix with at least one eigenvalue
+outside $`[-2,2]`$ per witness. Principal interlacing bounds separately
+the numbers of eigenvalues above two and below minus two by the
+corresponding numbers for $`B`$. There can be at most $`s`$ witnesses.
+Each deletion removes at most $`10(1+R^2)`$ vertices, proving the claim.
+
+**Constant-row-sum consequence.** Suppose in addition that
+$`B\mathbf1=h\mathbf1`$ for an integer $`h`$ with $`|h|\ge3`$.
+Then
+
+```math
+\dim B\le 10s(1+R^2)^2.
+```
+
+Indeed, write the matrix after the preceding deletion as
+
+```math
+B=\begin{pmatrix}
+A&U
+\\ U^T&B_0
+\end{pmatrix},
+\qquad \dim A=c,\qquad \dim B_0=n_0,
+\qquad \|B_0\|\le2.
+```
+
+Summing the rows indexed by $`B_0`$ gives
+
+```math
+h n_0=\mathbf1^TB_0\mathbf1+\mathbf1^TU\mathbf1.
+```
+
+Since $`|b|\le b^2`$ for every integer $`b`$,
+
+```math
+(|h|-2)n_0
+\le\left|\mathbf1^TU\mathbf1\right|
+\le\sum_{i\in A,\ j\in B_0}|B_{ij}|
+\le\sum_{i\in A,\ j}B_{ij}^2
+\le cR^2.
+```
+
+Thus $`n_0\le cR^2`$, and the asserted rank bound follows. This
+also covers an empty remaining matrix.
+
+## Converting bounded algebraic degree to a gap
+
+Let $`\gamma\gt2`$ be an algebraic integer of degree $`d`$ whose
+other conjugates lie in $`[-2,2]`$. Its monic minimal polynomial
+$`p`$ does not vanish at two. Hence
+
+```math
+1\le |p(2)|
+=(\gamma-2)\prod_{j=2}^d|2-\gamma_j|
+\le (\gamma-2)4^{d-1}.
+```
+
+If $`\sigma\gt1`$ and $`\gamma=\sigma+\sigma^{-1}`$, this gives
+
+```math
+\gamma-2\ge4^{-(d-1)},\qquad
+\frac{(\sigma-1)^2}{\sigma}=\gamma-2,
+\qquad \sigma-1\gt2^{-(d-1)}.
+```
+
+The minimal polynomial is essential: the full characteristic polynomial
+of an operator may also have two as an eigenvalue.
+
+In particular, if an integer symmetric matrix has exactly one
+eigenvalue $`\lambda\gt2`$ and all others in $`[-2,2]`$, its
+principal witness of order at most ten has exactly one eigenvalue
+$`\mu\gt2`$ and none below minus two. Every conjugate of $`\mu`$
+is an eigenvalue of that witness, so the bound applies with $`d\le10`$.
+As $`\lambda\ge\mu`$, the expanding reciprocal root for $`\lambda`$
+satisfies $`\tau-1\gt2^{-9}`$. No quantitative Mahler-measure
+classification beyond the finite principal witness is needed below.
+
+## Integral selfadjoint operators on one ADE lattice
+
+An irreducible positive root lattice means a positive definite even
+integral lattice generated by its vectors of squared norm two, with
+irreducible root system. By the standard ADE classification, it is one
+of $`A_r,D_r,E_6,E_7,E_8`$ with roots normalized to squared norm two.
+See [Bourbaki, Chapter VI](https://link.springer.com/book/9783540691716)
+for the root-system classification and coordinate models.
+
+**Theorem.** Let $`\Lambda`$ be such a lattice and let
+$`S\Lambda\subseteq\Lambda`$ be selfadjoint for its positive form.
+Suppose its eigenvalues, counted with multiplicity, consist of one
+$`\lambda\gt2`$ and eigenvalues in $`[-2,2]`$. Then
+
+```math
+\tau=\frac{\lambda+\sqrt{\lambda^2-4}}2
+\ge1+2^{-84500}.
+```
+
+**Proof.** The case $`\tau\ge\sqrt2`$ already satisfies the bound.
+Assume henceforth that $`1\lt\tau\lt\sqrt2`$. Then
+
+```math
+\|S\|=\lambda=\tau+\tau^{-1}\lt\frac3{\sqrt2},
+\qquad \|S\|^2\lt\frac92.
+```
+
+First take
+
+```math
+\Lambda=A_{r-1}
+=\{x\in\mathbb Z^r:\mathbf1^Tx=0\},\qquad r\ge2.
+```
+
+Extend $`S`$ to a symmetric operator $`S_0`$ on $`\mathbb R^r`$
+by zero on the constant line. Every column difference is integral,
+because $`S_0(e_i-e_j)\in A_{r-1}`$. Thus each row has a common
+fractional part; symmetry makes that fractional part the same for all
+entries. It follows that
+
+```math
+S_0=B-\frac hr\mathbf1\mathbf1^T,
+\qquad B\in\mathop{\rm Sym}_r(\mathbb Z),
+\qquad B\mathbf1=h\mathbf1,
+\qquad h\in\mathbb Z.
+```
+
+Adding an integer multiple of $`\mathbf1\mathbf1^T`$ to $`B`$
+changes $`h`$ by a multiple of $`r`$, so choose $`|h|\le r/2`$.
+The spectrum of $`B`$ consists of that of $`S`$ together with $`h`$.
+Integrality gives
+
+```math
+r|h|=\left|\sum_{i,j}B_{ij}\right|
+\le\sum_{i,j}|B_{ij}|
+\le\mathop{\rm tr}(B^2)
+=\mathop{\rm tr}(S^2)+h^2
+\lt\frac92(r-1)+h^2.
+```
+
+Consequently
+
+```math
+\frac r2|h|\le |h|(r-|h|)\lt\frac92(r-1),
+\qquad |h|\le8.
+```
+
+If $`|h|\le2`$, the integer symmetric witness argument above gives
+$`\tau-1\gt2^{-9}`$. Otherwise $`B`$ has norm at most eight and at
+most two eigenvalues outside $`[-2,2]`$. Its constant row sum has
+absolute value at least three. The rank estimate therefore gives
+
+```math
+r\le10\cdot2(1+8^2)^2=84500.
+```
+
+The minimal polynomial of $`\lambda`$ divides the integral
+characteristic polynomial of $`S`$, so its degree is at most
+$`r-1\le84499`$ and all its other conjugates belong to $`[-2,2]`$.
+The elementary bound above is stronger than the claimed constant.
+
+Next take
+
+```math
+\Lambda=D_r
+=\{x\in\mathbb Z^r:\mathbf1^Tx\in2\mathbb Z\},\qquad r\ge4.
+```
+
+In the standard Euclidean coordinates, $`S(e_i-e_j)`$ and
+$`S(e_i+e_j)`$ are integral vectors. Therefore all entries of $`S`$
+belong to $`\tfrac12\mathbb Z`$, and column differences are integral.
+Symmetry again forces one common fractional part. Either $`S`$ is
+integer symmetric, when the ten-coordinate witness applies, or every
+entry is a nonintegral half-integer. In the latter case
+
+```math
+\frac{r^2}4\le\sum_{i,j}S_{ij}^2
+=\mathop{\rm tr}(S^2)\lt\frac92r,
+\qquad r\le17.
+```
+
+The characteristic polynomial is integral because $`S`$ is an
+endomorphism of $`D_r`$, irrespective of these Euclidean coordinates.
+The minimal-polynomial bound thus applies with degree at most seventeen.
+Finally, the exceptional root lattices have ranks six, seven and eight,
+so the same argument applies directly. All cases give the stated
+conservative uniform constant.
+
+## Application to a compatible Lorentz root orbit
+
+Use the [compatible positive metric](normal-compatible-descent.md#a-compatible-positive-metric)
+from the normal-compression argument. More explicitly, let $`C`$ be
+an integral isometry of a Lorentz lattice $`L`$ of signature
+$`(N-1,1)`$, preserving a timelike-cone component, with expanding
+root $`\tau\gt1`$. Let $`a\in L`$ be cyclic over $`\mathbb Q`$,
+with $`J(a,a)=2`$, and suppose a positive definite real inner product
+$`K`$ makes $`C`$ normal and satisfies
+
+```math
+J(a,x)=K(a,x)\qquad\text{for every }x.
+```
+
+Put
+
+```math
+S=C+C^{-1},\qquad V=\mathbb Q[S]a,\qquad
+\Lambda_{\rm tr}=\mathbb Z[S]a.
+```
+
+The spectrum of $`S`$ is real: the Lorentz expanding pair gives
+$`\lambda=\tau+\tau^{-1}`$, while unit eigenvalues give real
+traces in $`[-2,2]`$. Normality makes $`S`$ selfadjoint for $`K`$;
+it is also selfadjoint for $`J`$. Thus for all nonnegative $`i,j`$,
+
+```math
+J(S^ia,S^ja)
+=J(a,S^{i+j}a)
+=K(a,S^{i+j}a)
+=K(S^ia,S^ja).
+```
+
+In particular $`J=K`$ on $`V`$, so the trace space is positive
+definite. The lattice $`\Lambda_{\rm tr}`$ is finitely generated
+and $`S`$-stable by its monic integral characteristic recurrence.
+It is even integral: it is contained in the lattice generated by the
+integral orbit vectors $`C^ja`$, all of squared norm two. Its
+rational span is $`V`$.
+
+Cyclicity ensures a nonzero boost projection of $`a`$. The trace
+operator on $`V`$ has exactly one eigenvalue above two, with
+multiplicity one, since a polynomial in $`S`$ can select only the
+line spanned by this projection. The remaining trace eigenvalues
+belong to $`[-2,2]`$. The projection also has positive $`J`$-norm,
+as it belongs to $`V\otimes\mathbb R`$; hence the root mirror
+$`a^\perp`$ crosses the boost axis, as in the earlier Lorentz
+descent argument.
+
+**Conditional corollary.** Suppose there is an even integral lattice
+$`\Gamma`$ in $`(V,J)`$ such that
+
+```math
+\Lambda_{\rm tr}\subseteq\Gamma,\qquad S\Gamma\subseteq\Gamma,
+```
+
+and $`\Gamma`$ is generated by its norm-two roots with irreducible
+root system. Then $`\tau\ge1+2^{-84500}`$.
+
+The form on $`V`$ is unchanged, and the containment has finite index.
+The theorem applies to $`S`$ on $`\Gamma`$, with exactly the original
+expanding trace. This does not assume that taking a saturation produces
+such an invariant integral root lattice.
+
+There is a stronger parity restriction on the original trace lattice.
+Write $`g_j=J(a,C^ja)\in\mathbb Z`$. Since $`g_{-j}=g_j`$ and
+$`g_0=2`$,
+
+```math
+J(a,S^ka)=\sum_{i=0}^k\binom ki g_{k-2i}\in2\mathbb Z.
+```
+
+The terms with opposite exponents pair, and the possible middle term
+is a multiple of two. Therefore
+
+```math
+J(\Lambda_{\rm tr},\Lambda_{\rm tr})\subseteq2\mathbb Z.
+```
+
+Two nonparallel norm-two roots in this lattice have inner product zero:
+strict Cauchy–Schwarz bounds its absolute value by two, while parity
+forces it to be even. Thus if the exact cyclic lattice is generated
+by its roots, it is an orthogonal sum of $`A_1`$ lattices. If it is
+also irreducible, its rank is one, $`\lambda`$ is an integer at least
+three, and it supplies no small-Salem case.
+
+Equivalently, $`(\Lambda_{\rm tr},J/2)`$ is an integral positive
+lattice with a marked unit vector. The exact trace lattice is
+root-generated precisely when this normalized lattice has an
+orthonormal integral basis. The more general ADE-overlattice
+hypothesis is different: an even integral $`\Gamma`$ for $`J`$
+can have odd cross-pairings, so $`J/2`$ need not be integral on it.
+
+Another sufficient realization is an $`S`$-stable integral overlattice
+of $`(\Lambda_{\rm tr},J/2)`$ isometric to the standard lattice
+$`\mathbb Z^d`$. Then $`S`$ has an integer symmetric matrix, and
+[McKee–Smyth, Corollary 2](https://arxiv.org/pdf/0907.0371v1) gives the
+sharp Lehmer lower bound: its reciprocal characteristic polynomial
+has exactly one expanding pair and Mahler measure $`\tau`$.
+For the original form $`J`$ this is an $`A_1^d`$ overlattice.
+The whole matrix theorem applies; componentwise preservation is not
+assumed.
+
+An integral selfadjoint operator need not preserve the irreducible
+components of a reducible root lattice. The theorem consequently
+does not extend to an arbitrary orthogonal sum by applying it
+componentwise. Nor is any claim made that arbitrary reciprocal inputs,
+including complex expanding conjugates, have this Lorentz realization.
+
+## The exact fixed-form overlattice criterion
+
+For a fixed $`\Lambda=\Lambda_{\rm tr}`$ and $`S`$, the additional
+overlattice condition is a finite arithmetic question. Define
+
+```math
+\Lambda^*=\{x\in V:J(x,\Lambda)\subseteq\mathbb Z\},\qquad
+A_\Lambda=\Lambda^*/\Lambda,\qquad
+q(x+\Lambda)=\frac{J(x,x)}2\pmod{\mathbb Z}.
+```
+
+Even integral overlattices of $`\Lambda`$ correspond to isotropic
+subgroups $`H\subseteq A_\Lambda`$, meaning $`q|_H=0`$.
+This is the standard correspondence of
+[Nikulin, Proposition 1.4.1](https://www.mathnet.ru/eng/im1677),
+with the quadratic form divided by two to take values modulo
+$`\mathbb Z`$. Explicitly, the corresponding lattice is
+
+```math
+\Gamma_H=\{x\in\Lambda^*:x+\Lambda\in H\}.
+```
+
+Indeed, every integral overlattice lies in $`\Lambda^*`$, and
+isotropy makes all squared norms in $`\Gamma_H`$ even. Applying
+the same condition to a sum shows that every cross-pairing is
+integral. The converse follows by reducing even norms modulo two.
+
+Selfadjointness and $`S\Lambda\subseteq\Lambda`$ give
+$`S\Lambda^*\subseteq\Lambda^*`$, since
+$`J(Sx,v)=J(x,Sv)`$. Hence $`S`$ induces an endomorphism
+$`\overline S`$ of $`A_\Lambda`$, and
+
+```math
+S\Gamma_H\subseteq\Gamma_H
+\quad\Longleftrightarrow\quad
+\overline S(H)\subseteq H.
+```
+
+The required overlattice exists if and only if one of these finitely
+many invariant isotropic subgroups gives a lattice whose norm-two
+vectors generate it and have irreducible root system. Positivity makes
+the norm-two vector set finite; exact lattice span and root-system
+connectivity decide the last condition. This is a finite criterion for
+the prescribed form and mark, not an existence theorem across forms.
+
+There is also a quick necessary determinant condition. If
+$`d=\dim V`$ and $`\Delta=\det\Gamma_H`$, then
+
+```math
+\det\Lambda=|H|^2\Delta.
+```
+
+For an irreducible ADE lattice of rank $`d`$, the possibilities are
+$`\Delta=d+1`$ for $`A_d`$, $`4`$ for $`D_d`$ when $`d\ge4`$,
+and $`3,2,1`$ for $`E_6,E_7,E_8`$, respectively. Failure of these
+square-index conditions excludes every such overlattice; satisfying
+them alone does not ensure an invariant isotropic subgroup or root
+generation. Changing the marked vector, the invariant form, or the
+ambient realization is a separate step.
+
+### A prescribed Lehmer model fails the determinant test
+
+Use the [existing E10 control](verify_borcherds_descent.py), in
+`check_small_house_padding_rejections`. It takes the Gram matrix
+$`J=2I-\mathop{\rm adjacency}(T_{2,3,7})`$ on the ten coordinates
+with edges
+
+```math
+(0,1),(0,2),(2,3),(0,4),(4,5),(5,6),(6,7),(7,8),(8,9),
+```
+
+the Coxeter product $`C=s_0s_1\cdots s_9`$ of the corresponding
+norm-two reflections, and $`a=e_0`$. Its characteristic polynomial
+is Lehmer's polynomial, its Lorentz signature is $`(9,1)`$, and
+its expanding root satisfies $`1\lt\tau\lt5/4\lt\sqrt2`$.
+The integral orbit basis has determinant one, so $`a`$ is cyclic.
+
+Put $`S=C+C^{-1}`$. The exact Gram matrix of
+$`a,Sa,S^2a,S^3a,S^4a`$ is
+
+```math
+G=\begin{pmatrix}
+2&2&6&8&22
+\\2&6&8&22&34
+\\6&8&22&34&86
+\\8&22&34&86&144
+\\22&34&86&144&344
+\end{pmatrix}.
+```
+
+Its leading principal minors are $`2,8,24,48,32`$, so it is
+positive definite and has determinant $`32`$. These five vectors
+form an integral basis of the exact trace lattice, not merely a
+finite-index sublattice. Indeed, with
+
+```math
+q(y)=y^5+y^4-5y^3-5y^2+4y+3,
+\qquad P(z)=z^5q(z+z^{-1}),
+```
+
+the source identity $`P(C)=0`$ gives the monic recurrence $`q(S)=0`$;
+the nonzero determinant of $`G`$ proves independence.
+
+This is a compatible Lorentz root model. Positivity of the trace
+space makes the nonzero boost projection of $`a`$ spacelike. On the
+compact part take $`K=J`$; on the boost plane choose the positive
+diagonal metric in its two null eigenvectors so that
+$`K(a,\cdot)=J(a,\cdot)`$. Positive boost norm makes both diagonal
+entries positive, and $`C`$ is normal for this metric. Thus the
+compatibility required above is not an additional untested condition
+on this example.
+
+An irreducible ADE lattice of rank five is either $`A_5`$ of
+determinant six or $`D_5`$ of determinant four. Neither
+
+```math
+\frac{32}{6}\qquad\text{nor}\qquad\frac{32}{4}=8
+```
+
+is the square of an integer. This excludes every same-form
+irreducible ADE overlattice of this trace lattice, even before
+requiring $`S`$-stability. Small house therefore does not force that
+overlattice for a prescribed compatible source.
+
+The distinct normalized standard-lattice condition does succeed here,
+without enlarging the trace lattice. Explicitly,
+
+```math
+U=\begin{pmatrix}
+1&2&5&4&2
+\\0&-3&-1&0&-1
+\\0&-1&-5&-5&-4
+\\0&1&0&0&0
+\\0&0&1&1&1
+\end{pmatrix},\qquad
+\det U=1,\qquad U^T(G/2)U=I_5.
+```
+
+Thus the original trace lattice is $`A_1^5`$, while its form divided
+by two is the standard $`\mathbb Z^5`$ lattice. The integral
+selfadjoint trace operator has an integer symmetric matrix in this
+basis, so the normalized branch applies. The irreducible-overlattice
+obstruction does not exclude changing the mark, invariant form or
+realization; it distinguishes the two sufficient conditions on the
+same example.
+
+## Sources and verification scope
+
+The gap theorem uses the standard ADE classification and the stated
+McKee–Smyth finite principal-witness theorem. The
+spectral deletion, constant-row-sum estimate and lattice-coordinate
+arguments are proved above. No additional numerical enumeration is
+used in this application. The final fixed-form criterion is the
+standard discriminant-form overlattice correspondence, with the
+operator-invariance condition checked explicitly.
+
+A bounded prior-overlap search on 2026-11-29 covered selfadjoint
+root-lattice operators, Salem spectral gaps, and integral symmetric
+matrix results. The precise primary dependency above was checked;
+no priority claim is made for this supporting application. This is a
+written mathematical proof with no Lean verification.
+
+On 2026-11-29, agents `prove_three_flow` and `prove_five_flow`
+independently reviewed the saved operator proof, including the primary
+finite-witness statement, deletion and signed row-sum bounds, all ADE
+coordinate cases, and minimal-polynomial estimate. A subsequent parity
+check identified the rank-one limitation of the exact irreducible
+cyclic trace lattice. The application has been corrected to the
+additional invariant-overlattice hypothesis above. The coordinating
+agent and both reviewers then re-read the corrected saved proof and
+README, including the parity restriction, the two distinct overlattice
+conditions, the finite discriminant criterion and its determinant
+obstruction; all three reviews passed. The finite criterion is proved
+explicitly and attributed to Nikulin; `prove_five_flow` also checked
+the primary Proposition 1.4.1 statement. No new numerical checker is
+asserted for this symbolic result.
+
+The coordinating agent independently read the saved proof, the README
+scope statement and the primary witness theorem on the same date;
+that written mathematical review also passed.
+
+The E10 follow-up was independently reviewed by the coordinating
+agent and `prove_five_flow` on 2026-11-29. Bounded exact matrix replays
+confirmed the source characteristic polynomial and isometry, cyclic
+orbit determinant one, trace recurrence and Gram matrix, its five
+positive principal minors and determinant thirty-two, and the
+displayed unimodular normalization. The saved determinant obstruction,
+compatible-metric argument, successful normalized branch and README
+scope all passed review. This reused the existing E10 construction;
+no new verifier file or broader search was introduced.
