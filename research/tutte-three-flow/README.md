@@ -75,6 +75,8 @@ the quotient-degree and indicator-algebra additions await delta review.
 
 The [remote-wall criterion](REMOTE-WALLS-IN-A-MINIMUM-OBSTRUCTION.md) locates a wall subdivision inside one of these regions. For any fixed wall and distance from every nontrivial four- and five-cut boundary, a sufficiently large minimum counterexample contains the wall at that distance or farther. Excluding one fixed wall from those interiors would bound the order. The subdivision may have additional incident edges whose boundary currents must be accommodated.
 
+An [induced wall in a five-regular bipartite graph](BOUNDARY-CURRENTS-ON-INDUCED-WALLS.md) can admit arbitrarily many independent two-edge switches in its exterior, with just one extendible boundary trace among all switch choices. Each active switch forces a zero on a separate three-edge wall link, so some realizable exterior traces require arbitrarily many boundary-current changes before they can extend. The ambient graph admits a three-flow and every nontrivial cut has size at least six.
+
 For a [six-port shore supporting at most five balanced types](TENSOR-SECTIONS.md#a-six-port-support-bound-gives-a-four-port-reduction),
 closing a suitable port pair gives a four-port fragment with a
 missing type and a 4-edge-connected cap. In a vertex-minimal
