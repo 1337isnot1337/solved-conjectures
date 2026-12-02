@@ -156,7 +156,7 @@ Complete for Conjecture 1, §4.5. Lean proves strict sign-reverse regularity on 
 
 ## Németh–Seberry–Shu conjecture
 
-Complete for the original prime-order disproof and the quadratic lower bound for the total number of values. Lean proves the literal prime-order limit and the unconditional quadratic bound via finite rook coefficients, Fourier pairing, and exchanges of near-full supports. Lean also verifies the quantitative Fourier profiles and centered Gamma Taylor estimates for the dense-row refinement. The uniform permanent-to-determinant error estimate and the resulting bound for every dense row sum remain written. [Lean scope and receipt](../results/nemeth-seberry-shu/FORMALIZATION.md).
+Complete for the original prime-order disproof and the quadratic lower bound for the total number of values. Lean proves the literal prime-order limit and the unconditional quadratic bound via finite rook coefficients, Fourier pairing, and exchanges of near-full supports. Lean also verifies the quantitative Fourier profiles and centered Gamma Taylor estimates for the dense-row refinement. The uniform permanent-to-determinant error estimate and the resulting bound for every dense row sum remain written. [Lean scope and original receipt](../results/nemeth-seberry-shu/FORMALIZATION.md) · [Dense-row component receipt](../results/nemeth-seberry-shu/verification/dense-refinement/receipt.json) · [Runnable audit](../results/nemeth-seberry-shu/verification/dense-refinement/TargetAudit.lean).
 
 ## Burstein’s descent-top shape-Wilf conjecture
 
