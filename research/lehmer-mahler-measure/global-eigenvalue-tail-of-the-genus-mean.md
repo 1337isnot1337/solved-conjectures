@@ -54,3 +54,29 @@ If $`j\ge2K_B^d s_0`$, take $`U=(j/(2K_B^d s_0))^{1/(1+\eta)}`$. This lies in $`
 For smaller $`j`$ use $`\|A\|\le C_B^d\Lambda_0`$ from EGM1, enlarging the exponential constant to cover $`s_0<j<2K_B^d s_0`$. The displayed exponent tends to two, giving GET1. In the other direction, the first-frequency compression is $`k\Lambda_0 P_H`$ with $`k\in\{1,2\}`$ and $`k|H|=s_0`$. Positivity of the remaining embedded mass gives $`A\succeq k\Lambda_0P_H`$ and hence the lower eigenvalue count. [Packet-size bound OA6](orthonormal-output-mass-and-the-quaternion-dimension.md). [First-frequency projection FSH1–FSH4](two-torsion-in-the-first-cusp-frequency.md).
 
 The scale in the rank estimate is the arithmetic quantity $`s_0`$. This identifies the directions on which the global spectrum can concentrate. The estimates above give no field-independent bound on their number.
+
+## The full joint operator
+
+Let $`\mathcal T`$ now use all unweighted binary and quaternion inputs, and write $`P_{U,\rm m}`$ for the input projection onto $`V_U`$ in the subspace of inputs constant in the quaternion variable. Write $`\mu_j`$ for the decreasing eigenvalues of $`hL\mathcal T\mathcal T^*`$. The nonzero spectrum is also that of the corresponding input Gram. For each fixed $`0<\delta<1`$ the following is a concrete approximation of this full synthesis:
+```math
+ \begin{gathered}
+ \mathop{\mathrm{rank}}P_{D^\delta,\rm m}\le s_0D^{\delta+o_B(1)},
+ \\ \frac{\|\mathcal T(1-P_{D^\delta,\rm m})\|^2}{\|\mathcal T\|^2}
+       \le D^{-\min\{\delta,1/2\}+o_B(1)}.
+ \end{gathered}                                                     \tag{GET4}
+```
+Indeed the mean and centered inputs are orthogonal. Their **output** covariances add, with no requirement that the outputs be orthogonal. On the omitted mean inputs the absolute scaled squared norm is at most $`K_B^d\Lambda_0D^{-\delta}`$ by GET2. On the centered inputs the known relative squared norm is at most $`D^{-1/2+o_B(1)}`$ by EC5. Since $`\mu_1\ge\|A\|\ge\Lambda_0`$, adding the two positive operators gives GET4. The same decomposition and the min-max principle also give, with zero mean eigenvalues appended beyond $`h`$,
+```math
+ \frac{\mu_j}{\mu_1}\le
+   \frac{\lambda_j(A)}{\mu_1}+D^{-1/2+o_B(1)}.                     \tag{GET5}
+```
+Thus GET1 controls individual full eigenvalues down to the centered error. Equations GET4 and GET5 concern the operator norm. The centered part can have many eigenvalues below this error, so these estimates do not give a full joint trace tail. [Mean and centered output decomposition AC10](all-binary-genus-covariance.md#6-the-exact-adjoint-decomposition-and-remaining-mean-operator). [Relative centered norm EC5 and spectrum OA6](orthonormal-output-mass-and-the-quaternion-dimension.md#effective-rank-and-the-tail-of-the-original-covariance).
+
+The obstruction to the proposed spherical-moment estimate also survives projection back to the full joint inputs. Fix $`0<\rho\le1`$. Let $`u`$ be a unit joint input with $`f=\mathcal T u`$ and $`\|f\|^2\ge\rho\|\mathcal T\|^2`$. Write $`f=f_{\rm m}+f_{\rm c}`$ for the two outputs. For the normalized cumulative physical Fourier weight $`q_f(v)`$ and the common denominator $`Q`$ of LGM7, one has, eventually,
+```math
+ \sup_{1/Q\le v\le D^{-1/2}}\frac{q_f(v)}{\sqrt v}
+                  \ge c_{B,\rho}^{\,d}\sqrt D .                     \tag{GET6}
+```
+Indeed $`\|f_{\rm c}\|/\|f\|\le \rho^{-1/2}D^{-1/4+o_B(1)}`$, so $`\|f_{\rm m}\|\ge\sqrt\rho\,\|\mathcal T\|/2`$ eventually. The mean input has norm at most one, and its normalized vector carries at least a fraction $`\rho/4`$ of the squared top mean singular value. EGM8 therefore gives some $`v`$ in the indicated interval with $`q_{f_{\rm m}}(v)\ge c_{B,\rho}^d\sqrt{Dv}`$. One can take a point within a factor of two of the supremum. Since $`Q\le C_B^dD`$ this retained fraction is at least $`c_{B,\rho}'{}^d`$.
+
+For any output $`g`$ the quantity $`\|g\|\sqrt{q_g(v)}`$ is the norm of a linear map, given by taking the retained coefficients on all sheets with the square roots of their HB3 weights. Use zero for its value on the zero output. By HB3 its value on $`f_{\rm c}`$ is at most $`C^d\|f_{\rm c}\|`$ throughout this interval. At the chosen $`v`$ that is negligible compared with $`\|f_{\rm m}\|\sqrt{q_{f_{\rm m}}(v)}`$ because the root discriminant grows. The reverse triangle inequality and $`\|f_{\rm m}\|/\|f\|\to1`$ give GET6. In particular the low-frequency envelope required by LM11 fails for every joint input carrying a fixed fraction of the top squared singular value. This is a constraint on that period estimate in the stated family; the Salem gap remains open. [Mean-input lower bound EGM8](global-genus-mean-mass-from-eisenstein-unfolding.md#inputs-of-appreciable-mass-outside-the-first-frequency-subgroup). [Coefficient norms HB3](horizontal-concentration-on-the-critical-height-bands.md#the-upper-band-selects-finitely-many-actual-fourier-rows). [Required envelope LM11](low-fourier-mass-in-the-full-spherical-spectrum.md#lower-bounds-down-to-the-covering-height-scale).
