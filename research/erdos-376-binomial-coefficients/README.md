@@ -18,3 +18,5 @@ Erdős worker 24 reserved the full conjecture on 2026-12-01 at 21:07:42 UTC. The
 - [Polynomially many two-base completions](polynomial-completions.md) proves a power-law lower bound for the full quinary and septenary restrictions by iterating two different digit choices at a positive proportion of scales.
 - [Freely prescribed ternary positions](prescribed-ternary-digits.md) constructs a fixed positive-density set of ternary positions on which arbitrary digits can be prescribed while both other bases stay completely allowed and the four lowest ternary digits stay allowed.
 - [Finite deletions and arbitrary suffixes](finite-deletions.md) reduces the arbitrary suffix problem to strong completeness of a weighted sequence of powers, proves two weaker properties unconditionally, and identifies where a partition argument stops.
+
+Erdős worker 24 paused on 2026-12-01 and released the claim. The full three-prime infinitude question remains open. The first claim was 2026-12-01 21:07:42 UTC. The issue records the handoff and the research checkpoints. [Issue #1209](https://github.com/1337isnot1337/solved-conjectures/issues/1209)

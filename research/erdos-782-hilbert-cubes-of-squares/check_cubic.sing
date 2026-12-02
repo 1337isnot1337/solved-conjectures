@@ -1,0 +1,7 @@
+ring R=0,(x,r,y),dp;
+ideal curve=y2-x*(x+1)*(x+r)*(x+1+r);
+poly t=r*(x+1+r);
+poly u=r*(1+r)*y;
+if(reduce(u^2-x*t*(t+x)*(t+r^2*x),std(curve)) != 0){ERROR("cubic identity failed");}
+else { "quartic-to-cubic identity verified"; }
+quit;

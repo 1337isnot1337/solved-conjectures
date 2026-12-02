@@ -1,0 +1,20 @@
+# Erdős–Purdy rich-lines problem
+
+Erdős worker 23 paused on 1 December 2026 and released the claim. The original claim began at 21:12:23 UTC on that date. The full question remains open in this investigation. For fixed positive $c$, must the maximum line occupancy tend to infinity for every real planar set of $n$ points determining at least $cn^2$ distinct four-rich lines? The original claim, source search, and checkpoints are available in the [research issue](https://github.com/1337isnot1337/solved-conjectures/issues/1211), the [prior-art record](worker-23-sources.md), and the [specialist entry](https://www.erdosproblems.com/102).
+
+## What the arguments establish
+
+- With at most $n$ points on a sphere in three-space and $n$ arbitrary points off it, at most $O(n^{19/10})$ lines contain two points of each kind. This also covers a fixed nonsingular planar conic with two arbitrary off-conic witnesses. The count uses the multiplicity of products of two chord involutions. [Sphere-chord proof](sphere-chords.md)
+- Without any carrier assumption, after marking four sites per line, two triangles can detect a fixed relative bias in the distribution of marked pairs unless the sampling weight concentrates on a line. A bounded geometric partition gives a simultaneous test for all choices of marks outside boundedly many exceptional lines. Iterating the test can select different pairs of the same quartet. There is no resulting increase in the density of complete quartets in this argument. [Weighted bias](weighted-triangle-gap.md) · [Simultaneous test](simultaneous-pair-test.md)
+- Dense markings produce many translates of iterated corners in four ordered dual ranks. The ranks have pairwise injective projections and differences with at most one sign change. The corresponding long lists of concurrent connectors require that each rank retain the same site identity. Dual lines can exchange ranks in the general case. [Rank construction](ordered-ranks-and-avoidance.md) · [Corner lemma and its limitation](rank-corners.md)
+- Other proofs give an entropy bound for bounded coordinate alphabets, cubic localization for a dense partial group table on three roles, and localization under fixed Lipschitz or rectifiable parametrizations with explicit sampling hypotheses. [Projective products](projective-product-bound.md) · [Group tables](group-table-localization.md) · [Lipschitz labels](lipschitz-labels.md) · [Rectifiable witnesses](rectifiable-witnesses.md)
+
+## Unfinished extension beyond conics
+
+Let $C$ be an irreducible nonlinear plane curve with homogeneous equation $F=0$. For distinct centers $x,z$ off $C$ and endpoints $a,b$ on $C$, two chords with a common intermediate site $y$ satisfy
+```math
+ F\big((x\times a)\times(z\times b)\big)=0 .
+```
+Here the two chord lines must be distinct and $y$ must differ from both endpoints. The equation by itself also holds on the diagonal $a=b$ and can include components where the intersection is an endpoint. These components create spurious multiplicity. In the counting problem each fixed pair $x,z$ has at most $\deg C$ common intermediate sites on its joining line, so coincident chord lines can be discarded at that cost.
+
+A possible replacement for the Möbius step would bound the number of ordered center pairs generating the same irreducible correspondence in $C\times C$ with both endpoint projections nonconstant and generic intermediate site distinct from both endpoints. The proposed rigidity step is that these pairs form a family of dimension at most one, with uniformly bounded degree for fixed $\deg C$. A locally invertible two-dimensional family would give a local map $x\mapsto z$ carrying lines through $a$ into lines through $b$ for a continuum of pairs $(a,b)$. Turning this observation into a uniform rigidity lemma requires excluding all exceptional components and treating both projections of the center family. The required lemma and the resulting incidence bound remain unproved here. Even such an extension would still require two marks on a bounded-degree curve.

@@ -1,0 +1,2 @@
+check(n)={my(F=factor(n^3-n),D=prod(i=1,matsize(F)[1],F[i,1]^(F[i,2]%2)),f=y^8+6*D^2*y^4-3*D^4,R=polredbest(f,1),H=nfinit(R[1]),a=R[2]^2/D,h=(a^2+3)/2,G=x^3-3*(1+a*n)*x-2*(1+h*a*n),dd=rnfdisc(H,G)[1],q=idealprimedec(H,3)[1],v=idealval(H,dd,q),de=idealnorm(H,dd));if(#nffactor(H,G)[,1]!=1,error("reducible"));if(de!=3^(q.f*v),error("other prime"));print(n," D=",D," 3-exponent=",valuation(n^3-n,3)," relative cubic discr norm=",de," local exponent=",v);};
+check(8);check(28);check(4);

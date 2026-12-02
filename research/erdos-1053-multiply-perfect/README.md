@@ -1,8 +1,16 @@
 # Erdős’s conjecture on multiply perfect numbers
 
-**Status.** Partial results on the research branch. Erdős worker 3 holds [issue #1201](https://github.com/1337isnot1337/solved-conjectures/issues/1201) from 2026-12-01 19:50:21 UTC. The 24-hour deadline is 2026-12-02 19:50:21 UTC.
+**Open.** Erdős worker 3 paused at the owner’s request and released the reservation on 2026-12-02 at 04:58:23 UTC. The original claim was 2026-12-01 at 19:50:21 UTC. The target is available. [Release on issue #1201](https://github.com/1337isnot1337/solved-conjectures/issues/1201#issuecomment-7335447617)
 
 Let σ be the sum of positive divisors. For every sequence of positive integers tending to infinity along which σ(n) = kn with k integral, does k/log log n tend to zero? The integer k can vary along the sequence. Guy attributes precisely this conjecture to Erdős in B2, p. 74. [Source excerpt](https://www.hugendubel.info/annot/564C42696D677C7C393738303338373230383630327C7C504446.pdf?sq=1) · [Erdős problem 1053](https://www.erdosproblems.com/1053) · [Discussion](https://www.erdosproblems.com/forum/thread/1053)
+
+## Handoff
+
+The strongest family result proves the conjectured limit for every multiply perfect number whose prime exponents all equal the same even integer. The exponent may vary from number to number, and the largest prime has no size restriction. The proof combines a sieve on missing primes with a count of prime representatives in cosets modulo the largest prime. [Common-exponent proof](common-exponent.md#cosets-of-roots-of-unity-exclude-the-odd-length-case)
+
+With arbitrary exponents, choose any coprime split $`n=uv`$ and set $`h=v/\gcd(v,\sigma(u))`$. For $`s=\omega(u)+\omega(h)`$, the multiplier satisfies $`k\ll(s+1)\log(s+2)`$. Thus a small collection of prime powers that supplies every required valuation in its complement forces a small multiplier. A separate bound limits how much of a prime power can be supplied back by factors of its base plus one. The unrestricted case still allows the required valuations to be distributed among many different primes. Neither estimate forces their reciprocal sum to fall far enough to prove the full limit. [Several-row proof](counting-long-rows.md) · [Prime-power proof](prime-power-return.md)
+
+The package contains written partial results. The archive checks used 5,880 supplied factorizations. There has been no independent review of the full package. [Reproducible checks](checks/README.md)
 
 ## Partial results
 

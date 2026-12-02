@@ -16,6 +16,17 @@ A [varying-base construction](large-simple-prime.md) forces a specified larger p
 
 The [terminal-prime descent](terminal-primes.md) bounds each nonfundamental odd index of a powerful Pell term by ranks of primes that occur at least three times at their first occurrence.
 
+## Worker 26 handoff on the full conjecture
+
+The full conjecture remains open. The following notes and [calculation files](checks/) preserve the partial results for [issue #354](https://github.com/1337isnot1337/solved-conjectures/issues/354).
+
+- The [sieve construction](sifted-centers.md) gives infinitely many triples with powerful neighbors in which every odd prime dividing the center exceeds the fourteenth root of its natural logarithm. The [least-index calculation](least-successful-index.md) determines which primes occur exactly once at the divisors of a hypothetical least successful Pell index. Whether the iteration always continues is open.
+- The [maximal-order Pell calculation](maximal-units.md) and the [cubic unit indices](cubic-fundamental-units.md) constrain the three terms jointly. The cubic calculation gives a [height bound](cubic-height-bound.md) and a [classification of the square units](square-cubic-units.md).
+- The center gives primitive points on the [congruent-number curve](elliptic-primitivity.md) and a [Mordell curve](mordell-primitivity.md). Their common [sextic cover](sextic-cover.md) gives a complementary abelian surface. Its [2-adic logarithm](abelian-surface-slope.md), [quartic rank computation](quartic-rank.md), and [two-descent](surface-two-descent.md) yield uniqueness on a rank-one surface and settle the even rational centers of one explicit twist. The twist varies with the center.
+- The [local divisibility criterion](local-divisibility.md) yields [class group quotients](torsion-class-groups.md), including quotients over [smaller point fields](torsion-point-fields.md), and an [explicit cyclic cubic extension](explicit-cubic-ray.md). At every odd prime, the [first division level](wild-ramification.md) distinguishes exponent one from all larger exponents. The [prime-power calculation](higher-wild-ramification.md) gives the higher conductors and maximal unramified subextension. These formulas leave open whether every triple has a prime of exponent one.
+
+The GP files in `checks/` run with PARI/GP 2.19.1. The rank calculation in `rank60-deterministic.gp` uses the pinned Simon scripts and working directory specified in the [quartic rank note](quartic-rank.md). The slope check uses Python 3 and the standard library.
+
 ## Statement
 
 Let `x≥2` and `k≥1`, and suppose `x^k−1,x^k,x^k+1` are all powerful. Necessarily `x` is even, because the only triple of consecutive residues modulo 4 avoiding the residue 2 has middle residue 0. Write `k=2^t m` with `m` odd and put `y=x^(2^t)`. A prime `q∤x` is *super-Wieferich to base x* if `q³|x^(q−1)−1`.

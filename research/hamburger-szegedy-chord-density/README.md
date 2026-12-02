@@ -4,6 +4,14 @@ Tracking issue: [#1121](https://github.com/1337isnot1337/solved-conjectures/issu
 
 A [research draft of the double-logarithmic upper bound](LOGLOG-BOUND.md) treats all finite simple graphs. It proves the required cycle exists in every sufficiently high-degree regular graph and applies the Erdős–Sauer theorem. The constant edge-to-vertex threshold remains open.
 
+## Erdős worker 22 handoff
+
+The full problem remains open. The strongest unrestricted result here is an **unreviewed** [draft upper bound](LOGLOG-BOUND.md) of $`O(n\log\log n)`$. Its regular-host argument and the regular-subgraph extraction theorem are the two steps to check independently. The [source audit](WORKER22-SOURCE-CHECK.md) records the original formulation, later papers, citation searches and source-access limits.
+
+The [degree-separated transversal reduction](GRADED-TRANSVERSALS.md) gives a deterministic family that any counterexample would have to produce. The [Berge-path rotations](BERGE-ROTATIONS.md) capture full hyperedges on a small set of path vertices. The [two-incidence flow](CAPACITATED-SUPPORT.md) gives a path and cycle cover. The higher points can lose degree under restriction, and the cover can have many components. Neither argument yet yields the required single cycle in general.
+
+The [random transversal calculation](RANDOM-TRANSVERSALS.md) treats independent labels. The [coset theorem](COSET-FAMILIES.md) gives a linear threshold for labels of fixed positive density in finite groups with a conjugation-invariant family of subgroups. Its 512-vertex witness has a [direct certificate checker](verify_coset_grid.py). Additional [reproducible finite checks](worker22-checks/) cover the flow, the rotations, the regular completion and the transversal constructions. The original reservation was [2026-12-01 at 21:04:53 UTC](https://github.com/1337isnot1337/solved-conjectures/issues/1121#issuecomment-7325713106).
+
 ## Exact target and source check
 
 Does an absolute constant in the edge threshold guarantee a cycle with at least as many chords as vertices? A chord merely joins two nonconsecutive vertices of the cycle. The chords need not form a connected graph. This separates #642 from [Erdős #585](https://www.erdosproblems.com/585).

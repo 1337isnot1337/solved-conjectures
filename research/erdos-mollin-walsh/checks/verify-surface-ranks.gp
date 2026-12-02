@@ -1,0 +1,2 @@
+chk(n)={my(f=factor(n^3-n),A=prod(i=1,matsize(f)[1],f[i,1]^(f[i,2]%6)),k=prod(i=1,matsize(f)[1],f[i,1]^(f[i,2]%3)),s=Set(concat([2,3],select(p->valuation(A,p)==3,Vec(f[,1])))),K=bnfinit(x^3-k,1),sv=concat(vector(#s,i,Vec(idealprimedec(K,s[i])))),C=bnfsunit(K,sv)[5],u=1+#sv-#s+sum(i=1,#C[2],C[2][i]%2==0));if(!bnfcertify(K),error("cert"));print(n," A=",A," S=",s," local=",#sv-#s," class=",C[2]," rankBound=",2*u);};
+for(i=1,10,chk(4*i))
