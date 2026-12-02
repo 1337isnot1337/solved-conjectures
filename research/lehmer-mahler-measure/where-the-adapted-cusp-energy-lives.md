@@ -52,3 +52,34 @@ At the fourth moment, EL3 gives a tradeoff with the energy share of this cusp. F
                        s_f\le D^{-3/4+o(1)}.                           \tag{EL5}
 ```
 We used $`\kappa'\le1`$, as the adapted compact is a subgroup of a maximal compact of volume one. Thus HC3's sufficient fourth-moment criterion in this range forces the identity cusp to carry a small fraction of the global energy in those directions. Formula EL4 at $`p=2`$ alone does not require the fourth moment to grow by a positive power of $`D`$. [Mean cusp count and fourth-moment transfer HC1–HC3](second-moment-for-coverage-by-the-adapted-cusps.md). [All-cusp Haar bound AH1](haar-mass-and-fourier-cost-of-lowering-the-adapted-cusp.md).
+
+## A height bound for every input
+
+Let $`T_1,\ldots,T_d`$ be independent gamma variables of shape two and rate $`4\pi`$. Write $`F_d(t)=\Pr(\sum_j\log T_j\ge t)`$ and, for $`y\ge 1/D`$, put $`\rho_d(y)=F_d(\log y)/F_d(-\log D)`$. Write $`G_{(1)}`$ for the Gram of the unit-ideal frequencies on $`C`$. In positive operator order, for the full input space,
+```math
+ \rho_d(y)G_{(1)}
+ \ \preceq\ G_{C\cap\{Y\ge y\}}\ \preceq\ \rho_d(y)G_C .               \tag{EL6}
+```
+The upper bound applies even to inputs with arbitrarily little mass in this cusp.
+
+Indeed the density of $`\log T_j`$ is proportional to $`\exp(2x-4\pi e^x)`$. Its product in the $`d`$ coordinates times the indicator of $`\sum_j x_j\ge t`$ is jointly log-concave in the coordinates and $`t`$. Integration over the coordinates preserves log-concavity. Thus $`F_d(t+\ell)/F_d(t)`$ decreases weakly in $`t`$ for every $`\ell\ge0`$, by concavity of the logarithm. A row of ideal norm $`A`$ retains exactly this ratio for $`t=\log(A/D)`$ and $`\ell=\log(Dy)`$. It is at most the ratio for $`A=1`$. Every horizontal row Gram is positive and the unit rows have exactly the specified ratio, proving both inequalities. [Prékopa's marginal theorem](https://acta.bibl.u-szeged.hu/14411/). [Exact row weights FC9](full-fourier-spectrum-of-the-adapted-cusp.md#high-frequencies-and-the-rank-estimate).
+
+For either $`\Phi(H)=\|H\|`$ or $`\Phi(H)=\mathrm{tr}\,H`$, one has $`1\le\Phi(G_C)/\Phi(G_{(1)})\le\exp(o_B(d))`$ along the sequences above. Sum the pure binary estimate in the proof of FC3 over **all** ideal norms, using $`J_d((A/D)^{1/d})\le J_d(1/r)`$. Comparing to the unit norm or to the unit trace costs at most $`\zeta_F(2)^4/\zeta_F(4)`$ in each case, by PF12–PF13 and the generator multiplicity cancellation in FC3. The mixed trace divided by the unit norm is at most $`C_B^d/D`$ by FC1 and PF6. The squared norm of the sum of the two outputs costs at most twice the sum of squared norms, also for the Hilbert–Schmidt norm. The field Euler product at two has logarithm $`o_B(d)`$. Thus EL6 determines both the relative deep-cusp operator norm and the trace within a multiplicative $`\exp(o_B(d))`$, uniformly in the height threshold. [Unit Gram PF13](protected-fourier-modes-on-the-principal-packet.md#5-joint-bound-over-every-binary-class). [Norm and trace comparison FC3](full-fourier-spectrum-of-the-adapted-cusp.md#the-protected-fraction-of-the-spectrum).
+
+In particular at every fixed $`x>\ell_*`$,
+```math
+ \lim_{d\to\infty} -\frac1d\log
+ \frac{\Phi(G_{C\cap\{Y\ge e^{dx}\}})}{\Phi(G_C)}
+ = \sup_{s\ge0}\{sx-\log m(s)\},\qquad
+ m(s)=\frac{\Gamma(2+s)}{(4\pi)^s}.                                    \tag{EL7}
+```
+The denominator $`F_d(-\log D)`$ tends to one by the inverse-moment estimate after EL2. For the numerator, exponential Markov at $`s\ge0`$ gives the upper probability bound since $`m(s)=\mathbb E T_1^s`$. For the reverse rate fix $`\epsilon>0`$. Tilt each density by $`T_j^s/m(s)`$, choosing $`s>0`$ with $`(\log m)'(s)=x+\epsilon`$. Such an $`s`$ exists uniquely since the digamma function increases strictly on the positive reals and tends to infinity. Under this tilted product law, the average log lies in $`[x,x+2\epsilon]`$ with probability tending to one by the law of large numbers. Changing measure back gives a lower probability bound of $`m(s)^d e^{-ds(x+2\epsilon)}(1-o(1))`$. Let $`\epsilon`$ decrease to zero. The limiting $`s`$ attains the supremum in EL7.
+
+For any fixed $`s>0`$ weight the cusp Gram by $`Y^s`$, writing the resulting operator as $`G_{C,s}`$. Layer integration of EL6, including the base term $`D^{-s}G_C`$, gives
+```math
+ b_{d,s}G_{(1)}\preceq G_{C,s}\preceq b_{d,s}G_C,\qquad
+ b_{d,s}=\mathbb E\left[\left(\prod_j T_j\right)^s
+                            \,\middle|\,\prod_jT_j\ge1/D\right].
+                                                                         \tag{EL8}
+```
+Tilting by the $`s`$th power gives independent gamma variables of shape $`2+s`$ and the same rate. The numerator in the conditional expectation is $`m(s)^d`$ times the tilted retention probability, which is at least $`1-(4\pi/((1+s)r))^d`$ by the inverse moment. Consequently $`(\Phi(G_{C,s})/\Phi(G_C))^{1/d}\to m(s)`$. EL7–EL8 determine the upper height tail and all fixed positive height moments of this cusp contribution. Estimating the synthesis on the rest of the quotient is still necessary for the global period bound.
