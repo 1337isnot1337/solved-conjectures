@@ -83,6 +83,8 @@ In a [globally minimum counterexample, deleting any three vertices leaves an odd
 
 A [bipartite six-port shore](BIPARTITE-SIX-PORT-SHORES-AND-ODD-CYCLE-PACKING.md) realizes all ten three-in, three-out types if it is bridgeless. When it contains a bridge, exactly the type pointing all three ports on one side of the bridge outward is missing. This forces an odd cycle on each side of every nontrivial six-edge cut in the minimum as well.
 
+A [minimum counterexample contains two vertex-disjoint odd cycles](TWO-VERTEX-DISJOINT-ODD-CYCLES-IN-THE-MINIMUM.md). Any vertex separator of order at most three produces a cut of size at most six with an odd cycle on each shore. The Lovász classification and a degree count show that every four-vertex-connected simple regular graph of odd degree at least five is bipartite or contains a disjoint pair.
+
 For a [six-port shore supporting at most five balanced types](TENSOR-SECTIONS.md#a-six-port-support-bound-gives-a-four-port-reduction),
 closing a suitable port pair gives a four-port fragment with a
 missing type and a 4-edge-connected cap. In a vertex-minimal
