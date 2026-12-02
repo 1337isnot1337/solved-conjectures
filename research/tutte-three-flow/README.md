@@ -95,6 +95,8 @@ If there are no three disjoint odd cycles, [triangle packing bounds the order an
 
 [Two copies of a four-port piece missing one type force a closed obstruction](TWO-COPIES-OF-A-MISSING-FOUR-PORT-TYPE.md) on twice its order plus two vertices. Every nontrivial four-cut in a vertex-minimum counterexample lies within one vertex of a bisection. There are at most two such cuts and eight nontrivial five-cuts, using at most 44 interface edges across at most 17 connected regions. If two four-cuts occur, the two smaller shores attach through precisely two outside vertices. The same note gives exact finite representatives for networks of positive four-port pieces with up to six terminals.
 
+For any number of external ports, a network of four-port fragments each supporting two or three types admits a representative with at most a constant times the cube of the port count in four-valent vertices. The representative preserves exactly which boundary assignments extend. [Construction using terminal cuts and balanced orientations](POLYNOMIAL-REPRESENTATIVES-FOR-FOUR-PORT-NETWORKS.md).
+
 For a [six-port shore supporting at most five balanced types](TENSOR-SECTIONS.md#a-six-port-support-bound-gives-a-four-port-reduction),
 closing a suitable port pair gives a four-port fragment with a
 missing type and a 4-edge-connected cap. In a vertex-minimal
