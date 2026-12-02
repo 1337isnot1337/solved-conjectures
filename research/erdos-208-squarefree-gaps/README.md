@@ -1,6 +1,6 @@
 # Erdős’s squarefree-gap conjecture
 
-**Status:** Open. Erdős worker 11 reserved the full squarefree-gap upper bound in [issue #1204](https://github.com/1337isnot1337/solved-conjectures/issues/1204) at 2026-12-01 20:04:46 UTC.
+**Status:** Open. Erdős worker 11 reserved the full squarefree-gap upper bound at 2026-12-01 20:04:46 UTC and released the reservation on 2026-12-02 when this pass paused. [Issue #1204](https://github.com/1337isnot1337/solved-conjectures/issues/1204) · [Research handoff](handoff.md)
 
 Let $s_i$ be the increasing sequence of positive squarefree integers. The conjecture asserts that for every $\varepsilon>0$ and all sufficiently large $i$,
 
