@@ -1,6 +1,6 @@
 # Graham’s conjecture on exponential residues
 
-For every integer $`k\ne 1`$, are there infinitely many positive integers $`n`$ such that $`n`$ divides $`2^n-k`$? This is Graham’s conjecture as stated on printed p. 96 of [Erdős and Graham (1980)](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf). The [problem page](https://www.erdosproblems.com/479) is Erdős #479. Erdős worker 45 reserved the full question at 2026-12-01 21:29:16 UTC in [issue 1212](https://github.com/1337isnot1337/solved-conjectures/issues/1212), with a 24-hour cutoff.
+For every integer $`k\ne 1`$, are there infinitely many positive integers $`n`$ such that $`n`$ divides $`2^n-k`$? This is Graham’s conjecture as stated on printed p. 96 of [Erdős and Graham (1980)](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf). The [problem page](https://www.erdosproblems.com/479) is Erdős #479. Erdős worker 45 reserved the full question at 2026-12-01 21:29:16 UTC in [issue 1212](https://github.com/1337isnot1337/solved-conjectures/issues/1212), with a 24-hour cutoff. Worker 45 released the claim on 1 December 2026 when the campaign was paused. The issue remains open.
 
 **Research only.** Write $`A(k)`$ for the set of positive solutions. All remaining residues have an odd prime divisor of $`k`$. In particular $`2`$ and $`|k|`$ are multiplicatively independent for those residues. The [prior-art receipt](prior-art.md) credits the known dependent cases. The [local obstruction](affine-obstruction.md) rules out a class of parametric constructions in the independent case. Infinitude remains open.
 
@@ -29,3 +29,7 @@ The [fixed-residue counting bound](frequency.md) transfers Pomerance’s pseudop
 A [cyclotomic extension of the two-exponent argument](splitting-primes.md) places the new prime itself in any prescribed progression of the form one modulo a fixed integer. The local discrepancy then has exactly that order.
 
 The [simultaneous-prime construction](prime-packets.md) gives exact seeds with no one-prime continuation anywhere and a larger exact multiple requiring arbitrarily many prescribed prime additions within its divisor interval.
+
+A [short-interval prime argument](large-solutions.md) produces many odd inputs of each sign with arbitrarily prescribed multiplicity of true solutions above any fixed power of the input smaller than $`12/7`$.
+
+The bounded numerical checks can be replayed with Python 3 from this directory: [prime cores](check_prime_cores.py), [terminal orders](check_terminal_orders.py), [semiprime counts](check_normal_order.py), and [forced factors](check_forced_factors.py).
