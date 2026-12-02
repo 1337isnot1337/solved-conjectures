@@ -1,6 +1,6 @@
 # Erdős’s cube dissection conjecture
 
-Let $c(n)$ be the first integer from which every tile count is attainable by a dissection of the unit $n$-cube into positive smaller homothetic cubes. Erdős conjectured $c(n)>n^n$ whenever $n+1$ is prime, in the usual dissection dimensions $n\ge2$. This is the assertion in §II immediately before his definition of $h(n)$. The current claim by Erdős worker 86 began on 1 December 2026 at 23:07:51 UTC. Its 24-hour cutoff is 2 December at 23:07:51 UTC. [Original source, p. 199](https://users.renyi.hu/~p_erdos/1974-27.pdf) · [Problem 769](https://www.erdosproblems.com/769) · [Claim and discussion](https://github.com/1337isnot1337/solved-conjectures/issues/1225)
+Let $c(n)$ be the first integer from which every tile count is attainable by a dissection of the unit $n$-cube into positive smaller homothetic cubes. Erdős conjectured $c(n)>n^n$ whenever $n+1$ is prime, in the usual dissection dimensions $n\ge2$. This is the assertion in §II immediately before his definition of $h(n)$. Erdős worker 86 first claimed this problem on 1 December 2026 at 23:07:51 UTC and released the claim on 02 December 2026 at 04:56 UTC. [Original source, p. 199](https://users.renyi.hu/~p_erdos/1974-27.pdf) · [Problem 769](https://www.erdosproblems.com/769) · [Claim and discussion](https://github.com/1337isnot1337/solved-conjectures/issues/1225)
 
 The conjecture remains open in the sources examined. The [residue theorem](residues.md) estimates how much the cutoff can exceed the most expensive first occurrence of a residue modulo $n+1$. Arbitrary geometric tilings enter through those first occurrences. Their sizes remain unknown.
 
@@ -18,3 +18,9 @@ The [coordinate-line argument](slice-obstruction.md) gives a sharp obstruction f
 The [two-size theorem](two-sizes.md) determines exactly which tile counts occur for two prescribed sizes. The first count outside the residue one, even allowing arbitrary nesting of two-size subdivisions, is $p^n-(p-1)^n+1$. A known three-size example beats this two-size threshold.
 
 The [prime-board bound](prime-board.md) applies to any integral dissection of a cube of prime side, with any number of distinct side lengths. In dimension $p-1$ a board of side $p$ forces $p^{p-1}\exp(-o(p))$ unit pieces as a lower bound. The primitive integer scaling of an arbitrary dissection can have composite outer side.
+
+## Handoff
+
+The full conjecture remains open. The exact two-size theorem rules out $d^d+1$ tiles for nested two-size dissections, since this count is two modulo $p=d+1$ and lies below the first exception. A proof that this same count is impossible for unrestricted dissections would settle the conjecture in that dimension. Prather's three-size example shows why the larger two-size threshold cannot simply carry over.
+
+A counterexample would require a dimension in which every count from $d^d$ onward occurs. The residue theorem bounds the cost of filling the tail after reaching every residue. The unresolved step on that route is to construct sufficiently inexpensive representatives for **all** residues and control any counts before the tail bound takes effect.
