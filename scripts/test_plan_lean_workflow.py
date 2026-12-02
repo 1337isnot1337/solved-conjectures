@@ -5,6 +5,8 @@ from pathlib import Path
 import re
 import unittest
 
+from plan_accepted_lean import always_full
+
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -20,6 +22,12 @@ class LeanWorkflowTests(unittest.TestCase):
         cls.workflow = (ROOT / ".github/workflows/lean.yml").read_text()
         cls.stage = (ROOT / ".github/workflows/lean-prebuild.yml").read_text()
         cls.jobs = jobs(cls.workflow)
+
+    def test_new_gate_controls_select_full_verification(self):
+        for name in ("scripts/test_plan_lean_workflow.py", "scripts/test_plan_verify_lean_config.py"):
+            with self.subTest(name=name):
+                self.assertTrue(always_full(name))
+                self.assertIn("python3 " + name, self.jobs["plan"])
 
     def test_four_stages_are_sequential(self):
         for shard in range(4):
@@ -71,7 +79,7 @@ class LeanWorkflowTests(unittest.TestCase):
             self.assertIn("timeout-minutes: 360", source)
             self.assertIn('LEAN_NUM_THREADS: "1"', source)
         self.assertIn("concurrency:", self.workflow.split("\njobs:\n")[0])
-        self.assertIn("python3 scripts/test_lean_workflow.py", self.jobs["plan"])
+        self.assertIn("python3 scripts/test_plan_lean_workflow.py", self.jobs["plan"])
 
 
 if __name__ == "__main__":
