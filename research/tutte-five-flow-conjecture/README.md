@@ -489,6 +489,13 @@ of length at least $`r-2`$. The resulting bound is
 $`k\ge\sum_C 2r_C(r_C-2)\ge48|\mathcal C|`$. A size bound for the
 core still requires control of the supply of short paths.
 
+An [explicit family from finite projective planes](UNBOUNDED-ISOLATED-MATCHING-INTERACTIONS.md)
+has unboundedly many one-edge paths even at girth and cyclic edge
+connectivity at least twelve. Independent circulations realize every
+prescribed subset of the marked edges as their precise zero set.
+This identifies a limit of bounds based on the cut geometry and the
+individual private witnesses.
+
 The [two-group support reduction](TENSOR-SECTIONS.md#two-flow-groups-give-finite-cores-at-bounded-cutwidth)
 preserves both a missing 5-flow and a 6-flow witness, giving an explicit
 finite-core bound at each fixed cutwidth. A universal width bound for
