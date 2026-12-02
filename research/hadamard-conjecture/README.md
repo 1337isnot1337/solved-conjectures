@@ -386,3 +386,5 @@ actions, including the 12 matrices squaring to minus the identity
 and the 16 of order three with trace minus two. It also checks all
 four sign choices of the phase obstruction, with a positive control
 on the smaller grid. The written proof gives the all-size conclusion.
+
+For a separate search tool, see the [exact necessary quotient-profile catalogue](quotient-profiles/README.md), which provides portable fixed-fibre enumeration and defect-preserving projections for the existing quotient search models.
