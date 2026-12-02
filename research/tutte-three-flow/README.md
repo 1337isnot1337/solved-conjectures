@@ -840,4 +840,6 @@ For a cap whose only four-edge cut isolates its four-port root, every root presc
 
 A failed four-port prescription on any fixed surface, or without a genus restriction, forces failure of a single nine-port test: all nine currents directed out of the root. The witness is simple and five-edge-connected with quintic ordinary vertices, nine distinct owners and no nontrivial cut smaller than eight. Keeping near-planarity throughout adds only the case of an eight-port root whose sole minority is also its unique planarizing edge. [Reduction to nine equal ports](NINE-EQUAL-PORTS-SUFFICE-FOR-THE-FOUR-PORT-PROBLEM.md).
 
+All nine root currents can be directed outward if the ordinary graph becomes bipartite after deleting at most one edge. Every remaining nine-port obstruction must have interior odd cycles that no one edge meets. [Matching proof for nearly bipartite interiors](BIPARTITE-INTERIORS-AT-NINE-EQUAL-PORTS.md).
+
 On the Klein bottle, a one-sided dual loop, or a one-sided digon crossing edges with a common endpoint, permits a projective-plane drawing of the original graph. In a cap with only the root four-cut, a planarizing edge whose endpoint shares a face with the root after deletion can be directed either way while every root prescription extends. [Short dual curves and the cofacial extension](SHORT-DUAL-CURVES-AND-A-COFACIAL-PLANARIZING-EDGE.md).
