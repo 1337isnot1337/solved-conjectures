@@ -39,3 +39,20 @@ For $`p=6`$ or $`p=7`$ this classifies all choices of S. The cover has a five-fl
 At larger p the argument settles every case in which S or its complement has size at most three. The remaining cases and a common trace on the original graph are open.
 
 The need to test all three pairs already occurs on two disjoint ordinary cycles joined by a bridge. Mark two edges on the first cycle and one on the second. When each cycle has an odd number of its edges shifted, its lift is a single cycle. Orient the two lifted bridges oppositely between the two lifted cycles and give them current two. On each cycle direct both arcs from the incoming bridge to the outgoing bridge with current one. This is a nowhere-zero three-flow. When one cycle has even shift parity, it lifts to two cycles, each attached to the rest by a single bridge. Thus two of the three pair covers flow, while the triple cover has a bridge.
+
+## Why the same contractions can vanish on every odd number of sheets
+
+A cyclic cover shifting the three edges together by one sheet has count $`\mathrm{tr}(T^L)`$ in degree L. The two-sheet theorem therefore gives flows in every even degree by pullback. For odd degrees the six-port linear conditions admit the following explicit obstruction.
+
+For a triple x of nonzero field elements let $`n(x)`$ count its unordered pairs with sum zero. On rows with equal triple sums set
+```math
+ T_0(x,y)=(2-n(x))n(y)-\det\big(\boldsymbol1_{x_i=y_j}\big)_{1\le i,j\le3},
+```
+and set the entries to zero when the sums differ. This belongs to the six-port partition space. Each summand of $`n(y)`$ tests that one pair vanishes and the other four positions sum to zero. Each product of one opposite-pair test in x and one in y leaves the two remaining values equal by total balance. Each permutation term of the determinant connects three pairs of labels.
+
+The only possible counts are zero, one and two. Count one is equivalent to the three entries being distinct. In that case the triple consists of an opposite pair and its remaining entry t, which equals the total. For each nonzero t the six such triples are permutations of $`(t,2t,-2t)`$. The determinant is supported only when y permutes a distinct x. There its sign is the permutation sign. Consequently the entries of $`T_0`$ are nonnegative. A positive transition strictly increases n, except at level one, where it goes exactly to the three permutations of the opposite parity with weight two. A closed walk stays at level one, and each of the four possible totals contributes a weighted complete bipartite graph with parts of size three. Its two nonzero eigenvalues are six and minus six. Thus for every positive integer L,
+```math
+                  \mathrm{tr}(T_0^L)=4\big(6^L+(-6)^L\big).
+```
+
+All three matched-coordinate sums are positive. One can fix any coordinate of a distinct triple and transpose the other two. The tensor also pairs positively with every reconnection that joins a pair of labels within each shore and joins the two remaining labels across the shores. Put t on the unmatched positions and choose the ordering of the opposite pairs so that the permutation is odd. Hence these positivity tests and all six-port partition identities together permit vanishing in every odd degree, even as the even-degree counts grow exponentially. Whether an actual graph in the minimum-counterexample setting can have this behavior remains open.
