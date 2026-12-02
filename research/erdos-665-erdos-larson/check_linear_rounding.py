@@ -41,7 +41,45 @@ def check(q):
     return count
 
 
+def check_upper_intervals(q):
+    from math import comb
+    from check_exceptional_lines import projective_lines
+
+    lines = projective_lines(q)
+    full = (1 << len(lines)) - 1
+    cases = 0
+    for e in range(1, 6):
+        selected = [lines[m * q] for m in range(e)]
+        targets = [lines[m * q + m * m % q] for m in range(e)]
+        attained = set()
+        for step in range(e + 1):
+            if step:
+                selected[step - 1] = targets[step - 1]
+            union = 0
+            for line in selected:
+                union |= line
+            retained = full ^ union
+            for j in range(e + 1):
+                if j:
+                    private = selected[j - 1]
+                    for line in selected:
+                        if line != selected[j - 1]:
+                            private &= ~line
+                    assert private
+                    retained |= private & -private
+                sizes = [(line & retained).bit_count() for line in lines]
+                assert min(k for k in sizes if k >= 2) == q + 1 - e
+                assert (q + 1 - e) * (q + 1) > retained.bit_count()
+                attained.add(len(lines) - retained.bit_count())
+                cases += 1
+        assert attained == set(range(e * q - comb(e, 2), e * q + 2))
+    return cases
+
+
 if __name__ == "__main__":
     print("Verified point counts and minimum block sizes for",
           sum(check(q) for q in (7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43)),
           "explicit restrictions.")
+    print("Verified all exceptional hole intervals using",
+          sum(check_upper_intervals(q) for q in (19, 23, 31)),
+          "explicit restrictions in three prime planes.")

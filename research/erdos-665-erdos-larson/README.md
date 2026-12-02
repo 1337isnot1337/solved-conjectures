@@ -82,6 +82,25 @@ For every fixed positive deficit at most one, the [exact list of possible sizes]
 
 The [frequency over division rings](linear-frequency.md) gives the exact leading asymptotic for every fixed positive deficit.
 
+The [upper-rounding criterion](upper-rounding.md) determines exactly which numbers of holes permit a block minimum above the pencil average in a given plane, when the number of holes is at most a fixed multiple of the plane order.
+
+The [sparse signed constructions and agreement bound](signed-sparsity.md) give cubic total absolute weight for marked pair designs and constrain the overlaps needed by any solution with negative coefficients.
+
+## Worker 14 handoff
+
+The campaign paused with the full conjecture open. The strongest unrestricted conclusions are the equivalence above and the [positive-density failure for every constant below four](density.md). The [asymptotic frequency](linear-frequency.md) and [two-rounding bound](linear-optimum.md) apply to representations over division rings. An abstract projective plane need not have such coordinates.
+
+The computations for earlier checkpoints are also available here. Run each with Python 3 from this directory.
+
+| Argument | Reproducible check |
+| --- | --- |
+| Interpolation in small planes | [Enumerate retained sets and interval steps](check_interpolation.py) |
+| Fractional completions and one pinned exterior point | [Check all point and pair counts](check_fractional.py) and [check pinned matchings](check_marked.py) |
+| Transitivity and central collineations | [Check divisor relations](check_fitting.py) and [check central certificates](check_central.py) |
+| Character constraints | [Evaluate the character bounds](check_characters.py) |
+| Signed designs and the positivity obstruction | [Check insertions, agreement bounds, matchings, and the matrix example](check_signed_sparsity.py) |
+| Lower and upper rounding | [Construct plane restrictions and check their block sizes](check_linear_rounding.py) |
+
 ## Remaining question
 
 Does the set of orders of planes admitting these bounded intersections have bounded gaps for some fixed $K$? Prime-power orders supply such sets through conics, but have arbitrarily long gaps. The embedding theorem gives a conditional negative answer if all plane orders are prime powers. The equivalence above supplies neither an unconditional gap theorem nor planes of non-prime-power order.
