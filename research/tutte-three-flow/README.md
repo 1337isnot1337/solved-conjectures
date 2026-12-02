@@ -89,6 +89,8 @@ If there are no three disjoint odd cycles, [triangle packing bounds the order an
 
 [Every reversal-invariant set of balanced port signs is the complete boundary support of a connected simple quintic fragment](EVERY-BALANCED-REVERSIBLE-SUPPORT-HAS-A-QUINTIC-REALIZATION.md). The explicit replacement uses $`O(p2^p)`$ vertices on $`p`$ ports. Some supports require $`\Omega(2^p/p)`$ vertices. It preserves feasibility under arbitrary gluings, while its interior can contain two- and three-edge cuts.
 
+[The replacement can have a three-vertex-connected interior](THREE-VERTEX-CONNECTED-QUINTIC-REALIZATION-OF-EVERY-BOUNDARY-SUPPORT.md), even after every physical port is erased. The same order bounds hold. A cubic bipartite prism carries the equations, and two simple quintic building blocks preserve the complete boundary support and eliminate all one- and two-edge cuts. The accompanying generator outputs the graph and its labelled port owners.
+
 For a [six-port shore supporting at most five balanced types](TENSOR-SECTIONS.md#a-six-port-support-bound-gives-a-four-port-reduction),
 closing a suitable port pair gives a four-port fragment with a
 missing type and a 4-edge-connected cap. In a vertex-minimal
