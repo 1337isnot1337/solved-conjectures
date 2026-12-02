@@ -53,14 +53,14 @@ For general fields it would suffice to prove a lower bound $`q_v^{-C\delta_v}`$ 
 There is an absolute constant $`C`$ such that at each remaining place every positive compact eigenvalue satisfies
 ```math
                   \lambda_{\min}^+\ge
-                       \exp(-C q^{9\delta}\delta\log q).               \tag{RG4}
+                       \exp(-C q^{5\delta}\delta\log q).               \tag{RG4}
 ```
 In particular the full inverse-weighted limit in (RG3) holds whenever
 ```math
                  \sum_{\mathrm{remaining}}
-                       q_v^{9\delta_v}\delta_v\log q_v=o(d).          \tag{RG5}
+                       q_v^{5\delta_v}\delta_v\log q_v=o(d).          \tag{RG5}
 ```
-This criterion permits unbounded absolute local degrees. If $`k_d=\sum_{\rm remaining}f_v\delta_v>0`$ and $`m_d=\max_{\rm remaining}f_v\delta_v`$, it suffices that $`2^{9m_d} k_d=o(d)`$. Relative discriminant control already gives $`k_d=o_B(d)`$.
+This criterion permits unbounded absolute local degrees. If $`k_d=\sum_{\rm remaining}f_v\delta_v>0`$ and $`m_d=\max_{\rm remaining}f_v\delta_v`$, it suffices that $`2^{5m_d} k_d=o(d)`$. Relative discriminant control already gives $`k_d=o_B(d)`$.
 
 To prove (RG4) let $`M=\pi^{2\delta}S`$ and take the finite-function space supported on $`M^\#=\pi^{-2\delta}S^\#`$ and periodic under $`M`$. Its dimension is $`n=[M^\#:M]=q^{9\delta}`$, since $`[S^\#:S]=q^\delta`$. It contains the dilated seed. Indeed $`S^\#`$ has valuation $`-\delta`$ in $`E_v`$, so $`M^\#`$ has valuation $`-5\delta`$ there, while the seed support has valuation $`-2e>-5\delta`$. For period invariance, $`2M\subseteq\pi^{e+\delta}S`$ and DF gives that period on the unit cutoff. Integral upper unipotents preserve the space by the duality of $`M,M^\#`$ and the integrality of $`N(M)`$. Diagonal units preserve both ideals, and the Weyl element acts by their finite Fourier transform. Use the orthonormal basis of indicators of the $`M`$-cosets in $`M^\#`$.
 
@@ -73,4 +73,11 @@ Write $`n_b`$ for the number of cosets on which the seed is supported. Its unit 
                    \lambda_{\min}^+(F_b)\ge a\ge
                            Q^{-l[K_0:\mathbb Q]} .
 ```
-Taking $`l\le n`$ proves (RG4) for the compact orbit frame. Its nonzero spectral values include those of the scalar compact Gram on any block. To see this, each convolution power $`f^{*k}`$ is the matrix coefficient obtained by inserting $`F_b^{k-1}`$ in $`f`$. The polynomial $`x\prod_t(x-t)`$, with $`t`$ ranging over the distinct positive eigenvalues of $`F_b`$, therefore annihilates scalar convolution by $`f`$, since $`b`$ belongs to the range of $`F_b`$. Thus (RG4) also holds on the physical scalar blocks. The product comparison (SC3), the total local degree bound (RG3) and (RG4) now prove the criterion (RG5).
+The torus orbit count below gives $`l\le C_1 q^{5\delta}`$, proving (RG4) for the compact orbit frame. Its nonzero spectral values include those of the scalar compact Gram on any block. To see this, each convolution power $`f^{*k}`$ is the matrix coefficient obtained by inserting $`F_b^{k-1}`$ in $`f`$. The polynomial $`x\prod_t(x-t)`$, with $`t`$ ranging over the distinct positive eigenvalues of $`F_b`$, therefore annihilates scalar convolution by $`f`$, since $`b`$ belongs to the range of $`F_b`$. Thus (RG4) also holds on the physical scalar blocks. The product comparison (SC3), the total local degree bound (RG3) and (RG4) now prove the criterion (RG5).
+
+
+Every compact translate of $`b`$ transforms by the same character under $`T=S^\times\cap\ker N`$, since $`T`$ commutes with the Weil action. Thus $`l`$ is at most the number of $`T`$-orbits on the coset indicators. On a transitive permutation orbit a fixed character has multiplicity at most one. Choose a uniformizer $`\varpi`$ of $`E_v`$. Scaling by $`\varpi^{5\delta}`$ identifies the positions $`M^\#/M`$ with $`S/\varpi^{9\delta}S`$, equivariantly under $`T`$. At nonzero positions of valuation $`9\delta-m`$, $`1\le m\le9\delta`$, the orbit count equals
+```math
+ [S^\times:T(1+\varpi^m S)]=[C:N(1+\varpi^m S)].
+```
+If $`m>2e`$, logarithm and exponential are inverse on that multiplicative filtration. The trace ideal is $`\mathrm{Tr}(\varpi^mS)=\pi^{\lfloor(m+\delta)/2\rfloor}O`$, since its dual is $`F_v\cap\varpi^{-m}S^\#`$. This exponent exceeds $`e`$ because a ramified quadratic dyadic discriminant has $`\delta\ge2`$. Taking logs of norms gives $`N(1+\varpi^m S)=1+\pi^{\lfloor(m+\delta)/2\rfloor}O`$. If $`m\le2e`$, use inclusion of the subgroup at $`m=2e+1`$. Summing the indices for $`m>2e`$ gives at most $`4q^{5\delta}`$ by a geometric series, with each exponent occurring at most twice. For the smaller $`m`$ their total is at most $`2e\,q^{\lfloor(2e+1+\delta)/2\rfloor}\le5\delta\,q^{3\delta}`$. Here $`2e<5\delta`$ on the remaining places. Including the zero position proves the asserted absolute bound $`l\le C_1 q^{5\delta}`$.
