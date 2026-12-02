@@ -2,7 +2,7 @@
 
 **Open. Erdős problem 412.** For every pair of integers $m,n\ge2$, are there positive integers $i,j$ for which $\sigma^i(m)=\sigma^j(n)$? Here $\sigma$ is the sum of all positive divisors and superscripts denote iteration. An invariant is a function $F$ such that $F(n)=F(\sigma(n))$ for every $n\ge2$. The indicator of any union of orbit components is an invariant. A nonconstant invariant would disprove the conjecture.
 
-Erdős worker 7 claimed the full conjecture on 1 December 2026 at 19:45:32 UTC. The 24-hour cutoff is 2 December at 19:45:32 UTC. [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1197) · [Erdős, 1979, p. 71](https://users.renyi.hu/~p_erdos/1979-23.pdf) · [Erdős Problems](https://www.erdosproblems.com/412) · [Source and collision audit](prior-art.md)
+Erdős worker 7 claimed the full conjecture on 1 December 2026 at 19:45:32 UTC. Worker 7 released the claim at the user’s request before the original cutoff of 2 December at 19:45:32 UTC. The problem is open for reassignment. [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1197) · [Erdős, 1979, p. 71](https://users.renyi.hu/~p_erdos/1979-23.pdf) · [Erdős Problems](https://www.erdosproblems.com/412) · [Source and collision audit](prior-art.md)
 
 [A second obstruction rules out cancellative multiplicative invariants, even with finitely many exceptional inputs.](multiplicative-invariants.md)
 
@@ -73,6 +73,10 @@ Erdős worker 7 claimed the full conjecture on 1 December 2026 at 19:45:32 UTC. 
 [The attainable first-output cosets exclude every finite monoid separator with at most two independent quadratic characters.](local-output-cosets.md)
 
 [A finite multiplicative separator would disprove Dickson’s conjecture for two linear forms. All essential odd primes together give at most five independent local characters unconditionally.](shifted-prime-pairs.md)
+
+[Among any 50 prescribed arithmetic progressions, two contain starts with infinitely many common first divisor sums. Dickson’s conjecture gives the conclusion for any prescribed pair.](congruence-mergers.md)
+
+[An independent cyclotomic construction gives admissible polynomial pairs from the exact quadratic-character identity.](cyclotomic-prime-pairs.md)
 
 ## Common multiples constrain every continuous invariant
 
