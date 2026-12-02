@@ -91,3 +91,38 @@ The grid zeros of $`G_m`$ and $`A_k`$ coincide. Off those zeros the ratio of $`|
  \log R_s(H_m)=\log|\mathop{\mathrm{Res}}(B_k,X^s-1)|+O_F(\log(2m)).
 ```
 Now $`M(B_k)=M(A_k)\le2\sum_i|[X^i]F|`$. Its degree is at most $`d+k`$ and it has no torsion zeros. Applying (EB4) and its elementary upper bound gives (EB5).
+
+## A large irreducible factor in each signed folding
+
+Let $`S`$ be an irreducible monic reciprocal nontorsion polynomial of degree $`n`$ with $`\log M(S)\le 1/1000`$. For every odd $`1\le j<n`$ and both signs $`\tau=\pm1`$, form the upper-half seed as above, so
+```math
+ (X^j-\tau)S=X^mF+\epsilon F^*,\qquad
+ (n+j+1)/2\le m\le n+j,\qquad g=\gcd(j,2m).
+```
+If $`g\le m/16`$, then, for sufficiently large $`n`$, at least one of $`F+F^*`$ and $`F-F^*`$ has a noncyclotomic irreducible factor other than $`X`$ of degree at least
+```math
+ c\,\frac{n^{1/3}}{\log^{5/3}(2n)}                                    \tag{EB6}
+```
+for an effective absolute $`c>0`$. In particular (EB6) holds simultaneously for both signs and every odd $`j\le n/32`$. The factor can depend on the multiplier. This restricts the factor degrees even if the total degrees and coefficient heights of the two folded polynomials are large.
+
+Write $`E`$ for the largest degree of a noncyclotomic irreducible factor other than $`X`$ of either folded polynomial, taking $`E=1`$ when there is none. The seed has degree less than $`n`$ and cannot be reciprocal up to sign, by the earlier argument. Hence both polynomials are nonzero and $`L=\log M(F+F^*)+\log M(F-F^*)\ge\log2`$. We will prove
+```math
+ \log R_{2m}(S)\ \ge
+ \ \big(m-g-C E^3\log^4(2E)\log(2m)\big)L
+ -g\log(2m/g).                                                        \tag{EB7}
+```
+
+Since $`g`$ is odd and divides $`m`$, the deleted grid points $`\zeta^{2m}=1`$, $`\zeta^j=\tau`$ are precisely the roots of $`X^g-\tau`$. Indeed the $`(j/g)`$th power permutes the $`(2m/g)`$th roots of unity and fixes both signs. All deleted points belong to the same signed half-grid $`\zeta^m=\tau^{m/g}`$. The product of $`|\zeta^j-\tau|`$ on the surviving grid is $`(2m/g)^g`$, by the same permutation and the derivative of $`X^{2m/g}-1`$ at $`\tau`$. The product of $`|S|`$ on the deleted grid is the absolute value of a nonzero integer resultant and is at least one. Therefore the sum of the logs of $`|(X^j-\tau)S|`$ on the surviving grid is at most $`\log R_{2m}(S)+g\log(2m/g)`$.
+
+On the two surviving half-grids, the folded polynomials are sampled up to sign. Their factors of type $`X`$ or cyclotomic contribute nonnegative total logs: each surviving half-grid is the full zero set of a monic integer polynomial, and none of its remaining points is a zero. Content contributes at least $`m-g`$ times its log. For a remaining primitive irreducible factor $`Q`$ of degree $`e`$, put $`H=\log M(Q)>0`$. The proof of (EB4) on the full signed grid gives the error $`C e^3(1+H)\log(2e)\log(2m)`$. In the half-grid with deletions, remove in addition at most $`gH+e\log2`$, by the upper resultant bound at $`X^g=\tau`$. For a nonmonic primitive factor, $`H\ge\log2`$. The same holds for a monic one with nonunit nonzero constant term. For the remaining nontorsion units Dobrowolski's lower bound gives $`H^{-1}\le C\log^3(2e)`$. Consequently the total contribution per factor is at least
+```math
+ \big(m-g-C e^3\log^4(2e)\log(2m)\big)H.
+```
+This error is relative to that factor's own log measure. Summation with multiplicities costs no additional factor depending on the total degree. This proves (EB7). [Dobrowolski's theorem](https://doi.org/10.4064/aa-34-4-391-401).
+
+If $`g\le m/16`$ and the error coefficient in (EB7) is at most $`m/8`$, it gives $`\log R_{2m}(S)/m\ge(\log2)/2`$, using the increase of $`x\log(2/x)`$ on $`0<x\le1/16`$. On the other hand the [Vandermonde period bound](degree-uniform-average-of-cyclic-resultants.md#the-period-of-the-first-exponential-count) with $`J=100`$ gives
+```math
+ \frac{\log R_{2m}(S)}m\le
+ \frac nm\frac{\log100}{99}+\frac{202}{3}\log M(S)<\frac15.
+```
+Hence $`C E^3\log^4(2E)\log(2m)>m/8`$. Since $`n/2<m<2n`$ and $`E<n`$, this implies (EB6), ruling out the conventionally empty case in sufficiently large degree.
