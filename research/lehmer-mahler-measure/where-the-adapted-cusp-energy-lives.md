@@ -83,3 +83,27 @@ For any fixed $`s>0`$ weight the cusp Gram by $`Y^s`$, writing the resulting ope
                                                                          \tag{EL8}
 ```
 Tilting by the $`s`$th power gives independent gamma variables of shape $`2+s`$ and the same rate. The numerator in the conditional expectation is $`m(s)^d`$ times the tilted retention probability, which is at least $`1-(4\pi/((1+s)r))^d`$ by the inverse moment. Consequently $`(\Phi(G_{C,s})/\Phi(G_C))^{1/d}\to m(s)`$. EL7–EL8 determine the upper height tail and all fixed positive height moments of this cusp contribution. Estimating the synthesis on the rest of the quotient is still necessary for the global period bound.
+
+## The lower height tail
+
+For $`0<q<1`$, retain the definition $`G_{C,-q}=hL\,\mathcal T^*1_C Y^{-q}\mathcal T`$. For the same two choices of $`\Phi`$,
+```math
+ \lim_{d\to\infty}\left(\frac{\Phi(G_{C,-q})}{\Phi(G_C)}\right)^{1/d}
+       =m(-q)=(4\pi)^q\Gamma(2-q).                                     \tag{EL9}
+```
+In a pure binary row of norm $`A`$, the height is $`Y=(\prod T_j)/A`$. Extending its integral down to zero gives the untruncated, unweighted row weight times $`A^q m(-q)^d`$. Put $`p_d=F_d(-\log D)`$, the fraction of the unweighted unit row retained on $`C`$. Divide by $`\Phi(G_{(1)})`$ and apply the pure-binary comparison used for EL6. The result is at most
+```math
+ \frac{m(-q)^d}{p_d}
+    \sum_{\mathfrak n}\frac{\tau_F(\mathfrak n)^2}{(N\mathfrak n)^{2-q}}
+  =\frac{m(-q)^d}{p_d}\frac{\zeta_F(2-q)^4}{\zeta_F(4-2q)} .
+```
+The Euler factor is $`\exp(o_{B,q}(d))`$ for every fixed $`q<1`$. On the entire cusp $`Y^{-q}\le D^q`$, so the weighted mixed trace divided by the unweighted unit norm is at most $`C_B^d D^{q-1}`$ by FC1. Its degree-root tends to zero. Combining pure and mixed upper bounds as for EL6 gives the required upper limit. For the lower limit retain only the unit-ideal output rows. Tilting their gamma densities by $`T_j^{-q}`$ gives shape $`2-q>1`$, and the inverse moment bounds the discarded probability by $`(4\pi/((1-q)r))^d`$. Finally $`p_d\to1`$ and $`\Phi(G_C)/\Phi(G_{(1)})=\exp(o_B(d))`$.
+
+Put $`x_0=\ell_*-1`$. In the following interval the lower tail has the unit-row rate:
+```math
+ \lim_{d\to\infty}-\frac{1}{d}\log
+ \frac{\Phi(G_{C\cap\{Y\le e^{dx}\}})}{\Phi(G_C)}
+ = I(x),\qquad
+ I(x)=\sup_{s>-2}\{sx-\log m(s)\},\qquad x_0\le x<\ell_* .           \tag{EL10}
+```
+Indeed the Gram of the indicated region is at most $`e^{dqx}G_{C,-q}`$ in positive order. Optimizing EL9 over $`0<q<1`$ gives the rate lower bound $`I(x)`$ in this interval, including $`x_0`$ by taking the limit $`q\uparrow1`$. Here $`(\log m)'(-1)=\psi(1)-\log(4\pi)=\ell_*-1`$. For the reverse bound retain the positive unit-row Gram. Tilt a unit row to mean log $`x-\epsilon`$ and restrict the average log to $`[x-2\epsilon,x]`$, which is entirely above $`-\log r`$ eventually. Changing measure back and letting $`\epsilon\downarrow0`$ gives the matching exponent, by the same law of large numbers as for EL7. For fixed $`x<x_0`$ the same arguments bound the lower limit of the rate by $`-x-\log(4\pi)`$ and its upper limit by $`I(x)`$. At those heights the two exponents differ. The mixed-term and ideal-sum estimates used for EL9 both lose their saving at $`q=1`$.
