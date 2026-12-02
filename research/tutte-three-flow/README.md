@@ -103,6 +103,8 @@ With two repeated port owners, at least eight of the nine six-port exchanges ext
 
 On the smaller side outside that pinned cut, exactly seventeen of the twenty-one seven-port boundary types extend. The two unpinned crossing edges end at the same ordinary vertex and the pinned edge ends elsewhere. [Exact seven-port support and two-copy proof](SEVENTEEN-TYPES-OUTSIDE-A-PINNED-FIVE-CUT.md). Replacing the three crossing edges by one now excludes this cut. Thus the six-port remainder supports all nine exchanges when the deleted vertices have distinct neighbors and exactly eight when they share a neighbor. In the latter case its sole defective wiring has a cubic vertex at which each incident edge can separately be the unique zero for the missing prescription. [Replacement and exact exchange supports](A-MISSING-SIX-PORT-EXCHANGE-REQUIRES-COINCIDENT-OWNERS.md).
 
+Deleting the common neighbor and the two double port owners leaves seven ports with **seven distinct owners** and an ordinary odd cycle. A coincidence would create a two-edge cut; merging the coincident labels on its smaller side extends a forbidden boundary pair across the cut. [Seven distinct owners beyond the common neighbor](SEVEN-DISTINCT-OWNERS-BEYOND-THE-COMMON-NEIGHBOR.md).
+
 For a [six-port shore supporting at most five balanced types](TENSOR-SECTIONS.md#a-six-port-support-bound-gives-a-four-port-reduction),
 closing a suitable port pair gives a four-port fragment with a
 missing type and a 4-edge-connected cap. In a vertex-minimal
