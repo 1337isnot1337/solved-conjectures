@@ -1,0 +1,1 @@
+r=Mod(x,x^8+6*x^4-3);h=r^2;c=(r^4+3)/2;t='t;P=1+c*h*t;Q=1+h*t;if(lift(P^2-Q^3+h^3*(t^3-t))!=0,error("identity"));if(c^2!=3,error("sqrt"));if(norm(1+h)!=16||norm(h)!=9,error("norm"));if((1+c*h*t)*(1-c*t/h)!=1-2*h*t-3*t^2,error("differential"));print("Curve identity, conjugate norms, differential identity verified exactly in degree eight")
