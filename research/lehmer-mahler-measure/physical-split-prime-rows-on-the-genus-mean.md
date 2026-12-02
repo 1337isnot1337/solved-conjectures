@@ -45,4 +45,21 @@ Here $`V_{\rm src}=D^{3/2}\zeta_F(2)/\pi^d`$, and $`(\kappa')^{-1}\le C_B^d`$. T
 
 The number of possible prime powers in this window is at most the number of integral ideals of norm below $`5^{d/2}`$, which is at most $`5^d\zeta_F(2)\le C^d`$. For each nonidentity orbit take one reaching prime power. Apply MR3 also at its preceding exponent, subtract the functionals, and use $`A^4\le 5^{2d}`$. Sum the resulting inequalities, paying at most an exponential factor for their number. This procedure permits overlaps of the geometric patches. It follows that the norm squared is at least $`c_B'^d/(h^2L^2D^2)`$ times the sum of the squared symmetric coordinate functionals over these orbits, with $`|\xi(1)|^2`$ for the identity. On the input subspace of functions supported on the reached labels and constant on each inversion orbit, this sum is at least $`h\|\xi\|^2`$. The subspace has dimension $`m`$, so the min-max principle proves the claimed singular-value bound.
 
+## Composite probes separate squareclasses
+
+Allow every integral ideal $`\mathfrak t=\prod_{\mathfrak p}\mathfrak p^{k_{\mathfrak p}}`$ supported on good split primes. At physical cutoff $`v\ge1/D`$, the rank is also at least the number of distinct classes in $`C_E/C_E^2`$ represented by
+```math
+    b_{\mathfrak t}=\prod_{\mathfrak p}g_{\mathfrak p}^{k_{\mathfrak p}},
+    \qquad N\mathfrak t\le\sqrt{Dv}.                                    \tag{MR4}
+```
+For each distinct such squareclass reached with $`N\mathfrak t<5^{d/2}`$, the genus-mean map has a squared singular value of at least $`c_B^d/(hL^2D^2)`$. This gives a second lower bound on the number of singular values at this scale. A single composite ideal can reach a squareclass absent from all the available individual prime powers.
+
+Indeed the normalized functionals in MR2 multiply as group-algebra elements at distinct primes, by independence of the finite orbital integrals. Subtract the preceding exponent independently at each prime dividing $`\mathfrak t`$. Up to one common quadratic sign the resulting functional is
+```math
+ \xi\longmapsto\sum_{\delta_{\mathfrak p}\in\{-1,1\}}
+       \xi\!\left(\prod_{\mathfrak p\mid\mathfrak t}
+                          g_{\mathfrak p}^{\delta_{\mathfrak p}k_{\mathfrak p}}\right).
+```
+The unit ideal gives evaluation at the identity. Every term lies in $`b_{\mathfrak t}C_E^2`$, and repetitions have positive integer multiplicity. Distinct squareclasses have disjoint nonempty supports, proving MR4 by triangularity. In the protected window MR3 holds for each composite ideal by the same finite scaling, positivity of the norm forms and embedded-cusp calculation. The differenced functional uses at most $`2^{\#\{\mathfrak p\mid\mathfrak t\}}\le N\mathfrak t`$ evaluations at ideals dividing $`\mathfrak t`$. Their number and the total number of ideals in the window cost at most $`C^d`$ in the squared bound. The coefficient vectors of the chosen squareclass functionals are orthogonal and each has ordinary squared coordinate norm at least one. On their span the sum of squared functional values is therefore at least $`h\|\xi\|^2`$ in the probability norm, giving the singular-value assertion by min-max.
+
 The number of distinct classes reached by small prime powers and the size of the product outside the protected window both depend on the field. These results give neither a uniform fraction of all binary classes nor a lower bound at the conjectural Salem gap scale.
