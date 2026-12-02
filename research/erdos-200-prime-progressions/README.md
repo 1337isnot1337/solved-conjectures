@@ -10,5 +10,6 @@ For each positive integer $`N`$, let $`L(N)`$ be the maximum length of an increa
 - [Upper-bound sieve weights](local-majorants.md) extends the cutoff obstruction to arbitrary pointwise majorants on the residue product.
 - [Upper count for prime progressions](progression-count.md) bounds the actual number of progressions at logarithmic length.
 - [Rough squarefree progressions](rough-progressions.md) constructs logarithmic-length progressions passing the small-prime and squarefree tests at near-minimal height.
+- [Prime multiplier construction](prime-multiplier.md) raises the small-prime cutoff to almost $`k\log k`$ at the same leading log-height.
 
 The prime number theorem and the primorial divisibility test give the classical $`L(N)\le(1+o(1))\log N`$. Green–Tao establishes $`L(N)\to\infty`$. An affirmative answer would determine that even the largest prime progression at height $`N`$ occupies a vanishing fraction of this elementary log-height bound. In the inverse formulation, if $`M_k`$ is the least possible largest term, it asks whether $`\log M_k/k\to\infty`$.
