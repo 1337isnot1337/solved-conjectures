@@ -1,4 +1,4 @@
-import Conjectures.ErdosPinnedDistance
+import Conjectures.ErdosPinnedDistanceTheorem
 import Mathlib.Geometry.Euclidean.Sphere.Basic
 
 /-! Compare the two one-third conclusions with their geometric formulations. -/
@@ -85,6 +85,9 @@ theorem geometricStatement_iff : geometricStatement ↔ MeanGap := by
     have hm := h P hN (hg.imp (noThree_iff P).mpr (noFour_iff P).mpr)
     have coeff (x : ℝ) : (1 + 3 * η) * x / 3 = (1 / 3 + η) * x := by ring
     simpa only [coeff, totalCount, positiveDistances_ncard] using And.intro hm (large_pin_of_mean hm)
+
+/-- Both bounds in the geometric formulation of Erdős’s one-third question. -/
+theorem erdos_one_third_geometric : geometricStatement := geometricStatement_iff.mpr meanGap
 
 end
 end ErdosPinnedDistances.StatementCheck
