@@ -85,6 +85,8 @@ A [bipartite six-port shore](BIPARTITE-SIX-PORT-SHORES-AND-ODD-CYCLE-PACKING.md)
 
 A [minimum counterexample contains two vertex-disjoint odd cycles](TWO-VERTEX-DISJOINT-ODD-CYCLES-IN-THE-MINIMUM.md). Any vertex separator of order at most three produces a cut of size at most six with an odd cycle on each shore. The Lovász classification and a degree count show that every four-vertex-connected simple regular graph of odd degree at least five is bipartite or contains a disjoint pair.
 
+If there are no three disjoint odd cycles, [triangle packing bounds the order and a boundary matroid tests prescribed divergences](TRIANGLE-PACKING-GENUS-AND-BIPARTITE-BOUNDARY-MATROID.md). Deleting $`a`$ vertices and $`b`$ edges to reach Euler genus $`g`$ gives $`n\le6a+2b+4g+16`$. In any genus, two odd cycles of total length $`t`$ leave at most $`3t`$ physical ports, and the feasible inward sets for fixed bipartition divergences are exactly the bases of a representable matroid on those ports. Two disjoint triangles require at most 81 field elements over the field of order 59049 plus the pivot labels.
+
 For a [six-port shore supporting at most five balanced types](TENSOR-SECTIONS.md#a-six-port-support-bound-gives-a-four-port-reduction),
 closing a suitable port pair gives a four-port fragment with a
 missing type and a 4-edge-connected cap. In a vertex-minimal
