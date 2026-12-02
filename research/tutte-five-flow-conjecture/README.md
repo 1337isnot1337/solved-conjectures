@@ -1,6 +1,6 @@
 # Tutte’s 5-flow conjecture
 
-With nine uncut edges, a smallest counterexample must have a cyclic cut of size at most nine or a cyclic **eleven-edge** cut whose inside meets exactly four uncut edges. Six distinct eleven-edge cuts are necessary when the nine uncut edges have disjoint cross-neighbor sets and the smaller cyclic cuts are absent. [Uncrossing the paired Hall witnesses](UNCROSSING-THE-TWELVE-EDGE-HALL-CUTS.md).
+With nine uncut edges, a smallest counterexample must have a cyclic cut of size at most nine or a cyclic **eleven-edge** cut whose inside meets exactly four uncut edges. Six distinct eleven-edge cuts are necessary when the nine uncut edges have disjoint cross-neighbor sets and the smaller cyclic cuts are absent. Each eleven-cut is a bond whose two shores have disjoint boundary supports of at least 45 projective types each. [Uncrossing the paired Hall witnesses](UNCROSSING-THE-TWELVE-EDGE-HALL-CUTS.md).
 
 Positive cross currents of integer sum five at unmarked vertices have an exact matching test with at most $`12k`$ terminal columns for $`k`$ uncut matching edges. In the nine-edge equality case, for every three defects with disjoint cross-neighbor sets, a counterexample must have a cyclic cut of size at most nine or a marked cut of size eleven or twelve with prescribed defects on its shores. In the absence of the smaller cuts, at least three distinct marked cuts are required. [Capacitated matching and marked cuts](CAPACITATED-BIPARTITE-FLOW-AND-MARKED-SEPARATORS.md).
 
