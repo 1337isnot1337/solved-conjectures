@@ -30,7 +30,7 @@ All exponents on $n$ are negative after the substitution, and the constants are 
 
 ## 3. Using an endpoint's distances to prevent a large sumset loss
 
-Set $a_0=\min A$ and $V=(A-a_0)\setminus\{0\}$. It contains exactly $h-1$ realized positive distances. The reason to use this list rather than all distances on the line is that $|V-A|\le|A-A|\le2n+1$; no bound on the triple sumset of $A$ is needed.
+Set $a_0=\min A$ and $`V=(A-a_0)\setminus\{0\}`$. It contains exactly $h-1$ realized positive distances. The reason to use this list rather than all distances on the line is that $|V-A|\le|A-A|\le2n+1$; no bound on the triple sumset of $A$ is needed.
 
 Among the $h-1$ labels in $V$, at least $(h-1)/3$ occur at most $3h/4$ times on the seed line, since the total number of pairs on that line is $h(h-1)/2$. Call this sublist $W$. On each other occupied horizontal line the number of pairs at one distance is at most the number of points on it, by the maximum-degree-two bound. Thus the total horizontal multiplicity of a label in $W$ is at most $n-h/4$. To become heavy, each label in $W$ must acquire at least $h/4$ nonhorizontal pairs.
 
@@ -42,7 +42,7 @@ For $h\ge C n^{10/11}$ the first term is at most $C^{-11/3}$ and the others tend
 
 ## Consequence and remaining obstruction
 
-Together with the [arbitrary circle result](132-ordinary-circles.md) and [Pach–de Zeeuw's bound for a fixed-degree nonlinear noncircular curve](https://arxiv.org/abs/1308.0177), this excludes macroscopic concentration on any bounded-degree plane algebraic curve in a sequence with only one rare distance. Indeed every line contains $O(n^{10/11})$ points, every circle contains $O(n/\log n)$, and each other irreducible component of degree bounded by $d$ contains $O_d(n^{3/4})$ points under the same pair budget. A degree-$d$ curve has at most $d$ components, so it carries only $O_d(n/\log n)$ points. Isolated real points in a component are covered by the same nonlinear-curve theorem or contribute only a degree-dependent constant.
+Together with the [arbitrary circle result](132-ordinary-circles.md) and [Pach–de Zeeuw's bound for a fixed-degree nonlinear noncircular curve](https://arxiv.org/abs/1308.0177), this excludes macroscopic concentration on any bounded-degree plane algebraic curve in a sequence with only one rare distance. Indeed every line contains $O(n^{10/11})$ points, every circle contains $O(n/\log n)$, and each other irreducible component of degree bounded by $d$ contains $O_d(n^{3/4})$ points under the same pair budget. A degree-$`d`$ curve has at most $d$ components, so it carries only $O_d(n/\log n)$ points. Isolated real points in a component are covered by the same nonlinear-curve theorem or contribute only a degree-dependent constant.
 
 The known [one-rare-distance structural constraints](https://erdosproblems.ai/wiki/research/erdos_132/one_rare_asymptotics) do not force any macroscopic part of a large convex layer to lie on a fixed-degree curve. This argument works with exact line slices; replacing them with thin neighborhoods does not preserve the signed subtraction budget or the exact hyperbola incidences. Establishing a useful replacement for that budget in genuinely nonalgebraic convex position is not resolved here.
 

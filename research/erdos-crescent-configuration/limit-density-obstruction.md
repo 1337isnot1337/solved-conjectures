@@ -49,7 +49,7 @@ Now the autocorrelation is continuous at zero by continuity of translation in th
 ```
 For every smooth test function bounded by one (compactly supported on the line, periodic on the quotient), its integral against the distributional derivative of p is bounded in absolute value by the limit inferior of the corresponding integral-norm difference quotients along these shifts. This follows by moving the difference quotient onto the smooth test function. The supremum over tests is the total variation, so
 ```math
-\operatorname{Var}(p)\ \le\ 2\int p^2.
+\mathop{\mathrm{Var}}(p)\ \le\ 2\int p^2.
 ```
 On the original circle, the quotient and original densities have equal total variation, because a period is multiplied by m on the quotient while the original has m periods. The integral of the square on the quotient is m times the original integral. This proves the claimed original-circle bound.
 

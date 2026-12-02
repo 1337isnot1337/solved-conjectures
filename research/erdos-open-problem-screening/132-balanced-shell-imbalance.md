@@ -6,14 +6,14 @@ The [balanced-core reduction](132-joint-band-and-balanced-core.md) yields an exa
 
 ## Opposite-side projection and the one-third bound
 
-Let the outer hull have $2m$ ordered vertices $a_i=c_i-v_i$, with $c_{i+m}=c_i$, $v_{i+m}=-v_i$, and $|v_i|=\Delta/2$. The antipodal diameters have length $\Delta$ and the offset-$m-1$ chords have common length $r$. Suppose that every adjacent outer pair has its radius-$r$ common neighbor in the closed hull, as happens in the exact balanced two-layer model. Use the identity from [the midpoint parameterization](132-balanced-gap-flexes.md):
+Let the outer hull have $2m$ ordered vertices $a_i=c_i-v_i$, with $c_{i+m}=c_i$, $v_{i+m}=-v_i$, and $|v_i|=\Delta/2$. The antipodal diameters have length $\Delta$ and the offset-$`m-1`$ chords have common length $r$. Suppose that every adjacent outer pair has its radius-$`r`$ common neighbor in the closed hull, as happens in the exact balanced two-layer model. Use the identity from [the midpoint parameterization](132-balanced-gap-flexes.md):
 
 ```math
 E_i=v_{i+1}-v_i,\quad c_{i+1}-c_i=\lambda_i E_i,\quad
 g:=\Delta^2-r^2=(1-\lambda_i^2)|E_i|^2,\quad |\lambda_i|\lt1.
 
 ```
-The opposite parallel sides have lengths $\ell_-=(1-\lambda_i)|E_i|$ and $\ell_+=(1+\lambda_i)|E_i|$. The segment joining their midpoints is perpendicular to both and has length $W=|v_i+v_{i+1}|$, so $W^2=\Delta^2-|E_i|^2$. Any common radius-$r$ neighbor belonging to the hull must be on the inward perpendicular at height $H_\pm=\sqrt{r^2-\ell_\pm^2/4}$; the other solution lies outside the originating supporting line. Moreover it belongs to the hull **if and only if** $H_\pm\le W$: necessity follows from the opposite supporting line and sufficiency from the segment between the two side midpoints lying in the hull.
+The opposite parallel sides have lengths $\ell_-=(1-\lambda_i)|E_i|$ and $\ell_+=(1+\lambda_i)|E_i|$. The segment joining their midpoints is perpendicular to both and has length $W=|v_i+v_{i+1}|$, so $W^2=\Delta^2-|E_i|^2$. Any common radius-$`r`$ neighbor belonging to the hull must be on the inward perpendicular at height $H_\pm=\sqrt{r^2-\ell_\pm^2/4}$; the other solution lies outside the originating supporting line. Moreover it belongs to the hull **if and only if** $H_\pm\le W$: necessity follows from the opposite supporting line and sufficiency from the segment between the two side midpoints lying in the hull.
 
 The squared width excess has the exact factorization
 

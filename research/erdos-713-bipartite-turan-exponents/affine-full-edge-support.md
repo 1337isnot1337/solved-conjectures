@@ -37,7 +37,7 @@ To show the norm estimate, parametrize $(x,z,y)$ by $(x,m,y)$ with $m=xz$. Decom
 
 where $t$ always ranges over the permissible values. For $\eta=0$, use multiplicative characters of $m$ as well. The nonconstant blocks have eigenvalues $O(\sqrt q)$ by the [multiplicative Weil estimate](affine-bilinear-templates.md#construction-and-cycle-test) at the three distinct coordinates $0,\alpha,\beta$.
 
-For $\eta\ne0$, the $(m,m')$ entry of $A_{\chi,\eta}A_{\chi,\eta}^*$ is
+For $\eta\ne0$, the $(m,m')$ entry of $`A_{\chi,\eta}A_{\chi,\eta}^*`$ is
 
 ```math
  \sum_{mP(t)=m'P(u)}
