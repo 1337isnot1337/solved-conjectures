@@ -98,6 +98,12 @@ If the physical means of $`X,Y`$ agree, Jensen's inequality applied to the expon
 ```
 Indeed the mean gap on any subset dominates the respective difference of section extrema in CM1. As $`\delta`$ is an integer, a total absolute mean difference strictly below two guarantees a shared trace.
 
+The collision estimate remains quantitative when the means differ. Set $`d=\frac12\sum_i|\mathbb EX_i-\mathbb EY_i|<1`$. The normalized stable polynomial $`F(z_1,\ldots,z_{p-1},1)`$ has gradient $`\alpha_i=3+\mathbb EX_i-\mathbb EY_i`$ at the all-ones vector. For the target $`\kappa_i=3`$, every subset discrepancy $`|\sum_{i\in S}(\alpha_i-\kappa_i)|`$ is at most $`d`$, because the mean differences sum to zero over all $`p`$ physical labels. The subset-gradient capacity bound of Gurvits, Klein and Leake gives $`{\cal C}\ge(1-d)^{p-1}`$. Combining it with CM6 yields
+```math
+                     \Pr[X=Y]\ge\left(\frac{5(1-d)}{16}\right)^{p-1}.
+```
+Their bound applies to this normalized nonhomogeneous specialization and supplies one factor of at least $`1-d`$ for each of the $`p-1`$ variables. [Gurvits, Klein and Leake, *From Trees to Polynomials and Back Again*, Corollaries 26–27](https://doi.org/10.4230/LIPIcs.ICALP.2024.79).
+
 The factor $`5/16`$ is attained for two labels within this class of homogeneous determinant laws. Use $`U=V=[I_3\mid O]`$ with its two three-slot groups, where $`O`$ is an orthogonal three-by-three matrix with all entries nonzero. Its two-by-two minors are nonzero by the cofactor identity, so every three-slot set is a basis. This gives $`A=B=(z_1+z_2)^3/8`$. The means agree and the collision probability is $`\sum_{j=0}^3\binom3j^2/64=20/64`$. This example concerns the determinant-law estimate.
 
 The same polynomials measure the defect when the capacity vanishes. Let $`(x,y)`$ be a nearest pair, and let $`c>0`$ be the product of its two probabilities. For $`T\ge0`$,
