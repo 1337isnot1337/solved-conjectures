@@ -1,5 +1,9 @@
 # History
 
+## 2 December 2026 — Erdős’s one-third pinned-distance conjecture in general position
+
+Lean proves the strict average and single-pin gaps with common absolute constants for every sufficiently large set with no three collinear. The arbitrary-collinearity extension has a reviewed written proof and a partial Lean formalization. [Theorem and verification](results/erdos-general-position-pinned-distances/FORMALIZATION.md).
+
 ## 1 December 2026 — Shiu’s harmonic denominator counting conjecture
 
 For every fixed ratio greater than one, there are arbitrarily large intervals of that ratio in which every reduced harmonic denominator is smaller than the corresponding least common multiple. These intervals contradict Shiu’s quantitative prediction. The infinitude question in Erdős 291 remains open. [Result and sources](results/shiu-harmonic-denominators/)

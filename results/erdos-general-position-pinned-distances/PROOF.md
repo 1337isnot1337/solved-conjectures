@@ -8,7 +8,7 @@ For a finite set in the Euclidean plane, a *pin* is a point from which distances
 \sum_{x\in P}d_P(x)>\left(\frac13+\eta\right)n^2 .
 ```
 
-In particular some point determines more than $`(1/3+\eta)n`$ distinct distances. Erdős posed both conclusions in equations (5) and (3), respectively, on p. 168 of *Some combinatorial and metric problems in geometry* (1987), under the additional hypothesis that no four points are concyclic. A [subsequent proof](ARBITRARY-COLLINEARITIES.md) settles his proposed extension allowing arbitrary collinearities while prohibiting four concyclic points. [Original paper, pp. 167–168](https://users.renyi.hu/~p_erdos/1987-27.pdf#page=2)
+In particular some point determines more than $`(1/3+\eta)n`$ distinct distances. Erdős posed both conclusions in equations (5) and (3), respectively, on p. 168 of *Some combinatorial and metric problems in geometry* (1987), under the additional hypothesis that no four points are concyclic. A [subsequent written proof](ARBITRARY-COLLINEARITIES.md) settles his proposed extension allowing arbitrary collinearities while prohibiting four concyclic points. [Original paper, pp. 167–168](https://users.renyi.hu/~p_erdos/1987-27.pdf#page=2)
 
 A configuration close to the one-third bound would give many triples of points at equal distance from a pin. We first show that in a scaled limit these triples would have a strong probabilistic property. We then use the paraboloid lift to restrict the support of the limit and rule it out.
 
@@ -25,57 +25,61 @@ Suppose the theorem fails. There is a sequence of sets with $`n\to\infty`$ and t
 
 Here the final upper bound follows from the assumed bound on the sum of the pinned counts, and the left side is nonnegative. For every positive integer $`t\ne3`$, one has $`t\le4(t-3)^2`$. Therefore all but $`o(n^2)`$ ordered pairs consisting of a pin and another point belong to classes of size three.
 
-Choose uniformly an ordered quadruple $`(X,Y_1,Y_2,Y_3)`$ in which the three base points enumerate a whole class of size three about $`X`$. There are $`2n(n-1)-o(n^2)`$ quadruples. A fixed ordered pin–base pair has at most two completions, the two orders of the other base points. A fixed ordered base–base pair also has at most two completions. Its pin must lie on the perpendicular bisector, and then the third base is uniquely determined. The array of counts for any two fixed coordinates is thus obtained from the constant array of two on ordered distinct pairs by deleting $`o(n^2)`$ entries counted with multiplicity. Every two-coordinate law differs by $`o(1)`$ in total variation from $`\mu_n\otimes\mu_n`$, where $`\mu_n`$ is uniform on $`P`$. The product law gives the diagonal mass $`1/n`$.
+Write $`E`$ for the number of ordered pin–base pairs outside classes of size three. We have proved $`E=o(n^2)`$. An ordered good quadruple consists of the pin and an ordering of a whole three-point class. Its count is exactly $`2(n(n-1)-E)`$. A fixed pin and base have at most two ordered completions. Two prescribed bases have at most two possible pins on their perpendicular bisector, and each pin determines the remaining base uniquely. Permuting the bases gives the same bound for every two-coordinate projection. [Finite quadruple counts](../../lean/Conjectures/ErdosPinnedDistanceQuadruples.lean)
 
-Let $`B`$ be a smallest closed disk containing at least two thirds of $`P`$. Rescale and translate to make $`B`$ the unit disk about the origin. The radius is positive for all sufficiently large $`n`$, and a minimizing disk exists since only finitely many subsets are involved. Put $`A=\mathbb R^2\setminus 3B`$. If $`Y_1\in A`$, then $`X`$ and $`Y_2`$ cannot both belong to $`B`$, since $`|X-Y_1|=|X-Y_2|`$. With the two-coordinate estimates and their one-coordinate marginals, this gives
+Choose a smallest-radius disk $`B`$ that contains at least two thirds of the sites. Such a disk exists. For any specified number of sites the feasible center–radius pairs form a finite union of closed sets. Starting from a disk that contains every site, one can restrict the minimization to bounded centers and radii. The minimum is positive once the disk must contain at least two distinct sites. Translate and dilate so that $`B`$ is the closed unit disk. [Minimizing disks](../../lean/Conjectures/ErdosPinnedDistanceDisks.lean)
+
+Let $`A`$ be the sites outside the concentric disk $`3B`$. If the first base lies in $`A`$, the pin and second base cannot both lie in $`B`$, by the triangle inequality. On every pair event, the deficit of the quadruple count from constant multiplicity two on all $`n^2`$ ordered pairs is at most $`2(n+E)`$. Counting quadruples with first base in $`A`$ by the two possible coordinates outside $`B`$ therefore gives
 
 ```math
-\mu_n(A)\le 2\mu_n(A)\big(1-\mu_n(B)\big)+o(1)
-\le \frac23\mu_n(A)+o(1).
+2n\lvert A\rvert-2(n+E)
+\le 4\lvert A\rvert(n-\#(P\cap B)),
+\qquad n\lvert A\rvert\le 3(n+E).
 ```
 
-The mass outside $`3B`$ tends to zero. The joint quadruple laws are tight and have a weakly convergent subsequence. Its common marginal $`\mu`$ is supported on the closed disk $`3B`$. The law of every pair is exactly $`\mu\otimes\mu`$, by weak convergence of products and the uniform total-variation comparison. The closed equal-distance relation persists in the limit. The limit $`\mu`$ is not a point mass. Otherwise an open disk of radius $`1/2`$ about its atom would eventually contain more than two thirds of $`P`$, contrary to the defining minimality. Let $`K`$ be the support of $`\mu`$.
+Keep the sites in $`3B`$ and the quadruples with all four coordinates among those sites. A single deleted site costs at most $`2n`$ quadruples in any specified position. Hence at most $`8n\lvert A\rvert=o(n^2)`$ quadruples are lost. The retained sites number $`n-o(n)`$, and the retained quadruples number $`2n^2-o(n^2)`$. Write $`s_n`$ and $`q_n`$ for the two uniform laws. Every half-unit open disk has $`s_n`$-mass at most $`3/4`$ for sufficiently large $`n`$, by the minimality of $`B`$ and the number of retained sites. [Tail bound](../../lean/Conjectures/ErdosPinnedDistanceConcentration.lean) · [Restriction and normalization](../../lean/Conjectures/ErdosPinnedDistanceWeakNormalize.lean)
+
+Pass to a common weakly convergent subsequence on the closed disk and its fourth power, with limits $`\mu`$ and $`q`$. For every nonnegative bounded continuous pair test, the integral against any two-coordinate marginal of $`q_n`$ is at most $`1+o(1)`$ times the integral against $`s_n\otimes s_n`$. This follows from the multiplicity bound of two and the two retained counts. Products converge weakly, so each limiting pair law is dominated by $`\mu\otimes\mu`$. Both have mass one, giving equality. Equal pin distances persist because the relation is closed. The bound on open half-unit disks passes to $`\mu`$, which therefore has at least two support points. Write $`K`$ for its compact support, and write $`(X,Y_1,Y_2,Y_3)`$ for the coordinates under $`q`$. [Finite laws](../../lean/Conjectures/ErdosPinnedDistanceWeakLaws.lean) · [Weak-limit proof](../../lean/Conjectures/ErdosPinnedDistanceWeakCompact.lean)
+
+## Two support obstructions
+
+Almost surely when $`X\ne Y_1`$, the three bases are distinct. Indeed, $`X=Y_1`$ forces all four coordinates to coincide. Every base–base diagonal event has exactly the same probability as $`X=Y_1`$ since their respective pair laws are identical. This exhausts the probability of each base collision. [Diagonal events](../../lean/Conjectures/ErdosPinnedDistanceLimit.lean)
+
+Suppose $`K`$ is finite. Every point in $`K`$ is an atom. For each distinct $`x,y\in K`$, independence gives positive probability to $`X=x`$ and $`Y_1=y`$. The other two bases then supply at least three distinct points of $`K`$ at distance $`\lVert x-y\rVert`$ from $`x`$. In the diameter graph every endpoint would have degree at least three.
+
+To exclude this, choose a diameter endpoint $`p`$ and translate it to the origin. Let $`R`$ be the diameter and put $`r=R^2`$. If $`p`$ has at least three diameter neighbors, take the two farthest apart among its neighbors, with position vectors $`a,c`$. Choose another neighbor $`b`$. The bounds on the three pairwise distances imply
+
+```math
+0<a\cdot c\le \min(a\cdot b,c\cdot b),
+\qquad \max(a\cdot b,c\cdot b)<r.
+```
+
+Define $`L=r(a\cdot b)-(a\cdot c)(c\cdot b)`$, $`M=r(c\cdot b)-(a\cdot c)(a\cdot b)`$ and $`D=r^2-(a\cdot c)^2`$. Both $`L`$ and $`M`$ are positive. Expanding in two coordinates gives $`Db=La+Mc`$. Taking the inner product with $`b`$ shows $`D<L+M`$. If $`z`$ is a diameter neighbor of $`b`$, then $`2b\cdot z=\lVert z\rVert^2`$. The diameter bounds from $`a`$ and $`c`$ give $`2a\cdot z\ge\lVert z\rVert^2`$ and $`2c\cdot z\ge\lVert z\rVert^2`$. Consequently $`D\lVert z\rVert^2\ge(L+M)\lVert z\rVert^2`$, forcing $`z=0`$. Thus $`b`$ has only $`p`$ as a diameter neighbor. [Planar diameter lemma](../../lean/Conjectures/ErdosPinnedDistanceDiameter.lean)
+
+Now suppose $`K`$ is infinite and lies on a circle of center $`o`$ together with $`o`$. For a pin $`x\ne o`$ and $`0<\lVert x-y\rVert\ne\lVert x-o\rVert`$, every base must be on the outer circle. A second circle with center $`x`$ meets it in at most two points. The three distinct bases are therefore impossible for such a pin–base pair. The union of the three exceptional conditions is closed. Since the pin–base law is $`\mu\otimes\mu`$, it must contain every pair in $`K\times K`$. Fix $`x\in K`$ distinct from $`o`$. Apart from $`x`$ and $`o`$, all sites would then lie in the intersection of the outer circle and the circle of radius $`\lVert x-o\rVert`$ about $`x`$. This contradicts infinitude. [Circle obstruction](../../lean/Conjectures/ErdosPinnedDistanceGeometry.lean) · [Application to the limiting law](../../lean/Conjectures/ErdosPinnedDistanceLimit.lean)
 
 ## The paraboloid lift
 
-Define $`F(y)=(y_1,y_2,|y|^2)`$, let $`m`$ be its $`\mu`$-mean and let $`\Sigma`$ be its covariance matrix. Write $`V`$ for the range of $`\Sigma`$ and $`k`$ for its dimension. For $`y\in K`$, $`F(y)-m`$ belongs to $`V`$. Define $`G(y)=\Sigma^{-1/2}(F(y)-m)`$, taking the inverse on $`V`$. Then $`G`$ has mean zero and identity covariance on $`V`$.
+Define $`F(y)=(y_1,y_2,\lVert y\rVert^2)`$, its mean $`m`$, and its covariance matrix $`\Sigma`$. This matrix is positive definite. Otherwise a nonzero linear combination of the three coordinates has zero variance. By continuity that combination is constant on $`K`$. If its quadratic coefficient is nonzero, completing the square places $`K`$ on a circle, already excluded. If its quadratic coefficient is zero, $`K`$ lies on a line. A circle around any pin intersects a line in at most two points, contradicting the distinct-base property on the positive-probability event $`X\ne Y_1`$. [Affine span of the lift](../../lean/Conjectures/ErdosPinnedDistanceLiftSpan.lean) · [Covariance and whitening](../../lean/Conjectures/ErdosPinnedDistanceCovariance.lean)
 
-At $`x=(x_1,x_2)`$ set $`a_x=(-2x_1,-2x_2,1)`$. Since $`a_x\cdot F(y)=|y-x|^2-|x|^2`$, the three whitened base lifts $`G(Y_i)`$ have equal projections onto
+Put $`T=\Sigma^{1/2}`$, $`G=T^{-1}(F-m)`$ and $`a_x=(-2x_1,-2x_2,1)`$. The coordinates of $`G`$ have mean zero and identity covariance. Since $`a_x\cdot F(y)=\lVert y-x\rVert^2-\lVert x\rVert^2`$, the three base lifts have equal projections on the unit vector $`e_x=Ta_x/\lVert Ta_x\rVert`$. The denominator is positive because $`T`$ is invertible. For $`U=(G(Y_1)+G(Y_2)+G(Y_3))/3`$, pairwise independence of the bases gives $`\mathbb E\lVert U\rVert^2=1`$. Their common projection, isotropy, and independence of $`X`$ from $`Y_1`$ give $`\mathbb E(U\cdot e_X)^2=1`$. Subtracting shows that $`U=(U\cdot e_X)e_X`$ almost surely. [Moment and projection identities](../../lean/Conjectures/ErdosPinnedDistanceMoments.lean)
 
-```math
-e_x=\frac{\Sigma^{1/2}a_x}{|\Sigma^{1/2}a_x|}.
-```
+For every $`x\in K`$, the pin and first base have positive probability of lying in any prescribed neighborhood of $`x`$. Equal pin distances then put all four coordinates arbitrarily close to $`x`$ together. The projection identity is closed, so it also holds on the diagonal tuple above $`x`$. Thus $`G(x)`$ is parallel to $`e_x`$, or equivalently $`\Sigma^{-1}(F(x)-m)`$ is parallel to $`a_x`$. This is the normality condition for the lifted paraboloid. [Passage to the support](../../lean/Conjectures/ErdosPinnedDistanceLimit.lean) · [Normality calculation](../../lean/Conjectures/ErdosPinnedDistanceRigidity.lean)
 
-This denominator is nonzero at every $`x\in K`$. Its square is the variance of $`|Y-x|^2`$, for $`Y`$ of law $`\mu`$. A zero variance would make $`|y-x|^2`$ constant on $`K`$ by continuity, hence zero since $`x\in K`$. This contradicts the fact that $`K`$ contains at least two points.
+## Classification of the critical set
 
-Set $`U=(G(Y_1)+G(Y_2)+G(Y_3))/3`$. Pairwise independence of the three base points gives $`\mathbb E|U|^2=k/3`$. Their common projection gives $`U\cdot e_X=G(Y_1)\cdot e_X`$. Since $`X`$ and $`Y_1`$ are independent and $`G`$ is isotropic on $`V`$,
+The normality condition says that both derivatives of $`Q(x)=(F(x)-m)^{\mathsf T}\Sigma^{-1}(F(x)-m)`$ vanish. Its leading term is $`f\lVert x\rVert^4`$ with $`f>0`$, and the cubic term is $`\lVert x\rVert^2`$ times a linear form. Translate to cancel the cubic term. After dividing by the common leading coefficient, the critical equations in the translated coordinates have the form
 
 ```math
-\mathbb E (U\cdot e_X)^2=1.
+(s-b)x+my=u,\qquad mx+(s-c)y=v,\qquad s=x^2+y^2.
 ```
 
-As $`k\le3`$, this forces $`k=3`$ and $`U=(U\cdot e_X)e_X`$ almost surely.
-
-For each $`x\in K`$, the event that $`X`$ and $`Y_1`$ both lie within $`\varepsilon`$ of $`x`$ has positive probability, by their independence. On that event each $`Y_j`$ is within $`3\varepsilon`$ of $`x`$. Fix a sequence $`\varepsilon_j\downarrow0`$. For each $`j`$, choose an outcome in the corresponding positive-probability event for which the projection identity holds. Along these outcomes the pin and all three base points converge to $`x`$. Continuity gives $`G(x)=(G(x)\cdot e_x)e_x`$. Thus $`\Sigma^{-1}(F(x)-m)`$ is parallel to $`a_x`$. This vector $`a_x`$ is normal to the lifted paraboloid at $`F(x)`$, so $`x`$ is a critical point of
+Set $`D(s)=(s-b)(s-c)-m^2`$. Multiplying out the two equations gives $`D(s)x=u(s-c)-mv`$ and $`D(s)y=v(s-b)-mu`$. Hence each candidate $`s`$ is a root of the monic polynomial of degree five
 
 ```math
-Q(x)=(F(x)-m)^\mathsf T\Sigma^{-1}(F(x)-m).
+sD(s)^2-(u(s-c)-mv)^2-(v(s-b)-mu)^2.
 ```
 
-## The support and the diameter obstruction
+This conclusion also holds when $`D(s)=0`$, since the proof does not divide by it. For a fixed root, if either linear equation has a nonzero coefficient, the solutions lie on both a line and the circle $`x^2+y^2=s`$, so there are at most two. Infinitely many critical points thus require $`m=0`$, $`b=c`$, and $`u=v=0`$. The equations then give $`s=b`$ or $`(x,y)=(0,0)`$. Undoing the translation, $`K`$ is finite or lies on one circle and its center. Both alternatives contradict the support obstructions above. [Polynomial elimination](../../lean/Conjectures/ErdosPinnedDistanceParaboloid.lean) · [Limit contradiction](../../lean/Conjectures/ErdosPinnedDistanceSupport.lean)
 
-The degree-four part of $`Q(x)`$ is $`a|x|^4`$ for some $`a>0`$. Its degree-three part is $`|x|^2`$ times a linear form. If its linear factor is $`b\cdot x`$, translating $`x=z-b/(4a)`$ removes the cubic term, and an orthogonal change diagonalizes the remaining quadratic part. In the resulting coordinates the critical equations have the form
-
-```math
-(4as+2b_i)z_i=-u_i,\qquad i=1,2,\qquad s=z_1^2+z_2^2 .
-```
-
-For $`s`$ other than the two possible poles $`-b_i/(2a)`$, substitution gives $`s=\sum_i u_i^2/(4as+2b_i)^2`$. Clearing denominators produces a nonzero polynomial since the right side tends to zero as $`s`$ tends to infinity. There are only finitely many corresponding points. At a pole with precisely one zero coefficient, the other coordinate is fixed and the condition on $`s`$ permits at most two points. An infinite critical set therefore requires $`b_1=b_2`$ and $`u_1=u_2=0`$. In that case the critical set is contained in one circle together with its center. We have proved that $`K`$ is finite or is contained in one circle together with its center.
-
-Almost surely on $`X\ne Y_1`$ the three base points are pairwise distinct even after taking the weak limit. For any atom $`z`$, the event $`X=Y_i=z`$ forces all three base points to equal $`z`$. Its probability $`\mu(\{z\})^2`$ already equals the probability of $`Y_i=Y_j=z`$ for $`i\ne j`$. The diagonal of two independent copies of $`\mu`$ outside its countably many atoms has probability zero. This proves the assertion.
-
-Suppose first that $`K`$ is infinite and lies on a circle of radius $`R`$ together with its center. Choose two outer support points $`x,y`$ such that $`0<|x-y|\ne R`$. Such a pair exists because only two points of the outer circle can be at a given positive distance from $`x`$. Small neighborhoods of $`x,y`$ have positive measure and give positive probability that $`X,Y_1`$ both lie on the outer circle with $`0<|X-Y_1|\ne R`$. The circle about $`X`$ with this radius misses the center and meets the outer circle in at most two points. It cannot supply the required three distinct base points.
-
-Finally, suppose $`K`$ is finite. For any distinct $`x,y\in K`$, the event $`X=x,Y_1=y`$ has positive probability. Hence at least three distinct points of $`K`$ are at distance $`|x-y|`$ from $`x`$. In particular all nonisolated vertices in its diameter graph have degree at least three. The following elementary planar diameter argument excludes this possibility. Every diameter endpoint is a vertex of its convex hull since a disk centered at the other endpoint contains $`K`$ and is strictly convex. Two diameter edges with disjoint endpoints must cross. Otherwise, on their convex quadrilateral they are opposite sides and the sum of the two diagonals is strictly greater than the sum of these sides, which already equals twice the diameter. If a diameter vertex $`v`$ has three neighbors $`a,b,c`$ in the cyclic order $`v,a,b,c`$, the middle neighbor $`b`$ has no further diameter neighbor. A chord from $`b`$ to a vertex distinct from $`v,a,c`$ can cross $`va`$ only if its other endpoint is on the open arc from $`v`$ to $`a`$ away from $`b`$, and can cross $`vc`$ only if it is on the disjoint open arc from $`c`$ to $`v`$. The chords $`ba`$ and $`bc`$ each miss the other outside edge. This rules out minimum degree three on the diameter endpoints and finishes the contradiction.
-
-Consequently the infimum of the normalized sum over such sets has limit inferior strictly above one third. Taking any positive $`\eta`$ smaller than the gap gives the theorem and its conclusion for a single pin.
+The contradiction gives absolute $`\eta>0`$ and $`n_0`$ for the stated strict mean inequality. If every pin saw at most $`(1/3+\eta)n`$ distinct positive distances, summing would contradict that inequality. The same constants therefore give the single-pin conclusion. [Lean theorem for both conclusions](../../lean/Conjectures/ErdosPinnedDistance.lean)
