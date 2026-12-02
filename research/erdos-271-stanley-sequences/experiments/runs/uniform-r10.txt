@@ -1,0 +1,7 @@
+UNSAT from unbounded rays 10 (0, 1, 7, 8) 1 prefixes 10 signatures 308 variables 54
+UNSAT from unbounded rays 10 (0, 1, 7, 8) 2 prefixes 10 signatures 414 variables 204
+UNSAT from unbounded rays 10 (0, 1, 7, 8) 3 prefixes 10 signatures 471 variables 450
+UNSAT from unbounded rays 10 (0, 1, 7, 8) 4 prefixes 10 signatures 512 variables 786
+UNSAT from unbounded rays 10 (0, 1, 7, 8) 5 prefixes 20 signatures 879 variables 1221
+UNSAT from unbounded rays 10 (0, 1, 7, 8) 8 prefixes 40 signatures 1658 variables 3111
+UNSAT from unbounded rays 10 (0, 1, 7, 8) 10 prefixes 40 signatures 1741 variables 4817

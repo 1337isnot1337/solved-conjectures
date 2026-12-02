@@ -1,0 +1,4 @@
+positive live states 1 totals Counter({'infinitely many omissions': 2}) seconds 0.0003011920489370823
+positive live states 2 totals Counter({'progression in prefix': 29, 'infinitely many omissions': 22}) seconds 0.004038645070977509
+positive live states 3 totals Counter({'progression in prefix': 1424, 'infinitely many omissions': 312, 'progression': 4}) seconds 0.09603171108756214
+positive live states 4 totals Counter({'progression in prefix': 71715, 'infinitely many omissions': 5202, 'progression': 2017}) seconds 4.63653160398826

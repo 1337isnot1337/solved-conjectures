@@ -1,0 +1,2 @@
+search parameters 4 2048 63 clauses 89463 minimal coverage tests 1984
+survivors Counter()

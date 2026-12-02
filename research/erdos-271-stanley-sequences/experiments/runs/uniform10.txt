@@ -1,0 +1,6 @@
+family 10 (0, 1, 7, 8) 1 1024 40 302 Counter()
+family 10 (0, 1, 7, 8) 2 1024 80 1488 Counter()
+family 10 (0, 1, 7, 8) 3 1440 120 3231 Counter()
+family 10 (0, 1, 7, 8) 4 1920 160 5648 Counter()
+family 10 (0, 1, 7, 8) 8 3840 320 21623 Counter()
+family 10 (0, 1, 7, 8) 16 7680 640 83739 Counter()

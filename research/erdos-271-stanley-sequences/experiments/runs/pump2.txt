@@ -1,0 +1,3 @@
+infinite signatures 782
+search parameters 2 512 512 clauses 18929 minimal coverage tests 780
+survivors Counter()

@@ -1,0 +1,1 @@
+4 2 2 Counter({'infinitely many omissions': 163, 'progression': 53})

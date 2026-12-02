@@ -1,0 +1,62 @@
+2 nodes 1 sizes
+3 nodes 3 sizes 2:2:5
+4 nodes 3 sizes
+5 nodes 5 sizes
+6 nodes 5 sizes
+7 nodes 7 sizes
+8 nodes 7 sizes
+9 nodes 30 sizes 4:7:297
+10 nodes 14 sizes 4:1:387
+11 nodes 29 sizes
+12 nodes 33 sizes
+13 nodes 58 sizes
+14 nodes 35 sizes
+15 nodes 78 sizes
+16 nodes 53 sizes
+17 nodes 131 sizes
+18 nodes 80 sizes
+19 nodes 226 sizes
+20 nodes 151 sizes
+21 nodes 396 sizes
+22 nodes 201 sizes
+23 nodes 540 sizes
+24 nodes 447 sizes
+25 nodes 835 sizes
+26 nodes 532 sizes
+27 nodes 2844 sizes 8:119:77746689
+28 nodes 826 sizes 8:2:5407281
+29 nodes 2246 sizes 8:12:135827841
+30 nodes 1678 sizes 8:15:405146625
+31 nodes 3367 sizes 8:7:136864065
+32 nodes 2212 sizes 8:3:5284485
+33 nodes 6784 sizes 8:1:2160214785
+34 nodes 2855 sizes 8:1:5133828249
+35 nodes 6884 sizes
+36 nodes 6162 sizes
+37 nodes 11781 sizes
+38 nodes 6562 sizes
+39 nodes 20387 sizes
+40 nodes 10256 sizes
+41 nodes 24443 sizes
+42 nodes 14580 sizes
+43 nodes 36648 sizes
+44 nodes 23247 sizes
+45 nodes 55201 sizes
+46 nodes 28783 sizes
+47 nodes 75487 sizes
+48 nodes 50323 sizes
+49 nodes 106398 sizes
+50 nodes 62215 sizes
+51 nodes 174234 sizes
+52 nodes 99815 sizes
+53 nodes 229628 sizes
+54 nodes 131014 sizes
+55 nodes 314949 sizes
+56 nodes 192121 sizes
+57 nodes 523247 sizes
+58 nodes 257817 sizes
+59 nodes 670922 sizes
+60 nodes 432030 sizes
+61 nodes 941556 sizes 13:1:1688954684530753
+62 nodes 521262 sizes
+63 nodes 1484351 sizes

@@ -1,0 +1,3 @@
+((0, 1), (2, 3), (3, 4), (5, -1), (-1, 3), (1, 4)) (0, 1, 3) state limit 16001
+((0, 1), (2, 3), (4, 5), (2, -1), (3, -1), (4, 1)) (0, 2, 5) state limit 16001
+positive live states 5 totals Counter({'progression in prefix': 4128759, 'progression': 165001, 'infinitely many omissions': 91310, 'state limit': 2}) seconds 290.9636671580374

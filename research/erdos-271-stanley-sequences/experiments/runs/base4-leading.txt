@@ -1,0 +1,1 @@
+Counter({'progression': 320, 'infinitely many omissions': 22})

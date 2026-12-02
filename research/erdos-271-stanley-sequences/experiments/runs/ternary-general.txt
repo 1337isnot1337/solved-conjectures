@@ -1,0 +1,5 @@
+Stanley ((0, 0, -1),) (0,) small omissions () four-block width 3
+live states 1 totals Counter({'infinitely many omissions': 2, 'finite omissions, three-free': 1, 'progression in prefix': 1}) seconds 0.0027064139721915126
+live states 2 totals Counter({'progression in prefix': 184, 'infinitely many omissions': 36, 'progression': 2}) seconds 0.010281198075972497
+Stanley ((0, 1, 2), (0, 1, 2), (-1, -1, -1)) (0, 2) small omissions (1,) four-block width 3
+live states 3 totals Counter({'progression in prefix': 54807, 'infinitely many omissions': 2031, 'progression': 1513, 'finite omissions, three-free': 1}) seconds 1.458135548979044

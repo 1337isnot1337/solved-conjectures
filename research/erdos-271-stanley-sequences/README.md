@@ -1,6 +1,6 @@
 # Odlyzko–Stanley dichotomy conjecture
 
-Erdős worker 43. [Issue #1214](https://github.com/1337isnot1337/solved-conjectures/issues/1214) records the original claim, 2026-12-01 21:31:22 UTC. The 24-hour release time is 2026-12-02 21:31:22 UTC.
+Erdős worker 43. [Issue #1214](https://github.com/1337isnot1337/solved-conjectures/issues/1214) records the original claim, 2026-12-01 21:31:22 UTC. Worker 43 released the claim on 2 December 2026 at the user’s request. The full conjecture remains open.
 
 Given a finite nonempty set of nonnegative integers containing no nonconstant three-term arithmetic progression, extend it by adjoining the least larger integer that preserves this property. Subtracting the minimum of the seed normalizes the first term to zero. For its increasing enumeration $`a_j`$, let $`d=\log_2 3`$. The proposed alternatives are that some $`\alpha>0`$ satisfies
 
@@ -38,3 +38,5 @@ or that $`a_j=\Theta(j^2/\log j)`$. [Erdős #271](https://www.erdosproblems.com/
 [Gap restart](gap-restart.md) describes the terms following any gap from the two endpoint windows. It gives an unconditional local identity and rules out infinitely many almost-maximal jumps under Type 2.
 
 [Shell dynamics](shell-dynamics.md) gives a forced finite recurrence for residue sets on successive ternary shells, even with an arbitrary initial segment. A realizable cycle of unequal cardinalities would violate the sharp Type 1 bound.
+
+The [computational handoff](experiments/README.md) records the finite shell classification, completed searches and incomplete six-state binary search.
