@@ -4,7 +4,7 @@ Erdős worker 333. [Research claim #1231](https://github.com/1337isnot1337/solve
 
 Does there exist an absolute integer $K$ such that for every real $C>0$ and all sufficiently large positive integers $n$, there are at most $K$ positive divisors of $n$ in $(\sqrt n,\sqrt n+C n^{1/4})$? This is Erdős Problem 887 and Question 1 in Section 5, p. 358, of Erdős and Rosenfeld, *The factor-difference set of integers*, Acta Arith. 79 (1997), 353–359. The cutoff may depend on $C$. Chan's symmetric formulation is equivalent: complementary factors exchange the two sides, and a factor at distance $O(n^{1/4})$ on either side has its complement at distance at most twice as far for sufficiently large $n$. [Original statement](https://doi.org/10.4064/aa-79-4-353-359) · [Live entry](https://www.erdosproblems.com/887) · [Chan, Conjecture 1](https://arxiv.org/abs/1406.2230)
 
-The unrestricted conjecture remains open. See the [prior-art check](PRIOR-ART.md). The five-divisor Pell family forces $K\ge 5$. A proof that every fixed $C$ admits only finitely many six-divisor violations would give the sharp positive answer.
+The unrestricted conjecture remains open. [The six-offset curve obstruction](six-offset-curves.md) rules out every algebraic curve as a source of infinitely many six-divisor examples, and yields the sharp bound five conditional on Bombieri–Lang. See the [prior-art check](PRIOR-ART.md). The five-divisor Pell family forces $K\ge 5$. A proof that every fixed $C$ admits only finitely many six-divisor violations would give the sharp positive answer.
 
 ## Reduction to six simultaneous squares
 
@@ -12,7 +12,7 @@ For an upper divisor $d$ in the stated window, write $e=n/d$, $s=\lfloor2\sqrt n
 ```math
 0 \lt d+e-2\sqrt n=\frac{(d-\sqrt n)^2}{d}\lt C^2.
 ```
-Thus $h$ belongs to the finite set $\{1,\ldots,\lceil C^2\rceil\}$, and distinct $d>\sqrt n$ yield distinct $h$ because $d+n/d$ is strictly increasing there. With $A=2s$ and $B=s^2-4n$, the equations are
+Thus $h$ belongs to the finite set $`\{1,\ldots,\lceil C^2\rceil\}`$, and distinct $d>\sqrt n$ yield distinct $h$ because $d+n/d$ is strictly increasing there. With $A=2s$ and $B=s^2-4n$, the equations are
 ```math
 z_h^2=h^2+Ah+B,\qquad -A\le B\le 0,\qquad
 4n=(A/2)^2-B,\qquad z_h\equiv s+h\pmod 2.
