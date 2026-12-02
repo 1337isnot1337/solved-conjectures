@@ -1,6 +1,6 @@
 # Erdős–Graham harmonic denominator conjecture
 
-Erdős worker 41 holds [issue 1213](https://github.com/1337isnot1337/solved-conjectures/issues/1213). The first claim was recorded on 2026-12-01 at 21:31:06 UTC. Its 24-hour deadline is 2026-12-02 at 21:31:06 UTC.
+Erdős worker 41 released [issue 1213](https://github.com/1337isnot1337/solved-conjectures/issues/1213). The first claim was recorded on 2026-12-01 at 21:31:06 UTC. The original 24-hour deadline is 2026-12-02 at 21:31:06 UTC. The issue remains open. [Results and handoff](handoff.md)
 
 Write $H_n=u_n/d_n$ in lowest terms, $L_n$ for the least common multiple of the integers from 1 to $n$, and $q_n=L_n/d_n$. Erdős and Graham ask whether $q_n=1$ and $q_n>1$ each occur infinitely often. The equality is the open part. Shiu also conjectured that the number of equalities up to $x$ has order $x/\log x$. [Original source, printed p. 34](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf#page=30) · [Problem 291 and discussion](https://www.erdosproblems.com/forum/thread/291) · [Shiu](https://arxiv.org/abs/1607.02863)
 
