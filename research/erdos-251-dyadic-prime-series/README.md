@@ -13,3 +13,5 @@ For a fixed vector of coarsened gaps, the maximum number of individually admissi
 [The exact checker](check.py) exercises both decoding cases and exhaustive small Fibonacci counts. Run it with Python 3.
 
 A [three-state test](three-state-test.md) gives a smaller target for the prime-pattern step. If the series is rational, the low bit of the present half-gap is eventually determined by the rank modulo a fixed period and a three-valued function of later gaps. Only the next two half-gaps enter that function with their low bits retained.
+
+Shiu's theorem gives an unconditional result for the actual primes. The dyadic sums of the two directed transitions between prime residues one and three modulo four are linearly independent together with one. If the original series were rational, the series of prime quotients and half-gap quotients obtained by discarding these low bits would also be independent together with one. [Proof and remaining gap](residue-transitions.md)
