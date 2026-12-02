@@ -28,6 +28,8 @@ The archived run required 23 named endpoints. Its receipt lists every source has
 
 ## Arbitrary collinearities
 
+The revised manuscript follows the Lean proof through the finite descent. The statement comparison derives Formal Conjectures part (ii) directly from the completed theorem. [Written proof](ARBITRARY-COLLINEARITIES.md) · [Catalogue statement in Lean](verification/complete/MissionMatch.lean).
+
 Lean proves the strict mean and single-pin bounds when no four sites lie on a circle, allowing arbitrary collinearities. The declaration `meanGap` combines this result with the no-three-collinear theorem using a common positive improvement and cutoff. The weaker condition on circles centered at a site remains open. [Proof of the no-four and combined theorems](../../lean/Conjectures/ErdosPinnedDistanceTheorem.lean) · [Formalization issue](https://github.com/1337isnot1337/solved-conjectures/issues/1247).
 
 The companion theorem `erdos_one_third_geometric` proves both strict inequalities with Erdős’s factor $`(1+c)/3`$. It counts the set of distinct positive distances and uses Mathlib’s collinearity and concyclicity predicates on three- and four-point subsets. The same $`c>0`$ and size cutoff apply to both inequalities. [Statement comparison](verification/statement/GeometricStatement.lean) · [Erdős, p. 168, displays (3) and (5)](https://users.renyi.hu/~p_erdos/1987-27.pdf#page=2).
