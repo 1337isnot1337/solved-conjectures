@@ -13,7 +13,7 @@ In each character space $`X_\omega`$ of the first-frequency subgroup $`H`$ one h
  \quad(0<\epsilon<1).
  \tag{2}
 ```
-Writing \mu=hL\|\mathcal T\|^2`$, one has (D^2\mu)^{1/d}\to1/(64\pi)`$. This determines an absolute scale and a tail inside each character space. The number of spaces can grow with the field. [Coefficient spaces and physical covariance](character-spaces-of-the-genus-mean-period-operator.md). [Permitted dyadic scalar choices DF1–DF2](dyadic-conductor-and-smaller-orthogonal-frame.md). [Joint centered error](squareclass-symmetry-of-the-joint-period-spectrum.md).
+Writing $`\mu=hL\|\mathcal T\|^2`$, one has $`(D^2\mu)^{1/d}\to1/(64\pi)`$. This determines an absolute scale and a tail inside each character space. The number of spaces can grow with the field. [Coefficient spaces and physical covariance](character-spaces-of-the-genus-mean-period-operator.md). [Permitted dyadic scalar choices DF1–DF2](dyadic-conductor-and-smaller-orthogonal-frame.md). [Joint centered error](squareclass-symmetry-of-the-joint-period-spectrum.md).
 
 ## Binary support and the quaternion constant on a finite sheet
 
@@ -36,7 +36,7 @@ For finite $`s`$ the Bruhat decomposition and the Fourier generator of the binar
 ```
 The omitted factor includes the phase depending on $`x`$. Here $`dy`$ is self-dual measure, with $`\mathrm{vol}(O_E)=q^{-\delta/2}`$. Formula (5) follows by composing the upper unipotent, diagonal and Fourier generators in the open Bruhat cell. The choice of Fourier sign may replace $`x`$ by $`-x`$ without affecting the estimates. For $`c=0`$ the upper triangular action preserves the support and modulus. [Local Weil representation, Popa §2.1](https://doi.org/10.1112/S0010437X06002259a).
 
-Suppose $`\phi`$ is periodic modulo $`\pi^\ell O_E`$. DF permits $`\ell=e`$ at split or unramified dyadic places with even $`e`$, $`\ell=e+1`$ in the corresponding odd case, and we take Suppose $`\phi`$ is periodic modulo $`\pi^\ell O_E`$. DF permits $`\ell=e`$ at split or unramified dyadic places with even $`e`$, $`\ell=e+1`$ in the corresponding odd case, \ell=e+\delta`$ in the ramified dyadic case, enlarging the period exponent when necessary. At odd ramified places $`\ell=1`$ suffices. Put $`b=\ell+\delta`$. For $`s\le2b`$, translate $`y`$ by $`\pi^b t`$, $`t\in O_E`$. The quadratic increment in (5) is integral. Averaging its linear character restricts the integral to $`x-d_0y\in\pi^{s-b}O_E^\#\subseteq\pi^{s-b-\delta}O_E`$, since $`O_E^\#=\mathfrak D_{E/F}^{-1}`$. Take $`J_s=\pi^{(b+\delta-s)_+}O_E`$. For $`s>0`$, $`d_0`$ is a unit, so the allowable $`y`$ have volume at most $`q^{-2(s-b-\delta)_+}`$. This bound is also one when $`s=0`$. Multiplying (5) by $`B_s`$ gives $`M_sB_s\le q^{2(b+\delta)-s}`$. For $`s>2b`$ the lower unipotent fixes $`\phi`$, since its Fourier support lies in $`\pi^{-\ell}O_E^\#\subseteq\pi^{-b}O_E`$. Gauss decomposition then gives $`M_s=B_s=1`$. This proves (4) with constant one when $`\delta=0`$ and $`\ell=e`$, and the claimed $`q^{O(\delta)}`$ loss at ramified places. [Binary line fixer and Fourier support](discriminant-decay-of-the-full-multiplication-packet.md#4-centered-coefficients-and-the-actual-dyadic-level).
+Suppose $`\phi`$ is periodic modulo $`\pi^\ell O_E`$. DF permits $`\ell=e`$ at split or unramified dyadic places with even $`e`$, $`\ell=e+1`$ in the corresponding odd case, and we take $`\ell=e+\delta`$ in the ramified dyadic case, enlarging the period exponent when necessary. At odd ramified places $`\ell=1`$ suffices. Put $`b=\ell+\delta`$. For $`s\le2b`$, translate $`y`$ by $`\pi^b t`$, $`t\in O_E`$. The quadratic increment in (5) is integral. Averaging its linear character restricts the integral to $`x-d_0y\in\pi^{s-b}O_E^\#\subseteq\pi^{s-b-\delta}O_E`$, since $`O_E^\#=\mathfrak D_{E/F}^{-1}`$. Take $`J_s=\pi^{(b+\delta-s)_+}O_E`$. For $`s>0`$, $`d_0`$ is a unit, so the allowable $`y`$ have volume at most $`q^{-2(s-b-\delta)_+}`$. This bound is also one when $`s=0`$. Multiplying (5) by $`B_s`$ gives $`M_sB_s\le q^{2(b+\delta)-s}`$. For $`s>2b`$ the lower unipotent fixes $`\phi`$, since its Fourier support lies in $`\pi^{-\ell}O_E^\#\subseteq\pi^{-b}O_E`$. Gauss decomposition then gives $`M_s=B_s=1`$. This proves (4) with constant one when $`\delta=0`$ and $`\ell=e`$, and the claimed $`q^{O(\delta)}`$ loss at ramified places. [Binary line fixer and Fourier support](discriminant-decay-of-the-full-multiplication-packet.md#4-centered-coefficients-and-the-actual-dyadic-level).
 
 ## Odd absolute ramification and an unramified quadratic algebra
 
@@ -121,3 +121,26 @@ There is also an obstruction for geometric amplification of the entire genus mea
  hL\|TJ D_A^{1/2}\|^2\le C_B^d D^{3/2}\|A\|\le D^{-1/2+o_B(1)}.    \tag{11}
 ```
 Here (1) and $`\log L=o_B(d)`$ absorb the degree factors since $`D^{1/d}\to\infty`$. On the fields of (10) the same upper bound holds with $`(\mathcal R^\dagger)^{1/2}`$ on the left of $`TJ`$, because its squared norm on the period range is at most $`4^d\exp(o_B(d))`$. In particular these mean contributions are smaller than $`c^d`$ for every fixed $`c>0`$ along such sequences. Unrestricted asymmetric weights on inverse pairs, the contribution from quaternion coefficients of mean zero after weighting, and the general inverse spectrum can change the comparison. [Inverse-class moment and diagonal average IR1–IR3](paired-tube-radii-and-the-weighted-unit-spectrum.md). [Tube-weighted covariance ER3](explicit-returns-of-the-principal-salem-axis.md).
+
+
+## Where a tube-weighted period of exponential size would have to occur
+
+For arbitrary admissible radii define $`\Delta_{a,i}=(s_{a,i}-s_{a^{-1},i})_+`$ and $`M_q=\sup_a(\sum_i\pi_i e^{q\Delta_{a,i}})^{1/q}`$ for fixed $`q>1`$, with $`M_\infty=\max_{a,i}e^{\Delta_{a,i}}`$. IR2 bounds $`U_i=\exp(s_{a,i}+s_{a^{-1},i})`$ by $`D^{3+o_B(1)}`$ and its tail by $`D^{3/2+o_B(1)}/u`$ uniformly in $`a`$. Thus for fixed $`p>1`$, integrating $`p u^{p-1}\Pr(U_i>u)`$ up to its maximum gives $`\mathbb E_i U_i^p\le D^{3p-3/2+o_{B,p}(1)}`$. For $`p=1`$ use IR1. Since $`A_5(s_{a,i})\le C U_i e^{\Delta_{a,i}}`$, Hölder's inequality with conjugate indices $`p,q`$ gives
+```math
+ hL\|TJ D_A^{1/2}\|^2
+     \le D^{-1/2+3/(2q)+o_{B,q}(1)} M_q,\qquad 1\lt q\le\infty.        \tag{12}
+```
+In particular an ordinary genus-mean contribution of at least $`c^d`$ for fixed $`c>0`$ requires $`\max_{a,i}\Delta_{a,i}\ge(1/2-o_B(1))\log D`$. It also requires $`\sup_a\mathbb E_i e^{4\Delta_{a,i}}\ge D^{1/2-o_B(1)}`$. Equation (12) and these two implications carry over to the inverse-weighted comparison on the fields in (10).
+
+The full joint map imposes a second alternative. Fix $`0<\eta<1/2`$ and let $`D_{\rm low}`$ retain the original weights on just the records satisfying both
+```math
+ s_{a,i}\le(5/4-\eta)\log D,\qquad
+ \Delta_{a,i}\le(1/2-\eta)\log D .
+```
+The mean part then satisfies $`hL\|TJ D_{\rm low}^{1/2}\|^2\le D^{-\eta+o_B(1)}`$. This follows by bounding each retained $`A_5(s)`$ by $`C D^{1/2-\eta}U_i`$ and using IR1 for the original radii. For the projection $`P_{\rm c}`$ onto quaternion coefficients of mean zero in each binary class, the centered estimate used in (1) gives $`hL\|\mathcal T P_{\rm c}\|^2\le D^{-5/2+o_B(1)}`$. On the retained records $`\|D_{\rm low}\|\le C D^{5/2-2\eta}`$. Adding the mean and centered maps by the triangle inequality gives
+```math
+ hL\|\mathcal T D_{\rm low}^{1/2}\|^2\le D^{-\eta+o_B(1)}.          \tag{13}
+```
+The same bound holds with the inverse on the fields in (10). Since the output covariance is additive in the diagonal weights, for any full weighted top at least $`c^d`$ the complementary records must carry a fraction tending to one of its Rayleigh quotient on a top output vector.
+
+For inversion-invariant radii the complementary records in (13) all have $`s_{a,i}>(5/4-\eta)\log D`$. In each fixed binary class their quaternion probability is at most $`D^{-1+2\eta+o_B(1)}`$, by IR2 applied to $`U_i=e^{2s_{a,i}}`$. Thus in this case a comparison of exponential size must come from a quantitatively sparse set of large-radius geodesics. A lower bound for their actual weighted period energy, or a uniform bound ruling such energy out, remains open. [Joint centered estimate](squareclass-symmetry-of-the-joint-period-spectrum.md). [Uniform tail in each binary class IR2](paired-tube-radii-and-the-weighted-unit-spectrum.md).
