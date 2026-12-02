@@ -1,9 +1,10 @@
 """Regressions for formula loss at the Markdown and browser rendering stages."""
 
+from subprocess import CalledProcessError, CompletedProcess
 from unittest import TestCase, main
-from unittest.mock import patch
+from unittest.mock import call, patch
 
-from check_github_math import check_document
+from check_github_math import check_document, github_markdown
 
 
 class GitHubMathTests(TestCase):
@@ -26,18 +27,47 @@ class GitHubMathTests(TestCase):
         self.assertIsNone(check_document(r'Literal example: `\operatorname{Var}`.'))
 
 
-    @patch('check_github_math.time.sleep')
-    @patch('check_github_math.subprocess.run')
-    def test_rate_limit_is_waited_out(self, run, sleep):
-        import check_github_math
-        from subprocess import CalledProcessError, CompletedProcess
-        limited = CompletedProcess([], 1, '', 'gh: You have exceeded a secondary rate limit.')
-        run.side_effect = [limited, CompletedProcess([], 0, '<p>ok</p>', '')]
-        self.assertEqual(check_github_math.github_markdown('x'), '<p>ok</p>')
-        self.assertIn(60, [call.args[0] for call in sleep.call_args_list])
-        run.side_effect = [CompletedProcess([], 1, '', 'HTTP 404: Not Found')]
+class GitHubRetryTests(TestCase):
+    html = '<p>first</p>\n\n<p>second</p>\n'
+
+    def setUp(self):
+        self.run = self.enterContext(patch('check_github_math.subprocess.run'))
+        self.sleep = self.enterContext(patch('check_github_math.time.sleep'))
+        self.enterContext(patch('check_github_math.time.time', return_value=1000.7))
+        self.enterContext(patch('check_github_math.MIN_INTERVAL', 0))
+        self.success = CompletedProcess([], 0, 'HTTP/2.0 200 OK\nContent-Type: text/html\n\n' + self.html, '')
+
+    def test_primary_hourly_reset_and_exact_rendered_body(self):
+        # stdout models the universal newlines from subprocess.run(text=True).
+        headers = 'HTTP/2.0 403 Forbidden\nx-ratelimit-remaining: 0\nx-ratelimit-reset: 4000\nRetry-After: 20'
+        self.run.side_effect = [CompletedProcess([], 1, headers + '\n\n{}', 'gh: API rate limit exceeded'), self.success]
+        self.assertEqual(github_markdown('x'), self.html)
+        self.sleep.assert_called_once_with(3001)
+        self.assertEqual(self.run.call_args_list[0], self.run.call_args_list[1])
+        self.assertIn('--include', self.run.call_args.args[0])
+
+    def test_retry_after_without_waiting_for_unexhausted_quota(self):
+        headers = 'HTTP/2.0 429 Too Many Requests\nRetry-After: 75\nX-RateLimit-Remaining: 37\nX-RateLimit-Reset: 4000'
+        self.run.side_effect = [CompletedProcess([], 1, headers + '\n\n{}', ''), self.success]
+        self.assertEqual(github_markdown('x'), self.html)
+        self.sleep.assert_called_once_with(75)
+
+    def test_secondary_backoff_is_bounded(self):
+        response = 'HTTP/2.0 403 Forbidden\nX-RateLimit-Remaining: 100\n\n{"message":"secondary rate limit"}'
+        self.run.return_value = CompletedProcess([], 1, response, '')
         with self.assertRaises(CalledProcessError):
-            check_github_math.github_markdown('x')
+            github_markdown('x')
+        self.assertEqual(self.sleep.call_args_list, [call(60), call(120), call(240), call(480)])
+        self.assertEqual(self.run.call_count, 5)
+
+    def test_other_errors_fail_immediately(self):
+        for status, message in [('403 Forbidden', 'Resource not accessible by integration'), ('404 Not Found', 'Not Found')]:
+            with self.subTest(status=status):
+                self.run.return_value = CompletedProcess([], 1, f'HTTP/2.0 {status}\n\n{{}}', message)
+                with self.assertRaises(CalledProcessError) as error:
+                    github_markdown('x')
+                self.assertEqual(error.exception.stderr, message)
+        self.sleep.assert_not_called()
 
 
 if __name__ == '__main__':
