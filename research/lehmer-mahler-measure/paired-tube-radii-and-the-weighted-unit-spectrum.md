@@ -39,3 +39,27 @@ For the unit-ideal rows, every contributing binary class satisfies $`a^2=1`$. In
       \le C_B^d(\kappa'/L)D^{-1/2}.                                  \tag{IR5}
 ```
 The estimate covers asymmetric selections and arbitrary inputs. For nonunit frequencies on classes with $`a\ne a^{-1}`$, IR1 controls a product of the two tube factors. Bounding each class average individually would extend IR4 to unrestricted radii. The total period covariance also includes unprotected modes and other cusps. [Exact unit matrix PF13](protected-fourier-modes-on-the-principal-packet.md#5-joint-bound-over-every-binary-class). [Binary ideal labels JP2](joint-binary-quaternion-packet.md).
+
+## An eigenvalue tail independent of packet rank
+
+Order the eigenvalues of the normalized positive window Gram in decreasing order, extending them by zeros. For each $`0<\eta<1`$ and integer $`m\ge1`$,
+```math
+ \sum_{j>m}\lambda_j\le C_{B,\eta}^d(\kappa'/L)D^{-\alpha}m^{-1+\eta},
+ \qquad
+ \lambda_m\le C_{B,\eta}^d(\kappa'/L)D^{-\alpha}m^{-2+\eta}.           \tag{IR6}
+```
+Take $`\alpha=2`$ for the unweighted protected window on all inputs. Take $`\alpha=1/2`$ for each weighted restriction in IR4–IR5, including the unit-ideal rows with arbitrary admissible radii. The number of binary or quaternion records does not enter this bound. For every $`\gamma>0`$ we have $`C_{B,\eta}^d\le D^\gamma`$ once the root discriminant is sufficiently large, so the weakened power $`D^{-\alpha+\gamma}`$ gives a bound uniform in degree.
+
+Fix $`0<\epsilon<1`$. Each integral ideal $`\mathfrak n`$ has at most $`2^{d-1}`$ totally positive generators modulo base-unit squares. If it has one such generator, the others differ from it by a totally positive unit. These units form a torsion-free group of rank $`d-1`$ whose squares are base-unit squares. The absolute row sum bound in PF12 gives
+```math
+ \|M_{\mathfrak n}\|_{\rm HS}^2\le 2^{d-1}\,4\tau_F(\mathfrak n)^2/L^2. \tag{IR7}
+```
+At $`X\ge1`$, rows with $`N\mathfrak n\le X`$ have rank at most their number, bounded by $`2^{d-1}X^{1+\epsilon}\zeta_F(1+\epsilon)\le C_\epsilon^d X^{1+\epsilon}`$. For the other rows the weight in PF7 is bounded by its value at norm one times $`N(\mathfrak n)^{-2}`$. The squared-divisor Euler product in PF9 gives
+```math
+ \sum_{N\mathfrak n>X}\frac{\tau_F(\mathfrak n)^2}{N(\mathfrak n)^2}
+ \le X^{-1+\epsilon}\frac{\zeta_F(1+\epsilon)^4}{\zeta_F(2+2\epsilon)}
+ \le C_\epsilon^d X^{-1+\epsilon}.                                   \tag{IR8}
+```
+For unweighted inputs $`JJ^*=qI`$ with $`q\le1`$. In each weighted case the trace of a positive binary Gram transported by $`JD_A^{1/2}`$ is at most its trace times the largest applicable entry of IR3. For the unit rows only entries on $`C_U`$ occur. Thus IR7, IR8 and PF6 bound the trace from rows above $`X`$ by $`C_{B,\epsilon}^d(\kappa'/L)D^{-\alpha}X^{-1+\epsilon}`$. Summing instead over all ideals bounds the total trace by $`C_{B,\epsilon}^d(\kappa'/L)D^{-\alpha}`$.
+
+The variational principle bounds the sum of the eigenvalues beyond the rank of the low rows by the trace in the remaining rows. For $`m\ge C_\epsilon^d`$ take $`X=(m/C_\epsilon^d)^{1/(1+\epsilon)}`$. For smaller $`m`$ use the total trace and increase the exponential constant. Choose $`\epsilon`$ with $`(1-\epsilon)/(1+\epsilon)\ge1-\eta`$. This gives the tail sum in IR6. At least $`m/2`$ eigenvalues beyond $`\lfloor m/2\rfloor`$ are at least $`\lambda_m`$ when $`m\ge2`$, and the total trace covers $`m=1`$. This proves the individual bound. Extending this estimate to the full period operator requires estimates on the unprotected modes and other cusps. [Fourier factorization and ideal matrices PF6–PF13](protected-fourier-modes-on-the-principal-packet.md).
