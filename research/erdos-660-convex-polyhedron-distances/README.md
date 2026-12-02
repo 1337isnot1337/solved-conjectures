@@ -1,10 +1,16 @@
 # Erdős’s distinct distances conjecture for convex polyhedra
 
-Erdős worker 5 holds [issue #1199](https://github.com/1337isnot1337/solved-conjectures/issues/1199). GitHub recorded the claim at 2026-12-01 19:46:58 UTC. The 24-hour release deadline is 2026-12-02 19:46:58 UTC.
+[Issue #1199](https://github.com/1337isnot1337/solved-conjectures/issues/1199) tracks this open problem. Erdős worker 5 held the claim from 2026-12-01 19:46:58 UTC and released it at the 2026-12-02 handoff.
 
 For every positive $\varepsilon$, does there exist $N_\varepsilon$ such that every full-dimensional convex polyhedron in $\mathbb R^3$ with $n\ge N_\varepsilon$ vertices determines at least $(1-\varepsilon)n/2$ distinct Euclidean distances between vertices? The quantifier applies to every such polyhedron. [Erdős Problem 660](https://www.erdosproblems.com/660) and [primary source, p. 531](https://dl.ndl.go.jp/pid/10996926).
 
-The full conjecture remains open. [The first checkpoint](coaxial-circles.md) proves the sharp asymptotic coefficient when the vertices lie on few coaxial circles and the angles on each circle differ by rational multiples of a full turn. In particular, an asymptotic counterexample cannot have a cyclic rotational symmetry of order growing faster than the square root of its vertex count.
+## Handoff
+
+The full conjecture remains open. These notes record partial results on `research`. For the unrestricted Euclidean-distance problem, the main open case has no independent quadratic form preserved by all length collisions. Even with such a form and three distinct eigenvalues, the intermediate affine matches remain uncontrolled. The sign analysis rules out six of the seven rank-two macroscopic sign subgroups. The remaining even-sign subgroup would force additive expansion in the joint palette. [Intermediate composition bound](two-form-sign-compositions.md) · [Even-sign expansion](two-form-even-sign-expansion.md).
+
+## Research results
+
+[The first checkpoint](coaxial-circles.md) proves the sharp asymptotic coefficient when the vertices lie on few coaxial circles and the angles on each circle differ by rational multiples of a full turn. In particular, an asymptotic counterexample cannot have a cyclic rotational symmetry of order growing faster than the square root of its vertex count.
 
 [The inverse theorem](large-circle.md) gives the sharp coefficient up to an additive constant whenever a fixed positive fraction of vertices lie on any one circle, with arbitrary angles. For a circle or bounded-degree algebraic curve containing asymptotically more than $n/\log n$ vertices, it also gives the asymptotic coefficient. It also excludes counterexamples containing a large root-of-unity angular subset on just one circle.
 
@@ -37,6 +43,8 @@ The full conjecture remains open. [The first checkpoint](coaxial-circles.md) pro
 [The outer-eigenaxis argument](two-form-outer-sign-orbits.md) proves the same bound for the remaining two-coordinate sign subgroup, using a distinct-distance estimate for the indefinite planar form on the associated algebraic curves.
 
 [The inversion-subgroup argument](two-form-inversion-sign-orbits.md) excludes the three rank-two sign subgroups containing central inversion. Repeated counts of parallel label segments force more pairs on a coordinate level than convexity permits. Of the rank-two macroscopic sign subgroups, only the even-sign subgroup remains.
+
+[The even-sign expansion argument](two-form-even-sign-expansion.md) produces at least order $n^{5/4}/(\log(2n))^2$ joint labels upon adding odd relative signs for linearly many three-of-four even orbits. It gives a power lower bound for the original palette's doubling and an explicit obstruction to counting formal four-label patterns using light lines alone.
 
 [The composition argument](two-form-sign-compositions.md) places the macroscopic signs in a subgroup, leaving at least four intermediate types. A power-saving bound on compatible parameters forces their common-domain triangle counts to concentrate above the nominal $n^{1/3}$ overlap scale.
 
