@@ -1,0 +1,2 @@
+check(A,B)={my(f=(x-1)^3+27*A*B*x,Z=bnfinit(f,1),eta=Mod(x,f),j=abs(bnfisunit(Z,eta)[1]),eps=Z.fu[1],nm=A*B,pr=Vec(factor(nm)[,1]),rs=select(p->valuation(nm,p)%3!=0,pr));if(6%j,error("index",A,j));listput(idxs,j);for(i=1,#pr,my(p=pr[i]);if(p<5,next);my(S=idealprimedec(Z,p));for(l=1,#S,if(3*idealval(Z,eps^6-1,S[l])!=S[l].e*valuation(nm,p),error("local",A,p));checks++));if(valuation(Z.no,3)<#rs-2,error("rank",A));};
+idxs=List();checks=0;forstep(n=4,80,4,check(n,n-1);check(n+1,n));check(513,512);check(6860,6859);print(Set(idxs),"; ",checks," local valuations");

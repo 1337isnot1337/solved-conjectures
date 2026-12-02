@@ -1,0 +1,40 @@
+# The typical square frontier has logarithmic exponent one
+
+Write $h(n)=n+\tau(n)$. Let $a_s$ count the edges from below $s^2$ to at least $s^2$, and let $E_s$ be the set of their distinct endpoints, expressed as offsets from $s^2$. For $Y<s\le2Y$ put $L=\log Y$ and $\ell=\log L$. For an absolute constant $C$, the dyadic means of both $a_s$ and $|E_s|$ lie between $L/\ell^C$ and $L\ell^C$ for all large $Y$. Both quantities equal $L^{1+o(1)}$ outside a set of roots of density zero. This gives the logarithmic exponent of the first-moment scale discussed in [Li, Remark 8.15](https://arxiv.org/abs/2606.17926).
+
+In fact, put $k=\lfloor 2\ell\rfloor$ and $Q=2^k$. Except at $O(Y\ell^C/L)$ roots there are at least $L/\ell^C$ distinct edges from below $s^2-Q/5$ to at least $s^2+Q/2$, with distinct first endpoints. For any positive integer $b=o(\log\ell)$, one can retain $L^{1-o(1)}$ of these trajectories whose segments from their starts through $b$ steps after entry are pairwise disjoint, including comparisons at unequal times, for a density-one set of roots. Thus many actual trajectories cross the same band and still need a later merger. Their starting points are chosen below the band.
+
+## Upper bound, including distant sources
+
+An active deficit $j=s^2-n$ has $1\le j\le 2s$ and $\tau(s^2-j)\ge j$. For $j>(\log Y)^D$, Li's uniform third-moment bound gives an expected number of active deficits $O(L^{C_1}\sum_{j>L^D}j^{-5/2})=O(1)$ on taking $D$ sufficiently large. Here the factor at primes dividing $2j$ in Lemma 8.21 is $O(j^{1/2})$. [Li, Lemma 8.21](https://arxiv.org/abs/2606.17926)
+
+For each nonsquare $j\le L^D$, Lemma 8.6 gives $\mathbb E_s\tau(s^2-j)\ll L\ell^{O(1)}$. Indeed the conductor of the nonprincipal quadratic character is at most $4j$. Its Euler product through $2Y$ is $O(\log(2j))$ by comparison with its Dirichlet series at $1+1/\log(2Y)$, partial summation of the periodic character, and Chebyshev's prime bound to remove the smoothing. The product of bad-prime factors is at most a fixed power of $\log(2j)$. Summing the resulting Markov bounds with weights $1/j$ costs $O(\ell)$. For $j=t^2\le L^D$, use $\sqrt{\tau(s^2-t^2)}\le\sqrt{\tau(s-t)\tau(s+t)}$. Cauchy–Schwarz and the divisor summatory bound give mean $O(L)$ uniformly, so the activity probability is $O(L/t)$. Its sum is $O(L\ell)$. This proves the claimed mean upper bound for $a_s$, and hence for $|E_s|$. Markov's inequality gives the upper bound $L^{1+o(1)}$ on a density-one set, for example by increasing the upper power of $\ell$ by two. [Divisor-pairing estimate and smoothing](square-neighbor-delay.md)
+
+## A concentrated count of long crossing edges
+
+Consider integer deficits $Q/4\le j\le Q/2$. For each such $j$ count by $W_j$ the primes in
+```math
+ \exp(\ell^4)\lt p\le Z=Y^{1/\ell^2}
+```
+that divide $s^2-j$ to exact exponent one. All these primes exceed $2Q$. In the model of independent uniform residues modulo $p^2$ the individual probabilities are $b_{j,p}=\rho_j(p)(1-1/p)/p$, where $\rho_j(p)$ is the number of roots of $x^2=j$ modulo $p$.
+
+Discard square $j$ and those whose quadratic character is the possible exceptional primitive character of conductor at most $4Q$. These omissions cost $O(\sqrt Q)$ deficits, since each omitted square class is a fixed squarefree kernel times a square. For the remaining $j$ the mean $\mu_j=\sum_p b_{j,p}$ is $\ell+O(\log(2\ell))$, uniformly. Indeed the nonexceptional prime-sum estimate in the [positive-density tree proof](positive-density-square-trees.md) applies also at $Z$, with conductor bound $4Q$. Its proof only needs $\log Z\gg\log^2(4Q)$. The discarded initial prime range costs $O(\log(2\ell))$ by Mertens, and $\log\log Z=\ell-2\log\ell$.
+
+For each retained $j$ put $p_j=e^{-\mu_j}\mu_j^k/k!$. For every fixed $A$ the following estimates hold uniformly over retained deficits and distinct pairs:
+```math
+ \Pr(W_j=k)=p_j+O_A(L^{-A}),\qquad
+ \Pr(W_j=W_{j'}=k)=p_jp_{j'}+O_A(L^{-A}).
+```
+Here is the comparison at the accuracy needed for rare events. For one or two offsets, the characteristic function is the average of a product over primes of factors $1+u_p$ of modulus one. Each $u_p$ is supported on at most four root classes modulo $p$, has modulus at most two, and is constant on residue classes modulo $p^2$. Expand the product through degree $J=\lceil C_A\ell\rceil$. Taylor's formula applied to $\prod_p(1+t u_p)$ for $0\le t\le1$ bounds the remainder by the elementary symmetric sum of degree $J+1$ in $|u_p|$, since $|1+t u_p|\le1$. In the independent model its mean is at most $(C\ell)^{J+1}/(J+1)!$. Each truncated term and the remainder majorant compare to that model by the Chinese remainder theorem. The total normalized error is $O(Y^{-1}(C Z^2)^{J+1})=Y^{-1+o(1)}$, since each prime uses $O(p)$ residue classes modulo $p^2$ and a class has counting error $O(1)$. Choosing $C_A$ large makes the characteristic function errors $O_A(L^{-A})$.
+
+For distinct $j,j'$ no retained prime divides both values, since $p>|j-j'|$. At each prime the independent residue model is therefore a categorical trial with at most two nonzero categories. Independent Poisson variables with the same two means differ from that trial in total variation by $O(1/p^2)$, by expanding their zero and single-event probabilities. Summing over primes costs $O(\exp(-\ell^4))$. The resulting independent Poisson sums have means $\mu_j,\mu_{j'}$. Fourier inversion, also in the one-dimensional case, proves the estimates.
+
+Stirling's formula gives $p_j=L^{-(2\log2-1)}\ell^{O(1)}$, with both lower and upper polynomial factors understood. The count $T_s$ of retained $j$ with $W_j=k$ consequently has mean at least $L/\ell^C$, because $Q\asymp L^{2\log2}$. Its variance is $O(\mathbb E T_s+Q^2L^{-A})$ by the two-offset estimate. Taking $A=10$ and applying Chebyshev proves the asserted lower count outside $O(Y\ell^C/L)$ roots, after adjusting constants. Each such $j$ gives $Q\mid\tau(s^2-j)$ by the exact exponents, so its endpoint overshoots by at least $Q/2$ and has residue $s^2-j$ modulo $Q$. All those residues are different. This proves the lower bounds for the distinct frontier and for its mean.
+
+## Persistence in actual iterations
+
+Fix a sufficiently large absolute $D_1$. For almost all roots, all the jumps in $|n-s^2|\le L^{D_1}$ have length at most $L^{D_1-1}$. For nonzero shifts in this band their third moments are $O(L^{C_2}\ell^{O(1)})$ uniformly with $C_2$ absolute: on the negative side use Li's Lemma 8.21; on the positive side the same corrected one-polynomial Henriot bound applies to the irreducible $x^2+j$, with discriminant $-4j$ and identical local root bounds. At shift zero, Shiu's bound for $\tau(s^2)^3$ has exponent $3^3-1$. A union bound proves the assertion, because the Markov saving is $L^{-3(D_1-1)}$ per shift. [Li, Propositions 8.4–8.5 and Lemma 8.21](https://arxiv.org/abs/2606.17926) · [Square moment](square-neighbor-delay.md)
+
+Outside a further density-zero set of roots, these same jumps have all their prime factors at most $C_{D_1}\ell$. For nonzero offsets the prime-power congruence root count in the [terminal-residue proof](terminal-square-residues.md) applies to both signs. At zero use the corresponding exponent bound for $s$ and double it. The Rankin estimate there shows that the set $S$ of possible smooth jumps through $L^{D_1-1}$ has $\log |S|=O_{D_1}(\ell/\log\ell)$. Starting at any of the selected deficits, the first $b+1$ steps stay in the band by the jump-length bound. From any given vertex there are at most $(1+|S|)^{b+1}$ possible starts reaching it in at most $b+1$ such steps, since the displacement is a sum of the corresponding jumps. Each retained segment therefore conflicts with at most $(b+2)(1+|S|)^{b+1}=L^{o(1)}$ candidate starts. Greedy selection gives $L^{1-o(1)}$ pairwise disjoint segments.
+
+**Gap for Erdős 414.** These counts permit all the trajectories to merge after the observed segments. They do not bring an orbit from an arbitrary prescribed start into any designated part of the square frontier.

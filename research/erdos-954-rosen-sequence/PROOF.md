@@ -193,3 +193,5 @@ The [continuation theorem](continuation.md) shows that along any sequence of sca
 The [finite-scale estimate](finite-continuation.md) bounds the surplus and the gaps between $X$ and $2X$ using only the counting error up to $X$.
 
 The [short-difference inequality](short-pairs.md) relates clustering in intervals of width $\sqrt X$ to the mean squared surplus and gives an infinite-scale disproof criterion.
+
+The [phase propagation theorem](phase-bias.md) shows that persistent periodic bias in a prefix forces mean surplus of order the period by twice the end of that prefix. Establishing such bias along unbounded scales remains open.

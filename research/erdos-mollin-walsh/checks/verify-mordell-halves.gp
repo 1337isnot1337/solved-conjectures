@@ -1,0 +1,1 @@
+F=x^4+18*x^2-27;B=thueinit(F,1);for(i=1,8,my(c=[1,-1,8,-8,27,-27,216,-216][i],V=thue(B,c));print(c,": ",select(z->gcd(z[1],z[2])==1,V)));print(ellrank(ellinit([0,0,0,0,-6912])));print(elltors(ellinit([0,0,0,0,-6912])));

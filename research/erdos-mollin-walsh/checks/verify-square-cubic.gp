@@ -1,0 +1,1 @@
+N=25000;S=List();h=t=1;while(abs((h-4)*t)<6*N+3,forstep(z=-1,1,2,my(v=abs((z*h-4)*t));if(v%6==3 && v>3 && (v-3)/6<=N,listput(S,(v-3)/6)));[h,t]=[2*h+3*t,h+2*t]);S=Set(S);T=List();for(m=1,N,if(!polisirreducible((x^2-1)^3+27*m*(m+1)*x^2),listput(T,m)));if(S!=Set(T),error("mismatch",S,T));print("Exact square tests 1..",N,"; exceptions ",S)

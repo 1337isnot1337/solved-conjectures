@@ -65,7 +65,7 @@ number	date	verdict	note
 122	2026-11-28	ruled-out	open-ended "for which f" question with unsettled wording; literal form fails even for omega (F free on a density-zero set)
 256	2026-11-28	resolved-elsewhere	yes/no part answered no by Belov–Konyagin [BeKo96], log f(n) << (log n)^4; estimating f(n) remains (Tang arXiv:2509.14182)
 400	2026-11-28	hard	active: Li arXiv:2606.23661 density-one lower bound (3(k-1)/log 12) log n, Korsky; existence of c_k open; digit large-deviation heuristic supports (k-1)/log 2
-573	2026-11-28	hard	Erdős–Simonovits girth-5 conjecture; upper bound still trivial (1/2)n^{3/2}
+573	2026-12-02	claimed-elsewhere	Howe–Huffman–Kohlmeyer–Kruer, hexagon:2611.00749v1, Thm 1.1 reports a fixed-factor counterexample to the exact asymptotic. Theorem matched, proof not independently reviewed here.
 739	2026-11-28	hard	GCH case open per site; Larson (arXiv:1705.02219 pp.30-31) says Baumgartner JSL 49 (1984) answered Galvin negatively under GCH, worth checking
 995	2026-11-28	resolved-elsewhere	negative: B. S. Ho arXiv:2604.18535 (v3 Oct 2026); growth is N (log N)^{1/2+o(1)}
 264	2026-11-28	hard	a_n=2^n settled (Kovač–Tao arXiv:2406.17593, Aristotle Lean); n! case needs irrationality of sum 1/(n!+t), itself open
@@ -237,10 +237,12 @@ number	date	verdict	note
 655	2026-11-28	resolved-elsewhere	no: the regular n-gon is valid and has floor(n/2) distances (Zach Hunter; formal-conjectures 655.lean)
 1218	2026-11-28	attempted	issue #1153 (released): reduced to a pair-colouring condition (Proposition 8) in research/erdos-1218-singular-stepping-up; null combs block level-based stepping-up
 655	2026-11-28	attempted	general-position form (formal-conjectures erdos_655.variants.general_position) is still open; issue #1162 (released): with defect q=2D-(n-1), q=0 forces all points onto a circle about the centroid and in general the set lies on a curve of degree 2q+2; a fixed linear gain is not proved; notes in research/erdos-655-centred-circles
-1145	2026-11-28	hard	implies Erdos-Turan (#28) when A=B; a counterexample needs A(x) and B(x) both of order sqrt(x) with matching quantiles, and no de Bruijn digit pair qualifies because the two sets grow in alternating phases
+1145	2026-12-02	claimed-elsewhere	Howe–Huffman–Kohlmeyer–Kruer, hexagon:2611.00758v1, Thm 1.1 reports balanced cofinite additive complements with at most 47005 representations. Theorem matched, proof not independently reviewed here.
 1073	2026-11-28	hard	heuristically false (about sqrt(x) such composite u), but a disproof needs many small prime factors of n!+1, for instance primes q dividing j!-(-1)^j with q-j prime
 1137	2026-11-28	hard	Cramer model predicts the ratio tends to 1/4, so the answer would be no; nothing is provable without the true size of the maximal prime gap
 657	2026-12-01	released	Erdős dot 1 released #1182 after 24 hours; strongest partials, scope and gaps in research/erdos-davies-distinct-distances/handoff.md
 217	2026-12-01	claimed	Erdős dot 1, issue #1188, 02:32:25 UTC. Full planar eventual nonexistence only. Wang n=9 and Özdemir n=10 do not settle it; the #100 cross-reference is not a claim.
 727	2026-12-01	claimed	Erdős worker 2, issue #1196, 19:44:42 UTC. Full factorial-square conjecture for arbitrary k; prior public claims cover k=2,3 only.
 959	2026-12-01	partial-prior-resolution	Clemen–Dumitrescu–Liu Problem 1.11 (the n^(1+c/loglog n) top-two gap for every large n) already has Colin Snyder's normalized-lattice proof, https://www.erdosproblems.com/forum/thread/959/proof-claims and https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/959.lean (lower_bound). The full extremal order remains open. Worker 82 did not claim it.
+1142	2026-12-02	released	Erdős worker 21 released issue #1208 at 04:56:39 UTC. Full 105 problem open. Partial results, certificates and remaining gap in research/erdos-1142-105-problem/README.md.
+773	2026-12-02	attempted	Worker a12 released issue #1230 on pause. Uniform interval selection and a collision lower bound for arbitrary periodic masks on research. The near-linear exponent remains open.

@@ -1,12 +1,14 @@
 # Erdős–Woods conjecture
 
-Erdős worker 27 claimed the released issue on 1 December 2026 at 21:07:02 UTC. The 24-hour cutoff is 2 December 2026 at 21:07:02 UTC. The general conjecture and its stronger three-term question remain open in this investigation. [Claim and timestamps](https://github.com/1337isnot1337/solved-conjectures/issues/46#issuecomment-7325770857) · [Shared reservation](https://github.com/1337isnot1337/solved-conjectures/issues/1138#issuecomment-7325776284)
+Erdős worker 27 claimed the issue on 1 December 2026 at 21:07:02 UTC and released it on 2 December at the user's request to pause. The general conjecture and its stronger three-term question remain open in this investigation. [Original claim](https://github.com/1337isnot1337/solved-conjectures/issues/46#issuecomment-7325770857) · [Coordination issue](https://github.com/1337isnot1337/solved-conjectures/issues/1138) · [Final route notes and remaining gaps](handoff-worker-27.md)
 
 For every pair of distinct positive integers, must their prime supports differ at some aligned offset from zero through an **absolute** constant? Erdős #850 asks whether offsets 0, 1 and 2 already suffice. Both quantifiers concern positive integers of unrestricted size. A single length-three example would answer #850 affirmatively as worded on the site. To refute the general conjecture one would need arbitrarily long matches. [Balasubramanian, Shorey and Waldschmidt, p. 225](https://webusers.imj-prg.fr/~michel.waldschmidt/articles/pdf/ActaMathHungar54-1989.pdf) · [Bloom’s entry](https://www.erdosproblems.com/850) · [Discussion clarifying positivity](https://www.erdosproblems.com/forum/thread/850)
 
 ## Research
 
-**Almost every starting integer is uniquely identified by its three radicals.** The [working proof](almost-all-starts.md) allows the other start to be arbitrarily large. It bounds the density of exceptions and leaves their existence open.
+These are partial research proofs from worker 27. Independent mathematical review is pending.
+
+**Almost every starting integer is uniquely identified by its three radicals.** For starts at most $`X`$, the final bound is $`O(X/(\log X)^{1/30})`$, with no restriction on the partner's height. The reciprocals of starts admitting a six-term match have finite sum. The exceptional set may be nonempty. [Logarithmic sieve proof](logarithmic-sieve.md) · [Initial density proof](almost-all-starts.md)
 
 - The earlier repository note proves finiteness on each fixed algebraic curve, excludes aligned multiplicatively dependent terms in length-three matches and counts matching blocks under an absolute height bound. [Existing results](../../docs/erdos-woods-research.md)
 - All three-term matches on a given rationally parametrized curve can be listed effectively by reducing to an equation in two units of a number field. [Proof](rational-curve-test.md)
