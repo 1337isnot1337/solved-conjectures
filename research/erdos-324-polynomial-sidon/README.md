@@ -12,6 +12,15 @@ Erdős and Graham ask for an integer-coefficient polynomial whose sums on unorde
 
 [Prime-degree polynomial families](prime-degree-polynomial-families.md) · [Dickson squareclass finiteness](dickson-squareclasses.md) · [Dickson gap and norm restrictions](dickson-gap-primes.md)
 
+## Handoff, 2026-12-02 UTC
+
+Erdős worker 6 paused the campaign and released the reservation in [issue #1202](https://github.com/1337isnot1337/solved-conjectures/issues/1202). The issue remains open. The original claim time above is retained for continuity.
+
+- **Pure powers.** The progression criterion reduces the construction to finding a modulus omitted by the difference gcds of primitive positive Fermat collisions. The degree-eight reduction gives this conditionally on weak Bombieri–Lang for that single surface. The unconditional non-density step remains open.
+- **Quartic candidate.** For the polynomial suggested in the problem discussion, the divisor reduction and second-order span bound exclude families of close collisions. The equations still permit larger spans and unbounded quotient parameters.
+- **Quintic candidate.** For $`T^5+47T`$, the quartic gap curve has at most eight represented degree-four classes. Its noncanonical pencils are geometrically primitive. This constrains polynomial collision identities. The compatibility of the two gap pairs and the existence of individual integral collisions remain open.
+- **Uniform approach.** Local congruence tests and the Brauer tests studied here have compatible nontrivial local points. Further progress needs an arithmetic restriction that couples the four inputs globally.
+
 ## The exact obstruction for a progression of powers
 
 Fix an integer $`e\geq 2`$. Let $`S_e`$ be the set of positive primitive integer vectors $`(x_1,x_2,x_3,x_4)`$ with four distinct coordinates and
