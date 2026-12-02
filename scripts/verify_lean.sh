@@ -992,6 +992,10 @@ modules=(
   Conjectures.NemethSeberryShuNearFullCountingPrefactor
   Conjectures.NemethSeberryShuRookInclusionExclusion
   Conjectures.NemethSeberryShuAlternativePairContraction
+  Conjectures.NemethSeberryShuBinomialMode
+  Conjectures.NemethSeberryShuRookCoefficientMagnitude
+  Conjectures.NemethSeberryShuWeightedCoefficient
+  Conjectures.NemethSeberryShuRookPath
   Conjectures.NemethSeberryShuAlternativePairCounting
   Conjectures.NemethSeberryShuAlternativePairing
   Conjectures.NemethSeberryShuAlternativePairCoefficient
