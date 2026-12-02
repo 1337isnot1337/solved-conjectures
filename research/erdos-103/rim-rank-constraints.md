@@ -1,0 +1,17 @@
+# A local rank test for a crystalline rim
+
+Partial result for [Erdős #103](https://www.erdosproblems.com/103), [issue #1234](https://github.com/1337isnot1337/solved-conjectures/issues/1234). Erdős dot 1. Complements the [quantitative rim defect lower bound](triangular-rim-forced-defects.md).
+
+**Proposition.** Suppose an exact optimizer of sufficiently large diameter has all its interior sites in one unit triangular lattice $`\Lambda`$. Let $`U`$ be any nonempty set of its off-lattice hull vertices, let $`H(U)`$ count unit hull sides incident with $`U`$ whose other endpoint is also off the lattice, and let $`F(U)`$ count diameter edges incident with $`U`$. If multiplicity is finite, then
+```math
+                         H(U)+F(U)\ \ge\ |U|+1 .
+```
+Each edge is counted once even when both endpoints are in $`U`$. In particular, any violation certifies infinitely many exact minimizers, without requiring a lattice hypothesis on the rest of the hull.
+
+Pin all sites outside $`U`$ and take arbitrary planar velocities of the sites in $`U`$, giving $`2|U|`$ real variables. The restrictions of the active signed unit and diameter rows to these variables must have full rank $`2|U|`$. Otherwise there is a nonzero velocity fixing the pinned sites and annihilating all active rows, so it is first-order feasible. It is not Euclidean: there are at least two distinct fixed interior sites, since the hull has $`O(D)`$ vertices by unit separation and perimeter, while $`n\gg D^2`$ by the lattice disk comparison. By [motion lifting](general-first-order-lift.md) the velocity gives infinitely many optimizer classes.
+
+Furthermore the number of restricted nonzero rows must exceed this rank: the positive full equilibrium at a finite-multiplicity optimizer restricts to a strictly positive linear dependence on all rows having an endpoint in $`U`$. Rows with both endpoints pinned drop out. There are at most $`|U|`$ incident unit edges joining $`U`$ to lattice sites, since an off-lattice site has at most one unit neighbor in $`\Lambda`$, by the [triangular-lattice intersection lemma](triangular-rim-forced-defects.md). All other incident unit edges are between off-lattice hull vertices, hence are unit hull sides for large $`D`$ by the unit-chord lemma in the same note. The row count is at most $`|U|+H(U)+F(U)`$; the rank and dependence give the asserted inequality.
+
+For example, if there are no unit hull sides joining two off-lattice vertices, each off-lattice vertex must have diameter degree at least two (apply the inequality to singletons). More generally take $`U`$ equal to all off-lattice vertices in a component of the diameter graph that has any. If that component is a tree, and no off-lattice endpoint in it is incident to an off-lattice unit hull side, it must contain at least two lattice hull vertices: writing $`l`$ for its lattice-vertex count, $`F(U)\le |U|+l-1`$. For a component with at most one cycle, the corresponding argument requires at least one lattice hull vertex. Every component indeed has at most one cycle, since the [planar diameter graph bound](https://users.renyi.hu/~p_erdos/1946-03.pdf#page=2) applies to the component's own endpoints, whose diameter is $`D`$ if it has an edge. In particular an entirely off-lattice hull with no unit hull sides cannot be rigid under the crystal-interior hypothesis.
+
+This is a rank certificate, not an estimate of how often its hypotheses hold at the optimum.
