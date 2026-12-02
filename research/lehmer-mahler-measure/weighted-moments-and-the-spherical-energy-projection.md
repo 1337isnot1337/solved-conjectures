@@ -137,3 +137,5 @@ Unfolding and disjointness give $`K\int_1^\infty H_e(y)\,dy/y^2\le\bar e`$. Equa
      \ge \frac{(s_f/2-m)_+^2}{m}\,\bar e^2,\qquad m=K/t .
 ```
 Apply Cauchy–Schwarz on the interval with measure $`K\,dy/y^2`$, using the first identity of WM4 and the mass on the localized region. Since $`s_f/m\to\infty`$ for these directions, this proves the lower bound.
+
+For any fixed $`c_0>0`$, the upper bound in WM10 also holds with lower endpoint $`u_0\ge c_0^d/D`$, on increasing its exponential constant. Indeed WM9 gives $`H_e(y)\le C\bar e/K`$ below height one. Since $`K\le1`$ eventually, integrating its squared deviation for $`u_0\le y\le1`$ costs at most $`C\bar e^2/(Ku_0)`$. In particular the bound reaches the full-coverage cutoff $`u_0=(\pi/4)^d/D`$ of AH2. The remaining contribution to the complete projected norm in WM4 lies below that cutoff. The identity for the multiplicity-counted energy at $`u\ge u_0`$ uses only heights at or above $`u`$.
