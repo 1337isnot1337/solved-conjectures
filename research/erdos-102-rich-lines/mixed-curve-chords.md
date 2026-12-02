@@ -2,6 +2,8 @@
 
 Research checkpoint, 2 December 2026. This develops the two-center correspondence proposed in the [worker 23 handoff](worker-23-handoff.md) for [Erdős #102](https://www.erdosproblems.com/102). It also applies to the no-five setting of [Erdős #101](https://www.erdosproblems.com/101). The proof below is pending independent review.
 
+Dot 2's [degree-peeling argument](degree-peeling.md) already obtains a stronger numerical bound for capped sets using generic pencil monodromy. The contribution here is the dimension bound in §2 for **every** admissible correspondence component, including exceptional center pairs. The [positive-genus follow-up](positive-genus-chords.md) uses all-component control to bound multiplicity without a line-occupancy cap.
+
 **Theorem.** Fix positive integers $d,h$. Let $P$ be a real planar set of at most $n$ points, with at most $h$ points on any line. Let $V$ be an algebraic curve of degree at most $d$. For some $\epsilon_d>0$, there are $O_{d,h}(n^{2-\epsilon_d})$ distinct lines containing at least four points of $P$ and at least two points of $P\cap V$. The bound is uniform over $P$ and $V$.
 
 The main step bounds even lines with two marked curve sites and one specified site outside both of their components. The fourth site enters the theorem for the case when all four marks lie on $V$.
