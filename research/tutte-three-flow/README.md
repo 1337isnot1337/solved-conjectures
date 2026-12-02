@@ -842,4 +842,6 @@ A failed four-port prescription on any fixed surface, or without a genus restric
 
 All nine root currents can be directed outward if the ordinary graph becomes bipartite after deleting at most one edge. Every remaining nine-port obstruction must have interior odd cycles that no one edge meets. [Matching proof for nearly bipartite interiors](BIPARTITE-INTERIORS-AT-NINE-EQUAL-PORTS.md).
 
+Both intraclass edges may lie in the smaller class. When they form a two-edge path in the larger class, every failed prescription forces two or three disjoint shores with specified widths between eight and eleven. A path meeting two root ports always permits the prescribed flow. [Two-edge matching and cut theorem](TWO-INTRACLASS-EDGES-AT-NINE-EQUAL-PORTS.md).
+
 On the Klein bottle, a one-sided dual loop, or a one-sided digon crossing edges with a common endpoint, permits a projective-plane drawing of the original graph. In a cap with only the root four-cut, a planarizing edge whose endpoint shares a face with the root after deletion can be directed either way while every root prescription extends. [Short dual curves and the cofacial extension](SHORT-DUAL-CURVES-AND-A-COFACIAL-PLANARIZING-EDGE.md).
