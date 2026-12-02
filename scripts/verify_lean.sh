@@ -985,6 +985,11 @@ modules=(
   Conjectures.NemethSeberryShuPermanentExpansion
   Conjectures.NemethSeberryShuProfile
   Conjectures.NemethSeberryShuAsymptoticReduction
+  Conjectures.NemethSeberryShuFourthMoment
+  Conjectures.NemethSeberryShuAntipodalSwap
+  Conjectures.NemethSeberryShuGammaTaylor
+  Conjectures.NemethSeberryShuQuantitativeFourier
+  Conjectures.NemethSeberryShuDenseRefinement
   Conjectures.NemethSeberryShuSwapLipschitz
   Conjectures.NemethSeberryShuNearFull
   Conjectures.NemethSeberryShuExchangeCount
