@@ -81,6 +81,8 @@ Allowing the exterior to vary gives a [positive theorem for nearly bipartite qui
 
 In a [globally minimum counterexample, deleting any three vertices leaves an odd cycle](FOUR-VERTICES-NEEDED-TO-HIT-ODD-CYCLES.md), even when four-edge cuts separate the three vertices. Every bipartite four- or five-port shore of a four-edge-connected quintic graph realizes every balanced boundary trace. Consequently both shores of each nontrivial four- or five-edge cut in the minimum contain odd cycles.
 
+A [bipartite six-port shore](BIPARTITE-SIX-PORT-SHORES-AND-ODD-CYCLE-PACKING.md) realizes all ten three-in, three-out types if it is bridgeless. When it contains a bridge, exactly the type pointing all three ports on one side of the bridge outward is missing. This forces an odd cycle on each side of every nontrivial six-edge cut in the minimum as well.
+
 For a [six-port shore supporting at most five balanced types](TENSOR-SECTIONS.md#a-six-port-support-bound-gives-a-four-port-reduction),
 closing a suitable port pair gives a four-port fragment with a
 missing type and a 4-edge-connected cap. In a vertex-minimal
