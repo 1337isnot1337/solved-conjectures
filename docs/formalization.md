@@ -2,7 +2,7 @@
 
 ## Erdős’s one-third pinned-distance conjecture
 
-Lean proves the strict average and single-pin gaps with common absolute constants for every sufficiently large set with no three collinear. The arbitrary-collinearity extension has a reviewed written proof and a partial Lean formalization. [Proof correspondence](../results/erdos-general-position-pinned-distances/FORMALIZATION.md).
+Lean proves that, for every sufficiently large planar set with no three collinear or no four cocircular, the average and the maximum number of distinct positive distances from a site both exceed one third of the set size by a fixed positive proportion. The same constants work under either hypothesis. [Proof correspondence](../results/erdos-general-position-pinned-distances/FORMALIZATION.md).
 
 ## Chen–Khare–Sahi’s Jack semiring conjecture
 

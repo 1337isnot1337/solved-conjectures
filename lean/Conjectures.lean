@@ -2112,4 +2112,4 @@ import Conjectures.CiobaSavvasShutoutDefs
 import Conjectures.CiobaSavvasShutoutRiskRegion
 import Conjectures.CiobaSavvasShutoutStrategy
 import Conjectures.CiobaSavvasShutout
-import Conjectures.ErdosPinnedDistance
+import Conjectures.ErdosPinnedDistanceTheorem
