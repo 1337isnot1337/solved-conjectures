@@ -1,5 +1,7 @@
 # Tutte’s 5-flow conjecture
 
+If an unmarked edge depends on at most two flow adjustments, each shared edge forbids an affine matching between the available shifts. When every parameter has at least as many available shifts as incident constraints, every connected obstruction is a cactus. Three available shifts per parameter suffice for a simultaneous nowhere-zero flow under that degree condition. [Classification and proof](THREE-CONSTRAINT-SIMULTANEOUS-CYCLE-SHIFTS.md).
+
 **Active research: tensor nonvanishing.** The [contraction note](FOURIER-LOOPS.md) expresses the 5-flow count as the closed contraction of one explicit four-dimensional real tensor. It proves that the entire section with no branching vertices is strictly positive, by a sphere integral, and gives an exact expansion and arithmetic certificates for the remaining sections. The target is a theorem preventing their complete cancellation on every bridgeless cubic graph. The general theorem is unresolved. [Tracking issue #362](https://github.com/1337isnot1337/solved-conjectures/issues/362)
 
 A [cycle-packet theorem](CYCLE-PACKET-POSITIVITY.md) groups all binary
