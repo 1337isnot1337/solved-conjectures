@@ -34,4 +34,24 @@ The complete six-port response of Y is determined as well. Its all-equal type an
 
 At least two of the three four-port partitions occur. Otherwise take two copies of Y, expose $`i,j`$ on each copy, and join their Q labels by a bijection that makes their supported partitions disjoint. Such a bijection exists for families of size at most one. Opposite signs on both exposed pairs cannot extend. This is a smaller four-pole since $`2y<m`$. Its cap is four-edge-connected. Splitting both copies costs at least six ordinary edges. If only one splits and the root is opposite the intact copy, the two edges from the root to that copy supplement the three ordinary crossings. If the root and the intact copy stay together, use the original cut bound on the split copy. With neither copy split, the contracted triangle has multiplicities two, two and four. Minimality gives a contradiction. Thus **exactly nine of the eleven projective six-types occur on Y**, with just the two link-sign choices over the one specified Q partition missing.
 
+## Exactly fourteen seven-port types survive
+
+Relabel so that $`I=\{a,b,r\}`$, $`h=r`$, and $`Q=\{c,d,s,t\}`$. The missing minority pairs of the entire seven-pole are precisely
+```math
+ \{a,b\},\quad \{c,d\},\quad \{s,t\},
+ \quad \{r,c\},\quad \{r,d\},\quad \{r,s\},\quad \{r,t\}.
+```
+
+If both minorities lie in I, the remaining I label is the sole minority at D and Y needs its all-equal trace, because the old D triple has two negative signs. Thus only $`ab`$ fails. For one minority in each side, D must have both links positive and Y both negative; every compatible equal-link Y trace occurs. The D trace fails exactly when the I minority is r. Finally for two Q minorities the D triple is positive and the two links must be opposite. Both D minority positions on the links are allowed. The nine-type theorem on Y rules out exactly $`cd`$ and $`st`$ here. Each permitted choice glues actual traces with opposite signs on the two links. This proves the count $`21-7=14`$ and identifies the precise response left by this cut.
+
+## Removing its endpoint leaves two three-edge-connected pieces
+
+Let z be the common Y endpoint of the two links. Since Y has ordinary edge connectivity at least three and z has total degree five, z has no Q label and has three distinct ordinary neighbors in $`K=Y\setminus\{z\}`$. In the original cap the boundary of $`D\cup\{z\}`$ has size $`5+5-2\cdot2=6`$. The complementary piece K has seven ports: its four old Q labels and the three edges to z. Every vertex of K owns at most two of them, since the Q owners are distinct and the ordinary graph is simple.
+
+For a proper split of K crossing g ordinary edges with k of the seven incidences on one side, $`g+k,g+7-k\ge5`$. Equality $`g=2`$ would put exactly three ports on one side, with original boundary five. This side needs at least two vertices because no vertex of K owns three ports. Its order is below $`m/2`$, contradicting the five-shore theorem. Thus K is three-edge-connected. The ordinary graph of D is also three-edge-connected: with its five ports, $`g+k,g+5-k\ge5`$ gives $`2g\ge5`$.
+
+Both pieces have at least three vertices. A three-edge-connected graph of maximum degree five cannot have a cut vertex, since two components at such a vertex would each require at least three incident edges. The two graphs induced by $`D\cup\{z\}`$ and $`K\cup\{z\}`$ remain two-vertex-connected, as z attaches to at least two distinct neighbors in each. They meet only at z and exhaust Z. Hence **z is the only cut vertex**, and deleting it leaves exactly the two internally three-edge-connected pieces D and K. Conversely, a cut vertex in the two-edge-connected graph Z must have a component joined to it by just two edges: two components each require at least two and their sum is at most five. In particular the cut-free alternative is both two-vertex-connected and three-edge-connected.
+
+The five-port D misses a minority trace and the bridgeless six-port Y misses a balanced trace. The bipartite shore matching theorems therefore give an odd cycle in each of the disjoint graphs D and Y. Their proofs require degree five on the shore and the ambient cut bound of four, both available here. [Five-port bipartite extension](FOUR-VERTICES-NEEDED-TO-HIT-ODD-CYCLES.md#bipartite-shores-of-four--and-five-edge-cuts). [Six-port bipartite extension](BIPARTITE-SIX-PORT-SHORES-AND-ODD-CYCLE-PACKING.md).
+
 Excluding the remaining cut, or proving extension when Z is three-edge-connected, remains open.
