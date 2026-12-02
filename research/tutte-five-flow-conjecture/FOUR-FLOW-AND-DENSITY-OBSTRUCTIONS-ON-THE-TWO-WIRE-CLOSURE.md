@@ -5,8 +5,8 @@ Let $`K`$ be either [four-terminal obstruction](TWO-FOUR-TERMINAL-OBSTRUCTIONS-C
 Then $`J`$ has **no nowhere-zero four-flow**, and
 ```math
  \begin{aligned}
- |E(K[W])|&\le 2|W|-4 &&\text{if }W\text{ contains both ends of either wire},\\
- |E(K)|&\le 2|V(K)|-5.
+ |E(K[W])|&\le 2|W|-4 &&\text{if }W\text{ contains both ends of either wire},
+ \\ |E(K)|&\le 2|V(K)|-5.
  \end{aligned}
 ```
 In particular the ends of either wire are nonadjacent in $`K`$. If they are at distance two, $`J`$ has circular flow number exactly five. The larger core from the covering theorem has at least $`(3n+10)/8`$ vertices. Its closure has a simple bridgeless cubic expansion of order between $`n/2`$ and $`n-2`$ with no four-flow.
