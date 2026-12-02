@@ -43,3 +43,5 @@ The combined target allows either no three collinear or no four cocircular. Lean
 | Extracting a positive-mass chain | `exists_closed_chain_of_empirical` passes a positive fraction of mutually comparable sampled ranks to a closed chain of positive limiting measure when the complete empirical rank measures converge. [Rank-law extraction](../../lean/Conjectures/ErdosPinnedDistanceRankLimit.lean). |
 
 These results leave a global proof obligation. One must construct the nested limiting distributions, pass the sample-chain bounds to them, and combine the terminal and infinite cases with the marked-carrier estimates. [Research module imports](../../lean/Conjectures/ErdosPinnedDistanceNoFourProgress.lean).
+
+The independent source rebuild and stock kernel replay of this extension checkpoint passed for 55 modules. The audit included all 833 declarations, of which 628 are theorems, with the same three-axiom allowlist. [Extension checkpoint receipt](verification/no-four-checkpoint/receipt.json).
