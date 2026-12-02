@@ -1,5 +1,9 @@
 # Full formalization campaign
 
+## Erdős’s one-third pinned-distance conjecture
+
+Lean proves the strict average and single-pin gaps with common absolute constants for every sufficiently large set with no three collinear. The arbitrary-collinearity extension has a reviewed written proof and a partial Lean formalization. [Proof correspondence](../results/erdos-general-position-pinned-distances/FORMALIZATION.md).
+
 ## Chen–Khare–Sahi’s Jack semiring conjecture
 
 The rank-five counterexample now uses the defining source and target Jack scalar products, including every source-semiring product. [Complete statement](../lean/Conjectures/ChenKhareSahiJackSourceTheorem.lean) · [Proof, attribution and verification](../results/chen-khare-sahi-jack/SOURCE_BRIDGE.md).

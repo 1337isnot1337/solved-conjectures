@@ -24,6 +24,28 @@ Path(sys.argv[1]).write_text(source)
 PY
 lake() { command lake -f "$verification_config" "$@"; }
 modules=(
+  Conjectures.ErdosPinnedDistances
+  Conjectures.ErdosPinnedDistanceQuadruples
+  Conjectures.ErdosPinnedDistanceConcentration
+  Conjectures.ErdosPinnedDistanceWeakCounts
+  Conjectures.ErdosPinnedDistanceDisks
+  Conjectures.ErdosPinnedDistanceWeakNormalize
+  Conjectures.ErdosPinnedDistanceWeakEmpirical
+  Conjectures.ErdosPinnedDistanceWeakLaws
+  Conjectures.ErdosPinnedDistanceDiameter
+  Conjectures.ErdosPinnedDistanceGeometry
+  Conjectures.ErdosPinnedDistanceLimit
+  Conjectures.ErdosPinnedDistanceWeakCompact
+  Conjectures.ErdosPinnedDistanceCritical
+  Conjectures.ErdosPinnedDistanceParaboloid
+  Conjectures.ErdosPinnedDistanceSupport
+  Conjectures.ErdosPinnedDistanceLiftSpan
+  Conjectures.ErdosPinnedDistanceMoments
+  Conjectures.ErdosPinnedDistanceCovariance
+  Conjectures.ErdosPinnedDistanceRigidity
+  Conjectures.ErdosPinnedDistanceWeakConclusion
+  Conjectures.ErdosPinnedDistanceSequence
+  Conjectures.ErdosPinnedDistance
   Conjectures.ByrneTaitOddSidon
   Conjectures.SaganWilsonPlacticMode
   Conjectures.SaganWilsonPlacticModeAlphabet
