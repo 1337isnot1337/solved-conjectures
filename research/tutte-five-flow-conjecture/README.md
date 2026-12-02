@@ -1,5 +1,7 @@
 # Tutte’s 5-flow conjecture
 
+One smallest counterexample can be ordered so that every pair in a matching across any prefix cut is exchangeable. Every bridgeless inward pairing of an even subset of that cut also has a five-flow. If a prefix has width k, at least a third of its edges belong to one such matching. A uniform bound on the matching size would give an explicit finite bound on counterexample order. [Simultaneous layout reduction and finite-state bound](EDGE-EXCHANGES-THROUGHOUT-A-VERTEX-LAYOUT.md).
+
 For any graph and any three prescribed edges, if the double covers shifting each pair admit five-flows, the cover shifting all three does too. This classifies every double cover supported on a minimum cyclic cut of size six or seven in a counterexample chosen first by order and then by cyclic connectivity. [Three-edge cover theorem and exact tensor calculation](FIVE-FLOWS-ON-THREE-EDGE-DOUBLE-COVERS.md).
 
 For the same choice of counterexample, both alternative reconnections of two disjoint edges admit five-flows whenever the edges occur on a common bond of size at most $`p+1`$, where $`p`$ is the cyclic edge connectivity. This includes all pairs at endpoint distance at most $`\max(10,p-2)`$. Wherever a positive exchange coefficient meets a zero coefficient at a cubic vertex away from the fixed edge, the alternative wirings attain circular flow number exactly five and force equality of two edge currents. [Physical edge exchanges and their support](EDGE-EXCHANGES-ON-SHORT-BONDS-AND-AT-ZERO-BOUNDARIES.md).
