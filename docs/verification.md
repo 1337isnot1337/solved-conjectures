@@ -289,7 +289,7 @@ Run `python3 results/fractional-general-position-square-grids/verify.py --limit 
 
 ## Erdős’s one-third pinned-distance conjecture
 
-The strict Lean build and kernel replay establish the average and single-pin inequalities under no three collinear. The proof correspondence gives the reproduction command and source hashes. [Proof correspondence](../results/erdos-general-position-pinned-distances/FORMALIZATION.md).
+The Lean audit includes `erdos_1987_general_position` for sets with no three collinear, `erdos_654_one_third` for sets with no four cocircular, and `meanGap` for the uniform mean bound under either hypothesis. Summing the single-pin upper bounds would contradict the strict mean bound, so the same constants give both conclusions. The proof correspondence lists the replay commands. [Proof correspondence](../results/erdos-general-position-pinned-distances/FORMALIZATION.md).
 
 Run `python3 results/erdos-general-position-pinned-distances/verify.py` to check the radius-class identities, the six pair-multiplicity bounds and the diameter argument on 4,675 grid sets and two additional configurations. The [proof](../results/erdos-general-position-pinned-distances/PROOF.md) and [independent review](../results/erdos-general-position-pinned-distances/REVIEW.md) give the separate compactness and covariance argument for arbitrarily large sets. The [arbitrary-collinearity review](../results/erdos-general-position-pinned-distances/UNRESTRICTED-REVIEW.md) documents the added incidence, sampling and limiting arguments. Run `python3 results/erdos-general-position-pinned-distances/verify_farthest_conflicts.py` for the exact finite geometric checks.
 

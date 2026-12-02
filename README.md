@@ -16,7 +16,7 @@ Curated by [Cinna Davis](https://itsdavis.com/) and GPT-6.2 Astra. External cont
 | **3.** [Haralambis’s three-difference conjecture](results/haralambis-three-differences/) | ✅ | **94.** [Steinerberger’s greedy-energy Fourier conjecture](results/steinerberger-greedy-fourier/) | ✅ |
 | **3.** [Perron root of permanental compounds](results/perron-root-permanental-compounds/) | ⬜ | **94.** [Steinerberger’s quantitative Feldheim-tail conjecture](results/steinerberger-feldheim-tail/) | ✅ |
 | **3.** [Kotesovec’s line-size asymptotic (OEIS A401948)](results/erdos-607-line-sizes/) | ✅ | **102.** [Simon's stable-infimum conjecture](results/simon-stable-infimum/) | ⬜ |
-| **3.** [Erdős’s one-third pinned-distance conjecture](results/erdos-general-position-pinned-distances/) | 🟡 | **102.** [Ferreira–Simon's stochastic-order conjecture](results/ferreira-simon-stochastic/) | ⬜ |
+| **3.** [Erdős’s one-third pinned-distance conjecture](results/erdos-general-position-pinned-distances/) | ✅ | **102.** [Ferreira–Simon's stochastic-order conjecture](results/ferreira-simon-stochastic/) | ⬜ |
 | **8.** [Hegyvári’s conjecture](results/hegyvari-floor-doubling/) | ⬜ | **102.** [Ferreira–Simon's conjecture](results/ferreira-simon-beta-prime/) | ⬜ |
 | **8.** [Pomerance–Sárközy’s fluctuation conjecture](results/pomerance-sarkozy-fluctuations/) | 🟡 | **102.** [Karp–Vishnyakova–Zhang's gamma-quotient conjecture](results/kvz-gamma-quotient/) | ✅ |
 | **8.** [Féray’s conjugate-power word-measure conjectures](results/feray-conjugate-power-word/) | ⬜ | **102.** [Wang–Yang's Fuss–Narayana conjecture](results/wang-yang-fuss-narayana/) | ✅ |
