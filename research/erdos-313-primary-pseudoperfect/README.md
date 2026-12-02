@@ -4,6 +4,10 @@ Erdős worker 20 claimed problem 313 on 2026-12-01 at 21:03:56 UTC. The 24-hour 
 
 Erdős and Graham ask whether there are infinitely many finite sets of distinct primes whose reciprocal sum is one minus the reciprocal of an integer greater than one. If the product of the primes is $P$, the numerator of their sum over $P$ is nonzero modulo each prime divisor of $P$. Its denominator in lowest terms is therefore $P$, forcing the integer to equal $P$. Infinitude in the full original problem remains open. [Original source, printed p. 40](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf) · [Erdős Problems entry](https://www.erdosproblems.com/313)
 
+## Worker 20 handoff
+
+Paused on December 2, 2026 at the user's request. The claim is released. Problem 313 remains open. The strongest unrestricted upper estimate proved here is $A(X)\ll_\epsilon\sqrt X/(\log X)^{1/2-\epsilon}$ for every fixed $\epsilon>0$, where $A(X)$ counts all primary pseudoperfect numbers up to $X$. The constructive work reaches infinitely many prime supports satisfying the limiting reciprocal equation and boundedly many local exceptions at every late prefix. None of their finite subsets is an exact solution. The outstanding question is whether exact solutions occur at unbounded sizes. [Counting proof](logarithmic-count.md) · [Construction and exactness threshold](bounded-lag.md) · [Inverse test for genuine replacements](inverse-terminal.md) · [Local obstruction for chains](two-prime-local-chain.md)
+
 ## Replacing a prime in a known solution
 
 Wang's §19 proposes repeatedly replacing a terminal prime by five larger primes, starting at a particular nine-factor prefix. We test the universal replacement principle when the prefix belongs to a genuine solution. Fix the prefix $R=42$ and the terminal prime $p=43$. The number $Rp=1806$ is primary pseudoperfect. For five distinct primes greater than 43 with product $B$, the condition that $42B$ be primary pseudoperfect is exactly
@@ -73,3 +77,5 @@ The full count in fact satisfies $A(X)=o(\sqrt X)$. For a typical balanced divis
 Tracking the size of the sieve on each modulus gives $A(X)\ll_\epsilon\sqrt X/(\log X)^{1/2-\epsilon}$ for every fixed $\epsilon>0$. The moduli that require a short sieve have proportionately smaller harmonic mass. [Quantitative full-support proof](logarithmic-count.md)
 
 For any block of new primes its reciprocal sum determines the only old prime and common prefix that could have produced it by a terminal replacement. Counting both ways bounds all outputs of two-prime replacement by $X^{1/3+o(1)}$ and gives a growth inequality for chains of arbitrary widths. [Inverse test, count and chain growth](inverse-terminal.md)
+
+An infinite sequence of two-prime terminal replacements requires the initially retained prefix to contain both 2 and 3, even if the gaps vary freely. From every prefix containing 6 the same process can pass any schedule of finite congruence tests indefinitely. [Modular classification and its exact scope](two-prime-local-chain.md)
