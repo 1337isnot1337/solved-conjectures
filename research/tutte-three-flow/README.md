@@ -113,6 +113,8 @@ For each fixed Euler genus g, four-port extension reduces to a finite test. Any 
 
 Every balanced four-port prescription extends on a four-edge-connected projective-plane cap. Deleting the root and, in the two-cubic case, one more vertex reduces extension to a projective-plane orientation theorem with at most one exceptional cubic vertex. Any intervening three-edge cut with two nonsingleton shores would have a fully extendible planar side of boundary five or six. [Four-port extension in the projective plane](FOUR-PORT-EXTENSION-IN-THE-PROJECTIVE-PLANE.md).
 
+The same projective-plane guarantee holds for a root of degree five under four-edge connectivity. Each of its five labels can be prescribed as the minority. When a single port owner joins both cubic double owners, suppressing its remaining two edges gives a four-port problem. [Five-port extension in the projective plane](FIVE-PORT-EXTENSION-IN-THE-PROJECTIVE-PLANE.md).
+
 For a [six-port shore supporting at most five balanced types](TENSOR-SECTIONS.md#a-six-port-support-bound-gives-a-four-port-reduction),
 closing a suitable port pair gives a four-port fragment with a
 missing type and a 4-edge-connected cap. In a vertex-minimal
