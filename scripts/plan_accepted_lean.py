@@ -24,12 +24,10 @@ ROOTS = ("Solitaire", "Conjectures", "ProofAudit")
 ROOT_PATHS = {f"lean/{name}.lean" for name in ROOTS}
 # Preserve the public input list used by the existing selection controls.
 GATE_INPUTS = {
-    ".github/workflows/lean.yml", ".github/workflows/lean-prebuild.yml",
-    "scripts/verify_lean.sh",
+    ".github/workflows/lean.yml", "scripts/verify_lean.sh",
     "scripts/replay_lean.py", "scripts/plan_accepted_lean.py",
     "scripts/plan_lean_candidates.py", "scripts/verify_lean_candidate.py",
     "scripts/test_plan_accepted_lean.py", "scripts/test_replay_lean.py",
-    "scripts/test_verify_lean_config.py", "scripts/test_lean_workflow.py",
     "lean/lean-toolchain", "lean/lakefile.toml", "lean/lake-manifest.json",
 }
 CONFIG_PATHS = {
@@ -324,7 +322,6 @@ class SelectionTests(unittest.TestCase):
     def test_roots_config_and_gate_changes(self):
         for path in ROOT_PATHS | CONFIG_PATHS | {
             ".github/workflows/lean.yml", ".github/workflows/lean-candidates.yml",
-            ".github/workflows/lean-prebuild.yml",
             "scripts/verify_lean.sh", "scripts/plan_accepted_lean.py",
             "scripts/replay_lean.py", "scripts/test_replay_lean.py",
         }:

@@ -5,6 +5,8 @@ from pathlib import Path
 import re
 import unittest
 
+from plan_accepted_lean import always_full
+
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -32,6 +34,9 @@ class LeanWorkflowTests(unittest.TestCase):
                 self.assertNotIn("    if:", block)
         self.assertIn('scripts/verify_lean.sh --prebuild-shard "$SHARD" 4', self.stage)
         self.assertNotIn("strategy:", self.stage)
+
+    def test_reusable_stage_changes_run_the_full_gate(self):
+        self.assertTrue(always_full(".github/workflows/lean-prebuild.yml"))
 
     def test_planner_and_final_check_fail_closed(self):
         condition = "if: ${{ !cancelled() && (needs.plan.result != 'success' || needs.plan.outputs.run != 'false') }}"
