@@ -93,3 +93,24 @@ For the lower side let $`I(x)=\sup_{s>-2}(sx-\log m(s))`$, where $`m(s)=\Gamma(2
 Indeed restrict to a fixed narrow band $`|d^{-1}\log Y-x|\le\delta`$ where CM5 bounds the multiplicity pointwise. After taking this lower bound outside the integral the remaining band is horizontally invariant. By horizontal Parseval its Gram dominates the unit-ideal Gram times the conditional probability of that band for a product of $`d`$ independent gamma variables of shape two and rate $`4\pi`$, conditioned on the original cutoff $`Y>1/D`$. The tilted law of mean log $`x`$ gives a degree-root lower limit of at least $`e^{-I(x)-|s|\delta}`$, where $`(\log m)'(s)=x`$. The band lies above the cutoff eventually. Comparison of the unit-ideal and full Grams costs $`\exp(o_B(d))`$ for both choices of $`\Phi`$, by EL6. Let $`\delta\downarrow0`$ to obtain CM8. The same comparison holds for the actual principal binary input with constant quaternion coefficient by its unit Gram lower bound and the full cusp operator upper bound. [Unit ideal and full Gram comparison EL6–EL7](where-the-adapted-cusp-energy-lives.md#a-height-bound-for-every-input).
 
 For $`c=\pi/4`$, $`p=1`$ and $`s=1/2`$, the tilted values are $`x=8/3-\gamma-2\log2-\log(4\pi)`$ and $`e^{-I(x)}=(3/8)e^{-x/2}`$. Substitution into CM8 gives a lower bound greater than $`1.72`$. Thus both the top eigenvalue and the trace of the full embedded cusp Gram increase by at least $`1.72^d\sqrt D`$ eventually when the rational regions are counted with multiplicity. CM6 bounds the increase by $`C_B^d\sqrt D`$. This determines the discriminant power of that contribution for the actual period synthesis. The multiplicity changes the Gram. The energy outside this embedded cusp and the unweighted global lower bound needed for a Mahler gap remain open.
+
+## Eigenvalues after weighting by the actual line count
+
+The endpoint $`p=4`$ in CM6 holds with an exponential constant. In fact the height-weighted Gram satisfies
+```math
+ \mathrm{tr}\,G_{C,-1}\le C_B^d(\kappa'/L)D^{-2},
+ \qquad G_{C,-1}=hL\,\mathcal T^*1_CY^{-1}\mathcal T .                \tag{CM9}
+```
+Here $`\kappa'`$ is the compact mass and $`L`$ the axis length. Use $`q=1-1/\log d`$ in the explicit pure binary trace estimate before EL10. The gamma moment $`m(-q)`$ stays bounded, the retained unweighted unit fraction tends to one, and the divisor Euler sum is at most $`\zeta_F(1+1/\log d)^4\le C_B^d`$ by SM4. Since $`Y\ge1/D`$, raising the weight from $`Y^{-q}`$ to $`Y^{-1}`$ costs at most $`D^{1/\log d}\le C_B^d`$. For the mixed output use $`Y^{-1}\le D`$ directly with FC1. Combining the estimates costs at most two in squared Hilbert–Schmidt norm. This proves CM9 since the unweighted unit trace is bounded by FC1. The same proof gives a bound of $`C_B^d\Phi(G_C)`$ for either the negative first moment norm or its trace, by the unit comparison and the unit eigenvalue lower bound in PF6. Now CM7 proves CM6 at $`p=4`$. The endpoint estimate retains an exponential constant without identifying its sharp degree-root.
+
+For $`0<p<4`$, let $`\lambda_j^{[p]}`$ be the eigenvalues of $`G_C^{[p]}`$ in decreasing order, extended by zero. For every fixed $`\epsilon>0`$,
+```math
+ \lambda_j^{[p]}\le C_{B,c,p,\epsilon}^{\,d}\frac{\kappa'}{L}
+                D^{-2+p/2}\, j^{-2+p/4+\epsilon} .                    \tag{CM10}
+```
+To see this, let $`Q`$ project away from the first $`m`$ input eigenvectors of the unweighted Gram $`G_C`$. Write $`e_Q`$ for the nonnegative sum of squared synthesized forms for an orthonormal basis of its range, times $`hL`$. Put $`A=(\kappa'/L)D^{-2}`$. The unweighted tail FC2 gives $`\int_Ce_Q\le C^d A m^{-1+\delta}`$ for $`0<\delta<1`$, while CM9 gives $`\int_C Y^{-1}e_Q\le C_B^d A`$. Hölder at $`q=p/4`$ bounds $`\int_CY^{-q}e_Q`$ by the product of these bounds to the powers $`1-q`$ and $`q`$, respectively. Apply CM7 to the trace on the same range. The variational principle then gives
+```math
+ \sum_{j>m}\lambda_j^{[p]}
+ \le C^d D^{p/2} A\,m^{-(1-p/4)(1-\delta)} .
+```
+Summing from $`\lfloor j/2\rfloor+1`$ to $`j`$ and using monotonicity proves CM10 for sufficiently small $`\delta`$. CM6 and FC1 handle $`j=1`$. In particular the actual count $`p=1`$ retains a rank-independent eigenvalue bound with power $`-7/4+\epsilon`$ on the whole embedded cusp even though the counting weight depends on horizontal position. [Unweighted trace and eigenvalue tails FC1–FC2](full-fourier-spectrum-of-the-adapted-cusp.md).
