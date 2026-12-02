@@ -307,6 +307,8 @@ modules=(
   Conjectures.ErdosGyarfasSpectrumBound
   Conjectures.ErdosGyarfasSpectrumComparison
   Conjectures.ErdosGyarfasSpectrumExtremal
+  Conjectures.ErdosPinnedDistances
+  Conjectures.ErdosPinnedDistanceQuadruples
   Conjectures.ErdosGyarfasSpectrumIncidence
   Conjectures.ErdosGyarfasSpectrumPlane
   Conjectures.ErdosGyarfasSpectrumRealDegrees

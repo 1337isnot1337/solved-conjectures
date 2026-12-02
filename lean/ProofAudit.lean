@@ -9,6 +9,13 @@ project-specific axiom, transitively through all imported proof dependencies. -/
 open Lean Elab Command in
 run_cmd do
   let required : Array Name := #[
+    `ErdosPinnedDistances.finite_one_third,
+    `ErdosPinnedDistances.noFour_slack_identity,
+    `ErdosPinnedDistances.squared_defect_le,
+    `ErdosPinnedDistances.meanGap_iff_exceptionalDensityGap,
+    `ErdosPinnedDistances.quadrupleCount_eq,
+    `ErdosPinnedDistances.pin_base_multiplicity,
+    `ErdosPinnedDistances.base_base_multiplicity,
     `ByrneTaitOddSidon.wordProduct_eq_list_prod,
     `ByrneTaitOddSidon.bounded_multiplicity_density,
     `ByrneTaitOddSidon.abelian_intersection_bound,

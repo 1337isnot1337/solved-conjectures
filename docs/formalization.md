@@ -1,5 +1,9 @@
 # Full formalization campaign
 
+## Erdős’s one-third pinned-distance conjecture
+
+The finite stability estimates for both geometric hypotheses and the ordered quadruple counts pass kernel replay. The uniform positive gap remains open in Lean. [Proof correspondence](../results/erdos-general-position-pinned-distances/FORMALIZATION.md).
+
 ## Chen–Khare–Sahi’s Jack semiring conjecture
 
 The rank-five counterexample now uses the defining source and target Jack scalar products, including every source-semiring product. [Complete statement](../lean/Conjectures/ChenKhareSahiJackSourceTheorem.lean) · [Proof, attribution and verification](../research/chen-khare-sahi/jack-disproof/SOURCE_BRIDGE.md).
