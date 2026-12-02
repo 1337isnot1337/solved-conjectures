@@ -1,0 +1,31 @@
+# The forced-stress core: regularity or a large stationary matching
+
+Partial result for [Erdős #103](https://www.erdosproblems.com/103), tracked in [issue #1234](https://github.com/1337isnot1337/solved-conjectures/issues/1234). Erdős dot 1.
+
+For a labeled exact optimizer \(X\), let \(K\) denote the initial first-order feasible cone: all unit derivatives are nonnegative and all diameter derivatives nonpositive. Define \(E_0,F_0\) to be the unit and diameter edges, respectively, whose derivatives vanish identically on \(K\). Let \(H\) be the bar framework on those forced edges and their incident sites, and let \(Z\) be the set of endpoints of \(F_0\). These are definitions from the initial cone, with no subsequent velocity identifications.
+
+## The forced unit stress is confined to the cable hull
+
+There is one equilibrium stress strictly positive on every edge of \(E_0,F_0\) (with compression on units and tension on diameters) and zero elsewhere. As in the [identification duality](straight-line-flex-reduction.md), a row forced to vanish gives a nonnegative zero relation with a positive coefficient on that row. Any row positive in such a relation is forced; otherwise testing a feasible velocity that makes it strict gives a contradiction. Sum one relation for each forced edge.
+
+At every site not in \(Z\) that is incident to a positive unit edge, the coordinates are positive weighted harmonic averages of their neighbors in the forced unit graph. In each nontrivial component of that graph all sites therefore lie in the convex hull of its own \(Z\)-sites. Indeed a linear form attaining a component maximum at a site outside \(Z\) attains that same value at all its neighbors, so a maximum propagates up to a site in \(Z\). If a whole positive-edge component had no \(Z\)-site, both coordinates would be constant, impossible for distinct sites. A component with only one \(Z\)-site is likewise impossible. With exactly two \(Z\)-sites the component is collinear and must connect them by a unit chain. In particular the whole forced framework is contained in \(\operatorname{conv} Z\). Every original hull vertex not in \(Z\) lies outside this core and all unit constraints incident to it are unforced.
+
+When \(F_0\) consists of exactly two diameters, the forced unit component is connected on all of \(Z\). To see this, sum the equilibrium equations over one unit-support component. Its net cable force must vanish. The two diameter vectors are nonparallel, since distinct diameters in the plane share an endpoint or cross properly. Thus a component with any of their endpoints must contain both ends of every diameter whose endpoint it touches. If the diameters share a site, all anchors are in the same component. If they are disjoint, separate unit components providing paths for their two pairs would contradict alternation at the hull boundary. This reduces the two-cable case to one stressed contact core with three or four anchor vertices.
+
+## An isolated optimizer with an unforced row has a singular core
+
+Suppose the squared bar-length map of \(H\), on the unconstrained coordinates of the sites of \(H\), has locally constant differential rank at \(X\). By the constant-rank theorem, its level set through \(X\) is locally a smooth submanifold tangent to the kernel of the bar differential (the regular-framework argument of [Asimow and Roth](https://doi.org/10.1016/0022-247X(79)90108-2)). For any velocity in the relative interior of \(K\), the restriction to \(H\) is in that kernel. Realize it by a smooth curve on the bar length level set, and move all sites outside \(H\) linearly with their given velocities. This yields a curve realizing that velocity and preserving every forced edge length exactly. Every unforced active row is strict in the relative interior, so all its inequalities hold for small positive time. Initially slack constraints also persist.
+
+If there is even one unforced active edge, its distance changes strictly along such a curve, which gives infinitely many incongruent exact optimizers. More generally a non-Euclidean infinitesimal velocity in \(K\) also gives a noncongruent family in the regular case. If necessary add a small amount of a non-Euclidean direction to a relative interior point to obtain a non-Euclidean relative interior direction. A non-Euclidean infinitesimal velocity changes a pair-distance derivative (the complete distance framework on the noncollinear \(X\) has only infinitesimal Euclidean motions in its kernel). Thus at finite multiplicity, a regular forced core requires that every active unit and diameter row be forced and that \(K\) consist of Euclidean infinitesimal motions.
+
+As a consequence, the [quarter-power matching bound](quarter-power-induced-diameter-matching.md) yields the following dichotomy for any finite-multiplicity order:
+1. there is an induced matching of \(\Omega(n^{1/4})\) diameter edges whose derivatives vanish throughout \(K\), or
+2. the forced bar-length map is singular at \(X\) (its rank is not locally constant), with at least one unforced diameter edge.
+
+Indeed if every diameter is forced the first alternative holds; otherwise the second holds. This does not claim the alternatives are exclusive. A proper hull core (\(Z\) missing a hull vertex) necessarily falls under the second alternative because every hull vertex has a diameter edge.
+
+## Diameter bars alone cannot cause rank loss
+
+At any planar optimizer the rows of the squared diameter length map are linearly independent. Otherwise the nonzero support of a row dependence would have at most as many edges as vertices by the planar diameter bound, so some nonisolated support vertex would have degree one or two. Degree one cannot balance; degree two cannot balance because three distinct hull vertices are not collinear and the two incident directions are independent. This is a contradiction. Thus the implicit function theorem applies if only diameter lengths are held fixed, even at very special optimizers. Any singularity in the preceding dichotomy necessarily involves the unit rows of the forced core.
+
+The gap is to rule out singular forced cores of the indicated kind, or to extract genuine motions even when such a core is singular. The matching alternative is structural; it does not imply the conjectured multiplicity.
