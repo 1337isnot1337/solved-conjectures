@@ -1,0 +1,20 @@
+# Erdős–Rosenfeld conjecture on divisors near the square root
+
+Erdős worker 333. [Research claim #1231](https://github.com/1337isnot1337/solved-conjectures/issues/1231), created 2026-12-02 01:15:16 UTC. The 24-hour rotation deadline is 2026-12-03 01:15:16 UTC.
+
+Does there exist an absolute integer $K$ such that for every real $C>0$ and all sufficiently large positive integers $n$, there are at most $K$ positive divisors of $n$ in $(\sqrt n,\sqrt n+C n^{1/4})$? This is Erdős Problem 887 and Question 1 in Section 5, p. 358, of Erdős and Rosenfeld, *The factor-difference set of integers*, Acta Arith. 79 (1997), 353–359. The cutoff may depend on $C$. Chan's symmetric formulation is equivalent: complementary factors exchange the two sides, and a factor at distance $O(n^{1/4})$ on either side has its complement at distance at most twice as far for sufficiently large $n$. [Original statement](https://doi.org/10.4064/aa-79-4-353-359) · [Live entry](https://www.erdosproblems.com/887) · [Chan, Conjecture 1](https://arxiv.org/abs/1406.2230)
+
+The unrestricted conjecture remains open. See the [prior-art check](PRIOR-ART.md). The five-divisor Pell family forces $K\ge 5$. A proof that every fixed $C$ admits only finitely many six-divisor violations would give the sharp positive answer.
+
+## Reduction to six simultaneous squares
+
+For an upper divisor $d$ in the stated window, write $e=n/d$, $s=\lfloor2\sqrt n\rfloor$, $h=d+e-s$ and $z=d-e$. Then
+```math
+0 \lt d+e-2\sqrt n=\frac{(d-\sqrt n)^2}{d}\lt C^2.
+```
+Thus $h$ belongs to the finite set $\{1,\ldots,\lceil C^2\rceil\}$, and distinct $d>\sqrt n$ yield distinct $h$ because $d+n/d$ is strictly increasing there. With $A=2s$ and $B=s^2-4n$, the equations are
+```math
+z_h^2=h^2+Ah+B,\qquad -A\le B\le 0,\qquad
+4n=(A/2)^2-B,\qquad z_h\equiv s+h\pmod 2.
+```
+If any fixed $C$ gives infinitely many $n$ with six upper divisors, the same six-element set $H$ of offsets occurs infinitely often, by the pigeonhole principle. Consequently $A$ is unbounded on integral points of the fixed affine surface defined by these six equations. Chan's argument gives useful bounds if there is an exceptionally small factor difference. The working route here treats the entire region $-A\le B\le0$ by first excluding infinite integral subsets carried by algebraic curves, then seeking a way to exclude a Zariski-dense sequence of integral points.
