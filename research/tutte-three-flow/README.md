@@ -91,6 +91,8 @@ If there are no three disjoint odd cycles, [triangle packing bounds the order an
 
 [The replacement can have a three-vertex-connected interior](THREE-VERTEX-CONNECTED-QUINTIC-REALIZATION-OF-EVERY-BOUNDARY-SUPPORT.md), even after every physical port is erased. The same order bounds hold. A cubic bipartite prism carries the equations, and two simple quintic building blocks preserve the complete boundary support and eliminate all one- and two-edge cuts. The accompanying generator outputs the graph and its labelled port owners.
 
+[Two supported types at four ports are equivalent to Tutte’s three-flow conjecture](TWO-BOUNDARY-TYPES-AT-FOUR-PORTS.md), even for simple four-edge-connected interiors with four distinct port owners and degree five counting ports. A minimum counterexample has a matching of at least $`\lceil(n+13)/8\rceil`$ edges whose simultaneous deletion preserves four-edge connectivity. Opening any two gives a witness on the same vertices. Every nonempty subset of the matching occurs as the exact zero set of a circulation.
+
 For a [six-port shore supporting at most five balanced types](TENSOR-SECTIONS.md#a-six-port-support-bound-gives-a-four-port-reduction),
 closing a suitable port pair gives a four-port fragment with a
 missing type and a 4-edge-connected cap. In a vertex-minimal
