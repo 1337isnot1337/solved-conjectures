@@ -201,7 +201,7 @@ import Conjectures.ErdosGyarfasSpectrumArithmetic
 import Conjectures.ErdosGyarfasSpectrumBound
 import Conjectures.ErdosGyarfasSpectrumComparison
 import Conjectures.ErdosGyarfasSpectrumExtremal
-import Conjectures.ErdosPinnedDistance
+import Conjectures.ErdosPinnedDistanceTheorem
 import Conjectures.ErdosPinnedDistanceLineDensity
 import Conjectures.ErdosGyarfasSpectrumIncidence
 import Conjectures.ErdosGyarfasSpectrumPlane

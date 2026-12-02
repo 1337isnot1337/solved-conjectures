@@ -28,11 +28,11 @@ The archived run required 23 named endpoints. Its receipt lists every source has
 
 ## Arbitrary collinearities
 
-The combined target allows either no three collinear or no four cocircular. Lean verifies that the combined target is equivalent to the remaining no-four-cocircular mean gap, with arbitrary collinearities. The exact slack identity and the collinearity of pairs with a common perpendicular bisector are also checked. The full positive gap under this hypothesis remains open in Lean. The site-centered condition in the landing page is a separate open question. [Combined statement comparison](verification/general-position/MissionMatch.lean) · [Reduction](../../lean/Conjectures/ErdosPinnedDistance.lean) · [Slack identity](../../lean/Conjectures/ErdosPinnedDistances.lean) · [Reflection lemma](../../lean/Conjectures/ErdosPinnedDistanceGeometry.lean) · [Formalization issue](https://github.com/1337isnot1337/solved-conjectures/issues/1247).
+Lean proves the strict mean and single-pin bounds when no four sites lie on a circle, allowing arbitrary collinearities. The declaration `meanGap` combines this result with the no-three-collinear theorem using a common positive improvement and cutoff. The weaker condition on circles centered at a site remains open. [Proof of the no-four and combined theorems](../../lean/Conjectures/ErdosPinnedDistanceTheorem.lean) · [Formalization issue](https://github.com/1337isnot1337/solved-conjectures/issues/1247).
 
-The geometric statement check proves that the combined Lean target is equivalent to the two strict inequalities with Erdős’s factor $`(1+c)/3`$. It counts the set of distinct positive distances and uses Mathlib’s collinearity and concyclicity predicates on three- and four-point subsets. The same $`c>0`$ and size cutoff apply to both inequalities. [Statement comparison](verification/statement/GeometricStatement.lean) · [Erdős, p. 168, displays (3) and (5)](https://users.renyi.hu/~p_erdos/1987-27.pdf#page=2).
+The companion theorem `erdos_one_third_geometric` proves both strict inequalities with Erdős’s factor $`(1+c)/3`$. It counts the set of distinct positive distances and uses Mathlib’s collinearity and concyclicity predicates on three- and four-point subsets. The same $`c>0`$ and size cutoff apply to both inequalities. [Statement comparison](verification/statement/GeometricStatement.lean) · [Erdős, p. 168, displays (3) and (5)](https://users.renyi.hu/~p_erdos/1987-27.pdf#page=2).
 
-### Research branch progress on the extension
+### Proof of the extension
 
 | Part of the arbitrary-collinearity proof | Lean endpoint and scope |
 | --- | --- |
@@ -44,6 +44,16 @@ The geometric statement check proves that the combined Lean target is equivalent
 | Rescaling at an atom | `shrinking_disk_atom_mass` extracts disks whose mass and threefold enlargement converge to the atom mass. For a finite child disk, `disk_child_exceptionalPairs` bounds the new exceptional pairs by the old ones plus three times the child size times the annulus size. [Weak convergence](../../lean/Conjectures/ErdosPinnedDistanceAtomMass.lean) · [Finite disk estimate](../../lean/Conjectures/ErdosPinnedDistanceAtomChildren.lean). |
 | Extracting a positive-mass chain | `exists_closed_chain_of_empirical` passes a positive fraction of mutually comparable sampled ranks to a closed chain of positive limiting measure when the complete empirical rank measures converge. [Rank-law extraction](../../lean/Conjectures/ErdosPinnedDistanceRankLimit.lean). |
 
-These results leave a global proof obligation. One must construct the nested limiting distributions, pass the sample-chain bounds to them, and combine the terminal and infinite cases with the marked-carrier estimates. [Research module imports](../../lean/Conjectures/ErdosPinnedDistanceNoFourProgress.lean).
+The final descent starts with a closed chain of positive limiting mass. Every node preserving the chain inequality has a child whose rank interval shrinks by a fixed factor. A positive lower bound on the interval width gives a contradiction after finitely many steps. [Root chain](../../lean/Conjectures/ErdosPinnedDistanceHullMarkedRoot.lean) · [Child construction](../../lean/Conjectures/ErdosPinnedDistanceDescentStep.lean) · [Width lower bound](../../lean/Conjectures/ErdosPinnedDistanceDescentStop.lean) · [Finite iteration](../../lean/Conjectures/ErdosPinnedDistanceDescentNode.lean).
 
-The independent source rebuild and stock kernel replay of this extension checkpoint passed for 55 modules. The audit included all 833 declarations, of which 628 are theorems, with the same three-axiom allowlist. [Extension checkpoint receipt](verification/no-four-checkpoint/receipt.json).
+An earlier independent source rebuild and stock kernel replay covered the first 55 modules of the extension. The audit included all 833 declarations, of which 628 are theorems, with the same three-axiom allowlist. [Extension checkpoint receipt](verification/no-four-checkpoint/receipt.json).
+
+To rebuild and replay the completed proof and then check the statement in Erdős’s notation, run from the repository root
+
+```bash
+python3 scripts/verify_lean_target.py --root Conjectures.ErdosPinnedDistanceTheorem \
+  --require ErdosPinnedDistances.meanGap --require ErdosPinnedDistances.erdos_654_one_third \
+  --out /tmp/pinned-distance-complete
+(cd lean && lake env lean -DwarningAsError=true \
+  ../results/erdos-general-position-pinned-distances/verification/statement/GeometricStatement.lean)
+```
