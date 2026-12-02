@@ -13,6 +13,12 @@ The [proof](PROOF.md) derives the permanent estimate within Lean on the interval
 
 Cinna Davis and GPT-6.2 Astra are credited with the original disproof. Evi Németh, Jennifer Seberry and Michael Shu posed the conjecture. The modular congruence is the binary case of Brualdi and Newman's Theorem 3.2. An independent review checked the near-full argument against the original prime-order counting statement, the hypotheses of the uniform estimate, and the two asymptotic endpoints. [Congruence source](https://nvlpubs.nist.gov/nistpubs/jres/69B/jresv69Bn3p159_A1b.pdf) · [Earlier external review by Yair Lavi](https://yair-lavi.com/mincs-list/conjecture-27/index.html).
 
+## Circulant paths and centered coefficients
+
+Ricardo Pinho formalized a Fourier bound for entries of products of centered circulant matrices and their transposes, and a factorially weighted bound for the coefficients of a centered product polynomial. These lemmas support the [dense-row refinement](../../docs/nss/quadratic-refinement.md). The uniform permanent-to-determinant estimate remains a written result.
+
+The pinned build, all-owned axiom audit, and stock-kernel replay passed for both import closures. [Path receipt](verification/rook-path/receipt.json) · [Path audit](verification/rook-path/TargetAudit.lean) · [Coefficient receipt](verification/weighted-coefficients/receipt.json) · [Coefficient audit](verification/weighted-coefficients/TargetAudit.lean).
+
 ## Verification
 
 The pinned target checks rebuild the full 32-module local closure, audit all 667 owned declarations, including 243 private declarations, and replay the closure with the stock Lean kernel. The receipt requires 29 named endpoints. The allowed axioms are `propext`, `Classical.choice`, and `Quot.sound`. [Full verification receipt](verification/full/receipt.json) · [Runnable audit source](verification/full/TargetAudit.lean).
