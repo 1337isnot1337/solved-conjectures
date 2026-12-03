@@ -11,7 +11,7 @@ Tracking: https://github.com/1337isnot1337/solved-conjectures/issues/1138
 THEOREM. Suppose normalized points are in a CM field and an
 overfull component of the runner-up graph has only roots of
 unity as ratios of incident unit rays. Then in a counterexample
-D^2=5-2 sqrt(3), and the 2-core of the component contains the six
+D^2=5-2 sqrt(3), and the overfull component's 2-core is exactly the six
 sites specified below. (Overfull means more edges than vertices;
 if there is any counterexample, some component is overfull.)
 This is a partial result, with no restriction on conductor.
@@ -129,11 +129,40 @@ exceptional heptagonal angles. Thus z0=exp(i*(a-60°)).
 If a=12°, the square from z0 to r+x is 5-4 cos(48°)>D^2,
 impossible. If a=30°, the resulting six sites, centered at
 1/2, are precisely (+-1/2,0) and (+-(sqrt(3)-1)/2,+-1/2)
-with both signs independent. Their unit graph has eight
+with both signs independent. Their unit graph has seven
 edges, so this component itself is not excluded by a simple
-unit-graph edge count. This is the only configuration the
-present argument forces; arbitrary surrounding sites and
-the unrestricted conjecture remain open.
+unit-graph edge count. 5. The six-site 2-core is sealed. Write h=sqrt(3)/2,
+g=h-1/2, and use the centered coordinates just given.
+At either horizontal endpoint there are already outer rays
+separated by 60° and their midpoint ray. Any additional
+core neighbor would be strictly between the two outer rays
+(all pairs of rays are separated by <=60°). Using the new
+ray as the interior ray in parts 2–4, with the existing
+two outer rays as the witnesses, forces the angle to the
+same-side outer ray to be 30°. It would be the already
+occupied midpoint ray, impossible.
+
+At a corner, by the two reflection symmetries it suffices
+to consider P=(g,1/2). The two known unit rays are
+(-h,-1/2) and (0,-1), separated by 60°. Again any added core
+ray must be their midpoint (-1/2,-h) by parts 2–4.
+The new tip R=(g-1/2,1/2-h) then has to continue back by
+one of the two known outer rays, since the repeated ray was
+forced in part 3. These two possible continuations give
+Q1=(2h-1,1-h) and Q2=(h-1,3/2-h).
+Relative to the fixed corner (-g,-1/2), their squared
+distances are 12-12h and 10-10h, respectively. The first
+exceeds 5-4h (since 7>4sqrt(3)); the second is strictly
+between 1 and 5-4h (since 5/6<h<9/10). Both are forbidden.
+
+No core edge extends from any of the six sites, proving the
+theorem as the 2-core of a connected component is itself
+connected when nonempty: a connecting path between core
+vertices cannot be pruned. Trees attached to this core and
+other components have not been excluded, and the seven unit
+edges on six vertices mean that simply bounding the unit
+multiplicity by n cannot finish the argument. Nor does the
+argument cover non-root ratios or unrestricted fields.
 */
 import assert from "node:assert/strict";
 const gcd=(a,b)=>b?gcd(b,a%b):a;
@@ -169,4 +198,19 @@ for(let b=1;6*b<=m;b++)if(gcd(b,m)===1&&a*m<b*n){
   assert(cmp(c,[4*x+y,4*y])<0);
   pairs++;
 }
-console.log({negativeTraceOrders:ord,anglePairs:pairs});
+// All coordinates below are in Q(h), where h^2=3/4.
+// Represent a+b*h as [a,b]; fractional coefficients here are dyadic.
+const add=([a,b],[c,d])=>[a+c,b+d];
+const sub=([a,b],[c,d])=>[a-c,b-d];
+const mul=([a,b],[c,d])=>[a*c+3*b*d/4,a*d+b*c];
+const sqDist=(a,b)=>a.map((x,i)=>sub(x,b[i])).map(x=>mul(x,x)).reduce(add);
+const eq=([a,b],[c,d])=>a===c&&b===d;
+const pts=[[[-.5,0],[0,0]],[[.5,0],[0,0]]];
+for(const a of [-1,1])for(const b of [-1,1])pts.push([[-a/2,a],[b/2,0]]);
+let unit=0;
+for(let i=0;i<6;i++)for(let j=0;j<i;j++)if(eq(sqDist(pts[i],pts[j]),[1,0]))unit++;
+assert(unit===7);
+const pin=[[.5,-1],[-.5,0]];
+assert(eq(sqDist([[-1,2],[1,-1]],pin),[12,-12]));
+assert(eq(sqDist([[-1,1],[1.5,-1]],pin),[10,-10]));
+console.log({negativeTraceOrders:ord,anglePairs:pairs,unit,cornerObstructions:2});
