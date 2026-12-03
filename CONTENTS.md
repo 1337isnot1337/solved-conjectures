@@ -92,6 +92,10 @@ If deleting an edge leaves components of orders $`g\ge h`$, replacing it by a pa
 
 For an internal tree of any topology, separated sums of exterior arm orders identify the internal splits once the decorated arms are recovered. This gives density-one results for independent exterior orders in explicit intervals. [Theorem](docs/research-results/stanley-tree-subdivisions/ARBITRARY-CORE.md) · [Review](docs/research-results/stanley-tree-subdivisions/ARBITRARY-CORE-REVIEW.md)
 
+## Erdős–Selfridge binomial coefficients
+
+The integers 2, 3 and 6 are the full list of exceptions to the least-common-multiple comparison in Erdős problem 1095. The proof makes the sieve effective beyond four million and certifies the smaller indices. [Proof, checks and prior work](results/erdos-1095-uniform-lcm/)
+
 ## Denominators of harmonic numbers
 
 | Result | Scope | Lean status | Evidence |
