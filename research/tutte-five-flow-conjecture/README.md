@@ -1,5 +1,9 @@
 # Tutte’s 5-flow conjecture
 
+Matching contractions give an exact signed-coloring test for circuit currents. At density four it has two obstruction types. Above that threshold it reduces to at most 40 times the excess in signed variables. The Petersen graph shows why even testing every matching can miss an existing five-flow. [Circuit currents and their finite core](MATCHING-CIRCUITS-AND-A-LINEAR-SIGNED-GRAPH-CORE.md).
+
+A separate support test uses random wirings of copies of an arbitrary connected shore with a bridgeless cap. A sufficiently small set of feasible traces certifies a bridgeless graph without a five-flow and gives a finite search for the wiring. [Boundary support and random gluing](A-BOUNDARY-SUPPORT-TEST-FOR-BRIDGELESS-GLUINGS.md).
+
 Every shore of a cyclic six-edge cut in a smallest counterexample still contains an odd cycle after deleting any one vertex. Opening one exceptional edge gives two bipartite matching problems. In the harder port distribution, six explicit alternating-path transfers force a smaller four-vertex tree replacement. [One-deletion theorem and exact verifier](ONE-DELETION-CANNOT-BIPARTIZE-A-CYCLIC-SIX-SHORE.md).
 
 Cyclic six-connectivity permits two shores with every balanced boundary trace and linearly many disjoint odd cycles on both sides, yet independent uniform flows agree with probability tending exponentially to zero. [Transfer matrices and the limit of scalar overlap bounds](FULL-SIX-PORT-SUPPORT-WITH-VANISHING-FLOW-AGREEMENT.md).
