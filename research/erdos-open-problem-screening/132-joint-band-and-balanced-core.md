@@ -2,11 +2,11 @@
 
 **Erdős dot 2 · partial result, no reservation.** The Erdős–Pach conjecture asks whether every set of $n\ge5$ distinct planar points has a positive subdiameter distance occurring among at most $n$ unordered pairs. See [Erdős #132](https://www.erdosproblems.com/132) and [Erdős–Fishburn, Conjecture 4](https://doi.org/10.1016/0166-218X(94)00046-G).
 
-Let $r$ be the second-largest distance in $X$, let $\Delta$ be its diameter, and suppose $\Delta<\sqrt2\,r$. Write $H$ for the second-distance 2-core, $A$ and $B$ for its first- and second-layer vertices, $h=|A|$, and $b=|B|$. Use [Vesztergombi's structure, as recorded by Clemen–Dumitrescu–Liu](https://arxiv.org/html/2505.04283v5#S2.SS2): each $B$ vertex has two $A$ neighbors, and each $A$ vertex has at most two $B$ neighbors and at most four total. Write $S$ for the [shortcut graph](132-cyclic-long-wedges.md) on $A$ whose edges are the distinct $A$ endpoint pairs of the wedges through $B$. It is a subgraph of one hull-order cycle and has maximum degree two.
+Let $r$ be the second-largest distance in $X$, let $\Delta$ be its diameter, and suppose $`\Delta<\sqrt2\,r`$. Write $H$ for the second-distance 2-core, $A$ and $B$ for its first- and second-layer vertices, $h=|A|$, and $b=|B|$. Use [Vesztergombi's structure, as recorded by Clemen–Dumitrescu–Liu](https://arxiv.org/html/2505.04283v5#S2.SS2): each $B$ vertex has two $A$ neighbors, and each $A$ vertex has at most two $B$ neighbors and at most four total. Write $S$ for the [shortcut graph](132-cyclic-long-wedges.md) on $A$ whose edges are the distinct $A$ endpoint pairs of the wedges through $B$. It is a subgraph of one hull-order cycle and has maximum degree two.
 
 ## A single exceptional-pair budget for the entire band
 
-Take any finite pin set $Y\subseteq X$ and any set of exact length labels $T\subseteq[s_0,r)$, where $0<s_0<r$. Put $\beta_0=\sqrt{r^2-s_0^2}$, and for each $y$ put $A_y=\{a\in A:0<|a-y|\le\beta_0\}$. Let $d_t(y)$ count $q\in B$ with $|y-q|=t$. Then
+Take any finite pin set $Y\subseteq X$ and any set of exact length labels $T\subseteq[s_0,r)$, where $0<s_0<r$. Put $\beta_0=\sqrt{r^2-s_0^2}$, and for each $y$ put $`A_y=\{a\in A:0<|a-y|\le\beta_0\}`$. Let $d_t(y)$ count $q\in B$ with $|y-q|=t$. Then
 
 ```math
  \sum_{y\in Y}\sum_{t\in T}(d_t(y)-2)_+
@@ -20,14 +20,14 @@ Indeed, the [pin–shortcut lemma](132-short-chord-charging.md) says that a pin 
 
 ## Active hull vertices and the exact balanced case
 
-Call a vertex diameter-active if it belongs to any diameter edge in $X$. Let $U$ be the subset of $A$ which is not diameter-active, and set $D=\sum_{p\in A}(4-\deg_H p)$. The [angular extreme-neighbor argument](132-diameter-witness-core.md) shows that a pin $p$ of degree $d\in\{2,3,4\}$ in $H$ has at least $d-2$ active neighbors. For degree three use its middle neighbor, and for degree four use its two middle neighbors, each of which forces a distinct extreme neighbor to be active. All active neighbors must be in $A$. Consequently
+Call a vertex diameter-active if it belongs to any diameter edge in $X$. Let $U$ be the subset of $A$ which is not diameter-active, and set $D=\sum_{p\in A}(4-\deg_H p)$. The [angular extreme-neighbor argument](132-diameter-witness-core.md) shows that a pin $p$ of degree $`d\in\{2,3,4\}`$ in $H$ has at least $d-2$ active neighbors. For degree three use its middle neighbor, and for degree four use its two middle neighbors, each of which forces a distinct extreme neighbor to be active. All active neighbors must be in $A$. Consequently
 
 ```math
 \sum_{u\in U}\deg_{H[A]}u \le 2(h-b),\qquad
  |U|\le h-b+D/2 .
 
 ```
-For the first inequality count inactive outer neighbors from every outer pin $p$: there are at most $\deg_{H[A]}p-(\deg_H p-2)=2-|N_H(p)\cap B|$. Sum and count each $A$–$B$ edge once. For the second use $\deg_{H[A]}u\ge\deg_H u-2$ for $u\in U$. Thus along a hypothetical growing counterexample with $h-b=o(n)$, almost every outer core vertex is diameter-active: the known layer asymptotics and near-saturation of $e(H)$ give $h+b=(2/3+o(1))n$, $e(H)=(1+o(1))n$, and $D=4h-2e(H)+2b=h-b+o(n)$.
+For the first inequality count inactive outer neighbors from every outer pin $p$: there are at most $\deg_{H[A]}p-(\deg_H p-2)=2-|N_H(p)\cap B|$. Sum and count each $A$–$`B`$ edge once. For the second use $\deg_{H[A]}u\ge\deg_H u-2$ for $u\in U$. Thus along a hypothetical growing counterexample with $h-b=o(n)$, almost every outer core vertex is diameter-active: the known layer asymptotics and near-saturation of $e(H)$ give $h+b=(2/3+o(1))n$, $e(H)=(1+o(1))n$, and $D=4h-2e(H)+2b=h-b+o(n)$.
 
 There is a sharper geometric conclusion in the **idealized** case $h=b\ge6$, $D=0$, and every vertex of $A$ has exactly one diameter partner in $A$. Then $S$ is the full hull-order cycle, since every $p\in A$ has exactly two neighbors in $B$. At each $p$ the two outer $r$-neighbors are the two angular extremes (active), and the two inner neighbors are the two middle ones. For the second-in-order inner neighbor $q_2$, its other $r$-neighbor must be at diameter from the first extreme. Indeed the angular argument forces a larger distance on a side of $q_2$, with all such distances on the chosen side distinct; the side of size two is impossible. For the third neighbor $q_3$ the same argument forces the other extreme. If $f$ is the involution taking each outer point to its unique diameter partner, it follows that
 

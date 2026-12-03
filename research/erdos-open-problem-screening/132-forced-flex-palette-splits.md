@@ -10,7 +10,7 @@ Fix $m\ge5$. Near the normalized regular $2m$-gon, on the closed antipodal-flex 
 
 Here is a local proof, treating the exact nonlinear flex, not just a generic tangent. Index the hull points as $a_i=c_i-v_i$, with $c_{i+m}=c_i$, $v_{i+m}=-v_i$, and write $v_i=(\cos(i\theta),\sin(i\theta))$ at the regular point, where $\theta=\pi/m$. Its first-order velocities $\dot v_i$ vanish in our parameterization because angle increments only change to second order in the side-imbalance parameters. The midpoint increments satisfy $\dot c_{i+1}-\dot c_i=\ell_i(v_{i+1}-v_i)$ for a tangent vector $\ell$, extended by $\ell_{i+m}=-\ell_i$. Closure holds for tangent vectors to the manifold.
 
-Let $F_d$ be the vector of exact squared-length differences between the hull step-$d$ chords starting at $i$ and their antipodal mates starting at $i+m$, for $0\le i<m$. The difference of squares expands as $-4(c_{i+d}-c_i)\cdot(v_{i+d}-v_i)$. Thus, up to a nonzero scalar depending on $d$, its derivative at the regular hull is the convolution
+Let $F_d$ be the vector of exact squared-length differences between the hull step-$`d`$ chords starting at $i$ and their antipodal mates starting at $i+m$, for $0\le i<m$. The difference of squares expands as $-4(c_{i+d}-c_i)\cdot(v_{i+d}-v_i)$. Thus, up to a nonzero scalar depending on $d$, its derivative at the regular hull is the convolution
 
 ```math
 (\mathrm{d} F_d)_i =

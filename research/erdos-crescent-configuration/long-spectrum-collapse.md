@@ -5,10 +5,10 @@
 ## Long-rank comparison
 
 Let $A,B$ be a pair in either long matching; their sizes are $m+o(m)$, with $m=n/4$. Retain the edge deletions from the saturation note. For a subset $U$ of $A$ and any set $V$ of long lengths on this matching, write $D_A(U,V)$ for the edge count between $U$ and $B$ with lengths in $V$. Then
-~~~math
+```math
 \frac{|U|}{2|A|}D_A(A,V)-o(n^2)\le D_A(U,V)
 \le \frac{2|U|}{|A|}D_A(A,V)+o(n^2),
-~~~
+```
 and likewise from $B$. For any high rank on this matching, each vertex of $A$ has one or two incident edges to $B$, except at the zero- and three-degree vertices. Summing those defects costs $o(n^2)$, and altogether the low long ranks and all deleted edges cost $o(n^2)$. In particular the inequality applies to the full original product between the two clouds, with the same order of error. All errors are uniform in the subsets.
 
 Take centers $a_0,b_0$ at distance $D$ and common short-scale length $r$ with $r/D\to0$. Put $e=(b_0-a_0)/D$ and pass to a subsequence along which $e$ converges. The empirical laws of $x=(a-a_0)/r$ and $y=(b-b_0)/r$ are assumed to converge to compactly supported laws $\mu_A,\mu_B$. For independent draws from these laws, the first-order centered distance law is that of $T=e\cdot(y-x)$, with $e$ now the limiting direction. Indeed on bounded normalized coordinates Taylor's formula has a uniform $O(r/D)$ error after dividing the distance by $r$; tightness lets the bounded-coordinate cutoff grow after taking the weak limit. The long-rank comparison makes the joint law of $(x,T)$ comparable, by factors $1/2$ and $2$, to the product of its marginals. The rectangle argument is the same as in [short-spectrum visibility](short-spectrum-visibility.md).
@@ -20,12 +20,12 @@ The short-spectrum comparison already shows every cloud support point is extreme
 ## Quantitative flattening without taking a limit
 
 Suppose all good points of $A,B$ lie within radius $R$ of their respective centers and $D>4R$. For each pair put $u=e\cdot(a-a_0)$, $v=e\cdot(b-b_0)$. The exact difference-of-squares identity gives
-~~~math
+```math
 0\le |b-a|-D-(v-u)\le \delta:=4R^2/D.
-~~~
+```
 The longitudinal component is at least $D-2R>D/2$, so the denominator when rationalizing is at least $D$. The numerator is at most $4R^2$.
 
-Fix $0<\varepsilon<1/8$. Let $u_-,u_+$ be the projections at the boundary of the bottom and top $\lceil\varepsilon |A|\rceil$ points. Let $v_*$ be the smallest projection among the top $\lceil\varepsilon|B|/8\rceil$ points. The exact lengths with $|b-a|-D\ge v_*-u_-$ account for $\Omega_\varepsilon(n^2)$ edges between $A,B$, by pairing the bottom group of $A$ with that top group of $B$. Hence there are $\Omega_\varepsilon(n)$ high ranks on this matching in the range: each rank has at most $n-1$ edges and removed and low long edges are negligible. If $u_+-u_->\delta$, a vertex of the top group of $A$ can see such a length only by joining a vertex with $v>v_*$. There are at most $\lceil\varepsilon |B|/8\rceil$ such vertices. Degree at most three gives at most $3\lceil\varepsilon |B|/8\rceil$ top-group vertices of $A$ seeing any fixed length in the range. This leaves $\Omega_\varepsilon(n)$ zero-degree vertices at each of $\Omega_\varepsilon(n)$ high ranks, contradicting saturation. Thus the central $1-2\varepsilon$ fraction of $A$ fits in a strip of width at most $\delta$ for all sufficiently large members of the sequence. Reversing the orientation exchanges the roles of the clouds, giving the same conclusion for $B$.
+Fix $0<\varepsilon<1/8$. Let $u_-,u_+$ be the projections at the boundary of the bottom and top $\lceil\varepsilon |A|\rceil$ points. Let $`v_*`$ be the smallest projection among the top $\lceil\varepsilon|B|/8\rceil$ points. The exact lengths with $`|b-a|-D\ge v_*-u_-`$ account for $\Omega_\varepsilon(n^2)$ edges between $A,B$, by pairing the bottom group of $A$ with that top group of $B$. Hence there are $\Omega_\varepsilon(n)$ high ranks on this matching in the range: each rank has at most $n-1$ edges and removed and low long edges are negligible. If $u_+-u_->\delta$, a vertex of the top group of $A$ can see such a length only by joining a vertex with $`v>v_*`$. There are at most $\lceil\varepsilon |B|/8\rceil$ such vertices. Degree at most three gives at most $3\lceil\varepsilon |B|/8\rceil$ top-group vertices of $A$ seeing any fixed length in the range. This leaves $\Omega_\varepsilon(n)$ zero-degree vertices at each of $\Omega_\varepsilon(n)$ high ranks, contradicting saturation. Thus the central $1-2\varepsilon$ fraction of $A$ fits in a strip of width at most $\delta$ for all sufficiently large members of the sequence. Reversing the orientation exchanges the roles of the clouds, giving the same conclusion for $B$.
 
 In particular, suppose all four clouds have containment radii at most $R$, the long center distances are comparable to $D$, and the angle between the two unoriented long axes at some cloud is $\theta$. The intersection of the two central strips contains at least $1-4\varepsilon-o(1)$ of that cloud and has diameter $O(R^2/(D\sin\theta))$. If $D\sin\theta\gg R$, every weak limit at scale $R$ of that cloud is a point: for each fixed $\varepsilon$, mass at least $1-4\varepsilon$ lies in subsets of vanishing diameter, and then $\varepsilon$ can decrease to zero. Short-spectrum visibility forces the same collapse at all four clouds. For example, for centers with opposite transverse separation of order $H$, long center distances of order $D$, and $\sin\theta\asymp H/D$ with $H\gg R$, no common nontrivial bounded cloud profile can occur at scale $R$.
 
