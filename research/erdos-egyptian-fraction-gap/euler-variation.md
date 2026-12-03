@@ -41,6 +41,15 @@ when B is sufficiently small. This is also relatively small compared with I,J,L�
 
 This removes the standalone requirement to make 1/U tiny after applying the Fourier prefactor. It reduces the **initial range of primes included in W** in the Euler-model calculation from exponential in k^6 to polynomial in k; exceptional prime divisors of R are still included. It does not license a substitution into (8), (10), or (17) as stated. The actual prime counts, upper-sieve signed remainder, and level-dependent estimates have not been re-proved. Their scale requirements may dominate completely.
 
+## Which error terms remain at the smaller model scale?
+
+With U polynomial, log W=O(U+log R). The same order of log v used above, increasing the absolute constant and allowing log(2+log D), also suffices for two other displayed error comparisons in §4.3, **assuming (6) and the paper's stated crude tuple counts**:
+
+- Let E=N/(10^8 W k^{4k} v^k) as in the paper. For the mass, rounding contributes N^{2δ}(1+v)^{2k}, negligible relative to E when log W+k log(kv)=o(v). For individual and auxiliary moments, (6) at endpoints O(DN), multiplied by the tuple bound N^{2δ+4δ²}(1+v)^{2k}, loses at most that power of N times (DN)^{31/32} and a polynomial factor in v and log(DW). Prime powers have a smaller exponent. The exact exponent gap 1−31/32−2δ−4δ² exceeds 0.03 in both rows, so the remaining logarithmic budget is O(log(DW)+k log(kv))=o(v). This comparison does not require a factor exp(k^8) in log v.
+- The displayed overlap error N(100k/y)(20v)^{25k} is less than E/10 once log W+O(k log(kv)) is sufficiently smaller than log y=v^{1/3}, again at the same order of log v.
+
+The signed remainder, in contrast, needs a substantial saving uniformly for the long main moduli and labelled auxiliary roots from Theorem 5.1. The smaller-M claims must wait for that proof and its divisor bookkeeping; its existing published hypotheses still cannot be met by replacing only the Euler-product estimates.
+
 ## Reproduction
 
 [Exact rational checks](check-euler-variation.js) verify the 138 zero-shift mass/prime normalization identities and 17,250 local derivative bounds with the linear vanishing factors. They sample real points in the polydisc; the complex bounds above are analytic rather than inferred from examples.
