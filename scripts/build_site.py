@@ -118,6 +118,7 @@ SOURCE_TITLES = {
     "docs/formalization.md": "Lean formalization guide",
 }
 STATUS_LABEL_SLUGS = {
+    "Erdős–Selfridge least-common-multiple exceptions": "erdos-1095-uniform-lcm",
     "Zhang’s uncountable triple rainbow problem": "zhang-uncountable-triple-rainbow",
     "Heinig’s Andrásfai bipartification conjecture": "heinig-andrasfai-bipartification",
     "Soukup’s complementary graph product problem": "soukup-complementary-graph-product",

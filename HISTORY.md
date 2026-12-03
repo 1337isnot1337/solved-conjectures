@@ -1,5 +1,9 @@
 # History
 
+## 2 December 2026 — The exact Erdős–Selfridge least-common-multiple exceptions
+
+Ecklund, Erdős and Selfridge’s pointwise comparison holds at every index from seven onward, with 2, 3 and 6 the only exceptions for indices at least two. This sharpens Ethan Yang’s eventual theorem through effective estimates and exact finite certificates. [Proof and review](results/erdos-1095-uniform-lcm/)
+
 ## 2 December 2026 — Middle-density rook bounds for Németh–Seberry–Shu
 
 Ricardo Pinho formalized seven components of the dense-row argument, including the pairing series, the high-degree tail and the reduction of the weighted core count to a cardinality bound. The full dense-row estimate remains a written result. [Proof scope and Lean verification](results/nemeth-seberry-shu/FORMALIZATION.md#middle-density-rook-bounds).
