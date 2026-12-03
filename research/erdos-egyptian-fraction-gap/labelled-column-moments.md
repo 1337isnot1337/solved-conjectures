@@ -32,6 +32,14 @@ where J0=B0+8 is the factorization bound on the main weight and τ(q)²=4^ω(q).
 
 Here `sum_i z_i^B` is exp(O(k)) when J0 and α are fixed, even though the implicit constant is large. For X≤x^O(1), the resulting loss has logarithm at most exp(O(k)) log(2+log x); it can fit within (log x)^{1/1000} when log log x≥C'k. The rough short-variable coefficient can be separated by one Cauchy step, rather than by Hölder across all linear factors. In the usual bounded-factor convolution case, a bound by a fixed power of τ(n) follows from assigning the prime exponents to at most eight slots. Its fixed moment can use the ordinary progression lemma; no divisor from n shares a prime with s when n_0 is a unit mod s. This observation concerns that one coefficient, not every auxiliary divisor in the Type II proof.
 
+## A separate comparison-column envelope
+
+For the comparison term, one does have to count all root labels, since there is no actual congruence at which they become unique. But the reciprocal modulus weights make the estimate elementary. The absolute column before the short-variable coefficient is bounded by
+```
+φ(s)^−1 prod_{p≤x, p∤Fs} (1 + [4(k−2)+2^J0]/(p−1)).
+```
+Here the sieve moduli are squarefree and supported on primes ≤x, and both are coprime to s and to each other. At each prime, one may choose an auxiliary root (at most k−2 labels of weight at most 4), a main divisor (weight at most 2^J0), or neither. Remove the coprimality indicator on m,n and use multiplicativity of φ to get the envelope. Mertens and s/φ(s)≤O(log(2s)) convert it into 1/s times a logarithmic factor of exponent O(k+2^J0). This is only a bound on the absolute comparison column. It does not give the cancellation of the actual, mixed and comparison densities used around (14).
+
 ## Boundaries and verification
 
 [The exact checker](check-column-compression.js) verifies 100,000 actual-column weight expansions and compression witnesses from a unit progression with six forms. It checks disjoint allowed labels at every position and the bounded-size groups. In 21,575 positions more than one group is used. These calculations test the column structure, not prime distribution.
