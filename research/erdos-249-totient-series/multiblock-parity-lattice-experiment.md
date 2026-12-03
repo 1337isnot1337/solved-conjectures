@@ -54,11 +54,11 @@ def solve(m,I):
  M=IntegerMatrix(k,k+m)
  for r,i in enumerate(I):
   M[r,r]=1
-  for j in range$m$: M[r,k+j]=W*g[i+j+1]
+  for j in range(m): M[r,k+j]=W*g[i+j+1]
  LLL.reduction(M,delta=.99)
  w=[]
  for r in range(k):
-  if any(M[r,k+j] for j in range$m$): continue
+  if any(M[r,k+j] for j in range(m)): continue
   a=[int(M[r,j]) for j in range(k)]
   assert all(sum(c*g[i+j] for c,i in zip(a,I))==0 for j in range(1,m+1))
   if sum(c*g[i] for c,i in zip(a,I))%2:
