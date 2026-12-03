@@ -14,3 +14,5 @@ The exact target is the full pinned conjecture for every strictly convex planar 
 ## Research direction if cleared
 
 The original result on two caps does not cover the three-cap case. Distinguish triples of equal-distance mates that use one point per cap from those repeating a cap; test the resulting compatibility constraints around the cyclic order. A disproof would require one polygon with the pinned bound violated at every vertex, not an individual vertex with high equidistance. Continue the existing issue rather than opening a duplicate, and confirm no active owner before reserving.
+
+Follow-up: direct retrieval on the attached cloud computer returned HTTP 403 for the entry, discussion and proof-claims tab. An ordinary cloud-browser visit to the discussion also returned HTTP 403 with “Your request was blocked.” Only the indexed and independent archived discussions were readable. No reservation was placed.
