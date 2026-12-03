@@ -6,7 +6,7 @@ The [earlier four-plane argument](AT-MOST-THREE-EXCEPTIONS-AT-A-BIPARTITE-NINE-P
 
 ## The matching for a prescribed triple
 
-Write $`A,B`$ for the larger and smaller ordinary classes. Their orders differ by one, and they own seven and two ports respectively. Up to reversing every edge, either all nine point away from the root or exactly three point towards it. The [pure prescription](BIPARTITE-INTERIORS-AT-NINE-EQUAL-PORTS.md) and [all triples meeting $`B`$](AT-MOST-THREE-EXCEPTIONS-AT-A-BIPARTITE-NINE-PORT-CAP.md#which-triples-are-supplied-by-an-ordinary-matching) are already settled.
+Write $`A,B`$ for the larger and smaller ordinary classes. Their orders differ by one, and they own seven and two ports respectively. Up to reversing every edge, either all nine point away from the root or exactly three point towards it. The [pure prescription](BIPARTITE-INTERIORS-AT-NINE-EQUAL-PORTS.md) and [all triples meeting the smaller class](AT-MOST-THREE-EXCEPTIONS-AT-A-BIPARTITE-NINE-PORT-CAP.md#which-triples-are-supplied-by-an-ordinary-matching) are already settled.
 
 Fix the target triple $`I\subset A`$ of three marked owners and write $`O`$ for the other four marked $`A`$ owners. We seek ordinary edges directed from $`B`$ to $`A`$, using each $`B`$ vertex exactly once. Each $`A`$ vertex outside $`O`$ needs one incoming ordinary edge, while the four $`O`$ vertices already receive their own root edge. At a single exceptional $`x\in A`$ prescribe three additional incoming edges. The resulting incoming degree in $`A`$ is one or four, and every $`B`$ vertex has outgoing degree one. This realizes the target. The two $`B`$ root edges both point from the root towards $`B`$.
 
