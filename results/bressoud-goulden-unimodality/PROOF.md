@@ -93,7 +93,7 @@ H_e(q)=\sum_{x}q^{e_0x_0+\dots+e_4x_4},
 the sum running over the $`\binom84=70`$ vectors $`x\in\mathbb Z_{\ge0}^5`$ with $`x_0+\dots+x_4=4`$. By (1),
 
 ```math
-F(q)=\sum_{\text{patterns }P}\Bigl(\sum_{w\text{ of pattern }P}q^{d(w)}\Bigr)H_{e(P)}(q).\tag{2}
+F(q)=\sum_{\text{patterns }P}\left(\sum_{w\text{ of pattern }P}q^{d(w)}\right)H_{e(P)}(q).\tag{2}
 ```
 
 ### The data
