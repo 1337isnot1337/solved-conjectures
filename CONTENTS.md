@@ -94,7 +94,9 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 
 ## Erdős–Selfridge binomial coefficients
 
-The integers 2, 3 and 6 are the full list of exceptions to the least-common-multiple comparison in Erdős problem 1095. The proof makes the sieve effective beyond four million and certifies the smaller indices. [Proof, checks and prior work](results/erdos-1095-uniform-lcm/)
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős–Selfridge least-common-multiple exceptions](results/erdos-1095-uniform-lcm/) | The only exceptions at indices at least two are 2, 3 and 6. This gives the sharp pointwise cutoff in the least-common-multiple question of Erdős problem 1095. | ⬜ Not formalized | [Proof](results/erdos-1095-uniform-lcm/PROOF.md) · [Review and certificates](results/erdos-1095-uniform-lcm/REVIEW.md) |
 
 ## Denominators of harmonic numbers
 
