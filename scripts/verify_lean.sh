@@ -3894,6 +3894,16 @@ modules=(
   Conjectures.CiobaSavvasShutoutRiskRegion
   Conjectures.CiobaSavvasShutoutStrategy
   Conjectures.CiobaSavvasShutout
+  Conjectures.FuTangHanZengGamma.Statement
+  Conjectures.FuTangHanZengGamma.Cone
+  Conjectures.FuTangHanZengGamma.Ballot
+  Conjectures.FuTangHanZengGamma.Weights
+  Conjectures.FuTangHanZengGamma.Words
+  Conjectures.FuTangHanZengGamma.Encoding
+  Conjectures.FuTangHanZengGamma.Groups
+  Conjectures.FuTangHanZengGamma.GroupSum
+  Conjectures.FuTangHanZengGamma.Main
+  Conjectures.FuTangHanZengGamma
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
