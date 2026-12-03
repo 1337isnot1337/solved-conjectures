@@ -108,8 +108,8 @@ well. The total is at most 1+m=n-3. This completes the proof.
 
 EXTENSION TO DIAMETERS ABOVE THE GOLDEN RATIO.
 For phi=(1+sqrt(5))/2<D<sqrt(3), a counterexample with a unit
-triangle must have either one double-D exterior site, or one to four
-single-D exterior sites on a single radius-D circle arc. This is absolute
+triangle must have one to four single-D exterior sites on a single
+radius-D circle arc. It cannot have a double-D exterior site. This is absolute
 (no bound on the number of lens sites).
 
 5. A site at D from exactly one pin A has polar angle in
@@ -142,7 +142,32 @@ The single-D site's vertical coordinate is <=h-D*h
 Their vertical gap is >=r+D*h>D, since r>0.66 and
 D*(1-h)<0.3. So coexistence is impossible.
 
-6. In the single-D case all exterior sites belong to one
+6. The double-only exterior configuration is also ruled out
+throughout this interval, using a sharper cap bound. Parts 2–3
+and the unit-count reduction of part 4 apply unchanged,
+but we need to prove the cap diameter is still <r.
+We are in the case r<1. Here t>1.538, h<0.867, and r>0.671.
+For y from t-1 to h, the cap's horizontal half-width
+is bounded by min(f(y),g(y)), where
+       f(y)=sqrt(1-y^2)-1/2,  g(y)=sqrt(1-(y-t)^2).
+This follows using the A,B lens and E's disk (the omitted
+constraint from C can only reduce the cap). The decreasing
+f and increasing g agree exactly once, at a height y0.
+That height is >0.58: if 0.58<t-1 this is immediate,
+and otherwise at that height g<=sqrt(1-0.958^2)<0.29
+while f>0.31. Put x0=f(y0)=g(y0)<0.315.
+The cap lies in the closed radius-x0 disk about (0,y0).
+For y<=y0, using g, the maximum squared distance to this
+center is bounded by 1-(y-t)^2+(y-y0)^2, linear and increasing
+in y, with value x0^2 at y0. For y>=y0, using f, the
+bound f(y)^2+(y-y0)^2=1.25+y0^2-sqrt(1-y^2)-2*y0*y
+is convex, so it suffices to check y0 and h. At h it is
+(h-y0)^2<=x0^2: the function sqrt(1-y^2)-1/2+y-h is
+concave on [0.58,h], is zero at h, and positive at 0.58.
+This proves the disk bound, so the cap diameter
+is <0.63<r. The r-distance count of part 4 now applies.
+
+7. In the single-D case all exterior sites belong to one
 A-sector S. Let its cardinality be k. They are mutually
 below 1 since the arc width is <=12° and 2D sin(6°)<1.
 Every lens site Q other than A is at distance strictly
@@ -184,9 +209,8 @@ direct link. Total unit count is at most 3+m+1+4 for
 m lens nonpins, whereas n=3+m+k. Hence k>=5 suffices,
 so in this case k<=4 in a counterexample.
 
-Boundary. For phi<D<sqrt(3), either one double-only
-exterior site or at most four sites on a single-D arc
-remains; for D<=phi multiple sectors are not excluded.
+Boundary. For phi<D<sqrt(3), at most four sites on a single-D
+arc remain; for D<=phi multiple sectors are not excluded.
 Triangle-free and unrestricted configurations remain open.
 */
 import assert from "node:assert/strict";
@@ -211,4 +235,10 @@ for(let m=0;m<=100;m++)for(let k=5;k<=30;k++)for(let b=0;b<=2;b++){
   assert(3+m+1+b+(4-b)<=3+m+k);
   mixedBudgets++;
 }
-console.log({budgets,exactScalarBounds:5,mixedBudgets});
+// Rational bounds used in the sharpened box-to-disk argument.
+assert(sq(1538n)+sq(500n)<(3n*sq(k)+2236n*k)/2n);
+assert(sq(958n)+sq(290n)>sq(k));
+assert(sq(580n)+sq(810n)<sq(k));
+assert(sq(580n)+sq(815n)>sq(k));
+assert(310n+580n>867n);
+console.log({budgets,exactScalarBounds:10,mixedBudgets});
