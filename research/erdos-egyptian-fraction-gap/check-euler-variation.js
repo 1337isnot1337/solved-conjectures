@@ -20,7 +20,7 @@ for(let k=2;k<=24;k++)for(const p of [211,223,227,229,233,239]) {
   for(let j=0;j<r;j++){
    const x=xs[j],y=ys[j];
    const d=add(div(sub(y,one),sub(f(b),s)),sub(div(one,sub(f(p),x)),div(y,sub(f(p),mul(x,y)))));
-   if(!le(abs(d),f(20*k,p*p)))throw Error('derivative');
+   if(!le(abs(d),mul(abs(sub(one,y)),f(20*k,p*p))))throw Error('derivative');
    derivatives++;
   }
  }
