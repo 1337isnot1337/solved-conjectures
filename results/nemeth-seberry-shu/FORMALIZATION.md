@@ -19,6 +19,10 @@ Ricardo Pinho formalized a Fourier bound for entries of products of centered cir
 
 The pinned build, all-owned axiom audit, and stock-kernel replay passed for both import closures. [Path receipt](verification/rook-path/receipt.json) · [Path audit](verification/rook-path/TargetAudit.lean) · [Coefficient receipt](verification/weighted-coefficients/receipt.json) · [Coefficient audit](verification/weighted-coefficients/TargetAudit.lean).
 
+## Middle-density rook bounds
+
+Ricardo Pinho formalized the factorial weights, the pairing series and its second moment, and the high-degree tail for the middle-density refinement of Cinna Davis and GPT-6.2 Astra. Lean also splits a centered rook coefficient into pairings and cores, bounds the low-degree scalar sum, and reconstructs numbered cycle orders from their block data. The weighted count theorem takes a cardinality bound as a hypothesis. Constructing the injection that proves this hypothesis and deriving the uniform permanent-to-determinant estimate remain open Lean steps. The pinned Lean build and stock-kernel replay covered all 33 modules in the import closure. The audit checked 891 declarations and required 16 named endpoints. [Combined imports](../../lean/Conjectures/NemethSeberryShuMiddleRookBounds.lean) · [Verification receipt](verification/middle-rook-bounds/receipt.json) · [Runnable audit](verification/middle-rook-bounds/TargetAudit.lean).
+
 ## Verification
 
 The pinned target checks rebuild the full 32-module local closure, audit all 667 owned declarations, including 243 private declarations, and replay the closure with the stock Lean kernel. The receipt requires 29 named endpoints. The allowed axioms are `propext`, `Classical.choice`, and `Quot.sound`. [Full verification receipt](verification/full/receipt.json) · [Runnable audit source](verification/full/TargetAudit.lean).
