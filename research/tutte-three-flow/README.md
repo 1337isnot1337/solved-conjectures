@@ -737,6 +737,8 @@ On any paired set of quintic vertices, the induced cut and its isolated vertices
 
 After contracting matched vertex pairs, a zero current on a pair of parallel wires leaves a sign to choose. A theta among these zero bundles guarantees extension for every residual current on its component, and cactus components have a linear-time test. For two-sheet Cartesian bundles the resulting three-flow criterion depends only on bridges and cycle parity in the signed base. [Matched current lifting and the two-sheet classification](A-THETA-SUBGRAPH-LIFTS-MATCHED-CIRCUIT-CURRENTS.md).
 
+A single directed-cycle reversal can restore an edge whenever its contraction has circular flow index below three. At two adjacent quintic vertices, a connectivity-preserving removal and rewiring always exists. Every such smaller rewiring of a vertex-minimal counterexample has circular flow index exactly three. [Cycle reversals and four-edge-connected rewirings](CYCLE-REVERSALS-AND-FOUR-EDGE-CONNECTED-REWIRINGS.md).
+
 For a simple core whose five-edge cuts all isolate vertices, the
 [balanced-blocker reduction](FIVE-PORT-EXTENSION.md#in-a-simple-essential-core-all-balanced-tight-blockers-can-be-repaired)
 chooses an exchange satisfying every tight constraint with equal
