@@ -1,6 +1,6 @@
 # A uniform Mahler gap for a widening Laurent coefficient block
 
-Let $`h(P)`$ denote logarithmic Mahler measure. Fix coprime positive integers $`a,b`$. Let $`H\in\mathbb Z[X^{\pm1}]`$ be any integral Laurent polynomial and put
+Let $`h(P)`$ denote logarithmic Mahler measure. Fix coprime positive integers $`a,b`$. For an integral Laurent polynomial $`H`$, put
 ```math
  P(X)=X^b+X^{-b}+H(X^a),\qquad
  I(H)=h(Y+Y^{-1}+H(X)).
@@ -23,7 +23,7 @@ The baseline inequality (WB2) holds for an integral Laurent polynomial $`H`$ in 
 ```math
        D_p(X)=T_p(H(X))-H(X^p)\in p\mathbb Z[X_1^{\pm1},\ldots,X_r^{\pm1}].
 ```
-The root equation gives $`G(T_p z)=pG(z)`$ and $`|z|\le 2e^{G(z)}`$. If $`D_p=0`$, then $`g(x^p)=pg(x)`$, so Haar invariance gives $`I(H)=0`$. Otherwise the integer Laurent polynomial $`D_p/p`$ has nonnegative logarithmic Mahler measure. To see this, apply Jensen's inequality in one variable to its leading coefficient and repeat until a nonzero integer coefficient remains. Pointwise, $`|D_p(x)|\le 2e^{pg(x)}+2e^{g(x^p)}\le4e^{pg(x)+g(x^p)}`$. Hence
+The root equation gives $`G(T_p z)=pG(z)`$ and $`|z|\le 2e^{G(z)}`$. If $`D_p=0`$, then $`g(x^p)=pg(x)`$, so Haar invariance gives $`I(H)=0`$. Otherwise the integer Laurent polynomial $`D_p/p`$ has nonnegative logarithmic Mahler measure. To see this, use Jensen's formula to bound its logarithmic measure below by that of its leading coefficient in one variable, then iterate to a nonzero integer coefficient. Pointwise, $`|D_p(x)|\le 2e^{pg(x)}+2e^{g(x^p)}\le4e^{pg(x)+g(x^p)}`$. Hence
 ```math
  \log p\le h(D_p)\le\log4+(p+1)I(H).
 ```
