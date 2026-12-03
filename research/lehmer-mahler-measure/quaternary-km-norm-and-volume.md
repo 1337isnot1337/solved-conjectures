@@ -277,8 +277,8 @@ rather than dividing separately by a zero. The finite global
 matrix is
 ```math
  \mathcal R_{\pi,4}=
- \frac{L_{F,\rm fin}(1,\pi,\mathrm{std}\otimes\chi_4)}
-           {\zeta_{F,\rm fin}(2)L_{F,\rm fin}(2,\chi_4)}
+ \frac{L_{F,\mathrm{fin}}(1,\pi,\mathrm{std}\otimes\chi_4)}
+           {\zeta_{F,\mathrm{fin}}(2)L_{F,\mathrm{fin}}(2,\chi_4)}
           \bigotimes_{v\in S_f}\mathcal Z_{\pi,v}^{\dagger}.
  \tag{QA13}
 ```
@@ -313,7 +313,7 @@ Use WR's conjugate-source linearized tensor. Polarization
 and the doubling identity give, in a consistent product
 source Haar and its factorized source norm,
 ```math
- \|\Omega_{4,\rm ad}(h_{\rm ad})\|_{[O(W_4)],\rm prob}^2
+ \|\Omega_{4,\mathrm{ad}}(h_{\rm ad})\|_{[O(W_4)],\mathrm{prob}}^2
      =J_{\infty,4}a_{\mathfrak m,4}
          \sum_{\pi,\ell}
             \langle\mathcal R_{\pi,4}w_{\pi,\ell},
@@ -328,8 +328,8 @@ For the full modular compact the physical source conversion
 is exactly
 ```math
  \|h_{\rm ad}\|^2=\tfrac12\|h\|_{\rm phys}^2,\qquad
- \Omega_{4,\rm ad}(h_{\rm ad})
-                            =\tfrac12\Omega_{4,\rm phys}(h).
+ \Omega_{4,\mathrm{ad}}(h_{\rm ad})
+                            =\tfrac12\Omega_{4,\mathrm{phys}}(h).
 ```
 The field-dependent volume of the source quotient has not
 been set to one: if a probability source Haar is used,
@@ -338,7 +338,7 @@ must be changed together, as in WR13.
 Combining QA7, QA11, QA14 and QA15 gives
 ```math
  \boxed{\quad
- N_4:=\|\Omega_{4,\rm phys}(h_4)\|_{\rm prob}^2
+ N_4:=\|\Omega_{4,\mathrm{phys}}(h_4)\|_{\rm prob}^2
  \le
  \left(\frac{\pi}{2}\right)^{d-1}
  \frac{\rho_{\mathfrak m}}
@@ -423,7 +423,7 @@ $`O_F^2`$ lattice; QG2 proves that they cannot.
 Every power of $`\beta`$ fixes the actual finite source.
 It follows that the oriented-axis stabilizer is exactly
 ```math
- (\Gamma_4)_{\mathcal A,\rm oriented}
+ (\Gamma_4)_{\mathcal A,\mathrm{oriented}}
        =\beta^{\mathbb Z}\times C,\qquad
  C\subset C_4,\qquad w:=|C|\le4.
  \tag{QG3}
@@ -533,7 +533,7 @@ $`|\omega_s|^2/\cosh^2r`$ to the one-form norm and the
 volume density $`\sinh r\cosh r`$.
 Dividing by the actual rotational degree gives
 ```math
- \|\omega_4\|_{X_4,\rm phys}^2
+ \|\omega_4\|_{X_4,\mathrm{phys}}^2
                         \ge\frac{4A_3(1)}{wL_*}.
  \tag{QG8}
 ```
@@ -544,7 +544,7 @@ $`\mathcal V_{X_4}=V_{X_4}/m_{X_4}`$, retaining every
 finite and real component and any oriented-cover conversion.
 Positivity of the other component contributions gives
 ```math
- \|\omega_4\|_{X_4,\rm phys}^2
+ \|\omega_4\|_{X_4,\mathrm{phys}}^2
                  \le\mathcal V_{X_4}N_4.
 ```
 Consequently the actual QA source satisfies

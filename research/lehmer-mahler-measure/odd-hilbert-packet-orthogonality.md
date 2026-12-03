@@ -153,12 +153,12 @@ Consequently RN4 gives the explicit bound
 \begin{aligned}
 \|H_1\|_{\rm Hilb,prob}^2
 &\le
-\frac{2^{s_2+1-d}}{\pi hL\sqrt{D_E}\,\zeta_{F,\rm fin}(2)}
-\sum_{\nu\in\widehat C_T}r_\nu L_{E,\rm fin}(1,\mu_\nu)
+\frac{2^{s_2+1-d}}{\pi hL\sqrt{D_E}\,\zeta_{F,\mathrm{fin}}(2)}
+\sum_{\nu\in\widehat C_T}r_\nu L_{E,\mathrm{fin}}(1,\mu_\nu)
 \\ &\le
-\frac{2^{s_2+2-d}}{\pi L\sqrt{D_E}\,\zeta_{F,\rm fin}(2)}
+\frac{2^{s_2+2-d}}{\pi L\sqrt{D_E}\,\zeta_{F,\mathrm{fin}}(2)}
 \left(\frac1h\sum_{\nu\in\widehat C_T}
-L_{E,\rm fin}(1,\mu_\nu)\right).
+L_{E,\mathrm{fin}}(1,\mu_\nu)\right).
 \end{aligned}
 \tag{HO12}
 ```

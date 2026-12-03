@@ -46,7 +46,7 @@ $`c>0`$ such that
 
 ```math
  f_{\mu,0}(n)=c\,\mathbf1_{\mu=0,\ n=-d}\quad(n\le0),
- \qquad f_{\mu,\eta}(0)=0\quad\hbox{for all }\mu,\eta.
+ \qquad f_{\mu,\eta}(0)=0\quad\text{for all }\mu,\eta.
  \tag{S2}
 ```
 

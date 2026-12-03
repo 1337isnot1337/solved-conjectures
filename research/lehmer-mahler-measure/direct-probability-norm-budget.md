@@ -30,7 +30,7 @@ Define
 
 ```math
 S=\|Z_1\|^2_{\mathop{\mathrm{SL}}_2(F)\backslash
-                   \mathop{\mathrm{SL}}_2(\mathbb A_F),\,\rm prob}.
+                   \mathop{\mathrm{SL}}_2(\mathbb A_F),\,\mathrm{prob}}.
 \tag{PN1}
 ```
 

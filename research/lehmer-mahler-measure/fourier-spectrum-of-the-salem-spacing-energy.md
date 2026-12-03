@@ -108,7 +108,7 @@ Write $`Q_m(s)=\sum_{l\ne0}w_{m,l}|\widehat s_l|^2`$. Since $`|\widehat{e_a}_l|=
  Q_m(s)\asymp\frac{\log m}{m},\qquad
  \frac{\sum_{0<\min(l,m-l)\le J} w_{m,l}|\widehat s_l|^2}{Q_m(s)}
  \longrightarrow 0
- \quad\hbox{if }\log(2J)=o(\log m).
+ \quad\text{if }\log(2J)=o(\log m).
 \tag{23}
 ```
 Capturing any fixed positive proportion along this family requires $`J\ge m^c`$ for some $`c>0`$ depending on the proportion. The consecutive gaps stay between fixed positive constants, so the nonlinear energy is also of order $`(\log m)/m`$ by (17). The measures tend to the Pisot root of $`X^4-X^3-1`$, above one. This rules out a relative fixed-frequency principle for the whole full-symmetry Salem class. A bound restricted to the diverging-energy regime of (19) remains possible.

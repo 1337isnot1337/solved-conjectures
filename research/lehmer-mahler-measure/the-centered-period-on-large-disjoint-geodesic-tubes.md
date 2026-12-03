@@ -44,7 +44,7 @@ For the upper endpoint, the proper quaternion mass satisfies $`m_H\le C_B^d D^3`
 Let $`p=S_{\rm c}^*g`$ for the unit output vector just chosen, so $`\mathbb E_\nu |p|^2\le D^{-5/2+o_B(1)}`$. Write $`\sigma=r/\log D`$. The selection from (CTP2) satisfies
 ```math
  \nu(Y)\le h^{-1}D^{9/2-4\sigma+o_B(1)},\qquad
- \frac{\mathbb E_\nu[{\bf1}_Y |p|^2]}
+ \frac{\mathbb E_\nu[\mathbf{1}_Y |p|^2]}
       {\mathbb E_\nu |p|^2}\ge D^{5/2-2\sigma-o_B(1)}.              \tag{CTP3}
 ```
 The first bound is (VP1) at radius $`r`$. The second follows from (CTP2) on $`g`$ since $`A_5(r)=D^{2\sigma+o(1)}`$ and $`c^d=D^{o(1)}`$. The average centered intensity on $`Y`$ relative to its average on the full packet is therefore at least $`hD^{2\sigma-2-o_B(1)}`$. In this asymptotic conclusion one can require $`r\ge(5/4-o_B(1))\log D`$: take the lower cutoff in weight to be $`W/(d\,\|S_{\rm c}\|^2)`$. The discarded centered contribution is at most $`W/d`$ and the remaining weights lie in $`O(\log D)`$ dyadic intervals.

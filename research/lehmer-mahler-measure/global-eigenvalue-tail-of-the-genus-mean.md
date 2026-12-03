@@ -57,11 +57,11 @@ The scale in the rank estimate is the arithmetic quantity $`s_0`$. This identifi
 
 ## The full joint operator
 
-Let $`\mathcal T`$ now use all unweighted binary and quaternion inputs, and write $`P_{U,\rm m}`$ for the input projection onto $`V_U`$ in the subspace of inputs constant in the quaternion variable. Write $`\mu_j`$ for the decreasing eigenvalues of $`hL\mathcal T\mathcal T^*`$. The nonzero spectrum is also that of the corresponding input Gram. For each fixed $`0<\delta<1`$ the following is a concrete approximation of this full synthesis:
+Let $`\mathcal T`$ now use all unweighted binary and quaternion inputs, and write $`P_{U,\mathrm{m}}`$ for the input projection onto $`V_U`$ in the subspace of inputs constant in the quaternion variable. Write $`\mu_j`$ for the decreasing eigenvalues of $`hL\mathcal T\mathcal T^*`$. The nonzero spectrum is also that of the corresponding input Gram. For each fixed $`0<\delta<1`$ the following is a concrete approximation of this full synthesis:
 ```math
  \begin{gathered}
- \mathop{\mathrm{rank}}P_{D^\delta,\rm m}\le s_0D^{\delta+o_B(1)},
- \\ \frac{\|\mathcal T(1-P_{D^\delta,\rm m})\|^2}{\|\mathcal T\|^2}
+ \mathop{\mathrm{rank}}P_{D^\delta,\mathrm{m}}\le s_0D^{\delta+o_B(1)},
+ \\ \frac{\|\mathcal T(1-P_{D^\delta,\mathrm{m}})\|^2}{\|\mathcal T\|^2}
        \le D^{-\min\{\delta,1/2\}+o_B(1)}.
  \end{gathered}                                                     \tag{GET4}
 ```

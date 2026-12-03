@@ -381,7 +381,7 @@ this matrix. The real scalar is KA5 on every lowest-weight copy.
 The vector-valued unitary convolution estimate and VO7 therefore give
 ```math
  \boxed{\quad
- \|\Omega_U(f)\|_{X,\rm phys}^2
+ \|\Omega_U(f)\|_{X,\mathrm{phys}}^2
         \le2^{3-d}V_X\mathcal J_f\,\|f\|_{\rm Pet}^2.
  \quad}
  \tag{VO8}

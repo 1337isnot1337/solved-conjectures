@@ -15,7 +15,7 @@ Let $`e=\Psi/\|\Psi\|`$ in the isometric finite Schwartz realization,
 and let $`C=\mathop{\mathrm{span}}\rho(K)e`$. Work in the conjugate
 automorphic realization used in [QA/WR](quaternary-km-norm-and-volume.md#6-finite-scale-and-physical-source-conversion):
 ```math
- {\cal H}_C=(\overline{\cal H}\otimes C)^K,\qquad
+ \mathcal{H}_C=(\overline{\mathcal{H}}\otimes C)^K,\qquad
  E w=(1\otimes e^*)w,\qquad E^*u=P_K(u\otimes e).
  \tag{CW1}
 ```
@@ -33,12 +33,12 @@ on the other finite coefficient vectors is made.
 
 Evaluation is injective: if $`Ew=0`$, invariant-tensor covariance
 shows that every coordinate against $`\rho(k)e`$ vanishes, and those
-vectors span $`C`$. Let $`U=E{\cal H}_C`$, with its inherited scalar
+vectors span $`C`$. Let $`U=E\mathcal{H}_C`$, with its inherited scalar
 automorphic norm. The actual weight and finite level make these
 spaces finite-dimensional. Then
 ```math
- E:{\cal H}_C\longrightarrow U \text{ is invertible},\qquad
- E^*:U\longrightarrow{\cal H}_C \text{ is onto}.
+ E:\mathcal{H}_C\longrightarrow U \text{ is invertible},\qquad
+ E^*:U\longrightarrow\mathcal{H}_C \text{ is onto}.
  \tag{CW2}
 ```
 For example an explicit preimage of $`w`$ is
@@ -100,28 +100,28 @@ not estimate $`r_e`$ or the probability energy.
 
 ## 3. Exact coefficient Riesz identity
 
-Let $`{\cal W}:U\to\mathbb C`$ be the actual scalar Fourier
+Let $`\mathcal{W}:U\to\mathbb C`$ be the actual scalar Fourier
 functional after evaluation at $`e`$, in the physical norm
-convention of Section 1. Let $`u_{\cal W}\in U`$ be its Riesz
+convention of Section 1. Let $`u_{\mathcal{W}}\in U`$ be its Riesz
 vector:
 ```math
- {\cal W}(u)=\langle u,u_{\cal W}\rangle,\qquad
- \ell(w)={\cal W}(Ew),\qquad q_e=E^*u_{\cal W}.
+ \mathcal{W}(u)=\langle u,u_{\mathcal{W}}\rangle,\qquad
+ \ell(w)=\mathcal{W}(Ew),\qquad q_e=E^*u_{\mathcal{W}}.
  \tag{CW6}
 ```
 The last identity is Riesz duality, not an estimate.
 The original functional at $`\Psi`$ has Riesz vector
 $`q_\Psi=\|\Psi\|q_e`$.
 
-For any self-adjoint operator $`{\cal T}`$ on the actual source,
-put $`{\cal A}=E{\cal T}E^*`$ on $`U`$. Then
+For any self-adjoint operator $`\mathcal{T}`$ on the actual source,
+put $`\mathcal{A}=E\mathcal{T}E^*`$ on $`U`$. Then
 ```math
-        \langle{\cal T}q_e,q_e\rangle
-              =\langle{\cal A}u_{\cal W},u_{\cal W}\rangle.
+        \langle\mathcal{T}q_e,q_e\rangle
+              =\langle\mathcal{A}u_{\mathcal{W}},u_{\mathcal{W}}\rangle.
  \tag{CW7}
 ```
 This remains exact in the presence of kernels. A large inverse
-evaluation-Gram eigenvalue in $`{\cal T}`$ cannot be counted a
+evaluation-Gram eigenvalue in $`\mathcal{T}`$ cannot be counted a
 second time on the right. It can instead reappear in the size of
 the scalar Riesz vector, which has a different Hilbert domain.
 
@@ -130,7 +130,7 @@ exactly
 ```math
  \|\Omega(q_\Psi)\|_{\rm prob}^2
    =2\pi^{d-1}a_I\|\Psi\|^2
-       \langle(E\mathscr R E^*)u_{\cal W},u_{\cal W}\rangle .
+       \langle(E\mathscr R E^*)u_{\mathcal{W}},u_{\mathcal{W}}\rangle .
  \tag{CW8}
 ```
 Here $`a_I=(2^dD_F\sqrt{R_3}\sqrt{D_E}M_{\mathfrak m})^{-1}`$.
@@ -172,10 +172,10 @@ space moduli cancel.
 In any block where the matrix-coefficient contractions converge
 absolutely, compact covariance gives the literal [SH identity](scalar-hecke-rallis-form.md#2-exact-scalar-convolution-including-the-compact-cell)
 ```math
- E{\cal T}_v E^*
+ E\mathcal{T}_v E^*
    =\int_{SL_2(F_v)}
        \langle\omega(g)e,e\rangle\,\overline\pi_v(g)\,dg
-   =:{\cal A}_v.
+   =:\mathcal{A}_v.
  \tag{CW10}
 ```
 This is proved by inserting $`E^*u=P_K(u\otimes e)`$ and moving
@@ -191,7 +191,7 @@ The kernel in CW10 is bi-$`K'`$-invariant. If
 $`\overline\pi_v^{K'}`$ is a one-dimensional spherical line,
 with unit vector $`u_0`$, then [QA12](quaternary-km-norm-and-volume.md#5-the-unramified-finite-denominator) after $`\tau_c`$ gives
 ```math
- {\cal A}_v=z_{\pi,v}P_{K'},\qquad
+ \mathcal{A}_v=z_{\pi,v}P_{K'},\qquad
  z_{\pi,v}=
  \frac{L_v(1,\pi_v,\mathrm{std}\otimes\chi_{4,v})}
       {\zeta_v(2)L_v(2,\chi_{4,v})}.
@@ -205,8 +205,8 @@ division by a central zero or pole is asserted here.
 If $`z_{\pi,v}\ne0`$, CW10 implies the spherical line is in
 the actual evaluation image. CW7 then reads
 ```math
- \langle{\cal T}_v q_e,q_e\rangle
-                   =z_{\pi,v}|{\cal W}(u_0)|^2.
+ \langle\mathcal{T}_v q_e,q_e\rangle
+                   =z_{\pi,v}|\mathcal{W}(u_0)|^2.
  \tag{CW12}
 ```
 For the normalized local matrix of QA13 the factor
@@ -230,10 +230,10 @@ $`\mathop{\mathrm{diag}}(c^{-1},1)`$.
 This local identity does not fix the global Whittaker
 normalization, the number of automorphic copies, or the norm
 of the global Fourier functional. In particular it does not
-identify $`\|u_{\cal W}\|`$ with $`\|q_e\|`$. Their exact
+identify $`\|u_{\mathcal{W}}\|`$ with $`\|q_e\|`$. Their exact
 relation involves $`EE^*`$:
 ```math
-        \|q_e\|^2=\langle EE^*u_{\cal W},u_{\cal W}\rangle.
+        \|q_e\|^2=\langle EE^*u_{\mathcal{W}},u_{\mathcal{W}}\rangle.
  \tag{CW13}
 ```
 

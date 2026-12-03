@@ -33,7 +33,7 @@ gives
  \begin{aligned}
  p(u+iv)&\ge c_A\theta_\Lambda(1/v),
  \\ p(iv)&=c_A\theta_\Lambda(v)\theta_\Lambda(1/v),
- \\ {p(iv)\over p(u+iv)}&\le\theta_\Lambda(v).
+ \\ \frac{p(iv)}{ p(u+iv)}&\le\theta_\Lambda(v).
  \end{aligned}
  \tag{SD1}
 ```
@@ -50,7 +50,7 @@ vectors in $`j\sqrt d\le|\ell|<(j+1)\sqrt d`$ by
 $`(2j+3)^d`$. For $`v\ge v_0`$, put
 
 ```math
- b=5e^{-\pi v_0},\qquad r={7\over5}e^{-3\pi v_0}.
+ b=5e^{-\pi v_0},\qquad r=\frac{7}{5}e^{-3\pi v_0}.
 ```
 
 Both are less than $`1/2`$, and successive annular estimates
@@ -58,7 +58,7 @@ have ratio at most $`r^d`$. Hence
 
 ```math
  1\le\theta_\Lambda(v)
-       \le1+{b^d\over1-r^d}\le{4\over3}.
+       \le1+\frac{b^d}{1-r^d}\le\frac{4}{3}.
  \tag{SD2}
 ```
 
@@ -85,7 +85,7 @@ Then
  \mathbb E e^{\pi vE/(d+1)}\le t^{-d}\le e^{1/2},
  \qquad
  \mathbb E(vE)^r
-       \le e^{1/2}r!\left({d+1\over\pi}\right)^r.
+       \le e^{1/2}r!\left(\frac{d+1}{\pi}\right)^r.
  \tag{SD4}
 ```
 
@@ -151,7 +151,7 @@ The reciprocal rule and induction give
 $`|D(p^{-1})|\le C_md^mp^{-1}`$. Thus
 
 ```math
- \|DZ\|\le {C_md^m\over\|W\|}
+ \|DZ\|\le \frac{C_md^m}{\|W\|}
              \le C_md^mc_A^{-1/2}.
  \tag{SD6}
 ```

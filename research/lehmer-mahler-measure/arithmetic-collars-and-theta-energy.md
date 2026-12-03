@@ -158,7 +158,7 @@ for the actual principal marked density. Then
 ```math
  \frac{8\pi}{wL}
        \log\frac{\sinh(ad/2)}{\sinh(L/2)}
- \le\|\omega\|_{X,\rm phys}^2\le\mathcal V_XN_\omega.
+ \le\|\omega\|_{X,\mathrm{phys}}^2\le\mathcal V_XN_\omega.
  \tag{FM13}
 ```
 The gain over radius one is linear in $`d+\log(1/L)`$, not

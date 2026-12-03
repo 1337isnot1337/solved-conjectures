@@ -667,7 +667,7 @@ Combined with (W4), this yields, respectively,
 
 ```math
  L\ge\frac{\kappa-\rho}{12\sqrt{17}\,(B+D)}
- \quad\hbox{or}\quad
+ \quad\text{or}\quad
  L\ge\frac{\kappa-\rho}{72(B+D)}.
  \tag{W11}
 ```

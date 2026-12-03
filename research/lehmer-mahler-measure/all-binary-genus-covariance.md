@@ -94,7 +94,7 @@ Thus
 \|\mathcal B\|^2\le M_{\rm inv}\le2M,\qquad
 M\le
 \frac{2^{s_2+1-d}}{\pi hL\sqrt{D_E}\,\zeta_F(2)}
-                \max_\nu L_{E,\rm fin}(1,\mu_\nu).               \tag{AC3}
+                \max_\nu L_{E,\mathrm{fin}}(1,\mu_\nu).               \tag{AC3}
 ```
 
 The final inequality is RN4 for exactly this character family.
@@ -208,7 +208,7 @@ $`\lambda_{\rm c}=\|\mathcal T_{\rm c}\|^2`$ (zero when its image is zero), then
 ```math
 hL\lambda_{\rm c}
 \le 2(40\pi)^d D^{-5/2}R_B^{-1}
-           \Lambda_B\max_\nu L_{E,\rm fin}(1,\mu_\nu)\exp(o(d)).
+           \Lambda_B\max_\nu L_{E,\mathrm{fin}}(1,\mu_\nu)\exp(o(d)).
                                                                     \tag{AC8}
 ```
 

@@ -229,8 +229,8 @@ For an actual automorphic block the finite coefficient operator is
 
 ```math
 R_{\pi,6}
-=\frac{L_{F,\rm fin}(2,\pi,\mathrm{std}\otimes\eta_E)}
- {\zeta_{F,\rm fin}(4)L_{F,\rm fin}(3,\eta_E)}
+=\frac{L_{F,\mathrm{fin}}(2,\pi,\mathrm{std}\otimes\eta_E)}
+ {\zeta_{F,\mathrm{fin}}(4)L_{F,\mathrm{fin}}(3,\eta_E)}
  \bigotimes_{v\ \mathrm{bad}}Z_v^\dagger,
 \qquad
 Z_v^\dagger

@@ -64,7 +64,7 @@ Let $`p_1,p_2:X_{K,\mathfrak q}\to X_K`$ be the spherical Hecke
 correspondence of degree $`q+1`$. Then
 
 ```math
- {\cal F}=\frac{\Psi^{q+1}}{N_{p_1}(p_2^*\Psi)}
+ \mathcal{F}=\frac{\Psi^{q+1}}{N_{p_1}(p_2^*\Psi)}
  \tag{1}
 ```
 
@@ -74,7 +74,7 @@ the canonical orbifold identifications
 $`p_2^*\omega_{X_K}\cong p_1^*\omega_{X_K}`$. Its divisor is
 
 ```math
- \mathop{\rm div}{\cal F}
+ \mathop{\rm div}\mathcal{F}
    =(q+1)\mathop{\rm div}\Psi-T_{\mathfrak q}\mathop{\rm div}\Psi.
  \tag{2}
 ```
@@ -110,7 +110,7 @@ For the actual trace-lattice theta-over-$`\Delta^d`$ input,
 Consequently the explicit collar is
 
 ```math
- \mathop{\rm dist}(\mathop{\rm poles}{\cal F},\mathcal A)
+ \mathop{\rm dist}(\mathop{\rm poles}\mathcal{F},\mathcal A)
  \ge \mathop{\rm arsinh}
  \left(\frac1{q\,2^d|\mathop{\rm Disc}(F)|\sqrt{|P(1)|}}\right).
  \tag{4}
@@ -129,7 +129,7 @@ multiplicities. At the chosen prime
 
 ```math
  \varphi=\varphi^{(\mathfrak q)}
-                   \otimes{\bf1}_{L_{\mathfrak q}}.
+                   \otimes\mathbf{1}_{L_{\mathfrak q}}.
 ```
 
 The Borcherds restriction decomposes into precisely these complete
@@ -139,7 +139,7 @@ $`\mathfrak q`$. It is not a selection of individual CM points or
 ideal classes.
 
 Write $`D_0=Z(m,\varphi)`$. Let $`D_1`$ replace the local characteristic
-function by $`{\bf1}_{\mathfrak q^{-1}L_{\mathfrak q}}`$, with all other
+function by $`\mathbf{1}_{\mathfrak q^{-1}L_{\mathfrak q}}`$, with all other
 local data unchanged. This is the raw nested cycle; $`D_1-D_0`$ is the
 positive primitive new-denominator cycle. Put
 
@@ -170,9 +170,9 @@ unit norm $`m`$, the number of neighbors containing it is:
 Thus on this norm shell,
 
 ```math
- T_{\mathfrak q}{\bf1}_{L_{\mathfrak q}}
- ={\bf1}_{\mathfrak q^{-1}L_{\mathfrak q}}
-                  +\chi_m{\bf1}_{L_{\mathfrak q}},
+ T_{\mathfrak q}\mathbf{1}_{L_{\mathfrak q}}
+ =\mathbf{1}_{\mathfrak q^{-1}L_{\mathfrak q}}
+                  +\chi_m\mathbf{1}_{L_{\mathfrak q}},
 ```
 
 proving (5) with the away-prime cosets and all multiplicities intact.
@@ -288,8 +288,8 @@ weakly holomorphic input of weight $`1-n/2`$ for $`\rho_{L^-}`$,
 where $`L^-=(L,-Q)`$, whose principal part is
 
 ```math
- c_{m_0}q^{-m_0}{\bf e}_0+
-       \sum_{m\in S}c_mq^{-m}{\bf e}_0,\qquad
+ c_{m_0}q^{-m_0}\mathbf{e}_0+
+       \sum_{m\in S}c_mq^{-m}\mathbf{e}_0,\qquad
  c_{m_0}>0,\quad c_m\in\mathbb Z_{\ge0},\quad
  S\subset\{m_0+1,m_0+2,\ldots\}\ \text{finite}.
  \tag{8}
@@ -302,7 +302,7 @@ $`Z(m_0,0)`$, and all its special-divisor normals belong to $`L`$.
 
 To prove this, use the rational structure of
 $`S_{1+n/2}(\rho_L)`$, and let $`b_m`$ be the rational functional
-extracting its $`{\bf e}_0q^m`$ coefficient. Work on the quotient by
+extracting its $`\mathbf{e}_0q^m`$ coefficient. Work on the quotient by
 cusp forms whose zero component vanishes identically. Any nonzero
 real zero component $`g_0(q)=\sum_{m>0}a_mq^m`$ has infinitely many
 positive and negative coefficients. Indeed modularity under $`S`$
@@ -329,7 +329,7 @@ input. It may be chosen rational by the rational structure theorem.
 
 Negative weight implies that a holomorphic input is zero. The
 principal part therefore determines this input uniquely.
-Discriminant automorphisms fix $`{\bf e}_0`$, commute with the Weil
+Discriminant automorphisms fix $`\mathbf{e}_0`$, commute with the Weil
 representation, and hence fix the input. Clearing remaining
 rational denominators and the constant coefficient preserves (8).
 For the assertion about all Fourier denominators, use the integral
@@ -401,7 +401,7 @@ Q_{\mathbb Q}=\mathop{\rm Tr}_{F/\mathbb Q}Q,\qquad
 Because $`\Lambda`$ is an $`\mathcal O_F`$-module, this $`\Lambda^\vee`$
 is exactly its integral dual for
 $`B_{\mathbb Q}=\mathop{\rm Tr}_{F/\mathbb Q}B_F`$. Thus the relative
-and absolute finite Weil modules have the same basis $`{\bf e}_\mu`$,
+and absolute finite Weil modules have the same basis $`\mathbf{e}_\mu`$,
 $`\mu\in A`$. The relative quadratic value lies in
 $`F/\mathfrak d_F^{-1}`$; its trace is the absolute value in
 $`\mathbb Q/\mathbb Z`$.
@@ -411,22 +411,22 @@ $`\overline{\rho_{\Lambda_{\mathbb Q}}}`$, of weight $`2-3d/2`$,
 has principal part
 
 ```math
-{\cal P}_{\mathbb Q}=\sum_{\mu\in A}\sum_{n>0}
-                  c(n,\mu)e^{-2\pi i n\tau}{\bf e}_\mu.
+\mathcal{P}_{\mathbb Q}=\sum_{\mu\in A}\sum_{n>0}
+                  c(n,\mu)e^{-2\pi i n\tau}\mathbf{e}_\mu.
 ```
 
 Here $`n\in\mathbb Z+Q_{\mathbb Q}(\mu)`$, and only finitely many
 coefficients are nonzero. Define the relative principal part
 
 ```math
-{\cal P}_F=\sum_{\mu\in A}
+\mathcal{P}_F=\sum_{\mu\in A}
   \sum_{\substack{m\in Q(\mu)+\mathfrak d_F^{-1}\\m\gg0}}
   c(\mathop{\rm Tr}_{F/\mathbb Q}m,\mu)
-          e^{-2\pi i\mathop{\rm Tr}(m\boldsymbol\tau)}{\bf e}_\mu.
+          e^{-2\pi i\mathop{\rm Tr}(m\boldsymbol\tau)}\mathbf{e}_\mu.
  \tag{D1}
 ```
 
-Then $`{\cal P}_F`$ is a finite principal part for the relative
+Then $`\mathcal{P}_F`$ is a finite principal part for the relative
 harmonic Whittaker space of weight
 
 ```math
@@ -437,7 +437,7 @@ whose shadow space has parallel weight $`(3/2,\ldots,3/2)`$.
 It is weakly holomorphic in the Bruinier--Yang sense:
 
 ```math
-\xi({\cal P}_F)=0.
+\xi(\mathcal{P}_F)=0.
  \tag{D2}
 ```
 
@@ -469,10 +469,10 @@ from the generator formulas in Bruinier, *Regularized theta lifts
 for orthogonal groups over totally real fields*, (3.5)--(3.7):
 
 ```math
-\rho(T_1){\bf e}_\mu=e(Q_{\mathbb Q}(\mu)){\bf e}_\mu,\qquad
- \rho(S_\Delta){\bf e}_\mu=
+\rho(T_1)\mathbf{e}_\mu=e(Q_{\mathbb Q}(\mu))\mathbf{e}_\mu,\qquad
+ \rho(S_\Delta)\mathbf{e}_\mu=
  \frac{e(-(3d-4)/8)}{\sqrt{|A|}}
- \sum_{\nu\in A}e(-B_{\mathbb Q}(\mu,\nu)){\bf e}_\nu.
+ \sum_{\nu\in A}e(-B_{\mathbb Q}(\mu,\nu))\mathbf{e}_\nu.
  \tag{D3}
 ```
 
@@ -488,7 +488,7 @@ For a Hilbert cusp form
 g\in S_{(3/2,\ldots,3/2),\rho_\Lambda},\qquad
  g(\boldsymbol\tau)=
  \sum_{\mu,m\gg0}b(m,\mu)e^{2\pi i\mathop{\rm Tr}(m\boldsymbol\tau)}
-                         {\bf e}_\mu,
+                         \mathbf{e}_\mu,
 ```
 
 the diagonal restriction $`g_\Delta(\tau)=g(\tau,\ldots,\tau)`$
@@ -500,7 +500,7 @@ S_{3d/2,\rho_{\Lambda_{\mathbb Q}}}.
 
 Indeed the Hilbert factor is $`\phi_{\rm Hilbert}^{\,3}`$, which
 on the diagonal becomes $`\phi^{3d}`$, the absolute weight-$`3d/2`$
-factor. Its coefficient at $`q^n{\bf e}_\mu`$ is
+factor. Its coefficient at $`q^n\mathbf{e}_\mu`$ is
 
 ```math
 b_\Delta(n,\mu)=
@@ -535,9 +535,9 @@ The last equality is the ordinary principal-part obstruction,
 because the absolute form is weakly holomorphic.
 
 Bruinier--Yang (3.19)--(3.21) identifies the left side with the
-Petersson pairing of $`g`$ and $`\xi({\cal P}_F)`$. Nondegeneracy on
+Petersson pairing of $`g`$ and $`\xi(\mathcal{P}_F)`$. Nondegeneracy on
 the cusp space gives (D2). Thus the central-derivative correction
-$`L'(\xi({\cal P}_F),W,0)`$ is zero for this specific family of
+$`L'(\xi(\mathcal{P}_F),W,0)`$ is zero for this specific family of
 relative principal parts. This is not an inference from incoherence,
 from a vanishing value $`L(g,W,0)`$, or merely from matching weights.
 
@@ -561,8 +561,8 @@ refinement, if $`\Lambda_0\subset\Lambda_1`$, the isotropic subgroup
 $`\Lambda_1/\Lambda_0`$ gives the usual map
 
 ```math
-{\bf e}_{\mu+\Lambda_1}\longmapsto
-   \sum_{\nu\in\Lambda_1/\Lambda_0}{\bf e}_{\mu+\nu+\Lambda_0}.
+\mathbf{e}_{\mu+\Lambda_1}\longmapsto
+   \sum_{\nu\in\Lambda_1/\Lambda_0}\mathbf{e}_{\mu+\nu+\Lambda_0}.
 ```
 
 It intertwines the finite Weil representations: this is immediate

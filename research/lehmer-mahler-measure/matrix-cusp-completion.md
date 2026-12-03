@@ -136,7 +136,7 @@ An explicit unnormalized convolution for the third step is
 g_j=-\sum_{a=0}^{N-1}\kappa_{j-a}B_a.
 ```
 
-Indeed $`L\kappa=N^{-1}{\bf1}-e_0`$, and $`\sum_aB_a=0`$ makes
+Indeed $`L\kappa=N^{-1}\mathbf{1}-e_0`$, and $`\sum_aB_a=0`$ makes
 this solution mean zero. This formula also holds for $`N=2`$.
 
 **Criterion.** The test succeeds if and only if a correction gives the

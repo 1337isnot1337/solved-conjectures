@@ -20,7 +20,7 @@ Fix $`0<\kappa<1/20`$ and $`T_0=D^\kappa`$. In the unweighted joint input, let $
 
 Use the relative finite coordinates in which the quaternion quadratic form is the reduced norm, $`M_i`$ is locally unimodular, and the actual vector is the indicator of $`2M_i`$. At a base cusp represented by the idèle $`t`$, a finite sheet has point $`m(t)k`$, with $`k`$ in the relative maximal compact. Set $`\mathfrak t=t\widehat O_F\cap F`$. The physical frequency of index $`\eta`$ is $`x=(N\mathfrak t)^2N\eta/D`$ in the common positive coordinates. Transport to a rational chart preserves this frequency. [Scalar branches and signed frames](critical-low-frequency-mass-of-the-genus-mean.md#majorizing-the-actual-finite-translates).
 
-The full-lattice indicator is fixed by the relative maximal compact at each finite place. In the Schrödinger model $`\omega(m(s))`$ acts by a scalar times evaluation at $`s z`$, and $`\omega(n(b))`$ acts by multiplication by $`\psi(bQ(z))`$. Thus the old vector is a common scalar times $`\omega(m(1/2)){\bf1}_{M_i}`$. Write the local Iwasawa decomposition
+The full-lattice indicator is fixed by the relative maximal compact at each finite place. In the Schrödinger model $`\omega(m(s))`$ acts by a scalar times evaluation at $`s z`$, and $`\omega(n(b))`$ acts by multiplication by $`\psi(bQ(z))`$. Thus the old vector is a common scalar times $`\omega(m(1/2))\mathbf{1}_{M_i}`$. Write the local Iwasawa decomposition
 ```math
  k m(1/2)=n(b)m(s)k',\qquad k'\in{\rm SL}_2(O_v).
 ```

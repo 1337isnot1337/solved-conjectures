@@ -518,7 +518,7 @@ RN4 and SU2, with $`\sqrt{D_E}=D\sqrt{R_E}`$, now give
 ```math
 \|F_\tau\|_\infty^2
 \le\left(\frac{640}{\pi}\right)^d
-       \frac{D}{hL}L_{E,\rm fin}(1,\mu_\nu)\exp(o(d)).
+       \frac{D}{hL}L_{E,\mathrm{fin}}(1,\mu_\nu)\exp(o(d)).
 \tag{SU10}
 ```
 
@@ -536,7 +536,7 @@ zero centered image, CQ8 gives
 ```math
 hL\lambda_{\rm c}
 \le(40\pi)^dD^{-5/2}R_B^{-1}
-       \Lambda_B L_{E,\rm fin}(1,\mu_\nu)\exp(o(d)).
+       \Lambda_B L_{E,\mathrm{fin}}(1,\mu_\nu)\exp(o(d)).
 \tag{SU11}
 ```
 
@@ -549,7 +549,7 @@ without its nonvanishing argument, gives for every fixed
 $`\epsilon>0`$
 
 ```math
-\Lambda_B L_{E,\rm fin}(1,\mu_\nu)
+\Lambda_B L_{E,\mathrm{fin}}(1,\mu_\nu)
           \le D^\epsilon\exp(o_\epsilon(d)).
 \tag{SU12}
 ```

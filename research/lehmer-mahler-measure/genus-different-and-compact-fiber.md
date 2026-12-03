@@ -31,9 +31,13 @@ diagonal transformation
 ```
 
 This also follows directly from
-f_(0,v)(1,g)=[omega_(psi0)(g_1)phi_(B,v)](0)|det g|^(-1):
-the rank-four diagonal Weil action contributes |a|^2 and the
-determinant factor contributes |ad|^(-1).
+
+```math
+ f_{0,v}(1,g)=\bigl[\omega_{\psi_0}(g_1)\phi_{B,v}\bigr](0)\,|\det g|^{-1}.
+```
+
+The rank-four diagonal Weil action contributes $`|a|^2`$ and the
+determinant factor contributes $`|ad|^{-1}`$.
 Since b_v^(-1)=diag(d_v,1), the exact identity is
 
 ```math

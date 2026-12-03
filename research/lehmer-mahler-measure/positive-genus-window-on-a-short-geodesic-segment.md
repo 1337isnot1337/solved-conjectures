@@ -97,7 +97,7 @@ For a contributing character with $`u_0r>0`$, the explicit
  c_\Lambda=
  \frac{\pi^{d-1}w_\epsilon(|r|)}
  {2\cdot 4^d\sqrt D\,\zeta_F(2)L_F(1,\eta)}
- L_{E,\rm fin}(1,\Lambda)\prod_v C_v(\Lambda)>0 .                 \tag{3}
+ L_{E,\mathrm{fin}}(1,\Lambda)\prod_v C_v(\Lambda)>0 .                 \tag{3}
 ```
 Here $`\eta`$ is the quadratic character of $`E/F`$.
 At level zero $`C_v=1`$. At a bad prime of residue size $`q`$ and
@@ -121,7 +121,7 @@ $`R=N_F\mathfrak d_{E/F}`$, the same index formulas give
 ```
 
 For the constructed adjacent characters the finite edge values
-satisfy $`L_{E,\rm fin}(1,\Lambda)\ge D^{-o(1)}`$ uniformly.
+satisfy $`L_{E,\mathrm{fin}}(1,\Lambda)\ge D^{-o(1)}`$ uniformly.
 Here are the conductor details. Both $`\Lambda`$ and $`\Lambda^2`$
 have finite conductor norm at most $`64^dT_0/R`$ by PU6. Their
 nonzero definite angular type makes both Hecke functions entire.

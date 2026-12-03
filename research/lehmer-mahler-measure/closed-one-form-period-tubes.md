@@ -83,7 +83,7 @@ $`\Gamma`$-invariant closed form and integrating with multiplicity gives
 ```math
  \left|\frac P\ell\right|^2
  \le\frac{M_R}{\ell A_N(R)}
-                    \|\omega\|_{X,\rm phys}^2.
+                    \|\omega\|_{X,\mathrm{phys}}^2.
  \tag{TU4}
 ```
 
@@ -154,7 +154,7 @@ as the source space. The
 [compact-cycle adjunction](km-compact-cycle-adjunction.md#4-lifts-and-compact-cycle-pairing)
 proves, for every cusp source $`f`$ in that space,
 ```math
- |\langle h,f\rangle_{\Gamma_{\rm mod},\rm phys}|
+ |\langle h,f\rangle_{\Gamma_{\rm mod},\mathrm{phys}}|
    =\frac1{L_*}
            \left|\int_\gamma\Omega_E(f)\right|.
  \tag{TU5}
@@ -168,8 +168,8 @@ conjugate. Absolute values make the displayed statement the same.
 
 Suppose the source-matched physical geometric operator bound is
 ```math
- \|\Omega_E(f)\|_{X,\rm phys}^2
-       \le C_{\rm KM}\|f\|_{\Gamma_{\rm mod},\rm phys}^2.
+ \|\Omega_E(f)\|_{X,\mathrm{phys}}^2
+       \le C_{\rm KM}\|f\|_{\Gamma_{\rm mod},\mathrm{phys}}^2.
  \tag{TU6}
 ```
 The [source-matched KM calculation](km-one-form-norm-and-period-bound.md#3-convergent-doubling-for-this-actual-one-form-source)
@@ -177,7 +177,7 @@ supplies this norm input, with the physical quotient volume retained.
 Its full-vector refinement removes the scalar modular index.
 Applying TU4 and Hilbert-space duality gives
 ```math
- \|h\|_{\Gamma_{\rm mod},\rm phys}^2
+ \|h\|_{\Gamma_{\rm mod},\mathrm{phys}}^2
        \le\frac{M_R C_{\rm KM}}{L_* A_{2d-1}(R)}.
  \tag{TU7}
 ```
@@ -210,7 +210,7 @@ No estimate of the other Fourier coefficients is used.
 For every weight-$`d`$ form with unitary multiplier on a subgroup
 $`\Gamma_{\rm mod}\subset SL_2(\mathbb Z)`$,
 ```math
- \mathcal B_d(h)\le255\|h\|_{\Gamma_{\rm mod},\rm phys}^2.
+ \mathcal B_d(h)\le255\|h\|_{\Gamma_{\rm mod},\mathrm{phys}}^2.
  \tag{TU10}
 ```
 To prove this, take $`z=x+iy\in\mathcal B`$ and an integral matrix

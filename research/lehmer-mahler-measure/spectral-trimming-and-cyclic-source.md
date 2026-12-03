@@ -15,7 +15,7 @@ All products are linear in the first slot. Keep the common finite pointwise fixe
 
 Pull back the actual global block quadratic form of [QA15](quaternary-km-norm-and-volume.md#6-finite-scale-and-physical-source-conversion) to the finite-dimensional physical source space. Denote the resulting positive self-adjoint operator by $`\mathscr R`$. The conjugate-source realization does not alter the real quadratic form or its positivity. With NT's indicator scale
 ```math
- a_I={1\over 2^dD_F\sqrt{R_3}\sqrt{D_E}M_{\mathfrak m}},
+ a_I=\frac{1}{ 2^dD_F\sqrt{R_3}\sqrt{D_E}M_{\mathfrak m}},
  \qquad
  \|\Omega_I(h)\|_{\rm prob}^2
        =2\pi^{d-1}a_I\langle\mathscr Rh,h\rangle,
@@ -63,7 +63,7 @@ ST4 therefore gives
  T^*h_\lambda=q,\qquad
  \langle\mathscr Rh_\lambda,h_\lambda\rangle
  \le\lambda\|h_\lambda\|^2
- \le {\lambda\over\eta c}\|q\|^2.
+ \le \frac{\lambda}{\eta c}\|q\|^2.
  \tag{ST6}
 ```
 The condition is equivalently
@@ -73,15 +73,15 @@ It concerns overlap with the auxiliary theta image, rather than the number of ba
 Use [HB6](hilbert-km-curve-adjunction.md#9-the-explicit-coefficient-bound-and-remaining-curve-estimate), $`\|q\|^2\le\|\Phi\|^2D_F^{-1/2}C_H^d`$, and ST2. The actual probability norm satisfies
 ```math
  \|\Omega_I(h_\lambda)\|_{\rm prob}^2
- \le\left({\pi\over2}\right)^{d-1}
- {\rho_{\mathfrak m}C_H^d\over R_3D_F^{5/2}\sqrt{D_E}}
- {\lambda\over\eta}.
+ \le\left(\frac{\pi}{2}\right)^{d-1}
+ \frac{\rho_{\mathfrak m}C_H^d}{ R_3D_F^{5/2}\sqrt{D_E}}
+ \frac{\lambda}{\eta}.
  \tag{ST7}
 ```
 Thus NT10--NT12 apply with $`R_{\max,I}`$ replaced by $`\lambda/\eta`$. In particular, for a bounded Mahler ceiling, a uniform estimate
 ```math
  C_\lambda\ge\eta I,\qquad
- J_I{\lambda\over\eta}\le8^d\exp(o_B(d))
+ J_I\frac{\lambda}{\eta}\le8^d\exp(o_B(d))
  \tag{ST8}
 ```
 would imply the Salem gap. This permits arbitrarily large eigenvalues outside the retained source. The overlap estimate in ST8 is unproved.

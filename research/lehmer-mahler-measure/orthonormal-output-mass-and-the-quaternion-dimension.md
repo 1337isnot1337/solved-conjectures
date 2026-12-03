@@ -25,7 +25,7 @@ Here is a coefficient test that detects all these eigenvalues using the actual l
 ```math
  A_{\boldsymbol k}(x,y)=
  \sum_{\gamma\in G(F)}
- \prod_{v\nmid\infty}{\bf1}_{\varpi_v^{-k_v}R_v}
+ \prod_{v\nmid\infty}\mathbf{1}_{\varpi_v^{-k_v}R_v}
                      (x_v^{-1}\gamma y_v),\qquad k_v\ge0,              \tag{OA3}
 ```
 with finitely many positive $`k_v`$. This is evaluation of linear functionals on the original theta forms. It requires no change in the genus or in the dimension being bounded.

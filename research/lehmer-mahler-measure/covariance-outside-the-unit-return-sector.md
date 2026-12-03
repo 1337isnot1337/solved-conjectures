@@ -14,7 +14,7 @@ Thus deleting every common-unit record preserves the top ordinary covariance to 
 Write $`\mathfrak D`$ for the absolute different. At each finite place take the compact $`b_vK_0(\pi^{n_v})b_v^{-1}`$ of SU1–SU2, with $`b_v=\mathop{\rm diag}(d_v^{-1},1)`$ and $`d_v`$ a local generator of $`\mathfrak D`$. For the DF binary character one can use its shorter levels from MC10. Write $`K'`$ for the product and $`\kappa'`$ for its volume in the original Haar measure with standard maximal compact of mass one. The compact preserves the actual product line. Indeed the binary character and line are those of SU. In the relative character the auxiliary cutoff $`1_{2O_B}`$ is fixed by integral upper unipotents, unit diagonals and lower unipotents at depth $`2v(2)`$ by polar Fourier duality of the unimodular split quaternion order. All the stated binary levels have at least this depth. At a place of depth zero both factors are fixed by the full relative compact. Conjugating back proves the assertion for the original global character. In particular
 ```math
  (\kappa')^{-1}\le16^d\exp(o_B(d)),\qquad
- (\kappa')^{-1}\le4^d2^{2S}\exp(o_B(d))\quad\hbox{for DF}.           \tag{EC2}
+ (\kappa')^{-1}\le4^d2^{2S}\exp(o_B(d))\quad\text{for DF}.           \tag{EC2}
 ```
 The second bound uses DF's residue-degree sum $`S`$. [Binary compact SU1–SU2](binary-multiplier-and-centered-covariance.md#4-the-actual-adapted-binary-line-fixer). [Shorter levels MC10](discriminant-decay-of-the-full-multiplication-packet.md#4-centered-coefficients-and-the-actual-dyadic-level).
 

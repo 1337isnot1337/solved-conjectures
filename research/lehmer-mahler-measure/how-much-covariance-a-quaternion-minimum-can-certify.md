@@ -50,7 +50,7 @@ For a principal source GC2 actually gives **two consecutive unit vectors**. In t
 ```
 Both vectors satisfy the compact bounds in HM2 and the primary upper bound in GC2, and at least one of $`b,c`$ is nonzero for distinct planes. The full Gram matrix of the source pair has diagonal entries two and off-diagonal entry $`t`$. Subtracting the quaternion Gram gives $`N_{E/F}x=A,\ N_{E/F}y=C,\ \mathop{\rm Tr}_{E/F}(\bar x y)=P`$. It follows that
 ```math
- P^2-4AC=(t^2-4)v^2\quad\hbox{for some }v\in F.                     \tag{HM5}
+ P^2-4AC=(t^2-4)v^2\quad\text{for some }v\in F.                     \tag{HM5}
 ```
 In fact $`\bar xy-x\bar y`$ is anti-invariant and its square equals the left side. The anti-invariant line is $`F(\beta-\beta^{-1})`$ as an $`F`$-vector space.
 

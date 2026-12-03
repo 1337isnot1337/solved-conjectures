@@ -202,7 +202,7 @@ after $`m=4`$ for a lower bound. Exact rational arithmetic gives
 \begin{aligned}
 &2\sum_{m=0}^4\frac{(2/3)^{2m+1}}{2m+1}
  +\sum_{k=1}^7\frac{(-1)^k(v^k-u^k)}{k\,k!}-\frac12
-\\ &\hspace{12mm}
+\\ &\qquad
 =\frac{10700267113174856240767}
         {436311060743957519531250}>0.
 \end{aligned}

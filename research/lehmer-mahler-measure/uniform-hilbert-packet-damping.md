@@ -20,7 +20,7 @@ RN proves the conductor assertion for every old wide-packet character $`\nu`$, i
 =Q_\nu^{s/2}
  \Gamma_{\mathbb R}(s)^{d-1}
  \Gamma_{\mathbb R}(s+1)^{d+1}
- L_{E,\rm fin}(s,\mu_\nu).
+ L_{E,\mathrm{fin}}(s,\mu_\nu).
 \tag{UL2}
 ```
 
@@ -45,7 +45,7 @@ The [beta-integral proof of LF9](relative-lvalue-damping.md#4-a-near-one-convexi
 The right Euler boundary is at most $`Z_E`$. The functional equation and UL3 bound the left boundary by
 $`Z_E Q_\nu^{1/2+\epsilon}[16(1+|t|)]^{2d}`$.
 Apply the three-lines argument of LF10 to
-$`L_{E,\rm fin}(s,\mu_\nu)/(s+2)^{2d}`$ in the strip
+$`L_{E,\mathrm{fin}}(s,\mu_\nu)/(s+2)^{2d}`$ in the strip
 $`-\epsilon\le\mathop{\mathrm{Re}}s\le1+\epsilon`$. Its boundary bounds are respectively
 $`Z_EQ_\nu^{1/2+\epsilon}(16\sqrt2)^{2d}`$ and
 $`Z_E/(3+\epsilon)^{2d}`$.
@@ -53,7 +53,7 @@ The same finite-order growth argument used in LF justifies the unbounded strip. 
 
 ```math
 \begin{aligned}
-|L_{E,\rm fin}(1,\mu_\nu)|
+|L_{E,\mathrm{fin}}(1,\mu_\nu)|
 &\le Z_EQ_\nu^{\epsilon/2}
  (16\sqrt2)^{2d\theta}
  \frac{3^{2d}}{(3+\epsilon)^{2d(1-\theta)}}
@@ -78,7 +78,7 @@ Using UL1 in UL4 gives, simultaneously for every packet character,
 
 ```math
 0<
-\frac{L_{E,\rm fin}(1,\mu_\nu)}{\sqrt{D_E}}
+\frac{L_{E,\mathrm{fin}}(1,\mu_\nu)}{\sqrt{D_E}}
 \le
 \zeta_F(1+\epsilon)^2
  K_\epsilon^dD_E^{-(1-\epsilon)/2}.
@@ -94,7 +94,7 @@ Write $`L=L_*`$ for the primitive positive period, $`h=h_T`$, and $`s_2`$ for th
 ```math
 \|H_1\|_{\rm Hilb,prob}^2
 \le
-\frac{2^{s_2+2-d}}{\pi L\,\zeta_{F,\rm fin}(2)}
+\frac{2^{s_2+2-d}}{\pi L\,\zeta_{F,\mathrm{fin}}(2)}
 \zeta_F(1+\epsilon)^2
 K_\epsilon^dD_E^{-(1-\epsilon)/2}.
 \tag{UL7}
@@ -106,7 +106,7 @@ The discriminant tower gives $`D_E\ge D_F^2`$. The previously source-checked [un
 \boxed{\quad
 \|H_1\|_{\rm Hilb,prob}^2
 \le
-\frac{2^{s_2+2}e^{70(1-\epsilon)}}{\pi L\,\zeta_{F,\rm fin}(2)}
+\frac{2^{s_2+2}e^{70(1-\epsilon)}}{\pi L\,\zeta_{F,\mathrm{fin}}(2)}
 \zeta_F(1+\epsilon)^2
 \left(\frac{K_\epsilon}{2\cdot58.6^{1-\epsilon}}\right)^d.
 \quad}

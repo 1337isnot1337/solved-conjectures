@@ -59,7 +59,7 @@ the exact layer-cake expression is
 
 ```math
  \Phi_r(R)=\mathbb E_\beta
-   {\bf1}\!\left\{R\lt\frac{d r^2\beta^2}{1-r^2\beta^2}\right\}.
+   \mathbf{1}\!\left\{R\lt\frac{d r^2\beta^2}{1-r^2\beta^2}\right\}.
  \tag{P3}
 ```
 
@@ -224,7 +224,7 @@ at least $`d^2`$, by Cauchy--Schwarz applied to
 $`(X,Y)`$ and $`(Z,Y)`$. Solving the resulting quadratic
 inequality gives (P11). The long-root group fixes $`X,Y`$,
 so this controls every possible entering vector. For $`h>0`$,
-it need not give a lower bound on $`|X|$ alone.
+it need not give a lower bound on $`|X|`$ alone.
 
 ## 4. A summed bound in the split case
 

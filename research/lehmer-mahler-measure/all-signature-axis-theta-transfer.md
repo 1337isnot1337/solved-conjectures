@@ -120,8 +120,8 @@ where
 
 ```math
  b=5e^{-\pi\sqrt3},\qquad
- r={7\over5}e^{-3\pi\sqrt3},\qquad
- \epsilon_d={b^d\over1-r^d}<1.
+ r=\frac{7}{5}e^{-3\pi\sqrt3},\qquad
+ \epsilon_d=\frac{b^d}{1-r^d}<1.
  \tag{AT5}
 ```
 
@@ -189,8 +189,8 @@ the exact identity
 
 ```math
  R_{E,\chi}
- ={\pi_0R_{C,\chi}\over v^{q_A/2}(1+\eta)}
-   -\delta_\chi{v^{q_E/2}\eta\over1+\eta}e_{0,E}.
+ =\frac{\pi_0R_{C,\chi}}{ v^{q_A/2}(1+\eta)}
+   -\delta_\chi\frac{v^{q_E/2}\eta}{1+\eta}e_{0,E}.
  \tag{AT8}
 ```
 
@@ -200,7 +200,7 @@ Define the standard-domain norm of a vector kernel by
 
 ```math
  \|R\|_w^2=\sum_\chi\int_{\mathcal F}
-                    \|R_\chi(\tau)\|^2v^w\,{du\,dv\over v^2}.
+                    \|R_\chi(\tau)\|^2v^w\,\frac{du\,dv}{ v^2}.
 ```
 
 The modular weights are
@@ -217,7 +217,7 @@ AT8 prove
 
 ```math
  \boxed{\displaystyle
- \|R_E\|_{k_E}\le {1\over1-\epsilon_d}
+ \|R_E\|_{k_E}\le \frac{1}{1-\epsilon_d}
         \left[v_0^{-d/4}\|R_C\|_{k_C}+E_d\right],}
  \tag{AT9}
 ```
@@ -225,8 +225,8 @@ AT8 prove
 where
 
 ```math
- E_d={\epsilon_d v_0^{(d-2)/2}
-             \over\sqrt{4\pi d-(d-2)/v_0}}.
+ E_d=\frac{\epsilon_d v_0^{(d-2)/2}
+             }{\sqrt{4\pi d-(d-2)/v_0}}.
  \tag{AT10}
 ```
 
@@ -236,7 +236,7 @@ width of $`\mathcal F`$ is at most one, and $`d\ge2`$ gives
 
 ```math
  \int_{v_0}^\infty v^{d-2}e^{-4\pi d(v-v_0)}\,dv
- \le {v_0^{d-2}\over4\pi d-(d-2)/v_0},
+ \le \frac{v_0^{d-2}}{4\pi d-(d-2)/v_0},
 ```
 
 using $`\log(v/v_0)\le(v-v_0)/v_0`$.

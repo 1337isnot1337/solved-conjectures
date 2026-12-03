@@ -108,7 +108,7 @@ the exact formula
  \|\Theta_A(u+iv)\|^2
  =c_Av^{q_A-d/2}\sum_{\ell,w\in\Lambda}
        \exp\!\left[-\pi\left(v|\ell|^2+
-                        {|w-u\ell|^2\over v}\right)\right].}
+                        \frac{|w-u\ell|^2}{ v}\right)\right].}
  \tag{AC3}
 ```
 
@@ -141,9 +141,9 @@ define
 
 ```math
  \mathcal C_A(U)(\tau)=
- {(\mathrm{id}\otimes[z\mapsto
+ \frac{(\mathrm{id}\otimes[z\mapsto
                  \langle z,\Theta_A(\tau)\rangle])U(\tau)
-                         \over\|\Theta_A(\tau)\|^2},
+                         }{\|\Theta_A(\tau)\|^2},
  \tag{AC6}
 ```
 
@@ -168,9 +168,9 @@ $`\mathcal D\subset\mathbb H`$, AC4 yields
 
 ```math
  \int_{\mathcal D}\|\mathcal C_A(U)\|^2v^{k_E}
-                           {du\,dv\over v^2}
+                           \frac{du\,dv}{ v^2}
  \le c_A^{-1}
-       \int_{\mathcal D}\|U\|^2v^{k_C}{du\,dv\over v^2}.
+       \int_{\mathcal D}\|U\|^2v^{k_C}\frac{du\,dv}{ v^2}.
  \tag{AC7}
 ```
 
@@ -240,7 +240,7 @@ and type $`\rho_E`$, define
 
 ```math
  \mathcal J_Af
-   ={v^{-k_A}f\otimes\Theta_A\over\|\Theta_A\|^2}.
+   =\frac{v^{-k_A}f\otimes\Theta_A}{\|\Theta_A\|^2}.
  \tag{AC10}
 ```
 
@@ -269,7 +269,7 @@ additional lift normalization:
 ```math
  \mathcal B_Lf(Z)=\int_{\mathcal F}
        \langle\Theta_L(\tau,Z),f(\tau)\rangle
-                        v^{k_L}{du\,dv\over v^2}.
+                        v^{k_L}\frac{du\,dv}{ v^2}.
 ```
 
 Both relevant integrals converge absolutely at every fixed

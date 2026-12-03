@@ -119,7 +119,7 @@ $`f_j\in L^2(X_j,dx)`$,
 
 ```math
  \sum_c|\mu_c(R_\phi f_{j(c)})|^2
-       \le {C_\phi\over L_*}\sum_j\|f_j\|_{L^2(dx)}^2,
+       \le \frac{C_\phi}{ L_*}\sum_j\|f_j\|_{L^2(dx)}^2,
  \quad R_\phi f(x)=\int_G f(xg)\phi(g)\,dg.
  \tag{PC6}
 ```
@@ -160,8 +160,8 @@ $`N_j^2=\|f_j\|_{L^2(dx/V_j)}^2`$, gives the unconditional
 restriction estimate
 
 ```math
- {1\over h_T}\sum_c|\mu_cf_{j(c)}|^2
- \le {e^{2\epsilon}C_\phi\over h_TL_*}
+ \frac{1}{ h_T}\sum_c|\mu_cf_{j(c)}|^2
+ \le \frac{e^{2\epsilon}C_\phi}{ h_TL_*}
                     \sum_jV_jN_j^2.
  \tag{PC9}
 ```
@@ -172,7 +172,7 @@ second-moment inequality TC11 holds
 with the explicit, geometric choice
 
 ```math
- A_{d,E}={e^{2\epsilon}V_{\rm packet}C_\phi\over h_TL_*},
+ A_{d,E}=\frac{e^{2\epsilon}V_{\rm packet}C_\phi}{ h_TL_*},
  \qquad V_{\rm packet}=\sum_{j\text{ meeting the packet}}V_j.
  \tag{PC10}
 ```

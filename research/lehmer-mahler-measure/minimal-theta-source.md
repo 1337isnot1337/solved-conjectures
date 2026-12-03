@@ -176,7 +176,7 @@ The optimal constant for the minimal representatives is exactly
 ```math
  B_s^\theta
    =\sup_{0\ne f\in W}
-         {\|Uf\|_{H^s}^2\over\|Bf\|_{\mathcal H_E}^2}
+         \frac{\|Uf\|_{H^s}^2}{\|Bf\|_{\mathcal H_E}^2}
    =\bigl\|S^{-1/2}K_sS^{-1/2}\bigr\|_{\rm op}.
  \tag{KS7}
 ```
@@ -215,8 +215,8 @@ With $`s>1/2`$, the [fractional packet trace estimate](fractional-packet-trace.m
 direction:
 ```math
  \|\mathcal P U f^\theta\|_{\rm pkt}^2
- \le {6\over1-2^{1-2s}}\,
-       {V_{\rm all}\over h_TL_*}\,
+ \le \frac{6}{1-2^{1-2s}}\,
+       \frac{V_{\rm all}}{ h_TL_*}\,
        B_s^\theta\,\|Bf\|_{\mathcal H_E}^2.
  \tag{KS8}
 ```

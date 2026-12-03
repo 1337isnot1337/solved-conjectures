@@ -102,7 +102,7 @@ The original scalar probability energy is not multiplied by $`r_\Psi`$ or the nu
 
 Let $`X_0`$ be the principal time-oriented hyperbolic three-orbifold at level $`K_0`$, with physical volume $`V_0`$ and full probability mass $`m_0`$. Put $`\mathcal V_0=V_0/m_0`$. Positivity of the other components gives
 ```math
- \|\boldsymbol\omega\|_{X_0,\rm phys}^2
+ \|\boldsymbol\omega\|_{X_0,\mathrm{phys}}^2
        \le\mathcal V_0N_\omega.
  \tag{QL10}
 ```
@@ -122,7 +122,7 @@ Let $`\Gamma_0`$ be the $`F`$-rational group at $`K_0`$ preserving the primary n
 ```
 The literal count is [NT11](diagonal-auxiliary-plane-optimization.md#12-the-changed-rotational-guard-and-the-remaining-target): $`R`$ has entries $`(a,-3b;b,a)`$, with integral $`a`$ and $`a^2+3b^2=1`$. All conjugates of $`a`$ have modulus at most one, so its nonzero integral norm forces $`a=\pm1`$ and $`b=0`$. If $`a=0`$, then $`b=\pm1/\sqrt3`$. These two additional rotations exist exactly when $`\sqrt3\in F`$, in which case $`I_3=(1/\sqrt3)O_F`$. Therefore
 ```math
- (\Gamma_0)_{\mathcal A,\rm oriented}
+ (\Gamma_0)_{\mathcal A,\mathrm{oriented}}
       =\beta^{\mathbb Z}\times C_0.
 ```
 At $`K_0`$ an axis reverser must be retained. In fact $`(-\iota)`$ on $`E`$, together with $`\mathop{\mathrm{diag}}(-1,1)`$ on the auxiliary plane, preserves $`L`$, has total determinant one, preserves primary time and reverses the axis. Its square is the identity. Consequently

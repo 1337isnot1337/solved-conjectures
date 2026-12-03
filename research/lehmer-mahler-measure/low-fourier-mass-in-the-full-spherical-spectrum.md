@@ -35,11 +35,11 @@ Let $`\phi(s)=\Lambda_F(2s-1)/\Lambda_F(2s)`$. In the reflected Mellin conventio
 The actual intensity pairs directly with the Eisenstein series on the line by the compact-exhaustion argument after GS8. On the whole space FRE1 bounds the remainder after subtracting $`U_*^{s_t}+\phi(s_t)U_*^{1-s_t}`$ by $`C_B^d(1+|t|)^{2d+1}D^{1/4}`$. Either radial term has modulus at most one when $`U_*\le1`$. Above height one the cusps are disjoint. For the first radial term HB3 therefore gives
 ```math
  M_{\rm cusp}(t)=\sum_\rho w_\rho x_\rho^{-1/2-it}
-       \mathbb E\!\left[G^{1/2+it}\,{\bf1}_{G>x_\rho}\right],
+       \mathbb E\!\left[G^{1/2+it}\,\mathbf{1}_{G>x_\rho}\right],
 ```
 where $`G`$ is the product of $`d`$ independent gamma variables of shape two and rate $`4\pi`$. The other term contributes $`JM_{\rm cusp}`$. [Direct intensity pairing GS7–GS8](global-critical-mean-square-of-the-period-energy.md#pairing-with-the-actual-intensity). [Global remainder FRE1](a-fourth-root-bound-for-the-nonconstant-eisenstein-remainder.md).
 
-For $`x_\rho\le X`$ dropping the restriction costs at most $`\sum_{x_\rho\le X}w_\rho`$, since $`\sqrt{G/x_\rho}\le1`$ on the discarded event. The unrestricted expectation is $`a(t)^d`$, and $`a(0)=3/8`$. For $`X<x_\rho\le1`$ the total contribution is at most $`X^{-1/2}a(0)^d\sum_{x_\rho\le1}w_\rho`$. For $`x_\rho>1`$ use $`\sqrt G\,{\bf1}_{G>x_\rho}\le G^2x_\rho^{-3/2}`$ and $`\mathbb E G^2=(6/(4\pi)^2)^d`$. The HB3 cumulative bound $`\sum_{x_\rho\le V}w_\rho\le C^d(1+V)\bar e`$ gives $`\sum_{x_\rho>1}w_\rho/x_\rho^2\le C_1^d\bar e`$ by dyadic summation. These bounds give an error in LM3 of at most $`C_B^d(1+|t|)^{2d+1}D^{1/4}\bar e`$ pointwise.
+For $`x_\rho\le X`$ dropping the restriction costs at most $`\sum_{x_\rho\le X}w_\rho`$, since $`\sqrt{G/x_\rho}\le1`$ on the discarded event. The unrestricted expectation is $`a(t)^d`$, and $`a(0)=3/8`$. For $`X<x_\rho\le1`$ the total contribution is at most $`X^{-1/2}a(0)^d\sum_{x_\rho\le1}w_\rho`$. For $`x_\rho>1`$ use $`\sqrt G\,\mathbf{1}_{G>x_\rho}\le G^2x_\rho^{-3/2}`$ and $`\mathbb E G^2=(6/(4\pi)^2)^d`$. The HB3 cumulative bound $`\sum_{x_\rho\le V}w_\rho\le C^d(1+V)\bar e`$ gives $`\sum_{x_\rho>1}w_\rho/x_\rho^2\le C_1^d\bar e`$ by dyadic summation. These bounds give an error in LM3 of at most $`C_B^d(1+|t|)^{2d+1}D^{1/4}\bar e`$ pointwise.
 
 Integrate its square up to $`|t|=3\log r`$. The extra factor in the norm is $`D^{o(1)}`$ since $`\log(1+\log r)=o(\log r)`$. Past this cutoff GS1 gives $`|Z_e|\le C_B^d\sqrt D e^{-d|t|}\bar e`$. The same bound holds for $`M`$ and $`JM`$ by $`|a(t)|\le C e^{-|t|}`$, $`x_\rho\ge1/Q`$ and HB3. Their tails are absorbed in LM3. [Global transform bound GS1](global-critical-mean-square-of-the-period-energy.md). [Stirling estimate](https://dlmf.nist.gov/5.11.E9).
 
@@ -51,7 +51,7 @@ Define the low-frequency horosphere profile $`g`$ on all positive heights by
         =\sum_{x_\rho\le X}w_\rho\,{\rm Law}(G/x_\rho)(dy),\qquad
  M(t)=K\int_0^\infty g(y)y^{-3/2+it}\,dy .
 ```
-Write $`g_h={\bf1}_{y>1}g`$ and $`M_h`$ for its Mellin transform with this same factor $`K`$. The density $`p_d`$ of $`\log G`$ is a convolution power of the bounded probability density of the logarithm of a single gamma variable, so $`\|p_d\|_\infty\le C`$. Thus $`Kg(y)=y\sum_{x_\rho\le X}w_\rho p_d(\log(x_\rho y))`$. Below height one HB3 and Mellin Plancherel give $`\|M-M_h\|_2\le C^d\bar e`$. The full profile belongs to $`L^2(dy/y^2)`$ by gamma decay in the finite sum for $`M`$ (or directly from the gamma densities). Moreover $`K\int g_h\,dy/y^2\le\bar e`$, since the low terms are contained in the full positive profile on the disjoint cusps.
+Write $`g_h=\mathbf{1}_{y>1}g`$ and $`M_h`$ for its Mellin transform with this same factor $`K`$. The density $`p_d`$ of $`\log G`$ is a convolution power of the bounded probability density of the logarithm of a single gamma variable, so $`\|p_d\|_\infty\le C`$. Thus $`Kg(y)=y\sum_{x_\rho\le X}w_\rho p_d(\log(x_\rho y))`$. Below height one HB3 and Mellin Plancherel give $`\|M-M_h\|_2\le C^d\bar e`$. The full profile belongs to $`L^2(dy/y^2)`$ by gamma decay in the finite sum for $`M`$ (or directly from the gamma densities). Moreover $`K\int g_h\,dy/y^2\le\bar e`$, since the low terms are contained in the full positive profile on the disjoint cusps.
 
 For a real seed supported above one the uncentered incomplete Eisenstein sum has at most one nonzero term pointwise. Unfolding its variance and using $`S^*S=I+J`$ in WM4 give the exact reflected inner product
 ```math
@@ -102,7 +102,7 @@ The additive fourth-root loss in LM2 can be removed from its lower bound. There 
 ```math
  \sqrt K\,\|Pe\|_2\ge(1-e^{-d})\|M\|_2-C^d K D^{-1/4}\bar e .          \tag{LM9}
 ```
-To see this, fix $`Y>1`$, write $`g_Y={\bf1}_{y>Y}g`$, and let $`M_Y`$ be its transform. The disjoint cusp variance gives $`\|Sg_Y\|_2\le\sqrt K\,\|g_Y\|_{L^2(dy/y^2)}`$. Since $`Sg_Y`$ lies in the range of $`P`$, unfolding and $`H_e\ge g`$ give
+To see this, fix $`Y>1`$, write $`g_Y=\mathbf{1}_{y>Y}g`$, and let $`M_Y`$ be its transform. The disjoint cusp variance gives $`\|Sg_Y\|_2\le\sqrt K\,\|g_Y\|_{L^2(dy/y^2)}`$. Since $`Sg_Y`$ lies in the range of $`P`$, unfolding and $`H_e\ge g`$ give
 ```math
  \|Pe\|_2\,\|Sg_Y\|_2
  \ge \langle e,Sg_Y\rangle

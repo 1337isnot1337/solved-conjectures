@@ -28,7 +28,7 @@ In particular every $`s\in\mathfrak a`$ has denominator ideal one. No generator 
 There is an exact horizontal average, valid for every field and every choice of heights. Let $`V_d(t)`$ be the Euclidean volume of $`\{w:\prod_j(1+w_j^2)\le1/t\}`$ for $`t>0`$, taking zero for $`t\ge1`$. Averaging over the translation torus at fixed shape gives
 ```math
  \langle C_u\rangle_x
-  ={\bf1}_{y\ge u}+
+  =\mathbf{1}_{y\ge u}+
     \frac{y}{\sqrt D}\sum_{N\mathfrak b\le(uy)^{-1/2}}
           \varphi_F(\mathfrak b)\,V_d(uy(N\mathfrak b)^2).               \tag{CM4}
 ```

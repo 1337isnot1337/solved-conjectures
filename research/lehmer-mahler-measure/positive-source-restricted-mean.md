@@ -58,7 +58,7 @@ gives
  w_A(u+iv)&:=v^{d/2}\|\Theta_A(u+iv)\|^2
  \\ &=c_A\sum_{\ell,w\in\Lambda}
        \exp\!\left[-\pi\left(v|\ell|^2+
-                         {|w-u\ell|^2\over v}\right)\right]
+                         \frac{|w-u\ell|^2}{ v}\right)\right]
  \ge c_A.
  \end{aligned}
  \tag{PM1}
@@ -216,7 +216,7 @@ and bound the remaining monotone tails by integrals:
  \sum_j\bigl((cv)^2+(cu+j)^2\bigr)^{-d/2}
  &\le2(cv)^{-d}+\beta_d(cv)^{1-d},
  \\ \beta_d&=
- {\sqrt\pi\,\Gamma((d-1)/2)\over\Gamma(d/2)}
+ \frac{\sqrt\pi\,\Gamma((d-1)/2)}{\Gamma(d/2)}
  \le\frac43.
  \end{aligned}
 ```

@@ -332,8 +332,8 @@ functions with $`\phi_j\uparrow F_d`$. Leibniz's rule, the uniform
 cutoff derivative bounds, and (SQ7) give
 ```math
  \phi_j\longrightarrow F_d
- \quad\hbox{in every finite-order unweighted }L^2
- \hbox{ Sobolev norm}.
+ \quad\text{in every finite-order unweighted }L^2
+ \text{ Sobolev norm}.
  \tag{SQ9}
 ```
 For each product term, dominated convergence applies to a fixed
@@ -386,7 +386,7 @@ return hypotheses are used in this route.
 
 The result is for each fixed Salem field/lattice in degree at
 least six. Neither $`C_E`$ nor $`\beta`$ is uniform. In particular,
-the [sufficient $`A/R`$ error (FH12)](full-horospherical-dynamics.md#5-the-remaining-full-shell-upper-estimate) at $`R=e^{c_0d}`$ does not
+the sufficient $`A/R`$ error in [FH12](full-horospherical-dynamics.md#5-the-remaining-full-shell-upper-estimate) at $`R=e^{c_0d}`$ does not
 follow. The cusp constants, source Sobolev order and spectral rate,
 and their arithmetic/degree dependence are now the unresolved
 quantitative targets. No Salem gap or all-signature shell estimate

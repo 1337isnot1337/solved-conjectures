@@ -53,7 +53,7 @@ is the ordinary pairing.
 For an irreducible genuine cuspidal representation $`\pi`$ of
 $`\widetilde G(\mathbb A_F)`$, Wu's Theorem 6.1 is
 ```math
- \langle\theta(f_1,\Phi_1),\theta(f_2,\Phi_2)\rangle_{[H],\rm prob}
+ \langle\theta(f_1,\Phi_1),\theta(f_2,\Phi_2)\rangle_{[H],\mathrm{prob}}
  =\frac12\,
    \frac{L(1/2,\pi\times\chi_W,\psi)}{\zeta_F(2)}
           \prod_{v\in S} Z_v^*(0;f_{1,v},f_{2,v},\Phi_{1,v},\Phi_{2,v}).
@@ -230,7 +230,7 @@ Define the finite critical matrix by
  \mathcal R_\pi=
  \left.
  \frac{L_{\rm fin}(s+1/2,\pi\times\chi_W,\psi)}
-      {\zeta_{F,\rm fin}(2s+2)}
+      {\zeta_{F,\mathrm{fin}}(2s+2)}
        \bigotimes_{v\in S_f}\mathcal Z_{\pi,v}^*(s)
  \right|_{s=0}.
  \tag{WR10}
@@ -249,14 +249,14 @@ claim for every local factor or arbitrary unitary representation.
 Set
 ```math
  R_{\max}=\max_\pi\|\mathcal R_\pi\|,\qquad
- R_{\max}=0\ \hbox{if the source space is zero}.
+ R_{\max}=0\ \text{if the source space is zero}.
  \tag{WR11}
 ```
 All automorphic multiplicities are retained; the same block norm
 acts on every orthogonal copy, with no dimension multiplier.
 The exact probability norm identity is
 ```math
- \|\Omega_{\rm ad}(h_{\rm ad})\|_{[H],\rm prob}^2
+ \|\Omega_{\rm ad}(h_{\rm ad})\|_{[H],\mathrm{prob}}^2
    =\frac12 J_\infty a_f
          \sum_{\pi,\ell}
            \langle\mathcal R_\pi w_{\pi,\ell},w_{\pi,\ell}\rangle.
@@ -313,7 +313,7 @@ would be incorrect.
 WR12 and WR13 give the physical-source, full-target-probability
 bound
 ```math
- \|\Omega_{\rm phys}(h)\|_{[H],\rm prob}^2
+ \|\Omega_{\rm phys}(h)\|_{[H],\mathrm{prob}}^2
        \le I_E J_\infty a_f R_{\max}\|h\|_{\rm phys}^2 .
  \tag{WR14}
 ```
@@ -344,9 +344,9 @@ individual one-form changes sign.
 
 Positivity of the other contributions yields
 ```math
- \|\Omega_{\rm phys}(h)\|_{X,\rm phys}^2
+ \|\Omega_{\rm phys}(h)\|_{X,\mathrm{phys}}^2
  \le \mathcal V_X\,
-          \|\Omega_{\rm phys}(h)\|_{[SO(W)],\rm prob}^2,
+          \|\Omega_{\rm phys}(h)\|_{[SO(W)],\mathrm{prob}}^2,
  \qquad \mathcal V_X=\frac{V_X}{m_X}.
  \tag{WR15}
 ```

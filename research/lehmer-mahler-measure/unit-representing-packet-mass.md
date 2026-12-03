@@ -359,7 +359,7 @@ Salem measure. Thus, for every fixed $`\epsilon>0`$,
 
 ```math
  \Lambda_\times\le C_{B,\epsilon}^{\,d}D_F^{-5/2+\epsilon}
- \quad\hbox{for all sufficiently large }d.
+ \quad\text{for all sufficiently large }d.
  \tag{US16}
 ```
 

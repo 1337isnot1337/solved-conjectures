@@ -280,7 +280,7 @@ value is finite, [WR10](critical-ternary-rallis-interface.md#4-the-finite-scale-
  \|\mathcal R_\pi\|
  \le
  \frac{|L_{\rm fin}(1/2,\pi\times\chi_W,\psi)|}
-      {\zeta_{F,\rm fin}(2)}
+      {\zeta_{F,\mathrm{fin}}(2)}
  \prod_{v\in S_f}
        128(A_v+1)^2q_v^{(e_v-A_v)/2}.
  \tag{LT18}

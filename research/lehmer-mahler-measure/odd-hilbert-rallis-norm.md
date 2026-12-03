@@ -46,8 +46,8 @@ Let $`s_2`$ count the places of $`F`$ above two. The bound is
 \|F_{\chi\nu}\|_{\rm Hilb,prob}^2
 \le
 \frac{2^{s_2+1-d}}{\pi hL\sqrt{D_E}}\,
-\frac{L_{E,\rm fin}(1,\mu_\nu)}
-     {\zeta_{F,\rm fin}(2)}.
+\frac{L_{E,\mathrm{fin}}(1,\mu_\nu)}
+     {\zeta_{F,\mathrm{fin}}(2)}.
 \quad}
 \tag{RN4}
 ```
@@ -259,7 +259,7 @@ The normalized Euler product is consequently
 ```math
 \mathcal I_\nu(\phi)
 =\frac{2^{1-d}}{\pi\sqrt{D_E}}\,
- \frac{L_{E,\rm fin}(1,\mu_\nu)}{\zeta_{F,\rm fin}(2)}
+ \frac{L_{E,\mathrm{fin}}(1,\mu_\nu)}{\zeta_{F,\mathrm{fin}}(2)}
  \prod_{v\mid2\mathfrak d_{E/F}}R_v.
 \tag{RN20}
 ```
@@ -310,9 +310,9 @@ RN20 and $`R_v\le1`$ prove RN4 uniformly for all finite packet characters, with 
 For the base character,
 
 ```math
-L_{E,\rm fin}(1,\mu_1)
-=L_{F,\rm fin}(1,\delta)
- L_{F,\rm fin}(1,\delta\eta_{E/F}).
+L_{E,\mathrm{fin}}(1,\mu_1)
+=L_{F,\mathrm{fin}}(1,\delta)
+ L_{F,\mathrm{fin}}(1,\delta\eta_{E/F}).
 \tag{RN24}
 ```
 

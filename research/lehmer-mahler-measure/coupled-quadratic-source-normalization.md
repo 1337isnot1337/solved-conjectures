@@ -153,7 +153,7 @@ therefore gives
 ```math
 \langle Z|_{\mathrm{SL}_2},f|_{\mathrm{SL}_2}\rangle_{\rm prob}
  =\sum_{\chi\in\widehat{C/\det K}}
-   \langle Z,f\otimes\chi\rangle_{\mathrm{PGL}_2,\rm prob}.
+   \langle Z,f\otimes\chi\rangle_{\mathrm{PGL}_2,\mathrm{prob}}.
 \tag{CN6}
 ```
 

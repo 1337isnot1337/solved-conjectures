@@ -48,7 +48,7 @@ Let $`H\to\infty`$ at the fixed field and fixed radius. Only the threshold at wh
 
 Take $`K=C_B^dD^2`$ large enough for $`\pi(\sinh s_i\ge t)\le\min(1,K/t^3)`$ also for $`t<\sinh2`$. Integrating this upper bound against $`2t\,dt`$ yields $`\mathbb E_\pi\sinh^2s_i\le3K^{2/3}`$. The physical tube integral satisfies $`A_5(s)\le\pi^2\sinh^2s`$ by AX6. This proves the expectation bound.
 
-On the full principal binary slice the protected Gram in PF8 is $`B_{\mathscr W}P_{\bf1}`$ in the probability metric. Weighting the input by $`A_5(s_i)^{1/2}`$ on both sides gives a rank-one Gram with sole possible nonzero eigenvalue $`B_{\mathscr W}\mathbb E_\pi A_5(s_i)`$, also when the weights vanish on omitted records. PF10 and PK1 bound this eigenvalue by
+On the full principal binary slice the protected Gram in PF8 is $`B_{\mathscr W}P_{\mathbf{1}}`$ in the probability metric. Weighting the input by $`A_5(s_i)^{1/2}`$ on both sides gives a rank-one Gram with sole possible nonzero eigenvalue $`B_{\mathscr W}\mathbb E_\pi A_5(s_i)`$, also when the weights vanish on omitted records. PF10 and PK1 bound this eigenvalue by
 ```math
            C_B^d\,\frac{\kappa'}L\,D^{-2/3}.                          \tag{PK2}
 ```

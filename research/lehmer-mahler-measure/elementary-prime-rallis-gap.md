@@ -187,8 +187,8 @@ line eigenvalue $`\lambda_\tau`$. The two equations are
 ```
 Solving them gives in both cases
 ```math
-{\alpha_\tau\over d_\tau}
-             ={1+b\lambda_\tau\over p+1}.
+\frac{\alpha_\tau}{ d_\tau}
+             =\frac{1+b\lambda_\tau}{ p+1}.
 ```
 For odd $`r`$, this uses
 $`\gamma\zeta=\overline\gamma\,\zeta^{-1}`$, since
@@ -302,9 +302,9 @@ Using EP6 and $`\|C_t\|\le1+|t|`$, we obtain
 ```math
 \sigma_{\min}^+(\widehat T)
  \ge
- {1-p^{-1}\over1+p^{-3}}
-       \sqrt{{1-p^{-1}\over1+p^{-1}}}
- \ge {9\sqrt2\over28}>\tfrac13 .
+ \frac{1-p^{-1}}{1+p^{-3}}
+       \sqrt{\frac{1-p^{-1}}{1+p^{-1}}}
+ \ge \frac{9\sqrt2}{28}>\tfrac13 .
  \tag{EP10}
 ```
 
@@ -343,7 +343,7 @@ At a tame local field factor over $`p`$, the different exponent is $`e-1`$,
 so multiplication by $`p`$, of local valuation $`e`$, carries
 the inverse different into the integer ring. Hence
 ```math
-pA_p=0\quad\hbox{at every tame prime}.
+pA_p=0\quad\text{at every tame prime}.
  \tag{EP12}
 ```
 This includes products of local fields and split factors.
@@ -367,7 +367,7 @@ Let $`a_p`$ be the largest elementary-divisor exponent of $`A_p`$.
 The displayed bound gives
 ```math
 a_p=\max_{\mathfrak p\mid p}
-          \left\lceil{\delta_{\mathfrak p}\over e_{\mathfrak p}}\right\rceil
+          \left\lceil\frac{\delta_{\mathfrak p}}{ e_{\mathfrak p}}\right\rceil
  \le1+\lfloor\log_p n\rfloor,\qquad p^{a_p}\le pn.
  \tag{EP13}
 ```

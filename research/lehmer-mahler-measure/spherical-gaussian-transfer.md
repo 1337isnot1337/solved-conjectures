@@ -42,7 +42,7 @@ $`S^m\subset\mathbb R^{m+1}`$. Its coordinate
 $`X=\zeta+\xi`$ is strictly positive. Since
 ```math
  a_su_Yo=(e^{-s},-e^s(1+|Y|^2),Y)
- \quad\hbox{in }(X,Z,Y)\hbox{ coordinates},
+ \quad\text{in }(X,Z,Y)\text{ coordinates},
 ```
 choose $`s=-\log X`$. The norm equation gives exactly the stated
 $`Z`$ coordinate, so $`ka_t=a_su_Yk'`$ for some $`k'\in K`$.

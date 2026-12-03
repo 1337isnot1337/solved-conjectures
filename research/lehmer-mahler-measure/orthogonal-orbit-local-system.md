@@ -158,7 +158,7 @@ with physical area $`V_0`$ and probability mass $`m_0`$ in
 the full special-orthogonal disintegration. Put
 ```math
  \mathcal V_0=V_0/m_0,\qquad
- \|\boldsymbol\omega\|_{X_0,\rm phys}^2
+ \|\boldsymbol\omega\|_{X_0,\mathrm{phys}}^2
                             \le\mathcal V_0N_\omega.
  \tag{LS12}
 ```
@@ -188,7 +188,7 @@ Lattice stability and primary positivity force
 $`b=\beta^j`$. Conversely every power of $`\beta`$ lies in
 $`\Gamma_0`$. Thus
 ```math
-       (\Gamma_0)_{\mathcal A,\rm oriented}=\beta^{\mathbb Z}.
+       (\Gamma_0)_{\mathcal A,\mathrm{oriented}}=\beta^{\mathbb Z}.
  \tag{LS13}
 ```
 There is no effective pointwise axis stabilizer.
@@ -259,9 +259,9 @@ The compact frame and the tube pairing are on the same
 actual local system.
 
 For the actual source of WR20/HT9, retain the original
-critical matrix bound $`R_{\max}^{U,\rm temp}`$. WR gives
+critical matrix bound $`R_{\max}^{U,\mathrm{temp}}`$. WR gives
 ```math
- N_\omega\le J_\infty a_f R_{\max}^{U,\rm temp}
+ N_\omega\le J_\infty a_f R_{\max}^{U,\mathrm{temp}}
                     D_F^{-1}(255/j_1)^d.
  \tag{LS17}
 ```
@@ -271,7 +271,7 @@ Consequently
  L_*\ge
  \frac{4A_2(1)D_F}
  {\nu r_\omega\mathcal V_0J_\infty a_f
-                         R_{\max}^{U,\rm temp}}
+                         R_{\max}^{U,\mathrm{temp}}}
                     (j_1/255)^d.
  \tag{LS18}
 ```

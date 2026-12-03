@@ -133,7 +133,7 @@ integration gives
 
 ```math
  \int_0^{\varepsilon L}
-       \sum_{j\in\mathbb Z}{\bf1}_{|t-jL_*|\le w}\,dt
+       \sum_{j\in\mathbb Z}\mathbf{1}_{|t-jL_*|\le w}\,dt
                 =\frac{\varepsilon L}{L_*}\,2w.
 ```
 
@@ -188,7 +188,7 @@ nor (B8) gives that upper bound.
 
 In particular the operator here uses one root and variance $`1/d`$.
 It is different from the
-[full long-root Gaussian in the $`h=0`$ summed upper estimate](root-unipotent-shell.md#4-a-summed-bound-in-the-split-case). The comparison cannot be iterated after a
+full long-root Gaussian in the [summed upper estimate](root-unipotent-shell.md#4-a-summed-bound-in-the-split-case) for $`h=0`$. The comparison cannot be iterated after a
 first unipotent displacement without proving new hypotheses for
 the displaced measure. No stationarity, uniform injectivity radius,
 or Mahler gap is asserted.

@@ -174,7 +174,7 @@ adelic torus. These changes give exactly
 
 ```math
 \begin{aligned}
-\langle\Xi E(s),f\rangle_{X,\rm prob}
+\langle\Xi E(s),f\rangle_{X,\mathrm{prob}}
 &=\frac1{2V_{\rm src}hL}\prod_v I_{\psi,v}(s),
 
 \\ I_{\psi,v}(s)
@@ -288,7 +288,7 @@ $`s=1`$
 
 ```math
 \boxed{\displaystyle
-\langle Z,f\rangle_{X,\rm prob}
+\langle Z,f\rangle_{X,\mathrm{prob}}
 =\frac{(16\pi)^{-d}}{hL\,D_F^2\zeta_F(2)^2}
 L_F(1,\Pi^\vee\times\rho)
 \prod_{v<\infty}\mathcal R_v(f;1).}

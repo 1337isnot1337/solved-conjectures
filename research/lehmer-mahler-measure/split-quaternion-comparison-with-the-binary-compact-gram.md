@@ -72,7 +72,7 @@ In SC3 each such dyadic place contributes the explicit scalar in SC6 on the supp
 
 Let the residue characteristic be odd and let $`E_v/F_v`$ be ramified. For the literal CT seed at this place, on any scalar block the compact Gram is a scalar multiple of a projection, with its only possible positive eigenvalue
 ```math
-                         {2\over q^2-1}.                             \tag{SC7}
+                         \frac{2}{ q^2-1}.                             \tag{SC7}
 ```
 Write $`E_v=F_v(\theta)`$ where $`\theta^2=\pi u`$ for a unit $`u`$, and $`S=O+O\theta`$. This is an integral basis since $`\theta`$ is an Eisenstein uniformizer. Every anti-invariant element has odd valuation in $`E_v`$. Its quadratic Hilbert-symbol character on units is the nontrivial residue quadratic character: its associated quadratic extension is ramified, so a unit norm has square residue, and any unit with square residue is itself a square by Hensel's lemma. Hence the binary function at $`x+y\theta`$ is proportional to the residue quadratic character of $`x`$ on $`x\in O^\times`$, times $`1_O(y)`$, and is zero elsewhere. [CT5–CT8](odd-twisted-km-period.md#2-an-intrinsic-finite-modulus-and-the-actual-schwartz-vector).
 
@@ -99,7 +99,7 @@ Indeed on the full scalar representations the product compact Gram is a scalar t
 ```math
  \gamma=4^{-d}\prod_{v\mid2}(1-q_v^{-2})^{-1}
                \prod_{v\mid\mathfrak d_{E/F},\ v\nmid2}
-                         {2\over q_v^2-1}.
+                         \frac{2}{ q_v^2-1}.
 ```
 The first correction is $`\exp(o_B(d))`$ since there are $`o_B(d)`$ dyadic places. The logarithm of the reciprocal odd product is at most $`2\log N\mathfrak d_{E/F}=o_B(d)`$. Good spherical projections have scalar one. SC3 on the full scalar blocks therefore gives SC8 on their positive range.
 

@@ -284,9 +284,9 @@ Combining it with PH6 and the real Gaussian integral gives
 ```math
  \|\mathcal B_Ch_f\|_{L^2(Y_C)}^2
  \le
- {2^{4-2d}\pi C_0(4d)^8M(P)^{16}\over3d/2-2}
+ \frac{2^{4-2d}\pi C_0(4d)^8M(P)^{16}}{3d/2-2}
              D_E^{-1/2}D_F^{-1}\|f\|_{\rm Pet}^2,
- \qquad C_0={\zeta(2)\zeta(3)\over\zeta(6)}.
+ \qquad C_0=\frac{\zeta(2)\zeta(3)}{\zeta(6)}.
  \tag{PH12}
 ```
 

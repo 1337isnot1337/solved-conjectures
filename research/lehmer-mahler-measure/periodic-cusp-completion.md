@@ -252,7 +252,7 @@ and $`w`$ is orthogonal to every other root component. In the usual
 coordinates on $`\sum x_i=0`$, its projection onto $`E`$ is
 
 ```math
-w_E=\omega_a=e_a-\frac1k{\bf1},\qquad
+w_E=\omega_a=e_a-\frac1k\mathbf{1},\qquad
 Q_E=\{x\in\mathbb Z^k:\textstyle\sum_i x_i=0\},\qquad
 P_E=\{x:\textstyle\sum_i x_i=0,\ x_i-x_j\in\mathbb Z\}.
 ```
@@ -321,7 +321,7 @@ The vector $`u`$ lies in the weight lattice of $`A_{m-1}`$, and direct
 calculation gives
 
 ```math
-(I-R)u=e_0-\frac1m{\bf1},\qquad
+(I-R)u=e_0-\frac1m\mathbf{1},\qquad
 h=\|u\|^2=\frac{m^2-1}{4m},\qquad
 \delta=\frac{m-1}{2m},\qquad
 u-R^2u=e_0-e_1.
@@ -433,7 +433,7 @@ It remains to check positivity of this unique fixed-mass solution.
 Use the unnormalized cyclic convolution
 $`(g*b)_j=\sum_{a=0}^{N-1}g_{j-a}b_a`$.
 Put $`g_j=j(N-j)/(2N)`$. Direct calculation, including $`N=2`$, gives
-$`Lg=N^{-1}{\bf1}-e_0`$. Thus the mean-zero solution of $`Lc=b`$ is
+$`Lg=N^{-1}\mathbf{1}-e_0`$. Thus the mean-zero solution of $`Lc=b`$ is
 $`-g*b`$, whose value at zero is $`\mu(b)`$. Its nonzero Fourier
 coefficients are
 
@@ -829,7 +829,7 @@ so $`b_j=0`$ for $`j\ne0`$. Consequently every completion has exactly
 one of the forms
 
 ```math
-c=p\quad\hbox{or}\quad c=p+\delta_0,
+c=p\quad\text{or}\quad c=p+\delta_0,
 \qquad \delta_0(j)=1_{j=0}.
 ```
 

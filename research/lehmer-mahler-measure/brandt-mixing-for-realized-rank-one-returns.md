@@ -17,7 +17,7 @@ Give $`Y_R`$ the probability weights $`1/(M_Ru_x)`$. Every proper-genus lattice 
 
 The finite group $`P_R=N_{B^\times(F)}(R)/F^\times`$ acts on $`Y_R`$ by conjugation. Its orbits are the proper-isometry classes with this right-order type. Indeed a rational proper isometry has the form $`z\mapsto azb^{-1}`$ with equal reduced norms. Between lattices of right order $`R`$, $`b`$ normalizes $`R`$ and $`ab^{-1}`$ has norm one. The map from the proper stabilizer of $`I_x`$ onto the stabilizer of $`[x]`$ in $`P_R`$ is surjective by this description and has kernel of order $`u_x`$. Thus the sum of reciprocal stabilizers in this type is $`1/|P_R|`$ times the corresponding unnormalized $`Y_R`$-mass, also after restriction to any isometry-invariant event. The full proper-genus probability is a mixture of these $`Y_R`$ probabilities. [Proper isometries and right orders US4–US5](unit-representing-packet-mass.md#2-quaternion-types-and-unit-scaled-order-lattices).
 
-All the $`M_R`$ are equal: each is the Haar volume of the compact quotient $`G(F)\backslash G(\mathbb A_f)`$ divided by that of $`K`$. The groups $`K`$ are locally conjugate by elements of $`B_v^\times`$, and conjugation preserves Haar measure since its adjoint determinant on the trace-zero subspace is one. Write $`M`$ for the common mass and $`a_R=|R^1|`$. A norm-one vector in $`I_x`$ generates it locally as a right ideal and belongs to $`G(F)`$. Hence the function counting such vectors is $`a_R{\bf1}_{[1]}`$ and its mean on $`Y_R`$ is $`1/M`$, since $`u_1=a_R`$. The same is true on the full mixture. At $`\nu=1`$ the exact genus mean IS9 therefore gives
+All the $`M_R`$ are equal: each is the Haar volume of the compact quotient $`G(F)\backslash G(\mathbb A_f)`$ divided by that of $`K`$. The groups $`K`$ are locally conjugate by elements of $`B_v^\times`$, and conjugation preserves Haar measure since its adjoint determinant on the trace-zero subspace is one. Write $`M`$ for the common mass and $`a_R=|R^1|`$. A norm-one vector in $`I_x`$ generates it locally as a right ideal and belongs to $`G(F)`$. Hence the function counting such vectors is $`a_R\mathbf{1}_{[1]}`$ and its mean on $`Y_R`$ is $`1/M`$, since $`u_1=a_R`$. The same is true on the full mixture. At $`\nu=1`$ the exact genus mean IS9 therefore gives
 ```math
                         M=\frac{D^{3/2}\zeta_F(2)}{(4\pi^2)^d}.       \tag{BM2}
 ```
@@ -31,9 +31,9 @@ For $`\nu\in O_F`$ totally positive choose $`b\in B^\times(F)`$ of norm $`\nu`$ 
 ```
 Changing $`x`$ on the right by $`K`$ permutes the summands; rational conjugation by $`b`$ preserves $`G(F)`$. At a finite place of residue size $`q`$ and valuation $`e=v(\nu)`$ the cosets are the index-$`q^e`$ sublattices of $`O_v^2`$ via matrix image. A lattice of that index has a basis of determinant exactly $`\nu`$ and any two such bases differ by $`\mathrm{SL}_2(O_v)`$. Triangular normal form counts $`1+q+\cdots+q^e`$ sublattices. Thus $`T_\nu`$ has degree $`\sigma_1((\nu))`$.
 
-Let $`X_\nu(x)`$ count vectors of exact norm $`\nu`$ in $`I_x`$. A coset counted by $`T_\nu{\bf1}_{[1]}`$ satisfies $`xy=b\gamma k`$ for $`\gamma\in G(F)`$ and $`k\in K`$. Its rational vectors $`b\gamma`$ form one right $`R^1`$-orbit, and all vectors counted by $`X_\nu`$ occur. Hence
+Let $`X_\nu(x)`$ count vectors of exact norm $`\nu`$ in $`I_x`$. A coset counted by $`T_\nu\mathbf{1}_{[1]}`$ satisfies $`xy=b\gamma k`$ for $`\gamma\in G(F)`$ and $`k\in K`$. Its rational vectors $`b\gamma`$ form one right $`R^1`$-orbit, and all vectors counted by $`X_\nu`$ occur. Hence
 ```math
- X_\nu=a_RT_\nu{\bf1}_{[1]},\qquad
+ X_\nu=a_RT_\nu\mathbf{1}_{[1]},\qquad
                  \mathbb E_R X_\nu=\frac{\sigma_1((\nu))}{M}.         \tag{BM3}
 ```
 For the mean, $`T_\nu`$ is convolution by the indicator of $`b^{-1}\mathcal D_\nu`$ in $`G(\mathbb A_f)`$ (normalize $`\mathop{\mathrm{vol}}(K)=1`$) followed by pullback under $`x\mapsto b^{-1}xb`$. Both right translations and this rational conjugation preserve quotient measure. Consequently $`T_\nu`$ multiplies the mean by its degree.
