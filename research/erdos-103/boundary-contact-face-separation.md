@@ -4,7 +4,7 @@ Partial result for [Erdős #103](https://www.erdosproblems.com/103), [issue #123
 
 Use the earlier hypotheses: a noncollinear finite-multiplicity exact optimizer, diameter \(D>1\), with no diameter itself a hull side. Call a diameter-line cell exterior if its closure meets a hull side in a nontrivial segment, and let \(E\) be the union of the closures of all exterior cells. If \(s,t\) are different nonunit hull sides, their incident contact faces are different. More precisely, the intersection of those two (closed) contact faces, restricted to \(E\), lies on **every** diameter separating \(s\) from \(t\). There is at least one such diameter.
 
-In particular their shared edge, if any, can meet the interiors of exterior diameter-line cells only if some separating diameter line runs along that edge, and in fact a shared-edge interior point cannot belong to the interior of an exterior line cell. If at least two diameters separate \(s,t\), the faces meet \(E\) in common at most at a single point. If all diameter lines pass through an interior point, all line cells are exterior, and any shared edge of two such contact faces must lie along a unique separating diameter.
+In particular their shared edge, if any, cannot meet the interior of an exterior diameter-line cell. If at least two diameters separate \(s,t\), the faces meet \(E\) in common at most at a single point. If all diameter lines pass through an interior point, all line cells are exterior, and any shared edge of two such contact faces must lie along a unique separating diameter.
 
 ## Every two hull sides are separated
 
