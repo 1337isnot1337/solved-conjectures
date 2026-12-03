@@ -146,8 +146,8 @@ Every nonzero assignment on $`H_4`$ is obtained from $`\nu`$ by reversing
 an edge set $`F`$. It is a flow exactly when
 
 ```math
-\deg_F(v)=2\quad\hbox{at each quartic},\qquad
-\deg_F(v)\in\{0,3\}\quad\hbox{at each cubic}.
+\deg_F(v)=2\quad\text{at each quartic},\qquad
+\deg_F(v)\in\{0,3\}\quad\text{at each cubic}.
 ```
 
 A quartic source or sink conserves precisely after two reversals; a
@@ -171,7 +171,7 @@ quartic--quartic edge contributes a separate variable. Every quartic
 sees four variables of different colours satisfying
 
 ```math
-x_0+x_1+x_2+x_3=2\quad\hbox{over the integers}.
+x_0+x_1+x_2+x_3=2\quad\text{over the integers}.
 ```
 
 The forbidden state pins the variables carrying $`r,g,h`$, of colours

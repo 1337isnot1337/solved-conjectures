@@ -418,7 +418,7 @@ disjoint. Their six-port gluing is 4-edge-connected: a cut meeting
 both copies partially has at least three internal crossing edges
 in each; a cut meeting only one partially has the size of a cut
 in its original cap, at least five; and a cut separating the intact
-copies has size six. The gluing has no flow and has $`2|S|$
+copies has size six. The gluing has no flow and has $`2|S|`$
 vertices. If the uniform state is present, it survives every port
 permutation, so this two-copy argument does not apply.
 
@@ -711,8 +711,8 @@ under vertex minimality among all 4-edge-connected counterexamples.
 This uses the construction in Kochol's
 [2000 author preprint, Theorem 12.5, printed page 19](https://www.mat.savba.sk/preprints/2000/00-18.PS),
 published as Theorem 9.1 in
-[Superposition and constructions of graphs without nowhere-zero
-$`k`$-flows](https://doi.org/10.1006/eujc.2001.0563).
+*Superposition and constructions of graphs without nowhere-zero
+$`k`$-flows*. [Journal article](https://doi.org/10.1006/eujc.2001.0563).
 The following specialization proves the needed connectivity and
 exact vertex count directly; it does not require the residual
 graph to be a minimum counterexample in a marked class.
