@@ -14,7 +14,9 @@ normalized complex points lie in a CM field K (or, more generally,
 all embeddings of their squared-distance field give Euclidean
 realizations). If an overfull component of the unit graph has
 root-of-unity ratios for all pairs of incident unit rays, then
-in any counterexample its squared diameter is not 2, 3, or (5 +/- sqrt(5))/2.
+in any counterexample no two incident unit edges in that component can join tips
+at distance D. In particular its squared diameter is not
+2, 3, 4, or (5 +/- sqrt(5))/2.
 This is new relative to e39eb1a, which assumed conductor coprime
 to 30 and does not treat the small root orders below. No assumption
 on the common conductor is needed here. Not a full resolution.
@@ -157,6 +159,31 @@ Thus the middle tip is a leaf. In an overfull component,
 prune leaves and isolated vertices to get an overfull 2-core.
 Its branching triple would again force a leaf in that 2-core,
 a contradiction.
+
+7. The case D=2 is geometric and does not need the field
+or root hypotheses. At a branching vertex, an antipodal
+pair of rays precludes any third (at least one angle to the
+third would be strictly between 60° and 180°). So all pairwise
+angles are <=60° and the rays lie in one 60° arc. Pick an
+interior ray u. For a continuation r=u-v at its tip, v is
+either antipodal to u or separated from it by <=60°, by the
+distance rule for r to 0. In the first case the squared
+distance from 2u to any other tip w is 5-4(u dot w), strictly
+between 1 and 4. In the second case choose a tip w on the
+same angular side of u as v; the nonzero chords v-u and w-u
+have an acute angle. The square 1+2(v-u) dot (w-u) is greater
+than 1 and at most 3 because both chords have length <=1.
+Either case is forbidden. Thus a branch forces a leaf, and
+the same 2-core argument excludes any unit-graph surplus.
+
+To conclude the diameter-tip obstruction, if local tips are
+at diameter and the ray ratio has order m>=6, some embedding
+gives their chord length 2 sin(pi/m)<=1. But the diameter is
+strictly greater than the label 1 under every embedding, a
+contradiction. The remaining m=2,3,4,5 were all excluded above.
+The next obstruction therefore must come from three or more
+steps through the component, or from pairs not supported
+by such a two-step path.
 
 Scope barrier. Root ratios are needed for the primitive residue
 and cyclotomic arguments; all other diameter values are outside
