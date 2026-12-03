@@ -37,7 +37,7 @@ We also use $`\vartheta(x)\le x\log4`$. For an elementary induction, the product
 
 There are at most $`0.0330k/\log z<0.0331k/h`$ omitted primes, and each has $`u_p\le1/31+1/z<0.03227`$. The retained primes contribute at most
 ```math
- k\sum_{m>\lfloor y\rfloor} m^{-2}\le k/\lfloor y\rfloor<193<0.000735k/h .
+ k\sum_{m>\lfloor y\rfloor} m^{-2}\le k/\lfloor y\rfloor\lt 193\lt 0.000735k/h .
 ```
 The penultimate comparison uses $`y=k/192`$ and the final one uses monotonicity of $`k/\log k`$. Hence $`M=0.00182k/h`$ bounds the total and $`M>478`$. All local densities are at most $`1/2`$, since a retained prime has $`u_p\le k/y^2`$.
 
@@ -49,11 +49,11 @@ The companion [integer verifier](bridge.py) applies the same sieve on 740 consec
 
 For an integer $`v\ge1`$ let $`\ell(v)`$ be its bit length. We can take $`T=2^H`$, where
 ```math
- H=\sum_{z<p\le a}(\ell(p)-1)-\sum_{p\le y}\ell(p-1).
+ H=\sum_{z\lt p\le a}(\ell(p)-1)-\sum_{p\le y}\ell(p-1).
 ```
 Indeed $`2^H\le D/C`$. Write $`Q=2^{48}`$, $`I_p=\lceil Q/p\rceil`$, and $`J_p=\lceil Q/p^2\rceil`$. A simultaneous integer upper bound for $`\sum u_p`$ across the block is
 ```math
- M=\max\left(1,\left\lceil\frac{b\sum_{y<p\le z\ {\rm or}\ a<p\le b}J_p+\sum_{z<p\le a}((b+1)I_p-Q)}{Q}\right\rceil\right).
+ M=\max\left(1,\left\lceil\frac{b\sum_{y\lt p\le z\ {\rm or}\ a\lt p\le b}J_p+\sum_{z\lt p\le a}((b+1)I_p-Q)}{Q}\right\rceil\right).
 ```
 The two sums respectively bound the retained and omitted densities. Including primes above an individual $`k`$ in the first sum only increases it.
 
