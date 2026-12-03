@@ -1,5 +1,7 @@
 # Tutte’s 5-flow conjecture
 
+Every shore of a cyclic six-edge cut in a smallest counterexample still contains an odd cycle after deleting any one vertex. Opening one exceptional edge gives two bipartite matching problems. In the harder port distribution, six explicit alternating-path transfers force a smaller four-vertex tree replacement. [One-deletion theorem and exact verifier](ONE-DELETION-CANNOT-BIPARTIZE-A-CYCLIC-SIX-SHORE.md).
+
 Every cyclic six-edge cut of a smallest counterexample has an odd cycle on **each** shore. A bipartite shore can instead be tested using one two-tripod closure or three four-vertex tree closures, according to how its six ports are split between its color classes. The argument puts no bound on the oddness of the opposite shore. [Bipartite shores at cyclic width six](BOTH-SHORES-OF-A-MINIMUM-CYCLIC-SIX-CUT-CONTAIN-ODD-CYCLES.md).
 
 One smallest counterexample can be ordered so that every pair in a matching across any prefix cut is exchangeable. Every bridgeless inward pairing of an even subset of that cut also has a five-flow. If a prefix has width k, at least a third of its edges belong to one such matching. A uniform bound on the matching size would give an explicit finite bound on counterexample order. [Simultaneous layout reduction and finite-state bound](EDGE-EXCHANGES-THROUGHOUT-A-VERTEX-LAYOUT.md).
