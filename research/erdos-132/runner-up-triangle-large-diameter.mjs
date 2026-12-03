@@ -108,7 +108,7 @@ well. The total is at most 1+m=n-3. This completes the proof.
 
 EXTENSION TO DIAMETERS ABOVE THE GOLDEN RATIO.
 For phi=(1+sqrt(5))/2<D<sqrt(3), a counterexample with a unit
-triangle must have one to four single-D exterior sites on a single
+triangle must have one or two single-D exterior sites on a single
 radius-D circle arc. It cannot have a double-D exterior site. This is absolute
 (no bound on the number of lens sites).
 
@@ -190,28 +190,87 @@ by <=36° and never by 180°. Interior points of A's arc
 are thus strictly below 1 from S. No lens nonpin can
 link by unit both to A and to S.
 
-For k>=2, count at most one edge for each lens nonpin
-with an incident unit link. Any extra edge must come from
-a nonpin linking to both extreme S-sites (at most one
-nonpin, by C4-freeness), or from a nonpin linking to a
-triangle pin and one or both S extremes. Charge the latter
-type to either extreme or to both for an upper bound.
-For each S extreme there are at most two combined charges
-from these double sites and its direct unit links to the
-triangle. If the extreme has no direct link, the double
-sites use B or C, and two double sites with the same pin
-give a four-cycle, so at most two. If it has a direct
-unit link, it has only one by C4-freeness, and any double
-site with a different pin gives a four-cycle via the
-triangle edge. A repeated double site at the same pin
-is again forbidden. Thus at most one charge plus one
-direct link. Total unit count is at most 3+m+1+4 for
-m lens nonpins, whereas n=3+m+k. Hence k>=5 suffices,
-so in this case k<=4 in a counterexample.
+8. Improved count, including exact bicyclic core. Place A
+at (0,h), B=(-1/2,0), C=(1/2,0) and write each exterior site
+as S(theta)=(D sin(theta),h-D cos(theta)), -6°<theta<6°.
+For any lens point other than A, y<=h+1-D cos(6°)<0.27,
+since it is within 1 of the exterior sites. A lens point Q
+on B's inward unit arc from C to A therefore has
+x=sqrt(1-y^2)-1/2>0.46, y>=0, so the direction Q-A has
+rightward angular deviation >6° from the downward bisector.
+Consequently |Q-S(theta)| is strictly decreasing in theta
+throughout the exterior arc. The same is true for C. Thus
+a double site on B's arc (unit to B and an exterior site),
+or a direct unit link to C, can only meet the leftmost
+exterior point. Reflecting, double sites on C's arc and
+direct unit links to B can only meet the rightmost exterior.
 
-Boundary. For phi<D<sqrt(3), at most four sites on a single-D
-arc remain; for D<=phi multiple sectors are not excluded.
-Triangle-free and unrestricted configurations remain open.
+For a fixed exterior site, there is at most one double
+site on B's arc: rays from B along its inward arc have
+angles in [0°,60°] from the horizontal, while the ray from
+B to S is strictly in the fourth quadrant (|S_x|<0.19).
+The angle gap is in (0°,150°), so the distance increases
+strictly along the B arc. Reflect for C's arc. Moreover
+a direct unit link from the leftmost exterior to C
+precludes a double on B's arc: the four vertices given
+by the exterior, C, B, and the double site would form
+a unit four-cycle. The analogous obstruction holds on
+the other side. Thus there are at most two side charges
+in total: on the right, either one B-arc double or one
+direct exterior link to C; on the left, either one C-arc
+double or one direct exterior link to B. This holds even
+when there is only one exterior point and both extreme
+roles refer to the same site.
+
+If k>=2, only the two extremes can be unit-linked to any
+lens site by part 7. They can have at most one common
+unit neighbor by C4-freeness. In fact a common unit lens
+neighbor is unpinned: write their angles as theta0+-delta,
+with delta<6°, theta0 in (-6°,6°). The neighbor is on
+their bisector line, at radial distance from A
+    rho=D*cos(delta)-sqrt(1-D^2*sin(delta)^2).
+The plus root is >1 and does not fit in L. The projected
+bisector coordinate is positive (the minus root is
+positive since D>1), so the displayed direction is
+indeed down from A. We have D-1<=rho<0.76, using
+D<sqrt(3) and sin(6°)<0.11. Hence |x|<0.084 and
+0.10<y=h-rho*cos(theta0)<0.27. Its distances to B and C
+are <sqrt(0.584^2+0.27^2)<1, and its distance to A is
+rho<1. Thus it accounts for at most one extra unit edge
+beyond the base budget of one edge per lens nonpin.
+
+Let m be the number of lens nonpins. The unit count is
+at most 3+m+2+(1 if k>=2, else 0), from the triangle,
+the one-per-site charge, the two side charges, and the
+possible common unit neighbor of the extremes. Since
+n=3+m+k, every k>=3 gives a rare unit length. For k=1
+or k=2, excess is at most one. To exceed n all bounds
+must be attained: every lens nonpin has a unit link,
+both side charges occur, and for k=2 the unpinned common
+unit neighbor exists. All other lens sites are degree-one
+leaves. There are no interior points off the boundary of
+the common unit lens except for the excluded apex A:
+any such linked nonpin lies on a circle of a triangle or
+exterior point, and is in all their unit disks. The two
+exterior points (if present) are mutually below unit.
+
+In this regime the entire unit graph is connected and
+has n+1 edges. Its 2-core is the triangle plus one unit
+path with both endpoints in {B,C} and new internal sites.
+If the endpoints are the same, this is a cycle joined
+to the triangle at that endpoint. The path traverses
+the one exterior point (k=1) or the two exterior points
+and their common neighbor (k=2), and may traverse an
+additional lens double site for either side charge.
+This uses at most eight core sites. The characterization
+leaves arbitrary single-link boundary leaves; it does not
+yet supply the required rare subunit length for all of them.
+
+Boundary. For phi<D<sqrt(3), the only surviving triangle
+cases are these bicyclic graphs with one or two exterior
+points and lens boundary leaves. For D<=phi multiple
+exterior sectors are not excluded. Triangle-free and
+unrestricted configurations remain open.
 */
 import assert from "node:assert/strict";
 const k=1000n, sq=x=>x*x;
@@ -241,4 +300,18 @@ assert(sq(958n)+sq(290n)>sq(k));
 assert(sq(580n)+sq(810n)<sq(k));
 assert(sq(580n)+sq(815n)>sq(k));
 assert(310n+580n>867n);
-console.log({budgets,exactScalarBounds:10,mixedBudgets});
+assert(sq(460n+500n)+sq(270n)<sq(1000n));
+assert(1618n*990n>1597n*1000n); // height cap with h<0.867
+assert(sq(584n)+sq(270n)<sq(1000n));
+assert(sq(981n)+3n*sq(110n)<sq(1000n));
+assert(sq(1733n)>3n*sq(1000n));
+assert(1733n-981n<760n);
+let coreBudgets=0;
+for(let k=1;k<=5;k++)for(let m=0;m<=100;m++)for(let linked=0;linked<=m;linked++)
+for(let side=0;side<=2;side++)for(let common=0;common<=Number(k>=2);common++){
+  const n=3+m+k, bound=3+linked+side+common;
+  if(k>=3)assert(bound<=n);
+  if(bound>n)assert(k<=2&&linked===m&&side===2&&common===k-1&&bound===n+1);
+  coreBudgets++;
+}
+console.log({budgets,exactScalarBounds:16,mixedBudgets,coreBudgets});
