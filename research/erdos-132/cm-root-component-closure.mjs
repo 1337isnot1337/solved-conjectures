@@ -26,6 +26,22 @@ with embeddings); Kronecker then makes it a root of unity.
 Only the normalized unit differences need be integral, not the
 coordinates or other differences.
 
+The same theorem holds assuming only that the normalized
+squared distances generate a totally real number field F,
+in place of the existence of K. To see this in a hypothetical
+counterexample, take two nonparallel incident unit edges in C
+(a branch has at least three rays, so such a pair exists).
+Translate and rotate so their common site is 0 and their
+vectors are 1 and z, with z a nonreal root of unity. Squared
+distances to 0, 1 and z give the two inner products against
+1 and z by polarization. Their Gram matrix has entries in F
+and is invertible, so every coordinate in the basis (1,z)
+lies in F. Thus the points are in F(z). Since 2 Re(z) is in
+F and all its conjugates are strictly between -2 and 2,
+F(z) is a totally imaginary quadratic extension of the
+totally real field F, i.e. a CM field. This justifies applying
+the CM reduction even without assuming it at input.
+
 Suppose there is a counterexample. Unit multiplicity is >n by
 definition. Take an overfull component C with the indicated
 root ratios. Its 2-core must be the exact six-point,
