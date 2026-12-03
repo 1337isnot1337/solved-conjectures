@@ -2,50 +2,50 @@
 
 Partial result for [Erdős #103](https://www.erdosproblems.com/103), [issue #1234](https://github.com/1337isnot1337/solved-conjectures/issues/1234). Erdős dot 1.
 
-**Theorem.** At a strict diameter jump, a unit-sided bounded face in the hull-augmented contact graph of a finite-multiplicity optimizer with exactly three imbalanced orientation classes has residual squares \((1,3,3)\). There is no limit on how many additional *balanced* classes it may have. Such extra classes cannot simply be deleted when testing saturation: a locally saturated heptagon with three imbalanced classes and a fourth balanced class exists.
+**Theorem.** At a strict diameter jump, a unit-sided bounded face in the hull-augmented contact graph of a finite-multiplicity optimizer with exactly three imbalanced orientation classes has residual squares $`(1,3,3)`$. There is no limit on how many additional *balanced* classes it may have. Such extra classes cannot simply be deleted when testing saturation: a locally saturated heptagon with three imbalanced classes and a fourth balanced class exists.
 
-Thus if every imbalanced face is unit-sided and has exactly three imbalanced classes, the full orientation graph has only the one \((1,3,3)\) rotation generator, even without a face-size bound or a restriction on balanced classes. The resulting component bound is linear in graph radius, \(4r+1\), in place of the generic quartic bound. This still allows long chains, or exceptions with nonunit sides or higher arity.
+Thus if every imbalanced face is unit-sided and has exactly three imbalanced classes, the full orientation graph has only the one $`(1,3,3)`$ rotation generator, even without a face-size bound or a restriction on balanced classes. The resulting component bound is linear in graph radius, $`4r+1`$, in place of the generic quartic bound. This still allows long chains, or exceptions with nonunit sides or higher arity.
 
 ## Minkowski decomposition
 
-Use [the ternary classification](saturated-ternary-face-classification.md) and its definitions of normalized root lists. Put the sides from the three imbalanced classes in angular order to form a convex core \(P\). Its edges sum to zero, and the exact checks below verify strict convexity in every core used in the proof. Each additional balanced class is a zero-sum subset of a rotated unit Eisenstein hexagon. The possibilities (apart from empty) are an opposite pair, an alternating triple, two opposite pairs, or all three opposite pairs. To see this, use complementation in the six roots to reduce to subsets of size at most three; a zero-sum triple of unit vectors must make pairwise angles of \(120^\circ\).
+Use [the ternary classification](saturated-ternary-face-classification.md) and its definitions of normalized root lists. Put the sides from the three imbalanced classes in angular order to form a convex core $`P`$. Its edges sum to zero, and the exact checks below verify strict convexity in every core used in the proof. Each additional balanced class is a zero-sum subset of a rotated unit Eisenstein hexagon. The possibilities (apart from empty) are an opposite pair, an alternating triple, two opposite pairs, or all three opposite pairs. To see this, use complementation in the six roots to reduce to subsets of size at most three; a zero-sum triple of unit vectors must make pairwise angles of $`120^\circ`$.
 
-Consequently the original face is, up to translation, \(P+Q\), where \(Q\) is a Minkowski sum of unit segments and unit equilateral triangles. Indeed, when convex polygons are added, their edge sequences merge in angular order; this follows by sweeping the outward support direction, since the supporting vertex of a Minkowski sum is the sum of the respective supporting vertices. A segment contributes the opposite pair of edges. Distinct orientation classes here have disjoint edge directions. In particular any disk in \(P\) survives in a translate in \(P+Q\).
+Consequently the original face is, up to translation, $`P+Q`$, where $`Q`$ is a Minkowski sum of unit segments and unit equilateral triangles. Indeed, when convex polygons are added, their edge sequences merge in angular order; this follows by sweeping the outward support direction, since the supporting vertex of a Minkowski sum is the sum of the respective supporting vertices. A segment contributes the opposite pair of edges. Distinct orientation classes here have disjoint edge directions. In particular any disk in $`P`$ survives in a translate in $`P+Q`$.
 
 A disk of radius one in the face would admit an insertion at its center. More generally an interior point at distance at least one from all the face vertices suffices, by the [unit-boundary crossing lemma](saturated-ternary-face-classification.md).
 
 ## Compact cores and narrow additions
 
-For residual square tuples \((1,4,4),(3,3,4),(3,4,4)\), there are 12 cores in the previous enumeration. Ten contain a disk of radius one, as checked below. The two remaining cores are the minimum seven-sided cases of the first two types. Each contains a disk of radius \(0.94\). Thus \(Q\) cannot contain any triangle summand: a unit equilateral triangle has inradius \(1/(2\sqrt3)>0.06\), and inscribed disk radii add under Minkowski addition.
+For residual square tuples $`(1,4,4),(3,3,4),(3,4,4)`$, there are 12 cores in the previous enumeration. Ten contain a disk of radius one, as checked below. The two remaining cores are the minimum seven-sided cases of the first two types. Each contains a disk of radius $`0.94`$. Thus $`Q`$ cannot contain any triangle summand: a unit equilateral triangle has inradius $`1/(2\sqrt3)>0.06`$, and inscribed disk radii add under Minkowski addition.
 
-So \(Q\) is a sum of unit segments. Translate so that they have the form \([0,u_j]\). By central symmetry the largest disk around the center of \(Q\) has radius
-\[
+So $`Q`$ is a sum of unit segments. Translate so that they have the form $`[0,u_j]`$. By central symmetry the largest disk around the center of $`Q`$ has radius
+```math
 \frac12\min_{|n|=1}\sum_j |n\cdot u_j|.
-\]
-If this radius is at least \(0.06\), the two disks add to a radius-one disk. Otherwise pick a unit vector \(n_*\) witnessing a sum less than \(0.12\). Choose the signs of the \(u_j\), changing \(Q\) only by translation, so their components on one fixed unit \(e\perp n_*\) are positive. Each such component exceeds \(\sqrt{1-0.12^2}>0.99\). It follows that every nonzero sum of any subset of these segments' endpoint vectors has norm at least \(0.99\), no matter how many were added. This also covers the degenerate case of parallel segments; if \(Q\) is a point there are simply no nonzero sums.
+```
+If this radius is at least $`0.06`$, the two disks add to a radius-one disk. Otherwise pick a unit vector $`n_*`$ witnessing a sum less than $`0.12`$. Choose the signs of the $`u_j`$, changing $`Q`$ only by translation, so their components on one fixed unit $`e\perp n_*`$ are positive. Each such component exceeds $`\sqrt{1-0.12^2}>0.99`$. It follows that every nonzero sum of any subset of these segments' endpoint vectors has norm at least $`0.99`$, no matter how many were added. This also covers the degenerate case of parallel segments; if $`Q`$ is a point there are simply no nonzero sums.
 
 ## A witness that survives all such additions
 
-In the coordinates of the normalized core list, take \(X=(0.50,0.90)\) for the \((1,4,4)\) seven-gon and \(X=(0.50,1.22)\) for the \((3,3,4)\) seven-gon. The certificate proves that \(X\) is interior and, for every core vertex \(v\),
-\[
+In the coordinates of the normalized core list, take $`X=(0.50,0.90)`$ for the $`(1,4,4)`$ seven-gon and $`X=(0.50,1.22)`$ for the $`(3,3,4)`$ seven-gon. The certificate proves that $`X`$ is interior and, for every core vertex $`v`$,
+```math
 R^2>1,\qquad K<0.99,\qquad R^2+0.99^2-1.98K>1.
-\]
-Here \(R=|v-X|\) and \(K\) is the larger of the absolute projections of \(v-X\) onto the two incident unit-edge directions. This is also an upper bound for its absolute tangential projection at any outward support normal of \(v\): its normal projection is positive throughout the vertex's normal cone since \(X\) is interior, so the largest absolute sine of the angle to the normal occurs at an endpoint of that cone.
+```
+Here $`R=|v-X|`$ and $`K`$ is the larger of the absolute projections of $`v-X`$ onto the two incident unit-edge directions. This is also an upper bound for its absolute tangential projection at any outward support normal of $`v`$: its normal projection is positive throughout the vertex's normal cone since $`X`$ is interior, so the largest absolute sine of the angle to the normal occurs at an endpoint of that cone.
 
-As \(0\in Q\), \(X\) lies inside \(P+Q\). At any vertex of \(P+Q\), choose a common outward supporting unit normal \(n\), giving a decomposition \(v+w\), where \(w\) is a sum of selected segment endpoint vectors and \(n\cdot w=h_Q(n)\ge0\). If \(w=0\), \(|v-X|>1\). Otherwise with \(m=|w|\ge0.99\), the positive normal projection of \(v-X\) and its tangential bound give \((v-X)\cdot w\ge-Km\). Hence
-\[
+As $`0\in Q`$, $`X`$ lies inside $`P+Q`$. At any vertex of $`P+Q`$, choose a common outward supporting unit normal $`n`$, giving a decomposition $`v+w`$, where $`w`$ is a sum of selected segment endpoint vectors and $`n\cdot w=h_Q(n)\ge0`$. If $`w=0`$, $`|v-X|>1`$. Otherwise with $`m=|w|\ge0.99`$, the positive normal projection of $`v-X`$ and its tangential bound give $`(v-X)\cdot w\ge-Km`$. Hence
+```math
 |(v+w)-X|^2\ \ge\ R^2+m^2-2Km
 \ \ge\ R^2+0.99^2-1.98K>1.
-\]
-The middle inequality uses \(m\ge0.99>K\). This supplies an insertion witness for every possible \(Q\), ruling out both remaining cores. Only \((1,3,3)\) is left.
+```
+The middle inequality uses $`m\ge0.99>K`$. This supplies an insertion witness for every possible $`Q`$, ruling out both remaining cores. Only $`(1,3,3)`$ is left.
 
 ## Balanced edges can survive
 
-Start from the locally saturated \((1,3,3)\) pentagon with its singleton edge horizontal, and add the vertical unit segment. This introduces a fourth orientation class, distinct from the original three, with zero residual. The result is a strictly convex heptagon; the certificate checks that its nonconsecutive vertices are more than one apart and exhibits a triangulation with every circumradius less than one. Therefore it has no insertion point. This is a local example, not an assertion that it occurs at an optimal packing.
+Start from the locally saturated $`(1,3,3)`$ pentagon with its singleton edge horizontal, and add the vertical unit segment. This introduces a fourth orientation class, distinct from the original three, with zero residual. The result is a strictly convex heptagon; the certificate checks that its nonconsecutive vertices are more than one apart and exhibits a triangulation with every circumradius less than one. Therefore it has no insertion point. This is a local example, not an assertion that it occurs at an optimal packing.
 
 ## Reproducible interval checks
 
-Run as JavaScript with BigInt support. The scaled interval arithmetic and angular sorting are as in the previous note. For an edge with unit vector \(e\), the signed distance from \(X\) to its support line is \(\det(e,X-v)\). The certificate checks this quantity to verify each radius bound. It also checks the surviving heptagon's triangulation by squaring the usual circumradius formula, with no reliance on approximate borderline comparisons.
+Run as JavaScript with BigInt support. The scaled interval arithmetic and angular sorting are as in the previous note. For an edge with unit vector $`e`$, the signed distance from $`X`$ to its support line is $`\det(e,X-v)`$. The certificate checks this quantity to verify each radius bound. It also checks the surviving heptagon's triangulation by squaring the usual circumradius formula, with no reliance on approximate borderline comparisons.
 
 ```javascript
 const Q=10n**24n,C=n=>[BigInt(n)*Q,BigInt(n)*Q];
