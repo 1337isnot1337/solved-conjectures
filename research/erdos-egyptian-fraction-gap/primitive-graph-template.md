@@ -17,6 +17,10 @@ The chosen valuations give v_p(a_i)<v_p(A) for every p|A, making every form a no
 
 For the size bound, write Q0 for the small-prime modulus. Then A≤Q0·prod_selected d², giving the claim for A and therefore max a_i≤A+H0. For each i, the large-prime part of c_i divides the product of the differences incident to i in the **complete** graph. Indeed let r=v_p(c_i)>0. We know a_i≡0 mod p^r and r≤E. If i differs from j0, then p^r divides h_i−h_j0; if i=j0 use the other endpoint of the maximizing edge. This argument uses at most one witness difference for each p, so the entire c_i divides Q0·prod_{j≠i}|h_i−h_j|. No claim about the analogous product only over selected edges is needed.
 
+### Optional distinct slopes
+
+The basic construction allows repeated slopes, though offset roots stay distinct away from the exceptional primes. To force the slopes distinct too, choose distinct primes r_i>max(H0,P), each in its own successive Bertrand interval, so log r_i=O(log(H0+P)+k). Add r_i² to the CRT modulus for A, and choose u≡−h_i+r_i mod r_i². Exactly c_i, among all the contents, now has r_i as a factor, and v_(r_i)(a_i)=1<2. This preserves simultaneous admissibility and adds only O(k(log(H0+P)+k)) to log A and O(log(H0+P)+k) to each log c_i. None of the displayed height orders change. The untagged construction is the one tested below.
+
 ## Arithmetic consequence and analytic gap
 
 If T_i(n),T_j(n) are prime on a selected edge, then the integers
