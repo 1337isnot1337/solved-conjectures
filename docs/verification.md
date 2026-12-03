@@ -575,6 +575,8 @@ The complete [scoped receipt](../results/nuttall-cumulants/verification/full/rec
 
 The 32-module scoped closure for `Conjectures.NemethSeberryShu` checks strict source compilation, the all-owned transitive axiom audit, and stock-kernel replay. Required endpoints include the prime-order limit, the negation of an eventual linear bound, the quadratic count, and the near-full per-row families. [Lean scope and command](../results/nemeth-seberry-shu/FORMALIZATION.md) · [Receipt](../results/nemeth-seberry-shu/verification/full/receipt.json).
 
+The middle-density endpoint is `Conjectures.NemethSeberryShuCoreInjection`. Its four audit requirements cover the numbered-core cardinality inequality, both permanent-to-determinant estimates and the unconditional per-row families. [Proof scope](../results/nemeth-seberry-shu/FORMALIZATION.md#middle-density-per-row-theorem).
+
 ## Burstein’s descent-top shape-Wilf conjecture
 
 The pinned strict source build, all-owned transitive axiom audit, and stock kernel replay passed for the exact one-module closure. The aggregate repository gate is separate. [Lean scope](../results/burstein-descent-top-shape-wilf/FORMALIZATION.md).

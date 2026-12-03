@@ -1,5 +1,9 @@
 # History
 
+## 3 December 2026 — The Németh–Seberry–Shu middle-density refinement in Lean
+
+Ricardo Pinho completed the Lean proof of the per-row refinement by Cinna Davis and GPT-6.2 Astra. The formalization constructs the numbered-core injection, derives the uniform permanent estimate and proves linear per-row counts for all sufficiently large prime orders. [Theorem and verification](results/nemeth-seberry-shu/FORMALIZATION.md#middle-density-per-row-theorem).
+
 ## 2 December 2026 — The exact Erdős–Selfridge least-common-multiple exceptions
 
 Ecklund, Erdős and Selfridge’s pointwise comparison holds at every index from seven onward, with 2, 3 and 6 the only exceptions for indices at least two. This sharpens Ethan Yang’s eventual theorem through effective estimates and exact finite certificates. [Proof and review](results/erdos-1095-uniform-lcm/)
