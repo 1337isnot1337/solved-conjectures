@@ -1,5 +1,9 @@
 # Full formalization campaign
 
+## Erdős’s one-third pinned-distance conjecture
+
+Lean proves that, for every sufficiently large planar set with no three collinear or no four cocircular, the average and the maximum number of distinct positive distances from a site both exceed one third of the set size by a fixed positive proportion. The same constants work under either hypothesis. [Proof correspondence](../results/erdos-general-position-pinned-distances/FORMALIZATION.md).
+
 ## Chen–Khare–Sahi’s Jack semiring conjecture
 
 The rank-five counterexample now uses the defining source and target Jack scalar products, including every source-semiring product. [Complete statement](../lean/Conjectures/ChenKhareSahiJackSourceTheorem.lean) · [Proof, attribution and verification](../research/chen-khare-sahi/jack-disproof/SOURCE_BRIDGE.md).

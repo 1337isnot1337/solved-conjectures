@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "checked_at": "2026-12-02T19:25:03.056328+00:00",
+  "scope": "Exact catalogue statement and independent mission statements in MissionMatch.lean. The imported project proof is covered by receipt.json.",
+  "source": "MissionMatch.lean",
+  "source_sha256": "7c950b722494fd3a18ef2ca0f140d316b579aa11cef2769708ed50f83920de74",
+  "lean_toolchain": "leanprover/lean4:v4.35.0",
+  "lake_manifest_sha256": "02e7d705d4ea86c9cfdc22f5eceb2b5bbe5a2c14806c1f3b0f6f1c251c6f2953",
+  "upstream_formal_conjectures_commit": "339eb89fa3ccad70e71e864ec31b33ec5810345e",
+  "commands": [
+    {
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "MissionMatch.olean",
+        "MissionMatch.lean"
+      ],
+      "exit_code": 0,
+      "output": "'PinnedDistanceMission.mission_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PinnedDistanceMission.primitive_mean_and_pin' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PinnedDistanceMission.FormalConjectures.erdos_654.parts.ii' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    {
+      "command": [
+        "leanchecker",
+        "-v",
+        "MissionMatch"
+      ],
+      "exit_code": 0,
+      "output": "replaying MissionMatch"
+    }
+  ],
+  "axioms_by_theorem": {
+    "PinnedDistanceMission.mission_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PinnedDistanceMission.primitive_mean_and_pin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PinnedDistanceMission.FormalConjectures.erdos_654.parts.ii": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}
