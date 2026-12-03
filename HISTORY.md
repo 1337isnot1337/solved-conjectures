@@ -1,5 +1,13 @@
 # History
 
+## 2 December 2026 — The arbitrary-collinearity case of Erdős’s one-third conjecture in Lean
+
+Lean proves the strict mean and single-pin bounds for sufficiently large sets with no four cocircular, allowing arbitrarily many collinear sites. The combined theorem gives one positive improvement and one size threshold under either geometric hypothesis. The written arbitrary-collinearity proof follows the formal argument through the incidence bound, rank localization and descent to smaller disks. [Theorem and proof correspondence](results/erdos-general-position-pinned-distances/FORMALIZATION.md) · [Written proof](results/erdos-general-position-pinned-distances/ARBITRARY-COLLINEARITIES.md)
+
+## 2 December 2026 — Erdős’s one-third pinned-distance conjecture in general position
+
+The first formalization proved the strict average and single-pin gaps with common absolute constants for every sufficiently large set with no three collinear. At this stage, Lean covered part of the separate argument for arbitrary collinearities. [Theorem and verification](results/erdos-general-position-pinned-distances/FORMALIZATION.md).
+
 ## 2026-11-27 UTC — Erdős one-third pinned distances with arbitrary collinearities
 
 The existing entry now includes the independent no-four-cocircular theorem alongside its no-three-collinear companion. Both have written proofs and finite checks. The rank and verification status on this branch are preserved. [Published proof](https://github.com/1337isnot1337/solved-conjectures/blob/f60dd0636c0a83fab066a925ebab1c1e888b77a2/results/erdos-general-position-pinned-distances/ARBITRARY-COLLINEARITIES.md) · [Publication PR #968](https://github.com/1337isnot1337/solved-conjectures/pull/968)
