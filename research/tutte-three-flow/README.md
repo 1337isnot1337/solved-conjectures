@@ -1,5 +1,7 @@
 # Tutte’s 3-flow conjecture
 
+On a nine-regular quotient with an orientation of outdegrees two and seven, at least $`2^{n/1800}`$ wire orientations survive even after each vertex excludes an arbitrary family of minority triples with pairwise intersections of size at most one. A matroid intersection criterion decides feasibility for each fixed bisection. A spanning cubic bipartite factor also suffices, and full bipartite nine-port caps can be contracted inside a minimum-counterexample argument. [Network theorem and proofs](MATROID-INTERSECTION-FOR-NINE-PORT-NETWORKS.md).
+
 **Current focus: tensor nonvanishing.** The [four-port contraction note](CONE-OBSTRUCTION.md) proves strict positivity when fragments admitting every balanced boundary state are joined along an arbitrary 4-regular quotient. It supplies explicit 5-regular fragment families and quantitative counts. The same construction shows that 4-edge connectivity alone gives no uniform positive angle between boundary tensors, so the general proof must retain more than a fixed closed-cone margin.
 
 The [five-connected concentration family](CORE-CONE-OBSTRUCTION.md) shows that excluding four-edge cuts does not restore such a uniform margin, even for simple 5-regular graphs. Every finite tensor in that family remains positive; the unresolved question is strict nonvanishing, not a uniform angle estimate.
