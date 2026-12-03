@@ -11,7 +11,7 @@ Fix $`r\ge3`$. On a path $`v_1,\ldots,v_r`$ attach a vertex $`w_i`$ to each $`v_
 Let $`S`$ be the response of the single vertex on the same ports. Thus $`S`$ is the indicator that the total current is zero. Let $`P`$ be the tree response with a bivalent subdivision on every marked port. The new ordinary edges force every marked current to be nonzero. In particular,
 
 ```math
-P(x,z)=A(x,z)\prod_{i=1}^r {\bf1}_{x_i\ne0},\qquad B=S-P.
+P(x,z)=A(x,z)\prod_{i=1}^r \mathbf{1}_{x_i\ne0},\qquad B=S-P.
 ```
 
 Then $`B`$ takes values in $`\{0,1\}`$. It belongs to the integer span of graph responses, also on the alphabet allowing zero. Equivalently it belongs to the span of indicators imposing zero sums separately on the blocks of a port partition. For a tree this follows by inclusion-exclusion over internal edges carrying zero, since deleting those edges leaves a forest with a unique unrestricted extension precisely when each component balances.

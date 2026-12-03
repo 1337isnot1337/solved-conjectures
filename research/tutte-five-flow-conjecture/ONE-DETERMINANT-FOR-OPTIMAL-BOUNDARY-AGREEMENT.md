@@ -75,11 +75,11 @@ Fix one pair of equal-total sections and real matrices of full row rank. Give al
 ```
 By Cauchy–Binet, $`A,B`$ are probability generating polynomials of the physical trace exponents $`q_i=x_i-1`$. Every feasible trace has positive probability. Draw $`X,Y`$ independently from the two resulting laws on the physical currents. Put
 ```math
- {\cal C}=\inf_{z_1,\ldots,z_p>0} A(z)B(1/z).
+ \mathcal{C}=\inf_{z_1,\ldots,z_p>0} A(z)B(1/z).
 ```
 Then
 ```math
-       (5/16)^{p-1}{\cal C}\ \le\ \Pr[X=Y]\ \le\ {\cal C}.             \tag{CM6}
+       (5/16)^{p-1}\mathcal{C}\ \le\ \Pr[X=Y]\ \le\ \mathcal{C}.             \tag{CM6}
 ```
 Two drawings that use different slots at a label still agree when their physical currents there are equal.
 
@@ -89,7 +89,7 @@ Both determinants in CM5 are real stable. If all $`z_i`$ have positive imaginary
 ```
 is a polynomial of total degree $`3p`$ and individual degrees at most six. It is real stable since all reciprocals of upper-half-plane arguments lie in the lower half-plane, where the real polynomial $`B`$ also has no zero. Its coefficient at $`z_1^3\cdots z_p^3`$ is exactly $`\Pr[X=Y]`$.
 
-Set $`z_p=1`$. Stability is preserved by this real specialization, since the polynomial is nonzero at the all-ones vector. Homogeneity shows that the coefficient of $`z_1^3\cdots z_{p-1}^3`$ in the specialized polynomial is the same collision probability. Its capacity at the vector of threes is $`{\cal C}`$. Indeed $`A(z)B(1/z)`$ is invariant under common positive dilation, so fixing $`z_p=1`$ does not change its infimum. Apply the stable-polynomial inner product bound of Gurvits and Leake with degree bounds six, target exponents three and second polynomial $`\prod_{i<p}z_i^3`$. Their binomially normalized inner product is the desired coefficient divided by $`\binom63^{p-1}`$. The second polynomial has capacity one, and the factor in their lower bound is $`(3^3 3^3/6^6)^{p-1}`$. Multiplication gives $`(\binom63/64)^{p-1}=(5/16)^{p-1}`$. The upper bound follows because all coefficients of $`F`$ are nonnegative. For $`p=1`$ the common total fixes the entire trace and both sides equal one. [Gurvits and Leake, *Counting matchings via capacity-preserving operators*, Theorem 4.4](https://doi.org/10.1017/S0963548321000122).
+Set $`z_p=1`$. Stability is preserved by this real specialization, since the polynomial is nonzero at the all-ones vector. Homogeneity shows that the coefficient of $`z_1^3\cdots z_{p-1}^3`$ in the specialized polynomial is the same collision probability. Its capacity at the vector of threes is $`\mathcal{C}`$. Indeed $`A(z)B(1/z)`$ is invariant under common positive dilation, so fixing $`z_p=1`$ does not change its infimum. Apply the stable-polynomial inner product bound of Gurvits and Leake with degree bounds six, target exponents three and second polynomial $`\prod_{i<p}z_i^3`$. Their binomially normalized inner product is the desired coefficient divided by $`\binom63^{p-1}`$. The second polynomial has capacity one, and the factor in their lower bound is $`(3^3 3^3/6^6)^{p-1}`$. Multiplication gives $`(\binom63/64)^{p-1}=(5/16)^{p-1}`$. The upper bound follows because all coefficients of $`F`$ are nonnegative. For $`p=1`$ the common total fixes the entire trace and both sides equal one. [Gurvits and Leake, *Counting matchings via capacity-preserving operators*, Theorem 4.4](https://doi.org/10.1017/S0963548321000122).
 
 If the physical means of $`X,Y`$ agree, Jensen's inequality applied to the exponential with coordinates $`\log z_i`$ gives $`A(z)B(1/z)\ge1`$, and equality holds at $`z=1`$. Thus the two independent section samples match with probability at least $`(5/16)^{10}`$ at eleven ports. For different means CM1 still gives
 ```math
@@ -98,7 +98,7 @@ If the physical means of $`X,Y`$ agree, Jensen's inequality applied to the expon
 ```
 Indeed the mean gap on any subset dominates the respective difference of section extrema in CM1. As $`\delta`$ is an integer, a total absolute mean difference strictly below two guarantees a shared trace.
 
-The collision estimate remains quantitative when the means differ. Set $`d=\frac12\sum_i|\mathbb EX_i-\mathbb EY_i|<1`$. The normalized stable polynomial $`F(z_1,\ldots,z_{p-1},1)`$ has gradient $`\alpha_i=3+\mathbb EX_i-\mathbb EY_i`$ at the all-ones vector. For the target $`\kappa_i=3`$, every subset discrepancy $`|\sum_{i\in S}(\alpha_i-\kappa_i)|`$ is at most $`d`$, because the mean differences sum to zero over all $`p`$ physical labels. The subset-gradient capacity bound of Gurvits, Klein and Leake gives $`{\cal C}\ge(1-d)^{p-1}`$. Combining it with CM6 yields
+The collision estimate remains quantitative when the means differ. Set $`d=\frac12\sum_i|\mathbb EX_i-\mathbb EY_i|<1`$. The normalized stable polynomial $`F(z_1,\ldots,z_{p-1},1)`$ has gradient $`\alpha_i=3+\mathbb EX_i-\mathbb EY_i`$ at the all-ones vector. For the target $`\kappa_i=3`$, every subset discrepancy $`|\sum_{i\in S}(\alpha_i-\kappa_i)|`$ is at most $`d`$, because the mean differences sum to zero over all $`p`$ physical labels. The subset-gradient capacity bound of Gurvits, Klein and Leake gives $`\mathcal{C}\ge(1-d)^{p-1}`$. Combining it with CM6 yields
 ```math
                      \Pr[X=Y]\ge\left(\frac{5(1-d)}{16}\right)^{p-1}.
 ```

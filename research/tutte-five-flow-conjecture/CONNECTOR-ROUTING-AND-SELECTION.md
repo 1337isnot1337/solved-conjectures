@@ -358,7 +358,7 @@ implication-closed set containing $`s`$. Therefore
  &\text{some closure-certified subpacket contains }C_s
  \\ &\quad\Longleftrightarrow
  \mathcal R(s)\text{ contains neither a forbidden index}
- \\ &\hspace{43mm}\text{nor a conflicting pair}.
+ \\ &\qquad\quad \text{nor a conflicting pair}.
  \end{aligned}
  \tag{IP3}
 ```
