@@ -735,6 +735,8 @@ The [exchange attempt](EXCHANGE-ATTEMPT.md) and [frozen-bisection certificate](F
 
 On any paired set of quintic vertices, the induced cut and its isolated vertices bound how many assignments of opposite divergence signs extend. The fraction can be exponentially small for every pairing in a nonbipartite nine-port graph with a feasible prescription and all nontrivial cuts of width at least eight. [Paired divergence signs and an exact cut criterion](INDEPENDENT-PAIRS-OF-QUINTIC-DIVERGENCE-SIGNS.md).
 
+After contracting matched vertex pairs, a zero current on a pair of parallel wires leaves a sign to choose. A theta among these zero bundles guarantees extension for every residual current on its component, and cactus components have a linear-time test. For two-sheet Cartesian bundles the resulting three-flow criterion depends only on bridges and cycle parity in the signed base. [Matched current lifting and the two-sheet classification](A-THETA-SUBGRAPH-LIFTS-MATCHED-CIRCUIT-CURRENTS.md).
+
 For a simple core whose five-edge cuts all isolate vertices, the
 [balanced-blocker reduction](FIVE-PORT-EXTENSION.md#in-a-simple-essential-core-all-balanced-tight-blockers-can-be-repaired)
 chooses an exchange satisfying every tight constraint with equal
