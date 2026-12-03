@@ -60,3 +60,20 @@ if $`1<H<1+1/(2s^2)`$ the iterates would be strictly decreasing and bounded belo
               \sinh(\Delta/2)\sinh(L/2)\ge\tfrac12.                      \tag{TS5}
 ```
 This is the endpoint inequality of the right-angled hexagon with the roles of separation and translation made explicit. Its use on this locus requires only that the arithmetic family and all its translates have disjoint ultraparallel lifts. Skew axes retain their normal-angle parameter. The mass estimates above count perpendiculars with multiplicity across records; a uniform lower bound on the proportion of records that contribute remains open. [Kojima–Miyamoto, Lemma 3.2](https://doi.org/10.4310/jdg/1214446997). [Normal angles and general collars](common-perpendiculars-and-normal-directions.md).
+
+## Simultaneous powers and a period-dependent multiplicity
+
+Let $`8\le J`$ be an integer with $`JL\le2`$. The source-to-target map is injective on the union of **all oriented source pairs and all powers** $`8\le j\le J`$, before quotienting by the arithmetic group. In particular
+```math
+            N_{1,\mathrm{self}}(f_J(H))\ \ge\ 2(J-7)N_1(H).              \tag{TS6}
+```
+For $`L\le1/4`$ one may take $`J=\lfloor2/L\rfloor`$. The output cutoff is then at most $`2\sinh^2(1)(H^2-1)-1`$, independent of $`L`$, and the multiplicity grows on the order of $`1/L`$ as $`L`$ tends to zero. It holds for each fixed second source record. Applying the same estimate to self-returns permits iteration on that record as well.
+
+In fact (TS5) gives $`\sinh^2\Delta\ge s^{-2}+1/(4s^4)`$, where $`s=\sinh(L/2)`$. Convexity gives $`s_j\ge js`$. Hence each output of length $`u`$ satisfies
+```math
+ \sinh^2(u/2)=s_j^2\sinh^2\Delta-1
+      \ge j^2\left(1+\frac{1}{4s^2}\right)-1>\frac{j^2}{4s^2}.
+```
+In particular $`\sinh(u/2)>4/s`$. Since $`L\le1/4`$ and $`JL\le2`$, one has $`2\cosh(JL/2)\cosh(L/4)<4`$. Thus, for this fixed output, every candidate in the whole power range has $`|t|<L/2`$ by (TS4). For any two candidates the quotient is a pure translation on $`B`$ of displacement $`|t-t'|<L`$. By primitivity it is the identity. The resulting plane isometry determines its oriented axis and its translation length determines $`j`$. The equivariant injectivity and the two choices of orientation prove (TS6).
+
+For example, (TS2) on the same genus now has the additional factor $`2(\lfloor2/L\rfloor-7)`$ on its right when the cutoff on the left is replaced by $`2\sinh^2(1)(H^2-1)-1`$ and $`L\le1/4`$. This improvement controls the total number of self-returns even when the return mass is concentrated on a few records.
