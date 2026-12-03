@@ -38,7 +38,7 @@ Used integer subset-sum DP to build \(\mathcal N_B\) and trial factored each dis
 | 16 | 19327 | 5191 | 2364487 |
 | 18 | 59263 | 16874 | 41325407 |
 
-In particular the prime-factor exception is already real at small depths; the maximum possible numerator (e.g. 42822903 at \(B=18\)) cannot simply be replaced by a small polynomial in \(B\) as a universal exclusion threshold.
+In particular, the prime-factor exceptions occur already at small depths. The examples do not determine the asymptotic growth of their largest prime.
 
 ## Limit of this route
 
