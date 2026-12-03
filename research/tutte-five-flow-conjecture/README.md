@@ -1,5 +1,7 @@
 # Tutte’s 5-flow conjecture
 
+Every physical five-flow on a cubic graph is recovered from a perfect matching on the tree components of a vertex magnitude cut. Alternating cycles realize all parity changes on a removable family of components. At residual parity rank $`r>0`$, at most $`r-1`$ matching components remain. [All cubic flows from a magnitude cut](ALL-CUBIC-FIVE-FLOWS-BY-MATCHINGS-ON-A-MAGNITUDE-CUT.md).
+
 Matching contractions give an exact signed-coloring test for circuit currents. At density four it has two obstruction types. Above that threshold it reduces to at most 40 times the excess in signed variables. The Petersen graph shows why even testing every matching can miss an existing five-flow. [Circuit currents and their finite core](MATCHING-CIRCUITS-AND-A-LINEAR-SIGNED-GRAPH-CORE.md).
 
 A separate support test uses random wirings of copies of an arbitrary connected shore with a bridgeless cap. A sufficiently small set of feasible traces certifies a bridgeless graph without a five-flow and gives a finite search for the wiring. [Boundary support and random gluing](A-BOUNDARY-SUPPORT-TEST-FOR-BRIDGELESS-GLUINGS.md).
