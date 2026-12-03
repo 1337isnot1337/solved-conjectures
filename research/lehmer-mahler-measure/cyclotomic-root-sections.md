@@ -586,6 +586,36 @@ They do not assert existence of an expanding pencil with either
 pattern. The checker verifies the full rational filter identities
 on finite integral rotations as algebraic controls.
 
+## An expanding marked orbit without a norm-two filter
+
+For any integral Laurent polynomial $`h`$ write $`h(X)h(X^{-1})=A(X+X^{-1})`$. If $`A(s)=\sum_l d_l s^l`$, polynomial division gives the identity
+```math
+ F_{h(R)t}(y)=A(y)G(y)-
+ \frac12\sum_{l\ge1}d_l\sum_{j=0}^{l-1}
+          y^{l-1-j}\langle t,S^jt\rangle .
+```
+Here the left side means half the marked resolvent. Its spectral measure has mass $`\|h(R)t\|^2/2`$. The norm-two section requires this mass to equal one. A primitive orbit and an expanding Salem pencil need not supply such a filter.
+
+**Rootless expanding orbits.** For each $`n\ge7`$ let $`R`$ cyclically shift the standard basis of $`\mathbb Z^n`$, set $`S=R+R^{-1}`$ and mark $`t=e_0`$. Give the lattice Gram matrix $`Q(S)=I+(S-I)^2`$. Its correlations at distances zero, one and two are $`4,-2,1`$. All other correlations vanish except their cyclic reflections. Thus the form has content one, and the marked orbit spans the lattice. The form is even and its minimum is four. Indeed
+```math
+ v^{\mathsf T}Q(S)v=\|v\|_2^2+\|(S-I)v\|_2^2 .
+```
+A coordinate unit has norm four. A vector of Euclidean squared norm two could have lattice norm two only if $`v_{i+1}=v_i-v_{i-1}`$ cyclically. Any nonzero solution repeats a block $`(a,b,b-a,-a,-b,a-b)`$ with at least four nonzero entries in six consecutive positions. This excludes a vector supported on two coordinates. Every other nonzero vector has lattice norm at least four by evenness. Consequently every nonzero vector $`h(R)t`$ produced by an integral Laurent polynomial has norm at least four. The correlation one also rules out dividing the orbit form by the charge two. More generally, after adding an orthogonal positive integral lattice with a finite-order isometry, any norm-two vector has zero projection to the original summand. This applies even if the extended mark has an extra component: any filter retaining a nonzero original component still has norm at least four. An integral overlattice obtained by gluing the two summands is a different construction.
+
+The corresponding integral Lorentz cusp matrix has $`(q_1,q_2,q_3)=(1,2,3)`$ and characteristic polynomial
+```math
+ P_n(X)=X^{n-1}F(X)+F^*(X),\qquad
+ F(X)=X^3-2X^2+X-1,\qquad F^*(X)=1-2X+X^2-X^3 .
+```
+To see this, take the Schur complement of $`XI-R`$. Since $`R^n=I`$ and $`\det(XI-R)=X^n-1`$, it gives
+```math
+ P_n(X)=(X^2-2X-1)(X^n-1)-X\sum_{j=1}^n
+                   \langle t,R^jt\rangle X^{n-j}.
+```
+Substitution gives the displayed polynomial. The cubic $`F`$ is strictly increasing on $`(1,\infty)`$ and has a root $`7/4<\theta<2`$. Since $`F^*(X)<0`$ for $`X\ge1`$ we have $`P_n(\theta)<0`$, whereas $`P_n(2)=2^{n-1}-7>0`$. This gives an expanding eigenvalue $`\theta<\tau_n<2`$. The Lorentz signature permits just one expanding pair. The monic minimal polynomial of $`\tau_n`$ has constant term a unit and must contain the contracting member of the pair by taking absolute values in the norm. Its degree exceeds two since $`2<\tau_n+\tau_n^{-1}<5/2`$. Thus its remaining conjugates lie on the unit circle, and $`\tau_n`$ is a Salem number.
+
+At $`X=\tau_n`$ the difference $`P_{n+1}(X)-P_n(X)=(X-1)X^{n-1}F(X)`$ is positive. The unique root above one therefore decreases strictly with $`n`$. As $`F(\tau_n)=-F^*(\tau_n)/\tau_n^{n-1}`$, its limit is $`\theta`$. The Salem degrees are unbounded: at fixed degree and measure below two the coefficients of a monic minimal polynomial have bounded absolute values by the elementary symmetric function formulas. The obstruction concerns the specified mark. Existence of a different realization for a general Salem number of small measure remains open.
+
 ## Integer charges and divisible orbit lattices
 
 **Theorem.** Let $`u`$ have norm two in a positive integral lattice,

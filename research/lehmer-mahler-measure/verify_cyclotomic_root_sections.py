@@ -7,6 +7,10 @@ or cited in the companion note. Polynomial coefficients ascend.
 """
 
 from fractions import Fraction as Q
+from itertools import combinations, product as cartesian_product
+
+if not __debug__:
+    raise RuntimeError("Run the exact root-section checks with Python assertions enabled.")
 
 from verify_tensor_geometry import (
     LEHMER, eval_poly, identity, matmul, matpow, trace,
@@ -242,6 +246,28 @@ def check_path_sections():
 
 
 def check_root_filter_identities():
+    # In Z[X,Y], encode S=X+X^-1 by clearing X^2. The lists below
+    # are the coefficients at Y^0,Y^1,Y^2 of X^2(A(Y)-A(S)).
+    # The quotient (A(Y)-A(S))/(Y-S)=Y+S+linear then holds before
+    # specializing X to any rotation, in arbitrary rank or period.
+    def multiple(c, poly):
+        return tuple(c * value for value in poly)
+
+    x = (0, 1)
+    xs = (1, 0, 1)
+    x2 = product(x, x)
+    for h, linear, constant in (((1, 1, 1), 2, 1), ((1, 0, 1), 0, 0)):
+        a_s = add(add(product(xs, xs), multiple(linear, product(x, xs))),
+                  multiple(constant, x2))
+        assert product(h, tuple(reversed(h))) == a_s
+        numerator = (add(multiple(constant, x2), multiple(-1, a_s)),
+                     multiple(linear, x2), x2)
+        right_constant = add(xs, multiple(linear, x))
+        expanded = (multiple(-1, product(xs, right_constant)),
+                    add(product(x, right_constant), multiple(-1, product(xs, x))), x2)
+        # Trim the formal zero coefficient in the second example.
+        assert all(add(lhs, (0,)) == add(rhs, (0,)) for lhs, rhs in zip(numerator, expanded))
+
     cases = (
         (4, [1, -2, 1, 0], 3, -4, 0, True),
         (5, [1, -1, -1, 1, 0], 2, -1, -3, False),
@@ -279,6 +305,45 @@ def check_root_filter_identities():
     assert x ** 2 - 2 == Q(200040001, 10 ** 8) < Q(101, 50)
     assert x ** 2 - x < x ** 2 - 2
     print("Verified both complete root-filter identities and the level-one comparisons.")
+
+
+def check_rootless_expanding_orbits():
+    # An integral filter of the marked vector is an arbitrary integral vector
+    # in this cyclic basis. The Euclidean summand makes the minimum test finite.
+    seed = (-1, 1, -2, 1)
+    for n in (7, 8, 12):
+        r = [[int(i == (j + 1) % n) for j in range(n)] for i in range(n)]
+        s = [[r[i][j] + r[j][i] - int(i == j) for j in range(n)]
+             for i in range(n)]
+        square = matmul(s, s)
+        gram = [[int(i == j) + square[i][j] for j in range(n)]
+                for i in range(n)]
+        assert gram[0][:3] == [4, -2, 1]
+        assert matmul(matmul(transpose(r), gram), r) == gram
+        for support_size in (1, 2):
+            for support in combinations(range(n), support_size):
+                for signs in cartesian_product((-1, 1), repeat=support_size):
+                    norm = sum(signs[i] * signs[j] * gram[v][w]
+                               for i, v in enumerate(support)
+                               for j, w in enumerate(support))
+                    assert norm >= 4
+
+        c = [[0] * (n + 2) for _ in range(n + 2)]
+        lorentz = [[0] * (n + 2) for _ in range(n + 2)]
+        c[0][1] = c[1][0] = 1
+        c[1][1] = 2
+        c[1][2:] = matmul([gram[0]], r)[0]
+        c[2][1] = 1
+        lorentz[0][1] = lorentz[1][0] = -1
+        for i in range(n):
+            c[i + 2][2:] = r[i]
+            lorentz[i + 2][2:] = gram[i]
+        assert matmul(matmul(transpose(c), lorentz), c) == lorentz
+        assert [matpow(c, j)[1][0] for j in (1, 2, 3)] == [1, 2, 3]
+        p = add((0,) * (n - 1) + seed, tuple(reversed(seed)))
+        assert characteristic(c) == p
+        assert eval_poly(p, Q(7, 4)) < 0 < eval_poly(p, Q(2))
+    print("Verified three expanding rootless cyclic orbits and their full Salem pencils.")
 
 
 def check_integer_charges():
@@ -352,6 +417,7 @@ def main():
     check_exact_margins()
     check_path_sections()
     check_root_filter_identities()
+    check_rootless_expanding_orbits()
     check_integer_charges()
 
 
