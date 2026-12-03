@@ -201,6 +201,8 @@ import Conjectures.ErdosGyarfasSpectrumArithmetic
 import Conjectures.ErdosGyarfasSpectrumBound
 import Conjectures.ErdosGyarfasSpectrumComparison
 import Conjectures.ErdosGyarfasSpectrumExtremal
+import Conjectures.ErdosPinnedDistanceTheorem
+import Conjectures.ErdosPinnedDistanceLineDensity
 import Conjectures.ErdosGyarfasSpectrumIncidence
 import Conjectures.ErdosGyarfasSpectrumPlane
 import Conjectures.ErdosGyarfasSpectrumRealDegrees

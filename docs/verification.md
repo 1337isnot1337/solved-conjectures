@@ -1,5 +1,9 @@
 # Verification
 
+## Erdős’s one-third pinned-distance conjecture
+
+The Lean audit includes `erdos_1987_general_position` for sets with no three collinear, `erdos_654_one_third` for sets with no four cocircular, and `meanGap` for the uniform mean bound under either hypothesis. Summing the single-pin upper bounds would contradict the strict mean bound, so the same constants give both conclusions. The proof correspondence lists the replay commands. [Proof correspondence](../results/erdos-general-position-pinned-distances/FORMALIZATION.md).
+
 ## Replaying the catalogue’s finite checks
 
 Run each linked Python file from the repository root. These checkers use the standard library. The [Lean status table](lean-status.md) gives the exact scope and verification receipt for each formalized result.
