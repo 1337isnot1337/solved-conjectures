@@ -1,5 +1,7 @@
 # Lehmer’s Mahler measure conjecture
 
+Given an integral Lorentz isometry with a Salem geodesic of length $`h`$, one can retain that geodesic in finite congruence covers and prescribe an arbitrarily large cutoff below which the only positive closed-geodesic lengths are integer multiples of $`h`$. The covers can simultaneously omit all returns to distinct lifts of the marked axis up to a prescribed distance. This concerns the set of lengths and the chosen marking; multiplicities and genus averages are separate quantities. [Congruence covers and the fixed-period obstruction](excluding-prescribed-binary-geodesics-at-a-fixed-salem-period.md).
+
 A rational binary geodesic carrying an integral translation that fixes its normal space can meet a Salem axis only at a right angle. A short integral vector near the Salem axis constructs a distinct binary geodesic with a short common perpendicular. A determinant estimate bounds the second period from below when the two tangents also nearly agree. [Proofs and quartic example](closed-binary-geodesics-near-a-salem-axis.md).
 
 For $`1<\lambda\le2`$, the smallest positive constant term minus one of an unpadded expansive association is at most $`16`$ times the minimum leading coefficient of an interlacer of the trace polynomial. Along $`h=\log\lambda\to0`$ the factor improves to $`4+O(h^{2/3})`$. The required degree-independent upper bound for the minimum interlacer is open. [Endpoint bound and strict example](cost-of-the-expansive-endpoint.md). [Mahler mass in reciprocal folds](mahler-mass-beyond-the-folding-radius.md).
