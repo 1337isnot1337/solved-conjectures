@@ -14,7 +14,7 @@ normalized complex points lie in a CM field K (or, more generally,
 all embeddings of their squared-distance field give Euclidean
 realizations). If an overfull component of the unit graph has
 root-of-unity ratios for all pairs of incident unit rays, then
-in any counterexample its diameter is neither sqrt(2) nor sqrt(3).
+in any counterexample its squared diameter is not 2, 3, or (5 +/- sqrt(5))/2.
 This is new relative to e39eb1a, which assumed conductor coprime
 to 30 and does not treat the small root orders below. No assumption
 on the common conductor is needed here. Not a full resolution.
@@ -104,11 +104,64 @@ radius-1/2 disk about the origin. All their mutual distances
 are <1. Thus there are exactly five unit edges globally,
 contrary to n>=5 and unit multiplicity >n.
 
-Scope barrier. The proof does not control any non-root ratio.
-It also does not cover an arbitrary diameter; for example,
-in the pentagonal diameter orbit the two-step chord need not
-stay below the original runner-up after conjugation. Only
-diameter dominance has been used above.
+6. Pentagonal diameters: delta_-=(5-sqrt(5))/2 and delta_+
+its conjugate. Work first at any embedding sending D^2 to
+delta_-. Here dominance requires all squared chords <=delta_-,
+and this must hold under every further embedding fixing delta_-.
+(The original runner-up need not stay the runner-up here.)
+Let z be a local ray ratio of order m. If 5 does not divide m,
+then by CRT every primitive mth root is available independently
+of the pentagonal embedding, so by the maximum formula only
+m=6 survives. If m=5^e*s, (5,s)=1 and e>=2, prescribe the
+action on z modulo 5 and on its prime-to-5 part. Averaging the
+complex images over the lifts modulo 5^e gives 0, by the
+geometric series. This contradicts Re(z)>=cos(72°)>0 in
+every such embedding. For e=1 the absolute value of the
+averaged real part is at most 1/phi(s): fixed action on the
+fifth-root part and independent uniform average on the
+primitive s-th root part, whose sum is mu(s) by inclusion
+exclusion. Because cos(72°)>1/4, only phi(s)<=2 remains,
+namely s=1,2,3,4,6. For s=4 the average is zero. For m=15
+each of the two unit classes modulo 5 up to sign contains
+a primitive exponent (4 or 7) with angle >72° and <=180°.
+For m=30 use 11 or 13 respectively. Only m=5 and m=10
+remain. These averaging arguments can be carried out in the
+compositum of real cyclotomic subfields for the angle and
+diameter. The restrictions of the prescribed cyclotomic
+embeddings to that compositum extend to F as in part 1.
+Hence in an embedding with small diameter the allowed local
+separations are 72° (m=5), 36° (m=10), and 60° (m=6).
+
+If the original D^2 is delta_+, an order-10 ratio has angle
+108° there, giving a chord strictly between 1 and D. The two
+remaining angles are 144° and 60°; no triple has these pairwise
+angles. Indeed if a cyclic gap exceeds 180° the sum of the
+other two fails the allowed-angle condition; otherwise no
+three gaps of 60°/144° sum to 360°.
+
+If the original D^2 is delta_-, a branching triple must be
+0°,36°,72° up to rotation and reflection: one cyclic gap must
+exceed 180°, and only 36+36=72 is an allowed sum. No extra
+ray is possible (any other triple must also be consecutive on
+the 36° grid and its separation from either outer tip then
+exceeds 72°). Let u be its middle ray. If the tip u has a
+second neighbor r=u-v, the unsigned angle b from u to v
+is one of 36°,60°,72°, using the returning ray at u. Take
+the outside tip w on the same side of u as v, with angular
+difference a=36°. Then
+  |r-w|^2 = 1+8 sin(a/2) sin(b/2) cos((b-a)/2).
+The expression is increasing on 36°<=b<=72°, since the
+product of the last two factors is (sin(b-a/2)+sin(a/2))/2.
+Its minimum 5-4 cos(36°)=4-sqrt(5) exceeds delta_-.
+Thus the middle tip is a leaf. In an overfull component,
+prune leaves and isolated vertices to get an overfull 2-core.
+Its branching triple would again force a leaf in that 2-core,
+a contradiction.
+
+Scope barrier. Root ratios are needed for the primitive residue
+and cyclotomic arguments; all other diameter values are outside
+this note. In particular, diameter dominance does not imply
+that every conjugate keeps the runner-up fixed.
 */
 
 import assert from "node:assert/strict";
