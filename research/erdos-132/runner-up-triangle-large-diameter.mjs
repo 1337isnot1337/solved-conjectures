@@ -11,10 +11,10 @@ https://github.com/1337isnot1337/solved-conjectures/issues/1138
 
 THEOREM. Write D for diameter divided by runner-up distance.
 If D>=sqrt(3), any runner-up triangle proves Erdős #132
-for the configuration. More precisely, after normalizing the
-runner-up to 1, either it already occurs at most n times,
-or a specific shorter length associated with the triangle
-occurs at most n-3 times. Combined with the four-cycle
+for the configuration. More precisely, in the four-cycle-free
+case, either the normalized runner-up 1 already occurs at
+most n times, or a specific shorter length associated with
+the triangle occurs at most n-3 times. Combined with the four-cycle
 theorem ce5f0066ba521ef87a07ddfc3f4421c51f885ad8, any
 counterexample in this scale range has runner-up girth >=5.
 The proof is geometric, for arbitrary real coordinates.
@@ -106,10 +106,88 @@ At that point the square to A minus r^2 is
 So at most one r-pair comes from each lens nonpin here as
 well. The total is at most 1+m=n-3. This completes the proof.
 
-Boundary. When 1<D<sqrt(3), an exterior site may be at D
-from exactly one triangle pin; those exterior arcs need not
-reduce to a single candidate. The unrestricted problem,
-including triangle-free configurations, remains open.
+EXTENSION TO DIAMETERS ABOVE THE GOLDEN RATIO.
+For phi=(1+sqrt(5))/2<D<sqrt(3), a counterexample with a unit
+triangle must have either one double-D exterior site, or one to four
+single-D exterior sites on a single radius-D circle arc. This is absolute
+(no bound on the number of lens sites).
+
+5. A site at D from exactly one pin A has polar angle in
+[60°-psi,psi] measured from A->B in the original triangle
+coordinates, with psi=acos(D/2)<36°, since its two other
+pin distances are <=1. Thus its direction is within 6°
+of the triangle angle bisector. Call this the A-sector.
+A site in the A-sector has x>=-1/2+D^2/2, and by reflection
+a site in the B-sector has x<=1/2-D^2/2. Their separation
+is at least D^2-1>D because D>phi. Rotation treats every
+pair of distinct sectors.
+
+Double-D candidates are the same three as in part 2.
+No two can coexist, by the same separation inequality.
+A single-D site cannot coexist with a double-D one.
+If they share A, rotate/reflect so the double candidate
+is E=(0,t) from A,B. Its polar angle from A is
+acos(1/(2D)) in (60°,75°), while the single-D angle is in
+[24°,36°]. Thus their separation is <D (angle gap <60°)
+and is minimized at the largest single-D angle psi.
+Putting x=D^2, this minimum square is
+     3x/2 - sqrt((x-1/4)*x*(4-x)).
+It is >1: the difference of squares of 3x/2-1 and the
+radical is (x+1)(x^2-3x+1)>0, and both compared expressions
+are nonnegative. This gives a forbidden gap. If they do
+not share A, put A=(0,h) above the two other pins at
+height zero; the double candidate is (0,t) above A.
+The single-D site's vertical coordinate is <=h-D*h
+(its angle is within 6° of downward, with cosine >h).
+Their vertical gap is >=r+D*h>D, since r>0.66 and
+D*(1-h)<0.3. So coexistence is impossible.
+
+6. In the single-D case all exterior sites belong to one
+A-sector S. Let its cardinality be k. They are mutually
+below 1 since the arc width is <=12° and 2D sin(6°)<1.
+Every lens site Q other than A is at distance strictly
+less than D from every S-site. To see this, the direction
+Q-A differs from the triangle bisector by less than 60°,
+by the two unit disk inequalities with centers B,C (its
+inner products with both triangle rays are positive).
+The S ray differs from the bisector by <6°. The resulting
+angle gap is <66°, with cosine >1/3>1/(2D). Since
+0<|Q-A|<=1 this gives |Q-S|^2<D^2. Hence every such
+pair is at most 1, by the gap rule. For fixed Q the squared
+distance to a site on the S arc cannot have an interior
+maximum (that would require an antipodal direction,
+incompatible with angle gap <66°). Therefore only the
+two extreme points of the occupied S arc can have unit
+links to Q. Moreover from any fixed S-site the maximum
+distance to A's inward unit arc is at B or C, since all
+the inward arc's directions differ from the S direction
+by <=36° and never by 180°. Interior points of A's arc
+are thus strictly below 1 from S. No lens nonpin can
+link by unit both to A and to S.
+
+For k>=2, count at most one edge for each lens nonpin
+with an incident unit link. Any extra edge must come from
+a nonpin linking to both extreme S-sites (at most one
+nonpin, by C4-freeness), or from a nonpin linking to a
+triangle pin and one or both S extremes. Charge the latter
+type to either extreme or to both for an upper bound.
+For each S extreme there are at most two combined charges
+from these double sites and its direct unit links to the
+triangle. If the extreme has no direct link, the double
+sites use B or C, and two double sites with the same pin
+give a four-cycle, so at most two. If it has a direct
+unit link, it has only one by C4-freeness, and any double
+site with a different pin gives a four-cycle via the
+triangle edge. A repeated double site at the same pin
+is again forbidden. Thus at most one charge plus one
+direct link. Total unit count is at most 3+m+1+4 for
+m lens nonpins, whereas n=3+m+k. Hence k>=5 suffices,
+so in this case k<=4 in a counterexample.
+
+Boundary. For phi<D<sqrt(3), either one double-only
+exterior site or at most four sites on a single-D arc
+remains; for D<=phi multiple sectors are not excluded.
+Triangle-free and unrestricted configurations remain open.
 */
 import assert from "node:assert/strict";
 const k=1000n, sq=x=>x*x;
@@ -126,4 +204,11 @@ for(let double=0;double<=Math.min(2,linked);double++){
   if(unit>n)assert(linked===m&&double===2&&1+m===n-3);
   budgets++;
 }
-console.log({budgets,exactScalarBounds:5});
+let mixedBudgets=0;
+for(let m=0;m<=100;m++)for(let k=5;k<=30;k++)for(let b=0;b<=2;b++){
+  // b counts direct S-to-pin links; each such extreme
+  // loses one available double-site charge.
+  assert(3+m+1+b+(4-b)<=3+m+k);
+  mixedBudgets++;
+}
+console.log({budgets,exactScalarBounds:5,mixedBudgets});
