@@ -1,0 +1,19 @@
+# Distinct nonunit hull sides force distinct contact faces
+
+Partial result for [Erdős #103](https://www.erdosproblems.com/103), [issue #1234](https://github.com/1337isnot1337/solved-conjectures/issues/1234). Erdős dot 1. This strengthens the [contact lifting](contact-lifting-and-diameter-roof.md) by using the fact that all hull sites are diametral. It makes no assumption about a lattice or layering.
+
+Use the earlier hypotheses: a noncollinear finite-multiplicity exact optimizer, diameter \(D>1\), with no diameter itself a hull side. Call a diameter-line cell exterior if its closure meets a hull side in a nontrivial segment, and let \(E\) be the union of the closures of all exterior cells. If \(s,t\) are different nonunit hull sides, their incident contact faces are different. More precisely, the intersection of those two (closed) contact faces, restricted to \(E\), lies on **every** diameter separating \(s\) from \(t\). There is at least one such diameter.
+
+In particular their shared edge, if any, can meet the interiors of exterior diameter-line cells only if some separating diameter line runs along that edge, and in fact a shared-edge interior point cannot belong to the interior of an exterior line cell. If at least two diameters separate \(s,t\), the faces meet \(E\) in common at most at a single point. If all diameter lines pass through an interior point, all line cells are exterior, and any shared edge of two such contact faces must lie along a unique separating diameter.
+
+## Every two hull sides are separated
+
+Choose points in the relative interiors of the two sides. These cut the hull cycle into two vertex blocks, each nonempty. Suppose there were no diameter with endpoints in the two different blocks. Every hull vertex is diametral by the [hull endpoint lemma](hull-endpoint-density.md), so each block would contain a diameter. Their endpoints are in disjoint consecutive blocks, so the two chords would neither cross nor share an endpoint, contradicting the planar diameter intersection property. A diameter with endpoints in the different blocks alternates on the hull with the two chosen side points, so it separates the two sides.
+
+## Each separated sign contributes a strict hinge gap
+
+Let \(L_s,L_t\) be the affine pieces of the convex diameter roof \(G\) immediately inside the two hull sides. Each is obtained by choosing one branch of each individual hinge. For a point \(x\in K\), the difference \(G(x)-L_s(x)\) is a sum of nonnegative hinge-by-hinge gaps. In the interior of the line cell at \(t\), a separating diameter necessarily contributes strictly to \(G-L_s\), so \(L_s\ne L_t\).
+
+The contact lifting \(H\) is identically \(L_s\) throughout the contact face at \(s\), and identically \(L_t\) throughout the one at \(t\), by the zero hull stress of these two nonunit sides. Thus the faces must be different. On \(E\) the comparison gives \(H\ge G\), extending to closed line cells by continuity. Therefore a point \(x\in E\) in both contact faces has \(G(x)=L_s(x)=L_t(x)\). All individual hinge gaps vanish for both side choices at \(x\). If a diameter separates the choices, this forces \(x\) onto its line, since both affine branches bind only at equality there. Its line meets the hull exactly in the diameter chord. Two different diameter lines cannot be parallel or coincident and hence intersect in at most one point. This proves the claims.
+
+A counting consequence is that the number of nonunit hull sides is at most the number of bounded contact faces with a hull side, and no bounded face consumes two nonunit hull sides. More importantly, if two such faces share an edge not aligned with a diameter, the relative interior of that edge lies outside \(E\), except possibly at isolated diameter intersections. This localizes their possible adjacency to bounded cells of the diameter arrangement. The open gap is to use these constraints to force a movable component or multiple global optimizers.
