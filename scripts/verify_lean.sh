@@ -1151,6 +1151,14 @@ modules=(
   Conjectures.NemethSeberryShuRookCoefficientMagnitude
   Conjectures.NemethSeberryShuWeightedCoefficient
   Conjectures.NemethSeberryShuRookPath
+  Conjectures.NemethSeberryShuMiddleWeights
+  Conjectures.NemethSeberryShuCoreSum
+  Conjectures.NemethSeberryShuMiddlePairing
+  Conjectures.NemethSeberryShuGaussianTail
+  Conjectures.NemethSeberryShuCoreDecomposition
+  Conjectures.NemethSeberryShuCoreCountBounds
+  Conjectures.NemethSeberryShuCoreCycleWords
+  Conjectures.NemethSeberryShuMiddleRookBounds
   Conjectures.NemethSeberryShuAlternativePairCounting
   Conjectures.NemethSeberryShuAlternativePairing
   Conjectures.NemethSeberryShuAlternativePairCoefficient

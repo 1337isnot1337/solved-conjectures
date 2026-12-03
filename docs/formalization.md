@@ -248,7 +248,7 @@ The shift-indexed theta series is positive termwise and has a summable geometric
 
 ## Németh–Seberry–Shu conjecture
 
-The [finite rook proof](../results/nemeth-seberry-shu/PROOF.md) gives unconditional Lean theorems for the original prime-order disproof and the absolute quadratic lower bound. Its uniform permanent estimate and exchange argument apply to near-full row sums. The additional per-row claim over the original dense interval remains written. [Lean scope and receipt](../results/nemeth-seberry-shu/FORMALIZATION.md).
+The [finite rook proof](../results/nemeth-seberry-shu/PROOF.md) gives unconditional Lean theorems for the original prime-order disproof and the absolute quadratic lower bound. Its uniform permanent estimate and exchange argument apply to near-full row sums. Lean also checks the pairing and tail bounds, the rook coefficient decomposition, and a weighted core bound conditional on counting the numbered cores. The additional per-row claim over the original dense interval remains written. [Lean scope and receipt](../results/nemeth-seberry-shu/FORMALIZATION.md).
 
 ## Burstein’s descent-top shape-Wilf conjecture
 
