@@ -731,6 +731,8 @@ The [support-uncrossing note](FIVE-PORT-EXTENSION.md) proves a forbidden configu
 
 The [exchange attempt](EXCHANGE-ATTEMPT.md) and [frozen-bisection certificate](FROZEN-BISECTION.md) record why single-vertex exchanges and a bipartite cubic factor do not supply the missing universal section-selection argument.
 
+On any paired set of quintic vertices, the induced cut and its isolated vertices bound how many assignments of opposite divergence signs extend. The fraction can be exponentially small for every pairing in a nonbipartite nine-port graph with a feasible prescription and all nontrivial cuts of width at least eight. [Paired divergence signs and an exact cut criterion](INDEPENDENT-PAIRS-OF-QUINTIC-DIVERGENCE-SIGNS.md).
+
 For a simple core whose five-edge cuts all isolate vertices, the
 [balanced-blocker reduction](FIVE-PORT-EXTENSION.md#in-a-simple-essential-core-all-balanced-tight-blockers-can-be-repaired)
 chooses an exchange satisfying every tight constraint with equal
