@@ -616,6 +616,14 @@ Substitution gives the displayed polynomial. The cubic $`F`$ is strictly increas
 
 At $`X=\tau_n`$ the difference $`P_{n+1}(X)-P_n(X)=(X-1)X^{n-1}F(X)`$ is positive. The unique root above one therefore decreases strictly with $`n`$. As $`F(\tau_n)=-F^*(\tau_n)/\tau_n^{n-1}`$, its limit is $`\theta`$. The Salem degrees are unbounded: at fixed degree and measure below two the coefficients of a monic minimal polynomial have bounded absolute values by the elementary symmetric function formulas. The obstruction concerns the specified mark. Existence of a different realization for a general Salem number of small measure remains open.
 
+The member $`n=12`$ has no supplementary factor at all. Its polynomial is $`P_{12}=X^{14}-2X^{13}+X^{12}-X^{11}-X^3+X^2-2X+1`$. In $`\mathbb F_3[X]/(P_{12})`$, cubing $`X`$ repeatedly gives
+```math
+ X^{3^2}=X^9,\qquad
+ X^{3^7}=2X^{13}+2X^{12}+2X^{11}+X^{10}+X^2+2X+2,\qquad
+ X^{3^{14}}=X .
+```
+For both of the first two remainders $`u`$ the Euclidean algorithm gives $`\gcd(P_{12},u-X)=1`$. The last identity implies that every irreducible factor has degree dividing fourteen and occurs once. The two gcds exclude all factors of degree dividing two or seven. This proves irreducibility modulo three and hence over the rationals. Thus a pure degree-fourteen Salem model already has the obstruction. The [exact checker](verify_cyclotomic_root_sections.py) verifies the matrix characteristic polynomial, the three Frobenius remainders and the two gcds.
+
 ## Integer charges and divisible orbit lattices
 
 **Theorem.** Let $`u`$ have norm two in a positive integral lattice,

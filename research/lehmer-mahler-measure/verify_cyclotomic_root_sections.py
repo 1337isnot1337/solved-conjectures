@@ -343,7 +343,45 @@ def check_rootless_expanding_orbits():
         p = add((0,) * (n - 1) + seed, tuple(reversed(seed)))
         assert characteristic(c) == p
         assert eval_poly(p, Q(7, 4)) < 0 < eval_poly(p, Q(2))
+        if n == 12:
+            check_pure_salem_reduction(p)
     print("Verified three expanding rootless cyclic orbits and their full Salem pencils.")
+
+
+def check_pure_salem_reduction(p):
+    """Frobenius irreducibility test in F_3[X] for the degree-14 member."""
+    def reduced(a):
+        a = [c % 3 for c in a]
+        while a and a[-1] == 0:
+            a.pop()
+        return tuple(a)
+
+    def remainder(a, b):
+        a = list(reduced(a))
+        while len(a) >= len(b):
+            shift = len(a) - len(b)
+            factor = a[-1] * pow(b[-1], -1, 3) % 3
+            for j, coefficient in enumerate(b):
+                a[j + shift] = (a[j + shift] - factor * coefficient) % 3
+            while a and a[-1] == 0:
+                a.pop()
+        return tuple(a)
+
+    p = reduced(p)
+    assert len(p) == 15 and p[-1] == 1
+    x = (0, 1)
+    u = x
+    for j in range(1, 15):
+        u = remainder(product(u, u, u), p)
+        if j in (2, 7):
+            expected = (0,) * 9 + (1,) if j == 2 else (
+                2, 2, 1, 0, 0, 0, 0, 0, 0, 0, 1, 2, 2, 2)
+            assert u == expected
+            a, b = p, reduced(add(u, (0, -1)))
+            while b:
+                a, b = b, remainder(a, b)
+            assert len(a) == 1
+    assert u == x
 
 
 def check_integer_charges():
