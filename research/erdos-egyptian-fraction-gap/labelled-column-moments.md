@@ -38,7 +38,7 @@ For the comparison term, one does have to count all root labels, since there is 
 ```
 φ(s)^−1 prod_{p≤x, p∤Fs} (1 + [4(k−2)+2^J0]/(p−1)).
 ```
-Here the sieve moduli are squarefree and supported on primes ≤x, and both are coprime to s and to each other. At each prime, one may choose an auxiliary root (at most k−2 labels of weight at most 4), a main divisor (weight at most 2^J0), or neither. Remove the coprimality indicator on m,n and use multiplicativity of φ to get the envelope. Mertens and s/φ(s)≤O(log(2s)) convert it into 1/s times a logarithmic factor of exponent O(k+2^J0). This is only a bound on the absolute comparison column. It does not give the cancellation of the actual, mixed and comparison densities used around (14).
+Here the sieve moduli are squarefree and supported on primes ≤x, and both are coprime to s and to each other. At each prime, one may choose an auxiliary root (at most k−2 labels of weight at most 4), a main divisor (weight at most 2^J0), or neither. Remove the coprimality indicator on m,n and use multiplicativity of φ to get the envelope. Mertens and s/φ(s)=O(log(2s)) convert it into 1/s times a logarithmic factor of exponent O(k+2^J0). This is only a bound on the absolute comparison column. It does not give the cancellation of the actual, mixed and comparison densities used around (14).
 
 ## Boundaries and verification
 
