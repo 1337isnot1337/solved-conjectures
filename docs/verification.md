@@ -4,6 +4,21 @@ New to the repository? Complete the [setup and local smoke tests](setup.md) firs
 Run the result-specific commands below from the repository root; their additional
 dependencies and proof scope are separate from the site checks.
 
+## Bressoud–Goulden’s unimodality conjecture
+
+The scoped Lean gate rebuilds the four modules under `Conjectures.BressoudGoulden` with warnings as errors, audits every owned declaration for the three standard axioms, and replays the closure in the stock kernel. It does not certify the repository-wide gate. [Written proof](../results/bressoud-goulden-unimodality/PROOF.md) · [Lean scope](../results/bressoud-goulden-unimodality/README.md#lean-verification) · [Receipt](../results/bressoud-goulden-unimodality/verification/receipt.json)
+
+```sh
+python3 scripts/verify_lean_target.py \
+  --root Conjectures.BressoudGoulden \
+  --require BressoudGoulden.Conjecture \
+  --require BressoudGoulden.main \
+  --require BressoudGoulden.family_not_unimodal \
+  --require BressoudGoulden.family_coeff_diff \
+  --require BressoudGoulden.family_coeff_symm \
+  --out /tmp/bressoud-goulden-unimodality-check
+```
+
 ## Erdős–Selfridge least-common-multiple exceptions
 
 Run both commands from the repository root with Python 3.12 or later.

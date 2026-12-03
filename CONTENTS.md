@@ -274,6 +274,12 @@ Earlier sources established the exceptional orders. These companion theorems are
 | [McNamara–Steingrímsson’s interval rank-unimodality conjecture](results/mcnamara-steingrimsson-rank-unimodality/) | Disproves Conjecture 9.4 by a rank-67 interval in the classical permutation-pattern poset. Its three consecutive rank sizes are 8,598,793,292,661, 8,598,464,986,146 and 8,599,053,474,845. | Complete: exact literal rank dip and disproof | [Lean scope](results/mcnamara-steingrimsson-rank-unimodality/FORMALIZATION.md) · [Proof](results/mcnamara-steingrimsson-rank-unimodality/PROOF.md) · [Exact integer checker](results/mcnamara-steingrimsson-rank-unimodality/verify.py) · [Audit](results/mcnamara-steingrimsson-rank-unimodality/AUDIT.md) |
 | [Kauers–Koutschan recurrence conjecture](results/kauers-koutschan-recurrence/) | A Schur-character formula for signed adjacency blocks proves the specified order-eight and order-thirteen recurrences for all permutation lengths. | Complete Lean for both operators | [Lean scope](results/kauers-koutschan-recurrence/FORMALIZATION.md) · [Proof](results/kauers-koutschan-recurrence/PROOF.md) · [Polynomial identities](results/kauers-koutschan-recurrence/verify.py) · [Issue 218](https://github.com/1337isnot1337/solved-conjectures/issues/218) |
 
+## Tournamented word statistics
+
+| Problem | Result | Formalization | Evidence |
+| --- | --- | --- | --- |
+| [Bressoud–Goulden’s unimodality conjecture](results/bressoud-goulden-unimodality/) | Disproves the 1985 conjecture, posed again as Problem 9 in Bressoud's 1988 list: for a five-vertex tournament and $`a=(1,1,1,1,4)`$, the generating polynomial of the tournamented inversion number over the 1680 words has coefficients 234, 232, 234 in degrees 10, 11, 12. The same tournament with $`a=(1,1,1,1,m)`$ fails for every $`m\ge4`$. Contributed by [@Krabs-dev](https://github.com/Krabs-dev). | Complete: the conjecture, which asserts unimodality for both statistics; the part for the major index alone is not resolved | [Lean scope](results/bressoud-goulden-unimodality/README.md#lean-verification) · [Receipt](results/bressoud-goulden-unimodality/verification/receipt.json) · [Proof](results/bressoud-goulden-unimodality/PROOF.md) · [Paper](https://doi.org/10.5281/zenodo.24799614) · [Issue #350](https://github.com/1337isnot1337/solved-conjectures/issues/350) |
+
 ## Pfaffian matching bounds
 
 | Problem | Result | Formalization | Evidence |
@@ -576,6 +582,7 @@ These are mathematical claims with explicit proofs and computer checks, **not pe
 
 - **Ferroni–Pagaria–Vecchi’s type B real-rootedness conjecture.** [Ferroni–Pagaria–Vecchi, arXiv:2603.01956v3, Conjecture 4.13 and Theorem 4.15](https://arxiv.org/html/2603.01956v3). [Bérczi–Kiem's type A proof](https://arxiv.org/html/2605.29151v2) supplies the model for the moving-root argument, not the type B zero count.
 
+- **Bressoud–Goulden’s unimodality conjecture.** [Bressoud–Goulden, *Constant term identities extending the $`q`$-Dyson theorem*, Trans. Amer. Math. Soc. 291 (1985), §3, p. 216](https://doi.org/10.1090/S0002-9947-1985-0797055-8); stated again as [Problem 9 of Bressoud, *Problems on the $`Z`$-statistic*, Discrete Math. 73 (1988/89)](https://doi.org/10.1016/0012-365X(88)90131-8). The repository's research note on reciprocity is [here](https://github.com/1337isnot1337/solved-conjectures/tree/54e5c55eb18f6d13dbf8c5d60b2d18122140770f/research/bressoud-goulden).
 - **Nuttall's conjecture.** [Nuttall, *Wronskians, Cumulants, and the Riemann Hypothesis*, §4.5, Conjecture 1](https://publish.uwo.ca/~jnuttall/det3CAEXP_2.pdf).
 - **Coffey–Smith conjecture.** [Smith, *A “good” problem equivalent to the Riemann hypothesis*, February 2005 revision, named conjecture](https://rangevoting.org/WarrenSmithPages/homepage/riemann2.pdf).
 - **Chaudhary–Khmiri–Mazhouda conjecture.** [Chaudhary–Khmiri–Mazhouda, *A note on the behavior of the Li coefficients for automorphic L-functions*, p. 116](https://files.ele-math.com/articles/jca-28-07.pdf).

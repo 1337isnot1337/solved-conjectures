@@ -45,6 +45,12 @@ class ExternalCredit:
 
 
 EXTERNAL_CREDIT = {
+    "bressoud-goulden-unimodality": ExternalCredit(
+        "@Krabs-dev",
+        "https://github.com/Krabs-dev",
+        "Per the paper's AI-use declaration, the counterexample was found by research agents based on OpenAI Codex (GPT-6.2); "
+        "Claude Opus 5.5 and Claude Fable 5.2 assisted with review, computer checks, the Lean formalization and drafting.",
+    ),
     "planar-subtraction-games": ExternalCredit(
         "@NHLOCAL",
         f"{REPOSITORY}/issues/997",
@@ -118,6 +124,7 @@ SOURCE_TITLES = {
     "docs/formalization.md": "Lean formalization guide",
 }
 STATUS_LABEL_SLUGS = {
+    "Bressoud–Goulden’s unimodality conjecture": "bressoud-goulden-unimodality",
     "Erdős–Selfridge least-common-multiple exceptions": "erdos-1095-uniform-lcm",
     "Zhang’s uncountable triple rainbow problem": "zhang-uncountable-triple-rainbow",
     "Heinig’s Andrásfai bipartification conjecture": "heinig-andrasfai-bipartification",

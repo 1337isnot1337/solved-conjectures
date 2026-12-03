@@ -1,5 +1,9 @@
 # History
 
+## 3 December 2026 — Bressoud–Goulden’s unimodality conjecture
+
+[@Krabs-dev](https://github.com/Krabs-dev) disproves the 1985 conjecture of Bressoud and Goulden that the generating polynomials of the tournamented inversion number and major index are unimodal for every tournament. For a five-vertex tournament and $`a=(1,1,1,1,4)`$ the inversion polynomial over the 1680 words has coefficients 234, 232, 234 in degrees 10, 11, 12, and the same tournament with $`a=(1,1,1,1,m)`$ fails for every $`m\ge4`$. The Lean development proves the negation of the formal conjecture and passed the scoped strict build, axiom audit and kernel replay. The research note on the research branch, which shows that reciprocity of the major index fails, is credited; unimodality for the major index alone remains open. Closes issue #350. [Proof](results/bressoud-goulden-unimodality/PROOF.md) · [Lean scope](results/bressoud-goulden-unimodality/README.md#lean-verification) · [Paper](https://doi.org/10.5281/zenodo.24799614).
+
 ## 2 December 2026 — The exact Erdős–Selfridge least-common-multiple exceptions
 
 Ecklund, Erdős and Selfridge’s pointwise comparison holds at every index from seven onward, with 2, 3 and 6 the only exceptions for indices at least two. This sharpens Ethan Yang’s eventual theorem through effective estimates and exact finite certificates. [Proof and review](results/erdos-1095-uniform-lcm/)
