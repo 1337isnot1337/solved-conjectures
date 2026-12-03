@@ -14,30 +14,30 @@ Put $t_1=P$ and $t_2=P'-J$. Both are in $(J,3J/2)$. A prime 3 modulo 4 has odd $
 
 ## Localization
 
-Suppose a phase $\theta$ satisfies $\|\theta V_n-g_n/2\|\le\delta w_n$ on the window. Taking the error at $t$ minus twice the error at $t-1$ gives
-$$
+Suppose a phase $\theta$ satisfies $`\|\theta V_n-g_n/2\|\le\delta w_n`$ on the window. Taking the error at $t$ minus twice the error at $t-1$ gives
+```math
 \|\theta g_{t+J}-(2^J\theta+1/2)g_t\|\le3\delta H,
-$$
+```
 using $V_t-2V_{t-1}=g_{t+J}-2^Jg_t$. Apply the inverse of the two-row integer matrix above to the two nearest integers. The adjugate has entries bounded by $H$, so there are integers $u,v$ with
-$$
+```math
 |D\theta-u|\le6\delta H^2,\qquad
 |D(2^J\theta+1/2)-v|\le6\delta H^2.
-$$
+```
 In particular $q=2v-D-2^{J+1}u$ is a nonzero odd integer with $|q|\le24\delta H^2 2^J$ and
-$$
+```math
 |D\theta-u-q/2^{J+1}|\le6\delta H^2 2^{-J}.
-$$
-Multiplying the original phase by the odd $D$ preserves its target modulo one. Since $V_n\le 2^{J-1}(n+2)$, the displayed bound gives $\|q V_n/2^{J+1}-g_n/2\|\le5\delta H^3$. By $B_n\equiv2g_n\pmod4$, the expression inside the distance is congruent to $q2^{n-2}S-qT_{n+J}/2^{J+2}$. The tail bound $T_{n+J}\le H$ and the bound on $q$ now give $\|q2^{n-2}S\|\le11\delta H^3$ throughout the window.
+```
+Multiplying the original phase by the odd $D$ preserves its target modulo one. Since $V_n\le 2^{J-1}(n+2)$, the displayed bound gives $`\|q V_n/2^{J+1}-g_n/2\|\le5\delta H^3`$. By $B_n\equiv2g_n\pmod4$, the expression inside the distance is congruent to $q2^{n-2}S-qT_{n+J}/2^{J+2}$. The tail bound $T_{n+J}\le H$ and the bound on $q$ now give $`\|q2^{n-2}S\|\le11\delta H^3`$ throughout the window.
 
 If $33\delta H^3<1$, consecutive signed nearest-integer errors double exactly: their difference after that doubling is an integer of absolute value strictly less than one. Consequently there is an integer $a$ such that
-$$
+```math
 \left|S-\frac{a}{q2^{B-2}}\right|\le
 \frac{44\delta H^3}{|q|2^{R}}.
-$$
+```
 For $\delta=M2^{-J}$, with fixed $M$, this gives denominator $O_M(J^3)$ and error $O_M(J^3 2^{-3J})$. No gcd hypothesis on an entire block is needed.
 
 ## Consequences and gap
 
 * Fix $M>0$. If $\eta_J\le M2^{-J}$ at every sufficiently large depth, consecutive localized approximants coincide: distinct fractions with denominators $O_M(J^3)$ are separated by $\gg_M J^{-6}$, which dominates both errors. Thus $S$ is rational. More generally, if small-phase depths $J<K\le 2^{J/2}$ are both large, their approximants must coincide, by the same denominator-spacing argument. On an irrational $S$, if small-phase depths are infinite, the approximants must change infinitely often, and there must be infinitely many successive small-phase depths separated by a jump from $J$ to more than $2^{J/2}$.
-* If $S$ has a finite irrationality exponent $\mu$, then for every fixed $0<c<\min(1,3/(\mu+1))$, eventually $\eta_J>2^{-(1-c)J}$. Otherwise the localized approximants at infinitely many $J$ have denominator at most $\operatorname{poly}(J)2^{cJ}$ and error at most $\operatorname{poly}(J)2^{-(3-c)J}$. Choose $\mu'>\mu$ with $c\mu'<3-c$, and compare to the irrationality lower bound at the reduced denominator. Bounded denominators cannot give these vanishing errors either. By the [general-matrix transference bound](parity-coset-transference.md), this yields odd scalar witnesses of cost at most $\operatorname{poly}(J)2^{(1-c)J}$ at every large depth, conditional on the finite irrationality exponent.
+* If $S$ has a finite irrationality exponent $\mu$, then for every fixed $0<c<\min(1,3/(\mu+1))$, eventually $\eta_J>2^{-(1-c)J}$. Otherwise the localized approximants at infinitely many $J$ have denominator at most $`\mathop{\mathrm{poly}}(J)2^{cJ}`$ and error at most $`\mathop{\mathrm{poly}}(J)2^{-(3-c)J}`$. Choose $\mu'>\mu$ with $c\mu'<3-c$, and compare to the irrationality lower bound at the reduced denominator. Bounded denominators cannot give these vanishing errors either. By the [general-matrix transference bound](parity-coset-transference.md), this yields odd scalar witnesses of cost at most $`\mathop{\mathrm{poly}}(J)2^{(1-c)J}`$ at every large depth, conditional on the finite irrationality exponent.
 * Hypothetical rationality still produces a small phase: if $S=a/(2^s b)$ with $b$ odd, set $\theta=b/2^{J+1}$. For large $J$ the whole window has $n\ge s+2$; the identity above then gives weighted error at most $b2^{-J-2}$. The new localization therefore cannot rule out an actual fixed rational denominator. The missing step remains arithmetic separation, not an improvement in lattice conditioning.

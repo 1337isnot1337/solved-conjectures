@@ -9,10 +9,10 @@ Use the notation of the all-depth note, but take any fixed or varying cutoff $4\
 ## Two well-conditioned rows
 
 As before choose $p\equiv1\bmod4$, $p\nmid J$, $p=O(\log J)$. By Siegel–Walfisz take $t_1=P'-J\in(J,5J/4)$ with $P'$ prime, $P'\equiv3\bmod4$ and $P'\equiv J\bmod p$, and $t_2=P\in(7J/4,2J)$ with $P$ prime, $P\equiv3\bmod4$ and $P\equiv-J\bmod p$. The parity types are complementary. Moreover
-$$
+```math
 g_{t_1+J}g_{t_2}-g_{t_2+J}g_{t_1}
 \ge\frac{(t_1+J-1)(t_2-1)-(t_2+J)t_1}{4}\gg J^2.
-$$
+```
 The numerator on the right is $J(t_2-t_1)-O(J)$, and $t_2-t_1>J/2$. The two-row determinant $D$ is odd, with $|D|\asymp J^2$ and matrix entries $O(J)$. Thus its inverse has entries $O(1/J)$.
 
 ## All recurrence rows generate the full integer lattice
@@ -25,14 +25,14 @@ Finite check, independent of the prime construction: a totient sieve and integer
 
 ## Localization without a factor growing with depth
 
-Suppose $\|\theta V_n-g_n/2\|\le\delta w_n$ throughout $[B,R]$. As before, each recurrence row pairs with $x=(\theta,2^J\theta+1/2)$ to within $3\delta w_t$ of an integer. At the two well-conditioned rows, the nearest integers determine a rational vector $x_0\in D^{-1}\mathbb Z^2$ with $\|x-x_0\|_\infty=O(\delta)$. For every row the distance of $r_t\cdot x_0$ from an integer is then $O(\delta R)$. If $\delta R J^2$ is below a suitable absolute constant, these rational numbers (whose denominators divide $D$) must be integers. Primitivity gives $x_0=(u,v)\in\mathbb Z^2$.
+Suppose $`\|\theta V_n-g_n/2\|\le\delta w_n`$ throughout $[B,R]$. As before, each recurrence row pairs with $x=(\theta,2^J\theta+1/2)$ to within $3\delta w_t$ of an integer. At the two well-conditioned rows, the nearest integers determine a rational vector $x_0\in D^{-1}\mathbb Z^2$ with $`\|x-x_0\|_\infty=O(\delta)`$. For every row the distance of $r_t\cdot x_0$ from an integer is then $O(\delta R)$. If $\delta R J^2$ is below a suitable absolute constant, these rational numbers (whose denominators divide $D$) must be integers. Primitivity gives $x_0=(u,v)\in\mathbb Z^2$.
 
-Now $q=2v-1-2^{J+1}u$ is odd and nonzero, with $|q|=O(2^J\delta)$. Also $|\theta-u-q/2^{J+1}|=O(2^{-J}\delta)$ from the second coordinate. Because $V_n\le2^{J-1}(n+2)$, replacing $\theta$ by the new dyadic phase costs at most $O(\delta w_n)$ at each $n$. The tail identity therefore gives $\|q2^{n-2}S\|\le C\delta w_n$ for some absolute $C$, including the tail term $|q|T_{n+J}/2^{J+2}$. When $3C\delta(R+J+2)<1$, signed nearest-integer errors double across the whole window. Thus for some $a\in\mathbb Z$,
-$$
+Now $q=2v-1-2^{J+1}u$ is odd and nonzero, with $|q|=O(2^J\delta)$. Also $|\theta-u-q/2^{J+1}|=O(2^{-J}\delta)$ from the second coordinate. Because $V_n\le2^{J-1}(n+2)$, replacing $\theta$ by the new dyadic phase costs at most $O(\delta w_n)$ at each $n$. The tail identity therefore gives $`\|q2^{n-2}S\|\le C\delta w_n`$ for some absolute $C$, including the tail term $|q|T_{n+J}/2^{J+2}$. When $3C\delta(R+J+2)<1$, signed nearest-integer errors double across the whole window. Thus for some $a\in\mathbb Z$,
+```math
 1\le|q|\ll2^J\delta,\qquad
 \left|S-\frac{a}{q2^{B-2}}\right|
 \ll\frac{\delta R}{|q|2^R}.
-$$
+```
 
 ## Fixed-cutoff consequence
 
