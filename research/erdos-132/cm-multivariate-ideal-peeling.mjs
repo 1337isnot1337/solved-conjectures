@@ -128,6 +128,42 @@ twice the preceding largest exponent. This is a small,
 dense-gap prime example impossible to certify with the
 global diameter bound on large trees.
 
+ROOT-OF-UNITY COEFFICIENT REFINEMENT. Suppose T has unit
+edges and its exponent vectors form a Sidon ruler, each
+exponent occurring on exactly one edge. Then at any nonzero
+v, any coefficient of a single squared-length polynomial
+is zero or a root of unity: at most one ordered pair of tree
+edges contributes, and the algebraic-integer edge coefficients
+are roots of unity by Kronecker. Indeed |sigma(z_e)|=1 in each
+embedding (z_e*conj(z_e)=1), and the removed phases have the
+same property. A nonzero coefficient b_v of H is therefore
+a root of unity or the difference of two distinct roots of
+unity. At any prime P of E over rational p, such a coefficient
+has valuation at most e(P/p)/(p-1). To see this for a root
+difference, divide by one root. If the resulting root rho
+has nontrivial prime-to-p part, it does not reduce to 1:
+a nontrivial prime-to-p root reducing to 1 contradicts
+(1+X+...+X^(m-1))(rho)=0 because the sum reduces to m.
+If rho has order p^b, the primitive powers all have the
+same valuation of 1-rho, since their quotient of differences
+reduces to an exponent prime to p. Their product is
+Phi_(p^b)(1)=p. Hence the valuation is e(P/p)/phi(p^b),
+at most e(P/p)/(p-1).
+
+Thus in the peeling test it suffices alternatively that
+some exposed prime p_ideal over rational p have
+                g_(p_ideal)(v;R) > e(p_ideal/p)/(p-1).
+This rule is independent of n, archimedean sizes, and
+principalization degree. In particular a single odd split
+prime in an imaginary quadratic field, including the
+nonprincipal prime above 3 in Q(sqrt(-5)), works for every
+unit spanning tree with distinct Sidon-ruler exponents;
+the minimum gap can be 1. The test for 3 is not supplied
+by the previous joint norm condition when there is only
+one exposed prime and its gap is 1, since 3 does not exceed
+the coefficient norm bound 4. The same local test also
+works for a split prime above 2 at gap at least 2.
+
 SCOPE. Some supports have no suitable unique minimum,
 or have too little prime weight at their extrema. The
 criterion does not cover them automatically, nor general
@@ -206,4 +242,26 @@ for(const S of families){
     walks++;
   }
 }
-console.log({certificates,walks,exactChecks,matched,smallPrimeRulerEdges:ruler.length});
+// Threshold-free odd-prime refinement: an exact six-step p=3
+// walk whose first exponent gap is 1, using all distinct differences.
+const small=[0,1,3,9,27,81], M=81;
+let p3Checks=0,p3Matches=0;
+for(let mask=0;mask<64;mask++){
+  const seen=new Map(),E=small.map((x,i)=>[x,(mask>>i)&1?1n:-1n]);
+  for(let i=0;i<6;i++)for(let j=i+1;j<=6;j++){
+    const C=new Map();
+    for(let k=i;k<j;k++)for(let l=i;l<j;l++){
+      const x=E[k][0]-E[l][0];C.set(x,(C.get(x)??0n)+E[k][1]*E[l][1]);
+    }
+    const repr=[...C].filter(([,a])=>a!==0n).sort(([u],[v])=>u-v)
+      .map(([x,a])=>x+":"+a.toString()).join(";");
+    let value=zero;
+    for(const [x,c] of C)value=add(value,mul([c,0n],phase([2n,1n],3n,x,M)));
+    assert(value[1]===0n);
+    const z=value[0].toString();
+    if(seen.has(z)){p3Matches++;assert(seen.get(z)===repr);}else seen.set(z,repr);
+    p3Checks++;
+  }
+}
+assert(p3Checks===1344);
+console.log({certificates,walks,exactChecks,matched,smallPrimeRulerEdges:ruler.length,p3Checks,p3Matches});
