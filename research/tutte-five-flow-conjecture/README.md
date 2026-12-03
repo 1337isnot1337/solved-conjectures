@@ -1,5 +1,7 @@
 # Tutte’s 5-flow conjecture
 
+Deciding whether a fixed partition of the vertex magnitudes supports a five-flow is NP-complete even on bipartite cubic graphs of arbitrarily large fixed girth and cyclic edge connectivity at least six. The construction preserves the exact count under a finite cover. Every graph in the reduction already admits an unrestricted five-flow. [Hardness of a prescribed partition and exact counting reduction](PRESCRIBED-MAGNITUDE-PARTITION-AND-HYPERGRAPH-COLORING.md).
+
 Every physical five-flow on a cubic graph is recovered from a perfect matching on the tree components of a vertex magnitude cut. Alternating cycles realize all parity changes on a removable family of components. At residual parity rank $`r>0`$, at most $`r-1`$ matching components remain. [All cubic flows from a magnitude cut](ALL-CUBIC-FIVE-FLOWS-BY-MATCHINGS-ON-A-MAGNITUDE-CUT.md).
 
 Matching contractions give an exact signed-coloring test for circuit currents. At density four it has two obstruction types. Above that threshold it reduces to at most 40 times the excess in signed variables. The Petersen graph shows why even testing every matching can miss an existing five-flow. [Circuit currents and their finite core](MATCHING-CIRCUITS-AND-A-LINEAR-SIGNED-GRAPH-CORE.md).
