@@ -1,5 +1,7 @@
 # Tutte’s 3-flow conjecture
 
+In the girth-nine spanning-triangle-tree reduction, every terminal component of maximum average degree at most four admits the required physical orientations. Prescriptions at two external sites can overlap at one owner. A failed reduction must reach an induced ordinary subgraph of average degree strictly above four. [Exact responses at the average-degree-four threshold](EXACT-THREE-FLOW-RESPONSES-UP-TO-MAXIMUM-AVERAGE-DEGREE-FOUR.md).
+
 Every terminal component whose ordinary edges can be covered by two forests has the exact three-flow boundary responses in the girth-nine extension theorem. A stalled reduction now requires an induced dense subgraph containing a circuit of the union of two graphic matroids on at least 159 sites. After any single circuit edge is deleted, the remaining edges partition into two spanning trees. [Two forests and the first dense obstruction](TWO-FORESTS-SUFFICE-FOR-EXACT-THREE-FLOW-TERMINAL-RESPONSES.md).
 
 The recursive three-flow extension also accepts every 2-degenerate residual component. A single order gives the exact marked sums and realizes an independently prescribed terminal at every owner. It handles actual exteriors whose remaining graph has no degree-four sites and has unbounded cycle rank. A separate edge-density criterion gives seven simultaneous prescriptions and conditional variation beyond the 2-degenerate class. [Exact responses from a 2-degenerate terminal order](EXACT-THREE-FLOW-RESPONSES-FROM-A-TWO-DEGENERATE-TERMINAL-ORDER.md).
