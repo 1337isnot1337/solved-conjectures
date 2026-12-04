@@ -5,8 +5,9 @@
 // See a5-sixth-factor-of-two-order64-exterior-anchors.md.
 // Only the specific asserted closure is certified by the command below.
 
+
 const gcd=(a,b)=>b?gcd(b,a%b):a,lcm=(a,b)=>a/gcd(a,b)*b,v=(n,p)=>n%p?0:1+v(n/p,p);
-function check(has64,omit=0,N=550,must=[],families=[],cap=160000,noHigh=false,pureX=false,xAnchor=0) {
+function check(has64,omit=0,N=550,must=[],families=[],cap=160000,noHigh=false,pureX=false,xAnchor=0,non=false,x9=0) {
  const rows=[],skip=new Set([4,6,8,16,32,64,...omit?[omit]:[]]),baseOmit=new Set([has64?64:32,...families]),forced=new Set(must);
  const nx=has64?1:2;
  for(let d=4;d<=N;d+=2){
@@ -25,8 +26,10 @@ function check(has64,omit=0,N=550,must=[],families=[],cap=160000,noHigh=false,pu
     for(let q=e?1:0;q<=k;q++)for(let z=0;z<=b;z++){
      const j=k-q,w=b-z;
      if(x&&pureX&&!q)continue;
+     if(x&&e&&non&&q<2)continue;
      if(i<Math.max(0,j-w)||i>2*(j+w))continue;
      const t=3**q*5**z,l=r/t;
+     if(d===x9&&(!x||t!==9||l!==1))continue;
      if(d===xAnchor&&(!x||t!==3||l!==1))continue;
      opts.push({e,x,t,l});
     }
@@ -71,9 +74,9 @@ function check(has64,omit=0,N=550,must=[],families=[],cap=160000,noHigh=false,pu
    cache.set(k,ok);return ok;
  }
  const inD0=n=>v(n,2)<=2*(v(n,3)+v(n,5))&&n===2**v(n,2)*3**v(n,3)*5**v(n,5);
- let xtail=w(0)/3n+15n*wt(24);
+ let xtail=w(0)/3n+15n*wt(non?72:24);
  for(let d=192;d<=N;d+=192)if(inD0(d/192))xtail-=wt(d/64);
- for(let d=96;d<=N;d+=192)if(inD0(d/96))xtail-=wt(d/32);
+ for(let d=non?288:96;d<=N;d+=non?576:192)if(inD0(d/(non?288:96)))xtail-=wt(d/32);
  const normalized=(o,e)=>term(e?o.t/3:o.t,o.l);
  function eligible(o){
    if(o.e){
@@ -143,6 +146,7 @@ function check(has64,omit=0,N=550,must=[],families=[],cap=160000,noHigh=false,pu
 }
 
 
-const nodes=check(true,48,650,[12,18,24,96],[6,12],50000,false,true,96);
-if(nodes!==634)throw Error("Unexpected search count: "+nodes);
-console.log({absent48:true,index96Crosses:true,nodes});
+const normal=check(true,48,650,[12,18,24,96],[6,12],50000,false,true,96);
+const nonnormal=check(true,48,650,[12,18,24,192,576],[6,12],12000,false,true,192,true,576);
+if(normal!==634 || nonnormal!==6501) throw Error("Unexpected search count: "+normal+"/"+nonnormal);
+console.log({absent48:true,index96Crosses:normal,nonnormalIndex576Exterior:nonnormal});
