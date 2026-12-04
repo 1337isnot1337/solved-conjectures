@@ -15,3 +15,5 @@ Projection intersections used here are cosets of subgroup intersections, so rest
  \qquad 3d_{\rm cross}=2d_{\rm edge}
 \]
 is realized at each of $`E_1,E_2`$. In particular, if neither half has a $`Z`$-edge, there must be at least **two distinct cross-layer visiting parts**. A single cross-layer row would otherwise require the same companion global index $`3d_{\rm cross}`$ twice, one contained in each half. This introduces a constraint not visible from the layer-footprint mass envelope alone.
+
+**Computation checkpoint.** The hosted GAP/SmallGrp pass scanning all order-192 groups and their normal kernels timed out at the connector (`-32603: MCP request timed out`) for both the A4 and the S4 target quotient. No complete census or exclusion is inferred from those calls. The results above and the S4 footprint table use only the structural subgroup arguments. A next census attempt should partition the group IDs or classify candidate normal Sylow subgroups and order-three actions first.
