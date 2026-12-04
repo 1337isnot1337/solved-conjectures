@@ -29,3 +29,7 @@ If 144 is absent, charge another $`1/144`$. If present, it projects to index 48 
 Finally any actual partition must use a two-point mask at $`p`$. If only singleton masks occur there, all local indices are distinct because the scale is uniformly 96, contradicting the established odd-quotient theorem unless one part fills the whole fiber. The latter would duplicate the already used global index 96. This will rule out order-96 geometries in which no order-two coset connects $`p`$ to $`X`$.
 
 The full conjecture remains open. No reservation or PR.
+
+## Index 144 is mandatory
+
+With 54 and 72 required and the $`36\cdot5^j`$ family removed, the [omitted-144 checker](check_pure_three_32_force144.js) closes at cutoff 2,100, retaining the full permitted tail. The normal and nonnormal relative index-3 runs exhaust 1,346 and 110,937 nodes. Thus 144 occurs and the $`72\cdot5^j`$ family is absent unconditionally in this branch.
