@@ -18,3 +18,9 @@ Write $`\rho=t\ell`$ for the relative index within the remaining fiber over $`p`
 | 12 | $`384\rho`$ | $`192\rho,\quad 3\mid t`$ |
 
 The factor 3 in the odd index of a crossing comes from the same odd-source-6 restriction in E. The whole p-fiber has mass $`1/384`$; unless an actual index-384 singleton with finite-layer index 12 fills it, its nontrivial restricted partition requires a repeated $`\rho`$ by quotient minimality. Among distinct global indices in this table the ratio must be 2, 3 or 6. Moreover if 384 visits p using a singleton with finite-layer index 4, its lower index is a universal index-three odd-radical slice, and every other visitor to p must have $`3\mid t`$. These alternatives are stricter than the original four-coordinate relaxation. No reservation or PR.
+
+## Consequences once 384 is present
+
+If 384 reaches X, it is an exterior singleton, since only 192 can cross among these pure dyadic-times-three indices. It either has finite-layer index 4 and gives a universal odd index-three slice at p, or has finite-layer index 12 and fills one of the seven available finite coordinates. In the first case no 128-times-five row is possible: it cannot enter E and would have exterior finite-layer index 4, passing through p without the required factor 3 in its odd index. The same exclusion applies in the second case if 384 fills p, since no index-four visitor can reach p at all.
+
+The [96-times-five necessary crossing](a5-order384-v4-third-doubling-and-96-ray.md#if-the-96-times-five-ray-occurs-a-mixed-five-edge-is-mandatory) then gives a sharper trichotomy for that ray when 384 occurs: if 384 lies in E, the ray is excluded by local coprimality; if 384 fills p, it is excluded because its necessary mixed-five edge has finite-layer index 4 and would meet p; the remaining placements are 384 as a projected index-four singleton, or projected index twelve at one of the other six free coordinates. No claim that 384 is mandatory is used.
