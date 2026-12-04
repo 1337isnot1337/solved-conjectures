@@ -1,0 +1,131 @@
+
+const gcd=(a,b)=>b?gcd(b,a%b):a;
+const lcm=(a,b)=>a/gcd(a,b)*b;
+const v=(n,p)=>n%p?0:1+v(n/p,p);
+function check(normal,shape,N) {
+ const rows=[],forced=new Set([18,27,36]);
+ const omitted=[3,6,9,12,18,24,...shape===0?[48]:[]];
+ const anchors=[3,6,9,12,24,...shape===0?[48]:[]];
+ const fact=(r,cap2,cap3,need=1)=>{
+   const u=v(r,2),j=v(r,3),w=v(r,5), out=[];
+   for(let x=0;x<=Math.min(u,cap2);x++)for(let y=0;y<=Math.min(j,cap3);y++)
+    for(let z=0;z<=w;z++){
+     const t=2**x*3**y*5**z, i=u-x,b=j-y,c=w-z;
+     if(t%need===0&&Math.max(0,b-c)<=i&&i<=2*(b+c))out.push([t,r/t]);
+    }
+   return out;
+ };
+ const lowEdges=[[0,2],[0,3],[1,2],[1,3]];
+ const topMasks=[[0],[1],[2],[0,1],[0,2],...shape===2?[[3],[2,3],[1,3]]:[]];
+ const topH=m=>m.length===1?6:3;
+ const fac=n=>[v(n,2),v(n,3),v(n,5)];
+ const lowMasks=normal?[[0],[1]]:[[0],[1],[2],[3],...lowEdges];
+ const lowH=m=>normal||m.length===2?3:6;
+ const cardinal=normal?2:4;
+ const permutations = a=>a.length?a.flatMap((x,i)=>permutations(a.filter((_,j)=>i!==j)).map(b=>[x,...b])):[[]];
+ const graphMaps=permutations(Array.from({length:cardinal},(_,i)=>i)).filter(m=>normal||(m[0]<2)===(m[1]<2));
+ function keyfor(z){return z.at.reduce((s,p)=>s|(1<<(p%cardinal)),0);}
+ function canonical(z,sm){const k=keyfor(z);return sm.every(m=>z.at.reduce((s,p)=>s|(1<<m[p%cardinal]),0)>=k);}
+
+ for(let d=4;d<=N;d++){
+   if(anchors.includes(d)||shape!==0&&d===48||d%3)continue;
+   const [u,j,w]=fac(d/3);
+   if(2**u*3**j*5**w!==d/3||u>4+2*(j+w))continue;
+   if(w>0&&omitted.includes(d/5**w))continue;
+   const options=[];
+   for(const m of topMasks){
+    const h=topH(m);if(d%h!==0)continue;
+    const px=shape===1?4:8, r=d/h, hasX=m.some(p=>p>=2), meetsU=m[0]<2, need=(hasX?px:1)*(meetsU?3:1);
+    for(const [t,l] of fact(r,3,v(r,3),need)){
+     let opts=[[]];
+     for(const p of m){
+      const q=p>=2?[{at:[2*cardinal+p-2],t:t/px,l}]:lowMasks.filter(m=>t%lowH(m)===0).map(m=>({at:m.map(i=>p*cardinal+i),t:t/lowH(m),l}));
+      opts=opts.flatMap(o=>q.map(z=>[...o,z]));
+     }
+     options.push(...opts);
+    }
+   }
+   rows.push({d,options});
+ }
+ const unit=[6,24,48,96,36,72,192,3*836*16,16,...rows.map(o=>o.d)].map(BigInt).reduce(lcm,1n);
+ // E minus F65,F125,F245,F95,F185,F485 and the any absence of 48; no 3-part cap.
+ let slack=unit/6n-5n*(unit/64n)+725n*(unit/(16n*836n));
+ for(const d of [24,48,96,36,72,shape===0?192:48])slack-=unit/BigInt(d);
+ for(const r of rows)r.w=unit/BigInt(r.d);
+ const lanes=Array.from({length:2*cardinal+(shape===2?2:1)},()=>[]), wt=n=>unit/BigInt(n);
+ const sums=lanes.map(()=>0n);
+ const intersect=(a,b)=>gcd(a.t,b.t)===1&&gcd(a.l,b.l)===1;
+ const lc=new Map();
+ function local(terms){
+   if(terms.length<2)return true;
+   const k=terms.map(z=>z.t+"."+z.l).sort().join(",");
+   if(lc.has(k))return lc.get(k);
+   let ok=terms.reduce((m,z)=>m+wt(z.t*z.l),0n)<=unit;
+   for(let i=0;i<terms.length&&ok;i++)for(let j=0;j<i;j++)if(intersect(terms[i],terms[j])){ok=false;break;}
+   if(ok){
+    const anchor=terms.find(z=>z.l===1&&(z.t===2||z.t===3));
+    if(anchor){
+      const p=anchor.t, rest=terms.filter(z=>z!==anchor).sort((a,b)=>a.t*a.l-b.t*b.l);
+      function shape(n,options){
+        const L=Array.from({length:n},()=>[]);
+        function add(i){
+          if(i===rest.length)return true;
+          const z=rest[i];
+          for(const m of options){
+            const h=n===4&&m.length===1?6:p;if(z.t%h)continue;
+            for(const x of m)L[x].push({t:z.t/h,l:z.l});
+            const f=m.every(x=>local(L[x]))&&add(i+1);
+            for(const x of m)L[x].pop();
+            if(f)return true;
+          }
+          return false;
+        }
+        return add(0);
+      }
+      ok=p===2?shape(1,[[0]]):(shape(2,[[0],[1]])||shape(4,[[0],[1],[2],[3],...lowEdges]));
+    }
+   }
+   lc.set(k,ok);return ok;
+ }
+ const valid=o=>o.every(z=>z.at.every(p=>sums[p]+wt(z.t*z.l)<=unit&&local([...lanes[p],z])));
+ let nodes=0;
+ function dfs(rr,s,path,maps){
+   ++nodes;
+   if(s<0n)return;
+   let cand=null,score=Infinity;
+   const left=[];
+   for(const r of rr) {
+     if(!r.options.length){
+       if(forced.has(r.d))return;
+       s-=r.w;
+     }else left.push(r);
+   }
+   if(s<0n)return;
+   if(!left.length)throw Error(JSON.stringify({open:true,path,slack:Number(s)/Number(unit)}));
+   for(const r of left){
+     const q=(r.options.length+1)*r.d*(forced.has(r.d)||r.w>s?1:1e6);
+     if(q<score){score=q;cand=r;}
+   }
+   const rest=left.filter(x=>x!==cand);
+   if(!forced.has(cand.d)&&cand.w<=s)dfs(rest,s-cand.w,path,maps);
+   for(const o of cand.options){
+     if(o.some(z=>z.at[0]<2*cardinal&&!canonical(z,maps[Math.floor(z.at[0]/cardinal)])))continue;
+     const next=maps.slice();
+     for(const z of o)if(z.at[0]<2*cardinal){
+       const k=keyfor(z), side=Math.floor(z.at[0]/cardinal);
+       next[side]=next[side].filter(m=>z.at.reduce((s,p)=>s|(1<<m[p%cardinal]),0)===k);
+     }
+     for(const z of o)for(const p of z.at){lanes[p].push(z);sums[p]+=wt(z.t*z.l);}
+     dfs(rest.map(r=>({...r,options:r.options.filter(valid)})),s,[...path,[cand.d,o.map(z=>[z.at,z.t,z.l])]],next);
+     for(const z of o)for(const p of z.at){lanes[p].pop();sums[p]-=wt(z.t*z.l);}
+   }
+ }
+ if([...forced].some(d=>!rows.some(r=>r.d===d)))throw Error("missing mandatory row");
+ dfs(rows,slack,[],[graphMaps,graphMaps]);return nodes;
+}
+
+
+for(const shape of [1,2,0])for(const normal of [true,false]){
+ const N=shape===0?1200:450;
+ console.log(shape,normal?"normal":"nonnormal",N,check(normal,shape,N));
+}
