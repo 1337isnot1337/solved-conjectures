@@ -13674,7 +13674,14 @@ run_cmd do
     `ChenKhareSahi.Jack.Source.checked_samples,
     `ChenKhareSahi.Jack.Source.completion_family,
     `ChenKhareSahi.Jack.Source.exclude_target,
-    `ChenKhareSahi.Jack.Source.conjecture4_unit_parameter_counterexample]
+    `ChenKhareSahi.Jack.Source.conjecture4_unit_parameter_counterexample,
+    `BressoudGoulden.main,
+    `BressoudGoulden.family_not_unimodal,
+    `BressoudGoulden.family_coeff_diff,
+    `BressoudGoulden.family_coeff_symm,
+    `FtzGamma.main,
+    `FtzGamma.group_gammaNonneg,
+    `FtzGamma.Cone.gammaNonneg]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

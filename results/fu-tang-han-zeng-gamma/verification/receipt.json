@@ -1,0 +1,238 @@
+{
+  "schema": "target-complete-closure-verification-v1",
+  "started_at": "2026-12-03T21:09:53.456597+00:00",
+  "finished_at": "2026-12-03T21:12:11.202495+00:00",
+  "root": "Conjectures.FuTangHanZengGamma",
+  "project_modules": [
+    "Conjectures.FuTangHanZengGamma",
+    "Conjectures.FuTangHanZengGamma.Ballot",
+    "Conjectures.FuTangHanZengGamma.Cone",
+    "Conjectures.FuTangHanZengGamma.Encoding",
+    "Conjectures.FuTangHanZengGamma.GroupSum",
+    "Conjectures.FuTangHanZengGamma.Groups",
+    "Conjectures.FuTangHanZengGamma.Main",
+    "Conjectures.FuTangHanZengGamma.Statement",
+    "Conjectures.FuTangHanZengGamma.Weights",
+    "Conjectures.FuTangHanZengGamma.Words"
+  ],
+  "required_endpoints": [
+    "FtzGamma.Conjecture",
+    "FtzGamma.main",
+    "FtzGamma.group_gammaNonneg",
+    "FtzGamma.Cone.gammaNonneg"
+  ],
+  "source_sha256": {
+    "lean/Conjectures/FuTangHanZengGamma.lean": "ff335ac485119b7d6e06f7e746cc8fb15e7dd68d9323030a5ed3321c28ca97a4",
+    "lean/Conjectures/FuTangHanZengGamma/Ballot.lean": "58089980f6748524941c81d2653e81edbc67064721f4a73aa39daf53c9440964",
+    "lean/Conjectures/FuTangHanZengGamma/Cone.lean": "758342825cb108726d1b377ecf855f2b2ea06359e9ae14b8f2ef0ca1314cfb7b",
+    "lean/Conjectures/FuTangHanZengGamma/Encoding.lean": "3bd56be197447439d65d0731748e2622f8e473c604338f23a371d83c6cc64492",
+    "lean/Conjectures/FuTangHanZengGamma/GroupSum.lean": "e2c5fbe6a79b281859e9165a53cd4ede2a7810c28c9231062af94c9bad05321e",
+    "lean/Conjectures/FuTangHanZengGamma/Groups.lean": "96cea2085e4f99122c3a4939b49b77984e5b19480e418dc73e5f8e39d72e6bc8",
+    "lean/Conjectures/FuTangHanZengGamma/Main.lean": "a36b807dc4b543421dadf0635f603b308e11f29212f888c451cf2614a5c61d11",
+    "lean/Conjectures/FuTangHanZengGamma/Statement.lean": "25ae4335445ba2fdecf3132791a241ca0b562005a8014899bbb2857331f691da",
+    "lean/Conjectures/FuTangHanZengGamma/Weights.lean": "ef1bfe71574acbfb212f7912c3e13b25822e69434bb658474f4730d746f46256",
+    "lean/Conjectures/FuTangHanZengGamma/Words.lean": "16670872d0f4ad6edb3d4bee1eb823f7dd42b7da2856807757e707d58e554024"
+  },
+  "input_sha256": {
+    "lean/Conjectures/FuTangHanZengGamma.lean": "ff335ac485119b7d6e06f7e746cc8fb15e7dd68d9323030a5ed3321c28ca97a4",
+    "lean/Conjectures/FuTangHanZengGamma/Ballot.lean": "58089980f6748524941c81d2653e81edbc67064721f4a73aa39daf53c9440964",
+    "lean/Conjectures/FuTangHanZengGamma/Cone.lean": "758342825cb108726d1b377ecf855f2b2ea06359e9ae14b8f2ef0ca1314cfb7b",
+    "lean/Conjectures/FuTangHanZengGamma/Encoding.lean": "3bd56be197447439d65d0731748e2622f8e473c604338f23a371d83c6cc64492",
+    "lean/Conjectures/FuTangHanZengGamma/GroupSum.lean": "e2c5fbe6a79b281859e9165a53cd4ede2a7810c28c9231062af94c9bad05321e",
+    "lean/Conjectures/FuTangHanZengGamma/Groups.lean": "96cea2085e4f99122c3a4939b49b77984e5b19480e418dc73e5f8e39d72e6bc8",
+    "lean/Conjectures/FuTangHanZengGamma/Main.lean": "a36b807dc4b543421dadf0635f603b308e11f29212f888c451cf2614a5c61d11",
+    "lean/Conjectures/FuTangHanZengGamma/Statement.lean": "25ae4335445ba2fdecf3132791a241ca0b562005a8014899bbb2857331f691da",
+    "lean/Conjectures/FuTangHanZengGamma/Weights.lean": "ef1bfe71574acbfb212f7912c3e13b25822e69434bb658474f4730d746f46256",
+    "lean/Conjectures/FuTangHanZengGamma/Words.lean": "16670872d0f4ad6edb3d4bee1eb823f7dd42b7da2856807757e707d58e554024",
+    "lean/lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lean/lake-manifest.json": "02e7d705d4ea86c9cfdc22f5eceb2b5bbe5a2c14806c1f3b0f6f1c251c6f2953",
+    "lean/lakefile.toml": "609df590851cb55d2d2c52fd2037e463273a1a69d3c766a00d486cf81163a089",
+    "scripts/audit_lean_all_owned.py": "53c289baad523164bbef5561910fcdc44bc40efba2b8efe8e7212c30db3a663f",
+    "scripts/replay_lean.py": "ca27aa5f65ad92200842b797e39abf218b19403ae1f83996f7dc4b4d96970e85",
+    "scripts/verify_lean_target.py": "78f83c010458a176183863d3273b0ce7bd547f8000c13cf220e5c02cb96ae065"
+  },
+  "lean_toolchain": "leanprover/lean4:v4.35.0",
+  "manifest_sha256": "02e7d705d4ea86c9cfdc22f5eceb2b5bbe5a2c14806c1f3b0f6f1c251c6f2953",
+  "commands": [
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/FuTangHanZengGamma/Statement.olean",
+        "Conjectures/FuTangHanZengGamma/Statement.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.FuTangHanZengGamma.Statement.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/FuTangHanZengGamma/Cone.olean",
+        "Conjectures/FuTangHanZengGamma/Cone.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.FuTangHanZengGamma.Cone.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/FuTangHanZengGamma/Ballot.olean",
+        "Conjectures/FuTangHanZengGamma/Ballot.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.FuTangHanZengGamma.Ballot.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/FuTangHanZengGamma/Weights.olean",
+        "Conjectures/FuTangHanZengGamma/Weights.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.FuTangHanZengGamma.Weights.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/FuTangHanZengGamma/Words.olean",
+        "Conjectures/FuTangHanZengGamma/Words.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.FuTangHanZengGamma.Words.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/FuTangHanZengGamma/Encoding.olean",
+        "Conjectures/FuTangHanZengGamma/Encoding.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.FuTangHanZengGamma.Encoding.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/FuTangHanZengGamma/Groups.olean",
+        "Conjectures/FuTangHanZengGamma/Groups.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.FuTangHanZengGamma.Groups.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/FuTangHanZengGamma/GroupSum.olean",
+        "Conjectures/FuTangHanZengGamma/GroupSum.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.FuTangHanZengGamma.GroupSum.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/FuTangHanZengGamma/Main.olean",
+        "Conjectures/FuTangHanZengGamma/Main.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.FuTangHanZengGamma.Main.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/FuTangHanZengGamma.olean",
+        "Conjectures/FuTangHanZengGamma.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.FuTangHanZengGamma.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "results/fu-tang-han-zeng-gamma/verification/TargetAudit.lean"
+      ],
+      "exit_code": 0,
+      "log": "audit.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "python3",
+        "<repo>/scripts/replay_lean.py",
+        "--root",
+        "Conjectures.FuTangHanZengGamma"
+      ],
+      "exit_code": 0,
+      "log": "replay.log"
+    }
+  ],
+  "all_owned_audit": {
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "declarations": 813,
+    "modules": 10,
+    "private_declarations": 7,
+    "raw_declarations": 813,
+    "required": 4,
+    "tag": "passed",
+    "theorems": 713
+  },
+  "full_repository_gate": "not run by this target-scoped helper",
+  "status": "PASS"
+}

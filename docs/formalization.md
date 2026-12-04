@@ -1,5 +1,13 @@
 # Full formalization campaign
 
+## Bressoud–Goulden’s unimodality conjecture
+
+Complete for the disproof. The statement defines tournaments on `Fin n`, the word set $`\mathcal M(a)`$, the statistics $`\mathrm{INV}_T`$ and $`\mathrm{MAJ}_T`$ as sums over two-letter subwords, the generating polynomials in $`\mathbb N[q]`$ and unimodality. `BressoudGoulden.main` proves the negation of the conjecture by evaluating the 1680-word enumeration with the kernel, and `BressoudGoulden.family_not_unimodal` proves the symbolic family $`a=(1,1,1,1,m)`$, $`m\ge4`$. The development was contributed by @Krabs-dev and is archived as [DOI 10.5281/zenodo.24799713](https://doi.org/10.5281/zenodo.24799713). [Lean scope and receipt](../results/bressoud-goulden-unimodality/README.md#lean-verification).
+
+## Fu–Tang–Han–Zeng’s gamma-positivity conjecture for 123-avoiding derangements
+
+Complete for Conjecture 5.11. The statement defines 123-containment, excedances and $`G_n\in\mathbb Z[X]`$ for permutations of `Fin n`, and asks for natural $`\gamma`$-coefficients with a positive central coefficient for even $`n\ge2`$. The proof encodes each 123-avoiding derangement by two words, splits the derangements into groups, and shows each group polynomial lies in a cone of $`\gamma`$-nonnegative weights. The development was contributed by @Krabs-dev and is archived as [DOI 10.5281/zenodo.24798586](https://doi.org/10.5281/zenodo.24798586). [Lean scope and receipt](../results/fu-tang-han-zeng-gamma/README.md#lean-verification).
+
 ## Erdős’s one-third pinned-distance conjecture
 
 Lean proves that, for every sufficiently large planar set with no three collinear or no four cocircular, the average and the maximum number of distinct positive distances from a site both exceed one third of the set size by a fixed positive proportion. The same constants work under either hypothesis. [Proof correspondence](../results/erdos-general-position-pinned-distances/FORMALIZATION.md).
