@@ -31,3 +31,9 @@ The [standalone checker](check_pure_three_128_no96_no192_exterior.js) uses all f
 | (24,13) | 7833 | 21 | 7833 | 21 |
 
 All 32 runs either have no possible paired subgroup or exhaust the masks, 28,912 search nodes total. Only the forced small rows were placed in the checker; the capacity debit before that step already includes an upper bound for the entire infinite tail.
+
+## Lower-core consequence
+
+The index-144 bridge itself is universal in the simple layer: its exterior normalized index is six, and the true projected index is a multiple of six. The index-288 row is also universal: its exterior normalized index is six if wholly exterior or twelve if bridging, and the only allowed simple factor after extracting the required projected factors is one.
+
+In the nonnormal lower degree-three action the lower core must have conjugacy orbit of size one. Indeed the [orbit-three bridge lemma](a5-seventh-factor-of-two-no48-exterior-action.md#conjugacy-orbit-of-the-lower-action-an-additional-projected-factor-of-3) requires every bridge's right $`T`$-subgroup to have index divisible by nine in $`T`$ when the orbit has size three. The bridge 144 crosses a single interior top fiber and its right $`T`$-subgroup has index $`144/6=24`$, which has only one factor of three. Therefore the nonnormal lower action induces a genuine quotient $`S_3\times S_3`$ as in the same lemma. This uses neither full projection of 27 nor the order-384 choice.
