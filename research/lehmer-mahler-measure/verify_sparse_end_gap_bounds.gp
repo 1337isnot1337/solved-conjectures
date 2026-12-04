@@ -93,3 +93,43 @@ check_factors(P, lower_bound) = {
   );
   print(comparisons," bilinear inversions, ",salems," five-term Salem hosts and ",radicals," normalized radical sections passed.")
 }
+
+\\ A genuine pair of distinct witnesses and the power extraction exception.
+{
+  my(h=x^4-x^3-x^2-x+1, rows=[[1,4,-1,1,-2],[2,3,1,1,-2],[2,10,-1,1,-3],[3,10,1,1,-5]]);
+  my(forms=List(),pairs=0,branches=0);
+  for(i=1,#rows,
+    my(r=rows[i],a=r[1],b=r[2],s=r[3],A=r[4],B=r[5]);
+    my(f=A+B*x^a+s*x^b*(B+A*x^a));
+    if(f%h!=0 || deriv(f)%h==0,error("rectangle factor or multiplicity"));
+    listput(forms,f)
+  );
+  if(forms[1]!=(1-x)*h || forms[2]!=(1+x)*h,error("two nonscalar-associated hosts"));
+  for(i=1,#forms,for(j=1,i-1,
+    if(gcd(forms[i],forms[j])%h!=0 || forms[i]==forms[j] || forms[i]==-forms[j],error("shared Salem factor"));
+    pairs++
+  ));
+  for(b=3,28,
+    my(N=2*x-1,D=x-2,f=D*x^b-N);
+    for(hp=2,5,
+      my(w=D^hp*x^(hp*b)-N^hp);
+      my(lifted=subst(w,x,x^hp), branch=subst(D,x,x^hp)*x^(hp*b)-subst(N,x,x^hp));
+      if(w%f!=0 || lifted%branch!=0 || poldegree(gcd(lifted/branch,branch))!=0,error("recovering a primitive graph branch"));
+      branches++
+    )
+  );
+  print(pairs," distinct four-term witness pairs and ",branches," common-power graph sections passed.")
+}
+
+{
+  my(checks=0);
+  forstep(r=-3,3,1,for(d=1,3,if(r==0 || abs(r)==d || gcd(r,d)>1,next);
+    forstep(sig=-1,1,2,for(j=1,6,
+      my(t=x^j, P=r*d+sig*(d^2-r^2)*t-r*d*t^2, B=d^2-r^2*t^2);
+      if(P*subst(P,x,1/x)!=B*subst(B,x,1/x),error("five-term graph inversion"));
+      if(P+y*B!=(d-sig*r*t)*(r+sig*d*t+y*(d+sig*r*t)),error("wrong surviving rectangle"));
+      checks++
+    ))
+  ));
+  print(checks," binomial-trinomial graph factorizations passed.")
+}
