@@ -154,7 +154,7 @@ p(k)=\lfloor k/6\rfloor+1-\mathbf{1}_{k\equiv1\ (6)},\qquad \pi(k)=\lfloor k/3\r
 ```
 We have $`(1-q)G(a,3)=\prod_{i=1}^3(1-q^{a+i})/((1-q^2)(1-q^3))`$, and the products of two or more factors $`q^{a+i}`$ have degree at least $`2a+3>\lfloor(3a+1)/2\rfloor`$. Since $`q(1+q+q^2)/((1-q^2)(1-q^3))=q/((1-q)(1-q^2))`$ and $`q(1+q+q^2)/((1-q)(1-q^3))=q/(1-q)^2`$, we obtain, for $`0\le k\le\lfloor D'/2\rfloor`$,
 ```math
-H(k)=p(k)-\max\bigl(0,\lfloor(k-a+1)/2\rfloor\bigr)\ \ (\sigma=0),\qquad
+H(k)=p(k)-\max(0,\lfloor(k-a+1)/2\rfloor)\ \ (\sigma=0),\qquad
 H(k)=\pi(k)-\max(0,k-a)\ \ (\sigma=1).
 ```
 Write $`k_s=a+i`$ and $`k_t=a+j`$; then $`i-j=d-s>0`$ and $`i+j=a+\sigma+1-d\ge\sigma`$. We must show $`H(a+i)\le H(a+j)`$.
@@ -195,13 +195,13 @@ Define integers $`E(k)`$, $`k\in\mathbb{Z}`$, by
 ```
 Expanding the numerator of $`(1-q)^2G(a,b)=\prod_{i=1}^b(1-q^{a+i})\cdot(1-q)^2/\prod_{i=1}^{b}(1-q^i)`$, we get for every $`v\in\mathbb{Z}`$
 ```math
-[q^v](1-q)^2G(a,b)=\sum_{J\subseteq\{1,\dots,b\}}(-1)^{|J|}\,E\Bigl(v-\sum_{i\in J}(a+i)\Bigr).
+[q^v](1-q)^2G(a,b)=\sum_{J\subseteq\{1,\dots,b\}}(-1)^{|J|}\,E(v-\sum_{i\in J}(a+i)).
 ```
 
 **Lemma 4.1.** For every $`\rho\in\{0,\dots,\ell-1\}`$ there is a polynomial $`\Pi_\rho`$ of degree at most $`p`$ such that $`E(k)=\Pi_\rho(k)`$ for all $`k\ge0`$ with $`k\equiv\rho\pmod\ell`$. Put $`X=X(k)=2k+B-2`$ and $`c_b=2^p\,b!\,p!`$, and write $`c_b\Pi_\rho(k)-X^p=\sum_{j\le p}\alpha_{\rho,j}X^j`$. Then $`\alpha_{\rho,p}=0`$ for all $`\rho`$, and with the numbers $`e_j`$ of Table 1,
 ```math
 \tag{3}
-\bigl|c_b\,E(k)-X_+^p\bigr|\le\sum_{j=0}^{p-1}e_j\,X_+^j\qquad\text{for all }k\in\mathbb{Z} .
+|c_b\,E(k)-X_+^p|\le\sum_{j=0}^{p-1}e_j\,X_+^j\qquad\text{for all }k\in\mathbb{Z} .
 ```
 
 *Proof.* The series $`(1-q^\ell)^{p+1}\sum_kE(k)q^k=(1-q)^2(1-q^\ell)^{b-2}/\prod_{i=1}^b(1-q^i)`$ is a polynomial: a primitive $`m`$-th root of unity ($`m\le b`$, so $`m\mid\ell`$) is a root of the denominator of multiplicity $`\lfloor b/m\rfloor`$, and of the numerator of multiplicity $`b`$ if $`m=1`$ and $`b-2\ge\lfloor b/m\rfloor`$ if $`m\ge2`$. Its degree is $`(p+1)\ell+2-B<(p+1)\ell`$. Hence $`\sum_{t=0}^{p+1}(-1)^t\binom{p+1}{t}E(k-t\ell)=0`$ for $`k\ge(p+1)\ell`$, i.e. for each $`\rho`$ the sequence $`u(n)=E(\rho+n\ell)`$, $`n\ge0`$, has vanishing $`(p+1)`$-st forward differences. Thus $`u`$ is a polynomial in $`n`$ of degree $`\le p`$, determined by $`u(0),\dots,u(p)`$, and $`\Pi_\rho`$ exists. The coefficients $`\alpha_{\rho,j}`$ are obtained by interpolating the values $`c_bE(k)-X(k)^p`$ at the $`p+1`$ ranks $`k=\rho+n\ell`$, $`0\le n\le p`$, which are computed from the partition counts $`[q^k]\prod_{i\le b}(1-q^i)^{-1}`$, $`k<(p+1)\ell`$. This exact rational computation gives $`\alpha_{\rho,p}=0`$ for every $`\rho`$ and $`\max_\rho|\alpha_{\rho,j}|\le e_j`$ for $`j<p`$. For $`k\ge0`$ we have $`X>0`$, so (3) follows. For $`k<0`$, $`E(k)=0`$ and $`X_+\le B-4`$, and $`(B-4)^p\le e_0`$ (for $`b\le9`$ the maximum of $`|\alpha_{\rho,0}|`$ already exceeds $`(B-4)^p`$; for $`b=10`$ the table gives $`e_0=51^7=(B-4)^p`$).
@@ -224,29 +224,29 @@ Constants of Section 4: $`\ell=\mathop{\mathrm{lcm}}(1,\dots,b)`$, the threshol
 
 For $`l\ge1`$ let $`\beta_l`$ be the density of the sum of $`l`$ independent random variables uniform on $`[-\frac12,\frac12]`$ (a centred cardinal B-spline); thus $`\beta_1=\mathbf{1}_{[-1/2,1/2]}`$. For $`l\ge2`$, inclusion–exclusion on the cube $`[0,1]^l`$ cut by $`\sum x_i\le y`$, followed by differentiation, gives
 ```math
-\beta_l(z)=\frac1{(l-1)!}\sum_{r=0}^{l}(-1)^r\binom lr\Bigl(z+\frac l2-r\Bigr)_+^{l-1}.
+\beta_l(z)=\frac1{(l-1)!}\sum_{r=0}^{l}(-1)^r\binom lr(z+\frac l2-r)_+^{l-1}.
 ```
 The function $`\beta_l`$ is even; $`\beta_{l+1}(z)=\int_{z-1/2}^{z+1/2}\beta_l`$, so $`\beta_{l+1}'(z)=\beta_l(z+\frac12)-\beta_l(z-\frac12)`$ (everywhere if $`l\ge2`$); by induction from $`\beta_1`$, $`\beta_l`$ is nonincreasing on $`[0,\infty)`$, and $`\beta_l`$ is of class $`C^{l-2}`$ for $`l\ge2`$. For $`l\ge4`$,
 ```math
-\beta_l''(z)=\frac1{(l-3)!}\sum_{r=0}^{l}(-1)^r\binom lr\Bigl(z+\frac l2-r\Bigr)_+^{l-3}
+\beta_l''(z)=\frac1{(l-3)!}\sum_{r=0}^{l}(-1)^r\binom lr(z+\frac l2-r)_+^{l-3}
 =\beta_{l-2}(z+1)-2\beta_{l-2}(z)+\beta_{l-2}(z-1).
 ```
 
 **Lemma 4.2.** Let $`5\le b\le10`$, $`0\le\delta\le1`$ and $`0\le x\le\delta/2`$. Then
 ```math
-p!\bigl(\beta_b''(x)+\beta_b''(x-\delta)\bigr)\le-m_b,\qquad
-m_b=2\,p!\min_{0\le i<16}\Bigl(\beta_{b-2}\bigl(\tfrac{i+1}{16}\bigr)-\beta_{b-2}\bigl(1+\tfrac{i}{16}\bigr)\Bigr),
+p!(\beta_b''(x)+\beta_b''(x-\delta))\le-m_b,\qquad
+m_b=2\,p!\min_{0\le i<16}(\beta_{b-2}(\tfrac{i+1}{16})-\beta_{b-2}(1+\tfrac{i}{16})),
 ```
 and the values of $`m_b`$ are those of Table 1; in particular $`m_b>0`$.
 
 *Proof.* Since $`\beta_b''(z)=\beta_{b-1}'(z+\frac12)-\beta_{b-1}'(z-\frac12)`$,
 ```math
-\beta_b''(x)+\beta_b''(x-\delta)=\Bigl[\beta_{b-1}'\bigl(x+\tfrac12\bigr)-\beta_{b-1}'\bigl(x-\delta-\tfrac12\bigr)\Bigr]
-+\Bigl[\beta_{b-1}'\bigl(x-\delta+\tfrac12\bigr)-\beta_{b-1}'\bigl(x-\tfrac12\bigr)\Bigr].
+\beta_b''(x)+\beta_b''(x-\delta)=[\beta_{b-1}'(x+\tfrac12)-\beta_{b-1}'(x-\delta-\tfrac12)]
++[\beta_{b-1}'(x-\delta+\tfrac12)-\beta_{b-1}'(x-\tfrac12)].
 ```
 In the second bracket, $`-\frac12\le x-\frac12\le x-\delta+\frac12\le\frac12`$. For $`|z|\le\frac12`$ we have $`|z\pm1|\ge|z|`$, so $`\beta_{b-1}''(z)=\beta_{b-3}(z+1)-2\beta_{b-3}(z)+\beta_{b-3}(z-1)\le0`$ ($`\beta_{b-3}`$ is even and nonincreasing on $`[0,\infty)`$). Thus $`\beta_{b-1}'`$ is nonincreasing on $`[-\frac12,\frac12]`$ and the second bracket is $`\le0`$. In the first bracket, $`u=x+\frac12\in[\frac12,1]`$ and $`w=-(x-\delta-\frac12)\in[\frac12,\frac32]`$; as $`\beta_{b-1}'`$ is odd, the bracket equals $`\beta_{b-1}'(u)+\beta_{b-1}'(w)`$. For $`z\in[\frac12,\frac32]`$, choose $`i`$ with $`z-\frac12\in[\frac i{16},\frac{i+1}{16}]`$; then, $`\beta_{b-2}`$ being nonincreasing on $`[0,\infty)`$,
 ```math
--\beta_{b-1}'(z)=\beta_{b-2}(z-\tfrac12)-\beta_{b-2}(z+\tfrac12)\ge \beta_{b-2}\bigl(\tfrac{i+1}{16}\bigr)-\beta_{b-2}\bigl(1+\tfrac i{16}\bigr).
+-\beta_{b-1}'(z)=\beta_{b-2}(z-\tfrac12)-\beta_{b-2}(z+\tfrac12)\ge \beta_{b-2}(\tfrac{i+1}{16})-\beta_{b-2}(1+\tfrac i{16}).
 ```
 Adding the bounds for $`z=u`$ and $`z=w`$ gives the inequality. The values of $`m_b`$ are exact rational evaluations of the piecewise polynomial $`\beta_{b-2}`$.
 
@@ -270,17 +270,17 @@ c_b\,E(k')=(X_r-c_J)_+^p+\varepsilon_J,\qquad|\varepsilon_J|\le\sum_{j\lt p}e_jU
 ```
 Let $`\varphi(y)=y_+^p`$. For $`p\ge3`$, $`\varphi''(y)=p(p-1)y_+^{p-2}`$, so by Taylor’s formula $`|\varphi(X_r-c)-\varphi(X_r)+c\varphi'(X_r)|\le\binom p2c^2U_r^{p-2}`$ whenever all points between $`X_r`$ and $`X_r-c`$ are $`\le U_r`$; for $`p=2`$ the same bound holds with $`U_r^0=1`$, because $`\varphi'`$ is $`2`$-Lipschitz. By the symmetry $`i\mapsto b+1-i`$, $`\sum_{|J|=r}c_J=0`$, so the linear terms cancel, and $`\sum_{|J|=r}c_J^2=\binom{b-2}{r-1}\frac{b(b^2-1)}3`$ (expand the square, using $`\sum_{i=1}^b(2i-b-1)=0`$ and $`\sum_{i=1}^b(2i-b-1)^2=b(b^2-1)/3`$). Hence
 ```math
-\Bigl|c_b\,[q^v](1-q)^2G(a,b)-\sum_{r=0}^{b}(-1)^r\binom br(X_r)_+^p\Bigr|\le H^pR_b(H),
+|c_b\,[q^v](1-q)^2G(a,b)-\sum_{r=0}^{b}(-1)^r\binom br(X_r)_+^p|\le H^pR_b(H),
 ```
 ```math
-R_b(H)=H^{-p}\!\!\sum_{0\le r\le(b+1)/2}\Bigl(\binom br\sum_{j=0}^{p-1}e_jU_r^j
-+\binom p2\binom{b-2}{r-1}\frac{b(b^2-1)}3\,U_r^{p-2}\Bigr),
+R_b(H)=H^{-p}\!\!\sum_{0\le r\le(b+1)/2}(\binom br\sum_{j=0}^{p-1}e_jU_r^j
++\binom p2\binom{b-2}{r-1}\frac{b(b^2-1)}3\,U_r^{p-2}),
 ```
-with $`\binom{b-2}{-1}=0`$ (the terms $`r>(b+1)/2`$ of the main sum vanish since $`X_r<0`$). Writing $`H^{-p}U_r^j=H^{j-p}\bigl(\frac{b+1}2-r+\frac{r(b-r)}H\bigr)^j`$, each term of $`R_b(H)`$ is nonincreasing in $`H`$.
+with $`\binom{b-2}{-1}=0`$ (the terms $`r>(b+1)/2`$ of the main sum vanish since $`X_r<0`$). Writing $`H^{-p}U_r^j=H^{j-p}(\frac{b+1}2-r+\frac{r(b-r)}H)^j`$, each term of $`R_b(H)`$ is nonincreasing in $`H`$.
 
 For the main term, put $`z=(2v+B-2)/H-b/2`$; then $`X_r=H(z+\frac b2-r)`$ and, by the formula for $`\beta_b''`$, $`\sum_r(-1)^r\binom br(X_r)_+^p=H^p\,p!\,\beta_b''(z)`$. For $`v=k+1`$ we get $`z=x:=(2k-ab)/H`$, and for $`v=k+1-d`$ we get $`z=x-\delta`$ with $`\delta=2d/H`$. In the range considered, $`0\le x\le\delta/2`$ and $`\delta\le2(a+1)/(2a+b+1)\le1`$. By Lemma 4.2,
 ```math
-c_b\,\Delta^2P(k)\le H^p\bigl(-m_b+2R_b(H)\bigr).
+c_b\,\Delta^2P(k)\le H^p(-m_b+2R_b(H)).
 ```
 For $`a=a_b`$ one checks $`2R_b(2a_b+b+1)<m_b`$ by an exact rational computation ($`a_b`$ is the least $`a\ge b^2`$ for which this holds); by monotonicity it holds for all $`a\ge a_b`$. Hence $`\Delta^2P(k)<0`$ in the range.
 
@@ -322,13 +322,13 @@ By Lemma 2.6 (with $`Q=G(a,b)`$) it suffices to show that the integral is posit
 
 Let $`t_p=\pi/(a+1)`$. On $`[0,t_p]`$, $`g\ge0`$: indeed $`zt\le\frac d2t_p\le\frac\pi2`$, $`dt/2\le\frac\pi2`$, and every numerator $`\mathop{\mathrm{sinc}}((a+j)t/2)`$ is positive because $`Nt_p<2\pi`$, while the denominators are positive. Let $`t_0=4/(N\sqrt b)\le t_p`$ (as $`4(a+1)\le\pi N\sqrt b`$). For $`0\le t\le t_0`$ we have $`(a+j)t/2\le2/\sqrt b\le1`$, $`\mathop{\mathrm{sinc}} u\ge1-u^2/6`$ and $`\mathop{\mathrm{sinc}}(jt/2)\le1`$, hence $`\phi(t)\ge\prod_j(1-(a+j)^2t^2/24)\ge1-bN^2t^2/24\ge0`$. Also $`zt\le2/\sqrt b`$, so $`\sin(zt)\ge(1-\frac2{3b})zt`$; similarly $`\sin(t/2)\ge(1-\frac2{3b})\frac t2`$ and $`\cos(dt/2)\ge1-\frac2b`$. Integrating,
 ```math
-\int_0^{t_0}g\ge K_b\,\frac z2\int_0^{t_0}t^2\Bigl(1-\frac{bN^2t^2}{24}\Bigr)dt=K_b\,\frac{z}{N^3b^{3/2}}\cdot\frac{32}5,
-\qquad K_b=\Bigl(1-\frac2{3b}\Bigr)^2\Bigl(1-\frac2b\Bigr),
+\int_0^{t_0}g\ge K_b\,\frac z2\int_0^{t_0}t^2(1-\frac{bN^2t^2}{24})dt=K_b\,\frac{z}{N^3b^{3/2}}\cdot\frac{32}5,
+\qquad K_b=(1-\frac2{3b})^2(1-\frac2b),
 ```
 so the normalised contribution of $`[0,t_p]`$ is at least
 ```math
 \tag{5}
-\frac{32}5\Bigl(1-\frac2{3b}\Bigr)^2\Bigl(1-\frac2b\Bigr)\ \ge\ \frac{32}{5}\cdot\frac{121}{144}\cdot\frac34=\frac{121}{30}>4\qquad(b\ge8).
+\frac{32}5(1-\frac2{3b})^2(1-\frac2b)\ \ge\ \frac{32}{5}\cdot\frac{121}{144}\cdot\frac34=\frac{121}{30}>4\qquad(b\ge8).
 ```
 It remains to show that the normalised contributions of $`[t_p,\pi]`$ have absolute value less than $`4`$ in total.
 
@@ -340,27 +340,27 @@ It remains to show that the normalised contributions of $`[t_p,\pi]`$ have absol
 
 $`\square`$
 
-For $`0<t\le2\pi/N`$, all arguments $`(a+j)t/2`$ are $`\le\pi`$, and Lemma 5.2 gives $`0\le\phi(t)\le\exp\bigl(-\frac{t^2}{24}\sum_j((a+j)^2-j^2)\bigr)=e^{-ab(N+1)t^2/24}`$. Substituting $`y=Nt`$ and putting $`L=Nt_p\in[\pi,2\pi)`$, $`c=ab(N+1)/(24N^2)`$, the normalised contribution of $`[t_p,2\pi/N]`$ is at most
+For $`0<t\le2\pi/N`$, all arguments $`(a+j)t/2`$ are $`\le\pi`$, and Lemma 5.2 gives $`0\le\phi(t)\le\exp(-\frac{t^2}{24}\sum_j((a+j)^2-j^2))=e^{-ab(N+1)t^2/24}`$. Substituting $`y=Nt`$ and putting $`L=Nt_p\in[\pi,2\pi)`$, $`c=ab(N+1)/(24N^2)`$, the normalised contribution of $`[t_p,2\pi/N]`$ is at most
 ```math
-\frac{b^{3/2}}2\int_L^\infty y^2e^{-cy^2}dy\le\frac{b^{3/2}}2\Bigl(\frac L{2c}+\frac1{4c^2L}\Bigr)e^{-cL^2},
+\frac{b^{3/2}}2\int_L^\infty y^2e^{-cy^2}dy\le\frac{b^{3/2}}2(\frac L{2c}+\frac1{4c^2L})e^{-cL^2},
 ```
 by an integration by parts and $`\int_L^\infty e^{-cy^2}dy\le e^{-cL^2}/(2cL)`$. Let $`W\le a/N`$. Then $`L\le\pi/W`$, $`c\ge Wb/24`$, $`L\ge\pi`$, and $`cL^2=\frac{\pi^2ab(N+1)}{24(a+1)^2}\ge\frac{b\pi^2}{24}`$ because $`a(N+1)\ge(a+1)^2`$. Since $`e^{\pi^2/24}>\frac32`$ (from $`\pi^2/24>0.41`$ and the first four terms of the exponential series), the normalised contribution of $`[t_p,2\pi/N]`$ is at most
 ```math
 \tag{6}
-\mathcal{T}_1(W)=\frac{6\pi\sqrt b+72/(\pi\sqrt b)}{W^2}\Bigl(\frac23\Bigr)^b .
+\mathcal{T}_1(W)=\frac{6\pi\sqrt b+72/(\pi\sqrt b)}{W^2}(\frac23)^b .
 ```
 
 ### A bound far from zero
 
 Let $`u=N/b`$ and $`s=a/b=u-1\ge1`$, and let $`A_N(t)=N^{-1}\sum_{j=0}^{N-1}e^{ijt}`$; for $`0<t\le\pi`$, $`|A_N(t)|\le1/(N\sin(t/2))`$. Up to a factor of modulus $`1`$, $`\binom Nb\phi(t)`$ is the coefficient of $`X^b`$ in $`F(X)=\prod_{j=0}^{N-1}(1+Xe^{ijt})`$. By Cauchy’s estimate on $`|X|=r`$ and the arithmetic–geometric mean inequality applied to the $`N`$ numbers $`|1+Xe^{ijt}|^2=1+r^2+2\,\mathrm{Re}(Xe^{ijt})`$, whose mean is $`1+r^2+2\,\mathrm{Re}(XA_N(t))\le1+r^2+2r|A_N(t)|`$,
 ```math
-|\phi(t)|\le\frac{r^{-b}}{\binom Nb}\bigl(1+r^2+2r|A_N(t)|\bigr)^{N/2}.
+|\phi(t)|\le\frac{r^{-b}}{\binom Nb}(1+r^2+2r|A_N(t)|)^{N/2}.
 ```
 By Robbins’ form of Stirling’s formula [Robbins], $`n!=\sqrt{2\pi n}(n/e)^ne^{\eta_n}`$ with $`0<\eta_n<1/(12n)`$; hence $`\binom Nb=\sqrt{\frac N{2\pi ab}}\,\frac{N^N}{a^ab^b}\,e^{\eta_N-\eta_a-\eta_b}\ge\frac{e^{-1/(6b)}}{\sqrt{2\pi b}}\,u^b(1+\tfrac1s)^a
 \ge\frac{u^b(1+1/s)^a}{3\sqrt b}`$ for $`a\ge b\ge8`$. Choosing $`r=1/\sqrt s`$, writing $`1+r^2+2r|A_N|=(1+r^2)(1+\frac{2r|A_N|}{1+r^2})`$ and using $`1+x\le e^x`$, we obtain
 ```math
 \tag{7}
-|\phi(t)|\le3\sqrt b\;u^{-b/2}\Bigl(1+\frac1s\Bigr)^{-sb/2}\exp\bigl(b\sqrt s\,|A_N(t)|\bigr)\qquad(0\lt t\le\pi).
+|\phi(t)|\le3\sqrt b\;u^{-b/2}(1+\frac1s)^{-sb/2}\exp(b\sqrt s\,|A_N(t)|)\qquad(0\lt t\le\pi).
 ```
 
 ### The uniform case $`b\ge36`$
@@ -369,12 +369,12 @@ Here $`W=\frac12\le a/N`$ is admissible in (6).
 
 *Second tail $`[2\pi/N,\pi/b]`$.* The denominators satisfy $`jt/2\le\pi/2`$, so $`\mathop{\mathrm{sinc}}(jt/2)\ge2/\pi`$. If $`(a+j)t/2<\pi`$, Lemma 5.2 bounds the $`j`$-th quotient by $`e^{-\pi^2/24}<\frac23`$, because $`((a+j)^2-j^2)t^2/4\ge(at/2)^2\ge(\pi a/N)^2\ge\pi^2/4`$. Otherwise the quotient is at most $`\frac{1/\pi}{2/\pi}=\frac12`$. Each quotient is also at most $`\frac\pi{2}\cdot\frac{2}{at}\le\frac{2\pi}{y}`$, $`y=Nt`$. Keeping four quotients for the decay in $`y`$, the normalised contribution is at most
 ```math
-\mathcal{T}_2=\frac{b^{3/2}}2\Bigl(\frac23\Bigr)^{b-4}\int_{2\pi}^\infty y^2\Bigl(\frac{2\pi}y\Bigr)^4dy=4\pi^3b^{3/2}\Bigl(\frac23\Bigr)^{b-4}.
+\mathcal{T}_2=\frac{b^{3/2}}2(\frac23)^{b-4}\int_{2\pi}^\infty y^2(\frac{2\pi}y)^4dy=4\pi^3b^{3/2}(\frac23)^{b-4}.
 ```
 
 *Far slices.* For $`t\ge\lambda\pi/b`$ we have $`N\sin(t/2)\ge u\cdot b\sin(\lambda\pi/(2b))`$, and $`b\sin(\lambda\pi/(2b))`$ increases with $`b`$; for $`(\lambda,C)=(1,\frac23),(2,\frac13),(4,\frac15),(8,\frac1{10})`$ its values at $`b=4,6,8,16`$ respectively are at least $`1/C`$, so $`|A_N(t)|\le C/u`$. In (7), $`s\log(1+\frac1s)\ge\log2`$ for $`s\ge1`$ (the left side increases with $`s`$) and $`\sqrt s/u\le\frac12`$, so $`|\phi(t)|\le3\sqrt b\,(2u)^{-b/2}e^{Cb/2}`$. The normalised contribution of $`[\lambda\pi/b,\mu\pi/b]`$ is then at most $`\frac{N^3b^{3/2}}2\cdot\frac{(\mu^3-\lambda^3)\pi^3}{3b^3}\cdot3\sqrt b\,(2u)^{-b/2}e^{Cb/2}`$, and since $`u^{3-b/2}\le2^{3-b/2}`$, this is at most
 ```math
-4\pi^3b^2(\mu^3-\lambda^3)q_\lambda^b,\qquad(\lambda,\mu)\in\{(1,2),(2,4),(4,8)\},\quad (q_1,q_2,q_4)=\Bigl(\frac7{10},\frac35,\frac59\Bigr),
+4\pi^3b^2(\mu^3-\lambda^3)q_\lambda^b,\qquad(\lambda,\mu)\in\{(1,2),(2,4),(4,8)\},\quad (q_1,q_2,q_4)=(\frac7{10},\frac35,\frac59),
 ```
 and similarly the contribution of $`[8\pi/b,\pi]`$ is at most $`4\pi^3b^5(\frac{10}{19})^b`$. Here $`q\ge e^{C/2}/2`$ in each case: $`e^{1/6}\le\frac65`$, $`e^{1/10}\le\frac{10}9`$ and $`e^{1/20}\le\frac{20}{19}`$ follow from $`e^x\le(1-x)^{-1}`$, and $`e^{1/3}<\frac75`$ from $`e<\frac{87}{32}<(\frac75)^3`$, where $`e<\frac{87}{32}`$ is obtained by bounding the tail of the exponential series from the term $`1/4!`$ by a geometric series.
 
@@ -386,7 +386,7 @@ Assume $`u\ge T^2`$ for an integer $`T\ge4`$; then $`a/N=1-1/u\ge\frac{15}{16}`$
 
 *Second tail $`[2\pi/N,\pi/(2b)]`$.* Here $`jt/2\le\pi/4`$ and $`\mathop{\mathrm{sinc}}(jt/2)\ge1-\pi^2/96\ge\frac89`$. Let $`x=(a+j)t/2\ge\frac{15}{16}\pi`$. If $`x<\pi`$, Lemma 5.2 bounds the quotient by $`e^{-(15/16)^2\pi^2/6}<\frac3{10}`$. If $`x\ge\pi`$, then $`|\sin x|/x\le\frac14`$ (for $`x\in[\pi,4]`$, $`|\sin x|\le x-\pi\le x/4`$, and for $`x\ge4`$, $`|\sin x|\le1\le x/4`$), so the quotient is at most $`\frac14\cdot\frac98=\frac{9}{32}<\frac3{10}`$. Each quotient is also at most $`\frac98\cdot\frac2{at}\le\frac98\cdot\frac{32}{15y}=\frac{12}{5y}`$. Hence the normalised contribution is at most
 ```math
-\frac{b^{3/2}}2\int_0^\infty y^2\min\Bigl(\frac3{10},\frac{12}{5y}\Bigr)^bdy=\frac{b^{3/2}}2\,8^3\Bigl(\frac3{10}\Bigr)^b\Bigl(\frac13+\frac1{b-3}\Bigr).
+\frac{b^{3/2}}2\int_0^\infty y^2\min(\frac3{10},\frac{12}{5y})^bdy=\frac{b^{3/2}}2\,8^3(\frac3{10})^b(\frac13+\frac1{b-3}).
 ```
 With (6), the first and second tails sum to less than $`2`$ for $`11\le b\le35`$ (rational comparisons, with rational bounds for $`\pi`$ and $`\sqrt b`$; the largest value, about $`0.93`$, occurs at $`b=11`$).
 
@@ -411,9 +411,9 @@ This is a finite statement: it concerns $`14\,888`$ rectangles $`(a,b)`$ and $`2
 
 By Lemma 2.6 applied to $`Q=(1+q)^\sigma G(a,b)`$, $`D'=ab+\sigma`$, it suffices to check
 ```math
-P_{k-1}\le P_k\qquad\text{for }\Bigl\lfloor\frac{ab+\sigma}2\Bigr\rfloor\lt k\le\Bigl\lfloor\frac{ab+\sigma+d}2\Bigr\rfloor,\qquad P=P_{a,b,d}.
+P_{k-1}\le P_k\qquad\text{for }\lfloor\frac{ab+\sigma}2\rfloor\lt k\le\lfloor\frac{ab+\sigma+d}2\rfloor,\qquad P=P_{a,b,d}.
 ```
-The polynomials $`G(a,b)`$ are computed exactly, width by width, by the $`q`$-Pascal rule $`G(a+1,b)=G(a,b)+q^{a+1}G(a+1,b-1)`$ with $`G(a,0)=1`$. Polynomials with nonnegative integer coefficients are stored as single integers by Kronecker substitution, $`R\mapsto R(2^W)`$, so that each coefficient occupies a slot of $`W`$ bits; the Pascal rule and the products by $`1+q`$ and $`1+q^d`$ then become shifts and additions of integers. All coefficients of $`P_{a,b,d}`$ are at most $`P_{a,b,d}(1)\le4\binom{a+b}b`$, and the computation checks $`4\binom{a+b}b<2^{W-1}`$ for every rectangle, so no carry occurs between slots. The monotonicity of $`L`$ consecutive coefficients of $`P`$ starting at rank $`s_0`$ is tested at once: if $`x`$ is the integer formed by the slots $`s_0,\dots,s_0+L`$ of $`P(2^W)`$ and $`M=\sum_{j<L}2^{W-1}2^{Wj}`$, then each slot of $`(x\gg W)+M-(x\bmod2^{WL})`$ contains $`P_{s_0+j+1}+2^{W-1}-P_{s_0+j}`$, and its top bit is set exactly when $`P_{s_0+j}\le P_{s_0+j+1}`$; the test is $`\bigl((x\gg W)+M-(x\bmod2^{WL})\bigr)\mathbin{\&}M=M`$. The sweep uses $`W=190`$ for $`a<525`$, $`W=93`$ for $`525\le a<1089`$ (where only $`b\le13`$ is needed) and $`W=60`$ for $`1089\le a<1998`$ (where only $`b\le6`$ is needed). No violation occurs, which proves Proposition 6.1.
+The polynomials $`G(a,b)`$ are computed exactly, width by width, by the $`q`$-Pascal rule $`G(a+1,b)=G(a,b)+q^{a+1}G(a+1,b-1)`$ with $`G(a,0)=1`$. Polynomials with nonnegative integer coefficients are stored as single integers by Kronecker substitution, $`R\mapsto R(2^W)`$, so that each coefficient occupies a slot of $`W`$ bits; the Pascal rule and the products by $`1+q`$ and $`1+q^d`$ then become shifts and additions of integers. All coefficients of $`P_{a,b,d}`$ are at most $`P_{a,b,d}(1)\le4\binom{a+b}b`$, and the computation checks $`4\binom{a+b}b<2^{W-1}`$ for every rectangle, so no carry occurs between slots. The monotonicity of $`L`$ consecutive coefficients of $`P`$ starting at rank $`s_0`$ is tested at once: if $`x`$ is the integer formed by the slots $`s_0,\dots,s_0+L`$ of $`P(2^W)`$ and $`M=\sum_{j<L}2^{W-1}2^{Wj}`$, then each slot of $`(x\gg W)+M-(x\bmod2^{WL})`$ contains $`P_{s_0+j+1}+2^{W-1}-P_{s_0+j}`$, and its top bit is set exactly when $`P_{s_0+j}\le P_{s_0+j+1}`$; the test is $`((x\gg W)+M-(x\bmod2^{WL}))\mathbin{\&}M=M`$. The sweep uses $`W=190`$ for $`a<525`$, $`W=93`$ for $`525\le a<1089`$ (where only $`b\le13`$ is needed) and $`W=60`$ for $`1089\le a<1998`$ (where only $`b\le6`$ is needed). No violation occurs, which proves Proposition 6.1.
 
 *Proof of Theorems 1.3 and 1.2.* Let $`a\ge b\ge1`$ and $`d\in\{b+1,a+1\}`$. If $`b\le3`$, or $`b=4`$ and $`a\ge134`$, apply Proposition 3.1. If $`5\le b\le10`$ and $`a\ge a_b`$, apply Proposition 4.3. If $`b\ge11`$ and either $`b\ge36`$ or $`a\ge a_b`$, apply Proposition 5.1. In the remaining cases $`4\le b\le35`$ and $`b\le a<a_b^*`$, apply Proposition 6.1. This proves Theorem 1.3, and Proposition 2.4 gives Theorem 1.2.
 
