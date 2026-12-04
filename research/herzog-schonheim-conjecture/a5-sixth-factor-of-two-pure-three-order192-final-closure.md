@@ -22,6 +22,6 @@ No projected-index-3, 6, or 12 row can visit: ordinary rows in these layers lie 
 
 The resulting upper bound
 \[
- W_5(D_1)/288+2/6912<\frac{3/4}{288}+\frac2{6912}=\frac7{2304}<\frac1{288}
+ W_5(D_1)/288+2/6912<\frac{3/4}{288}+\frac2{6912}=\frac5{1728}<\frac1{288}
 \]
 cannot cover the chosen region. Thus the entire index-288 times-five ray is omitted, debiting $`1/1152>S`$. This is the final contradiction.
