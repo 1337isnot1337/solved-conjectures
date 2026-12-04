@@ -201,6 +201,8 @@ const proofs=[
  [[288,1,false],2200,[556,15882]],
  [[432,9,false],1200,[744,43873]],
  [[1296,27,false],1296,[744,45897]],
+ [[72,3,true],1200,[270,14845]],
+ [[480,1,false],2200,[940,30425]],
 ];
 for(const [w,N,expected] of proofs) {
  const counts=[run(true,N,w),run(false,N,w)];
