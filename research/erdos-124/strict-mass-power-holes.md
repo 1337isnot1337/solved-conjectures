@@ -79,7 +79,12 @@ coins and $S$, and $S<2y$. Use the
 with least reserved label $u=y$, and the fixed tail cost
 eventually negligible. The necessary surplus threshold
 is $2y+2m+C_s$ for some small fixed fractional margin $m/y$.
-After the initial cluster, on a fixed normalized horizon
+Cuts up to the last reserved label have deficit at most the cut
+value, less than the cover length. From that label until the
+end of the cluster, the three chosen rays have already passed
+their initial coins; each contributes at least $1-O_D(\\varepsilon)$
+to the normalized nonnegative offset sum, so the surplus still
+exceeds the threshold. After the initial cluster, on a fixed normalized horizon
 the aligned bound $F_0(n)\ge1+\sigma$ persists with
 strict room (the comparison also holds at noninteger
 aligned cuts by rounding up). Beyond a sufficiently large
