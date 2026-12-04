@@ -60,7 +60,7 @@ Moreover $`\epsilon`$ is itself a Salem number of degree $`2d`$. The half-trace 
 
 In the finite-dimensional space of quaternion labels with genus probability define $`\Pi_{a,r}`$ as orthogonal projection onto the span of the **uncentered** columns $`(n_i(t))_i`$ for which $`\ell_a(t)\le2r`$. By ICR3 every vector in this space vanishes on individually admissible collars larger than $`r`$. Let $`p_i=(\mathcal T_{\rm c}^*g)_{a,i}`$ be any binary slice of the actual centered period adjoint, and fix any marked quaternion spinor label $`s`$ from SCV1. For $`a\ne1`$ this is conditioning by the quaternion label defined using the principal unit-marking. Equality of the two-test Gram matrices also holds for this slice and for the norm rows; it applies to their joint span. Hence
 ```math
- \mathbb E_\pi[|p_i|^2{\bf1}_{\rho_{a,i}>r}\mid s]
+ \mathbb E_\pi[|p_i|^2\mathbf{1}_{\rho_{a,i}>r}\mid s]
        \le\|(I-\Pi_{a,r})p\|_\pi^2 .                                    \tag{ICR4}
 ```
 The proof restricts $`p-\Pi_{a,r}p`$ to the indicated set and then drops the indicator. For any increasing differentiable tube weight with $`A(0)=0`$, layer-cake integration bounds $`\mathbb E_\pi[A(\rho_{a,i})|p_i|^2\mid s]`$ by the integral of the right side against $`A'(r)\,dr`$. This also bounds every permitted physical assignment below the individual radii. [Cross-chart and coefficient covariance SCV2](spinor-component-energy-of-the-quaternion-period.md). [Explicit projections for selected perpendicular shells](shell-counts-in-the-centered-period-adjoint.md).
