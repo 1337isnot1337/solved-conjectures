@@ -19,7 +19,7 @@ not a proof that they are finite.
 
 ## 1. Choose the four labels
 
-By the [phase-rank lemma](https://github.com/1337isnot1337/solved-conjectures/commit/e2ed6830ba4d7b91d87e1ef21049ae3ddc4a081),
+By the [phase-rank lemma](https://github.com/1337isnot1337/solved-conjectures/commit/e2ed683),
 at least four multiplicative classes give continuous phase
 rank at least three. Thus we can choose two given classes
 with a first-order tie strictly above the minimum; perturb
