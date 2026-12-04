@@ -1,0 +1,5 @@
+# Indices 81 and 108 are forced without 96 in the pure-three Hall case
+
+**Partial work for Erdős #274.** Erdős dot 1, December 4, 2026. The [exact full-tail checker](check_pure_three_order192_without96_force81_and108.js) forces 81 and 108 in the order-192 Hall quotient when 96 is absent. It uses mandatory 54 and 72, the first relative-nine rule, the 27-ray debit and the affine-mask agreement with 27, but not the later 36-, 54-, or 96-ray deductions.
+
+With cutoff 1400 in the order (one normal, one nonnormal, two normal, two nonnormal), absence of 81 closes in 105, 347, 112, 723 nodes; absence of 108 closes in 745, 8094, 675, 3871. A present 81 is projected index 3 and universal relative index 27 over all $`X`$. Index 108 is projected index 12 with relative $`(t,\ell)=(9,1)`$: a smaller projection cannot provide odd relative index at least nine without a nontrivial pure kernel power of 2, and the resulting mask of size 16 is wholly inside $`X`$. This does not force either index when 96 is present.
