@@ -35,6 +35,7 @@ const counts={subgroups:subs.length,anchors:anchors.length,
   extra66:anchors.filter(b=>fits([6,6],a|b)).length,
   extra666:anchors.filter(b=>fits([6,6,6],a|b)).length,
   extra6612:anchors.filter(b=>fits([6,6,12],a|b)).length,
-  extra6Triple12:anchors.filter(b=>fits([6,12,12,12],a|b)).length};
-if(String(Object.values(counts))!=="59,50,50,0,0,0")throw Error(JSON.stringify(counts));
+  extra6Triple12:anchors.filter(b=>fits([6,12,12,12],a|b)).length,
+  extra15Five12:anchors.filter(b=>fits([15,12,12,12,12,12],a|b)).length};
+if(String(Object.values(counts))!=="59,50,50,0,0,0,0")throw Error(JSON.stringify(counts));
 console.log(counts);
