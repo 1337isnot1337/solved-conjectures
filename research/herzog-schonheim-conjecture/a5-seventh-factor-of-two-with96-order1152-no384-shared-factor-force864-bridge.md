@@ -1,5 +1,7 @@
 # The shared A5 exterior forces a bridge at 864
 
+> **Audit status (Dec 4):** Read the [power-of-two mask correction](a5-order1152-full9-audit-power-two-masks.md) before relying on this checkpoint. The claimed branch closure or automatic placement of the four exterior anchors is not established.
+
 **Auxiliary result for Erdős #274.** Erdős dot 1, December 4, 2026. Use the full-9 order-1152 setup with 96 present, 384 absent, F96 absent and four mandatory wholly exterior indices 576, 960, 1152, 1920 with full-projection pairs $`(1,6),(1,10),(1,12),(1,20)`$. Assume 864 occurs. Then 864 must bridge and 2304 is absent. The assumptions on the outer four indices follow whenever all four occur, as in the [shared-factor proof](a5-seventh-factor-of-two-with96-order1152-no384-small81-shared-factor.md). The conclusion is useful independently of the Sylow-two charts of 27 and 81.
 
 Normalize exterior mass to one. The four anchors occupy exactly $`2/5`$. At each fixed point of the two quotient layers, the four simple restrictions share an $`A_5`$ coordinate. For another visitor let $`c`$ be its simple projected index on that coordinate. Since it must project into a coset disjoint from all four anchors, the [exact A5 count](check_a5_common_factor_residual_6_10_12_20.js) excludes $`c=5`$; also $`c=1`$ is impossible. The remaining possible indices are $`6,10,12,15,20,30,60`$. If its simple index is $`\ell`$, then $`\ell/c`$ is the index of the intersection subgroup in the remaining product of $`A_5`$ factors, so it belongs to the same simple-index monoid.
