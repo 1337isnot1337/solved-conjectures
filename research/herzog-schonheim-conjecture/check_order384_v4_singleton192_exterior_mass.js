@@ -5,6 +5,7 @@ function bound(mode, deleteRows=[], forceEdge=[]) {
  for(let b=0n;b<=B;b++)for(let c=0n;c<=B;c++)for(let a=0n;a<=2n*(b+c);a++){
    const r=2n**a*3n**b*5n**c;
    const types=[[192n,384n],[384n,384n],[288n,192n],[576n,192n]];
+   if(edge.has(192n*r))types.push([192n,192n]); // Enlarge to the index-four crossing option for a restricted label.
    if(mode==="all"||mode==="640"&&c>0n||mode==="768"&&(a>0n||b>0n))types.push([128n,384n]);
    for(const [m,w] of types){
      const d=m*r;
@@ -19,7 +20,7 @@ function bound(mode, deleteRows=[], forceEdge=[]) {
  const upper=[...pool].reduce((z,[d,w])=>z+ceil(U*w,d),tail);
  return {upper:String(upper),belowSeven:upper<7n*U};
 }
-for(const [mode,omit,edge] of [["base",[],[]],["all",[640,768],[]],["640",[],[]],["768",[288],[]],["768",[384],[]],["768",[],[576]],["768",[960],[]]]) {
+for(const [mode,omit,edge] of [["base",[],[]],["all",[640,768],[]],["640",[],[]],["768",[288],[]],["768",[384],[]],["768",[],[576]],["768",[],[960]]]) {
  const r=bound(mode,omit,edge);
  console.log(mode,omit,edge,r);
  if(!r.belowSeven)throw Error("A certified bound did not contradict seven units.");
