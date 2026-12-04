@@ -59,3 +59,9 @@ In the orbit-size-three case, the smaller global index in the necessary ratio-tw
 ## Three more required indices in the single exterior fiber
 
 With the five additional rows above required, the [additional omission checks](check_pure_three_128_no48_more_indices.js) exclude missing 144, 162 and 192 in the one-quarter case in 18492, 15031 and 21652 nodes through 1300. In the two-eighths case, 144 is forced when 18 is a top singleton and a lower edge, or a top edge with lower singletons (12924 and 21864 nodes); an index-18 row on both top and lower edges is not settled by this test. In the one-quarter case 192, like 96, is wholly exterior and universal, with normalized index eight in the combined exterior coset. It is not justified to treat 96 and 192 as consecutive exterior halvings: their normalized indices there are four and eight, and do not cut a full half at the first step.
+
+## One more factor of two in a one-quarter compatible pair
+
+In the one-quarter case a doubled pair has normalized index $`d_U/12`$ in the exterior. It cannot be odd: its wholly exterior member would have projected quotient index coprime to the universal index-4 slice from 96, so they would intersect. Thus $`72\mid d_U`$ in this shape in either lower-core orbit, and $`216\mid d_U`$ in the orbit-size-three case. In particular, the whole bridge family with 2-valuation exactly two is ineligible to supply a doubled pair in this shape.
+
+The [role-constrained exact checker](check_pure_three_128_no48_orbit_three_ratio_pairs.js) additionally excludes $`d_U=216`$ with $`d_X=432`$ in the one-quarter orbit-three case, in 6822 nodes through 1450. The same driver checks the analytically excluded $`d_U=108,324`$ as regressions (39 nodes each). No cutoff on the size of a repeated index is being assumed.
