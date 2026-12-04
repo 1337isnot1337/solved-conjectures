@@ -30,7 +30,7 @@ def check_quotient(quotient):
                 reached.add(v)
                 order.append(v)
         if reached == subset:
-            assert sum(len(quotient[u] & subset) <= 2 for u in subset) >= 2
+            assert sum(len(quotient[u] & subset) for u in subset) <= 4*len(subset) - 4
             checked += 1
     return checked
 
@@ -65,23 +65,13 @@ def check_girth_at_new_edges(graph, size, ordinary_sites):
                     queue.append((y, distance + 1))
 
 
-if __name__ == '__main__':
-    assert moore(Fraction(16, 5)) > 60
-    for lo, next_lo in [(3, 73), (73, 157), (157, 159)]:
-        assert moore(4 - Fraction(2, lo)) > next_lo-1
-    assert Fraction(28*159, 155) < 29
-    base = example()
-    # The group is transitive on high sites and every edge has a high end.
-    # Translating a cut edge to a neighbor of 0 certifies edge connectivity.
-    connectivities = [local_edge_connectivity(base, v) for v in sorted(base[0])]
-    assert min(connectivities) >= 3
-    quotient = diamond_chain(3)
+def check_physical_quotient(base, quotient, hub_count, expected_surplus):
     subsets = check_quotient(quotient)
     native = linked_copies(base, quotient)
-    hubs = 4*len(base)
+    hubs = hub_count*len(base)
     induced = sum(v < hubs for row in native[:hubs] for v in row) // 2
-    assert induced == 2*hubs + 3
-    assert sum(map(len, native)) // 2 == 2*len(native) + 15
+    assert induced == 2*hubs + expected_surplus
+    assert sum(map(len, native)) // 2 == 2*len(native) + sum(map(len, quotient)) // 2
     # Two different hub pieces can now receive one star each. Their local
     # diameter-two stars preserve ambient girth: all new interbag connections
     # are at different physical ports than these pins and in different copies.
@@ -95,6 +85,23 @@ if __name__ == '__main__':
             join(augmented, anchor, owner)
     check_girth_at_new_edges(augmented, len(base), len(native))
     assignments = check_signs(native, owners)
-    print(f'{subsets} connected quotient subsets; adjacent edge connectivities {connectivities}.')
-    print(f'{len(native)} sites and {sum(map(len,native))//2} edges; a {hubs}-site 3-edge-connected class has surplus 3.')
+    print(f'{subsets} connected nonsingleton quotient subsets satisfy the two-forest bound.')
+    print(f'{len(native)} sites and {sum(map(len,native))//2} edges; a {hubs}-site 3-edge-connected class has surplus {expected_surplus}.')
     print(f'All {assignments} prescribed two-star words extend on the physical graph.')
+
+
+if __name__ == '__main__':
+    assert moore(Fraction(16, 5)) > 60
+    for lo, next_lo in [(3, 73), (73, 157), (157, 159)]:
+        assert moore(4 - Fraction(2, lo)) > next_lo-1
+    assert Fraction(28*159, 155) < 29
+    base = example()
+    # The group is transitive on high sites and every edge has a high end.
+    # Translating a cut edge to a neighbor of 0 certifies edge connectivity.
+    connectivities = [local_edge_connectivity(base, v) for v in sorted(base[0])]
+    assert min(connectivities) >= 3
+    print('Adjacent edge connectivities in the native bag:', connectivities)
+    check_physical_quotient(base, diamond_chain(3), 4, 3)
+    cube = [{v ^ bit for bit in (1, 2, 4)} for v in range(8)]
+    assert all(local_edge_connectivity(cube, v) == 3 for v in cube[0])
+    check_physical_quotient(base, cube, 8, 12)

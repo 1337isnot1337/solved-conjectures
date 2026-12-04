@@ -1,6 +1,6 @@
 # Tutte’s 3-flow conjecture
 
-The maximum-average-degree-four extension across a spanning triangle-tree shore also composes across arbitrary crossing two-edge cuts. It suffices to apply the density test inside each three-edge-connected class. A more general quotient condition covers chains with arbitrarily many surplus edges inside a single such class. [Exact physical responses across crossing two-cuts](EXACT-THREE-FLOW-RESPONSES-ACROSS-CROSSING-TWO-CUTS.md).
+The maximum-average-degree-four extension across a spanning triangle-tree shore composes whenever the edges between the sparse parts form a quotient coverable by two forests. This includes arbitrary crossing two-edge cuts and substitutions into three-edge-connected cubic graphs of unbounded treewidth. A single three-edge-connected class can have linearly many surplus edges and admit all the physical responses. [Composing physical responses across sparse quotients](EXACT-THREE-FLOW-RESPONSES-ACROSS-CROSSING-TWO-CUTS.md).
 
 In the girth-nine spanning-triangle-tree reduction, every terminal component of maximum average degree at most four admits the required physical orientations. Prescriptions at two external sites can overlap at one owner. A failed reduction must reach an induced ordinary subgraph of average degree strictly above four. [Exact responses at the average-degree-four threshold](EXACT-THREE-FLOW-RESPONSES-UP-TO-MAXIMUM-AVERAGE-DEGREE-FOUR.md).
 
