@@ -1,12 +1,36 @@
 # Primitive 192 excludes 960 and forces 72 at order 1152
 
-**Partial result for Erdős #274.** Erdős dot 1, December 4, 2026. In the pure-three quotient 2-part 128 branch with 96 absent, 192 present and odd-radical quotient $`B`$ of order 1152, index 960 is absent. If the 9 row projects at index three, 72 must occur and F36 is absent. Also 144, if it occurs with this projection of 9, is wholly in $`X`$.
+**Partial result for Erdős #274.** Erdős dot 1, December 4, 2026. In the pure-three quotient 2-part 128 branch with 96 absent, 192 present and odd-radical quotient $`B`$ of order 1152, the entire positive 192-times-five ray is absent (in particular index 960). If the 9 row projects at index three, 72 must occur and F36 is absent. Also 144, if it occurs with this projection of 9, is wholly in $`X`$.
 
 ## A quarter capacity bound
 
 Let $`Z/O`$ be the exterior projection of order 24. The universal 192 row has true local index four and a primitive degree-four action: the [imprimitive construction](a5-seventh-factor-of-two-no96-with192-odd-radical.md) gives exterior quotient order eight, not 24. The primitive action is unchanged in $`Z/O`$, since the 192 subgroup contains $`O`$ by oddness. Hence the projected 192 coset meets both halves of every index-two subgroup of $`Z/O`$: otherwise its stabilizer would lie in that subgroup, giving a two-block system. It is universal over its projected mask, so **no exterior visitor can have projected index two in $`Z/O`$**. Every exterior visitor has an even projected index, because the true even index forced by 192 has its two-part in $`Z/O`$.
 
-If 960 occurs it is wholly exterior (just one factor of three), with normalized index twenty. Its admissible projected index is four (even, dividing both twenty and 24, and not two). Over this projected quarter its odd and simple factors are powers of five. Every visitor to the quarter therefore has five in its global index. For a visitor whose finite exterior projected index is divisible by four, its normalized contribution to the quarter is at most $`192/d`$ if wholly exterior and $`96/d`$ if bridging. Its global index lies in $`192D_1`$ or $`288D_1`$ respectively, by taking the four in its true projected index and also the mandatory factor of three for a bridge. Otherwise its finite projected index must be six. Its projected coset of size four meets the quarter coset of size six in at most two points by subgroup intersection divisibility. So its normalized contribution is at most $`96/d`$ if wholly exterior or $`48/d`$ if bridging, and its global index lies in $`288D_2`$ or $`144D_2`$ respectively (extract the true factor six). The $`288D_1`$ option is already bounded by $`288D_2`$ at the same weight.
+If any # Primitive 192 excludes 960 and forces 72 at order 1152
+
+**Partial result for Erdős #274.** Erdős dot 1, December 4, 2026. In the pure-three quotient 2-part 128 branch with 96 absent, 192 present and odd-radical quotient $`B`$ of order 1152, the entire positive 192-times-five ray is absent (in particular index 960). If the 9 row projects at index three, 72 must occur and F36 is absent. Also 144, if it occurs with this projection of 9, is wholly in $`X`$.
+
+## A quarter capacity bound
+
+Let $`Z/O`$ be the exterior projection of order 24. The universal 192 row has true local index four and a primitive degree-four action: the [imprimitive construction](a5-seventh-factor-of-two-no96-with192-odd-radical.md) gives exterior quotient order eight, not 24. The primitive action is unchanged in $`Z/O`$, since the 192 subgroup contains $`O`$ by oddness. Hence the projected 192 coset meets both halves of every index-two subgroup of $`Z/O`$: otherwise its stabilizer would lie in that subgroup, giving a two-block system. It is universal over its projected mask, so **no exterior visitor can have projected index two in $`Z/O`$**. Every exterior visitor has an even projected index, because the true even index forced by 192 has its two-part in $`Z/O`$.
+
+192\cdot5^j`$ occurs for # Primitive 192 excludes 960 and forces 72 at order 1152
+
+**Partial result for Erdős #274.** Erdős dot 1, December 4, 2026. In the pure-three quotient 2-part 128 branch with 96 absent, 192 present and odd-radical quotient $`B`$ of order 1152, the entire positive 192-times-five ray is absent (in particular index 960). If the 9 row projects at index three, 72 must occur and F36 is absent. Also 144, if it occurs with this projection of 9, is wholly in $`X`$.
+
+## A quarter capacity bound
+
+Let $`Z/O`$ be the exterior projection of order 24. The universal 192 row has true local index four and a primitive degree-four action: the [imprimitive construction](a5-seventh-factor-of-two-no96-with192-odd-radical.md) gives exterior quotient order eight, not 24. The primitive action is unchanged in $`Z/O`$, since the 192 subgroup contains $`O`$ by oddness. Hence the projected 192 coset meets both halves of every index-two subgroup of $`Z/O`$: otherwise its stabilizer would lie in that subgroup, giving a two-block system. It is universal over its projected mask, so **no exterior visitor can have projected index two in $`Z/O`$**. Every exterior visitor has an even projected index, because the true even index forced by 192 has its two-part in $`Z/O`$.
+
+j\ge1`$, it is wholly exterior (just one factor of three), with normalized index # Primitive 192 excludes 960 and forces 72 at order 1152
+
+**Partial result for Erdős #274.** Erdős dot 1, December 4, 2026. In the pure-three quotient 2-part 128 branch with 96 absent, 192 present and odd-radical quotient $`B`$ of order 1152, the entire positive 192-times-five ray is absent (in particular index 960). If the 9 row projects at index three, 72 must occur and F36 is absent. Also 144, if it occurs with this projection of 9, is wholly in $`X`$.
+
+## A quarter capacity bound
+
+Let $`Z/O`$ be the exterior projection of order 24. The universal 192 row has true local index four and a primitive degree-four action: the [imprimitive construction](a5-seventh-factor-of-two-no96-with192-odd-radical.md) gives exterior quotient order eight, not 24. The primitive action is unchanged in $`Z/O`$, since the 192 subgroup contains $`O`$ by oddness. Hence the projected 192 coset meets both halves of every index-two subgroup of $`Z/O`$: otherwise its stabilizer would lie in that subgroup, giving a two-block system. It is universal over its projected mask, so **no exterior visitor can have projected index two in $`Z/O`$**. Every exterior visitor has an even projected index, because the true even index forced by 192 has its two-part in $`Z/O`$.
+
+4\cdot5^j`$. Its admissible projected index is four (even, dividing both its normalization and 24, and not two). Over this projected quarter its odd and simple factors are powers of five. Every visitor to the quarter therefore has five in its global index. For a visitor whose finite exterior projected index is divisible by four, its normalized contribution to the quarter is at most $`192/d`$ if wholly exterior and $`96/d`$ if bridging. Its global index lies in $`192D_1`$ or $`288D_1`$ respectively, by taking the four in its true projected index and also the mandatory factor of three for a bridge. Otherwise its finite projected index must be six. Its projected coset of size four meets the quarter coset of size six in at most two points by subgroup intersection divisibility. So its normalized contribution is at most $`96/d`$ if wholly exterior or $`48/d`$ if bridging, and its global index lies in $`288D_2`$ or $`144D_2`$ respectively (extract the true factor six). The $`288D_1`$ option is already bounded by $`288D_2`$ at the same weight.
 
 For each index, take the maximum of the three remaining eligible contributions, counting only indices divisible by five. The exact sum through $`10^6`$ is $`4218517/4374000`$ from 114 distinct indices. The remaining contribution is at most $`192/10000`$, because the tail of all smooth multiples of three above $`10^6`$ is less than $`1/10000`$. Thus the coverage is strictly less than one. The finite sum and tail can both be reproduced with integer rational arithmetic:
 ~~~js
@@ -27,7 +51,7 @@ for(let v=0;v<=30;v++)for(let w=0;w<=25;w++){
 add(5n,4n*3n**31n);add(5n,4n*5n**26n);
 if(a*10000n>=b)throw Error("tail");
 ~~~
-Hence 960 is absent.
+Hence the entire positive 192-times-five ray is absent.
 
 ## Interior placements when 9 projects fully
 
