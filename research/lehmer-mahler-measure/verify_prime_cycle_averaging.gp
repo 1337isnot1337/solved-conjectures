@@ -184,3 +184,24 @@ reciprocal_trace(poly) = {
   check(crt && multiprime && bounds>50,"insufficient scalar examples");
   print(pairs," primitive slopes, ",bounds," root bounds, and ",crt," scalar CRT solutions passed (",multiprime," composite across primes).")
 }
+
+{
+  my(seeds=[x-2,x^2-x-1,seed], periods=[37,105,210], cases=0);
+  for(i=1,#seeds,
+    my(f=seeds[i], fs=Polrev(Vec(f)));
+    for(j=1,#periods,
+      my(n=periods[j], phi=polcyclo(n), z=Mod(x,phi));
+      forstep(sign_value=-1,1,2,
+        my(prod_slopes=1, current=Mod(f,phi));
+        for(h=n,2*n-1,
+          prod_slopes*=abs(norm(current+sign_value*fs));
+          current*=z
+        );
+        my(target=abs(polresultant(phi,f^n-(-sign_value*fs)^n)));
+        check(prod_slopes==target && target>0,"two-sign primitive product for a fixed seed");
+        cases++
+      )
+    )
+  );
+  print(cases," fixed-seed products passed at prime and squarefree periods.")
+}

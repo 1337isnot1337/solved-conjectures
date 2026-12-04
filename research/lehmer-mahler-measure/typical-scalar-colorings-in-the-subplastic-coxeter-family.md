@@ -4,7 +4,7 @@ Let $`f=X^3-X-1`$, $`f^*=1-X^2-X^3`$, and let $`\vartheta`$ be the real root of 
 ```math
                 P_h(X)=\frac{X^h f(X)-f^*(X)}{X-1}.
 ```
-For each period $`n`$ take $`h`$ uniformly in $`n\le h<2n`$. In this range $`\deg H_h=h+O(1)`$. Write $`S_n(H)=|\mathop{\mathrm{Res}}(H,\Phi_n)|`$. As $`n\to\infty`$ along any sequence with $`n/\varphi(n)`$ bounded,
+For each period $`n`$ take $`h`$ uniformly in $`n\le h<2n`$. In this range $`\deg H_h=h+O(1)`$. Write $`S_n(H)=|\mathop{\mathrm{Res}}(H,\Phi_n)|`$. As the period tends to infinity,
 ```math
  \frac{1}{n}\sum_{h=n}^{2n-1}
  \left|\frac{\log S_n(H_h)}{\varphi(n)}-\log\vartheta\right|\longrightarrow 0 .
@@ -42,7 +42,30 @@ Put $`G_T=\max\{-T,\log|A|\}`$, extended continuously across zeros. Dimitrov's s
 ```
 The summands are nonnegative. Conditioning on primitive $`x`$ increases the upper bound by a factor at most $`n/\varphi(n)`$. For each such $`x`$, $`x^h`$ traverses all $`y\in\mu_n`$ exactly once. If $`n/\varphi(n)\le K`$, the triangle inequality and the continuous result bound the limit superior of $`\mathbb E_h|V_h(\log|A|)-m(A)|`$ by $`(K+1)(\int G_T-m(A))`$. Integrability of $`\log|A|`$ sends this quantity to zero as $`T\to\infty`$. This uses the square-grid theorem for the one fixed polynomial $`A`$. [Dimitrov, Theorem 1 and formulation (B)](https://arxiv.org/abs/1611.04664).
 
+It remains to consider a sequence with $`\varphi(n)/n\to0`$. For each primitive $`x`$ put $`R=f^*(x)/f(x)`$ and let $`y_0\in\mu_n`$ have nearest argument to $`R`$. The algebraic integer $`A(x,y_0)`$ belongs to $`\mathbb Q(\zeta_n)`$, is nonzero, and has all conjugates bounded by six. Its nonzero integral norm therefore gives $`|A(x,y_0)|\ge 6^{1-\varphi(n)}`$. Since $`|f(x)|\le3`$ and the angular separation is at most $`\pi/n`$, monotonicity of sine on $`[0,\pi/2]`$ gives
+```math
+              2\ge |R^n-1|\ge |R-y_0|\ge 6^{1-\varphi(n)}/3 .
+```
+Taking the product over $`y\in\mu_n`$ now yields
+```math
+ \frac1n\sum_{y\in\mu_n}\log|A(x,y)|
+       = \log|f(x)|+\frac1n\log|R^n-1|
+       = \log|f(x)|+O(\varphi(n)/n).
+```
+Averaging over primitive $`x`$ gives $`\mathbb E_h V_h(\log|A|)\to m(A)`$, by continuity of $`\log|f|`$ on the circle and the character estimate above. For fixed $`T`$ the positive part of $`V_h(\log|A|)-m(A)`$ is bounded by $`|V_h(G_T)-\int G_T|+\int G_T-m(A)`$. First let $`n`$ grow, then let $`T`$ grow. The positive deviations vanish in mean, and convergence of the signed mean gives the same for the negative deviations. Every sequence of periods has a subsequence with bounded $`n/\varphi(n)`$ or one with $`\varphi(n)/n\to0`$. Applying this to any proposed exceptional subsequence proves convergence at all periods.
+
 Finally $`\varphi(n)V_h(\log|A|)=\log\Phi_n(1)+\log S_n(P_h)`$. Passing to $`H_h`$ costs $`O(\log n)`$ uniformly in $`h`$. Each of the seven possible cyclotomic factors is simple. For each fixed order $`j`$ in that list and $`n>30`$, its resultant with $`\Phi_n`$ has absolute value one unless $`n/j`$ is a prime power $`p^k`$, in which case it is $`p^{\varphi(j)}`$. Also $`\Phi_n(1)\le n`$. Division by $`\varphi(n)`$ proves the claimed convergence.
+
+## Other fixed nonreciprocal seeds
+
+Fix a nonconstant monic $`F\in\mathbb Z[X]`$ with $`F(0)\ne0`$, no zeros on the unit circle, and $`\gcd(F,F^*)=1`$. For either fixed sign let $`J_h`$ be the product of all noncyclotomic factors of $`X^hF\pm F^*`$, with multiplicities. The same argument gives
+```math
+ \lim_{n\to\infty}\frac1n\sum_{h=n}^{2n-1}
+       \left|\frac{\log S_n(J_h)}{\varphi(n)}-m(F)\right|=0 .
+```
+Indeed the cyclotomic orders are bounded in terms of $`F`$ and these factors are simple for all sufficiently large $`h`$. Hence at sufficiently large $`n`$ there are no zeros on the primitive slice, and removal of the factors costs $`O_F(\log n)`$ in the unnormalized log resultant. The grid proof uses $`A=YF\pm F^*`$, with the bound $`2\|F\|_1`$ for all conjugates and $`R=\mp F^*(x)/F(x)`$. The norm argument, both mean estimates and Jensen's evaluation apply with these substitutions. [Elementary bound for cyclotomic orders and multiplicities](short-period-groups-of-salem-automorphisms.md#a-prescribed-period-for-every-fixed-nonreciprocal-pisot-seed).
+
+In particular every fixed monic irreducible nonreciprocal seed with nonzero constant term qualifies. A unit-circle zero would be shared with the reciprocal polynomial, contradicting irreducibility and nonreciprocity. Smyth's theorem gives the common lower bound $`m(F)\ge\log\vartheta`$ on the resulting limiting rates. The convergence threshold may depend on $`F`$. The resultant counts all the noncyclotomic factors of the specialization together. [Smyth's nonreciprocal lower bound](https://doi.org/10.1112/blms/3.2.169).
 
 ## Realizing the norm by scalar traces
 
