@@ -161,3 +161,76 @@ check_sampling(trace,filter,lower) = {
   if(vecmin(total)<1,error("sampling coverage"));
   print("Prime sampling and resultant bounds passed on ",total[1]," contributing and ",total[2]," excluded lengths.")
 }
+
+check_dyadic_tower(trace,max_k) = {
+  my(deg=poldegree(trace), budget=abs(polresultant(trace,subst(trace,x,-x))));
+  if(!budget,error("remove the quadratic substitution first"));
+  my(psi=x, odd_loss=1, totals=vector(4));
+  for(k=3,max_k,
+    my(length=2^k, full, primes, loss=1, b=1, witness=Mod(0,1));
+    psi=psi^2-2;
+    full=abs(polresultant(trace,psi));
+    primes=factor(full);
+    for(row=1,matsize(primes)[1],
+      my(p=primes[row,1], v=primes[row,2], power=p^v);
+      if(p==2 || (p%length!=1 && p%length!=length-1),
+        loss*=power;
+        if(p!=2,odd_loss*=power;totals[2]++);
+        next
+      );
+      my(roots=polrootsmod(psi,p), best=0, arg=0, sum_v=0, positive=0);
+      if(#roots!=length/4,error("primitive split traces"));
+      for(i=1,#roots,
+        my(r=lift(roots[i]), derivative=subst(deriv(psi),x,roots[i]), precision=1);
+        for(j=1,v-1,
+          precision*=p;
+          r+=precision*lift(-Mod(subst(psi,x,r)/precision,p)/derivative)
+        );
+        my(depth=valuation(gcd(power,subst(trace,x,r)),p));
+        if(depth>0,positive++);
+        sum_v+=depth;
+        if(depth>best,best=depth;arg=r)
+      );
+      if(sum_v!=v || positive>deg,error("split norm multiplicity"));
+      if(positive>1,totals[3]++);
+      witness=chinese(witness,Mod(arg,p^best));
+      b*=p^best
+    );
+    if(budget%loss || budget%odd_loss || b^deg%(full/loss),error("dyadic loss budget"));
+    my(a=lift(witness), record=gcd(subst(psi,x,a),subst(trace,x,a)));
+    if(record/2^valuation(record,2)!=b,error("dyadic scalar maximum"));
+    if(b>1,
+      check_words(trace,length,b,a,1);
+      check_words(trace,length,b,a,-1);
+      totals[4]++
+    );
+    totals[1]++
+  );
+  totals
+};
+
+{
+  my(lehmer=x^5+x^4-5*x^3-5*x^2+4*x+3, total=vector(4));
+  my(traces=[lehmer,x-3,x^2-x-3,x^2+9*x-2,x^2+7*x-2,x^3-x+1]);
+  for(i=1,#traces,total+=check_dyadic_tower(traces[i],6));
+  if(vecmin(total)<1,error("dyadic coverage ",total));
+  print("Dyadic loss and exact scalar recurrences verified on ",total[1]," levels, with ",total[2]," odd nonsplit factors, ",total[3]," split overlaps and ",total[4]," nontrivial scalar moduli.");
+}
+
+{
+  my(f=x^3-x-1, reciprocal=1-x^2-x^3, tested=0);
+  for(j=1,2,
+    my(period=16^j, aug=(x^period-1)/(x-1));
+    my(h=(x^(period+2)*f-reciprocal)/(x-1));
+    if(h!=polcyclo(5)+x^2*f*aug || !polisirreducible(h),error("dyadic Coxeter input"));
+    my(quartic=x^4-x^3-x^2-x+1, next_filter=x^period+1);
+    if(((x-1)*h+(x+1)*quartic)%next_filter,error("first active dyadic section"));
+    if(abs(polresultant(h,next_filter))!=abs(polresultant(quartic,next_filter)),error("quartic norm"));
+    for(k=1,4*j,
+      my(ann=(x^(2^k)-1)/(x-1));
+      if(polresultant(ann,h)!=1 || (h-polcyclo(5))%ann,error("initial dyadic vanishing"));
+      tested++
+    )
+  );
+  print("Integral inverses at all ",tested," initial dyadic lengths for the degree-20 and degree-260 Salem inputs.");
+}

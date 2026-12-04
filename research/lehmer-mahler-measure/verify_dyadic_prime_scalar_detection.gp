@@ -14,20 +14,21 @@ reciprocal_trace(p) = {
   total
 };
 
-\\ Return the top simultaneous p-adic precision and an integer realizing it.
+\\ Return maximal precision, a realizing residue, and the sum over all lifts.
 scalar_precision(q, psi, p, total) = {
   my(common=gcd(Mod(1,p)*q,Mod(1,p)*psi), roots=polrootsmod(lift(common),p));
-  my(best=0, residue=0, t, prec);
+  my(best=0, residue=0, total_depth=0, t, prec);
   for(i=1,#roots,
     t=lift(roots[i]);
     for(j=1,total,
       t+=p^j*lift(Mod(-subst(psi,x,t)/p^j,p)/Mod(subst(deriv(psi),x,t),p))
     );
     prec=min(total,valuation(subst(q,x,t),p));
+    total_depth+=prec;
     if(prec>best, best=prec; residue=t)
   );
   check(best>0,"split prime has no scalar trace");
-  [best,residue]
+  [best,residue,total_depth]
 };
 
 {
@@ -92,4 +93,68 @@ scalar_precision(q, psi, p, total) = {
   check(splits>8 && bads>4 && collisions>0 && odd_cases>0,"coverage of all cases");
   print(checks," exact identities passed, with ",splits," scalar primes, ",bads,
         " bad primes (",odd_cases," of odd real degree) and ",collisions," discarded torsion-collision case.")
+}
+
+rotation_budget(h, k) = k^poldegree(h)*abs(poldisc(power_polynomial(h,k))/poldisc(h));
+
+check_mixed_trace_degrees(h, periods) = {
+  my(fixed=rotation_budget(h,2)*rotation_budget(h,3), all_high=1, counts=vector(5));
+  if(!fixed,error("rotation collision"));
+  for(i=1,#periods,
+    my(n=periods[i], two=2^valuation(n,2), three=3^valuation(n,3));
+    my(l=if(two>=three,2*three,3*two), phi=polcyclo(n), q=reciprocal_trace(h));
+    my(psi=reciprocal_trace(phi), full=abs(polresultant(h,phi)), ff=factor(full));
+    my(bad=1, ram=1, high=1, modulus=1, a=Mod(0,1));
+    for(r=1,matsize(ff)[1],
+      my(p=ff[r,1], v=ff[r,2], pv=p^v, f);
+      if(n%p==0,
+        ram*=pv; bad*=pv; counts[2]++; next
+      );
+      f=znorder(Mod(p,n));
+      if(f%2==0 && lift(Mod(p,n)^(f/2))==n-1,f/=2);
+      if(f>1,
+        bad*=pv;
+        if(f>2,high*=pv;counts[4]++,counts[3]++),
+        my(hit=scalar_precision(q,psi,p,v));
+        check(2*hit[3]==v,"integer traces recover the full split contribution");
+        modulus*=p^hit[1];
+        a=chinese(a,Mod(hit[2],p^hit[1])); counts[5]++
+      )
+    );
+    all_high*=high;
+    check(fixed%(ram*high)==0 && fixed%all_high==0,"bounded degree above two across mixed periods");
+    check(rotation_budget(h,l)%bad==0 && modulus^poldegree(h)%(full/bad)==0,"single trace mixed-period budget");
+    check(subst(q,x,lift(a))%modulus==0 && subst(psi,x,lift(a))%modulus==0,"mixed scalar lift");
+    counts[1]++
+  );
+  counts
+};
+
+{
+  my(lehmer=x^10+x^9-x^7-x^6-x^5-x^4-x^3+x+1);
+  my(inputs=[x^2-3*x+1,x^4-x^3-x^2-x+1,lehmer], total=vector(5));
+  for(i=1,#inputs,total+=check_mixed_trace_degrees(inputs[i],[72,144,216,288]));
+  my(planted=x^6+23*x^4+3*x^3+23*x^2+1);
+  total+=check_mixed_trace_degrees(planted,[72]);
+  total+=check_mixed_trace_degrees(x^4+x^3+9*x^2+x+1,[72]);
+  total+=check_mixed_trace_degrees(x^6+2*x^5+5*x^3+2*x+1,[72,144]);
+  total+=check_mixed_trace_degrees(x^4+3*x^3+3*x+1,[72,216]);
+  check(valuation(polresultant(planted,polcyclo(72)),23)==6,"planted degree-three component");
+  check(vecmin(total)>0,"mixed degree coverage");
+  print("Mixed periods: ",total[1]," full norm comparisons, ",total[2]," ramified, ",total[3]," degree-two, ",
+        total[4]," higher-degree and ",total[5]," scalar prime parts.");
+}
+
+{
+  my(f=x^3-x-1, quartic=x^4-x^3-x^2-x+1, checks=0);
+  foreach([8,12,18],limit,
+    my(dyadic=2^logint(limit,2), triadic=3^logint(limit,3), period=dyadic*triadic);
+    my(h=polcyclo(5)+x^2*f*(x^period-1)/(x-1), phi=polcyclo(2*period));
+    check(polisirreducible(h) && poldegree(h)==period+4,"irreducible mixed Coxeter mask");
+    fordiv(period,n,
+      if(n>1,check(polresultant((x^n-1)/(x-1),h)==1,"mixed vanishing"); checks++)
+    );
+    check(((x-1)*h+(x+1)*quartic)%phi==0 && subst(phi,x,1)==1,"quartic at the doubled mixed period")
+  );
+  print("Mixed Coxeter masks checked on ",checks," divisors, including the marked periods and all shorter smooth periods in the prescribed windows.");
 }
