@@ -255,3 +255,42 @@ reciprocal_trace(poly) = {
   print(cycles," power norms (",drops," degree drops), 5 confluent determinants, ",
         pairs," folded pairs and ",entries," exact Gram entries passed.")
 }
+
+\\ Short parametrizations of prime grids and exact detection after CRT suppression.
+{
+  my(checks=0);
+  forprime(p=31,61,
+    my(z=Mod(x,polcyclo(p)), bound=sqrtint(p)+1);
+    for(h=0,p-1,
+      my(a,b=0);
+      for(v=1,bound,
+        a=centerlift(Mod(-v*h,p));
+        if(abs(a)<=bound,b=v;break)
+      );
+      check(b>0 && (a+b*h)%p==0,"missing short relation on the prime slope");
+      my(short_x=z^b, short_y=z^(-a));
+      forstep(s=-1,1,2,
+        my(full=z^h*subst(seed,x,z)+s*subst(reversed,x,z));
+        my(short=short_y*subst(seed,x,short_x)+s*subst(reversed,x,short_x));
+        check(norm(full)==norm(short),"short torus section changed the primitive product");
+        checks++
+      )
+    )
+  );
+  my(samples=0);
+  forprime(y=7,53,
+    my(class_h=Mod(8,360), first=0);
+    forprime(p=7,y,class_h=chinese(class_h,Mod(1,p)));
+    my(h=lift(class_h)+class_h.mod);
+    forprime(p=2,500,
+      my(z=Mod(x,polcyclo(p)));
+      my(val=(z^(h%p)*subst(seed,x,z)-subst(reversed,x,z))/(z-1));
+      my(s=abs(norm(val)));
+      if(p<=y,check(s==1,"the imposed initial prime interval has a nontrivial norm"));
+      if(s^8>=2^(p-1),first=p;break)
+    );
+    check(first>y,"no subsequent prime crossed the tested fixed rate");
+    samples++
+  );
+  print(checks," compressed prime grids and ",samples," first-prime CRT checks passed.")
+}

@@ -20,6 +20,8 @@ Consequently, for a set of exponents $`h`$ of natural density one, take the two 
 
 ## Averaging over primitive roots of unity
 
+For a fixed exponent, averaging over prime periods gives a complementary uniform estimate. Every sufficiently large Coxeter exponent has a prime period with exponential primitive norm by a constant times the logarithm of the exponent. [Sharp worst-case size of the first prime period](the-first-exponential-prime-period-has-logarithmic-worst-case-size.md).
+
 Put $`A(X,Y)=Yf(X)-f^*(X)`$. On the unit circle $`|f^*(x)|=|f(x)|`$, and $`f`$ has no unit-circle zero. Jensen's formula in $`Y`$ gives $`m(A)=m(f)=\log\vartheta`$, where $`m`$ denotes logarithmic Mahler measure. For $`n>30`$, $`A`$ has no zeros at pairs $`(x,y)`$ with $`x`$ primitive of order $`n`$ and $`y\in\mu_n`$, the group of $`n`$th roots of unity. Indeed $`y=x^h`$ for some $`h\ge8`$, and the cyclotomic factors of $`P_h`$ have orders in $`\{2,3,5,8,12,18,30\}`$. [Gross, Hironaka and McMullen, Theorem 1.1](https://people.math.harvard.edu/~ctm/papers/home/text/papers/en/en.pdf#page=2).
 
 For a function $`G`$ on the two-torus, denote by $`V_h(G)`$ its average at $`(x,x^h)`$ over primitive $`x`$ of order $`n`$. For continuous $`G`$ we have
