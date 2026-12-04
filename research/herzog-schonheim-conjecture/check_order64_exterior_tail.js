@@ -154,3 +154,11 @@ const singleton576=check(true,48,730,[12,18,24,192,576],[6,12],17000,false,true,
 const crossing288=check(true,48,900,[12,18,24,192,288],[6,12],60000,false,true,192,false,288,true,true);
 if(normal!==634 || nonnormal!==6501 || singleton576!==6501 || crossing288!==19456) throw Error("Unexpected search count: "+normal+"/"+nonnormal);
 console.log({absent48:true,index96Crosses:normal,nonnormalIndex576Exterior:nonnormal,only192AndExterior576:singleton576,only192AndCrossing288:crossing288});
+
+const absent36=[
+  check(true,36,850,[12,18,24,48,96],[6,12,24],35000,false,true,96),
+  check(true,36,850,[12,18,24,48,192,576],[6,12,24],35000,false,true,192,false,576,true),
+  check(true,36,850,[12,18,24,48,192,288],[6,12,24],35000,false,true,192,false,288,true,true),
+];
+if(absent36.some(n=>n!==25)) throw Error("Unexpected missing-36 count: "+absent36);
+console.log({absent36});
