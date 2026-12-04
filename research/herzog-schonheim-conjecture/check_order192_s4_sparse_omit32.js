@@ -167,3 +167,12 @@ for(const y64 of [false,true])for(const [h8,h16,h32] of [[8,8,8],[4,8,8],[4,4,8]
  if(n!==17)throw Error("Unexpected no-12 count: "+n);
  console.log({omitted:12,h8,h16,h32,y64,nodes:n});
 }
+
+for(const y64 of [false,true])for(const [h8,h16,h32] of [[8,8,8],[4,8,8],[4,4,8],[4,4,4]]){
+ const ex=h8===8?8:h16===8?16:h32===8?32:y64?64:0;
+ const n=check(B[0],anchors[0],18,950,false,[6,8,12,16,32,...y64?[64]:[]],18000,[],
+  (d,h)=>!h||(d!==8||h===h8)&&(d!==16||h===h16)&&(d!==32||h===h32)&&(d!==64||h===8),
+  y64?[]:[64],false,{hp:y64?6:5,exhaust:ex,onlyContained:ex===0,cross:5,contained:6,y64});
+ if(n!==(y64?1109:155))throw Error("Unexpected no-18 count: "+n);
+ console.log({omitted:18,h8,h16,h32,y64,nodes:n});
+}
