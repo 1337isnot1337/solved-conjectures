@@ -87,3 +87,39 @@ prime_trace(ell) = {
   check(matches>10,"Frobenius test had insufficient positive cases");
   print(checks," norm and Frobenius checks passed, including ",matches," trace factors at prime order.")
 }
+
+{
+  my(orders=[24,27,32,36,48,54,64,72,96,108,144], checks=0, hits=0);
+  my(even=subst(reversed,x,-x)*seed-reversed*subst(seed,x,-x));
+  my(odd=subst(reversed,x,-x)*seed+reversed*subst(seed,x,-x));
+  check(even==-2*x*polcyclo(12) && odd==2*(x^2-1)*polcyclo(8),"antipodal eliminants");
+  for(i=1,#orders,
+    my(n=orders[i], phi=polcyclo(n));
+    forprime(p=2,47,
+      if(n%p==0,next);
+      my(power=Mod(Mod(1,p)*x,Mod(1,p)*phi)^8);
+      my(current=power*seed, radix=Mod(Mod(1,p)*x,Mod(1,p)*phi));
+      my(t=n/gcd(n,p^2-1));
+      check(znorder(Mod(p^2,n))==t,"residue degree over the quadratic alphabet");
+      for(h=8,7+n,
+        if(poldegree(gcd(lift(current-reversed),Mod(1,p)*phi))>0,
+          check(t==1,"Coxeter norm has residue field beyond quadratic");
+          if(omega(n)==1,check(p%n==1 || p%n==n-1,"pure-power trace beyond scalar"));
+          hits++
+        );
+        current*=radix;
+        checks++
+      )
+    )
+  );
+  check(polisirreducible(coxeter(90)) && polresultant(coxeter(90),polcyclo(144))==17^4,"pure quadratic norm at E92");
+  check((coxeter(810)-coxeter(90))%polcyclo(144)==0 && polisirreducible(coxeter(810)),"irreducible translated example");
+  forprime(p=2,3,
+    my(order=if(p==2,27,32));
+    for(h=8,7+order,
+      check(poldegree(gcd(Mod(1,p)*coxeter(h),Mod(1,p)*polcyclo(order)))==0,"deep ramification excluded")
+    )
+  );
+  check(hits>0,"missing Coxeter examples");
+  print("Coxeter trace degrees verified on ",checks," exponent/primes at smooth periods, with ",hits," contributing cases.");
+}
