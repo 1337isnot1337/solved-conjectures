@@ -152,7 +152,7 @@ The finite connectivity signature supplies an arbitrary-arity version
 of the method in the earlier
 [four- and five-port support replacement](TENSOR-SECTIONS.md#support-replacement-across-four--and-five-edge-cuts).
 Its parallel
-[five-flow isoperimetric criterion](../tutte-five-flow-conjecture/ISOPERIMETRIC-PROFILE-OF-A-MINIMUM-COUNTEREXAMPLE.md)
+[five-flow isoperimetric criterion in PR #1236](https://github.com/1337isnot1337/solved-conjectures/pull/1236/files#diff-51007e3626e2b19a0d72825fa73cffbf4b6cef8ee2ceb073ae19247b2e74705b)
 uses a fixed six-flow histogram to preserve bridgelessness instead.
 Here no auxiliary flow theorem is needed to preserve connectivity.
 
