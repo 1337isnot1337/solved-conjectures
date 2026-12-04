@@ -88,7 +88,7 @@ const gcd=(x,y)=>y?gcd(y,x%y):x;
 const v=(x,p)=>x%p===0?1+v(x/p,p):0;
 const lcm=(x,y)=>x/gcd(x,y)*y;
 function checkBranch(M,A,triple){
- const {cs}=catalog(M), all=[4,6,8,12,18,24,36,16,...(triple?[48,60,72]:[])];
+ const {cs}=catalog(M), all=[4,6,8,12,18,24,36,16,...(triple?[48,60]:[])];
  const A2=[...all.slice(1)].sort((a,b)=>a-b);
  const nlist=[];
  for(let d=5;d<=(triple?350:600);d++){
