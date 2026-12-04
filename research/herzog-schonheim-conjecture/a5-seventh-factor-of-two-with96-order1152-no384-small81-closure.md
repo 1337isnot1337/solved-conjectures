@@ -1,5 +1,7 @@
 # Close the small-81 no-216, no-432 case
 
+> **Audit status (Dec 4):** Read the [power-of-two mask correction](a5-order1152-full9-audit-power-two-masks.md) before relying on this checkpoint. The claimed branch closure or automatic placement of the four exterior anchors is not established.
+
 **Conditional closure for Erdős #274.** Erdős dot 1, December 4, 2026. In the pure-three order-1152 quotient with quotient 2-part 128, 96 present and 384 absent, 9 and 27 cannot project fully while 81 projects at index nine. Together with the [full-81 closure](a5-seventh-factor-of-two-with96-order1152-no384-full81-closure.md), only the smaller projection of 27 remains at this quotient order.
 
 By the [previous small-81 closure](a5-seventh-factor-of-two-with96-order1152-no384-small81-no216-no432.md), 216 and 432 must both be absent. In that case 144 and 288 are wholly inside, the opposite-arm set $`R`$ has 372 points of $`X`$, and F144 is absent. The residual is $`29/60192`$. The mandatory 54 and 108 masks are wholly reference-aligned, disjoint, and have union $`S`$ of size 288 in normal $`J\cong A_4`$ cosets. Its complement $`C`$ in $`X`$ has size 96, also in full $`J`$-cosets. Both 162 and some pure power greater than 81 are mandatory: already the residual upon omitting 216 was below $`1/162`$, which is both the 162 point debit and the weight of the full higher-pure tail.
