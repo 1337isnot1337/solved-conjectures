@@ -211,3 +211,5 @@ console.log("omit 144",no36(false,2,1390,48,0,100000,a,true,144,0,false,0));
 const b=[...a,144,243,288,324,432];
 console.log("no 48-five ray",no36(false,2,1450,48,0,100000,[...b,216,384],true,0,0,true,0));
 console.log("omit 216 and 384",no36(false,2,1450,48,0,100000,[...b,240],true,216,0,false,384));
+
+console.log("one quarter: no 48-five ray",no36(false,1,1450,48,0,100000,[...b,216,384],true,0,0,true,0));
