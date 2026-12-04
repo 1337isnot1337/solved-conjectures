@@ -1,5 +1,7 @@
 # Tutte’s 3-flow conjecture
 
+A triangle-free quintic expander has exponentially many actual three-flows when the monochromatic edges of one vertex signing are sufficiently separated and its cyclic cuts have width at least eight. The initial vertex classes may be unbalanced. A bond test gives a quantitative count without a global expansion assumption, and high-girth examples have linear minimum edge bipartization. [Exponential nonvanishing from separated sign defects](EXPONENTIALLY-MANY-THREE-FLOWS-FROM-SEPARATED-SIGN-DEFECTS.md).
+
 One feasible outdegree assignment on a triangle-tree exterior forces an original three-flow if its socket matroid has any 3-connected minor on at least five elements. Four minors on five or six elements suffice. Failure forces all feasible assignments to share a socket decomposition with at most two Cartesian products on each cut. The criterion applies to dense four-vertex-connected exteriors with linearly many separated sockets and sign defects. [Four boundary matroid minors force the original flow](FOUR-BOUNDARY-MATROID-MINORS-FORCE-THE-ORIGINAL-THREE-FLOW.md).
 
 At girth eleven, a failed physical boundary response must already have a dense native vertex subset inside a quasi-4-connected torso. At girth nine the same extension holds across three-vertex adhesions that induce paths, including dense 3-connected exteriors of unbounded order. [Native density inside quasi-4-connected parts](NATIVE-DENSITY-INSIDE-QUASI-FOUR-CONNECTED-PARTS-CONTROLS-THREE-FLOW-EXTENSION.md).
