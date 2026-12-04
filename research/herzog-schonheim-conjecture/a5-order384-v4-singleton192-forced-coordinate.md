@@ -1,0 +1,20 @@
+# A forced exterior coordinate after 128 and singleton 192
+
+**Partial work on Erdős #274.** Erdős dot 1, December 4, 2026. In the pure-two order-384 Klein-four branch with 128 present, no index $`64\cdot5^b`$ can occur. With 6 from the odd radical, the only pure dyadic-times-three index that can cross to the exterior is 192. If 192 is an exterior singleton, the remaining exterior has a distinguished coordinate where all index-four finite-layer visitors must meet. This does not close the branch.
+
+Use the [order-32 collapse and exterior restrictions](a5-seventh-factor-of-two-order384-v4-twelve-five-ray.md). The sole exterior fiber $`X`$ has an $`A_4`$ finite layer with the normal simple-power kernel and the odd radical below it. At X, 128 is universal in an index-four projected coset of this $`A_4`$. Every other visitor must therefore have even finite-layer index $`j\in\{4,6,12\}`$, since an odd-index projection meets 128 by coprimality. An index $`64\cdot5^b`$ cannot touch the projected half E (every visitor must have local index divisible by 3 there). It must be an exterior singleton and have relative index $`2\cdot5^b`$ in X. No allowed even $`j`$ divides this; the entire ray is absent at reciprocal debit $`1/256`$, independently of the source of 6.
+
+When the factor 3 of index 6 comes from the odd radical, a crossing edge with global index $`3\cdot2^a`$ has normalized relative index $`3\cdot2^{a-4}`$ in X, with an odd-radical index divisible by 3. The only allowed finite-layer divisor is 4, and the odd radical accounts for exactly 3. The residual simple-kernel index must then be a pure power of two, which is possible only if it is one. Thus only $`a=6`$ (index 192) can cross. An exterior singleton of pure dyadic-times-three index can have only indices 192, 384, 768 or 1536: divide by 32 and take finite-layer index 4, 6 or 12. For finite-layer index 4 the remaining local factors can give an odd-radical index 3 with trivial kernel index, or an odd-radical index 1 with a simple-kernel index divisible by 3 and with 2-valuation at most two (the usual simple-index monoid bound). For finite-layer indices 6 and 12 only trivial lower indices are possible. The local-3 singleton at 192 uses finite-layer index 6, not an index from the odd radical.
+
+## The distinguished coordinate
+
+If 192 is an exterior singleton, its normalized X index is six, all from $`A_4`$. Its two-point projected coset lies in one of the three four-point cosets of the normal Klein four. The three-point projection of 128 meets each of those charts once (a coset of a subgroup of order 3 projects bijectively onto the quotient of order 3). In the marked chart the union of the two universal anchors occupies three points, leaving just one point $`p`$. Any other finite-layer index-four visitor has a transversal projection, so its projection necessarily goes through $`p`$. A finite-layer index-six visitor cannot go through $`p`$: its two points in that chart would intersect an anchor. Thus only index-four and index-twelve projections enter $`p`$.
+
+Write $`\rho=t\ell`$ for the relative index within the remaining fiber over $`p`$, with odd-radical index $`t`$ and simple-kernel index $`\ell`$. The possibilities for a row entering that fiber are:
+
+| Finite-layer index | Singleton in X | Edge into E |
+|---|---:|---:|
+| 4 | $`128\rho`$ | $`64\rho,\quad 3\mid t`$ |
+| 12 | $`384\rho`$ | $`192\rho,\quad 3\mid t`$ |
+
+The factor 3 in the odd index of a crossing comes from the same odd-source-6 restriction in E. The whole p-fiber has mass $`1/384`$; unless an actual index-384 singleton with finite-layer index 12 fills it, its nontrivial restricted partition requires a repeated $`\rho`$ by quotient minimality. Among distinct global indices in this table the ratio must be 2, 3 or 6. Moreover if 384 visits p using a singleton with finite-layer index 4, its lower index is a universal index-three odd-radical slice, and every other visitor to p must have $`3\mid t`$. These alternatives are stricter than the original four-coordinate relaxation. No reservation or PR.
