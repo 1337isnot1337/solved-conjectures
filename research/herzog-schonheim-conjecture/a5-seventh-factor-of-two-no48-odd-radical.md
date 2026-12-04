@@ -43,3 +43,11 @@ The exterior projection $`Z/O`$ has order 48 and trivial odd radical, hence its 
 | 49 | 12 | 4, 12 | 4 |
 
 In particular a singleton 96 in the two-eighths shape must have a regular degree-four image; when its degree-four image is primitive, it necessarily meets both halves. This is a classification of the exterior subgroup, not of all order-1152 ambient quotients. It does not discard a group by an unverified global embedding test.
+
+## A forced crossing conditional on 240 in the order-384 one-quarter case
+
+Here $`Z/O`$ is a 2-group of order 16; index 96 occupies four points universally and 192 occupies two. If 240 occurs, it cannot touch the index-9 edge (it lacks a second factor of three), so its normalized exterior index is 10. It cannot have odd projected quotient index in $`Z`$, since it would intersect the universal index-four anchor. Its image in $`Z/O`$ is therefore a half $`P`$, and at every point of $`P`$ its relative pair in the odd and simple layers is $`(1,5)`$ or $`(5,1)`$. By two-layer coprimality, all rows touching $`P`$ have global indices divisible by 5. The 5-free anchors 96 and 192 are in the other half.
+
+If no row's exterior projection crossed the halves of $`P`$, the normalized coverage inside $`P`$ would be at most $`(4/3)W_5(D_3)<1`$. Indeed a wholly exterior visitor in $`P`$ has normalized index $`d/48\in D_3`$; an index-9-edge bridge with all its exterior mass in $`P`$ has normalized index $`d/24\in3D_3`$, because it needs a factor of three in the odd layer to share a point of the index-9 edge. Each class has distinct normalized indices, and all these indices are 5-divisible. This proves a crossing is necessary.
+
+A crossing mask has equally many points in both halves, so its projected index in $`Z/O`$ must be at least four: the anchors leave only two available points in the other half and an index-two crossing uses four. If 384 is also present, it is universal exterior and fills one more point, raising the minimum projected index to eight. Thus some wholly exterior index is divisible by 480, or some bridge index by 720; with 384 present these divisibilities become 960 and 1440 respectively. This extra condition assumes 240, and does not assert that 240 has been forced.
