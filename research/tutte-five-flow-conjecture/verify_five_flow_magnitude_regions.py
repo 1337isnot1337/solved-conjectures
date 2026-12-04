@@ -108,4 +108,22 @@ if __name__ == "__main__":
     assert Fraction(5, 2) * (base ** 6 - 1) > 82
     assert 2 - Fraction(11, 82) > Fraction(13, 7)
     assert 2 * sum(Fraction(13, 7) ** j for j in range(6)) > 3 + Fraction(19 ** 2, 4)
+    for s in (17, 24):
+        assert (s - 12) * (3 * s - 12) - 90 * (s - 12) < 0
+    for s in (25, 103):
+        assert (s - 126) * (3 * s - 12) + 6192 < 0
+    initial = Fraction(22, 17)
+    assert 2 * sum(initial ** j for j in range(7)) > 30
+    assert 2 * initial ** 7 > 4
+    for ratio, multiplier, slope, target in [
+        (Fraction(3, 2), 4, 6, 39),
+        (Fraction(5, 3), 3, 10, 65),
+    ]:
+        assert multiplier * (ratio ** 7 - 1) > 7 * slope + Fraction(slope, 2)
+        assert multiplier * (ratio - 1) * ratio ** 7 > slope
+        assert 1 + (ratio + 1) * sum(ratio ** j for j in range(6)) > target
+    assert 1 + (initial + 1) * sum(initial ** j for j in range(6)) > 26
+    assert 1 + Fraction(7, 2) * (base ** 6 - 1) > 3 + Fraction(21 ** 2, 4)
+    assert Fraction(5, 2) * (base ** 7 - 1) > 3 + Fraction(23 ** 2, 4)
+    assert 2 * base ** 7 > 24 and 2 * (base - 1) * base ** 7 > 2
     print(dict(sorted(counts.items())))

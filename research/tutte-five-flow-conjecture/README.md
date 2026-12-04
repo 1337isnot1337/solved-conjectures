@@ -1,5 +1,7 @@
 # Tutte’s 5-flow conjecture
 
+When cyclic edge connectivity equals girth, the same choice of starting circulation puts both repeated magnitudes on every minimum-cut bank larger than a shortest cycle. On the complement of a shortest cycle this even holds for every starting row. At odd girth, three starting rows suffice for every minimum cut to have both magnitudes on both banks in at least one row. [Odd-cycle packing and the minimum cuts at equality](CHOOSING-PRIVATE-ROWS-WHEN-CYCLIC-CONNECTIVITY-EQUALS-GIRTH.md).
+
 For each of the sixteen boundary words at a private zero, one can choose the starting circulation to have both repeated magnitudes on both banks of every minimum cyclic cut whenever the cyclic edge connectivity is smaller than the girth. The number of sites of each type guaranteed in every bank grows exponentially with girth. A physical cycle-shift algorithm bounds any region of one unwanted magnitude quadratically in its boundary size. [Choosing magnitudes in one row across all minimum cuts](CHOOSING-FIVE-FLOW-MAGNITUDES-ON-EVERY-MINIMUM-CYCLIC-CUT.md).
 
 
