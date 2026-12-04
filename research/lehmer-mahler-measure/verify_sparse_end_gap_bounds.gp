@@ -133,3 +133,34 @@ check_factors(P, lower_bound) = {
   ));
   print(checks," binomial-trinomial graph factorizations passed.")
 }
+
+\\ Exact trace generators and power orders in both signs of the Salem family.
+{
+  my(checks=[0,0], limit=23);
+  my(c=vector(limit+2));
+  c[1]=2; c[2]=x;
+  for(j=2,limit+1,c[j+1]=x*c[j]-c[j-1]);
+  forstep(s=-1,1,2,for(B=2,4,for(b=3,limit,
+    my(f=1-B*x+s*x^b*(x-B), fac=factor(f));
+    for(row=1,matsize(fac)[1],
+      my(h=fac[row,1],n=poldegree(h));
+      if(n<4 || n%2 || poliscyclo(h),next);
+      my(e=n/2,q=polcoef(h,e)+sum(j=1,e,polcoef(h,e+j)*c[j+1]));
+      if(x^e*subst(q,x,x+1/x)!=h,next);
+      if(polsturm(q,[-2,2])!=e-1 || polsturm(q,[2,+oo])!=1,next);
+      my(p=Mod((2*s+c[b+2])/B^2,q), small=Mod(c[b],q), large=Mod(c[b+2],q));
+      if(denominator(lift(p))!=1 || p!=2*s+small,error("two integral Pisot generators"));
+      my(m=minpoly(p), span=if(s==1,[0,1],[-1,0]));
+      if(poldegree(m)!=e || polsturm(m,span)!=e-1 || polsturm(m,[1,+oo])!=1,error("Pisot signature"));
+      my(gens=[p,small,large],det=vector(3));
+      for(i=1,3,
+        my(powers=vector(e,j,lift(gens[i]^(j-1))));
+        det[i]=abs(matdet(matrix(e,e,l,j,polcoef(powers[j],l-1))))
+      );
+      if(det[2]!=det[1] || det[3]!=B^(e*(e-1))*det[1],error("power-order indices"));
+      checks[(s+3)/2]++
+    )
+  )));
+  if(vecmin(checks)<20,error("insufficient coverage of signed Pisot generators"));
+  print(checks," signed Salem traces passed the Pisot, Sturm and order-index checks.")
+}
