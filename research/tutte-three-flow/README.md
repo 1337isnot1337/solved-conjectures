@@ -1,5 +1,7 @@
 # Tutte’s 3-flow conjecture
 
+A vertex-minimal violation of the average-degree-four test still has every physical terminal response required in the girth-nine spanning-triangle-tree extension. In the remaining joint prescription, eight ordinary degree-five sites and two anchors permit simultaneous parity corrections in all other components. [Physical responses of a minimal dense part](A-MINIMAL-DENSITY-FOUR-OBSTRUCTION-STILL-REALIZES-THE-PHYSICAL-THREE-FLOW-RESPONSES.md).
+
 The maximum-average-degree-four extension across a spanning triangle-tree shore composes whenever the edges between the sparse parts form a quotient coverable by two forests. This includes arbitrary crossing two-edge cuts and substitutions into three-edge-connected cubic graphs of unbounded treewidth. A single three-edge-connected class can have linearly many surplus edges and admit all the physical responses. [Composing physical responses across sparse quotients](EXACT-THREE-FLOW-RESPONSES-ACROSS-CROSSING-TWO-CUTS.md).
 
 In the girth-nine spanning-triangle-tree reduction, every terminal component of maximum average degree at most four admits the required physical orientations. Prescriptions at two external sites can overlap at one owner. A failed reduction must reach an induced ordinary subgraph of average degree strictly above four. [Exact responses at the average-degree-four threshold](EXACT-THREE-FLOW-RESPONSES-UP-TO-MAXIMUM-AVERAGE-DEGREE-FOUR.md).
