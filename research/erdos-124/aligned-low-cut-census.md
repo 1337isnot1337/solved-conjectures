@@ -19,10 +19,10 @@ It does not establish completeness.
 | 9 | 2 | {3,9,10,11,16,19,25}; {3,9,10,11,13,19,41}; {3,9,10,11,13,16,73} |
 
 Consequently the [unique-tight-cut binary-tree criterion](https://github.com/1337isnot1337/solved-conjectures/commit/0aec680)
-applies to eight of these families (all those other than {3,4,7},
-{3,4,9,25} and {3,4,11,16}). This is a lower bound on the count
+applies to seven of these families (all those other than {3,4,7},
+{3,4,8,43}, {3,4,9,25} and {3,4,11,16}). This is a lower bound on the count
 *conditional on infinite omissions*, not a claim of completeness.
-The two other surplus-two families have just three multiplicative
+The three other surplus-two families have just three multiplicative
 classes, so that criterion as stated does not apply.
 
 ## 1. Exhaustive sieve through one million
