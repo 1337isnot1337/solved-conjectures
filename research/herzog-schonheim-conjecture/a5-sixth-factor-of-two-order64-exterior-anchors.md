@@ -17,3 +17,21 @@ Its relative factors are $`t=3^s,\ell=1`$, so every piece through $`x`$ has $`3\
 Hence index **96 must cross or index 192 must be an exterior singleton** (possibly both, using different arms).
 
 Moreover, now every exterior-only index is already counted in $`6D_5`$: $`d=192r'`$ and the monoid inequality for $`r'\in D_0`$ gives $`d\in6D_5`$. The global excess shrinks to $`31/64+w(D_5)/6-1=0.1033941387\ldots`$.
+
+## Consequences: 12, 18 and 24 required when 64 occurs
+
+Put $`F=31/64+w(D_5)/6-1`$. Suppose 12 is absent. Since $`F-1/12<1/24<1/18`$, both 18 and 24 occur. The earlier opposite-arm argument forces omission of all $`6\cdot5^j`$, $`j\ge1`$, and $`F-1/12-1/24<0`$, a contradiction. (In the two-exterior-point shape, the previously recorded grouped checker instead certifies 12.)
+
+Next suppose *all* $`2\cdot3^s,\ s\ge2`$, are absent, costing $`1/12`$. Then both 24 and 48 occur, since the remainder $`F-1/12`$ is less than $`1/48`$. The index-12, 24 and 48 parts have respectively 16, 8 and 4 points, all in $`E`$, and each gives $`t=3,\ell=1`$. To see their masks are in $`E`$, the largest possible projected indices are 4,8,16 respectively, whereas a mask through the sole outside point has projected index at least 32. Their $`t,\ell`$ are forced by the absence of a pure power of 2 in the kernel monoid.
+
+If a piece of index $`6\cdot5^j`$ occurs, its projected mask is all of $`E`$, and its normalized factors after the first 3 are powers of 5. At any point meeting any one of 12,24,48 this piece must lie in the other arm. Thus the three anchor masks are pairwise disjoint under this supposition. No piece with $`d=36`$ or $`108`$ can touch their union: in the anchor arm its normalized factors cannot meet the universal slice, and in the other arm both factors are coprime to those of the $`6\cdot5^j`$ piece. At least 16 points are required for either index, more than the 4 points available. But 36 is mandatory because $`F-1/12<1/36`$. Thus the five-power family is absent after all, contradicting $`F-1/12-1/24<0`$. Hence some $`2\cdot3^s,\ s\ge2`$, must occur, and along with 12 it bans the five-power family by the opposite-arm lemma.
+
+The remaining excess is $`F-1/24=0.0617274720\ldots`$. If 18 were missing, the residual would be $`0.0061719165\ldots`$, forcing 24,54,60. The index-54 part projects to all of $`E`$, with $`t=27,\ell=1`$. Since both 12 and 24 must avoid its normalized arm, their two masks are disjoint. The index-60 piece has at least 16 points, all in $`E`$, and its normalized odd index is a power of 5 (possibly 1). It cannot occur where 12 or 24 occurs: one arm is full, and in the other its odd relative and kernel factors are both coprime to those of the index-54 slice. Thus at most 8 points are available for 60, contradiction.
+
+Finally, with 18 now present, suppose 24 is missing. Only $`0.0200608054\ldots`$ remains, so 48 occurs. The same two-arm test with 18 makes 12 and 48 disjoint on $`E`$ and blocks every candidate $`12\cdot5^j,\ j\ge1`$, from their union. At least 16 points are needed, but only 12 remain. The debit $`1/48`$ exceeds the remaining slack, proving 24 is required. Without the supposition of missing 24, its eight-point mask plays exactly the same role and proves the $`12\cdot5^j`$ deletion unconditionally.
+
+**Checkpoint:** with 64 present, required indices are 4,6,8,12,16,18,24,32,64. One of 96 crossing and 192 exterior singleton is required. The remaining global budget is
+\[
+ F-1/24-1/48=0.0408941387\ldots .
+\]
+The proof does not settle either exterior shape.
