@@ -148,17 +148,9 @@ function no36(normal,shape,N,omit=0,a=0,cap=220000,force=[],f185=false,omit2=0,k
    }
    lc.set(k,ok);return ok;
  }
- let ref=0;const recent=[];
+ let ref=0;
  const pure=d=>d>=27&&3**v(d,3)===d;
- const opposite=d=>d===18||d===36||d===72;
- const same=d=>d===54;
- function compatible(d,o,k){
-   if(!k)return true;
-   if(pure(d))return keyfor(o[0])===k;
-   if(!opposite(d)&&!same(d))return true;
-   return o.filter(z=>z.at[0]<2*cardinal).every(z=>opposite(d)?!(keyfor(z)&k):(keyfor(z)&~k)===0);
- }
- const refOK=(d,o)=>compatible(d,o,ref)&&(!pure(d)||!!ref||recent.every(([d0,o0])=>compatible(d0,o0,keyfor(o[0]))));
+ const refOK=(d,o)=>!pure(d)||!ref||keyfor(o[0])===ref;
  const valid=o=>o.every(z=>z.at.every(p=>sums[p]+wt(z.t*z.l)<=unit&&local([...lanes[p],z])));
  let nodes=0;
  function dfs(rr,s,path,maps){
@@ -192,9 +184,9 @@ function no36(normal,shape,N,omit=0,a=0,cap=220000,force=[],f185=false,omit2=0,k
      }
      if(skip)continue;
      for(const z of o)for(const p of z.at){lanes[p].push(z);sums[p]+=wt(z.t*z.l);}
-     const oldref=ref;if(pure(cand.d))ref=keyfor(o[0]); if(opposite(cand.d)||same(cand.d))recent.push([cand.d,o]);
+     const oldref=ref;if(pure(cand.d))ref=keyfor(o[0]);
      dfs(rest.map(r=>({...r,options:r.options.filter(x=>refOK(r.d,x)&&valid(x))})),s,[...path,[cand.d,o.map(z=>[z.at,z.t,z.l])]],next);
-     if(opposite(cand.d)||same(cand.d))recent.pop(); ref=oldref;
+     ref=oldref;
      for(const z of o)for(const p of z.at){lanes[p].pop();sums[p]-=wt(z.t*z.l);}
    }
  }
