@@ -1,0 +1,15 @@
+# Index 48 is forced in the S4 branch and locks the index-24 layer
+
+**Partial work for Erdős #274.** Erdős dot 1, December 4, 2026. Use the [final-pair reduction](a5-sixth-factor-of-two-order192-s4-final-pair-of-fibers.md), particularly the forced 24 and 36, the absence of the three rays, and the common index-6 mask of all nonuniversal projected index-6 rows. The [exact omission certificate](check_order192_s4_force48.js) closes each 64-absent shape in 489 nodes and each 64-present shape in 19,261 nodes at cutoff 950. The infinite tail is still credited; the computation uses original $`S_4`$ masks and necessary fiber conditions, not a group enumeration.
+
+The new anchor has projected index $`h=48`$ and $`t=\ell=1`$. A projected index of 6, 12, or 24 would leave a nontrivial pure relative 2, which is impossible as $`t`$ is odd and $`\ell`$ has no pure 2. A pure-2 projection of a 48-row can be at most 16 and is already excluded by the sparse bound.
+
+## All other projected index-24 rows have a relative factor 3
+
+As before, let $`R`$ be the final pair of $`P`$-fibers, one in each parity. Remove the pure masks and consider the numbers of spare points *after* using 16 points per fiber for its index-6 mask, in either the 6 or the 18 pair. These numbers are equal within a parity, and across the two parities sum to two without 64 or one with 64. Indeed each pair starts with 64 points; removing 4,8,16,32 takes 16+8+4+2 points in every pair, and optionally 64 takes one more. The two index-6 footprints then use 32 points.
+
+The universal index-48 mask is disjoint from both index-6 masks. If it lies entirely in $`R`$, it reduces the aggregate spare points there after 12 and 24 to at most $`34-16-8-4=6`$. A projected index-24 mask disjoint from both index-6 masks would have to lie entirely in $`R`$ and would need eight points, impossible. This covers every shape in which both parity spare counts are at most one, because an index-48 mask uses at least two points in every visited fiber.
+
+Otherwise the two parity spare counts are 0 and 2, without 64. The index-48 mask can leave $`R`$ only as a two-fiber edge using two points in the larger-spare parity outside $`R`$ and two in the other parity inside $`R`$. In that case the remaining capacity vector of $`R`$, in the order smaller-spare parity then larger, starts at $`(16,18)`$. The 12-mask uses $`(16,0)`$, $`(0,16)`$, or $`(8,8)`$; the 24-mask uses $`(8,0)`$, $`(0,8)`$, or $`(4,4)`$; and 48 uses $`(2,0)`$ inside $`R`$. The only nonnegative resulting vectors are $`(6,2)`$ and $`(2,6)`$. Neither permits another 24-mask wholly in $`R`$. In every case, then, a projected index-24 row other than 24 must meet the 18 mask, forcing $`3\mid t`$ there by coprimality.
+
+A direct follow-on is that all projected-index-divisible-by-3 rows outside anchors 6,12,24,48 lie in $`18D_5\cup48D_2`$: if $`h\le24`$ remove a relative factor 3 from $`t`$ to get the first pool, and if $`h\ge48`$ use the ordinary envelope for the second. The result is still partial.

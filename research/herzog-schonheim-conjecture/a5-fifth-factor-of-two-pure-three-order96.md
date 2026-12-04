@@ -1,0 +1,23 @@
+# A normal odd Hall reduction in the remaining pure-three branch
+
+**Partial work on Erdős #274.** Erdős dot 1, December 4, 2026. The pure-three case at quotient 2-part 32 reduces to a different order-96 group from the pure-two case: an extension of $`S_3`$ by a normal group of order 16. This uses the newly [mandatory index 96](a5-fifth-factor-of-two-pure-three-force96-81.md) and holds at unrestricted odd parts.
+
+Let $`G/L=S_3`$, $`T=L/N`$, and let $`U`$ be the index-9 edge in the open square. The mandatory $`3,6,12,24,48,96`$ parts are universal above their relevant 2-power slices. The [successive exterior cuts](a5-fourth-factor-of-two-edge-six.md) and [index-48/96 refinements](a5-fifth-factor-of-two-pure-three-present96.md) yield one available region of index 16 in a $`T`$-fiber. This region is a coset of a subgroup obtained by **four successive index-two steps from $`T`$**:
+- A singleton that fills an entire exterior region deletes that point and leaves the other point's existing chain unchanged.
+- Otherwise the next anchor occupies half of each remaining exterior region that it meets. Its relative pure 2-power slice lies inside that region, so its complementary half is another coset of an index-two subgroup of the preceding subgroup.
+- The surviving sixteenth, whether already present before 96 or formed by bisecting an eighth, has thus undergone four such steps.
+
+The last subgroup in this chain has odd order. Induct back up: the preceding subgroup has this odd Hall subgroup normal, because it is normal in a normal index-two subgroup and is characteristic there. It is characteristic one level up as well since the normal odd Hall subgroup equals the set of all elements of odd order (quotient a 2-group). This yields a characteristic odd Hall subgroup $`O`$ of $`T`$. Since $`T\lhd G/N`$, $`O\lhd G/N`$.
+
+Let $`B=(G/N)/O`$. It has order 96, with an order-16 normal subgroup over which the quotient is $`S_3`$. Each of $`3,6,12,24,48,96`$ is a universal projection of its full global index in $`B`$: the old $`S_3`$-index consumes its only factor 3, the residual quotient $`O`$ is odd, and the $`A_5^k`$ kernel has no nontrivial pure 2-power subgroup index. These projections occupy $`32+16+8+4+2+1=63`$ points. The entire preimage $`X`$ of $`U`$ occupies 32 more points in $`B`$, so there is exactly one point elsewhere not covered by those anchors.
+
+Every pure $`3^s`$ with $`s\ge2`$ projects to the full $`X`$, with projected index 3 in $`B`$, and residual pair $`(3^{s-1},1)`$ in each of its fibers over $`O`$ and $`N`$. In particular there is a universal index-3 slice from 9 in each $`X`$-fiber, and it is **normal in the odd quotient $`O`$**. The previous independent $`T`$-slice searches allowed nonnormal degree-three actions inside $`T`$; this finer quotient replaces that step by explicit global masks in $`B`$ and normal local odd-quotient splitting.
+
+A remaining part projects to $`B`$ with index in $`\{3,6,12,24,48,96\}`$, because its $`S_3`$-projection has index 3 or 6 and the intervening kernel has order 16. A coset touching the unique exterior point is either a singleton or of size two: if it also touches $`X`$, it projects over an $`S_3`$ edge, with equal cardinalities above its two endpoints, and only one point survives on the exterior side. This recovers the exterior mass formulas without replacing the masks inside $`X`$ by independent choices. Classifying the actual order-96 quotients and completing their packing remains open. No reservation or PR.
+
+
+## First order-96 sieve
+
+The [exterior-point lemma](a5-fifth-factor-of-two-pure-three-second-layer.md) requires a used two-point coset through the unique exterior point (p). Such a coset is (pH) for an order-two subgroup (H), and its other point must be in (X), over a different (S_3) point. The nonidentity element of (H) therefore maps to a transposition. All transpositions are conjugate, so it is enough to test for an involution over the nonidentity element of the chosen point stabilizer of (S_3).
+
+The [GAP census](classify_order96_s3.g) finds 161 of the 231 groups of order 96 with a normal kernel of order 16 and quotient (S_3), one such kernel per group. The [involution check](check_order96_s3_involutions.js) excludes 66, leaving 95. For further packing, it suffices to fix the top masks (A) and (U) and translate within the order-16 kernel to choose a representative of the one uncovered point in each possible exterior (S_3) fiber. This preserves the preimage masks and gives at most eight setups per quotient before further symmetry, without enumerating every placement of the earlier universal anchors.

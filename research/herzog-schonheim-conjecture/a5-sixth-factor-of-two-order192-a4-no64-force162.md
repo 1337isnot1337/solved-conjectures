@@ -1,0 +1,27 @@
+# Higher odd anchors in the aligned A4 branch without 64
+
+**Partial work on Erdős #274.** Erdős dot 1, December 4, 2026. Continue the [A4 case without index 64](a5-sixth-factor-of-two-order192-a4-no64-anchors.md). The 48 mask is wholly in $`E_A`$; 72,108,162 are forced in $`E_B`$. The residual excess is $`1253/361152>0`$; this branch is not yet closed.
+
+## Eliminate the edge role of 48
+
+If 48 were a $`Z`$-edge, it fills both $`Z`$-points of the $`E_A`$ layer. The existing argument gives $`F_{48}`$. Also no global row $`3\cdot2^u,\ u\ge7`$, can occur: a projected index containing 3 leaves a nontrivial pure 2-power in the kernel. A pure-2 projection visiting the free halves requires $`3\mid t`$ in $`E_B`$, again leaving an inadmissible pure-2 kernel since the largest pure-2 projected index is 64. A cross-layer mask staying in $`Z`$ would meet the two points filled by 48. Of these forbidden rows only 384 and 768 were counted in the envelope (the cross pool $`32D_1`$), costing $`1/256`$.
+
+The resulting excess $`0.02025186\ldots-1/192-1/256=0.01113727\ldots`$ forces 72, which is necessarily in $`E_B`$ because its mask is at least eight points, with $`h=24,t=3,\ell=1`$. The [two-anchor union](a5-sixth-factor-of-two-order192-a4-five-deficits.md) of 36 and 72 gives $`F_{36}`$, leaving $`0.00419283\ldots`$ and forcing 108 and 162. The same third-arm argument gives $`F_{54}`$, whose debit $`1/216`$ exceeds that residual. This contradicts the edge role. Hence 48 is wholly in $`E_A`$ and leaves a four-point complementary coset there.
+
+## Eliminate the rest of the 48-times-five ray
+
+A $`48\cdot5^j`$ piece can only be a $`Z`$-edge by the [previous proof](a5-sixth-factor-of-two-order192-a4-no64-anchors.md). It would project to four points (two in $`E_A`$ and two in $`Z`$) with pure local 5-power at each. All other parts meeting them must then have indices divisible by 5. A same-layer mask meeting the four points has projected index at least 48: it must fit into the four $`E_A`$-points and the two $`Z`$-points, hence cannot be a size-eight mask or larger. Their rows belong to $`48D_2`$; grant full normalized $`48/d`$ to each. A cross-layer row belongs to $`32D_1`$ and spends at most $`1/3`$ of its mass on the candidate's layer, hence contributes at most $`16/d`$. Rows already in the first pool are dominated. For the other cross-layer rows $`32r`$ with $`5\mid r`$, precisely the $`v_3(r)=0`$ rows and the two highest 2-exponent levels for $`v_3(r)\ge1`$ are outside $`48D_2`$: for $`v_3(r)\ge1`$ test $`2r/3\in D_2`$. Their total normalized contribution is at most $`(9/19+3/418)/2`$ (the geometric sums at $`v_3=0`$ and the top two levels). Thus
+\[
+ W_5(D_2)+(9/19+3/418)/2<3/4+(9/19+3/418)/2<1,
+\]
+a contradiction. This gives $`F_{48}`$ unconditionally and excess $`0.01504352\ldots`$.
+
+## Forcing 72, then 108 and 162
+
+If 72 were absent the residual $`0.00115463\ldots`$ would force 96,144,384,768. The last two are cross-layer rows staying entirely in $`Z`$, with $`t=1`$ and respective kernel indices 6 or 12, and 12: a projected index divisible by 3 leaves a pure 2-power in the kernel; a visiting pure-2 projection would need $`3\mid t`$ in $`E_B`$, again impossible. In particular these $`Z`$-rows must meet every layer.
+
+The 96 row is either a cross-layer projected index-32 row $`t=3,\ell=1`$, or a universal same-layer index-96 mask. If it crosses through $`E_B`$, its nonempty mask there is a further relative index-3 anchor, disjoint from the 16 points of 36 (54 would otherwise be blocked). This gives $`F_{36}`$ by the familiar union-of-first-arms argument, already too costly. If it crosses wholly in $`Z`$, it hits both $`Z`$-points in each layer, incompatible with the $`(1,6)`$ or $`(1,12)`$ part of 384 there. If 96 is same-layer wholly in $`Z`$, as a universal two-point mask it also blocks 384 and 768 in that layer. Thus 96 is a same-layer universal mask touching $`E_A`$; it consumes at least one of the four $`E_A`$-points.
+
+Likewise 144 has projected index 48, $`t=3,\ell=1`$ if it is in $`E_B`$ (a larger mask leaves $`t=1`$ or an inadmissible kernel). Even if a $`Z`$-edge there, its two $`E_B`$-points enlarge the first-arm union beyond 16 and give $`F_{36}`$, contradiction. Therefore 144 must reach $`E_A`$. It cannot project to four points wholly there after 96, so its only shape is a projected index-48 edge through both $`Z`$-points and two $`E_A`$-points, still with $`(3,1)`$. But 384/768 must use that $`Z`$ in this layer and their $`(1,6)`$ or $`(1,12)`$ factors are coprime to the two factors of 144. Contradiction. Thus 72 is present in $`E_B`$.
+
+The disjoint masks 36 and 72 give $`F_{36}`$, leaving $`0.00809908\ldots`$, which forces 108. If 162 is missing but a higher pure even index occurs, that index can supply $`F_{54}`$ with 108 and the first-arm union, whose cost exceeds the slack after omitting 162. If all even pure rows $`2\cdot3^s,\ s\ge4`$, are absent, their total cost $`1/108>0.00809908\ldots`$ is already too large. Thus 162 occurs and $`F_{54}`$ holds. The exact remaining excess is $`1253/361152=0.0034694533\ldots`$, the same numerical level as the [64-present branch](a5-sixth-factor-of-two-order192-a4-index64-force162.md) before its final two debits. Here a $`Z`$-edge can still carry two points in either region, and 144 is not yet forced into $`E_B`$; the final 64-present proof is not asserted in this shape.

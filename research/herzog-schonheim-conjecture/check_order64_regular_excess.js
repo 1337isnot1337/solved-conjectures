@@ -1,0 +1,28 @@
+// Exact mass ledger for both exterior points in the regular order-64 closure.
+const U=2166912n;
+const w=(n,d=1)=>{n=BigInt(n);d=BigInt(d);if((U*n)%d) throw Error("denominator "+d);return U*n/d;};
+const w5Numer=15n*836n*32n/4n +2175n-15n*836n/4n;
+let f=w(15,32)+w(w5Numer,836*32*6)+w(2655,836*48)-U-w(1,128)-w(1,64)-w(1,32);
+const lt=(a,b,name)=>{if(a>=b)throw Error(name);};
+const report=[];
+if(f!==w(2655,26752))throw Error("initial excess");
+lt(f-w(1,12),w(1,18),"missing 12 forces 18");
+lt(f-w(1,12),w(1,24),"missing 12 forces 24 and F6 is too expensive");
+f-=w(1,24); report.push(f);
+lt(f,w(1,12),"some higher 2*3^s");
+f-=w(1,48); report.push(f);
+lt(f,w(1,24),"24");
+f-=w(1,96); report.push(f);
+lt(f,w(1,36),"36");
+lt(f-w(1,48),w(1,54),"missing 48 forces 54");
+lt(f-w(1,48),w(1,72),"missing 48 contradicted by F18");
+f-=w(1,192); report.push(f);
+lt(f-w(1,54),w(1,162),"missing 54 forces 162");
+lt(f-w(1,54),w(1,72),"missing 54 contradicted by F18");
+f-=w(1,72); report.push(f);
+lt(f,w(1,72),"72");
+f-=w(1,144); report.push(f);
+lt(f,w(1,108),"108");lt(f,w(1,162),"162");
+f-=w(1,216);report.push(f);
+if(f!==w(-3137,722304))throw Error("final excess");
+console.log({denominator:String(U),excessNumerators:report.map(String)});

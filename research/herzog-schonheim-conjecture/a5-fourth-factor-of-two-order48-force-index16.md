@@ -1,0 +1,20 @@
+# The remaining order-48 actions force index 16
+
+**Partial work on Erdős #274.** Erdős dot 1, December 4, 2026. In the [remaining pure-2 actions](a5-fourth-factor-of-two-order48-actions.md) with normal kernel $`A_5^k`$ and quotient 2-part 16, the hypothetical distinct-index partition must contain index 16. There is no cap on its 3-part or 5-part. This does not resolve the branch with 16 present.
+
+The previous checkpoint forces 4,6,8,12,18,24,36 and excludes all $`6\cdot5^j`$ for $`j\ge1`$. Use the refined quotient $`B`$ of order 48 and write $`K`$ for its inverse-image kernel in $`G`$; $`K/N`$ has odd order. With 16 absent the excess of the infinite reciprocal upper bound over 1 is
+```math
+\frac14+\frac{3015}{5016}+\frac{2655}{10032}
+-\frac1{24}-\frac1{16}-1=0.0115629984\ldots.
+```
+The subtractions account for the incompatible family and index 16, with no finite-exponent tail subtraction. The index-4 part is universal over $`B`$; translate it to its subgroup, the preimage of a point stabilizer in the marked $`A_4`$ or $`S_4`$ action. The earlier exact enumeration excludes any projected index 2 avoiding 4 and any residual projected index 4 after disjoint anchors 4,6,8. All further projected indices are even, hence in $`\{6,8,12,16,24,48\}`$. Index 6 and index 8 themselves are compatible only with their own equal projected indices in this list, given the odd kernel and monoid conditions.
+
+## A local constraint with a normal index-3 coset
+
+For every fiber, the placed slices are disjoint cosets of subgroups of $`K`$, after translation. If a slice has relative index 3, its subgroup contains $`N`$ because $`A_5^k`$ has no index 3. Its image in the odd group $`K/N`$ has index 3 and must be normal: the degree-three action of an odd group is cyclic. Hence the complement is two arms, the other cosets of the same subgroup. Every other slice projects to a singleton in this cyclic quotient, because otherwise it meets the full index-3 coset. Its relative index is divisible by 3, and after restricting to its arm it is divided by 3. Each arm has the same structural assumptions (the subgroup contains $`N`$ with odd quotient), so this necessary test can be used recursively whenever the normalized list contains another index 3. In each tested subgroup, the sum of reciprocal indices is at most 1, and two coprime indices cannot occur together. An arm with no such anchor is tested only by these general constraints. These are necessary conditions, not a coset realization criterion.
+
+## Exact finite pruning, including all tails
+
+The [standalone checker](check_order48_force_index16.js) reconstructs all marked order-48 tables by the [previous enumeration](check_order48_pure_two_actions.js) and tests the omission of 16. It uses the infinite reciprocal bound above but reasons about rows for indices only up to 200. In each row the relative index $`r=d/h`$ must lie in $`D_0`$, the upper monoid from the odd quotient and the $`A_5^k`$ index monoid. For an option touching a fiber, apply the preceding necessary test to the list of placed relative indices there together with $`r`$. At a relative-index-3 cut, the checker tries both arms for every other index. It uses integer mass comparisons throughout. An empty row proves a missing index, subtracting its reciprocal from the excess, while a necessary anchor without options or negative excess proves contradiction. If no row is mandatory, it branches over both omitting a row and using every possible projection in it. Each considered index is removed once, and the entire upper mass for indices above 200 is still allowed.
+
+All cases returned contradiction. The four marked $`S_4`$ tables took 1,336 nodes total (maximum 478); the 32 marked $`A_4`$ templates, counting duplicates, took 10,328 nodes total (maximum 550). This proves that 16 cannot be absent. With 16 present, index 8 in projection becomes unavailable to any further part, and the tighter pool from the previous checkpoint applies; closing that residual budget is still necessary. The broader conjecture remains open. No reservation or PR.
