@@ -118,7 +118,7 @@ adds the coin. The zero-length initial state can start at any
 positive integer. Thus the result is an upper bound on
 actual omission chains in the sampled range, without needing
 to enumerate subset sums. The twelve runs through $10^{12}$
-test 114 nonempty lift strips and give maximum lengths at
+test 104 nonempty lift strips and give maximum lengths at
 most 3. This is a finite diagnostic only; it does not
 assert a uniform finite bound.
 
