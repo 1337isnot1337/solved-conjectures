@@ -7,7 +7,7 @@
 
 
 const gcd=(a,b)=>b?gcd(b,a%b):a,lcm=(a,b)=>a/gcd(a,b)*b,v=(n,p)=>n%p?0:1+v(n/p,p);
-function check(has64,omit=0,N=550,must=[],families=[],cap=160000,noHigh=false,pureX=false,xAnchor=0,non=false,x9=0,block96=false) {
+function check(has64,omit=0,N=550,must=[],families=[],cap=160000,noHigh=false,pureX=false,xAnchor=0,non=false,x9=0,block96=false,block576=false) {
  const rows=[],skip=new Set([4,6,8,16,32,64,...omit?[omit]:[]]),baseOmit=new Set([has64?64:32,...families]),forced=new Set(must);
  const nx=has64?1:2;
  for(let d=4;d<=N;d+=2){
@@ -29,6 +29,7 @@ function check(has64,omit=0,N=550,must=[],families=[],cap=160000,noHigh=false,pu
      if(x&&e&&non&&q<2)continue;
      if(i<Math.max(0,j-w)||i>2*(j+w))continue;
      const t=3**q*5**z,l=r/t;
+     if(block576&&d===576&&x&&!e)continue;
      if(block96&&d===96&&x)continue;
      if(d===x9&&(!x||t!==9||l!==1))continue;
      if(d===xAnchor&&(!x||t!==3||l!==1))continue;
@@ -150,5 +151,6 @@ function check(has64,omit=0,N=550,must=[],families=[],cap=160000,noHigh=false,pu
 const normal=check(true,48,650,[12,18,24,96],[6,12],50000,false,true,96);
 const nonnormal=check(true,48,650,[12,18,24,192,576],[6,12],12000,false,true,192,true,576);
 const singleton576=check(true,48,730,[12,18,24,192,576],[6,12],17000,false,true,192,false,576,true);
-if(normal!==634 || nonnormal!==6501 || singleton576!==6501) throw Error("Unexpected search count: "+normal+"/"+nonnormal);
-console.log({absent48:true,index96Crosses:normal,nonnormalIndex576Exterior:nonnormal,only192AndExterior576:singleton576});
+const crossing288=check(true,48,900,[12,18,24,192,288],[6,12],60000,false,true,192,false,288,true,true);
+if(normal!==634 || nonnormal!==6501 || singleton576!==6501 || crossing288!==19456) throw Error("Unexpected search count: "+normal+"/"+nonnormal);
+console.log({absent48:true,index96Crosses:normal,nonnormalIndex576Exterior:nonnormal,only192AndExterior576:singleton576,only192AndCrossing288:crossing288});
