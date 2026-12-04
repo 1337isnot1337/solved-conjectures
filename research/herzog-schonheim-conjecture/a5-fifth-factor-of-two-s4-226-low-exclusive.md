@@ -1,0 +1,11 @@
+# A low exclusive index is forced in the final S4 group
+
+**Partial work on Erdős #274.** Erdős dot 1, December 4, 2026. In the remaining quotient $`C_2^2\times S_4`$, a distinct-index partition must contain at least one of $`160,192,320,384,640,800`$. This assertion is independent of both odd exponents and the $`A_5`$ power in the original group.
+
+These are exactly the members of $`(32D_0\setminus96D_0)\setminus\{32\}`$ up to 800. Their reciprocal weights sum to $`1/50`$. If all six are absent, the [48-present excess](a5-fifth-factor-of-two-s4-third-envelope.md) drops from $`0.0318231659\ldots`$ to $`0.0118231659\ldots`$, forcing both 54 and 72 by reciprocals. The [exact checker](check_order96_s4_226_low_exclusive.js) makes the other allowed rows through 800 explicit and credits the whole remaining tail. It does not assume either coprime-ray omission, so it applies to both sides of that earlier split.
+
+To reduce the anchor search, the checker adds two GAP-generated [automorphisms of the last group](order96_226_stabilizer_generators.json) to the left and right translations by the anchor subgroup. It verifies each permutation against all products and checks that it preserves the index-4 anchor subgroup and the kernel of the $`S_4`$ quotient. Consequently the permutation preserves all mask options and the projected-index split of the index-8 part. For reproducibility the automorphisms came from the stabilizer of the preimage of an $`S_4`$ point stabilizer under AutomorphismGroup(SmallGroup(96,226)), with elements ordered as in the [census](classify_order96_s4.g); the checker only needs valid symmetry generators, not their completeness.
+
+The projected-index-4 branch exhausted 108 marked geometries in 2,780 residual nodes from 7,520 symmetry-filtered placements. The projected-index-8 branch had 1,682 placements and no uncached residual nodes. The latter branch can reuse the former because the distinction is already consumed when the anchors are chosen, and the checker verifies exact marked-geometry equivalence before transferring results.
+
+This does not specify which of the six indices occurs. Combined with the ray split, the remaining pure-two cases must either have $`192,320,384`$ or $`640`$ (no pure 5-ray), or have $`160,320,640`$ or $`800`$ (no mixed 3-ray). No reservation or PR.
