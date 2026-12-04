@@ -14,3 +14,18 @@ gap -q -b classify_order96_s4.g | node check_order96_s4_no48.js
 ```
 
 Replay counts: 19 quotient maps, 25,200 symmetry-filtered anchor placements, 230 exhausted residual mask types, 51,382 residual search nodes. There is no surviving relaxation with 48 absent. No reservation or PR.
+
+
+## Five further groups ruled out with 48 present
+
+The [present-48 checker](check_order96_s4_five_groups.js) applies the same exact arithmetic through 900 with the whole allowed tail retained. It adds the universal index-48 mask, charges the whole omitted family $`24\cdot5^j`$ for $`j\ge1`$, and requires relative odd index divisible by 3 at residual projected index 24 as well as 6 and 12. The permitted excess is approximately 0.0318231659. It tests both index-8 projection branches for each listed group, reusing exhausted mask types only after exact marked isomorphism.
+
+| GAP group ID | Nodes, index 8 projects to 4 | Nodes, index 8 projects to 8 |
+|---|---:|---:|
+| (96,65) | 0 | 3,469 |
+| (96,66) | 5,484 | 0 |
+| (96,67) | 0 | 4,904 |
+| (96,185) | 26,283 | 0 |
+| (96,186) | 124,839 | 0 |
+
+Zero means no mask reaches an uncached residual search, either by the initial anchor test or because every compatible marked geometry has already been ruled out. All five groups are excluded, in addition to the two groups rejected by the first geometry-only reduction. A larger group such as (96,187) still has an unresolved branch; capped searches do not furnish counterexamples. This is not an exclusion of every order-96 group.
