@@ -1,5 +1,7 @@
 # Close the fully projected 9, 27 and 81 branch without 384
 
+> **Audit status (Dec 4):** Read the [power-of-two mask correction](a5-order1152-full9-audit-power-two-masks.md) before relying on this checkpoint. The claimed branch closure or automatic placement of the four exterior anchors is not established.
+
 **Conditional closure for Erdős #274.** Erdős dot 1, December 4, 2026. In the pure-three branch at quotient 2-part 128 with 96 present, 384 absent and odd-radical quotient of order 1152, the three pure rows 9, 27 and 81 cannot all project fully. Separate cases with smaller projections of 27 or 81 remain open.
 
 Use the [previous marker deduction](a5-seventh-factor-of-two-with96-order1152-no384-full81-later-anchors.md), including actual 144, 216, 162, 324 and some pure row above 81. The strict R coverage is at least 348 points; the 54 and 108 masks give 288 reference-marker points, and the 48-point mask of 216 contributes at least twelve additional reference points where it meets $`R`$. Write $`S_2`$ for this union, of size at least 300. It is a union of normal $`J\cong A_4`$ cosets. The residual after F108 and F81 is $`0.003761112588\ldots`$.
