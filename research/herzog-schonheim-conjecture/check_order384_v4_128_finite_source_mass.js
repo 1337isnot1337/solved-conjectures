@@ -5,7 +5,7 @@ function bound({omit=[], discount=[], mode="all", extra=0n}) {
  for(let b=0n;b<=B;b++)for(let c=0n;c<=B;c++)for(let a=0n;a<=2n*(b+c);a++){
    const r=2n**a*3n**b*5n**c;
    const types=[[192n,384n],[384n,384n],[96n,192n],[192n,192n]];
-   if(mode==="all"||mode==="640"&&c>0n||mode==="768"&&(a>0n||b>0n))types.push([128n,384n]);
+   if(mode==="all"||mode==="640"&&c>0n||mode==="640odd"&&c>0n&&a<=2n*(b+c-1n)||mode==="768"&&(a>0n||b>0n))types.push([128n,384n]);
    for(const [m,w] of types){
      const d=m*r;
      if(not.has(d)||(half.has(d)&&w>192n))continue;
@@ -20,6 +20,8 @@ function bound({omit=[], discount=[], mode="all", extra=0n}) {
 const tests=[
  ["Neither 96 nor 192 meets X",{omit:[96,192]},9n],
  ...[288,640,768].map(d=>["96 stays in E, 192 crosses, "+d+" misses X",{omit:[96,192,d],extra:1n},9n]),
+ ["640 exterior singleton from odd radical",{omit:[96,192],mode:"640odd"},7n],
+ ["No exterior 640, 768, or 1280",{omit:[96,192,640,768,1280]},7n],
  ...[288,384].map(d=>["192 singleton, 768 index-four singleton, "+d+" misses X",{omit:[96,192,d],mode:"768"},7n]),
  ["192 singleton, 768 index-four singleton, no 480 or singleton 960",{omit:[96,192,480],discount:[960],mode:"768"},7n],
 ];
