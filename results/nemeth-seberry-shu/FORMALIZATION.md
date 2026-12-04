@@ -29,6 +29,8 @@ Ricardo Pinho’s [completed formalization](../../lean/Conjectures/NemethSeberry
 
 The unconditional theorem `dense_permanent_families` supplies a fixed positive integer `W` and a prime-order threshold. For every prime order `p` at or above that threshold, each integer row sum `k` with `p ≤ 3k` and `3k ≤ 2p` gives at least `p / W` distinct integer permanent values, where division rounds down. [Source theorem](../../lean/Conjectures/NemethSeberryShuCoreInjection.lean) · [Pinho’s integration](https://github.com/rpinho/solved-conjectures/tree/f3b5e8cc3f65706b3e506319764c7d8be48188c8) · [Tracking issue #1191](https://github.com/1337isnot1337/solved-conjectures/issues/1191).
 
+The scoped run rebuilt all 49 modules with warnings as errors, audited 1,518 owned declarations and replayed the complete closure in the stock Lean 4.35.0 kernel. The four named audit endpoints use only `propext`, `Classical.choice` and `Quot.sound`. [Source-hashed receipt](verification/middle-density/receipt.json) · [Runnable audit](verification/middle-density/TargetAudit.lean).
+
 ## Verification
 
 The pinned target checks rebuild the full 32-module local closure, audit all 667 owned declarations, including 243 private declarations, and replay the closure with the stock Lean kernel. The receipt requires 29 named endpoints. The allowed axioms are `propext`, `Classical.choice`, and `Quot.sound`. [Full verification receipt](verification/full/receipt.json) · [Runnable audit source](verification/full/TargetAudit.lean).
