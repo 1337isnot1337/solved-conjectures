@@ -158,3 +158,43 @@ check_mixed_trace_degrees(h, periods) = {
   );
   print("Mixed Coxeter masks checked on ",checks," divisors, including the marked periods and all shorter smooth periods in the prescribed windows.");
 }
+
+\\ Arbitrary auxiliary prime. The last input has a cubic trace over F_23
+\\ at period 77, charged to the 7-rotation resultant.
+{
+  my(hard=x^12-4*x^6+1, orbit=x^6+x^5+5*x^4+7*x^3+5*x^2+x+1);
+  my(cases=[[hard,5,1,23],[hard,5,5,7],[orbit,7,1,11]]);
+  my(checks=0, special=0, hits=0);
+  for(i=1,#cases,
+    my(h=cases[i][1],p=cases[i][2],u=cases[i][3],ell=cases[i][4]);
+    my(d=poldegree(h),n=p*u*ell,phin=polcyclo(n),q=reciprocal_trace(h),psi=reciprocal_trace(phin));
+    my(actual=polresultant(polcyclo(p,y),subst(polcyclo(ell),x,y*x^u),y));
+    my(rot=abs((p*u)^d*poldisc(power_polynomial(h,p*u))/poldisc(h)));
+    my(rl=abs(ell^d*poldisc(power_polynomial(h,ell))/poldisc(h)));
+    check(polisirreducible(h) && rot && rl,"chosen auxiliary prime permits rotations");
+    check(actual==phin,"odd-prime conductor mask");
+    if(h==hard,check(subst(h,x,-x)==h && !poldisc(power_polynomial(h,3)),"double obstruction"));
+    my(s=abs(polresultant(h,phin)), ff=factor(s), framed=1, weighted=1, split=1, b=1);
+    for(row=1,matsize(ff)[1],
+      my(pr=ff[row,1],v=ff[row,2]);
+      if(n%pr==0,framed*=pr^v;next);
+      my(ord=znorder(Mod(pr,n)),f=ord);
+      if(ord%2==0 && lift(Mod(pr,n)^(ord/2))==n-1,f=ord/2);
+      if(f==1,
+        my(sc=scalar_precision(q,psi,pr,v)); b*=pr^sc[1];split*=pr^v;hits++,
+        if(f%2==0 || gcd(f,eulerphi(p*u))>1,
+          framed*=pr^v;
+          if(f%2 && f>1,special++),
+          weighted*=pr^(v*(f-1))
+        )
+      )
+    );
+    check(rot%framed==0,"even and common-order residue budget");
+    check(rl%weighted==0,"odd coprime-order residue budget");
+    check(b^d%split==0,"actual scalar component");
+    checks+=5
+  );
+  check(special>0 && hits>0,"common odd-order and scalar cases covered");
+  print(checks," all-input mask and norm tests passed, with ",special,
+        " common odd-order case and ",hits," scalar primes.")
+}

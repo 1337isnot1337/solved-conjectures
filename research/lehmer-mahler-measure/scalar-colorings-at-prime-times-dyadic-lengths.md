@@ -1,5 +1,7 @@
 # Scalar colorings at prime times dyadic lengths
 
+Every monic irreducible reciprocal integer polynomial of degree $`d`$ and positive logarithmic Mahler measure admits a nonzero scalar coloring of exact period $`O_\varepsilon(d^{7/4+\varepsilon})`$ for every $`\varepsilon>0`$. The first bound below gives a positive fraction of admissible prime lengths after excluding an antipodal pair. The final argument chooses an auxiliary prime separately for each polynomial. [All reciprocal inputs](#the-same-exponent-for-every-original-reciprocal-input).
+
 Let $`H`$ be a monic, irreducible, reciprocal integer polynomial of degree $`d=2e`$, with positive logarithmic Mahler measure $`m`$. Assume $`H(-X)\ne H(X)`$. Choose the power of two $`u`$ in $`[32d,64d)`$. There is an absolute effective constant $`C`$ such that, for every real $`X\ge Cd\log(2d)`$, at least a third of the primes $`\ell\in[X,2X)`$ give a length $`n=2u\ell`$ and an integer trace $`a`$ with
 ```math
  \gcd\bigl(Q(a),\Psi_n(a)\bigr)\ \ge\ b,\qquad
@@ -78,3 +80,35 @@ Choose $`u`$ dyadic between $`64d/z_0`$ and $`128d/z_0`$ for large $`d`$. The tr
                                      +\frac{\log R_\ell}{z_0-1}.
 ```
 Divide by $`u\ell m`$. The bound for $`R_{2u}`$ contributes at most $`d\log(2ud)/(u\ell m)+4d/\ell=o(1)`$. The second term contributes at most $`d\log(\ell d)/((z_0-1)u\ell m)+2d/((z_0-1)u)\le1/32+o(1)`$, using Dobrowolski again. The good part of the full norm therefore retains at least $`u\ell m/8`$ in its logarithm, and the preceding scalar construction applies. Finally $`2u\ell\ll_\eta dX^{3/4+\eta}`$. Choosing $`\eta<\varepsilon`$ absorbs the logarithmic factor, and the first theorem covers the remaining bounded degrees. The sharper exponent uses the ordinary Bombieri–Vinogradov constants.
+
+## The same exponent for every original reciprocal input
+
+For every $`\varepsilon>0`$ and every monic irreducible reciprocal $`H`$ of positive measure, there is a scalar word for $`H`$ itself at some exact period $`n\ll_\varepsilon d^{7/4+\varepsilon}`$, with $`\log b\ge nm/(16d)`$. This covers even polynomials in $`Z`$ and allows distinct conjugates to differ by roots of unity.
+
+Choose an odd prime $`p`$ such that no quotient of distinct conjugates has order a power of $`p`$. At most $`\log_2d`$ primes fail. For each failing prime take an observed order $`p^a`$, and raise successively to the corresponding prime powers. Every earlier exponent is coprime to the next prime, so the new collision drops the degree by at least two. One of the first $`2+\lfloor\log_2d\rfloor`$ odd primes works, giving $`p\ll\log(2d)\log\log(3d)`$. Every $`R_{p^k}`$ is nonzero.
+
+Use $`X=C_\eta d p\log^2(2d)`$, $`z_0=X^{1/4-\eta}`$ and the same sifted primes $`\ell`$. For large $`d`$ one has $`p<z_0`$. Let $`u=p^{k-1}`$ be the least $`p`$-power at least $`64d/z_0`$, and put $`n=pu\ell`$. Then $`u<64pd/z_0`$ and $`u\ge p`$ for large $`d`$. The identity
+```math
+       \Phi_{pu\ell}(Z)=\prod_{\substack{\omega^p=1\\\omega\ne1}}
+                                    \Phi_\ell(\omega Z^u)
+```
+follows by comparing primitive roots and leading coefficients. Prime averaging now uses the multiset of $`D=d(p-1)`$ nontorsion entries $`\omega\alpha_i^u`$, counting all powering multiplicities. Their total logarithmic measure is $`(p-1)um`$. The proof by folding, discarding one worst prime per entry and averaging the truncated losses applies directly. At most $`D+O((X/\log X)\exp(-cXum/d))`$ primes fail the lower bound $`\log S\ge(\ell-1)(p-1)um/2`$. Remove also the at most $`\log_2d`$ primes with $`R_\ell=0`$, by the degree-drop argument. Since $`\log X\asymp_\eta\log(2d)`$ for large $`d`$, a large $`C_\eta`$ leaves $`\gg_\eta X/\log^2X`$ sifted primes.
+
+For each surviving length the local estimate uses two rotation resultants:
+```math
+          \log S_{\mathrm{bad}}\le \log R_{pu}
+                                      +\frac{\log R_\ell}{z_0-1}.
+```
+For even real residue degree the involution has square one globally since $`\ell\equiv3\bmod4`$. Its component modulo the prime $`\ell`$ is a sign, giving a nontrivial rotation of order dividing $`pu`$. For odd real residue degree $`f>1`$ sharing a prime divisor $`r`$ with $`\varphi(pu)`$, one has $`r\le p<z_0`$, so $`r\nmid\ell-1`$. The subgroup of order $`r`$ in the full decomposition group has nontrivial image modulo global signs and fixes the $`\ell`$-component, again giving a rotation of order dividing $`pu`$. At the ramified prime $`p`$, take nontrivial inertia acting solely on the $`pu`$-component. At $`\ell`$, take inertia inverting its component and use reciprocal symmetry. All these local factors together divide $`R_{pu}`$.
+
+For the remaining bad primes, $`f>1`$ is odd and coprime to $`\varphi(pu)`$. The subgroup of order $`f`$ in the full decomposition group fixes the $`pu`$-component. Its faithful action on the $`\ell`$-component gives $`f\mid\ell-1`$, so $`f>z_0`$. The root-pair counting proof applies with its $`f-1`$ distinct nontrivial $`\ell`$th roots of unity.
+
+Dividing the bad-norm estimate by $`nm`$ bounds it by
+```math
+ \frac{d\log(pud)}{nm}+\frac{2d}{\ell}
+ +\frac{d\log(\ell d)}{(z_0-1)nm}+\frac{2d}{(z_0-1)pu}
+       \le\frac1{32}+o(1).
+```
+The first and third terms tend to zero by the degree bound on $`1/m`$, and $`uz_0\ge64d`$ controls the last. The full norm lower bound and $`p\ge3`$ give $`\log S_{\mathrm{good}}\ge nm/16`$ for large $`d`$, and the scalar quotient has $`d\log b`$ at least that large. The length is $`O_\eta(p^2d X^{3/4+\eta})`$, hence $`O_\varepsilon(d^{7/4+\varepsilon})`$ on choosing $`\eta<\varepsilon`$.
+
+For the finitely many bounded degrees, choose $`u`$ as a $`p`$-power at least $`64d`$ and take a sufficiently large fixed sieve window for each degree. The degree-dependent lower bound on $`m`$, the finite bound on $`p`$ and the same estimates give $`z_0>p`$ and a uniform length bound within each such degree.
