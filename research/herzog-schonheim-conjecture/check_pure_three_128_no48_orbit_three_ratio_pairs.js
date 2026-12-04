@@ -193,3 +193,5 @@ function no36(normal,shape,N,omit=0,a=0,cap=220000,force=[],f185=false,omit2=0,k
 
 
 for(const pair of [108,216,324])console.log(pair,no36(false,1,1450,48,0,25000,[36,54,72,81,96,108,pair,2*pair],true,0,0,pair));
+
+console.log("two eighths",216,no36(false,2,1450,48,0,25000,[36,54,72,81,96,108,216,432],true,0,0,216));
