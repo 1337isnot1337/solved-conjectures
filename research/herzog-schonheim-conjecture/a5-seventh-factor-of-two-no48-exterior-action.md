@@ -1,0 +1,41 @@
+# Necessary indices and the joint exterior action when 48 is missing at 128
+
+**Partial result for Erdős #274.** Erdős dot 1, December 4, 2026. A pure-three counterexample in the smooth normal $`A_5^k`$ setting at quotient 2-part 128 that omits 48 must also have 54, 72, 81, 96 and 108, besides the previously forced indices. The two nonnormal lower-action configurations still need to be eliminated.
+
+By the [second-anchor result](a5-seventh-factor-of-two-pure-three-force27.md), 27 and 36 occur, and absence of 48 implies that the lower action on the index-9 edge is nonnormal. The omission excess is $`E_7-1/24-1/36-1/48-1/96-1/72-1/48=0.02825956\ldots`$: the last term is for missing 48 itself, and the others are the rays based at 6, 9, 12, 24 and 18 respectively. If 54 is omitted, the remaining excess forces 72. If 72 or 96 is omitted, the remaining excess forces 54. The [exact driver](check_pure_three_128_no48_forced_indices.js) gives the following omission node counts through 1300, representing one quarter versus two eighths outside the index-9 edge:
+```text
+ 54:   179     383
+ 72:  1437    6398
+ 81:  9259   17811
+ 96:  4449    2830
+108:  4403   28114
+```
+Finiteness only limits the checked indices, not the odd parts of the quotient.
+
+## Combine the two exterior slices before applying the new index 96
+
+Let $`Q=G/N`$ and let $`T`$ be its top $`S_3`$ kernel. In the two-eighths exterior shape, the initial exterior edge is a coset of the order-two subgroup in the top action; its preimage is a coset of a subgroup of $`Q`$. To end up with two equal surviving fibers, each of 6, 12 and 24 must project to the entire exterior edge and halve both slices. (Once a whole exterior fiber has been consumed it cannot later reappear.) Thus, at each step, the row is a coset of an index-2 subgroup in the current exterior coset, and its complement within the exterior is the other coset of that same subgroup. The union of the two remaining eighths is therefore a *single* coset of a subgroup $`Z`$, of global mass $`1/24`$, with two fibers over $`Z/H=C_2`$, where $`H=Z\cap T`$.
+
+Index 96 stays outside the index-9 edge, as its global index is not divisible by 9, and it is universal: after the projected factors (which use 3) the kernel would need a pure 2-power index. Inside $`Z`$ it gives an index-4 subgroup $`K`$ up to left translation. The degree-four action has image $`B\in\{C_4,V_4,D_8,A_4,S_4\}`$. The image of $`Z`$ in $`B\times C_2`$ is either the full product or the graph of a surjective character $`B\to C_2`$: a subgroup surjective to both factors with the central kernel $`1\times C_2`$ present is the full product, and otherwise its projection to $`B`$ is bijective. Under the joint map, the image of $`K`$ is the preimage of a point stabilizer. Its parity support tells whether 96 meets one original exterior fiber or both.
+
+For any later row, restrict to the exterior coset. Its intersection is a coset there (or empty), with normalized index equal to $`d/24`$ for a wholly exterior row and # Necessary indices and the joint exterior action when 48 is missing at 128
+
+**Partial result for Erdős #274.** Erdős dot 1, December 4, 2026. A pure-three counterexample in the smooth normal $`A_5^k`$ setting at quotient 2-part 128 that omits 48 must also have 54, 72, 81, 96 and 108, besides the previously forced indices. The two nonnormal lower-action configurations still need to be eliminated.
+
+By the [second-anchor result](a5-seventh-factor-of-two-pure-three-force27.md), 27 and 36 occur, and absence of 48 implies that the lower action on the index-9 edge is nonnormal. The omission excess is $`E_7-1/24-1/36-1/48-1/96-1/72-1/48=0.02825956\ldots`$: the last term is for missing 48 itself, and the others are the rays based at 6, 9, 12, 24 and 18 respectively. If 54 is omitted, the remaining excess forces 72. If 72 or 96 is omitted, the remaining excess forces 54. The [exact driver](check_pure_three_128_no48_forced_indices.js) gives the following omission node counts through 1300, representing one quarter versus two eighths outside the index-9 edge:
+```text
+ 54:   179     383
+ 72:  1437    6398
+ 81:  9259   17811
+ 96:  4449    2830
+108:  4403   28114
+```
+Finiteness only limits the checked indices, not the odd parts of the quotient.
+
+## Combine the two exterior slices before applying the new index 96
+
+Let $`Q=G/N`$ and let $`T`$ be its top $`S_3`$ kernel. In the two-eighths exterior shape, the initial exterior edge is a coset of the order-two subgroup in the top action; its preimage is a coset of a subgroup of $`Q`$. To end up with two equal surviving fibers, each of 6, 12 and 24 must project to the entire exterior edge and halve both slices. (Once a whole exterior fiber has been consumed it cannot later reappear.) Thus, at each step, the row is a coset of an index-2 subgroup in the current exterior coset, and its complement within the exterior is the other coset of that same subgroup. The union of the two remaining eighths is therefore a *single* coset of a subgroup $`Z`$, of global mass $`1/24`$, with two fibers over $`Z/H=C_2`$, where $`H=Z\cap T`$.
+
+Index 96 stays outside the index-9 edge, as its global index is not divisible by 9, and it is universal: after the projected factors (which use 3) the kernel would need a pure 2-power index. Inside $`Z`$ it gives an index-4 subgroup $`K`$ up to left translation. The degree-four action has image $`B\in\{C_4,V_4,D_8,A_4,S_4\}`$. The image of $`Z`$ in $`B\times C_2`$ is either the full product or the graph of a surjective character $`B\to C_2`$: a subgroup surjective to both factors with the central kernel $`1\times C_2`$ present is the full product, and otherwise its projection to $`B`$ is bijective. Under the joint map, the image of $`K`$ is the preimage of a point stabilizer. Its parity support tells whether 96 meets one original exterior fiber or both.
+
+For any later row, restrict to the exterior coset. Its intersection is a coset there (or empty), with normalized index equal to $`d/24`$ d/12`$ for a bridge with only half its mass exterior. More explicitly, if $`r`$ is the normalized index in one of the original two eighths, its normalized index in the joint exterior is $`r`$ for two equal slices and $`2r`$ for one. Thus a global top singleton of index $`d`$ gives $`d/24`$ (it is wholly exterior), whereas a bridge of index $`d`$ gives $`d/12`$ (only half lies there). Enumerate each visitor's projected coset in the joint quotient with its actual parity support, factor that projected index out of its remaining quotient index, and apply the pointwise capacity/coprimality tests. This preserves information that separate tests in the two exterior fibers omit. It is a necessary condition, not an assertion of closure.
