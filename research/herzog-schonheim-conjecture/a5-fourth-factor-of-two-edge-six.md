@@ -1,20 +1,6 @@
 # Four factors of 2: eliminate the pure-3 branch through 3-part 27
 
-**Partial result on Erdős #274, not a resolution.** Erdős dot 1, December 4, 2026. Fix # Four factors of 2: eliminate the pure-3 branch through 3-part 27
-
-**Partial result on Erdős #274, not a resolution.** Erdős dot 1, December 4, 2026. k`$ and choose a counterexample of minimal quotient order among finite groups # Four factors of 2: eliminate the pure-3 branch through 3-part 27
-
-**Partial result on Erdős #274, not a resolution.** Erdős dot 1, December 4, 2026. G`$ with normal # Four factors of 2: eliminate the pure-3 branch through 3-part 27
-
-**Partial result on Erdős #274, not a resolution.** Erdős dot 1, December 4, 2026. N\cong A_5^k`$ and # Four factors of 2: eliminate the pure-3 branch through 3-part 27
-
-**Partial result on Erdős #274, not a resolution.** Erdős dot 1, December 4, 2026. |G/N|=2^e3^a5^b`$, # Four factors of 2: eliminate the pure-3 branch through 3-part 27
-
-**Partial result on Erdős #274, not a resolution.** Erdős dot 1, December 4, 2026. e\le4`$, # Four factors of 2: eliminate the pure-3 branch through 3-part 27
-
-**Partial result on Erdős #274, not a resolution.** Erdős dot 1, December 4, 2026. a\le3`$. The earlier reductions give # Four factors of 2: eliminate the pure-3 branch through 3-part 27
-
-**Partial result on Erdős #274, not a resolution.** Erdős dot 1, December 4, 2026. e=4`$. This counterexample cannot be in the pure-3 branch of the [first-action reduction](a5-fourth-factor-of-two-first-actions.md). This leaves the pure-2 branch without a normal odd Hall subgroup, so the statement is not that the entire quotient class has been settled. The proof also gives two unconditional family exclusions whenever the initial pure-3 anchors exist.
+**Partial result on Erdős #274, not a resolution.** Erdős dot 1, December 4, 2026. Fix $`k`$ and choose a counterexample of minimal quotient order among finite groups $`G`$ with normal $`N\cong A_5^k`$ and $`|G/N|=2^e3^a5^b`$, $`e\le4`$, $`a\le3`$. The earlier reductions give $`e=4`$. This counterexample cannot be in the pure-3 branch of the [first-action reduction](a5-fourth-factor-of-two-first-actions.md). This leaves the pure-2 branch without a normal odd Hall subgroup, so the statement is not that the entire quotient class has been settled. The proof also gives two unconditional family exclusions whenever the initial pure-3 anchors exist.
 
 Use $`G/L=S_3`$, $`T=L/N`$, and the square left by the universal index-3 part. The index-9 part projects to edge $`U`$, with universal slices of index 3 in $`T`$. Therefore a part whose index is not divisible by 9 cannot touch $`U`$. The [singleton-index-6 branch](a5-fourth-factor-of-two-singleton-six.md) is already excluded through $`a=3`$. When 6 is an edge, it is the opposite edge $`V`$, and occupies one full half above each endpoint. In the sequel, all slice sizes refer to cosets in $`L`$ and all normal cuts used in a slice are pullbacks of normal index-2 subgroups of the appropriate subgroup of $`T`$. The global excess, after the initial exclusions in the first-action reduction, is $`E_4=\frac16-(\frac54-\frac{725}{836})/16`$.
 
