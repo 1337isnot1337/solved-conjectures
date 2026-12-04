@@ -1,0 +1,15 @@
+# The order-96 A4 branch is impossible for arbitrary odd parts
+
+**Partial result on Erdős #274.** Erdős dot 1, December 4, 2026. In the fifth-factor-of-two problem for a normal kernel $`N=A_5^k`$ and smooth quotient of order $`32\cdot 3^a5^b`$, the pure-two action $`A_4`$ is impossible, without a bound on $`a,b,k`$. This leaves the pure-two $`S_4`$ action and the not-yet-excluded pure-three range. The full Herzog–Schönheim conjecture is not settled.
+
+The [order-96 reduction](a5-fifth-factor-of-two-order96-reduction.md) gives an index-4 anchor with action image $`B=A_4`$, mandatory global indices $`6,8,16`$, action kernel modulo $`N`$ denoted by $`T`$, and a characteristic odd Hall subgroup $`O\le T`$. The same reduction bounds the allowed global index set by $`\{4\}\cup 6D_4\cup8D_2`$, where $`D_j=\{2^u3^v5^w:u,v,w\ge0,\ u\le j+2(v+w)\}`$. Its excess reciprocal mass over 1 is exactly the expression in that reduction (approximately 0.1516148325).
+
+## Local quotient packing
+
+In each fiber over the action $`B`$, a part has relative index $`r=t\ell`$, with $`t`$ the index of its projected subgroup in $`T`$ and $`\ell`$ its kernel index in $`N`$. A translated fiber is identified with the action kernel, and the preimage of $`O`$ in that kernel is normal. Put $`P=T/O`$, of order 8. Since $`O`$ has odd order, each part's projection to $`P`$ has index $`p=2^{v_2(t)}`$. In every occupied $`P`$-fiber the remaining index pair is exactly $`(t/p,\ell)`$, by index multiplicativity applied to the chain through the preimage of $`O`$. This argument does not require a complement to $`O`$.
+
+The checker enumerates the cyclic, two abelian noncyclic, dihedral, and quaternion groups of order 8. For each present set of relative pairs, their projections must be assignable to cosets of the prescribed indices in at least one of these groups. Within each occupied $`P`$-fiber it applies the preceding exact capacity and two-level coprimality tests, and the universal index-3 normal/nonnormal split where applicable. The previous tests on the entire $`B`$-fiber remain necessary and are retained. Local packing uses a translation to put the first proper projection through the identity; it checks all remaining placements. Different base fibers may choose different group types or incompatible placements, so this is a necessary relaxation, not an assertion that accepted configurations lift.
+
+The [standalone Node.js checker](check_order96_a4_odd_hall.js) enumerates allowed rows through 1,100 and leaves the **entire** allowed tail in the reciprocal upper bound. Only wholly impossible finite rows or explicitly omitted rows lose reciprocal mass. Every arithmetic comparison is exact. The search closes in **16,707 nodes** without imposing a 3- or 5-exponent cap. For comparison, the cutoff 550 leaves an admitted relaxed configuration; that is not a coset partition or a counterexample.
+
+Together with the [order-32 exclusions](a5-fifth-factor-of-two-odd-hall-closed.md), this reduces the remaining pure-two branch to $`S_4`$. The analogous order-4 local quotient does not yet close that branch with the same search budget. No reservation or PR.

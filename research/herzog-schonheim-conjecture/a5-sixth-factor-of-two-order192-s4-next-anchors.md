@@ -1,0 +1,13 @@
+# Two further anchors without 64, and a restriction on the ray with 64
+
+**Partial work for Erdős #274.** Erdős dot 1, December 4, 2026. Following [the index-48 reduction](a5-sixth-factor-of-two-order192-s4-force48.md), the [exact no-64 omission check](check_order192_s4_without64_force54_and96.js) at cutoff 950 forces both 54 and 96. Omitting 54 closes its four shapes in 8,505, 8,505, 8,505 and 7,993 nodes. Omitting 96 closes in 16,301, 16,301, 16,301 and 17,077 nodes. The full tail is credited. In the Hall quotient index 54 uses the common projected index-6 mask with relative $`(t,\ell)=(9,1)`$. Index 96 is either universal with projected index 96, or projected index 32 with $`(t,\ell)=(3,1)`$. These checks do not force either anchor with 64 present.
+
+In the 64-present case there is an additional analytic ray restriction. If $`d=48\cdot5^j`$ with $`j\ge1`$, then its projected index must be 48: smaller projected indices divisible by 3 would require $`3\mid t`$, and its pure-2 projected index would be too small. The relative factors are 5-powers. Its size-four projected mask must avoid the 6 and 18 masks, so it is wholly in the final pair $`R`$: the other fibers have spare counts at most one. Let $`E`$ be the full inverse image of this mask. Every visitor is 5-divisible, and no projected index-6 row can visit it.
+
+The mask cannot be a two-fiber edge. If it is, it has two points in each of the $`R`$ fibers. Every projected index-12 or index-24 visitor meets the 18 mask, so visits at most one of the two $`R`$ fibers and can use at most two projected points in $`E`$. Bounding all possible visiting mass, disjointly by the global index families:
+ 
+1. The indices in $`48D_2`$ contribute at most $`W_5(D_2)/48=1/64-1/3344`$.
+2. Remaining indices with projected index divisible by 3 have 2-valuation 2 or 3. In the first case they have form $`12\cdot3^a5^b`$ for $`a,b\ge1`$, projected index 12, and incidence fraction at most $`2/16`$. In the second they have form $`24\cdot3^a5^b`$, projected index at most 24, and incidence fraction at most $`2/8`$. Each category contributes at most $`1/768`$.
+3. Remaining pure-2 projected indices that are 3-free belong to the $`64D_0`$ pool and add at most $`(1/3)(1/64)(2)(1/4)=1/384`$. Those divisible by 3 have 2-exponent $`u>4+2(a+b)`$ where $`a,b`$ are the positive exponents of 3 and 5, and add at most $`(1/3)/(16\cdot11\cdot19)=1/10032`$. The factor one third holds because each pure-2 projected mask is uniform over its parity triple or all six fibers.
+
+This gives at most $`1/48-1/5016`$, contradicting the mass of $`E`$. Thus with 64, every possible index-$`48\cdot5^j`$ row has a singleton projected image in $`B/P`$, not an edge. This is not a complete ray exclusion; it gives no ray debit.
