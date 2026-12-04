@@ -175,6 +175,12 @@ reciprocal_trace(poly) = {
       );
       if(chosen,
         check(subst(q,x,a)==0 && subst(psi,x,a)==0,"CRT scalar does not solve both polynomials");
+        my(shift=Mod(1,a.mod)*[0,1;-1,a], power=matid(2));
+        for(k=1,n-1,
+          power*=shift;
+          check(gcd(lift(matdet(power-matid(2))),a.mod)==1,"a nonzero state closes early")
+        );
+        check(power*shift==matid(2) && (a.mod^2-1)%n==0,"primitive orbit count");
         crt++;
         if(chosen>1,multiprime++)
       )
