@@ -1,5 +1,7 @@
 # Tutte’s 3-flow conjecture
 
+At girth eleven, a failed physical boundary response must already have a dense native vertex subset inside a quasi-4-connected torso. At girth nine the same extension holds across three-vertex adhesions that induce paths, including dense 3-connected exteriors of unbounded order. [Native density inside quasi-4-connected parts](NATIVE-DENSITY-INSIDE-QUASI-FOUR-CONNECTED-PARTS-CONTROLS-THREE-FLOW-EXTENSION.md).
+
 The physical boundary theorem holds when the native edges in each bag of a tree decomposition of adhesion at most two have maximum average degree at most four. Applying the canonical Tutte decomposition localizes a possible failure to native edges in a single 3-connected torso. The criterion gives original three-flow extensions even for four-edge-connected chains with unbounded density excess. [Sparse parts of the Tutte decomposition](SPARSE-PARTS-OF-THE-TUTTE-DECOMPOSITION-FORCE-THE-ORIGINAL-THREE-FLOW-EXTENSION.md).
 
 Physical three-flow responses compose on trees of quintic junctions with up to three connecting edges per branch. Prescribing a coherent triple supplies the variations on both sides needed to extend the original triangle-tree flow. The theorem includes chains with density circuits overlapping in entire quartic graphs. [Gluing across junction trees](GLUING-PHYSICAL-THREE-FLOW-RESPONSES-ACROSS-JUNCTION-TREES.md).
