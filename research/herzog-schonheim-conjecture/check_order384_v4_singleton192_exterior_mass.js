@@ -25,3 +25,8 @@ for(const [mode,omit,edge] of [["base",[],[]],["all",[640,768],[]],["640",[],[]]
  console.log(mode,omit,edge,r);
  if(!r.belowSeven)throw Error("A certified bound did not contradict seven units.");
 }
+
+const rest=BigInt(bound("all").upper);
+console.log("Odd-source 192 absent from X:",String(rest),"over",String(U));
+console.log("Odd-source 192 crosses X:",String(rest+U),"over",String(U));
+if(rest+U>=9n*U)throw Error("The exterior cap does not close the crossing branch.");
