@@ -1,5 +1,7 @@
 # Tutte’s 3-flow conjecture
 
+The physical boundary theorem holds when the native edges in each bag of a tree decomposition of adhesion at most two have maximum average degree at most four. Applying the canonical Tutte decomposition localizes a possible failure to native edges in a single 3-connected torso. The criterion gives original three-flow extensions even for four-edge-connected chains with unbounded density excess. [Sparse parts of the Tutte decomposition](SPARSE-PARTS-OF-THE-TUTTE-DECOMPOSITION-FORCE-THE-ORIGINAL-THREE-FLOW-EXTENSION.md).
+
 Physical three-flow responses compose on trees of quintic junctions with up to three connecting edges per branch. Prescribing a coherent triple supplies the variations on both sides needed to extend the original triangle-tree flow. The theorem includes chains with density circuits overlapping in entire quartic graphs. [Gluing across junction trees](GLUING-PHYSICAL-THREE-FLOW-RESPONSES-ACROSS-JUNCTION-TREES.md).
 
 A vertex-minimal violation of the average-degree-four test still has every physical terminal response required in the girth-nine spanning-triangle-tree extension. In the remaining joint prescription, eight ordinary degree-five sites and two anchors permit simultaneous parity corrections in all other components. [Physical responses of a minimal dense part](A-MINIMAL-DENSITY-FOUR-OBSTRUCTION-STILL-REALIZES-THE-PHYSICAL-THREE-FLOW-RESPONSES.md).
