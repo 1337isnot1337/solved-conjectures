@@ -1,5 +1,9 @@
 # Full formalization campaign
 
+## Jin–Nebel’s unimodality conjecture
+
+Complete for the conjecture. The statement defines the Gaussian binomial coefficient in `ℕ[X]` by the $`q`$-Pascal rule, $`[j]_q`$ and unimodality, and asks for both parts for every $`m\ge n\ge1`$ and every even $`j\ge2`$. `JinNebel.main` proves `JinNebel.Conjecture` through a reduction to rectangles and four regimes: explicit formulas for small heights, a quasi-polynomial kernel with B-spline concavity for heights five to ten, Fourier estimates for larger heights, and a finite certificate over 14 888 rectangles evaluated by the kernel. The development was contributed by @Krabs-dev and is archived as [DOI 10.5281/zenodo.24805380](https://doi.org/10.5281/zenodo.24805380). [Lean scope and receipt](../results/jin-nebel-unimodality/README.md#lean-verification).
+
 ## Bressoud–Goulden’s unimodality conjecture
 
 Complete for the disproof. The statement defines tournaments on `Fin n`, the word set $`\mathcal M(a)`$, the statistics $`\mathrm{INV}_T`$ and $`\mathrm{MAJ}_T`$ as sums over two-letter subwords, the generating polynomials in $`\mathbb N[q]`$ and unimodality. `BressoudGoulden.main` proves the negation of the conjecture by evaluating the 1680-word enumeration with the kernel, and `BressoudGoulden.family_not_unimodal` proves the symbolic family $`a=(1,1,1,1,m)`$, $`m\ge4`$. The development was contributed by @Krabs-dev and is archived as [DOI 10.5281/zenodo.24799713](https://doi.org/10.5281/zenodo.24799713). [Lean scope and receipt](../results/bressoud-goulden-unimodality/README.md#lean-verification).

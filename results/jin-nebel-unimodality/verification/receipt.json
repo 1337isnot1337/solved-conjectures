@@ -1,0 +1,713 @@
+{
+  "schema": "target-complete-closure-verification-v1",
+  "started_at": "2026-12-04T00:43:36.303612+00:00",
+  "finished_at": "2026-12-04T01:13:34.186302+00:00",
+  "root": "Conjectures.JinNebel",
+  "project_modules": [
+    "Conjectures.JinNebel",
+    "Conjectures.JinNebel.Analytic.Binom",
+    "Conjectures.JinNebel.Analytic.Diff",
+    "Conjectures.JinNebel.Analytic.Extract",
+    "Conjectures.JinNebel.Analytic.FarTail",
+    "Conjectures.JinNebel.Analytic.Fourier",
+    "Conjectures.JinNebel.Analytic.GaussTail",
+    "Conjectures.JinNebel.Analytic.Numerics",
+    "Conjectures.JinNebel.Analytic.Phi",
+    "Conjectures.JinNebel.Analytic.ProductReal",
+    "Conjectures.JinNebel.Analytic.Regime",
+    "Conjectures.JinNebel.Analytic.SecondTail",
+    "Conjectures.JinNebel.Analytic.Sinc",
+    "Conjectures.JinNebel.Analytic.SincProduct",
+    "Conjectures.JinNebel.Analytic.Slices",
+    "Conjectures.JinNebel.Analytic.Tails",
+    "Conjectures.JinNebel.Centered",
+    "Conjectures.JinNebel.CertCore",
+    "Conjectures.JinNebel.CertRun",
+    "Conjectures.JinNebel.Concave",
+    "Conjectures.JinNebel.Criterion",
+    "Conjectures.JinNebel.Final",
+    "Conjectures.JinNebel.Gauss",
+    "Conjectures.JinNebel.Height4",
+    "Conjectures.JinNebel.Kernel",
+    "Conjectures.JinNebel.KernelBound",
+    "Conjectures.JinNebel.KernelCert",
+    "Conjectures.JinNebel.KernelRec",
+    "Conjectures.JinNebel.Main",
+    "Conjectures.JinNebel.Mid.Assembly",
+    "Conjectures.JinNebel.Mid.GridCert",
+    "Conjectures.JinNebel.Mid.Regime",
+    "Conjectures.JinNebel.Mid.Tools",
+    "Conjectures.JinNebel.Product",
+    "Conjectures.JinNebel.Reduction",
+    "Conjectures.JinNebel.SmallHeights",
+    "Conjectures.JinNebel.Statement",
+    "Conjectures.JinNebel.Sylvester"
+  ],
+  "required_endpoints": [
+    "JinNebel.Conjecture",
+    "JinNebel.main"
+  ],
+  "source_sha256": {
+    "lean/Conjectures/JinNebel.lean": "8c8f6fb37ba39d2bdb8c7dbb387b2606df620bdffdb3177ec2523404e80b36c5",
+    "lean/Conjectures/JinNebel/Analytic/Binom.lean": "ab2abb013d78be73fb10ef25262ead277c15f2b4334b10d71bfaa47edb12ee36",
+    "lean/Conjectures/JinNebel/Analytic/Diff.lean": "dd06a5e55493dfa0a88a18edf162f9f5181ee0a10892a0d0e8186f297f6f05d4",
+    "lean/Conjectures/JinNebel/Analytic/Extract.lean": "2d772fc5cad59b36ce2d862600c107630fcaa291b8b6004d77d297179c2be228",
+    "lean/Conjectures/JinNebel/Analytic/FarTail.lean": "d5f61cf32be5c2cef4a5abaeb5f3202aed68d1f6061fb320e9bc62212272793a",
+    "lean/Conjectures/JinNebel/Analytic/Fourier.lean": "2bcf505fbc30a24ed3fc026d84377a288b1e56290a460abfda4260bf3b34fe54",
+    "lean/Conjectures/JinNebel/Analytic/GaussTail.lean": "31ca95177b9f3f1058ce7e2f73ee36b2d37a6447c771d5c0ce880772e17ff71a",
+    "lean/Conjectures/JinNebel/Analytic/Numerics.lean": "c364d6887dbbc188a8289195765a78949018f10abe7908aca5a764842cb4c889",
+    "lean/Conjectures/JinNebel/Analytic/Phi.lean": "ebde93016e8693c4f070b72a97268768a80d14919c7ad9c52237ae7cfbd786c0",
+    "lean/Conjectures/JinNebel/Analytic/ProductReal.lean": "68d833333a6257699f922b9a1876f3228d3bcadf3dad33ae06f8afc83fda7a17",
+    "lean/Conjectures/JinNebel/Analytic/Regime.lean": "9e63278045cb2250412c794cd370fa26d980bd8e03f97ee0b3ec4fb4ff0ba8c8",
+    "lean/Conjectures/JinNebel/Analytic/SecondTail.lean": "2fc314fc6cc1f84c42a6faf9e98db89c931e9e8ec492aa62e86df79e878e9869",
+    "lean/Conjectures/JinNebel/Analytic/Sinc.lean": "a343e2b102ea6bea55963d1d879f10419d8e525e8a33971ad34e746144c76805",
+    "lean/Conjectures/JinNebel/Analytic/SincProduct.lean": "49be955342c6c797594b75161beda12076e61dc8cb8828d4098ca55ccd279b4a",
+    "lean/Conjectures/JinNebel/Analytic/Slices.lean": "4be334702cb8f1b88136cc8380cc8560a4e136d81b342c59dbe9422c38718e9d",
+    "lean/Conjectures/JinNebel/Analytic/Tails.lean": "22896822b59d5b1208c3806cda72d4b0dc7222e02b43e95ae815b4e796a78236",
+    "lean/Conjectures/JinNebel/Centered.lean": "aa7cf1671a669d33cbd2a3311dbfb7fb37a68dad89698fc7724af399d23f5d88",
+    "lean/Conjectures/JinNebel/CertCore.lean": "d0b18bb18b79c5d7a08f642087624d28b3420dfe4cffb791cadf3578a43bcec6",
+    "lean/Conjectures/JinNebel/CertRun.lean": "c86a3fe5050b3b8a331b2a0c0c1c96181b04cead958c379b3e1fc588e9fe15a5",
+    "lean/Conjectures/JinNebel/Concave.lean": "621cdb8e5611ef7075daf5f857a2dfa0cc033b87f1e3d60d88a9b261fc81c118",
+    "lean/Conjectures/JinNebel/Criterion.lean": "6f8b50b62a69c6fb0cfbad22f64478c111413f94ad1914cee476a7217e22baf4",
+    "lean/Conjectures/JinNebel/Final.lean": "44ee5819e0ca6c50c0e5d7b98b418e4396c97f94c77b600901aedbe155f8e043",
+    "lean/Conjectures/JinNebel/Gauss.lean": "1f6cefe7344e3982db83c540829076a6e6a9d8b291141d9f38cdb4d07417fe37",
+    "lean/Conjectures/JinNebel/Height4.lean": "5a9dcb707754f837d94f9c8a26715cd17f54468b208261b8d88d76f0a12667c7",
+    "lean/Conjectures/JinNebel/Kernel.lean": "a0a813cf8adea3ed5d686e1468e4819f157854fde4f0b22c889c0e88355252fd",
+    "lean/Conjectures/JinNebel/KernelBound.lean": "4a0e2b80d93a1f8dfb844c50b381f2a8b6a5bc5834dc48e0fb222fc796b2e4cc",
+    "lean/Conjectures/JinNebel/KernelCert.lean": "fe97a3bd627bfc1383efd1016ded4d366ba4d8fb71469cb4a78535ef0ab089bc",
+    "lean/Conjectures/JinNebel/KernelRec.lean": "1f105bfb62c134b7baf87f2fe3988b359a4f6235faacc79812cb6a4e2f831b46",
+    "lean/Conjectures/JinNebel/Main.lean": "f79465781e55f12bdb8ec3079afe7d981bae417adcac07de452f0e046ecd336e",
+    "lean/Conjectures/JinNebel/Mid/Assembly.lean": "371be32656bcd27f160fae61469d58fada378a99ed445f690ba3ea20a6fab0b4",
+    "lean/Conjectures/JinNebel/Mid/GridCert.lean": "d2418dc6056b3a8e1d973faeb4e855c7d0aedd585fd281ee43afd72d36979046",
+    "lean/Conjectures/JinNebel/Mid/Regime.lean": "595673663e3bf680e83b897e2da7ae9640be48f8ad4df967a369dbcfc628a0c9",
+    "lean/Conjectures/JinNebel/Mid/Tools.lean": "08c7dd299a10be8cde539faf94f9760c233e2b485c7630cb388fff66fca9666d",
+    "lean/Conjectures/JinNebel/Product.lean": "89a61de900938b616c13b3cb1838a66dab933cff9e5c73c7b290c65a8d128ca1",
+    "lean/Conjectures/JinNebel/Reduction.lean": "65cd3f3343124418ddd81706658cc5c103150729478a836840413f3fe65a66db",
+    "lean/Conjectures/JinNebel/SmallHeights.lean": "493d4c303d9d004666d7382dfa5b37332edc0d46699fe8e5f8726ebd5ffa074a",
+    "lean/Conjectures/JinNebel/Statement.lean": "e8295fad8d35d4bfb042936403ab2a0fee55e459dd79f28037f4360fb0604175",
+    "lean/Conjectures/JinNebel/Sylvester.lean": "7ce492d8840cda9031ed495be0a4ebe793f97451e824742a20036e451890ca25"
+  },
+  "input_sha256": {
+    "lean/Conjectures/JinNebel.lean": "8c8f6fb37ba39d2bdb8c7dbb387b2606df620bdffdb3177ec2523404e80b36c5",
+    "lean/Conjectures/JinNebel/Analytic/Binom.lean": "ab2abb013d78be73fb10ef25262ead277c15f2b4334b10d71bfaa47edb12ee36",
+    "lean/Conjectures/JinNebel/Analytic/Diff.lean": "dd06a5e55493dfa0a88a18edf162f9f5181ee0a10892a0d0e8186f297f6f05d4",
+    "lean/Conjectures/JinNebel/Analytic/Extract.lean": "2d772fc5cad59b36ce2d862600c107630fcaa291b8b6004d77d297179c2be228",
+    "lean/Conjectures/JinNebel/Analytic/FarTail.lean": "d5f61cf32be5c2cef4a5abaeb5f3202aed68d1f6061fb320e9bc62212272793a",
+    "lean/Conjectures/JinNebel/Analytic/Fourier.lean": "2bcf505fbc30a24ed3fc026d84377a288b1e56290a460abfda4260bf3b34fe54",
+    "lean/Conjectures/JinNebel/Analytic/GaussTail.lean": "31ca95177b9f3f1058ce7e2f73ee36b2d37a6447c771d5c0ce880772e17ff71a",
+    "lean/Conjectures/JinNebel/Analytic/Numerics.lean": "c364d6887dbbc188a8289195765a78949018f10abe7908aca5a764842cb4c889",
+    "lean/Conjectures/JinNebel/Analytic/Phi.lean": "ebde93016e8693c4f070b72a97268768a80d14919c7ad9c52237ae7cfbd786c0",
+    "lean/Conjectures/JinNebel/Analytic/ProductReal.lean": "68d833333a6257699f922b9a1876f3228d3bcadf3dad33ae06f8afc83fda7a17",
+    "lean/Conjectures/JinNebel/Analytic/Regime.lean": "9e63278045cb2250412c794cd370fa26d980bd8e03f97ee0b3ec4fb4ff0ba8c8",
+    "lean/Conjectures/JinNebel/Analytic/SecondTail.lean": "2fc314fc6cc1f84c42a6faf9e98db89c931e9e8ec492aa62e86df79e878e9869",
+    "lean/Conjectures/JinNebel/Analytic/Sinc.lean": "a343e2b102ea6bea55963d1d879f10419d8e525e8a33971ad34e746144c76805",
+    "lean/Conjectures/JinNebel/Analytic/SincProduct.lean": "49be955342c6c797594b75161beda12076e61dc8cb8828d4098ca55ccd279b4a",
+    "lean/Conjectures/JinNebel/Analytic/Slices.lean": "4be334702cb8f1b88136cc8380cc8560a4e136d81b342c59dbe9422c38718e9d",
+    "lean/Conjectures/JinNebel/Analytic/Tails.lean": "22896822b59d5b1208c3806cda72d4b0dc7222e02b43e95ae815b4e796a78236",
+    "lean/Conjectures/JinNebel/Centered.lean": "aa7cf1671a669d33cbd2a3311dbfb7fb37a68dad89698fc7724af399d23f5d88",
+    "lean/Conjectures/JinNebel/CertCore.lean": "d0b18bb18b79c5d7a08f642087624d28b3420dfe4cffb791cadf3578a43bcec6",
+    "lean/Conjectures/JinNebel/CertRun.lean": "c86a3fe5050b3b8a331b2a0c0c1c96181b04cead958c379b3e1fc588e9fe15a5",
+    "lean/Conjectures/JinNebel/Concave.lean": "621cdb8e5611ef7075daf5f857a2dfa0cc033b87f1e3d60d88a9b261fc81c118",
+    "lean/Conjectures/JinNebel/Criterion.lean": "6f8b50b62a69c6fb0cfbad22f64478c111413f94ad1914cee476a7217e22baf4",
+    "lean/Conjectures/JinNebel/Final.lean": "44ee5819e0ca6c50c0e5d7b98b418e4396c97f94c77b600901aedbe155f8e043",
+    "lean/Conjectures/JinNebel/Gauss.lean": "1f6cefe7344e3982db83c540829076a6e6a9d8b291141d9f38cdb4d07417fe37",
+    "lean/Conjectures/JinNebel/Height4.lean": "5a9dcb707754f837d94f9c8a26715cd17f54468b208261b8d88d76f0a12667c7",
+    "lean/Conjectures/JinNebel/Kernel.lean": "a0a813cf8adea3ed5d686e1468e4819f157854fde4f0b22c889c0e88355252fd",
+    "lean/Conjectures/JinNebel/KernelBound.lean": "4a0e2b80d93a1f8dfb844c50b381f2a8b6a5bc5834dc48e0fb222fc796b2e4cc",
+    "lean/Conjectures/JinNebel/KernelCert.lean": "fe97a3bd627bfc1383efd1016ded4d366ba4d8fb71469cb4a78535ef0ab089bc",
+    "lean/Conjectures/JinNebel/KernelRec.lean": "1f105bfb62c134b7baf87f2fe3988b359a4f6235faacc79812cb6a4e2f831b46",
+    "lean/Conjectures/JinNebel/Main.lean": "f79465781e55f12bdb8ec3079afe7d981bae417adcac07de452f0e046ecd336e",
+    "lean/Conjectures/JinNebel/Mid/Assembly.lean": "371be32656bcd27f160fae61469d58fada378a99ed445f690ba3ea20a6fab0b4",
+    "lean/Conjectures/JinNebel/Mid/GridCert.lean": "d2418dc6056b3a8e1d973faeb4e855c7d0aedd585fd281ee43afd72d36979046",
+    "lean/Conjectures/JinNebel/Mid/Regime.lean": "595673663e3bf680e83b897e2da7ae9640be48f8ad4df967a369dbcfc628a0c9",
+    "lean/Conjectures/JinNebel/Mid/Tools.lean": "08c7dd299a10be8cde539faf94f9760c233e2b485c7630cb388fff66fca9666d",
+    "lean/Conjectures/JinNebel/Product.lean": "89a61de900938b616c13b3cb1838a66dab933cff9e5c73c7b290c65a8d128ca1",
+    "lean/Conjectures/JinNebel/Reduction.lean": "65cd3f3343124418ddd81706658cc5c103150729478a836840413f3fe65a66db",
+    "lean/Conjectures/JinNebel/SmallHeights.lean": "493d4c303d9d004666d7382dfa5b37332edc0d46699fe8e5f8726ebd5ffa074a",
+    "lean/Conjectures/JinNebel/Statement.lean": "e8295fad8d35d4bfb042936403ab2a0fee55e459dd79f28037f4360fb0604175",
+    "lean/Conjectures/JinNebel/Sylvester.lean": "7ce492d8840cda9031ed495be0a4ebe793f97451e824742a20036e451890ca25",
+    "lean/lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lean/lake-manifest.json": "02e7d705d4ea86c9cfdc22f5eceb2b5bbe5a2c14806c1f3b0f6f1c251c6f2953",
+    "lean/lakefile.toml": "609df590851cb55d2d2c52fd2037e463273a1a69d3c766a00d486cf81163a089",
+    "scripts/audit_lean_all_owned.py": "53c289baad523164bbef5561910fcdc44bc40efba2b8efe8e7212c30db3a663f",
+    "scripts/replay_lean.py": "ca27aa5f65ad92200842b797e39abf218b19403ae1f83996f7dc4b4d96970e85",
+    "scripts/verify_lean_target.py": "78f83c010458a176183863d3273b0ce7bd547f8000c13cf220e5c02cb96ae065"
+  },
+  "lean_toolchain": "leanprover/lean4:v4.35.0",
+  "manifest_sha256": "02e7d705d4ea86c9cfdc22f5eceb2b5bbe5a2c14806c1f3b0f6f1c251c6f2953",
+  "commands": [
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/JinNebel/Statement.olean",
+        "Conjectures/JinNebel/Statement.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.JinNebel.Statement.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/JinNebel/Gauss.olean",
+        "Conjectures/JinNebel/Gauss.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.JinNebel.Gauss.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/JinNebel/Centered.olean",
+        "Conjectures/JinNebel/Centered.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.JinNebel.Centered.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/JinNebel/Reduction.olean",
+        "Conjectures/JinNebel/Reduction.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.JinNebel.Reduction.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/JinNebel/Sylvester.olean",
+        "Conjectures/JinNebel/Sylvester.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.JinNebel.Sylvester.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/JinNebel/Criterion.olean",
+        "Conjectures/JinNebel/Criterion.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.JinNebel.Criterion.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/JinNebel/Product.olean",
+        "Conjectures/JinNebel/Product.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.JinNebel.Product.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/JinNebel/SmallHeights.olean",
+        "Conjectures/JinNebel/SmallHeights.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.JinNebel.SmallHeights.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/JinNebel/Height4.olean",
+        "Conjectures/JinNebel/Height4.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.JinNebel.Height4.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/JinNebel/CertCore.olean",
+        "Conjectures/JinNebel/CertCore.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.JinNebel.CertCore.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/JinNebel/CertRun.olean",
+        "Conjectures/JinNebel/CertRun.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.JinNebel.CertRun.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/JinNebel/Main.olean",
+        "Conjectures/JinNebel/Main.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.JinNebel.Main.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/JinNebel/Kernel.olean",
+        "Conjectures/JinNebel/Kernel.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.JinNebel.Kernel.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/JinNebel/KernelRec.olean",
+        "Conjectures/JinNebel/KernelRec.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.JinNebel.KernelRec.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/JinNebel/KernelBound.olean",
+        "Conjectures/JinNebel/KernelBound.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.JinNebel.KernelBound.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/JinNebel/KernelCert.olean",
+        "Conjectures/JinNebel/KernelCert.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.JinNebel.KernelCert.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/JinNebel/Concave.olean",
+        "Conjectures/JinNebel/Concave.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.JinNebel.Concave.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/JinNebel/Analytic/Sinc.olean",
+        "Conjectures/JinNebel/Analytic/Sinc.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.JinNebel.Analytic.Sinc.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/JinNebel/Analytic/Fourier.olean",
+        "Conjectures/JinNebel/Analytic/Fourier.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.JinNebel.Analytic.Fourier.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/JinNebel/Analytic/SincProduct.olean",
+        "Conjectures/JinNebel/Analytic/SincProduct.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.JinNebel.Analytic.SincProduct.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/JinNebel/Analytic/ProductReal.olean",
+        "Conjectures/JinNebel/Analytic/ProductReal.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.JinNebel.Analytic.ProductReal.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/JinNebel/Analytic/Diff.olean",
+        "Conjectures/JinNebel/Analytic/Diff.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.JinNebel.Analytic.Diff.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/JinNebel/Analytic/Phi.olean",
+        "Conjectures/JinNebel/Analytic/Phi.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.JinNebel.Analytic.Phi.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/JinNebel/Analytic/Extract.olean",
+        "Conjectures/JinNebel/Analytic/Extract.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.JinNebel.Analytic.Extract.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/JinNebel/Analytic/Binom.olean",
+        "Conjectures/JinNebel/Analytic/Binom.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.JinNebel.Analytic.Binom.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/JinNebel/Analytic/Tails.olean",
+        "Conjectures/JinNebel/Analytic/Tails.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.JinNebel.Analytic.Tails.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/JinNebel/Analytic/GaussTail.olean",
+        "Conjectures/JinNebel/Analytic/GaussTail.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.JinNebel.Analytic.GaussTail.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/JinNebel/Analytic/SecondTail.olean",
+        "Conjectures/JinNebel/Analytic/SecondTail.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.JinNebel.Analytic.SecondTail.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/JinNebel/Analytic/FarTail.olean",
+        "Conjectures/JinNebel/Analytic/FarTail.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.JinNebel.Analytic.FarTail.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/JinNebel/Analytic/Slices.olean",
+        "Conjectures/JinNebel/Analytic/Slices.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.JinNebel.Analytic.Slices.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/JinNebel/Analytic/Numerics.olean",
+        "Conjectures/JinNebel/Analytic/Numerics.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.JinNebel.Analytic.Numerics.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/JinNebel/Analytic/Regime.olean",
+        "Conjectures/JinNebel/Analytic/Regime.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.JinNebel.Analytic.Regime.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/JinNebel/Mid/Tools.olean",
+        "Conjectures/JinNebel/Mid/Tools.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.JinNebel.Mid.Tools.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/JinNebel/Mid/GridCert.olean",
+        "Conjectures/JinNebel/Mid/GridCert.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.JinNebel.Mid.GridCert.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/JinNebel/Mid/Assembly.olean",
+        "Conjectures/JinNebel/Mid/Assembly.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.JinNebel.Mid.Assembly.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/JinNebel/Mid/Regime.olean",
+        "Conjectures/JinNebel/Mid/Regime.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.JinNebel.Mid.Regime.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/JinNebel/Final.olean",
+        "Conjectures/JinNebel/Final.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.JinNebel.Final.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "<repo>/lean/.lake/build/lib/lean/Conjectures/JinNebel.olean",
+        "Conjectures/JinNebel.lean"
+      ],
+      "exit_code": 0,
+      "log": "Conjectures.JinNebel.compile.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "results/jin-nebel-unimodality/verification/TargetAudit.lean"
+      ],
+      "exit_code": 0,
+      "log": "audit.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "python3",
+        "<repo>/scripts/replay_lean.py",
+        "--root",
+        "Conjectures.JinNebel",
+        "--per-module"
+      ],
+      "exit_code": 0,
+      "log": "replay.log"
+    }
+  ],
+  "all_owned_audit": {
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "declarations": 2027,
+    "modules": 38,
+    "private_declarations": 48,
+    "raw_declarations": 2027,
+    "required": 2,
+    "tag": "passed",
+    "theorems": 1744
+  },
+  "full_repository_gate": "not run by this target-scoped helper",
+  "status": "PASS"
+}
