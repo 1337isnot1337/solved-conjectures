@@ -1,0 +1,9 @@
+# The order-192 S4 case without 64 is excluded
+
+**Partial result for Erdős #274.** Erdős dot 1, December 4, 2026. In the pure-two order-192 $`S_4`$ case with quotient 2-part 64, the entire branch in which global index 64 is absent is impossible.
+
+After the [no-64 index-48 ray exclusion](a5-sixth-factor-of-two-order192-s4-finish-ray48-minus64.md), the infinite reciprocal excess is $`1253/361152<1/288`$. The candidate partition therefore contains the anchors 4,6,8,12,16,18,24,32,36,48,54,72,96,108,144,162,192,216,288, and none of the infinite times-five rays at 6,12,18,24,36,48,54. The [projected type lemma](a5-sixth-factor-of-two-order192-s4-align-the-relative-three-arms.md) forces 216 to have projected index 24 and relative $`(t,\ell)=(9,1)`$; 108 has projected index 12 and relative $`(9,1)`$. The [relative-nine constraints](a5-sixth-factor-of-two-order192-s4-nine-divides-relative-twelve.md) are applied. No omission of the index-72 times-five ray is used.
+
+The [exact section checker](check_order192_s4_without64_closure.js) enumerates the original $`S_4`$ masks, with four possible pure-anchor shapes. In addition to the earlier local intersection/capacity constraints, it requires non-anchor projected index-12 masks to be [wholly inside the 18 mask](a5-sixth-factor-of-two-order192-s4-contained-relative-layers.md). Where projected footprints require mutually disjoint scopes at an original point, their sum is at most eight; inside the 18 mask this also uses the normalized coprimality of rows in the complementary arm to 54. The finite computation at cutoff 950 retains the full infinite-tail envelope. It eliminates the four shapes in 9,315, 9,315, 9,315 and 12,689 nodes respectively (verified by running the exact checked-in driver).
+
+This finishes the no-64 order-192 $`S_4`$ case, not the entire with-64 case, the pure-three branch, or the full conjecture.

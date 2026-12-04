@@ -1,0 +1,35 @@
+# Four factors of 2: the degree-four action onto S₄
+
+**Partial result on Erdős #274.** Erdős dot 1, December 4, 2026. Consider the pure-2 branch of the [four-factor reduction](a5-fourth-factor-of-two-first-actions.md), with $`N\cong A_5^k`$, $`Q=G/N`$ of order $`16\cdot3^a5^b`$, and the action of the forced index-4 part giving $`B=G/K=S_4`$, $`N\le K`$. We force indices 6 and 8 and derive a uniform mass cap. When $`a=1`$, the index-8 part cannot be universal over $`B`$. When $`a=2`$ and it is universal over $`B`$, the entire $`6\cdot5^j`$ family is absent and indices 12,18,24 are forced. The latter is a structural reduction, not an exclusion of the full branch.
+
+For a part of global index $`d`$ with projected index $`h`$ in $`B`$, every slice over its projection has relative index $`r=d/h`$ in $`K`$. If two projections meet, coprime relative indices are impossible. In particular a part of relative index 1 occupies entire fibers. The residual group $`T=K/N`$ has 2-part 2 and 3-part $`3^{a-1}`$. We use $`D_j=\operatorname{sat}_3(M)\{2^i:0\le i\le j\}`$ from the [Hall checkpoint](a5-fourth-factor-of-two-normal-odd-hall.md) as an upper pool for slices, where $`M`$ is the kernel index monoid. Every relative index belongs to $`D_1`$, and no pure 2-power larger than 2 is feasible. A relative-index-2 slice is universal over an index-2 coset of $`T`$, because the kernel has no index 2. If another slice meets that fiber and is disjoint from it, its relative index in $`K`$ lies in $`2D_0`$, by restriction to the complementary half in $`T`$.
+
+## Universal anchors and the index-8 dichotomy
+
+Use the [finite projection checker](check_s4_fourth_factor.js). There are no index-2 cosets of $`B`$ missing the index-4 anchor; no projected odd index is possible either, by coprimality with the anchor. In particular the global $`2\cdot5^j`$ family is absent since $`5\nmid |B|`$. Together with the absence of 2 and of pure 2-powers from 32 onward, the upper mass is $`19/16`$.
+
+If index 6 is missing, the upper mass $`19/16-1/6`$ forces 16,18,20. Their projected indices in $`B`$ must be 8,6,4, with respective relative indices $`2,3,5`$. For 16, a projected index 4 would give relative 4, which is impossible; for 18 and 20, just take the even divisors also dividing $`|B|`$ and remove projected index 2. These pairwise coprime relative indices require disjoint projections, as do their intersections with 4. The checker finds no such configuration: there is no disjoint index-6 coset alongside two disjoint index-4 cosets and a disjoint index-8 coset. Thus 6 occurs and must be universal over $`B`$.
+
+If 8 is missing, the upper mass is $`17/16`$, forcing 16 (strictness holds because the majorant is infinite and the actual partition finite). It projects to index 8 with relative index 2. Let $`A,C`$ be the projections of indices 4 and 6; these parts are universal. No projected index-4 coset missing $`A,C`$ misses the projection of 16, by the finite check. It must restrict to the complementary half in a common fiber, giving global index in $`4(2D_0)\subset8D_1`$. All other allowable projected indices are $`6,8,12,24`$, giving a total upper pool of
+```math
+\{4\}\cup6D_3\cup8D_1,\qquad 6D_3\cap8D_1=24D_1.
+```
+The identity follows from the monoid exponent test (for $`2^u3^v5^w`$, membership in $`D_j`$ is $`u\le j+2(v+w)`$). Its mass $`1/4+w(D_3)/6+w(D_1)/12=1.11572966\ldots`$ minus $`1/8`$ is below 1, contradiction. Thus 8 occurs. It either projects to index 8 with relative index 1, or to index 4 with relative index 2. In the latter case the checker verifies that every index-4 projection avoiding $`A,C`$ meets its index-4 projection, so the same pool applies. In the former case there are no residual index-4 projections at all, again giving the same pool.
+
+## The low 3-parts when 8 is universal over B
+
+Write $`d/2=2^u3^v5^w`$. Projected indices into $`Q`$ are even and the $`N`$-index monoid has $`v_M\le u_M+w_M`$. Therefore $`v\le u+w+a`$. All the tail $`v>u+w+a`$ belongs to $`6D_3`$, and is disjoint from the anchor 4. Summing its reciprocal mass gives
+```math
+\frac12\sum_{u,w\ge0}2^{-u}5^{-w}\sum_{v\ge u+w+a+1}3^{-v}
+=\frac9{28}\,3^{-a}.
+```
+This leaves excess $`0.00858681\ldots`$ for $`a=1`$, or $`0.08001538\ldots`$ for $`a=2`$; both force index 12 in the pool.
+
+Assume 8 is universal over $`B`$. After the three universal anchors 4,6,8, exactly two disjoint index-6 blocks remain, and every index-12 pair meets at least one. Consequently if any $`6\cdot5^j`$ part occurs, its projection is an index-6 block (index 2 is forbidden and $`B`$ is 5-free) disjoint from the projection of 12, since 12 has relative index 1 or 2. Index 18 now has no available block: it must project to one of these, and its relative index 3 is coprime to both the local restriction of 12 and the pure 5-power. When $`a=1`$, the already-capped excess forces 24,36,40 without counting the absence of 18 again. When $`a=2`$, index 18 is in the capped pool, and subtracting $`1/18`$ leaves excess $`0.02445983\ldots<1/40`$, forcing the same three indices.
+
+The checker enumerates the resulting configurations of 12, a $`6\cdot5^j`$ part, 24,36,40, imposing the indicated index options and pairwise projected avoidance whenever relative indices are coprime. The possible projection/relative pairs are $`(6,2),(12,1)`$ for 12; $`(6,5^j)`$ for $`6\cdot5^j`$; $`(8,3),(12,2),(24,1)`$ for 24; $`(6,6),(12,3)`$ for 36; and $`(8,5)`$ for 40. The 24 option $`(6,4)`$ is impossible by the 2-part of $`T`$, and the other lists follow by divisibility and absence of projected indices 2 and 4. Replacing $`5^j`$ with 5 in the checker preserves all coprimality tests.
+
+- If 12 projects to a block, 24 projects to a pair inside it, and 36 to the same block as 12. Over a point of the pair there would be two disjoint halves from 12 and 24, leaving no room for 36.
+- If 12 projects to a pair, 24 projects to a singleton, and 36 projects to a pair with relative index 3. After removing the universal projections of $`4,6,8,12,24`$, every allowable projection for any further part meets at least one of the $`6\cdot5^j`$ and 40 projections, or else has projected index 12 or 24 and meets the 36 projection. The first option forces divisibility of global indices by 30 (if the projection index is 6,12 or 24) or 40 (if it is 8), since the corresponding local restrictions have pure 5-power index. The second option forces divisibility by 36, since the local restriction has index 3. Allowing all smooth multiples of 30,40,36 gives mass $`13/48`$ by inclusion-exclusion. With the universal anchors the upper mass is $`13/48+1/4+1/6+1/8+1/12+1/24=15/16<1`$.
+
+Hence $`6\cdot5^j`$ is absent in both shapes. For $`a=1`$ the loss $`1/24`$ exceeds the capped excess, so universal 8 is impossible. For $`a=2`$ it leaves excess $`0.03834871\ldots`$, forcing 18 and 24 (as well as 12 already forced). The half-slice option for 8 and the remaining arrangements at $`a=2`$ are not settled. The [main audit](quotient-intersection-bound.md) records the full conjecture and prior art. No reservation or PR.
