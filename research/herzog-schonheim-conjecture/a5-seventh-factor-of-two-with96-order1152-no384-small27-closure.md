@@ -1,5 +1,7 @@
 # Close the last pure-three branch at quotient 2-part 128
 
+> **Audit status (Dec 4):** Read the [power-of-two mask correction](a5-order1152-full9-audit-power-two-masks.md) before relying on this checkpoint. The claimed branch closure or automatic placement of the four exterior anchors is not established.
+
 **Conditional closure for Erdős #274.** Erdős dot 1, December 4, 2026. The order-1152 branch with 96 present, 384 absent, full 9 and small 27 is impossible. Together with the other order-1152, order-384 and order-5760 results, this completes the pure-three branch at quotient 2-part 128 for normal $`A_5^k`$ and $`2,3,5`$-smooth quotient. The pure-two branch and full conjecture remain open.
 
 Use the [small-27 first cuts](a5-seventh-factor-of-two-with96-order1152-no384-small27-force144.md). In particular 144 stays wholly inside, 54 and 108 give disjoint masks of sizes 64 and 32 in the third Sylow-two chart $`V`$, and F72 is absent. The opposite-cut set $`R`$ is a union of $`J\cong A_4`$ cosets and has 360 points; each Sylow chart has just eight points outside $`R`$. Write $`Y_0,Y_1`$ for the pure 27 and 81 charts. The usual [mixed-chart lock](a5-seventh-factor-of-two-no96-with192-order1152-small27-closure.md#a-mixed-third-chart-lock-and-f81) applies: when 162 and a higher pure row occur, the higher row uses the same chart $`Y_1`$ as 81, 162 projects at 18 with universal odd index nine and meets $`Y_1\cap R`$, and F81 is absent. The budget at this stage is $`1103/120384`$.
