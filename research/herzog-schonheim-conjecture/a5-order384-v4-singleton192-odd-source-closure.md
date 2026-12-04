@@ -38,3 +38,7 @@ The remaining tests force crossing 288 and singletons 384 and 960 in X. Index 28
 Index 384 cannot use finite index 4: its lower index would be 3 entirely in the odd radical, meeting 768 at p by the same coprimality. Its only other choice is a universal finite-index-twelve singleton. It cannot occupy p because the 768 track reaches p, and it cannot occupy any of the six other coordinates because all are hit. Contradiction.
 
 This closes only the specified branch, not the conjecture. The proof uses reciprocal mass with a full tail, not a maximum-index cap. No reservation or PR; independent review pending.
+
+## Corollary for the wider odd-source branch
+
+Index 192 is mandatory whenever 128 occurs and 6 is odd-source, by the [previous full-tail omission certificate](a5-order384-v4-index18-tube-doubling.md#four-conditional-anchors-from-the-exterior-obstruction). It must therefore touch E. The [normal-third residual argument](a5-order384-v4-third-doubling-and-96-ray.md#conditional-exclusion-at-96) now excludes every 96-times-five index in the entire 128-present odd-source order-384 branch, not merely a placement of 192. Further work remains for the two possibilities where 192 projects inside E or crosses to X.
