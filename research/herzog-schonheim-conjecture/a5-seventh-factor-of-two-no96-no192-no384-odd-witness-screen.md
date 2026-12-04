@@ -5,7 +5,7 @@
 - **Wholly exterior:** 144:3; 288:1; 432:9; 480:1; 576:1; 720:1,3,15; 864:3; 960:1; 1296:27; 1440:1,3,5; 1728:1,3; 2160:3,9,45.
 - **Bridge:** 72:3; 216:9; 360:3,15; 432:3; 648:27; 720:3; 864:3; 1080:3,9,45; 1296:9; 1440:3; 1800:3,15,75; 1944:81; 2160:3,9,15.
 
-To verify the enumeration, take the smooth multiples of 48 or 24 up to 2160, as appropriate. Delete 48, 96, 192, 384 and the positive 48-times-five ray. For each remaining normalized integer $`r`$, run through its odd divisors $`t`$, requiring $`3\mid t`$ for a bridge. Keep the split only when $`\ell=r/t=2^u3^v5^w`$ satisfies $`\max(0,v-w)\le u\le2(v+w)`$, the simple-kernel index monoid. Thus the two tables give 35 possible placement/factor triples at 25 placement/index pairs. They are only necessary possibilities.
+To verify the enumeration, take the smooth multiples of 48 or 24 up to 2160, as appropriate. Delete 48, 96, 192, 384 and the positive 48-times-five ray. For each remaining normalized integer $`r`$, run through its odd divisors $`t`$, requiring $`3\mid t`$ for a bridge. Keep the split only when $`\ell=r/t=2^u3^v5^w`$ satisfies $`\max(0,v-w)\le u\le2(v+w)`$, the simple-kernel index monoid. Thus the two tables give 39 possible placement/factor triples at 25 placement/index pairs. They are only necessary possibilities.
 
 ## A finite simple-factor block in every $`t=1`$ case
 
