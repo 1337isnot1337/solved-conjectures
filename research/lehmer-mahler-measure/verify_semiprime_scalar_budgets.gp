@@ -70,3 +70,53 @@ joint_test(q, shared, ell1, ell2) = {
   check(cost==4 && cost==bound,"exact discriminant charge");
   print("Inert trace field index example attains discriminant budget ",cost,".");
 }
+
+\\ Construct actual depth-one q-adic roots, with a prescribed irreducible lift at 2.
+depth_one_trace(q, orders, exponents) = {
+  my(modulus=q^2, trace=Mod(1,modulus));
+  for(i=1,#orders,
+    my(z=znprimroot(q^2)^(q*(q-1)/orders[i]));
+    check(znorder(z)==orders[i],"primitive q-adic reduction");
+    for(j=1,#exponents[i],
+      my(w=z^exponents[i][j], t=w+1/w);
+      check(znorder(w)==orders[i],"primitive tested exponent");
+      trace*=x-t-q
+    )
+  );
+  my(e=poldegree(trace), m2=binary_irreducible_trace(e), out=x^e);
+  for(j=0,e-1,
+    out+=x^j*lift(chinese(polcoef(trace,j),Mod(polcoef(m2,j),2)))
+  );
+  my(h=lift_trace(out));
+  check(polisirreducible(h),"global reciprocal lift");
+  h
+};
+
+rotation_v(h,k,q) = {
+  my(hp=polresultant(subst(h,x,y),x-y^k,y));
+  valuation(k^poldegree(h)*poldisc(hp)/poldisc(h),q)
+};
+
+{
+  my(p=7,ell=11,q=463,n=p*ell, h=depth_one_trace(q,[n],[[1,2,3]]));
+  my(full=valuation(polresultant(h,polcyclo(n)),q));
+  check(full==p-1,"matching-size local norm");
+  check(rotation_v(h,p,q)==0 && rotation_v(h,ell,q)==0,"both rotation budgets are units");
+  my(psi=trace_polynomial(polcyclo(n)), trace=trace_polynomial(h), z=znprimroot(q^2)^(q*(q-1)/n));
+  my(kmax=0);
+  for(j=1,n\2,if(gcd(j,n)==1,
+    my(w=z^j, v=valuation(lift(subst(trace,x,w+1/w)),q));
+    kmax=max(kmax,v)
+  ));
+  check(kmax==1,"one-digit maximum over all primitive traces");
+  my(pooled=depth_one_trace(q,[21,33],[[1,8],[1,23]]));
+  my(r=rotation_v(pooled,3,q), spent=0);
+  for(i=1,2,
+    my(mask=[21,33][i], e=valuation(polresultant(pooled,polcyclo(mask)),q));
+    check(e==4,"full log at both colliding orders");
+    spent+=e-2
+  );
+  check(spent==4 && spent<=r,"aggregate compression charge");
+  print("Projection matching attained ",full," against scalar precision ",kmax,
+        "; cross-period compression spent ",spent," of shared rotation valuation ",r,".");
+}
