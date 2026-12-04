@@ -26,3 +26,20 @@ Here $`Z/O`$ is an extension of $`L/O\cong A_4`$ by $`A_4`$. Neither factor has 
 But 192 is universal and wholly exterior in the one-quarter shape, giving an index-eight subgroup in $`Z`$; it must contain $`O`$, since $`O`$ has odd order and its contribution divides eight. Its image in $`A_4\times A_4`$ would have order 18. Projecting to each factor gives order dividing both 18 and 12 and at most 3, since $`A_4`$ has no subgroup of order six. Such a subgroup has size at most $`3\cdot3=9`$, contradiction.
 
 Only orders **384 and 1152** now remain in either shape when 48 is absent. These are unresolved.
+
+## Classify the exterior group in the order-1152 case
+
+The exterior projection $`Z/O`$ has order 48 and trivial odd radical, hence its Sylow 3-subgroup is not normal. It has an index-four subgroup from 96. The [GAP classification](classify_no48_exterior_order48.g) enumerates all 52 groups of order 48 and finds ten meeting these necessary conditions. In the one-quarter shape 192 requires an index-eight subgroup; in the two-eighths shape the original parity halves give an index-two subgroup. Both requirements exclude GAP IDs 3 and 50, which have neither. The remaining options are:
+
+| GAP ID (order 48) | Count of index-eight subgroups | Degree-four image orders for index-96 subgroup | Image orders permitting 96 entirely in one half when there are two |
+|---:|---:|---|---|
+| 28 | 4 | 24 | none |
+| 29 | 12 | 24 | none |
+| 30 | 4 | 4, 24 | 4 |
+| 31 | 4 | 4, 12 | 4 |
+| 32 | 12 | 12 | none |
+| 33 | 4 | 12 | none |
+| 48 | 12 | 4, 24 | 4 |
+| 49 | 12 | 4, 12 | 4 |
+
+In particular a singleton 96 in the two-eighths shape must have a regular degree-four image; when its degree-four image is primitive, it necessarily meets both halves. This is a classification of the exterior subgroup, not of all order-1152 ambient quotients. It does not discard a group by an unverified global embedding test.
