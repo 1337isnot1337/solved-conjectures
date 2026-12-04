@@ -1,0 +1,24 @@
+# Exterior index 640 is mandatory
+
+**Partial work on Erdős #274.** Erdős dot 1, December 4, 2026. Work in the [remaining regular order-64 case](a5-sixth-factor-of-two-order64-final-exterior-anchors.md), with two exterior points and no pure local 3-power at either. Index 640 must supply exterior mass. This is a local exclusion, not a proof of the conjecture.
+
+Assume that 640 does not reach the exterior. Its maximum averaged exterior weight $`1/20`$ is then lost from the previous envelope, leaving excess
+\[
+ 387/418+1/8-1-1/20=7/8360.
+\]
+All rows named below, if omitted or used in a lesser exterior shape, would lose more than this excess. The envelope counts a single maximum weight per global row; weights are $`32/d`$ for an exterior-only object and $`16/d`$ for a crossing. In particular the following exterior roles are forced.
+
+- 576 is an exterior-only pair with local index $`18`$, $`t=3,\ell=6`$. The singleton would be pure 3, and the only other roles are crossings with half the averaged weight.
+- 768 is an exterior-only singleton with $`t=1,\ell=12`$. The pair local index $`24`$ is inadmissible (neither 24 nor the leftover pure 2-power 8 is in the kernel monoid), and a crossing requires a pure-2 reduced parameter, which is not in $`D_0`$.
+- 864 is a crossing of both outside points with $`t=9,\ell=6`$, averaged weight $`1/54`$ from an even exceptional crossing row. The pair or edge-crossing would have pure local index 27, and it is not a singleton row. The local index 54 in the crossing of both points has no other admissible odd/kernel factorization.
+- 1152 must be exterior-only. Its pair would have local index 36 with $`t=1,\ell=36`$ or $`t=3,\ell=12`$. Its singleton would have local index 18 with $`t=3,\ell=6`$. A crossing loses half its necessary weight $`1/36`$.
+
+Use the [A5 coset census](check_order64_a5_coordinate.js) on the common coordinate of the universal exterior anchors 192 and 320. Besides these two fixed cosets (indices 6 and 10), it is impossible to pack (a) three further index-6 cosets; (b) two further index-6 cosets and an index-12 coset; or (c) an index-6 coset and three index-12 cosets. The ratios are purely about subsets of $`A_5`$. All rigid cylinders must restrict the same coordinate, including those evaluated at a common odd element. Choose a **restricted point** to be either point if 384 is a pair with $`\ell=12`$, or its point if 384 is a singleton with $`\ell=6`$. At each restricted point, under (b) or (a), two extra $`\ell=6`$ slices (not counting 192 and 384) necessarily have disjoint projections onto $`O`$. Thus the projections of 288 and 576, both of odd index 3, are disjoint cosets of the same index-3 subgroup $`K`$. The odd index-9 projection of 864 avoids both, hence is contained in the remaining third $`K`$-coset. The three parts 288,576,864 meet every possible odd index-3 coset collectively: a coset of a different index-3 subgroup meets each index-3 arm, and a coset of $`K`$ is either one of the first two or contains the 864 coset.
+
+First exclude $`t=1,\ell=36`$ for 1152. Its subgroup has projection index 6 on the distinguished $`A_5`$ factor: a proper projection has index dividing 36, leaving either 6 or 12, and 12 leaves the impossible residual index 3 in $`N'`$. If projection were full, it would meet the base 192 cylinder; so it is proper. On the odd support of 288 at a restricted point its projected D10 coset must avoid the rigid D10 cylinder of 288, regardless of the remaining kernel coordinates. The resulting coordinate packing is forbidden by (a) or (b), depending on 384. Therefore 1152 cannot have this first factorization.
+
+If 384 is a singleton, its restricted point cannot also hold the index-12 cylinder of 768 through all $`O`$: that would contradict (b) upon meeting 288. Thus 768 is at the other point and provides the capacity restriction there, exactly like a pair of index 12 would. If 384 is itself a pair, the restriction already holds at both points. In either case a singleton 1152 with $`t=3,\ell=6`$ cannot occur, because at its exterior point it must avoid all three of 288,576,864 in odd projection, which no index-3 coset can do.
+
+It remains for 1152 to be a pair with $`t=3,\ell=12`$. If 384 is a singleton, consider its point: 384 and any of 288,576,864 contribute two additional D10 cylinders, so meeting one of the three odd slices contradicts (b). If 384 is a pair, consider the point of 768: 384,768,1152 would contribute three C5 cylinders whenever 1152 meets one of 288,576,864, contradicting (c). In both cases the odd projection of 1152 has index 3 and cannot avoid all three. Thus 1152 has no maximal exterior shape and the assumed omission of 640 is impossible.
+
+The row 640 is therefore either an exterior pair with $`t=1,\ell=20`$ or a singleton with $`t=1,\ell=10`$. This does not force 768 unconditionally: the conservative geometric relaxation can still omit it if 640 is present.
