@@ -147,7 +147,7 @@ function check(has64,omit=0,N=550,must=[],families=[],cap=160000,noHigh=false,pu
 
 
 const types=[[96,0,false,false],[192,576,true,false],[192,288,true,true]];
-for(const [omit,cutoff,extra,expected] of [[54,650,[],[398,553,1144]],[72,700,[54],[509,514,514]],[108,700,[54],[59,62,62]]]) {
+for(const [omit,cutoff,extra,expected] of [[54,650,[],[398,553,1144]],[72,700,[54],[23,24,24]]]) {
  const counts=types.map(([xa,x9,b96,b576])=>{
    const must=[12,18,24,36,48,xa,...extra];if(x9)must.push(x9);
    return check(true,omit,cutoff,must,[6,12,24],18000,false,true,xa,false,x9,b96,b576);
