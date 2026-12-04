@@ -35,3 +35,14 @@ Finally, with 18 now present, suppose 24 is missing. Only $`0.0200608054\ldots`$
  F-1/24-1/48=0.0408941387\ldots .
 \]
 The proof does not settle either exterior shape.
+
+## Two exterior pure 3-powers; another conditional deletion
+
+In fact **at least two parts through the sole exterior point have local index a pure power of 3**. If exactly one did, the preceding universal-index-3 conclusion makes its local index 3, so the required mass from all others would be $`2/3`$. The preceding upper bound $`(w(D_0)-1)/3+7/24`$ for non-units in the reduced pools can now be debited by $`1/6`$ for each of the two (singleton and odd crossing) reduced pure powers of 3. These were counted in different global rows; an even crossing with $`q=2\cdot3^j,\ j\ge1`$, is not pure locally and can replace the prohibited singleton contribution. Its total is $`1/12`$, which must be added back. Thus the corrected bound is
+\[
+ (w(D_0)-1)/3+7/24-1/6-1/6+1/12
+ = (w(D_0)-1)/3+1/24 <2/3.
+\]
+This is necessary whether the unique hypothesized pure slice is 96 crossing or 192 singleton. Equivalently, at least two of the rows $`96\cdot3^j`$ and $`192\cdot3^j`$, $`j\ge0`$, are used at the exterior with pure local index (respectively in the crossing and singleton roles).
+
+If 48 occurs, the full-$`E`$ index-18 part implies the index-12, 24 and 48 projected masks are pairwise disjoint: at points meeting them it uses one normalized arm, so two universal $`t=3`$ slices would collide in the other. The three masks have $`16+8+4=28`$ points. Therefore all $`24\cdot5^j,\ j\ge1`$, are absent: every such piece is wholly in $`E`$, has at least eight projected points, and its local factors cannot fit in either arm on any of the 28 points. The remaining excess if 48 occurs is at most $`0.0304774720\ldots`$. If 48 is absent, its debit instead leaves at most $`0.0200608054\ldots`$.
