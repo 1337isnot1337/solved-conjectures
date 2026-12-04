@@ -67,3 +67,5 @@ In the one-quarter case a doubled pair has normalized index $`d_U/12`$ in the ex
 The [role-constrained exact checker](check_pure_three_128_no48_orbit_three_ratio_pairs.js) additionally excludes $`d_U=216`$ with $`d_X=432`$ in the one-quarter orbit-three case, in 6822 nodes through 1450. The same driver checks the analytically excluded $`d_U=108,324`$ as regressions (39 nodes each). No cutoff on the size of a repeated index is being assumed.
 
 The same role-constrained checker eliminates the smaller member 216 in the two-eighths orbit-three case, in 12872 nodes through 1450. In either exterior shape every necessary doubled pair in the three-core orbit must thus start at 432 or above. Neither this bound nor the elimination of 216 settles the branch.
+
+The [unrestricted lower-core check](check_pure_three_128_no48_ratio_first_pair.js), which does not require the extra projected factor of three, also excludes the ratio pair with smaller member 72 in both shapes (4029 and 9094 nodes through 1450). Thus the smallest candidate is at least 144 in either shape even without assuming the three-core orbit; in that orbit the stronger bound 432 still applies.
