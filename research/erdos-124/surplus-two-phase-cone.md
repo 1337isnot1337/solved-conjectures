@@ -100,8 +100,9 @@ choosing $P$ large and $\delta$ small as before.
 Now let $N\ge3y$ be an omission. Choose a retained
 high mask $z$ so $r=N-u-z$ lies in
 $[e+m,y+S-m]$: this interval has length $G$, so the
-high-gap bound gives such a mask, and the sought
-mask interval is nonnegative at late scales.
+high-gap bound gives such a mask if the mask interval
+lies in the nonnegative half-line. Otherwise its upper
+endpoint $N-u-e-m$ is still positive, so use the mask 0.
 The two intervals
 $$
  [e+m,S-m], \qquad [y+e+m,y+S-m]
