@@ -113,4 +113,4 @@ function check(a,M,A,N=300) {
  dfs(rows,slack0,[],maps);return nodes;
 }
 
-for(const a of [0,1,2])for(let j=a===0?2:0;j<B.length;j++)console.log(a,["S4","A4","D8","V4"][j],check(a,B[j],anchors[j],350));
+for(const a of [0,1,2,3])for(let j=a===0?2:0;j<B.length;j++)console.log(a,["S4","A4","D8","V4"][j],check(a,B[j],anchors[j],a===3?1000:350));
