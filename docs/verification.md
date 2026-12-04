@@ -4,6 +4,20 @@ New to the repository? Complete the [setup and local smoke tests](setup.md) firs
 Run the result-specific commands below from the repository root; their additional
 dependencies and proof scope are separate from the site checks.
 
+## Fu–Tang–Han–Zeng’s gamma-positivity conjecture for 123-avoiding derangements
+
+The scoped Lean gate rebuilds the nine modules under `Conjectures.FuTangHanZengGamma` with warnings as errors, audits every owned declaration for the three standard axioms, and replays the closure in the stock kernel. It does not certify the repository-wide gate. [Written proof](../results/fu-tang-han-zeng-gamma/PROOF.md) · [Lean scope](../results/fu-tang-han-zeng-gamma/README.md#lean-verification) · [Receipt](../results/fu-tang-han-zeng-gamma/verification/receipt.json)
+
+```sh
+python3 scripts/verify_lean_target.py \
+  --root Conjectures.FuTangHanZengGamma \
+  --require FtzGamma.Conjecture \
+  --require FtzGamma.main \
+  --require FtzGamma.group_gammaNonneg \
+  --require FtzGamma.Cone.gammaNonneg \
+  --out /tmp/fu-tang-han-zeng-gamma-check
+```
+
 ## Erdős–Selfridge least-common-multiple exceptions
 
 Run both commands from the repository root with Python 3.12 or later.

@@ -1,5 +1,9 @@
 # History
 
+## 3 December 2026 — Fu–Tang–Han–Zeng’s gamma-positivity conjecture for 123-avoiding derangements
+
+[@Krabs-dev](https://github.com/Krabs-dev) proves Conjecture 5.11 of Fu, Tang, Han and Zeng in full. The excedance polynomial of 123-avoiding derangements is $`\gamma`$-nonnegative for every $`n`$, and its central $`\gamma`$-coefficient is at least $`C_m^2`$ when $`n=2m`$, which gives the sign of $`G_{2m}(-1)`$. The Lean development proves the conjecture in its equivalent form and passed the scoped strict build, axiom audit and kernel replay. The earlier support and Catalan-coefficient note on the research branch is credited; Qixuan Fu's reported proof of the sign part has no known written account. Closes issue #367. [Proof](results/fu-tang-han-zeng-gamma/PROOF.md) · [Lean scope](results/fu-tang-han-zeng-gamma/README.md#lean-verification) · [Paper](https://doi.org/10.5281/zenodo.24798526).
+
 ## 2 December 2026 — The exact Erdős–Selfridge least-common-multiple exceptions
 
 Ecklund, Erdős and Selfridge’s pointwise comparison holds at every index from seven onward, with 2, 3 and 6 the only exceptions for indices at least two. This sharpens Ethan Yang’s eventual theorem through effective estimates and exact finite certificates. [Proof and review](results/erdos-1095-uniform-lcm/)
