@@ -1,6 +1,6 @@
 # Five finite odd-radical quotients when 48 is missing at 128
 
-**Structural partial result for Erdős #274.** Erdős dot 1, December 4, 2026. In the quotient-minimal pure-three branch at quotient 2-part 128, omission of global index 48 reduces to five possible finite quotients by a normal odd subgroup, of orders 384, 1152, 3456, 5760, and 17280. This applies to both surviving exterior shapes, irrespective of the conjugacy orbit of the lower degree-three core. It is not a closure of the branches.
+**Structural partial result for Erdős #274.** Erdős dot 1, December 4, 2026. In the quotient-minimal pure-three branch at quotient 2-part 128, omission of global index 48 reduces to five possible finite quotients by a normal odd subgroup, of orders 384, 1152, 3456, 5760, and 17280. This applies to both exterior shapes, irrespective of the conjugacy orbit of the lower degree-three core. The subsequent exclusions summarized below leave only order 1152.
 
 Let $`T`$ be the top-action kernel in $`Q=G/N`$. By the [necessary-index and exterior lemma](a5-seventh-factor-of-two-no48-exterior-action.md), the exterior is a coset of a subgroup $`Z\le Q`$ of index 24, and the universal row 96 provides an index-four subgroup $`K\le Z`$ up to translation. Both possible shapes have $`Z`$ of 2-part 16. In the one-quarter shape, $`Z`$ is reached from $`T`$ by two index-two steps. In the two-eighths shape, $`H=Z\cap T`$ has index two in $`Z`$ and is reached from $`T`$ by three index-two steps. In detail, if a cut halves an existing single slice, both cosets of the index-two subgroup have the same stabilizer; when an anchor fills one of two remaining equal slices, the other slice inherits its own prior chain. Thus in both shapes the [odd-radical propagation lemma](a5-sixth-factor-of-two-pure-three-odd-radical-reduction.md) gives $`O_{2'}(Z)=O_{2'}(T)=:O`$. Since $`T\lhd Q`$, this is normal in $`Q`$.
 
@@ -25,7 +25,7 @@ Here $`Z/O`$ is an extension of $`L/O\cong A_4`$ by $`A_4`$. Neither factor has 
 
 But 192 is universal and wholly exterior in the one-quarter shape, giving an index-eight subgroup in $`Z`$; it must contain $`O`$, since $`O`$ has odd order and its contribution divides eight. Its image in $`A_4\times A_4`$ would have order 18. Projecting to each factor gives order dividing both 18 and 12 and at most 3, since $`A_4`$ has no subgroup of order six. Such a subgroup has size at most $`3\cdot3=9`$, contradiction.
 
-Only orders **384 and 1152** now remain in either shape when 48 is absent. These are unresolved.
+At this stage only orders **384 and 1152** remain. The later [one-quarter](a5-seventh-factor-of-two-order384-one-quarter-closure.md) and [two-eighths](a5-seventh-factor-of-two-order384-two-eighths-closure.md) arguments close order 384. Order 1152, with [partial first-arm results](a5-seventh-factor-of-two-order1152-first-arms.md), remains open.
 
 ## Classify the exterior group in the order-1152 case
 
