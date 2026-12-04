@@ -147,3 +147,5 @@ for(const j of [2,3])for(const mode of [0,1,2]){
  catch(e){z.k=JSON.parse(e.message);}out.push(z);if(typeof z.k!=="number")throw Error(JSON.stringify(z));console.log(JSON.stringify(z));
 }
 for(const j of [0,1]){let z={j};try{z.k=check(B[j],anchors[j],16,700,false,[6,8],120000);}catch(e){z.k=JSON.parse(e.message);}out.push(z);console.log(JSON.stringify(z));}
+
+console.log("V4 omit 32",check(B[3],anchors[3],32,750,false,[6,8,16],45000,[8,16]));
