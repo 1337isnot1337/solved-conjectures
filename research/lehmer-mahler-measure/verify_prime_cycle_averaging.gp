@@ -123,3 +123,64 @@ prime_trace(ell) = {
   check(hits>0,"missing Coxeter examples");
   print("Coxeter trace degrees verified on ",checks," exponent/primes at smooth periods, with ",hits," contributing cases.");
 }
+
+\\ Primitive slope product, ramification at one, and realizing a trace modulo b.
+reciprocal_trace(poly) = {
+  my(e=poldegree(poly)/2, prev=2, curr=x, next, total=polcoef(poly,e));
+  for(j=1,e,
+    total+=polcoef(poly,e+j)*curr;
+    next=x*curr-prev;
+    prev=curr;
+    curr=next
+  );
+  total
+};
+
+{
+  my(orders=[32,36,37,55,64,72,81], pairs=0, bounds=0, crt=0, multiprime=0);
+  my(factors=[2,3,5,8,12,18,30]);
+  for(i=1,#orders,
+    my(n=orders[i], phi=polcyclo(n), prod_rows=1, pp=omega(n)==1 && gcd(n,6)>1);
+    my(ell=if(n%2==0,2,3), psi=reciprocal_trace(phi));
+    for(h=n,2*n-1,
+      my(row=coxeter(h), s=abs(polresultant(row,phi)));
+      check(s>0,"primitive slope contains a torus zero");
+      prod_rows*=s*subst(phi,x,1);
+      pairs++;
+      if(!pp,next);
+      my(ord_one=valuation(subst(Mod(1,ell)*row,x,1+x),x));
+      check(ord_one<=6 && ord_one==valuation(s,ell),"ramified norm lost a Taylor coefficient");
+      if(h%n==1,check(s==ell^valuation(s,ell),"exceptional slope has unramified norm"));
+      my(salem=row);
+      for(j=1,#factors,
+        my(c=polcyclo(factors[j]));
+        if(salem%c==0,salem/=c)
+      );
+      my(norm_salem=abs(polresultant(salem,phi)), primes=factor(norm_salem));
+      my(q=reciprocal_trace(salem), a=Mod(0,1), chosen=0);
+      for(j=1,matsize(primes)[1],
+        my(p=primes[j,1], vp=primes[j,2]);
+        if(p==ell,next);
+        check(p%n==1 || p%n==n-1,"prime-power trace splitting");
+        my(roots=poldegree(gcd(Mod(1,p)*salem,Mod(1,p)*phi)));
+        check(roots*(roots-1)<=6*(n-1),"ratio bound on primitive roots");
+        bounds++;
+        if(n>64,next);
+        my(ts=polrootspadic(psi,p,vp+1), vals=apply(t->valuation(subst(q,x,t),p),ts));
+        my(which, top=vecmax(vals,&which));
+        check(2*vecsum(vals)==vp && 2*#select(t->t>0,vals)==roots,"split local norm");
+        check(vp<=roots*top,"maximum trace valuation lost norm");
+        a=chinese(a,Mod(lift(ts[which]),p^top));
+        chosen++
+      );
+      if(chosen,
+        check(subst(q,x,a)==0 && subst(psi,x,a)==0,"CRT scalar does not solve both polynomials");
+        crt++;
+        if(chosen>1,multiprime++)
+      )
+    );
+    check(prod_rows==abs(polresultant(phi,seed^n-reversed^n)),"full primitive-grid product")
+  );
+  check(crt && multiprime && bounds>50,"insufficient scalar examples");
+  print(pairs," primitive slopes, ",bounds," root bounds, and ",crt," scalar CRT solutions passed (",multiprime," composite across primes).")
+}

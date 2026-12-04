@@ -46,3 +46,5 @@ Let $`F\in\mathbb Z[X]`$ have degree $`s\ge1`$ and nonzero constant coefficient.
 This uniform bound uses the fixed seed of the Coxeter presentation. In other Salem families approaching the golden ratio, the full primitive norm can lie at trace degree $`n/12`$. Both constructions leave open the case of measures tending to one. [Exact star-tree residue rings](star-trees-without-low-trace-degrees-on-a-period-interval.md).
 
 [Exact eliminants, finite-field checks and the period-144 resultant](verify_prime_cycle_averaging.gp).
+
+At power-of-two and power-of-three periods comparable to the degree, almost every exponent in a complete residue interval admits a scalar modulus whose logarithm grows at least as the square root of the period. [Averaging the primitive norm and recovering a single scalar trace](typical-scalar-colorings-in-the-subplastic-coxeter-family.md).
