@@ -24,3 +24,15 @@ The first ray has reciprocal mass $`1/128`$, and the second has mass $`(3/32)\su
 A further useful restriction holds for every $`d=32\cdot2^u3^v5^w\in\mathcal E`$ with $`v\ge1`$, not just the second ray. Its $`u`$ is at least $`2(v+w)-1`$. If even one odd prime were put into the relative quotient index $`t`$, the kernel index $`\ell`$ would have at most $`v+w-1`$ odd prime factors with multiplicity, contradicting the monoid upper bound $`v_2(\ell)\le2(v_3(\ell)+v_5(\ell))`$ because $`v_2(\ell)=u`$. Thus $`t=1`$: these parts project over the entire odd residual quotient in their order-96 fibers. This makes their disjointness a kernel-coset constraint.
 
 No reservation or PR.
+
+
+## Exact check in two previously large groups
+
+The [ray-split checker](check_order96_s4_187_189.js) runs both sides of the dichotomy in both projected-index branches. It keeps the whole permitted tail above 900. It closes GAP IDs (96,187) and (96,189). The two omission cases are checked independently even if both omitted families could be absent. Each displayed count was reproduced with either projected index of the index-8 anchor.
+
+| Group | Pure 5-ray absent | Mixed 3-ray absent |
+|---|---:|---:|
+| (96,187) | 11,540 | 26,457 |
+| (96,189) | 10,850 | 19,112 |
+
+This still leaves other order-96 groups. In particular, a cutoff search in (96,226) was not used as a completeness claim.
