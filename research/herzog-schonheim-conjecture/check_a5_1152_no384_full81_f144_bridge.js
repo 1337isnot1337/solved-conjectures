@@ -1,4 +1,4 @@
-// Erdős #274: fully projected 9/27/81, 960 present, at least 372 opposite points.
+// Erdős #274: fully projected 9/27/81, at least 372 opposite points.
 const gcd=(a,b)=>b?gcd(b,a%b):a;
 class Rat {
  a=0n;b=1n;
@@ -27,7 +27,6 @@ for(let u=0,d=3**v*5**w;d<=N;u++,d*=2){
   const minOdd3=a===48?1:a===1?(width>=16?2:1):0;
   for(let x=0;x<=j-minOdd3;x++)for(let y=0;y<=w;y++){
    if(Math.max(0,x-y)>i||i>2*(x+y))continue;
-   if(a!==1&&i===0&&y===0)continue;
    const weight=a===1?Math.min(144,144*12/width):a===48?144:(j>x?144:48);
    best=Math.max(best,weight);
   }
