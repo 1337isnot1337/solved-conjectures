@@ -15,13 +15,21 @@ Cinna Davis and GPT-6.2 Astra are credited with the original disproof. Evi Néme
 
 ## Circulant paths and centered coefficients
 
-Ricardo Pinho formalized a Fourier bound for entries of products of centered circulant matrices and their transposes, and a factorially weighted bound for the coefficients of a centered product polynomial. These lemmas support the [dense-row refinement](../../docs/nss/quadratic-refinement.md). The uniform permanent-to-determinant estimate remains a written result.
+Ricardo Pinho formalized a Fourier bound for entries of products of centered circulant matrices and their transposes, and a factorially weighted bound for the coefficients of a centered product polynomial. These lemmas support the [dense-row refinement](../../docs/nss/quadratic-refinement.md). They are used in the complete middle-density proof below.
 
 The pinned build, all-owned axiom audit, and stock-kernel replay passed for both import closures. [Path receipt](verification/rook-path/receipt.json) · [Path audit](verification/rook-path/TargetAudit.lean) · [Coefficient receipt](verification/weighted-coefficients/receipt.json) · [Coefficient audit](verification/weighted-coefficients/TargetAudit.lean).
 
 ## Middle-density rook bounds
 
-Ricardo Pinho formalized the factorial weights, the pairing series and its second moment, and the high-degree tail for the middle-density refinement of Cinna Davis and GPT-6.2 Astra. Lean also splits a centered rook coefficient into pairings and cores, bounds the low-degree scalar sum, and reconstructs numbered cycle orders from their block data. The weighted count theorem takes a cardinality bound as a hypothesis. Constructing the injection that proves this hypothesis and deriving the uniform permanent-to-determinant estimate remain open Lean steps. The pinned Lean build and stock-kernel replay covered all 33 modules in the import closure. The audit checked 891 declarations and required 16 named endpoints. [Combined imports](../../lean/Conjectures/NemethSeberryShuMiddleRookBounds.lean) · [Verification receipt](verification/middle-rook-bounds/receipt.json) · [Runnable audit](verification/middle-rook-bounds/TargetAudit.lean).
+Ricardo Pinho formalized the factorial weights, the pairing series and its second moment, and the high-degree tail for the middle-density refinement of Cinna Davis and GPT-6.2 Astra. Lean also splits a centered rook coefficient into pairings and cores, bounds the low-degree scalar sum, and reconstructs numbered cycle orders from their block data. This checkpoint reduced the weighted count to a cardinality bound on numbered cores. The pinned Lean build and stock-kernel replay covered all 33 modules in the import closure. The audit checked 891 declarations and required 16 named endpoints. [Combined imports](../../lean/Conjectures/NemethSeberryShuMiddleRookBounds.lean) · [Verification receipt](verification/middle-rook-bounds/receipt.json) · [Runnable audit](verification/middle-rook-bounds/TargetAudit.lean).
+
+## Middle-density per-row theorem
+
+Ricardo Pinho’s [completed formalization](../../lean/Conjectures/NemethSeberryShuCoreInjection.lean) of the refinement by Cinna Davis and GPT-6.2 Astra constructs a numbered-core encoding and proves it injective. The resulting cardinality inequality discharges the weighted core estimate. The finite rook argument then gives the inverse-prime quantitative log-permanent estimate for supports with centered Fourier modulus at most one half. The verified profile construction provides the required supports for the per-row theorem.
+
+The unconditional theorem `dense_permanent_families` supplies a fixed positive integer `W` and a prime-order threshold. For every prime order `p` at or above that threshold, each integer row sum `k` with `p ≤ 3k` and `3k ≤ 2p` gives at least `p / W` distinct integer permanent values, where division rounds down. [Source theorem](../../lean/Conjectures/NemethSeberryShuCoreInjection.lean) · [Pinho’s integration](https://github.com/rpinho/solved-conjectures/tree/f3b5e8cc3f65706b3e506319764c7d8be48188c8) · [Tracking issue #1191](https://github.com/1337isnot1337/solved-conjectures/issues/1191).
+
+The scoped run rebuilt all 49 modules with warnings as errors, audited 1,518 owned declarations and replayed the complete closure in the stock Lean 4.35.0 kernel. The four named audit endpoints use only `propext`, `Classical.choice` and `Quot.sound`. [Source-hashed receipt](verification/middle-density/receipt.json) · [Runnable audit](verification/middle-density/TargetAudit.lean).
 
 ## Verification
 

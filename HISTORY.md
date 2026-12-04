@@ -1,5 +1,9 @@
 # History
 
+## 3 December 2026 — The Németh–Seberry–Shu middle-density refinement in Lean
+
+Ricardo Pinho completed the Lean proof of the per-row refinement by Cinna Davis and GPT-6.2 Astra. The formalization constructs the numbered-core injection, derives the uniform permanent estimate and proves linear per-row counts for all sufficiently large prime orders. [Theorem and verification](results/nemeth-seberry-shu/FORMALIZATION.md#middle-density-per-row-theorem).
+
 ## 3 December 2026 — Bressoud–Goulden’s unimodality conjecture
 
 [@Krabs-dev](https://github.com/Krabs-dev) disproves the 1985 conjecture of Bressoud and Goulden that the generating polynomials of the tournamented inversion number and major index are unimodal for every tournament. For a five-vertex tournament and $`a=(1,1,1,1,4)`$ the inversion polynomial over the 1680 words has coefficients 234, 232, 234 in degrees 10, 11, 12, and the same tournament with $`a=(1,1,1,1,m)`$ fails for every $`m\ge4`$. The Lean development proves the negation of the formal conjecture and passed the scoped strict build, axiom audit and kernel replay. The research note on the research branch, which shows that reciprocity of the major index fails, is credited; unimodality for the major index alone remains open. Closes issue #350. [Proof](results/bressoud-goulden-unimodality/PROOF.md) · [Lean scope](results/bressoud-goulden-unimodality/README.md#lean-verification) · [Paper](https://doi.org/10.5281/zenodo.24799614).
