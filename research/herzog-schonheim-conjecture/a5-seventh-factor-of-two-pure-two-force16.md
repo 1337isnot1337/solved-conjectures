@@ -17,3 +17,7 @@ For $`D_8`$ the three exact tests close in 13, 53 and 4324 nodes through 850; fo
 ## Remove the cap for two images
 
 Replace each $`D_j`$ by $`D_\infty`$ and the envelope excess by $`3/16`$. The same three-way $`V_4`$ split applies: neither earlier forcing inequality is assumed, and the uniform exterior lemma supplies absence of the 8 ray even without an exponent cap. The [uncapped exact checks](check_pure_two_uncapped_v4_a4_force16.js) close its three branches through 1000 in 19, 67 and 8143 nodes. The $`A_4`$ test closes in 10099 nodes with no further conditions. Thus 16 is mandatory in both $`V_4`$ and $`A_4`$ without any prime-exponent cap. For the uncapped $`D_8`$ test the relaxed search still finds a feasible low-index profile in branch 3, and the uncapped $`S_4`$ test hits 160000 nodes; neither is a mathematical counterexample or certificate.
+
+## Index 32 for the Klein-four image at 128
+
+After 16, exclude both the 8 and 16 five rays by the uniform exterior lemma. At 2-part 128 the same finite-index driver contradicts omission of 32 with those two debits and the known 6, 8 and 16, in 24358 nodes through 750. This forces 32 in the Klein-four image and consequently excludes its own five ray. The corresponding dihedral check reached its node cap; 64 is not settled by this computation.
