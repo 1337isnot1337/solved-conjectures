@@ -70,3 +70,24 @@ verify_prescription(n, c) = {
   for(i=1,#cases,verify_prescription(cases[i][1],cases[i][2]));
   print("Verified the complete prescribed residue ideal in ",#cases," Salem factors.")
 }
+
+{
+  my(m=432,c=5,orders=select(n->n%72==0,divisors(m)));
+  my(all=vecprod(apply(polcyclo,orders)));
+  my(cofactor=star_polynomial([m,(c-1)*m,2])/path_polynomial(m));
+  \\ Each cyclotomic irreducible of degree at most deg(cofactor) with nonunit
+  \\ value at an order n would have index n * c^j here. Exclude them directly.
+  for(i=1,#orders,
+    my(n=orders[i]);
+    for(j=1,32,
+      my(s=n*c^j);
+      if(eulerphi(s)>poldegree(cofactor),break);
+      if(cofactor%polcyclo(s)==0,error("cyclotomic loss at a divisor period"))
+    )
+  );
+  if((cofactor-c*(1+x))%all!=0,error("simultaneous residue on divisor periods"));
+  if(abs(polresultant(all,(cofactor%all)/c))!=1,error("simultaneous quotient unit"));
+  if(poldegree(all)!=(2^valuation(m,2)-4)*(3^valuation(m,3)-3),
+    error("incorrect simultaneous dimension"));
+  print("Verified the joint residue on ",#orders," divisor periods, total degree ",poldegree(all),".")
+}

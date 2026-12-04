@@ -92,6 +92,19 @@ It follows from ST7 that $`H(z)`$ has precisely the valuation of $`c`$ at every 
 
 For $`c=5`$, the primitive norm is $`5^{n/3}`$ and its sole prime has trace degree **exactly $`n/12`$**. Indeed $`5^j`$ is one modulo four, excluding the negative sign. The orders at $`2^a`$ and $`3^b`$ are $`2^{a-2}`$ and $`2\cdot3^{b-1}`$: for even $`j`$, $`v_2(5^j-1)=2+v_2(j)`$ and $`v_3(5^j-1)=1+v_3(j)`$ by lifting the exponent, with odd $`j`$ ineligible modulo three. The least common multiple is $`n/12`$. Thus the entire residue ring is a product of exactly four copies of $`\mathbb F_{5^{n/12}}`$, by factorization of $`\Phi_n`$ over the finite field. In particular an exponentially large primitive norm and a primitive prime ideal coexist with complete scalar vanishing in this bounded-measure family. Conversely, choosing $`c`$ supported on primes congruent to one modulo $`n`$ makes the ratio $`A_n/\log c_{\rm sc}`$ exactly $`\varphi(n)/2`$. These are single-period statements with a polynomial varying with the period.
 
+## One Salem polynomial prescribing all the divisor periods
+
+Fix $`M=2^{a_0}3^{b_0}`$, with $`a_0\ge3,\ b_0\ge2`$, and use arm parameters $`M,(c-1)M,2`$ in ST6. Then **the same Salem factor** gives all of ST6 at every $`n\mid M`$ divisible by $`72`$. Indeed the geometric-series evaluation ST7 works at every nontrivial $`M`$th root. In the exclusion of order $`np^j`$, use $`w=(z')^M`$. It has exact order $`p^j`$ since $`n\mid M`$ and $`p\nmid M`$. The field degree is again $`\varphi(n)>2`$, giving the same quadratic contradiction.
+
+Let $`F`$ be the product of $`\Phi_n`$ over these divisors. The combined residue ring has the exact presentation
+```math
+ \mathbb Z[X]/(H,F)\simeq(\mathbb Z/c\mathbb Z)[X]/(F),\qquad
+ \deg F=(2^{a_0}-4)(3^{b_0}-3)\le\deg H\le(c-1)M+1 .                 \tag{ST8}
+```
+For each $`p^u\mid c`$ with $`u=v_p(c)`$, the equality of ideals at each period gives $`H\equiv0\bmod(p^u,\Phi_n)`$. The different $`\Phi_n`$ divide $`X^M-1`$ and their reductions modulo $`p`$ are pairwise coprime by separability. They are comaximal also modulo $`p^u`$, by lifting a Bézout identity and inverting a nilpotent correction. Chinese remaindering, first across periods and then across the prime powers of $`c`$, gives $`F\mid H\bmod c`$. Thus the left ring surjects onto the right. Their orders both equal $`c^{\deg F}`$ by multiplicativity of the resultant and ST6. Reduction modulo any $`p\mid c`$ implies the degree bound; summing the totients over the rectangle gives the displayed degree.
+
+For $`c=5`$ this puts the entire residue ring over the single rational prime five while $`A_n=0`$ at every one of these periods. Choosing $`M=2^{\lfloor\log_2Y\rfloor}3^{\lfloor\log_3Y\rfloor}`$ includes every smooth multiple of $`72`$ at most $`Y`$, with $`\deg H\le4Y^2+1`$. Each such period contributes the nontrivial primitive order $`5^{n/3}`$. Schinzel's primitive-divisor theorem provides an ideal of exact order once the index exceeds its degree-dependent threshold. Even simultaneously for many periods, the presence of such ideals and large primitive norms is compatible here with zero logarithmic weight at scalar primes. [Schinzel, *Primitive divisors of the expression*](https://doi.org/10.1515/crll.1974.268-269.27).
+
 [Exact checks of the star norms and the prescribed-prime examples](verify_star_cyclotomic_periods.gp).
 
 A uniform positive lower bound for $`A_n/n`$ at periods exceeding the known degree-dependent threshold would imply the reciprocal Mahler gap by the asymptotic formula for each fixed polynomial. The star calculation identifies an earlier range where even existence of a primitive ideal with small trace degree fails. It leaves the weighted multiplicity at the larger periods unresolved. [Large-period asymptotic and threshold](trace-degrees-on-cycles-supported-on-two-and-three.md).
