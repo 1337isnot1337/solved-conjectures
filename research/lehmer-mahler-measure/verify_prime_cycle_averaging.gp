@@ -294,3 +294,40 @@ reciprocal_trace(poly) = {
   );
   print(checks," compressed prime grids and ",samples," first-prime CRT checks passed.")
 }
+
+\\ Move all exponents independently and verify the support-divisor guard.
+{
+  my(grids=0, padding=0, collisions=0);
+  forprime(p=11,43,
+    my(z=Mod(x,polcyclo(p)));
+    for(s=1,6,
+      my(L=sqrtnint(p-1,s), exps=vector(s,j,j*p^(j+3)+j^2+j));
+      if(#Set(concat([0],exps%p))<s+1,next);
+      my(b=0, compressed, wide=sum(j=1,s,(-1)^j*j*z^(exps[j]%p))+1);
+      for(t=1,p-1,
+        my(a=vector(s,j,centerlift(Mod(t*exps[j],p))));
+        if(vecmax(abs(a))*L<=p, b=t; compressed=a; break)
+      );
+      check(b!=0,"no simultaneous modular compression");
+      my(short=sum(j=1,s,(-1)^j*j*z^compressed[j])+1);
+      check(wide!=0 && subst(lift(wide),x,z^b)==short,"primitive samples differ under compression");
+      check(norm(wide)==norm(short),"multivariate compression changed the primitive norm");
+      grids++
+    );
+    for(u=2,28,
+      forstep(v=3,9,2,
+        my(h=x^2-3*x+1, cyc=(x^u-1)^2*polcyclo(v), f=cyc*h);
+        my(supp=select(j->polcoef(f,j)!=0,[0..poldegree(f)]));
+        if(u%p==0 || v%p==0,
+          check(#Set(supp%p)<#supp,"p-torsion padding escaped the support guard");
+          collisions++; next
+        );
+        check(abs(polresultant(f,polcyclo(p)))==p^2*abs(norm(subst(h,x,z))),"wrong norm after stripping repeated padding");
+        check(subst(deriv(deriv(f)),x,1)/(2*subst(h,x,1))==u^2*subst(polcyclo(v),x,1),"wrong derivative guard");
+        padding++
+      )
+    )
+  );
+  check(grids>30 && collisions>0,"insufficient guard or compression coverage");
+  print(grids," moving-support grids, ",padding," repeated-padding norms and ",collisions," support collisions passed.")
+}
