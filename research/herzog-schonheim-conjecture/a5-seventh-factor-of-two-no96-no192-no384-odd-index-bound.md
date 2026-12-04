@@ -24,3 +24,27 @@ Apply the [forced-placement proof](a5-seventh-factor-of-two-no96-no192-no384-par
 The [degree-six reduction and ray proof](a5-seventh-factor-of-two-no96-no192-no384-even-closure.md) also apply. The normal-section alternatives have exterior mass shortfall $`875/160512>\epsilon`$. In the remaining finite quotients, a ray member $`96\cdot5^j\le N`$ would force a projected half with pure-five factors, still impossible by the bound just used. The exclusions F27, F36, F72 and F54 are needed only through $`N`$; their mask arguments use parity only for these candidates and small exterior placements, including 72. In the projected-index-nine case for 27 with $`h_9=3`$, the separate F27 upper bound in the chosen third is unchanged: it counts all visitors to $`X`$ by the number of projected factors of three and does not assume their exterior projected indices even. The full-edge and saturated-9 F27 counts likewise use only the projected charts in $`X`$.
 
 In the reciprocal budget, replacing a collection of disjoint infinite ray exclusions by the corresponding exclusions through $`N`$ increases the upper bound by at most **one** $`\epsilon`$ in total, since the discarded omitted indices are distinct and exceed $`N`$. The gaps forcing 54, 72, 81 and 108 after the first two ray exclusions all exceed $`1/6500`$. The final excess is at most $`-151/120384+\epsilon<0`$. This contradicts the assumed absence of all odd exterior factors among indices at most $`N`$.
+
+## Sharpen the cutoff to 11,000
+
+Only odd **normalized exterior index** contributes new mass beyond the even envelope. Suppose a true projected factor $`t`$ is odd but the normalized exterior index $`r=t\ell`$ is even. The 2-valuation of $`r`$ comes entirely from $`\ell\in M`$, so a wholly exterior row has $`r/2\in D_2`$, $`d=48r\in96D_2`$ as before. For a bridge, removing its mandatory factor of three from $`t`$ similarly gives $`r/6\in D_2`$, $`d=24r\in144D_2`$. A genuinely new wholly exterior row has $`d=48s`$ with $`s`$ odd and 3,5-smooth, and one that bridges has $`d=72s`$ with $`s`$ of the same kind. The positive $`48`$-times-five ray is already absent.
+
+Assume small-index evenness only through $`N=11000`$. Let $`\eta`$ be the sum of the new mass bounds $`1/(48s)`$ and $`1/(144s)`$ over their respective possibilities with $`d>N`$. Let $`\eta_5`$ be the same sum restricted to $`5\mid s`$. Exact bounds are $`\eta<1/1800`$, $`\eta_5<1/2800`$, using the same rational adder as above:
+~~~js
+for (const requireFive of [false,true]) {
+  n=0n; d=1n;
+  for(let v=0;v<=30;v++) for(let w=0;w<=25;w++){
+    if(requireFive && w===0) continue;
+    const s=3n**BigInt(v)*5n**BigInt(w);
+    if(48n*s>11000n && !(v===0 && w>0)) add(1n,48n*s);
+    if(72n*s>11000n) add(1n,144n*s);
+  }
+  // Union bound on both valuation tails.
+  add(5n,96n*3n**31n); add(5n,96n*5n**26n);
+  if(n*(requireFive?2800n:1800n)>=d) throw Error("tail bound fails");
+}
+~~~
+
+If 144 or 288 misses the exterior, the slack is at most $`23/481536+\eta<1/960`$, forcing the full exterior contribution of 480 and of the other normalized-index-six row. If 480 gives a pure-five half, all visitors have five in their global index. Every newly charged row of odd normalized exterior index has odd true quotient index and hence crosses the index-two projected half with exactly half its exterior mass. The normalized coverage bound is therefore $`(4/3)W_5(D_2)+48\eta_5<1`$. No such half is possible. In the degree-ten $`S_5,A_6`$ alternatives the universal index-six row gives the same contradiction as before. In the $`A_5`$ alternative use the stronger [compressed exterior budget](a5-seventh-factor-of-two-no96-no192-no384-even-closure.md#finite-odd-radical-reduction-from-the-index-six-exterior-action): the $`3D_5`$ envelope has shortfall $`875/160512>\eta`$, without needing 2304. This low extra mass also removes the nonsolvable-section alternatives after the degree-six reduction.
+
+This forces the same bridge and yields the same two finite quotient orders. The half estimate with $`48\eta_5`$ excludes all $`96\cdot5^j`$ through $`N`$. The remaining ray-mask arguments transfer as above. Each positive five ray has mass at most $`5/(4N)`$ beyond $`N`$; the five debits at 96, 27, 36, 72 and 54 therefore lose at most $`25/(4N)`$ in total. This is less than the final shortfall $`151/120384`$, and preserves the intermediate inequalities forcing 54, 72, 81 and 108. Thus there is an odd true exterior quotient factor at a global index at most **11,000**.
