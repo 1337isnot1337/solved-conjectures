@@ -13671,6 +13671,10 @@ run_cmd do
     `ChenKhareSahi.Jack.Source.completion_family,
     `ChenKhareSahi.Jack.Source.exclude_target,
     `ChenKhareSahi.Jack.Source.conjecture4_unit_parameter_counterexample,
+    `BressoudGoulden.main,
+    `BressoudGoulden.family_not_unimodal,
+    `BressoudGoulden.family_coeff_diff,
+    `BressoudGoulden.family_coeff_symm,
     `FtzGamma.main,
     `FtzGamma.group_gammaNonneg,
     `FtzGamma.Cone.gammaNonneg]

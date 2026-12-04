@@ -3894,6 +3894,11 @@ modules=(
   Conjectures.CiobaSavvasShutoutRiskRegion
   Conjectures.CiobaSavvasShutoutStrategy
   Conjectures.CiobaSavvasShutout
+  Conjectures.BressoudGoulden.Statement
+  Conjectures.BressoudGoulden.Lemmas
+  Conjectures.BressoudGoulden.Counterexample
+  Conjectures.BressoudGoulden.Family
+  Conjectures.BressoudGoulden
   Conjectures.FuTangHanZengGamma.Statement
   Conjectures.FuTangHanZengGamma.Cone
   Conjectures.FuTangHanZengGamma.Ballot

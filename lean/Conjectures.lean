@@ -2114,6 +2114,11 @@ import Conjectures.CiobaSavvasShutoutRiskRegion
 import Conjectures.CiobaSavvasShutoutStrategy
 import Conjectures.CiobaSavvasShutout
 import Conjectures.ErdosPinnedDistanceTheorem
+import Conjectures.BressoudGoulden.Statement
+import Conjectures.BressoudGoulden.Lemmas
+import Conjectures.BressoudGoulden.Counterexample
+import Conjectures.BressoudGoulden.Family
+import Conjectures.BressoudGoulden
 import Conjectures.FuTangHanZengGamma.Statement
 import Conjectures.FuTangHanZengGamma.Cone
 import Conjectures.FuTangHanZengGamma.Ballot

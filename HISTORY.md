@@ -1,5 +1,9 @@
 # History
 
+## 3 December 2026 — Bressoud–Goulden’s unimodality conjecture
+
+[@Krabs-dev](https://github.com/Krabs-dev) disproves the 1985 conjecture of Bressoud and Goulden that the generating polynomials of the tournamented inversion number and major index are unimodal for every tournament. For a five-vertex tournament and $`a=(1,1,1,1,4)`$ the inversion polynomial over the 1680 words has coefficients 234, 232, 234 in degrees 10, 11, 12, and the same tournament with $`a=(1,1,1,1,m)`$ fails for every $`m\ge4`$. The Lean development proves the negation of the formal conjecture and passed the scoped strict build, axiom audit and kernel replay. The research note on the research branch, which shows that reciprocity of the major index fails, is credited; unimodality for the major index alone remains open. Closes issue #350. [Proof](results/bressoud-goulden-unimodality/PROOF.md) · [Lean scope](results/bressoud-goulden-unimodality/README.md#lean-verification) · [Paper](https://doi.org/10.5281/zenodo.24799614).
+
 ## 3 December 2026 — Fu–Tang–Han–Zeng’s gamma-positivity conjecture for 123-avoiding derangements
 
 [@Krabs-dev](https://github.com/Krabs-dev) proves Conjecture 5.11 of Fu, Tang, Han and Zeng in full. The excedance polynomial of 123-avoiding derangements is $`\gamma`$-nonnegative for every $`n`$, and its central $`\gamma`$-coefficient is at least $`C_m^2`$ when $`n=2m`$, which gives the sign of $`G_{2m}(-1)`$. The Lean development proves the conjecture in its equivalent form and passed the scoped strict build, axiom audit and kernel replay. The earlier support and Catalan-coefficient note on the research branch is credited; Qixuan Fu's reported proof of the sign part has no known written account. Closes issue #367. [Proof](results/fu-tang-han-zeng-gamma/PROOF.md) · [Lean scope](results/fu-tang-han-zeng-gamma/README.md#lean-verification) · [Paper](https://doi.org/10.5281/zenodo.24798526).
