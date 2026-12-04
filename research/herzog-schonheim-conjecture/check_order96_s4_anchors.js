@@ -1,12 +1,18 @@
 
 function twoGroups(n){
- const C=(bases)=>Array.from({length:n},(_,a)=>Array.from({length:n},(_,b)=>{
-  let c=0,k=1;for(const m of bases){c+=k*((a%m+b%m)%m);a=Math.floor(a/m);b=Math.floor(b/m);k*=m;}return c;
+ const C=(bases)=>Array.from({length:n},(_,a0)=>Array.from({length:n},(_,b0)=>{
+  let a=a0,b=b0,c=0,k=1;for(const m of bases){c+=k*((a%m+b%m)%m);a=Math.floor(a/m);b=Math.floor(b/m);k*=m;}return c;
  }));
  const d=(q)=>Array.from({length:8},(_,a)=>Array.from({length:8},(_,b)=>{
   const j=a>>2,k=b>>2;return (j^k)*4+((a%4+(j?-1:1)*(b%4)+2*q*j*k+8)%4);
  }));
- return (n===4?[C([4]),C([2,2])]:[C([8]),C([4,2]),C([2,2,2]),d(0),d(1)]).map(M=>catalog(M).cs);
+ return (n===4?[C([4]),C([2,2])]:[C([8]),C([4,2]),C([2,2,2]),d(0),d(1)]).map(M=>{
+   for(let i=0;i<n;i++){
+     if(M[0][i]!==i||M[i][0]!==i||new Set(M[i]).size!==n||!M[i].includes(0))throw Error("invalid group identity or inverse");
+     for(let j=0;j<n;j++)for(let k=0;k<n;k++)if(M[M[i][j]][k]!==M[i][M[j][k]])throw Error("nonassociative multiplication");
+   }
+   return catalog(M).cs;
+ });
 }
 // Mandatory indices for the remaining S4 action, Erdős #274. Node.js, no dependencies.
 
