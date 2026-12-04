@@ -49,7 +49,7 @@ const d8=gp.map((p,i)=>Math.floor(p[0]/2)===Math.floor(p[1]/2)?i:-1).filter(i=>i
 const v4=gp.map((p,i)=>p.every((x,j)=>p[x]===j)&&p.every((x,j)=>x!==j)?i:-1).filter(i=>i>=0);v4.unshift(0);
 const ids=[gp.map((_,i)=>i),ev,d8,v4], B=ids.map(mapG);
 const anchors=ids.map(L=>L.reduce((m,i,j)=>m|(gp[i][0]===0?1n<<BigInt(j):0n),0n));
-function check(M,A,omit,N=450,cap=2e6,forceH=0) {
+function check(M,A,omit,N=450,cap=2e6,forceH=0,must=[]) {
  const {n,cs,bs}=catalog(M);
  const pp=n===24?4:8, types=twoGroups(pp);
  const rows=[];
@@ -142,16 +142,16 @@ function check(M,A,omit,N=450,cap=2e6,forceH=0) {
  }
  const orig=bs.map((z,i)=>z&A?i:-1).filter(i=>i>=0), maps=orig.flatMap(i=>orig.map(j=>bs.map((_,k)=>bs[M[M[i][k]][j]])));
  const mapMask=(o,m)=>o.at.reduce((s,i)=>s|m[i],0n);
- let nodes=0;
+ let nodes=0; const forced=d=>[6,8,16,...must].includes(d);
  function dfs(rr,s,path,sym) {
   if(++nodes>cap)throw Error(JSON.stringify({capped:true,nodes,path}));
   const left=[];
-  for(const r of rr)if(r.opts.length)left.push(r);else{if(r.d===6||r.d===8||r.d===16)return;s-=r.w;}
+  for(const r of rr)if(r.opts.length)left.push(r);else{if(forced(r.d))return;s-=r.w;}
   if(s<0n)return;
   if(!left.length)throw Error(JSON.stringify({open:true,path}));
-  const score=r=>(r.opts.length+1)*r.d*(r.w>s||r.d===6||r.d===8||r.d===16?1:1e6);
+  const score=r=>(r.opts.length+1)*r.d*(r.w>s||forced(r.d)?1:1e6);
   const r=left.reduce((a,b)=>score(a)<=score(b)?a:b),rest=left.filter(x=>x!==r);
-  if(r.w<=s&&r.d!==6&&r.d!==8&&r.d!==16)dfs(rest,s-r.w,path,sym);
+  if(r.w<=s&&!forced(r.d))dfs(rest,s-r.w,path,sym);
   for(const o of r.opts)if(sym.every(m=>mapMask(o,m)>=o.mask)){
    for(const z of o.at)lanes[z].push(o);
    dfs(rest.map(r=>({...r,opts:r.opts.filter(o=>o.at.every(p=>localP([...lanes[p],o])))})),s,[...path,[r.d,o.t,o.l,o.at]],sym.filter(m=>mapMask(o,m)===o.mask));
@@ -174,3 +174,14 @@ for(const E of opts(6,A))for(const F of opts(8,A|E)){
 if(n!==72)throw Error("unexpected anchor catalog size");
 console.log("anchor placements",n);
 for(const h of [8,4])for(const d of (h===8?[12,18,24,36]:[12,18,24]))console.log(h,d,check(B[0],A,d,450,10000,h));
+
+for(const E of opts(6,A))for(const F of opts(8,A|E)){
+ const all=opts(8,A|E|F);
+ for(const G of all)for(const J of all)for(const C of all){
+   if(!(C&G&J))throw Error("a final index-8 projection avoids the common 16/32 fiber");
+ }
+}
+for(const [h,d] of [[8,32],[4,32],[8,48],[4,36]]) {
+  const must=h===8?[12,18,24,36]:[12,18,24];
+  console.log(h,d,check(B[0],A,d,950,55000,h,must));
+}
