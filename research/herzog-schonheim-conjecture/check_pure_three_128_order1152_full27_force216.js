@@ -192,3 +192,5 @@ function no36(normal,shape,N,omit=0,a=0,cap=220000,force=[],f185=false,omit2=0,k
 
 
 console.log("omit 216",no36(false,1,1390,48,0,35000,[36,54,72,81,96,108,144,162,192],true,216,0));
+
+for(const o of [162,192])console.log("two eighths: omit",o,no36(false,2,1390,48,0,35000,[36,54,72,81,96,108],true,o,0));
