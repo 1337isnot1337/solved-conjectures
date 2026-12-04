@@ -211,3 +211,47 @@ reciprocal_trace(poly) = {
   );
   print(cases," fixed-seed products passed at prime and squarefree periods.")
 }
+
+\\ Norms at varying periods, confluent determinant, and folded Fourier weights.
+{
+  my(inputs=[coxeter(8),x^4-4*x^2+1,x^3-x-1], drops=0, cycles=0);
+  for(i=1,#inputs,
+    my(poly=inputs[i], companion=matcompanion(poly), root_degree=poldegree(poly));
+    check(polisirreducible(poly),"power test requires an irreducible input");
+    for(n=1,15,
+      my(powered=charpoly(companion^n), ff=factor(powered));
+      check(matsize(ff)[1]==1,"powered roots split into different rational orbits");
+      my(r=poldegree(ff[1,1]), multiplicity=ff[1,2]);
+      my(cyclic_norm=abs(polresultant(poly,x^n-1)));
+      check(root_degree==r*multiplicity && cyclic_norm==abs(subst(ff[1,1],x,1))^multiplicity,
+            "powered degree multiplicity in full cyclic norm");
+      check(cyclic_norm==abs(matdet(companion^n-matid(root_degree))),"torus fixed-point count");
+      drops+=(multiplicity>1); cycles++
+    )
+  );
+  check(drops>0,"no degrees fell under powering");
+  my(roots=[-3,1/2,3/2,2+I], r=#roots, base=prod(i=1,r,prod(j=i+1,r,roots[j]-roots[i])));
+  for(k=1,5,
+    my(size=r+k);
+    my(vand=matrix(size,size,i,j,if(j<=r, roots[j]^(i-1),binomial(i-1,j-r-1))));
+    check(matdet(vand)==base*prod(i=1,r,(1-roots[i])^k),"coincident nodes missing factorial")
+  );
+  my(zs=[-2,1/2,(1+I)/2,1-I,3/5+4*I/5,-I], rho=7/9, pairs=0);
+  for(i=1,#zs,for(j=1,#zs,
+    my(z=zs[i], y=zs[j], az=max(1,z*conj(z)), ay=max(1,y*conj(y)));
+    my(v=(z/az)*conj(y/ay), diff=(z-y)*conj(z-y)/(az*ay), chord=(1-v)*conj(1-v));
+    check(chord>=diff,"folding failed on an ordered conjugate pair");
+    check((1-rho*v)*conj(1-rho*v)>=rho^2*chord,"radial smoothing lost a chord");
+    pairs++
+  ));
+  my(indices=[5,6,7,9,10,11], cutoff=180, entries=0);
+  for(i=1,#indices,for(j=1,#indices,
+    my(p=indices[i],q=indices[j],l=lcm(p,q),tp=p/(1+p),tq=q/(1+q));
+    my(actual=sum(k=1,cutoff,if(k%p==0 && k%q==0,tp^(k/p)*tq^(k/q)/k,0)));
+    my(step=tp^(l/p)*tq^(l/q));
+    check(actual==sum(a=1,cutoff\l,step^a/a)/l,"Gram common multiple coefficient");
+    entries++
+  ));
+  print(cycles," power norms (",drops," degree drops), 5 confluent determinants, ",
+        pairs," folded pairs and ",entries," exact Gram entries passed.")
+}

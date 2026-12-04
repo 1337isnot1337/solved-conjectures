@@ -12,6 +12,8 @@ Here $`\Psi_n`$ is the minimal polynomial of $`\zeta_n+\zeta_n^{-1}`$. Every pri
 
 ## Two different prime ranges
 
+For a hypothetical sequence of measures tending to one, the full periodic-point count at these lengths has vanishing logarithmic growth per site. A fixed positive rate on a positive fraction of much shorter prime periods would suffice for a uniform gap. [Individual period cutoff and collective certificate](how-short-a-cycle-must-be-to-exceed-the-mahler-rate.md).
+
 Choose large absolute constants $`A`$ and $`B`$, in that order, and put
 ```math
          Y=A\sqrt{dD},\qquad Z=Bd(D^2+1/m)/Y .
