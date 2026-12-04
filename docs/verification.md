@@ -4,6 +4,19 @@ New to the repository? Complete the [setup and local smoke tests](setup.md) firs
 Run the result-specific commands below from the repository root; their additional
 dependencies and proof scope are separate from the site checks.
 
+## Jin–Nebel’s unimodality conjecture
+
+The scoped Lean gate rebuilds the thirty-eight modules under `Conjectures.JinNebel` with warnings as errors, audits every owned declaration for the three standard axioms, and replays the closure in the stock kernel, one module per process. It does not certify the repository-wide gate. Two modules evaluate large certificates in the kernel (about 15 GB and 20 GB of memory at peak), so run nothing else heavy alongside it. [Written proof](../results/jin-nebel-unimodality/PROOF.md) · [Lean scope](../results/jin-nebel-unimodality/README.md#lean-verification) · [Receipt](../results/jin-nebel-unimodality/verification/receipt.json)
+
+```sh
+python3 scripts/verify_lean_target.py \
+  --root Conjectures.JinNebel \
+  --require JinNebel.Conjecture \
+  --require JinNebel.main \
+  --per-module-replay \
+  --out "$(mktemp -d)"
+```
+
 ## Bressoud–Goulden’s unimodality conjecture
 
 The scoped Lean gate rebuilds the four modules under `Conjectures.BressoudGoulden` with warnings as errors, audits every owned declaration for the three standard axioms, and replays the closure in the stock kernel. It does not certify the repository-wide gate. [Written proof](../results/bressoud-goulden-unimodality/PROOF.md) · [Lean scope](../results/bressoud-goulden-unimodality/README.md#lean-verification) · [Receipt](../results/bressoud-goulden-unimodality/verification/receipt.json)
@@ -17,6 +30,7 @@ python3 scripts/verify_lean_target.py \
   --require BressoudGoulden.family_coeff_diff \
   --require BressoudGoulden.family_coeff_symm \
   --out /tmp/bressoud-goulden-unimodality-check
+```
 
 ## Fu–Tang–Han–Zeng’s gamma-positivity conjecture for 123-avoiding derangements
 

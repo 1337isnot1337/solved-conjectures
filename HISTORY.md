@@ -1,5 +1,9 @@
 # History
 
+## 4 December 2026 — Jin–Nebel’s unimodality conjecture
+
+[@Krabs-dev](https://github.com/Krabs-dev) proves the 2015 conjecture of Jin and Nebel in full: for $`m\ge n\ge1`$, $`(1+q^n){m \brack n-1}_q`$ is unimodal for odd $`n`$, and $`(1+q^n)[j]_q{m \brack n-1}_q`$ is unimodal for even $`n`$ and every even $`j\ge2`$. The Lean development proves the conjecture and passed the scoped strict build, axiom audit and kernel replay; its finite computations are checked by the kernel. The odd-case reformulation in the research note on the research branch, which proves none of the inequalities it reduces to, is credited. Closes issue #82. [Proof](results/jin-nebel-unimodality/PROOF.md) · [Lean scope](results/jin-nebel-unimodality/README.md#lean-verification) · [Paper](https://doi.org/10.5281/zenodo.24805344).
+
 ## 3 December 2026 — The Németh–Seberry–Shu middle-density refinement in Lean
 
 Ricardo Pinho completed the Lean proof of the per-row refinement by Cinna Davis and GPT-6.2 Astra. The formalization constructs the numbered-core injection, derives the uniform permanent estimate and proves linear per-row counts for all sufficiently large prime orders. [Theorem and verification](results/nemeth-seberry-shu/FORMALIZATION.md#middle-density-per-row-theorem).
