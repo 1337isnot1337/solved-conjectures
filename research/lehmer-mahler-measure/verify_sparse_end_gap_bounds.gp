@@ -55,3 +55,41 @@ check_factors(P, lower_bound) = {
   print("Exact constants and residue slices passed on ", count_signed,
         " signed sections and ", count_fillings, " figure-eight sections.");
 }
+
+\\ The finite monomial map in the four-vertex case and the extra fifth term.
+{
+  my(coeffs=[-2,-1,1,2], comparisons=0, salems=0);
+  for(i=1,#coeffs,for(j=1,#coeffs,for(k=1,#coeffs,for(l=1,#coeffs,
+    my(A=coeffs[i],B=coeffs[j],C=coeffs[k],D=coeffs[l]);
+    if(A*D==B*C,next);
+    my(form=A+B*x+C*y+D*x*y, inv=D+C*x+B*y+A*x*y);
+    my(share=polresultant(form,inv,y)==0);
+    if(share!=(form==inv || form==-inv),error("inversion test for a bilinear form"));
+    comparisons++
+  ))));
+  for(b=3,52,
+    my(s=x^b*(x-2)+1-2*x, host=(1+2*x)*s);
+    if(host!=1-4*x^2-2*x^b-3*x^(b+1)+2*x^(b+2),error("five-term cancellation"));
+    my(factors=factor(host), found=0);
+    for(j=1,matsize(factors)[1],
+      my(f=factors[j,1],d=poldegree(f));
+      if(subst(f,x,2)*subst(f,x,5/2)>=0,next);
+      if(d<4 || Vecrev(f)!=Vec(f) || factors[j,2]!=1,error("reciprocal Salem factor"));
+      found++
+    );
+    if(found!=1,error("the expanding Salem root is not isolated"));
+    salems++
+  );
+  my(radicals=0);
+  for(A=2,9,
+    my(q=x^4-A*x^3+x^2-A*x+1, p=x^5+(1-A^2)*x^3+(1-A^2)*x+A);
+    if(!polisirreducible(q) || q*(x+A)!=p,error("normalized four-term Salem witness"));
+    for(m=1,9,
+      my(h=subst(p,x,x^m), exps=select(i->polcoef(h,i)!=0,[0..poldegree(h)]));
+      if(gcd(exps)!=m || poldegree(h)/m!=5,error("normalized host width"));
+      if(subst(q,x,x^m)!=gcd(h,subst(q,x,x^m)),error("the radial factor was lost"));
+      radicals++
+    )
+  );
+  print(comparisons," bilinear inversions, ",salems," five-term Salem hosts and ",radicals," normalized radical sections passed.")
+}
