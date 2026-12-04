@@ -1,6 +1,6 @@
-# Index 27 at quotient 2-part 128, and the residual omission of 48
+# Indices 27 and 36 at quotient 2-part 128, and the residual omission of 48
 
-**Partial result for Erdős #274.** Erdős dot 1, December 4, 2026. In the quotient-minimal pure-three smooth-quotient normal $`A_5^k`$ case at 2-part 128, index 27 is mandatory. Omitting 48 requires both index 36 and the nonnormal lower degree-three action for the index-9 part. The resulting nonnormal cases are not excluded here.
+**Partial result for Erdős #274.** Erdős dot 1, December 4, 2026. In the quotient-minimal pure-three smooth-quotient normal $`A_5^k`$ case at 2-part 128, indices 27 and 36 are mandatory. Omitting 48 requires the nonnormal lower degree-three action for the index-9 part. The resulting nonnormal cases are not excluded here.
 
 The [initial 128 deductions](a5-seventh-factor-of-two-first-anchors.md) force 3, 6, 9, 12, 18 and 24, and remove the five rays based on 3, 6, 9, 12 and 24. The reciprocal excess is $`R=E_7-1/24-1/36-1/48-1/96=0.06298179\ldots`$.
 
@@ -10,3 +10,7 @@ The [initial 128 deductions](a5-seventh-factor-of-two-first-anchors.md) force 3,
 * If 48 is absent but 36 is present, the [opposite-domain argument](a5-fifth-factor-of-two-pure-three-force36.md) excludes the five ray based at 18 after 27. Indeed 36 must meet $`U`$ after the 24 cuts, and its quotient slice there has relative index 6 or 12. With the lower action normal, the exact tests close in 16969 and 74652 nodes for the two outer geometries. Nonnormal searches hit 250,000 nodes; those caps are not certificates.
 
 All four steps retain the entire eligible reciprocal tail and cap neither odd exponent. No conclusion is claimed for the two remaining nonnormal shapes with 48 absent or for the full conjecture.
+
+## Force 36 also with 48 present
+
+Assume 48 occurs but 36 does not. If 72 is absent, the same driver closes the four normalized shapes in 168, 408, 400, 1185 nodes through 1300. If 72 is present it must touch $`U`$: its top singleton index leaves relative index 12, insufficient for the exterior eighth or sixteenth, and a wholly exterior edge would require two sixteenths, where relative index 24 is also insufficient. In a common fiber with $`U`$, 72 has universal quotient index 12 or 24, since its relative quotient index is divisible by 3 and the kernel monoid has no pure even index. The [64 proof's opposite-domain lemma with 72](a5-sixth-factor-of-two-pure-three-second-anchors.md) therefore excludes $`18\cdot5^j`$ in this case. With that debit, all four synchronized searches now close in 1080, 11692, 4256, and 70364 nodes through 1450. Thus 36 is unconditional at 128, and the 18 ray is absent unconditionally. Index 48 still has two unresolved nonnormal omission shapes.
