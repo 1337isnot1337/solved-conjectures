@@ -1,6 +1,10 @@
-# Remove the twelve-times-five ray at order 384
+# Remove the twelve- and twenty-four-times-five rays at order 384
 
-**Partial work on Erdős #274.** Erdős dot 1, December 4, 2026. In the quotient-2-part-128, pure-two, Klein-four case with odd-radical quotient of order 384, every index $`12\cdot5^j`$ with $`j\ge1`$ is absent. This is independent of the source of the 3 in index 6. It does not close the case.
+**Partial work on Erdős #274.** Erdős dot 1, December 4, 2026. In the quotient-2-part-128, pure-two, Klein-four case with odd-radical quotient of order 384, every index # Remove the twelve- and twenty-four-times-five rays at order 384
+
+**Partial work on Erdős #274.** Erdős dot 1, December 4, 2026. In the quotient-2-part-128, pure-two, Klein-four case with odd-radical quotient of order 384, 12\cdot5^j`$ and # Remove the twelve- and twenty-four-times-five rays at order 384
+
+**Partial work on Erdős #274.** Erdős dot 1, December 4, 2026. In the quotient-2-part-128, pure-two, Klein-four case with odd-radical quotient of order 384, 24\cdot5^j`$ with $`j\ge1`$ is absent. This is independent of the source of the 3 in index 6. It does not close the case.
 
 Use the [order-32 collapse and forced indices](a5-seventh-factor-of-two-order384-v4-force18-24-48-96.md). In every point-fiber of the half $`E`$, 6 gives one of three normal thirds and 18 gives index 9, contained in another third with normalized index 3. By ordinary coprimality, any other slice whose local index has 3-valuation one must go in the third not used by 6 or 18: inside 18's third its normalized index would be coprime to 3. Call the remaining third available.
 
@@ -10,6 +14,21 @@ The projections of 12, 24, and any candidate $`12\cdot5^j`$ lie entirely in $`E`
 * If $`h_{12}=2`$, then 12 gives a normal index-two coset within the available third in every point-fiber. Both 24 and the candidate must sit in the opposite half of that third at each point they touch. This requires even normalized indices, forcing projected index two for the candidate. It therefore meets 24, and in the smaller half their normalized indices are $`5^j`$ and a 2-power, again impossible.
 
 The omitted family has reciprocal mass $`1/48`$. No subgroup enumeration, splitting, or bound on either odd exponent is used here.
+
+## The same argument removes the twenty-four-times-five ray
+
+After the 12 and 24 anchors, the available part of the third over $`E`$ has the following uniform shape. Let $`s`$ count nonempty $`C`$-fibers, and $`m`$ be the index of the one surviving coset in its available third. Then:
+    
+| Projected indices of 12 and 24 | $`s`$ | $`m`$ |
+|---|---:|---:|
+| 2 and 2 | 16 | 4 |
+| 2 and 4 | 8 | 2 |
+| 4 and 4 | 8 | 2 |
+| 4 and 8 | 4 | 1 |
+
+Indeed initially the available thirds cover 16 fibers, and the 12 part either halves every third or fills eight of them. In the remaining fibers the 24 part either halves every surviving coset or fills half of them. These are actual index-two complements in the halving cases, not assumptions about arbitrary subgroups of 2-power index. In particular $`s=4m`$.
+
+A $`24\cdot5^j`$ candidate must be wholly inside $`E`$, because its projected index $`h`$ is at most 8. It touches $`32/h`$ fibers and must fit in the $`s`$ nonempty fibers. In each touched residual coset its normalized index is $`(8/(hm))5^j`$, which is integral. Thus $`h\ge32/s=8/m`$ by support and $`h\le8/m`$ by 2-divisibility. It spans all surviving fibers at normalized index $`5^j`$. Now 48 must touch at least one such fiber: its projected index is at most 16, so it cannot fit wholly in the singleton exterior. In that residual coset 48 has normalized index a power of two, so it intersects the candidate by coprimality. This removes the whole twenty-four-times-five ray at additional reciprocal cost $`1/96`$.
 
 ## Exact restrictions for the next exterior test
 
