@@ -15,6 +15,8 @@ rather than nonvanishing of one contraction, is the target.
 [Rivin](https://impurethoughts.substack.com/p/tensor-networks-meet-self-maintaining),
 [Kourtis et al.](https://arxiv.org/abs/1805.00475v2).
 
+There is also a finite modular coloring formulation with two signed convolution constraints. On sufficiently large prime cycles either reflection section has a count whose maximal growth rate over the color modulus is half the logarithmic measure of the isolated reciprocal factor. For each fixed modulus the prime-cycle sections eventually contain only the zero coloring. [Exact reflection counts](reflection-sections-of-cyclic-signed-coloring-tensors.md).
+
 ## Exact encoding
 
 Let $`P`$ be monic of degree $`D`$, let $`C`$ be its companion matrix,
