@@ -91,7 +91,7 @@ function no36(normal,shape,N,omit=0,a=0,cap=220000,force=[],f185=false,omit2=0,k
      options.push(...opts.filter(O=>!(m.length===2&&m.every(p=>p<2))||(O[0].t===O[1].t&&(normal||(O[0].at.length===2?keyfor(O[0])===keyfor(O[1]):keyfor(O[0])===keyfor(O[1])||(O[0].at[0]%4<2)!==(O[1].at[0]%4<2))))));
     }
    }
-   rows.push({d,options:(d===54?options.filter(o=>o.every(z=>z.l===1)):options).filter(o=>!kind||d!==18).concat(!kind||d!==18?[]:options.filter(o=>kind===1?o.length===1:kind===2?o.length===2&&o[0].at.length===2:o.length===2&&o[0].at.length===1))});
+   rows.push({d,options:options.filter(o=>!kind||d!==18).concat(!kind||d!==18?[]:options.filter(o=>kind===1?o.length===1:kind===2?o.length===2&&o[0].at.length===2:o.length===2&&o[0].at.length===1))});
  }
  const unit=[6,24,48,96,36,108,144,384,768,72,192,836*128,42,27,512,omit||1,omit2||1,72,a?14*3**(a-2):1,...rows.map(o=>o.d)].map(BigInt).reduce(lcm,1n);
  // E5 minus the allowed case's family omissions and the 3-part-27 tail.
