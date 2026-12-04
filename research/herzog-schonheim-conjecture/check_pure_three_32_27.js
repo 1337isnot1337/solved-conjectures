@@ -2,9 +2,9 @@
 const gcd=(a,b)=>b?gcd(b,a%b):a;
 const lcm=(a,b)=>a/gcd(a,b)*b;
 const v=(n,p)=>n%p?0:1+v(n/p,p);
-function check(normal,shape,N) {
- const rows=[],forced=new Set([18,27,36,54,72]);
- const omitted=[3,6,9,12,18,24,48];
+function check(normal,shape,N,omit27) {
+ const rows=[],forced=new Set(omit27?[18,36,45,54]:[18,27,36,54,72]);
+ const omitted=omit27?[3,6,12,24,48]:[3,6,9,12,18,24,48];
  const anchors=[3,6,9,12,24,48];
  const fact=(r,cap2,cap3,need=1)=>{
    const u=v(r,2),j=v(r,3),w=v(r,5), out=[];
@@ -28,7 +28,7 @@ function check(normal,shape,N) {
  function canonical(z,sm){const k=keyfor(z);return sm.every(m=>z.at.reduce((s,p)=>s|(1<<m[p%cardinal]),0)>=k);}
 
  for(let d=4;d<=N;d++){
-   if(anchors.includes(d)||d%3)continue;
+   if(anchors.includes(d)||omit27&&d===27||d%3)continue;
    const [u,j,w]=fac(d/3);
    if(2**u*3**j*5**w!==d/3||j>u+w+2||u>5+2*(j+w))continue;
    if(w>0&&omitted.includes(d/5**w))continue;
@@ -47,10 +47,10 @@ function check(normal,shape,N) {
    }
    rows.push({d,options});
  }
- const unit=[6,24,48,96,36,72,192,836*32,42,128,...rows.map(o=>o.d)].map(BigInt).reduce(lcm,1n);
- // E5 minus the six remaining five-families and the 3-part-27 tail.
+ const unit=[6,24,48,96,36,72,192,836*32,42,27,128,...rows.map(o=>o.d)].map(BigInt).reduce(lcm,1n);
+ // E5 minus the allowed case's family omissions and the 3-part-27 tail.
  let slack=unit/6n-5n*(unit/128n)+725n*(unit/(32n*836n));
- for(const d of [24,48,96,36,72,192,42])slack-=unit/BigInt(d);
+ for(const d of [24,48,96,192,42,...(omit27?[27]:[36,72])])slack-=unit/BigInt(d);
  for(const r of rows)r.w=unit/BigInt(r.d);
  const lanes=Array.from({length:2*cardinal+(shape===2?2:1)},()=>[]), wt=n=>unit/BigInt(n);
  const sums=lanes.map(()=>0n);
@@ -125,4 +125,4 @@ function check(normal,shape,N) {
 }
 
 
-for(const shape of [0,2])for(const normal of [true,false])console.log(shape,normal,check(normal,shape,450));
+for(const omit27 of [true,false])for(const shape of [0,2])for(const normal of [true,false])console.log(omit27,shape,normal,check(normal,shape,450,omit27));
