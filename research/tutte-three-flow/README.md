@@ -1,5 +1,7 @@
 # Tutte’s 3-flow conjecture
 
+One feasible outdegree assignment on a triangle-tree exterior forces an original three-flow if its socket matroid has any 3-connected minor on at least five elements. Four minors on five or six elements suffice. Failure forces all feasible assignments to share a socket decomposition with at most two Cartesian products on each cut. The criterion applies to dense four-vertex-connected exteriors with linearly many separated sockets and sign defects. [Four boundary matroid minors force the original flow](FOUR-BOUNDARY-MATROID-MINORS-FORCE-THE-ORIGINAL-THREE-FLOW.md).
+
 At girth eleven, a failed physical boundary response must already have a dense native vertex subset inside a quasi-4-connected torso. At girth nine the same extension holds across three-vertex adhesions that induce paths, including dense 3-connected exteriors of unbounded order. [Native density inside quasi-4-connected parts](NATIVE-DENSITY-INSIDE-QUASI-FOUR-CONNECTED-PARTS-CONTROLS-THREE-FLOW-EXTENSION.md).
 
 The physical boundary theorem holds when the native edges in each bag of a tree decomposition of adhesion at most two have maximum average degree at most four. Applying the canonical Tutte decomposition localizes a possible failure to native edges in a single 3-connected torso. The criterion gives original three-flow extensions even for four-edge-connected chains with unbounded density excess. [Sparse parts of the Tutte decomposition](SPARSE-PARTS-OF-THE-TUTTE-DECOMPOSITION-FORCE-THE-ORIGINAL-THREE-FLOW-EXTENSION.md).
