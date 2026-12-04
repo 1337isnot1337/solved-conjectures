@@ -1,5 +1,5 @@
 // Exact necessary S4 original-action relaxation for the order-192 Hall quotient.
-// Full infinite reciprocal tails; no dependencies. Proof of the sparse-fiber bounds is in the companion note.
+// Full infinite reciprocal tails; no dependencies.
 
 const perm = a=>a.length?a.flatMap((x,i)=>perm(a.filter((_,j)=>i!==j)).map(b=>[x,...b])):[[]];
 const gp=perm([0,1,2,3]), ix=new Map(gp.map((p,i)=>[p.join(),i]));
@@ -63,9 +63,9 @@ function check(M,A,omit,N=600,raw=false,must=[],cap=120000,lines=[],filter=()=>t
  const sz=hp%3===0?0:hp;
  if(!settled && sz && sz<2**sparse.hp)continue;
  if(!settled && sz && sparse.exhaust && at.some(i=>even(gp[i])))continue;
- if(sparse.exhaust&&d===64&&at.some(i=>even(gp[i])))continue;
+ if(sparse.exhaust&&[32,64].includes(d)&&d>sparse.exhaust&&at.some(i=>even(gp[i])))continue;
  if(d===sparse.exhaust && at.some(i=>!even(gp[i])))continue;
- if(d===64&&sparse.y64&&at.some(i=>!even(gp[i])))continue;
+ if(d===64&&sparse.y64&&(sparse.exhaust===64||sparse.pin64)&&at.some(i=>!even(gp[i])))continue;
  if(!settled&&sz&&sparse.onlyContained&&at.some(i=>even(gp[i]))&&at.some(i=>!even(gp[i]))&&sz<2**sparse.cross)continue;
  if(!settled&&sz&&sparse.onlyContained&&!(at.some(i=>even(gp[i]))&&at.some(i=>!even(gp[i])))&&sz<2**sparse.contained)continue;
  opts.push({mask,at,t,l:r/t});
@@ -152,8 +152,18 @@ function check(M,A,omit,N=600,raw=false,must=[],cap=120000,lines=[],filter=()=>t
  dfs(rows,slack0,[],maps);return nodes;
 }
 
-const n=check(B[0],anchors[0],32,850,false,[6,8,16],150000,[],
- (d,h)=>!h||(![8,16].includes(d)||h===4),[64],false,
- {hp:4,exhaust:0,onlyContained:true,cross:4,contained:5,y64:false});
-if(n!==14987)throw Error("Unexpected no-32/no-64 count: "+n);
-console.log({no32:true,no64:true,h8:4,h16:4,nodes:n});
+for(const y64 of [false,true]){
+ const n=check(B[0],anchors[0],32,850,false,y64?[6,8,16,64]:[6,8,16],150000,[],
+  (d,h)=>!h||(![8,16].includes(d)||h===4)&&(d!==64||h===8),y64?[]:[64],false,
+  {hp:y64?5:4,exhaust:0,onlyContained:true,cross:y64?5:4,contained:5,y64,pin64:y64});
+ if(n!==(y64?69279:14987))throw Error("Unexpected no-32 count: "+n);
+ console.log({omitted:32,h8:4,h16:4,y64,nodes:n});
+}
+for(const y64 of [false,true])for(const [h8,h16,h32] of [[8,8,8],[4,8,8],[4,4,8],[4,4,4]]){
+ const ex=h8===8?8:h16===8?16:h32===8?32:y64?64:0;
+ const n=check(B[0],anchors[0],12,750,false,[6,8,16,18,24,32,...y64?[64]:[]],50000,[],
+  (d,h)=>!h||(d!==8||h===h8)&&(d!==16||h===h16)&&(d!==32||h===h32)&&(d!==64||h===8),
+  y64?[]:[64],false,{hp:y64?6:5,exhaust:ex,onlyContained:ex===0,cross:5,contained:6,y64});
+ if(n!==17)throw Error("Unexpected no-12 count: "+n);
+ console.log({omitted:12,h8,h16,h32,y64,nodes:n});
+}
