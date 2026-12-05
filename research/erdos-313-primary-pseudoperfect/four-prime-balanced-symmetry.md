@@ -31,6 +31,14 @@ The second identity follows by evaluating B=(g−d a squared)S+(g squared−d sq
 
 The rational-shape identities alone do admit symmetric examples with no integral realization. For instance d=1, k=4/21, g=9245/441 and a=86/441 satisfy the symmetric equations; q+r cannot be integral anywhere t is integral because dg is not an integer. This illustrates why shape positivity does not settle progression integrality.
 
+## A separate exclusion: the terminal degrees (4,6)
+
+In the one-quadratic branch, put h=dg, with q=(t(t+d)+h)/d. Suppose the first two candidates p=t+d and q are odd primes at a positive integer seed. Then gcd(t,d)=1, h is odd (whether t is odd or even), and h is minus t squared modulo d, so gcd(h,d)=1. A terminal pair of degrees (4,6) requires h^4+16hd^2 to be a square by the norm argument in the shape note. In fact the stated congruence excludes this.
+
+If that expression is a square, valuations at the odd primes dividing h force h=j squared for positive odd j, since h and d are coprime. Dividing the square by j squared produces an integer square y squared equal to j^6+16d^2. The two integers (y±j cubed)/2 are coprime with product 4d squared. Thus they are, in some order, w squared and 4v squared with w odd and gcd(w,v)=1, and d=wv. Their difference gives j cubed equal to the absolute value of 4v squared minus w squared. The odd factors 2v+w and 2v−w are coprime, so they are signed cubes A cubed and B cubed, where A,B are odd. Then A cubed plus B cubed equals 4v, so A+B is divisible by four. It follows that A squared minus AB plus B squared is 3 modulo 4. This odd integer divides v and consequently contributes a prime p congruent to 3 modulo 4 to d. But j squared congruent to minus t squared modulo d makes −1 a square modulo this prime, impossible.
+
+Consequently the (4,6) option cannot produce the required primes at any seed with odd p and q. For comparison the norm can be square without the seed congruence: d=91 and h=9 give y=365 and norm square (3y) squared, but 7 divides d and forbids h congruent to minus t squared.
+
 ## Cross-check against a known prime extension
 
 The asymmetric and other degree cases remain open as construction routes. As a check on normalization, the known three-prime extension from t=6 with d=5 and h=49, followed by the greedy one-prime step, gives 11, 23, 31, 47059. Its final product is the already known primary pseudoperfect number 2214502422; this is not a new example. It uses the degree pattern (1,2,4,8), not the symmetric branch.
@@ -64,4 +72,4 @@ assert N == 2214502422
 assert 1+sum(N//j for j in (2,3,p,q,r,s)) == N
 ```
 
-This excludes only the nonconstant symmetric B branch, not constant B, asymmetric B, the remaining degree patterns, or the unrestricted conjecture.
+The symmetric balanced-quadratic branch and the terminal pattern (4,6) in the one-quadratic branch are excluded as above. The other cases and unrestricted conjecture remain open.
