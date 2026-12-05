@@ -34,7 +34,7 @@ Assume lambda is less than 1. For any positive integer k, the natural density of
 Use normalized Haar measure on the product of the p-adic integer rings for p in S. All roots counted by r_p are simple: the only possible nonzero critical input is −d/2, where A takes the value d(d^3+16)/16. For a fixed parameter h with exponents e_p positive at all p in S, let H(t)=V(V+1) with V=T(T+h)/d. Then H is integral at p and H=0 modulo p on the admissible roots only, since integrality of s requires V=−1 there. At each such root, H' is a unit because it is minus the derivative of A divided by d modulo p. Lifting H(t)=hz from a specified root gives exactly one input residue modulo p^(e_p+j) for every output z specified modulo p^j. Thus the inverse of a measurable set of possible continuations costs a measure factor at most r_p p^(−e_p) in that coordinate. For joint continuation sets the factor is the product, first on rectangular congruence classes and then by measure approximation. Ignoring integrality at primes outside S can only enlarge the set. Summing over all exponent vectors on exactly S gives
 
 ```math
- \sum_{\operatorname{supp}h=S}
+ \sum_{\mathop{\mathrm{supp}}h=S}
      \prod_{p\in S}r_p p^{-v_p(h)}
  =\prod_{p\in S}\frac{r_p}{p-1}=\lambda .
 ```
