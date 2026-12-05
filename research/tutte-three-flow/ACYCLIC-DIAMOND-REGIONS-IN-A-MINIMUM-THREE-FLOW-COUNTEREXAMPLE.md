@@ -95,4 +95,18 @@ For three distinct labels $P,Q,R$, the commutator $(T_{PQ}T_{QR})^2$ gives the s
 
 Consequently, wire any $3^{t-1}-1$ or more such regions in series on $t\ge1$ contacts, allowing arbitrary permutations of the connecting wires. **Every prescribed balanced input and output word has a physical lift through the entire network.** Starting with one word, each section adds at least one further obtainable word of the same total until the entire fiber of size $3^{t-1}$ is present. Each new section contains a permutation on words, so the full fiber persists. This bound is independent of the orders of the regions. In a minimum with arbitrary exterior, contracting such a chain gives a smaller flow that lifts by the same physical demand assignment used for a ring.
 
+There is also a **polynomial bound on the number of sections**, uniform over every sequence of auxiliary digraphs. For $t\ge2$ put $h=t-1$ and
+```math
+ B=5^{\lceil\log_2 h\rceil},\qquad D=(4h^2+6h)B .
+```
+It is enough to use the smaller of the preceding $3^h-1$ bound and $2\lceil(2D+1)h\log 3\rceil+2$. In particular the required number is $O(t^{3+\log_2 5})$.
+
+Indeed a direct reflection between any two path labels is a word of length at most $B$ in the reflections of the actual auxiliary arcs. Take a shortest directed path between the labels and divide it into two halves. The identity $T_{PR}=(T_{PQ}T_{QR})^2T_{PQ}$ increases the length by at most five times the larger previous bound at each recursion level. A shortest path has length at most $h$.
+
+Use coordinates $v=(x_1,\ldots,x_h)$, with $x_t=s-\sum_j v_j$ determined by the total $s$. A sign change in $v_i$ costs one direct reflection $T_{it}$. Adding $v_i$ to $v_j$ costs two, by applying $T_{it}$ then $T_{ij}$. Subtraction has the same cost by inversion. Swapping two coordinates costs at most seven by three signed additions and a sign change. Gaussian elimination therefore gives every invertible linear map in at most $h(7+1+2(h-1))$ direct reflections. Let $L_j$ change just coordinate $j$ to $2v_j+\sum_{a\ne j}v_a$. Applying $L_j^{-1}$ followed by $T_{tj}$ translates by $-s e_j$, at a total cost at most $2h$. All maps $v\mapsto Av+bs$, with $A$ invertible and $b$ arbitrary, consequently cost at most $D$ physical generator operations. They act transitively on all words for $s\ne0$, and on all nonzero words of total zero.
+
+For a subset $S$ of one of those orbits $O$, averaging over the finite transitive group gives a word $g$ such that $|gS\setminus S|\ge |S|(1-|S|/|O|)$. Telescoping set differences along a word of length at most $D$ bounds this by $D$ times the largest $|T_{PQ}S\setminus S|$ of an actual one-pass generator. Identity is a physical transfer, so the one-pass output set within the orbit gains at least $|S|(1-|S|/|O|)/D$ points. This is a bound on one section even though the group word is used only in its proof.
+
+While at most half the orbit is present, its occupied size grows by a factor at least $1+1/(2D)$. Thereafter the missing count shrinks by a factor at most $1-1/(2D)$. The first phase takes at most $\lceil(2D+1)\log(3^h)\rceil$ steps since $\log(1+1/(2D))\ge1/(2D+1)$. After that many further steps the missing count is bounded by $(|O|/2)(3^h)^{-1}<1$. For total zero, one initial section supplies both zero and a nonzero word by the two-output theorem. The zero word can then be retained by identity in all remaining sections. This proves the stated bound.
+
 [Exact local cuts, subset images and bijections in cyclic diamond networks](verify_diamond_network_smoothing.py).

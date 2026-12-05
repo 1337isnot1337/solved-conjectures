@@ -239,10 +239,79 @@ def check_ring_expansion(rows):
     return states
 
 
+def check_affine_generators():
+    def reflect(x, i, j):
+        v = list(x)
+        v[i] = -x[i] % 3
+        v[j] = (x[j] - x[i]) % 3
+        return tuple(v)
+
+    def along(path):
+        if len(path) == 2:
+            return [tuple(path)]
+        mid = len(path)//2
+        a, b = along(path[:mid+1]), along(path[mid:])
+        return a + b + a + b + a
+
+    simulated = subsets = 0
+    for t in range(2, 11):
+        h = t - 1
+        bound = 5**((h-1).bit_length())
+        basis = [tuple(int(i == j) for i in range(t)) for j in range(t)]
+        for start in range(t):
+            for length in range(1, t):
+                path = [(start+k) % t for k in range(length+1)]
+                word = along(path)
+                assert len(word) <= bound
+                for x in basis:
+                    v = x
+                    for i, j in word:
+                        v = reflect(v, i, j)
+                    assert v == reflect(x, path[0], path[-1])
+                    simulated += 1
+        for x in basis:
+            for j in range(h):
+                y = list(x)
+                # The linear part of the last-coordinate reflection is its own inverse.
+                y[j] = (sum(x[:h]) + x[j]) % 3
+                y[h] = (sum(x) - sum(y[:h])) % 3
+                result = reflect(y, h, j)
+                assert result[j] == (x[j]-sum(x)) % 3
+                assert all(result[k] == x[k] for k in range(h) if k != j)
+        if t > 3:
+            continue
+        group = {tuple(basis)}
+        queue = list(group)
+        while queue:
+            matrix = queue.pop()
+            for i in range(t):
+                result = tuple(reflect(x, i, (i+1) % t) for x in matrix)
+                if result not in group:
+                    group.add(result)
+                    queue.append(result)
+        expected = 3**h
+        for i in range(h):
+            expected *= 3**h - 3**i
+        assert len(group) == expected
+        diameter_bound = (4*h*h+6*h)*bound
+        for total in range(3):
+            orbit = [x for x in product(range(3), repeat=t)
+                     if any(x) and sum(x) % 3 == total]
+            for mask in range(1, 1 << len(orbit)):
+                selected = {x for i, x in enumerate(orbit) if mask >> i & 1}
+                available = selected | {reflect(x, i, (i+1) % t)
+                                        for x in selected for i in range(t)}
+                assert diameter_bound*len(orbit)*(len(available)-len(selected)) >= (
+                    len(selected)*(len(orbit)-len(selected)))
+                subsets += 1
+    return simulated, subsets
+
+
 def main():
     rows = physical_gate()
     checked = cut_corners()
     ring_words = check_ring_expansion(rows)
+    simulations, subsets = check_affine_generators()
     rng = Random(375)
     configs = set()
     for n in (1, 2):
@@ -271,6 +340,7 @@ def main():
     print(f'{maps} boundary vectors verified by native transfers')
     print(f'{sparse_words} balanced sparse-output words checked on strong regions')
     print(f'{linked_words} exact word neighborhoods checked in vertex-disjointly linked regions')
+    print(f'{simulations} balanced-recursion basis images and {subsets} orbit expansion inequalities')
     print(f'{ring_words} ring states checked for their physical reflections, commutators and exact orbits')
 
 
