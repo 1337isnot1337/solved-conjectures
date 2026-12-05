@@ -31,8 +31,7 @@ The complementary infinite paths have total positive exponent K<N, followed by h
 Taking the integer part of the smaller of log X/log p and (1−alpha) log X/log(p(1+L)/(1+R)) proves the exponent
 
 ```math
- \gamma_p=\max\!\left\{\frac{\log(1+R)}{\log p},\
- \alpha+(1-\alpha)\frac{\log(1+L)}{\log(p(1+L)/(1+R))}\right\}.
+ \gamma_p=\max\!\left\{\frac{\log(1+R)}{\log p},\ \alpha+(1-\alpha)\frac{\log(1+L)}{\log(p(1+L)/(1+R))}\right\}.
 ```
 
 At 41 the previous residue table gives (L,R)=(3,12), hence gamma below 0.742028. The argument includes h=1 tails, rather than restricting how often positive exponents occur.
