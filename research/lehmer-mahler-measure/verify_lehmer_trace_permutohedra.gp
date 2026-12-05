@@ -1,4 +1,4 @@
-\\ Integral points of the first eight trace permutohedra in Lehmer's actual field.
+\\ The complete set of powers whose hull has a unique integral point for Lehmer's number.
 require(test, message) = if(!test, error(message));
 
 pair_sums(p) = {
@@ -58,11 +58,32 @@ main() = {
     next=t*current-older; older=current; current=next;
   );
   require(counts==[1,1,1,1,1,1,1,4],"unexpected integral point count");
+  \\ Representatives of the five trace residues; their translates work at every k >= 8.
+  my(reps=[0*t,t^2-2,t^4-4*t^2-t+2,3-t^2+t,3-t^2]);
+  for(i=1,5,
+    require(trace(reps[i])==i-1 && polsturm(minpoly(reps[i]),[-oo,-3])==0,
+            "trace residue or conjugate lower bound");
+  );
+  older=2; current=t;
+  for(k=1,22,
+    if(k>=8 && k<22,
+      my(s=trace(current), rep=reps[1+(s%5)]+floor(s/5));
+      my(out=extreme_polynomials(rep), src=extreme_polynomials(current));
+      require(trace(rep)==s && vecmax(vector(4,i,compare_max(out[i],src[i])))<0,
+              "translated representative must be strictly interior");
+    );
+    if(k==22,require(polsturm(charpoly(current),[35,+oo])==1,
+                     "expanding coordinate for all subsequent powers"));
+    next=t*current-older; older=current; current=next;
+  );
+  \\ For k>=22 the expanding coordinate increases and exceeds 35. The other
+  \\ four exceed -2, giving trace >27. The translated rep is everywhere >2.
   my(square_root_trace=subst(q,x,x^2-2));
   require(polisirreducible(square_root_trace) && polsturm(square_root_trace)==10,
           "dependent half-power trace field");
   print("Lehmer integral point counts: ",counts,
-        ". Its real half-power trace has degree ten and trace zero.");
+        ". Exactly powers 1 through 7 have a unique point; every later hull has an integral interior.",
+        " Its real half-power trace has degree ten and trace zero.");
 };
 iferr(main(),err,print(err);quit(1));
 quit(0);
