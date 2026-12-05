@@ -23,4 +23,18 @@ No auxiliary hypothesis on the number of concentrated primes at a single index i
 
 **Finiteness if concentrated primes miss any index.** If some U_i=1 and V=max U_i then Z≤V². For an index j with U_j=V, the positive equation gives s_j V³≤(s_1s_2s_3-2) V², bounding V independently of all the primes or powers in it. This proves a fixed-core finite search even with arbitrarily many concentrated primes, provided they occur on at most two good indices. The other partial restrictions and the full coefficient check still apply to every survivor.
 
-**If all three indices are occupied.** The diagonal cubic gives a finite list of projective arithmetic problems at each fixed S and nonconcentrated record, with positive pairwise coprime coordinates having prescribed disjoint prime support. Projective compactness or bounded coordinate ratios do not bound primitive integral coordinates. Nor is a point of the cubic a certificate of the polynomial identity. The coefficient residual and the prime specialization remain to be checked. Competing crossing and complementary allocations still require a different treatment.
+## The full polynomial identity bounds the all-three case as well
+
+Use t for the seed variable and D=t(t+d). For fixed H define the three fixed quadratics
+```
+V_i = H_i D + d(B0_i t + C0_i),   B0_i=(C0_i-E0_i)/d,
+a_i = A_i/U_i² = A0_i Z/U_i³,    y_i=1/a_i,
+d q_i = D + y_i V_i.
+```
+Here B0_i is integral: d is coprime to U_i. The leading coefficients satisfy dL_i=A_i+K_i, so the formula is an exact polynomial expansion. Set A0=A0_1 A0_2 A0_3 so that product_i y_i=1/A0, regardless of U. Expanding the full equation d q_1 q_2 q_3 - D sum_{i<j} q_i q_j=1 after multiplying by d² cancels the terms containing two V factors and gives
+```
+D² sum_i y_i V_i = V_1 V_2 V_3/A0 - 2D³ - d².
+```
+If the right side does not divide by D² as a polynomial, discard the record. Otherwise the coefficient equations are linear in the three y_i, and have rank at least two: their evaluation vectors at 0 and -d are d(C0_i)_i and d(E0_i)_i, which are not proportional because the three endpoint ratios are pairwise distinct. Thus the affine space is empty, a point, or a line. On the positive portion of a nonconstant line the sum of log(y_i) is strictly concave (its second derivative is minus the sum of squares of the direction components divided by y_i²). It can equal log(1/A0) at most twice. This leaves at most two positive y triples, without needing to analyze rational points on the leading cubic.
+
+For any such triple the ratios U_i/U_j are recovered by taking the positive cube root of y_i A0_i/(y_j A0_j). If these are rational, they specify at most one primitive positive integer ratio, and pairwise coprimeness forces precisely the primitive scale. The linear equations and product equation can be solved as polynomial equations of degree at most three over the rationals and tested exactly. Then check allowed prime allocations and seed specialization. This proves fixed-core finiteness even when concentrated repeats occupy all three good indices. It does not cover crossing or complementary allocations, nor bound the possible oriented cores.
