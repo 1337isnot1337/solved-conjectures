@@ -65,6 +65,28 @@ Let $`g`$ be the positive generator of the ordinary traces of $`\mathbb Z[t]`$. 
 
 There is a consequence for maps to fields of arbitrary degree. Let $`W:F\to K`$ be rational linear, unital and normalized-trace preserving, with nonnegative **rational** entries in embedding coordinates. Give both embedding spaces their uniform probability inner products. The adjoint also descends to a rational map, since its matrix is the transposed matrix times the ratio of embedding counts. If $`aW(\mathbb Z[t])\subseteq\mathcal O_K`$ and $`cW^*(\mathcal O_K)\subseteq\mathcal O_F`$, then either $`W`$ is a field embedding or $`ac\ge n^{1-o(1)}`$. Indeed $`W^*W`$ is a rational orbital stochastic endomorphism and $`ac`$ clears it. If $`W^*W=I`$, quadratic Jensen is an equality in every row on every input. Each row therefore selects a single embedding, and $`W`$ preserves multiplication. This two-direction estimate permits either field and both denominators to vary.
 
+## A measure bound for every Salem input admitting such an average
+
+For any Salem number of degree $`2n`$, any nonidentity $`P`$ as above with rational entries and any positive integer $`a`$ clearing $`P(\mathbb Z[t])`$ into the maximal order,
+```math
+ a M(u)\gg\frac{\sqrt n}{\log^{29}(3n)}.
+```
+For general power-reduced reciprocal units with totally real trace field, the corresponding conclusion for $`a=n^{o(1)}`$ is $`\liminf H/\log n\ge1/2`$ as $`n\to\infty`$. Both statements also apply with $`a`$ replaced by the product of the forward and reverse clearing integers of a normalized-trace-preserving rational-entry averaging map that mixes embeddings.
+
+Here we need the block argument up to $`H\le(\log n)/2`$. The primitive-action exclusion gives $`H\gg n^{1/8}/L^C`$ for a fixed exponent in every excluded type, which eventually exceeds this ceiling. The bound $`b-1\gg n/(H^2L^{26})`$ still applies by choosing any orbit of distinct labels inside one block. Thus $`q\ll L^{28}`$. The proof of independent alternating actions goes through: the kernel of the action on blocks has index at most the factorial of the number of blocks, smaller than $`|A_b|`$. A pair of linked alternating factors would give a matched partner in each linked block, and hence a nonempty off-diagonal suborbit of size at most $`q`$, contrary to the height-product bound. The scalar-denominator discriminant estimate is also sufficient, since $`2n\exp(2H)\le 2n^2`$. Consequently $`b\mid(a-m)\mathop{\mathrm{Tr}}_{F/\mathbb Q}(x)`$ for every $`x\in\mathbb Z[t]`$ whenever $`a\lt b-1`$, with $`0\le m<a`$ in the nonidentity case. [Polynomial growth for excluded permutation types](reduction-to-natural-alternating-blocks.md#bounded-rank-and-the-remaining-block). [Linked-factor argument](independent-alternating-actions-on-all-blocks.md#ruling-out-linked-alternating-factors).
+
+For Salem $`u`$, write $`M=M(u)=u`$. In the remaining range $`H\le(\log n)/2`$, take the first positive integer $`j`$ with $`M^j\ge C_0\sqrt{nL}`$. Then $`jH\le 2\log n`$ in sufficiently large degree. The ordinary trace $`s_j=\mathop{\mathrm{Tr}}_{F/\mathbb Q}(u^j+u^{-j})`$ differs from $`M^j-M^{-j}`$ by the sum of the $`2n`$ reflected roots of the minimal polynomial of $`u^j`$. The discriminant first-moment estimate gives this sum absolute value $`O(\sqrt{n(jH+L)})`$. This uses the degree $`2n`$ of every power. Choosing $`C_0`$ larger than the absolute error constant yields
+```math
+ 0\lt s_j\ll M\sqrt{nL}.
+```
+If $`a\lt b-1`$, the divisibility gives $`b\le(a-m)s_j\le a s_j`$. Use $`b\gg n/L^{28}`$ to obtain the stated bound. If $`a\ge b-1`$ or $`H>(\log n)/2`$, it holds directly. Adjust the absolute constant for bounded degrees.
+
+For a totally real trace field, fix $`0<\delta<1/4`$ and suppose $`H\le(1/2-\delta)\log n`$. The scalar instance of the relative trace estimate supplies some power with
+```math
+ 0<|s_j|\ll_\delta n^{1-\delta/2}L^2.
+```
+Indeed, write $`E`$ for the largest logarithm of the radius in an inverse pair. For $`E\le1`$ the first even crossing in the trace proof gives $`O(n^{3/4}L)`$ using the bound on the number of expanding places. For $`1\le E\le(1/4-\delta/4)\log n`$ its overshoot gives $`O(n^{1-\delta/2}L^2)`$. At larger $`E`$ the unique largest place gives a nonzero trace of size $`O(n^{1-\delta}L^2)`$, using the first integer crossing of either parity. These are ordinary traces, so the same divisibility yields $`a\gg_\delta n^{\delta/2}/L^{30}`$ unless $`a\ge b-1`$, which is already larger. This proves the lower limit. The operator existence hypothesis remains substantive in each signature. [Nonzero power traces in the three ranges, taking the subfield to be the rationals](the-normalized-trace-of-every-short-power-and-positive-integral-operators.md#height-growth-with-a-nontrivial-correspondence).
+
 ## An arithmetic correspondence with a persistent positive spectrum
 
 Every trace field above has a concrete map to another number field whose normalized Gram operator retains large eigenvalues in growing dimensions. Choose any group orbit of unordered pairs of distinct embeddings. Regard it as a simple graph on $`\Omega`$, regular of degree $`k`$, and let $`K`$ be the fixed field of the stabilizer of a chosen pair in the normal closure of $`F`$. The embeddings of $`K`$ correspond to the $`nk/2`$ edges of this graph. The map $`W:F\to K`$ sends an element to the mean of its two values at the chosen pair. It preserves one and normalized traces, has a nonnegative embedding matrix, and twice this map takes algebraic integers to algebraic integers.
