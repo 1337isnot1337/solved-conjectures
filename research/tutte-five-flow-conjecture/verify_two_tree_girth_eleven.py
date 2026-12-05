@@ -93,30 +93,32 @@ def low_cut_profile(left_order, right_order):
     return maximum
 
 
-def local_tensors(order, side):
+def local_tensors(order, side, leaf_totals=None, root_power=2):
     size = len(order)
     result = []
     for j, leaf in enumerate(order):
         right = size + side * size + j
         left = right - 1
         keys = ([left] if j else []) + ([right] if j + 1 < size else []) + [leaf]
-        shape = (4,) * (len(keys) - 1) + (3,)
+        total = 2 if leaf_totals is None else leaf_totals[leaf]
+        shape = (4,) * (len(keys) - 1) + (total + 1,)
         array = np.zeros(shape, dtype=np.float32)
         for indices in product(*(range(n) for n in shape)):
-            leaf_power = indices[-1] if side == 0 else 2 - indices[-1]
+            leaf_power = indices[-1] if side == 0 else total - indices[-1]
             if j == 0:
                 array[indices] = int(indices[0] == leaf_power)
             else:
                 smaller = indices[0] + 1
-                larger = indices[1] + 1 if j + 1 < size else 2
+                larger = indices[1] + 1 if j + 1 < size else root_power
                 if larger >= leaf_power and smaller == larger - leaf_power + 1:
                     array[indices] = comb(larger, leaf_power) % 5
         result.append((array, keys))
     return result
 
 
-def coefficient(left_order, right_order, path=None):
-    tensors = local_tensors(left_order, 0) + local_tensors(right_order, 1)
+def coefficient(left_order, right_order, path=None, leaf_totals=None, root_powers=(2, 2)):
+    tensors = (local_tensors(left_order, 0, leaf_totals, root_powers[0])
+               + local_tensors(right_order, 1, leaf_totals, root_powers[1]))
     for step in range(len(tensors) - 1):
         if path is None:
             # Small cross-checks only. Contract an adjacent pair of least combined rank.
