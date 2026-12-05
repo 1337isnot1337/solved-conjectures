@@ -29,7 +29,7 @@ Now B is affine in S, with coefficient beta=g−d a squared positive. Its root i
 
 The second identity follows by evaluating B=(g−d a squared)S+(g squared−d squared a squared)/4 at S=−1/k. Since beta is positive, these equations imply g>d. If there is one integral seed, then dg is an integer by multiplying q+r=4S+g by d, and k satisfies the monic integer cubic k cubed plus (dg)k minus 4d equal to zero. Thus k is a positive integer. The inequality g>d forces d at most three and k=1. For d=2,3 the respective values of a squared are 7/16 and 11/27, not rational squares. For d=1 it is one, giving precisely the two stated quadratics. In that case B=2(S+1) is even on integers, whereas Sqr+1 is odd.
 
-The rational-shape identities alone do admit symmetric examples with d greater than one and no integral realization. For instance d=2, k=2/3, g=50/9 and a=10/9 satisfy the symmetric equations; q+r cannot be integral anywhere t is integral because dg is not an integer. This illustrates why shape positivity does not settle progression integrality.
+The rational-shape identities alone do admit symmetric examples with no integral realization. For instance d=1, k=4/21, g=9245/441 and a=86/441 satisfy the symmetric equations; q+r cannot be integral anywhere t is integral because dg is not an integer. This illustrates why shape positivity does not settle progression integrality.
 
 ## Cross-check against a known prime extension
 
@@ -47,9 +47,9 @@ for d, expect in [(1,F(1)),(2,F(7,16)),(3,F(11,27))]:
     assert S0*S0*(4*S0+g) == -F(1,d)
     assert (g-d*a2)*S0 + (g*g-d*d*a2)/4 == 0
 
-d,k,a = 2,F(2,3),F(10,9)
+d,k,a = 1,F(4,21),F(86,441)
 g = 4/k-k*k/d
-assert g == F(50,9) and (d*g).denominator != 1
+assert g == F(9245,441) and (d*g).denominator != 1
 assert a*a == g*k*k/(d*d*(4/k-d))
 
 t,d,h = 6,5,49
