@@ -109,7 +109,46 @@ Write $`R_q^{\rm prim}`$ for the remaining norm after removing only primes divid
 
 There is an arithmetic consequence using just one prime divisor per order. If, on a positive fraction of these orders, $`R_q`$ has a prime divisor $`p\nmid q`$ with $`\mathop{\mathrm{ord}}_q(p)\log p\ge\eta\varphi(q)`$, then $`H\ge\eta-o_B(1)`$ for a fixed fraction and $`\eta>0`$. Indeed a prime ideal above $`p`$ in $`\mathbb Q(\zeta_q)`$ dividing $`P(\zeta_q)`$ has norm $`p^{\mathop{\mathrm{ord}}_q(p)}`$. Applying the positive-deviation estimate to this subset proves the conclusion. The near-linear period results for scalar colorings instead select factors of residue degree one in the real cyclotomic subfield. [Period norms and their scalar parts](a-near-linear-period-bound-for-primitive-scalar-colorings.md).
 
+There is a smaller **existence certificate** for the gap. At the native window put $`k=\lceil(\log(3d))^3\rceil`$. Among all sets of $`k`$ distinct orders in this window, take the maximum of $`\sum_{q\in S}\log R_q'/\sum_{q\in S}\varphi(q)`$ with both prime removals above. It equals $`H+O_B(1/\sqrt{\log(3d)})`$ as $`d\to\infty`$. Indeed (4) bounds every such ratio from above by $`H+O_B(\log(3d)/\sqrt k)`$ since the total degree lies between $`kd/4`$ and $`kd`$. The median supplies $`k`$ orders within $`O_B(\log(3d)/\sqrt d)`$ of $`H`$ from below. Thus proving a fixed positive lower bound for **one suitably chosen set of polylogarithmically many orders per input** suffices for full Lehmer.
+
+The larger window $`T\le q\le2T`$, $`T=d(\log(3d))^3`$, admits a **single prime-period certificate**. At each prime $`q`$ in it the upper side of (4), with $`N=q-1`$, gives $`\log R_q/(q-1)\le H+O_B(1/\sqrt{\log(3d)})`$. There are $`\asymp T/\log T`$ such primes by the prime number theorem, more than the entire exceptional low tail for any fixed relative tolerance. Hence for at least one of them $`\log R_q\ge(q-1)H/2`$. If $`P`$ is a unit polynomial with integral companion matrix $`A_P`$, the toral automorphism it defines has exactly $`R_1(R_q-1)/q`$ distinct orbits of least period $`q`$. Indeed the fixed point counts of its first and $`q`$th iterates are $`|\det(I-A_P)|=R_1`$ and $`|\det(I-A_P^q)|=R_1R_q`$, given by the lattice indices. Also $`\log R_1\ll_B\sqrt d\log(3d)`$ by (4). Thus full Lehmer is equivalent to finding, per input in large degree under a bounded ceiling, **one prime $`q`$ in this window with at least $`e^{\eta q}`$ distinct orbits of least period $`q`$**, for an absolute $`\eta>0`$. This equivalence requires no hypothesis on the number of unit-circle conjugates.
+
 A single order can give zero logarithm even at $`\varphi(q)=d-4`$ on an infinite family of Salem polynomials. Choose primes $`q\equiv29\bmod30`$, let $`h=q+1`$ and $`f=X^3-X-1`$. The polynomial $`P=(X^hf-f^*)/(X-1)`$ is irreducible Salem by the Coxeter classification since $`d=h+2\equiv2\bmod30`$. At primitive $`q`$th roots it takes the same values as $`(Xf-f^*)/(X-1)=(X+1)\Phi_3(X)`$. Both factors have absolute norm one there. For $`X+1`$ use $`\Phi_q(-1)=1`$, and for $`\Phi_3`$ the primitive roots are permuted by cubing. Thus $`R_q=1`$ identically. [Gross, Hironaka and McMullen, Corollary 1.4](https://people.math.harvard.edu/~ctm/papers/home/text/papers/en/en.pdf#page=3).
+
+## Counting the integer points with small resultant
+
+There is a direct counting statement about the integer points in the cyclotomic multiplicity polytope. For degree $`D=d^2`$, choose uniformly among all monic products $`C=\prod_q\Phi_q^{x_q}`$ of exact degree $`D`$, so $`x_q\in\mathbb Z_{\ge0}`$ and $`\sum_q\varphi(q)x_q=D`$. Let $`R_q'`$ retain only prime factors not dividing $`q`$ and omit also any prescribed prime set of the logarithmic weight allowed above. For some absolute constants $`a,b>0`$ and all sufficiently large $`d`$ under a fixed height ceiling,
+
+```math
+  \frac{\#\{C:\sum_q x_q\log R_q' < aD H\}}
+       {\#\{C:\deg C=D\}} \le e^{-b\sqrt D}.
+```
+
+The numerator ranges over the same exact-degree products. In particular even the entire face where the resultant is a unit occupies an exponentially small proportion. The bound holds in every reciprocal signature. Its lower threshold contains the actual $`H`$, so a height gap still requires an arithmetic estimate uniform as $`H`$ decreases.
+
+For a proof let $`K=A\zeta(2)`$, $`t=\sqrt{K/D}`$ and $`Z(t)=\prod_q(1-e^{-t\varphi(q)})^{-1}`$. Under the probability measure assigning mass $`e^{-t\deg C}/Z(t)`$, the entries are independent geometric random variables. An order of cost at most $`\sqrt D`$ occurs with probability at least $`e^{-\sqrt K}`$. The totient count gives $`\log Z(t)=(K+o(1))/t`$ and the number of products of exact degree $`D`$ is $`\exp(2\sqrt{KD}+o(\sqrt D))`$. For exact degree one can count all products of degree at most $`D`$ omitting $`\Phi_1`$ and pad each uniquely with $`\Phi_1`$. Omitting this single cost changes the logarithmic generating function by $`O(\log(1/t))`$. [Cyclotomic partitions and the cumulative count](counting-compact-products-with-prescribed-salem-power-sums.md#cyclotomic-products-of-bounded-multiplicity). [Beck and Robins on integer-point enumeration](https://link.springer.com/book/10.1007/978-1-4939-2969-6).
+
+At least $`\eta d`$ distinct orders in the native window satisfy $`\log R_q'\ge\varphi(q)H/2`$ with an absolute $`\eta>0`$ by the preceding estimates. Under the product measure a Chernoff bound shows that fewer than $`\eta e^{-\sqrt K}d/2`$ of them occur with probability at most $`e^{-c d}`$ for an absolute $`c>0`$. Each occurring order contributes at least $`dH/8`$ to the logarithmic mass. Restricting to exact degree and multiplying by $`Z(t)e^{tD}`$ gives the count of the exceptional integer points. Since $`\log Z(t)+tD=2\sqrt{KD}+o(\sqrt D)`$, passage to exact degree costs only $`e^{o(\sqrt D)}`$ in the proportion. The same conclusion with a possibly smaller $`b`$ holds in any subfamily retaining the full leading logarithmic count.
+
+In fact for every fixed $`\gamma>0`$ one may take the mass threshold
+
+```math
+      \left(1-\frac{c(P)}{2d\sqrt K}-\gamma\right)D H
+```
+
+with a possibly smaller exponential constant $`b_\gamma>0`$. Here $`c(P)`$ counts the conjugates exactly on the unit circle. To prove this, fix small $`u,\epsilon>0`$ and large $`v`$, and consider $`ud\le\varphi(q)\le vd`$. The global raw lower-tail bound excludes at most $`c(P)/2+o_\epsilon(d)`$ orders. The prime-removal proof applies on this fixed annulus: the number of exponents per residual order is $`O_{u,v}(1)`$, the large-prime cutoff now uses $`T=vd/(Y-1)`$, and the other estimates have the same powers of $`d`$. Thus, outside $`o_{u,v,\epsilon,B}(d)`$ further orders, removal costs at most $`\epsilon H\varphi(q)`$, by the summed logarithmic loss and Dobrowolski. At all the remaining orders $`\log R_q'\ge(1-2\epsilon)H\varphi(q)`$.
+
+Put all cheaper orders of cost below $`ud`$ into the exceptional set, increasing its size $`s`$ by $`O(ud)`$. For $`0<\theta<1`$ a geometric multiplicity of cost $`w`$ satisfies
+```math
+        \mathbb E e^{\theta t w x_q}
+          =\frac{1-e^{-tw}}{1-e^{-(1-\theta)tw}}
+          \le \frac1{1-\theta}.
+```
+This follows by concavity of $`1-e^{-x}`$. Include all orders above $`vd`$ in the exceptional **degree** as well. The logarithm of their joint moment generating function is at most $`O_\theta((1+v)d e^{-(1-\theta)\sqrt K v})`$ for large $`v`$, by the linear totient count and summing over intervals of length $`d`$. Hence the exceptional degree has log moment generating function at parameter $`\theta t`$ at most $`-s\log(1-\theta)+o_v(1)d`$, where $`o_v(1)\to0`$ as $`v\to\infty`$ for fixed $`\theta`$. Against a degree threshold $`(c(P)/(2d\sqrt K)+\gamma/2)D`$, the exponential Markov bound has a negative exponent of order $`d`$. Indeed $`tD=\sqrt K d`$, $`s\le c(P)/2+O(ud)+o(d)`$, $`c(P)\le d`$, and $`-\log(1-\theta)=\theta+O(\theta^2)`$. First take $`\theta`$ sufficiently small in terms of $`\gamma`$, then $`u`$ small and $`v`$ large. On the complementary event the good orders carry all remaining degree. Taking $`\epsilon`$ small in terms of $`\gamma`$ and passing to exact degree proves the threshold. Thus when $`c(P)=o(d)`$ the surviving exact-order norms supply at least $`(1-\gamma)DH`$ outside an exponentially small proportion, for every fixed $`\gamma>0`$.
+
+For the raw resultants the same count applies at smaller degree budgets. Write $`c(P)`$ for the number of unit-circle conjugates and $`L=\log(3d)`$. It suffices that $`T=\sqrt D`$ satisfy $`T(\log L)^3/(\sqrt d L^4)\to\infty`$ and $`(3A/4)T\ge c(P)`$. Indeed the [global exceptional-order count](only-unit-circle-conjugates-contribute-a-linear-exceptional-order-count.md) leaves a positive fraction of all orders in $`[T/4,T]`$ by totient cost with $`\log R_q\ge\varphi(q)H/2`$. The same independent inclusions and exact-degree argument apply. The distinction between the sampling degree $`D`$ and the input degree $`d`$ matters here. The theorem at $`D=d^2`$ does not give the statement at $`D=d`$.
+
+The companion estimate controls the upper tail under exact-degree sampling as well. [Two-sided concentration of the sampled logarithmic norm](two-sided-resultant-concentration-for-exact-degree-cyclotomic-products.md).
 
 ## All compact congruences at once
 
@@ -136,4 +175,4 @@ For all but $`O_{a,b,k}(1)`$ primes in $`[ad,bd]`$, $`p\ne r`$ and $`p^j\not\equ
 
 For the reciprocal family with a long flat moment prefix, a stronger local calculation gives complete cyclotomic divisors of degree at most four at every prime. [Full residue orbits and the degree cost of partial agreement](compact-divisors-at-every-prime-on-a-subplastic-reciprocal-family.md).
 
-The [exact verifier](verify_native_cyclotomic_resultant_pool.gp) checks the degree layers, norm and content, distinct compact lifts at different primes, the residual orders of prime divisors, and the normalized resultant samples before and after prime removal on reciprocal and nonreciprocal inputs.
+The [exact verifier](verify_native_cyclotomic_resultant_pool.gp) checks the degree layers, norm and content, distinct compact lifts at different primes, the residual orders of prime divisors, the first two inclusion moments on exact-degree integer slices, and the normalized resultant samples before and after prime removal on reciprocal and nonreciprocal inputs.

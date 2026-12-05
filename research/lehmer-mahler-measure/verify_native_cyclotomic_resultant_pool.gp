@@ -80,3 +80,26 @@ checklocal(P,T,smallprimes) = {
 checklocal(x^4-2*x^3-2*x^2-2*x+1,4,[2,3]);
 checklocal(x^15-2,15,[2,3]);
 checklocal(x^10+x^9-x^7-x^6-x^5-x^4-x^3+x+1,10,[2,5]);
+
+checkpoints(P,D,T) = {
+  my(pool=orders(D), ways=vector(D+1,i,0), marked=List(), z='z);
+  ways[1]=1;
+  for(i=1,#pool,
+    my(q=pool[i],w=eulerphi(q),good=0);
+    if(w<=T && 4*w>=T,
+      my(R=abs(polresultant(P,polcyclo(q))), primes=factor(q));
+      for(j=1,matsize(primes)[1],my(p=primes[j,1]); R /= p^valuation(R,p));
+      good=R>1;
+    );
+    my(old=ways);
+    for(k=w,D,ways[k+1] += ways[k-w+1]+if(good,(z-1)*old[k-w+1],0));
+    if(good,listput(marked,w));
+  );
+  my(num=vector(D+1,i,subst(ways[i],z,1)), poly=ways[D+1]);
+  my(first=sum(i=1,#marked,num[D-marked[i]+1]), second=0);
+  for(i=1,#marked,for(j=1,i-1,my(w=marked[i]+marked[j]); if(w<=D,second+=2*num[D-w+1])));
+  require(subst(deriv(poly,z),z,1)==first && subst(deriv(deriv(poly,z),z),z,1)==second,"degree slices and factor inclusion moments");
+  print("exact degree ",D,", ",num[D+1]," lattice points, ",#marked," marked orders, moments ",first,", ",second);
+};
+checkpoints(x^4-2*x^3-2*x^2-2*x+1,16,4);
+checkpoints(x^5-2,25,5);
