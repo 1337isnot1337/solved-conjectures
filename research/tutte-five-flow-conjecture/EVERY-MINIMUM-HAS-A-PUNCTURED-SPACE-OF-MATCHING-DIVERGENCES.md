@@ -13,8 +13,8 @@ Contract each factor circuit to a vertex, keeping the labels of the matching edg
 Orient $`G`$, take outward minus inward divergence $`\partial`$ over $`\mathbb F_5`$ and let $`D`$ contain the incidence columns of $`A`$. Since these edges form a matching, $`D`$ has rank $`r`$. For $`b\in\mathbb F_5^A`$ with nonempty support $`R`$, start from the circulation with exact zero set $`R`$ and give the previously zero edge $`e`$ its prescribed value $`b_e`$. Every edge of the original graph is now nonzero, with divergence $`Db`$. At $`b=0`$ a successful assignment would be a five-flow of $`G`$. Thus
 
 ```math
-        \bigl\{b:\exists\,x\in(\mathbb F_5^\times)^{E(G)},\
-                       \partial x=Db\bigr\}
+        \bigl\{b:\exists\,x\in(\mathbb F_5^\times)^{E(G)},
+                       \ \partial x=Db\bigr\}
                    =\mathbb F_5^r\setminus\{0\}.
 ```
 
