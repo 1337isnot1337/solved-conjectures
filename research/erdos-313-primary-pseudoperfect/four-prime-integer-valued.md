@@ -71,7 +71,7 @@ Choose 2^(k−1)+1 different integer seeds from the prescribed progression, each
 
 ```math
  v_{i+1}\le (k-i)|n|\prod_{j\le i}v_j+1
- \qquad(0\le i<k).
+ \qquad(0\le i\lt k).
 ```
 
 Thus enumerate signed tuples in this finite recursively bounded region and keep only exact tuples. Assign the coordinates in every possible order at each seed, interpolate the k candidates, and check the identity and eventual positivity. To check integrality across the progression n=a+Mj, substitute that expression into each polynomial and check integer values at j=0 through its degree. This is sufficient by Newton's forward-difference expansion in binomial polynomials, which are integer-valued on the whole integer lattice.
