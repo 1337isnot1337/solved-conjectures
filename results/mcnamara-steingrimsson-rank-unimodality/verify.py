@@ -1,4 +1,4 @@
-"""Compute the three counterexample ranks for McNamara--Steingrimsson 9.4."""
+"""Check both counterexamples to McNamara--Steingrimsson 9.4."""
 
 from math import comb
 
@@ -73,5 +73,37 @@ def main():
     assert values[0] > values[1] < values[2]
 
 
+def verify_smaller_witness():
+    # The short word is 1^7,2,1^11. Its downset consists of the all-ones
+    # words and the words retaining the single two.
+    short_layers = [0] * 21
+    add_shifted(short_layers, [1] * 20, 0)
+    add_shifted(short_layers, convolve([1] * 8, [1] * 12), 2)
+
+    long_layers = 19
+    copies = 9
+    f_short = with_leading_maximum(short_layers)
+    f_long = with_leading_maximum(uniform_layer_downset(long_layers))
+    free_layers = long_layers - 1
+    correction = convolve(
+        f_short[:-1], [comb(free_layers, j) for j in range(free_layers + 1)]
+    )
+
+    short_length = len(f_short) - 1
+    long_length = len(f_long) - 1
+    assert f_short[-1] == f_long[-1] == 1
+    assert short_length + (copies - 1) * long_length == 333
+    assert short_length + copies * long_length == 372
+
+    ranks = (22, 23, 24)
+    assert tuple(f_long[r] for r in ranks) == (46_135, 73_440, 113_590)
+    assert tuple(correction[r] for r in ranks) == (4_364_494, 4_117_930, 3_764_096)
+    values = tuple(copies * f_long[r] + correction[r] for r in ranks)
+    assert values == (4_779_709, 4_778_890, 4_786_406)
+    assert values[0] > values[1] < values[2]
+    print("Top length 372, ranks 22–24: {:,} > {:,} < {:,}".format(*values))
+
+
 if __name__ == "__main__":
     main()
+    verify_smaller_witness()
