@@ -14,7 +14,9 @@ If you use this classification, please cite Cinna Davis’s project and the resu
 
 [CompactCertificateData.lean](CompactCertificateData.lean) expands the witness formulas and supplies candidate divisors during elaboration. Its kernel checks verify each divisor before skipping a base and use smaller residues to check the witness digits. [CompactCertificateSoundness.lean](CompactCertificateSoundness.lean) proves that these checks imply the original binomial witness condition for every covered index.
 
-The [combined classification](FiniteClassification.lean) uses the first 100 rows and proves that 2, 3 and 6 are the only exceptions through index 1607. The other 348 witness rows and the sieve ranges remain to be formalized. The compact certificate modules and the combined theorem passed strict compilation, endpoint axiom inspection and stock-kernel replay with the pinned Lean and Mathlib toolchain. The inspected endpoints depend only on `propext`, `Classical.choice` and `Quot.sound`.
+The [combined classification](FiniteClassificationThrough10247.lean) uses the first 200 rows and gives exactly the exceptions 2, 3 and 6 through index 10,247. The other 248 witness rows remain to be formalized.
+
+[SieveBlockGeometry.lean](SieveBlockGeometry.lean) reconstructs all 740 blocks from the schedule in `bridge.py`. It checks the range and separation inequalities for every block and proves coverage of every index from 100,000 through 4,000,000. The prime sums, the sieve margin inequalities and the passage from those bounds to witnesses remain to be formalized.
 
 Run from the repository root with the pinned toolchain.
 
@@ -28,7 +30,9 @@ src=../research/erdos-1095-uniform-lcm
 build=$(mktemp -d)
 export LEAN_PATH="$build${LEAN_PATH:+:$LEAN_PATH}"
 modules="IntervalDigits IntervalWitnesses CertificateRows SmallIndices
-CompactCertificateData CompactRows CompactRowsMore CompactCertificateSoundness FiniteClassification"
+CompactCertificateData CompactRows CompactRowsMore CompactCertificateSoundness FiniteClassification
+CompactRows101To128 CompactRows129To160 CompactRows161To200
+FiniteClassificationThrough10247 SieveBlockGeometry"
 for module in $modules; do
   lean -DwarningAsError=true -j1 -s 65536 -R "$src" -o "$build/$module.olean" "$src/$module.lean"
 done
