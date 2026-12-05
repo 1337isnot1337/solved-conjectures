@@ -241,7 +241,7 @@ def four_site_cut_check():
     return same, crossed
 
 
-def realized_pairings(n, edges, colors, marks):
+def realized_pairings(n, edges, colors, marks, check_three_stars=False):
     """Build the matching witnesses, then check all cubic stars in the lifted graph."""
     def pairings(left):
         if not left:
@@ -252,7 +252,12 @@ def realized_pairings(n, edges, colors, marks):
 
     built = 0
     sample = None
+    adjacent = [set() for _ in range(n)]
+    for u, v in edges:
+        adjacent[u].add(v)
+        adjacent[v].add(u)
     for pairs in pairings(marks):
+        before = built
         for choices in product((0, 1), repeat=len(pairs)):
             holes = set()
             for (f, g), bit in zip(pairs, choices):
@@ -275,7 +280,15 @@ def realized_pairings(n, edges, colors, marks):
                             return True
                 return False
 
-            assert all(augment(u, set()) for u in range(n) if not colors[u] and u not in holes)
+            exists = all(augment(u, set()) for u in range(n) if not colors[u] and u not in holes)
+            if check_three_stars:
+                assert len(pairs) == 3
+                isolated = any(adjacent[u] <= holes for u in range(n) if u not in holes)
+                assert exists == (not isolated)
+                if not exists:
+                    continue
+            else:
+                assert exists
             matching = {i for _, i in previous.values()}
             stars = [[] for _ in range(n + len(marks))]
             split = {i: n + j for j, i in enumerate(marks)}
@@ -304,6 +317,8 @@ def realized_pairings(n, edges, colors, marks):
             assert all(len(star) == 3 and all(star) and sum(star) % 5 == 0 for star in stars)
             built += 1
             sample = (physical, values, repeated(stars))
+        if check_three_stars:
+            assert built - before >= 4
     return built, sample
 
 
@@ -365,12 +380,25 @@ def check_multiple_reconnections():
     assert len(marks) == 6
     count, _ = realized_pairings(n, edges, colors, marks)
     assert count == 120
+    # Choose one marked edge at each of the three neighbors of each of two
+    # remote sites. Some paired sign words then force an actual isolated site.
+    far = max((u for u in range(n) if colors[u] != colors[0]), key=dist[0].get)
+    clustered = []
+    used = set()
+    for center in (0, far):
+        for neighbor in sorted(adj[center]):
+            choice = min(adj[neighbor] - {center} - used)
+            clustered.append(edges.index(tuple(sorted((neighbor, choice)))))
+            used.update((neighbor, choice))
+    assert len(used) == 12
+    clustered_count, _ = realized_pairings(n, edges, colors, clustered, check_three_stars=True)
+    assert 60 <= clustered_count < 120
     _, (physical, row, phase) = realized_pairings(n, edges, colors, marks[:2])
     # A width <=6 cut shrinks to a forest of <=4 old sites on one side.
     # The new joining edge cannot create a cycle there at old distance >=4.
     predicted, blocks, budget, retained = closed_order(n+2, physical, row, phase, 7)
     assert blocks == 1 and budget == 6 and retained == n-2 and all(predicted.values())
-    return cube_rows, count, len(predicted)
+    return cube_rows, count, clustered_count, len(predicted)
 
 
 def check(n, edges, all_marks, replicas):
@@ -407,7 +435,7 @@ def check(n, edges, all_marks, replicas):
 
 
 if __name__ == "__main__":
-    print("Simultaneous rows (cube, cage), planted cyclic order predictions:", check_multiple_reconnections())
+    print("Simultaneous rows (cube, spaced cage, clustered cage), planted predictions:", check_multiple_reconnections())
     print("K4 cut counts (native, restored):", four_site_cut_check())
     fixtures = [
         ("K4", 4, list(combinations(range(4), 2)), True, True),
