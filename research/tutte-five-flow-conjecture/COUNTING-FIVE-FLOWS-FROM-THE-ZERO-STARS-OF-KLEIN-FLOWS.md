@@ -51,7 +51,7 @@ In the character expansion, changing one variable from $-3$ to $x_v$ multiplies 
 ```math
   B_G(\boldsymbol x)=2^n
      \sum_{a\in K^{E(G)}}\prod_{v\in V(G)}
-     \left({\bf1}_{\mathop{\mathrm{div}}a(v)=0}
+     \left(\mathbf{1}_{\mathop{\mathrm{div}}a(v)=0}
                        -\frac{x_v+3}{16}\right).
 \tag{5}
 ```
