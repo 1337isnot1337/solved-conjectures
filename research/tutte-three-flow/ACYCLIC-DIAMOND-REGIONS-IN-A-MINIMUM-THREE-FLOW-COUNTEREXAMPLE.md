@@ -110,3 +110,5 @@ For a subset $S$ of one of those orbits $O$, averaging over the finite transitiv
 While at most half the orbit is present, its occupied size grows by a factor at least $1+1/(2D)$. Thereafter the missing count shrinks by a factor at most $1-1/(2D)$. The first phase takes at most $\lceil(2D+1)\log(3^h)\rceil$ steps since $\log(1+1/(2D))\ge1/(2D+1)$. After that many further steps the missing count is bounded by $(|O|/2)(3^h)^{-1}<1$. For total zero, one initial section supplies both zero and a nonzero word by the two-output theorem. The zero word can then be retained by identity in all remaining sections. This proves the stated bound.
 
 [Exact local cuts, subset images and bijections in cyclic diamond networks](verify_diamond_network_smoothing.py).
+
+[The polynomial bound for all strong regions, including those without vertex-disjoint linkage](EVERY-STRONG-DIAMOND-REGION-EXPANDS-ITS-TERNARY-BOUNDARY.md).
