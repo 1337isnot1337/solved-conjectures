@@ -26,6 +26,48 @@ The signed degree sum on a shore gives $`5|\Delta(X)|\le2m+d(X)`$. The internal 
 
 If the weak criterion fails, parity gives $`d(X)\le3|\Delta(X)|-2`$, since $`d(X)`$ and $`\Delta(X)`$ have the parity of $`|X|`$. Substitution into the signed degree bound gives $`|\Delta(X)|\le m-1`$ and then $`d(X)\le3m-5`$. Conversely, if $`d(X)>3m`$, the signed degree bound gives $`3|\Delta(X)|<d(X)`$. This proves both assertions using the bisection above.
 
+## Circular flows across two bipartite shores of arbitrary width
+
+Let $`p`$ be the finite cyclic edge connectivity of a connected loopless quintic graph. For **any** bisection with $`s`$ monochromatic edges of each sign and $`s<2p`$, its circular flow number satisfies
+
+```math
+          F_c(G)\le
+          \max\left\{\frac{5p}{2p-s},\frac{3s+5}{s+2}\right\}.       \tag{1}
+```
+
+In particular, suppose a minimum cyclic cut of width $`p`$ has two bipartite shores. If each shore has equally large color classes, the original graph has $`F_c(G)<3`$ for **every wiring** of those shores that satisfies the cut hypothesis. If all cut edges have distinct endpoints, the bound improves to $`F_c(G)\le20/7`$ uniformly in $`p`$. More generally, the two shores can have unequal color classes: a nowhere-zero three-flow still exists if each absolute class-size difference is at most $`p/9`$.
+
+Write $`d`$ for a cut width and $`\Delta`$ for its signed shore order. A bisection with $`|\Delta|/d\le R<1`$ on every nontrivial cut gives a circular $`2/(1-R)`$-flow. To see this, first prescribe integer outdegree $`(5+\sigma_v)/2`$ at each vertex with sign $`\sigma_v\in\{-1,1\}`$. Assigning one tail to each edge is feasible by the integral endpoint-matching criterion, since $`|\Delta|\le d`$ on all cuts. In this orientation the two directed cut sizes are $`(d+\Delta)/2`$ and $`(d-\Delta)/2`$. Putting capacities $`[1,r-1]`$ on each arc gives a circulation exactly when each directed cut's lower demand can be met by its opposite upper capacity. These inequalities say $`|\Delta|/d\le1-2/r`$. Taking $`r=2/(1-R)`$ proves the assertion. A circular flow with $`r\le3`$ also gives an integer nowhere-zero three-flow by integral circulation with capacities $`[1,2]`$. [Jaeger's balanced valuations, Theorem 1.36](https://iris.unimore.it/retrieve/e31e124f-2ae2-987f-e053-3705fe0a095a/PhD_Thesis_Mattiolo.pdf#page=31).
+
+If both shores contain cycles, the signed degree bound above gives $`|\Delta|/d\le(p+2s)/(5p)`$. If a shore is a forest it has at most $`(d-2)/3`$ vertices, by quintic regularity. Consequently
+
+```math
+     \frac{|\Delta|}{d}
+       \le\min\left\{\frac{d-2}{3d},\frac{d+2s}{5d}\right\}
+       \le \frac{s+1}{3s+5}.
+```
+
+The two terms agree at $`d=3s+5`$, with the first increasing and the second nonincreasing. Balanced total sign allows either shore in these bounds. Converting the two ratios to circular flow bounds proves (1).
+
+Color each balanced bipartite shore by its own two classes. Reversing all signs in one shore preserves the bisection and complements the set of monochromatic cut edges. Choose the smaller set. There are at most $`p/2`$ monochromatic edges in all, and degree balance gives the same number of each sign. Thus $`s\le p/4`$. The cyclic term in (1) is at most $`20/7`$, and the forest term is strictly below three. If the cut edges have distinct endpoints, all monochromatic edges form a matching. In a connected forest shore with $`x`$ positive and $`y`$ negative sites, delete the negative vertices. This leaves at most $`1+4y`$ components, each with at most two vertices, so $`x\le2+8y`$. The same holds with signs reversed. With $`d=3(x+y)+2`$ this yields $`27|\Delta|\le7d`$. Summing over components treats a disconnected forest. The forest ratio $`7/27`$ and the cyclic ratio $`3/10`$ now prove the uniform $`20/7`$ bound.
+
+For unequal shore classes let $`a,b`$ be their signed class-size differences in any initial pair of colorings. The two relative signings have respectively $`T`$ and $`p-T`$ monochromatic edges and signed orders $`a+b`$ and $`a-b`$. In one signing write $`S`$ for that order and $`t`$ for its monochromatic edge count. The majority class contains $`t/2+5|S|/4`$ internal edges by taking the difference of the two class degree sums. Move $`|S|/2`$ majority vertices to balance. Whenever a majority internal edge remains choose one of its endpoints; otherwise finish with arbitrary majority vertices. Moving each vertex removes at least one majority edge until none remain and adds no edges in that class. In the resulting bisection the common monochromatic edge count is at most $`t/2+3|S|/4`$. Take the cheaper of the two relative signings. Averaging the bounds gives
+
+```math
+        s\le \frac p4+\frac38\bigl(|a+b|+|a-b|\bigr)
+          =\frac p4+\frac34\max\{|a|,|b|\}.
+```
+
+At class-size difference at most $`p/9`$ this is at most $`p/3`$. Formula (1) gives $`F_c(G)\le3`$, strictly below three when both differences are smaller.
+
+The two-shore test also tolerates nonbipartite interiors and cuts wider than the minimum. Take **any** cut of width $`w`$, any signings on its two shores, let $`f`$ be the total number of monochromatic edges internal to those shores, and put $`b_0=\max\{|a|,|b|\}`$. The internal contribution $`f`$ is constant in both relative signings. Repeating the averaging and balancing proof gives $`s\le w/4+f/2+3b_0/4`$. Hence
+
+```math
+                 3w+6f+9b_0\le4p \quad\Longrightarrow\quad F_c(G)\le3 .
+```
+
+In particular a minimum cut tolerates $`6f+9b_0\le p`$, without any spacing hypothesis on the internal monochromatic edges. At unbounded width, both the permitted number of internal errors and the permitted class-size imbalance can grow. The unproved existence step is to force suitable signs and a cut satisfying the inequality, or to give another construction for the remaining graphs.
+
 ## Full support at separated sockets
 
 Let $`H`$ be a connected loopless fragment, quintic when the $`p\ge1`$ sockets are included, with distinct owners. Write $`\tau`$ for the minimum edge bipartization number of its ordinary graph. Set $`C=2\tau+2p`$. Assume that every ordinary cut with two cyclic shores has width at least $`3C+4p`$ and that different socket owners have ordinary graph distance at least $`C+2p`$. Then **every** assignment of signs $`x_i\in\{1,-1\}`$ to the sockets with $`\sum_i x_i=0`$ modulo three extends to a nowhere-zero ternary flow.
