@@ -77,3 +77,31 @@ Put $`Q_m=\prod_{q\le m}\Phi_q`$ and $`P_m=1+X^2(X-a)Q_m`$. Choose $`a\in\{1,2\}
 Consequently the $`\sqrt d`$ power in the nonreciprocal upper bound is optimal. The examples also have $`R_q=1`$ for every $`\varphi(q)\le T`$ whenever $`T\log\log(3T)=o(\sqrt d)`$, since then $`q\le m`$ by the classical lower bound for $`\varphi(q)/q`$. The construction imposes no height ceiling. Stewart attributes the general square-root lower bound for the initial run to Mossinghoff, Pinner and Vaaler following Boyd. This construction exhibits it in the nonreciprocal unit class. [Earlier initial-run bound and totient inequality](https://uwaterloo.ca/pure-mathematics/sites/default/files/uploads/documents/exceptional_units-5_0.pdf#page=2).
 
 The [exact PARI/GP verifier](verify_radial_pairs_and_exceptional_orders.gp) checks simultaneous Vandermonde row division with a nonmonic polynomial and both unit conditions for 300 factor–order pairs in the construction.
+
+## Every sufficiently large prime period when no conjugate is on the circle
+
+Suppose $`c(P)=0`$. Uniformly at **every** positive integer $`j`$,
+
+```math
+   \left|\log|\mathop{\rm Res}(P,X^j-1)|-jH\right|
+                   \ll d\big(\log(3d)+H\big).                          \tag{4}
+```
+
+For the reflected conjugate $`w=z/\max(1,|z|)^2`$, its contribution after subtraction is exactly $`\log|1-w^j|`$. This lies between $`\log(1-|w|)`$ and $`\log2`$. Equation (2) bounds the total loss uniformly in the time. Möbius inversion consequently gives
+
+```math
+         |\log R_q-\varphi(q)H|\ll 2^{\omega(q)}d\big(\log(3d)+H\big).
+```
+
+For any fixed relative tolerance $`\epsilon>0`$ and $`\eta>0`$, every exceptional order $`q`$ therefore satisfies
+
+```math
+       q\ll_{\epsilon,\eta}
+          d^{\,1+(\log2+\eta)/\log\log(d+2)}.                           \tag{5}
+```
+
+Indeed $`q/\varphi(q)\ll\log\log(3q)`$, $`2^{\omega(q)}\le\exp((\log2+o(1))\log q/\log\log q)`$, and Dobrowolski bounds $`1+\log(3d)/H`$ by a fixed power of $`\log(3d)`$. For $`q\ge d`$ the resulting inequality first gives $`\log q\le(1+o(1))\log d`$; substituting once more gives (5). Stewart's general individual estimate has leading exponent three. The disjoint radial pairs give the improvement to one for this signature. [Stewart, Theorem 1.1 and its proof](https://uwaterloo.ca/pure-mathematics/sites/default/files/uploads/documents/exceptional_units-5_0.pdf#page=4).
+
+For prime powers the same inversion uses only two terms, and $`\varphi(q)\ge q/2`$. Every prime power $`q\ge C_\epsilon d(1+\log(3d)/H)`$ therefore gives relative error at most $`\epsilon`$. For prime $`q`$ this conclusion still holds after deleting **all** factors of the rational prime $`q`$ from $`R_q`$, on enlarging $`C_\epsilon`$. Indeed for $`q>d+1`$ a native local root reducing to one satisfies $`v_q(z-1)\ge1/d>1/(q-1)`$, normalized by $`v_q(q)=1`$. The binomial formula then gives $`v_q(\Phi_q(z))=1`$. All other roots contribute zero. The total deletion costs at most $`d\log q`$. At $`q=C_\epsilon d(1+\log(3d)/H)`$, Dobrowolski gives $`\log q\ll\log(3d)+\log(2C_\epsilon)`$, and $`(\log q)/(q-1)`$ decreases thereafter. This proves the relative-error assertion for sufficiently large $`C_\epsilon`$, including at ramified places.
+
+Thus when $`H/\log^{-2}(3d)\to\infty`$ and $`H`$ is bounded, every prime in $`[d\log^3(3d),2d\log^3(3d)]`$ recovers $`(1+o(1))H`$ from its exact-order norm for circle-free inputs. At the smallest heights allowed by Dobrowolski the sufficient window for this all-primes conclusion is larger. In either case the recovered exponent is proportional to the input height. This calculation yields no positive degree-independent lower bound for that height.
