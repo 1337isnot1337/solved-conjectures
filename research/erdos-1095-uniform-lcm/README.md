@@ -10,11 +10,13 @@ If you use this classification, please cite Cinna Davis’s project and the resu
 
 ## Lean interval-certificate checkpoint
 
-[IntervalDigits.lean](IntervalDigits.lean) proves the general digit bound used by `witnesses.py`. The [Lucas bridge](IntervalWitnesses.lean) turns it into a proof of the source binomial witness condition. The [certificate checker](CertificateRows.lean) reconstructs witnesses from the original file in small batches. Its executable least common multiple is proved equal to the source least common multiple. The first 64 rows cover every index from 7 through 527.
+[IntervalDigits.lean](IntervalDigits.lean) proves the general digit bound used by `witnesses.py`. The [Lucas bridge](IntervalWitnesses.lean) turns the digit inequalities into the binomial witness condition. [CertificateRows.lean](CertificateRows.lean) reconstructs and checks the first 64 certificate rows, covering indices 7 through 527. [SmallIndices.lean](SmallIndices.lean) proves that the least admissible values for indices 2 through 6 are 6, 7, 7, 23 and 62, respectively.
 
-[SmallIndices.lean](SmallIndices.lean) proves that the least admissible values for indices 2 through 6 are 6, 7, 7, 23 and 62, respectively. It combines both checks in `witness_through_527_iff`, which gives exactly the three exceptions 2, 3 and 6 among indices 2 through 527. The other 384 witness rows and the sieve ranges remain to be formalized.
+[CompactCertificateData.lean](CompactCertificateData.lean) expands the witness formulas and supplies candidate divisors during elaboration. Its kernel checks verify each divisor before skipping a base and use smaller residues to check the witness digits. [CompactCertificateSoundness.lean](CompactCertificateSoundness.lean) proves that these checks imply the original binomial witness condition for every covered index.
 
-All four files passed strict compilation and stock-kernel replay with the pinned Lean and Mathlib toolchain. The source-level endpoints depend only on `propext`, `Classical.choice` and `Quot.sound`. Run from the repository root.
+The [combined classification](FiniteClassification.lean) uses the first 100 rows and proves that 2, 3 and 6 are the only exceptions through index 1607. The other 348 witness rows and the sieve ranges remain to be formalized. The compact certificate modules and the combined theorem passed strict compilation, endpoint axiom inspection and stock-kernel replay with the pinned Lean and Mathlib toolchain. The inspected endpoints depend only on `propext`, `Classical.choice` and `Quot.sound`.
+
+Run from the repository root with the pinned toolchain.
 
 ```sh
 cd lean
@@ -25,9 +27,11 @@ set -eu
 src=../research/erdos-1095-uniform-lcm
 build=$(mktemp -d)
 export LEAN_PATH="$build${LEAN_PATH:+:$LEAN_PATH}"
-for module in IntervalDigits IntervalWitnesses CertificateRows SmallIndices; do
+modules="IntervalDigits IntervalWitnesses CertificateRows SmallIndices
+CompactCertificateData CompactRows CompactRowsMore CompactCertificateSoundness FiniteClassification"
+for module in $modules; do
   lean -DwarningAsError=true -j1 -s 65536 -R "$src" -o "$build/$module.olean" "$src/$module.lean"
 done
-leanchecker -v IntervalDigits IntervalWitnesses CertificateRows SmallIndices
+leanchecker -v $modules
 SH
 ```

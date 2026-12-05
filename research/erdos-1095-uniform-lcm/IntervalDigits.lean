@@ -72,4 +72,21 @@ theorem firstIntervalWitness_digits {base position k : Nat}
     rw [Nat.div_eq_of_lt (show k < base ^ position by omega), Nat.zero_mod]
     exact Nat.zero_le _
 
+/-- Truncating at a power of the base preserves lower digits and clears the others. -/
+theorem truncatedDigit_le (n p fuel position : Nat) (hp : 0 < p) :
+    ((n % p ^ fuel) / p ^ position) % p ≤ (n / p ^ position) % p := by
+  by_cases hj : position < fuel
+  · have hsplit : p ^ fuel = p ^ position * p ^ (fuel - position) := by
+      rw [← Nat.pow_add, Nat.add_sub_cancel' (Nat.le_of_lt hj)]
+    have hdvd : p ∣ p ^ (fuel - position) := by
+      have hexp : fuel - position = (fuel - position - 1) + 1 := by omega
+      rw [hexp, Nat.pow_succ]
+      exact Nat.dvd_mul_left _ _
+    rw [hsplit, Nat.mod_mul_right_div_self, Nat.mod_mod_of_dvd _ hdvd]
+    exact Nat.le_refl _
+  · have hsmall : n % p ^ fuel < p ^ position :=
+      Nat.lt_of_lt_of_le (Nat.mod_lt _ (Nat.pow_pos hp)) (Nat.pow_le_pow_right hp (by omega))
+    rw [Nat.div_eq_of_lt hsmall, Nat.zero_mod]
+    exact Nat.zero_le _
+
 end ErdosSelfridgeInterval

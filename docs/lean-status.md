@@ -2,7 +2,7 @@
 
 ## Erdős–Selfridge least-common-multiple witnesses
 
-Local research checkpoint. Lean classifies the strict least-common-multiple bound at every index from 2 through 527. The only exceptions in that range are 2, 3 and 6. The remaining witness rows and the sieve ranges remain outside this check. [Scope and commands](../research/erdos-1095-uniform-lcm/README.md#lean-interval-certificate-checkpoint).
+Local research checkpoint. Lean classifies the strict least-common-multiple bound at every index from 2 through 1607. The only exceptions in that range are 2, 3 and 6. The remaining witness rows and the sieve ranges remain outside this check. [Scope and commands](../research/erdos-1095-uniform-lcm/README.md#lean-interval-certificate-checkpoint).
 
 ## Sagan–Wilson’s plactic coefficient-mode conjecture
 
