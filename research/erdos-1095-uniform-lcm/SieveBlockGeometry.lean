@@ -88,4 +88,23 @@ theorem finiteSieveBlocks_cover {k : Nat} (hlo : 100000 ≤ k) (hhi : k ≤ 4000
     ∃ block ∈ finiteSieveBlocks, block.Geometry ∧ block.lower ≤ k ∧ k ≤ block.upper :=
   checkBlockGeometry_sound finiteSieveBlocks_checked.2 hlo (by omega)
 
+/-- The integer margin in `bridge.py` bounds the finite multiplier discrepancy after
+clearing its power-of-two denominator. -/
+theorem scaledSieveDiscrepancy_le {k b r m H : Nat} (hkb : k ≤ b)
+    (margin : 2 * r * (b.log2 + 1) + 3 * m + 3 ≤ H) :
+    2 * k ^ (2 * r) * 2 ^ (3 * m + 2) ≤ 2 ^ H := by
+  let bits := b.log2 + 1
+  have hk : k ≤ 2 ^ bits := Nat.le_trans hkb (Nat.le_of_lt Nat.lt_log2_self)
+  calc
+    2 * k ^ (2 * r) * 2 ^ (3 * m + 2) ≤ 2 * (2 ^ bits) ^ (2 * r) * 2 ^ (3 * m + 2) :=
+      Nat.mul_le_mul_right _ (Nat.mul_le_mul_left _ (Nat.pow_le_pow_left hk _))
+    _ = 2 ^ (1 + bits * (2 * r) + (3 * m + 2)) := by
+      change (2 : Nat) ^ 1 * (2 ^ bits) ^ (2 * r) * 2 ^ (3 * m + 2) = _
+      rw [← Nat.pow_mul, ← Nat.pow_add, ← Nat.pow_add]
+    _ ≤ 2 ^ H := by
+      apply Nat.pow_le_pow_right (by decide)
+      rw [Nat.mul_comm bits (2 * r)]
+      change 1 + 2 * r * (b.log2 + 1) + (3 * m + 2) ≤ H
+      omega
+
 end ErdosSelfridgeInterval

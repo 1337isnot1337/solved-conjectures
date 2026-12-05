@@ -2,7 +2,7 @@
 
 ## Erdős–Selfridge least-common-multiple witnesses
 
-Lean proves the binomial witness condition from interval digit tests and Mathlib’s Lucas congruence. The first 200 certificate rows and the small-index computation give exactly three exceptions through index 10,247. A separate theorem verifies that all 740 finite-sieve blocks satisfy the range and separation inequalities and cover their stated range. [Scope and commands](../research/erdos-1095-uniform-lcm/README.md#lean-interval-certificate-checkpoint).
+Lean proves the binomial witness condition from interval digit tests and Mathlib’s Lucas congruence. All 448 rows of the published witness file and the small-index computation give exactly three exceptions through index 100,000. Separate lemmas verify the coverage and geometry of the finite-sieve blocks and turn the integer margin into a bound on the scaled discrepancy. [Scope and commands](../research/erdos-1095-uniform-lcm/README.md#lean-interval-certificate-checkpoint).
 
 ## Erdős’s one-third pinned-distance conjecture
 

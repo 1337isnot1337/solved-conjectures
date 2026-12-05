@@ -2,7 +2,7 @@
 
 ## Erdős–Selfridge least-common-multiple witnesses
 
-Local research checkpoint. Lean classifies the strict least-common-multiple bound through index 10,247, with exactly the exceptions 2, 3 and 6. It also checks the coverage and parameter inequalities for the 740 finite-sieve blocks. The remaining witness rows and the sieve estimates remain outside this check. [Scope and commands](../research/erdos-1095-uniform-lcm/README.md#lean-interval-certificate-checkpoint).
+Research checkpoint. Lean checks all 448 witness rows and classifies the bound through index 100,000, with exactly the exceptions 2, 3 and 6. It also checks the 740 finite-sieve blocks and the arithmetic consequence of the integer margin. The sieve estimates and witness-existence argument beyond 100,000 remain open formalization tasks. [Scope and commands](../research/erdos-1095-uniform-lcm/README.md#lean-interval-certificate-checkpoint).
 
 ## Sagan–Wilson’s plactic coefficient-mode conjecture
 
