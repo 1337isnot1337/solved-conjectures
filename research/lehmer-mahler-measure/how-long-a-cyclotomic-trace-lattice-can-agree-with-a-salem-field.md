@@ -8,6 +8,8 @@ Let $`\lambda=e^H\le B`$ be a Salem number of degree $`2n`$, let $`t=\lambda+\la
 
 In particular the largest cyclotomically reproducible prefix satisfies $`KH=\log(n\delta)+O_B(1)`$, also along any hypothetical sequence with $`\lambda\to1`$. The bounded uncertainty is in logarithmic time $`KH`$. The comparison ring is generally reducible. This result identifies precisely the leading time scale on which the integral trace pairing can agree with a compact spectrum. It does not bound the number of short powers by $`O(\log n)`$.
 
+If each cyclotomic factor can occur at most $`\lceil\log^{30}(3n)\rceil`$ times, the largest reproducible prefix instead satisfies $`KH=\tfrac12\log n+O_B(\log\log(3n))`$ with the same degree and integral trace pairing. At $`KH=a\log n+O_B(1)`$ for fixed $`1/2<a<1`$, the least required multiplicity is $`n^{2a-1+o(1)}`$. [Integer points with bounded multiplicity](multiplicity-in-the-integer-polytope-of-compact-salem-moments.md).
+
 The earlier cyclotomic correction bound permits an arbitrary added degree and gives asymptotics at fixed input. A different construction attains a long prescribed *zero* prefix on nonintegral irreducible inputs. Here the prescribed data are all the actual Newton sums of **each integral Salem input**, the degree is fixed to the native degree, and the integral power lattice is retained. [Cyclotomic correction and the finite Dold construction](the-degree-cost-of-cyclotomic-trace-cancellation.md). [The prescribed-zero construction and its Gram bound](how-many-initial-newton-sums-can-hide-a-salem-pair.md).
 
 ## Uniform cost of the integral construction
