@@ -27,7 +27,7 @@ For a reciprocal trace put $`\Delta_F=|\mathrm{disc}(F)|`$. The trace Vandermond
 ```
 Indeed the row at inverse pair $`i`$ has norm at most $`2\sqrt n\exp((n-1)u_i)`$, where $`u_i`$ is its absolute log radius and $`\sum_i u_i=H`$. Thus an actual denominator already gives an explicit lower bound on $`H`$ in terms of its degree of first appearance. For example, $`2E(n,d)\ge n(n-1)/d-2n`$. For $`d\le cn/\log n`$ and $`c\lt\log2`$, a denominator of two or more forces $`H\ge ((\log2)/c-1)(\log n)/2-O_c(1)`$. This proves the first assertion.
 
-The index exponent can be attained at prime-power depth. For $`W=X^2-X-1`$ and $`t`$ a root of $`W^3-128`$, the index is $`4096=4^{E(6,2)}`$. The five consecutive clearing denominators for $`d=1,\ldots,5`$ are $`1,4,4,16,16`$. In particular $`W(t)/4`$ and $`W(t)^2/16`$ are integers. [Exact Smith computations in the native maximal orders](verify_mixed_conjugate_power_lattices.gp).
+The index exponent can be attained at prime-power depth. For $`W=X^2-X-1`$ and $`t`$ a root of $`W^3-128`$, the index is $`4096=4^{E(6,2)}`$. The five consecutive clearing denominators for $`d=1,\ldots,5`$ are $`1,4,4,16,16`$. In particular $`W(t)/4`$ and $`W(t)^2/16`$ are integers. A further sextic, $`(X^2-2X-4)^3-8192`$, attains $`Q_3=Q_1Q_2=32`$ with $`Q_1=2`$ and $`Q_2=16`$. [Exact Smith computations in the native maximal orders](verify_mixed_conjugate_power_lattices.gp).
 
 ## The native quadratic form on low powers
 
@@ -56,6 +56,8 @@ For $`j\ge1`$ the exact energy of an individual candidate is
                     +\frac4n\sum_i\sinh^2(ju_i).
 ```
 The oscillating term is $`O(j\Delta)=o(1)`$ uniformly in this range. For a Salem number the radial sum reduces to $`\sinh^2(jH)`$. Consequently for the cutoff $`5/2`$ there is an absolute constant $`K`$ such that all $`j\le d`$ with $`2jH\le\log n-K`$ qualify and all with $`2jH\ge\log n+K`$ fail, uniformly for large degree at $`\alpha\le2`$. Distinct signed powers in this list give distinct field elements by the power basis. If $`H`$ is bounded below this gives $`O(\log n)`$ candidates. Conversely on any sequence with $`H\to0`$, the number of qualifying powers divided by $`\log n`$ tends to infinity when $`d=\lfloor(\log n)^2\rfloor`$. Such a sequence must have unbounded degree by finiteness of monic polynomials of bounded degree and measure. This proves the stated equivalence.
+
+The cyclotomic case shows how much the compact spectrum alone permits. For $`t=\zeta_p+\zeta_p^{-1}`$ at an odd prime $`p`$, write $`n=(p-1)/2`$. Every $`C_j(t)`$ for $`1\le j\lt n`$ has mean square exactly $`2-1/n`$, since the sum of a nontrivial additive character over the nonzero residues is minus one. For $`d=\lfloor(\log n)^2\rfloor`$ and large $`n`$, the classification therefore gives exactly $`2d+3`$ native integers at the same cutoff. This exhibits the need for an upper-bound argument that uses the expanding place of a Salem unit.
 
 ## Counting sums of several conjugate hulls
 

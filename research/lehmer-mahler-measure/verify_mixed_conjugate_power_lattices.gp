@@ -112,6 +112,7 @@ native_index(P,wanted,index_wanted,W,h)={
     );
   );
   print("Native degree ",n,", Q_d ",Q,", index ",index,", discriminants ",[F.disc,poldisc(P)]);
+  Q;
 };
 
 main()={
@@ -125,5 +126,12 @@ main()={
   native_index(W^2-32,[1,4,4],16,W,4);
   native_index(W^3-128,[1,4,4,16,16],4096,W,4);
   native_index(W^3-432,[1,6,6,36,36],46656,W,6);
+  \\ Scaling the first sextic generator by two makes degrees one and two
+  \\ both contribute at the same prime to the optimal degree-three denominator.
+  my(U=x^2-2*x-4,P=U^3-8192);
+  my(Q=native_index(P,[2,16,32,256,512],2^27,1,1));
+  my(F=nfinit(P),t=Mod(x,P));
+  require(Q[3]==Q[1]*Q[2] && Q[3]>max(Q[1]^3,Q[2]),"strict mixed-degree denominator gain");
+  require(content(x*U)==1 && denominator(nfalgtobasis(F,t*subst(U,x,t)/Q[3]))==1,"mixed-degree monic witness");
 };
 iferr(main(),err,print(err);quit(1));quit(0);
