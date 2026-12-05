@@ -1,5 +1,9 @@
 # Full formalization campaign
 
+## Erdős–Selfridge least-common-multiple witnesses
+
+Lean proves the source binomial witness condition from the interval digit tests and Mathlib’s Lucas congruence. Batches from the original certificate cover indices 7 through 527. A separate computation proves the least admissible values for indices 2 through 6, giving exactly three exceptions throughout the checked range. [Scope and commands](../research/erdos-1095-uniform-lcm/README.md#lean-interval-certificate-checkpoint).
+
 ## Erdős’s one-third pinned-distance conjecture
 
 Lean proves that, for every sufficiently large planar set with no three collinear or no four cocircular, the average and the maximum number of distinct positive distances from a site both exceed one third of the set size by a fixed positive proportion. The same constants work under either hypothesis. [Proof correspondence](../results/erdos-general-position-pinned-distances/FORMALIZATION.md).
