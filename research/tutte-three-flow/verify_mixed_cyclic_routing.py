@@ -1,7 +1,9 @@
 """Compare cyclic-shore inequalities with every admissible mixed orientation."""
 
 from collections import Counter
+from functools import lru_cache
 from itertools import combinations
+from math import gcd
 
 
 def components(vertices, edges):
@@ -21,6 +23,31 @@ def components(vertices, edges):
                     piece.add(u)
         result.append(piece)
     return result
+
+
+@lru_cache(maxsize=None)
+def has_fair_average(size, choices):
+    """Check the sign cube's centre by exact separating hyperplanes."""
+    if not choices:
+        return False
+    opposite = (1 << size) - 1
+    if any((word ^ opposite) in choices for word in choices):
+        return True
+    # Strict separation from zero scales to a dot product of at least one.
+    constraints = {tuple(1 if word >> j & 1 else -1 for j in range(size)) + (-1,)
+                   for word in choices}
+    for _ in range(size):
+        positive = [row for row in constraints if row[0] > 0]
+        negative = [row for row in constraints if row[0] < 0]
+        reduced = {row[1:] for row in constraints if not row[0]}
+        for u in positive:
+            for v in negative:
+                row = tuple(u[0] * a - v[0] * b for a, b in zip(v[1:], u[1:]))
+                divisor = gcd(*row)
+                if divisor:
+                    reduced.add(tuple(a // divisor for a in row))
+        constraints = reduced
+    return any(constant < 0 for (constant,) in constraints)
 
 
 def check(n, edges):
@@ -110,6 +137,21 @@ def check(n, edges):
                 for tail in pairings(others[:i] + others[i+1:]):
                     yield ((u, v),) + tail
 
+        proper_cuts = [(W, sum(((W >> u) ^ (W >> v)) & 1 for u, v in edges))
+                       for W in range(1, (1 << n) - 1)]
+        for pairing in pairings(sorted(cubic)):
+            if 2 * len(pairing) != len(cubic):
+                continue
+            if all(sum(((W >> u) ^ (W >> v)) & 1 for u, v in pairing) <= cut - 2
+                   for W, cut in proper_cuts):
+                break
+        else:
+            raise AssertionError("No feasible odd-site pairing")
+        for choice in range(1 << len(pairing)):
+            owners = sum(1 << pair[(choice >> i) & 1] for i, pair in enumerate(pairing))
+            assert all((owners | (1 << v)) in robust for v in cubic)
+            stats['independent canonical owner choices'] += 1
+
         for X in elective:
             rank = max((X & mask).bit_count() for mask in robust)
             nX = X.bit_count()
@@ -122,6 +164,30 @@ def check(n, edges):
                 assert any(all(solution & ((1 << u) | (1 << v)) for u, v in pairs)
                            for solution in possible)
                 stats['fixed-site and pair systems'] += 1
+        for fixed in elective:
+            for pairs in pairings([v for v in cubic if not (fixed >> v) & 1]):
+                first = second = 0
+                for u, v in pairs:
+                    first |= 1 << u
+                    second |= 1 << v
+                omitted = cubics ^ (fixed | first | second)
+                choices = []
+                for word in range(1 << len(pairs)):
+                    selected = sum(1 << pair[(word >> j) & 1] for j, pair in enumerate(pairs))
+                    if fixed | selected in robust:
+                        choices.append(word)
+                fair = has_fair_average(len(pairs), tuple(choices))
+                failures = [k for mask, cut, k in cut_tests
+                            if (fixed & mask).bit_count() - (omitted & mask).bit_count()
+                            > cut + 2 - 2*k]
+                assert fair == (not failures), (edges, fixed, pairs)
+                if fixed.bit_count() <= width:
+                    assert fair == (omitted.bit_count() >= fixed.bit_count() - 2)
+                if fixed.bit_count() <= 2*width - 2:
+                    assert all(k <= 1 for k in failures)
+                stats['fair owner distributions checked'] += 1
+                if not fair:
+                    stats['infeasible fair distributions'] += 1
     return stats
 
 

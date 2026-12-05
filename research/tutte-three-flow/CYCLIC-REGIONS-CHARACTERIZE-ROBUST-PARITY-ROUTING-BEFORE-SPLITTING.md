@@ -72,7 +72,44 @@ For the entire cubic set of order $n_3\ge2$ equality follows by taking $W=V(H)$.
 
 The prescribed sites $Z$, with $|Z|\le3$, are independent. Any $j$ of the disjoint pairs together with $Z$ contain $2j+|Z|$ distinct candidates, whose rank is at least $j+|Z|$ by the bound. The pairs therefore satisfy all independent-transversal inequalities after contracting $Z$. The limitation on fixed sites is sharp already on the four-vertex complete graph: protecting all four allows the consistent all-odd prescription, but four indegrees of one sum to only four on six edges.
 
-When at most two sites are fixed, the representative of each pair can also be made fair. Give the fixed sites weight one, both members of each pair weight one half, and all others zero. On a subset of $m$ sites the weight is at most $m$ and at most $m/2+1$, so it satisfies every rank inequality of the protection matroid. It also satisfies the partition matroid inequalities of at most one member per pair. By integrality of the intersection of the two independent-set polytopes this vector is a convex combination of common independent sets. The fixed sites have weight one and each pair has total weight one, so every set in the combination contains all fixed sites and exactly one member of each pair. Each possible owner is selected with marginal probability one half. [Edmonds' matroid intersection polytope](https://doi.org/10.1007/3-540-36478-1_2).
+## A pairing whose owners can be chosen independently
+
+There is a single pairing $Q$ of all cubic sites, depending only on the bridgeless graph, such that **every choice of one member per pair is robust, even after adding any one other cubic site**. This gives a distribution on just two complementary selections for an arbitrary prescribed pairing, and independent choices on $Q$ itself.
+
+Use the global case of Nash-Williams' odd-vertex-pairing theorem: a connected bridgeless graph has a pairing of its odd sites such that $|\delta_Q(C)|\le |\delta_H(C)|-2$ for every proper nonempty shore $C$. The pairs need not be edges of $H$. [Király and Szigeti, Claim 4 and Theorem 7](https://pagesperso.g-scop.grenoble-inp.fr/~szigetiz/articles/kisz19.pdf).
+
+Give the members of every $Q$-pair opposite signs, in any order. For a nonempty proper $W$, each component $C$ of $H-W$ has absolute sign sum at most $|\delta_Q(C)|$. Summing these bounds and using the zero total on $V$ gives
+```math
+ \left|\sum_{v\in W}\sigma_v\right|
+ \le |\delta_H(W)|-2\kappa(H-W).
+```
+For either sign class, the left side bounds its protected excess on $W$. Adding any one site of the other class increases that excess by at most two, so (1) still holds. The full shore passes as well, since the two classes have equal size. In particular, fix one $Q$-pair and keep both its members. All $2^{n_3/2-1}$ choices on the other pairs are robust sets of maximum cardinality.
+
+For a separately prescribed collection of disjoint pairs, complete it arbitrarily to a pairing $P$ of all cubics. If two additional sites must be protected in both lists, pair those two sites together when completing $P$. Alternate signs on the even circuits of $P\cup Q$, retaining both copies of any common edge. Either sign class is a transversal of $P$ and of $Q$. It can gain the other fixed site when there are two, or the sole fixed site if it lacks it. Thus only two complementary choices are needed on the prescribed pairs. A fair coin between them gives every owner marginal one half. More generally each circuit may have its signs reversed independently. These lists are chosen before any of the parity requests.
+
+## Fair choices for an arbitrary prescribed pairing
+
+In a connected bridgeless graph, let $Z$ be fixed cubic sites, choose disjoint pairs of other cubics, and let $O$ consist of all remaining cubics. A distribution on robust sets can include $Z$ always, select one member of every pair with each member equally likely, and omit $O$ always **if and only if** every shore satisfies
+```math
+ |Z\cap W|-|O\cap W|\ \le\ |\delta(W)|+2-2\kappa(H-W).
+ \tag{2}
+```
+In particular, at cyclic edge connectivity $p\ge2$, **any number of pairs allows fair choices with up to $p$ fixed sites**, subject only to the necessary global condition $|O|\ge |Z|-2$. The sets support all future consistent parity requests.
+
+To prove (2), assign a weight $x_v$ of one on $Z$, zero on $O$ and one half on each paired cubic. From the rank formula for $D(X)$, the independent-set polytope of the robust-site matroid on the cubics consists of all $0\le x_v\le1$ satisfying
+```math
+ x(W)\le n_3(W)/2+|\delta(W)|/2+1-\kappa(H-W)
+```
+for every shore. Indeed, necessity follows from the rank of the cubic sites in $W$. Conversely, adding $|X\setminus W|$ to the right side bounds $x(X)$ for any candidate set $X$, and the minimum over $W$ is its rank. The chosen weights satisfy these inequalities precisely under (2). Intersect with the partition matroid allowing at most one member of each pair and unrestricted singleton classes. Edmonds' matroid intersection polytope theorem expresses $x$ as an average of common independent sets. Its weights of zero and one and its total weight one on each pair guarantee the stipulated choices in every set of positive probability. [Edmonds' polyhedral matroid intersection theorem](https://math.mit.edu/~goemans/18438F09/lec12.pdf).
+
+As with (1), it suffices to check cyclic exterior components containing cubic sites, and the full shore. Absorbing an exterior tree $C$ of a proper $W$ decreases the right side of (2) minus its left side by
+```math
+ n_3(C)+|Z\cap C|-|O\cap C|+
+ \sum_{v\in C,\ d(v)\text{ even}}(d(v)-2)\ge0.
+```
+An exterior component with only even sites has at least two attachments in a bridgeless graph, and absorption again cannot increase the slack. A forest shore with connected exterior passes since its boundary is at least its number of cubics. For $k\ge2$ cyclic exterior components, $|\delta(W)|\ge kp$, so the right side is at least $(p-2)k+2$. The full shore gives exactly the global condition. It follows also that for $|Z|\le 2p-2$ the only additional checks required are single cyclic cuts. For three fixed cubics in an arbitrary bridgeless graph the only possible obstruction is a shore containing all three, excluding every omitted cubic, whose exterior components each have exactly two attachments.
+
+Both thresholds are sharp on the hub graphs below. In the two-hub graph place $p+1$ fixed and one paired cubic at the first hub, and $p-1$ omitted cubics and its partner at the second. The first shore fails (2) by one. In the three-hub graph place $2p-1$ fixed and one paired cubic at the middle hub. Pair it with one cubic at an end and omit every other end cubic. Any single-cut test passes because $2p-1$ edge-disjoint paths can match the fixed sites to the omitted sites through the hubs. The middle shore has boundary $2p$ and two exterior components, and fails (2) by one.
 
 ## When only one cyclic cut can matter
 
