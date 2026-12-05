@@ -1,6 +1,6 @@
 # Protecting triangle banks by unused ears on a physical spanning forest
 
-For a globally minimum simple quintic four-edge-connected three-flow counterexample, consider any connected component of the union of its triangle banks. Let $`c`$ count its banks, $`h`$ be the cycle rank of its bank–site incidence graph, and $`N_5`$ count the sites of degree five inside one bank. **There is an incidence spanning tree reserving an unused ear at at least $`h-N_5`$ distinct banks.** Arbitrarily prescribed balanced transfers routed on that tree are physically realizable at every such bank. With no degree-five bank site the tree protects at least $`h`$ distinct banks at once. [Bank decomposition and incidence rank sparsity](THREE-BARE-EDGES-AND-A-BOUND-ON-ALL-NONDIAMOND-TRIANGLE-BANKS.md).
+For a globally minimum simple quintic four-edge-connected three-flow counterexample, consider any connected component of the union of its triangle banks. Let $`c`$ count its banks, $`h`$ be the cycle rank of its bank–site incidence graph, and $`N_5`$ count the sites of degree five inside one bank. **There is an incidence spanning tree reserving an unused ear at at least $`h-\lfloor N_5/2\rfloor`$ distinct banks.** Arbitrarily prescribed balanced transfers routed on that tree are physically realizable at every such bank. With at most one degree-five bank site the tree protects at least $`h`$ distinct banks at once. [Bank decomposition and incidence rank sparsity](THREE-BARE-EDGES-AND-A-BOUND-ON-ALL-NONDIAMOND-TRIANGLE-BANKS.md).
 
 When just one bank is unprotected, failure across every signing has an exact criterion in terms of its faces. In particular its face adjacency graph must have a perfect matching. If two banks are unprotected and their colour moments are both nonzero linear forms on the bare currents, just one type of sign conflict can prevent a simultaneous repair.
 
@@ -20,12 +20,20 @@ e=2m-3s_I-2s_D+\sum_B g_B-p .
 ```
 A selected bank still receives $`2-2s_B+g_B`$ arcs and sends none. An intact bank has outgoing minus incoming degree $`3s_B-g_B`$. A private ear accepts only one arc and a private non-ear supplies one. Every degree-four or degree-five bank site is private. A degree-four or degree-five site's source arc remains attached to its bank even if that bank is selected. Hence the correction $`\sum_B g_B-p`$ is at most the number $`z`$ of degree-five bank sites in this component.
 
-It follows that $`m-1\ge s_I-z`$. Indeed $`2m\ge3s_I-z`$, which is strictly greater than $`2s_I-2z`$ if $`s_I+z>0`$. When both vanish, $`m=0`$ would leave the component without any deleted arc entering or leaving it. Connectedness and $`L\ge2`$ rule this out. Across the remaining components $`\sum m=L+|W|-t`$, while $`\sum s_I=s-\sum_{B\in W}s_B`$. Restoring the $`t`$ isolated nodes to the component count and using the cographic rank formula therefore gives
+For a remaining component with $`r>0`$ banks, write $`d`$ for its number of selected banks and $`l=m-d`$ for its terminal sinks. Its internal arcs count $`2(r-d)+s_I`$ plus one for every private source leaf. Subtracting its vertices and adding one gives cycle rank $`r-2d-l+s_I+1`$. The full physical incidence graph of those $`r`$ banks contains all these cycles: expand the suppressed ordinary arcs and reinstate missing incidences. This bank collection is connected, so incidence sparsity bounds its rank by $`r-1`$. Hence $`m+d\ge s_I+2`$. A component with no banks is a single terminal sink and has $`m=1,s_I=0`$.
+
+The positive shortfall $`u=s_I-m+1>0`$ in any one component requires $`d\ge u+1`$ and $`m\ge u+1`$. Nonnegativity of $`e`$ in the degree sum therefore gives
 ```math
-r^*(E_W)\ge |W|-(c-h)-N_5 .
+z\ge 3s_I+2s_D-2m=m+3u-3+2s_D\ge4u-2 .
+```
+In particular $`z\ge2u`$. Summing over the disjoint components bounds the total positive shortfall by $`\lfloor N_5/2\rfloor`$. Across the remaining components $`\sum m=L+|W|-t`$, while $`\sum s_I=s-\sum_{B\in W}s_B`$. Restoring the $`t`$ isolated nodes to the component count and using the cographic rank formula gives
+```math
+r^*(E_W)\ge |W|-(c-h)-\lfloor N_5/2\rfloor .
 ```
 
-The independent-transversal theorem with deficiency gives at least $`h-N_5`$ distinct banks whose representative outgoing arcs can be deleted together without disconnecting the network. Extend this cographically independent set to a basis; deleting that basis leaves a spanning tree. Each represented bank has zero demand at the selected ear for every transfer routed on the tree. A missed demand at a triangle-tree must have every face coefficient nonzero in the kernel of the colour moment, whereas an ear belongs to just one face. Its zero demand therefore suffices for all transfers through that bank. The tree need not realize arbitrary prescribed demands at the unprotected banks. [Exact local boundary and face coordinates](EXACT-TERNARY-BOUNDARIES-ON-A-SPANNING-TRIANGLE-TREE.md).
+If an incidence component contains exactly two saturated sites and the tree cannot protect $`h`$ banks, take a bank subset failing the independent-transversal test at that rank. Some deletion component has $`u=1`$. Then $`z=2,m=d=s_I=2,l=s_D=e=0`$ by the same inequalities; there are no private degree-two or degree-three sites there. Two selected two-ear banks send four arcs out of this region. At four bare edges the two saturated sites account for all private sites, so the region contains no physical bare endpoint. With only one saturated site no such loss of rank can occur.
+
+The independent-transversal theorem with deficiency gives at least $`h-\lfloor N_5/2\rfloor`$ distinct banks whose representative outgoing arcs can be deleted together without disconnecting the network. Extend this cographically independent set to a basis; deleting that basis leaves a spanning tree. Each represented bank has zero demand at the selected ear for every transfer routed on the tree. A missed demand at a triangle-tree must have every face coefficient nonzero in the kernel of the colour moment, whereas an ear belongs to just one face. Its zero demand therefore suffices for all transfers through that bank. The tree need not realize arbitrary prescribed demands at the unprotected banks. [Exact local boundary and face coordinates](EXACT-TERNARY-BOUNDARIES-ON-A-SPANNING-TRIANGLE-TREE.md).
 
 ## Exact failure at one unprotected bank
 

@@ -27,7 +27,7 @@ def route(arcs, sources, sinks):
         residual[v].append((w, index, False))
         residual[w].append((v, index, True))
     used = set()
-    for _ in range(4):
+    for _ in sinks:
         incoming = {-1: None}
         queue = deque([-1])
         while queue and -2 not in incoming:
@@ -92,9 +92,21 @@ def realize(arcs, sources, sinks, banks, used, pairs):
         assert tuple(v % 3 for v in row) in DIAMOND
     spine_signs = [sum(values.get(i, 0) for i in entering[v]) for v in sinks[-2:]]
     if pairs[-1] == tuple(sinks[-2:]):
+        assert spine_signs[0] == -spine_signs[1] and spine_signs[0] != 0
         for sign in (-1, 1):
             row = [sign, -sign, *spine_signs]
             assert tuple(v % 3 for v in row) in DIAMOND
+        # Four individual cut-wire currents, two at each retained spine.
+        for wires in product((-1, 1), repeat=4):
+            if sum(wires) % 3:
+                continue
+            for reversal in (-1, 1):
+                current = (sum(wires[:2]) + reversal * spine_signs[0]) % 3
+                if current:
+                    assert (current + sum(wires[2:]) + reversal * spine_signs[1]) % 3 == 0
+                    break
+            else:
+                raise AssertionError((wires, spine_signs))
 
 
 def check(banks_count, sink_orders):

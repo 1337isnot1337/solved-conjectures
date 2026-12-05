@@ -82,12 +82,33 @@ def rank_test(regions, rng):
     if h > c-1 or len(components(range(nodes), arcs)) != 1:
         return None
     n5 = sum(bank.count(5) for bank in regions)
+    # Suppressing an ordinary ear-to-spine site preserves all cycles. If
+    # just one of its banks is retained, the missing half is only a leaf.
+    for mask in range(1, 1 << c):
+        subset = {i for i in range(c) if mask >> i & 1}
+        edges = [(u, v) for u, v in arcs if (u >= c or u in subset) and (v >= c or v in subset)]
+        active = subset | {v for edge in edges for v in edge}
+        cycles = len(edges) - len(active) + len(components(active, edges))
+        if cycles >= len(subset):
+            return None
+
     deficiency = 0
     for mask in range(1 << c):
         ordinary = [(u,v) for u,v in arcs if u >= c or not mask >> u & 1]
-        rank = len(arcs)-len(ordinary)+1-len(components(range(nodes), ordinary))
+        pieces = components(range(nodes), ordinary)
+        rank = len(arcs)-len(ordinary)+1-len(pieces)
         deficiency = max(deficiency, mask.bit_count()-rank)
-    assert deficiency <= c-h+n5
+        sinks = {v for v in range(c, nodes) if all(v != u for u, _ in arcs)}
+        for piece in pieces:
+            banks = [v for v in piece if v < c]
+            chosen = [v for v in banks if mask >> v & 1]
+            intact = [v for v in banks if v not in chosen]
+            source_units = sum(regions[v].count(2)-2 for v in intact)
+            m = len(piece & sinks) + len(chosen)
+            loss = source_units - m + 1
+            if loss > 0:
+                assert sum(regions[v].count(5) for v in banks) >= 4*loss-2
+    assert deficiency <= c-h+n5//2
     return h-(c-deficiency)
 
 
