@@ -1,0 +1,94 @@
+# Full five-flow boundary support of near-bipartite cubic fragments
+
+Let $`H`$ be a finite connected loopless graph cubic when its $`p`$ sockets are counted, one per owner. A boundary word gives every outward socket a nonzero residue modulo five. Balance means its sum is zero modulo five. The following conditions certify **simultaneous extension of every balanced word** by nowhere-zero currents on the ordinary edges.
+
+Choose vertex signs $`\chi=\pm1`$ for which the $`\tau`$ monochromatic ordinary edges form a matching. A maximum cut has this matching property. Put
+```math
+                R=\lfloor\tau/3+8p/15\rfloor,\qquad W=\lceil(5\tau+8p+25R)/4\rceil.       \tag{FB1}
+```
+Reserve $`R`$ ordinary four-vertex paths in properly colored regions. Neither of the two consecutive length-two subpaths of a reserve path may belong to a four-cycle. The designated objects are the monochromatic edges, the individual socket owners and the reserve paths. Distance between objects means minimum ordinary-graph distance between their vertex sets. Either separation hypothesis suffices.
+
+- Give the edge, socket and path objects respective weights ten, twenty and forty. Every two distinct objects have distance at least a quarter of their combined weights. In particular uniform distance twenty suffices.
+- The socket and path objects have distance at least $`\max(3,W+p)`$ from one another and from every monochromatic edge. The original monochromatic edges may occur arbitrarily close together.
+
+For a shore $`S`$, let $`d(S)`$ be its ordinary cut width, $`i(S)`$ the number of endpoints of monochromatic edges it contains, $`h(S)`$ its number of sockets and $`u(S)`$ the number of reserve paths it meets. Put $`B(S)=5i(S)+16h(S)+40u(S)`$. The cyclic hypothesis is that every ordinary bond with cycles on both shores satisfies
+```math
+        4d(S)\ \ge\ \min\{4W,\ B(S),\ B(V(H)\setminus S)\}.            \tag{FB2}
+```
+In particular cyclic edge connectivity at least $`W`$ suffices, and $`W\le\lceil(10\tau+16p)/3\rceil`$. Narrow cyclic cuts away from the designated objects need no width bound. Steffen's published closed-graph theorem gives five-flow existence when each cut separating odd circuits of a minimum two-factor has size at least $`5\omega/2-3`$. The assertion here prescribes all magnitudes and signs at arbitrarily many sockets. [Steffen, *Tutte's 5-flow conjecture for highly cyclically connected cubic graphs*](https://doi.org/10.1016/j.disc.2009.03.014).
+
+## Choosing the vertex signs for a prescribed word
+
+Write each socket residue as its unique odd representative $`b_i\in\{-3,-1,1,3\}`$. We need signs $`\sigma_v`$ of total $`t=\sum_i b_i/5`$. The signed sum of ordinary odd representatives at a vertex must then be $`5\sigma_v`$ minus its outward socket current. A solution with ordinary magnitudes at most three exists exactly when
+```math
+          \left|5\sum_{v\in S}\sigma_v-\sum_{i\in S}b_i\right|
+                   \le 3d(S) \quad\text{for every shore }S.            \tag{FB3}
+```
+In fixed directions write each ordinary value as $`-3+2z`$ with $`0\le z\le3`$. The vertex equations have integral right sides after dividing by two, since the requested divergence has the parity of the ordinary degree. Integral incidence feasibility gives (FB3) and reduction modulo five gives the physical flow. A failed inequality can be witnessed on a bond. Take a violating connected component of a shore, then a violating connected component of its complement, using total demand zero. The complement of this last component is connected. [The cubic odd representatives and balanced valuation](ALL-PRIVATE-PUNCTURES-OF-A-FIVE-FLOW-BISECTION.md).
+
+At a socket flip its owner's sign just when $`b_i=-3\chi_i`$. Write $`\epsilon_i=-2\chi_i`$ for that sign change and zero otherwise. By the signed cubic degree sum,
+```math
+  \sum_v\chi_v=\frac{2}{3}\sum_{e\ {\rm monochromatic}}\chi_e+
+                        \frac13\sum_i\chi_i .
+```
+Here $`\chi_e`$ is the common sign of the ends. The four possibilities for $`(\chi_i/3+\epsilon_i-b_i/5)/\chi_i`$, in order $`b_i/\chi_i=3,1,-1,-3`$, are $`-4/15,2/15,8/15,-16/15`$. Thus the difference from the required total after the socket changes has absolute value at most $`2\tau/3+16p/15`$. It is even, since $`5t`$, $`p`$ and the order have the same parity. At most $`R`$ additional changes by two suffice. Flipping all signs on a properly colored two-edge path changes the total by twice its old middle sign. The two middle vertices of each reserve four-vertex path have opposite old signs, so either correction is available. Use distinct reserve paths until the total is $`t`$.
+
+## Loads on a cut
+
+Triple the currents. As a comparison assign five units from positive to negative on each properly colored ordinary edge of the original coloring, and zero on the monochromatic edges. On the two edges of each flipped path reverse these comparison currents. Their magnitudes remain five. Relative to the resulting comparison the required extra vertex divergence is a sum of the following integer loads.
+
+- Each endpoint of an original monochromatic edge contributes $`5\chi_v`$.
+- Each socket contributes $`5\chi_i+15\epsilon_i-3b_i`$. In the order above, in units of $`\chi_i`$, these loads are $`-4,2,8,-16`$.
+- A flipped path contributes $`20s,-10s,20s`$ at its consecutive vertices, where $`s`$ is its old middle sign. The vertex sign changes contribute $`30s,-30s,30s`$ before reversing the comparison edges. Reversal increases the comparison divergence by ten units of $`s`$ at each end and decreases it by twenty at the middle.
+
+The total load is zero. The absolute value on $`S`$ is at most $`B(S)`$, since any subset of one path carries at most 40 in absolute value. It is also at most $`B(V(H)\setminus S)`$. Half the total variation gives the further bound $`5\tau+8p+25R\le4W`$. On every edge there is room for a change by four units in either direction from the comparison to the allowed interval $`[-9,9]`$. Therefore (FB3) holds on every cut on which four times its width covers any of these three bounds. This proves the cyclic-bond assertion.
+
+## Tree shores
+
+A connected induced tree $`S`$ of order $`v`$ with $`h`$ sockets has ordinary width $`d=v+2-h`$. Under the first separation hypothesis suppose $`S`$ meets $`k\ge2`$ objects. Choose one tree vertex in each. An Euler tour of the doubled tree encounters the chosen vertices in some cyclic first-visit order. The sum of the distances between successive representatives is at least half the total weight $`L`$ of these objects. Hence $`4(v-1)\ge L`$. A monochromatic edge costs at most ten, a socket at most sixteen and a path at most forty. The extra four units in the socket weight pay its loss of one unit of ordinary width. Consequently $`4d\ge B(S)`$, with the endpoint contributions counted as above.
+
+Under the second separation hypothesis a tree containing a socket or path object and any other object has $`v\ge W+p+1`$ and $`d\ge W`$. A tree meeting only original monochromatic edges may contain any number of them. For either hypothesis it remains to treat trees with no changed objects and no sockets, trees meeting just one path object, and trees meeting just one socket object.
+
+For a socket-free tree let $`x,y`$ be its numbers of majority and minority vertices in the final signs. Let $`e_A,e_B`$ be its internal monochromatic edge counts of the two colors, and $`c_B`$ the number of ordinary boundary edges incident with a minority vertex of the tree. The tree edge count and the minority degree sum give
+```math
+              x=4y+2+(2e_A-x)-2e_B-2c_B.                              \tag{FB4}
+```
+When its internal monochromatic edges form a matching, $`2e_A-x\le0`$. This proves $`5(x-y)\le3(v+2)-2`$, and covers trees affected only by the original matching, including a tree meeting just an unused reserve.
+
+A tree meeting one flipped path and no other object was originally properly colored internally. After the flip its monochromatic edges lie in at most two disjoint three-vertex stars of one color and one edge of the other. The stars cannot share an outside neighbor, by the exclusion of a four-cycle through the path. For (FB3) to fail would require $`x\ge4y+4`$. By (FB4) this requires $`2e_A-x\ge2`$. Each full three-vertex star contributes one to this last difference, each isolated vertex contributes minus one, and every two-vertex component contributes zero. Thus both stars are present, there are no majority isolates, and all majority vertices belong to the stars. In particular $`x=6`$. Then $`x\ge4y+4`$ forces $`y=0`$, which contradicts connectedness of two disjoint stars. A lone sign flip in a clean cubic region would instead create a four-vertex monochromatic star violating the valuation.
+
+On a tree meeting just one socket the load has magnitude at most 16. If $`d\ge4`$ this suffices. Otherwise $`d=v+1`$ and the tree is the owner alone or the owner and one neighbor. Loads of magnitude at most eight fit both cuts. The only other load is $`-16\chi_i`$. On a proper edge leaving a vertex of sign $`\chi_i`$ the comparison has current $`5\chi_i`$ outward, so it has room for 14 units in the direction $`-\chi_i`$. At width two both edges touch the owner. At width three one touches the owner and two touch its opposite-sign neighbor, providing $`14+4+4=22`$ units. This proves (FB3) also in the last case.
+
+## A lower bound for each boundary count
+
+More generally reserve $`K\ge R`$ paths, count all of them in $`u(S)`$ and replace $`W`$ throughout by $`W_K=\lceil(5\tau+8p+25K)/4\rceil`$. For a fixed word let $`d`$ be half the remaining required change of the total sign after the socket corrections. Every choice of path corrections from $`\{-1,0,1\}^K`$ having sum $`d`$ gives the required total. The cut proofs above apply to all these choices, since their total path load has variation at most $`50K`$. Distinct correction vectors give different vertex signs on some reserve path. In a fixed modular flow each edge has a unique odd representative of magnitude at most three, so the signed sum at a vertex uniquely recovers its vertex sign. Thus the boundary count satisfies
+```math
+                    T_H(b)\ge[z^d](z^{-1}+1+z)^K.
+```
+One can fix $`|d|`$ paths to make the required signed change, and for each pair of remaining paths independently choose no change or opposite changes in either order. This gives at least $`3^{\lfloor(K-|d|)/2\rfloor}`$ flows. In particular if $`K\ge2R`$, every balanced boundary coefficient is at least $`3^{\lfloor K/4\rfloor}`$. Upon gluing any second fragment, every flow of that fragment with all sockets nonzero therefore has at least this many distinct completions.
+
+## Gluing and examples of unbounded socket number
+
+When a fragment satisfying these conditions is contracted to one vertex in a larger graph, every five-flow of the contraction extends across the original fragment with its given seam values. The boundary received from the contraction is balanced. In particular a smallest cubic counterexample cannot have such a connected cyclic shore with connected exterior and at least three sockets. Replace the shore by a trivalent tree on the same sockets. Each tree edge separates nonempty sets of sockets joined through the exterior, and connectivity through the tree preserves alternate paths for old exterior edges. The replacement is bridgeless. The tree uses $`p-2`$ vertices, saving twice the cycle rank of the shore by the cubic degree sum. Its five-flow therefore exists by minimality and gives an extendible boundary word. The local bound (FB2) also permits an arbitrary number of narrow cyclic bonds in parts free of the prescribed data.
+
+## A positive density of freely prescribed seam currents
+
+Say that $`H`$ has edge expansion $`h`$ if every shore of at most half its vertices has ordinary width at least $`h`$ times its order, and take $`0<h\le1`$. In the weighted separation hypothesis, require distance at least $`(w_i+w_j)/(4h)`$ for objects of weights $`w_i,w_j`$. Then **cyclic edge connectivity ten suffices**, independently of the numbers of sockets, monochromatic edges and reserve paths. Indeed take the smaller shore of a cyclic bond. If it meets at least two objects, a spanning tree of that connected shore has a doubled tour giving $`4h(|S|-1)\ge L`$ in terms of their combined weight. Thus $`4d(S)\ge B(S)`$. If it meets just one object, its load bound is at most forty, covered by width ten. A shore meeting none has zero load. This verifies (FB2), including for $`K`$ reserve paths and the full coefficient bound.
+
+In particular there is an absolute $`\alpha>0`$ and arbitrarily large cubic bipartite graphs of order $`n`$ with a matching of $`k\ge\alpha n`$ edges such that the following holds. **Cut all $`k`$ edges. Every balanced word on the $`2k`$ sockets extends. Reconnect the sockets in any pairing whatsoever and independently prescribe any nonzero current on each new seam. Every such prescription has at least $`3^{\lfloor 3k/4\rfloor}`$ distinct modular five-flow completions.**
+
+To construct the examples, start with cubic bipartite graphs of fixed expansion $`h_0>0`$ and sufficiently high fixed girth $`g`$, with order tending to infinity. One can use random lifts of a fixed simple cubic bipartite base. The nontrivial upper adjacency spectrum is bounded away from three with probability tending to one, and every fixed girth target has positive limiting probability. The expansion constant can be fixed before choosing the girth target. [Random lifts and simultaneous fixed-girth expansion](A-CONNECTED-TERNARY-SUPPORT-CAN-FAIL-EVERY-PARITY-AT-HIGH-CYCLIC-CONNECTIVITY.md#arbitrarily-high-girth-and-cyclic-edge-connectivity).
+
+Take $`h=\min(1,h_0/2)`$ and $`g>1+10/h`$. Select $`k`$ matching edges and $`3k`$ reserve paths with distinct objects originally at distance at least $`D=\lceil\max(20/h,4/h_0)\rceil`$. This is possible for $`k`$ a positive constant times $`n`$: greedily choose disjoint separated four-vertex paths, keeping just one of their middle edges on one quarter of them. In a connected cubic graph of this girth, any vertex lies on a four-vertex path. Each choice excludes only a bounded-radius neighborhood of bounded size. After deletion, the two socket owners formerly joined by one edge have distance at least $`g-1`$, which exceeds the required $`10/h`$. Distances between different original objects can only increase.
+
+The fragment retains expansion $`h`$. For a connected smaller-side set $`S`$ touching $`j\ge2`$ distinct deleted edges, choose one touched endpoint per edge. The doubled spanning-tree tour gives $`jD\le2(|S|-1)`$. Thus deletion costs at most $`j\le h_0|S|/2`$ crossing edges. If $`j\le1`$, the loss is at most one, which again suffices when $`|S|\ge2/h_0`$. For smaller nonempty sets the remaining width is at least one, since a connected cubic bipartite graph is bridgeless (each edge lies in a union of two color classes of a three-edge-coloring). Summing over connected components proves expansion on arbitrary smaller shores and also proves connectivity. Every cyclic shore contains at least $`g`$ vertices, so the fragment has cyclic width at least $`hg>10`$. Here $`\tau=0`$, $`p=2k`$ and $`K=3k\ge 2\lfloor16k/15\rfloor=2R`$. The coefficient estimate applies to every balanced word. Any pairing carrying prescribed seam currents induces such a word, with opposite currents at the two sockets of each pair.
+
+For example take random lifts of $`K_{3,3}`$. The inequality $`2\sqrt2<17/6`$ gives an adjacency upper bound $`17/6`$ on the orthogonal complement of the constants with probability tending to one, retaining the old spectrum. The centered shore indicator then gives $`h_0=1/12`$. One can take $`h=1/24`$, $`g=242`$ and $`D=480`$. In a maximal family of separated four-vertex paths, balls of radius $`D+3`$ around their vertices cover the graph: any uncovered vertex admits a path through it at distance at least $`D`$ from the others. A cubic ball of radius $`r`$ has at most $`3\cdot2^r-2`$ vertices. Keeping one deletion per four paths yields $`k\ge n/(48\cdot2^{483})-1`$, so $`\alpha=2^{-490}`$ suffices for all sufficiently large graphs of the family.
+
+## Closed graphs of circular flow number five and linear oddness
+
+Take $`k`$ divisible by three, discarding at most two candidate deletions in the construction. Attach a copy of the Petersen graph minus one vertex to each triple of sockets, in arbitrary groups and orders. There are $`m=2k/3`$ such pieces. Each prescribed balanced nonzero triple on a piece is a scalar multiple of a permutation of $`(1,1,-2)`$. A Petersen five-flow supplies one such triple, and the stabilizer of the deleted vertex permutes its three neighbors transitively, so the exceptional entry can occupy any specified slot. For instance in the two-subsets model of the Petersen graph the three neighbors are the two-subsets of the remaining three elements. The piece therefore realizes every balanced triple. Fix these triples independently across all pieces. The full-boundary theorem provides at least $`3^{\lfloor3k/4\rfloor}`$ completions for each choice. Conversely any circular flow on the closed graph restricts to a circular flow on the Petersen graph by restoring the removed vertex of one piece. Conservation holds there by summing over its opposite shore. Thus the circular flow number is exactly five. [Petersen flows and restriction across a three-edge seam](A-CONNECTED-TERNARY-SUPPORT-CAN-FAIL-EVERY-PARITY-AT-HIGH-CYCLIC-CONNECTIVITY.md#an-example-of-circular-flow-number-exactly-five).
+
+Every two-factor of the closed graph contains at least one entirely internal odd circuit in each piece. If the two-factor misses the three seam edges, its internal cycles cover nine vertices. If it uses two seam edges, closing their internal path through the removed vertex gives a two-factor of the Petersen graph. Its two cycles are pentagons, and one remains internal to the piece. These are the only possibilities by cut parity. The closed graph has oddness at least $`m`$, linear in its order, with three-edge cuts separating these odd circuits. For large $`m`$ this violates the cut width hypothesis of Steffen's closed-graph theorem on every minimum two-factor. The prescribed extension and multiplicity nevertheless hold. [The Petersen two-factors](MATCHING-CIRCUITS-AND-A-LINEAR-SIGNED-GRAPH-CORE.md).
+
+The [standalone verifier](verify_full_cubic_boundary_support.py) checks the socket and path load bounds and reconstructs exact physical flows on a 72-vertex fragment of the periodic hexagonal lattice. Its two deleted edges give four sockets. Its 52 balanced words give 140 distinct physical witnesses under the indicated sign changes and integral transshipments. This finite fragment also illustrates extension at smaller separation distances.
