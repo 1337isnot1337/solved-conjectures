@@ -1,0 +1,487 @@
+# An exact shortest perpendicular return in a marked Salem orbifold
+
+Let $`\phi=(1+\sqrt5)/2`$, $`F=\mathbb Q(\phi)`$ and $`t=1+\phi`$.
+Let $`\lambda>1`$ satisfy $`\lambda+\lambda^{-1}=t`$, put
+$`E=F(\lambda)`$, and take the lattice
+$`M=O_E\perp\mathbb I`$ with quadratic form $`N_{E/F}\perp N_B`$,
+where $`\mathbb I`$ is the icosian maximal order. Use the time-preserving
+proper integral isometry group, as in the [marked quotient and axis
+stabilizers](joint-binary-quaternion-packet.md#2-joint-axes-on-the-actual-compact-quotient).
+
+In this example the marked packet has a single unoriented geometric
+record. Its shortest perpendicular return between distinct lifts has
+length
+```math
+ \sigma=\mathop{\rm arcosh}(1+2\phi).
+ \tag{IS1}
+```
+At this length there is exactly **one ordered orbit** of common
+perpendiculars, of orbifold weight $`1/120`$. There are 120 different
+lifted returns realizing it at the same initial point. In particular
+the supremal embedded open-tube radius of this marked geodesic in the
+orbifold sense is $`\sigma/2`$. The lower bound and the classification
+of equality follow from the binary trace dual. An exact finite
+enumeration gives an independent check.
+
+## Field and geometric record
+
+At the other real place $`t'=2-\phi`$ is in $`(0,2)`$. Thus the
+quadratic over $`F`$ is irreducible and $`\lambda`$ is a quartic Salem
+number. Put $`\delta=t^2-4=3\phi-2`$. Its absolute field norm is 11.
+The discriminant of $`O_F[\lambda]`$ is therefore squarefree as an
+ideal, so $`O_E=O_F[\lambda]`$. The signed absolute discriminant is
+$`-275`$, and the signature is $`(2,1)`$. Minkowski's ideal class bound
+$`(4! / 4^4)(4/\pi)\sqrt{275}<2`$ gives ordinary class number one.
+Every fractional norm-one ideal is $`J/\bar J`$ by the split valuations;
+since $`J`$ is principal, the quotient has a generator of norm one.
+This gives one binary label. The icosian proper norm genus has one
+class by the one-sided ideal and unit argument in MG. All distinct
+axis lifts are ultraparallel by AX1, since $`4^2>11`$.
+[Binary and quaternion labels](counting-marked-salem-geodesics.md#five-exactly-counted-examples).
+[Arithmetic separation](integral-norm-plane-projections-and-explicit-collars.md).
+
+## An integral reflection attaining the distance
+
+Use the full polar form $`B_Q(v,w)=Q(v+w)-Q(v)-Q(w)`$. For a vector
+$`z`$ with $`Q(z)=1`$, the reflection $`r_z(v)=v-B_Q(v,z)z`$ preserves
+the integral lattice. Take
+```math
+ x=\phi(\lambda-1),\quad N_E(x)=-\phi,\qquad
+ z=(x,\phi 1_B),\quad w=(0,1_B),\quad \gamma_0=r_zr_w .
+```
+Both reflection vectors have norm one. Their product is proper and
+preserves the primary sheet. Put $`e=x/\sqrt{\phi}`$ and choose the
+sheet containing $`e`$. The spacelike binary vector $`1+\lambda`$
+is orthogonal to $`x`$. The isometry fixes this vector and sends $`e`$ to
+```math
+ (1+2\phi)e+2\phi\sqrt{\phi}\,1_B .
+```
+Thus the two geodesics have the same unit spacelike tangent at the
+two displayed timelike feet. For points with respective parameters
+$`a,b`$, the hyperbolic cosine of their distance equals
+$`\cosh(a-b)+2\phi\cosh a\cosh b`$. This proves the upper bound
+$`\cosh\sigma\le H=1+2\phi`$. On the binary block the two columns of
+$`\gamma_0`$ in the basis $`1,\lambda`$ give
+```math
+ C_0=\begin{pmatrix}1+\phi&-\phi\\-\phi&1+\phi\end{pmatrix}.           \tag{IS2}
+```
+Indeed $`B_Q(1,x)=1`$ and $`B_Q(\lambda,x)=-1`$. Their quaternion
+components are $`-\phi 1_B`$ and $`\phi 1_B`$.
+
+## An integral constraint on every self-return
+
+Let $`p`$ project to the binary space and denote by $`C`$ the matrix
+of $`p\gamma|_E`$ for an integral isometry. Write its columns as
+$`v,w'`$, viewed as elements of $`O_E`$, and write the quaternion
+components of $`\gamma(1),\gamma(\lambda)`$ as $`b_0,b_1`$. Define
+```math
+ s=1-N_E(v),\qquad u=1-N_E(w'),\qquad z_1=t-B_Q(v,w').
+```
+These equal $`N_B(b_0),N_B(b_1),B_Q(b_0,b_1)`$, respectively. Thus
+$`s,u,4su-z_1^2`$ are nonnegative at both real embeddings.
+
+There is an additional integral constraint. The isometry preserves the
+relative full-polar dual lattice $`M^\#=\{x:B_Q(x,M)\subset O_F\}`$.
+Its quaternion summand equals $`\mathbb I`$: at every finite place the
+order is a matrix maximal order, and the determinant polar form pairs
+matrix units unimodularly. Its binary summand contains
+$`(2\lambda-t)/\delta=1/(\lambda-\lambda^{-1})`$. Indeed the full polar
+pairings of this element with $`1,\lambda`$ are $`0,-1`$ (changing its
+sign changes the second pairing). Consequently
+```math
+ \frac{2b_1-t b_0}{\delta}\in\mathbb I,\qquad
+ \frac{4u+t^2s-2t z_1}{\delta^2}\in O_F.                             \tag{IS3}
+```
+The first inclusion exemplifies a constraint for every finite-split
+maximal-order model. The quaternion projection of the image of the
+binary trace-dual lattice under any marked isometry is integral in the
+target quaternion lattice. One can use a local basis for the actual
+binary dual when $`O_E`$ is larger than the order generated by the
+chosen unit. [Icosian order and its norm form](https://arxiv.org/pdf/math/0702448#page=4).
+[Quaternion trace duality](https://jvoight.github.io/quat-book.pdf#page=261).
+
+## Why every shorter return is impossible
+
+Every totally positive $`a+b\phi\in O_F`$ whose conjugate is less than
+$`1/3`$ has primary value at least $`\phi^4=2+3\phi`$. Indeed the
+difference of the two values is $`b\sqrt5`$, so $`b<0`$ is impossible
+and $`b=0`$ gives no positive integer below $`1/3`$. A primary value
+below $`\phi^4`$ leaves $`b=1,2,3`$. The least positive compact values
+for these three integers are $`2-\phi,4-2\phi,5-3\phi`$, respectively.
+The first two exceed $`1/3`$, and the third gives primary value
+$`2+3\phi`$. In particular the bound applies with compact upper cutoff
+$`1/(4-t'^2)<1/3`$.
+
+Write $`U=(1-p)\gamma|_E`$, $`C=p\gamma|_E`$. At the primary embedding
+write $`\alpha=\cosh^2\Delta`$ and $`g=\cos^2\theta`$ for the eigenvalues
+of $`C^*C`$, using the two tangent directions transported along the
+perpendicular. This follows by taking the perpendicular feet and
+tangents as orthonormal bases of the two Lorentz planes. If $`U`$ has
+rank two, $`\det(1-C^*C)/(4-t^2)`$ is an algebraic integer. Indeed
+$`U`$ maps the binary dual into $`\mathbb I`$ and its adjoint, a block
+of $`\gamma^{-1}`$, maps $`\mathbb I`$ to $`O_E`$. Thus
+$`U^*U=1-C^*C`$ maps the dual into $`O_E`$, which has index ideal
+$`(4-t^2)`$ there. The displayed integer is positive at both real
+places, with compact value at most $`1/(4-t'^2)`$ by contraction.
+The arithmetic bound just proved gives
+```math
+ (\alpha-1)(1-g)\ge\delta\phi^4=9\phi+5
+       >8\phi+4=H^2-1.
+```
+Thus every rank-two return is strictly longer than the one in IS2.
+Rank zero preserves the binary plane.
+
+In rank one, $`g=1`$. In the spacelike tangent direction at the input
+foot the projection $`U`$ vanishes; the unit timelike foot vector has
+projected squared norm $`\alpha-1`$. The vectors
+```math
+ \xi_k=\lambda^k/(\lambda-\lambda^{-1})\in O_E^\#,\qquad k\in\mathbb Z,
+```
+lie on a timelike hyperbola of squared norm $`-1/\delta`$, with
+successive parameters differing by $`L=\log\lambda`$. Take the nearest
+parameter to the input foot, differing by $`u_0`$ with
+$`|u_0|\le L/2`$. The quaternion norm of $`U\xi_k`$ is a totally
+positive integer of $`F`$: the kernel is spacelike, and duality gives
+integrality. At the compact place its value is at most the full
+norm $`1/(4-t'^2)`$. At the primary place it equals
+$`(\alpha-1)\cosh^2(u_0)/\delta`$. Hence
+```math
+ \alpha-1\ge\frac{\delta\phi^4}{\cosh^2(L/2)}
+      =4(t-2)\phi^4=4\phi^3=H^2-1 .
+```
+This proves IS1. Equality forces $`|u_0|=L/2`$. The two nearest
+consecutive dual vectors have identical timelike coefficients in the
+foot basis and therefore the same quaternion image. Their difference
+is $`\xi_{k+1}-\xi_k=\lambda^k(1+\lambda)/(t+2)`$. Rebasing by the
+integral right translation $`\lambda^k`$ gives $`U(1+\lambda)=0`$.
+
+It follows that $`y=\gamma(1+\lambda)\in O_E`$ has relative norm
+$`t+2`$. The ideal $`(t+2)`$ has absolute norm 11 and ramifies in
+$`E`$, since $`t-2`$ is a unit and $`\delta=(t-2)(t+2)`$. It has
+just one prime above it, so $`(y)=(1+\lambda)`$ and the ratio is a
+relative norm-one unit. We can make $`y=1+\lambda`$ by a left
+axis stabilizer. If the ratio is primary-negative, first apply
+$`(-\lambda\iota_E)\perp\iota_B`$, which changes the ratio $`v`$ to
+$`-v^{-1}`$; then use a primary-positive unit multiplier.
+
+Now $`C`$ fixes $`1+\lambda`$ and sends its orthogonal binary line
+$`Fx`$ into itself. The timelike coordinate is future oriented and
+its squared factor is $`H^2`$, so $`Cx=Hx`$. This gives precisely the
+binary matrix $`C_0`$ of IS2. The count below identifies all of its
+quaternion realizations.
+
+The equality also proves that $`\lambda`$ is the primitive positive
+relative norm-one unit. If $`\lambda=\beta^m`$ for the positive
+generator, use $`\beta^k/(\lambda-\lambda^{-1})`$ in the same nearest-
+parameter argument for the explicit return of IS2. Its compact bound
+and squared norm are the same. This would give
+$`H^2-1\ge\delta\phi^4/\cosh^2((\log\beta)/2)`$.
+Equality for $`\lambda`$ forces $`\log\beta\ge\log\lambda`$, so $`m=1`$.
+
+## Independent finite check with exact bounds
+
+Let the two axis lifts be separated by $`\Delta`$ with $`\cosh\Delta\le H`$.
+In unit foot-and-tangent bases the binary projection at the primary
+place is diagonal with entries $`\cosh\Delta`$ and $`\cos\theta`$, with
+consistent time orientations and a possible tangent sign. Let
+$`L=\log\lambda`$. Right multiplication of $`\gamma`$ by a power of
+$`\lambda`$ rebases the two consecutive spacelike binary unit vectors
+so that their tangent parameters bracket the foot parameter. Both
+absolute differences are then at most $`L`$. Left multiplication by
+another power lets the fixed output tangent $`1`$ lie within $`L/2`$
+in parameter of the output foot tangent. Both actions preserve the
+double coset of the return. This only needs $`\lambda`$ to be an
+integral norm-one translation.
+
+For either binary column $`a+c\lambda`$, its spacelike and timelike
+coordinates in the fixed output basis have absolute values
+$`|a+tc/2|`$ and $`|c|\sinh L`$. The input foot-frame coordinates
+are bounded by $`\cosh L,\sinh L`$. Projecting and performing the
+output boost therefore gives
+```math
+ \begin{aligned}
+ |a+tc/2|&\le \cosh(L/2)\cosh L+\sinh(L/2)H\sinh L<3,
+ \\ |c|\sinh L&\le\sinh(L/2)\cosh L+\cosh(L/2)H\sinh L .
+ \end{aligned}                                                         \tag{IS4}
+```
+Here $`\cosh L<21/16`$, $`4/5<\sinh L<17/20`$,
+$`\cosh(L/2)<11/10`$, $`\sinh(L/2)<2/5`$, and $`H<17/4`$, by
+squaring the positive expressions in $`\phi`$. Substitution gives
+$`|c|<6`$ and $`|a|<11`$. At the other real place projection is a
+contraction on a positive definite space. Thus
+$`a'^2+t'a'c'+c'^2\le1`$, which bounds each of $`|a'|,|c'|`$ by
+$`1/\sqrt{1-(t'/2)^2}<11/10`$. Each coefficient $`z=A+B\phi`$ consequently
+has $`|B|=|z-z'|/\sqrt5<6`$ and $`|A|\le |z'|+|B||1-\phi|<6`$.
+
+The [exact PARI/GP enumeration](verify_first_icosian_self_return.gp)
+uses those inclusive integer bounds and the following necessary tests.
+Write $`G=\left(\begin{smallmatrix}2&t\\t&2\end{smallmatrix}\right)`$,
+$`K=G^{-1}C^{\mathsf T}GC`$. Its two primary eigenvalues are
+$`\cosh^2\Delta`$ and $`\cos^2\theta`$. Therefore
+$`\mathop{\rm tr}(K)\le2H^2`$ and $`\det(H^2 I-K)\ge0`$.
+Future-sheet preservation requires $`2w'_2-t v_2>0`$ from the
+timelike coordinate of the image of $`2\lambda-t`$, where the
+subscript denotes the coefficient of $`\lambda`$. A simultaneous
+change of the sheet convention gives the same condition.
+
+| Stage | Exact count |
+| --- | ---: |
+| Individual columns after coordinate and norm bounds | 49 |
+| Ordered matrices after sheet, Gram and eigenvalue tests | 70 |
+| After IS3, matrices with $`s=u=0`$ | 8 |
+| After IS3, all other matrices | 4 |
+
+For the eight matrices the quaternion columns vanish by definiteness,
+so the binary plane is preserved. For each of the other four the
+verifier checks $`\mathop{\rm tr}(K)=1+H^2`$ and $`\det K=H^2`$.
+Hence every distinct lift with $`\cosh\Delta\le H`$ has
+$`\cosh\Delta=H`$. Together with IS2 this proves IS1. The comparison
+of $`(c+b\sqrt5)/2`$ to zero uses the signs of $`c,b`$ and the exact
+rational comparison of $`c^2`$ with $`5b^2`$. The integrality test
+in IS3 checks the two rational coefficients separately.
+
+## Counting the first shell in the orbifold
+
+Each of the four matrices is in the same double orbit as $`C_0`$. The
+verifier supplies a finite witness test for every matrix,
+```math
+ C=Q^a R^c C_0 R^e Q^b,\qquad |a|,|b|\le2,\quad c,e\in\{0,1\},
+ \quad Q=\begin{pmatrix}0&-1\\1&t\end{pmatrix},\quad
+ R=\begin{pmatrix}-1&-t\\0&1\end{pmatrix}.                             \tag{IS5}
+```
+Here $`Q`$ is multiplication by $`\lambda`$. The binary reversal
+$`R=-\iota_E`$ paired with quaternion conjugation is a proper
+sheet-preserving stabilizer. With the binary matrix reduced to
+$`C_0`$, the quaternion columns necessarily have norms $`\phi^2`$
+and polar product $`-2\phi^2`$, hence are opposites. Since $`\phi`$
+is a unit, their common direction is an icosian of norm one. Left
+multiplication by its inverse rotates the two columns to the
+explicit reflection columns, up to the available scalar sign.
+Agreement on the binary basis determines the image axis. This
+proves that the first shell consists of one ordered orbit.
+
+The 120 norm-one icosian units yield 120 distinct normal directions
+at $`e`$, in one orbit under the pointwise axis stabilizer of order
+7200. These group figures follow from the icosian root system and
+the left and right actions in the [explicit normal-direction count](common-perpendiculars-and-normal-directions.md#the-boundary-packing-lemma-and-the-axial-inequality).
+The reversal $`(-\lambda\iota_E)\perp\iota_B`$ preserves the lattice
+and fixes $`e`$, since $`\lambda\bar x=-x`$. Thus the stabilizer of the
+source axis and this foot has order 14400. It preserves the set of the
+120 targets: it sends the source tangent to itself up to sign and
+permutes the norm-one quaternion directions. For the reversal just
+exhibited the quaternion action is conjugation; the other elements
+are its products with the pointwise stabilizer. Conversely an element
+stabilizing the ordered pair fixes the unique foot and its normal.
+The stabilizer order is therefore $`14400/120=120`$. This gives
+the weight asserted in IS1 under the [ordered-pair convention](common-perpendiculars-and-normal-directions.md).
+The example fixes the trace degree at two. The distribution of these
+first shells in a varying Salem family remains open.
+
+## The saving in the quaternion genus for a prescribed pair
+
+There is a general counting consequence of IS3. Suppose now that
+$`O_E=O_F[\lambda]`$ in a Salem extension of even trace degree,
+with $`t=\lambda+\lambda^{-1}`$, $`\delta=t^2-4`$, and use the
+finite-split quaternion genus of IG. In each quaternion lattice
+$`M_i`$ fix positive definite Gram data $`(s,u,z_1)`$ and count
+ordered pairs realizing it. Impose both dual conditions
+```math
+ d_0=(-t b_0+2b_1)/\delta\in M_i,\qquad
+ d_1=(-2b_0+t b_1)/\delta\in M_i.                                     \tag{IS6}
+```
+These are necessary for a marked return. Indeed
+$`1/(\lambda-\lambda^{-1})`$ and $`\lambda/(\lambda-\lambda^{-1})`$
+span the full binary trace dual for the chosen monogenic basis,
+as one can check by pairing with $`1,\lambda`$. Formula IS3 used
+only the norm of the first vector.
+
+The number of pairs satisfying IS6 equals the ordinary representation
+number for the transformed Gram data of $`d_0,d_1`$ in this very same
+lattice. The inverse is integral:
+$`b_0=-t d_0+2d_1`$, $`b_1=-2d_0+t d_1`$. Thus this count is zero if
+the transformed norms and full polar entry are not integral. Otherwise
+write $`g,g'`$ for the ideals generated by the three original and
+transformed entries respectively, and $`\Delta_B=z_1^2-4su`$.
+The transformed discriminant is $`\Delta'_B=\Delta_B/\delta^2`$.
+The inverse formulas imply $`g'\mid g`$. Both triples define the
+same CM field, and their quadratic order conductors satisfy
+$`f=(\delta)f'`$, by the conductor-discriminant formula.
+
+Let $`\mathbb E_{\rm gen}`$ denote the original proper-genus average.
+IG11 expresses the compatible average exactly by applying the ordinary
+formula to the transformed triple. In particular,
+```math
+ \mathbb E_{\rm gen}\#\{\text{pairs satisfying IS6}\}
+ \le \frac{1}{|N_{F/\mathbb Q}\delta|}
+       \ \mathbb E_{\rm gen}\#\{\text{pairs of the original Gram data}\}.
+                                                                         \tag{IS7}
+```
+Indeed the square root of the absolute Gram discriminant in IG11 falls
+by precisely $`|N\delta|`$. The CM character and its $`L`$-value agree.
+Each ideal divisor of $`g'`$ divides $`g`$, and each of its nonnegative
+Euler correction factors for $`f'`$ is at most its counterpart for $`f`$,
+by the monotone prime-power formula in IG11–IG12. This proves IS7
+including dyadic places. Rank-one pairs, such as the shortest returns
+in IS1, are outside this Gram comparison. At bounded Salem measure
+the relative discriminant has norm $`\exp(o(d))`$, so the factor in
+IS7 alone does not absorb an absolute-field-discriminant loss.
+[Exact integral Gram averages](integral-gram-pairs-in-the-quaternion-genus.md#5-class-numbers-conductor-factors-and-the-discriminant-power).
+[Relative discriminant bound](relative-lvalue-damping.md).
+
+Without the monogenic assumption there is still an ideal restriction.
+For an actual self-return put $`C=p\gamma|_E`$, $`U=(1-p)\gamma|_E`$,
+and let $`I`$ be the binary lattice of the marked record. The adjoint
+$`U^*`$ is an off-diagonal block of $`\gamma^{-1}`$, so it sends $`M_i`$
+into $`I`$. Duality gives $`U(I^\#)\subset M_i`$. Hence
+$`1-C^*C=U^*U`$ sends $`I^\#`$ into $`I`$. Taking top exterior powers
+locally shows that its determinant belongs to the index ideal
+$`[I^\#:I]=\mathfrak d_{E/F}`$. The last equality follows from the
+full polar discriminant of $`O_E`$ and the norm-one local generators
+of $`I`$. When the projection has rank two, the determinant is nonzero.
+It has magnitude $`\sinh^2\Delta\,\sin^2\theta`$ at the primary place
+and is at most one in magnitude at every compact place by contraction.
+This yields the pointwise necessary condition
+```math
+ \sinh^2\Delta\,\sin^2\theta\ge N_{F/\mathbb Q}\mathfrak d_{E/F}.
+                                                                         \tag{IS8}
+```
+Here rank refers to the projection onto the quaternion summand. This
+inequality distinguishes nearly parallel from transverse returns at
+the same distance.
+
+## Rank-one pairs and the contribution with no saving
+
+The dependent case has a different exact count. For a nonzero projected
+pair, interchange the columns first if necessary to take $`s>0`$; in
+the formulas below the columns are in the order used in IS6. If the
+first column vanishes, one may use the basis $`\lambda,1`$ instead:
+the same two dual conditions are exchanged up to signs under swapping
+the columns. In rank one $`b_1=c b_0`$, with $`c=z_1/(2s)`$. Define
+```math
+ m_0=(2c-t)/\delta,\qquad m_1=(tc-2)/\delta,\qquad
+ \mathfrak a=(m_0O_F+m_1O_F)^{-1},\quad
+ \mathfrak a_0=(O_F+cO_F)^{-1}.
+```
+The inverse formulas in IS6 imply $`1,c\in m_0O_F+m_1O_F`$. Hence
+$`\mathfrak a\subset\mathfrak a_0\subset O_F`$. The refined condition
+is precisely $`b_0\in\mathfrak a M_i`$: locally over a discrete
+valuation ring this says both $`m_0 b_0`$ and $`m_1 b_0`$ are integral.
+The raw pair count imposes $`b_0\in\mathfrak a_0 M_i`$ instead.
+
+For any integral ideal $`\mathfrak b`$ and $`s\in O_F^+`$ the exact
+one-vector mass in this finite-split genus is
+```math
+ \mathbb E_{\rm gen}\#\{b\in\mathfrak b M_i:N_B(b)=s\}
+ =\frac{(4\pi^2)^d}{D_F^{3/2}\zeta_F(2)}
+              \,\sigma_1\big((s)\mathfrak b^{-2}\big),                 \tag{IS9}
+```
+where the ideal divisor sum is zero on nonintegral fractional ideals.
+For the proof, fix a rational $`b_s`$ of norm $`s`$ by the reduced
+norm theorem. For an actual pair $`(M,b)`$ normalize $`b`$ to $`b_s`$
+by a left norm-one translation and put $`J=b^{-1}M`$ with right order
+$`R`$. Then $`N(J)=(s)^{-1}`$. The condition on $`b`$ is equivalent
+to $`\mathfrak b J\supset R`$, since a right ideal containing one
+contains its order. Conversely such a locally principal $`J`$ gives
+$`(b_sJ,b_s)`$ in the proper genus: at every finite split place a
+local generator of $`b_sJ`$ has unit norm, which can be removed by
+a unit of $`R`$. Thus the resulting left multiplication is a proper
+norm-isometry from $`R`$ onto that lattice.
+
+For a fixed maximal-order type $`R`$, the local superideal count gives
+exactly $`\sigma_1((s)\mathfrak b^{-2})`$ possibilities for
+$`\mathfrak b J`$. Its prescribed norm ideal is
+$`\mathfrak b^2(s)^{-1}`$. Classes of normalized pairs are conjugacy
+orbits under the finite normalizer of order $`P_R`$ modulo scalars,
+because an isometry fixing one is inner conjugation. Summing the
+reciprocal stabilizers gives the superideal count divided by $`P_R`$.
+Sum over the order types and divide by $`m_H`$. The normalizer mass in
+EC8 gives the constant in IS9; here orbit–stabilizer counts individual
+vectors, including their signs.
+[Superideal count and type mass](covariance-outside-the-unit-return-sector.md#counting-one-prescribed-quaternion-norm).
+[Normalization of represented pairs](integral-gram-pairs-in-the-quaternion-genus.md#2-normalizing-a-represented-pair).
+
+Apply IS9 with $`\mathfrak b=\mathfrak a`$ and $`\mathfrak a_0`$.
+Whenever the raw count is positive, the compatible mean is at most
+$`N(\mathfrak a\mathfrak a_0^{-1})^{-2}`$ times that raw mean.
+This follows prime by prime from the geometric sum for $`\sigma_1`$.
+For the *actual shortest shell* just proved, $`c=-1`$ gives
+$`m_0=m_1=-1/(t-2)`$. Since $`t-2=\phi-1`$ is a unit,
+$`\mathfrak a=\mathfrak a_0=O_F`$ and the ratio is **exactly one**.
+Thus a rank-one return can survive the entire dual constraint with
+full weight, even when every admissible independent Gram triple enjoys
+the saving in IS7.
+
+At odd primes the loss is determined by the kernel line of the
+quaternion projection on the source binary space. At a finite place choose primitive
+local coordinates $`a,b`$ with $`c=b/a`$ and $`(a,b)=O_v`$.
+The kernel line is spanned by $`b-a\lambda`$, of norm
+$`n=a^2+b^2-tab`$. Locally the index ideal between the two tests is
+```math
+ \mathfrak a\mathfrak a_0^{-1}
+   =(\delta)(2b-ta,tb-2a)^{-1}.
+```
+Indeed $`(1,c)=a^{-1}O_v`$, and the expression follows from IS6.
+The determinant of the numerator matrix generates $`(\delta)`$, so its
+entry ideal on this primitive column contains $`(\delta)`$. At a prime
+away from $`\delta`$ the index is therefore one.
+At an odd ramified prime the discriminant of the maximal quadratic
+order has valuation one. Both entries vanish modulo the prime exactly
+when $`2b=ta`$, since $`t^2=4`$ in the residue field. This is
+equivalent to $`n=0`$ there by $`4n=(2b-ta)^2-\delta a^2`$.
+Thus the local index costs one factor of the prime precisely when the
+primitive kernel norm is a unit, and costs nothing when the prime
+divides that norm. In the example the kernel is spanned by
+$`1+\lambda`$, whose relative norm generates the ramified prime. This
+explains locally why the shortest return pays no such loss.
+
+## A common arithmetic lower bound for monogenic principal axes
+
+Suppose $`O_E=O_F[\lambda]`$, $`t=\lambda+\lambda^{-1}`$ and
+$`L=\log\lambda`$. Write $`\delta=t^2-4`$, with primary value
+$`\delta_0>0`$. In the finite-split quaternion model take a principal
+binary source with any auxiliary lattice in the proper genus. Define
+```math
+ \mu_\delta=\min\{\nu_0:\nu\in O_F^+,
+       \nu_\tau\le1/|\delta_\tau|\ \text{at every compact place }\tau\}.
+```
+The box argument below gives a point, and lattice discreteness gives
+attainment. Every distinct ultraparallel target lift, including a
+self-translate, satisfies
+```math
+ \cosh^2\Delta\ge 1+
+ \frac{\delta_0\mu_\delta}{\cosh^2(L/2)}
+       =1+4(t_0-2)\mu_\delta .                                        \tag{IS10}
+```
+Indeed the quaternion projection $`U`$ maps the source binary dual
+into the target quaternion lattice. Its adjoint maps that lattice
+into the source binary lattice. In rank two the determinant
+$`\det(U^*U)/(4-t^2)`$ is a totally positive integer satisfying
+the compact bounds, so $`(\alpha-1)(1-g)\ge\delta_0\mu_\delta`$.
+In rank one the argument with the nearest
+$`\lambda^k/(\lambda-\lambda^{-1})`$ gives
+$`(\alpha-1)\cosh^2(L/2)\ge\delta_0\mu_\delta`$. Rank zero would
+identify the two planes. This uses the binary basis on the source
+only. In the quartic example $`\mu_\delta=\phi^4`$ and IS10 attains
+the actual first return distance.
+
+Put $`D=|\mathop{\rm disc}F|`$. In the real embedding of $`O_F`$ with
+covolume $`\sqrt D`$ take a symmetric box with compact half-widths
+$`1/\sqrt{|\delta_\tau|}`$ and primary half-width
+$`(D\prod_{\tau\ne0}|\delta_\tau|)^{1/2}`$. Minkowski's theorem gives
+a nonzero lattice point, including at equality by enlarging the box
+and using discreteness. Its square is eligible for $`\mu_\delta`$:
+```math
+ \delta_0\mu_\delta\le D\,|N_{F/\mathbb Q}\delta|,\qquad
+ \frac12\mathop{\rm arcosh}
+     \sqrt{1+\delta_0\mu_\delta/\cosh^2(L/2)}
+ \le \frac14\log(D|N\delta|)+O(1).                                    \tag{IS11}
+```
+In this monogenic case $`|N\delta|`$ is the relative discriminant norm,
+which is $`\exp(o(d))`$ on bounded-Salem-measure families. Thus a
+test that is sharp in this example can certify at most
+$`\tfrac14\log D+o(d)+O(1)`$ by this single arithmetic minimum.
+At growing root discriminant the ordinary covariance comparison
+requires some radius at least $`\tfrac12\log D-O(d)`$. Larger actual
+collars can arise when eligible integers cannot be realized as
+projections of a geometric return.
+[Required radius](how-much-covariance-a-quaternion-minimum-can-certify.md#the-required-radius-and-the-radius-supplied-by-one-vector).
