@@ -48,12 +48,12 @@ fitprefix(native, K, cap) = {
 };
 
 \\ Enumerate products directly and compare with the coefficient count below.
-enumerate(orders,index,room,cap,product,target) = {
-  if(room==0,return(polsym(product,2)==target));
+enumerate(orders,index,room,cap,product,target,{visit=(p)->1}) = {
+  if(room==0,return(if(polsym(product,2)==target,visit(product),0)));
   if(index>#orders,return(0));
   my(q=orders[index], factor=polcyclo(q), d=poldegree(factor), result=0);
   for(v=0,min(cap,room\d),
-    result += enumerate(orders,index+1,room-v*d,cap,product*factor^v,target);
+    result += enumerate(orders,index+1,room-v*d,cap,product*factor^v,target,visit);
   );
   result
 };
@@ -82,3 +82,15 @@ fitprefix((x-1)^6*(x^1800+1),5,2);
 require(countfiber(polcyclo(5)*polcyclo(15),1)>0,"nonempty binary fiber");
 require(countfiber(polcyclo(5)^2,2)>0,"nonempty multiplicity-two fiber");
 require(countfiber((x-3)^6,2)==0,"empty fiber");
+
+\\ Send an entire cell to the first two moments of the actual degree-362 Salem fixture.
+checkimage(p) = {
+  my(corrector=polcyclo(11)*polcyclo(35)*polcyclo(70), degree=poldegree(native));
+  my(room=degree-poldegree(p)-poldegree(corrector), model=p*corrector*(x^room+1));
+  require(room>2 && room%2==0 && polsym(model,2)==polsym(native,2),"common correction");
+  require(vecmax(factor(model)[,2])<=3,"combined multiplicity budget");
+  1
+};
+cellorders=select(q->eulerphi(q)<=12,[3..288]);
+require(enumerate(cellorders,1,12,1,1,[12,0,0]~,checkimage)==13,"all members of the cell retained");
+print("All 13 distinct products injected into the same native degree-362 moment slice.");

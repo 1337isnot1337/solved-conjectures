@@ -69,6 +69,8 @@ Consequently a uniform Salem gap is equivalent to the existence of a constant $`
 
 The same equivalence and cutoff (1) hold for the ordinary real linear program. The early construction already yields an integer point, while (2) also holds for real nonnegative multiplicities by the same degree split. More precisely, in a polylogarithmic moment window and below the indicated cap range, the minimum integer cap differs from the ceiling of the optimum real cap by at most one. [Rounding the real optimum at fixed degree](rounding-the-relaxed-polytope-of-compact-moments.md).
 
+Throughout $`\lambda^K\le\sqrt n`$ the logarithm of the number of feasible integer points has the same leading term as the unrestricted count of all cyclotomic products of degree $`2n`$. [Counting the products with a prescribed moment prefix](counting-compact-products-with-prescribed-salem-power-sums.md).
+
 ## Reciprocal units with several expanding conjugates
 
 Let $`P`$ now be the minimal polynomial of any nontorsion reciprocal unit of degree $`2n`$ with $`M(P)\le B`$. Assume distinct conjugates have no torsion quotient, so their positive powers remain distinct. Put $`H=\log M(P)`$, let $`u`$ be the logarithm of the largest conjugate modulus, and put $`R=H/u`$. Let $`p`$ count the roots with log modulus strictly greater than $`u/2`$, so $`1\le p\le 2R`$. Use the same $`L^{30}`$ cap rounded up and the same exact native degree. For either the integer or the real problem, the last feasible prefix, allowing index zero, satisfies
