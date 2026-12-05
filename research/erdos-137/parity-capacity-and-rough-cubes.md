@@ -51,3 +51,7 @@ rough indices in **each** such subblock. The asymptotic statement is uniform in 
 * Direct checks of the alternating parity identity (271,160) and the two per-prime bounds (542,320) passed for h=3…512 and ten starts per width/prime. This validates bookkeeping only. Reproduce with `node parity-capacity-check.js`. No statement about complete conjecture verification follows.
 
 Next proof obligation: add an upper bound on the number of positions simultaneously supporting separate large prime cubes that is uniform over arbitrary starting heights, or exploit the joint cube-divisor equations together with the near-extremal kernel distribution. The present bounds and spacing alone do not supply that step.
+
+## Follow-up: stronger known bounds and localization (06:07 UTC)
+
+The main elementary inequality above is **not the strongest known**. [Mukhopadhyay–Shorey (2004), pp.83–84](https://publi.math.unideb.hu/paper/924/download/#page=5) cites the same-order result of Erdős (1955), proves an eight-position bound for small widths with explicit exceptions, and cites a stronger asymptotic result of Shorey. Its per-prime valuation bookkeeping on pp.91–92 also overlaps the proof above. The specific explicit constant above describes the elementary capacity calculation, not the record. Cross-reference: [Shorey-based localization and simultaneous cube equations](shorey-localization.md).
