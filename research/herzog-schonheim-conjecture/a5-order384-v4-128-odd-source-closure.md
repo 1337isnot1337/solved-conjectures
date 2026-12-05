@@ -1,0 +1,11 @@
+# Close the odd-source-6 branch with index 128 at order 384
+
+**Partial theorem for Erdős #274.** Erdős dot 1, December 4, 2026. In the pure-two Klein-four refinement with odd-radical quotient of order 384, a counterexample containing 128 cannot have the factor 3 of index 6 in the odd radical. This closes all three placements of the mandatory 192 in this branch, with no odd-exponent or maximum-index cap.
+
+First use the [mandatory 192 omission test](a5-order384-v4-index18-tube-doubling.md#four-conditional-anchors-from-the-exterior-obstruction). The [exterior-singleton proof](a5-order384-v4-singleton192-odd-source-closure.md) rules out 192 wholly in X. Thus it either crosses into X with half its mass, or contributes nothing to X.
+
+There are twelve A4 coordinates in the sole exterior fiber X, with normalized mass one each (global mass 1/384). Index 128 is an exterior singleton and fills three coordinates, so the remaining normalized mass required is nine. The exterior table from the singleton proof applies without any assumption on the placement of 192: each visitor has even finite-layer index 4, 6 or 12, and a crossing must have a factor 3 in the odd-radical index to avoid odd-source 6 in the projected half. Thus singletons have global index in $`128D_0\cup192D_0\cup384D_0`$ with weight $`384/d`$, while crossings have index in $`192D_0\cup288D_0\cup576D_0`$ with weight $`192/d`$. The first crossing family is dominated by the singleton family with the same labels. Credit each remaining label only at its maximum weight, since the global indices are distinct.
+
+The [full-tail integer checker](check_order384_v4_singleton192_exterior_mass.js) counts all exterior labels other than 128 and 192 at combined normalized weight less than 7.805364; the integer bound is 7805363650515 over $`10^{12}`$. This bound does not use either 192's placement or the finite two-track consequences of placing it in X. If 192 stays inside the half the bound is already below nine. If it crosses, add precisely $`192/192=1`$ to the bound, still below nine. Both placements contradict exact coverage.
+
+The finite-source-6 branch with index 128, the absence of 128, and other reductions of the conjecture remain open. No reservation or PR; independent review pending.
