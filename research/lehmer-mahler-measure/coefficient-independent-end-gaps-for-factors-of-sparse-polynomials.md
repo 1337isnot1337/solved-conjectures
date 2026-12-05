@@ -7,6 +7,12 @@ Let $`P`$ be a rational Laurent polynomial with at most $`k`$ nonzero terms, exp
 ```
 Thus any fixed positive lower bound for either fractional end gap gives an explicit positive lower bound for every nontrivial factor measure, independent of all rational coefficients and of the degree. Nonunit roots already have measure at least two. Along a hypothetical sequence with $`L\to0`$, both fractional end gaps of every such presentation are $`O_k(L^2)`$.
 
+The dependence on the term count can also be taken polynomial up to a logarithm. In the proof below, the coefficient bound for a multiple gives $`d/W\ll k^2 L`$ uniformly in the presentation. The explicit ratio bound is $`d/W\le64k^2L`$. Inserting it in the same top-term comparison gives the constant $`10(64k^2\log(k!)+k-1)`$ and therefore yields
+```math
+            \frac{s}{W}(1-6L)_+\ \ll\ k^3\log(2k)\,L^2 .
+```
+For instance, with a fixed positive fractional end gap, the logarithmic measure of each nontorsion factor is $`\gg k^{-3/2}/\sqrt{\log(2k)}`$, with an implied constant depending on that gap. [Quadratic term-count bound](a-coefficient-correlation-bound-for-every-multiple-of-a-small-measure-factor.md).
+
 ## Keeping one prescribed end of a rational relation
 
 Shift the lowest exponent to zero and take the highest power of $`x`$ in the relation. It belongs to the rational span of the other powers. Choose a smallest subset spanning this specified element. These powers together with the highest one have a unique rational dependence up to scale. All its coefficients are nonzero. Its exponent width is at most $`W`$ and its top gap is at least that of $`P`$.

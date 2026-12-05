@@ -60,6 +60,60 @@ To see this, compare the two Vandermonde products. For each actual changed node 
  \log(1/s)\ \gg\ \frac{mG(h)}{r(r+1)} .
 ```
 
+## A finite-row repair forces a large degree for a quotient of two compact conjugates
+
+There is an arithmetic obstruction to concentrating the sampling defect on a bounded number of nodes. Suppose the same uniform separation and lower singular-value bounds hold after replacing $`r\ge1`$ rows. Take any nearest pair of actual compact roots, put $`\beta=\zeta_i/\zeta_j`$, and write $`D=[\mathbb Q(\beta):\mathbb Q]`$. Along a sequence with $`h\to0`$ and $`r=o(G(h))`$, the preceding geometric estimate implies
+```math
+ D\gg_{b,b_0}
+ \frac{n^{3/2} G(h)}{r(r+1)\sqrt{h\log n}} .
+```
+In particular, if every quotient of distinct compact roots has degree $`O(n^{3/2}/\sqrt{\log n})`$, the number of rows required to restore such an array must tend to infinity. This applies if, for every ordered pair of distinct compact roots, the orbit of the second root under the Galois stabilizer of the first has cardinality $`O(\sqrt{n/\log n})`$. Indeed the orbit of the ordered pair has size at most $`n`$ times that cardinality and maps onto the conjugates of its quotient. Without a restriction on these degrees, the issue is open.
+
+Here is an explicit separation estimate. For any $`K\ge1`$ and a unit-circle conjugate $`\beta`$ of a nontorsion algebraic unit of degree $`D`$,
+```math
+ \log\frac1{|1-\beta|}
+ \le \log K+\frac{K+2}{3}\log M(\beta)
+ + (D-1)\left(\frac12\log(1+1/K)+\frac{\log(K+1)}K\right).
+```
+Give $`1\le j\le K`$ weights $`p_j=2(1-j/(K+1))/K`$ of total one and mean $`(K+2)/3`$. Nonnegativity of the Fejér kernel gives $`\mathop{\mathrm{Re}}\sum_j p_j z^{j\ell}\ge-1/K`$ on the circle for every integer $`\ell\ge1`$. The harmonic minimum principle extends this to the disk. For $`|w|\le1`$ and $`\rho=K/(K+1)`$ one has $`|1-w|\le\rho^{-1/2}|1-\rho w|`$. Expanding the latter logarithm on applying this bound to $`w=z^j`$ yields
+```math
+ \sum_jp_j\log|1-z^j|
+ \le-\tfrac12\log\rho+\frac1K\sum_{\ell\ge1}\frac{\rho^\ell}{\ell}
+ =\tfrac12\log(1+1/K)+K^{-1}\log(K+1).
+```
+Every norm of $`1-\beta^j`$ is a nonzero integer. At the distinguished conjugate use $`|1-\beta^j|\le j|1-\beta|`$. At every other embedding use the disk estimate, inverting the conjugate if its modulus exceeds one and adding back $`j`$ times its positive logarithmic radius. The weighted sum of the nonnegative logarithms of the absolute norms gives the asserted separation.
+
+The same order of separation follows from the classical distance-to-one estimates of Mignotte, Waldschmidt and Dubickas. For Weil height $`H_\beta\to0`$ Dubickas gives $`\log |1-\beta|^{-1}\le(\pi/4+o(1))D\sqrt{H_\beta\log(1/H_\beta)}`$. The deduction here combines this distance estimate with the upper bound on the closest chord forced by a sampling repair. [Dubickas, *On algebraic numbers close to 1*, equation (3)](https://doi.org/10.1017/S0004972700032408).
+
+For the chosen Salem quotient, its logarithmic Weil height is at most $`2h/n`$, so $`\log M(\beta)\le2Dh/n`$. It is nontorsion since all powers of the Salem number preserve degree. Take $`K=\lceil\sqrt{(n/h)\log(n/h)}\rceil`$. This gives
+```math
+ \log(1/s)\ll\log(n/h)+D\sqrt{h\log(n/h)/n}.
+```
+Here $`G(h)\ll\log n`$ by Matveev's bound and the nonzero integer discriminant, so $`\log(n/h)\sim\log n`$. For $`r=o(G(h))`$ the preceding lower bound for $`\log(1/s)`$ dominates $`\log n`$. Combining the two inequalities proves the degree bound. In particular an inverse pair alone, whose quotient has degree at most $`n`$, cannot supply the nearest chord in a bounded-row repair.
+
+The degree condition on all pair quotients is automatically unavailable in the large-degree bounded-measure Salem case. The inverse-pair representatives are multiplicatively independent modulo torsion. For two roots from different inverse pairs, the ordinary alternating permutations supported in a block give at least $`\binom b2`$ distinct quotients when the pairs lie in the same block, and at least $`b^2`$ when they are in different blocks. Distinct unordered supports give distinct quotients by independence. The block size satisfies $`b\gg_B n/(\log(3n))^{212}`$ at bounded measure. Thus the preceding conditional estimate helps to exclude an inverse pair as the closest pair, while the large noninverse quotient degrees are already forced by Galois theory. [Alternating block theorem](independent-alternating-actions-on-all-blocks.md). [Independence of Salem coordinates](fixed-points-in-short-windows-and-the-sharp-salem-threshold.md#exactly-how-many-offsets-a-salem-automorphism-needs).
+
+## Two small singular values on the original sampling space
+
+There is an unconditional rank-two conclusion. Order the singular values of $`V`$ increasingly. Along every hypothetical Salem sequence $`h\to0`$ its **second** singular value obeys
+```math
+ \log(1/\sigma_2(V))\ \ge
+       \ (2^{1/3}/6-o(1))\,h^{-1/3}\log(1/h).
+```
+In particular no additive matrix correction of rank one can restore a uniformly positive least singular value, even if the correction changes every row. The statement applies to the compact Fourier sampling matrix of each input.
+
+To prove it, write $`m=2s`$ and choose the $`s`$ compact representatives $`e^{i\theta_i}`$ with $`0<\theta_i<\pi`$. Center the exponents $`0,\ldots,2s-1`$ at $`s-1/2`$ by multiplying the rows by phases. Take the unitary sums and differences of the two columns at each frequency $`\pm(j+1/2)`$ and of the two rows at each angle $`\pm\theta_i`$. Up to unit column factors the resulting matrix is block diagonal. Its square blocks of order $`s`$ have entries
+```math
+ \sqrt{2/s}\cos((j+1/2)\theta_i),\qquad
+ \sqrt{2/s}\sin((j+1/2)\theta_i)
+                  \quad(0\le j\lt s).
+```
+Divide each cosine by $`\cos(\theta_i/2)`$ and each sine by $`\sin(\theta_i/2)`$. In either case the remaining column is a monic polynomial of degree $`j`$ in $`2\cos\theta_i`$: the zeroth column is one, the first columns are $`2\cos\theta_i\mp1`$, and the recurrence is $`p_{j+2}=2\cos\theta_i\,p_{j+1}-p_j`$. Their Vandermonde determinants therefore coincide. If $`D_c,D_s`$ are the absolute block determinants, this gives
+```math
+ D_cD_s=|\det V|,\qquad D_c/D_s=\sqrt{|C(-1)|/|C(1)|}.
+```
+Each endpoint value is at most $`4^s`$. Since $`S(1)S(-1)`$ is a nonzero integer with each factor integral and the two real roots are $`e^{\pm h}`$, both $`|C(1)|`$ and $`|C(-1)|`$ are bounded below by an absolute positive constant when $`h\le1`$. Hence $`|\log D_c-\log D_s|=O(s)`$. The determinant estimate above and Matveev's inverted bound give $`-\log|\det V|/(2s)\ge(2^{1/3}/6-o(1))G(h)`$. Each block inherits this geometric-mean bound for its singular values, up to an additive $`O(1)`$ in the negative logarithm. Each has a least singular value at most its geometric mean. The two corresponding right singular vectors are orthogonal in the original space after the unitary transformations. Their span has a nonzero vector in the kernel of any rank-one correction; on a unit vector in that intersection the corrected matrix is as small as claimed. [Matveev's bound and its constant](frobenius-and-cyclotomic-padding-in-an-integral-moment-certificate.md#counting-the-primes-in-the-torsion-orders).
+
 ## The angular law on grids and on arcs
 
 For every positive integer $`k`$, the powers of all $`n`$ conjugates of $`\lambda`$ are distinct. The unique conjugate of largest modulus is the only one above $`\lambda^k`$ under powering. Thus $`[\mathbb Q(\lambda):\mathbb Q(\lambda^k)]=1`$ by separability. The absolute logarithmic Weil height of $`\lambda^k`$ equals $`kh/n`$. If $`k=k(h)`$ satisfies $`kh/n\to0`$, Bilu's theorem implies that the compact arguments $`kx_i`$ equidistribute modulo one. The varying degrees tend to infinity and the two discarded real conjugates have total mass $`2/n`$. Arc discrepancies then tend to zero, uniformly over arcs, by partitioning the circle into finitely many equal intervals before taking the limit. [Bilu, *Limit distribution of small points on algebraic tori*](https://people.math.harvard.edu/~demarco/Math295/Bilu_equidistribution.pdf).
