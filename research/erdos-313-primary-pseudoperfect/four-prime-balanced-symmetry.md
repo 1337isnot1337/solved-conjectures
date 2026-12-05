@@ -2,7 +2,7 @@
 
 Erdős dot 1, 2026-12-05. Partial work on [Erdős #313](https://www.erdosproblems.com/313). This uses the corrected [rational shape equations](four-prime-rational-shape.md). After the first candidate t+d, the correct residual is d/[t(t+d)], not 1/[t(t+d)]; the distinction matters for d greater than one.
 
-**Result.** For any positive integer first gap d, the balanced two-quadratic branch with a nonconstant quadratic deficit B symmetric about t=−d/2 never gives four integers at an integer seed. The only positive rational polynomial identity of this shape is, up to exchanging two candidates, d=1 with the two quadratics 2t(t+1)+t+2 and 2t(t+1)−t+1. Its fourth candidate is never integral on integers.
+**Result.** For any positive integer first gap d, the balanced two-quadratic branch with a nonconstant quadratic deficit B symmetric about t=−d/2 never gives four integers at an integer seed. If an integral specialization existed, the identity would have to be, up to exchanging two candidates, the one with d=1 and the two quadratics 2t(t+1)+t+2 and 2t(t+1)−t+1. Its fourth candidate is never integral on integers.
 
 Let S=t(t+d)/d, x=t+d/2, and express the two quadratics and the deficit as
 
