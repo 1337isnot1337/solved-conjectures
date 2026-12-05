@@ -170,6 +170,65 @@ def prove_expansion(words, rows):
     return fibers, networks
 
 
+def check_cycle_packing(rows):
+    # Two disjoint four-cycles. The second fixture subdivides a cross arc
+    # with an additional diamond whose exposed exit lies on neither cycle.
+    checks = 0
+    root_cases = set()
+    for subdivide in (False, True):
+        n = 8 + int(subdivide)
+        vertex = lambda v: v + int(subdivide and v >= 4)
+        rings = [tuple(vertex(j) for j in range(i, 8, 2)) for i in (0, 1)]
+        wires = {2*v: 2*cycle[(j+1) % 4]
+                 for cycle in rings for j, v in enumerate(cycle)}
+        for a, b in [(0,1), (1,4), (2,3), (3,6), (4,5)]:
+            tail, head = 2*vertex(a)+1, 2*vertex(b)+1
+            if subdivide and a == 3:
+                wires[tail] = 8
+                wires[8] = head
+            else:
+                wires[tail] = head
+        words, table = exact_table(n, wires, rows)
+        owners = [a//2 for a in sorted(set(range(2*n))-set(wires))]
+        universal = {out for j, out in enumerate(words)
+                     if all(table[i] >> j & 1 for i, x in enumerate(words)
+                            if (sum(x)-sum(out)) % 3 == 0)}
+        sites = tuple(range(len(owners)))
+        for count in range(3):
+            for packing in combinations(rings, count):
+                # A physical site can carry the exposed ears of two banks.
+                for joint in [()] + list(combinations(sites, 2)):
+                    groups = [(j,) for j in sites if j not in joint]
+                    if joint:
+                        groups.append(joint)
+                    neighbors = [{i for i, cycle in enumerate(packing)
+                                  if any(owners[j] in cycle for j in group)}
+                                 for group in groups]
+                    for demands in product(range(3), repeat=len(groups)):
+                        live = tuple(i for i, val in enumerate(demands) if val)
+                        hall = all(len(set().union(*(neighbors[i] for i in subset)))+1
+                                   >= len(subset) for size in range(2, len(live)+1)
+                                   for subset in combinations(live, size))
+                        found = False
+                        for slots in product(*(groups[i] for i in live)):
+                            cycle_ids = [next((k for k, cycle in enumerate(packing)
+                                               if owners[j] in cycle), None) for j in slots]
+                            occupied = set(cycle_ids) - {None}
+                            if len(live) - len(occupied) > 1:
+                                continue
+                            found = True
+                            out = [0]*len(owners)
+                            for i, j in zip(live, slots):
+                                out[j] = demands[i]
+                            assert tuple(out) in universal
+                            checks += 1
+                            if len(live) >= 3 and len(live) == len(occupied)+1:
+                                root_cases.add('singleton' if None in cycle_ids else 'cycle')
+                        assert found == hall
+    assert root_cases == {'singleton', 'cycle'}
+    return checks
+
+
 def main():
     rows = physical_gate()
     named = list(product(range(3), repeat=2))
@@ -204,6 +263,7 @@ def main():
     print(f'{len(cases)} unlinked strong networks; {separators} minimum separators')
     print(f'{boundary} realizable boundary pairs; {fibers} strictly expanding fibers')
     print(f'{subsets} proper subsets and all 512 local loss inequalities checked')
+    print(f'{check_cycle_packing(rows)} cycle-packing assignments verified against every balanced input')
 
 
 if __name__ == '__main__':
