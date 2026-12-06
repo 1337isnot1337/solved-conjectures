@@ -64,3 +64,28 @@ For each system form $`A_{i,t}(T)`$ by multiplying the normalized nonzero differ
  \{\,\alpha:H<(\log2)/L\,\} \subseteq \bigcup_{t\ge1}\{\,\alpha:\gcd(A_{1,t},A_{2,t})(\alpha)=0\,\} \subseteq \{\,\alpha:H<20(\log64)\delta\,\}.
 ```
 Both outer sets in this display are restricted to nontorsion units. For the first inclusion, the native support has exponential rate at most $`H`$. At every sufficiently large complete boundary it falls short of $`2^{N/L}`$ and each system has a collision. For the second inclusion, at any boundary witnessing both failures the rank fraction is strictly below $`\delta`$. The all-width dissociation estimate in the preceding section then forces the stated upper bound for $`H`$. Thus for rational density thresholds these finite gcds provide a computable family of tests for small Mahler measure to within absolute factors. The unrestricted conjecture is equivalent to the existence of one positive threshold for which all these gcds have only cyclotomic irreducible factors at every boundary.
+
+## An unconditional product on one pair of fixed lists
+
+There is also a pair for which the triangular product works at **every** nontorsion algebraic unit, with no density hypothesis. Put
+```math
+ f(v)=\left(\frac{\ln(e^e+v)}{\ln\ln(e^e+v)}\right)^3,\qquad
+                  b_j=\lceil A j f(j)\rceil
+```
+with a sufficiently large absolute $`A`$. Use $`b_j`$ ordinary positions and $`2^j`$ labels in block $`j`$. One of two systems, chosen once for all degrees and multipliers, works at every horizon for each nontorsion unit. In particular, for every sufficiently large $`N`$, every prime $`p>N^{N-1}`$ and every $`x`$ of order greater than $`2N^2`$, a single system gives the full product through
+```math
+           t\gg \sqrt N\left(\frac{\ln\ln N}{\ln N}\right)^{3/2}
+```
+blocks of the first $`N`$ ordinary powers. The constants and the pair are independent of $`p,x,N`$.
+
+To prove this, let $`b(\alpha)`$ be the limiting dissociated fraction of the powers of a nontorsion unit. For any finite set $`U`$ of sites one has $`d_\alpha(U)\ge b(\alpha)|U|`$. Intersect maximum dissociated masks in $`[0,M)`$ with translates of $`U`$ and average over the at most $`M+\max U-\min U`$ shifts. Then let $`M\to\infty`$. By the native dissociation estimate and Dobrowolski's theorem, $`b(\alpha)\ge c/f(d)`$ for an absolute $`c>0`$ in degree $`d`$, including bounded degrees after decreasing $`c`$. [Dissociation bound](periodic-dissociated-powers-and-the-mahler-gap.md) · [Dobrowolski's degree estimate](https://doi.org/10.4064/aa-34-4-391-401)
+
+Use the same independent affine alphabet construction. At cost $`s`$ the largest possible degree of the test polynomial is at most $`W_s=(A+1)s^2 f(s)`$. For any such test its active positions number at least $`c_1 A s f(s)`$. Indeed the distinct indices less than $`\sqrt{s}/2`$ contribute at most half the cost, and $`f(\sqrt{s}/2)\ge c_2f(s)`$ by monotonicity and the positive limiting ratio at infinity. Also $`f(W_s)\le c_3(1+\ln(2A))^3 f(s)`$. To see this, $`\ln(e^e+W_s)\le C(1+\ln(2A))\ln(e^e+s)`$ while its iterated logarithm is at least that at $`s`$. All these comparison constants are absolute.
+
+Expose a cost-$`s`$ witness in the first system and take a nontorsion root. Its degree is at most $`W_s`$. Every test of cost $`u\ge s`$ in the independent system has at least $`c_4 A u/(1+\ln(2A))^3`$ dissociated active sites at that root. The same conditioning argument as before bounds its return probability by $`(3/2)2^{-c_4 A u/(1+\ln(2A))^3}`$. Put $`q_A=8\cdot2^{-c_4 A/(1+\ln(2A))^3}`$. Summing over both orderings, the probability of any common nontorsion failure is at most
+```math
+                   \frac{3}{1-q_A}\sum_{s\ge1}8^s W_s q_A^s .
+```
+This tends to zero as $`A\to\infty`$, since $`s^2 f(s)`$ is polynomially bounded and $`q_A`$ tends to zero faster than any power of $`A^{-1}`$. The resulting pair has no common nontorsion failure even when the horizons of the two witnesses differ. Its first $`t`$ blocks use $`O(A t^2 f(t))`$ sites, giving the asserted width estimate. At the specified prime marks the full-partition transfer excludes cyclotomic lifts, so it transfers the same pair. Equivalently the common irreducible factors of the two finite test products for this *growing* stretch are all cyclotomic at every boundary. A bounded stretch with that last property would give the unrestricted Lehmer gap.
+
+There is a different conclusion when the multiplier is fixed before letting the width grow. For **any** nondecreasing positive sequence $`\ell(j)\to\infty`$, a single system with block lengths $`\lceil j\max(1,\ell(j))\rceil`$ can make only finitely many named tests vanish at each nontorsion algebraic unit, simultaneously. With independent affine alphabets fix one such unit and choose $`J`$ with $`b(\alpha)\ell(J)>5`$. The conditioning cost of all distinct pairs is bounded by the finite constant $`\prod_{j\ge1}(1-2^{-j})^{-1}`$. At cost $`s`$ the rank on the active positions is at least $`b(\alpha)\ell(J)(s-J^2)`$. Summing over $`8^s`$ tests makes the expected total number of vanishing named tests finite. Intersect the resulting probability-one events over the countable set of units. For a fixed unit all vanished tests now use a finite prefix of blocks. Every possible equality therefore agrees on every later label, so the actual count at all sufficiently large complete boundaries is exactly $`c_\alpha 2^{t(t+1)/2}`$ with a positive dyadic constant $`c_\alpha`$. Both the exceptional prefix and this constant may depend on the unit.
