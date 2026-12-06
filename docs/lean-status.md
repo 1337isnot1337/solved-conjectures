@@ -1,5 +1,9 @@
 # Lean verification status
 
+## Erdős–Selfridge least-common-multiple witnesses
+
+Research checkpoint. Lean checks all 448 witness rows and classifies the bound through index 100,000, with exactly the exceptions 2, 3 and 6. It also checks the 740 finite-sieve blocks and the arithmetic consequence of the integer margin. The sieve estimates and witness-existence argument beyond 100,000 remain open formalization tasks. [Scope and commands](../research/erdos-1095-uniform-lcm/README.md#lean-interval-certificate-checkpoint).
+
 ## Sagan–Wilson’s plactic coefficient-mode conjecture
 
 Lean disproves Conjecture 7.3(d) from the insertion tableaux of actual centralizing words. For length ten the fifth and sixth binomial coefficients are 75,095 and 88,704. The asymptotic mode theorem remains in the written proof. [Real coefficient theorem](../lean/Conjectures/SaganWilsonPlacticModeReal.lean) · [Research receipt](verification/lean-sagan-wilson-plactic-mode-20261126/receipt.json).
