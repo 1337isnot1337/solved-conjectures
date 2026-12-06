@@ -4,9 +4,9 @@
 // check_4005_slow_root_degree_seven.js. Sparse-pole fallbacks are separate.
 // Uses weighted graded supports from check_4005_three_family_shear.js
 // and check_4005_pure_graded_shear.js, plus the earlier ordinary/rational
-// modes. This checks the entire doubly-cancelling residual (with the
-// separate sparse-pole fallbacks) and the high strong-radius window.
-// It does not assert the full 4.005 transfer.
+// modes. Together with the sparse-pole fallbacks, this checks both
+// complete energy envelopes of the genuinely linear, quartic-B four-root
+// case. It does not by itself assert the full 4.005 moment transfer.
 //
 // Additional modes 13,14 use cubic or quartic integer Taylor rounding,
 // allowing one or two adjacent integer leading coefficients to avoid
@@ -334,7 +334,7 @@ function gradedVerify(T,kind,flag){
  return onSimplex(F,L,M);
 }
 
-function runClip(kind,lim,E0=235900000,E1=(kind===0?540862000:519442000)){
+function runClip(kind,lim,E0=235900000,E1=(kind===0?540862000:519442000),extra=[]){
  const R=RAD[kind]-20000,CF=[
  [[1,3,2,1],4*R],
  [[-1,1,-2,-1],-320000000],
@@ -343,6 +343,7 @@ function runClip(kind,lim,E0=235900000,E1=(kind===0?540862000:519442000)){
  [[-1,-3,-2,-1],-463600000],
  ];
  if(E0>=498742000)CF.push([[-1,1,2,3],-370000000]);
+ CF.push(...extra);
  const clip=clipping(CF),W=[1,3,2,2],count={};let stack=[];
  // Directly align boxes with the pole-repartition thresholds.
  const spans=[[0,6000],[6000,112000],[112000,R]];
@@ -487,5 +488,23 @@ function pureVerify(T,kind,flag){
 for(const [kind,E0,E1,wanted] of [[0,235900000,498742000,255],[0,519442000,540862000,92],[0,498742000,519442000,27],[1,498742000,519442000,27]]){
  const {stack,...r}=runClip(kind,3500,E0,E1);
  if(r.pending||r.miss||r.leaves!==wanted)throw Error(JSON.stringify(r));
+ console.log(r);
+}
+
+const alarge=[[[-1,1,2,3],-370000000]], close=[[ [0,0,0,1],100000 ]],
+      smallS=[[[1,3,2,1],596000000]];
+// For E>=.493, any a<.0925 automatically has w-a>.0001,
+// since w-a>=E-2*s-2*a. Below .493 include the close-pair branch.
+if(493000000-2*153680000-2*92500000<=100000)throw Error("mid separation");
+for(const [lo,hi,ex,count] of [
+ [235900000,464000000,[],88],
+ [464000000,493000000,alarge,27],
+ [464000000,493000000,close,18],
+ [464000000,493000000,smallS,27],
+ [493000000,498742000,alarge,27],
+ [493000000,498742000,smallS,27],
+]){
+ const {stack,...r}=runClip(1,2400,lo,hi,ex);
+ if(r.pending||r.miss||r.leaves!==count)throw Error(JSON.stringify(r));
  console.log(r);
 }
