@@ -331,14 +331,3 @@ These are mathematical claims with explicit proofs and computer checks, **not pe
 - Václav Kotesovec’s [conjectured exponential base](https://oeis.org/A401948) for the counting function in [Erdős Problem 607](https://www.erdosproblems.com/607). The verifier accepts the [10,000-term reference table](https://oeis.org/A401948/b401948.txt) with the option `--table b401948.txt`.
 
 For the other entries, primary publications and conjecture identifiers are cited in their linked proof notes.
-
-
-
-
-
-
-## Stern polynomials
-
-| Result | Finding | Lean | Evidence |
-| :--- | :--- | :---: | :--- |
-| [Dilcher–Kidwai–Tomkins’s Stern-polynomial conjecture](results/stern-half-plane/) | The recorded analytic proof and exact compact-region certificate cover every positive Stern index. | Partial: actual recurrence and evaluation, all-odd run coverage, Schinzel identity and all-index nonvanishing conditional on a common local parabola. All three regional analytic obligations remain unformalized. | [Proof](results/stern-half-plane/PROOF.md) · [Lean scope](results/stern-half-plane/FORMALIZATION.md) · [Independent review](results/stern-half-plane/LEAN_REVIEW.md) · [Receipt](docs/verification/lean-stern-half-plane-partial-20261124-162051/receipt.json) |
