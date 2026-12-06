@@ -4,7 +4,7 @@ For a prime $`p`$, let $`V(p)`$ be the number of distinct values of $`\mathop{\m
 
 **Theorem.** There are an absolute constant $`c>0`$ and a threshold $`N`$ such that $`V(p)\ge cp^2`$ for every prime $`p\ge N`$. Hence $`V(p)/p\to\infty`$ along the primes, and the conjecture is false.
 
-Lean checks every step of this proof. The table at the end names the Lean theorem for each step, and [FORMALIZATION.md](FORMALIZATION.md) records the receipt. The proof uses row sums close to $`p`$, where the permanent estimate follows from a finite rook expansion. The [original written disproof](../../docs/nss/original-disproof.md) cites the McCullagh–Divoux–Wang permanent asymptotic for row sums between $`p/3`$ and $`2p/3`$. The [written quadratic refinement](../../docs/nss/quadratic-refinement.md) proves linearly many values for every row sum in that range. Lean does not check that per-row bound.
+Lean checks every step of this proof. The table at the end names the Lean theorem for each step, and [FORMALIZATION.md](FORMALIZATION.md) records the receipt. The proof uses row sums close to $`p`$, where the permanent estimate follows from a finite rook expansion. The [original written disproof](../../docs/nss/original-disproof.md) cites the McCullagh–Divoux–Wang permanent asymptotic for row sums between $`p/3`$ and $`2p/3`$. The [written quadratic refinement](../../docs/nss/quadratic-refinement.md) proves linearly many values for every row sum in that range. Lean also verifies this per-row bound for sufficiently large prime orders via [`dense_permanent_families`](../../lean/Conjectures/NemethSeberryShuCoreInjection.lean); see the [middle-density theorem and replay receipt](FORMALIZATION.md#middle-density-per-row-theorem).
 
 ## Setup
 
