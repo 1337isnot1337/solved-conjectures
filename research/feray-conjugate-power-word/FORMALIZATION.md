@@ -1,14 +1,24 @@
 # Féray’s conjugate-power word-measure conjectures
 
-**Incomplete formalization: exact conditional-class fiber bijections verified.**
+**Partial Lean formalization.** Lean counts the ordered inputs producing each pair of factors after conditioning on the conjugacy class of their product.
 
 Existing entry: [proof, §1](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/feray-conjugate-power-word/PROOF.md); discovery #493; formalization #585. Session start 2026-11-24 18:59 UTC.
 
 Valentin Féray's Problem 5 in [Oberwolfach Reports 2/2026, pp. 146–147](https://ems.press/content/serial-article-files/53596?nt=1#page=66) concerns the length of the cycle containing 1 divided by n, and the ranked normalized cycle-length list, for the word σ τ σ² τ² of two independent uniform permutations. The report also asks for total-variation mixing of this word. The repository proof establishes all three through the conditional class product, finite-group Plancherel and the Teyssier–Thévenin / Larsen–Shalev character estimates and Liebeck–Shalev Witten-zeta bound. Preserve the original proof credit and the scope and priority limits of [the audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/feray-conjugate-power-word/AUDIT.md). Not a new discovery; does not cover all primitive words.
 
-[Lean source](../../lean/Conjectures/FerayConjugatePowerWordFibers.lean) uses a core representation of a permutation by a forward and inverse map with both inverse equations. The map (σ,τ) ↦ (στ,τ) is given with its inverse. The exact word identity σ τ σ² τ² = X² Y⁻¹ X Y is proved. For a fixed conjugacy class represented by c, the complete support of the two-output map is the product of the conjugacy classes of c² and c. Any two output pairs in that product have explicitly bijective fibers, with inverse maps checked. The fiber bijections encode the exact symmetry underlying §1's conditional independence, but the finite-cardinality/uniform-distribution bridge is not yet formalized. Nor are the arbitrary nonzero powers supplement, cycle-count bounds, character estimates, Plancherel, Witten-zeta estimate, parity mixing or the total-variation and cycle limits. The custom core representation must be connected to Mathlib Equiv.Perm (and finite counting) before the complete conjecture can be registered.
+[Lean source](../../lean/Conjectures/FerayConjugatePowerWordFibers.lean) uses a core representation of a permutation by a forward and inverse map with both inverse equations. The map (σ,τ) ↦ (στ,τ) is given with its inverse. The exact word identity σ τ σ² τ² = X² Y⁻¹ X Y is proved. For a fixed conjugacy class represented by c, the complete support of the two-output map is the product of the conjugacy classes of c² and c. Any two output pairs in that product have explicitly bijective fibers, with inverse maps checked. The counting module transports those bijections to Mathlib permutations.
+
+## Finite conditional counts, 6 December 2026
+
+Fix a permutation $`c`$ of $`n`$ letters. Choose two independent uniform permutations $`\sigma,\tau`$ and condition on $`X=\sigma\tau`$ lying in the class of $`c`$. For every $`a`$ in the class of $`c^2`$ and $`b`$ in the class of $`c`$, the number of conditioned inputs giving $`X^2=a`$ and $`\tau^{-1}X\tau=b`$, multiplied by the sizes of those two classes, equals the total number of conditioned inputs. Every pair in the product of the classes occurs. Multiplying the two factors in the displayed order gives Féray’s original word. These statements hold for every $`n`$, including zero. [Counting module](../../lean/Conjectures/FerayConjugatePowerWordCounting.lean)
+
+In namespace `FerayConjugatePowerWord.Counting`, the endpoints are `conditional_joint_count`, `wordFiber_nonempty_iff` and `word_eq_factor_product`. The counting identity gives the product of the two uniform laws under the stated conditioning. The general integer powers, character bounds, mixing estimates, sharp asymptotic and cycle limits remain in the written proof.
+
+On 6 December 2026, the [scoped verifier](../../scripts/verify_feray_word_fibers_candidate.py) compiled both modules using Lean 4.35.0, checked the transitive axioms of all 144 owned declarations (including 48 private declarations and 91 theorems), and replayed both modules with the pinned stock kernel. The allowed axioms were `propext`, `Classical.choice` and `Quot.sound`. Reproduce with `python3 scripts/verify_feray_word_fibers_candidate.py` from the repository root with the pinned toolchain and Mathlib available. An independent mathematical review compared the endpoints with §1 of the written proof and exhaustively checked the word identity, support and counts on all 15,018 ordered pairs through size five.
 
 ## Verification
+
+The original fiber-module receipt from 24 November follows.
 
 Pinned Lean 4.35.0, strict compilation, transitive axiom audit of the listed theorem endpoints and bijection definitions, and stock leanchecker passed. No Mathlib imports in this module. Mathlib filename search at the pinned revision yielded no conjecture-specific word-measure module; general permutation and representation theory should be reused where available. Repository-wide package checks are still outstanding.
 

@@ -9,6 +9,13 @@ project-specific axiom, transitively through all imported proof dependencies. -/
 open Lean Elab Command in
 run_cmd do
   let required : Array Name := #[
+    `FerayConjugatePowerWord.class_preserved,
+    `FerayConjugatePowerWord.fibers_equinumerous,
+    `FerayConjugatePowerWord.fiber_nonempty,
+    `FerayConjugatePowerWord.fiber_support,
+    `FerayConjugatePowerWord.Counting.wordFiber_nonempty_iff,
+    `FerayConjugatePowerWord.Counting.word_eq_factor_product,
+    `FerayConjugatePowerWord.Counting.conditional_joint_count,
     `ErdosPinnedDistances.meanGap_iff_exceptionalDensityGap,
     `ErdosPinnedDistances.counterexample_sequence,
     `ErdosPinnedDistances.finite_one_third,

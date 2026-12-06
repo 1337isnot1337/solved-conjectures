@@ -27,6 +27,8 @@ PY
 trap 'rm -f "$verification_config"' EXIT
 lake() { command lake -f "$verification_config" "$@"; }
 modules=(
+  Conjectures.FerayConjugatePowerWordFibers
+  Conjectures.FerayConjugatePowerWordCounting
   Conjectures.ErdosPinnedDistances
   Conjectures.ErdosPinnedDistanceQuadruples
   Conjectures.ErdosPinnedDistanceConcentration

@@ -1,5 +1,9 @@
 # Full formalization campaign
 
+## Féray’s conjugate-power word-measure conjectures
+
+The finite counting step in §1 is formalized for the original ordered permutation inputs at every size. Exact support and multiplicities give conditional independence of the two word factors. Character estimates, the total-variation bound and the cycle limits remain in the written argument. [Source, review and verification](../research/feray-conjugate-power-word/FORMALIZATION.md).
+
 ## Erdős’s one-third pinned-distance conjecture
 
 Lean proves that, for every sufficiently large planar set with no three collinear or no four cocircular, the average and the maximum number of distinct positive distances from a site both exceed one third of the set size by a fixed positive proportion. The same constants work under either hypothesis. [Proof correspondence](../results/erdos-general-position-pinned-distances/FORMALIZATION.md).
