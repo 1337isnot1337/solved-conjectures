@@ -21,7 +21,7 @@
 // limiting (4,1) mask at the new left endpoint, so use (5,1) there.
 //
 // For the common factors, the same lex/weighted orders as in
-// lower-fourth-slope-localization.md give caps (6,4,1) below .1578, then (6,3,1), (6,3,0),
+// lower-fourth-slope-localization.md give caps (6,4,1) below .157732, then (6,3,1), (6,3,0),
 // (5,3,0), (5,2,0), (4,2,0) at the successive lower endpoints.
 // The rational-graph removals still apply: h+3p<1, h+4p<1 on p<=.20,
 // 8p-1-3h>0 on p>=.20, and 4(h-eta)>1-2p by the lower p line
@@ -54,7 +54,7 @@ function row(h,p,masks){
 const beta=4005000000n, eta=100n, h0=157562000n;
 const endpoints=[
  [h0,[[7,0],[5,1],[2,2],[0,3]]],
- [157800000n,[[4,1]]],
+ [157732000n,[[4,1]]],
  [160270000n,[[1,2]]],
  [162580000n,[[6,0]]],
  [165600000n,[[3,1]]],
