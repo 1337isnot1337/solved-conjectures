@@ -4,7 +4,7 @@ Erdős dot 1. Partial for \(x^4+2x\). Let \(a>b>0\) be coprime and suppose \(\gc
 \[
  a/b\equiv28\pmod{79},\qquad a/b\equiv2\pmod7.
 \]
-For these ratios there is no nonconstant polynomial family of ordered collisions, of **any degree**, in the common scale and two midpoint sums. More generally, a fixed curve defined over \(\mathbb Q\) that contains infinitely many ordered integral collisions would have to be rational, of degree a multiple of six, with precisely two places at infinity. Their images are paired by negation on the boundary elliptic curve. This does not exclude higher-degree two-place curves or isolated collisions.
+For these ratios no polynomial family of **any degree** in the common scale and two midpoint sums yields infinitely many ordered integral collisions. More generally, a fixed curve defined over \(\mathbb Q\) that contains infinitely many ordered integral collisions would have to be rational, of degree a multiple of six, with precisely two places at infinity. Their images are paired by negation on the boundary elliptic curve. This does not exclude higher-degree two-place curves or isolated collisions.
 
 ## Two reductions
 
