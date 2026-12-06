@@ -7,3 +7,21 @@ Ecklund, Erdős and Selfridge introduced the least such integer $`g(k)`$ in 1974
 A finite sieve based on Yang’s construction works for every $`k\ge4{,}000{,}000`$. Below that point, 740 interval certificates prove the required sieve estimates and 448 explicit witnesses cover the smallest range. The proof has received independent AI-agent review. The exact classification is a written, computer-assisted result without a Lean formalization. [Review and source audit](REVIEW.md) · [Integer sieve verifier](bridge.py) · [Witness verifier](witnesses.py) · [Witness data](cert.txt)
 
 If you use this classification, please cite Cinna Davis’s project and the result record. Credit Ecklund, Erdős and Selfridge for the question and Ethan Yang for the eventual theorem and sieve construction. [Project](https://itsdavis.com/) · [Result source](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/erdos-1095-uniform-lcm)
+
+## Lean residue-class discrepancy
+
+[SieveResidueCounts.lean](SieveResidueCounts.lean) gives the exact count of a residue class among the first positive multipliers. For a disjoint union of classes whose moduli divide a common period, it bounds the difference between the actual and expected counts by the number of classes, with the common denominator cleared. The Chinese-remainder decomposition of the bad-set intersections and the truncated inclusion–exclusion argument still need Lean proofs.
+
+Run from the repository root with the pinned toolchain.
+
+```sh
+cd lean
+lake env sh <<'SH'
+set -eu
+src=../research/erdos-1095-uniform-lcm
+build=$(mktemp -d)
+export LEAN_PATH="$build${LEAN_PATH:+:$LEAN_PATH}"
+lean -DwarningAsError=true -R "$src" -o "$build/SieveResidueCounts.olean" "$src/SieveResidueCounts.lean"
+leanchecker -v SieveResidueCounts
+SH
+```
