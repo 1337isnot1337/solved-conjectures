@@ -72,3 +72,16 @@ For each resulting pattern choose witnesses $p_i$ for $a+iJ$, set $Q=\prod_i p_i
 Indeed CRT idempotents give the second summand with $J\,\overline{LQ_i}$ in place of $r\,\overline{Q_i}$, and these agree modulo $p_i^2$. Once $LQ>2X$, actual witnesses require that fractional part to lie in $(0,2X/(LQ)]$.
 
 This isolates a concrete uniform Diophantine issue. If all `p_i` lie in $[X^\nu,X^{\nu+\sigma}]$, the arc has length $O(X^{1-2k\nu})$, and the trivial count has $O(X^{k(\nu+\sigma)})$ ordered tuples. A random-phase heuristic would predict a total $O(X^{1-k(\nu-\sigma)})$, smaller than one for large enough fixed $k$ with $\sigma<\nu$. That is **not** an upper bound: none of the CRT identities, Taylor determinants, or coprimality facts checked here implies that the extremely short arc is unoccupied. The next route would need a genuine arithmetic estimate for these phases at that resolution, or a different exclusion of fixed-step witnesses.
+
+
+## 4. A low-degree profile obstruction in the progression system
+
+Let the actual step $J$ and $k$ be fixed. In a witness progression from §3 write $a+iJ=p_i^2 q_i$, $0\le i<k$. We have $\gcd(a,J)=1$ and the terms are pairwise coprime. Suppose a nonzero integer polynomial $A$ of degree $d$ and height $O(X^\lambda)$ for some $\lambda<1$ satisfies $A(i)\equiv0\bmod m_i$ at each of some set of distinct indices $i$, where $m_i\mid a+iJ$. Then
+
+```math
+\prod_i m_i\ \ll_{k,J,d}\ X^{d+\lambda}.
+```
+
+Indeed $J$ is invertible modulo each $m_i$, so $m_i\mid J^d A(-a/J)$ and the $m_i$ are pairwise coprime. The evaluated integer is nonzero for large $X$: divide $A$ by its maximal power of $T$, then a root at the reduced fraction $-a/J$ would force its remaining nonzero constant coefficient to be divisible by $a\asymp X$, contradicting the height bound. Bound the evaluation by the sum of coefficient magnitudes times powers of $a$.
+
+For example, if a subset of $m$ witness primes in a common band $[X^\nu,X^{\nu+\sigma}]$ agrees with a polynomial in its indices of degree $d<m$, then interpolation on $d+1$ of the fixed integer indices clears denominators by a fixed integer and gives height $O_{k,d}(X^{\nu+\sigma})$. With $m_i=p_i$, necessarily $m\nu\le d+\nu+\sigma$ in any infinite such family. In particular an affine prime profile is excluded once $m\nu>1+\nu+\sigma$. The same assertion for the square-prime profile uses $m_i=p_i^2$, and the cofactor profile uses $m_i=q_i$. Provided the indicated heights are strictly below $X$ in exponent, their respective necessary inequalities are $2m\nu\le d+2(\nu+\sigma)$ and $m(1-2(\nu+\sigma))\le d+1-2\nu$. Exact polynomials of fixed low degree in the offsets are therefore not a viable way to construct a long certificate. These bounds do not imply that unrestricted profiles have low degree, nor does finite interpolation of all $m$ positions (degree $m-1$) produce a contradiction.
