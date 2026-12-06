@@ -4,6 +4,10 @@
 
 Removed the Stern-polynomial entry and its active verification targets from the research catalogue. Shunshun Ma’s Theorem 1 covers every positive index. The original tracking issue records the certificate review and the earlier withdrawal on the publication branch. The November checkpoint below links to the archived work. [Prior proof](https://doi.org/10.5281/zenodo.23639859) · [Discovery withdrawal](https://github.com/1337isnot1337/solved-conjectures/issues/447#issuecomment-7200459492).
 
+## 6 December 2026 — Erdős–Sauer asymptotic attribution
+
+The [partial-result note](docs/erdos-sauer-research.md#leading-asymptotic-from-earlier-work) now derives the leading asymptotic from the earlier integral-cover and packing theorems and identifies the large-uniformity overlap with Guruswami and Sandeep. The note retains its explicit coefficients and its exact bounded-overlap argument. [Open conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/72).
+
 ## 2 December 2026 — The arbitrary-collinearity case of Erdős’s one-third conjecture in Lean
 
 Lean proves the strict mean and single-pin bounds for sufficiently large sets with no four cocircular, allowing arbitrarily many collinear sites. The combined theorem gives one positive improvement and one size threshold under either geometric hypothesis. The written arbitrary-collinearity proof follows the formal argument through the incidence bound, rank localization and descent to smaller disks. [Theorem and proof correspondence](results/erdos-general-position-pinned-distances/FORMALIZATION.md) · [Written proof](results/erdos-general-position-pinned-distances/ARBITRARY-COLLINEARITIES.md)

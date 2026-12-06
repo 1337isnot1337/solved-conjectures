@@ -1,5 +1,9 @@
 # Lean verification status
 
+## Féray’s conjugate-power word-measure conjectures
+
+Partial Lean verification covers the word identity, conditional joint counts, cycle moment, and logarithmic cycle-count tail for both factors on the original uniform inputs. [Source, review and verification](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/feray-conjugate-power-word/FORMALIZATION.md).
+
 ## Sagan–Wilson’s plactic coefficient-mode conjecture
 
 Lean disproves Conjecture 7.3(d) from the insertion tableaux of actual centralizing words. For length ten the fifth and sixth binomial coefficients are 75,095 and 88,704. The asymptotic mode theorem remains in the written proof. [Real coefficient theorem](../lean/Conjectures/SaganWilsonPlacticModeReal.lean) · [Research receipt](verification/lean-sagan-wilson-plactic-mode-20261126/receipt.json).
