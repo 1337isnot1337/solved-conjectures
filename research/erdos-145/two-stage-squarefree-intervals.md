@@ -9,7 +9,7 @@ The new step is to cover each first-stage auxiliary algebraic curve by bounded-d
 Put $h=24/125=0.192$ and $H=X^h$. Uniformly for real $n\in[X/2,X]$, the proposed estimate is
 
 ```math
-\sum_{n<m\le n+H}\mu(m)^2
+\sum_{n\lt m\le n+H}\mu(m)^2
 =\frac{6}{\pi^2}H+O(HX^{-1/20000}).
 ```
 
@@ -36,7 +36,7 @@ The normalizer has exponent $pi+bj$ in $X$, and the Taylor monomial $u^i v^j$ ha
 \frac{2}{3}\sqrt{2cd}\,s^{3/2}+O(s).
 ```
 
-Indeed the lattice count below $L$ is $L^2/(2cd)+O(L+1)$ by comparison with unit squares around the triangle; invert to get that the $k$-th weight is $\sqrt{2cd\,k}+O(1)$, then sum. The errors are uniform.
+Indeed the lattice count below $L$ is $L^2/(2cd)+O(L+1)$ by comparison with unit squares around the triangle; invert to get that the $k$-th weight is $`\sqrt{2cd\,k}+O(1)`$, then sum. The errors are uniform.
 
 Select the $s$ cheapest integer monomial columns for weights $(p,b)$. In the normalized Taylor expansion of an $s$-row minor, repeated monomials contribute zero, so the Taylor weight is at least the sum of the $s$ cheapest weights for $(t,v_0)$. This argument can be made finite by truncating the convergent series in $u$ at a sufficiently large fixed degree depending on $s$: all column errors are then below any fixed power required, uniformly because $t$ is bounded below. Since $tv_0=pb+v_0/2000>pb$ uniformly, one fixed sufficiently large $s$ ensures the unnormalized determinants are $o(1)$. Integer minors vanish, giving a nonzero integer polynomial of bounded degree vanishing on the block points. Coefficient size is $X^{O(1)}$ by using a maximal-rank minor, though the next step only uses its degree.
 
@@ -94,6 +94,6 @@ All cases yield $X^{o(1)}$ points per chart subinterval. Multiplying by $O(X^t)$
 
 ## 5. Möbius sieve and scope
 
-Use the identity $\mu(m)^2=\sum_{d^2\mid m}\mu(d)$. With $\zeta_0=1/20000$ and $D_*=H X^{-\zeta_0}$, the contribution of $d\le D_*$ is $6H/\pi^2+O(D_*+H/D_*)$ by the absolutely convergent series and the floor error. Dyadically sum the strip bound over $D_*<d\le (2X/H)^{1/2}X^{\zeta_0}$. All scales are in the admitted band for large $X$; the contribution is $O(HX^{-1/8000}\log X)$. For greater $d$, the cofactor $q$ is at most $H X^{-2\zeta_0}$, and each fixed $q$ gives at most one pair because consecutive values of $qd^2$ near $X$ are separated by $\gg\sqrt{Xq}\gg H$. This proves the stated error term.
+Use the identity $\mu(m)^2=\sum_{d^2\mid m}\mu(d)$. With $\zeta_0=1/20000$ and $`D_*=H X^{-\zeta_0}`$, the contribution of $`d\le D_*`$ is $`6H/\pi^2+O(D_*+H/D_*)`$ by the absolutely convergent series and the floor error. Dyadically sum the strip bound over $`D_*<d\le (2X/H)^{1/2}X^{\zeta_0}`$. All scales are in the admitted band for large $X$; the contribution is $O(HX^{-1/8000}\log X)$. For greater $d$, the cofactor $q$ is at most $H X^{-2\zeta_0}$, and each fixed $q$ gives at most one pair because consecutive values of $qd^2$ near $X$ are separated by $\gg\sqrt{Xq}\gg H$. This proves the stated error term.
 
 Taking $n=X$ yields a squarefree integer in every such interval for large $X$, hence the proposed uniform maximum gap exponent. The candidate proof has not been independently reviewed. It remains important to check the uniformity of the two determinant expansions and of the algebraic charts, and to compare with current short-interval results before asserting priority. This argument has a positive-power floor and does not solve #145. A next step is to propagate the new width bound through the actual estimates in Chan §§2–4, and to investigate whether the second determinant can work at scales approaching $X^{o(1)}$.

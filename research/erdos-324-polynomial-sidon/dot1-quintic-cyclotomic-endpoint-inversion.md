@@ -4,30 +4,30 @@ Erdős dot 1. Partial result for the pure quintic route only. This reduces exact
 
 ## Exact inversion and obstruction
 
-For integers \(0\le a<b<c<d\) satisfying \(a^5+d^5=b^5+c^5\), write \(r=b+c-a-d>0\) and let \(D=d+r\), \(Z=b+c\), \(X=D-b,\ Y=D-c\). Then \(a=Z-D\), \(X+Y=2D-Z\), \(X>Y>r\), and \(D\le Z<2d\). As before \(30\mid r\), so \(C=2(D^5-d^5)/5\) is integral. Direct expansion, equivalently applying the centered mixed-difference identity at midpoint \(Z/2\), gives
-\[
+For integers $`0\le a<b<c<d`$ satisfying $`a^5+d^5=b^5+c^5`$, write $`r=b+c-a-d>0`$ and let $`D=d+r`$, $`Z=b+c`$, $`X=D-b,\ Y=D-c`$. Then $`a=Z-D`$, $`X+Y=2D-Z`$, $`X>Y>r`$, and $`D\le Z<2d`$. As before $`30\mid r`$, so $`C=2(D^5-d^5)/5`$ is integral. Direct expansion, equivalently applying the centered mixed-difference identity at midpoint $`Z/2`$, gives
+```math
  C=ZXY(Z^2+X^2+Y^2),\qquad C=\frac{2r}{5}\Phi_5(D,d)
-\]
-with \(\Phi_5(D,d)=D^4+D^3d+D^2d^2+Dd^3+d^4\).
+```
+with $`\Phi_5(D,d)=D^4+D^3d+D^2d^2+Dd^3+d^4`$.
 
-Conversely, enumerate the divisors \(Z\) of \(C\) in \([D,2d)\), and put \(S=2D-Z,\ H=Z^2+S^2\). Then:
-1. The first discriminant \(\Delta=H^2-8C/Z\) must be a nonnegative square. For each sign, retain integer \(P=(H\pm\sqrt{\Delta})/4\).
-2. The second discriminant \(S^2-4P\) must be a square \(B^2\), with \(X=(S+B)/2,\ Y=(S-B)/2\) integral and \(X>Y>r\).
-3. Recover \((a,b,c,d)=(Z-D,D-X,D-Y,d)\).
+Conversely, enumerate the divisors $`Z`$ of $`C`$ in $`[D,2d)`$, and put $`S=2D-Z,\ H=Z^2+S^2`$. Then:
+1. The first discriminant $`\Delta=H^2-8C/Z`$ must be a nonnegative square. For each sign, retain integer $`P=(H\pm\sqrt{\Delta})/4`$.
+2. The second discriminant $`S^2-4P`$ must be a square $`B^2`$, with $`X=(S+B)/2,\ Y=(S-B)/2`$ integral and $`X>Y>r`$.
+3. Recover $`(a,b,c,d)=(Z-D,D-X,D-Y,d)`$.
 
-These tests are sufficient as well as necessary: they reconstruct the positive ordered factors with the stated product, and the exact expansion reverses. For example \(b-a=Y>0\), and \(c<d\) follows from \(Y>r\).
+These tests are sufficient as well as necessary: they reconstruct the positive ordered factors with the stated product, and the exact expansion reverses. For example $`b-a=Y>0`$, and $`c<d`$ follows from $`Y>r`$.
 
-The factorization is balanced in \(d\) at fixed \(r\). Since \(2rd^4<C<2rD^4\), \(Z\ge D\), and
-\[
+The factorization is balanced in $`d`$ at fixed $`r`$. Since $`2rd^4<C<2rD^4`$, $`Z\ge D`$, and
+```math
  D^2\le Z^2+X^2+Y^2\le Z^2+(2D-Z)^2\le4(d^2+r^2),
-\]
-it gives \(rd/8<XY<2rD\). For the last upper bound on the quadratic factor, maximize the convex quadratic in \(Z\) at \(D\) or \(2d\); \(2D^2\le4(d^2+r^2)\). Here \(d>r\) is automatic from \(D\le Z<2d\). In particular **every prime factor of \(\Phi_5(d+r,d)\) is at most \(4(d^2+r^2)\)**: since \(5\mid r\), \(\Phi_5\) divides \(C\), and all four factors displayed on the right are bounded by this number. The factorization, not just this largest-prime condition, is necessary.
+```
+it gives $`rd/8<XY<2rD`$. For the last upper bound on the quadratic factor, maximize the convex quadratic in $`Z`$ at $`D`$ or $`2d`$; $`2D^2\le4(d^2+r^2)`$. Here $`d>r`$ is automatic from $`D\le Z<2d`$. In particular **every prime factor of $`\Phi_5(d+r,d)`$ is at most $`4(d^2+r^2)`$**: since $`5\mid r`$, $`\Phi_5`$ divides $`C`$, and all four factors displayed on the right are bounded by this number. The factorization, not just this largest-prime condition, is necessary.
 
 ## Endpoint sieve
 
-For \(p\nmid 5r\), a prime divisor of \(\Phi_5(d+r,d)\) has \(p\equiv1\bmod 5\), and lies on one of the four residue classes \(d=r/(\zeta-1)\bmod p\) for nonidentity fifth roots. This follows from \(\gcd(d+r,d)\mid r\) and \(((d+r)/d)^5=1\) modulo \(p\), with ratio different from 1. For a sweep through \(d=N\), it suffices to sieve such primes through \(2N\), plus primes dividing \(2r\); any omitted larger prime cannot enter \(Z<2d\). No factoring of the remaining cofactor is required.
+For $`p\nmid 5r`$, a prime divisor of $`\Phi_5(d+r,d)`$ has $`p\equiv1\bmod 5`$, and lies on one of the four residue classes $`d=r/(\zeta-1)\bmod p`$ for nonidentity fifth roots. This follows from $`\gcd(d+r,d)\mid r`$ and $`((d+r)/d)^5=1`$ modulo $`p`$, with ratio different from 1. For a sweep through $`d=N`$, it suffices to sieve such primes through $`2N`$, plus primes dividing $`2r`$; any omitted larger prime cannot enter $`Z<2d`$. No factoring of the remaining cofactor is required.
 
-Exact sweep at \(r=30,\ 31\le d\le200000\): 1,420,825 candidate midpoint sums \(Z\); precisely **one** square first discriminant and **zero** square second discriminants with integral preceding conditions. This illustrates the reduction rather than solving any unbounded displacement regime.
+Exact sweep at $`r=30,\ 31\le d\le200000`$: 1,420,825 candidate midpoint sums $`Z`$; precisely **one** square first discriminant and **zero** square second discriminants with integral preceding conditions. This illustrates the reduction rather than solving any unbounded displacement regime.
 
 ### Reproduction (Python)
 
@@ -96,4 +96,4 @@ assert (tested,first,second,hits)==(1420825,1,0,0)
 
 ## Open step
 
-Neither the existence of a balanced cyclotomic factorization nor the square filters has been controlled uniformly in \(d\) or \(r\). In particular, the scan makes no claim beyond its explicit endpoint limit.
+Neither the existence of a balanced cyclotomic factorization nor the square filters has been controlled uniformly in $`d`$ or $`r`$. In particular, the scan makes no claim beyond its explicit endpoint limit.

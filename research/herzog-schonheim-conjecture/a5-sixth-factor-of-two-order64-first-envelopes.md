@@ -10,8 +10,8 @@ The $`E`$-touching pool is bounded by $`6D_5`$. Its intersections with the exter
 ```math
 \begin{aligned}
 F_- &=15/32+w(D_5)/6+w(D_1)/48-1-1/128-1/64
-      =0.1304949163\ldots,\\
-F_+ &=31/64+w(D_5)/6+w(D_0)/96-1-1/256
+      =0.1304949163\ldots,
+\\ F_+ &=31/64+w(D_5)/6+w(D_0)/96-1-1/256
       =0.1265886663\ldots .
 \end{aligned}
 ```

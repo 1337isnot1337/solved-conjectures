@@ -11,12 +11,12 @@ Let $0<p<1/2$, $b=1-2p$, and use a strip $d^2q=n+e$ with $d\asymp X^p$, $n\asymp
 |u|\ll X^{-t},\quad |v|\ll X^{-(1-h)}.
 ```
 
-The normalizer exponent is $p i+b j=p s+j$. Take any finite set of distinct monomials with nonnegative $i,j$. For each slope $s$ let $g_s$ be the number of its columns, with distinct indices $j$, and let $m_r=\#\{s:g_s>r\}$. Write $A=\sum_r\binom{m_r}{2}$ and $B=\sum_r r m_r$.
+The normalizer exponent is $p i+b j=p s+j$. Take any finite set of distinct monomials with nonnegative $i,j$. For each slope $s$ let $g_s$ be the number of its columns, with distinct indices $j$, and let $`m_r=\#\{s:g_s>r\}`$. Write $A=\sum_r\binom{m_r}{2}$ and $B=\sum_r r m_r$.
 
 There is a nonzero coefficient minor at Taylor weight **exactly** $W=t A+(1-h)B$. Indeed, within a slope group use the invertible matrix of the first $g_s$ coefficients $\binom j r$ to make its columns equal to
 
 ```math
-(1+u)^s\big(v^r+O(v^{g_s})\big),\qquad 0\le r<g_s .
+(1+u)^s\big(v^r+O(v^{g_s})\big),\qquad 0\le r\lt g_s .
 ```
 
 Invertibility follows from the Vandermonde determinant in the distinct $j$'s, since $\binom j r$ is a polynomial of exact degree $r$. Choose Taylor coordinates $(i,r)$ for $0\le i<m_r$ at every $r$. In these coordinates the resulting square coefficient matrix is block triangular in $r$, and each diagonal block is another Vandermonde matrix $\binom{s}{i}$ in distinct slopes, allowing negative integral $s$ by the polynomial definition of the binomial coefficient. Hence that minor is nonzero. In the full evaluation determinant with independent row variables $(u_a,v_a)$ its alternant cannot cancel against a different monomial set: a monomial in the row variables records each pair $(i,r)$ and so determines its set. In particular the cheapest nonzero Taylor weight is at most $W$, not just at least a crude bound obtained by listing unconstrained monomials.
@@ -61,7 +61,7 @@ An exact sufficient target for another route is therefore: for each $\epsilon>0$
 
 ## 3. Same-exponent witness patterns and the exact remaining phase
 
-The progression can also be made monochromatic in **any fixed exponent-band width** $\sigma>0$, while retaining bounded step and pairwise coprimality. Fix $k$ and partition the possible witness exponents $\log_X p$ into finitely many intervals of width at most $\sigma$. If there are $B$ interval colors, take $K=W(B,k)$ in §2, the finite [van der Waerden threshold](https://www.combinatorics.org/ojs/index.php/eljc/article/view/v14i1r6). Use the progression with step $L_K$ and length $K$, assign a witness to every term, and color the positions by its exponent band. A monochromatic $k$-term subprogression exists. Its step is $J=rL_K$ with $1\le r<K$; the primes dividing $r$ are also in $L_K$. Coprimality is inherited from the whole $K$-term progression. Any chosen subprogression can be extracted from at most $K$ of the length-$K$ windows, so a single long gap supplies $\gg_{k,\sigma} H$ distinct such small progressions. In an infinite family pass to a subsequence on which the actual step and the exponent band are fixed. The bandwidth is a fixed power ratio $X^\sigma$, **not** a single dyadic band; the color argument does not give the latter.
+The progression can also be made monochromatic in **any fixed exponent-band width** $\sigma>0$, while retaining bounded step and pairwise coprimality. Fix $k$ and partition the possible witness exponents $\log_X p$ into finitely many intervals of width at most $\sigma$. If there are $B$ interval colors, take $K=W(B,k)$ in §2, the finite [van der Waerden threshold](https://www.combinatorics.org/ojs/index.php/eljc/article/view/v14i1r6). Use the progression with step $L_K$ and length $K$, assign a witness to every term, and color the positions by its exponent band. A monochromatic $k$-term subprogression exists. Its step is $J=rL_K$ with $1\le r<K$; the primes dividing $r$ are also in $L_K$. Coprimality is inherited from the whole $K$-term progression. Any chosen subprogression can be extracted from at most $K$ of the length-$`K`$ windows, so a single long gap supplies $\gg_{k,\sigma} H$ distinct such small progressions. In an infinite family pass to a subsequence on which the actual step and the exponent band are fixed. The bandwidth is a fixed power ratio $X^\sigma$, **not** a single dyadic band; the color argument does not give the latter.
 
 For each resulting pattern choose witnesses $p_i$ for $a+iJ$, set $Q=\prod_i p_i^2$, $Q_i=Q/p_i^2$, and put $L=L_K$. All $p_i$ are coprime to $L$ for large $X$. Denote by $\overline Q$ the inverse of $Q$ modulo $L$ and by $\overline{Q_i}$ the inverse of $Q_i$ modulo $p_i^2$. The conditions $a\equiv1\bmod L$ and $a\equiv-iJ\bmod p_i^2$ give exactly
 
@@ -69,7 +69,7 @@ For each resulting pattern choose witnesses $p_i$ for $a+iJ$, set $Q=\prod_i p_i
 \frac{a}{LQ}\equiv \frac{\overline Q}{L}-r\sum_{i=0}^{k-1}\frac{i\,\overline{Q_i}}{p_i^2}\pmod1 .
 ```
 
-Indeed CRT idempotents give the second summand with $J\,\overline{LQ_i}$ in place of $r\,\overline{Q_i}$, and these agree modulo $p_i^2$. Once $LQ>2X$, actual witnesses require that fractional part to lie in $(0,2X/(LQ)]$.
+Indeed CRT idempotents give the second summand with $`J\,\overline{LQ_i}`$ in place of $`r\,\overline{Q_i}`$, and these agree modulo $p_i^2$. Once $LQ>2X$, actual witnesses require that fractional part to lie in $(0,2X/(LQ)]$.
 
 This isolates a concrete uniform Diophantine issue. If all `p_i` lie in $[X^\nu,X^{\nu+\sigma}]$, the arc has length $O(X^{1-2k\nu})$, and the trivial count has $O(X^{k(\nu+\sigma)})$ ordered tuples. A random-phase heuristic would predict a total $O(X^{1-k(\nu-\sigma)})$, smaller than one for large enough fixed $k$ with $\sigma<\nu$. That is **not** an upper bound: none of the CRT identities, Taylor determinants, or coprimality facts checked here implies that the extremely short arc is unoccupied. The next route would need a genuine arithmetic estimate for these phases at that resolution, or a different exclusion of fixed-step witnesses.
 

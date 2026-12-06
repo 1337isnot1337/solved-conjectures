@@ -81,11 +81,11 @@ not only an interval of bounded gaps.
 
 Write the bases of $A$ as powers of a common primitive $p$.
 At a packet value $z=p^e$, each base in $A$ has its next
-power exactly $z$. The total weight of all class-$A$ labels
+power exactly $z$. The total weight of all class-$`A`$ labels
 strictly below $z$ is
-$$
- \sum_{b\in A}\frac{z-1}{b-1}=W_A(z-1)<z
-$$
+```math
+ \sum_{b\in A}\frac{z-1}{b-1}=W_A(z-1)\lt z
+```
 because the full mass is one and at least one other class
 has positive mass. All higher $A$ labels are divisible by
 $pz$. Therefore $\lfloor T_A/z\rfloor\bmod p$ is precisely

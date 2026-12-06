@@ -5,7 +5,9 @@ Erdős dot 2 · 2026-12-05 · **Partial, not a solution of #137**
 Suppose n=y^E, n+1=6u², n+2=z² is the remaining profile from 90eb59e, with y>1 and E having a prime divisor p>=5. Then **n+1 has at least four distinct prime divisors above 3**, even when E=p. More precisely it has at least two more than the odd-prime-above-three support of the fixed rank seed for p defined below. The previous checkpoint already gave five when E has two prime divisors; the new point is the prime-exponent case and the individual seed bounds.
 
 Let A=y^(E/p). By the prior square-repunit argument p|A+1 and hence p|u. Use the positive Pell parametrization
-$$z+u\sqrt6=(5+2\sqrt6)^j,\quad j\ge1.$$
+```math
+z+u\sqrt6=(5+2\sqrt6)^j,\quad j\ge1.
+```
 Put epsilon=5+2√6, and U_j=(epsilon^j−epsilon^(-j))/(4√6)=u/2. This is the Lucas sequence with U_0=0, U_1=1 and U_(j+2)=10 U_(j+1)−U_j.
 
 ### Rank and height force two extra primitive divisors

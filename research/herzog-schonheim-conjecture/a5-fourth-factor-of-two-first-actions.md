@@ -14,12 +14,12 @@ A part with global index $`2\cdot5^j`$, $`j\ge1`$, must project to index 2 in $`
 
 ## Force indices 6 and 9 in the pure-3 branch
 
-If a pure 3-power occurs, the [earlier reduction](a5-third-factor-of-two-index3-actions.md) forces a universal nonnormal index 3, producing $`G/L=S_3`$ with $`N\le L`$; put $`T=L/N`$, with 2-part 8. There are four residual points in the square. All $`3\cdot5^j`$ are absent by the two-fiber mass obstruction in that checkpoint, which does not depend on the 2-part. The saturated upper pool for $`d/3`$ is $`D_4=D_0\cdot\{1,2,4,8,16\}`$ with $`D_0=\operatorname{sat}_3(M)`$, and its global mass is $`(15/8\cdot15/8+(2175/836)/16)/3`$. The excess after deleting $`3\cdot5^j`$ equals
+If a pure 3-power occurs, the [earlier reduction](a5-third-factor-of-two-index3-actions.md) forces a universal nonnormal index 3, producing $`G/L=S_3`$ with $`N\le L`$; put $`T=L/N`$, with 2-part 8. There are four residual points in the square. All $`3\cdot5^j`$ are absent by the two-fiber mass obstruction in that checkpoint, which does not depend on the 2-part. The saturated upper pool for $`d/3`$ is $`D_4=D_0\cdot\{1,2,4,8,16\}`$ with $`D_0=\mathop{\mathrm{sat}}_3(M)`$, and its global mass is $`(15/8\cdot15/8+(2175/836)/16)/3`$. The excess after deleting $`3\cdot5^j`$ equals
 ```math
 E_4=\frac16-\frac1{16}\left(\frac54-\frac{725}{836}\right)
 =0.14274322\ldots <\frac16.
 ```
-So 6 occurs, universal over $`Q`$ because the alternative $`N`$-index 2 is impossible. Omitting 9 would leave excess $`E_4-1/9<1/30`$, forcing 12, 27, 30. The [incompatibility of 12 and $`6\cdot5^j`$](a5-third-factor-of-two-index3-actions.md) in the presence of 6 and an odd pure 3-power edge was proved without a 2-part bound: the index-12 coset is either a singleton relative index 2 or an edge relative index 4, and the first index-2 half is normal. With 27 as that edge and 30 as $`6\cdot5`$, this is impossible. Thus 9 occurs. Call its projected edge $`U`$; the index-9 part fills $`N`$-fibers above an index-3 coset of $`T`$ at both endpoints. Any global index not divisible by 9 must now avoid $`U`$.
+So 6 occurs, universal over $`Q`$ because the alternative $`N`$-index 2 is impossible. Omitting 9 would leave excess $`E_4-1/9<1/30`$, forcing 12, 27, 30. The [incompatibility of 12 and](a5-third-factor-of-two-index3-actions.md) $`6\cdot5^j`$ in the presence of 6 and an odd pure 3-power edge was proved without a 2-part bound: the index-12 coset is either a singleton relative index 2 or an edge relative index 4, and the first index-2 half is normal. With 27 as that edge and 30 as $`6\cdot5`$, this is impossible. Thus 9 occurs. Call its projected edge $`U`$; the index-9 part fills $`N`$-fibers above an index-3 coset of $`T`$ at both endpoints. Any global index not divisible by 9 must now avoid $`U`$.
 
 ## Exclude the pure-3 branch for 3-part at most 9
 

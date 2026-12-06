@@ -4,10 +4,10 @@
 
 Let $`G_0`$ be the preimage of $`O`$ in $`G`$, so the exterior fibers are left cosets of $`G_0`$. Write $`N=A_5^k`$. The index-192 piece has $`(t,\ell)=(1,6)`$ throughout each of these fibers. Its intersection subgroup $`S\le G_0`$ satisfies $`G_0=NS`$; its intersection with $`N`$ is $`D_{10}\times N'`$, where $`N'`$ is the product of all but the one distinguished $`A_5`$ factor. Since $`S`$ normalizes this intersection, it fixes that distinguished coordinate under the permutation action on the simple factors of $`N`$. Thus $`G_0=NS`$ fixes the factor and normalizes $`N'`$. In fact any part with a rigid index-6, 10, 12 or 20 kernel slice at either exterior point must use this same coordinate, since otherwise its cylinder would meet the index-192 slice in a common odd fiber.
 
-In $`\Gamma=G_0/N'`$, the normal $`A_5`$ has center 1 and $`\operatorname{Out}(A_5)=C_2`$; the induced outer action factors through the odd group $`O`$ and is trivial. Every automorphism induced by $`\Gamma`$ is inner, so the centralizer of $`A_5`$ is a complement isomorphic to $`O`$, and
-\[
+In $`\Gamma=G_0/N'`$, the normal $`A_5`$ has center 1 and $`\mathop{\mathrm{Out}}(A_5)=C_2`$; the induced outer action factors through the odd group $`O`$ and is trivial. Every automorphism induced by $`\Gamma`$ is inner, so the centralizer of $`A_5`$ is a complement isomorphic to $`O`$, and
+```math
  \Gamma\cong A_5\times O .
-\]
+```
 This statement applies to $`G_0/N'`$, without asserting that $`G`$ splits.
 
 If an exterior piece has $`\ell\in\{6,10,12,20\}`$, its kernel subgroup restricts a single coordinate to $`L=D_{10},S_3,C_5,C_3`$, respectively. This follows by projection-index divisibility, the absence of subgroups of index 2,3,4 in a power of $`A_5`$, and the fact that a proper subdirect subgroup has index at least 60. Its image subgroup in $`A_5\times O`$ intersects $`A_5`$ in $`L`$. Its projected $`A_5`$ coordinate normalizes $`L`$, and modulo $`L`$ is an odd quotient of its odd projection $`J\le O`$. But $`N_{A_5}(L)/L`$ has order 1 or 2 in these four cases (the cyclic-group normalizers are, respectively, $`D_{10}`$ and $`S_3`$). Thus the image subgroup is $`L\times J`$. In fact the original slice in $`G_0`$ is the inverse image of its image because its kernel subgroup contains $`N'`$. It follows that its support is the rectangle **one fixed left coset of $`L`$ times one left coset of $`J`$**. This can be asserted independently at both exterior points with each left-fiber representative fixed.

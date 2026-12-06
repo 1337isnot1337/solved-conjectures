@@ -6,14 +6,14 @@ Indices 4, 8 and 16 are universal over $`B`$, since they are pure powers of two 
 
 ## Exterior losses and the two budgets
 
-Use $`D_j=\operatorname{sat}_3(M)\{2^i:0\le i\le j\}`$ and $`W_5(D_j)<3/4`$ as in the earlier [5-mass calculation](a5-fifth-factor-of-two-odd-hall-reduction.md). Any $`16\cdot5^j`$ part must miss $`E`$. If 32 is absent, it must occupy both exterior points in projection with relative index $`5^j`$. All pieces there must then have global index divisible by 5. Wholly exterior parts have index in $`16D_1`$; crossing parts have projected index at least 8 and require a factor 3 in $`T`$, so they lie in $`24D_2`$ and spend half their mass outside. Thus exterior coverage would be at most $`W_5(D_1)/16+W_5(D_2)/48<1/16`$, impossible. If 32 is present the $`16\cdot5^j`$ family cannot fit its projection in the single exterior point at all. Further, $`32\cdot5^j`$ would now give a pure relative 5-power at $`x`$. A singleton at $`x`$ has local index in $`D_0`$, and a crossing edge there has index in $`3D_0`$. Distinct indices for each projected size bound coverage by $`(4/3)W_5(D_0)<1`$; hence $`32\cdot5^j`$ is absent in this case.
+Use $`D_j=\mathop{\mathrm{sat}}_3(M)\{2^i:0\le i\le j\}`$ and $`W_5(D_j)<3/4`$ as in the earlier [5-mass calculation](a5-fifth-factor-of-two-odd-hall-reduction.md). Any $`16\cdot5^j`$ part must miss $`E`$. If 32 is absent, it must occupy both exterior points in projection with relative index $`5^j`$. All pieces there must then have global index divisible by 5. Wholly exterior parts have index in $`16D_1`$; crossing parts have projected index at least 8 and require a factor 3 in $`T`$, so they lie in $`24D_2`$ and spend half their mass outside. Thus exterior coverage would be at most $`W_5(D_1)/16+W_5(D_2)/48<1/16`$, impossible. If 32 is present the $`16\cdot5^j`$ family cannot fit its projection in the single exterior point at all. Further, $`32\cdot5^j`$ would now give a pure relative 5-power at $`x`$. A singleton at $`x`$ has local index in $`D_0`$, and a crossing edge there has index in $`3D_0`$. Distinct indices for each projected size bound coverage by $`(4/3)W_5(D_0)<1`$; hence $`32\cdot5^j`$ is absent in this case.
 
 The pool of parts touching $`E`$ is bounded by $`6D_4`$. If 32 is absent, the remaining exterior indices are bounded by $`16D_1`$; its intersection with $`6D_4`$ is $`48D_1`$ by the exponent test. If 32 is present, the corresponding exterior pool is $`32D_0`$ with intersection $`96D_0`$. Thus the respective excesses (after also charging the absent part 32 in the first case) are
 ```math
 \begin{aligned}
 F_-&=\tfrac38+w(D_4)/6+w(D_1)/24-1-\tfrac1{64}-\tfrac1{32}
-=0.0734898325\ldots,\\
-F_+&=\tfrac7{16}+w(D_4)/6+w(D_0)/48-1-\tfrac1{128}
+=0.0734898325\ldots,
+\\ F_+&=\tfrac7{16}+w(D_4)/6+w(D_0)/48-1-\tfrac1{128}
 =0.0969273325\ldots .
 \end{aligned}
 ```

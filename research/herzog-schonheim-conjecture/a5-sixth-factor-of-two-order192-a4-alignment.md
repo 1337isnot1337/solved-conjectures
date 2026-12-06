@@ -9,14 +9,14 @@ At the layer containing index 6, the two fibers it fills and the index-4 fiber l
 A projected $`B`$-mask of index 6 lies in a single layer with size 32, and in order to avoid the universal index-4 anchor it must occupy two whole original $`A_4`$-fibers. Indeed the underlying group has order 32, so its $`A_4`$-projection has order 2 or 4 (order 1 would imply size at most 16). Order 4 would give a mask touching all four fibers in its layer and hence meeting index 4, impossible. Order 2 makes it the full preimage of its two projected points. For a layer to accommodate such a pair of full fibers, all higher pure-2 parts must project there to a common fiber distinct from the index-4 fiber. Thus if the common alignment occurs only in the index-6 layer, **no further projected index-6 mask is available**. That layer's pair is already filled universally by index 6.
 
 For the mass contradiction, a mask with $`B`$-index a pure 2-power meets each of the three layers equally. In the sparse layer with 6 there are at most two free points, or one if 64 occurs. Thus any non-anchor pure-2-projected row has $`B`$-index at least 32, respectively 64, giving pool $`32D_1`$, respectively $`64D_0`$. A mask with $`B`$-index divisible by 3 lies in one layer; its index cannot be 3 because the whole layer meets index 4. All such rows therefore belong to $`6D_5`$. The intersections of these two types of pools are $`96D_1`$ and $`192D_0`$ in the respective cases. Subtracting the duplicate pure anchor (32 or 64), and charging omission of 64 if absent, gives
-\[
+```math
 \begin{aligned}
  F^{A_4}_- &= 15/32+w(D_5)/6+w(D_1)/48-1-1/32-1/64
-             =0.1070574\ldots,\\
- F^{A_4}_+ &= 31/64+w(D_5)/6+w(D_0)/96-1-1/64
+             =0.1070574\ldots,
+ \\ F^{A_4}_+ &= 31/64+w(D_5)/6+w(D_0)/96-1-1/64
              =0.1148699\ldots .
 \end{aligned}
-\]
+```
 No omission of a 32- or 64-times-five ray has been assumed.
 
 A row $`6\cdot5^j`$ or $`2\cdot3^s`$ with $`j\ge1,s\ge2`$ has exactly one factor 2. It cannot be cross-layer after the preceding small-footprint bound, and a contained-layer projection must have index at least 6 and $`B`$ has only one factor 3. Thus its projected index can only be 6. If the pure masks were not identical, all these rows would be absent. But their total reciprocal $`1/24+1/12=1/8`$ exceeds **both** mass excesses. Hence the pure masks must be identical, as claimed.

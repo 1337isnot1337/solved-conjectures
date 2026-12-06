@@ -11,13 +11,13 @@ There is a point $`z`$ where no further D10 projection can occur at **any** odd 
 - If 1152 is a C5 pair, take the closed point. There a C5 slice cannot meet an extra D10 slice (either there is already an extra D10 from 384, or 384 and 768 supply two permanent C5 cylinders). In particular 1152 must take the third $`K`$-coset there, since its index is 3 and it avoids 288 and 576. A new D10 projection cannot enter this third arm or either of the D10-supported arms.
 
 Now no paired additional $`\ell=6`$ slice can occur. In the exceptional even-crossing ray $`d=96\cdot3^j,\ j\ge2`$, the only admissible exterior role is a four-point crossing with $`t=3^j,\ell=6`$ (the pair or edge local index would be a pure 3-power). Its full loss is
-\[
+```math
  \sum_{j\ge2}\frac1{6\cdot3^j}=1/36.
-\]
+```
 In the exterior-only ray $`d=192\cdot3^j,\ j\ge2`$, the full-weight pair would again have $`t=3^j,\ell=6`$, with local index $`2\cdot3^{j+1}`$; a singleton would be pure 3 and a crossing contributes at most half. Deduct at least
-\[
+```math
  \sum_{j\ge2}\frac1{4\cdot3^{j+1}}=1/72.
-\]
+```
 Here the $`j=1`$ anchors 288 and 576 are not charged. The two families are disjoint in the envelope (their global 2-exponents are 5 and 6). The remaining excess is at most $`387/418+1/8-1-1/36-1/72=0.0091706539\ldots`$.
 
 It follows that an additional $`t=1`$ five-free slice actually occurs at the open point, projecting to C5. If not, both points would forbid the additional $`t=1`$ five-free type and the [upper exponent two-ray omission](a5-sixth-factor-of-two-order64-force-768.md) would lose $`1/88>0.0091706539\ldots`$. Those rays have global 2-exponents at least 9 and are disjoint from the preceding debits. Now **at both** points every rigid $`(3,12)`$ C5 slice must avoid every extra rigid D10 slice in odd projection: at open their meeting gives three C5 and an extra D10 (two are whole-odd-fiber C5s), and at closed the same obstruction or two extra D10 plus C5 applies. A further projected D10 also cannot enter the odd support of any such C5 slice by the same census.
