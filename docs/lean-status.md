@@ -48,6 +48,10 @@ Lean proves all three original questions, the lower bound from the two largest a
 
 Lean bounds the degree spectrum in every finite linear space, rules out the proposed square-root deficit and proves the same linear bound for real planar point sets. [Lean proof](../lean/Conjectures/ErdosGyarfasSpectrumTheorems.lean) · [Kernel receipt](verification/lean-erdos-gyarfas-spectrum-20261126/receipt.json).
 
+## Erdős–Selfridge finite-sieve arithmetic
+
+Lean certifies the primes through 4,000,000 and the five exact inputs for all 740 finite-sieve blocks. It proves the minimum bit margin is 463 and derives funding, density, and scaled discrepancy bounds throughout the finite sieve range. The witness-existence argument still needs formalization. [Scope and commands](../research/erdos-1095-uniform-lcm/SIEVE-LEAN.md).
+
 ## Fiscus–Hurlbert–Myzelev–Pence’s even-grid conjecture
 
 Lean proves that Player 1 wins on the 14-vertex ladder, verifies all 16,384 positions and identifies all four winning openings. [Lean proof](../lean/Conjectures/FiscusGridCounterexample.lean) · [Kernel receipt](verification/lean-fiscus-ladder-20261126/receipt.json).
