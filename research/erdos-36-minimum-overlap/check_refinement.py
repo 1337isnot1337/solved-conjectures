@@ -123,6 +123,33 @@ def six_cell_distinction():
     print(f'Six-cell example: peak {old} -> {new} at signed quarter-grid indices {peaks}')
 
 
+def twelve_cell_asymmetry():
+    a = [Q(int(x), 2) for x in '001021102122']
+    free = [i for i, x in enumerate(a) if 0 < x < 1]
+    coarse = overlap_grid(a, 1)
+    old = max(coarse.values())
+    assert free == [2, 5, 6, 9] and sum(a) == 6
+    assert old == Q(7, 2) and [k for k, v in coarse.items() if v == old] == [-4, -3]
+    for j in free:
+        basis = [int(i == j) for i in range(len(a))]
+        assert B_at(a, basis, -3) == B_at(a, basis, -4)
+
+    direction = {2: (1, 2, -3), 5: (-1, 0, 1), 6: (2, 0, -2), 9: (0, 4, -4)}
+    t = Q(1, 8)
+    cells = [[v + t * z for z in direction.get(i, (0, 0, 0))] for i, v in enumerate(a)]
+    assert [sum(row) / 3 for row in cells] == a
+    _, new, _, _, delta = check(cells)
+    z = [entry for i in range(len(a)) for entry in direction.get(i, (0, 0, 0))]
+    auto = [sum(v * z[i + k] for i, v in enumerate(z) if 0 <= i + k < len(z))
+            for k in range(-12, -8)]
+    assert auto == [4, 1, 4, 4]
+    fine = overlap_grid([v for row in cells for v in row], 3)
+    assert [fine[k] for k in range(-12, -8)] == [old - t**2 * q / 3 for q in auto]
+    assert delta[-4] == -t**2
+    assert new == Q(671, 192) and [k for k, v in fine.items() if v == new] == [-11]
+    print(f'Twelve-cell asymmetric split: peak {old} -> {new}, decrease {old - new}.')
+
+
 def main():
     example = [[Q(1, 2), Q(5, 6)], [Q(1, 6), Q(1, 2)]]
     old, new, _, _, delta = check(example, 'odd')
@@ -137,6 +164,7 @@ def main():
     print(f'Zero-moment example: plateau area changes {delta[0]} and {-delta[0]} under cell reflection')
 
     six_cell_distinction()
+    twelve_cell_asymmetry()
 
     rng = Random(36)
     count = 0
@@ -145,7 +173,7 @@ def main():
             for parity in ('free', 'odd', 'even'):
                 check(random_cells(rng, n, q, parity), parity)
                 count += 1
-    print(f'Passed {count} seeded refinements and three explicit rational examples at all signed lags.')
+    print(f'Passed {count} seeded refinements and four explicit rational examples at all signed lags.')
 
 
 if __name__ == '__main__':
