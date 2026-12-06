@@ -1603,7 +1603,7 @@ The [mixed-group threshold proof](../results/ma-tang-random-subset-sums/PROOF.md
 
 [Féray’s word-measure proof](../results/feray-conjugate-power-word/PROOF.md) and its [sharp-rate supplement](../results/feray-conjugate-power-word/SHARP-RATE.md), as well as the [spherical basis construction](../results/steinerberger-small-average-eigenfunction-norms/PROOF.md) and its [per-mode extension](../results/steinerberger-small-average-eigenfunction-norms/POINTWISE.md), are analytic arguments with independent source and proof audits.
 
-For Féray’s word, run `python3 scripts/verify_feray_word_fibers_candidate.py` from the repository root with the pinned Lean toolchain and Mathlib. It compiles seven modules, audits all their declarations and replays both project import closures with the stock kernel. The checked results include conditional factor counts and the cycle moment in every degree, and the logarithmic cutoff for both factors of the original uniform input pair in positive degree. [Setup, exact scope and verification receipt](../results/feray-conjugate-power-word/FORMALIZATION.md).
+For Féray’s word, run `python3 scripts/verify_feray_word_fibers_candidate.py` from the repository root using the pinned Lean toolchain and Mathlib. The scoped verifier checks the factor counts, cycle cutoff, identities for the word and parity measures, and the rate and limit conditional on typical-class mixing. It audits all declarations in the 12 project modules and replays the complete import closure of `Conjectures.FerayWordMixingLimit`. [Setup, theorem and receipt](../results/feray-conjugate-power-word/MIXING-REDUCTION.md).
 
 ## Fractional powers of geometric sums and sharp coefficient-segment bounds
 

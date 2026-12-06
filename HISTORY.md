@@ -1,5 +1,9 @@
 # History
 
+## 6 December 2026 — Féray’s word law reduced to class-product mixing
+
+Lean identifies the probability of each word value as an average of class-product probabilities and proves that the corresponding parity measures average to uniform. From the uniform estimate on typical classes in Section 2 of the written proof, Lean now derives the total-variation rate and convergence to zero. The class estimate remains an explicit hypothesis. [Conditional mixing theorem and verification](results/feray-conjugate-power-word/MIXING-REDUCTION.md).
+
 ## 6 December 2026 — Conditional factor counts and cycle bounds for Féray’s permutation word
 
 Lean verifies the word identity and counts the ordered permutation pairs producing each pair of factors after fixing the conjugacy class of στ. It also verifies the exponential cycle moment of a uniform permutation and bounds the probability that either factor of the original word exceeds its cycle cutoff. The representation-theoretic mixing proof, sharp total-variation asymptotic and two cycle limits remain written results. [Lean theorems and independent review](results/feray-conjugate-power-word/FORMALIZATION.md).

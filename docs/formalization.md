@@ -2,7 +2,7 @@
 
 ## Féray’s conjugate-power word-measure conjectures
 
-For every finite symmetric group, Lean counts the ordered input pairs yielding each pair of factors of Féray’s word when the conjugacy class of στ is fixed. It also proves the exponential cycle moment in every degree. For positive degree, Lean bounds the probability under uniform ordered inputs that the square or the conjugate exceeds its cycle cutoff. The character estimates, parity-coset averaging, cycle limits and sharp total-variation rate remain in the written argument. [Theorem statements and independent review](../results/feray-conjugate-power-word/FORMALIZATION.md).
+Lean counts Féray’s ordered factors conditional on the class of στ and bounds their cycle counts. It also identifies the unconditional word law and derives the total-variation rate and limit from Section 2’s uniform estimate on products of typical conjugacy classes. The representation-theoretic proof of that estimate, the sharp asymptotic and the two cycle limits remain in the written argument. [Conditional theorem and review](../results/feray-conjugate-power-word/MIXING-REDUCTION.md) · [Conditional counts and cycle bounds](../results/feray-conjugate-power-word/FORMALIZATION.md).
 
 ## Bressoud–Goulden’s unimodality conjecture
 
