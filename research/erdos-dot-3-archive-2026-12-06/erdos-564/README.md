@@ -51,3 +51,4 @@ In the iid affine model, arbitrary monochromatic sets reach order sqrt(m log m);
 - 20:34 UTC: [Sharp independent joint close-pair threshold](ERDOS-564-JOINT-CLOSE-PAIR.md), with [checks](check_joint_close_pair.py).
 - 20:49 UTC: [Sharp asymptotic for all three independent pair roles](ERDOS-564-ALL-PAIR-ROLES-IID.md), with [checks](check_all_pair_roles.py).
 - [Local seed feasibility and affine certificates](ERDOS-564-SEED-FEASIBILITY.md): fractional seed overlap, bounded-degree statistical barrier, and exact affine dual infeasibility test.
+- 21:17 UTC: [Arbitrary shifts of pair-role seeds](ERDOS-564-SHIFTED-PAIR-COMBS.md): sharp uniform comb obstruction, local box certificates, and single-role bounds.
