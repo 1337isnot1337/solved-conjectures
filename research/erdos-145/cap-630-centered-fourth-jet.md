@@ -6,7 +6,7 @@ Use the [primitive height and divisor checks](cap-630-constant-ordinate.md). The
 
 ## A lower bound on the slope at a suitable observation
 
-Choose one of the nine separated ordinates as the new horizontal center, avoiding a disk of radius a small constant times $\ell=X^{-z-\mu}$ about each of the four close slope roots. Each disk meets at most one separated abscissa. By the factorization of the slope numerator, factors outside the observation scale change by at most constants after this recentering; for each factor at stage width, we lose at most $X^{-\mu}$. The possible fifth root is outside the small fixed disk. Consequently at the new center
+Choose one of the nine separated abscissae as the new horizontal center, avoiding a disk of radius a small constant times $\ell=X^{-z-\mu}$ about each of the four close slope roots. Each disk meets at most one separated abscissa. By the factorization of the slope numerator, factors outside the observation scale change by at most constants after this recentering; for each factor at stage width, we lose at most $X^{-\mu}$. The possible fifth root is outside the small fixed disk. Consequently at the new center
 \[
  |U_0|\gg M X^{-E-4\mu}.
 \]
