@@ -45,3 +45,4 @@ In the iid affine model, arbitrary monochromatic sets reach order sqrt(m log m);
 - 19:33 UTC follow-up: [Adaptive backbone handles arbitrary inner-prefix rows](ERDOS-564-PREFIX-AFFINE-SINGLETON.md), with [checks](check_prefix_affine_singleton.py).
 - 19:47 UTC: [Pair-indexed random affine queries and graph-flat threshold](ERDOS-564-PAIR-AFFINE-FLATS.md), with [checks](check_pair_affine_flats.py).
 - 19:47 UTC follow-up: [Deterministic outsider-type compression barrier](ERDOS-564-OUTSIDER-TYPES.md), with [checks](check_outsider_types.py).
+- 20:03 UTC: [Sharp-order outsider-type pruning via a weighted binomial bound](ERDOS-564-OUTSIDER-RANK.md), with [checks](check_outsider_rank.py).
