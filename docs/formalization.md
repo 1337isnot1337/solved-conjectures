@@ -2,7 +2,7 @@
 
 ## Féray’s conjugate-power word-measure conjectures
 
-The finite counting step in §1 is formalized for the original ordered permutation inputs at every size. Exact support and multiplicities give conditional independence of the two word factors. Character estimates, the total-variation bound and the cycle limits remain in the written argument. [Source, review and verification](https://github.com/1337isnot1337/solved-conjectures/blob/89271a5ca5059f7c137d07e70962738eb124e83b/research/feray-conjugate-power-word/FORMALIZATION.md).
+Lean counts all joint fibers of the conditioned factors. It also proves the exponential cycle moment at every size and the two-factor exceptional-event probability bound for the original uniform permutation pair at every positive size. Character estimates, total-variation mixing and the cycle limits remain in the written proof. [Source, review and verification](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/feray-conjugate-power-word/FORMALIZATION.md).
 
 ## Erdős’s one-third pinned-distance conjecture
 

@@ -29,6 +29,11 @@ lake() { command lake -f "$verification_config" "$@"; }
 modules=(
   Conjectures.FerayConjugatePowerWordFibers
   Conjectures.FerayConjugatePowerWordCounting
+  Conjectures.FerayWordCycleFixedSubsets
+  Conjectures.FerayWordSubsetOrbits
+  Conjectures.FerayWordCycleTail
+  Conjectures.FerayWordFactorCycles
+  Conjectures.FerayWordInputTail
   Conjectures.ErdosPinnedDistances
   Conjectures.ErdosPinnedDistanceQuadruples
   Conjectures.ErdosPinnedDistanceConcentration
