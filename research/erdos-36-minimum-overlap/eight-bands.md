@@ -47,3 +47,5 @@ For each $`k`$ set $`H_k=\sum_i X_{i,i+k}`$ and $`P_k=\sum_i a_i(1-a_{i+k})`$, i
 b_k/h=H_k+P_{k+1}-H_{k+1}.
 ```
 The [exact two-cell range](two-cell-inequalities.md) describes the feasible pair $`(X_{ij},Y_{ij})`$ at fixed means for distinct cells. For a repeated cell $`X_{ii}=a_i-a_i^2/2-m_i`$ by symmetry of the product on the two triangles. Different pairs must use the same first moments and the same actual cell profiles. Determining which additional constraints on three or more cells force the eight-band lower bound is the next problem.
+
+The [joint first-moment constraints](joint-cell-moments.md) give a six-row example where all isolated pairs and the moment equations pass, yet the resulting band values cannot occur. They give an exact convex constraint on the means-fixed data of a pair that also retains both individual moments.
