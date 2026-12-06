@@ -86,9 +86,9 @@ Here $`t=3\cdot5^r`$ and $`\ell=5^{j-r}`$. Inside the chosen arm they reduce to 
 A pure-2-projected row with $`3\nmid t`$ cannot meet $`F`$. By [parity alignment](a5-sixth-factor-of-two-order192-s4-pure-alignment-and-ray48-plus64.md) it uses only special original cells, which have at most two spare points after pure anchors. The projected index-12 mask, by contrast, uses at least four points per original cell that it meets (its original index is 6 or 12). Thus pure-2 visitors have $`3\mid t`$ and 2-valuation at least five; they are uniform across all fibers of each parity they visit, and at most a third of their mass reaches $`F`$. The 3-valuation-one portion contributes at most $`1/576`$. The higher 3-valuations are already credited by the main pool and the high-2 tail.
 
 The total is at most
-\[
+```math
  W_5(D_4)/36+1/10032+1/864+1/288+1/576<1/36.
-\]
+```
 This is too little to cover $`E`$.
 
 ## Projected index 6

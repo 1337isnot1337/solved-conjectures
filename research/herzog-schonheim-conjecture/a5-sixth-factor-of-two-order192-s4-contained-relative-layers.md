@@ -13,9 +13,9 @@ With 64, universal 96 reduces the available capacity of each final fiber to at m
 The [projected-24 exclusion](a5-sixth-factor-of-two-order192-s4-ray72-projected24.md) and relative-nine constraint leave only projected index 12 for a row of index $`72\cdot5^j`$. Thus $`t=3\cdot5^r`$ and $`\ell=2\cdot5^{j-r}`$. Its mask $`F`$ lies in the 18 mask, so choose its $`D`$-arm over every point, a region of mass $`1/36`$. All visitors have $`3\mid t`$, and any 5-free visitor must have even $`\ell`$ by arm coprimality.
 
 The 5-divisible visitors give at most
-\[
+```math
  W_5(D_4)/36-1/144+1/10032+1/2592+1/1152 .
-\]
+```
 Here the main $`36D_4`$ pool debits the index-36 ray, the high-2 tail for 3-valuation $`a\ge2`$ outside that pool is credited by $`1/10032`$, and 2-valuation one requires 3-valuation at least four by the excluded rays (and has intersection fraction at most one half with $`F`$). Pure-2 visitors at 3-valuation one have 2-valuation at least six and incidence fraction at most one third, giving $`1/1152`$. There is no mixed-projection case of 3-valuation one because the region lies over the 18 mask.
 
 For 5-free visitors, 2-valuation two forces projected index 6, then $`9\mid t`$ and $`3\mid\ell`$ force 3-valuation at least four; their intersection fraction is at most one half, giving $`1/432`$. The remaining indices with 2-valuation at least three and 3-valuation at least three give at most $`1/72`$. The remaining pure-2 projection possibility has 3-valuation two and 2-valuation at least seven (from even $`\ell`$), giving at most $`1/1728`$ with incidence one third.

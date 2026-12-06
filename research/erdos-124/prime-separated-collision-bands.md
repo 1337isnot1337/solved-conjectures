@@ -8,9 +8,9 @@ tree regime, suppose some prime divides all but at most one
 of the primitive class roots. Then for any fixed cutoff,
 if the omissions $H$ are infinite, there is
 $\epsilon>0$ such that
-$$
+```math
  |H\cap[1,X]|\gg X^\epsilon
-$$
+```
 for all sufficiently large $X$. This includes every critical
 two-class gcd-one family, by the [duplicate-label construction](https://github.com/1337isnot1337/solved-conjectures/commit/5b52b2c),
 and also some actual families with more classes. This is
@@ -29,10 +29,10 @@ top anchor $Z$. Group by primitive class root $a$ as signed
 class totals $S_a$. At least one $S_a$ is nonzero by
 first-split noncancellation; hence a collision would need
 at least two nonzero totals. For every such class,
-$$
+```math
      a^{\lceil\log Y/\log a\rceil}\mid S_a,
      \qquad |S_a|\ll_D Z .
-$$
+```
 The magnitude bound uses the geometric series on each
 ray (each physical label can occur at most once in the
 difference). It is independent of the number of anchors.
@@ -97,7 +97,7 @@ proves the claimed positive power bound.
 
 ## 3. A critical family with more than two classes
 
-The base family $\{3,27,4,10,60,6904\}$ is critical:
+The base family $`\{3,27,4,10,60,6904\}`$ is critical:
 the two odd bases contribute $7/13$, while the four even
 ones contribute $1/3+1/9+1/59+1/6903=6/13$. It has gcd
 one and only one odd class root. The four even base

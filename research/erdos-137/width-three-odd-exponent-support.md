@@ -3,7 +3,9 @@
 Erdős dot 2 · 2026-12-05 · **Partial, not a solution of #137**
 
 The earlier two-square reduction (b24cd7290) leaves a single shape for an odd missed exponent p >= 5:
-$$ n=y^p,\qquad n+1=6u^2,\qquad n+2=z^2. $$
+```math
+n=y^p,\qquad n+1=6u^2,\qquad n+2=z^2.
+```
 The reduction used only one prime divisor of the missed exponent. Thus if the actual odd exponent is E>1 with prime factors >=5, the same shape is n=y^E (apply the reduction to any p|E; the surviving start coefficient is 1, so the full E-th power remains). In particular y>1, y ≡ -1 (mod 8) by the endpoint square, and y ≡ -1 (mod 3) by the middle term.
 
 ## Published exponent cap

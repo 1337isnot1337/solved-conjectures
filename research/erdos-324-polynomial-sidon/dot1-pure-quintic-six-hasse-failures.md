@@ -2,7 +2,7 @@
 
 Partial checkpoint, Erdős dot 1, issue #1202. The method of [the 41/11 proof](dot1-pure-quintic-global-obstruction-41-11.md) applies to each of the [three elliptic quotients](dot1-pure-quintic-elliptic-quotients.md), including cases where the third quotient alone does not certify failure.
 
-With \(P(W,Z)=5W^4+10W^2Z^2+Z^4,\ q=(m/n)^5>1\), the following six curves \(qP(X,Z)=P(Y,Z)\) have points over every completion of \(\mathbb Q\) but not over \(\mathbb Q\):
+With $`P(W,Z)=5W^4+10W^2Z^2+Z^4,\ q=(m/n)^5>1`$, the following six curves $`qP(X,Z)=P(Y,Z)`$ have points over every completion of $`\mathbb Q`$ but not over $`\mathbb Q`$:
 
 | Width ratio | Quotient used | Rational rank | Required square class | Primes certifying basis modulo doubling |
 |---|---:|---:|---:|---|
@@ -13,13 +13,13 @@ With \(P(W,Z)=5W^4+10W^2Z^2+Z^4,\ q=(m/n)^5>1\), the following six curves \(qP(X
 | 125/101 | 2 | 2 | 505 | 7, 13 |
 | 151/1 | 3 | 2 | 15700545151 | 7, 11 |
 
-Use \([q]\) on quotients 1 and 2, and \([(q+4)/5]\) on quotient 3; these follow immediately from \(x=at^2\) in the quartic-to-elliptic map. Rational axes cannot evade these tests: \(Z=0\) requires \(q\) fourth power; \(Y=0\) is impossible over the reals for \(q>1\); \(X=0\) requires both \((q+4)/5\) and its positive square root minus 1 to be rational squares. For local solubility see the [small-prime](dot1-pure-quintic-small-prime-tests.md) and [all-other-prime](dot1-pure-quintic-good-prime-tests.md) criteria. In the real ordered region one can take \(X/Z\) large, because the ratio of the two normalized midpoints tends to \(q^{1/4}>m/n\).
+Use $`[q]`$ on quotients 1 and 2, and $`[(q+4)/5]`$ on quotient 3; these follow immediately from $`x=at^2`$ in the quartic-to-elliptic map. Rational axes cannot evade these tests: $`Z=0`$ requires $`q`$ fourth power; $`Y=0`$ is impossible over the reals for $`q>1`$; $`X=0`$ requires both $`(q+4)/5`$ and its positive square root minus 1 to be rational squares. For local solubility see the [small-prime](dot1-pure-quintic-small-prime-tests.md) and [all-other-prime](dot1-pure-quintic-good-prime-tests.md) criteria. In the real ordered region one can take $`X/Z`$ large, because the ratio of the two normalized midpoints tends to $`q^{1/4}>m/n`$.
 
 The checker below uses unconditional PARI/GP rank bounds. A rank interval of positive length or missing independent points is inconclusive. The selected subgroup contains rational points and generators of the torsion modulo twice torsion. For the certificates, every nonzero binary combination is outside the doubling image after at least one explicit good reduction. Combined with the rank bound and rational 2-torsion dimension, this proves the entire rational group modulo doubling has been accounted for. The square-class image computed from that group excludes the respective required class in every row. Saturation is used only to propose points; the finite reductions, not the saturation routine, certify generation modulo doubling.
 
 This also gives six locally soluble but rationally insoluble genus-one quartics: the single required square class on the listed elliptic quotient defines its double cover by the standard 2-isogeny descent. Smooth local points of the genus-three curve can be chosen off all coordinate axes (a nonempty local smooth curve is locally one-dimensional); mapping them by the quotient gives local points of that double cover. Nonmembership in the rational descent image proves the rational obstruction already on that genus-one cover.
 
-Replayed through \(m\le151\): 42 coprime pairs passed the local tests, 39 also excluded rational axes, and six had a certified obstruction. The other ratios are **unclassified** by this run; no claim of rational points or full Sidon proof is made. A uniform arithmetic condition forcing an obstruction as \(m,n\) vary remains missing.
+Replayed through $`m\le151`$: 42 coprime pairs passed the local tests, 39 also excluded rational axes, and six had a certified obstruction. The other ratios are **unclassified** by this run; no claim of rational points or full Sidon proof is made. A uniform arithmetic condition forcing an obstruction as $`m,n`$ vary remains missing.
 
 ## Reproduction
 

@@ -41,9 +41,9 @@ Enumerate the distinct values $a_1<\dots<a_m$ in $[X,2X)$.
 For affine coefficients $c_i^0,c_i^1$ (so their total sum is 0),
 a relation among the $G$'s expands to the sum of the $a_i$'s
 with coefficients
-$$
+```math
  \gamma_i=m(a_i)\sum_{j>i}(c_j^0+c_j^1)-c_i^1.
-$$
+```
 This follows by writing $S(a_i)=S(X)+\sum_{j<i}m(a_j)a_j$ with
 $S(X)$ the mass below the real cut $X$.
 For fixed coefficient bounds and sufficiently high $X$, any
@@ -52,7 +52,7 @@ $\gg_{D,\eta}X^{1-\eta}$ for any fixed $\eta>0$ (the constant
 also depends on the coefficient bound). As usual there is at
 most one distinct value of any dependence class in a half-open
 dyadic window. By the
-[projective $S$-unit theorem](https://annals.math.princeton.edu/2002/155-3/p04)
+[projective S-unit theorem](https://annals.math.princeton.edu/2002/155-3/p04)
 a nonempty zero subsum involving distinct independent-base powers
 would force bounded exponents, since a fixed ratio determines
 both exponents uniquely. Then apply
@@ -61,10 +61,10 @@ to the surviving combination of independent classes.
 
 The formal kernel $\gamma_i=0$ for all $i$ is generated over
 the integers by precisely the consecutive-step identities
-$$
+```math
  G_0(a_{i+1})-(m(a_i)+1)G_0(a_i)+m(a_i)G_1(a_i)=0
- \qquad(1\le i<m).
-$$
+ \qquad(1\le i\lt m).
+```
 Indeed the rightmost condition gives $c_m^1=0$;
 each earlier condition says $c_i^1/m(a_i)$ is the integer suffix
 sum. Subtract those multiples of the displayed identities.
@@ -73,7 +73,7 @@ its suffix sums vanish, hence it is the zero vector.
 Thus one cannot simply assume **all** dual-gate rows independent.
 
 However no nontrivial formal affine relation has all coefficients
-in $\{-1,0,1\}$. At the first used cut $a_i$ its coefficient
+in $`\{-1,0,1\}`$. At the first used cut $a_i$ its coefficient
 in the expanded powers equals
 $-m(a_i)c_i^0-(m(a_i)+1)c_i^1$, which is nonzero if either
 coefficient is nonzero and both have magnitude at most 1.
@@ -95,16 +95,16 @@ coefficients minus the same $C_s$, which cancels.
 If the result vanishes at large enough smallest gate, the
 minimal-zero-subsum argument again forces classwise vanishing.
 But the earliest gate's class contributes
-$$
+```math
  -(c_1^0+2c_1^1)a\pmod{ba}.
-$$
+```
 There is one $-(c_1^0+c_1^1)a$ from the prefix inclusion of
 this single label at all later cuts and one $-c_1^1a$ from
 the possible overlap marker at the earliest cut.
 Therefore even cycles of every fixed bounded length are
 forbidden at sufficiently high anchors of classes with $b\ge4$,
 with no bound on the ratio between gate scales and including
-both types at any anchor. Here $c_1^0,c_1^1\in\{-1,0,1\}$,
+both types at any anchor. Here $`c_1^0,c_1^1\in\{-1,0,1\}`$,
 and their combination is nonzero with magnitude at most 3.
 For $b=3$ the same argument works when only one type is used
 at the earliest cut, or both signs there are opposite; same-sign

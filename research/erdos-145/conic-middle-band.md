@@ -43,11 +43,11 @@ For nonsquare $\Delta$, write $\Delta=s^2 D_0$ with $D_0$ squarefree (possibly n
 
 ### Parabolas
 
-Suppose $\Delta=0$. If $K=0$, there are at most two affine lines. Otherwise $d=(L^2-J)/K$ and $q=(L-Bd-E)/(2C)$. The residue-class lemma for the primitive polynomial $L^2-J$ modulo $|K|$ puts all eligible $L$ in at most $2^{\omega(|K|)}$ classes modulo an integer $M\ge\sqrt{|K|}$. In a single class parameterize $L=\ell_0+Mk$ with $k\in\mathbb Z$. Then $d=d(k)$ and $q=q(k)$ are polynomials of degree at most two, with $|d''|=2M^2/|K|\ge2$. The vertex in the $d$ coordinate is $d_*=-J/K$, and $(d')^2=2d''(d-d_*)$.
+Suppose $\Delta=0$. If $K=0$, there are at most two affine lines. Otherwise $d=(L^2-J)/K$ and $q=(L-Bd-E)/(2C)$. The residue-class lemma for the primitive polynomial $L^2-J$ modulo $|K|$ puts all eligible $L$ in at most $2^{\omega(|K|)}$ classes modulo an integer $M\ge\sqrt{|K|}$. In a single class parameterize $L=\ell_0+Mk$ with $k\in\mathbb Z$. Then $d=d(k)$ and $q=q(k)$ are polynomials of degree at most two, with $|d''|=2M^2/|K|\ge2$. The vertex in the $d$ coordinate is $`d_*=-J/K`$, and $`(d')^2=2d''(d-d_*)`$.
 
-Split by sign of $L$ and by whether $|d-d_*|\ge P/8$. On the far part of either sign, $|d'|\gg\sqrt P$ throughout the interval between two inputs. A single parameter subinterval projects into a $d$ interval of length $O(P X^{-h+\eta})=o(\sqrt P)$ because $p/2\le0.175<h-\eta$. Thus it contains at most one integer $k$ in each such part.
+Split by sign of $L$ and by whether $`|d-d_*|\ge P/8`$. On the far part of either sign, $|d'|\gg\sqrt P$ throughout the interval between two inputs. A single parameter subinterval projects into a $d$ interval of length $O(P X^{-h+\eta})=o(\sqrt P)$ because $p/2\le0.175<h-\eta$. Thus it contains at most one integer $k$ in each such part.
 
-On the near part discard at most two integers $k$ with $|d'|<1$, then stay on either sign. Between any four eligible inputs in this part the whole $d$ range stays in $[P,2P]$ and $|d-d_*|\le P/8$ by monotonicity; also $|d'|\ge1$. For $f(d)=n/d^2$ the third derivative after composing with $d(k)$ is
+On the near part discard at most two integers $k$ with $|d'|<1$, then stay on either sign. Between any four eligible inputs in this part the whole $d$ range stays in $[P,2P]$ and $`|d-d_*|\le P/8`$ by monotonicity; also $|d'|\ge1$. For $f(d)=n/d^2$ the third derivative after composing with $d(k)$ is
 
 ```math
 (f\circ d)'''(k)=\frac{6n\,d'}{d^5}\big(3d\,d''-4(d')^2\big)
@@ -56,7 +56,7 @@ On the near part discard at most two integers $k$ with $|d'|<1$, then stay on ei
 
 It has fixed sign and magnitude $\gg X/P^4$ on that interval. The third divided difference of the quadratic $q(k)$ is zero, but at the four integer inputs it approximates $f(d(k))$ with error $O(H/P^2)$. Since $h+2p<1$, the error divided difference is $o(X/P^4)$ (the integer spacings are at least one), a contradiction. Thus only boundedly many $k$ occur per class. This proves the required $X^{o(1)}$ bound even in the parabolic case, without a generic count of integer points on a parabola.
 
-Multiplying by the block and chart counts gives $O(HX^{-1/40000})$ strip pairs per dyadic $P$. The Möbius truncation from the previous proof with cutoff $D_*=H X^{-1/100000}$ and large square bound $(2X/H)^{1/2}X^{1/100000}$ lies wholly in this new band. Its error is $O(HX^{-1/100000})$, proving the candidate squarefree-count asymptotic.
+Multiplying by the block and chart counts gives $O(HX^{-1/40000})$ strip pairs per dyadic $P$. The Möbius truncation from the previous proof with cutoff $`D_*=H X^{-1/100000}`$ and large square bound $(2X/H)^{1/2}X^{1/100000}$ lies wholly in this new band. Its error is $O(HX^{-1/100000})$, proving the candidate squarefree-count asymptotic.
 
 ## 3. Consequence for moments
 

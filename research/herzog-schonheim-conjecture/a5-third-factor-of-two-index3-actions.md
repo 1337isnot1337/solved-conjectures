@@ -16,11 +16,11 @@ Fix $`k`$ and choose a counterexample with minimal quotient order within the pro
 
 The universal index-3 part occupies a pair in $`S_3`$. All other projected cosets are singletons (projected index 6) or edges (projected index 3) in the square formed by the two remaining even and two remaining odd points. All global indices $`d=h\ell`$ have $`3\mid h`$, with $`h`$ the projected index in $`Q=G/N`$ and $`\ell\in M`$. 3\cdot5^j`$, $`j\ge1`$, would project to an edge and restrict in each of its two fibers to index $`5^j`$ in $`L`$. Every part meeting either fiber must have index divisible by 5, since otherwise its relative index there is coprime to $`5^j`$. But the union of those fibers has mass $`1/3`$, and the entire $`2,3,5`$-smooth pool of indices divisible by 15 has mass only $`1/4`$. Thus all $`3\cdot5^j`$ are absent. This four-point mass argument does not require an upper bound on $`v_2(|Q|)`$.
 
-The upper pool for $`d/3`$ is $`D_3=D_0\cdot\{1,2,4,8\}`$, where $`D_0=\operatorname{sat}_3(M)`$ and powers of 5 are absorbed by $`M`$. In $`D_3`$, for exponents $`u<3`$ the lower bound on the 3-exponent is 0, while for $`u\ge3`$ it is the bound in $`D_0`$ at 2-exponent $`u-3`$. As $`w(D_0)=2175/836`$, the post-exclusion global excess is
-~~~math
+The upper pool for $`d/3`$ is $`D_3=D_0\cdot\{1,2,4,8\}`$, where $`D_0=\mathop{\mathrm{sat}}_3(M)`$ and powers of 5 are absorbed by $`M`$. In $`D_3`$, for exponents $`u<3`$ the lower bound on the 3-exponent is 0, while for $`u\ge3`$ it is the bound in $`D_0`$ at 2-exponent $`u-3`$. As $`w(D_0)=2175/836`$, the post-exclusion global excess is
+```math
 \frac13\left(\frac74\cdot\frac{15}{8}+\frac18\cdot\frac{2175}{836}\right)-\frac1{12}-1
 =\frac{149}{1254}.
-~~~
+```
 This is less than $`1/6`$, forcing index 6. It is universal relative to $`N`$: only $`h=6`$ is possible because $`3\mid h`$ and index 2 is not in $`M`$. In $`S_3`$ it is either a universal singleton or an edge where its slices in $`L`$ fill the $`N`$-fibers over index-2 cosets of $`T`$.
 
 ## An incompatibility for indices 12 and $`6\cdot5^j`$

@@ -20,11 +20,11 @@ $Q_a(Y)=a^{\lceil\log_a Y\rceil}$. We show there is a common
 $\eta>0$ such that for any subset $B\subseteq A$, any fixed
 nonzero rational coefficients $c_a$ on that subset, and any
 fixed $M>0$, there is no solution for sufficiently large $Y$ to
-$$
+```math
  \sum_{a\in B}c_a S_a=0,\qquad
  S_a\in\mathbb Z\setminus\{0\},\quad
  Q_a(Y)\mid S_a,\quad |S_a|\le M Y^{1+\eta}.
-$$
+```
 All $S_a$ in the subset are nonzero by formulation; one may
 discard any zero class totals before applying the lemma.
 Crucially there is no restriction on the quotients $S_a/Q_a(Y)$
@@ -37,10 +37,10 @@ then $g(B)<1$: equality would force the entire rate vectors
 of all its roots to agree. These vectors would have the same
 nonempty support and equality on any positive coordinate would
 give a rational ratio of logs. Fix $\eta$ with
-$$
+```math
  0<\eta<\min_{B\subseteq A,\ |B|\ge 2}
               \frac{1-g(B)}{|B|-1}.
-$$
+```
 Rounding up exponents gives
 $\gcd_{a\in B} Q_a(Y)\ll_A Y^{g(B)}$ and every $Q_a(Y)\ge Y$.
 
@@ -50,7 +50,7 @@ Induct on $m=|B|$. One term cannot vanish.
 Clear the fixed denominators and put $T_i=c_i S_i$, with the
 $c_i$ now nonzero integers, so $Q_i$ divides $T_i$.
 For $m=2$ the equality $T_1=-T_2$ forces its magnitude at
-least $\operatorname{lcm}(Q_1,Q_2)\gg Y^{2-g(B)}$,
+least $`\mathop{\mathrm{lcm}}(Q_1,Q_2)\gg Y^{2-g(B)}`$,
 which contradicts the size upper bound.
 
 For $m\ge3$ work in $m-1$ integer variables
@@ -65,15 +65,15 @@ over their finite union.
 
 The product of the chosen $p$-adic form norms, over all these
 primes, is at most
-$$
+```math
    \frac{\gcd_i Q_i}{\prod_i Q_i}
    \ll Y^{-m+g(B)}.
-$$
+```
 The archimedean product is at most $O(Y^{(m-1)(1+\eta)})$.
 Thus the full product is $O(Y^{-\Delta})$, with
 $\Delta=1-g(B)-(m-1)\eta>0$. Since
-$\|x\|_\infty\ll Y^{1+\eta}$, for sufficiently large $Y$
-this is at most $\|x\|_\infty^{-\delta}$ for a fixed
+$`\|x\|_\infty\ll Y^{1+\eta}`$, for sufficiently large $Y$
+this is at most $`\|x\|_\infty^{-\delta}`$ for a fixed
 $0<\delta<\Delta/(1+\eta)$.
 The rational linear-form case of the
 [p-adic Subspace Theorem, Evertse's notes Thm. 11.1.2](https://pub.math.leidenuniv.nl/~evertsejh/Padicsubspace.pdf#page=2)

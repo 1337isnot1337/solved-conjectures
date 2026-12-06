@@ -13,8 +13,8 @@ We first prove that **no additional exterior slice with $`t=1`$ and a 5-free ker
 Now consider the exterior-only global rows $`32\cdot12^v`$ and $`64\cdot12^v`$ for $`v\ge2`$. Each is mixed and was included in the exterior-only $`32D_1`$ pool. In either the pair or singleton role, the local 2-exponent is at least $`2v-1`$ while the total local 3-exponent is $`v`$. Therefore $`3\mid t`$ would leave kernel 2-exponent greater than $`2(v-1)`$, contradicting the kernel monoid. Thus any exterior-only role would require $`t=1`$ and 5-free $`\ell`$, now excluded. In a crossing role the local 2-exponent is even larger, while $`3\mid t`$ is necessary, so no crossing can use these rows either. They are distinct from the anchors.
 
 Deleting both families subtracts
-\[
+```math
  \sum_{v\ge2}\frac1{12^v}+\sum_{v\ge2}\frac1{2\cdot12^v}
  =1/132+1/264=1/88>0.0091706539\ldots .
-\]
+```
 These are weights in the original exterior-only pool; no exceptional crossing row was counted at those same indices. The excess becomes negative, a contradiction. The only admissible exterior shape of 768 is the indicated singleton: its pair would need local index $`24`$, inadmissible, and the crossing parameters are pure-2 nonunits. The 768-present branch remains to be treated.

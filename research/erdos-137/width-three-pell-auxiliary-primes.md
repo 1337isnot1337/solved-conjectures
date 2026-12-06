@@ -9,7 +9,9 @@ In the remaining two-square profile n=y^E, n+1=6u², n+2=z² (90eb59e), take any
 ## Algorithm and justification
 
 For each prime r in [5,1000], start the Pell recurrence at (1,0) and compute T_r, the first positive index with u_(T_r)=0 modulo r. Then z_(T_r)=±1 modulo r, so z_j²−2 modulo r has period T_r (a smaller period would also be fine). The recurrence is invertible with determinant 1, guaranteeing eventual return; from the order calculation in 7feef81, T_r<=(r+1)/2. In each period, keep only residues i for which z_i²−2 belongs to the exact set
-$$ \{(6p b^2-1)^p \bmod r : b=0,\ldots,r-1\}. $$
+```math
+\{(6p b^2-1)^p \bmod r : b=0,\ldots,r-1\}.
+```
 In particular i=0 always survives. Start with M=1. Given j≡0 mod M, at r with period T let g=gcd(M,T). Among locally allowed residues only multiples of g are possible. Let h be the gcd of T and all such allowed residues (including zero). Necessarily h|j, so update M to lcm(M,h)=M h/g. Iterate until no change. All steps are necessary, never sufficient; the increasing M divides the fixed lcm of the periods, hence terminates.
 
 Replay: 166 auxiliary primes, 84 exponent rows, 985 strict updates; every M even, 82 multiples of four. Lowest M was 71712 (p=167). Minimum τ(M)−1 was **31** at p=479, M=90342=2*3^3*7*239. Minimum τ(oddpart(M)) was **8** at p=167, M=71712=2^5*3^3*83.

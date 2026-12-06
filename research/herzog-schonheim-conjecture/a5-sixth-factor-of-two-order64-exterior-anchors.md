@@ -11,9 +11,9 @@ First suppose no piece through $`x`$ has local index a pure power of 3. The sing
 If such a crossing does occur, its kernel index is either 1 or a positive power of 5. In the first case all singleton $`t`$ must be nontrivial by coprimality, excluding the two top 2-exponent layers of mixed singleton rows, of mass $`3\sum_{v+w\ge1}12^{-v}20^{-w}=93/209`$. In the second case a singleton with $`t=1`$ must have $`5\mid\ell`$, excluding the same layers just for $`w=0`$, of mass $`3/11`$. The overlap comparison still applies, since the associated $`r=3q/2`$ of any even crossing has at least three units of slack below its 2-exponent cap. Both deductions make the coefficient strictly less than 1. This contradiction forces some exterior pure power of 3.
 
 Its relative factors are $`t=3^s,\ell=1`$, so every piece through $`x`$ has $`3\mid t`$. The singleton now has $`r=3r'`$, $`r'\in D_0`$. If no exterior part has local index 3, both reduced pools exclude the unit. The crossing row $`96q`$ for even $`q`$ coincides with $`192(q/2)`$ and again the singleton has the larger weight. The case $`q/2=1`$ cannot happen as $`2\notin D_0`$. Odd crossings add at most $`\big((3/2)(5/4)-1\big)/3=7/24`$. Exterior weight is then at most
-\[
+```math
  (w(D_0)-1)/3+7/24 <1.
-\]
+```
 Hence index **96 must cross or index 192 must be an exterior singleton** (possibly both, using different arms).
 
 Moreover, now every exterior-only index is already counted in $`6D_5`$: $`d=192r'`$ and the monoid inequality for $`r'\in D_0`$ gives $`d\in6D_5`$. The global excess shrinks to $`31/64+w(D_5)/6-1=0.1033941387\ldots`$.
@@ -31,27 +31,27 @@ The remaining excess is $`F-1/24=0.0617274720\ldots`$. If 18 were missing, the r
 Finally, with 18 now present, suppose 24 is missing. Only $`0.0200608054\ldots`$ remains, so 48 occurs. The same two-arm test with 18 makes 12 and 48 disjoint on $`E`$ and blocks every candidate $`12\cdot5^j,\ j\ge1`$, from their union. At least 16 points are needed, but only 12 remain. The debit $`1/48`$ exceeds the remaining slack, proving 24 is required. Without the supposition of missing 24, its eight-point mask plays exactly the same role and proves the $`12\cdot5^j`$ deletion unconditionally.
 
 **Checkpoint:** with 64 present, required indices are 4,6,8,12,16,18,24,32,64. One of 96 crossing and 192 exterior singleton is required. The remaining global budget is
-\[
+```math
  F-1/24-1/48=0.0408941387\ldots .
-\]
+```
 The proof does not settle either exterior shape.
 
 ## Two exterior pure 3-powers; another conditional deletion
 
 In fact **at least two parts through the sole exterior point have local index a pure power of 3**. If exactly one did, the preceding universal-index-3 conclusion makes its local index 3, so the required mass from all others would be $`2/3`$. The preceding upper bound $`(w(D_0)-1)/3+7/24`$ for non-units in the reduced pools can now be debited by $`1/6`$ for each of the two (singleton and odd crossing) reduced pure powers of 3. These were counted in different global rows; an even crossing with $`q=2\cdot3^j,\ j\ge1`$, is not pure locally and can replace the prohibited singleton contribution. Its total is $`1/12`$, which must be added back. Thus the corrected bound is
-\[
+```math
  (w(D_0)-1)/3+7/24-1/6-1/6+1/12
  = (w(D_0)-1)/3+1/24 <2/3.
-\]
+```
 This is necessary whether the unique hypothesized pure slice is 96 crossing or 192 singleton. Equivalently, at least two of the rows $`96\cdot3^j`$ and $`192\cdot3^j`$, $`j\ge0`$, are used at the exterior with pure local index (respectively in the crossing and singleton roles).
 
 If 48 occurs, the full-$`E`$ index-18 part implies the index-12, 24 and 48 projected masks are pairwise disjoint: at points meeting them it uses one normalized arm, so two universal $`t=3`$ slices would collide in the other. The three masks have $`16+8+4=28`$ points. Therefore all $`24\cdot5^j,\ j\ge1`$, are absent: every such piece is wholly in $`E`$, has at least eight projected points, and its local factors cannot fit in either arm on any of the 28 points. The remaining excess if 48 occurs is at most $`0.0304774720\ldots`$. If 48 is absent, its debit instead leaves at most $`0.0200608054\ldots`$.
 
 **Sharper exterior alternative.** If exactly one of 96 crossing and 192 exterior singleton occurs, one of **288 crossing or 576 exterior singleton** must give local index 9. Otherwise start with the non-unit tail bound $`(w(D_0)-1)/3+7/24`$. Omission of both local-index-9 contributions deducts $`2/9`$, but the singleton row 576 may be used instead by a crossing of relative index 18 ($`q=6`$), adding back $`1/18`$. The resulting bound is
-\[
+```math
  (w(D_0)-1)/3+7/24-2/9+1/18
  = (w(D_0)-1)/3+1/8<0.661<2/3,
-\]
+```
 less than the mass left by the unique local-index-3 anchor. This argument also works in the nonnormal subbranch without using its tighter crossing constraint.
 
 **Exact closure of a conditional subcase.** Using the [exterior-tail checker](check_order64_exterior_tail.js), when 96 crosses as the universal relative-index-3 anchor, the assumption that 48 is absent is impossible (634 nodes, cutoff 650, full infinite tails). For the local upper bound, charge every even crossing row $`96q`$ beyond the cutoff to the heavier singleton $`192(q/2)`$ in the same row. Thus the tail is that of the normalized $`D_0`$ singleton pool plus the normalized odd part of $`D_0`$ for crossings; these tails are geometric sums and are not set to zero. This closure does not exclude 48-present cases or permit dropping the second exterior-anchor alternative.

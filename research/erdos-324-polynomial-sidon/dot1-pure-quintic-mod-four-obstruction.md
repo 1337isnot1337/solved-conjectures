@@ -1,21 +1,21 @@
 # First mod-4 obstruction beyond the stabilized parity sieve
 
-Partial checkpoint for Erdős #324, issue #1202. At width ratio \(81/41\), the good-prime parity tests previously stabilized at four patterns for quotient curves 1 and 2. I lifted these patterns from the groups modulo twice the group to the groups modulo four times the group, and the prime 37 eliminates **two of the four entire parity patterns**. The other two remain; no curve or conjecture is resolved by this computation.
+Partial checkpoint for Erdős #324, issue #1202. At width ratio $`81/41`$, the good-prime parity tests previously stabilized at four patterns for quotient curves 1 and 2. I lifted these patterns from the groups modulo twice the group to the groups modulo four times the group, and the prime 37 eliminates **two of the four entire parity patterns**. The other two remain; no curve or conjecture is resolved by this computation.
 
-Use the [certified quotient bases and tangent comparison](dot1-pure-quintic-tangent-square-classes.md), with the exact generating points copied below. Each quotient has rank 4, with four infinite-order points and the point \((0,0)\) of order two generating modulo doubling. If \(G\) is an abelian group, any subset that generates \(G/2G\) also generates \(G/4G\): subtract an initial choice, write the remainder as \(2u\), and represent \(u\) modulo \(2G\). Thus for each old mask it suffices to add twice each subset of the four infinite-order points on each quotient. The torsion generator contributes nothing when doubled. No assertion about odd saturation or a full integral Mordell–Weil basis is needed.
+Use the [certified quotient bases and tangent comparison](dot1-pure-quintic-tangent-square-classes.md), with the exact generating points copied below. Each quotient has rank 4, with four infinite-order points and the point $`(0,0)`$ of order two generating modulo doubling. If $`G`$ is an abelian group, any subset that generates $`G/2G`$ also generates $`G/4G`$: subtract an initial choice, write the remainder as $`2u`$, and represent $`u`$ modulo $`2G`$. Thus for each old mask it suffices to add twice each subset of the four infinite-order points on each quotient. The torsion generator contributes nothing when doubled. No assertion about odd saturation or a full integral Mordell–Weil basis is needed.
 
-For each good prime the checker enumerates the points of each quotient, identifies the exact cosets of \(4E_i(\mathbb F_p)\), and evaluates both quotient maps on each point of the **same** reduced plane quartic. If a pair of cosets does not occur, the rational lifts in that pair cannot come from a point of the quartic. The code checks nonsingularity and includes points at infinity; a rational input in an integral good model whose x-coordinate denominator is divisible by \(p\) reduces to the identity.
+For each good prime the checker enumerates the points of each quotient, identifies the exact cosets of $`4E_i(\mathbb F_p)`$, and evaluates both quotient maps on each point of the **same** reduced plane quartic. If a pair of cosets does not occur, the rational lifts in that pair cannot come from a point of the quartic. The code checks nonsingularity and includes points at infinity; a rational input in an integral good model whose x-coordinate denominator is divisible by $`p`$ reduces to the identity.
 
-* Initially: four parity masks \(273,370,413,510\), each with 256 lifts (1,024 total).
-* At 37: all lifts of \(370,413\) are excluded; masks \(273,510\) keep 512 lifts in total.
+* Initially: four parity masks $`273,370,413,510`$, each with 256 lifts (1,024 total).
+* At 37: all lifts of $`370,413`$ are excluded; masks $`273,510`$ keep 512 lifts in total.
 * Through 3,001: none of the other 423 good primes checked remove another lift.
-* At 5: the [earlier nodal calculation](dot1-pure-quintic-exact-local-five.md) also has a mod-4 version, since the smooth torus has order four and the formal subgroup is uniquely 4-divisible. If \(Z\equiv0\bmod5\), both torus coordinates are 1; otherwise both are nonsquares. This removes no additional standing lifts.
+* At 5: the [earlier nodal calculation](dot1-pure-quintic-exact-local-five.md) also has a mod-4 version, since the smooth torus has order four and the formal subgroup is uniquely 4-divisible. If $`Z\equiv0\bmod5`$, both torus coordinates are 1; otherwise both are nonsquares. This removes no additional standing lifts.
 
-Third quotient status: at \(81/41\), PARI 2-descent and the dual 2-isogenous curve certify rank three. Searches on both models through effort nine yielded only two independent points combined, so the third quotient is not used for exclusion here.
+Third quotient status: at $`81/41`$, PARI 2-descent and the dual 2-isogenous curve certify rank three. Searches on both models through effort nine yielded only two independent points combined, so the third quotient is not used for exclusion here.
 
 ## Reproduction
 
-Save the following fixture as `basis8141.txt`. Coordinates are in the integral models scaled by \(s=5\cdot41^5\); each row gives the numerator and denominator of \(x\), the numerator and denominator of \(y\), and the torsion order (zero denotes infinite order). The source of the initial masks is the preceding tangent comparison. Then run the Python checker below from the same directory.
+Save the following fixture as `basis8141.txt`. Coordinates are in the integral models scaled by $`s=5\cdot41^5`$; each row gives the numerator and denominator of $`x`$, the numerator and denominator of $`y`$, and the torsion order (zero denotes infinite order). The source of the initial masks is the preceding tangent comparison. Then run the Python checker below from the same directory.
 
 ```text
 [273, 370, 413, 510]

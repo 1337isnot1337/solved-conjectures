@@ -7,7 +7,7 @@
 Use the first-stage algebraic curves and their subdivision from the linked note, now with $(h,p)$ in the smaller-window region
 
 ```math
-0.166<h\le0.192,\qquad 0.185<p<0.242,\qquad
+0.166\lt h\le0.192,\qquad 0.185\lt p<0.242,\qquad
 p\le (113/90)h+10^{-6}.
 ```
 

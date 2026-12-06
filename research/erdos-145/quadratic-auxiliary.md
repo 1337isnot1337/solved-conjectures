@@ -7,7 +7,7 @@
 Use the notation $H=X^h$, $P=X^p$, $X/2\le n\le X$. Fix an auxiliary moment exponent $15/4\le\beta<19/5$, put $a=(2\beta-4)/3$ and $b=2\beta-3$, and take $\kappa=10^{-6}$. The transition left by Chan (13), (14), (24) is contained in
 
 ```math
-1-bh-\kappa<p<ah+\kappa,\qquad (15h-1)/8-\kappa<p.
+1-bh-\kappa\lt p\lt ah+\kappa,\qquad (15h-1)/8-\kappa\lt p.
 ```
 
 In this region $(1-2\kappa)/(a+b)<h<(1+16\kappa)/(15-8a)$. The maximum of the two lower affine bounds on $p$ is at least $(15-b)/(8b+15)-\kappa$, by their intersection. Since $a\le6/5$ and $b\le23/5$, these bounds put the parameters in $0.172<h<0.186$ and $0.2005<p<0.223$.
