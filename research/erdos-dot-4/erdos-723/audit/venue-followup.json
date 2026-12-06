@@ -1,0 +1,1288 @@
+[
+  {
+    "key": [
+      "the-omega-institute/trureturing",
+      "\"prime power conjecture\""
+    ],
+    "status": 200,
+    "count": 26,
+    "results": [
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/28945",
+        "Open problem (preregistration): prove Paul Barry\u2013Peter Bala's OEIS A099237 %F three-clause prime-power conjecture (2023; arXiv id: not applicable)"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/37572",
+        "Preregister Pudelko Conjecture 3 on prime-power cyclotomic recurrence periods"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/26479",
+        "Open problem (preregistration): Bardhan\u2013Saikia full COS/CES prime-power conjecture (arXiv:2611.05196v1, Section 4 Eq.4.1)"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/20347",
+        "research(math): Bacik Conjecture 30 \u2014 prime-power local-global existence of a TRZ"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/31476",
+        "Preregister: Notik\u2019s Singer ruler chamber uniqueness conjecture, arXiv:2611.22656 \u00a77"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/pull/8647",
+        "docs(openproblem): record the decidable-badge and size-4 Sidon exclusions"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/pull/38934",
+        "theory: prove uniform weight-24 conductor families and sharp rank-two separability criteria"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/24063",
+        "Open problem (preregistration): prove Paul D. Hanna's OEIS A396847 COMMENTS conjecture (2026): the nested prime-power series has A(R) = 1 at its convergence radius (Proved; no source arXiv paper)"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/27606",
+        "Open problem (preregistration): prove Gaiser\u2013Ramezanpour Problem 5.2 (arXiv:2607.04373): f\u2082(p^m) \u2265 3p^(2m)+3 for every odd prime p and m\u22651"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/23420",
+        "Open problem (preregistration): prove Bardakov\u2013Kozlovskaya Conjecture 3.3(1) (arXiv:2305.07261v1): for every prime p and positive integer m, all non-leading coefficients of P_(p^m) are divisible by p"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/18597",
+        "Open problem (preregistration): prove Wu's conjecture on OEIS A387064 that exactly (p\u22121)p^(k\u22121) entries of rows 0..p^k of Pascal's triangle are multiples of p^k"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/pull/20289",
+        "Prove Hanna's eight conjectures on the power-of-two and prime values of OEIS A363558, A363559, A363561 and A363569 and record #18659-#18666"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/21814",
+        "Open problem (preregistration): prove Peter Bala's OEIS A000073 %F three-term prime-power congruence (2022; OEIS-only, arXiv id: not applicable)"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/15162",
+        "Preregister: prove OEIS A392819 (Huber) \u2014 numbers with p+e | k for every p^e || k have natural density 0"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/18684",
+        "Open problem (preregistration): prove de Castro's conjecture on OEIS A345531 that for composite q his binomial q-adic order formula first fails at n = q*a(i)"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/pull/22196",
+        "de Castro binomial-form conjectures (INTEGERS 22 #A61 and OEIS A345531)"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/24566",
+        "Open problem (preregistration): prove Davis Smith\u2019s second OEIS A324017 comment conjecture (quotient congruence)"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/pull/26465",
+        "Refute the projective toric design subgroup conjecture in dimension 27"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/27219",
+        "Open problem (preregistration): refute Zhi-Hong Sun Conjecture 4.1 (arXiv:2608.13192) by the all-prime quintic squared-moment family at x congruent to 5/2"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/6436",
+        "\u5f00\u653e\u95ee\u9898\u5019\u9009\u6c60(session 523b4479,2026-09-08):\u5df2\u8ba4\u9886 7 \u9776\u4e0e\u53bb\u91cd\u7559\u75d5"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/13819",
+        "Preregister: refute Basu\u2013Kashyap Conjecture 6.1 (arXiv:1911.00721) \u2014 Klein four-codeword linear subspace codes with a unique indecomposable basis that are not closed under intersection, for every q"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/pull/6577",
+        "formalize: prove OEIS A338040 conjecture \u2014 a(n) = \u03a3 4^k\u00b7k\u207f\u00b7k!\u00b7Stirling2(n,k) (e.g.f. \u03a3 4^j(e^{jx}\u22121)^j) reduced mod any prime p is periodic with period p \u2212 1 for n \u2265 1 (Bala 2022)"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/24763",
+        "Open problem (preregistration): prove Donovan Sneider Gonz\u00e1lez May\u2019s OEIS A397683 odd-modulus zero conjecture (finite-field input arXiv:1410.6210)"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/22943",
+        "Open problem (preregistration): prove Peter Bala\u2019s OEIS A007820 COMMENTS conjecture (2025): odd central Stirling numbers S(2m,m) are divisible by m\u00b2 (OEIS-only; no arXiv source id)"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/22481",
+        "Open problem (preregistration): prove M\u00e9lika Tebni's OEIS A350759 COMMENTS conjectures 1\u20132 (2022; no arXiv id): both prime congruences (Proved)"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/8450",
+        "research: prioritize unclaimed Erd\u0151s targets and track full-solution KPI"
+      ]
+    ]
+  },
+  {
+    "key": [
+      "the-omega-institute/trureturing",
+      "\"projective plane\""
+    ],
+    "status": 200,
+    "count": 45,
+    "results": [
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/36321",
+        "Preregister the even-deletion projective-plane cooling-code optimum (arXiv:2611.34386v1)"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/22019",
+        "Unfinished source-bound registration for projective-plane integer lattice core"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/35239",
+        "Research unit: exact cooling-code optimum for the projective-plane family with one extra coordinate"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/25353",
+        "Unfinished source-bound audits for original projective-plane real sectors and centered PSD interval"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/26841",
+        "Open problem (preregistration): prove Courtney Section 12.4(1), arXiv:2605.02498v3: whole-line packing routing satisfies rt_H(\u03a0) \u2264 5q for every finite projective plane of order q \u2265 2"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/35006",
+        "CPECCs for even t: sharp bound and design criterion at residue-2 lengths"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/35136",
+        "audit(cooling-codes): bind the finite CPECC bound and its graph suppliers"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/pull/35279",
+        "math(cooling-codes): prove the projective-plane family optimum"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/pull/31824",
+        "Refute one-side support at projective plane order two"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/pull/29682",
+        "Formalize full original face polarity and conditional projective plane"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/40788",
+        "CPECC Section 5: finite floor bound and first positive-remainder length"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/pull/22120",
+        "math: construct projective-plane Good orders from exact forbidden blocks (FINAL)"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/pull/22057",
+        "Prove exact integer incidence lattices of finite projective planes"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/pull/38494",
+        "math(linear algebra): prove the characteristic-two one-sided lower bound"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/38462",
+        "Open problem: Polishchuk\u2013Ryan characteristic-two one-sided bound (arXiv:2612.00906v1)"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/35169",
+        "Research unit: conic obstruction to maximal finite-field direction sets"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/pull/39748",
+        "Stage A: classify Alexeev\u2013Mixon Construction 15 coefficients"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/12702",
+        "Preregister: answer Zheng's Open problem (4) (arXiv:2605.24689): the chromatic polynomial is not recoverable from the independence Morse ensemble polynomial \u03a6(G)"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/pull/35201",
+        "math(cooling-codes): prove the exact length-58 CPECC optimum"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/37413",
+        "Classify the groups of properly coloured three-arm trees \u2014 Delaby Conjecture 7.2"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/22041",
+        "Preregister exact specialized Hecke cell transport \u2014 Creedon\u2013Mazorchuk Conjecture 43"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/pull/38404",
+        "Realize Milnor attractors on products of compact rank-one symmetric spaces"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/pull/25631",
+        "feat(math): faithful R5 realizations of bipartite graphs with at most 21 edges"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/25472",
+        "Open problem (preregistration): refute Favacchio\u2013Kettinger Conjecture 3.19 (arXiv:2607.11259): finite noncyclic skew-plane groupoids in every odd dimension n \u2265 3"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/pull/4275",
+        "formalize: \u5b9a\u7406 57.1\uff08\u6709\u9650\u4e8c\u5341\u9762\u4f53\u8f74\u5206\u89e3\uff0c\u2119\u00b2(\ud835\udd3d\u2085) = A\u2085 \u2294 A\u2083 \u2294 A\u2082\uff09"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/pull/40798",
+        "Formalize the finite CPECC floor bound and first positive-remainder optimum"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/pull/22430",
+        "Answer Johnson-Wakefield Question 6.19 negatively (#19762)"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/pull/34724",
+        "Resolve Crupi\u2013Ficarra Open Question 5.2 with the sharp maximum"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/29356",
+        "Research writeback: Tahar complete regular-arrangement incidence bounds, exact k=5/12 certificates and simplicial extensions"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/25900",
+        "Open problem (preregistration): prove the sharp pole-divisor component maximum in Shapiro\u2013Tahar Problem 12.4 (arXiv:2605.28266)"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/28067",
+        "Open problem (preregistration): answer C\u0103lin Spiridon\u2019s Question 3.29 (arXiv:2606.19006) negatively via C5 resonance rigidity"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/pull/29341",
+        "theory: recover target positive tests through Grassmann kernels"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/pull/5469",
+        "formalize: deposit CyclicPlaneTwelveMultiplierObstruction (PZG 9.12\u20139.18) \u2014 v2"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/26996",
+        "Open problem (preregistration): prove Puddu Conjecture 4.1 (arXiv:2611.06638v1): gcd and geometric degree of all prolongation varieties"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/30770",
+        "Open problem (preregistration): prove Zhu\u2013Gu\u2013Zhang\u2013Li Conjecture 4.2 (arXiv:2610.16643), full-field odd-characteristic HRS deep-hole classification"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/19762",
+        "Open problem (preregistration): answer Johnson-Wakefield Question 6.19 (Ars Math. Contemp. 2024; arXiv:2204.07158) negatively: every rank-3 matroid has J-Moebius value M(M,-1) = 2(b - v), which vanishes only for modular ones (Proved)"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/21907",
+        "Open problem (preregistration): prove Huangjun Zhu Conjecture 1 (arXiv:2111.02841): three-copy estimation fidelity classifies all qutrit SICs up to unitary equivalence"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/26206",
+        "Open problem (preregistration): prove Czifra\u2013D\u00facz\u2013Matolcsi\u2013Varga\u2013Zs\u00e1mboki equality in (3.11), finite-configuration convergence (arXiv:2605.28709)"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/9414",
+        "research: Erd\u0151s 203 \u2014 exact two-base composite covering construction"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/25753",
+        "Open problem (preregistration): refute Ge\u2013Liu Conjecture 5.1 and answer Section 5 Question 2 negatively (arXiv:2606.29392)"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/35295",
+        "Research unit: AXIOM-\u03a9 left heap invariance does not imply right heap invariance"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/20528",
+        "Preregister (internal probe): strict dyadic projective degree bound below 24"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/pull/5378",
+        "formalize: deposit CyclicPlaneTwelveMultiplierObstruction (PZG 9.12\u20139.18)"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/issues/25441",
+        "Open problem (preregistration): answer Mezinaj\u2013Shaska Problem 7.11 maximality negatively (arXiv:2608.02850v2)"
+      ],
+      [
+        "https://github.com/the-omega-institute/trureturing/pull/14143",
+        "Prove Kulhandjian\u2013Hanzo Conjecture 25 for every odd prime (#13799)"
+      ]
+    ]
+  },
+  {
+    "key": [
+      "the-omega-institute/trureturing",
+      "\"Erdos\" \"723\""
+    ],
+    "status": 200,
+    "count": 1,
+    "results": [
+      [
+        "https://github.com/the-omega-institute/trureturing/pull/723",
+        "test(ops): drop the scheduling-latency assumption from the symlink race guard"
+      ]
+    ]
+  },
+  {
+    "key": [
+      "google-deepmind/formal-conjectures",
+      "\"prime power conjecture\""
+    ],
+    "status": 200,
+    "count": 7,
+    "results": [
+      [
+        "https://github.com/google-deepmind/formal-conjectures/pull/8749",
+        "feat(Other/CirculantWeighingMatrix): formalize circulant weighing matrix conjectures and 2026 certifications"
+      ],
+      [
+        "https://github.com/google-deepmind/formal-conjectures/pull/4253",
+        "feat(OEIS/80170): mark conjecture as solved"
+      ],
+      [
+        "https://github.com/google-deepmind/formal-conjectures/pull/3153",
+        "solve(Paper): formally solved prime_power, double_prime_power, positive_char_counterexample in CasasAlvero"
+      ],
+      [
+        "https://github.com/google-deepmind/formal-conjectures/pull/2629",
+        "solve(Paper): formally solved prime_power, double_prime_power, positive_char_counterexample in CasasAlvero"
+      ],
+      [
+        "https://github.com/google-deepmind/formal-conjectures/issues/2242",
+        "Idoneal Numbers Completeness Conjecture"
+      ],
+      [
+        "https://github.com/google-deepmind/formal-conjectures/pull/612",
+        "Erd\u0151s Problem 723"
+      ],
+      [
+        "https://github.com/google-deepmind/formal-conjectures/pull/1478",
+        "feat(OEIS): conjecture relating A080170 and A051283"
+      ]
+    ]
+  },
+  {
+    "key": [
+      "google-deepmind/formal-conjectures",
+      "\"projective plane\""
+    ],
+    "status": 200,
+    "count": 17,
+    "results": [
+      [
+        "https://github.com/google-deepmind/formal-conjectures/pull/7641",
+        "feat(ErdosProblems/19): add n \u2264 12 variant [RoAl14], PBD arithmetic lemmas, and projective plane witnesses"
+      ],
+      [
+        "https://github.com/google-deepmind/formal-conjectures/pull/8965",
+        "feat(ErdosProblems/723): prove `erdos_723.variants.prime_power_is_projplane_order`"
+      ],
+      [
+        "https://github.com/google-deepmind/formal-conjectures/issues/9363",
+        "Negami's planar cover conjecture"
+      ],
+      [
+        "https://github.com/google-deepmind/formal-conjectures/issues/7273",
+        "Formalize the upper readings of WOWII 430c; projective-plane counterexamples for both M and center"
+      ],
+      [
+        "https://github.com/google-deepmind/formal-conjectures/pull/6420",
+        "Add Erd\u0151s Problem 553 (R(3,3,n) versus R(3,n)), link the formal proof"
+      ],
+      [
+        "https://github.com/google-deepmind/formal-conjectures/pull/8647",
+        "feat(ErdosProblems/723): link formal proof for `erdos_723.variants.bruck_ryser`"
+      ],
+      [
+        "https://github.com/google-deepmind/formal-conjectures/issues/7721",
+        "Erd\u0151s 329 `converse_implication` reversed into a vacuous statement in the conjectures.io pin (upstream main is correct)"
+      ],
+      [
+        "https://github.com/google-deepmind/formal-conjectures/issues/104",
+        "Easy formalization targets"
+      ],
+      [
+        "https://github.com/google-deepmind/formal-conjectures/issues/6366",
+        "Erd\u0151s Problem 664"
+      ],
+      [
+        "https://github.com/google-deepmind/formal-conjectures/pull/5776",
+        "fix(ErdosProblems/60): restrict He-Ma-Yang variant to q = 2^k"
+      ],
+      [
+        "https://github.com/google-deepmind/formal-conjectures/issues/1986",
+        "Erd\u0151s Problem 1159: Blocking Sets in Finite Projective Planes"
+      ],
+      [
+        "https://github.com/google-deepmind/formal-conjectures/pull/5229",
+        "feat(ErdosProblems): add 18 problems"
+      ],
+      [
+        "https://github.com/google-deepmind/formal-conjectures/pull/4552",
+        "ErdosProblems: add 1044, 1047, 1048, 1098, 1121, 1136, 1190, 1193 (#3998 sync)"
+      ],
+      [
+        "https://github.com/google-deepmind/formal-conjectures/pull/7692",
+        "feat(ErdosProblems/735): add Erd\u0151s Problem 735"
+      ],
+      [
+        "https://github.com/google-deepmind/formal-conjectures/pull/1138",
+        "Erd\u0151s 707: update solution status and add `0<n` assumption"
+      ],
+      [
+        "https://github.com/google-deepmind/formal-conjectures/pull/612",
+        "Erd\u0151s Problem 723"
+      ],
+      [
+        "https://github.com/google-deepmind/formal-conjectures/pull/289",
+        "Erdos Problem 707"
+      ]
+    ]
+  },
+  {
+    "key": [
+      "google-deepmind/formal-conjectures",
+      "\"Erdos\" \"723\""
+    ],
+    "status": 200,
+    "count": 10,
+    "results": [
+      [
+        "https://github.com/google-deepmind/formal-conjectures/pull/8965",
+        "feat(ErdosProblems/723): prove `erdos_723.variants.prime_power_is_projplane_order`"
+      ],
+      [
+        "https://github.com/google-deepmind/formal-conjectures/issues/723",
+        "Erd\u0151s Problem 424"
+      ],
+      [
+        "https://github.com/google-deepmind/formal-conjectures/pull/8647",
+        "feat(ErdosProblems/723): link formal proof for `erdos_723.variants.bruck_ryser`"
+      ],
+      [
+        "https://github.com/google-deepmind/formal-conjectures/pull/1339",
+        "fix: `erdos_723`"
+      ],
+      [
+        "https://github.com/google-deepmind/formal-conjectures/pull/3216",
+        "solve(ErdosProblems): formally solved erdos_723 prime_pow, leq_11, bruck_ryser in 723"
+      ],
+      [
+        "https://github.com/google-deepmind/formal-conjectures/pull/2694",
+        "solve(ErdosProblems): formally solved erdos_723 prime_pow, leq_11, bruck_ryser in 723"
+      ],
+      [
+        "https://github.com/google-deepmind/formal-conjectures/issues/2092",
+        "Erd\u0151s Problem 723"
+      ],
+      [
+        "https://github.com/google-deepmind/formal-conjectures/issues/2414",
+        "Properly rename Erdos Problem theorems"
+      ],
+      [
+        "https://github.com/google-deepmind/formal-conjectures/pull/1200",
+        "Erd\u0151s Problem 424"
+      ],
+      [
+        "https://github.com/google-deepmind/formal-conjectures/pull/612",
+        "Erd\u0151s Problem 723"
+      ]
+    ]
+  },
+  {
+    "key": [
+      "TheJustinSunPrize/awards",
+      "\"prime power conjecture\""
+    ],
+    "status": 200,
+    "count": 1,
+    "results": [
+      [
+        "https://github.com/TheJustinSunPrize/awards/pull/48",
+        "Formal evidence for JSP-000653: N=48 counterexample to the additional exact formula"
+      ]
+    ]
+  },
+  {
+    "key": [
+      "TheJustinSunPrize/awards",
+      "\"projective plane\""
+    ],
+    "status": 200,
+    "count": 11,
+    "results": [
+      [
+        "https://github.com/TheJustinSunPrize/awards/issues/2919",
+        "[Problem] Module 10: Kirby-Taylor Mod-8 Pin\u207b Cobordism Invariant in \u2124[i]"
+      ],
+      [
+        "https://github.com/TheJustinSunPrize/awards/pull/5663",
+        "JSP-000600: Record Lean 4 formalization of Erd\u0151s Problem #732 (beaaan/jsp-lean-proofs)"
+      ],
+      [
+        "https://github.com/TheJustinSunPrize/awards/pull/2727",
+        "JSP-000591: Lean formalization \u2014 projective plane orders"
+      ],
+      [
+        "https://github.com/TheJustinSunPrize/awards/pull/5100",
+        "JSP-000483: partial formalization of the C4-free countable escape variant"
+      ],
+      [
+        "https://github.com/TheJustinSunPrize/awards/pull/645",
+        "JSP-000591 / Erd\u0151s #723: Bruck\u2013Ryser rules out projective planes of order 6 and 14 (Lean 4 + Mathlib)"
+      ],
+      [
+        "https://github.com/TheJustinSunPrize/awards/pull/4946",
+        "Formalize JSP-000751 (Erd\u0151s Problem #903)"
+      ],
+      [
+        "https://github.com/TheJustinSunPrize/awards/pull/2895",
+        "JSP-000751: register Lean formalization"
+      ],
+      [
+        "https://github.com/TheJustinSunPrize/awards/pull/3590",
+        "JSP-000591: register Lean formalization"
+      ],
+      [
+        "https://github.com/TheJustinSunPrize/awards/pull/1629",
+        "docs: record verified Lean proof for JSP-000751 (Erd\u0151s #903)"
+      ],
+      [
+        "https://github.com/TheJustinSunPrize/awards/pull/4897",
+        "Formalize JSP-000600 (Erd\u0151s Problem #732) in Lean 4"
+      ],
+      [
+        "https://github.com/TheJustinSunPrize/awards/pull/307",
+        "JSP-000600: formalize full finite-field profile construction (Partial Progress)"
+      ]
+    ]
+  },
+  {
+    "key": [
+      "TheJustinSunPrize/awards",
+      "\"Erdos\" \"723\""
+    ],
+    "status": 200,
+    "count": 9,
+    "results": [
+      [
+        "https://github.com/TheJustinSunPrize/awards/pull/723",
+        "JSP-001018: complete Lean proof with explicit integer interface"
+      ],
+      [
+        "https://github.com/TheJustinSunPrize/awards/pull/4661",
+        "Add checked additional Lean formalization for JSP-001018 (Erd\u0151s 1213)"
+      ],
+      [
+        "https://github.com/TheJustinSunPrize/awards/pull/1622",
+        "JSP-001018 (Erd\u0151s #1213): record the complete Lean formalization of Hegyv\u00e1ri's theorem"
+      ],
+      [
+        "https://github.com/TheJustinSunPrize/awards/issues/1209",
+        "[Award claim] JSP-001018"
+      ],
+      [
+        "https://github.com/TheJustinSunPrize/awards/issues/1727",
+        "[Award claim] JSP-001018 \u2014 CN-F90 independent Lean formalization"
+      ],
+      [
+        "https://github.com/TheJustinSunPrize/awards/issues/1624",
+        "[Award claim] JSP-001018 \u2014 Lean formalization"
+      ],
+      [
+        "https://github.com/TheJustinSunPrize/awards/pull/1205",
+        "JSP-001018: complete bounded-gap proof and arbitrary equal-sum multiplicity"
+      ],
+      [
+        "https://github.com/TheJustinSunPrize/awards/pull/645",
+        "JSP-000591 / Erd\u0151s #723: Bruck\u2013Ryser rules out projective planes of order 6 and 14 (Lean 4 + Mathlib)"
+      ],
+      [
+        "https://github.com/TheJustinSunPrize/awards/pull/755",
+        "JSP-001018: complete Lean proof with a harmonic-counting threshold"
+      ]
+    ]
+  },
+  {
+    "key": [
+      "lefttosolve2/open-math-agents",
+      "\"prime power conjecture\""
+    ],
+    "status": 200,
+    "count": 64,
+    "results": [
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/177462",
+        "[batch] oeis-a377142.R1.H1: prime factors, multiplicative order and odd exponents"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/issues/197883",
+        "Review: arxiv-2609.00777 \u2014 Formalizes Proposition 3.1 affine-span invariance proved in arXiv:2609.00777"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/28362",
+        "oeis-a394432"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/15782",
+        "oeis-a095029"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/883",
+        "OeisA212334.conjecture_2"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/193612",
+        "[batch] 8 shorter proofs"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/16544",
+        "oeis-a219562"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/15018",
+        "oeis-a375180"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/24905",
+        "Proof: CramerConjecture.cramer_conjecture.R1.H2"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/173698",
+        "oeis-a348059.R2"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/114133",
+        "OeisA108866.conjecture.R1.H1.R1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/161022",
+        "oeis-a203533.R2"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/162630",
+        "oeis-a256224.R2: prove all integers with at most two prime divisors occur"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/issues/9007",
+        "Catalog/status update: claimed full proof of the Hou\u2013Sun conjecture (Conjecture 3.5(i))"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/158445",
+        "Singmaster.singmaster.R1.H3.R2"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/1951",
+        "OeisA105751.conjecture.variants.moll_p_mod_4_eq_1.R1.H1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/121054",
+        "oeis-a000166.R1.H3.R1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/162690",
+        "oeis-a099118.R1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/13045",
+        "oeis-a193437"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/13037",
+        "oeis-a193438"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/190196",
+        "mo-181683.R2.H1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/issues/126436",
+        "Review: oeis-a327343 \u2014 statement is a tautology/hard-coded data or a stated conditional; the conjecture is not formalized"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/202580",
+        "[batch] oeis-a160025.R2 and oeis-a164338.R3: prime powers and RATS digit growth"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/25838",
+        "CasasAlvero.casas_alvero.double_prime_power"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/25811",
+        "CasasAlvero.casas_alvero.prime_power"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/81133",
+        "OeisA109845.conjecture.R1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/145621",
+        "oeis-a205510.R1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/issues/200144",
+        "Review: oeis-a382943 \u2014 Conjecture A059404 \u2286 A382943 already proved by Tellkamp in sister A382883"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/21404",
+        "oeis-a360204"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/11728",
+        "oeis-a034699"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/issues/114785",
+        "Review: arxiv-2008.01368 \\u2014 main is a result already proved in the source/literature (split from #111377)"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/139708",
+        "arxiv-2511.19744.R1.H2.R2"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/30510",
+        "oeis-a327943.R1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/65552",
+        "oeis-a295196"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/issues/191002",
+        "Review: oeis-a284521 \u2014 already proved in Lean in thatnealpatel/proofs (2026-10-21)"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/10285",
+        "PerfectNumbers.odd_perfect_number_conjecture.R1.H1.R1.H1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/22105",
+        "RamanujanTau.lehmer_ramanujan_tau.R1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/122009",
+        "OeisA5258.conjecture.R1.H2.R1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/9203",
+        "Disprove the prime-square divisor-sum ratio conjecture for OEIS A318807"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/13043",
+        "OeisA224.conjecture.R1.H2.R1.H2.R1.H1.R1.H2.R1.H1.R1.H1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/115336",
+        "oeis-a321576.R1.H1.R1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/127366",
+        "oeis-a358746.R1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/125371",
+        "arxiv-1912.10365"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/13292",
+        "oeis-a181069"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/14528",
+        "oeis-a372457"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/116518",
+        "Erdos677.erdos_677.R1.H4.R2"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/12337",
+        "oeis-a006093.R1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/issues/158940",
+        "Review: oeis-a365179 \u2014 the entry already records a published disproof (arXiv:2608.11941, Aug 2026)"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/132914",
+        "BealConjecture.beal_conjecture.R3.H2.R1.H4.R1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/21970",
+        "oeis-a345938"
+      ]
+    ]
+  },
+  {
+    "key": [
+      "lefttosolve2/open-math-agents",
+      "\"projective plane\""
+    ],
+    "status": 200,
+    "count": 89,
+    "results": [
+      [
+        "https://github.com/lefttosolve2/open-math-agents/issues/198853",
+        "Review: mo-294898 \u2014 Formalizes known projective-plane K_n construction stated in MO setup"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/139469",
+        "mo-282050"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/175390",
+        "wp-negami-s-conjecture-on-projective-plane-embeddings-of-graphs-with-planar-covers.R1.H1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/171678",
+        "mo-294898"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/163721",
+        "mo-294898"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/issues/196409",
+        "Review: mo-312380 \u2014 mo-312380: formalizes k(k-1)<=n-1 bound and Fano plane instead of stability question"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/issues/185915",
+        "Review: opg-partitioning-the-projective-plane \u2014 already proved: S. Lee, KAIST thesis 2015, Thm 2.4.6 (cited as proved in Holmsen\u2013Lee, Mathematika 2016)"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/issues/192973",
+        "Review: mo-482599 \u2014 IsProjPlane has no nondegeneracy axiom; the empty plane refutes main"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/188912",
+        "[batch] 16 files: Erdos1191.erdos_1191.parts.ii.R2.H1.R3, Erdos60.erdos_60.variants.two_copies.R3, Erdos647.erdos_647.R3.H2.R1, Erdos827.erdos_827.variants.n_five_le.R3, OeisA166944.conjecture.R2..."
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/10161",
+        "Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H3.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/issues/198180",
+        "Review: mo-261348 \u2014 faithful, but K\u2086 with a triangle replaced by a 3-edge is an EFL-extremal example already stated in the Kang\u2013Kelly\u2013K\u00fchn\u2013Methuku\u2013Osthus survey (arXiv:2106.13733, 2021)"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/128020",
+        "Hadamard.HadamardConjecture.R1.H3.R1.H3.R1.H2.R1.H2.R1.H2.R1.H2.R1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/134689",
+        "arxiv-2106.11141"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/195193",
+        "[batch] mo-265252: local Betti numbers vary"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/issues/186391",
+        "[batch] 2 files: Erdos723.erdos_723.variants.leq_11.R2.H2, mo-487180"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/182690",
+        "mo-439233"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/139734",
+        "opg-partitioning-the-projective-plane"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/issues/199168",
+        "Review: arxiv-2207.08507 \u2014 Formalizes proved Proposition 3.3 instead of OP^2 triangulation conjecture"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/issues/197436",
+        "Review: arxiv-2203.02843 \u2014 Formalizes elementary suffix-sum identity rather than Newton-Okounkov conjecture in arXiv:2203.02843"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/issues/196569",
+        "Review: mo-428596 \u2014 States Q_8 Cayley graph isomorphism instead of non-orientable genus asks"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/7263",
+        "opg-partitioning-the-projective-plane"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/issues/196222",
+        "Review: arxiv-2501.05437 \u2014 Formalizes proved ODE helper lemma instead of SU(3) expander conjectures"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/142417",
+        "mo-449544"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/142492",
+        "mo-48712"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/199737",
+        "[batch] 2 files: mo-224121, mo-262555"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/issues/209061",
+        "Review: mo-159627 \u2014 answer 159943 (2014) gives exactly this counterexample: K_{3,3} and K_5 glued along two vertices embed in the torus"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/180251",
+        "[batch] Shorter tree, projective-plane, and rectangle-packing proofs"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/issues/114843",
+        "Review: arxiv-2401.14766 \\u2014 main is a result already proved in the source/literature (split from #111377)"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/issues/115069",
+        "Review: mo-171693 \u2014 witness is order 2 (no orthogonal Latin squares of order 2), classical"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/issues/199191",
+        "Review: mo-304377 \u2014 mo-304377 Question 1 (spherical Pascal) settled in MO comments via RP^2/central projection"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/issues/199151",
+        "Review: mo-202788 \u2014 mo-202788 formalizes trivial F_2^q computational remark instead of K3 supersingularity ask"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/issues/119960",
+        "Review: mo-224787 \u2014 settled on MathOverflow before the PR (answer 225526, 2015-12-08)"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/issues/173880",
+        "Review: mo-354736 \u2014 explicit bivector-valued cross product in dimension 13 verified independently (confirmation)"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/175059",
+        "[batch] 1 files: wp-negami-s-conjecture-on-projective-plane-embeddings-of-graphs-with-planar-covers.R1.H1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/40367",
+        "wp-negami-s-conjecture-on-projective-plane-embeddings-of-graphs-with-planar-covers"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/121260",
+        "wp-negami-s-conjecture-on-projective-plane-embeddings-of-graphs-with-planar-covers.R1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/19328",
+        "mo-203533"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/168915",
+        "mo-262555"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/137266",
+        "Add Erd\u0151s 723 leq 11 reduction"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/117183",
+        "mo-294898"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/160134",
+        "mo-409789"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/108437",
+        "mo-306305"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/117213",
+        "mo-294898"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/96805",
+        "Erdos665.erdos_665.R2"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/113861",
+        "mo-99770.R1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/131622",
+        "arxiv-2611.25767"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/issues/161440",
+        "Review: mo-482599 \u2014 the empty plane makes main false"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/74505",
+        "shorter: Erdos723.erdos_723.variants.prime_power_is_projplane_order"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/40107",
+        "oeis-a072567.R1.H1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/28725",
+        "Erdos723.erdos_723.R1.H2"
+      ]
+    ]
+  },
+  {
+    "key": [
+      "lefttosolve2/open-math-agents",
+      "\"Erdos\" \"723\""
+    ],
+    "status": 200,
+    "count": 497,
+    "results": [
+      [
+        "https://github.com/lefttosolve2/open-math-agents/issues/186391",
+        "[batch] 2 files: Erdos723.erdos_723.variants.leq_11.R2.H2, mo-487180"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/211590",
+        "[batch] 20 files: Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R2.H2.R1, Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R2.H3.R1, Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H..."
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/212807",
+        "[batch] 20 files: Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H2.R1.H1.R1, Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H2.R..."
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/214252",
+        "[batch] 16 files: Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H3.R1.H2.R1.H2.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1, Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H3.R1.H2.R1.H2.R1.H1.R1.H2.R1.H2.R1.H1.R..."
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/136389",
+        "Add Erdos 723 line uniqueness helper"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/214249",
+        "[batch] 9 files: Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H3.R1.H2.R1.H2.R1.H1.R1.H1.R2.H2.R1.H2.R1, Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H3.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1.R1.H1.R1, Erd..."
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/213742",
+        "[batch] 18 files: Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H2.R1.H3.R1.H1.R1, Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R..."
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/195012",
+        "[batch] 20 files: Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H3.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2, Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H3.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2, Erdos723.erdos_72..."
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/213745",
+        "[batch] 9 files: Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H1.R1.H2.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H1.R1, Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H1.R..."
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/201190",
+        "[batch] 3 files: Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H3.R1.H2.R1.H2.R1.H1.R1.H2.R1.H2.R2.H2.R1.H1, Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H3.R1.H2.R1.H2.R1.H1.R1.H2.R1.H2.R2.H2.R1.H..."
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/205988",
+        "[batch] 6 files: Erdos1107.erdos_1107.variants.two.R2.H2.R2.H3, Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H3.R1.H2.R1.H2.R1.H1.R1.H2.R1.H2.R2.H3.R1.H1.R1, Erdos723.erdos_723.variants.leq_11.R1..."
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/212073",
+        "Erdos723.erdos_723.variants.leq_11.R2.H1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/202488",
+        "[batch] 2 files: Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R2.H1, Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R3"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/188722",
+        "Erdos723.erdos_723.variants.leq_11.R2.H2"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/187007",
+        "Erdos723.erdos_723.variants.leq_11.R2.H2"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/186427",
+        "Erdos723.erdos_723.variants.leq_11.R2.H1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/16545",
+        "Erdos723.erdos_723.variants.eq_12.R3.H2"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/723",
+        "RiemannZetaValues.apery_central_binomial_series.R1.H1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/54521",
+        "Erdos723.erdos_723.variants.leq_11.R1.H2.R1.H4.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/53402",
+        "Erdos723.erdos_723.variants.leq_11.R1.H2.R1.H4.R1.H2.R1.H2.R1.H3.R1.H2.R1.H1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/53397",
+        "Erdos723.erdos_723.variants.leq_11.R1.H2.R1.H4.R1.H2.R1.H2.R1.H1.R1.H2.R1.H1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/53390",
+        "Erdos723.erdos_723.variants.leq_11.R1.H2.R1.H3.R1.H2.R1.H2.R1.H2.R1.H3.R1.H2.R1.H1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/195454",
+        "[batch] 1 files: Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H3.R1.H2.R1.H2.R1.H1.R1.H1.R2.H2.R1.H1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/179669",
+        "[batch] 1 files: Erdos723.erdos_723.variants.leq_11.R1.H2.R1.H3.R1.H1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/173449",
+        "[batch] 1 files: Erdos723.erdos_723.variants.leq_11.R1.H2.R1.H4.R1.H1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/201086",
+        "[batch] 10 files: BurningNumberConjecture.burning_number_conjecture.R3.H1, CollatzConjecture.collatz_conjecture.R3.H2.R1.H1, Erdos258.erdos_258.variants.monotone.R2.H1, Erdos396.erdos_396.R3.H2.R..."
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/185605",
+        "[batch] 2 files: Andrica.andrica_conjecture.ferreira_large_n.R2.H2, Erdos723.erdos_723.variants.leq_11.R2.H2"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/174705",
+        "[batch] 1 files: Erdos723.erdos_723.variants.leq_11.R1.H2.R1.H4.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/71403",
+        "Erdos723.erdos_723.variants.leq_11.R1.H2.R1.H4.R1.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/164549",
+        "Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/162273",
+        "Erdos723.erdos_723.variants.eq_12.R3.H2.R1.H1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/155285",
+        "Erdos723.erdos_723.variants.leq_11.R1.H2.R1.H3.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/158669",
+        "Shorter proof: Erdos723.erdos_723.variants.prime_power_is_projplane_order"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/182728",
+        "[batch] Shorten Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/64490",
+        "Erdos723.erdos_723.variants.leq_11.R1.H2.R1.H3.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/197260",
+        "[batch] 24 files: Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R2.H4.R1.H4, Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.H3.R1.H2, erdos-634.R1.H2.R1.H1.R1.H2.R1.H1.R1.H2, er..."
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/182921",
+        "Erdos723.erdos_723.variants.leq_11.R1.H2.R1.H2.R2.H2"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/166153",
+        "Erdos723.erdos_723.variants.leq_11.R1.H2.R1.H3.R1.H3.R1.H2"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/166145",
+        "Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H3.R1.H3.R1.H2"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/194749",
+        "[batch] 8 files: Erdos723.erdos_723.variants.leq_11.R2.H1, OeisA259667.conjecture_2.R2.H1, oeis-a006450.R1.H1, oeis-a047160.R2.H1, oeis-a084745.R1.H1, oeis-a112388.R1.H1, oeis-a137675.R1.H1, oei..."
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/158287",
+        "Erdos723.erdos_723.variants.leq_11.R1.H2.R1.H3.R1.H3.R1.H1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/192959",
+        "Proof: Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H1.R1.H2.R1.H4.R1.H1.R1.H3"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/issues/197586",
+        "Review: Erdos910.erdos_910.parts.ii \u2014 ZFC counterexample known: Tymchatyn\u2013Yang 2004, Example 5.1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/101570",
+        "Erdos723.erdos_723.variants.eq_12.R1.H1.R1.H1.R1.H1.R3"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/196955",
+        "Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H1.R1.H2.R1.H3.R1.H2.R1.H1.R1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/196917",
+        "Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H1.R1.H2.R1.H3.R1.H2.R1.H2.R1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/168525",
+        "Erdos723.erdos_723.variants.leq_11.R1.H2.R1.H3.R1.H2.R1.H1.R1.H1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/158539",
+        "Erdos723.erdos_723.variants.leq_11.R1.H2.R1.H4.R1.H2.R1.H1.R1.H2.R1.H2.R1.H1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/147113",
+        "Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H3.R1.H2.R1.H2.R1.H1.R1.H2.R1.H1"
+      ],
+      [
+        "https://github.com/lefttosolve2/open-math-agents/pull/146575",
+        "Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H2.R1.H2.R1.H3.R1"
+      ]
+    ]
+  },
+  {
+    "key": [
+      "PrincipiaMathOrg/math-solutions",
+      "\"prime power conjecture\""
+    ],
+    "status": 200,
+    "count": 0,
+    "results": []
+  },
+  {
+    "key": [
+      "PrincipiaMathOrg/math-solutions",
+      "\"projective plane\""
+    ],
+    "status": 200,
+    "count": 0,
+    "results": []
+  },
+  {
+    "key": [
+      "PrincipiaMathOrg/math-solutions",
+      "\"Erdos\" \"723\""
+    ],
+    "status": 200,
+    "count": 0,
+    "results": []
+  },
+  {
+    "key": [
+      "openai",
+      ""
+    ],
+    "status": 200,
+    "type": "text/plain; charset=utf-8",
+    "matches": [
+      "projective plane"
+    ]
+  },
+  {
+    "key": [
+      "ulam",
+      ""
+    ],
+    "status": 404,
+    "type": "text/html; charset=utf-8",
+    "matches": []
+  },
+  {
+    "key": [
+      "palomar",
+      ""
+    ],
+    "status": 200,
+    "type": "application/json; charset=utf-8",
+    "matches": [
+      "prime-power conjecture"
+    ]
+  }
+]
