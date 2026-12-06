@@ -27,7 +27,18 @@
 // For finite support size, this factor costs at most X^O(N), not X^O(N^2).
 // Independence modulo the component follows by the same change of basis.
 //
-// At four close roots with a>delta and q8>delta we have U0..U3,W7,W8=o(M).
+// There is a second sufficient condition for the same gamma height,
+// valid without either q8>delta or a>delta: if the chosen short cubic
+// cancels C7, then gamma=c3/b. Write a_box=p-r6, rho=5p-1.
+// Its cubic fit error |b*alpha-c3| is O(X^(j-3*a_box))=o(1),
+// because j<2*a_box. Nonzero c3 implies |b*alpha| bounded away from
+// zero, so gamma/alpha=1+O(X^(j-3*a_box)). This applies in particular
+// to every doubly cancelling residual at the attempted r6 count.
+// The graded support therefore works with the same three costs there
+// even at small total root exponent. It needs no upper bound on b0.
+//
+// Alternatively, at four close roots with a>delta and q8>delta we
+// have U0..U3,W7,W8=o(M).
 // The two jet identities give B4=4D1+o(M), D0=(4/5)D1+o(M) in normalized
 // units and |D1| comparable to M. (If all these were o(M), U0..U3=o(M)
 // would force all B,D coefficients o(M).) Thus in the raw coefficients
