@@ -1,3 +1,5 @@
+import Conjectures.FerayConjugatePowerWordFibers
+import Conjectures.FerayConjugatePowerWordCounting
 import Conjectures.ByrneTaitOddSidon
 import Conjectures.SaganWilsonPlacticMode
 import Conjectures.SaganWilsonPlacticModeAlphabet

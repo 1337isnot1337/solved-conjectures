@@ -1,5 +1,9 @@
 # Full formalization campaign
 
+## Féray’s conjugate-power word-measure conjectures
+
+For every finite symmetric group, Lean counts the ordered input pairs yielding each possible pair of factors of Féray’s word when the conjugacy class of στ is fixed. This proves the finite conditional uniformity used in Section 1. The character estimates, averaging, cycle limits and sharp total-variation rate remain in the written argument. [Three theorem statements and independent review](../results/feray-conjugate-power-word/FORMALIZATION.md).
+
 ## Bressoud–Goulden’s unimodality conjecture
 
 Complete for the disproof. The statement defines tournaments on `Fin n`, the word set $`\mathcal M(a)`$, the statistics $`\mathrm{INV}_T`$ and $`\mathrm{MAJ}_T`$ as sums over two-letter subwords, the generating polynomials in $`\mathbb N[q]`$ and unimodality. `BressoudGoulden.main` proves the negation of the conjecture by evaluating the 1680-word enumeration with the kernel, and `BressoudGoulden.family_not_unimodal` proves the symbolic family $`a=(1,1,1,1,m)`$, $`m\ge4`$. The development was contributed by @Krabs-dev and is archived as [DOI 10.5281/zenodo.24799713](https://doi.org/10.5281/zenodo.24799713). [Lean scope and receipt](../results/bressoud-goulden-unimodality/README.md#lean-verification).
