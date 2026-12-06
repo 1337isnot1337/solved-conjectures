@@ -482,8 +482,8 @@ function pureVerify(T,kind,flag){
  return onSimplex(F,L,M);
 }
 
-for(const [kind,E0,wanted] of [[0,519442000,92],[1,498742000,27]]){
- const {stack,...r}=runClip(kind,3500,E0);
+for(const [kind,E0,E1,wanted] of [[0,519442000,540862000,92],[0,498742000,519442000,27],[1,498742000,519442000,27]]){
+ const {stack,...r}=runClip(kind,3500,E0,E1);
  if(r.pending||r.miss||r.leaves!==wanted)throw Error(JSON.stringify(r));
  console.log(r);
 }
