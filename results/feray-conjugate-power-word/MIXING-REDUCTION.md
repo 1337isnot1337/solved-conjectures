@@ -40,24 +40,24 @@ Lean also proves that the parity law has zero character moment for every irreduc
 
 The theorem `typicalClassMixing_of_class_spectrum` takes a finite family of actual irreducible complex representations in each degree. For the written application the family consists of all the irreducibles except the trivial and sign representations. Write $`\chi_i`$ and $`d_i`$ for their ordinary characters and dimensions. Lean requires the following three inequalities for all sufficiently large $`n`$.
 
-1. For every $`c\in S_n`$, the squared difference of the class-product and parity probabilities satisfies the energy bound
+**Parity-coset energy.** For every $`c\in S_n`$, the squared difference of the class-product and parity probabilities satisfies the energy bound
 
-   ```math
-   n!\sum_{z\in S_n}\big(P_c(z)-Q_c(z)\big)^2
-   \le \sum_i\left\lvert\sum_{z\in S_n}P_c(z)\chi_i(z)\right\rvert^2.
-   ```
+```math
+n!\sum_{z\in S_n}\big(P_c(z)-Q_c(z)\big)^2
+\le \sum_i\left\lvert\sum_{z\in S_n}P_c(z)\chi_i(z)\right\rvert^2.
+```
 
-   In the written proof, finite-group Plancherel and cancellation of the trivial and sign components give equality. Lean proves the Cauchy–Schwarz step from total variation to the left-hand side and evaluates the moments on the right. For the asymptotic comparison, $`n\ge2`$ and each parity coset has $`n!/2`$ elements. Combining the energy bound with the two checked steps gives the two-class Diaconis–Shahshahani bound with summands $`\lvert\chi_i(c^2)\chi_i(c)\rvert^2/d_i^2`$ and left-hand side $`4d_{\mathrm{TV}}(P_c,Q_c)^2`$. The published bound uses normalized characters $`\chi_i/d_i`$. [Teyssier–Thévenin, Lemma 7.1, equations (7.3)–(7.4)](https://arxiv.org/html/2411.04347v4#S7.SS1).
+In the written proof, finite-group Plancherel and cancellation of the trivial and sign components give equality. Lean proves the Cauchy–Schwarz step from total variation to the left-hand side and evaluates the moments on the right. For the asymptotic comparison, $`n\ge2`$ and each parity coset has $`n!/2`$ elements. Combining the energy bound with the two checked steps gives the two-class Diaconis–Shahshahani bound with summands $`\lvert\chi_i(c^2)\chi_i(c)\rvert^2/d_i^2`$ and left-hand side $`4d_{\mathrm{TV}}(P_c,Q_c)^2`$. The published bound uses normalized characters $`\chi_i/d_i`$. [Teyssier–Thévenin, Lemma 7.1, equations (7.3)–(7.4)](https://arxiv.org/html/2411.04347v4#S7.SS1).
 
-2. One constant $`A`$ bounds the **ordinary** characters uniformly over all $`g\in S_n`$ and all indices $`i`$ by
+**Character growth.** One constant $`A`$ bounds the **ordinary** characters uniformly over all $`g\in S_n`$ and all indices $`i`$ by
 
-   ```math
-   \lvert\chi_i(g)\rvert\le d_i^{(\log C(g)+A)/\log n}.
-   ```
+```math
+\lvert\chi_i(g)\rvert\le d_i^{(\log C(g)+A)/\log n}.
+```
 
-   The cycle count includes fixed points. The universal error in the exponent of Theorem 1.7 supplies $`A`$. [Teyssier–Thévenin, Theorem 1.7](https://arxiv.org/html/2411.04347v4#S1.SS3).
+The cycle count includes fixed points. The universal error in the exponent of Theorem 1.7 supplies $`A`$. [Teyssier–Thévenin, Theorem 1.7](https://arxiv.org/html/2411.04347v4#S1.SS3).
 
-3. One constant $`B`$ bounds $`\sum_i d_i^{-1}\le B/n`$. Liebeck and Shalev prove that the sum over **all** irreducibles is $`2+O(1/n)`$ at exponent one. The trivial and sign terms contribute exactly two for $`n\ge2`$. [Liebeck–Shalev, Theorem 1.1](https://www.ma.imperial.ac.uk/~mwl/fuchs.pdf#page=3) · [Teyssier–Thévenin, equation (6.3)](https://arxiv.org/html/2411.04347v4#S6.SS2).
+**Reciprocal dimensions.** One constant $`B`$ bounds $`\sum_i d_i^{-1}\le B/n`$. Liebeck and Shalev prove that the sum over **all** irreducibles is $`2+O(1/n)`$ at exponent one. The trivial and sign terms contribute exactly two for $`n\ge2`$. [Liebeck–Shalev, Theorem 1.1](https://www.ma.imperial.ac.uk/~mwl/fuchs.pdf#page=3) · [Teyssier–Thévenin, equation (6.3)](https://arxiv.org/html/2411.04347v4#S6.SS2).
 
 For representatives satisfying the two cycle cutoffs, put $`K=8/\log 2`$ and $`q=(\log(K\log n)+A)/\log n`$. Eventually $`0\le q\le1/4`$. With $`s=2-4q`$, summing the character bounds gives
 
