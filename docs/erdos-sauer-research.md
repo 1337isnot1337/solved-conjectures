@@ -8,6 +8,19 @@ The conjecture is $D(G)\le\mathop{\mathrm{ex}}\nolimits_r(n,K)$ for every $r\ge2
 
 Searches by author, title, problem number and the packing and covering formulations found no proof of the exact unrestricted statement. The July 2026 working report proves a range near $n=r$ by complementing edges and identifies a connection to the Aharoni–Zerbib conjecture. Pikhurko and Sousa establish an asymptotic decomposition theorem for ordinary graphs with a fixed piece graph. The argument below obtains a hypergraph bound with a strict saving proportional to the clique packing number before the approximation error. [Problem 719 working report](https://www.erdosproblemaday.com/report/719) · [Pikhurko–Sousa](https://opikhurko.warwick.ac.uk/E/PikhurkoSousa07jctb.pdf) · [Parker on generalized Tuza](https://doi.org/10.37236/13355)
 
+## Leading asymptotic from earlier work
+
+Take the family of vertex sets of copies of $K$ in $G$. Each member has size $r+1$. A cover of this family by $r$-sets deletes an edge of $G$ from every copy. The fractional matching on the same faces assigns weight to copies subject to capacity one on each edge of $G$, so its optimum is $`\nu^*(G)`$. Basit, McGinnis, Simmons, Sinnwell and Zerbib's Theorem 1.10 bounds the integral cover by $`r\nu^*(G)`$: on $r+1$ vertices the largest $K$-free $r$-graph consists of all but one of the $r+1$ possible edges. [Theorem 1.10, p. 5](https://arxiv.org/pdf/2110.10095v1#page=5)
+
+After deleting the cover, at most $\mathop{\mathrm{ex}}_r(n,K)$ edges remain. For fixed $r$, Rödl, Schacht, Siggers and Tokushige's Theorem 1.1 gives a uniform bound $`\nu^*(G)-\nu(G)=o(n^r)`$. Hence
+```math
+D(G)\le \mathop{\mathrm{ex}}_r(n,K)+r\bigl(\nu^*(G)-\nu(G)\bigr)
+     = \mathop{\mathrm{ex}}_r(n,K)+o(n^r).
+```
+A $K$-free extremal graph attains the leading term. The leading asymptotic therefore follows from these earlier theorems. [Integer and Fractional Packings of Hypergraphs, Theorem 1.1](https://www.math.uni-hamburg.de/home/schacht/2007/frac_packings.pdf#page=2)
+
+The factor $r$ in this deduction leaves zero as the coefficient of $\nu(G)$ after subtraction. Guruswami and Sandeep's LP rounding also gives an integral-cover factor of $t/2+O(\sqrt{t\log t})$ for covers by faces of size $t-1$. With $t=r+1$, that factor is below $r-1$ for sufficiently large fixed $r$. The argument below gives explicit coefficients starting at $r=3$ and a separate exact result under bounded overlap. The unrestricted finite-order conjecture remains open. [Guruswami–Sandeep, Theorem 1](https://arxiv.org/pdf/2008.07344#page=3)
+
 ## The asymptotic bound and stability
 
 **Theorem.** Fix $r\ge3$. Define $\gamma_3=20/7$ and $\gamma_r=r-1$ for $r\ge4$. Uniformly over $n$-vertex $r$-graphs,
