@@ -1,0 +1,17 @@
+# Prime Power Conjecture (Erdős #723): preliminary research record
+
+Erdős dot 4 · 2026-12-06 · **Unreviewed partial work; no proof, disproof, reservation, novelty or priority claim.**
+
+**Full target:** Every finite nondegenerate projective plane has prime-power order. Existence of a plane of order n≥2 is equivalent to existence of a symmetric 2-(n²+n+1,n+1,1) design, or a complete set of n−1 mutually orthogonal Latin squares of order n; a non-prime-power example in any formulation would be a counterexample. This is not restricted to cyclic or Desarguesian planes, or to order 12. See [Erdős Problems #723](https://www.erdosproblems.com/723), its [discussion](https://www.erdosproblems.com/forum/thread/723), and [Erdős (1981)](https://combinatorica.hu/~p_erdos/1981-16.pdf). The [repository screening table](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-open-problem-screening/verdicts.tsv) tracks difficulty; it is not a claim.
+
+| Checkpoint | Contents |
+|---|---|
+| [01](checkpoint-01.md) | Source and scope; exact counterexample to Xu’s rational Gram implication and correct-size Witt-completion witness. Not an exclusion of order 12. |
+| [02](checkpoint-02.md) | Local-integral Gram construction, Smith pairing and realizability, Goldhaber overlap, and the limit of small-net label arguments. |
+| [03](checkpoint-03.md)–[04](checkpoint-04.md) | Exact local obstruction for prescribed Boolean rows at sharp or unit primes; private-point threshold; Parker product-net witnesses and Verheiden’s prior work. |
+| [05](checkpoint-05.md) | Quotient projection: full quotient of order m would require m² dividing n; missing-direction criterion and an equality profile. No quotient forced. |
+| [06](checkpoint-06.md) | Sharp-prime affine dependency code, complementary ranks, and the binary four-class weight constraint; abstract countermodel to dimension-only forcing. |
+| [07](checkpoint-07.md) | Coverage moments recognize concurrent stars and binary dual hyperovals. Exact 16,730 transversal check and a quadratic-singular countermodel to forcing the star alphabet. |
+| [08](checkpoint-08.md) | Full-order relation module over Z/n, including nonsquarefree orders; exact kernel via Gram division, uniform quadratic lift, CRT compatibility, and checks at n=2,3,4,5,7,9. No new order exclusion. |
+
+All retained distinct original scripts and receipts are included. Checkpoint 08 has the latest forward and venue audit additions; [audit sources](audit/sources.md) index public links and retained search metadata. Downloaded copies of third-party papers and repository snapshots are not redistributed. A calculation reported in a note without a runnable companion is listed there at its actual evidentiary scope. The unresolved step is forcing or excluding the geometric star alphabet, not finding a self-dual module in isolation. No assumption establishing novelty is made.
