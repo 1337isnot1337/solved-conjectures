@@ -1581,12 +1581,6 @@ The [Lean proof](lean/Conjectures/GravgaardLeeMixedLuroth.lean) checks the sourc
 
 The [Lean proof](lean/Conjectures/GravgaardLeeLargeLuroth.lean) verifies Conjecture 2.12 for every digit bound and the stronger interval with strictly increasing interleaved digits from the [written result](results/gravgaard-lee-large-luroth/). It checks the convergent source series and the half-open digit intervals.
 
-## Gessel–Zhuang’s pinnacle-set gamma-positivity conjecture
-
-The entry was removed from the catalogue on 28 November 2026.
-
-On 24 November 2026 the [complete Lean formalization](https://github.com/1337isnot1337/solved-conjectures/blob/44dd10073032d24897d2938328eb82e1a9a1a992/results/gessel-zhuang-pinnacle-gamma/LEAN-AUDIT.md) proved the literal pinnacle-set and peak-count inverse-descent polynomials gamma-positive for every positive size, with the original weight and center. Both source conjectures belong to one existing entry. The actual permutation/history bijection and statistic bridges, fixed-path real splitting and symmetry, and full gamma expansion are proved. All 25 project modules passed strict compilation, the all-owned axiom audit, and stock-kernel replay. Ira M. Gessel and Yan Zhuang are the original proposers; the existing proof credit to Cinna Davis and GPT-6.2 Astra and the prior-art and priority qualifications are preserved.
-
 ## Hajdu–Sárközy’s shifted-power perturbation conjecture
 
 On 24 November 2026 the existing entry received a complete Lean proof of the original conjecture and the nonzero-shift symmetric-difference theorem. All exponents at least two, actual real-threshold counts, arbitrary nontrivial positive-integer factor sets, every finite modification, and the zero-root convention are included. Eleven modules passed strict builds, the complete declaration/axiom audit and stock-kernel replay, followed by independent statement and proof review. The recorded determinant/bin argument is formalized with an elementary incidence bound and a proved double-prefix summation. The stronger retained-limsup supplement remains unformalized. The existing rank, proposers, proof attribution, and priority qualification are retained; no new conjecture entry is added.
@@ -1693,7 +1687,6 @@ Four later proof packages targeted conjectures already present in the collection
 - [Sokal’s Apéry moment threshold](results/sokal-apery-moment-threshold/): The excluded interval combines with the earlier positive result to give the classical threshold. See the 28 November 2026 entry above for the earlier proof of the excluded interval. The Hamburger exception at one quarter and a positive alternative proof are included.
 
 The 2026-11-25 Lean checkpoint verifies the moment continuation, the lower-endpoint obstruction, and exact Hankel exclusions near zero and one quarter. [Scope](results/sokal-apery-moment-threshold/FORMALIZATION.md) · [Receipt](results/sokal-apery-moment-threshold/verification/receipt.json).
-- [Gessel–Zhuang’s pinnacle-set gamma-positivity conjecture](https://github.com/1337isnot1337/solved-conjectures/tree/44dd10073032d24897d2938328eb82e1a9a1a992/results/gessel-zhuang-pinnacle-gamma/): Proof for every fixed pinnacle set by real-rooted height-path refinements. Gives Conjecture 7.2 by summation; Conjecture 7.1 is separate.
 - [Chappelon–Ramírez Alfonsín–Stamate’s leaf-type conjecture](results/chappelon-ramirez-stamate-leaf-type/): Uniform refutation of the original genus bound. The maximum leaf type at every large genus has leading coefficient two thirds and a sharp square-root-order deficit.
 - [Ferroni–Higashitani’s first-three interior Ehrhart question](results/ferroni-higashitani-early-interior-ehrhart/): A very ample, IDP counterfamily fails at the first three interior counts, answering Question 5.12(a). The already resolved part (b) is distinct.
 - [Ferroni–Morales–Panova’s cylindric Ehrhart-positivity conjecture](results/fmp-cylindric/): Refutes the exact relaxed-seam unpinned conjecture and proves positivity for standard periodic partition boundaries.
