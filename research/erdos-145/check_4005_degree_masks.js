@@ -8,7 +8,7 @@
 // W_m(t,v)+binom(m,2)(h-eta-t), W_m the sum of the m least Taylor weights.
 // Each support below forbids all multiples of the listed monomial.
 // Take p_hi=4010*h/3000+1e-6 and p_lo=1-5.010*h-1e-6.
-// For h>=.157562 and h<=.1715, p<=.17 is already covered by Chan (24).
+// For h>=.157562 and h<=.1717, p<=.17 is already covered by Chan (24).
 // All rows have nonnegative integer cost slope S in p, and t increases
 // with p on the range, so the worst margin is on the upper p boundary.
 // Along that boundary t'>0 and t'<.44; v/t>5. A minimizing Taylor basis
@@ -64,7 +64,7 @@ for(const [h,ms] of endpoints){
  const p=(4010n*h+2999n)/3000n+1000n;
  console.log({h:String(h),p:String(p),results:row(h,p,ms)});
 }
-const hTop=171500000n,pTop=(4010n*hTop+2999n)/3000n+1000n;
+const hTop=171700000n,pTop=(4010n*hTop+2999n)/3000n+1000n;
 const hc=165100000n,pSmall=170000000n;
 const tests={
  comparison:3n*Q*Q-(8n*beta-13n*Q)*h0,
