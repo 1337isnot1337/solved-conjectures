@@ -92,3 +92,5 @@ The exclusion also holds on a neighborhood. For any two profiles $`f,\widetilde 
 \int (f-\widetilde f)(x)\bigl(g(x+s)-\widetilde f(x-s)\bigr)\,dx.
 ```
 The second factor has magnitude at most one. To change means from $`a'`$ to $`a`$, add a suitable fraction of the missing density or remove a suitable fraction of the first color on each cell. This has total $`L^1`$ cost $`\tfrac12\sum_i\lvert a_i-a'_i\rvert`$. It follows that every balanced $`a'`$ for which that cost is less than $`1625/4608-(148-3\sqrt{11})/392`$ is also excluded.
+
+The [four-cell order inequality](four-cell-compatibility.md) tests the limits of this approach. An exact example passes every independent fixed-mean pair convex hull with matching first moments and has a lower prospective band maximum than the eight-band trial profile. It violates the four-cell inequality.

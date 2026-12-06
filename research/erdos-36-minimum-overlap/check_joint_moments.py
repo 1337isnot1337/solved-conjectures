@@ -49,7 +49,7 @@ def check_incompatible_pairs():
         (1, 3): ['11', '10', '10', '00'],
         (2, 3): ['00']*3 + ['11']*4 + ['10']*8 + ['00'],
     }
-    X = {(i, i): mass - mass**2/2 - m[i] for i, mass in enumerate(a)}
+    X = {}
     expected = [(3, 19), (0, 28), (2, 2), (10, 10), (28, 0), (19, 3)]
     for ((i, j), masks), counts in zip(words.items(), expected, strict=True):
         word = [(tuple(map(int, mask)), Q(1, len(masks))) for mask in masks]
@@ -57,13 +57,7 @@ def check_incompatible_pairs():
         assert (ai, aj) == (a[i], a[j]) and (64*x, 64*y) == counts
         assert x - y == a[i] - m[i] - m[j]
         X[i, j] = x
-        X[j, i] = a[j] * (1 - a[i]) - y
-
-    bands = []
-    for k in range(-4, 4):
-        first = sum(x for (i, j), x in X.items() if j - i == k)
-        second = sum(a[i] * (1 - a[j]) - x for (i, j), x in X.items() if j - i == k+1)
-        bands.append((first + second) / 2)
+    bands = band_values(a, m, X)
     assert bands == [Q(k, 64) for k in (1, 19, 22, 22, 22, 22, 19, 1)]
     assert m[1] == a[1]**2/2 and m[2] == a[2]-a[2]**2/2
     forced = [((1, 0), Q(1, 4)), ((1, 1), Q(1, 2)), ((0, 1), Q(1, 4))]
@@ -95,7 +89,7 @@ def pair_support(a, b, coefficients):
     return max(maxima)
 
 
-def weighted_bands(a, m, upper):
+def band_values(a, m, upper):
     X = {(i, i): a[i] - a[i]**2 / 2 - m[i] for i in range(4)}
     for (i, j), x in upper.items():
         X[i, j] = x
@@ -105,8 +99,7 @@ def weighted_bands(a, m, upper):
         first = sum(v for (i, j), v in X.items() if j - i == k)
         second = sum(a[i] * (1 - a[j]) - v for (i, j), v in X.items() if j - i == k + 1)
         bands.append((first + second) * Q(1, 2))
-    weights = (0, 0, 7, 11, 11, 7, 0, 0)
-    return sum(w * v for w, v in zip(weights, bands)) / 36
+    return bands
 
 
 def check_fixed_means():
@@ -122,10 +115,48 @@ def check_fixed_means():
         upper = {p: Q(4 + k == t) for k, p in enumerate(pairs)}
         penalties = sum(alpha * moments[i] + beta * moments[j] + gamma * upper[i, j]
                         for (i, j), (alpha, beta, gamma) in zip(pairs, rows))
-        assert 216 * weighted_bands(a, moments, upper) == constant - penalties
+        weights = (0, 0, 7, 11, 11, 7, 0, 0)
+        weighted = sum(w * v for w, v in zip(weights, band_values(a, moments, upper))) / 36
+        assert 216 * weighted == constant - penalties
     lower = (constant - sum(maxima)) / 216
     assert Q(33, 10)**2 < 11 and (148 - 3 * Q(33, 10)) / 392 < lower == Q(1625, 4608)
     return lower
+
+
+def check_four_cell_constraint():
+    a = tuple(Q(k, 20) for k in (3, 17, 17, 3))
+    m = (Q(111, 800), Q(380069, 996800), Q(467211, 996800), Q(9, 800))
+    s, r = Q(481, 1869), Q(19975, 104664)
+    mixtures = [
+        [('0132', 3, 1-s), ('0132', 6, s)],
+        [('0132', 18, s), ('0132', 21, 1-s)],
+        [('1023', 0, Q(1))],
+        [('0321', 112, r), ('0231', 112, 1-2*r), ('0213', 112, r)],
+        [('1320', 21, 1-s), ('1320', 18, s)],
+        [('1320', 6, s), ('1320', 3, 1-s)],
+    ]
+    X = {}
+    for (i, j), mixture in zip(combinations(range(4), 2), mixtures, strict=True):
+        assert sum(w for _, _, w in mixture) == 1
+        average = [Q(0)] * 6
+        for order, k, weight in mixture:
+            d = Q(k, 160)
+            masses = (1-a[i]-a[j]+d, a[j]-d, a[i]-d, d)
+            word = [(divmod(b, 2), masses[b]) for b in map(int, order)]
+            assert weight > 0 and all(v >= 0 for _, v in word)
+            average = [x + weight*y for x, y in zip(average, joint_data(word))]
+        assert tuple(average[:4]) == (a[i], a[j], m[i], m[j])
+        X[i, j] = average[4]
+    den = 1993600
+    assert [x * den for x in X.values()] == [21807, 6429, 22428, 62378, 918423, 759517]
+    bands = band_values(a, m, X)
+    assert [b * den for b in bands] == [11214, 578304, 702041, 702041, 702041, 702041, 578304, 11214]
+    upper_sqrt = Q(3317, 1000)
+    assert upper_sqrt**2 > 11 and max(bands) < (148 - 3*upper_sqrt) / 392
+    y13 = X[1, 3] - a[1] + m[1] + m[3]
+    assert y13 == X[0, 2] == Q(6429, den)
+    assert Q(1, 2) - m[2] - X[1, 2] == a[0] - m[0] - X[0, 3] == 0
+    return max(bands)
 
 
 if __name__ == '__main__':
@@ -138,3 +169,4 @@ if __name__ == '__main__':
     check_incompatible_pairs()
     print("Checked 12 exact permutation mixtures, six feasible pair witnesses, and their incompatibility.")
     print(f"Certified the fixed-mean lower bound {check_fixed_means()} across all 144 quadratics.")
+    print(f"Four-cell constraint excludes the pair-hull data with largest band {check_four_cell_constraint()}.")
