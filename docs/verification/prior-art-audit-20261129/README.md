@@ -52,7 +52,7 @@ The same venues were checked for the 32 entries in the README list of partial re
 - **Resolved later:** Komjáth's property B problem was answered affirmatively by a Lean proof merged on 28 November 2026, after our partial results.
 - **Earlier partial work now credited:** shifted Lonely Runner (Callens), Erdős's four-cycle threshold (Walters et al.), Hadamard 2396 (Kumar; Blackthorn), Erdős–Hammer (Savova), wild number (AFTD), two-speed insertion (Allikvere), and Stanley tree reconstruction (Carptopus; Atwell).
 
-Not resolved by this pass: the screen suggested that the Erdős–Sauer asymptotic statement can be derived from Basit et al., arXiv:2110.10095, Theorem 1.10, together with Rödl, Schacht, Siggers and Tokushige. That derivation has not been checked independently, so the page is unchanged.
+**6 December follow-up.** The [source comparison](../../erdos-sauer-research.md#leading-asymptotic-from-earlier-work) confirms that Basit et al., Theorem 1.10, and Rödl, Schacht, Siggers and Tokushige, Theorem 1.1, already imply the leading Erdős–Sauer asymptotic. The page records the stronger large-uniformity overlap with Guruswami and Sandeep and retains its explicit packing savings and bounded-overlap result. The exact unrestricted question remains open.
 
 ## Limits
 
