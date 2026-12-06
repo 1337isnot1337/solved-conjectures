@@ -48,15 +48,15 @@ These give $X^{o(1)}$ integer points per block. There are $O(1+H X^{-\delta})$ b
 
 ## 2. Application to the moment tail
 
-This step imports Chan's Lemma 1 and his bounds (12)–(15), (22), (24), not any purported new bound for Huxley's Case 2. Fix $15/4\le\gamma<83/22$. Let $a=(2\gamma-4)/3$, $b=2\gamma-3$, and put
+This step imports Chan's Lemma 1 and his bounds (12)–(15), (22), (24), not any purported new bound for Huxley's Case 2. Fix $15/4\le\gamma<83/22$. Choose a fixed buffer exponent $\gamma<\beta<83/22$. Use Chan's auxiliary bounds with exponent $\beta$ but apply the final Lemma 1 with exponent $\gamma$. Every dyadic pair in the latter lemma's ranges is also in the former: the lower cutoff in $H$ is smaller for $\beta$ and the upper cutoff in $P$ is larger. Let $a=(2\beta-4)/3$, $b=2\beta-3$, and put
 
 ```math
-m_0=\frac{14-7a}{a+b}-1=\frac{83-22\gamma}{3(a+b)}>0,
+m_0=\frac{14-7a}{a+b}-1=\frac{83-22\beta}{3(a+b)}>0,
 \qquad
 \kappa=\min(10^{-6},m_0/64).
 ```
 
-For each dyadic $(H,P)$ in Chan's Lemma 1, put $h=\log_X H$ and $p=\log_X P$. Cases 1(a) and 1(b) satisfy (9) by Chan (15), (22) because $\gamma<19/5$. Case 3 also satisfies (9) on these ranges: (12) is $O(XH^2/(P^3\log^3 P))$; use $P\gg H\log H$, $H\to\infty$, and $\gamma<4$ to absorb logarithms. If $p\ge ah+\kappa$ or $p\le1-bh-\kappa$, the Case 2 bounds (13) or (14) hold with a polynomial saving relative to their respective thresholds $H^a\log^{7/3}H$ and $X/(H^b\log^5 H)$. In either case the saving absorbs the extra $\log H$ to give (9) for Case 2 also. This avoids combining (10) and (11) with different reference scales.
+For each dyadic $(H,P)$ in Chan's Lemma 1, put $h=\log_X H$ and $p=\log_X P$. Cases 1(a) and 1(b) satisfy (9) for $\beta$ by Chan (15), (22) because $\beta<19/5$, and thus also for $\gamma$. Case 3 satisfies (9) for $\beta$ on these ranges: (12) is $O(XH^2/(P^3\log^3 P))$; use $P\gg H\log H$, $H\to\infty$, and $\beta<4$ to absorb logarithms. If $p\ge ah+\kappa$ or $p\le1-bh-\kappa$, the respective hypotheses of (13) or (14) for $\beta$ are satisfied, because a fixed power of $X$ absorbs the displayed logarithms. Either cited bound is at most $O_\beta(X/(H^{\beta-3}\log^5 H))$: the extra ratio in (10) or (11) is at most one by definition, so **no choice of reference scale needs to be inferred from Chan's summary**. Since $H^{-(\beta-\gamma)}\log H\to0$ uniformly for $H$ in the lemma's ranges, this yields (9) for $\gamma$ for Case 2. Thus the three pieces can be added without mixing distinct reference scales.
 
 Otherwise $1-bh-\kappa<p<ah+\kappa$, so $h>(1-2\kappa)/(a+b)$. If $p\le(15h-1)/8-\kappa$, Chan (24) gives (8): its first term is at most $HX^{-8\kappa/15}$; the other two are also smaller than $H$ by a uniform fixed power using $p<ah+\kappa$, $a\le13/11$, $h\ge0.174$ and $h\le1/5+o(1)$. Explicitly the second term after division by $H$ has exponent $-5h/6+2p/3\le-(1/22)h+2\kappa/3$; the third after division has exponent $p-3h/4-1/4\le(13/11-3/4)h+\kappa-1/4$.
 
@@ -66,7 +66,7 @@ The only remaining region has $p>(15h-1)/8-\kappa$, and thus
 \frac{1-2\kappa}{a+b}<h<\frac{1+16\kappa}{15-8a}.
 ```
 
-This puts $(h,p)$ in the box of §1: the extremal bounds at $\gamma=83/22$, $\kappa=10^{-6}$ give $0.174<h<0.181$ and $0.201<p<0.215$. Moreover
+This puts $(h,p)$ in the box of §1: the extremal bounds at $\beta=83/22$, $\kappa=10^{-6}$ give $0.174<h<0.181$ and $0.201<p<0.215$. Moreover
 
 ```math
 14h-7p-1
@@ -80,4 +80,4 @@ Chan's lemma yields the dyadic asymptotic for gaps counted by their right endpoi
 
 ## Review targets and what remains
 
-The delicate pieces are the two residual columns, the linear-denominator zero-resultant case, the low-degree polynomial alternatives, and the translation from Chan's separated logarithmic Case 2 bounds to (9). Check these before asserting a new record. The full conjecture also requires an unbounded range of powers, equivalently an unconditional subpower bound for the maximum gap by the reduction in [the initial checkpoint](README.md). This local determinant is restricted to a small exponent region and does not provide that. No Lean work or publication change.
+The delicate pieces are the two residual columns, the linear-denominator zero-resultant case, the low-degree polynomial alternatives, and the use of Chan’s Case 2 bounds with a buffer exponent. Compare the underlying chapter when accessible before asserting a new record. The full conjecture also requires an unbounded range of powers, equivalently an unconditional subpower bound for the maximum gap by the reduction in [the initial checkpoint](README.md). This local determinant is restricted to a small exponent region and does not provide that. No Lean work or publication change.
