@@ -9,16 +9,8 @@ def grid_statistics(spins, n, m):
     total = n*m
     if len(spins) != total or sum(spins) != 0:
         raise ValueError("unbalanced grid")
-    prefix = [F(0)]
-    for spin in spins:
-        prefix.append(prefix[-1] + spin)
     moment, energy = [], []
-    for r in range(m+1):
-        cells = []
-        for i in range(n+1):
-            left = max(0, i*m-r)
-            right = min(total, (i+1)*m-r)
-            cells.append((prefix[right]-prefix[left])/m)
+    for cells in cut_rows(spins, n, m):
         moment.append(sum(F(-2*(2*i+1-n), n*n)*z for i, z in enumerate(cells)))
         energy.append((cells[0]+cells[-1])**2 + sum(z*z for z in cells[1:-1]))
     mean = sum((a+b)/(2*m) for a,b in zip(moment, moment[1:]))
@@ -62,6 +54,68 @@ def convex_order(values, radius):
     return True
 
 
+def cut_rows(spins, n, m):
+    prefix = [F(0)]
+    for spin in spins:
+        prefix.append(prefix[-1] + spin)
+    return [[(prefix[min(n*m, (i+1)*m-r)] - prefix[max(0, i*m-r)])/m
+             for i in range(n+1)] for r in range(m+1)]
+
+
+def check_additional_cases():
+    n, m = 2, 3
+    count = 0
+    weights = (F(0), F(1), F(-1, 2))
+    increments = [b-a for a, b in zip(weights, weights[1:])]
+    for spins in product((-1, 0, 1), repeat=n*m):
+        if sum(spins):
+            continue
+        count += 1
+        rows = cut_rows(spins, n, m)
+        means = rows[0][:n]
+        values = [sum(w*z for w, z in zip(weights, row)) for row in rows]
+        mean = sum((a+b)/(2*m) for a, b in zip(values, values[1:]))
+        integral = F(0)
+        for k, spin in enumerate(spins):
+            i, j = divmod(k, m)
+            t = F(2*j+1, 2*m)
+            integral += spin*((1-t)*weights[i]+t*weights[i+1])/m
+        drift = sum(e*b for e, b in zip(increments, means))
+        width = abs(drift) + sum(abs(e)*(1-b*b)/2 for e, b in zip(increments, means))
+        if mean != integral or values[-1]-values[0] != drift:
+            raise ValueError("weighted estimator has wrong mean or drift")
+        if not convex_order([v-mean for v in values], width/2):
+            raise ValueError("weighted convex test failed")
+
+        # Compute the zero-padded overlap at both signs of every fine knot up to Delta.
+        density = [F(1+z, 2) for z in spins]
+        def overlap(k):
+            return F(2, n*m)*sum(p*(1-density[j+k]) for j, p in enumerate(density)
+                                  if 0 <= j+k < n*m)
+        disagreements = [overlap(j)+overlap(-j) for j in range(m+1)]
+        central = F(0)
+        for j, (a, b) in enumerate(zip(disagreements, disagreements[1:])):
+            left, right = 1-F(j, m), 1-F(j+1, m)
+            central += (left*a + (left+right)*(a+b) + right*b)/(6*m)
+        if disagreements[-1] > 6*central:
+            raise ValueError("one-bin disagreement exceeds its spacing bound")
+        periodic = [[row[0]+row[-1], *row[1:-1]] for row in rows]
+        energy = sum((a*a+a*b+b*b)/(3*m) for first, second in zip(periodic, periodic[1:])
+                     for a, b in zip(first, second))
+        d = 1-energy/n
+        if not 2*central <= d <= 2*central + F(2, 3*n):
+            raise ValueError("incorrect boundary correction")
+        best = max(periodic, key=lambda row: sum(z*z for z in row))
+        p = [(1+z)/2 for z in best]
+        chosen = set(sorted(range(n), key=p.__getitem__, reverse=True)[:n//2])
+        word = [int(i in chosen) for i in range(n)]
+        error = F(2, n)*sum(abs(y-v) for y, v in zip(word, p))
+        jumps = sum(y != word[(i+1) % n] for i, y in enumerate(word))
+        if error > d or jumps > n*d + 3*n*central + 1:
+            raise ValueError("balanced rounding or jump estimate failed")
+    print(f"Checked interpolation, nonperiodic moments and balanced rounding on {count} cases.")
+
+
 def main():
     tested = 0
     for n, m in ((2, 2), (2, 3), (2, 4), (3, 2), (4, 2), (2, 5), (5, 2)):
@@ -82,7 +136,8 @@ def main():
     values, radius = grid_statistics([1, -1, 1, 1, -1, -1], 3, 2)
     if radius != F(1, 9) or convex_order(values, radius*F(999, 1000)):
         raise ValueError("the sharpness control failed")
-    print(f"Checked all convex tests for {tested} balanced step profiles and all offsets.")
+    print(f"Checked all convex tests in {tested} balanced step-profile cases and at all offsets.")
+    check_additional_cases()
     print("Shrinking the sharp mixed-cell radius of 1/9 by a factor of 999/1000 failed.")
 
 

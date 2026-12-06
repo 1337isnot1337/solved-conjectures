@@ -107,6 +107,37 @@ Indeed $`R(\Omega,s)\le0`$ by the preceding inequalities, and $`R`$ is nonincrea
 
 The [rational checker](check_offset_bound.py) replays the original 19-leaf cover. Eighteen of its bounds already exceed $`P=0.380635951008`$. In the binding interval $`0\le h\le0.000375`$, $`n=500`$, the checker finds $`R(P,s)>0`$ at all eleven points, with its smallest value at $`s=P/27`$. This excludes $`\Omega\le P`$ there. Reflecting the original board reverses $`h`$ and the signed lags while preserving $`\Omega`$, so the cover proves the stated unconditional lower bound. For a discrete coloring of $`2N_0`$ unit cells, the rescaled overlap interpolates linearly between signed difference counts divided by $`N_0`$. Thus its largest count is at least $`\lceil0.380635951008\,N_0\rceil`$ for every $`N_0\ge1`$.
 
+## What a profile with peak at most 0.380636 would look like
+
+At the slightly higher trial cap $`P'=0.380636`$, eighteen source intervals still exceed the cap. Thus $`\lvert h\rvert\le0.000375`$. Reflect the board if necessary for the first interval. Using the same nine pairs and splitting the central-overlap range, the checker proves $`R(P',s)>0`$ throughout $`[0,7/500]`$ and $`[7/200,U_0]`$. At mesh width $`\Delta=2/500`$ every hypothetical profile below or at this cap satisfies
+
+```math
+\frac{7}{500}\lt S_0\lt\frac{7}{200},\qquad
+d\lt\frac{107}{1500}.
+```
+
+The following gives a spatial meaning to this restriction. Some shifted grid of 500 circular bins admits a balanced choice of 250 bins whose indicator differs from $`f`$ by less than $`107/1500`$ in $`L^1[0,2]`$. The chosen bins form at most 44 circular intervals. All these conclusions are necessary conditions for the higher trial cap. Existence at that cap remains open.
+
+Choose a cut with $`d_u\le d`$, and let $`p_i=(1+B_i)/2`$ be the mean of $`f`$ in bin $`i`$. Select the 250 bins with largest $`p_i`$, breaking ties arbitrarily, and denote their indicators by $`x_i`$. Since $`\sum p_i=250`$, the fractional choice with coordinates $`p_i`$ is feasible for the linear maximization of $`\sum_i x_i p_i`$ over the box with that total. The top 250 maximize it, so $`\sum_i x_i p_i\ge\sum_i p_i^2`$. With $`n=500`$,
+
+```math
+\int_0^2\lvert f-x\rvert
+ =\frac{2}{n}\sum_i\lvert p_i-x_i\rvert
+ \le\frac4n\sum_i p_i(1-p_i)=d_u .
+```
+
+To count changes of sign, put $`D(t)=C(t)+C(-t)`$ on the physical interval. For $`s,t\ge0`$, $`D(s+t)\le D(s)+D(t)`$ by the Bernoulli disagreement triangle inequality on the common subinterval and nonnegative extension of the two terms. Subdivide $`[0,\Delta]`$ at two independent uniform points. Each of the three spacings has density $`2T_\Delta(t)`$ for $`0\le t\le\Delta`$. Subadditivity and averaging give $`D(\Delta)\le6S_0`$. [Flash631's spacing argument](https://github.com/flash631/unsolved-science/blob/83d2c4fc87114209e88684c0e25f2a7adbd0f649/submissions/solutions/MATH-10332/artifacts/flash631-continuum-lower/README.md)
+
+For two probabilities $`v,w`$ the disagreement probability $`v(1-w)+w(1-v)`$ bounds $`\lvert v-w\rvert`$. Thus the physical integral of $`\lvert f(t+\Delta)-f(t)\rvert`$ on the shared domain is at most $`D(\Delta)`$. Using the periodic extension for the bins adds at most $`\Delta`$ from the wrapped part. Comparing cell means under this one-bin translation gives $`\sum_i\lvert p_i-p_{i+1}\rvert\le6S_0/\Delta+1`$ with cyclic subscripts. The number $`J`$ of transitions of the selected binary word satisfies
+
+```math
+J\le 2\sum_i\lvert x_i-p_i\rvert+\sum_i\lvert p_i-p_{i+1}\rvert
+   \lt n\,\frac{107}{1500}+3n\,\frac7{200}+1
+   =\frac{535}{6}.
+```
+
+A balanced circular binary word has an even number of transitions. Hence $`J\le88`$ and the selected bins have at most 44 runs. A circular interval crossing the board endpoint becomes two pieces in the usual linear coordinates.
+
 ## Replay and review
 
 Use Python 3.11 or newer. Obtain `cert_global_pure_h_v4.json`, `verify_lower_pure_h_v3.py` and `verify_lower_pure_h_v4.py` from the linked commit in one directory. The checker verifies all three SHA-256 digests before importing the original verifier. From this research directory run
@@ -116,6 +147,6 @@ python3 -I -O -B check_offset_bound.py /path/to/c1b_lower_v4_joint
 python3 -I -O -B check_offset_examples.py
 ```
 
-The first command rejects the new target using the previous variance gain and rejects $`0.380635952`$ using the new gain with the stated nine pairs. Those are controls on this certificate. The [second command](check_offset_examples.py) directly integrates the piecewise linear estimator for balanced binary and fractional step profiles. It checks every convex test on each of 831 examples by minimizing the difference of the two positive-part expectations as a piecewise quadratic. It includes a mixed-cell equality case. The argument for all measurable profiles uses the periodic-primitive proof above.
+The first command rejects the new target using the previous variance gain and rejects $`0.380635952`$ using the new gain with the stated nine pairs. Those are controls on this certificate. The [second command](check_offset_examples.py) directly integrates the piecewise linear estimator for balanced binary and fractional step profiles. It checks every convex test in each of 831 test cases by minimizing the difference of the two positive-part expectations as a piecewise quadratic. It includes a mixed-cell equality case and separately checks weighted estimators, the central-overlap correction and balanced rounding. The argument for all measurable profiles uses the periodic-primitive proof above.
 
 Sonny supplied the random-offset construction and the inherited certificates, flash631 the diagonal identity, signed slack method and lag subadditivity, and J. P. Samar the joint v4 matrices and exact verifier. The proposed addition is the sharp convex-order constraint on deterministic grid profiles and its consequence for the unrestricted constant. The older scope and venue checks are in the campaign review. A December 6 search also checked the catalogue and its open submissions, Samar's releases, the related flash631 submissions, published periodic-spline comparison results, and the larger EinsteinArena lower-bound claim, which its author withdrew. Independent mathematical review of this application and the numerical handoff is outstanding. [Campaign review](review.md) · [Samar's certificate](https://github.com/jsamar/erdos-min-overlap-record/tree/82613bdc4a0e85db099864fa772aac2811fbbe6d/c1b_lower_v4_joint) · [Flash631's prior result](https://github.com/Okidoki9903/unsolved-science/pull/3750) · [EinsteinArena correction](https://einsteinarena.com/problems/erdos-min-overlap/threads/243)

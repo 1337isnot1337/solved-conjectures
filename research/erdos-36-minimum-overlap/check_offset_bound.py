@@ -32,7 +32,7 @@ def variance_gain(s, n):
     return min(gain(2*s), gain(2*s + F(2, 3*n)))
 
 
-def minimum_residual(leaf, base, target, gain):
+def minimum_residual(leaf, base, target, gain, interval=(F(0), CAP)):
     n = leaf["n"]
     mu = [F(x) for x in leaf["mu"]]
     lam = [F(x) for x in leaf["lam"]]
@@ -54,8 +54,10 @@ def minimum_residual(leaf, base, target, gain):
             w * max(0, 2*target - 6*j*s) for j, w in pairs.items())
         return positive_mass*(base - target) + (alpha*gain(s, n) + diagonal)/4 + lag_slack
 
-    knots = {F(0), CAP}
-    knots.update(target/(3*j) for j in pairs if target/(3*j) < CAP)
+    left, right = interval
+    require(0 <= left < right <= CAP, "invalid central-overlap interval")
+    knots = {left, right}
+    knots.update(target/(3*j) for j in pairs if left < target/(3*j) < right)
     margin, point = min((residual(s), s) for s in knots)
     return margin, point, len(knots)
 
@@ -83,6 +85,16 @@ def verify(directory):
     margin, point, count = minimum_residual(leaf, base, TARGET, variance_gain)
     require(count == 11 and margin > 0, "new endpoint certificate failed")
     require(point == TARGET/27, "unexpected limiting central overlap")
+
+    next_cap = F("0.380636")
+    require(all(r["cert_v4_exact_fr"] > next_cap for r in original["leaves"][1:]),
+            "another leaf can reach the inverse-theorem cap")
+    outside = ((F(0), F(7, 500)), (F(7, 200), CAP))
+    for interval in outside:
+        low, location, size = minimum_residual(leaf, base, next_cap, variance_gain, interval)
+        require(low > 0, "inverse central-overlap exclusion failed")
+        print("Excluded S_0 interval", interval, "at", size, "knots. Least residual >=",
+              source.v3.frac_floor_decimal_str(low, 16), "at", location)
 
     # Distinguish the new variance recovery from the one in the source.
     def original_gain(s, n):
