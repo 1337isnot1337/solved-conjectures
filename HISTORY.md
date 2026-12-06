@@ -1,8 +1,12 @@
 # History
 
+## 6 December 2026 — Character estimates for Féray’s permutation word
+
+Lean computes the ordinary character moment of the conditional class product and the original word for every irreducible complex representation. Every irreducible of dimension greater than one has zero moment under the parity law. It derives the word’s total-variation rate and convergence from a parity-coset energy bound, a uniform character bound and the Witten-zeta estimate at exponent one. The three estimates remain hypotheses for the symmetric groups. [Theorems, sources and independent checks](results/feray-conjugate-power-word/MIXING-REDUCTION.md#from-character-estimates-to-the-word-law).
+
 ## 6 December 2026 — Féray’s word law reduced to class-product mixing
 
-Lean identifies the probability of each word value as an average of class-product probabilities and proves that the corresponding parity measures average to uniform. From the uniform estimate on typical classes in Section 2 of the written proof, Lean now derives the total-variation rate and convergence to zero. The class estimate remains an explicit hypothesis. [Conditional mixing theorem and verification](results/feray-conjugate-power-word/MIXING-REDUCTION.md).
+Lean identifies the probability of each word value as an average of class-product probabilities and proves that the corresponding parity measures average to uniform. From the uniform estimate on typical classes in Section 2 of the written proof, Lean now derives the total-variation rate and convergence to zero. At that checkpoint the class estimate was an explicit hypothesis. [Conditional mixing theorem and verification](https://github.com/1337isnot1337/solved-conjectures/blob/688df1e07ccac57740c23805c43dac037c53e44a/results/feray-conjugate-power-word/MIXING-REDUCTION.md).
 
 ## 6 December 2026 — Conditional factor counts and cycle bounds for Féray’s permutation word
 

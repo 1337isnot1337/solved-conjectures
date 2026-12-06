@@ -2,7 +2,7 @@
 
 ## Féray’s conjugate-power word-measure conjectures
 
-Lean counts Féray’s ordered factors conditional on the class of στ and bounds their cycle counts. It also identifies the unconditional word law and derives the total-variation rate and limit from Section 2’s uniform estimate on products of typical conjugacy classes. The representation-theoretic proof of that estimate, the sharp asymptotic and the two cycle limits remain in the written argument. [Conditional theorem and review](../results/feray-conjugate-power-word/MIXING-REDUCTION.md) · [Conditional counts and cycle bounds](../results/feray-conjugate-power-word/FORMALIZATION.md).
+Lean counts Féray’s ordered factors conditional on the class of στ and bounds their cycle counts. Lean identifies the unconditional word law and computes the ordinary character moment of its conditional class-product distribution. Three representation-theoretic inputs suffice for the word’s total-variation rate and limit. The symmetric-group energy, uniform character and Witten-zeta estimates, the sharp asymptotic and the two cycle limits still require formalization. [Conditional theorem and review](../results/feray-conjugate-power-word/MIXING-REDUCTION.md) · [Conditional counts and cycle bounds](../results/feray-conjugate-power-word/FORMALIZATION.md).
 
 ## Bressoud–Goulden’s unimodality conjecture
 

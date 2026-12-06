@@ -38,7 +38,7 @@ An independent review matched the ordered factors and conditioning event to Fér
 
 The moment is 1 in degree zero. In degree one, the event in the probability bound has probability 1 and the stated bound is 2. The cutoff is strict. At degree 16 the identity attains the cutoff and there are no exceptions. At degree 17 the identity is the sole exception. An independent calculation using unsigned Stirling numbers checked both boundaries.
 
-At this checkpoint, the general powers, character and Witten-zeta estimates, parity-coset mixing and averaging, the two limiting cycle laws and the sharp total-variation asymptotic remained in the written proofs. The [subsequent conditional mixing theorem](MIXING-REDUCTION.md) formalizes the averaging step and identifies the class estimate still required for mixing. [Proof](PROOF.md) · [Sharp rate](SHARP-RATE.md) · [Formalization tracking issue #585](https://github.com/1337isnot1337/solved-conjectures/issues/585).
+At this checkpoint, the general powers, character and Witten-zeta estimates, parity-coset mixing and averaging, the two limiting cycle laws and the sharp total-variation asymptotic remained in the written proofs. The [subsequent conditional mixing theorem](MIXING-REDUCTION.md) formalizes the averaging step, computes the class-product character moment and derives the rate from three spectral estimates. [Proof](PROOF.md) · [Sharp rate](SHARP-RATE.md) · [Formalization tracking issue #585](https://github.com/1337isnot1337/solved-conjectures/issues/585).
 
 ## Local verification
 
