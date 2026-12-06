@@ -92,6 +92,18 @@
 // check_4005_power_radii.js, check_4005_power_direct.js and
 // check_4005_power_square.js replace the 4.003 arithmetic in the
 // degree <=2, third, quartic, quintic and sextic discriminant routes.
+// The six-power-column modes require A6!=0, and are used only there.
+// For A6=0 the degree-five triple and boundary replays in
+// check_4005_constant_replays.js instead apply. In a four-root stage
+// U0..3 are small relative to M, hence B=-2D*f_[0..3]+O(delta*M) when
+// the fixed root disk has sufficiently small radius delta. Here |D|~M.
+// Its sixth W jet is -16D+O(delta*M), since A6=0 and
+// f^2-2*f_[0..3]*f=(f-f_[0..3])^2-f_[0..3]^2. The sixth separated-node
+// divided difference forces E<=6(z+mu)-v up to an absorbed constant;
+// the degree-five boundary uses that cap and its zero-free/one-pole
+// contours or the eight-column terminal stop. Five roots here are
+// impossible (U4=10D would also be small). This avoids transferring
+// the A6!=0 normalization into a degree-five component.
 // Use the exact rational p bounds in the power covers. The square
 // sextics use the blended large contour and the r4=.1585 radius;
 // earlier quartic eps comparisons are still valid with the shorter
