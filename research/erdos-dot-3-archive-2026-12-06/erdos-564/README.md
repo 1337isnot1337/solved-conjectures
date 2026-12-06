@@ -33,3 +33,7 @@
 From this directory run each checker with Python 3.12; neighboring files satisfy imports. The [test receipt](CHECKS.log.txt) records the backfill runs. The original compression search is preserved separately from its shorter reproducible certificate. Tests are finite implementation checks; the mathematical arguments and their hypotheses are in the corresponding notes.
 
 In the iid affine model, arbitrary monochromatic sets reach order sqrt(m log m); neither that model nor iid prefix/suffix tables approach the needed O(log m). The exact common alignment dimension guarantee is ceil(m/h), sharpening the earlier ceil(m/(2h−1)). The minimum number of fixed flag outputs permitting injection on directions is m−1, while m are necessary and sufficient to prevent all-unanimous tuples. At that scale an unrestricted rule can encode any direction coloring, so the representation alone cannot settle the conjecture. The remaining promising cases include correlated high-rank joint rules, full difference-plane labels not covered by these obstructions, and adaptive flag selection. The notes distinguish exact finite checks, model-specific barriers, and open steps. Novelty and independent-review gates are not claimed complete.
+
+## New checkpoints
+
+- 18:34 UTC: [Coordinate-permutation XOR rank and random block obstruction](ERDOS-564-PERMUTATION-XOR.md), with [reproducible checks](check_permutation_xor.py).
