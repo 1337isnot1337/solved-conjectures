@@ -63,3 +63,32 @@ The explicit inconsistent row is excluded even by this convex hull. At an extrem
 Indeed the cumulative mass of the initial interval dominates that of $`x`$. The difference on the left integrates that cumulative difference against $`1-y`$. Integrating it against one gives the upper bound. Moving a cell to its other endpoint gives the corresponding bounds by reversal.
 
 The conic constraint applies independently to any pair in the full problem and retains its actual first moments. Intersecting such constraints gives an outer approximation to the joint range of three or more cells. A certificate that this approximation, together with the band equations, determines the sharp eight-band minimum remains to be found.
+
+## Excluding all profiles with the earlier minimizers' cell means
+
+At the means $`a=(1,3,3,1)/4`$ every profile has an eight-band average at least $`1625/4608`$. This exceeds the [eight-band construction](eight-bands.md), whose largest average is $`(148-3\sqrt{11})/392`$. Hence no arrangement at these four cell means can attain the eight-band minimum. Swapping colors reverses the signed bands, giving the same exclusion for the complementary mean vector.
+
+Give the bands indexed $`-4,\ldots,3`$ weights $`(0,0,7,11,11,7,0,0)/36`$, and denote their weighted average by $`B`$. Substitution in the band equations gives
+```math
+216 B=1173/8-\sum_{i\lt j}\bigl(\alpha_{ij}m_i+\beta_{ij}m_j+\gamma_{ij}X_{ij}\bigr).
+```
+The first three numerical columns below give the coefficients. The last gives the sharp maximum of that pair's term at its two means.
+
+| Pair | First moment coefficient | Second moment coefficient | Ordered integral coefficient | Maximum |
+| --- | ---: | ---: | ---: | ---: |
+| 0, 1 | 12 | 4 | 24 | 75/16 |
+| 0, 2 | 21 | 7 | 42 | 525/64 |
+| 0, 3 | 0 | 0 | 0 | 0 |
+| 1, 2 | 6 | 18 | 24 | 747/64 |
+| 1, 3 | 35 | 21 | 42 | 1869/64 |
+| 2, 3 | 20 | 12 | 24 | 267/16 |
+
+For each row the permutation formula above reduces the maximum to 24 univariate quadratics on an explicit closed rational interval. The verifier recovers each quadratic from its two endpoints and midpoint, checks an additional point, and compares both endpoints and every interior maximum with exact fractions. It also checks the displayed affine identity on zero and every coordinate vector in the four moments and six independent ordered integrals. The interval and the order yielding the maxima are reproducible directly from the proof. [Exact certificate](check_joint_moments.py)
+
+Subtracting the six maxima and dividing by 216 gives $`B\ge1625/4608=0.3526475694\ldots`$. For the strict comparison it suffices to use $`\sqrt{11}>33/10`$ and $`1381/3920\lt1625/4608`$. The weights are nonnegative and sum to one, so the largest band is at least $`B`$. This lower bound concerns the specified cell means. A proof covering the whole simplex of balanced means remains open.
+
+The exclusion also holds on a neighborhood. For any two profiles $`f,\widetilde f`$ with respective complements $`g,\widetilde g`$ the difference of overlaps at lag $`s`$ is
+```math
+\int (f-\widetilde f)(x)\bigl(g(x+s)-\widetilde f(x-s)\bigr)\,dx.
+```
+The second factor has magnitude at most one. To change means from $`a'`$ to $`a`$, add a suitable fraction of the missing density or remove a suitable fraction of the first color on each cell. This has total $`L^1`$ cost $`\tfrac12\sum_i\lvert a_i-a'_i\rvert`$. It follows that every balanced $`a'`$ for which that cost is less than $`1625/4608-(148-3\sqrt{11})/392`$ is also excluded.
