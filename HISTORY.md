@@ -1,8 +1,8 @@
 # History
 
-## 6 December 2026 — Conditional factor counts for Féray’s permutation word
+## 6 December 2026 — Conditional factor counts and cycle bounds for Féray’s permutation word
 
-Lean verifies the exact word identity and counts the ordered permutation pairs producing each pair of factors after fixing the conjugacy class of στ. This formalizes the finite conditional-independence step of the published proof. The two cycle limits and the sharp total-variation asymptotic retain their written proofs. [Lean theorems and independent review](results/feray-conjugate-power-word/FORMALIZATION.md).
+Lean verifies the word identity and counts the ordered permutation pairs producing each pair of factors after fixing the conjugacy class of στ. It also verifies the exponential cycle moment of a uniform permutation and bounds the probability that either factor of the original word exceeds its cycle cutoff. The representation-theoretic mixing proof, sharp total-variation asymptotic and two cycle limits remain written results. [Lean theorems and independent review](results/feray-conjugate-power-word/FORMALIZATION.md).
 
 ## 3 December 2026 — The Németh–Seberry–Shu middle-density refinement in Lean
 

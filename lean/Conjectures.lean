@@ -1,5 +1,10 @@
 import Conjectures.FerayConjugatePowerWordFibers
 import Conjectures.FerayConjugatePowerWordCounting
+import Conjectures.FerayWordCycleFixedSubsets
+import Conjectures.FerayWordSubsetOrbits
+import Conjectures.FerayWordCycleTail
+import Conjectures.FerayWordFactorCycles
+import Conjectures.FerayWordInputTail
 import Conjectures.ByrneTaitOddSidon
 import Conjectures.SaganWilsonPlacticMode
 import Conjectures.SaganWilsonPlacticModeAlphabet
