@@ -3,10 +3,10 @@
 // Source: Chan, https://arxiv.org/pdf/2310.08448, Lemma 1, (7), (12), Proposition 2.
 // This does not address the larger Case 2 band or prove a higher moment.
 //
-// Fix 4 <= gamma < 83/20. Put
-//   s=(gamma-1)/3+(83-20*gamma)/102,
-//   A=21-13*s, B=gamma-1+4*s.
-// Then 3s>gamma-1, A>B>0, 1<=s<=21/20. Choose any h_c in (1/A,1/B).
+// Fix 4 <= gamma < 55/13. Put
+//   s=(gamma-1)/3+(110-26*gamma)/138,
+//   A=28-19*s, B=gamma-1+4*s.
+// Then 3s>gamma-1, A>B>0, 1<=s<14/13. Choose any h_c in (1/A,1/B).
 // Large P>=H^s: (12) is O(X/[H^(gamma-3) log^6 H]) because
 // H^(3s-gamma+1) eventually beats log^3 H and log P >= log H.
 // For low P<=H^s, separate gaps that admit this prime bin as a witness.
@@ -31,34 +31,35 @@
 // multiple of H changes no estimate. Endpoints can be restricted to [X/2,X]
 // and the argument only uses first positions in an interval of length O(X).
 //
-// For h>=h_c at low P, use Chan Proposition 2 with derivative order r=6,
-// applied to n/u^2 with lambda_6 ~ X/P^8, strip tolerance H/P^2.
-// The three terms are X^(1/21) P^(13/21), H^(1/10) P^(4/5),
-// H^(1/5)P/X^(1/5), plus 1. Their ratios to H have a fixed power
-// saving since h_c*A>1, s<=21/20, h<=.201. So there are no witnesses here.
+// For h>=h_c at low P, use Chan Proposition 2 with derivative order r=7,
+// applied to n/u^2 with lambda_7 ~ X/P^9, strip tolerance H/P^2.
+// The three terms are X^(1/28) P^(19/28), H^(1/15) P^(13/15),
+// H^(1/6)P/X^(1/6), plus 1. Their ratios to H have a fixed power
+// saving since h_c*A>1, s<14/13, h<=.201. So there are no witnesses here.
 // To apply this inside Huxley's argument, first count/discard the gaps with
 // a low-prime-bin witness directly, then use the usual high-bin (7) witness
 // on the remainder. No stronger version of (12) at low P is implied.
 // This eliminates the Case 3 comparison barrier for every fixed gamma in
-// [4,83/20); it does not handle other strip estimates above four.
+// [4,55/13); it does not handle other strip estimates above four.
 
 "use strict";
-const n = 1000000n;
+const n=1000000n;
 let count=0;
-for(let g=4n*n;g<4150000n;g+=1n){
- const d=102n*n;
- const s=34n*(g-n)+83n*n-20n*g;
- const A=21n*d-13n*s, B=102n*(g-n)+4n*s;
- if(!(s>=d && 20n*s<=21n*d && 3n*s>102n*(g-n) &&
-      A>B && B>0n && 9n*d>8n*s &&
-      201n*(5n*s-4n*d)<1000n*d))throw Error(String(g));
- // h_c=(A+B)*d/(2*A*B) gives h_c*(A/d)>1 and h_c*(B/d)<1.
+function verify(g,m){
+ const d=138n*m;
+ const s=46n*(g-m)+110n*m-26n*g;
+ const A=28n*d-19n*s, B=138n*(g-m)+4n*s;
+ if(!(s>=d && 13n*s<14n*d && 3n*s>138n*(g-m) &&
+      A>B && B>0n && 14n*d>13n*s &&
+      201n*(6n*s-5n*d)<1000n*d))throw Error(String(g));
  const hNum=(A+B)*d,hDen=2n*A*B;
  if(!(hNum*A>d*hDen && hNum*B<d*hDen &&
       1000n*hNum<201n*hDen && hNum>0n))throw Error("switch");
- count++;
 }
-// The display inequalities in A,B,s are affine in gamma. At the open
-// endpoint A=B and 3s=gamma-1; the strict gaps are proportional to 83-20 gamma.
+for(let g=4n*n;13n*g<55n*n;g++){verify(g,n);count++;}
+verify(55n*n-1n,13n*n);
+// All displayed inequalities except the choice of h_c are affine in gamma.
+// At gamma=55/13 the two strict gaps become equalities, and s=14/13.
+// h_c=(A+B)d/(2AB) is strictly between d/A and d/B for every valid gamma.
 // The finite loop is a replay check, not a discretization assumption.
-console.log({exactRationalCheckpoints:count,exclusiveUpper:"83/20"});
+console.log({exactRationalCheckpoints:count+1,exclusiveUpper:"55/13"});
