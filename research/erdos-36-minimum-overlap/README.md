@@ -2,7 +2,7 @@
 
 Research checkpoint for [Erdős problem 36](https://www.erdosproblems.com/36), December 6, 2026. The exact minimum-overlap constant remains open. This note gives a test for improving a *given* grid profile. It applies to bounded changes of arbitrary shape that preserve the mean in each cell and are odd about that cell's midpoint. Each cell may have its own shape. The test uses only the original grid, including when a peak extends across an entire interval of shifts.
 
-The [asymmetric refinement](asymmetric-refinement.md) gives a twelve-cell example beyond this test and characterizes when all active integer shifts and plateau averages can be lowered together. For the unrestricted problem, [finite lag averages](lag-bands.md) give a convergent sequence of lower bounds. The first [four-band minimum and its equality cases](four-bands.md) can be determined exactly.
+The [asymmetric refinement](asymmetric-refinement.md) gives a twelve-cell example beyond this test and characterizes when all active integer shifts and plateau averages can be lowered together. For the unrestricted problem, [finite lag averages](lag-bands.md) give a convergent sequence of lower bounds. The first [four-band minimum and its equality cases](four-bands.md) can be determined exactly. An [eight-band trial profile](eight-bands.md) and the [sharp constraints for two cells](two-cell-inequalities.md) address the next level.
 
 ## The target and the choice of approach
 
