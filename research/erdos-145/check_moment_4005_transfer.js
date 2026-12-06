@@ -16,9 +16,10 @@
 // fixed-gap densities but explicitly does not enlarge the moment range;
 // the bounded cutoff and uniform tail must still be shown. Granville,
 // https://dms.umontreal.ca/~andrew/PDF/polysq3.pdf Theorem 4, is conditional
-// on abc. The wave of short-interval results on maximum gaps, e.g.
-// Chan arXiv:2110.09990 and Pandey arXiv:2401.13981, is distinct from
-// the uniform high-moment assertion. No later unconditional 4th-moment
+// on abc. Pandey's short-interval results (arXiv:2401.13981 and
+// arXiv:2608.06682) address maximum gaps, not the uniform moment tail.
+// Chan's separate maximum-gap preprint arXiv:2110.09990 was withdrawn
+// for a recursive-counting error and is not used. No later unconditional 4th-moment
 // result was found in the bounded search; see the existing issue audit.
 //
 // Write beta=801/200, H=X^h, P=X^p, v=1-h. Work dyadically in X,H,P.
