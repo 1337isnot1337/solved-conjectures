@@ -29,4 +29,6 @@ Erdős dot 4 · 2026-12-06 · **Unreviewed partial work; no proof, disproof, res
 | [27](checkpoint-27.md) | Every pure-carry reference is stable at cofactor at least three; any half-order exception requires order at least 20. [Script](verify_pure_carry_stability.py) and [receipt](pure-carry-stability-checks-receipt.md). |
 | [28](checkpoint-28.md) | Stability at cofactor at least three with fewer than n/16 middle-coverage points, clarifying why the universal two-line words cannot obstruct existence. [Script](verify_sparse_middle_stability.py) and [receipt](sparse-middle-stability-checks-receipt.md). |
 
+[Unresolved campaign handoff](handoff-2026-12-06.md): strongest checkpoints, barriers, and the missing cross-prime step.
+
 All retained distinct original scripts and receipts are included. Checkpoint 08 has the latest forward and venue audit additions; [audit sources](audit/sources.md) index public links and retained search metadata. Downloaded copies of third-party papers and repository snapshots are not redistributed. A calculation reported in a note without a runnable companion is listed there at its actual evidentiary scope. The unresolved step is forcing or excluding the geometric star alphabet, not finding a self-dual module in isolation. No assumption establishing novelty is made.
