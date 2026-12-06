@@ -53,6 +53,12 @@ Read a block from the highest power down, dividing by its highest power at the s
 ```
 centers. Choose an actual word for each. If the highest differing block of two tuples lies above $`J`$, its disjoint translates distinguish the sums whatever choices were made in the earlier blocks. If it lies at or below $`J`$, the independent positions distinguish the sums. As $`\log(2+y/\sqrt r)/y`$ decreases for $`y>0`$, this proves (1). For a prime reduction $`\alpha\mapsto x`$, the same finite product remains injective whenever $`p>N^d e^{(N-1)H}`$ for $`N=t(t+1)/2`$; the norm of every nonzero signed difference at that width is smaller than $`p`$.
 
+The same proof gives a longer initial range. Fix $`0<\kappa<1/4`$ and let $`J'`$ be maximal with $`J'(J'+1)/2\le\kappa d\log(1/H)/H`$. The finite-horizon theorem supplies the initial independent block alphabets at rate $`H`$, since $`Hd\to\infty`$. Every one of their binary words fits in the tail ball used for later blocks. Thus (1) also holds with $`J'`$ in place of $`J`$. In particular a projection with $`s=(1-o(1))H`$ suffices for the sharp first-order rate under the weaker bound
+```math
+ r\log(2+J'/\sqrt r)=o\!\left(\sqrt{dH\log(1/H)}\right).
+```
+[Finite-horizon theorem and sharp threshold in a repeating basis](the-finite-horizon-for-independent-binary-blocks-in-a-repeating-basis.md)
+
 ## An estimate using the individual directions of the past words
 
 In the same coordinates put $`D_m=I-A^m(A^{\mathsf T})^m`$ and let its eigenvalues be $`\lambda_1,\ldots,\lambda_r`$. All differences of earlier words before applying $`A^j`$ lie in $`E=2\sqrt m\,D_m^{1/2} B`$, by the finite Gramian identity and $`\gamma\le1`$. A sharper loss in the logarithmic count for block $`j`$ is
