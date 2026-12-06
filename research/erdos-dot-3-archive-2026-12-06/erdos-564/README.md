@@ -41,3 +41,4 @@ In the iid affine model, arbitrary monochromatic sets reach order sqrt(m log m);
 - 19:02 UTC: [Sharp iid two-node prefix exponent](ERDOS-564-TWO-NODE-IID.md), with [checks](check_two_node_iid.py).
 - 19:02 UTC: [Deterministic two-node prefix obstruction](ERDOS-564-TWO-NODE-DETERMINISTIC.md), with [checks](check_two_node_deterministic.py).
 - 19:19 UTC: [Sharp iid full-singleton threshold](ERDOS-564-FULL-SINGLETON-IID.md), with [checks](check_full_singleton_iid.py).
+- 19:33 UTC: [Deterministic obstruction for depth-indexed affine singleton queries](ERDOS-564-DEPTH-AFFINE-SINGLETON.md), with [checks](check_depth_affine_singleton.py).
