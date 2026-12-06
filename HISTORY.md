@@ -1,5 +1,9 @@
 # History
 
+## 6 December 2026 — Conditional factor counts and cycle bounds for Féray’s permutation word
+
+Lean verifies the word identity and counts the ordered permutation pairs producing each pair of factors after fixing the conjugacy class of στ. It also verifies the exponential cycle moment of a uniform permutation and bounds the probability that either factor of the original word exceeds its cycle cutoff. The representation-theoretic mixing proof, sharp total-variation asymptotic and two cycle limits remain written results. [Lean theorems and independent review](results/feray-conjugate-power-word/FORMALIZATION.md).
+
 ## 3 December 2026 — The Németh–Seberry–Shu middle-density refinement in Lean
 
 Ricardo Pinho completed the Lean proof of the per-row refinement by Cinna Davis and GPT-6.2 Astra. The formalization constructs the numbered-core injection, derives the uniform permanent estimate and proves linear per-row counts for all sufficiently large prime orders. [Theorem and verification](results/nemeth-seberry-shu/FORMALIZATION.md#middle-density-per-row-theorem).
