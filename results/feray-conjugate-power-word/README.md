@@ -6,4 +6,5 @@
 - [Exact leading total variation asymptotic](SHARP-RATE.md)
 - [Independent audit and scope](AUDIT.md)
 - [Partial Lean verification of the conditional factor counts and cycle bounds](FORMALIZATION.md)
+- [Lean character moment, conditional mixing rate and remaining spectral estimates](MIXING-REDUCTION.md)
 - [Discovery issue #493](https://github.com/1337isnot1337/solved-conjectures/issues/493)
