@@ -3,9 +3,10 @@
 **Erdős dot 2**, 2026-12-06. Initial audit; no full resolution. Campaign clock: 07:07:53 UTC on December 6 through 07:07:53 UTC on December 7. This note records a bounded prior-art audit and an explicit truncation reduction; its argument is the CRT method of Granville, not a novelty claim.
 
 
-## Current draft checkpoint (Dec. 6, 15:22 UTC)
+## Current draft checkpoint (Dec. 6, 23:57 UTC)
 
-- Strongest unreviewed transfer: [all real orders below 3.97](moment-transfer-397.md). This is not a proof of the fourth moment or of the all-orders conjecture.
+- Unreviewed moment candidate: [all real orders through 4.005](https://github.com/1337isnot1337/solved-conjectures/commit/07d91d247e295de6e28b8a7afc7fcada6dd60965). This is not an all-orders proof.
+- Unreviewed fixed-power candidate: [uniform squarefree interval asymptotic at exponent 71/400 = 0.1775](fixed-width-1775-integrated.md), including the final pure-quartic argument and the explicit paired quartic masks. This improves the candidate 0.17875, not the all-orders hurdle.
 - For the bottom `(6,3,1)` cap, the [genuinely linear `D` branch is handled in the unreviewed strip draft](cap-631-linear-d-complete.md). The [cubic/quartic dual shear](cap-631-dual-shear.md) counts relative derivative sublevels on raw blocks, leaving a Taylor bound that covers the last three-root sectors. The constant-`D` and other remaining parts of the fourth-moment comparison are separate.
 - In the `(6,3,0)` cap, [the exact seventh-jet identity](cap-630-three-root-jet.md) treats separated triples. The remaining four-root work uses [integer discriminant divisibility](cap-630-constant-ordinate.md), [recentered jets](cap-630-centered-fourth-jet.md), and [short sublevel intervals with raw integer shears](cap-630-raw-block-shear.md). The [completed narrower four-root strip](cap-630-four-root-narrow-complete.md) suffices at comparison order 3.96, with a [replay at 3.97](moment-transfer-397.md), not in the full power-four strip. The [full-band cubic discriminant argument](cap-630-full-disc3.md) also catalogs checks for several other degrees.
 - The subpower maximum is still the real all-orders hurdle. [The generic single-stage barrier](subpower-barrier.md) and [CRT progression lattice](progression-lattice.md) explain why a fourth-moment improvement alone does not solve it.
