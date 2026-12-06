@@ -5,16 +5,16 @@
 ## Exterior bound and initial anchors
 
 Every piece through $`x`$ has $`3\mid t`$. The family $`64\cdot5^j,\ j\ge1`$, is absent: any such piece would be an exterior singleton at $`y`$, giving a pure 5-power there, and consequently every piece at $`y`$ would have local index divisible by 5. With $`W=W_5(D_0)`$, the singleton pool at $`y`$ then has weight at most $`W`$; the exterior-only pair pool $`d=96r`$ has local index $`3r`$, giving $`W/3`$. An edge crossing $`y`$, with row $`96q`$ and local index $`3q`$, is counted in the same pair pool at identical weight. Four-point crossings $`d=48q`$ with $`q`$ even are dominated by a pair in the same row $`96(q/2)`$; odd $`q`$ contribute at most $`1/8`$, because $`5\mid q`$. For a pair/singleton overlap $`d=192s`$ with $`5\mid s`$, $`s,2s\in D_0`$, the smaller pair weight $`1/(6s)`$ is duplicate. Deducting these copies gives
-\[
+```math
  W+W/3+1/8-(W-12/209)/6<1 .
-\]
+```
 The deduction remains valid since potentially overlapping even crossings have no higher weight than the pair. This proves the omission.
 
 All parts except the pure-2 anchors are in $`6D_5`$, with the possible exception of exterior singletons at $`y`$. For a singleton write $`d=64r`$, $`r=2^u3^v5^w\in D_0`$. If $`v=0`$, the row has $`u,w\ge1`$ (index 64 is absent and pure 5 was excluded); the weight at scale $`r`$ is $`1/4-1/19=15/76`$. If $`v\ge1`$, the row is outside $`6D_5`$ only for the two highest $`u`$-levels; their weight at scale $`r`$ is $`3(1/11)(20/19)=60/209`$. Therefore the global excess is at most
-\[
+```math
  F=15/32+w(D_5)/6-1+(15/76+60/209)/64
  =0.0953386662\ldots .
-\]
+```
 As before, $`F_d`$ denotes omission of $`d\cdot5^j,\ j\ge1`$, costing $`1/(4d)`$.
 
 Index 12 is forced by the [first envelope](a5-sixth-factor-of-two-order64-first-envelopes.md); here also $`F-1/12<1/24,1/18`$ forces 24 and 18 if 12 is missing, giving $`F_6`$ and contradiction. If no $`2\cdot3^s,\ s\ge2`$, occurs, the same debit $`1/12`$ forces 24,36,48. The [two-pure-point argument](a5-sixth-factor-of-two-order64-both-exterior-three-impossible.md) now applies verbatim on $`E`$: if a $`6\cdot5^j`$ piece occurs, the universal masks of 12,24,48 must be disjoint and the index 36 piece has fewer than 16 points available. Thus $`F_6`$ and contradiction. Having some $`2\cdot3^s,\ s\ge2`$, along with 12, proves $`F_6`$ by the opposite-arm test. The excess $`F-1/24<1/18`$ forces 18.

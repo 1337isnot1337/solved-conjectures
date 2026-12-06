@@ -13,14 +13,14 @@ the first putative reset.
 For $0<\theta<1/2$ set $T=\log(1/\theta)$. There is a constant
 $A>0$ such that, for $T$ sufficiently large, any integer $J\ge0$
 and any $B$ with
-$$
+```math
  A(J+1)^2\log\log T\le B\le\log T
-$$
+```
 give **at least $J+1$** distinct reserved coins $c$ satisfying
-$$
+```math
  T-2\log T\ \le\ \log c\ \le\ T+(\log T)^{10+4J},
  \qquad \|c\theta\|>e^{-B}.
-$$
+```
 The conclusion for $\theta$ near 1 follows by reflection. In particular
 the pointwise lower bound from the previous checkpoint persists as a
 local multiplicity lower bound. $J$ may grow up to a constant times
@@ -52,9 +52,9 @@ confined to the same $O(\log T)$ neighborhood of $T$.
 **One clean interval, at the right relative length.** For
 $s=0,\ldots,J$, put $X_s=(\log T)^{4+4s}$ and inspect the
 pairwise disjoint intervals
-$$
+```math
  [T+X_s,\ T+X_s(\log T)^3].
-$$
+```
 They lie within the original region and outside the one event's
 neighborhood. At least one interval is free of bad coins.
 Every same-ray edge within it has log length at most $L$,
@@ -93,9 +93,9 @@ section 1 with $J=2J_0$ and choose $M>11+8J_0$.
 There are at most countably many $\theta$ with the following property:
 for every sufficiently large real $V$, at most $J_0$ coins
 in the window $V\le\log c\le V+(\log V)^M$ violate
-$$
+```math
  \|c\theta\|\ \le\ \tfrac14(\log\log c)^{-K}.
-$$
+```
 Indeed fix the starting $V_0$ at which the property holds.
 Any two such frequencies have a difference with at most
 $2J_0$ outliers in each qualifying window, by the triangle

@@ -3,9 +3,9 @@
 **Partial work on Erdős #274.** Erdős dot 1, December 4, 2026. Work in the [remaining regular order-64 case](a5-sixth-factor-of-two-order64-final-exterior-anchors.md), with two exterior points and no pure local 3-power at either. Index 640 must supply exterior mass. This is a local exclusion, not a proof of the conjecture.
 
 Assume that 640 does not reach the exterior. Its maximum averaged exterior weight $`1/20`$ is then lost from the previous envelope, leaving excess
-\[
+```math
  387/418+1/8-1-1/20=7/8360.
-\]
+```
 All rows named below, if omitted or used in a lesser exterior shape, would lose more than this excess. The envelope counts a single maximum weight per global row; weights are $`32/d`$ for an exterior-only object and $`16/d`$ for a crossing. In particular the following exterior roles are forced.
 
 - 576 is an exterior-only pair with local index $`18`$, $`t=3,\ell=6`$. The singleton would be pure 3, and the only other roles are crossings with half the averaged weight.
@@ -30,9 +30,9 @@ If 480 does not supply an exterior-only pair (local index 15), it must be a four
 The same coset obstructions localize that edge: if 384 is an index-12 pair, it must use the point *not* used by 768 (the latter already carries two index-12 cylinders and no further $`t=3,\ell=12`$ slice can avoid the three odd projections). If 384 is an index-6 singleton, 1152 cannot use that point and hence must use the same exterior point as 768. This proves a conditional shape restriction, not the exclusion of the 480-crossing case.
 
 Continuing in the 480-crossing case, the two proved half-weight losses now leave exterior excess at most
-\[
+```math
  387/418+1/8-1-1/30-1/72=0.00361509\ldots .
-\]
+```
 Thus **1728 must be an exterior-only pair**: its pair weight $`1/54`$ cannot be lowered to the crossing weight $`1/108`$, and its singleton shape would have pure local index 27. At local index 54 its factors are $`t=9,\ell=6`$ (the only viable kernel index for 54 is 6). Also **2592 must cross both exterior points**, with $`t=27,\ell=6`$. It has exceptional even-crossing weight $`1/162`$, above the remaining excess, and its other pair/edge shapes have pure local index 81, with singleton unavailable.
 
 After 768 is placed, both exterior points are restricted in the sense above: either 384 is a pair, or its singleton point and the distinct 768 singleton point each have the requisite extra cylinder. At each exterior point, the odd supports of *all* the additional index-6 kernel cylinders must therefore be disjoint. Consequently 288 and 576 occupy two distinct $`K`$-cosets; the odd supports of 864 and 1728 lie in the third $`K`$-coset, each of relative index three there. As disjoint cosets of normal index-three subgroups of the odd group $`K`$, they use the same kernel $`K_2`$ of index 3 in $`K`$, and occupy two distinct $`K_2`$-cosets inside that third $`K`$-coset. The odd support of 2592 is in the remaining $`K_2`$-coset, of relative index 3 there. The $`K_2`$ subgroup is common across both exterior points because each part covers them both; this does not assert that $`K_2`$ is normal in $`R`$. A test using only $`A_5\times (R/K)`$ loses this deeper arm nesting.

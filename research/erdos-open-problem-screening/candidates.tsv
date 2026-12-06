@@ -5,7 +5,6 @@ number	forum_posts	proof_claims	prize	tags	link	notes
 17	1	0	no	number theory, primes	https://www.erdosproblems.com/17	open in formal-conjectures: erdos_17
 18	7	4	$250	number theory, divisors, factorials	https://www.erdosproblems.com/18	open in formal-conjectures: erdos_18a, erdos_18b, erdos_18c
 30	9	2	$1000	number theory, sidon sets, additive combinatorics	https://www.erdosproblems.com/30	open in formal-conjectures: erdos_30, erdos_30.variants.O_one
-36	7	2	no	number theory, additive combinatorics	https://www.erdosproblems.com/36	open in formal-conjectures: erdos_36.variants.lower, erdos_36.variants.upper, erdos_36
 77	3	0	$250	graph theory, ramsey theory	https://www.erdosproblems.com/77	open in formal-conjectures: erdos_77
 102	0	0	no	geometry	https://www.erdosproblems.com/102	open in formal-conjectures: erdos_102, erdos_102.variants.five
 103	2	0	no	geometry, distances	https://www.erdosproblems.com/103	open in formal-conjectures: erdos_103, erdos_103.variants.two_le

@@ -10,10 +10,10 @@ A remaining part can meet $`E_i`$ in precisely one of the following styles (the 
 3. **$`Z`$-edge:** its $`B`$-index is divisible by 3, but it meets both $`E_i`$ and $`Z`$ within its layer. Its $`A_4`$-projection consists of exactly two fibers, one in $`E_i`$ and one in $`Z`$: an order-four projection would hit the index-4 fiber, and an order-one projection could not cross. It occupies equally many points in its two fibers, thus at most two in each, or at most one if 64 occurs. Its $`B`$-index is therefore at least 48 or 96, respectively. Half its mass is in $`E_i`$ and its induced index there is $`d/3`$.
 
 Projection intersections used here are cosets of subgroup intersections, so restriction to the full preimage of $`E_i`$ gives an actual coset partition of a group with normal $`A_5^k`$ and smooth quotient of 2-part 32. It cannot consist of one part: a contained part filling the half would have global index 6 already used, and boundary pieces have too few projected points in the half. By the [2-part-32 theorem](a5-quotient-at-most-five-factors-of-two.md), this induced partition has a repeated index in each free half. Within a style the local indices are distinct because the global indices are. Thus with $`d_{\rm in},d_{\rm cross},d_{\rm edge}`$ the original indices from the indicated styles, at least one equation
-\[
+```math
  d_{\rm in}=3d_{\rm cross},\qquad d_{\rm in}=2d_{\rm edge},
  \qquad 3d_{\rm cross}=2d_{\rm edge}
-\]
+```
 is realized at each of $`E_1,E_2`$. In particular, if neither half has a $`Z`$-edge, there must be at least **two distinct cross-layer visiting parts**. A single cross-layer row would otherwise require the same companion global index $`3d_{\rm cross}`$ twice, one contained in each half. This introduces a constraint not visible from the layer-footprint mass envelope alone.
 
 **Computation checkpoint.** The hosted GAP/SmallGrp pass scanning all order-192 groups and their normal kernels timed out at the connector (`-32603: MCP request timed out`) for both the A4 and the S4 target quotient. No complete census or exclusion is inferred from those calls. The results above and the S4 footprint table use only the structural subgroup arguments. A next census attempt should partition the group IDs or classify candidate normal Sylow subgroups and order-three actions first.

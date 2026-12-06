@@ -5,10 +5,10 @@
 Any such row must project at $`h=6`$, with the same full projected mask as 18 and 54. Write $`D`$ for the normal index-three subgroup of the odd group cut out by universal-relative index 18, in fixed right-subgroup coordinates. All other rows on its mask choose a complementary $`D`$-arm at each point. The proposed row has $`3\mid t`$ and $`v_3(t)\in\{1,2\}`$.
 
 **If $`v_3(t)=1`$**, then $`\ell`$ is three times a power of five. Select its $`D`$-arm at each point to obtain a region of mass $`1/18`$. Inside that arm a 5-free visitor must have its $`\ell`$ divisible by 3 by coprimality, hence also by 2 by the monoid inequalities. The upper bound in the [index-36 arm calculation](a5-sixth-factor-of-two-order192-s4-ray36-relative-arms.md) therefore applies as well. It can now debit the excluded index-36 times-five ray from the 5-divisible pool and remove the contribution $`1/108`$ from the 5-free pool: 108, if present, has $`\ell=1`$. The mass is at most
-\[
+```math
  W_5(D_5)/18-1/72-1/144+W_5(D_1)/96+1/36+1/864-1/108
  <1/18.
-\]
+```
 This is impossible.
 
 **If $`v_3(t)=2`$**, then $`\ell`$ is a 5-power. Suppose the proposed row chooses the same $`D`$-arm as 54 at even one projected point. The odd subgroup of 54, denoted $`D'`$, is a normal index-three subgroup of $`D`$. At the common point the odd subgroup $`U`$ of the proposed row is contained in $`D'`$: otherwise its coset would meet the universal-relative 54 part within that $`D`$-arm. As $`U`$ is the same in every fiber in right-subgroup coordinates, select the proposed row's whole $`D'`$-arm at every point of the index-18 mask. This is a region of mass $`1/54`$. Every visitor is 5-divisible, since the proposed row in that finer arm has both relative factors powers of 5.
@@ -20,10 +20,10 @@ All indices in # The index-54 times-five ray is absent in both S4 shapes
 Any such row must project at $`h=6`$, with the same full projected mask as 18 and 54. Write $`D`$ for the normal index-three subgroup of the odd group cut out by universal-relative index 18, in fixed right-subgroup coordinates. All other rows on its mask choose a complementary $`D`$-arm at each point. The proposed row has $`3\mid t`$ and $`v_3(t)\in\{1,2\}`$.
 
 **If $`v_3(t)=1`$**, then $`\ell`$ is three times a power of five. Select its $`D`$-arm at each point to obtain a region of mass $`1/18`$. Inside that arm a 5-free visitor must have its $`\ell`$ divisible by 3 by coprimality, hence also by 2 by the monoid inequalities. The upper bound in the [index-36 arm calculation](a5-sixth-factor-of-two-order192-s4-ray36-relative-arms.md) therefore applies as well. It can now debit the excluded index-36 times-five ray from the 5-divisible pool and remove the contribution $`1/108`$ from the 5-free pool: 108, if present, has $`\ell=1`$. The mass is at most
-\[
+```math
  W_5(D_5)/18-1/72-1/144+W_5(D_1)/96+1/36+1/864-1/108
  <1/18.
-\]
+```
 This is impossible.
 
 **If $`v_3(t)=2`$**, then $`\ell`$ is a 5-power. Suppose the proposed row chooses the same $`D`$-arm as 54 at even one projected point. The odd subgroup of 54, denoted $`D'`$, is a normal index-three subgroup of $`D`$. At the common point the odd subgroup $`U`$ of the proposed row is contained in $`D'`$: otherwise its coset would meet the universal-relative 54 part within that $`D`$-arm. As $`U`$ is the same in every fiber in right-subgroup coordinates, select the proposed row's whole $`D'`$-arm at every point of the index-18 mask. This is a region of mass $`1/54`$. Every visitor is 5-divisible, since the proposed row in that finer arm has both relative factors powers of 5.
@@ -35,10 +35,10 @@ This is impossible.
 Any such row must project at $`h=6`$, with the same full projected mask as 18 and 54. Write $`D`$ for the normal index-three subgroup of the odd group cut out by universal-relative index 18, in fixed right-subgroup coordinates. All other rows on its mask choose a complementary $`D`$-arm at each point. The proposed row has $`3\mid t`$ and $`v_3(t)\in\{1,2\}`$.
 
 **If $`v_3(t)=1`$**, then $`\ell`$ is three times a power of five. Select its $`D`$-arm at each point to obtain a region of mass $`1/18`$. Inside that arm a 5-free visitor must have its $`\ell`$ divisible by 3 by coprimality, hence also by 2 by the monoid inequalities. The upper bound in the [index-36 arm calculation](a5-sixth-factor-of-two-order192-s4-ray36-relative-arms.md) therefore applies as well. It can now debit the excluded index-36 times-five ray from the 5-divisible pool and remove the contribution $`1/108`$ from the 5-free pool: 108, if present, has $`\ell=1`$. The mass is at most
-\[
+```math
  W_5(D_5)/18-1/72-1/144+W_5(D_1)/96+1/36+1/864-1/108
  <1/18.
-\]
+```
 This is impossible.
 
 **If $`v_3(t)=2`$**, then $`\ell`$ is a 5-power. Suppose the proposed row chooses the same $`D`$-arm as 54 at even one projected point. The odd subgroup of 54, denoted $`D'`$, is a normal index-three subgroup of $`D`$. At the common point the odd subgroup $`U`$ of the proposed row is contained in $`D'`$: otherwise its coset would meet the universal-relative 54 part within that $`D`$-arm. As $`U`$ is the same in every fiber in right-subgroup coordinates, select the proposed row's whole $`D'`$-arm at every point of the index-18 mask. This is a region of mass $`1/54`$. Every visitor is 5-divisible, since the proposed row in that finer arm has both relative factors powers of 5.
@@ -50,10 +50,10 @@ W_5(D_5)/54`$. For 3-valuation # The index-54 times-five ray is absent in both S
 Any such row must project at $`h=6`$, with the same full projected mask as 18 and 54. Write $`D`$ for the normal index-three subgroup of the odd group cut out by universal-relative index 18, in fixed right-subgroup coordinates. All other rows on its mask choose a complementary $`D`$-arm at each point. The proposed row has $`3\mid t`$ and $`v_3(t)\in\{1,2\}`$.
 
 **If $`v_3(t)=1`$**, then $`\ell`$ is three times a power of five. Select its $`D`$-arm at each point to obtain a region of mass $`1/18`$. Inside that arm a 5-free visitor must have its $`\ell`$ divisible by 3 by coprimality, hence also by 2 by the monoid inequalities. The upper bound in the [index-36 arm calculation](a5-sixth-factor-of-two-order192-s4-ray36-relative-arms.md) therefore applies as well. It can now debit the excluded index-36 times-five ray from the 5-divisible pool and remove the contribution $`1/108`$ from the 5-free pool: 108, if present, has $`\ell=1`$. The mass is at most
-\[
+```math
  W_5(D_5)/18-1/72-1/144+W_5(D_1)/96+1/36+1/864-1/108
  <1/18.
-\]
+```
 This is impossible.
 
 **If $`v_3(t)=2`$**, then $`\ell`$ is a 5-power. Suppose the proposed row chooses the same $`D`$-arm as 54 at even one projected point. The odd subgroup of 54, denoted $`D'`$, is a normal index-three subgroup of $`D`$. At the common point the odd subgroup $`U`$ of the proposed row is contained in $`D'`$: otherwise its coset would meet the universal-relative 54 part within that $`D`$-arm. As $`U`$ is the same in every fiber in right-subgroup coordinates, select the proposed row's whole $`D'`$-arm at every point of the index-18 mask. This is a region of mass $`1/54`$. Every visitor is 5-divisible, since the proposed row in that finer arm has both relative factors powers of 5.
@@ -65,10 +65,10 @@ a\ge3`$, 5-valuation # The index-54 times-five ray is absent in both S4 shapes
 Any such row must project at $`h=6`$, with the same full projected mask as 18 and 54. Write $`D`$ for the normal index-three subgroup of the odd group cut out by universal-relative index 18, in fixed right-subgroup coordinates. All other rows on its mask choose a complementary $`D`$-arm at each point. The proposed row has $`3\mid t`$ and $`v_3(t)\in\{1,2\}`$.
 
 **If $`v_3(t)=1`$**, then $`\ell`$ is three times a power of five. Select its $`D`$-arm at each point to obtain a region of mass $`1/18`$. Inside that arm a 5-free visitor must have its $`\ell`$ divisible by 3 by coprimality, hence also by 2 by the monoid inequalities. The upper bound in the [index-36 arm calculation](a5-sixth-factor-of-two-order192-s4-ray36-relative-arms.md) therefore applies as well. It can now debit the excluded index-36 times-five ray from the 5-divisible pool and remove the contribution $`1/108`$ from the 5-free pool: 108, if present, has $`\ell=1`$. The mass is at most
-\[
+```math
  W_5(D_5)/18-1/72-1/144+W_5(D_1)/96+1/36+1/864-1/108
  <1/18.
-\]
+```
 This is impossible.
 
 **If $`v_3(t)=2`$**, then $`\ell`$ is a 5-power. Suppose the proposed row chooses the same $`D`$-arm as 54 at even one projected point. The odd subgroup of 54, denoted $`D'`$, is a normal index-three subgroup of $`D`$. At the common point the odd subgroup $`U`$ of the proposed row is contained in $`D'`$: otherwise its coset would meet the universal-relative 54 part within that $`D`$-arm. As $`U`$ is the same in every fiber in right-subgroup coordinates, select the proposed row's whole $`D'`$-arm at every point of the index-18 mask. This is a region of mass $`1/54`$. Every visitor is 5-divisible, since the proposed row in that finer arm has both relative factors powers of 5.
@@ -80,10 +80,10 @@ b\ge1`$, and 2-valuation # The index-54 times-five ray is absent in both S4 shap
 Any such row must project at $`h=6`$, with the same full projected mask as 18 and 54. Write $`D`$ for the normal index-three subgroup of the odd group cut out by universal-relative index 18, in fixed right-subgroup coordinates. All other rows on its mask choose a complementary $`D`$-arm at each point. The proposed row has $`3\mid t`$ and $`v_3(t)\in\{1,2\}`$.
 
 **If $`v_3(t)=1`$**, then $`\ell`$ is three times a power of five. Select its $`D`$-arm at each point to obtain a region of mass $`1/18`$. Inside that arm a 5-free visitor must have its $`\ell`$ divisible by 3 by coprimality, hence also by 2 by the monoid inequalities. The upper bound in the [index-36 arm calculation](a5-sixth-factor-of-two-order192-s4-ray36-relative-arms.md) therefore applies as well. It can now debit the excluded index-36 times-five ray from the 5-divisible pool and remove the contribution $`1/108`$ from the 5-free pool: 108, if present, has $`\ell=1`$. The mass is at most
-\[
+```math
  W_5(D_5)/18-1/72-1/144+W_5(D_1)/96+1/36+1/864-1/108
  <1/18.
-\]
+```
 This is impossible.
 
 **If $`v_3(t)=2`$**, then $`\ell`$ is a 5-power. Suppose the proposed row chooses the same $`D`$-arm as 54 at even one projected point. The odd subgroup of 54, denoted $`D'`$, is a normal index-three subgroup of $`D`$. At the common point the odd subgroup $`U`$ of the proposed row is contained in $`D'`$: otherwise its coset would meet the universal-relative 54 part within that $`D`$-arm. As $`U`$ is the same in every fiber in right-subgroup coordinates, select the proposed row's whole $`D'`$-arm at every point of the index-18 mask. This is a region of mass $`1/54`$. Every visitor is 5-divisible, since the proposed row in that finer arm has both relative factors powers of 5.
@@ -95,10 +95,10 @@ u>2(a+b)`$, credit the full high-2 tail # The index-54 times-five ray is absent 
 Any such row must project at $`h=6`$, with the same full projected mask as 18 and 54. Write $`D`$ for the normal index-three subgroup of the odd group cut out by universal-relative index 18, in fixed right-subgroup coordinates. All other rows on its mask choose a complementary $`D`$-arm at each point. The proposed row has $`3\mid t`$ and $`v_3(t)\in\{1,2\}`$.
 
 **If $`v_3(t)=1`$**, then $`\ell`$ is three times a power of five. Select its $`D`$-arm at each point to obtain a region of mass $`1/18`$. Inside that arm a 5-free visitor must have its $`\ell`$ divisible by 3 by coprimality, hence also by 2 by the monoid inequalities. The upper bound in the [index-36 arm calculation](a5-sixth-factor-of-two-order192-s4-ray36-relative-arms.md) therefore applies as well. It can now debit the excluded index-36 times-five ray from the 5-divisible pool and remove the contribution $`1/108`$ from the 5-free pool: 108, if present, has $`\ell=1`$. The mass is at most
-\[
+```math
  W_5(D_5)/18-1/72-1/144+W_5(D_1)/96+1/36+1/864-1/108
  <1/18.
-\]
+```
 This is impossible.
 
 **If $`v_3(t)=2`$**, then $`\ell`$ is a 5-power. Suppose the proposed row chooses the same $`D`$-arm as 54 at even one projected point. The odd subgroup of 54, denoted $`D'`$, is a normal index-three subgroup of $`D`$. At the common point the odd subgroup $`U`$ of the proposed row is contained in $`D'`$: otherwise its coset would meet the universal-relative 54 part within that $`D`$-arm. As $`U`$ is the same in every fiber in right-subgroup coordinates, select the proposed row's whole $`D'`$-arm at every point of the index-18 mask. This is a region of mass $`1/54`$. Every visitor is 5-divisible, since the proposed row in that finer arm has both relative factors powers of 5.
@@ -112,10 +112,10 @@ For the pure-2 projected visitors use 2-valuation at least five. The 3-valuation
 Any such row must project at $`h=6`$, with the same full projected mask as 18 and 54. Write $`D`$ for the normal index-three subgroup of the odd group cut out by universal-relative index 18, in fixed right-subgroup coordinates. All other rows on its mask choose a complementary $`D`$-arm at each point. The proposed row has $`3\mid t`$ and $`v_3(t)\in\{1,2\}`$.
 
 **If $`v_3(t)=1`$**, then $`\ell`$ is three times a power of five. Select its $`D`$-arm at each point to obtain a region of mass $`1/18`$. Inside that arm a 5-free visitor must have its $`\ell`$ divisible by 3 by coprimality, hence also by 2 by the monoid inequalities. The upper bound in the [index-36 arm calculation](a5-sixth-factor-of-two-order192-s4-ray36-relative-arms.md) therefore applies as well. It can now debit the excluded index-36 times-five ray from the 5-divisible pool and remove the contribution $`1/108`$ from the 5-free pool: 108, if present, has $`\ell=1`$. The mass is at most
-\[
+```math
  W_5(D_5)/18-1/72-1/144+W_5(D_1)/96+1/36+1/864-1/108
  <1/18.
-\]
+```
 This is impossible.
 
 **If $`v_3(t)=2`$**, then $`\ell`$ is a 5-power. Suppose the proposed row chooses the same $`D`$-arm as 54 at even one projected point. The odd subgroup of 54, denoted $`D'`$, is a normal index-three subgroup of $`D`$. At the common point the odd subgroup $`U`$ of the proposed row is contained in $`D'`$: otherwise its coset would meet the universal-relative 54 part within that $`D`$-arm. As $`U`$ is the same in every fiber in right-subgroup coordinates, select the proposed row's whole $`D'`$-arm at every point of the index-18 mask. This is a region of mass $`1/54`$. Every visitor is 5-divisible, since the proposed row in that finer arm has both relative factors powers of 5.
@@ -127,10 +127,10 @@ All indices in # The index-54 times-five ray is absent in both S4 shapes
 Any such row must project at $`h=6`$, with the same full projected mask as 18 and 54. Write $`D`$ for the normal index-three subgroup of the odd group cut out by universal-relative index 18, in fixed right-subgroup coordinates. All other rows on its mask choose a complementary $`D`$-arm at each point. The proposed row has $`3\mid t`$ and $`v_3(t)\in\{1,2\}`$.
 
 **If $`v_3(t)=1`$**, then $`\ell`$ is three times a power of five. Select its $`D`$-arm at each point to obtain a region of mass $`1/18`$. Inside that arm a 5-free visitor must have its $`\ell`$ divisible by 3 by coprimality, hence also by 2 by the monoid inequalities. The upper bound in the [index-36 arm calculation](a5-sixth-factor-of-two-order192-s4-ray36-relative-arms.md) therefore applies as well. It can now debit the excluded index-36 times-five ray from the 5-divisible pool and remove the contribution $`1/108`$ from the 5-free pool: 108, if present, has $`\ell=1`$. The mass is at most
-\[
+```math
  W_5(D_5)/18-1/72-1/144+W_5(D_1)/96+1/36+1/864-1/108
  <1/18.
-\]
+```
 This is impossible.
 
 **If $`v_3(t)=2`$**, then $`\ell`$ is a 5-power. Suppose the proposed row chooses the same $`D`$-arm as 54 at even one projected point. The odd subgroup of 54, denoted $`D'`$, is a normal index-three subgroup of $`D`$. At the common point the odd subgroup $`U`$ of the proposed row is contained in $`D'`$: otherwise its coset would meet the universal-relative 54 part within that $`D`$-arm. As $`U`$ is the same in every fiber in right-subgroup coordinates, select the proposed row's whole $`D'`$-arm at every point of the index-18 mask. This is a region of mass $`1/54`$. Every visitor is 5-divisible, since the proposed row in that finer arm has both relative factors powers of 5.
@@ -142,10 +142,10 @@ This is impossible.
 Any such row must project at $`h=6`$, with the same full projected mask as 18 and 54. Write $`D`$ for the normal index-three subgroup of the odd group cut out by universal-relative index 18, in fixed right-subgroup coordinates. All other rows on its mask choose a complementary $`D`$-arm at each point. The proposed row has $`3\mid t`$ and $`v_3(t)\in\{1,2\}`$.
 
 **If $`v_3(t)=1`$**, then $`\ell`$ is three times a power of five. Select its $`D`$-arm at each point to obtain a region of mass $`1/18`$. Inside that arm a 5-free visitor must have its $`\ell`$ divisible by 3 by coprimality, hence also by 2 by the monoid inequalities. The upper bound in the [index-36 arm calculation](a5-sixth-factor-of-two-order192-s4-ray36-relative-arms.md) therefore applies as well. It can now debit the excluded index-36 times-five ray from the 5-divisible pool and remove the contribution $`1/108`$ from the 5-free pool: 108, if present, has $`\ell=1`$. The mass is at most
-\[
+```math
  W_5(D_5)/18-1/72-1/144+W_5(D_1)/96+1/36+1/864-1/108
  <1/18.
-\]
+```
 This is impossible.
 
 **If $`v_3(t)=2`$**, then $`\ell`$ is a 5-power. Suppose the proposed row chooses the same $`D`$-arm as 54 at even one projected point. The odd subgroup of 54, denoted $`D'`$, is a normal index-three subgroup of $`D`$. At the common point the odd subgroup $`U`$ of the proposed row is contained in $`D'`$: otherwise its coset would meet the universal-relative 54 part within that $`D`$-arm. As $`U`$ is the same in every fiber in right-subgroup coordinates, select the proposed row's whole $`D'`$-arm at every point of the index-18 mask. This is a region of mass $`1/54`$. Every visitor is 5-divisible, since the proposed row in that finer arm has both relative factors powers of 5.
@@ -157,10 +157,10 @@ W_5(D_5)/54`$. For 3-valuation # The index-54 times-five ray is absent in both S
 Any such row must project at $`h=6`$, with the same full projected mask as 18 and 54. Write $`D`$ for the normal index-three subgroup of the odd group cut out by universal-relative index 18, in fixed right-subgroup coordinates. All other rows on its mask choose a complementary $`D`$-arm at each point. The proposed row has $`3\mid t`$ and $`v_3(t)\in\{1,2\}`$.
 
 **If $`v_3(t)=1`$**, then $`\ell`$ is three times a power of five. Select its $`D`$-arm at each point to obtain a region of mass $`1/18`$. Inside that arm a 5-free visitor must have its $`\ell`$ divisible by 3 by coprimality, hence also by 2 by the monoid inequalities. The upper bound in the [index-36 arm calculation](a5-sixth-factor-of-two-order192-s4-ray36-relative-arms.md) therefore applies as well. It can now debit the excluded index-36 times-five ray from the 5-divisible pool and remove the contribution $`1/108`$ from the 5-free pool: 108, if present, has $`\ell=1`$. The mass is at most
-\[
+```math
  W_5(D_5)/18-1/72-1/144+W_5(D_1)/96+1/36+1/864-1/108
  <1/18.
-\]
+```
 This is impossible.
 
 **If $`v_3(t)=2`$**, then $`\ell`$ is a 5-power. Suppose the proposed row chooses the same $`D`$-arm as 54 at even one projected point. The odd subgroup of 54, denoted $`D'`$, is a normal index-three subgroup of $`D`$. At the common point the odd subgroup $`U`$ of the proposed row is contained in $`D'`$: otherwise its coset would meet the universal-relative 54 part within that $`D`$-arm. As $`U`$ is the same in every fiber in right-subgroup coordinates, select the proposed row's whole $`D'`$-arm at every point of the index-18 mask. This is a region of mass $`1/54`$. Every visitor is 5-divisible, since the proposed row in that finer arm has both relative factors powers of 5.
@@ -172,10 +172,10 @@ a\ge3`$, 5-valuation # The index-54 times-five ray is absent in both S4 shapes
 Any such row must project at $`h=6`$, with the same full projected mask as 18 and 54. Write $`D`$ for the normal index-three subgroup of the odd group cut out by universal-relative index 18, in fixed right-subgroup coordinates. All other rows on its mask choose a complementary $`D`$-arm at each point. The proposed row has $`3\mid t`$ and $`v_3(t)\in\{1,2\}`$.
 
 **If $`v_3(t)=1`$**, then $`\ell`$ is three times a power of five. Select its $`D`$-arm at each point to obtain a region of mass $`1/18`$. Inside that arm a 5-free visitor must have its $`\ell`$ divisible by 3 by coprimality, hence also by 2 by the monoid inequalities. The upper bound in the [index-36 arm calculation](a5-sixth-factor-of-two-order192-s4-ray36-relative-arms.md) therefore applies as well. It can now debit the excluded index-36 times-five ray from the 5-divisible pool and remove the contribution $`1/108`$ from the 5-free pool: 108, if present, has $`\ell=1`$. The mass is at most
-\[
+```math
  W_5(D_5)/18-1/72-1/144+W_5(D_1)/96+1/36+1/864-1/108
  <1/18.
-\]
+```
 This is impossible.
 
 **If $`v_3(t)=2`$**, then $`\ell`$ is a 5-power. Suppose the proposed row chooses the same $`D`$-arm as 54 at even one projected point. The odd subgroup of 54, denoted $`D'`$, is a normal index-three subgroup of $`D`$. At the common point the odd subgroup $`U`$ of the proposed row is contained in $`D'`$: otherwise its coset would meet the universal-relative 54 part within that $`D`$-arm. As $`U`$ is the same in every fiber in right-subgroup coordinates, select the proposed row's whole $`D'`$-arm at every point of the index-18 mask. This is a region of mass $`1/54`$. Every visitor is 5-divisible, since the proposed row in that finer arm has both relative factors powers of 5.
@@ -187,10 +187,10 @@ b\ge1`$, and 2-valuation # The index-54 times-five ray is absent in both S4 shap
 Any such row must project at $`h=6`$, with the same full projected mask as 18 and 54. Write $`D`$ for the normal index-three subgroup of the odd group cut out by universal-relative index 18, in fixed right-subgroup coordinates. All other rows on its mask choose a complementary $`D`$-arm at each point. The proposed row has $`3\mid t`$ and $`v_3(t)\in\{1,2\}`$.
 
 **If $`v_3(t)=1`$**, then $`\ell`$ is three times a power of five. Select its $`D`$-arm at each point to obtain a region of mass $`1/18`$. Inside that arm a 5-free visitor must have its $`\ell`$ divisible by 3 by coprimality, hence also by 2 by the monoid inequalities. The upper bound in the [index-36 arm calculation](a5-sixth-factor-of-two-order192-s4-ray36-relative-arms.md) therefore applies as well. It can now debit the excluded index-36 times-five ray from the 5-divisible pool and remove the contribution $`1/108`$ from the 5-free pool: 108, if present, has $`\ell=1`$. The mass is at most
-\[
+```math
  W_5(D_5)/18-1/72-1/144+W_5(D_1)/96+1/36+1/864-1/108
  <1/18.
-\]
+```
 This is impossible.
 
 **If $`v_3(t)=2`$**, then $`\ell`$ is a 5-power. Suppose the proposed row chooses the same $`D`$-arm as 54 at even one projected point. The odd subgroup of 54, denoted $`D'`$, is a normal index-three subgroup of $`D`$. At the common point the odd subgroup $`U`$ of the proposed row is contained in $`D'`$: otherwise its coset would meet the universal-relative 54 part within that $`D`$-arm. As $`U`$ is the same in every fiber in right-subgroup coordinates, select the proposed row's whole $`D'`$-arm at every point of the index-18 mask. This is a region of mass $`1/54`$. Every visitor is 5-divisible, since the proposed row in that finer arm has both relative factors powers of 5.
@@ -202,10 +202,10 @@ u>2(a+b)`$, credit the full high-2 tail # The index-54 times-five ray is absent 
 Any such row must project at $`h=6`$, with the same full projected mask as 18 and 54. Write $`D`$ for the normal index-three subgroup of the odd group cut out by universal-relative index 18, in fixed right-subgroup coordinates. All other rows on its mask choose a complementary $`D`$-arm at each point. The proposed row has $`3\mid t`$ and $`v_3(t)\in\{1,2\}`$.
 
 **If $`v_3(t)=1`$**, then $`\ell`$ is three times a power of five. Select its $`D`$-arm at each point to obtain a region of mass $`1/18`$. Inside that arm a 5-free visitor must have its $`\ell`$ divisible by 3 by coprimality, hence also by 2 by the monoid inequalities. The upper bound in the [index-36 arm calculation](a5-sixth-factor-of-two-order192-s4-ray36-relative-arms.md) therefore applies as well. It can now debit the excluded index-36 times-five ray from the 5-divisible pool and remove the contribution $`1/108`$ from the 5-free pool: 108, if present, has $`\ell=1`$. The mass is at most
-\[
+```math
  W_5(D_5)/18-1/72-1/144+W_5(D_1)/96+1/36+1/864-1/108
  <1/18.
-\]
+```
 This is impossible.
 
 **If $`v_3(t)=2`$**, then $`\ell`$ is a 5-power. Suppose the proposed row chooses the same $`D`$-arm as 54 at even one projected point. The odd subgroup of 54, denoted $`D'`$, is a normal index-three subgroup of $`D`$. At the common point the odd subgroup $`U`$ of the proposed row is contained in $`D'`$: otherwise its coset would meet the universal-relative 54 part within that $`D`$-arm. As $`U`$ is the same in every fiber in right-subgroup coordinates, select the proposed row's whole $`D'`$-arm at every point of the index-18 mask. This is a region of mass $`1/54`$. Every visitor is 5-divisible, since the proposed row in that finer arm has both relative factors powers of 5.
@@ -219,10 +219,10 @@ For the pure-2 projected visitors use 2-valuation at least five. The 3-valuation
 Any such row must project at $`h=6`$, with the same full projected mask as 18 and 54. Write $`D`$ for the normal index-three subgroup of the odd group cut out by universal-relative index 18, in fixed right-subgroup coordinates. All other rows on its mask choose a complementary $`D`$-arm at each point. The proposed row has $`3\mid t`$ and $`v_3(t)\in\{1,2\}`$.
 
 **If $`v_3(t)=1`$**, then $`\ell`$ is three times a power of five. Select its $`D`$-arm at each point to obtain a region of mass $`1/18`$. Inside that arm a 5-free visitor must have its $`\ell`$ divisible by 3 by coprimality, hence also by 2 by the monoid inequalities. The upper bound in the [index-36 arm calculation](a5-sixth-factor-of-two-order192-s4-ray36-relative-arms.md) therefore applies as well. It can now debit the excluded index-36 times-five ray from the 5-divisible pool and remove the contribution $`1/108`$ from the 5-free pool: 108, if present, has $`\ell=1`$. The mass is at most
-\[
+```math
  W_5(D_5)/18-1/72-1/144+W_5(D_1)/96+1/36+1/864-1/108
  <1/18.
-\]
+```
 This is impossible.
 
 **If $`v_3(t)=2`$**, then $`\ell`$ is a 5-power. Suppose the proposed row chooses the same $`D`$-arm as 54 at even one projected point. The odd subgroup of 54, denoted $`D'`$, is a normal index-three subgroup of $`D`$. At the common point the odd subgroup $`U`$ of the proposed row is contained in $`D'`$: otherwise its coset would meet the universal-relative 54 part within that $`D`$-arm. As $`U`$ is the same in every fiber in right-subgroup coordinates, select the proposed row's whole $`D'`$-arm at every point of the index-18 mask. This is a region of mass $`1/54`$. Every visitor is 5-divisible, since the proposed row in that finer arm has both relative factors powers of 5.
@@ -234,10 +234,10 @@ All indices in # The index-54 times-five ray is absent in both S4 shapes
 Any such row must project at $`h=6`$, with the same full projected mask as 18 and 54. Write $`D`$ for the normal index-three subgroup of the odd group cut out by universal-relative index 18, in fixed right-subgroup coordinates. All other rows on its mask choose a complementary $`D`$-arm at each point. The proposed row has $`3\mid t`$ and $`v_3(t)\in\{1,2\}`$.
 
 **If $`v_3(t)=1`$**, then $`\ell`$ is three times a power of five. Select its $`D`$-arm at each point to obtain a region of mass $`1/18`$. Inside that arm a 5-free visitor must have its $`\ell`$ divisible by 3 by coprimality, hence also by 2 by the monoid inequalities. The upper bound in the [index-36 arm calculation](a5-sixth-factor-of-two-order192-s4-ray36-relative-arms.md) therefore applies as well. It can now debit the excluded index-36 times-five ray from the 5-divisible pool and remove the contribution $`1/108`$ from the 5-free pool: 108, if present, has $`\ell=1`$. The mass is at most
-\[
+```math
  W_5(D_5)/18-1/72-1/144+W_5(D_1)/96+1/36+1/864-1/108
  <1/18.
-\]
+```
 This is impossible.
 
 **If $`v_3(t)=2`$**, then $`\ell`$ is a 5-power. Suppose the proposed row chooses the same $`D`$-arm as 54 at even one projected point. The odd subgroup of 54, denoted $`D'`$, is a normal index-three subgroup of $`D`$. At the common point the odd subgroup $`U`$ of the proposed row is contained in $`D'`$: otherwise its coset would meet the universal-relative 54 part within that $`D`$-arm. As $`U`$ is the same in every fiber in right-subgroup coordinates, select the proposed row's whole $`D'`$-arm at every point of the index-18 mask. This is a region of mass $`1/54`$. Every visitor is 5-divisible, since the proposed row in that finer arm has both relative factors powers of 5.
@@ -249,10 +249,10 @@ This is impossible.
 Any such row must project at $`h=6`$, with the same full projected mask as 18 and 54. Write $`D`$ for the normal index-three subgroup of the odd group cut out by universal-relative index 18, in fixed right-subgroup coordinates. All other rows on its mask choose a complementary $`D`$-arm at each point. The proposed row has $`3\mid t`$ and $`v_3(t)\in\{1,2\}`$.
 
 **If $`v_3(t)=1`$**, then $`\ell`$ is three times a power of five. Select its $`D`$-arm at each point to obtain a region of mass $`1/18`$. Inside that arm a 5-free visitor must have its $`\ell`$ divisible by 3 by coprimality, hence also by 2 by the monoid inequalities. The upper bound in the [index-36 arm calculation](a5-sixth-factor-of-two-order192-s4-ray36-relative-arms.md) therefore applies as well. It can now debit the excluded index-36 times-five ray from the 5-divisible pool and remove the contribution $`1/108`$ from the 5-free pool: 108, if present, has $`\ell=1`$. The mass is at most
-\[
+```math
  W_5(D_5)/18-1/72-1/144+W_5(D_1)/96+1/36+1/864-1/108
  <1/18.
-\]
+```
 This is impossible.
 
 **If $`v_3(t)=2`$**, then $`\ell`$ is a 5-power. Suppose the proposed row chooses the same $`D`$-arm as 54 at even one projected point. The odd subgroup of 54, denoted $`D'`$, is a normal index-three subgroup of $`D`$. At the common point the odd subgroup $`U`$ of the proposed row is contained in $`D'`$: otherwise its coset would meet the universal-relative 54 part within that $`D`$-arm. As $`U`$ is the same in every fiber in right-subgroup coordinates, select the proposed row's whole $`D'`$-arm at every point of the index-18 mask. This is a region of mass $`1/54`$. Every visitor is 5-divisible, since the proposed row in that finer arm has both relative factors powers of 5.
@@ -264,10 +264,10 @@ W_5(D_5)/54`$. For 3-valuation # The index-54 times-five ray is absent in both S
 Any such row must project at $`h=6`$, with the same full projected mask as 18 and 54. Write $`D`$ for the normal index-three subgroup of the odd group cut out by universal-relative index 18, in fixed right-subgroup coordinates. All other rows on its mask choose a complementary $`D`$-arm at each point. The proposed row has $`3\mid t`$ and $`v_3(t)\in\{1,2\}`$.
 
 **If $`v_3(t)=1`$**, then $`\ell`$ is three times a power of five. Select its $`D`$-arm at each point to obtain a region of mass $`1/18`$. Inside that arm a 5-free visitor must have its $`\ell`$ divisible by 3 by coprimality, hence also by 2 by the monoid inequalities. The upper bound in the [index-36 arm calculation](a5-sixth-factor-of-two-order192-s4-ray36-relative-arms.md) therefore applies as well. It can now debit the excluded index-36 times-five ray from the 5-divisible pool and remove the contribution $`1/108`$ from the 5-free pool: 108, if present, has $`\ell=1`$. The mass is at most
-\[
+```math
  W_5(D_5)/18-1/72-1/144+W_5(D_1)/96+1/36+1/864-1/108
  <1/18.
-\]
+```
 This is impossible.
 
 **If $`v_3(t)=2`$**, then $`\ell`$ is a 5-power. Suppose the proposed row chooses the same $`D`$-arm as 54 at even one projected point. The odd subgroup of 54, denoted $`D'`$, is a normal index-three subgroup of $`D`$. At the common point the odd subgroup $`U`$ of the proposed row is contained in $`D'`$: otherwise its coset would meet the universal-relative 54 part within that $`D`$-arm. As $`U`$ is the same in every fiber in right-subgroup coordinates, select the proposed row's whole $`D'`$-arm at every point of the index-18 mask. This is a region of mass $`1/54`$. Every visitor is 5-divisible, since the proposed row in that finer arm has both relative factors powers of 5.
@@ -279,10 +279,10 @@ a\ge3`$, 5-valuation # The index-54 times-five ray is absent in both S4 shapes
 Any such row must project at $`h=6`$, with the same full projected mask as 18 and 54. Write $`D`$ for the normal index-three subgroup of the odd group cut out by universal-relative index 18, in fixed right-subgroup coordinates. All other rows on its mask choose a complementary $`D`$-arm at each point. The proposed row has $`3\mid t`$ and $`v_3(t)\in\{1,2\}`$.
 
 **If $`v_3(t)=1`$**, then $`\ell`$ is three times a power of five. Select its $`D`$-arm at each point to obtain a region of mass $`1/18`$. Inside that arm a 5-free visitor must have its $`\ell`$ divisible by 3 by coprimality, hence also by 2 by the monoid inequalities. The upper bound in the [index-36 arm calculation](a5-sixth-factor-of-two-order192-s4-ray36-relative-arms.md) therefore applies as well. It can now debit the excluded index-36 times-five ray from the 5-divisible pool and remove the contribution $`1/108`$ from the 5-free pool: 108, if present, has $`\ell=1`$. The mass is at most
-\[
+```math
  W_5(D_5)/18-1/72-1/144+W_5(D_1)/96+1/36+1/864-1/108
  <1/18.
-\]
+```
 This is impossible.
 
 **If $`v_3(t)=2`$**, then $`\ell`$ is a 5-power. Suppose the proposed row chooses the same $`D`$-arm as 54 at even one projected point. The odd subgroup of 54, denoted $`D'`$, is a normal index-three subgroup of $`D`$. At the common point the odd subgroup $`U`$ of the proposed row is contained in $`D'`$: otherwise its coset would meet the universal-relative 54 part within that $`D`$-arm. As $`U`$ is the same in every fiber in right-subgroup coordinates, select the proposed row's whole $`D'`$-arm at every point of the index-18 mask. This is a region of mass $`1/54`$. Every visitor is 5-divisible, since the proposed row in that finer arm has both relative factors powers of 5.
@@ -294,10 +294,10 @@ b\ge1`$, and 2-valuation # The index-54 times-five ray is absent in both S4 shap
 Any such row must project at $`h=6`$, with the same full projected mask as 18 and 54. Write $`D`$ for the normal index-three subgroup of the odd group cut out by universal-relative index 18, in fixed right-subgroup coordinates. All other rows on its mask choose a complementary $`D`$-arm at each point. The proposed row has $`3\mid t`$ and $`v_3(t)\in\{1,2\}`$.
 
 **If $`v_3(t)=1`$**, then $`\ell`$ is three times a power of five. Select its $`D`$-arm at each point to obtain a region of mass $`1/18`$. Inside that arm a 5-free visitor must have its $`\ell`$ divisible by 3 by coprimality, hence also by 2 by the monoid inequalities. The upper bound in the [index-36 arm calculation](a5-sixth-factor-of-two-order192-s4-ray36-relative-arms.md) therefore applies as well. It can now debit the excluded index-36 times-five ray from the 5-divisible pool and remove the contribution $`1/108`$ from the 5-free pool: 108, if present, has $`\ell=1`$. The mass is at most
-\[
+```math
  W_5(D_5)/18-1/72-1/144+W_5(D_1)/96+1/36+1/864-1/108
  <1/18.
-\]
+```
 This is impossible.
 
 **If $`v_3(t)=2`$**, then $`\ell`$ is a 5-power. Suppose the proposed row chooses the same $`D`$-arm as 54 at even one projected point. The odd subgroup of 54, denoted $`D'`$, is a normal index-three subgroup of $`D`$. At the common point the odd subgroup $`U`$ of the proposed row is contained in $`D'`$: otherwise its coset would meet the universal-relative 54 part within that $`D`$-arm. As $`U`$ is the same in every fiber in right-subgroup coordinates, select the proposed row's whole $`D'`$-arm at every point of the index-18 mask. This is a region of mass $`1/54`$. Every visitor is 5-divisible, since the proposed row in that finer arm has both relative factors powers of 5.
@@ -309,10 +309,10 @@ u>2(a+b)`$, credit the full high-2 tail # The index-54 times-five ray is absent 
 Any such row must project at $`h=6`$, with the same full projected mask as 18 and 54. Write $`D`$ for the normal index-three subgroup of the odd group cut out by universal-relative index 18, in fixed right-subgroup coordinates. All other rows on its mask choose a complementary $`D`$-arm at each point. The proposed row has $`3\mid t`$ and $`v_3(t)\in\{1,2\}`$.
 
 **If $`v_3(t)=1`$**, then $`\ell`$ is three times a power of five. Select its $`D`$-arm at each point to obtain a region of mass $`1/18`$. Inside that arm a 5-free visitor must have its $`\ell`$ divisible by 3 by coprimality, hence also by 2 by the monoid inequalities. The upper bound in the [index-36 arm calculation](a5-sixth-factor-of-two-order192-s4-ray36-relative-arms.md) therefore applies as well. It can now debit the excluded index-36 times-five ray from the 5-divisible pool and remove the contribution $`1/108`$ from the 5-free pool: 108, if present, has $`\ell=1`$. The mass is at most
-\[
+```math
  W_5(D_5)/18-1/72-1/144+W_5(D_1)/96+1/36+1/864-1/108
  <1/18.
-\]
+```
 This is impossible.
 
 **If $`v_3(t)=2`$**, then $`\ell`$ is a 5-power. Suppose the proposed row chooses the same $`D`$-arm as 54 at even one projected point. The odd subgroup of 54, denoted $`D'`$, is a normal index-three subgroup of $`D`$. At the common point the odd subgroup $`U`$ of the proposed row is contained in $`D'`$: otherwise its coset would meet the universal-relative 54 part within that $`D`$-arm. As $`U`$ is the same in every fiber in right-subgroup coordinates, select the proposed row's whole $`D'`$-arm at every point of the index-18 mask. This is a region of mass $`1/54`$. Every visitor is 5-divisible, since the proposed row in that finer arm has both relative factors powers of 5.

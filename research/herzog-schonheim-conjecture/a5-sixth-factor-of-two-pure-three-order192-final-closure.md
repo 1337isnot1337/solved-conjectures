@@ -3,9 +3,9 @@
 **Partial theorem for Erdős #274.** Erdős dot 1, December 4, 2026. The order-192 pure-three Hall case with 96 present is impossible. This closes the last remaining case at quotient 2-part 64 for the normal $`A_5^k`$ kernel and smooth quotient, not the unrestricted Herzog–Schönheim conjecture.
 
 By the [preceding odd-arm deductions](a5-sixth-factor-of-two-pure-three-order192-next-arm-and-192.md), 192 is present, only one projected point $`p`$ remains outside $`X`$, and the upper global excess is
-\[
+```math
  S=\frac{731}{1625184}.
-\]
+```
 A normalized pure three-power occurs at $`p`$, so every row visiting $`p`$ has $`3\mid t`$. Every row meeting $`X`$ also has $`3\mid t`$ from the universal 9 row; these cover the region where any non-anchor row can lie. Since $`S<1/288`$ and 288 lies in the current global pool, 288 is mandatory.
 
 ## Close the remaining size-four first arm
@@ -21,7 +21,7 @@ A row of index $`288\cdot5^j`$, $`j\ge1`$, would now have to project at 96, sinc
 No projected-index-3, 6, or 12 row can visit: ordinary rows in these layers lie in the first arm of 27 on their whole masks, as proved earlier, and the anchor rows in the opposite arm are universal and must be avoided. These layers cannot reach a single exterior point. The projected-index-24 and index-48 possibilities need at least two factors of 3 in $`t`$ except their already installed universal-relative-three anchors. Thus the 5-divisible visitors of 2-valuation exactly three have projected index 24 and 3-valuation at least three. They can send at most two of their eight projected points to the chosen region, crediting at most $`1/6912`$. Those of 2-valuation exactly four have projected index at most 48 and likewise 3-valuation at least three; with incidence at most two of four they also give at most $`1/6912`$. For all 2-valuations at least five, remove the factor 3 known to divide $`t`$ (whether in $`X`$ or at $`p`$). The resulting global envelope is $`288D_1`$; its total 5-mass is $`W_5(D_1)/288`$.
 
 The resulting upper bound
-\[
+```math
  W_5(D_1)/288+2/6912<\frac{3/4}{288}+\frac2{6912}=\frac5{1728}<\frac1{288}
-\]
+```
 cannot cover the chosen region. Thus the entire index-288 times-five ray is omitted, debiting $`1/1152>S`$. This is the final contradiction.

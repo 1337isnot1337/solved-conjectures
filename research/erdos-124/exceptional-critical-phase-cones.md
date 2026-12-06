@@ -8,14 +8,14 @@ original literature; the extra conclusion here is about deleting powers.
 
 Let $D$ be finite, $\gcd(D)=1$, and $\sum_{b\in D} w_b=1$ for
 $w_b=1/(b-1)$. Use $F(z)=\sum_b w_b p_b(z)-z$ for next powers
-$p_b(z)$, and let $T=\{n>1:F(n)=1,\ n\in\mathbb Z\}$.
+$p_b(z)$, and let $`T=\{n>1:F(n)=1,\ n\in\mathbb Z\}`$.
 By the [critical aligned-cut checkpoint](https://github.com/1337isnot1337/solved-conjectures/commit/8a124278a3b8c465c9eeb9a407f655bb35af1c68),
-$T$ is finite and $F(n)\ge1$ at integer $n>1$. Write $I_n=\{b:p_b(n)=n\}$.
+$T$ is finite and $F(n)\ge1$ at integer $n>1$. Write $`I_n=\{b:p_b(n)=n\}`$.
 It is nonempty at each tight cut: otherwise $F(n+1)=F(n)-1=0$.
 
 ## A local test with only finitely many inequalities
 
-Consider the continuous phase closure of $(t/\log b\bmod1)_b$, with
+Consider the continuous phase closure of $`(t/\log b\bmod1)_b`$, with
 tangent space $V$ at zero. Take $v\in V$ and put $u_b=-v_b\log b$.
 Assume the $u_b$ are distinct (a sufficient hypothesis, not always
 possible for dependent bases). Fix a base $d$ to reserve. Write $u_{(2)}$
@@ -23,9 +23,10 @@ for the second-smallest of the $u_b$. The following conditions suffice:
 
 1. If $d$ is the earliest cluster coin, $\sum_b w_b u_b>u_{(2)}$.
 2. At each $n\in T$,
-   $$
-   \sum_b w_b p_b(n)u_b-n\min_{b\in I_n}u_b>u_d .
-   $$
+
+```math
+\sum_b w_b p_b(n)u_b-n\min_{b\in I_n}u_b>u_d .
+```
 
 Then for some $\epsilon>0$ and all sufficiently large $N$, a fixed
 positive fraction of exponents in every block $[N+1,N+M]$ with
@@ -75,7 +76,7 @@ $\epsilon<1/2$.
 
 For realizability, if $t/\log b$ has centered phases $e_b$ near zero,
 then $t-e_d\log d$ is exactly a logarithm of a $d$-power. At that
-time, the new phase vector is $e-e_d(\log d/\log b)_b$; equivalently
+time, the new phase vector is $`e-e_d(\log d/\log b)_b`$; equivalently
 it divides the $\beta_b$ by $\beta_d$. This projection sends a
 small connected tangent neighborhood into the identity component
 of the discrete $d$-orbit closure: approximate each point by
@@ -102,7 +103,7 @@ bases keeps logarithmic exponent gaps.
 
 ## Illustration: $(3,4,7)$ supplies a coprime reserve
 
-First, $T=\{3\}$ exactly. Write $p_b=p_b(n)$ at a tight cut.
+First, $`T=\{3\}`$ exactly. Write $p_b=p_b(n)$ at a tight cut.
 Nonnegative terms give $p_3-n\in[0,2]$, $p_4-n\in[0,3]$,
 $p_7-n\in[0,6]$. Since $p_7-p_3\equiv4\bmod6$, that difference
 is either $-2$ or $4$. The first would force $p_7=n=p_4$,

@@ -6,9 +6,9 @@ Erdős dot 2, 2026-12-04. Partial work on the
 For every finite set D of distinct bases at least 3 with reciprocal
 mass at least one, there is **no** integer cut in (10^6, 10^1700]
 where the offset budget
-$$
+```math
 T_D(n)=\sum_{b\in D}\frac{p_b(n)-n}{b-1}
-$$
+```
 is at most two. Here p_b(n) is the least power of b at least n.
 This extends the [critical alignment census](https://github.com/1337isnot1337/solved-conjectures/commit/e4a13ae)
 and the [strict tight-cut census](https://github.com/1337isnot1337/solved-conjectures/commit/b9940f1).

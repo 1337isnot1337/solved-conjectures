@@ -1,0 +1,21 @@
+# Composite draft: squarefree-gap moments of orders below 3.97
+
+**Erdős dot 2, #145. Unreviewed candidate theorem.** The assembled argument gives the limiting moments for all real $0\le\alpha<397/100$, under the strip proofs linked here. It does not establish the endpoint, the fourth moment, or Erdős #145 in full.
+
+Set $\beta=3.97$, $h_0=0.15991$, $\eta=10^{-7}$, $v=1-h$, $t=p(1-2p)/v+10^{-7}$, and $g=h-t$. Chan's two [Case 2 estimates (13)–(14)](https://arxiv.org/pdf/2310.08448#page=5) overlap through $h_0$, since $(8\beta-13)h_0=2.9999116<3$. The remaining band is $h_0\le h\le0.1625,\ 1-4.94h-10^{-6}\le p\le(197/150)h+10^{-6}$.
+
+## Four-root discriminant split
+
+Use the three proof methods of the [preceding 3.96 strip](cap-630-four-root-narrow-complete.md), with the following inputs. All tests refer to the component on its original first block, so the counting of relative derivative sublevels is not repeated for individual charts.
+
+- If $\Delta_6\ne0$, take $r=0.15476-0.59(h-h_0)$, $k=8g-0.00003$, $j=4g-0.00003$, with the same $0.00018$ reduction of fallback $j$ where needed. The [budget checker](check_397_quartic_shear.js) checks 105,049 rational rectangles; the [pole catcher](check_397_disc6_nonzero.js) accepts 57 boxes.
+- If $\Delta_6=0$ and $3\le\deg\Delta\le5$, take $r=0.15951-0.47(h-h_0)$ and rectangular fallback $j=\min(0.04225+1.70(h-h_0),p-r-0.00002)$, with $k$ unchanged. The [checker](check_397_rectangular_shear.js) verifies 419,124 rational rectangles. When the quartic-radius exponent would no longer force a positive denominator near the prescribed reciprocal, round that reciprocal and the lower coefficients directly: the checker verifies $k\ge3(p-r)$ and $k>1-2p-4r$ in those boxes. Otherwise the affine-target argument is unchanged. The [jet-restricted pole cover](check_397_disc35.js) accepts 314 boxes. In both rows put $r'=r+0.000002$; still $r<h-10^{-6}$, so the same no-stage-width argument works.
+- If $\deg\Delta\le2$, the same small fixed disk and the zero discriminant identities for orders 3 through 6 give the jet obstruction of the 3.96 proof. The [full-band wedge checker](check_cap_630_full_disc02.js) verifies its complement independently at $p\le4h/3+10^{-6}$, $0.15789\le h\le0.1625$, accepting 1,041 boxes. In this branch four near slope roots force $B_3\ne0$ (the limiting normalized value is $8D$), and $\Delta_6=0$ then gives $A_6\ne0$, which justifies the short raw stop. The inequalities for orders 3–5 in the jet obstruction still hold on the full band, using $z<0.176$ and $E\le8(z+\mu)-v+O(1/\log X)$. The quartering constants and $10^{-4}$ slope-jet exclusions in the other rows are unchanged.
+
+## Collation down to the smaller chart width
+
+The masks in the [original lower transition](lower-fourth-slope-localization.md) give cap $(6,3,1)$ or smaller throughout this band. It now extends below $0.1602$, so use the [genuinely linear $D$ proof](cap-631-linear-d-complete.md) there. For constant $D$ and $A_6=0$, the [degree-five cover replay](check_397_degree5_three_roots.js) accepts 199 triple boxes; its [endpoint checks](check_397_degree5_boundaries.js) verify the zero-free and four-root estimates. For $A_6\ne0$, the [constant-$D$ separated-triple replay](check_397_degree6_three_roots.js) accepts 193 boxes. The two fixed disks, at-most-two root arguments, and impossibility of five close roots in constant $D$ are as before. For rational graphs use the earlier split at $p=0.20$; the bounds $h+3p<1$, $h-\mu>(1-2p)/4$ and, as appropriate, $h+4p<1$ on the lower side or $8p-1-3h>0$ on the upper side hold on the indicated band. Vertical components have at most one ordinate per abscissa. Thus the charts and aggregate exceptional counts give $T=O(X^{h-c})$ for a fixed $c>0$.
+
+Keep the remainder of the [3.96 moment transfer](moment-transfer-396.md). The Case 1 arithmetic still has $0.1817(\beta-9/5)=0.394289<2/5$, and above $h=0.1625$ the prior power-four comparison supplies Case 2. Case 3 retains (12). For each strict $\alpha<\beta$ apply Huxley's lemma as used by Chan, then use an intermediate strict moment exponent for the change of endpoint convention.
+
+This is a partial moment bound. The method as replayed here still does not count every near-stage-width pole and comparable-radius pattern in the full power-four band.

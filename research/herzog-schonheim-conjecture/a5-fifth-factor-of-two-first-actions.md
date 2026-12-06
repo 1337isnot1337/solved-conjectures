@@ -10,7 +10,7 @@ As before the full smooth pool requires a pure prime-power part: the mixed-only 
 
 A pure-three part is universal over $`G/N`$ since the kernel index monoid has no nontrivial pure power of 3. Thus all projected indices are divisible by 3, and the ordinary 3-divisible reciprocal budget $`5/4`$ forces 3. A normal index-3 part is ruled out by restriction to its two complementary fibers and quotient minimality, so the action is $`G/L=S_3`$ with $`N\le L`$. Write $`T=L/N`$, whose 2-part is 16. The [two-fiber obstruction](a5-third-factor-of-two-index3-actions.md) excludes every $`3\cdot5^j`$ part; the proof depends only on this action and smoothness.
 
-The upper pool for $`d/3`$ is $`D_5=\operatorname{sat}_3(M)\cdot\{1,2,4,8,16,32\}`$. For $`u=0,\ldots,4`$, every 3- and 5-exponent is allowed, at reciprocal weight $`15/8`$ for each fixed 2-exponent $`u`$ before multiplying by $`2^{-u}`$. At $`u\ge5`$ use the weight $`2^{-5}(2175/836)`$. Including index 3 and removing the family, the excess over 1 is
+The upper pool for $`d/3`$ is $`D_5=\mathop{\mathrm{sat}}_3(M)\cdot\{1,2,4,8,16,32\}`$. For $`u=0,\ldots,4`$, every 3- and 5-exponent is allowed, at reciprocal weight $`15/8`$ for each fixed 2-exponent $`u`$ before multiplying by $`2^{-u}`$. At $`u\ge5`$ use the weight $`2^{-5}(2175/836)`$. Including index 3 and removing the family, the excess over 1 is
 ```math
 E_5=\frac16-\frac1{32}\left(\frac54-\frac{725}{836}\right)
     =0.1547049441\ldots<\frac16.
@@ -29,7 +29,7 @@ As before the full smooth pool requires a pure prime-power part: the mixed-only 
 
 A pure-three part is universal over $`G/N`$ since the kernel index monoid has no nontrivial pure power of 3. Thus all projected indices are divisible by 3, and the ordinary 3-divisible reciprocal budget $`5/4`$ forces 3. A normal index-3 part is ruled out by restriction to its two complementary fibers and quotient minimality, so the action is $`G/L=S_3`$ with $`N\le L`$. Write $`T=L/N`$, whose 2-part is 16. The [two-fiber obstruction](a5-third-factor-of-two-index3-actions.md) excludes every $`3\cdot5^j`$ part; the proof depends only on this action and smoothness.
 
-The upper pool for $`d/3`$ is $`D_5=\operatorname{sat}_3(M)\cdot\{1,2,4,8,16,32\}`$. For $`u=0,\ldots,4`$, every 3- and 5-exponent is allowed, at reciprocal weight $`15/8`$ for each fixed 2-exponent $`u`$ before multiplying by $`2^{-u}`$. At $`u\ge5`$ use the weight $`2^{-5}(2175/836)`$. Including index 3 and removing the family, the excess over 1 is
+The upper pool for $`d/3`$ is $`D_5=\mathop{\mathrm{sat}}_3(M)\cdot\{1,2,4,8,16,32\}`$. For $`u=0,\ldots,4`$, every 3- and 5-exponent is allowed, at reciprocal weight $`15/8`$ for each fixed 2-exponent $`u`$ before multiplying by $`2^{-u}`$. At $`u\ge5`$ use the weight $`2^{-5}(2175/836)`$. Including index 3 and removing the family, the excess over 1 is
 ```math
 E_5=\frac16-\frac1{32}\left(\frac54-\frac{725}{836}\right)
     =0.1547049441\ldots<\frac16.

@@ -6,8 +6,8 @@ The [normal odd Hall reduction](a5-fifth-factor-of-two-odd-hall-reduction.md) gi
 ```math
 \begin{aligned}
 S_-&=\tfrac38+w_4/6+w_1/24-1-\tfrac1{64}-\tfrac1{32}-\tfrac1{24}-\tfrac1{48}
-      =0.0109898325\ldots,\\
-S_+&=\tfrac7{16}+w_4/6+w_0/48-1-\tfrac1{128}-\tfrac1{24}-\tfrac1{48}
+      =0.0109898325\ldots,
+\\ S_+&=\tfrac7{16}+w_4/6+w_0/48-1-\tfrac1{128}-\tfrac1{24}-\tfrac1{48}
       =0.0344273325\ldots.
 \end{aligned}
 ```

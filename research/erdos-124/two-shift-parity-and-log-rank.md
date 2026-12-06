@@ -12,9 +12,9 @@ Fix a tail starting at exponent $s$ and choose two bases
 $a,b$ in distinct classes. Write $o$ for the number of odd
 bases in $D$, and $\ell$ for the number of odd bases among
 $a,b$. If
-$$
+```math
  so+\ell\equiv1\pmod2,
-$$
+```
 then an infinite set of omissions in this tail has arbitrarily
 large distinct omissions with ratio less than $1+\epsilon$
 for every $\epsilon>0$. At arbitrarily large suitable scales
@@ -46,10 +46,10 @@ Otherwise, there are three rationally independent logs.
 Choose an index $a$ **outside** such a triple, and another
 index $b$ from a different class. If reciprocal rank were
 two, for each $i\ne a$ write
-$$
+```math
  L_a/L_i=q_i+r_i t,\qquad t=L_a/L_b,
  \quad q_i,r_i\in\mathbb Q .
-$$
+```
 Every $r_i\ne0$ since no $L_a/L_i$ for $i\ne a$ is rational.
 Thus $tL_i=(L_a-q_iL_i)/r_i$, so both $\exp(L_i)$ and
 $\exp(tL_i)$ are algebraic. Applying the
