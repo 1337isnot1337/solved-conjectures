@@ -35,7 +35,7 @@
 // coordinate w=(d-d_*)/d_*, f=(1+w)^(-2), cofactor Q0~X^b. In the scaled
 // quadratic A+B y+D y^2, let U=B+2Df, W=A+Bf+Df^2, M=max(||B||,|D|).
 // Use proximity exponents s>=u>=w0>=a for four roots, with the other roots
-// outside the fixed neighborhood. Then |D|~M: U0..U3=o(M) give B=-2D*f
+// outside the fixed neighborhood. Assume a>delta>0. Then |D|~M: U0..U3=o(M) give B=-2D*f
 // through degree three up to o(M). If w0-a>delta, |U3|~M X^(-a)
 // from the unique slowest root; and |U2|<<M X^(-(w0+a)),
 // |U1|<<M X^(-(u+w0+a)), |U0|<<M X^(-sum exponents).
@@ -59,6 +59,53 @@
 // taking A<1/2 would omit some pure columns needed by the exact change.
 // This option does not apply if the leading root is repeated (quintic)
 // or if U3 dominance and the two real-root estimates have not been shown.
+//
+
+// QUINTIC VARIANT (constant D and discriminant degree exactly five).
+// Now c=c'=-B3/(2D) is rational and known. Let Z=q-c*x^3-Q(x), deg Q<=2.
+// For weights (2,5) on (x,Z) the graded equation is Z^2-Gamma*x^5,
+// Gamma=Delta5/(4D^2)!=0. Include pure x^n for 0<=n<=L and, for each
+// odd weight w=5,7,...,2I+5, include x^i Z^j with j the largest odd
+// integer <=w/5 and i=(w-5j)/2 (so i<=4). Require L>=I+3.
+// Graded reduction sends this vertical column to Gamma^((j-1)/2)
+// times x^((w-5)/2) Z, plus terms of smaller weighted degree.
+// These smaller terms are all supplied. Finally replace these Z-linear
+// columns by q-linear columns using the included pure terms through
+// x^(I+3). Thus the evaluation determinant of the Z-support differs
+// from the integer determinant by exactly Gamma^(sum (j-1)/2).
+// Dividing Z by either square root of Gamma changes this to a factor
+// Gamma^(-1/2) per vertical column, costing O(N) exponents. The
+// leading normalized ordinate penalty is J0*C^2/(5/2), since the
+// odd j have asymptotic density 2/5 per vertical index. The fraction
+// restriction is again A>=1/2.
+//
+// For four roots, suppose a>delta, u-w0>delta, q6>w0+a+delta and
+// q5>3*(w0+a)/2+delta. Here qj bounds |Wj|/M by X^(-qj).
+// The unique slowest pair gives U2~M X^(-B*) in magnitude, B*=w0+a.
+// U4=10D~M. From Delta6=0 we get U3^2=-2U2U4+o(M^2 X^(-B*)),
+// as U1,U0,W6 are of strictly smaller size. Thus |U3|~M X^(-B*/2).
+// In Delta5=2U2U3+2U1U4+2U0U5-4D W5 the first term dominates,
+// since u>B*/2+delta. In raw coordinates, |Gamma|~X^(2-9p-3B*/2).
+// The cubic coefficient difference is exactly -U3/(2D) in normalized
+// units. Therefore the divided ordinate can be bounded on contours by
+// J(t,d)=9p/2-1+3B*/4+max(2(p-t),b-4t,b-3t-B*/2,b-d,0).
+// This is a genuinely different contour cost for the quintic branch;
+// it does not require a discriminant-leading separation or denominator.
+
+// Complementary families. In the distinct-leading-root case one may
+// replace BOTH weight-w basis columns by the normalized powers of
+// q-c*x^m-Q(x) and q-c'*x^m-Q(x), divided by (c'-c)^j. Their leading
+// branch evaluations are (0,1) and ((-1)^j,0) after removing x^w.
+// Hence each block determinant differs from the integer basis by
+// 1/(c'-c) up to sign, regardless of j. In the quintic case one may
+// likewise use a single normalized column at every even AND odd
+// weight through 2L, taking the largest j of matching parity. The
+// lower-weight reduction includes all pure reference columns even
+// when the original support chose their vertical power representatives.
+// This gives power-column densities 1/(2m) and 1/5, respectively.
+// Near the first padded-envelope quintic box the new modes have negative
+// numerical saving; the actual-p replay closes that band separately.
+// These bases are alternative analytic tools, not needed for that replay.
 //
 // Finite checks below verify the graded-multiplier identity in quadratic
 // rings Q(sqrt N) for multiple N and powers. The proof is not numerical.
