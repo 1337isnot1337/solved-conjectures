@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify the conditional factor counts and cycle cutoff in Féray’s word proof."""
+"""Verify Féray’s word-law reductions to an explicit class-product mixing hypothesis."""
 import json
 import subprocess
 
@@ -16,11 +16,13 @@ MODULES = [
     "Conjectures.FerayWordCycleTail",
     "Conjectures.FerayWordFactorCycles",
     "Conjectures.FerayWordInputTail",
+    "Conjectures.FerayWordClassMixture",
+    "Conjectures.FerayWordParityMixture",
+    "Conjectures.FerayWordMixtureVariation",
+    "Conjectures.FerayWordMixingReduction",
+    "Conjectures.FerayWordMixingLimit",
 ]
-REPLAY_ROOTS = [
-    "Conjectures.FerayConjugatePowerWordCounting",
-    "Conjectures.FerayWordInputTail",
-]
+REPLAY_ROOT = "Conjectures.FerayWordMixingLimit"
 REQUIRED = [
     "FerayConjugatePowerWord.Permutation.ext",
     "FerayConjugatePowerWord.Permutation.one_forward",
@@ -57,6 +59,19 @@ ENDPOINTS = [
     "FerayConjugatePowerWord.Cycles.word_factor_cycleCounts",
     "FerayConjugatePowerWord.Cycles.uniform_product_inputs",
     "FerayConjugatePowerWord.Cycles.uniform_word_factor_tail",
+    "FerayConjugatePowerWord.Mixture.classProductAtom_nonneg",
+    "FerayConjugatePowerWord.Mixture.sum_classProductAtom",
+    "FerayConjugatePowerWord.Mixture.word_representative_mixture",
+    "FerayConjugatePowerWord.Mixture.parityAtom_nonneg",
+    "FerayConjugatePowerWord.Mixture.sum_parityAtom",
+    "FerayConjugatePowerWord.Mixture.parity_representative_mixture",
+    "FerayConjugatePowerWord.Mixture.averageAtom_isAtomLaw",
+    "FerayConjugatePowerWord.Mixture.atomTV_le_one",
+    "FerayConjugatePowerWord.Mixture.atomTV_average_le",
+    "FerayConjugatePowerWord.Mixture.uniform_mixture_tv_le",
+    "FerayConjugatePowerWord.Mixture.wordTV_le_of_class_mixing",
+    "FerayConjugatePowerWord.Mixture.wordTV_isBigO_of_class_mixing",
+    "FerayConjugatePowerWord.Mixture.tendsto_wordTV_of_class_mixing",
 ]
 
 
@@ -77,17 +92,16 @@ def audit_declarations(modules):
 
 def main():
     modules = gate.dependency_order(MODULES)
-    closures = {root: sorted(replay.local_closure(gate.LEAN, [root])) for root in REPLAY_ROOTS}
-    if modules != MODULES or set().union(*closures.values()) != set(MODULES):
-        raise RuntimeError(f"Unexpected project import closure for the replay roots: {closures}")
+    closure = replay.local_closure(gate.LEAN, [REPLAY_ROOT])
+    if modules != MODULES or closure != set(MODULES):
+        raise RuntimeError(f"Unexpected project import closure for {REPLAY_ROOT}: {sorted(closure)}")
     before = gate.source_hashes(modules)
     for module in modules:
         path = module.replace(".", "/") + ".lean"
         gate.run("lake", "env", "lean", "-j1", "-M4500", "-DwarningAsError=true", path)
         gate.run("lake", "build", module)
     inventory = audit_declarations(modules)
-    for root in REPLAY_ROOTS:
-        gate.run("lake", "env", "python3", "../scripts/replay_lean.py", "--root", root)
+    gate.run("lake", "env", "python3", "../scripts/replay_lean.py", "--root", REPLAY_ROOT)
     if gate.source_hashes(modules) != before:
         raise RuntimeError("Candidate proof inputs changed")
     gate.export_artifacts(TASK, MODULES, modules)
@@ -96,7 +110,7 @@ def main():
     inventory_file.write_text(json.dumps(inventory, indent=2, sort_keys=True) + "\n")
     receipt_file = destination / "candidate-receipts" / f"{TASK}.json"
     receipt = json.loads(receipt_file.read_text())
-    receipt["kernel_replay_closures"] = closures
+    receipt["kernel_replay_closures"] = {REPLAY_ROOT: sorted(closure)}
     receipt["owned_declaration_summary"] = inventory["summary"]
     receipt["declaration_inventory_sha256"] = gate.digest(inventory_file)
     receipt["required_endpoints"] = ENDPOINTS

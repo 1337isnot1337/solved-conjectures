@@ -5,6 +5,11 @@ import Conjectures.FerayWordSubsetOrbits
 import Conjectures.FerayWordCycleTail
 import Conjectures.FerayWordFactorCycles
 import Conjectures.FerayWordInputTail
+import Conjectures.FerayWordClassMixture
+import Conjectures.FerayWordParityMixture
+import Conjectures.FerayWordMixtureVariation
+import Conjectures.FerayWordMixingReduction
+import Conjectures.FerayWordMixingLimit
 import Conjectures.PomeranceSarkozyDensityOneSet
 import Conjectures.ByrneTaitOddSidon
 import Conjectures.SaganWilsonPlacticMode

@@ -2,7 +2,7 @@
 
 ## Féray’s conjugate-power word-measure conjectures
 
-Lean counts all joint fibers of the conditioned factors. It also proves the exponential cycle moment at every size and the two-factor exceptional-event probability bound for the original uniform permutation pair at every positive size. Character estimates, total-variation mixing and the cycle limits remain in the written proof. [Source, review and verification](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/feray-conjugate-power-word/FORMALIZATION.md).
+Lean verifies the conditional word-factor counts and the exceptional cycle bound. The total-variation rate and convergence to zero for the original word now follow in Lean under the explicit typical-class mixing estimate. The character estimates supplying that hypothesis, the sharp rate and the cycle limits remain in the written proof. [Source, review and verification](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/feray-conjugate-power-word/FORMALIZATION.md).
 
 ## Erdős’s one-third pinned-distance conjecture
 

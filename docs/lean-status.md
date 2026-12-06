@@ -2,7 +2,7 @@
 
 ## Féray’s conjugate-power word-measure conjectures
 
-Partial Lean verification covers the word identity, conditional joint counts, cycle moment, and logarithmic cycle-count tail for both factors on the original uniform inputs. [Source, review and verification](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/feray-conjugate-power-word/FORMALIZATION.md).
+Partial Lean verification covers the conditional factor counts, the cycle bound, and the reduction of the total-variation rate and convergence to the typical-class mixing estimate. [Source, review and verification](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/feray-conjugate-power-word/FORMALIZATION.md).
 
 ## Sagan–Wilson’s plactic coefficient-mode conjecture
 

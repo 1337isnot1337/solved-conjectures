@@ -34,6 +34,11 @@ modules=(
   Conjectures.FerayWordCycleTail
   Conjectures.FerayWordFactorCycles
   Conjectures.FerayWordInputTail
+  Conjectures.FerayWordClassMixture
+  Conjectures.FerayWordParityMixture
+  Conjectures.FerayWordMixtureVariation
+  Conjectures.FerayWordMixingReduction
+  Conjectures.FerayWordMixingLimit
   Conjectures.ErdosPinnedDistances
   Conjectures.ErdosPinnedDistanceQuadruples
   Conjectures.ErdosPinnedDistanceConcentration
