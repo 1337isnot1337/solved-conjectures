@@ -1,5 +1,5 @@
 // BigInt checks for the integer constant-ordinate sectors in the .96 band.
-const Q=10000000n*75n*32n*8n*34n;
+const Q=10000000n*75n*24n*8n*34n*24n;
 const kappa=Q/1000000n,eta=Q/10000000n,mu=Q/20000n;
 const min=(...q)=>q.reduce((a,b)=>a<b?a:b),max=(...q)=>q.reduce((a,b)=>a>b?a:b);
 const p=h=>98n*h/75n+kappa;
@@ -10,17 +10,25 @@ function height(h){
 }
 const h0=160590n*Q/1000000n, h1=162500n*Q/1000000n,zTop=rawTop(h1),vmin=Q-h1;
 const [L0,V0]=height(h0),a4=128000n*Q/1000000n;
+const a5=Q/10n;
+const disc5=2n*L0+(6n*p(h0)-Q)*V0;
+if(!(disc5<(3n*a5-7n*mu)*V0&&disc5<(vmin+4n*a5-5n*zTop-7n*mu)*V0))throw Error("degree-four threshold");
 const disc=2n*L0+(7n*p(h0)-Q)*V0;
 if(!(disc<(4n*a4-7n*mu)*V0&&disc<(vmin+4n*a4-4n*zTop-7n*mu)*V0))throw Error("degree-three threshold");
+if(!(4n*zTop<vmin&&Q-h0<6n*(h0-mu)))throw Error("raw weight order");
 let accepted=0,excluded=0,least=1;
-const thresholds=[[160590,542000],[160700,540300],[160800,538900],[160900,537400],[161000,535900],[161100,534400],[161200,532900]];
+const thresholds=[[160590,535500],[160700,534500],[160800,533700],[160900,533200],[161000,532000],[161100,531400],[161200,530800]];
 for(const [lo,A] of thresholds){
  const start=BigInt(lo)*Q/1000000n,E=BigInt(A)*Q/1000000n;
- for(let i=0n;i<32n;i++){
-   const h=start+i*(h1-start)/32n,H=start+(i+1n)*(h1-start)/32n;
+ for(let i=0n;i<24n;i++){
+   const h=start+i*(h1-start)/24n,H=start+(i+1n)*(h1-start)/24n;
    const [L,V]=height(h);
-   const v=Q-H,z=max(h-mu,(v+E)/8n-mu),Z=rawTop(H);
-   if(L<0n||z>Z){excluded++;continue;}
+   const v=Q-H,z0=max(h-mu,(v+E)/8n-mu),Z0=rawTop(H),ph=p(H);
+   if(L<0n||z0>Z0){excluded+=24;continue;}
+   for(let j=0n;j<24n;j++){
+   const z=z0+j*(Z0-z0)/24n, Z=z0+((j+1n)*(Z0-z0)+23n)/24n;
+   const Ht=min(L,(6n*Q+9n*ph-31n*z-3n*v)*V);
+   if(Ht<0n){excluded++;continue;}
    const W=j=>min(v+E-j*Z,(8n-j)*z)-7n*mu;
    const S1=E-Z,S2=E-2n*Z,S3=max(0n,E-3n*Z);
    const u3=max(S3,min(S2,W(7n)));
@@ -31,10 +39,11 @@ for(const [lo,A] of thresholds){
    const u1=max(S1,min(W(5n),u2+u3,E));
    const D4=min(E,u1+u3,2n*u2,W(4n));
    const G=min(u1+z,u2+2n*z,u3+3n*z,4n*z,v);
-   const P=p(h);
-   const margin=min(D6-10n*P+2n*Q,D5-11n*P+2n*Q,D4-7n*P+Q,G-3n*P)*V-2n*L;
+   const P=ph;
+   const margin=min(D6-10n*P+2n*Q,D5-6n*P+Q,D4-7n*P+Q,G-3n*P)*V-2n*Ht;
    if(!(margin>0n))throw Error("sector "+lo+", slice "+i);
    least=Math.min(least,Number(margin)/Number(Q*V));accepted++;
+   }
  }
 }
 
