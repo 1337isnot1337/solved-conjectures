@@ -73,8 +73,12 @@
 // nonempty window and count points there by the short fit. W^(j)/W
 // is O(X^(jr)) off the root windows, by log derivatives or the
 // product rule. With the fixed r'=r+.00002 buffer this yields all
-// relative jet estimates |W_j|/M << X^(-(v+E-jr')) from the strip at
-// the observation (W=-Ue-De^2, |e|<<X^-v, |U|/M~X^-E, E<v).
+// relative jet estimates from W=-Ue-De^2, |e|<<X^-v, and
+// |U|/M comparable to X^-E. Initially the combined bound is
+// |W_j|/M << X^(-(v+min(E,v)-jr')). To obtain the root-sum cap from
+// a nonvanishing jet, note first that jr'<2v for all orders used;
+// this rules out E>=v in that argument, including the six-root case.
+// For the remaining contours the bound is |W_j|/M << X^(-(v+E-jr')).
 // There are only boundedly many deletions per original component at
 // each radius; they are not repeated once per chart. A near real
 // projection of a complex root is covered by the same real interval.
