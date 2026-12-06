@@ -48,3 +48,5 @@ At this prime v_l(y_k)=2a while v_l(y_i)=v_l(y_j)=-a. Multiply by l^a and evalua
 l^a divides c_i e_j - c_j e_i.
 ```
 Consequently the product U_k of *all* concentrated prime powers on k divides the single opposite determinant. This is a uniform finite divisor bound on each U_k at fixed oriented core, independently of the number of primes. As in the balanced split test the determinants are nonzero. Unlike the prior proof, it already gives explicit denominator allocations to feed directly into reconstruction. It still requires the equal-endpoint-valuation regime.
+
+The argument can also be applied one prime at a time before choosing any stripped core: set Z_i=dq_i-D. At a concentrated l their coefficient valuations are -a,-a,at least 2a. Thus product Z_i is integral over Z_l, and the identity D² sum Z_i=product Z_i-2D³-d² gives integral sum. Multiply by l^a, evaluate at the endpoints and take the two-column determinant as above. This proves l^a | C_i E_j-C_j E_i even if other primes have asymmetric endpoint weights. The stronger claim in the stripped core needs their weights to be equal.
