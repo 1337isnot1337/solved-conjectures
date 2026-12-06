@@ -74,3 +74,27 @@ Here are the needed changes, including the check at the new smaller $H$ transiti
 - Chan's fixed-gap densities and Lemma 1 then give the moment asymptotic with the left-endpoint normalization exactly as before. The endpoint at $\Gamma$ is not claimed.
 
 The principal review targets are coefficient-uniform conic counting, the near-vertex derivative argument, and the analytic transition arithmetic. The search for an argument reaching an unrestricted, subpower maximum remains separate.
+
+
+## Appendix: an explicit choice of the first determinant size
+
+No search over a growing degree is needed. For positive $c,d$, let $w_j(c,d)$ be the $j$-th smallest $ci+dj$ over nonnegative integer pairs, counted with multiplicity. Cover lattice points by their unit squares: the union for $ci+dj\le A$ contains the triangle of size $A$ by taking floors, and is contained in the triangle of size $A+c+d$. Thus
+
+```math
+\sqrt{2cd\,j}-(c+d)\le w_j(c,d)\le\sqrt{2cd\,j}.
+```
+
+Both the fixed-width band and the smaller-width moment transition have $v_0=1-h\ge0.8111$, $p(1-2p)\le1/8$, and $tv_0=p(1-2p)+v_0/10000$. Therefore
+
+```math
+\sqrt{2tv_0}-\sqrt{2p(1-2p)}>0.00016,\qquad t+v_0<1 .
+```
+
+For the first inequality rationalize and use the displayed lower bound on $v_0$ and the upper bound $v_0\le0.83645$; for the second use $t\le (1/8)/0.8111+1/10000$ and $v_0\le0.83645$. Taking the first $s=10^8$ integer monomials by scale weight gives a strict difference between the required Taylor and integer scale exponents of at least
+
+```math
+0.00016 \sum_{j\le s}\sqrt j-s
+\ \ge\ 0.00016(2/3)s^{3/2}-s > 0 .
+```
+
+This is deliberately wasteful and is an existence bound, not a suggestion to evaluate a $10^8$-row determinant numerically. It makes the first degree fixed in both applications, including when $p,h$ vary with $X$. The bounded-complexity hypothesis for Yomdin–Gromov is consequently uniform. The second-stage determinants remain of sizes six, seven, eight or thirteen.
