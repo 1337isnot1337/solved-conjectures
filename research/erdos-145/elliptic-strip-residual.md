@@ -47,3 +47,22 @@ On either sign of $z$, split into the far part $|d-s|\ge P/32$ and the near part
 This is positive and $\gg X/P^4$ between any five points on the same sign: monotonicity keeps $|w|\le1/32$, where the parenthesis is at least $3-48/32$. Yet the fourth divided difference of $q(k)$ is zero, and the discrepancy $|q(k)-f(d(k))|=O(H/P^2)$ gives divided-difference error $o(X/P^4)$, since integer $k$'s are separated by at least one and $h+2p<1$. This contradicts the divided-difference mean value formula. Thus there are boundedly many points per class.
 
 **Remaining blocker in this strip:** genuinely nonsingular Weierstrass-type cubics $L^2=R(d)$, with coefficient heights depending on the window, and the original thin-strip condition. A generic integer-point count on a cubic cannot just be treated as $X^{o(1)}$. This note proves that all the other components of the upper strip have the required subpower count per chart piece; it does not bound those elliptic components or the smaller-width transition.
+
+
+## 3. A real-analytic obstruction to discarding the elliptic case
+
+A nonsingular member of the surviving cubic family can have sixth-order contact with the model curve. Indeed set
+
+```math
+F(x,y)=y^2+(70x-21)y+6x^3-35x^2+84x-105 .
+```
+
+Then
+
+```math
+x^4F(x,x^{-2})=(x-1)^6(6x+1).
+```
+
+The discriminant in $y$ is $-24x^3+5040x^2-3276x+861$, with nonzero polynomial discriminant $-165545875631808$. The affine branch through $(1,1)$ is smooth there, since $F_y(1,1)=51$. Thus the two real curves agree through Taylor degree five at that point.
+
+Order six is in fact maximal for a nonzero polynomial of this support at a positive $x_0$: multiplying the inverse-square evaluation by $x^4$ yields a polynomial of degree at most seven with zero coefficient of $x$. The map from the seven coefficients of the cubic to this evaluated polynomial is injective, as the seven exponents $0,2,3,4,5,6,7$ are distinct. A zero of multiplicity seven at a nonzero $x_0$ would force a multiple of $(x-x_0)^7$, whose coefficient of $x$ is nonzero. This example does not construct a dense strip of integer solutions, but it explains why elementary low-order real curvature alone cannot exclude the remaining elliptic geometry.
