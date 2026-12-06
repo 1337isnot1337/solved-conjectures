@@ -45,7 +45,16 @@
 // 1-5.010h-1e-6<=p<=4.010h/3+1e-6 needs the T point count.
 // Use first blocks at t=p(1-2p)/(1-h)+1e-7 and subcharts at width
 // exponent h-eta, eta=1e-7, with the usual two-stage integer
-// determinant. Mask relations intersect each fixed first-block
+// determinant. For a fully fixed first support with the reduced
+// slack, use the lattice-triangle estimate in conic-middle-band.md:
+// the m-th weight lies between sqrt(2cd*m)-(c+d) and sqrt(2cd*m).
+// Here t+v<1 and sqrt(2tv)-sqrt(2p(1-2p))>1e-7 on the entire range,
+// by rationalizing and using v>=.8111 and p(1-2p)<=1/8.
+// Taking m=10^16 yields a positive margin even with these very crude
+// bounds. The degree is huge but fixed, so the chart complexity
+// constants are independent of X. The second relations use the
+// small explicit column sets in the checkers.
+// Mask relations intersect each fixed first-block
 // rational factor: if the factor fails to divide a chart relation,
 // Bezout gives O(1) observations there; otherwise its leading
 // monomials obey all the degree restrictions. Rational irreducible
