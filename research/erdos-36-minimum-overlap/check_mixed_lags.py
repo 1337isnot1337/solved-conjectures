@@ -103,3 +103,6 @@ if __name__ == '__main__':
     directory = parser.parse_args().data
     for case in CASES:
         check_case(directory, *case)
+    haugland_window = Q(193, 194)*(Q(380927, 10**6)+Q(50, 49152))
+    assert haugland_window == Q(28306652449, 74496000000) < Q(19, 50)
+    print('The Haugland projection passes every 193-knot constraint at cap 0.38.')

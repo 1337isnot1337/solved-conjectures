@@ -51,6 +51,13 @@ P_{sk-r,sk+r}=
 ```
 This follows by summing the affine interpolants on both sides. The [integer weights and verifier](check_mixed_lags.py) use $`(s,r)=(256,96)`$ to evaluate the polynomial on these atoms without materializing the fine grid. A floating-point linear program suggested weights, which were rounded and checked at each input with rational arithmetic. The $`P_k`$ for arbitrary continuum profiles still use all of their actual fine cell means. The result excludes a particular finite support as a witness for a moment relaxation. Finding an inequality that works for all feasible means at a cap below the unrestricted infimum remains open.
 
+There is an explicit limit to these 51 windows. Project Haugland's 51-cell construction to its means on the $`N=49152`$ grid and call the resulting step profile $`\bar f`$. A jump of size $`d`$ at fraction $`t`$ of a fine cell contributes $`2(2/N)t(1-t)\lvert d\rvert\le\lvert d\rvert/N`$ to $`\lVert f-\bar f\rVert_1`$. There are at most 50 interior jumps, each of size at most one, and no fine cell contains two. Hence the norm is at most $`50/N`$. The difference has zero integral, so testing it against any function taking values in $`[0,1]`$ costs at most half this norm. Replacing the two colors in turn increases the peak by at most $`\lVert f-\bar f\rVert_1`$. Haugland's peak is below $`0.380927`$. Each run of 193 knots of the projected profile therefore has
+```math
+P\le \frac{193}{194}\left(0.380927+\frac{50}{49152}\right)
+=\frac{28306652449}{74496000000}\lt0.38 .
+```
+Thus the point mass on these means passes **all** 193-knot constraints at cap $`0.38`$, even with arbitrary moment order. The finite windows can all have a cap strictly below the actual peak. Longer runs, other resolutions or additional constraints are needed to compete with the unrestricted lower bounds. [Haugland's construction](https://arxiv.org/html/1609.08000)
+
 ## Increasing the order recovers the unrestricted constant
 
 Let $`D_N=\min_a\max_{p,q}P_{p,q}(a)`$. For integer $`r\ge1`$, let $`H_{N,r}`$ be the infimum of the caps $`U\ge0`$ for which some probability measure on the balanced cell-mean box obeys, for every run,
