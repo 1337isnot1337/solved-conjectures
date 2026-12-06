@@ -63,7 +63,7 @@ Otherwise $1-bh-\kappa<p<ah+\kappa$, so $h>(1-2\kappa)/(a+b)$. If $p\le(15h-1)/8
 The only remaining region has $p>(15h-1)/8-\kappa$, and thus
 
 ```math
-\frac{1-2\kappa}{a+b}<h<\frac{1+16\kappa}{15-8a}.
+\frac{1-2\kappa}{a+b}\lt h<\frac{1+16\kappa}{15-8a}.
 ```
 
 This puts $(h,p)$ in the box of §1: the extremal bounds at $\beta=83/22$, $\kappa=10^{-6}$ give $0.174<h<0.181$ and $0.201<p<0.215$. Moreover

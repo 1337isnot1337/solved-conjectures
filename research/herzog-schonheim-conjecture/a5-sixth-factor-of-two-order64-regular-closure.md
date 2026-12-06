@@ -5,16 +5,16 @@
 ## A tighter global count
 
 Use the [regular order-64 envelope](a5-sixth-factor-of-two-order64-first-envelopes.md). Its union of index pools is
-\[
+```math
  \{4,8,16,32\}\ \cup\ 6D_5\ \cup\ 32D_1,\qquad
  (6D_5)\cap(32D_1)=96D_1 .
-\]
+```
 Debit the absent $`32\cdot5^j,\ j\ge1`$, and index 64, as before. The previous upper bound also counted **32 twice**: it is both a universal anchor and the unit row of $`32D_1`$. Subtracting the duplicate $`1/32`$ is legitimate regardless of where any exterior-only part actually is. Hence the improved excess is
-\[
+```math
  F'_-=\frac{15}{32}+\frac{w(D_5)}6+\frac{w(D_1)}{48}
        -1-\frac1{128}-\frac1{64}-\frac1{32}
        =\frac{2655}{26752}=0.0992449163\ldots .
-\]
+```
 This is simply a stricter bound than the previous conservative one. All consequences obtained with the old upper bound remain valid.
 
 Index 12 is required (alternatively, omitting it from $`F'_-`$ forces 18 and 24; these together with 6 exclude $`6\cdot5^j`$, whose $`1/24`$ cost exceeds the residual). The [index-6 five-ray $`F_6`$](a5-sixth-factor-of-two-order64-last-mixed-five-ray.md) is absent. Thus at least one higher pure even index $`2\cdot3^s,\ s\ge2`$, is present: omitting the whole family would cost $`1/12>F'_--1/24`$. Both/either exterior pure-three alternatives were [excluded](a5-sixth-factor-of-two-order64-one-exterior-three-impossible.md) in the preceding exterior analysis, and the nonnormal alternative requires such a slice. We may therefore use [the mandatory 288 crossing](a5-sixth-factor-of-two-order64-final-exterior-anchors.md) in the surviving mixed exterior. The [higher-pure forcing argument](a5-sixth-factor-of-two-order64-last-mixed-force18.md) now gives index 18 and omission of the $`12\cdot5^j`$ family $`F_{12}`$. Index 24 follows because the residual $`0.0367449162\ldots`$ is below $`1/24`$. The same argument gives $`F_{24}`$, leaving $`0.0263282496\ldots<1/36`$, so 36 occurs.
@@ -30,7 +30,7 @@ If 48 were absent, the excess $`0.0054949163\ldots`$ would force 54. Applying th
 The remaining excess is $`0.0072310273\ldots`$, forcing 72. At this point the third-layer proof is shared with the [sole-exterior closure](a5-sixth-factor-of-two-order64-sole-exterior-closure.md). Explicitly, the masks of 12,24,48 occupy 28 points on the opposite first-layer arm. The [affine color rule](a5-sixth-factor-of-two-order64-arm-geometry.md) puts any other mask of size at least 16 wholly on the first reference arm and a size-eight mask at least halfway there. Thus 36 has 16 reference points, and 72 has $`h=8,t=9,\ell=1`$ with at least four reference points (a smaller $`h`$ would require $`t=3`$ and could not meet 18 there). Their reference portions are disjoint, since both fill second-layer arms while the full-half 54 has to be present in a second-layer arm at every point. The resulting reference union has size at least 20. It cannot admit a $`36\cdot5^j`$ part, which would need at least 16 points wholly in the first reference arm: in one second-layer arm the slice is full and in the other 54 is coprime in both normalized factors. Hence $`F_{36}`$ holds.
 
 After $`F_{36}`$ the excess is only $`23/80256=0.00028658\ldots`$, forcing 108 and 162. As in the sole-exterior proof, 108 cannot have $`h=2,t=9,\ell=6`$, since at the reference union just described it cannot fit beside 54 in the unfilled second-layer arm. It therefore has $`h=4,t=27,\ell=1`$, and its 16-point mask meets that union. At a meeting point, 54 and 108 fill two distinct third-layer arms of the available second-layer arm. The whole-half 162 occupies the remaining one at that point, with normalized factors $`(3,1)`$. A $`54\cdot5^j`$ part must use that same arm and has two normalized five-power factors, impossible. Thus $`F_{54}`$ subtracts $`1/216`$, leaving exactly
-\[
+```math
  -3137/722304<0.
-\]
+```
 This completes the two-point exterior and hence both regular order-64 Hall branches. The other order-192 and pure-three configurations are not implied by it.

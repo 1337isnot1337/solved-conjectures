@@ -6,7 +6,7 @@ Use the $S(H,P)$ and $T(H,P)$ of [Chan, §§2–4](https://arxiv.org/pdf/2310.08
 
 ## 1. Primitive cofactor pairs bound the entire sextuple count
 
-In any fixed polynomial band bounded away from $p=0$, let $\mathcal R$ consist of the pairs $(d_1,d_2,q_1,q_2)$ from positions $d_j^2q_j\in[X/2,X]$ at distance at most $H$, with distinct primes $d_j\in[P,2P)$ and $\gcd(q_1,q_2)$ at most Chan's polylogarithmic $D'$. Each such pair contributes at most $O(H)$ sextuples: there are $O(H)$ choices for the third integer position, and a number $\le X$ has at most $\log(X)/(2\log P)=O(1)$ prime-square divisors of this size. Thus $S(H,P)\ll H\#\mathcal R$.
+In any fixed polynomial band bounded away from $p=0$, let $\mathcal R$ consist of the pairs $(d_1,d_2,q_1,q_2)$ from positions $d_j^2q_j\in[X/2,X]$ at distance at most $H$, with distinct primes $d_j\in[P,2P)$ and $\gcd(q_1,q_2)$ at most Chan's polylogarithmic $D'$. Each such pair contributes at most $O(H)$ sextuples: there are $O(H)$ choices for the third integer position, and a number $\le X$ has at most $\log(X)/(2\log P)=O(1)$ prime-square divisors of this size. Thus $`S(H,P)\ll H\#\mathcal R`$.
 
 For fixed $d_1,d_2$, the reduced cofactor ratio $q_2/q_1$ lies within $O(H/X)$ of $(d_1/d_2)^2$ and has denominator at most $X/P^2$. Farey spacing gives at most $O(1+HX/P^4)$ such reduced ratios, and $D'$ bounds the multiplicity from the canceled gcd. Hence, suppressing fixed powers of $\log X$,
 
@@ -14,7 +14,7 @@ For fixed $d_1,d_2$, the reduced cofactor ratio $q_2/q_1$ lies within $O(H/X)$ o
 S(H,P)\ \ll_{\log}\ HP^2+H^2X/P^2 .
 ```
 
-Instead, count both rational coordinates together by the $d=1$ case, Chan (17), of Huxley's rational-point theorem. The function is $\sqrt{t}$ on a fixed compact positive interval, subdivided by fixed rational affine charts so the abscissa lies in $[0,1]$. The denominator bounds are $O(X/P^2)$ and $O(P)$, and the error is $O(H/X)$. The relevant first and second derivative minors are nonzero (for $\sqrt{a+bt}$ the $2$-by-$2$ minor is $-b^4/(64(a+bt)^3)$). Its small-tolerance condition is satisfied uniformly, for example for $p\le0.35$ and $h\le0.1889$, because $HP^2/X=o(1)$. The reduced prime ratio determines both primes, and the only cofactor multiplicity is again $D'$. This gives the alternative bound
+Instead, count both rational coordinates together by the $d=1$ case, Chan (17), of Huxley's rational-point theorem. The function is $\sqrt{t}$ on a fixed compact positive interval, subdivided by fixed rational affine charts so the abscissa lies in $[0,1]$. The denominator bounds are $O(X/P^2)$ and $O(P)$, and the error is $O(H/X)$. The relevant first and second derivative minors are nonzero (for $\sqrt{a+bt}$ the $2$-by-$`2`$ minor is $-b^4/(64(a+bt)^3)$). Its small-tolerance condition is satisfied uniformly, for example for $p\le0.35$ and $h\le0.1889$, because $HP^2/X=o(1)$. The reduced prime ratio determines both primes, and the only cofactor multiplicity is again $D'$. This gives the alternative bound
 
 ```math
 S(H,P)\ \ll_{\log}\ H X^{2/3} P^{-2/3}+H^{4/3}X P^{-4/3}.

@@ -17,10 +17,10 @@ $\beta_d=p_d(x)/x$ is constant within each multiplicative class.
 signed combination of reserved powers using at most two
 multiplicative classes, with arity $s$ and integer coefficient cap
 $K$ satisfying
-$$
+```math
  s\le\frac{\log W}{16\log\log W},\qquad
  \log K\le W^{1/2},
-$$
+```
 can lie strictly between $\delta x\exp(W^{9/10})$ and $x/2$.
 There is no restriction on the parent sizes. In particular the
 number of parents need not be fixed. These are constraints on
@@ -44,9 +44,9 @@ two powers and the ratio of their integer coefficients.
 The logarithmic height of the latter is at most $O(L+t_i)$
 and the two exponents are at most $O_D(\log P)$.
 Consequently the nonzero partial sum is bounded below by
-$$
+```math
  P\exp[-C_D U(L+t_i)].
-$$
+```
 The same inequality is immediate for a one-class partial
 sum, equal signs, or an empty class after combining terms.
 There are at most three logarithms: importantly, $C_D$
@@ -59,9 +59,9 @@ At each step either $n$ is at least half the lower bound
 (necessarily true at the final term of a nonzero expression)
 or $L+t_{i+1}\le C'_D U(L+t_i)$.
 Iteration gives
-$$
+```math
  \log(P/n)\le L(C_D U)^s
-$$
+```
 in the nonzero case, after adjusting the constant. For a
 minimal zero block it gives
 $t_\ell\le L(C_D U)^{\ell-1}$ up to a fixed constant.
@@ -71,18 +71,18 @@ bases $a,b$, its exact equality at the two lowest exponents
 in the respective classes is $A a^j=B b^k$ after choosing
 positive signs. Here $A,B$ are positive integers of size
 at most $sK e^{t_\ell}$. For prime-valuation vectors,
-$$
+```math
  j v(a)-k v(b)=v(B)-v(A).
-$$
+```
 Because $v(a)$ and $v(b)$ are rationally independent,
 a fixed two-row minor has nonzero determinant.
 It bounds $j,k$ by $O_D(L+t_\ell)$. The highest power in
 the block differs on the log scale from its own class
 minimum by at most $t_\ell$. Thus the exact mixed zero also
 satisfies
-$$
+```math
  \log P\le L(C_D U)^s .
-$$
+```
 The proof gives an effective bound for its largest parent
 by elementary inversion for each fixed $s,K$. A pure class
 zero may occur at any height, and is instead canceled
@@ -99,9 +99,9 @@ At $u=\log x=e^W$ the ratio
 $L[C_D(1+\log u)]^s/u$ tends to zero uniformly for the
 listed $s,K$. It is decreasing for larger $u$ because
 $s/(1+\log u)<1$. Hence $\log P\le2\log x$ and in turn
-$$
+```math
  \log(P/x)\le L(C'_D W)^s.
-$$
+```
 
 Discard the low parents, which change the actual value by
 at most $C_0sK\delta x$. A high parent has the form
@@ -110,10 +110,10 @@ All normalized reference parents $P_0$ satisfy
 $\log P_0\le L(C'_D W)^s$. In particular
 $U_0=1+\log\log(e^e+P_0)\ll_D (\log W)^2$.
 Uniformly in the allowed $s,K$ we have
-$$
+```math
  L(C_D U_0)^s \le
  W^{1/2+(2+o(1))/16+o(1)} < W^{3/4}.
-$$
+```
 
 Remove minimal zero reference blocks. Pure ones cancel in
 the actual expression because their multiplier $\beta_b$

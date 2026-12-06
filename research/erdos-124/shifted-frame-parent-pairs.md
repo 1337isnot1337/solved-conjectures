@@ -51,7 +51,7 @@ within $5y/8$ of $N-u-3y/2$, which is nonnegative.
 Write $r=N-u-z$, so $7y/8\le r\le17y/8$.
 The two frames have base remainders $x=r$ and $x=r-w$.
 Within either frame, choose whether to add the least
-label of value $y$ so the remainder $q\in\{x,x-y\}$
+label of value $y$ so the remainder $`q\in\{x,x-y\}`$
 has folded value at least $g/2$. This is possible whenever
 $x\in[y/4,7y/4]$ by the same overlap calculation:
 in $[y,S]$ the two distances $S-x$ and $x-y$ sum to $g$,
@@ -63,9 +63,9 @@ $u$ with $v$ produces a second valid remainder $q-e$.
 The two folds are both at least $g/2-e$ and differ by
 at most $e$. The **only possible collision** is the exact
 midpoint equation $2q=S+e$, or equivalently
-$$
+```math
  x=(S+e)/2 \quad\text{or}\quad x=y+(S+e)/2.
-$$
+```
 Both folded values are genuine global omissions below
 $y$, by prefix reflection and the disjoint high masks.
 

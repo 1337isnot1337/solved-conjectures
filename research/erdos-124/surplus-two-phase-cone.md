@@ -21,18 +21,18 @@ suppose there is a vector $U$ such that:
 1. At least three distinct classes attain its minimum
    $U_{\min}$, and another class has a larger coordinate.
 2. At every tight cut $n$,
-   $$
+   ```math
        \sum_b w_b p_b(n) U_b - nU_{c(n)} - 2U_{\min} > 0 .
-   $$
+   ```
 
 Then the binary-tree counting conclusion holds for
 every fixed tail: if its omissions $H$ are infinite,
-$$
- |H\cap[1,X]|\ \ge\
- c\log X\exp\!\left(c'
+```math
+ |H\cap[1,X]|\ \ge
+ \ c\log X\exp\!\left(c'
     \left(\frac{\log\log X}{\log\log\log X}\right)^{1/5}
  \right)
-$$
+```
 for sufficiently large $X$. A sufficient geometric
 condition, proved below, is just one tight cut and
 continuous phase dimension at least four.
@@ -55,15 +55,15 @@ relative neighborhood where the tight-cut tests hold.
 
 Withhold the three labels $y,u,v$ from the high sequence.
 The required high sumset gap is now
-$$
+```math
   G=S+y-e-2m .
-$$
+```
 For any high cut after the initial cluster, the deficit
 is $S+C_s+y+u+v-F(x)$, where $C_s$ is the fixed tail
 cost. Thus bounding it by $G$ follows from
-$$
+```math
   F(x)\ \ge\ 2v+2m+C_s .
-$$
+```
 For cuts $x\le 9y/8$ the deficit is at most $x$, already
 less than $G$ for small shapes.
 
@@ -77,9 +77,9 @@ $\beta_b=\exp(\delta U_b+O(\delta^2))$ along the
 chosen direction (or use the perturbed $U$ itself).
 Tied reference labels are from one class and their
 phase multipliers coincide. Exactly,
-$$
+```math
  F(x)/y=\sum_b w_b p_b(n)\beta_b-n\beta_{c(n)}.
-$$
+```
 At $F_0(n)=2$ the derivative of
 $(F(x)-2v)/y$ is precisely the strict inequality
 in the criterion at the limiting direction.
@@ -104,9 +104,9 @@ high-gap bound gives such a mask if the mask interval
 lies in the nonnegative half-line. Otherwise its upper
 endpoint $N-u-e-m$ is still positive, so use the mask 0.
 The two intervals
-$$
+```math
  [e+m,S-m], \qquad [y+e+m,y+S-m]
-$$
+```
 cover it because $g\ge e+2m$. Choose $q=r$ or $q=r-y$
 accordingly. Then $q$ and $q-e$ are two distinct raw
 prefix omissions with endpoint margin at least $m$,
@@ -126,9 +126,9 @@ annihilate only the common line before quotienting.
 Let $C$ be their convex hull, of dimension at least
 three under the dimension assumption. For the unique
 tight cut define the point
-$$
+```math
  Z=\tfrac12\left(\sum_b w_b p_b(n)P_{[b]}-nP_{c(n)}\right).
-$$
+```
 The coefficients sum to one. There is a facet of $C$
 whose inward halfspace contains $Z$ strictly. Otherwise,
 take an interior point of $C$ and extend the ray from

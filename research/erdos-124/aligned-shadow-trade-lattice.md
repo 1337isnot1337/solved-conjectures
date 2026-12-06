@@ -54,9 +54,9 @@ Take S to be exactly those supports. At each prime dividing g,
 the denominator P_c is a unit and the place contributes at least
 v_p(g) log p. The real place contributes log^+(1/Δ), where
 Δ=max(|u−1|,|v−1|). Consequently
-$$
+```math
  \log g+\log^+(1/\Delta) \le \varepsilon'(\log Y+O_D(1)).
-$$
+```
 At a near alignment Δ≤δ.
 
 ## 2. Even rank-two triples escape every fixed exceptional translate
@@ -66,9 +66,9 @@ The valuation vector of P_d, divided by log Y, tends to
 w_d/log d, since Y≤P_d≤dY. A fixed translate with equation
 u^m v^n=κ and (m,n) a nonzero integer pair, met at arbitrarily
 large Y, would force the rationally weighted normalized relation
-$$
+```math
  m\,w_a/\log a+n\,w_b/\log b-(m+n)\,w_c/\log c=0.
-$$
+```
 This follows already by taking prime valuations and dividing
 by log Y; the fixed right-hand valuations disappear. No
 coefficient among m,n,m+n can be zero, since two normalized

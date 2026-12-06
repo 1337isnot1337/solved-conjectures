@@ -7,14 +7,14 @@ This extends the
 to certain gates in completely different multiplicative windows.
 It does not show that missing integers use these gates.
 
-Let finite $D\subseteq\{3,4,\ldots\}$ and the labelled power tail
+Let finite $`D\subseteq\{3,4,\ldots\}`$ and the labelled power tail
 be fixed. Write $r(a)=S_{<a}-a$ for the first-copy gate, as before.
 A dependence class consists of the bases $t^e$ for a fixed primitive
 integer $t$; let $b=t^{e_0}$ be its smallest base and let $L$
 be the lcm of the exponents of its bases. The powers
-$$
+```math
  a=t^{kL-e_0}
-$$
+```
 at sufficiently large $k$ are **anchors** in the class.
 Each occurs with exactly one label, since divisibility of $kL-e_0$
 by any of the class exponents is the same as divisibility of $e_0$,
@@ -36,10 +36,10 @@ left side is $\gg_{D,J,B,\eta} a_1^{1-\eta}$.
 There is **no** bound on $a_j/a_1$.
 
 Indeed use the raw formula
-$$
+```math
  r(a)=\sum_{d\in D}\frac{p_d(a)}{d-1}-a-C_s,\qquad
  C_s=\sum_d\frac{d^s}{d-1},
-$$
+```
 where $p_d(a)$ is the least $d$-power at least $a$.
 The fixed term $C_s$ cancels; the result is a bounded number of
 signed terms with fixed-list rational coefficients, all powers
@@ -105,7 +105,7 @@ permanent omissions of the entire tail.
   number of vertices; if there are edges, a nonempty core with
   minimum degree at least that ratio remains (otherwise the
   deletions would remove strictly fewer than all original edges).
-  A radius-$k$ breadth-first search in the core has no collision
+  A radius-$`k`$ breadth-first search in the core has no collision
   between its descending paths, as a collision gives a cycle of
   length at most $2k$. Hence the degree bound is $O_k(V^{1/k})$
   for $V$ original vertices. This gives $E=O_k(V^{1+1/k})$.

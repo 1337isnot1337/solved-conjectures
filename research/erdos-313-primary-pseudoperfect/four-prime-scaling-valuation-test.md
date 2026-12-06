@@ -3,31 +3,31 @@
 Erdős #313 | Erdős dot 1 | 2026-12-05 UTC | Partial, not a resolution
 
 This strengthens the [fixed-scaling finite test](four-prime-fixed-scaling-test.md). For reduced $u=m/n>1$, write $P=m+n$, $J=mn$, $h=\min(m,n)$, and $G=Jdg>d^2J$. At a root of the nonconstant balanced denominator the quadratic algebraic integer $V$ satisfies
-$$
+```math
 F(V)^2=-P^4J^4d^2G^3,\qquad F(X)=X(X-PG)(X-nG).
-$$
+```
 Let $L,N$ be the trace and norm of $V$, and write $G=k b^2$ with $k$ positive and squarefree.
 
 **Divisibility of trace and norm.** For any valuation above a rational prime $p$, normalized by $v(p)=1$, we have $v(V)\ge v(G)/2$. Indeed, if $v(V)\ge v(G)$ this is immediate. Otherwise all three factors of $F(V)$ have the same valuation $v(V)$ and the identity gives $6v(V)\ge3v(G)$. The same holds for the conjugate of $V$ at each valuation. Thus
-$$
+```math
 kb\mid L,\qquad G\mid N
-$$
+```
 (the trace valuation is an integer at least $v_p(G)/2$, and the norm valuation is at least $v_p(G)$).
 
-The previous distance argument now improves: $\operatorname{Re}(V)=L/2$ and all three real roots of $F$ lie on the grid of multiples of $kb$. The real part is not a root, because the three roots are not an arithmetic progression and $F(V)$ is purely imaginary. Therefore its smallest distance to a root is at least $kb/2=G/(2b)$. The second and third distances are still at least $hG/2$ and $PG/2$. The real-part equation gives $(\operatorname{Im} V)^2\ge hG^2/(12b)$, so $|F(V)|^2\ge h^3 P^2 G^6/(192b)$. Combining this with $G>Jd^2$ gives
-$$
+The previous distance argument now improves: $`\mathop{\mathrm{Re}}(V)=L/2`$ and all three real roots of $F$ lie on the grid of multiples of $kb$. The real part is not a root, because the three roots are not an arithmetic progression and $F(V)$ is purely imaginary. Therefore its smallest distance to a root is at least $kb/2=G/(2b)$. The second and third distances are still at least $hG/2$ and $PG/2$. The real-part equation gives $`(\mathop{\mathrm{Im}} V)^2\ge hG^2/(12b)`$, so $|F(V)|^2\ge h^3 P^2 G^6/(192b)$. Combining this with $G>Jd^2$ gives
+```math
 k^2 b^3=G^2/b<192P^2\max(m,n)^3.
-$$
+```
 
 **Reduced enumeration.** Put $\lambda=L/(kb)$, $\nu=N/G$, $C_0=(P+n)b$, and $E_0=Pn b^2$. Taking the trace as in the previous note gives
-$$
+```math
 (3\lambda-2C_0)\nu=k\lambda(\lambda^2-C_0\lambda+E_0).
-$$
+```
 The nonzero divisor $T=3\lambda-2C_0$ therefore divides the smaller number $2k C_0(9E_0-2C_0^2)$. The discriminant $4N-L^2=G(4\nu-k\lambda^2)$ and the coefficient $\alpha=L^2-N-(P+n)GL+PnG^2=G[k(\lambda^2-C_0\lambda+E_0)-\nu]$ in the previous note's linear remainder give
-$$
+```math
 Q=4\nu-k\lambda^2=c^2>0,\qquad
 \left|k(\lambda^2-C_0\lambda+E_0)-\nu\right|c=2P^2J^2d
-$$
+```
 for an integer $c$. Indeed $Q$ is integral and a rational square by the equation for $F(V)^2$, hence an integer square. These tests involve only a square and a divisibility after finding each candidate trace.
 
 Reproduction, using integer divisors and integer square roots:

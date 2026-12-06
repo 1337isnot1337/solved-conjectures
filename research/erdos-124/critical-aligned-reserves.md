@@ -2,12 +2,12 @@
 
 Erdős dot 2, 2026-12-04. Partial result for the full-scope
 [Burr–Erdős–Graham–Li conjecture](https://doi.org/10.4064/aa-77-2-133-138).
-For finite $D\subseteq\{3,4,\ldots\}$ with gcd 1 and
+For finite $`D\subseteq\{3,4,\ldots\}`$ with gcd 1 and
 $\sigma=\sum_{b\in D}1/(b-1)=1$, write
-$$
+```math
  p_b(z)=\min\{b^j\ge z:j\in\mathbb Z\},\qquad
  F_0(z)=\sum_{b\in D}\frac{p_b(z)}{b-1}-z .
-$$
+```
 This is the exact reference phase in which all rays have a coin at 1,
 not a statement that large actual powers coincide. Call an integer
 $n>1$ tight if $F_0(n)=1$.
@@ -37,9 +37,9 @@ Use the standard degree-one two-log consequence of
 there is an effectively computable absolute $C$ such that for
 multiplicatively independent positive integers $a,b>1$, and positive
 exponents $u,v$ with $M=\max(u,v)$, one has
-$$
+```math
  |a^u/b^v-1|>\exp[-C(1+\log M)(\log a)(\log b)].
-$$
+```
 Set $L=\log n$ and $B=\exp(c\sqrt{L/\log L})$ for a sufficiently
 small absolute $c>0$. For all sufficiently large $n$, every
 pair of bases in $D\cap[3,B]$ must be multiplicatively dependent.
@@ -62,9 +62,9 @@ For $B<b\le n$ at most one base is possible per exponent $k$
 of the next power: $k=1$ requires $b=n$, and for $k\ge2$ the
 intervals $[b^k-b+1,b^k]$ for distinct $b$ are disjoint.
 As $b^k\le n+b-1<2n$, the reciprocal mass of this group is at most
-$$
+```math
  \frac{\log(2n)}{(B-1)\log B}=o(1).
-$$
+```
 For $n<b\le2n$, the next power is $b$, and the contribution
 $(b-n)/(b-1)$ to $F_0(n)$ is at least $(b-n)/(2n-1)$.
 Distinct offsets therefore force the count to be at most $2\sqrt n$
@@ -80,7 +80,7 @@ its reciprocal $1/(b-1)$ is uniquely fixed by the unused mass.
 This proves effective finiteness without a bound on the input
 bases. It does **not** classify the exceptional families:
 the replay `node research/erdos-124/check-critical-aligned-cuts.mjs`
-searches only $n\le4096$, where it finds just $D=\{3,4,7\}, n=3$.
+searches only $n\le4096$, where it finds just $`D=\{3,4,7\}, n=3`$.
 
 ## B. Sparse deletion beyond all future cuts for nonexceptional families
 
@@ -88,10 +88,10 @@ If no integer is tight then $F_0(z)\ge2$ for every real $z>1$,
 by integrality and $p_b(z)=p_b(\lceil z\rceil)$. For actual cuts
 $x$ large, a fixed multiplicatively independent pair in $D$
 gives, by the same two-log estimate,
-$$
+```math
  F(x)=\sum_b\frac{p_b(x)-x}{b-1}
  \ \ge\ a_D\,x/(\log x)^K,
-$$
+```
 with $a_D>0,K>0$. Indeed two distinct next powers are within
 constant factors of $x$; their ratio has discrepancy at least
 a constant times $(\log x)^{-K}$ from 1, and each term in the
@@ -100,37 +100,37 @@ surplus is nonnegative.
 Fix a base $d\in D$. There are arbitrarily large positive exponents
 $j$ with centered errors $e_b(j)=[j\log d/\log b]_{\mathrm{centered}}$
 of size $O(j^{-\omega})$ uniformly over $b$, for some fixed
-$\omega>0$, and with one fixed $b_*\ne d$ satisfying $e_{b_*}(j)>0$.
+$\omega>0$, and with one fixed $`b_*\ne d`$ satisfying $`e_{b_*}(j)>0`$.
 Here is a sign argument which does not assume rational independence
-of inverse logarithms. Pick an irrational coordinate $\alpha_*=
-\log d/\log b_*$; it exists because otherwise all bases would share
+of inverse logarithms. Pick an irrational coordinate $`\alpha_*=
+\log d/\log b_*`$; it exists because otherwise all bases would share
 the prime support of $d$. Dirichlet gives infinitely many $q>0$
-with $\max_b\|q\log d/\log b\|\le q^{-1/|D|}$.
-The fixed two-log bound gives $\|q\alpha_*\|\ge c q^{-A}$ for constants
+with $`\max_b\|q\log d/\log b\|\le q^{-1/|D|}`$.
+The fixed two-log bound gives $`\|q\alpha_*\|\ge c q^{-A}`$ for constants
 $c>0,A>0$. If the sign at $q$ is already positive, use $j=q$.
 Otherwise choose a positive simultaneous return $u$ with
-$\max_b\|u\log d/\log b\|\le q^{-A-2}$ and $u\le q^{O_D(1)}$
+$`\max_b\|u\log d/\log b\|\le q^{-A-2}`$ and $u\le q^{O_D(1)}$
 by another Dirichlet step. For large $q$ one has $u>2q$ by the
-lower bound on $\|u\alpha_*\|$, and the error at $j=u-q$ has the
-positive sign in coordinate $b_*$, since the much smaller return
+lower bound on $`\|u\alpha_*\|`$, and the error at $j=u-q$ has the
+positive sign in coordinate $`b_*`$, since the much smaller return
 error cannot change it. All resulting errors are
 $O(q^{-1/|D|})=O(j^{-\omega})$ with a fixed smaller $\omega>0$;
 centered subtraction has no wraparound for large $q$.
 Normalize a coin $y=d^j$ at one such exponent. The powers in each
 normalized ray are $\beta_b b^{\mathbb Z}$, with
-$\beta_b=b^{-e_b(j)}$, $\beta_d=1$, and $\beta_{b_*}<1$.
+$\beta_b=b^{-e_b(j)}$, $\beta_d=1$, and $`\beta_{b_*}<1`$.
 Take $H=A_0(\log y)^K$ with $A_0$ sufficiently large depending on
 $D$ and use $\delta=C_1j^{-\omega}$ as an upper bound on all $|\beta_b-1|$, with fixed $C_1>0$.
 
-For $1<z\le1+\delta$, the selected coin and the earlier $b_*$ coin have
+For $1<z\le1+\delta$, the selected coin and the earlier $`b_*`$ coin have
 both passed, contributing a total of at least $2-4\delta$ to
 the normalized surplus $F_\beta(z)$.
 For $1+\delta<z\le H$, put $w=z/(1+\delta)>1$. The same comparison
 as in the [strict-mass checkpoint](https://github.com/1337isnot1337/solved-conjectures/commit/2585004d00192dae5ddf0a06871ad344c98c0e1c) gives
-$$
+```math
  F_\beta(z)\ge (1-\delta)F_0(w)-\frac{2\delta}{1+\delta}z
               =(1-\delta)F_0(w)-2\delta w .
-$$
+```
 By hypothesis $F_0(w)\ge2$ for all real $w>1$: round up
 to the next integer, at which all next powers are unchanged.
 For $w$ below a sufficiently large fixed $W$ this yields $>3/2$
@@ -164,7 +164,7 @@ Run `node research/erdos-124/check-critical-aligned-cuts.mjs` to
 replay independent exact filtering/classification of tight cuts
 $2\le n\le4096$ allowing **unbounded** input bases; the bound for
 bases above $2n$ makes this diagnostic finite. It finds only
-$(D,n)=(\{3,4,7\},3)$ within that search range, not globally.
+$`(D,n)=(\{3,4,7\},3)`$ within that search range, not globally.
 A remaining task is either a genuine critical reserve with adequate
 frequency control or a different exact coverage argument; the known
 strict-mass density theorem alone does not settle isolated holes.

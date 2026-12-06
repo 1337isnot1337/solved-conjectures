@@ -36,9 +36,9 @@ for class vectors, so each actual sum here comes with a specified
 shadow. Whenever the lower bound for cell size is at least two,
 two distinct sums in the cell give a positive difference divisible
 by q of size
-$$
+```math
  O_D\bigl(q\delta Y\exp(19h/20)\bigr).
-$$
+```
 The two masks have exactly the same shadow, not just nearby
 shadows. Differences can be written with coefficients ±1 by
 cancelling common physical labels. All labels are ≥Y, and the
@@ -74,9 +74,9 @@ every such signed value lies within O_D(δP+g) of Y times an
 integer. In particular, for a value v with 0<v≤Y/2 and v
 larger than a fixed constant times g, any such combination
 requires
-$$
+```math
  P\gg_D v/\delta .
-$$
+```
 If no high parent is used, its size is at most δY+g instead.
 For v comparable to Yδ^α with fixed 0<α<1 and large
 v/g, this forces height at least on the order of

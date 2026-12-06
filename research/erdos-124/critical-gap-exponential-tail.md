@@ -18,12 +18,12 @@ must assure safety through $H d^j$.
 
 **Result.** The lower and upper limiting fractions, over starting
 exponents in $[1,N]$, of wholly unsafe windows of length $J$ satisfy
-$$
+```math
  c\,e^{-CJ}\ \le\ \liminf_{N\to\infty}\frac{\#\{\text{wholly unsafe
  windows starting in }[1,N]\}}{N}
  \ \le\ \limsup_{N\to\infty}\frac{\#\{\text{such windows}\}}{N}
  \ \le\ C e^{-cJ}
-$$
+```
 for fixed $J$ sufficiently large. The lower bound does not require
 a near-safe ball. The upper bound also holds for the more restrictive
 conservative calendars used to build a sparse reserve. Constants may
@@ -33,14 +33,14 @@ exact exponential rate is asserted.
 ## Upper bound: a long gap must see a deep return
 
 In the conservative calendar, a near-safe phase at $j$ is rejected
-if for some $h\ge h_*=\lceil\log_d H\rceil$ we have
-$$
+if for some $`h\ge h_*=\lceil\log_d H\rceil`$ we have
+```math
  \|(j+h)\alpha\|\le B d^{-h},\qquad \alpha=\log d/\log b_*
-$$
-for one base $b_*$ multiplicatively independent of $d$. Such a base
+```
+for one base $`b_*`$ multiplicatively independent of $d$. Such a base
 exists, since all bases dependent on $d$ would have the same nonempty
 prime support. This conservative test detects all genuine unsafe cuts
-beyond $H d^j$ by comparing $p_{b_*}(x)$ to $p_d(x)=d^{j+h}$.
+beyond $H d^j$ by comparing $`p_{b_*}(x)`$ to $p_d(x)=d^{j+h}$.
 The constant $B$ for this test is independent of $H$.
 
 Uniform phase averaging on the compact cyclic closure gives at
@@ -49,16 +49,16 @@ for all sufficiently large $J$, with $\gamma$ comparable to the
 measure of $\Omega$. This assertion is also uniform in the arbitrary
 initial phase of the block on that closure. One-coordinate discrepancy
 $O(J^{-\kappa})$ and the lower bound
-$\|k\alpha\|\ge a(1+|k|)^{-A}$ are the two-log estimates in the
+$`\|k\alpha\|\ge a(1+|k|)^{-A}`$ are the two-log estimates in the
 log-gap checkpoint.
 
-Take $L=\lceil K\log J\rceil$ with $K$ large. The offsets $h_*\le h\le L$
+Take $L=\lceil K\log J\rceil$ with $K$ large. The offsets $`h_*\le h\le L`$
 spoil at most $O(J/H)+O(J^{1-\kappa}\log J)$ candidates, less than
 $\gamma J/2$ since $H$ is chosen sufficiently large first.
 For offsets $L<h<\gamma J/4$, all detecting indices $m=j+h$
 in the window lie in a single interval of length $2J$.
 Two distinct such indices would give
-$\|(m-m')\alpha\|\le2B d^{-L}$, impossible by the lower bound once
+$`\|(m-m')\alpha\|\le2B d^{-L}`$, impossible by the lower bound once
 $J$ is large. This holds even at an arbitrary initial phase,
 since the initial phase cancels on subtraction. One index $m$
 spoils at most $\gamma J/4+1$ candidates at these offsets.
@@ -86,7 +86,7 @@ so the upper bound applies to them as well.
 
 On the cyclic closure of $(\log d/\log b)_b\bmod 1$, let $r$ be the
 dimension of the identity component. The relative box
-$\max_b\|m\log d/\log b\|\le\eta d^{-J}$ has Haar measure
+$`\max_b\|m\log d/\log b\|\le\eta d^{-J}`$ has Haar measure
 $\gg_{D,\eta} d^{-rJ}$: intersect a neighborhood of zero with the
 $r$-dimensional tangent space. Its boundary can be avoided by using
 a smaller relative ball. Thus these returns have lower frequency
@@ -115,11 +115,11 @@ exponential tail with changed constants.
 
 Consequently for one such base $d$, if $j_i$ are its reserved
 indices, the **fixed tolerance** sets satisfy
-$$
+```math
  \dim_H\{\theta:\|d^{j_i}\theta\|\le\tau
                   \text{ for all sufficiently large }i\}
  \ \ll_D \tau^{c_D}.
-$$
+```
 To see this, take $J$ proportional to $\log_d(1/\tau)$ with
 $(1+d^J)\tau<1$. Rounding at adjacent reserved indices spaced by
 at most $J$ forces a unique continuation; a larger gap $g$ costs

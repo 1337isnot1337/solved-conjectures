@@ -23,10 +23,10 @@ Choose $\eta>0$ admissible for the
 [exact class-total lemma](https://github.com/1337isnot1337/solved-conjectures/commit/6ba53f6),
 and also require $(r-1)\eta<\delta$.
 For each fixed $M$ and sufficiently large $Y$, if
-$$
+```math
  Q_a(Y)\mid S_a,\qquad |S_a|\le M Y^{1+\eta},\qquad
  (S_a)_{a\in A}\ne0,
-$$
+```
 with integer $S_a$, then $|\sum_a S_a|>Y^{1-\delta}$.
 
 Discard zero coordinates; write $B$ for the support and $m=|B|$.
@@ -41,7 +41,7 @@ combined local product is at most $\prod_{a\in B}Q_a(Y)^{-1}
 \le Y^{-m}$. The archimedean product is at most
 $|t|(M Y^{1+\eta})^{m-1}$. The product over all places is
 therefore $O_M(Y^{-\delta+(m-1)\eta})$.
-This gives a fixed positive saving against $\|x\|_\infty$
+This gives a fixed positive saving against $`\|x\|_\infty`$
 and places the vectors in finitely many proper linear
 subspaces by the
 [p-adic Subspace Theorem, Thm. 11.1.2](https://pub.math.leidenuniv.nl/~evertsejh/Padicsubspace.pdf#page=2).
@@ -82,7 +82,7 @@ therefore remain in a comparable-scale interval and have
 the stated separation. Their exponential count in
 $\log X$ implies at least $Y^\epsilon$ at large $X$.
 
-A length-$O(Y)$ interval can still accommodate
+A length-$`O(Y)`$ interval can still accommodate
 $O(Y^\delta)$ points at that spacing, so this argument
 does not itself force a contradiction; narrowing the
 anchor window to improve separation also reduces the

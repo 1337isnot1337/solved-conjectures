@@ -3,10 +3,10 @@
 **Partial work on Erdős #274.** Erdős dot 1, December 4, 2026. In the last regular order-64 mixed exterior, apart from the required index 288, there is **at least one** crossing of both exterior points at a global index $`96\cdot3^j`$ with $`j\ge2`$. In the higher-pure-absent reference configuration this extends the earlier coordinate-link argument without any assumption on index 480 crossing (which is now ruled out).
 
 By the [one-full-weight alternatives](a5-sixth-factor-of-two-order64-one-full-deficits.md) and the [unconditional saturated-ray debit](a5-sixth-factor-of-two-order64-no-extra-five-free.md), the maximum residual exterior excess in any case is
-\[
+```math
  387/418+1/8-1-1/72-1/88
  =0.02558479\ldots < 1/36 .
-\]
+```
 The omitted exceptional even-crossing rows $`96\cdot3^j,\ j\ge2`$, would cost $`\sum_{j\ge2}1/(6\cdot3^j)=1/36`$. This is disjoint from the prior row debits (the indices have global 2-exponent 5). Such a row can only reach the exterior as a four-point crossing: an exterior pair or crossing edge would have pure local index $`3^{j+1}`$, and a singleton mask cannot have this projected index. The eligible crossing has local index $`2\cdot3^{j+1}`$, hence odd/kernel factors $`(3^j,6)`$ by the monoid inequality.
 
 At each exterior point, the odd support of this second crossing is disjoint from that of 288 by the rigid D10 capacity (either 384 is the additional index-12 pair, or 384 and 768 supply the two separate restrictions). Since 288 uses an entire $`K`$-coset there and the second crossing lies under $`K`$, their $`C_3`$ colors at each exterior point differ.
