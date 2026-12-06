@@ -1,5 +1,5 @@
 // Erdős dot 2, #145. Rational-shear and mixed-support four-root sectors
-// of the 4.005 draft. Four boxes are certified, not the whole branch.
+// of the 4.005 draft. Seven boxes are certified, not the whole branch.
 //
 // Let (s,u,w,a) be the four near-root exponents. Use the stronger generic
 // radius .15385-1.04(h-.157562) from the unequal-box check; delete its
@@ -25,7 +25,8 @@
 // approximation inequality. This improves the generic j-c4 cap.
 // There is a separate bound ell<=j+2p+3r6-1+a when w-a has a power
 // gap and q7>a: the exact C7 identity makes eps3 dominated by U3.
-// Only the first cap (U2) is used in this certificate.
+// Both caps are used: type 2 when U2 controls the quadratic coefficient,
+// and type 3 when U3 controls the cubic coefficient.
 //
 // In the integer cubic coordinate Z=b0 q-P3, its regular model on
 // the circle of exponent t has scale at most
@@ -50,13 +51,14 @@
 // Here the Taylor degrees cost the usual maximum high-index loss;
 // the j-index is repeated FOUR times, so assign the largest benefits
 // J0-J_i to the smallest available indices in that family.
-// The four pole spaces have g_i=1 in these strictly separated boxes.
+// The retained pole spaces have g_i=1 in these strictly separated boxes.
 // Write x_i=C*y_i to use the unit simplex for exact testing.
 // For fixed fractions the coefficient of a max-affine R is
 // A^2-(1-sum x_i)^2<=0, and that of J0 is (sum x_i)^2/4-C^2/4<=0.
 // This validates corner testing when each contour mode is fixed.
-// Here all four roots are retained, K=8 and R a fixed affine blend
-// of the outermost exponent and the floor. No stage-width pole occurs.
+// Depending on the box, we retain all four roots with K=8, or the
+// nearest three with K=7. Check that the active radius form stays
+// active at every vertex (hence throughout that rational box). No stage-width pole occurs.
 // The checks use outward uniform h,p,r,j bounds across the width band.
 // This does not settle the balanced/nonsymmetric complement or 4.005.
 "use strict";
@@ -115,24 +117,29 @@ const Q=1000000000n,D=100000n, I=x=>BigInt(x)*D;
 const p=I(210930000),b=I(581159000),v=I(842200000),r=I(153870000),r6=I(151400000);
 const j=I(79932000),z=I(157561000),e=I(2000),slack=I(100000);
 const min=(...x)=>x.reduce((a,b)=>a<b?a:b),max=(...x)=>x.reduce((a,b)=>a>b?a:b);
-function verify(T,ks,A,blend){
+function verify(T,ks,A,blend,kind,cut,K,active){
  const S=T.map(I),[s,u,w,a]=S,E=s+u+w+a,B=w+a;
  const q6=v+E-6n*r,q7=v+E-7n*r,q8=v+E-8n*r,ee=min(q7,B),c=min(q8,a,ee);
- if(!(s>u+e && u>w+slack && w>a+e && q8>slack && q6>B+slack &&
-   min(2n*a+c,a+ee,2n*ee)>B+slack && E>I(521000000)))return false;
+ if(!(s>u+e && u>w+e && w>a+e && E>I(521000000)))return false;
+ if(kind===2){if(!(u>w+slack&&q8>slack&&q6>B+slack&&min(2n*a+c,a+ee,2n*ee)>B+slack))return false;}
+ else if(!(w>a+slack&&q7>a+slack))return false;
  // Conservative primitive denominator bound from the dominant U2 case.
- const ell=j+2n*p+2n*r6-Q*D+B;
+ const ell=kind===2?j+2n*p+2n*r6-Q*D+B:j+2n*p+3n*r6-Q*D+a;
  const C0=t=>max(p-t,j+2n*(r6-t),j+3n*(r6-t),ell+b-4n*t,0n);
  const J=(t,d)=>max(C0(t),ell+b-d);
  const W=(K,t)=>min(v+E-K*(r-t),(K+1n)*t);
- const R=((10n-BigInt(blend))*e+BigInt(blend)*a)/10n,J0=J(R,4n*R);
- if(!(R<a && R<r && v+E>8n*r))return false; // order eight: W/U^2 saves R with no excluded poles.
- const beta=S.map((t,i)=>W(BigInt(ks[i]),t)-2n*(BigInt(i)*t+S.slice(i).reduce((a,b)=>a+b,0n))-I(800));
+ const kk=BigInt(cut),K0=BigInt(K),out=cut===3?a:0n;
+ const C=[(S[cut]??0n)+e,K===2*cut?0n:(K0*r-v-E+2n*out)/(K0-2n*kk)+e,2n*out/(K0+1n-2n*kk)+e];
+ if(C[active]!==max(...C))return false;
+ const R=((10n-BigInt(blend))*C[active]+BigInt(blend)*S[cut-1])/10n,J0=J(R,kk*R+out);
+ if(!(R<S[cut-1]&&R<r&&(K!==2*cut||v+E-K0*r>2n*out)))return false;
+ const SS=S.slice(0,cut);
+ const beta=SS.map((t,i)=>W(BigInt(ks[i]),t)-2n*(BigInt(i)*t+S.slice(i).reduce((a,b)=>a+b,0n))-I(800));
  if(beta.some(x=>x<=0n))return false;
- const Jv=S.map((t,i)=>J(t,BigInt(i)*t+S.slice(i).reduce((a,b)=>a+b,0n)));
+ const Jv=SS.map((t,i)=>J(t,BigInt(i)*t+S.slice(i).reduce((a,b)=>a+b,0n)));
  const H=100n-BigInt(A),V=BigInt(A);
- const F=40000n*(z-R)-4n*(p-R)*V*V-J0*H*H,L=S.map(t=>800n*(R-t)*H);
- const M=S.map((t,i)=>S.map((w,j)=>H*H*(8n*(min(t,w)-R)+2n*(J0-max(Jv[i],Jv[j]))+(i===j?4n*beta[i]:0n))));
+ const F=40000n*(z-R)-4n*(p-R)*V*V-J0*H*H,L=SS.map(t=>800n*(R-t)*H);
+ const M=SS.map((t,i)=>SS.map((w,j)=>H*H*(8n*(min(t,w)-R)+2n*(J0-max(Jv[i],Jv[j]))+(i===j?4n*beta[i]:0n))));
  return onSimplex(F,L,M);
 }
 function centerOrders(T){
@@ -140,16 +147,26 @@ function centerOrders(T){
  return T.map(t=>[6,7,8,9].reduce((i,j)=>Math.min(842200000+E-j*(153870000-t),(j+1)*t)>Math.min(842200000+E-i*(153870000-t),(i+1)*t)?j:i));
 }
 let count=0;
-for(const T of [[143000000,137000000,133000000,127000000],[142000000,138000000,132000000,127000000],[150000000,135000000,131000000,125000000],[138000000,136000000,135000000,133000000]]){
- for(let radius of [200000,100000,50000,20000]){
-  const ks=centerOrders(T); let ok=false;
-  search: for(const A of [35,36,37,38,39,40,41])for(const blend of [7,8,9]){
-   if(Array.from({length:16},(_,i)=>T.map((t,j)=>t+((i>>j&1)?radius:-radius))).every(x=>verify(x,ks,A,blend))){
-    console.log({T,radius,ks,A,blend});ok=true;break search;
+for(const [kind,T] of [
+ [2,[143000000,137000000,133000000,127000000]],
+ [2,[142000000,138000000,132000000,127000000]],
+ [2,[150000000,135000000,131000000,125000000]],
+ [2,[138000000,136000000,135000000,133000000]],
+ [3,[147000000,146000000,144000000,101000000]],
+ [3,[150000000,146000000,144000000,98000000]],
+ [3,[152000000,145000000,137000000,105000000]],
+]){
+ let accepted=false;
+ for(let radius of [1000000,500000,200000,100000,50000,20000]){
+  const ks=centerOrders(T);let ok=false;
+  search:for(const cut of [4,3])for(const K of cut===4?[8,9]:[6,7,8,9])for(const active of [0,1,2])
+  for(const A of [35,36,37,38,39,40,41])for(const blend of [0,3,5,7,8,9]){
+   if(Array.from({length:16},(_,i)=>T.map((t,j)=>t+((i>>j&1)?radius:-radius))).every(x=>verify(x,ks,A,blend,kind,cut,K,active))){
+    console.log({kind,T,radius,ks,A,blend,cut,K,active});ok=true;break search;
    }
   }
-  if(ok){count++;break;}
+  if(ok){count++;accepted=true;break;}
  }
+ if(!accepted)throw Error("no sector "+T);
 }
-if(!count)throw Error("no exact rational-cubic sector");
 console.log({count});
