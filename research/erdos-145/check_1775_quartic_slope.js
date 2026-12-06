@@ -2,7 +2,8 @@
 const Q=1000000000n,H=177500000n,V=Q-H,N=36,offset=100n,eta=50000n,ks=[[5,0],[4,1],[1,2],[0,3],[4,0],[2,1]];
 const min=(a,b)=>a<b?a:b,max=(a,b)=>a>b?a:b,cmp=(a,b)=>a<b?-1:a>b?1:0;
 function one(p,P,[i0,j0]){
- const b=Q-2n*p,B=Q-2n*P,T=p*b+offset*V,scores=[];
+ const b=Q-2n*p,B=Q-2n*P,peak=min(P,max(p,Q/4n));
+ const T=peak*(Q-2n*peak)+offset*V;
  const C=[],W=[];
  for(let i=0n;i<N;i++)for(let j=0n;j<N;j++){
   if(i<i0||j<j0) C.push([i*p+j*b,i*P+j*B]);
@@ -24,6 +25,21 @@ for(let p=246600000n;p<334600000n;p+=20000n){
  boxes++;
 }
 console.log({boxes,exceptions,fails:[...fails],least:[...least].map(([k,a])=>[k,Number(a[0])/Number(Q*V),a[1],a[2]])});
+
+{
+ // The d^4 mask alone does not rule out the mixed leading term d^3q.
+ let cells=0,least=1n<<100n;
+ for(let p=264440000n;p<334600000n;p+=20000n){
+  const P=min(p+20000n,334600000n);
+  for(const k of [[4,0],[3,1]]) {
+   const g=one(p,P,k)[0];
+   if(g<=0n)throw Error("remaining quartic support "+[p,P,k,g]);
+   least=min(least,g);
+  }
+  cells++;
+ }
+ console.log({higherQuarticCells:cells,bothDegreeFourMasksMargin:Number(least)/Number(Q*V)});
+}
 
 {
  const z0=H-eta,z1=185000000n,p=264500000n,eps=1000000n,mu=50000n;
