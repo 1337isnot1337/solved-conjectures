@@ -2,7 +2,7 @@
 
 ## Féray’s conjugate-power word-measure conjectures
 
-Partial Lean verification covers the change of variables, exact joint support and fiber counts for the conditional class product. The two-module scoped axiom audit and stock-kernel replay passed. [Source, review and verification](../research/feray-conjugate-power-word/FORMALIZATION.md).
+Partial Lean verification covers the change of variables, exact joint support and fiber counts for the conditional class product. The two-module scoped axiom audit and stock-kernel replay passed. [Source, review and verification](https://github.com/1337isnot1337/solved-conjectures/blob/89271a5ca5059f7c137d07e70962738eb124e83b/research/feray-conjugate-power-word/FORMALIZATION.md).
 
 ## Sagan–Wilson’s plactic coefficient-mode conjecture
 
