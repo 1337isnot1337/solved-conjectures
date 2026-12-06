@@ -294,7 +294,13 @@ function run(kind,limit,init){
 }
 
 function progress(x){ console.log(x); }
-for(const k of [0,1,2]){
+// Exact completed subcover: .1159 <= s <= .139 and .215 <= E <= .375,
+// with u>=.08, w+a>=.04 and s>=u>=w>=a>=0 as in constraints().
+const easy=run(0,2500,[[[115900000,0,215000000,0],[139000000,59000000,375000000,139000000],0]]);
+if(easy.pending||easy.missing.length||easy.leaves!==162)throw Error("subcover failed");
+console.log({sector:"low-s/low-E",leaves:easy.leaves,types:easy.types});
+// To explore the rest pass --full. There is still no completeness assertion.
+if(typeof process!=="undefined" && process.argv.includes("--full")) for(const k of [0,1,2]){
  const {stack, ...r}=run(k,10000);
  console.log(r);
 }
