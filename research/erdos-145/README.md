@@ -6,7 +6,7 @@
 ## Current draft checkpoint (Dec. 6, 15:22 UTC)
 
 - Strongest unreviewed transfer: [all real orders below 3.9565](moment-transfer-39565.md). This is not a proof of the fourth moment or of the all-orders conjecture.
-- In the bottom `(6,3,1)` cap with genuinely linear `D`, the [degree-seven block count](cap-630-raw-block-shear.md) and local pole bounds cover five close roots, and the [exact contour box cover](cap-631-four-root-cover.md) covers four close roots. The [three-root localization](cap-631-three-root-localization.md) clears points close enough to a model slope root, the high-total ninth-jet sector, and a separated-radius sector. Other three-root configurations remain open.
+- For the bottom `(6,3,1)` cap, the [genuinely linear `D` branch is handled in the unreviewed strip draft](cap-631-linear-d-complete.md). The [cubic/quartic dual shear](cap-631-dual-shear.md) counts relative derivative sublevels on raw blocks, leaving a Taylor bound that covers the last three-root sectors. The constant-`D` and other remaining parts of the fourth-moment comparison are separate.
 - In the `(6,3,0)` cap, [the exact seventh-jet identity](cap-630-three-root-jet.md) treats separated triples. The remaining four-root work uses [integer discriminant divisibility](cap-630-constant-ordinate.md), [recentered jets](cap-630-centered-fourth-jet.md), and [short sublevel intervals with raw integer shears](cap-630-raw-block-shear.md). These are partial sectors, not a full strip estimate.
 - The subpower maximum is still the real all-orders hurdle. [The generic single-stage barrier](subpower-barrier.md) and [CRT progression lattice](progression-lattice.md) explain why a fourth-moment improvement alone does not solve it.
 
