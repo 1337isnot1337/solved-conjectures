@@ -16,7 +16,12 @@
 // component with this radius. Then E<=9(r7+.00002)-v<=.498742.
 // This removes the confirmed hard thin sectors with three fast roots
 // and one very slow root, regardless of the primitive denominator.
-// It does not eliminate the remaining four-root contour cases.
+// The eligibility argument already applies on E>=.464, not just above
+// the r7 energy cap: a>=E-3r5>.002 gives U_i=o(M), q8>0 and q7>a.
+// It only needs w-a>.0001, now a separate condition unless E>=.493.
+// Thus with E>=.464 and a<=.0925 and w-a>.0001 the survivors have
+// both s<=.149 and E<=.498742. This is a radius restriction below the
+// energy cap too. The other four-root contour cases remain.
 ;(()=>{
 const Q=1000000000n,H0=157562000n;
 const ceil=(a,b)=>(a+b-1n)/b,min=(a,b)=>a<b?a:b;
