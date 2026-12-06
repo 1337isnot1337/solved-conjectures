@@ -116,7 +116,7 @@ At the slightly higher trial cap $`P'=0.380636`$, eighteen source intervals stil
 d\lt\frac{107}{1500}.
 ```
 
-The following gives a spatial meaning to this restriction. Some shifted grid of 500 circular bins admits a balanced choice of 250 bins whose indicator differs from $`f`$ by less than $`107/1500`$ in $`L^1[0,2]`$. The chosen bins form at most 44 circular intervals. All these conclusions are necessary conditions for the higher trial cap. Existence at that cap remains open.
+The following gives a spatial meaning to this restriction. Some shifted grid of 500 circular bins admits a balanced choice of 250 bins whose indicator differs from $`f`$ by less than $`107/1500`$ in $`L^1[0,2]`$. The chosen bins form at most 44 circular intervals. All these conclusions are necessary conditions for the higher trial cap. The later [continuum supporting inequality](continuum-offset.md) excludes that cap.
 
 Choose a cut with $`d_u\le d`$, and let $`p_i=(1+B_i)/2`$ be the mean of $`f`$ in bin $`i`$. Select the 250 bins with largest $`p_i`$, breaking ties arbitrarily, and denote their indicators by $`x_i`$. Since $`\sum p_i=250`$, the fractional choice with coordinates $`p_i`$ is feasible for the linear maximization of $`\sum_i x_i p_i`$ over the box with that total. The top 250 maximize it, so $`\sum_i x_i p_i\ge\sum_i p_i^2`$. With $`n=500`$,
 

@@ -8,7 +8,7 @@ Let $`f:[0,2]\to[0,1]`$ have integral one, let $`g=1-f`$ on the board and extend
 \int_{[0.96,1.04]}u(x)\,dx\lt\frac1{990}.
 ```
 
-The same color dominates both ends and the other color dominates the center. The total variation of $`f`$ on the board exceeds $`115/6`$, allowing infinite variation. In particular a finite binary step profile at this peak must have at least 20 interior jumps. We also obtain a reflection estimate for the cumulative mass. These are necessary conditions for the trial peak. Its feasibility and the exact constant remain open. The [previous bound](offset-moment.md) gives $`0.380635951008`$ unconditionally.
+The same color dominates both ends and the other color dominates the center. The total variation of $`f`$ on the board exceeds $`115/6`$, allowing infinite variation. In particular a finite binary step profile at this peak must have at least 20 interior jumps. We also obtain a reflection estimate for the cumulative mass. These necessary conditions motivated the later exclusion of this trial peak. The exact constant remains open. [Stronger continuum bound](continuum-offset.md) The [previous bound](offset-moment.md) gives $`0.380635951008`$ unconditionally.
 
 ## The budget left by the lower bound
 
@@ -101,4 +101,4 @@ Run the following with the three authenticated files from [Samar's v4 release](h
 python3 -I -O -B check_profile_rigidity.py /path/to/c1b_lower_v4_joint
 ```
 
-The checker replays the 19 original parameter intervals, the scalar exclusions, both boundary signs, all weight thresholds, the exact supporting bound and a zero-vector rejection control. The fixed-vector computation uses integer matrix products and rational scalars. Exact step profiles also check the reflection and translation identities in both orientations. The sharp random-offset estimate, this conditional structure and the unrestricted numerical lower bound await independent mathematical review. Whether the required oscillation can coexist with the color and reflection restrictions at this peak remains open. [Campaign review](review.md)
+The checker replays the 19 original parameter intervals, the scalar exclusions, both boundary signs, all weight thresholds, the exact supporting bound and a zero-vector rejection control. The fixed-vector computation uses integer matrix products and rational scalars. Exact step profiles also check the reflection and translation identities in both orientations. The sharp random-offset estimate, this conditional structure and the unrestricted numerical lower bound await independent mathematical review. The subsequent continuum supporting inequality excludes this peak using the end signs and the exact grid displacements. [Later bound](continuum-offset.md) [Campaign review](review.md)

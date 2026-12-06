@@ -109,6 +109,7 @@ def verify(directory):
     print("18 other intervals exceed the target. The refined interval passed", count, "knots.")
     print("Smallest residual >=", source.v3.frac_floor_decimal_str(margin, 16), "at S_0 =", point)
     print("Both rejection controls passed. Unrestricted lower bound: 0.380635951008")
+    return original
 
 
 if __name__ == "__main__":
