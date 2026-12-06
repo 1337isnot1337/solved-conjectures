@@ -1,5 +1,5 @@
 // Erdős dot 2, #145: unreviewed transfer of the composite strip draft.
-// Assembles a candidate range alpha < 4.0000025; it does not establish
+// Assembles a candidate range 0 <= alpha <= 4.0000025; it does not establish
 // any unreviewed strip lemma by itself, nor resolve the all-orders conjecture.
 //
 // Inputs:
@@ -27,10 +27,10 @@
 // low-prime-bin witnesses in its two ranges, then use (12) for the
 // other witnesses. It needs no bound on S(H,P) for discarded bins.
 //
-// Direct strict-order tail transfer (no endpoint use of Huxley's lemma):
+// Direct tail transfer including the comparison endpoint:
 // consider upper gap endpoints in (X/2,X], excluding the one gap crossing
 // X/2 (classical maximum gap O(X^(1/5) log X)). For a fixed requested
-// 0 <= alpha < B let the lower gap cutoff L(X) increase slowly enough that
+// 0 <= alpha <= B let the lower gap cutoff L(X) increase slowly enough that
 // the total weighted error in Chan (1) through L(X) is o(X), for example
 // L=floor((log X/log log X)^(1/(alpha+3))). The sum of limiting frequencies
 // times gap^alpha converges by (2).
@@ -53,11 +53,14 @@
 // triples. Thus distinct witnessed gaps contribute disjoint triples
 // to S and their number is O(S log^3 H/H^3).
 // The low-CRT discarded gaps cost o(X) also at alpha<=B. For every
-// remaining bin not removed by a T bound, S<<X/[H^(B-3) log^5 H]:
-// discard the <=1 decays in (10),(11), add the Cases 1 and 3 estimates;
-// in the upper widths use the whole-S bound instead. Multiplying by
-// H^alpha and summing O(log H) possible prime bins gives
-// O(X H^(alpha-B)/log H). Summation over dyadic H>=L is o(X).
+// remaining bin not removed by a T bound, use (9), (10) or (11).
+// Sum the Case 1/3 and upper whole-S (9) bounds over O(log H) dyadic P.
+// In (10),(11) retain the dyadic ratio decays: each sums to O(1)
+// over its own side of the reference P', which depends on H but not P.
+// Thus the entire S sum per H is O(X/[H^(B-3) log^5 H]).
+// Multiply by H^alpha log^3 H/H^3 to get
+// O(X H^(alpha-B)/log^2 H). The dyadic H sum from L to infinity
+// is o(X) even at alpha=B. This is why we keep the ratio decays.
 // Sum the resulting asymptotic over dyadic X shells (fixed convergence
 // error on sufficiently large shells), and change from upper endpoints
 // to lower endpoints at cost at most one crossing gap. The classical
@@ -82,4 +85,4 @@ const margins={
   caseThreeRange:55n*D-13n*B,
 };
 for(const [name,margin] of Object.entries(margins))if(margin<=0n)throw Error(name);
-console.log({inequalities:Object.keys(margins).length,exclusiveOrder:"4.0000025"});
+console.log({inequalities:Object.keys(margins).length,inclusiveCandidateOrder:"4.0000025"});
