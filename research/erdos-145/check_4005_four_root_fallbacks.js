@@ -303,3 +303,47 @@ for(let k=0;k<=1;k++){
  const cost=[2n*(p-R),b-3n*R,b-W0,b+E-W1,0n];
  if(!(W0>E&&W1>2n*E&&r>R&&cost.every(j=>6n*(z-R)>j)))throw Error("root-free");
 })();
+
+// Five-root audit. E<=.392122 from the seventh/eighth jets. Where
+// u<=.08 there can be FOUR slow roots, not three: use B<=4u and
+// s+B<=.392122. The same synthetic coordinate [s,u,B-u,0] preserves
+// exactly what the one-retained-pole contour uses. In the u>=.08 and
+// B3<=.04 case the two-pole certificate above depends only on the
+// aggregate tail bound and works for any number of excluded roots.
+// Root-free s<=.1159 is valid for five since E<=.392122<.4636; for the
+// six-root sector E<.215, a stronger comparison. If E<.215 and
+// s>.1159, then B<.0991, or B_tail<.0191 when u>=.08, both covered.
+function runFiveFallback(which,limit){
+ const R=RAD[0]-20000,axes=[2,2,1],S=[[[115900000,which===0?0:80000000,0],[R,which===0?80000000:R,which===0?276222000:40000000],0]];
+ let n=0,leaves=0,dead=0,depth=0,miss=null,types={};
+ const coord=([s,u,B])=>which===0?[s,u,B-u,0]:[s,u,B,0];
+ while(S.length){
+  const [l,h,d]=S.pop();n++;depth=max(depth,d);
+  if(l[1]>h[0]||(which===0&&(l[2]>4*h[1]||h[2]<l[1]))){dead++;continue;}
+  h[1]=min(h[1],h[0]);if(which===0){h[0]=min(h[0],392122000-l[2]);h[2]=min(h[2],392122000-l[0]);}if(which===0){l[1]=max(l[1],Math.floor(l[2]/4));h[1]=min(h[1],h[2]);l[2]=max(l[2],l[1]);h[2]=min(h[2],4*h[1]);}
+  if(l.some((x,i)=>x>h[i])){dead++;continue;}
+  const T=coord(l.map((x,i)=>(x+h[i])/2)),vv=Array.from({length:8},(_,k)=>coord(l.map((x,i)=>k>>i&1?h[i]:x)));
+  const k0=which===0?1:2;
+  let flags=model(T,0).filter(([sc,f])=>sc>0&&(f[0]===0||f[0]===k0||(which===1&&f[0]===1)));
+  // The synthetic w=B-u in one-pole mode is only allowed because no retained flag uses it.
+  let ok=false;
+  const test=ls=>{
+   for(const [sc,f] of ls)if(vv.every(t=>verify(t,0,f))){
+    const key=f[0]+":"+f[5];types[key]=(types[key]??0)+1;leaves++;ok=true;break;
+   }
+  };
+  test(flags);if(ok)continue;
+  const j=l.reduce((r,x,i)=>(h[i]-x)*axes[i]>(h[r]-l[r])*axes[r]?i:r,0),m=Math.floor((l[j]+h[j])/2);
+  if((h[j]-l[j])*axes[j]<300000){
+   flags=model(T,0,true).filter(([sc,f])=>sc>0&&(f[0]===0||f[0]===k0||(which===1&&f[0]===1)));test(flags);if(ok)continue;
+  }
+  if(n>limit||(h[j]-l[j])*axes[j]<10000||m<=l[j]||m>=h[j]){miss={l,h,T,flags:flags.slice(0,3)};break;}
+  const L=l.slice(),H=h.slice();L[j]=m;H[j]=m;
+  S.push([L,h,d+1],[l,H,d+1]);
+ }
+ return {which,n,leaves,dead,depth,miss,types,pending:S.length};
+}
+
+const five=runFiveFallback(0,12000);
+if(five.miss||five.pending||five.leaves!==2)throw Error(JSON.stringify(five));
+console.log(five);
