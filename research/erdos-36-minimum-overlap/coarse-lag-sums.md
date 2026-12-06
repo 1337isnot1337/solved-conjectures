@@ -35,3 +35,5 @@ Also $`D_N\le D_{sN}`$ for integers $`s\ge1`$. Any run of $`m`$ consecutive pare
 Since $`D_N\le1/2`$, choosing $`m`$ near $`\sqrt N`$ proves convergence. In particular any sound finite relaxation with value between $`D_N`$ and $`L_N`$ has the same limit and the stated error bound with $`D_N`$ on the right. Enforcing pair or four-cell constraints can improve a coarse certificate, while simple containment of all pair mass in its two neighboring bands is enough for convergence. The optimization over the means is nonconvex. This observation supplies no new numerical record for $`\mu`$.
 
 The [rational grid checks](check_lag_sums.py) compare the allocation value with exact band integrals and test the refinement and sliding-sum bounds on all balanced ternary profiles of four and six cells.
+
+Powers of these quadratic lag sums give a [convergent mixed-moment relaxation](mixed-lag-moments.md). One fourth-degree certificate excludes every mixture of the listed profiles in three earlier examples.
