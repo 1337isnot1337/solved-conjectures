@@ -4,7 +4,9 @@
 // check_4005_slow_root_degree_seven.js. Sparse-pole fallbacks are separate.
 // Uses weighted graded supports from check_4005_three_family_shear.js
 // and check_4005_pure_graded_shear.js, plus the earlier ordinary/rational
-// modes. This checks the high bands only, not the full 4.005 transfer.
+// modes. This checks the entire doubly-cancelling residual (with the
+// separate sparse-pole fallbacks) and the high strong-radius window.
+// It does not assert the full 4.005 transfer.
 //
 // Additional modes 13,14 use cubic or quartic integer Taylor rounding,
 // allowing one or two adjacent integer leading coefficients to avoid
@@ -482,7 +484,7 @@ function pureVerify(T,kind,flag){
  return onSimplex(F,L,M);
 }
 
-for(const [kind,E0,E1,wanted] of [[0,519442000,540862000,92],[0,498742000,519442000,27],[1,498742000,519442000,27]]){
+for(const [kind,E0,E1,wanted] of [[0,235900000,498742000,255],[0,519442000,540862000,92],[0,498742000,519442000,27],[1,498742000,519442000,27]]){
  const {stack,...r}=runClip(kind,3500,E0,E1);
  if(r.pending||r.miss||r.leaves!==wanted)throw Error(JSON.stringify(r));
  console.log(r);
