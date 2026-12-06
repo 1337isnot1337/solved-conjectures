@@ -43,3 +43,5 @@ In the iid affine model, arbitrary monochromatic sets reach order sqrt(m log m);
 - 19:19 UTC: [Sharp iid full-singleton threshold](ERDOS-564-FULL-SINGLETON-IID.md), with [checks](check_full_singleton_iid.py).
 - 19:33 UTC: [Deterministic obstruction for depth-indexed affine singleton queries](ERDOS-564-DEPTH-AFFINE-SINGLETON.md), with [checks](check_depth_affine_singleton.py).
 - 19:33 UTC follow-up: [Adaptive backbone handles arbitrary inner-prefix rows](ERDOS-564-PREFIX-AFFINE-SINGLETON.md), with [checks](check_prefix_affine_singleton.py).
+- 19:47 UTC: [Pair-indexed random affine queries and graph-flat threshold](ERDOS-564-PAIR-AFFINE-FLATS.md), with [checks](check_pair_affine_flats.py).
+- 19:47 UTC follow-up: [Deterministic outsider-type compression barrier](ERDOS-564-OUTSIDER-TYPES.md), with [checks](check_outsider_types.py).
