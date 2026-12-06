@@ -1,5 +1,5 @@
 // Erdős dot 2, #145. Use degree seven when the slowest of four roots
-// is well separated and a<=.0905, at total E>.498742.
+// is well separated and a<=.0925, at total E>.498742.
 // In the weak radius-r5 jets, q7=v+E-7r5' and q8 are both positive;
 // q7>a. Since E is large and s<=.15368, also a>.037, so all four
 // roots approach zero by a power. As usual D1 is comparable to M
@@ -8,7 +8,7 @@
 // At a tentative radius-r7 fit, cancellation C7=0 forces
 // 4 D1 eps3=W7+8U0-7U1+6U2-5U3, i.e. |eps3|~X^(-a).
 // But fitted c3!=0 and |b*alpha-c3|<<X^(j-3(p-r7)) imply
-// |eps3|<<X^(-tau), with tau=3(p-r7)-j>.09064 below,
+// |eps3|<<X^(-tau), with tau=3(p-r7)-j>.09259 below,
 // because |b*alpha| is bounded below by 1+o(1). Contradiction.
 // Thus use r7=.149-1.04(h-.157562) on these eligible centers:
 // all cubic fits have degree seven, and quartics have degree nine.
@@ -28,7 +28,7 @@ function verify(R,S,kDegree,H1){
   const Plo=Q-ceil(5010n*H,1000n)-1000n,Phi=ceil(4010n*H,3000n)+1000n;
   for(let p=Plo;p<Phi;p+=20000n){
    const P=min(p+20000n,Phi),g0=h-ceil(T(P),Q-H)-100n,g1=H-T(p)/(Q-h)-100n;
-   const a0=p-rhi,a1=P-rlo,j0=7n*g0-50000n,j1=7n*g1-50000n,k0=kDegree*g0-50000n,k1=kDegree*g1-50000n;
+   const a0=p-rhi,a1=P-rlo,j0=7n*g0-2000000n,j1=7n*g1-2000000n,k0=kDegree*g0-50000n,k1=kDegree*g1-50000n;
    tau=min(tau,3n*p-3n*rhi-j1);
    const common={
     horizontal:a0, roundJ:j0-a1,roundK:k0-a1,positiveB:6n*p-Q,
@@ -52,4 +52,6 @@ console.log({conditionalDegreeSeven:verify(149000000n,104n,9n,157732000n)});
 })();
 
 
+// At E>.498742 and a<=.0925 the separation w-a is automatic:
+if(498742000n-2n*153680000n-2n*92500000n<=100000n)throw Error("slow separation");
 if(9n*149020000n-842438000n!==498742000n)throw Error("r7 E cap");
