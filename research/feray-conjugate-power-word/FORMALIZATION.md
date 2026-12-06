@@ -1,14 +1,43 @@
 # Féray’s conjugate-power word-measure conjectures
 
-**Incomplete formalization: exact conditional-class fiber bijections verified.**
+**Partial Lean formalization.** Lean counts the conditioned word-factor fibers and bounds the probability that either factor has too many cycles under the original uniform input law.
 
 Existing entry: [proof, §1](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/feray-conjugate-power-word/PROOF.md); discovery #493; formalization #585. Session start 2026-11-24 18:59 UTC.
 
 Valentin Féray's Problem 5 in [Oberwolfach Reports 2/2026, pp. 146–147](https://ems.press/content/serial-article-files/53596?nt=1#page=66) concerns the length of the cycle containing 1 divided by n, and the ranked normalized cycle-length list, for the word σ τ σ² τ² of two independent uniform permutations. The report also asks for total-variation mixing of this word. The repository proof establishes all three through the conditional class product, finite-group Plancherel and the Teyssier–Thévenin / Larsen–Shalev character estimates and Liebeck–Shalev Witten-zeta bound. Preserve the original proof credit and the scope and priority limits of [the audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/feray-conjugate-power-word/AUDIT.md). Not a new discovery; does not cover all primitive words.
 
-[Lean source](../../lean/Conjectures/FerayConjugatePowerWordFibers.lean) uses a core representation of a permutation by a forward and inverse map with both inverse equations. The map (σ,τ) ↦ (στ,τ) is given with its inverse. The exact word identity σ τ σ² τ² = X² Y⁻¹ X Y is proved. For a fixed conjugacy class represented by c, the complete support of the two-output map is the product of the conjugacy classes of c² and c. Any two output pairs in that product have explicitly bijective fibers, with inverse maps checked. The fiber bijections encode the exact symmetry underlying §1's conditional independence, but the finite-cardinality/uniform-distribution bridge is not yet formalized. Nor are the arbitrary nonzero powers supplement, cycle-count bounds, character estimates, Plancherel, Witten-zeta estimate, parity mixing or the total-variation and cycle limits. The custom core representation must be connected to Mathlib Equiv.Perm (and finite counting) before the complete conjecture can be registered.
+[Lean source](../../lean/Conjectures/FerayConjugatePowerWordFibers.lean) uses a core representation of a permutation by a forward and inverse map with both inverse equations. The map (σ,τ) ↦ (στ,τ) is given with its inverse. The exact word identity σ τ σ² τ² = X² Y⁻¹ X Y is proved. For a fixed conjugacy class represented by c, the complete support of the two-output map is the product of the conjugacy classes of c² and c. Any two output pairs in that product have explicitly bijective fibers, with inverse maps checked. The counting module transports those bijections to Mathlib permutations.
+
+## Finite conditional counts, 6 December 2026
+
+Fix a permutation $`c`$ of $`n`$ letters. Choose two independent uniform permutations $`\sigma,\tau`$ and condition on $`X=\sigma\tau`$ lying in the class of $`c`$. For every $`a`$ in the class of $`c^2`$ and $`b`$ in the class of $`c`$, the number of conditioned inputs giving $`X^2=a`$ and $`\tau^{-1}X\tau=b`$, multiplied by the sizes of those two classes, equals the total number of conditioned inputs. Every pair in the product of the classes occurs. Multiplying the two factors in the displayed order gives Féray’s original word. These statements hold for every $`n`$, including zero. [Counting module](../../lean/Conjectures/FerayConjugatePowerWordCounting.lean)
+
+In namespace `FerayConjugatePowerWord.Counting`, the endpoints are `conditional_joint_count`, `wordFiber_nonempty_iff` and `word_eq_factor_product`. The counting identity gives the product of the two uniform laws under the stated conditioning. The general integer powers, character bounds, mixing estimates, sharp asymptotic and cycle limits remain in the written proof.
+
+On 6 December 2026, the [scoped verifier](../../scripts/verify_feray_word_fibers_candidate.py) compiled both modules using Lean 4.35.0, checked the transitive axioms of all 144 owned declarations (including 48 private declarations and 91 theorems), and replayed both modules with the pinned stock kernel. The allowed axioms were `propext`, `Classical.choice` and `Quot.sound`. Reproduce with `python3 scripts/verify_feray_word_fibers_candidate.py` from the repository root with the pinned toolchain and Mathlib available. An independent mathematical review compared the endpoints with §1 of the written proof and exhaustively checked the word identity, support and counts on all 15,018 ordered pairs through size five.
+
+## Cycle counts and the exceptional event
+
+Write $`C(g)`$ for the number of cycles of a permutation, including fixed points. The formal definition counts the classes of the relation of belonging to the same cycle. A subset is fixed by $`g`$ if and only if it is a union of these classes, and any two subsets of the same size lie in the same orbit of $`S_n`$. Burnside’s lemma for this action gives
+```math
+\sum_{g\in S_n} 2^{C(g)}=(n+1)n!.
+```
+This holds at every size, including zero. Dividing by the number of permutations gives the exponential moment in §3. [Fixed subsets](../../lean/Conjectures/FerayWordCycleFixedSubsets.lean) · [Subset orbits](../../lean/Conjectures/FerayWordSubsetOrbits.lean) · [Moment and tail](../../lean/Conjectures/FerayWordCycleTail.lean)
+
+For $`n\ge1`$, choose a uniform ordered pair $`(\sigma,\tau)`$ and put $`X=\sigma\tau`$. Squaring splits each cycle into at most two, and conjugation preserves the count. The two-factor exceptional event therefore equals $`C(X)>4\log_2 n`$. Lean proves
+```math
+\Pr\!\left[C(X^2)>8\log_2 n \ \text{or}\ C(\tau^{-1}X\tau)>4\log_2 n\right]
+   \le \frac{n+1}{n^4}.
+```
+The theorem uses the uniform probability on the original ordered pair. Multiplication of its two coordinates has the uniform law because each product has exactly $`n!`$ preimages. The finite cutoff is strict. At size 16 the identity attains equality and the strict event is empty. At size 17 the identity is the only strict exception. [Cycle bounds for the ordered factors](../../lean/Conjectures/FerayWordFactorCycles.lean) · [Original-input probability theorem](../../lean/Conjectures/FerayWordInputTail.lean)
+
+Independent review matched the moment, the conditioning in §1 and the unconditional pair law in §3 to the written proof. Enumeration checked the cycle statistic and square bound for all 46,234 permutations through size eight and the original factors and product multiplicities on 15,018 ordered pairs through size five. The integer cycle-count recurrence checked the strict cutoff through size 32. The arbitrary-power word, character bounds, parity mixing, sharp rate and two cycle limits remain in the written proof.
+
+The [scoped verifier](../../scripts/verify_feray_word_fibers_candidate.py) compiled the seven source modules with Lean 4.35.0 and checked 18 public theorem endpoints. Its transitive axiom audit covered all 167 owned declarations, including 53 private declarations and 111 theorems. The stock kernel replayed the two modules imported by the conditional-counting root and the five modules imported by the original-input probability root, including the roots themselves. Only `propext`, `Classical.choice` and `Quot.sound` appeared. The declaration inventory SHA-256 is `47631ef32d81fd83630493a9d0142583da7122f84ea5dd07a88355ddbe21d931`. Reproduce from the repository root with the pinned dependencies and `python3 scripts/verify_feray_word_fibers_candidate.py`.
 
 ## Verification
+
+The original fiber-module receipt from 24 November follows.
 
 Pinned Lean 4.35.0, strict compilation, transitive axiom audit of the listed theorem endpoints and bijection definitions, and stock leanchecker passed. No Mathlib imports in this module. Mathlib filename search at the pinned revision yielded no conjecture-specific word-measure module; general permutation and representation theory should be reused where available. Repository-wide package checks are still outstanding.
 

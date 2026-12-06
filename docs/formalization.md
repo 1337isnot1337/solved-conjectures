@@ -1,5 +1,9 @@
 # Full formalization campaign
 
+## Féray’s conjugate-power word-measure conjectures
+
+Lean counts all joint fibers of the conditioned factors. It also proves the exponential cycle moment at every size and the two-factor exceptional-event probability bound for the original uniform permutation pair at every positive size. Character estimates, total-variation mixing and the cycle limits remain in the written proof. [Source, review and verification](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/feray-conjugate-power-word/FORMALIZATION.md).
+
 ## Erdős’s one-third pinned-distance conjecture
 
 Lean proves that, for every sufficiently large planar set with no three collinear or no four cocircular, the average and the maximum number of distinct positive distances from a site both exceed one third of the set size by a fixed positive proportion. The same constants work under either hypothesis. [Proof correspondence](../results/erdos-general-position-pinned-distances/FORMALIZATION.md).
