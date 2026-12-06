@@ -37,3 +37,4 @@ In the iid affine model, arbitrary monochromatic sets reach order sqrt(m log m);
 ## New checkpoints
 
 - 18:34 UTC: [Coordinate-permutation XOR rank and random block obstruction](ERDOS-564-PERMUTATION-XOR.md), with [reproducible checks](check_permutation_xor.py).
+- 18:48 UTC: [Deterministic active-column windows and exact trie capacity](ERDOS-564-ACTIVE-WINDOWS.md), with [reproducible checks](check_active_windows.py).
