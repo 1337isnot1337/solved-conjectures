@@ -1,0 +1,54 @@
+# Perpendiculars between inverse binary classes and self-returns in every class
+
+Let $`\lambda\le B`$ be a Salem number with trace field $`F`$ of even degree $`d`$, discriminant $`D`$ and root discriminant $`r=D^{1/d}`$. Use the totally definite quaternion algebra split at every finite place. An oriented record has labels $`(a,i)`$, where $`a`$ is a norm-one binary ideal class and $`i`$ a proper quaternion genus class. Give $`a`$ uniform probability and give $`i`$ probability proportional to its reciprocal stabilizer order. Put $`\tau(a,i)=(a^{-1},i)`$. Heights below are hyperbolic cosines of perpendicular lengths. [Binary and quaternion labels JP2–JP4](joint-binary-quaternion-packet.md).
+
+Along any sequence with $`d\to\infty`$ and $`r\to\infty`$, the following hold uniformly in the binary class $`a`$.
+
+- By direct height $`H_*=L_B^dD^{5/4}`$, a set of quaternion records of probability at least $`C_B^{-d}`$ has at least $`2^d`$ distinct perpendicular lengths $`\Delta`$ between $`(a,i)`$ and $`\tau(a,i)`$. Each of these gives an actual self-return of length $`2\Delta`$ on $`(a,i)`$, of height at most $`2H_*^2-1`$. If $`\log r=o(\log d)`$ the $`d`$th root of this probability tends to one uniformly in $`a`$. These lengths may depend on $`i`$.
+- At $`H=D^{3/2+\epsilon}`$, for each fixed $`\epsilon>0`$ there is **one direct length** $`\Delta_a`$ with $`\cosh\Delta_a\le H`$ occurring on a proportion at least $`1-D^{-\epsilon+o(1)}`$ of the quaternion probability in that class. Every such record has the same self-return length $`2\Delta_a`$.
+- By $`H=(C'_B)^dD^3`$, a single $`\Delta_a`$ occurs on **every quaternion record** in each fixed binary class, and every record in that class has a self-return at $`2\Delta_a`$. The class can determine the common length. The resulting self-return height is at most $`2H^2-1`$.
+
+## A norm in the binary ideal and the two lengths
+
+Write $`E=F(\lambda)`$, let the bar denote the nontrivial automorphism over $`F`$, and put $`y=\lambda-\lambda^{-1}`$. The ideal $`I=E\cap a\widehat O_E`$ satisfies $`I\bar I=O_E`$, and $`\bar I`$ represents $`a^{-1}`$. The full target lattice is $`I\perp M_i`$ with norm $`Q=N_{E/F}+N_B`$. Take $`x\in I`$ whose norm $`s=x\bar x`$ is negative at the primary place and lies in $`(0,1/8)`$ at the other real places. Then $`s\in O_F`$ and $`c=1-s`$ is totally positive. A vector $`z\in M_i`$ of norm $`c`$ gives $`v=(x,z)`$ of norm one. The reflection $`r_v(w)=w-B_Q(w,v)v`$ preserves the target lattice at all primes. Indeed $`I\bar I=O_E`$ makes the full binary polar form integral, and the quaternion polar form is integral on $`M_i`$. This spacelike reflection preserves the primary time sheet.
+
+The map $`s_{\mathrm{inv}}=(-\mathrm{bar})\perp\mathrm{Id}`$ sends the source lattice $`\bar I\perp M_i`$ onto the target and preserves the time sheet. Its binary map fixes the timelike line of $`y`$ and negates the spacelike line of $`1_E`$. Therefore $`r_v s_{\mathrm{inv}}`$ is a proper isometry in the full-level marking between these lattices. The incoming lift of the axis is $`r_vE`$. Take the future unit vector $`e`$ on the line of $`x`$ and a spacelike unit tangent $`t`$ perpendicular to $`x`$ in the primary plane $`E`$. The tangent $`t`$ is fixed by $`r_v`$ and is parallel along the common perpendicular from $`e`$ to $`r_ve`$. With the bilinear form $`\langle\ ,\ \rangle=B_Q/2`$, the height is
+```math
+          h=-\langle e,r_ve\rangle=1-2s_0=2c_0-1>1.                    \tag{IB1}
+```
+The two lifts are distinct even if their labels have the same geometric image. [Binary-vector perpendicular and distinct lengths BV2](mass-of-self-returns-from-binary-vectors.md#a-binary-vector-determines-the-perpendicular).
+
+For a return to the target itself use $`J=\mathrm{Id}_E\perp(-\mathrm{Id}_{B_{\rm quat}})`$. It preserves the target lattice and takes $`v`$ to $`Jv=(x,-z)`$. The proper lattice isometry $`(r_vJ)^2=r_vr_{Jv}`$ fixes $`t`$. In the Lorentzian plane spanned by $`(x,0)`$ and $`(0,z)`$ the spacelike unit normals $`v,Jv`$ satisfy $`\langle v,Jv\rangle=s_0-c_0=-h`$. Reflecting in their two orthogonal lines gives a boost of length $`2\mathop{\rm arcosh}h`$. Indeed its determinant on that plane is one and its trace is $`4h^2-2`$, by multiplying the two reflection matrices. It takes $`e`$ to a point at that displacement, and $`t`$ is again perpendicular to their span. The target axis and its new lift consequently have a parallel-tangent self-return of height
+```math
+               \cosh(2\Delta)=2h^2-1,\qquad \Delta=\mathop{\rm arcosh}h. \tag{IB2}
+```
+
+## A height interval independent of the ideal class
+
+Give $`E`$ its two real primary coordinates and one complex coordinate at each of the other $`d-1`$ places. In real and imaginary coordinates the covolume of $`I`$ is $`2^{1-d}D\sqrt R`$ with $`R=N_{F/\mathbb Q}\mathfrak d_{E/F}`$. This follows from the field discriminant formula and the absolute ideal norm $`N(I)=1`$, which follows from $`I\bar I=O_E`$. The bound $`\mathfrak d_{E/F}\mid ((\lambda-\lambda^{-1})^2)`$ and RC3 give $`R=\exp(o_B(d))`$. [Relative discriminant bound RC3](relative-lvalue-damping.md).
+
+Take $`H`$ in $`A_B^dD\le H\le D^K`$ with fixed $`K`$ and $`A_B`$ sufficiently large. In $`I`$ use the centered convex box with both primary half-widths $`\kappa\sqrt H`$, where $`\kappa=1/(100(1+B)^4)`$, and with compact complex disks of radius $`1/64`$. Averaging the number of lattice points in translates of the half-sized box gives its volume divided by the covolume. Subtracting one point in a translate containing at least the average number places at least that many points in the original centered box. Its half-sized volume is $`C_B^{-d}H`$ or larger. Hence the box contains at least $`C_B^{-d}H/D`$ points and contains a nonzero $`u`$.
+
+Change the sign of $`u`$ and, if needed, multiply by $`y`$ to make its two primary signs $`(+,-)`$. Multiplication by $`y`$ preserves membership in $`I`$, and increases any compact absolute value by at most two. Multiply by a power $`\lambda^n`$ so that the ratio of primary magnitudes lies in $`[1,\lambda^2]`$. This preserves the primary product and all compact magnitudes. The larger primary magnitude is now at most $`B^2\kappa\sqrt H`$, since each initial magnitude was at most $`\kappa\sqrt H`$ and $`|y_0|\le B`$. Finally multiply by the largest trace $`\lambda^j+\lambda^{-j}`$, $`j\ge0`$, keeping the larger primary magnitude at most $`\sqrt H/4`$. The initial trace $`2`$ is allowed, successive primary traces have ratio at most $`B`$, and every compact trace has absolute value at most two. The resulting point of $`I`$ has larger primary magnitude in $`(\sqrt H/(4B),\sqrt H/4]`$, smaller magnitude above $`\sqrt H/(4B^3)`$, and compact absolute values at most $`1/16`$.
+
+Translate all points of the original box by this point. The resulting $`x\in I`$ have opposite primary signs, both primary magnitudes in $`[\sqrt H/(8B^3),\sqrt H/3]`$, and all compact absolute values below $`1/8`$. Hence $`h=1-2s_0\le H`$ for sufficiently large $`H`$, and $`C_B^{-d}H\le A_c=N_{F/\mathbb Q}(c)\le H`$. All bounds are uniform in $`I`$.
+
+For a fixed $`s`$, the integral ideal $`\mathfrak l=(x)I^{-1}`$ satisfies $`\mathfrak l\bar{\mathfrak l}=(s)O_E`$. Thus it has at most $`\tau_F((s))^2\le C_{B,K}^d`$ possibilities. Fixing $`\mathfrak l`$ fixes $`(x)`$, and the relative norm-one unit estimate from BV3's construction bounds the remaining multiplicity by $`C_B^d`$, using the primary interval just obtained. Distinct $`c`$ generate distinct ideals for large $`d`$. Indeed a unit $`c/c'`$ would have bounded primary value and $`|c_\sigma/c'_\sigma-1|\le1/7`$ elsewhere, forcing $`c=c'`$ by integrality. We obtain at least $`C_{B,K}^{-d}H/D`$ norms $`c`$ of comparable primary size on each binary class. [Ideal divisor and unit multiplicities](mass-of-self-returns-from-binary-vectors.md#producing-distinct-norms-in-one-height-range).
+
+## Quaternion probabilities and the effect on tube selection
+
+At $`H=H_*`$ the last count, the bounds on $`A_c`$, and distinctness of $`(c)`$ are exactly the inputs of the principal first- and second-moment proof. The quaternion law on $`i`$ is the same for every $`a`$. The prescribed-content formula gives the dependent contribution through the greatest common divisor of the two norm ideals. The independent contribution uses the mixed Gram estimate, sharpened by the semicircle integral under $`\log r=o(\log d)`$. Applying the distinct-norm conclusion to this family gives at least $`2^d`$ represented $`c`$ on the stated probability. Distinct $`c`$ have distinct primary values in IB1 and thus distinct doubled lengths in IB2. [Mixed moments and distinct lengths](mass-of-self-returns-from-binary-vectors.md#first-and-second-moments).
+
+For one exact length select any one $`c`$ from the box for this $`a`$, before choosing $`i`$. On every right-order space the exact-norm Brandt bound gives missing probability at most
+```math
+   \frac{M a_{\mathcal R}\tau_F((c))^2}{A_c}
+        \le C_{B,K}^d\frac{D^{3/2}}H.                                 \tag{IB3}
+```
+Here $`M=D^{3/2}\zeta_F(2)/(4\pi^2)^d`$, $`a_{\mathcal R}\le3^{4d}`$, and $`A_c\le D^K`$. This proves the almost-all assertion. At $`H=(C'_B)^dD^3`$ take $`K=4`$, which applies eventually since $`r\to\infty`$. Every atom of every right-order space has mass at least $`(M3^{4d})^{-1}`$. Choosing $`C'_B`$ sufficiently large makes IB3 strictly smaller than that atom size, so no quaternion class misses the chosen norm. [Exact-norm mixing and the atom argument](self-return-count-from-spacelike-unit-reflections.md#one-norm-and-one-common-length).
+
+Finally let $`S`$ be a selection of geometric records whose tubes and all their distinct lifts are pairwise disjoint, with chosen radii greater than $`\tfrac12\mathop{\rm arcosh} H`$. Pull $`S`$ back to the oriented labels. For each label with the direct perpendicular in IB1, at most one of that label and its $`\tau`$-image can lie in $`S`$. If both labels describe the same geometric record, its two distinct lifts give the same obstruction. Inversion preserves uniform binary mass, and the quaternion coordinate and its weight are unchanged under $`\tau`$. Integrating the indicator inequality gives
+```math
+             \Pr(S)\le \frac{1+p_{\rm miss}(H)}2,\qquad
+             p_{\rm miss}(H)\le C_{B,K}^dD^{3/2}/H,                    \tag{IB4}
+```
+where $`p_{\rm miss}`$ is the joint probability of missing the chosen direct family. In particular the bound is $`1/2+o(1)`$ at $`H=D^{3/2+\epsilon}`$ and $`1/2`$ at the every-record cutoff. This calculation uses the probability on actual oriented labels pushed forward by geometric reversal. The retained half-mass bound alone gives no improvement in a degree-root exponent. [Geometric reversal and stabilizer weights JP4](joint-binary-quaternion-packet.md).
