@@ -69,3 +69,113 @@ for (const alpha of [-7n,-2n,1n,3n,5n]) for (const gamma of [-5n,-2n,1n,4n,5n]) 
  }
 }
 console.log({gradedBlockChecks:checks});
+
+// Exact high, near-equal slow triple cover, independently of the
+// primitive denominator: .520342 <= E <= .542392, s <= .15385,
+// 0<=u-w,w-a<=.0001. This contains the remaining high-E large-denominator
+// sector of check_4005_large_den_high.js. This particular replay simply
+// discards all pole-ordinate savings, so no affine term choices for the
+// baseline J's are needed. It uses K=8 and the .95 radius blend.
+// The other four-root sectors still need their own certificates.
+;(()=>{
+function det(A){if(!A.length)return 1n;return A[0].reduce((d,a,i)=>d+(i%2?-a:a)*det(A.slice(1).map(row=>row.filter((_,j)=>i!==j))),0n);}
+
+function onSimplex(F,L,A){
+ if(L.length===1){
+   const a=A[0][0],b=L[0];
+   return F>0n && 2n*(F+b)+a>0n && (a<=0n || b>=0n || -b>=a || 2n*F*a>b*b);
+ }
+ if(L.length===2){
+   const [l,m]=L,[a,b]=A[0],c=A[1][1];
+   let ok=true;
+   const check=(x,y,d)=>{
+    if(d<0n){x=-x;y=-y;d=-d;}
+    if(d>0n&&x>=0n&&y>=0n&&x+y<=d)
+      if(2n*(F*d*d+(l*x+m*y)*d)+a*x*x+2n*b*x*y+c*y*y<=0n)ok=false;
+   };
+   check(0n,0n,1n);check(1n,0n,1n);check(0n,1n,1n);
+   check(-l,0n,a);check(0n,-m,c);
+   const d=a-2n*b+c,x=-l+m-b+c;
+   check(x,d-x,d);check(-c*l+b*m,-a*m+b*l,a*c-b*b);
+   return ok;
+ }
+
+ let pass=true;
+ const check=(n,d)=>{
+   if(d<0n){d=-d;n=n.map(x=>-x)}
+   if(d===0n||n.some(x=>x<0n)||n.reduce((a,b)=>a+b,0n)>d)return;
+
+   let val=2n*F*d*d;
+   for(let i=0;i<A.length;i++){
+    val+=2n*L[i]*n[i]*d;
+    for(let j=0;j<A.length;j++)val+=A[i][j]*n[i]*n[j];
+   }
+   if(val<=0n)pass=false;
+ };
+ check(new Array(A.length).fill(0n),1n);
+ for(let mask=1;mask<(1<<A.length);mask++){
+  const I=Array.from({length:A.length},(_,i)=>i).filter(i=>mask>>i&1);
+  for(const cap of [false,true]){
+   let M=I.map(i=>[...I.map(j=>A[i][j]),...(cap?[1n]:[])]);
+   let b=I.map(i=>-L[i]);
+   if(cap){M.push([...I.map(()=>1n),0n]);b.push(1n)}
+   const d=det(M),n=new Array(A.length).fill(0n);
+   if(!d)continue; // A stationary flat on a face reaches some boundary face.
+   I.forEach((i,k)=>n[i]=det(M.map((row,j)=>row.map((x,l)=>l===k?b[j]:x))));
+   check(n,d);
+  }
+ }
+ return pass;
+}
+
+
+
+const M=4000n,Q=1000000000n*M,Z=157561000n*M,V=842268000n*M,Rp=153870000n*M,P=210837000n*M,B0=580477000n*M,e=2000n*M;
+const mn=(...a)=>a.reduce((x,y)=>x<y?x:y),mx=(...a)=>a.reduce((x,y)=>x>y?x:y);
+function check(T,K,bl,split){
+ const S=T.map(x=>BigInt(4*x)*M/4n),[s,u,w,a]=S,E=s+u+w+a;
+ if(!(V+E-8n*Rp>100000n*M&&a>100000n*M))return false;
+ const R=(BigInt(bl)*a+(100n-BigInt(bl))*e)/100n;
+ if(!(R<a&&R<Rp))return false;
+ const G=split?[[0,0],[1,3]]:[[0,3]];
+ if(split && s-u<=e)return false;
+ const W=t=>mn(V+E-BigInt(K)*(Rp-t),BigInt(K+1)*t);
+ const D=i=>BigInt(i)*S[i]+S.slice(i).reduce((a,b)=>a+b,0n);
+ const bet=G.map(([l,i])=>mn(W(S[l])-2n*D(l),W(S[i])-2n*D(i))-800n*M);
+ if(bet.some(b=>b<=0n))return false;
+ const ja=mx(3n*P-4n*R,5n*P-Q),jb=mx(3n*P-3n*R,5n*P-Q),jc=mx(B0-4n*R,0n);
+ const rr=G.map(g=>S[g[0]]),F=588n*(Z-R)-12n*(3n*ja+3n*jb+jc),L=rr.map(t=>1176n*(R-t));
+ const A=rr.map((t,i)=>rr.map((u,j)=>1176n*(mn(t,u)-R)+(i===j?588n*bet[i]/BigInt(G[i][1]-G[i][0]+1):0n)));
+ return onSimplex(F,L,A);
+}
+function run(){
+ const root=([E,g0,g1,g2])=>{const a=(E-g0-2*g1-3*g2)/4;return [a+g0+g1+g2,a+g1+g2,a+g2,a];};
+ const loE=520342000,hiE=542392000,cut=615400000,w=[1,3,2,1];
+ const stack=[[[loE,0,0,0],[hiE,Math.ceil((cut-loE)/3),100000,100000],0]];
+ let leaves=0,dead=0,vis=0,depth=0;const methods={};
+ while(stack.length){
+  const [l,h,d]=stack.pop(),m=l.reduce((s,x,i)=>s+x*w[i],0);
+  vis++;depth=Math.max(depth,d);
+  if(m>cut){dead++;continue;}
+  for(let i=0;i<4;i++)h[i]=Math.min(h[i],l[i]+Math.ceil((cut-m)/w[i]));
+  const V=Array.from({length:16},(_,k)=>root(l.map((t,i)=>k>>i&1?h[i]:t)));
+  let ok=false;
+  outer:for(const K of [8,9])for(const bl of [95,90,98,80])for(const split of [false,true]){
+   if(V.every(t=>check(t,K,bl,split))){
+    const key=K+":"+bl+":"+split;methods[key]=(methods[key]??0)+1;
+    leaves++;ok=true;break outer;
+   }
+  }
+  if(ok)continue;
+  const j=l.reduce((r,x,i)=>(h[i]-x)*w[i]>(h[r]-l[r])*w[r]?i:r,0),mid=Math.floor((l[j]+h[j])/2);
+  if(vis>20000||mid<=l[j]||mid>=h[j])return {leaves,dead,vis,depth,methods,fail:{l,h}};
+  const L=l.slice(),H=h.slice();L[j]=mid;H[j]=mid;
+  stack.push([L,h,d+1],[l,H,d+1]);
+ }
+ return {leaves,dead,vis,depth,methods};
+}
+const result=run();
+if(result.fail||!result.leaves)throw Error(JSON.stringify(result));
+console.log(result);
+
+})();
