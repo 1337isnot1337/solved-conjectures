@@ -10,15 +10,15 @@ Here and below nonterminal stages have nine separated observations, or the origi
 
 ## The leading-coefficient divisor
 
-For $a\ge0.128$ the preceding test gives $\Delta_6=\Delta_5=0$ for $\Delta=B^2-4DA$, so $B_3^2=4DA_6$. Write $B_3/(2D)=u/m$ in lowest terms, $m>0$. There is a nonzero integer $k$ such that
+For $a\ge0.09$ the preceding test gives $\Delta_6=0$ for $\Delta=B^2-4DA$, so $B_3^2=4DA_6$. More generally, the sixth-jet comparison below supplies another way to get this equality. Write $B_3/(2D)=u/m$ in lowest terms, $m>0$. There is a nonzero integer $k$ such that
 \[
  D=km^2,\qquad B_3=2kum,\qquad A_6=ku^2.
 \]
-Indeed $B_3$ is even and $(B_3/2)^2=D A_6$; equivalently $A_6=D u^2/m^2$ and $\gcd(u,m)=1$ imply $m^2\mid D$. The equation $\Delta_5=0$ then gives $uB_2=m A_5$, so $B_2=mb_2$ and $A_5=ub_2$ with $b_2$ integer. Therefore
+Indeed $B_3$ is even and $(B_3/2)^2=D A_6$; equivalently $A_6=D u^2/m^2$ and $\gcd(u,m)=1$ imply $m^2\mid D$. The fifth coefficient is $\Delta_5=4km(uB_2-mA_5)$, automatically divisible by $m$. The normalized ratios $|\widetilde B_3|\asymp M$, $|\widetilde D|\asymp M$ give $m\gg X^{5p-1}$. Thus the same coefficient bound, now divided by $m$, forces $\Delta_5=0$ already at $a\ge0.10$ (checked exactly). At that point $\Delta_5=0$ gives $uB_2=m A_5$, so $B_2=mb_2$ and $A_5=ub_2$ with $b_2$ integer. Therefore
 \[
  \Delta_4=m^2(b_2^2-4kA_4)+4kum B_1
 \]
-is divisible by $m$. This divisor is large in the near-four-root direction. The normalized coefficient estimates $\widetilde B_3\asymp M$ in modulus and $|\widetilde D|\asymp M$ show that $|u/m|\asymp X^{1-5p}$, so $m\gg X^{5p-1}$.
+is divisible by $m$.
 
 The coefficient estimate of the preceding argument, now for $j=4$, bounds $|\Delta_4|/m$ by a constant times
 \[
@@ -50,7 +50,7 @@ If $D_6^{\rm save}>2L_A+10p-2$, the integer coefficient $\Delta_6$ is zero. Now 
 \[
  \tau_2^{\rm pre}=\max(S_2,\min(w_6,2\tau_3,S_1,E)).
 \]
-The fifth discriminant jet therefore saves $D_5^{\rm save}=\min(E,S_1,\tau_2^{\rm pre}+\tau_3,w_5)$, and $\Delta_5=0$ if this exceeds $2L_A+11p-2$. For each leading coefficient, the primitive integer height enters via $M^2/(Q_0^2 d_0^j)$, so the threshold is $2L_A+(16-j)p-2$.
+The fifth discriminant jet therefore saves $D_5^{\rm save}=\min(E,S_1,\tau_2^{\rm pre}+\tau_3,w_5)$, and $\Delta_5=0$ if this exceeds $2L_A+6p-1$, using its divisor $m$. Before this divisor, each leading coefficient has the primitive scaling $M^2/(Q_0^2 d_0^j)$, giving threshold $2L_A+(16-j)p-2$. A factor of $m$ lowers it by $5p-1$.
 
 The two zero-coefficient equations form the system
 \[
@@ -72,13 +72,21 @@ Finally $Y=(U+2\widetilde D e)/Q_0$ at observations with $|e|\ll X^{-v}$. Its va
 \]
 The $4z$ term is the bounded Taylor remainder at the stage scale. Thus $G>2L_A+3p$ makes the ordinate constant. The bounds are monotone in any increase of the lower estimate for $E$ with the other parameters fixed.
 
+## A second height bound at short stages
+
+The same 11-column minor also has a raw bound using the actual stage width, without the original chart parameter. In the tested band $4z<v<6z$, so the first eleven Taylor weights again use horizontal sum 31 and vertical sum 3, now giving $31z+3v$. Thus
+\[
+ |A_6|\ll X^{\Lambda},\qquad \Lambda=\min\{L_A,\,6+9p-31z-3v\}.
+\]
+Use $\Lambda$ in place of $L_A$ in the discriminant and ordinate comparisons. In particular if this upper height exponent is negative with a fixed margin, a nonzero integer $A_6$ is impossible unless an independent relation already bounded the stage. This improves the large-$z$ part of the test.
+
 ## Exact sectors verified
 
 The checker verifies all four comparisons whenever the actual $h,E$ exceed one of these pairs:
 \[
 \begin{array}{c|rrrrrrr}
  h_{\min}& .16059&.16070&.16080&.16090&.16100&.16110&.16120\\
- E_{\min}& .5420&.5403&.5389&.5374&.5359&.5344&.5329
+ E_{\min}& .5355&.5345&.5337&.5332&.5320&.5314&.5308
 \end{array}
 \]
-For each pair it divides the $h$ range into 32 rational slabs. On each slab substitute the lower values of $E,v,z$ and the upper $z$ as appropriate in every bound. The lower $z$ follows from $z\ge h-\mu$ and the eighth-jet bound $E\le8(z+\mu)-v+O(1/\log X)$; the upper $z$ follows from the raw stop at the right endpoint. At fixed $h$ every comparison cost increases in $p$, and along the upper boundary it decreases in $h$ (differentiate using $p_\beta'<1.31,\ t'<0.44$). Thus the costs are bounded at each slab's left endpoint. Slabs with a negative upper bound for $L_A$ are impossible for nonzero integer $A_6$ for large $X$. All tested surviving comparisons are strict, absorbing the harmless fixed-constant perturbations. There are 48 accepted slabs and 176 exclusions, and the checker also exercises the congruence on 7,108 exact coefficient examples. This rules out nine separated points for those sectors, including uneven clusters with the listed total exponent. When $E$ is smaller the degree reduction may hold without the constant-ordinate bound; there is no full strip or moment theorem here.
+For each pair the code divides the $h$ range into 24 rational slabs. The lower $z$ follows from $z\ge h-\mu$ and the eighth-jet bound $E\le8(z+\mu)-v+O(1/\log X)$; the upper $z$ follows from the raw stop at the right endpoint. It subdivides each compatible $z$ interval into 24 boxes. Within a box it uses the lower $E,v,z$ and the upper $z$ where appropriate in each jet bound. The chart height along the upper $p$ boundary decreases in $h$ (differentiate using $p_\beta'<1.31,\ t'<0.44$), so it is bounded at the slab's left endpoint. The raw height is bounded using the right endpoint for $p,h$ and lower endpoint for $z$. Taking the smaller height bound and the upper $p$ ceiling in each comparison proves positivity outright. Boxes with a negative upper bound for $\Lambda$ are impossible for nonzero integer $A_6$ for large $X$. All surviving comparisons are strict, absorbing the harmless fixed-constant perturbations. There are 799 accepted rectangles and 3,233 exclusions, and the checker exercises the congruence on 7,108 exact coefficient examples. This rules out nine separated points in these sectors, including uneven clusters with the listed total exponent. For smaller $E$ the degree reduction may hold without the constant-ordinate bound; there is no full strip or moment theorem here.
