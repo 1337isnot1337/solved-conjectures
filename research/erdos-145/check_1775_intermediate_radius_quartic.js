@@ -41,9 +41,9 @@ function stats(m,n,ds,rep,stagger,p){
 }
 
 for(const [name,m,n,ds,rep,stagger,p] of [
- ["repeated shear",13,11,[360000,630000],15,true],
- ["plain, large d",9,7,[720000],0,false,pMax],
- ["plain, lower divisor band",9,7,[630000],0,false,525000]
+ ["repeated shear",13,11,[360000,635000],15,true],
+ ["plain, large d",13,11,[672000],0,true,pMax],
+ ["plain, lower divisor band",13,11,[635000],0,true,527500]
 ]) {
  const a=stats(m,n,ds,rep,stagger,p);
  if(a[0][0]<=0)throw Error(name+": "+a[0]);
