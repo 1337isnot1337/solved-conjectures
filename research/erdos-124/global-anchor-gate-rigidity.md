@@ -45,7 +45,7 @@ The fixed term $C_s$ cancels; the result is a bounded number of
 signed terms with fixed-list rational coefficients, all powers
 at least $a_1$. If the result vanishes, split the list into
 minimal zero subsums. By the
-[projective $S$-unit theorem](https://annals.math.princeton.edu/2002/155-3/p04),
+[projective S-unit theorem](https://annals.math.princeton.edu/2002/155-3/p04),
 each mixed-class minimal subsum offers a ratio from a finite
 list for a pair of independent powers. That ratio fixes both
 exponents uniquely, so no such mixed-class subsum remains

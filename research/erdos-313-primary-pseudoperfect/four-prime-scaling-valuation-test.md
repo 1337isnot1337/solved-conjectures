@@ -12,7 +12,7 @@ Let $L,N$ be the trace and norm of $V$, and write $G=k b^2$ with $k$ positive an
 ```math
 kb\mid L,\qquad G\mid N
 ```
-(the trace valuation is an integer at least $v_p(G)/2$, and the norm valuation is at least $v_p(G)$).
+(the trace valuation is an integer at least $v_p(G)/2$, and the norm valuation is at least $`v_p(G)`$).
 
 The previous distance argument now improves: $`\mathop{\mathrm{Re}}(V)=L/2`$ and all three real roots of $F$ lie on the grid of multiples of $kb$. The real part is not a root, because the three roots are not an arithmetic progression and $F(V)$ is purely imaginary. Therefore its smallest distance to a root is at least $kb/2=G/(2b)$. The second and third distances are still at least $hG/2$ and $PG/2$. The real-part equation gives $`(\mathop{\mathrm{Im}} V)^2\ge hG^2/(12b)`$, so $|F(V)|^2\ge h^3 P^2 G^6/(192b)$. Combining this with $G>Jd^2$ gives
 ```math

@@ -15,7 +15,7 @@ It is nonempty at each tight cut: otherwise $F(n+1)=F(n)-1=0$.
 
 ## A local test with only finitely many inequalities
 
-Consider the continuous phase closure of $(t/\log b\bmod1)_b$, with
+Consider the continuous phase closure of $`(t/\log b\bmod1)_b`$, with
 tangent space $V$ at zero. Take $v\in V$ and put $u_b=-v_b\log b$.
 Assume the $u_b$ are distinct (a sufficient hypothesis, not always
 possible for dependent bases). Fix a base $d$ to reserve. Write $u_{(2)}$
@@ -23,9 +23,10 @@ for the second-smallest of the $u_b$. The following conditions suffice:
 
 1. If $d$ is the earliest cluster coin, $\sum_b w_b u_b>u_{(2)}$.
 2. At each $n\in T$,
-   ```math
-   \sum_b w_b p_b(n)u_b-n\min_{b\in I_n}u_b>u_d .
-   ```
+
+```math
+\sum_b w_b p_b(n)u_b-n\min_{b\in I_n}u_b>u_d .
+```
 
 Then for some $\epsilon>0$ and all sufficiently large $N$, a fixed
 positive fraction of exponents in every block $[N+1,N+M]$ with
@@ -75,7 +76,7 @@ $\epsilon<1/2$.
 
 For realizability, if $t/\log b$ has centered phases $e_b$ near zero,
 then $t-e_d\log d$ is exactly a logarithm of a $d$-power. At that
-time, the new phase vector is $e-e_d(\log d/\log b)_b$; equivalently
+time, the new phase vector is $`e-e_d(\log d/\log b)_b`$; equivalently
 it divides the $\beta_b$ by $\beta_d$. This projection sends a
 small connected tangent neighborhood into the identity component
 of the discrete $d$-orbit closure: approximate each point by

@@ -52,7 +52,7 @@ $\gg_{D,\eta}X^{1-\eta}$ for any fixed $\eta>0$ (the constant
 also depends on the coefficient bound). As usual there is at
 most one distinct value of any dependence class in a half-open
 dyadic window. By the
-[projective $S$-unit theorem](https://annals.math.princeton.edu/2002/155-3/p04)
+[projective S-unit theorem](https://annals.math.princeton.edu/2002/155-3/p04)
 a nonempty zero subsum involving distinct independent-base powers
 would force bounded exponents, since a fixed ratio determines
 both exponents uniquely. Then apply

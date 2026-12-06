@@ -21,9 +21,11 @@ suppose there is a vector $U$ such that:
 1. At least three distinct classes attain its minimum
    $U_{\min}$, and another class has a larger coordinate.
 2. At every tight cut $n$,
-   ```math
-       \sum_b w_b p_b(n) U_b - nU_{c(n)} - 2U_{\min} > 0 .
-   ```
+
+```math
+\sum_b w_b p_b(n) U_b - nU_{c(n)} - 2U_{\min} > 0 .
+```
+
 
 Then the binary-tree counting conclusion holds for
 every fixed tail: if its omissions $H$ are infinite,

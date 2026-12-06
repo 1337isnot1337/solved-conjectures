@@ -13,7 +13,7 @@ Indeed let $U_0=P^2J_0^2 d$. In $F(V)=V(V-PG)(V-nG)$ the leading term is $PnG^2 
 \frac{\mathop{\mathrm{Norm}}(V)}{p^{3e}}\equiv
 \frac{U_0^2}{P^2 n^2G_0}\bmod p.
 ```
-In the seed norm $(V_0-V)(V_0-\overline V)$ the leading term is $`\mathop{\mathrm{Norm}}(V)`$ since $V_0$ is deeper. Using $A=PJd a$ and $I=da^2/g$, the identity $K=[g(1-I)/A^2](V_0-V)(V_0-\overline V)$ gives
+In the seed norm $(V_0-V)(V_0-\overline V)$ the leading term is $`\mathop{\mathrm{Norm}}(V)`$ since $V_0$ is deeper. Using $A=PJd a$ and $I=da^2/g$, the identity $`K=[g(1-I)/A^2](V_0-V)(V_0-\overline V)`$ gives
 ```math
 K\equiv \frac{g}{P^2J_0^2d^2a_0^2}
            \frac{U_0^2}{P^2n^2G_0}

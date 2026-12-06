@@ -51,7 +51,7 @@ would give only finitely many possible ratios of their powers, and
 each ratio of independent powers arises from at most one pair of
 exponents. Finiteness is uniform because only finitely many coefficient
 lists can occur. Apply
-[Evertse's $S$-unit estimate](https://www.numdam.org/item/CM_1984__53_2_225_0.pdf#page=4)
+[Evertse's S-unit estimate](https://www.numdam.org/item/CM_1984__53_2_225_0.pdf#page=4)
 (Theorem 2, (13)–(14), with $`T=\{\infty\}`$) to the surviving nonzero
 terms. The prime set is fixed after adding the primes of the bounded
 coefficients. All terms have magnitude at least $X$, proving the

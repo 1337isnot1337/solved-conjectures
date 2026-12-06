@@ -15,7 +15,7 @@ Let $j=v_p(a)$. If $j<0$, the term $PGI$ in the affine seed equation
 ```math
 2V_0=L(1-I)+PGI+A(2t+d)
 ```
-has valuation $e+2j$, strictly below $e$, and both other terms are strictly higher. This is impossible. If $j>0$, the valuation of the coefficient $g(1-I)/A^2$ in $K=[g(1-I)/A^2](V_0-V)(V_0-\overline V)$ is $-2e-2j$, so $2\min(z,3e/2)=2e+2j$. The right side is even and $3e$ odd; thus $z=e+j<3e/2$. In the affine identity both $L(1-I)$ and $PGI$ have valuation strictly above $z$, forcing $A(2t+d)$ to have valuation $z$ and therefore $2t+d$ a unit.
+has valuation $e+2j$, strictly below $e$, and both other terms are strictly higher. This is impossible. If $j>0$, the valuation of the coefficient $g(1-I)/A^2$ in $`K=[g(1-I)/A^2](V_0-V)(V_0-\overline V)`$ is $-2e-2j$, so $2\min(z,3e/2)=2e+2j$. The right side is even and $3e$ odd; thus $z=e+j<3e/2$. In the affine identity both $L(1-I)$ and $PGI$ have valuation strictly above $z$, forcing $A(2t+d)$ to have valuation $z$ and therefore $2t+d$ a unit.
 
 **Residue computation at unit slope.** If $j=0$, then $1-I$ must also be a unit: otherwise the norm in the equation for $K$ has valuation at least $2e$ and the coefficient greater than $-2e$, impossible. Thus $z=e$. Put $h=da$ and $H=2t+d$. Dividing the affine identity by $P(J/p^e)p^e$ and reducing modulo $p$ gives
 ```math

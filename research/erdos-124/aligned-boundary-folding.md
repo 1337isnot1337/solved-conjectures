@@ -36,7 +36,7 @@ lie inside the cluster. Criticality gives
 ```
 There is an independent pair of rays under gcd one. Their
 cluster powers have difference $\gg_{D,\eta} y^{1-\eta}$ at late
-scales by the [two-term $S$-unit bound](https://www.numdam.org/item/CM_1984__53_2_225_0.pdf#page=5)
+scales by the [two-term S-unit bound](https://www.numdam.org/item/CM_1984__53_2_225_0.pdf#page=5)
 (and cannot be equal). Thus $\Delta\to\infty$ and
 $g:=S-y$ is between $c_D\Delta$ and $\Delta$ at late clusters.
 In particular $S/2<y$.

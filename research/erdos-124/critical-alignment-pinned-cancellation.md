@@ -79,8 +79,7 @@ Then
 ```
 Here the parent list is the *reduced* one, which suffices to
 represent the same value. To prove the inequality, sort the
-remaining terms by decreasing parent values $a_1=P\ge\cdots
-\ge a_\ell$ and put $t_i=\log(P/a_i)$.
+remaining terms by decreasing parent values $`a_1=P\ge\cdots \ge a_\ell`$ and put $t_i=\log(P/a_i)$.
 In the first $i$ terms, group the powers within each class
 using its primitive base and factor out the smallest power in
 that class. The resulting integer coefficients are at most

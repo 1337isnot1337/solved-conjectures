@@ -1,6 +1,6 @@
 # A narrower cofactor band extends the draft moment range to 3.9545
 
-**Unreviewed partial checkpoint for Erdős #145.** The earlier uniform power-four coverage stopped at $`h=0.1625`$, giving the [candidate range $`0\le\alpha<409/104`$](moment-transfer-409-over-104.md). At a lower moment order the difficult Case 2 cofactor band is narrower. Replaying the $`(5,3,0)`$ pole proof in that band gives the candidate range $`0\le\alpha<3.9545`$. This is not the fourth moment or the full conjecture.
+**Unreviewed partial checkpoint for Erdős #145.** The earlier uniform power-four coverage stopped at $`h=0.1625`$, giving the [candidate range](moment-transfer-409-over-104.md) $`0\le\alpha<409/104`$. At a lower moment order the difficult Case 2 cofactor band is narrower. Replaying the $`(5,3,0)`$ pole proof in that band gives the candidate range $`0\le\alpha<3.9545`$. This is not the fourth moment or the full conjecture.
 
 ## The smaller parameter band
 

@@ -37,8 +37,7 @@ hyperplane. At infinity take the sum form and all but one
 coordinate form: these are independent, with determinant
 of absolute value 1. At every finite prime dividing the
 roots take **all** $m$ coordinate forms this time. Their
-combined local product is at most $\prod_{a\in B}Q_a(Y)^{-1}
-\le Y^{-m}$. The archimedean product is at most
+combined local product is at most $`\prod_{a\in B}Q_a(Y)^{-1} \le Y^{-m}`$. The archimedean product is at most
 $|t|(M Y^{1+\eta})^{m-1}$. The product over all places is
 therefore $O_M(Y^{-\delta+(m-1)\eta})$.
 This gives a fixed positive saving against $`\|x\|_\infty`$

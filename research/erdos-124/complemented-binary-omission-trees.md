@@ -66,9 +66,11 @@ remainder is $q=h-M_t$.
 * If $x_{t-1}=h$, set $x_t=q=x_{t-1}-M_t$.
 * If $x_{t-1}=S_{t-1}-h$, use the **physical complement**
   of that mask within the current band. Then
-  ```math
-    x_t=x_{t-1}-(B_t-M_t)=S_t-q .
-  ```
+
+```math
+x_t=x_{t-1}-(B_t-M_t)=S_t-q .
+```
+
 
 When the incoming coordinate is exactly at its midpoint
 choose the first convention for that path. The two raw

@@ -84,7 +84,7 @@ so the upper bound applies to them as well.
 
 ## Lower bound: deep returns force long genuine gaps
 
-On the cyclic closure of $(\log d/\log b)_b\bmod 1$, let $r$ be the
+On the cyclic closure of $`(\log d/\log b)_b\bmod 1`$, let $r$ be the
 dimension of the identity component. The relative box
 $`\max_b\|m\log d/\log b\|\le\eta d^{-J}`$ has Haar measure
 $\gg_{D,\eta} d^{-rJ}$: intersect a neighborhood of zero with the
