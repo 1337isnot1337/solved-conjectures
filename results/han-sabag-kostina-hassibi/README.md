@@ -1,5 +1,7 @@
 # Han–Sabag–Kostina–Hassibi's conjecture
 
+**Earlier result.** The Lyapunov positivity conjecture is false as a consequence of Jin, Li, Hara and Chen’s August 2026 construction. The [derivation](https://github.com/1337isnot1337/solved-conjectures/blob/fdcadba9e2d3bb31449c6b0f34ab299ad7bcf964/results/han-sabag-kostina-hassibi/PRIOR-CONSEQUENCE.md) gives a three-mode instance of power 48 against a sparse infimum of 50. This unranked supplement preserves the separate two-mode rational witness and its Lean verification. [Earlier construction](https://arxiv.org/html/2608.29511v1#S4.SS3).
+
 Status: complete written disproof; the full counterexample, exact sparse infimum and open-family gap are [Lean-checked](../../lean/Conjectures/HanSabagCounterexample.lean). The exact infimum for each assignment is also formalized. The standalone source, all-owned axiom audit and stock-kernel replay passed; the merged-package gate is pending.
 
 The Lyapunov positivity conjecture in [arXiv:2406.17196v2](https://arxiv.org/pdf/2406.17196v2), Conjecture 1, is false. The [proof](PROOF.md) constructs a rational feasible encoder of power $`23825/22491`$, while every encoder with exactly one nonzero entry per column has infimal power at least $`481/441`$. The strict gap is $`706/22491`$.

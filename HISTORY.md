@@ -1,5 +1,9 @@
 # History
 
+## 6 December 2026 — Earlier resolutions in the research catalogue
+
+The research catalogue now credits the earlier answers to Zhang’s deletion-values question, the CUT Family B threshold conjecture, Han–Sabag–Kostina–Hassibi’s matrix conjecture, the six- and seven-speed equality classifications, and Alexandersson’s Fuss–Catalan real-rootedness conjecture. All six packages remain as unranked supplements with their existing verification evidence. They include the exact deletion-value formula, the CUT converse and the two-mode matrix witness. The publication branch records the source comparisons and priority findings. [Han–Sabag–Kostina–Hassibi](https://github.com/1337isnot1337/solved-conjectures/pull/1158) · [Alexandersson](https://github.com/1337isnot1337/solved-conjectures/pull/1159) · [Six- and seven-speed classifications](https://github.com/LeeMarshall1113/ai-math-results/tree/a43cb0b9e0b6f762118b2acb8ee62cd31bdcbc89/results/lonely-runner-tight-6-7) · [Zhang and CUT](https://github.com/1337isnot1337/solved-conjectures/pull/1178).
+
 ## 2 December 2026 — The arbitrary-collinearity case of Erdős’s one-third conjecture in Lean
 
 Lean proves the strict mean and single-pin bounds for sufficiently large sets with no four cocircular, allowing arbitrarily many collinear sites. The combined theorem gives one positive improvement and one size threshold under either geometric hypothesis. The written arbitrary-collinearity proof follows the formal argument through the incidence bound, rank localization and descent to smaller disks. [Theorem and proof correspondence](results/erdos-general-position-pinned-distances/FORMALIZATION.md) · [Written proof](results/erdos-general-position-pinned-distances/ARBITRARY-COLLINEARITIES.md)

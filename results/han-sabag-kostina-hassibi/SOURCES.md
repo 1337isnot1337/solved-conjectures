@@ -1,5 +1,7 @@
 # Source and prior-art audit
 
+**Addition (28 November 2026).** Jin, Li, Hara and Chen’s [30 August 2026 preprint](https://arxiv.org/abs/2608.29511) was absent from the searches below. Its construction gives a counterexample to the stated matrix conjecture by the [direct derivation](https://github.com/1337isnot1337/solved-conjectures/blob/fdcadba9e2d3bb31449c6b0f34ab299ad7bcf964/results/han-sabag-kostina-hassibi/PRIOR-CONSEQUENCE.md).
+
 Audit date: 21 November 2026. This is a bounded search record, not a guarantee that no earlier proof exists.
 
 ## Exact target
@@ -40,9 +42,9 @@ Archive paths and issue titles can miss a result stored under another name. The 
 
 ## Decision and claim boundary
 
-No earlier full resolution of the explicit v2 Conjecture 1 was found in the sources and searches above. The package is admitted as a complete proposed disproof, subject to correction if earlier work is identified.
+On 21 November the searches above found no earlier resolution of v2 Conjecture 1. The 28 November comparison with Jin, Li, Hara and Chen superseded that priority assessment. The repository retains its two-mode rational witness and open family as an unranked supplement.
 
-The mathematical conclusion is the failure of the proposed sparse optimality assertion. No separate universal claim about implementable communication codes or stabilization is counted. The rational example and its continuous family form one resolution, not multiple parameter-case results.
+The mathematical conclusion is the failure of the proposed sparse optimality assertion. No separate universal claim about implementable communication codes or stabilization is counted. The rational example and its continuous family use the same construction.
 
 Two independent internal reviews reproduce the source scope, feasible point, all four sparse alternatives and open family. They certify only their stated mathematical checks, not priority or peer review.
 
