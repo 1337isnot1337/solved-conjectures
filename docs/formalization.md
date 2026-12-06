@@ -2,7 +2,7 @@
 
 ## Féray’s conjugate-power word-measure conjectures
 
-Lean verifies the conditional word-factor counts and the exceptional cycle bound. The total-variation rate and convergence to zero for the original word now follow in Lean under the explicit typical-class mixing estimate. The character estimates supplying that hypothesis, the sharp rate and the cycle limits remain in the written proof. [Source, review and verification](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/feray-conjugate-power-word/FORMALIZATION.md).
+Lean verifies the conditional word counts, cycle tail and exact ordinary-character moments of the class products. It derives the word’s mixing rate and convergence from the parity spectral bound, uniform character estimate and reciprocal-dimension sum. The symmetric-group spectrum and these three inputs remain to be verified. [Source, review and verification](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/feray-conjugate-power-word/FORMALIZATION.md).
 
 ## Erdős’s one-third pinned-distance conjecture
 

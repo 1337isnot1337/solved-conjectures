@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify Féray’s word-law reductions to an explicit class-product mixing hypothesis."""
+"""Verify the Féray word-law reduction and its quantitative character estimates."""
 import json
 import subprocess
 
@@ -21,8 +21,13 @@ MODULES = [
     "Conjectures.FerayWordMixtureVariation",
     "Conjectures.FerayWordMixingReduction",
     "Conjectures.FerayWordMixingLimit",
+    "Conjectures.FerayWordCharacterClass",
+    "Conjectures.FerayWordCharacterMoment",
+    "Conjectures.FerayWordSpectralEstimate",
+    "Conjectures.FerayWordParityCharacter",
+    "Conjectures.FerayWordCharacterTransfer",
 ]
-REPLAY_ROOT = "Conjectures.FerayWordMixingLimit"
+REPLAY_ROOT = "Conjectures.FerayWordCharacterTransfer"
 REQUIRED = [
     "FerayConjugatePowerWord.Permutation.ext",
     "FerayConjugatePowerWord.Permutation.one_forward",
@@ -72,6 +77,16 @@ ENDPOINTS = [
     "FerayConjugatePowerWord.Mixture.wordTV_le_of_class_mixing",
     "FerayConjugatePowerWord.Mixture.wordTV_isBigO_of_class_mixing",
     "FerayConjugatePowerWord.Mixture.tendsto_wordTV_of_class_mixing",
+    "FerayConjugatePowerWord.Mixture.uniformClass_fourier_scalar",
+    "FerayConjugatePowerWord.Mixture.classProductAtom_character",
+    "FerayConjugatePowerWord.Mixture.wordMass_character",
+    "FerayConjugatePowerWord.Mixture.parityAtom_character_zero_of_invariants_bot",
+    "FerayConjugatePowerWord.Mixture.parityAtom_character_zero_of_nontrivial_even",
+    "FerayConjugatePowerWord.Mixture.exists_nontrivial_even_of_one_lt_finrank",
+    "FerayConjugatePowerWord.Mixture.parityAtom_character_zero_of_one_lt_finrank",
+    "FerayConjugatePowerWord.Mixture.centeredClassProduct_character",
+    "FerayConjugatePowerWord.Mixture.typicalClassMixing_of_character_estimates",
+    "FerayConjugatePowerWord.Mixture.typicalClassMixing_of_class_spectrum",
 ]
 
 

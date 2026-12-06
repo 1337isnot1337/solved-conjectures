@@ -39,6 +39,11 @@ modules=(
   Conjectures.FerayWordMixtureVariation
   Conjectures.FerayWordMixingReduction
   Conjectures.FerayWordMixingLimit
+  Conjectures.FerayWordCharacterClass
+  Conjectures.FerayWordCharacterMoment
+  Conjectures.FerayWordSpectralEstimate
+  Conjectures.FerayWordParityCharacter
+  Conjectures.FerayWordCharacterTransfer
   Conjectures.ErdosPinnedDistances
   Conjectures.ErdosPinnedDistanceQuadruples
   Conjectures.ErdosPinnedDistanceConcentration

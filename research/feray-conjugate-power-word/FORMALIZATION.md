@@ -1,6 +1,6 @@
 # Féray’s conjugate-power word-measure conjectures
 
-**Partial Lean formalization.** Lean counts the conditioned word-factor fibers, bounds the exceptional cycle event, and reduces the total-variation rate and convergence to an explicit class-product mixing estimate.
+**Partial Lean formalization.** Lean counts the conditioned word-factor fibers, bounds the exceptional cycle event, and derives the total-variation rate and convergence from explicit character and dimension estimates.
 
 Existing entry: [proof, §1](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/feray-conjugate-power-word/PROOF.md); discovery #493; formalization #585. Session start 2026-11-24 18:59 UTC.
 
@@ -48,9 +48,25 @@ Total variation uses one half of the sum of the absolute atom differences. The e
 
 The proposition `TypicalClassMixing` requires one nonnegative constant to bound the distance between $`P_c`$ and $`Q_c`$ by that constant times $`(\log n)^2/n`$ on these classes for every sufficiently large $`n`$. Under this hypothesis, `wordTV_isBigO_of_class_mixing` gives the same order for the actual word and `tendsto_wordTV_of_class_mixing` gives convergence of its total variation to zero. The rate uses the natural logarithm. [Exact hypothesis, rate and limit](../../lean/Conjectures/FerayWordMixingLimit.lean)
 
-An independent enumeration checked 533,418 ordered input pairs through degree six, including 8,904 pairs of input conjugacy class and output permutation. Exact arithmetic gave a word distance of $`97/720`$ in degree six. The class-product estimate required in §2 remains an explicit analytic obligation in Lean. The sharp asymptotic and cycle limits remain in the written proof.
+An independent enumeration checked 533,418 ordered input pairs through degree six, including 8,904 pairs of input conjugacy class and output permutation. Exact arithmetic gave a word distance of $`97/720`$ in degree six. The spectral reduction below isolates the inputs to the class-product estimate in §2. The sharp asymptotic and cycle limits remain in the written proof.
 
-The [current scoped verifier](../../scripts/verify_feray_word_fibers_candidate.py) builds all twelve modules, checks 31 public endpoints and audits all 259 owned declarations, including 180 theorems and 92 private declarations. The pinned stock kernel replayed the entire twelve-module import closure of `FerayWordMixingLimit`. The audit used only `propext`, `Classical.choice` and `Quot.sound`. The declaration inventory SHA-256 is `696b1aac689e29eaf2537958d1691a128da038d93fd7cad733dc3416cc24b155`. Run `python3 scripts/verify_feray_word_fibers_candidate.py` with the pinned Lean 4.35.0 toolchain and Mathlib dependencies to reproduce it.
+The [twelve-module verifier](https://github.com/1337isnot1337/solved-conjectures/blob/30cc802f5e38566af793518510afc3d76d5f4f40/scripts/verify_feray_word_fibers_candidate.py) built all twelve modules, checked 31 public endpoints and audited all 259 owned declarations, including 180 theorems and 92 private declarations. The pinned stock kernel replayed the entire twelve-module import closure of `FerayWordMixingLimit`. The audit used only `propext`, `Classical.choice` and `Quot.sound`. The declaration inventory SHA-256 is `696b1aac689e29eaf2537958d1691a128da038d93fd7cad733dc3416cc24b155`. The [research checkpoint](https://github.com/1337isnot1337/solved-conjectures/tree/30cc802f5e38566af793518510afc3d76d5f4f40) preserves that version.
+
+## Character moments and the rate
+
+The class average of an irreducible representation is its ordinary character value divided by its dimension, times the identity. Lean obtains this by conjugation, Schur’s lemma and trace. For independent uniform draws from the classes of $`g,h\in G`$, the resulting character expectation on their ordered product is $`\chi(g)\chi(h)/d_\chi`$. The identity is for the same atom counts that occur in the word proof. [Class scalar](../../lean/Conjectures/FerayWordCharacterClass.lean) · [Ordered product moment](../../lean/Conjectures/FerayWordCharacterMoment.lean).
+
+Averaging the class-product moment over the uniform representative gives an exact formula for the original word in every degree. For $`X`$ uniform on $`S_n`$,
+
+```math
+\mathbf E\,\chi(W)=\frac{\mathbf E[\chi(X^2)\chi(X)]}{d_\chi}.
+```
+
+Lean also proves that the parity law has zero character moment for every irreducible of dimension greater than one. An irreducible on which all even permutations act trivially factors through the abelian sign quotient and has dimension one. Consequently the higher-dimensional moments of $`P_c-Q_c`$ equal those of $`P_c`$. [Word coefficient](../../lean/Conjectures/FerayWordCharacterMoment.lean) · [Parity coefficient](../../lean/Conjectures/FerayWordParityCharacter.lean) · [Centered class-product coefficient](../../lean/Conjectures/FerayWordCharacterTransfer.lean).
+
+Lean now derives the typical-class estimate from three stated inputs for an indexed family of irreducible complex representations. The first controls the squared discrepancy from the parity law by the squared nontrivial character moments. The second bounds ordinary characters uniformly in the permutation and the representation. The third bounds the sum of reciprocal dimensions by a constant times $`1/n`$. The family for the symmetric groups, the complete centered energy identity, and the published character and dimension estimates still need formal proofs. The sharp asymptotic and the cycle limits remain written. [Finite spectrum and exponent calculation](../../lean/Conjectures/FerayWordSpectralEstimate.lean) · [Transfer for actual representations](../../lean/Conjectures/FerayWordCharacterTransfer.lean) · [Teyssier–Thévenin, Theorem 1.7 and Lemma 7.1](https://arxiv.org/html/2411.04347v4) · [Liebeck–Shalev, Theorem 1.1](https://www.ma.imperial.ac.uk/~mwl/fuchs.pdf#page=4).
+
+Independent enumeration checked the spectral identity for all 43 pairs of classes of $`c^2,c`$ in degrees two through seven, covering 1,609,330 ordered draws and 84,502 atoms. Two independent Lean 4.35.0 builds passed strict compilation, the all-owned axiom check and stock kernel replay for 17 modules. Both recorded 317 declarations, including 228 theorems, 129 private declarations and 41 required endpoints. The inventory SHA-256 was `728db40359d4f83c8af98ae4e364f87da53c701c99648e131cf7022d095470b7`. The verifier records 20 source and toolchain hashes and 136 output hashes. Run `python3 scripts/verify_feray_word_fibers_candidate.py` with the pinned toolchain and Mathlib cache. [Verifier](../../scripts/verify_feray_word_fibers_candidate.py).
 
 ## Verification
 
