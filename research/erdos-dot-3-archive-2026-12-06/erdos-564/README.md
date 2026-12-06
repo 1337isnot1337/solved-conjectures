@@ -53,3 +53,4 @@ In the iid affine model, arbitrary monochromatic sets reach order sqrt(m log m);
 - [Local seed feasibility and affine certificates](ERDOS-564-SEED-FEASIBILITY.md): fractional seed overlap, bounded-degree statistical barrier, and exact affine dual infeasibility test.
 - 21:17 UTC: [Arbitrary shifts of pair-role seeds](ERDOS-564-SHIFTED-PAIR-COMBS.md): sharp uniform comb obstruction, local box certificates, and single-role bounds.
 - 21:34 UTC: [Stability of comparable-node skeletons](ERDOS-564-SKELETON-STABILITY.md): feasible random refinements and deterministic sparse-error stability.
+- 21:49 UTC: [Box feasibility and branching antichains](ERDOS-564-BOX-FEASIBILITY.md): exact rank, sharp excess-rank order, and leading threshold for random offsets.
