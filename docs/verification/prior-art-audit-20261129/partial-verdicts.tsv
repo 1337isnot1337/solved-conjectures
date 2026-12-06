@@ -1,7 +1,7 @@
 path	screen_verdict	disposition	earliest_relevant_source	source_date
 docs/erdos-essential-component-research.md	CLEAR	kept		
 docs/erdos-oler-research.md	PARTIAL-OVERLAP	kept	https://doi.org/10.2307/2324212	1993
-docs/erdos-sauer-research.md	PARTIAL-OVERLAP	kept	https://arxiv.org/abs/2110.10095	2022-10-21
+docs/erdos-sauer-research.md	PARTIAL-OVERLAP	kept; leading asymptotic follows from prior work	https://arxiv.org/abs/2110.10095	2022-10-21
 docs/research-results/dual-a-universal-cold-spots	PARTIAL-OVERLAP	kept	https://books.google.com/books?id=ws4aCAAAQBAJ&pg=PA227	1997
 docs/research-results/root-a-high-rank-cold-spots	PARTIAL-OVERLAP	kept	https://arxiv.org/abs/2502.08819	2025
 docs/research-results/stanley-tree-subdivisions	SAME-PARTIAL-EARLIER	kept; proper diameter-six page credited as later derivation	https://github.com/Kyf-eng/diameter-six-chromatic-trees	2026-11-27T06:25:59Z
