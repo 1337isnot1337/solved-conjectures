@@ -813,10 +813,6 @@ modules=(
   Conjectures.CircularCompleteMinusEdgeTransversals
   Conjectures.CircularCompleteMinusEdgeGraph
   Conjectures.CircularCompleteMinusEdgeOrder
-  Conjectures.SternHalfPlaneBasic
-  Conjectures.SternHalfPlaneParabola
-  Conjectures.SternHalfPlaneShift
-  Conjectures.SternHalfPlaneContinuant
   Conjectures.HartkeMatchingExcessDigits
   Conjectures.HartkeMatchingExcessDivision
   Conjectures.HartkeMatchingExcessSplit
