@@ -48,3 +48,4 @@ In the iid affine model, arbitrary monochromatic sets reach order sqrt(m log m);
 - 20:03 UTC: [Sharp-order outsider-type pruning via a weighted binomial bound](ERDOS-564-OUTSIDER-RANK.md), with [checks](check_outsider_rank.py).
 - 20:03 UTC follow-up: [Pair-specific low-alternation and halfspace barriers](ERDOS-564-OUTSIDER-ALTERNATION.md), with [checks](check_outsider_alternation.py).
 - 20:18 UTC: [Sharp random threshold for all three leaf-role tables](ERDOS-564-THREE-ROLE-IID.md), with [checks](check_three_role_iid.py).
+- 20:34 UTC: [Sharp independent joint close-pair threshold](ERDOS-564-JOINT-CLOSE-PAIR.md), with [checks](check_joint_close_pair.py).
