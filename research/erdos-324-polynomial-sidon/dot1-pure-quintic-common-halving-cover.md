@@ -25,7 +25,7 @@ On a smooth conic over an algebraically closed field the ratio of any two tangen
 
 For rank-certified quotient groups, choose one mask representing a rational point modulo twice the group. At each prime enumerate the projective points on \(C\), taking the tuple of quotient images of the **same** point. Keep a mask tuple only when it occurs modulo the doubles at that prime. Intersect these sets across primes. Maps use the regular extensions at poles (send to infinity), and points with \(t=0\) map to \((0,0)\). This is stronger as a sieve operation than intersecting independent lists of points on the quotient curves.
 
-At 81/11, two quotient bases were certified. The joint sieve reduced 8192 mask tuples to 14 through \(p=113\) (final strict reduction at 67), not to zero. At 81/41 it retained 32. Four zero outputs at 41/11, 61/16, 71/11 and 101/11 reproduce previously excluded ratios; this is not a new exclusion at those ratios. Only ratios with actual certified available generators entered the test; other cases remain unclassified.
+
 
 Reproduction (PARI/GP 2.15.2):
 
@@ -96,7 +96,7 @@ atprime(m,n,J,p,K)={
   my(A=J[j][2],B=J[j][3],G=J[j][4],F=ellinit([0,A,0,B,0],p),D=[],rep=[],R=[0]);
   G=apply(P->if(denominator(P[1])%p==0,[0],lift(Mod(P,p))),G);
   D=[[0]];
-  for(x=0,p-1,my(w=Mod(x*(x^2+A*x+B),p));if(issquare(w),D=concat(D,[lift(elladd(F,[x,sqrt(w)],[x,sqrt(w)]))])));
+  for(x=0,p-1,my(w=Mod(x*(x^2+A*x+B),p));if(issquare(w),my(Q=elladd(F,[x,sqrt(w)],[x,sqrt(w)]));D=concat(D,[lift(Q),lift(ellneg(F,Q))])));
   D=Set(D);
   for(i=0,(1<<#G)-1,
    R=[0];for(k=1,#G,if(bittest(i,k-1),R=lift(elladd(F,R,G[k]))));
