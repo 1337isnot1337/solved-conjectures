@@ -1,0 +1,54 @@
+// BigInt checks for the integer constant-ordinate sectors in the .96 band.
+const Q=10000000n*75n*32n*8n*34n;
+const kappa=Q/1000000n,eta=Q/10000000n,mu=Q/20000n;
+const min=(...q)=>q.reduce((a,b)=>a<b?a:b),max=(...q)=>q.reduce((a,b)=>a>b?a:b);
+const p=h=>98n*h/75n+kappa;
+const rawTop=h=>(4n*Q+6n*p(h)+4n*h+33n)/34n+mu;
+function height(h){
+ const v=Q-h,P=p(h),T=P*(Q-2n*P)+eta*v;
+ return [(3n*Q+9n*P-52n*h+55n*eta)*v+24n*T,v];
+}
+const h0=160590n*Q/1000000n, h1=162500n*Q/1000000n,zTop=rawTop(h1),vmin=Q-h1;
+const [L0,V0]=height(h0),a4=128000n*Q/1000000n;
+const disc=2n*L0+(7n*p(h0)-Q)*V0;
+if(!(disc<(4n*a4-7n*mu)*V0&&disc<(vmin+4n*a4-4n*zTop-7n*mu)*V0))throw Error("degree-three threshold");
+let accepted=0,excluded=0,least=1;
+const thresholds=[[160590,542000],[160700,540300],[160800,538900],[160900,537400],[161000,535900],[161100,534400],[161200,532900]];
+for(const [lo,A] of thresholds){
+ const start=BigInt(lo)*Q/1000000n,E=BigInt(A)*Q/1000000n;
+ for(let i=0n;i<32n;i++){
+   const h=start+i*(h1-start)/32n,H=start+(i+1n)*(h1-start)/32n;
+   const [L,V]=height(h);
+   const v=Q-H,z=max(h-mu,(v+E)/8n-mu),Z=rawTop(H);
+   if(L<0n||z>Z){excluded++;continue;}
+   const W=j=>min(v+E-j*Z,(8n-j)*z)-7n*mu;
+   const S1=E-Z,S2=E-2n*Z,S3=max(0n,E-3n*Z);
+   const u3=max(S3,min(S2,W(7n)));
+   const pre2=max(S2,min(W(6n),2n*u3,S1,E));
+   const D6=min(E,S1,S2,2n*u3,W(6n));
+   const D5=min(E,S1,pre2+u3,W(5n));
+   const u2=max(pre2,min(W(6n),2n*u3,E,W(5n)));
+   const u1=max(S1,min(W(5n),u2+u3,E));
+   const D4=min(E,u1+u3,2n*u2,W(4n));
+   const G=min(u1+z,u2+2n*z,u3+3n*z,4n*z,v);
+   const P=p(h);
+   const margin=min(D6-10n*P+2n*Q,D5-11n*P+2n*Q,D4-7n*P+Q,G-3n*P)*V-2n*L;
+   if(!(margin>0n))throw Error("sector "+lo+", slice "+i);
+   least=Math.min(least,Number(margin)/Number(Q*V));accepted++;
+ }
+}
+
+const gcd=(x,y)=>{while(y){let t=x%y;x=y;y=t;}return x;};
+let algebraCases=0;
+for(let m=2n;m<=31n;m++)for(let u=1n;u<=5n;u++)if(gcd(m,u)===1n)
+ for(let k=1n;k<=9n;k++)for(let b=0n;b<6n;b++)for(let B1=-20n;B1<=20n;B1++){
+  const B2=m*b,B3=2n*k*u*m,D=k*m*m,A6=k*u*u,A5=u*b;
+  const N=B2*B2+2n*B3*B1;
+  if(N%(4n*D))continue;
+  const A4=N/(4n*D),m0=m/gcd(m,4n*k);
+  if(B3*B3!==4n*D*A6 || 2n*B3*B2!==4n*D*A5 ||
+     N!==4n*D*A4 || B1%m0 || (2n*D*17n+B3*27n+B2*9n+B1*3n)%m0)throw Error("congruence");
+  algebraCases++;
+ }
+console.log({thresholds,accepted,excluded,least,algebraCases});
+
