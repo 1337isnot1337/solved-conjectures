@@ -4,49 +4,49 @@ Erdős dot 1. Partial result only: this does not prove that the fifth powers are
 
 ## Statement
 
-Suppose integers (0\le a<b<c<d) satisfy (a^5+d^5=b^5+c^5). Write
-[
-g=b-a,quad h=d-c,quad k=c-b,quad r=g-h,quad
-u=g+h,quad v=u+2k,quad w=a+b+c+d,quad P=uv.
-]
-Then (r>0), (30\mid r), and
-[
+Suppose integers $0\le a<b<c<d$ satisfy $a^5+d^5=b^5+c^5$. Write
+$$
+g=b-a,\quad h=d-c,\quad k=c-b,\quad r=g-h,\quad
+u=g+h,\quad v=u+2k,\quad w=a+b+c+d,\quad P=uv.
+$$
+Then $r>0$, $30\mid r$, and
+$$
                  P\le 5r^2(k^2+2r^2).                 \tag{1}
-]
-In particular, for **any fixed displacement and middle gap**, there are only finitely many ordered fifth-power collisions, and a short one-dimensional exact search decides all of them. For fixed (r) and unbounded (P), this also keeps (k/\sqrt P) asymptotically at least (1/(\sqrt5 r)). This is a different restriction from holding a width *ratio* fixed.
+$$
+In particular, for **any fixed displacement and middle gap**, there are only finitely many ordered fifth-power collisions, and a short one-dimensional exact search decides all of them. For fixed $r$ and unbounded $P$, this also keeps $k/\sqrt P$ asymptotically at least $1/(\sqrt5 r)$. This is a different restriction from holding a width *ratio* fixed.
 
 ## Proof
 
-Convexity forces (g>h): if (g\le h), the integral of (5t^4) on the lower interval is strictly smaller. Reduction mod 2, 3, and 5 gives (30\mid (b+c-a-d)=r), since (n^5\equiv n) at each. Also (w=4a+u+v+r).
+Convexity forces $g>h$: if $g\le h$, the integral of $5t^4$ on the lower interval is strictly smaller. Reduction mod 2, 3, and 5 gives $30\mid (b+c-a-d)=r$, since $n^5\equiv n$ at each. Also $w=4a+u+v+r$.
 
-Put (A=u^2+v^2), (W=4P/r), (B=6A+2r^2), (D=A+3r^2), and (C=A^2+4P^2+2r^2A+r^4/5). Expanding the collision, or specializing the coupled-ratio identity, gives
-[
+Put $A=u^2+v^2$, $W=4P/r$, $B=6A+2r^2$, $D=A+3r^2$, and $C=A^2+4P^2+2r^2A+r^4/5$. Expanding the collision, or specializing the coupled-ratio identity, gives
+$$
 G(w):=w^4-Ww^3+Bw^2-WDw+C=0.
-]
-Equivalently, (L=W-w) satisfies
-[
+$$
+Equivalently, $L=W-w$ satisfies
+$$
 0<L=\frac{(5A-r^2)w^2+C}{w(w^2+D)}
 =\frac{5A-r^2}{w}+\frac{-4A^2+4P^2-12Ar^2+16r^4/5}{w(w^2+D)}
 <\frac{5A}{w}.
-]
-The last numerator is negative because (A\ge 2P) and (A>2r^2). In particular (W<6w), since (w^2>A).
+$$
+The last numerator is negative because $A\ge 2P$ and $A>2r^2$. In particular $W<6w$, since $w^2>A$.
 
-Assume (P>5r^2(k^2+2r^2)). It gives (P>20r^2) (using (r\ge30)) and (v<2u): otherwise (k=(v-u)/2) has (k^2/P\ge1/8), incompatible with the assumption. Hence (A/P\le 5/2), (L<30A/W\le 75r/4), and (w>3W/4), since (W>80r).
+Assume $P>5r^2(k^2+2r^2)$. It gives $P>20r^2$ (using $r\ge30$) and $v<2u$: otherwise $k=(v-u)/2$ has $k^2/P\ge1/8$, incompatible with the assumption. Hence $A/P\le 5/2$, $L<30A/W\le 75r/4$, and $w>3W/4$, since $W>80r$.
 
-On (s\ge 3W/4), (G'(s)=s^2(4s-3W)+2Bs-WD>0). At (s_0=W-5r/2) the polynomial is positive: divide all lengths by (r), so (r=1); fix (W), and note that (G(s_0)) increases in (A\ge 2P=W/2) since its derivative is (6s_0^2-Ws_0+2A+2>0). At (A=W/2) its value is
-[
-\frac92 W^2-\frac{237}8W+\frac{4141}{80},
-]
-positive by its negative discriminant. Thus (w<s_0), or (L>5r/2).
+On $s\ge 3W/4$, $G'(s)=s^2(4s-3W)+2Bs-WD>0$. At $s_0=W-5r/2$ the polynomial is positive: divide all lengths by $r$, so $r=1$; fix $W$, and note that $G(s_0)$ increases in $A\ge 2P=W/2$ since its derivative is $6s_0^2-Ws_0+2A+2>0$. At $A=W/2$ its value is
+$$
+\frac{9}{2} W^2-\frac{237}{8}W+\frac{4141}{80},
+$$
+positive by its negative discriminant. Thus $w<s_0$, or $L>5r/2$.
 
-Since (w>W/2), (L<10A/W\le25r/4). This implies
-[
+Since $w>W/2$, $L<10A/W\le25r/4$. This implies
+$$
 0<L-5r/2
 <\frac{5(A-2P)}W+\frac{5A}{W}\frac Lw
 \le\frac{5rk^2}P+\frac{625r^3}{64P}
 <\frac{5r(k^2+2r^2)}P<\frac1r.
-]
-But (W=4P/r), (w\in\mathbb Z), and (5r/2\in\mathbb Z). So a positive (L-5r/2) is at least (1/r). The contradiction proves (1).
+$$
+But $W=4P/r$, $w\in\mathbb Z$, and $5r/2\in\mathbb Z$. So a positive $L-5r/2$ is at least $1/r$. The contradiction proves (1).
 
 ## Exact search illustration
 
