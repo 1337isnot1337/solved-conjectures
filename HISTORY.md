@@ -1,5 +1,9 @@
 # History
 
+## 6 December 2026 — Earlier resolutions in the research catalogue
+
+The research catalogue now credits the earlier answers to Zhang’s deletion-values question, the CUT Family B threshold conjecture, Han–Sabag–Kostina–Hassibi’s matrix conjecture, the six- and seven-speed equality classifications, and Alexandersson’s Fuss–Catalan real-rootedness conjecture. All six packages remain as unranked supplements with their existing verification evidence. They include the exact deletion-value formula, the CUT converse and the two-mode matrix witness. The publication branch records the source comparisons and priority findings. [Han–Sabag–Kostina–Hassibi](https://github.com/1337isnot1337/solved-conjectures/pull/1158) · [Alexandersson](https://github.com/1337isnot1337/solved-conjectures/pull/1159) · [Six- and seven-speed classifications](https://github.com/LeeMarshall1113/ai-math-results/tree/a43cb0b9e0b6f762118b2acb8ee62cd31bdcbc89/results/lonely-runner-tight-6-7) · [Zhang and CUT](https://github.com/1337isnot1337/solved-conjectures/pull/1178).
+
 ## 6 December 2026 — Erdős–Sauer asymptotic attribution
 
 The [partial-result note](docs/erdos-sauer-research.md#leading-asymptotic-from-earlier-work) now derives the leading asymptotic from the earlier integral-cover and packing theorems and identifies the large-uniformity overlap with Guruswami and Sandeep. The note retains its explicit coefficients and its exact bounded-overlap argument. [Open conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/72).
