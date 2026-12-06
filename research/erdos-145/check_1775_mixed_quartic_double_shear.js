@@ -27,3 +27,30 @@ const checks=[
 if(all.concat(checks).some(x=>x<=0n))throw Error("failed");
 console.log({vertexChecks:all.length,minMargin:Number(all.reduce(min))/Number(Q),
  support:[Number(m),Number(n)],repetitions:Number(R),outerChecks:checks.length});
+
+{
+ // Small mixed coefficient: the fifth jet cuts the root-distance triangle.
+ const m=30n,n=28n,T=(m+n)*(m+n-1n)/2n;
+ const cost=n*Q+(m*(m-1n)/2n+n*(n-1n)/2n-2n*n)*p;
+ let extra=m*n;
+ for(let j=0n;j<n;j++)extra+=2n*((j+2n)/4n+1n);
+ let checks=[];
+ for(const z of [z0,z1]){
+   const sig=5n*z-v+5n*mu+uCap;
+   if(sig<=0n)throw Error("fifth jet");
+   for(const [x,y] of [[0n,0n],[2n*sig,0n],[sig,sig]]){
+     // x,y and all losses are in doubled exponent units.
+     const gain=min(2n*x,2n*x+y-2n*(6n*z-v))-12n*mu;
+     const offsets=[];
+     for(let j=0n;j<n;j++){
+       const r=(j+2n)/4n+1n;
+       offsets.push((-j-3n*r-1n)*x+(2n*r-1n)*y-r*gain);
+     }
+     offsets.sort((a,b)=>a>b?-1:a<b?1:0);
+     const loss=offsets.reduce((s,a,i)=>s+max(0n,(m+n-1n-BigInt(i))*x+a),0n);
+     checks.push(2n*(T*z-cost-uCap*extra)-loss);
+   }
+ }
+ if(checks.some(x=>x<=0n))throw Error("fifth-jet margins "+checks);
+ console.log({fifthJetChecks:checks.length,minimum:Number(checks.reduce(min))/Number(2n*Q)});
+}
