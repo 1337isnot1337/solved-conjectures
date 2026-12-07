@@ -1,6 +1,6 @@
 # One singular value identifies a high-order binary affine walk
 
-On functions on $`\mathbb F_p`$ consider the directed two-edge walk $`P_x f(u)=(f(xu)+f(xu+1))/2`$. For $`p>3`$ let $`G=\mathbb F_p^\times/\{\pm1\}`$, denote the class of $`x`$ by $`\bar x`$, and let $`q`$ be its order in $`G`$. If $`t\ge2`$ and $`q\ge2t`$, then for **every** competing multiplier $`y\ne0`$,
+On functions on $`\mathbb F_p`$ consider the directed two-edge walk $`P_x f(u)=(f(xu)+f(xu+1))/2`$. For $`p>3`$ let $`G=\mathbb F_p^\times/\{\pm1\}`$, denote the class of $`x`$ by $`\bar x`$, and let $`q`$ be its order in $`G`$. If $`2\le t\le q-2`$, then for **every** competing multiplier $`y\ne0`$,
 
 ```math
  P_x^t,\ P_y^t\text{ share a singular value on mean-zero functions}
@@ -26,7 +26,11 @@ The first equality follows by taking the modulus of the weighted shift along the
 
 Franz's independence lemma in prime conductor gives the exact implication needed here: if integers $`w(a)`$ sum to zero over $`G`$ and $`\prod L(a)^{w(a)}=1`$, then every $`w(a)=0`$. To apply the lemma in its usual form, square the product and give both representatives $`j,-j`$ exponent $`w(\bar j)`$. Their factors $`(\zeta^j-1)(\zeta^{-j}-1)`$ equal $`L(\bar j)^2`$. This identity remains true at every nontrivial $`p`$th root by Galois conjugacy; the lifted exponents are symmetric and sum to zero. These are exactly the hypotheses of the lemma. [Franz, *Über die Torsion einer Überdeckung*](https://doi.org/10.1515/crll.1935.173.245) · [Massuyeau, Lemma 5.8](https://www.numdam.org/item/10.5802/ambp.294.pdf#page=31)
 
-Consequently equal singular values for two multisets $`A,B`$ are equivalent to $`m_A-m_B`$ being constant on cosets of $`K=\langle\bar2\rangle`$. This subgroup has order $`e\ge2`$ since $`p>3`$. Under (1), $`A`$ is a set of $`t`$ consecutive sites in a coset of $`H=\langle\bar x\rangle`$. A nonzero difference of equal total masses has a positive entry, so $`A`$ would contain a whole $`K`$-coset. This requires $`K\subset H`$. In the cyclic ordering by $`\bar x`$ the $`e`$ members of such a coset are spaced $`q/e`$ apart. A consecutive arc containing all of them needs at least $`q-q/e+1>q/2`$ sites, contradicting $`t\le q/2`$. Thus $`A=B`$, and in particular $`B`$ is also a set.
+Consequently equal singular values for two multisets $`A,B`$ are equivalent to $`m_A-m_B`$ being constant on cosets of $`K=\langle\bar2\rangle`$. This subgroup has order $`e\ge2`$ since $`p>3`$. Under (1), $`A`$ is an arc of $`t`$ consecutive distinct sites in a coset of $`H=\langle\bar x\rangle`$. Put $`J=\langle\bar y\rangle`$. If the difference were nonzero, its total mass zero would give a positive and a negative entry. Constancy on $`K`$-cosets would force a full $`K`$-coset in $`A`$ and one in the support of $`B`$. Hence $`K\subseteq H\cap J`$.
+
+Write $`m=q/e`$. In the ordering by $`\bar x`$ a $`K`$-coset occurs every $`m`$ positions. Since $`A`$ contains a full coset, its omitted arc has length $`2\le q-t<m`$. Two consecutive omitted sites therefore occupy distinct $`K`$-cosets, each with exactly $`e-1`$ sites in $`A`$. In each of these cosets $`m_A-m_B\le0`$ at the missing site and hence throughout. As $`e\ge2`$, the support of $`B`$ meets both cosets. A quotient of two such points belongs to $`J`$ and to $`\bar x K`$, giving $`\bar x\in J`$. Thus $`H\subseteq J`$. Strict containment would give $`|J|\ge2q`$. An arc containing a full $`K`$-coset in $`J`$ needs at least $`|J|-|J|/e+1>|J|/2`$ sites, whereas $`B`$ would have only $`t<q`$ sites. This proves $`H=J`$.
+
+Now $`A,B`$ are sets in the same $`H`$-coset, since $`B`$ meets the two partially occupied cosets above. Positive and negative entries would force one $`K`$-coset full in $`A`$ and another empty there. But the occupancies of the $`K`$-cosets in a consecutive arc differ by at most one, whereas $`e\ge2`$. Hence $`A=B`$ as multisets, in particular $`B`$ has distinct sites.
 
 Pairwise quotients of the matched sets generate both $`\langle\bar x\rangle`$ and $`\langle\bar y\rangle`$, since both first steps occur. Write $`\bar y=\bar x^a`$. In an interval of $`t`$ sites on a $`q`$-cycle the number lost when shifting by $`a`$ is
 
@@ -38,7 +42,7 @@ Indeed the overlap is $`(t-a)_++(t-q+a)_+`$. In the ordering by $`\bar y`$ a one
 
 ## All times for primitive generators and exact multiplicity
 
-Suppose both $`\bar x,\bar y`$ generate $`G`$, put $`N=(p-1)/2`$, and set $`r=t\bmod N`$. Complete periods add the same constant multiplicity function and can be removed from both lists in (2). If $`2\le r\le N-2`$, (1) still holds. Indeed each $`K`$-coset contains either $`\lfloor r/[G:K]\rfloor`$ or $`\lceil r/[G:K]\rceil`$ members of the remaining $`\bar x`$-arc. If its difference from the translated $`\bar y`$-arc were nonzero and $`K`$-invariant, the positive and negative parts would force one full $`K`$-coset inside the first arc and one disjoint from it. Their occupancies would differ by $`|K|\ge2`$. Thus the two arcs coincide and (3) again applies. At $`r=1`$ or $`N-1`$ all primitive generators give the same singular spectrum, since the remaining arcs are singletons or complements of singletons. At $`r=0`$ every nonprincipal singular value equals $`2^{-t}`$.
+Suppose both $`\bar x,\bar y`$ generate $`G`$, put $`N=(p-1)/2`$, and set $`r=t\bmod N`$. Complete periods add the same constant multiplicity function and can be removed from both lists in (2). If $`2\le r\le N-2`$, the result just proved at width $`r`$ gives (1). At $`r=1`$ or $`N-1`$ all primitive generators give the same singular spectrum, since the remaining arcs are singletons or complements of singletons. At $`r=0`$ every nonprincipal singular value equals $`2^{-t}`$.
 
 For arbitrary $`x`$ and $`t\ge1`$, the multiplicity of **each distinct** nonprincipal singular value is
 
