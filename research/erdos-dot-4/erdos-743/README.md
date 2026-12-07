@@ -78,3 +78,9 @@ orders 2 through n. No proof, disproof, or reservation.
   for two-label batches, and frozen packings at every order from five.
 - [Relabeling checker](test_transposition_components.py) and
   [receipt](transposition-components-results.txt).
+- [Checkpoint 15](checkpoint-15.md): a support-size lower bound
+  for batch relabeling and a three-label frozen packing.
+- [Disjoint-support checker](test_disjoint_small_paths.py) and
+  [receipt](disjoint-small-paths-results.txt).
+- [Mixed-move checker](test_mixed_reconfiguration.py) and
+  [receipt](mixed-reconfiguration-results.txt).
