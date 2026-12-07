@@ -88,3 +88,9 @@ orders 2 through n. No proof, disproof, or reservation.
   can pass every vertex cut and every pairwise test but still fail.
 - [Degree-profile checker](test_degree_profile_packing.py) and
   [receipt](degree-profile-packing-results.txt).
+- [Checkpoint 17](checkpoint-17.md): a half-integral packing with
+  no integral realization of its fixed degree profile.
+- [Fractional gap search](search_fractional_degree_gap.py)
+  and [receipt](fractional-degree-gap-full7.txt).
+- [Exact witness replay](replay_fractional_degree_gap.py)
+  and [receipt](replay-fractional-degree-gap-results.txt).
