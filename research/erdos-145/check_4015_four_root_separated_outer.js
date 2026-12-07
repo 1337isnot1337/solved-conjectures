@@ -1,6 +1,6 @@
 // Erdős dot 2, #145. Exact continuous sector certificate for comparison 4.015.
 // Degree-six constant-D component, four nearby roots, slowest exponent at most
-// .075, separation w-a at least .0001, and w at least .04. Cases w<=.04
+// .090, separation w-a at least .0001, and w at least .04. Cases w<=.04
 // use check_4015_four_root_two_slow.js independently.
 // The seventh jet removes a from the root-sum cap; flags may retain three poles.
 // Floating methods propose orders. Every accepted box tests 64 exact vertices.
@@ -173,7 +173,7 @@ function exact(t,mode,L,order){
 }
 function recurse(){
  let leaves=0,dead=0,visits=0,depth=0;
- const stats={},stack=[[[1932120,1932060,0,0,480000,0],[1950960,2130000,2130000,2130000,2130000,900000],0]];
+ const stats={},stack=[[[1932120,1932060,0,0,480000,0],[1950960,2130000,2130000,2130000,2130000,900000],0],[[1932120,1932060,0,0,480000,900000],[1950960,2130000,2130000,2130000,2130000,960000],0],[[1932120,1932060,0,0,480000,960000],[1950960,2130000,2130000,2130000,2130000,1080000],0]];
  while(stack.length){
   const [lo,hi,d]=stack.pop();depth=max(d,depth);
   if(++visits>100000)throw Error("visit limit "+JSON.stringify({dead,leaves,visits,depth}));
@@ -200,7 +200,7 @@ function recurse(){
 console.log(recurse());
 
 ;(()=>{
- const S=244800n,Q=576000000n*S,mu=2880n*S,slow=S*43200000n;
+ const S=244800n,Q=576000000n*S,mu=2880n*S,slow=S*51840000n;
  let total=0;
  for(const h of [92741760n*S,93646080n*S]){
   const v=Q-h,p=403n*h/300n+576n*S,Z=(4n*Q+6n*p+4n*h)/34n+mu;
