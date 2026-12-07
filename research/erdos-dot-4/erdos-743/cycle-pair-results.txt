@@ -1,0 +1,5 @@
+4 hits 2 misses 0 max attempts on successes 1 miss codes []
+6 hits 6 misses 0 max attempts on successes 1 miss codes []
+8 hits 23 misses 0 max attempts on successes 9 miss codes []
+10 hits 106 misses 0 max attempts on successes 132 miss codes []
+12 hits 551 misses 0 max attempts on successes 722 miss codes []

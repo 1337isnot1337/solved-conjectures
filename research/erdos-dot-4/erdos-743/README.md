@@ -38,3 +38,9 @@ orders 2 through n. No proof, disproof, or reservation.
   failed equal-distance swaps, and a valid endpoint-spreading resplit.
 - [Path trades checker](test_common_endpoint_switches.py) and
   [receipt](common-endpoint-switch-results.txt).
+- [Checkpoint 08](checkpoint-08.md): complementary path repair
+  within Hamilton cycles, with a checked witness at order 100.
+- [Cycle-pair checker](test_cycle_pair_repair.py) and
+  [receipt](cycle-pair-results.txt).
+- [Four-center search](test_cycle_pair_anneal.py) and
+  [certificates](cycle-pair-anneal-results.txt).
