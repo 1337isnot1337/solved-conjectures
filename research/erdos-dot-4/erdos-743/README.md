@@ -68,3 +68,9 @@ orders 2 through n. No proof, disproof, or reservation.
   [receipt](fixed-root-sequences-7-results.txt).
 - [Reconfiguration quotient checker](test_reconfiguration_components.py)
   and [receipt](reconfiguration-components-results.txt).
+- [Checkpoint 13](checkpoint-13.md): some initial path packings
+  require linearly many swaps to create any common leaf.
+- [Spread checker](test_spread_common_leaf.py) and
+  [receipt](spread-common-leaf-results.txt).
+- [Bounded component sampler](sample_common_leaf_components.py)
+  and [receipt](sample-common-leaf-components-results.txt).

@@ -1,0 +1,3 @@
+7 {'success': 80} max witnessed distance 3
+8 {'success': 66, 'cap': 14} max witnessed distance 3
+9 {'cap': 47, 'success': 33} max witnessed distance 3

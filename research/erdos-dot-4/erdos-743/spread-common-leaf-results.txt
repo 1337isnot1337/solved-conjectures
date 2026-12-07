@@ -1,0 +1,2 @@
+PASS on 48 odd orders 5..99, reversal and exact initial deficiency
+First 8 initial deficiencies: [1, 2, 2, 3, 4, 5, 6, 7]
