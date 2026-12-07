@@ -27,3 +27,10 @@ orders 2 through n. No proof, disproof, or reservation.
 - [Double-star checker](test_flexible_vertex.py) and [receipt](flexible-vertex-results.txt).
 - [Mixed-shape checker](test_general_grafts.py) and [receipt](general-grafts-results.txt).
 - [Path-matching checker](test_path_component_matching.py) and [receipt](path-matching-results.txt).
+- [Checkpoint 06](checkpoint-06.md): two-pivot collision criterion and
+  an all-root obstruction to flexible cut-and-graft from a fixed packing.
+- [Two-pivot checker](test_two_pivot_paths.py) and [receipt](two-pivot-results.txt).
+- [Rooted spider checker](test_rooted_spider_grafts.py) and [receipt](rooted-spider-grafts-results.txt).
+- [Expanded mixed-shape sampling receipt](general-grafts-expanded-results.txt).
+- [Four-center obstruction checker](test_four_center_barrier.py)
+  and [receipt](four-center-barrier-results.txt).
