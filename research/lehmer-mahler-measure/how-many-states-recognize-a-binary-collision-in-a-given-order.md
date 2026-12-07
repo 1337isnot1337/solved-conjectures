@@ -112,3 +112,50 @@ If $`E+n\lambda_g<n\ln2`$, there is a time $`2\le T\le n`$ with
 Choose a most likely ordered schedule from (5), of cost $`R\le E+n\lambda_g`$. It has $`S`$ singleton excursions and $`J\ge1`$ longer ones, since all singletons would cost $`n\ln2`$. Every part costs at least $`\ln2`$: a longer excursion must have a nonzero first digit. Remove the $`S`$ singletons and apply (7) to all the remaining lengths. The resulting length is $`T=n-S-J+1`$, and $`f_T\ge4^{J-1}2^S e^{-R}`$. Since $`(S+J)\ln2\le R`$, this gives the length bound and the lower probability in (8). For the upper bound, a strict excursion at the start followed by $`n-T`$ pairs of equal digits is an event inside the ordinary time-$`n`$ bridge and has exactly the indicated probability.
 
 Thus at every slow high-order mark of (6), one fixed schedule consisting of one strict excursion and a prescribed equal-digit suffix retains conditional mass at least $`\exp[-o(E)]`$ at the original width. The suffix has length at most $`(1+o(1))E/\ln2=o(n)`$. In particular the unconditional first-meeting cost at this same multiplier satisfies $`-\ln f_T/T\le(1+o(1))h`$.
+
+## The exact first-meeting rate at one fixed algebraic source
+
+Let $`\alpha`$ be any fixed nontorsion algebraic unit with $`H=\ln M(\alpha)<(\ln2)/2`$. Use the same two walks with values in $`\mathbb Q(\alpha)`$. Put $`h=\lim_{n\to\infty}-n^{-1}\ln u_n`$ and let $`g`$ denote the first nontrivial excursion length. Bridges concatenate, so subadditivity gives the limit. Counting binary sums in the conjugate box gives at most $`O_\alpha((1+n)^d e^{nH})`$ endpoints, with $`d=\deg\alpha`$. Cauchy–Schwarz thus gives $`h\le H`$. At this fixed source all sufficiently large lengths have $`f_n>0`$ and
+```math
+ \begin{aligned}
+ h_F&=\lim_{n\to\infty}\frac{-\ln f_n}{n}
+     =\inf_{\substack{t\ge2\\f_t>0}}
+             \frac{-\ln(4f_t)}{t-1},
+\\ h&\le h_F\le h+\lambda_g .
+ \end{aligned}                                                         \tag{9}
+```
+
+To produce the two lengths needed here, observe that $`M(\alpha^2)\le M(\alpha)^2<2`$. The binary endpoint count at $`\alpha^2`$ gives a nonzero signed return. Trim it and take one of least length $`\ell`$, so the excursion is strict. Interleave zero digits between its successive digits in the walk at $`\alpha`$. The resulting excursion $`F`$ has length $`a=2\ell-1`$: at every other site its state is the original state, and each intervening zero multiplies it by $`\alpha`$. Its first two digits are $`(e,0)`$ and its last two $`(0,b)`$, with $`e,b\in\{\pm1\}`$. Two copies give strict lengths $`2a-1`$ by (7) and $`2a-2`$ by overlapping two sites. At the latter overlap the two digit pairs sum to $`(e,b)`$. The new states there are $`e-b/\alpha`$ and $`\alpha e`$, both nonzero since $`\alpha\ne\pm1`$. The remainder of the second excursion follows its original states. The one-site joining proof holds over this number field as well.
+
+The set of attainable lengths minus one is closed under addition and contains the consecutive integers $`2a-2,2a-3`$. It therefore contains every sufficiently large integer. The sequence $`4 f_{j+1}`$ is supermultiplicative for $`j\ge1`$. For any supported $`j`$, write a large integer as a multiple of $`j`$ plus a remainder from a fixed interval of $`j`$ supported lengths minus one. This proves the limit and infimum in (9). Also $`f_n\le u_n`$, giving $`h_F\ge h`$.
+
+If $`\Delta=h_F-h>0`$, then $`\sum_t e^{ht}f_t\ge1`$. Otherwise the sum stays below one at some $`h+\epsilon<h_F`$ by convergence of the exponentially tilted series. Induction in the first-return renewal recurrence then gives $`u_n\le e^{-(h+\epsilon)n}`$, contradicting the definition of $`h`$. By the infimum formula in (9), $`f_t\le e^{-(t-1)h_F}/4`$ for $`t\ge g`$. Summing the geometric tail and including $`f_1=1/2`$ gives
+```math
+ (4e^{-h}-2)(1-e^{-\Delta})\le e^{-(g-1)\Delta}.
+```
+At $`\Delta=\lambda_g`$ the right side divided by $`1-e^{-\Delta}`$ is $`e^{\lambda_g}-1`$, and this quotient decreases with $`\Delta`$. Since $`\alpha\ne\pm1`$ we have $`g\ge3`$, so $`e^{\lambda_g}-1\le e^{\lambda_3}-1<4/5`$, by substituting $`5/9`$ in $`(1-z)^2=z^3`$. On the other hand $`4e^{-h}-2\ge2\sqrt2-2>4/5`$. This proves (9). As $`H\downarrow0`$ along units, $`g>d`$ and Dobrowolski's bound gives $`\lambda_g=o(H^A)`$ for every fixed $`A>0`$.
+
+For every sufficiently large prime and every reduction $`\alpha\mapsto x\in\mathbb F_p`$, the *exact* time-$`n`$ probability at $`n=\lceil\log_2p\rceil`$ equals its native value. A nonzero signed word value in that window has nonzero integral norm of absolute value at most $`n^d e^{(n-1)H}<p`$. This tests each preterminal partial sum and the endpoint simultaneously. A positive proportion of primes in every sufficiently large dyadic interval admit such a reduction of order above $`\sqrt p`$. Consequently, if Lehmer fails, the same fixed sources with arbitrarily small $`H`$ yield arbitrarily small exponents for $`f_{\lceil\log_2p\rceil}(x)`$ on positive proportions of primes. Under Lehmer the ordinary all-prime collision bound gives the opposite implication since $`f_n\le u_n`$. The exact-time equivalence, also with a density-zero set of exceptional primes, was previously obtained using large-degree radicals. Here the rate comparison (9) applies to each original source itself. [Earlier exact-time equivalence](when-two-binary-affine-walks-first-meet-again.md#forcing-the-first-meeting-at-the-prescribed-final-step) · [High-order reductions](when-small-strongly-connected-affine-graphs-lift-to-characteristic-zero.md#the-exact-limit-at-fixed-reductions-and-over-high-order-marks)
+
+For the corresponding finite graph delete zero from $`\mathbb F_p`$ and let $`K_x`$ keep the transitions $`z\mapsto xz,xz+1,xz-1`$ with weights $`1/2,1/4,1/4`$, dropping transitions to zero. For $`n\ge2`$ the exact test is
+```math
+ f_n(x)=\frac1{16}\sum_{\epsilon,\eta\in\{\pm1\}}
+                       K_x^{n-2}(\epsilon,\eta x^{-1}).
+```
+Each of the two first nonzero states and each of the two final jumps back to zero contributes a factor $`1/4`$. [The punctured transition matrix](when-two-binary-affine-walks-first-meet-again.md#the-entries-of-the-punctured-transition-matrix)
+
+## The exact length at every slow moving mark
+
+Fix $`C,\kappa>0`$, let $`n=\lceil C\ln p\rceil`$, and take *any* sequence of marks of order at least $`\kappa n`$ with $`E=-\ln u_n=o(n)`$. At the same marks and the exact original width,
+```math
+                     E\le-\ln f_n(x)\le(26+o(1))E .                     \tag{10}
+```
+In particular a vanishing ordinary collision exponent and a vanishing first-meeting exponent are equivalent on each such sequence. The constant in (10) comes from the following filling argument.
+
+Let $`\ell`$ be the least length of a nonzero signed return at $`y=x^2`$. Then $`\ell\le\lfloor E/\ln2\rfloor+1`$ for large primes: that many even-index bits fit in the window, and if they were injective their collision probability would be strictly less than $`u_n`$. Adding independent digits cannot increase collision probability. Choose a shortest strict excursion at $`y`$, and let $`A_1,\ldots,A_s`$ be its nonzero interior states, with $`s=\ell-1`$. Their classes modulo sign are distinct. If $`A_i=\pm A_j`$ for $`i<j`$, follow the prefix through $`i`$ and the suffix after $`j`$, negating the suffix digits when needed. This gives a shorter strict excursion whose first and last digits are still nonzero. The order of multiplication by $`x`$ on $`\mathbb F_p^\times/\{\pm1\}`$ is at least $`\mathop{\mathrm{ord}}_p(x)/2>s`$ eventually. On the $`s`$ chosen classes the directed edges $`[A_i]\mapsto[xA_i]`$ staying within this set form a disjoint union of paths, with at most $`s-1`$ edges.
+
+Interleave the chosen square-stride word with zeros to obtain a strict length-$`2s+1`$ excursion at $`x`$. Its state at odd time $`2i-1`$ is $`A_i`$ and at the following even time is $`xA_i`$, for $`1\le i\le s`$. Overlay a second copy delayed by $`2k+1`$, optionally negating all its digits, for $`0\le k<s`$. The copies have disjoint occupied sites, and at every proper positive time at least one is strictly inside its excursion. At odd time $`2i-1`$ cancellation between their two nonzero states requires the edge $`[A_j]\mapsto[A_i]`$ with $`j=i-k-1`$. At even time $`2i`$ it requires $`[A_i]\mapsto[A_j]`$ with $`j=i-k`$. In the first case the destination has larger index, in the second it has smaller index since loops are excluded. Each directed edge thus determines at most one delay and one choice of sign: the two states are nonzero and the prime is odd. At most $`\lfloor(s-1)/2\rfloor`$ delays fail for both signs. A strict majority of the $`s`$ odd delays permit a strict overlaid excursion.
+
+Put $`b=2s`$. Among the attainable lengths minus one are $`b`$ and $`b+t`$ for a set of odd delays $`1\le t<b`$ occupying more than half the odd residues modulo $`b`$. Two members of this majority sum to any given even residue: each of two subsets of size greater than $`s/2`$ in the same coset must intersect. Three members sum to any odd residue. The corresponding adjusted lengths are each at most $`2b-1`$, so every residue has a nonnegative representative at most $`6b`$ built from them. Adding copies of $`b`$ represents every integer $`D\ge6b`$. Each building block of adjusted length $`j`$ has $`4f_{j+1}\ge4^{-j}`$ by the probability of one realizing digit word. Repeated splicing by (7) can therefore increase any strict excursion length by $`D`$, multiplying its probability by at least $`4^{-D}`$.
+
+Take $`B=6b\le12E/\ln2`$ and $`m=n-B`$. Then $`m/n\to1`$ and $`E_m\le E=o(n)`$. Some nontrivial excursion occurs through $`m`$, as otherwise $`E_m=m\ln2`$. Its first possible length is still the original $`g`$. By (6), $`n\lambda_g=o(E)`$. Applying (8) at $`m`$ gives $`T\le m`$ with $`(m-T)\ln2\le E_m+m\lambda_g`$ and $`f_T\ge 2^{m-T}e^{-E_m-m\lambda_g}`$. Fill the difference $`D=n-T\ge B`$. Taking negative logs yields $`-\ln f_n\le 2(E_m+m\lambda_g)+B\ln4\le(26+o(1))E`$. The lower bound in (10) is $`f_n\le u_n`$.

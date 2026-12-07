@@ -49,3 +49,29 @@ For small $`H`$ choose $`r`$ nearest to $`1/(2H)`$. Poisson summation gives $`D_
 ```
 
 Indeed $`rH=1/2+O(H)`$ and $`rH e^{-2rH}=1/(2\mathrm e)+O(H^2)`$ by stationarity at its maximum. Also $`\ln D_{\sigma e^{-rH}}\ge\tfrac12\ln(c/H)`$ with absolute $`c>0`$. For the full word $`R/n=\min(d/n,1/r)\ge\min(d/n,H)`$ for small $`H`$. These estimates and the two projection errors give (2) and its peak analogue. To invert the collision inequality first use $`H=O(v)`$ and $`u\le v`$ to get $`H\le v+O(e^{-c'/v})`$ with some $`c'>0`$. If $`H>v`$ this implies $`1/H=1/v+o(1)`$, which retains the displayed exponent in (1) on substituting again. For the peak the projection error is $`O_C(e^{-c_C/u})`$. The argument leaves open whether a nontorsion unit in (1) can have arbitrarily small positive $`H`$.
+
+## First returns at the same algebraic unit
+
+For a fixed nontorsion unit $`\alpha`$ let $`u_j`$ be the probability that two independent binary walks from zero meet at time $`j`$, and let $`f_j`$ be the probability that this is their first positive meeting. Write $`h=\lim_j-j^{-1}\ln u_j`$ and $`h_F=\lim_j-j^{-1}\ln f_j`$. For all sufficiently small positive $`H`$, put $`A=H\exp[-\pi^2/(2\mathrm e H)]`$. With absolute constants we have
+
+```math
+ 0\le h_F-h\ll A\,\frac{\ln(2d)+1/H}{d\ln(1/H)}=o(A)
+                       \qquad(H\to0).                                   \tag{4}
+```
+
+In particular $`h_F\le H+o(A)`$ at the original unit. The upper bound $`h\le H`$ follows by Cauchy–Schwarz from the count $`O_\alpha((1+j)^d e^{jH})`$ of possible endpoints in the archimedean conjugate box.
+
+We recall the renewal input. A signed return at $`\alpha^2`$ exists when $`2H<\ln2`$, by the same endpoint count there. Interleaving a strict return with zeros and joining two copies with one or two overlapping digits gives consecutive attainable lengths. The one-site splice $`f_{a+b-1}\ge4f_af_b`$ for $`a,b\ge2`$ then gives existence of $`h_F`$ by supermultiplicativity on a cofinite set of adjusted lengths, and $`4f_j\le e^{-(j-1)h_F}`$ for $`j\ge2`$. Since $`f_j\le u_j`$, we have $`\Delta=h_F-h\ge0`$. If $`\Delta>0`$, the first-return generating series converges beyond $`e^h`$ and satisfies $`\sum_{j\ge1}f_j e^{hj}=1`$. Indeed renewal gives a sum less than one below $`e^h`$, and a sum strictly less than one there would allow the ordinary return series to converge beyond its radius $`e^h`$. [First-return splices and renewal](how-many-states-recognize-a-binary-collision-in-a-given-order.md)
+
+Apply the native collision bound (3) at each length $`j`$ with $`r`$ nearest to $`1/(2H)`$. The same theta estimate as in (2), now without the prime projection error, yields for absolute $`c,C>0`$
+
+```math
+ f_j e^{hj}\le u_j e^{hj}
+       \le \exp\!\left[CjA-c\min(d,jH)\ln(1/H)\right].                  \tag{5}
+```
+
+Set $`B=d\ln(1/H)`$ and $`\theta=(\ln2)/2`$. A nonsingleton first return uses a nonzero signed polynomial, so its length exceeds $`d`$. For $`j\ge d`$ the first $`d`$ bits are independent as power-basis coordinates. Independent convolution therefore bounds the largest endpoint probability, and hence $`u_j`$, by $`2^{-d}`$. The normalized mass of nonsingleton first returns with $`j<\theta d/H`$ is at most $`O((d/H)e^{-d(\ln2)/2})`$.
+
+Let $`T=\lfloor c_1 B/A\rfloor`$ for a sufficiently small absolute $`c_1>0`$. Throughout $`\theta d/H\le j\le T`$, (5) bounds the total normalized mass by $`T e^{-c_2 B}`$ with $`c_2>0`$ absolute. Both mass bounds tend to zero: Dobrowolski's inequality implies $`dH^2\to\infty`$ as $`H\to0`$, and $`\ln(2T)\ll\ln(2d)+1/H=o(B)`$. [Dobrowolski's degree and measure bound](https://doi.org/10.4064/aa-34-4-391-401)
+
+For $`\Delta>0`$ the singleton contributes $`e^h/2=1/2+o(1)`$, so a fixed positive normalized mass lies beyond $`T`$. Summing the splice bound there gives $`1\ll e^h e^{-\Delta T}/(1-e^{-\Delta})`$. This forces $`\Delta\ll\ln(2T)/T`$: for $`\Delta\ge 2\ln(2T)/T`$ the right side tends to zero. Substitution of $`T`$ proves (4), with the case $`\Delta=0`$ immediate.
