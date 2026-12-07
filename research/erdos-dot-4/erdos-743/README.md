@@ -84,3 +84,7 @@ orders 2 through n. No proof, disproof, or reservation.
   [receipt](disjoint-small-paths-results.txt).
 - [Mixed-move checker](test_mixed_reconfiguration.py) and
   [receipt](mixed-reconfiguration-results.txt).
+- [Checkpoint 16](checkpoint-16.md): balanced labeled degree assignments
+  can pass every vertex cut and every pairwise test but still fail.
+- [Degree-profile checker](test_degree_profile_packing.py) and
+  [receipt](degree-profile-packing-results.txt).
