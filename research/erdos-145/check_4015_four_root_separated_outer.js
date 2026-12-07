@@ -1,6 +1,6 @@
 // Erdős dot 2, #145. Exact continuous sector certificate for comparison 4.015.
-// Degree-six constant-D component, four nearby roots, slowest exponent at most
-// .090, separation w-a at least .0001, and w at least .04. Cases w<=.04
+// Degree-six constant-D component, four nearby roots, separation w-a at
+// least .0001, and w at least .04. The proved seventh-jet cap forces a<.13. Cases w<=.04
 // use check_4015_four_root_two_slow.js independently.
 // The seventh jet removes a from the root-sum cap; flags may retain three poles.
 // Floating methods propose orders. Every accepted box tests 64 exact vertices.
@@ -173,7 +173,8 @@ function exact(t,mode,L,order){
 }
 function recurse(){
  let leaves=0,dead=0,visits=0,depth=0;
- const stats={},stack=[[[1932120,1932060,0,0,480000,0],[1950960,2130000,2130000,2130000,2130000,900000],0],[[1932120,1932060,0,0,480000,900000],[1950960,2130000,2130000,2130000,2130000,960000],0],[[1932120,1932060,0,0,480000,960000],[1950960,2130000,2130000,2130000,2130000,1080000],0]];
+ const stats={},cut=[0,900000,960000,1080000,1200000,1320000,1500000,1560000];
+ const stack=cut.slice(1).map((a,i)=>[[1932120,1932060,0,0,480000,cut[i]],[1950960,2130000,2130000,2130000,2130000,a],0]);
  while(stack.length){
   const [lo,hi,d]=stack.pop();depth=max(d,depth);
   if(++visits>100000)throw Error("visit limit "+JSON.stringify({dead,leaves,visits,depth}));
@@ -200,13 +201,16 @@ function recurse(){
 console.log(recurse());
 
 ;(()=>{
- const S=244800n,Q=576000000n*S,mu=2880n*S,slow=S*51840000n;
+ const S=244800n,Q=576000000n*S,mu=2880n*S;
  let total=0;
  for(const h of [92741760n*S,93646080n*S]){
   const v=Q-h,p=403n*h/300n+576n*S,Z=(4n*Q+6n*p+4n*h)/34n+mu;
   if(!(4n*Z<v&&v<5n*Z))throw Error("12-column terminal ordering");
   for(const z of [h-mu,Z]){
-   const T=2n*z-p-57600n*S,E=3n*T+slow;
+   const T=2n*z-p-57600n*S,I=7n*(z+mu)-v;
+   if(!(100n*I<39n*Q&&8n*(z+mu)-v<4n*z))throw Error('outer exponent cap');
+   if((4n*I)%3n)throw Error('scale');
+   const E=4n*I/3n;
    if(T<=0n||z<=T||8n*T<=2n*E+7n*mu||v-E<=7n*(z-T)+7n*mu)throw Error("zero-free");
    total++;
   }
