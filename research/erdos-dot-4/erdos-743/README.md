@@ -60,3 +60,11 @@ orders 2 through n. No proof, disproof, or reservation.
   [receipt](common-leaf-packing-results.txt).
 - [Prescribed-root checker](test_distinct_roots.py) and
   [receipt](distinct-roots-results.txt).
+- [Checkpoint 12](checkpoint-12.md): infinite strict-descent traps
+  for common-leaf reconfiguration and exact small-order checks.
+- [Swap and plateau checker](test_common_leaf_exchange.py) and
+  [receipt](common-leaf-exchange-results.txt).
+- [Fixed-root checker](test_fixed_root_sequences.py) and
+  [receipt](fixed-root-sequences-7-results.txt).
+- [Reconfiguration quotient checker](test_reconfiguration_components.py)
+  and [receipt](reconfiguration-components-results.txt).
