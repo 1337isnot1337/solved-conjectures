@@ -13,3 +13,7 @@ orders 2 through n. No proof, disproof, or reservation.
 - [Checkpoint 02](checkpoint-02.md): scope of recent claims, a path
   criterion for spoke-only transfers, and a fixed-packing spider extension.
 - [Exact spoke-path construction check](test_spoke_paths.py)
+- [Checkpoint 03](checkpoint-03.md): whole-donor-star swaps and an
+  all-odd-order fixed-packing obstruction for adding a spanning path.
+- [Donor-star checks](test_full_donor_stars.py) and
+  [experiment receipt](donor-star-check-results.txt).
