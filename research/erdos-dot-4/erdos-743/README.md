@@ -34,3 +34,7 @@ orders 2 through n. No proof, disproof, or reservation.
 - [Expanded mixed-shape sampling receipt](general-grafts-expanded-results.txt).
 - [Four-center obstruction checker](test_four_center_barrier.py)
   and [receipt](four-center-barrier-results.txt).
+- [Checkpoint 07](checkpoint-07.md): a linear recourse lower bound,
+  failed equal-distance swaps, and a valid endpoint-spreading resplit.
+- [Path trades checker](test_common_endpoint_switches.py) and
+  [receipt](common-endpoint-switch-results.txt).
