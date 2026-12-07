@@ -10,6 +10,15 @@ The distance is to the nearest integer. The following single-word assertion is e
 
 There are two direct ways to compute the statistic. If the times outside the central half have successive cyclic gaps $`g`$, then $`qR_p(x)=\sum_g(g-n)_+`$ whenever there is at least one such time. Each gap contains $`g-1`$ consecutive central entries. Equivalently, the half-circle words at the two seeds $`h=x^j`$ and $`2h`$ agree at every one of the $`n`$ sites exactly at the counted starts. This follows from $`\sin(4\pi t)=2\sin(2\pi t)\cos(2\pi t)`$ since no orbit entry for an odd prime is at a boundary. For $`x=2`$ a central run would double the least absolute residue as an ordinary integer on every transition. Its initial magnitude would then be at most $`p/2^{n+1}<1`$, so $`R_p(2)=0`$.
 
+There is also a self-adjoint graph test on this same cycle. Put Dirichlet boundary conditions at every index outside the central half. On the remaining indices use $`Lf(j)=f(j)-(f(j-1)+f(j+1))/2`$ with zero boundary values. Let $`N_p(x)`$ be the number of its eigenvalues at most $`1-\cos(\pi/(n+1))`$, counted with multiplicities and divided by the original cycle length $`q`$. A gap $`g`$ gives a path with $`g-1`$ interior vertices. Its sine modes have eigenvalues $`1-\cos(k\pi/g)`$, $`1\le k\lt g`$. Consequently
+
+```math
+ qN_p(x)=\sum_g\left\lfloor\frac{g}{n+1}\right\rfloor,
+ \qquad N_p(x)\le R_p(x)\le(n+1)N_p(x).                               \tag{*}
+```
+
+The inequalities follow by dividing each $`g`$ by $`n+1`$ with remainder. For the orders $`q\ge p^\gamma`$ there are boundary indices at every sufficiently large prime, by the interval discrepancy estimate below. Since $`n+1=p^{o(1)}`$, one can replace $`R_p(x)`$ by $`N_p(x)`$ in the conjecturally equivalent assertion, adjusting the positive exponent. Thus it suffices to control the proportion of low Dirichlet eigenvalues at this one explicit threshold.
+
 ## A finite comparison in the additive group
 
 For any list of nonzero jumps $`a_1,\ldots,a_n`$ in $`\mathbb F_p`$, let $`Y_Q`$ count the sums with digits from zero through $`Q-1`$, write $`Y=Y_2`$, and let $`b`$ be the largest number of sites on which all binary sums are distinct. For a uniform $`U\in\mathbb F_p`$ put $`Z_i=\mathbf1_{[0,1/2)}(Ua_i/p\bmod 1)`$, and let $`H=H(Z_1,\ldots,Z_n)`$ be Shannon entropy in nats. Let $`\mu`$ be any seed law and $`\beta=\max_{k\ne0}|\mathbb E_\mu e^{2\pi i k U/p}|`$. The central-run probability $`R_\mu=\Pr_\mu(\max_i\|Ua_i/p\|\le1/4)`$ satisfies, for every integer $`1\le r\le b`$,
