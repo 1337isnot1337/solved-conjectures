@@ -54,3 +54,9 @@ orders 2 through n. No proof, disproof, or reservation.
   cycle via two matchings, a generalization barrier, and source audit.
 - [Four-cut checker](test_cycle_pair_highcut.py) and
   [receipt](cycle-pair-highcut-results.txt).
+- [Checkpoint 11](checkpoint-11.md): arbitrary family reformulation
+  via a common leaf and distinct marked roots, with an induction trap.
+- [Common-leaf checker](test_common_leaf_packing.py) and
+  [receipt](common-leaf-packing-results.txt).
+- [Prescribed-root checker](test_distinct_roots.py) and
+  [receipt](distinct-roots-results.txt).
