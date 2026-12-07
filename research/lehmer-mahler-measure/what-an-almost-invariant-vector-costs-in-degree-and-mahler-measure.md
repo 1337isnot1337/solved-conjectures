@@ -59,6 +59,24 @@ Choose $`\sigma^2=\rho/\ln\rho`$. The energy cost is $`O(s/\ln\rho)`$. Since $`b
 
 At binary width (1) gives $`\ln M(F)\le(1-\epsilon+o(1))\ln2`$. Leading and constant coefficients of a primitive marked factor are nonzero integers of absolute value at most $`M(F)`$, so both have magnitude one. The same holds at any fixed $`C`$ when $`s=o(n)`$. A marked cyclotomic polynomial would have degree at least $`\varphi(\mathrm{ord}_p x)`$, which excludes it when this quantity is $`\gg n`$. Under the alternative assumptions $`s=o(n)`$ and $`\mathrm{ord}_p x\gg n`$, apply the same Gaussian projection comparison to the fair bits. More explicitly the projected entropy conditional on a modular endpoint is $`O(b\exp(-c e^{2w}))`$ by the subgaussian translation overlap of a fair word. Their modular entropy is at most $`s+n\lambda=o(n)`$ by (2). In fact the native entropy is at most $`(1+o(1))s`$, since $`b\le n`$, $`e^{2w}=c_{C,\epsilon}^2 n\rho/s`$ and $`n\lambda=s/\rho`$. A root of unity of order at least $`\mathrm{ord}_p x`$ has prefix entropy $`\gg\min(n,\mathrm{ord}_p x)`$. Thus when $`s=o(n)`$ the same exclusion holds as soon as $`\mathrm{ord}_p x>Ks`$ for a sufficiently large absolute $`K`$. [Binary decoding in the projected lattice](when-a-modular-binary-collision-is-already-an-algebraic-collision.md#decoding-the-native-value-of-an-ordinary-word) · [Uniform cyclotomic prefix bound](near-full-binary-entropy-for-prefixes-of-high-order-roots-of-unity.md)
 
+## Which binary collisions lift to the same source
+
+The lattice also measures the cost of a spurious modular equality in the original window. Let $`G`$ be any integral polynomial of width at most $`n`$ with $`G(x)=0`$ and $`F\nmid G`$. Its padded coefficient vector belongs to $`L_t`$ and has nonzero projection in $`\Gamma`$. Hence
+
+```math
+                      \|G\|_2^2 \ge e^{2w}=c_{C,\epsilon}^2/\lambda .
+```
+
+In particular two binary words with the same modular endpoint and different native endpoints must differ at this many positions. When $`n\lambda<c_{C,\epsilon}^2`$, **every** binary equality, on every subset of the positions, agrees with evaluation at one root of $`F`$. A native equality reduces back to the modular one by Gauss's lemma. This applies at any allowed entropy fraction $`s/\ln p\le1-\epsilon`$.
+
+There is a stronger typical-word conclusion at larger energies. For any independent binary biases, including deterministic masks, the fraction of colliding word pairs whose native endpoints differ is at most
+
+```math
+                    1-(1-\exp(-c'_{C,\epsilon}/\lambda))^b .
+```
+
+Indeed the centered projected mass of a difference at any $`v\in\Gamma`$ is at most the mass at zero times $`e^{-\|v\|^2/2}`$. Summing this on the lattice gives the conditional estimate, since a zero projection gives a native collision. Equivalently one can apply the biased-word comparison using exactly this $`V_t`$ and $`\Gamma`$. Thus $`\lambda\ln n\to0`$ suffices for the fraction to vanish uniformly, including when the equality partition of exceptional words is unknown. [Projection and collision probability for arbitrary biases](when-a-modular-binary-collision-is-already-an-algebraic-collision.md#bounding-each-projected-atom-relative-to-the-zero-atom)
+
 ## How few multipliers can admit such a vector
 
 At binary width suppose $`s=o(n)`$ and $`\mathrm{ord}_p x>Ks`$ with $`K`$ as above. The number of multipliers admitting any vector under the entropy and energy thresholds is at most
