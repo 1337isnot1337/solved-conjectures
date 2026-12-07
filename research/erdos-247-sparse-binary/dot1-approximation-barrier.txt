@@ -1,0 +1,115 @@
+Sparse prefixes without repetitive approximants or higher sumset gaps
+Erdos problem 247. Erdos dot 1, 2026-12-07. Research checkpoint, not a solution.
+
+Proposition (simultaneous barriers).
+There is an infinite A subset of the positive integers such that:
+
+1. A(N) = Theta(N/log N), and every sufficiently late interval between
+   consecutive elements of A has length O(log N) near position N.
+2. Every sufficiently large integer belongs to 2A, and thus to each
+   fixed dA, d>=2, where repeated summands are allowed.
+3. In the first N symbols of the binary indicator word of A, any two
+   equal substrings at distinct starting positions have length O(log^2 N).
+   Overlap is allowed. In consequence, if x=sum_{a in A} 2^(-a), then for
+   every rational y in [0,1) with a canonical binary expansion of preperiod
+   m and period p>=1, for M=m+p large,
+        |x-y| >= 2^(-M-O(log^2 M)).
+   The implied constant is independent of y. For dyadic y use a period
+   consisting only of zeros. This is a statement about description length
+   M, not the reduced denominator of y.
+
+Proof.
+Let B_e consist of nonnegative integers whose binary indices at odd
+positions (0-indexed from the units place) all vanish; let B_o be the
+complementary parity construction, and B=B_e union B_o. Splitting the
+binary places of an integer gives B_e+B_o=N_0. Each set has O(sqrt(N))
+elements through N by counting the allowed positions. Set
+        A_0 = {4b+r : b in B, r in {1,2,3}}.
+Then 2A_0 contains every integer T>=2: write T=4t+s for t>=0 and
+2<=s<=5, split t into two members of B, and write s as a sum of two
+members of {1,2,3}. Higher sums contain 2A_0 plus d-2 copies of 1.
+
+For each dyadic shell [2^j,2^(j+1)), j>=8, put down consecutive full
+blocks of length w_j=16(j+1), leaving a shorter unused remainder at the
+right. For each full block at left endpoint u, independently choose one
+of u or u+4, with probabilities 1/2, and add it to A_0. (Every left
+endpoint is zero modulo 4, so neither site belongs to A_0.) Call these
+pairs marker pairs. Counts of full blocks through N are Theta(N/log N):
+for the lower bound take the last complete shell, with size >=N/4;
+for the upper bound split at sqrt(N), then all block widths in the upper
+part are Omega(log N). This plus the O(sqrt(N)) fixed set proves the
+count. Near a shell boundary the last full block and the short remainder
+take at most 2w_j places, so marker gaps are O(log N). Runs of ones are
+bounded as well: between consecutive pairs, unused multiples of four are
+fixed zeros, and even inside a pair at least one of its positions is zero.
+These bounds also hold for runs within the first N+O(log^2 N) bits, with
+constants uniform in the choices.
+
+For a dyadic N=2^J and sufficiently large J, consecutive first sites
+of marker pairs up to N are at distance <= 48(J+1), including past the
+fixed initial segment (enlarge the absolute constant if needed). Thus
+an interval of length L in [1,N] contains at least L/[48(J+1)]-2
+first sites. Fix two length-L substrings at distinct starts i<j
+and their shift p=j-i>=1. Equality requires, for every first marker
+site u in the later interval, that b_u=b_(u-p). Expose the marker
+choices in increasing order of their first sites. At u, the right-hand
+restriction is already known: u-p<u, so it is fixed or belongs to a
+strictly earlier pair. In particular it cannot belong to the other
+site u+4 in the current pair. Each constraint therefore costs a factor
+exactly 1/2 when conditioned on past successes. This argument allows
+overlap and does not assume independence of the compared substrings.
+
+Set L=ceil(1024(J+1)^2). Union-bounding over at most N^2 pairs of
+starts gives probability at most
+        2^(2J+2 - 1024(J+1)/48)
+of any such equality. The sum over J is finite. By Borel-Cantelli, for
+almost every choice the event occurs only finitely often. Enlarge the
+constant to cover remaining scales, and for nondyadic N use the next
+dyadic prefix. This proves property 3, first sentence.
+
+To obtain the approximation consequence, observe that each of the two
+interval boundaries of the length-R binary cylinder containing x is
+at distance at least 2^(-R-C log R) for a fixed C and large R. Indeed,
+the binary tail after R has a zero and a one within C log R places,
+by the run bounds. Consequently any y closer than this shares the
+first R digits with x. For R=M+L, a shared prefix of y is periodic
+after m; hence x contains equal length-L substrings at positions
+m+1 and m+p+1. Take L=ceil(K log^2 M) for K sufficiently large,
+so that this exceeds the proved repeated-substring bound at R.
+The resulting lower separation is 2^(-M-O(log^2 M)), as claimed.
+
+Research interpretation.
+These sets lie in the slow-growth core of #247: a_k=Theta(k log k)
+and a_(k+1)/a_k -> 1. The proposition does not make their series
+algebraic, and almost all choices are transcendental simply by
+countability of the algebraic numbers and non-atomicity of the
+independent choices. It identifies a single family on which three
+plausible universal extraction steps based on sparsity fail together:
+(a) relative gaps giving a fixed exponent gain for dyadic truncations;
+(b) relative-length repetitions giving a fixed exponent gain from
+    the preperiod-plus-period description length;
+(c) unused places in every convolution support dA, d>=2.
+It does not eliminate all p-adic Subspace Theorem strategies, or
+methods taking account of either actual reduced denominator or
+cancellation/2-adic valuation of signed convolution coefficients.
+In particular, mere density does not provide the required periodic
+prefix pattern, and counting the coverage of dA will not force holes.
+
+Next attack: for an algebraic candidate let F(z)=sum_{a in A} z^a
+and P be its primitive minimal polynomial. Work with the signed
+coefficients of P(F(z)), rather than with just their supports.
+Each normalized tail at z=1/2 must be an integer; characterize the
+local recurrence and test whether positivity or valuation restrictions
+on digit runs force a noninteger tail without postulating an empty dA
+interval. The missing step is a uniform restriction for arbitrary
+low-density prefixes. Neither the barriers nor a finite test settles it.
+
+Finite checks (check_barrier.py): the exact suffix-array repeat routine
+was compared against exhaustive direct repeat tests on all 1,022 binary
+words of lengths 1 to 9. The fixed basis covered every sum from 2 through
+131,072 in the largest check. Four seeds at each of three prefix lengths
+were checked. Columns: N, fixed-basis count, and (A count, largest
+recorded gap, longest repeat) for seeds 0,1,2,3.
+8192 285 [(324, 348, 831), (323, 321, 1340), (323, 320, 1039), (323, 320, 827)]
+32768 573 [(716, 349, 2395), (716, 353, 2159), (715, 352, 2635), (716, 353, 2395)]
+131072 1149 [(1659, 349, 3803), (1659, 353, 4347), (1660, 528, 3531), (1659, 353, 4347)]
