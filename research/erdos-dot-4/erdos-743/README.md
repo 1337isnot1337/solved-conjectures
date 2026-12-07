@@ -44,3 +44,9 @@ orders 2 through n. No proof, disproof, or reservation.
   [receipt](cycle-pair-results.txt).
 - [Four-center search](test_cycle_pair_anneal.py) and
   [certificates](cycle-pair-anneal-results.txt).
+- [Checkpoint 09](checkpoint-09.md): exact matching and graph
+  criteria for flexible spoke placement inside cycle pairs.
+- [Flexible assignment checker](test_cycle_pair_flexible.py) and
+  [receipt](cycle-pair-flexible-results.txt).
+- [Direct replay of saved certificates](replay_cycle_pair_receipt.py)
+  and [receipt](cycle-pair-replay-results.txt).
