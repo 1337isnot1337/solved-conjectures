@@ -10,3 +10,6 @@ orders 2 through n. No proof, disproof, or reservation.
 - [Exact interpolation check](test_projection_symmetry.py)
 - [Initial audit script](initial-audit.py) and
   [search receipt](initial-audit-results.json)
+- [Checkpoint 02](checkpoint-02.md): scope of recent claims, a path
+  criterion for spoke-only transfers, and a fixed-packing spider extension.
+- [Exact spoke-path construction check](test_spoke_paths.py)
