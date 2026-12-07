@@ -50,3 +50,7 @@ orders 2 through n. No proof, disproof, or reservation.
   [receipt](cycle-pair-flexible-results.txt).
 - [Direct replay of saved certificates](replay_cycle_pair_receipt.py)
   and [receipt](cycle-pair-replay-results.txt).
+- [Checkpoint 10](checkpoint-10.md): up to four separated cuts per
+  cycle via two matchings, a generalization barrier, and source audit.
+- [Four-cut checker](test_cycle_pair_highcut.py) and
+  [receipt](cycle-pair-highcut-results.txt).
