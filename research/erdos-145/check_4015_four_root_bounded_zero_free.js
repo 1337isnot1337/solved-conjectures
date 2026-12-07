@@ -16,3 +16,15 @@ for(const h of [92741760n*S,93646080n*S]){
   }
 }
 console.log({zeroFreeEndpoints:total,minDataMargin:Number(data)/Number(Q),minInterpolationMargin:Number(interp)/Number(Q)});
+
+// Exact exponent-space obstruction for a single zero-gain four-pole flag.
+// The witness is not an arithmetic component or an observation set.
+const obstruction=(()=>{
+ const Q=300000000n,h=48303000n,mu=1500n,z=h-mu,v=Q-h;
+ const p=403n*h/300n+300n,E=132000000n,t=33000000n;
+ const I=7n*(z+mu)-v,T=2n*z-p-30000n;
+ if(!(t>T&&E<8n*(z+mu)-v&&3n*t-I>30000n))throw Error("witness domain");
+ if(!(2n*z-p-t<0n))throw Error("witness sign");
+ return {worstFlagVertex:Number(2n*z-p-t)/Number(Q)};
+})();
+console.log(obstruction);
