@@ -94,3 +94,40 @@ Here $`\widehat B(h)=\sum_{v\in B}\exp(2\pi ihv/p)`$. For $`\eta<1/2`$ this can 
 ```
 
 Stop at the first $`j`$ such that $`|U_j|\ge M`$. Its overshoot is at most $`k_0+D`$ because one seed and one path were added. Keeping the first $`M`$ vertices of a breadth-first search in $`U_j`$ therefore changes every Fourier coefficient by at most $`k_0+D`$. The earlier bounds on escape and intrinsic diameter apply to this connected prefix, and (5) survives by inclusion whenever $`\eta<1/2`$. Since $`D=k_0^{o(1)}`$ and $`Lk_0\sim M`$, the peak estimate in (6) follows. Parseval gives the centered energy bound by summing $`|\widehat B(h)|^4/p`$ over $`h\ne0`$. [McDiarmid's bounded-differences inequality](https://doi.org/10.1017/CBO9781107359949.008) · [Fourier bounds at a prescribed size](the-smallest-cuts-and-the-fourier-spectrum-at-a-prescribed-size.md)
+
+## Signed word balls and the number of small eigenvalues
+
+For any list $`a_1,\ldots,a_n`$ in an abelian group, let $`b`$ be its maximum number of dissociated sites and let $`\mathcal B_R`$ be the sums $`\sum_i m_i a_i`$ with integer coefficients and $`\sum_i|m_i|\le R`$. For every nonnegative integer $`R`$,
+
+```math
+              |\mathcal B_R|\le\sum_{j=0}^b
+                   2^j\binom nj\binom Rj.                              \qquad (7)
+```
+
+Represent each sum by nonnegative multiplicities on the $`2n`$ signed labels. Choose a representation of smallest total degree, breaking ties by lexicographic order on these multiplicity vectors. Both orders are preserved on adding the same vector. A chosen vector never uses opposite signs at one site, since cancelling them lowers its degree. The signed labels it uses must be dissociated. Indeed, if two different subsets have equal sums, cancel their common sites and replace the larger of the remaining two multiplicity vectors by the smaller one. This improves the chosen representative because it contains each multiplier being removed. Changing signs of individual labels preserves dissociation, by complementing the corresponding binary digits. Hence the unsigned support has at most $`b`$ sites. For $`j`$ occupied sites choose their locations and signs, then choose $`j`$ positive multiplicities of total at most $`R`$ in $`\binom Rj`$ ways. This proves (7), including the empty support.
+
+Let $`Q=\log p`$ and $`n\asymp Q`$. For the power graph, or any list of $`n`$ jumps in $`\mathbb F_p`$ with $`1\le b=o(n)`$, write
+
+```math
+ \lambda_\xi=1-\frac1n\sum_{i=1}^n\cos(2\pi \xi a_i/p),\qquad
+ t=\left\lfloor n\exp(2\sigma Q/b)\right\rfloor,\qquad 0<\sigma<1 .
+```
+
+Here $`\lambda_\xi`$ is the normalized Laplacian eigenvalue of the signed **nonlazy** walk. For every fixed $`\sigma`$, along every such sequence, with no exceptional primes,
+
+```math
+ \#\{\xi\ne0:\lambda_\xi\le2Q/t\}\ge p^{1-\sigma-o(1)},\qquad
+       \lambda=\min_{\xi\ne0}\lambda_\xi
+                  \le\exp\!\big(-(2-o(1))Q/b\big).                     \qquad (8)
+```
+
+To see the factor $`2\sigma`$, run the walk that holds with probability $`1/2`$ and otherwise takes a uniform signed jump. At time $`t`$ its net integer coefficients $`m_i`$ satisfy $`\sum_i\mathbb E m_i^2=t/2`$ by independence and zero mean of the increments. Thus $`\mathbb E\sum_i|m_i|\le\sqrt{nt/2}`$, and at least half of the endpoint mass lies in $`\mathcal B_R`$ for $`R=\lceil2\sqrt{nt}\rceil`$. For large $`p`$, $`b\le n/2`$ and $`R\ge n`$. The binomial factors in (7) increase up to $`b`$, giving
+
+```math
+ \log|\mathcal B_R|\le b\log(R/n)+2b\log(en/b)+b\log2+\log(b+1)
+                         =\sigma Q+o(Q).
+```
+
+In this display the rightmost equality evaluates the upper bound. Two independent endpoints at time $`t`$ therefore agree with probability at least $`1/(4|\mathcal B_R|)`$ by Cauchy–Schwarz. By symmetry this equals the return probability at time $`2t`$, which is $`p^{-1}\sum_{\xi}(1-\lambda_\xi/2)^{2t}`$. Each term with $`\lambda_\xi>2Q/t`$ is at most $`e^{-2Q}`$. The remaining frequencies consequently number at least $`p^{1-\sigma-o(1)}`$, even after deleting the principal frequency. Since $`Q/b\to\infty`$ and $`Q/n`$ stays bounded above and below, letting fixed $`\sigma`$ increase to one proves the gap bound in (8). For the lazy normalized Laplacian the thresholds and gap are divided by two.
+
+The powers of $`p`$ in (8) are attained for general lists: if all $`n`$ jumps equal $`1`$, then $`b=1`$ and $`\lambda_\xi=1-\cos(2\pi\xi/p)`$. The threshold $`2Q/t`$ selects $`\asymp p^{1-\sigma}`$ frequencies and the gap is $`\asymp p^{-2}`$. This example concerns general lists and does not meet the high-order hypothesis on the power graph.
