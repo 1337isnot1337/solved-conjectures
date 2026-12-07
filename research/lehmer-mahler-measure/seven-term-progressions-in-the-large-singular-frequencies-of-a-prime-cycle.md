@@ -9,7 +9,7 @@ There is an absolute $`c>0`$ such that at every sufficiently large prime, for ev
               \ \le\ \frac{|D_7|}{p}\ \le\ e^{-cb}.                   \tag{1}
 ```
 
-Consequently at $`t\asymp\ln p`$, exponential sparsity of these directions is equivalent to exponential cardinality of the binary sumset $`Y`$, with adjusted positive exponents. Indeed $`J\ge1/|Y|`$ gives one implication. For the other use $`|Y|\le\sum_{j\le b}\binom tj`$, the Sauer–Shelah bound for lexicographically first binary representatives. Both implications are pointwise in the mark, preserving any allowed exceptional-prime count. [Binary representatives and dissociation](which-graph-measures-growth-of-binary-sums-in-a-prime-cycle.md#one-return-probability-at-exactly-the-word-length)
+Seven is the least length giving the uniform exponential upper bound in (1). The last section constructs fully dissociated power lists for which almost every direction supports six terms. Consequently at $`t\asymp\ln p`$, exponential sparsity of these directions is equivalent to exponential cardinality of the binary sumset $`Y`$, with adjusted positive exponents. Indeed $`J\ge1/|Y|`$ gives one implication. For the other use $`|Y|\le\sum_{j\le b}\binom tj`$, the Sauer–Shelah bound for lexicographically first binary representatives. Both implications are pointwise in the mark, preserving any allowed exceptional-prime count. [Binary representatives and dissociation](which-graph-measures-growth-of-binary-sums-in-a-prime-cycle.md#one-return-probability-at-exactly-the-word-length)
 
 For the lower bound put $`F=s^2`$. Its Fourier coefficients are the nonnegative probabilities of differences of two fair binary sums, and its constant coefficient is $`J`$. Orthogonality gives $`\mathbb E_a\prod_{j\in\{1,3,5,7\}}F(ja/2)\ge J^4`$. If $`a\ne0`$ and all four sites qualify, evenness of $`s`$ puts the seven terms beginning at $`-5a/2`$ in $`T`$. Outside that event the product is at most $`2^{-t}`$ for $`a\ne0`$. Discarding $`a=0`$ proves (1)'s lower bound. If frequency zero is allowed in the tail, the centered progression from $`-3a`$ to $`3a`$ improves $`J^4`$ to $`J^3`$.
 
@@ -49,20 +49,31 @@ Evenness leaves $`0\le i<32`$. In order, upper bounds on $`100R_i`$ are
 
 Their product is less than $`100^{32}2^{112}`$, proving (2). The following rounding rules reproduce the table with rational arithmetic. Use $`\pi_0=31415926536/10^{10}`$, within $`10^{-10}`$ of $`\pi`$ by Machin's formula and the alternating arctangent series. Reduce each sine index modulo 64 into $`[-32,31]`$, substitute $`\pi_0`$, take its Taylor polynomial through degree 23, and round down to $`10^{-10}`$. The error per sine is below $`3\cdot10^{-10}`$, since the argument magnitude is at most $`\pi_0`$ and the Taylor error is at most $`\pi_0^{25}/25!`$. With these sines and $`\pi_0`$ in the denominator, add $`10^{-7}`$ to each $`B_i(d)`$ for $`d>0`$ to obtain an upper bound. Replace each square root by $`10^{-4}(\lfloor10^4\sqrt{\cdot}\rfloor+1)`$ and take the ceiling of $`100R_i`$.
 
-## Four terms can occur in almost every direction
+## Six terms can occur in almost every direction
 
-Take the fixed integer $`D=10^4`$, let $`x=D\bmod p`$ and put $`t=\lfloor\ln p/(3\ln D)\rfloor`$. At every sufficiently large prime its order is at least $`3t`$ since $`p\mid D^q-1`$ implies $`D^q>p`$. All $`2^t`$ binary sums are distinct integers below $`p`$. Nevertheless $`|D_4|/p\to1`$.
+Take the fixed integer $`D=10^6`$, let $`x=D\bmod p`$ and put $`t=\lfloor\ln p/(3\ln D)\rfloor`$. At every sufficiently large prime its order is at least $`3t`$ since $`p\mid D^q-1`$ implies $`D^q>p`$. All $`2^t`$ binary sums are distinct integers below $`p`$. Nevertheless $`|D_6|/p\to1`$, and the same holds at every smaller positive length by taking a subprogression.
 
-Write $`g(v)=\ln|1+e(v)|`$. Given a phase step $`0\le v\le1/2`$, choose a starting phase $`y`$ by the following rule. For $`v>1/2`$ reflect the rule for $`1-v`$, negating $`y`$.
+Write $`g(v)=\ln|1+e(v)|`$. For $`v\in[0,1/2]`$, take $`i=\min(19,\lfloor40v\rfloor)`$ and set $`y=\sigma m_i/40-5v/2`$ with an equally likely sign $`\sigma=\pm1`$. For $`v>1/2`$, use the rule for $`1-v`$ and negate $`y`$. The twenty integers $`m_i`$, in order, are
 
-| Range of $`v`$ | Starting phase $`y`$ |
-| --- | --- |
-| $`[0,1/4]`$ | $`-3v/2`$ |
-| $`(1/4,1/3)`$ | $`1/2-(j+1/2)v`$, with $`j`$ uniform on $`\{0,1,2\}`$ |
-| $`[1/3,1/2]`$ | $`1/2-3v/2`$ |
+```text
+0 0 0 0 0 0 0 5 11 20 20 20 20 20 7 6 0 0 0 0
+```
 
-These choices place a largest circular gap of $`\{y,y+v,y+2v,y+3v\}`$ around $`1/2`$. Thus every site stays at distance at least $`1/8`$ from the singularity. For each $`0\le k\le3`$ the circle mean of $`f_k(v)=\mathbb E[g(y+kv)\mid v]`$ exceeds $`\ln(3/2)>(\ln2)/2`$. Here is a finite check. Each branch of the log cosine is concave on each row interval. Split each row at its midpoint and integrate the linear chords to lower-bound the mean. After reflection, multiplying the trapezoid weights by 72 gives $`(9,18,9)`$ on the first row, $`(1,2,1)`$ on each of the three middle choices, and $`(6,12,6)`$ on the last row. For a node angle $`u=y+kv`$ put $`z=(22/7)\mathop{\mathrm{dist}}(u,\mathbb Z)`$ and $`A(u)=\lfloor1000(2-z^2+z^4/12-z^6/360)\rfloor`$. The cosine Taylor bound and $`\pi<22/7`$ give $`A(u)/1000\le2|\cos(\pi u)|`$. The products of $`A(u)`$ to the indicated integer weights exceed $`1519^{72},1515^{72},1515^{72},1519^{72}`$, respectively for $`k=0,1,2,3`$. This proves the claimed mean bound.
+For every $`0\le k\le5`$, the circle mean of $`f_k(v)=\mathbb E[g(y+kv)\mid v]`$ exceeds $`\ln(1.415)>(\ln2)/2+0.0005`$. To verify this, pair positions $`k,5-k`$ and put $`q=|2k-5|\in\{5,3,1\}`$. By evenness the two signs give the two scores with arguments $`m_i/40\pm qv/2`$. Neither crosses a pole on its bin: for each $`i`$ and $`\epsilon=\pm1`$ the integers $`\lfloor(2m_i+\epsilon qi+40)/80\rfloor`$ and $`\lfloor(2m_i+\epsilon q(i+1)+40)/80\rfloor`$ agree. For $`q=5,3,1`$ the respective minimum endpoint distances to a pole are $`5/80,4/80,9/80`$. The same minima bound the distances throughout the bins.
 
-For uniform $`a\in\mathbb F_p`$ the site averages of each $`f_k(D^i a/p)`$ converge in probability to its circle mean. Indeed couple $`a=\lfloor pU\rfloor`$ to uniform $`U\in[0,1)`$. The circular errors after $`i<t`$ dilations are at most $`D^t/p\le p^{-2/3}`$, and the probability of encountering any branch boundary within this distance at any site is $`O(tp^{-2/3})`$. Away from the finitely many boundaries the score functions are Lipschitz. Circle multiplication by $`D`$ is ergodic for Lebesgue measure, giving convergence of its time averages. Equivalently, each fixed nonconstant Fourier mode has mean-square time average $`1/t`$ by orthogonality, and trigonometric approximation gives the result for these bounded functions.
+Concavity of each branch of $`g`$ gives a lower integral from the endpoint chords. For $`z=(22/7)\mathop{\mathrm{dist}}(u,\mathbb Z)`$, put $`A(u)=\lfloor1000(2-z^2+z^4/12-z^6/360)\rfloor`$. The cosine Taylor inequality and $`\pi<22/7`$ give $`A(u)/1000\le2|\cos(\pi u)|`$. For the twenty bins, the two endpoints and the two signs, all 80 chord weights are equal after reflection. Direct integer products give
 
-For a direction with all four mean scores close to these limits, make the middle-row choices independently at the sites. Each score is bounded, so its time average has conditional variance $`O(1/t)`$. With positive probability all four averages exceed $`(\ln2)/2+0.04`$. Call the chosen starting phases $`y_i`$. Form a real number whose $`(i+1)`$st base-$`D`$ digit is $`\lfloor D\{y_i\}\rfloor`$ for each $`0\le i<t`$. Its $`i`$th iterate agrees with $`y_i`$ to within $`1/D`$. The allowed initial numbers fill a digit interval of length $`D^{-t}`$, containing more than four grid points $`h/p`$ for large $`p`$. Choose one in its interior avoiding $`h+ka=0`$ for all four indices. The four scores change by at most $`10/D`$ per site, since $`|g'|<10`$ within $`1/D`$ of the allowed phases. All four singular values meet their threshold. The eligible directions have density tending to one, proving the assertion. This separates four-term and seven-term direction tests without determining what happens at five or six terms.
+```math
+ \prod_{i=0}^{19}\ \prod_{j\in\{i,i+1\}}\ \prod_{\epsilon=\pm1}
+      A\!\left(\frac{2m_i+\epsilon qj}{80}\right)
+ >
+ \begin{cases}
+ 1420^{80} & q=5,
+ \\1419^{80} & q=3,
+ \\1415^{80} & q=1 .
+ \end{cases}
+```
+
+Taking logarithms proves the mean bound. For uniform $`a\in\mathbb F_p`$ the site averages of each $`f_k(D^i a/p)`$ converge in probability to its circle mean. Indeed couple $`a=\lfloor pU\rfloor`$ to uniform $`U\in[0,1)`$. The circular errors after $`i<t`$ dilations are at most $`D^t/p\le p^{-2/3}`$, and the probability of encountering any bin boundary within this distance at any site is $`O(tp^{-2/3})`$. Away from the finitely many boundaries the score functions are Lipschitz. Circle multiplication by $`D`$ is ergodic for Lebesgue measure, giving convergence of its time averages. Equivalently, each fixed nonconstant Fourier mode has mean-square time average $`1/t`$ by orthogonality, and trigonometric approximation gives the result for these bounded functions.
+
+For a direction with all six mean scores close to these limits, choose the signs independently at the sites. Each score is bounded, so its time average has conditional variance $`O(1/t)`$. With positive probability all six averages exceed $`(\ln2)/2+0.0003`$. Call the chosen starting phases $`y_i`$. Prescribe the $`(i+1)`$st base-$`D`$ digit of a real number to be $`\lfloor D\{y_i\}\rfloor`$ for each $`0\le i<t`$. Its $`i`$th iterate then agrees with $`y_i`$ to within $`1/D`$. The digit interval of length $`D^{-t}`$ contains more than six interior grid points $`h/p`$ for large $`p`$. Choose one avoiding $`h+ka=0`$ for all six indices. Each score changes by at most $`25/D`$ per site, since $`|g'|<25`$ within $`1/D`$ of the allowed phases. All six singular values meet their threshold. The eligible directions have density tending to one, proving the sharpness of length seven in (1).
