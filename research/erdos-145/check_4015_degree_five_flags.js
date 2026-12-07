@@ -1,4 +1,4 @@
-// Erdős dot 2, #145. Exact h=.16258–.16597 replay at comparison 4.015.
+// Erdős dot 2, #145. Exact h=.16101–.16597 replay at comparison 4.015.
 // Only the degree-five constant-D component sector is covered, not every Case 2 configuration.
 // Adapts check_cap_630_three_root_cover.js. Kinds 7,8 use pointwise nearest evaluation,
 // kind 8 concentrates the monic multipliers on that pole; kind 9 groups the nearest pair.
@@ -297,8 +297,8 @@ function check(lo,hi){
  }
  return null;
 }
-function recurse(limit,atMostTwo=false){
-let count=0,dead=0, leaves=0, visits=0, depth=0, least=1, kinds=new Array(methods.length).fill(0);let stack=[[[1950960,1950900,0,0,0],[1991640,2232000,2232000,2232000,atMostTwo?0:2232000],0]],fail;
+function recurse(limit,atMostTwo=false,hlo=1950960,hhi=1991640){
+let count=0,dead=0, leaves=0, visits=0, depth=0, least=1, kinds=new Array(methods.length).fill(0);let stack=[[[hlo,hlo-60,0,0,0],[hhi,2232000,2232000,2232000,atMostTwo?0:2232000],0]],fail;
 while(stack.length){
  if(++visits>limit){fail="too many";break;}
  let [lo,hi,d]=stack.pop();depth=Math.max(depth,d);
@@ -317,25 +317,27 @@ return {visits,dead,leaves,depth,least,kinds,fail};
 }
 
 
-const result=recurse(700000);
+for(const [hlo,hhi] of [[1950960,1991640],[1932120,1950960]]){
+const result=recurse(700000,false,hlo,hhi);
 if(result.fail || result.leaves===0)throw Error(JSON.stringify(result));
-console.log(result);
+console.log({hlo,hhi,...result});
 const savedCap=coeff.pop(); // with w=0 the bound E<=2z is automatic
-const small=recurse(100000,true);
+const small=recurse(100000,true,hlo,hhi);
 if(small.fail||small.leaves===0)throw Error(JSON.stringify(small));
 console.log({atMostTwoRoots:small.leaves,depth:small.depth});
 coeff.push(savedCap);
+}
 
 
 ;(()=>{
 const scale=14400n,Q=576000000n*scale,mu=2880n*scale,eps=576000n*scale;
 let checks=0;
-for(const h of [93646080n*scale,95598720n*scale]){
+for(const h of [92741760n*scale,93646080n*scale,95598720n*scale]){
  const v=Q-h,p=403n*h/300n+576n*scale,raw=3n*Q+7n*p-2n*v;
  const top=raw/16n+mu;
  if(!(4n*top<v&&v<5n*top))throw Error("terminal raw order");checks++;
  for(const z of [h-mu,top]){
-  const T=2n*z-p-57600n*scale,E=7n*(z+mu)-v,E4=6n*(z+mu)-v;
+  const T=2n*z-p-2880n*scale,E=7n*(z+mu)-v,E4=6n*(z+mu)-v;
   if([7n*T-2n*E-6n*mu,v-E-6n*(z-T)-6n*mu,6n*T-2n*E4-5n*mu,v-E4-5n*(z-T)-5n*mu,T,z-T,2n*T-E4,8n*T-4n*z-7n*mu,v-2n*z-7n*(z-T)-7n*mu].some(x=>x<=0n))throw Error("zero-free");
   checks++;
   for(const s of [T,z]){
