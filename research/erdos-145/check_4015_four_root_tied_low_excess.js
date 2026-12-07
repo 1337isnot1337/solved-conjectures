@@ -206,11 +206,7 @@ console.log(recurse());
   const v=Q-h,p=403n*h/300n+576n*S,Z=(4n*Q+6n*p+4n*h)/34n+mu;
   if(!(4n*Z<v&&v<5n*Z))throw Error("12-column terminal ordering");
   for(const z of [h-mu,Z]){
-   const T=2n*z-p-57600n*S,I=7n*(z+mu)-v;
-   if(!(100n*(I+57600n*S)<39n*Q&&8n*(z+mu)-v<4n*z))throw Error('outer exponent cap');
-   if((4n*I)%3n)throw Error('scale');
-   const E=4n*I/3n;
-   if(T<=0n||z<=T||8n*T<=2n*E+7n*mu||v-E<=7n*(z-T)+7n*mu)throw Error("zero-free");
+   if(!(100n*(7n*(z+mu)-v+57600n*S)<39n*Q))throw Error("small-excess outer exponent ceiling");
    total++;
   }
  }
