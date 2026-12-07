@@ -73,3 +73,28 @@ Indeed (2) gives degree $`O_C(un/\ln(2+1/u))`$ and logarithmic measure at most $
 Fix one root of each candidate, a prescribed family, and $`a,b\le K`$. Take $`u`$ small enough that $`H`$ is below the bound from the intersection argument for this $`D`$. If all native values vanish, that argument gives a common factor marked at every reduction of this root, with no prime to discard. Otherwise choose just one equation with nonzero native value. Its shifted specialization has log absolute norm at most $`d\ln W+2DKH=O(\ln^2 X+K)`$. Each prime at which the whole family vanishes divides this single integer. Summing its prime-divisor bound over the $`K^2`$ exponent pairs, the menus and the candidate list proves (5). Thus the number of rows inside one family does not multiply the exceptional count.
 
 For the nontautological signed monomial returns among the polynomial or unimodular examples one may enforce the same exponential conclusion through this horizon. Each gives $`q\ll_D K`$, and the primes with such an order at a slow candidate divide one of the nonzero norms of $`\alpha^j-1`$ for $`j\ll_D K`$. Their total log norm per candidate is $`O_D(dK+HK^2)`$, already covered by (5). The argument excludes the indicated curve hits and leaves open the uniform growth question at marks without a hit.
+
+## A bound that also applies to reciprocal curves
+
+Let $`F`$ be any fixed nonzero integer Laurent polynomial. Write $`K=\max(a,b)`$ and suppose $`F(T^a,T^b)`$ is a nonzero Laurent polynomial. For every eligible hit $`F(x^a,x^b)=0`$, put $`u=E/n`$ and $`v=K g(n)/n`$. Then
+```math
+             u\gg_{C,\kappa,F}\min\{1,n/K,v\ln(2+1/v)\}.               \tag{6}
+```
+There are at least $`e^E`$ ordinary binary sums, since each has probability at most $`e^{-E}`$. In particular $`K\asymp n`$ gives $`E\gg n(\ln\ln n)^4/(\ln n)^3`$, including at reciprocal curves that meet the bidisk. At $`K\asymp n/\sqrt{g(n)\ln(1/g(n))}`$ one obtains $`E\gg n(\ln\ln n)^2/(\ln n)^{3/2}`$. These are pointwise bounds at every sufficiently large prime.
+
+The elimination also applies to reducible curves. Clear Laurent monomials, interchange the variables if needed so $`a=K`$, and write $`D\ge1`$ for the bidegree bound and $`W=\max(2,\|F\|_1)`$. Dirichlet approximation to $`b/a`$ and reduction to lowest terms give coprime integers $`0\le r\le s\le2D`$ with $`|sb-ra|\le a/(2D)`$. Take the resultant
+```math
+                 A(U,Z)=\mathrm{Res}_V(F(U,V),V^s-ZU^r).
+```
+It is nonzero since $`Z`$ is an indeterminate. Its degree in $`Z`$ is at most $`D`$, and the Sylvester determinant gives $`\ln\|A\|_1\ll D\ln(2DW)`$. For a lifted equality at $`\alpha`$ put $`z=\alpha^{sb-ra}`$. If $`A(U,z)`$ is nonzero then it vanishes at $`\alpha^a`$. Cauchy's root bound at the archimedean places and its ultrametric version at the other places, followed by the product formula for the leading coefficient of $`A(U,z)`$, give
+```math
+ a h(\alpha)\le D h(z)+\ln(2\|A\|_1)
+             \le \tfrac12 a h(\alpha)+O(D\ln(2DW)).
+```
+Indeed, each specialized coefficient at a place is at most $`\max(1,|z|)^D`$ times the original coefficient one-norm at the archimedean places, and at most $`\max(1,|z|)^D`$ at the finite places by integrality. If $`A(U,z)`$ is identically zero, its nonzero coefficient polynomials in $`Z`$ give $`[\mathbb Q(z):\mathbb Q]\le D`$. For $`sb-ra\ne0`$ the relative norm argument above yields $`H\gg g(D)`$. For $`sb-ra=0`$ one has $`z=1`$ and the primitive binomial $`V^s-U^r`$ divides $`F`$ since its resultant vanishes. Substituting then makes $`F(T^a,T^b)`$ identically zero, which was excluded. The general bounded-height theorem for curves in a torus is due to [Bombieri, Masser and Zannier](https://doi.org/10.1155/S1073792899000628).
+
+Thus a genuine native equality for a source with sufficiently small $`H`$ forces $`K H\ll_F d`$. Dobrowolski gives $`H\gg_C g(n)`$ for the degrees in (2), so $`u/\ln(2+1/u)\gg_{C,F}v`$ and hence $`u\gg_{C,F}\min(1,v\ln(2+1/v))`$. A nonzero native value gives $`u\gg_{C,F}\min(1,n/K)`$ by the norm bound used in (1), proving (6).
+
+There is also a fixed positive rate for every such curve on a longer range of exponents outside a power-saving set of primes. In (5) use the single fixed family $`\{F\}`$, fix $`0<\tau<1/3`$ and take a sufficiently small fixed threshold $`\delta>0`$. For $`n/g(n)\le K\le X^\tau`$ the native alternative $`KH\ll_F d`$ contradicts (2) and $`H\gg_C g(n)`$ if $`E\le\delta n`$. The same single-norm sieve therefore gives $`E>\delta n`$ for every genuine hit throughout this range, even when the curve itself is reciprocal.
+
+For the growing menus of (5), keep $`D`$ fixed and let $`W`$ bound the one-norms in the individual family after Laurent monomials have been removed. If at least one equation gives a nonzero Laurent polynomial after specialization, choose one such equation for this family and exponent pair. The same conclusion $`E>\delta n`$ holds whenever $`nD\ln(2DW)/g(n)\le K\le X^\tau`$, with the exceptional count (5) at $`\gamma_C(\delta)`$ and its hypothesis $`\omega+3\tau<1`$. Indeed the elimination bound is uniform in the selected row and gives $`KH\ll D\ln(2DW)d`$ in the small-measure native case. Equation (2) makes this impossible if $`E\le\delta n`$ with $`\delta`$ sufficiently small. In the other case the selected row costs a single nonzero integer norm, just as in (5). A family for which all equations specialize identically to zero supplies no restriction on the mark.
