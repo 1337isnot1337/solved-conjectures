@@ -17,3 +17,8 @@ orders 2 through n. No proof, disproof, or reservation.
   all-odd-order fixed-packing obstruction for adding a spanning path.
 - [Donor-star checks](test_full_donor_stars.py) and
   [experiment receipt](donor-star-check-results.txt).
+- [Checkpoint 04](checkpoint-04.md): matched cut-and-graft criterion,
+  a fixed-packing obstruction, and unmatched witnesses that bypass it.
+- [Matched checker](test_cut_grafts.py) and [receipt](cut-graft-check-results.txt).
+- [Unmatched checker](test_unmatched_path.py) and [receipt](unmatched-check-results.txt).
+- [Complete Left to Solve query receipt](lefttosolve-743-paged-receipt.json).

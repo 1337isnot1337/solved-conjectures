@@ -1,0 +1,7 @@
+m= 5 shared-endpoint P_(m+1) witness: ((), ((0, 2),), ((4, 1), (1, 0)), ())
+m= 7 shared-endpoint P_(m+1) witness: None
+m= 2 packings= 1 upper shapes= 1 all reachable
+m= 3 packings= 1 upper shapes= 2 all reachable
+m= 4 packings= 5 upper shapes= 3 all reachable
+m= 5 packings= 85 upper shapes= 6 all reachable
+m= 6 packings= 13130 upper shapes= 11 all reachable
