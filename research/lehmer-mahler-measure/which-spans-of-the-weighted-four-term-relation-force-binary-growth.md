@@ -6,7 +6,7 @@ Fix an odd prime $`q`$ and a positive odd integer $`B`$. Let $`0\lt a\lt N/2`$, 
  W(T)=T^N+2sT^{N-a}+2s\epsilon T^a+\epsilon .
 ```
 
-If the odd part of $`N/\gcd(a,N)`$ divides $`Bq^j`$ for some $`j\ge0`$, every nontorsion root $`\alpha`$ satisfies $`\log M(\alpha)\ge c(q,B)>0`$. The bound is uniform in the span, its power of two, the step $`a`$, and the common exponent divisor. In particular it applies to every dyadic span. This eliminates an infinite family of the weighted four-term obstructions to exponential growth for the directed walk with steps $`z\mapsto xz`$ and $`z\mapsto xz+1`$. [The cost-six reduction](which-relations-of-cost-six-can-occur-at-a-slow-multiplier.md)
+Let $`L`$ be the odd part of the normalized span $`N/\gcd(a,N)`$ and put $`\eta=\mathop{\mathrm{ord}}_L(2)/L`$, with $`\eta=1`$ at $`L=1`$. For every $`\delta>0`$ every nontorsion root satisfies $`\log M(\alpha)\gg_\delta\eta^{1+\delta}`$. In particular there is a positive uniform gap if the odd prime divisors of the normalized span come from any fixed finite set. Both conclusions are uniform in the common exponent divisor. At every eligible marked prime these hypotheses give corresponding growth bounds for the endpoints of the two directed steps $`z\mapsto xz`$ and $`z\mapsto xz+1`$. We give an explicit first bound when $`L\mid Bq^j`$, then treat general spans by taking a discriminant and summing over divisors. [The cost-six reduction](which-relations-of-cost-six-can-occur-at-a-slow-multiplier.md)
 
 ## A norm bound for part of the reduction modulo two
 
@@ -76,11 +76,9 @@ For an integer $`b\ge2`$, use the product $`V_b(Z)=\prod_{j=1}^{b-1}(1-Z^j)^{b-j
 
 Take $`b=\lceil K\log(2/\rho)/\rho\rceil`$ with an absolute $`K`$ large enough that the first term on the right is at most half the left. Then $`H\gg(d/m)\rho^2/\log(2/\rho)`$. The lower bounds for $`d\rho/m`$ give (4).
 
-## A finite set of odd prime divisors
+## The discriminant of every powered root
 
-Suppose the odd part of the primitive span has all prime divisors in a fixed finite nonempty set $`S`$ of size $`s_0`$. Such an $`\eta=\eta_S>0`$ is automatic. For $`t=\prod_{\ell\in S}\ell^{m_\ell}`$, the order of two modulo $`t`$ is divisible by the mutually coprime powers $`\ell^{\max(0,m_\ell-v_\ell(2^{\mathop{\mathrm{ord}}_\ell(2)}-1))}`$. Their product is at least a fixed multiple of $`t`$. From (3), every maximal $`t>3`$ is at most $`d/\eta_S`$. In the exponent vectors of the maximal orders, fixing any $`s_0-1`$ coordinates leaves at most one vector, by incomparability. Thus $`k\ll_S(\log(2d))^{s_0-1}`$.
-
-One can remove the logarithmic loss in (4) in this setting. In primitive exponents, every circle of radius $`R>1`$ contains at most two distinct roots of $`W`$. Write $`b=N-a`$. For a root $`z`$ on this circle, put $`u=z^a`$. The equation fixes
+In primitive exponents, every circle of radius $`R>1`$ contains at most two distinct roots of $`W`$. Write $`b=N-a`$. For a root $`z`$ on this circle, put $`u=z^a`$. The equation fixes
 
 ```math
  R^{2b}=\frac{4|u|^2+1+4s\Re u}{|u|^2+4+4s\Re u}.
@@ -95,18 +93,48 @@ For the selected $`m=E_t t`$ above, at least $`D\rho`$ conjugates of $`\gamma`$ 
       \le D\log D+2D(D-1)\,mH/d.                                        \tag{6}
 ```
 
-The lower bound counts ordered pairs. The upper bound uses $`h(\gamma)=mH/d`$. Since $`D\ge d/2`$ and $`\rho\ge1/k`$, the polylogarithmic bound for $`k`$ gives $`D\rho^2/\log D\to\infty`$ as $`d\to\infty`$. Thus (6) yields $`H\gg(d/m)\rho^2\gg_S\rho`$. Finitely many small degrees are covered by Northcott's theorem and the measure ceiling six. Combining with the absolute division-line bound gives, at arbitrary common exponent divisor,
+The lower bound counts ordered pairs. The upper bound uses $`h(\gamma)=mH/d`$. The argument applies separately at each maximal order $`t`$. If $`D\rho\lt1`$ use $`\rho\lt1/D`$. Otherwise solve (6) for $`\rho`$. In both cases, with absolute constants,
 
 ```math
- \log M(\alpha)\gg_S\frac{1}{(\log(2d'))^{s_0-1}},
- \qquad d'=\deg\big(\alpha^{\gcd(a,N)}\big).                              \tag{7}
+       \rho(t)\ll \sqrt{\frac{\log(2d)}d}
+                    +\sqrt{E_t t\,H/d}.                                  \tag{7}
 ```
 
-At the marked prime and logarithmic width of the transfer above, $`d'\le N\le Dn`$. The atom lift gives $`\log M(\alpha)\ll_C E/n`$ for $`E`$ the negative logarithm of the largest binary atom, whenever $`E/n`$ is sufficiently small. Therefore at every eligible prime,
+## Summing over the divisors of the normalized span
+
+Keep primitive exponents and put $`\eta=\mathop{\mathrm{ord}}_L(2)/L`$. For any $`t\mid L`$ the reduction homomorphism on units has kernel of size at most $`L/t`$, so $`\mathop{\mathrm{ord}}_t(2)/t\ge\eta`$. Apply (1) at $`T=L`$ with $`h=1`$ and $`E_L\le e`$ to get $`H\ge d\log2/(2N)`$. For $`t>3`$, let $`u=L/t`$. The local degree bound (3) gives $`e t\le d/\eta`$, hence
 
 ```math
- \log|\{z:\ z\text{ is reached at time }n\}|
-      \ \ge\ E\ \gg_{C,D,\kappa,S}\ \frac{n}{(\log(2n))^{s_0-1}} .        \tag{8}
+       u\ge\eta N/d\ge\eta\log2/(2H).
 ```
 
-In particular two fixed odd primes cost a single logarithm. The number of incomparable residue orders and the relative order of two at these orders remain unrestricted for general spans.
+Since $`E_t\le e`$ and $`Nh(\alpha)\le20\log6+\log3`$, the second term of (7) is $`O(u^{-1/2})`$. For $`t\le3`$ we have $`E_t\lt2d\rho(t)`$, so (7) gives $`\rho(t)\ll H+\sqrt{\log(2d)/d}`$.
+
+The number $`k`$ of maximal orders is at most the divisor count $`\tau(N)`$. The bound for $`Nh(\alpha)`$ and the house estimate $`H\ge\log2/(4d)`$ give $`N\ll d^2`$. Thus $`k\sqrt{\log(2d)/d}=o(1)`$ uniformly as $`d\to\infty`$, using $`\tau(N)\ll_\varepsilon N^\varepsilon`$ with any fixed $`0\lt\varepsilon\lt1/4`$. This elementary divisor bound follows by absorbing $`j+1`$ into $`\ell^{\varepsilon j}`$ at all sufficiently large primes $`\ell`$, with a bounded factor for each smaller prime.
+
+Distinct $`t`$ give distinct cofactors $`u`$. For $`0\lt\sigma\lt1/2`$ put $`A_\sigma(L)=\prod_{\ell\mid L}(1-\ell^{-\sigma})^{-1}`$, with the product over primes. The sum of $`u^{-1/2}`$ over divisors $`u\mid L`$ with $`u\ge U`$ is at most $`U^{\sigma-1/2}A_\sigma(L)`$, also for $`0\lt U\lt1`$. Since the sets of places contributing to the $`\rho(t)`$ cover all places above two, (7) summed over maximal orders gives
+
+```math
+ 1\le\sum_t\rho(t)
+     \ll_\sigma k\sqrt{\log(2d)/d}+H+
+          A_\sigma(L)(H/\eta)^{1/2-\sigma}.                              \tag{8}
+```
+
+Absorb the first term for large $`d`$. The finitely many small degrees have a uniform positive measure floor by Northcott's theorem and the ceiling $`M(\alpha)\le6`$. Thus $`H\gg_\sigma\eta\,A_\sigma(L)^{-1/(1/2-\sigma)}`$. At $`\sigma=1/4`$ the logarithm of $`A_\sigma`$ is $`O((1+\omega(L))^{3/4})`$, by listing its $`\omega(L)`$ distinct primes in increasing order. For $`L>1`$, the order of two divides the least common multiple of the even numbers $`\varphi(\ell^j)`$ for the prime powers exactly dividing $`L`$. Their least common multiple is at most their product divided by $`2^{\omega(L)-1}`$. Consequently $`\omega(L)\ll\log(2/\eta)`$. The absolute loss $`J_0`$ when extracting a common exponent divisor gives, for all the original roots and an absolute $`K>0`$,
+
+```math
+ \log M(\alpha)\gg \eta\exp\big(-K(\log(2/\eta))^{3/4}\big)
+          \gg_\delta \eta^{1+\delta}\qquad(\delta>0).                     \tag{9}
+```
+
+If every prime divisor of $`L`$ lies in a fixed finite set $`S`$ of odd primes, then $`\eta`$ has a positive lower bound depending only on $`S`$. Indeed for $`L=\prod_{\ell\in S}\ell^{m_\ell}`$, the order is divisible by the product of the mutually coprime powers $`\ell^{\max(0,m_\ell-v_\ell(2^{\mathop{\mathrm{ord}}_\ell(2)}-1))}`$. This product is at least a fixed multiple of $`L`$. The case $`L=1`$ follows directly.
+
+At logarithmic width $`n=\lceil C\log p\rceil`$, assume $`N\le Dn`$ and $`\mathop{\mathrm{ord}}_p(x)\ge\kappa n`$ as in the transfer above. The original-width atom lift then yields, for every sufficiently large prime and any $`\delta>0`$,
+
+```math
+  \log|\{z:\ z\text{ is reached at time }n\}|
+       \ \ge\ -\log\max_z\Pr(Z_n=z)
+       \ \gg_{C,D,\kappa,\delta}\ n\eta^{1+\delta}.                       \tag{10}
+```
+
+In particular, the endpoint count is exponential in $`n`$ for each fixed finite set $`S`$, however many primes it contains. For unrestricted spans the ratio $`\eta`$ can tend to zero, and (10) then gives no uniform positive exponential rate.
