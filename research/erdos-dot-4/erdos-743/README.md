@@ -74,3 +74,7 @@ orders 2 through n. No proof, disproof, or reservation.
   [receipt](spread-common-leaf-results.txt).
 - [Bounded component sampler](sample_common_leaf_components.py)
   and [receipt](sample-common-leaf-components-results.txt).
+- [Checkpoint 14](checkpoint-14.md): exact color-component criterion
+  for two-label batches, and frozen packings at every order from five.
+- [Relabeling checker](test_transposition_components.py) and
+  [receipt](transposition-components-results.txt).
