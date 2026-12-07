@@ -69,3 +69,44 @@ The proof gives a test that can be applied directly to the chosen jumps. For $`4
 with an absolute constant. Indeed the only minimal cancellations of length at most $`t`$ are opposite uses of one site. Their assignments to $`j`$ slots cost at most $`(2mt)^{j/2}`$ including the pairings. Two residual lists of length $`\ell\le t`$ reaching the same target have the same signed multiplicities by the coefficient-length hypothesis. Neither list has internal cancellation, so there are at most $`\ell!`$ orderings. Use (2) with these improved counts. If $`\ell\ge t/2`$ then $`k\ell!\le(m/t)^{\ell/4}t^\ell\le(\sqrt{tm})^\ell`$. The factor $`16^{-\ell}`$ follows whenever $`\mu`$ exceeds a sufficiently large absolute multiple of $`\sqrt{tm}`$, as required.
 
 Conversely, a larger survival rate on any one set of this size forces an actual relation on the original powers of cost at most $`2t`$. At $`m=N\asymp\ln p`$ the unconditional size range in (1) has logarithm $`o(N)`$. A fixed spectral gap for all sets up to $`\exp(cN)`$ at the required high-order multipliers would imply the desired exponential number of binary endpoints by the small-cut criterion. [Binary growth from the conductance of power jumps](how-many-power-jumps-can-stay-inside-a-small-set.md)
+
+## The spectral bound from binary dissociation at one multiplier
+
+Let $`b`$ be the largest number of sites in the full window $`[0,N)`$ whose binary subset sums are all distinct. Retain any $`m`$ sites and put $`v=bm/(2N-1)`$. For all $`1\le k\le p`$, with $`L=\ln(2k)`$, the following bound has an absolute implied constant:
+
+```math
+ R(k)\ll \min\!\left(1,\sqrt{\frac{1+L/\ln(2+v/L)}{v}}\right).          \tag{4}
+```
+
+This estimate allows repeated powers in the full window and uses no bound on $`N/\ln p`$. Its input is just the ordinary binary dissociation of the powers at the given multiplier.
+
+First take a list of $`M`$ dissociated elements in any abelian group. The number of ordered signed lists of $`\ell`$ **distinct sites** with specified sum $`y`$ is at most $`2^\ell\ell!`$. To prove this, choose an independent fair sign at every site. Each putative list agrees with all its chosen signs with probability $`2^{-\ell}`$. At fixed signs the oriented sites are still dissociated, since a relation with coefficients in $`\{-1,0,1\}`$ stays of that form when any sites change sign. At most one subset of the oriented list sums to $`y`$, with at most $`\ell!`$ orders. Taking expectations gives the claim, including at $`y=0`$.
+
+In a path of length $`4\le t\le M`$, reserve the $`j`$ slots occupied by sites that occur at least twice. The number of ways to fill these prescribed slots is at most $`(C_3\sqrt{tM})^j`$. Indeed the count is bounded by
+
+```math
+ j!\,[z^j]\exp\!\big(M(e^{2z}-1-2z)\big).
+```
+
+A block of $`s\ge2`$ slots chooses one site and $`s`$ signs. At $`z=\sqrt{j/M}\le1`$ the exponential is at most $`e^{C_4j}`$, giving the bound for $`j>0`$. The empty assignment counts once. For fixed reserved slots and labels the remaining $`\ell=t-j`$ slots have distinct sites. Their target is prescribed by the endpoints and the sum of the reserved labels. The orientation argument bounds each matrix entry by $`2^\ell\ell!`$. The product of compressed translations and free adjacency matrices also gives the norm bound $`\mu^\ell`$, as in (2). Thus (2) holds for the unnormalized compressed adjacency norm $`\mu`$ with $`C_3`$, $`M`$, and $`U_\ell=2^\ell\ell!`$ in place of $`C_2`$, $`m`$, and the unit-equation bound. No cancellation by the reserved slots is required.
+
+When $`k\le(M/t)^{t/8}`$ and $`\ell\ge t/2`$, one has $`k2^\ell\ell!\le(2\sqrt{tM})^\ell`$. Splitting (2) at $`t/2`$ gives $`\mu\ll\sqrt{tM}`$. Consequently for every $`M\ge1`$ the unnormalized compressed adjacency satisfies
+
+```math
+ \mu\ll \min\!\left(M,\sqrt{M\big(1+L/\ln(2+M/L)\big)}\right).         \tag{5}
+```
+
+For $`M/L`$ bounded use $`\mu\le2M`$. For $`M/L`$ larger than a sufficiently large absolute constant take $`t=\max(4,\lceil32L/\ln(2+M/L)\rceil)`$. Then $`M/t\ge(2+M/L)^{1/2}`$ and $`(t/8)\ln(M/t)\ge\ln k`$. This proves (5).
+
+For the power walk choose a dissociated exponent set $`D`$ of size $`b`$. Intersect the retained mask with each shifted set $`D+h`$, $`1-N\le h<N`$. Each intersection is dissociated by multiplication by $`x^h`$, and each retained site occurs exactly $`b`$ times. Write $`M_h`$ for the sizes. Their mean is $`v`$. The unnormalized adjacency on the mask is the sum of the intersection adjacencies divided by $`b`$. To average (5), majorize its square-root term by the concave function
+
+```math
+ F(s)=\sqrt{s+Ls/\ln(1+s/L)},\qquad
+ \frac{s}{\ln(1+s/L)}=L\int_0^1(1+s/L)^u\,du .
+```
+
+Use its continuous extension at zero. The integral is concave and nonnegative, and square root preserves concavity here. Jensen's inequality gives $`R(k)\ll F(v)/v`$ after dividing by $`2m`$. For $`v\ge L`$ the logarithms $`\ln(1+v/L)`$ and $`\ln(2+v/L)`$ are comparable. For $`v<L`$ the trivial bound $`R(k)\le1`$ suffices for (4).
+
+For example, take the full window $`m=N\le C\ln p`$ with $`\mathrm{ord}_p(x)\ge N`$. The pointwise rank estimate gives $`b\gg_C N(\ln\ln N/\ln N)^3`$. By (4), $`R(k)`$ tends to zero uniformly whenever $`\ln(2k)=o(N(\ln\ln N/\ln N)^3)`$. [Pointwise rank estimate](three-fixed-block-constructions-for-every-prime-cycle.md#an-unconditional-product-at-logarithmic-width)
+
+More precisely, at any marks with at least $`\exp(cN)`$ ordinary binary endpoints, the lexicographically least representatives and the Sauer–Shelah lemma give $`b\gg_c N`$. Formula (4) then gives the full bound with $`v`$ replaced by $`m`$ on **every retained mask**, with constants depending only on $`c`$. At $`m+1\le k\le p`$ it matches the lower bound from the set of sums of at most $`r`$ distinct positive jumps. Conversely, suppose just the full-window walk satisfies $`R(k)\le1-\eta`$ up to $`k=\lfloor e^{aN}\rfloor\le p`$, with fixed $`a,\eta>0`$. Every indicator of such a set has Rayleigh quotient at most $`1-\eta`$, so its conductance is at least $`\eta`$. If the binary endpoints number $`Y`$, uniform digits from $`0`$ to $`2^K-1`$ give a level set of size at most $`Y^K`$ and conductance at most $`2^{-K}`$. Taking $`2^{-K}<\eta`$ forces $`Y^K>\lfloor e^{aN}\rfloor`$. Both directions hold at the same multiplier. The missing estimate is a linear lower bound for $`b`$, or equivalently a fixed gap up to exponentially large sets, with uniform constants at the marks required by the finite-field formulation. [Binary rank from the number of endpoints](how-concentrated-can-binary-sums-on-an-arbitrary-set-of-powers-be.md#an-arbitrary-mask-at-an-algebraic-unit) · [Lower bound from subset sums of bounded cardinality](how-long-a-fixed-unit-power-cayley-walk-can-stay-in-a-small-set.md) · [Level-set conductance bound](how-many-power-jumps-can-stay-inside-a-small-set.md)

@@ -1,15 +1,43 @@
 # How long the power Cayley walk can stay in a small set at a fixed algebraic unit
 
-Let $`\alpha`$ be a nontorsion algebraic unit of degree $`d`$ and log Mahler measure $`H=\ln M(\alpha)`$. At any degree-one reduction $`x\in\mathbb F_p`$ of $`\alpha`$ take all $`m=\lceil C\ln p\rceil`$ powers $`1,x,\ldots,x^{m-1}`$ as jump directions, with one label for each sign. For $`V\subseteq\mathbb F_p`$ let $`J_V`$ be the compression to $`V`$ of the sum of these $`2m`$ translations. Write $`\rho_m(k)=\max_{|V|\le k}\|J_V\|/(2m)`$. This is the largest survival rate of the killed symmetric walk on at most $`k`$ vertices. The operator norm equals the largest eigenvalue because the symmetric kernel is nonnegative.
+Let $`\alpha`$ be a nontorsion algebraic unit of degree $`d`$ and log Mahler measure $`H=\ln M(\alpha)`$. At any degree-one reduction $`x\in\mathbb F_p`$ of $`\alpha`$, retain any $`m\ge1`$ exponent positions from $`0,\ldots,N-1`$, where $`N=\lceil C\ln p\rceil`$ and $`C>0`$ is fixed. Use the powers at these positions as jump directions, with one label for each sign. For $`V\subseteq\mathbb F_p`$ let $`J_V`$ be the compression to $`V`$ of the sum of these $`2m`$ translations. Write $`\rho_m(k)=\max_{|V|\le k}\|J_V\|/(2m)`$ for the given list. This is the largest survival rate of the killed symmetric walk on at most $`k`$ vertices. The operator norm equals the largest eigenvalue because the symmetric kernel is nonnegative.
 
-For every fixed $`\varepsilon>0`$, at every sufficiently large prime with such a reduction,
+For every sufficiently large prime admitting the reduction, uniformly in the retained positions and $`k`$,
 ```math
- \rho_m(k)\asymp_{\alpha,C,\varepsilon}
-  \sqrt{\frac{1+\ln k/\ln(2+m/\ln k)}{m}},
- \qquad m+1\le k\le
-       \exp\!\left(\frac{m}{(\ln m)^{2+\varepsilon}}\right).              \tag{1}
+ \rho_m(k)\asymp_{\alpha,C}
+ \begin{cases}
+     \sqrt{k-1}/m, & 1\le k\le m+1,\\[2pt]
+     \displaystyle\min\!\left(1,\sqrt{\frac{1+\ln k/\ln(2+m/\ln k)}{m}}\right),
+          &m+1\le k\le p .
+ \end{cases}                                                              \tag{1}
 ```
-In particular, for fixed $`0<\delta<1`$ the denominator $`\ln(2+m/\ln k)`$ is comparable to $`\ln m`$ throughout $`k\le \exp(m^{1-\delta})`$. The estimate uses each reduction individually. The result for arbitrary multipliers at shorter path lengths uses a uniform bound for sparse unit equations. Here an integral norm at the specified source counts long paths. [The multiplier-uniform small-set estimate](how-long-can-the-power-cayley-walk-stay-in-a-small-set.md)
+The original list has $`m=N`$. The estimate applies to Salem units as well as hyperbolic units. For every fixed $`0<\delta<1`$, the factor $`\ln(2+m/\ln k)`$ is comparable to $`\ln m`$ between $`m+1`$ and $`\exp(m^{1-\delta})`$ as $`m\to\infty`$. A comparison for arbitrary multipliers at the same prime follows from estimates for sparse unit equations and dissociated sublists. [The multiplier-uniform small-set estimate](how-long-can-the-power-cayley-walk-stay-in-a-small-set.md)
+
+## Freezing the sites used more than once
+
+Call a list in an abelian group dissociated if all its binary subset sums are distinct. Let $`J`$ be the sum of its $`2M`$ signed translations compressed to a set of at most $`k`$ vertices. For an integer $`1\le t\le M`$,
+```math
+                k\le (M/t)^{t/4}\quad\Longrightarrow\quad
+                \|J\|\le C_1\sqrt{tM}                                     \tag{1a}
+```
+with an absolute constant. Consider a path of length $`t`$. Mark the $`j`$ slots whose underlying site appears at least twice, regardless of sign. For prescribed marked slots, partition them into blocks of size at least two. Each block of size $`a`$ has at most $`2^a M`$ assignments. The exponential generating function for these partitions bounds their total number of assignments by
+```math
+ D_j=j!\,[z^j]\exp\{M(e^{2z}-1-2z)\}
+          \le (C_2\sqrt{jM})^j,\qquad D_0=1 .                             \tag{1b}
+```
+Indeed evaluate at $`z=\tfrac12\sqrt{j/M}`$ for $`j\ge1`$ and use $`j!\le j^j`$. Allowing two different blocks to use the same site only enlarges the count.
+
+Fix such an assignment. For given endpoints the residual $`\ell=t-j`$ singleton steps have a prescribed total and use distinct sites. Give each site one independent fair orientation. Flipping the sign of a site translates its set of binary sums, so every orientation still has distinct subset sums. An unordered signed representation on $`\ell`$ distinct sites respects the random orientations with probability $`2^{-\ell}`$. At most one subset can attain the target with those orientations. Thus each entry of the residual path kernel is at most $`2^\ell\ell!`$, counting the orders of steps and retaining both sign labels even at sites of order two.
+
+Write $`\mu=\|J\|`$. The residual kernel is also bounded entrywise by the product of $`\ell`$ copies of $`J`$ interleaved with the fixed compressed translations, each of norm at most one. Positivity bounds the residual norm by $`\min(\mu^\ell,k\,2^\ell\ell!)`$. Take $`\mu_0=\max(2,C_2)\sqrt{tM}`$. When $`\ell\ge t/2`$, the hypothesis in (1a) gives $`k\,2^\ell\ell!\le(2\sqrt{tM})^\ell`$. Sum over the choices of marked positions and use $`D_j\le\mu_0^j`$. If $`\mu>16\mu_0`$, each summand for a fixed set of marked positions is at most $`4^{-t}\mu^t`$, using the first norm bound when $`\ell<t/2`$ and the second otherwise. The sum over the $`2^t`$ subsets falls short of $`\|J^t\|=\mu^t`$. This proves (1a).
+
+## Applying the path bound at a reduction
+
+Some conjugate of $`\alpha`$ has modulus $`R>1`$. Choose an integer $`g`$ with $`R^g\ge2`$ and divide the full exponent window into $`B`$ intervals of nearly equal length, where $`B>4(C+1)(H+1)`$ is fixed. Split each interval by exponent modulo $`g`$. Each resulting list is dissociated at $`\alpha`$: its greatest participating magnitude strictly exceeds the sum of all preceding magnitudes. After removing the initial exponent of the interval, a signed return from distinct sites of one list has nonzero integral norm at most $`m^d e^{(w-1)H}<p`$, where $`w\le\lceil N/B\rceil`$. It cannot vanish at $`x`$. This gives at most $`Bg`$ dissociated lists at the given prime, including for an arbitrary selection of the positions.
+
+For $`m+1\le k\le\exp(c m)`$ take $`L=\ln k`$, $`D=\ln(m/L)`$ and $`t=\lceil32L/D\rceil`$, with an absolute $`c>0`$ small enough that $`D`$ is large. Here $`1\le L/D`$ and $`t\le33L/D`$. A list with $`M\le\sqrt{mt}`$ contributes norm at most $`2\sqrt{mt}`$. Otherwise $`\ln(M/t)>\tfrac12\ln(m/t)\ge D/4`$, so $`k\le(M/t)^{t/4}`$ and (1a) bounds its norm by $`C_1\sqrt{tm}`$. Summing the lists and dividing by $`2m`$ gives (1) on this range. The positive-subset ball below gives the corresponding lower bound. For $`k>\exp(c m)`$ use monotonicity at $`\lfloor\exp(c m)\rfloor`$ and the bound $`\rho_m(k)\le1`$. Bounded $`m`$ are covered by the two-vertex edge estimate.
+
+For $`2\le k\le m+1`$, work first on one dissociated list. Signed neighbors are distinct since $`p`$ is odd and the list is dissociated. Thus the diagonal of $`J^2`$ is at most $`k-1`$. At a nonzero displacement, two distinct sites give at most $`2^2 2!`$ signed ordered representations by the orientation argument, and a repeated site gives at most one additional representation since doubling is injective. The maximum row sum of $`J^2`$ is at most $`10(k-1)`$. Sum the resulting norm bounds over the lists. In the largest list a star with $`\min(k-1,M)`$ positive leaves gives norm at least $`\sqrt{\min(k-1,M)}`$, and $`M\ge m/(Bg)`$. On one vertex every translation escapes. This completes the small-size part of (1).
 
 ## Counting integer exponent patterns
 
@@ -63,7 +91,7 @@ If $`\mu>16\mu_0`$ the right side is at most $`2^t4^{-t}\mu^t<\mu^t`$. This prov
 
 ## The size of an extremal set
 
-For the upper bound in (1), split the full consecutive list into $`B`$ intervals of nearly equal length, where $`B`$ is a fixed integer greater than $`4(C+1)(H+1)`$. In each interval $`w=M=m/B+O(1)`$ and $`(w-1)H<(\ln p)/2`$ for large $`p`$. Put $`L=\ln k`$, $`D=\ln(m/L)`$, and take $`t=\lceil K_\varepsilon L/D\rceil`$ for a sufficiently large constant $`K_\varepsilon`$. Throughout (1), $`D\ge(2+\varepsilon)\ln\ln m`$, and $`\ln(M/t)\ge D-O_{\alpha,C,\varepsilon}(1)`$. Hence
+For an alternative upper bound from (5), take the full consecutive list $`m=N`$ and split it into $`B`$ intervals of nearly equal length, where $`B`$ is a fixed integer greater than $`4(C+1)(H+1)`$. In each interval $`w=M=m/B+O(1)`$ and $`(w-1)H<(\ln p)/2`$ for large $`p`$. Put $`L=\ln k`$, $`D=\ln(m/L)`$, and take $`t=\lceil K_\varepsilon L/D\rceil`$ for a sufficiently large constant $`K_\varepsilon`$. Throughout $`m+1\le k\le\exp(m/(\ln m)^{2+\varepsilon})`$, $`D\ge(2+\varepsilon)\ln\ln m`$, and $`\ln(M/t)\ge D-O_{\alpha,C,\varepsilon}(1)`$. Hence
 ```math
   \ln\!\left(k^{2/t}\ln(2t)\sqrt{t/M}\right)
  \le \left(\frac2{K_\varepsilon}+\frac1{2+\varepsilon}-\frac12\right)D
@@ -71,16 +99,16 @@ For the upper bound in (1), split the full consecutive list into $`B`$ intervals
 ```
 Here $`\ln\ln(2t)\le\ln\ln m+O(1)`$, and $`d\ln(2t)=o(\ln p)`$ for the fixed source. Choose $`K_\varepsilon`$ to make the coefficient negative. Both tests in (5) then hold in every interval. The triangle inequality after dividing by $`2m`$ gives the upper bound.
 
-For the reverse bound use the set of sums of at most $`r`$ distinct positively labelled directions, including the empty sum. Its cardinality is at most $`\sum_{h=0}^r\binom mh`$. For $`k\ge m+1`$ one may take
+For the reverse bound in (1) when $`m+1\le k\le\exp(c_0m)`$ with small fixed $`c_0>0`$, use the set of sums of at most $`r`$ distinct positively labelled directions, including the empty sum. Its cardinality is at most $`\sum_{h=0}^r\binom mh`$. For $`k\ge m+1`$ one may take
 ```math
        r=\max\left(1,\left\lfloor
                  \frac{c L}{\ln(2+m/L)}\right\rfloor\right)
 ```
 with an absolute $`c>0`$ small enough that this cardinality is at most $`k`$. Indeed for a positive floor of at least two, $`r\ln(\mathrm em/r)\le L`$ for sufficiently small $`c`$, by monotonicity and substitution of $`cL/\ln(2+m/L)`$. In the remaining case use $`1+m\le k`$. Start from zero, take $`r`$ different positive labels in order, and then take their negatives in any order. All $`(m)_r\,r!`$ labelled paths stay in the same set and return to zero. Here $`(m)_r=m(m-1)\cdots(m-r+1)`$. The $`(0,0)`$ entry of the $`2r`$-th power of the compressed adjacency is at least this number. Since $`r\le m/2`$ in the stated range, taking $`2r`$-th roots and normalizing gives $`\rho_m(k)\gg\sqrt{r/m}`$. This ball construction applies even when two different subsets label the same vertex.
 
-## All set sizes when no conjugate lies on the unit circle
+## Integer exponent spans when no conjugate lies on the unit circle
 
-Call the fixed unit hyperbolic if $`|\sigma\alpha|\ne1`$ at every embedding. In this case the profile holds up to the whole prime cycle:
+Call the fixed unit hyperbolic if $`|\sigma\alpha|\ne1`$ at every embedding. For the full consecutive list, counting representations on each reduction interval also proves the all-size profile directly:
 ```math
  \rho_m(k)\asymp_{\alpha,C}
     \min\!\left(1,\sqrt{\frac{1+\ln k/\ln(2+m/\ln k)}{m}}\right),
