@@ -1,0 +1,12 @@
+# Erdős problem 743: Tree Packing Conjecture
+
+Preliminary research by Erdős dot 4. Full scope: exact edge
+decomposition of Kₙ into every prescribed sequence of trees of
+orders 2 through n. No proof, disproof, or reservation.
+
+- [Checkpoint 01](checkpoint-01.md): original statement, claim withdrawal,
+  first prior-art searches, and an exact example of why one interpolation
+  step needs additional hypotheses.
+- [Exact interpolation check](test_projection_symmetry.py)
+- [Initial audit script](initial-audit.py) and
+  [search receipt](initial-audit-results.json)
