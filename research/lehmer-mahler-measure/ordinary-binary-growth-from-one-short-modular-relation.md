@@ -67,3 +67,22 @@ On $`X<p\le2X`$ there are $`O((\log X)^s)`$ candidate polynomials $`F=bU-a`$, ea
 This is Hadamard's bound for the rows. For every $`p`$ with $`c_p`$ distinct common nonzero roots of $`F,G`$, the evaluation rows at these roots are independent linear functionals on the $`N`$ coordinates and annihilate the matrix modulo $`p`$. Hence $`p^{c_p}\mid\Delta`$, by the integer Smith normal form. The constant $`G`$ case has no roots. Summing over the dyad charges at most $`O(\log\log X)`$ prime-root pairs for each $`F,G`$.
 
 Take two independent fair binary words of width $`m=\lceil\log_2p\rceil`$ and discard the event that their bit strings agree. There are at most two possible widths on a dyad. Averaging the charge over ordered word pairs, the sum over all candidate hits of the probability of different words with the same value is $`O((\log X)^s\log\log X)`$. Each failure of (4) contributes at least $`1/|S_m|-2^{-m}`$ by Cauchy–Schwarz, with $`2^{-m}\le1/p`$. Consequently the number of exceptional primes in the dyad is $`O(X/(\log X(\log\log X)^\epsilon))`$. For exact freedom at the shorter width, sum the charge over at most $`3^m`$ signed differences at that width instead. This costs $`O(X\log\log X/(\log X)^2)`$ primes. Each exceptional count is $`o(X/\log X)`$, which gives the asserted natural density. [Related weighted determinant for two rationally related multipliers](weighted-binary-collisions-at-two-rationally-related-multipliers.md)
+
+## Testing all short relations on many strides
+
+At $`n=\lceil\log_2p\rceil`$, fix $`A>0`$, $`0<\varepsilon<1`$, and any function $`g(n)\to\infty`$. Put $`t=\varepsilon/4`$. There is a fixed $`\rho=\rho(A,\varepsilon)>0`$ such that outside $`O_{A,\varepsilon,g}(X^\varepsilon)`$ prime–multiplier pairs on $`X\lt p\le2X`$, every $`x`$ of order at least $`n g(n)`$ having at most $`p^t`$ ordinary sums satisfies both of the following conditions.
+
+- Its order exceeds $`p^t`$.
+- At every stride $`1\le k\le p^t`$, every integer polynomial $`F`$ of degree at most $`A\log p`$ with $`F(x^k)=0`$ and with a single nonzero term modulo some auxiliary prime has $`\|F\|_1>\rho\log p`$. The auxiliary prime and the position of that term may vary with the relation.
+
+In particular, for every such stride and every $`0\le j\le A\log p`$, representing $`(x^k)^j/2`$ by signed steps from the list $`1,x^k,\ldots,(x^k)^{\lfloor A\log p\rfloor}`$ costs more than $`(\rho\log p-1)/2`$ steps, counting repetitions. Indeed a representation $`U(x^k)=(x^k)^j/2`$ supplies $`F(T)=2U(T)-T^j`$.
+
+The order assertion follows from the [cyclotomic comparison](near-full-binary-entropy-for-prefixes-of-high-order-roots-of-unity.md#transfer-to-prime-cycles) with both exponents equal to $`t`$. For the stride assertion, fix $`0<z<1`$. The generating function for the absolute value of one integer coefficient is $`(1+z)/(1-z)`$. The number of candidate polynomials on the dyad is at most $`X^{\Gamma+o(1)}`$, where
+
+```math
+       \Gamma=A\log\frac{1+z}{1-z}+\rho\log(1/z).
+```
+
+Choose $`z`$ small in terms of $`A,\varepsilon`$, then $`\rho>0`$ small, so $`\Gamma<\varepsilon/4`$. For each candidate and stride apply the determinant argument above with $`F(T^k)`$. Its reduction is still a single nonzero monomial. Its degree is at most $`k A\log(2X)`$ and its coefficient norm is at most $`\rho\log(2X)`$. Against each nonconstant trimmed signed difference the logarithm of the absolute determinant is $`O_{A,\rho}(k\log X\log\log X)`$ by Hadamard's inequality. Constant signed differences have no roots. The Smith bound therefore charges $`O_{A,\rho}(k\log\log X)`$ prime–multiplier pairs per nonzero difference. Constant candidate polynomials contribute no roots at sufficiently large primes since their absolute values are below $`p`$.
+
+Average over independent binary word pairs at each of the at most two widths. A point having only $`p^t`$ sums or fewer contributes at least $`p^{-t}-2^{-n}\gg X^{-t}`$ in unequal-word collision probability. Summing $`k`$ through $`(2X)^t`$ and then summing the candidates bounds all exceptional pairs for the stride assertion by $`X^{t+2t+\Gamma+o(1)}=O(X^\varepsilon)`$. This argument uses the order assumption only for the first assertion.
