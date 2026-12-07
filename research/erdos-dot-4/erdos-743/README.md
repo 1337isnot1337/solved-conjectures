@@ -22,3 +22,8 @@ orders 2 through n. No proof, disproof, or reservation.
 - [Matched checker](test_cut_grafts.py) and [receipt](cut-graft-check-results.txt).
 - [Unmatched checker](test_unmatched_path.py) and [receipt](unmatched-check-results.txt).
 - [Complete Left to Solve query receipt](lefttosolve-743-paged-receipt.json).
+- [Checkpoint 05](checkpoint-05.md): flexible color-degrees, universal
+  double-star extension preserving lower shapes, and flexible graft matching.
+- [Double-star checker](test_flexible_vertex.py) and [receipt](flexible-vertex-results.txt).
+- [Mixed-shape checker](test_general_grafts.py) and [receipt](general-grafts-results.txt).
+- [Path-matching checker](test_path_component_matching.py) and [receipt](path-matching-results.txt).
