@@ -36,6 +36,19 @@ Run `python3 results/ferroni-higashitani-edge-polytope-ehrhart/verify.py` from t
 
 Run `python3 results/parashar-gln-regular-principal-series/verify.py` from the repository root (requires Python 3.12+ and NumPy). Using exact integer and exact cyclotomic-ring $`\mathbb{Z}[\zeta_N]`$ arithmetic directly from Definition 2.1 (zero floating point), it verifies all 19 group families across $`n\in\{2,3,4\}`$, $`\ell\in\{2,3,4,5\}`$, and $`q\in\{2,3,4\}`$, including equal characteristic, unramified mixed characteristic, and ramified mixed characteristic $`\mathbb{Z}_2[\sqrt{2}]/(\varpi^3)`$. [Proof](../results/parashar-gln-regular-principal-series/PROOF.md) · [Independent review](../results/parashar-gln-regular-principal-series/REVIEW.md)
 
+## Jin–Nebel’s unimodality conjecture
+
+The scoped Lean gate rebuilds the sixty-four modules under `Conjectures.JinNebel` with warnings as errors, audits every owned declaration for the three standard axioms, and replays the closure in the stock kernel, one module per process. It does not certify the repository-wide gate. The kernel-evaluated finite certificates are sharded across independent modules under `CertRun/` and `KernelCert/` so every module stays within `-M8192` (peaking at about 7.3 GB). [Written proof](../results/jin-nebel-unimodality/PROOF.md) · [Lean scope](../results/jin-nebel-unimodality/README.md#lean-verification) · [Receipt](../results/jin-nebel-unimodality/verification/receipt.json)
+
+```sh
+python3 scripts/verify_lean_target.py \
+  --root Conjectures.JinNebel \
+  --require JinNebel.Conjecture \
+  --require JinNebel.main \
+  --per-module-replay \
+  --out "$(mktemp -d)"
+```
+
 ## Bressoud–Goulden’s unimodality conjecture
 
 The scoped Lean gate rebuilds the four modules under `Conjectures.BressoudGoulden` with warnings as errors, audits every owned declaration for the three standard axioms, and replays the closure in the stock kernel. It does not certify the repository-wide gate. [Written proof](../results/bressoud-goulden-unimodality/PROOF.md) · [Lean scope](../results/bressoud-goulden-unimodality/README.md#lean-verification) · [Receipt](../results/bressoud-goulden-unimodality/verification/receipt.json)
@@ -49,6 +62,7 @@ python3 scripts/verify_lean_target.py \
   --require BressoudGoulden.family_coeff_diff \
   --require BressoudGoulden.family_coeff_symm \
   --out /tmp/bressoud-goulden-unimodality-check
+```
 
 ## Fu–Tang–Han–Zeng’s gamma-positivity conjecture for 123-avoiding derangements
 

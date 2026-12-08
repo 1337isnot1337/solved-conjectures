@@ -13664,7 +13664,8 @@ run_cmd do
     `BressoudGoulden.family_coeff_symm,
     `FtzGamma.main,
     `FtzGamma.group_gammaNonneg,
-    `FtzGamma.Cone.gammaNonneg]
+    `FtzGamma.Cone.gammaNonneg,
+    `JinNebel.main]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

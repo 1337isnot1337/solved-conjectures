@@ -45,6 +45,12 @@ class ExternalCredit:
 
 
 EXTERNAL_CREDIT = {
+    "jin-nebel-unimodality": ExternalCredit(
+        "@Krabs-dev",
+        "https://github.com/Krabs-dev",
+        "Per the paper's AI-use declaration, the proof was found by research agents based on OpenAI Codex (GPT-6.2); "
+        "Claude Opus 5.5 and Claude Fable 5.2 assisted with the Lean formalization, review, numerical recomputation and drafting.",
+    ),
     "bressoud-goulden-unimodality": ExternalCredit(
         "@Krabs-dev",
         "https://github.com/Krabs-dev",
@@ -130,6 +136,7 @@ SOURCE_TITLES = {
     "docs/formalization.md": "Lean formalization guide",
 }
 STATUS_LABEL_SLUGS = {
+    "Jin–Nebel’s unimodality conjecture": "jin-nebel-unimodality",
     "Bressoud–Goulden’s unimodality conjecture": "bressoud-goulden-unimodality",
     "Fu–Tang–Han–Zeng’s gamma-positivity conjecture for 123-avoiding derangements": "fu-tang-han-zeng-gamma",
     "Erdős–Selfridge least-common-multiple exceptions": "erdos-1095-uniform-lcm",

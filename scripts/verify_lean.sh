@@ -3896,6 +3896,70 @@ modules=(
   Conjectures.FuTangHanZengGamma.GroupSum
   Conjectures.FuTangHanZengGamma.Main
   Conjectures.FuTangHanZengGamma
+  Conjectures.JinNebel.Statement
+  Conjectures.JinNebel.Gauss
+  Conjectures.JinNebel.Centered
+  Conjectures.JinNebel.Reduction
+  Conjectures.JinNebel.Sylvester
+  Conjectures.JinNebel.Criterion
+  Conjectures.JinNebel.Product
+  Conjectures.JinNebel.SmallHeights
+  Conjectures.JinNebel.Height4
+  Conjectures.JinNebel.CertCore
+  Conjectures.JinNebel.CertRun.Chunk1a
+  Conjectures.JinNebel.CertRun.Chunk1b
+  Conjectures.JinNebel.CertRun.Chunk1c
+  Conjectures.JinNebel.CertRun.Chunk2a
+  Conjectures.JinNebel.CertRun.Chunk2b
+  Conjectures.JinNebel.CertRun.Chunk3a
+  Conjectures.JinNebel.CertRun.Chunk3b
+  Conjectures.JinNebel.CertRun.Chunk4
+  Conjectures.JinNebel.CertRun.Chunk5
+  Conjectures.JinNebel.CertRun
+  Conjectures.JinNebel.Main
+  Conjectures.JinNebel.Kernel
+  Conjectures.JinNebel.KernelRec
+  Conjectures.JinNebel.KernelBound
+  Conjectures.JinNebel.KernelCert.K5to8
+  Conjectures.JinNebel.KernelCert.K9Header
+  Conjectures.JinNebel.KernelCert.K9s0
+  Conjectures.JinNebel.KernelCert.K9s1
+  Conjectures.JinNebel.KernelCert.K9s2
+  Conjectures.JinNebel.KernelCert.K9s3
+  Conjectures.JinNebel.KernelCert.K9s4
+  Conjectures.JinNebel.KernelCert.K9s5
+  Conjectures.JinNebel.KernelCert.K10Header
+  Conjectures.JinNebel.KernelCert.K10s0
+  Conjectures.JinNebel.KernelCert.K10s1
+  Conjectures.JinNebel.KernelCert.K10s2
+  Conjectures.JinNebel.KernelCert.K10s3
+  Conjectures.JinNebel.KernelCert.K10s4
+  Conjectures.JinNebel.KernelCert.K10s5
+  Conjectures.JinNebel.KernelCert.K10s6
+  Conjectures.JinNebel.KernelCert.K10s7
+  Conjectures.JinNebel.KernelCert
+  Conjectures.JinNebel.Concave
+  Conjectures.JinNebel.Analytic.Sinc
+  Conjectures.JinNebel.Analytic.Fourier
+  Conjectures.JinNebel.Analytic.SincProduct
+  Conjectures.JinNebel.Analytic.ProductReal
+  Conjectures.JinNebel.Analytic.Diff
+  Conjectures.JinNebel.Analytic.Phi
+  Conjectures.JinNebel.Analytic.Extract
+  Conjectures.JinNebel.Analytic.Binom
+  Conjectures.JinNebel.Analytic.Tails
+  Conjectures.JinNebel.Analytic.GaussTail
+  Conjectures.JinNebel.Analytic.SecondTail
+  Conjectures.JinNebel.Analytic.FarTail
+  Conjectures.JinNebel.Analytic.Slices
+  Conjectures.JinNebel.Analytic.Numerics
+  Conjectures.JinNebel.Analytic.Regime
+  Conjectures.JinNebel.Mid.Tools
+  Conjectures.JinNebel.Mid.GridCert
+  Conjectures.JinNebel.Mid.Assembly
+  Conjectures.JinNebel.Mid.Regime
+  Conjectures.JinNebel.Final
+  Conjectures.JinNebel
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
