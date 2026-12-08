@@ -588,3 +588,5 @@ jobs:
         run: python3 results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/verify.py
       - name: Check Micheli-Papikian Drinfeld isogeny stabilization lemmas and witnesses
         run: python3 results/micheli-papikian-drinfeld-isogeny-stabilization/verify.py
+      - name: Check Shramov Kourovka 21.121(b) p-Jordan exponent proof lemmas
+        run: python3 results/shramov-kourovka-21-121b-p-jordan/verify.py

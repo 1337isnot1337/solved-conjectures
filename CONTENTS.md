@@ -104,6 +104,12 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 | --- | --- | --- | --- |
 | [Micheli–Papikian’s Drinfeld isogeny stabilization conjecture](results/micheli-papikian-drinfeld-isogeny-stabilization/) | Proves Conjecture 3.10 of Micheli and Papikian ([arXiv:2604.17080](https://arxiv.org/abs/2604.17080)) in full generality for all ranks $`r \ge 2`$, all primes $`\mathfrak{p} \triangleleft \mathbb{F}_q[T]`$ of degree $`d \ge 1`$, and all prime powers $`q`$ (including wild $`p \mid r`$), showing that $`N(\phi,\psi) \le r`$ holds universally and is attained for every $`r \ge 2`$ and every $`\mathfrak{p}`$. | ⬜ Not formalized | [Proof](results/micheli-papikian-drinfeld-isogeny-stabilization/PROOF.md) · [Independent review and prior art](results/micheli-papikian-drinfeld-isogeny-stabilization/REVIEW.md) · [Exact verifier](results/micheli-papikian-drinfeld-isogeny-stabilization/verify.py) |
 
+## Finite subgroups and p-Jordan groups
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Shramov’s p-Jordan exponent conjecture (Kourovka 21.121(b))](results/shramov-kourovka-21-121b-p-jordan/) | Proves Problem 21.121(b) of *The Kourovka Notebook* (21st ed., 2026) in full unrestricted generality (modulo CFSG): if every finite $`p'`$-subgroup of a group $`\Gamma`$ contains an abelian subgroup of index at most $`J`$, then every finite subgroup $`G \le \Gamma`$ contains a characteristic abelian $`p'`$-subgroup of index at most $`C(p, J)\lvert G\rvert_p^3`$ (with $`C(p, 1) = 1`$). Consequently $`e(\Gamma) \le 3`$ for every $`p`$-Jordan group $`\Gamma`$, and exponent $`3`$ is attained whenever $`e(\Gamma) = 3`$. | ⬜ Not formalized | [Proof](results/shramov-kourovka-21-121b-p-jordan/PROOF.md) · [Independent review and prior art](results/shramov-kourovka-21-121b-p-jordan/REVIEW.md) · [Exact verifier](results/shramov-kourovka-21-121b-p-jordan/verify.py) |
+
 ## Ehrhart theory of graph edge polytopes
 
 | Result | Scope | Lean status | Evidence |
