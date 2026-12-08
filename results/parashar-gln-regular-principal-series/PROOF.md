@@ -310,7 +310,7 @@ For $`M \in M_n(\mathbb{F}_q)`$ and $`I_n + \varpi^{\ell-1} Y \in B \cap N`$ (so
 ```math
 \phi_M(I_n + \varpi^{\ell-1} Y) = \bar\psi(\mathop{\mathrm{tr}}(MY)),
 \qquad
-\chi(I_n + \varpi^{\ell-1} Y) = \prod_{i=1}^n \chi_i(1 + \varpi^{\ell-1} Y_{ii}) = \bar\psi\Bigl(\sum_{i=1}^n \bar c_i Y_{ii}\Bigr).
+\chi(I_n + \varpi^{\ell-1} Y) = \prod_{i=1}^n \chi_i(1 + \varpi^{\ell-1} Y_{ii}) = \bar\psi\bigl(\sum_{i=1}^n \bar c_i Y_{ii}\bigr).
 ```
 
 Since $`\bar\psi \in \widehat{\mathbb{F}_q}`$ is non-trivial, the $`\mathbb{F}_q`$-linear functional $`Y \mapsto \mathop{\mathrm{tr}}(MY) - \sum_{i=1}^n \bar c_i Y_{ii}`$ on $`\mathfrak{b}(\mathbb{F}_q)`$ lies in $`\ker(\bar\psi)`$ for all $`Y \in \mathfrak{b}(\mathbb{F}_q)`$ if and only if it is identically zero. Evaluating at $`Y = E_{ji}`$ ($`1 \le j < i \le n`$) gives $`M_{ij} = \mathop{\mathrm{tr}}(M E_{ji}) = 0`$ (so $`M \in \mathfrak{b}(\mathbb{F}_q)`$), and evaluating at $`Y = E_{ii}`$ ($`1 \le i \le n`$) gives $`M_{ii} = \bar c_i`$. Thus
@@ -350,7 +350,7 @@ Keep the notation $`m = \lfloor \ell/2 \rfloor`$, $`r = \ell - m = \lceil \ell/2
 (3) First check agreement on $`(I_G(\psi_\beta) \cap B) \cap K^+ = B \cap K^+`$. Any element of $`B \cap K^+`$ has the form $`y = I_n + \varpi^r Y`$ with $`Y \in \mathfrak{b}(\mathcal{O}_m)`$. Since both $`\beta`$ and $`Y`$ are upper triangular, $`\mathop{\mathrm{tr}}(\beta Y) = \sum_{i=1}^n c_i Y_{ii}`$ in $`\mathcal{O}_m`$, and hence by (3),
 
 ```math
-\psi_\beta(y) = \psi\Bigl(\varpi^r \sum_{i=1}^n c_i Y_{ii}\Bigr) = \prod_{i=1}^n \chi_i(1 + \varpi^r Y_{ii}) = \chi(y).
+\psi_\beta(y) = \psi\bigl(\varpi^r \sum_{i=1}^n c_i Y_{ii}\bigr) = \prod_{i=1}^n \chi_i(1 + \varpi^r Y_{ii}) = \chi(y).
 ```
 
 Therefore, if $`b_1 k_1 = b_2 k_2`$ with $`b_i \in I_G(\psi_\beta) \cap B`$ and $`k_i \in K^+`$, then $`b_2^{-1} b_1 = k_2 k_1^{-1} \in B \cap K^+`$, so $`\chi(b_2^{-1} b_1) = \psi_\beta(k_2 k_1^{-1})`$ and hence $`\chi(b_1)\psi_\beta(k_1) = \chi(b_2)\psi_\beta(k_2)`$. Thus $`\mu_\chi`$ is well defined.
@@ -503,7 +503,7 @@ Therefore $`\Phi \colon \rho_\chi \xrightarrow{\sim} I(\chi)_{\mathrm{reg}}`$ is
 It remains to verify the closed-form dimension formula in part (3). Let $`\lambda_1, \dots, \lambda_s \in \mathbb{F}_q`$ be the distinct values appearing among $`\bar c_1, \dots, \bar c_n`$, with multiplicities $`m_1, \dots, m_s \ge 1`$ ($`\sum_{j=1}^s m_j = n`$). By (4), $`s`$ equals the number of distinct characters among $`\chi_1|_{1 + \varpi^{\ell-1}\mathcal{O}_\ell}, \dots, \chi_n|_{1 + \varpi^{\ell-1}\mathcal{O}_\ell}`$. Since $`\bar\beta`$ is regular (Lemma 4(1)), its minimal polynomial equals its characteristic polynomial $`\prod_{j=1}^s (t - \lambda_j)^{m_j}`$, so by the Chinese Remainder Theorem,
 
 ```math
-\mathbb{F}_q[\bar\beta] \cong \mathbb{F}_q[t]/\Bigl(\prod_{j=1}^s (t - \lambda_j)^{m_j}\Bigr) \cong \prod_{j=1}^s \mathbb{F}_q[t]/\bigl((t - \lambda_j)^{m_j}\bigr).
+\mathbb{F}_q[\bar\beta] \cong \mathbb{F}_q[t]/\bigl(\prod_{j=1}^s (t - \lambda_j)^{m_j}\bigr) \cong \prod_{j=1}^s \mathbb{F}_q[t]/\bigl((t - \lambda_j)^{m_j}\bigr).
 ```
 
 In each local factor $`\mathbb{F}_q[t]/((t - \lambda_j)^{m_j})`$, an element is a unit iff its constant term in $`(t - \lambda_j)`$ is nonzero, giving $`q^{m_j - 1}(q - 1)`$ units. Hence
