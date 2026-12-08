@@ -1,0 +1,54 @@
+name: Lean prebuild stage
+on:
+  workflow_call:
+    inputs:
+      shard:
+        description: Zero-based index in the four sequential prebuild stages
+        required: true
+        type: number
+jobs:
+  prebuild:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    env:
+      LEAN_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: lean
+          use-github-cache: false
+          build: false
+          test: false
+          lint: false
+      - name: Select preceding stage
+        id: previous
+        env:
+          SHARD: ${{ inputs.shard }}
+        run: |
+          case "$SHARD" in 0|1|2|3) ;; *) exit 1 ;; esac
+          echo "shard=$((SHARD - 1))" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        if: ${{ inputs.shard > 0 }}
+        with:
+          name: lean-prebuild-${{ github.run_id }}-${{ steps.previous.outputs.shard }}
+          path: ${{ runner.temp }}/lean-prebuild
+      - name: Restore project build
+        if: ${{ inputs.shard > 0 }}
+        run: tar -xf "$RUNNER_TEMP/lean-prebuild/build.tar" -C lean
+      - name: Build sequential project shard
+        env:
+          SHARD: ${{ inputs.shard }}
+        run: scripts/verify_lean.sh --prebuild-shard "$SHARD" 4
+      # Archive only project outputs; each runner fetches its own Mathlib cache.
+      - name: Archive project build
+        run: tar -cf "$RUNNER_TEMP/build.tar" -C lean .lake/build
+      # A failed-job rerun reuses successful stages from this same run.
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lean-prebuild-${{ github.run_id }}-${{ inputs.shard }}
+          path: ${{ runner.temp }}/build.tar
+          if-no-files-found: error
+          overwrite: true
+          retention-days: 2
+          compression-level: 0
