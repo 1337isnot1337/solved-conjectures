@@ -382,7 +382,7 @@ def sync_mission(client, mission, revision, matches, fields, collection_path, me
         if any(stored.get(key) != value for key, value in payload.items()):
             row = client.request(f"{path}/items", "POST", payload)
         ids[item_name] = row["id"]
-    updates = {"main_item_id": ids[mission["goal"]], "item_order": list(ids.values())}
+    updates = {"goal_item_ids": [ids[mission["goal"]]], "item_order": list(ids.values())}
     for key in ("description", "mission_type"):
         if proposal.get(key) != meta[key]:
             updates[key] = meta[key]

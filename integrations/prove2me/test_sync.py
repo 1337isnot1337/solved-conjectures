@@ -33,7 +33,7 @@ class FakePlatform:
         if path == "/mission-proposals":
             assert method == "POST" and self.proposal is None
             self.proposal = body | {"id": "p", "status": "Draft", "fields": [{"id": "f"}],
-                                    "items": [], "item_order": [], "main_item_id": None}
+                                    "items": [], "item_order": [], "goal_item_ids": []}
             response = self.proposal
         elif path == "/mission-proposals/p/items":
             assert method == "POST"
@@ -51,6 +51,7 @@ class FakePlatform:
                 items.append(response)
         elif path == "/mission-proposals/p":
             if method == "PATCH":
+                assert "main_item_id" not in body, "retired goal field"
                 self.proposal.update(body)
             response = self.proposal
         elif path == "/collections/example/missions":
@@ -86,7 +87,7 @@ class SyncTests(unittest.TestCase):
                 ids = [item["id"] for item in platform.proposal["items"]]
                 self.assertEqual(len(ids), 2)
                 self.assertEqual(platform.proposal["item_order"], ids)
-                self.assertEqual(platform.proposal["main_item_id"], ids[-1])
+                self.assertEqual(platform.proposal["goal_item_ids"], [ids[-1]])
                 self.assertEqual(platform.writes.count(("POST", "/mission-proposals")), 1)
                 self.assertEqual(platform.writes.count(("POST", "/mission-proposals/p/items")), 2)
                 platform.writes.clear()
