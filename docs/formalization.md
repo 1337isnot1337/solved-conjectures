@@ -1901,3 +1901,7 @@ Partial Lean verification: for every positive block length, a positive repeatabl
 ## Gravgaard–Lee’s mixed upper/lower Lüroth conjecture
 
 Partial Lean verification: exact genuine-series endpoint bounds and upper sum inclusion, all linked one-step interval refinements, and actual bounded-digit cylinder containment/compactness are checked. The [scope report](../results/gravgaard-lee-upper-lower-luroth/FORMALIZATION.md) identifies the remaining nonzero-tail repair, reverse inclusion and modulo-one conclusion. The [five-module closure receipt](verification/lean-gravgaard-lee-upper-lower-20261124-162051/receipt.json) records strict builds, the all-owned/private axiom audit and stock kernel replay. This does not repeat or recount the separate already verified mixed-(3,4) or large-digit conjectures.
+
+## Erdős–Selfridge least-common-multiple witnesses
+
+Lean proves the binomial witness condition from interval digit tests and Mathlib’s Lucas congruence. All 448 rows of the published witness file and the small-index computation give exactly three exceptions through index 100,000. Separate lemmas verify the coverage and geometry of the finite-sieve blocks and turn the integer margin into a bound on the scaled discrepancy. [Scope and commands](../research/erdos-1095-uniform-lcm/README.md#lean-interval-certificate-checkpoint).

@@ -869,3 +869,7 @@ The full verification receipts are collected in [Lean verification checkpoints, 
 ## Hartke–Stolee–West–Yancey matching-excess conjecture
 
 [Read checkpoint](lean-checkpoints-2.md#hartkestoleewestyancey-matching-excess-conjecture).
+
+## Erdős–Selfridge least-common-multiple witnesses
+
+Research checkpoint. Lean checks all 448 witness rows and classifies the bound through index 100,000, with exactly the exceptions 2, 3 and 6. It also checks the 740 finite-sieve blocks and the arithmetic consequence of the integer margin. The sieve estimates and witness-existence argument beyond 100,000 remain open formalization tasks. [Scope and commands](../research/erdos-1095-uniform-lcm/README.md#lean-interval-certificate-checkpoint).
