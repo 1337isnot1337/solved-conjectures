@@ -36,6 +36,18 @@ Take $`G=\mathbb F_p`$, $`n=\lceil\log_2p\rceil`$, $`a_i=x^{i-1}`$ and $`Q=\ln p
 ```
 For instance $`L=\sqrt{Q/E}`$ gives a deficit of at most $`O(\sqrt{EQ})`$ in the logarithm of the count. For each fixed $`\lambda>0`$ the finite-source edge theorem shows that every nonzero channel eventually has $`\ell(h)>p^{-2\lambda}`$ on this same sequence. Thus the interval $`(p^{-2\lambda},E e^{-L}]`$ itself must contain $`p^{1-o(1)}`$ frequencies. Its upper endpoint is small relative to $`E`$ and can still grow in absolute terms. A uniform power saving for the total collision at the original width remains open. [Fixed polynomial-width edge and original binary growth](the-sharp-outer-edge-of-binary-affine-transmission.md#what-the-edge-determines-about-the-original-binary-word)
 
+## Every nonzero residue is a product of two frequencies in the band
+
+Under the hypotheses of (2), fix $`\lambda>0`$, set $`s=Ee^{-L}`$ and take $`t=\lceil e^{2L}\rceil`$. For all sufficiently large primes, **each** $`y\in\mathbb F_p^\times`$ has at least $`(p-1)e^{-8CEL}/2=p^{1-o(1)}`$ ordered representations $`hh'=y`$ with both losses in $`(p^{-2\lambda},s]`$. Here $`C\ge1`$ is any absolute constant valid in the first inequality of (1).
+
+Indeed $`F(h)^t=\sum_v c_v e^{2\pi i v h/p}`$ with $`c_v\ge0`$, $`\sum_v c_v=1`$ and $`c_0=Z(t)`$, since the integer power is the Fourier transform of a sum of independent word differences. In the mean of $`F(h)^t F(y/h)^t`$ over $`h\ne0`$, the pair of zero indices contributes $`Z(t)^2`$. Each unnormalized character sum with just one nonzero index equals $`-1`$. With both indices nonzero, Weil's Kloosterman bound gives absolute value at most $`2\sqrt p`$, uniformly in $`y`$. Outside the two upper loss cutoffs the product weight is at most $`e^{-ts}`$, since one factor already has that bound. Thus the fraction of ordered representations satisfying both upper cutoffs is at least
+```math
+ Z(t)^2-\frac{2\sqrt p}{p-1}-e^{-ts}.                                  \tag{3}
+```
+For $`L\ge1`$, (1) gives $`Z(t)^2\ge e^{-8CEL}`$, and $`ts\ge E e^L`$. Since $`E\ge\ln2`$, $`L\to\infty`$ and $`EL=o(\ln p)`$, the two errors together are eventually at most half this lower bound. The edge exclusion following (2) gives the lower cutoff for both factors. [Weil's Kloosterman bound and the two-frequency expansion](multiplicative-windows-and-products-of-small-prime-cycle-frequencies.md#which-residues-can-two-small-modes-represent)
+
+The same band occupies at least $`|I|e^{-4CEL}/2`$ positions in every multiplicative interval $`I=\{w g^j:0\le j<m\}`$ with $`w,g\ne0`$ and $`p^\delta\le m\le\mathop{\mathrm{ord}}_p(g)`$, for each fixed $`0<\delta<1`$. The additive character means on such an interval are $`O_\delta(p^{-c(\delta)})`$ at nonzero indices with $`c(\delta)>0`$. Expanding the single factor $`F^t`$ gives a mean at least $`Z(t)-O_\delta(p^{-c(\delta)})`$ and removing losses above $`s`$ costs at most $`e^{-ts}`$. [Character means on multiplicative windows](multiplicative-windows-and-products-of-small-prime-cycle-frequencies.md#heat-averages-on-multiplicative-windows)
+
 ## The cost in the two parameters
 
 Let $`t,d`$ be positive integers, $`B=2t+1`$, and take the $`d`$ steps $`1,B,\ldots,B^{d-1}`$ modulo any prime $`p>2t B^d`$. For an equality between sums of $`t`$ words all signed coefficients lie between $`-t`$ and $`t`$. No wrap is possible, and reduction at the lowest nonzero base-$`B`$ digit excludes every nontrivial relation. Independence of the $`d`$ coordinates gives the exact values
