@@ -580,3 +580,5 @@ jobs:
         run: |
           python3 results/cardon-zero-sector/verify.py
           python3 docs/rank-six-power-ranks/verify.py --max-exponent 100
+      - name: Check Parashar's regular constituent conjecture across 19 GL_n(O_l) families
+        run: python3 results/parashar-gln-regular-principal-series/verify.py
