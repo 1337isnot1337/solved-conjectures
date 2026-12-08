@@ -307,11 +307,10 @@ jobs:
         run: |
           python3 results/fan-tringali-power-monoid-lengths/check.py
           python3 results/burstein-a218225-enumeration/check.py
-      - name: Replay leaf types, interior Ehrhart counts, and pinnacle paths
+      - name: Replay leaf types and interior Ehrhart counts
         run: |
           python3 results/chappelon-ramirez-stamate-leaf-type/check.py
           python3 results/ferroni-higashitani-early-interior-ehrhart/verify.py
-          python3 docs/verification/gessel-zhuang-20261124/check-path.py
       - name: Check matching excess via literal graph witnesses
         run: python3 results/hartke-stolee-west-yancey-matching-excess/verify.py
       - name: Certify the plane-partition Fourier sign over exact rational boxes
@@ -581,3 +580,19 @@ jobs:
         run: |
           python3 results/cardon-zero-sector/verify.py
           python3 docs/rank-six-power-ranks/verify.py --max-exponent 100
+      - name: Check Parashar's regular constituent conjecture across 19 GL_n(O_l) families
+        run: python3 results/parashar-gln-regular-principal-series/verify.py
+      - name: Check Ferroni-Higashitani edge-polytope Ehrhart positivity counterexamples
+        run: python3 results/ferroni-higashitani-edge-polytope-ehrhart/verify.py
+      - name: Check Akbari-Ghandehari-Hadian-Mohammadian commuting-graph proof lemmas
+        run: python3 results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/verify.py
+      - name: Check Micheli-Papikian Drinfeld isogeny stabilization lemmas and witnesses
+        run: python3 results/micheli-papikian-drinfeld-isogeny-stabilization/verify.py
+      - name: Check Shramov Kourovka 21.121(b) p-Jordan exponent proof lemmas
+        run: python3 results/shramov-kourovka-21-121b-p-jordan/verify.py
+      - name: Check Bogo-Li Pi_17 partial Hasse self-reciprocity and p=31327 degree drop
+        run: python3 results/bogo-li-pi17-partial-hasse/verify.py
+      - name: Check Djellout-Yang Hayashi-Yoshida LDP counterexample bounds
+        run: python3 results/djellout-yang-hayashi-yoshida-ldp/verify.py
+      - name: Check Filipin-Fujita-Jurasic triangular D(n)-quadruple proof bounds and cases
+        run: python3 results/filipin-fujita-jurasic-triangular-dn-quadruples/verify.py

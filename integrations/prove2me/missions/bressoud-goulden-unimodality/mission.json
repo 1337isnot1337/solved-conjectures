@@ -1,0 +1,43 @@
+{
+  "name": "Bressoud–Goulden tournament-word unimodality counterexample",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics"
+  ],
+  "description": "description.md",
+  "goal": "Prove2MeBressoudGoulden.not_conjecture",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeBressoudGoulden",
+      "title": "Tournament statistics and coefficient unimodality",
+      "file": "Definitions/Def_Prove2MeBressoudGoulden.lean",
+      "natural_language_statement": "Words have prescribed multiplicities. Each pair of letters contributes its inversion and major-index statistics on the induced subword. Unimodality means that coefficients weakly increase to an index and weakly decrease thereafter. [Original question](https://doi.org/10.1090/S0002-9947-1985-0797055-8) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/results/bressoud-goulden-unimodality/PROOF.md) · [Verification](https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/results/bressoud-goulden-unimodality/verification/receipt.json) · [Lean development](https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/lean/Conjectures/BressoudGoulden.lean)",
+      "source": "D. M. Bressoud and I. P. Goulden, Constant term identities extending the q-Dyson theorem (1985), section 3, p. 216, https://doi.org/10.1090/S0002-9947-1985-0797055-8",
+      "tags": [
+        "combinatorics",
+        "permutations",
+        "unimodality"
+      ],
+      "readback": "definitions-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "167e21310f37e8ed831732220eeb7aa06f2356575ff8187e37217c6a38d14936"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeBressoudGoulden.not_conjecture",
+      "title": "Failure of joint unimodality",
+      "file": "missions/bressoud-goulden-unimodality/goal.lean",
+      "natural_language_statement": "There is a tournament and a choice of multiplicities for which at least one of the two generating polynomials fails unimodality. The written and formal counterexample uses inversions. [Original question](https://doi.org/10.1090/S0002-9947-1985-0797055-8) · [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/results/bressoud-goulden-unimodality/PROOF.md) · [Verification](https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/results/bressoud-goulden-unimodality/verification/receipt.json) · [Lean development](https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/lean/Conjectures/BressoudGoulden.lean)",
+      "source": "D. M. Bressoud and I. P. Goulden, Constant term identities extending the q-Dyson theorem (1985), section 3, p. 216, https://doi.org/10.1090/S0002-9947-1985-0797055-8",
+      "tags": [
+        "combinatorics",
+        "permutations",
+        "unimodality"
+      ],
+      "readback": "goal-readback.md",
+      "readback_model": "Codex independent mission auditor",
+      "readback_sha256": "74cf2dd44d1e88c68e0d971d9a0b77980c1f4265848ccde07f31cde67eb1fb73"
+    }
+  ]
+}

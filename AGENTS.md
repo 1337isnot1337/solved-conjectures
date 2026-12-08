@@ -82,3 +82,5 @@ If the exact conjecture is already resolved, keep its original catalogue row, at
 - When adding or revising a result, update the compact index in `README.md`, its full entry in `CONTENTS.md`, its landing page, and the verification workflow and guide where relevant. Preserve precise scope and distinguish partial formalization from a complete result.
 - Use fenced `math` blocks for display equations. Use GitHub's dollar-backtick syntax for inline formulas containing Markdown punctuation. GitHub Preview prints `\(…\)` and `\[…\]` as text. For proof and supporting Markdown edits, run `python3 scripts/check_lean_docs.py` and `python3 scripts/check_github_math.py --changed-since origin/main` on the committed candidate. Write named operators as `\mathop{\mathrm{...}}` and use `\lt` when a less-than sign immediately precedes a letter.
 - Keep repository descriptions and citation metadata count-free. Record collection-level changes in `HISTORY.md`; use `docs/lean-status.md` for checked formalization status.
+
+<!-- Do not re-add Gessel–Zhuang Conjectures 7.2 and 7.3. -->
