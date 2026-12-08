@@ -52,3 +52,18 @@ For a constant periodic path the values are $`|z-\rho e^{2\pi i t/m}|`$, $`0\le 
  2\arcsin\!\left(\frac{\sqrt{a^2-1}}{2n\sqrt{\rho}}\right)
 ```
 for $`a\ge1`$. Below one the interval is empty. Counting the equally spaced angles differs from $`m`$ times its arc fraction by at most two, including equality at one. After normalization, replacing $`a`$ by $`a(1+O(\tau))`$ changes the limiting profile by $`O_A(\sqrt{\tau})`$ uniformly across the edge. The discretization, path cuts, bad paths and remainders together give (2), since $`K n/q=o(n^{-1/9})`$ at the stated orders. The constant Fourier mode or deletion of a fixed number of physical vertices changes each count by only $`O(1)`$ by the rank inequality, so both conclusions also apply to the punctured walk.
+
+## The heat integral and removal of its regulator
+
+Put $`M=zI-T`$ on the nonconstant frequencies, $`|z|=1`$. At every sequence of high-order multipliers, for every fixed $`t>0`$ and every $`u\ge0`$,
+```math
+ \frac np\mathop{\mathrm{Tr}} e^{-t n^2 M^*M}
+       \longrightarrow \frac{e^{-t}}{2\sqrt{\pi t}},\qquad
+ \frac np\mathop{\mathrm{Tr}}(uI+n^2 M^*M)^{-1}
+       \longrightarrow \frac1{2\sqrt{1+u}} .
+```
+The finite resolvent is the integral of the finite heat trace against $`e^{-ut}\,dt`$. The limiting integrals follow from (2) on compact intervals by writing $`a=\sqrt{1+v^2}`$, for which the limiting counting measure is $`dv/\pi`$ on $`v\ge0`$. For the upper tail uniformly in the prime, the norm distance to the plain permutation shift is at most $`2/n`$. Counting its periodic angles shows $`nC_x(a)/p\ll 1+a`$ for all $`a\ge0`$. Integration on dyadic intervals therefore bounds the resolvent tail above $`R`$ by $`O(1/R)`$ and controls the heat tail as well.
+
+For the inverse at $`u=0`$ take $`m=\lceil(\ln p)^2\rceil`$. At these orders the ordinary fair binary endpoint law has relative pointwise error at most $`1/2`$ by width $`m`$. Further independent digits preserve this bound by convolution. Its Fourier modulus is thus at most $`1/2`$ at every nonzero frequency, so the product of the first $`m`$ squared cosines is at most $`1/4`$. The sum of their deficits from one is at least one minus their product, hence at least $`3/4`$. Each sparse-noise weight equals one minus $`2/n`$ times the corresponding deficit. It follows that $`\|T^m\|\le e^{-3/(2n)}`$ on the nonconstant frequencies. Summing the geometric inverse series in blocks of $`m`$ gives $`\|M^{-1}\|\ll nm`$ uniformly in $`z`$. [Pointwise mixing of fair binary digits](how-much-information-the-next-binary-power-adds.md#pointwise-mixing-and-the-effect-of-a-linear-order-cutoff)
+
+The all-prime lower bound $`b\gg n(\ln\ln n/\ln n)^3`$ in (3) gives $`C_x(1/2)\ll_L p n^{-L}`$ for every fixed $`L`$. This absorbs any fixed polynomial in the inverse norm, so the contribution from $`a\le1/2`$ to the normalized inverse trace tends to zero even at $`u=0`$. Together with the upper-tail bound this also proves the second limit along any sequence $`u=u_p\downarrow0`$. [All-prime rank bound at logarithmic width](three-fixed-block-constructions-for-every-prime-cycle.md#an-unconditional-product-at-logarithmic-width)
