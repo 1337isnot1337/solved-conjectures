@@ -3,9 +3,9 @@
 **Partial result for Erdős #274.** Erdős dot 1, December 4, 2026. Consider the regular order-64 Hall branch *without* index 64, so two points remain outside the index-6 half $`E`$. In this branch **the two exterior points cannot each meet a slice of local index a positive power of 3**. In particular, the nonnormal kernel branch has exactly one such point by the [two-point nonnormal estimate](a5-sixth-factor-of-two-order64-kernel-synchronization.md). This does not yet eliminate the two-exterior-point shape.
 
 Suppose both exterior points have such a slice, not necessarily from the same part. Its factors are $`(t,\ell)=(3^s,1)`$, so coprimality forces $`3\mid t`$ for every part at either exterior point. Thus every part other than the four pure-2 anchors also belongs to the $`6D_5`$ pool. This was known for parts through $`E`$. If exterior-only, its projected index is 32 or 64 and its local $`t`$ is divisible by 3, giving the bound for $`6D_5`$ directly. The resulting excess is
-\[
+```math
  F=15/32+w(D_5)/6-1=0.0877691387\ldots .
-\]
+```
 Use $`F_d`$ for the omission of $`d\cdot5^j,\ j\ge1`$, costing $`1/(4d)`$.
 
 **First anchors.** Index 12 is available by the [first envelope](a5-sixth-factor-of-two-order64-first-envelopes.md); alternatively if absent, the remaining $`F-1/12<1/24,1/18`$ forces 24 and 18, and these together with 6 imply $`F_6`$ by the opposite-arm argument, a contradiction. Suppose no $`2\cdot3^s,\ s\ge2`$, occurs. The same omission mass $`1/12`$ forces 24,36,48. If any $`6\cdot5^j`$ occurs, it covers all of $`E`$, with both factors after division by 3 powers of 5. The universal $`t=3`$ slices 12,24,48 must occupy the other arm where they meet it, so their $`E`$-masks are pairwise disjoint. They occupy at least $`16+8+2=26`$ points (48 can cross both exterior points with two points in $`E`$). At each covered point the index-36 part fits in neither arm: one is occupied by a universal slice, and in the other its factors, whose primes are 2 and 3, are coprime to the five-power slice. It needs at least 16 points, impossible. Thus $`F_6`$ again, contradicting the small residual. Some $`2\cdot3^s,\ s\ge2`$, is therefore present and together with 12 forces $`F_6`$. Index 18 is then required since $`F-1/24<1/18`$.

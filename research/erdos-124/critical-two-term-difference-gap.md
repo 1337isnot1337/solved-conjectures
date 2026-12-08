@@ -37,9 +37,9 @@ coin cannot fill the gap between that mass and $x$.
 Thus no reserved coin lies in $(C_0x(\log x)^{-\tau},x)$
 at these cuts, for a fixed $C_0$. Put $W=\log\log x$ and
 take the interior band
-$$
+```math
  I_x=[x e^{-2\tau W/3},\ x e^{-\tau W/3}].
-$$
+```
 
 Both parents below the genuine gap have weighted total too
 small to reach $I_x$: the coefficients grow only as $O(W^\xi)$.
@@ -56,10 +56,10 @@ parents remains.
 Write the parents as $d^j,b^k$ and the positive coefficients
 as $u,v$. A nonzero difference in $I_x$ gives a nonzero
 logarithm form
-$$
+```math
  \Lambda=\log(u/v)+j\log d-k\log b,\qquad
  |\Lambda|\ll (x/P)e^{-\tau W/3}.
-$$
+```
 Indeed the two weighted terms are nearly equal and their maximum
 is at least $P$. The logarithmic height of $u/v$ is
 $O(1+\log\log\log P)$ and $j,k=O_D(\log P)$.

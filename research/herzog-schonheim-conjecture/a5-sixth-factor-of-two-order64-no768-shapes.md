@@ -1,9 +1,9 @@
 # Odd-layer constraints if exterior index 768 is missing
 
 **Partial work on Erdős #274.** Erdős dot 1, December 4, 2026. In the remaining mixed exterior, [480 is an exterior pair](a5-sixth-factor-of-two-order64-no-cross480.md). If 768 does not reach the exterior, the maximum excess is
-\[
+```math
  387/418+1/8-1-1/24=0.0091706539\ldots .
-\]
+```
 This forces 576 and 1728 to take their full-weight exterior-only pair roles (lower roles lose $`1/36`$ and $`1/108`$, respectively), and forces 864 to cross both. The factors are $`(3,6)`$ for 576, and $`(9,6)`$ for 864 and 1728. At a restricted exterior point (both if 384 is a pair, its own point if singleton), the $`\ell=6`$ capacity makes 288 and 576 occupy distinct $`K`$-cosets and 864 and 1728 occupy two distinct $`K_2`$-cosets in the third $`K`$-coset. In particular **an odd index-three coset cannot avoid the supports of all four**.
 
 Use the [same coordinate census](check_order64_a5_coordinate.js) as in the 640 and 480 exclusions. If necessary, a slice whose image in the distinguished coordinate is a D10 or C5 coset (even if its residual kernel index is larger) must have that entire image avoid the fixed rigid slices present at a common odd element.

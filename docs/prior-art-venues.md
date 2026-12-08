@@ -2,7 +2,7 @@
 
 Before claiming a target, and again before publishing, check every venue on this page for an earlier resolution of the exact statement. Earlier resolutions of this collection's targets have mostly turned up here, not in journals or arXiv title searches. When an audit finds a miss in a venue that is not listed, add the venue.
 
-The audits behind this list are the [26 November audit](https://github.com/1337isnot1337/solved-conjectures/pull/891) and the [29 November audit](verification/prior-art-audit-20261129/README.md). The withdrawals are recorded in [HISTORY.md](../HISTORY.md).
+The audits behind this list are the [26 November audit](https://github.com/1337isnot1337/solved-conjectures/pull/891) and the [29 November audit](https://github.com/1337isnot1337/solved-conjectures/blob/fdcadba9e2d3bb31449c6b0f34ab299ad7bcf964/docs/verification/prior-art-audit-20261129/README.md). The withdrawals are recorded in [HISTORY.md](../HISTORY.md).
 
 ## Venues where earlier resolutions were found
 

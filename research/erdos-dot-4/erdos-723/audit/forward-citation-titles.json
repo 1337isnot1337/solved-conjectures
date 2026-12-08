@@ -1,0 +1,1276 @@
+{
+  "openalex-bruckryser1949-1.json": {
+    "total_reported": 366,
+    "retained_page": [
+      {
+        "id": "https://openalex.org/W2069903885",
+        "doi": "https://doi.org/10.1016/0012-365x(75)90040-0",
+        "title": "Balanced incomplete block designs and related designs",
+        "publication_year": 1975
+      },
+      {
+        "id": "https://openalex.org/W2169821423",
+        "doi": "https://doi.org/10.1007/bf02579174",
+        "title": "On the combinatorial problems which I would most like to see solved",
+        "publication_year": 1981
+      },
+      {
+        "id": "https://openalex.org/W2104795888",
+        "doi": "https://doi.org/10.1016/s1385-7258(66)50038-5",
+        "title": "Equilateral point sets in elliptic geometry",
+        "publication_year": 1966
+      },
+      {
+        "id": "https://openalex.org/W2034645676",
+        "doi": "https://doi.org/10.1214/aoms/1177705047",
+        "title": "The Existence and Construction of Balanced Incomplete Block Designs",
+        "publication_year": 1961
+      },
+      {
+        "id": "https://openalex.org/W2029700997",
+        "doi": "https://doi.org/10.2140/pjm.1965.15.319",
+        "title": "Character sums and difference sets",
+        "publication_year": 1965
+      },
+      {
+        "id": "https://openalex.org/W2048958542",
+        "doi": "https://doi.org/10.1007/bf01111042",
+        "title": "Planes of ordern with collineation groups of ordern 2",
+        "publication_year": 1968
+      },
+      {
+        "id": "https://openalex.org/W4404347940",
+        "doi": "https://doi.org/10.22331/q-2026-04-01-2051",
+        "title": "Mutually Unbiased Bases in Composite Dimensions – A Review",
+        "publication_year": 2026
+      },
+      {
+        "id": "https://openalex.org/W1989957326",
+        "doi": "https://doi.org/10.4153/cjm-1989-049-4",
+        "title": "The Non-Existence of Finite Projective Planes of Order 10",
+        "publication_year": 1989
+      },
+      {
+        "id": "https://openalex.org/W2002688185",
+        "doi": "https://doi.org/10.1007/s10701-005-9008-x",
+        "title": "Quantum Measurements and Finite Geometry",
+        "publication_year": 2006
+      },
+      {
+        "id": "https://openalex.org/W1980559176",
+        "doi": "https://doi.org/10.2140/pjm.1963.13.421",
+        "title": "Finite nets. II. Uniqueness and imbedding",
+        "publication_year": 1963
+      },
+      {
+        "id": "https://openalex.org/W2034159266",
+        "doi": "https://doi.org/10.1007/bf01111249",
+        "title": "Determinantenabschätzungen für binäre Matrizen",
+        "publication_year": 1964
+      },
+      {
+        "id": "https://openalex.org/W2580476827",
+        "doi": "https://doi.org/10.37236/37",
+        "title": "Dynamic Cage Survey",
+        "publication_year": 2011
+      },
+      {
+        "id": "https://openalex.org/W1975791410",
+        "doi": "https://doi.org/10.1090/s0002-9947-1955-0069791-3",
+        "title": "Difference Sets in a Finite Group",
+        "publication_year": 1955
+      },
+      {
+        "id": "https://openalex.org/W2313978960",
+        "doi": "https://doi.org/10.2307/2372469",
+        "title": "Finite Fano Planes",
+        "publication_year": 1956
+      },
+      {
+        "id": "https://openalex.org/W1982979061",
+        "doi": "https://doi.org/10.1090/s0002-9904-1960-10494-6",
+        "title": "Matrices of zeros and ones",
+        "publication_year": 1960
+      },
+      {
+        "id": "https://openalex.org/W7168405632",
+        "doi": "https://doi.org/10.48550/arxiv.2607.12933",
+        "title": "Large sets of mutually orthogonal quantum Latin squares",
+        "publication_year": 2026
+      },
+      {
+        "id": "https://openalex.org/W7169872914",
+        "doi": "https://doi.org/10.48550/arxiv.2607.16854",
+        "title": "Linear Turán Numbers of Uniform Hypertrees",
+        "publication_year": 2026
+      },
+      {
+        "id": "https://openalex.org/W1971534380",
+        "doi": "https://doi.org/10.1080/00029890.1991.12000759",
+        "title": "The Search for a Finite Projective Plane of Order 10",
+        "publication_year": 1991
+      },
+      {
+        "id": "https://openalex.org/W4251007617",
+        "doi": "https://doi.org/10.1007/b97564",
+        "title": "Combinatorial Designs",
+        "publication_year": 2004
+      },
+      {
+        "id": "https://openalex.org/W1202140774",
+        "doi": "https://doi.org/10.1017/cbo9781316257449",
+        "title": "Finite Geometry and Combinatorial Applications",
+        "publication_year": 2015
+      },
+      {
+        "id": "https://openalex.org/W1519252437",
+        "doi": "https://doi.org/10.1215/ijm/1255455261",
+        "title": "Finite Hjelmslev planes",
+        "publication_year": 1959
+      },
+      {
+        "id": "https://openalex.org/W2033017299",
+        "doi": "https://doi.org/10.1214/aoms/1177728978",
+        "title": "On some Theorems in Combinatorics Relating to Incomplete Block Designs",
+        "publication_year": 1953
+      },
+      {
+        "id": "https://openalex.org/W2006490784",
+        "doi": "https://doi.org/10.1214/aoms/1177729485",
+        "title": "On the Structure of Balanced Incomplete Block Designs",
+        "publication_year": 1952
+      },
+      {
+        "id": "https://openalex.org/W2329735031",
+        "doi": "https://doi.org/10.4153/cjm-1951-050-8",
+        "title": "Cyclic Incidence Matrices",
+        "publication_year": 1951
+      },
+      {
+        "id": "https://openalex.org/W7140572785",
+        "doi": "https://doi.org/10.37236/14471",
+        "title": "On Cages and Choosing with Symmetries",
+        "publication_year": 2026
+      },
+      {
+        "id": "https://openalex.org/W2157511295",
+        "doi": "https://doi.org/10.1109/18.370117",
+        "title": "Constructions for optimal constant weight cyclically permutable codes and difference families",
+        "publication_year": 1995
+      },
+      {
+        "id": "https://openalex.org/W2030430467",
+        "doi": "https://doi.org/10.1002/jcd.20170",
+        "title": "A survey on the existence ofG‐Designs",
+        "publication_year": 2007
+      },
+      {
+        "id": "https://openalex.org/W2049225286",
+        "doi": "https://doi.org/10.1070/rm1965v020n01abeh004140",
+        "title": "SYSTEMS OF QUASIGROUPS WITH GENERALIZED IDENTITIES",
+        "publication_year": 1965
+      },
+      {
+        "id": "https://openalex.org/W2006915904",
+        "doi": "https://doi.org/10.1090/s0002-9939-1959-0109789-9",
+        "title": "Construction of Some Sets of Mutually Orthogonal Latin Squares",
+        "publication_year": 1959
+      },
+      {
+        "id": "https://openalex.org/W2009092607",
+        "doi": "https://doi.org/10.1007/bf01187393",
+        "title": "Verallgemeinerungen von Transitivitätsklassen endlicher projektiver Ebenen",
+        "publication_year": 1958
+      },
+      {
+        "id": "https://openalex.org/W2028838186",
+        "doi": "https://doi.org/10.1090/s0002-9904-1960-10439-9",
+        "title": "Matrices of rational integers",
+        "publication_year": 1960
+      },
+      {
+        "id": "https://openalex.org/W1998398329",
+        "doi": "https://doi.org/10.1090/s0002-9947-1955-0073566-9",
+        "title": "Planar Division Neo-Rings",
+        "publication_year": 1955
+      },
+      {
+        "id": "https://openalex.org/W2058718802",
+        "doi": "https://doi.org/10.1090/s0002-9939-1950-0036732-5",
+        "title": "A Note on a Combinatorial Problem",
+        "publication_year": 1950
+      },
+      {
+        "id": "https://openalex.org/W2064353781",
+        "doi": "https://doi.org/10.1090/s0002-9947-1957-0093730-4",
+        "title": "Collineations and Generalized Incidence Matrices",
+        "publication_year": 1957
+      },
+      {
+        "id": "https://openalex.org/W7141717601",
+        "doi": "https://doi.org/10.30970/ms.65.1.74-96",
+        "title": "Linear Geometry: flats, ranks, regularity, parallelity",
+        "publication_year": 2026
+      },
+      {
+        "id": "https://openalex.org/W7163741593",
+        "doi": "https://doi.org/10.1007/978-3-032-27732-9_2",
+        "title": "Bounds on Linear Turán Number for Trees",
+        "publication_year": 2026
+      },
+      {
+        "id": "https://openalex.org/W2103350111",
+        "doi": "https://doi.org/10.1088/1464-4266/6/9/l01",
+        "title": "Mutually unbiased bases and finite projective planes",
+        "publication_year": 2004
+      },
+      {
+        "id": "https://openalex.org/W2030435952",
+        "doi": "https://doi.org/10.1016/0097-3165(72)90035-0",
+        "title": "On balanced incomplete block designs with blocks having five elements",
+        "publication_year": 1972
+      },
+      {
+        "id": "https://openalex.org/W2335113947",
+        "doi": "https://doi.org/10.4153/cjm-1960-014-0",
+        "title": "A Metrization for Power-Sets with Applications to Combinatorial Analysis",
+        "publication_year": 1960
+      },
+      {
+        "id": "https://openalex.org/W2085965092",
+        "doi": "https://doi.org/10.1090/s0025-5718-1956-0084142-0",
+        "title": "Uniqueness of the Projective Plane of Order Eight",
+        "publication_year": 1956
+      },
+      {
+        "id": "https://openalex.org/W2326961766",
+        "doi": "https://doi.org/10.4153/cjm-1952-026-8",
+        "title": "Cyclic Affine Planes",
+        "publication_year": 1952
+      },
+      {
+        "id": "https://openalex.org/W2056670514",
+        "doi": "https://doi.org/10.1007/s10701-006-9079-3",
+        "title": "A Survey of Finite Algebraic Geometrical Structures Underlying Mutually Unbiased Quantum Measurements",
+        "publication_year": 2006
+      },
+      {
+        "id": "https://openalex.org/W83877306",
+        "doi": null,
+        "title": "Projective and Polar Spaces",
+        "publication_year": 1992
+      },
+      {
+        "id": "https://openalex.org/W4241483205",
+        "doi": "https://doi.org/10.1090/s0065-9266-2011-00647-7",
+        "title": "On the shape of a pure 𝑂-sequence",
+        "publication_year": 2011
+      },
+      {
+        "id": "https://openalex.org/W1995399464",
+        "doi": "https://doi.org/10.1007/bf01835977",
+        "title": "Affine resolvable balanced incomplete block designs: A survey",
+        "publication_year": 1976
+      },
+      {
+        "id": "https://openalex.org/W1792734",
+        "doi": "https://doi.org/10.1007/bfb0060112",
+        "title": "A many-facetted problem of zarankiewicz",
+        "publication_year": 1969
+      },
+      {
+        "id": "https://openalex.org/W2314983267",
+        "doi": "https://doi.org/10.4153/cjm-1956-028-4",
+        "title": "Maximal Determinants In Combinatorial Investigations",
+        "publication_year": 1956
+      },
+      {
+        "id": "https://openalex.org/W2326701403",
+        "doi": "https://doi.org/10.2307/2372224",
+        "title": "Matrices with Integer Elements in Combinatorial Investigations",
+        "publication_year": 1952
+      },
+      {
+        "id": "https://openalex.org/W7214338027",
+        "doi": "https://doi.org/10.1007/978-981-92-5699-0_36",
+        "title": "FLESC: Flexible Stripeless Erasure Coding Scheme for In-Memory Storage Systems",
+        "publication_year": 2026
+      },
+      {
+        "id": "https://openalex.org/W2123102120",
+        "doi": "https://doi.org/10.1109/71.149966",
+        "title": "Efficient task migration algorithm for distributed systems",
+        "publication_year": 1992
+      },
+      {
+        "id": "https://openalex.org/W2506992434",
+        "doi": "https://doi.org/10.1017/cbo9781107325975.003",
+        "title": "Combinatorics of optimal designs",
+        "publication_year": 2009
+      },
+      {
+        "id": "https://openalex.org/W2088286744",
+        "doi": "https://doi.org/10.1007/bf00123956",
+        "title": "Bruck nets, codes, and characters of loops",
+        "publication_year": 1991
+      },
+      {
+        "id": "https://openalex.org/W1483659252",
+        "doi": "https://doi.org/10.1016/s0167-5060(08)70187-0",
+        "title": "An Updated Bibliography and Survey of Steiner Systems",
+        "publication_year": 1980
+      },
+      {
+        "id": "https://openalex.org/W2321895904",
+        "doi": "https://doi.org/10.6028/jres.070b.004",
+        "title": "On EPr and normal Epr matrices",
+        "publication_year": 1966
+      },
+      {
+        "id": "https://openalex.org/W2066331801",
+        "doi": "https://doi.org/10.1002/jgt.3190090304",
+        "title": "Large bipartite graphs with given degree and diameter",
+        "publication_year": 1985
+      },
+      {
+        "id": "https://openalex.org/W2063722655",
+        "doi": "https://doi.org/10.1007/bf01418308",
+        "title": "Intersection triangles and block intersection numbers of Steiner systems",
+        "publication_year": 1974
+      },
+      {
+        "id": "https://openalex.org/W2037537604",
+        "doi": "https://doi.org/10.1016/0097-3165(71)90005-7",
+        "title": "Unbalanced Hadamard matrices and finite projective planes of even order",
+        "publication_year": 1971
+      },
+      {
+        "id": "https://openalex.org/W3111359078",
+        "doi": "https://doi.org/10.1609/aaai.v35i5.16483",
+        "title": "A SAT-based Resolution of Lam's Problem",
+        "publication_year": 2021
+      },
+      {
+        "id": "https://openalex.org/W2053662310",
+        "doi": "https://doi.org/10.1007/bf01187367",
+        "title": "Stufen der Begründung der ebenen affinen Geometrie",
+        "publication_year": 1954
+      },
+      {
+        "id": "https://openalex.org/W2323831988",
+        "doi": "https://doi.org/10.4153/cjm-1953-045-9",
+        "title": "The Non-Existence of Certain Affine Resolvable Balanced Incomplete Block Designs",
+        "publication_year": 1953
+      },
+      {
+        "id": "https://openalex.org/W1516948311",
+        "doi": "https://doi.org/10.1007/978-3-642-59448-9_5",
+        "title": "Finite Flag-transitive Linear Spaces with Alternating Socle",
+        "publication_year": 2001
+      },
+      {
+        "id": "https://openalex.org/W1991497121",
+        "doi": "https://doi.org/10.1080/00029890.2004.11920103",
+        "title": "Projective Geometry over 픽1 and the Gaussian Binomial Coefficients",
+        "publication_year": 2004
+      },
+      {
+        "id": "https://openalex.org/W2151228679",
+        "doi": "https://doi.org/10.1142/s1793830912500012",
+        "title": "A SURVEY OF THE DIFFERENT TYPES OF VECTOR SPACE PARTITIONS",
+        "publication_year": 2012
+      },
+      {
+        "id": "https://openalex.org/W2011774687",
+        "doi": "https://doi.org/10.1016/0378-3758(80)90006-3",
+        "title": "The family of t-designs—part I",
+        "publication_year": 1980
+      },
+      {
+        "id": "https://openalex.org/W4283209583",
+        "doi": "https://doi.org/10.1145/3500921",
+        "title": "When satisfiability solving meets symbolic computation",
+        "publication_year": 2022
+      },
+      {
+        "id": "https://openalex.org/W2044731174",
+        "doi": "https://doi.org/10.4153/cjm-1963-042-1",
+        "title": "Width Sequences for Special Classes of (0, 1)-Matrices",
+        "publication_year": 1963
+      },
+      {
+        "id": "https://openalex.org/W2321868049",
+        "doi": "https://doi.org/10.1080/00029890.1955.11988742",
+        "title": "Geometries and Incidence Matrices",
+        "publication_year": 1955
+      },
+      {
+        "id": "https://openalex.org/W4396533323",
+        "doi": "https://doi.org/10.22331/q-2024-04-30-1318",
+        "title": "Mutually unbiased bases: polynomial optimization and symmetry",
+        "publication_year": 2024
+      },
+      {
+        "id": "https://openalex.org/W1971746632",
+        "doi": "https://doi.org/10.1007/bf00157614",
+        "title": "Improvement of Bruck's completion theorem",
+        "publication_year": 1991
+      },
+      {
+        "id": "https://openalex.org/W2011762408",
+        "doi": "https://doi.org/10.1007/bf01189977",
+        "title": "Flag ? transitive finite simple groups",
+        "publication_year": 1986
+      },
+      {
+        "id": "https://openalex.org/W3092933581",
+        "doi": "https://doi.org/10.1007/s10107-020-01578-y",
+        "title": "Sparse PSD approximation of the PSD cone",
+        "publication_year": 2020
+      },
+      {
+        "id": "https://openalex.org/W2065057067",
+        "doi": "https://doi.org/10.1016/0021-8693(66)90024-x",
+        "title": "A vector-space packing problem",
+        "publication_year": 1966
+      },
+      {
+        "id": "https://openalex.org/W2068375043",
+        "doi": "https://doi.org/10.2140/pjm.1956.6.83",
+        "title": "On the number of absolute points of a correlation",
+        "publication_year": 1956
+      },
+      {
+        "id": "https://openalex.org/W2334460203",
+        "doi": "https://doi.org/10.4153/cjm-1953-046-6",
+        "title": "Concerning Difference Sets",
+        "publication_year": 1953
+      },
+      {
+        "id": "https://openalex.org/W79053514",
+        "doi": "https://doi.org/10.1007/978-1-4615-6654-0_13",
+        "title": "Latin Squares, their Geometries and their Groups. A Survey",
+        "publication_year": 1990
+      },
+      {
+        "id": "https://openalex.org/W4405759466",
+        "doi": "https://doi.org/10.47443/dml.2024.142",
+        "title": "On set systems without singleton intersections",
+        "publication_year": 2024
+      },
+      {
+        "id": "https://openalex.org/W271783228",
+        "doi": null,
+        "title": "ON A METHOD OF CONSTRUCTING SYMMETRICAL BALANCED INCOMPLETE BLOCK DESIGNS",
+        "publication_year": 1962
+      },
+      {
+        "id": "https://openalex.org/W2064451160",
+        "doi": "https://doi.org/10.1090/s0002-9947-1953-0054978-4",
+        "title": "Finite Projective Plane Geometries and Difference Sets",
+        "publication_year": 1953
+      },
+      {
+        "id": "https://openalex.org/W4213345234",
+        "doi": "https://doi.org/10.1016/0097-3165(88)90027-1",
+        "title": "Rings of geometries II",
+        "publication_year": 1988
+      },
+      {
+        "id": "https://openalex.org/W2133515386",
+        "doi": "https://doi.org/10.1007/bfb0091013",
+        "title": "Some remarks on representation theory in finite geometry",
+        "publication_year": 1981
+      },
+      {
+        "id": "https://openalex.org/W2123124876",
+        "doi": "https://doi.org/10.1287/moor.2014.0680",
+        "title": "On the Multichannel Rendezvous Problem: Fundamental Limits, Optimal Hopping Sequences, and Bounded Time-to-Rendezvous",
+        "publication_year": 2014
+      },
+      {
+        "id": "https://openalex.org/W2037488984",
+        "doi": "https://doi.org/10.1016/0012-365x(73)90062-9",
+        "title": "Embedding the complement of an oval in a projective plane of even order",
+        "publication_year": 1973
+      },
+      {
+        "id": "https://openalex.org/W2330807800",
+        "doi": "https://doi.org/10.4153/cjm-1963-068-8",
+        "title": "Non-Existence of Some Unsymmetrical Partially Balanced Incomplete Block Designs",
+        "publication_year": 1963
+      },
+      {
+        "id": "https://openalex.org/W2033923961",
+        "doi": "https://doi.org/10.1090/s0002-9939-1957-0083142-7",
+        "title": "Regular Collineation Groups",
+        "publication_year": 1957
+      },
+      {
+        "id": "https://openalex.org/W2316851760",
+        "doi": "https://doi.org/10.1080/00029890.1955.11988741",
+        "title": "Finite Projective Planes",
+        "publication_year": 1955
+      },
+      {
+        "id": "https://openalex.org/W1988860354",
+        "doi": "https://doi.org/10.1007/s10623-003-6149-9",
+        "title": "Double Arrays, Triple Arrays and Balanced Grids",
+        "publication_year": 2005
+      },
+      {
+        "id": "https://openalex.org/W2045044574",
+        "doi": "https://doi.org/10.1016/j.disc.2012.03.008",
+        "title": "Strong forms of orthogonality for sets of hypercubes",
+        "publication_year": 2012
+      },
+      {
+        "id": "https://openalex.org/W2083546504",
+        "doi": "https://doi.org/10.2140/pjm.1978.77.389",
+        "title": "Klingenberg structures and partial designs. II. Regularity and uniformity",
+        "publication_year": 1978
+      },
+      {
+        "id": "https://openalex.org/W1589423506",
+        "doi": "https://doi.org/10.25439/rmt.27586404",
+        "title": "Mutually unbiased bases and related structures",
+        "publication_year": 2011
+      },
+      {
+        "id": "https://openalex.org/W4237018582",
+        "doi": "https://doi.org/10.1137/0117074",
+        "title": "Difference Sets",
+        "publication_year": 1969
+      },
+      {
+        "id": "https://openalex.org/W2332939130",
+        "doi": "https://doi.org/10.4153/cjm-1968-029-7",
+        "title": "Products of Zero-One Matrices",
+        "publication_year": 1968
+      },
+      {
+        "id": "https://openalex.org/W2049242672",
+        "doi": "https://doi.org/10.1016/0021-8693(66)90043-3",
+        "title": "Pseudo planes and pseudo ternaries",
+        "publication_year": 1966
+      },
+      {
+        "id": "https://openalex.org/W2318120533",
+        "doi": "https://doi.org/10.4153/cjm-1964-025-6",
+        "title": "Extension Of Finite Projective Planes I. Uniform Hjelmslev Planes",
+        "publication_year": 1964
+      },
+      {
+        "id": "https://openalex.org/W2009985047",
+        "doi": "https://doi.org/10.2206/kyushumfs.8.161",
+        "title": "EULER SQUARES AND INCOMPLETE EULER SQUARES OF EVEN DEGREES",
+        "publication_year": 1954
+      },
+      {
+        "id": "https://openalex.org/W2095350651",
+        "doi": "https://doi.org/10.1007/bf01214819",
+        "title": "On the non-existence of certain M.D.S. codes and projective planes",
+        "publication_year": 1983
+      },
+      {
+        "id": "https://openalex.org/W1492924205",
+        "doi": "https://doi.org/10.1142/9789812837172_0004",
+        "title": "CODING THEORY AND ALGEBRAIC COMBINATORICS",
+        "publication_year": 2010
+      },
+      {
+        "id": "https://openalex.org/W2760762687",
+        "doi": "https://doi.org/10.1016/j.dam.2019.07.009",
+        "title": "Regular intersecting families",
+        "publication_year": 2019
+      },
+      {
+        "id": "https://openalex.org/W1484929915",
+        "doi": "https://doi.org/10.1215/ijm/1255381346",
+        "title": "Inequalities of compound and induced matrices with applications to combinatorial analysis",
+        "publication_year": 1958
+      },
+      {
+        "id": "https://openalex.org/W2979341318",
+        "doi": "https://doi.org/10.37236/9049",
+        "title": "Enumeration of Sets of Mutually Orthogonal Latin Rectangles",
+        "publication_year": 2024
+      },
+      {
+        "id": "https://openalex.org/W1984908526",
+        "doi": "https://doi.org/10.1016/s0304-3975(00)00231-0",
+        "title": "Graph colourings and partitions",
+        "publication_year": 2001
+      }
+    ]
+  },
+  "openalex-erdos1981-1.json": {
+    "total_reported": 360,
+    "retained_page": [
+      {
+        "id": "https://openalex.org/W2498848698",
+        "doi": "https://doi.org/10.1017/cbo9781139004114.004",
+        "title": "Hypergraph Turán problems",
+        "publication_year": 2011
+      },
+      {
+        "id": "https://openalex.org/W2155085924",
+        "doi": "https://doi.org/10.1007/978-3-642-39286-3_7",
+        "title": "The History of Degenerate (Bipartite) Extremal Graph Problems",
+        "publication_year": 2013
+      },
+      {
+        "id": "https://openalex.org/W1482728168",
+        "doi": "https://doi.org/10.1017/cbo9781316106853.003",
+        "title": "Recent developments in graph Ramsey theory",
+        "publication_year": 2015
+      },
+      {
+        "id": "https://openalex.org/W7127093411",
+        "doi": "https://doi.org/10.48550/arxiv.2601.22401",
+        "title": "Semi-Autonomous Mathematics Discovery with Gemini: A Case Study on the Erdős Problems",
+        "publication_year": 2026
+      },
+      {
+        "id": "https://openalex.org/W7165141757",
+        "doi": "https://doi.org/10.1017/s0305004126102059",
+        "title": "Thresholds for (n, q, 2)-Steiner systems via refined absorption",
+        "publication_year": 2026
+      },
+      {
+        "id": "https://openalex.org/W4367628397",
+        "doi": "https://doi.org/10.1002/rsa.70058",
+        "title": "On the Random Turán Number of Linear Cycles",
+        "publication_year": 2026
+      },
+      {
+        "id": "https://openalex.org/W4416248783",
+        "doi": "https://doi.org/10.1073/pnas.2531760123",
+        "title": "Forbidden Sidon subsets of perfect difference sets, featuring a human-assisted proof",
+        "publication_year": 2026
+      },
+      {
+        "id": "https://openalex.org/W7125241671",
+        "doi": "https://doi.org/10.1090/tran/9694",
+        "title": "Regular subgraphs at every density",
+        "publication_year": 2026
+      },
+      {
+        "id": "https://openalex.org/W2156678756",
+        "doi": "https://doi.org/10.7151/dmgt.1049",
+        "title": "Graph colorings with local constraints -- a survey",
+        "publication_year": 1997
+      },
+      {
+        "id": "https://openalex.org/W4239534271",
+        "doi": "https://doi.org/10.1090/s0002-9947-1987-0871675-6",
+        "title": "Forbidden Intersections",
+        "publication_year": 1987
+      },
+      {
+        "id": "https://openalex.org/W2004751842",
+        "doi": "https://doi.org/10.1007/bf01929486",
+        "title": "What we know and what we do not know about Turán numbers",
+        "publication_year": 1995
+      },
+      {
+        "id": "https://openalex.org/W2005616548",
+        "doi": "https://doi.org/10.1007/bf01864160",
+        "title": "Matchings and covers in hypergraphs",
+        "publication_year": 1988
+      },
+      {
+        "id": "https://openalex.org/W2952132687",
+        "doi": "https://doi.org/10.1002/rsa.20224",
+        "title": "Factors in random graphs",
+        "publication_year": 2008
+      },
+      {
+        "id": "https://openalex.org/W4241497605",
+        "doi": "https://doi.org/10.1002/jgt.3190070115",
+        "title": "On size Ramsey number of paths, trees, and circuits. I",
+        "publication_year": 1983
+      },
+      {
+        "id": "https://openalex.org/W2074709558",
+        "doi": "https://doi.org/10.1007/bf02579184",
+        "title": "On the lattice property of the plane and some problems of Dirac, Motzkin and Erdős in combinatorial geometry",
+        "publication_year": 1983
+      },
+      {
+        "id": "https://openalex.org/W4389115837",
+        "doi": "https://doi.org/10.1002/jgt.70001",
+        "title": "Counting Cliques Without Generalized Theta Graphs",
+        "publication_year": 2026
+      },
+      {
+        "id": "https://openalex.org/W7214159874",
+        "doi": "https://doi.org/10.48550/arxiv.2609.27495",
+        "title": "A New Upper Bound for the Turán Density of the Tetrahedron",
+        "publication_year": 2026
+      },
+      {
+        "id": "https://openalex.org/W4416244832",
+        "doi": "https://doi.org/10.1137/25m1805977",
+        "title": "Refined Absorption: A New Proof of the Existence Conjecture and Its Applications to Extremal and Probabilistic Design Theory",
+        "publication_year": 2026
+      },
+      {
+        "id": "https://openalex.org/W7124431607",
+        "doi": "https://doi.org/10.1016/j.disc.2026.115005",
+        "title": "Perfect proper edge colorings of regular bipartite graphs with rainbow C4-s",
+        "publication_year": 2026
+      },
+      {
+        "id": "https://openalex.org/W7204263765",
+        "doi": "https://doi.org/10.48550/arxiv.2608.23967",
+        "title": "An improved bound on the minimum size of Turán $(r+1,r)$-systems",
+        "publication_year": 2026
+      },
+      {
+        "id": "https://openalex.org/W7212235504",
+        "doi": "https://doi.org/10.48550/arxiv.2609.11802",
+        "title": "The uniform Turán density of the tetrahedron",
+        "publication_year": 2026
+      },
+      {
+        "id": "https://openalex.org/W3015108272",
+        "doi": "https://doi.org/10.82444/warw.33800092",
+        "title": "Applications of entropy to extremal problems",
+        "publication_year": 2026
+      },
+      {
+        "id": "https://openalex.org/W7163984468",
+        "doi": "https://doi.org/10.48550/arxiv.2606.09801",
+        "title": "On the generalized Turán number of complete bipartite graphs",
+        "publication_year": 2026
+      },
+      {
+        "id": "https://openalex.org/W7168129071",
+        "doi": "https://doi.org/10.1137/25m1807915",
+        "title": "Recent Progress in Graph Theory Using Expansion",
+        "publication_year": 2026
+      },
+      {
+        "id": "https://openalex.org/W2024769658",
+        "doi": "https://doi.org/10.1006/jcta.1996.0001",
+        "title": "Asymptotically Good List-Colorings",
+        "publication_year": 1996
+      },
+      {
+        "id": "https://openalex.org/W1568934558",
+        "doi": "https://doi.org/10.1007/3-540-45878-6_3",
+        "title": "The Regularity Lemma and Its Applications in Graph Theory",
+        "publication_year": 2002
+      },
+      {
+        "id": "https://openalex.org/W1991001643",
+        "doi": "https://doi.org/10.1017/s0963548307008474",
+        "title": "Thresholds and Expectation Thresholds",
+        "publication_year": 2007
+      },
+      {
+        "id": "https://openalex.org/W2111368375",
+        "doi": "https://doi.org/10.1016/0097-3165(85)90035-4",
+        "title": "Forbidding just one intersection",
+        "publication_year": 1985
+      },
+      {
+        "id": "https://openalex.org/W2100896331",
+        "doi": "https://doi.org/10.1016/0097-3165(87)90016-1",
+        "title": "Exact solution of some Turán-type problems",
+        "publication_year": 1987
+      },
+      {
+        "id": "https://openalex.org/W2516050763",
+        "doi": "https://doi.org/10.1016/j.jcta.2016.06.017",
+        "title": "Invitation to intersection problems for finite sets",
+        "publication_year": 2016
+      },
+      {
+        "id": "https://openalex.org/W4413954779",
+        "doi": "https://doi.org/10.1112/jlms.70281",
+        "title": "On 3‐graphs with vanishing codegree Turán density",
+        "publication_year": 2025
+      },
+      {
+        "id": "https://openalex.org/W7163276196",
+        "doi": "https://doi.org/10.48550/arxiv.2606.02541",
+        "title": "Three-color van der Waerden numbers grow super-exponentially",
+        "publication_year": 2026
+      },
+      {
+        "id": "https://openalex.org/W7171739287",
+        "doi": "https://doi.org/10.48550/arxiv.2607.26049",
+        "title": "Recent progress in graph theory using expansion",
+        "publication_year": 2026
+      },
+      {
+        "id": "https://openalex.org/W7221766930",
+        "doi": "https://doi.org/10.48550/arxiv.2610.14829",
+        "title": "New bounds for off-diagonal hypergraph Ramsey numbers",
+        "publication_year": 2026
+      },
+      {
+        "id": "https://openalex.org/W2090747987",
+        "doi": "https://doi.org/10.1006/jctb.1998.1874",
+        "title": "R(Cn,Cn,Cn)⩽(4+o(1))n",
+        "publication_year": 1999
+      },
+      {
+        "id": "https://openalex.org/W332497656",
+        "doi": "https://doi.org/10.1007/s00037-013-0060-1",
+        "title": "On Sunflowers and Matrix Multiplication",
+        "publication_year": 2012
+      },
+      {
+        "id": "https://openalex.org/W1754375018",
+        "doi": "https://doi.org/10.4171/jems/798",
+        "title": "Rational exponents in extremal graph theory",
+        "publication_year": 2018
+      },
+      {
+        "id": "https://openalex.org/W2963265343",
+        "doi": "https://doi.org/10.1137/16m1069717",
+        "title": "On some Multicolor Ramsey Properties of Random Graphs",
+        "publication_year": 2017
+      },
+      {
+        "id": "https://openalex.org/W3087348907",
+        "doi": "https://doi.org/10.1016/j.disc.2021.112367",
+        "title": "Note on sunflowers",
+        "publication_year": 2021
+      },
+      {
+        "id": "https://openalex.org/W3113763809",
+        "doi": "https://doi.org/10.19086/aic.2022.7",
+        "title": "An improved procedure for colouring graphs of bounded local density",
+        "publication_year": 2022
+      },
+      {
+        "id": "https://openalex.org/W3174655151",
+        "doi": "https://doi.org/10.4171/8ecm/11",
+        "title": "Graph and hypergraph colouring via nibble methods: A survey",
+        "publication_year": 2023
+      },
+      {
+        "id": "https://openalex.org/W2972456824",
+        "doi": "https://doi.org/10.1016/j.aim.2023.109019",
+        "title": "Asymptotics for Shamir's problem",
+        "publication_year": 2023
+      },
+      {
+        "id": "https://openalex.org/W4361200758",
+        "doi": "https://doi.org/10.1090/tran/8873",
+        "title": "Uniform Turán density of cycles",
+        "publication_year": 2023
+      },
+      {
+        "id": "https://openalex.org/W3168462725",
+        "doi": "https://doi.org/10.4007/annals.2023.198.2.2",
+        "title": "A proof of the Erdős--Faber--Lovász conjecture",
+        "publication_year": 2023
+      },
+      {
+        "id": "https://openalex.org/W4408207647",
+        "doi": "https://doi.org/10.1017/fms.2025.12",
+        "title": "Finite Hypergraph Families with Rich Extremal Turán Constructions via Mixing Patterns",
+        "publication_year": 2025
+      },
+      {
+        "id": "https://openalex.org/W4400481240",
+        "doi": "https://doi.org/10.1017/s0963548325100308",
+        "title": "Hypergraphs with uniform Turán density equal to 8/27",
+        "publication_year": 2025
+      },
+      {
+        "id": "https://openalex.org/W7128044113",
+        "doi": "https://doi.org/10.48550/arxiv.2602.05960",
+        "title": "The multicolor induced size-Ramsey number of long subdivisions",
+        "publication_year": 2026
+      },
+      {
+        "id": "https://openalex.org/W7146947084",
+        "doi": "https://doi.org/10.1016/j.disc.2026.115150",
+        "title": "A note on weak saturation number of trees",
+        "publication_year": 2026
+      },
+      {
+        "id": "https://openalex.org/W7213505486",
+        "doi": "https://doi.org/10.48550/arxiv.2609.18995",
+        "title": "Bounded VC-dimension implies the Erdős--Rado sunflower conjecture",
+        "publication_year": 2026
+      },
+      {
+        "id": "https://openalex.org/W7221791292",
+        "doi": "https://doi.org/10.48550/arxiv.2610.18713",
+        "title": "A proof of the rational exponents conjecture",
+        "publication_year": 2026
+      },
+      {
+        "id": "https://openalex.org/W2164352160",
+        "doi": "https://doi.org/10.1017/s0963548305006784",
+        "title": "Triple Systems Not Containing a Fano Configuration",
+        "publication_year": 2005
+      },
+      {
+        "id": "https://openalex.org/W1587621605",
+        "doi": "https://doi.org/10.37236/216",
+        "title": "On-Line List Colouring of Graphs",
+        "publication_year": 2009
+      },
+      {
+        "id": "https://openalex.org/W2090746613",
+        "doi": "https://doi.org/10.1016/0012-365x(83)90081-x",
+        "title": "On finite set-systems whose every intersection is a Kernel of a star",
+        "publication_year": 1983
+      },
+      {
+        "id": "https://openalex.org/W3043762463",
+        "doi": "https://doi.org/10.1137/1.9781611976465.10",
+        "title": "An improved procedure for colouring graphs of bounded local density",
+        "publication_year": 2021
+      },
+      {
+        "id": "https://openalex.org/W3042354966",
+        "doi": "https://doi.org/10.1090/tran/8660",
+        "title": "Rolling backwards can move you forward: On embedding problems in sparse expanders",
+        "publication_year": 2022
+      },
+      {
+        "id": "https://openalex.org/W2031273169",
+        "doi": "https://doi.org/10.1016/j.jctb.2006.09.001",
+        "title": "The Ramsey number for a triple of long even cycles",
+        "publication_year": 2006
+      },
+      {
+        "id": "https://openalex.org/W1984375054",
+        "doi": "https://doi.org/10.1016/0097-3165(92)90096-d",
+        "title": "Coloring nearly-disjoint hypergraphs with n + o(n) colors",
+        "publication_year": 1992
+      },
+      {
+        "id": "https://openalex.org/W2062486876",
+        "doi": "https://doi.org/10.1017/s096354831400056x",
+        "title": "An Alternative Proof of the Linearity of the Size-Ramsey Number of Paths",
+        "publication_year": 2014
+      },
+      {
+        "id": "https://openalex.org/W2924365128",
+        "doi": "https://doi.org/10.1007/s00493-020-4202-1",
+        "title": "More on the Extremal Number of Subdivisions",
+        "publication_year": 2021
+      },
+      {
+        "id": "https://openalex.org/W4286457231",
+        "doi": "https://doi.org/10.1002/rsa.21111",
+        "title": "Random cliques in random graphs and sharp thresholds for F$$ F $$‐factors",
+        "publication_year": 2022
+      },
+      {
+        "id": "https://openalex.org/W4362607184",
+        "doi": "https://doi.org/10.1090/tran/8954",
+        "title": "Thresholds for latin squares and Steiner triple systems: Bounds within a logarithmic factor",
+        "publication_year": 2023
+      },
+      {
+        "id": "https://openalex.org/W4385216340",
+        "doi": "https://doi.org/10.1017/fmp.2023.19",
+        "title": "Resolution of the Erdős–Sauer problem on regular subgraphs",
+        "publication_year": 2023
+      },
+      {
+        "id": "https://openalex.org/W4389257312",
+        "doi": "https://doi.org/10.1016/j.aim.2023.109434",
+        "title": "Towards the Erdős-Gallai cycle decomposition conjecture",
+        "publication_year": 2023
+      },
+      {
+        "id": "https://openalex.org/W4401334233",
+        "doi": "https://doi.org/10.1007/s00493-024-00116-0",
+        "title": "Perfect Matchings in Random Sparsifications of Dirac Hypergraphs",
+        "publication_year": 2024
+      },
+      {
+        "id": "https://openalex.org/W4405989987",
+        "doi": "https://doi.org/10.1090/bull/1857",
+        "title": "Searching for (sharp) thresholds in random structures: Where are we now?",
+        "publication_year": 2024
+      },
+      {
+        "id": "https://openalex.org/W4399945218",
+        "doi": "https://doi.org/10.19086/aic.2024.3",
+        "title": "Balanced supersaturation and Turán numbers in random graphs",
+        "publication_year": 2024
+      },
+      {
+        "id": "https://openalex.org/W4409728648",
+        "doi": "https://doi.org/10.1016/j.jctb.2025.04.002",
+        "title": "Induced C4-free subgraphs with large average degree",
+        "publication_year": 2025
+      },
+      {
+        "id": "https://openalex.org/W7131679367",
+        "doi": "https://doi.org/10.48550/arxiv.2602.21453",
+        "title": "The Multicolor Size-Ramsey Number of Bipartite Long Subdivisions",
+        "publication_year": 2026
+      },
+      {
+        "id": "https://openalex.org/W7162557392",
+        "doi": "https://doi.org/10.1007/978-3-032-18810-6_2",
+        "title": "Problems and Results in Extremal Combinatorics–V",
+        "publication_year": 2026
+      },
+      {
+        "id": "https://openalex.org/W7165802424",
+        "doi": "https://doi.org/10.48550/arxiv.2606.24878",
+        "title": "An Improved Lower Bound for the Erdős-Lovász Cover Number Problem",
+        "publication_year": 2026
+      },
+      {
+        "id": "https://openalex.org/W7168134418",
+        "doi": "https://doi.org/10.1007/s11537-026-2536-1",
+        "title": "Graph-codes: questions, results and methods",
+        "publication_year": 2026
+      },
+      {
+        "id": "https://openalex.org/W7168169635",
+        "doi": "https://doi.org/10.1137/25m1806466",
+        "title": "Thresholds",
+        "publication_year": 2026
+      },
+      {
+        "id": "https://openalex.org/W7170162488",
+        "doi": "https://doi.org/10.48550/arxiv.2607.19607",
+        "title": "Rational exponents near 3/2",
+        "publication_year": 2026
+      },
+      {
+        "id": "https://openalex.org/W7170547667",
+        "doi": "https://doi.org/10.48550/arxiv.2607.21568",
+        "title": "Tight Hamilton Cycles in Linearly Quasirandom 3-Graphs",
+        "publication_year": 2026
+      },
+      {
+        "id": "https://openalex.org/W7172434907",
+        "doi": "https://doi.org/10.48550/arxiv.2608.01525",
+        "title": "Combinatorial theorems relative to sparse sets",
+        "publication_year": 2026
+      },
+      {
+        "id": "https://openalex.org/W7207877622",
+        "doi": "https://doi.org/10.48550/arxiv.2609.02588",
+        "title": "Ramsey-type results for Maker-Breaker games",
+        "publication_year": 2026
+      },
+      {
+        "id": "https://openalex.org/W7221055617",
+        "doi": "https://doi.org/10.48550/arxiv.2610.07840",
+        "title": "A proof of the Erdős-Gallai cycle decomposition conjecture",
+        "publication_year": 2026
+      },
+      {
+        "id": "https://openalex.org/W7242380155",
+        "doi": "https://doi.org/10.48550/arxiv.2612.04128",
+        "title": "Layered vanishing hypergraphs have zero codegree Turán density",
+        "publication_year": 2026
+      },
+      {
+        "id": "https://openalex.org/W1968323212",
+        "doi": "https://doi.org/10.1016/s0012-365x(00)00406-4",
+        "title": "On the space chromatic number",
+        "publication_year": 2002
+      },
+      {
+        "id": "https://openalex.org/W2963817832",
+        "doi": "https://doi.org/10.1017/cbo9781316106853.005",
+        "title": "Some old and new problems in combinatorial geometry I: around Borsuk's problem",
+        "publication_year": 2015
+      },
+      {
+        "id": "https://openalex.org/W3120870204",
+        "doi": "https://doi.org/10.1016/j.jctb.2020.12.003",
+        "title": "On the rational Turán exponents conjecture",
+        "publication_year": 2021
+      },
+      {
+        "id": "https://openalex.org/W2805522364",
+        "doi": "https://doi.org/10.1017/s0963548321000341",
+        "title": "On Turán exponents of bipartite graphs",
+        "publication_year": 2021
+      },
+      {
+        "id": "https://openalex.org/W4415058827",
+        "doi": "https://doi.org/10.48550/arxiv.2508.16818",
+        "title": "Toward Vu's conjecture",
+        "publication_year": 2025
+      },
+      {
+        "id": "https://openalex.org/W76849828",
+        "doi": "https://doi.org/10.1007/978-94-009-0517-7_4",
+        "title": "Small Cycle Double Covers of Graphs",
+        "publication_year": 1990
+      },
+      {
+        "id": "https://openalex.org/W2051099273",
+        "doi": "https://doi.org/10.1007/bf01158259",
+        "title": "The maximal number of edges in a homogeneous hypergraph containing no prohibited subgraphs",
+        "publication_year": 1987
+      },
+      {
+        "id": "https://openalex.org/W2895170202",
+        "doi": "https://doi.org/10.1090/bull/1648",
+        "title": "New applications of the polynomial method: The cap set conjecture and beyond",
+        "publication_year": 2018
+      },
+      {
+        "id": "https://openalex.org/W2761885117",
+        "doi": "https://doi.org/10.1093/imrn/rny030",
+        "title": "Supersaturated Sparse Graphs and Hypergraphs",
+        "publication_year": 2018
+      },
+      {
+        "id": "https://openalex.org/W2952344039",
+        "doi": "https://doi.org/10.1137/20m1335790",
+        "title": "The Size Ramsey Number of Graphs with Bounded Treewidth",
+        "publication_year": 2021
+      },
+      {
+        "id": "https://openalex.org/W4311001501",
+        "doi": "https://doi.org/10.48550/arxiv.2212.04397",
+        "title": "The optimal edge-colouring threshold",
+        "publication_year": 2022
+      },
+      {
+        "id": "https://openalex.org/W2005432897",
+        "doi": "https://doi.org/10.1007/bf02126801",
+        "title": "Edge coloring of hypergraphs and a conjecture of ErdÖs, Faber, Lovász",
+        "publication_year": 1988
+      },
+      {
+        "id": "https://openalex.org/W1963909248",
+        "doi": "https://doi.org/10.1016/0012-365x(83)90044-4",
+        "title": "A threshold for perfect matchings in random d-pure hypergraphs",
+        "publication_year": 1983
+      },
+      {
+        "id": "https://openalex.org/W3141605410",
+        "doi": "https://doi.org/10.1017/9781108568708",
+        "title": "An Invitation to Combinatorics",
+        "publication_year": 2021
+      },
+      {
+        "id": "https://openalex.org/W4211001963",
+        "doi": "https://doi.org/10.1007/978-3-642-60406-5_15",
+        "title": "Paul Erdős’ Influence on Extremal Graph Theory",
+        "publication_year": 1997
+      },
+      {
+        "id": "https://openalex.org/W1996372165",
+        "doi": "https://doi.org/10.1002/rsa.10081",
+        "title": "Regular pairs in sparse random graphs I",
+        "publication_year": 2003
+      },
+      {
+        "id": "https://openalex.org/W2006409548",
+        "doi": "https://doi.org/10.1002/jgt.3190080402",
+        "title": "On the distribution of cycle lengths in graphs",
+        "publication_year": 1984
+      },
+      {
+        "id": "https://openalex.org/W2735940686",
+        "doi": "https://doi.org/10.1002/jgt.22432",
+        "title": "The size‐Ramsey number of powers of paths",
+        "publication_year": 2018
+      },
+      {
+        "id": "https://openalex.org/W3047327080",
+        "doi": "https://doi.org/10.1090/tran/8508",
+        "title": "Hitting times for Shamir’s problem",
+        "publication_year": 2021
+      },
+      {
+        "id": "https://openalex.org/W2972743862",
+        "doi": "https://doi.org/10.37236/9804",
+        "title": "New Lower Bounds on the Size-Ramsey Number of a Path",
+        "publication_year": 2022
+      },
+      {
+        "id": "https://openalex.org/W4387906401",
+        "doi": "https://doi.org/10.1556/012.2023.01539",
+        "title": "“Less” Strong Chromatic Indices and the (7, 4)-Conjecture",
+        "publication_year": 2023
+      },
+      {
+        "id": "https://openalex.org/W4411190119",
+        "doi": "https://doi.org/10.1137/23m1570351",
+        "title": "Approximate Hypergraph Vertex Cover and Generalized Tuza’s Conjecture",
+        "publication_year": 2025
+      }
+    ]
+  },
+  "openalex-goldhaber1960-1.json": {
+    "total_reported": 4,
+    "retained_page": [
+      {
+        "id": "https://openalex.org/W1982979061",
+        "doi": "https://doi.org/10.1090/s0002-9904-1960-10494-6",
+        "title": "Matrices of zeros and ones",
+        "publication_year": 1960
+      },
+      {
+        "id": "https://openalex.org/W1828524724",
+        "doi": "https://doi.org/10.1023/a:1008244420641",
+        "title": "On GMW Designs and Cyclic Hadamard Designs",
+        "publication_year": 1997
+      },
+      {
+        "id": "https://openalex.org/W4239319307",
+        "doi": "https://doi.org/10.1016/0097-3165(79)90046-3",
+        "title": "Integral and rational completions of combinatorial matrices II",
+        "publication_year": 1979
+      },
+      {
+        "id": "https://openalex.org/W2017679808",
+        "doi": "https://doi.org/10.1007/bf01918218",
+        "title": "On the non-existence of a class of symmetric group divisible partial designs",
+        "publication_year": 1979
+      }
+    ]
+  },
+  "openalex-peluse2021-1.json": {
+    "total_reported": 5,
+    "retained_page": [
+      {
+        "id": "https://openalex.org/W4393063625",
+        "doi": "https://doi.org/10.1016/j.cosrev.2025.100858",
+        "title": "Graphs of large girth",
+        "publication_year": 2026
+      },
+      {
+        "id": "https://openalex.org/W4389607716",
+        "doi": "https://doi.org/10.1002/jgt.23063",
+        "title": "Rainbow subgraphs in edge‐colored complete graphs: Answering two questions by Erdős and Tuza",
+        "publication_year": 2023
+      },
+      {
+        "id": "https://openalex.org/W4410027786",
+        "doi": "https://doi.org/10.1109/tit.2025.3566655",
+        "title": "Modular Golomb Rulers and Almost Difference Sets",
+        "publication_year": 2025
+      },
+      {
+        "id": "https://openalex.org/W3043682239",
+        "doi": "https://doi.org/10.1007/s10801-020-00992-x",
+        "title": "On difference sets with small $$\\lambda $$",
+        "publication_year": 2020
+      },
+      {
+        "id": "https://openalex.org/W2888380404",
+        "doi": "https://doi.org/10.48550/arxiv.1807.08416",
+        "title": "Some Fundamental Theorems in Mathematics",
+        "publication_year": 2018
+      }
+    ]
+  }
+}

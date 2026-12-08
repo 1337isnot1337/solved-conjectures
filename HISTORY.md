@@ -1,5 +1,13 @@
 # History
 
+## 6 December 2026 — Stern-polynomial prior resolution on research
+
+Removed the Stern-polynomial entry and its active verification targets from the research catalogue. Shunshun Ma’s Theorem 1 covers every positive index. The original tracking issue records the certificate review and the earlier withdrawal on the publication branch. The November checkpoint below links to the archived work. [Prior proof](https://doi.org/10.5281/zenodo.23639859) · [Discovery withdrawal](https://github.com/1337isnot1337/solved-conjectures/issues/447#issuecomment-7200459492).
+
+## 6 December 2026 — Erdős–Sauer asymptotic attribution
+
+The [partial-result note](docs/erdos-sauer-research.md#leading-asymptotic-from-earlier-work) now derives the leading asymptotic from the earlier integral-cover and packing theorems and identifies the large-uniformity overlap with Guruswami and Sandeep. The note retains its explicit coefficients and its exact bounded-overlap argument. [Open conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/72).
+
 ## 2 December 2026 — The arbitrary-collinearity case of Erdős’s one-third conjecture in Lean
 
 Lean proves the strict mean and single-pin bounds for sufficiently large sets with no four cocircular, allowing arbitrarily many collinear sites. The combined theorem gives one positive improvement and one size threshold under either geometric hypothesis. The written arbitrary-collinearity proof follows the formal argument through the incidence bound, rank localization and descent to smaller disks. [Theorem and proof correspondence](results/erdos-general-position-pinned-distances/FORMALIZATION.md) · [Written proof](results/erdos-general-position-pinned-distances/ARBITRARY-COLLINEARITIES.md)
@@ -38,7 +46,7 @@ Completed the full Lean formalization of the existing entry, including actual gr
 
 ## 2026-11-24 — Dilcher–Kidwai–Tomkins’s Stern-polynomial conjecture
 
-Saved a reviewed four-module Lean checkpoint for the existing conjecture. The actual recurrence, polynomial evaluation, Schinzel identity and all-index continued-fraction reduction passed strict compilation, the complete owned/private axiom audit and exact stock-kernel replay. The local parabola remains an explicit hypothesis; all three regional analytic arguments remain unformalized, and the completion count is zero. The original written proof, exterior argument, audit and exact checker are preserved. The existing main entry is mirrored into research immediately after Fan–Tringali, sharing its rank as on main; all unaffected rows, statuses and relative order remain unchanged. The [scope](results/stern-half-plane/FORMALIZATION.md), [independent review](results/stern-half-plane/LEAN_REVIEW.md) and [receipt](docs/verification/lean-stern-half-plane-partial-20261124-162051/receipt.json) separate this partial proof from later certificate drafts and aggregate/hosted/deployment obligations.
+Saved a reviewed four-module Lean checkpoint for the existing conjecture. The actual recurrence, polynomial evaluation, Schinzel identity and all-index continued-fraction reduction passed strict compilation, the complete owned/private axiom audit and exact stock-kernel replay. The local parabola remains an explicit hypothesis; all three regional analytic arguments remain unformalized, and the completion count is zero. The original written proof, exterior argument, audit and exact checker are preserved. The existing main entry is mirrored into research immediately after Fan–Tringali, sharing its rank as on main; all unaffected rows, statuses and relative order remain unchanged. The [scope](https://github.com/1337isnot1337/solved-conjectures/blob/83185bd28db5c8d1c505dcd8781262276ba9408e/results/stern-half-plane/FORMALIZATION.md), [independent review](https://github.com/1337isnot1337/solved-conjectures/blob/83185bd28db5c8d1c505dcd8781262276ba9408e/results/stern-half-plane/LEAN_REVIEW.md) and [receipt](https://github.com/1337isnot1337/solved-conjectures/blob/83185bd28db5c8d1c505dcd8781262276ba9408e/docs/verification/lean-stern-half-plane-partial-20261124-162051/receipt.json) separate this partial proof from later certificate drafts and aggregate/hosted/deployment obligations.
 
 ## 2026-11-24 — Hartke–Stolee–West–Yancey matching-excess conjecture
 

@@ -1,0 +1,2 @@
+PASS: 49 odd orders 3..99; signed itineraries, complementary
+pairing and resplitting, endpoint bound, no equal-distance swaps.

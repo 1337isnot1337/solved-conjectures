@@ -17,7 +17,7 @@ On the other hand, a proposed $`162\cdot5^j`$ row must project at 6 (the project
 ## Final remaining scenario
 
 The two omitted rays debit $`1/648+1/972`$. Even the looser 192-absent excess (charging only the absence of 192, without assuming pure-three exterior points) was $`3551/2166912`$, which is less than this combined loss. Thus **192 occurs**. There is a single pure-three exterior point, and the residual excess is
-\[
+```math
  1637/541728 - 1/648-1/972 = 731/1625184.
-\]
+```
 Every still-eligible index at most 2223 is now mandatory by mass alone. This does not yet close the last case.

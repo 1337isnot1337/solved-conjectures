@@ -1,0 +1,4 @@
+r=12, m=99, finite donor wedges=4656, demand>capacity: 47>46
+r=13, m=107, finite donor wedges=5460, demand>capacity: 51>49
+r=16, m=131, finite donor wedges=8256, demand>capacity: 63>58
+r=24, m=195, finite donor wedges=18528, demand>capacity: 95>82

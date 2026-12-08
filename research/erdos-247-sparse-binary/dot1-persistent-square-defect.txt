@@ -1,0 +1,155 @@
+Sparse powers with persistent nonmultiplicative odd-prime phases
+Erdos #247 / Erdos dot 1 / 2026-12-07 UTC. A method obstruction.
+
+For a real t and odd q define the normalized truncation residue
+    Z_n(t;q) = 2^(-n) floor(2^n t) mod q,
+where 2^(-n) on the right is evaluated in Z/qZ.
+
+There is a real y in (0,1) with sparse ones, kth 1-position k^(1+o(1)),
+successive 1-position ratios tending to 1, and zero upper density of
+ones in every fixed positive power. Nevertheless, for every fixed odd
+q>1 simultaneously,
+
+    Z_n(y^2;q) - Z_n(y;q)^2 is +1 or -1 modulo q
+    at a set of n of natural density one.
+
+The exceptional set can depend on q. In particular, even simultaneous
+sparsity of all unscaled powers does not force the normalized dyadic
+truncations to become multiplicative modulo an odd prime. The construction
+is not an algebraic counterexample to #247.
+
+Why test this? In degree two, after affine normalization suppose
+y^2=U y-V and y has sparse digits on some subsequence. At density-one
+positions on those prefixes, small tails give the exact affine relation
+Z_n(y^2;q)=U Z_n(y;q)-V. Thus the defect above equals
+-(Z_n(y;q)^2-U Z_n(y;q)+V). It cannot vanish at an odd prime where that
+quadratic has no root. The construction shows nonvanishing itself is
+compatible with sparse digit behavior. It does not reproduce the
+necessary fixed affine relation: section 5 gives a quantitative failure.
+
+1. Base word with sparse rational quotients
+
+Use any packet word x from dot1-rational-polynomial-sparsity.txt,
+with a slight guard modification below. Its x/q and x^2/q have
+zero density of ones for every fixed positive odd q, and the raw
+support of x/q differs from subsets of the packet slots only by a
+finite initial set. Slots through N are within O(log N) of their
+anchors in the modular bridge support A of dot1-log-sumset-coverage.txt.
+For j M_j<=N<(j+1)M_(j+1), A mod M_j is contained in [0,H_j)
+plus O(j^2) exceptions, with H_j=2^(j^3), M_j=2^(j^3+j).
+
+2. Spikes
+
+For i>=20 let u_i=2^i+i^4 and Q_i be the product of the positive
+odd integers at most i. Choose the least positive integer a_i<Q_i
+with
+    a_i = (-1)^i 2^(u_i) mod Q_i.
+It exists because the prescribed residue is a unit. Write
+    b_i=a_i 2^(-u_i),    S=sum_{i>=20} b_i,    y=x+S.
+Each b_i occupies a finite binary slot ending at u_i, of length
+at most bit_length(Q_i)=O(i log i). Its dyadic residue modulo any
+fixed odd q is (-1)^i for every sufficiently large i.
+
+For the guard modification, disallow ordinary packet slots that
+intersect any spike slot. These remove only polylogarithmically
+many eligible anchors through N. Spike slots do not intersect the
+fixed corrections at H_j for large i: if 2^i equals a correction's
+anchor, the offset i^4 is much bigger than both slot widths; otherwise
+distinct powers of two differ by much more than i^4. Increasing the
+initial i cutoff, if needed, eliminates the finitely many overlaps.
+The modified packet proof still works: the prefix divisibility is
+unchanged; any fixed proportional interval at sufficiently large
+positions contains a proportional subinterval avoiding excluded
+anchor intervals, since the guard centers have successive ratios
+tending to 2, the original boundaries are even more separated,
+and all guard widths are o(position). Raw anchors occur in every such
+subinterval by the vanishing-relative-gap property of A. The greedy
+step loses only O(log N) in the resulting gap estimate. The lower
+count estimate survives the polylogarithmic deletion as well.
+By disjointness x+S has 1s at just the union of their slots' 1s
+and no new bridge carries. Both can be made to start well after
+the decimal point, so y<1.
+
+3. Sparsity and the base/shift split
+
+S has only O((log N)^2 log log N) binary support positions through
+N. Thus at the modular level j relevant to N, each of its positions
+can be treated as an additional exceptional residue, and there are
+only polynomially many in j (because log N=O(j^3)). For any fixed
+degree d, a raw sumset formed by combining the supports of x, x/q,
+and S has modulo M_j at most polynomially many residue intervals
+of length O_d(H_j+log N), even after fixed logarithmic dilation.
+The finite initial support of x/q is covered by the free interval
+for large j. The fraction of positions in question is bounded
+by a polynomial in j times 2^(-j), hence tends to zero. The raw
+coefficients in these finite-degree products grow polynomially
+in their exponent position, so a subsequent carry can introduce
+bits only in their backward O_d(log N) dilation, by the positive
+coefficient tail estimate in the previous checkpoint. This proves
+zero 1-density for every positive power of y, and also for
+    T/q = x^2/q + 2(x/q)S,  where T=x^2+2xS.
+
+If v/q has zero 1-density, then at all but o(N) positions n<=N,
+    floor(2^n v)=0 mod q,   {2^n v}<1/8.
+Indeed, for fixed K with q 2^(-K)<1/8, almost all such n have
+K subsequent zero digits in v/q. Multiplying that fractional tail
+by q proves both conclusions. Apply this to v=x and v=T. For S
+and S^2 the fractional parts {2^n S}, {2^n S^2} are also <1/8
+at all but o(N) positions. One may exclude logarithmic neighborhoods
+of the individual spike endings u_i and pair endings u_i+u_k.
+There are only O(log N) and O((log N)^2) endings, respectively,
+whose slots can meet [1,N+O(log N)]. The slot widths are polylogarithmic,
+and tails outside each neighborhood are exponentially discounted.
+Equivalently one can use that their raw supports have only
+polylogarithmically many positions through N+O(log N). Thus at
+density-one many n there is no extra floor carry when adding the
+pieces of y=x+S and y^2=T+S^2. It follows that
+    Z_n(y;q)=Z_n(S;q),   Z_n(y^2;q)=Z_n(S^2;q)
+modulo q at these positions.
+
+4. The missing-square computation
+
+Outside the same endpoint neighborhoods, the normalized truncation
+of S equals the sum of precisely the dyadic b_k whose endings
+u_k are <=n; for S^2 it equals the sum of ordered b_k b_l with
+u_k+u_l<=n. This follows because the terms with endings before
+the cut contribute integers to the scaled value, while the
+raw future terms have total scaled fractional magnitude <1.
+Choose i with u_i<=n<u_(i+1). Ignore a further O_q(i^4+1)
+indices in this interval, to arrange all of the following:
+    n>=2u_(i-1),    n<2u_i,    n>=u_i+u_(i0-1).
+Here i0 is a fixed cutoff after which b_k=(-1)^k mod q; the
+removed portions are small because u_i=2^i+i^4. All the
+older-older pairs are visible, the newest diagonal is not,
+and the missing older-newest pairs form a suffix of the
+older spikes, all of which are past i0. Computing the deficit
+therefore gives
+    Z_n(S^2;q)-Z_n(S;q)^2
+       = -b_i^2 - 2 b_i sum_{k<i, u_i+u_k>n} b_k  mod q.
+The suffix is an alternating string ending with -b_i modulo q.
+Its sum is 0 or -b_i, and b_i^2=1. The defect is consequently
+-1 or +1. All excluded indices have density zero: summed
+polynomial losses across O(log N) spikes are polylogarithmic,
+and the base quotient digit exceptions are o(N). This proves
+the density-one property for every fixed odd q.
+
+5. Why this is not an affine quadratic model
+
+For any fixed U,V and odd q>1, the model cannot obey
+Z_n(y^2;q)=U Z_n(y;q)-V at density-one positions. In the i-th
+spike interval the input residue is constant away from exceptions.
+The two subintervals with respectively no missing older spike
+and exactly one missing older spike have lengths
+(1/2+o(1))u_i and (1/4+o(1))u_i. Both have the same input
+residue but their square residues differ by the unit 2 modulo q.
+At least the smaller macroscopic interval therefore violates
+any chosen affine law. In particular the construction does not
+reproduce the stronger degree-two algebraic constraint. What
+remains is to exploit that affine law itself rather than just
+nonzero norm residues, since the latter already occur in a
+model with all unscaled powers sparse.
+
+Exact finite check: check_spike_defect.js verified the missing-square
+identity on 18,807 event intervals in 466 stages for the odd moduli
+3, 5, 9, 15, 21, 31, and 45. These are arithmetic consistency checks,
+not evidence in place of the density proof.

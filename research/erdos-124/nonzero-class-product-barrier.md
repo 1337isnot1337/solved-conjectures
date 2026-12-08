@@ -17,9 +17,9 @@ and ε>0. Write Q_i(Y)=a_i^ceil(log_{a_i}Y). For all sufficiently
 large Y, let x_i be arbitrary nonzero integer multiples of Q_i(Y).
 Let t=∑_i c_i x_i, and order the absolute sizes
 X_1≤...≤X_m of the x_i (ties allowed). Then if t≠0,
-$$
+```math
  |t|\prod_{j=1}^{m-1}X_j \gt Y^{m-\varepsilon}.
-$$
+```
 The empty product is 1. In particular this applies even if the
 a_i share prime support or are multiplicatively dependent.
 The onset is not claimed effective.

@@ -1,0 +1,71 @@
+Sparse-denominator approximation barrier in the slow-growth core
+Erdos problem 247 / Erdos dot 1 / 2026-12-07 UTC. Not a solution.
+
+This strengthens the approximation statement in dot1-approximation-barrier.txt:
+the denominator no longer needs to come from an eventually periodic description.
+It may come from any predetermined family with the following entropy bound.
+
+Let D_M be finite sets of positive integers q in [2^(M-1),2^M).
+For any fixed 0<epsilon<=1, suppose
+    log_2 |D_M| <= (epsilon/100) M/log_2 M
+for all sufficiently large M with D_M nonempty. Then for almost every x
+in the independent marker construction of the previous checkpoint,
+    |x-p/q| >= 2^(-floor((1+epsilon) M))
+for all sufficiently large M, for all integers p and q in D_M.
+The same x has Theta(N/log N) ones, all gaps O(log N), cofinite 2A and
+no repeated substrings longer than O(log^2 N) in its N-prefix.
+
+Proof. Set R=floor((1+epsilon)M). Use the marker law of the earlier note,
+in which different first marker sites have independent fair bits and the
+second site is four positions later. Condition on the first M digits of x.
+Only decisions in pairs with first site <=M have been exposed by that
+conditioning; all decisions whose first site is in (M,R] are still fair
+and independent. The first M digits specify a half-open binary interval
+I of length 2^(-M). If |x-p/q|<2^(-R), then p/q is in the expansion of
+I by 2^(-R) on both sides. For large M this has length <2*2^(-M).
+As 1/q>2^(-M), at most three lattice points p/q can occur. Each open
+interval around such a point of radius 2^(-R) intersects at most four
+half-open R-digit cylinders. A prescribed R-digit cylinder determines
+the bit at each first marker site in (M,R], so its conditional probability
+is at most 2^(-K), where K counts these sites. Thus for each q, regardless
+of the first M digits, the conditional probability is at most 12*2^(-K).
+
+The marker spacing bound is at most 48(1+ceil(log_2 R)) up to R for all
+sufficiently large M, so
+    K >= (R-M)/(48(1+ceil(log_2 R)))-2
+      = (epsilon/48 + o(1)) M/log_2 M
+where the equality refers to the expression on the lower-bound line.
+Taking the union over q in D_M gives a summable upper bound
+exp(-c_epsilon M/log M) for fixed epsilon. Borel-Cantelli proves the
+claim. Countable intersections of these almost-sure statements are
+allowed. For a family with log_2 |D_M|=o(M/log M), take every fixed
+positive rational epsilon<=1; there is no fixed positive approximation
+exponent gain, measured in the actual size of the selected q.
+
+Concrete example: signed binary weight growing with denominator size.
+For fixed epsilon, let D_M be all q in [2^(M-1),2^M) expressible as a
+sum of at most
+    w_M = floor(epsilon M/(400 log_2 M log_2 log_2 M))
+distinct signed powers of two with exponents in [0,M+1]. For large M,
+    |D_M| <= sum_{k=0}^{w_M} binom(M+2,k) 2^k
+          <= (w_M+1) (2e(M+2)/w_M)^(w_M).
+Consequently log_2 |D_M| <= (epsilon/400+o(1)) M/log_2 M, within
+the stated threshold. This includes all bounded signed-weight
+families in that exponent window. It also directly includes dyadics
+and the unreduced eventually periodic denominator 2^m(2^p-1).
+We make no claim about high-weight reduced denominators.
+
+For fixed bound r on the signed weight, a sharper error floor holds:
+    |x-p/q| >= 2^(-M-C_r log_2^2(2M))
+for all sufficiently large M. Apply the same cylinder estimate at
+R=M+ceil(C_r log_2^2(2M)). There are O_r(M^r) denominator descriptions,
+and choosing C_r large makes the union probability O_r(M^-3).
+These countably many assertions coexist with the prior checkpoint.
+
+Scope: this is a method obstruction, not a proof or disproof of #247.
+It says lower density zero by itself does not force exceptionally good
+rational approximants even when one allows an explicitly growing number
+of signed dyadic terms in their denominators. It does not rule out
+non-sparse denominators, algebraicity-dependent numerator constraints,
+or stronger structural descent. The next signed-carry route must exploit
+the algebraic relation, not only the hypothesis on the digit count.

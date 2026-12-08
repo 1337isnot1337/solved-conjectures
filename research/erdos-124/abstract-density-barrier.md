@@ -16,7 +16,7 @@ partition $A=B\sqcup C$, having all of the following features:
    finite deletion (with a smaller constant).
 2. $C$ consists of two power subsequences, of bases 2 and 3,
    each with bounded exponent gaps. In particular
-   $H_p(C)=\{0\}$ for all $p>0$, and every tail of $C$ has full
+   $`H_p(C)=\{0\}`$ for all $p>0$, and every tail of $C$ has full
    finite-sum residues modulo each fixed modulus.
 3. Even after any finite deletion from $A$, the complement of
    its subset sums has zero upper Banach density, quantitatively
@@ -34,9 +34,9 @@ must use additional structure specific to the powers.
 ## Construction
 
 Take $y_1=2^{16}$. Inductively take $y_{i+1}$ to be the least
-power of the other base in $\{2,3\}$ at least $32 y_i$. Then
+power of the other base in $`\{2,3\}`$ at least $32 y_i$. Then
 $32y_i\le y_{i+1}<96y_i$. Put $h_i=\lfloor 9y_i/10\rfloor$ and
-let $C=\{y_i:i\ge1\}$. In the following induction, the current
+let $`C=\{y_i:i\ge1\}`$. In the following induction, the current
 prefix has total $2h_i$, does not represent $h_i$, and all its
 terms are below $h_i$. Start with $3,h_1-2,h_1-1$, which has
 these properties.
@@ -51,10 +51,10 @@ the $k$ smallest integers and increments the rightmost available
 coordinate before moving left. For $10\le k\le100$, the extreme
 ranges overlap: writing $\ell_k=ky+k(k+1)/2$ and
 $u_k=k\lfloor6y/5\rfloor-k(k-1)/2$, for $10\le k<100$,
-$$
+```math
  \ell_{k+1}-u_k\le y(1-k/5)+(k+1)^2<0
  \quad (y\ge2^{16}).
-$$
+```
 The first lower endpoint is below $25y$, the last upper
 endpoint above $87y$. Thus there is a deterministic construction
 by taking the smallest eligible $k$ and the lexicographically
@@ -80,9 +80,9 @@ Each filler is at most $6y/5$, and the retained prefix before
 even the first filler is at least $2h-y/31>(129/128)(6y/5)$.
 Before the special coin $a$, the retained prefix total minus
 $a$ is at least
-$$
+```math
  2h-y-y/31\ \ge\ (9/5-32/31)y-2 > 87y/128>a/128 .
-$$
+```
 This verifies both prefix bounds. Finite deletion costs only a
 fixed total and leaves a positive linear margin thereafter.
 The elementary prefix-sum criterion makes the retained coins
@@ -100,11 +100,11 @@ deletion. For residue coverage the tail gcd is 1, so apply
 [Fan, Proposition 8.1](https://arxiv.org/html/2607.14071v7).
 Finally apply the
 [reserve Fourier estimate](https://github.com/1337isnot1337/solved-conjectures/commit/4f21bb00a831e3f40f33180100de4a3071551d5c)
-to $S=\operatorname{FS}(B)$ and $C$, or to both pieces after any
+to $`S=\mathop{\mathrm{FS}}(B)`$ and $C$, or to both pieces after any
 finite deletion. This proves the density assertion. The
 [prior notes by Mrly](https://mrly.net/git/research/notes/erdos.md)
 already exhibited a different obstruction to linear surplus plus
-$H_1=\{0\}$; the extra point here is failure even with the good
+$`H_1=\{0\}`$; the extra point here is failure even with the good
 disjoint reserve and the quantitative density-one conclusion.
 
 Run `node research/erdos-124/check-abstract-density-barrier.mjs`

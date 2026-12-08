@@ -27,7 +27,7 @@ Each entry links to the mathematical argument and its accompanying checks. The c
 - **Shifted Lonely Runner.** Lean verifies the 40 exact counterexamples to Zhang’s Question 8.5 for $18\le n\le57$. The range $58\le n\le94$ remains open. [Counterexamples and verification](results/shifted-lonely-runner-counterexamples/).
 - **Steinke–Zakynthinou’s agnostic VC learning conjecture.** Lean proves the companion paper’s distribution-free Conjecture 4.18 for every positive sample size. For $`n\ge d`$, the same proper learner attains fixed-pairing information at most $`19{,}712d`$ nats and expected empirical excess at most $`583\sqrt{d/n}`$ on every sample. For the iid version, a written disproof uses standard Borel names and jointly universally measurable evaluation. Other Lean-verified statements give positive and negative results under distinct measurability hypotheses. [Manuscript and Lean verification](results/steinke-zakynthinou-agnostic-vc/) · [Written iid disproof](research/steinke-zakynthinou-agnostic-vc/universally-measurable-evaluation-obstruction.md)
 - **Erdős essential-component conjecture.** Essentiality of the numbers $2^m3^n$ is equivalent to uniform one-sided expansion of half-density sets modulo $2^k$. Expansion is at least of order $(\log k)^{3/2}/k$, and small boundaries project to shorter moduli under the full projected shift set. [Research note](docs/erdos-essential-component-research.md) · [Issue #73](https://github.com/1337isnot1337/solved-conjectures/issues/73).
-- **Erdős–Sauer conjecture.** For every fixed uniformity, the maximum hypergraph clique-and-singleton decomposition number agrees asymptotically with the corresponding Turán number. The exact bound holds with at most two cliques through each edge. [Research note](docs/erdos-sauer-research.md) · [Issue #72](https://github.com/1337isnot1337/solved-conjectures/issues/72).
+- **Erdős–Sauer conjecture.** The leading asymptotic for each fixed uniformity follows from earlier covering and packing theorems. The note gives explicit packing savings starting at uniformity three. The exact bound holds with at most two cliques through each edge. [Research note](docs/erdos-sauer-research.md) · [Issue #72](https://github.com/1337isnot1337/solved-conjectures/issues/72).
 - **Bollobás–Erdős–Tuza conjecture.** Graphs with all maximal independent sets of linear size can require transversals of order $\sqrt{n\log n}$. Bounded modular width gives a constant transversal bound. [Research note](docs/bollobas-erdos-tuza-research.md) · [Issue #71](https://github.com/1337isnot1337/solved-conjectures/issues/71).
 - **Erdős–Oler conjecture.** The packing bound holds on unit-separated lattices, and triangular arrays with one site removed have a separation radius independent of their order. In a counterexample, thin Delaunay faces must occur near at least two sides of the containing triangle. [Packing and rigidity](docs/erdos-oler-research.md) · [Boundary faces](docs/erdos-oler-boundary-faces.md) · [Issue #62](https://github.com/1337isnot1337/solved-conjectures/issues/62).
 - **Erdős–Granville–Pomerance–Spiro conjecture.** The preimage of every natural density-zero set under the sum-of-proper-divisors map has density zero within a fixed input family of natural density about 53.46%. The arguments use three second-moment estimates for different prime-factor ranges. [Scope and proofs](results/erdos-granville-pomerance-spiro/) · [Finite checks](results/erdos-granville-pomerance-spiro/verify.py).
@@ -331,14 +331,3 @@ These are mathematical claims with explicit proofs and computer checks, **not pe
 - Václav Kotesovec’s [conjectured exponential base](https://oeis.org/A401948) for the counting function in [Erdős Problem 607](https://www.erdosproblems.com/607). The verifier accepts the [10,000-term reference table](https://oeis.org/A401948/b401948.txt) with the option `--table b401948.txt`.
 
 For the other entries, primary publications and conjecture identifiers are cited in their linked proof notes.
-
-
-
-
-
-
-## Stern polynomials
-
-| Result | Finding | Lean | Evidence |
-| :--- | :--- | :---: | :--- |
-| [Dilcher–Kidwai–Tomkins’s Stern-polynomial conjecture](results/stern-half-plane/) | The recorded analytic proof and exact compact-region certificate cover every positive Stern index. | Partial: actual recurrence and evaluation, all-odd run coverage, Schinzel identity and all-index nonvanishing conditional on a common local parabola. All three regional analytic obligations remain unformalized. | [Proof](results/stern-half-plane/PROOF.md) · [Lean scope](results/stern-half-plane/FORMALIZATION.md) · [Independent review](results/stern-half-plane/LEAN_REVIEW.md) · [Receipt](docs/verification/lean-stern-half-plane-partial-20261124-162051/receipt.json) |

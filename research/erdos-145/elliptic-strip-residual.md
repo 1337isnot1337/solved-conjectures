@@ -14,7 +14,7 @@ Here $W_m$ is the sum of the $m$ smallest nonnegative weights $it+jv_0$ and $C(p
 
 For each of the four masks $(4,0),(2,1),(1,2),(0,3)$, choose auxiliary supports with no monomial divisible by $d^a q^b$ for that mask. The [exact interval checker](check_cubic_support.js) certifies all four choices simultaneously on the entire rectangle. It partitions $p$ into 220 closed intervals of width $1/10000$, and at each left endpoint sorts all allowed monomials with coordinate exponents between 0 and 32 by scale weight. It chooses a positive-margin prefix of length at most 32, using the **larger of the two endpoint scale costs** of that fixed prefix. All 880 interval certificates pass, with least certified margin greater than $0.0526$.
 
-Why the interval check is sufficient for the continuous parameters: put $A_m=\binom m2$. Since the pure powers $0,t,\ldots,(m-1)t$ are available and $v_0/t>5$ throughout the rectangle, any minimizing set of Taylor monomials has coordinate sums $I\le A_m$ and $J_0\le A_m/5$. Thus the chart-adjusted Taylor gain is the minimum of the affine-in-$t,v_0$ expressions
+Why the interval check is sufficient for the continuous parameters: put $A_m=\binom m2$. Since the pure powers $0,t,\ldots,(m-1)t$ are available and $v_0/t>5$ throughout the rectangle, any minimizing set of Taylor monomials has coordinate sums $I\le A_m$ and $J_0\le A_m/5$. Thus the chart-adjusted Taylor gain is the minimum of the affine-in-$`t,v_0`$ expressions
 
 ```math
 A_m(h-\eta)+(I-A_m)t+J_0(1-h)
