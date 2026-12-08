@@ -208,6 +208,7 @@ STATUS_LABEL_SLUGS = {
     "Feldheim–Feldheim’s weighted tail conjecture": "feldheim-weighted-tail",
     "Hajdu–Sárközy’s shifted-power perturbation conjecture": "hajdu-sarkozy-shifted-power-perturbations",
     "Hajdu–Sárközy’s shifted-product total primitivity conjecture": "hajdu-sarkozy-shifted-products",
+    "Akbari–Ghandehari–Hadian–Mohammadian’s commuting-graph conjecture": "akbari-ghandehari-hadian-mohammadian-commuting-graphs",
     "Ferroni–Higashitani’s edge-polytope Ehrhart positivity conjecture": "ferroni-higashitani-edge-polytope-ehrhart",
     "Parashar’s regular constituent conjecture": "parashar-gln-regular-principal-series",
     "Shiu’s harmonic denominator counting conjecture": "shiu-harmonic-denominators",

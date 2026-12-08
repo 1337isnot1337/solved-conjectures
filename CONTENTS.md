@@ -92,6 +92,12 @@ If deleting an edge leaves components of orders $`g\ge h`$, replacing it by a pa
 
 For an internal tree of any topology, separated sums of exterior arm orders identify the internal splits once the decorated arms are recovered. This gives density-one results for independent exterior orders in explicit intervals. [Theorem](docs/research-results/stanley-tree-subdivisions/ARBITRARY-CORE.md) · [Review](docs/research-results/stanley-tree-subdivisions/ARBITRARY-CORE-REVIEW.md)
 
+## Commuting graphs of finite matrix rings
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Akbari–Ghandehari–Hadian–Mohammadian’s commuting-graph conjecture](results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/) | Proves the 2004 conjecture of Akbari, Ghandehari, Hadian, and Mohammadian for every odd prime $`m \ge 3`$ without assuming $`Z(R)`$ is a field (Theorem 1), and extends the proof to every composite odd $`m = rk`$ (Theorem 2), completing the conjecture for all integers $`m \ge 2`$ and all finite fields $`\mathbb{F}_q`$ alongside Mohammadian (2010) and Shahverdi–Shahverdi (2026). | ⬜ Not formalized | [Proof](results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/PROOF.md) · [Independent review and prior art](results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/REVIEW.md) · [Exact verifier](results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/verify.py) |
+
 ## Ehrhart theory of graph edge polytopes
 
 | Result | Scope | Lean status | Evidence |

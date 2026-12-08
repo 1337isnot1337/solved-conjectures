@@ -584,3 +584,5 @@ jobs:
         run: python3 results/parashar-gln-regular-principal-series/verify.py
       - name: Check Ferroni-Higashitani edge-polytope Ehrhart positivity counterexamples
         run: python3 results/ferroni-higashitani-edge-polytope-ehrhart/verify.py
+      - name: Check Akbari-Ghandehari-Hadian-Mohammadian commuting-graph proof lemmas
+        run: python3 results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/verify.py
