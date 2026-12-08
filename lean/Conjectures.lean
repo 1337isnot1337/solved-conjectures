@@ -5,6 +5,16 @@ import Conjectures.FerayWordSubsetOrbits
 import Conjectures.FerayWordCycleTail
 import Conjectures.FerayWordFactorCycles
 import Conjectures.FerayWordInputTail
+import Conjectures.FerayWordClassMixture
+import Conjectures.FerayWordParityMixture
+import Conjectures.FerayWordMixtureVariation
+import Conjectures.FerayWordMixingReduction
+import Conjectures.FerayWordMixingLimit
+import Conjectures.FerayWordCharacterClass
+import Conjectures.FerayWordCharacterMoment
+import Conjectures.FerayWordSpectralEstimate
+import Conjectures.FerayWordParityCharacter
+import Conjectures.FerayWordCharacterTransfer
 import Conjectures.PomeranceSarkozyDensityOneSet
 import Conjectures.ByrneTaitOddSidon
 import Conjectures.SaganWilsonPlacticMode
@@ -535,10 +545,6 @@ import Conjectures.CircularCompleteMinusEdgePath
 import Conjectures.CircularCompleteMinusEdgeTransversals
 import Conjectures.CircularCompleteMinusEdgeGraph
 import Conjectures.CircularCompleteMinusEdgeOrder
-import Conjectures.SternHalfPlaneBasic
-import Conjectures.SternHalfPlaneParabola
-import Conjectures.SternHalfPlaneShift
-import Conjectures.SternHalfPlaneContinuant
 import Conjectures.HartkeMatchingExcessDigits
 import Conjectures.HartkeMatchingExcessDivision
 import Conjectures.HartkeMatchingExcessSplit

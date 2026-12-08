@@ -86,7 +86,6 @@ STATUS_LABEL_SLUGS = {
     "Alexandersson’s transportation polytope conjecture": "alexandersson-transportation",
     "Alexandersson’s graphical dist conjecture": "alexandersson-graphical-dist",
     "Seven upper-half circular chromatic index certificates": "circular-index-upper-half-remaining-deltas",
-    "Dilcher–Kidwai–Tomkins’s Stern-polynomial conjecture": "stern-half-plane",
     "Hartke–Stolee–West–Yancey matching-excess conjecture": "hartke-stolee-west-yancey-matching-excess",
     "Gravgaard–Lee’s mixed upper/lower Lüroth conjecture": "gravgaard-lee-upper-lower-luroth",
     "Fan–Tringali’s power-monoid length-set conjecture": "fan-tringali-power-monoid-lengths",

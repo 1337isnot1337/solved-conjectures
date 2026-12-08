@@ -27,6 +27,29 @@ run_cmd do
     `FerayConjugatePowerWord.Cycles.word_factor_cycleCounts,
     `FerayConjugatePowerWord.Cycles.uniform_product_inputs,
     `FerayConjugatePowerWord.Cycles.uniform_word_factor_tail,
+    `FerayConjugatePowerWord.Mixture.classProductAtom_nonneg,
+    `FerayConjugatePowerWord.Mixture.sum_classProductAtom,
+    `FerayConjugatePowerWord.Mixture.word_representative_mixture,
+    `FerayConjugatePowerWord.Mixture.parityAtom_nonneg,
+    `FerayConjugatePowerWord.Mixture.sum_parityAtom,
+    `FerayConjugatePowerWord.Mixture.parity_representative_mixture,
+    `FerayConjugatePowerWord.Mixture.averageAtom_isAtomLaw,
+    `FerayConjugatePowerWord.Mixture.atomTV_le_one,
+    `FerayConjugatePowerWord.Mixture.atomTV_average_le,
+    `FerayConjugatePowerWord.Mixture.uniform_mixture_tv_le,
+    `FerayConjugatePowerWord.Mixture.wordTV_le_of_class_mixing,
+    `FerayConjugatePowerWord.Mixture.wordTV_isBigO_of_class_mixing,
+    `FerayConjugatePowerWord.Mixture.tendsto_wordTV_of_class_mixing,
+    `FerayConjugatePowerWord.Mixture.uniformClass_fourier_scalar,
+    `FerayConjugatePowerWord.Mixture.classProductAtom_character,
+    `FerayConjugatePowerWord.Mixture.wordMass_character,
+    `FerayConjugatePowerWord.Mixture.parityAtom_character_zero_of_invariants_bot,
+    `FerayConjugatePowerWord.Mixture.parityAtom_character_zero_of_nontrivial_even,
+    `FerayConjugatePowerWord.Mixture.exists_nontrivial_even_of_one_lt_finrank,
+    `FerayConjugatePowerWord.Mixture.parityAtom_character_zero_of_one_lt_finrank,
+    `FerayConjugatePowerWord.Mixture.centeredClassProduct_character,
+    `FerayConjugatePowerWord.Mixture.typicalClassMixing_of_character_estimates,
+    `FerayConjugatePowerWord.Mixture.typicalClassMixing_of_class_spectrum,
     `ErdosPinnedDistances.meanGap_iff_exceptionalDensityGap,
     `ErdosPinnedDistances.counterexample_sequence,
     `ErdosPinnedDistances.finite_one_third,
@@ -1377,14 +1400,6 @@ run_cmd do
     `CircularCompleteMinusEdge.exists_pathMatching,
     `CircularCompleteMinusEdge.exists_linearEdgeOrder,
     `CircularCompleteMinusEdge.real_coloring_gives_linear_order,
-    `Conjectures.SternHalfPlane.stern_shift,
-    `Conjectures.SternHalfPlane.stern_runIndex,
-    `Conjectures.SternHalfPlane.exists_runIndex,
-    `Conjectures.SternHalfPlane.eval_sternPolynomial,
-    `Conjectures.SternHalfPlane.parabolic_div_preserves,
-    `Conjectures.SternHalfPlane.continuedValue_denominator_ne_zero,
-    `Conjectures.SternHalfPlane.runContinuant_ne_zero,
-    `Conjectures.SternHalfPlane.stern_ne_zero_of_parabolic,
     `HartkeMatchingExcess.binaryWeight_add_le,
     `HartkeMatchingExcess.mersenne_dvd_binaryWeight_le,
     `HartkeMatchingExcess.mersenne_division_weight_bound,
@@ -12217,7 +12232,7 @@ run_cmd do
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
-  let prefixes := #["CircularCompleteMinusEdge.", "Conjectures.SternHalfPlane.", "HartkeMatchingExcess.", "GravgaardLeeUpperLower.", "UlasDisjointSquareBlocks.", "FanTringali.", "ChenKhareSahi.", "SolitaireCounterexample.", "SolitaireGeneral.", "War.", "Denominator.", "DenominatorDynamics.", "Egyptian.", "CutFamily.", "BinaryAutomata.", "CutPeriod.", "FiniteCertificate.", "PackingFourPoint.", "CutGeneral.", "Loneliness.", "NonmixedGap.", "SymmetricFourPoint.", "Haralambis.", "ThreeDistanceGraph.", "RectangleFinite.", "RectanglePartitions.", "RectangleEuler.", "LineSize.", "BabaiPathSpectrum.", "CircularIndex.", "BernardiMorales.", "OravcovaSotak."]
+  let prefixes := #["CircularCompleteMinusEdge.", "HartkeMatchingExcess.", "GravgaardLeeUpperLower.", "UlasDisjointSquareBlocks.", "FanTringali.", "ChenKhareSahi.", "SolitaireCounterexample.", "SolitaireGeneral.", "War.", "Denominator.", "DenominatorDynamics.", "Egyptian.", "CutFamily.", "BinaryAutomata.", "CutPeriod.", "FiniteCertificate.", "PackingFourPoint.", "CutGeneral.", "Loneliness.", "NonmixedGap.", "SymmetricFourPoint.", "Haralambis.", "ThreeDistanceGraph.", "RectangleFinite.", "RectanglePartitions.", "RectangleEuler.", "LineSize.", "BabaiPathSpectrum.", "CircularIndex.", "BernardiMorales.", "OravcovaSotak."]
   let env ← getEnv
   let mut count : Nat := 0
   for (name, info) in env.constants.toList do

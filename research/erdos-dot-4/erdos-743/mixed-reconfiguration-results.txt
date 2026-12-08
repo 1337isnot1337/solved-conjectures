@@ -1,0 +1,6 @@
+Two-edge trades plus two-label transpositions
+5 states 28 components 6 largest 11 bad components 0 bad states 0 max good distance 1
+6 states 3549 components 43 largest 376 bad components 0 bad states 0 max good distance 4
+Only simultaneous relabelings on three labels
+5 states 28 components 9 largest 11 bad components 1 bad states 1 max good distance 2
+negative witness 1 (1, 1, 1, 2, 1) (((0, 1), (0, 2), (1, 3), (2, 4)), ((0, 3), (2, 3), (3, 4)), ((0, 4), (1, 4)), ((1, 2),))

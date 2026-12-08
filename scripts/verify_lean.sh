@@ -34,6 +34,16 @@ modules=(
   Conjectures.FerayWordCycleTail
   Conjectures.FerayWordFactorCycles
   Conjectures.FerayWordInputTail
+  Conjectures.FerayWordClassMixture
+  Conjectures.FerayWordParityMixture
+  Conjectures.FerayWordMixtureVariation
+  Conjectures.FerayWordMixingReduction
+  Conjectures.FerayWordMixingLimit
+  Conjectures.FerayWordCharacterClass
+  Conjectures.FerayWordCharacterMoment
+  Conjectures.FerayWordSpectralEstimate
+  Conjectures.FerayWordParityCharacter
+  Conjectures.FerayWordCharacterTransfer
   Conjectures.ErdosPinnedDistances
   Conjectures.ErdosPinnedDistanceQuadruples
   Conjectures.ErdosPinnedDistanceConcentration
@@ -813,10 +823,6 @@ modules=(
   Conjectures.CircularCompleteMinusEdgeTransversals
   Conjectures.CircularCompleteMinusEdgeGraph
   Conjectures.CircularCompleteMinusEdgeOrder
-  Conjectures.SternHalfPlaneBasic
-  Conjectures.SternHalfPlaneParabola
-  Conjectures.SternHalfPlaneShift
-  Conjectures.SternHalfPlaneContinuant
   Conjectures.HartkeMatchingExcessDigits
   Conjectures.HartkeMatchingExcessDivision
   Conjectures.HartkeMatchingExcessSplit

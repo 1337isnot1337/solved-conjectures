@@ -1,0 +1,156 @@
+Faking a fixed algebraic phase law on sparse prefixes
+Erdos #247 / Erdos dot 1 / 2026-12-07 UTC. Method obstruction, not a solution.
+
+For odd q let
+    Z_n(t;q) = 2^(-n) floor(2^n t) mod q.
+Fix P(X)=sum_{r=0}^d c_r X^r in Z[X], d>=2, and assume that
+for every odd prime p there exists h with P'(h) nonzero mod p.
+In particular P can be any monic quadratic, including ones with
+no root modulo a prescribed prime. Then there is an irrational y
+with binary 1-positions a_k=k^(1+o(1)), with a_(k+1)/a_k -> 1,
+and with zero upper density of binary 1s in every fixed positive
+power, for which the following is true. On one common sequence
+of prefix lengths N_i going to infinity, for every fixed odd
+q>1 the congruence
+    c_0 + sum_{r=1}^d c_r Z_n(y^r;q) = 0 mod q
+holds at all but o(N_i) indices n<=N_i. This y is transcendental.
+
+This is the actual affine phase law from a hypothetical sparse
+quadratic algebraic number, not just the nonvanishing of a norm
+defect. It can be imitated at arbitrary finite odd moduli on
+the sparse-prefix horizons relevant to #247. The construction
+does not claim to imitate an equality of real values, or an
+identity with moduli growing as a particular function of n.
+
+1. The base and the fixed odd-modulus formal recursion
+
+Fix a packet word x from dot1-rational-polynomial-sparsity.txt.
+For every fixed odd q, x/q has sparse binary ones, with noninitial
+raw digits contained in the packet windows. Those windows are
+within O(log N) of the modular-bridge base A of
+dot1-log-sumset-coverage.txt.
+
+Let Q_i be the product of positive odd integers through i.
+For every i, by the derivative hypothesis and the Chinese
+remainder theorem choose h_i mod Q_i with P'(h_i) a unit.
+For each fixed odd q, q divides all sufficiently late Q_i.
+In (Z/Q_i Z)[t]/(t^(i+1)), solve for B_i(t)=sum_{k=1}^i b_k t^k
+such that
+    P(h_i+B_i(t)) = P(h_i)(1-t) mod t^(i+1).
+This is an elementary linear recursion in the coefficients:
+the coefficient of t^k is P'(h_i) b_k plus a known expression
+in b_1,...,b_(k-1). It determines b_k uniquely. In particular
+the partial sums of the coefficients of P(h_i+B_i) vanish
+modulo Q_i through each degree k between 1 and i. This use
+of coefficient partial sums rather than coefficientwise zero
+is essential; P(h_i) is allowed to be nonzero.
+
+2. Lifting the recursion onto widely spaced real packets
+
+Construct S as a union of successive finite stages, avoiding all
+1s of x. At stage i let ell_i=bit_length(Q_i)=O(i log i).
+Place an initial correction slot of length ell_i in a run of
+zeros of x after 2N_(i-1) and 2^i, say ending at c_i.
+Such runs exist since x has zero upper density of ones. If S_<i
+is the earlier finite dyadic prefix, put in that slot the binary
+integer a in [0,Q_i) with
+    S_<i + a 2^(-c_i) = h_i mod Q_i.
+The left side denotes reduction of a dyadic rational modulo the
+odd integer Q_i. Call the resulting finite dyadic prefix H_i^old;
+its support ends at or before c_i.
+
+Choose delta_i=i^(-2) and take a sufficiently large integer m_i.
+It is required that c_i<delta_i m_i, and ell_i+log_2((i+1)m_i)
+is o(delta_i m_i) (one can enforce an explicit ratio <=1/i).
+For each k=1,...,i place a length-ell_i packet wholly in
+[k m_i,k m_i+delta_i m_i] and on zeros of x. This is possible for
+every sufficiently large m_i with i fixed: failure of a zero run
+of length ell_i in one such window would require at least
+delta_i m_i/ell_i-O(1) ones through (i+1)m_i, incompatible
+with the zero upper density of x. The windows are disjoint.
+If e_k is the actual end of the kth packet, choose its integer
+amplitude in [0,Q_i) so that the dyadic value B_k of the packet
+has residue b_k modulo Q_i. Define N_i=(i+1)m_i.
+The next stage begins with a correction after 2N_i, so future
+packets are safely beyond the current horizon, including carry
+buffers.
+
+Each stage used at most (i+1) ell_i extra binary 1s, and its
+first possible bit is after 2^i-O(ell_i). Thus the support of S
+through N is polylogarithmic in N (at most a fixed multiple
+of (log N)^3 log log(N+3)). The slots were all chosen on zeros
+of x, so y=x+S has exactly their disjoint union as its support.
+In particular the lower count bound, vanishing relative gaps and
+zero density survive. The base and the first correction may start
+arbitrarily far out, so y lies in (0,1).
+
+3. Compressed multiplication on the interior of a cell
+
+For each j=1,...,i, consider n satisfying
+    j m_i + 3d delta_i m_i <= n <= (j+1)m_i - 3d delta_i m_i.
+These cells occupy a proportion tending to one of [1,N_i]:
+the first cell at j=0 is dropped, and the total buffer loss is
+O(d delta_i N_i)+O(i). At each such n and for every r<=d,
+all tuple terms of S^r of nominal index <=j are wholly before
+the cut. Here factors from H_i^old are nominal index 0 and
+the factor from packet B_k is index k. Indeed their actual
+endpoints differ from the multiple of m_i by at most
+r(c_i+delta_i m_i), strictly inside the left margin. Terms with
+nominal index >=j+1 are after the cut by at least the right
+margin minus d ell_i, because each packet has only ell_i places.
+Any factor from a future stage lands still later. Their total
+scaled tail is <1/8 for large i by polynomial growth of the
+raw coefficients and the exponential weighting. Thus
+Z_n(S^r;q) equals modulo any q dividing Q_i the cumulative
+coefficients through degree j of (h_i+B_i(t))^r.
+Taking the indicated linear combination gives zero modulo q
+at every such n by the recursion. Using only finitely many
+tuples through the cut is exact; the error estimate rules out
+a floor carry from all future stages.
+
+4. Transferring the phase law to the nearly linear support y
+
+For fixed r,q, the nonnegative real expression
+    (y^r-S^r)/q = sum_{s=1}^r binom(r,s) (x/q)x^(s-1)S^(r-s)
+has digit-support density zero. To see this, at scale N treat
+the polylogarithmically many new S support positions as separate
+residue exceptions to the modular-bridge cover. In the active
+modular level j, log N=O(j^3), so only polynomially many
+exceptions in j were added. Any fixed-degree sumset of the
+sites from x, x/q and S is therefore covered modulo M_j by
+polynomially many intervals of length O_r(H_j+log N), even
+after logarithmic dilation. Its density tends to zero faster
+than 1/log N, by the factor 2^(-j). Coefficient growth is
+polynomial in the position, so binary carrying is confined to
+the same backward logarithmic dilation for a nonnegative series.
+The same reasoning proves that all positive powers of y have
+zero density of ones, and that all fixed-order sums of its own
+1-support satisfy |dA_y intersect [1,N]| log N /N ->0.
+
+Since (y^r-S^r)/q has zero 1-density, at all but o(N_i) indices
+its next K binary digits are zero for any fixed K. Take K
+with q 2^(-K)<1/8. The floor of 2^n(y^r-S^r) is then a multiple
+of q, and its fractional part is <1/8. Together with the cell
+tail bound for S^r, there is no extra floor carry and
+Z_n(y^r;q)=Z_n(S^r;q). Intersect these good sets over r<=d.
+This transfers the phase law to y and uses the same N_i for
+every fixed q, since q eventually divides Q_i.
+
+Finally y is irrational: positive infinite one-support of density
+zero cannot be eventually periodic. The logarithmic sumset-coverage
+criterion in dot1-log-sumset-coverage.txt excludes algebraicity
+since every iterated support sumset has size o(N/log N). Hence
+the congruence model is not a hidden quadratic root or a
+counterexample to the conjecture.
+
+Exact check: check_forged_phase.js tested 1,540 exact BigInt
+phase identities across seven odd moduli, five polynomials
+(including the rootless quadratic X^2+1 mod 3), and perturbed
+packet endpoints. The check tests the recursion and interior
+floor identity, not the limiting density.
+
+Next gap: distinguish real algebraicity from simultaneous
+fixed-modulus tests without using a predetermined rapid
+growth of the tested moduli. The construction preserves no
+bound on how far one must go before the law is visible at
+new moduli, so it does not rule out such quantitative methods.

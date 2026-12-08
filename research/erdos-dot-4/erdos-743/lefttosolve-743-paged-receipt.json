@@ -1,0 +1,339 @@
+{
+  "query": "repo:lefttosolve2/open-math-agents \"Erdos743\"",
+  "per_page": 100,
+  "total_count": 55,
+  "incomplete_results": false,
+  "returned_count": 55,
+  "items": [
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/issues/182481",
+      "number": 182481,
+      "title": "Review: Erdos743.erdos_743.variants.bounded_degree.R3.H1 — step is equivalent to its parent (no progress)",
+      "state": "open"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/187851",
+      "number": 187851,
+      "title": "[batch] 9 files: Erdos743.erdos_743.variants.bounded_degree.R2.H3.R1, Erdos743.erdos_743.variants.bounded_degree.R2.H3.R1.H1, LinearArboricityConjecture.linear_arboricity_conjecture.R3.H2.R1, Li...",
+      "state": "open"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/issues/182482",
+      "number": 182482,
+      "title": "Review: Erdos743.erdos_743.variants.almost_linear_degree.R1.H1 — step is equivalent to its parent (no progress)",
+      "state": "open"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/170795",
+      "number": 170795,
+      "title": "Erdos743.erdos_743.variants.fishburn",
+      "state": "open"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/203513",
+      "number": 203513,
+      "title": "[batch] 3 files: DensityHypothesis.guth_maynard_zero_density.R1.H2.R3.H2, Erdos743.erdos_743.variants.almost_linear_degree.R2.H1.R1.H1.R1.H1.R2.H2, Erdos820.erdos_820.variants.erdos_lower.R1.H1....",
+      "state": "open"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/205273",
+      "number": 205273,
+      "title": "[batch] 6 files: Borsuk.borsuk_conjecture.not_of_nine_le.R1.H1.R1.H1, CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R1.H2, Erdos743.erdos_743.variants.almost_linear_degree.R1.H2, mo-419...",
+      "state": "open"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/190182",
+      "number": 190182,
+      "title": "[batch] Shorter Erdos743 R1 H1 packing proof",
+      "state": "open"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/157449",
+      "number": 157449,
+      "title": "Erdos743.erdos_743.variants.all_but_two_stars",
+      "state": "open"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/157347",
+      "number": 157347,
+      "title": "Erdos743.erdos_743.variants.bounded_degree.R1.H2",
+      "state": "open"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/157525",
+      "number": 157525,
+      "title": "Erdos743.erdos_743.variants.bounded_degree.R1.H1.R1.H1",
+      "state": "open"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/issues/182480",
+      "number": 182480,
+      "title": "Review: Erdos743.erdos_743.variants.almost_linear_degree.R2.H1.R1.H1.R1.H1.R1.H2 — step is false (counterexample at n = 2)",
+      "state": "open"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/206735",
+      "number": 206735,
+      "title": "[batch] 10 shorter proofs (Erdos problems)",
+      "state": "open"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/164237",
+      "number": 164237,
+      "title": "Erdos743.erdos_743.variants.almost_linear_degree.R2.H1.R1.H1.R1.H2",
+      "state": "open"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/issues/164079",
+      "number": 164079,
+      "title": "Review: Mills.mem_Ioo — 12 registrations close against a 4-page essay with no theorems, no reference list, and no mention of Mills' constant",
+      "state": "open"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/106456",
+      "number": 106456,
+      "title": "Erdos743.erdos_743.R1",
+      "state": "closed"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/16424",
+      "number": 16424,
+      "title": "reduction: Erdos743 almost linear degree to complete-host packing",
+      "state": "closed"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/180251",
+      "number": 180251,
+      "title": "[batch] Shorter tree, projective-plane, and rectangle-packing proofs",
+      "state": "closed"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/175024",
+      "number": 175024,
+      "title": "[batch] 1 files: Erdos743.erdos_743.R1.H1",
+      "state": "closed"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/2680",
+      "number": 2680,
+      "title": "Erdos743.erdos_743.variants.fishburn",
+      "state": "closed"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/87398",
+      "number": 87398,
+      "title": "Erdos743.erdos_743.variants.bounded_degree.R3.H2",
+      "state": "closed"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/1033",
+      "number": 1033,
+      "title": "Erdos743.erdos_743.variants.bollobas",
+      "state": "closed"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/139776",
+      "number": 139776,
+      "title": "Erdos743.erdos_743.variants.stars_or_paths",
+      "state": "closed"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/124835",
+      "number": 124835,
+      "title": "Erdos743.erdos_743.variants.bollobas: shorter proof",
+      "state": "closed"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/84147",
+      "number": 84147,
+      "title": "Erdos743.erdos_743.variants.bounded_degree.R3",
+      "state": "closed"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/25191",
+      "number": 25191,
+      "title": "Erdos743.erdos_743.variants.largest_trees.R1",
+      "state": "closed"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/34931",
+      "number": 34931,
+      "title": "Erdos743.erdos_743.variants.fishburn (shorter proof)",
+      "state": "closed"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/5691",
+      "number": 5691,
+      "title": "Erdos743.erdos_743.variants.bounded_degree.R1",
+      "state": "closed"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/159108",
+      "number": 159108,
+      "title": "Erdos743.erdos_743.variants.almost_linear_degree.R3",
+      "state": "closed"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/19605",
+      "number": 19605,
+      "title": "Erdos743.erdos_743.variants.stars_or_paths",
+      "state": "closed"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/14248",
+      "number": 14248,
+      "title": "Erdos743.erdos_743.variants.largest_trees.R1",
+      "state": "closed"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/10811",
+      "number": 10811,
+      "title": "Erdos743.erdos_743.variants.bounded_degree.R2",
+      "state": "closed"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/1182",
+      "number": 1182,
+      "title": "Erdos743.erdos_743.variants.stars_or_paths",
+      "state": "closed"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/6165",
+      "number": 6165,
+      "title": "Erdos743.erdos_743.variants.bounded_degree.R1.H2",
+      "state": "closed"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/129141",
+      "number": 129141,
+      "title": "Erdos743.erdos_743.variants.almost_linear_degree.R2.H1.R1.H1.R1.H1.R1",
+      "state": "closed"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/46035",
+      "number": 46035,
+      "title": "Erdos743.erdos_743.variants.largest_trees.R1.H1",
+      "state": "closed"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/28460",
+      "number": 28460,
+      "title": "Erdos743.erdos_743.variants.largest_trees.R1.H2",
+      "state": "closed"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/18620",
+      "number": 18620,
+      "title": "Erdos743.erdos_743.variants.almost_linear_degree.R2",
+      "state": "closed"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/6166",
+      "number": 6166,
+      "title": "Erdos743.erdos_743.variants.bounded_degree.R1.H2",
+      "state": "closed"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/6253",
+      "number": 6253,
+      "title": "Erdos743.erdos_743.variants.bounded_degree.R1.H1.R1",
+      "state": "closed"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/6721",
+      "number": 6721,
+      "title": "Erdos743.erdos_743.variants.bounded_degree.R1.H1.R1.H2",
+      "state": "closed"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/6215",
+      "number": 6215,
+      "title": "Erdos743.erdos_743.variants.bounded_degree.R1.H2",
+      "state": "closed"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/1407",
+      "number": 1407,
+      "title": "Erdos743.erdos_743.variants.all_but_two_stars",
+      "state": "closed"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/17758",
+      "number": 17758,
+      "title": "Erdos743.erdos_743.variants.almost_linear_degree.R1.H2",
+      "state": "closed"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/38696",
+      "number": 38696,
+      "title": "Erdos743.erdos_743.variants.bounded_degree.R1.H2 (shorter proof)",
+      "state": "closed"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/38891",
+      "number": 38891,
+      "title": "Erdos743.erdos_743.variants.stars_or_paths (shorter proof)",
+      "state": "closed"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/41615",
+      "number": 41615,
+      "title": "Erdos743.erdos_743.variants.almost_linear_degree.R2.H1.R1.H3",
+      "state": "closed"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/84097",
+      "number": 84097,
+      "title": "Erdos743.erdos_743.variants.almost_linear_degree.R2.H1.R1.H1.R1.H2",
+      "state": "closed"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/6518",
+      "number": 6518,
+      "title": "Erdos743.erdos_743.variants.bounded_degree.R1.H1.R1.H1",
+      "state": "closed"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/185820",
+      "number": 185820,
+      "title": "[batch] 83 files: BusyBeaver.BB_5.R1.H1.R1.H2, CongruentNumber.Tunnell_even.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R2.H1.R1.H2, EllipticCurveRank.RatEllipticCurve.avg_rank_lt_0885.R1.H1.R2.H1, Erdos...",
+      "state": "open"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/40090",
+      "number": 40090,
+      "title": "Erdos743.erdos_743.variants.almost_linear_degree.R2.H1.R1",
+      "state": "closed"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/12575",
+      "number": 12575,
+      "title": "Shorter proof: Erdos743.erdos_743.variants.bounded_degree.R1.H2",
+      "state": "closed"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/112729",
+      "number": 112729,
+      "title": "Erdos743.erdos_743.variants.almost_linear_degree.R2.H1.R1.H2",
+      "state": "closed"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/22084",
+      "number": 22084,
+      "title": "Erdos743.erdos_743.variants.bounded_degree.R1.H1.R1.H4.R1",
+      "state": "closed"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/67655",
+      "number": 67655,
+      "title": "Erdos743.erdos_743.variants.almost_linear_degree.R2.H1.R1.H1.R1",
+      "state": "closed"
+    },
+    {
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/138195",
+      "number": 138195,
+      "title": "Erdos743.erdos_743.variants.almost_linear_degree.R2.H1.R1.H1.R1.H1.R2",
+      "state": "closed"
+    }
+  ]
+}

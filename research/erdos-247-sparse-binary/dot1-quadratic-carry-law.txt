@@ -1,0 +1,59 @@
+Quadratic carry laws at arbitrary zero-lower-density scales
+Erdos #247 / Erdos dot 1 / 2026-12-07 UTC. Partial structure, not a resolution.
+
+The factorial-cycle proof on the critical scale B(N)=O(N^(1/d))
+uses two independent facts: lower-degree supports are rare (so long
+gaps force positive carries), and non-distinct d-tuples have rare
+support (so carries follow a residue cycle). In degree 2 both survive
+up to every subsequence B(N)=o(N), irrespective of its rate.
+
+Let x in (0,1) be quadratic irrational, A its 1-support, and
+P(X)=a X^2+b X+c its primitive minimal polynomial with a>0. Put
+F(z)=sum_{j in A} z^j, b_t=[z^t]P(F(z)) for t>=1, and
+T_n=sum_{t>n} b_t 2^(n-t). Each T_n is integral and
+T_n=2T_(n-1)-b_n. Suppose N runs along any sequence with B(N)=o(N).
+
+1. T_n>0 for N-o(N) indices in [0,N-1]. Here the proof does
+   not need a logarithmic buffer: the lower-degree coefficients
+   are bounded in absolute value by |b|. Choose fixed E with
+   |b|*2^(-E)<a/2. Take successive members u,v of
+   {0,N+1} union (A intersect [1,N]). For any fixed eta>0,
+   Ridout gives t in A in [(1-eta)U,U] for all sufficiently large
+   U. Set U=v-u-E for u in A and U=v-min(A)-E for u=0.
+   Then s=u+t or s=min(A)+t, respectively, is in A+A,
+   u<s<=v-E, at distance at least (1-eta)(v-u)-O(E+min(A))
+   beyond u. At n=s-1 the top-degree contribution is at least
+   a/2. The lower-degree contribution has absolute size at most
+   |b|*sum_{t>=v}2^(s-1-t)=|b|*2^(s-v)<=|b|*2^(-E).
+   Consequently T_(s-1)>0 and the recurrence carries positivity
+   backward through the gap. Short gaps or the fixed threshold for U
+   cost O_eta(1) per gap and there are B(N)+1=o(N) gaps.
+   Let eta decrease to zero after N tends to infinity.
+
+2. b_n is a multiple of 2a outside A union 2.A, where 2.A denotes
+   {2j:j in A}, not A+A. Thus there are o(N) exceptional
+   transitions before N. Cutting at those transitions and at
+   nonpositive indices gives o(N)+O(1) positive modular runs.
+   For G=2a=2^h*m, with m odd, at all but o(N) indices T_n is
+   positive and divisible by 2^h. In each run, after h positions,
+   T_n/2^h mod m follows a doubling orbit.
+
+3. A distribution statement is useful: on a further subsequence
+   the empirical distribution of T_n/2^h mod m (ignoring the o(N)
+   indices where it is undefined) converges to a mixture of the
+   uniform distributions on complete doubling cycles. The normalized
+   empirical mass vector lies in a finite-dimensional compact simplex.
+   The only differences between the count of a residue and of its
+   predecessor are at the endpoints of the o(N) runs. Hence every
+   limit is invariant under the permutation. This conclusion holds
+   on each macroscopic subinterval separately, if desired. It implies
+   the same lower mean bound from the factorial-cycle note without
+   assuming critical-scale sparsity. It does not bound the magnitude of
+   a typical quotient when many positive multiples of m are possible.
+
+This reduces the quadratic branch to understanding positive,
+modularly constrained carries on almost the whole orbit, but still
+allows a quadratic number of ordered representations from B(N)
+markers. The remaining gap is an inequality linking the magnitudes
+of these positive carries to only O(B(N)) input marks, rather than the
+O(B(N)^2) raw pair supply. The modular law alone does not supply it.
