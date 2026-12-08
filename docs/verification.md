@@ -24,6 +24,10 @@ Run `python3 results/bogo-li-pi17-partial-hasse/verify.py` from the repository r
 
 Run `python3 results/djellout-yang-hayashi-yoshida-ldp/verify.py` from the repository root (requires Python 3.12+, NumPy, and SciPy). It verifies the exact log-MGF and rate-function identities, checks the strict gap dominance across the full correlation range $`\rho \in (-1, 1)`$, and confirms the exact two-gap partial-overlap lower bounds contradicting the conjectured $`\sqrt{n}`$-speed LDP rate function. [Proof](../results/djellout-yang-hayashi-yoshida-ldp/PROOF.md) · [Independent review](../results/djellout-yang-hayashi-yoshida-ldp/REVIEW.md)
 
+## Filipin–Fujita–Jurasić’s triangular D(n)-quadruple conjecture
+
+Run `python3 results/filipin-fujita-jurasic-triangular-dn-quadruples/verify.py` from the repository root (requires Python 3.12+). It verifies all five exact Padé Taylor identities, Rickert integrality/determinant/contour bounds ($`k = 1, \dots, 8`$), certified 80-digit `Decimal` ratio and window-overlap bounds, Zone 2 Pell-divisibility constants and exact integer elimination of $`(6, 21)`$, all 14 small-$`l`$ tuples (489 candidate pairs from raw triangularity), and 2,821 pairs across 42 primes. [Proof](../results/filipin-fujita-jurasic-triangular-dn-quadruples/PROOF.md) · [Independent review](../results/filipin-fujita-jurasic-triangular-dn-quadruples/REVIEW.md)
+
 ## Ferroni–Higashitani’s edge-polytope Ehrhart positivity conjecture
 
 Run `python3 results/ferroni-higashitani-edge-polytope-ehrhart/verify.py` from the repository root (requires Python 3.12+, NumPy, and SciPy). It certifies exact rational primal/Farkas convex-hull lattice membership on small graphs, independently interpolates the full degree-$`d`$ Ehrhart polynomials of all six headline counterexamples through $`t = d + 4`$, checks $`[t^1]E \lt 0`$ in exact rational arithmetic for all $`14 \le a \le 160`$ and $`15 \le a \le 180`$, and certifies the pure-rational monotonic tail bounds at $`a = 160, 180`$. [Proof](../results/ferroni-higashitani-edge-polytope-ehrhart/PROOF.md) · [Independent review](../results/ferroni-higashitani-edge-polytope-ehrhart/REVIEW.md)
