@@ -1,3 +1,4 @@
+import Mathlib.Tactic.NormNum.NatFactorial
 import Conjectures.JinNebel.Mid.Assembly
 
 /-!

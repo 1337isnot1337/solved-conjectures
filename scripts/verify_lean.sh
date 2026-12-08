@@ -3930,11 +3930,37 @@ modules=(
   Conjectures.JinNebel.SmallHeights
   Conjectures.JinNebel.Height4
   Conjectures.JinNebel.CertCore
+  Conjectures.JinNebel.CertRun.Chunk1a
+  Conjectures.JinNebel.CertRun.Chunk1b
+  Conjectures.JinNebel.CertRun.Chunk1c
+  Conjectures.JinNebel.CertRun.Chunk2a
+  Conjectures.JinNebel.CertRun.Chunk2b
+  Conjectures.JinNebel.CertRun.Chunk3a
+  Conjectures.JinNebel.CertRun.Chunk3b
+  Conjectures.JinNebel.CertRun.Chunk4
+  Conjectures.JinNebel.CertRun.Chunk5
   Conjectures.JinNebel.CertRun
   Conjectures.JinNebel.Main
   Conjectures.JinNebel.Kernel
   Conjectures.JinNebel.KernelRec
   Conjectures.JinNebel.KernelBound
+  Conjectures.JinNebel.KernelCert.K5to8
+  Conjectures.JinNebel.KernelCert.K9Header
+  Conjectures.JinNebel.KernelCert.K9s0
+  Conjectures.JinNebel.KernelCert.K9s1
+  Conjectures.JinNebel.KernelCert.K9s2
+  Conjectures.JinNebel.KernelCert.K9s3
+  Conjectures.JinNebel.KernelCert.K9s4
+  Conjectures.JinNebel.KernelCert.K9s5
+  Conjectures.JinNebel.KernelCert.K10Header
+  Conjectures.JinNebel.KernelCert.K10s0
+  Conjectures.JinNebel.KernelCert.K10s1
+  Conjectures.JinNebel.KernelCert.K10s2
+  Conjectures.JinNebel.KernelCert.K10s3
+  Conjectures.JinNebel.KernelCert.K10s4
+  Conjectures.JinNebel.KernelCert.K10s5
+  Conjectures.JinNebel.KernelCert.K10s6
+  Conjectures.JinNebel.KernelCert.K10s7
   Conjectures.JinNebel.KernelCert
   Conjectures.JinNebel.Concave
   Conjectures.JinNebel.Analytic.Sinc

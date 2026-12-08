@@ -1,4 +1,13 @@
 import Conjectures.JinNebel.CertCore
+import Conjectures.JinNebel.CertRun.Chunk1a
+import Conjectures.JinNebel.CertRun.Chunk1b
+import Conjectures.JinNebel.CertRun.Chunk1c
+import Conjectures.JinNebel.CertRun.Chunk2a
+import Conjectures.JinNebel.CertRun.Chunk2b
+import Conjectures.JinNebel.CertRun.Chunk3a
+import Conjectures.JinNebel.CertRun.Chunk3b
+import Conjectures.JinNebel.CertRun.Chunk4
+import Conjectures.JinNebel.CertRun.Chunk5
 
 /-!
 # §6, run: the finite certificate, checked by the kernel
@@ -6,17 +15,11 @@ import Conjectures.JinNebel.CertCore
 The packed checker of `CertCore.lean` is run by `decide +kernel`: the kernel evaluates
 `run … = true` by itself (arithmetic on `Nat` literals is done with GMP inside the kernel).
 **No `native_decide`, no `Lean.ofReduceBool`.** The range `4 ≤ b ≤ 35`, `b ≤ a < thr b` is
-cut in chunks, each restarting from row `0` with a slot width `W` adapted to the size of the
-coefficients (`4 · C(a+b, b) < 2^(W-1)` is itself checked by `chk`).
+cut into independent shards (`CertRun/Chunk*.lean`) so every module stays within the
+repository's per-module memory cap (`-M8192`).
 -/
 
 namespace JinNebel
-
-theorem chunk1 : run 190 0 300 (rowAt 190 0 (List.replicate 36 1)) = true := by decide +kernel
-theorem chunk2 : run 190 300 130 (rowAt 190 300 (List.replicate 36 1)) = true := by decide +kernel
-theorem chunk3 : run 190 430 95 (rowAt 190 430 (List.replicate 36 1)) = true := by decide +kernel
-theorem chunk4 : run 93 525 564 (rowAt 93 525 (List.replicate 14 1)) = true := by decide +kernel
-theorem chunk5 : run 60 1089 909 (rowAt 60 1089 (List.replicate 7 1)) = true := by decide +kernel
 
 set_option maxHeartbeats 2000000 in
 theorem thr_split {a b : ℕ} (h35 : b ≤ 35) (hab : a < thr b) :
@@ -27,11 +30,19 @@ theorem thr_split {a b : ℕ} (h35 : b ≤ 35) (hab : a < thr b) :
 theorem cert_finite {a b : ℕ} (h4 : 4 ≤ b) (h35 : b ≤ 35) (hba : b ≤ a) (hab : a < thr b) :
     Target a b (b + 1) ∧ Target a b (a + 1) := by
   have low : a < 525 → Target a b (b + 1) ∧ Target a b (a + 1) := fun h => by
-    by_cases h1 : a < 300
-    · exact chunk_sound chunk1 a (by omega) (by omega) b h35 h4 hba hab
-    by_cases h2 : a < 430
-    · exact chunk_sound chunk2 a (by omega) (by omega) b h35 h4 hba hab
-    · exact chunk_sound chunk3 a (by omega) (by omega) b h35 h4 hba hab
+    by_cases h1 : a < 150
+    · exact chunk_sound chunk1a a (by omega) (by omega) b h35 h4 hba hab
+    by_cases h2 : a < 235
+    · exact chunk_sound chunk1b a (by omega) (by omega) b h35 h4 hba hab
+    by_cases h3 : a < 300
+    · exact chunk_sound chunk1c a (by omega) (by omega) b h35 h4 hba hab
+    by_cases h4' : a < 365
+    · exact chunk_sound chunk2a a (by omega) (by omega) b h35 h4 hba hab
+    by_cases h5 : a < 430
+    · exact chunk_sound chunk2b a (by omega) (by omega) b h35 h4 hba hab
+    by_cases h6 : a < 480
+    · exact chunk_sound chunk3a a (by omega) (by omega) b h35 h4 hba hab
+    · exact chunk_sound chunk3b a (by omega) (by omega) b h35 h4 hba hab
   rcases thr_split h35 hab with h | ⟨h, hb⟩ | ⟨h, hb⟩
   · exact low h
   · by_cases h1 : a < 525

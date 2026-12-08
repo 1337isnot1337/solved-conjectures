@@ -1,4 +1,5 @@
 import Conjectures.JinNebel.Product
+import Mathlib.RingTheory.PowerSeries.Basic
 
 /-!
 # §4, the kernel `E` and the subset expansion of second differences

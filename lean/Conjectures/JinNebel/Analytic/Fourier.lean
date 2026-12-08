@@ -1,3 +1,9 @@
+import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+import Mathlib.Tactic.FunProp
+import Mathlib.Tactic.FieldSimp
 import Conjectures.JinNebel.Centered
 
 /-!

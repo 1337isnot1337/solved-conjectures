@@ -1,3 +1,5 @@
+import Mathlib.Analysis.Real.Pi.Bounds
+import Mathlib.Analysis.Complex.ExponentialBounds
 import Conjectures.JinNebel.Analytic.Binom
 
 /-!

@@ -2,7 +2,7 @@
 
 ## Jin–Nebel’s unimodality conjecture
 
-Complete for the conjecture in both parts. `JinNebel.main` proves `JinNebel.Conjecture`: for every $`m\ge n\ge1`$, $`(1+q^n){m \brack n-1}_q`$ is unimodal when $`n`$ is odd, and $`(1+q^n)[j]_q{m \brack n-1}_q`$ is unimodal for every even $`j\ge2`$ when $`n`$ is even, with natural-number coefficients and the literal $`q`$-Pascal definition. The finite computations are run by the kernel (`decide +kernel`); `native_decide` is not used. The thirty-eight-module closure passed strict compilation, the all-owned axiom audit and stock-kernel replay. [Lean scope](../results/jin-nebel-unimodality/README.md#lean-verification) · [Receipt](../results/jin-nebel-unimodality/verification/receipt.json).
+Complete for the conjecture in both parts. `JinNebel.main` proves `JinNebel.Conjecture`: for every $`m\ge n\ge1`$, $`(1+q^n){m \brack n-1}_q`$ is unimodal when $`n`$ is odd, and $`(1+q^n)[j]_q{m \brack n-1}_q`$ is unimodal for every even $`j\ge2`$ when $`n`$ is even, with natural-number coefficients and the literal $`q`$-Pascal definition. The finite computations are run by the kernel (`decide +kernel`); `native_decide` is not used. The sixty-four-module closure passed strict compilation, the all-owned axiom audit and stock-kernel replay. [Lean scope](../results/jin-nebel-unimodality/README.md#lean-verification) · [Receipt](../results/jin-nebel-unimodality/verification/receipt.json).
 
 ## Bressoud–Goulden’s unimodality conjecture
 

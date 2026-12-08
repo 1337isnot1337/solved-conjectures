@@ -1,4 +1,5 @@
 import Conjectures.JinNebel.Product
+import Mathlib.Data.List.GetD
 
 /-!
 # §6, core: a verified checker for the finite certificate (kernel-checkable)

@@ -1,3 +1,4 @@
+import Mathlib.RingTheory.PowerSeries.NoZeroDivisors
 import Conjectures.JinNebel.KernelRec
 import Conjectures.JinNebel.CertCore
 
@@ -93,6 +94,27 @@ def negOK (ℓ B p : ℕ) (Ebd : List ℤ) : Bool :=
   decide (0 ≤ Ebd.getD 0 0) && (List.range (B - 4)).all fun i =>
     decide ((((2 * ℓ) ^ p * p.factorial : ℕ) : ℤ) * ((i + 1 : ℕ) : ℤ) ^ p ≤
       ∑ j ∈ range p, Ebd.getD j 0 * ((i + 1 : ℕ) : ℤ) ^ j)
+
+/-- Columns of the second-difference table for `ebCheck`. -/
+def ebCols (b ℓ W : ℕ) : List (List ℤ) :=
+  let K := (b - 2) * ℓ
+  transp ℓ (rowsOf ℓ (b - 2) (eAux 0 0 (slots W 20 (pfull W K b) K)))
+
+/-- Scalar/header preconditions and negative-index checks of `ebCheck`. -/
+def ebCheckHeader (b ℓ W : ℕ) (Ebd : List ℤ) : Bool :=
+  let p := b - 3
+  let B := b * (b + 1) / 2
+  let K := (b - 2) * ℓ
+  decide (5 ≤ b) && decide (0 < ℓ) && decide (6 ∣ ℓ) &&
+    (List.range b).all (fun i => decide (i + 1 ∣ ℓ)) && decide (1 ≤ W) && decide (K ≤ 2 ^ 20) &&
+    decide (∏ i ∈ range b, (K / (i + 1) + 1) < 2 ^ W) && negOK ℓ B p Ebd
+
+/-- Column slice `[start, start + len)` of `ebCheck`. -/
+def ebCheckSlice (b ℓ W : ℕ) (Ebd : List ℤ) (start len : ℕ) : Bool :=
+  let p := b - 3
+  let B := b * (b + 1) / 2
+  let c := 2 ^ p * b.factorial * p.factorial
+  colsOK c ℓ B p Ebd start (((ebCols b ℓ W).drop start).take len)
 
 /-- The whole check for height `b`, period `ℓ`, slot width `W`. -/
 def ebCheck (b ℓ W : ℕ) (Ebd : List ℤ) : Bool :=
@@ -495,5 +517,57 @@ theorem E_bound {b ℓ W : ℕ} {Ebd : List ℤ} (h : ebCheck b ℓ W Ebd = true
       exact sum_congr rfl fun k hk => by rw [hnewton k (by simp at hk; omega)]
     rw [hX, max_eq_left (by positivity), hE]
     exact hb
+
+/-! ### Sharded kernel verification -/
+
+theorem colsOK_append {c ℓ B p : ℕ} {Ebd : List ℤ} :
+    ∀ (l1 l2 : List (List ℤ)) (ρ0 : ℕ),
+      colsOK c ℓ B p Ebd ρ0 l1 = true →
+      colsOK c ℓ B p Ebd (ρ0 + l1.length) l2 = true →
+      colsOK c ℓ B p Ebd ρ0 (l1 ++ l2) = true
+  | [], _, _, _, h2 => by simpa using h2
+  | col :: cs, l2, ρ0, h1, h2 => by
+      simp only [List.cons_append, colsOK, Bool.and_eq_true] at h1 ⊢
+      refine ⟨h1.1, colsOK_append cs l2 (ρ0 + 1) h1.2 ?_⟩
+      simpa [List.length_cons, Nat.add_assoc, Nat.add_comm, Nat.add_left_comm] using h2
+
+theorem colsOK_slice_join {c ℓ B p : ℕ} {Ebd : List ℤ} {l : List (List ℤ)}
+    {start len1 len2 : ℕ}
+    (h1 : colsOK c ℓ B p Ebd start ((l.drop start).take len1) = true)
+    (h2 : colsOK c ℓ B p Ebd (start + len1) ((l.drop (start + len1)).take len2) = true) :
+    colsOK c ℓ B p Ebd start ((l.drop start).take (len1 + len2)) = true := by
+  have happ : (l.drop start).take (len1 + len2) =
+      (l.drop start).take len1 ++ (l.drop (start + len1)).take len2 := by
+    rw [List.take_add, List.drop_drop]
+  rw [happ]
+  refine colsOK_append _ _ start h1 ?_
+  by_cases hle : start + len1 ≤ l.length
+  · have hl : ((l.drop start).take len1).length = len1 := by
+      simp [List.length_take, List.length_drop]; omega
+    rwa [hl]
+  · have hemp : l.drop (start + len1) = [] := List.drop_eq_nil_of_le (by omega)
+    simp [hemp, colsOK]
+
+theorem transp_length_le (ℓ : ℕ) : ∀ rows : List (List ℤ), (transp ℓ rows).length ≤ ℓ
+  | [] => by simp [transp]
+  | _ :: rs => by
+      simp only [transp, List.length_zipWith]
+      exact (Nat.min_le_right _ _).trans (transp_length_le ℓ rs)
+
+theorem ebCheckSlice_join {b ℓ W : ℕ} {Ebd : List ℤ} {start len1 len2 : ℕ}
+    (h1 : ebCheckSlice b ℓ W Ebd start len1 = true)
+    (h2 : ebCheckSlice b ℓ W Ebd (start + len1) len2 = true) :
+    ebCheckSlice b ℓ W Ebd start (len1 + len2) = true :=
+  colsOK_slice_join h1 h2
+
+theorem ebCheck_of_slice_all {b ℓ W : ℕ} {Ebd : List ℤ}
+    (hh : ebCheckHeader b ℓ W Ebd = true)
+    (hc : ebCheckSlice b ℓ W Ebd 0 ℓ = true) :
+    ebCheck b ℓ W Ebd = true := by
+  have hle : (ebCols b ℓ W).length ≤ ℓ := transp_length_le ℓ _
+  have htake : ((ebCols b ℓ W).drop 0).take ℓ = ebCols b ℓ W := by
+    rw [List.drop_zero, List.take_of_length_le hle]
+  rw [ebCheckSlice, htake] at hc
+  simpa [ebCheck, ebCheckHeader, ebCols, Bool.and_eq_true] using And.intro hh hc
 
 end JinNebel.KB

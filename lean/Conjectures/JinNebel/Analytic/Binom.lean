@@ -1,3 +1,4 @@
+import Mathlib.Analysis.SpecialFunctions.Stirling
 import Conjectures.JinNebel.Analytic.Extract
 
 /-!

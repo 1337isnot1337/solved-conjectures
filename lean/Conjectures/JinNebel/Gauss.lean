@@ -1,4 +1,18 @@
 import Conjectures.JinNebel.Statement
+import Mathlib.Algebra.BigOperators.Intervals
+import Mathlib.Algebra.BigOperators.Ring.Finset
+import Mathlib.Algebra.Polynomial.Degree.Lemmas
+import Mathlib.Data.Nat.Choose.Sum
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Positivity
+import Mathlib.Tactic.GCongr
+import Mathlib.Tactic.IntervalCases
+import Mathlib.Tactic.Zify
+import Mathlib.Tactic.Abel
+import Mathlib.Data.Int.Order.Lemmas
+import Mathlib.Algebra.Polynomial.Reverse
 
 /-!
 # Gaussian binomials: q-factorial identity, symmetry, palindromicity

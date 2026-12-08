@@ -1,4 +1,19 @@
-import Mathlib
+import Mathlib.Algebra.Order.Group.MinMax
+import Mathlib.Algebra.BigOperators.Intervals
+import Mathlib.Algebra.BigOperators.Ring.Finset
+import Mathlib.Data.Nat.Choose.Basic
+import Mathlib.Data.Rat.Defs
+import Mathlib.Data.Rat.Cast.Defs
+import Mathlib.Data.Rat.Cast.Order
+import Mathlib.Data.Int.Order.Lemmas
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Positivity
+import Mathlib.Tactic.GCongr
+import Mathlib.Tactic.FieldSimp
+import Mathlib.Tactic.Qify
+import Mathlib.Tactic.Zify
 
 /-!
 # §4, tools: truncated powers, Taylor of order 2, scaling, and a verified grid checker

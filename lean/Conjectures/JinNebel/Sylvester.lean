@@ -1,4 +1,18 @@
 import Conjectures.JinNebel.Centered
+import Mathlib.Algebra.MvPolynomial.Basic
+import Mathlib.Algebra.MvPolynomial.CommRing
+import Mathlib.Algebra.MvPolynomial.Equiv
+import Mathlib.Algebra.MvPolynomial.Expand
+import Mathlib.Data.Rat.Defs
+import Mathlib.Data.Rat.Cast.Defs
+import Mathlib.Tactic.FieldSimp
+import Mathlib.Tactic.Qify
+import Mathlib.Algebra.Order.Antidiag.Finsupp
+import Mathlib.Algebra.MvPolynomial.PDeriv
+import Mathlib.LinearAlgebra.Dimension.Finrank
+import Mathlib.LinearAlgebra.Dimension.StrongRankCondition
+import Mathlib.LinearAlgebra.FiniteDimensional.Defs
+import Mathlib.RingTheory.Derivation.Lie
 
 /-!
 # Sylvester's theorem: `[a+b, b]_q` is unimodal

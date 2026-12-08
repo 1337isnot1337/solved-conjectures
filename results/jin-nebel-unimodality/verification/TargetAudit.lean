@@ -17,6 +17,15 @@ import Conjectures.JinNebel.Analytic.Tails
 import Conjectures.JinNebel.Centered
 import Conjectures.JinNebel.CertCore
 import Conjectures.JinNebel.CertRun
+import Conjectures.JinNebel.CertRun.Chunk1a
+import Conjectures.JinNebel.CertRun.Chunk1b
+import Conjectures.JinNebel.CertRun.Chunk1c
+import Conjectures.JinNebel.CertRun.Chunk2a
+import Conjectures.JinNebel.CertRun.Chunk2b
+import Conjectures.JinNebel.CertRun.Chunk3a
+import Conjectures.JinNebel.CertRun.Chunk3b
+import Conjectures.JinNebel.CertRun.Chunk4
+import Conjectures.JinNebel.CertRun.Chunk5
 import Conjectures.JinNebel.Concave
 import Conjectures.JinNebel.Criterion
 import Conjectures.JinNebel.Final
@@ -25,6 +34,23 @@ import Conjectures.JinNebel.Height4
 import Conjectures.JinNebel.Kernel
 import Conjectures.JinNebel.KernelBound
 import Conjectures.JinNebel.KernelCert
+import Conjectures.JinNebel.KernelCert.K10Header
+import Conjectures.JinNebel.KernelCert.K10s0
+import Conjectures.JinNebel.KernelCert.K10s1
+import Conjectures.JinNebel.KernelCert.K10s2
+import Conjectures.JinNebel.KernelCert.K10s3
+import Conjectures.JinNebel.KernelCert.K10s4
+import Conjectures.JinNebel.KernelCert.K10s5
+import Conjectures.JinNebel.KernelCert.K10s6
+import Conjectures.JinNebel.KernelCert.K10s7
+import Conjectures.JinNebel.KernelCert.K5to8
+import Conjectures.JinNebel.KernelCert.K9Header
+import Conjectures.JinNebel.KernelCert.K9s0
+import Conjectures.JinNebel.KernelCert.K9s1
+import Conjectures.JinNebel.KernelCert.K9s2
+import Conjectures.JinNebel.KernelCert.K9s3
+import Conjectures.JinNebel.KernelCert.K9s4
+import Conjectures.JinNebel.KernelCert.K9s5
 import Conjectures.JinNebel.KernelRec
 import Conjectures.JinNebel.Main
 import Conjectures.JinNebel.Mid.Assembly
@@ -46,7 +72,7 @@ set_option maxHeartbeats 0
 
 open Lean Elab Command in
 run_cmd do
-  let expectedModules : Array String := #["Conjectures.JinNebel", "Conjectures.JinNebel.Analytic.Binom", "Conjectures.JinNebel.Analytic.Diff", "Conjectures.JinNebel.Analytic.Extract", "Conjectures.JinNebel.Analytic.FarTail", "Conjectures.JinNebel.Analytic.Fourier", "Conjectures.JinNebel.Analytic.GaussTail", "Conjectures.JinNebel.Analytic.Numerics", "Conjectures.JinNebel.Analytic.Phi", "Conjectures.JinNebel.Analytic.ProductReal", "Conjectures.JinNebel.Analytic.Regime", "Conjectures.JinNebel.Analytic.SecondTail", "Conjectures.JinNebel.Analytic.Sinc", "Conjectures.JinNebel.Analytic.SincProduct", "Conjectures.JinNebel.Analytic.Slices", "Conjectures.JinNebel.Analytic.Tails", "Conjectures.JinNebel.Centered", "Conjectures.JinNebel.CertCore", "Conjectures.JinNebel.CertRun", "Conjectures.JinNebel.Concave", "Conjectures.JinNebel.Criterion", "Conjectures.JinNebel.Final", "Conjectures.JinNebel.Gauss", "Conjectures.JinNebel.Height4", "Conjectures.JinNebel.Kernel", "Conjectures.JinNebel.KernelBound", "Conjectures.JinNebel.KernelCert", "Conjectures.JinNebel.KernelRec", "Conjectures.JinNebel.Main", "Conjectures.JinNebel.Mid.Assembly", "Conjectures.JinNebel.Mid.GridCert", "Conjectures.JinNebel.Mid.Regime", "Conjectures.JinNebel.Mid.Tools", "Conjectures.JinNebel.Product", "Conjectures.JinNebel.Reduction", "Conjectures.JinNebel.SmallHeights", "Conjectures.JinNebel.Statement", "Conjectures.JinNebel.Sylvester"]
+  let expectedModules : Array String := #["Conjectures.JinNebel", "Conjectures.JinNebel.Analytic.Binom", "Conjectures.JinNebel.Analytic.Diff", "Conjectures.JinNebel.Analytic.Extract", "Conjectures.JinNebel.Analytic.FarTail", "Conjectures.JinNebel.Analytic.Fourier", "Conjectures.JinNebel.Analytic.GaussTail", "Conjectures.JinNebel.Analytic.Numerics", "Conjectures.JinNebel.Analytic.Phi", "Conjectures.JinNebel.Analytic.ProductReal", "Conjectures.JinNebel.Analytic.Regime", "Conjectures.JinNebel.Analytic.SecondTail", "Conjectures.JinNebel.Analytic.Sinc", "Conjectures.JinNebel.Analytic.SincProduct", "Conjectures.JinNebel.Analytic.Slices", "Conjectures.JinNebel.Analytic.Tails", "Conjectures.JinNebel.Centered", "Conjectures.JinNebel.CertCore", "Conjectures.JinNebel.CertRun", "Conjectures.JinNebel.CertRun.Chunk1a", "Conjectures.JinNebel.CertRun.Chunk1b", "Conjectures.JinNebel.CertRun.Chunk1c", "Conjectures.JinNebel.CertRun.Chunk2a", "Conjectures.JinNebel.CertRun.Chunk2b", "Conjectures.JinNebel.CertRun.Chunk3a", "Conjectures.JinNebel.CertRun.Chunk3b", "Conjectures.JinNebel.CertRun.Chunk4", "Conjectures.JinNebel.CertRun.Chunk5", "Conjectures.JinNebel.Concave", "Conjectures.JinNebel.Criterion", "Conjectures.JinNebel.Final", "Conjectures.JinNebel.Gauss", "Conjectures.JinNebel.Height4", "Conjectures.JinNebel.Kernel", "Conjectures.JinNebel.KernelBound", "Conjectures.JinNebel.KernelCert", "Conjectures.JinNebel.KernelCert.K10Header", "Conjectures.JinNebel.KernelCert.K10s0", "Conjectures.JinNebel.KernelCert.K10s1", "Conjectures.JinNebel.KernelCert.K10s2", "Conjectures.JinNebel.KernelCert.K10s3", "Conjectures.JinNebel.KernelCert.K10s4", "Conjectures.JinNebel.KernelCert.K10s5", "Conjectures.JinNebel.KernelCert.K10s6", "Conjectures.JinNebel.KernelCert.K10s7", "Conjectures.JinNebel.KernelCert.K5to8", "Conjectures.JinNebel.KernelCert.K9Header", "Conjectures.JinNebel.KernelCert.K9s0", "Conjectures.JinNebel.KernelCert.K9s1", "Conjectures.JinNebel.KernelCert.K9s2", "Conjectures.JinNebel.KernelCert.K9s3", "Conjectures.JinNebel.KernelCert.K9s4", "Conjectures.JinNebel.KernelCert.K9s5", "Conjectures.JinNebel.KernelRec", "Conjectures.JinNebel.Main", "Conjectures.JinNebel.Mid.Assembly", "Conjectures.JinNebel.Mid.GridCert", "Conjectures.JinNebel.Mid.Regime", "Conjectures.JinNebel.Mid.Tools", "Conjectures.JinNebel.Product", "Conjectures.JinNebel.Reduction", "Conjectures.JinNebel.SmallHeights", "Conjectures.JinNebel.Statement", "Conjectures.JinNebel.Sylvester"]
   let required : Array Name := #[`JinNebel.Conjecture, `JinNebel.main]
   let legacyPrefixes : Array String := #[]
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
