@@ -89,3 +89,32 @@ For fixed $`L`$ there are finitely many signed binary difference polynomials of 
 For every $`0<H\le\ln2`$ take $`r=\lceil1/(2H)\rceil`$ and $`t=16H`$. Now $`1/2\le rH\le1/2+\ln2`$ and $`\sigma^2e^{-2rH}=8rH e^{-2rH}>.87`$. The Poisson bound above gives $`\gamma>.99H`$ throughout this range. Thus (4) with $`s=s_0`$ and $`T=\lceil9\ln X/(4H)\rceil`$ has exponent below $`.7`$ for sufficiently small fixed $`\delta`$. The Jensen upper from (5) requires no comparison between $`s`$ and $`h`$ and gives $`N_\eta\ll_\eta(\ln p)/H`$ with a source-independent constant once $`p`$ is sufficiently large for the source. Under Lehmer's conjecture all these units have $`H\ge H_0>0`$. Deleting the union of the exceptional sets of the finite list for each $`L`$ proves (7) with $`M_\eta`$ independent of $`L`$.
 
 Conversely, if Lehmer's conjecture fails, choose a fixed unit of sufficiently small $`H`$ that (6) exceeds the proposed $`M_\eta\ln p`$. The native support box gives a fixed $`L`$ with $`|S_L(\alpha)|\le e^{L/2}`$, and every reduction passes this same filter. The positive-proportion dyadic family in (6) contradicts (7) for this $`L`$. The filter also includes reductions of both Lehmer’s Salem number and the golden ratio for every sufficiently large fixed $`L`$, since each has $`H<1/2`$ and the native support bound is at most a polynomial in $`L`$ times $`e^{LH}`$.
+
+## One common prime set for growing prefixes
+
+Put $`Q=\ln X`$, $`L_*=\lfloor Q/(100\ln(2Q))\rfloor`$ and $`F(L)=(\ln(10+L)/\ln\ln(10+L))^3`$. Fix $`0<\eta<1-e^{-1/64}`$. Outside $`O(X^{2/3})`$ primes in each sufficiently large dyad $`X<p\le2X`$, the following holds **simultaneously** for $`1\le L\le L_*`$ and all marks of order above $`\sqrt p`$ passing $`|S_L(x)|\le e^{L/2}`$:
+
+```math
+                 N_\eta(p,x)\ll_\eta F(L)\ln p.                         \tag{8}
+```
+
+Under Lehmer's conjecture one may replace $`F(L)`$ by an absolute constant. Conversely, take any single prescribed integer $`L(p)\to\infty`$ in this range, using dyads $`X=2^j`$. A bound $`N_\eta(p,x)\le M_\eta\ln p`$ for its passing marks on a density-one set of primes implies Lehmer's conjecture. The resulting equivalence includes the explicit choice $`L(p)=L_*`$.
+
+To keep the constants uniform, a single colliding pair supplies a trimmed signed polynomial $`F_0`$ of degree below $`L`$. Select any monic irreducible factor $`P`$ which vanishes at $`x`$, and write $`d=\deg P`$. Its measure satisfies $`M(P)\le M(F_0)\le\sqrt L`$ by the mean-square bound on the circle. If $`G`$ is another signed difference of width $`L`$ with $`P\nmid G`$, then $`0<|\mathop{\mathrm{Res}}(P,G)|\le L^d M(P)^L\le L^{3L/2}<p`$. Hence the whole prefix partition agrees with that at a root $`\alpha`$ of $`P`$. A cyclotomic source of degree $`d`$ has order $`\le2d^2`$ by the elementary totient bound and is excluded here. As in (7), $`0<H=\ln M(P)<\ln2`$. Across all these lengths there are at most $`L_*3^{L_*}`$ possible factors, by padding each signed word to width $`L_*`$.
+
+For each such $`P`$ use $`T=\lceil9Q/(4H)\rceil`$ and the parameters from the proof of (7). We bound the constants in the prime-character packing directly. Set $`\delta=1/(6400\pi^2)`$. In the archimedean trace coordinates take the symmetric box of real intervals and complex disks given by
+
+```math
+ |\sigma y|\le (\delta/d)\min(1,|\sigma\alpha|^{-(T-1)}).
+```
+
+Every point in this box changes each of the first $`T`$ phases by at most $`\delta`$. Its translates about distinct prime characters are disjoint modulo the trace dual. Indeed an overlap yields a nonzero representative $`y`$ of their difference in twice this box. For $`J`$ the intersection of the two evaluation ideals we have $`[\mathcal O:J]\le pp'\le4X^2`$ and $`yJ\subseteq\mathcal O^\vee=P'(\alpha)^{-1}\mathcal O`$ in the power order $`\mathcal O=\mathbb Z[\alpha]`$. Therefore $`|N(y)|\ge1/(4X^2|\mathop{\mathrm{disc}}P|)`$ by the integral index of $`P'(\alpha)yJ`$. Distinct triples give distinct characters on $`1,\alpha`$. Mahler's discriminant bound $`|\mathop{\mathrm{disc}}P|\le d^d e^{(2d-2)H}`$ follows from Hadamard on the embedding rows of the power basis. The box would give
+
+```math
+ 1\le 4X^2 |\mathop{\mathrm{disc}}P|(2\delta/d)^d e^{-(T-1)H}
+    \le 4X^2 (2\delta e^{2H})^d e^{-TH+H}<1
+```
+
+for all sufficiently large $`X`$. The same argument for a nonzero difference in $`\mathcal O^\vee`$ shows that the box injects. Since the trace dual has covolume $`2^{-r_2}/\sqrt{|\mathop{\mathrm{disc}}P|}`$ in real and complex coordinates, with $`r_2`$ complex pairs, the normalized box volume is at least $`(\delta/d)^d e^{-TH}`$. This avoids excluding any prime dividing the index of the power order. An earlier rectangular large sieve uses the same norm separation in the maximal order. [Rectangular large sieve with the discriminant visible](simultaneous-pointwise-mixing-at-prime-reductions-of-small-measure-units.md#a-rectangular-large-sieve-with-the-discriminant-visible)
+
+Integrating (3) on these translates bounds the total number of bad triples for this $`P`$ by $`(d/\delta)^d\exp[T(H-\gamma+t(s_0+\pi^2\delta))]\le(d/\delta)^d X^{.60}`$ for sufficiently large $`X`$, where $`s_0=1/64`$. Indeed $`\gamma>.99H`$ and $`t(s_0+\pi^2\delta)\le.2525H`$. From the displayed choice of $`L_*`$, $`L_*3^{L_*}(L_*/\delta)^{L_*}=X^{.01+o(1)}`$. The union over every host thus costs $`O(X^{2/3})`$ rational primes, with absolute implied constant. The surviving marks satisfy $`F_T(l)\le e^{-s_0T}`$ for every nonzero frequency. The Jensen upper in (5) gives $`N_\eta\ll_\eta T\ll_\eta Q/H`$. Dobrowolski's inequality gives $`1/H\ll F(L)`$ because $`d\le L`$. Under Lehmer one has $`1/H=O(1)`$. In the converse direction of (7) a fixed unit of sufficiently small measure passes **every** sufficiently long prefix by its native support box, so its positive-density reductions contradict a common bound even for the single chosen $`L(p)`$. [Dobrowolski's degree and measure inequality](https://doi.org/10.4064/aa-34-4-391-401)
