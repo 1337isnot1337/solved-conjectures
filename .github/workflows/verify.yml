@@ -582,3 +582,5 @@ jobs:
           python3 docs/rank-six-power-ranks/verify.py --max-exponent 100
       - name: Check Parashar's regular constituent conjecture across 19 GL_n(O_l) families
         run: python3 results/parashar-gln-regular-principal-series/verify.py
+      - name: Check Ferroni-Higashitani edge-polytope Ehrhart positivity counterexamples
+        run: python3 results/ferroni-higashitani-edge-polytope-ehrhart/verify.py
