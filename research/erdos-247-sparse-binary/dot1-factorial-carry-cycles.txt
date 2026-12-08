@@ -1,0 +1,165 @@
+Factorial residue cycles for binary carries at the critical scale
+Erdos #247 / Erdos dot 1 / 2026-12-07 UTC. Partial theorem, not #247.
+
+Statement.
+Let x be a real algebraic irrational of degree d>=2. Write B(N) for
+the binary 1-count of the fractional part of |x| through place N.
+Let a>0 denote the leading coefficient of its primitive integral
+minimal polynomial. Let G=a*d!, h=v_2(G), and m=G/2^h. On
+Z/mZ the doubling map is a permutation. For each orbit use the
+representatives 1,...,m (use m for residue zero); let rho(m) be the
+minimum average of these representatives over its orbits. Write
+C=2^h rho(m). Then
+
+    liminf B(N)^d/N >= C / (a*(1-delta_d)),
+    delta_d = (1/2)*(1/(4*pi*d))^(d/(d-1)).
+
+In particular, dropping the small denominator improvement, C/a is at
+least d!/bit_length(m). For a monic quadratic, C/a=2; for a monic
+quartic, C/a=12. These are degree-dependent constants, not a linear
+digit-count bound.
+
+Prior work and scope.
+The signed carry and gap-positivity strategy is Bailey-Borwein-Crandall-
+Pomerance (BBPC), Secs. 6-7 (https://doi.org/10.5802/jtnb.457).
+Replacing Roth by Ridout to get the basic signed constant 1/a for
+B(N)^d/N is suggested by Rivoal, p.97 of
+https://doi.org/10.1017/S1446788708000591. We use that replacement
+explicitly, not as a novelty claim. The additions here are a carry-cycle
+bound from all-distinct d-tuples and a Fourier obstruction for the
+limiting shape. We have not finished a dedicated priority check for
+these constants. The hypotheses of #247 permit B(N) much larger than
+N^(1/d), so this estimate does not answer the conjecture.
+
+1. Critical subsequence and carry recurrence.
+
+Replace x by the fractional part of |x|, which preserves the positive
+leading coefficient of the primitive polynomial, and write x=F(1/2)
+for F(z)=sum_{a_i in A} z^{a_i}, the support A of its binary expansion.
+(The letter a without a subscript denotes the leading coefficient.)
+Let P(T)=sum_{j=0}^d c_j T^j be the minimal polynomial, c_d=a, and
+b_t=[z^t]P(F(z)) for t>=1. The representation function r_j(t)
+counts ordered j-tuples from A summing to t. Thus
+    b_t=sum_{j=1}^d c_j r_j(t).
+For integers n>=0, the signed carry
+    T_n=sum_{t>n} b_t 2^(n-t)
+is integral: by P(F(1/2))=0 the tail is minus the truncated polynomial
+evaluation, scaled by 2^n. Also T_n=2T_{n-1}-b_n for n>=1.
+We have |b_t|=O((t+1)^(d-1)) by bounding the first j-1 entries of a
+tuple; the final entry is determined. Consequently one can choose
+E=ceil((2d+10) log_2(N+2)) so at n<=N the absolute tail contribution
+from indices t>=n+E is o(1), uniformly.
+
+If L=liminf B(N)^d/N is infinite there is nothing to prove. Otherwise
+take N along an increasing subsequence tending to this value; in the
+rest of the proof N is restricted to it and B(N)=O(N^(1/d)).
+
+2. Positive carries at all but o(N) positions, despite signs.
+
+The set S of positions through N with some r_j(t)>0 for j<d, j>=1,
+has O(B(N)^(d-1)) elements. Include 0 and N+1 as sentinels and consider
+consecutive u<v in this ordered set. For u>0 choose a j-tuple representing
+u; at u=0 take the empty tuple (j=0). Put w=(d-j-1)*min(A), a bounded
+nonnegative filler shift. For any fixed eta>0, Ridout applied to dyadic
+truncations gives a_(k+1)/a_k -> 1, so for every sufficiently large U
+there is t in A with (1-eta)U<=t<=U. Indeed otherwise the largest a_k<=U
+and the next a_(k+1) would have ratio bounded away from 1 infinitely
+often. Apply this with U=v-u-w-E, whenever U exceeds that threshold.
+Then s=u+w+t is a d-fold sum, u<s<=v-E, and
+    s-u >= (1-eta)(v-u)-O(E+1).
+At n=s-1 the positive top-degree tail contributes >=a/2. All lower
+terms before v vanish, and their absolute tail contribution is o(1)
+by the chosen E and polynomial coefficient bound. Hence T_(s-1)>0.
+For u<n<s, b_n>=0, so backward recurrence implies T_n>0 for every
+u<=n<s. Short gaps with too little room cost at most O_eta(E+1) per
+gap; the same cost bounds the error in the long-gap estimate. Summing
+shows >=(1-eta)N-O_eta((E+1)(|S|+1)) positive positions in [0,N-1].
+First send N to infinity and then eta to zero. The number of other
+positions is o(N).
+
+3. Most coefficients are multiples of G; modular cycle bound.
+
+For t through N, all ordered d-tuples with distinct entries contribute
+a multiple of a*d!=G. Tuples with a repeated entry generate at most
+binom(d,2)*B(N)^(d-1) exceptional sums, and the lower-degree terms
+can only contribute at S. Thus b_t=0 mod G except on o(N) indices.
+Partition the positive T_n's into consecutive runs, cutting each edge
+where the intervening b is not a multiple of G. The number of runs,
+including after restriction to any interval, is o(N)+O(1). In each
+run every step doubles modulo G, so after at most h steps the
+carries are divisible by 2^h. Their quotients then follow a doubling
+cycle modulo m. Since they remain positive, each quotient is at least
+the positive representative. Every orbit has length <=m and mean
+at least rho(m); omitted initial/partial-cycle loss costs O_G(1)
+per run. In any interval of indices I inside [0,N-1], uniformly,
+    sum_{n in I} |T_n| >= C*|I|-o(N).
+For completeness, any cycle modulo m has mean rep = m*(frequency
+of the steps where its next representative is 2r-m). The other steps
+double the representative with no wrap, and their consecutive runs
+have length <=floor(log_2 m). The zero orbit is represented by m
+with a wrap at every step. This proves rho(m)>=m/bit_length(m).
+
+4. Local mass inequality and concentration-compactness.
+
+Fix 0<=u<v<=1. Sum the absolute weighted tails |T_n| over
+ceil(uN)<=n<=floor(vN)-E. Coefficients b_t between the two endpoints
+uN,vN have total kernel weight at most 1 each, because
+sum_{n<t} 2^(n-t)<=1. Coefficients after vN contribute o(N) in total
+by the tail estimate. Hence
+    sum_{uN<=t<=vN} |b_t| >= C*(v-u)*N-o(N).
+The entire lower-degree contribution through N is O(B(N)^(d-1))=o(N).
+Therefore
+    a*sum_{uN<=t<=vN} r_d(t) >= C*(v-u)*N-o(N).
+With (u,v)=(0,1) this already gives L>=C/a>0.
+
+Pass to a further subsequence on which the empirical probability
+measure nu_N of the points a_i/N for a_i<=N weakly converges on [0,1]
+to nu. Its d-fold convolution counts exactly the ordered tuples
+whose scaled sum lies in the specified interval; conversely for
+sum<=N all entries are <=N. By convolution continuity and the
+closed-interval Portmanteau inequality,
+    mu=nu^{*d} >= gamma*U, gamma=C/(a*L),
+where U is uniform probability on [0,1]. More explicitly the lower bound
+holds first on closed subintervals of (0,1), then on open subintervals
+by exhausting from inside, then on Borel sets by regularity (or by the
+nondecreasing distribution function of the difference). Let delta=1-gamma.
+Then ||mu-U||_TV<=2*delta, where TV here denotes the full norm of a
+signed measure.
+
+Finally the Fourier transforms at, and the derivatives at, t=2*pi
+satisfy
+    |hat(mu)(t)| <= 2*delta,
+    |hat(mu)'(t) - hat(U)'(t)| <= 2*d*delta,
+    |hat(mu)'(t)| <= d*|hat(mu)(t)|^((d-1)/d).
+The first two follow from the norm bound and supports in [0,d]; the
+third follows from hat(mu)=hat(nu)^d and |hat(nu)'|<=1. Direct
+integration gives hat(U)(t)=0 and |hat(U)'(t)|=1/(2*pi).
+For delta<=1/2 this gives
+    1/(2*pi) <= d*(2*delta)^((d-1)/d) + 2*d*delta
+             <= 2*d*(2*delta)^((d-1)/d).
+So delta>=delta_d; if delta>1/2 this is immediate. Rearranging proves
+the stated estimate.
+
+Next exact gap.
+If B(N) is on the order of N/log N, the sets of lower-degree sums
+and of repeated-tuple sums need not have o(N) exceptions (already at
+d=3). The argument offers no proof that most signed carries are
+positive or see a fixed modular cycle at that larger scale. The
+sumset barrier supplies sparse supports with cofinite 2A, so support
+counting alone cannot repair this for all degrees. Any route to a
+linear bound has to exploit a stronger algebraic consequence.
+
+Finite check: carry_cycles.py enumerated all doubling cycles for monic
+polynomials of degrees 2 through 12, computing the orbit averages as
+exact fractions. Columns: d, odd part of d!, C.
+2 1 2
+3 3 3
+4 3 12
+5 15 30
+6 45 180
+7 315 840
+8 315 6720
+9 2835 60480
+10 14175 604800
+11 155925 6652800
+12 467775 79833600

@@ -1,0 +1,5 @@
+m 2 families 1 packings inspected 1 not met 0 catalog counts [1]
+m 3 families 2 packings inspected 1 not met 0 catalog counts [2, 1]
+m 4 families 8 packings inspected 4 not met 0 catalog counts [4, 2, 1]
+m 5 families 72 packings inspected 76 not met 0 catalog counts [9, 4, 2, 1]
+m 6 families 1440 packings inspected 12128 not met 0 catalog counts [20, 9, 4, 2, 1]

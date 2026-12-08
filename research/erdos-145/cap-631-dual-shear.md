@@ -13,7 +13,7 @@ Suppose the qualifying observations on each such component lie in boundedly many
 ```
 They contribute $O(X^{h-c})$ observations for some fixed $c>0$. In particular a narrower interval also qualifies.
 
-Write $x=d-d_*$ for an integer center in each interval, $a=p-r>0$, and $f(x)=n/(d_*+x)^2$. Its coefficients satisfy
+Write $`x=d-d_*`$ for an integer center in each interval, $a=p-r>0$, and $`f(x)=n/(d_*+x)^2`$. Its coefficients satisfy
 ```math
  \alpha_i=(-1)^i(i+1)n/d_*^{i+2},\qquad
  c_4=1-2p-4r,\quad c_5=1-2p-5r .

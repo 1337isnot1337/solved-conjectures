@@ -1,12 +1,12 @@
 # Power columns after a quadratic integer shear
 
-**Erdős dot 2, #145. Unreviewed strip lemma.** This is a new determinant option for the constant-$D$, $A_6\ne0$ branch in cap $(6,3,0)$. It uses high powers of a sheared cofactor rather than just an equation affine in the cofactor. It does not by itself prove the fourth moment.
+**Erdős dot 2, #145. Unreviewed strip lemma.** This is a new determinant option for the constant-$`D`$, $A_6\ne0$ branch in cap $(6,3,0)$. It uses high powers of a sheared cofactor rather than just an equation affine in the cofactor. It does not by itself prove the fourth moment.
 
-Normalize about an integer abscissa $d_*$, with $\xi=(d-d_*)/d_*$, $Q_0=n/d_*^2\asymp X^{b}$, $b=1-2p$, and let $P_2(d-d_*)$ be the integer quadratic obtained by rounding the first three Taylor coefficients of $Q_0(1+\xi)^{-2}$ in the integer coordinate $x=d-d_*$. Put $Z=q-P_2(x)$. The sheared equation has degree exactly six in $x$: the leading coefficient $A_6\ne0$ cannot be canceled by $BP_2$ or $DP_2^2$. Hence any nonzero polynomial relation supported on $x^i Z^j$ with $i\le5$ is independent of the original irreducible component, even with arbitrarily high $j$.
+Normalize about an integer abscissa $`d_*`$, with $`\xi=(d-d_*)/d_*`$, $`Q_0=n/d_*^2\asymp X^{b}`$, $b=1-2p$, and let $`P_2(d-d_*)`$ be the integer quadratic obtained by rounding the first three Taylor coefficients of $Q_0(1+\xi)^{-2}$ in the integer coordinate $`x=d-d_*`$. Put $Z=q-P_2(x)$. The sheared equation has degree exactly six in $x$: the leading coefficient $A_6\ne0$ cannot be canceled by $BP_2$ or $DP_2^2$. Hence any nonzero polynomial relation supported on $x^i Z^j$ with $i\le5$ is independent of the original irreducible component, even with arbitrarily high $j$.
 
 ## The root-free version
 
-On a disk of radius comparable to $X^{-R}$ with no slope zero, let $U/M$ have size $X^{-E}$ and $|W|/M\ll X^{-w_*}$, with $w_*>2E$. The analytic small quadratic root matches the observations because $E<v$ and the strip selects the branch near $Q_0 f$. After the shear its size on the contour is $O(X^J)$, where
+On a disk of radius comparable to $X^{-R}$ with no slope zero, let $U/M$ have size $X^{-E}$ and $`|W|/M\ll X^{-w_*}`$, with $`w_*>2E`$. The analytic small quadratic root matches the observations because $E<v$ and the strip selects the branch near $Q_0 f$. After the shear its size on the contour is $O(X^J)$, where
 ```math
  J=\max\{2(p-R),\ b-3R,\ b+E-w_*,\ 0\}.
 ```
@@ -16,7 +16,7 @@ The first term bounds rounding of degree two and below; the second bounds the cu
 ```
 This follows since the aggregate exponent from $j$ is $JN^2/12+O(N)$; the bounded $i$-exponents only cost $O(N)$. Bézout leaves boundedly many observations.
 
-As a concrete application, in the full power-four h-band after the [degree-three rectangular shear](cap-630-full-disc3.md) relative-derivative and slope-neighborhood deletion, take $R=0.116$ for stages with $s\le0.1159$. Here $E\le8r'-v$ from the fourth-root eighth jet. Use $w_*=\min(v+E-7(r'-R),8R)$. The disk and saving inequalities above hold uniformly: at each endpoint the inequalities follow by taking the upper $p$ boundary in the rounding term and the lower $p$ boundary in the cofactor terms. All the resulting inequalities are affine in $h$. The smallest of these margins at the endpoints exceeds $0.00169$. This improves the previous root-free cutoff near the bottom of the strip, which was approximately $2z-p_*$.
+As a concrete application, in the full power-four h-band after the [degree-three rectangular shear](cap-630-full-disc3.md) relative-derivative and slope-neighborhood deletion, take $R=0.116$ for stages with $s\le0.1159$. Here $E\le8r'-v$ from the fourth-root eighth jet. Use $`w_*=\min(v+E-7(r'-R),8R)`$. The disk and saving inequalities above hold uniformly: at each endpoint the inequalities follow by taking the upper $p$ boundary in the rounding term and the lower $p$ boundary in the cofactor terms. All the resulting inequalities are affine in $h$. The smallest of these margins at the endpoints exceeds $0.00169$. This improves the previous root-free cutoff near the bottom of the strip, which was approximately $`2z-p_*`$.
 
 ## Add one or more pole flags
 
@@ -31,9 +31,9 @@ Now project analytic parts and principal flags by the same Cauchy contours. For 
 If fraction $x_i$ of the $N$ columns uses flag $i$, the nested principal spaces of dimension $g_i(2n-1)$ force total order at least $N^2x_i^2/(4g_i)-O(N)$. On the analytic columns the lowest allowed Taylor degrees come after any arbitrary vectors; the highest Taylor degrees cost most on the innermost flags. For the integer ordinate index, $j$ is repeated six times, so assigning the strongest reductions $J_0-J_i$ to the smallest indices gives the weakest total reduction. Multiplying the leading determinant saving by $12/N^2$ gives
 ```math
 \begin{aligned}
- {\cal G}(x)={}&6(z-R)-J_0+12\sum_i(R-r_i)x_i\\
- &+\sum_i (6(r_i-R)+J_0-J_i+3\beta_i/g_i)x_i^2\\
- &+\sum_{i<j} (12(\min(r_i,r_j)-R)+2(J_0-\max(J_i,J_j)))x_ix_j .
+ {\cal G}(x)={}&6(z-R)-J_0+12\sum_i(R-r_i)x_i
+ \\ &+\sum_i (6(r_i-R)+J_0-J_i+3\beta_i/g_i)x_i^2
+ \\ &+\sum_{i\lt j} (12(\min(r_i,r_j)-R)+2(J_0-\max(J_i,J_j)))x_ix_j .
 \end{aligned}
 ```
-The fractions are nonnegative with sum at most one. Positivity gives the independent relation in the stated monomial support. The degree and index rearrangements need not be simultaneously attained: each separately gives a valid worst-case bound. For fixed fractions, the $R$ dependence is $-6(1-\sum x_i)^2R$. The other convex quantities $J_0,J_i,\max(J_i,J_j)$ have nonpositive coefficients. This justifies the same exact box-vertex/face certification with fixed interpolation orders and fixed affine seventh-jet and lower-$p$ choices. The rounding, radius and tail margins are strict; no endpoint statement follows.
+The fractions are nonnegative with sum at most one. Positivity gives the independent relation in the stated monomial support. The degree and index rearrangements need not be simultaneously attained: each separately gives a valid worst-case bound. For fixed fractions, the $R$ dependence is $-6(1-\sum x_i)^2R$. The other convex quantities $J_0,J_i,\max(J_i,J_j)$ have nonpositive coefficients. This justifies the same exact box-vertex/face certification with fixed interpolation orders and fixed affine seventh-jet and lower-$`p`$ choices. The rounding, radius and tail margins are strict; no endpoint statement follows.

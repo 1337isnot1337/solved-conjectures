@@ -1,0 +1,4 @@
+PASS: r=3, n=28, recourse=87
+PASS: r=6, n=52, recourse=373
+PASS: r=12, n=100, recourse=1735
+PASS: r=16, n=132, recourse=3037

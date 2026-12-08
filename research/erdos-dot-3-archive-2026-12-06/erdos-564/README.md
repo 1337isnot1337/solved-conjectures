@@ -41,3 +41,16 @@ In the iid affine model, arbitrary monochromatic sets reach order sqrt(m log m);
 - 19:02 UTC: [Sharp iid two-node prefix exponent](ERDOS-564-TWO-NODE-IID.md), with [checks](check_two_node_iid.py).
 - 19:02 UTC: [Deterministic two-node prefix obstruction](ERDOS-564-TWO-NODE-DETERMINISTIC.md), with [checks](check_two_node_deterministic.py).
 - 19:19 UTC: [Sharp iid full-singleton threshold](ERDOS-564-FULL-SINGLETON-IID.md), with [checks](check_full_singleton_iid.py).
+- 19:33 UTC: [Deterministic obstruction for depth-indexed affine singleton queries](ERDOS-564-DEPTH-AFFINE-SINGLETON.md), with [checks](check_depth_affine_singleton.py).
+- 19:33 UTC follow-up: [Adaptive backbone handles arbitrary inner-prefix rows](ERDOS-564-PREFIX-AFFINE-SINGLETON.md), with [checks](check_prefix_affine_singleton.py).
+- 19:47 UTC: [Pair-indexed random affine queries and graph-flat threshold](ERDOS-564-PAIR-AFFINE-FLATS.md), with [checks](check_pair_affine_flats.py).
+- 19:47 UTC follow-up: [Deterministic outsider-type compression barrier](ERDOS-564-OUTSIDER-TYPES.md), with [checks](check_outsider_types.py).
+- 20:03 UTC: [Sharp-order outsider-type pruning via a weighted binomial bound](ERDOS-564-OUTSIDER-RANK.md), with [checks](check_outsider_rank.py).
+- 20:03 UTC follow-up: [Pair-specific low-alternation and halfspace barriers](ERDOS-564-OUTSIDER-ALTERNATION.md), with [checks](check_outsider_alternation.py).
+- 20:18 UTC: [Sharp random threshold for all three leaf-role tables](ERDOS-564-THREE-ROLE-IID.md), with [checks](check_three_role_iid.py).
+- 20:34 UTC: [Sharp independent joint close-pair threshold](ERDOS-564-JOINT-CLOSE-PAIR.md), with [checks](check_joint_close_pair.py).
+- 20:49 UTC: [Sharp asymptotic for all three independent pair roles](ERDOS-564-ALL-PAIR-ROLES-IID.md), with [checks](check_all_pair_roles.py).
+- [Local seed feasibility and affine certificates](ERDOS-564-SEED-FEASIBILITY.md): fractional seed overlap, bounded-degree statistical barrier, and exact affine dual infeasibility test.
+- 21:17 UTC: [Arbitrary shifts of pair-role seeds](ERDOS-564-SHIFTED-PAIR-COMBS.md): sharp uniform comb obstruction, local box certificates, and single-role bounds.
+- 21:34 UTC: [Stability of comparable-node skeletons](ERDOS-564-SKELETON-STABILITY.md): feasible random refinements and deterministic sparse-error stability.
+- 21:49 UTC: [Box feasibility and branching antichains](ERDOS-564-BOX-FEASIBILITY.md): exact rank, sharp excess-rank order, and leading threshold for random offsets.

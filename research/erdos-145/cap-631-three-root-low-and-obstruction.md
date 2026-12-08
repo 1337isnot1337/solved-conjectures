@@ -4,7 +4,7 @@
 
 ## Cover up to the total exponent 0.390
 
-Use the [first three-root checkpoint](cap-631-three-root-localization.md), with stage exponent $z$, clipped radii $s\ge u\ge w$, and $E=s+u+w$. Remove $s\ge r_0(h)$ by the fixed-component root-neighborhood count. Remove $s\le2z-p_*-2\varepsilon$ by the root-free criterion. The original $E<0.215$ bound still applies. In the remaining region, $s\ge0.091$ and $s\le r_0(h)<z$ by a fixed margin.
+Use the [first three-root checkpoint](cap-631-three-root-localization.md), with stage exponent $z$, clipped radii $s\ge u\ge w$, and $E=s+u+w$. Remove $s\ge r_0(h)$ by the fixed-component root-neighborhood count. Remove $`s\le2z-p_*-2\varepsilon`$ by the root-free criterion. The original $E<0.215$ bound still applies. In the remaining region, $s\ge0.091$ and $s\le r_0(h)<z$ by a fixed margin.
 - If $u\le0.08$, the two outside exponents total at most $0.16$. Use the [one-pole estimate](one-pole-slow-others.md) with its full $B=0.16$ allowance. Roots outside the small fixed disk cost only fixed factors.
 - If $u\ge0.08$ and $w\le0.04$, the [uneven pair](split-uneven-pole-rank.md) or [balanced pair](balanced-intermediate-poles.md) theorem applies with outside exponent at most $0.04$. The root is away from the stage scale, so no balanced stage-width exception is needed.
 - For $u\ge0.08$, $w\ge0.04$ and $0.215\le E\le0.390$, use the degree-six/seven/eight interpolants and one-, two-, or three-pole flags from the preceding checkpoint.
