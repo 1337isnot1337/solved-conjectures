@@ -545,10 +545,6 @@ import Conjectures.CircularCompleteMinusEdgePath
 import Conjectures.CircularCompleteMinusEdgeTransversals
 import Conjectures.CircularCompleteMinusEdgeGraph
 import Conjectures.CircularCompleteMinusEdgeOrder
-import Conjectures.SternHalfPlaneBasic
-import Conjectures.SternHalfPlaneParabola
-import Conjectures.SternHalfPlaneShift
-import Conjectures.SternHalfPlaneContinuant
 import Conjectures.HartkeMatchingExcessDigits
 import Conjectures.HartkeMatchingExcessDivision
 import Conjectures.HartkeMatchingExcessSplit
