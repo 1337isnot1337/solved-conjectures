@@ -1,0 +1,63 @@
+# The least coefficient height of a relation at a slow binary multiplier
+
+Fix $`C,\kappa>0`$. For a prime $`p`$ put $`Q=\ln p`$, $`n=\lceil C Q\rceil`$ and take $`x\in\mathbb F_p^\times`$ of multiplicative order at least $`\kappa n`$. Write $`E(x)=-\ln\max_s\Pr(\sum_{j<n}\xi_j x^j=s)`$ for independent fair bits, and $`Y(x)`$ for the support size. Then $`\ln Y(x)\ge E(x)`$. The original binary width uses $`C=1/\ln2`$, and the order condition includes $`\mathop{\mathrm{ord}}_p(x)>\sqrt p`$ for large primes.
+
+**A short quadratic congruence forces growth on a density-one set of primes.** For each fixed $`0<\epsilon<1/3`$ there is $`\delta=\delta(C,\kappa,\epsilon)>0`$ such that every eligible $`x`$ satisfying
+```math
+ ux^2+vx+w=0\pmod p,\qquad
+   0\lt\max(|u|,|v|,|w|)\le p^{1/3-\epsilon}
+```
+has $`E(x)\ge\delta\ln p`$ at all sufficiently large primes in this set. In particular it has $`Y(x)\ge p^\delta`$. The bound uses the actual distribution of the full binary word. The exponent $`1/3`$ is sharp as a threshold for detecting a special multiplier because pigeonhole gives a nonzero quadratic congruence of height at most $`p^{1/3}`$ for every $`x`$.
+
+## All shorter coefficient lists at once
+
+Define $`\mu_k(x)`$ to be the smallest maximum absolute coefficient of a nonzero integral polynomial of degree less than $`k`$ vanishing at $`x`$ modulo $`p`$. There is one set of relative density one among the primes with the following property. Whenever $`E=E(x)\le c_{C,\kappa} Q`$, one may choose a marked monic irreducible nontorsion unit polynomial $`P`$ of degree $`d`$ such that **simultaneously for all** $`1\le k\le d`$,
+```math
+ Q-k\ln3-O_{C,\kappa}\!\left(\ln(2Q)+
+       \frac{(1+E)^2}{Q\ln(2+Q/(1+E))}\right)
+             \ \le\ k\ln\mu_k(x)\ \le\ Q .                              \tag{1}
+```
+For any sequence on this prime set with $`E=o(Q)`$, one has $`d\to\infty`$ and $`k\ln\mu_k(x)=(1+o(1))Q`$ uniformly up to $`d`$. In particular the quadratic and every fixed higher-degree test apply to a single multiplier regardless of the behavior of neighboring multipliers or of a shorter prefix.
+
+For the proof, use the original-width inverse theorem for the largest binary atom. It holds at every large prime if $`E/Q`$ is sufficiently small. In the cyclotomic case its native prefix estimate gives $`E\gg_C\min(\mathop{\mathrm{ord}}_p(x),n)`$, excluded by our constants. Otherwise it supplies a root $`P(x)=0`$ of degree and log Mahler measure satisfying
+```math
+ d\ll_C\frac{E}{\ln(2+n/E)},\qquad H=\ln M(P)\ll_C E/n .                 \tag{2}
+```
+[Original-width inverse theorem, (3) and the cyclotomic alternative](binary-growth-from-the-order-or-a-moving-rational-return.md#lifting-with-the-observed-atom)
+
+On a dyad $`X<p\le2X`$ set $`Q_X=\ln X`$, $`r=\lceil E\rceil`$ and $`D_r=1+r^2/[Q_X\ln(2+Q_X/r)]`$. Form the common list of all nontorsion unit polynomials satisfying the upper degree and measure caps in (2), with $`r`$ and $`Q_X`$ in place of $`E`$ and $`Q`$. For a constant $`A`$ depending on $`C`$, it has at most $`e^{A D_r}`$ members. Indeed the uniform polynomial count of Dubickas and Konyagin is $`\exp(O(d\ln T+\sqrt d))`$ in each degree for the bounded range $`1<T=\exp(O_C(r/Q_X))`$. At any contributing nontorsion degree, Dobrowolski gives $`\sqrt d\ll d\ln T`$. Summing over all permitted degrees costs $`\exp(O_C(D_r))`$ as well. The list is formed before the prime or its multiplier is chosen. [Uniform count and degree absorption](how-many-algebraic-sources-can-explain-a-small-dissociated-rank.md#a-lattice-cutoff-from-the-measured-rank) · [Dubickas and Konyagin, equation (5)](https://matwbn.icm.edu.pl/ksiazki/aa/aa86/aa8643.pdf#page=4)
+
+Put $`S_r=2A D_r+12\ln(2Q_X)`$, enlarging $`A`$ if necessary. For each host and $`1\le k\le d`$, test all nonzero integer polynomials $`F`$ of degree less than $`k`$ and height at most $`B=\frac13\exp((Q_X-S_r)/k)`$. If $`B<1`$ there is nothing to test. Otherwise there are at most $`(3B)^k`$ tests. Each $`F(\alpha)`$ is nonzero at a root $`\alpha`$ of $`P`$ because $`\deg F<d`$. If $`F(x)=0`$ at a mark of $`P`$, then $`p`$ divides the nonzero integer norm, whose log absolute value is at most $`d\ln(kB)+(k-1)H`$. This costs $`O_C(1+Q_X)`$ dyadic primes per test. Summing over the list and the $`O_C((1+Q_X)^2)`$ choices of $`r,k`$ discards $`O_{C,\kappa}(X/(\ln X)^2)`$ primes. On every remaining prime, $`\mu_k(x)>B`$. Conversely, the $`(\lfloor p^{1/k}\rfloor+1)^k>p`$ integer vectors with coordinates between zero and $`\lfloor p^{1/k}\rfloor`$ cannot all have distinct evaluations. Their differences prove the upper bound in (1).
+
+Summing on dyadic intervals gives the claimed prime set. As $`E=o(Q)`$, (2) gives $`d=o(Q)`$ and $`H=o(1)`$. Bounded-degree monic unit polynomials have a positive minimum log Mahler measure after torsion is excluded, by coefficient bounds and Kronecker's theorem. Hence $`d\to\infty`$ and (1) is uniform in the asserted range. For a fixed $`k`$, choose $`\delta`$ small enough that $`E\le\delta Q`$ forces $`d\ge k`$ and the error in (1) is less than $`k\epsilon Q`$ for large primes. A congruence of height at most $`p^{1/k-\epsilon}`$ is then impossible. This proves the initial claim and its analogue in every fixed dimension $`k\ge2`$. A moving rational return gives other bounds valid at each prime. [Moving rational returns](binary-growth-from-the-order-or-a-moving-rational-return.md)
+
+## The least height of a fractional-linear map
+
+For $`g(T)=(aT+b)/(cT+d_0)\in\mathrm{PGL}_2(\mathbb Q)`$, use primitive integral coefficients and set $`\mathcal H(g)=\max(|a|,|b|,|c|,|d_0|)`$. A map joining residues must have nonzero determinant modulo $`p`$ and be defined at the input. On one density-one prime set, for all sequences of eligible $`x,y`$ with $`E(x),E(y)=o(Q)`$, the following hold.
+
+- When $`y\notin\{x,-x,x^{-1},-x^{-1}\}`$, the minimum height joining $`x`$ to $`y`$ is $`p^{1/4+o(1)}`$.
+- When $`y`$ is one of these four values, the corresponding map has height one. The least height of any *other* rational map joining this pair is $`p^{1/3+o(1)}`$.
+
+For the lower bound, use the two host lists indexed by $`r_1,r_2`$. For each pair $`P_1,P_2`$ and matrix of height at most $`B=\frac13\exp((Q_X-S_{r_1}-S_{r_2})/4)`$, form the product of the **nonzero** values
+```math
+                 c\alpha_i\beta_j+d_0\beta_j-a\alpha_i-b
+```
+over all pairs of their complex roots. This is a nonzero rational integer by Galois invariance and integrality, with the empty product equal to one. Its log absolute value is at most $`d_1d_2\ln(4B)+d_2 H_1+d_1 H_2`$ when $`B\ge1`$. Each factor is bounded by $`4B\max(1,|\alpha_i|)\max(1,|\beta_j|)`$. Omitting zero factors preserves the bound since every majorant is at least one. This costs $`O_C(1+Q_X^2)`$ dyadic primes per pair and matrix. There are at most $`(3B)^4`$ matrices. Summing over both lists and all $`r_1,r_2`$ discards another $`O_{C,\kappa}(X/(\ln X)^2)`$ primes. At a remaining prime, choose roots over the two marks in a common splitting field at the same prime ideal. Their form vanishes after reduction, hence vanishes exactly. Thus each joining map under this cutoff satisfies $`\beta=g(\alpha)`$. Its denominator cannot vanish there since it is defined after reduction. This nonzero-product sieve also applies when some other conjugate pair already satisfies the form.
+
+Three distinct conjugates now bound the height of the rational map independently of the catalogue. Indeed $`\alpha`$ and $`\beta`$ generate the same field, and their common degree tends to infinity. For three joint conjugate pairs take the rows $`(\alpha_i,1,-\alpha_i\beta_i,-\beta_i)`$. They have rank three, since three distinct inputs and their three distinct images determine a unique fractional-linear map. The four signed maximal minors give its projective coefficient vector. At each archimedean place each minor has absolute value at most six times the product of the three row norms in the sup norm. At the other places the same inequality holds with factor one. Taking the projective height over a splitting field gives
+```math
+                 \ln\mathcal H(g)\le\ln6+3h(\alpha)+3h(\beta),
+```
+where $`h`$ is the absolute logarithmic height. Thus the primitive integral matrices belong to a fixed finite set. If one matrix occurs along a sequence, the conjugates of each of $`\alpha,\beta`$ equidistribute for normalized arclength on the unit circle by Bilu's theorem. On the Riemann sphere the two measures are related by the same continuous map $`g`$, so $`g`$ preserves that arclength measure. It maps the circle onto itself. If it maps the disk onto itself, its boundary mean is $`g(0)`$ by the mean-value formula, and is zero by preservation of arclength. Thus it is a rotation, and its rational coefficients force $`g(T)=\pm T`$. If it exchanges the disk and its exterior, apply the same argument to $`1/g`$. Since $`S_{r_i}=o(Q)`$, this proves the claimed lower bound off the four symmetries. [Bilu, *Limit distribution of small points on algebraic tori*, Theorem 1.1](https://people.math.harvard.edu/~demarco/Math295/Bilu_equidistribution.pdf)
+
+For the matching upper bound, two vectors in $`[0,\lfloor p^{1/4}\rfloor]^4`$ agree upon evaluation against $`(x,1,-xy,-y)`$. Their nonzero difference is a matrix of height $`U\le p^{1/4}`$. If its bottom row vanishes at $`x`$, a nonzero row gives $`\mu_2(x)\le U`$. Otherwise a rationally singular matrix forces $`y`$ to equal a ratio of two integer entries of absolute value at most $`U`$, giving $`\mu_2(y)\le U`$. Both contradict (1). The nonzero determinant has magnitude at most $`2U^2<p`$, so this matrix gives a joining map, also after primitive normalization.
+
+For a pair related by one of the four symmetries, composing on the left with its inverse preserves matrix height. It suffices to consider the stabilizer of $`x`$. Any nonidentity map fixing $`x`$ gives a nonzero quadratic relation with coefficients $`(c,d_0-a,-b)`$ of height at most $`2\mathcal H(g)`$. Conversely, given a relation $`u x^2+v x+w=0`$ realizing $`\mu_3(x)`$, take the matrix with rows $`(t,-w)`$ and $`(u,t+v)`$. At least one of $`t=0,1,2`$ has $`t^2+vt+uw\ne0\bmod p`$. Its denominator cannot vanish at $`x`$, since the relation would then make both numerator and denominator vanish there. The resulting map is nonidentity over $`\mathbb Q`$ and has height at most $`\mu_3(x)+2`$. Equation (1) gives the asserted second exponent.
+
+## How often the quadratic certificate applies
+
+There are many high-order multipliers covered by the quadratic growth conclusion even after excluding short linear relations. Fix $`1/4<\theta<1/3`$ and $`0<\epsilon'<1/2`$. On all but $`o(X/\ln X)`$ primes in $`X<p\le2X`$, at least $`\gg_\theta X^{3\theta}/\ln X`$ distinct marks of order greater than $`\sqrt p`$ admit a quadratic of height $`\le X^\theta`$ and admit no nonzero linear relation of height $`\le p^{1/2-\epsilon'}`$. Every one of these marks satisfies $`E\gg_{C,\theta}\ln p`$ on the prime set of (1).
+
+To see this, put $`U=\lfloor X^\theta\rfloor`$. Use quadratics $`aT^2+bT+c`$ with prime $`U/2<a\le U`$, even $`0\le b\le U`$ and $`1\le c\le U/4`$ congruent to two modulo four. They are primitive, Eisenstein at two, and pairwise nonproportional. Their number is $`N\asymp U^3/\ln U`$. For fixed $`a,b`$, summing the root counts $`1+\chi_p(b^2-4ac)`$ over this progression gives the number of permitted $`c`$ plus $`o_\theta(U)`$, uniformly in the dyadic prime. Scaling turns the character sum into a sum over an interval of length comparable to $`U>p^{1/4+\delta_\theta}`$. Thus the total root incidence is $`(1+o(1))N`$. [Burgess's interval bound as stated by Treviño, pp. 1–2](https://campus.lakeforest.edu/trevino/Burgess.pdf#page=1)
+
+Distinct quadratics have a nonzero integer resultant of size $`O(U^4)`$, so each pair shares a residue root at only $`O(1)`$ primes in the dyad and at most two roots at each. Outside $`O(N)`$ primes, repeated incidences therefore cost at most $`N/4`$. The same test against every primitive linear polynomial of height at most $`R=(2X)^{1/2-\epsilon'}`$ costs $`O(R^2)`$ more exceptional primes if at most $`N/4`$ further incidences are to be lost. Each nonzero resultant is $`O(UR^2)`$, and there are $`O(NR^2)`$ pairs. Both prime losses are $`o(X/\ln X)`$. Finally at most $`\sqrt p\,\tau(p-1)=p^{1/2+o(1)}`$ residues have order at most $`\sqrt p`$, and zero contributes at most one. This leaves $`\gg N`$ high-order marks. The criterion detects a single mark from its own short relation. For arbitrary marks the existence of such a relation below the stated exponent remains a separate condition.
