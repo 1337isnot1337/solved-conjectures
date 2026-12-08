@@ -1379,7 +1379,7 @@
     {
       "id": "erdos-pinned-distance-average",
       "title": "A positive gap above one third for mean pinned distances",
-      "status": "written_unformalized",
+      "status": "lean_complete",
       "source": "https://users.renyi.hu/~p_erdos/1987-27.pdf#page=2",
       "scope": "There are absolute constants η > 0 and n₀ such that for every planar n-point set with n ≥ n₀ and either no three collinear or no four cocircular, the sum over pins of the number of distinct positive distances exceeds (1/3 + η)n².",
       "difficulty": "advanced",
@@ -1388,7 +1388,8 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-general-position-pinned-distances/UNRESTRICTED-REVIEW.md",
       "catalogue": [
         "erdos-general-position-pinned-distances"
-      ]
+      ],
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/results/erdos-general-position-pinned-distances/FORMALIZATION.md"
     },
     {
       "id": "erdos-pinned-distance-site-centered",
@@ -2584,14 +2585,14 @@
     {
       "id": "nemeth-seberry-shu-permanent-values",
       "title": "Németh–Seberry–Shu distinct permanent values of binary circulants",
-      "status": "written_lean_incomplete",
+      "status": "lean_complete",
       "source": "https://documents.uow.edu.au/~jennie/WEBPDF/071_1979.pdf",
       "scope": "There is a positive real c and a natural threshold P₀ such that for every prime p ≥ P₀, the number of distinct permanent values of binary circulants of order p is at least c p².",
       "difficulty": "advanced",
       "mission": "nemeth-seberry-shu-permanent-values",
       "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/docs/nss/quadratic-refinement.md",
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/docs/nemeth-seberry-shu-status-search.md",
-      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/nemeth-seberry-shu/FORMALIZATION.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/results/nemeth-seberry-shu/FORMALIZATION.md",
       "catalogue": [
         "nemeth-seberry-shu"
       ]
