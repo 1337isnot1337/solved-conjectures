@@ -592,3 +592,5 @@ jobs:
         run: python3 results/shramov-kourovka-21-121b-p-jordan/verify.py
       - name: Check Bogo-Li Pi_17 partial Hasse self-reciprocity and p=31327 degree drop
         run: python3 results/bogo-li-pi17-partial-hasse/verify.py
+      - name: Check Djellout-Yang Hayashi-Yoshida LDP counterexample bounds
+        run: python3 results/djellout-yang-hayashi-yoshida-ldp/verify.py

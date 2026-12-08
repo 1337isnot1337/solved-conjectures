@@ -116,6 +116,12 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 | --- | --- | --- | --- |
 | [Bogo–Li’s partial Hasse self-reciprocity conjecture](results/bogo-li-pi17-partial-hasse/) | Proves the self-reciprocity conjecture of Bogo and Li ([arXiv:2601.16944](https://arxiv.org/abs/2601.16944)) for the partial Hasse polynomials $`\mathrm{ph}_{\mathfrak{p},j}^{\Pi_{17}}(J)`$ for every prime $`p \neq 2, 17`$ and every $`\mathfrak{p} \mid p`$ (Theorem 1), and proves an explicit apparent-singularity double-root degree drop at $`p = 31327`$ where $`\deg \mathrm{ph}_{\mathfrak{p}_1, 2}^{\Pi_{17}}(J) = 15661`$ instead of $`15663`$ (Theorem 2). | ⬜ Not formalized | [Proof](results/bogo-li-pi17-partial-hasse/PROOF.md) · [Independent review and prior art](results/bogo-li-pi17-partial-hasse/REVIEW.md) · [Exact verifier](results/bogo-li-pi17-partial-hasse/verify.py) |
 
+## Large deviations for asynchronous covariation estimators
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Djellout–Yang’s Hayashi–Yoshida large-deviation conjecture](results/djellout-yang-hayashi-yoshida-ldp/) | Disproves Conjecture 5.4 (`conj:speed`) of Djellout and Yang ([arXiv:2612.07201](https://arxiv.org/abs/2612.07201)) for the Hayashi–Yoshida estimator under independent Poisson sampling via two explicit partially overlapping gap mechanisms, proving strict exponential failure of the conjectured $`\sqrt{n}`$-speed large deviation principle and exact upper-tail / two-gap dominance. | ⬜ Not formalized | [Proof](results/djellout-yang-hayashi-yoshida-ldp/PROOF.md) · [Independent review and prior art](results/djellout-yang-hayashi-yoshida-ldp/REVIEW.md) · [Exact verifier](results/djellout-yang-hayashi-yoshida-ldp/verify.py) |
+
 ## Ehrhart theory of graph edge polytopes
 
 | Result | Scope | Lean status | Evidence |
