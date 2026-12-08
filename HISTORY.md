@@ -1,5 +1,9 @@
 # History
 
+## 6 December 2026 — Earlier resolutions in the research catalogue
+
+The research catalogue now credits the earlier answers to Zhang’s deletion-values question, the CUT Family B threshold conjecture, Han–Sabag–Kostina–Hassibi’s matrix conjecture, the six- and seven-speed equality classifications, and Alexandersson’s Fuss–Catalan real-rootedness conjecture. All six packages remain as unranked supplements with their existing verification evidence. They include the exact deletion-value formula, the CUT converse and the two-mode matrix witness. The publication branch records the source comparisons and priority findings. [Han–Sabag–Kostina–Hassibi](https://github.com/1337isnot1337/solved-conjectures/pull/1158) · [Alexandersson](https://github.com/1337isnot1337/solved-conjectures/pull/1159) · [Six- and seven-speed classifications](https://github.com/LeeMarshall1113/ai-math-results/tree/a43cb0b9e0b6f762118b2acb8ee62cd31bdcbc89/results/lonely-runner-tight-6-7) · [Zhang and CUT](https://github.com/1337isnot1337/solved-conjectures/pull/1178).
+
 ## 6 December 2026 — Stern-polynomial prior resolution on research
 
 Removed the Stern-polynomial entry and its active verification targets from the research catalogue. Shunshun Ma’s Theorem 1 covers every positive index. The original tracking issue records the certificate review and the earlier withdrawal on the publication branch. The November checkpoint below links to the archived work. [Prior proof](https://doi.org/10.5281/zenodo.23639859) · [Discovery withdrawal](https://github.com/1337isnot1337/solved-conjectures/issues/447#issuecomment-7200459492).

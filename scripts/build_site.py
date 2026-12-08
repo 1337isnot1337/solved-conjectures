@@ -45,6 +45,12 @@ UNRANKED_SUPPLEMENTS = {
     "chow-conjecture",
     # Kept as later derivations after a confirmed earlier public resolution.
     "byrne-tait-odd-sidon",
+    "alexandersson-fuss-catalan",
+    "cut-family-b",
+    "han-sabag-kostina-hassibi",
+    "tight-seven-speeds",
+    "tight-six-speeds",
+    "zhang-deletion-values",
 }
 SCOPE_LABELS = {"partial": "Partial result on an open problem", "supplement": "Unranked supplement"}
 PARTIAL_CATEGORIES = {
