@@ -1,14 +1,16 @@
 # A continuum lower bound of 0.3806361 for Erdős's minimum overlap problem
 
-**Theorem (research candidate).** Let $`f:[0,2]\to[0,1]`$ be measurable with integral one. Put $`g=1-f`$ on the board, extend both functions by zero, and put $`C(t)=\int_{\mathbb R} f(x)g(x+t)\,dx`$. Then
+**December 6 certificate (independent review pending).** Let $`f:[0,2]\to[0,1]`$ be measurable with integral one. Put $`g=1-f`$ on the board, extend both functions by zero, and put $`C(t)=\int_{\mathbb R} f(x)g(x+t)\,dx`$. Then
 
 ```math
 \sup_{t\in[-2,2]} C(t)>P,\qquad P=0.3806361 .
 ```
 
-In particular, the infimum of these suprema is at least $`P`$. For every balanced partition of the first $`2m`$ integers, some signed difference between the two classes occurs at least $`\lceil Pm\rceil`$ times. Indeed the profile constant on the $`2m`$ intervals of length $`1/m`$ interpolates linearly between the signed difference counts divided by $`m`$. The exact minimum-overlap constant remains open. The proof and rational certificate below have author checks and await independent mathematical review. [Original problem, `18](https://www.renyi.hu/~p_erdos/1961-22.pdf#page=11) · [White, equations (1.1) and (2.1)](https://arxiv.org/pdf/2201.05704)
+In particular, the infimum of these suprema is at least $`P`$. For every balanced partition of the first $`2m`$ integers, some signed difference between the two classes occurs at least $`\lceil Pm\rceil`$ times. Indeed the profile constant on the $`2m`$ intervals of length $`1/m`$ interpolates linearly between the signed difference counts divided by $`m`$. The exact minimum-overlap constant remains open. The proof and rational certificate below have author checks and await independent mathematical review. [Original problem, section 18](https://www.renyi.hu/~p_erdos/1961-22.pdf#page=11) · [White, equations (1.1) and (2.1)](https://arxiv.org/pdf/2201.05704)
 
-Samar's joint certificate gives a lower floor of 0.3806359418554163650082545. Our [earlier variance estimate](offset-moment.md) raises it to 0.380635951008. The additional constraint here is that the masses on *every displacement of the grid* are integrals of one measurable function. A single supporting affine functional exploits this constraint. A step function specifies the functional, while the resulting inequality applies to every admissible density.
+Samar's joint certificate gives a lower floor of 0.3806359418554163650082545. The [earlier scalar calculation](offset-moment.md) gave 0.380635951008 using the sharp variance bound proved by Uyar on December 5. The additional constraint here is that the masses on *every displacement of the grid* are integrals of one measurable function. A single supporting affine functional exploits this constraint. A step function specifies the functional, while the resulting inequality applies to every admissible density.
+
+Samar's December 7 proof raises the public lower bound to 0.38063623. The argument below records the supporting functional and its limit at a higher trial peak. [Samar's formal theorem](https://github.com/jsamar/erdos36-lower-bound-lean4/tree/6cd32947f50778308988f564845b4fe4eabb715a) · [Uyar's paper](https://github.com/aliuyar1234/verified-math-bounds/blob/88501d78ed35ec76f3cc6642a5d8820a95585bd0/124-erdos-minimum-overlap/PAPER.tex)
 
 ## The budget in the first moment interval
 
