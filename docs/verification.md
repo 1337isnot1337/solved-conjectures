@@ -8,6 +8,10 @@ dependencies and proof scope are separate from the site checks.
 
 Run `python3 results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/verify.py` from the repository root (requires Python 3.12+). It verifies the commutative–centralizer dimension bound $`\dim_F U + \dim_F C_{M_m(F)}(U) \le m^2`$ over finite fields including non-prime fields and $`p \mid m`$, checks bimodule and skew-local-ring centralizer indices, verifies the $`p`$-adic valuations and Diophantine branch obstructions, and checks the composite reduction identities. [Proof](../results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/PROOF.md) · [Independent review](../results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/REVIEW.md)
 
+## Micheli–Papikian’s Drinfeld isogeny stabilization conjecture
+
+Run `python3 results/micheli-papikian-drinfeld-isogeny-stabilization/verify.py` from the repository root (requires Python 3.12+). It verifies the exact lattice-filtration stabilization bound $`N(\phi,\psi) \le r`$ across cyclic, split, and wild-$`p \mid r`$ maximal orders over $`\mathbb{F}_q[T]`$, verifies the explicit maximal-stabilization witnesses $`N = r`$ for $`r = 2, 3, 4, 5`$, and checks all explicit examples in Micheli–Papikian. [Proof](../results/micheli-papikian-drinfeld-isogeny-stabilization/PROOF.md) · [Independent review](../results/micheli-papikian-drinfeld-isogeny-stabilization/REVIEW.md)
+
 ## Ferroni–Higashitani’s edge-polytope Ehrhart positivity conjecture
 
 Run `python3 results/ferroni-higashitani-edge-polytope-ehrhart/verify.py` from the repository root (requires Python 3.12+, NumPy, and SciPy). It certifies exact rational primal/Farkas convex-hull lattice membership on small graphs, independently interpolates the full degree-$`d`$ Ehrhart polynomials of all six headline counterexamples through $`t = d + 4`$, checks $`[t^1]E \lt 0`$ in exact rational arithmetic for all $`14 \le a \le 160`$ and $`15 \le a \le 180`$, and certifies the pure-rational monotonic tail bounds at $`a = 160, 180`$. [Proof](../results/ferroni-higashitani-edge-polytope-ehrhart/PROOF.md) · [Independent review](../results/ferroni-higashitani-edge-polytope-ehrhart/REVIEW.md)
