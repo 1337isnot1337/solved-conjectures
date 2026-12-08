@@ -363,6 +363,21 @@
       ]
     },
     {
+      "id": "bressoud-goulden-unimodality",
+      "title": "Bressoud–Goulden tournament-word unimodality counterexample",
+      "status": "lean_complete",
+      "source": "https://doi.org/10.1090/S0002-9947-1985-0797055-8",
+      "scope": "The generating polynomials of tournament inversions and tournament major index need not both be unimodal. Smara’s five-letter example has consecutive inversion coefficients 234, 232 and 234.",
+      "difficulty": "advanced",
+      "mission": "bressoud-goulden-unimodality",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/results/bressoud-goulden-unimodality/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/results/bressoud-goulden-unimodality/verification/receipt.json",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/lean/Conjectures/BressoudGoulden.lean",
+      "catalogue": [
+        "bressoud-goulden-unimodality"
+      ]
+    },
+    {
       "id": "brown-cameron-random-independence",
       "title": "Brown–Cameron independence-root stability in random graphs",
       "status": "written_unformalized",
@@ -1100,6 +1115,20 @@
       ]
     },
     {
+      "id": "erdos-1095-uniform-lcm",
+      "title": "The exact Erdős–Selfridge exceptions to the binomial least-common-multiple bound",
+      "status": "written_unformalized",
+      "source": "https://users.renyi.hu/~p_erdos/1974-01.pdf",
+      "scope": "For indices at least two, the only failures of the strict least-common-multiple bound are 2, 3 and 6. The repository has a reviewed written proof and integer certificates.",
+      "difficulty": "advanced",
+      "mission": "erdos-1095-uniform-lcm",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/results/erdos-1095-uniform-lcm/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/results/erdos-1095-uniform-lcm/REVIEW.md",
+      "catalogue": [
+        "erdos-1095-uniform-lcm"
+      ]
+    },
+    {
       "id": "erdos-23-vega",
       "title": "The weighted Erdős bipartization bound for Vega-template preimages",
       "status": "written_unformalized",
@@ -1350,7 +1379,7 @@
     {
       "id": "erdos-pinned-distance-average",
       "title": "A positive gap above one third for mean pinned distances",
-      "status": "written_unformalized",
+      "status": "lean_complete",
       "source": "https://users.renyi.hu/~p_erdos/1987-27.pdf#page=2",
       "scope": "There are absolute constants η > 0 and n₀ such that for every planar n-point set with n ≥ n₀ and either no three collinear or no four cocircular, the sum over pins of the number of distinct positive distances exceeds (1/3 + η)n².",
       "difficulty": "advanced",
@@ -1359,7 +1388,8 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/erdos-general-position-pinned-distances/UNRESTRICTED-REVIEW.md",
       "catalogue": [
         "erdos-general-position-pinned-distances"
-      ]
+      ],
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/results/erdos-general-position-pinned-distances/FORMALIZATION.md"
     },
     {
       "id": "erdos-pinned-distance-site-centered",
@@ -1639,6 +1669,21 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/docs/verification/frankl-components-44516856625/high-girth-theorem.json",
       "catalogue": [
         "frankl-generator-families"
+      ]
+    },
+    {
+      "id": "fu-tang-han-zeng-gamma",
+      "title": "Fu–Tang–Han–Zeng gamma-positivity for 123-avoiding derangements",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/abs/1805.08945",
+      "scope": "The excedance polynomial for 123-avoiding derangements has a nonnegative gamma expansion in every size and a positive central gamma coefficient in each positive even size.",
+      "difficulty": "advanced",
+      "mission": "fu-tang-han-zeng-gamma",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/results/fu-tang-han-zeng-gamma/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/results/fu-tang-han-zeng-gamma/verification/receipt.json",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/lean/Conjectures/FuTangHanZengGamma.lean",
+      "catalogue": [
+        "fu-tang-han-zeng-gamma"
       ]
     },
     {
@@ -2540,14 +2585,14 @@
     {
       "id": "nemeth-seberry-shu-permanent-values",
       "title": "Németh–Seberry–Shu distinct permanent values of binary circulants",
-      "status": "written_lean_incomplete",
+      "status": "lean_complete",
       "source": "https://documents.uow.edu.au/~jennie/WEBPDF/071_1979.pdf",
       "scope": "There is a positive real c and a natural threshold P₀ such that for every prime p ≥ P₀, the number of distinct permanent values of binary circulants of order p is at least c p².",
       "difficulty": "advanced",
       "mission": "nemeth-seberry-shu-permanent-values",
       "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/docs/nss/quadratic-refinement.md",
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/docs/nemeth-seberry-shu-status-search.md",
-      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/f4dc8bea4f4825e446450029d9e74c75c0ca1742/results/nemeth-seberry-shu/FORMALIZATION.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/results/nemeth-seberry-shu/FORMALIZATION.md",
       "catalogue": [
         "nemeth-seberry-shu"
       ]
@@ -2983,6 +3028,20 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/shifted-lonely-runner-counterexamples/FORMALIZATION.md",
       "catalogue": [
         "shifted-lonely-runner-counterexamples"
+      ]
+    },
+    {
+      "id": "shiu-harmonic-denominators",
+      "title": "Shiu’s harmonic-denominator counting estimate and multiplicative gaps",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/1607.02863#page=2",
+      "scope": "Arbitrarily large multiplicative gaps between indices with full harmonic denominators contradict Shiu’s proposed two-sided estimate of order x/log x.",
+      "difficulty": "advanced",
+      "mission": "shiu-harmonic-denominators",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/results/shiu-harmonic-denominators/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/3dea54fb7c73a22ef50892cfe9905f10eac717c4/results/shiu-harmonic-denominators/REVIEW.md",
+      "catalogue": [
+        "shiu-harmonic-denominators"
       ]
     },
     {
