@@ -53,26 +53,6 @@ In the unconditioned sample space fix all other bits, the match pattern, and the
 ```
 Every shared endpoint atom has probability at most $`e^{-G(T)}`$, by Fourier inversion and $`|\cos(y/2)|\le \exp[-(1-\cos y)/4]`$. This applies to $`a`$. The function $`G`$ is increasing, submodular and zero at the empty set, including for repeated coefficients. Indeed the mixed derivatives of its negative with respect to the nonnegative cosine couplings are nonnegative covariances, by the two-copy expansion. Summing the full-list marginal increments over the retained sites gives $`\mathbb E_{0,0}G(T)\ge G(\text{full overlap})/2`$. The two tracks on this full overlap combine to coupling $`1/2`$ at each power. At that coupling the consecutive interval cost is concave in its length by submodularity and dilation invariance. Its width-$`n`$ cost is at least $`E/K_0`$ by the binary noise inequality. Jensen's inequality now proves (3). For $`0\le k\le n/(1+E)`$ it gives $`C(k)\gg u^{2-\beta}`$ at large $`p`$. Summing against $`h(k)`$ proves (2). [Two-copy covariance argument](what-a-double-root-in-the-original-prime-cycle-says-about-binary-growth.md#a-root-and-its-inverse-in-the-same-word) · [Binary noise inequality (2)](when-one-slow-residue-class-remains-slow-at-all-prime-power-lifts.md#how-many-cheap-lifts-suffice)
 
-## Two positive real resolvent measurements
-
-The same bands can be tested at a single angle by changing the Abel regulator. For $`w>0`$ define $`A(w)=\tanh(w/2)\Re F(e^{-w})`$. Its kernel against $`\mu`$ is
-```math
- L_w(\theta)=\frac{\cosh w-1}{\cosh w-\cos\theta}.
-```
-This increases with $`w`$ and equals one at angle zero, so $`A(w)-A(v)`$ for $`0<v<w`$ is positive and cancels the forward pole exactly. For $`0<w\le1`$ the kernel is bounded below by an absolute constant on $`|\theta|\le w`$. Also $`A(w)\le u`$. The single-atom cap and the sum of the Poisson kernel over the $`q`$th roots give
-```math
- A(w)\le\frac1q\sum_{l=0}^{q-1}L_w(2\pi l/q)
- =\tanh(w/2)\coth(qw/2)\ \ll\ w+1/q .
-```
-The equality follows by summing the absolutely convergent Fourier series, retaining precisely the multiples of $`q`$. Consequently for $`0<\eta<1/2`$ the two-radius measurement satisfies
-```math
- c\max\!\left(nu^2,\frac{u^{2-\beta}}{1+E}\right)-C(p^{-\eta}+1/q)
- \ \le\ A(1/n)-A(p^{-\eta})\ \le\ u .                                  \tag{6}
-```
-A uniform bound by $`p^{-a}`$ for some $`a>0`$ on this single difference would give a power saving for $`u`$. To see how this implies Lehmer's gap, fix any nontorsion algebraic unit $`\alpha`$. A positive proportion of primes in each sufficiently large dyadic interval have a reduction of $`\alpha`$ of order greater than $`\sqrt p`$. At these reductions Cauchy–Schwarz gives $`u`$ at least the reciprocal of the native binary support size, which is at most $`C_\alpha(1+n)^{\deg\alpha}M(\alpha)^n`$. Thus a uniform power saving even on a density-one set of primes gives an absolute positive lower bound for $`\ln M(\alpha)`$. [High-order reductions and native support bound](when-small-strongly-connected-affine-graphs-lift-to-characteristic-zero.md#the-exact-limit-at-fixed-reductions-and-over-high-order-marks)
-
-Along any slow sequence, at the polynomial scales of (2) the same argument gives $`A(p^{-\gamma})-A(p^{-\gamma-\eta})=p^{-\gamma+o(1)}`$. This statement concerns the radial damping of the measured resolvent. All free-dilation poles themselves have modulus one. [Finite cyclic formulations, Theorems 3 and 4](https://arxiv.org/abs/1810.13363)
-
 ## When the forward band has the full collision exponent
 
 At a slow mark $`E=o(n)`$ take a marked irreducible unit polynomial from the original collision comparison. Let $`d`$ be its degree, $`H`$ its log Mahler measure and $`\Delta_+=\max(0,d\ln d-\ln|\mathop{\mathrm{disc}}P|)`$. If $`\Delta_+=o(E)`$, then
@@ -117,4 +97,79 @@ suffices to make the collision of $`k\ge2`$ blocks at most $`(1+\epsilon)u_b^k`$
  b h_2\ \le\ -\ln u_b\ \le\ b h_2+\frac{s h_2}{2H}\ln b+O_\alpha(1).
 ```
 
-At each original slow prime the marked native comparison applies to every mask of span at most $`n`$. The ratio in (5) for the prime is bounded by its native upper bound times $`\exp[C\min(d_D,a+b)\epsilon(h)]`$, where $`d_D`$ is the degree of the full polynomial supplied by the comparison, $`h=E/n`$, and $`\epsilon(h)=\exp[-c\exp(c'/h)]`$. Use a marked irreducible factor for (5). The native return for that factor lies between the full polynomial return and the original modular return, so the transfer costs a factor only in the numerator. The scales $`H,d,s,P_\alpha`$ in (5) still vary with the marked unit. Neither (2) nor (5) supplies a uniform upper bound on the weighted band mass. That upper bound would give the required binary growth exponent. [All-mask transfer (3)](how-much-an-added-block-reduces-collision-at-a-slow-prime-multiplier.md#paying-for-the-degree-of-the-selected-polynomial)
+At each original slow prime the marked native comparison applies to every mask of span at most $`n`$. The ratio in (5) for the prime is bounded by its native upper bound times $`\exp[C\min(d_D,a+b)\epsilon(h)]`$, where $`d_D`$ is the degree of the full polynomial supplied by the comparison, $`h=E/n`$, and $`\epsilon(h)=\exp[-c\exp(c'/h)]`$. Use a marked irreducible factor for (5). The native return for that factor lies between the full polynomial return and the original modular return, so the transfer costs a factor only in the numerator. The scales $`H,d,s,P_\alpha`$ in (5) still vary with the marked unit. Neither (2) nor (5) supplies a uniform upper bound on the weighted band mass. A uniform power saving there would give the required binary growth exponent. [All-mask transfer (3)](how-much-an-added-block-reduces-collision-at-a-slow-prime-multiplier.md#paying-for-the-degree-of-the-selected-polynomial)
+
+## Two positive real resolvent measurements
+
+The same bands can be tested at a single angle by changing the Abel regulator. For $`w>0`$ define $`A(w)=\tanh(w/2)\Re F(e^{-w})`$. Its kernel against $`\mu`$ is
+```math
+ L_w(\theta)=\frac{\cosh w-1}{\cosh w-\cos\theta}.
+```
+This increases with $`w`$ and equals one at angle zero, so $`A(w)-A(v)`$ for $`0<v<w`$ is positive and cancels the forward pole exactly. For $`0<w\le1`$ the kernel is bounded below by an absolute constant on $`|\theta|\le w`$. Also $`A(w)\le u`$. The single-atom cap and the sum of the Poisson kernel over the $`q`$th roots give
+```math
+ A(w)\le\frac1q\sum_{l=0}^{q-1}L_w(2\pi l/q)
+ =\tanh(w/2)\coth(qw/2)\ \ll\ w+1/q .
+```
+The equality follows by summing the absolutely convergent Fourier series, retaining precisely the multiples of $`q`$. Consequently for $`0<\eta<1/2`$ the two-radius measurement satisfies
+```math
+ c\max\!\left(nu^2,\frac{u^{2-\beta}}{1+E}\right)-C(p^{-\eta}+1/q)
+ \ \le\ A(1/n)-A(p^{-\eta})\ \le\ u .                                  \tag{6}
+```
+A uniform bound by $`p^{-a}`$ for some $`a>0`$ on this single difference would give a power saving for $`u`$. To see how this implies Lehmer's gap, fix any nontorsion algebraic unit $`\alpha`$. A positive proportion of primes in each sufficiently large dyadic interval have a reduction of $`\alpha`$ of order greater than $`\sqrt p`$. At these reductions Cauchy–Schwarz gives $`u`$ at least the reciprocal of the native binary support size, which is at most $`C_\alpha(1+n)^{\deg\alpha}M(\alpha)^n`$. Thus a uniform power saving even on a density-one set of primes gives an absolute positive lower bound for $`\ln M(\alpha)`$. [High-order reductions and native support bound](when-small-strongly-connected-affine-graphs-lift-to-characteristic-zero.md#the-exact-limit-at-fixed-reductions-and-over-high-order-marks)
+
+Along any slow sequence, at the polynomial scales of (2) the same argument gives $`A(p^{-\gamma})-A(p^{-\gamma-\eta})=p^{-\gamma+o(1)}`$. This statement concerns the radial damping of the measured resolvent. All free-dilation poles themselves have modulus one. [Finite cyclic formulations, Theorems 3 and 4](https://arxiv.org/abs/1810.13363)
+
+## An upper bound from the original word
+
+There are absolute constants $`c,C>0`$ with the following property. Suppose $`h=E/n`$ is sufficiently small. Select the full monic unit polynomial $`D`$ of the collision comparison at width $`2n`$, put $`d=\deg D`$ and $`H=\ln M(D)`$. At every such prime and multiplier,
+```math
+ 0\le A(1/n)-A(p^{-\eta})\le A(1/n)
+ \le C u\,\frac{e^{-c d}}{nH+d}.                                       \tag{7}
+```
+This holds for large $`p`$ and fixed $`0<\eta<1/2`$. The same upper bound holds for $`\tanh(1/(2n))\Re F(e^{-1/n+i\phi})`$ at every angle $`\phi`$, since its time coefficients before modulation are nonnegative. By the Dobrowolski estimate for a marked nontorsion factor, the right side of (7) is at most a constant times $`u e^{-cd}n^{-1}(\ln n/\ln\ln n)^3`$.
+
+Write $`W_m(y)`$ for the return of the sum of $`m`$ independent signed width-$`n`$ words, all using the same sites at $`y`$. Here $`y=D`$ means evaluation in the full integral quotient by $`D`$, including repeated factors. Thus $`W_1(x)=u`$ and $`W_2(x)=C(0)+u^2`$. The following bound also counts large singular values of the original binary transition. For all integers $`L\ge1`$,
+```math
+ \frac{W_{L+1}(D)}{W_1(D)}
+ \le \left(\frac{1.003}{\sqrt{1+L/2}}\right)^d.                         \tag{8}
+```
+In the prime field the right side in (8) is multiplied by at most
+```math
+ \left(1-\exp[-e^{2w_0}/(4\pi e(L+1))]\right)^{-d},
+ \qquad w_0=\frac{(\ln2)\ln p}{8E_{2n}(x)}.                             \tag{9}
+```
+In particular the logarithm of this correction is $`o(d)`$ as $`h\to0`$, uniformly for $`1\le L\le e^{c_0/h}`$ for a sufficiently small absolute $`c_0>0`$.
+
+To verify the degree and transfer used here, put $`E_j(x)=-\ln u_j(x)`$. Separate collisions in consecutive blocks give $`E\le E_{2n}(x)\le2E`$. Use the original projected-lattice proof with initial width $`2n\asymp\ln p`$. Its defining subdeterminant bound is $`e^{j w_0}`$ in rank $`j`$. The plateau search fits inside $`4n`$ for small $`h`$, with the codimension and padding argument unchanged at this fixed multiple of $`\ln p`$. It gives $`d\ll E/\ln(2+1/h)`$ and $`H\ll h`$. After shifting and padding, the original $`n`$-site word projects with kernel precisely the $`D`$-multiples, hence with rank $`d<n`$. For a stack of $`L+1`$ copies the linear map adding the copies has squared operator norm $`L+1`$. Apply the tilted modular atom estimate to this stack and sum over its projected lattice. This changes the Gaussian exponent from $`-\|v\|^2/2`$ to $`-\|v\|^2/(2(L+1))`$. The weakly stable lattice mass bound gives (9), using $`W_1(D)\le W_1(x)`$ in the denominator. [Plateau and rank-sensitive transfer](how-much-an-added-block-reduces-collision-at-a-slow-prime-multiplier.md#paying-for-the-degree-of-the-selected-polynomial) · [Gaussian estimate for a coefficient matrix](when-a-modular-binary-collision-is-already-an-algebraic-collision.md#changing-the-digit-alphabet)
+
+For (8), work in the original $`n`$-dimensional coefficient space. Let $`Q`$ be the orthogonal projection onto the row space of the native remainder map. The first $`d`$ powers span the quotient, so $`Q`$ has rank $`d`$. A signed word with coefficient vector $`t`$ has normalized native atom at most $`e^{-\|Qt\|^2/2}`$ by the tilted atom inequality applied in this row space. With $`S_L`$ the sum of $`L`$ independent signed coefficient vectors, conditioning on these copies bounds $`W_{L+1}(D)/W_1(D)`$ by $`\mathbb E\exp(-\|QS_L\|^2/2)`$.
+
+For each nonzero $`Qe_i`$ write $`Qe_i=\sqrt{a_i}v_i`$ with $`\|v_i\|=1`$. Then $`0<a_i\le1`$, $`\sum_i a_i=d`$ and $`\sum_i a_i v_iv_i^{\mathsf T}=I_d`$ on the row space. Fourier inversion of the Gaussian gives the expectation over a standard Gaussian $`Z`$ in this space of the product of $`|\cos(\sqrt{a_i}\langle v_i,Z\rangle/2)|^{2L}`$. The geometric Brascamp–Lieb inequality bounds this by $`\prod_i I(a_i,L)^{a_i}`$, where for a scalar standard Gaussian $`T`$,
+```math
+ I(a,L)=\mathbb E|\cos(\sqrt a T/2)|^{2L/a}
+ \le (1+L/2)^{-1/2}\sum_{k\in\mathbb Z}
+             \exp[-2\pi^2 k^2L/(a(L+2))].
+```
+Indeed, on the interval closest to $`2\pi k/\sqrt a`$ the integrand before the Gaussian density is at most $`\exp[-L(T-2\pi k/\sqrt a)^2/4]`$. Extend each resulting Gaussian integral over the line. The terms with $`k\ne0`$ sum to at most $`2\sum_{k\ge1}\exp(-2\pi^2 k^2/3)<0.003`$. This proves (8). For any fixed native $`D,n`$ with $`n\ge d`$ its power of $`L`$ is sharp. In the integral power basis let $`G_n`$ be the sum of the site outer products. The squared Fourier weight on the dual torus has unique maximum one at zero since the columns contain the lattice basis. Its logarithm near zero is $`-\pi^2t^{\mathsf T}G_n t+O_{D,n}(\|t\|^4)`$, giving $`W_m(D)\sim(\pi m)^{-d/2}/\sqrt{\det G_n}`$ by Gaussian integration. [Geometric Brascamp–Lieb inequality, Example 1.6](https://arxiv.org/abs/math/0505065)
+
+For the finite scattering bound, (8)–(9) at $`L=1`$ give $`C(0)+u^2\le u e^{-a d}`$ for some absolute $`a>0`$. Cauchy–Schwarz bounds every $`C(k)`$ by $`C(0)`$. There is a second estimate for $`0\le k<n`$. Multiplication of the two binary Fourier weights on overlapping windows uses every factor of the width-$`n+k`$ word and repeats the common ones. Each factor lies in $`[0,1]`$, hence $`C(k)+u^2\le u_{n+k}(x)`$. The one-bit native increment on the same full $`D`$, summed from $`n`$ through $`n+k-1`$, and the all-mask transfer at the two ends give
+```math
+ \frac{C(k)}u\le\exp[-b k(H+d/n)+C d\epsilon(h)],
+ \qquad \epsilon(h)=\exp[-c_1\exp(c_2/h)]
+```
+for absolute $`b,c_1,c_2>0`$. The native lower increment follows from $`B(\max(e^{2H}-1,2^{d/j}-1))`$ at width $`j\le2n`$, with $`B(t)=\ln(2/(1+e^{-t/2}))`$. Taking the geometric mean with $`e^{-ad}`$ absorbs the transfer loss at small $`h`$ and bounds $`C(k)/u`$ by $`e^{-c d-b k(H+d/n)/2}`$. [Native increments (1) and transfer (3)](how-much-an-added-block-reduces-collision-at-a-slow-prime-multiplier.md)
+
+Finally put $`r=e^{-1/n}`$. The normalized Poisson kernel at this radius is bounded pointwise by a polynomial of degree $`n-1`$ in both directions,
+```math
+ \frac{(1-r)^2}{|1-re^{i\theta}|^2}
+ \le\frac{(1-r)^2}{(1-r^n)^2}
+       \left|\sum_{j=0}^{n-1}r^j e^{ij\theta}\right|^2 .
+```
+This uses $`|1-r^n e^{in\theta}|\ge1-r^n`$. Every Fourier coefficient on the right is nonnegative and at most $`C/n`$. Integrating against $`\mu`$ and summing the last exponential in $`k`$ proves (7).
+
+In additive Fourier coordinates the ordinary binary transition at time $`n`$ acts as a permutation times diagonal weights. Its squared singular values, with multiplicity, are $`F_n(t)=\prod_{j<n}\cos^2(\pi t x^j/p)`$. Their $`m`$th power sum divided by $`p`$ is $`W_m(x)`$. Thus the same estimate gives, for $`0\le s\le d/4`$,
+```math
+ \frac{\#\{t:F_n(t)\ge e^{-s}\}}{p u}
+ \le e^s\left[C\sqrt{s/d+e^{-c_0/h}}\right]^d .                        \tag{10}
+```
+Choose $`L=\lfloor(s/d+e^{-c_0/h})^{-1}\rfloor`$, decreasing $`c_0`$ if necessary. Then $`L\ge1`$, $`Ls\le d`$, and each counted frequency contributes at least $`e^{-(L+1)s}`$ to the power sum. Equations (8)–(9) prove (10), including the stationary frequency. The dimension in (7) and (10) is the degree recovered from this specific word. In particular $`d=o(E)`$ along a slow sequence. These relative bounds allow $`E=o(n)`$ and leave the absolute power saving in (6) open.
