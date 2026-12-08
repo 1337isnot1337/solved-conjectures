@@ -594,3 +594,5 @@ jobs:
         run: python3 results/bogo-li-pi17-partial-hasse/verify.py
       - name: Check Djellout-Yang Hayashi-Yoshida LDP counterexample bounds
         run: python3 results/djellout-yang-hayashi-yoshida-ldp/verify.py
+      - name: Check Filipin-Fujita-Jurasic triangular D(n)-quadruple proof bounds and cases
+        run: python3 results/filipin-fujita-jurasic-triangular-dn-quadruples/verify.py

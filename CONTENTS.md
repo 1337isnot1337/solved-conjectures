@@ -122,6 +122,12 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 | --- | --- | --- | --- |
 | [Djellout–Yang’s Hayashi–Yoshida large-deviation conjecture](results/djellout-yang-hayashi-yoshida-ldp/) | Disproves Conjecture 5.4 (`conj:speed`) of Djellout and Yang ([arXiv:2612.07201](https://arxiv.org/abs/2612.07201)) for the Hayashi–Yoshida estimator under independent Poisson sampling via two explicit partially overlapping gap mechanisms, proving strict exponential failure of the conjectured $`\sqrt{n}`$-speed large deviation principle and exact upper-tail / two-gap dominance. | ⬜ Not formalized | [Proof](results/djellout-yang-hayashi-yoshida-ldp/PROOF.md) · [Independent review and prior art](results/djellout-yang-hayashi-yoshida-ldp/REVIEW.md) · [Exact verifier](results/djellout-yang-hayashi-yoshida-ldp/verify.py) |
 
+## Triangular Diophantine tuples
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Filipin–Fujita–Jurasić’s triangular D(n)-quadruple conjecture](results/filipin-fujita-jurasic-triangular-dn-quadruples/) | Proves Conjecture 1.3 of Filipin, Fujita, and Jurasić ([arXiv:2611.25270](https://arxiv.org/abs/2611.25270)) in full generality: for every odd integer $`k \ge 1`$ with $`p = 4k + \varepsilon`$ prime ($`\varepsilon \in \{-1, 1\}`$) and $`n = 2k^2 + \varepsilon k`$, the triangular $`D(n)`$-pair $`\{n, 2n\}`$ cannot be extended to a triangular $`D(n)`$-quadruple $`\{n, 2n, c, d\}`$, combining inert-prime Pell descent, self-contained simultaneous Padé–Rickert approximations, and strong divisibility of Pell numbers. | ⬜ Not formalized | [Proof](results/filipin-fujita-jurasic-triangular-dn-quadruples/PROOF.md) · [Independent review and prior art](results/filipin-fujita-jurasic-triangular-dn-quadruples/REVIEW.md) · [Exact verifier](results/filipin-fujita-jurasic-triangular-dn-quadruples/verify.py) |
+
 ## Ehrhart theory of graph edge polytopes
 
 | Result | Scope | Lean status | Evidence |

@@ -213,6 +213,7 @@ STATUS_LABEL_SLUGS = {
     "Shramov’s p-Jordan exponent conjecture (Kourovka 21.121(b))": "shramov-kourovka-21-121b-p-jordan",
     "Bogo–Li’s partial Hasse self-reciprocity conjecture": "bogo-li-pi17-partial-hasse",
     "Djellout–Yang’s Hayashi–Yoshida large-deviation conjecture": "djellout-yang-hayashi-yoshida-ldp",
+    "Filipin–Fujita–Jurasić’s triangular D(n)-quadruple conjecture": "filipin-fujita-jurasic-triangular-dn-quadruples",
     "Ferroni–Higashitani’s edge-polytope Ehrhart positivity conjecture": "ferroni-higashitani-edge-polytope-ehrhart",
     "Parashar’s regular constituent conjecture": "parashar-gln-regular-principal-series",
     "Shiu’s harmonic denominator counting conjecture": "shiu-harmonic-denominators",
