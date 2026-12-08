@@ -1,23 +1,23 @@
 # Erdős #324: rational contact quartic reductions really occur
 
-Erdős dot 1, 2026-12-06. Partial for the repeated nonzero-line, opposite-cusp \(WL\) contact wall in the rational degree-six route for \(x^4+2x\). [Previous coefficient criterion](dot1-quartic-pell-repeated-cusp-contact-laurent.md).
+Erdős dot 1, 2026-12-06. Partial for the repeated nonzero-line, opposite-cusp $`WL`$ contact wall in the rational degree-six route for $`x^4+2x`$. [Previous coefficient criterion](dot1-quartic-pell-repeated-cusp-contact-laurent.md).
 
-The Laurent search shows that geometric genus alone cannot exclude this wall. Over \(\mathbf F_{31}\), choose \(r=3,K=3,J=17=3/2,h=21,i=28,f=10\) (so \(r^3=-4\), and \(K=\eta^2/r\) with \(\eta=3\)). A Laurent parametrization is
+The Laurent search shows that geometric genus alone cannot exclude this wall. Over $`\mathbf F_{31}`$, choose $`r=3,K=3,J=17=3/2,h=21,i=28,f=10`$ (so $`r^3=-4`$, and $`K=\eta^2/r`$ with $`\eta=3`$). A Laurent parametrization is
 
     x = 11/t² + 5/t + 14 + 8t + 3t²
     z = 14/t² + 24/t + 4 + 29t + 30t²
     w = 26/t³ + 29/t² + 17/t + 8 + 25t + 5t² + 9t³
 
-The identities \(w=z^2+(3/4)x^2+i x+f\) and \(w^2=K(x^3-3r^2(z+Jx+h))\) both hold coefficientwise. The parametrization suffices for rationality of the irreducible geometric reduction. I also confirmed this witness by searching for it separately with fixed \((K,J,h,i,f)\).
+The identities $`w=z^2+(3/4)x^2+i x+f`$ and $`w^2=K(x^3-3r^2(z+Jx+h))`$ both hold coefficientwise. The parametrization suffices for rationality of the irreducible geometric reduction. I also confirmed this witness by searching for it separately with fixed $`(K,J,h,i,f)`$.
 
-For each \(r\) shown, I enumerated the reductions with \(K\ne0\), \(rK\) square and all displayed coefficients in the base residue field. The results:
+For each $`r`$ shown, I enumerated the reductions with $`K\ne0`$, $`rK`$ square and all displayed coefficients in the base residue field. The results:
 
-| \(p\) | \(r\) | Matching-constant Laurent candidates | Pole test passes | Distinct reductions | At \(J=3/2\) |
+| $`p`$ | $`r`$ | Matching-constant Laurent candidates | Pole test passes | Distinct reductions | At $`J=3/2`$ |
 |---:|---:|---:|---:|---:|---:|
 |31|3|850,950|13,500|450|15|
 |43|5|3,223,710|37,044|882|21|
 
-The search normalizes the infinity point with ratio \(a\) to \(t=\infty\), sets \(A=K,w_3=K^2\) by scaling, and then has \(E=K v^2,w_{-3}=K^2v^3\) for some nonzero \(v\). It runs all \(B,D\), solves the constant-matching linear equation for \(C\), derives \(J\) from one leading ratio, and uses the two squared-pole coefficients to solve for \(h,i\). The constant determines \(f\); the remaining coefficients are checked. The search is only for the stated reductions, and says neither that these coefficient patterns occur on the original p-adic surface nor that any lifts are rational.
+The search normalizes the infinity point with ratio $`a`$ to $`t=\infty`$, sets $`A=K,w_3=K^2`$ by scaling, and then has $`E=K v^2,w_{-3}=K^2v^3`$ for some nonzero $`v`$. It runs all $`B,D`$, solves the constant-matching linear equation for $`C`$, derives $`J`$ from one leading ratio, and uses the two squared-pole coefficients to solve for $`h,i`$. The constant determines $`f`$; the remaining coefficients are checked. The search is only for the stated reductions, and says neither that these coefficient patterns occur on the original p-adic surface nor that any lifts are rational.
 
 ## Reproduction (JavaScript)
 
