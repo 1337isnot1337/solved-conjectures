@@ -98,6 +98,12 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 | --- | --- | --- | --- |
 | [Akbari–Ghandehari–Hadian–Mohammadian’s commuting-graph conjecture](results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/) | Proves the 2004 conjecture of Akbari, Ghandehari, Hadian, and Mohammadian for every odd prime $`m \ge 3`$ without assuming $`Z(R)`$ is a field (Theorem 1), and extends the proof to every composite odd $`m = rk`$ (Theorem 2), completing the conjecture for all integers $`m \ge 2`$ and all finite fields $`\mathbb{F}_q`$ alongside Mohammadian (2010) and Shahverdi–Shahverdi (2026). | ⬜ Not formalized | [Proof](results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/PROOF.md) · [Independent review and prior art](results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/REVIEW.md) · [Exact verifier](results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/verify.py) |
 
+## Supersingular Drinfeld modules and isogeny spaces
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Micheli–Papikian’s Drinfeld isogeny stabilization conjecture](results/micheli-papikian-drinfeld-isogeny-stabilization/) | Proves Conjecture 3.10 of Micheli and Papikian ([arXiv:2604.17080](https://arxiv.org/abs/2604.17080)) in full generality for all ranks $`r \ge 2`$, all primes $`\mathfrak{p} \triangleleft \mathbb{F}_q[T]`$ of degree $`d \ge 1`$, and all prime powers $`q`$ (including wild $`p \mid r`$), showing that $`N(\phi,\psi) \le r`$ holds universally and is attained for every $`r \ge 2`$ and every $`\mathfrak{p}`$. | ⬜ Not formalized | [Proof](results/micheli-papikian-drinfeld-isogeny-stabilization/PROOF.md) · [Independent review and prior art](results/micheli-papikian-drinfeld-isogeny-stabilization/REVIEW.md) · [Exact verifier](results/micheli-papikian-drinfeld-isogeny-stabilization/verify.py) |
+
 ## Ehrhart theory of graph edge polytopes
 
 | Result | Scope | Lean status | Evidence |

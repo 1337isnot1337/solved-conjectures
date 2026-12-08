@@ -586,3 +586,5 @@ jobs:
         run: python3 results/ferroni-higashitani-edge-polytope-ehrhart/verify.py
       - name: Check Akbari-Ghandehari-Hadian-Mohammadian commuting-graph proof lemmas
         run: python3 results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/verify.py
+      - name: Check Micheli-Papikian Drinfeld isogeny stabilization lemmas and witnesses
+        run: python3 results/micheli-papikian-drinfeld-isogeny-stabilization/verify.py
