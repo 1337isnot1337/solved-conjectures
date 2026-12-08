@@ -92,6 +92,18 @@ If deleting an edge leaves components of orders $`g\ge h`$, replacing it by a pa
 
 For an internal tree of any topology, separated sums of exterior arm orders identify the internal splits once the decorated arms are recovered. This gives density-one results for independent exterior orders in explicit intervals. [Theorem](docs/research-results/stanley-tree-subdivisions/ARBITRARY-CORE.md) · [Review](docs/research-results/stanley-tree-subdivisions/ARBITRARY-CORE-REVIEW.md)
 
+## Ehrhart theory of graph edge polytopes
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Ferroni–Higashitani’s edge-polytope Ehrhart positivity conjecture](results/ferroni-higashitani-edge-polytope-ehrhart/) | Disproves Conjecture 4.9(i) via two explicit infinite families with $`[t^1]E_{P_G}(t) = -\frac{1}{16}a^2 + O(a^{3/2}) \to -\infty`$: connected simple hub-clique graphs $`G_{\mathrm{conn}}(4,a)`$ for all $`a \ge 15`$ (spanning, so valid under both $`\mathbb{Z}^n`$ and $`\mathbb{Z}A_G`$) and disconnected $`4K_a`$ for all $`a \ge 14`$. Conjecture 4.9(ii) for symmetric edge polytopes remains open. | ⬜ Not formalized | [Proof](results/ferroni-higashitani-edge-polytope-ehrhart/PROOF.md) · [Independent review and prior art](results/ferroni-higashitani-edge-polytope-ehrhart/REVIEW.md) · [Exact verifier](results/ferroni-higashitani-edge-polytope-ehrhart/verify.py) |
+
+## Representation theory of finite linear groups over local rings
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Parashar’s regular constituent conjecture](results/parashar-gln-regular-principal-series/) | For every $`n\ge2`$, every $`\ell\ge2`$, every finite commutative local principal ideal ring $`\mathcal{O}_\ell`$, and every torus character $`\chi`$, the principal series representation $`\mathop{\mathrm{Ind}}_B^{\mathrm{GL}_n(\mathcal{O}_\ell)}(\chi)`$ contains a unique irreducible regular constituent, with multiplicity one and an explicit closed-form dimension. | ⬜ Not formalized | [Proof](results/parashar-gln-regular-principal-series/PROOF.md) · [Independent review and prior art](results/parashar-gln-regular-principal-series/REVIEW.md) · [Exact verifier](results/parashar-gln-regular-principal-series/verify.py) |
+
 ## Erdős–Selfridge binomial coefficients
 
 | Result | Scope | Lean status | Evidence |
