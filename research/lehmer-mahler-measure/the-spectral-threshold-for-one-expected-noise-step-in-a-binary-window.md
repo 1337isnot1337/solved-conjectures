@@ -1,0 +1,54 @@
+# The spectral threshold for one expected noise step in a binary window
+
+For an odd prime $`p`$ put $`n=\lceil\log_2p\rceil`$. On $`\mathbb F_p`$ consider the walk $`v\mapsto xv+Z`$ where $`Z=0`$ with probability $`1-1/n`$ and each of $`Z=\pm1`$ has probability $`1/(2n)`$. In the Fourier basis its operator is $`T e_l=w(l)e_{xl}`$, with
+```math
+ w(l)=1-\frac{1-\cos(2\pi l/p)}{n}.
+```
+Use the nonzero Fourier frequencies and let $`C_x(a)`$ count the singular values of $`I-T`$ at most $`a/n`$, with multiplicity. Let $`Y`$ count the distinct ordinary binary sums of $`1,x,\ldots,x^{n-1}`$. For every fixed $`0<a<1`$ and every sequence with $`\mathop{\mathrm{ord}}_p(x)>\sqrt p`$ one has
+```math
+                 Y=p^{o(1)}\quad\Longleftrightarrow\quad C_x(a)=p^{1-o(1)}.       \tag{1}
+```
+Consequently, at any one prescribed $`a`$ in this interval, Lehmer's conjecture is equivalent to a uniform bound $`C_x(a)\le p^{1-\epsilon}`$ for some fixed $`\epsilon>0`$. The location of this interval has an unconditional meaning. For each fixed $`A>0`$, at every sufficiently large prime and every such multiplier,
+```math
+  \sup_{0\le a\le A}\left|
+       \frac{n}{p} C_x(a)-\frac{1}{\pi}\sqrt{\max(a^2-1,0)}
+                 \right| \ \ll_A\ n^{-1/9}.                               \tag{2}
+```
+Above one the count has order $`p/n`$, even at multipliers for which the binary sums grow exponentially. Below one (2) alone leaves open the fixed power saving required in (1). Both results also hold uniformly for a probe $`zI-T`$ at any chosen $`|z|=1`$. [High-order binary subset-sum criterion](one-positive-abel-trace-at-three-quarters-detects-slow-binary-subset-sums.md)
+
+## Finite bounds below the threshold
+
+Let $`b`$ be the largest number of sites in the binary window on which the subset sums are all distinct. For each $`0<a<1`$ there are positive constants $`c_a,C_a,\delta_a`$ and a positive integer $`K_a`$ such that for all sufficiently large eligible primes,
+```math
+ C_x(a)\le C_a n p\,e^{-c_a b},
+ \qquad
+ \ln Y\le\delta_a n\quad\Longrightarrow\quad
+       C_x(a)\ge\frac{p}{C_a nY^{K_a}}.                                  \tag{3}
+```
+For the upper bound choose small fixed $`\delta,\lambda>0`$ so that $`1-e^{-(1-\delta)\lambda}>a\lambda`$ and put $`m=\lfloor\lambda n\rfloor`$. On the Fourier starts with $`m^{-1}\sum_{i<m}\cos(2\pi l x^i/p)\le\delta`$ the norm of $`T^m`$ restricted to those input coordinates is at most $`\eta=\exp(-(1-\delta)m/n)`$. Suppose the low left singular subspace of $`zI-T`$ has dimension exceeding the number of other starts. Take a unit vector $`y`$ in that subspace supported on the good inputs. The polynomial $`P_m=\sum_{j<m}z^{-j-1}T^j`$ has norm at most $`m`$. Taking the real part of the inner product of $`(zI-T)P_m y=y-z^{-m}T^m y`$ with $`y`$ gives $`1-\eta\le ma/n`$, contrary to the choice of parameters.
+
+To count the other starts, cover the original sites by a bounded number of intervals of length $`m`$. One interval contains $`b'\gg_\lambda b`$ of the dissociated sites, which can be shifted into the $`m`$-window by rescaling all their powers. Translate this mask against the window over all $`2m-1`$ offsets. Each window position is covered $`b'`$ times, so at a bad start one translated intersection has cosine sum above $`\delta b'/2`$. Each intersection is still dissociated. For any such set of frequencies $`v_i`$ the mean over $`l`$ of $`\prod_i(1+t\cos(2\pi lv_i/p))`$ is one for $`0<t<1/2`$, by expansion and dissociation. The inequality $`e^{tu}\le (1+tu)e^{2t^2}`$ for $`|u|\le1`$ and a sufficiently small fixed $`t`$ proportional to $`\delta`$ give the upper bound in (3).
+
+For the lower bound take an integer $`K=K_a>4\pi/a`$ and put $`m=Kn`$. Two independent binary words of length $`m`$ agree in value with probability $`u\ge Y^{-K}`$, by requiring agreement in each of the $`K`$ blocks. Thus at least $`pu/2`$ Fourier starts have
+```math
+ F_m(l)=\prod_{i\lt m}\cos^2(\pi l x^i/p)\ \ge\ u/2,
+```
+since their full-field mean is $`u`$. At each such start the sum of $`1-\cos(2\pi lx^i/p)`$ is at most $`-2\ln F_m(l)\le2\ln(2/u)`$. Choosing $`\delta_a`$ small makes every prefix product of the sparse-noise weights at least $`1/2`$, by $`\prod_i(1-d_i)\ge1-\sum_i d_i`$. On $`m`$ consecutive sites use the first Dirichlet sine vector with zero values at its two exterior sites. For a unit probe, twist its phases so the constant-shift difference has the same norm as at one. Multiply its entry at each site by the preceding prefix product. The norm remains at least half its original norm. Each difference row, including the two exterior boundary contributions, has modulus at most its unweighted value. The unweighted norm ratio is $`2\sin(\pi/(2m+2))`$, so the scaled packet has ratio less than $`a/n`$. Discard zero and greedily select disjoint supports including the residual rows, losing a factor at most $`2m+3`$. This proves (3), taking $`\delta_a`$ small enough that $`pu`$ tends to infinity. Finally $`2^b\le Y\le\sum_{i\le b}\binom ni`$ by binary shattering. This proves (1) in both directions, including subsequences. [Binary shattering bound](one-positive-abel-trace-at-three-quarters-detects-slow-binary-subset-sums.md#an-upper-bound-from-dissociated-positions)
+
+## The limiting count, including its error at one
+
+Write $`K=n^{1/9}`$, $`m=\lfloor Kn\rfloor`$, $`\rho=1-1/n`$ and $`\tau=n^{-2/9}`$. Under the uniform law on $`l\ne0`$, each partial sum of the first $`j\le m`$ cosines has mean square $`O(j)`$. Indeed the complete-field mean square is $`j/2`$ by character orthogonality, since $`x^i\ne\pm x^{i'}`$ for distinct indices in this range. Removing zero preserves the upper bound. Check partial sums on a mesh of spacing $`\lfloor\tau n/4\rfloor`$. Chebyshev's inequality and the union bound show that, except on a fraction
+```math
+             O\!\left(\frac{K^2}{n\tau^3}\right)=O(n^{-1/9})
+```
+of starts, every partial sum has magnitude $`O(\tau n)`$. Between mesh points use the bound one per additional cosine. On each good block, all initial products of $`w(x^i l)/\rho`$ are $`1+O(\tau+K/n)=1+O(\tau)`$, by expanding the logarithm.
+
+Cut each frequency cycle into paths of length $`m`$ and one remaining path of length less than $`m`$. Choose the origin on each cycle by averaging over its cyclic offsets. The expected total number of bad full paths is at most $`O(p n^{-1/9}/m)`$, so some choice attains this bound. The cuts cost $`O(p/m+p/q)`$ in the singular-value count, where $`q`$ is the common orbit length. On a good path the diagonal matrix of initial products conjugates the constant-weight path shift $`\rho U_m`$ to its actual shift. This conjugates their differences from $`zI`$ as well. The singular values change by multiplicative factors between $`1-O(\tau)`$ and $`1+O(\tau)`$.
+
+Each bad or remaining path of length $`j\le m`$ contributes $`O_A(1+j/n)`$ low singular values. Its shift differs from the unit-weight path shift by norm at most $`2/n`$, and the latter differs from the periodic unit shift by rank one. The periodic singular values are the distances from $`z`$ to the $`j`$th roots of unity. Thus discarding these paths, and the corresponding terms of the constant model, costs $`O_A(n^{-1/9}+Kn/q)`$ after normalization by $`n/p`$. Passing from the good constant paths to periodic paths adds $`O(1/K)`$.
+
+For a constant periodic path the values are $`|z-\rho e^{2\pi i t/m}|`$, $`0\le t<m`$. At cutoff $`a/n`$ the angle about the probe has half-width
+```math
+ 2\arcsin\!\left(\frac{\sqrt{a^2-1}}{2n\sqrt{\rho}}\right)
+```
+for $`a\ge1`$. Below one the interval is empty. Counting the equally spaced angles differs from $`m`$ times its arc fraction by at most two, including equality at one. After normalization, replacing $`a`$ by $`a(1+O(\tau))`$ changes the limiting profile by $`O_A(\sqrt{\tau})`$ uniformly across the edge. The discretization, path cuts, bad paths and remainders together give (2), since $`K n/q=o(n^{-1/9})`$ at the stated orders. The constant Fourier mode or deletion of a fixed number of physical vertices changes each count by only $`O(1)`$ by the rank inequality, so both conclusions also apply to the punctured walk.
