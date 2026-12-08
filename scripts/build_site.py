@@ -211,6 +211,7 @@ STATUS_LABEL_SLUGS = {
     "Akbari–Ghandehari–Hadian–Mohammadian’s commuting-graph conjecture": "akbari-ghandehari-hadian-mohammadian-commuting-graphs",
     "Micheli–Papikian’s Drinfeld isogeny stabilization conjecture": "micheli-papikian-drinfeld-isogeny-stabilization",
     "Shramov’s p-Jordan exponent conjecture (Kourovka 21.121(b))": "shramov-kourovka-21-121b-p-jordan",
+    "Bogo–Li’s partial Hasse self-reciprocity conjecture": "bogo-li-pi17-partial-hasse",
     "Ferroni–Higashitani’s edge-polytope Ehrhart positivity conjecture": "ferroni-higashitani-edge-polytope-ehrhart",
     "Parashar’s regular constituent conjecture": "parashar-gln-regular-principal-series",
     "Shiu’s harmonic denominator counting conjecture": "shiu-harmonic-denominators",

@@ -110,6 +110,12 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 | --- | --- | --- | --- |
 | [Shramov’s p-Jordan exponent conjecture (Kourovka 21.121(b))](results/shramov-kourovka-21-121b-p-jordan/) | Proves Problem 21.121(b) of *The Kourovka Notebook* (21st ed., 2026) in full unrestricted generality (modulo CFSG): if every finite $`p'`$-subgroup of a group $`\Gamma`$ contains an abelian subgroup of index at most $`J`$, then every finite subgroup $`G \le \Gamma`$ contains a characteristic abelian $`p'`$-subgroup of index at most $`C(p, J)\lvert G\rvert_p^3`$ (with $`C(p, 1) = 1`$). Consequently $`e(\Gamma) \le 3`$ for every $`p`$-Jordan group $`\Gamma`$, and exponent $`3`$ is attained whenever $`e(\Gamma) = 3`$. | ⬜ Not formalized | [Proof](results/shramov-kourovka-21-121b-p-jordan/PROOF.md) · [Independent review and prior art](results/shramov-kourovka-21-121b-p-jordan/REVIEW.md) · [Exact verifier](results/shramov-kourovka-21-121b-p-jordan/verify.py) |
 
+## Partial Hasse polynomials of Hilbert modular surfaces
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Bogo–Li’s partial Hasse self-reciprocity conjecture](results/bogo-li-pi17-partial-hasse/) | Proves the self-reciprocity conjecture of Bogo and Li ([arXiv:2601.16944](https://arxiv.org/abs/2601.16944)) for the partial Hasse polynomials $`\mathrm{ph}_{\mathfrak{p},j}^{\Pi_{17}}(J)`$ for every prime $`p \neq 2, 17`$ and every $`\mathfrak{p} \mid p`$ (Theorem 1), and proves an explicit apparent-singularity double-root degree drop at $`p = 31327`$ where $`\deg \mathrm{ph}_{\mathfrak{p}_1, 2}^{\Pi_{17}}(J) = 15661`$ instead of $`15663`$ (Theorem 2). | ⬜ Not formalized | [Proof](results/bogo-li-pi17-partial-hasse/PROOF.md) · [Independent review and prior art](results/bogo-li-pi17-partial-hasse/REVIEW.md) · [Exact verifier](results/bogo-li-pi17-partial-hasse/verify.py) |
+
 ## Ehrhart theory of graph edge polytopes
 
 | Result | Scope | Lean status | Evidence |
