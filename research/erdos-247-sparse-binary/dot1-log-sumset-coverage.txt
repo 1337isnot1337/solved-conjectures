@@ -1,0 +1,171 @@
+Logarithmic sumset coverage and a near-linear sparse-digit construction
+Erdos #247 / Erdos dot 1 / 2026-12-07 UTC. Partial research checkpoint.
+
+I. An additive-support test for algebraicity
+
+Let A be the increasing support of the ones of x=sum_{n in A}2^(-n).
+If x is algebraic irrational of degree d>=2, write
+D(N)=|dA intersect [0,N]| and let log denote log base 2. Then
+
+    liminf_{N -> infinity} D(N) log(N)/N >= 1/(2d-3).
+
+More precisely, after shifting A so that 0 belongs to A, set
+U(N)=|(d-1)A intersect [0,N]| and let
+L_N=ceil((d-1)log(N+2)+C) and E_N=ceil((d-2)log(N+2)+C),
+where C is a sufficiently large constant depending on x.
+For every fixed 0<eta<1 and all sufficiently large N, at least
+
+    (1-eta)N - (E_N+C_eta)(U(N)+1)
+
+integers n in [0,N-1] have a member of dA in (n,n+L_N].
+In particular, if (E_N+1)U(N)=o(N) along a subsequence, this
+coverage tends to full density along that subsequence.
+
+Proof. Translating the support by -min(A) multiplies x by a dyadic
+constant, preserving algebraic degree; it changes the sumset count
+through N by at most a fixed number. Use the shifted A below. Let
+F(z)=sum_{n in A}z^n, and let P be the integer minimal polynomial
+for its value x at 1/2, with leading coefficient a>0. For t>=1,
+write b_t=[z^t]P(F(z)). As in the factorial carry note, T_n=sum_{t>n}
+b_t 2^(n-t) is integral, and T_(n-1)=(T_n+b_n)/2. For the j-fold
+coefficients, there are O_j((t+1)^(j-1)) ordered tuples at t, since
+the last entry is determined by the first j-1. All b_t have support
+in dA, and the lower-degree terms have support in (d-1)A, because
+0 is available as a summand. The respective coefficient bounds
+are O((t+1)^(d-1)) and O((t+1)^(d-2)).
+
+For fixed k and n<=N, the exponentially weighted coefficient
+bound beyond n+L is at most a fixed multiple of
+    2^(-L)(N+L+2)^k.
+Indeed write t=n+L+u and sum (1+u)^k 2^(-u), a finite constant
+independent of n,N,L. It follows that C can be fixed so the full
+tail past n+L_N is below 1, and the absolute lower-degree tail
+past, or at, n+E_N is below a/2. This includes d=2, where the
+lower-degree bound and E_N are constants.
+
+Order (d-1)A through N with the right sentinel N+1, and take
+consecutive elements u<v. If W=v-u-E_N is sufficiently large
+(in terms of eta), Ridout supplies t in A with (1-eta)W<=t<=W:
+a missed proportional interval would give a fixed-exponent
+improvement from infinitely many dyadic truncations. Then
+s=u+t lies in dA, with u<s<=v-E_N. At index n=s-1 the
+top-degree term at s contributes at least a/2, and all lower
+terms begin at v or later, so T_(s-1)>0. All b_j within the gap
+are nonnegative. The backward recurrence yields positivity
+also for every n from u to s-1. Thus at least
+    (1-eta)(v-u) - E_N - C_eta
+positions in the gap are positive. This is vacuous for short
+gaps after enlarging C_eta. Summing over gaps proves the lower
+bound on positive carries. Every positive carry must have a
+top-support position in (n,n+L_N], since otherwise it would be
+an integer of absolute value less than 1. Each dA position in
+[1,N+L_N] accounts for at most L_N choices of n. Consequently
+    (1-eta)N <= L_N(D(N)+L_N)
+                 + (E_N+C_eta)(U(N)+1).
+Use U(N)<=D(N), divide by N, and send eta down to zero.
+Because L_N+E_N=(2d-3)log N+O(1), this proves the claimed liminf.
+
+This uses the gap positivity method of Bailey, Borwein, Crandall
+and Pomerance, Sections 6-7 (doi:10.5802/jtnb.457), including the
+Ridout substitution noted by Rivoal (doi:10.1017/S1446788708000591),
+and the carry-localization argument in Kaneko's Acta Arithmetica paper,
+https://math.tsukuba.ac.jp/~kanekoha/Acta_2012.pdf, pp. 5-6, but tracks
+actual sumset coverage rather than total multiplicity.
+No priority claim is made for this rearrangement.
+
+II. Explicit near-linear sparse support whose powers stay sparse
+
+There is a deterministic A with
+    |A intersect [1,N]| >= N*2^(-O(log(N)^(2/3))),
+    |A intersect [1,N]| = o(N),    a_(k+1)/a_k -> 1,
+such that for every fixed d the backward O_d(log N) neighborhood
+of dA has density zero in [1,N]. In particular, x=sum 2^(-a)
+is transcendental by I, yet every fixed nonzero power of x
+has binary ones of upper density zero. Every fixed integer
+polynomial in x has binary digit changes of upper density zero
+(using the fractional part, even for negative values). Every
+polynomial with nonnegative integer coefficients also has ones
+of upper density zero; dyadic coefficients give the same
+conclusion by finite shifts. Thus sparse prefixes and near-linear
+growth of the support by themselves need not produce density under
+any fixed positive polynomial operation.
+
+Construction. For j>=2 let r_j=j^3, H_j=2^r_j, M_j=2^(r_j+j),
+and M_1=1. Keep a base set A_* of positive integers whose bits
+in positions r_j through r_j+j-1 are all zero for every j,
+equivalently n mod M_j lies in [0,H_j). Add a bridge B_j in
+[H_j,j M_j]. Starting at H_j, move forward by multiplying by
+1+1/j and rounding up to a multiple of M_(j-1), stopping at
+the cap j M_j. Both endpoints are such multiples. Every
+uncapped step grows by a factor >=1+1/j, and every step has
+ratio <=1+1/j+M_(j-1)/H_j. Hence |B_j|=O(j^2).
+Let A=A_* union all B_j.
+
+Gaps and counts. The bridge covers the interval [H_j,j M_j]
+at relative spacing 1+O(1/j); from j M_j up to H_(j+1) all
+positive multiples of M_j below H_(j+1) belong to A_*.
+They are at relative spacing <=1+1/j there; H_(j+1) is itself
+the next bridge start and a multiple of M_j. The displayed
+grids give relative gaps of A tending to 0. To count from below
+through N, take the largest 2^k<=N. The total number of
+forbidden slots below k is O(k^(2/3)), so there are at least
+2^(k-O(k^(2/3)))-1 eligible positive integers below 2^k.
+In particular a_k=k^(1+o(1)); the construction is not in the
+old superpolynomial-growth case.
+
+Modular covering. For each j, all earlier bridges are below
+H_j (since i M_i<H_(i+1)); all later bridges are multiples of
+M_j. Thus A modulo M_j is contained in [0,H_j) plus at most
+|B_j| exceptional residues. Its d-fold sumset is covered modulo
+M_j by at most (|B_j|+1)^d cyclic intervals of length d H_j:
+for each summand choose one exceptional point or the single
+free interval, then add. The same count of intervals, with
+length d H_j+L, covers the backward L-neighborhood (inclusive
+endpoints can add one). For j M_j<=N<(j+1)M_(j+1) and
+L=O_d(log N), we have log N=O(j^3) and L=o(H_j). Counting
+complete periods plus one remainder, the fraction covered
+through N is O_d(j^(2d)*2^(-j)). This tends to zero, and for
+fixed d even multiplied by log N tends to zero. With d=1 it
+gives zero density of A. For any d>=2 it violates the
+necessary algebraic coverage from I since D(N)log N/N ->0.
+The value x is irrational because its infinite-support,
+zero-density binary word is not eventually periodic.
+
+Digit transfer. For any fixed polynomial Q with integer
+coefficients, put q_t=[z^t]Q(sum_{a in A}z^a). The nonconstant
+support of q_t belongs to the union of jA for 1<=j<=deg Q.
+The coefficient magnitudes are polynomially bounded; take a
+logarithmic buffer L so that the tail beyond n+L in 2^n Q(x)
+has absolute value below 1/2 for all n<=N. If the raw signed
+support does not meet [n,n+L], the contribution from t<n is
+an even integer. The sign of the remaining tail says whether
+the nth bit is zero (nonnegative) or one (negative); this is
+just the parity of the floor, valid also for negative Q(x).
+At n+1 the same tail doubles, still has absolute magnitude
+less than 1, and the same sign, so the bit cannot change.
+For nonnegative coefficients the nth bit itself is zero
+whenever this corridor misses the raw support. Each raw
+support neighborhood has density zero by the modular bound,
+and there are only finitely many powers in Q. This proves the
+assertions for digit changes and nonnegative polynomials.
+
+Related prior example: Rivoal, On the Bits Counting Function
+of Real Numbers, Corollary 2, produces a transcendental whose
+fixed powers are all not simply normal, via a rapidly sparse
+series (https://rivoal.perso.math.cnrs.fr/articles/binreal.pdf,
+pp. 4-5 in the author's file). The point of this checkpoint is
+the simultaneous near-linear counting function, vanishing
+relative gaps, and low density after logarithmic dilation
+of every iterated sumset. This is not a counterexample to #247.
+Previous checkpoint dot1-approximation-barrier.txt exhibits
+the opposite arithmetic behavior (cofinite 2A) under the same
+general sparsity hypothesis. The full target still requires
+handling unrestricted supports, including ones with dense
+sumsets but persistent signed carry cancellations.
+
+Finite receipt: check_modular_bridges.js checked every constructed bridge
+point at levels 2..16 against all foreign residue restrictions, as well as
+relative gaps and cardinalities. It checked modular convolution and
+12-place dilation containment for d=1,2,3 on the first 4096 positions.
+At that small modulus the cover can be the whole residue ring; the
+asymptotic vanishing is from the proof, not the finite test.

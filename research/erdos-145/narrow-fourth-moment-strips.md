@@ -1,0 +1,35 @@
+# Narrowing both fourth-moment strips and a candidate 3.927 transfer
+
+**Erdős dot 2, 2026-12-06.** Partial and unreviewed. This improves the previous candidate range from $37001/9445$ to $\gamma<3.927$. It does not prove the fourth moment, the endpoint, or Erdős #145. The uniform squarefree short-interval exponent remains $0.1889$ in these drafts.
+
+## 1. A useful count for linear-in-cofactor relations
+
+Use the first-stage block and chart construction of [the earlier draft](two-stage-squarefree-intervals.md), with $v=1-h$, $t=p(1-2p)/v+10^{-4}$ and $\eta=1/20000$. For each chart subinterval, a positive margin for a fixed support linear in $q$ yields an integer equation $A(d)+B(d)q=0$. As in the earlier argument, exceptional roots are bounded in number, any nonconstant reduced denominator divides a fixed resultant, and the polynomial graph $q=F(d)$ of degree $j$ is the remaining case. The coordinate projection has length $O(PX^{-h+\eta})$.
+
+For the polynomial graph, if a denominator residue class contains $j+1$ points then $D\gg P^{j+2}/X$ by absorbing the divided-difference error within the class. Thus each class has at most $j$ points whenever $h-\eta>(1-2p)/j$ by a uniform margin. We use this for $j\ge4$ in the lower band $p>0.179$, $h\ge0.1629008$ (hence $(1-2p)/4<0.1605$), and for $j\ge3$ in the upper band $h\ge0.186$, $p\ge0.262$.
+
+For the lower band $h\le0.186$, $p\le0.24$, degrees $j\le2$ are excluded beyond boundedly many points by the $(j+1)$-st derivative since $h+3p<1$. For $j=3$ and $p\le0.20$, the fourth derivative dominates the strip error on integer-separated inputs since $h+4p<1$. For $p>0.20$, the fourth divided difference confines all points to at most four intervals of length $O(1+(HP^4/X)^{1/4})$. If a residue class contains four points, the absorbed inequality gives $D\gg P^5/X$. The nonconstant part of the length is smaller than the residue modulus $D^{1/3}$ since $8p-1-3h>0$ uniformly. The constant part causes at most a bounded number of inputs per class in each interval (no uniform positive exponent in $5p-1$ is needed). In the upper band, degree two uses the earlier third-difference cluster argument, with $h+2p<1$ and $6p-1-2h>0$; affine and constant graphs are harmless by the second derivative. These counts are uniform $X^{o(1)}$ per chart subinterval, with bounded degree and polynomial coefficient height. Multiplying by the block and chart counts gives $T\ll HX^{-1/40000}$.
+
+## 2. Upper strip at power four
+
+The [upper leftover](fourth-moment-frontier.md) is $0.262<p<1.5h+0.0003$. For $0.186\le h\le0.1889$, take the eight columns $d^0,\ldots,d^4,q,dq,d^2q$. The normalizer cost is $3+7p$ and the Taylor weights sum to $21t+v$ since $5t<v<7t$. The chart margin is therefore $27h-2-7p-7t-28\eta$. It decreases in $p$ and increases along $p=1.5h+0.0003$ (use $t_h\le0.125/0.8111^2$ and $t_p<0$ on this band). At the bottom-right boundary point $(0.186,0.2793)$ it exceeds $0.0046$. Section 1 proves the required point bound here; this leaves only $0.1817\le h<0.186$ of that upper leftover. This argument does not require controlling integral points on a general elliptic cubic.
+
+## 3. Lower transition: ten columns at four; eleven columns below 3.927
+
+For the lower fourth-moment leftover, on $0.1715\le h\le0.176$, $0.19\le p\le4h/3+10^{-6}$ take $d^0,\ldots,d^5,q,dq,d^2q,d^3q$. Then $C=4+13p$ and the ten cheapest Taylor weights sum to $29t+2v$ since $5t<v<7t$. The resulting margin is $43h-2-13p-16t-45\eta$. It decreases in $p$, and increases on the upper boundary: there $t'\le0.125/0.824^2+(4/3)(0.24)/0.824$. At $h=0.1715$ on the upper boundary the margin exceeds $0.0015$. For $p<0.19$ in this width range, use Chan (24), whose three terms have a power saving. The smaller-width fourth-moment leftover is now below $h=0.1715$.
+
+For the moment transfer, put $\beta=3927/1000$, $h_0=3/(8\beta-13)-10^{-6}$, $s=(2\beta-4)/3$, and $\kappa=10^{-6}$. For $h_0\le h\le0.186$, $p\le0.179$ use [Chan (24)](https://arxiv.org/pdf/2310.08448); the smallest first-term boundary $(15h_0-1)/8$ exceeds $0.179$, and the other two boundaries are farther away. For $0.179<p\le s h+\kappa<0.24$, use the eleven columns $d^0,\ldots,d^6,q,dq,d^2q,d^3q$. Here $C=4+19p$. The generic chart gain $W_{11}(t,v)+55(h-t-\eta)$ is nonincreasing in $p$ up to $1/4$: $W_{11}$ is the minimum over affine monomial-set sums, and only sets with sum of horizontal indices at most 55 can minimize (the eleven pure powers are available). Evaluate it on the upper boundary. There $5t<v<6t$: use $p(1-2p)\le1/8$, $v\ge0.814$ and $p(1-2p)\ge0.121$ on the boundary. The eleven cheapest weights are the eight powers from $0$ to $7t$ and $v,v+t,v+2t$, summing to $31t+3v$. The margin there is
+
+```math
+52h-1-19(sh+\kappa)-24t-55\eta .
+```
+
+It increases along the boundary, since $s<1.285$ and $t'\le0.125/0.814^2+1.285(0.284)/0.814$ (use $p>0.179$). At the lower endpoint $h_0$ the margin exceeds $0.0007$. This gives the uniform point bound of §1 through degree six on the entire needed rectangle.
+
+## 4. Moment transfer
+
+Apply [Chan's Lemma 1](https://arxiv.org/pdf/2310.08448) with fixed $0\le\gamma<\beta$; suffice to handle $\gamma$ near $\beta$ since the lower powers already follow by uniform integrability. For $h\ge0.1889$, tile the earlier fixed-width point bound and use the cofactor count for the remaining high primes, as before. For $0.186\le h\le0.1889$, the upper frontier's pair bounds, conic band and other point counts cover everything except the strip treated in §2. The upper frontier establishes the requisite bounds there even at power four.
+
+Below $h=0.186$, Case 1 contributes $O_{\log}(X^{3/5} H^{6/5})$ by Chan (15), (22); it meets (9) with a fixed power of $X$ to spare since $0.186(\beta-9/5)<2/5$. Case 3 is bounded by (12), and meets (9) since $P\gg H\log H$ and $\gamma<4$. For Case 2, below $X^{h_0}$ the intervals for (13) and (14) at parameter $\beta$ overlap with polynomial slack in $X$ since $h_0(8\beta-13)<3$. For $h\ge h_0$, if $p>s h+\kappa$, (13) applies at $\beta$ with room for the logarithms. Otherwise §3 gives the point bound, including the small-$`p`$ part. An (10) or (11) bound expressed at $\beta$ is at least as strong at $\gamma$, and when combining additive bounds one uses (9) if its bound dominates, or the same ratio form if that dominates. This covers all dyadic $(H,P)$ in Lemma 1. Its dyadic asymptotic can be summed as usual. Replacing the right-endpoint cutoff by the conjecture's left-endpoint cutoff costs at most one crossing gap; apply the established uniform moment bound with any $\gamma'$ strictly between $\gamma$ and $\beta$ to bound that contribution by $O(X^{\gamma/\gamma'})=o(X)$ (the earlier maximum bound also gives that the right endpoint of a crossing gap is at most $2X$ for large $X$).
+
+The [exact check](check_narrow_fourth_strips.js) covers the key rational endpoint comparisons. This is a real-moment partial result only. In particular there is still no argument converting a positive-power maximum-gap bound into the subpower bound equivalent to #145.

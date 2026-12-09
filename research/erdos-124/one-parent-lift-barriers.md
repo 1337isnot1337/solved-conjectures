@@ -33,7 +33,7 @@ These statements do not rule out all infinite omissions.
 ## 1. Two barrier positions near a phase cluster
 
 At anchor scale $y=d^j$, consider a near-aligned first cluster
-$\{\beta_b y\}$ with all $\beta_b=1+O_D(\delta)$.
+$`\{\beta_b y\}`$ with all $\beta_b=1+O_D(\delta)$.
 The nearest lower powers are all at most $(1+O_D(\delta))y/3$
 and cannot lift across a barrier near $y$, since $h<a$
 implies $h+a<2a$. Labels in a dependence class have the

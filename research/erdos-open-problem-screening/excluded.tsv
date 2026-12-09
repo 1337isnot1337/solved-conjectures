@@ -7,6 +7,7 @@ number	forum_posts	proof_claims	prize	tags	link	reason
 28	5	0	$500	number theory, additive basis	https://www.erdosproblems.com/28	hard (2026-11-28): Erdős–Turán conjecture on additive bases ($500)
 32	1	0	$50	number theory, additive basis	https://www.erdosproblems.com/32	linked in research:research/erdos-32-prime-complements
 33	6	0	no	number theory, additive basis	https://www.erdosproblems.com/33	hard (2026-11-28): yes/no part answered (liminf>1: Moser 1.06, Cilleruelo, Habsieger, Balasubramanian–Ramana >=4/pi); remaining exact constant between 4/pi and 2phi^{5/2}
+36	7	2	no	number theory, additive combinatorics	https://www.erdosproblems.com/36	repo #1278 (open); linked in research:research/erdos-36-minimum-overlap
 39	0	0	$500	number theory, sidon sets, additive combinatorics	https://www.erdosproblems.com/39	hard (2026-11-28): Sidon-set density at the frontier: infinite Sidon set with N^{1/2-ε} elements ($500)
 40	0	0	$500	number theory, additive basis	https://www.erdosproblems.com/40	hard (2026-11-28): stronger than #28 (Erdős–Turán): any single g->infinity already implies #28
 41	0	0	$500	number theory, sidon sets, additive combinatorics	https://www.erdosproblems.com/41	hard (2026-11-28): B_3-set (distinct triple sums) liminf version of the Sidon frontier ($500)

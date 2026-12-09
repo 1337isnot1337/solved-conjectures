@@ -9,9 +9,9 @@ Assume the hypotheses of the
 [rigid packet theorem](https://github.com/1337isnot1337/solved-conjectures/commit/ea3642fa4838b41091a2797b03f3cde569f82c2f)
 for any packet size $l\ge3$. If the omission set $H$
 of a fixed tail is infinite, then
-$$
+```math
  \lim_{X\to\infty} \frac{|H\cap[1,X]|}{\log X}=+\infty .
-$$
+```
 This rules out a merely logarithmic number of omissions
 in that scope. It gives neither positive additive density
 nor a fixed power improvement over $\log X$.
@@ -26,9 +26,9 @@ $l$ distinct children below $y$ in the common interval
 $[c_D\delta y,y)$, where the fixed depth $\delta>0$
 does not change between clusters. More precisely each
 child takes the form
-$$
+```math
   h=\sigma (N-M)+(1-\sigma)S/2,\qquad \sigma\in\{1,-1\},
-$$
+```
 where $S$ is the low prefix total, and $M$ is a high
 subset sum. For one parent $N$ all $l$ outputs have the
 **same** sign, and their high masks differ only in which
@@ -129,10 +129,10 @@ group, with no upper bound on its size required.
 
 The terminal intervals of the groups are disjoint.
 Taking $T=\lfloor\log_d X\rfloor$, we get
-$$
+```math
  \liminf_{X\to\infty}\frac{|H\cap[1,X]|}{\log X}
  \ \ge\ \frac{\rho}{4\log d}\,\frac{(l/2)^k}{k}
-$$
+```
 for every fixed $k$. The fixed shape and $\rho$ do
 not depend on $k$. Let $k\to\infty$ to prove the claim.
 The ESS onset can depend arbitrarily strongly on $k$;

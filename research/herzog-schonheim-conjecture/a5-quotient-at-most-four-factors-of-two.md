@@ -21,8 +21,8 @@ If all pure powers $`3^s`$, $`s\ge3`$, are absent, the infinite loss is $`1/18`$
 We may now require 36. If 48 is absent, $`M-1/36-1/48<1/36`$. If 48 is present but 36 absent, then $`M-1/36-1/192-1/36<1/72`$, forcing 72. In the one remaining eighth geometry 72 must meet $`U`$, as it cannot project to a singleton at the eighth with relative index 12. The [local two- and three-coset tests](a5-fourth-factor-of-two-singleton-six.md) for 18 and 72, against 9 and the second pure anchor, exclude $`18\cdot5^j`$, at cost $`1/72`$, a contradiction. With 36 present, the same tests applied to 18 and 36 exclude $`18\cdot5^j`$ in all three shapes (one quarter, two eighths, or one eighth). Explicitly these parts stay inside $`U`$ because their slice indices there would otherwise have 2-part at most 2. If 18 is a singleton it blocks them at one endpoint and 36 excludes their singleton at the other. If 18 is an edge they must also be edges and have even projected $`T`$-indices $`6\cdot5^i`$; at the endpoint met by 36 this gives the three-coset obstruction. The excess is now
 ```math
 \begin{cases}
- M-1/36-1/72-1/48=0.0073265550\ldots,&48\text{ absent},\\
- M-1/36-1/72-1/192=0.0229515550\ldots,&48\text{ present}.
+ M-1/36-1/72-1/48=0.0073265550\ldots,&48\text{ absent},
+ \\ M-1/36-1/72-1/192=0.0229515550\ldots,&48\text{ present}.
 \end{cases}
 ```
 In either case 27 occurs, since omitting it costs $`1/27`$.

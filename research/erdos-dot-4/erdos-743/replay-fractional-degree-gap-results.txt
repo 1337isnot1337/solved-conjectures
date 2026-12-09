@@ -1,0 +1,5 @@
+Complete row lists: [36, 6, 6, 2, 1, 1]
+Edge marginals exactly 1; no integral packing after full Cartesian enumeration.
+Reduced row lists: [2, 2, 2, 2, 1, 1]
+The largest row uses both 03 and 34 or neither, and the fourth uses exactly one.
+Exact integral packing after swapping columns 1 and 6 in the largest two rows.

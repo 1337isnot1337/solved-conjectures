@@ -1,0 +1,11 @@
+4 states 2 components 2 largest 1 bad components 0 bad states 0 max good distance 0
+5 states 28 components 11 largest 10 bad components 2 bad states 2 max good distance 3
+negative witness 1 (2, 1, 1, 1, 1) (((0, 1), (0, 2), (1, 3), (2, 4)), ((0, 3), (0, 4), (1, 4)), ((2, 3), (3, 4)), ((1, 2),))
+6 states 3549 components 129 largest 376 bad components 47 bad states 65 max good distance 7
+negative witness 1 (4, 2, 1, 1, 1, 1) (((0, 1), (0, 2), (0, 3), (0, 4), (0, 5)), ((1, 2), (1, 3), (2, 4), (3, 5)), ((1, 4), (1, 5), (2, 5)), ((3, 4), (4, 5)), ((2, 3),))
+K5 witness 2 distinct outcomes 11 common-leaf outcomes 0 None
+K5 witness 3 distinct outcomes 37 common-leaf outcomes 0 None
+K5 witness 4 distinct outcomes 316 common-leaf outcomes 90 (((0, 1), (0, 2), (1, 3), (2, 4)), ((0, 3), (0, 4), (1, 4)), ((1, 2), (2, 3)), ((3, 4),))
+K6 witness 2 distinct outcomes 26 common-leaf outcomes 0 None
+K6 witness 3 distinct outcomes 176 common-leaf outcomes 0 None
+K6 witness 4 distinct outcomes 1529 common-leaf outcomes 72 (((0, 1), (0, 2), (0, 3), (0, 4), (1, 5)), ((1, 2), (1, 3), (1, 4), (2, 5)), ((2, 3), (2, 4), (3, 5)), ((0, 5), (4, 5)), ((3, 4),))

@@ -1,0 +1,5 @@
+m= 2 fixed labeled packings checked up to largest-tree normalization: 1
+m= 3 fixed labeled packings checked up to largest-tree normalization: 1
+m= 4 fixed labeled packings checked up to largest-tree normalization: 5
+m= 5 fixed labeled packings checked up to largest-tree normalization: 85
+m= 6 fixed labeled packings checked up to largest-tree normalization: 13130

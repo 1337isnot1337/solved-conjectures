@@ -11,9 +11,9 @@ denote the positive integers absent from its finite subset sums.
 For a distinct coin value $a$, let $b$ be the next distinct
 value and $S$ the summed mass of all labels strictly below $a$.
 The following **exact** strip allows a one-parent lift:
-$$
+```math
  I(a)=\{h\in\mathbb Z: \max(1,S-a+1)\le h\le\min(a-1,b-a-1)\}.
-$$
+```
 In this strip, $h+a\in H$ if and only if $h\in H$.
 Indeed $a+h<b$ excludes every later coin, $S<a+h$ forces
 at least one label of value $a$, and $a+h<2a$ allows only one.
@@ -30,14 +30,14 @@ For sufficiently large cuts write
 $F(a)=\sum_d p_d(a)/(d-1)-a$,
 $\sigma=\sum_d1/(d-1)$, and $C_s=\sum_d d^s/(d-1)$.
 Then $S-a=F(a)-C_s$. Every lift has
-$F(a)<h+C_s$. Put $w(a)=\sum_{d:\,p_d(a)=a}1/(d-1)$,
+$F(a)<h+C_s$. Put $`w(a)=\sum_{d:\,p_d(a)=a}1/(d-1)`$,
 the mass of the rays with a label tied at the cut. For
 other rays, $p_d(a)> a+h$ by the strip condition.
 Hence a sharper necessary inequality is
-$$
+```math
  \sum_{d:\,p_d(a)>a}\frac{p_d(a)-(a+h)}{d-1}
    < C_s + (1-\sigma+w(a))h-(\sigma-1)a.
-$$
+```
 In particular in strict mass, ties with $w(a)<2(\sigma-1)$
 cannot produce arbitrarily large lifts, since $h<a$.
 If $\sigma>1$, all sufficiently late steps of a lift chain
@@ -50,18 +50,18 @@ $h_{i-1}<2a_{i-1}$.
 As $\sigma\ge1$ and all reference surplus terms are
 nonnegative, $F(a_i)<h_{i-1}+C_s$ implies that for every
 ray
-$$
+```math
  a_i\le p_d(a_i)\le a_i+O_D(h_{i-1}+C_s).
-$$
+```
 Write $g_i=\log(a_i/a_{i-1})$ for $i\ge2$ and take a fixed
 multiplicatively independent pair $d,e$ in the family
 (the only base-2-alone case fails gcd 1, and otherwise gcd 1
 ensures an independent pair). If $g_i$ is large, the
 specific next powers $d^{m_i},e^{n_i}$ at this lift satisfy
-$$
+```math
  |m_i\log d-n_i\log e|\ll_D e^{-g_i},
  \qquad m_i\log d=\log a_i+O_D(e^{-g_i}).
-$$
+```
 Use $h_{i-1}<2a_{i-1}$ and absorb the fixed $C_s$.
 Thus the large jumps of an exact hole-transport path force
 near returns of one *fixed* logarithmic rotation.
@@ -73,9 +73,9 @@ $g_{i+1}$. The coefficient sizes of the nonzero subtracted
 two-log form are $O_D(g_{i+1}+1)$, while its absolute value
 is $O_D(e^{-\min(g_i,g_{i+1})})$.
 The [Matveev bound](https://www.mathnet.ru/eng/im314) implies
-$$
+```math
  g_{i+1}+1 \gg_D \exp(\kappa\,\min(g_i,g_{i+1}))
-$$
+```
 for some $\kappa>0$. For sufficiently large jumps this is
 impossible if $g_{i+1}\le g_i$. Thus any consecutive run
 of large jumps is strictly increasing and escalates at
@@ -97,9 +97,9 @@ Sum the count bound as a function of the threshold from
 $G$ to the $O_D(\log(2+T))$ maximum possible jump, and add
 $G$ times the count at $G$. This bounds the total log
 progress contributed by jumps of size at least $G$ by
-$$
+```math
  O_D(T(G+1)e^{-\kappa G}+\log(2+T)).
-$$
+```
 It follows that in any infinite lift chain, a fixed bound
 $G$ can be chosen so that eventually at least half the
 total log progress comes from jumps no larger than $G$.

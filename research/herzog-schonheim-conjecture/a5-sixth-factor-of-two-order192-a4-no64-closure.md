@@ -9,9 +9,9 @@ Use the [64-absent anchor stage](a5-sixth-factor-of-two-order192-a4-no64-anchors
 If 48 uses a $`Z`$-edge, it fills all $`Z`$-points in the $`E_A`$ layer, so the preceding result gives $`F_{48}`$. Also neither 384 nor 768 can occur. In fact these two global rows (each with $`v_3(d)=1`$, $`v_2(d)>6`$) cannot have $`B`$-index divisible by 3, leaving a forbidden pure-2 kernel. With pure-2 projected index they cannot be cross-layer visitors, because those would need $`3\mid t`$ in $`E_B`$, again leaving a pure-2 kernel. Thus their only possible shapes would be cross-layer masks wholly in $`Z`$, impossible when 48 has filled the $`Z`$ of its layer. The loss of just these two counted rows is $`1/384+1/768=1/256`$. After $`F_{48}`$ and that loss, the residual $`0.01113727\ldots`$ forces 72. It must be in $`E_B`$ with $`h=24,t=3,\ell=1`$; its disjoint union with the 36 mask gives $`F_{36}`$ as in the [preceding first-arm argument](a5-sixth-factor-of-two-order192-a4-five-deficits.md). The resulting $`0.00419283\ldots`$ forces 108 and 162, then $`F_{54}`$ by the same third-arm argument. Its debit $`1/216`$ is too large. Therefore 48 is wholly in $`E_A`$, leaving a four-point complementary coset there.
 
 The only still-possible $`48\cdot5^j`$ shape was a $`Z`$-edge. It would give a pure 5-power on four projected points, requiring all rows reaching them to be 5-divisible. Same-layer masks must have projected index at least 48 (there are only four available $`E_A`$ and two $`Z`$-points), and contribute at most $`48/d`$ in the normalization, with indices in $`48D_2`$. Cross-layer masks have indices in $`32D_1`$ and contribute at most $`16/d`$; any such row already in $`48D_2`$ is dominated by the first bound. For a cross-layer row $`32r`$ with $`5\mid r`$, the extras are the $`v_3(r)=0`$ terms and the top two 2-exponent levels for $`v_3(r)\ge1`$, since testing $`2r/3\in D_2`$ removes exactly those cases. They add normalized mass at most $`(9/19+3/418)/2`$, by the geometric sums for those exponents. Hence
-\[
+```math
  W_5(D_2)+(9/19+3/418)/2<1.
-\]
+```
 This proves $`F_{48}`$ unconditionally, leaving $`0.01504352\ldots`$.
 
 ## Force 72, then 108 and 162

@@ -2,11 +2,13 @@
 
 [Catalogue](../../CONTENTS.md) · [Proof](PROOF.md) · [Exact checks](verify.py) · [Issue #130](https://github.com/1337isnot1337/solved-conjectures/issues/130)
 
+**Prior work.** Zhang's Question 8.4 was already answered by a Lean proof merged in the Omega Institute's `trureturing` tracker on 6 October 2026 ([pull request 13635](https://github.com/the-omega-institute/trureturing/pull/13635)), and by Yancheng Jason Peng, Zenodo, created 19 November 2026, [doi:10.5281/zenodo.24363090](https://doi.org/10.5281/zenodo.24363090). Cite those sources for the answer. This page records a later derivation first posted on 20 November 2026. It is unranked and is not counted as a new resolution. [Details](PROOF.md)
+
 **Status:** Complete elementary proof. The answer to Question 8.4 of Zhang's *Tight instances of the Lonely Runner Conjecture* is yes for all `n >= 4`. The note is unrefereed.
 
 **Contributor:** [@aadrianvv](https://github.com/aadrianvv). Original proof, verifier, and result package submitted in [PR #143](https://github.com/1337isnot1337/solved-conjectures/pull/143).
 
-**Lean status:** none. No Lean formalization is included.
+**Lean status.** Complete for the stated theorem. Lean proves both exact deletion values and the strict inequality in Question 8.4. [Lean source](../../lean/Conjectures/ZhangDeletion.lean) · [Verification receipt](https://github.com/1337isnot1337/solved-conjectures/blob/b9e6bd5707adcecd84859c1a69b2d7e113140113/results/zhang-deletion-values/verification/lean-receipt.json).
 
 ## Result
 
@@ -29,6 +31,6 @@ python3 results/zhang-deletion-values/verify.py
 
 The script checks the closed formula in all 779 cases with `3 <= n <= 40` and `1 <= r <= n-1`, checks the strict inequality in all 740 cases with `n >= 4` and `r <= n-2`, and checks the witness time used in the second case. It takes about 15 seconds.
 
-The equality statement in the second case uses Liu's theorem as quoted by Zhang; the verifier confirms it for `n <= 40`.
+The written proof uses Liu's theorem as quoted by Zhang for the second equality. The Lean proof derives the upper bound from rational maximizers and a modular certificate.
 
-Lean proves the strict inequality in Question 8.4 for every n≥4 in [`Conjectures.ZhangDeletion`](../../lean/Conjectures/ZhangDeletion.lean); both cases of the exact-value formula are also checked. The seven-module kernel replay passed locally, and the full repository gate is pending.
+The target-specific check audited 352 declarations across seven project modules and replayed all seven modules with the stock kernel. The repository-wide verification gate is recorded separately in the [Lean status table](../../docs/lean-status.md).

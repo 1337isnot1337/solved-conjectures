@@ -5,9 +5,9 @@
 Use the [exactly-one-full-weight reduction](a5-sixth-factor-of-two-order64-two-full-weights.md) and the [one-full-weight seal arguments](a5-sixth-factor-of-two-order64-one-full-deficits.md). The closed point already forbids additional $`t=1`$ five-free parts. Suppose the open point has one; it projects to C5. Therefore at either point an additional rigid D10 and an additional rigid C5 slice must avoid each other in odd projection. A candidate of **odd index 3 or 9** projecting to D10 also cannot coincide with a known extra rigid D10, by the restricted-point capacity; a candidate projecting to C5 cannot meet such a D10, by the triple-C5 or two-extra-D10 census obstruction. These statements use the actual coordinate projections and hold even with nontrivial residue on the other kernel factors.
 
 If 576 has full exterior weight and 1152 is a crossing edge, the one-full-weight seal argument already excludes the new open-point C5. It remains to consider (a) 576 lower and 1152 full, and (b) 576 full and 1152 absent. In either case **2304 is absent from the exterior** under this assumption, by the one-full-weight analysis. The excess is at most
-\[
+```math
  387/418+1/8-1-1/36-1/72=0.00917065\ldots .
-\]
+```
 Thus 864 crosses both points, and 1728 has its full pair shape (failing to take it loses at least $`1/108`$). Both have $`t=9,\ell=6`$. Also 3456 must reach the exterior since its absence costs $`1/108`$.
 
 At each point classify the first two whole $`K`$-arms:

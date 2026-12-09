@@ -15,9 +15,9 @@ exponents giving late cluster scales $y$ and close powers
 $u=a^j<v=b^k$ (swap bases if needed). In any fixed tail,
 every omission $N\ge3y$ forces two earlier omissions $h_1<h_2<y$
 such that
-$$
+```math
   h_2-h_1=v-u,\qquad h_2/h_1<1+\epsilon .
-$$
+```
 In particular if there are infinite omissions then their
 difference set contains infinitely many of these exact
 two-power differences. Under the phase construction they
@@ -47,7 +47,7 @@ with **at least three distinct levels** among the class
 points. Otherwise, for each side all points would be
 either at the level of that side or at the level of the
 opposite vertex. Equivalently, all three barycentric
-coordinates relative to the triple would be in $\{0,1\}$.
+coordinates relative to the triple would be in $`\{0,1\}`$.
 They sum to one, so there could only be the three
 vertices, contradicting the fourth distinct point.
 
@@ -60,9 +60,9 @@ perturb to split all ties and scale down to a sufficiently
 small fixed shape, in the attainable anchor orbit as before.
 Writing $\Delta$ for the actual spread, the fixed shape
 has
-$$
-  0<e=v-u\ll\Delta,\qquad w-y\gg_D\Delta,\qquad e<w-y.
-$$
+```math
+  0\lt e=v-u\ll\Delta,\qquad w-y\gg_D\Delta,\qquad e\lt w-y.
+```
 The two comparisons may be made uniformly on a sufficiently
 small positive-measure relative ball. In particular the
 pair can be made arbitrarily narrow without making $w-y$
@@ -77,7 +77,7 @@ Keep the four withheld labels and high-gap bound of the
 shifted-frame lemma. Choose a high mask $z$ with
 $r=N-u-z\in[7y/8,17y/8]$, and set $S=y+g$ for the low
 prefix. In a frame with base remainder $x$, choose
-$q\in\{x,x-y\}$ with folded value at least $g/2$, as
+$`q\in\{x,x-y\}`$ with folded value at least $g/2$, as
 before. The remainders $q$ and $q-e$ are in $[0,S]$.
 Their folded values are genuine omissions below $y$ and
 have distance **exactly $e$** whenever the two remainders
@@ -90,9 +90,9 @@ near $y/2$ or near $3y/2$. Neither is in range.
 If $r\le7y/4$, start in the unshifted frame. The lower
 midpoint is again out of range. Any straddle therefore
 has $r-y\in[S/2,S/2+e]$. Move to the shifted frame:
-$$
+```math
   r-w=(r-y)-(w-y)< S/2 .
-$$
+```
 Here $r-w$ is close to $y/2$ and is a valid choice
 without adding the least label. Both shifted remainders
 are below the midpoint and still have folded value at

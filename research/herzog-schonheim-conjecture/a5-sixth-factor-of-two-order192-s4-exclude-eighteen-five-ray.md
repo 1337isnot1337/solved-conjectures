@@ -9,8 +9,8 @@ At each point of that common $`B`$-mask, work in the original fiber there. The i
 For each point of the common mask select the arm containing the putative row. Let $`E`$ be the union of the full inverse images of these arms. Because there are 32 projected points, each giving one third of its fiber, $`E`$ has mass $`1/18`$. Within any of these selected arms the putative row has relative odd index $`5^r`$ and simple-power index $`5^{j-r}`$. Any row meeting this arm has $`3\mid t`$ from the preceding normality argument, and must have global index divisible by 5: otherwise its relative indices after restricting to the arm are coprime to those of the putative row, so the two parts intersect. This comparison is inside the preimage of $`D`$ over a single $`B`$-point and does not depend on how the selected arms vary.
 
 All contributing rows whose projected indices are divisible by 3 therefore lie in $`18D_5`$ and have 5-divisible global index. The remainder have pure-2 projected indices and lie in $`96D_1`$ (also in the 64-present case, using the weaker lower bound 32). These are the usual envelopes after dividing off the guaranteed 3 from the odd factor $`t`$. Even allowing every visitor's full mass to contribute and double-crediting the overlap of the two pools, their total is at most
-\[
+```math
   W_5(D_5)/18+W_5(D_1)/96
   < (3/4)(1/18+1/96)=19/384<1/18.
-\]
+```
 This contradicts the mass of $`E`$. The complete ray belongs to the current global pool and can be debited by $`1/72`$.

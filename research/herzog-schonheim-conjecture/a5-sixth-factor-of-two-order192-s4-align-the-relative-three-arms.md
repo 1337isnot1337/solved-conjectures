@@ -17,7 +17,7 @@ The candidate $`216`$ of projected index 12 and relative $`(t,\ell)=(3,6)`$ is i
 With 64, the [previous mass argument](a5-sixth-factor-of-two-order192-s4-contained-relative-layers.md) reduced the ray to requiring exactly the now-forbidden 216 type. Hence the whole ray is removed at cost $`1/288`$.
 
 Without 64, a proposed projected-index-12 row in that ray has a mask wholly in the 18 mask and relative $`t=3\cdot5^r`$, $`\ell=2\cdot5^s`$. It must use the opposite arm to 54 at each point, by the same normalized coprimality, so no projected-index-6 row can meet its selected arm region. In the [previous 72-ray bound](a5-sixth-factor-of-two-order192-s4-contained-relative-layers.md), remove both the terms $`1/2592`$ and $`1/432`$ (the projected-index-6 visitors). The pure-2 projected terms $`1/1152`$ and $`1/1728`$ become $`1/576`$ and $`1/864`$ respectively because the pure projected lower bound is now 32. The impossible even-kernel 216 removes $`1/216`$ from the 5-free mass. The resulting estimate is
-\[
+```math
  W_5(D_4)/36-1/144+1/10032+1/576+1/72+1/864-1/216<1/36.
-\]
+```
 This excludes projected index 12 without 64 as well. The relative-nine restriction already excludes projected index 6; only projected index 24 remains in the 64-absent ray.

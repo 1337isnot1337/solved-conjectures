@@ -9,9 +9,9 @@ Let D be a fixed finite set of distinct integer bases at least 3
 with reciprocal mass σ≥1, and fix any positive exponent cutoff.
 For sufficiently small fixed η>0, every sufficiently large band
 [Y,Y^(1+η)] contains two subset sums U≠V of its labelled powers with
-$$
+```math
 0\lt |U-V|\ll_D Y^{1-\eta/20}.
-$$
+```
 In fact this band has at least c_D Y^(21η/20) distinct subset
 sums. The masks use O_D(log Y) labels; this is not a fixed-arity
 statement. There is no claim that the small difference is 1,
