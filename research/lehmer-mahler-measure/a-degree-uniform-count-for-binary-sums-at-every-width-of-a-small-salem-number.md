@@ -104,3 +104,64 @@ Dividing the resulting volume bound by $`\Delta`$ proves (8). Reduction can only
 At every $`1\le n\le d`$ the powers are linearly independent over the rationals, so the native size is exactly $`2^n`$. At $`n=d`$ this gives the exact raw discrepancy $`dH+(d-2)\ln d-d\ln2`$ in (1). Thus on any unbounded-degree family within the stated range no uniform replacement of that raw error by $`O(d)`$ is possible. Even at large width, the factorial in (8) alone costs $`\tfrac12d\ln d-O(d)`$ in the logarithm, using $`D\ge1`$ and $`\ln(2/H)\ll\ln(2d)`$. Conversely an unmodified two-sided formula with the factorial and discriminant subtracted cannot hold at every width with error $`O(d)`$ on such a family since already at $`n=1`$ its proposed main term tends to minus infinity at least as fast as $`\tfrac12 d\ln d-O(d)`$, whereas the actual count is two.
 
 All these bounds concern roots of the specified Salem polynomials. At fixed $`\beta`$ and original width $`n=\lceil\log_2 p\rceil`$, distinct native values remain distinct at every sufficiently large reducing prime since the absolute norm of a nonzero difference is $`O_\beta(\beta^n n^u)\lt p`$. Equation (1) gives the resulting exponent $`\ln|S_n(x)|/\ln p\to H/\ln2`$. A normalized error uniform in the degree for these prescribed sources would still require a positive uniform lower bound for their heights to force a positive exponent here. It would also leave the other high-order multipliers in the prime-field criterion untreated.
+
+## An irreducible cyclotomic obstruction at linear width
+
+A uniform lower bound $`\exp(-Cd)`$ for the represented fraction of the order points in the actual binary zonotope would require an extra hypothesis on the source. For each fixed $`b>1`$ there are primitive roots of unity of orders $`q`$ and degrees $`d=\varphi(q)`$ such that, at the single width $`n=q=(b+o(1))d`$, their sums and their convex hull $`B_q`$ satisfy
+
+```math
+ \frac{|S_q(\zeta_q)|}{|\mathbb Z[\zeta_q]\cap B_q|}
+   \le \exp\!\left[-\left(\frac{1-1/b}{2}+o(1)\right)d\ln\ln d\right].
+                                                                         \tag{9}
+```
+
+These are irreducible unit polynomials with simple roots and minimum chordal separation at least $`2\sin(\pi/q)\gg_b1/d`$.
+
+Take $`q=\prod_{y\lt\ell\le y^b}\ell`$ over primes. Write the columns $`1,\zeta_q,\ldots,\zeta_q^{q-1}`$ in the integral power basis of the order, making a real $`d`$ by $`q`$ matrix $`A`$. In these coordinates the order lattice has covolume one. Evaluating the columns at all primitive conjugates gives $`V=V_d A`$ with $`V_d`$ the square Vandermonde on the first $`d`$ powers. Fourier orthogonality gives $`VV^*=qI_d`$. With $`D=|\mathrm{disc}(\Phi_q)|`$, Cauchy–Binet and the zonotope volume formula imply
+
+```math
+ \mathrm{vol}(B_q)=\sum_{|J|=d}|\det A_J|
+  \ge\sqrt{\det(AA^{\mathsf T})}
+  =q^{d/2}/\sqrt D
+  =\prod_{\ell\mid q}\ell^{d/(2(\ell-1))}.
+```
+
+For the last equality use the cyclotomic discriminant formula, which also follows by differentiating $`\Phi_q(T)=\prod_{m\mid q}(T^m-1)^{\mu(q/m)}`$ at $`\zeta_q`$ and taking the norm. For $`m\lt q`$ the norm of $`1-\zeta_q^m`$ is $`\Phi_{q/m}(1)^{d/\varphi(q/m)}`$, and for squarefree $`q/m>1`$ this is one except when $`q/m`$ is prime.
+
+The columns sum to zero, so $`B_q=-B_q`$. Averaging the number of order points in translates of $`B_q/2`$ over a fundamental cell produces a translate with at least $`2^{-d}\mathrm{vol}(B_q)`$ points. Subtracting one such point puts all these points in $`B_q`$. On the other hand at most $`2^q`$ binary words are available. Mertens' product theorem gives $`q/d\to b`$. The prime number theorem and partial summation give $`\ln q\sim y^b`$ and $`\sum_{y\lt\ell\le y^b}\ln\ell/(\ell-1)=(b-1+o(1))\ln y`$. Hence $`\ln\ln d\sim b\ln y`$, proving (9). The example shows that irreducibility and well-separated angles alone allow a loss larger than exponential in the degree. Whether every Salem source in (1) has occupied fraction at least $`\exp(-Cd)`$ at every width remains open here.
+
+## Two finite-width estimates that would force a Salem gap
+
+The preceding counting theorem does not provide a positive lower bound independent of $`d`$ for $`H`$. A sufficient next target can be stated entirely at widths proportional to the degree. Let $`K_m=|O\cap B_m|`$, and let $`F_m=(\sigma(\beta)^i)_{\sigma,\,0\le i<m}`$ use all $`d`$ complex embeddings. Suppose there are absolute constants $`L\ge1`$, $`C_1,C_2\ge0`$ such that every Salem source in (1) has some integer $`d\le m\le Ld`$ satisfying both
+
+```math
+ |S_m(\beta)|\ge e^{-C_1d}K_m,\qquad
+ \det(F_mF_m^*)\ge d^d e^{-C_2d}.                                      \tag{10}
+```
+
+Then Salem numbers have a uniform gap above one. Both estimates in (10), at a common width, remain unproved here. The second controls the product of all Gram eigenvalues; a bound on only a fixed number of eigenvalues does not supply it.
+
+Here is the full implication. Write $`A_m`$ for the integral power-coordinate matrix, so $`F_m=F_d A_m`$ and $`|\det F_d|^2=D`$. Every nonsingular $`d`$-column parallelepiped of $`A_m`$ lies in $`B_m`$. Its half-open version contains exactly its integer determinant in order points. Cauchy–Binet therefore gives
+
+```math
+ K_m\ge\max_{|J|=d}|\det (A_m)_J|
+ \ge\sqrt{\frac{\det(F_mF_m^*)}{D\binom md}}.
+```
+
+Using (10), $`|S_m|\le2^m`$, and $`\binom md\le(eL)^d`$, we obtain
+
+```math
+ \ln d-\frac{\ln D}{d}
+ \le 2L\ln2+2C_1+C_2+\ln(eL).                                        \tag{11}
+```
+
+Conversely, suppose $`d/D^{1/d}`$ is uniformly bounded on these sources. At $`m=d`$ the closed zonotope is the unit cube in the integral power basis, so $`K_d=|S_d(\beta)|=2^d`$. Also $`\det(F_d F_d^*)=D`$. Thus (10) holds with $`L=1`$, $`C_1=0`$ and an absolute $`C_2`$. Together with (11), this identifies (10) with a uniform bound on $`d/D^{1/d}`$, up to the choice of constants. Whether a Salem gap would imply this discriminant bound is open here.
+
+[Matveev's discriminant refinement of Dobrowolski's theorem](https://doi.org/10.1007/BF02308541) states that for each fixed $`0<\epsilon<2`$ there is $`\delta_0(\epsilon)>e`$ such that
+
+```math
+ H\ge(2-\epsilon)\left(\frac{\ln\ln\delta}{\ln\delta}\right)^3,
+ \qquad \delta=\max\{d/D^{1/d},\delta_0(\epsilon)\},
+```
+
+provided every prime power of the algebraic number retains its degree. A Salem number satisfies this hypothesis: among its conjugates only $`\beta`$ has modulus greater than one, so the conjugate $`\beta^r`$ has only one preimage under any positive power $`r`$. The common multiplicity of the powered conjugates is therefore one. Equation (11) bounds $`\delta`$ above by an absolute constant, so Matveev's theorem gives the asserted positive lower bound for $`H`$. Equivalently, a hypothetical Salem sequence with $`H\to0`$ must make at least one of the two finite-width estimates in (10) fail for every fixed choice of their constants. This criterion addresses the Salem gap; the full Lehmer conjecture also includes other reciprocal signatures.
