@@ -1,5 +1,9 @@
 # History
 
+## 8 December 2026 — Window moments for Erdős’s minimum overlap problem
+
+Records the reviewed reconstruction of a balanced profile from degree-two moment tables, with an explicit convergence rate, and the two-prefix exclusion for three published mixtures. The exact minimum-overlap constant remains open. [Proof and review](results/erdos-36-minimum-overlap/)
+
 ## 8 December 2026 — Akbari–Ghandehari–Hadian–Mohammadian’s commuting-graph conjecture
 
 Proves the 2004 conjecture of S. Akbari, M. Ghandehari, M. Hadian, and A. Mohammadian (*Linear Algebra Appl.* **390**, 345–355) for every odd integer $`m \ge 3`$ and every finite field $`\mathbb{F}_q`$, completing the full resolution for all $`m \ge 2`$ alongside Abdollahi (2008), Mohammadian (2010), and Shahverdi–Shahverdi ([arXiv:2610.37150](https://arxiv.org/abs/2610.37150)). The proof establishes $`\dim_F U + \dim_F C_{M_m(F)}(U) \le m^2`$, eliminates every nontrivial Jacobson-radical branch without assuming $`Z(R)`$ is a field (Theorem 1 for odd primes $`m \ge 3`$), and completes composite odd $`m = rk`$ via the double-centralizer orbit reduction (Theorem 2). Ranked 13 (tied with Ferroni–Higashitani and Caiolo–Ferroni–Hoster). Closes issue #1293. [Result](results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/) · [Proof](results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/PROOF.md) · [Review](results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/REVIEW.md).
