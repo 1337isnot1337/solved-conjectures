@@ -5,7 +5,9 @@ Let $`F(T)=c_0+c_aT^a+c_LT^L`$, where $`0<a<L`$ and the three coefficients are s
                   s(P)=\ln M(P),\qquad Y_m(P)\ge M(P)^m
                   \quad(m\ge1).                                         \tag{1}
 ```
-Here $`M(P)`$ is the Mahler measure. The bound holds at the original degree, at every fixed multiple of the degree, and for all conjugate ranks. In particular no such factor passes the strict support cutoff $`s(P)<\ln\theta`$, where $`\theta=1.324717957\ldots`$ is the real root of $`T^3-T-1`$. That polynomial attains equality. A nontorsion factor is nonreciprocal: simultaneous vanishing at $`z,z^{-1}`$ makes the three signed powers and their inverses each sum to zero, forcing their pairwise ratios to be cube roots of unity. Smyth's lower bound now applies. [Smyth's theorem](https://doi.org/10.1112/blms/3.2.169)
+Here $`M(P)`$ is the Mahler measure. The earlier bound for a signed relation of weight $`w`$ already gives $`|(w-2)S_m(\alpha)|\ge M(P)^m`$ by rounding in a negacyclic quotient, up to a bounded number of translates. For $`w=3`$ this proves the lower bound in (1). The cyclic construction below gives a single binary representative of every coset at each dyadic period. [Earlier signed-relation bound](compressing-the-shortest-binary-return-in-a-prime-cycle.md#the-shortest-return-provides-the-full-polynomial-test)
+
+The bound holds at the original degree, at every fixed multiple of the degree, and for all conjugate ranks. In particular no such factor passes the strict support cutoff $`s(P)<\ln\theta`$, where $`\theta=1.324717957\ldots`$ is the real root of $`T^3-T-1`$. That polynomial attains equality. A nontorsion factor is nonreciprocal: simultaneous vanishing at $`z,z^{-1}`$ makes the three signed powers and their inverses each sum to zero, forcing their pairwise ratios to be cube roots of unity. Smyth's lower bound now applies. [Smyth's theorem](https://doi.org/10.1112/blms/3.2.169)
 
 ## A binary representative of every periodic residue
 
