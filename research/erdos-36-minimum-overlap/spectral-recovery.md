@@ -38,8 +38,8 @@ Indeed the two color masses in cell units are $`(c_i+Z_i)/2`$ and $`(c_i-Z_i)/2`
 
 ```math
 \begin{aligned}
-\mathbb E\sum Z_i^2 &= n-\tfrac13-2ns,\\
-\mathbb E\sum_{i=-1}^{n}(Z_{i+1}-Z_i)^2
+\mathbb E\sum Z_i^2 &= n-\tfrac13-2ns,
+\\ \mathbb E\sum_{i=-1}^{n}(Z_{i+1}-Z_i)^2
  &=\tfrac43-4ns+2n(S_1+S_{-1})\le\tfrac43+8ns .
 \end{aligned}
 ```
