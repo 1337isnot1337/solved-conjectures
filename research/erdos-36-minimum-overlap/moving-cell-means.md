@@ -61,8 +61,8 @@ The same calculation gives a short exact test for a single direction $`w=v+tpu`$
 Indeed the half-grid first variation is the interpolation of the native slopes plus $`t\min(s,1-s)H_k(a)\cdot u`$. Expanding once about $`a`$ and once about $`a+\epsilon v`$ gives the exact autocorrelations
 ```math
 \begin{aligned}
-A_w(k)&=A_v(k)+t^2 A_u(k),\\
-2A_w(k+1/2)&=A_v(k)+A_v(k+1)-tJ_k(v)\cdot u
+A_w(k)&=A_v(k)+t^2 A_u(k),
+\\ 2A_w(k+1/2)&=A_v(k)+A_v(k+1)-tJ_k(v)\cdot u
               -t^2[A_u(k)+A_u(k+1)] .
 \end{aligned}
 ```
