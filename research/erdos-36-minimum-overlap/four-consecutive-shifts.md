@@ -102,6 +102,8 @@ At $`L\ge20`$ we have $`m\ge3`$ because $`n^2=\sum_k c_k\le (4n-2)m`$. The zero-
 
 Up to exchanging colors and reflecting the board, the first five rows exhaust the end strings other than `00`, `11`. For those solid opposite ends, the last two rows apply whenever either side lacks a maximizing run of four. This proves Theorem 2.
 
+The [opposite-end exchange theorem](opposite-end-exchanges.md) excludes the remaining four-shift patterns when every positive maximizing shift is also maximizing at its negative, after orienting the board from red to blue. For separately placed plateaus it gives an exact short-range first-order test and a finite-amplitude obstruction on a 36-cell word.
+
 ## Examples and status
 
 The word `100100011101110111100000` has $`n=12`$, $`m=6`$ and signed maxima at $`-7,2,3,5,6,7`$. All 12 cells of either color occur as endpoints of maximizing pairs, so it passes the [endpoint test](plateau-exchanges.md#a-necessary-condition-on-sums-of-maximizing-shifts). Averaging the nearest neighbors leaves a peak of six at shift five. The endpoint exchange lowers its normalized peak from $`1/2`$ to $`211/432`$, still uniquely at shift five.
