@@ -1,4 +1,5 @@
 import Conjectures.BressoudGoulden.Lemmas
+import Mathlib.Data.Fin.VecNotation
 
 /-!
 # A counterexample to the Bressoud–Goulden conjecture
@@ -10,7 +11,8 @@ There are `1680` words and the coefficients of `q^10, q^11, q^12` in the generat
 polynomial of `INV_T` are `234, 232, 234`, so it is not unimodal.
 
 The number of words and the three coefficients are checked by the kernel (`decide +kernel`)
-on the explicit enumeration `gen 8 a5`; no `native_decide` is used.
+on the explicit enumeration `gen 8 a5`, with `INV_T` rewritten as the plain inversion count
+`invPair` (`inv_eq_invPair`); no `native_decide` is used.
 -/
 
 namespace BressoudGoulden
@@ -50,12 +52,15 @@ theorem card_words_a5 : (words a5).card = 1680 := by
   decide +kernel
 
 theorem count_inv_10 : ((gen 8 a5).filter (fun w => inv T5 w = 10)).length = 234 := by
+  simp only [inv_eq_invPair]
   decide +kernel
 
 theorem count_inv_11 : ((gen 8 a5).filter (fun w => inv T5 w = 11)).length = 232 := by
+  simp only [inv_eq_invPair]
   decide +kernel
 
 theorem count_inv_12 : ((gen 8 a5).filter (fun w => inv T5 w = 12)).length = 234 := by
+  simp only [inv_eq_invPair]
   decide +kernel
 
 theorem coeff_inv (k : ℕ) :

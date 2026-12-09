@@ -8,6 +8,8 @@ import Conjectures.BressoudGoulden.Statement
   letters `i`, and its characterisation by letter counts.
 * `coeff_genPoly`: the `k`-th coefficient of `genPoly a stat` counts the words of an explicit
   duplicate-free list enumerating `words a` whose statistic equals `k`.
+* `inv_eq_invPair`: `INV_T` is the plain inversion count `invPair` of the whole word, which
+  the kernel evaluates without any `Finset` sum.
 -/
 
 namespace BressoudGoulden
@@ -99,5 +101,79 @@ theorem coeff_genPoly {n : ℕ} (a : Fin n → ℕ) (stat : List (Fin n) → ℕ
   congr 1
   ext w
   simp [eq_comm]
+
+/-- For a fixed pair of distinct letters, exactly one ordered pair `p` with `p.1 < p.2`
+contains both. -/
+theorem card_pairs_containing {n : ℕ} {x y : Fin n} (hxy : x ≠ y) :
+    ((Finset.univ : Finset (Fin n × Fin n)).filter
+      (fun p => p.1 < p.2 ∧ (x = p.1 ∨ x = p.2) ∧ (y = p.1 ∨ y = p.2))).card = 1 := by
+  rw [Finset.card_eq_one]
+  refine ⟨(min x y, max x y), ?_⟩
+  ext p
+  simp only [Finset.mem_filter, Finset.mem_univ, true_and, Finset.mem_singleton]
+  constructor
+  · rintro ⟨hlt, hx, hy⟩
+    obtain ⟨a, b⟩ := p
+    simp only at hlt hx hy
+    rcases hx with rfl | rfl <;> rcases hy with rfl | rfl
+    · exact absurd rfl hxy
+    · simp [min_eq_left hlt.le, max_eq_right hlt.le]
+    · simp [min_eq_right hlt.le, max_eq_left hlt.le]
+    · exact absurd rfl hxy
+  · rintro rfl
+    rcases lt_or_gt_of_ne hxy with h | h
+    · simp [min_eq_left h.le, max_eq_right h.le, h]
+    · simp [min_eq_right h.le, max_eq_left h.le, h]
+
+theorem invPair_filter_cons {n : ℕ} (T : Tournament n) (p : Fin n × Fin n) (x : Fin n)
+    (xs : List (Fin n)) :
+    invPair T ((x :: xs).filter (fun z => z = p.1 ∨ z = p.2)) =
+      invPair T (xs.filter (fun z => z = p.1 ∨ z = p.2)) +
+        if x = p.1 ∨ x = p.2 then
+          (xs.filter (fun z => z = p.1 ∨ z = p.2)).countP (fun y => T.beats y x) else 0 := by
+  by_cases h : x = p.1 ∨ x = p.2
+  · simp [h, invPair, Nat.add_comm]
+  · simp [h]
+
+theorem sum_countP_pairs {n : ℕ} (T : Tournament n) (x : Fin n) (xs : List (Fin n)) :
+    ∑ p ∈ (Finset.univ : Finset (Fin n × Fin n)).filter (fun p => p.1 < p.2),
+      (if x = p.1 ∨ x = p.2 then
+        (xs.filter (fun z => z = p.1 ∨ z = p.2)).countP (fun y => T.beats y x) else 0) =
+      xs.countP (fun y => T.beats y x) := by
+  induction xs with
+  | nil => simp
+  | cons y ys ih =>
+    have step : ∀ p : Fin n × Fin n,
+        (if x = p.1 ∨ x = p.2 then
+          ((y :: ys).filter (fun z => z = p.1 ∨ z = p.2)).countP (fun y => T.beats y x) else 0) =
+        (if x = p.1 ∨ x = p.2 then
+          (ys.filter (fun z => z = p.1 ∨ z = p.2)).countP (fun y => T.beats y x) else 0) +
+        (if (x = p.1 ∨ x = p.2) ∧ (y = p.1 ∨ y = p.2) then
+          (if T.beats y x then 1 else 0) else 0) := by
+      intro p
+      by_cases hx : x = p.1 ∨ x = p.2 <;> by_cases hy : y = p.1 ∨ y = p.2 <;>
+        simp [hx, hy, List.countP_cons]
+    rw [Finset.sum_congr rfl (fun p _ => step p), Finset.sum_add_distrib, ih, List.countP_cons]
+    congr 1
+    by_cases hb : T.beats y x = true
+    · have hxy : x ≠ y := by
+        rintro rfl; simp [T.irrefl] at hb
+      simp only [hb, ite_true]
+      rw [Finset.sum_ite, Finset.sum_const_zero, add_zero, Finset.sum_const, smul_eq_mul, mul_one,
+        Finset.filter_filter]
+      simpa using card_pairs_containing hxy
+    · simp [hb]
+
+/-- `INV_T` summed over the two-letter subwords is the plain inversion count of the word:
+each pair of positions with distinct letters lies in exactly one subword, and a letter never
+beats itself. -/
+theorem inv_eq_invPair {n : ℕ} (T : Tournament n) (w : List (Fin n)) :
+    inv T w = invPair T w := by
+  induction w with
+  | nil => simp [inv, invPair]
+  | cons x xs ih =>
+    simp only [inv] at ih ⊢
+    rw [Finset.sum_congr rfl (fun p _ => invPair_filter_cons T p x xs), Finset.sum_add_distrib, ih,
+      sum_countP_pairs, invPair, Nat.add_comm]
 
 end BressoudGoulden
