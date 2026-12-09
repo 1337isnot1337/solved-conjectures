@@ -65,7 +65,7 @@ In the integer units of the December 7 leaf let $`\mu_j,\lambda_i,\alpha,\theta`
 The signed inequality, retaining the end-pair row of weight $`w=12596527`$, reads
 
 ```math
-4\sum_j\mu_j S_j\ \ge\
+4\sum_j\mu_j S_j \ge
 4b+\alpha G+\sum_i\lambda_i D_i+w\,\mathbb E(c_0c_n-Z_0 Z_n).
 \tag{4}
 ```
