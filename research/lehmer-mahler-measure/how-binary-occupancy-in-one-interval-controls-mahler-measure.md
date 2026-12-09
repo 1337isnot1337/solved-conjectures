@@ -115,8 +115,77 @@ At $`k=d`$, if $`D_d(P)\le e^{L d}`$, take $`t=\lfloor d/J\rfloor`$ in (8). For 
 ```math
  \sum_{j=1}^J \frac{|p_j|^2}{j}\le\frac{d}{J}e^{2LJ}.                  \tag{9}
 ```
-Indeed $`t!\le t^t`$ and $`d/t\le2J`$. For every $`j\ge1`$ the ordinary integral power sum satisfies
+The transport estimate (14) below gives a linear bound in the degree for the sum through $`J=\lfloor\sqrt d\rfloor`$ when the normalized log determinant is bounded. Indeed $`t!\le t^t`$ and $`d/t\le2J`$. For every $`j\ge1`$ the ordinary integral power sum satisfies
 ```math
  \left|\sum_i\alpha_i^j-p_j\right|\le2\sinh(jH).                    \tag{10}
 ```
 Indeed, write each expanding root as $`\alpha_i=e^{h_i}u_i`$ with $`h_i>0`$ and $`|u_i|=1`$. Its contribution is $`2 u_i^j\sinh(jh_i)`$. Since $`\sinh(v+w)\ge\sinh v+\sinh w`$ for nonnegative $`v,w`$, the triangle inequality gives (10), including the empty sum. Newton's identities show that the sum of the original powers is an integer also at repeated roots. Thus every fixed initial integral trace is $`O_{L,j}(\sqrt d)`$ along a sequence with bounded normalized determinant and $`H\to0`$. Conversely if the smoothed trace energy in (8) at $`\rho=e^{-1/d}`$ is $`O(d)`$ and $`H=O(1)`$, then $`D_k(P)\le e^{O_C(d)}`$ throughout $`k\le Cd`$.
+
+## Retaining the spectral cancellation
+
+The trace-energy bound in (8) discards a finite correction. With the folded roots above and $`0\lt\rho\lt1`$, define
+```math
+ f_\rho(z)=\prod_{i=1}^d(1-\rho\overline{b_i}z),\qquad
+ s_\rho(z)=\frac{\overline{f_\rho(z)}}{f_\rho(z)}\quad(|z|=1),\qquad
+ \Gamma_\rho=(\widehat s_\rho(u+v+1))_{u,v\ge0},\qquad
+ W_\rho=\Gamma_\rho\Gamma_\rho^* .
+```
+Here $`\widehat s(n)=\int_0^1s(e^{2\pi it})e^{-2\pi int}\,dt`$. Let $`Q_k`$ project onto coordinates with indices at least $`k`$ in $`\ell^2(\mathbb Z_{\ge0})`$, and set $`W_{\rho,k}=Q_kW_\rho Q_k`$. Both positive operators have rank at most $`d`$ and norm strictly less than one. Let $`N_W(t)`$ count eigenvalues strictly larger than $`t`$, with multiplicity. Then
+```math
+ I_{\rho,k}:=\int_0^1\frac{N_{W_\rho}(t)-N_{W_{\rho,k}}(t)}{1-t}\,dt
+ =\ln\frac{\det(I-W_{\rho,k})}{\det(I-W_\rho)}
+ =\ln D_k\left(\prod_i(T-\rho b_i)\right).                          \tag{11}
+```
+The operator determinants are finite products over nonzero eigenvalues. The last equality is the classical Borodin–Okounkov–Geronimo–Case identity for the positive symbol $`|f_\rho|^2`$, whose geometric mean is one. Its Hankel factors are adjoints, and the section of size zero supplies the denominator. [Basor and Widom, identity (1) and its second proof](https://arxiv.org/pdf/math/9909010).
+
+Rationality gives a recurrence of order at most $`d`$ for the positive Fourier coefficients of $`s_\rho`$, proving the rank bound. The Toeplitz identity gives $`I-W_\rho=T(s_\rho)T(s_\rho)^*`$. Moreover $`T(s_\rho)=T(\overline{f_\rho})T(1/f_\rho)`$ is invertible because $`f_\rho`$ has no zeros in the closed disk. This proves strict contraction. Compression interlacing gives $`0\le N_{W_\rho}(t)-N_{W_{\rho,k}}(t)\le k`$. Integrating $`-\ln(1-u)=\int_0^u(1-t)^{-1}\,dt`$ proves the first equality in (11).
+
+Continuity of the finite Gram determinant and the earlier Schur and pointwise factor comparisons give
+```math
+ \ln D_k(P)-2kH=\lim_{\rho\uparrow1}I_{\rho,k},\qquad
+ 0\le\ln D_k(P)-2kH-I_{\rho,k}\le-kd\ln\rho .                     \tag{12}
+```
+Indeed the nonnegative Schur sum increases under radial dilation, and $`|1-\overline b z|\le\rho^{-1/2}|1-\rho\overline b z|`$ bounds the reverse comparison. No interchange with a singular integral is needed. Taking $`\rho=e^{-1/d}`$ and $`k=d`$ consequently gives
+```math
+ H+\frac{I_{e^{-1/d},d}}{2d}-2\ln2
+ \le\frac1d\ln\frac{K_{2d}}{|S_{2d}|}
+ \le H+\frac{I_{e^{-1/d},d}}{2d}+\frac12 .                          \tag{13}
+```
+On a bounded measure interval, a uniform bound on actual occupancy loss is therefore equivalent, up to absolute additive constants, to a bound of $`O(d)`$ for this weighted spectral shift. The trace energy in (8) equals $`-\ln\det(I-W_\rho)`$; dropping $`\ln\det(I-W_{\rho,k})`$ loses the cancellation.
+
+For the single folded root $`b_1=1`$, the only nonzero eigenvalues are $`\rho^2`$ and $`\rho^{2k+2}`$. Their separate logarithmic determinants diverge, whereas
+```math
+ I_{\rho,k}=\ln\frac{1-\rho^{2k+2}}{1-\rho^2}\longrightarrow\ln(k+1).
+```
+The required uniform bound for power-stable units remains unproved.
+
+## A joint trace estimate through the square root of the degree
+
+With the folded power sums of (8), put $`S_J=\sum_{j=1}^J|p_j|^2/j`$, $`T_J=\sum_{j=1}^J|p_j|`$ and $`B=\ln D_k(P)-2kH+k\ln3`$. For all integers $`k,J\ge1`$,
+```math
+ S_J\le\max\{B,16J^2B^2/k^2\}.                                       \tag{14}
+```
+In particular $`\ln D_d(P)\le Ld`$ implies $`S_{\lfloor\sqrt d\rfloor}\le16(L+\ln3)^2d`$. This bound uses the finite determinant of the original polynomial, including roots on the unit circle.
+
+All circle integrals below use $`dt/(2\pi)`$. The joint law $`\mu_k`$ of the $`k`$ labelled eigenangles of a Haar unitary matrix has density $`\prod_{a<b}|e^{it_a}-e^{it_b}|^2/k!`$. Expanding the two Vandermonde determinants and integrating gives $`D_k(P)=\mathbb E_{\mu_k}\prod_a|P(e^{it_a})|^2`$. The one-point intensity is $`k`$ and the ordered two-point intensity is $`k^2-|V_k(t-s)|^2`$, where $`V_k(t)=\sum_{j=0}^{k-1}e^{ijt}`$. Indeed the joint density is $`\det(V_k(t_a-t_b))/k!`$, and integrating out all but two variables gives the two by two minor since the kernel is an orthogonal projection of rank $`k`$. Also $`\int|V_k|^2=k`$.
+
+Take $`0\le\varepsilon\le1`$ with $`4\varepsilon T_J\le k`$. The circle density
+```math
+ g(t)=1-\frac{\varepsilon}{k}
+ \sum_{j=1}^J(p_j e^{-ijt}+\overline p_j e^{ijt})
+```
+has integral one and lies in $`[1/2,3/2]`$. The increasing circle map $`\phi`$ taking uniform measure to $`g`$ is the inverse of its integrated density, with $`2/3\le\phi'\le2`$. The ratio $`R(t,s)=|e^{i\phi(t)}-e^{i\phi(s)}|/|e^{it}-e^{is}|`$ lies in $`[1/2,2]`$. Indeed the map and its inverse have arclength Lipschitz constant at most two. The chord estimate follows from concavity of sine on $`[0,\pi/2]`$ applied to the shorter arclength and its image distance.
+
+Let $`\nu`$ be the image of $`\mu_k`$ by $`\phi`$ in each coordinate. The density ratio and the two intensities give the relative entropy
+```math
+ \mathop{\mathrm{KL}}(\nu\Vert\mu_k)
+ =-k\int\ln\phi'-k^2\iint\ln R(t,s)
+ +\iint |V_k(t-s)|^2\ln R(t,s).
+```
+The first and third terms together are at most $`k\ln3`$. In the middle term change variables to density $`g`$. The kernel $`\ln|e^{it}-1|`$ has mean zero and Fourier coefficients $`-1/(2|j|)`$ for $`j\ne0`$. Thus $`-\iint\ln R=\sum_{j\ge1}|\widehat g(j)|^2/j=(\varepsilon/k)^2S_J`$. The kernels are integrable and only the finitely many Fourier coefficients present in $`g`$ are needed.
+
+Likewise $`\ln|P(e^{it})|^2-2H`$ has the Fourier coefficients of $`-\sum_{j\ge1}(p_j e^{-ijt}+\overline p_j e^{ijt})/j`$. Hence $`\mathbb E_\nu\sum_a\ln|P(e^{it_a})|^2=2kH+2\varepsilon S_J`$. Jensen's inequality after changing measure gives
+```math
+ \ln D_k(P)\ge 2kH+(2\varepsilon-\varepsilon^2)S_J-k\ln3 .
+```
+Choose $`\varepsilon=\min(1,k/(4T_J))`$, using one for $`T_J=0`$. This gives $`\varepsilon S_J\le B`$. The Cauchy–Schwarz bound $`T_J\le\sqrt{J(J+1)S_J/2}\le J\sqrt{S_J}`$ now gives (14).
