@@ -33,8 +33,7 @@ Indeed the expectation is at least $`m`$ times the weight below $`t`$ plus $`t`$
 
 For $`0\lt s\le L/2`$ take $`W_s=V_s+V_{L-s}/2`$. Write $`d(x)=m-C(x)`$. The following bound holds at every contact.
 ```math
-L_{W_s}(k)\ \le\
--2\big(d(k-s)+d(k+s)\big)+s\big(1+\mathbf 1_{\{\lvert k\rvert\lt s\}}\big).
+L_{W_s}(k)\le -2\big(d(k-s)+d(k+s)\big)+s\big(1+\mathbf 1_{\{\lvert k\rvert\lt s\}}\big).
 ```
 
 To prove it, apply the exchange to both colors and sum the two contributions to the overlap derivative. On the entire line the second difference $`\Delta_s^2 u(x)=u(x-s)+u(x+s)-2u(x)`$ applied to each zero-extended color would give $`2\Delta_s^2 C(k)`$. To obtain the actual exchange, pair each $`x\in[0,s)`$ with $`y=x+L-s`$. On the board, $`V_s`$ for color $`u`$ restores the missing value $`u(x)`$ at $`x`$ and $`u(y)`$ at $`y`$ to its full-line second difference. The half exchange between $`x`$ and $`y`$ changes each restoration to $`(u(x)+u(y))/2`$. Off the board the correction subtracts $`u(x)`$ at $`x-s`$ and $`u(y)`$ at $`y+s`$. These subtractions contribute nonpositively to the derivative against either nonnegative color.
