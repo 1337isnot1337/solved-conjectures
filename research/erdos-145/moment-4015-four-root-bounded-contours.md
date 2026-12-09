@@ -20,7 +20,7 @@ are then projected separately. On a circle with $`M|W|/|U|^2=O(1)`$, each is $`O
 
 Set $`T=2z-p_*-.0001`$, with $`p_*=403h/300+10^{-6}`$. If the nearest clipped root exponent satisfies $`s\le T`$, take a sufficiently small constant multiple of the radius $`X^{-T}`$; there are no poles inside, and $`|U|\asymp M X^{-E}`$. Here $`E\le4T`$ automatically, with no assumption on outer separation and no seventh-jet lower bound. The [exact scalar check](check_4015_four_root_bounded_zero_free.js) shows at the four base vertices
 ```math
- z-T>7\mu,\qquad v-4T-7(z-T+\mu)>0,\qquad 4T<v.
+ z-T>7\mu,\qquad v-4T-7(z-T+\mu)>0,\qquad 4T\lt v.
 ```
 The data margin is at least .0065642. Therefore $`|W|/M\ll X^{-8T}\ll X^{-2E}`$ on the contour. The determinant has only analytic columns, with leading saving $`2z-p_*-T=.0001`$. Its bounded-order coefficient estimates use the preceding finite-expansion argument, including when $`E=4T`$ where the genuine smallness test may fail.
 

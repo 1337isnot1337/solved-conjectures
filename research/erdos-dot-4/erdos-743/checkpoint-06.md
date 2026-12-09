@@ -9,7 +9,7 @@ Try to add the top tree rooted at the new x, with depth-two pivots
 A,B, branch counts s,t at those pivots, and all other leaves adjacent
 to x. Under the whole-donor-star model using only pivots A and B, the
 criterion is precisely that there is S⊂U, |S|=s, with
-|U\(S∪π(S))| ≥ t. In fact S is the set of leaves moved to A; leaves
+|U ∖ (S∪π(S))| ≥ t. In fact S is the set of leaves moved to A; leaves
 T moved to B must not lie in S (spent spokes are unique), nor lie in
 π(S) (a donor used at A may not also be used at B). Each donor star
 here has just one edge at either endpoint, so these are all constraints.
