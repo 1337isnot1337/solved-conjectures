@@ -1,4 +1,7 @@
 import Conjectures.BressoudGoulden.Counterexample
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.Zify
 
 /-!
 # The family `a = (1,1,1,1,m)` (Proposition 4 of the note)

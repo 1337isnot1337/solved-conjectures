@@ -1,7 +1,7 @@
 {
   "schema": "target-complete-closure-verification-v1",
-  "started_at": "2026-12-03T21:58:20.521021+00:00",
-  "finished_at": "2026-12-03T22:00:52.151943+00:00",
+  "started_at": "2026-12-09T09:28:16.278120+00:00",
+  "finished_at": "2026-12-09T09:30:19.913376+00:00",
   "root": "Conjectures.BressoudGoulden",
   "project_modules": [
     "Conjectures.BressoudGoulden",
@@ -19,17 +19,17 @@
   ],
   "source_sha256": {
     "lean/Conjectures/BressoudGoulden.lean": "0218318e3beb5ce03fa35b7f3d3e7bdfa4f079e16bd03d07b2daae96b9917774",
-    "lean/Conjectures/BressoudGoulden/Counterexample.lean": "e393a7f052e45e3b7fdfd8900c765cf9731b86fd9b164cdcdd6027b99f22d460",
-    "lean/Conjectures/BressoudGoulden/Family.lean": "43f31ae57cbb6999a7dc57df89b23f17293aa73baaee2912f003be6f616ca4db",
-    "lean/Conjectures/BressoudGoulden/Lemmas.lean": "58c9eb979fb9dc5bed5749763a94acf2e53ea1920ebb2fab1f39657c4dbc47ee",
-    "lean/Conjectures/BressoudGoulden/Statement.lean": "4dd44822f2d654fb08caa568b32797c45f7d69e5e746420d4d2d5716b581889f"
+    "lean/Conjectures/BressoudGoulden/Counterexample.lean": "ceadc01484ceab7bedac40fbe6faafe6f25adfc8a2d9b85b7621db2bb2372435",
+    "lean/Conjectures/BressoudGoulden/Family.lean": "23b848ed1dcf73606117ea080d0bc212a9bbd28abb45a3ce2d4fe2ba8b9c26b7",
+    "lean/Conjectures/BressoudGoulden/Lemmas.lean": "c959e76c92ac341a0a82ac5490af3877f1aecd17d71347cd9c2909f9c3b5cb69",
+    "lean/Conjectures/BressoudGoulden/Statement.lean": "181166edfcb9e29757d75ff6408930881c6c2749d242b69f434aec08559cc6b7"
   },
   "input_sha256": {
     "lean/Conjectures/BressoudGoulden.lean": "0218318e3beb5ce03fa35b7f3d3e7bdfa4f079e16bd03d07b2daae96b9917774",
-    "lean/Conjectures/BressoudGoulden/Counterexample.lean": "e393a7f052e45e3b7fdfd8900c765cf9731b86fd9b164cdcdd6027b99f22d460",
-    "lean/Conjectures/BressoudGoulden/Family.lean": "43f31ae57cbb6999a7dc57df89b23f17293aa73baaee2912f003be6f616ca4db",
-    "lean/Conjectures/BressoudGoulden/Lemmas.lean": "58c9eb979fb9dc5bed5749763a94acf2e53ea1920ebb2fab1f39657c4dbc47ee",
-    "lean/Conjectures/BressoudGoulden/Statement.lean": "4dd44822f2d654fb08caa568b32797c45f7d69e5e746420d4d2d5716b581889f",
+    "lean/Conjectures/BressoudGoulden/Counterexample.lean": "ceadc01484ceab7bedac40fbe6faafe6f25adfc8a2d9b85b7621db2bb2372435",
+    "lean/Conjectures/BressoudGoulden/Family.lean": "23b848ed1dcf73606117ea080d0bc212a9bbd28abb45a3ce2d4fe2ba8b9c26b7",
+    "lean/Conjectures/BressoudGoulden/Lemmas.lean": "c959e76c92ac341a0a82ac5490af3877f1aecd17d71347cd9c2909f9c3b5cb69",
+    "lean/Conjectures/BressoudGoulden/Statement.lean": "181166edfcb9e29757d75ff6408930881c6c2749d242b69f434aec08559cc6b7",
     "lean/lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
     "lean/lake-manifest.json": "02e7d705d4ea86c9cfdc22f5eceb2b5bbe5a2c14806c1f3b0f6f1c251c6f2953",
     "lean/lakefile.toml": "609df590851cb55d2d2c52fd2037e463273a1a69d3c766a00d486cf81163a089",
@@ -48,7 +48,7 @@
         "-j1",
         "-DwarningAsError=true",
         "-o",
-        "<repo>/lean/.lake/build/lib/lean/Conjectures/BressoudGoulden/Statement.olean",
+        "/private/tmp/claude-501/s/504675660062/scratchpad/sc/lean/.lake/build/lib/lean/Conjectures/BressoudGoulden/Statement.olean",
         "Conjectures/BressoudGoulden/Statement.lean"
       ],
       "exit_code": 0,
@@ -62,7 +62,7 @@
         "-j1",
         "-DwarningAsError=true",
         "-o",
-        "<repo>/lean/.lake/build/lib/lean/Conjectures/BressoudGoulden/Lemmas.olean",
+        "/private/tmp/claude-501/s/504675660062/scratchpad/sc/lean/.lake/build/lib/lean/Conjectures/BressoudGoulden/Lemmas.olean",
         "Conjectures/BressoudGoulden/Lemmas.lean"
       ],
       "exit_code": 0,
@@ -76,7 +76,7 @@
         "-j1",
         "-DwarningAsError=true",
         "-o",
-        "<repo>/lean/.lake/build/lib/lean/Conjectures/BressoudGoulden/Counterexample.olean",
+        "/private/tmp/claude-501/s/504675660062/scratchpad/sc/lean/.lake/build/lib/lean/Conjectures/BressoudGoulden/Counterexample.olean",
         "Conjectures/BressoudGoulden/Counterexample.lean"
       ],
       "exit_code": 0,
@@ -90,7 +90,7 @@
         "-j1",
         "-DwarningAsError=true",
         "-o",
-        "<repo>/lean/.lake/build/lib/lean/Conjectures/BressoudGoulden/Family.olean",
+        "/private/tmp/claude-501/s/504675660062/scratchpad/sc/lean/.lake/build/lib/lean/Conjectures/BressoudGoulden/Family.olean",
         "Conjectures/BressoudGoulden/Family.lean"
       ],
       "exit_code": 0,
@@ -104,7 +104,7 @@
         "-j1",
         "-DwarningAsError=true",
         "-o",
-        "<repo>/lean/.lake/build/lib/lean/Conjectures/BressoudGoulden.olean",
+        "/private/tmp/claude-501/s/504675660062/scratchpad/sc/lean/.lake/build/lib/lean/Conjectures/BressoudGoulden.olean",
         "Conjectures/BressoudGoulden.lean"
       ],
       "exit_code": 0,
@@ -117,7 +117,7 @@
         "lean",
         "-j1",
         "-DwarningAsError=true",
-        "results/bressoud-goulden-unimodality/verification/TargetAudit.lean"
+        "/private/tmp/claude-501/s/504675660062/scratchpad/sc/results/bressoud-goulden-unimodality/verification/TargetAudit.lean"
       ],
       "exit_code": 0,
       "log": "audit.log"
@@ -127,9 +127,10 @@
         "lake",
         "env",
         "python3",
-        "<repo>/scripts/replay_lean.py",
+        "/private/tmp/claude-501/s/504675660062/scratchpad/sc/scripts/replay_lean.py",
         "--root",
-        "Conjectures.BressoudGoulden"
+        "Conjectures.BressoudGoulden",
+        "--per-module"
       ],
       "exit_code": 0,
       "log": "replay.log"
@@ -141,13 +142,13 @@
       "Classical.choice",
       "Quot.sound"
     ],
-    "declarations": 401,
+    "declarations": 408,
     "modules": 5,
     "private_declarations": 8,
-    "raw_declarations": 401,
+    "raw_declarations": 408,
     "required": 5,
     "tag": "passed",
-    "theorems": 341
+    "theorems": 348
   },
   "full_repository_gate": "not run by this target-scoped helper",
   "status": "PASS"
