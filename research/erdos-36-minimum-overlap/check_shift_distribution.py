@@ -38,10 +38,27 @@ def check_word(word):
                   and first <= n and first * (t - peak) < 2 * peak * (t - length + 3 * peak)
                   and all(abs(k) == first or z >= t for k, z in scores.items())]
 
+    def end_counts(j, left, right):
+        forward = pairs(red & left, blue, j) + pairs(red, blue & right, j)
+        backward = pairs(red & right, blue, j) + pairs(red, blue & left, j)
+        return forward, backward
+
+    nearest = {}
+    endpoint = {}
     for k in range(1 - length, length):
         observed = overlap(k)
         require(observed == pairs(red, blue, k), "signed lag convention")
         row = slopes(k)
+        if k in scores:
+            nearest[k], endpoint[k] = row[1], row[length - 1]
+        for s in range(1, length):
+            left = (1 << s) - 1
+            right = left << (length - s)
+            p, q = end_counts(k, left, right)
+            lower = end_counts(k - s, left, right)[0]
+            upper = end_counts(k + s, left, right)[1]
+            second = overlap(k - s) + overlap(k + s) - 2 * observed
+            require(row[s] == 2 * second + p + q - lower - upper, "boundary identity")
         flat = length - abs(k) - 3 * observed - overlap(-k)
         require(sum(row) == n * flat, "uniform exchange identity")
         require(abs(observed - overlap(-k)) <= abs(k), "end mass inequality")
@@ -63,6 +80,7 @@ def check_word(word):
             slope = (t - peak) * paired[first] + 4 * peak * flat
             upper = 2 * first * (t - peak) - 4 * peak * (t - length + 3 * peak)
             require(slope <= upper < 0, "explicit common descent")
+    check_plateau_means(word, peak, active, nearest, endpoint)
     return len(thresholds)
 
 
@@ -82,6 +100,53 @@ def direction(word, s):
     length = len(word)
     return [sum(word[j] - bit for j in (i - s, i + s) if 0 <= j < length)
             for i, bit in enumerate(word)]
+
+
+def check_plateau_means(word, peak, active, nearest, endpoint):
+    length = len(word)
+    denominator = 36 * length**4
+    local = direction(word, 1)
+    far = direction(word, length - 1)
+    heights = [denominator * bit + 2 * length * x + y for bit, x, y in zip(word, local, far)]
+    require(min(heights) >= 0 and max(heights) <= denominator and
+            2 * sum(heights) == length * denominator, "plateau move feasibility")
+    new = correlate_heights(heights, denominator)
+    active_set = set(active)
+    for first in active:
+        if first - 1 in active_set:
+            continue
+        last = first
+        while last + 1 in active_set:
+            last += 1
+        knots = range(first, last + 1)
+        require(sum(nearest[k] for k in knots) <= -2, "native plateau sum")
+        moved = [2 * length * nearest[k] + endpoint[k] for k in knots]
+        changes = [new[k + length - 1] - peak * denominator**2 for k in knots]
+        if first == last:
+            require(moved[0] <= -2 and changes[0] <= -denominator, "isolated contact")
+        else:
+            require(2 * sum(moved) - moved[0] - moved[-1] <= -4, "real plateau derivative")
+            require(2 * sum(changes) - changes[0] - changes[-1] <= -2 * denominator,
+                    "finite-amplitude decrease of the real mean")
+
+
+def check_sharp_mean():
+    base = list(map(int, "10000011100111111110100000"))
+    for scale in (1, 2, 7):
+        word = [bit for bit in base for _ in range(scale)]
+        length = len(word)
+        _, _, peak, active, overlap, slopes = word_data(word)
+        require(peak == 6 * scale and all(k in active for k in range(7 * scale, 10 * scale + 1))
+                and overlap(7 * scale - 1) == peak - 1 and overlap(10 * scale + 1) == peak - 1,
+                "sharp plateau and adjacent deficits")
+        nearest = {k: slopes(k)[1] for k in active}
+        endpoint = {k: slopes(k)[length - 1] for k in active}
+        require(sum(nearest[k] for k in range(7 * scale, 10 * scale + 1)) == -2,
+                "sharp native sum after dilation")
+        if scale == 1:
+            require([nearest[k] for k in range(7, 11)] == [-1, 0, 1, -2] and
+                    2 * length * nearest[9] + endpoint[9] > 0, "full peak increases to first order")
+        check_plateau_means(word, peak, active, nearest, endpoint)
 
 
 def check_descent():
@@ -137,6 +202,12 @@ def check_limit():
                 paired[s] += mass * (2 * second + s * (1 + (abs(k) < s)))
     require((flat, min(missing[1:]), min(paired[1:])) == (8, 0, 6), "relaxed tests")
     require(exact[5] == min(exact[1:]) == -12, "actual weighted slope")
+    slacks = []
+    for s in range(1, length):
+        variation = sum(max(0, x - weights.get(k + s, 0)) for k, x in weights.items())
+        deficit = sum(x * (2 * peak - overlap(k - s) - overlap(k + s)) for k, x in weights.items())
+        slacks.append(s * variation - deficit)
+    require(min(slacks) == slacks[0] == 4, "total-variation bounds")
     pair_sum = sum(x * y * overlap(k + j) for k, x in weights.items() for j, y in weights.items())
     require(pair_sum == 638 and Fraction(pair_sum, 81) >= Fraction(2 * peak**2, n),
             "earlier pair-sum test")
@@ -156,10 +227,12 @@ def main():
                 word[i] = 1
             cases += check_word(word)
             words += 1
+    check_sharp_mean()
     check_descent()
     check_limit()
     print(f"{words} balanced words through twelve cells, {cases} constructive thresholds")
     print("32-cell peak 43/100 at -6, with dilations checked at factors 2 and 5")
+    print("all original plateau means decreased, sharp native sum -2 at scales 1, 2 and 7")
     print("40-cell upper bounds allow the weights, actual slope -12/9 at distance 5")
 
 
