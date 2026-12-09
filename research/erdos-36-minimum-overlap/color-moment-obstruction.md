@@ -14,9 +14,9 @@ Use the red moments
 Reflect the board if necessary to make $`b\ge0`$. Since the two densities sum to one, the odd moments of $`-B`$ agree with those of $`X`$ and its second and fourth moments are $`1/3-t`$ and $`1/5-v`$. Integration over the positive half gives $`b\le1/4`$, $`\lvert c\rvert\le1/6`$, and the box gives $`\lvert v\rvert\le1/5`$. Independence and the binomial formula yield
 ```math
 \begin{aligned}
-\mathbb E Y&=2a,&\quad \mathbb E Y^2&=2/3+2a^2,\\
-\mathbb E Y^3&=2b+2a,& \mathbb E Y^4&=16/15+8ab-6t^2,\\
-&&\mathbb E Y^6&=16/7+12ac-30tv+20b^2 .
+\mathbb E Y&=2a,&\quad \mathbb E Y^2&=2/3+2a^2,
+\\ \mathbb E Y^3&=2b+2a,& \mathbb E Y^4&=16/15+8ab-6t^2,
+\\ &&\mathbb E Y^6&=16/7+12ac-30tv+20b^2 .
 \end{aligned}
 ```
 In particular the sixth red and blue moments enter only through their known sum $`2/7`$.
@@ -24,8 +24,8 @@ In particular the sixth red and blue moments enter only through their known sum 
 For any real polynomial $`T`$ one has $`\mathbb E T(Y)\le D\int_{-2}^2 \max(T(x),0)\,dx`$. Use
 ```math
 \begin{aligned}
-P(x)&=(25/16-x^2)(25/9-x^2)^2,\\
-Q(x)&=-(x+4/3)(x-1)(x-5/3)(x-7/4).
+P(x)&=(25/16-x^2)(25/9-x^2)^2,
+\\ Q(x)&=-(x+4/3)(x-1)(x-5/3)(x-7/4).
 \end{aligned}
 ```
 The positive integrals $`I_P,I_Q`$ are $`112296875/6967296`$ and $`119685407/14929920`$. Integrate $`P`$ on $`[-5/4,5/4]`$ and $`Q`$ on $`[-4/3,1]`$ and $`[5/3,7/4]`$. Put $`b_0=3/32`$. Substitution of $`a=t=0,b=b_0`$ in the two moment functionals gives the reference ratios
