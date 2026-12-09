@@ -23,8 +23,8 @@ For a positive integer $`s`$ let $`V_s(i)=\sum_{j=i\pm s,\,0\le j\lt L}(a_j-a_i)
 For $`1\le k\le L-2`$, direct expansion gives
 ```math
 \begin{aligned}
-9 C_g(k)={}&c_{k-2}+2c_{k-1}+3c_k+2c_{k+1}+c_{k+2}\\
-&+a_0(b_{k+1}-b_{k-2})
+9 C_g(k)={}&c_{k-2}+2c_{k-1}+3c_k+2c_{k+1}+c_{k+2}
+\\ &+a_0(b_{k+1}-b_{k-2})
 +b_{L-1}(a_{L-2-k}-a_{L+1-k}).
 \end{aligned}
 ```
@@ -66,8 +66,8 @@ Use fine-cell indices. Let $`s_j`$ be the short coefficient for distance $`j/d`$
 
 At lag $`k+\phi/d`$, with $`0\le\phi\lt d`$, convert $`W`$ to integer weights on the native counts $`c_{k-4},\ldots,c_{k+5}`$ by linear interpolation. Explicitly, for each index $`j`$ of $`W`$ write $`j+\phi=dq+r`$ with $`0\le r\lt d`$. Add $`(d-r)W_j`$ at offset $`q`$ and $`rW_j`$ at offset $`q+1`$. Write $`w_i^\phi`$ for these native weights. When no five consecutive counts equal $`m`$, each five-place block has an integer deficit at least one. The minimum contribution to the weighted deficit is bounded below by
 ```math
-A_\phi=\min_{\substack{x\in\{0,1\}^{10}\\
-\sum_{i=j}^{j+4}x_i\ge1\ (0\le j\le5)}}
+A_\phi=\min_{\substack{x\in\{0,1\}^{10}
+\\ \sum_{i=j}^{j+4}x_i\ge1\ (0\le j\le5)}}
 \ \sum_{i=0}^9 w_{i-4}^\phi x_i .
 ```
 
@@ -78,8 +78,8 @@ On a sign with run limit three, impose the corresponding four-place constraints 
 Write $`A,B`$ for the original fine-grid red and blue vectors, and $`g`$ for the new red profile. The two boundary corrections are $`P=Dg-H*A`$ and $`Q=D(\mathbf1_I-g)-H*B`$ on the full zero-extended line. Each is supported on the fine indices $`[-2d,2d-1]`$ and their reflection at the right edge. Let $`x,y`$ be the left and right end strings with each bit repeated $`d`$ times. For the listed long distances write $`t_j`$ for the coefficient at $`L-j/d`$, taking zero whenever that distance is absent. At the left edge the red correction is
 ```math
 P_i=\begin{cases}
--\sum_{j=-i}^{2d}s_j x_{i+j}, & -2d\le i\lt0,\\
-x_i\sum_{j=i+1}^{2d}s_j+\sum_{j=i+1}^{2d}t_j(y_{j-1-i}-x_i), & 0\le i\lt2d .
+-\sum_{j=-i}^{2d}s_j x_{i+j}, & -2d\le i\lt0,
+\\ x_i\sum_{j=i+1}^{2d}s_j+\sum_{j=i+1}^{2d}t_j(y_{j-1-i}-x_i), & 0\le i\lt2d .
 \end{cases}
 ```
 The first line removes convolution mass outside the board. The second line keeps the original color at a missing neighbor and adds the long-distance transfers. For the left blue correction complement both strings. At the right edge interchange the strings and read inward.
