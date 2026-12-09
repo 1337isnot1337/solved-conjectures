@@ -87,3 +87,32 @@ For the double-width native polynomial chosen by the [free-dilation estimate (8)
  1-q_d-6(E+cd/2)(2B+1)^d e^{-E-cd/2}.                         \tag{8}
 ```
 In particular suppose $`d\to\infty`$ and $`E/d\to\infty`$. The latter follows in the slow regime from $`d\ll E/\ln(2+m/E)`$ in the cited estimate. Set $`T=\exp[(E-2\ln(1+E+d))/d]`$, $`B=\lfloor(T-1)/2\rfloor`$. Eventually $`T\to\infty`$, $`1\le B<p`$ by $`E\le\ln p`$, and (8) tends to one. At each passing basis the $`(B+1)^d`$ modular sums of its labels with digits $`0,\ldots,B`$ are distinct. Their logarithmic number is at least $`E-2\ln(1+E+d)-d\ln4=(1-o(1))E`$ since $`B+1\ge T/4`$ for $`T\ge2`$. Each label is an actual difference of original words. The box uses repeated copies of those differences; realizing it by a single original binary word would require further information.
+
+## Higher stack returns and the side length of a determinant basis
+
+Let $`x\in\mathbb{F}_p^\times`$. At width $`m`$ let $`X`$ be the difference of two independent fair binary words and $`Z=\sum_{j<m} X_jx^j`$. Write $`W_s`$ for the probability that $`s`$ independent copies of $`Z`$ sum to zero, and $`u=W_1=e^{-E}`$. For any real $`d`$-by-$`m`$ rank-$`d`$ matrix $`A`$, put $`G=AA^\top`$, $`y=G^{-1/2}AX`$. An ordered basis is sampled from $`d`$ original pairs with density $`(2^d/d!)\det[y_1,\ldots,y_d]^2`$ relative to their independent fair law. An order-independent event has this probability as its fraction of the Cauchy–Binet sum for $`\det G`$. Its residues $`Z_i`$ are actual word differences even if several native labels share a residue. [The determinant law, (5)](#independent-modular-labels-on-fair-determinant-bases)
+
+Suppose $`2\le L\le d`$, $`E/d\ge12`$, and $`W_r/u\le(3/\sqrt r)^d`$ for $`1\le r\le L`$. Set
+```math
+ B=\left\lfloor e^{E/d-12}\sqrt L\right\rfloor .
+```
+Then $`1\le B<p`$. With determinant probability at least
+```math
+ 1-2(8d+2)e^{-(4-(\ln2)/2)d}
+       -d\sqrt L\,(192e)^d e^{-12d},                              \tag{9}
+```
+the modular labels obey no nonzero integer relation with coefficients bounded by $`B`$ in absolute value. At each such basis the modular box $`\{\sum_i b_iZ_i:0\le b_i\le B\}`$ has logarithmic cardinality at least $`E+(d/2)\ln L-12d`$.
+
+**Density relative to independent word pairs.** The basis law is exchangeable, and its first word pair is sampled with density $`2\|y\|^2/d`$ by isotropy. The squared norm $`T=\|y\|^2`$ of an independent pair satisfies $`\mathbb{E} e^{T/2}\le2^{d/2}`$: write the exponential as the Gaussian average of $`\exp\langle g,y\rangle`$ on the whitened row space and apply $`\cosh^2(t/2)\le e^{t^2/4}`$ independently at each site. Thus $`\Pr(T>t)\le2^{d/2}e^{-t/2}`$. By exchangeability the determinant probability of drawing any pair with $`T>8d`$ is at most $`2\mathbb{E}[T\mathbf1_{\{T>8d\}}]\le 2(8d+2)2^{d/2}e^{-4d}`$. On the other outcomes Hadamard gives the pointwise joint density bound $`(16d)^d/d!\le(16e)^d`$.
+
+**Relations on independent pairs.** On the additive dual let $`F(t)=\mathbb{E} e^{2\pi i tZ/p}=\prod_{j<m}\cos^2(\pi t x^j/p)`$. Thus $`0\le F\le1`$ and $`W_r=p^{-1}\sum_t F(t)^r`$ is decreasing in $`r`$, with $`W_r\ge1/p`$. In particular $`W_L\ge1/p`$ and the hypothesis imply $`e^{E/d}\sqrt L\le3p^{1/d}`$, giving $`B<p`$. Fix a vector of coefficients in $`[-B,B]^d`$ with $`s`$ nonzero coordinates. On independent word pairs the zero-relation probability equals $`p^{-1}\sum_t\prod_{b_i\ne0}F(b_it)`$. Each nonzero $`b_i`$ permutes the dual, so Hölder with $`s`$ equal exponents bounds the probability by $`W_s`$ for arbitrary coefficients and signs. In particular it is at most $`u(3/\sqrt{\min(s,L)})^d`$, including when $`s>L`$.
+
+For $`1\le s\le d`$, concavity of $`s\mapsto\ln\min(s,L)`$ and its endpoint values give
+```math
+  (s/d)\ln L-\ln\min(s,L)\le (\ln L)/d.
+```
+Hence $`B^s e^{-E}\min(s,L)^{-d/2}\le\sqrt L\exp[-(1-s/d)E-12s]\le\sqrt L\,e^{-12d}`$. Sum over at most $`\binom ds(2B)^s`$ coefficient vectors for each $`s`$. Paying the joint density $`(16e)^d`$ only on the bounded-norm event, and using $`\binom ds 2^s\le4^d`$, bounds its bad probability by the last term of (9). A collision between two points of the box would give one of these relations. Finally $`B+1\ge e^{E/d-12}\sqrt L`$ gives the cardinality bound including the rounding.
+
+**Application to the original prime-field walk.** Take $`m=\lceil\log_2p\rceil`$, $`h=E/m`$, and $`D`$ the full double-width plateau polynomial in the [free-dilation estimate, (8)–(9)](scattering-through-a-free-dilation-between-two-binary-words.md#an-upper-bound-from-the-original-word). Use its original-width remainder map for $`A`$, and $`d=\deg D`$. There is an absolute $`c_0>0`$ from that estimate such that at sufficiently small $`h`$ the hypotheses on $`W_r`$ hold throughout $`1\le r\le L=\min(d,\lfloor e^{c_0/h}\rfloor)`$. Indeed for $`r\ge2`$ the native bound there is $`(1.003\sqrt{2/(r+1)})^d`$ relative to $`u`$, after multiplying by the displayed transfer factor. The logarithm of the transfer factor is $`o(d)`$ uniformly for $`r-1\le e^{c_0/h}`$ as $`h\to0`$. The constant 3 therefore suffices. For $`r=1`$ the claim follows from $`W_1=u`$.
+
+Along any such sequence with $`h\to0`$ and $`d\to\infty`$, the plateau degree estimate $`d\ll E/\ln(2+1/h)`$ supplies $`E/d\ge12`$ eventually. Then $`L\to\infty`$, and the positive additive term $`(d/2)\ln L-O(d)`$ in the logarithm of the modular box is larger than a constant times $`d`$. One may simultaneously restrict to labels of small fair relative overlap: deleting the additional $`q_d=O(d e^{-c d/4})`$ of determinant probability in [the relative trace bound (4)](#fair-modular-overlaps-with-native-pair-labels) enforces $`\nu(Z_i)/u<e^{-cd/2}`$ at every site, where $`\nu`$ is the law of $`Z`$ and $`c=\ln(\sqrt{3/2}/1.003)`$. Realizing the same coefficient box inside one binary window would require control of shared input positions and repeated labels.
