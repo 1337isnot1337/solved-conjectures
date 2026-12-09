@@ -85,7 +85,7 @@ There is a limitation on a whole interval of zero slopes. If a profile $`f`$ is 
 ```math
 \int_k^{k+1}C_f(t)\,dt=\frac{C_{\bar f}(k)+C_{\bar f}(k+1)}2 .
 ```
-The two subcell coordinates range over one triangle for cell pairs at separation $`k`$ and the other triangle at separation $`k+1`$. Simultaneous reflection interchanges the triangles, so each contributes half the product of the cell means. If $`k,k+1\in Z`$ and $`A_v(k)+A_v(k+1)\le0`$, this integral is at least $`m`$ for every symmetric profile with means $`a+\epsilon v`$. Such profiles cannot lower the full peak. This identifies a remaining difficulty when consecutive zero-slope knots persist. [Earlier triangle identity for fixed-mean refinements](README.md#necessity)
+The two subcell coordinates range over one triangle for cell pairs at separation $`k`$ and the other triangle at separation $`k+1`$. Simultaneous reflection interchanges the triangles, so each contributes half the product of the cell means. If $`k,k+1\in Z`$ and $`A_v(k)+A_v(k+1)\le0`$, this integral is at least $`m`$ for every symmetric profile with means $`a+\epsilon v`$. Such profiles cannot lower the full peak. This identifies a remaining difficulty when consecutive zero-slope knots persist. [Earlier triangle identity for fixed-mean refinements](README.md#necessity) · [Asymmetric exchanges at consecutive zero-slope knots](adjacent-contacts.md)
 
 ## Exact examples with four consecutive maximizing shifts on each sign
 
