@@ -84,6 +84,8 @@ Balog–Szemerédi–Gowers gives a subset $`A'\subseteq A`$ of size at least $`
 
 For $`V\le C'p^\eta`$ and $`n\ge c_0\log p`$ the bound $`u`$ in (7) is at most $`O_r((\eta/c_0+o(1))^{1/4}+(\eta+o(1))^{1/2})`$. Choose $`\eta=\eta(c_0,D_0)>0`$ so small that this is less than $`\rho/2`$ at all sufficiently large primes. Since $`A\cap P`$ contains $`A'`$, (7) proves (6) with $`\delta=\rho/2`$. In particular, along any such sequence with $`|A|=p^{o(1)}`$ and $`\Phi(A)\to0`$, the normalized additive energy $`E(A)/|A|^3`$ tends to zero. [A stronger bound on progression intersections outside a small set of primes](how-much-of-a-small-cut-can-lie-in-arithmetic-progressions.md)
 
+For the binary support itself, (1) also controls how many shifts preserve a given fraction of the support. At logarithmic width, tracking the progression rank gives a bound on all higher overlap moments with the zero shift removed. [Overlap estimates and their dependence on rank](tensor-overlap-moments-for-the-original-binary-support.md#a-scale-dependent-expansion-factor).
+
 ## Testing cuts of prescribed size and small energy
 
 Let $`A`$ have $`k`$ points in any labeled additive Cayley graph on $`\mathbb F_p`$ with $`p`$ odd. Given integers $`k=o(M)`$ and $`M=o(p)`$, on the same graph there is a set $`B`$ of **exactly** $`M`$ points with
