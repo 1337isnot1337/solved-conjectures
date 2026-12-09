@@ -16,6 +16,8 @@ Any profile whose peak is at most $`191/500=0.382`$ puts **more than nine sixtee
 
 A necessary fourth-moment inequality excludes all reweightings of the 262 profiles in three published examples that limit linear lower bounds. One rational weighted polynomial separates their union. Higher moments of the same lag sums give a convergent family of lower bounds. [Mixtures, certificate and scope](mixed-lag-moments.md)
 
+A December 9 argument gives necessary conditions on an exact extremizer. Every analytic profile on a neighborhood of the board admits a strict improvement. A finite binary partition attaining the limiting ratio would need two consecutive maximizing signed differences. The proofs and exact examples await independent mathematical review. [Extremizer conditions and quantitative gap](extremal-profiles.md) · [Checker](check_extremal_profiles.py)
+
 ## The target and the choice of approach
 
 Partition the first $`2n`$ integers equally into $`A,B`$. Minimize over partitions the largest multiplicity of a signed difference $`a-b`$ with $`a\in A,b\in B`$. The limit of this minimum divided by $`n`$ is the sharp asymptotic guarantee. Erdős posed the problem in 1955 and restated it in §18 on printed p. 231 of his 1961 paper. The limit exists. It equals the infimum of the peak cross-correlation of measurable complementary densities on a length-two interval, each of mass one, extended by zero outside it. White credits Moser and Murdeshwar with the function problem, and Swinnerton-Dyer with the equivalence proved in Haugland's work. White states the formulation in equations (1.1) and (2.1). [Erdős](https://www.renyi.hu/~p_erdos/1961-22.pdf#page=11) · [Haugland](https://doi.org/10.1006/jnth.1996.0064) · [White](https://arxiv.org/pdf/2201.05704)
