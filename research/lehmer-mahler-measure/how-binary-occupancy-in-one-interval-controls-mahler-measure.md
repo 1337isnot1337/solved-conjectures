@@ -70,7 +70,7 @@ For monic $`P`$ with $`|P(0)|=1`$, $`\lambda(P)`$ is the angular height used by 
  \qquad i=a2^{s-1}.                                                   \tag{6}
 ```
 
-If $`\lambda(P)\le B`$ throughout the prescribed interval of power-stable units, the same choice of $`i`$ as in (1) gives $`\ln M(\alpha)\ge\eta e^{-6B}`$ for every nontorsion algebraic unit. The argument restricted to Salem numbers gives the same conclusion for that class. No such uniform angular-height bound is known here. [Soundararajan, introduction and Theorem 2](https://arxiv.org/abs/1802.06506).
+If $`\lambda(P)\le B`$ throughout the prescribed interval of power-stable units, the same choice of $`i`$ as in (1) gives $`\ln M(\alpha)\ge\eta e^{-6B}`$ for every nontorsion algebraic unit. The argument restricted to Salem numbers gives the same conclusion for that class. The general interval bound remains open. [Soundararajan, introduction and Theorem 2](https://arxiv.org/abs/1802.06506). For the stated CC and monic CS interlacing families, the angular-height bound holds in every degree and gives an occupancy bound at every width. [The interlacing theorem](binary-occupancy-for-salem-numbers-from-cyclotomic-interlacing.md).
 
 One can use large presenting polynomials without paying their coefficient norm directly. For any nonzero polynomial $`G`$ let $`E(G)=\int_0^1\ln^+(|G(e^{2\pi it})|/M(G))\,dt`$. The normalized logarithm has mean zero, so its positive and negative parts have the same integral. For any factorization $`F=PR`$ this gives
 
