@@ -46,7 +46,7 @@ Fix an inward $`v\in S`$ such that $`L_v\le0`$ on $`K`$. Let $`M=\{i:v_i\ne0\}`$
 \sum_j \big(A_{s_j}(k)+A_{o_j}(k)\big)>0\qquad(k\in Z).
 ```
 
-At most $`\lvert Z\rvert`$ pairs suffice. The theorem gives a rational subdivision for the direction and strictly lowers the full peak at every sufficiently small positive amplitude. A shape whose midpoint first variation vanishes can sometimes descend there at second order. Such a move can still be possible when this test fails.
+At most $`\lvert Z\rvert`$ pairs suffice. The theorem gives a rational subdivision for the direction and strictly lowers the full peak at every sufficiently small positive amplitude. A shape whose midpoint first variation vanishes can sometimes descend there at second order. Such a move can still be possible when this test fails. The [moving-mean calculation](moving-cell-means.md) gives an exact half-cell test for second-order descent across forced-flat intervals and an example where the peak falls on two such intervals at once.
 
 For necessity, an unchanged binary cell forces the whole inward direction there to vanish. The half-cell averages give condition 1 by evaluating at the midpoints. At each native shift the two points in the autocorrelation have the same within-cell coordinate. Pairing reflected pieces with values $`s_j-o_j,s_j+o_j`$ gives condition 2 after absorbing the square roots of their total widths into the directions. A conic combination in $`\mathbb R^{\lvert Z\rvert}`$ needs at most $`\lvert Z\rvert`$ generators. To see this, take a linear dependence among more generators and subtract the largest multiple that keeps all coefficients nonnegative and removes one. Repeat until the remaining generators are independent.
 
