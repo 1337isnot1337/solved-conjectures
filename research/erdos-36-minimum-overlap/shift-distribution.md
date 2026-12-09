@@ -117,40 +117,7 @@ With equal end colors $`p_i\le1`$, the area derivative is at most minus one, and
 
 The box and balance constraints hold at the stated amplitude since $`U`$ is a positive exchange combination with supremum norm below three. The absolute quadratic error per unit squared amplitude is at most $`9L`$ at a point and $`9L^2`$ in an interval integral. The amplitude $`1/(18L^3)`$ leaves a decrease of at least $`1/(36L^4)`$ in every such point value or integral. Division by a positive plateau length gives the assertion about real means.
 
-On `10000011100111111110100000` the four contacts $`7,8,9,10`$ have nearest-neighbor slopes $`-1,0,1,-2`$. Their sum is exactly ## One move lowers the mean on every maximizing plateau
-
-Let a plateau be a maximal run $`a_0,\ldots,b_0`$ of maximizing native shifts on either sign. Use the mean of the overlap on the entire real interval $`[a_0,b_0]`$, and its point value for a singleton. The same explicit direction
-```math
-U=V_1+\frac{1}{2L}V_{L-1}
-```
-strictly lowers **all these means at once** at every board size. The amplitude $`1/(18L^3)`$ suffices. The arithmetic mean over the native knots of each plateau already has strictly negative slope along $`V_1`$ alone.
-
-Here is the boundary cancellation behind the statement. For a native distance $`s`$, split the missing-neighbor count at signed displacement $`j`$ into $`p_j(s)`$ and $`q_j(s)`$. In $`p_j(s)`$ count red-to-blue pairs of displacement $`j`$ once for a red endpoint in the first $`s`$ cells and once for a blue endpoint in the last $`s`$ cells. In $`q_j(s)`$ interchange first and last. Expanding the full-line second differences as above, the on-board corrections contribute $`p_k+q_k`$. Moving the left red correction or right blue correction one step of length $`s`$ outside sees displacement $`k-s`$. The two other exterior corrections see $`k+s`$. Consequently the following identity is exact on every signed knot.
-```math
-L_{V_s}(k)=2\Delta_s^2C(k)+p_k-p_{k-s}+q_k-q_{k+s}.
-```
-
-It also restricts how the obstruction weights vary along maximizing runs. Set $`\lambda_j=0`$ off the contacts and $`T_s=\frac12\sum_j\lvert\lambda_j-\lambda_{j+s}\rvert`$. Let $`P`$ be the number of red cells in the first $`s`$ positions plus the number of blue cells in the last $`s`$. Then $`p_j\le P`$ and $`q_j\le2s-P`$. After shifting the index, the coefficients multiplying $`p_j`$ are $`\lambda_j-\lambda_{j+s}`$, and those multiplying $`q_j`$ are $`\lambda_j-\lambda_{j-s}`$. Each list has positive part summing to $`T_s`$. An obstruction must therefore satisfy
-```math
-\mathbb E_\lambda[d(k-s)+d(k+s)]\le sT_s .
-```
-At $`s=1`$ the left side is at least the sum of the endpoint weights over all maximizing runs, counting a singleton twice. Twice $`T_1`$ is that endpoint sum plus the total variation along edges internal to the runs. Hence the internal variation is at least the endpoint sum. In particular an obstruction cannot be constant on each run.
-
-For the mean statements it suffices to work on a positive run $`[l,r]`$. Interchanging colors reflects the signed shifts and preserves both exchanges. At $`s=1`$, $`q_k=q_{k+1}=0`$ for every positive $`k`$. Put $`p_k=a(0)b(k)+b(L-1)a(L-1-k)`$ in native cell notation, also valid for $`k=0`$. Set $`D=d(l-1)+d(r+1)\ge2`$. Summing the exact identity gives
-```math
-\sum_{k=l}^r L_{V_1}(k)=-2D+p_r-p_{l-1}\le-2 .
-```
-This includes singletons. When $`r>l`$, the variation is affine between adjacent native shifts. Giving half weight to the two endpoints instead gives the exact area derivative
-```math
-\int_l^r L_{V_1}(x)\,dx
-=-D+\frac{p_{r-1}+p_r-p_{l-1}-p_l}{2}.
-```
-
-With equal end colors $`p_i\le1`$, the area derivative is at most minus one, and $`V_{L-1}=0`$. With a blue left end and red right end all $`p_i=0`$. The area derivative is at most minus two, and adding $`V_{L-1}/(2L)`$ raises it by at most $`(r-l)/L\lt1`$. With a red left end and blue right end the area derivative is at most zero and the endpoint exchange has slope $`-p_k\le0`$ at every positive knot. Strictly negative area derivatives along $`V_1`$ are at most $`-1/2`$. Equality at zero requires $`p_{r-1}=p_r=2`$. On that last unit interval the endpoint exchange has integral minus two. Thus the area derivative along $`U`$ is at most $`-1/L`$ in every case. At singletons the point slope of $`V_1`$ is at most minus two, and the endpoint term changes it by at most $`1/L`$.
-
-The box and balance constraints hold at the stated amplitude since $`U`$ is a positive exchange combination with supremum norm below three. The absolute quadratic error per unit squared amplitude is at most $`9L`$ at a point and $`9L^2`$ in an interval integral. The amplitude $`1/(18L^3)`$ leaves a decrease of at least $`1/(36L^4)`$ in every such point value or integral. Division by a positive plateau length gives the assertion about real means.
-
-On `10000011100111111110100000` the four contacts $`7,8,9,10`$ have nearest-neighbor slopes $`-1,0,1,-2`$. -2`$. On replacing every cell by $`e`$ copies, the run becomes $`[7e,10e]`$. The deficits at the adjacent native knots remain one by interpolation and $`p_{10e}=2,\ p_{7e-1}=0`$ by direct indexing of the end cells. Thus the native sum bound is sharp even for arbitrarily long plateaus. On the original word the endpoint correction in $`U`$ leaves a strictly positive slope at shift nine. The mean theorem alone leaves the full peak uncontrolled.
+On `10000011100111111110100000` the four contacts $`7,8,9,10`$ have nearest-neighbor slopes $`-1,0,1,-2`$. Their sum is exactly minus two. On replacing every cell by $`e`$ copies, the run becomes $`[7e,10e]`$. The deficits at the adjacent native knots remain one by interpolation and $`p_{10e}=2,\ p_{7e-1}=0`$ by direct indexing of the end cells. Thus the native sum bound is sharp even for arbitrarily long plateaus. On the original word the endpoint correction in $`U`$ leaves a strictly positive slope at shift nine. The mean theorem alone leaves the full peak uncontrolled.
 
 ## A limit to the deficit bounds
 
