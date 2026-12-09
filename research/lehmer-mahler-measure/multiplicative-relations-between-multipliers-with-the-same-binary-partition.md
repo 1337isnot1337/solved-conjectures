@@ -70,3 +70,17 @@ One may impose a stronger additive condition in every count above, using only th
       \max\!\left(K(p),\left\lfloor p^{(1-\gamma)/\max(1,D(\Pi))}\right\rfloor\right).    \tag{4}
 ```
 Both the equivalence and the numerical bound (2) still hold. To see this, first use the binary sieve in the proof with digit limit one. At every retained field root of the fixed source $`u`$, all binary differences belonging to $`\Pi`$ vanish at $`u`$ over the rationals. As the first $`d=\deg u`$ powers form a basis, their rational evaluation map at width $`n\ge d`$ has kernel dimension $`n-d`$. Consequently $`D(\Pi)\ge d`$. For large enough $`X`$ the digit limit in (4) is at most $`(2X)^{(1-\gamma)/d}`$ for all these field roots in the dyad. The signed count for this new limit costs at most $`X^{1-\gamma+h/\ln2+o(1)}`$ native values, where $`h=\ln M(u)<\gamma\ln2`$ is fixed before taking the prime limit. Each nonzero representative norm costs $`O_u(1)`$ dyadic primes. This is still a density-zero deletion. The upper bound under Lehmer used only the binary prefix, so applies directly to the smaller pair count. The argument works for the tuple counts as well.
+
+## What bounded observed dimension contributes to the mean
+
+Write $`D=D(\Pi)`$ as in (4) and average over all primes in $`X<p\le2X`$. Uniformly for $`0<\gamma\le B=\log_2\tau`$, the mean of $`T_\gamma(p)`$ is at most $`X^{0.00472+o(1)}`$. For each fixed integer $`D_0`$, the pairs with $`D\le D_0`$ contribute $`O_{D_0}(1)`$ to that mean. For $`D\le55`$ their contribution is $`O(X^{-0.15})`$. All three bounds also apply when (4) is imposed.
+
+Indeed the original binary support is at most $`p^B`$. Outside at most $`X^{0.46847}`$ primes in the dyad, the low-support census bounds the number of possible first coordinates by $`(2X)^{0.00472}`$. For each such coordinate a nonzero signed prefix of length $`b=\lfloor\gamma\log_2p\rfloor+1`$ vanishes at every partner, so there are at most $`b`$ partners. This gives the first bound on the retained primes. [Low-support census](how-many-multipliers-can-have-binary-support-below-the-lehmer-number-threshold.md)
+
+The census also assigns each coordinate a monic irreducible unit polynomial with the same binary partition over the rationals. Its degree $`d`$ is at most $`D`$ by the evaluation-rank argument for (4), and its log measure is less than $`0.16237`$. For $`D\le D_0`$ the coefficients are bounded by $`2^{D_0}\exp(0.16237)`$, so the possible polynomials form a fixed finite list. The sum of their degrees bounds the number of eligible coordinates of either kind at each retained prime. Its square therefore bounds the entire pair count there. Every retained label has at least 56 distinct conjugates modulo roots of unity, so there are no retained pairs with $`D\le55`$. [Normalized degree bound](how-the-rank-of-the-conjugates-limits-the-low-support-multiplier-count.md#excluding-all-normalized-degrees-through-54)
+
+At every discarded prime the common-prefix estimate gives $`T_\gamma(p)\le3^b b^2`$. Dividing by the number of primes in the dyad bounds their total contribution to the mean by
+```math
+ X^{0.46847+B\log_2 3-1+o(1)}=O(X^{-0.15}).
+```
+This proves the three estimates. To deduce (2) it remains to bound the mean uniformly as the observed dimension grows.
