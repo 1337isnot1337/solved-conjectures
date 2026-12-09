@@ -56,4 +56,4 @@ At a sufficiently large prime $`p`$ take a multiplier $`x`$ of order greater tha
  d\le (4\ln2+o(1))\,\frac{E}{\ln(1/h)\,\ln\ln(1/h)}.                   \tag{4}
 ```
 
-The degree bound applies separately to every nontorsion irreducible factor. Extending it to the whole plateau would require handling its other factors together. The lower bound in (1) is sublinear in the physical width as $`n/d\to\infty`$. [Full plateau comparison on the original prime word](how-much-an-added-block-reduces-collision-at-a-slow-prime-multiplier.md#paying-for-the-degree-of-the-selected-polynomial).
+The degree bound applies separately to every nontorsion irreducible factor. A bound for the degree of the remaining factor extends (4) to the full plateau along slow marks with $`h\ln N\to0`$. The lower bound in (1) is sublinear in the physical width as $`n/d\to\infty`$. [Full plateau comparison on the original prime word](how-much-an-added-block-reduces-collision-at-a-slow-prime-multiplier.md#paying-for-the-degree-of-the-selected-polynomial). [The degree of the full plateau and stabilization at a fixed source](when-the-canonical-prime-plateau-is-the-marked-minimal-polynomial.md).
