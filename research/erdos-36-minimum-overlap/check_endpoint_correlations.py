@@ -87,6 +87,14 @@ def independent_modulo(columns_, prime):
     return True
 
 
+def return_columns(u):
+    prefix = 0
+    for k,value in enumerate(u):
+        if k and prefix == 0:
+            yield k, [0]*k+[x+value for x in u]+[0]*(len(u)-1-k)
+        prefix += value
+
+
 def check_centered_words():
     counts = []
     for n in range(2, 15, 2):
@@ -97,17 +105,25 @@ def check_centered_words():
             if half.count(0) % 2 or sum((2*i+1-length)*x for i,x in enumerate(half)):
                 continue
             u = half+tuple(-x for x in reversed(half))
-            prefix = 0
-            matrix = []
-            for k in range(length):
-                if k and prefix == 0:
-                    matrix.append([0]*k+[x+u[k] for x in u]+[0]*(length-1-k))
-                prefix += u[k]
+            matrix = [col for _,col in return_columns(u)]
             require(independent_modulo(matrix,1009), "dependent return columns modulo 1009")
             count += 1
         counts.append(count)
     require(counts == [0,1,6,34,233,1634,11837], "all feasible centered half-words")
     return sum(counts)
+
+
+def check_mirror_complements():
+    count = 0
+    for n in range(1,11):
+        for rest in product((-1,1),repeat=n-1):
+            half = (1,)+rest
+            u = half+tuple(-x for x in reversed(half))
+            entries = list(return_columns(u))
+            require(all(k%2 == 0 for k,_ in entries), "even returns on a unit-step bridge")
+            require(independent_modulo([col for _,col in entries],1009), "surjective mirror-complement responses")
+            count += 1
+    return count
 
 
 def check_example():
@@ -173,7 +189,9 @@ def check_example():
 if __name__ == "__main__":
     n = check_identities()
     B = check_example()
+    mirror_count = check_mirror_complements()
     count = check_centered_words()
     print(f"Endpoint identities on {n} balanced opposite-ended words with the first cell red.")
     print(f"Verified the 28-cell prescribed mean, triangular covariance {B}, and peak 379/896.")
     print(f"Certified rational independence on every return for {count} centered asymmetries through length 28.")
+    print(f"Verified the complete return rank on {mirror_count} mirror-complementary words through length 20.")
