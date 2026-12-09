@@ -43,9 +43,11 @@ C_g(t)=C_f(t)+\int e(x)e(x+t)\,dx
 ```
 This aligned-shift cancellation is the known fixed-mean calculation. On a fine cell with mean $`z`$ the positive and negative parts of $`e`$ have equal integrals. Pointwise $`e^2\le(1-z)e_++z e_-`$. Integration on each cell gives $`\int e^2\le\frac12\int\lvert e\rvert`$. Since $`g`$ is a grid profile, its full peak occurs at a grid shift. Thus its peak exceeds the peak of $`f`$ by at most $`hL/2`$ in cell units. Dividing by $`n=L/2`$ gives $`1/q`$. Infimizing over $`\eta`$ proves the claim. [Prior fixed-mean identity, `3.1](https://gocheckyourself.org/reports/gcy-p87-erdos36-upper-record-v1/) · [Earlier repository formulation](README.md#necessity)
 
+The constant in the aligned-shift error bound is sharp in the limit even for one exchange. Take an alternating binary word of even length $`L`$, choose $`q\ge2`$ and give distance $`1/(2q)`$ weight one. The move swaps strips of that width on both sides of each of the $`L-1`$ color boundaries. All $`2(L-1)`$ strips occupy half of distinct fine cells. The moved profile is binary and its projection has height $`1/2`$ in those fine cells. At zero shift the normalized increase is therefore $`(1-1/L)/q`$. This gives sharpness for an individual grid shift. The optimal uniform error constant for the minimized peaks is still undetermined.
+
 For each $`q`$ the weights can be restricted to a closed finite polytope by removing null columns and imposing total weight at most $`L`$. The box constraints are linear in the weights. The objective is the maximum of finitely many rational quadratic polynomials at the grid shifts, so the finite minimum exists. On taking dyadic $`q`$, the upper bounds decrease to $`p_*`$. A normalized improvement of size $`\delta>0`$ survives on every grid with $`q>1/\delta`$. Rounding the finitely many resulting weights down to nearby nonnegative rationals preserves the box because all transfers have the same sign at each point. The profiles remain balanced, and strictness persists by continuity.
 
-The measure infimum is itself attained. After removing null directions, take a weakly convergent subsequence of a minimizing sequence of measures of mass at most $`L`$ on $`[0,L]`$. For each fixed grid the rounded weights converge because the weights in the two-neighbor interpolation are continuous functions of distance. The uniform bound on the $`L^1`$ distance from each profile to its rounded profile then makes the original sequence along this subsequence Cauchy in $`L^1`$. Its limit is the profile of the weak limit measure: for each fixed grid its cell means are exactly the limits of the rounded weights applied to the grid directions, and dyadic cell means determine an integrable function. Feasibility passes to this limit. The overlaps of two feasible profiles differ uniformly by at most twice their $`L^1`$ distance, so its peak is the infimum.
+The measure infimum is itself attained. After removing null directions, take a weakly convergent subsequence of a minimizing sequence of measures of mass at most $`L`$ on $`[0,L]`$. For each fixed grid the rounded weights converge because the weights in the two-neighbor interpolation are continuous functions of distance. The uniform bound on the $`L^1`$ distance from each profile to its rounded profile then makes the original sequence along this subsequence Cauchy in $`L^1`$. For each fixed grid, the limiting cell means agree with those of the profile of the weak limit measure by continuity of the rounded weights. Dyadic cell means determine an integrable function, so the two limits agree. Feasibility passes to this limit. The overlaps of two feasible profiles differ uniformly by at most twice their $`L^1`$ distance, so its peak is the infimum.
 
 ## Where a coarse grid loses strictness
 
@@ -55,8 +57,18 @@ On the [40-cell partition](exchange-distances.md#a-sharp-distinction-between-sma
 ```
 Its normalized peak is $`46661/116640>2/5`$, uniquely at shift 14. Other integer exchanges can improve this partition. This calculation shows why the approximation theorem uses increasingly fine grids and a quantitative error term. [Exact projection and signed-overlap replay](check_exchange_grid.py)
 
+## Comparison with known bounds on finite attainment
+
+Independently of exchanges, the existing bounds put the limiting constant strictly between $`51/134`$ and $`8/21`$. If the ratio of a finite word were equal to it, the integers $`134m-51n`$ and $`8n-21m`$ would both be positive. The identity
+```math
+n=21(134m-51n)+134(8n-21m)
+```
+then gives $`n\ge155`$. Thus the established numerical bounds alone already exclude every partition on fewer than 310 cells, with any number of tied shifts. The finite examples above give information about the exchange method. [Samar’s lower certificate](https://github.com/jsamar/erdos36-lower-bound-lean4/tree/6cd32947f50778308988f564845b4fe4eabb715a) · [Haugland’s upper construction](https://arxiv.org/abs/1609.08000)
+
+## Exact checks
+
 ```sh
 python3 -I -O -B check_exchange_grid.py
 ```
 
-The verifier also checks the edge accounting, the profile projection and the aligned-shift error identity on small boards, including distances adjacent to null integer exchanges. All calculations use integer or rational arithmetic.
+The verifier also checks the sharp aligned-shift example, the edge accounting, the profile projection and the aligned-shift error identity on small boards, including distances adjacent to null integer exchanges. All calculations use integer or rational arithmetic.

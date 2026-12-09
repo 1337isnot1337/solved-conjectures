@@ -86,6 +86,17 @@ def forty_cell_example():
             "projected maximum")
 
 
+def sharp_aligned_error():
+    for length, q in [(4, 2), (8, 3), (20, 4)]:
+        a = subdivide([i % 2 for i in range(length)], 2*q)
+        moved = [x+v for x, v in zip(a, direction(a, 1))]
+        require(set(moved) == {0, 1}, "half-fine-cell exchange is binary")
+        grid = block_sums(moved, 2)
+        require(grid.count(1) == 2*(length-1), "half-filled fine cells")
+        at_zero = Fraction(sum(x*(2-x) for x in grid), 2*q*length)
+        require(at_zero == Fraction(length-1, length*q), "sharp aligned-shift loss")
+
+
 if __name__ == "__main__":
     checked = 0
     for length in range(2, 9, 2):
@@ -95,5 +106,6 @@ if __name__ == "__main__":
             checked += 1
     require(checked == 98, "small-board count")
     forty_cell_example()
+    sharp_aligned_error()
     print("Verified 98 complete sixth-cell direction sets and their three coarser projections.")
     print("Verified loss of strictness on rounding the 40-cell witness to integer distances.")
