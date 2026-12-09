@@ -129,6 +129,8 @@ annihilates $`u`$ at $`j_l`$, since $`(S^{b_l}-1)^2=(1+S+\cdots+S^{b_l-1})^2(S-1
 
 Normalize $`d\mu_l/(\cosh h_l-\cos\theta)`$ by $`A_l`$ to obtain a positive probability $`\eta_l`$. The original formula gives $`u_j/A_l=\cosh(jh_l)-\int\cos(j\theta)\,d\eta_l`$. The modulus of the filtered compact integral is at most $`2^{D+2}`$. The expanding half of the filtered hyperbolic cosine is at least $`e^T(e-1)^{D+2}/2`$ since all strides times $`h_l`$ are at least one. Its contracting half has modulus at most $`e^{-T}/2`$. This contradicts $`L_lu(j_l)=0`$ on a large set, and proves the all-level horizon.
 
+For sufficiently small $`h`$ at fixed leading coefficient, the complete sequence of second differences, including both endpoints, equals a signed sum of congruence-class and singleton indicators. The number of terms depends only on the leading coefficient. [Finite-interval theorem for the entire sequence](how-many-integer-toeplitz-prefixes-can-encode-a-binary-endpoint.md#toeplitz-matrices-and-the-interlacing-moments).
+
 ## Exact prediction budget
 
 Before choosing $`u_{j+1}`$ suppose $`T_j`$ is positive definite. Let $`\rho_j=\det T_j/\det T_{j-1}`$, with empty determinant one. For $`j\ge2`$, set $`v=(c_1,\ldots,c_{j-1})^\top`$, let $`Jv`$ be its reversal, and put $`s_j=v^\top T_{j-1}^{-1}Jv`$. At $`j=1`$ use $`s_1=0`$, $`\rho_1=k`$. In the Schur complement of the middle $`j-1`$ indices of $`T_{j+1}`$ the two endpoint variances are both $`\rho_j`$, and the off-diagonal entry is $`c_j-s_j`$. With $`b_j=2s_j+tu_j-u_{j-1}`$, $`e_j=u_{j+1}-b_j`$, we obtain
