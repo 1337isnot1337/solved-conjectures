@@ -92,6 +92,42 @@ If deleting an edge leaves components of orders $`g\ge h`$, replacing it by a pa
 
 For an internal tree of any topology, separated sums of exterior arm orders identify the internal splits once the decorated arms are recovered. This gives density-one results for independent exterior orders in explicit intervals. [Theorem](docs/research-results/stanley-tree-subdivisions/ARBITRARY-CORE.md) · [Review](docs/research-results/stanley-tree-subdivisions/ARBITRARY-CORE-REVIEW.md)
 
+## Commuting graphs of finite matrix rings
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Akbari–Ghandehari–Hadian–Mohammadian’s commuting-graph conjecture](results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/) | Proves the 2004 conjecture of Akbari, Ghandehari, Hadian, and Mohammadian for every odd prime $`m \ge 3`$ without assuming $`Z(R)`$ is a field (Theorem 1), and extends the proof to every composite odd $`m = rk`$ (Theorem 2), completing the conjecture for all integers $`m \ge 2`$ and all finite fields $`\mathbb{F}_q`$ alongside Mohammadian (2010) and Shahverdi–Shahverdi (2026). | ⬜ Not formalized | [Proof](results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/PROOF.md) · [Independent review and prior art](results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/REVIEW.md) · [Exact verifier](results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/verify.py) |
+
+## Supersingular Drinfeld modules and isogeny spaces
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Micheli–Papikian’s Drinfeld isogeny stabilization conjecture](results/micheli-papikian-drinfeld-isogeny-stabilization/) | Proves Conjecture 3.10 of Micheli and Papikian ([arXiv:2604.17080](https://arxiv.org/abs/2604.17080)) in full generality for all ranks $`r \ge 2`$, all primes $`\mathfrak{p} \triangleleft \mathbb{F}_q[T]`$ of degree $`d \ge 1`$, and all prime powers $`q`$ (including wild $`p \mid r`$), showing that $`N(\phi,\psi) \le r`$ holds universally and is attained for every $`r \ge 2`$ and every $`\mathfrak{p}`$. | ⬜ Not formalized | [Proof](results/micheli-papikian-drinfeld-isogeny-stabilization/PROOF.md) · [Independent review and prior art](results/micheli-papikian-drinfeld-isogeny-stabilization/REVIEW.md) · [Exact verifier](results/micheli-papikian-drinfeld-isogeny-stabilization/verify.py) |
+
+## Finite subgroups and p-Jordan groups
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Shramov’s p-Jordan exponent conjecture (Kourovka 21.121(b))](results/shramov-kourovka-21-121b-p-jordan/) | Proves Problem 21.121(b) of *The Kourovka Notebook* (21st ed., 2026) in full unrestricted generality (modulo CFSG): if every finite $`p'`$-subgroup of a group $`\Gamma`$ contains an abelian subgroup of index at most $`J`$, then every finite subgroup $`G \le \Gamma`$ contains a characteristic abelian $`p'`$-subgroup of index at most $`C(p, J)\lvert G\rvert_p^3`$ (with $`C(p, 1) = 1`$). Consequently $`e(\Gamma) \le 3`$ for every $`p`$-Jordan group $`\Gamma`$, and exponent $`3`$ is attained whenever $`e(\Gamma) = 3`$. | ⬜ Not formalized | [Proof](results/shramov-kourovka-21-121b-p-jordan/PROOF.md) · [Independent review and prior art](results/shramov-kourovka-21-121b-p-jordan/REVIEW.md) · [Exact verifier](results/shramov-kourovka-21-121b-p-jordan/verify.py) |
+
+## Partial Hasse polynomials of Hilbert modular surfaces
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Bogo–Li’s partial Hasse self-reciprocity conjecture](results/bogo-li-pi17-partial-hasse/) | Proves the self-reciprocity conjecture of Bogo and Li ([arXiv:2601.16944](https://arxiv.org/abs/2601.16944)) for the partial Hasse polynomials $`\mathrm{ph}_{\mathfrak{p},j}^{\Pi_{17}}(J)`$ for every prime $`p \neq 2, 17`$ and every $`\mathfrak{p} \mid p`$ (Theorem 1), and proves an explicit apparent-singularity double-root degree drop at $`p = 31327`$ where $`\deg \mathrm{ph}_{\mathfrak{p}_1, 2}^{\Pi_{17}}(J) = 15661`$ instead of $`15663`$ (Theorem 2). | ⬜ Not formalized | [Proof](results/bogo-li-pi17-partial-hasse/PROOF.md) · [Independent review and prior art](results/bogo-li-pi17-partial-hasse/REVIEW.md) · [Exact verifier](results/bogo-li-pi17-partial-hasse/verify.py) |
+
+## Large deviations for asynchronous covariation estimators
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Djellout–Yang’s Hayashi–Yoshida large-deviation conjecture](results/djellout-yang-hayashi-yoshida-ldp/) | Disproves Conjecture 5.4 (`conj:speed`) of Djellout and Yang ([arXiv:2612.07201](https://arxiv.org/abs/2612.07201)) for the Hayashi–Yoshida estimator under independent Poisson sampling via two explicit partially overlapping gap mechanisms, proving strict exponential failure of the conjectured $`\sqrt{n}`$-speed large deviation principle and exact upper-tail / two-gap dominance. | ⬜ Not formalized | [Proof](results/djellout-yang-hayashi-yoshida-ldp/PROOF.md) · [Independent review and prior art](results/djellout-yang-hayashi-yoshida-ldp/REVIEW.md) · [Exact verifier](results/djellout-yang-hayashi-yoshida-ldp/verify.py) |
+
+## Triangular Diophantine tuples
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Filipin–Fujita–Jurasić’s triangular D(n)-quadruple conjecture](results/filipin-fujita-jurasic-triangular-dn-quadruples/) | Proves Conjecture 1.3 of Filipin, Fujita, and Jurasić ([arXiv:2611.25270](https://arxiv.org/abs/2611.25270)) in full generality: for every odd integer $`k \ge 1`$ with $`p = 4k + \varepsilon`$ prime ($`\varepsilon \in \{-1, 1\}`$) and $`n = 2k^2 + \varepsilon k`$, the triangular $`D(n)`$-pair $`\{n, 2n\}`$ cannot be extended to a triangular $`D(n)`$-quadruple $`\{n, 2n, c, d\}`$, combining inert-prime Pell descent, self-contained simultaneous Padé–Rickert approximations, and strong divisibility of Pell numbers. | ⬜ Not formalized | [Proof](results/filipin-fujita-jurasic-triangular-dn-quadruples/PROOF.md) · [Independent review and prior art](results/filipin-fujita-jurasic-triangular-dn-quadruples/REVIEW.md) · [Exact verifier](results/filipin-fujita-jurasic-triangular-dn-quadruples/verify.py) |
+
 ## Ehrhart theory of graph edge polytopes
 
 | Result | Scope | Lean status | Evidence |
@@ -283,7 +319,7 @@ Earlier sources established the exceptional orders. These companion theorems are
 
 | Problem | Result | Formalization | Evidence |
 | --- | --- | --- | --- |
-| [McNamara–Steingrímsson’s interval rank-unimodality conjecture](results/mcnamara-steingrimsson-rank-unimodality/) | Disproves Conjecture 9.4 by a rank-67 interval in the classical permutation-pattern poset. Its three consecutive rank sizes are 8,598,793,292,661, 8,598,464,986,146 and 8,599,053,474,845. | Complete: exact literal rank dip and disproof | [Lean scope](results/mcnamara-steingrimsson-rank-unimodality/FORMALIZATION.md) · [Proof](results/mcnamara-steingrimsson-rank-unimodality/PROOF.md) · [Exact integer checker](results/mcnamara-steingrimsson-rank-unimodality/verify.py) · [Audit](results/mcnamara-steingrimsson-rank-unimodality/AUDIT.md) |
+| [McNamara–Steingrímsson’s interval rank-unimodality conjecture](results/mcnamara-steingrimsson-rank-unimodality/) | Disproves Conjecture 9.4 by a rank-67 interval in the classical permutation-pattern poset. Its three consecutive rank sizes are 8,598,793,292,661, 8,598,464,986,146 and 8,599,053,474,845. | Complete: exact literal rank dip and disproof | [Lean scope](results/mcnamara-steingrimsson-rank-unimodality/FORMALIZATION.md) · [Proof](results/mcnamara-steingrimsson-rank-unimodality/PROOF.md) · [Exact integer checker](results/mcnamara-steingrimsson-rank-unimodality/verify.py) · [Audit](results/mcnamara-steingrimsson-rank-unimodality/AUDIT.md) · [Smaller witness](results/mcnamara-steingrimsson-rank-unimodality/SMALLER_WITNESS.md) |
 | [Kauers–Koutschan recurrence conjecture](results/kauers-koutschan-recurrence/) | A Schur-character formula for signed adjacency blocks proves the specified order-eight and order-thirteen recurrences for all permutation lengths. | Complete Lean for both operators | [Lean scope](results/kauers-koutschan-recurrence/FORMALIZATION.md) · [Proof](results/kauers-koutschan-recurrence/PROOF.md) · [Polynomial identities](results/kauers-koutschan-recurrence/verify.py) · [Issue 218](https://github.com/1337isnot1337/solved-conjectures/issues/218) |
 | [Fu–Tang–Han–Zeng’s gamma-positivity conjecture for 123-avoiding derangements](results/fu-tang-han-zeng-gamma/) | Proves Conjecture 5.11: the excedance polynomial of 123-avoiding derangements is $`\gamma`$-nonnegative for every $`n`$, and its central coefficient satisfies $`\gamma_{2m,m}\ge C_m^2`$, so $`(-1)^mG_{2m}(-1)>0`$. A canonical two-colouring splits the derangements into groups whose excedance polynomials are products of ballot numbers transformed by $`\gamma`$-preserving operators. Contributed by [@Krabs-dev](https://github.com/Krabs-dev). | Complete: the full conjecture in its equivalent form, without the Catalan bound | [Lean scope](results/fu-tang-han-zeng-gamma/README.md#lean-verification) · [Receipt](results/fu-tang-han-zeng-gamma/verification/receipt.json) · [Proof](results/fu-tang-han-zeng-gamma/PROOF.md) · [Paper](https://doi.org/10.5281/zenodo.24798526) · [Issue #367](https://github.com/1337isnot1337/solved-conjectures/issues/367) |
 

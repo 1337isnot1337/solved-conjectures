@@ -584,3 +584,15 @@ jobs:
         run: python3 results/parashar-gln-regular-principal-series/verify.py
       - name: Check Ferroni-Higashitani edge-polytope Ehrhart positivity counterexamples
         run: python3 results/ferroni-higashitani-edge-polytope-ehrhart/verify.py
+      - name: Check Akbari-Ghandehari-Hadian-Mohammadian commuting-graph proof lemmas
+        run: python3 results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/verify.py
+      - name: Check Micheli-Papikian Drinfeld isogeny stabilization lemmas and witnesses
+        run: python3 results/micheli-papikian-drinfeld-isogeny-stabilization/verify.py
+      - name: Check Shramov Kourovka 21.121(b) p-Jordan exponent proof lemmas
+        run: python3 results/shramov-kourovka-21-121b-p-jordan/verify.py
+      - name: Check Bogo-Li Pi_17 partial Hasse self-reciprocity and p=31327 degree drop
+        run: python3 results/bogo-li-pi17-partial-hasse/verify.py
+      - name: Check Djellout-Yang Hayashi-Yoshida LDP counterexample bounds
+        run: python3 results/djellout-yang-hayashi-yoshida-ldp/verify.py
+      - name: Check Filipin-Fujita-Jurasic triangular D(n)-quadruple proof bounds and cases
+        run: python3 results/filipin-fujita-jurasic-triangular-dn-quadruples/verify.py
