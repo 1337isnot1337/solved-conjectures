@@ -13,13 +13,13 @@ In particular these hypotheses on the counts always hold when each maximizing in
 
 ## The first distance that reaches outside a run
 
-Work first with integer distances. Set $`P(j)=c_+(j)-c_-(j)`$ and $`u_i=a_i-a_{e-i}`$. Subtracting the two overlaps gives $`P(j)=\sum_{i<j}u_i`$ for $`0\le j\le L`$, with the sum over board indices. Let $`H_s z`$ add $`z_j-z_i`$ at position $`i`$ for each neighbor $`j=i\pm s`$ on the board. Thus the direction $`V_s=H_s a`$ preserves mass. Write $`L_s(k)`$ for its first variation of $`C_a(k)`$ and $`\Delta_s h(k)=h(k-s)+h(k+s)-2h(k)`$.
+Work first with integer distances. Set $`P(j)=c_+(j)-c_-(j)`$ and $`u_i=a_i-a_{e-i}`$. Subtracting the two overlaps gives $`P(j)=\sum_{i\lt j}u_i`$ for $`0\le j\le L`$, with the sum over board indices. Let $`H_s z`$ add $`z_j-z_i`$ at position $`i`$ for each neighbor $`j=i\pm s`$ on the board. Thus the direction $`V_s=H_s a`$ preserves mass. Write $`L_s(k)`$ for its first variation of $`C_a(k)`$ and $`\Delta_s h(k)=h(k-s)+h(k+s)-2h(k)`$.
 
 At positive $`k`$ with $`s\le k\le L-s`$, the exact boundary formula is
 ```math
 \begin{aligned}
-L_s(k)={}&2\Delta_s c_+(k)\\
-&+\sum_{i=0}^{s-1}\big[
+L_s(k)={}&2\Delta_s c_+(k)
+\\ &+\sum_{i=0}^{s-1}\big[
 a_i(a_{k-s+i}-a_{k+i})
 +(1-a_{e-i})(a_{e-k-i}-a_{e-k+s-i})\big].
 \end{aligned}
@@ -33,7 +33,7 @@ D_\pm^+=b_\pm(k+d)-c_\pm(k+d).
 ```
 These quantities vanish on a side still inside. On an exited side the maximizing sign has a positive integer deficit. On $`[l,b)`$ the asymmetry $`u_j`$ is the constant slope $`u_*`$ of $`b_+-b_-`$. Its departures at $`k-d`$ and $`k+d-1`$ are respectively $`D_+^--D_-^-`$ and $`D_-^+-D_+^+`$. In particular, for a constant opposite count the outside deficit on that sign is at least the maximizing deficit minus one, since then $`u_*=0`$ and $`\lvert u_j\rvert\le1`$.
 
-For $`s\le H`$, the sum in the boundary formula becomes $`\sum_{i<s}a_i(u_{k-s+i}-u_{k+i})`$. It vanishes for $`s\lt d`$, as does the second difference. For $`s=d\le H`$, substitution gives
+For $`s\le H`$, the sum in the boundary formula becomes $`\sum_{i\lt s}a_i(u_{k-s+i}-u_{k+i})`$. It vanishes for $`s\lt d`$, as does the second difference. For $`s=d\le H`$, substitution gives
 ```math
 L_d(k)=-(2-a_0)D_+^- -a_0D_-^-
         -(2-a_{d-1})D_+^+ -a_{d-1}D_-^+ .
@@ -105,11 +105,11 @@ K\left[c_\pm+\sum_{s=1}^R\alpha_s\sum_{i=0}^{s-1} J_{s,i}F_i\right](k).
 ```
 In particular, a concave function has $`J_{s,i}f\le0`$.
 
-For the derivation put $`Z(j)=\sum_{i<j}z_i`$, so $`\nabla Z=z`$ and $`\nabla P=u`$. Moving the odd spin across the cut at $`k`$ gives the signed prefix difference of $`g`$ as $`KP(k)`$ for $`R\le k\le L-R`$. For each spin $`v=z,u`$, its new value equals $`Kv`$ plus end errors with left part $`\sum_s\alpha_s\sum_{i<s} v_i(\delta_i-\delta_{i-s})`$ and right part its reflected copy with the parity sign of $`v`$. At the specified $`k`$, the two error factors have zero correlation with each other. Correlating one error factor with $`Kv`$ and reflecting for the other gives twice
+For the derivation put $`Z(j)=\sum_{i\lt j}z_i`$, so $`\nabla Z=z`$ and $`\nabla P=u`$. Moving the odd spin across the cut at $`k`$ gives the signed prefix difference of $`g`$ as $`KP(k)`$ for $`R\le k\le L-R`$. For each spin $`v=z,u`$, its new value equals $`Kv`$ plus end errors with left part $`\sum_s\alpha_s\sum_{i\lt s} v_i(\delta_i-\delta_{i-s})`$ and right part its reflected copy with the parity sign of $`v`$. At the specified $`k`$, the two error factors have zero correlation with each other. Correlating one error factor with $`Kv`$ and reflecting for the other gives twice
 ```math
-K\sum_s\alpha_s\sum_{i<s} v_i J_{s,i}S_v(k),\qquad S_z=Z,\quad S_u=P ,
+K\sum_s\alpha_s\sum_{i\lt s} v_i J_{s,i}S_v(k),\qquad S_z=Z,\quad S_u=P ,
 ```
-where $`K`$ acts on the sequence in $`k`$. This uses the zero-extended spins. In the correlation of the two full-line terms $`K^2`$ fixes the affine portion $`L-k`$ of the spin formula. Substituting both correlations and the signed prefix difference into $`4C_g(\pm k)`$, and using $`\sum_{i<s}J_{s,i}=\Delta_s`$, gives (1) with
+where $`K`$ acts on the sequence in $`k`$. This uses the zero-extended spins. In the correlation of the two full-line terms $`K^2`$ fixes the affine portion $`L-k`$ of the spin formula. Substituting both correlations and the signed prefix difference into $`4C_g(\pm k)`$, and using $`\sum_{i\lt s}J_{s,i}=\Delta_s`$, gives (1) with
 ```math
 F_i=(c_++c_- -u_i P-z_i Z)/2 .
 ```
