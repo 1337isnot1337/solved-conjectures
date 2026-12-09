@@ -61,8 +61,8 @@ Here $`\Delta_p`$ applied to a sequence acts on its full zero extension. The eve
 If $`p+q\lt d`$, then $`B_{p,q}(k)=0`$. If $`p+q=d`$, the exact coefficient is
 ```math
 \begin{aligned}
-B_{p,q}(k)={}&2(1-u_0)D_+^-+2(1+u_0)D_-^-\\
- &+(2-u_{p-1}-u_{q-1})D_+^+
+B_{p,q}(k)={}&2(1-u_0)D_+^-+2(1+u_0)D_-^-
+ \\ &+(2-u_{p-1}-u_{q-1})D_+^+
    +(2+u_{p-1}+u_{q-1})D_-^+ .
 \end{aligned}
 ```
