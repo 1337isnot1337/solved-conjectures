@@ -99,6 +99,8 @@ Finally divide both one-sided peaks by $`n`$ to return to the length-two board. 
 
 The follow-up studies words with a run of three or more maximizing differences. It gives further necessary conditions and an exact improvement of the three-shift control below. [Exchanges across a plateau](plateau-exchanges.md)
 
+A [later exchange proof](four-consecutive-shifts.md) strengthens the necessary run length to four and treats several classes of four-shift runs at every board size.
+
 ## Checks, attribution and scope
 
 For a fractional example take $`f(x)=\lvert x-1\rvert`$. Its signed peaks are tied at $`t=\pm2/3`$, both of height $`11/27`$. Place equal copies of a step of heights $`1,-2,1`$ on three successive intervals of width $`1/36`$, one copy starting at $`1/6`$ and the other at $`5/6`$. Both signs of this direction scaled by $`1/64`$ preserve the box, mass and first moment. The resulting peaks are at most $`11/27-1/30000`$. The checker integrates products of affine pieces exactly and verifies cubic Bernstein upper bounds over the full signed shift interval, subdividing where necessary.
