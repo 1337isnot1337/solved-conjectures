@@ -2,7 +2,7 @@
 
 Let $`I=[0,2]`$, take $`0\le f\le1`$ of mass one on $`I`$, and extend $`f`$ and its on-board complement $`g=1-f`$ by zero. Write $`C_f(t)=\int f(x)g(x+t)\,dx`$, $`P(f)=\max_t C_f(t)`$, and $`\mu=\inf_f P(f)`$. Haugland proved existence of the discrete limit. Swinnerton-Dyer's equivalence identifies it with $`\mu`$. [Erdős, section 18](https://www.renyi.hu/~p_erdos/1961-22.pdf#page=11) · [Haugland](https://doi.org/10.1006/jnth.1996.0064) · [White, equations (1.1) and (2.1)](https://arxiv.org/pdf/2201.05704)
 
-**Candidate partial theorem.** A minimizing profile has equal maxima on the nonnegative and nonpositive shifts. Every profile real analytic on a neighborhood of the closed board admits arbitrarily small balanced analytic perturbations that strictly decrease its peak. For a binary profile with finitely many jumps, optimality requires an interval of maximizing shifts of positive length. In particular, if a finite balanced partition realizes the limiting ratio, two consecutive signed differences must tie for its maximum. The exact constant and the existence of a finite partition realizing it remain open. Independent mathematical review of these deductions is pending.
+**Candidate partial theorem.** A minimizing profile has equal maxima on the nonnegative and nonpositive shifts. Every profile real analytic on a neighborhood of the closed board admits arbitrarily small balanced analytic perturbations that strictly decrease its peak. For a binary profile with finitely many jumps, optimality requires an interval of maximizing shifts of positive length. In particular, if a finite balanced partition realizes the limiting ratio, three consecutive signed differences must all attain its maximum. The exact constant and the existence of a finite partition realizing it remain open. Independent mathematical review of these deductions is pending.
 
 A measurable minimizer exists by a compactness argument. The admissible set is weak-star compact in $`L^\infty(I)`$. For each continuous compactly supported probability density $`\psi`$, the integral $`\int C_f(t)\psi(t)\,dt`$ is weak-star continuous in $`f`$. Indeed the kernel $`\psi(y-x)`$ on $`I^2`$ is a uniform limit of finite sums of products of continuous functions of $`x`$ and $`y`$. Translation continuity in $`L^2`$ makes $`C_f`$ continuous. Its maximum is the supremum of these continuous averages, so $`P`$ is lower semicontinuous.
 
@@ -43,6 +43,8 @@ Impose the prescribed homogeneous moment constraints on $`v`$. At each contact i
 
 Taylor's theorem and the deficit bound give $`\lvert L_v(t)\rvert\le B(P(f)-C_f(t))`$ near every contact. Continuity gives $`A_v(t)\ge b>0`$ on a possibly smaller neighborhood of the finite set $`K`$. Choosing $`\lvert\epsilon\rvert B\le1`$ bounds both perturbed overlaps there by $`P(f)-b\epsilon^2`$. On the compact remainder of $`[-2,2]`$ the original gap is positive and the perturbation tends uniformly to zero. This last step controls shifts where the maximizing point can move.
 
+In particular, take a profile with finitely many polynomial pieces. Its overlap is piecewise polynomial with possible breakpoints at differences of piece endpoints, by integrating polynomial products between affine bounds. Unless there is a maximizing interval, all contacts have finite order. Hence a minimizing profile in this class must either have a maximizing interval or have a maximizing shift with no pair of open fractional intervals separated by that shift.
+
 ## Analytic profiles and polynomial approximations
 
 If $`f`$ is real analytic on a neighborhood of $`[0,2]`$, the two restrictions of $`C_f`$ to $`[-2,0]`$ and $`[0,2]`$ extend analytically across their respective endpoints. For example, on the positive half put $`x=(2-t)u`$ in the defining integral and integrate over $`0\le u\le1`$. The analytic extensions of the two factors on a common complex neighborhood of the compact board justify integration in the parameter. The negative half exchanges the colors. Each branch vanishes at its outer endpoint and $`P(f)>0`$. Hence the contacts are finite and each side at a contact has finite order of vanishing of $`P(f)-C_f`$. A nonconstant analytic profile is strictly between zero and one except at finitely many points of the board. The constant balanced profile is $`1/2`$. Every contact is strictly inside $`(-2,2)`$, so both fractional intervals from the descent proof exist.
@@ -66,10 +68,34 @@ I_s D_{K*K}(t-s)+B_sD_K(t-s)
 ```
 Indeed an interior-interior slope jump convolves with $`K*K`$ and an endpoint-interior slope jump with $`K`$. Integrating each translated point mass twice gives the displayed differences of positive parts. The two functions vanish far to the left, fixing both constants of integration. Corrections from other knots vanish in this neighborhood for small $`h`$ by the finite separation of distinct differences and the support bound $`2h`$. The new peak is strictly lower at $`s`$, and the original overlap was already smaller at other points of the neighborhood. Away from all these neighborhoods the original gap is positive and the smoothed profiles converge in $`L^1`$. The peak therefore strictly decreases. An optimal finite binary profile must have a maximizing interval of positive length.
 
-**Quantitative discrete form.** Work in unit cells on $`[0,2n]`$, write $`m`$ for the peak count and $`J`$ for the number of interior color changes. If no consecutive integer shifts both reach $`m`$, choose $`h=1/(2J+2)\le1/4`$. Within half a cell of a maximizing integer $`s`$, all other knot corrections vanish and the old height is at most $`m-\lvert t-s\rvert`$. Since $`2D_K(u)=(h-\lvert u\rvert)_+`$, the new height there is at most $`m-h`$. At distance at least half a cell from every maximizer, integer knot values and affine interpolation bound the old height by $`m-1/2`$. The change in $`L^1`$ of the profile is $`Jh`$. The change in any overlap is at most $`Jh`$ too. In the product difference, each of the two terms tests the zero-mass change against a function between zero and one and so costs at most half its $`L^1`$ norm. Consequently the new height is at most $`m-1/2+Jh=m-h`$ there as well. Rescaling gives
+## Three consecutive shifts in the discrete problem
+
+Use unit cells on $`[0,L]`$, where $`L=2n`$. Let $`c_k=C_f(k)`$ be the integer counts, with zero values outside their support, and let $`m=\max_k c_k`$. If no three consecutive counts equal $`m`$, then
 ```math
-\mu\le\frac{m}{n}-\frac{1}{n(2J+2)}.
+\mu\le \frac{16m}{16n+1}\lt \frac{m}{n}.
 ```
+If no two consecutive counts equal $`m`$, the stronger direct estimate $`\mu\le(m-1/4)/n`$ holds. The new profile in these estimates is an admissible competitor for the continuous formulation of the original discrete limit.
+
+Round all interior jumps by the preceding construction with $`h=1/2`$. The first and last half cells retain their original colors. Put $`u_k`$ and $`v_k`$ for the new overlaps at $`k`$ and $`k+1/2`$, respectively. Interpolation between these knots is affine. Write $`E_k`$ for the endpoint-endpoint contribution to the slope jump. It vanishes at zero because the two endpoint colors are binary, and it is zero except possibly at $`\pm L`$, where it is nonnegative. The decomposition $`c_{k-1}-2c_k+c_{k+1}=I_k+B_k+E_k`$ gives
+```math
+\begin{aligned}
+4u_k &= c_{k-1}+2c_k+c_{k+1}-E_k,
+\\ 8v_k &= c_{k-1}+3c_k+3c_{k+1}+c_{k+2}
+           -B_k-B_{k+1}-E_k-E_{k+1}.
+\end{aligned}
+```
+Indeed $`D_K(0)=D_{K*K}(0)=1/4`$, while $`D_K(1/2)=0`$ and $`D_{K*K}(1/2)=1/8`$. Thus $`v_k=(c_k+c_{k+1})/2+(I_k+I_{k+1})/8`$. This also accounts for shifts within half a cell of the board ends.
+
+Write $`a_0,\ldots,a_{L-1}`$ for the binary word, continued constantly at both ends, and $`d_j=a_j-a_{j-1}`$. For $`k\ge0`$ the boundary terms are
+```math
+B_k=a_0 d_k+(1-a_{L-1})d_{L-k},\qquad
+B_{-k}=-(1-a_0)d_k-a_{L-1}d_{L-k}.
+```
+Both formulas give zero at $`k=0`$. Consecutive jumps telescope, so $`\lvert B_k+B_{k+1}\rvert\le a_0+1-a_{L-1}`$ on the nonnegative half and $`\lvert B_k+B_{k+1}\rvert\le1-a_0+a_{L-1}`$ for $`k\le-1`$. Both bounds are at most two and at least one is at most one.
+
+When no three consecutive counts equal $`m`$, at least one coefficient unit is missing from $`4m`$ in the integer-knot average. In the half-knot average at least two units are missing from $`8m`$. Indeed, if both middle counts are $`m`$, both outer neighbors are at most $`m-1`$, and a deficient middle count already costs three units. After the boundary correction, both signed peaks are at most $`m`$ and one is at most $`m-1/8`$. In the smaller class with no adjacent maximizing counts the integer deficit is at least two and the half-knot deficit at least four, giving the quarter-unit bound even after the boundary correction.
+
+Finally divide both one-sided peaks by $`n`$ to return to the length-two board. The padding bound $`2p/(2+p-q)`$ increases in each variable for $`0\le q\le p\le1`$. Substitution of $`m/n`$ and $`(m-1/8)/n`$ gives the claimed strict inequality. In particular every finite partition that attains the limiting constant must have a run of at least three maximizing signed shifts.
 
 ## Checks, attribution and scope
 
@@ -79,6 +105,6 @@ For a fractional example take $`f(x)=\lvert x-1\rvert`$. Its signed peaks are ti
 python3 -I -O -B check_extremal_profiles.py
 ```
 
-The exact replay covers all 350 balanced binary words of lengths 2 through 10. There are 232 strict signed-padding improvements and 198 isolated-peak estimates, including 60 cases with tied one-sided maxima. The binary word `1001` retains its old peak under the prescribed smoothing and has a maximizing plateau. Both perturbations of the fractional example pass on 72 cubic subintervals each. These are author checks. The general arguments have written proofs and await independent mathematical review. [Exact verifier](check_extremal_profiles.py)
+The exact replay covers all 350 balanced binary words of lengths 2 through 10. There are 232 strict signed-padding improvements and 198 isolated-peak estimates, including 60 cases with tied one-sided maxima. The checker compares the half-cell formula against direct integer overlaps at every signed knot. It verifies the three-shift bound in all 304 eligible words. The word `11000011` has three consecutive maximizing shifts and both peaks stay equal to two after the half-cell rounding. It gives a rejection control for the half-cell criterion. Both perturbations of the fractional example pass on 72 cubic subintervals each. These are author checks. The general arguments have written proofs and await independent mathematical review. [Exact verifier](check_extremal_profiles.py)
 
 Haugland's step constructions and White's variational problem supply the established setting. The Dualverse notebook treats the self-energy constraint near the constant profile. The Proof Foundry discusses a first-order switching potential and the possibility of a flat contact set. The earlier repository refinement test treats fractional cells on a common grid and distinguishes isolated from adjacent maximizing shifts. The results above give an unrestricted signed-padding inequality, moment-preserving descent for finite-order contacts at arbitrary real shifts, the analytic and fixed-degree obstructions, and a binary jump argument with a finite-size gap. The bounded December 9 search of these sources, the constants ledger, the formal statement, both permanent branches, Mathlib and the issue and PR history found no matching theorem. The first-difference lower-bound candidate has its own review. These structural results leave the numerical interval open. [Haugland's construction](https://arxiv.org/abs/1609.08000) · [White](https://arxiv.org/pdf/2201.05704) · [Dualverse, section 4](https://dualverse.ai/station/math/erdos-minimum-overlap/) · [Proof Foundry, Erdős minimum overlap, section 5](https://az9713.github.io/proof-foundry/) · [Earlier fractional-cell argument](README.md#a-test-on-the-parent-grid) · [Formal statement](https://google-deepmind.github.io/formal-conjectures/src/FormalConjectures/ErdosProblems/%C2%AB36%C2%BB/) · [Bounds catalogue](https://teorth.github.io/optimizationproblems/constants/1b.html) · [Numerical research PR](https://github.com/1337isnot1337/solved-conjectures/pull/1306)

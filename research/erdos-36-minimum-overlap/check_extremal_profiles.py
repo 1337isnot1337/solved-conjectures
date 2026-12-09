@@ -19,9 +19,46 @@ def overlaps(red, denominator=1):
             for k in range(-length, length+1)]
 
 
+def check_half_step(word, counts):
+    length = len(word)
+    fine = [a for a in word for _ in range(2)]
+    smooth = [a+b for a, b in zip([fine[0]]+fine[:-1], fine[1:]+[fine[-1]])]
+    actual = overlaps(smooth, 2)  # One unit of area has eight integer units.
+    require(sum(smooth) == len(smooth), "half-step mass")
+
+    def c(k):
+        return counts[length+k] if abs(k) <= length else 0
+
+    def jump(i):
+        return word[i]-word[i-1] if 0 < i < length else 0
+
+    def boundary(k):
+        d = abs(k)
+        if k >= 0:
+            return word[0]*jump(d) + (1-word[-1])*jump(length-d)
+        return -(1-word[0])*jump(d) - word[-1]*jump(length-d)
+
+    def endpoints(k):
+        if k == length:
+            return word[0]*(1-word[-1])
+        if k == -length:
+            return word[-1]*(1-word[0])
+        return 0
+
+    for half_lag in range(-2*length, 2*length+1):
+        k = half_lag//2
+        if half_lag % 2:
+            expected = (c(k-1)+3*c(k)+3*c(k+1)+c(k+2) - boundary(k)-boundary(k+1)
+                        - endpoints(k)-endpoints(k+1))
+        else:
+            expected = 2*(c(k-1)+2*c(k)+c(k+1)-endpoints(k))
+        require(expected == actual[2*length+half_lag], "half-step boundary identity")
+    return max(actual[:2*length+1]), max(actual[2*length:])
+
+
 def check_binary_words():
-    count = padded = isolated = tied_isolated = 0
-    flat_control = None
+    count = padded = isolated = tied_isolated = no_triple = 0
+    triple_control = None
     for length in range(2, 11, 2):
         for places in combinations(range(length), length//2):
             word = [0]*length
@@ -42,26 +79,27 @@ def check_binary_words():
                         max(new_counts) == 2*peak, "signed padding estimate")
                 padded += 1
 
-            jumps = sum(a != b for a, b in zip(word, word[1:]))
-            q = 2*jumps+2
-            fine = [a for a in word for _ in range(q)]
-            # Constant continuation at the two board ends. Each new height is half
-            # the sum of the original heights one fine unit on either side.
-            smooth = [a+b for a, b in zip([fine[0]]+fine[:-1], fine[1:]+[fine[-1]])]
-            require(sum(smooth) == len(smooth), "smoothing changed the mass")
-            new_peak = max(overlaps(smooth, 2))
             has_plateau = any(a == b == peak for a, b in zip(counts, counts[1:]))
+            half_peaks = check_half_step(word, counts)
+            has_triple = any(a == b == c == peak for a, b, c in
+                             zip(counts, counts[1:], counts[2:]))
+            if not has_triple:
+                require(max(half_peaks) <= 8*peak and min(half_peaks) <= 8*peak-1,
+                        "three consecutive lags criterion")
+                no_triple += 1
+            elif min(half_peaks) >= 8*peak and triple_control is None:
+                triple_control = ("".join(map(str, word)), half_peaks, peak)
             if not has_plateau:
-                require(new_peak <= 4*(q*peak-1), "isolated binary peak bound")
+                require(max(half_peaks) <= 8*peak-2, "quarter-unit isolated bound")
                 isolated += 1
                 tied_isolated += (positive == negative)
-            elif new_peak >= 4*q*peak and flat_control is None:
-                flat_control = ("".join(map(str, word)), Q(new_peak, 4*q), peak)
             count += 1
-    require(count == 350 and padded > 0 and tied_isolated > 0 and flat_control is not None,
+    require(count == 350 and padded > 0 and tied_isolated > 0
+            and triple_control is not None,
             "lost a case or a rejection control")
     print(f"{count} balanced words; {padded} signed improvements; {isolated} isolated-peak bounds")
-    print(f"{tied_isolated} isolated cases had equal signed peaks. Plateau control: {flat_control}")
+    print(f"{tied_isolated} isolated cases had equal signed peaks.")
+    print(f"{no_triple} three-lag checks. Half-step three-lag control: {triple_control}")
 
 
 # The board is [0,2]. The base profile is |x-1|. Its two maxima are at ±2/3.

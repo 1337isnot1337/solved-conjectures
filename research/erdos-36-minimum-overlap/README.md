@@ -16,7 +16,7 @@ Any profile whose peak is at most $`191/500=0.382`$ puts **more than nine sixtee
 
 A necessary fourth-moment inequality excludes all reweightings of the 262 profiles in three published examples that limit linear lower bounds. One rational weighted polynomial separates their union. Higher moments of the same lag sums give a convergent family of lower bounds. [Mixtures, certificate and scope](mixed-lag-moments.md)
 
-A December 9 argument gives necessary conditions on an exact extremizer. Every analytic profile on a neighborhood of the board admits a strict improvement. A finite binary partition attaining the limiting ratio would need two consecutive maximizing signed differences. The proofs and exact examples await independent mathematical review. [Extremizer conditions and quantitative gap](extremal-profiles.md) · [Checker](check_extremal_profiles.py)
+A December 9 argument gives necessary conditions on an exact extremizer. Every analytic profile on a neighborhood of the board admits a strict improvement. A finite binary partition attaining the limiting ratio would need three consecutive maximizing signed differences. The proofs and exact examples await independent mathematical review. [Extremizer conditions and quantitative gap](extremal-profiles.md) · [Checker](check_extremal_profiles.py)
 
 ## The target and the choice of approach
 
