@@ -3,7 +3,10 @@
 
 from fractions import Fraction
 from itertools import product
+from pathlib import Path
+import sys
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 from check_adjacent_contacts import autocorrelation, dot, midpoint_row, odd_column
 from check_cell_transfers import check_implementation, columns, eliminate, expansions, gradients, slopes
 from check_end_depths import data, dilate, endpoint_counts, moved_peak
