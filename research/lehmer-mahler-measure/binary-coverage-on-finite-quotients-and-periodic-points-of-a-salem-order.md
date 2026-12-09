@@ -45,3 +45,20 @@ There are also infinitely many $`k`$ at which a longer interval of consecutive p
 ```
 
 For Lehmer's Salem number, ordinary binary words can therefore prescribe every periodic residue while leaving at least $`8\ln k/\ln\lambda-O_\lambda(1)`$ consecutive positions unused for all large periods, and at least $`10\ln k/\ln\lambda-O_\lambda(1)`$ infinitely often. All constants in these estimates are for one fixed Salem order.
+
+## Frequency of the additional saving
+
+Let $`D_k=k-(u/H)\ln k-N_k`$ and $`s=u/2`$. The lower and upper natural densities of $`\{k:D_k\ge T\}`$ are both comparable to
+```math
+                       e^{-HT/2}\,T^{s-1}                               \tag{4}
+```
+for every sufficiently large fixed $`T`$, with constants depending only on $`\lambda`$.
+
+Write $`W_k=\prod_j|1-z_j^k|^2`$. If $`\ln q_k\ge kH/2`$, (1) gives $`D_k=-H^{-1}\ln W_k+O_\lambda(1)`$ since $`q_k=e^{kH}(1-\lambda^{-k})^2 W_k`$ and $`\ln\ln q_k=\ln k+O_\lambda(1)`$. At the remaining large $`k`$ we have $`N_k\le k/2+O_\lambda(1)`$ and $`W_k\ll_\lambda e^{-kH/2}`$, including trivial quotients. Hence up to finitely many periods for each fixed $`T`$, the event contains $`W_k\le c_\lambda e^{-HT}`$ and is contained in $`W_k\le C_\lambda e^{-HT}`$.
+
+Equidistribution gives the densities of the bounding events as their Haar volumes. The level sets at positive thresholds have measure zero by conditioning on all but one angle. For independent uniform angles $`t_j`$ modulo one, $`|1-e^{2\pi i t_j}|\asymp\|t_j\|`$, where $`\|\cdot\|`$ is distance to the nearest integer. Each $`2\|t_j\|`$ is uniform on the unit interval. For independent uniform variables $`U_j`$ on that interval and $`0\lt a\le1`$,
+```math
+ \Pr\left\{\prod_{j=1}^s U_j\le a\right\}
+       =a\sum_{i=0}^{s-1}\frac{(\ln(1/a))^i}{i!},
+```
+by integrating the density of the sum of the $`s`$ independent mean-one exponential variables $`-\ln U_j`$. The Haar volume at threshold $`W\le\epsilon`$ is therefore comparable to $`\sqrt\epsilon(\ln(1/\epsilon))^{s-1}`$ as $`\epsilon\downarrow0`$. Substitution proves (4).
