@@ -191,3 +191,5 @@ Likewise $`\ln|P(e^{it})|^2-2H`$ has the Fourier coefficients of $`-\sum_{j\ge1}
  \ln D_k(P)\ge 2kH+(2\varepsilon-\varepsilon^2)S_J-k\ln3 .
 ```
 Choose $`\varepsilon=\min(1,k/(4T_J))`$, using one for $`T_J=0`$. This gives $`\varepsilon S_J\le B`$. The Cauchy–Schwarz bound $`T_J\le\sqrt{J(J+1)S_J/2}\le J\sqrt{S_J}`$ now gives (14).
+
+For a slow original fair binary walk of width $`m`$ and native rank $`d`$, retain the modular differences with fair relative overlap below $`e^{-cd/2}`$. The log determinant of the retained Gram matrix $`G_{\mathrm{keep}}`$, minus $`2(m-d)H`$, recovers the limiting scattering integral to absolute error $`O(d e^{-cd/4})`$ as $`d\to\infty`$. Each retained residue contributes its conditional native second moment. [Determinant estimate and modular hypotheses](which-binary-differences-carry-the-native-covariance-determinant.md#fair-modular-overlaps-with-native-pair-labels).
