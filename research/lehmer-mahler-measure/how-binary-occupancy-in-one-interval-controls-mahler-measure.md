@@ -10,6 +10,8 @@ Fix $`h,\eta>0`$. A degree-independent constant $`C`$ in the following finite co
 
 This criterion also holds within the Salem class. The uniform occupancy hypothesis remains open. Two estimates below relate it to the size of the minimal polynomial on the unit circle and the traces of its folded roots.
 
+One nonzero integral recurrence of bounded Fourier interpolation norm on $`3d-1`$ consecutive sites would give the required occupancy bound for that unit. The converse estimate obtained from the native lattice loses a factor of $`\sqrt d`$. [Interpolation and the native Hankel determinant](what-bounded-fourier-interpolation-of-a-native-recurrence-forces.md#comparison-with-the-one-band-occupancy-criterion).
+
 ## Congruences between powers and their binary zonotopes
 
 For a power-stable $`\alpha`$, let $`H=\ln M(\alpha)`$ and let $`P_j`$ be the monic minimal polynomial of $`\alpha^j`$. Each has degree $`d`$ and $`\ln M(P_j)=jH`$. Write $`O_j=\mathbb Z[\alpha^j]`$, $`K_j=K_{2d}(\alpha^j)`$, $`S_j=S_{2d}(\alpha^j)`$ and $`L_j=d^{-1}\ln(K_j/|S_j|)`$ within this section. For a prime $`p`$ and integers $`s,a\ge1`$, set $`i=ap^{s-1}`$ and $`j=ap^s`$. Then
