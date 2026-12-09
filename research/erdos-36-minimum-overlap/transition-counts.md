@@ -9,7 +9,7 @@ Let $`f:[0,2]\to[0,1]`$ have integral one. Extend both colors by zero off the bo
 \qquad \sum_{i=0}^{500}(\mathbb E Z_i)^2>475.455.
 ```
 
-Here $`Z_i`$ is the spin mass on a randomly displaced cut cell in units of one cell. The grid describes averages of an arbitrary profile. The exact constant and feasibility at the trial peak remain open. Samar's December 7 theorem gives 0.38063623. The new ingredient is an integer constraint on disagreement at different distances along the same profile. [Samar's primary theorem](https://github.com/jsamar/erdos36-lower-bound-lean4/tree/6cd32947f50778308988f564845b4fe4eabb715a) · [Exact checker](check_transition_counts.py)
+Here $`Z_i`$ is the spin mass on a randomly displaced cut cell in units of one cell. The grid describes averages of an arbitrary profile. A subsequent [first-difference estimate](spectral-recovery.md) excludes this entire trial peak in an argument awaiting independent review. The exact constant remains open. Samar's December 7 theorem gives 0.38063623. The new ingredient is an integer constraint on disagreement at different distances along the same profile. [Samar's primary theorem](https://github.com/jsamar/erdos36-lower-bound-lean4/tree/6cd32947f50778308988f564845b4fe4eabb715a) · [Exact checker](check_transition_counts.py)
 
 ## A sharp bound across spatial scales
 
@@ -124,4 +124,4 @@ Run the command below with the unmodified `Leaf0Data.lean` from Samar's December
 python3 -I -O -B check_transition_counts.py /path/to/Leaf0Data.lean /path/to/c1b_lower_v4_joint
 ```
 
-The checker also integrates 2,592 step-profile comparisons at rational distances and reproduces 36 equality cases. As a rejection control, all same-grid scalar lag recoveries without (1) still admit the central overlap $`P/27`$ at the claimed peak. The present certificate leaves a surviving parameter interval at the higher trial peak. The new bound and scale inequalities have a written argument and rational author checks. Independent review is pending. [Exact checker](check_transition_counts.py) · [Campaign audit](review.md)
+The checker also integrates 2,592 step-profile comparisons at rational distances and reproduces 36 equality cases. As a rejection control, all same-grid scalar lag recoveries without (1) still admit the central overlap $`P/27`$ at the claimed peak. The transition-count argument alone leaves a surviving parameter interval at the higher trial peak. The new bound and scale inequalities have a written argument and rational author checks. Independent review is pending. [Exact checker](check_transition_counts.py) · [Campaign audit](review.md)
