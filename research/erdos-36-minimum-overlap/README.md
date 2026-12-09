@@ -24,6 +24,8 @@ A condition on the end colors and the visible red mass excludes another class of
 
 A second-order correction can lower a plateau even when every fixed mixture of the same exchange distances initially raises the peak. An 18-cell partition exhibits this behavior. For a family of centered partitions, the exact exchange range is one third of the outer run length at finite amplitude and one half at first order. [Criterion, sharp thresholds and scope](exchange-range.md) · [Exact replay](check_exchange_range.py)
 
+For any finite partition, allowing only exchange distances on a grid with q subdivisions per cell approximates the best unrestricted finite-amplitude peak within 1/q in normalized units. Rounding preserves feasibility, even when the exchange weights form a measure. [Uniform approximation theorem](exchange-grid.md) · [Exact replay](check_exchange_grid.py)
+
 ## The target and the choice of approach
 
 Partition the first $`2n`$ integers equally into $`A,B`$. Minimize over partitions the largest multiplicity of a signed difference $`a-b`$ with $`a\in A,b\in B`$. The limit of this minimum divided by $`n`$ is the sharp asymptotic guarantee. Erdős posed the problem in 1955 and restated it in §18 on printed p. 231 of his 1961 paper. The limit exists. It equals the infimum of the peak cross-correlation of measurable complementary densities on a length-two interval, each of mass one, extended by zero outside it. White credits Moser and Murdeshwar with the function problem, and Swinnerton-Dyer with the equivalence proved in Haugland's work. White states the formulation in equations (1.1) and (2.1). [Erdős](https://www.renyi.hu/~p_erdos/1961-22.pdf#page=11) · [Haugland](https://doi.org/10.1006/jnth.1996.0064) · [White](https://arxiv.org/pdf/2201.05704)
