@@ -8,7 +8,7 @@ Let $`W`$ be the width of the longest interval in $`N`$. Four consecutive maximi
 
 **Sharp range theorem.** For every $`0\lt r\le h`$, a range-$`r`$ exchange strictly lowers the negative one-sided peak exactly when $`r>W/4`$. A direction with strictly negative first variation at every negative contact exists exactly when $`r>W/2`$. If $`P\subseteq N`$, the same equivalences hold for the **full peak**. In particular, $`P\subseteq N`$ and $`W\lt4h`$ exclude finite attainment. The number and separation of plateaus are unrestricted.
 
-For independently placed plateaus, a second theorem reduces strict first-order descent with arbitrary real distances through $`h`$ to a finite test at the positive contacts and the negative run length. A 36-cell example shows that the two end ranges of the distance interval can both be insufficient at every amplitude. Enlarging either range by any positive amount permits a strict improvement. The results await independent mathematical review.
+For independently placed plateaus, a second theorem reduces strict first-order descent with arbitrary real distances through $`h`$ to a finite test at the positive contacts and the negative run length. For a longest run of four, the negative partners of the two middle shifts of each positive four-member run already suffice for strict descent. A 36-cell example shows that the two end ranges of the distance interval can both be insufficient at every amplitude. Enlarging either range by any positive amount permits a strict improvement. The results await independent mathematical review.
 
 ## Two convolution identities
 
@@ -64,6 +64,29 @@ Real distances project to neighboring integers with the same first variations at
 
 The word `1100000011111111100100010100` has $`n=14`$, $`m=7`$, $`h=2`$ and the same four maximizing magnitudes 5 through 8 on both signs. Every cell participates in a maximizing pair. Its sharp finite-amplitude and first-order thresholds are $`3/4`$ and $`3/2`$. For example $`a+V_{7/8}/3`$ has normalized peak $`125/252\lt1/2`$ at shifts $`\pm54/8`$.
 
+## The two middle shifts of a four-member run
+
+Assume the ends have opposite colors as above and no five consecutive shifts maximize. If the two middle shifts of **every positive four-member run** also maximize at their negatives, the single exchange
+```math
+a+\tfrac13 V_1+\tfrac1{36}V_{L-1}
+```
+has peak at most $`m-1/108`$. There is no matching requirement on shorter positive runs or on the outer members of a four-member run.
+
+More precisely, put $`d_j=a_j-a_{L-1-j}`$ for $`0\le j\lt L`$. The same improvement holds unless some positive maximizing run $`u,u+1,u+2,u+3`$ has at least one of the following patterns:
+```math
+\begin{aligned}
+c_{u-1}=m-1,\quad d_{u-1}=1,\quad d_{u+2}=-1,
+\\ \text{or}\qquad c_{u+4}=m-1,\quad d_u=1,\quad d_{u+3}=-1 .
+\end{aligned}
+```
+Write $`g=a+V_1/3`$. By the [five-count identity](four-consecutive-shifts.md#proof-of-the-three-shift-exclusion), at interior positive knots $`2\le k\le L-2`$ the numerator $`9C_g(k)`$ is the weighted sum of the counts at $`k-2,\ldots,k+2`$ with weights $`(1,2,3,2,1)`$ plus $`d_{k-2}-d_{k+1}`$. This correction is at most two. At $`k=1`$ the same upper bound on the boundary correction holds and the zero count already costs two in the weighted sum. No five consecutive counts equal $`m`$. To exceed $`9m`$ the weighted sum must lose exactly one, and both units of boundary correction are needed. A one-unit loss occurs only when one outer count is $`m-1`$ and the other four equal $`m`$. These are exactly the two displayed patterns, with excess $`1/9`$ at $`u+1`$ and $`u+2`$ respectively.
+
+For $`j`$ in that run, $`D(j)=c_j-c_{-j}\ge0`$ and $`D(j+1)-D(j)=d_j`$. In the first pattern $`D(u+2)=D(u+3)+1\ge1`$, and in the second $`D(u+1)=D(u)+1\ge1`$. Thus one of the middle shifts must lack its negative partner.
+
+In the absence of both patterns, every interior positive knot of $`g`$ has count at most $`m`$. At equality the boundary correction is at least one, since the weighted sum has a deficit. The exact endpoint-swap formula in the five-count proof shows that a transfer of size $`e`$ reduces this count by $`e(1-g_k+g_{L-1-k})\ge e/3`$. Indeed the original positive correction is at most $`b_{k+1}+a_{L-2-k}`$, and the endpoint coefficient is at least one third of this quantity. Other interior positive counts already miss by at least $`1/9`$ and cannot increase. Every interior negative count of $`g`$ misses by at least $`1/9`$ because its boundary correction vanishes. The endpoint move increases it by at most $`2e`$. At zero the previous estimate gives at most $`8m/9+2e-2e^2`$, and at the two extreme knots the product is at most $`(1-e)^2`$. Taking $`e=1/36`$ proves the claimed bound at all knots, and hence at all real shifts.
+
+For example, `1100000011111111010010011000` has positive maximizing shifts 2, 4, 5, 6, 7 and negative maximizing magnitudes 5, 6, 7, 8. Every cell participates in a maximizing pair. The partner at −4 is missing, but the two middle shifts of the positive four-member run have their partners. The displayed move lowers the normalized peak from $`1/2`$ to $`373/756`$, uniquely at −6.
+
 ## A separated pair that requires an intermediate distance
 
 On the 36-cell word `110100000001100011111101011111000100` the peak count is nine, at shifts 3 through 6 and −14 through −11. Every cell is an endpoint of a maximizing pair. Consider all nonnegative measures supported in $`[0,1]\cup[35,36]`$. At within-cell coordinate $`0\lt x\lt1`$ let $`p(x)=\int_{(0,1]}\mathbf1_{x\lt s}\,d\nu(s)`$ and $`e(x)=\int_{[35,36)}\mathbf1_{x\lt36-s}\,d\nu(s)`$. Both decrease weakly with $`x`$. Write $`p^*(x)=p(1-x)`$ and likewise for $`e`$. The vector added to the original cells at this coordinate is
@@ -91,9 +114,9 @@ The distance restriction is sharp at both ends. The native profile $`g_*=a+V_1/3
 
 ## Scope and verification
 
-Haugland and White establish the continuous setting. The [previous four-shift theorem](four-consecutive-shifts.md) left opposite solid ends with runs of four maximizing shifts on both signs. The range theorem excludes the case of reflected positive contacts and gives an exact short-range first-order test when the plateaus have independently placed centers. The [previous range thresholds](exchange-range.md) concern centered words with equal end colors and a different 40-cell example. The two example ratios here were already excluded as values of the limit by Haugland’s upper bound. The December 9 bounded check of the papers above, the [formal problem](https://google-deepmind.github.io/formal-conjectures/src/FormalConjectures/ErdosProblems/%C2%AB36%C2%BB/), the [bounds catalogue](https://teorth.github.io/optimizationproblems/constants/1b.html), the two permanent repo catalogues and the issue and review history found no matching range theorem. General finite attainment and the exact value of the constant remain open.
+Haugland and White establish the continuous setting. The [previous four-shift theorem](four-consecutive-shifts.md) left opposite solid ends with runs of four maximizing shifts on both signs. The middle-shift theorem excludes matched middles independently of all shorter runs. The range theorem gives sharp distances for reflected positive contacts and an exact short-range first-order test when the plateaus have independently placed centers. The [previous range thresholds](exchange-range.md) concern centered words with equal end colors and a different 40-cell example. The example ratios here were already excluded as values of the limit by Haugland’s upper bound. The December 9 bounded check of the papers above, the [formal problem](https://google-deepmind.github.io/formal-conjectures/src/FormalConjectures/ErdosProblems/%C2%AB36%C2%BB/), the [bounds catalogue](https://teorth.github.io/optimizationproblems/constants/1b.html), the two permanent repo catalogues and the issue and review history found no matching range theorem. General finite attainment and the exact value of the constant remain open.
 
-The standard-library [exact checker](check_opposite_end_exchanges.py) compares the convolution identities with direct full correlations on 352 profiles, checks the signed slope formulas on 1,275 boards and reproduces the example peaks, coefficient matrix and range extensions. These are author checks for the written arguments. [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1278) · [Structural review](https://github.com/1337isnot1337/solved-conjectures/pull/1308)
+The standard-library [exact checker](check_opposite_end_exchanges.py) compares the convolution identities with direct full correlations on 352 profiles, checks the signed slope formulas on 1,275 boards, certifies the middle-shift bound or its stated boundary pattern on all 17,386 qualifying red-left words through 18 cells, and reproduces the example peaks, coefficient matrix and range extensions. These are author checks for the written arguments. [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1278) · [Structural review](https://github.com/1337isnot1337/solved-conjectures/pull/1308)
 
 ```sh
 python3 -I -O -B check_opposite_end_exchanges.py

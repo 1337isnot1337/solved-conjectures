@@ -126,18 +126,75 @@ def peak_at(heights, denominator, maximum, lags):
     )
 
 
+def check_endpoints(a, active):
+    length = len(a)
+    endpoints = {
+        j
+        for k in active
+        for i in range(length)
+        if 0 <= i + k < length and a[i] and not a[i + k]
+        for j in (i, i + k)
+    }
+    require(len(endpoints) == length, "every cell participates in a maximizing pair")
+
+
+def four_run_correction(a):
+    length = len(a)
+    counts = correlate_heights(a, 1)
+    m = max(counts)
+    if longest_run(counts, m) > 4:
+        return 0, 0
+    d = [x - y for x, y in zip(a, reversed(a))]
+    overshoots = set()
+    for u in range(1, length - 3):
+        if all(at(counts, u + i) == m for i in range(4)):
+            if at(counts, u - 1) == m - 1 and d[u - 1] == 1 and d[u + 2] == -1:
+                require(at(counts, -u - 2) < m, "missing second middle partner")
+                overshoots.add(u + 1)
+            if at(counts, u + 4) == m - 1 and d[u] == 1 and d[u + 3] == -1:
+                require(at(counts, -u - 1) < m, "missing first middle partner")
+                overshoots.add(u + 2)
+    rounded = correlate_heights(exchanged(a, 3, [(1, 1)]), 3)
+    require(
+        {i + 1 - length for i, v in enumerate(rounded) if v > 9 * m} == overshoots,
+        "the two end-bit patterns characterize every overshoot",
+    )
+    if overshoots:
+        require(max(rounded) == 9 * m + 1, "one ninth overshoot at a bad knot")
+    else:
+        repaired = exchanged(a, 36, [(1, 12), (length - 1, 1)])
+        require(max(correlate_heights(repaired, 36)) <= 1296 * m - 12, "one over 108 repair")
+    return 1, int(bool(overshoots))
+
+
+def check_middle_shifts():
+    cases = exceptions = 0
+    for length in range(2, 19, 2):
+        for red in combinations(range(1, length - 1), length // 2 - 1):
+            a = [0] * length
+            for j in (0, *red):
+                a[j] = 1
+            case, exception = four_run_correction(a)
+            cases += case
+            exceptions += exception
+    require((cases, exceptions) == (17386, 46), "exhaustive four-run condition counts")
+    a = list(map(int, "1100000011111111010010011000"))
+    active = [-8, -7, -6, -5, 2, 4, 5, 6, 7]
+    peak_at(a, 1, 7, active)
+    check_endpoints(a, active)
+    peak_at(exchanged(a, 36, [(1, 12), (27, 1)]), 36, 8952, [-6])
+    require(four_run_correction(a) == (1, 0), "middle partners suffice")
+    hard = list(map(int, "110100000001100011111101011111000100"))
+    require(four_run_correction(hard) == (1, 1), "separated boundary-pattern control")
+    print(
+        f"Checked the exact overshoot condition on {cases} short words, including {exceptions} overshoots."
+    )
+
+
 def examples():
     paired = list(map(int, "1100000011111111100100010100"))
     peak_at(paired, 1, 7, [-8, -7, -6, -5, 5, 6, 7, 8])
-    contacts = [k for k in range(-8, 9) if 5 <= abs(k) <= 8]
-    vertices = {
-        j
-        for k in contacts
-        for i in range(len(paired))
-        if 0 <= i + k < len(paired) and paired[i] and not paired[i + k]
-        for j in (i, i + k)
-    }
-    require(len(vertices) == len(paired), "the paired example passes the endpoint test")
+    check_endpoints(paired, [-8, -7, -6, -5, 5, 6, 7, 8])
     moved = exchanged(subdivide(paired, 8), 3, [(7, 1)])
     peak_at(moved, 3, 500, [-54, 54])
     require(Fraction(500, 8 * 9 * 14) == Fraction(125, 252), "paired normalized peak")
@@ -146,14 +203,7 @@ def examples():
     length = len(a)
     active = [-14, -13, -12, -11, 3, 4, 5, 6]
     peak_at(a, 1, 9, active)
-    endpoints = {
-        j
-        for k in active
-        for i in range(length)
-        if 0 <= i + k < length and a[i] and not a[i + k]
-        for j in (i, i + k)
-    }
-    require(len(endpoints) == length, "the separated example passes the endpoint test")
+    check_endpoints(a, active)
     left = [a[max(0, i - 1)] - a[i] for i in range(length)]
     right = [a[min(length - 1, i + 1)] - a[i] for i in range(length)]
     vectors = [left, right, [-1] + [0] * (length - 1), [0] * (length - 1) + [1]]
@@ -219,4 +269,5 @@ def examples():
 
 if __name__ == "__main__":
     short_boards()
+    check_middle_shifts()
     examples()
