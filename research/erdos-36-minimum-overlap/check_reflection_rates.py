@@ -204,6 +204,22 @@ def check_symmetric_and_failed_rate():
     require(competitor == competitor[::-1] and
             moved_peak(competitor,8) == (Fraction(501,1088),[-1,1]), "finite symmetric comparison")
 
+    palindrome = list(map(int,"1110111000001001000001110111"))
+    native = columns(palindrome)
+    odd = [odd_column(palindrome,j) for j in range(1,28)]
+    _, _, peak, pos, neg = data(palindrome)
+    require(palindrome == palindrome[::-1] and peak == 6 and pos == neg == [2,3,5,7,8,9,12]
+            and endpoint_counts(palindrome,pos+[-j for j in neg]) == (14,14),
+            "palindromic three-knot runs and all endpoints")
+    sigma, w = reflection_parts(palindrome)
+    require(not any(w) and autocorrelation(sigma,2) == 2, "positive curvature on whole chord")
+    require(expansions(native,[])[0] == 13 and expansions(odd,[])[0] == 14, "full parity spaces")
+    step = [s+t for s,t in zip(native[0],native[2])]
+    require(slopes(gradients(palindrome,pos),step) == [-3,-14,-4,-4,-2,-5,-12],
+            "strict decrease at every old magnitude")
+    require(moved_peak([4*a+h for a,h in zip(palindrome,step)],4)
+            == (Fraction(93,224),[-5,5]), "ordinary distances one and three")
+
 
 if __name__ == "__main__":
     binary, fractional = check_fractional_identities()
@@ -219,4 +235,4 @@ if __name__ == "__main__":
     check_symmetric_and_failed_rate()
     print(f"Reflection identity on {binary} binary words and incidence on {fractional} fractional parents.")
     print(f"Constructed {positive} rational covariance certificates and {obstructed} residue obstructions.")
-    print("Verified the 30-cell ordinary exchange and five dilations, symmetric descent and the failed rate test.")
+    print("Verified the 30-cell ordinary exchange and five dilations, symmetric descent, and obstructions to infinitesimal and finite reflection mixing.")
