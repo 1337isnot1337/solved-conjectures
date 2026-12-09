@@ -61,6 +61,8 @@ Indeed the matrix pairing for the expanding phases has real part at least $`3N^2
 
 ## Polynomial growth of exterior coefficients
 
+For the expanding conjugates of a single algebraic unit, bounded compact variation forces a stronger lower bound. With a fixed number of expanding conjugates, the logarithm of one plus the total exterior amplitude grows at least as the square of $`\ln(1/h)`$ for small $`h`$. [The squared-logarithmic estimate](squared-logarithmic-exterior-cost-of-integral-recurrences.md).
+
 The same qualitative gap holds if $`\|\nu\|_{\rm TV}\le K`$ and $`\sum_i |a_i|\le H h^{-A}`$ for fixed $`K,H,A,R`$, with $`A\ge0`$. To verify this for $`0<h<1`$, put $`\epsilon=h^{1/(R+1)}`$. The box argument gives $`1\le m\ll_R\epsilon^{-R}`$ such that every $`m`$th-powered argument is $`O(\epsilon)`$. Then $`mh\ll_R\epsilon`$, so $`|\beta_i^m-1|\ll_R\epsilon`$ for all $`i`$.
 
 Choose an integer $`d>(R+1)A`$. Apply the integral forward difference $`(S^m-1)^d`$, with $`S`$ the index shift, to the original integer sequence. This multiplies the compact measure by $`(z^m-1)^d`$, giving norm at most $`2^d K`$. Each expanding coefficient is multiplied by $`(\beta_i^m-1)^d`$, retaining its distinct base and remaining nonzero. Their total magnitude is now $`O_{R,d}(Hh^{d/(R+1)-A})`$. The proved theorem rules out any sequence with $`h\to0`$ under the stated bounds.
