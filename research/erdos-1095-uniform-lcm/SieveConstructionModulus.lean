@@ -1,3 +1,4 @@
+import SieveBlockGeometry
 import Erdos1095.Arithmetic.Lcm
 
 set_option autoImplicit false
@@ -5,21 +6,6 @@ set_option autoImplicit false
 open scoped BigOperators
 
 namespace ErdosSelfridgeInterval
-
-/-- The four integer parameters of a finite multiplier-sieve block. -/
-structure SieveBlock where
-  lower : Nat
-  upper : Nat
-  cutoff : Nat
-  omittedAbove : Nat
-
-/-- The range and separation inequalities tested before the prime sums in `bridge.py`. -/
-def SieveBlock.Geometry (block : SieveBlock) : Prop :=
-  let a := block.lower
-  let b := block.upper
-  let y := block.cutoff
-  let z := block.omittedAbove
-  3 ≤ y ∧ y < z ∧ z < a ∧ a ≤ b ∧ b < 2 * z ∧ 2 * b < y * y ∧ 2 * (b - z + 1) < z
 
 namespace SieveBlock
 

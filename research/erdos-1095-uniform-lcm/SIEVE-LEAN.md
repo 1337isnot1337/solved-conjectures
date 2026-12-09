@@ -1,6 +1,6 @@
 # Lean verification of the finite-sieve construction and witness
 
-[SieveConstructionModulus.lean](SieveConstructionModulus.lean) defines the small and omitted prime products directly from the intervals in the [written proof](PROOF.md). It verifies that the omitted product divides the interval LCM and that the construction modulus is positive. It proves that the modulus contains an extra power of every small prime, has exponent one at each retained prime, and is coprime to every omitted prime.
+[SieveConstructionModulus.lean](SieveConstructionModulus.lean) uses the [shared block geometry](SieveBlockGeometry.lean) and defines the small and omitted prime products directly from the intervals in the [written proof](PROOF.md). It verifies that the omitted product divides the interval LCM and that the construction modulus is positive. It proves that the modulus contains an extra power of every small prime, has exponent one at each retained prime, and is coprime to every omitted prime.
 
 [SieveWitnessFromMultiplier.lean](SieveWitnessFromMultiplier.lean) proves that a positive multiplier within the product budget yields an Erdős–Selfridge witness if it avoids binomial divisibility at every prime above the cutoff and at most the index. The proof establishes both strict size bounds and excludes the small primes. Showing that every finite block has a multiplier satisfying those premises remains a separate step.
 
@@ -66,7 +66,7 @@ for module in $modules; do
   file="Erdos1095/$module"
   lean -j1 -R "$yang" -o "$build/$file.olean" "$yang/$file.lean"
 done
-for module in SieveConstructionModulus SieveWitnessFromMultiplier; do
+for module in SieveBlockGeometry SieveConstructionModulus SieveWitnessFromMultiplier; do
   lean -DwarningAsError=true -j1 -R "$src" -o "$build/$module.olean" "$src/$module.lean"
 done
 leanchecker -v SieveConstructionModulus SieveWitnessFromMultiplier
