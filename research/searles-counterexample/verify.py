@@ -6,6 +6,7 @@ from pathlib import Path
 
 WEIGHTS = (35, 73, 96, 143, 192, 402, 420, 804)
 WEIGHT_100 = (6, 12, 24, 33, 48, 96, 98, 100)
+TOTAL_355 = (6, 12, 16, 24, 32, 64, 67, 134)
 FULL = (1 << len(WEIGHTS)) - 1
 
 
@@ -68,7 +69,8 @@ def verify_chamber(weights, witness_file):
 def verify():
     verify_chamber(WEIGHTS, "witnesses.csv")
     verify_chamber(WEIGHT_100, "minimum-witnesses.csv")
-    print("Both vectors have 256 distinct subset sums, 35 flippable pairs, 35 distinct representable flips.")
+    verify_chamber(TOTAL_355, "minimum-total-witnesses.csv")
+    print("All three vectors have 256 distinct subset sums and 35 representable flips.")
     print("The eight-weight chamber has 35 facets. F_9 = 34.")
 
 

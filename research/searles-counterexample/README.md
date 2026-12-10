@@ -37,6 +37,16 @@ c++ -O3 -std=c++20 verify_minimum.cpp -o /tmp/searles-minimum
 
 The replay takes several minutes. It establishes minimality in the largest integer weight. The accompanying [Lean certificate in MathProofs](https://github.com/farilyaz/MathProofs/blob/8e7524bb73f5db54c72600bf26d83030939206ca/conjectures/searles-counterexample/SearlesCertificate.lean) checks the weight-100 witness and its walls.
 
+## Minimum total integer weight
+
+The smallest total of the eight positive integer weights in a counterexample is **355**. Up to relabelling, **6, 12, 16, 24, 32, 64, 67, 134** is the only vector with total at most 355 violating either bound. It also has 35 flippable pairs and 35 facets, with each flip checked by the [integer certificates](minimum-total-witnesses.csv).
+
+The total-cap mode uses the same subset-sum and adjacency checks. Starting a suffix of length $r$ with $w$ costs at least $rw+r(r-1)/2$, so the search skips suffixes whose minimum feasible sum exceeds the remaining budget. The program checks 1,148,957 complete vectors under the cap and reports this single counterexample.
+
+```sh
+/tmp/searles-minimum --total 355
+```
+
 ## Discovery and review status
 
 The example arose from a search over six-weight circular residue orders, followed by lifting a residue pattern to an ordinary subset-sum order with two binary weights. The exact certificate is independent of the search. This is a research submission pending independent review. Searches of the upstream catalogue, the primary-source identifier, and the conjecture name did not identify an earlier match for this counterexample.
