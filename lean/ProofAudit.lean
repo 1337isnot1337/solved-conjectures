@@ -13682,7 +13682,10 @@ run_cmd do
     `BressoudGoulden.family_coeff_symm,
     `FtzGamma.main,
     `FtzGamma.group_gammaNonneg,
-    `FtzGamma.Cone.gammaNonneg]
+    `FtzGamma.Cone.gammaNonneg,
+    `LiangSlicePeriod.bulk_formula_and_failure,
+    `LiangSlicePeriod.exact_periods,
+    `LiangSlicePeriod.not_diagonalPeriod_five]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -1,5 +1,9 @@
 # History
 
+## 10 December 2026 — Lean verification of Liang’s slice-period counterexample
+
+The refutation of Liang’s Conjecture 4.3 now has a complete Lean proof of the fixed-heap-two slice formula, the period-five failure and the least periods 4 and 5, contributed by [@Jaaaayden](https://github.com/Jaaaayden). The all-three-heap supplement keeps written-proof status. [Lean scope](results/liang-slice-period/README.md#lean-verification).
+
 ## 8 December 2026 — Window moments for Erdős’s minimum overlap problem
 
 Records the reviewed reconstruction of a balanced profile from degree-two moment tables, with an explicit convergence rate, and the two-prefix exclusion for three published mixtures. The exact minimum-overlap constant remains open. [Proof and review](results/erdos-36-minimum-overlap/)
