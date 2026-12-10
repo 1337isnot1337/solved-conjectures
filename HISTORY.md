@@ -36,6 +36,10 @@ Disproves Conjecture 4.9(i) of Luis Ferroni and Akihiro Higashitani ([arXiv:2307
 
 Proves Conjecture 1.3 of Ankita Parashar ([arXiv:2611.35876](https://arxiv.org/abs/2611.35876)) in full generality: for every $`n\ge2`$, every even or odd $`\ell\ge2`$, every finite commutative local principal ideal ring $`\mathcal{O}_\ell`$, and every torus character $`\chi`$, the principal series representation $`\mathop{\mathrm{Ind}}_B^{\mathrm{GL}_n(\mathcal{O}_\ell)}(\chi)`$ contains a unique irreducible regular constituent, occurring with multiplicity one. The proof is self-contained, yields an explicit Clifford-theoretic construction and closed-form dimension formula, passed independent adversarial review, and is backed by exact integer and cyclotomic-ring checks across 19 group families. Ranked 56 (tied with Fu–Tang–Han–Zeng and Claesson–Dukes–Steingrímsson). Closes issue #1287. [Result](results/parashar-gln-regular-principal-series/) · [Proof](results/parashar-gln-regular-principal-series/PROOF.md) · [Review](results/parashar-gln-regular-principal-series/REVIEW.md).
 
+## 6 December 2026 — Conditional factor counts and cycle bounds for Féray’s permutation word
+
+Lean verifies the word identity and counts the ordered permutation pairs producing each pair of factors after fixing the conjugacy class of στ. It also verifies the exponential cycle moment of a uniform permutation and bounds the probability that either factor of the original word exceeds its cycle cutoff. The representation-theoretic mixing proof, sharp total-variation asymptotic and two cycle limits remain written results. [Lean theorems and independent review](results/feray-conjugate-power-word/FORMALIZATION.md).
+
 ## 6 December 2026 — Erdős–Sauer asymptotic attribution
 
 The [partial-result note](docs/erdos-sauer-research.md#leading-asymptotic-from-earlier-work) now derives the leading asymptotic from the earlier integral-cover and packing theorems and identifies the large-uniformity overlap with Guruswami and Sandeep. The note retains its explicit coefficients and its exact bounded-overlap argument. [Open conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/72).
