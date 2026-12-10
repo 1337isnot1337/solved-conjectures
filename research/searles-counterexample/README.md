@@ -24,6 +24,19 @@ For each flip, the original and new weight vectors lie strictly on the same side
 PYTHONDONTWRITEBYTECODE=1 python3 verify.py
 ```
 
+## Smallest possible largest integer weight
+
+The weights **6, 12, 24, 33, 48, 96, 98, 100** give another chamber with 35 flippable pairs and 35 facets. The same Python verifier checks its [35 representable flips](minimum-witnesses.csv).
+
+Among all positive integer eight-weight vectors with largest entry at most 100, this is the only counterexample up to permutation. The [exhaustive C++ checker](verify_minimum.cpp) keeps sorted weight prefixes with distinct subset sums. Appending a weight translates the set of existing sums by that weight. Any intersection with the original set gives a tie that persists in every extension. The checker also drops prefixes whose highest feasible total is below 255, since 256 distinct integer subset sums require at least that total. For each of the 56,911 completed vectors, it counts every translated adjacency by cancelling the common atoms and tests whether each disjoint pair has as many adjacencies as possible common translates. Only the displayed vector has more than 34 flippable pairs. Proposition 1 of the original paper bounds each chamber's facet count by its flippable-pair count, so the same exclusion applies to facets.
+
+```sh
+c++ -O3 -std=c++20 verify_minimum.cpp -o /tmp/searles-minimum
+/tmp/searles-minimum 100
+```
+
+The replay takes several minutes. It establishes minimality in the largest integer weight. The accompanying [Lean certificate in MathProofs](https://github.com/farilyaz/MathProofs/blob/8e7524bb73f5db54c72600bf26d83030939206ca/conjectures/searles-counterexample/SearlesCertificate.lean) checks the weight-100 witness and its walls.
+
 ## Discovery and review status
 
 The example arose from a search over six-weight circular residue orders, followed by lifting a residue pattern to an ordinary subset-sum order with two binary weights. The exact certificate is independent of the search. This is a research submission pending independent review. Searches of the upstream catalogue, the primary-source identifier, and the conjecture name did not identify an earlier match for this counterexample.
