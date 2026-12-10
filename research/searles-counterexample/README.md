@@ -47,6 +47,10 @@ The total-cap mode uses the same subset-sum and adjacency checks. Starting a suf
 /tmp/searles-minimum --total 355
 ```
 
+## Related seven-weight bounds
+
+A separate [exact chamber enumeration](https://github.com/farilyaz/MathProofs/blob/1dac95467415e9eb9d8f866f9447f406326c6071/conjectures/searles-counterexample/CARDINALITY.md) gives a sharp maximum of 13 flippable pairs and 13 facets for seven positive real weights whose strict subset-sum order is grouped by cardinality. The same report excludes counterexamples among all seven-weight positive integer vectors capped at 100. The unrestricted seven-weight case remains open here.
+
 ## Discovery and review status
 
 The example arose from a search over six-weight circular residue orders, followed by lifting a residue pattern to an ordinary subset-sum order with two binary weights. The exact certificate is independent of the search. This is a research submission pending independent review. Searches of the upstream catalogue, the primary-source identifier, and the conjecture name did not identify an earlier match for this counterexample.
