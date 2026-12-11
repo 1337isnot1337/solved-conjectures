@@ -51,7 +51,7 @@ For two disjoint selected edges mark one neighbor of $`x`$ on each. If the marks
 
 Consider a sequence satisfying the edge hypothesis and $`k\le n^2/8+o(n^2)`$. We recall how [P, Sections 5, 6 and 8] reduces this case to nearly regular graphs.
 
-The variance of the normalized degrees $`d(v)/n`$ tends to zero. Indeed, otherwise take a subsequence with variance at least $`v>0`$. Apply [P, Lemma 4.1] deleting $`o(n^2)`$ edges (by a diagonal choice of its parameter) to get $`H`$ in which any two distinct edges in a common closed seven-walk are compatible in $`G`$. Put $`q=e(H)/n^2`$ and $`z_i=d_H(i)/n-2q`$. The variance $`V=\sum_i z_i^2/n`$ is still at least $`v/2`$ eventually, by boundedness and the $`o(1)`$ mean change in normalized degrees. Use weights $`w_i=(1+\lambda z_i)/n`$ for small fixed $`0\lt\lambda\lt1`$. They sum to one, and
+The variance of the normalized degrees $`d(v)/n`$ tends to zero. Indeed, otherwise take a subsequence with variance at least $`v>0`$. Apply the [spectral cleaning proof](CLEANING.md) of [P, Lemma 4.1], deleting $`o(n^2)`$ edges to get $`H`$ in which any two distinct edges in a common closed seven-walk are compatible in $`G`$. Put $`q=e(H)/n^2`$ and $`z_i=d_H(i)/n-2q`$. The variance $`V=\sum_i z_i^2/n`$ is still at least $`v/2`$ eventually, by boundedness and the $`o(1)`$ mean change in normalized degrees. Use weights $`w_i=(1+\lambda z_i)/n`$ for small fixed $`0\lt\lambda\lt1`$. They sum to one, and
 
 ```math
 Q=\sum_{ij\in E(H)}w_iw_j

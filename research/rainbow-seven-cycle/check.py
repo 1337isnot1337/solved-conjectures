@@ -51,27 +51,84 @@ def check_pair(edges, first, second):
     raise AssertionError((first, second))
 
 
-def cutoff():
-    # Evaluate the exact probabilities at grid points, including ties.
+def density():
     from fractions import Fraction as F
+    for i in range(1, 50):
+        s = F(i, 100)
+        a, v, c = s * (1 - s), s**2, 1 - 2*s
+        q = c**2 / 2 + a**2 + v**2 + 2*a*c + 2*a*v
+        assert q == F(1, 2) - 3*s**2 + 4*s**3
+        u = 2*v
+        defect = F(1, 2) - q - u + u**2
+        assert defect == (s * (1 - 2*s))**2
+        assert u * (u + s*(1 - 2*s)) / 2 == a*v + v**2 == s**3
+    print("The five-clique construction attains the scalar bound at 49 densities.")
 
-    grid = [F(i, 80) for i in range(81)]
-    for p in grid[40:-1]:
-        b = 1 - p
 
-        def cdf(x):
-            if not x or x == 1:
-                return x
-            if x <= F(1, 2):
-                return 4 * b**2
-            return min(1, b**2 / (x * (1 - x)))
+def core_checks():
+    """Enumerate small weighted walk graphs and optimize the cut clique directly."""
+    n = 5
+    vertices = range(n)
+    full = (1 << n) - 1
+    subsets = range(full + 1)
+    members = [[i for i in vertices if s >> i & 1] for s in subsets]
+    edges = list(combinations(vertices, 2))
+    cases = nonzero = tight = 0
+    # A loop at a type models a clique of clones in the dense limit,
+    # counting its mass squared over two. Also test ordinary simple graphs.
+    for bits, loops in product(range(1 << len(edges)), (False, True)):
+        adj = [int(loops) << i for i in vertices]
+        for k, (i, j) in enumerate(edges):
+            if bits >> k & 1:
+                adj[i] |= 1 << j
+                adj[j] |= 1 << i
+        neigh = [0] * (full + 1)
+        for s in subsets:
+            for i in members[s]:
+                neigh[s] |= adj[i]
+        two = [neigh[a] for a in adj]
+        three = [neigh[a] for a in two]
+        joint = [s for s in subsets if s and
+                 all(s & two[i] & three[i] == s for i in members[s])]
+        if not joint:
+            continue
+        cliques = [s for s in subsets if
+                   all(s & (two[i] | three[i] | (1 << i)) == s for i in members[s])]
+        for weights in ((1, 1, 1, 1, 1), (1, 3, 2, 5, 2)):
+            mass = [sum(weights[i] for i in m) for m in members]
 
-        values = [cdf(x) for x in grid]
-        assert sorted(values) == values
-        for x in grid:
-            assert x * (1 - x) * cdf(1 - x) <= b**2
-            assert x * (1 - x * cdf(x)) <= p**2
-    print("The two expected loss bounds hold on 3,240 rational cases.")
+            def twice_missing(s):
+                return sum(weights[i] * mass[s & ~adj[i]] for i in members[s])
+
+            m = max(mass[j] for j in joint)
+            maxima = [j for j in joint if mass[j] == m]
+            D2 = twice_missing(full) - 2*m*(mass[full] - m)
+            assert D2 >= 0
+            for core in subsets:
+                if not any(core & j == j for j in maxima):
+                    continue
+                free = full ^ core
+                u, f = mass[free], mass[core] - m
+                h2 = twice_missing(core) - 2*m*f
+                b2 = twice_missing(free)
+                assert h2 >= 0
+                # Exhaustively choose the clique, without simulating clocks.
+                p = [weights[i] * max(0, mass[core & adj[i]] - f)
+                     for i in vertices]
+                loss = min(sum(p[i] for i in members[free & ~s]) for s in cliques)
+                assert 8*loss**2 <= h2*u**2
+                assert 4*loss**2 <= h2*b2
+                assert 2*max(0, 2*loss - b2)**2 <= u**2 * D2
+                for i in members[free]:
+                    rivals = free & ~(two[i] | three[i] | (1 << i))
+                    a = max(0, mass[core & adj[i]] - f)
+                    b = max(0, mass[core & neigh[rivals]] - f)
+                    assert 2*a*b <= h2
+                cases += 1
+                nonzero += int(loss > 0)
+                tight += int(any(j & free for j in maxima))
+    assert nonzero and tight
+    print(f"Checked {cases} cores, {nonzero} with positive loss and {tight} with a tight enlargement.")
 
 
 def templates():
@@ -114,5 +171,6 @@ def templates():
 
 if __name__ == "__main__":
     arithmetic()
-    cutoff()
+    density()
+    core_checks()
     templates()
