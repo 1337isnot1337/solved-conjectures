@@ -63,15 +63,28 @@ Thus one can extend any finite cactus at any chosen vertex by adding
 all sufficiently large numbers of triangles there. Rosa's conjecture
 for arbitrary triangular cacti remains open in this work.
 
+## Further work on Rosa
+
+The [simultaneous attachment theorem](distributed.md) treats any
+triangular cactus with $`r`$ triangles. Add new triangles at any
+of its vertices, each with two fresh vertices. The predicted
+labelling exists whenever one vertex receives at least
+$`2\,200r`$ additions. The numbers added elsewhere are arbitrary.
+The [separate checker](check_distributed.py) verifies 1,488 complete
+labellings with attachments at several vertices. This further
+partial theorem belongs to the research campaign on unrestricted
+Rosa.
+
 ## Reproduce the checks
 
 In this directory, run the following commands with Python 3.12 or
-later and assertions enabled. Both scripts use only the standard
+later and assertions enabled. All three scripts use only the standard
 library.
 
 ```sh
 python3 -B check.py
 python3 -B check_linear.py
+python3 -B check_distributed.py
 ```
 
 * [Configuration and pivot checks](check.py) grow all 23,261
