@@ -1,4 +1,4 @@
-"""Finite checks for the cube-section proof. Run with Python 3.12+."""
+"""Finite checks for the digit-change proofs. Run with Python 3.12+."""
 
 from fractions import Fraction
 from itertools import combinations
@@ -14,6 +14,45 @@ def distance(t):
     return abs(t - round(t))
 
 
+def local_norm(n, base):
+    """Product of p-adic absolute values over the primes dividing base."""
+    require(n != 0, "zero difference")
+    factor = 1
+    while (d := gcd(n, base)) > 1:
+        n //= d
+        factor *= d
+    return Fraction(1, factor)
+
+
+def line(records, x, tag):
+    """Test the height and the three products on a vertical section."""
+    _, b, c = tag
+    cuts = sorted((lo[1], 1 / (x * lo[2]), lo, xi)
+                  for xi, lo, hi in records if lo[0] < x < hi[0])
+    if len(cuts) < 2:
+        return 0
+    require(all(top <= lower for (_, top, _, _), (lower, _, _, _) in zip(cuts, cuts[1:])), tag)
+    span = cuts[-1][1] / cuts[0][0]
+    corners = [lo for _, _, lo, _ in cuts]
+    scale = max(lo[0] for lo in corners) * max(lo[1] for lo in corners)
+    scaled = [(xi - cuts[0][3]) * scale for _, _, _, xi in cuts]
+    require(all(t.denominator == 1 for t in scaled), tag)
+    common = gcd(*map(int, scaled))
+    vector = [int(t) // common for t in scaled]
+    require(max(map(abs, vector)) <= span, tag)
+
+    bound = actual = 1
+    for k, base in enumerate((b, c, None)):
+        root = min(range(len(cuts)), key=lambda i: corners[i][k])
+        for i, t in enumerate(vector):
+            if i != root:
+                delta = t - vector[root]
+                actual *= abs(delta) if base is None else local_norm(delta, base)
+                bound *= corners[i][k]
+    require(actual <= bound, tag)
+    return 1
+
+
 def rectangle(a, b, c, height=8, rows=12):
     """Compare exact nearest-integer data with the boxes, in exponentiated coordinates."""
     tag = (a, b, c)
@@ -23,7 +62,7 @@ def rectangle(a, b, c, height=8, rows=12):
                for (h, j), t in grid.items() if 4 * distance(t) < 1}
     hits = set()
     charged = set()
-    boxes = []
+    records = []
     for xi in centers:
         u = max(h for h in range(1, height + 1) if xi.numerator % b**h == 0)
         v = min(j for j in range(rows) if c**j % xi.denominator == 0)
@@ -31,7 +70,7 @@ def rectangle(a, b, c, height=8, rows=12):
         factor = 1 / prod(lo)
         hi = tuple(t * factor for t in lo)
         require(factor > 1 and hi[0] < 1, tag)
-        boxes.append((lo, hi))
+        records.append((xi, lo, hi))
         for j in range(v, rows):
             for h in range(u, 0, -1):
                 z = Fraction(b**h, c**j)
@@ -48,7 +87,7 @@ def rectangle(a, b, c, height=8, rows=12):
                 if 4 * b * c * distance(t) < 1:
                     require(z > lo[2] * b * c, tag)
     require(hits == {key for key, t in grid.items() if 4*distance(t) < 1}, tag)
-    for (lo, hi), (lo2, hi2) in combinations(boxes, 2):
+    for (_, lo, hi), (_, lo2, hi2) in combinations(records, 2):
         require(any(x >= z or w >= y for x, y, w, z in zip(lo, hi, lo2, hi2)), tag)
     if (b, c) == (2, 3):
         counts = {}
@@ -62,7 +101,8 @@ def rectangle(a, b, c, height=8, rows=12):
             key = (h - d, j)
             counts[key] = counts.get(key, 0) + 1
         require(max(counts.values()) <= 4, tag)
-    return len(boxes)
+    lines = sum(line(records, Fraction(b + 1, 2 * b**h), tag) for h in range(1, height+1))
+    return len(records), lines
 
 
 def section(t, r):
@@ -77,17 +117,19 @@ def section(t, r):
 
 
 if __name__ == "__main__":
-    trials = boxes = sections = 0
+    trials = boxes = lines = sections = 0
     for b in range(2, 8):
         for c in range(2, 8):
             if gcd(b, c) != 1:
                 continue
             for a in range(1, 65):
                 if a % b:
-                    boxes += rectangle(a, b, c)
+                    count, tested = rectangle(a, b, c)
+                    boxes += count
+                    lines += tested
                     trials += 1
     for r in range(1, 22):
         for numerator in range(8*r + 2):
             section(Fraction(numerator, 4), r)
             sections += 1
-    print(f"{trials} rectangles, {boxes} cubes, {sections} section areas checked.")
+    print(f"{trials} rectangles, {boxes} cubes, {lines} vertical sections, {sections} section areas checked.")
