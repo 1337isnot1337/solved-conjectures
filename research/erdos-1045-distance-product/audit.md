@@ -55,3 +55,37 @@ is strictly below one for $`1\lt k\lt n/2`$. At a half-turn the excess vanishes.
 The numerical cross-check tests the stronger inequality retaining this
 factor, along with random chains, including intermediate radii above and
 below the straight interpolation. It is a floating-point diagnostic.
+
+## Effective bound and additional checks
+
+The [large-order argument](large-orders.md) builds on Hu's Lemmas 2.1–2.3
+and the associated use of the square root of the exterior derivative.
+The estimate on the missing area uses a weighted coefficient norm of the
+square of that series. We use the logarithmic capacity identity from
+[Saff's survey, Theorem 3.5](https://www.math.vanderbilt.edu/saffeb/texts/230.pdf)
+and prove the needed constant-width and support identities in the note.
+The [angular transport estimate](transport.md) compares continuous Fourier
+energy with the discrete regular-polygon deficit. It controls an average
+over the angular mesh without a lower bound on the smallest gap.
+
+I repeated the search for effective cutoffs, including Hu's theorem,
+the product of distances for odd polygons, and the problem number,
+and checked [this numerical project](https://github.com/epistemologist/erdos1045).
+I found no comparable reported cutoff in the bounded screen. This is a
+quantitative improvement on the previously proved eventual theorem.
+
+The [rational checks](check_constants.py) cover the numerical margins
+in the area, centering, interpolation, pair and final quadratic estimates.
+They do not check the analytic steps. I also tested the transport bounds
+on 836 sample meshes of sizes 3 through 213, including very unequal gaps.
+These floating-point tests used the first $`12n`$ positive frequencies
+and can only give a diagnostic. The proof treats all frequencies.
+
+In the proof audit I checked the orientation of the translated intervals
+in the sine product, the zero-length outcome when rounding, the
+Jacobian of the support-to-polar change of variables at corners and the
+normalization of the short and long pair sums. The bound on the second
+harmonic uses the diameter inequality for each almost opposite pair.
+Only this last part needs the odd indexing. No exhaustive check of the
+remaining orders is claimed. There is no independent review or Lean
+formalization of this argument.

@@ -1,0 +1,574 @@
+# An effective odd-order bound for the diameter problem
+
+**Written argument under review.** For every odd $`n\ge100\,000`$, among
+$`n`$ points in the plane of diameter at most two, the maximum of the
+ordered product of distances is
+
+```math
+n^n\sec(\pi/(2n))^{n(n-1)}.
+```
+
+Only a regular polygon attains it, up to isometry and relabelling.
+This proves a range of [Cambie, Decadt, Dong, Hu and Tang, Conjecture 4(i)](https://arxiv.org/pdf/2603.07088).
+The remaining odd orders are outside the scope of this argument.
+[Boyang Hu](https://github.com/Rogerhu12/Erdos1045/blob/278303faeaad3d74b9e6eac8a82e2fe51e390a28/paper/Erdos1045.pdf)
+already proves the eventual theorem with threshold $`2^{100\,000\,000}`$.
+We use his circular regularization, the square root of the exterior
+derivative and the sharp perimeter comparison. The argument below uses
+an area estimate and [an angular transport inequality](transport.md)
+to work without individual relative gap bounds.
+
+Write $`\sigma`$ for normalized Lebesgue measure on the circle, write
+$`\langle\ \rangle`$ for the mean over the $`n`$ indices and put
+$`h=\pi/n`$, $`R=\sec(h/2)`$. All finite decimals in the estimates are
+rational numbers.
+
+## 1. Area of the hull
+
+A maximum exists by compactness after pinning one point. The regular
+polygon of circumradius $`R`$ has diameter two, and its ordered product
+is $`n^n R^{n(n-1)}`$ by the roots-of-unity identity. Hence the maximizing
+points are distinct. Every point has a diameter partner since otherwise
+the modulus of the polynomial with the other points as zeros would have
+a local maximum there. Consequently all the points are vertices of
+their convex hull $`P`$, since a disk of radius two about a partner
+exposes the point. This is the reduction in [Cambie et al., Lemma 6
+and Proposition 7](https://arxiv.org/pdf/2603.07088).
+
+The perimeter satisfies the Reinhardt bound
+
+```math
+L(P)\le4n\sin(h/2)=2nR\sin h<2\pi.
+```
+
+Indeed project the sides onto lines of direction $`\phi`$ modulo $`\pi`$.
+Half the sum of the absolute projected lengths is the width, at most two.
+Between successive zeros of the individual projections this sum with
+its factor $`1/2`$ is a sinusoid. Its integral over an interval of length
+$`l`$ is its midpoint value times $`2\sin(l/2)`$. The whole integral is
+$`L(P)`$. Sum over at most $`n`$ intervals, padding with zero lengths, and
+use concavity.
+
+We need the estimate
+
+```math
+\frac{\mathop{\mathrm{area}}(P)}{\pi}\ge1-\frac{6.1}{n}. \tag{1}
+```
+
+Put $`E=P+n^{-1}\mathbb D`$, where $`\mathbb D`$ is the closed unit disk.
+Write $`c`$ for its logarithmic capacity. As in Hu's Lemma 2.2, replace
+each atom of mass $`1/n`$ at a vertex by uniform measure of that mass
+on the circle of radius $`1/n`$ around it. Its self-interaction for
+$`\log|z-w|`$ is $`-n^{-2}\log n`$. For distinct circles the log interaction
+can only increase by the circle mean inequality applied twice. Thus the
+total log energy is at least zero, giving $`c\ge1`$. We use the standard
+identification of $`c`$ with the positive leading coefficient of the
+exterior map, as in [Saff, Theorem 3.5](https://www.math.vanderbilt.edu/saffeb/texts/230.pdf).
+
+Let $`\Psi(w)=cw+b+\sum_{k\ge1} b_k w^{-k}`$ map the exterior disk
+conformally to the exterior of $`E`$. Write
+$`\Psi'=c(1+g)^2`$ with $`g(\infty)=0`$. The square root exists by
+nonvanishing and simple connectivity in the reciprocal coordinate.
+If $`g=\sum_{j\ge1}g_j w^{-j}`$, Parseval on exterior circles gives
+
+```math
+d=\frac{L(E)}{2\pi}-c=c\sum_{j\ge1}|g_j|^2,\qquad
+0\le d\le1/n.
+```
+
+Indeed the perimeter at radius $`r>1`$ divided by $`2\pi r`$ is
+$`c(1+\sum |g_j|^2r^{-2j})`$. The lengths tend to the boundary length.
+To see this, the map has continuous boundary values by the Jordan
+boundary theorem. Its trace at radius $`r`$ is the Poisson average at
+$`1/r`$ of these values plus $`c(r-1/r)e^{it}`$. Averaging cannot increase
+length and uniform convergence gives the reverse limiting inequality.
+The upper bound uses $`L(E)=L(P)+2\pi/n`$.
+
+Green's area formula on those circles followed by decreasing $`r`$ to 1
+gives
+
+```math
+\frac{\mathop{\mathrm{area}}(E)}{\pi}=c^2-\sum_{k\ge1}k|b_k|^2.
+```
+
+For the quadratic term in $`2g+g^2`$, Cauchy–Schwarz gives
+
+```math
+\sum_{l\ge2}\frac{1}{l-1}
+\left|\sum_{j=1}^{l-1}g_jg_{l-j}\right|^2
+\le\left(\sum_{j\ge1}|g_j|^2\right)^2.
+```
+
+Comparing derivative coefficients and applying the triangle inequality
+in this weighted norm yields
+
+```math
+\left(\sum k|b_k|^2\right)^{1/2}
+\le 2\sqrt{cd}+d .
+```
+
+Since $`1\le c\le1+1/n`$, the square is less than $`4.02/n`$.
+Subtracting $`L(P)/n+\pi/n^2`$ from the parallel area proves (1).
+
+## 2. A center and a slope bound
+
+Enclose $`P`$ in an inclusion-maximal set $`K`$ of diameter two. It is
+compact and convex and is the intersection of the radius-two disks
+with centers in $`K`$. It has constant width two. For completeness, at a
+support point $`x`$ the outward unit normal $`v`$ is in the positive cone
+generated by $`(x-z)/2`$ over the active disks $`|x-z|=2`$. Indeed these
+vectors are compact in an open hemisphere, by testing against a direction
+toward an interior point. If $`v`$ lay outside their cone, separation and
+a small perturbation toward the interior would give a direction strictly
+inward for every active disk and strictly outward for $`v`$. Compactness
+then permits a short step within all the disks, a contradiction. For any
+such active normal $`w`$ and any $`p\in K`$ we have
+$`w\cdot(x-p)\ge |x-p|^2/4`$. The same holds for $`v`$ since the coefficients
+of a positive combination giving a unit vector sum to at least one.
+Thus $`x-2v`$ lies in all the disks. This gives the width assertion.
+Every vertex of $`P`$ belongs to the boundary of $`K`$ by its diameter partner.
+
+Choose the origin so the support function of $`K`$ is $`H_0=1+f`$ with
+first harmonic zero. Then $`f(\phi+\pi)=-f(\phi)`$. Recall the support
+identities
+
+```math
+0\le H_0+H_0''\le2,\qquad
+\frac{\mathop{\mathrm{area}}(K)}{\pi}
+=1+\int(f^2-f'^2)\,d\sigma.
+```
+
+For the first inequality, $`H_0(\phi+s)+H_0(\phi-s)\ge2H_0(\phi)\cos s`$
+by testing the support point at $`\phi`$. This gives nonnegativity in
+distributions, and the width gives the upper bound by adding the
+opposite direction. In particular $`H_0'`$ is Lipschitz. The boundary
+parametrization $`(H_0+iH_0')e^{i\phi}`$ then gives the area identity
+by integration by parts. Indeed differentiability of the support
+function specifies the tangential coordinate of its contact point,
+and the parametrization follows the boundary once, possibly stopping
+at corners.
+
+Only odd frequencies of absolute value at least three occur in $`f`$.
+From (1) and Parseval,
+
+```math
+\int f'^2\,d\sigma\le\frac{9}{8}\frac{6.1}{n}<\frac{6.87}{n},
+\qquad
+\|f\|_\infty\le \sqrt{\frac{6.1}{2n}}<\frac{1.75}{\sqrt n}.
+```
+
+The second bound uses Cauchy–Schwarz and
+$`2\sum_{j\ge1}((2j+1)^2-1)^{-1}=1/2`$.
+Also $`|f''|\le1.006`$. If $`M=\max|f'|`$, the opposite values $`M,-M`$
+at antipodal angles force two disjoint triangular lower bounds for
+$`|f'|`$ of height $`M`$ and slopes of absolute value $`1.006`$.
+Their supports have disjoint interiors since $`2M\le1.006\pi`$.
+Integrating the squares gives
+
+```math
+M^3\le\tfrac32\pi(1.006)\int f'^2\,d\sigma,
+\qquad M<0.069.
+```
+
+Allow a translation of the origin by $`b\in\mathbb C`$, $`|b|\le1/\sqrt n`$.
+Write $`H=H_0-\mathop{\mathrm{Re}}(b e^{-i\phi})`$ for the resulting support
+function, $`r`$ for the radial function of $`K`$ about this origin and
+$`q=\log(r/R)`$. Then $`H,r`$ lie within $`2.75/\sqrt n`$ of one, by disk
+inclusion. The translated origin lies inside $`P`$ as well, since otherwise
+$`P`$ would lie in a half disk of radius $`1.009`$, contradicting (1).
+We claim
+
+```math
+\|q\|_\infty<0.01,\qquad
+\|q'\|_\infty\le\tau=0.075,\qquad
+\int q'^2\,d\sigma\le8/n. \tag{2}
+```
+
+For the derivative estimates let $`p=H'/H`$. The polar angle in the
+support parametrization is $`\theta=\phi+\arctan p`$. This is a
+nondecreasing absolutely continuous map of degree one since
+$`\theta'=H(H+H'')/(H^2+H'^2)`$. The derivative of the log radius with
+respect to $`\phi`$ is $`p\theta'`$. Hence $`q`$ is Lipschitz with constant
+at most $`\|p\|_\infty\le(0.069+1/\sqrt n)/0.991`$. Moreover
+
+```math
+\int q'^2\,d\sigma=\int p^2\theta'\,d\sigma
+=\int p^2\,d\sigma\le\frac{6.87+1/2}{0.991^2 n}.
+```
+
+The extra term is an integral of a derivative, since
+$`p^2(\arctan p)'=(p-\arctan p)'`$. The translation term in
+$`\int H'^2\,d\sigma`$ is $`|b|^2/2`$ by orthogonality.
+
+Every angular gap between consecutive vertices about this origin is
+less than $`0.18`$. In fact for any side of length $`l`$, take coordinates
+in which it is $`[-l/2,l/2]`$ on the horizontal axis, with $`P`$ below it.
+The upper graph of every defining disk of $`K`$ has second derivative
+at most $`-1/2`$ over this interval and nonnegative endpoint heights.
+It therefore lies above $`(l^2/4-x^2)/4`$. Since the disks contain the
+side, the parabolic segment of area $`l^3/24`$ is in $`K`$ and outside
+the interior of $`P`$. Thus $`l^3\le24\pi(6.1)/n`$ using (1) and the
+area identity for $`K`$. A gap $`g`$ lies in $`(0,\pi)`$ and has
+$`l\ge 2(0.991)\sin(g/2)`$, giving the assertion.
+
+Let $`U`$ be the linear interpolant of $`q`$ in the polar angle between
+successive vertices. We can choose $`b`$ in the indicated disk so that
+$`\widehat U_1=0`$. To see this, $`1+q\le r\le H`$ and
+
+```math
+0\le\int(H-1-q)\,d\sigma=-\int q\,d\sigma\le12/n.
+```
+
+Indeed $`\int r^2\,d\sigma=\mathop{\mathrm{area}}(K)/\pi\ge1-6.1/n`$,
+and $`(r^2-1)/2-\log r\le1.02(r-1)^2`$ in the stated range.
+Use also $`\log R\le h^2`$. By the interval Wirtinger inequality applied
+on each gap to the zero-endpoint error,
+
+```math
+\|U-q\|_2\le(0.18/\pi)\|q'-U'\|_2
+\le(0.18/\pi)\sqrt{8/n}.
+```
+
+Slopes of $`U`$ are interval averages of $`q'`$. Since
+$`\int H(\phi)e^{i\phi}\,d\sigma=-b/2`$, the continuous map
+
+```math
+b\longmapsto b+2\int U(\theta)e^{i\theta}\,d\sigma
+```
+
+takes the closed disk $`|b|\le1/\sqrt n`$ into itself. Continuity follows
+from the continuous variation of the knots and values, with no coincident
+rays. A Brouwer fixed point gives the desired origin. The bounds (2)
+hold for $`U`$ as well.
+
+## 3. Angular and perimeter estimates
+
+Fix this center, rotate to make the mean of $`y_j=\theta_j-2jh`$ zero
+and use the notation of the [angular transport lemma](transport.md).
+Here $`u_j=U(\theta_j)`$ and the vertices are
+$`R\exp(u_j+i\theta_j)`$. Write $`U_k=\widehat U_k`$ for the continuous
+Fourier coefficients and use
+
+```math
+V=\int (U-U_0)^2\,d\sigma,\quad
+D=\int |U'|^2\,d\sigma,\quad
+G=\sum_{k\in\mathbb Z}|k||U_k|^2 .
+```
+
+From the transport lemma,
+
+```math
+\begin{aligned}
+\langle(a-1)^2\rangle&\le3nA,\qquad \langle y^2\rangle\le2.01A,
+\\ \langle u\rangle&\le U_0+\sqrt{2A(G+hD)} .
+\end{aligned} \tag{3}
+```
+
+For a forward step of $`k`$ indices write
+
+```math
+s=kh,\quad t=\frac{\theta_{j+k}-\theta_j}{2},\qquad
+d=\frac{u_{j+k}-u_j}{2}.
+```
+
+Let $`\mathcal M`$ denote the mean over $`j`$ and $`1\le k\le n-1`$.
+Define $`B=\mathcal M(d^2/\sin^2 t)`$. The logarithm of the distance
+divided by the corresponding regular chord equals
+
+```math
+\frac{u_{j+k}+u_j}{2}
++\log\frac{\sin t}{\sin s}
++\frac12\log\left(1+\frac{\sinh^2 d}{\sin^2 t}\right).
+```
+
+The last term is at most $`d^2/(2\sin^2 t)`$ by concavity of log and
+$`2\log\cosh d\le d^2`$. Since the maximizing product is at least the
+regular one,
+
+```math
+2\langle u\rangle\ge 2A-B. \tag{4}
+```
+
+We next prove
+
+```math
+2 U_0+0.98(D+V)\le0.30 A. \tag{5}
+```
+
+In the following perimeter calculation take $`k=1`$, so $`t=ha_j<0.09`$,
+and write $`m=(u_{j+1}+u_j)/2`$. Then $`|d|\le\tau t`$ and
+$`D=\langle a(d/t)^2\rangle`$. The perimeter divided by $`2nR\sin h`$
+is at most one. Its summands in the mean are
+
+```math
+\frac{e^m}{\sin h}\sqrt{\sin^2 t+\sinh^2 d}
+\ge e^m\frac{\sin t}{\sin h}
++\frac{0.99}{1+\sqrt{1+\tau^2}}a(d/t)^2,
+```
+
+by first replacing $`\sinh^2 d`$ by $`d^2`$ and rationalizing.
+For the first term expand sine about $`h`$. The integral remainder,
+using $`\sin x\le x`$, gives
+
+```math
+\frac{\sin(ha)}{\sin h}\ge
+a+(h\cot h-1)(a-1)-\frac{h^3}{6\sin h}(a+2)(a-1)^2.
+```
+
+The magnitude of the mean linear correction after multiplying by $`e^m`$
+is at most
+
+```math
+h^2\sqrt{3nA}\,(1.011)\frac{\pi}{\sqrt3}\sqrt D
+\le 0.0001(A+D).
+```
+
+Indeed $`0\le1-h\cot h\le h^2`$, the constant $`e^{U_0}`$ cancels and
+$`\|U-U_0\|_\infty\le(\pi/\sqrt3)\sqrt D`$ by Fourier Cauchy–Schwarz.
+The mean loss from the remainder is at most
+
+```math
+1.011\frac{h^2}{6}(0.09/h+2)3nA<0.145 A
+```
+
+when $`A>0`$, and zero otherwise. Here $`e^{0.01} h/\sin h<1.011`$.
+Finally
+
+```math
+\begin{aligned}
+\langle a e^m\rangle&\ge1+U_0+0.495\langle a m^2\rangle,
+\\ \langle a m^2\rangle&=\int U^2\,d\sigma-\tfrac13\langle a d^2\rangle
+\ge V-0.0027D.
+\end{aligned}
+```
+
+Combining the estimates proves (5), since
+$`1.98/(1+\sqrt{1+\tau^2})-0.99(0.0027)-0.0002>0.98`$.
+From (3)–(5) we obtain the necessary condition
+
+```math
+0.98(D+V)+1.70 A\le B+2\sqrt{2A(G+hD)}. \tag{6}
+```
+
+## 4. The radial pair term
+
+We show that
+
+```math
+B\le0.23D+0.04A+
+\left(\sqrt{0.16D+1.4|U_2|^2}+0.32\sqrt A\right)^2. \tag{7}
+```
+
+Divide the sum at $`l=\lfloor n/10\rfloor`$. When restricting
+$`\mathcal M`$ to some steps, keep the full denominator $`n(n-1)`$.
+
+### Short intervals
+
+For $`1\le k\le l`$, put $`p=t/s`$ and $`x=(d/t)^2\le\tau^2`$.
+Then
+
+```math
+\frac{d^2}{\sin^2 t}\le
+1.04\left(1.1 p x+6.05\tau^2\psi(p)\right),\qquad
+\psi(p)=p-1-\log p .
+```
+
+If $`t\le s`$, use $`(s/\sin s)^2\le1.04`$ and
+$`1-1.1p\le 3.025(1-p)^2\le6.05\psi(p)`$, the first inequality by
+completing the square. If $`s\le t\le\pi/2`$, then
+$`st/\sin^2 t\le1.04`$. Indeed $`t/\sin^2 t`$ has no interior maximum
+there, since $`t\cot t`$ decreases from 1 to zero. Test $`t=s,\pi/2`$.
+If $`t>\pi/2`$, then $`p\ge5`$ and the left side is at most
+$`\pi^2\tau^2/4`$ by using the complementary arc.
+
+Cauchy–Schwarz along the interval gives
+$`p x\le (2s)^{-1}\int_{\theta_j}^{\theta_{j+k}}|U'|^2\,d\theta`$.
+For fixed $`k`$ the mean of the right side is $`D`$, by counting each
+angular interval $`k`$ times. Include the reversed steps $`n-k`$ by
+symmetry, and use (1) of the [transport lemma](transport.md) to bound
+the sum of the $`\psi`$ terms. The total short contribution is at most
+
+```math
+1.04(1.1)\frac{2l}{n-1}D+1.04(6.05)\tau^2 A
+\le0.23D+0.04A .
+```
+
+### Long intervals and sampling
+
+Use the uniform samples $`v_j=U(2jh)`$ and define
+
+```math
+Q=\mathcal M_{l\lt k\lt n-l}
+\frac{|v_{j+k}-v_j|^2}{4\sin^2 s}.
+```
+
+The square root of the long contribution to $`B`$ is bounded by
+
+```math
+\sqrt Q+\tau\left(\sqrt{1.97\cdot2.01}+\frac{\pi}{\sqrt2}\right)\sqrt A
+\le\sqrt Q+0.32\sqrt A. \tag{8}
+```
+
+To verify this, use the triangle inequality in the normalized Euclidean
+norm of the array of pairs. First
+
+```math
+\frac{|d|}{\sin t}\le
+\frac{|d|}{\sin s}
++\frac{\pi\tau}{2}\left(1-\frac{\sin t}{\sin s}\right)_+ ,
+```
+
+using both arcs to bound $`|d|/\sin t`$. The squared positive part has
+mean at most $`2A`$. Indeed concavity of sine gives
+
+```math
+\frac12\left(1-\frac{\sin t}{\sin s}\right)_+^2
+\le\psi(\sin t/\sin s)\le
+-\log(\sin t/\sin s)+(t-s)\cot s .
+```
+
+The linear term averages to zero for each step. Next, replacing $`u_j`$
+by $`v_j`$ costs at most $`\tau |y_j|`$ per endpoint. The squared norm
+of the induced error after division by $`2\sin s`$ is bounded by
+$`\tau^2\langle y^2\rangle C`$, where
+
+```math
+C=\frac{1}{n-1}\sum_{l\lt k\lt n-l}\frac1{\sin^2(kh)}
+\le\frac{2\cot(lh)}{(n-1)h}<1.97 .
+```
+
+Use the decreasing integral comparison up to the half-turn and
+$`lh\ge\pi/10-h`$. This proves (8).
+
+It remains to prove $`Q\le0.16D+1.4|U_2|^2`$. Denote by $`v_m^*`$
+the discrete Fourier coefficients of the samples, with
+$`|m|\le (n-1)/2`$. Absolute convergence by Cauchy–Schwarz gives
+$`v_m^*=\sum_{r\in\mathbb Z} U_{m+rn}`$. By discrete Parseval,
+
+```math
+Q=\sum_m b_m|v_m^*|^2,\qquad
+b_m=\frac1{n-1}\sum_{l\lt k\lt n-l}
+\frac{\sin^2(mkh)}{\sin^2(kh)}\le C .
+```
+
+The full sum with $`1\le k\lt n`$ has multiplier
+$`|m|(n-|m|)/(n-1)`$, by summing the squared geometric series over
+roots of unity. Hence $`b_1\le1`$. Subtracting the short terms gives
+
+```math
+\begin{aligned}
+b_2&\le2-\frac{2}{n-1}\sum_{k=1}^l(4-4h^2 k^2)<1.24,
+\\ b_3&\le3-\frac{2}{n-1}\sum_{k=1}^l(9-24h^2 k^2)<1.38.
+\end{aligned}
+```
+
+Here the ratios before squaring are $`2\cos(kh)`$ and
+$`3-4\sin^2(kh)`$. Use $`n/10-1\le l\le n/10`$ and the sum of squares.
+Consequently for the unsampled coefficients,
+
+```math
+\sum_m b_m|U_m|^2\le0.154D+1.25|U_2|^2 .
+```
+
+Indeed $`U_1=U_{-1}=0`$, $`b_0=0`$, $`1.38/9<0.154`$,
+$`C/16<0.154`$ and $`2(1.24-4\cdot0.154)<1.25`$.
+For the other terms in the sampling formula use
+$`\sum_{r\ne0}|m+rn|^{-2}\le\pi^2/n^2`$ by comparison with
+the half-integers. Thus
+
+```math
+\sum_m |v_m^*-U_m|^2\le(\pi/n)^2 D.
+```
+
+Applying $`(x+y)^2\le1.01 x^2+101 y^2`$ with $`b_m\le1.97`$ proves
+the required bound on $`Q`$, and (7) follows.
+
+## 5. Using the almost opposite pairs
+
+If $`D=0`$, then $`G=V=U_2=0`$. Equations (6) and (7) imply $`A=0`$.
+Otherwise put $`z=\sqrt{A/D}`$. We first show $`z<1.4`$.
+Since the first harmonic vanishes, $`G\le D/2`$ and $`|U_2|^2\le D/8`$.
+Equations (6) and (7), discarding $`V`$, give
+
+```math
+0.415+1.5576 z^2
+\le (0.64\sqrt{0.335}+2\sqrt{1+2h})z<2.38 z
+```
+
+for positive $`z`$, and exclude $`z=0`$. At $`z=1.4`$ the left side is
+already greater than $`2.38z`$ and increases faster thereafter.
+Hence (7) yields $`B<1.37D`$.
+
+Put $`m=(n-1)/2`$, $`x_j=y_{j+m}-y_j`$ and $`w_j=u_j+u_{j+m}`$.
+The diameter constraint and the geometric mean of the two radii give
+
+```math
+w_j\le-2\log\frac{\cos((x_j-h)/2)}{\cos(h/2)}
+\le0.27 x_j^2+0.6 h|x_j|
+\qquad (|x_j|\le1/2).
+```
+
+For the second inequality use Taylor's formula. The derivative at
+zero is $`-\tan(h/2)`$ and the second derivative is bounded by $`0.54`$.
+The bound $`w_j\le0.27 x_j^2+0.6h|x_j|`$ also holds outside this range
+since $`|u_j|\le0.01`$. Now $`\langle x^2\rangle\le4\langle y^2\rangle
+\le8.04A`$, so
+
+```math
+\langle(w_j)_+\rangle\le2.18 A+0.00006\sqrt A.
+```
+
+Write $`u_2^*`$ for the second discrete Fourier coefficient of $`u`$.
+The shift by $`m`$ gives a multiplier of absolute value $`2\cos h`$ for
+$`w`$ at this frequency. By (4),
+
+```math
+2\cos h\, |u_2^*|\le \langle |w|\rangle
+=2\langle(w_j)_+\rangle-2\langle u\rangle
+\le 2.36 A+B+0.00012\sqrt A .
+```
+
+The sampling bound in Section 4 and (3) imply
+
+```math
+|U_2|\le |u_2^*|+\tau\sqrt{2.01 A}+(\pi/n)\sqrt D
+\le0.18\sqrt D.
+```
+
+For the last step divide by $`\sqrt D`$ and use
+$`1/(2\cos h)<0.501`$, $`z<1.4`$, $`B<1.37D`$ and
+$`\sqrt D\le\sqrt{8/n}<0.009`$.
+
+## 6. Strictness
+
+At frequencies of absolute value at least three we have $`|k|\le k^2/3`$.
+Consequently
+
+```math
+G\le D/3+(4/3)|U_2|^2<0.377D,\qquad
+0.16D+1.4|U_2|^2\le0.206D.
+```
+
+Use the following two instances of the arithmetic–geometric mean inequality,
+
+```math
+\begin{aligned}
+0.64\sqrt{0.206DA}&\le0.101 D+0.21 A,
+\\ 2\sqrt{2A(G+hD)}&\le1.34 A+1.493(G+hD).
+\end{aligned}
+```
+
+Substitution in (6)–(7) yields
+
+```math
+0.443D+0.98V+0.0076A\le1.493(G+hD).
+```
+
+But $`G^2\le DV`$ by Cauchy–Schwarz. For $`0\le x\le0.377`$ the function
+$`1.493(x+h)-0.98x^2`$ is increasing and its endpoint value is below
+$`0.425`$. Using $`x=G/D`$ gives a contradiction.
+
+We must therefore have $`D=A=0`$. By (3) all gaps are equal and $`U`$ is
+constant. The product comparison and perimeter bound force that constant
+to be zero. This proves the claimed maximum and uniqueness in the stated
+range.
