@@ -12,6 +12,8 @@ Start with $`1,2`$. Take the least integer exceeding the previous term that is a
 
 ## Partial results
 
+The [omission proof](omissions.md) gives $`a_n-n\gg \log n/\log\log n`$. It applies to any increasing sequence of positive integers in which every sufficiently large term is the sum of at least two consecutive earlier terms. Its key inputs are a family of test numbers with a unique ordinary representation and a count of representations crossing a prescribed block of missing integers.
+
 The [growth proof](growth.md) gives, for each $`\epsilon>0`$,
 
 ```math
