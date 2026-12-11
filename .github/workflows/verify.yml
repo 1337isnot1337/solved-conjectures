@@ -14,6 +14,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Check private witnesses for minimal covering systems
+        run: python3 -I -B results/erdos-1188-covering-systems/check.py
       - name: Check the grid colorings for Erdos problem 917
         run: python3 results/erdos-917-critical-graphs/verify.py
       - name: Check the strong six-cycle construction
