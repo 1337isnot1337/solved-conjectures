@@ -1,5 +1,9 @@
 # History
 
+## 11 December 2026 — Grekos’s typical order problem
+
+[Grekos’s S(3)](results/grekos-typical-order/) equals five. Two successive missing sums give the upper bound. The lower bound constructs one basis of order three with infinitely many elements whose individual deletion destroys order four. The [source and review record](results/grekos-typical-order/REVIEW.md) distinguishes this limit superior from the maximum after a single regular deletion.
+
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
