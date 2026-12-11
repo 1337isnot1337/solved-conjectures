@@ -1,5 +1,9 @@
 # History
 
+## 11 December 2026 — Erdős’s nine-color critical graph conjecture
+
+[Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
+
 ## 11 December 2026 — Bounded gaps for restricted sums
 
 Records the [double-logarithmic growth estimate](results/hhp-restricted-sumset-gaps/) for the threshold in the question after Conjecture 2 of Hegyvári, Hennecart and Plagne. The lower bound repeats Gao’s denominations in growing blocks. The estimate appears among partial results. The earlier finiteness implication and Erdős problems 338 and 880 receive no new ranking.
