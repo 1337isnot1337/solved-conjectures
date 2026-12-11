@@ -143,3 +143,24 @@ Two different choices of the bijections differ on the word of some fixed modulus
 k(x)\ge GM,\qquad F(x)\ge(M!)^G.
 ```
 Since $\log(M!)\ge M(\log M-1)$ and $\log M=(1-2\eta)\log x+O_h(1)$, the lower limits of $k(x)/x$ and $\log F(x)/(x\log x)$ are at least $c-O(\eta)$ and $(1-2\eta)(c-O(\eta))$, respectively. Letting $h\to\infty$ finishes the proof.
+
+## 7. Which moduli can occur together?
+
+Two consequences clarify the role of minimality.
+
+**Typical systems.** Choose uniformly among the $F(x)$ systems. For every fixed $\varepsilon>0$ the probability of omitting at least $\varepsilon x$ of the $\sqrt x$-smooth integers in $[2,x]$ is at most
+```math
+\exp\big((-\varepsilon+o(1))x\log x\big).
+```
+Indeed if there are $N$ smooth integers in this range, there are at most $2^N$ choices of the moduli and at most $x^{N-\varepsilon x}$ choices of residues for each such set with the indicated omissions. Use $N=(c+o(1))x$ and the theorem.
+
+**Prescribing large moduli.** For every fixed $\varepsilon>0$ and all sufficiently large $x$ there is a set $V$ of at least $(c-\varepsilon)x$ moduli in $[2,x]$ such that *every* subset $S$ of $V$ occurs as the intersection of $V$ with the moduli of a minimal distinct covering system counted by $F(x)$. In fact the other moduli can all be taken below $\min V$. Hence if $H(x)$ counts the different sets of moduli of systems counted by $F(x)$, then
+```math
+\log_2 H(x)=(c+o(1))x.
+```
+
+To see this, take $h$ sufficiently large and let $V$ consist of all the $GM$ assigned moduli in Section 6. For nonempty $S$ put $m_g=|S\cap V_g|$, where $V_g$ is group $g$. Order the words lexicographically, treating each block as a digit in base $2^b$. Allow just the first $m_g$ words for group $g$.
+
+Here is how to impose the new restriction without having to check many primes at once. Omit empty groups. For $m_g=M$, give group $g$ a single selector value modulo $q_0$ as before. Otherwise write $m_g$ with exactly $J$ digits, allowing leading zeros. Use selector values $(g,i)$ where $i$ is the first position at which an allowed word differs from this expansion. Require equality before $i$, a strictly smaller digit at $i$, and put no restriction on later digits. These tests involve $q_0$ and just one $q_j$ at a time. Their product is at most $8x^{4\eta}\le x^{1/2-\eta}$. At most $JG<q_0$ selector values are needed for large $x$. The earlier group bit tests use the group component only. All prohibitions can therefore still be imposed by Section 2.
+
+Every permitted word has a unique selector within its group. Assign the permitted words bijectively to $S\cap V_g$ and repeat Section 6. The private integers and auxiliary modulus bound are unchanged. For $S$ empty use a minimal subcover of the five classes with residues $0,0,1,5,7$ modulo $2,3,4,6,12$ respectively. Thus $2^{|V|}\le H(x)\le2^N$, proving the formula. This counts sets that support a minimal choice of classes. A smaller set may cover after changing the residues.
