@@ -74,4 +74,4 @@ In particular one may fix $`u=(\ln 2)/4`$ once and for all. Lehmer's conjecture 
  M(b)<\big(1-(\ln2)/2\big)^{-1/4}=1.1122459\ldots .                        \tag{5}
 ```
 
-Indeed $`I(H)\ge v^2/2=(1-e^{-2H})/2`$ by its positive even-power expansion. Apply this to $`H=2\ln M(b)`$ for the contributing square. Formula (5) gives a smaller measure than the classical degree-ten example. Deciding which alternative occurs still requires an estimate on (1).
+Indeed $`I(H)\ge v^2/2=(1-e^{-2H})/2`$ by its positive even-power expansion. Apply this to $`H=2\ln M(b)`$ for the contributing square. Formula (5) gives a smaller measure than the classical degree-ten example. The finite-width theta bound sharpens (5) to $`M(b)<1.0905181`$. On the division lines of all Salem numbers, a positive contribution at this rate is equivalent to the existence of a Salem number below $`2^{1/8}`$. Deciding whether the unrestricted prime mean is positive remains open. [Finite-width bound](how-close-the-quadratic-character-test-comes-to-the-exact-mahler-threshold.md) · [Exact Salem threshold](the-sharp-signed-prime-threshold-on-all-salem-division-lines.md)
