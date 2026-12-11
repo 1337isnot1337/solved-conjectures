@@ -4,6 +4,8 @@
 
 **Partial result, 11 December 2026.** On odd orders it is equivalent to ask for preservation of *each particular winning opening vertex*. Prescribing two opening vertices can already reverse the winner, even when the two vertices are adjacent, neither color is prescribed, and the rest of the order is entirely free. The ordinary question remains open in this work. See [the tracker and source search](https://github.com/1337isnot1337/solved-conjectures/issues/1567).
 
+[Restrictions on winning play](pairs.md) exclude the seven-blank obstruction below from any winning strategy in the ordinary three-color game. The proof also gives a forbidden configuration for every palette of at least three colors.
+
 ## One prescribed vertex
 
 Fix $k\ge 1$. The following are equivalent.
