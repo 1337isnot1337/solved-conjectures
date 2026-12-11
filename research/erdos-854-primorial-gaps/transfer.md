@@ -1,6 +1,6 @@
 # Transferring an interval cover to gaps
 
-Use the [notation and statements](README.md). This proof adapts [Yi Yu's shift and repair argument, `4](https://zenodo.org/records/24767144). We allow the length of the starting interval to be smaller than the maximum. We assign each surviving position to one prime and charge a lost position only to the class to which it was assigned. For the count of distinct lengths we choose the endpoints separately.
+Use the [notation and statements](README.md). This proof adapts [Yi Yu's shift and repair argument, section 4](https://zenodo.org/records/24767144). We allow the length of the starting interval to be smaller than the maximum. We assign each surviving position to one prime and charge a lost position only to the class to which it was assigned. For the count of distinct lengths we choose the endpoints separately.
 
 ## From congruences to an internal gap
 

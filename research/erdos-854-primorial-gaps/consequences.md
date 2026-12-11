@@ -1,6 +1,6 @@
 # Growth and exceptional indices
 
-Use the [three transfer estimates](transfer.md). All $`O`$ and $`\gg`$ constants are absolute except where a fixed exponent is specified. Write
+Here we use the [first three transfer estimates](transfer.md). The [Fourier argument](density.md) gives a stronger unconditional density-one conclusion with a different exceptional count. All $`O`$ and $`\gg`$ constants are absolute except where a fixed exponent is specified. Write
 
 ```math
 R(t)=\frac{(\log\log t)^2}{(\log t)^2\log\log\log t}
