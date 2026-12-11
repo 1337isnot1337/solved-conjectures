@@ -1,5 +1,9 @@
 # History
 
+## 11 December 2026 — Stability for seven summands in Erdős #866
+
+The [reduction](results/erdos-866-pairwise-sums/) sharpens [Koch’s comparison](https://doi.org/10.5281/zenodo.24543678) to bounded additive error for integer summands. The [stability theorem](results/erdos-866-pairwise-sums/rigidity.md) confines all even elements to one residue class modulo four near the maximum. The order of growth remains open. [Sources](results/erdos-866-pairwise-sums/sources.md) · [Proof checks](results/erdos-866-pairwise-sums/REVIEW.md)
+
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
