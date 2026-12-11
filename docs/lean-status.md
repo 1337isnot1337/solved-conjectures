@@ -82,10 +82,6 @@ The high-rank theorem, both dimension-independent endpoint intervals, the all-ra
 
 The mixed-hole stability criterion and the local $`A_{24}`$ expansion have written proofs and no Lean formalization. Rational enumeration verifies the two Leech coefficients. [Supplement and checks](research-results/leech-cold-spots-asymptotics/MIXED-HOLES-REVIEW.md)
 
-
-## Erdős–Freud sumsets and quasi-Sidon sets
-
-The [cutoff bound and the construction with few differences](../results/erdos-819-quasi-sidon/) have written proofs and finite Python checks. Neither has a registered Lean formalization.
 ## Pattern packing and four-cycle partial results
 
 The [packing cutoff construction](../results/blitvic-kammoun-steingrimsson-packing-cutoff/) and [four-cycle regularity obstructions](../results/erdos-85-four-cycle-threshold/) have written proofs and exact checks. No formalization is registered for either package.
@@ -355,6 +351,7 @@ proofs are documented separately in the catalogue and result package.
 | Ferroni–Higashitani’s edge-polytope Ehrhart positivity conjecture | Not formalized | Independently reviewed written disproof of Conjecture 4.9(i) via connected spanning hub-clique graphs $`G_{\mathrm{conn}}(4,a)`$ ($`a \ge 15`$) and disconnected $`4K_a`$ ($`a \ge 14`$), with exact rational convex-hull, interpolation, and monotonic tail verification. [Proof](../results/ferroni-higashitani-edge-polytope-ehrhart/PROOF.md) · [Review and checks](../results/ferroni-higashitani-edge-polytope-ehrhart/REVIEW.md). |
 | Parashar’s regular constituent conjecture | Not formalized | Independently reviewed written proof of Conjecture 1.3 for all $`n,\ell\ge2`$ and every finite commutative local principal ideal ring, with exact integer and cyclotomic-ring computational verification. [Proof](../results/parashar-gln-regular-principal-series/PROOF.md) · [Review and checks](../results/parashar-gln-regular-principal-series/REVIEW.md). |
 | Erdős’s nine-color critical graph conjecture | Not formalized | [Written disproof](../results/erdos-917-critical-graphs/PROOF.md) at nine colors. [Finite graph checks](../results/erdos-917-critical-graphs/REVIEW.md) cover explicit colorings and small SAT instances. No independent review. |
+| Erdős–Freud sumsets and quasi-Sidon sets | Not formalized | [Written proof](../results/erdos-819-quasi-sidon/sharp/README.md) for the two leading terms and [Pikhurko's limit](../results/erdos-819-quasi-sidon/sharp/curve.md). [Self-audit and finite checks](../results/erdos-819-quasi-sidon/sharp/REVIEW.md). No independent review. |
 | Duke–Erdős–Rödl’s strong six-cycle problem | Not formalized | Written disproof of the threefold exponent loss for all fixed $`0\lt\beta\lt1/2`$. No independent review. [Proof](../results/erdos-584-strong-c6/proof.md) · [Self-audit and finite checks](../results/erdos-584-strong-c6/audit.md) |
 | Erdős–Selfridge least-common-multiple exceptions | Not formalized | Exact exception classification by an independently reviewed written proof and integer certificates. [Proof](../results/erdos-1095-uniform-lcm/PROOF.md) · [Verification scope](../results/erdos-1095-uniform-lcm/REVIEW.md). |
 | Shiu’s harmonic denominator counting conjecture | Not formalized | Independently reviewed written disproof of the two-sided estimate. [Proof](../results/shiu-harmonic-denominators/PROOF.md) · [Scope and checks](../results/shiu-harmonic-denominators/REVIEW.md). |

@@ -1,30 +1,21 @@
 # Erdős–Freud sumsets and quasi-Sidon sets
 
-**Partial results.** Both extremal questions remain open. We count distinct integer sums of two elements, allowing repetitions.
+The [sharp asymptotic results](sharp/README.md) concern finite sets. We count distinct integer sums of two elements, allowing repeated summands.
 
-**Lean status:** none. The proofs are written arguments with finite checks. Neither has received independent review.
+* For [Erdős 819](https://www.erdosproblems.com/819) we obtain $`(1/2+o(1))N`$ sums at most $`N`$ from exactly $`\lfloor\sqrt N\rfloor`$ elements of $`[1,N]`$. This attains the counting upper bound to leading order.
+* For [Erdős 840](https://www.erdosproblems.com/840) we obtain the sharp coefficient $`\sqrt{2/C}`$ of $`\sqrt N`$ for sets losing only a negligible fraction of the unordered sums. Here $`C`$ is the infimum of the peak of the convolution square of a probability density on $`[0,1]`$. Its exact numerical value remains open.
+* For [Pikhurko's Problem 11](https://pikhurko.github.io/E/Pikhurko06dm.pdf#page=9) we give [the limit of the maximum sumset size divided by the interval length](sharp/curve.md) for every fixed positive ratio of set size to square root of interval length.
 
-## More sums below a cutoff
+**Lean status.** No Lean verification. The proof has a [self-audit and finite checks](sharp/REVIEW.md). Independent review remains outstanding.
 
-Let $`f(N)`$ be the largest number of sums at most $`N`$ obtainable from $`\lfloor\sqrt N\rfloor`$ integers in $`[1,N]`$. For [Erdős 819](https://www.erdosproblems.com/819) we obtain
-```math
-\liminf_{N\to\infty} f(N)/N\ge \frac{234915353489}{490776000000}=0.478661\ldots .
-```
-The [construction and proof](repeated-period.md) repeat part of a cyclic Sidon set before reflecting it. The gain over [Liu's 0.468951 bound](https://leon2k2k2k.github.io/assets/pdf/erdos/erdos819.pdf) comes from a linear gain in the number of points for a quadratic cost in repeated sums. The upper constant from counting pairs is $`1/2`$.
+## Proof guide
 
-## Nearly all sums, few differences
+[Sharp statements and upper bounds](sharp/README.md) · [Sparse difference sets](sharp/sparse.md) · [Random placement](sharp/packing.md) · [Lifting to the integers](sharp/lifting.md) · [The full curve](sharp/curve.md) · [Exact finite checks](sharp/verify.py)
 
-A set of size $`n`$ is quasi-Sidon in the asymptotic sense if only $`o(n^2)`$ sums are lost from the $`\binom{n+1}{2}`$ unordered pairs. [Erdős 840](https://www.erdosproblems.com/840) asks how large such sets can be in an interval. The [digit construction](few-differences.md) gives, for every sufficiently large $`N`$,
-```math
-A_N\subset[1,N],\qquad |A_N|=\lfloor\sqrt N\rfloor,\qquad
-|A_N+A_N|\sim N/2,\qquad |A_N-A_N|=o(N).
-```
-Consequently almost every ordered pair contributes to the excess over any fixed allowance per difference, in aggregate. This disproves the [proposed triple-difference implication, note 726521](https://lefttosolve.com/api/desk/board?problem=Erdos840.erdos_840&since=726520). Each cutoff may use a different set, so the argument leaves [Cilleruelo's infinite sequence question](https://matematicas.uam.es/~franciscojavier.cilleruelo/Papers/quasi-Sidon%20-%20greedy%20-%20solo%20A-A.pdf#page=2) open.
+The construction starts with several sets that add almost injectively in pairs but have few differences. This makes it possible to separate the many representations of each sum by replacing each point with a block of integers. Two modular measurements identify a representation even when the finer digits produce a carry.
 
-## Why the questions go together
+## Earlier steps
 
-A construction of quasi-Sidon sets of size $`(\sqrt2+o(1))\sqrt M`$ for all large $`M`$ would settle the leading term in 819. Take $`M=\lfloor N/2\rfloor`$ and adjust the set size by $`o(\sqrt N)`$. Conversely, attaining $`N/2-o(N)`$ in 819 forces both the total loss of unordered sums and the number of pairs summing above $`N`$ to be $`o(N)`$. In particular only $`o(\sqrt N)`$ elements can exceed $`N/2`$, since all their mutual sums are too large. Remove those elements and take $`N=2M`$. This gives a quasi-Sidon family at the stated size. This equivalence does not determine the maximum in 840 if it is larger.
+The [partial-period construction](repeated-period.md) first raised the lower coefficient in 819 to $`234915353489/490776000000=0.478661\ldots`$. The [few-differences example](few-differences.md) disproves the proposed density-scale triple-difference implication in [desk note 726521](https://lefttosolve.com/api/desk/board?problem=Erdos840.erdos_840&since=726520). It supplies the private digit blocks used in the sharp result.
 
-## Evidence
-
-[Sources, prior work and proof audit](REVIEW.md) · [Cyclic count checks](check.py) · [Digit checks](check_digits.py) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1366)
+[Earlier sources and checks](REVIEW.md) · [Period tests](check.py) · [Digit tests](check_digits.py) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1366)

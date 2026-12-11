@@ -72,6 +72,18 @@ python3 scripts/verify_lean_target.py \
 
 Run `python3 results/erdos-917-critical-graphs/verify.py` for the explicit coloring checks on four graphs. For an optional SAT cross-check with `python-sat` installed, run `python3 results/erdos-917-critical-graphs/check_sat.py`. Both scripts use the same graph generator. The [proof](../results/erdos-917-critical-graphs/PROOF.md) is independent of the calculations. See the [test cases and review limits](../results/erdos-917-critical-graphs/REVIEW.md).
 
+## Erdős–Freud sumsets and quasi-Sidon sets
+
+Run the standard-library tests with assertions enabled.
+
+```sh
+python3 results/erdos-819-quasi-sidon/check.py
+python3 results/erdos-819-quasi-sidon/check_digits.py
+python3 results/erdos-819-quasi-sidon/sharp/verify.py
+```
+
+These check the earlier reflection estimates, the private digit blocks, exact integer lifts with and without carries, the dilation count and finite convolution identities. The limiting arguments are in the [written proof](../results/erdos-819-quasi-sidon/sharp/README.md) and [whole sumset curve](../results/erdos-819-quasi-sidon/sharp/curve.md). See [sources and self-audit](../results/erdos-819-quasi-sidon/sharp/REVIEW.md) for scope.
+
 ## Erdős–Selfridge least-common-multiple exceptions
 
 Run both commands from the repository root with Python 3.12 or later.
@@ -86,10 +98,6 @@ The first checks the five small minima and 448 interval witnesses through 100,00
 ## Shiu’s harmonic denominator counting conjecture
 
 Run `python3 results/shiu-harmonic-denominators/check_example.py` to reproduce Shiu’s cancellation interval from 54 through 87 by exact fraction arithmetic. The unbounded multiplicative gaps are proved using prime frequencies and simultaneous approximation. [Proof](../results/shiu-harmonic-denominators/PROOF.md) · [Independent review](../results/shiu-harmonic-denominators/REVIEW.md)
-
-## Erdős–Freud sumsets and quasi-Sidon sets
-
-Run `python3 results/erdos-819-quasi-sidon/check.py` to check the rational bound, cyclic lift counts and reflection formula. Run `python3 results/erdos-819-quasi-sidon/check_digits.py` for the digit and carry tests. Both use the standard library with assertions enabled. The limiting arguments are in the [written proofs](../results/erdos-819-quasi-sidon/).
 
 ## Erdős’s minimum overlap problem
 
