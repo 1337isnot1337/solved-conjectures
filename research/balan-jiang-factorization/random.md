@@ -16,7 +16,7 @@ Fix $`m\ge2`$, $`\rho=1/m`$, $`d=n^\rho`$. We can choose a simple graph with adj
 \end{aligned}
 ```
 
-Indeed take independent edges of probability $`d/n`$. The first bound follows by scalar concentration and a union bound. For the second, the centered adjacency matrix is a sum of independent centered symmetric matrices of norm at most one, with sum of expected squares at most $`dI`$. The [matrix Bernstein inequality](https://arxiv.org/abs/1501.01571) gives the estimate with high probability, since $`d/\log n\to\infty`$. The omitted diagonal contributes $`1/n`$ after division. For the third bound, at fixed sizes $s,t$ the count before division is at most twice a binomial count with at most $st$ trials and probability $`d/n`$. The expectation of the exponential of that binomial count is at most $`\exp((e-1)std/n)`$. Markov's inequality with a sufficiently large $C$ makes the failure probability at most $`n^{-3(s+t)}`$ for nonempty sets. Sum over at most $`n^{s+t}`$ choices at each size.
+Indeed take independent edges of probability $`d/n`$. The first bound follows by scalar concentration and a union bound. For the second, the centered adjacency matrix is a sum of independent centered symmetric matrices of norm at most one, with sum of expected squares at most $`dI`$. The [matrix Bernstein inequality, Theorem 6.1.1](https://arxiv.org/abs/1501.01571) gives the estimate with high probability, since $`d/\log n\to\infty`$. The omitted diagonal contributes $`1/n`$ after division. For the third bound, at fixed sizes $s,t$ the count before division is at most twice a binomial count with at most $st$ trials and probability $`d/n`$. The expectation of the exponential of that binomial count is at most $`\exp((e-1)std/n)`$. Markov's inequality with a sufficiently large $C$ makes the failure probability at most $`n^{-3(s+t)}`$ for nonempty sets. Sum over at most $`n^{s+t}`$ choices at each size.
 
 Fix the graph. Independently on each unordered edge put a standard normal variable divided by $`\sqrt d`$, symmetrically in both positions of a matrix $W$. All other entries are zero. Regard $W$ as a function of the independent standard normal vector $g$.
 
@@ -82,6 +82,8 @@ Let $C$ denote coordinate clipping at magnitude $`n^{-(t-\eta)/2}`$. Each coordi
 \\ &\le 9^j n^{t-\eta}\|Ha\|_2^2=o(1).
 \end{aligned}
 ```
+
+Here is a short derivation of the fourth moment bound. For a multilinear polynomial $F$ of degree at most $j$ in independent random signs, separate the last sign $s$ and write $`F=A+sB`$. The fourth moment is $`\mathbb E(A^4+6A^2B^2+B^4)`$. Cauchy–Schwarz bounds this by $`(\|A\|_4^2+3\|B\|_4^2)^2`$. Induction on the number of signs, with degrees at most $j$ and $`j-1`$ respectively, gives $`\|F\|_4^2\le 3^j(\mathbb E A^2+\mathbb E B^2)`$. Constants are immediate. Replace each standard normal by a normalized sum of independent signs, using disjoint sets of signs, and reduce squared signs to one. The degrees do not increase. Moments of each fixed order converge to the Gaussian moments by expanding the powers of the normalized sums, with only pairings surviving in the limit. This proves the asserted inequality.
 
 For the clipped recurrence $`y_0=u`$, $`y_1=C(Wu)`$, $`y_{j+1}=C(W y_j-y_{j-1})`$, this implies $`\mathbb E\|y_j-Q_j(W)u\|_2^2=o(1)`$. Indeed on $`\|W\|\le K`$ subtract the two recursions, using nonexpansiveness of $C$ and induction at fixed depth. The exceptional event contributes $`o(1)`$ by the moment and tail bounds. It follows that
 
