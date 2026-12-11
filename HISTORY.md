@@ -1,5 +1,9 @@
 # History
 
+## 11 December 2026 — Non-jumps for triples below 4/9
+
+[A family of 3-graphs](results/liu-mubayi-nonjump/) gives a nondegenerate interval of non-jumps inside (0.400, 0.405) and a left neighborhood of 4/9. This disproves the lower assertion of Liu and Mubayi’s Conjecture 1.2. Replacing subtrees at successively greater depths gives overlapping ranges of Lagrangians. The first non-jump for triples remains undetermined.
+
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
