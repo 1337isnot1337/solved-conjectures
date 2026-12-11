@@ -68,6 +68,10 @@ python3 scripts/verify_lean_target.py \
   --out /tmp/fu-tang-han-zeng-gamma-check
 ```
 
+## Grekos’s typical order problem
+
+Run `python3 -I -B results/grekos-typical-order/check.py`. It checks finite examples of the auxiliary construction at moduli 7, 11, 13 and 25, including repeated terms, the marked pair condition and replacement sums. The [upper bound](../results/grekos-typical-order/upper.md) and [lower construction](../results/grekos-typical-order/lower.md) are written arguments independent of these tests. See [sources and review](../results/grekos-typical-order/REVIEW.md) for the tested cases and proof checks. Self-review only, with no Lean formalization.
+
 ## Erdős’s nine-color critical graph conjecture
 
 Run `python3 results/erdos-917-critical-graphs/verify.py` for the explicit coloring checks on four graphs. For an optional SAT cross-check with `python-sat` installed, run `python3 results/erdos-917-critical-graphs/check_sat.py`. Both scripts use the same graph generator. The [proof](../results/erdos-917-critical-graphs/PROOF.md) is independent of the calculations. See the [test cases and review limits](../results/erdos-917-critical-graphs/REVIEW.md).
