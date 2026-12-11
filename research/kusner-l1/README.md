@@ -7,6 +7,7 @@
 Kusner asks whether $`e(\ell_1^d)=2d`$ for every positive integer $`d`$. Here $`e`$ is the maximum size of an equilateral set. The points $`\pm e_j/2`$ attain the proposed answer. A counterexample would give $`2d+1`$ points with every pair at distance one after scaling and taking a subset. There is no restriction on coordinate values or on ties.
 
 - [The exact optimization for an individual coordinate](chain.md) uses all the cumulative masses in that coordinate. It gives the best possible bound available from its own quadratic inequality and span alone. Its proof also gives an exact dual test for any prescribed family of orders. The general problem requires a bound uniform over all families of orders.
+- [Finite-gap correction and groups of small radius](spacing.md) gives the sharp span inequality when the number of gaps is prescribed. It also gives a quantitative penalty when labels of small radius are confined to a common subinterval.
 - These are written arguments. They have no independent review or formal verification. I am keeping this work on the research branch.
 
 ## Source and scope audit, 11 December 2026
