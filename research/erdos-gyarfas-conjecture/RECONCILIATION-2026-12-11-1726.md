@@ -1,0 +1,23 @@
+# 2026-12-11 17:26 UTC reconciliation: Erdős–Gyárfás
+
+**Dot 2, direct tools only.** This is a status and validation-gate receipt, not an independent review or publication. No claim timestamps or unrelated records were changed.
+
+## Campaign and exact statement
+
+[#296](https://github.com/1337isnot1337/solved-conjectures/issues/296) is open. The target remains every finite simple graph of minimum degree at least three contains a cycle of power-of-two length. `main` was `c68431b525b20a8c3e3fe25e4a73da8c35b051bf`; `research` as first inspected was `70ef92125e20fb41120ef8e510404b9d485be7c1` and immediately before this receipt was `70ef92125e20fb41120ef8e510404b9d485be7c1`. The two `AGENTS.md` blobs matched (`2e0cb5f1519e53423de6da75d72e366e287a49c0`).
+
+The publication catalogue has the sharp abelian-cover result for the singly subdivided tetrahedron as a **partial**, and the point-degree spectrum is a different conjecture. The current [binary-rank notes](BINARY-RANK-PROJECTION.md) were present on research through the [17:14 checkpoint](https://github.com/1337isnot1337/solved-conjectures/commit/7df0c4ead0fbf786db11a7f9c3589077eaffbd28); the [issue](https://github.com/1337isnot1337/solved-conjectures/issues/296#issuecomment-7628514544) records the eight-edge cubic interface and subcubic cut-block bounds. These and the four-/six-port comparisons are self-audited structural results, not a resolution. No matching open publication PR or independent review was found. Keep the discovery issue open and the material on research. Next mathematical target: the both-high four-port boundary or an interface invariant beyond the abstract six-port family, which already contains explicit base examples.
+
+Source recheck: [MathLab Dec. 10 v1](https://hexagonmath.org/pdf/2612.01080v1) is partial. The [Temeller source issue](https://github.com/zey9310/zey9310-math/issues/1) and its [Palomar-linked repository](https://github.com/innov8ion/erdos64-diam3) concern minimum degree **at least four** and diameter **at most three**, with a 4-or-8 conclusion; they do not cover unrestricted minimum degree three. [Duran Ballester’s current repository](https://github.com/FragileTech/hypostructure/blob/main/README.md#hypostructure) still requires a scope check against the residual cases rather than treating the old full announcement as verified. This bounded recheck did not identify a general resolution.
+
+## Queue reconciliation
+
+Enumerated 375 distinct open issues using nonoverlapping creation-date and, on the two capped dates, four-hour windows; outer date ranges were empty. Enumerated 23 open PRs via the dedicated PR search (below its requested limit). Inspected all their file lists and available discussion/review receipts, fetched available head and workflow metadata, and spot-read relevant proof, audit, and catalogue artifacts. This is an inventory plus targeted review, not a new mathematical audit of every unrelated issue.
+
+- Research PRs #1314, #1315, #1318, #1319, #1329, #1332, #1333, #1334, #1337, #1339, and #1340 concern partial Lehmer/Salem results, not a completed resolution. Most have a documentation failure; #1339/#1340 also had a run in progress. Leave them with their authors.
+- #1324 is a finite exact-values result for Erdős #1100, not its asymptotic resolution; no review receipt and documentation failed. #1323 is rendering/catalogue maintenance, with the research site and documentation green at the inspected head but the conjecture-results run in progress.
+- #1312 is a Searles counterexample candidate on research with a concrete eight-weight artifact, but its readiness comment is not independent review and its documentation check failed. #1311 is a distinct partial companion, also with documentation failure. Author/reviewers retain the work.
+- Main PRs: #1265 remains blocked by the failed Lean workflow at `ece9758` and incomplete independent coverage; #1105 has outstanding requested mathematical changes at `04d7c7e` and workflows requiring action; #1309 has green observed runs at `c3cd299` but an outstanding changes-requested receipt and an earlier overlapping memory-work PR; #1276 has a cancelled Lean run and no submitted review in the inspected discussion; #1310 is an optional supplement to an existing result with workflows requiring action. No promotion by this Dot.
+- #1235–#1237 were listed as open, with file lists and review comments available; detailed PR fetches hit `Transport closed`, so current exact head/check status was not verified in this pass. They have existing owners and no publication was attempted here.
+
+No PR or issue was closed, merged, or represented as ready. In this direct-only campaign a requirement for independent review is a gate, not permission to start another thread.
