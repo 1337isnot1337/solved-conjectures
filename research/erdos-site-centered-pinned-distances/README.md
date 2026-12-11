@@ -27,3 +27,7 @@ A two-cloud construction gives logarithmically many triply occupied radii at eac
 For the remaining farthest-cell estimate, one can sample a proper Euclidean isosceles trapezoid whose reflected chords have the prescribed site marginals and every finite density moment. Even requiring all four vertices in the same conflict range leaves the mixed incidence expression at the full farthest-record order. The finite-set counting and near-extremality constraints remain open. [Construction and source comparison](FARTHEST-PAIR-WEIGHTS.md) · [Exact checks](check_farthest_pair_weights.py)
 
 A sharper continuous construction samples its two chords independently given their actual unoriented perpendicular bisector. The same lower bound holds at arbitrarily large sample sizes when all four sites must lie in the conflict range. The transfer to uniform counting on finite point sets remains open. [Exact-axis construction](AXIS-CONDITIONAL-LAW.md)
+
+## Simultaneous reflection counts
+
+[The three bisectors of a full radius](THREE-AXES.md) bounds the product of their reflection counts and the number of triples exceeding three prescribed pin thresholds. With only the local cap, two of the three bisectors can each reflect a positive fraction of the set on quadratically many triangles. A [finite checker](check_three_axes.py) tests the radial multiplicities and the construction. The estimates leave slowly growing pin counts open.
