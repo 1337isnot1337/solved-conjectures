@@ -8,6 +8,8 @@ Fix a triangle $`T`$. Its three vertices have disjoint sets of twelve neighbors 
 
 A grid means an induced three-by-three rook graph through $`T`$. Its six points in $`U`$ form a triangular prism component, with one matching edge in each fiber. Label the two triangles of that prism by signs. Every exterior point sees exactly one of the six points. Indeed pairs in the grid already have all their common neighbors inside it, and the nine grid vertices send 90 edges to the 90 other points.
 
+The [connected-shell theorem](CONNECTED.md) gives a different recovery criterion using only the exterior.
+
 ## Theorem
 
 Designate any $`d`$ of these prism components, $`1\le d\le5`$. Supply the labeled exterior graph and the columns $`B_0`$ of all **other** points in $`U`$, with their fibers. Then there is **at most one** way to fill the missing $`6d`$ columns in a Conway graph, up to permuting the designated prisms and exchanging the two signs in any one of them.
