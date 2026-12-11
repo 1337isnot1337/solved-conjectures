@@ -34,7 +34,7 @@ def small_cover(edges, degree):
 
 
 def classify():
-    inside, outside = set(), set()
+    inside, outside, crosses = set(), set(), set()
     total = 0
     for size in range(3):  # Three internal triples violate sparsity on 7 points.
         for triples in combinations(INTERNAL, size):
@@ -50,6 +50,8 @@ def classify():
                     adj = {p for e in triples for p in combinations(e, 2)} | set(pairs)
                     if any(adj.isdisjoint(combinations(t, 2)) for t in INTERNAL):
                         continue
+                    if not triples:
+                        crosses.add(canonical(pairs, ()))
                     if small_cover(edges, degree):
                         continue
                     if triples:
@@ -67,11 +69,15 @@ def classify():
 
     rows = ("24 26 46", "14 24 26", "14 45 26", "14 36 24", "14 36 25 24")
     expected = {canonical(decode(row), ((1, 3, 5),)) for row in rows}
+    across = ("13 14 23 24", "13 14 23 25 46", "13 14 25 26", "13 14 25 26 35",
+              "13 14 25 26 35 46", "13 14 25 36 46", "13 15 24 26 35 46")
+    require(crosses == {canonical(decode(row), ()) for row in across}
+            and len(crosses) == 7, "seven cross graphs")
     triangles = canonical(decode("13 15 35 24 26 46"), ())
     if inside != expected or len(inside) != 5 or outside != {triangles}:
         raise ValueError((inside, outside))
     print(f"{total} labelled patterns with an internal triple, five symmetry classes")
-    print("No internal triple here or at neighbors: two triangles")
+    print("No internal triple at the root: seven classes, one with only matchings")
 
 
 # Maximize the deletion bounds at the upper endpoint of the eta interval.
@@ -120,7 +126,7 @@ def deletion_tests():
     require(allowed == {(1, 3), (1, 4), (1, 5), (1, 6), (2, 5)}, "claw counts")
     require(3 * D + 4 * C - A < 146 < LIGHT, "claw lightness")
     require(3 * D + 2 * C - A < 48 < 2 * 32, "three components")
-    require(48 + 3 * A + 4 * B - 2 * P < 0, "two full members")
+    require(48 + 3 * 105 + 4 * B - 2 * P < 0, "two full members")
     print("Deletion, replacement and claw bounds passed")
 
 
@@ -137,7 +143,21 @@ def cover_cases():
         print(f"{paid} covering {paid}: (edges, components, heavy, isolates) = {sorted(cases)}")
 
 
+def cross_tests():
+    require(3 * P - 5 * A - 7 * B < 83 < LIGHT - C, "four cross-pair labels")
+    require(83 - B + 2 * C < min(A, LIGHT), "redundant edge, three pieces")
+    require(83 - B + C < 32, "redundant edge, two pieces")
+    require(possible(83, 1, 2, 4, 8) == {(4, 0, 0)}, "incompatible pair in row I")
+    eta = Fraction(1, 90)
+    require(0 < eta <= ETA and 3 * 45 * eta <= 9 and 6 * 45 * eta <= 3,
+            "layer inequality")
+    require(1 - (224 - eta) / P == Fraction(8, 15) + Fraction(1, 43200),
+            "Sidon constant")
+    print("Four-cross cut bounds and final constant passed")
+
+
 if __name__ == "__main__":
     classify()
     deletion_tests()
     cover_cases()
+    cross_tests()
