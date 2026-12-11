@@ -1,13 +1,26 @@
-# The order of Ulam decompositions of two triple systems
+# The order of Ulam decompositions of triple systems
 
-Given two n-vertex triple systems with the same number of edges, partition their edge sets into corresponding isomorphic pieces. Each piece can use its own vertex bijection. Let U₂(n,3) be the maximum over pairs of the minimum number of pieces. Triple systems here are simple 3-uniform hypergraphs. Pieces need not be induced.
+Given k simple 3-uniform hypergraphs with n vertices and the same number of edges, partition their edge sets into corresponding isomorphic pieces. For each part, one isomorphism type must occur in all k systems. Different parts may use different vertex bijections. Pieces need not be induced. Write $`U_k(n,3)`$ for the maximum over such families of the minimum number of parts.
 
-**Theorem.** As n tends to infinity,
+**Theorem.** For each fixed integer k ≥ 2, as n tends to infinity,
 ```math
- U_2(n,3)=\Theta\left(\frac{n^{4/3}}{(\log n)^{2/3}}\right).
+ \begin{aligned}
+ U_2(n,3)&=\Theta\left(n^{4/3}/(\log n)^{2/3}\right),
+ \\ U_3(n,3)&=\Theta(n^{3/2}),
+ \\ U_k(n,3)&=\Theta\left((n^2/\log n)^{3(k-1)/(3k-1)}\right)
+ \qquad(k\ge4).
+ \end{aligned}
 ```
 
-This determines the order of growth asked about for two triple systems in [Chung's problem list](https://mathweb.ucsd.edu/~erdosproblems/erdos/newproblems/HypergraphDecomposition.html) and [her survey, problem 101](https://fanchung.ucsd.edu/wp/ep.pdf). There is no claim here about the leading constant, exact finite values, or systems of higher uniformity or multiplicity. See [sources and checks](sources.md) and [issue 1437](https://github.com/1337isnot1337/solved-conjectures/issues/1437). This written proof has not had independent mathematical review, external refereeing or Lean verification.
+This determines the growth orders for triple systems in [Chung's problem list](https://mathweb.ucsd.edu/~erdosproblems/erdos/newproblems/HypergraphDecomposition.html) and [her survey, problem 101](https://fanchung.ucsd.edu/wp/ep.pdf). The constants can depend on k. There is no claim about the leading constants, exact finite values, higher uniformity or estimates uniform in growing k. See [sources and checks](sources.md) and [issue 1437](https://github.com/1337isnot1337/solved-conjectures/issues/1437). The written proof has not had independent mathematical review, external refereeing or Lean verification.
+
+## Proof guide
+
+For three systems, [a star, disjoint cliques and a linear triple system](many.md) force an obstruction that already requires order n to the power 3/2 parts. A theorem on unavoidable hypergraphs suffices with random overlap for the matching upper bound.
+
+For four or more, [a clique and independent random systems](many.md) give a larger lower bound. To match it we need an improvement over random overlap near one density. The [reduction](simultaneous.md) handles concentration of edges at vertices or pairs. In the final case we [align two classes at random and choose the third after seeing the alignment](moments.md). Counting pairs of ordered matchings gives the logarithmic gain. The proof for three or more uses only the elementary star estimate from the two-system argument.
+
+For two systems we also determine the order of the greatest common piece guaranteed at each edge count. The following sections give the proof.
 
 ## The common-piece estimate
 
