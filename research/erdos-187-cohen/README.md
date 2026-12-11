@@ -33,4 +33,4 @@ Coverage is incomplete. The direct Ulam and default formal-conjectures file requ
 
 The finite construction uses label words from rotations, separating progressions with many visits to both colors from those with affine lifts. A sparse perturbation indexed by a box and a squared-norm band deals with the latter. The intended extension uses successive scales. It needs to keep old restrictions valid after adding more coordinates and to handle steps near a rational multiple of a previous period. These are distinct obligations, since a rare perturbation at any one scale can be repeated along many terms of a progression at a later scale.
 
-**Status.** Active research. No resolution claimed.
+**Status.** The [candidate proof](PROOF.md) gives $`L_c(d)=O(\log d/\log\log d)`$ for a single coloring. This would answer the specific logarithmic question negatively. It is under examination and has no independent review or formal verification.
