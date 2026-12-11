@@ -12,7 +12,7 @@ For $`A\subseteq\mathbb N`$ let $`r_A(n)`$ count ordered pairs of positive integ
  C\,\frac{\log n}{(\log\log n)^\alpha}.
 ```
 
-The set and constants can depend on the exponent. The lower bound tends to infinity while the upper bound is $`o(\log n)`$. The [particular example with exponent one](https://github.com/1337isnot1337/solved-conjectures/issues/1533) remains open. So do the [positive logarithmic limit](https://github.com/1337isnot1337/solved-conjectures/issues/1382) and the [Erdős–Turán conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/379).
+The set and constants can depend on the exponent. The lower bound tends to infinity while the upper bound is $`o(\log n)`$. The [particular example with exponent one](https://github.com/1337isnot1337/solved-conjectures/issues/1533) is a separate question. See also [the subsequent written argument for a positive logarithmic limit](https://github.com/1337isnot1337/solved-conjectures/tree/befdf128990016107728e431b0dc290e93ef8d85/research/erdos-66-logarithmic-bases/limit) and the [Erdős–Turán conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/379) on bounded counts.
 
 **Verification.** Written proof with direct author audit and [finite arithmetic checks](check.py). No independent review or Lean formalization.
 
