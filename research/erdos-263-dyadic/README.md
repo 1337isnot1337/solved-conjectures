@@ -18,6 +18,8 @@ Thus there are at most $\log_2 N+O(1)$ such indices up to $N$. For example, if $
 
 The [one-index estimate](quadratic-gap.md) rules out isolated visits at a smaller absolute error scale. It also allows rational multiples of the reference sequence.
 
+The [algebraic approximation theorem](algebraic-approximation.md) gives a different obstruction on a full tail. Its square-root application answers the [specific question left by Jongsma](https://github.com/dionyziuz/erdos263-palomar/blob/46ac8be49a7cc7075a37444ebf0c9c1d41db3e64/paper/main.tex#L559) about $b_n=\lfloor E_n(1+c/\sqrt{n+1})\rfloor$ with irrational $c>0$.
+
 ## Integer coordinates
 
 Write the sum as $p/q$ with positive integers $p,q$. For $n\ge1$ put
