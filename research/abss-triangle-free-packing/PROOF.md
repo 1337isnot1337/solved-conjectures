@@ -90,7 +90,7 @@ This last bound only uses the upper bound $\theta$ on the removal probability.
 
 ## 4. Two product estimates
 
-For an edge $xy$ of the remaining guest, take $i\in I(x)$ and $j\in I(y)$. In a sum of products $w^{\prime}_{xi}w^{\prime}_{yj}$ we will require that either
+For an edge $xy$ of the remaining guest, take $i\in I(x)$ and $j\in I(y)$. In a sum of products of these two updated weights we will require that either
 
 - the labels $i,j$ both remain, or
 - the rows $x,y$ and the label $j$ all remain.
@@ -162,7 +162,7 @@ D_{xy}
 
 Initially $s_A,r_x,c_i,C_{ik}$ are one, $f_{iA},k_x$ are at most one and $D_{xy},J_{Ai}$ are at most four. In $J_{Ai}$ the fixed column $i$ is tested against the neighborhoods of the different rows of $A$.
 
-Primes indicate values after a round. For probability estimates evaluate each queried statistic even when its fixed indices disappear, using the weights on the old domain. Only summation indices are restricted to remaining objects. Thus, for example, $D^{\prime}_{xy}$ restricts the two labels, and $J^{\prime}_{Ai}$ restricts the two rows and the summed label. Only the estimates for surviving fixed indices are needed.
+Primes indicate values after a round. For probability estimates evaluate each queried statistic even when its fixed indices disappear, using the weights on the old domain. Only summation indices are restricted to remaining objects. Thus, for example, $`D^{\prime}_{xy}`$ restricts the two labels, and $`J^{\prime}_{Ai}`$ restricts the two rows and the summed label. Only the estimates for surviving fixed indices are needed.
 
 There is a choice in every round satisfying **all** the following bounds, as long as the hypotheses at the start of Section 3 hold.
 
@@ -182,7 +182,7 @@ G_{ik}&=\frac{2\theta K^2}{B_A}\sum_{x\in X_A}u_{xik},
 \end{aligned}
 ```
 
-Indeed, except for $k^{\prime}_x$, take expectations using Section 3 for the linear and potential estimates and Section 4 for products. The supports in $D$ and $J$ have at most $4qB^2$ and $4dqB^2$ summands with $F_{ij}=1$, respectively. Hence the normalized error terms are $O(\theta^2 L K^2)=o(\eta)$. The [one-round concentration proof](CONCENTRATION.md) gives simultaneous errors $o(\eta)$ relative to the expectations and a direct bound for $k^{\prime}_x$.
+Indeed, except for $`k^{\prime}_x`$, take expectations using Section 3 for the linear and potential estimates and Section 4 for products. The supports in $D$ and $J$ have at most $4qB^2$ and $4dqB^2$ summands with $F_{ij}=1$, respectively. Hence the normalized error terms are $O(\theta^2 L K^2)=o(\eta)$. The [one-round concentration proof](CONCENTRATION.md) gives simultaneous errors $o(\eta)$ relative to the expectations and a direct bound for $`k^{\prime}_x`$.
 
 For each fixed $i$, the extra term in the product estimate is small on average over $k$. Indeed,
 
