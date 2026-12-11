@@ -24,3 +24,11 @@ Terms included Erdős 177, Erdos177, common difference, discrepancy of arithmeti
 - Both repository catalogues and research notes were checked at `c68431b52` and `248d547ad`, with a subsequent update through `fd317dd28` on research. Repository issue and PR searches, open discussions and project coordination showed no matching campaign. References to Korsky on other numbered problems concern different statements.
 
 No previous proof of the entropy criterion turned up in the targeted searches. It is a partial result for Erdős 177. A proof of nonattainability would still leave the size of the optimal loss to determine.
+
+## Automatic sequences
+
+The additional questions are whether every automatic sign sequence has square-root fluctuations along one fixed progression and whether any long endpoint coloring can correlate with shifts of a fixed automatic sequence. We checked terms including automatic sequences, arithmetic progressions, rarefied sums, Gelfond exponents, Rudin–Shapiro, exponential sums at rational points and substitution spectra in the literature, repository and discovery indices above. Results for a particular sequence, upper bounds at all frequencies, and behavior at an arbitrarily varying frequency leave the fixed-step assertion unresolved. We did not find either general conclusion. This search is bounded.
+
+The sharpness example is classical. The proof of the lower bound uses the finite kernel definition and digit matrices directly. For background on spectral measures of substitutions see [Bartlett](https://arxiv.org/abs/1410.8106). The correlation proof handles transient states as well as recurrent ones and uses finite aligned blocks to avoid assumptions of unique ergodicity.
+
+For the number-theoretic input compare [Einsiedler, Fishman and Shapira](https://arxiv.org/abs/0908.2350) and [Aka and Gonen Cohen](https://arxiv.org/abs/2611.15558). Unbounded continued-fraction digits or a dense trajectory alone would not contradict the cusp estimate. The input actually used is [Shi, v5, Corollary 4.2](https://arxiv.org/pdf/1103.1244v5#page=9), allowing a loss of mass. The proof supplies the lift in special linear groups using the square of the base and the elementary entropy argument from Lemma 5.2. Tightness is needed only for the common submeasure. No claim of a new measure-rigidity theorem is intended.

@@ -1,6 +1,6 @@
 # One coloring for every common difference
 
-[Issue 1346](https://github.com/1337isnot1337/solved-conjectures/issues/1346) · [Sources and scope](SOURCES.md) · [Entropy proof](ENTROPY.md) · [Finite estimates](FINITE.md)
+[Issue 1346](https://github.com/1337isnot1337/solved-conjectures/issues/1346) · [Sources and scope](SOURCES.md) · [Entropy proof](ENTROPY.md) · [Finite estimates](FINITE.md) · [Fixed step](FIXED-STEP.md) · [Orthogonality](ORTHOGONALITY.md)
 
 **Partial result.** The square-root endpoint of [Erdős problem 177](https://www.erdosproblems.com/177) remains open here. The argument below determines exactly when the discrepancy bound allows exponentially many colorings. A single coloring could still exist when the entropy is zero.
 
@@ -15,6 +15,8 @@ Write `D(d)` for the supremum of the absolute sum of the signs over finite arith
 \exp\left(O_C\left(N\frac{(\log\log N)^2}{\log N}\right)\right).
 ```
 
+- **Finite automata.** Every [automatic sign sequence](FIXED-STEP.md) has square-root or larger fluctuations in the length along some single fixed progression. Even if the allowed bound depends arbitrarily on the common difference, this rules out automatic sequences. Under the square-root bound on the difference, an admissible word's agreement rate with any fixed automatic sign sequence must approach one half [uniformly over shifts](ORTHOGONALITY.md).
+
 For example, `g(d) = √(d log(2d))` already forces zero entropy. Replacing the logarithm by its power `1 + ε` allows positive entropy for every positive `ε`. The theorem deals with uniform bounds on all progressions, including those with very large starting point.
 
-**Status.** Research draft prepared with OpenAI Codex for Cinna Davis's collection. The proof uses the finite signing argument in Samuel Korsky's December 3 preprint. The entropy dichotomy and its application to the endpoint are the contributions proposed here. No independent review, formal verification or external acceptance is claimed.
+**Status.** Research draft prepared with OpenAI Codex for Cinna Davis's collection. The proof uses the finite signing argument in Samuel Korsky's December 3 preprint. The entropy dichotomy, finite estimate and automatic-sequence obstructions are the contributions proposed here. No independent review, formal verification or external acceptance is claimed.
