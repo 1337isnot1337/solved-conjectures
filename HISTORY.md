@@ -1,8 +1,8 @@
 # History
 
-## 11 December 2026 — The one-third threshold for ordinary eight-cycle connectivity
+## 11 December 2026 — The one-third threshold for ordinary and strong eight-cycle connectivity
 
-The [converse](results/fox-sudakov-eight-cycles/) to [Li’s internal theorem](https://arxiv.org/abs/2606.06522v1) answers [Fox and Sudakov’s question on p. 1061](https://people.math.ethz.ch/~sudakovb/cycle-connected.pdf). The quadratic guarantee holds through $`\beta=1/3`$ and fails by a power above it. The [sparse estimate](results/fox-sudakov-eight-cycles/sparse.md) also determines when unbounded growth stops. These written proofs have author checks only.
+The [converse](results/fox-sudakov-eight-cycles/) to [Li’s internal theorem](https://arxiv.org/abs/2606.06522v1) answers [Fox and Sudakov’s question on p. 1061](https://people.math.ethz.ch/~sudakovb/cycle-connected.pdf). The quadratic guarantee holds through $`\beta=1/3`$ and fails by a power above it. The [strong version](results/fox-sudakov-eight-cycles/strong.md) also supplies a cycle of length at most six for incident pairs throughout the positive range. The [sparse estimate](results/fox-sudakov-eight-cycles/sparse.md) also determines when unbounded growth stops. These written proofs have author checks only.
 
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
