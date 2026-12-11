@@ -354,6 +354,12 @@ Earlier sources established the exceptional orders. These companion theorems are
 | --- | --- | --- | --- |
 | [Kovalev's conjecture](results/kovalev-hardy-duality/) | Complete proposed disproof of Conjecture 6.1. A uniform positive diagonal matrix family violates the lower Hardy-duality comparison in every order at least 500001. The supporting functional has dual norm exactly one; analytic Gaussian bounds give a strict rational separation. The separate upper inequality is not resolved. | Partial Lean | [Lean scope and receipt](results/kovalev-hardy-duality/FORMALIZATION.md) · [Proof](results/kovalev-hardy-duality/PROOF.md) · [Sources](results/kovalev-hardy-duality/SOURCES.md) · [Priority audit](results/kovalev-hardy-duality/PRIOR_AUDIT.md) · [Algebra review](results/kovalev-hardy-duality/ALGEBRA_REVIEW.md) · [Root review](results/kovalev-hardy-duality/ROOT_REVIEW.md) · [Checker](results/kovalev-hardy-duality/verify.py) · [Issue 209](https://github.com/1337isnot1337/solved-conjectures/issues/209) |
 
+## Spectral spread of symmetric matrices
+
+| Problem | Result | Formalization | Evidence |
+| --- | --- | --- | --- |
+| [Fallat–Xing rank-two spread conjecture](results/fallat-xing-spread/) | Proposed computer-assisted proof for every order at least two and every nondegenerate interval, with free diagonal. The two remaining parameter ranges give the exact maximum at an integer block size nearest to $`n/(3+a)`$ on $`[a,1]`$. No independent review. | Not formalized | [Negative endpoints](results/fallat-xing-spread/negative.md) · [Near one](results/fallat-xing-spread/near-one.md) · [Sources and checks](results/fallat-xing-spread/REVIEW.md) |
+
 ## Matrix norm inequalities
 
 | Problem | Result | Formalization | Evidence |
