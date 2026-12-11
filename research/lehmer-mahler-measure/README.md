@@ -209,3 +209,7 @@ measure of Lehmer's original example. The estimate leaves
 open the unrestricted problem and sequences whose block
 separation is insufficient relative to their exterior-root count.
 [Lehmer, 1933](https://doi.org/10.2307/1968172).
+
+## A strict threshold from a single prime
+
+For any $`1<B<2`$, a successful binary subset-sum test at one prime yields an explicit nontorsion unit of measure below $`B`$. Conversely, such a unit forces arbitrarily large multiples of $`\ln p`$ successes on a positive proportion of primes. The worked example at $`B=1.9`$ recovers the golden ratio. Whether any prime succeeds at Lehmer’s degree-ten number remains open. [Finite criterion and proof](a-single-prime-certificate-for-a-unit-below-any-prescribed-mahler-measure.md) · [Reproduce the example](verify_single_prime_mahler_certificate.py)
