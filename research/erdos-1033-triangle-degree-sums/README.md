@@ -2,6 +2,8 @@
 
 **Partial theorem for [Erdős problem 1033](https://www.erdosproblems.com/1033) · [issue 1361](https://github.com/1337isnot1337/solved-conjectures/issues/1361).** The unrestricted sharp constant remains open in this work.
 
+**Local optimality without a cut assumption.** The [degree-distribution theorem](local.md) shows that no counterexample can have a normalized degree distribution arbitrarily close to the optimized butterfly law. At equality it recovers the four classes, even for graphons. The argument permits exceptional vertices of arbitrary degree and makes no assumption on the support of the edges.
+
 Write $`d(v)=\deg(v)/n`$ throughout. For an independent set $`A`$ let $`D`$ be the mean of $`d`$ on $`A`$. Say that the following condition holds if $`A`$ is nonempty, $`D\ge 1/2`$, and for **every edge outside** $`A`$ its two endpoints have a common neighbor in $`A`$ of degree at least $`D`$. There is no restriction on how the witnessing neighbor varies with the edge.
 
 **Theorem.** Under this condition every graph with more than $`n^2/4`$ edges has a triangle with normalized degree sum greater than $`y=1.463877226961\ldots`$, the optimized butterfly coefficient. This coefficient is best possible even under the condition. The proof needs neither a given butterfly partition nor any uniformity of the bipartite graphs across the cut.
@@ -12,7 +14,7 @@ In fact the proof gives the stronger inequality
 D + \max_{uv\in E(G-A)}(d(u)+d(v)) \gt y
 ```
 
-for **every** independent set of mean degree at least $`1/2`$ in a graph above the threshold. The edge set in the maximum is nonempty by the bipartite bound. This conclusion concerns a sum of degrees and by itself does not produce a triangle. The common-neighbor assumption is used only for that last step.
+for **every** independent set of mean degree at least $`1/2`$ in a graph above the threshold. The edge set in the maximum is nonempty by the bipartite bound. This conclusion concerns a sum of degrees and by itself does not produce a triangle. The common-neighbor assumption is used only for that last step in the cut proof.
 
 * [The cut inequality](cut.md) charges excess degree to neighbors and identifies a sharp loss from the neighbors of one vertex.
 * [Scalar optimization](optimization.md) gives the algebraic coefficient and handles the boundary of the feasible region.

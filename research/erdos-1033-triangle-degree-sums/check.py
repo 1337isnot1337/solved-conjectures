@@ -82,3 +82,27 @@ for value, lower, upper in (
 ):
     enclose(value, lower, upper)
 print("All four masses and both partial weights are feasible.")
+
+# The four partial derivatives in the degree-distribution argument.
+a, p, x, w = symbols("a p x w")
+gamma = (a-x-w/2)/(a+x)
+beta = 1-x*(1+gamma)/p
+value = gamma*(a*(p+w)-p*x)+beta*p*(a+x)+(x*(1+gamma)+w/2)*y
+ba = (a*(p+w)-p*x+x*(y-a-x))/(a+x)
+bx = y-ba-a-x
+bw = (y-ba)/2
+check(cancel(value-(a*ba+p*(a+x)+x*bx+w*bw)) == 0)
+for mass, derivative in [
+    (a, (1-gamma)*ba+(beta+gamma)*p+gamma*w),
+    (p, (1+gamma)*a+(1-gamma)*x),
+    (x, (1+gamma)*bx+(beta-gamma)*p),
+    (w, bw+gamma*a),
+]:
+    check(cancel(diff(value, mass)-derivative) == 0)
+# Use units of 1/100000 for the four masses and 1/1000 for the multipliers.
+check(459*(42729+7095) < 1000*(42727-7095-25470//2))
+check(460*(42727+7094) > 1000*(42729-7094-25468//2))
+check(420*24708 > 1460*7095 and 418*24710 < 1459*7094)
+check((459+580-18)*42727 > 582*(2*24710+25470))
+check((459-18)*42727 > 582*24710 and 580-460 > 18)
+print("Four derivatives and positive coefficients for all edge losses verified.")
