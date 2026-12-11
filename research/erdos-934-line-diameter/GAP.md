@@ -7,7 +7,7 @@
 **Theorem.** Let $`t\ge2`$ be an integer, let $`k=t-1`$, and let $`G`$ be a finite simple graph of maximum degree at most $`d`$ with $`m\gt0`$ edges. If the diameter of its line graph is at most $`t`$, then
 
 ```math
-m\le\frac{3d^t}{2(1+16^{-k}/45000)}.
+m\le\frac{3d^t}{2(1+4^{-k}/400)}.
 ```
 
 In particular each fixed diameter admits an upper coefficient strictly smaller than $`3/2`$. The saving is small and depends on the diameter. For comparison, [Cambie, Cames van Batenburg, de Joannis de Verclos and Kang, Theorem 6](https://arxiv.org/pdf/2103.11898#page=3) have an upper bound with coefficient $`3/2`$ and lower-order savings. Their estimate can be better at finite degrees. At diameter two much stronger bounds are known. This theorem leaves the proposed sharp bounds at diameters three and above unsettled.
@@ -16,7 +16,7 @@ The proof first shows that near equality forces the support of a walk kernel, af
 
 ## 1. The support and a deficit inequality
 
-Discard isolated vertices. Let $`P`$ be simple random walk on $`G`$ with stationary probability $`\pi(x)=\deg(x)/(2m)`$. Kernels are functions on vertex pairs. Write $`\int`$ and $`\|\cdot\|_1`$ for integration and the absolute first moment under $`\pi\otimes\pi`$, using just $`\pi`$ for functions of one variable. The symmetric transition densities are
+Discard isolated vertices. Let $`P`$ be simple random walk on $`G`$ with stationary probability $`\pi(x)=\deg(x)/(2m)`$. Kernels are functions on vertex pairs. Take integrals, inner products and norms under $`\pi\otimes\pi`$, using just $`\pi`$ for functions of one variable. The symmetric transition densities are
 
 ```math
 K_j(x,y)=\frac{P^j(x,y)}{\pi(y)} \qquad (j\ge0).
@@ -68,74 +68,119 @@ Since $`2b^2\le b\le U-a`$, and $`\int U=p`$, it follows that
 \le \frac{3p-1}{2}=:\varepsilon. \tag{1}
 ```
 
-In particular $`p\ge1/3`$. We will show $`\sqrt{\varepsilon}\ge 4^{-k}/300`$. In what follows write $`u=\sqrt{\varepsilon}`$ and assume $`u\le1/10`$, since otherwise the claim is immediate.
+In particular $`p\ge1/3`$. We prove $`\varepsilon\ge 4^{-k}/800`$. We may assume $`\varepsilon\le1/1000`$, since otherwise the result follows at once. Put $`u=\sqrt{\varepsilon}`$.
 
-## 2. An approximate eigenfunction and its row correlations
-
-Pointwise domination and (1) give
+The crucial consequence of (1) is a mean square bound. On $`C`$, the integrals of $`(L-1/2)^2`$ and $`(R-1/2)^2`$ agree by symmetry. Their pointwise average equals $`(a-1/2)^2+b^2`$. Since $`\int b\le\int(U-a)=\delta`$, $`b^2\le b/2`$ and $`L^2\le U`$, we obtain
 
 ```math
-\|3S-K_k\|_1\le3\delta+|3p-1|\le8\varepsilon.
-\tag{2}
+\left\|L-\frac{1-S}{2}\right\|_2^2
+\le\int_T U+\int_C(a-1/2)^2+\delta/2
+\le\varepsilon. \tag{2}
 ```
 
-Also $`\int b\le\int(U-a)=\delta`$. Using Cauchy–Schwarz on $`C`$ gives
+## 2. Correlations along a walk
+
+Write $`F=3S-1`$, $`\lambda=-1/2`$, $`\rho=\lambda^k`$ and $`r=|\rho|`$. Then $`|F|\le2`$, the pointwise square satisfies $`F^2=F+2`$, and (2) reads $`\|PF-\lambda F\|_2\le3u`$. By stationarity and Jensen's inequality $`P`$ contracts the second norm. Summing a geometric series gives
 
 ```math
-\left\|L-\frac{1-S}{2}\right\|_1
-\le\int_T U+\int b+\frac{u}{\sqrt{2}}
-\le3\varepsilon+\frac{u}{\sqrt{2}}.
+\|P^jF-\lambda^j F\|_2\le6u \qquad(j\ge0). \tag{3}
 ```
 
-Define $`F=3S-1`$ and $`\mu(x)=\sum_z\pi(z)F(x,z)`$. Then $`|F|\le2`$ and the pointwise square satisfies $`F^2=F+2`$. Each row of $`K_k`$ integrates to one. Thus
+For a sharper scalar estimate let $`a_j=\langle F,P^jF\rangle`$. Direct expansion gives
 
 ```math
-\|\mu\|_1\le8\varepsilon,\qquad
-\|PF+F/2\|_1\le9\varepsilon+3u/\sqrt{2}\le4u. \tag{3}
+a_0=2+2\varepsilon-3\delta,\qquad
+a_1=-1-4\varepsilon+6\delta+9\int_T L.
 ```
 
-Define the Gram kernel of the rows and the scalar $`\rho`$ by
+Thus $`|a_0-2|\le4\varepsilon`$, $`|a_1+1|\le8\varepsilon`$ and $`|a_1-\lambda a_0|\le6\varepsilon`$, using $`\delta/2+\int_T L\le\varepsilon`$. By self-adjointness and (3),
 
 ```math
-Z(x,y)=\sum_z\pi(z)F(x,z)F(y,z),\qquad \rho=(-1/2)^k.
+|a_{j+1}-\lambda a_j|
+=|\langle P^jF,PF-\lambda F\rangle|
+\le 6\varepsilon+6u\cdot3u=24\varepsilon.
 ```
 
-Replace the first factor in this sum by $`K_k(x,z)-1`$. By (2) the cost in first absolute moment is at most $`16\varepsilon`$. The new sum is $`P^k F(x,y)-\mu(y)`$, so $`\|Z-P^kF\|_1\le24\varepsilon`$. Iterating (3) by contraction and summing a geometric series gives
+Iterating gives the useful uniform estimate
 
 ```math
-\|Z-\rho F\|_1\le24\varepsilon+8u\le11u.
+|a_j-2\lambda^j|\le50\varepsilon \qquad(j\ge0). \tag{4}
 ```
 
-Set $`c=1/4`$ and let $`Q(x,y)=Z(x,y)^2`$, again a pointwise square. This is a positive semidefinite kernel, since it is the Gram kernel of the tensor squares of the rows of $`F`$ in $`L^2(\pi)`$. As $`|Z|\le4`$ and $`|\rho F|\le1`$,
+## 3. A positive semidefinite kernel
+
+Define the row average $`\mu(x)=\sum_z\pi(z)F(x,z)`$, the Gram kernel $`Z`$ of the rows of $`F`$ and its pointwise square $`Q`$ by
 
 ```math
-\|Q-c^kF^2\|_1\le55u. \tag{4}
+Z(x,y)=\sum_z\pi(z)F(x,z)F(y,z),\qquad Q(x,y)=Z(x,y)^2.
 ```
 
-## 3. Five moment estimates
+The kernel $`Q`$ is positive semidefinite since it is the Gram kernel of the tensor squares of those rows in $`L^2(\pi)`$. Write $`D=pK_k-S\ge0`$ and $`d_x=\sum_z\pi(z)D(x,z)`$. Then $`d_x\le p`$, $`\int d_x\,d\pi(x)=\delta`$ and $`\mu(x)=2\varepsilon-3d_x`$. Hence
 
-For a stationary walk $`X_0,X_1,\ldots`$ write
+```math
+\|\mu\|_2^2\le4\varepsilon^2+9p\delta\le 6.25\varepsilon,\qquad
+Z(x,x)=2+\mu(x)\le2+2\varepsilon.
+```
+
+In particular $`|Z|\le2+2\varepsilon`$ by Cauchy–Schwarz. Let $`DF`$ denote the kernel product integrating over the middle variable with law $`\pi`$. Applying weighted Cauchy–Schwarz to the sum over $`z`$ and then integrating gives
+
+```math
+\|DF\|_2^2\le\sum_{x,z}\pi(x)\pi(z)d_x D(x,z) Z(z,z)
+\le p\delta(2+2\varepsilon).
+```
+
+Since $`Z(x,y)=3p(P^kF)(x,y)-3(DF)(x,y)-\mu(y)`$, (3) implies
+
+```math
+\|Z-\rho F\|_2\le6u+4\varepsilon+3\sqrt{p\delta(2+2\varepsilon)}+2.5u\le13u. \tag{5}
+```
+
+For a stationary random walk $`X_0,X_1,\ldots`$ put
 
 ```math
 M_j=\mathbb E Q(X_0,X_j)=\int K_j Q,\qquad
-M_*=\int Q,\qquad B=M_0,\qquad A=M_1.
+M_*=\int Q,\quad B=M_0,\quad A=M_1.
 ```
 
-We will use the following bounds.
+We estimate these moments as follows.
 
-* **Diagonal.** Since $`Z(x,x)=2+\mu(x)`$ and $`|\mu|\le2`$, one has $`B\le4+6\|\mu\|_1\le4+48\varepsilon`$.
-* **Adjacent vertices.** The mean of $`Z(X_0,X_1)`$ is $`\int F(PF)`$. By (3) this differs from $`-\tfrac12\int F^2`$ by at most $`8u`$, and the latter differs from $`-1`$ by at most $`4\varepsilon`$. Squaring the mean gives $`A\ge1-18u`$ by Jensen's inequality.
-* **Independent vertices.** By (4) and $`\int F^2\ge2-8\varepsilon`$, one has $`M_*\ge2c^k-56u`$.
-* **After $`k`$ or $`k+1`$ steps.** By (2) and contraction, $`K_k,K_{k+1}`$ are within $`8\varepsilon`$ in first absolute moment of $`3S,3L`$ respectively. These comparison kernels are bounded by three. Since $`|Q-c^kF^2|\le16`$, (4) implies for either $`j=k`$ or $`j=k+1`$ that
+**Diagonal and edges.** We have $`B=\int (2+\mu)^2\,d\pi\le4+15\varepsilon`$, since $`\mu\le2\varepsilon`$. Also $`\int K_j Z=a_j`$ by expanding the sums. Thus Jensen's inequality gives $`A\ge a_1^2\ge1-16\varepsilon`$.
+
+**Independent vertices.** We have $`\int Z=\|\mu\|_2^2`$ and
 
 ```math
-\left|M_j-c^k\int K_jF^2\right|\le165u+128\varepsilon\le178u.
+\int FZ=3p a_k-3\int DZ-\|\mu\|_2^2,
 ```
 
-On the support of $`K_k`$ we have $`F^2=4`$. Also $`F^2=1+3S`$ everywhere and $`\int K_{k+1}S=\int_T U/p\le3\varepsilon`$. Consequently
+where $`DZ`$ inside this integral is pointwise multiplication. By (4) and $`|a_k|\le\|Z\|_\infty\le2+2\varepsilon`$, the difference from $`2\rho`$ is at most
 
 ```math
-M_k\le4c^k+180u,\qquad M_{k+1}\le c^k+181u. \tag{5}
+50\varepsilon+(2\varepsilon+3\delta)(2+2\varepsilon)+6.25\varepsilon\le73\varepsilon.
+```
+
+Expanding $`\int (Z-\rho F)^2\ge0`$ and using $`r\le1/2`$ now yields
+
+```math
+M_*\ge 2\rho\int FZ-r^2 a_0\ge2r^2-75\varepsilon. \tag{6}
+```
+
+**The two final times.** For $`j=k,k+1`$, put $`S_k=S`$, $`S_{k+1}=L`$. The kernel $`pK_j-S_j`$ is nonnegative with integral $`\delta`$, and $`0\le S_j\le1`$. Thus (5) and $`|Z-\rho F|\le4`$ give
+
+```math
+\int K_j(Z-\rho F)^2\le 3\cdot169\varepsilon+16\delta/p\le603\varepsilon.
+```
+
+Under $`K_k`$ the variable $`F`$ is always two. Under $`K_{k+1}`$ it is minus one except on $`T`$, whose probability is $`\int_T U/p\le3\varepsilon`$. Hence
+
+```math
+\int K_k(Z-2\rho)^2\le603\varepsilon,\qquad
+\int K_{k+1}(Z+\rho)^2\le651\varepsilon,
+```
+
+using $`|Z+\rho|\le4`$ on the exceptional set. Expand the squares and use (4) for the means of $`Z`$, which are within $`50\varepsilon`$ of $`2\rho`$ and $`-\rho`$ respectively. As $`r\le1/2`$, this gives
+
+```math
+M_k\le4r^2+703\varepsilon,\qquad M_{k+1}\le r^2+701\varepsilon. \tag{7}
 ```
 
 ## 4. The even moment obstruction
@@ -149,22 +194,22 @@ w_i=\sum_{x,y}\pi(x)\pi(y)Q(x,y)\phi_i(x)\phi_i(y)\ge0.
 
 The sign follows from positive semidefiniteness. In particular $`w_1=M_*`$, $`\lambda_1=1`$, $`\sum_i w_i=B`$ and $`\sum_i w_i\lambda_i=A`$.
 
-If $`k`$ is odd then $`M_{k+1}\ge M_*`$. By (5) this implies $`c^k\le237u`$.
+If $`k`$ is odd, $`M_{k+1}\ge M_*`$. By (6) and (7), $`r^2\le776\varepsilon`$.
 
-If $`k`$ is even, then $`k\ge2`$ and the function $`x\mapsto x^k`$ is convex on the entire real line. Use its tangent at $`c`$ for all terms except the constant eigenfunction, where we keep the exact value one. This yields
+If $`k`$ is even then $`k\ge2`$. Put $`c=1/4`$, so $`c^k=r^2`$. The function $`x\mapsto x^k`$ is convex on the entire real line. Use its tangent at $`c`$ for all terms except the constant eigenfunction, where we keep the exact value one. This yields
 
 ```math
 M_k\ge k c^{k-1}A-(k-1)c^k B+
 \left[1-(1+3k)c^k\right]M_*.
 ```
 
-For all $`k\ge2`$, $`kc^{k-1}\le1/2`$, $`(k-1)c^k\le1/16`$ and the coefficient in brackets is between $`9/16`$ and one, by direct comparison of consecutive terms. Substituting the preceding bounds therefore gives
+For $`k\ge2`$, $`kc^{k-1}\le1/2`$, $`(k-1)c^k\le1/16`$ and the coefficient in brackets is between $`9/16`$ and one, by comparing consecutive terms. Substituting the bounds on $`A,B,M_*`$ gives
 
 ```math
-M_k\ge4c^k+\frac98c^k-9u-3\varepsilon-56u
-\ge 4c^k+\frac98c^k-66u.
+M_k\ge 4r^2+\frac98 r^2-(8+15/16+75)\varepsilon
+\ge 4r^2+\frac98 r^2-84\varepsilon.
 ```
 
-Together with (5) this implies $`\tfrac98c^k\le246u`$. In either parity $`u\ge c^k/300`$, as required. Finally $`3p=1+2u^2\ge1+16^{-k}/45000`$. Substitution of $`p=d^t/(2m)`$ proves the theorem.
+Together with (7) this implies $`\tfrac98 r^2\le787\varepsilon`$. In either parity $`\varepsilon\ge r^2/800`$, as required. Finally $`3p=1+2\varepsilon\ge1+4^{-k}/400`$. Substitution of $`p=d^t/(2m)`$ proves the theorem.
 
-[Exact finite cross-checks](check_gap.py) exercise (1), (2), the adjacent-vertex identity and both spectral inequalities on small graphs, including irregular examples. They do not test the hypothetical near-equality regime or replace the proof. Run `python3 -B check_gap.py` from this directory.
+[Exact finite cross-checks](check_gap.py) exercise the deficit, the mean square estimate, the walk identities and both spectral inequalities on small graphs, including irregular examples. They do not test the hypothetical near-equality regime or replace the proof. Run `python3 -B check_gap.py` from this directory.

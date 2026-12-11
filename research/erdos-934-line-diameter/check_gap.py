@@ -38,15 +38,20 @@ def check(adj, k):
     assert delta >= 0
     assert delta/2 + avg({i: u[i] if s[i] else (left[i]+right[i]-1)**2/2
                           for i in cells}) <= eps
-    assert avg({i: abs(3*s[i]-densities[k][i]) for i in cells}) <= 8*eps
+    assert avg({i: (left[i]-(1-s[i])/2)**2 for i in cells}) <= eps
 
     f = {i: 3*s[i]-1 for i in cells}
     z = {(x, y): sum(pi[v]*f[x, v]*f[y, v] for v in vertices)
          for x, y in cells}
     q = {i: z[i]**2 for i in cells}
     pf = step(f)
-    assert avg({i: densities[1][i]*z[i] for i in cells}) == avg(
-        {i: f[i]*pf[i] for i in cells})
+    assert avg({i: f[i]*pf[i] for i in cells}) == (
+        -1-4*eps+6*delta+9*avg({i: s[i]*left[i] for i in cells}))
+    current = f
+    for kernel in densities:
+        assert avg({i: kernel[i]*z[i] for i in cells}) == avg(
+            {i: f[i]*current[i] for i in cells})
+        current = step(current)
     moments = [avg({i: kernel[i]*q[i] for i in cells}) for kernel in densities]
     if k % 2:
         assert moments[k+1] >= avg(q)
@@ -54,7 +59,7 @@ def check(adj, k):
         c = R(1, 4)
         assert moments[k] >= (k*c**(k-1)*moments[1] - (k-1)*c**k*moments[0]
                               + (1-(1+3*k)*c**k)*avg(q))
-    assert eps >= R(1, 90000*16**k)
+    assert eps >= R(1, 800*4**k)
     return True
 
 
