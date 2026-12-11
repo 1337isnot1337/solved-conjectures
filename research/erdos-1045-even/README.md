@@ -15,5 +15,6 @@ Theorem 1 of the same paper shows that the graph is a caterpillar or an odd cycl
 ## Progress
 
 - [Excluding short diameter trees](short-trees.md) gives a two-sided motion for any double star. It makes all pairwise log distances convex, with strict convexity across the two fans. This excludes stars and double stars even for arbitrary positive weights and local maxima. It does not exclude every caterpillar.
+- [The signed radial variation](tree-instability.md) excludes **all** diameter trees for every order at least 100,000. It also proves that each active multiplier is positive in that range, including when one tests a potentially redundant cycle edge. This uses [a quantitative arc count](angular-counts.md) and an [exact check of the constants](check_constants.py). Run `python3 -I -B check_constants.py` in this directory. The script verifies numerical inequalities only.
 
-The next question is whether compatible motions exist on longer spines, where the same leaf participates in distances across more than one fan.
+The remaining steps include excluding longer trees below that threshold and proving the exact number of leaves and the symmetry of the maximizing configurations. No assertion on the full classification follows from having a single odd cycle.
