@@ -89,7 +89,7 @@ Run `python3 -I -O -B results/erdos-36-minimum-overlap/verify.py` for the pinned
 
 ## Erdős’s dissociated-subset problem
 
-Run `python3 -I -B results/erdos-963-dissociated-subsets/checks.py` from the repository root. The checker uses only the standard library. It verifies rational constants, partitions the circle into exact intervals for small pairs and checks congruence counts. The universal estimate follows from the [written proof](../results/erdos-963-dissociated-subsets/PROOF.md).
+Run `python3 -I -B results/erdos-963-dissociated-subsets/checks.py` from the repository root. The checker uses only the standard library. It verifies rational constants, partitions the circle into exact intervals for small pairs and checks congruence counts. Run `python3 -I -B results/erdos-963-dissociated-subsets/lattice-checks.py` for the rank, lattice and entropy checks. The [uniform bound](../results/erdos-963-dissociated-subsets/PROOF.md) and [energy estimate](../results/erdos-963-dissociated-subsets/ENERGY.md) have written proofs.
 
 ## Erdős’s triangle-free bipartization conjecture (Vega partial theorem)
 

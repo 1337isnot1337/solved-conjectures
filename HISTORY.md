@@ -6,7 +6,7 @@
 
 ## 11 December 2026 — A constant loss in Erdős’s dissociated-subset problem
 
-The [new partial theorem](results/erdos-963-dissociated-subsets/) puts the guaranteed size of a dissociated subset within six elements of Erdős’s proposed lower bound, uniformly over finite real sets. The sharp inequality remains open. The ranked results are unchanged.
+The [new partial theorem](results/erdos-963-dissociated-subsets/) puts the guaranteed size of a dissociated subset within six elements of Erdős’s proposed lower bound, uniformly over finite real sets. A [second bound](results/erdos-963-dissociated-subsets/ENERGY.md) forces many equal pair sums in any counterexample. The sharp inequality remains open.
 
 ## 8 December 2026 — Window moments for Erdős’s minimum overlap problem
 
