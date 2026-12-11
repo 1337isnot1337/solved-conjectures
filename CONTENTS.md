@@ -129,6 +129,12 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 | --- | --- | --- | --- |
 | [Filipin–Fujita–Jurasić’s triangular D(n)-quadruple conjecture](results/filipin-fujita-jurasic-triangular-dn-quadruples/) | Proves Conjecture 1.3 of Filipin, Fujita, and Jurasić ([arXiv:2611.25270](https://arxiv.org/abs/2611.25270)) in full generality: for every odd integer $`k \ge 1`$ with $`p = 4k + \varepsilon`$ prime ($`\varepsilon \in \{-1, 1\}`$) and $`n = 2k^2 + \varepsilon k`$, the triangular $`D(n)`$-pair $`\{n, 2n\}`$ cannot be extended to a triangular $`D(n)`$-quadruple $`\{n, 2n, c, d\}`$, combining inert-prime Pell descent, self-contained simultaneous Padé–Rickert approximations, and strong divisibility of Pell numbers. | ⬜ Not formalized | [Proof](results/filipin-fujita-jurasic-triangular-dn-quadruples/PROOF.md) · [Independent review and prior art](results/filipin-fujita-jurasic-triangular-dn-quadruples/REVIEW.md) · [Exact verifier](results/filipin-fujita-jurasic-triangular-dn-quadruples/verify.py) |
 
+## Chromatic Turán problems
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Zhu–Lin’s spectral Turán problem with two extra colors](results/chromatic-turan-second-layer/) | The unique spectral maximizer also attains the exact edge maximum for $`K_{r+1}`$-free graphs requiring at least $`r+k`$ colors when $`k\ge2`$, $`2r\ge3k`$ and the order is sufficiently large for fixed parameters. An algorithm gives the eventual spectral maximizers for every fixed chromatic lower bound. | ⬜ Not formalized | [Structure](results/chromatic-turan-second-layer/STRUCTURE.md) · [Edge theorem](results/chromatic-turan-second-layer/PROOF.md) · [Spectral theorem](results/chromatic-turan-second-layer/SPECTRAL.md) · [Checks](results/chromatic-turan-second-layer/REVIEW.md) |
+
 ## Ehrhart theory of graph edge polytopes
 
 | Result | Scope | Lean status | Evidence |
