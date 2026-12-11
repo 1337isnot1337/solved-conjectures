@@ -1,0 +1,15 @@
+# One coloring for every common difference
+
+[Issue 1346](https://github.com/1337isnot1337/solved-conjectures/issues/1346) · [Sources and scope](SOURCES.md) · [Proof](ENTROPY.md)
+
+**Partial result.** The square-root endpoint of [Erdős problem 177](https://www.erdosproblems.com/177) remains open here. The argument below determines exactly when the discrepancy bound allows exponentially many colorings. A single coloring could still exist when the entropy is zero.
+
+Write `D(d)` for the supremum of the absolute sum of the signs over finite arithmetic progressions with common difference `d`. The coloring is fixed before the progression is chosen. Even at difference one, there is no bound on the length. For which nondecreasing functions `g` can one have `D(d) ≤ C g(d)` simultaneously for every `d`?
+
+- [Roth](https://doi.org/10.4064/aa-9-3-257-260) gives the necessary square-root order for a nondecreasing bound.
+- [Korsky, Theorem 1.1](https://hexagonmath.org/pdf/2612.00414v1) suffices for existence when the sum of the reciprocal squares of `g` converges. This settles the infimum of the power exponents.
+- **Entropy threshold.** The same series criterion is necessary and sufficient for positive entropy for some finite `C`. In the divergent case every stationary law on the colorings has singular coordinate spectrum. In the convergent case a family of positive entropy exists even with pairwise Hamming separation at each finite length in the sense of [the packing argument](ENTROPY.md#many-signings-in-the-convergent-case).
+
+For example, `g(d) = √(d log(2d))` already forces zero entropy. Replacing the logarithm by its power `1 + ε` allows positive entropy for every positive `ε`. The theorem deals with uniform bounds on all progressions, including those with very large starting point.
+
+**Status.** Research draft prepared with OpenAI Codex for Cinna Davis's collection. The proof uses the finite signing argument in Samuel Korsky's December 3 preprint. The entropy dichotomy and its application to the endpoint are the contributions proposed here. No independent review, formal verification or external acceptance is claimed.
