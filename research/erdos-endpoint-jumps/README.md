@@ -8,6 +8,8 @@
 
 A [quantitative refinement](SMOOTH.md) gives the first two terms of the four-uniform excess. It proves smooth approximation at 3/32 in the sense of Liu and Pikhurko.
 
+The [weighted replacement lemma](REPLACEMENT.md) requires any vertex-minimal 3-graph above the threshold with at least twenty vertices to have full binary column rank. It gives an explicit gap for a restricted class.
+
 ## The target
 
 Write $`P_H(x)=\sum_{e\in H}\prod_{i\in e}x_i`$ and use nonnegative weights of total mass $`r`$ on an $`r`$-graph. Write $`L(H)`$ for the maximum. In these units one edge has maximum one. The question for each of $`r=3,4`$ is whether one is isolated from above among the values of $`L`$. These are the usual density endpoints $`2/9`$ and $`3/32`$.
