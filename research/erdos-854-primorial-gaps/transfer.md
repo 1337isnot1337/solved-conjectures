@@ -85,7 +85,7 @@ Choose $`z=N^a`$ with $`0<a<1/\beta_2`$. For each positive even $`d\le N/2`$ the
 
 The equality uses the one-position upper bound. The average cost is $`O_a(N/(z\log N))`$ uniformly in $`d`$. Use one such pair for each $`d`$ and the repair argument. This proves row one of the table.
 
-To obtain the [initial interval result](README.md), take the old primes through $`p_k/2`$. By (1.2) of Ford et al. they cover $`[1,N]`$ for $`N`$ the integer part of a sufficiently small constant times $`p_k\log p_k\log_3 p_k/\log_2 p_k`$. By the prime number theorem the remaining primes number $`\sim p_k/(2\log p_k)`$. For example $`a=1/10`$ makes the required number $`o(p_k/\log p_k)`$. Apply row one. The factor of two from restricting the length to $`N/2`$ is absorbed into the constant.
+To obtain the [initial interval result](README.md), take the old primes through $`p_k/2`$. By the [tilted covering theorem (1.2)](https://github.com/DottedCalculator/ai-math/blob/main/Erdos_4_GPT_5.6_Sol.pdf#page=3) they cover $`[1,N]`$ for $`N`$ the integer part of a sufficiently small constant times $`p_k\log p_k/\log_3 p_k`$. By the prime number theorem the remaining primes number $`\sim p_k/(2\log p_k)`$. For example $`a=1/10`$ makes the required number $`o(p_k/\log p_k)`$. Apply row one. The factor of two from restricting the length to $`N/2`$ is absorbed into the constant. This application uses only the stated interval cover and $`p_k\sim k\log k`$. With the earlier [Ford, Green, Konyagin, Maynard and Tao input (1.2)](https://arxiv.org/abs/1412.5029) the identical argument gives $`f_k\gg k(\log k)^2\log_3 k/\log_2 k`$.
 
 ## Counting lengths
 

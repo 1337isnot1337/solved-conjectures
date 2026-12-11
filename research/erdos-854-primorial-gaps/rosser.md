@@ -1,9 +1,9 @@
 # A boundary estimate for the lower linear sieve
 
-This note supplies the divisor estimates for [the Fourier argument](fourier.md). Throughout $`L=\log N`$, $`\ell=\log L`$, and
+This note supplies the divisor estimates for [the Fourier argument](fourier.md). Throughout the Fourier proof, fix $`0<\rho<1/2`$, allow constants to depend on $`\rho`$ and put $`L=\log N`$, $`\ell=\log L`$, and
 
 ```math
-D=N/L^{3/2},\qquad z=\sqrt N/L^{7/8}.
+D=N/L^{1+\rho},\qquad z=\sqrt N/L^{1/2+\rho}.
 ```
 
 The letter $`D`$ here is a sieve level. We use $`D_k`$ with a subscript for a gap set.
@@ -37,7 +37,7 @@ Here the error in a fixed-ratio linear sieve asymptotic matters. We specify the 
 \ge \frac{2e^\gamma}{s}\log(s-1)-O(1/\log D).
 ```
 
-This uses the estimate for the **main sum** in the proof, before rounding errors for an interval. Now $`s-2=\ell/(4\log z)`$, which proves (1) by Mertens' theorem.
+This uses the estimate for the **main sum** in the proof, before rounding errors for an interval. Now $`s-2=\rho\ell/\log z`$, which proves (1) by Mertens' theorem.
 
 ## Reciprocal weight at the boundary
 
@@ -107,6 +107,48 @@ Consequently $`A_i(l,s)\le C(1+V)^7 B_i(l,s)`$ by induction on $`\lfloor l/\log 
 ```math
 \#\mathcal R(y,u)\ll y/(\log y)^2. \tag{4}
 ```
+
+## Direct verification of the mean near the sifting limit
+
+For clarity we give a second way to establish (1) without reading a main-term estimate out of the proof of a theorem about intervals. Use $`F_e=f`$, $`F_o=F`$, the classical lower and upper functions of the linear sieve. We use their delay equations, monotonicity and faster than polynomial convergence to 1 as in [OpenAI, section 4.1, Lemma 4.1 and Lemma 4.2](https://github.com/openai/math/blob/main/preprints/A-quadratic-bound-for-Jacobsthals-function-September-25-2026/paper.pdf#page=12). Write $`H_i=F_i-1`$. Then
+
+```math
+sH_i(s)=u_i(s)-s-\int_{u_i(s)-1}^\infty H_{i'}(t)\,dt.
+```
+
+Indeed $`(sF_i(s))'=F_{i'}(s-1)`$ above the starting ratios 2 and 3. Integrate to infinity. Below 3 in the odd state use $`sF_o(s)=2e^\gamma`$.
+
+Let $`E_i(l,s)`$ be the sum of $`\mu(d)/d`$ over permitted continuations in the same states used for (2). Put $`V(x)=\prod_{p<x}(1-1/p)`$ and
+
+```math
+J_i(l,s)= V(\exp(l/s))+\frac{e^{-\gamma}}l\,s H_i(s).
+```
+
+The exact recursion is $`E_i(l,s)=1-\sum_{p<\exp(l/u_i(s))} E_{i'}(l',t)/p`$. We show that $`J_i`$ satisfies it with residual $`O(l^{-7})`$. The product terms telescope to $`V(\exp(l/u_i(s)))`$, differing from $`V(\exp(l/s))`$ by $`e^{-\gamma}(u_i(s)-s)/l+O(l^{-7})`$. This is exact when the cutoffs coincide. Otherwise both ratios are bounded and the estimate is Mertens' formula with the classical prime number theorem error. For the corrections, $`t/l'=1/\log p`$ gives
+
+```math
+\sum_{p<\exp(l/u_i(s))}\frac{H_{i'}(t)}{p\log p}
+=\frac1l\int_{u_i(s)-1}^\infty H_{i'}(t)\,dt+O(l^{-7}).
+```
+
+Indeed in the same dyadic comparison as for (2) the prime reciprocal discrepancy on each subinterval with $`a\le t<2a`$ is now $`O((a/l)^7)`$ by the prime number theorem with its classical error. The extra weight $`(1+t)H_{i'}(t)/l`$ has supremum and total variation $`O(l^{-1}a^{-10})`$ there by monotonicity and rapid decay of $`|H_{i'}|`$. Partial summation gives the stated error. Substitution of the integral identity proves the residual bound.
+
+The supersolution above has quantitative slack
+
+```math
+B_i(l,s)-\sum_{p<\exp(l/u_i(s))}\frac{B_{i'}(l',t)}p
+\gg l^{-11/4}(1+s)^{-3}
+```
+
+for large $`l`$ and $`s\le\delta l`$. This follows from the strict gain of order $`l^{-1/2}`$ on compact sets and the fixed fractional saving in the polynomial term elsewhere, before division by $`l^2`$. In particular the slack dominates $`l^{-7}`$. When $`s>\delta l`$ and $`l`$ is large all products of the finitely many possible primes meet every constraint, so $`E_i=V(\exp(l/s))`$ and $`E_i-J_i`$ is smaller than every fixed negative power of $`l`$. On the relevant range $`s\le l/\log2`$ this is $`O(B_i)`$. The same induction as before, starting with a bounded range of large budgets, now gives $`|E_i-J_i|\ll B_i`$ everywhere in the required range.
+
+At the root, $`l=\log D`$, $`s=l/\log z`$, this yields
+
+```math
+\eta=\frac{e^{-\gamma}}{\log z} f(s)+O(l^{-2}).
+```
+
+As $`f(s)=2e^\gamma\log(s-1)/s`$ on $`[2,4]`$, this also proves (1).
 
 ## Small divisors of the support
 

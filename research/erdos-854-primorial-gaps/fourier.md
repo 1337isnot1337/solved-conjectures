@@ -1,6 +1,6 @@
 # Fourier estimate for a translated lower sieve
 
-Use the [weights, cutoffs and estimates (1)–(5)](rosser.md). The residues can be arbitrary and vary with $`N`$. Fix a smooth nonnegative function $`\psi`$ supported in $`(0,1)`$ and bounded by 1. Put $`e(t)=\exp(2\pi i t)`$,
+Use the [weights, cutoffs and estimates (1)–(5)](rosser.md). As there, constants may depend on the fixed $`0<\rho<1/2`$. The residues can be arbitrary and vary with $`N`$. Fix a smooth nonnegative function $`\psi`$ supported in $`(0,1)`$ and bounded by 1. Put $`e(t)=\exp(2\pi i t)`$,
 
 ```math
 w(n)=\psi(n/N)v(n),\qquad
@@ -12,10 +12,10 @@ Set $`Q=L^{200}`$. The arcs $`\alpha=a/q+\beta`$ with $`a/q`$ reduced modulo 1, 
 
 ```math
 \widehat w(\alpha)
-=N\widehat\psi(N\beta)e(ac_q/q)K(q)+O_\psi(N/L^{13/4}). \tag{6}
+=N\widehat\psi(N\beta)e(ac_q/q)K(q)+O_\psi(N/L^{3+\rho/2}). \tag{6}
 ```
 
-The main term is zero for nonsquarefree $`q`$, in which case the phase need not be defined. Off the arcs the claim is $`\widehat w(\alpha)\ll_\psi N/L^{13/4}`$. The saving beyond $`N/L^3`$ will allow convolution with a set of density just $`1/L^2`$.
+The main term is zero for nonsquarefree $`q`$, in which case the phase need not be defined. Off the arcs the claim is $`\widehat w(\alpha)\ll_\psi N/L^{3+\rho/2}`$. The saving beyond $`N/L^3`$ will allow convolution with a set of density just $`1/L^2`$.
 
 ## On the arcs
 
@@ -63,7 +63,7 @@ To sum over $`m`$, take primes $`2P<p'\le4P`$. There are $`\gg P/\log P`$ of the
 
 ```math
 \ll_\psi \frac q{\varphi(q)}\frac{D}{L^2}
-\ll_\psi \frac{N\log(2Q)}{L^{7/2}},
+\ll_\psi \frac{N\log(2Q)}{L^{3+\rho}},
 ```
 
 using even the elementary bound $`q/\varphi(q)\ll\log(2q)`$. This proves (6).

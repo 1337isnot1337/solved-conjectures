@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Finite stress test of the endpoint argument. Run with python3 check.py."""
+"""Finite checks of the endpoint and signed-sieve arguments. Run with python3 check.py."""
 
 from collections import Counter
 from itertools import combinations, pairwise
@@ -64,6 +64,53 @@ def exercise(left, right, old, tail, z, stats):
             stats["overlap"] += max(len(s[x]), len(s[y])) > 1
 
 
+def sieve_checks(ps):
+    """Check the signed minorant and its rational-frequency means by exact CRT counts."""
+    counts = Counter()
+    for size in range(3, 9):
+        base = ps[:size]
+        period = prod(base)
+        masks = range(1 << size)
+        factors = [[p for i, p in enumerate(base) if m >> i & 1] for m in masks]
+        moduli = list(map(prod, factors))
+        multiplicities = [prod(p - 1 for p in base if p not in f) for f in factors]
+        assert sum(multiplicities) == period
+        cutoffs = {base[-1] ** 2 + 1}
+        # Place the level on and just past strict cubic inequalities.
+        for f in factors:
+            if f and len(f) % 2 == 0:
+                u = prod(f) * min(f) ** 2
+                if u > base[-1] ** 2:
+                    cutoffs.update((u, u + 1))
+        for level in sorted(cutoffs):
+            retained = {}
+            for m, f in enumerate(factors):
+                if all(prod(f[-j:]) * f[-j] ** 2 < level
+                       for j in range(2, len(f) + 1, 2)):
+                    assert moduli[m] < level
+                    retained[m] = (-1) ** len(f)
+            values = [sum(sign for m, sign in retained.items() if (m & hit) == m)
+                      for hit in masks]
+            assert values[0] == 1 and max(values[1:]) <= 0
+            counts["hit_patterns"] += len(values)
+            counts["negative"] += sum(v < 0 for v in values)
+            # At each prime the Ramanujan sum equals p-1 on a hit and -1 otherwise.
+            sums = [v * w for v, w in zip(values, multiplicities)]
+            for i, p in enumerate(base):
+                bit = 1 << i
+                for m in masks:
+                    if not m & bit:
+                        x, y = sums[m], sums[m | bit]
+                        sums[m], sums[m | bit] = x + y, (p - 1) * y - x
+            for q, f in enumerate(factors):
+                mean = sum(sign * (period // moduli[d])
+                           for d, sign in retained.items() if d & q == q)
+                assert sums[q] == prod(p - 1 for p in f) * mean
+                counts["frequency_means"] += 1
+    assert counts["negative"] > 0
+    print(dict(counts))
+
+
 def main():
     if not __debug__:
         raise SystemExit("Run without -O so assertions are active")
@@ -83,6 +130,7 @@ def main():
         print(modulus, "distinct gaps", sorted(gaps))
     assert stats["with_holes"] and stats["overlap"]
     print(dict(stats))
+    sieve_checks(ps)
 
 
 if __name__ == "__main__":

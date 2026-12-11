@@ -1,6 +1,8 @@
 # Almost every even difference survives
 
-Use $`L=\log N`$, $`\ell=\log L`$, and $`z=\sqrt N/L^{7/8}`$. Choose one forbidden class $`c_p`$ modulo each prime $`p<z`$ and let $`S`$ be the integers in $`[1,N]`$ avoiding all these classes.
+Fix $`0<\rho<1/2`$. Implied constants may depend on $`\rho`$.
+
+Use $`L=\log N`$, $`\ell=\log L`$, and $`z=\sqrt N/L^{1/2+\rho}`$. Choose one forbidden class $`c_p`$ modulo each prime $`p<z`$ and let $`S`$ be the integers in $`[1,N]`$ avoiding all these classes.
 
 **Difference theorem.** If $`T\subseteq S`$ and $`|S\setminus T|\le C N/L^2`$ with $`C`$ fixed, then
 
@@ -45,8 +47,8 @@ by (1). It suffices to show $`g(d)\ge c\eta`$ except on $`o_{\epsilon,C}(N)`$ ev
 Replace $`\widehat w`$ by the main term of (6) on each arc and by zero elsewhere. Parseval bounds the sum of squared errors in $`g(d)`$ over all integer $`d`$ by
 
 ```math
-O_\epsilon\left(\frac{N^2}{L^{13/2}n}\right)
-\ll_{\epsilon,C} N/L^{9/2}=o(N\eta^2).
+O_\epsilon\left(\frac{N^2}{L^{6+\rho}n}\right)
+\ll_{\epsilon,C} N/L^{4+\rho}=o(N\eta^2).
 ```
 
 First consider the arcs with denominator dividing $`P(y)=\prod_{p\le y}p`$ for some fixed $`y\ge2`$. For large $`N`$ these all occur among $`q\le Q=L^{200}`$. Extend the integral in $`\beta=\alpha-a/q`$ to the real line in the expression for each such arc. The total error is $`o_y(\eta)`$ uniformly in $`d`$, by (5) and the rapid decay of $`\widehat\psi`$. Fourier inversion gives $`\psi((b+d)/N)=1`$ in our range. Thus the contribution up to this error is
