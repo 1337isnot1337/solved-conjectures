@@ -284,3 +284,38 @@ leave a second issue. A graph can have a dense core together with
 many low-degree vertices, so $`n d`$ can greatly exceed $`m`$.
 The interpolation above uses just the minimum degree to address
 this discrepancy and still loses a power of $`m`$.
+
+## Scope of the literature check, 11 December 2026
+
+The [earlier notes](NOTES.md) are a dated snapshot. The
+[question](https://www.erdosproblems.com/568) and its
+[proof-claim page](https://www.erdosproblems.com/forum/thread/568/proof-claims)
+still supplied no solution. I checked the two recent clique-method
+papers cited above and searched for Ramsey size linearity, the
+problem number, and its authors, including arXiv, DataCite,
+the GitHub trackers and the AI result catalogues. This is a bounded
+search. OpenAlex search was rate limited.
+
+An important distinction concerns [#566](https://www.erdosproblems.com/566).
+[Howe, Huffman, Kohlmeyer and Kruer, v1, Theorem 1.1](https://hexagonmath.org/pdf/2611.00786v1#page=1)
+claim a locally sparse bipartite counterexample in which
+
+```math
+R(G,K_{2^{570j}})>2^{1144j-1}.
+```
+
+In their stated theorem the ratio to the square of the clique
+order exceeds $`2^{4j-1}`$. Thus this announced example fails the
+hypothesis of #568. The result above does not rely on the
+correctness of their construction. A proof of #568 would still
+need a way to use the clique test beyond the local edge inequality.
+
+One obstruction for the present method is that two successive
+scales need different common neighbourhoods. Putting the high-degree
+part inside one blue clique lets us use the same remaining set for
+every other vertex. But if the degree cutoff is much smaller than
+$`\sqrt m`$, the exceptional set can be much larger than
+$`\sqrt m`$, already beyond what the clique test at linear size
+guarantees. In part 2 a long last block can account for nearly
+all the rounds. The cost of that block can still depend on the
+total number of vertices even if the earlier layers are small.
