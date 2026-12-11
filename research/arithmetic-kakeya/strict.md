@@ -15,7 +15,9 @@ Write $`P_t(g)=a+td`$ and $`d(g)=d`$ for a line $`g=(a,d)`$ in a rational vector
 
 One may take $`R`$ to be an initial interval of nonnegative integers by an affine change of parameter and enlargement. One may also replace the left side by the number of distinct directions of an arbitrary finite family, by keeping one line per direction.
 
-In the usual sum-difference coordinates $`g=(y,x-y)`$, a finite parameter gives $`tx+(1-t)y`$, hence, up to scaling, a rational slope other than the target $`-1`$, with the coordinate projections included. This would strictly improve the unrestricted finite-slope exponent of [Katz and Tao](https://arxiv.org/abs/math/0102135). The proof does not give a numerical gap, a constructible graph certificate, or the conjectured infimum one.
+In the usual sum-difference coordinates $`g=(y,x-y)`$, a finite parameter gives $`tx+(1-t)y`$, hence, up to scaling, a rational slope other than the target $`-1`$, with the coordinate projections included. This would strictly improve the unrestricted finite-slope exponent of [Katz and Tao](https://arxiv.org/abs/math/0102135). A constructible graph certificate and the conjectured infimum one remain outside the claim.
+
+[The explicit loss calculation](gap.md) gives the same result with a specified gap of $`10^{-24000}`$. [Exact checks](gap_check.py) cover the algebra, including the constants and a small interpolation example.
 
 **Idea.** Suppose the Katz–Tao bound is sharp. In a chain of three random lines meeting at two specified parameters, two applications of the very exponent under study must then be sharp. One consequence is a dense relation between directions and a projection, with small restricted sums for many coefficients. A second consequence is that a conditional family is again extremal at a smaller scale. Inside that family we turn restricted sums into ordinary sums by counting popular translations and short walks in a graph. On lifting back, we can repeat at six distinct parameters. Interpolation then packs five independent lines into too few outputs.
 
