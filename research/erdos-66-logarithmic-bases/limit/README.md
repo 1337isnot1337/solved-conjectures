@@ -10,9 +10,9 @@
 
 as $`n`$ tends to infinity through **all integers**. The set can be chosen to satisfy $`r_A(n)\le c\ln n`$ eventually, or another set can be chosen with the reverse eventual inequality. The count is ordered and includes the diagonal. For unordered representations halve the asymptotic constant, since a diagonal changes the conversion by at most one.
 
-Taking $`c=1`$ gives the limit in [Erdős (1980), printed p. 98, (4)](https://users.renyi.hu/~p_erdos/1980-03.pdf#page=10). The assertion also answers [Ruzsa (1989), Problem 2.7, printed pp. 77–78](https://www.imo.universite-paris-saclay.fr/media/filer_public/9e/65/9e659f35-dad7-4d8c-9e10-ab5b06125011/groupe-de-travail-en-theorie-analytique-et-elementaire-des-nombres_1987-1988.pdf#page=76). The constant and the set can be adjusted for a different logarithm base.
+With ordered counting, taking $`c=1`$ gives the limit in [Erdős (1980), printed p. 98, (4)](https://users.renyi.hu/~p_erdos/1980-03.pdf#page=10). The assertion also answers [Ruzsa (1989), Problem 2.7, printed pp. 77–78](https://www.imo.universite-paris-saclay.fr/media/filer_public/9e/65/9e659f35-dad7-4d8c-9e10-ab5b06125011/groupe-de-travail-en-theorie-analytique-et-elementaire-des-nombres_1987-1988.pdf#page=76). The constant and the set can be adjusted for a different logarithm base.
 
-**Research status.** Candidate written proof undergoing author checks. No independent mathematical review or Lean verification.
+**Verification.** Written proof with a [direct author audit and source comparison](audit.md) and [finite arithmetic checks](check.py). No independent mathematical review or Lean verification.
 
 ## Why the construction uses rows
 
