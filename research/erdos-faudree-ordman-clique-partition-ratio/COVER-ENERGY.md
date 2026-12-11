@@ -1,12 +1,11 @@
-# A four-cycle inequality and the ten-cover exclusion
+# A four-cycle inequality and the nine-cover exclusion
 
 This is partial progress on [Erdős–Faudree–Ordman's ratio problem](https://github.com/1337isnot1337/solved-conjectures/issues/990).
 See the [source check](RATIO-SOURCES.md) and the [profile reduction](REDUCTION.md).
 The result below applies to every feasible dual, with arbitrary
-overlap among the covering cliques. In particular it excludes ten
-covers, and also nine covers when the graph of scores above one half
-is bipartite. The [earlier exclusions](COVER-MASS.md) and the present
-argument leave cover numbers four through nine.
+overlap among the covering cliques. In particular it excludes nine
+and ten covers without hypotheses on the high-score graph. The [earlier exclusions](COVER-MASS.md) and the present
+argument leave cover numbers four through eight.
 
 ## A weighted rectangle inequality
 
@@ -187,6 +186,65 @@ The last maximum over $`E\ge0`$ occurs at $`E=q/36`$.
 For ten covers this is $`37/216\lt10/56`$. With bipartite
 high-score graph the same maximization gives
 $`F\le1/8+q/432`$, already less than $`9/56`$ at nine covers.
+
+## Overlap of the two endpoint neighborhoods
+
+There is a further gain without any bipartiteness assumption. For a
+fixed label $`S`$ and endpoints $`l,m`$, put
+
+```math
+ D_{lm}=\sum_{i\in S}z_iw_{li}w_{im}.
+```
+
+This lies in $`[0,1]`$ by $`U\le1`$. A type in $`I\cap J`$ cannot
+participate in a positive middle edge in (2). Indeed the graph of
+positive $`w`$ is triangle-free by the three-vertex constraint, and
+each of $`I,J`$ is an independent set in that graph. Delete their
+intersection from both sets. Their new totals $`U',V'`$ are each at
+most $`1-D_{lm}`$ since the weights $`w`$ are at most one.
+
+The same proof of (2) applies to these smaller sets. Write $`T_{lm}`$
+for its left side, which is unchanged by the deletions. Combining that
+proof with the trivial upper bound $`U'V'`$ gives
+
+```math
+ T_{lm}\le\min\{(1-D_{lm}^2)/2,(1-D_{lm})^2\}
+ \le \tfrac23(1-D_{lm}).
+```
+
+For the last step use the first bound up to $`D_{lm}=1/3`$ and the
+second thereafter.
+
+Now average over independent endpoints of law $`x`$, still for this
+one label. Write $`T_S`$ for the average of $`T_{lm}`$. The mean of
+$`D_{lm}`$ is $`\sum_{i\in S}z_i d_i^2`$. It is at least $`T_S`$.
+In fact, put $`b_i=z_i d_i`$ on $`S`$ and zero elsewhere. Then
+
+```math
+ T_S=\sum_{i,j}w_{ij}b_i b_j
+ \le\sum_{i,j}(y_{ij})_+b_i b_j
+ \le\sum_{i,j}n_{ij}b_i b_j
+ \le\sum_{i\in S}z_i d_i^2 .
+```
+
+The middle inequality uses nonpositivity of $`b^TYb`$ on a clique,
+obtained by approximating large multiples of $`b`$ by integer profiles
+and dividing by the square of the scale. The last one is the
+arithmetic-geometric mean bound above with $`h_i=b_i/x_i`$.
+
+Consequently $`T_S\le 2(1-T_S)/3`$, or $`T_S\le2/5`$. Summing now
+gives $`T\le2q/5`$. The same Hölder calculation yields
+
+```math
+ N\ge \sqrt{5/q}\,E^{3/2},
+ \qquad
+ F\le\frac18+\frac E2-\sqrt{5/q}\,E^{3/2}
+ \le\frac18+\frac q{270}.
+```
+
+The maximum is at $`E=q/45`$. This excludes **nine** covering cliques
+unconditionally, since $`19/120\lt9/56`$. The eight-cover value of
+the bound is still above $`8/56`$.
 
 No assumption of a complete bipartite high-score graph, constant
 positive scores, or stationarity of the original dual was used. The
