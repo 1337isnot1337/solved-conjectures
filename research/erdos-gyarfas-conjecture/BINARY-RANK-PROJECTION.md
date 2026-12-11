@@ -136,3 +136,27 @@ $$
 Thus $3\le q+r-p\le 3(r-c(r)-1)/2$. For $4\le r\le7$ both ends equal three. If the two high rows in $B_0$ shared a neighbor, it would be cubic and a nonport. Removing it first counts toward both excesses, increasing the cubic background bound in the second inequality by one. Then $q+r-p\ge9/2$, impossible in the equality case. This proves the claimed disjointness.
 
 In every comparison the strict order budget is unchanged, and trimming vertices on one branch side does not remove edges from other retained vertices on that side. The mixed-color inequalities still admit degree tuples; satisfying them is not evidence of an actual counterexample. The method builds on MathLab's fixed local-code projection in Dec. 10 v1, Section 7, cited above. The quotient-packing step and the three-high degree restrictions were not found in that section or the targeted search; no priority claim.
+
+
+## 15:02 UTC: the three-port spanning case needs at least four high nonports
+
+**Partial, self-audited, independently unreviewed.** Both mixed placements of exactly three high nonports are impossible, without degree caps or assumptions about shared neighborhoods. The earlier same-side exclusion completes the exactly-three case. The full Erdős–Gyárfás conjecture is not resolved.
+
+### Joint quotient bound for two variable vertices
+
+Use the setting of the full neighborhood independence lemma above. Fix admissible local codes everywhere except two branch vertices $x,y$ of retained degrees $d_x,d_y\ge3$. Let $Q$ be the quotient by the injective fixed background image. Then
+$$
+\dim Q\ge d_x+d_y-2.
+$$
+Indeed, the neighbor row cosets at $x$ span a $d_x$-dimensional subspace $Z$ of $Q$, by the independence lemma with the code at $y$ set to zero. Send the $d_y$ individual incidences at $y$ to their row cosets in $Q/Z$. Every nonzero vector in the kernel of this map has weight at most two. If a subset of at least three incidences mapped to zero, use its indicator as a single local generator at $y$. Its image in $Q$ cannot be zero by injectivity. Thus its image is a nonzero vector of $Z$, which would kill at least one independence relation of the $d_x$ neighbor cosets after quotienting by this enlarged background. This contradicts the full neighborhood independence lemma with that generator fixed at $y$. A binary linear space all of whose vectors have weight at most two has dimension at most two: projection onto some information coordinates is surjective, so a space of dimension $k$ contains a vector with ones in all $k$ information coordinates. The map to $Q/Z$ therefore has rank at least $d_y-2$. This argument allows shared row neighbors and never projects two edges with the same label.
+
+### Mixed placements
+
+The branch-side sizes and exact degree identities are those audited in the 14:50 entry. To calculate the joint bound, take only the ordinary cubic columns as the fixed background; the earlier $c(r)$ code is now replaced by the joint quotient argument.
+
+* Two high degrees $p,r$ in $A$, one $q$ in $B_0$: with branch side $A$, trim the $q$-row to three, keep every row, and omit the three ports. The cubic background has $a-q-2$ columns and neither high branch loses an edge. The dimension of $Q$ is $b-(a-q-2)=(p+r+2q)/3$. Therefore $p+r-2\le(p+r+2q)/3$, or $p+r-q\le3$. In the other orientation the one-variable inequality already gave $p+r-q\ge 9/2$ (at least six by degree balance). Contradiction.
+* Two high degrees $q,r$ in $B_0$, one $p$ in $A$: with branch side $B_0$, trim the $p$-row to three and retain the $b-p+1$ ordinary cubic columns. The quotient has dimension $a-(b-p+1)=(q+r+2p)/3-1$. Therefore $q+r-2\le(q+r+2p)/3-1$, or $q+r-p\le3/2$. In the other orientation the one-variable bound gave $q+r-p\ge3$. Contradiction.
+
+Trimmed neighbors are cubic nonports (the high vertices are independent by size minimality and the ports have only cubic neighbors). Both branch directions keep a strict order budget. The four-high conclusion is a necessary condition only. For three or more variable branch vertices, the two-variable argument does not establish that the rank losses add: a relation can use one or two incidences in one block while using many in others. That is the next gap.
+
+Attribution: [MathLab, Dec. 10 v1, §7](https://hexagonmath.org/pdf/2612.01080v1) supplies the fixed-code comparison. The variable-generator quotient argument and its two-trimming application are the additions in this note; they were not found in the cited section or the targeted source search. No priority claim.
