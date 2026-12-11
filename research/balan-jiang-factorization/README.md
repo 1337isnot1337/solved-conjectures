@@ -2,13 +2,13 @@
 
 Research on [issue 1513](https://github.com/1337isnot1337/solved-conjectures/issues/1513), based on [Oberwolfach Report 21/2024, p. 1174, Open Problem 11](https://ems.press/content/serial-article-files/49476#page=12).
 
-**Initial result, 11 December 2026.** A positive rank-one decomposition of cost at most
+**Written argument, 11 December 2026.** The worst cost ratio has exponent one, yet it is sublinear. Over both the real and complex fields, for every $`\varepsilon>0`$ and all sufficiently large $n$,
 
 ```math
-O\left(\frac{n}{\log^2(2+n)}\right)\sum_{i,j}|A_{ij}|
+c_\varepsilon n^{1-\varepsilon}\le C_n\le C\frac{n}{\log^2(2+n)} .
 ```
 
-exists for every real symmetric or complex Hermitian positive semidefinite $`n\times n`$ matrix $A$. This improves the linear estimate. The [known lower bound](https://arxiv.org/abs/2405.06154) is of order at least $`\sqrt n`$. The growth problem remains open in this argument. No independent review or Lean verification.
+The upper bound below uses the exact square root of a diagonally scaled matrix. The [lower bound](lower.md) uses [sparse Gaussian matrices](random.md) and a polynomial that evaluates at a point outside the spectrum. It improves on the [previous square-root lower bound](https://arxiv.org/abs/2405.06154) for the class of all positive semidefinite matrices. [Vaseghi's result](https://doi.org/10.5281/zenodo.25090762) for orthogonal projectors has different scope. The new examples are positive definite. A sharp estimate up to constant factors remains open in this argument. No independent review or Lean verification.
 
 ## Normalization
 
