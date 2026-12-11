@@ -40,7 +40,7 @@ Write $`G=G_t(c)`$. First take a nonempty finite family of representations. In e
 
 Every other row has a site within distance $`G`$ of some site of $`C`$. Otherwise $`C`$ would be isolated in the union of those two rows, and the preceding splitting result would force its signed sum to be zero. The component of the other row containing the nearby site has a site at or below $`b+G`$ and ends at or above $`b`$. With successive gaps at most $`G`$, it meets $`[b,b+G]`$. The chosen row meets the interval at $`b`$.
 
-For an infinite family, fix one representation. Only finitely many integer intervals of this length meet it. If each interval missed another row, those finitely many rows together with the fixed one would contradict the finite-family result. This argument also gives the assertion for all arities when $`u=0`$, since then the same bound works for every finite family. An empty family imposes no restriction.
+For an infinite family, fix one representation. Only finitely many integer intervals of this length meet it. If each interval missed another row, those finitely many rows together with the fixed one would contradict the finite-family result. This argument also gives the assertion for all arities when $`u=0`$, since then the same bound works for every finite family. An empty family imposes no restriction. Deleting zero subsums from any representation of a nonzero target leaves a nonempty nondegenerate representation of that target. The same interval therefore meets degenerate representations as well.
 
 In particular, if $`k`$ pairwise disjoint nondegenerate rows represent the same nonzero target with at most $`t`$ terms each, then
 
@@ -56,20 +56,45 @@ Take a signed list $`W`$ on $`m\ge1`$ distinct integer sites in any abelian grou
 
 Any two representations of the same nonzero value using at most $`t`$ sites and respecting the given signs have a difference with at most $`2t`$ sites and coefficients of magnitude at most one. Partition its support into primitive signed zero sums by successively removing a minimal zero subsum. No such part can straddle a gap greater than $`g_t`$ in the union of the two rows. The difference therefore vanishes on each component. The common-interval proof applies verbatim, with $`g_t`$ in place of $`G_t(c)`$.
 
-For a fixed sign at every site let $`Z_{\le s,b}(W)`$ count unordered partitions of the whole word into $`b`$ primitive parts, each of size at most $`s\ge2`$. Write $`Z_{\le s}(W)`$ for the count over all part numbers. Then
+There is a stronger count for partitions because the sites of each part can be read in increasing order. Fix an integer $`s\ge2`$ and keep only primitive zero sums of size at most $`s`$ that respect the signs of $`W`$. Form a directed graph on its sites. Put an edge from $`i`$ to $`j`$ precisely when $`j`$ immediately follows $`i`$ in one of these parts. Let $`D`$ be the larger of one and the maximum outdegree. If $`\Delta`$ is the largest gap between consecutive sites of any such part, every successor of $`i`$ belongs to $`(i,i+\Delta]`$. Thus whenever an edge exists, $`D\le\Delta`$, and $`D+1`$ is at most the maximum number of sites of $`W`$ in an interval of $`\Delta+1`$ integers. For native powers in their natural exponent order, the same norm calculation for a primitive zero gives $`\Delta\le G_{s-1}(1)`$, since the coefficient bound is one and the smaller side of a gap uses at most $`s/2\le s-1`$ terms.
+
+Let $`Z_{\le s,b}(W)`$ count unordered partitions of the whole word into $`b`$ primitive parts of size at most $`s`$, and $`Z_{\le s}(W)`$ the total over $`b`$. Then
 
 ```math
- Z_{\le s,b}(W)\le q_{s-1}^{\,m-b},
- \qquad
- Z_{\le s}(W)\le q_{s-1}^{\,m-\lceil m/s\rceil}.
+ \begin{aligned}
+ Z_{\le s,b}(W)&\le
+ \min\!\left\{D^{m-b},
+       \binom mb^{\!2}(D!)^{(m-b)/D}\right\},
+ \\ Z_{\le s}(W)&\le D^{m-\lceil m/s\rceil}.
+ \end{aligned}
 ```
 
-Start each new part at the least unused site. Until it closes, its partial sum is nonzero. Its remaining sites in any valid completion nondegenerately represent the negative of that sum, with at most $`s-1`$ terms. Choose one common interval for all such tails by a deterministic rule. For the partition being encoded, append the least site of its tail in that interval. This step has at most $`q_{s-1}`$ choices. A zero sum forces closure by primitivity. Thus the encoding recovers the unordered parts, with one forced starting move per part. The decision tree has at most $`q_{s-1}`$ branches per paid move, and its terminal histories with $`b`$ parts use exactly $`m-b`$ paid moves. All histories use at most $`m-\lceil m/s\rceil`$ paid moves, which gives the second bound directly. For native powers of a unit the same argument works using the maximum occupancy of an interval of $`1+G_{s-1}(1)`$ sites.
+Start each new part at the least unused site and visit the sites of that part in increasing order. At each nonzero partial sum a valid partition chooses one of at most $`D`$ successors. The first zero forces closure by primitivity. Each history has one forced starting move per part, so it uses exactly $`m-b`$ paid choices, and at most $`m-\lceil m/s\rceil`$ in total. This bounds the number of leaves of the decision tree and gives both elementary bounds.
 
-For the application let $`n=\lfloor\log_2 p\rfloor`$ and let $`h=n^{-1}\ln K`$, where $`K`$ counts the ordinary binary subset sums of $`1,y,\ldots,y^{n-1}`$ in the additive group modulo $`p`$. If a signed subword on $`m\le n`$ sites attains the earlier lower bound $`Z_{\le s}(W)\ge(1/(22h))^n>1`$, the group itself must satisfy
+For the factorial estimate, fix the $`b`$ first sites and the $`b`$ last sites. The successive pairs of any partition give a perfect matching from its nonlast sites to its nonfirst sites in the bipartite adjacency matrix of the directed graph. The matching recovers the parts by following the directed paths. A site which is both first and last is a singleton. There are at most $`\binom mb^2`$ choices of the two endpoint sets. Brégman's permanent bound gives at most $`(D!)^{(m-b)/D}`$ perfect matchings for each choice, since all row degrees are at most $`D`$ and $`(r!)^{1/r}`$ increases with $`r\ge1`$. A zero row contributes no matching when the matrix is nonempty. [Brégman's theorem and its matching interpretation](https://academicweb.nd.edu/~dgalvin1/pdf/bregman.pdf#page=1)
+
+## Consequence for consecutive powers in the prime group
+
+Let $`n=\lfloor\log_2 p\rfloor`$ and $`h=n^{-1}\ln K`$, where $`K`$ counts the ordinary binary subset sums of $`1,y,\ldots,y^{n-1}`$ modulo $`p`$. If a signed subword on $`m\le n`$ sites attains the earlier lower bound $`Z_{\le s}(W)\ge(1/(22h))^n>1`$, then
 
 ```math
-       q_{s-1}\ge (1/(22h))^{\,n/(m-\lceil m/s\rceil)} .
+                 D\ge (1/(22h))^{\,n/(m-\lceil m/s\rceil)}.
 ```
 
-In particular a primitive signed zero of size at most $`2s-2`$ must have an internal gap of at least this quantity minus one in the chosen ordering. This applies separately to every ordering of the sites, since reordering preserves the partition count. The algebraic estimate depends on the unit and can grow with its degree. The uniform positive lower bound for $`h`$ over all eligible multipliers on a density-one prime set remains open. [Earlier partition lower bound, PR #1332](https://github.com/1337isnot1337/solved-conjectures/pull/1332) · [Finite-field formulation](https://arxiv.org/abs/1810.13363)
+There is a stronger necessary condition along any such sequence with $`h\to0`$ and minimum part size $`\ell\to\infty`$. Every partition has $`b\le m/\ell`$, so $`\sum_{b\le m/\ell}\binom mb^2=\exp(o(m))`$, by the binomial entropy bound. Keep the individual outdegrees $`d_i`$ in the permanent estimate. With $`F(0)=1`$ and $`F(r)=(r!)^{1/r}`$ for $`r\ge1`$, every nonempty minor has permanent at most $`\prod_{i=1}^m F(d_i)`$. A positive minor uses only rows of positive degree, and the omitted factors are at least one. The empty minor satisfies the same estimate. If $`\bar d=m^{-1}\sum_i d_i`$, Stirling's formula gives $`eF(r)\le r+C\ln(2+r)`$ for all integers $`r\ge0`$ and an absolute $`C`$. The arithmetic-geometric mean inequality and concavity of the logarithm now give
+
+```math
+ \left(\prod_{i=1}^m F(d_i)\right)^{1/m}
+ \le \frac{\bar d+C\ln(2+\bar d)}{e}.
+```
+
+The endpoint-count overhead contributes $`\exp(o(m))`$. The lower bound on the partition count therefore forces $`\bar d\to\infty`$ and
+
+```math
+      \bar d\ge (e-o(1))(1/(22h))^{n/m}
+        \ge \frac{e-o(1)}{22h}.
+```
+
+This holds separately for **every ordering** of the sites. Each of the $`m\bar d`$ edges records a distinct pair of immediate neighbors in a primitive zero sum with the prescribed signs and at most $`s`$ terms. After forgetting orientations, there is a nonempty subgraph with minimum degree at least $`\bar d`$. Indeed, deleting a vertex of degree strictly below the current edge-to-vertex ratio increases that ratio, and the positive edge count prevents deletion of the whole graph.
+
+The degree bound for a fixed algebraic unit above depends on its conjugates. The uniform positive lower bound for $`h`$ over all eligible multipliers on a density-one prime set remains open. [Earlier partition lower bound, PR #1332](https://github.com/1337isnot1337/solved-conjectures/pull/1332) · [Finite-field formulation](https://arxiv.org/abs/1810.13363)
