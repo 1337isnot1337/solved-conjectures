@@ -1,12 +1,12 @@
 # Scope, sources and self-audit
 
-[Interval proof](PROOF.md) · [Tree estimates](TREE.md) · [Second construction](CUTS.md) · [Exact checks](check.py) · [Issue 1546](https://github.com/1337isnot1337/solved-conjectures/issues/1546)
+[Chain proof](CHAIN.md) · [Interval proof](PROOF.md) · [Tree estimates](TREE.md) · [Second construction](CUTS.md) · [Exact checks](check.py) · [Issue 1546](https://github.com/1337isnot1337/solved-conjectures/issues/1546)
 
-**11 December 2026.** This is a written disproof with optional exact checks. It has not been independently reviewed, refereed or verified in Lean. Publication follows the [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264).
+**11 December 2026.** The interval and cut arguments give a written disproof with optional exact checks. The stronger bound below one third uses a finite rational computation. It has not been independently reviewed, refereed or verified in Lean. Publication follows the [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264).
 
 ## Exact question
 
-[Xizhi Liu and Dhruv Mubayi, *The number 4/9 is a non-jump for 3-graphs*, Conjecture 1.2, p. 3](https://arxiv.org/pdf/2605.13567v1#page=3) predict that every density below $`4/9`$ is a jump for 3-graphs and that every density from $`4/9`$ to one, excluding one, is a non-jump. The interval proof gives a nondegenerate interval within $`(0.4,0.405)`$ and a left neighborhood of $`4/9`$ consisting of counterexamples. The [first research version](https://github.com/1337isnot1337/solved-conjectures/commit/5049395d26a8236b8059e61a8008753381d69cf5) gives a different sequence within $`(5/12,3/7)`$. A single example disproves the conjunction.
+[Xizhi Liu and Dhruv Mubayi, *The number 4/9 is a non-jump for 3-graphs*, Conjecture 1.2, p. 3](https://arxiv.org/pdf/2605.13567v1#page=3) predict that every density below $`4/9`$ is a jump for 3-graphs and that every density from $`4/9`$ to one, excluding one, is a non-jump. The chain gives a non-jump strictly between $`0.33025`$ and $`0.331`$. The interval proof gives a nondegenerate interval within $`(0.4,0.405)`$ and a left neighborhood of $`4/9`$ consisting of counterexamples. The [first research version](https://github.com/1337isnot1337/solved-conjectures/commit/5049395d26a8236b8059e61a8008753381d69cf5) gives a different sequence within $`(5/12,3/7)`$. A single example disproves the conjunction.
 
 The proof does not determine the smallest non-jump. The status of $`2/9`$ in [Erdős 1075](https://www.erdosproblems.com/1075) and the classification in [Erdős 837](https://www.erdosproblems.com/837) are separate questions. The lengths of the intervals and the choice of a sufficiently deep chain in the second construction use existence arguments.
 
@@ -18,6 +18,15 @@ The proof does not determine the smallest non-jump. The status of $`2/9`$ in [Er
 * [Liu and Pikhurko](https://arxiv.org/abs/2605.25914) obtain a terminal interval. [Li and Liu v2, Theorem 1.1(iii)](https://arxiv.org/pdf/2610.07049v2#page=2) establish the upper interval asked about by Liu and Mubayi. Neither supplies the lower assertion.
 * [Gu, version 7](https://zenodo.org/records/22667633) treats higher uniformities by a cycle with an extra edge. [Gillott and Shaw](https://arxiv.org/abs/2612.05804) give constructions increasing the uniformity. The work here shares the strategy of approaching a threshold from above by Lagrangians. The binary tree supplies simultaneous lower bounds on many vertex weights. Its two-sided mass estimates also give sufficient variation to obtain intervals.
 * The [four-uniform endpoint](https://github.com/1337isnot1337/solved-conjectures/issues/1383) and the [initial interval from uniformity five onward](https://github.com/1337isnot1337/solved-conjectures/issues/1413) need different arguments. No unproved result from those projects, or from another manuscript, is an input to this proof.
+
+## Check of the non-jump below one third
+
+The [chain proof](CHAIN.md) uses finite graphs and an exact polynomial computation. Run `python3 chain_check.py` with Python 3.12 and assertions enabled in this directory. It expands all edges at three lengths and three weightings, verifies the scalar comparisons and certifies the seven inequalities in Section 6. In a separate local calculation I also expanded the polynomials with rational coefficients, using the original vertex masses before collecting terms. Substitution of $`(a+bw)/(1+w)`$ on each interval $`[a,b]`$, clearing denominators and bisecting in reverse axis order certified the same signs. This was a second implementation by the same author.
+
+* The 27-vertex terminal graph has 819 edges. Lifting its edges to all choices of two clones per vertex preserves the collapsed polynomial. Opposite copies of the same vertex occur together only in new triples through the distinguished vertex. This allows the old maximum and the balanced split to be attained at once.
+* The lower test works for every length, even if the next graph is the terminal graph. The upper bounds apply to all weightings, including those with zero weights. This is needed because simply taking a longer graph does not force a maximizing weighting to use the new vertices.
+* The top edge through the split pair uses the first $`x`$. It stays outside every replacement, beginning with the subtree below that first step. At each following step the two crossing rules use only the total mass of the next graph and the product of its distinguished mass and the rest.
+* Strict decrease comes from replacing the innermost step under a positive inherited mass. No uniform lower bound on that mass as a function of the length is needed. The claimed number is six times a limit from above. The calculation does not assert a whole interval of non-jumps near $`0.33`$.
 
 ## Interval proof checks
 
@@ -46,3 +55,5 @@ The initial screen used both permanent branches (including `68cd93d75` on main a
 I checked arXiv, including 250 recent combinatorics records filtered for the relevant topics, DataCite including Zenodo, figshare, ResearchGate and the Valency prefix, Zenodo directly, Hexagon, Palomar, Valency Hub, aiXiv and the Problem a Day material. The checks included the Omega tracker, Principia sources, Lee Marshall's results and releases, Mathlib, formal-conjectures, Justin Sun Prize, personal repositories, OpenAI's manuscript list, mathdiscoveries.org, graph-theory-AI, open-problems-catalog and count-ex-machina. The [open-math-agents reduction](https://github.com/lefttosolve2/open-math-agents/pull/161230) includes results on the established lower range below $`2/9`$ and a reduction of the endpoint theorem. It leaves the range at issue undecided.
 
 I found no earlier proof or counterexample settling the lower assertion. Some metadata listings and repository trees were truncated, Ulam returned 404 for the 837 report, and social, personal and forum coverage is incomplete. The search cannot guarantee priority.
+
+The additional search for the chain bound included jumping constants below one third, the numerical neighborhood of 0.33 and three-uniform non-jumps, as well as the previously screened sources. The existing project for the Liu–Mubayi threshold is #1546. The endpoint question in #1383 is distinct. I found no prior result supplying this bound.
