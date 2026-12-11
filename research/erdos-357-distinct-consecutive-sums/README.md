@@ -18,6 +18,18 @@ This answers the existence question with subcubic terms if the choices are free.
 
 **Checks.** Written proof, self-checked. No independent review or Lean verification. Running `python3 check.py` from this directory checks 4,032 conditional bit permutations, all 4,095 nonempty selections of twelve late scales, and a finite construction with 1,023 increasing gaps. All 523,776 consecutive sums are distinct. The finite sample encounters 50,205 exclusions including 20,987 beyond the first per index and scale. The script tests the mechanism. The infinite quantifiers use the probability estimates in the proof.
 
+## A separate estimate for the greedy rule
+
+For the least possible choice at every step, [a count of rejection witnesses](greedy.md) gives
+
+```math
+\sum_{n\le X} a_n/n^4=O(\log\log X).
+```
+
+For every fixed positive $`\eta`$, the indices with $`a_n\ge \eta n^3`$ have logarithmic density zero. Failure of ordinary subcubic growth would require individual jumps of cubic size. No such jumps are excluded by the average alone. This is a written partial theorem without independent or Lean review.
+
+Running `python3 check_greedy.py` here checks 2,412 rejections in the first 150 greedy steps. A separate 18-term seed followed by two least choices exercises both neighbor directions of the proof at one triple, including an adjacent-block witness. This seed is a test of the inequalities only.
+
 ## Remaining work
 
 For finite sequences one possible route is to use residue information to constrain the difference of block lengths with less cost in the spread of the terms. Simply giving every term one residue modulo $`M`$ incurs spread at least $`(k-1)M`$ over $`k`$ terms, which competes with the gain of separating lengths modulo $`M`$. The opposite direction would need an obstruction to positive density that also works for nonperiodic, uneven gaps.
