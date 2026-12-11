@@ -2,7 +2,7 @@
 
 ## Which conjecture?
 
-[Gil Kalai, *Some old and new problems in combinatorial geometry I: Around Borsuk's problem*, Section 4.4, page 9](https://arxiv.org/pdf/1505.04952#page=9), records the conjecture that the regular-simplex Voronoi partition optimizes the largest part diameter when the sphere in ambient dimension $`n`$ is covered by $`n+1`$ sets. The paragraph follows Problem 4.5. It reports optimality in dimensions two and three. The [proof](proof.md) disproves the conjecture in every dimension $`n\ge5`$. The survey also asks for the asymptotic behaviour of the optimum. The [companion proof](deficit.md) settles the order of the deficit by an independent argument. Neither statement implies the other.
+[Gil Kalai, *Some old and new problems in combinatorial geometry I: Around Borsuk's problem*, Section 4.4, page 9](https://arxiv.org/pdf/1505.04952#page=9), records the conjecture that the regular-simplex Voronoi partition optimizes the largest part diameter when the sphere in ambient dimension $`n`$ is covered by $`n+1`$ sets. The paragraph follows Problem 4.5. It reports optimality in dimensions two and three. The [proof](proof.md) disproves the conjecture in every dimension $`n\ge5`$. The survey also asks for the asymptotic behaviour of the optimum. The [companion proof](deficit.md) settles the order of the deficit by an independent argument. The [limit theorem](limit.md) gives an asymptotic separation from the simplex value. The finite-dimensional disproof and the order argument are independent.
 
 [Hadwiger, 1954](https://gazeta.spm.pt/getArtigo?gid=904), attributes the minimax question to Knaster and establishes the two- and three-dimensional simplex values. [Fejes Tóth and Kuperberg, *Four classic problems*, page 3](https://arxiv.org/pdf/2202.09863#page=3), explicitly record the simplex conjecture and the earlier estimate of Larman and Tamvakis. In the unit-diameter convention the known bounds allowed a deficit between order $`1/n`$ and order $`(\log n)/n`$. The new estimate gives order $`1/n`$.
 
@@ -15,13 +15,19 @@
 1. **All diametral pairs.** Coefficient supports refer to the unique expansion in the rays of one facet. An overlap of two positive supports permits both directions of variation. The resulting orthogonality makes opposite motion strictly improve the minimization objective, which excludes overlap. The equality cases for disjoint supports require balanced complementary sets.
 2. **Nearby competitors.** At each minimizing pair the unused rays have strictly positive one-sided derivatives. This rules out escape into larger faces. The face coordinates are interior at the old pair, and the Hessian in them is strictly positive. The lower bound on the new inner product includes the two losses from shifting the minimum.
 3. **One map for the whole cover.** A face centre belongs to several cells. Its value, derivative and second-order correction are shared among all incident edges of the pair graph. The normal component of the derivative has coordinate sum zero, so it is a legitimate tangent perturbation. The local changes fit disjoint neighbourhoods and extend to a diffeomorphism.
-4. **Sign and quantifiers.** The sum counts unordered edges and includes losses at vertices with zero first-order motion. When $`r=s`$, the two families of supported vertices cannot interact in the cross terms if $`r\ge3`$. At $`r=s=2`$ they can, and the test below gives zero gain. Connectedness lets the second-order correction equalize all coefficients. Finiteness then suffices to choose one small nonzero parameter for each dimension. There is no bound uniform in the dimension on the radius improvement.
+4. **Sign and quantifiers.** The sum counts unordered edges and includes losses at vertices with zero first-order motion. When $`r=s`$, the two families of supported vertices cannot interact in the cross terms if $`r\ge3`$. At $`r=s=2`$ they can, and the test below gives zero gain. Connectedness lets the second-order correction equalize all coefficients. Finiteness then suffices to choose one small nonzero parameter for each dimension. The smooth argument gives no quantitative rate in the dimension.
 
 ## Checks on the volume argument
 
 The map in [the second proof](deficit.md) uses the distances to closed sets. Closure preserves diameter, and coverage of both antipodes gives a range at least $`\delta`$ among the odd functions on the boundary. In the topological step, the extension to the ball is odd only on its boundary. That is sufficient to glue the two hemispheres. A missing target point would give a zero-free odd map in the forbidden dimensions.
 
 The target region has $`n+1`$ equal-volume pieces, including the case where the fixed zero is smallest. The projection in the determinant bound has rank $`n`$. Each of the $`n+1`$ original scalar functions has Lipschitz constant at most one, before subtraction of a reference function. The proof uses the area formula in the direction that allows multiplicity. The last step converts the antipodal gap to a diameter deficit by squaring, giving $`\pi e/4`$ in the upper estimate.
+
+## Checks on the limit argument
+
+The conical extension in [Section 1](limit.md#1-encoding-a-cover) of the limit proof makes the margin bound valid at every radius. This matters when a vector has unequal block lengths. Adding one coordinate converts the positive condition into an absolute-value condition with the right Lipschitz factor. Conversely there are exactly as many block functions as coordinates, including the remainder block. The additional cell includes every point missed by their positive levels. Its estimate uses both signs of each function at a point and only the upper bound at its near-antipode. The block size stays fixed until after the lower limit is taken.
+
+Eight cells on the three-sphere suffice for the auxiliary absolute-value problem. They cover by subtraction in each orthant, including points on the coordinate planes. The pairwise lower bound is bilinear after choosing a single orthogonal map for the two cones under consideration. This step avoids an invalid inference from ray diameters to cone diameters. Only the block argument converts this result to a cover by one more set than the dimension.
 
 ## Supplementary arithmetic
 
@@ -36,7 +42,9 @@ Run `python3 -I -O -B verify.py`. The standard-library script enumerates all cri
 | 8 | 315 | 27/2 | 3/70 |
 | 9 | 1260 | 81/5 | 9/700 |
 
-These finite checks do not establish the global geometry or the all-dimensions count. Neither argument depends on the script.
+For the cube the script checks $`8\cdot 8^2\cdot 8^2=32{,}768`$ ordered pairs of generators, including repetitions across cones. It reflects each second generator in the chosen axis and evaluates the bilinear form exactly. There are 64 tight pairs, all matching full generators, and the smallest positive value is $`19/1040`$.
+
+These finite checks do not establish the global geometry or the all-dimensions count. None of the proofs depends on the script.
 
 ## Prior-art search on 11 December 2026
 
@@ -47,6 +55,6 @@ I checked the statements in the three primary papers above, their current arXiv 
 * I also checked OpenAI's manuscript list, Hexagon and Palomar records and searched for personal repositories and later work by the authors. Searches of mathdiscoveries, other open-problem lists and AI catalogues, Wikipedia and social media were limited by indexing.
 * On a second pass before submission I reviewed all 37 Semantic Scholar records citing Kalai's survey, including the 33 available abstracts. The sphere partition work in [arXiv:2611.16775](https://arxiv.org/abs/2611.16775) uses different numbers of parts for general Borsuk bounds. Semantic Scholar listed no citations for 2611.38307 or 2610.28828. OpenAlex identified 2611.38307 as W7241977676 with zero listed citations, but its citing-works queries were rate-limited. These searches found no earlier resolution and cannot exclude unindexed work.
 
-For the order estimate I separately checked the final [Cambridge chapter DOI](https://doi.org/10.1017/CBO9781316106853.005), the same citing records, and searches on Knaster, Hadwiger, Larman–Tamvakis, Problem 4.5, sphere decompositions, odd Lipschitz maps and Borsuk graphs. The calculations for spherical polars in constant-width illumination and for Gromov–Hausdorff obstructions concern different quantities. I found no earlier proof closing the logarithmic gap.
+For the order estimate I separately checked the final [Cambridge chapter DOI](https://doi.org/10.1017/CBO9781316106853.005), the same citing records, and searches on Knaster, Hadwiger, Larman–Tamvakis, Problem 4.5, sphere decompositions, odd Lipschitz maps and Borsuk graphs. The calculations for spherical polars in constant-width illumination and for Gromov–Hausdorff obstructions concern different quantities. Before adding the limit statement I also searched for antipodal pairs, coverings by twice the dimension many sets, and odd Lipschitz maps onto cubes. Results on covers by spherical caps impose an extra shape condition. I found no earlier proof closing the logarithmic gap or establishing the stated asymptotics.
 
 This is an author audit. There is no independent review or formal proof.
