@@ -19,7 +19,7 @@ A set of size $`n`$ is quasi-Sidon in the asymptotic sense if only $`o(n^2)`$ su
 A_N\subset[1,N],\qquad |A_N|=\lfloor\sqrt N\rfloor,\qquad
 |A_N+A_N|\sim N/2,\qquad |A_N-A_N|=o(N).
 ```
-Consequently almost every ordered pair contributes to the excess over any fixed allowance per difference, in aggregate. This disproves the [proposed triple-difference implication, note 726521](https://lefttosolve.com/api/desk/board?problem=Erdos840.erdos_840&since=726520). Each cutoff may use a different set, so the argument leaves [Cilleruelo's infinite sequence question](https://matematicas.uam.es/~franciscojavier.cilleruelo/Papers/quasi-Sidon%20-%20greedy%20-%20solo%20A-A.pdf#page=2) open.
+Consequently almost every ordered pair contributes to the excess over any fixed allowance per difference, in aggregate. This disproves the [proposed triple-difference implication, note 726521](https://lefttosolve.com/api/desk/board?problem=Erdos840.erdos_840&since=726520). Each cutoff may use a different set. A [separate construction](infinite/README.md) gives a negative answer to [Cilleruelo's infinite sequence question](https://matematicas.uam.es/~franciscojavier.cilleruelo/Papers/quasi-Sidon%20-%20greedy%20-%20solo%20A-A.pdf#page=2).
 
 ## Why the questions go together
 

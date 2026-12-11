@@ -1,8 +1,8 @@
 # An infinite quasi-sum-Sidon sequence of quadratic growth
 
-**Status.** Candidate negative answer to Javier Cilleruelo's question in [*Quasi Sidon sets*, p. 2, immediately after (1.2)](https://matematicas.uam.es/~franciscojavier.cilleruelo/Papers/quasi-Sidon%20-%20greedy%20-%20solo%20A-A.pdf#page=2). This is a written argument under audit in [issue 1366](https://github.com/1337isnot1337/solved-conjectures/issues/1366). No independent review or Lean verification.
+**Negative answer.** We give a construction for the question asked by Javier Cilleruelo in [*Quasi Sidon sets*, p. 2, immediately after (1.2)](https://matematicas.uam.es/~franciscojavier.cilleruelo/Papers/quasi-Sidon%20-%20greedy%20-%20solo%20A-A.pdf#page=2). See [the source and self-audit](REVIEW.md), [the finite checks](verify.py) and [issue 1552](https://github.com/1337isnot1337/solved-conjectures/issues/1552). There has been no independent review or Lean verification.
 
-**Claim.** There is a strictly increasing sequence of positive integers $`a_1,a_2,\ldots`$ such that, writing $`A_N=\{a_1,\ldots,a_N\}`$,
+**Theorem.** There is a strictly increasing sequence of positive integers $`a_1,a_2,\ldots`$ such that, writing $`A_N=\{a_1,\ldots,a_N\}`$,
 ```math
  a_N=O(N^2),\qquad |A_N+A_N|=(1/2+o(1))N^2 .
 ```
@@ -67,4 +67,4 @@ List all the marks in increasing order. If $`a_N`$ belongs to level $`\ell`$, th
 
 For each fixed integer $`J\ge1`$, the levels from $`\ell-J`$ through $`\ell`$ eventually meet at most two consecutive stages, and if there are two, their earlier levels in this window are in the retained half of the older stage. For any two full levels in this window the proportion of omitted pairs tends to zero. For the label and option exclusions this follows from the uniform counts and the balanced assignments. For the finite-code exclusions it follows by fixing the words, labels, progression indices and all other positions. The two inputs of the finite code are uniform and the numbers of possible travel parameters are independent of them. These estimates also bound the absolute number of omissions in an incomplete last level by counting omissions on the entire level. Thus the window costs $`o_J(4^\ell)`$ pairs.
 
-All earlier levels together have $`O(2^{\ell-J})`$ marks, so pairs involving them cost $`O(2^{-J}N^2)`$. Divide by $`N^2`$, take the upper limit and then let $`J`$ tend to infinity. All but $`o(N^2)`$ of the $`\binom{N+1}2`$ unordered pairs have been retained, with distinct sums. This proves the claim.
+All earlier levels together have $`O(2^{\ell-J})`$ marks, so pairs involving them cost $`O(2^{-J}N^2)`$. Divide by $`N^2`$, take the upper limit and then let $`J`$ tend to infinity. All but $`o(N^2)`$ of the $`\binom{N+1}2`$ unordered pairs have been retained, with distinct sums. This proves the theorem.
