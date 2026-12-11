@@ -4,7 +4,7 @@ Fix a positive integer m and the binary weights 1, 2, …, 2^(m−1). Add two ar
 
 The exact maximum number of flippable pairs in this family is the (m+3)rd Fibonacci number, with the first two Fibonacci numbers both equal to one. The proof is uniform in m. It combines a four-grid count, a Fibonacci bound on leading-bit cells, and a finite integer certificate for the cells that recur when the prefixes are refined.
 
-This is an advance on the flippable-pair assertion of Searles’ conjecture. Its scope is the binary-block family above. The general flippable-pair and facet-count assertions remain open. The certificate is Python with exact integer arithmetic. Independent mathematical review is pending.
+The proof is complete for the binary-block family above. The unrestricted Fibonacci equalities fail at eight atoms, as shown in [PR #1312](https://github.com/1337isnot1337/solved-conjectures/pull/1312). The certificate uses exact Python integers. Independent mathematical review is pending.
 
 - [Proof and certificate derivation](PROOF.md)
 - [Executable certificate](verify_two_extra_bound.py)
