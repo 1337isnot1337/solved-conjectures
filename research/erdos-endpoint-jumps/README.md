@@ -6,6 +6,8 @@
 
 **Earlier obstruction.** Here is an obstruction to transferring [Gu's construction](https://zenodo.org/records/22667633) to four vertices per edge. Even arbitrary branching and extra arcs in the two systems of links cannot eliminate a bounded witness, as long as the dependency graph has a directed cycle.
 
+A [quantitative refinement](SMOOTH.md) gives the first two terms of the four-uniform excess. It proves smooth approximation at 3/32 in the sense of Liu and Pikhurko.
+
 ## The target
 
 Write $`P_H(x)=\sum_{e\in H}\prod_{i\in e}x_i`$ and use nonnegative weights of total mass $`r`$ on an $`r`$-graph. Write $`L(H)`$ for the maximum. In these units one edge has maximum one. The question for each of $`r=3,4`$ is whether one is isolated from above among the values of $`L`$. These are the usual density endpoints $`2/9`$ and $`3/32`$.
