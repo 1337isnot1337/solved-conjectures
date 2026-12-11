@@ -24,3 +24,11 @@ The same result holds with the floor, or any fixed positive constant multiplying
 On 11 December 2026 I searched the authors, source identifiers, problem number, cycle-connected subgraphs, eight-cycle formulations and corresponding diameter and path problems. The screen included the papers and their later versions, the authors’ pages, arXiv, Semantic Scholar citations, OpenAlex, DataCite, Hexagon, Palomar, aiXiv, the OpenAI index, Math Discoveries, Wikipedia and indexed web and X results. Some OpenAlex and Semantic Scholar requests hit rate limits. The Fox–Sudakov citation record returned both 2026 papers above.
 
 The project comparison covered the catalogues on both branches, research notes, issues and PRs. It located the screening notes and the separate strong six-cycle project. The external search covered the Omega tracker and dev problem tree, Principia Math source, Lee Marshall’s results and releases, formal-conjectures, Mathlib, Open Math Agents, Justin Sun Prize submissions, personal repositories, graph-theory-AI, open-problems-catalog and count-ex-machina. Some large tree and search results were truncated. I found no earlier matching sparse law in this bounded search. It cannot certify novelty.
+
+## Checks and limits
+
+[The checker](check.py) uses only the Python standard library. It examines 255 nonempty choices of paths through three two-element layers with a separate anchor. It checks cycle coverage by direct enumeration. The same paths without an anchor can fail when two cycles share an articulation point.
+
+It also tests all 65,536 labelled subgraphs of the complete bipartite graph on four vertices per side. Exactly 9,269 graphs with at least two edges meet the internal cycle condition after ignoring isolated vertices. The test finds 3,528 same-side pairs at distance four across these graphs. Each such pair has at least two different middle vertices on four-edge paths, and the number of paths is at least the larger endpoint degree. The distinction between **paths** and **middle vertices** matters when several paths run through one vertex.
+
+These tests check finite combinatorial implications. The probability estimates and the use of finite-field geometry are written arguments. There has been no independent review or Lean verification.
