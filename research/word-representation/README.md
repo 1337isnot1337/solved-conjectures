@@ -1,0 +1,27 @@
+# How many copies of each letter are needed?
+
+[Issue #1451](https://github.com/1337isnot1337/solved-conjectures/issues/1451), 11 December 2026. Research in progress.
+
+A word represents a finite simple graph when its alphabet is the vertex set and two distinct letters alternate, after all other letters are erased, exactly when they are adjacent. The representation number $`R(G)`$ is the least positive $`k`$ for which a representing word uses each letter exactly $`k`$ times. Only graphs admitting a representation are under consideration.
+
+**Question.** For all orders $`n\ge4`$, is $`R(G)\le\lfloor n/2\rfloor`$?
+
+- [A construction using occurrence counts](tour.md) proves the bound for graphs with a Hamiltonian cycle, including a refinement that depends on its orientation. It also proves it for even orders with a Hamiltonian path. It gives an upper bound for every order in terms of vertex-disjoint paths.
+- [Executable checks](check_tours.py) test the construction on finite cases. The proof is a written argument. There is no independent review or formal verification.
+- The general question remains open in the sources checked. A graph can have large minimum path cover even when it admits a short representation.
+
+## Primary statements
+
+[Halldórsson, Kitaev and Pyatkin, Section 6, question 1](https://arxiv.org/abs/1501.07108) ask for the maximum representation number. Their Theorem 3 gives $`2(n-\omega(G))`$ for noncomplete graphs, in particular at most $`2n-4`$ when there is an edge. Their [2008 preprint, Corollary 12 and Theorem 13](https://arxiv.org/abs/0810.0310) also contains an earlier path-cover argument claiming $`n`$. The [2016 publication](https://doi.org/10.1016/j.dam.2015.07.033) uses the different general estimate above. We do not rely on the earlier path argument.
+
+[Kitaev's survey, Section 9, p. 35](https://arxiv.org/abs/1705.05924) asks whether more than half the order, rounded down, can be necessary. [Akgün, Gent, Kitaev and Zantema, Conjecture 7](https://cs.uwaterloo.ca/journals/JIS/VOL22/Kitaev/kitaev11.pdf) ask whether adding a universal vertex to the crown graph on $`2m`$ vertices gives the maximum at order $`2m+1`$. That graph needs $`m`$ copies for $`m\ge2`$. Thus the odd bound is sharp. It would imply the even bound by adding an isolated vertex. Indeed a representation of a noncomplete graph uses at least two copies, so appending a block of that many new letters adds an isolate. Two repetitions of a permutation work as a starting word for a complete graph. Restriction preserves the old graph.
+
+Tiny orders are excluded explicitly. The edgeless graph on two vertices is the witness in [an earlier formal exercise](https://lefttosolve.com/p/wp-representation). The [corrected formal-conjectures proposal](https://github.com/google-deepmind/formal-conjectures/pull/10174) uses $`n\ge4`$.
+
+## Prior work and search scope
+
+The same 2019 article proves the comparability-graph case by order dimension. [Colbrook and Drysdale](https://arxiv.org/abs/2609.35842) resolve Conjecture 5 about bipartite graphs. That theorem leaves Conjecture 7. [Hefty, Horn, Muir and Owens](https://doi.org/10.37236/12806) distinguish a graph's representation number from the cost of realizing a particular orientation. Their [later paper](https://doi.org/10.1016/j.jcta.2026.106215) reports lower bounds and results for variants. I checked the latter through the publisher's abstract. I also read the status and relevant arguments of [an earlier five-approach investigation](https://github.com/AlecKriebel/Math/pull/957), which explicitly leaves the general bound open.
+
+The 11 December search covered the authors, the original statement and survey, representation number, the half-order bound, multiplicity, semi-transitive orientations, path and Hamiltonian bounds, crown graphs, and the source identifiers. It included arXiv, DataCite records including Zenodo, author pages, indexed literature, the available Semantic Scholar citations of the original papers, and OpenAlex metadata. Some citation lists were rate-limited. I checked the repository branches and open and closed issues and pull requests, the Omega tracker, Principia Math statements and solution sources, Lee Marshall's results and releases, formal-conjectures, open-math-agents, Mathlib, and personal repositories and discussions returned by the GitHub searches. The Principia match involving Kitaev was on the nullity of Riordan graphs. The project's Chen–Kitaev–Zhang entry is about records. Neither concerns this question.
+
+I found no full resolution in that search. This is a bounded search and does not rule out unindexed or differently phrased work.
