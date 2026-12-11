@@ -147,6 +147,12 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 | --- | --- | --- | --- |
 | [Erdős’s nine-color critical graph conjecture](results/erdos-917-critical-graphs/) | The maximum edge count in an n-vertex 9-critical graph has lower coefficient 2/5, exceeding the predicted 1/3. The construction works for every fixed k ≥ 7. The six-color problem remains separate. | ⬜ Not formalized | [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Sources and checks](results/erdos-917-critical-graphs/REVIEW.md) |
 
+## Matching distinct multiples on average
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős–Pomerance’s mean matching conjecture](results/erdos-pomerance-mean-matching/) | The mean length for all divisors through $`n`$ is at most a constant times $`n(\log n)^2\log\log n/\log\log\log n`$ and at least $`n(\log n)^{1-o(1)}`$. For prime divisors the leading term is $`2n`$, with an explicit second term and a limiting law. | ⬜ Not formalized | [Integer proof](results/erdos-pomerance-mean-matching/PROOF.md) · [Prime proof](results/erdos-pomerance-mean-matching/PRIMES.md) · [Audit](results/erdos-pomerance-mean-matching/REVIEW.md) · [Checks](results/erdos-pomerance-mean-matching/check.py) |
+
 ## Erdős–Selfridge binomial coefficients
 
 | Result | Scope | Lean status | Evidence |
