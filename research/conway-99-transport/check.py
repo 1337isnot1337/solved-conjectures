@@ -1,4 +1,4 @@
-"""Finite checks for the opposite-edge theorem. Standard library only."""
+"""Finite checks for transport, covers and square ranks. Standard library only."""
 from itertools import combinations, product
 
 
@@ -204,6 +204,108 @@ def traces():
     print("Base spectral traces through degree four passed.")
 
 
+def parity_lift():
+    """Use one common frame for all four triangle reflections."""
+    for m in range(2, 8):
+        def reflection(a, x):
+            # Conjugate a reflection with parameter x by one with parameter a.
+            return (2*a-x) % m
+
+        def even(items):
+            return all(items.count(x) % 2 == 0 for x in items)
+
+        def lifted(word):
+            prefix, decorated = set(), []
+            for a in word:
+                image = {reflection(a, x) for x in prefix}
+                decorated.append((a, frozenset({a} ^ prefix ^ image)))
+                prefix ^= {a}
+            assert not prefix
+            return decorated
+
+        first = second = opposed = 0
+        for word in product(range(m), repeat=4):
+            if not even(word):
+                continue
+            first += 1
+            a, b, c, d = word
+            alternating = a == c and b == d and a != b
+            passes = even(lifted(word))
+            assert passes == (not alternating or (2*a-2*b) % m == 0)
+            if not passes:
+                continue
+            opposed += int(alternating)
+            second += 1
+            # All flat assignments of the four edge parameters.
+            for x, y, z in product(range(m), repeat=3):
+                labels = (x, y, z, (x-y+z) % m)
+                offset, sign, displacement = 0, 1, 0
+                for edge, common in zip(labels, word):
+                    # Prefix s -> sign*s+offset. Recover the local loop.
+                    local = sign*(common-2*offset) % m
+                    displacement += local-edge
+                    offset = (offset+sign*edge) % m
+                    sign = -sign
+                assert offset == displacement % m == 0
+        assert first == 3*m*m-2*m
+        assert opposed == (m if m % 2 == 0 else 0)
+        assert first-second == m*(m-1)-opposed
+        print("Cyclic modulus, first and second passes:", m, first, second)
+
+
+def hamming_ranks():
+    """Direct independent checks on a 27-point graph with distant pairs."""
+    vertices = list(product(range(3), repeat=3))
+
+    def adjacent(x, y):
+        return sum(a != b for a, b in zip(x, y)) == 1
+
+    def edge(x, y):
+        return tuple(sorted((x, y)))
+
+    edges = [edge(x, y) for x, y in combinations(vertices, 2) if adjacent(x, y)]
+    triangles = {}
+    squares = []
+    for x, y in combinations(vertices, 2):
+        common = [z for z in vertices if adjacent(x, z) and adjacent(y, z)]
+        if adjacent(x, y):
+            z, = common
+            triangles[edge(x, y)] = tuple(sorted((x, y, z)))
+        elif common:
+            s, t = common
+            if x < min(s, t):
+                squares.append([edge(x, s), edge(s, y), edge(y, t), edge(t, x)])
+    blocks = sorted(set(triangles.values()))
+    assert (len(edges), len(squares), len(blocks)) == (81, 81, 27)
+
+    def rank(rows, p):
+        pivots = {}
+        for v in rows:
+            for i in range(len(v)):
+                a = v[i]
+                if not a % p:
+                    continue
+                if i not in pivots:
+                    pivots[i] = [x*pow(a, -1, p) % p for x in v]
+                    break
+                v = [(x-a*y) % p for x, y in zip(v, pivots[i])]
+        return len(pivots)
+
+    full, compressed = [], []
+    for square in squares:
+        r = [0]*len(edges)
+        s = [0]*len(blocks)
+        for i, e in enumerate(square):
+            r[edges.index(e)] += (-1)**i
+            s[blocks.index(triangles[e])] += (-1)**i
+        full.append(r)
+        compressed.append(s)
+    for p in (3, 5, 7, 11):
+        assert rank(full, p) == 54 and rank(compressed, p) == 26
+    assert rank(full, 2) < 54 and rank(compressed, 2) < 26
+    print("Hamming graph ranks for odd primes 3 through 11 passed.")
+
+
 if __name__ == "__main__":
     parity()
     ranges()
@@ -212,3 +314,5 @@ if __name__ == "__main__":
     directed_control()
     cover_rules()
     traces()
+    parity_lift()
+    hamming_ranks()
