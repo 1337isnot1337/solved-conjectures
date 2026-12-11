@@ -1,0 +1,22 @@
+# Erdős 757 via correlated endpoint choices
+
+[Issue 1345](https://github.com/1337isnot1337/solved-conjectures/issues/1345#issuecomment-7632521750) · 11 December 2026 · partial result, self-checked draft. The universal constant remains open.
+
+A finite set of reals is a $(4,5)$-set if every four of its points determine at least five positive distances. [Erdős 757](https://www.erdosproblems.com/757) asks for the greatest $c$ guaranteeing a Sidon subset of size at least $c n$ in every such set of size $n$. A Sidon set has distinct sums of unordered pairs, including repeated summands. The [known interval](https://teorth.github.io/optimizationproblems/constants/5b.html) is $8/15 \le c \le 5/9$.
+
+For each nonconstant three-term progression, join its **two ends** and label this edge by its centre. Write $G$ for this graph. The following result uses a random choice of **one** end per label. In a short stretch of $G$, the choices tend to alternate. This creates points chosen twice and points never chosen. Three rounds of a deterministic rule then give a cover.
+
+## Bound
+
+Suppose $G$ has maximum degree at most two. The [switching proof](switching.md) defines a local test at a point. It examines the point, the labels of its two incident edges, and the two labels at each of those points. All seven points must have degree two, with separated windows of edges in $G$. Let $b$ count the points failing the test, $z$ the isolated points, and $\mathcal O$ the odd cycles of $G$ of length less than 32. Then the largest Sidon subset has size at least
+
+```math
+\frac{9n}{16} - \frac{5b}{64} + \frac{33z}{64}
+ - \frac12\sum_{C\in\mathcal O}\left(1-\frac{|C|}{32}\right).
+```
+
+With no such odd cycles and $b \le 4n/45$, this gives at least $5n/9$. More generally, delete any set of vertices first and apply the bound to the remaining set with its recomputed graph. This lower bound can be weak on sets with many overlapping windows or high endpoint degrees.
+
+The [integer construction](layers.md) has arbitrarily many levels, no short cycles in $G$, and $n-O(1)$ progressions. All but the last three levels pass the test. The construction illustrates the hypothesis, without claiming a new upper bound on the universal constant.
+
+Run `python3 check.py` here for exact arithmetic and finite tests. The proof does not rely on a search. See [sources and overlap checks](sources.md).
