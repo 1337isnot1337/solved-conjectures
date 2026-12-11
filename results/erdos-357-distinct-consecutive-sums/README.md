@@ -20,7 +20,8 @@ The construction can append this many new terms to any fixed valid prefix once $
 
 [Erdős, 1977, pp. 70–71](https://static.renyi.hu/~p_erdos/1977-27.pdf#page=28), also asks about infinite sequences. The choice rule has a material effect on what we prove.
 
-- **Freely chosen terms.** A [construction with cubic marks](quadratic.md) extends any fixed valid prefix with $`a_n=Cn^2+O(n^{3/2})`$ for one absolute $`C>0`$, giving uniform quadratic growth. A [separate 2-adic argument](infinite.md) also allows prescribed target marks up to a rounding error.
+- **Uniform subquadratic growth.** Any fixed valid prefix extends to [one infinite sequence](all-scales.md) with $`a_n=O(n^2\log\log n/\log n)`$ at every sufficiently large index. This uses [bounds for near equalities](windows.md) and separate congruences for interactions between different scales. See the [proof audit](block-review.md) and [finite checks](check_blocks.py).
+- **Prescribed asymptotic shape.** A [construction with cubic marks](quadratic.md) extends any fixed valid prefix with $`a_n=Cn^2+O(n^{3/2})`$ for one absolute $`C>0`$, giving uniform quadratic growth. A [separate 2-adic argument](infinite.md) also allows prescribed target marks up to a rounding error.
 - **Least admissible terms, starting with 1.** The [greedy proof](greedy.md) gives $`\sum_{n\le X} a_n/n^4=O(\log\log X)`$. For every $`\eta>0`$ the indices with $`a_n\ge\eta n^3`$ have logarithmic density zero. Whether the greedy sequence is pointwise subcubic remains open.
 
 [Source, audit and reproducible checks](sequence-review.md) · [Cubic marks](check_quadratic.py) · [2-adic rounding](check.py) · [Greedy witnesses](check_greedy.py)

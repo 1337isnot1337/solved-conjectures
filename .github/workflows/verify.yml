@@ -256,6 +256,7 @@ jobs:
       - name: Check the Erdős–Harzheim constructions and greedy witnesses
         run: |
           python3 -I -B results/erdos-357-distinct-consecutive-sums/check_lower.py
+          python3 -I -B results/erdos-357-distinct-consecutive-sums/check_blocks.py
           python3 -I -B results/erdos-357-distinct-consecutive-sums/check_quadratic.py
           python3 -I -B results/erdos-357-distinct-consecutive-sums/check.py
           python3 -I -B results/erdos-357-distinct-consecutive-sums/check_greedy.py

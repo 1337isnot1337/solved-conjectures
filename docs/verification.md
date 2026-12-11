@@ -93,12 +93,13 @@ Run these standard-library checks from the repository root with assertions enabl
 
 ```sh
 python3 -I -B results/erdos-357-distinct-consecutive-sums/check_lower.py
+python3 -I -B results/erdos-357-distinct-consecutive-sums/check_blocks.py
 python3 -I -B results/erdos-357-distinct-consecutive-sums/check_quadratic.py
 python3 -I -B results/erdos-357-distinct-consecutive-sums/check.py
 python3 -I -B results/erdos-357-distinct-consecutive-sums/check_greedy.py
 ```
 
-The scripts test conflict lists, exact floors of perturbed cubic marks, 2-adic rounding and greedy rejections. The asymptotic results use written arguments. See the [finite audit](../results/erdos-357-distinct-consecutive-sums/lower-review.md) and [sequence audit](../results/erdos-357-distinct-consecutive-sums/sequence-review.md).
+The scripts test conflict lists, block congruences, perturbation slopes, exact floors of perturbed cubic marks, 2-adic rounding and greedy rejections. The asymptotic results use written arguments. See the [finite audit](../results/erdos-357-distinct-consecutive-sums/lower-review.md), [block audit](../results/erdos-357-distinct-consecutive-sums/block-review.md) and [sequence audit](../results/erdos-357-distinct-consecutive-sums/sequence-review.md).
 
 ## Erdős’s minimum overlap problem
 
