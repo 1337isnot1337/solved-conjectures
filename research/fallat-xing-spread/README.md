@@ -45,3 +45,5 @@ python3 -I -B check_split.py
 Both scripts use the Python standard library with integer arithmetic. The first certifies nine four-row obstructions on 25 parameter intervals. The second certifies four Bernstein boxes with 33,462 coefficients each. The proof pages explain why these finite checks imply the continuum inequalities. Neither script checks the complete argument.
 
 The [external replay report](https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/main/references/lopez-alfonso-sp08-2026-12-07/review.md) distinguishes regenerated checks from archived runs in the López-Alfonso results. In particular the individual finite-order comparisons for 15 through 20 depend on the small-order archive.
+
+See also the [source and verification audit](REVIEW.md) for the scope of the prior-work search and the replay of the external discrete-face program.
