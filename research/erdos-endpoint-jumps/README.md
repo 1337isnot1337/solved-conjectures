@@ -2,7 +2,7 @@
 
 [Research issue 1383](https://github.com/1337isnot1337/solved-conjectures/issues/1383) · [Sources and scope](SOURCES.md) · [Exact checks](check.py) · [Initial interval from uniformity five onward](INTERVAL.md)
 
-**Update, 11 December 2026.** The [four-uniform proof](FOUR.md) gives a negative answer at 3/32 by changing the first cubic and deleting a family of edges. See the [scope and verification](FOUR-AUDIT.md). The three-uniform endpoint remains open here.
+**Update, 11 December 2026.** The [four-uniform proof](FOUR.md) gives a negative answer at 3/32 by changing the first cubic and deleting a family of edges. See the [scope and verification](FOUR-AUDIT.md). The [three-uniform boundary family](THREE.md) limits a possible perturbation. The three-uniform endpoint remains open here.
 
 **Earlier obstruction.** Here is an obstruction to transferring [Gu's construction](https://zenodo.org/records/22667633) to four vertices per edge. Even arbitrary branching and extra arcs in the two systems of links cannot eliminate a bounded witness, as long as the dependency graph has a directed cycle.
 
