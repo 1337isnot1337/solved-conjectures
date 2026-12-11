@@ -1,6 +1,6 @@
 # Sharp asymptotics for the Erdős–Freud sumset problems
 
-**Written proof candidate, 11 December 2026.** The argument below concerns finite sets with an asymptotically negligible loss of sums. Independent mathematical review and formal verification are outstanding. [Research record](https://github.com/1337isnot1337/solved-conjectures/issues/1366) · [Original paper](https://doi.org/10.1016/0022-314X(91)90083-N)
+**Written proof candidate, 11 December 2026.** The argument below concerns finite sets with an asymptotically negligible loss of sums. Independent mathematical review and formal verification are outstanding. [Research record](https://github.com/1337isnot1337/solved-conjectures/issues/1366) · [Sources and checks](REVIEW.md) · [Original paper](https://doi.org/10.1016/0022-314X(91)90083-N)
 
 ## The results
 
@@ -24,7 +24,11 @@ where $`\rho`$ ranges over nonnegative probability densities supported on $`[0,1
 ```
 Precisely, every such family has $`\limsup n/\sqrt N\le\sqrt{2/C}`$, and there is a family with $`n/\sqrt N\to\sqrt{2/C}`$ along **all** large integers. Equivalently the coefficient is $`2/\sqrt{C_1}`$ if the autoconvolution constant $`C_1`$ uses support $`[-1/4,1/4]`$. Its numerical evaluation remains a separate problem.
 
+The upper inequality in 840 also follows from [Johnson's autoconvolution estimate](https://doi.org/10.5281/zenodo.24760300). Our contribution is the matching construction.
+
 The uniform density alone gives a construction with coefficient $`\sqrt2`$, enough for 819. For a simple larger example take $`\rho(x)=1/(2\sqrt x)`$ on $`(0,1]`$. Its convolution equals $`\pi/4`$ on $`(0,1]`$ and is at most that elsewhere, by the substitution $`x=s\sin^2\theta`$ in the integral at $`s`$. This already gives $`\sqrt{8/\pi}`$ in 840.
+
+For every fixed positive density parameter, including above the quasi-Sidon range, we obtain [a variational formula for the whole sumset curve](curve.md), answering [Pikhurko's Problem 11](https://pikhurko.github.io/E/Pikhurko06dm.pdf#page=9).
 
 ## Where the lower bound comes from
 
