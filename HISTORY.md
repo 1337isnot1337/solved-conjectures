@@ -1,5 +1,9 @@
 # History
 
+## 11 December 2026 — Matched triangles at the Bollobás–Eldridge–Catlin threshold
+
+Records an unranked partial theorem on extremal sparse cuts, using red-free exchanges to correct the triangle divisibility constraint. [Proof and audit](results/bec-matched-triangle-factors/). Direct written self-audit only; the general conjecture remains open.
+
 ## 8 December 2026 — Window moments for Erdős’s minimum overlap problem
 
 Records the reviewed reconstruction of a balanced profile from degree-two moment tables, with an explicit convergence rate, and the two-prefix exclusion for three published mixtures. The exact minimum-overlap constant remains open. [Proof and review](results/erdos-36-minimum-overlap/)
