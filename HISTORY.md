@@ -2,7 +2,7 @@
 
 ## 11 December 2026 — Opposite edges in Conway’s 99-graph problem
 
-Proves [connectivity under opposite-edge moves](results/conway-99-transport/PROOF.md) in any hypothetical Conway graph. The [ordered version](results/conway-99-transport/DIRECTED.md) also determines the commuting matrices supported on edges and the diagonal. It implies [finiteness of connected covers preserving squares](results/conway-99-transport/COVERS.md). The existence question remains open. [Scope, sources and checks](results/conway-99-transport/REVIEW.md)
+Proves [connectivity under opposite-edge moves](results/conway-99-transport/PROOF.md) in any hypothetical Conway graph. The [ordered version](results/conway-99-transport/DIRECTED.md) also determines the commuting matrices supported on edges and the diagonal. It implies [finiteness of connected covers preserving squares](results/conway-99-transport/COVERS.md). An [integral bound](results/conway-99-transport/RANK.md) proves the unsigned square rank in odd characteristic, including the characteristic-three question in the Wave 181 audit. The existence question remains open. [Scope, sources and checks](results/conway-99-transport/REVIEW.md)
 
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
