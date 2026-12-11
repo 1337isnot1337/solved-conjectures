@@ -1,0 +1,103 @@
+# Sources, limits and checks for the Goodman problem
+
+## Statement and scope
+
+[Goodman (1948), §3](https://doi.org/10.1090/S0002-9947-1948-0023910-X)
+proposed the estimate (1) in the [proof](large-indices.md) for analytic
+functions of valence at most $`p`$ on the disk. A constant term can be
+subtracted without changing the question. The case $`p=1`$ is the
+Bieberbach theorem. This problem appears on
+[Wikipedia](https://en.wikipedia.org/wiki/Goodman%27s_conjecture)
+and [Open Proof Network](https://openproofnetwork.org/problems/goodman-conjecture/).
+
+I checked the precise formula and the polynomial-composition
+equivalence in [Lyzzaik and Styer (1978), Theorem 2](https://doi.org/10.1090/S0002-9939-1978-0460619-7)
+and [Grinshpan (1997), §§3–5](https://www.mathnet.ru/eng/aa788).
+The latter, Theorem 1(a), gives the determinant formulation.
+Lyzzaik and Styer's introductory (3) and (4) refer specifically to the
+third and fourth coefficients at $`p=2`$ and $`p=3`$. Their assertions
+about those two displays alone cannot justify every $`n`$ at those
+valences. Wikipedia reports more coverage for the small valences.
+I have not used that report as a lemma or claimed priority for either.
+
+Other sources checked include
+[Todorov (1986)](https://doi.org/10.1090/S0002-9939-1986-0845973-0),
+[Livingston (1987)](https://doi.org/10.1112/jlms/s2-36.3.436),
+[the 1995 identity](https://doi.org/10.1090/S0002-9939-1995-1242085-7),
+[Livingston's survey (1997)](https://doi.org/10.1080/17476939708815021)
+and [the 2002 handbook chapter](https://doi.org/10.1016/S1874-5709(02)80012-9).
+My access to several of these was limited to metadata, abstracts,
+citations or excerpts. Todorov's abstract identifies a sharp estimate
+for $`f^p`$ with $`f`$ univalent. That monomial estimate follows by
+convolution from de Branges. Here the estimate is in terms of the
+initial coefficients of the composition, so cancellation of large
+terms is required.
+
+I found no prior proof for the entire polynomial-composition question
+or for the whole uniform range in the [large-index argument](large-indices.md).
+This is a bounded search. The general conjecture includes maps that this
+argument does not address. [The 2006 Avkhadiev–Wirths problem](https://hexagonmath.org/pdf/2611.01147v1)
+involves meromorphic functions with a prescribed pole. The
+[December 2026 Zalcman paper](https://arxiv.org/abs/2612.08910)
+concerns a different coefficient polynomial. Neither conclusion
+gives the determinant estimate.
+
+## A possible shortcut that fails
+
+[Krushkal (2026), Theorem 1](https://doi.org/10.3390/axioms15030225)
+requires care. Under the rotation covariance illustrated by the
+article's Zalcman example, consider
+
+```math
+ J=2a_3^6-1457(a_4/4)^4 .
+```
+
+Both monomials have rotation weight $`12`$ under normalized rotations,
+and both have ordinary degree at least three. At every independently
+pre- and post-rotated Koebe function the two terms have moduli $`1458`$
+and $`1457`$. The rotation set is compact and separated from the zero
+locus. At normalized rotations $`|J|=1`$. But
+$`f(z)=z/((1-z)(1-2z/3))`$ is normalized univalent, since equality at
+$`z,w`$ gives $`(z-w)(1-2zw/3)=0`$. Its $`a_3=19/9`$ and $`a_4=65/27`$ give
+$`J=-640289851/45349632`$. Thus one cannot apply the conclusion with
+the interpretation of homogeneity used in that example. The printed
+invariance formula with opposite angles would exclude the example
+itself. This observation is a reason to avoid the proposed shortcut,
+separate from the Goodman question.
+
+## Search record, 11 December 2026
+
+- The two catalogue tips checked before the claim were
+  [68cd93d75](https://github.com/1337isnot1337/solved-conjectures/tree/68cd93d755cb0263d3aaec2acce9d6334cb2c87e)
+  and [746f48ddb](https://github.com/1337isnot1337/solved-conjectures/tree/746f48ddb1b36ebe585b3b70db10b6d8e54a2a79).
+  Open and closed issues, PRs, recent coordination and reservations
+  showed no matching claim. I repeated the issue search after claiming.
+- I looked for Goodman in connection with p-valent or multivalent
+  functions, Bieberbach, Lyzzaik, Styer, Grinshpan, determinants,
+  polynomial compositions, local variations and large indices. I
+  checked the available Semantic Scholar citation results of the
+  1948, 1978, 1986, 1987, 1995, survey and handbook sources. Some
+  abstracts were absent. OpenAlex supplied source records but
+  rate-limited forward citation queries.
+- The screen included arXiv, DataCite, Hexagon, Palomar, GitHub
+  repository and issue searches, Omega issues and tree, a checkout of
+  Principia Math, and available catalogues or tree indexes of
+  ai-math-results, OpenAI Math, mathlib, formal-conjectures, open-math-agents,
+  mathdiscoveries, graph-theory-AI, open-problems-catalog and count-ex-machina.
+  I also searched for discussions and preprints via web results including
+  X and aixiv. Some GitHub search requests were rate-limited.
+- The [formal-conjectures addition](https://github.com/google-deepmind/formal-conjectures/pull/4435)
+  records the question. The [Lean reduction](https://github.com/lefttosolve2/open-math-agents/pull/35157)
+  separates the higher valences as H2. The
+  [de Branges proof](https://github.com/lefttosolve2/open-math-agents/pull/68800)
+  addresses H1.
+
+## Verification status
+
+The proof is a written argument under review. I checked the sign and
+normalization of the inverse flow, the omitted pole in the fractional
+linear transform, the diagonal singularity in the double integral,
+the multiplicity of the ordered splits, the shift by one in the
+reflection identity, and the separate two-part endpoint. The
+[rational script](check_bounds.py) tests arithmetic only. There has
+been no independent review and no formal verification of these notes.
