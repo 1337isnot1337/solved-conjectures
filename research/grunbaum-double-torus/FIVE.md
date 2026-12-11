@@ -2,6 +2,8 @@
 
 **Necessary conditions.** Cut a triangulated double torus along a simple five-cycle separating the two handles. Label the edges 0 to 4 in cyclic order, using the same labels on both sides. If the triangulation has no Grünbaum coloring, the two supports must be one of the ten rows below up to simultaneous dihedral symmetry and exchange of sides. The calculation does not assume that the cycle is induced. It also gives restrictions on ordinary vertex four-colorings.
 
+For a shortest cycle separating the handles, [boundary folding](FOLDING.md) excludes all but rows 2 and 3.
+
 ## The support graph
 
 Every side has a coloring, since one can fill the hole by a new vertex joined to its five corners and apply the torus theorem. The boundary sum in the Klein group is zero, so all three color multiplicities are odd. They are 3, 1, 1. A word up to color permutation is therefore specified by the unordered pair of positions carrying singleton colors. Put these pairs into a simple graph on the five edge positions, with one edge per possible word. As for quadrilaterals, gluing fails precisely when the two graphs have disjoint edge sets.

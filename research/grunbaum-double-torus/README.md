@@ -14,6 +14,10 @@ This is the remaining surface in the orientable classification. See the [source 
 
 [A cylinder test](CYLINDER.md) reduces one family to an exact six-word condition at two holes in a torus. It includes an explicit 16-triangle cylinder and a verifier.
 
+## Shortest separating cycles
+
+[Boundary folding](FOLDING.md) shows that on either side of a shortest separating cycle of length at least five, any designated pair of rim edges can be colored differently. At length five only two support conflicts remain. At length six this rules out [one symmetry of the supports](INVOLUTION.md) by a finite check.
+
 ## Separating quadrilaterals
 
 Here is a reduction of this case to one precise extension problem on the torus. It does not settle genus two. The argument is a draft, including a use of the classification of uncolorable toroidal cubic graphs. A [second reduction](FIVE.md) gives ten possible conflicts at a separating pentagon and a homology test for both lengths.
