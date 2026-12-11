@@ -1,6 +1,8 @@
 # Erdős #425, second question: distinct r-fold products
 
-Tracking issue: [#1163](https://github.com/1337isnot1337/solved-conjectures/issues/1163). Status: **open, being attacked**. Nothing here is a claimed resolution.
+Tracking issue: [#1163](https://github.com/1337isnot1337/solved-conjectures/issues/1163). Status: **open for higher orders**.
+
+**11 December 2026.** The [source update](sources.md) records an external proof package for triples. The [even-order reduction](even-reduction.md) confines any violation at even order at least four to a linear three-partite system. The remaining extremal bound is open. The notes below record the November argument.
 
 ## Question
 
