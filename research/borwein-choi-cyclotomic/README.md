@@ -14,13 +14,14 @@ G_p(x)=1+x+\cdots+x^{p-1}.
 
 Here the coefficients are signs from degree zero through $`N-1`$, the $`p_j`$ are primes with product $`N`$ and the $`\varepsilon_j`$ are signs. Repetitions are allowed. The reverse implication follows directly by expanding with mixed-radix digits and taking the roots of the factors.
 
-**Partial theorem.** The factorization holds at every length $`N=2^tM`$ for which $`M`$ is a product of seven distinct odd primes, for all $`t\ge0`$. This removes the size and spacing restrictions in Fathi's Theorem 9.3 for this class. No result for arbitrary odd parts is asserted. In particular, seven *distinct* primes here means that each occurs exactly once.
+**Partial theorem.** The factorization holds for all lengths $`N=2^tM`$ where $`t\ge0`$ and $`M`$ is odd with **at most seven prime factors counted with multiplicity**. This includes the unrestricted squarefree seven-prime case and extends Corollary 9.6 of the preprint below by one factor. The general conjecture remains open.
 
 Read the proof in order.
 
 1. [Four times an odd integer](seven.md) proves the height-two case and sets out the signed count.
 2. [The first reflection](free.md) forces a common odd prime in the lower row of any remaining obstruction. The proof includes a separate count for pairs of upper divisors sharing one prime and tracks the exceptional divisor 105 down the reflection tower.
 3. [The common-prime case](common.md) rules out the remaining groups, including small exterior primes, and gives the induction for all heights.
+4. [Counting prime factors with multiplicity](multiplicity.md) treats the remaining cases of seven factors when some primes repeat. It includes the prime-power residue comparison and a descent using nineteen distances of agreement.
 
 ## What is used and what changes
 
@@ -35,6 +36,8 @@ The key source is [Kevin Fathi, *Prime Blocks and Additive Divisor Obstructions 
 Run `python3 check_seven.py` from this folder. It independently enumerates abstract prime supports using the three required pairs, allowing extra distances and counting overlapping prescriptions. It checks 408 nonempty groups. Its largest ratio bounds for one, two and three exterior primes are respectively $`1/8,27/64,21/80`$. It checks the end of the count. The analytic reduction and the derivation of the prime restrictions are in the proof.
 
 Run `python3 check_heights.py` for the arbitrary-height argument. It checks the finite distance lists, support splits after the specified necessary restrictions, and selected numerical bounds with rational arithmetic. It reduces prime labels by permutation and enumerates 61 choices in the free case and 138 plus 38 in the common-prime case. The code assumes the mathematical restrictions proved in the notes. Neither script is a general test for cyclotomicity.
+
+Run `python3 check_multiplicity.py` for the prime-power comparison. It evaluates 3,572 local bounds directly on residues at three, five, seven and eleven through exponent two. It also enumerates anonymous factor profiles under the necessary divisibility restrictions in the argument, counting 18 free and 189 plus 25 common-prime cases. These checks do not imply the polynomial lemmas. The support check caught a distinction between a square distance and a product of different primes, now included in the proof.
 
 ## Bounded prior-resolution check
 
