@@ -6,13 +6,16 @@ For every odd $`n\ge3`$, is the regular polygon the unique maximizer up to
 isometry and relabelling of the product of all ordered pair distances
 among $`n`$ planar points of diameter at most two?
 
-[The effective bound](large-orders.md) proves the assertion for every
-odd $`n\ge100\,000`$. It uses an [angular transport inequality](transport.md)
+[The current bound](thousand.md) proves the assertion for every odd
+$`n\ge1001`$. It uses a [harmonic extension estimate](radial-pairs.md)
+for the radial differences and polynomial interpolation for the largest
+angular gap. The proof is written and self-checked. It leaves at most
+492 odd orders from 17 through 999 after the prior results through 15.
+
+[An earlier argument here](large-orders.md) gives the cutoff
+$`100\,000`$ via an [angular transport inequality](transport.md)
 for arbitrary positive gaps. Hu had already established the eventual
-theorem. The contribution here is the explicit smaller cutoff, using an
-area estimate and a direct comparison between angular displacement and
-logarithmic energy. This leaves finitely many odd orders, including
-orders without a proof in the sources below.
+theorem. The new results give explicit smaller cutoffs.
 
 [The chain inequality](proof.md) bounds the excess of a chord over its
 endpoint mean after division by the chord of the unit circle at the same
@@ -39,10 +42,12 @@ questions have a [separate campaign](https://github.com/1337isnot1337/solved-con
 
 [Sources and scope](audit.md) record the prior-art check. The proof is written,
 without independent review or Lean verification. Run the [numerical
-cross-check](check.py) and [rational margin checks](check_constants.py)
+cross-check](check.py) and rational margin checks for [the earlier estimate](check_constants.py)
+and [the current bound](check_thousand.py)
 with Python 3 in this directory.
 
 ```sh
 python3 check.py
 python3 check_constants.py
+python3 check_thousand.py
 ```

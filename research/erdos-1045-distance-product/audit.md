@@ -89,3 +89,26 @@ harmonic uses the diameter inequality for each almost opposite pair.
 Only this last part needs the odd indexing. No exhaustive check of the
 remaining orders is claimed. There is no independent review or Lean
 formalization of this argument.
+
+## Cutoff of 1,000
+
+The [new estimate](thousand.md) uses the geometry of the same
+constant-width completion. The Lagrange interpolation argument uses
+maximality on that completion for every vertex. The [radial difference
+estimate](radial-pairs.md) is a finite-mesh argument. Its use of
+harmonic extension is related to the methods surveyed in
+[Estimates for commutators of fractional differential operators via harmonic extension](https://publications.rwth-aachen.de/record/809342/files/809342.pdf).
+The proof here derives the specific weighted inequalities directly.
+I searched again for solutions and improved effective bounds under
+the problem number, product formulation, Hu's name and the odd
+diameter restriction. The priority limits above still apply.
+
+I checked the normalization of the Poisson kernel against its
+periodized line expression, cancellation of the boundary penalties,
+the deletion of the first harmonic in the convolution estimate and
+the diagonal convention for atomic measures. For very small derivative energy the additive
+angular discretization error would be too large, so the proof uses
+a separate estimate from the almost opposite pairs. The [exact
+arithmetic script](check_thousand.py) checks scalar margins.
+It does not verify the analytic proof. This result has no independent
+review or formal verification.
