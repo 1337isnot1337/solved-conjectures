@@ -1,6 +1,8 @@
 # When can one more distinct summand increase the gaps?
 
-[Issue 1359](https://github.com/1337isnot1337/solved-conjectures/issues/1359) · 11 December 2026 · Unrefereed partial results
+[Issue 1359](https://github.com/1337isnot1337/solved-conjectures/issues/1359) · 11 December 2026 · Unrefereed disproof and necessary conditions
+
+**A counterexample.** See the [proof](COUNTEREXAMPLE.md) and [finite digit checker](verify.py). The lower order covers every sufficiently large integer. The next order misses an explicit infinite sequence. The notes below concern constraints at small orders.
 
 Let $`A`$ be an infinite set of positive integers. Write $`S_h=h\times A`$ for the sums of exactly $`h`$ different elements and $`\Delta_h`$ for the limsup of successive gaps of $`S_h`$. [Hegyvári, Hennecart and Plagne, Conjecture 6, p. 3](https://www.cmls.polytechnique.fr/perso/plagne/Erdos-Burr.pdf#page=3) ask whether $`\Delta_{h+1}\le\Delta_h`$ always holds. A finite value $`d=\Delta_h`$ means that every interval of $`d`$ consecutive integers sufficiently far out meets $`S_h`$. In particular, gap one means cofiniteness.
 
@@ -60,4 +62,4 @@ Every finite part of $`Y`$ also has arbitrarily far translated reflections insid
 
 The [2007 article](https://doi.org/10.1017/S0963548306008224) has Proposition 7 for two to three terms and Theorems 8–9 for a subsequence. See also [Hegyvári, Conjecture 4.4](https://real-d.mtak.hu/1038/7/dc_1260_16_doktori_mu.pdf) and the [Erdős library](https://erdosproblems.ai/wiki/library/additive_bases/hegyvari_2007_answer_question_burr_erdos_restricted_addition). The [threshold estimate](../hhp-restricted-sumset-gaps/README.md) asks how soon bounded gaps first occur. [Erdős 338](https://www.erdosproblems.com/338) uses unions of arities and [Erdős 880](https://www.erdosproblems.com/880) fixes the ordinary order. None is the adjacent inequality. The [screening record](https://github.com/1337isnot1337/solved-conjectures/issues/1359) describes the sources and limits of the search.
 
-These restrictions on a counterexample leave the general conjecture open. The coupled conditions are necessary only. In a construction, local equalities alone would still leave the global requirement that every sufficiently late interval meet the exact sumset.
+The [counterexample](COUNTEREXAMPLE.md) settles the general question negatively for large orders. The coupled conditions are necessary only. In a construction, local equalities alone would still leave the global requirement that every sufficiently late interval meet the exact sumset.
