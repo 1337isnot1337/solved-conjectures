@@ -8,6 +8,10 @@
 
 The [matrix construction](results/erdos-584-strong-c6/) separates strong and ordinary six-cycle connectivity by a power of the graph order for each fixed exponent between zero and one half. This answers the small-exponent question in §3 of [Duke, Erdős and Rödl (1984)](https://users.renyi.hu/~p_erdos/1984-09.pdf). The written proof has author checks only, with no independent review or Lean formalization. The optimal strong exponent remains open.
 
+## 11 December 2026 — Progressions in random sumsets at every density
+
+[The proposed answer to Alon and Pham](results/random-sumset-progressions/) gives the growing-length asymptotic and the bounded-length threshold laws for every input probability in the prime cyclic model. It extends [earlier regimes proved by Talia](results/random-sumset-progressions/SOURCES.md) and gives a conditional limit for any growing subpolynomial number of missing points. [Scope and checks](results/random-sumset-progressions/AUDIT.md)
+
 ## 8 December 2026 — Window moments for Erdős’s minimum overlap problem
 
 Records the reviewed reconstruction of a balanced profile from degree-two moment tables, with an explicit convergence rate, and the two-prefix exclusion for three published mixtures. The exact minimum-overlap constant remains open. [Proof and review](results/erdos-36-minimum-overlap/)
