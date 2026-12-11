@@ -10,7 +10,7 @@ Write $`I_L=\{0,\ldots,L-1\}`$. For a header $`U\subseteq I_L`$ and a source $`s
  \{m\}\cup\{u-s:u\in U,\ u\ge s\}.
 ```
 
-A plain selected position $`x`$ supplies $`(s,m)=(x,x)`$. One pendant path has attachment $`a`$, height $`h`$ and a set of marked depths $`I\subseteq\{1,\ldots,h\}`$ with $`\max I=h`$. It supplies $`(a-i,a+i)`$ for each $`i\in I`$ and costs $`h`$, **once for the whole path**. Require $`0\le a-h`$ and $`a+h\le L-1`$. The representation consists of the selected plain positions and a finite family of these paths. Its cost is the sum of the heights. This is the incidence rule of [``4–5 of the paper](https://zenodo.org/records/24356011/files/erdos_bound_paper.pdf#page=8).
+A plain selected position $`x`$ supplies $`(s,m)=(x,x)`$. One pendant path has attachment $`a`$, height $`h`$ and a set of marked depths $`I\subseteq\{1,\ldots,h\}`$ with $`\max I=h`$. It supplies $`(a-i,a+i)`$ for each $`i\in I`$ and costs $`h`$, **once for the whole path**. Require $`0\le a-h`$ and $`a+h\le L-1`$. The representation consists of the selected plain positions and a finite family of these paths. Its cost is the sum of the heights. This is the incidence rule of [Sections 4–5 of the paper](https://zenodo.org/records/24356011/files/erdos_bound_paper.pdf#page=8).
 
 Let $`S`$ be the set of sources, $`M`$ the set of markers and $`Z`$ the union of the rows. For fixed height bound $`h_{\max}`$ let $`j(U,Z)`$ be the **minimum** representation cost of the pair, with infinite cost if impossible. In particular, we count pairs and do not count representations.
 
@@ -127,3 +127,11 @@ We record a consequence used for ordinary difference sets. For plain pairs with 
 Indeed choose that plain representation for each pair, so $`k\le s`$. Apply (7) with $`\lambda=1`$ and sum only over $`L-2k\ge2h`$.
 
 By [Botsford's Proposition 10.2](https://zenodo.org/records/24356011/files/erdos_bound_paper.pdf#page=21), unbounded normalized weighted counts would imply the Erdős–Faudree lower-limit assertion. Estimate (1) rules out that sufficient condition. It does not give an upper bound for arbitrary cycle spectra.
+
+Here is also a consequence for the earlier, undecorated count $`H_L`$ in [Botsford, Section 11](https://zenodo.org/records/22966207/files/bound_paper.pdf#page=14). This is the number of anchored pairs using only plain positions. For some $`\eta>0`$ we have
+
+```math
+             0\le H_{L+2}-8H_L\ll 2^{(3/2-\eta)L}.
+```
+
+The lower inequality is Botsford's Lemma 11.2. For the upper inequality separate the pairs whose chosen plain representation has $`0\in S\cup D`$. Lemma (5) with $`\lambda=1`$ bounds these by the error term. For every other pair remove one position at each end as in the restriction above, shifting the header by two. The restricted pair is plain and still anchored. There are at most eight choices for the discarded data. This proves the estimate. Summing the normalized increments shows that $`H_L/2^{3L/2}`$ converges **exponentially** to a finite positive limit on each parity class.

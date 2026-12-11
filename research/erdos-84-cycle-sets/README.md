@@ -14,6 +14,14 @@ The [new proof](BOUNDARY.md) answers both parts of [Botsford's Question 10.3](ht
 
 for any fixed $`\lambda>0`$ with no restriction on path heights. Here $`j`$ is the minimum total pendant height. The proof controls the markers contributed by a sparse source set even on paths carrying many marks. It treats the counting questions in [issue 1405](https://github.com/1337isnot1337/solved-conjectures/issues/1405). The unrestricted Erdős–Faudree question is separate.
 
+The paper's [September predecessor, Section 16](https://zenodo.org/records/22966207/files/bound_paper.pdf#page=23), also asks about plain boundaries, interval differences and two graph families. The boundary proof gives exponential convergence of $`H_L/2^{3L/2}`$ on each parity. The following arguments give the proposed orders of magnitude.
+
+1. [Interval differences](DIFFERENCES.md) gives $`d(m)=\Theta(2^{m/2})`$ for the number of different positive difference sets arising from subsets of an interval of $`m`$ integers.
+2. [Unions of differences](BLOCKS.md) gives $`O(2^{n/2})`$ spectra even for arbitrary gluings of blocks which become paths on deleting a vertex.
+3. [Two hubs](TWO-HUBS.md) gives the same bound for a path with two hubs on opposite parity classes joined by a path of length two. It gives a strict exponential saving if each hub has at least two path neighbors.
+
+These are proofs for specific families. The conjecture about all graphs remains open.
+
 ## The zero-cost theorem
 
 Let $`H`$ be a finite simple graph on $`2r+2`$ vertices with terminals $`s,t`$. Assume its set of odd lengths of simple $`s`$-to-$`t`$ paths is exactly $`\{2r+1\}`$. Define $`X=\{x:2x+1\text{ is an odd cycle length of }H\}`$ and $`Q=\{r+1-\ell/2:\ell\text{ is an even terminal path length}\}`$, as in Botsford §5.
