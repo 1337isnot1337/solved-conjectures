@@ -14,7 +14,11 @@ The three-term progressions form a linear triple system without the configuratio
 
 for **all** linear triple systems free of this configuration. In a progression system the middles are distinct, and neither extreme of any component can be a middle. Hence $m\le n-2c$, and a positive answer would give a Sidon subset of size at least $`(6N+3c)/11`$ among all $N$ points, including isolates.
 
-## A candidate uniform lower bound
+## A shorter radius and a stronger gain
+
+Combining the [parallel local cover argument](../erdos-757-stability/UNIFORM.md) with a [radius-three exclusion and a layer count](RADIUS_THREE.md) gives a candidate bound of $8/15+1/64800$. The [checker](check_radius_three.py) verifies the local table and small-cover margins. The classification and proof are also given by hand.
+
+## First uniform bound
 
 [The new argument](UNIFORM.md) gives a candidate bound of $8/15+1/12103200$ on the fraction for **all** sets. It uses the [parallel three-point deletion proof](../erdos-757-stability/CLAWS.md) and excludes a pair of common neighbors on an edge. The remaining six possible neighborhoods admit a short clique analysis. The [optional profile check](check_profiles.py) tests this six-point list only. The full proof is a research draft, pending audit.
 
