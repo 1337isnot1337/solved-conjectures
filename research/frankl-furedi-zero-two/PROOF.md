@@ -8,15 +8,17 @@ $`r`$-graph on $`n`$ vertices with at least
 ```
 
 edges in which every $`r+1`$ vertices span either zero or two edges.
-As $`r\to\infty`$ the factor $`1/1600`$ can be replaced by
+As $`r\to\infty`$ the factor $`1/800`$ can be replaced by
 $`3/(2e)-o(1)`$, uniformly in $`n`$.
 
 [Frankl and Füredi, Problem 1, p. 328](https://users.renyi.hu/~furedi/PUBS3/furedi_028_frankl_exact-3-graphs.pdf#page=6)
-ask for the maximum. [Jain, Luo and Mubayi, Theorem 2 and `4](https://arxiv.org/pdf/2606.20367v1)
+ask for the maximum. [Jain, Luo and Mubayi, Theorem 2 and §4](https://arxiv.org/pdf/2606.20367v1)
 give a lower bound of order $`r^{-3}`$ and ask which allowed counts
 permit density at least of order $`r^{-2}`$. The theorem reaches this
 scale already for $`\{0,2\}`$. The upper bound on limiting density is
 $`1/r`$. The asymptotic order is still open.
+The last section also gives a lower bound of order $`r^{-1-1/k}`$
+when the allowed numbers are $`0,2,\ldots,2k`$ with $`k`$ fixed.
 
 ## The construction
 
@@ -159,3 +161,50 @@ It follows that the expected density is
 Choosing $`c=1/\sqrt6`$ gives $`3/(2e)`$. In both estimates some
 realization has at least the expected density. All calculations are
 for a fixed $`r`$-set and independent of $`n`$.
+
+## Any fixed even cap
+
+The same argument applies when every parent must span a number of
+edges in $`\{0,2,\ldots,2k\}`$, where $`k\ge1`$ is fixed. It gives
+limiting density at least
+
+```math
+\left(\frac14\left(\frac{(2k+1)!}{e k}\right)^{1/k}-o(1)\right)
+r^{-1-1/k}.
+```
+
+Here are the modifications. Permit classes with counts $`c_i`$ up to
+$`2k`$ and set $`d_i=\max(c_i-1,0)`$. Use the parity of
+$`\sum_i d_i`$ in the first test. Replace the double-label sum in
+the second test by $`\sum_i d_i i`$. In the last test use bits
+$`f_d(T)`$ indexed by the excess vector $`d`$ and all sets $`T`$
+choosing exactly $`d_i`$ vertices in each class $`i`$. Again the
+bits depend only on these data.
+
+For a parent let $`d^0`$ be its excess vector. Deleting a singleton
+does not change it, so the unordered-pair argument works with
+$`\sum_i d_i^0 i`$ in place of $`\sum_{i\in D_0}i`$. Deleting from
+a nonsingleton subtracts one from a single coordinate. Parity still
+separates the two cases. In the nonsingleton case the first equation
+determines $`x`$ and the second determines the only possible label
+$`y`$ of the deletion, by
+
+```math
+y=\sum_{i\in P_0}i^2-x^2+\sum_i d_i^0 i-b.
+```
+
+If this class has $`h\ge2`$ vertices, all $`h`$ candidate facets
+have the same counts. If any pass the occupancy and label conditions
+then $`h\le 2k+1`$. Each term in their combined bit sums uses
+$`h-2`$ of those vertices and occurs for exactly the two deletions
+outside that choice. Thus the number passing is even and at most
+$`2k`$.
+
+The expectation is unchanged with $`G`$ now excluding monochromatic
+$`(2k+1)`$-sets. Put $`p\sim c r^{1+1/(2k)}`$. Then
+$`\mathbb E[r-U]=O_k(r^2/p)=o(r)`$. In the factorial-moment
+calculation replace triples by $`(2k+1)`$-sets. The disjoint terms
+give mean $`1/((2k+1)!\,c^{2k})`$, while an overlapping pattern on
+$`v`$ vertices with $`s`$ components contributes at most a constant
+times $`r^{((2k+1)s-v)/(2k)}`$, which tends to zero. Choosing
+$`c^{2k}=k/(2k+1)!`$ gives the displayed bound.
