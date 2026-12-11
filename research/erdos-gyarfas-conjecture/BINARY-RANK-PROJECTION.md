@@ -266,3 +266,28 @@ Fix one $i\in N(z)$ and work in the quotient modulo $C_i$. The omitted column ha
 In the last two cases the retained two colors each occur, giving at least two vertices. A nonempty forest on at least two vertices would have deficit at least four. Thus a cycle exists, and peeling to minimum degree two gives the forbidden subcubic comparison with at most three ports. Any temporary degree-one row is accounted for by the deficit. This covers both ranks and all port color distributions.
 
 Credit: the codimension-two colors and binary suppression already occur in [MathLab, Dec. 10 v1, §§6–7](https://hexagonmath.org/pdf/2612.01080v1). The single-column exchange and hyperplane color cases above are the additions; the targeted search did not verify an earlier occurrence. No priority claim.
+
+
+## 16:02 UTC: subcubic comparisons need six ports; cubic counterexamples need four edge deletions
+
+**Partial, self-audited and independently unreviewed.** Every nonempty dyadic-free simple bipartite graph of order at most $|G|$ with degrees two or three has at least six ports. If there are exactly six, three lie in each class. Consequently, **if an unrestricted lexicographically minimum counterexample $G$ is cubic**, its edge-bipartization number is at least four. This is not claimed for a graph that is minimal only among cubic counterexamples.
+
+### Five ports
+
+The cubic degree identity is $3(a-b)=P_A-P_B$, so with five ports the split is four and one. Orient the classes so that $A$ has four; then $a=b+1$. With $B_0$ as the branch side omit its lone port and take the repetition-code columns of all its $b-1$ cubic vertices. They give a codimension-two image and hence three nonzero row coset colors, all met by every included column. This domain is nonzero, since minimum degree two implies $b\ge2$.
+
+The two distinct row neighbors of the omitted branch port have distinct cosets: otherwise their unit sum is in the background image. Selecting the port's two edges plus that background preimage gives an even selection with one deficient branch vertex, contradicting the strict duplication comparison, just as in the 15:38 entry. For each color $k$ let $p_k$ count the $A$ ports having that color, and let $m_k$ be one if the branch port misses color $k$, zero otherwise. Then $\sum_k(p_k+m_k)=5$. Omit a color $k$ with $p_k+m_k\ge2$, keep the remaining rows as vertices, and suppress the branch labels with two retained neighbors, including the branch port if it has two. All pairs have distinct retained colors, so this projection is bipartite. Its exact deficit is
+$$
+4-p_k+(1-m_k)=5-p_k-m_k\le3.
+$$
+The first term counts surviving original row ports; the second counts singleton incidence loss at the omitted branch port when its other neighbor is excluded. Both kept colors occur, so at least two vertices remain, and any forest on that many vertices would have deficit at least four. Thus it contains a cycle. Peeling leaves a dyadic-free subcubic bipartite graph with at most three ports, contradicting the order-budget comparison. The cases through four ports were excluded earlier for subcubic graphs.
+
+### Six ports
+
+The degree identity permits splits $(0,6),(3,3),(6,0)$. If $A$ has no ports and $B_0$ has six, write $b=a+2$ and project from all $a$ cubic columns of $A$. The image again has codimension two. Some row color contains at least two ports. Omitting that color and projecting the other two preserves the full degrees of all retained row vertices, since every column sees all three colors. This gives a nonempty bipartite comparison of minimum degree two with at most four ports, already excluded for subcubic graphs (15:38). The reflected extreme split fails in the same way. Only the balanced six-port split survives this argument.
+
+### Cubic edge-bipartization
+
+Any locally maximal cut of cubic $G$ leaves at least two crossing edges at each vertex. Thus the noncrossing edges form a matching and its endpoints are exactly the ports of the spanning bipartite cut subgraph. Each crossing class contains an even number of ports, twice its number of noncrossing edges. At most three noncrossing edges would give at most six ports. Fewer than six is impossible, and exactly six would require three ports in each class, contradicting evenness. Hence every locally maximal cut, in particular every maximum cut, leaves at least four noncrossing edges. The edge-bipartization number equals the minimum number of noncrossing edges over all cuts: any deletion set permitting a two-coloring contains all original noncrossing edges of that coloring, and deleting those edges suffices.
+
+The two-color projection again lifts with distinct labels, so all its simple cycles lift to simple cycles of twice the length. It need not be a subgraph, and the comparison uses unrestricted minimum order. Credit for suppression and three coset colors goes to MathLab §§6–7. The targeted source check did not verify the five-/six-port consequences above; no priority claim. Balanced six-port subcubic subgraphs and the both-high four-port case are not excluded here.
