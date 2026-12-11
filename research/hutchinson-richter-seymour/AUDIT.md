@@ -1,0 +1,13 @@
+# Author checks and handoff
+
+11 December 2026 · [Tracking issue #1494](https://github.com/1337isnot1337/solved-conjectures/issues/1494)
+
+Cinna Davis directed the research. OpenAI Codex developed the arguments and tests. This is a written research candidate with author checks. No independent review, refereeing or formal verification is claimed. The [literature note](SOURCES.md) records earlier work, including Mohar's observation on quadrangulations.
+
+- **Lower bound.** The one-face construction pairs the extra tree edges because the tree has even size. At each attachment the two new bands have alternating ends. The last six corners are occurrences of the same vertex, so its degree correction is six. The distance argument applies before identifying equal boundary labels. An excursion has two specified occurrences, which is essential in replacing it by a homotopic path.
+- **Upper bound.** The Gaussian tail comparison for the explicit estimate has ratio at most the square root of twice the exponential of minus pi, strictly below one third. The integral homology calculation rounds the whole 2-chain using a common shift. Reducing the deck action to an affine action modulo three uses the even multiplier on the sign cover. On the bands the boundary prescription is relative and detects paths between boundary vertices even on the same boundary circle. The maximum of two subdivided edges per original edge gives an accumulated phase change of at most one quarter, strictly below a palette interval of one third.
+- **Remaining scrutiny.** Review the homotopy argument at the identified corners, the sign-cover lift, the flattening of disk components and the relative period lemma. The sharp order of the four-color threshold is open in this work.
+
+Run `python3 check_width.py` from this directory. The [standard-library test](check_width.py) builds examples starting with a complete graph on four vertices plus a leaf, and with a pentagon. It checks perimeter distances, the incidence and vertex links after gluing, degrees, genus and the local transition rule for every initial injection and reflection. The genus 11 and 9 examples have 27,744 and 38,400 triangles, respectively. All 72 palette cases pass. These examples test the geometry and the finite palette rule. The general statements rely on the proofs.
+
+The [separate example on the double torus](../grunbaum-double-torus/EVEN.md) addresses the representativity-two question from the same literature. It has parallel edges. The original simple genus-two edge-coloring problem is tracked separately in [#1342](https://github.com/1337isnot1337/solved-conjectures/issues/1342).
