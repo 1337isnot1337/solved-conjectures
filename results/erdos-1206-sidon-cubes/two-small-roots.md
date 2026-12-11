@@ -96,7 +96,7 @@ Here are the hypotheses and the logarithmic exponent. Both forms are primitive, 
 
 ```math
 \exp\left(\sum_{5\lt p\le V}
- \frac{3+2\,{\bf1}_{p\equiv1\bmod3}}{p}\right)
+ \frac{3+2\,\mathbf{1}_{p\equiv1\bmod3}}{p}\right)
  \ll (\log(2V))^4
 ```
 
