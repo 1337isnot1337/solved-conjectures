@@ -12,6 +12,10 @@ Complete for Conjecture 5.11 of Fu–Tang–Han–Zeng in its equivalent form: f
 
 The exact exception list has an independently reviewed written proof and exact integer certificates. The classification has no Lean formalization. Ethan Yang’s separate Lean theorem covers all sufficiently large indices. [Proof and verification scope](../results/erdos-1095-uniform-lcm/)
 
+## Erdős’s Sidon subset problem (partial lower bound)
+
+No Lean formalization of the $23041/43200$ bound is claimed. The argument uses a written proof and a finite check of its local cases. [Proof and verification record](../results/erdos-757-sidon-subsets/).
+
 ## Erdős’s triangle-free bipartization conjecture (Vega partial theorem)
 
 Independent AI review of a written proof. No Lean formalization is registered or claimed. [Proof and review](../results/erdos-23-vega/).
