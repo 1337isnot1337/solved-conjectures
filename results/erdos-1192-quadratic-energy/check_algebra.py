@@ -1,4 +1,4 @@
-"""Independent small-field checks for ALGEBRAIC.md. Run with Python 3.11+."""
+"""Independent small-field checks for PROOF.md. Run with Python 3.11+."""
 
 from collections import Counter
 from itertools import combinations, combinations_with_replacement, product
