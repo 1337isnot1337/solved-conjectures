@@ -19,7 +19,7 @@ Our resources are the directed arcs and a separate token for each request. A rou
 For resources $`a,b`$ define
 
 ```math
-\mu_a(E)=w_E^0 {\bf1}_{a\in E},
+\mu_a(E)=w_E^0 \mathbf{1}_{a\in E},
 \qquad d_{ab}=\sum_{E\ni a,b}w_E^0\quad(a\ne b),
 \qquad d_{aa}=0.
 ```
@@ -120,7 +120,7 @@ Fix any labelled route $`F`$ of positive initial weight. Consider the modified l
 For each $`t`$ the probability density of an original history up to $`t`$ leaving $`F`$ available is the modified history density times
 
 ```math
-{\bf1}_{\tau>t}\exp\left(-\int_0^t R(F)\,ds\right).
+\mathbf{1}_{\tau>t}\exp\left(-\int_0^t R(F)\,ds\right).
 ```
 
 Indeed on such histories the random event rates for realized events and the deterministic flows agree, and the difference in total event rate is precisely $`R(F)`$. Multiplying by the weight of $`F`$ from (4) cancels this integrated rate. Integrating its selection rate in the original law gives
