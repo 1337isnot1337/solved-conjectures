@@ -135,6 +135,7 @@ STATUS_LABEL_SLUGS = {
     "Bressoud–Goulden’s unimodality conjecture": "bressoud-goulden-unimodality",
     "Fu–Tang–Han–Zeng’s gamma-positivity conjecture for 123-avoiding derangements": "fu-tang-han-zeng-gamma",
     "Erdős’s nine-color critical graph conjecture": "erdos-917-critical-graphs",
+    "Duke–Erdős–Rödl’s strong six-cycle problem": "erdos-584-strong-c6",
     "Erdős’s unit-circle problem": "erdos-104-unit-circles",
     "Erdős–Selfridge least-common-multiple exceptions": "erdos-1095-uniform-lcm",
     "Zhang’s uncountable triple rainbow problem": "zhang-uncountable-triple-rainbow",
