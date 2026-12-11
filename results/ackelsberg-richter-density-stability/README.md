@@ -1,0 +1,13 @@
+# Stability for the inverse theorem on density sumsets
+
+**Near equality can be repaired while preserving both densities.** Let two sets of positive integers have positive natural densities $`\alpha,\beta`$ with $`\alpha+\beta\lt1`$, and suppose the second meets every residue class. If their sumset has density sufficiently close to $`\alpha+\beta`$ along a sequence, we can change an arbitrarily small fraction of each set along a subsequence and obtain sumset density exactly $`\alpha+\beta`$.
+
+[Question 16.7 of Ethan Ackelsberg and Florian K. Richter](https://arxiv.org/pdf/2604.12864v1#page=113) asks for equality along the subsequence. The [proof](PROOF.md) gives ordinary natural density for the repaired sumset and keeps the original densities of its summands. For sufficiently small excess $`\kappa`$, the [linear estimate](LINEAR.md) bounds each change by $`2\kappa`$ in the rotation case and $`2\kappa/(1-h\alpha)`$ in the sparse case with $`h`$ residue classes. The threshold for sufficiently small excess depends on the densities and is not explicit.
+
+There are two forms of repair. In the first, the sets follow the same irrational rotation inside two residue classes, and the second set also contains every integer outside its designated class. In the second, the first set stays unchanged in a single class, and the second is replaced by all but one residue class plus a single point. The hypothesis on meeting every residue class applies to the input.
+
+The key step uses a gap in a local model of the sumset. Each small element of the first set forces the second to avoid a translate of this gap. The available space bounds the union of all these translates, determining an interval that contains the phases of the entire first prefix. If a residue class is sparse, reversing the local comparison instead determines which class to fill or omit.
+
+The proof uses the local comparison of Ackelsberg and Richter and the compact-group theorem of John T. Griesmer. A [shorter proof of the needed local comparison](COMPARISON.md) uses finite Fourier analysis and Green’s arithmetic removal lemma. It has had an author self-check. It has no independent review or Lean verification. [Scope, sources and checks](REVIEW.md) · [Finite illustrations](check.py) · [Research thread](https://github.com/1337isnot1337/solved-conjectures/issues/1463)
+
+If you use this argument, please cite [Cinna Davis’s project](https://itsdavis.com/) and [the specific proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ackelsberg-richter-density-stability/PROOF.md). Credit Ackelsberg and Richter for the question and local comparison, and Griesmer for the finite input.
