@@ -8,6 +8,7 @@ A word represents a finite simple graph when its alphabet is the vertex set and 
 
 - [A construction using occurrence counts](tour.md) proves the bound for graphs with a Hamiltonian cycle, including a refinement that depends on its orientation. It also proves it for even orders with a Hamiltonian path. It gives an upper bound for every order in terms of vertex-disjoint paths.
 - [Two width bounds](width.md) give a general upper bound of $`\lfloor(2n+4)/3\rfloor`$ copies. [Additional checks](check_width.py) exercise the construction for every antichain on small inputs.
+- [A minimum assignment](assignment.md) sharpens the general bound to $`\lfloor(2n+1)/3\rfloor`$ for $`n\ge3`$. It allows a change of origin for individual counts and saves a round by prescribing part of a route.
 - [Executable checks](check_tours.py) test the construction on finite cases. The proof is a written argument. There is no independent review or formal verification.
 - The general question remains open in the sources checked. A graph can have large minimum path cover even when it admits a short representation.
 
