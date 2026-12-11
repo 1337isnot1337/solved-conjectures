@@ -1,6 +1,6 @@
 # One coloring for every common difference
 
-[Issue 1346](https://github.com/1337isnot1337/solved-conjectures/issues/1346) · [Sources and scope](SOURCES.md) · [Proof](ENTROPY.md)
+[Issue 1346](https://github.com/1337isnot1337/solved-conjectures/issues/1346) · [Sources and scope](SOURCES.md) · [Entropy proof](ENTROPY.md) · [Finite estimates](FINITE.md)
 
 **Partial result.** The square-root endpoint of [Erdős problem 177](https://www.erdosproblems.com/177) remains open here. The argument below determines exactly when the discrepancy bound allows exponentially many colorings. A single coloring could still exist when the entropy is zero.
 
@@ -8,7 +8,12 @@ Write `D(d)` for the supremum of the absolute sum of the signs over finite arith
 
 - [Roth](https://doi.org/10.4064/aa-9-3-257-260) gives the necessary square-root order for a nondecreasing bound.
 - [Korsky, Theorem 1.1](https://hexagonmath.org/pdf/2612.00414v1) suffices for existence when the sum of the reciprocal squares of `g` converges. This settles the infimum of the power exponents.
-- **Entropy threshold.** The same series criterion is necessary and sufficient for positive entropy for some finite `C`. In the divergent case every stationary law on the colorings has singular coordinate spectrum. In the convergent case a family of positive entropy exists even with pairwise Hamming separation at each finite length in the sense of [the packing argument](ENTROPY.md#many-signings-in-the-convergent-case).
+- **Entropy threshold.** The same series criterion is necessary and sufficient for positive entropy for some finite `C`. In the divergent case every stationary law on the colorings has singular coordinate spectrum. In the convergent case [the packing argument](ENTROPY.md#many-signings-in-the-convergent-case) first gives exponential families of separated finite words and then positive entropy for the infinite system.
+- **Quantitative bound.** Under the square-root constraint, [one Fourier subspace](FINITE.md) captures any fixed fraction below one of the squared norm of every admissible word of length `N`. Its dimension is bounded by a power of `N` strictly below one. In particular, the number of words is at most
+
+```math
+\exp\left(O_C\left(N\frac{(\log\log N)^2}{\log N}\right)\right).
+```
 
 For example, `g(d) = √(d log(2d))` already forces zero entropy. Replacing the logarithm by its power `1 + ε` allows positive entropy for every positive `ε`. The theorem deals with uniform bounds on all progressions, including those with very large starting point.
 
