@@ -69,7 +69,7 @@ For the Poisson assertion, all fixed-order factorial moments can be counted on t
 
 ## Two distinct symmetric five-site relations
 
-There is an absolute bound on the width of a pair of distinct centered signed pentanomials having a common nontorsion root, after dividing all their offsets by their common gcd. Here the pentanomials are reciprocal up to sign before centering, and distinct means distinct up to translation and an overall sign. In particular the same exponential bound on primitive relations and the same prime-field sampling law apply when a marked root has two distinct symmetric five-site patterns. The only remaining five-site case has a single normalized symmetric pattern, with longer relations still possible.
+There is an absolute bound on the width of a pair of distinct centered signed pentanomials having a common nontorsion root, after dividing all their offsets by their common gcd. Here the pentanomials are reciprocal up to sign before centering, and distinct means distinct up to translation and an overall sign. In particular the same exponential bound on primitive relations and the same prime-field sampling law apply when a marked root has two distinct symmetric five-site patterns. For the uniform count of primitive signed relations and the accompanying sampling law, the remaining five-site case has a single normalized symmetric pattern. Longer relations can still occur.
 
 After translating to its central site and setting its coefficient to one, each such word is a section of
 ```math
