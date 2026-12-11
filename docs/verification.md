@@ -68,6 +68,10 @@ python3 scripts/verify_lean_target.py \
   --out /tmp/fu-tang-han-zeng-gamma-check
 ```
 
+## Binary Sidon spaces and cyclic orbit codes at half dimension
+
+Run `python3 -B results/binary-sidon-spaces/check.py` with assertions enabled. The standard-library script expands the ten-row determinant over the binary field with independent coefficients. It checks the extreme terms, the power-sum and translation supports for dimensions 4 through 14, and the positive examples in dimensions two and three. The [proof](../results/binary-sidon-spaces/PROOF.md) handles arbitrary dimensions without a computer search. See the [source and review record](../results/binary-sidon-spaces/REVIEW.md).
+
 ## Erdős’s nine-color critical graph conjecture
 
 Run `python3 results/erdos-917-critical-graphs/verify.py` for the explicit coloring checks on four graphs. For an optional SAT cross-check with `python-sat` installed, run `python3 results/erdos-917-critical-graphs/check_sat.py`. Both scripts use the same graph generator. The [proof](../results/erdos-917-critical-graphs/PROOF.md) is independent of the calculations. See the [test cases and review limits](../results/erdos-917-critical-graphs/REVIEW.md).
