@@ -2,6 +2,8 @@
 
 **Theorem.** [The explicit limit-set formula](GAPS.md) also holds for $6\le x\lt7$. Together with that result and the complementary identity of ChanTinPing, this determines all the limits for $`0<c\le1/6`$ and $`5/6\le c<1`$ in [Matijasevick, Problem 9.3](https://arxiv.org/pdf/2611.17205v1#page=15).
 
+[The next supplement](FIVE.md) determines the limits through $x=5$, where a three-class term enters.
+
 We use the notation, tools and references of [the two-window proof](GAPS.md). An [exact certificate](six.py) verifies the small group enumerations and endpoint inequalities below. There is an additional idea for this band. If a mixed Apéry inequality fails, a period inside **one** of the summands can be used to delete just that summand while retaining a missing residue in a smaller group. This controls the losses from Kneser's theorem in two different prefixes simultaneously.
 
 ## 1. Reduction
