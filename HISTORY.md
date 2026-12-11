@@ -2,7 +2,7 @@
 
 ## 11 December 2026 — Non-jumps for triples below 4/9
 
-[A family of 3-graphs](results/liu-mubayi-nonjump/) gives a nondegenerate interval of non-jumps inside (0.400, 0.405) and a left neighborhood of 4/9. This disproves the lower assertion of Liu and Mubayi’s Conjecture 1.2. Replacing subtrees at successively greater depths gives overlapping ranges of Lagrangians. The first non-jump for triples remains undetermined.
+[Finite chains of 3-graphs](results/liu-mubayi-nonjump/CHAIN.md) yield a non-jump between 0.33025 and 0.331. A separate argument gives a nondegenerate interval of non-jumps inside (0.400, 0.405) and a left neighborhood of 4/9. This disproves the lower assertion of Liu and Mubayi’s Conjecture 1.2. Replacing subtrees at successively greater depths gives overlapping ranges of Lagrangians. The first non-jump for triples remains undetermined.
 
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
