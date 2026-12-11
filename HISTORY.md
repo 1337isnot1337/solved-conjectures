@@ -4,9 +4,9 @@
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
 
-## 11 December 2026 — A constant loss in Erdős’s dissociated-subset problem
+## 11 December 2026 — Erdős’s dissociated-subset bound for all sufficiently large sets
 
-The [new partial theorem](results/erdos-963-dissociated-subsets/) puts the guaranteed size of a dissociated subset within six elements of Erdős’s proposed lower bound, uniformly over finite real sets. A [second bound](results/erdos-963-dissociated-subsets/ENERGY.md) forces many equal pair sums in any counterexample. The sharp inequality remains open.
+The [large-size argument](results/erdos-963-dissociated-subsets/DENSE.md) gives a guaranteed size exceeding the logarithm by a quantity tending to infinity. The proof combines an [energy estimate](results/erdos-963-dissociated-subsets/ENERGY.md) with an extraction from dense progressions. A [uniform bound](results/erdos-963-dissociated-subsets/PROOF.md) leaves a gap of at most six elements for the remaining sizes. The all-size conjecture stays open.
 
 ## 8 December 2026 — Window moments for Erdős’s minimum overlap problem
 
