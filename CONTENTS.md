@@ -93,6 +93,12 @@ If deleting an edge leaves components of orders $`g\ge h`$, replacing it by a pa
 
 For an internal tree of any topology, separated sums of exterior arm orders identify the internal splits once the decorated arms are recovered. This gives density-one results for independent exterior orders in explicit intervals. [Theorem](docs/research-results/stanley-tree-subdivisions/ARBITRARY-CORE.md) · [Review](docs/research-results/stanley-tree-subdivisions/ARBITRARY-CORE-REVIEW.md)
 
+## Covering in uniform hypergraphs
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Chung–Erdős–Graham’s covering product problem](results/ceg-covering-extrema/) | Determines both extrema of the product of the vertex and edge cover numbers at every order n ≥ r ≥ 3 without isolates. Gives a test for equality including ties and classifies all maximizers explicitly for n−r+1 ≥ max(74, 2r²). | ⬜ Not formalized | [Proof](results/ceg-covering-extrema/README.md) · [Structure](results/ceg-covering-extrema/structure.md) · [Source and checks](results/ceg-covering-extrema/sources.md) · [Finite verifier](results/ceg-covering-extrema/verify.py) |
+
 ## Commuting graphs of finite matrix rings
 
 | Result | Scope | Lean status | Evidence |
