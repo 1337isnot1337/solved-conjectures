@@ -18,6 +18,10 @@ jobs:
         run: python3 results/erdos-917-critical-graphs/verify.py
       - name: Check the strong six-cycle construction
         run: python3 results/erdos-584-strong-c6/check.py
+      - name: Check the ten-cycle routing and sampled-line argument
+        run: |
+          python3 results/duke-erdos-rodl-ten-cycles/check.py
+          python3 results/duke-erdos-rodl-ten-cycles/incidence.py
       - name: Check the Erdos-Selfridge exception certificates
         run: |
           python3 results/erdos-1095-uniform-lcm/witnesses.py
