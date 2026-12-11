@@ -1,6 +1,6 @@
 # An explicit, very small gap in the sum-difference exponent
 
-**Scope.** This supplement quantifies the [finite-slope proof](strict.md). It gives an explicit exponent but still no bound on the number or height of the slopes. The gap is too small to affect the usual decimal approximation. This is an author-checked research argument without independent review or Lean verification.
+**Scope.** This supplement quantifies the [finite-slope proof](strict.md). It gives an explicit exponent but still no bound on the number or height of the slopes. The gap is too small to affect the usual decimal approximation. Author-checked, with no independent review or Lean verification.
 
 Let $`\alpha`$ be the largest root of $`x^3-4x+2`$. We claim that (1) in the proof holds with
 

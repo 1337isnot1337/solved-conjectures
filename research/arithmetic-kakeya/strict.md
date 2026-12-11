@@ -1,6 +1,6 @@
 # A strict improvement in the finite-slope sum-difference problem
 
-**Research draft.** This is a proposed proof, checked by the author only. It has no independent review or Lean verification. See [the project issue](https://github.com/1337isnot1337/solved-conjectures/issues/1381) and [source notes](sources.md).
+**Partial theorem.** This written proof is author-checked, with no independent review or Lean verification. See the [audit and source notes](audit.md) and the [project issue](https://github.com/1337isnot1337/solved-conjectures/issues/1381).
 
 ## Statement
 
@@ -15,7 +15,7 @@ Write $`P_t(g)=a+td`$ and $`d(g)=d`$ for a line $`g=(a,d)`$ in a rational vector
 
 One may take $`R`$ to be an initial interval of nonnegative integers by an affine change of parameter and enlargement. One may also replace the left side by the number of distinct directions of an arbitrary finite family, by keeping one line per direction.
 
-In the usual sum-difference coordinates $`g=(y,x-y)`$, a finite parameter gives $`tx+(1-t)y`$, hence, up to scaling, a rational slope other than the target $`-1`$, with the coordinate projections included. This would strictly improve the unrestricted finite-slope exponent of [Katz and Tao](https://arxiv.org/abs/math/0102135). A constructible graph certificate and the conjectured infimum one remain outside the claim.
+In the usual sum-difference coordinates $`g=(y,x-y)`$, a finite parameter gives $`tx+(1-t)y`$, hence, up to scaling, a rational slope other than the target $`-1`$, with the coordinate projections included. This strictly improves the unrestricted finite-slope exponent of [Katz and Tao](https://arxiv.org/abs/math/0102135). A constructible graph certificate and the conjectured infimum one remain outside the claim.
 
 [The explicit loss calculation](gap.md) gives the same result with a specified gap of $`10^{-24000}`$. [Exact checks](gap_check.py) cover the algebra, including the constants and a small interpolation example.
 
@@ -307,4 +307,15 @@ There are constants $`c_0>0`$, $`k_0`$ and $`\beta\lt\alpha`$ such that an integ
 
 Indeed, after translation and clearing denominators we may use a witness in $`\{0,\dots,k_0-1\}`$ in (1). Let $`q`$ be the largest power of two at most $`L/k_0`$. For each odd step and each residue modulo $`q`$, the first $`q`$ terms hit the residue once. Starting there, taking every $`q`$th term gives at least $`k_0`$ terms. Subtract the residue and divide by $`q`$ in that fiber. The resulting set contains progressions for at least $`N/2`$ distinct steps, so has size at least $`(N/2)^{1/\beta}`$ by (1). Sum over the $`q>L/(2k_0)`$ fibers.
 
-For $`L=\lceil N^\eta\rceil`$ this proves the exponent-one lower bound in [Bourgain's question](README.md) whenever $`\eta\ge 1-1/\beta`$. The full question requires every fixed positive $`\eta`$.
+For $`L=\lceil N^\eta\rceil`$ this proves the exponent-one lower bound in [Bourgain's question, Green and Ruzsa (1.1)](https://arxiv.org/pdf/1712.02108#page=4) whenever $`\eta\ge 1-1/\beta`$. The full question requires every fixed positive $`\eta`$.
+
+## 7. A consequence for self-powers
+
+This application uses [Xiyu Hu's transfer theorem, version 2, Theorem 2.4](https://arxiv.org/pdf/2609.05652v2#page=5). Set $`\beta=\alpha-10^{-24000}`$. For any fixed $`0\lt\theta\lt1`$ there is a constant $`c_\theta>0`$ such that for every prime $`p`$ and every $`p^\theta\le X\lt p`$,
+
+```math
+ \big|\{n^n\bmod p:1\le n\le X\}\big|
+ \ge c_\theta X^{1/\beta}.
+```
+
+Indeed, the [quantitative supplement](gap.md) proves $`h\lt\beta`$. Choose a finite set of nonnegative integer parameters $`T`$ with exponent $`\kappa(T)\lt\beta`$ by the affine normalization in section 1. This is precisely [Hu's Definition 2.1](https://arxiv.org/pdf/2609.05652v2#page=5) since the second coordinate is the direction. In his theorem choose $`0\lt\epsilon\lt 1/\kappa(T)-1/\beta`$. His exponent $`1/\kappa(T)-\epsilon`$ then suffices. All constants involving $`T`$ and $`\epsilon`$ are absolute after this choice. The transfer itself is Hu's.
