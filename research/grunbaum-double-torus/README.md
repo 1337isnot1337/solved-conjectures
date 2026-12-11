@@ -6,6 +6,10 @@ Does every finite simplicial triangulation of the closed orientable surface of g
 
 This is the remaining surface in the orientable classification. See the [source and status check](SOURCES.md). A counterexample needs both a simplicial surface and a proof that **all** colorings fail. In particular a failure of four-vertex-colorability is insufficient, since edge colors can have nonzero periods around handles.
 
+## The planar alternative is excluded
+
+[Two contracted edges in the plane](ANNULUS.md) proves that a bridgeless cubic graph is three-edge-colorable if contracting two independent edges gives a simple planar graph. This rules out the second of the two genus-two alternatives in Ulrigg’s §5. The toroidal alternative and the general case remain open.
+
 ## Separating quadrilaterals
 
 Here is a reduction of this case to one precise extension problem on the torus. It does not settle genus two. The argument is a draft, including a use of the classification of uncolorable toroidal cubic graphs. A [second reduction](FIVE.md) gives ten possible conflicts at a separating pentagon and a homology test for both lengths.
