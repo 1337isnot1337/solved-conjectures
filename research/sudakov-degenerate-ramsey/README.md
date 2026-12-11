@@ -8,7 +8,7 @@ asks for a coefficient exponential in $`O(d)`$. It remains open.
 graph $`H`$ on $`n\ge1`$ vertices,
 
 ```math
-r(H,H)\le n\,2^{O(d^{5/3}(\log(2d))^{4/3})}.
+r(H,H)\le n\,2^{O(d^{3/2}(\log(2d))^2)}.
 ```
 
 Here every nonempty subgraph has minimum degree at most $`d`$. By deleting
@@ -29,14 +29,19 @@ for small chromatic number.
 ## Strategy
 
 Peel off vertices of degree at most $`2^T`$ one layer at a time, with
-$`T`$ of order $`d^{5/3}(\log d)^{1/3}`$. After $`O(d^2/T)`$
+$`T`$ of order $`d^{3/2}\log d`$. After $`O(d^2/T)`$
 layers, only an exponentially small core remains. A host that is dense
 between all sufficiently large pairs of sets in both colours allows an
 embedding of each layer. We first set up common neighbourhoods from
 the deeper layers into the shallower ones by dependent random choice
-in both colours. The cost per layer is $`O((d^3/T)\log d)`$ bits.
-Only then do we choose a colour by applying the clique method to the
-small core.
+in both colours. The working set shrinks by a factor at most
+$`2^{O((d^3/T)\log d)}`$ in each such restriction.
+We group about $`\log d`$ layers at a time. This lets us find a
+fresh host with the density property whenever the working set becomes
+too small for the old property to apply. The number of remaining
+target vertices drops faster than the host size does. We end either
+with a near-complete multipartite host for the remaining target or
+with a core small enough to use the clique method.
 
 The difficulty is that the core embedding might leave some vertices
 with very few candidates. Even an exponentially small fraction of
@@ -57,24 +62,24 @@ Fix
 
 ```math
 \begin{gathered}
-A=10^{16},\qquad \xi=2^{-A d^2},\qquad M=\xi^{-200},\qquad D=12d,
+A=10^{16},\qquad \xi=2^{-A d^2},\qquad M=\xi^{-300},\qquad D=12d,
 \\ s=64d,\qquad p=d^{-8},\qquad
-T=\left\lceil A d^{5/3}(\log(2d))^{1/3}\right\rceil ,
+T=\left\lceil A d^{3/2}\log(2d)\right\rceil ,
 \\ L=\lceil 1000 A d^2/T\rceil,\qquad
 b=\lceil 10^7 A d^3/T\rceil,\qquad
-\epsilon=2^{-10T}.
+\epsilon=2^{-10T},\qquad g=\lceil10^7\log(2d)\rceil.
 \end{gathered}
 ```
 
 In particular $`T=o(d^2)`$ and $`d\log d=o(T)`$ with $`A`$ fixed.
-The following bound accounts for all the reservoir losses,
+We will use the following bound on the loss within one group.
 
 ```math
-L(2+2b\log(2/p))\le T.
+g(2+2b\log(2/p))\le T.
 ```
 
 Indeed the ratio of the left side to $`T`$ tends to
-$`16\cdot10^{10}/A<1`$.
+$`16\cdot10^{14}/A<1`$.
 
 ## 1. A host with both colours available
 
@@ -85,7 +90,7 @@ $`p`$ in that colour.
 We use the sparse-cut recursion of [Conlon, Fox and Sudakov, Lemma 2.1](https://people.math.ethz.ch/~sudakovb/two-ramsey-problems.pdf),
 in a form that retains a set bi-dense in both colours. Compare also
 [Fox and Sudakov, §3](https://people.math.ethz.ch/~sudakovb/2remarks-burr-erdos.pdf).
-Here are the details. Put $`h=\lceil\log q\rceil`$ and $`m_0=2^{8T}n`$.
+Here are the details. Put $`h=\lceil\log q\rceil`$ and let $`m_0\ge1`$ be real.
 On a host set of size at least $`(2/\epsilon)^{a+b'}m_0`$,
 $`0\le a,b'\le h`$, we can find one of the following.
 
@@ -105,21 +110,34 @@ $`4\cdot2^h p |Z|`$. This removes at most $`|Y|/(2\cdot2^h)`$
 per set. Apply the same induction to the remaining half or more of
 $`Y`$. Two smaller red families combine as required.
 
-Start with $`a=b'=h`$. From either monochromatic family take $`q`$
-sets. In each set discard every vertex missing more than a
-$`1/(4d)`$ fraction of some other set in the given colour. At most
-a $`16d q2^h p<1/2`$ fraction is discarded per set. In a degeneracy
-order we can embed $`H`$ by mapping each vertex to the set of its
-proper colour. Earlier neighbours exclude at most a quarter of the
-original set and there are fewer than $`n`$ used vertices.
-
-Thus it suffices to treat a set $`S`$ bi-dense in both colours,
-$`N=|S|\ge2^{8T}n`$. The starting size was $`n2^{O(T\log d)}`$.
+We will use $`a=b'=h`$. In either family outcome take $`q`$ of
+the sets. In each discard every vertex missing more than a
+$`1/(32D)`$ fraction of some other set in the given graph colour.
+The fraction discarded is at most $`128D q2^h p<1/2`$ per set.
+We obtain disjoint $`A_1,\ldots,A_q`$, each of size at least
+$`m_0/2`$, with each vertex adjacent in the family colour to all
+but a $`1/(16D)`$ fraction of every other set.
 
 ## 2. Preparing the layers in both colours
 
-Start with $`U_0=S`$. For $`j=1,\ldots,L`$, split $`U_{j-1}`$
-as equally as possible into $`B_j`$ and a working set. In the latter
+Start with an arbitrary two-colouring on a set $`S`$ with
+$`N=|S|=2^{100Th}n`$. We prepare at most
+
+```math
+L_*=\min\{L,\lceil 2\log(2n)/T\rceil\}
+```
+
+layers, in consecutive groups of $`g`$, possibly fewer in the last
+group. At the start of a group let $`u`$ be the number of layers
+already prepared. Apply Section 1 in the current working set
+$`W`$, initially $`S`$, with $`m_0=(\epsilon/2)^{2h}|W|`$.
+If we obtain the family outcome, stop and put $`U=W`$. We call
+this the **family case**. Otherwise let $`S'`$ be the new set
+bi-dense in both colours, and start the group with it.
+
+For each layer $`j`$ of the group, split the currently available
+set (initially $`S'`$, subsequently $`U_{j-1}`$) as equally
+as possible into $`B_j`$ and a working set. In the latter
 retain a subset $`U_j`$ by two successive restrictions, one per
 colour. We arrange that for each colour and $`0\le r\le D`$,
 
@@ -142,10 +160,32 @@ most $`2^{-Tb}`$. The probability of any violation of (1) is at most
 $`(D+1)2^{-Tb}\xi^{-5000000d}<p^b/2`$ by Markov's inequality.
 A further restriction preserves (1) for the first colour.
 The loss bound in the parameters, allowing a factor four per split,
-gives $`|B_j|, |U_j|\ge 2^{-T}N`$ throughout. This verifies the
-size condition for every application of bi-density. Put $`U=U_L`$,
-$`m=|U|`$. Each $`U_j`$ contains $`U`$ and every $`B_i`$
-with $`i>j`$.
+gives $`|B_j|,|U_j|\ge 2^{-T}|S'|`$ within the group, as well
+as this lower bound for the intermediate working sets. This
+verifies the size condition for bi-density on $`S'`$ at every
+restriction. Continue with the last $`U_j`$ as the next $`W`$.
+If we prepare all $`L_*`$ layers put $`U=U_{L_*}`$.
+
+**Size accounting.** A group costs a factor of at most $`2^{25Th}`$,
+including the extraction, restrictions and even the factor two in
+the family case, since $`2h(10T+1)+T+1\le25Th`$. Thus all sets
+$`S',B_j,U_j`$ or cleaned family sets produced during a group
+starting at $`u`$ have size at least
+
+```math
+N2^{-25Th(u/g+1)}
+\ge \max\{\xi N,\ 2^{50Th}n2^{-uT/4}\}. \tag{S}
+```
+
+Indeed $`25h/g<1/4`$ and
+$`25Th(L/g+1)/(Ad^2)\to 25000/10^7<1`$.
+As $`u<L_*`$ the second lower bound exceeds $`2^{50Th}/2`$.
+These estimates apply inductively from the first group and ensure
+that the splits and size assumptions used above are legitimate.
+
+Write $`m=|U|\ge\xi N`$ and let $`J`$ be the number of layers
+prepared. Each $`U_j`$ contains $`U`$ and every $`B_i`$ with
+$`i>j`$. The $`B_i`$ and $`U`$ are pairwise disjoint.
 
 ## 3. Preparing the target
 
@@ -155,7 +195,7 @@ A starting set of size $`u`$ grows to size at most $`2u`$.
 Indeed, if it reaches size $`v`$ then $`4d(v-u)\le dv`$ by counting
 the edges that justified the additions.
 
-In each of $`L`$ successive rounds form the closure, in the remaining
+In each of $`J`$ successive rounds form the closure, in the remaining
 graph, of all vertices of current degree above $`2^T`$. Remove the
 vertices outside that closure as the layer of the current round.
 Each step leaves at most a $`4d/2^T`$ fraction by the edge and
@@ -168,20 +208,29 @@ above $`M`$, then close their union in the original graph.
 The resulting core $`C`$ satisfies
 
 ```math
-|C|\le2n\left((4d/2^T)^L+2d/M\right)\le \xi^{198}n .
+|C|\le2n\left((4d/2^T)^J+2d/M\right)
+\le 2n\,2^{-JT/2}+4dn/M.
 ```
+
+If we prepared all $`L_*`$ layers, then $`|C|\le \xi^{298}n`$.
+Indeed when $`J=L`$ use $`LT\ge 1000Ad^2`$. When
+$`J=\lceil2\log(2n)/T\rceil`$, the number remaining before
+adding high-degree vertices and taking the last closure is at
+most $`n2^{-JT/2}<1`$, so only the term $`4dn/M`$ is needed.
+
+In the family case (S) with $`u=J`$ gives
+$`|C|<\min_i |A_i|/16`$. For the first term compare with
+$`2^{50Th}n2^{-JT/4}`$, and for the second use $`\xi N`$.
 
 Every vertex outside $`C`$ has fewer than $`4d`$ neighbours in
 $`C`$ and at most $`M`$ neighbours in all. It still has a layer.
 
 ## 4. The core and the reserve
 
-If $`C`$ is nonempty, then $`m\ge n\ge\xi^{-198}`$. We apply the
-[core lemma](CORE.md) to $`H[C]`$ in $`U`$, with the fixed proper
-colouring. It chooses a graph colour, sets $`A_i\subseteq U`$,
-and a distribution of embeddings of $`C`$ and reserve sets
-$`R_i\subseteq A_i`$ disjoint from the embedding. Write
-$`A_{-i}=\bigcup_{\ell\ne i} A_\ell`$.
+When $`C`$ is nonempty we will have a graph colour, sets
+$`A_i\subseteq U`$, and a distribution of embeddings of $`C`$
+and reserve sets $`R_i\subseteq A_i`$ disjoint from the embedding.
+Write $`A_{-i}=\bigcup_{\ell\ne i} A_\ell`$.
 
 An image of a vertex of proper colour $`i`$ belongs to $`A_i`$.
 Put $`\theta=\xi^2m`$, and define
@@ -203,6 +252,24 @@ specified vertices in $`C`$ and nonnegative function $`f`$ on $`U^r`$,
 \mathbb E f(X)\le \xi^{-100d}
 \left(m^{-r}\sum_{x\in U^r}f(x)^2\right)^{1/2}. \tag{3}
 ```
+
+If all $`L_*`$ layers were prepared and $`C`$ is nonempty, use
+the [core lemma](CORE.md) in $`U`$, with the fixed proper colouring.
+Indeed $`m\ge\xi n`$ and $`1\le |C|\le\xi^{298}n`$ give
+$`m\ge\xi^{-198}`$ and $`|C|\le\xi^{198}m`$.
+
+In the family case take the graph colour and sets of Section 1.
+Every tuple in $`A_{-i}^r`$ has at least $`15|A_i|/16`$ common
+neighbours in $`A_i`$ for $`r\le D`$. Thus $`w_i`$ vanishes
+there by $`|A_i|\ge\xi N`$. Set aside half of each $`A_i`$,
+rounded up, as $`R_i`$. The same estimate on non-neighbours
+implies (2). Use a degeneracy order of $`H[C]`$, placing each
+vertex of proper colour $`i`$ uniformly among unused candidates
+in $`A_i\setminus R_i`$. At least $`|A_i|/4`$ choices remain by
+the bound on $`|C|`$. For any specified distinct vertices each
+image tuple has probability at most $`(4/(\xi m))^r`$ by
+successive conditioning in placement order. This gives (3)
+by comparison with the uniform mean and Cauchy–Schwarz.
 
 If $`C`$ is empty, choose either graph colour, put $`A_i=R_i=\varnothing`$
 and take every $`w_i`$ to be zero. We will see that no reserve is
@@ -290,7 +357,7 @@ exceptional weight. Hence
 ```
 
 The middle inequality uses $`s-D\ge1`$. For the last estimate
-$`(2MP)^D=(16\xi^{-404})^{12d}\le \xi^{-5000d}`$ for large $`d`$.
+$`(2MP)^D=(16\xi^{-604})^{12d}\le \xi^{-8000d}`$ for large $`d`$.
 
 In the graph outside $`C`$, take the exceptional vertices in
 nonincreasing order of weight. Close each successive prefix with the
@@ -341,18 +408,18 @@ Consequently by (2) there are at least
 \frac{\theta}{4q\lambda_u}\ge\frac{\delta N}{\lambda_u}
 ```
 
-candidates in $`R_i`$, using $`m/N\ge2^{-T}`$ and $`T=o(d^2)`$.
+candidates in $`R_i`$, using $`m/N\ge\xi`$ and $`4q\xi\le1`$.
 The reserves avoid the core images. Earlier vertices of $`E`$ and
 condition (7) together use less than half this lower bound.
 This completes the reserve step.
 
 **Ordinary layers.** Now embed the remaining layers in the order
-$`L,L-1,\ldots,1`$, using $`B_j`$ for layer $`j`$ and a degeneracy
+$`J,J-1,\ldots,1`$, using $`B_j`$ for layer $`j`$ and a degeneracy
 order within each layer. Apply (7) only to neighbours in strictly
 later stages, that is, those of smaller layer index. At the start
 of layer $`j`$ a vertex $`v`$ there has fewer than $`4d`$ core
-and $`4d`$ reserve neighbours, and fewer than $`4d`$ neighbours already placed in deeper
-ordinary layers by Section 3. Thus the list of earlier images has
+neighbours, fewer than $`4d`$ reserve neighbours and fewer than
+$`4d`$ neighbours already placed in deeper ordinary layers by Section 3. Thus the list of earlier images has
 length at most $`D`$ and was built under (7) after the core. Its
 entries all lie in $`U_j`$. Since $`\lambda_v=1`$, its score is
 at most $`1/2`$. The indicator in Section 5 therefore vanishes.
@@ -360,21 +427,26 @@ The candidate set in $`B_j`$ has size at least $`2^{-T}|B_j|`$.
 
 For edges inside the layer, require each placement to leave at
 least a $`p/2`$ fraction of the current candidates of every
-unembedded neighbour in the layer. Thus throughout, every vertex
-awaiting placement in this layer has at least
+unembedded neighbour in the layer. Write $`S'`$ for the bi-dense
+set of the group containing layer $`j`$, $`u`$ for the layer
+count before that group, and $`N'=|S'|`$. Throughout, every
+vertex awaiting placement in this layer has at least
 
 ```math
-(p/2)^d 2^{-T}|B_j|\ge 2^{-3T}N
+(p/2)^d 2^{-T}|B_j|\ge 2^{-3T}N'
 ```
 
 candidates. For each such candidate set $`Z`$, fewer than
-$`4\epsilon N`$ vertices of $`S`$ have degree below $`p|Z|/2`$
-into $`Z`$. Otherwise select $`\lceil\epsilon N\rceil`$ of those
+$`4\epsilon N'`$ vertices of $`S'`$ have degree below $`p|Z|/2`$
+into $`Z`$. Otherwise select $`\lceil\epsilon N'\rceil`$ of those
 vertices and remove them from $`Z`$. The two disjoint sets then
 contradict bi-density since more than half of $`Z`$ remains.
 Thus the internal conditions cost at most
-$`4\cdot2^T\epsilon N`$ choices by the maximum degree within
-the layer. This, the $`\delta N/8`$ choices lost to (7) and the
-at most $`n`$ used images sum to less than $`2^{-3T}N`$. We can
-make every placement. The resulting injection preserves all edges
-in the chosen graph colour, proving the theorem.
+$`4\cdot2^T\epsilon N'`$ choices by the maximum degree within
+the layer. By (S) the cost $`\delta N/8`$ of (7) is at most
+$`\xi^3 N'/8`$. Only used images from the present layer can
+occupy the candidates. Their number is at most
+$`n(4d/2^T)^u\le n2^{-uT/2}\le 2^{-50Th}N'`$ by (S) and
+Section 3. These three costs sum to less than $`2^{-3T}N'`$.
+We can make every placement. The resulting injection preserves
+all edges in the chosen graph colour, proving the theorem.
