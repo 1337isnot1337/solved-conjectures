@@ -13,13 +13,15 @@ x_i+x_j\in 2\cdot B \quad (i\lt j),\qquad
 
 Thus $B$ forbids a set with all its pairwise averages in $B$. The dilation in this definition matters.
 
+[Koch, Theorems 2 and 3](https://doi.org/10.5281/zenodo.24543678) already gives the comparison up to a factor of two for integer summands, the integer upper exponent $7/8$ at seven, and the lower exponent $2/3$. See the [source comparison](sources.md) for precise scope and credit.
+
 **Reduction.** For either choice of $D$, with $n=\lceil N/2\rceil$,
 
 ```math
  F_5(n)+1 \le T_7(N) \le F_5(n)+O(\log(2N)).
 ```
 
-In particular the best excess over half is attained, up to an additive logarithm, by taking every odd number and a single class of even numbers modulo four. The reduction preserves any leading constant at a power scale, with the indicated change of argument. The order of $F_5$ remains open. The argument below also gives the general comparison
+In particular the best excess over half is attained, up to an additive logarithm, by taking every odd number and a single class of even numbers modulo four. The reduction preserves any leading constant at a power scale, with the indicated change of argument. For integer summands, the [rigidity argument](rigidity.md) improves the error to $O(1)$ and rules out any even element in the other residue class for large $N$. The order of $F_5$ remains open. The argument below also gives the general comparison
 
 ```math
  F_s(\lceil N/2\rceil)+1 \le T_{s+2}(N) \le F_s(N)+O_s(1)
@@ -177,6 +179,6 @@ lies in $[1,\lceil N/2\rceil]$ and has size at most $F_5(\lceil N/2\rceil)$. Oth
  |A|-N \le F_5(\lceil N/2\rceil)+O((m+1)^{31/32})-m/2+O(\log(2N)).
 ```
 
-The middle two terms are bounded above by an absolute constant. For the first case of (2), use the [prior cubic-field construction of mnn31](https://github.com/google-deepmind/formal-conjectures/pull/9000) giving $T_7(N)\gg N^{2/3}$ for both choices of $D$. An extremal $A$ has $|A|-N=T_7(N)-1$, so for large $N$ it cannot be in the first case. Increasing the constant handles smaller $N$.
+The middle two terms are bounded above by an absolute constant. For the first case of (2), use [Koch, Theorem 3](https://doi.org/10.5281/zenodo.24543678), or the [later cubic-field construction of mnn31](https://github.com/google-deepmind/formal-conjectures/pull/9000) giving $T_7(N)\gg N^{2/3}$ for both choices of $D$. An extremal $A$ has $|A|-N=T_7(N)-1$, so for large $N$ it cannot be in the first case. Increasing the constant handles smaller $N$.
 
 This finishes the reduction. The proof also shows that an extremal $A$ misses only $O(\log(2N))$ odd numbers and contains only $O(\log(2N))$ even numbers in the minority residue class modulo four. Indeed, the lower bound and the last inequality force $m/2\le O((m+1)^{31/32})+O(\log(2N))$, and then (2) applies.
