@@ -1,6 +1,14 @@
 # Bollobás–Erdős–Tuza maximal-independent-set conjecture
 
-**Open.** The construction below shows that even with all maximal independent sets of size at least $cn$, their transversal number can be $(1-\sqrt c)\sqrt n+O(1)$ or larger. This improves the order of the lower-bound construction located in the literature audit, but it does not refute a sublinear upper bound.
+**11 December 2026.** For every fixed $0<c<1$ and all sufficiently large $n$ there are $n$-vertex graphs with every maximal independent set of size at least $cn$ and minimum transversal size linear in $n$. Complementing refutes the first assertion of [Erdős #611](https://www.erdosproblems.com/611). The threshold in the second question satisfies $k_c(n)=\Theta_c(n)$. The leading constant and the separate maximum-set problem are outside the claim.
+
+[Linear lower bound](LINEAR-TRANSVERSALS.md) · [Probability lemma](PIN-PROBABILITY.md) · [Forest input](PHASE-SEED.md) · [Threshold theorem](THRESHOLD.md) · [Review, sources and checks](LINEAR-REVIEW.md) · [Intermediate construction](TWO-MEASURES.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/830)
+
+The new proofs have received author-side review and finite tests. They have no independent mathematical review or Lean verification. The earlier research notes in this directory describe the state of the question when written.
+
+## Original base construction
+
+**Earlier partial result.** The construction below shows that even with all maximal independent sets of size at least $cn$, their transversal number can be $(1-\sqrt c)\sqrt n+O(1)$ or larger. This improves the order of the lower-bound construction located in the literature audit, but it does not refute a sublinear upper bound.
 
 ## Target
 
@@ -33,11 +41,11 @@ For arbitrary sufficiently large $n$, let $m=\lfloor\sqrt n\rfloor$ and use $L=\
 
 ## Recursive extension
 
-[Graph substitution gives a near-linear lower bound](RECURSIVE.md) for every fixed $c<1$ and every sufficiently large order. In particular, no fixed power saving $O_c(n^{1-\epsilon})$ is possible. The original sublinear question remains open.
+[Graph substitution gives a near-linear lower bound](RECURSIVE.md) for every fixed $c<1$ and every sufficiently large order. In particular, no fixed power saving $O_c(n^{1-\epsilon})$ is possible.
 
 ## Upper-bound progress
 
-[An induced-biclique exclusion gives a sublinear transversal](INDUCED-BICLIQUES.md) for all large maximal independent sets, not just maximum ones. In fact, for fixed $c,\epsilon>0$, an $\epsilon n$ lower bound on the size of such a transversal forces an induced balanced complete bipartite graph with side length at least a positive power of $\log n$. The unrestricted statement remains open.
+[An induced-biclique exclusion gives a sublinear transversal](INDUCED-BICLIQUES.md) for all large maximal independent sets, not just maximum ones. In fact, for fixed $c,\epsilon>0$, an $\epsilon n$ lower bound on the size of such a transversal forces an induced balanced complete bipartite graph with side length at least a positive power of $\log n$.
 
 For earlier project work, see [issue #71](https://github.com/1337isnot1337/solved-conjectures/issues/71) and its [bounded modular-width upper bound and random square-root-log lower bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/bollobas-erdos-tuza-research.md). The explicit base construction in this note is useful for the recursive extension; it is not the strongest earlier asymptotic lower bound on its own.
 
@@ -46,4 +54,4 @@ For earlier project work, see [issue #71](https://github.com/1337isnot1337/solve
 - [Erdős, Gallai and Tuza, *Covering the cliques of a graph with vertices* (1992), Problem 2](https://doi.org/10.1016/0012-365X(92)90681-5) is a primary source for the clique-transversal question.
 - [Cooper and Hollars, *Hitting all maximal independent sets in c-hollow graphs* (2026), Theorem 1.7](https://arxiv.org/html/2607.15486v1#S1) prove the lower bound $\Omega_c(n^{1/3}/\log n)$ by a random construction with a join of multiple disjoint-clique cores. The labeled clique construction above needs neither joins of multiple cores nor random edges.
 - On 26 November 2026, searches covered the exact Erdős problem, the original article, the current preprint and its indexed title/citations, and formulations using both large maximal cliques and c-hollow maximal independent sets. No prior unrestricted resolution or explicit square-root construction was located in the sources reviewed. This is a bounded priority search.
-- The argument gives no linear lower bound: within this exact family $m>r$ and $n\geq mr$ imply $\tau(G)<\sqrt n+1$. A new construction or an upper bound for general graphs is needed.
+- The argument gives no linear lower bound: within this exact family $m>r$ and $n\geq mr$ imply $\tau(G)<\sqrt n+1$.

@@ -1,6 +1,8 @@
 # A multipartite graph that resists random transversals
 
-This is the input to the [iterated construction for Erdős #611](TWO-MEASURES.md).
+This is the input to the [probability lemma](PIN-PROBABILITY.md) in the
+[linear construction](LINEAR-TRANSVERSALS.md) and to the earlier
+[iterated construction for Erdős #611](TWO-MEASURES.md).
 A transversal meets all inclusion-maximal independent sets. A *pin* is a vertex
 the avoiding set may not use. All logarithms are natural.
 

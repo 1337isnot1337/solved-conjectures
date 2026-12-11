@@ -32,7 +32,7 @@ a little-oh upper bound. The first question is equivalent by complementation
 to [Cooper and Hollars, arXiv:2607.15486v1, Conjecture 1.1](https://arxiv.org/pdf/2607.15486v1#page=2).
 See also [Erdős, Gallai and Tuza, Problem 2](https://doi.org/10.1016/0012-365X(92)90681-5).
 The strong little-oh form is [Cooper and Hollars, Conjecture 7.2](https://arxiv.org/html/2607.15486v1#S7.SS2).
-All of these little-oh assertions remain open here. The proof concerns
+The later [linear construction](LINEAR-TRANSVERSALS.md) refutes these little-oh assertions. The proof concerns
 **maximal** sets, with maximality by inclusion. It makes no claim for
 sets restricted to **maximum** cardinality.
 
@@ -102,8 +102,9 @@ checked against the source PDFs above. Some sources could be screened
 only by metadata, repository trees or indexed results. The older Rényi
 scan was inaccessible. OpenAlex listed no citations for the December
 deposit and one for Cooper–Hollars, but the forward-list requests were
-rate limited. The Semantic Scholar queries did not yield a usable
-citation list. An inaccessible source is no evidence of absence.
+rate limited. At this stage Semantic Scholar did not yield a usable
+citation list. See the [later review](LINEAR-REVIEW.md) for the successful
+citation search. An inaccessible source is no evidence of absence.
 
 ## Review and finite tests
 
