@@ -1,8 +1,8 @@
 # History
 
-## 11 December 2026 — Large transversals in hollow graphs
+## 11 December 2026 — Both questions of Erdős 611
 
-[Overlapping copies of a multipartite graph](results/erdos-611-clique-transversals/TWO-MEASURES.md) disprove both logarithmic bounds in [21ybv’s Question 11.1](https://doi.org/10.5281/zenodo.24820859). The lower bound exceeds the order divided by any fixed iterate of the logarithm, even when every maximal independent set has size at least a prescribed fraction of the order below one. This strengthens the existing partial result for Erdős #611. Whether sublinear size always suffices remains open. [Sources and checks](results/erdos-611-clique-transversals/PHASE-AUDIT.md)
+A [counterexample to the Bollobás–Erdős–Tuza conjecture](results/erdos-611-clique-transversals/LINEAR-TRANSVERSALS.md) gives a linear minimum transversal size even when all maximal independent sets have size at least a prescribed fixed fraction of the order below one. A [second construction](results/erdos-611-clique-transversals/THRESHOLD.md) gives $`k_c(n)=\Theta_c(n)`$ for every fixed $`0<c<1`$. It rules out a sublinear threshold in [Tuza’s Problem 78](https://www.brics.dk/LS/01/1/BRICS-LS-01-1.pdf#page=37). This moves the existing partial entry into Results. The [intermediate bound](results/erdos-611-clique-transversals/TWO-MEASURES.md) already refuted [21ybv’s logarithmic estimates](https://doi.org/10.5281/zenodo.24820859). The [new proofs and finite checks](results/erdos-611-clique-transversals/LINEAR-REVIEW.md) have no independent review or Lean verification. The maximum-set problem and the optimal threshold constant are outside the claim.
 
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 

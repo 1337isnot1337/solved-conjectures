@@ -249,6 +249,7 @@ jobs:
           python3 results/erdos-611-clique-transversals/check_recursive.py
           python3 results/erdos-611-clique-transversals/check_structure.py
           python3 results/erdos-611-clique-transversals/check_phase_construction.py
+          python3 results/erdos-611-clique-transversals/check_linear_transversals.py
       - name: Replay the Sidon, pattern-packing and affine four-cycle checks
         run: |
           python3 results/byrne-tait-odd-sidon/verify.py

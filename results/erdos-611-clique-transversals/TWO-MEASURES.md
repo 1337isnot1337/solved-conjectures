@@ -31,7 +31,7 @@ $u(n)\log(u(n)+2)$, by the exponential towers defining $u$.
 The factor multiplying $n$ in the displayed lower bound still tends to zero.
 [Question 1 of Erdős #611](https://www.erdosproblems.com/611) and
 [Cooper–Hollars Conjecture 1.1](https://arxiv.org/abs/2607.15486v1)
-remain open here. See [the audit](PHASE-AUDIT.md) for source comparisons
+are addressed by the later [linear construction](LINEAR-TRANSVERSALS.md). See [the audit](PHASE-AUDIT.md) for source comparisons
 and checks, and [issue #830](https://github.com/1337isnot1337/solved-conjectures/issues/830)
 for coordination.
 
