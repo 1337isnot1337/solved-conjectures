@@ -1,9 +1,22 @@
-# A negative answer to Eze and Jajcay’s BB2
+# Fixed-degree Moore bounds for girth and diameter
 
-[Written proof](PROOF.md) · [Source audit](SOURCES.md) · [Checks](check.py) · [Issue #1510](https://github.com/1337isnot1337/solved-conjectures/issues/1510)
+[All girths and diameters](all-girths/PROOF.md) · [Exponential bounds on a progression](PROOF.md) · [Sources for BB3](all-girths/REVIEW.md) · [Sources for BB2](SOURCES.md)
 
-For **each fixed degree** $`d\ge3`$, whenever $`h`$ is a sufficiently large multiple of 257, every graph of minimum degree at least $`d`$ and girth at least $`2h`$ exceeds the Moore bound by at least $`(d-1)^{h/2048}`$ vertices. The same lower bound holds for the defect in the bipartite degree–diameter problem at maximum degree $`d`$ and diameter at most $`h`$.
+**At any fixed degree of at least three, the gap from the Moore bound tends to infinity.** This gives negative answers to [Eze and Jajcay's BB2 and BB3](https://ejgta.org/index.php/ejgta/article/download/2325/pdf_352#page=4). Even a carefully chosen infinite sequence of girths cannot keep the excess bounded.
 
-This rules out a constant excess allowance at every girth for any single fixed degree. It leaves open BB3, which asks whether bounded excess can hold along some infinite subsequence of girths. The proof uses the spectrum at the ends of an edge and a nonzero integer product after removing exact hits at cyclotomic roots.
+Put $`z=d-1`$, $`T_h=1+z+\cdots+z^{h-1}`$ and $`M_h=1+dT_h`$. For fixed $`d\ge3`$, the following gaps all tend to infinity with $`h`$.
 
-Written proof with a [second Codex check](SOURCES.md#second-mathematical-check-11-december-2026). No external refereeing or Lean formalization.
+| Graph of order $`n`$ | Gap |
+| --- | --- |
+| Minimum degree $`d`$ or more and girth at least $`2h+1`$ | $`n-M_h`$ |
+| Minimum degree $`d`$ or more and girth at least $`2h`$ | $`n-2T_h`$ |
+| Maximum degree at most $`d`$ and diameter at most $`h`$ | $`M_h-n`$ |
+| Bipartite, maximum degree at most $`d`$ and diameter at most $`h`$ | $`2T_h-n`$ |
+
+The [proof for all girths](all-girths/PROOF.md) controls the multiplicity of individual adjacency eigenvalues by studying a second integer matrix that records errors in short walk counts. Its two main lemmas concern [commuting matrices on trees](all-girths/TREES.md) and [atoms of spectral laws](all-girths/POLYNOMIALS.md).
+
+There is also a quantitative result. When $`h`$ is a sufficiently large multiple of 257, the even-girth and bipartite diameter gaps are at least $`z^{h/2048}`$. The [original BB2 proof](PROOF.md) uses a fixed cyclotomic factor and gives this stronger rate on its progression.
+
+**Verification.** Written arguments and reproducible finite checks for [BB3](all-girths/check.py) and [BB2](check.py). The progression proof had a second Codex check. The all-girth proof is self-checked. Neither has external refereeing or Lean formalization.
+
+If you use this result, please credit the authors and cite [Cinna Davis’s project](https://itsdavis.com/) and the [all-girth proof](all-girths/PROOF.md) or [progression proof](PROOF.md) you used. Please credit [Eze and Jajcay](https://doi.org/10.5614/ejgta.2026.14.1.9) for the questions. For author context see [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337).

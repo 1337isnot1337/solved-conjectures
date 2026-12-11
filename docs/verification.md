@@ -68,9 +68,11 @@ python3 scripts/verify_lean_target.py \
   --out /tmp/fu-tang-han-zeng-gamma-check
 ```
 
-## Eze–Jajcay’s fixed-degree cage question (BB2)
+## Eze–Jajcay’s cage questions and the fixed-degree Moore bounds
 
-Run `python3 -B results/bermond-bollobas-cages/check.py` for exact prime and exponent margins and sample numerical checks of the trigonometric identities. The [proof](../results/bermond-bollobas-cages/PROOF.md) treats the two Moore bounds and controls the multiplicities of the exact roots separately. The [source record](../results/bermond-bollobas-cages/SOURCES.md) gives the scope, prior work and mathematical review.
+Run `python3 -B results/bermond-bollobas-cages/all-girths/check.py` for exact walk matrices, mixed traces and numerical interpolation tests. The [all-girth proof](../results/bermond-bollobas-cages/all-girths/PROOF.md) also gives the fixed-degree diameter statements. Its [review](../results/bermond-bollobas-cages/all-girths/REVIEW.md) records the two supporting lemmas and their scope.
+
+Run `python3 -B results/bermond-bollobas-cages/check.py` for exact prime and exponent margins and sample numerical checks of the trigonometric identities in the [quantitative progression proof](../results/bermond-bollobas-cages/PROOF.md). See its [separate review](../results/bermond-bollobas-cages/SOURCES.md).
 
 ## Erdős’s nine-color critical graph conjecture
 

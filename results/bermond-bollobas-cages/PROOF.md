@@ -7,7 +7,7 @@
 1. Every graph of minimum degree at least $`d`$ and girth at least $`2h`$ has at least $`2T_h+z^{h/2048}`$ vertices.
 2. Every bipartite graph of maximum degree at most $`d`$ and diameter at most $`h`$ has at most $`2T_h-z^{h/2048}`$ vertices.
 
-In particular the answer to [Eze and Jajcay, BB2, p. 142](https://ejgta.org/index.php/ejgta/article/download/2325/pdf_352#page=4) is **no**. Even for a single fixed degree, no additive constant suffices at every girth. This leaves BB3 open because that question allows a choice of infinitely many girths.
+In particular the answer to [Eze and Jajcay, BB2, p. 142](https://ejgta.org/index.php/ejgta/article/download/2325/pdf_352#page=4) is **no**. Even for a single fixed degree, no additive constant suffices at every girth. BB3 allows a choice of infinitely many girths. See the [separate all-girth proof](all-girths/PROOF.md) for that question.
 
 ## Idea
 

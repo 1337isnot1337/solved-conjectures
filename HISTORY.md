@@ -1,8 +1,8 @@
 # History
 
-## 11 December 2026 — Eze–Jajcay’s fixed-degree cage question (BB2)
+## 11 December 2026 — Eze–Jajcay’s cage questions and the fixed-degree Moore bounds
 
-[The cyclotomic product proof](results/bermond-bollobas-cages/) rules out a constant excess valid for every girth at any fixed degree at least three. For sufficiently large half-girths divisible by 257 the lower bound is exponential. The companion statement covers defect in the bipartite degree–diameter problem. BB3 allows an infinite subsequence of girths and remains open.
+[The all-girth proof](results/bermond-bollobas-cages/all-girths/PROOF.md) rules out bounded excess even on an infinite subsequence for any fixed degree at least three, answering BB3 and giving analogous diameter results. [The progression proof](results/bermond-bollobas-cages/PROOF.md) answers BB2 with an exponential estimate at sufficiently large half-girths divisible by 257. Both are written proofs with finite checks.
 
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 

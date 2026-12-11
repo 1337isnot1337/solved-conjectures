@@ -141,11 +141,11 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 | --- | --- | --- | --- |
 | [Parashar’s regular constituent conjecture](results/parashar-gln-regular-principal-series/) | For every $`n\ge2`$, every $`\ell\ge2`$, every finite commutative local principal ideal ring $`\mathcal{O}_\ell`$, and every torus character $`\chi`$, the principal series representation $`\mathop{\mathrm{Ind}}_B^{\mathrm{GL}_n(\mathcal{O}_\ell)}(\chi)`$ contains a unique irreducible regular constituent, with multiplicity one and an explicit closed-form dimension. | ⬜ Not formalized | [Proof](results/parashar-gln-regular-principal-series/PROOF.md) · [Independent review and prior art](results/parashar-gln-regular-principal-series/REVIEW.md) · [Exact verifier](results/parashar-gln-regular-principal-series/verify.py) |
 
-## Fixed degree and growing girth
+## Fixed-degree Moore bounds
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Eze–Jajcay’s fixed-degree cage question (BB2)](results/bermond-bollobas-cages/) | For each fixed degree at least three the excess over the Moore bound grows exponentially along a progression of even girths. The same bound holds for bipartite diameter defect. | ⬜ Not formalized | [Proof](results/bermond-bollobas-cages/PROOF.md) · [Review](results/bermond-bollobas-cages/SOURCES.md) · [Checks](results/bermond-bollobas-cages/check.py) |
+| [Eze–Jajcay’s cage questions and the fixed-degree Moore bounds](results/bermond-bollobas-cages/) | For every fixed degree at least three, excess tends to infinity with girth, and defect tends to infinity with diameter. An exponential bound holds on a progression. | ⬜ Not formalized | [All girths](results/bermond-bollobas-cages/all-girths/PROOF.md) · [Progression](results/bermond-bollobas-cages/PROOF.md) · [Review](results/bermond-bollobas-cages/all-girths/REVIEW.md) · [Checks](results/bermond-bollobas-cages/all-girths/check.py) |
 
 ## Dense color-critical graphs
 
