@@ -1,5 +1,9 @@
 # History
 
+## 11 December 2026 — Ge–Lê’s polynomial essential-component problem
+
+[One set of any prescribed intermediate density](results/ge-le-essential-components/polynomial.md) retains its density after addition of every finitely generated multiplicative semigroup over a fixed finite field, resolving the polynomial question negatively. [Explicit sparse constructions](results/ge-le-essential-components/) give density gains in vector spaces and the integers. The [single-shift bound](results/ge-le-essential-components/deterministic.md#a-single-shift-suffices) strengthens an earlier result on Erdős #38. The specific integer problem #1146 stays open. [Sources](results/ge-le-essential-components/sources.md) · [Author checks](results/ge-le-essential-components/REVIEW.md).
+
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
