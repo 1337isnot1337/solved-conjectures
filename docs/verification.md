@@ -87,6 +87,10 @@ The first checks the five small minima and 448 interval witnesses through 100,00
 
 Run `python3 results/shiu-harmonic-denominators/check_example.py` to reproduce Shiu’s cancellation interval from 54 through 87 by exact fraction arithmetic. The unbounded multiplicative gaps are proved using prime frequencies and simultaneous approximation. [Proof](../results/shiu-harmonic-denominators/PROOF.md) · [Independent review](../results/shiu-harmonic-denominators/REVIEW.md)
 
+## Erdős’s common-difference discrepancy problem
+
+Run `python3 -I -O -B results/erdos-177-discrepancy/verify.py` to check reduced-fraction intersections, stopped continued-fraction partitions and automatic block correlations. The general conclusions rest on [written proofs](../results/erdos-177-discrepancy/). [Author checks and scope](../results/erdos-177-discrepancy/CHECKS.md)
+
 ## Erdős’s minimum overlap problem
 
 Run `python3 -I -O -B results/erdos-36-minimum-overlap/verify.py` for the pinned prefix certificate and step-profile checks. The convergence and error estimate follow from the [written proof](../results/erdos-36-minimum-overlap/PROOF.md). [Review and data attribution](../results/erdos-36-minimum-overlap/REVIEW.md)
