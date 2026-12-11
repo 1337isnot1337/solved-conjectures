@@ -1,5 +1,9 @@
 # History
 
+## 11 December 2026 — Mauldin’s matrix-ring dimension problem
+
+Answers [Problem 4.6](https://sites.math.unt.edu/~mauldin/papers/no153.pdf#page=6) for all Borel and analytic subrings of the real two-by-two matrices. The dimensions above one are exactly 2, 3 and 4. The [proof](results/mauldin-matrix-subrings/PROOF.md) gives a gap theorem for coordinatewise subrings in any finite dimension. [Sources, self-audit and verification scope](results/mauldin-matrix-subrings/REVIEW.md)
+
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)

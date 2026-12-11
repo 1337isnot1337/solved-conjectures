@@ -212,6 +212,7 @@ STATUS_LABEL_SLUGS = {
     "Feldheim–Feldheim’s weighted tail conjecture": "feldheim-weighted-tail",
     "Hajdu–Sárközy’s shifted-power perturbation conjecture": "hajdu-sarkozy-shifted-power-perturbations",
     "Hajdu–Sárközy’s shifted-product total primitivity conjecture": "hajdu-sarkozy-shifted-products",
+    "Mauldin’s matrix-ring dimension problem": "mauldin-matrix-subrings",
     "Akbari–Ghandehari–Hadian–Mohammadian’s commuting-graph conjecture": "akbari-ghandehari-hadian-mohammadian-commuting-graphs",
     "Micheli–Papikian’s Drinfeld isogeny stabilization conjecture": "micheli-papikian-drinfeld-isogeny-stabilization",
     "Shramov’s p-Jordan exponent conjecture (Kourovka 21.121(b))": "shramov-kourovka-21-121b-p-jordan",

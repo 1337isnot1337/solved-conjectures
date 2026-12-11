@@ -93,6 +93,12 @@ If deleting an edge leaves components of orders $`g\ge h`$, replacing it by a pa
 
 For an internal tree of any topology, separated sums of exterior arm orders identify the internal splits once the decorated arms are recovered. This gives density-one results for independent exterior orders in explicit intervals. [Theorem](docs/research-results/stanley-tree-subdivisions/ARBITRARY-CORE.md) · [Review](docs/research-results/stanley-tree-subdivisions/ARBITRARY-CORE-REVIEW.md)
 
+## Hausdorff dimensions of matrix rings
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Mauldin’s matrix-ring dimension problem](results/mauldin-matrix-subrings/) | The dimensions above one for Borel subrings of the real two-by-two matrices are 2, 3 and 4. An analytic subring of any finite real coordinate product has dimension zero or at least one. | ⬜ Not formalized | [Proof](results/mauldin-matrix-subrings/PROOF.md) · [Sources and self-audit](results/mauldin-matrix-subrings/REVIEW.md) · [Algebra check](results/mauldin-matrix-subrings/check.py) |
+
 ## Commuting graphs of finite matrix rings
 
 | Result | Scope | Lean status | Evidence |
