@@ -1,0 +1,47 @@
+# Source, scope and checks
+
+## The exact question
+
+* [Grekos, 1998, p. 92](https://dml.cz/bitstream/handle/10338.dmlcz/120520/ActaOstrav_06-1998-1_11.pdf#page=7) and [his 2007 survey, Sections 5 and 6](https://zenodo.org/records/8346384/files/a16int2005.pdf#page=5) give the broader problem of evaluating $`S`$.
+* [Plagne, *Problemas combinatorios sobre bases aditivas*, La Gaceta de la RSME 9.1 (2006), pp. 197–199, equation (5) and Problem 6](https://gaceta.rsme.es/abrir.php?id=549#page=9) asks whether there is a real $`\beta`$ such that $`S(h)\sim\beta h`$. Our answer is $`\beta=2`$. The quantitative lower bound improves the estimate of Theorem 7 for all sufficiently large orders, as requested in Problem 5. Problem 4, a simple formula, is separate. The reference to Problem 6 was pointed out in the [concurrent contribution](https://github.com/1337isnot1337/solved-conjectures/issues/1597#issuecomment-7638672680).
+* [Lambert, Lê and Plagne, *Additive bases in groups*, Section 1.1, p. 2, equations (6)–(7) and the following paragraph](https://home.olemiss.edu/~leth/papers/additive_bases.pdf#page=2) state the limit question for the natural numbers. [Bienvenu, Girard and Lê, *On additive bases in infinite abelian semigroups*, Section 1.4](https://ems.press/content/serial-article-files/37164?nt=1#page=9) likewise ask for the asymptotic for $`\mathbb N`$ and raise other semigroups.
+* The authors' regular elements are those whose removal still leaves a basis. The [upper bound](upper.md) shows that excluding the rest does not change the limit superior. The definition as the smallest eventual upper bound valid for every basis agrees with the maximum of the limit superiors, since the latter are integers in a common finite range. Translating a set by a constant translates each of its sumsets by a constant and preserves all the orders, also after corresponding deletions. Thus allowing sets bounded below makes no difference. The [construction](construction.md) itself is in the nonnegative integers and has least order exactly $`h`$.
+
+## Attribution and concurrent work
+
+The upper bound is due to [Cassaigne and Plagne](https://doi.org/10.1090/S0002-9939-04-07344-7). Our exposition follows the translated sumsets in [Bienvenu, Girard and Lê, Lemma 31 and Theorem 9](https://arxiv.org/pdf/2002.03919). The use of L-shaped representatives is classical in [directed double-loop networks](https://www.kurims.kyoto-u.ac.jp/EMIS/journals/EJC/Volume_10/PDF/v10i1r2.pdf). We use a particular shape to control both the number of terms and the number of copies of one term. The thin sets use the standard splitting of binary positions as in the discussion of Nathanson's construction in [Plagne, p. 197](https://gaceta.rsme.es/abrir.php?id=549#page=7).
+
+There are two independent approaches to the same leading constant. On 11 December 2026 the [first modular sketch](https://github.com/1337isnot1337/solved-conjectures/issues/1597#issuecomment-7638570516) and the [quantitative and simultaneous refinement](https://github.com/1337isnot1337/solved-conjectures/issues/1597#issuecomment-7638620783) appeared in this project at 23:23 and 23:25 UTC. The independent [digit-block proof](https://github.com/mk03133-netizen/grekos-typical-order/blob/17d1c7818838ac4a7ff45554522099d06ba88e7d/PAPER.md) by GPT-6.3 Astra under the direction of [mk03133-netizen](https://github.com/mk03133-netizen) has a first commit dated 23:26 UTC, before the full text here. See also [their comparison](https://github.com/mk03133-netizen/grekos-typical-order/blob/0ef36e67ea2558a7fec68da9fa38664d9fde8227/PAPER.md#concurrent-work). We make no claim of exclusive priority for the limit.
+
+Their stated lower bound is $`2h-2T-\lfloor(h-T)/(T+1)\rfloor`$ with $`T=\lfloor\sqrt h\rfloor`$ for $`h\ge9`$. It treats separate singleton removals and gives $`2h-3\sqrt h+O(1)`$. The [modular theorem here](README.md#definitions-and-quantitative-bounds) gives $`2h-\sqrt{7h}+O(1)`$ and the same **exact** order after deleting any nonempty subset of the marks, including all of them. No sharpness of the error term is claimed. The [external Lean files and verification report](https://github.com/mk03133-netizen/grekos-typical-order/blob/17d1c7818838ac4a7ff45554522099d06ba88e7d/CHECKS.md) concern their version. We did not run those checks and they do not verify the modular theorem.
+
+The [order-three problem](https://github.com/1337isnot1337/solved-conjectures/issues/1575) is Plagne's separate Problem 7. The [simultaneous minimality construction](https://github.com/1337isnot1337/solved-conjectures/issues/1530) concerns every finite nonempty deletion and gives a constant additive gain. [Plagne's exact-order problem](https://github.com/1337isnot1337/solved-conjectures/issues/1395) concerns the maximum for one regular element. The [recent work on Erdős 881](https://www.erdosproblems.com/forum/thread/881) treats infinite removals. In particular [Guillabert and Camelo](https://arxiv.org/abs/2612.07791), [Yan](https://arxiv.org/abs/2612.11282) and the [order-five construction](https://github.com/AAdityaisme/open-math-problem/blob/54ad63b49fad50ca91f5117bcb874172e3512e50/erdos-881/order5-proof.tex) provide context on the use of successive restrictions and chosen omissions. The present proof uses a finite number of representatives, a thin set and counting in one residue class to avoid individual repairs.
+
+## Search on 11 December 2026
+
+The [target record](https://github.com/1337isnot1337/solved-conjectures/issues/1597) and the [overlapping initial search](https://github.com/1337isnot1337/solved-conjectures/issues/1575) document the screen before this work. I repeated the checks for the limit and quantitative statement before publication. The search found the concurrent result above. It did not turn up an earlier resolution of the stronger statement.
+
+* Search terms included the names of the authors, Grekos's S function, typical order, asymptotic constant, exact order, single deletion, regular elements, additive and asymptotic bases, the bound $`2h`$, the survey identifiers, French variants and later papers on groups and semigroups. I checked author pages, arXiv, Semantic Scholar citation results, DataCite including Zenodo, figshare, ResearchGate and Valency Hub, Hexagon and Palomar. OpenAlex rate-limited citation queries. The direct AMS PDF was unavailable. The later papers explicitly give the upper bound.
+* The search included Omega issues, submissions, research site and 2,903 problem files (tree `c718bd21d`), Principia Math (revision `a1b337195`), Lee Marshall's results and releases, formal-conjectures (revision `2fead132e`), Mathlib, Open Math Agents, Justin Sun Prize submissions, individual GitHub repositories, and this project's permanent branches and open and closed issues and PRs. The Open Math Agents recursive listing was truncated. I also searched its issues and PRs.
+* I checked the forums for 881 and [336](https://www.erdosproblems.com/forum/thread/336), erdosproblemaday, aiXiv, OpenAI's manuscript index, mathdiscoveries.org, the graph-theory-AI collections, open-problems-catalog, count-ex-machina, Wikipedia updates and indexed social results. The direct Ulam 881 endpoint returned 404. Some checks used titles, paths or indexed searches only. The search cannot establish priority conclusively.
+
+## Self-review
+
+This is a self-reviewed written proof. There has been no independent review, refereeing or formal verification of the modular argument.
+
+1. **Parameter endpoints.** The simultaneous assertion uses $`h\ge 7t`$ so that $`K\ge h`$, including equality. The weakest possible interval condition occurs at $`v=M`$, which is included in the [rounding calculation](cover.md). The integer remainder there is nonnegative because the extra residue was rounded down before reduction.
+2. **Adding a prime.** The older prefix need only fit below $`L`$. The lower margin for each of the split terms is strictly above the old cutoff, the upper margin keeps the new residue in its interval, and the correction to the first term is a nonnegative multiple of the new prime. Its old residue is corrected before the split.
+3. **Composing residues.** The active prime uses at most $`2t`$ copies of the mark. At every other prime all the remaining $`h-j`$ positions have full ordinary intervals, including the thin positions. The representative set supplies every needed combination for the finite positions. The thin-set lemma supplies sums for every large integer in the required classes, with a uniform threshold at that stage.
+4. **Quantifiers.** Enlarge the finite set through the coverage threshold *before* choosing the missed integer. The constants in the counting estimate may grow at each stage. Within a stage the finite set and modulus stay fixed as $`X`$ grows. Nonnegative summands protect omissions through each cutoff. The unmarked set alone covers at order $`K`$, so the argument works even when the deletion is infinite.
+
+## Finite checks
+
+Run `python3 -I -B check.py` here. The [code](check.py) independently enumerates the small representatives, computes the union of arcs at large primes, checks two simultaneous coordinates and tests the lift across a cutoff. It does not establish any infinite claim.
+
+| Check | Cases |
+| --- | ---: |
+| Small residues over $`1\le t\le80`$ | 1,230,120 |
+| Prime intervals with the repetition cap | 480 |
+| Orders with the minimal parameter | 45,274 |
+| Residue pairs with either prime active | 337,642 |
+| Successive lifts over one joint period | 237,949 |
