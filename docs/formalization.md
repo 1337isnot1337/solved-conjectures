@@ -1,5 +1,9 @@
 # Full formalization campaign
 
+## Liang’s slice-period conjecture
+
+Complete for the fixed-heap-two slice, on the definitions of the Prove2Me mission. `Rb_box` checks a packed outcome table on a 3 × 32 × 32 box with `decide +kernel`; shift lemmas and induction on the number of counters extend it to all heap sizes. Contributed by [@Jaaaayden](https://github.com/Jaaaayden); the proof was found by Claude Opus 5.5. [Lean scope and receipt](../results/liang-slice-period/README.md#lean-verification)
+
 ## Féray’s conjugate-power word-measure conjectures
 
 For every finite symmetric group, Lean counts the ordered input pairs yielding each pair of factors of Féray’s word when the conjugacy class of στ is fixed. It also proves the exponential cycle moment in every degree. For positive degree, Lean bounds the probability under uniform ordered inputs that the square or the conjugate exceeds its cycle cutoff. The character estimates, parity-coset averaging, cycle limits and sharp total-variation rate remain in the written argument. [Theorem statements and independent review](../results/feray-conjugate-power-word/FORMALIZATION.md).

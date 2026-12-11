@@ -1,5 +1,9 @@
 # Lean verification status
 
+## Liang’s slice-period conjecture
+
+Complete for the written theorem on the slice of 0.3102 with one heap fixed at two. `LiangSlicePeriod.bulk_formula_and_failure` proves the outcome formula for `m ≥ 12` and the unbounded family contradicting period five, and `LiangSlicePeriod.exact_periods` the least periods 4 and 5. The one-module closure passed strict compilation, the all-owned axiom audit and stock-kernel replay. The all-three-heap supplement is not formalized. [Lean scope](../results/liang-slice-period/README.md#lean-verification) · [Receipt](../results/liang-slice-period/verification/receipt.json)
+
 ## Bressoud–Goulden’s unimodality conjecture
 
 Complete for the disproof of the conjecture as stated, which asserts unimodality for both statistics. `BressoudGoulden.main` proves `¬ BressoudGoulden.Conjecture` from the explicit tournament on five vertices, with the cardinality 1680 and the three coefficients 234, 232, 234 evaluated by the kernel on a duplicate-free enumeration of the words. `BressoudGoulden.family_not_unimodal`, `family_coeff_diff` and `family_coeff_symm` prove Proposition 4 symbolically for every $`m\ge4`$. The four-module closure passed strict compilation, the all-owned axiom audit and stock-kernel replay. Unimodality for the major index alone is neither proved nor refuted. [Lean scope](../results/bressoud-goulden-unimodality/README.md#lean-verification) · [Receipt](../results/bressoud-goulden-unimodality/verification/receipt.json).
@@ -459,7 +463,7 @@ proofs are documented separately in the catalogue and result package.
 | Misère Domination Game | Not formalized | The [written proof](../results/misere-domination-game/PROOF.md) gives exact congruences for paths and cycles and solves impartial misère octal 0.337. [Independent game checker](../results/misere-domination-game/verify.py). |
 | Plambeck–Siegel infinite quotient conjecture for 0.3312 | Not formalized | [Written transfer proof](../results/plambeck-siegel-03312/PROOF.md) and [exact recurrence certificate](../results/plambeck-siegel-03312/verify.py) prove infinitude. |
 | Liang’s 0.3123 slice problem | Not formalized | [Written transfer proof](../results/liang-03123-slice/PROOF.md) and [exact certificate](../results/liang-03123-slice/verify.py) solve Open Problem 6.2. |
-| Liang’s slice-period conjecture | Not formalized | [Exact transfer proof](../results/liang-slice-period/PROOF.md) and [certificate](../results/liang-slice-period/check.py) refute Conjecture 4.3 with an unbounded family. |
+| Liang’s slice-period conjecture | Complete | Lean proves the slice formula for a fixed heap of two, the unbounded family contradicting period five, and the least periods 4 and 5. The all-three-heap supplement is not formalized. [Lean scope and receipt](../results/liang-slice-period/README.md#lean-verification). |
 | Builder–Blocker general position complexity conjecture | Not formalized | The [written proof](../results/builder-blocker-general-position-complexity/PROOF.md) establishes PSPACE-completeness for both starters at diameter two. [Exact minimax checker](../results/builder-blocker-general-position-complexity/verify.py). |
 | Permutation digraph general position conjecture | Not formalized | The [written proof](../results/permutation-digraph-general-position/PROOF.md) refutes equality on the entire stated parameter range. [Directed-distance checker](../results/permutation-digraph-general-position/verify.py). |
 | General position number of oriented trees | Not formalized | The [written proof](../results/general-position-oriented-trees/PROOF.md) gives a chain-partition formula and a linear-time recurrence. [Independent checker](../results/general-position-oriented-trees/verify.py). |
