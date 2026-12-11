@@ -107,6 +107,73 @@ In particular the first missing configuration is the one with a
 triangle supporting children on both of its new vertices, as in
 [Alkasasbeh et al., Type (k)](https://arxiv.org/pdf/2006.16396v2#page=23).
 
+## Both forms and an exact recurrence
+
+With both forms, use the [path criterion](construction.md).
+It also gives a coefficient formula with $`R`$ in (1) replaced by a
+new series $`M`$. Here are the recurrences, including a derivation.
+Write $`P(X)=(X(z)^2+X(z^2))/2`$ for the unordered pair and
+$`E(X)=\exp(\sum_{j\ge1}X(z^j)/j)`$ for the multiset.
+
+Orient each path toward a private corner at its last triangle.
+A triangle sends one arrow to a neighbour through a corner of
+incidence two, or finishes at a private corner. At most one arrow
+may arrive. Two opposite arrows on one link are forbidden and a
+longer directed cycle is impossible in the incidence tree. Thus
+these are exactly the path conditions.
+
+Consider a triangle with its two child corners and all descendants.
+Classify it according to the possibilities at the link to its
+parent, assuming the link exists.
+
+* $`A`$ can receive an arrow from the parent. It can then also
+  stand alone, by deleting the incoming arrow.
+* $`B`$ can stand alone but cannot receive an arrow.
+* $`C`$ must send an arrow to the parent.
+
+Discard impossible subtrees. At a child corner with no triangles
+below, the current triangle can finish. With one triangle below
+of type $`A`$, it can send an arrow down. These options form class
+$`O=1+A`$. A single triangle of type $`C`$ forces an incoming arrow.
+With two or more triangles below there is no link at that corner,
+so all must stand alone. The neutral corners, including the single
+triangle of type $`B`$, therefore have series $`N=M-O`$, where
+$`M=E(A+B)`$. This $`M`$ counts exactly the valid structures at an
+ordinary vane corner because no arrow can pass between a pendant
+and the vane.
+
+Classifying by the two child corners gives
+
+```math
+\begin{aligned}
+ A&=z(P(O)+ON),
+ \\ B&=zOC,
+ \\ C&=z(P(N)+NC),
+ \\ O&=1+A,\qquad M=E(A+B),\qquad N=M-O .
+\end{aligned}
+```
+
+Indeed a corner in $`O`$ permits finishing or sending downwards.
+When such a corner exists, the other one either forces an incoming arrow
+(type $`B`$) or leaves room to receive one from the parent (type $`A`$).
+Without a corner in $`O`$ the triangle must send upwards (type $`C`$).
+Two forced incoming arrows are impossible. These classes count
+subtree **types**, without counting a choice of orientation.
+The initial factor $`z`$ counts the current triangle, so the equations
+determine all coefficients successively.
+
+Substitution of $`M`$ into (1) gives the stable counts for pivoting
+with both forms. For $`m=0,\ldots,10`$ they are
+
+```math
+ 1,1,4,11,38,118,404,1346,4639,15977,55787.
+```
+
+Thus five is the first pendant count with a configuration that
+cannot be realized by the two forms even after adding arbitrarily
+many vanes. The [finite check](check.py) also tests the paths
+directly on the configurations grown one triangle at a time.
+
 ## Pivot coverage within this family
 
 Even among the stable configurations, the proportion that pivoting

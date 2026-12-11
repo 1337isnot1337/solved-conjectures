@@ -1,68 +1,116 @@
-# Which configurations work with standard pivots?
+# Exactly which pendant configurations can be pivoted?
 
-The [linear bound](linear.md) gives a smaller size requirement for
-general labellings. The point here is control over the operation
-at each triangle. For standard pivots it gives an exact test.
+Fix a configuration of $`m\ge1`$ pendant triangles and allow any number
+of extra empty vanes at its hub. The [linear bound](linear.md) works
+for **all** configurations with general translations. This page
+characterizes configurations that work with the narrower
+[pivot rules](proof.md).
 
-## Theorem
+## The two criteria
 
-Let $`m\ge1`$ and let $`b`$ be the least integer with $`9^b\ge 2m+1`$.
-Take **any** triangular cactus with $`n`$ triangles and a vertex incident
-with $`n-m`$ triangles. Put
+Call a corner private if it belongs to just one triangle. Test the
+pendant triangles by the following rule.
+
+> Partition them into paths. Consecutive triangles on each path
+> must meet at a corner belonging to exactly those two triangles.
+> An end triangle of each path must have a private corner.
+> A singleton is allowed if it has a private corner.
+
+The paths partition triangles. Other corners may be shared between
+paths. The test only uses the graph.
+
+**Theorem.** The test is necessary and sufficient for pivot labellings
+using both base forms at all sufficiently large orders. It is also
+equivalent to existence at arbitrarily large orders. With the standard
+first form alone, the criterion is that each pendant triangle has a
+private corner. In both cases the chosen pivots can be made pairwise
+compatible in the sense of [Dyer et al., Definition 2.9](https://ajc.maths.uq.edu.au/pdf/53/ajc_v53_p151.pdf#page=6).
+
+Necessity holds at any order with zero at the hub. In particular
+the [large hub argument](proof.md) applies for $`n\ge\max(4m,12)`$.
+For sufficiency take $`h_0`$ to be the least power of nine at least
+$`2m+1`$. Put
 
 ```math
- K=\frac{3\cdot9^{b+m}-1}{2}.
+ K=(h_0\,9^m-1)/2 .
 ```
 
-Rosa's predicted labelling exists for $`n=K`$ and for every
-$`n\ge3K+1`$. It is graceful for $`n\equiv0,1\pmod4`$ and near graceful
-for $`n\equiv2,3\pmod4`$.
+The method works at $`n=K`$ and at every $`n\ge3K+1`$.
 
-In particular one can fix any finite triangular cactus and any vertex
-of it, then attach arbitrarily many extra triangles at that vertex.
-All sufficiently large orders work, including both near-graceful
-residue classes. The bound is exponential in the number of triangles
-away from the chosen vertex. It gives no such conclusion for general
-cacti with few triangles at every vertex.
+## 1. Why a path is necessary
 
-The construction uses the two base triples of
-[Dyer, Payne, Shalaby and Wicks](https://ajc.maths.uq.edu.au/pdf/53/ajc_v53_p151.pdf)
-and also translations by a previous label. Such translations go beyond
-the pivot rules, as in [Alkasasbeh, Dyer and Shalaby, p. 23](https://arxiv.org/pdf/2006.16396v2#page=23).
-The new step here is to reserve a pair at the preceding scale. Its
-other base triple frees exactly the label needed at a low attachment.
+When the hub gets zero, the vanes are exactly the unshifted triples.
+Every pendant triple of index $`i`$ uses the small label $`i`$. If this
+is shared, the other occurrence can only be $`2j`$ on a second-form
+pivot with $`j=i/2`$. It cannot be on a vane. Draw an arrow to that
+pivot. Each triangle has at most one outgoing and at most one
+incoming arrow. Indices strictly decrease along arrows, so the
+components are paths. The last index on each path gives a private
+corner. With the first form alone there are no arrows.
 
-## 1. A Skolem sequence with prescribed pairs
+## 2. A supply of pairs
 
-First construct a Skolem sequence of order $`K`$. Index its positions
-from the right. Thus a position of distance $`d`$ means the position
-$`2K+1-d`$ in ordinary numbering, for $`1\le d\le2K`$. Put
+For sufficiency, orient the paths toward a chosen private corner
+at the last triangle. We will use indices that halve along the path.
+The main difficulty is that the attachment to the previously
+labelled graph can be anywhere on a path.
+
+Build an ordinary Skolem prefix of order $`K`$. Measure positions
+from its right end using distances $`1,\ldots,2K`$. Distance $`d`$
+stands for position $`2K+1-d`$ and high label
 
 ```math
  H(d)=n+2K+1-d .
 ```
 
-A pair of distances $`A>B`$ gives index $`i=A-B`$ and the base triple
-$`\{0,H(A),H(B)\}`$. Replacing this by $`\{0,i,H(B)\}`$ gives the
-same differences $`i,H(A),H(B)`$.
-
-For each $`\ell=1,3,9,\ldots,9^{b+m}`$ take a permutation $`\pi`$ of
-$`0,\ldots,\ell-1`$ for which the displacements $`u-\pi(u)`$ run through
-the centred interval $`[-(\ell-1)/2,(\ell-1)/2]`$ once. Match
+A pair of distances $`A>B`$ has index $`i=A-B`$. Its two unshifted
+triples and corresponding pivots are
 
 ```math
- A=2\ell+u,\quad B=\ell+\pi(u),\quad i=\ell+u-\pi(u).
+\begin{array}{c|c}
+ \text{unshifted} & \text{pivoted}
+ \\ \{0,H(A),H(B)\} & \{i,H(B),H(B-i)\}
+ \\ \{0,i,H(B)\} & \{i,2i,H(B-i)\}.
+\end{array}
+```
+
+Every entry in this table has the same three edge differences.
+We only pivot when $`B-i\ge1`$.
+
+Take one segment for each power of three $`\ell`$ from 1 through
+$`(2K+1)/3`$. The segments can be placed in **any order** in the
+distance numbering. A segment starting after $`c`$ distances uses
+
+```math
+ B=c+1+v,\qquad A=c+1+\ell+u,\qquad i=\ell+u-v,
+ \qquad 0\le v\lt\ell.
 \tag{1}
 ```
 
-This covers exactly the distances $`\ell,\ldots,3\ell-1`$ and the
-indices $`(\ell+1)/2,\ldots,(3\ell-1)/2`$. Both intervals concatenate
-without gaps, so we obtain all $`2K`$ positions and all $`K`$ indices.
+Here $`u`$ is a permutation of $`v`$ whose displacements $`u-v`$ run
+through the centred interval of radius $`(\ell-1)/2`$ once. The segment
+then uses all distances from $`c+1`$ to $`c+2\ell`$ and all indices from
+$`(\ell+1)/2`$ to $`(3\ell-1)/2`$. The index intervals fit together
+because the segment lengths are successive powers of three.
 
-For a power of nine we may prescribe a single fixed point $`d`$ of
-$`\pi`$ anywhere from $`0`$ to $`\ell-1`$. For length nine the following
-rows give the images in order. For the other four fixed points
-conjugate by $`x\mapsto 8-x`$.
+The default permutation is $`u=(2v+1)\bmod\ell`$. At $`v<(\ell-1)/2`$
+it gives $`i=\ell+v+1`$, and from $`v=(\ell-1)/2`$ onward it gives
+$`i=v+1`$. Thus the shifted endpoint has distance
+
+```math
+ B-i=\begin{cases}
+    c-\ell & i>\ell,
+    \\ c & i\le\ell .
+ \end{cases}
+\tag{2}
+```
+
+## 3. One prescribed position
+
+We will also need a permutation with centred displacements fixing
+one specified point $`d`$ on $`0,\ldots,h-1`$, where $`h`$ is a power
+of nine. For length nine the rows below give the images in order.
+For the other four fixed points conjugate by $`x\mapsto8-x`$.
 
 | Fixed point | Images |
 | --- | --- |
@@ -72,126 +120,130 @@ conjugate by $`x\mapsto 8-x`$.
 | 3 | 1, 0, 5, 3, 8, 7, 2, 4, 6 |
 | 4 | 1, 3, 0, 7, 4, 8, 2, 6, 5 |
 
-Use a separate permutation on each base-nine digit, fixing the
-corresponding digit of $`d`$. The differences are the balanced
-base-nine expansions with digits $`-4,\ldots,4`$. These run through the
-required interval without repetition, by reduction modulo nine and
-induction. At $`\ell=1`$ use the identity. At any other power of three
-where no fixed point is needed one can use the ternary digit
-permutation with images $`0,2,1`$, by the same argument.
+Apply a separate row to each base-nine digit, fixing the corresponding
+digit of $`d`$. The displacements have balanced digits $`-4,\ldots,4`$.
+Reduction modulo nine and induction show that they fill the centred
+interval once. Denote this permutation by $`\pi`$.
 
-## 2. Start the occupied vanes
-
-Call the chosen vertex the hub and label it $`0`$. The $`n-m`$ triangles
-through it are the vanes. Orient the incidence tree away from the hub.
-A vane with any descendants is occupied. There are at most $`m`$ occupied
-vanes. Each of the remaining $`m`$ triangles attaches at a single
-previous vertex and introduces two new vertices. Order these
-triangles with each parent before its children.
-
-Use distinct ordinary base triples $`\{0,H(A),H(B)\}`$ for the occupied
-vanes from the scales $`\ell<9^b`$. There are $`(9^b-1)/2\ge m`$ such
-pairs. Delay the empty vanes until the end.
-
-For step $`j=1,\ldots,m`$ set $`\ell=9^{b+j}`$. Use the scale $`\ell`$ for
-the new triangle and reserve $`\ell/3`$ for a possible auxiliary pair.
-Before the step all previously assigned high labels $`H(d)`$ have
-$`d<\ell/3`$. All previously assigned positive low labels are smaller
-than $`\ell/6`$. These facts hold at the start. The updates below
-assign distances below $`3\ell`$ and positive low labels below
-$`3\ell/2`$, which gives precisely the bounds for the next step.
-All high labels exceed $`n`$ and all low labels are at most $`K`$.
-
-## 3. Two attachment operations
-
-**At $`H(d)`$.** Fix $`d`$ in (1) at scale $`\ell`$, so
-$`A=2\ell+d`$, $`B=\ell+d`$, $`i=\ell`$. Translate its first base triple
-by $`\ell`$. The result is
+Suppose a segment of size $`hL`$, with $`L`$ a power of three
+possibly equal to 1, starts at $`c=h-1`$. Use
 
 ```math
- \{\ell,H(\ell+d),H(d)\}.
+ v=hV+x,\qquad
+ u=h((2V+1)\bmod L)+\pi(x).
+\tag{3}
 ```
 
-The old label $`H(d)`$ is the attachment. The other two labels are
-fresh. This is an ordinary pivot. The high label $`H(2\ell+d)`$ is
-left unused. No auxiliary pair is needed.
-
-**At a positive low label $`L`$.** Put $`R=\ell-L`$. Since
-$`0\lt L<\ell/6`$, we have $`2\ell/3\le R\le\ell-1`$. In the reserved
-scale $`\ell/3`$ the value $`R`$ occurs exactly once as the larger
-distance $`A`$ of a pair. Denote its partner by $`B_*`$ and its index
-by $`i_*=R-B_*`$. For this pair use the alternative base triple
+Here $`0\le V\lt L`$ and $`0\le x\lt h`$. This product permutation
+has centred displacements, by the same argument with the two
+digit ranges. If $`3L/4<w\le L`$, put $`V=w-1`$ and $`x=d`$.
+The high digit of $`u`$ is $`2w-1-L`$. Consequently
 
 ```math
- \{0,i_*,H(B_*)\}
+ i=wh,\qquad B=wh+d,\qquad B-i=d .
+\tag{4}
 ```
 
-as an empty vane. This frees the high label $`H(R)`$. Now fix $`0`$ at
-scale $`\ell`$, so that $`A=2\ell`$, $`B=\ell`$, $`i=\ell`$. Translate its
-alternative base triple by $`L`$ to obtain
+This puts the shifted endpoint at the old vertex $`H(d)`$.
+
+## 4. Build one whole path at a time
+
+Initially label the hub zero. Give each occupied vane a first-form
+unshifted triple from the segments smaller than $`h_0`$. There are
+$`(h_0-1)/2\ge m`$ pairs available and at most $`m`$ such vanes.
+Keep the empty vanes for later use.
+
+In the incidence tree, contract each path together with its joining
+corners. Each such connected part has a unique connection toward
+the hub. Process these parts in outward order. At the time we add
+one path, precisely one of its corners is old. All old corners
+available for future attachments have high labels, since small
+labels on earlier paths are private or reserved for their two
+consecutive triangles.
+
+Suppose the path has $`r`$ triangles, the old corner has label $`H(d)`$,
+and the next unused segment size is $`h`$, a power of nine. So far
+$`h-1`$ distances have been used and $`1\le d\le h-1`$. Use the next
+$`2r`$ sizes
 
 ```math
- \{L,L+\ell,H(R)\},
+ h,3h,\ldots,3^{2r-1}h
 ```
 
-since $`H(\ell)+L=H(R)`$. The two new low labels obey
+in an order to be specified. The next stage will begin with
+$`9^r h`$, as required by the formula for $`K`$.
+
+Let $`s`$ be the number of triangles **after** the one with the old
+corner, in the directed path. Set
 
 ```math
- \ell/6\lt i_*<\ell/2,\qquad \ell\lt L+\ell<3\ell/2 .
+ L=\begin{cases}9 & s=1,\\3^s & s\ne1,\end{cases}
+ \qquad w=2^s\lfloor L/2^s\rfloor.
 ```
 
-They are distinct and larger than every previous low label. The two
-new high labels $`H(B_*)`$ and $`H(R)`$ come from the same previously
-untouched pair, and are different. The current pair's two original
-high positions will never be needed. Either new vertex of the
-attached triangle may receive further children.
+Then $`3L/4<w\le L`$. For $`s=0,1,2,3`$ this follows directly,
+and for $`s\ge4`$ use $`2^s<L/4`$. Assign index $`wh`$ to the triangle
+at the old corner, doubling backwards and halving forwards. All
+indices are integral multiples of $`h`$. Put the segment of size
+$`hL`$ first, with (3). Formula (4) supplies the required attachment.
+This is the only assigned index in this segment. Its double is
+above the segment's range, while a half, if needed, is below it.
 
-These steps prove the induction and preserve injectivity. In
-particular, a new high label, as opposed to a repeated attachment
-label, always comes from a position of a pair being consumed at that
-step. Thus no unused pair has lost a high label. All unused pairs
-can now supply ordinary empty vanes. Precisely $`m`$ pairs have supplied
-non-hub triangles, and the other $`K-m`$ have supplied vanes. There
-are enough empty vanes for all the auxiliary pairs because we assign
-only distinct pairs among those $`K-m`$.
+**Placing the other segments.** All assigned indices fit within
+the first $`r+1`$ sizes. Indeed the target segment has exponent
+$`s`$ relative to $`h`$, or exponent two if $`s=1`$. Each doubling can
+increase the exponent by at most one, and there are $`r-1-s`$
+doublings. The smallest assigned index is at least $`h`$.
+There are at most $`r-1`$ other sizes containing assigned indices.
+Precede each of them by a distinct one of the last $`r-1`$ sizes,
+larger than every size containing an assigned index. Place these
+two-segment units after the first segment, then place all remaining
+sizes. Use the default permutation throughout these other segments.
 
-## 4. Complete the range of orders
+If a segment of size $`\ell`$ starts after $`c`$ distances, preceded
+as above by size $`D>\ell`$, (2) puts every required shifted endpoint
+in the interval $`[c-D+1,c]`$ of larger distances $`A`$ of that preceding
+segment. At most two assigned indices can occur in size $`\ell`$,
+since they grow by factors of two in an interval of ratio less than
+three. If there are two, they lie on opposite sides of the split
+$`i\le\ell`$ and $`i>\ell`$, so the endpoints are different. Across
+segments the preceding intervals are disjoint.
 
-For $`n=K`$ we are done. Every operation preserves the differences and
-$`K\equiv1\pmod4`$. For $`n\ge3K+1`$ let $`t=n-K`$, $`D=K+1`$. Append a
-Langford sequence of defect $`D`$ on $`t`$ pairs to the existing Skolem
-sequence. We use the existence theorem of
-[Simpson (1983)](https://www.sciencedirect.com/science/article/pii/0012365X83900080)
-as stated in [Dyer et al., Theorem 2.2](https://ajc.maths.uq.edu.au/pdf/53/ajc_v53_p151.pdf#page=7).
+For each such endpoint, take the unique pair in the preceding
+segment with that larger distance. Use the second **unshifted** form
+on an empty vane. This releases the requested high label and uses
+the pair's own small index, disjoint from all path indices.
 
-Here $`D`$ is even and $`t\ge2D-1`$. For $`n\equiv0,1\pmod4`$ one has
-$`t\equiv3,0\pmod4`$, so an ordinary Langford sequence exists. For
-$`n\equiv2,3\pmod4`$ one has $`t\equiv1,2\pmod4`$, and the numerical
-condition $`t(t-2D+1)+2\ge0`$ for the hooked sequence also holds.
-This adds the indices $`K+1,\ldots,n`$. Use each appended pair
-$`(a_i,b_i)`$ in the combined numbering as an empty vane with labels
-$`\{0,n+a_i,n+b_i\}`$. Its high labels exceed $`n+2K`$.
+**Gluing the path.** Give the first triangle the first pivoted form
+and every subsequent triangle the second pivoted form. Consecutive
+triangles then share exactly the prescribed small label, since the
+next index is half the previous one. Put the final small label at
+the chosen private corner. The old corner gets the high label from
+(4), whether the attaching triangle is first, internal or last.
+The first triangle has one additional high label $`H(B)`$ from its
+own pair. All other new high labels have just been released. Assign
+the remaining high labels to the remaining corners in their triangles.
+No joining corner is used again.
 
-The indices give the differences $`1,\ldots,n`$. The positions give
-$`n+1,\ldots,3n`$ in the ordinary case, with $`3n`$ replaced by $`3n+1`$
-in the hooked case. All labels are in the allowed range. This proves
-the theorem.
+This preserves injectivity. A new high position always belongs to
+a pair used at that stage. No shifted endpoint uses the larger
+distance $`A`$ of another pivoted pair, establishing compatibility
+also across stages. For the first form alone, take singleton paths.
+Then no other segments contain assigned indices and no second-form
+triples are needed.
 
-## 5. When ordinary pivots suffice
+## 5. Complete the labelling
 
-Consider just the standard first form $`\{0,n+a_i,n+b_i\}`$ and
-its translate by $`i`$. For a fixed configuration the following
-criterion is necessary and sufficient at all sufficiently large
-orders. No position for label zero need be specified.
+Exactly $`m`$ pairs have supplied pendants. Every unused pair gives
+an empty vane by the first unshifted form. All high positions on it
+are free, so this operation uses exactly the available vanes,
+including those already set aside for the second unshifted form.
 
-> Every pendant triangle has a vertex in no other triangle.
-
-For $`n\ge\max(24,4m)`$ the [large hub argument](proof.md)
-forces the hub to be zero. With this assignment necessity holds
-at every order because the label $`i`$ of a pivot
-cannot occur on any other triple in this version. For sufficiency,
-in each pendant triangle give the low label to a vertex in no other
-triangle. Such a vertex must be one of the two introduced vertices.
-All attachments are now at high labels, so step 3 uses only ordinary
-pivots. This criterion concerns the standard form. The
-[upper bound on coverage](proof.md) allows both base forms.
+At $`n=K`$ this finishes an ordinary Skolem sequence, with
+$`K\equiv0\pmod4`$. For $`n\ge3K+1`$, append a Langford sequence with
+$`n-K`$ pairs and defect $`K+1`$. The [same extension theorem and
+residue check](linear.md) apply with $`t=K`$. Each appended pair
+contributes a first-form empty vane with high positions beyond the
+prefix. All shifted positions were within the prefix, hence valid
+also in the hooked case. The differences are exactly those in
+[Rosa's prediction](proof.md). This proves both criteria.

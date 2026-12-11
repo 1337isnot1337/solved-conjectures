@@ -23,13 +23,15 @@ treat the three questions together.
   $`i`$. The two base forms on pp. 158–159 and 160 both appear in the
   [coverage proof](proof.md). Allowing the choice separately for every
   index, without requiring compatibility, only strengthens the upper
-  bound. In the [exact criterion](construction.md) the standard form
-  has two high labels before translation.
+  bound. The positive results for both forms use this explicit choice
+  at each index and achieve pairwise compatibility. The
+  [exact criteria](construction.md) treat the standard form on its
+  own separately. It has two high labels before translation.
 * Question 2 attributes pivots to windmills. Definitions 2.5 and 2.8
   and Corollary 4.2 distinguish pendant triangles on the graph from
   the indices used to make them. At exactly $`n/4`$ pendants the
-  example misses every pivot construction, even when the sequence may
-  have more pivots. This answers the coverage question for graphs
+  example for $`n\ge20`$ misses every pivot construction, even when
+  the sequence may have more pivots. This answers the coverage question for graphs
   without presupposing their realizability. If realizability is built
   into the set to be covered, the question changes as noted in the
   [statement](proof.md).
@@ -116,9 +118,9 @@ rule out differently worded results.
    is at $`i/2`$. This is why the obstruction uses incidence three.
    At a high label, the surviving position, the shifted endpoint
    and the possible doubled index must all be counted. The
-   [hub proof](proof.md) treats the last case separately. At
-   $`n=24,m=6`$ the construction already has a triangle with each
-   corner in three triangles.
+   [hub proof](proof.md) treats the last case separately. The
+   obstruction at $`n=20,m=5`$ uses an additional restriction. The
+   small label cannot be shared with an unshifted vane.
 2. In the marked series the correction for the root is a single
    monomial. Equal-sized descendant patterns cannot nest. The
    labelled convention weights rooted types by reciprocal
@@ -133,24 +135,46 @@ rule out differently worded results.
    A previously assigned auxiliary index can block a low child,
    just as a previously assigned low child can block a new auxiliary
    index. Both are charged to the same set of used low labels.
-4. The [separate pivot construction](construction.md) uses the
-   alternative base triple only on a previously untouched pair.
-   The factor of nine between successive scales separates all
-   previous labels from the newly assigned ones. The coordinate
-   used to attach at a high label may already be present by design.
-   The other two coordinates must be new. The Langford suffix
-   begins beyond the entire prefix in both constructions.
+4. In the [path construction](construction.md), if a triangle is
+   joined by a small label to the next, the indices halve. There is
+   at most one incoming arrow and the last small label is private.
+   Conversely the construction handles an attachment at **any**
+   triangle of such a path, including an interior one. The exceptional
+   choice $`L=9`$ when $`s=1`$ ensures no other selected index uses
+   the segment prescribing the old corner. Each other selected
+   segment has a larger unused predecessor. Every required release
+   there is a distinct left position of an unshifted pair. Old high
+   labels come from positions of unshifted pairs or right positions
+   of pivots. None uses a left position of a pivot, so later
+   attachments also respect pivot compatibility.
+5. The [recurrence for both forms](classification.md) counts each
+   rooted type once. Being able to receive an arrow implies being
+   able to stand alone, and the remaining cases are split according
+   to whether an outgoing arrow to the parent is essential. The
+   independent direct test may always stop at a private corner. If
+   an orientation continued from there, deleting that outgoing
+   arrow would preserve the conditions.
 
 ## Finite verification
 
 The [first script](check.py) checks the digit permutations, the
-coefficient tables and all 6,719 stable configurations with one
-through eight pendants. It grows configurations by individual
-attachments, reconstructs the incidence structure and tests the
-changed labelled triples against their original differences. It
-expands every pair in the exponential construction through three
-pendants. The configurations using only standard pivots are counted
-separately and compared with the rooted tree formula.
+coefficient tables and all 23,261 stable configurations with one
+through nine pendants. It grows configurations by individual
+attachments and searches for paths directly. It compares all three
+counts with the generating functions. For every successful path test
+it constructs the prescribed pairs, reconstructs the incidence
+structure and tests the changed labelled triples against their
+original differences. Through three pendants it also expands all
+the unused pairs and verifies the entire labelling.
+
+Only the [small-order supplement](proof.md) to Question 2 relies
+on computation. The script decodes all 54 witnesses for $`m=1,2,3,4`$,
+checks every edge difference and compares the resulting rooted types
+with the complete sets grown above. For the reading requiring exactly
+$`m`$ available pivots, it also checks $`m=1`$ and exhausts the possible
+completions for the specified counterexamples at $`m=2,3,4`$. These
+checks concern the two specified pivot forms, with the choice made
+at each index. They do not rule out other ways to label the graphs.
 
 The [linear checker](check_linear.py) tests the candidate sets for
 every allowed coordinate at each tested size and verifies 6,767
@@ -159,5 +183,4 @@ the 6,719 configurations. For one, two and three pendants it also
 tests the next three orders, covering every residue class. The
 additional suffix data specify changes to left endpoints. The
 script verifies every position, index and hook before using those
-data. No finite test is needed as a substitute for a general step
-of the proofs.
+data.

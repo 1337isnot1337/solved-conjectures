@@ -25,7 +25,7 @@ $`1,\ldots,3n-1,3n+1`$.
    The result holds also when counting graphs on a fixed labelled
    vertex set.
 2. **No collection of sequences suffices.** For every $`n=4m`$ with
-   $`m\ge6`$ there is a Dutch windmill of order $`n`$ with exactly $`n/4`$
+   $`m\ge5`$ there is a Dutch windmill of order $`n`$ with exactly $`n/4`$
    pendant triangles outside the reach of pivots. Even the union over
    all sequences and all pivot counts misses it.
 
@@ -93,7 +93,7 @@ triangle when $`e=0`$.
 
 ## A large hub must get zero
 
-Here there are no exceptions. Suppose $`n\ge24`$, $`m\le n/4`$ and
+Here there are no exceptions. Suppose $`n\ge12`$, $`m\le n/4`$ and
 a vertex belongs to $`n-m`$ triangles. Its label in the pivot rules
 must be zero.
 
@@ -110,28 +110,80 @@ If $`M=2i`$ for some index, then $`C\le n`$ and $`2j<C`$ in the
 third case. The total is at most $`2+\lfloor(n-1)/2\rfloor<n-m`$.
 Otherwise the second source is absent. Two indices $`j,2j`$ cannot
 both contribute to the third source since that would give
-$`a_j=b_{2j}`$. Among $`1,\ldots,n`$ take the disjoint pairs
-$`(u,2u)`$ for odd $`u\le n/2`$, and also $`(4,8),(12,24)`$.
-The last two pairs consist of multiples of four and are disjoint
-from all the others. At least $`\lfloor(n+2)/4\rfloor+2\ge m+2`$
-indices are excluded. Even with the original position this gives
-at most $`n-m-1`$ occurrences. This proves the assertion.
+$`a_j=b_{2j}`$. Among $`1,\ldots,n`$ take
+the disjoint pairs $`(u,2u)`$ for odd $`u\le n/2`$, and also $`(4,8)`$.
+At least $`\lfloor(n+2)/4\rfloor+1`$ indices are excluded. For
+$`n\equiv2,3\pmod4`$ this is at least $`m+2`$. For
+$`n\equiv0,1\pmod4`$ the sequence is ordinary and $`j=n`$ is
+impossible since $`C\le2n`$ and $`2j<C`$. This index is in none of
+the displayed pairs, so again at least $`m+2`$ indices are excluded.
+Even with the original position this gives at most $`n-m-1`$
+occurrences. This proves the assertion.
 
 ## Explicit failure at one quarter
 
-Start with $`3m`$ triangles through a common vertex, the hub. At
-a non-hub corner of one vane attach a new triangle. Attach two
-triangles at each of its two fresh vertices and $`m-5`$ further
-triangles at its old corner. Each attachment introduces two fresh
-vertices. For $`m\ge6`$ this is a cactus of order $`4m`$ and the
-new triangle is heavy. The hub is the unique largest windmill
-centre since every other vertex belongs to at most $`m+1`$ triangles.
-Exactly $`m`$ triangles are pendant in the sense of Definition 2.5.
+Start with $`3m`$ triangles through a common vertex, the hub. At a
+non-hub corner of one vane attach a new triangle. Attach two
+triangles at each of its two fresh vertices. Each attachment
+introduces two fresh vertices. Place the remaining $`m-5`$ triangles
+at a corner of a different vane. For $`m\ge5`$ this is a cactus of
+order $`4m`$. Its hub is the unique largest windmill centre since
+every other vertex belongs to at most $`m+1`$ triangles. Exactly
+$`m`$ triangles are pendant in the sense of Definition 2.5.
 
-By the preceding argument zero must be at the hub. But the heavy
-triangle misses the hub. This proves the negative answer to Question 2
-without imposing any bound on the number of available pivots. It gives
-no obstruction to other graceful labellings.
+Zero must be at the hub. Thus the new triangle uses a pivoted triple
+of some index $`i`$. Neither of the two fresh corners can take $`i`$
+since each has incidence three. The old corner is shared with a
+vane, which uses an unshifted triple. Such a triple cannot contain
+$`i`$ since its index is different. This proves the negative answer
+to Question 2 for every $`m\ge5`$ without imposing any upper bound on
+the number of available pivots. It gives no obstruction to other
+graceful labellings.
+
+### Finite supplement for the two readings of the pivot count
+
+Here the construction may use both base forms. These small-order
+computations refine the boundary. The negative answer above and
+both asymptotic results are independent of them.
+
+* **Exactly $`m`$ pivots used, at least $`m`$ available.** For
+  $`m=1,2,3,4`$ there are respectively $`1,4,11,38`$ types at
+  $`n=4m`$ by the [classification](classification.md).
+  The 54 certificates in [`quarter_examples`](check.py)
+  give them all. Each first word lists the left positions
+  $`a_i`$ in order. Each subsequent word specifies the shifted
+  indices to the left of the colon and the second-form indices
+  to its right. Digits are in base 32 and a dash means the empty
+  set. The checker verifies the partition of positions, pairwise
+  compatibility, vertex identifications, all differences and
+  equality with the set of types grown directly.
+* **Exactly $`m`$ pivots available.** At $`m=1`$ the sequence with
+  left positions $`7,2,3,1`$ works. At $`m=2,3,4`$ the
+  [exhaustive tests](check.py) give counterexamples even without
+  requiring compatibility. The hub must be zero in these cases.
+  Indeed a nonzero label occurs at most $`m+2<3m`$ times with just
+  $`m`$ pivots available, by the three sources counted above.
+  Consequently all available pivots must be used.
+
+Here is the elimination in the last three tests. For $`m=2,4`$ take
+all $`m`$ pendants at one vane corner. Its label has incidence at
+least three, so write it as $`n+C`$, where $`1\le C\le2n`$.
+The vane already uses the original position $`C`$. Every pivot
+therefore has $`a_i=C-2i`$ except possibly a single index with
+$`2i=n+C`$. For this exception try all $`1\le a_i\le 2n-2i`$.
+Discard overlaps and any use of position $`C`$ on a pivot.
+The remaining indices must all be nonpivots. The search tries
+each free pair $`(a,a+i)`$ with $`2n-2i\lt a\le2n-i`$ for the next
+index. No completion survives.
+
+For $`m=3`$ put one pendant at one corner of a vane and two at
+its other corner. Trying the free pairs for indices in increasing
+order yields 31 Skolem sequences of order 12 with exactly three
+available pivots. For each, try both base forms for each pivot.
+The three shifted triples must have eight distinct labels in their
+union. For every nonpivot, try each base form as the supporting
+vane. Each shifted triple must meet its two non-hub corners in
+exactly one label, with multiplicities one and two. None does so.
 
 ## Exponential estimate for Question 1
 

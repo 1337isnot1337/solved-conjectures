@@ -16,20 +16,33 @@ A Skolem sequence gives a supply of triangles with all the needed
 differences. The challenge is to make their vertex labels coincide
 exactly where the graph requires. A pivot shifts a triangle by its
 own index. The three questions in
-[Dyer, Payne, Shalaby and Wicks, `5 (2012)](https://ajc.maths.uq.edu.au/pdf/53/ajc_v53_p151.pdf#page=19)
+[Dyer, Payne, Shalaby and Wicks, Section 5 (2012)](https://ajc.maths.uq.edu.au/pdf/53/ajc_v53_p151.pdf#page=19)
 ask how far this method can go and how to describe its targets.
 
 | Question | Answer |
 | --- | --- |
 | 1. What proportion of triangular cacti can pivots label? | [It tends to zero exponentially](proof.md), even if a small positive fraction of the triangles can ignore the rules. |
-| 2. Can a collection of sequences cover all order-$`4m`$ windmills with $`m`$ pendant triangles? | [No](proof.md). For every $`m\ge6`$ a single triangle away from the hub with three sufficiently busy corners obstructs all sequences. |
+| 2. Can a collection of sequences cover all order-$`4m`$ windmills with $`m`$ pendant triangles? | [No](proof.md). For every $`m\ge5`$, attaching two triangles at each new corner of a single pendant gives an obstruction. |
 | 3. How many configurations of $`m`$ pendants occur on sufficiently many vanes? | [A multiset formula](classification.md) counts and classifies them for every $`m`$. At eight pendants there are 4,764 types. |
 
-The coverage bounds allow both base triples in the source. The
-[standard first form](construction.md) has an exact test after adding
-enough vanes at the hub. Every pendant triangle must have a vertex
-belonging to no other triangle. Exactly 2,186 of the 4,764 types at
-eight pendants pass.
+The [exact test](construction.md) for coverage after adding enough
+vanes depends on the allowed triples.
+
+* With the standard form alone, every pendant triangle must have a
+  private corner, one belonging to no other triangle.
+* Allow either of the two base forms in the source at each index.
+  The pendants must split into paths. Neighbours along a path
+  meet at a corner shared by just those two triangles, and one
+  end of each path has a private corner.
+
+Both tests are necessary and sufficient. At eight pendants the
+first accepts 2,186 types and the second accepts 4,639. Five is
+the first pendant count where the second test fails on some type.
+
+There is a [finite supplement](proof.md) to Question 2. With
+both forms, using $`m`$ pivots from a sequence with at least that
+many works for all types when $`1\le m\le4`$. Requiring exactly
+$`m`$ available in the sequence only works universally at $`m=1`$.
 
 ## What changes with more general translations?
 
@@ -61,17 +74,19 @@ python3 -B check.py
 python3 -B check_linear.py
 ```
 
-* [Configuration and pivot checks](check.py) enumerate all 6,719
-  nonempty configurations through eight pendants by growing graphs
-  and compare the counts with the generating functions. They also
-  check the separate construction with prescribed pivot pairs.
+* [Configuration and pivot checks](check.py) grow all 23,261
+  nonempty configurations through nine pendants, compare the three
+  counts with the generating functions and test the path construction.
+  They include certificates and exhaustive searches for the finite
+  supplement to Question 2.
 * [Linear construction checks](check_linear.py) test 6,767 complete
-  labellings, including every configuration above and both hooked
-  residue classes at small orders. They reconstruct the graph from
-  vertex identifications and verify every edge difference.
+  labellings, including all 6,719 nonempty configurations through
+  eight pendants and both hooked residue classes at small orders.
+  They reconstruct the graph from vertex identifications and
+  verify every edge difference.
 
-The proofs are general written arguments. The scripts check examples
-and numerical tables. See the [audit](audit.md) for their exact scope.
+Only the finite supplement depends on computation. See the
+[audit](audit.md) for the exact scope of the checks.
 
 <details>
 <summary>Citing this work</summary>
