@@ -1,9 +1,12 @@
-# Review of the cup and cap reduction for Erdős 838
+# Review of the lower bound for Erdős 838
 
 **Status on 11 December 2026.** This is a partial result on
 [issue 832](https://github.com/1337isnot1337/solved-conjectures/issues/832).
 The [proof](LOWER.md) compares the minima of the convex-set count and
-the cup–cap product on a logarithmic scale. It leaves convergence open.
+the cup–cap product on a logarithmic scale. Its second part gives the lower
+coefficient $`1056250/4215849>0.25054`$ for the original total count.
+This improves the general $`1/4`$ coefficient from double counting.
+Convergence and the leading constant remain open.
 Written with OpenAI Codex in Cinna Davis's project. The checks below
 are author checks. No independent review, formal verification or
 external acceptance is claimed.
@@ -66,13 +69,44 @@ external acceptance is claimed.
    applies only to the excess over $`H`$. Size restoration uses an
    elementary logarithmic-chain template.
 
-Run the [finite checker](check_lower.py) with
+## Audit of the two resolutions
+
+The new ingredient in the second part is an overlapping description
+of a fine binary word. The endpoint argument bounds the size of a
+group by a **single** small ratio on each pair. This only requires
+closeness at equal times on the paths. The earlier hull argument needs
+both ratios small and uses the stronger grid-line records.
+
+The first-coordinate discrepancy from a binary centre is monotone
+on each sampling interval, so samples suffice to bound the continuous
+discrepancy. A fixed coarse description has one common initial state,
+including on the guessed prefix. Across full blocks, taking differences
+modulo two eliminates the previous centre choices. The geometric mean
+over states uses each of the two cover probabilities exactly once.
+The subsequent mean over offsets divides the log weights by eight.
+There are at most fourteen guessed bits. The product in (9) therefore
+uses the exponent $`1/16`$.
+
+The distribution was found by numerical optimization over mixtures of
+binary words. All data used in the proof are integers or rational
+numbers. The checker expands the reversal and complement orbits and
+counts valid centres for each eight-bit word from each initial state.
+The transfer matrix multiplies successive overlapping block weights,
+using $`-64/16=-4`$. The bound is by direct substitution of a positive
+integer vector. The final step uses a power comparison for the logarithm
+and rational arithmetic for the leading coefficient.
+
+Run the [checker](check_lower.py) with
 
 ```sh
 python3 results/erdos-hammer-838/check_lower.py
 ```
 
-It enumerates all nonempty subsets for all 720 permutations of the
+The exact certificate passed with 70 centres, 256 blocks and 128
+states, giving the coefficient 1056250/4215849. This finite comparison
+is part of the proof of (6).
+
+The same script also enumerates all nonempty subsets for all 720 permutations of the
 six heights $`7^i`$ with $`0\le i<6`$, and 40 seeded nine-point
 configurations. It checks general position, compares both threshold
 sweeps with direct enumeration, and checks the doubling bound. For each
@@ -103,4 +137,7 @@ GitHub and arXiv. I screened 81 Semantic Scholar records citing Suk,
 including abstracts where available. Some repository trees were
 truncated, and OpenAlex rate-limited queries. The citation search of
 the 1978 article is incomplete. I found no prior general comparison
-as in (1) or resolution of the limit in the checked material.
+as in (1), general lower coefficient above one quarter or resolution
+of the limit in the checked material. I also checked terms for counting
+chains, weighted cups and caps, supersaturation and papers mentioning
+Savova's title or Hu, Shao and Shen.

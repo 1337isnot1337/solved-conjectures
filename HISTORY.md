@@ -6,7 +6,7 @@
 
 ## 11 December 2026 — Counting cups and caps for the Erdős–Hammer problem
 
-The [reduction](results/erdos-hammer-838/LOWER.md) shows that the minimum product of cup and cap counts has the same leading logarithmic growth as the minimum number of convex subsets. It leaves the existence and value of the normalized limit open. [Sources and author checks](results/erdos-hammer-838/LOWER-REVIEW.md)
+The [lower bound](results/erdos-hammer-838/LOWER.md) uses two resolutions for binary paths to improve the general lower coefficient from $`1/4`$ to more than $`0.25054`$. The argument shows that the minimum product of cup and cap counts has the same leading logarithmic growth as the minimum number of convex subsets. It leaves the existence and value of the normalized limit open. [Sources and author checks](results/erdos-hammer-838/LOWER-REVIEW.md)
 
 ## 11 December 2026 — Duke–Erdős–Rödl’s strong six-cycle problem
 

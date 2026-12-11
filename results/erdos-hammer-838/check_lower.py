@@ -1,4 +1,4 @@
-"""Exhaustive finite tests for the counting reduction in LOWER.md.
+"""Covering certificate and exhaustive tests for the hull argument in LOWER.md.
 
 Run with Python 3.10+ without -O. Only standard-library modules are used.
 """
@@ -76,9 +76,87 @@ def check(y):
     return joins, fibres
 
 
+# Mass per word, indexed up to reversal and bitwise complement.
+# Total weight of all orbits, with multiplicity, is one million.
+MASSES = {
+    "00000000": 61797, "00000011": 51804, "00000101": 4998,
+    "00000110": 9046, "00001010": 6503, "00001100": 37976,
+    "00001111": 49493, "00010001": 164, "00010100": 6178,
+    "00010111": 8001, "00011000": 13953, "00011101": 1840,
+    "00011110": 3694, "00100001": 1024, "00101011": 9543,
+    "00110011": 37643, "00110101": 2552, "00111001": 3848,
+    "00111010": 5507, "00111100": 43870, "01010101": 4323,
+    "01111110": 1109,
+}
+
+
+def centres():
+    weights = {}
+    for key, weight in MASSES.items():
+        rev = key[::-1]
+        flip = key.translate(str.maketrans("01", "10"))
+        orbit = {key, rev, flip, flip[::-1]}
+        assert key == min(orbit)
+        for z in orbit:
+            h = tuple(map(int, z))
+            assert len(h) == 8 and sum(h) % 2 == 0
+            assert h not in weights and weight > 0
+            weights[h] = weight
+    assert sum(weights.values()) == 10**6
+    return weights
+
+
+def hits(b, h, s):
+    for x, y in zip(b, h):
+        s += x - y
+        if s not in (0, 1):
+            return False
+    return True
+
+
+def matrix(weights):
+    coeff = {}
+    for b in product((0, 1), repeat=8):
+        a, c = (sum(w for h, w in weights.items() if hits(b, h, s))
+                for s in (0, 1))
+        assert a > 0 and c > 0
+        coeff[b] = Fraction(10**12, 16**2 * a * c)**4
+    assert len(coeff) == 256
+    return coeff
+
+
+def apply(coeff, v):
+    return {x: sum(coeff[x + (a,)] * v[x[1:] + (a,)]
+                   for a in (0, 1))
+            for x in v}
+
+
+def check_cover():
+    weights = centres()
+    coeff = matrix(weights)
+    v = dict.fromkeys(product((0, 1), repeat=7), 1)
+    for _ in range(80):
+        u = apply(coeff, v)
+        # The rounding only constructs a candidate positive vector.
+        v = {x: 1 + (10**8 * y) // u[(0,) * 7] for x, y in u.items()}
+    assert len(v) == 128 and min(v.values()) > 0
+    u = apply(coeff, v)
+    ratio = max(u[x] / v[x] for x in v)
+    print(f"{len(weights)} centres, {len(coeff)} blocks, {len(v)} states")
+    assert ratio < Fraction(1603, 1000)
+    assert 1603**1000 < 1000**1000 * 2**681
+    lam = Fraction(1, 64)
+    c = (1 + lam)**2 / (4 * (2 + lam)
+                       * (Fraction(1, 2) + lam * Fraction(681, 1000)))
+    assert c == Fraction(1056250, 4215849)
+    print(f"ratio < 1603/1000, certified coefficient {c}")
+    assert c > Fraction(501, 2000)
+
+
 def main():
     if not __debug__:
         raise RuntimeError("enable Python assertions")
+    check_cover()
     total = Counter()
     for y in examples():
         joins, fibres = check(y)
