@@ -135,6 +135,10 @@ jobs:
           python3 results/dallara-dumitrescu-cube-covering/verify-planar-gadget.py
           python3 results/dallara-dumitrescu-cube-covering/verify_lift.py
 
+      - name: Verify the Fallat-Xing spread certificates
+        run: |
+          python3 -I -B results/fallat-xing-spread/check_patterns.py
+          python3 -I -B results/fallat-xing-spread/check_split.py
       - name: Check sharp Seidel spread and second adjacency eigenvalues
         run: python3 results/abreu-brondani-adjacency-nordhaus-gaddum/verify.py
 

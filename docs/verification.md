@@ -107,6 +107,10 @@ Run `python3 results/soukup-complementary-graph-product/verify_boolean_orders.py
 
 Run `python3 results/soukup-complementary-graph-product/verify_grid_patterns.py` to check both grid orientations, every permutation pair through arity six and a finite construction of reserved rational intervals. Run `python3 results/soukup-complementary-graph-product/verify_ordinal_decoders.py` to check the two-sign certificates on six vertices, disjoint-rectangle tests and the six-cycle obstruction. [Grid review](../results/soukup-complementary-graph-product/GRID-REVIEW.md) · [Ordinal comparison review](../results/soukup-complementary-graph-product/ORDINAL-REVIEW.md)
 
+## Fallat–Xing rank-two spread conjecture
+
+Run `python3 -I -B results/fallat-xing-spread/check_patterns.py` and `python3 -I -B results/fallat-xing-spread/check_split.py`. These standard-library scripts certify nine masks over 25 rational intervals and four Bernstein boxes with 33,462 coefficients each. Both are essential parts of the proposed computer-assisted proof. The [audit](../results/fallat-xing-spread/REVIEW.md) distinguishes the imported preprint results and auxiliary tests from the local certificates. No independent review or Lean verification.
+
 ## Bourin’s crossed-Heinz inequality
 
 The [bounded-input-rank review](../results/bourin-crossed-heinz/INPUT-RANK-REVIEW.md) records two independent rational checks of the resolvent and the comparison budget. Run `python3 results/bourin-crossed-heinz/verify_fixed_input_rank.py` and `python3 results/bourin-crossed-heinz/verify_input_rank_schur.py`.
