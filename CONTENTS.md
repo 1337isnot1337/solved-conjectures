@@ -147,6 +147,12 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 | --- | --- | --- | --- |
 | [Erdős’s nine-color critical graph conjecture](results/erdos-917-critical-graphs/) | The maximum edge count in an n-vertex 9-critical graph has lower coefficient 2/5, exceeding the predicted 1/3. The construction works for every fixed k ≥ 7. The six-color problem remains separate. | ⬜ Not formalized | [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Sources and checks](results/erdos-917-critical-graphs/REVIEW.md) |
 
+## Path-pairable graphs
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Asymptotic degree conjecture for path-pairable graphs](results/path-pairable-degree/) | The minimum possible maximum degree is $`(1+o(1))\log n/\log\log n`$ for all even orders tending to infinity. The same graph serves every pairing, including pairs of internal network vertices. | ⬜ Not formalized | [Proof](results/path-pairable-degree/PROOF.md) · [Sources and audit](results/path-pairable-degree/REVIEW.md) · [Finite checks](results/path-pairable-degree/verify.py) |
+
 ## Erdős–Selfridge binomial coefficients
 
 | Result | Scope | Lean status | Evidence |
