@@ -1,11 +1,44 @@
-# Equal-volume simplices and the Oppenheim construction
+# Erdős–Purdy equal-volume simplices
 
-Research for [issue 1373](https://github.com/1337isnot1337/solved-conjectures/issues/1373) on the higher-dimensional part of [Erdős 1086](https://www.erdosproblems.com/1086). The planar estimate is separate.
+**Partial result.** The density threshold holds in every simplex dimension. The sharp leading coefficient at the threshold is proved here through simplex dimension five.
 
-**Source.** P. Erdős and G. Purdy, [Some extremal problems in geometry](https://doi.org/10.1016/0097-3165(71)90028-8), J. Combinatorial Theory A 10 (1971), 246–252. The [scan on pp. 247–248](https://old.renyi.hu/~p_erdos/1971-20.pdf#page=3) defines the maxima and states the two predictions. In the first, for fixed $`k\ge2`$, the maximum number of unordered $k$-simplices of the same positive volume among $n$ points of $`\mathbb R^{2k+2}`$ should be asymptotic to $`(n/(k+1))^{k+1}`$. The next asks about a drop in the exponent one dimension down.
+**Lean status:** none. These are written proofs with [exact example checks](verify.py). There has been no independent review. See the [source and proof audit](REVIEW.md) and [tracking issue 1373](https://github.com/1337isnot1337/solved-conjectures/issues/1373).
 
-**Checkpoint, 11 December 2026.** The [analytic argument](dimension.md) and [passage to finite sets](finite.md) give a candidate proof of a power saving in every dimension below the threshold, also for a fixed vertex. The equality sign in the second display is stronger if read as asking for a pure-power equivalent. No such equivalent is claimed here. The [weighted reduction and triangle proof](triangles.md) give the sharp leading terms for triangles in six dimensions and pinned triangles in four. The [tetrahedron argument](tetrahedra.md) gives the sharp leading terms in eight dimensions and for a prescribed vertex in six. The [induction on links](links.md) covers all these cases and adds four-dimensional simplices in ten dimensions and the prescribed-vertex version in eight. Accounting for [perpendicular blockers](offsets.md) adds five-dimensional simplices in twelve dimensions and the prescribed-vertex version in ten. Higher simplex dimensions remain open in this argument. No independent review or Lean verification.
+## The question
 
-The [2005 survey](https://doi.org/10.1007/0-387-29929-7) of Brass, Moser and Pach, Section 6.2, p. 276, Problems 15–16, distinguishes the known power saving for triangles from the general volume question. The [congruence problem](https://arxiv.org/abs/2112.10245) prescribes more than volume. See the issue for the bounded prior search and its limits.
+Fix an integer $`k\ge2`$. In the notation of P. Erdős and G. Purdy, [Some extremal problems in geometry](https://doi.org/10.1016/0097-3165(71)90028-8), J. Combinatorial Theory A 10 (1971), 246–252, let $`g_d^{(k)}(n)`$ count the maximum possible number of unordered $k$-simplices of one positive volume determined by $n$ distinct points of $`\mathbb R^d`$. For $`G_d^{(k)}(n)`$ each simplex uses a prescribed additional vertex and $k$ of the $n$ points. One may fix the volume at one, by dilation. See the [definitions and two predictions on pp. 247–248](https://old.renyi.hu/~p_erdos/1971-20.pdf#page=2).
 
-At equality in the dimension bound, [every factor is an arc of a plane ellipse](structure.md). Their planes form a direct sum and their weighted shape matrices satisfy an identity involving the centers. These conditions are necessary for a product, and the weights are local to that product.
+The first prediction asks whether Oppenheim's use of the Lenz construction is asymptotically optimal in dimension $`2k+2`$. The second concerns the exponent one dimension lower. These are higher-dimensional questions associated with [Erdős 1086](https://www.erdosproblems.com/1086). The planar triangle estimate is separate.
+
+## Results
+
+For every fixed $k$ and $d$, put $`s=3^d+1`$. Below the respective thresholds the following power savings hold.
+
+```math
+\begin{aligned}
+g_d^{(k)}(n)&=O_{d,k}\left(n^{k+1-1/s^k}\right) &&(d\lt2k+2),
+\\ G_d^{(k)}(n)&=O_{d,k}\left(n^{k-1/s^{k-1}}\right) &&(d\lt2k).
+\end{aligned}
+```
+
+At and above the thresholds the respective orders are $`n^{k+1}`$ and $`n^k`$. Split the points as evenly as possible among $r$ unit circles in mutually perpendicular two-planes through a common center, with $`r=k+1`$ or $`r=k`$, respectively. Taking one point per circle, and adding the center in the prescribed-vertex case, gives mutually congruent nondegenerate simplices. The order upper bounds follow by counting all choices.
+
+For $`2\le k\le5`$, the leading terms at the thresholds are
+
+```math
+g_{2k+2}^{(k)}(n)=(1+o(1))\left(\frac n{k+1}\right)^{k+1},
+\qquad
+G_{2k}^{(k)}(n)=(1+o(1))\left(\frac nk\right)^k.
+```
+
+For $`k\ge6`$, the leading constants are unresolved here. The power savings give upper bounds. We do not establish a pure-power asymptotic equivalent below the threshold.
+
+## Proof guide
+
+1. The [dimension argument](dimension.md) proves that $r$ independently moving vertices require at least $`2r`$ dimensions for a constant positive simplex volume. The [finite argument](finite.md) converts this obstruction to a power saving.
+2. The [weighted reduction](triangles.md) identifies the threshold coefficient with a supremum over finite patterns of arcs. It also gives a short proof for triangles and an example showing why a congruence theorem alone would be insufficient.
+3. The [equality structure](structure.md) shows that all factors of a threshold product are plane ellipses. A matrix identity controls how their planes and centers can be arranged.
+4. The [link argument](links.md) removes a circle at which the velocity is normal to the simplex span. In a minimum maximizing support, any competing edge must either use this circle in the same role or have at least two factors blocking it. This proves both leading terms through $k=4$. A [direct argument for tetrahedra](tetrahedra.md) gives a different view of the low-dimensional geometry.
+5. [Counting the blockers on perpendicular planes](offsets.md) and using the second derivative test at the maximum yield $k=5$.
+
+The [audit](REVIEW.md) details the inputs and limits of the argument. To reproduce the exact arithmetic checks, run `python3 -I -O -B results/erdos-purdy-simplex-volumes/verify.py` from the published repository root, or run `python3 -I -O -B verify.py` from this directory.
