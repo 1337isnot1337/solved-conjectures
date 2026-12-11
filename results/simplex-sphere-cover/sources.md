@@ -1,0 +1,42 @@
+# Sources, scope and author checks
+
+## Which conjecture?
+
+[Gil Kalai, *Some old and new problems in combinatorial geometry I: Around Borsuk's problem*, Section 4.4, page 9](https://arxiv.org/pdf/1505.04952#page=9), records the conjecture that the regular-simplex Voronoi partition optimizes the largest part diameter when the sphere in ambient dimension $`n`$ is covered by $`n+1`$ sets. The paragraph follows Problem 4.5. It reports optimality in dimensions two and three. The [proof](proof.md) disproves the conjecture in every dimension $`n\ge5`$. The survey also asks for the asymptotic behaviour of the optimum. The strict improvement does not settle that separate problem.
+
+[Vsevolod Voronov, *A counterexample to Gale's conjecture in* $`\mathbb R^3`$, page 3](https://arxiv.org/pdf/2610.28828#page=3), describes the same simplex benchmark and complementary faces. The normalization there divides by the diameter of the sphere, so the benchmark is $`D_n/2`$. Gale's conjecture compares arbitrary sets with the ball. Its disproof does not improve the cover of the ball itself. Similarly the [recent upper bounds on Borsuk numbers](https://arxiv.org/abs/2611.16775) and the [dimension-nine counterexample](https://github.com/openai/math/blob/main/preprints/A-nine-dimensional-counterexample-to-Borsuks-covering-assertion-September-23-2026/paper.pdf) concern the required number of parts for arbitrary sets.
+
+[Danila Cherkashin and Vsevolod Voronov, *Exact chromatic numbers of small spheres*, Theorem 1.1, Corollary 1.2 and Section 6](https://arxiv.org/pdf/2611.38307), identify $`r_\Delta(n)=1/D_n`$ and ask about covering and colouring beyond that radius. Their lower bound for the ordinary chromatic number is used only for the exact chromatic conclusion. The geometric improvement and the Borel colouring upper bound are self-contained. The proof gives equality with the measurable number on the new interval. It does not establish the general ordinary-to-measurable transfer on spheres.
+
+## Checks on the proof
+
+1. **All diametral pairs.** Coefficient supports refer to the unique expansion in the rays of one facet. An overlap of two positive supports permits both directions of variation. The resulting orthogonality makes opposite motion strictly improve the minimization objective, which excludes overlap. The equality cases for disjoint supports require balanced complementary sets.
+2. **Nearby competitors.** At each minimizing pair the unused rays have strictly positive one-sided derivatives. This rules out escape into larger faces. The face coordinates are interior at the old pair, and the Hessian in them is strictly positive. The lower bound on the new inner product includes the two losses from shifting the minimum.
+3. **One map for the whole cover.** A face centre belongs to several cells. Its value, derivative and second-order correction are shared among all incident edges of the pair graph. The normal component of the derivative has coordinate sum zero, so it is a legitimate tangent perturbation. The local changes fit disjoint neighbourhoods and extend to a diffeomorphism.
+4. **Sign and quantifiers.** The sum counts unordered edges and includes losses at vertices with zero first-order motion. When $`r=s`$, the two families of supported vertices cannot interact in the cross terms if $`r\ge3`$. At $`r=s=2`$ they can, and the test below gives zero gain. Connectedness lets the second-order correction equalize all coefficients. Finiteness then suffices to choose one small nonzero parameter for each dimension. There is no bound uniform in the dimension on the radius improvement.
+
+## Supplementary arithmetic
+
+Run `python3 -I -O -B verify.py`. The standard-library script enumerates all critical pairs in the indicated dimensions. It computes the second coefficient directly from the numerator and two normalizing factors of the perturbed vectors, checks the stationary equations on bases of both faces, and constructs the redistribution along a tree of adjacent edges. It recomputes every coefficient after the correction. The scaled inner product has the normalization in Section 3 of the proof.
+
+| Ambient dimension | Unordered pairs | Sum before redistribution | Each coefficient afterwards |
+| ---: | ---: | ---: | ---: |
+| 4 | 15 | 0 | 0 |
+| 5 | 60 | 5 | 1/12 |
+| 6 | 70 | 8 | 4/35 |
+| 7 | 280 | 21/2 | 3/80 |
+| 8 | 315 | 27/2 | 3/70 |
+| 9 | 1260 | 81/5 | 9/700 |
+
+These finite checks do not establish the global geometry or the all-dimensions count. Neither the proof nor the disproof depends on the script.
+
+## Prior-art search on 11 December 2026
+
+I checked the statements in the three primary papers above, their current arXiv copies, and the nearby quantitative Borsuk, diameter and small-sphere literature. Search terms included the authors, the three arXiv numbers, regular simplex, Voronoi partition, covering the sphere, minimax diameter, partitioning the unit ball and the simplex radius, including English and Russian variants. I compared the two permanent branches of this repository, issues and pull requests including closed ones, and recent public coordination. The existing standard simplex and equal-volume simplex projects concern other statements.
+
+* DataCite searches by authors, phrases and identifiers included Zenodo, figshare and ResearchGate records. The Borsuk papers about sets with bounded circumradius impose diameter restrictions on the input and do not give this sphere cover. A record about spherical partitions of width-one bodies concerns approximation in three dimensions.
+* I searched the Omega Institute, Principia, Formal Conjectures, Open Math Agents and Justin Sun issues and pull requests, the Omega dev problem filenames, Principia sources and Lee Marshall's results and releases. [One Open Math Agents reduction](https://github.com/lefttosolve2/open-math-agents/pull/257549) studies local minima in a hyperspace of compact sets on a three-sphere. Its optimization constraints differ from the covering question here.
+* I also checked OpenAI's manuscript list, Hexagon and Palomar records and searched for personal repositories and later work by the authors. Searches of mathdiscoveries, other open-problem lists and AI catalogues, Wikipedia and social media were limited by indexing.
+* On a second pass before submission I reviewed all 37 Semantic Scholar records citing Kalai's survey, including the 33 available abstracts. The sphere partition work in [arXiv:2611.16775](https://arxiv.org/abs/2611.16775) uses different numbers of parts for general Borsuk bounds. Semantic Scholar listed no citations for 2611.38307 or 2610.28828. OpenAlex identified 2611.38307 as W7241977676 with zero listed citations, but its citing-works queries were rate-limited. These searches found no earlier resolution and cannot exclude unindexed work.
+
+This is an author audit. There is no independent review or formal proof.

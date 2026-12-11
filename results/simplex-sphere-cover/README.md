@@ -1,0 +1,19 @@
+# A better sphere cover than the regular simplex
+
+[Proof](proof.md) · [Sources and audit](sources.md) · [Exact checks](verify.py) · [Issue 1590](https://github.com/1337isnot1337/solved-conjectures/issues/1590)
+
+**Written disproof of the regular-simplex optimality conjecture.** In every ambient dimension $`n\ge5`$, the unit sphere and unit ball admit a cover by $`n+1`$ sets whose largest Euclidean diameter is strictly smaller than the diameter of a regular-simplex cell. The improvement comes from an arbitrarily small smooth deformation of the spherical partition.
+
+With $`r=\lfloor n/2\rfloor`$, $`s=\lceil n/2\rceil`$, the old diameter is
+
+```math
+ D_n=\sqrt{2+2\sqrt{\frac{rs}{(r+1)(s+1)}}}.
+```
+
+[Kalai, Section 4.4](https://arxiv.org/pdf/1505.04952#page=9) records the conjecture that this benchmark is optimal. The proof improves it even after accounting for motion of the farthest points inside the faces. For example, in dimension five we change six face centres at first order and distribute a positive gain over all sixty critical pairs at second order.
+
+As a consequence, a sphere of radius slightly above $`1/D_n`$ still has ordinary and measurable unit-distance chromatic number $`n+1`$ for $`n\ge5`$. This uses the lower bound of [Cherkashin and Voronov](https://arxiv.org/abs/2611.38307) and answers the above-threshold existence questions in their Section 6 in these dimensions.
+
+**Scope.** This refutes universal optimality. Dimension four is left open here, as are the exact optimum and its asymptotic deficit. The result concerns covers of the sphere and ball. It makes no claim about the Borsuk number of arbitrary bounded sets.
+
+**Verification.** The proof is analytic. The author checked the argument and tested the local calculations in dimensions four through nine. Run `python3 -I -O -B verify.py` from this directory. The checks are supplementary. There is no independent review or Lean verification.
