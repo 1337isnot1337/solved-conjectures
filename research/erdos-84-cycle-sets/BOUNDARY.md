@@ -135,3 +135,34 @@ Here is also a consequence for the earlier, undecorated count $`H_L`$ in [Botsfo
 ```
 
 The lower inequality is Botsford's Lemma 11.2. For the upper inequality separate the pairs whose chosen plain representation has $`0\in S\cup D`$. Lemma (5) with $`\lambda=1`$ bounds these by the error term. For every other pair remove one position at each end as in the restriction above, shifting the header by two. The restricted pair is plain and still anchored. There are at most eight choices for the discarded data. This proves the estimate. Summing the normalized increments shows that $`H_L/2^{3L/2}`$ converges **exponentially** to a finite positive limit on each parity class.
+
+## 5. Convergence for the weighted counts
+
+The same rate of convergence holds even for the anchored weighted counts, uniformly over height bounds and cost cutoffs. For fixed $`\lambda>0`$ let $`W_L`$ denote the sum in (1) restricted to anchored pairs of cost at most $`J`$. For some $`\eta=\eta(\lambda)>0`$,
+
+```math
+                         0\le W_L-8W_{L-2}\ll_\lambda 2^{(3/2-\eta)L}
+                         \qquad (L\ge3). \tag{9}
+```
+
+Both widths here use the same height and cost bounds, either of which may be infinite. To see the lower inequality, use the extension in [Botsford, Lemma 5.3](https://zenodo.org/records/24356011/files/erdos_bound_paper.pdf#page=9). Shift an old header up by two and choose the two new low bits freely. Shift a minimum-cost representation up by one, then choose whether to add a plain position at $`L-1`$. The output in $`[1,L-2]`$ is exactly the shifted old output and the last bit records the last choice. The extension has not increased the cost, and all eight extensions per pair are distinguishable.
+
+For the upper inequality use a small constant $`\epsilon>0`$. By (1) at $`\lambda/2`$, pairs whose least cost exceeds $`\epsilon L`$ have total weight $`O_\lambda(2^{3L/2-\lambda\epsilon L/2})`$. Choose a minimum-cost representation for each other pair. Those with $`0\in S`$ are already negligible by (5).
+
+For a representation with $`0\notin S`$ and cost $`j\le\epsilon L`$, delete any plain selection at $`L-1`$ and all paths reaching marker $`L-1`$. Denote the resulting output by $`Z'`$. The removed paths have sources and markers at least $`L-1-2j`$. Thus changes are confined to
+
+```math
+                   [0,2j]\cup[L-1-2j,L-1].
+```
+
+Suppose $`Z'`$ misses a position at most $`2j`$. For the pair $`(U,Z')`$ any minimum-cost representation has $`\min(S'\cup D')\le2\epsilon L`$ because $`D'=I_L\setminus Z'`$. By summing (7) for these minima, its class has total weight at most
+
+```math
+                O_\lambda\big(2^{3L/2-\gamma(1-4\epsilon)L}\big).
+```
+
+For each such pair there are at most $`2^{4\epsilon L+2}`$ original outputs, each of no greater weight since deletion cannot increase minimum cost. Choosing $`4\epsilon<\gamma(1-4\epsilon)`$ gives the desired saving.
+
+Otherwise $`Z'`$ already contains $`[0,2j]`$. Replace every marker of the deleted paths below $`L-1`$ by a plain selection there. Its new differences are all at most $`2j`$ and so change nothing in $`Z'`$. These selections restore the original output on $`[1,L-2]`$. All remaining paths lie entirely in that interval, since their smallest source is positive and their largest marker is below $`L-1`$. Shift down by one and restrict the header as in Section 4. This is an ordinary anchored representation of width $`L-2`$ of cost at most $`j`$, with the same height bound. For each restricted pair, the original header loses two bits, the original output contains zero and its last bit has two possibilities. Thus the weight of these original pairs is at most $`8W_{L-2}`$. This proves (9).
+
+In particular the normalized sums $`2^{-3L/2}W_L`$ converge exponentially on each parity class, with a uniform error constant for fixed $`\lambda`$.
