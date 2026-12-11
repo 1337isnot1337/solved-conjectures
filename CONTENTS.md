@@ -141,6 +141,12 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 | --- | --- | --- | --- |
 | [Parashar’s regular constituent conjecture](results/parashar-gln-regular-principal-series/) | For every $`n\ge2`$, every $`\ell\ge2`$, every finite commutative local principal ideal ring $`\mathcal{O}_\ell`$, and every torus character $`\chi`$, the principal series representation $`\mathop{\mathrm{Ind}}_B^{\mathrm{GL}_n(\mathcal{O}_\ell)}(\chi)`$ contains a unique irreducible regular constituent, with multiplicity one and an explicit closed-form dimension. | ⬜ Not formalized | [Proof](results/parashar-gln-regular-principal-series/PROOF.md) · [Independent review and prior art](results/parashar-gln-regular-principal-series/REVIEW.md) · [Exact verifier](results/parashar-gln-regular-principal-series/verify.py) |
 
+## Forbidden subset sums
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Matijasevick’s odd-target conjecture](results/erdos-361/) | For each fixed positive cutoff ratio below one and all sufficiently large odd targets, the evens form the unique largest avoiding set. The proof gives exact formulas and a structural theorem in a uniform range of least nondivisors. Other ranges of Erdős 361 are outside the claim. | ⬜ Not formalized | [Proof](results/erdos-361/PROOF.md) · [Source and verification record](results/erdos-361/REVIEW.md) · [Finite checks](results/erdos-361/check.py) |
+
 ## Erdős–Selfridge binomial coefficients
 
 | Result | Scope | Lean status | Evidence |
@@ -629,6 +635,8 @@ The [wild-number proof](results/wild-number-complete-graphs/) covers Conjecture 
 These are mathematical claims with explicit proofs and computer checks, **not peer-reviewed publications**. A literature search cannot establish that a counterexample or stronger theorem is the first discovery. Please cite the primary publications when discussing the original conjectures.
 
 ## Primary sources
+
+- **Matijasevick’s odd-target conjecture.** [Matijasevick, *Forbidden subset sums in a linear range*, Section 9, Conjecture 9.4](https://arxiv.org/abs/2611.17205v1). See also [Erdős and Graham (1980), p. 59](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf#page=55) for the original strict cutoff.
 
 - **Ferroni–Pagaria–Vecchi’s type B real-rootedness conjecture.** [Ferroni–Pagaria–Vecchi, arXiv:2603.01956v3, Conjecture 4.13 and Theorem 4.15](https://arxiv.org/html/2603.01956v3). [Bérczi–Kiem's type A proof](https://arxiv.org/html/2605.29151v2) supplies the model for the moving-root argument, not the type B zero count.
 
