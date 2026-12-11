@@ -9,7 +9,7 @@ $`r`$-uniform hypergraph on $`n`$ vertices with at least
 
 edges in which every $`r+1`$ vertices span either zero or two edges.
 
-[Frankl and Füredi, Problem 1, p. 328](https://users.renyi.hu/`furedi/PUBS3/furedi_028_frankl_exact-3-graphs.pdf#page=6)
+[Frankl and Füredi, Problem 1, p. 328](https://users.renyi.hu/~furedi/PUBS3/furedi_028_frankl_exact-3-graphs.pdf#page=6)
 ask for the maximum. The theorem improves the order of the lower bound
 in [Jain, Luo and Mubayi, Theorem 2](https://arxiv.org/pdf/2606.20367v1#page=2)
 from $`r^{-3}`$ to $`r^{-11/4}`$. The upper bound on limiting density
