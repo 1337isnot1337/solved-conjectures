@@ -21,7 +21,7 @@ Regard the columns as elements of $`\prod_j\mathbb Z/m_j\mathbb Z=\mathbb Z/L\ma
 ```
 The entries are integers by the choice of $`D`$. The columns lie in the kernel and the determinant is $`L`$, the index, proving equality.
 
-Take $`H`$ at least the largest absolute row sum of $`E`$ over all choices, where the absolute row sum means the sum of the absolute values. Every coset has an integer representative in $`B[0,1)^h`$ by subtracting $`B\lfloor B^{-1}x\rfloor`$ coordinatewise from any integer representative $`x`$. This region lies in $`[-H,p+H)^h`$. Therefore we can take
+Take an integer $`H`$ at least the largest absolute row sum of $`E`$ over all choices, where the absolute row sum means the sum of the absolute values. Every coset has an integer representative in $`B[0,1)^h`$ by subtracting $`B\lfloor B^{-1}x\rfloor`$ coordinatewise from any integer representative $`x`$. This region lies in $`[-H,p+H)^h`$. Therefore we can take
 ```math
  C_i=\{x v_i\bmod L:-H\le x\lt p+H,\ x\in\mathbb Z\},
 ```
@@ -36,7 +36,7 @@ For large $`p`$ take $`b=\lceil p/q\rceil`$ and $`t=\lceil L/b^{h-1}\rceil`$. Ta
  F_j=b^j\{0,\ldots,b-1\}\quad(0\le j\lt h-1),\qquad
  F_{h-1}=b^{h-1}\{0,\ldots,t-1\}.
 ```
-Each belongs to $`[0,L-1]`$. Include the first $`h-1`$ sets and their reflections $`L-1-F_j`$ in every $`U_i`$. In every $`V_i`$ also include the last set and its reflection. In particular,
+Each of these sets lies in $`[0,L-1]`$. Include the first $`h-1`$ sets and their reflections $`L-1-F_j`$ in every $`U_i`$. In every $`V_i`$ also include the last set and its reflection. In particular,
 ```math
  |U_i|\le p+2H+2(h-1)b,\qquad |V_i|\le |U_i|+2t.
 ```
@@ -50,7 +50,7 @@ This remains true if the individual sets are enlarged in $`[0,L-1]`$.
 
 ## The progressions
 
-We use the interpolation construction in [Johnson's proof for higher orders](https://github.com/alchemist2014/left-to-solve-research/blob/7e7d93b48/additive/nearly-sidon-blocks/nearly-sidon-blocks.tex). Its small integral moves are crucial here. Choose distinct positive integers $`a_i`$, $`1\le i\le q`$, with $`a_i-a_j`$ dividing $`a_i`$ for every $`i\ne j`$. Start with 1. Given a list, translate it by a positive common multiple of all its entries and adjoin the translating integer. This preserves the old divisibilities and gives the new ones. One can further translate the whole list by a large common multiple of the differences. For $`h=2`$ do so to ensure $`\max a_i/\min a_i\le1+1/q`$.
+We use the interpolation construction in [Johnson's proof for higher orders](https://github.com/alchemist2014/left-to-solve-research/blob/7e7d93b4833638266c4a57f42925c47f75c56498/additive/nearly-sidon-blocks/nearly-sidon-blocks.tex). Its small integral moves are crucial here. Choose distinct positive integers $`a_i`$, $`1\le i\le q`$, with $`a_i-a_j`$ dividing $`a_i`$ for every $`i\ne j`$. Start with 1. Given a list, translate it by a positive common multiple of all its entries and adjoin the translating integer. This preserves the old divisibilities and gives the new ones. One can further translate the whole list by a large common multiple of the differences. For $`h=2`$ do so to ensure $`\max a_i/\min a_i\le1+1/q`$.
 
 Use a large integer $`m`$ and steps $`P_i`$. For $`h\ge3`$ take
 ```math
@@ -93,7 +93,7 @@ The inclusion from left to right is immediate. Fix a signed representation of $`
 
 If a color occurs twice, its two indices can be replaced, preserving their signed total, so that one is $`0`$ or $`m-1`$. For equal signs use a representation of their sum with one endpoint. For opposite signs subtract the smaller index from both. The color terms are unchanged. Thus if a color repeats or the representation already uses a special point, the extra digits cover the whole interval.
 
-Otherwise all colors are different and $`R\le x_i\lt m-R`$. Select digits $`w_i\in C_i`$ whose signed sum is $`z+kL`$ for some integer $`k`$, using the simultaneous modular cover. Since both $`z`$ and the signed digit sum lie in $`J`$, we have $`|k|\le h-1`$. Replace each index by $`x_i-kc_i`$. All remain in range, the digit $`w_i`$ remains available at each new index, and the signed coarse sum changes by $`-k`$. This realizes the target and proves the identity. In particular the intervals for nearby coarse sums can overlap. Separation between progression layers in the sense of Johnson's lower bound is not required.
+Otherwise all colors are different and $`R\le x_i\lt m-R`$. Select digits $`w_i\in C_i`$ whose signed sum is $`z+kL`$ for some integer $`k`$, using the simultaneous modular cover. Since both $`z`$ and the signed digit sum lie in $`J`$, we have $`|k|\le h-1`$. Replace each index by $`x_i-kc_i`$. All remain in range, the digit $`w_i`$ remains available at each new index, and the signed coarse sum changes by $`-k`$. This realizes the target and proves the identity. In particular the intervals for nearby coarse sums can overlap. The argument needs overlaps between adjacent coarse intervals. It gives no small block bound for separated progression layers.
 
 Since $`J`$ contains $`[0,L-1]`$ if $`r\ge1`$, or $`[-L+1,0]`$ otherwise, we obtain
 ```math

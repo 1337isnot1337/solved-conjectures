@@ -1,4 +1,4 @@
-# Arbitrarily few blocks in almost maximal sumsets
+# Arbitrarily slow growth of the block count in almost maximal sumsets
 
 **Answer to Johnson's question.** Yes. Even an arbitrarily slowly growing number of intervals suffices. For every function $`f(n)\to\infty`$ there are integer sets $`A_n`$ of every sufficiently large size $`n`$ such that
 ```math
@@ -28,4 +28,4 @@ Thus there is no universal divergent lower rate, even at step one. The sets may 
 * [Construction](construction.md). Replace each point by about $`p`$ digits. Any $`h`$ different colors cover all residues of a modulus close to $`p^h`$. Far from the ends, moving in the original progressions removes any carry. At the ends, sparse extra digits fill the entire required interval directly. The number of intervals stays bounded as $`p`$ grows with the other parameters fixed. Increasing the number of colors slowly gives the size asymptotic.
 * [Divergence](divergence.md). Johnson already proves part 1 for unsigned sums of every fixed order. For the signed extension we use his compression and show that a certain entire function would have both a simple zero and a divisibility condition on its zero count in the same disc.
 
-This is a written proof with a self-audit. There has been no independent mathematical review or Lean verification. [Tracking issue 1582](https://github.com/1337isnot1337/solved-conjectures/issues/1582).
+See the [source record and self-audit](REVIEW.md) and the [finite checks](verify.py). There has been no independent mathematical review or Lean verification. [Tracking issue 1582](https://github.com/1337isnot1337/solved-conjectures/issues/1582).
