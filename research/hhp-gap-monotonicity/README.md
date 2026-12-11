@@ -2,7 +2,7 @@
 
 [Issue 1359](https://github.com/1337isnot1337/solved-conjectures/issues/1359) · 11 December 2026 · Unrefereed disproof and necessary conditions
 
-**A counterexample.** See the [proof](COUNTEREXAMPLE.md) and [finite digit checker](verify.py). The lower order covers every sufficiently large integer. The next order misses an explicit infinite sequence. A [smaller construction](SPECTRUM.md) gives the exact cofinite orders for every starting order from 27 onward. The notes below concern constraints at small orders.
+**A counterexample.** See the [proof](COUNTEREXAMPLE.md) and [finite digit checker](verify.py). The lower order covers every sufficiently large integer. The next order misses an explicit infinite sequence. A [smaller construction](SPECTRUM.md) gives the exact cofinite orders for every starting order from 27 onward. See the [source and self-audit record](REVIEW.md). The notes below concern constraints at small orders.
 
 Let $`A`$ be an infinite set of positive integers. Write $`S_h=h\times A`$ for the sums of exactly $`h`$ different elements and $`\Delta_h`$ for the limsup of successive gaps of $`S_h`$. [Hegyvári, Hennecart and Plagne, Conjecture 6, p. 3](https://www.cmls.polytechnique.fr/perso/plagne/Erdos-Burr.pdf#page=3) ask whether $`\Delta_{h+1}\le\Delta_h`$ always holds. A finite value $`d=\Delta_h`$ means that every interval of $`d`$ consecutive integers sufficiently far out meets $`S_h`$. In particular, gap one means cofiniteness.
 
