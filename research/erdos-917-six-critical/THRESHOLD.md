@@ -107,3 +107,36 @@ e(H)&\le k(t-k)+(t-k)b+(t^2-b^2)/2+o(t^2)
 ```
 
 This finishes assertion 2.
+
+## Unequal sizes with a small cover in the largest part
+
+The following extension uses the [triangle removal lemma of Ruzsa and Szemerédi](https://arxiv.org/abs/1006.1300). Suppose the ordinary sets $`A,B,C`$ have sizes $`t,t,u`$ with $`(1+\delta)t\le u\le Lt`$ for fixed $`\delta\gt0`$ and $`L`$, that $`|S|=t+o(t)`$, and that $`M=o(t^2)`$ as above. Suppose also that the internal edges of $`C`$ admit a vertex cover of size $`o(t)`$. We claim
+
+```math
+e(G)\le 2t^2+2tu+o(t^2)
+=\frac{n^2}{4}-\frac{(u-t)^2}{4}+o(t^2).
+```
+
+Perform the same trimming as before. Use a cover $`K_C`$ of size $`o(t)`$ in the row argument, allowing it to exceed $`2D+1`$. Neither $`A`$ nor $`B`$ can lack a small cover in the earlier sense. For then the fixed-neighbor argument for the other two parts would give $`r_C\ge u-o(t)`$, impossible since there are only $`t+o(t)`$ rows. For each of $`A,B`$, the product inequality paired with $`C`$ gives rank $`t-o(t)`$ since the deficit of $`C`$ is at least $`\delta t-o(t)`$. Hence we again have both matchings and $`e(S,A)+e(S,B)=o(t^2)`$.
+
+Fix $`a\in A`$ and let $`X=(C\setminus K_C)\cap N(a)`$. Put $`X_v=X\cap N(v)`$. We show that, except for $`o(t^2)`$ incidences, each $`s\in S`$ and $`c\in X_s`$ admit a witness $`w\in S\setminus\{s\}`$ with
+
+```math
+X_s\cap X_w=\{c\}.
+```
+
+Ignore $`s`$ with $`|X_s|\le 2D+2`$. Use the coloring for deletion of $`ac`$. If either $`A`$ or $`B`$ has two heavy colors, $`C`$ has exactly one. As in Case 2, a neighbor $`w`$ of $`c`$ in that heavy color meets $`X`$ only at $`c`$, so it differs from $`s`$.
+
+Otherwise $`A,B`$ each have a single heavy color. By the matchings, we may assume $`s`$ lacks both colors at a cost of $`o(t)`$ incidences per $`c`$. Also $`s`$ avoids the color shared by $`a,c`$. All vertices of $`X_s\setminus\{c\}`$ avoid these four colors, so they share a fifth color. A neighbor $`w`$ of $`c`$ in that fifth color must exist to block recoloring. It misses all of $`X_s\setminus\{c\}`$ and so cannot belong to $`A`$ or $`B`$ by the bound on cross defects. It differs from $`s`$.
+
+In both cases $`w\in K_C\cup S`$, by independence of $`C\setminus K_C`$. Choose one witness for each remaining incidence. With $`s`$ fixed these witnesses are distinct, so ignoring choices in $`K_C`$ costs only $`o(t^2)`$ incidences in total. This proves the assertion.
+
+Draw the arrow $`s\to w`$ for each retained incidence, labeling it by $`c`$. A pair used in both directions has the same label both ways. On $`S\cup X`$ form an auxiliary graph by keeping just these doubly used pairs and, for each such pair, the two edges to its label. To avoid triangles inside $`S`$, keep only pairs crossing a bipartition of $`S`$ that retains at least half the pairs, and keep the label edges just for these pairs. Such a partition exists by averaging.
+
+The only triangles are the retained pairs together with their labels, by the singleton intersection. They are edge-disjoint, since each incidence $`(s,c)`$ has only one chosen witness. There are $`O(t^2)`$ triangles, so the triangle removal lemma says $`o(t^2)`$ edges suffice to meet them all. Thus there were only $`o(t^2)`$ doubly used pairs to begin with. We obtain
+
+```math
+e(S,C)=e(S,X)+o(t^2)\le\binom{|S|}{2}+o(t^2).
+```
+
+Adding the trivial bound on $`G[S]`$, the three cross-pair bounds and the negligible contributions proves the claim. The cover hypothesis on $`C`$ is used both to obtain the matchings and to charge almost all incidences to pairs within $`S`$.
