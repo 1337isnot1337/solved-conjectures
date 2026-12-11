@@ -2,7 +2,7 @@
 
 **Written proof · No Lean verification · No independent review**
 
-[Integer cutoffs](PROOF.md) · [Inverse range and limit sets](RANGE.md) · [Sources and verification](REVIEW.md) · [Finite checks](check.py) · [Research issue](https://github.com/1337isnot1337/solved-conjectures/issues/1412)
+[Integer cutoffs](PROOF.md) · [Inverse range and limit sets](RANGE.md) · [Two windows and a gap](GAPS.md) · [Sources and verification](REVIEW.md) · [Finite checks](check.py) · [Research issue](https://github.com/1337isnot1337/solved-conjectures/issues/1412)
 
 How many positive integers strictly below $t/k$ can one select without any subset summing to $t$? [Erdős and Graham](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf#page=55) asked this on printed page 59 of their 1980 book. The following answer is exact for each fixed positive **integer** $k$ and all sufficiently large positive integers $t$.
 
@@ -31,8 +31,8 @@ Even fixing $q$ does not always force convergence. For fixed $c$ sufficiently cl
 \theta_q=\max\{q-2+1/q,\ (p-1)(2-p/q)\}.
 ```
 
-For instance, this gives $25/4$ for $q=8$ and $70/9$ for $q=9$. The companion also describes all subsequential limits when $`0<c\le1/23`$ or $`22/23\le c<1`$. The results supply no effective starting threshold. The [general real-cutoff problem](https://www.erdosproblems.com/361) and a classification of all limit sets are outside this result.
+For instance, this gives $25/4$ for $q=8$ and $70/9$ for $q=9$. [The gap argument](GAPS.md) extends the companion's description of all subsequential limits to $`0<c\le1/7`$ and $`6/7\le c<1`$. It includes an [exact rational certificate](gaps.py) for the intermediate inequalities. The results supply no effective starting threshold. The [general real-cutoff problem](https://www.erdosproblems.com/361) and a classification of all limit sets are outside this result.
 
 ## Credit
 
-OpenAI Codex developed this argument for Cinna Davis’s project. The [source record](REVIEW.md) credits the earlier results, constructions and methods used here. If you use this work, please credit its authors and cite both [Cinna Davis’s project](https://itsdavis.com/) and the [integer-cutoff proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-361-critical/PROOF.md) or [range proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-361-critical/RANGE.md) you used. For author context, see [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337).
+OpenAI Codex developed this argument for Cinna Davis’s project. The [source record](REVIEW.md) credits the earlier results, constructions and methods used here. If you use this work, please credit its authors and cite both [Cinna Davis’s project](https://itsdavis.com/) and the [integer-cutoff proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-361-critical/PROOF.md), [range proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-361-critical/RANGE.md) or [gap proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-361-critical/GAPS.md) you used. For author context, see [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337).

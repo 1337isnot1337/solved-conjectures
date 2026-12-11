@@ -48,4 +48,10 @@ Additional checks on the range proof covered the following points.
 - The translated interval theorem uses $m-2$ in its division step. The fold count is rounded to a multiple of the difference gcd, and the large-minimum case permits the limiting minimum to equal one half.
 - The inverse theorem can have $q(sT)>q(s)$. In the limit formula the least nondivisor of the actual target is used instead. The fixed-$`s`$ optimization need only consider primes not dividing $s$.
 
+## Extending the range of limit sets
+
+[Issue 1512](https://github.com/1337isnot1337/solved-conjectures/issues/1512) tracks the remaining part of Problem 9.3. The [gap proof](GAPS.md) extends Theorem B through the ratios from 7 to 23. It uses the same sources as the range proof, plus the repeated-sum endpoint estimate of ChanTinPing, Lemma 4.4. I rechecked the source versions, the venue results above, both branch catalogues and the issue records. The formal statement of the problem, the known envelope calculations and the variational formula do not give this finite list of limits. I found no matching prior determination in these bounded searches.
+
+For this extension I checked that lowering the extra threshold leaves every full copy in the Apéry inequality intact, that a prefix gcd failing to divide the target leaves enough multiples to finish a representation, and that the two different gaps used to estimate the remaining mass each give valid upper bounds. The numerical screen by itself was insufficient for narrow regions in two parameters. [The exact certificate](gaps.py) uses integer enumeration and rational arithmetic. Each terminal rectangle requires one common convex bound at all four corners. Running `python3 gaps.py` from this directory passed 117 rectangles and 129 residue cases. The proof addresses only the stated ranges and does not settle Problem 9.3 throughout the central interval.
+
 No effective threshold, independent review, external refereeing or Lean verification is claimed. The [temporary review waiver](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies.
