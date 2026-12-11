@@ -47,9 +47,9 @@ The total-cap mode uses the same subset-sum and adjacency checks. Starting a suf
 /tmp/searles-minimum --total 355
 ```
 
-## Related seven-weight bounds
+## Cardinality-separated follow-up
 
-A separate [exact chamber enumeration](https://github.com/farilyaz/MathProofs/blob/1dac95467415e9eb9d8f866f9447f406326c6071/conjectures/searles-counterexample/CARDINALITY.md) gives a sharp maximum of 13 flippable pairs and 13 facets for seven positive real weights whose strict subset-sum order is grouped by cardinality. The same report excludes counterexamples among all seven-weight positive integer vectors capped at 100. The unrestricted seven-weight case remains open here.
+A [separate exact enumeration](https://github.com/farilyaz/MathProofs/blob/4170457a277a6840653f5210318811a53233c94e/conjectures/searles-counterexample/CARDINALITY.md) determines the sharp maxima when the strict order of positive real weights is grouped by subset cardinality. For seven weights these are 13 flippable pairs and 13 facets. For eight weights they differ: 21 flippable pairs and 20 facets. The report also proves sharp disjoint adjacency counts of 30 and 49, respectively, which transfer to sufficiently large primes within any fixed multiplicative interval. These are restricted results. The unrestricted seven-weight case remains open here.
 
 ## Discovery and review status
 
