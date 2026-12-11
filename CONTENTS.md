@@ -141,6 +141,12 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 | --- | --- | --- | --- |
 | [Parashar’s regular constituent conjecture](results/parashar-gln-regular-principal-series/) | For every $`n\ge2`$, every $`\ell\ge2`$, every finite commutative local principal ideal ring $`\mathcal{O}_\ell`$, and every torus character $`\chi`$, the principal series representation $`\mathop{\mathrm{Ind}}_B^{\mathrm{GL}_n(\mathcal{O}_\ell)}(\chi)`$ contains a unique irreducible regular constituent, with multiplicity one and an explicit closed-form dimension. | ⬜ Not formalized | [Proof](results/parashar-gln-regular-principal-series/PROOF.md) · [Independent review and prior art](results/parashar-gln-regular-principal-series/REVIEW.md) · [Exact verifier](results/parashar-gln-regular-principal-series/verify.py) |
 
+## Exact orders of additive bases
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Plagne’s exact-order bound for additive bases](results/plagne-exact-order/) | Conjectures 2 and 28. After one deletion preserving the basis property, exact order at most h becomes at most h(h+1)/2 + 1 for every h ≥ 2. The finite theorem gives periodicity and multiple representations. | ⬜ Not formalized | [Computer-assisted proof](results/plagne-exact-order/PROOF.md) · [Exact enumeration](results/plagne-exact-order/verify.py) · [Source and checks](results/plagne-exact-order/REVIEW.md) |
+
 ## Dense color-critical graphs
 
 | Result | Scope | Lean status | Evidence |

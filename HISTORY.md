@@ -1,5 +1,9 @@
 # History
 
+## 11 December 2026 — Plagne’s conjectures on exact additive bases
+
+[A packing of difference sets](results/plagne-exact-order/) proves Plagne’s 2004 Conjecture 28 for finite cyclic groups. His reduction gives Conjecture 2 on the Erdős–Graham function for every order. The proof uses an exhaustive integer check at orders 7 through 47 and has no Lean verification or independent review.
+
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
