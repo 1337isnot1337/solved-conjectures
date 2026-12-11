@@ -1,6 +1,16 @@
 # Independence in sparse random Cayley graphs
 
-**Partial result, 11 December 2026.** [The proof](PROOF.md) gives a two-sided estimate on every rectangle of a properly edge-coloured bipartite graph when colours are sampled independently. This implies that, with high probability, a random Cayley graph on **any** group of order $n$ has independence number at most
+**Partial results, 11 December 2026.** Two different questions lead to different exponents.
+
+**Prescribed number of generators.** [The construction](FORBIDDEN-SUMS.md) gives, for every finite abelian group of order $n$ and every $1\le t\le n$, a set of $t$ forbidden sums with independence at most
+
+```math
+ (n/t)\exp\big(O((\log n)^{2/3}(\log\log(3n))^{1/3})\big).
+```
+
+In particular the largest set that cannot be expressed as $A+A$ in an abelian group of odd order has size $n-n^{1/2+o(1)}$. This uses the lower bound of Chae and Lee for the number of omissions. The overhead above is larger than the conjectured power of a logarithm. The argument builds on Wang's interval construction for Erdős 788. It uses invariant factors and successive quotient groups to handle unbounded rank and arbitrary generator counts.
+
+**Random generators.** [The proof](PROOF.md) gives a two-sided estimate on every rectangle of a properly edge-coloured bipartite graph when colours are sampled independently. This implies that, with high probability, a random Cayley graph on **any** group of order $n$ has independence number at most
 
 ```math
  C p^{-3/2}\log^2(2n).
@@ -22,6 +32,9 @@ This is a written proof. The check below uses exact rational arithmetic for 384 
 
 ```sh
 python3 check_thinning.py
+python3 check_layers.py
 ```
+
+The second script checks the arithmetic of 17,928 mixed-radix triples, 11,664 pairs of child lists with their translations, and 729 sums in a nonsplit extension. The size estimates are proved in the text.
 
 The [source and prior-work notes](SOURCES.md) give the novelty limits. Work is tracked in [issue 1378](https://github.com/1337isnot1337/solved-conjectures/issues/1378). The separate deterministic optimal covering problem is [issue 1376](https://github.com/1337isnot1337/solved-conjectures/issues/1376).
