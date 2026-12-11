@@ -2,7 +2,7 @@
 
 **Disproof.** An isosceles triangle of sides $`(1716,1716,3003)`$ can be tiled by 5,577 congruent triangles of sides $`(16,33,28)`$. Its scale is $`13\lt14`$ in the conjecture. The construction gives infinitely many primitive tile shapes and saves a positive fraction of the proposed threshold along a sequence of them.
 
-**Lean status:** none. Written proof and [exact checks](verify.py). No independent review. [Tracking issue 1557](https://github.com/1337isnot1337/solved-conjectures/issues/1557).
+**Lean status:** none. Written proof and [exact checks](verify.py). No independent review. [Sources and proof checks](REVIEW.md). [Tracking issue 1557](https://github.com/1337isnot1337/solved-conjectures/issues/1557).
 
 ## The conjecture
 
@@ -39,6 +39,8 @@ In particular $`g\le2v`$. Taking $`v=2u-1`$ for $`u\ge3`$ gives coprime pairs wi
 |---:|---:|---:|:---|---:|---:|:---|---:|
 | 3 | 5 | 2 | 9, 16, 15 | 10 | 10 | 480, 480, 800 | 1,600 |
 | 4 | 7 | 2 | 16, 33, 28 | 13 | 14 | 1716, 1716, 3003 | 5,577 |
+
+![The seven similar triangles and three parallelograms in the first example, followed by all 1,600 tiles](dissection.svg)
 
 ## The dissection
 
