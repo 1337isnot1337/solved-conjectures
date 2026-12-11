@@ -226,6 +226,10 @@ Read the [proof](../results/chen-parity-free-exact-one-marker/PROOF.md) and [ind
 With NetworkX 3.6.1, run `python3 results/chen-parity-free-exact-one-marker/verify.py --seed 1011 --trials 900`.
 The seeded replay tests the residual-flow step, not the entire theorem. No Lean verification was performed.
 
+## Prescribed dice tournaments and recurring ties
+
+Run `python3 results/jeffries-dice-tournaments/verify.py` with Python 3.12. The [checker](../results/jeffries-dice-tournaments/verify.py) compares integer counts from convolutions of fixed dice at several roll counts, including ties after strict results. Both [the construction](../results/jeffries-dice-tournaments/proof.md) and [the result on infinite recurrence](../results/jeffries-dice-tournaments/ties.md) are proved without computation. See the [examples and review limits](../results/jeffries-dice-tournaments/review.md).
+
 ## Finite planar subtraction games
 
 Run `python3 results/planar-subtraction-games/check_planar_game.py` to verify the complete residue table and compare direct legal play on 397,440 positions with the binomial formula. The [proof](../results/planar-subtraction-games/PROOF.md) and [independent review](../results/planar-subtraction-games/REVIEW.md) cover the nonperiodic rational line and both nonsemilinearity conclusions. The contributor’s external Lean build is described in the [source receipt](../results/planar-subtraction-games/AUDIT.md).

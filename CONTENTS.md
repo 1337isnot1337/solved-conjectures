@@ -196,6 +196,12 @@ Earlier sources established the exceptional orders. These companion theorems are
 | --- | --- | --- | --- |
 | [Tom–Vailaya’s weighted trace conjecture](results/tom-vailaya-weighted-trace/) | Complete proposed proof of journal Conjecture 74, for every natural unit interval graph on at least two vertices: the ascent-weighted chromatic quasisymmetric function after identifying the endpoints is the trace of the published forest-triple matrix. Directed edge multiplicities are retained. This trace identity is separate from Ellzey’s positivity and unimodality conjecture. | Partial Lean. The literal finite-color closure trace, endpoint gluing product, weighted path tests, symbolic color-basis invertibility, and endpoint reflection are checked. | [Proof](results/tom-vailaya-weighted-trace/PROOF.md) · [Source and review audit](results/tom-vailaya-weighted-trace/AUDIT.md) · [Replay](results/tom-vailaya-weighted-trace/verify.py) · [Issue #338](https://github.com/1337isnot1337/solved-conjectures/issues/338) |
 
+## Nontransitive dice
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Prescribed dice tournaments and recurring ties](results/jeffries-dice-tournaments/) | Fair integer dice realize every finite sequence of pairwise majorities, including prescribed ties. For bounded integer-valued dice, a pair that ties infinitely often always ties. This answers Jeffries’s question and both readings of Buhler, Graham and Hales’s question. | ⬜ Not formalized | [Finite construction](results/jeffries-dice-tournaments/proof.md) · [Recurrence proof](results/jeffries-dice-tournaments/ties.md) · [Sources](results/jeffries-dice-tournaments/prior-art.md) · [Checks](results/jeffries-dice-tournaments/review.md) |
+
 ## Word-count games
 
 | Problem | Result | Formalization | Evidence |
