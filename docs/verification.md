@@ -550,6 +550,10 @@ Complete for both written conclusions. The literal count has exact degree `2r` i
 The pinned strict source build, all-owned transitive axiom audit (815 declarations, 719 theorems), and stock kernel replay passed for the exact six-module closure. The aggregate repository gate is separate. [Lean scope and receipt](../results/burstein-a218225-enumeration/FORMALIZATION.md).
 
 
+## Klotz’s logarithmic density question for one linear equation
+
+The [proof](../results/klotz-linear-equation/proof.md) has no computational dependencies. Check the choice of fixed frequencies in the [limit lemma](../results/klotz-linear-equation/scale-limit.md), then the separation of different copies in Section 4 of the proof. The [audit](../results/klotz-linear-equation/audit.md) records the self-check and the [source notes](../results/klotz-linear-equation/prior-art.md) distinguish the question from unweighted density problems.
+
 ## Pomerance–Sárközy’s fluctuation conjecture
 
 With the pinned Lean toolchain and Mathlib installed, run the target
