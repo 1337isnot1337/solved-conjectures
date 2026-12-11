@@ -15,6 +15,8 @@ def phi(x, y):
 def corner(k, q, x, b):
     y, u = 1-b, x-k
     r = F(3, 25) if k == 6 else max(F(1, q), 1-x/(k+1), x/((k+1)*(k+2)))
+    if k == 4:
+        r = max(1-x/5, (2-x/6)/7)
     p = max(phi(x, b), (2*b-k*r)/(q-k+1))
     h = max(F(1, 2), k*r-(k-1)*p)
     a = h-b

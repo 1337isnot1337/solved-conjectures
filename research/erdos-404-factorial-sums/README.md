@@ -10,6 +10,14 @@ For fixed smallest index $`a`$ let $`f(a,p)`$ be the supremum of the valuations 
 
 for an absolute $`c>0`$. In particular $`f(1,p)`$ grows faster than every fixed power of $`p`$. The argument uses a [Hankel determinant estimate](hankel.md) to show that short runs of consecutive products cover every residue by subset sums. It gives no prime with $`f(1,p)=\infty`$.
 
+A second [density theorem](integer-levels.md) gives a multiplier $`A_p=p^{H/3}`$ with $`H=\lfloor c_0\log p/\log\log p\rfloor`$. For each sufficiently large prime, the density of starts satisfying
+
+```math
+ f(a,p)-v_p(a!)\ge\lfloor A_p\log_p a\rfloor
+```
+
+equals the Haar measure of all p-adic starts admitting exact cancellation. The exceptional proportion is $`p^{-1+o(1)}`$ as $`p`$ grows. This uses a [recursive estimate on the Fourier coefficients of the tail](tail-estimate.md).
+
 [Prior work and scope](sources.md) include the correction to the earlier density claim.
 
 ## Background from 28 November

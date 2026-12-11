@@ -9,7 +9,7 @@ This is the order question in [Kalai, Problem 4.5 and its discussion](https://ar
  \le \frac{\pi e/4+o(1)}{n}.
 ```
 
-In particular the deficit is of order $`1/n`$, closing the logarithmic gap in the survey. The constants are not asserted to be sharp.
+In particular the deficit is of order $`1/n`$, closing the logarithmic gap in the survey. The [limit proof](limit.md) strengthens the lower estimate and shows that the leading constant exists.
 
 The lower estimate for the deficit is classical. Take the regular-simplex cells on the unit sphere and their cones in the unit ball. Their diameter ratio is
 
