@@ -136,7 +136,34 @@ To see this, translate the endpoint set so that an interval of $`\lfloor p/3\rfl
 
 Bounded $`D`$ therefore forces the longest progression to grow whenever $`K\to\infty`$, by Szemerédi's theorem. More quantitatively, the bound $`r_k(K)\le C_k K\exp(-c_k(\ln K)^{\epsilon_k})`$ in the September 2026 preprint gives the same conclusion when $`h\ge a>0`$ and $`D\le n^C`$ for any fixed $`C`$. Indeed the displayed lower bound on $`D^3`$ then exceeds every fixed power of $`n`$ if a fixed $`k`$-term progression is absent. The construction above has exponential doubling in the four-point range, since its full set satisfies $`|S_n+S_n|\ge K^{1+\delta}`$. [*Quasipolynomial Bounds for Arithmetic Progressions*, abstract and Theorem 1.1](https://github.com/openai/math/blob/main/preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/paper.pdf)
 
-This gives growth with the prime at every sufficiently large degree-one reduction of **each fixed Salem number** $`1<\beta<2`$, assuming the stated preprint bound. Write $`d=\deg\beta`$. On the real line the successive gaps of the sorted binary endpoints are at most one. Inductively the next set is the union of the old set with its translate by $`\beta^j`$, and the distance from that translate's first point to the old maximum is at most one. Its span is $`(\beta^n-1)/(\beta-1)`$, so its cardinality is $`\gg_\beta\beta^n`$. In the order lattice, sums of two endpoints have expanding coordinate $`O_\beta(\beta^n)`$, contracting coordinate $`O_\beta(1)`$, and all $`d-2`$ remaining real dimensions have size $`O_\beta(n)`$. Enlarging by a fixed fundamental cell bounds the doubled set by $`O_\beta(\beta^n n^{d-2})`$. Ordinary distinct endpoints remain distinct modulo each such prime for large $`n`$, since every nonzero difference has absolute norm at most $`n^d\beta^{n-1}<2^n\le p`$. Hence $`h\ge\ln\beta-o(1)`$ and $`D=O_\beta(n^{d-2})`$ at the prime. The preceding criterion applies. Its constants and onset can depend on the Salem number. The estimate required for Lehmer is uniform over every eligible multiplier in a single band.
+### A degree threshold that is uniform over the algebraic source
+
+Take any algebraic integer $`\beta`$ of degree $`d`$ with a reduction $`\beta\mapsto y`$ in $`\mathbb F_p`$. For an absolute constant $`C`$ one has
+
+```math
+                    |S_n(y)+S_n(y)|\le (Cn)^d M(\beta)^{n-1}.
+```
+
+For each embedding $`\sigma`$, divide its coordinate by $`R_\sigma=2n\max(1,|\sigma\beta|)^{n-1}`$. The scaled native sums of two endpoints lie in a product of unit intervals and discs in $`d`$ real dimensions, with $`V=\prod_\sigma R_\sigma=(2n)^dM(\beta)^{n-1}`$, counting conjugate complex embeddings twice. Two different points differ in some scaled real coordinate by at least $`V^{-1/d}/\sqrt2`$. Otherwise their scaled complex moduli and real absolute values would all be less than $`V^{-1/d}`$, contradicting the nonzero integral norm of their unscaled difference. A grid of cubes of side $`V^{-1/d}/2`$ in $`[-1,1]^d`$ bounds the native count by $`(C_0V^{1/d})^d`$ for an absolute $`C_0`$. Reduction can only decrease the count. In particular the constant is independent of the field, its discriminant and its degree.
+
+Suppose a fixed $`k\ge3`$ is absent. The unit-step bound gives $`h\ge\ln((k-1)/(k-2))`$. Combining the grid estimate with Schoen's inequality gives the first inequality below for every sufficiently large $`n`$. The second uses the cited September 2026 preprint, with $`0<\epsilon_k\le1/2`$ after decreasing its exponent if necessary.
+
+```math
+ d\ln(Cn)+(n-1)\ln M(\beta)-\ln K
+ \ \ge\ \tfrac13\ln(K/r_k(K))-O_k(1)
+ \ \ge\ c_k n^{\epsilon_k}.
+```
+
+For an algebraic-integer lift with $`M(\beta)\le2`$, one can remove the observed prime count from this inequality. In one reduction fiber any two distinct native endpoints have difference of absolute norm at least $`p`$. In the same grid proof with a norm lower bound $`q`$ in place of one, the separation is at least $`(q/V)^{1/d}/\sqrt2`$, giving a count at most $`C_0^d\max(1,V/q)`$. For the ordinary endpoints take $`q=p`$ and $`V=n^d M(\beta)^{n-1}`$. Since $`M(\beta)^n\le 2^n\le p`$, each reduction fiber has size at most $`(Cn)^d`$, even when $`M(\beta)`$ approaches two. Let $`b(\beta)`$ denote the native binary rate, defined by the same subadditive limit as above. There are at least $`\exp(nb(\beta))`$ native endpoints at each width. Therefore $`\ln K\ge nb(\beta)-d\ln(Cn)`$. A missing $`k`$-term progression forces the uniform inequality
+
+```math
+                2d\ln(Cn)+n\big(\ln M(\beta)-b(\beta)\big)
+                        \ \ge\ c_k n^{\epsilon_k}.
+```
+
+In particular, if $`b(\beta)=\ln M(\beta)`$, the absence of a $`k`$-term progression forces $`d\gg_k n^{\epsilon_k}/\ln n`$. Subject to the cited preprint estimate, **every sequence of reductions with this equality and $`d=n^{o(1)}`$ has progressions of unbounded length**. The equality already implies $`M(\beta)\le2`$ because there are at most $`2^n`$ binary words. This conclusion applies at every prime admitting the reduction, with no multiplicative-order restriction.
+
+In particular the degree threshold covers varying Salem numbers throughout $`(1,2)`$. For a real radix $`1<\beta<2`$, the successive gaps of the sorted native binary sums are at most one. At each induction step one adjoins the old set translated by $`\beta^j`$, whose first point is at most one above the old maximum. The resulting span $`(\beta^n-1)/(\beta-1)`$ gives at least $`\beta^n`$ distinct values. A Salem number has $`M(\beta)=\beta`$, so the general upper bound on its native rate gives $`b(\beta)=\ln M(\beta)`$ as required. The fixed-band problem still includes multipliers in degrees above the threshold and multipliers for which no lift with these properties is known.
 
 ## Why geometric generators matter
 
