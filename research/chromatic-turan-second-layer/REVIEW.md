@@ -22,4 +22,18 @@ D has clique number 3 and chromatic number 5.
 Edge count passed for 1400 joins covering all tested residues.
 ```
 
-This is author checking. No independent mathematical review, external refereeing or Lean verification has been performed. The [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies to the publication process.
+## Second internal check, 11 December 2026
+
+A second Codex session reviewed the [original research package](https://github.com/1337isnot1337/solved-conjectures/tree/a3c3fcc1ecccd1666d00588686041c1457ff7956/research/chromatic-turan-second-layer) for publication. It rechecked the sparse realization of types, the effective bounds on singletons, the colors at the middle and endpoints of each path, the rounding argument and the signs deciding the last spectral ties. It also reran the verifier.
+
+For a separate exact calculation of the four comparisons in [Section 3](SPECTRAL.md#3-comparing-the-remaining-ties), let $`D`$ be the diagonal matrix of cell sizes and $`K`$ the cell nonadjacency matrix there. The matrix determinant lemma gives
+
+```math
+ 1+R_H(\lambda)
+ =\frac{\det(\lambda I+(K+\mathbf{1}\mathbf{1}^T)D)}
+ {\det(\lambda I+KD)}.
+```
+
+For each $`r=3,\ldots,8`$ set $`\lambda=(r-1)p`$, so $`g=1/r`$. For each of the eight block variants with $`h`$ cells, both determinants are polynomials of degree at most $`h`$ in $`p`$. Evaluate them by integer elimination at $`p=4,\ldots,4+h`$, interpolate, and divide the resulting polynomials in descending order. Express the coefficients in powers of $`1/\lambda`$ and compare the four differences through their claimed leading orders. All leading terms and lower-order zeros agreed at all six points. This calculation avoids the coefficient recurrence in the verifier.
+
+These are internal checks of a written proof. There has been no external mathematical review, peer review or Lean verification. The [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies to the publication process.

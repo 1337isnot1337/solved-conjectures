@@ -24,4 +24,4 @@ For example, when two extra colors are required, the answer for $`r\ge4`$ uses t
 
 Run `python3 verify.py` in this directory with Python 3.12 or later. The [verifier](verify.py) checks four polynomial identities by exact integer arithmetic and separately tests the finite blocks and the edge formula on sample joins.
 
-**Lean status:** none. This is an unrefereed written argument with an exact arithmetic check. It has no independent mathematical review. See [tracking issue #1458](https://github.com/1337isnot1337/solved-conjectures/issues/1458).
+**Lean status:** none. This is an unrefereed written argument with an exact arithmetic check. OpenAI Codex developed the [original argument](https://github.com/1337isnot1337/solved-conjectures/tree/a3c3fcc1ecccd1666d00588686041c1457ff7956/research/chromatic-turan-second-layer) under the direction of Cinna Davis. A second Codex session checked the argument and the four spectral comparisons. No external mathematical review has been obtained. See [tracking issue #1458](https://github.com/1337isnot1337/solved-conjectures/issues/1458).
