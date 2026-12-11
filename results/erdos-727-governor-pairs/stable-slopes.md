@@ -45,7 +45,7 @@ Every ergodic component $`C`$ of $`T`$, outside a common null set, gives each re
 
 ## Averaging the shifts
 
-For fixed $`A`$ and fixed integer shifts $`b_i`$ put $`G=A{\bf1}_{E_A}`$. Then
+For fixed $`A`$ and fixed integer shifts $`b_i`$ put $`G=A\mathbf{1}_{E_A}`$. Then
 
 ```math
 \int G(x)\prod_i f(T^{b_i}x)\,d\mu(x)
@@ -55,7 +55,7 @@ For fixed $`A`$ and fixed integer shifts $`b_i`$ put $`G=A{\bf1}_{E_A}`$. Then
  {\sum_{\ell\le B,\ \ell\ \mathrm{prime}}\ell^{-1}}. \tag{3}
 ```
 
-We give the entropy argument to clarify the residue weight and the order of limits. It follows the method of [Tao and Teräväinen, Section 3](https://arxiv.org/abs/1708.02610) and their [weak stability correspondence, Section 2](https://arxiv.org/abs/1904.05096). For $`\ell\nmid A`$, inserting $`\ell{\bf1}_{E_\ell}`$ in the integral on the right gives the left side exactly by $`D_\ell`$. We show that the weighted effect of subtracting one from this inserted factor averages to zero.
+We give the entropy argument to clarify the residue weight and the order of limits. It follows the method of [Tao and Teräväinen, Section 3](https://arxiv.org/abs/1708.02610) and their [weak stability correspondence, Section 2](https://arxiv.org/abs/1904.05096). For $`\ell\nmid A`$, inserting $`\ell\mathbf{1}_{E_\ell}`$ in the integral on the right gives the left side exactly by $`D_\ell`$. We show that the weighted effect of subtracting one from this inserted factor averages to zero.
 
 For $`P=2^a`$ consider $`P\le\ell<2P`$. Record a block $`U_a`$ of the finite alphabet process $`(f,G)`$ on $`[-MP,MP)`$, with fixed integer $`M>2\max_i|b_i|+2`$. Let $`V_a`$ be the residues for the primes of this block, and $`V_{\lt a}`$ all earlier prime residues. These residue coordinates have independent uniform laws by the Chinese remainder theorem. Put
 
@@ -68,11 +68,11 @@ The conditional entropy $`H(U_{a+1}\mid V_{\lt a+1})`$ is at most twice $`H(U_a\
 By stationarity one may replace each integral error by the expectation of the average over $`1\le h\le P`$ of
 
 ```math
-(\ell{\bf1}_{\ell\mid x+h}-1)G(T^h x)
+(\ell\mathbf{1}_{\ell\mid x+h}-1)G(T^h x)
 \prod_i f(T^{h+\ell b_i}x).
 ```
 
-For fixed block data this average is a function of the single residue modulo $`\ell`$ and has absolute value at most $`3A`$. Under a comparison law keeping $`(U_a,V_{\lt a})`$ unchanged and making $`V_a`$ independent uniform, these variables are conditionally independent and centered. The logarithm of the exponential moment at real $`t`$ of their sum with weights $`1/\ell`$ is at most $`O_A(t^2/(Pa))`$ by the bounded-variable exponential moment bound and the prime counting upper bound. The relative entropy of the actual law from the comparison law is $`I_a`$. By the entropy inequality $`t\mathbb E Z\le I_a+\log\mathbb E_{\rm comp}\exp(tZ)`$ for the weighted sum $`Z`$ (Jensen applied with the likelihood ratio), optimizing in $`t`$ bounds the absolute block error by $`O_A(\sqrt{I_a/(Pa)})`$. Cauchy–Schwarz sums this to $`O_A(\sqrt{\log(2+\log B)})`$, negligible relative to the prime reciprocal sum. A partial last block satisfies the same bound. This proves (3).
+For fixed block data this average is a function of the single residue modulo $`\ell`$ and has absolute value at most $`3A`$. Under a comparison law keeping $`(U_a,V_{\lt a})`$ unchanged and making $`V_a`$ independent uniform, these variables are conditionally independent and centered. The logarithm of the exponential moment at real $`t`$ of their sum with weights $`1/\ell`$ is at most $`O_A(t^2/(Pa))`$ by the bounded-variable exponential moment bound and the prime counting upper bound. The relative entropy of the actual law from the comparison law is $`I_a`$. By the entropy inequality $`t\mathbb E Z\le I_a+\log\mathbb E_{\mathrm{comp}}\exp(tZ)`$ for the weighted sum $`Z`$ (Jensen applied with the likelihood ratio), optimizing in $`t`$ bounds the absolute block error by $`O_A(\sqrt{I_a/(Pa)})`$. Cauchy–Schwarz sums this to $`O_A(\sqrt{\log(2+\log B)})`$, negligible relative to the prime reciprocal sum. A partial last block satisfies the same bound. This proves (3).
 
 By [Tao and Teräväinen, Proposition 2.6](https://arxiv.org/abs/1904.05096), the right side of (3) equals the iterated limit of the same correlations with $`\ell`$ replaced by $`n`$ averaged logarithmically up to $`N`$ subject to $`(n,W)=1`$, first $`N\to\infty`$ and then $`w\to\infty`$, where $`W=\prod_{p\le w}p`$. To match that proposition, translate all coefficients, including zero for $`G`$, by the same integer to make them positive and insert constant functions at missing positions. Invariance of the integral permits this translation separately for each averaging index.
 
@@ -137,7 +137,7 @@ R_B=\sum_{p\le B}\frac1p . \tag{6}
 In fact approximate $`h`$ on this component in $`L^2`$ by a single bounded conditional expectation $`g`$ on a finite-dimensional nilsystem factor. This uses the structure theorem as stated in [the roots lemma](prime-roots.md). That factor has finite rational spectrum, so $`g`$ is admissible for all sufficiently large primes. For the fixed error $`u=|h-g|^2`$, the weighted average of the second term in (5) is
 
 ```math
-\int u\,\frac{\sum_{p\le B}{\bf1}_{E_p}}{R_B}\,d\mu_C
+\int u\,\frac{\sum_{p\le B}\mathbf{1}_{E_p}}{R_B}\,d\mu_C
 \longrightarrow \int u\,d\mu_C
 ```
 
