@@ -1,5 +1,9 @@
 # History
 
+## 11 December 2026 — Ackelsberg–Richter’s Freiman theorem for density
+
+Answers [Question 16.10](https://arxiv.org/pdf/2604.12864v1#page=114) for both definitions of Bohr sets. With separate widths, bounded dimension suffices for containment at comparable density. With one common radius, the sharp worst-case dimension grows logarithmically in the reciprocal density. [Written proof](results/ackelsberg-richter-density-freiman/PROOF.md) · [Self-audit and finite checks](results/ackelsberg-richter-density-freiman/REVIEW.md)
+
 ## 8 December 2026 — Window moments for Erdős’s minimum overlap problem
 
 Records the reviewed reconstruction of a balanced profile from degree-two moment tables, with an explicit convergence rate, and the two-prefix exclusion for three published mixtures. The exact minimum-overlap constant remains open. [Proof and review](results/erdos-36-minimum-overlap/)
