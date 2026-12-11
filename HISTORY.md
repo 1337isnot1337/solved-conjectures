@@ -1,5 +1,9 @@
 # History
 
+## 11 December 2026 — Erdős’s minimum-degree problem for four-critical graphs
+
+[The maximum minimum degree](results/erdos-1032-order/) is Θ(n/log n) for all sufficiently large n. A construction with binary addresses makes a prescribed set of edges indispensable at every vertex. It matches the bound from Ethan Yang’s sparse certificate theorem. [Proof](results/erdos-1032-order/PROOF.md) · [Construction](results/erdos-1032-order/ROUTING.md) · [Scope and checks](results/erdos-1032-order/REVIEW.md)
+
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)

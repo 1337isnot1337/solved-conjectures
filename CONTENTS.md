@@ -145,6 +145,7 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
+| [Erdős’s minimum-degree problem for four-critical graphs](results/erdos-1032-order/) | The largest possible minimum degree is Θ(n/log n) for every sufficiently large order. A construction matches the quantitative bound of Ethan Yang. | ⬜ Not formalized | [Proof](results/erdos-1032-order/PROOF.md) · [Construction details](results/erdos-1032-order/ROUTING.md) · [Checks](results/erdos-1032-order/REVIEW.md) |
 | [Erdős’s nine-color critical graph conjecture](results/erdos-917-critical-graphs/) | The maximum edge count in an n-vertex 9-critical graph has lower coefficient 2/5, exceeding the predicted 1/3. The construction works for every fixed k ≥ 7. The six-color problem remains separate. | ⬜ Not formalized | [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Sources and checks](results/erdos-917-critical-graphs/REVIEW.md) |
 
 ## Erdős–Selfridge binomial coefficients
