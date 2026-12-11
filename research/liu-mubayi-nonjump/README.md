@@ -1,15 +1,19 @@
 # Liu and Mubayi’s conjecture on jumps below 4/9
 
-**Disproof.** Infinitely many numbers strictly between $`5/12`$ and $`3/7`$ are non-jumps for simple 3-uniform hypergraphs. Since $`3/7\lt4/9`$, this contradicts [Liu and Mubayi, Conjecture 1.2](https://arxiv.org/pdf/2605.13567v1#page=3).
+**Disproof.** For simple 3-uniform hypergraphs, some nondegenerate interval inside $`(0.4,0.405)`$ consists of non-jumps. Moreover, for some $`\varepsilon>0`$ every number in $`[4/9-\varepsilon,4/9)`$ is a non-jump. Both conclusions contradict the lower assertion of [Liu and Mubayi, Conjecture 1.2](https://arxiv.org/pdf/2605.13567v1#page=3).
 
-[Proof](PROOF.md) · [Tree lemma](TREE.md) · [Source comparison and self-audit](REVIEW.md) · [Exact checks](check.py) · [Issue 1546](https://github.com/1337isnot1337/solved-conjectures/issues/1546)
+[Interval proof](PROOF.md) · [Tree estimates](TREE.md) · [Second construction](CUTS.md) · [Sources and self-audit](REVIEW.md) · [Exact checks](check.py) · [Issue 1546](https://github.com/1337isnot1337/solved-conjectures/issues/1546)
 
-A jump at a density would give a uniform improvement on a smaller subgraph whenever a sufficiently large graph exceeds that density by a fixed positive amount. The examples here rule out any such uniform improvement at a strictly increasing sequence of densities below $`4/9`$.
+A jump at a density would give a uniform improvement on a smaller subgraph whenever a sufficiently large graph exceeds that density by a fixed positive amount. To rule out a jump we construct weighted hypergraphs approaching the proposed threshold from above and take finite blow-ups.
 
-## Construction
+## Why there is an interval
 
-One part of the graph contains a rooted binary tree. Near its optimal value, each of the first several tree vertices must carry a definite fraction of the weight. Those vertices prescribe different cuts of a second part. Balancing successive cuts halves the mass left in a smaller and smaller set. A single triple in the last set gives a positive gain. The estimates prove that the largest possible gain tends to zero.
+The construction uses a binary tree. Replacing the descendants of one node by six leaves increases the optimum by an amount comparable to the cube of the mass at that subtree. In the underlying binary tree the number of available positions doubles at each level. Sharp bounds on how the mass divides imply that these smaller changes can collectively cover each larger one. This allows a continuous range of values.
 
-The argument leaves open the smallest non-jump for triples, including the question at $`2/9`$. Liu and Mubayi proved that $`4/9`$ is a non-jump. [Li and Liu, Theorem 1.1(iii)](https://arxiv.org/abs/2610.07049v2) settle the upper-interval assertion.
+The first argument written in this project gives a separate sequence of counterexamples in $`(5/12,3/7)`$. It uses the same tree to balance more and more cuts and a single additional edge to make the gain strict.
+
+## Scope
+
+The first non-jump for triples remains undetermined, including the question at $`2/9`$. Neither the full interval $`(0.4,0.405)`$ nor an explicit length for the interval ending at $`4/9`$ is claimed. Liu and Mubayi proved that $`4/9`$ is a non-jump. Combined with [Li and Liu, Theorem 1.1(iii)](https://arxiv.org/abs/2610.07049v2), the result extends the known terminal interval strictly below $`4/9`$.
 
 This is a written proof with optional exact cross-checks. There has been no independent review, external refereeing or Lean verification.

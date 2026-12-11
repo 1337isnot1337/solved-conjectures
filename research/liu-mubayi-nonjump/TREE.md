@@ -1,6 +1,6 @@
 # A 3-graph that forces many positive weights
 
-[Main proof](PROOF.md) · [Source comparison and audit](REVIEW.md) · [Optional checks](check.py)
+[Interval proof](PROOF.md) · [Cut proof](CUTS.md) · [Source comparison and audit](REVIEW.md) · [Optional checks](check.py)
 
 All weights are nonnegative and have finite support. For a 3-graph $`H`$ write $`P_H`$ for the sum of the edge products, and $`\lambda(H)`$ for its supremum at total weight one. In particular a single edge has value $`1/27`$. Supremums need not be attained.
 
@@ -19,7 +19,7 @@ For every positive integer $`N`$ and every weighting of total one,
 x_{v_j}\ge c N^{-4}\quad(1\le j\le N).
 ```
 
-This lemma supplies the vertices that control the cuts in the main proof.
+This lemma supplies the vertices that control the cuts in the second construction. Sections 1 and 2 also give the bounds used in the interval proof, which allows a different terminal graph at selected vertices.
 
 ## 1. A binary tree
 

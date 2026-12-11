@@ -1,181 +1,265 @@
-# A non-jump below 4/9 for 3-graphs
+# Intervals of non-jumps below 4/9 for 3-graphs
 
-[Tree lemma](TREE.md) · [Sources and verification](REVIEW.md) · [Issue 1546](https://github.com/1337isnot1337/solved-conjectures/issues/1546)
+[Tree estimates](TREE.md) · [A second construction](CUTS.md) · [Sources and checks](REVIEW.md) · [Issue 1546](https://github.com/1337isnot1337/solved-conjectures/issues/1546)
 
-**Theorem.** There exists a non-jump for simple 3-uniform hypergraphs strictly between $`5/12`$ and $`3/7`$. In fact there are infinitely many distinct such numbers.
+**Theorem.** For simple 3-uniform hypergraphs,
 
-Since $`3/7\lt4/9`$, this disproves the lower assertion of [Liu and Mubayi, Conjecture 1.2, p. 3](https://arxiv.org/pdf/2605.13567#page=3). It leaves the question at $`2/9`$ unresolved.
+1. There is a nondegenerate interval of non-jumps contained in $`(2/5,81/200)`$;
+2. There is an $`\varepsilon>0`$ such that every number in $`[4/9-\varepsilon,4/9)`$ is a non-jump.
 
-## 1. The idea
+This disproves [Liu and Mubayi, Conjecture 1.2, p. 3](https://arxiv.org/pdf/2605.13567v1#page=3). Together with [Li and Liu v2, Theorem 1.1(iii)](https://arxiv.org/pdf/2610.07049v2#page=2), the second assertion extends the known interval ending at one to the left of $`4/9`$. Our proof of both assertions is independent of that theorem. It does not determine the first non-jump.
 
-A vertex on one side of our 3-graph contributes all triples through it and a pair crossing a certain cut of the other side. The contribution is largest when that cut is balanced. Several well-balanced cuts make the mass of a particular set shrink by a factor close to two at each step. One extra edge in that set gives a strict gain, and we need that gain to tend to zero.
+## 1. Outline and normalization
 
-There are two obstacles. A maximizer might give negligible weights to the vertices imposing the cuts. Or the extra edge might be so profitable that the whole configuration moves far from balance. For the first problem we attach a rooted tree to a multipartite graph. For the second, we put the extra edge far down a fixed chain of nested edges. The chain length is fixed **before** the number of cuts tends to infinity.
+Build a rooted binary tree of triples. At selected nodes we may stop the tree and put a fixed finite graph instead. This strictly increases the optimum. The change has size comparable to the cube of the mass reaching that node.
 
-### Normalization
+The key is to bound how fast child masses can decrease at a maximum. We will have lower and upper ratios $`p,q`$ satisfying $`2p^3>q^3`$. The total variation available at the next depth then outweighs one decision at the current depth. This supplies an interval. A second argument places many such trees in a single graph and overlaps the intervals for successive numbers of parts.
 
-For a simple 3-graph $`H`$ let $`P_H(x)=\sum_{ijk\in H}x_ix_jx_k`$, summing once per unordered edge. Write $`\lambda(H)`$ for its supremum over nonnegative finitely supported weights of total one, even when $`H`$ is countable. At mass $`b`$ the corresponding bound is $`b^3\lambda(H)`$. The ordinary density parameter is $`6\lambda(H)`$.
+Write $`P_H`$ for the sum over edges of the products of their three weights. Set $`\lambda(H)=\sup P_H`$ for nonnegative weights of sum one. For countable graphs we can allow all summable weights or restrict to finite support, since truncation and rescaling give the same supremum. Indeed, if a set of vertices carries total mass $`m`$, the terms using at least one of them contribute at most $`m/2`$.
 
-We use the [selector lemma](TREE.md), proved separately by elementary inequalities. It supplies a countable 3-graph $`S`$ with distinguished vertices $`v_1,v_2,\ldots`$ and
+**Interval criterion.** If $`\lambda`$ values of countable 3-graphs contain $`[l,r]`$ with $`l\lt r`$, every number in $`[6l,6r)`$ is a non-jump. For a point $`\alpha`$ in this last interval and proposed jump size $`\delta>0`$, take a countable graph with $`\alpha\lt6\lambda\lt\alpha+\delta`$. Restricting to a finite vertex set supporting a sufficiently good test weighting gives a finite induced graph $`H`$ still satisfying the strict inequalities. Blow-ups in the proportions of a maximizing weighting of $`H`$ have densities tending to $`6\lambda(H)`$, exceeding $`\alpha`$ by a fixed positive amount for all large sizes. Any $`m`$ vertices span at most $`m^3\lambda(H)`$ edges by their class proportions. Choose $`m`$ large enough that $`m^3\lambda(H)/\binom m3\lt\alpha+\delta`$. This rules out the proposed jump.
 
-```math
-11/6\le27\sigma\le351/190,\qquad \sigma=\lambda(S).
-```
+## 2. Trees with optional stops
 
-There is a constant $`c>0`$ such that at total weight one,
+Use the tree of [Section 1 of the tree estimates](TREE.md#1-a-binary-tree). At a continuing node, put an edge on the node and every pair crossing the two child subtrees. Also put an edge on the node, a child and any proper descendant of that child. At a **stop**, replace the whole subtree by the node and six new leaves with all triples on the node and two of the leaves. The stops are prefix-free, meaning that no stop is an ancestor of another. Leaves at a stop belong to the subtree in all ancestor rules. All edges have a unique shallowest vertex.
 
-```math
-\sigma-P_S\le cN^{-12}
-\quad\Longrightarrow\quad
-x_{v_j}\ge cN^{-4}\quad(1\le j\le N). \qquad (1)
-```
-
-## 2. A second part with a distinguished vertex
-
-Start with a single vertex $`y`$, forming $`C_0`$. To get $`C_{h+1}`$ from $`C_h`$, retain all its edges and add two new vertices and every triple consisting of these two vertices and an old vertex. Equivalently, replace the innermost vertex $`y`$ by a single edge, using all three of its vertices as clones in the previous edges and designating one as the next $`y`$.
-
-Write $`\ell_h=\lambda(C_h)`$. Then $`\ell_0=0`$ and
+At a node of total subtree mass one, write $`t`$ for the root mass and $`s=1-t`$. A stop has maximum at fixed $`t`$ equal to
 
 ```math
-\ell_{h+1}=\max_{0\le x\le1}
-\left(\frac{x(1-x)^2}{4}+\ell_h x^3\right).
+H(t)=\frac{5}{12}ts^2
 ```
 
-Indeed $`x`$ is the old mass and the two new vertices can split the rest equally. All $`\ell_h\le g=1/15`$, since $`15x(1-x)\le4(1+x+x^2)`$. Also $`\ell_{h+1}>\ell_h`$ by induction, since any maximizing $`x`$ giving a positive value is positive. The designated vertex can always be given positive weight at a maximum.
-
-Let $`B_h`$ have a vertex $`z`$ with link the complete 16-partite graph on fifteen singleton parts and one part consisting of $`C_h`$. Include all edges of $`C_h`$ as well. We claim
+by giving the six leaves equal weights. Recall from the tree estimates
 
 ```math
-\frac{15}8\le27\beta_h\le\frac{563}{300}\lt\frac{47}{25},
-\qquad \beta_h=\lambda(B_h),\qquad \beta_{h+1}>\beta_h . \qquad (2)
+g=\frac1{15},\quad
+A(t)=g-\frac1{10}(t-1/5)_+^2,\quad
+V(t)=\frac{3ts^2}8+\frac{gs^3}{4},\quad
+L(t)=\frac{3ts^2}8+\frac{3s^3}{256}.
 ```
 
-The lower bound is attained by the cone alone using apex mass $`1/3`$ and equal part masses. Without the last part the corresponding bound would be $`2(1-1/15)\lt15/8`$. Thus a maximum uses positive mass on $`C_h`$ and we can arrange that $`y`$ has positive weight. The strict increase follows from that of $`\ell_h`$.
-
-For the upper bound write $`z`$ for the apex weight, $`s=1-z`$ and $`x`$ for the mass of $`C_h`$. By Cauchy–Schwarz,
+The upper bound $`A(t)`$ on the tree value still holds with any stops. For the additional base case, $`H\le A`$ follows by the same substitution $`t=(l+rw)/(1+w)`$ used there. The coefficients of $`M(1+w)^3(A-H)`$ in ascending order on the intervals $`[0,1/5]`$ and $`[1/5,1]`$ are respectively
 
 ```math
-P_{B_h}\le z\left(\frac{s^2}{2}-\frac{(s-x)^2}{30}-\frac{x^2}2\right)+gx^3 .
+M=300:\ (20,35,20,4),\qquad M=375:\ (5,-25,51,1).
 ```
 
-If $`x\ge4z/3`$, we can drop the term in $`(s-x)^2`$ and maximize the remaining expression at an endpoint of $`[4z/3,s]`$, as its only possible interior turning point is a minimum. At $`x=s`$ the bound is at most $`g`$. At $`x=4z/3`$ it is at most $`zs^2/2-116z^3/405\lt11/162`$ by the tangent estimate in [Section 3 of the tree lemma](TREE.md#3-attaching-the-tree). If $`x\le4z/3`$, the bound is at most
+The second quadratic part has negative discriminant. The induction for continuing nodes is unchanged.
+
+### Conditional maxima
+
+For any such tree $`T`$ and $`\kappa\ge3/4`$, put
 
 ```math
-z\left(\frac{s^2}2-\frac{(s-x)^2}{30}-\frac{37x^2}{90}\right)
-\le\frac{zs^2}{2}\left(1-\frac{1}{15+45/37}\right).
+W_T(\kappa)=\sup\big(P_T+\kappa t(1-t)\big)
 ```
 
-Since $`zs^2\le4/27`$, this proves (2).
-
-## 3. The target values
-
-For $`0\le a\le1`$ put $`b=1-a`$ and define
+at total mass one. At a continuing root, [Section 2 of the tree estimates](TREE.md#2-a-parent-that-forces-a-split) still gives
 
 ```math
-F_h(a)=\sigma a^3+\beta_h b^3+ab^2/4,\qquad
-M_h=\max_{0\le a\le1}F_h(a).
+0.37\lt t\lt0.65,\qquad
+s/4\lt a,b\lt3s/4,\qquad
+t/a,t/b>3/4 \qquad (1)
 ```
 
-The derivative at zero is $`1/4-3\beta_h>0`$, while $`F_h(1)=\sigma\lt\beta_h=F_h(0)`$. Thus every maximum is interior and $`M_h>\beta_h`$. In particular the $`M_h`$ increase strictly.
+for a weighting within $`10^{-5}`$ of the supremum. Here $`a,b`$ are the child subtree masses. Indeed that argument uses only the upper bound $`A`$ for each child and the test value $`L(t)`$. A stopped child with root fraction $`1/2`$ gives $`H(1/2)=5/96>3/64`$, so the test remains available.
 
-For the upper bound use $`d=47/25`$. Then
+The supremum is attained. To see this, take a maximizing sequence and use [the subtree replacement argument](TREE.md#4-propagation-down-the-tree). At a subtree of mass $`m`$ with parent vertex weight $`x`$, the normalized parameter is $`x/m`$, and its deficit is at most the global deficit divided by $`m^3`$. For each fixed depth $`d`$, (1) therefore propagates through all continuing nodes above depth $`d`$ once the global deficit is small enough. Use the lower mass bound $`12^{-d}`$ along paths that have not stopped. The total mass at or below depth $`d`$ in the binary part of the tree, including the subtrees rooted there, is at most $`0.63^d`$. The leaves of earlier stops form a finite set for each $`d`$. Thus no mass is lost in a coordinatewise convergent subsequence. The limit attains the supremum by the truncation bound in Section 1. At a maximum, each positive-mass subtree maximizes its own conditional objective.
+
+### Sharper ratios at a maximum
+
+We give the details because the comparison of two consecutive depths needs more than (1). All terminating decimals in the estimates are exact.
+
+At a continuing root keep the proportions below it fixed as $`t`$ varies. Write the polynomial as
 
 ```math
-27F_h(a)\le d+ab\left(\frac{27}{4}b-3d\right)
-\le d+\frac{(27/4-3d)^2}{27}=\frac{57769}{30000}.
+P_T=ts^2 E+s^3 F .
 ```
 
-In the second inequality, if the parenthesis is positive use $`b\le1`$ in the prefactor and maximize the resulting quadratic in $`a`$. It follows that
+The child fractions in (1) and the recursion in the tree estimates give $`E\le3/8`$ and $`F\le7g/16`$. At a stop use $`E=5/12,F=0`$. The derivative equation at a maximizing root is
 
 ```math
-5/12\lt 6M_h\le57769/135000\lt3/7 .
+\kappa(1-2t)=s(3t-1)E+3s^2 F. \qquad (2)
 ```
 
-We will show that $`6M_h`$ is a non-jump for every sufficiently large $`h`$.
+It is interior by (1) or by the explicit stop formula. A stop has $`1/3\lt t\lt1/2`$ by the derivative signs. At a continuing root (1) and (2) give $`t\le1/2`$.
 
-## 4. The graph for a given number of cuts
+In both cases $`t>0.43`$. Otherwise the left side of (2) is at least $`0.75(1-2\cdot0.43)`$. On the right use $`s(3t-1)\le0.57(3\cdot0.43-1)`$. For a continuing root add at most $`3(0.63)^2(7g/16)`$ to the first term. Both upper bounds are strictly too small.
 
-Use disjoint copies of $`S`$ and $`B_h`$. In $`B_h`$ split each vertex other than $`y`$ into a left and right clone. Replace $`y`$ by left vertices $`l_1,\ldots,l_{n+1}`$ and right groups $`R_1,\ldots,R_{n+1}`$. The first $`n`$ right groups have one vertex each and the last has three vertices. Lift every old edge to all choices of one clone per vertex. The old polynomial depends only on the collapsed weights.
-
-Let $`L`$ be the whole left side of this split. Use $`L`$ and the following $`2n`$ sets as sides of cuts of the split graph.
+At a continuing root, comparing $`L(t)`$ with the split upper bound in the tree estimates now gives
 
 ```math
-L_i'=(L\setminus\{l_i\})\cup R_i,\qquad
-L_i''=(L\setminus\{l_i\})\cup\bigcup_{j>i}R_j
-\qquad(1\le i\le n).
+\frac{(a-b)^2}{s^2}\le
+\frac{(g-3/64)s}{t/2-3gs}
+\le \frac{(g-3/64)\cdot0.57}{0.43/2-3g\cdot0.57}
+\lt (0.34)^2 .
 ```
 
-Assign $`L`$ to $`v_1`$ and $`L_i',L_i''`$ to $`v_{2i},v_{2i+1}`$, respectively. All other vertices of $`S`$ use $`L`$. Add all triples consisting of one vertex of $`S`$ and one pair crossing its cut. Finally add the triple on $`R_{n+1}`$. Call the resulting countable 3-graph $`G_{h,n}`$. These edge types are disjoint, and the last triple uses three clones of one old vertex, so all edges are simple and distinct.
+Thus $`a,b\le0.67s`$, giving $`t/a,t/b\ge0.43/(0.67\cdot0.57)>1.1`$. At every node below the initial root, (2) then gives $`t>0.45`$. Indeed if $`t\le0.45`$ the left side is at least $`0.11`$, while the right side uses $`s(3t-1)\le0.55(3\cdot0.45-1)`$ and $`s^2\le(0.57)^2`$.
 
-Let $`a,b`$ denote the total weights on the two graphs. For a vertex $`v`$ of $`S`$ let $`w_v`$ be its weight and $`p_v`$ the mass on its specified side of the cut. Thus the entire cross contribution is
+Consider a continuing node **below** the initial root. Normalize to mass one again, and take $`a\ge b`$. Write $`u,v`$ for the root fractions of the children and $`P_L,P_R`$ for their normalized internal values. We have
 
 ```math
-\sum_{v\in S} w_v p_v(b-p_v)
-=ab^2/4-\sum_{v\in S}w_v(p_v-b/2)^2 . \qquad (3)
+0.048\lt P_L,P_R\lt0.057 .
 ```
 
-Write $`r_i`$ for the mass on $`R_i`$, $`q_i=\sum_{j\ge i}r_j`$, and $`q=q_{n+1}`$.
-
-### Strict gain
-
-Take $`a,b`$ attaining $`M_h`$ and a maximizing weighting of $`B_h`$ at mass $`b`$ with positive weight $`Y`$ at $`y`$. Split every other weight equally across the two sides. Give $`l_{n+1}`$ and $`R_{n+1}`$ mass $`q=Y/2^{n+1}`$ each, dividing the latter equally. Working backwards, give each $`l_i`$ and $`R_i`$ mass $`q_{i+1}`$. This uses exactly $`Y`$ and balances all cuts. Approximate $`\sigma a^3`$ by finite weightings on $`S`$. The final edge contributes $`q^3/27>0`$ independently of the approximation. Thus $`\lambda(G_{h,n})> M_h`$ for every $`n`$.
-
-## 5. Uniform control of every possible gain
-
-Consider an arbitrary finite weighting of total one with value greater than $`M_h`$. The polynomial on the split second part **including** the last triple is at most $`\beta_{h+1} b^3`$. Indeed, replacing $`y`$ by an edge in $`B_h`$ gives $`B_{h+1}`$. Give its three new vertices the three weights in $`R_{n+1}`$, distributing the remaining clones of $`y`$ among them. This preserves the old contributions and can only increase the last product.
-
-Write $`P_S`$ for the actual contribution on the first part at mass $`a`$. Put
+For a stop use $`H`$ on $`[0.45,0.5]`$. For a continuing child compare with $`L`$ from below and $`V`$ from above on the same range. All three functions are decreasing there. Keeping $`t`$ and the internal proportions fixed, transfer mass between the two children in recursion (1) of the tree estimates. At the maximum the derivative is zero. Put $`e_u=(u-1/2)^2`$ and $`e_v=(v-1/2)^2`$. This gives
 
 ```math
-D=\sigma a^3-P_S+\sum_{v\in S}w_v(p_v-b/2)^2\ge0 .
+(t/2-3sP_L)(a-b)
+=2t(be_v-ae_u)+3b^2(P_L-P_R).
 ```
 
-The expression (3) and the old bound $`\beta_h b^3`$ plus the last product give the first of two estimates. The preceding comparison with $`B_{h+1}`$ gives the second.
+Use $`b\le s/2`$, $`e_v\le0.0025`$ and the preceding bounds to obtain
 
 ```math
-D\lt q^3/27,\qquad
-D\lt \beta_{h+1}-\beta_h . \qquad (4)
+\frac{a-b}{s}
+\le\frac{0.5\cdot0.0025+(3/4)\cdot0.55\cdot0.009}
+{0.45/2-3\cdot0.55\cdot0.057}
+\lt0.04 .
 ```
 
-Moreover $`a`$ is bounded below by a positive constant uniformly for all sufficiently large $`h`$. Otherwise, along a sequence with $`h\to\infty`$ and $`a\to0`$, we have $`M_h\lt F_{h+1}(a)\to\beta_\infty=\lim\beta_h`$. But $`F_h`$ converges uniformly to $`F_\infty`$, which still has positive derivative at zero, so $`\lim M_h>\beta_\infty`$.
-
-For $`1\le k\le n`$, (1) with $`N=2k+1`$ on the first part normalized by $`a`$ now yields constants $`c_1,c_2>0`$, independent of $`h,n,k`$, such that
+Since $`0.5\le s\le0.55`$, every child at these splits takes a fraction between
 
 ```math
-D\le c_1 k^{-12}\quad\Longrightarrow\quad
-w_{v_j}\ge c_2 k^{-4}\quad(1\le j\le2k+1).
+p=0.24\qquad\text{and}\qquad q=0.29,\qquad 2p^3>q^3. \qquad (3)
 ```
 
-Here we used $`\sigma-P_S/a^3\le D/a^3`$. Each of the first $`2k+1`$ cuts then has imbalance at most $`c_2^{-1/2}k^2\sqrt D`$. Subtracting the side masses of $`L_i'`$ and $`L_i''`$ gives
+The initial root still has the coarser bound (1).
+
+## 3. Overlapping the choices
+
+If a continuing node is changed to a stop, preserve the total mass there and the node's root mass. All external contributions are unchanged. At the original maximum the new internal value at total one exceeds the old one by at least
 
 ```math
-\lvert r_i-q_{i+1}\rvert\le2c_2^{-1/2}k^2\sqrt D
-\quad (1\le i\le k).
+H(t)-V(t)=s^2(t/24-s/60)\ge1/500
 ```
 
-Since $`q_i=r_i+q_{i+1}`$ and $`q_1\le1`$, iteration gives a fixed constant $`C`$ with
+since $`0.43\le t\le0.5`$. Thus a stop at depth $`j\ge1`$ raises $`W_T(\kappa)`$ by at least
 
 ```math
-q\le q_{k+1}\le 2^{-k}+C k^2\sqrt D
-\qquad\text{if } D\le c_1 k^{-12}. \qquad (5)
+c_0 p^{3(j-1)},\qquad c_0=\frac{1}{500\cdot 12^3},
 ```
 
-For $`D=0`$ take $`k=n`$. Otherwise put $`K=\lfloor \log_2(1/\sqrt D)\rfloor`$. For all sufficiently small positive $`D`$, we have $`K\ge1`$ and $`D\le c_1 K^{-12}`$. If $`K\lt n`$, use (5) with $`k=K`$ to get
+by (1) and (3). Conversely, at a maximum with this stop, one can undo it, preserving both masses, and lose at most $`g q^{3(j-1)}`$. The comparison works simultaneously for any collection of pairwise incomparable nodes. Use their disjoint subtrees, and add the bounds. For infinitely many changes the sums converge, or one can take finite truncations using the uniform tail mass bound.
+
+Choose a prefix-free list of potential stops, with
 
 ```math
-q\le(2+CK^2)\sqrt D=o(D^{1/3}),
+m_j=\lfloor 2^j/j^2\rfloor
 ```
 
-contrary to $`q>3D^{1/3}`$ from (4). All smallness requirements hold simultaneously for **every** $`n`$ once $`h`$ is fixed sufficiently large, by the second bound in (4) and convergence of $`\beta_h`$. Thus $`K\ge n`$, so $`\sqrt D\le2^{-n}`$. Taking $`k=n`$ in (5) gives $`q\le(1+Cn^2)2^{-n}`$, also valid for $`D=0`$.
+positions at each depth $`j\ge J`$. This is possible for large $`J`$ since $`\sum_{j\ge J} m_j 2^{-j}\lt1`$. At each depth place the required nodes outside the descendants of all earlier choices. List them in nondecreasing depth. Each is independently kept as a continuing node or changed to a stop, leaving everything else unchanged.
 
-The value can exceed $`M_h`$ by at most $`q^3/27`$. We have proved, for each such fixed $`h`$,
+Given a finite prefix of these decisions, the least value is realized by continuing at every remaining position and the greatest by stopping at every remaining position. When the next position has depth $`j`$, putting a stop there and continuing everywhere later gives an increase over the least value of at most $`g q^{3(j-1)}`$. Continuing there and stopping everywhere later gives an increase of at least $`c_0 m_{j+1}p^{3j}`$. Choose $`J`$ once so that
 
 ```math
-M_h\lt\lambda(G_{h,n})\le M_h+\frac{(1+Cn^2)^3}{27\cdot 8^n}.
+g q^{3(j-1)}\le c_0 m_{j+1} p^{3j}\qquad(j\ge J).
 ```
 
-## 6. Finite graphs and the jump quantifiers
+This is possible by (3). Hence the two child intervals overlap. Their widths tend to zero uniformly, since the contribution still undecided at depths $`j\ge k`$ is at most
 
-Fix $`h`$ as above. Given a proposed jump size $`\delta>0`$ at $`6M_h`$, choose $`n`$ so large that $`6\lambda(G_{h,n})\lt 6M_h+\delta`$. By strict gain and finite support there is a finite induced subgraph $`H`$ with $`M_h\lt\lambda(H)\le\lambda(G_{h,n})`$.
+```math
+\sum_{j\ge k} g 2^j q^{3(j-1)}\longrightarrow0 .
+```
 
-Take blow-ups of $`H`$ with vertex-class proportions tending to a maximizing weighting. Their ordinary densities tend to $`6\lambda(H)>6M_h`$, so they exceed $`6M_h`$ by a fixed positive amount for all large sizes. Any $`m`$ vertices span at most $`m^3\lambda(H)`$ edges by using their class proportions as weights. Choose $`m`$ so large that $`m^3\lambda(H)/\binom m3\lt 6M_h+\delta`$. No such set reaches the proposed density. This rules out every positive jump size and proves the theorem. $`\square`$
+Consequently every point between the two extremes is realized by some infinite string of decisions. Follow a child interval containing the point at each step. The resulting tree has value in every one of those intervals.
+
+**Uniformity in the external parameter.** The comparisons hold pointwise for every $`\kappa\ge3/4`$. In particular the same prefix comparisons and uniform shrinkage persist if we use several copies of the **same** tree, multiply each $`W_T(\kappa_i)`$ by a nonnegative coefficient of bounded total, add a term independent of the decisions and take a supremum over these parameters on a common domain. Indeed each endpoint comparison holds before the supremum. For example the least value with a stop now is at most the greatest with continuation now, pointwise and hence also after the supremum. The difference from the all-continuing to the all-stopped tree is at least a fixed $`\delta>0`$ at every $`\kappa\ge3/4`$, by using just one position at depth $`J`$.
+
+## 4. An interval below 0.405
+
+Use the attachment from [Section 3 of the tree estimates](TREE.md#3-attaching-the-tree), with **eight** ordinary singleton parts in place of ten. There are ten parts in total besides the apex. Two are the root and the remaining vertices of the variable tree. Put in the tree's internal triples as before. Let $`z`$ be the apex mass, $`s=1-z`$ and $`x`$ the total tree mass.
+
+For every choice of stops the value at total one, multiplied by 27, is at least
+
+```math
+2(1-1/10)+27(3/64)(2/15)^3=1803/1000.
+```
+
+Use $`z=1/3`$, ten equal parts, and the root-half test from Section 2. When $`x\ge4z/3`$, the endpoint bound in the tree estimates still applies because it discarded the singleton penalty. Even after multiplying by 27 this is at most
+
+```math
+\max\{27g,1729937/960000\}\lt1803/1000.
+```
+
+When $`x=0`$ the eight-part cone gives at most $`2(1-1/8)`$ in the same units. By the uniform continuous upper bound in (3) of the tree estimates, with the singleton denominator changed from 20 to 16, we may restrict the optimization for every tree to a common domain $`x\ge x_0>0,\ z/x\ge3/4`$. There the actual optimization over the tree gives the value
+
+```math
+z\left(\frac{s^2}{2}-\frac{(s-x)^2}{16}-\frac{x^2}{2}\right)
++x^3 W_T(z/x)
+```
+
+after equalizing the singleton weights. The remaining supremum therefore fills an interval by Section 3. Its width is at least $`x_0^3\delta>0`$. The same square completion as in the tree estimates gives the upper bound
+
+```math
+27\lambda\le 2\left(1-\frac{1}{8+90/29}\right)=293/161.
+```
+
+Multiplying the two bounds for $`27\lambda`$ by $`2/9`$ places the density interval strictly between $`2/5`$ and $`81/200`$. The interval criterion proves the first assertion.
+
+## 5. Extending the interval just below 4/9
+
+Fix a positive integer $`b`$ so large that $`b\delta>8`$. For every sufficiently large integer $`D`$ make a cone whose apex has the complete $`D`$-partite graph as its link. Group its parts into the following blocks.
+
+* $`b`$ blocks of two parts, each hosting a copy of the same tree as in Section 4 with its root as one part and all other vertices as the second part.
+* $`a`$ blocks of three singleton parts, each carrying the triple on its three vertices.
+* $`D-2b-3a`$ remaining singleton parts.
+
+Include the indicated internal triples and no others except through the apex. Here $`0\le a\le\lfloor(D-2b)/3\rfloor`$. We need estimates uniform in $`a`$ and the decisions, with $`b`$ fixed.
+
+### Masses of the blocks
+
+At an optimum the apex mass tends to $`1/3`$ and every block of $`k_i`$ parts has total mass
+
+```math
+x_i=k_i(1-z)/D+O(D^{-2}),\qquad k_i\in\{1,2,3\}. \qquad (4)
+```
+
+Here and below a remaining singleton counts as a one-part block. To justify existence, first maximize over block totals and the apex. For fixed masses the contribution internal to a tree and the part of the cone sensitive to its root fraction have a supremum continuous in the masses. This follows by taking the supremum of $`x_i^3 P_T+z x_i^2 t(1-t)`$ over normalized tree weights, since all coefficients are bounded. The outer optimization is on a compact simplex. We will see that the parameters at its maximum allow attainment inside the trees by Section 2.
+
+Put $`s=1-z`$. The cone alone gives $`(2/27)(1-1/D)`$. Since the penalty for a block is at least $`z x_i^2/(2k_i)`$ and its internal contribution is at most $`g x_i^3`$ for a tree and $`x_i^3/27`$ for a single triple, the full value is bounded by
+
+```math
+\max\left\{\frac{zs^2}{2},
+\frac{zs^2}4+g s^3,\ \frac{zs^2}3+\frac{s^3}{27}\right\}.
+```
+
+Indeed in the corrections to $`zs^2/2`$ take $`x_i^3\le s x_i^2`$, replace the coefficient of each $`x_i^2`$ by the largest of zero and the two possible upper coefficients, and use $`\sum x_i^2\le s^2`$. The last two expressions have maxima $`25/363`$ and $`1/16`$, both strictly below $`2/27`$. The first has a unique maximum $`2/27`$ at $`z=1/3`$. Thus $`z\to1/3`$ uniformly. In this range the coefficients $`-z/(2k_i)+s g_i`$ are bounded away from zero on the negative side, where $`g_i`$ is $`0,g,1/27`$ for the three block sizes. Comparison with the lower bound gives $`\sum x_i^2=O(1/D)`$.
+
+In particular all positive tree blocks now have $`z/x_i\ge3/4`$. Take maximizing internal weights in each block. At fixed proportions the part of the objective varying with the block masses at fixed $`z`$ is
+
+```math
+\sum_i\left(-z\tau_i x_i^2/2+\gamma_i x_i^3\right).
+```
+
+Here $`\tau_i`$ is the sum of squared proportions of the $`k_i`$ parts in the block, and $`\gamma_i`$ is the value of its internal polynomial at total one. Thus $`1/k_i\le\tau_i\le1`$ and $`0\le\gamma_i\le g_i`$. The derivative for each positive block is negative for large $`D`$, since all $`x_i=o(1)`$. An empty block would have zero derivative, so a transfer rules it out. All derivatives are equal, giving
+
+```math
+x_i(z\tau_i-3\gamma_i x_i)=\rho
+```
+
+for a common $`\rho>0`$. The factors in parentheses are bounded above and bounded away from zero. There are between $`D/3`$ and $`D`$ blocks. Hence $`x_i=\Theta(1/D)`$ uniformly.
+
+Equalizing the $`k_i`$ part proportions could gain $`z x_i^2(\tau_i-1/k_i)/2`$ in the cone and lose at most $`g_i x_i^3`$ internally. Thus $`\tau_i=1/k_i+O(1/D)`$. Substitution gives $`x_i/k_i=\rho/z+O(D^{-2})`$. Summing with multiplicities $`k_i`$ proves (4).
+
+### Overlap at fixed and consecutive sizes
+
+By (4), every maximizing tree block has $`x_i\ge1/D`$ and every part in a maximizing triple block has mass at most $`2/D`$ for large $`D`$. For the latter assertion one may simply equalize the three weights, which optimizes both the cone and the product.
+
+For fixed $`D,a`$, the attainable values of $`\lambda`$ contain the whole interval between the two extreme decisions. Indeed we can restrict to the common domain $`x_i\ge1/D,\ z/x_i\ge3/4`$ for tree blocks and then apply Section 3 with coefficients $`x_i^3`$. The interval width is at least $`b\delta/D^3`$, by using the all-continuing optimum as a test for the other extreme. Increasing $`a`$ by one adds one edge. The lower endpoint is nondecreasing and increases by at most $`8/D^3`$, by evaluating the previous graph at the new maximizing weights. Thus the intervals overlap.
+
+For $`a=0`$ the lower endpoint is at most
+
+```math
+\frac{2}{27}(1-1/D)+O_b(D^{-3})
+```
+
+by (4), since only the $`b`$ tree blocks have internal contributions. At $`a=\lfloor(D-2b)/3\rfloor`$ the upper endpoint is at least
+
+```math
+\frac{2}{27}(1-1/D)+\frac{8}{27D^3}\left\lfloor\frac{D-2b}{3}\right\rfloor
+=\frac{2}{27}(1-1/D)+\frac{8}{81D^2}+O_b(D^{-3}),
+```
+
+by equal part weights at $`z=1/3`$. Since $`8/81>2/27`$, this exceeds the lower endpoint at $`D+1`$ for large $`D`$. The lower endpoint at $`D`$ is also below the upper endpoint at $`D+1`$, by the same estimates. These intervals therefore cover a left neighborhood of $`2/27`$. Applying the interval criterion gives a left neighborhood of $`4/9`$ consisting of non-jumps. $`\square`$

@@ -145,8 +145,99 @@ def split_graph(n, h, balanced):
     assert prod(w[v] for v in R[-1]) == tail**3/27
 
 
+def intervals():
+    # Further inequalities for trees with stops. All decimals in the proof
+    # are exact, in particular the two child mass bounds.
+    g = Q(1, 15)
+    t, r, p, q = Q(43, 100), Q(45, 100), Q(24, 100), Q(29, 100)
+    half = Q(1, 2)
+    s, y = 1 - t, 1 - r
+
+    def H(z):
+        return Q(5, 12)*z*(1-z)**2
+
+    def A(z):
+        return g - max(z-Q(1, 5), 0)**2 / Q(10)
+
+    for l, h, M, row in [(0, 1, 300, (20, 35, 20, 4)), (1, 5, 375, (5, -25, 51, 1))]:
+        for w in range(4):
+            z = Q(l+h*w, 5*(1+w))
+            assert M*(1+w)**3*(A(z)-H(z)) == sum(c*w**j for j, c in enumerate(row))
+    assert 25**2 < 4*5*51
+    assert H(half) == Q(5, 96) > Q(3, 64)
+    for lo, T, cap in [(Q(3, 4), t, Q(63, 100)), (Q(11, 10), r, s)]:
+        lhs = lo*(1-2*T)
+        f = (1-T)*(3*T-1)
+        assert lhs > f*Q(3, 8) + 3*cap**2*Q(7, 16)*g
+        assert lhs > f*Q(5, 12)
+    assert (g-Q(3, 64))*s / (t/2-3*g*s) < Q(34, 100)**2
+    assert t/(Q(67, 100)*s) > Q(11, 10)
+    low, high = Q(48, 1000), Q(57, 1000)
+    assert low < H(half) < H(r) < high
+    assert 3*half**3/8 + 3*half**3/256 > low
+    assert 3*r*y**2/8 + g*y**3/4 < high
+    diff = (half*(half-r)**2+3*y*(high-low)/4)/(r/2-3*y*high)
+    assert diff < Q(1, 25)
+    assert half*(1-Q(1, 25))/2 >= p and y*(1+Q(1, 25))/2 <= q
+    assert half**2*(t/24-s/60) >= Q(1, 500)
+    assert 1 > 2*p**3 > q**3
+    # One explicit sufficient first depth, independent of the parent parameter.
+    J = 300
+    m = (2**(J+1)) // (J+1)**2
+    assert g*q**(3*(J-1)) <= Q(1, 500*12**3)*m*p**(3*J)
+
+    lower = 2*Q(9, 10) + 27*Q(3, 64)*Q(2, 15)**3
+    assert lower == Q(1803, 1000) > max(27*g, Q(1729937, 960000))
+    upper = 2*(1-1/(8+Q(90, 29)))
+    assert upper == Q(293, 161)
+    assert Q(2, 5) < 2*lower/9 < 2*upper/9 < Q(81, 200)
+    y = Q(10, 11)
+    assert (1-y)*y**2/4+g*y**3 == Q(25, 363) < Q(2, 27)
+    y = Q(3, 4)
+    assert (1-y)*y**2/3+y**3/27 == Q(1, 16) < Q(2, 27)
+    assert Q(8, 81) > Q(2, 27)
+
+
+def stop_test():
+    # Replace a continuing subtree by a cone with six leaves at equal mass.
+    # Expand all triples anew after the replacement, including ancestor links.
+    def expand(path, depth, stop):
+        if path == stop:
+            leaves = [path + str(i) for i in range(2, 8)]
+            return [path] + leaves, [(path, a, b) for a, b in combinations(leaves, 2)]
+        if depth == 0:
+            return [path], []
+        l, el = expand(path+"0", depth-1, stop)
+        r, er = expand(path+"1", depth-1, stop)
+        edges = el + er + [(path, a, b) for a, b in product(l, r)]
+        for child in [l, r]:
+            edges.extend((path, child[0], v) for v in child[1:])
+        return [path]+l+r, edges
+
+    nodes, edges = expand("", 5, None)
+    w = {v: Q(1, 4**len(v)) * (Q(1, 2) if len(v) < 5 else 1) for v in nodes}
+    assert sum(w.values()) == 1
+    simple(edges)
+    for stop in ("0", "11", "010", "1111"):
+        new, after = expand("", 5, stop)
+        simple(after)
+        y = {v: w[v] for v in new if v in w}
+        missing = 1-sum(y.values())
+        for v in new:
+            if v not in w:
+                y[v] = missing/6
+        m = mass(w, [v for v in nodes if v.startswith(stop)])
+        assert sum(y.values()) == 1 and w[stop] == m/2
+        outside = [e for e in edges if not e[0].startswith(stop)]
+        new_outside = [e for e in after if not e[0].startswith(stop)]
+        assert value(outside, w) == value(new_outside, y)
+        assert value(after, y)-value(edges, w) >= m**3/500
+
+
 if __name__ == "__main__":
     scalars()
+    intervals()
+    stop_test()
     for args in product((1, 3, 6), (0, 2), (True, False)):
         split_graph(*args)
-    print("Scalar identities and margins, subtree replacements and 12 split graphs passed.")
+    print("Scalar identities, interval margins, subtree replacements, stops and 12 split graphs passed.")

@@ -1,25 +1,32 @@
 # Scope, sources and self-audit
 
-[Main proof](PROOF.md) · [Tree estimate](TREE.md) · [Exact checks](check.py) · [Issue 1546](https://github.com/1337isnot1337/solved-conjectures/issues/1546)
+[Interval proof](PROOF.md) · [Tree estimates](TREE.md) · [Second construction](CUTS.md) · [Exact checks](check.py) · [Issue 1546](https://github.com/1337isnot1337/solved-conjectures/issues/1546)
 
 **11 December 2026.** This is a written disproof with optional exact checks. It has not been independently reviewed, refereed or verified in Lean. Publication follows the [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264).
 
 ## Exact question
 
-[Xizhi Liu and Dhruv Mubayi, *The number 4/9 is a non-jump for 3-graphs*, Conjecture 1.2, p. 3](https://arxiv.org/pdf/2605.13567v1#page=3) predict that every density below $`4/9`$ is a jump for 3-graphs and that every density from $`4/9`$ to one, excluding one, is a non-jump. The proof gives infinitely many counterexamples to the first assertion in $`(5/12,3/7)`$. A single one disproves the conjunction.
+[Xizhi Liu and Dhruv Mubayi, *The number 4/9 is a non-jump for 3-graphs*, Conjecture 1.2, p. 3](https://arxiv.org/pdf/2605.13567v1#page=3) predict that every density below $`4/9`$ is a jump for 3-graphs and that every density from $`4/9`$ to one, excluding one, is a non-jump. The interval proof gives a nondegenerate interval within $`(0.4,0.405)`$ and a left neighborhood of $`4/9`$ consisting of counterexamples. The [first research version](https://github.com/1337isnot1337/solved-conjectures/commit/5049395d26a8236b8059e61a8008753381d69cf5) gives a different sequence within $`(5/12,3/7)`$. A single example disproves the conjunction.
 
-The proof does not determine the smallest non-jump. The status of $`2/9`$ in [Erdős 1075](https://www.erdosproblems.com/1075) and the classification in [Erdős 837](https://www.erdosproblems.com/837) are separate questions. The graph for a given cut count is explicit. The choice of a sufficiently deep initial chain and the values of the non-jumps use existence arguments.
+The proof does not determine the smallest non-jump. The status of $`2/9`$ in [Erdős 1075](https://www.erdosproblems.com/1075) and the classification in [Erdős 837](https://www.erdosproblems.com/837) are separate questions. The lengths of the intervals and the choice of a sufficiently deep chain in the second construction use existence arguments.
 
 ## Comparison with previous results
 
 * [Baber and Talbot](https://arxiv.org/abs/1004.3733) found jump intervals above $`2/9`$. Their intervals are below the range used here.
-* [Shaw](https://arxiv.org/abs/2506.09620) bounds a finite-pattern method and constructs small non-jumps. The proof here uses an unbounded number of distinct cuts. The graph supporting them is countable and the supremums are approximated on finite supports.
-* Liu and Mubayi prove the endpoint $`4/9`$ in Theorem 1.1 using a cone over a sparse triple system. Their discussion of the complete shadow explains the difficulty with lower densities. Our construction partitions the link at each controlling vertex into two sides, with different cuts for different vertices. There is no universal vertex covering all pairs on the side bearing the extra edge.
+* [Shaw](https://arxiv.org/abs/2506.09620) bounds a finite-pattern method and constructs small non-jumps. The first argument here uses countable trees with independently chosen stopping positions. The other uses an unbounded number of distinct cuts. Both pass to finite supports.
+* Liu and Mubayi prove the endpoint $`4/9`$ in Theorem 1.1 using a cone over a sparse triple system. Their discussion of the complete shadow explains the difficulty with lower densities. In the interval construction the outer apex sees a multipartite link. In the second construction each controlling vertex uses a different bipartition. There is no universal vertex covering all pairs on the side bearing the extra edge.
 * [Liu and Pikhurko](https://arxiv.org/abs/2605.25914) obtain a terminal interval. [Li and Liu v2, Theorem 1.1(iii)](https://arxiv.org/pdf/2610.07049v2#page=2) establish the upper interval asked about by Liu and Mubayi. Neither supplies the lower assertion.
-* [Gu, version 7](https://zenodo.org/records/22667633) treats higher uniformities by a cycle with an extra edge. [Gillott and Shaw](https://arxiv.org/abs/2612.05804) give constructions increasing the uniformity. The work here shares the strategy of approaching a threshold from above by Lagrangians. The role of the binary tree is to turn a small deficit into simultaneous lower bounds on a growing list of vertex weights.
+* [Gu, version 7](https://zenodo.org/records/22667633) treats higher uniformities by a cycle with an extra edge. [Gillott and Shaw](https://arxiv.org/abs/2612.05804) give constructions increasing the uniformity. The work here shares the strategy of approaching a threshold from above by Lagrangians. The binary tree supplies simultaneous lower bounds on many vertex weights. Its two-sided mass estimates also give sufficient variation to obtain intervals.
 * The [four-uniform endpoint](https://github.com/1337isnot1337/solved-conjectures/issues/1383) and the [initial interval from uniformity five onward](https://github.com/1337isnot1337/solved-conjectures/issues/1413) need different arguments. No unproved result from those projects, or from another manuscript, is an input to this proof.
 
-## Checks on the argument
+## Interval proof checks
+
+1. **Stops.** The six leaves are new vertices. The old subtree and all its internal triples are replaced, and the ancestors use the new descendants. Preserving both the mass of the subtree and the weight at its root preserves all contributions outside it. The stop envelope and its test at root fraction one half are exactly the two inputs needed to repeat the upper bound and the split argument.
+2. **Attainment.** The tail bound applies eventually to a maximizing sequence for each fixed depth. Diagonal extraction gives a limit with total mass one, even when some paths stop. All derivative arguments then vary explicit weights, keeping lower proportions fixed. No differentiability of a supremum function is assumed.
+3. **Uniformity.** The ratio window $`[0.24,0.29]`$ applies after the root split. The first split uses the weaker lower bound $`1/12`$. The uniformity in the external coefficient is essential for passing pointwise comparisons through an outer optimization. The two endpoints compared at each decision are actual trees. Choosing nested prefixes realizes the point common to the resulting shrinking intervals.
+4. **The large cones.** The number of tree blocks is fixed first. The estimates for the maximizing block masses are uniform in the number of extra triples and the choices on the trees. Consecutive part counts overlap since $`8/81>2/27`$. The lower interval and the left neighborhood of $`4/9`$ need no outside theorem. Continuing from $`4/9`$ to one uses Li and Liu.
+
+## Tree and cut proof checks
 
 1. **The tree alone.** Allowing weights at depth far below the root is necessary. The induction bounds a tree with any finitely supported weighting, even one whose root has mass zero. The value for a child subtree in (1) uses normalized weights. The contribution from its root and its proper descendants in the parent's link is quadratic in the subtree mass.
 2. **The attachment.** An unanchored copy of the tree could concentrate in a proper subtree. The comparison at the two endpoints in (3) forces positive mass on the tree and a large enough ratio at its root. Local replacement of a normalized subtree changes only its internal triples and the part of its parent's link seeing the root fraction. No attainment of an infinite maximum is needed. The exponent twelve comes from cubing the lower mass bound along a breadth-first prefix.
@@ -30,7 +37,7 @@ The proof does not determine the smallest non-jump. The status of $`2/9`$ in [Er
 
 ## Reproduction
 
-Run `python3 check.py` with Python 3 and assertions enabled in this directory. The standard-library script verifies the coefficient identities by evaluating the degree-bounded polynomials at sufficiently many rational points, checks the margins, expands the tree and tests the local replacement formula. It tests the split graph at balanced and asymmetric weights for three cut lengths and two chain lengths. The argument for the infinite family is by hand.
+Run `python3 check.py` with Python 3 and assertions enabled in this directory. The standard-library script tests the stop replacement on four subtrees, verifies the ratio bounds and checks the overlap inequality at depth 300. The general eventual overlap follows from the proof. It verifies the coefficient identities by evaluating the degree-bounded polynomials at sufficiently many rational points, checks the margins, expands the tree and tests the local replacement formula. It tests the split graph at balanced and asymmetric weights for three cut lengths and two chain lengths. The argument for the infinite family is by hand.
 
 ## Bounded prior-resolution search
 
