@@ -99,3 +99,40 @@ Both orientations have subcubic rows and strict comparison budget, since the bra
 ### Limit and attribution
 
 Projection and the fixed-local-code comparison are from [MathLab, Dec. 10 v1, Lemma 7.1 and Theorem 7.5](https://hexagonmath.org/pdf/2612.01080v1), with the strict one-defect comparison as above. The neighborhood-independence step varies one admissible repetition word at a time, rather than assuming that their span is a distance-three local code. I did not identify this two-orientation exclusion in that source; no priority claim. If there are multiple high rows, trimming their neighborhoods can cost more ordinary branch vertices. If multiple high branch vertices are kept, separate neighborhood independence does not imply independence of their union: a relation may use one or two edges at a vertex and thus need not correspond to an admissible selection.
+
+
+## 14:50 UTC: restrictions with exactly three high nonports
+
+**Partial, self-audited, independently unreviewed.** If the three-port spanning tie has exactly three high nonports, then both color classes contain one. If two are in the port class $A$, both of those have degree at least eight. If two are in $B_0$ and the smaller degree there is four through seven, the single degree in $A$ is exactly the sum of those two degrees minus three, and the two vertices in $B_0$ have disjoint neighborhoods.
+
+For a vertex of degree $d$, let $c(d)$ be the dimension of the local code obtained at degrees four through seven by the choices above ($1,2,3,4$), extended for degrees at least eight by taking a base of five, six or seven in the corresponding residue class and adding repetition triples. Thus $\sigma(d)=c(d)-d/3\ge -1/3$ for all $d\ge4$. At degree four use weight-three repetition, not a four-edge word as the fixed code. Variable selections below can use any number of retained incident edges at least three.
+
+### Three on the same side
+
+Put that side on the branch side and use neighborhood independence at the largest degree $p$, fixing local codes at the other high degrees $q,r$. The sum of degrees on the branch side after omitting any ports is $3b-6$ for branch side $A$, or $3a-3$ for branch side $B_0$. Relative to one third of this degree sum, the two fixed codes add $\sigma(q)+\sigma(r)$ and requiring all $p$ independent cosets instead of a fixed code adds $2p/3$. Hence the quotient bound requires
+$$
+2p/3+\sigma(q)+\sigma(r)\le 2
+$$
+on branch side $A$ (and at most one on branch side $B_0$). The left hand side is at least two, and is greater than two if $p\ge5$. Only three fours in $A$ survive this first comparison.
+
+In that remaining case $a=b$. Take the quotient $Q$ by the image of the $a-6$ ordinary cubic branch columns in $A$ (ports and all three high vertices are omitted in this background). Then $\dim Q=6$. Fix one high vertex $z$; its four neighbor cosets span a four-dimensional subspace $Z$ of $Q$. For each of the other two high vertices, take the set of images in $Q/Z$ of all its three-edge and four-edge choices. These two sets contain no zero and are disjoint: for any one choice at each, adjoining the chosen words to the background gives an injective map, and the four cosets at $z$ remain independent modulo the enlarged image. Thus the chosen pair is independent modulo $Z$. Each of the two sets has size at least two. Indeed if the image of the total four-edge choice equals the image of every triple, then all four individual incidence images vanish modulo $Z$, making the total image zero. But a two-dimensional binary space has only three nonzero vectors. This excludes the last same-side case. It does not assume the two neighborhoods are disjoint or that unions of neighborhood bases are independent.
+
+### Two on the port side
+
+Let the two high degrees in $A$ be $p\ge r$ and the lone high degree in $B_0$ be $q$. The identity is $a-b=2+(q-p-r)/3$. As before, trim high rows by removing excess cubic neighbors on the branch side, keeping all rows. Ports and high branch vertices cannot neighbor any high row; the available cubic neighbors are therefore sufficient. Trimming two high rows costs at most the sum of their excesses: do one row then the other, counting a previously removed common neighbor only once.
+
+With branch side $A$ remove $q-3$ cubic neighbors, and omit the ports. There are $a-q-2$ cubic background columns. Fix the local code of dimension $c(r)$ and use neighborhood independence at degree $p$. With branch side $B_0$, remove at most $p+r-6$ cubic neighbors, leaving at least $b+5-p-r$ cubic background columns; use neighborhood independence at degree $q$. The inequalities are
+$$
+p+c(r)\le (p+r+2q)/3,\qquad q\le (2p+2r+q)/3-3.
+$$
+Since $p+r-q$ is a multiple of three, these give $6\le p+r-q\le 3(r-c(r))/2$. For $4\le r\le7$ the upper bound is $9/2$, a contradiction.
+
+### Two on the other side
+
+Let $q\ge r$ be the high degrees in $B_0$ and $p$ the high degree in $A$. Now $a-b=(q+r-p)/3$. Branch side $B_0$ keeps $b-p+1$ cubic vertices after trimming, uses dimension $c(r)$ and neighborhood independence at degree $q$. Branch side $A$ keeps at least $a+2-q-r$ cubic vertices after omitting the ports and trimming both high rows; use neighborhood independence at degree $p$. This gives
+$$
+q+c(r)\le(q+r+2p)/3-1,\qquad p\le(p+2q+2r)/3-2 .
+$$
+Thus $3\le q+r-p\le 3(r-c(r)-1)/2$. For $4\le r\le7$ both ends equal three. If the two high rows in $B_0$ shared a neighbor, it would be cubic and a nonport. Removing it first counts toward both excesses, increasing the cubic background bound in the second inequality by one. Then $q+r-p\ge9/2$, impossible in the equality case. This proves the claimed disjointness.
+
+In every comparison the strict order budget is unchanged, and trimming vertices on one branch side does not remove edges from other retained vertices on that side. The mixed-color inequalities still admit degree tuples; satisfying them is not evidence of an actual counterexample. The method builds on MathLab's fixed local-code projection in Dec. 10 v1, Section 7, cited above. The quotient-packing step and the three-high degree restrictions were not found in that section or the targeted search; no priority claim.
