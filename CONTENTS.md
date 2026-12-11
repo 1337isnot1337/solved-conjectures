@@ -24,6 +24,8 @@ See the [working catalogue on `research`](https://github.com/1337isnot1337/solve
 
 ## Partial results on open problems
 
+- **Erdős and Graham’s factorial excess.** For almost all $n\le x$ the maximum of $`a+b-n`$ with $`a!b!\mid n!`$ is $`(1+o(1))\log_2 x`$. Its sum through $x$ is asymptotic to $x\log_2 x$. The two-factor proof uses a finite interval-arithmetic certificate. For each fixed $k\ge3$ there are pointwise and density-one lower bounds with $k-1$ identical arguments. The general asymptotic questions remain open. [Theorems and proofs](results/erdos-400-factorial-excess/) · [Review](results/erdos-400-factorial-excess/REVIEW.md)
+
 - **Erdős’s triangle-free bipartization conjecture (partial).** The sharp weighted bound holds for all four Vega families and all homomorphic preimages, allowing arbitrary missing template edges. The full conjecture remains open. [Written proof and independent review](results/erdos-23-vega/).
 
 The [26 November theorem collection](docs/research-results/README.md) gives the proofs for five open Erdős problems and four other open conjectures, the separately reviewed resolutions, and the review status of the graphical zero-density extension.
