@@ -16,8 +16,8 @@ jobs:
           python-version: '3.12'
       - name: Check the grid colorings for Erdos problem 917
         run: python3 results/erdos-917-critical-graphs/verify.py
-      - name: Check the five-uniform non-jump interval bounds
-        run: python3 results/mubayi-initial-interval/interval_check.py
+      - name: Check the strong six-cycle construction
+        run: python3 results/erdos-584-strong-c6/check.py
       - name: Check the Erdos-Selfridge exception certificates
         run: |
           python3 results/erdos-1095-uniform-lcm/witnesses.py
@@ -339,6 +339,8 @@ jobs:
         run: python3 results/pantone-bona-second-largest-terminal/verify.py
       - name: Check Pantone–Bóna canonical front and tail counts
         run: python3 results/pantone-bona-asymptotic/verify.py
+      - name: Check the five-uniform non-jump interval bounds
+        run: python3 results/mubayi-initial-interval/interval_check.py
       - name: Check FCC/BCC hole distances and finite Gaussian samples
         run: python3 results/betermin-fcc-bcc-cold-spots/verify.py
       - name: Check the Coulangeon–Lazzarini lattice shells
