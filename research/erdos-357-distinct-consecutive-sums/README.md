@@ -24,7 +24,7 @@ The [block construction](all-scales.md) and its [window estimates](windows.md) g
 a_n\ll\frac{n^2\log\log n}{\log n}
 ```
 
-at every sufficiently large index. Within each block, randomly thinned lists control overlaps of old differences at the next stage. Across recent blocks, congruences distinguish the newest difference from all earlier differences. Any fixed valid prefix can be prescribed. This is a written proof with an [author self-check](block-review.md) and [arithmetic checks](check_blocks.py). The first [publication PR](https://github.com/1337isnot1337/solved-conjectures/pull/1403) concerns the preceding finite and infinite results.
+at every sufficiently large index. Within each block, randomly thinned lists control overlaps of old differences at the next stage. Across recent blocks, congruences distinguish the newest difference from all earlier differences. Any fixed valid prefix can be prescribed. This is a written proof with an [author self-check](block-review.md) and [arithmetic checks](check_blocks.py). The [publication PR](https://github.com/1337isnot1337/solved-conjectures/pull/1403) includes this result with the preceding finite and infinite results.
 
 ## One sequence with quadratic terms
 
