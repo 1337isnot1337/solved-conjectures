@@ -6,6 +6,8 @@
 
 [Restrictions on winning play](pairs.md) exclude the seven-blank obstruction below from any winning strategy in the ordinary three-color game. The proof also gives a forbidden configuration for every palette of at least three colors.
 
+[A bipartite family of list positions](groups.md) shows a different obstruction. There is no forced equal pair in the blank graph, and the new common color still reverses the winner.
+
 ## One prescribed vertex
 
 Fix $k\ge 1$. The following are equivalent.
