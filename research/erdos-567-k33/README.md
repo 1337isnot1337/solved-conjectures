@@ -18,6 +18,16 @@ powers the range extends to $`2r\le q^{1/4}`$.
 
 [Proof and explicit constants](PROOF.md) · [Finite checks](check_shifts.py)
 
+## Projective norm graphs
+
+A [second argument](NORM.md) concerns a different family of
+$`K_{3,3}`$-free graphs, the projective norm graphs $`G_{q,3}`$.
+A cover by sets inducing matchings and isolated vertices gives
+independent sets even after vertex deletions. For any prime power
+$`q`$ it rules out counterexamples coming from arbitrary subgraphs
+on $`N\ge q^2`$ vertices. A trace identity gives the order requested
+in the $`t=3`$, even-field case of Mubayi and Williford's problem.
+
 ## Why these graphs are relevant
 
 Let $`R`$ be a transversal of an additive subgroup $`H`$ of index $`r`$.
