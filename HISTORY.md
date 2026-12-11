@@ -1,5 +1,9 @@
 # History
 
+## 11 December 2026 — Five positive summands
+
+[The exact threshold for pairwise sums](results/erdos-866-positive-five/) proves Erlbacher’s C3 for every n ≥ 13 in the positive variant of Erdős 866. It matches the Fibonacci construction and gives a separate computation-free classification of extremizers for sufficiently large n. [Source comparison](results/erdos-866-positive-five/prior-art.md) · [Computer-assisted proof](results/erdos-866-positive-five/proof.md) · [Self-review and checks](results/erdos-866-positive-five/review.md). No independent review or Lean verification.
+
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
