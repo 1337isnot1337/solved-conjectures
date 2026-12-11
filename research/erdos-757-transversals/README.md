@@ -14,7 +14,11 @@ The three-term progressions form a linear triple system without the configuratio
 
 for **all** linear triple systems free of this configuration. In a progression system the middles are distinct, and neither extreme of any component can be a middle. Hence $m\le n-2c$, and a positive answer would give a Sidon subset of size at least $`(6N+3c)/11`$ among all $N$ points, including isolates.
 
-## Progress
+## A candidate uniform lower bound
+
+[The new argument](UNIFORM.md) gives a candidate bound of $8/15+1/12103200$ on the fraction for **all** sets. It uses the [parallel three-point deletion proof](../erdos-757-stability/CLAWS.md) and excludes a pair of common neighbors on an edge. The remaining six possible neighborhoods admit a short clique analysis. The [optional profile check](check_profiles.py) tests this six-point list only. The full proof is a research draft, pending audit.
+
+## Progress on the stronger inequality
 
 In a counterexample with as few edges as possible the maximum degree is at most **four**. Degree four forces a split into exactly two equality cases of very different roles. The argument uses a construction with two copies of a system with two specified points, followed by a matching argument. The earlier calculation in [Open Problems Lab, section 2](https://github.com/kyleglsn22-spec/open-problems-lab/tree/main/explorer/erdos757/proof/six-elevenths) gives degree at most six for this version. Its degree-three bound concerns a different inequality with extra sparsity.
 
