@@ -100,3 +100,11 @@ At occurrence number $z$ of label $i$, numbered from zero, the weighted count $M
 Consequently it suffices to have $F_{j_0}(1)$ nonzero modulo $p_{j_0}$ and every other $F_i(h)$ used in the displayed sums zero. Here the initial term is the only sum that uses $F_{j_0}(1)$. These are conditions on translated **lower-dimensional** counts, followed by one test modulo a single prime. The proof needs no approximation to $S$ itself.
 
 [Cook's residue criterion](https://wcook04.github.io/practical-formal-verification/maths/papers/erdos269-running-lcm-reasoning-surface--complete.html) follows a single tail through a long interval, testing a growing modulus for each possible denominator. The proposition instead annihilates the future counts across several blocks. The obstruction is at the preceding jump. Finding just one finite example would still exclude only a finite range of denominators.
+
+## Finite check for 2, 3 and 5
+
+[The certificate](verify_blocks.py) pairs 109 blocks, with exponent shifts $(65,41,28)$. The first exponents at the earliest initial jump are $(505,319,218)$. It gives $M_0=-917$ at a jump of 2, followed by 80 exact zeros. The check computes $W=34360$, an upper bound $99390$ for $X$, and $Q=177689300187060633600000000000000000$.
+
+Thus $D\le5260692298187387$ is excluded whenever $E$ divides $2^{504}3^{318}5^{217}$, with the coprimality convention above. This tests the obstruction on the actual repeated series. It does not prove irrationality. I used FLINT lattice reduction to find the signed coefficients. Verification uses only Python integers and rational bounds for logarithms. The two row counts are enclosed by rounding each logarithm outwards and summing the resulting floors by Euclidean reciprocity. Since unique factorization excludes a tie with a product of the other two primes, equality of the bounds certifies the strict count.
+
+Run `python3 -I -O -B verify_blocks.py` in this folder.
