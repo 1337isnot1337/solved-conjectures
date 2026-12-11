@@ -1,34 +1,30 @@
 # Erdős–Freud sumsets and quasi-Sidon sets
 
-[Issue #1366](https://github.com/1337isnot1337/solved-conjectures/issues/1366) tracks two open questions about sums of pairs, with repetition allowed.
+**Partial results.** Both extremal questions remain open. We count distinct integer sums of two elements, allowing repetitions.
 
-* [Erdős 819](https://www.erdosproblems.com/819) asks how many different sums at most $`N`$ can be made from $`\lfloor\sqrt N\rfloor`$ elements of $`[1,N]`$. The [repeated-period construction](repeated-period.md) gives a lower bound of $`0.478661`$ for the limiting inferior of the maximum divided by $`N`$. The trivial upper constant is $`1/2`$.
-* [Erdős 840](https://www.erdosproblems.com/840) asks for the sharp size of a quasi-Sidon set in $`[1,M]`$. Such a family loses only $`o(|A|^2)`$ sums compared with the number of unordered pairs.
+**Lean status:** none. The proofs are written arguments with finite checks. Neither has received independent review.
 
-**Partial written result, 11 December 2026.** The argument was developed with OpenAI Codex for Cinna Davis's collection. No independent review or Lean verification has taken place. The [Python checker](check.py) uses only the standard library. Run `python3 research/erdos-819-quasi-sidon/check.py` from the repository root. It checks the rational bound, the two exact cyclic counts for every nonempty cyclic Sidon set with modulus 2 through 17 and every extension shorter than a full extra period, and the reflected count for 245 shifts. The asymptotic argument is in the proof.
+## More sums below a cutoff
 
-## A density-scale counterexample
+Let $`f(N)`$ be the largest number of sums at most $`N`$ obtainable from $`\lfloor\sqrt N\rfloor`$ integers in $`[1,N]`$. For [Erdős 819](https://www.erdosproblems.com/819) we obtain
+```math
+\liminf_{N\to\infty} f(N)/N\ge \frac{234915353489}{490776000000}=0.478661\ldots .
+```
+The [construction and proof](repeated-period.md) repeat part of a cyclic Sidon set before reflecting it. The gain over [Liu's 0.468951 bound](https://leon2k2k2k.github.io/assets/pdf/erdos/erdos819.pdf) comes from a linear gain in the number of points for a quadratic cost in repeated sums. The upper constant from counting pairs is $`1/2`$.
 
-[Dense quasi-Sidon sets with few differences](few-differences.md) gives sets of size $`\lfloor\sqrt N\rfloor`$ in $`[1,N]`$ with $`|A+A|\sim N/2`$ and $`|A-A|=o(N)`$. Thus even almost all nonzero difference *occurrences* can be beyond any fixed multiplicity allowance. This answers the proposed [triple-difference intermediate question](https://lefttosolve.com/api/desk/board?problem=Erdos840.erdos_840&since=726520) negatively. The upper bound on the optimal quasi-Sidon constant does not follow by that method. The construction gives a separate set at each cutoff, so it leaves [Cilleruelo's infinite sequence question](https://matematicas.uam.es/~franciscojavier.cilleruelo/Papers/quasi-Sidon%20-%20greedy%20-%20solo%20A-A.pdf#page=2) open.
+## Nearly all sums, few differences
 
-The [digit checker](check_digits.py) tests the three local decoding cases. Run `python3 research/erdos-819-quasi-sidon/check_digits.py` from the repository root. The tests include both carry inputs, both special signs, adjacent zero positions at either end and in the middle of a block, and unequal moduli on both sides of the prime. The local carry test deliberately reuses small primes to enumerate a vector output. The proof uses distinct primes for conversion to one integer. This is a written result with finite cross-checks, without independent review or Lean verification.
-
-[Johnson's preprint](https://doi.org/10.5281/zenodo.24760322) discusses both the original [Ruzsa phenomenon](https://doi.org/10.1007/BF00050906) without the interval bound and the outstanding density restriction. The new proof addresses the latter. A further search by the exact proposed lemma, difference multiplicity, small difference set, almost maximal sums and quasi-Sidon, including the subsequent desk discussion, DataCite, OpenAlex, Semantic Scholar, Hexagon, Palomar and GitHub, found no matching density construction. Citation queries on Ruzsa's 1992 paper returned 44 OpenAlex and 61 Semantic Scholar records, with overlaps. For Erdős–Freud, the subsequent successful queries returned 28 and 24 records respectively.
+A set of size $`n`$ is quasi-Sidon in the asymptotic sense if only $`o(n^2)`$ sums are lost from the $`\binom{n+1}{2}`$ unordered pairs. [Erdős 840](https://www.erdosproblems.com/840) asks how large such sets can be in an interval. The [digit construction](few-differences.md) gives, for every sufficiently large $`N`$,
+```math
+A_N\subset[1,N],\qquad |A_N|=\lfloor\sqrt N\rfloor,\qquad
+|A_N+A_N|\sim N/2,\qquad |A_N-A_N|=o(N).
+```
+Consequently almost every ordered pair contributes to the excess over any fixed allowance per difference, in aggregate. This disproves the [proposed triple-difference implication, note 726521](https://lefttosolve.com/api/desk/board?problem=Erdos840.erdos_840&since=726520). Each cutoff may use a different set, so the argument leaves [Cilleruelo's infinite sequence question](https://matematicas.uam.es/~franciscojavier.cilleruelo/Papers/quasi-Sidon%20-%20greedy%20-%20solo%20A-A.pdf#page=2) open.
 
 ## Why the questions go together
 
 A construction of quasi-Sidon sets of size $`(\sqrt2+o(1))\sqrt M`$ for all large $`M`$ would settle the leading term in 819. Take $`M=\lfloor N/2\rfloor`$ and adjust the set size by $`o(\sqrt N)`$. Conversely, attaining $`N/2-o(N)`$ in 819 forces both the total loss of unordered sums and the number of pairs summing above $`N`$ to be $`o(N)`$. In particular only $`o(\sqrt N)`$ elements can exceed $`N/2`$, since all their mutual sums are too large. Remove those elements and take $`N=2M`$. This gives a quasi-Sidon family at the stated size. This equivalence does not determine the maximum in 840 if it is larger.
 
-## Sources and scope
+## Evidence
 
-[Erdős and Freud, *On sums of a Sidon-sequence* (1991), Proposition 1 and pp. 203–204](https://doi.org/10.1016/0022-314X(91)90083-N) discuss the truncated sumset and quasi-Sidon formulations. The [source notes](https://erdosproblems.ai/wiki/research/erdos_864/source_notes/erdos_freud_1991_sums_sidon_sequence) distinguish these from their Sidon-only and one-exception questions. The latter is tracked separately in [#1120](https://github.com/1337isnot1337/solved-conjectures/issues/1120). [#1350](https://github.com/1337isnot1337/solved-conjectures/issues/1350) and [#1353](https://github.com/1337isnot1337/solved-conjectures/issues/1353) require a single infinite set.
-
-The benchmark for the new lower bound is [Yu Leon Liu, *Erdős #819, Reflected Sidon Lower Bound*](https://leon2k2k2k.github.io/assets/pdf/erdos/erdos819.pdf), linked from the [discussion](https://www.erdosproblems.com/forum/thread/819). His construction gives $`(16\sqrt2-17)/12=0.468951\ldots`$. It uses a reflected Sidon set and averages over the reflection parameter. [Wang's cyclic construction](https://doi.org/10.5281/zenodo.24987419) gives a smaller constant. [Yu's upper estimate](https://aixiv.online/abs/2612.00902) concerns the second-order term. Our argument deliberately allows several representatives of the same residue and computes the resulting deficits in both sums and differences.
-
-For 840, [Pikhurko, Theorem 3](https://arxiv.org/abs/math/0309029), [autoconvolution estimates](https://doi.org/10.5281/zenodo.24760300), [rational certificates](https://doi.org/10.5281/zenodo.24995096) and [work on triple differences](https://doi.org/10.5281/zenodo.24760322) give bounds or results with additional hypotheses. [Cilleruelo](https://matematicas.uam.es/~franciscojavier.cilleruelo/Papers/quasi-Sidon%20-%20greedy%20-%20solo%20A-A.pdf) requires many *differences*. Our two-period method has a positive fraction of repeated sums when the extension has fixed positive length.
-
-## Bounded search on 11 December 2026
-
-I checked both problem and discussion pages and their proof-claim tabs, the DeepMind statements and linked proof records, the [819](https://erdosproblemaday.com/report/819) and [840](https://erdosproblemaday.com/report/840) working reports, the two permanent branches and open and closed issue and PR searches. I searched by problem number, quasi-Sidon, the authors and titles, and the truncated sumset formulation. Relevant formal work included [the classical constructions](https://github.com/laughingbear/erdos-sidon-constructions-lean) and [an upper bound](https://github.com/Sully2490/erdos-840).
-
-The screen included arXiv, DataCite including Zenodo and Valency, Semantic Scholar citations of Erdős–Freud and Pikhurko, OpenCitations, aiXiv, Hexagon, Palomar, the OpenAI index, Mathlib, Principia sources, personal GitHub repositories, Lee Marshall's releases and results, Omega, open-math-agents and Justin Sun Prize issues and PRs. I also checked indexed text or filenames for Math Discoveries, the two graph-theory-AI collections, open-problems-catalog and count-ex-machina. I found no resolution or matching larger lower constant in the material checked. Coverage is limited. OpenAlex citation searches were rate-limited, the recursive Omega tree was truncated, ULAM returned no paper at either numbered address, and Wikipedia and social search coverage was limited to indexed results. This search does not establish priority.
+[Sources, prior work and proof audit](REVIEW.md) · [Cyclic count checks](check.py) · [Digit checks](check_digits.py) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1366)

@@ -14,7 +14,7 @@ This gives a negative answer to the [density-scale triple-difference question, n
 ```
 Indeed the sum lies between $`|A_N|(|A_N|-1)-m|A_N-A_N|`$ and $`|A_N|(|A_N|-1)`$. In particular the proposed conclusion for $`m=2`$ fails at $`c=1`$. This removes one possible route to an upper bound in [Erdős 840](https://www.erdosproblems.com/840). It does not determine the extremal constant.
 
-[Ruzsa (1992)](https://doi.org/10.1007/BF00050906) already obtained almost maximal sumsets and small difference sets without the diameter requirement, with power savings in both errors. The extra condition here is that the ambient interval has length asymptotic to the **square** of the number of points. See [Johnson, `2](https://doi.org/10.5281/zenodo.24760322) for the distinction and the attribution of the question to MBimrose.
+[Ruzsa (1992)](https://doi.org/10.1007/BF00050906) already obtained almost maximal sumsets and small difference sets without the diameter requirement, with power savings in both errors. The extra condition here is that the ambient interval has length asymptotic to the **square** of the number of points. See [Jamar Johnson, Sections 1 and 3](https://doi.org/10.5281/zenodo.24760322) for the distinction and the attribution of the question to MBimrose.
 
 ## Idea
 
