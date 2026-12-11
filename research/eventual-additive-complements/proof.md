@@ -20,7 +20,7 @@ For nonnegative integers $u,v$ we have
 ```
 Indeed all those sums lie in $[0,u+v]$. Fixing $u$ and letting $v$ tend to infinity, then letting $u$ grow, gives $B(v)=o(v)$. Similarly $A(u)=o(u)$.
 
-For an integer $k$, let $D(k)$ count the representations $k=a-b$. Two distinct ones give $a+b'=a'+b$. Thus in a repeated difference every entry is less than $m$. In particular
+For an integer $k$, let $D(k)$ count the representations $k=a-b$. As in [Zhang, Lemma 2.2](https://arxiv.org/pdf/2610.29963#page=3), two distinct ones give $a+b'=a'+b$. Thus in a repeated difference every entry is less than $m$. In particular
 ```math
  F(k)=\max(D(k)-1,0)
 ```
@@ -49,7 +49,7 @@ We deduce that for every integer $P\ge1$ there is an integer $h\ge1$ such that
 ```math
  |B\cap[b-h,b+h]|\ge P \qquad(b\in B). \tag{4}
 ```
-To see this, choose $L$ large enough that the bound in (3) is at least $P$, and take $h=PL$. If $b$ has fewer than $P$ members of $B$ through it, enlarge $h$ to include the first $P$ elements around each such $b$. Otherwise, if $[b-h,b]$ contains fewer than $P$ elements, among the last $P$ elements through $b$ there is a gap greater than $L$. Choose the last such gap. Its right endpoint $y$ is within $PL$ of $b$, as the gaps after it through $b$ are at most $L$. Thus $[y,y+L]\subseteq[b-h,b+h]$, and (3) applies.
+To see this, choose $L$ large enough that the bound in (3) is at least $P$. Take $h$ at least $PL$ and at least the $`P`$th member of $B$. If $B(b)\lt P$ the first $P$ elements are in the required window. Otherwise, if $[b-h,b]$ contains fewer than $P$ elements of $B$, among the last $P$ elements through $b$ there is a gap greater than $L$. Choose the last such gap. Its right endpoint $y$ is within $PL$ of $b$, as the gaps after it through $b$ are at most $L$. Thus $[y,y+L]\subseteq[b-h,b+h]$, and (3) applies.
 
 ## 3. Excluding the interior of the gap
 
