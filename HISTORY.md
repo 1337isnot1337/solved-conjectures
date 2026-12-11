@@ -1,5 +1,9 @@
 # History
 
+## 11 December 2026 — Restricted sums can lose cofiniteness at the next order
+
+[Hegyvári, Hennecart and Plagne’s Conjecture 6](results/hhp-gap-monotonicity/) fails. For each h ≥ 27 the construction gives a set whose exact restricted sums cover the tail at h and all orders ≥ h+2, with limsup gap two at h+1. The [elementary proof](results/hhp-gap-monotonicity/COUNTEREXAMPLE.md) works for larger starting orders. [Checks and source audit](results/hhp-gap-monotonicity/REVIEW.md) · [Issue 1359](https://github.com/1337isnot1337/solved-conjectures/issues/1359)
+
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
