@@ -51,7 +51,7 @@ Open Problem 6.1 on pentagons.
 
 ## Arithmetic scope and priority
 
-[The 1973 source, printed p. 124, display (4.5)](https://users.renyi.hu/`p_erdos/1973-21.pdf#page=8)
+[The 1973 source, printed p. 124, display (4.5)](https://users.renyi.hu/~p_erdos/1973-21.pdf#page=8)
 asks whether the bound can be improved. The
 [problem statement](https://www.erdosproblems.com/538) and
 [claim thread](https://www.erdosproblems.com/forum/thread/538/proof-claims)
