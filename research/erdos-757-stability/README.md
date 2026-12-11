@@ -6,7 +6,17 @@
 
 Suppose every four points of a finite set of reals determine at least five distances. Draw a triple for every three-term progression. Let $N$ count all points, $n$ the nonisolated points, $m$ the triples, and $c$ the nontrivial components. Let $h$ be the largest size of a subset with all positive distances distinct.
 
-## Strongest estimate here
+## Uniform gain
+
+The [hand proof](UNIFORM.md) gives the candidate bound
+
+```math
+h\ge\left(\frac8{15}+\frac1{1965600}\right)N.
+```
+
+The key step is to forbid a ball of radius five consisting entirely of cubic points in a smallest counterexample. Three simultaneous deletions handle claws, and small local covers rule out the remaining shapes. This is a lower bound only.
+
+## Earlier claw count
 
 The [three-point deletion proof](CLAWS.md) counts $g$ nonisolated points which either have degree at most two, or have degree three with three pairwise nonadjacent neighbors. It gives
 
@@ -16,7 +26,7 @@ The [three-point deletion proof](CLAWS.md) counts $g$ nonisolated points which e
 
 This includes all the points counted in the earlier overlap argument. Thus the density can approach 8/15 only if almost every point has degree three and its six neighbors contain no independent triple. The graph joining points in a common progression would be locally claw-free at almost every point.
 
-## Earlier steps
+## Earlier packing argument
 
 For $b$ disjoint [local configurations](PACKING.md#configuration), the argument gives
 
@@ -40,4 +50,4 @@ In particular, if the progression hypergraph has maximum degree three and no Ber
 
 - A single degree-three deletion uses up the entire leading budget in Ouahchi's inequality. Merely changing the three coefficients while keeping that deletion free runs into the hypertree obstruction in [Open Problems Lab's analysis](https://github.com/kyleglsn22-spec/open-problems-lab/tree/main/explorer/erdos757/proof/six-elevenths).
 - Instead give a small cost to each deletion and use local sparsity to pay the initial cost. The point of the packing term is to get this cost back with a gain.
-- The minimum counterexample argument for the stronger estimate eliminates degrees above three. The remaining obstacle is a dense supply of short cycles. No uniform improvement for unrestricted sets is asserted by this step.
+- The minimum counterexample argument for the stronger estimate eliminates degrees above three. The uniform step treats the short-cycle configurations left by the claw estimate.
