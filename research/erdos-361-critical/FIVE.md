@@ -15,6 +15,8 @@ Let $F(N,t)$ be the largest size of a subset of $[1,N]$ with no subset summing t
 
 Omit inapplicable terms. Thus all limit points at $N=\lfloor ct\rfloor$, $1/6\le c\le1/5$, are given by setting $x=1/c$, running over the residue classes of $t$ modulo $\mathrm{lcm}(1,\ldots,13)$, and multiplying the resulting maxima by $c$. Indeed $q(t)>8$ can be ignored since the maximum of the first two terms is at least $1/8$. Together with [the sixth band](SIX.md) and the complementary identity of ChanTinPing this determines all the limits for $`0<c\le1/5`$ and $`4/5\le c<1`$ in [Matijasevick, Problem 9.3](https://arxiv.org/pdf/2611.17205v1#page=15).
 
+[The fourth-band argument](FOUR.md) extends this description to $0<c\le1/4$ and $3/4\le c<1$.
+
 At $x=21/4$, for example, take $t$ a multiple of $840\cdot11$ but not of $13$. The last term is $27/208>1/8$. A new feature is a third class that contributes positive density.
 
 The first four bounds come from the intervals $(t/6,t/5)$ and $(t/7,t/6)$ cut off at $N$, the multiples of $q(t)$, and the two-class constructions in [the range proof](RANGE.md). For the last term let $u=-t\bmod 13$. Take multiples of $13$ and, for $i=1,2$, all members of residue $iu$ strictly above $it/12$. A sum with residue $t$ has total index at least twelve, hence exceeds $t$. This gives the stated bound after counting.
@@ -135,7 +137,7 @@ This proves fivefold coverage in both situations.
 
 ## 3. A stronger bound on small projections
 
-We record a consequence for II. For every $16\le d\le29$ not dividing $t$ we have
+We record a consequence for II. For every $16\le d\le29$ for which $A$ omits the target residue we have
 
 ```math
 |A|-1\ge\lfloor d/4\rfloor.
@@ -209,7 +211,7 @@ jp+lq'+2\le d.
 \tag{6}
 ```
 
-In every order $d\nmid t$ we have the following preliminary lower bounds $p\ge p_0(d)$ and $q'\ge q_0(d)$.
+Whenever $A$ omits the target residue modulo $d$ we have the following preliminary lower bounds $p\ge p_0(d)$ and $q'\ge q_0(d)$.
 
 - For $p_0$ take the maximum of $\lfloor d/8\rfloor$, two at $d=8,9$ or three above, and $\lfloor d/4\rfloor$ through order 29, by (2), (3) and Section 2.
 - For $q_0$ start with $\max(1,\lfloor\beta d\rfloor)$ by generation and density. If a value $i=1,2$ is under consideration, exclude it if
@@ -218,7 +220,7 @@ In every order $d\nmid t$ we have the following preliminary lower bounds $p\ge p
 
 To sharpen the bounds pair the sublevels of either support, through $z=1$ or $y$, at $s,z-s$. Put $\eta=1/8$ or $\beta$ respectively. Choose the pair with sum of sizes greater than $2d\eta$ using $f(z)>\eta z$. Their sum $P$ lies in the chosen support and contains zero. If aperiodic, it gives the lower bound $\lfloor2d\eta\rfloor-1$ for $p$ or $q'$.
 
-Otherwise let the index of its period be $D$. Replace one copy of the chosen support in $jA+lB$ by $P$. This smaller sum still misses $t$. Quotient by its period to order $E\mid D$, $E\nmid t$. The projected $P$ is aperiodic and has at least $\lfloor2E\eta\rfloor$ elements by Kneser, since the projected pair has total size greater than $2E\eta$. This retains information even after passing to a further quotient. It gives respectively
+Otherwise let the index of its period be $D$. Replace one copy of the chosen support in $jA+lB$ by $P$. This smaller sum still misses $t$. Quotient by its period to order $E\mid D$, $E\nmid t$. The projected $P$ is aperiodic and has at least $\lfloor2E\eta\rfloor$ elements by Kneser, since the projected pair has total size greater than $2E\eta$. In every listed row $j\ge2$, so at least one full copy of $A$ still occurs after replacement. Its image in order $E$ therefore omits the target and (3) applies there too. It gives respectively
 
 ```math
 \begin{aligned}
