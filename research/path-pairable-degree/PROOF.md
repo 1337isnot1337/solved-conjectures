@@ -8,7 +8,7 @@ A simple undirected graph on an even number of vertices is **path-pairable** if 
 \Delta_{\min}(n)=(1+o(1))\frac{\log n}{\log\log n}.
 ```
 
-Equivalently at the level of the leading exponent, the maximum order $`f(k)`$ at maximum degree $`k`$ satisfies $`\log f(k)\sim k\log k`$.
+Consequently the maximum order $`f(k)`$ at maximum degree $`k`$ satisfies $`\log f(k)\sim k\log k`$.
 
 [Faudree, Gyárfás and Lehel, Theorem 4 and the problem following it](https://users.renyi.hu/~gyarfas/Cikkek/91_FaudreeGyarfasLehel_PathPairableGraphs.pdf#page=11) give the lower bound on degree and ask about $`f(k)`$. The sharpness conjecture is stated in [Győri, Mezei and Mészáros, p. 1](https://arxiv.org/pdf/1606.06826#page=1) and [Mészáros, p. 744](https://www.dmgt.uz.zgora.pl/publish/pdf.php?doi=1888#page=2). All logarithms here are natural.
 
