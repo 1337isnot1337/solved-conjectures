@@ -89,4 +89,4 @@ If $`A(N)\ge cN^{1/h}`$ eventually for one fixed sequence, its random limit sati
  \lt\infty .
 ```
 
-For $`h=3`$, a counterexample therefore needs singular measures with finite two-thirds energy away from the origin. These conditions alone do not contradict one another. The argument does not exclude all singular profiles, and the lower-density conjecture remains unresolved here.
+For $`h=3`$, a counterexample therefore needs singular measures with finite two-thirds energy away from the origin. These conditions alone do not contradict one another. The argument does not exclude all singular profiles, and the lower-density conjecture remains unresolved here. The [continuous model](CONTINUUM.md) shows that the estimates above admit a singular measure with positive lower growth.
