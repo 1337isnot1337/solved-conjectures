@@ -6,4 +6,4 @@ For **each fixed degree** $`d\ge3`$, whenever $`h`$ is a sufficiently large mult
 
 This rules out a constant excess allowance at every girth for any single fixed degree. It leaves open BB3, which asks whether bounded excess can hold along some infinite subsequence of girths. The proof uses the spectrum at the ends of an edge and a nonzero integer product after removing exact hits at cyclotomic roots.
 
-Written proof without independent review, external refereeing or Lean formalization.
+Written proof with a [second Codex check](SOURCES.md#second-mathematical-check-11-december-2026). No external refereeing or Lean formalization.
