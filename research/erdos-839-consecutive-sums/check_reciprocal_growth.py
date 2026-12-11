@@ -1,4 +1,4 @@
-"""Finite cross-checks for the consecutive-sum construction. Python 3.10+."""
+"""Finite checks for the construction with symmetric repairs. Python 3.10+."""
 
 from itertools import accumulate, combinations
 
@@ -12,79 +12,80 @@ def blocks(values):
             yield i, j + 1, total
 
 
-def check_periods():
-    cases = 0
-    for q in range(1, 8):
-        for mask in range(1, 1 << q):
-            residues = [a for a in range(q) if mask >> a & 1]
-            h = len(residues)
-            c = [h * a - q * j for j, a in enumerate(residues)]
-            offsets = {
-                2 * h * sum((c + c)[j:j + s]) - 2 * s * sum(c)
-                for j in range(h) for s in range(h)
-            }
-            # Directly enumerate the set, starting well before index zero.
-            values = [x for x in range(-3 * q, 5 * q) if x % q in residues]
-            for i, j, n in blocks(values):
-                r = j - i
-                error = 2 * h * h * n - r * (h * q * (2 * (i - 3 * h) + r - 1) + 2 * sum(c))
-                assert error in offsets
+def repair(left, cells, forbidden):
+    """Take 'cells' terms from [left, left + 4*cells) avoiding forbidden."""
+    assert cells > 0 and cells & (cells - 1) == 0
+    assert 2 * len(forbidden) <= cells
+    if not forbidden:
+        return list(range(left + 1, left + 4 * cells, 4))
+    center = left + 2 * cells - 1
+    a = {x for x in forbidden if x <= center}
+    b = forbidden - a
+    if 4 * max(len(a), len(b)) <= cells:
+        return (repair(left, cells // 2, a)
+                + repair(center + 1, cells // 2, b))
+    pairs = []
+    for d in range(1, 2 * cells):
+        if center - d not in forbidden and center + d not in forbidden:
+            pairs.extend([center - d, center + d])
+            if len(pairs) == cells:
+                return sorted(pairs)
+    raise AssertionError("Not enough pairs")
+
+
+def check_repairs():
+    cases = windows = 0
+    for cells in (1, 2, 4, 8):
+        base = list(range(1, 4 * cells, 4))
+        reference = list(accumulate(base, initial=0))
+        for size in range(cells // 2 + 1):
+            for bad in combinations(range(4 * cells), size):
+                got = repair(0, cells, set(bad))
+                assert len(got) == cells and got == sorted(set(got))
+                assert 0 <= got[0] <= got[-1] < 4 * cells
+                assert set(bad).isdisjoint(got) and sum(got) == sum(base)
+                exceptional = {i for i, s in enumerate(accumulate(got, initial=0))
+                               if s != reference[i]}
+                assert len(exceptional) <= 4 * size
+                failures = [0] * (cells + 1)
+                for i, j, n in blocks(got):
+                    windows += 1
+                    if i not in exceptional and j not in exceptional:
+                        assert n == sum(base[i:j])
+                    if (2 * n) % (j - i):
+                        failures[j - i] += 1
+                assert max(failures) <= 2 * len(exceptional)
                 cases += 1
-    return cases
+    return cases, windows
 
 
-def check_joins():
+def check_stages():
     cases = 0
-    # Count new windows after arbitrary deletions in two adjacent lists.
-    template = [1, 3, 4, 6, 7, 10, 11, 12, 15, 16, 17, 20]
-    for mask in range(1 << len(template)):
-        kept = [i for i in range(len(template)) if mask >> i & 1]
-        deleted = len(template) - len(kept)
-        for length in (2, 3, 5, 8):
-            joins = holes = 0
-            for i, j, _ in blocks(kept):
-                if j - i > length:
-                    continue
-                left, right = kept[i], kept[j - 1]
-                if left < 5 <= right:
-                    joins += 1
-                elif right - left + 1 > j - i:
-                    holes += 1
-            assert joins <= length**2
-            assert holes <= deleted * length**2
+    for count in range(4):
+        for prefix in combinations(range(1, 12), count):
+            if any(j - i >= 2 and n in prefix for i, j, n in blocks(prefix)):
+                continue
+            values = list(prefix)
+            for m in (64, 256, 1024):
+                marks = list(accumulate(values, initial=0))
+                old_sums = {b - a for a, b in combinations(marks, 2)}
+                middle = 3 * m // 2
+                u = next(x for x in range(m, middle) if x not in old_sums)
+                bad = old_sums | {u + marks[-1] - a for a in marks[:-1]}
+                values.append(u)
+                values.extend(repair(middle, m // 8,
+                                     {x for x in bad if middle <= x < 2 * m}))
+            chosen = set(values)
+            assert values == sorted(chosen)
+            assert all(j - i == 1 or n not in chosen for i, j, n in blocks(values))
             cases += 1
-    return cases
-
-
-def check_extension():
-    cases = 0
-    for x in range(5, 19):
-        for count in range(4):
-            for prefix in combinations(range(1, x), count):
-                if sum(prefix) >= x:
-                    continue
-                old = list(prefix)
-                if any(j - i >= 2 and n in old for i, j, n in blocks(old)):
-                    continue
-                for d in (1, 2, 5, 12):
-                    # At toy sizes replace the periodic exclusion by all old
-                    # block sums, computed as differences of partial sums.
-                    marks = list(accumulate(old, initial=0))
-                    bad = {b - a for a, b in combinations(marks, 2)}
-                    available = set(range(d * x, 2 * d * x)) - bad
-                    if available:
-                        u = min(available)
-                        available -= {u + marks[-1] - a for a in marks[:-1]}
-                    old.extend(sorted(available))
-                chosen = set(old)
-                assert all(j - i == 1 or n not in chosen for i, j, n in blocks(old))
-                cases += 1
     return cases
 
 
 if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Run with assertions enabled")
-    print("Periodic windows", check_periods())
-    print("Deletion and boundary cases", check_joins())
-    print("Admissible prefix extensions", check_extension())
+    cases, windows = check_repairs()
+    print("Forbidden sets", cases)
+    print("Consecutive windows", windows)
+    print("Admissible prefix extensions", check_stages())
