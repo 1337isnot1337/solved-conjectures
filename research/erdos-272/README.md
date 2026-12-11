@@ -1,6 +1,8 @@
 # Erdős 272 and arithmetic progression intersections
 
-**Partial result, 11 December 2026.** [Project issue #1474](https://github.com/1337isnot1337/solved-conjectures/issues/1474) gives the target and prior-work search. [Szabó, sections 5 and 6](https://page.mi.fu-berlin.de/szabo/PDF/aps.pdf#page=21), gives the construction and asks for the exact maximum. [Yang, Conjecture 1.3](https://arxiv.org/pdf/2607.23004#page=2), proposes $`1+\binom N2+\lfloor(N-1)/4\rfloor`$ for every positive integer $`N`$.
+**Partial results, 11 December 2026.** [Project issue #1474](https://github.com/1337isnot1337/solved-conjectures/issues/1474) gives the target and prior-work search. [Szabó, sections 5 and 6](https://page.mi.fu-berlin.de/szabo/PDF/aps.pdf#page=21), gives the construction and asks for the exact maximum. [Yang, Conjecture 1.3](https://arxiv.org/pdf/2607.23004#page=2), proposes $`1+\binom N2+\lfloor(N-1)/4\rfloor`$ for every positive integer $`N`$.
+
+The [endpoint rectangle argument](RECTANGLES.md) gives the exact maximum for every $`N`$ if at most $`\lfloor(N-1)/4\rfloor`$ members of size at least four fail to be progressions. For the class singled out in [Yang, Remark 7.7](https://arxiv.org/pdf/2607.23004#page=11), in which every member of size at least four is a progression, it also gives the sharp maximum **without a common point** for $`N\ge16`$, namely $`1+\binom N2`$. The [C++17 check](rectangles.cpp) verifies the finite inequalities in the argument.
 
 The [counting identity and window argument](WINDOWS.md) give the conjectured upper bound if intersections have sizes in $`\{1,2,3,4,5,7,8\}`$. Szabó's construction has intersections of size at most five, so this also determines the exact maximum with these restrictions. No upper bound on individual member sizes is assumed. The unrestricted problem remains open in this work.
 
