@@ -1,0 +1,26 @@
+# Arithmetic Kakeya source and scope check
+
+December 11, 2026 UTC. [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1381) and [argument](README.md).
+
+## Which assertion?
+
+[Green and Ruzsa, page 4, (1.1)](https://arxiv.org/pdf/1712.02108#page=4) attribute the polynomial-length implication for geometric Kakeya to Bourgain's *Remarks on Montgomery's conjectures on Dirichlet sums* (1991) and *On the distribution of Dirichlet sums* (1993). I use the eventual lower bound, hence a limit inferior without assuming convergence. [The journal version](https://doi.org/10.1007/s10998-018-0270-z) and the arXiv source have different numbering. The order of the quantifiers distinguishes this from Conjecture 1 in the preprint. The ordinary geometric Kakeya theorem would not by itself prove this arithmetic implication in reverse.
+
+The two elementary estimates use the chain rule and one-scale collision estimates. The second follows the general [local entropy averages approach of Hochman and Shmerkin](https://arxiv.org/abs/0910.1956). The conditional information sums express a loss specific to this proof. No claim of priority is made for these methods.
+
+## Closely related results
+
+- [Katz and Tao](https://arxiv.org/abs/math/0102135) obtain a fixed finite projection exponent strictly above one. [Bounded slope sets](https://arxiv.org/abs/2511.15135), [individual explicitly certified exponents](https://doi.org/10.5281/zenodo.23716680) and [the Epoch problem](https://epoch.ai/files/open-problems/arithmetic-kakeya.pdf) concern improvements in that regime. A fixed exponent above one loses a fixed power.
+- [Green and Ruzsa](https://arxiv.org/abs/1712.02108) give equivalences and compression examples. [The recent paper on eventual periods](https://doi.org/10.5281/zenodo.25086045) fixes the step set while increasing the length. The uniform growth regime here is different. I also checked [random differences](https://arxiv.org/abs/2610.18859), [sparse AP coverings](https://arxiv.org/abs/2609.02041), [linear hashing](https://arxiv.org/abs/2608.24866) and [generalized arithmetic Kakeya](https://arxiv.org/abs/2411.13395). No full polynomial-length lower bound was identified there.
+- [Lasu Shin, Theorem 2](https://github.com/La5u/erdos-709/blob/1761232efe2d719034192ec4b3cbfb6000850285/paper/erdos709.tex) gives an equivalence with a subpower bound for the multiplier in [Erdős 709](https://www.erdosproblems.com/709). See also [Shin on 711](https://github.com/La5u/erdos-711/blob/2fb09395ff8c05374229210a0979ffa41f727a47/paper/erdos711.tex), [Chen and Korsky](https://arxiv.org/abs/2607.26450v2) and the distinct [repository transfer work](https://github.com/1337isnot1337/solved-conjectures/tree/b702ff9e5/research/erdos-711-distinct-multiples) in [issue 1367](https://github.com/1337isnot1337/solved-conjectures/issues/1367). Their matching and prime comparisons are not claimed here. The [aiXiv negative label](https://aixiv.online/problems/erdos-711) concerns a stronger logarithmic proposal.
+- On the repository branches through main `c68431b52` and research `7f49b0556`, the [461 construction](https://github.com/1337isnot1337/solved-conjectures/blob/7f49b0556/research/bounty-session-2026-11-21/erdos461/kakeya-completion.md) uses the Green–Ruzsa example for upper bounds on occupied positions. I checked the two catalogues, open and closed discussions and PRs for overlap. No second copy of this target was found.
+
+## Bounded search
+
+Queries included arithmetic Kakeya, Katz–Tao, sums and differences, Bourgain, polynomial length, common differences, Green–Ruzsa and the arXiv number, together with the linked distinct-multiples problems. OpenAlex and Semantic Scholar citations of Green–Ruzsa, arXiv and DataCite including Valency, Hexagon, Palomar, Omega research and GitHub, Principia, the Justin Sun Prize, mathlib, formal-conjectures and Open Math Agents were screened. [The Open Math Agents root PR](https://github.com/lefttosolve2/open-math-agents/pull/28923) is a statement and the downstream reductions checked do not provide a finished proof. The [goodcarp](https://github.com/goodcarp/arithmetic-kakeya) and [Beasley](https://github.com/dicipler-pixel/arithmetic-kakeya-finite-bridges) repositories concern constructible graphs and finite reductions.
+
+I checked available indices of AI Math Results, OpenAI Math, mathdiscoveries, the graph-theory AI repositories, open-problems-catalog, count-ex-machina, personal GitHub projects, the linked Erdős threads and Problem a Day reports, aiXiv, Wikipedia and indexed social results. Several screens used cached repository trees or search indices. Direct X and MathDB retrieval was limited, the Ulam 709 and 711 URLs returned 404, and the citation services did not cover all the older papers. No search certifies novelty.
+
+## Checks
+
+The [finite check](check.py) runs with Python 3.12 or later. It raises entropy expressions to integer powers to compare exact rational numbers. It checks the residue estimate at each layer and in aggregate and the leading-digit conditional inequality. There were 7,395 passing inputs, including all four-step start vectors with entries from minus three through three at three lengths. These finite checks do not prove the general inequalities. The proofs are author-checked, with no independent review or Lean verification.
