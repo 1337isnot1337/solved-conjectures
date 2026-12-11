@@ -147,6 +147,12 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 | --- | --- | --- | --- |
 | [Erdős’s nine-color critical graph conjecture](results/erdos-917-critical-graphs/) | The maximum edge count in an n-vertex 9-critical graph has lower coefficient 2/5, exceeding the predicted 1/3. The construction works for every fixed k ≥ 7. The six-color problem remains separate. | ⬜ Not formalized | [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Sources and checks](results/erdos-917-critical-graphs/REVIEW.md) |
 
+## Small doubling and natural density
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Ackelsberg–Richter’s Freiman theorem for density](results/ackelsberg-richter-density-freiman/) | Positive-density sets with bounded doubling lie in Bohr sets of comparable density with boundedly many separate widths. One common radius requires logarithmic dimension in the worst case. For integer translates the threshold is doubling 3/2. | ⬜ Not formalized | [Proof](results/ackelsberg-richter-density-freiman/PROOF.md) · [Sources and self-audit](results/ackelsberg-richter-density-freiman/REVIEW.md) · [Checks](results/ackelsberg-richter-density-freiman/check.py) |
+
 ## Erdős–Selfridge binomial coefficients
 
 | Result | Scope | Lean status | Evidence |
