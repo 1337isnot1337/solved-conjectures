@@ -12,6 +12,10 @@ Consequently, with three parts of linear size and $`s=o(n)`$, the maximum defect
 
 [Proof, including the higher-color extension](PROOF.md) · [Finite check of the counting lemma](check_rank.py)
 
+## At the balanced threshold
+
+The [second argument](THRESHOLD.md) applies to three disjoint sets of size $`t`$ missing only $`o(t^2)`$ cross edges. It forces at least $`t-o(t)`$ vertices outside. When the outside has size $`t+o(t)`$, the total number of edges is at most $`(1/4+o(1))n^2`$. The rank argument yields two matchings and makes the remaining triangles countable by fixing one endpoint for many different edge deletions. The proof includes internal and outside edges. [Small checks](check_threshold.py) test the triangle count and the finite extremal lemma.
+
 ## Source and scope
 
 [Yi Yu, December 3, 2026, Theorem 1](https://doi.org/10.5281/zenodo.24802080) establishes a defect of order at least $`n^{3/4}`$ with three linear parts and no exceptional vertices. The heavy colors, two small covers and witness neighborhoods below are Yu's. The new step bounds the dimension of the span of the **entire family** of edge certificates. It replaces the summation of bridge counts over separate pairs of witnesses. This also handles an exceptional set of sublinear size.
@@ -19,3 +23,5 @@ Consequently, with three parts of linear size and $`s=o(n)`$, the maximum defect
 The [Luo–Ma–Yang upper bound](https://arxiv.org/abs/2301.01656) leaves a gap above one quarter. [Gu's construction](https://hexagonmath.org/pdf/2612.00037v1) and the [nine-color counterexample](../erdos-917-critical-graphs/PROOF.md) do not settle six. The latter has a different use here. For every fixed $`k\ge7`$ it supplies graphs almost wholly covered by $`k-4`$ independent sets joined completely to one another. Our obstruction excludes even asymptotically complete joins of $`k-3`$ linear parts covering all but a sublinear set. For six colors the join of two odd cycles supplies the two parts, with internal edges allowed.
 
 The [source audit](../erdos-917-critical-graphs/REVIEW.md) includes the six-color searches and limits. An additional search on December 11 for the six-critical cross-defect question, rank, bridges, linear defects and three-part configurations, including the [formal upper-bound target](https://lefttosolve.com/p/Erdos917.erdos_917.parts.ii), found no prior linear bound. This is a self-checked research note. There is no independent review or Lean formalization. The full problem remains open in this search.
+
+The threshold argument was checked against the same literature, including a December 11 refresh of the forum, proof claims, six-color and cross-part searches and the [earlier audit](../erdos-917-critical-graphs/REVIEW.md). I found no matching result in that search. Its extremal lemma is an existing special case of [Allen, Böttcher, Hladký and Piguet](https://arxiv.org/abs/1403.3801). No reduction from unrestricted density to the required three sets is claimed.
