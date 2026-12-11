@@ -20,6 +20,8 @@ The [one-index estimate](quadratic-gap.md) rules out isolated visits at a smalle
 
 The [algebraic approximation theorem](algebraic-approximation.md) gives a different obstruction on a full tail. Its square-root application answers the [specific question left by Jongsma](https://github.com/dionyziuz/erdos263-palomar/blob/46ac8be49a7cc7075a37444ebf0c9c1d41db3e64/paper/main.tex#L559) about $b_n=\lfloor E_n(1+c/\sqrt{n+1})\rfloor$ with irrational $c>0$.
 
+The [index-scale theorem](relations.md) treats arbitrary real coefficients **and** positive real powers, finite sums with logarithms, and even reciprocal logarithms. It also excludes exponentially accurate polynomial-coefficient linear recurrences under rationality.
+
 ## Integer coordinates
 
 Write the sum as $p/q$ with positive integers $p,q$. For $n\ge1$ put
@@ -99,4 +101,4 @@ Indeed $\lambda n^\beta\le k\log u_n+\log k+O(1)$, since the $1/E_n$ term is sti
 
 ## What remains
 
-The proof uses no restriction on the signs of the errors. It cannot currently rule out a sequence whose errors are always of order $1/\sqrt n$. The main loss is the exponent $2^{t-1}$ in the denominator of $W$. A new estimate would have to exploit which integer numerators can occur, or find an independent obstruction to persistent larger errors. This is a written research argument without independent review or Lean verification.
+The proof uses no restriction on the signs of the errors. The spacing estimate alone cannot rule out arbitrary relative errors of order $1/\sqrt n$. The additional theorems exclude certain structured sequences even in this range. The main loss is the exponent $2^{t-1}$ in the denominator of $W$. A new estimate would have to exploit which integer numerators can occur, or find an independent obstruction to persistent larger errors. This is a written research argument without independent review or Lean verification.
