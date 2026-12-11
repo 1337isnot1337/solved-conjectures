@@ -141,6 +141,7 @@ This repository takes Anthropic's VP ≠ VNP theorem and its stated lower bounds
 
 This section is ordered by the significance of the partial contributions.
 
+- [Cohen’s logarithmic question on monochromatic progressions](results/erdos-187-cohen/). A single two-coloring of the integers limits every monochromatic progression of large common difference $`d`$ to length $`O(\log d/\log\log d)`$. This rules out a positive logarithmic guarantee in Erdős 187. [Proof](results/erdos-187-cohen/PROOF.md)
 - [Erdős’s triangle-free bipartization conjecture](results/erdos-23-vega/). The sharp weighted bound holds for all four Vega families and all homomorphic preimages, allowing arbitrary missing template edges. The full conjecture remains open. [Independent review](results/erdos-23-vega/REVIEW.md)
 - [Blitvić–Kammoun–Steingrímsson packing cutoff question](results/blitvic-kammoun-steingrimsson-packing-cutoff/). No fixed number of occurrences determines all subsequent packing counts. Whether a small cutoff depending on pattern length suffices remains open.
 - [Erdős’s four-cycle threshold conjecture](results/erdos-85-four-cycle-threshold/). Regular candidates have large leave components and must differ from an affine polarity graph by a superlinear number of edge deletions in the plane order. The component-balance identities behind the first statement were proved earlier in [Walters et al.'s Lean development](https://github.com/rjwalters/lean-genius/blob/erdos85-paper-v1/proofs/Proofs/Erdos85BinarySquareRegularParity.lean).

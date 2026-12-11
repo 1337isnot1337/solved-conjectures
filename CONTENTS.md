@@ -24,6 +24,7 @@ See the [working catalogue on `research`](https://github.com/1337isnot1337/solve
 
 ## Partial results on open problems
 
+- **Cohen’s logarithmic question on monochromatic progressions.** For Erdős 187, one two-coloring achieves $`O(\log d/\log\log d)`$ simultaneously for all sufficiently large common differences. No fixed positive multiple of $`\log d`$ is guaranteed infinitely often. The optimal rate remains open. [Proof and checks](results/erdos-187-cohen/).
 - **Erdős’s triangle-free bipartization conjecture (partial).** The sharp weighted bound holds for all four Vega families and all homomorphic preimages, allowing arbitrary missing template edges. The full conjecture remains open. [Written proof and independent review](results/erdos-23-vega/).
 
 The [26 November theorem collection](docs/research-results/README.md) gives the proofs for five open Erdős problems and four other open conjectures, the separately reviewed resolutions, and the review status of the graphical zero-density extension.
