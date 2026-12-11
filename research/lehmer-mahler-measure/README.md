@@ -10,6 +10,13 @@ near one. There is no independent review, Lean verification, or
 priority claim.
 [Tracking issue #359](https://github.com/1337isnot1337/solved-conjectures/issues/359).
 
+## Binary subset sums and meetings of closed walks
+
+At width $`n=\lfloor\log_2 p\rfloor`$, choose or omit each of the first $`n`$ powers of a multiplier $`y`$ modulo $`p`$. Write $`g`$ for the shortest signed relation width and $`c_n`$ for the probability that two independent choices have the same sum. For every sufficiently large prime and every $`y`$ of order greater than $`p^{1/3}`$, the collision entropy $`-\ln c_n`$ is at least an absolute constant times $`\max\{g-1,\,n(\ln\ln(3g)/\ln(3g))^3\}`$. A uniform positive fraction of $`n`$ would give the Lehmer gap. The bound still allows $`g`$ to grow sublinearly. [Proof and closed-walk meeting estimate](how-the-shortest-relation-controls-binary-collisions-and-closed-walk-meetings.md)
+
+With fresh independent binary choices at every vertex and stage, let $`X`$ count the fixed points after $`n`$ affine steps. Its variance deficit satisfies $`c_n\le1-\mathrm{Var}(X)\le n c_n`$. The probability that the composition fixes no point recovers the same logarithmic collision rate. [Fixed-point and derangement estimates](what-the-fixed-points-of-a-random-affine-composition-count.md)
+
+
 ## The target and earlier work
 
 For a nonzero integer polynomial $`P=a\prod_j(z-\beta_j)`$,
