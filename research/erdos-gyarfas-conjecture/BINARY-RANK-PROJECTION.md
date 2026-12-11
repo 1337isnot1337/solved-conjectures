@@ -314,3 +314,29 @@ $$
 for each direction in every such projection. In the cyclic low-deficit projection above, an odd cycle uses each of the three directions an odd number of times: the direction sum around a closed walk is zero and the total count is odd. Its lift is a simple cycle of length two modulo four, not a dyadic cycle.
 
 The same argument works in the reverse orientation. A remaining route is to compare the two quotients or to use a less expensive bipartization of a low-deficit projection than deleting a complete direction. The bound does not eliminate the balanced six-port case or the full conjecture. The fixed-code suppression and coset approach come from MathLab §§6–7; the seven-form deficit count and directional threshold are the additions, with no priority claim.
+
+
+## 16:26 UTC: the two six-port boundary codes are dual
+
+**Partial, self-audited, independently unreviewed.** The two systems of seven projections are not independent. Their six-port defect traces are orthogonal complementary binary codes of dimension three. Either both directions have precisely the deficit multiset $3,3,3,3,4,4,4$, or one direction has a two-defect nonbipartite comparison. This improves the preceding average bound in the repeated-coordinate branch, but does not settle the balanced six-port case.
+
+Let $M$ now be the full $B_0$-by-$A$ binary incidence matrix of the balanced six-port comparison (including ports). Write $P\subset A$ and $R\subset B_0$ for the two port triples; subscripts denote coordinate restriction. Each orientation's space of row selections with even parity at every ordinary cubic branch vertex has dimension three by the injectivity result for the cubic columns. More explicitly, put
+$$
+U=\{x\in\mathbf F_2^{B_0}:(M^Tx)_{A\setminus P}=0\},\qquad
+V=\{y\in\mathbf F_2^A:(My)_{B_0\setminus R}=0\}.
+$$
+On the common six coordinates $R$ followed by $P$, define the traces
+$$
+T(x)=(x_R,(M^Tx)_P),\qquad S(y)=((My)_R,y_P).
+$$
+Their weights are exactly the deficits of the corresponding projections, by the 16:14 count. They are orthogonal since $x_R\cdot(My)_R=(M^Tx)_P\cdot y_P$: both equal $x^TMy$ by the ordinary-row equations. Both traces are injective and have no nonzero word of weight one. For any nonzero selection with deficit zero or one, the nonempty simple projected graph has all degrees three except at most one degree-two vertex. Its order is at most $a$ and its cycles lift by doubling. If there is a defect, duplicating and identifying at it gives order at most $2a-1<|G|$; if none it is already smaller. Both cases contradict minimum order. The two images thus have dimension three and are exact orthogonal complements in length six.
+
+For a three-dimensional binary code, a generator column is zero exactly when the corresponding unit belongs to the dual; two generator columns are equal exactly when the corresponding coordinate pair belongs to the dual. Thus both code generators have nonzero columns. If either has repeated columns, the opposite trace has a weight-two word. If neither repeats, each generator uses six of the seven nonzero vectors in $\mathbf F_2^3$. Four nonzero evaluation forms are one on the missing vector and give weight three, while the other three give weight four. This proves the deficit dichotomy in both directions without assuming that the two sets of row cosets are themselves equal.
+
+### The exact two-defect outcome
+
+A nonzero selection whose trace has weight two cannot project to a forest (even a singleton has forest deficit at least three). It cannot have a degree-one vertex either, because peeling that vertex preserves a cycle and reduces its total deficit to one, producing the forbidden one-defect comparison. Hence it projects to a graph with exactly two distinct degree-two vertices and all others cubic. Both defects must lie in the same connected component, and the graph cannot have an additional component: any component with zero or one defect again contradicts minimum order, by duplication if needed. It must be nonbipartite by the bipartite port bound.
+
+In particular a weight-two trace cannot use one row-port coordinate and one branch-port coordinate that are adjacent in $F$. If it did, the selected row port would also be the unique selected neighbor at that active branch port, and therefore receive both units of deficit, leaving degree one. The analogous restriction holds in the reverse direction with the coordinate roles exchanged.
+
+The dual-code statement uses MathLab's local parity projection, but adds the joint boundary pairing and the weight-two localization. The targeted source check did not locate this pairing in that work. No priority claim. The nonbipartite two-defect graphs and the six-distinct-columns case remain to be handled; neither is a resolution of the Erdős–Gyárfás conjecture.
