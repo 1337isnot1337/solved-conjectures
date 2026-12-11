@@ -111,20 +111,26 @@ def check_control_banks():
                     right[j] = a
                 check_block([c] * 4 + [a], right,
                             {(4, j)} if special_slot == slot else set())
-                assert all(y != c for y in right)
+                for k, color in enumerate(right):
+                    pair = (b if (slot, k) == (special_slot, j) else c, c)
+                    assert color not in pair
 
 
 def check_arrows():
-    # In T, each node sees pins of the opposite default. Check a tree
-    # edge and both possible locations of the one exception on the edge.
+    # Project a whole subdivided edge, including the external pins.
+    # In T let u be the node default and v the intermediate destination.
+    # In P the two I inputs to the nodes are v, those to the middle
+    # vertex avoid v. The control neighbors obey the same restrictions.
     for u, v, t in ORDERS:
-        for x, y in [(u, v), (t, v), (u, t)]:
-            assert x != y and x != v and y != u
-        # In P the two ends of a subdivided edge have arbitrary colors
-        # other than the subdivision color. The I outputs avoid all three
-        # vertices at their respective destinations.
-        for x, y in product((u, t), repeat=2):
-            assert x != v and y != v and u != v
+        triples = {(x, y, z) for x, y, z in product(COLORS, repeat=3)
+                   if x != y and z != y}
+        target = {(x, y, z) for x, y, z in triples
+                  if v not in (x, z) and y != u}
+        assert target == {(u, v, u), (u, v, t), (t, v, u), (t, v, t), (u, t, u)}
+        for middle_pin, incoming in product((u, t), repeat=2):
+            preceding = {(x, z) for x, y, z in triples
+                         if v not in (x, z) and y not in (middle_pin, incoming)}
+            assert preceding == set(product((u, t), repeat=2))
 
     # Across a row, every occupied position has a common exclusion.
     # A filler can avoid the incoming color and its block's right color.
