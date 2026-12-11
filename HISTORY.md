@@ -1,5 +1,9 @@
 # History
 
+## 11 December 2026 — A logarithmic basis with sparse exceptional intervals
+
+The [partial result on Erdős 66](results/erdos-66-logarithmic-bases/) combines a fixed logarithmic lower bound with an upper bound of $`\log n`$ attained asymptotically outside intervals of small total harmonic mass. The ratio still dips on infinitely many intervals, so the all-integers limit remains open. [Sources and verification](results/erdos-66-logarithmic-bases/AUDIT.md)
+
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
