@@ -1,6 +1,6 @@
 # A power saving for endpoints in an integer perfect difference set
 
-**Candidate theorem.** There is a set $`A`$ of positive integers in which each $`n\ge 1`$ has exactly one representation $`n=a_n-b_n`$, with
+**Theorem.** There is a set $`A`$ of positive integers in which each $`n\ge 1`$ has exactly one representation $`n=a_n-b_n`$, with
 
 ```math
 a_n\ll n^{2.9999}.
@@ -96,4 +96,4 @@ If all four endpoints are in that stage, its positive differences are unique. It
 
 A row label would have caused the row to be omitted. A cross difference exceeds $`p^{k+10M}`$, so at least one earlier endpoint has its own block's reserved digit visible. The two earlier endpoints must then be from the same stage by the multiset equality there. Their difference is too large to be a row label. This would repeat a cross difference, which is impossible.
 
-Finally, every label of level $`k\ge k_0`$ has been measured by the end of that level. Its larger endpoint is at most $`p^{H(k)+1}\ll n^c`$. The finitely many labels assigned to a later stage change only the constant. This proves the candidate theorem subject to the primary construction lemma.
+Finally, every label of level $`k\ge k_0`$ has been measured by the end of that level. Its larger endpoint is at most $`p^{H(k)+1}\ll n^c`$. The finitely many labels assigned to a later stage change only the constant. This completes the proof using the primary construction lemma. [Size of the set and the R1 question](density.md) · [Audit](audit.md)

@@ -2,25 +2,23 @@
 
 Research for [issue #1422](https://github.com/1337isnot1337/solved-conjectures/issues/1422) on [Erdős #1194](https://www.erdosproblems.com/1194). For a set of positive integers in which each positive integer $`n`$ occurs as a difference in precisely one way, write $`n=a_n-b_n`$. [Erdős (1980), p. 100, equation (11)](https://users.renyi.hu/~p_erdos/1980-03.pdf#page=12) asks how fast $`a_n/n`$ must grow. The subscript specifies a difference. The larger endpoint need not be the $`n`$th member of the set.
 
-The aim here is to determine the best uniform polynomial exponent for $`a_n`$. A power saving below three for one infinite set would already narrow the current gap. It would have to hold at **every** large difference. A sharp exponent may still leave logarithmic factors and the [monotone growth envelopes](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1194.lean) unresolved.
-
-## Candidate power saving
-
-The [proposed proof](proof.md) constructs a single perfect difference set with
+**Partial theorem.** There is a single perfect difference set with
 
 ```math
 a_n\ll n^{2.9999}
 ```
 
-for all positive $`n`$. The exponent saving is $`1/10000`$. This would be partial progress on the original problem. It would give a polynomial improvement over the prior uniform upper bound and would leave a gap above the lower exponent two.
+for every positive integer $`n`$. The exponent saving is $`1/10000`$. The set has $`A(x)\asymp x^{1/2.9999}`$ elements up to $`x`$, and the largest endpoint needed for differences up to $`N`$ has order $`N^{2.9999}`$. This [answers the subsidiary R1 existence question](density.md). The optimal endpoint exponent in the original problem is still between two and $`2.9999`$. The finer [monotone growth envelopes](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1194.lean) remain open.
+
+The result has a written proof and is not formalized in Lean. It has had a direct mathematical audit without independent review. [Audit and finite checks](audit.md) · [Checker](check.py)
+
+## Proof
 
 1. [Construction and proof](proof.md) reduces the theorem to a primary family of pairs and gives the placement of all replacements.
 2. [Field tests](codes.md) protect differences from pairs of nearby levels, changing one of three tests at a time.
 3. [Counting](counts.md) uses independent isomorphisms on the fields, together with bounds on exceptional projections, to discard a small fraction of labels. A separate estimate controls short differences contributed by **all future levels**. This is what allows the discarded labels to be represented without a cascade of further deletions.
 
 The [preliminary lemma](nearby.md) illustrates the staggered tests with simpler coordinate projections. It has its own constants and is not required for the proof above.
-
-The argument is a candidate under direct audit. No independent review or Lean verification has occurred.
 
 ## Source check, 11 December 2026
 
