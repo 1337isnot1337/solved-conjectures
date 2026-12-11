@@ -64,6 +64,16 @@ python3 scripts/verify_lean_target.py \
   --out /tmp/fu-tang-han-zeng-gamma-check
 ```
 
+## Botsford’s interval-difference and cycle-spectrum conjectures
+
+Read the [boundary argument](../results/botsford-cycle-spectra/BOUNDARY.md) and [difference-set proof](../results/botsford-cycle-spectra/DIFFERENCES.md) together. The [review record](../results/botsford-cycle-spectra/REVIEW.md) identifies the required savings and the extra even lengths in the two-hub family. To reproduce the counts from the published tables and enumerate all small attachment patterns, run the following command from the repository root.
+
+```sh
+python3 results/botsford-cycle-spectra/verify_counts.py
+```
+
+The finite checks are supplementary. The asymptotic proofs are written and have no Lean verification.
+
 ## Erdős’s nine-color critical graph conjecture
 
 Run `python3 results/erdos-917-critical-graphs/verify.py` for the explicit coloring checks on four graphs. For an optional SAT cross-check with `python-sat` installed, run `python3 results/erdos-917-critical-graphs/check_sat.py`. Both scripts use the same graph generator. The [proof](../results/erdos-917-critical-graphs/PROOF.md) is independent of the calculations. See the [test cases and review limits](../results/erdos-917-critical-graphs/REVIEW.md).
