@@ -1,0 +1,21 @@
+# A linear obstruction to dense three-part counterexamples
+
+[Issue 1387](https://github.com/1337isnot1337/solved-conjectures/issues/1387) concerns [Erdős 917(ii)](https://www.erdosproblems.com/917). Is every six-chromatic graph on $`n`$ vertices in which deleting any edge lowers the chromatic number bounded above by $`(1/4+o(1))n^2`$ edges? See [Erdős 1969, p. 28](https://users.renyi.hu/~p_erdos/1969-13.pdf#page=2). The lower coefficient follows from Dirac's join of two odd cycles.
+
+**Partial theorem.** Partition any such graph into three sets and an exceptional set of size $`s`$. Let $`a`$ be the smallest ordinary part size. Let $`d`$ be the largest number of nonneighbors any vertex of an ordinary part has in a single other ordinary part. Then
+
+```math
+a\lt 6(d+1)+2s.
+```
+
+Consequently, with three parts of linear size and $`s=o(n)`$, the maximum defect is linear and **quadratically many** cross edges are missing. There is no hypothesis on edges inside any part. The estimate still allows graphs with more than $`n^2/4`$ edges.
+
+[Proof, including the higher-color extension](PROOF.md) · [Finite check of the counting lemma](check_rank.py)
+
+## Source and scope
+
+[Yi Yu, December 3, 2026, Theorem 1](https://doi.org/10.5281/zenodo.24802080) establishes a defect of order at least $`n^{3/4}`$ with three linear parts and no exceptional vertices. The heavy colors, two small covers and witness neighborhoods below are Yu's. The new step bounds the dimension of the span of the **entire family** of edge certificates. It replaces the summation of bridge counts over separate pairs of witnesses. This also handles an exceptional set of sublinear size.
+
+The [Luo–Ma–Yang upper bound](https://arxiv.org/abs/2301.01656) leaves a gap above one quarter. [Gu's construction](https://hexagonmath.org/pdf/2612.00037v1) and the [nine-color counterexample](../erdos-917-critical-graphs/PROOF.md) do not settle six. The latter has a different use here. For every fixed $`k\ge7`$ it supplies graphs almost wholly covered by $`k-4`$ independent sets joined completely to one another. Our obstruction excludes even asymptotically complete joins of $`k-3`$ linear parts covering all but a sublinear set. For six colors the join of two odd cycles supplies the two parts, with internal edges allowed.
+
+The [source audit](../erdos-917-critical-graphs/REVIEW.md) includes the six-color searches and limits. An additional search on December 11 for the six-critical cross-defect question, rank, bridges, linear defects and three-part configurations, including the [formal upper-bound target](https://lefttosolve.com/p/Erdos917.erdos_917.parts.ii), found no prior linear bound. This is a self-checked research note. There is no independent review or Lean formalization. The full problem remains open in this search.
