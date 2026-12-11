@@ -6,6 +6,12 @@ Does every finite simplicial triangulation of the closed orientable surface of g
 
 This is the remaining surface in the orientable classification. See the [source and status check](SOURCES.md). A counterexample needs both a simplicial surface and a proof that **all** colorings fail. In particular a failure of four-vertex-colorability is insufficient, since edge colors can have nonzero periods around handles.
 
+## Short separating cycles and the one-edge construction
+
+The [two pentagon constructions](PENTAGON.md) and [small-cut argument](CLOSURES.md) give an equivalence. A counterexample with a cycle of length at most five separating the handles exists exactly when the toroidal one-edge alternative of Ulrigg’s §5 works. Both reduce to the A,D patch below.
+
+A [bounded search](SEARCH.md) using published graph lists excludes every starting snark Y of order at most 32 in this construction. Any genus-two obstruction with a separating quadrilateral must have at least 52 triangles. The pentagon reduction can change the order.
+
 ## The planar alternative is excluded
 
 [Two contracted edges in the plane](ANNULUS.md) proves that a bridgeless cubic graph is three-edge-colorable if contracting two independent edges gives a simple planar graph. This rules out the second of the two genus-two alternatives in Ulrigg’s §5. The toroidal alternative and the general case remain open.
