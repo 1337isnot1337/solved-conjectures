@@ -2,6 +2,8 @@
 
 **Research note, 11 December 2026.** [Target and earlier results](screening.md) · [Issue 1490](https://github.com/1337isnot1337/solved-conjectures/issues/1490). Written argument, no independent review or formalization.
 
+**Update.** The [full argument](proof.md) now treats arbitrary finite initial repetitions by amplifying a crossing into many triples. It does not require the Fourier estimate below.
+
 Let $A,B$ be infinite subsets of the nonnegative integers. Use $A(n),B(n)$ for their counting functions through $n$ inclusive and
 ```math
  r(n)=\#\{(a,b)\in A\times B:a+b=n\},\qquad
