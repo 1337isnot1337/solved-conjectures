@@ -6,13 +6,21 @@ This strengthens the [seven-summand reduction](README.md) for the integer thresh
  g_7(N)=F_5(\lceil N/2\rceil)+O(1).
 ```
 
-In fact, for sufficiently large $N$, **every** largest set avoiding seven summands has all its even elements in one residue class modulo four and misses only a bounded number of odd elements. The constant for the missing odds is absolute. Neither assertion here is made for $h_7$.
+In fact, for sufficiently large $N$, **every** largest set avoiding seven summands has all its even elements in one residue class modulo four and misses only a bounded number of odd elements. The constant for the missing odds is absolute. The residue conclusion is stable. For every fixed $0\lt\theta\lt 1/48$ and all sufficiently large $N$, it holds for any avoiding set with at least
+```math
+ N+F_5(\lceil N/2\rceil)-N^\theta
+```
+members. In particular it holds within $N^\theta$ of maximum size. We do not assert this for $h_7$.
 
 The idea is that a single even element in the other class forces the main class into a short initial or final interval, apart from a sparse tail. The compressed main class can then be enlarged by more elements than we lost. This contradicts optimality even when the original offending element was at an endpoint.
 
 ## 1. A quartet that can avoid prescribed values
 
-Take an extremal $A$ and keep $E,M,m,E^\circ$ from the [first proof](README.md). Write $r=|E|$ and $n=\lceil N/2\rceil$. We know that $r\gg N^{2/3}$, that $m\ll\log N$, and that all but $O(\log N)$ members of $E$ have a common parity $a$. Suppose there is a member $w$ of the opposite parity.
+Take an avoiding $A$ with the displayed size lower bound and keep $E,M,m,E^\circ$ from the [first proof](README.md). Write $r=|E|$ and $n=\lceil N/2\rceil$. The first proof and the known lower bound for $g_7$ give $F_5(n)\gg N^{2/3}$. Therefore $r\gg N^{2/3}$, so the second alternative of (2) in that proof applies. Its final compression estimate gives
+```math
+ m/2\le N^\theta+O((m+1)^{31/32})+O(\log N).
+```
+Thus $m=O(N^\theta)$ and all but $O(N^\theta)$ members of $E$ have a common parity $a$. Suppose there is a member $w$ of the opposite parity.
 
 Choose a band $[p,q]$ with
 
@@ -21,9 +29,9 @@ Choose a band $[p,q]$ with
  U_0=E_a\cap[p,q],\qquad |U_0|\gg r/\log N .
 ```
 
-Such a band exists by subdividing the dyadic intervals from Section 3 of the first proof into a bounded number of equal or nearly equal pieces, using singletons for short intervals. In particular $p$ and $N+1-q$ both grow faster than $\log N$.
+Such a band exists by subdividing the dyadic intervals from Section 3 of the first proof into a bounded number of equal or nearly equal pieces, using singletons for short intervals. In particular $p$ and $N+1-q$ are both $\gg r/\log N$.
 
-For any prescribed $O(\log N)$ integers we can find a quartet as in that section avoiding all of them. Indeed some sum has $\gg |U_0|^2/N\gg N^{1/3}/(\log N)^2$ disjoint representing pairs in $U_0$. After choosing the first two pairs and their orientations, each of the four summands is affine with slope $1$ or $-1$ in the first entry of the third pair. Each forbidden integer thus costs at most four choices. All four summands have parity $a$ and lie in
+For any prescribed $O(N^\theta)$ integers we can find a quartet as in that section avoiding all of them. Indeed some sum has $\gg |U_0|^2/N\gg N^{1/3}/(\log N)^2$ disjoint representing pairs in $U_0$. After choosing the first two pairs and their orientations, each of the four summands is affine with slope $1$ or $-1$ in the first entry of the third pair. Each forbidden integer thus costs at most four choices. All four summands have parity $a$ and lie in
 
 ```math
  [l,h]=[2p-q,2q-p].
@@ -43,13 +51,13 @@ We can also reverse the coordinates by $e\mapsto N+1-e$ on $E$ and $b\mapsto N+1
 
 We can orient the coordinates so that $w\ge 2p$. Otherwise $w\lt2p$ and $N+1-w\lt2(N+1-q)$, so $w>2q-N-1$. Pick distinct $u,v\in U_0$. For the first cross interval the extreme possible endpoints are bounded by $4p-q-w$ below and $4q-p-w$ above. They are in range by the two inequalities on $w$ and the band widths. For the other intervals use $|u-v|\le q-p$ and $1\le w\le N$. This contradicts Section 1.
 
-In the chosen orientation let
+In the chosen orientation retain the names for the band and the parity of the larger class. Put
 
 ```math
  T=\lfloor(w-l)/2\rfloor+1,\qquad t=N/w\ge1.
 ```
 
-Two members $u,v$ of $E_a$ above $T$ cannot be within $w/3$ of one another. Otherwise the first cross interval lies in $[2,2N]$ by $l+2(T+1)-w\ge2$ and $h\le 1.02p\le0.51w$. The others do too, since $2w/3\le t_2,t_3\le4w/3$. Thus at most $3t+1$ members of $E_a$ lie above $T$. At most one of these is in $U_0$.
+Two distinct members $u,v$ of $E_a$ above $T$ cannot be within $w/3$ of one another. Otherwise the first cross interval lies in $[2,2N]$ by $l+2(T+1)-w\ge2$ and $h\le 1.02p\le0.51w$. The others do too, since $2w/3\le t_2,t_3\le4w/3$. Thus at most $3t+1$ members of $E_a$ lie above $T$. At most one of these is in $U_0$.
 
 Discard the two endpoint intervals defining $E^\circ$ in the current orientation, and compress the remaining members of $E_a$ up to $T$ as before. This gives
 
@@ -61,7 +69,7 @@ Discard the two endpoint intervals defining $E^\circ$ in the current orientation
 The same exclusion of five summands holds for $G$ in either orientation. In the reversed orientation one can simply reflect the five summands back before using the original extension by two. We have
 
 ```math
- |G|\ge r-3t-O(\log N),\qquad
+ |G|\ge r-3t-O(N^\theta),\qquad
  w/8\le D\le (w-l)/4+2,\qquad
  n-2D\ge l/2-4.
 ```
@@ -81,7 +89,7 @@ We use this observation in two ways.
 
 ## 4. Two sizes of the discarded tail
 
-If $t>(\log N)^2$, put $B=\lceil 2D/5\rceil$ and take
+Fix $\theta\lt\beta\lt\gamma\lt 1/48$. If $t>N^\beta$, put $B=\lceil 2D/5\rceil$ and take
 
 ```math
  Y=\{2D+jB+j^2:0\le j\lt\lfloor 4t\rfloor\}.
@@ -89,20 +97,21 @@ If $t>(\log N)^2$, put $B=\lceil 2D/5\rceil$ and take
 
 Its largest element is at most $2D+(8/5)tD+O(t^2)\le n$ for large $N$, since $D\le w/4$ for large $N$ and $t^2=o(D)$. Every four span more than $D$. Equality of two pair sums first forces equality of the sums of indices, since the square terms contribute $O(t^2)=o(B)$. Equality of the sums of squares then gives the same unordered pair. The first gluing criterion applies.
 
-If $t\le(\log N)^2$, choose $\lceil(\log N)^3\rceil$ distinct elements of $U$ uniformly at random to form $V$. To count ordered triples $x,y,z\in U$ with $x+y-z\in G$, fix $y$ and apply (1) of the [first proof](README.md) to $S=G$, $X=U+y$, $Y=-U$. The set $G$ has no four-dimensional cube. The number of triples is at most
+If $t\le N^\beta$, choose $R=\lceil N^\gamma\rceil$ distinct elements of $U$ uniformly at random to form a sample. To count ordered triples $x,y,z\in U$ with $x+y-z\in G$, fix $y$ and apply (1) of the [first proof](README.md) to $S=G$, $X=U+y$, $Y=-U$. The set $G$ has no four-dimensional cube. The number of triples is at most
 
 ```math
  O\big(|G|^{1/2}|U|^{5/2-1/16}\big).
 ```
 
-The expected number of offending triples of distinct elements in $V$ is therefore
+The expected number of offending triples of distinct elements in the sample is therefore
 
 ```math
- O\big((\log N)^9 (|G|/|U|)^{1/2}|U|^{-1/16}\big)=o(1).
+ O\big(R^3 (|G|/|U|)^{1/2}|U|^{-1/16}\big)
+ = O\big(R^3 N^{-1/24}(\log N)^{9/16}\big)=o(R).
 ```
 
-Choose a sample with none and translate its minimum to $2D$. The band width and $n-2D\ge l/2-4$ ensure the translate fits. The second gluing criterion applies.
+Here $|G|/|U|\ll\log N$, $|U|\gg N^{2/3}/\log N$, and $2\gamma\lt1/24$. Choose a sample with $o(R)$ offending triples and delete one point of each to leave $V$ of size $(1-o(1))R$. Translate its minimum to $2D$. The band width and $n-2D\ge l/2-4$ ensure the translate fits. The second gluing criterion applies.
 
-In both cases $|G\cup Y|>r$ for all sufficiently large $N$. But the earlier construction gives $r-m=g_7(N)-1\ge F_5(n)$, contradicting this enlargement. The exceptional parity is impossible.
+In the first case the gain over $r$ is at least $t-O(N^\theta)-1$, and in the second at least $(1-o(1))R-3N^\beta-O(N^\theta)$. Thus $|G\cup Y|>r+N^\theta$ for all sufficiently large $N$. But $r-m\ge F_5(n)-N^\theta$, contradicting this enlargement. The exceptional parity is impossible.
 
-Finally the end-interval estimate now gives $r-m\le F_5(n)+O((m+1)^{31/32})-m$. Comparing with the lower bound forces $m=O(1)$ and proves the claimed transfer.
+Finally, specialize to an extremal set. The end-interval estimate gives $r-m\le F_5(n)+O((m+1)^{31/32})-m$. Comparing with $r-m=g_7(N)-1\ge F_5(n)$ forces $m=O(1)$ and proves the claimed transfer.

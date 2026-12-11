@@ -1,6 +1,12 @@
 # Seven summands reduce to five in Erdős #866
 
-**Research result, 11 December 2026.** [Issue #1364](https://github.com/1337isnot1337/solved-conjectures/issues/1364) · [Problem statement](https://www.erdosproblems.com/866) · [Sources and scope](sources.md)
+**Partial result on an open problem.** [Issue #1364](https://github.com/1337isnot1337/solved-conjectures/issues/1364) · [Problem statement](https://www.erdosproblems.com/866) · [Sources and scope](sources.md)
+
+For seven distinct integer summands, all sufficiently large extremal sets contain even numbers from only one class modulo four. This still holds within $N^\theta$ elements of maximum size for any fixed $0\lt\theta\lt1/48$. At the maximum, only a bounded number of odd numbers can be absent. The proof reduces the problem to five pairwise averages. The sharp growth order is unknown.
+
+[Integer stability proof](rigidity.md) · [Verification and scope](REVIEW.md) · [Finite checks](verify.py). Written proof, no Lean formalization.
+
+## Definitions and results
 
 Let $D$ be either the integers or the positive integers. Write $T_k(N)$ for the least $t$ such that every subset of $[1,2N]$ of size at least $N+t$ contains every pairwise sum of some $k$ distinct members of $D$. The summands need not belong to the subset. The same choice of $D$ is used throughout. These thresholds are respectively van Doorn's $g_k$ and $h_k$.
 
@@ -21,7 +27,7 @@ Thus $B$ forbids a set with all its pairwise averages in $B$. The dilation in th
  F_5(n)+1 \le T_7(N) \le F_5(n)+O(\log(2N)).
 ```
 
-In particular the best excess over half is attained, up to an additive logarithm, by taking every odd number and a single class of even numbers modulo four. The reduction preserves any leading constant at a power scale, with the indicated change of argument. For integer summands, the [rigidity argument](rigidity.md) improves the error to $O(1)$ and rules out any even element in the other residue class for large $N$. The order of $F_5$ remains open. The argument below also gives the general comparison
+In particular the best excess over half is attained, up to an additive logarithm, by taking every odd number and a single class of even numbers modulo four. The reduction preserves any leading constant at a power scale, with the indicated change of argument. For integer summands, the [rigidity argument](rigidity.md) improves the error to $O(1)$ and rules out any even element in the other residue class for large $N$. The argument below also gives the general comparison
 
 ```math
  F_s(\lceil N/2\rceil)+1 \le T_{s+2}(N) \le F_s(N)+O_s(1)
