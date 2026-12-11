@@ -14,19 +14,27 @@ G_p(x)=1+x+\cdots+x^{p-1}.
 
 Here the coefficients are signs from degree zero through $`N-1`$, the $`p_j`$ are primes with product $`N`$ and the $`\varepsilon_j`$ are signs. Repetitions are allowed. The reverse implication follows directly by expanding with mixed-radix digits and taking the roots of the factors.
 
-[The seven-prime proof](seven.md) gives a written argument for **all $`N=4M`$ with $`M`$ a product of seven distinct odd primes**. It imposes no condition on the spacing or size of the primes. Other powers of two and nonsquarefree seven-prime parts are outside this statement. The general conjecture remains open in this work.
+**Partial theorem.** The factorization holds at every length $`N=2^tM`$ for which $`M`$ is a product of seven distinct odd primes, for all $`t\ge0`$. This removes the size and spacing restrictions in Fathi's Theorem 9.3 for this class. No result for arbitrary odd parts is asserted. In particular, seven *distinct* primes here means that each occurs exactly once.
+
+Read the proof in order.
+
+1. [Four times an odd integer](seven.md) proves the height-two case and sets out the signed count.
+2. [The first reflection](free.md) forces a common odd prime in the lower row of any remaining obstruction. The proof includes a separate count for pairs of upper divisors sharing one prime and tracks the exceptional divisor 105 down the reflection tower.
+3. [The common-prime case](common.md) rules out the remaining groups, including small exterior primes, and gives the induction for all heights.
 
 ## What is used and what changes
 
 The key source is [Kevin Fathi, *Prime Blocks and Additive Divisor Obstructions in Cyclotomic Littlewood Polynomials*](https://doi.org/10.5281/zenodo.24850536), main PDF dated 4 December 2026, deposited 5 December UTC. Its SHA-256 is `b3ab303fe82b159576ce70355edde648eaf33765be6e12f72468873bf5bcfd46`. All Fathi numbers refer to this version.
 
 - Theorem 3.14 covers $`4M`$ through six odd primes with unrestricted exponents. Theorem 9.3 handles seven squarefree primes at every dyadic height under restrictions on the small primes or on prime sizes. Corollary H.34 gives necessary conditions at height two. Proposition H.35 treats the first seven odd primes at this height.
-- The proof here takes Fathi's reduction, signed count (H.2) and witness comparison (H.4) as inputs. It uses the three disjoint pairs of H.34 simultaneously to restrict the prime supports needed by the corrections in (H.2). This gives a uniform upper bound of one half of the required count. For example, the statement covers the odd part $`3\cdot5\cdot7\cdot11\cdot13\cdot17\cdot23`$ without relying on a size test. Individual lengths may also be covered by other tests in the preprint.
+- The proof here takes Fathi's reduction, signed count (H.2) and witness comparison (H.4) as inputs. It uses the three disjoint pairs of H.34 simultaneously to restrict the prime supports needed by the corrections in (H.2). At height two this gives a uniform upper bound of one half of the required count. For the remaining heights the arguments use Fathi’s Theorem H.23 as a model for the transfer, Lemma H.24 for the large first jump and Corollary 6.5 for signed departures. For example, the statement covers the odd part $`3\cdot5\cdot7\cdot11\cdot13\cdot17\cdot23`$ without relying on a size test. Individual lengths may also be covered by other tests in the preprint.
 - This is a Codex-assisted research note for this repository. The proof is conditional on the quoted preprint results as stated. No independent review of the argument or full audit of the preprint has been performed. There is no Lean formalization.
 
 ## Arithmetic check
 
 Run `python3 check_seven.py` from this folder. It independently enumerates abstract prime supports using the three required pairs, allowing extra distances and counting overlapping prescriptions. It checks 408 nonempty groups. Its largest ratio bounds for one, two and three exterior primes are respectively $`1/8,27/64,21/80`$. It checks the end of the count. The analytic reduction and the derivation of the prime restrictions are in the proof.
+
+Run `python3 check_heights.py` for the arbitrary-height argument. It checks the finite distance lists, support splits after the specified necessary restrictions, and selected numerical bounds with rational arithmetic. It reduces prime labels by permutation and enumerates 61 choices in the free case and 138 plus 38 in the common-prime case. The code assumes the mathematical restrictions proved in the notes. Neither script is a general test for cyclotomicity.
 
 ## Bounded prior-resolution check
 
