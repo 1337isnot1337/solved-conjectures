@@ -6,6 +6,10 @@ Does every finite simplicial triangulation of the closed orientable surface of g
 
 This is the remaining surface in the orientable classification. See the [source and status check](SOURCES.md). A counterexample needs both a simplicial surface and a proof that **all** colorings fail. In particular a failure of four-vertex-colorability is insufficient, since edge colors can have nonzero periods around handles.
 
+## Even triangulations allowing parallel edges
+
+[An 18-triangle example and minimum proof](EVEN.md) answer the representativity-two question of Kotrbčík et al. on this surface. A [verifier](check_even.py) checks the seven oriented cycles, two Petersen subgraphs after closing the cut, all perfect matchings, and all orientable Petersen rotations up to reversal. This answers a separate question. The example contains essential digons and fails the simplicity hypothesis above.
+
 ## Short separating cycles and the one-edge construction
 
 The [two pentagon constructions](PENTAGON.md) and [small-cut argument](CLOSURES.md) give an equivalence. A counterexample with a cycle of length at most five separating the handles exists exactly when the toroidal one-edge alternative of Ulrigg’s §5 works. Both reduce to the A,D patch below.
