@@ -1,5 +1,9 @@
 # History
 
+## 11 December 2026 — Rank and affine obstructions for the Erdős box problem
+
+[A rank theorem](results/erdos-1158-affine-boxes/paired.md) rules out reaching the conjectured exponent by pairing arbitrary seven-dimensional arrays with any pair offsets in the additive scalar model. [The three-part result](results/erdos-1158-affine-boxes/) rules out odd characteristic for the full affine template of [Menezes’s sharp three-dimensional construction](https://arxiv.org/abs/2609.22381v2). The [classification](results/erdos-1158-affine-boxes/classification.md) identifies all coefficient arrays that work with a suitable offset in characteristic two. Other odd-characteristic constructions and the four-dimensional exponent in Erdős #1158 remain open. [Sources](results/erdos-1158-affine-boxes/sources.md) · [Checks](results/erdos-1158-affine-boxes/REVIEW.md)
+
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
