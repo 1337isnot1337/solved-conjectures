@@ -1,14 +1,14 @@
 # An exponential lower bound for subset sums of distinct roots of unity
 
-There is an absolute constant $`c>0`$ such that, for every finite set $`A`$ of distinct complex roots of unity and independent fair bits $`\varepsilon_a`$, the Shannon entropy in nats satisfies
+Take $`c=1/5`$. For every finite set $`A`$ of distinct complex roots of unity and independent fair bits $`\varepsilon_a`$, the Shannon entropy in nats satisfies
 
 ```math
  H\left(\sum_{a\in A}\varepsilon_a a\right)\ge c|A|.                     \tag{1}
 ```
 
-Consequently $`A`$ has at least $`\exp(c|A|)`$ different subset sums. Its elements can have arbitrary orders and can include whole vanishing polygons. There is also an absolute $`\gamma>0`$ such that some $`\gamma|A|`$ elements of $`A`$ have all their binary subset sums distinct, with the integer cardinality rounded up.
+Consequently $`A`$ has at least $`\exp(c|A|)`$ different subset sums. Its elements can have arbitrary orders and can include whole vanishing polygons. There is also a subset of at least $`\lceil |A|/20\rceil`$ elements whose binary subset sums are all distinct.
 
-The proportional extraction conclusion also appears in the Erdős project’s L21 theorem. It already implies (1) by conditioning on the bits outside the extracted set. Ramsey and Graham studied this question under the name of planar Sidonicity. The proof below gives a direct estimate of the entropy lost at each prime and applies it to the finite-field collision problem. [Prior proportional-dissociation result](https://erdosproblems.ai/wiki/theory/integer_sequences/L21_roots_of_unity_proportional_dissociation) and [Ramsey and Graham](https://doi.org/10.2140/pjm.2006.225.325)
+The proportional extraction conclusion also appears in the Erdős project’s L21 theorem. Conditioning on the bits outside the extracted set gives (1) for some positive constant. Ramsey and Graham studied this question under the name of planar Sidonicity. The proof below gives a direct estimate of the entropy lost at each prime and applies it to the finite-field collision problem. [Prior proportional-dissociation result](https://erdosproblems.ai/wiki/theory/integer_sequences/L21_roots_of_unity_proportional_dissociation) and [Ramsey and Graham](https://doi.org/10.2140/pjm.2006.225.325)
 
 ## The entropy lost on adjoining one prime
 
@@ -52,7 +52,7 @@ The triangular factors of the tensor Gram matrix are tensor products of the prim
 
 ```math
  W_i=\sum_{\ell\lt q}\ln(1+1/k_\ell)-\ln q,\qquad
- \mathbb E_i W_i=\sum_{\ell\lt q}\frac{\ln\ell}{\ell-1}-\ln q=O(1),          \tag{6}
+ \mathbb E_i W_i=\sum_{\ell\lt q}\frac{\ln\ell}{\ell-1}-\ln q=O(1),       \tag{6}
 ```
 
 where sums over $`\ell`$ are over primes. The expectation telescopes in $`k_\ell`$, and its last bound is Mertens' first theorem. The independent summands have variances at most $`(\ell-1)^{-1}\sum_{k\ge1} k^{-2}`$. Hence $`{\rm Var}_i(W_i)=O(1+\ln\ln q)`$. Equations (4) and (6), with $`\mathbb E (W_i)_+\le|\mathbb EW_i|+\sqrt{{\rm Var}(W_i)}`$, give
@@ -95,21 +95,49 @@ Every squarefree $`r`$ divides one of these primorials. Partitioning the larger 
 
 For any $`A\subseteq\mu_m`$ let $`F(A)`$ denote the entropy in (1). Adding independent noise decreases the mutual information between a new bit and the sum observing it. Thus $`F`$ is submodular, with $`F(\varnothing)=0`$. Apply fractional subadditivity to all $`m`$ rotations of $`A`$, which cover each root $`|A|`$ times and all have the same entropy. Explicitly, expand each $`F`$ in successive increments in a common ordering of the roots. Each increment is at least its value with all earlier roots present, by submodularity. Summing gives $`mF(A)\ge|A|F(\mu_m)`$, proving (1). [Madiman, *On the Entropy of Sums*](https://doi.org/10.1109/ITW.2008.4578674)
 
-To get a subset with all binary sums distinct, keep the lexicographically first bit word for each value of the sum on $`A`$. If these representatives realize every binary pattern on a set of sites $`T`$, then all subset sums on $`T`$ are distinct. Otherwise replace the later of two colliding patterns by the earlier in a representative exhibiting the later pattern, keeping all outside bits fixed. This contradicts the choice of representative. By the Sauer–Shelah lemma, a family with no shattered $`k`$-set has size at most $`\sum_{j<k}{|A|\choose j}`$. The family has size at least $`\exp(c|A|)`$ by (1). Taking $`\gamma>0`$ sufficiently small in terms of $`c`$ gives a shattered set of size at least $`\lceil\gamma|A|\rceil`$, also for bounded sizes after reducing $`\gamma`$.
+To get a subset with all binary sums distinct, keep the lexicographically first bit word for each value of the sum on $`A`$. If these representatives realize every binary pattern on a set of sites $`T`$, then all subset sums on $`T`$ are distinct. Otherwise replace the later of two colliding patterns by the earlier in a representative exhibiting the later pattern, keeping all outside bits fixed. This contradicts the choice of representative. By the Sauer–Shelah lemma, a family with no shattered $`k`$-set has size at most $`\sum_{j<k}{|A|\choose j}`$. The family has size at least $`\exp(c|A|)`$ by (1). Take $`k=\lceil |A|/20\rceil`$ for nonempty $`A`$. The binomial sum is at most $`\exp(|A|h_2(1/20))`$, where the binary entropy in nats satisfies $`h_2(1/20)=\ln20-(19/20)\ln19<1/5`$. This follows by weighting each coefficient with the corresponding Bernoulli $`1/20`$ probability. The explicit value $`c=1/5`$ established below therefore forces a shattered set of at least $`k`$ sites, including for bounded $`|A|`$.
 
 Conditioning on the bits outside this shattered set shows that every individual value of the sum has probability at most $`2^{-\gamma|A|}`$. The remaining bits are independent and give equiprobable distinct outputs.
 
 The best support exponent over arbitrary nonempty root sets also has a simple description. Write $`K(A)`$ for the number of subset sums. If an endpoint of $`\mu_m`$ is chosen uniformly, its lexicographically first representative restricts on every mask to a lexicographically first representative of its restricted sum, by the same replacement argument. Apply the coordinate entropy covering inequality to these representative bits on all rotations of $`A`$. It gives $`|A|\ln K(\mu_m)\le m\ln K(A)`$. Cosets give $`K(\mu_m)\le K(\mu_r)^{m/r}`$ for $`r\mid m`$, with equality for $`r`$ the radical by the field independence above. Consequently the infimum of $`\ln K(A)/|A|`$ over all such sets equals the decreasing limit of $`\ln K(\mu_m)/m`$ along primorials. Formula (1) proves that this limit is positive.
 
-## Application to the prime-field collision theorem
+## An explicit exponent for fair binary digits
 
-At every prime and for every list where the short-collision theorem (6) applies, take any $`t\le s`$ distinct residues. Their fair binary output has the same equality partition as the vector of independent cyclotomic coset outputs. Entropies therefore add across cosets. Formula (1) gives entropy at least $`ct`$ and at least $`\exp(ct)`$ different binary sums, uniformly over the coset sizes and $`p-1`$.
-
-There is also a restriction on the size $`N`$ of the entire list of distinct eligible residues, even when $`N>s`$. In each occupied coset take a subset with all its formal binary sums distinct, retaining at least a proportion $`\gamma`$. For $`h=\lfloor s/2\rfloor\ge1`$, all sums of at most $`h`$ distinct retained marks are distinct in the prime field: a collision has at most $`2h`$ terms and vanishes formally in every coset by the classification, so that the two input subsets coincide. In particular
+Write $`r(q)=\prod_{\ell<q}(1-1/\ell)`$ over primes and $`w_q=r(q)/q`$. For a primorial ending just before $`q`$, set $`\mu(q)=\mathbb E_i W_i`$ and $`V(q)={\rm Var}_i(W_i)`$ as in (6). Introduce $`f(w)=\tfrac12\ln((\pi e/6)(1+3e^w))`$. Since $`0\le f''\le1/8`$, Taylor's formula in (4) bounds the loss per site at the prime $`q`$ by
 
 ```math
-             \sum_{j=0}^{h}{\lceil\gamma N\rceil\choose j}\le p,
-      \qquad N\le\gamma^{-1}\left(h-1+(h!\,p)^{1/h}\right).             \tag{11}
+                      w_q\left(f(\mu(q))+V(q)/16\right).                 \tag{12}
 ```
 
-Here binomial coefficients vanish for $`j>\lceil\gamma N\rceil`$. This packing bound has an absolute prefactor, independent of the factorization of $`p-1`$. In the available degree and prime ranges the cutoff $`s`$ still allows more than logarithmically many individually slow marks. Separately, any $`t`$ distinct powers in a single multiplicative cycle in a prime field have $`t`$ distinct characteristic-zero roots of unity as their lifts of the same order. Equation (1) always gives exponential growth for those lifts. The reduction map can identify their subset sums, so the result for complex roots alone supplies no lower bound of this strength for all prime-field power lists. [Short-collision theorem and degree range](which-short-subset-sum-collisions-among-slow-multipliers-come-from-roots-of-unity.md)
+Start from $`u=30`$ and sum (12) over primes $`7\le q\le317`$. For the initial entropy, express the six roots in the basis $`1,\zeta_3`$ and count their 64 binary words. They give 19 distinct endpoints with integer multiplicities $`m(x)`$. For five ordered choices $`x_1,\ldots,x_5`$ of these endpoints, the observation in (2) determines all five differences from $`x_1`$. Its fiber in the original 30-bit cube has size
+
+```math
+             T(x)=\sum_{z\,:\,m(z)>0}\prod_{j=1}^5m(z+x_j-x_1).
+```
+
+Use $`m(z)=0`$ outside the 19 endpoints. The entropy is $`30\ln 2-\mathbb E\ln T(x)`$, with each ordered choice having probability $`2^{-30}\prod_jm(x_j)`$. Permuting the five entries preserves the fiber size, so only $`{23\choose5}=33649`$ multisets need evaluation. For the finite prime sum the variance is obtained by adding the variances of $`\ln(1+1/k_\ell)`$ from (6).
+
+For the analytic tail let $`r_0=\prod_{\ell\le317}(1-1/\ell)`$ and let $`V_0`$ be the variance sum through 317, immediately before the next prime. Rosser and Schoenfeld give $`\mu(q)<-\gamma+1/(2\ln q)`$ for $`q\ge319`$ by their equations (2.8) and (3.22). Indeed their constant in (3.22) is $`-\gamma-\sum_\ell\ln\ell/(\ell(\ell-1))`$, and adding back the terms through $`q`$ gives the bound. In particular $`e^{\mu(q)}<5/8`$ for every remaining prime. [Rosser and Schoenfeld, *Approximate formulas for some functions of prime numbers*, Theorem 6](https://denisevellachemla.eu/Rosser-Schoenfeld-1962.pdf#page=7)
+
+The variance increase from a prime $`\ell`$ is at most $`1/(\ell-1)`$. For this use $`\ln^2(1+1/k)\le\int_k^{k+1}t^{-2}\,dt`$ by Cauchy–Schwarz, and sum over $`k`$. The weights telescope because $`r(q)-w_q`$ is the rank fraction immediately after $`q`$. Its limit along primes is zero. Hence $`\sum_{q>317}w_q=r_0`$, and
+
+```math
+ \sum_{q>317}w_qV(q)
+ \le r_0 V_0+\sum_{\ell>317}\frac{r(\ell)(1-1/\ell)}{\ell-1}
+ = r_0(V_0+1).                                                            \tag{13}
+```
+
+Thus the tail costs at most $`r_0(f(\ln(5/8))+(V_0+1)/16)`$. The initial entropy per site exceeds $`0.4109`$, the normalized loss bound through 317 is below $`0.128`$, and the tail is below $`0.078`$. Their difference exceeds $`1/5`$. The finite verifier counts the fibers with integers, encloses each integer logarithm between rational endpoints, and sums the bounds using rational arithmetic. Applying the coset and submodularity arguments above now gives (1) with $`c=1/5`$ for arbitrary finite root sets. [Verify the numerical bounds](verify_cyclotomic_entropy_constant.py)
+
+## Application to the prime-field collision theorem
+
+At every prime and for every list where the short-collision theorem (6) applies, take any $`t\le s`$ distinct residues. Their fair binary output has the same equality partition as the vector of independent cyclotomic coset outputs. Entropies therefore add across cosets. Formula (1) gives entropy at least $`t/5`$ and at least $`\exp(t/5)`$ different binary sums, uniformly over the coset sizes and $`p-1`$.
+
+There is also a restriction on the size $`N`$ of the entire list of distinct eligible residues, even when $`N>s`$. In each occupied coset take a subset with all its formal binary sums distinct, retaining at least a proportion $`1/20`$. For $`h=\lfloor s/2\rfloor\ge1`$, all sums of at most $`h`$ distinct retained marks are distinct in the prime field: a collision has at most $`2h`$ terms and vanishes formally in every coset by the classification, so that the two input subsets coincide. In particular
+
+```math
+             \sum_{j=0}^{h}{\lceil N/20\rceil\choose j}\le p,
+      \qquad N\le20\left(h-1+(h!\,p)^{1/h}\right).             \tag{11}
+```
+
+Here binomial coefficients vanish for $`j>\lceil N/20\rceil`$. The packing prefactor 20 is independent of the factorization of $`p-1`$. In the available degree and prime ranges the cutoff $`s`$ still allows more than logarithmically many individually slow marks. Separately, any $`t`$ distinct powers in a single multiplicative cycle in a prime field have $`t`$ distinct characteristic-zero roots of unity as their lifts of the same order. Equation (1) always gives exponential growth for those lifts. The reduction map can identify their subset sums, so the result for complex roots alone supplies no lower bound of this strength for all prime-field power lists. [Short-collision theorem and degree range](which-short-subset-sum-collisions-among-slow-multipliers-come-from-roots-of-unity.md)

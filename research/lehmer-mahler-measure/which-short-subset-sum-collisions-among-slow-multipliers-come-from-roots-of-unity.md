@@ -89,7 +89,7 @@ Here are the details of the rank bound. For a finite $`S\subset\mu_g`$, with $`g
 
 To induct on the prime divisors, group the roots by their $`\ell`$th-root coordinate. The rational spans of the largest $`\ell-1`$ fibers form a direct sum because any $`\ell-1`$ of the $`\ell`$ phases are independent over the remaining conductor field. Apply induction within those fibers. On the simplex of decreasing normalized fiber sizes the sum of the first $`\ell-1`$ sizes to the power $`v`$ is concave. Its minimum occurs at a vertex, uniform on an initial segment. Its value there is at least $`\min(1,(\ell-1)/\ell^v)`$. For large rank $`r`$ take $`y=\ln r`$ and $`v=\ln(y-1)/\ln y`$. Factors at primes above $`y`$ are one because $`\ln(t-1)/\ln t`$ increases. The lower-prime product is at least $`\prod_{\ell\le y}(1-1/\ell)`$. Mertens' theorem and $`r^{1/v}=(1+o(1))r`$ give $`|S|\le(e^\gamma+o(1))r\ln\ln r`$.
 
-Applying the entropy bound to the factors in (7) gives at least $`\exp(ct)`$ subset sums for every $`t\le s`$ distinct eligible residues, with an absolute $`c>0`$ independent of the conductor and the coset sizes. [Entropy proof for distinct roots of unity](an-exponential-lower-bound-for-subset-sums-of-distinct-roots-of-unity.md)
+Applying the entropy bound to the factors in (7) gives at least $`\exp(t/5)`$ subset sums for every $`t\le s`$ distinct eligible residues, independently of the conductor and the coset sizes. [Entropy proof for distinct roots of unity](an-exponential-lower-bound-for-subset-sums-of-distinct-roots-of-unity.md)
 
 ## Degree and prime ranges for slow multipliers
 
