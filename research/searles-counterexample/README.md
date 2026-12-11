@@ -49,7 +49,11 @@ The total-cap mode uses the same subset-sum and adjacency checks. Starting a suf
 
 ## Cardinality-separated follow-up
 
-A [separate exact enumeration](https://github.com/farilyaz/MathProofs/blob/4170457a277a6840653f5210318811a53233c94e/conjectures/searles-counterexample/CARDINALITY.md) determines the sharp maxima when the strict order of positive real weights is grouped by subset cardinality. For seven weights these are 13 flippable pairs and 13 facets. For eight weights they differ: 21 flippable pairs and 20 facets. The report also proves sharp disjoint adjacency counts of 30 and 49, respectively, which transfer to sufficiently large primes within any fixed multiplicative interval. These are restricted results. The unrestricted seven-weight case remains open here.
+A [separate exact enumeration](https://github.com/farilyaz/MathProofs/blob/4170457a277a6840653f5210318811a53233c94e/conjectures/searles-counterexample/CARDINALITY.md) determines the sharp maxima when the strict order of positive real weights is grouped by subset cardinality. For seven weights these are 13 flippable pairs and 13 facets. For eight weights they differ: 21 flippable pairs and 20 facets. The report also proves sharp disjoint adjacency counts of 30 and 49, respectively, which transfer to sufficiently large primes within any fixed multiplicative interval. These results apply to cardinality-separated orders.
+
+## Exact unrestricted seven-atom maxima
+
+The [unrestricted seven-atom census](https://github.com/farilyaz/MathProofs/blob/9a4d1fcdfa51bc3c5cc036fa39fa3ac3fc692b43/conjectures/searles-counterexample/SEVEN.md) exhausts 214,580,603 strict orders up to relabelling, agreeing with the independent published chamber count. Its maximum is 21 flippable pairs. Lean checks all 21 walls for the witness `2 4 8 16 21 32 64`. Both unrestricted maxima at seven atoms therefore equal 21. The original paper gives the Fibonacci values for three through six atoms, so this submission's eight-atom witness is the first failure among dimensions three and higher.
 
 ## Discovery and review status
 
