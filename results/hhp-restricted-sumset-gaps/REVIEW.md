@@ -1,0 +1,26 @@
+# Review of the bounded-gap estimate
+
+## Source and attribution
+
+The question is the one immediately after Conjecture 2 in [Hegyvári, Hennecart and Plagne, author version, pp. 2–3](https://www.cmls.polytechnique.fr/perso/plagne/Erdos-Burr.pdf#page=2), [Combinatorics, Probability and Computing 16 (2007), 747–756](https://doi.org/10.1017/S0963548306008224). The maximum ranges over positive bases with $`hA`$ cofinite. The inner minimum uses **exactly** the specified number of different summands. Their Theorem 3 already gives $`k(h)\ge 2^{h-2}+h-1`$.
+
+The [research note of 2 December](https://github.com/1337isnot1337/solved-conjectures/blob/d59b7f6100c27ae6a79ede99f1f6da4b8b3b15c9/research/hhp-restricted-sumset-gaps/README.md), recorded by Cinna Davis with Codex, combines the authors’ growing blocks with the denominations in [Leo Gao’s manuscript, 27 November](https://github.com/Leo66Gao/solved-conjectures/blob/359bf5bf4e310a2fd4de54850ec3e604e6974ee0/erdos-338/sharp-boundedness.tex). This is the step that makes the lower obstruction recur at arbitrarily late positions. Gao’s original example contains all positive multiples of a fixed modulus and therefore already has bounded gaps with one term.
+
+The density input is [Hegyvári, Hennecart and Plagne (2003)](https://doi.org/10.1515/crll.2003.055), stated quantitatively in [Hegyvári’s dissertation, Theorem 4.8](https://real-d.mtak.hu/1038/7/dc_1260_16_doktori_mu.pdf#page=64). The quantitative progression bound is taken from Gao’s **written** Theorem 1. Only the case of no deletions enters. In particular, this argument does not attribute a Lean check of that estimate to Gao. [Chen, Yang and Zhao, Lemma 4](https://arxiv.org/abs/2611.33191) and fixed-set padding suffice for the earlier finiteness question.
+
+## Scope and prior work
+
+- [Burr–Erdős #880](https://www.erdosproblems.com/880) asks about at most the original number of terms. The 2007 paper answered it.
+- [Erdős–Graham #338](https://www.erdosproblems.com/338) concerns cofiniteness of unions of restricted sumsets. [Gao](https://github.com/Leo66Gao/solved-conjectures/tree/main/erdos-338), [Chen, Yang and Zhao](https://arxiv.org/abs/2611.33191), [Veljjanoski](https://github.com/veljjanoski/erdos338) and [Bitter Lemma](https://github.com/bitterlemma/erdos-338) address that setting. Cofiniteness and bounded gaps are different requirements.
+- [Chen and Fang (2014)](https://doi.org/10.1016/j.ejc.2014.05.002) allow negative summands in their all-integer construction. [Fang and Cheng (2025)](https://doi.org/10.1016/j.disc.2024.114260) study the density of bases of order two.
+- No equivalent for $`k(h)`$ itself, optimal constant in its exponent, or monotonicity of the largest asymptotic gap is asserted. The result is listed among partial results.
+
+The 2 December search checked the source, citations, Crossref, OpenAlex, DataCite, Gao's project and both catalogues. The 11 December check added Semantic Scholar citation lists, current source and forum records, arXiv, author pages, DataCite including Valency, Hexagon, Palomar, the Omega problem index and tracker, Principia Math, formal-conjectures, open-math-agents, the Justin Sun Prize, personal GitHub projects, Lee Marshall’s releases and results, Mathlib’s file index, OpenAI’s manuscript index, Math Discoveries, graph-theory-AI indexes, open-problems-catalog, count-ex-machina, Erdős Problem a Day and AIxiv. Searches used the surnames, source DOI, restricted addition, restricted order, gaps in restricted sumsets and the two problem numbers. They did not identify an earlier double-logarithmic estimate for this threshold. This was a bounded search. Some indexes were truncated or had no usable text, the refreshed OpenAlex citation queries were rate limited, the Ulam links returned no manuscripts, and social-media coverage was limited. Absence from these searches does not certify priority.
+
+## Checks
+
+The [independent review recorded in issue 1256](https://github.com/1337isnot1337/solved-conjectures/issues/1256) covered the progression input, exact-length padding, scale endpoints, weight estimate and minimum ordinary cost. This was a separate reviewer within the collaborating Codex team. It was neither external refereeing nor Lean verification.
+
+On 11 December the publication check compared the definitions and displayed constants against the sources again. The progression starts at an arbitrary residue and an onset that may depend on the basis. Only the number of terms has to be bounded uniformly. In the block construction, $`S+P/2\lt4P`$ is strict even at the first value $`h=5`$. Earlier blocks end before the next one, so their members are all covered by the bound for small terms. Translation acts separately at each arity.
+
+Run `python3 -I -O -B results/hhp-restricted-sumset-gaps/verify.py` from the repository root. The [checker](verify.py) minimizes coin counts by dynamic programming for every target below $`4P`$ at orders five through eight. It obtains weights 10, 46, 396 and 13168. For orders five through seven it computes exact first-block sumsets with repetition by bit shifts, checks the missed interval at the smaller order and bounds every distinct sum by adding the largest eligible terms. These finite checks are independent of the carry argument. The [proof](PROOF.md) handles all orders and scales.

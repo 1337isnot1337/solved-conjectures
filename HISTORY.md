@@ -1,5 +1,9 @@
 # History
 
+## 11 December 2026 — Bounded gaps for restricted sums
+
+Records the [double-logarithmic growth estimate](results/hhp-restricted-sumset-gaps/) for the threshold in the question after Conjecture 2 of Hegyvári, Hennecart and Plagne. The lower bound repeats Gao’s denominations in growing blocks. The estimate appears among partial results. The earlier finiteness implication and Erdős problems 338 and 880 receive no new ranking.
+
 ## 8 December 2026 — Window moments for Erdős’s minimum overlap problem
 
 Records the reviewed reconstruction of a balanced profile from degree-two moment tables, with an explicit convergence rate, and the two-prefix exclusion for three published mixtures. The exact minimum-overlap constant remains open. [Proof and review](results/erdos-36-minimum-overlap/)
