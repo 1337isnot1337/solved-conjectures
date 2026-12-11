@@ -68,6 +68,10 @@ python3 scripts/verify_lean_target.py \
   --out /tmp/fu-tang-han-zeng-gamma-check
 ```
 
+## Erdős’s minimum-degree problem for four-critical graphs
+
+Run `python3 results/erdos-1032-order/verify.py` to check small triangle powers, the address trees, single-conflict colorings and the local conditions on the return edges. The [main proof](../results/erdos-1032-order/PROOF.md) and [implementation](../results/erdos-1032-order/ROUTING.md) give the general argument. [Scope of the checks](../results/erdos-1032-order/REVIEW.md)
+
 ## Erdős’s nine-color critical graph conjecture
 
 Run `python3 results/erdos-917-critical-graphs/verify.py` for the explicit coloring checks on four graphs. For an optional SAT cross-check with `python-sat` installed, run `python3 results/erdos-917-critical-graphs/check_sat.py`. Both scripts use the same graph generator. The [proof](../results/erdos-917-critical-graphs/PROOF.md) is independent of the calculations. See the [test cases and review limits](../results/erdos-917-critical-graphs/REVIEW.md).
