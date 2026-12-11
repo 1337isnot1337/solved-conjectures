@@ -22,6 +22,8 @@ The [algebraic approximation theorem](algebraic-approximation.md) gives a differ
 
 The [index-scale theorem](relations.md) treats arbitrary real coefficients **and** positive real powers, finite sums with logarithms, and even reciprocal logarithms. It also excludes exponentially accurate polynomial-coefficient linear recurrences under rationality.
 
+The [algebraic-base extension](algebraic-bases.md) proves the same approximation and index-relation criteria for every real algebraic base $A>1$ in place of 2. The sparse estimates below still refer to base 2.
+
 ## Integer coordinates
 
 Write the sum as $p/q$ with positive integers $p,q$. For $n\ge1$ put
