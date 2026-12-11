@@ -113,6 +113,7 @@ SCOPE_LABELS = {"partial": "Partial result on an open problem", "supplement": "U
 PARTIAL_CATEGORIES = {
     "erdos-36-minimum-overlap": "Number theory, packing and partitions",
     "circular-index-upper-half-remaining-deltas": "Graph theory and discrete geometry",
+    "erdos-609-short-odd-cycles": "Graph theory and discrete geometry",
     "wild-number-complete-graphs": "Graph theory and discrete geometry",
     "circular-index-upper-half-delta-2-mod-4": "Graph theory and discrete geometry",
     "circular-index-upper-half-delta-3-mod-4": "Graph theory and discrete geometry",
@@ -344,6 +345,7 @@ STATUS_LABEL_SLUGS = {
     "Li coefficient sign": "li-coefficient-sign",
     "Frankl generating families": "frankl-generator-families",
     "Hadamard order-2396 automorphism obstruction": "hadamard-2396",
+    "Erdős–Graham short monochromatic odd cycles": "erdos-609-short-odd-cycles",
     "Hadamard order-2396 partial results": "hadamard-2396",
     "Lonely-runner two insertions": "lonely-runner-two-insertions",
     "Zhang's Question 8.4: deletion values of the lonely runner": "zhang-deletion-values",

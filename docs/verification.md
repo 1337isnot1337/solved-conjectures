@@ -87,6 +87,10 @@ Run `python3 results/shiu-harmonic-denominators/check_example.py` to reproduce S
 
 Run `python3 -I -O -B results/erdos-36-minimum-overlap/verify.py` for the pinned prefix certificate and step-profile checks. The convergence and error estimate follow from the [written proof](../results/erdos-36-minimum-overlap/PROOF.md). [Review and data attribution](../results/erdos-36-minimum-overlap/REVIEW.md)
 
+## Erdős–Graham short monochromatic odd cycles
+
+Run `python3 -I -O -B results/erdos-609-short-odd-cycles/verify.py`. The script checks the Clifford relations and 51,200 instances of the signed distance identity across every labelled five-vertex graph. The [quadratic upper bound](../results/erdos-609-short-odd-cycles/PROOF.md) is proved for all numbers of colours without computation.
+
 ## Erdős’s triangle-free bipartization conjecture (Vega partial theorem)
 
 Read the [written proof](../results/erdos-23-vega/PROOF.md) and [independent mathematical review](../results/erdos-23-vega/REVIEW.md). Run `python3 results/erdos-23-vega/verify.py` for exact scalar checks. No graph-order search or Lean formalization is used.
