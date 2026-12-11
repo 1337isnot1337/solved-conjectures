@@ -265,6 +265,10 @@ int main() {
         assert(total == chambers[n - 3]);
         assert(best == flippable[n - 3]);
         assert(best_disjoint == disjoint[n - 3]);
+    } else {
+        assert(total == 214580603);
+        assert(best == 21);
+        assert(best_disjoint == 38);
     }
     std::cout<<"Completed "<<total<<" chambers, maximum "<<best<<", maximum disjoint "<<best_disjoint<<std::endl;
 }
