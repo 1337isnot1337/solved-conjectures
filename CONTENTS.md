@@ -467,6 +467,7 @@ Both complete arguments passed independent internal mathematical review. They ar
 
 | Result | Finding | Lean | Evidence |
 | :--- | :--- | :---: | :--- |
+| [Jalan–Moshkovitz’s constant-bias problem](results/jalan-moshkovitz-abelian-bias/) | Deterministic symmetric subsets of logarithmic size at fixed bias for all finite abelian groups. The error cost is near quadratic when the requested bias tends to zero. | Not formalized | [Construction](results/jalan-moshkovitz-abelian-bias/construction.md) · [Amplification](results/jalan-moshkovitz-abelian-bias/amplification.md) · [Input](results/jalan-moshkovitz-abelian-bias/input.md) · [Sources](results/jalan-moshkovitz-abelian-bias/sources.md) · [Checks](results/jalan-moshkovitz-abelian-bias/REVIEW.md) |
 | [Perron root of permanental compounds](results/perron-root-permanental-compounds/) | A general FPRAS for every nonnegative rational input and every compound degree, with deterministic zero detection. This answers the randomized approximation formulation of Minc Problem 18; exact polynomial-time eigenvalue computation and the characteristic-polynomial problem are not claimed. The proof is unrefereed and priority remains provisional. | Not formalized | [Proof](results/perron-root-permanental-compounds/proof.md) · [Source audit](results/perron-root-permanental-compounds/source-audit.md) · [Exact checks](results/perron-root-permanental-compounds/verify.py) · [Review](https://github.com/1337isnot1337/solved-conjectures/issues/140) |
 
 ## Polynomial identities and positivity
