@@ -253,6 +253,10 @@ jobs:
           python3 results/byrne-tait-odd-sidon/verify.py
           python3 results/blitvic-kammoun-steingrimsson-packing-cutoff/check.py
           python3 results/erdos-85-four-cycle-threshold/check_affine_paths.py
+      - name: Check the field and quotient identities for Erdős 66
+        run: python3 -I -O -B results/erdos-66-logarithmic-bases/check.py
+      - name: Check the earlier row rotations and carries for Erdős 66
+        run: python3 -I -B results/erdos-66-logarithmic-bases/earlier/check_rotation.py
       - name: Check the minimum-overlap window and prefix estimates
         run: python3 -I -O -B results/erdos-36-minimum-overlap/verify.py
       - name: Check the big-descent Schur expansion
