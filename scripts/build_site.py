@@ -121,6 +121,7 @@ PARTIAL_CATEGORIES = {
     "frankl-generator-families": "Combinatorics",
     "lonely-runner-two-insertions": "Lonely runners",
     "erdos-gyarfas-abelian-covers": "Graph theory and discrete geometry",
+    "erdos-789-simultaneous-congruences": "Number theory, packing and partitions",
     "hadamard-2396": "Combinatorics",
 }
 SOURCE_TITLES = {
@@ -350,6 +351,7 @@ STATUS_LABEL_SLUGS = {
     "Zhang's Question 8.4: deletion values of the lonely runner": "zhang-deletion-values",
     "Zhang's Question 8.5 for 18 ≤ n ≤ 57: shifted lonely runner counterexamples": "shifted-lonely-runner-counterexamples",
     "Erdős–Gyárfás abelian covers": "erdos-gyarfas-abelian-covers",
+    "Erdős’s subset-sum cardinality problem": "erdos-789-simultaneous-congruences",
     "Erdős 607 line sizes": "erdos-607-line-sizes",
     "Growing rectangles": "rectangle-partition-asymptotics",
     "Distance graphs with three missing differences": "distance-graph-densities",
