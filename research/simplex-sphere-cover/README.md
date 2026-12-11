@@ -1,6 +1,6 @@
 # A better sphere cover than the regular simplex
 
-[Proof](proof.md) · [Sources and audit](sources.md) · [Exact checks](verify.py) · [Issue 1590](https://github.com/1337isnot1337/solved-conjectures/issues/1590)
+[Strict improvement](proof.md) · [Order of the deficit](deficit.md) · [Sources and audit](sources.md) · [Exact checks](verify.py) · [Issue 1590](https://github.com/1337isnot1337/solved-conjectures/issues/1590)
 
 **Written disproof of the regular-simplex optimality conjecture.** In every ambient dimension $`n\ge5`$, the unit sphere and unit ball admit a cover by $`n+1`$ sets whose largest Euclidean diameter is strictly smaller than the diameter of a regular-simplex cell. The improvement comes from an arbitrarily small smooth deformation of the spherical partition.
 
@@ -14,6 +14,8 @@ With $`r=\lfloor n/2\rfloor`$, $`s=\lceil n/2\rceil`$, the old diameter is
 
 As a consequence, a sphere of radius slightly above $`1/D_n`$ still has ordinary and measurable unit-distance chromatic number $`n+1`$ for $`n\ge5`$. This uses the lower bound of [Cherkashin and Voronov](https://arxiv.org/abs/2611.38307) and answers the above-threshold existence questions in their Section 6 in these dimensions.
 
-**Scope.** This refutes universal optimality. Dimension four is left open here, as are the exact optimum and its asymptotic deficit. The result concerns covers of the sphere and ball. It makes no claim about the Borsuk number of arbitrary bounded sets.
+**Order of the deficit.** With the ball normalized to diameter one, let $`u_n`$ be the optimal largest part diameter for $`n+1`$ parts. A [separate volume argument](deficit.md) closes the logarithmic gap in [Kalai's Problem 4.5](https://arxiv.org/pdf/1505.04952#page=9). It gives $`1-u_n=\Theta(1/n)`$ for both the ball and the sphere. The image of a map built from the covering sets has a volume lower bound by Borsuk–Ulam and an upper bound by its Jacobian.
 
-**Verification.** The proof is analytic. The author checked the argument and tested the local calculations in dimensions four through nine. Run `python3 -I -O -B verify.py` from this directory. The checks are supplementary. There is no independent review or Lean verification.
+**Scope.** This refutes universal optimality. The optimality question in dimension four is left open here, as are the exact optimum and the sharp asymptotic constant. The result concerns covers of the sphere and ball. It makes no claim about the Borsuk number of arbitrary bounded sets.
+
+**Verification.** The proofs are analytic. The author checked the argument and tested the local calculations in dimensions four through nine. Run `python3 -I -O -B verify.py` from this directory. The checks are supplementary. There is no independent review or Lean verification.
