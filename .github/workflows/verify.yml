@@ -592,6 +592,10 @@ jobs:
         run: python3 results/ferroni-higashitani-edge-polytope-ehrhart/verify.py
       - name: Check Akbari-Ghandehari-Hadian-Mohammadian commuting-graph proof lemmas
         run: python3 results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/verify.py
+      - name: Check the Ge–Lê polynomial obstruction and sparse components
+        run: |
+          python3 -I -O -B results/ge-le-essential-components/check_polynomial.py
+          python3 -I -O -B results/ge-le-essential-components/components.py
       - name: Check Micheli-Papikian Drinfeld isogeny stabilization lemmas and witnesses
         run: python3 results/micheli-papikian-drinfeld-isogeny-stabilization/verify.py
       - name: Check Shramov Kourovka 21.121(b) p-Jordan exponent proof lemmas
