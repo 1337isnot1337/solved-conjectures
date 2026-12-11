@@ -1,5 +1,9 @@
 # History
 
+## 11 December 2026 — Approximation by unit fractions
+
+[The partial theorem for Erdős 312](results/erdos-312-unit-fractions/) gives an exponent of order $`\sqrt K\log K`$ for arbitrary multisets. A cofactor count reduces the conjectured exponential bound to prime denominators. The argument builds on [Samuel Korsky's work](https://arxiv.org/abs/2607.04157v2) and uses an integer determinant to count exceptional frequencies. [Review and scope](results/erdos-312-unit-fractions/REVIEW.md)
+
 ## 8 December 2026 — Window moments for Erdős’s minimum overlap problem
 
 Records the reviewed reconstruction of a balanced profile from degree-two moment tables, with an explicit convergence rate, and the two-prefix exclusion for three published mixtures. The exact minimum-overlap constant remains open. [Proof and review](results/erdos-36-minimum-overlap/)
