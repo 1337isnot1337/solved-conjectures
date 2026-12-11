@@ -70,7 +70,7 @@ python3 scripts/verify_lean_target.py \
 
 ## Regular-simplex sphere covering conjecture
 
-Run `python3 -I -O -B results/simplex-sphere-cover/verify.py` to check the stationary equations, second-order coefficients and their redistribution in dimensions four through nine. See the [proof](../results/simplex-sphere-cover/proof.md) for why all global diameter pairs are covered and the [author audit](../results/simplex-sphere-cover/sources.md) for the expected values. Dimension four is a zero-gain control. The proof is analytic and has no independent or Lean verification.
+Run `python3 -I -O -B results/simplex-sphere-cover/verify.py` to check the stationary equations, second-order coefficients and their redistribution in dimensions four through nine. See the [proof](../results/simplex-sphere-cover/proof.md) for why all global diameter pairs are covered and the [author audit](../results/simplex-sphere-cover/sources.md) for the expected values. Dimension four is a zero-gain control for this deformation. The same command checks all 32,768 ordered generator pairs for the [four-dimensional cube construction](../results/simplex-sphere-cover/limit.md), with 64 exact equalities. The [volume bound](../results/simplex-sphere-cover/deficit.md) and the limiting argument are analytic. These results have no independent review or Lean verification.
 
 ## Erdős’s nine-color critical graph conjecture
 

@@ -1,7 +1,7 @@
-"""Exact finite checks of the moving extrema in proof.md. Standard library only."""
+"""Exact finite checks for proof.md and limit.md. Standard library only."""
 
 from fractions import Fraction as Q
-from itertools import combinations
+from itertools import combinations, product
 
 
 def require(condition):
@@ -126,6 +126,50 @@ def check(n):
     print(f"n={n}  pairs={len(edges)}  total={total}  corrected={mean}")
 
 
+def check_cube():
+    """All eight facets, all ordered pairs of orthants and of generators."""
+    t = Q(1, 8)
+    C = (1 - t*t) / (2 * (1 + t*t))
+    require(C == Q(63, 130))
+    eta = (1, 1, -1, -1)
+    count = tight = 0
+    slack = None
+    for i, sign in product(range(4), (-1, 1)):
+        cones = {}
+        for s in product((-1, 1), repeat=4):
+            if s[i] != sign:
+                continue
+            bias = t * s[0] * s[1] * s[2] * s[3]
+            w = tuple(s[j] * (1 + eta[j] * bias) for j in range(4))
+            require(dot(w, w) == 4 * (1 + t*t))
+            rays = [tuple(s[j] if bit[j] else 0 for j in range(4))
+                    for bit in product((0, 1), repeat=4)
+                    if bit[i] and sum(bit) < 4]
+            cones[s] = rays + [w]
+        for s, r in product(cones, repeat=2):
+            X, Y = cones[s], cones[r]
+            matched = dot(s, r) == -2
+            axis = add(X[-1], Y[-1]) if matched else X[0]
+            require(axis[i] > 0 if sign > 0 else axis[i] < 0)
+            for k, y in enumerate(Y):
+                image = add(scale(2*dot(axis, y) / Q(dot(axis, axis)), axis),
+                            scale(-1, y))
+                require(dot(image, image) == dot(y, y))
+                for j, x in enumerate(X):
+                    q = dot(x, y) + C * dot(x, image)
+                    if matched and j == k == 7:
+                        require(q == 0 and image == x)
+                        tight += 1
+                    else:
+                        require(q > 0)
+                        slack = q if slack is None else min(slack, q)
+                    count += 1
+    require((count, tight) == (32768, 64))
+    print(f"cube  ray pairs={count}  tight={tight}  least positive slack={slack}")
+
+
 if __name__ == "__main__":
     for dimension in range(4, 10):
         check(dimension)
+
+    check_cube()
