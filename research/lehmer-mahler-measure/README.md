@@ -10,6 +10,12 @@ near one. There is no independent review, Lean verification, or
 priority claim.
 [Tracking issue #359](https://github.com/1337isnot1337/solved-conjectures/issues/359).
 
+## Binary sums in prime fields
+
+At logarithmic width $`n=\lfloor\log_2 p\rfloor`$, write $`K=|S_n(y)|`$ for the number of ordinary binary sums. Sufficiently separated copies retain almost every tuple of endpoints in the range quantified below. For adjacent copies, a lower bound of $`K^2 e^{-\varepsilon n}`$ on $`|S_{2n}(y)|`$ in one fixed low-growth interval would imply Lehmer's conjecture. This adjacent-block bound remains open. [Separated copies, width doubling and an explicit obstruction](how-many-ordinary-endpoints-survive-in-widely-spaced-copies-of-one-power-list.md)
+
+At the original width, two- and three-position phase discrepancies give lower bounds on $`K`$. At high-order reductions of Lehmer's degree-ten Salem number, all three-position box tests can have error $`O_\beta((\ln p)^{12}/p)`$ even though $`K\le p^{0.234233+o(1)}`$. The same prime multipliers can lose an exponential factor on adjacent blocks while giving box discrepancy $`p^{-1+o(1)}`$ on every arithmetic progression of $`\lfloor n/(\ln n)^2\rfloor`$ original sites. [Two-position covariance estimate](two-correlated-fourier-phases-force-nearly-full-binary-growth.md) · [Three-position discrepancy and the four-position example](three-fourier-phases-at-high-order-multipliers-with-small-binary-support.md)
+
 ## The target and earlier work
 
 For a nonzero integer polynomial $`P=a\prod_j(z-\beta_j)`$,
