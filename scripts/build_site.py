@@ -227,6 +227,7 @@ STATUS_LABEL_SLUGS = {
     "Xu–Zhou’s diameter–Laplacian conjecture": "xu-zhou-laplacian-diameter",
     "Han’s simultaneous spherical-harmonic saturation question": "han-spherical-harmonic-saturation",
     "Steinerberger’s small-average eigenfunction norm question": "steinerberger-small-average-eigenfunction-norms",
+    "Klotz’s logarithmic density question for one linear equation": "klotz-linear-equation",
     "Pomerance–Sárközy’s fluctuation conjecture": "pomerance-sarkozy-fluctuations",
     "Ulas’s disjoint-block square-product conjecture": "ulas-disjoint-square-blocks",
     "Kovalev’s linear Lipschitz clustering questions": "kovalev-lipschitz-clustering",
