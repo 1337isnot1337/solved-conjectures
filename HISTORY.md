@@ -1,5 +1,9 @@
 # History
 
+## 11 December 2026 — Distinct gaps at primorials
+
+A lower sieve at one endpoint and an average over actual survivors at the other give a [density-one theorem](results/erdos-854-primorial-gaps/density.md) for Erdős problem 854. A [separate argument](results/erdos-854-primorial-gaps/transfer.md) bounds the first missing even length at every sufficiently large index. The original uniform comparison remains open. [Scope and self-audit](results/erdos-854-primorial-gaps/audit.md)
+
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
