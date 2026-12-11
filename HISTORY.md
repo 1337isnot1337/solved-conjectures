@@ -1,5 +1,9 @@
 # History
 
+## 11 December 2026 — The order of the augmented pentagon density
+
+[The bounds for the augmented pentagon](results/turan-augmented-pentagon/) answer [Pikhurko, Yang and Zhu's Open Problem 6.1](https://arxiv.org/pdf/2610.11757v2#page=23). An alternating sum over bin occupancies gives $`r`$-uniform hypergraphs with bipartite links and density at least $`1/(728r)`$. Together with the known upper bound this determines the order for every fixed three-chromatic graph with a common stem. The written proof has a self-audit and finite checks. It has no independent review or Lean verification.
+
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
