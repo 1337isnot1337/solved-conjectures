@@ -10,6 +10,10 @@ This is the remaining surface in the orientable classification. See the [source 
 
 [Two contracted edges in the plane](ANNULUS.md) proves that a bridgeless cubic graph is three-edge-colorable if contracting two independent edges gives a simple planar graph. This rules out the second of the two genus-two alternatives in Ulrigg’s §5. The toroidal alternative and the general case remain open.
 
+## Two nonseparating triangular seams
+
+[A cylinder test](CYLINDER.md) reduces one family to an exact six-word condition at two holes in a torus. It includes an explicit 16-triangle cylinder and a verifier.
+
 ## Separating quadrilaterals
 
 Here is a reduction of this case to one precise extension problem on the torus. It does not settle genus two. The argument is a draft, including a use of the classification of uncolorable toroidal cubic graphs. A [second reduction](FIVE.md) gives ten possible conflicts at a separating pentagon and a homology test for both lengths.

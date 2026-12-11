@@ -5,7 +5,7 @@ Grünbaum's Conjecture 6 was published in W. T. Tutte (ed.), *Recent Progress in
 - The sphere case is the Four Color Theorem. [Inoue, Kawarabayashi, Miyashita, Mohar and Sonobe](https://arxiv.org/abs/2505.07002) prove the torus case and classify uncolorable toroidal cubic graphs. Their §2 distinguishes the cyclically 4-edge-connected case from planar substitutions.
 - [Kochol](https://www.ams.org/journals/proc/2009-137-05/) constructed examples on each orientable surface of genus at least five (Proc. AMS 137, 1613–1619, 2009). Thus records saying simply “disproved” need a genus check.
 - [Ulrigg, 8 December 2026](https://arxiv.org/abs/2612.12823v1), Theorem 1, constructs graphs of orders 54 and 66 for genera three and four. The [author's supplement](https://austinulrigg.com/post-grunbaum.html) gives rotation systems and faces. Section 5 identifies genus two as the only case left, discusses two possible ways to use Lemma 2 there and conjectures neither works. The limited enumeration in §3 concerns particular snarks. Our patch approach allows arbitrary triangulated punctured tori.
-- [Brinkmann, Tucker and Van Cleemput](https://arxiv.org/search/?query=On+the+genera+of+polyhedral+embeddings+of+cubic+graphs&searchtype=title), §3.1, give the small-order exclusion cited by Ulrigg. The searches below are not based on an assumption that a counterexample must be of any fixed order.
+- [Brinkmann, Tucker and Van Cleemput](https://arxiv.org/abs/2008.09467), §3.1, give the small-order exclusion cited by Ulrigg. The searches below are not based on an assumption that a counterexample must be of any fixed order.
 
 ## Bounded search for prior resolution
 
