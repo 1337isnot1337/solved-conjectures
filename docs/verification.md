@@ -372,7 +372,7 @@ Run `python3 results/fractional-general-position-square-grids/verify.py --limit 
 
 ## Bukh’s algebraically independent distance conjecture
 
-Run `python3 -I -O -B results/bukh-independent-distances/verify.py` for the sign involutions, a number-field example, height counts and numerical inequalities. The [finite proof](../results/bukh-independent-distances/finite.md) is self-contained. The [linear bound](../results/bukh-independent-distances/three.md) uses a character rigidity theorem. See the [author review](../results/bukh-independent-distances/REVIEW.md).
+Run `python3 -I -O -B results/bukh-independent-distances/verify.py` for the sign involutions, a number-field example, height counts and numerical inequalities. The [finite proof in dimension three](../results/bukh-independent-distances/finite.md) is self-contained. The [plane argument](../results/bukh-independent-distances/planar.md), [real-distance transfer](../results/bukh-independent-distances/transfer.md) and [exact exponential rate](../results/bukh-independent-distances/growth.md) are written proofs using the one-parameter rigidity theorem of Plasma AI. See the [author review](../results/bukh-independent-distances/REVIEW.md).
 
 ## Erdős’s one-third pinned-distance conjecture
 

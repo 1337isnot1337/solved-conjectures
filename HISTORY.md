@@ -6,7 +6,7 @@
 
 ## 11 December 2026 — Bukh’s algebraically independent distance conjecture
 
-A [finite Fourier construction](results/bukh-independent-distances/) disproves the proposed uniform chromatic bound in every dimension at least three. The case of the plane remains open here. A second argument gives a linear lower bound using a rigidity theorem. Both arguments have author checks only.
+The [disproof](results/bukh-independent-distances/) applies in every dimension from two up. The worst-case exponential rate for independent forbidden distances equals the reciprocal one-distance avoidance density. The argument uses Plasma AI’s extension of OpenAI’s character rigidity theorem. A self-contained finite Fourier proof also gives unboundedness in dimension three. The new arguments have author checks only.
 
 ## 11 December 2026 — Duke–Erdős–Rödl’s strong six-cycle problem
 

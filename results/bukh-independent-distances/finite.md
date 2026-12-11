@@ -2,7 +2,7 @@
 
 **Theorem.** For every positive integer $`q`$ there is a finite algebraically independent set $`D\subset(0,\infty)`$ and a finite point set in $`\mathbb R^3`$ whose graph of distances in $`D`$ has chromatic number greater than $`q`$.
 
-This disproves [Bukh's conjecture, p. 21 immediately before Theorem 22](https://arxiv.org/pdf/math/0703856#page=21). It also works in higher dimensions by inclusion. It leaves the planar specialization open.
+This disproves [Bukh's conjecture, p. 21 immediately before Theorem 22](https://arxiv.org/pdf/math/0703856#page=21). It also works in higher dimensions by inclusion. The [planar argument](planar.md) uses a different method.
 
 This proof uses finite sums, linear algebra and orthogonality of exponentials. It needs no rigidity or transfer theorem. A [second argument](three.md) uses rigidity to obtain a linear lower bound in the number of distances.
 
