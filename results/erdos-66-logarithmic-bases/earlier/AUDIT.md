@@ -1,6 +1,6 @@
 # Sources, comparison and checks for Erdős 66
 
-**Status on 11 December 2026.** Written proof of an unranked partial result. The all-integers limit remains open. No Lean verification or independent mathematical review has taken place. This is disclosed under the [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264).
+**Status on 11 December 2026.** This is the audit of the earlier partial result. The [all-integers limit](../README.md) has its own [proof audit](../audit.md). No Lean verification or independent mathematical review has taken place. This is disclosed under the [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264).
 
 ## Which statement is addressed?
 

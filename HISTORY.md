@@ -1,8 +1,8 @@
 # History
 
-## 11 December 2026 — A logarithmic basis with sparse exceptional intervals
+## 11 December 2026 — The all-integers limit for Erdős 66
 
-The [partial result on Erdős 66](results/erdos-66-logarithmic-bases/) combines a fixed logarithmic lower bound with an upper bound of $`\log n`$ attained asymptotically outside intervals of small total harmonic mass. The ratio still dips on infinitely many intervals, so the all-integers limit remains open. [Sources and verification](results/erdos-66-logarithmic-bases/AUDIT.md)
+For any fixed $`c>0`$, [one additive basis](results/erdos-66-logarithmic-bases/) has ordered two-sum counts asymptotic to $`c\ln n`$ through all integers. This answers Erdős’s question (4) and Ruzsa’s Problem 2.7. The proof keeps the contributions across changes of scale, where the [earlier partial construction](results/erdos-66-logarithmic-bases/earlier/) allowed sparse exceptional intervals. [Sources and checks](results/erdos-66-logarithmic-bases/audit.md)
 
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 

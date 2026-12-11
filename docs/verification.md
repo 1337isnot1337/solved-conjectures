@@ -89,7 +89,7 @@ Run `python3 results/shiu-harmonic-denominators/check_example.py` to reproduce S
 
 ## Erdős’s logarithmic representation problem
 
-Run `python3 -I -B results/erdos-66-logarithmic-bases/check_rotation.py` for exact checks of the row shifts and digit carries, including the last carry. The [partial theorem](../results/erdos-66-logarithmic-bases/PROOF.md) uses a written proof. See [attribution, comparison and limits](../results/erdos-66-logarithmic-bases/AUDIT.md).
+Run `python3 -I -O -B results/erdos-66-logarithmic-bases/check.py` for the norm colors, lifted ratios, signs, plane counts, carries, rank losses, changes of modulus and reconstructed lists. See the [audit](../results/erdos-66-logarithmic-bases/audit.md) for exact counts and the [proof guide](../results/erdos-66-logarithmic-bases/) for the asymptotic argument. The earlier partial construction has a separate [row rotation test](../results/erdos-66-logarithmic-bases/earlier/check_rotation.py), run with `python3 -I -B results/erdos-66-logarithmic-bases/earlier/check_rotation.py`.
 
 ## Erdős’s minimum overlap problem
 

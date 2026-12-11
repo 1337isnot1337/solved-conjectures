@@ -1,35 +1,43 @@
 # Erdős’s logarithmic representation problem
 
-**Partial result on [Erdős problem 66](https://www.erdosproblems.com/66).** Can a single set $`A`$ of positive integers have $`r_A(n)/\log n`$ tend to a positive finite constant through **all** integers? Here $`r_A(n)`$ counts ordered pairs of elements of $`A`$ with sum $`n`$, including diagonals.
+[Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1382) · [Erdős problem 66](https://www.erdosproblems.com/66)
 
-## A sharp upper bound with sparse exceptional intervals
-
-For every nondecreasing $`F(x)\to\infty`$ there is one set $`A`$, a constant $`c>0`$ and an exceptional set $`E`$ of logarithmic density zero such that
+**Theorem.** For every real $`c>0`$ there is a single set $`A`$ of positive integers such that
 
 ```math
-c\log n\le r_A(n)\le\log n
-\quad\text{for every sufficiently large integer }n,
+ r_A(n)=\#\{(a,b)\in A^2:a+b=n\}\sim c\ln n
 ```
 
-and $`r_A(n)/\log n\to1`$ as $`n\to\infty`$ outside $`E`$. The exceptions can be limited to
+as $`n`$ tends to infinity through **all integers**. The set can be chosen to satisfy $`r_A(n)\le c\ln n`$ eventually, or another set can be chosen with the reverse eventual inequality. The count is ordered and includes the diagonal. For unordered representations halve the asymptotic constant, since a diagonal changes the conversion by at most one.
 
-```math
-\sum_{\substack{n\le x\\n\in E}} \frac1n=o(F(x)\log\log x).
-```
+With ordered counting, taking $`c=1`$ gives the limit in [Erdős (1980), printed p. 98, (4)](https://users.renyi.hu/~p_erdos/1980-03.pdf#page=10). The assertion also answers [Ruzsa (1989), Problem 2.7, printed pp. 77–78](https://www.imo.universite-paris-saclay.fr/media/filer_public/9e/65/9e659f35-dad7-4d8c-9e10-ab5b06125011/groupe-de-travail-en-theorie-analytique-et-elementaire-des-nombres_1987-1988.pdf#page=76). The constant and the set can be adjusted for a different logarithm base.
 
-The same set gives the upper bound and attains its constant on the retained integers. The set can depend on $`F`$. The proof deliberately leaves room for sums between blocks at the cost of a drop to at most half the target on infinitely many intervals $`[x,2x]`$. The original question remains open.
+**Verification.** Written proof with a [direct author audit and source comparison](audit.md) and [finite arithmetic checks](check.py). No independent mathematical review or Lean verification.
 
-## Argument and evidence
+## Why the construction uses rows
 
-The construction places a translated finite-field set in each row of a block of integers. The translations depend linearly on the row number. Fixing the sum of two row numbers fixes the total translation, which lets us count how often each field solution gives the correct integer carries. Selecting a sparse subset of the distant rows lengthens each block and reduces the total harmonic mass lost at the changes of scale.
+Independent choices with the desired expected count leave too many integers to control at the logarithmic scale by a direct concentration argument. We make many integers use the same random choice. This helps if many targets then give the same list of pairs of choices and if no pair of choices contributes too many representations.
 
-- [Proof and exceptional-set estimate](PROOF.md)
-- [Finite-field sets and control of sums with the past](PLANES.md)
-- [Sources, attribution, comparison and checks](AUDIT.md)
-- [Exact checker for the row and carry identities](check_rotation.py)
+To get both properties, split the positive integers into dyadic intervals. At each scale the low digits of a prospective summand belong to quadratic curves. The denominator of each curve depends on the row of the summand. For a fixed sum, averaging over rows produces the correct number of representations, even when the target in one field is zero. The two possible roots in one coordinate are symmetric after normalization. A coloring separates them at very low cost, except on a small set of rows. The representation lists on the remaining rows have short descriptions. A second estimate handles the exceptional rows simultaneously for all targets.
 
-This is a written proof of a partial theorem. The finite checks are independent of the asymptotic argument. There is no Lean formalization or independent mathematical review.
+When a new pair of digits enters, the carry from the lower digits could reveal much more information about the target. A correction to the high index reduces the uncertainty to one comparison, which can be made to sufficient accuracy for both upper and lower estimates. This keeps the sums between stages in the main term, including sums across every change of scale.
 
-## Citation
+## Proof guide
 
-If you use this argument, please cite [the project](https://itsdavis.com/) and [this result and its sources](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/erdos-66-logarithmic-bases/). Credit the earlier authors for the steps identified in the [source comparison](AUDIT.md). Where author context helps, link Cinna Davis on [GitHub](https://github.com/1337isnot1337) or [X](https://x.com/1337isnot1337).
+1. [Construction of the set and sampling probabilities](setup.md)
+2. [Separating symmetric field roots at prescribed squared ratios](colors.md)
+3. [Periods, primes, changes of modulus and corrections](schedule.md)
+4. [Counting field solutions, ordinary carries and exceptional rows](rows.md)
+5. [The nearby graphs and their exact leading term](near.md)
+6. [Bounding the number of graphs for an entire window](lists.md)
+7. [Rank estimates and contributions from far earlier intervals](ranks.md)
+8. [Controlling intermediate gaps](middle.md)
+9. [Concentration, the full integral and the side of approach](PROOF.md)
+
+The proof uses the [earlier row rotation argument](https://github.com/1337isnot1337/solved-conjectures/tree/0771d38163ffd870df62b3629d2ea43fb4f0b1dc/research/erdos-66-logarithmic-bases), the [construction for Ruzsa’s qualitative stability question](https://github.com/1337isnot1337/solved-conjectures/tree/b761a7693667046d20cca164b7c4ae3227a3a133/research/ruzsa-slow-bases) and [Shi and Dong’s layered norm method](https://arxiv.org/abs/2607.20752). The earlier partial result on this problem gave a limit off an exceptional set. Its proof allowed large dips on infinitely many intervals.
+
+## Earlier construction and citation
+
+The [earlier partial proof](earlier/) and its [audit](earlier/AUDIT.md) explain how to attain the upper constant off sparse exceptional intervals. Its row rotation test is separate from the checks of the full limit.
+
+If you use this result, please cite [the project](https://itsdavis.com/) and [this proof and its sources](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/erdos-66-logarithmic-bases/). Credit the earlier authors for the arguments identified in the [source comparison](audit.md). Where author context helps, link Cinna Davis on [GitHub](https://github.com/1337isnot1337) or [X](https://x.com/1337isnot1337).
