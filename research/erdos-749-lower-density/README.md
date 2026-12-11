@@ -1,6 +1,6 @@
 # Erdős 749 and bounded representations
 
-**Open.** [Issue #1353](https://github.com/1337isnot1337/solved-conjectures/issues/1353) tracks this work. The [finite transition lemma](transition.md) is a written partial result awaiting independent review. [Direct counts](check_transition.py) check examples. There is no Lean claim.
+**Open.** [Issue #1353](https://github.com/1337isnot1337/solved-conjectures/issues/1353) tracks this work. The [finite transition](transition.md) and its [iteration over a field tower](tower.md) are partial results with written proofs. Neither has had independent review. [Direct counts](check_transition.py) check examples. There is no Lean claim.
 
 ## Question
 
@@ -17,7 +17,7 @@ For $`0\lt\varepsilon\lt1`$ the two requirements force $`|A\cap[0,X]|\asymp_\var
 
 ## Route
 
-[Tao's second finite question](https://www.erdosproblems.com/forum/thread/749) asks for sets on $`K`$ scales spaced by factors of order $`\log\log M`$, with positive self-sum coverage and all mixed counts bounded independently of $`K`$. Even that leaves the problem of bounding a union. A simple way to control two close scales is to share a large low digit block and put the different scales in the high digits. Repeating this multiplies the bounds. The [cyclic construction](transition.md) allows a simultaneous change from a product to a Sidon set, keeping their mixed count at most four. The missing step is a family of transitions that handles all intervening scales without unbounded losses.
+[Tao's second finite question](https://www.erdosproblems.com/forum/thread/749) asks for sets on $`K`$ scales spaced by factors of order $`\log\log M`$, with positive self-sum coverage and all mixed counts bounded independently of $`K`$. Even that leaves the problem of bounding a union. A simple way to control two close scales is to share a large low digit block and put the different scales in the high digits. Repeating this multiplies the bounds. The [cyclic construction](transition.md) allows a simultaneous change from a product to a Sidon set, keeping their mixed count at most four. The [iteration](tower.md) bounds the contribution of the entire history and keeps the same degree at every step. Its lower density is zero. Filling the intermediate scales without unbounded losses remains open.
 
 ## Status and prior work checked 11 December 2026
 
