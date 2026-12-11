@@ -2,7 +2,7 @@
 
 ## 11 December 2026 — Eriksson’s high-dimensional sparse-ruler conjecture
 
-[Counting triangles among representatives of the differences](results/eriksson-high-dimensional-rulers/) proves the sharp leading factor √2 and an exponential error in Eriksson’s Conjecture 4.3. The argument applies also to unrestricted difference bases. A separate bound in the opposite direction uses Eriksson’s transfer theorem. This is a written proof with finite checks and no independent review or Lean formalization.
+[Counting triangles among representatives of the differences](results/eriksson-high-dimensional-rulers/) proves the sharp leading factor √2 and an exponential error in Eriksson’s Conjecture 4.3. The argument applies also to unrestricted difference bases. A separate bound in the opposite direction uses Eriksson’s transfer theorem. [A second proof](results/eriksson-high-dimensional-rulers/PLANAR.md) follows one complex zero through a half-turn to prove the strict planar separation asked for in Section 5. This is a written proof with finite checks and no independent review or Lean formalization.
 
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 

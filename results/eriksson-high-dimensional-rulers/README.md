@@ -11,7 +11,9 @@ For a box $`\{0,\ldots,N\}^d`$ let the minimum be $`F_d(N)`$ and set $`c_d=\lim_
 
 The same leading factor holds even when the points can lie anywhere in real space. The lower bound counts triangles in a graph with one chosen pair for each difference. Conditioning on a few bits of information makes the three vertices nearly independent for a suitable test in each coordinate. A negative Fourier coefficient then forces the number of triangles to be exponentially small as a fraction of all triples.
 
-[Proof](PROOF.md) · [Supplementary lower bound on the gap](gap.md) · [Source and verification record](REVIEW.md) · [Finite checks](verify.py)
+The first increase is already strict. In the plane $`c_2^2>4.88`$, while $`2c_1^2\le4.875`$ by [Eriksson's one-dimensional upper bound](https://airr.science/papers/ARR-2026-10K61V251K9NX9NG/). The planar proof follows a single complex zero through a half-turn. It answers the separate question at the start of Section 5 of the same paper on high-dimensional rulers.
+
+[High-dimensional proof](PROOF.md) · [Strict planar inequality](PLANAR.md) · [Supplementary lower bound on the gap](gap.md) · [Source and verification record](REVIEW.md) · [Finite checks](verify.py)
 
 The main proof is discrete. The supplementary bound in the opposite direction uses the continuous transfer in Eriksson's preprint. The exact constant at dimension one in [Erdős problem 170](https://www.erdosproblems.com/170) remains outside this result.
 

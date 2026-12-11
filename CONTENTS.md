@@ -145,7 +145,7 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Eriksson’s high-dimensional sparse-ruler conjecture](results/eriksson-high-dimensional-rulers/) | The leading factor $`c_d/2^{d/2}`$ tends to $`\sqrt 2`$ with exponentially small error. The lower bound allows arbitrary real marks. | ⬜ Not formalized | [Proof](results/eriksson-high-dimensional-rulers/PROOF.md) · [Gap](results/eriksson-high-dimensional-rulers/gap.md) · [Review](results/eriksson-high-dimensional-rulers/REVIEW.md) · [Checks](results/eriksson-high-dimensional-rulers/verify.py) |
+| [Eriksson’s high-dimensional sparse-ruler conjecture](results/eriksson-high-dimensional-rulers/) | The leading factor $`c_d/2^{d/2}`$ tends to $`\sqrt 2`$ with exponentially small error. The lower bound allows arbitrary real marks. For restricted rulers the first two normalized constants satisfy α₂² > 1.22 > α₁². | ⬜ Not formalized | [Proof](results/eriksson-high-dimensional-rulers/PROOF.md) · [Planar theorem](results/eriksson-high-dimensional-rulers/PLANAR.md) · [Gap](results/eriksson-high-dimensional-rulers/gap.md) · [Review](results/eriksson-high-dimensional-rulers/REVIEW.md) · [Checks](results/eriksson-high-dimensional-rulers/verify.py) |
 
 ## Dense color-critical graphs
 

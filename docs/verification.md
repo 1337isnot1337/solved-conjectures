@@ -66,7 +66,7 @@ python3 scripts/verify_lean_target.py \
 
 ## Eriksson’s high-dimensional sparse-ruler conjecture
 
-Run `python3 results/eriksson-high-dimensional-rulers/verify.py` for exact finite checks of the small grids, representative graphs, cyclic lifts and rational constants. The [written proof](../results/eriksson-high-dimensional-rulers/PROOF.md) establishes the general inequalities. See the [verification record](../results/eriksson-high-dimensional-rulers/REVIEW.md) for the tested ranges and the separate dependency of the supplementary bound.
+Run `python3 results/eriksson-high-dimensional-rulers/verify.py` for exact checks of the small grids, representative graphs, cyclic lifts and [planar contour estimates](../results/eriksson-high-dimensional-rulers/PLANAR.md). The [written proof](../results/eriksson-high-dimensional-rulers/PROOF.md) establishes the general inequalities. See the [verification record](../results/eriksson-high-dimensional-rulers/REVIEW.md) for the tested ranges and the separate dependency of the supplementary bound.
 
 ## Erdős’s nine-color critical graph conjecture
 
