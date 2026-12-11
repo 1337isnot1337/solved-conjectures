@@ -1,6 +1,6 @@
 # A logarithmic packing gain for triangle-free guests
 
-**Written proof candidate, 11 December 2026.** This addresses the last question in [Allen, Böttcher, Skokan and Sudakov, Section 7, arXiv:2607.17808v2](https://arxiv.org/pdf/2607.17808v2#page=16). It has no independent review or Lean verification.
+**Written proof, 11 December 2026.** This addresses the last question in [Allen, Böttcher, Skokan and Sudakov, Section 7, arXiv:2607.17808v2](https://arxiv.org/pdf/2607.17808v2#page=16). See the [self-audit](AUDIT.md) and [source record](SOURCES.md). It has no independent review or Lean verification.
 
 **Theorem.** For every sufficiently large integer $d$ and every integer $n\ge 2d^5$, let $H$ and $F$ be simple graphs of order $n$. If $H$ is triangle-free, $\Delta(H)\le d$, and
 
@@ -129,7 +129,7 @@ Again omit the cutoffs. For each neighbor $y$, let $v_y$ be its inner sum in $u_
 \le 1+\frac{\theta v_y}{(1-\theta)^2}.
 ```
 
-As $u_{xik}\le L$ and $\theta L=o(1)$, multiplying gives at most $1+2\theta u_{xik}$. The proposal of $x$ is independent of both survival events. If $x$ proposes, rejection costs at most $\theta^2(1+L)$ in unconditional probability. Subtracting the contribution from acceptance gives the bound, since $P_{xi}P_{xk}\ge (1-\theta L)^2$.
+As $u_{xik}\le L$ and $\theta L=o(1)$, multiplying gives at most $1+2\theta u_{xik}$. The proposal of $x$ is independent of both survival events. If $x$ proposes, rejection costs at most $\theta^2(1+L)$ in unconditional probability. Explicitly, the normalized contribution from no proposal is at most $(1-\theta)(1+2\theta u_{xik})$ and the normalized contribution from rejection is $O(\theta^2L)$, since $P_{xi}P_{xk}\ge (1-\theta L)^2$.
 
 ## 5. Statistics and their recurrences
 
