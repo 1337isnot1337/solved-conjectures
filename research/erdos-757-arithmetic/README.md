@@ -1,12 +1,18 @@
-# Erdős 757 via correlated endpoint choices
+# Erdős 757 via the graph of endpoints
 
 [Issue 1345](https://github.com/1337isnot1337/solved-conjectures/issues/1345#issuecomment-7632521750) · 11 December 2026 · partial result, self-checked draft. The universal constant remains open.
 
 A finite set of reals is a $(4,5)$-set if every four of its points determine at least five positive distances. [Erdős 757](https://www.erdosproblems.com/757) asks for the greatest $c$ guaranteeing a Sidon subset of size at least $c n$ in every such set of size $n$. A Sidon set has distinct sums of unordered pairs, including repeated summands. The [known interval](https://teorth.github.io/optimizationproblems/constants/5b.html) is $8/15 \le c \le 5/9$.
 
-For each nonconstant three-term progression, join its **two ends** and label this edge by its centre. Write $G$ for this graph. The following result uses a random choice of **one** end per label. In a short stretch of $G$, the choices tend to alternate. This creates points chosen twice and points never chosen. Three rounds of a deterministic rule then give a cover.
+For each nonconstant three-term progression, join its **two ends** and label this edge by its centre. Write $G$ for this graph. There are two sufficient conditions for the $5/9$ bound here.
 
-## Bound
+## Three classes
+
+Suppose $G$ has maximum degree two. Assign grades modulo three to the points so that the ends of each progression both have grade one more than its centre. Let $o$ count the odd cycles, $p$ the paths with an odd number of points including isolates, and $z$ the isolates. The [exchange proof](grading.md) gives a Sidon subset of size at least $(5n+p+z-o)/9$. In particular, $5n/9$ holds if $o$ is at most $p+z$. The [width-ten example](layers.md) can fail the next test at every point. Run `python3 grading_check.py` for the small graph and integer checks.
+
+## Correlated choices
+
+The second result uses a random choice of **one** end per label. In a short stretch of $G$, the choices tend to alternate. This creates points chosen twice and points never chosen. Three rounds of a deterministic rule then give a cover.
 
 Suppose $G$ has maximum degree at most two. The [switching proof](switching.md) defines a local test at a point. It examines the point, the labels of its two incident edges, and the two labels at each of those points. All seven points must have degree two, with separated windows of edges in $G$. Let $b$ count the points failing the test, $z$ the isolated points, and $\mathcal O$ the odd cycles of $G$ of length less than 32. Then the largest Sidon subset has size at least
 

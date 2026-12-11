@@ -1,6 +1,6 @@
 # Scope and prior work
 
-Screened 11 December 2026 for [issue 1345](https://github.com/1337isnot1337/solved-conjectures/issues/1345). The exact target is the uniform constant for real $(4,5)$-sets. The [switching bound](switching.md) is conditional on a local graph test. It does not narrow the unconditional interval.
+Screened 11 December 2026 for [issue 1345](https://github.com/1337isnot1337/solved-conjectures/issues/1345). The exact target is the uniform constant for real $(4,5)$-sets. The [switching bound](switching.md) is conditional on a local graph test. The [exchange bound](grading.md) instead requires a cyclic grading. Neither narrows the unconditional interval.
 
 ## Statement and comparison
 
@@ -14,3 +14,5 @@ Screened 11 December 2026 for [issue 1345](https://github.com/1337isnot1337/solv
 I checked the [forum](https://www.erdosproblems.com/forum/thread/757) and its proof-claims tab, the [formal statement](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/757.lean), research and publication catalogues, and open and closed issue and PR searches. The Ma–Tang random subset sum entry and the Gyárfás–Lehel tree packing notes concern different objects. Other routes are coordinated in the same issue.
 
 Search terms included the problem number, weak Sidon sets, Sidon subsets, five distinct differences, Gyárfás and Lehel, and 2602.23282. I screened DataCite records, arXiv, OpenAlex abstracts and citation results, Semantic Scholar, Hexagon, Palomar, aiXiv, Erdős Problem a Day, personal proof repositories, Principia source, and the Omega problem filenames and discussion. I also screened indices, repository trees or web results for Mathlib, Open Math Agents, Lee Marshall's releases, the OpenAI collection, graph-theory-AI, open-problems-catalog, count-ex-machina, MathDiscoveries, Wikipedia and social posts. This was a bounded search. Some GitHub trees were truncated, the Ulam URL returned 404 and a Ma homepage request timed out. No full resolution surfaced. These checks do not establish priority for the conditional result.
+
+For the graded case I also checked the Open Problems Lab notes for endpoint and layer arguments, the repository's matching and stability proofs, and web results on graded cubic triple systems and transversal bounds. The overlapping matching approach pairs residual triples after deleting stars. Here the moves act on paired midpoint labels in one grade, and the two-clique constraints encode edges in a second graph. The independent-set estimate in the last step is the elementary random-order proof of the Caro–Wei bound.

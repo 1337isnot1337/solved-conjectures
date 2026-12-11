@@ -28,3 +28,9 @@ There are $n=(L+1)N$ points and $LN=n-N$ progressions. The endpoint graph consis
 For a point at level $j\le L-3$, the next labels have offsets $0,-t_{j+1}$ in level $j+1$, separated by 40 steps of its cycle. The four labels two levels on have offsets $0,-40,-1600,-1640$ in units of $t_{j+3}$ in their cycle. All mutual cyclic distances there are at least 40. The windows of 32 edges are therefore disjoint, and the three groups lie in distinct layers. Exactly the last three layers fail the test.
 
 In the [bound](README.md) one has $b=3N$, $z=N$ and no short odd cycles. The resulting Sidon subset has size at least $9n/16+18N/64$. The simpler sufficient condition $b\le4n/45$ also holds once $L\ge33$.
+
+## Dense example for the deterministic bound
+
+Take instead an even width $N=2h$ with $h$ odd and at least five. Use step one in every layer. The grade of a point in layer $j$ is $-j$ modulo three. Each layer except the last is an even cycle, and the last consists of $N$ isolates. Thus the [three-class theorem](grading.md) gives at least $(5n+2N)/9$ Sidon points for every height. At width ten no point passes the seven-window test, even when the number of progressions divided by the number of points tends to one.
+
+To justify the same integer encoding, let $P$ be the cyclic shift matrix over the field of two elements. The scaled rows at level $j$ are those of $(I+P)^j$. The square $I+P^2$ acts on two cycles, each of odd length $h$. Its left kernel consists of the vectors constant on each cycle, and its row image consists of vectors summing to zero on each cycle. These spaces meet only at zero, so every positive power of the square has the same kernel. A row dependency for $(I+P)^j$ is also a dependency for a sufficiently high even power. Its support, if nonempty, has size at least $h$. This excludes all dependencies on at most four rows, which is all the pair-sum and progression arguments above require.
