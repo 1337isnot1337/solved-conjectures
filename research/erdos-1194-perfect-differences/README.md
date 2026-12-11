@@ -4,11 +4,23 @@ Research for [issue #1422](https://github.com/1337isnot1337/solved-conjectures/i
 
 The aim here is to determine the best uniform polynomial exponent for $`a_n`$. A power saving below three for one infinite set would already narrow the current gap. It would have to hold at **every** large difference. A sharp exponent may still leave logarithmic factors and the [monotone growth envelopes](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1194.lean) unresolved.
 
-## A result on nearby levels
+## Candidate power saving
 
-The [three field tests](nearby.md) give two endpoints per positive label of large enough size. At a level of $`k`$ digits, the endpoints fit within $`p^{2.75k}`$ for a fixed large prime $`p`$. Differences within the level are unique and they cannot coincide with differences within any other level at distance at most $`k/2000`$ below it. The same endpoints work for all the windows simultaneously. The key is to change the fields one at a time. All three products are needed within a level, but two common products suffice between levels.
+The [proposed proof](proof.md) constructs a single perfect difference set with
 
-**Open gap.** This construction does not rule out equal differences between distant levels or address all differences involving endpoints from different levels. In particular it does not give a perfect difference set. A potential alteration would delete the labels involved in distant conflicts and supply new pairs for them. This needs a power saving in the number of affected labels and control of future conflicts with the replacements.
+```math
+a_n\ll n^{2.9999}
+```
+
+for all positive $`n`$. The exponent saving is $`1/10000`$. This would be partial progress on the original problem. It would give a polynomial improvement over the prior uniform upper bound and would leave a gap above the lower exponent two.
+
+1. [Construction and proof](proof.md) reduces the theorem to a primary family of pairs and gives the placement of all replacements.
+2. [Field tests](codes.md) protect differences from pairs of nearby levels, changing one of three tests at a time.
+3. [Counting](counts.md) uses independent isomorphisms on the fields, together with bounds on exceptional projections, to discard a small fraction of labels. A separate estimate controls short differences contributed by **all future levels**. This is what allows the discarded labels to be represented without a cascade of further deletions.
+
+The [preliminary lemma](nearby.md) illustrates the staggered tests with simpler coordinate projections. It has its own constants and is not required for the proof above.
+
+The argument is a candidate under direct audit. No independent review or Lean verification has occurred.
 
 ## Source check, 11 December 2026
 
@@ -16,5 +28,3 @@ The [three field tests](nearby.md) give two endpoints per positive label of larg
 - The construction of [Schulze and collaborators](https://github.com/schulzee/erdos1194-upper-bound), also [registered in Palomar](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000073), gives $`O(n^3/\log n)`$ for every $`n\ge2`$. This answers [Cilleruelo and Nathanson, Problem 1](https://arxiv.org/pdf/math/0609244#page=9) on the smaller endpoint. Their question asks only for little-oh of the cubic bound. The [notes on the exponent gap](https://github.com/schulzee/erdos1194-upper-bound/blob/main/notes/exponent-gap.md) include the quadratic checkpoint result, the construction using discrete logarithms in Section 6 and the difficulties with deletion and repair in Section 8. The argument here uses signed digits and overlapping quadratic maps instead.
 - The counting function of a dense set with prescribed differences and the positions of the endpoints for small differences are separate questions. See [Cilleruelo and Nathanson](https://arxiv.org/abs/math/0609244), [the 2026 paper on prescribed multiplicities](https://arxiv.org/abs/2610.27786), and the [computational work on greedy sets](https://github.com/memoatwit/erdos_1194). A cyclic perfect difference set has a different ambient group.
 - Screening included the original and later papers, Semantic Scholar citation lists for the 1980 survey and the 2008 paper, arXiv, the problem, discussion and claims pages, aiXiv and Erdős Problem a Day, DataCite including repository deposits, Hexagon and Palomar, formal-conjectures and its pull requests, Mathlib, personal proof repositories, Omega, Principia, Lee Marshall, open-math-agents, Justin Sun Prize, mathdiscoveries, the OpenAI math and graph project catalogues, and both local project branches and GitHub issues and PRs. I found no matching uniform power saving in this bounded search. OpenAlex rate limits, unavailable author links, restrictions on social and Wikipedia access and incomplete catalogue indexing limit the search. Missing hits cannot establish priority.
-
-This is a working note. The proof has had direct checks only, without independent review or Lean verification.
