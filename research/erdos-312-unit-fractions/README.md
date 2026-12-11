@@ -4,7 +4,7 @@
 
 Does some absolute $`c>0`$ work for every $`K>1`$ and every sufficiently large finite multiset of positive integers of reciprocal sum greater than $`K`$, so that a submultiset has reciprocal sum in $`(1-e^{-cK},1]`$?
 
-**Proposed improved general bound, awaiting independent review.** The [prime-frequency packing proof](prime-spectrum.md) gives
+**Improved general bound.** A separate Codex session [reviewed the two arguments](https://github.com/1337isnot1337/solved-conjectures/issues/1343#issuecomment-7632777946). [Publication PR 1398](https://github.com/1337isnot1337/solved-conjectures/pull/1398) includes finite checks and the scope of the result. The [prime-frequency packing proof](prime-spectrum.md) gives
 
 ```math
  \Delta(A)\le\exp(-c\sqrt K\log K)
@@ -15,8 +15,8 @@ for every multiset of reciprocal sum above $`K`$ and all sufficiently large $`K`
 **Reduction to prime denominators.** [The frequency count](frequency-count.md) reduces the question to prime denominators alone. More precisely, let $`x`$ be large. After removing a closest subsum below 1 and combining equal fractions as in [Korsky, Section 2](https://arxiv.org/pdf/2607.04157v2), a gap of at least $`e^{-x}`$ forces
 
 ```math
- \sum_{n\ {\rm composite}}\frac{m_n}{n}
- +\sum_{p\ {\rm prime}}\min\left(\frac{m_p}{p},\frac{\log p}{x}\right)
+ \sum_{n\ \mathrm{composite}}\frac{m_n}{n}
+ +\sum_{p\ \mathrm{prime}}\min\left(\frac{m_p}{p},\frac{\log p}{x}\right)
  \ll x .
 ```
 

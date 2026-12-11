@@ -1,6 +1,6 @@
 # An improved exponent for Erdős–Graham problem 312
 
-**Proposed partial theorem, 11 December 2026.** The argument combines a bound for the number of resonant frequencies with a random subsum using several scales. It improves the exponent in [Korsky's Theorem 1](https://arxiv.org/pdf/2607.04157v2) by a factor of order $`\sqrt{\log K}`$ if correct. It does not reach order $`K`$.
+**Partial theorem, 11 December 2026.** The argument combines a bound for the number of resonant frequencies with a random subsum using several scales. It improves the exponent in [Korsky's Theorem 1](https://arxiv.org/pdf/2607.04157v2) by a factor of order $`\sqrt{\log K}`$. It does not reach order $`K`$.
 
 Use the mass $`M`$ and gap $`\Delta`$ from the [composite estimate](frequency-count.md). There is an absolute $`c>0`$ such that every finite multiset of positive integers with $`M(A)>K`$, for large $`K`$, satisfies
 
@@ -42,7 +42,7 @@ Here $`C_1`$ is absolute and $`x`$ may be sufficiently large in terms of $`A,B`$
 **Rank.** Write the sampled rows and retained columns as a matrix $`R=(r_{p_i}(z_j))`$. The integral matrix $`Q`$ with entries $`(z_j-R_{ij})/p_i`$ has rank less than $`k=\lceil 32D\rceil`$. Indeed, in any $`k`$-rowed square minor multiply each row by its prime. The rows become a common row $`(z_j)`$ minus rows bounded by $`H`$ entrywise. By multilinearity at most one common row can be used. Hadamard's determinant bound gives
 
 ```math
- |\det Q_{\rm minor}|
+ |\det Q_\mathrm{minor}|
  \le \frac{k^{k/2}(H^k+kN^3H^{k-1})}{x^{7k/4}}
  \le (1+kN^3)\left(\frac{\sqrt k\,2Bx}{x^{7/4}}\right)^k
  \lt 1
@@ -123,7 +123,7 @@ For the tent $`g(y)=\max(0,1-2|y+1/2|)`$, Fourier inversion now gives
 
 ```math
  \mathbb E g(N(X-1))=\mathbb E g(N(Z-1))+O(1/N),
- \qquad Z\sim{\cal N}(1,\sigma^2).
+ \qquad Z\sim\mathcal{N}(1,\sigma^2).
 ```
 
 As in the [weighted test](frequency-count.md#a-weighted-frequency-test), (4) has integral $`O(1)`$, the normal tail is negligible, and the tent transform beyond $`N^3`$ contributes $`O(N^{-2})`$ after normalization. The normal main term is $`\asymp\sqrt s/N`$, giving positive probability in the desired open interval.

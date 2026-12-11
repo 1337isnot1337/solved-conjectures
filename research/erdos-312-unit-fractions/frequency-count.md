@@ -1,6 +1,6 @@
 # The composite denominators in Erdős–Graham problem 312
 
-**Research proof, 11 December 2026.** This is a reduction. The bound for unrestricted prime multiplicities is open here.
+**Reduction, 11 December 2026.** This is a reduction. The bound for unrestricted prime multiplicities is open here.
 
 For a finite multiset $`A`$ of positive integers write
 
@@ -16,8 +16,8 @@ Subsets respect multiplicities. Write $`P^-(n)`$ and $`P^+(n)`$ for the least an
 Let $`x`$ be sufficiently large, set $`N=e^x`$, and suppose that the multiset $`C`$ has distinct denominator support in $`[2,N)`$ with multiplicities $`1\le m_n\le P^-(n)`$. If no subsum lies in $`(1-1/N,1]`$, then
 
 ```math
- \sum_{n\ {\rm composite}}\frac{m_n}{n}
- +\sum_{p\ {\rm prime}}\min\left(\frac{m_p}{p},\frac{\log p}{x}\right)
+ \sum_{n\ \mathrm{composite}}\frac{m_n}{n}
+ +\sum_{p\ \mathrm{prime}}\min\left(\frac{m_p}{p},\frac{\log p}{x}\right)
  \ll x . \tag{1}
 ```
 
@@ -33,7 +33,7 @@ Take $`x=\max(x_0,\log(1/\Delta(A)))`$, with $`x_0`$ a sufficiently large absolu
 
 ```math
  M(A)\le 1+O(x)+
- \sum_{\substack{p\ {\rm prime}\\m_p/p>(\log p)/x}}\frac{m_p}{p}.
+ \sum_{\substack{p\ \mathrm{prime}\\m_p/p>(\log p)/x}}\frac{m_p}{p}.
  \tag{2}
 ```
 
@@ -55,7 +55,7 @@ where $`E`$ is a subset of the support. Give its members weights $`0<w_n\le1`$ a
 ```math
  W\le 8\ell\max_{n\in E}w_n
  +2\sup_{\eta\ell/(2\pi)\le z\le N^3/(2\pi)}
- \sum_{\substack{n\in E\\ {\rm dist}(z,n\mathbb Z)\le R}} w_n .
+ \sum_{\substack{n\in E\\ \mathrm{dist}(z,n\mathbb Z)\le R}} w_n .
  \tag{3}
 ```
 
@@ -68,7 +68,7 @@ The empty case is understood to have zero mass. Choose $`B`$ after $`A_0,\eta`$ 
  G=\sum_{n\in E}w_n r_n/n,\qquad \theta_n=2w_n/G .
 ```
 
-Then $`W/(2\ell)\le G\le W/\ell`$, $`\theta_n\le1/2`$ and $`2\ell\le\sum\theta_n\le4\ell`$. Independently for each denominator, with probability $`\theta_n`$ use a uniformly chosen number of copies from $`0,\ldots,r_n`$ and otherwise use none. The sum $`X=\sum Y_n`$ has mean 1. Each summand is bounded by $`1/\ell`$. Its variance is between $`\theta_n(r_n/n)^2/8`$ and $`\theta_n(r_n/n)^2`$, by conditioning on activation. Thus $`\sigma^2={\rm Var}(X)\asymp1/\ell`$.
+Then $`W/(2\ell)\le G\le W/\ell`$, $`\theta_n\le1/2`$ and $`2\ell\le\sum\theta_n\le4\ell`$. Independently for each denominator, with probability $`\theta_n`$ use a uniformly chosen number of copies from $`0,\ldots,r_n`$ and otherwise use none. The sum $`X=\sum Y_n`$ has mean 1. Each summand is bounded by $`1/\ell`$. Its variance is between $`\theta_n(r_n/n)^2/8`$ and $`\theta_n(r_n/n)^2`$, by conditioning on activation. Thus $`\sigma^2=\mathrm{Var}(X)\asymp1/\ell`$.
 
 Write $`\psi(t)=\mathbb E e^{it(X-1)}`$. For $`|t|\le\eta\ell`$,
 
@@ -80,7 +80,7 @@ Write $`\psi(t)=\mathbb E e^{it(X-1)}`$. For $`|t|\le\eta\ell`$,
 
 Indeed, a centered summand with variance $`v_n`$ has third absolute moment at most $`v_n/\ell`$. Its characteristic function is $`1-v_nt^2/2+O(v_n|t|^3/\ell)`$. Since $`v_n\le1/\ell^2`$, taking the logarithm preserves this error for small fixed $`\eta`$. Summing gives a remainder $`O(\sigma^2|t|^3/\ell)`$, bounded in modulus by $`\sigma^2t^2/4`$ on reducing $`\eta`$. Exponentiation gives (4).
 
-For $`\eta\ell\le |t|\le N^3`$ set $`z=|t|/(2\pi)`$ and $`d_n={\rm dist}(z,n\mathbb Z)`$. The modulus of the factor from $`n`$ is at most
+For $`\eta\ell\le |t|\le N^3`$ set $`z=|t|/(2\pi)`$ and $`d_n=\mathrm{dist}(z,n\mathbb Z)`$. The modulus of the factor from $`n`$ is at most
 
 ```math
  \exp\left(-c_2\theta_n\min(1,d_n^2/\ell^2)\right).
