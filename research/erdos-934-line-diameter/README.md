@@ -1,6 +1,6 @@
 # The limiting constant in the edge-distance problem
 
-[Issue #1357](https://github.com/1337isnot1337/solved-conjectures/issues/1357) · [Erdős #934](https://www.erdosproblems.com/934) · [Sources and open questions](SOURCES.md) · [Strict upper bound](GAP.md) · [Checks](check.py)
+[Issue #1357](https://github.com/1337isnot1337/solved-conjectures/issues/1357) · [Erdős #934](https://www.erdosproblems.com/934) · [Sources and open questions](SOURCES.md) · [Strict upper bound](GAP.md) · [Marked edges](MARKED.md) · [Checks](check.py)
 
 **Research result, 11 December 2026.** The leading constant exists at every fixed line graph diameter. It is the supremum over finite examples, with no loss in passing to large degree. Its numerical determination remains open in the cases under investigation. This is a written argument without external review or Lean verification.
 

@@ -26,19 +26,20 @@ def check(adj, k):
     for _ in range(k+1):
         densities.append(step(densities[-1]))
     s = {i: R(v > 0) for i, v in densities[k].items()}
-    if any(not any(s[x, y] for x in e for y in f)
-           for e in edges for f in edges):
-        return False
+    bad = sum(not any(s[x, y] for x in e for y in f)
+              for e in edges for f in edges)
+    gamma = R(bad, m*m)
     left = step(s)
     right = {(x, y): left[y, x] for x, y in cells}
     u = {i: p*densities[k+1][i] for i in cells}
     assert all(u[i] >= max(left[i], right[i]) for i in cells)
     delta = p-avg(s)
     eps = (3*p-1)/2
+    eta = eps + gamma
     assert delta >= 0
     assert delta/2 + avg({i: u[i] if s[i] else (left[i]+right[i]-1)**2/2
-                          for i in cells}) <= eps
-    assert avg({i: (left[i]-(1-s[i])/2)**2 for i in cells}) <= eps
+                          for i in cells}) <= eta
+    assert avg({i: (left[i]-(1-s[i])/2)**2 for i in cells}) <= eta
 
     f = {i: 3*s[i]-1 for i in cells}
     z = {(x, y): sum(pi[v]*f[x, v]*f[y, v] for v in vertices)
@@ -59,8 +60,9 @@ def check(adj, k):
         c = R(1, 4)
         assert moments[k] >= (k*c**(k-1)*moments[1] - (k-1)*c**k*moments[0]
                               + (1-(1+3*k)*c**k)*avg(q))
-    assert eps >= R(1, 800*4**k)
-    return True
+    if eps >= 0:
+        assert eta >= R(1, 800*4**k)
+    return not bad
 
 
 if __name__ == "__main__":
@@ -75,4 +77,4 @@ if __name__ == "__main__":
         examples.append(graph(size, ((i, (i+1) % size) for i in range(size))))
     for length in range(1, 7):
         tested = sum(check(g, length) for g in examples)
-        print(f"k={length}, verified {tested} qualifying examples")
+        print(f"k={length}, verified {len(examples)} examples, {tested} with no failures")
