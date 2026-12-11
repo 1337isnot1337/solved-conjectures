@@ -239,7 +239,7 @@ See [the scope notes](CONTENTS.md#precise-scope) and each result's proof for hyp
 
 Sources are linked in the [catalogue](CONTENTS.md#primary-sources) and individual proofs.
 
-## Sponsors
+## GitHub Sponsors
 
 <!-- SPONSORS:START -->
 <p align="center">
