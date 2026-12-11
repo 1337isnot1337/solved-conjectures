@@ -14,3 +14,5 @@ The goal is the same inequality **without** the factor $(\log\log t)^{2(s-1)}$. 
 The candidate uses the ordered flag construction of Bradač and the entropy and geometric methods of OpenAI. It replaces an all-vertices success requirement in a moment calculation by repairing an exceptional set. It then uses two overlapping partitions, a joint information inequality for all sampled positions, and a balanced tree of geometric tests. These changes permit a number of rounds growing with $t$ while losing only a small total fraction of the selected flags.
 
 This package is a written derivation with a self-audit. There is no independent mathematical review or Lean verification of the change of parameters. Do not count it as a resolution of the constant-factor problem or of any of the earlier numbered Erdős questions.
+
+An [auxiliary line-count argument](high-hit.md) addresses a separate obstacle in dimension three. It applies even when a target has no known rank or marginal bounds.
