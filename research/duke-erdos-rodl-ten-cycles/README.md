@@ -1,8 +1,13 @@
 # Duke, Erdős and Rödl’s ten-cycle problem
 
-**Affirmative answer through the square-root threshold.** For every fixed $`0\lt\beta\le1/2`$ and $`m=\lceil n^{2-\beta}\rceil`$, the largest guaranteed size of a subgraph with all its edge pairs on internal cycles of length at most ten has order $`n^{2-2\beta}`$. We can put incident edges on cycles of length at most six. See the [proof](positive.md), the [finite tests](check.py) and [issue #1484](https://github.com/1337isnot1337/solved-conjectures/issues/1484).
+**The threshold for the quadratic guarantee is exactly $`\beta=1/2`$, with equality on the positive side.** Let $`m=\lceil n^{2-\beta}\rceil`$ for a fixed $`0\lt\beta\lt1`$ and put $`d=m/n`$. In an $`n`$-vertex simple graph with $`m`$ edges, how many edges can always be kept if each two of the retained edges must lie together on a simple cycle of length at most ten consisting entirely of retained edges?
 
-The open interval $`1/3\lt\beta\lt1/2`$ in the original density range is the main new positive case. The argument includes equality at $`1/2`$. It also handles the floor convention and arbitrary edge counts with $`m\ge0.99n^{3/2}`$. In view of the [obstruction at length eight](https://github.com/1337isnot1337/solved-conjectures/blob/64684c3a34f5c08d4012df7aaaae50803b18bdf3/research/fox-sudakov-eight-cycles/polynomial.md), ten is the **minimum** length giving the quadratic guarantee throughout $`1/3\lt\beta\le1/2`$. The obstructing graphs there are bipartite, so allowing nine does not help.
+* When $`0\lt\beta\le1/2`$, the [two-center argument](positive.md) gives $`\Omega(d^2)`$ edges. We can also require that incident pairs lie on cycles of length at most **six**. Disjoint dense components show the order is sharp.
+* When $`1/2\lt\beta\lt1`$, the [sampled incidence construction](negative.md) gives a power loss. Even a 2-connected subgraph of diameter at most five has only $`O_\beta(d^2 n^{-\eta})`$ edges for some $`\eta=\eta(\beta)>0`$ in these examples.
+
+The proofs include the floor convention. Since every subgraph with the common-cycle property and at least two edges is 2-connected of diameter at most five after removing isolated vertices, the threshold is the same for this weaker requirement. The optimal order below square-root degree is not determined here.
+
+This answers the proposed replacement of twelve by ten in [Duke, Erdős and Rödl’s Theorem 2](https://users.renyi.hu/~p_erdos/1984-09.pdf#page=4) throughout the density range of their argument and locates the exact limit of that conclusion. In view of the [obstruction at length eight](https://github.com/1337isnot1337/solved-conjectures/blob/64684c3a34f5c08d4012df7aaaae50803b18bdf3/research/fox-sudakov-eight-cycles/polynomial.md), ten is the **minimum** length giving the quadratic guarantee throughout $`1/3\lt\beta\le1/2`$. The obstructing graphs there are bipartite, so allowing nine does not help.
 
 ## Problem and prior work
 
@@ -20,4 +25,6 @@ The routing argument uses only the retained edges. It checks incident pairs at e
 
 The [script](check.py) enumerates all graphs satisfying the routing hypotheses with one to five vertices on each side, up to relabelling that fixes the two centers. It constructs simple cycles independently by depth-first search. It also exhausts the possible internal conflict choices induced by a total ordering on five vertices. These checks supplement the proof and do not replace the path counts or the averaging argument.
 
-This is a written proof with author checks, without independent review, Lean verification or peer review. Cinna Davis directed the project. OpenAI Codex developed the proof and tests.
+For the converse we adapt the [Erdős–Frankl–Rödl line construction](https://www.renyi.hu/~p_erdos/1986-17.pdf) to growing line sizes and independently sample its lines. The [incidence tests](incidence.py) check 240 digit-sphere lines, every nonempty subfamily of a small 12-line example, a three-group cut vertex and a deliberately introduced triangle. The separation proof needs one left vertex per line. Only points are duplicated. All connectors used in the heavy-point argument must lie in the selected family. Discarding the requirement of an internal witness would invalidate that step.
+
+These are written proofs with author checks, without independent review, Lean verification or peer review. Cinna Davis directed the project. OpenAI Codex developed the proofs and tests.
