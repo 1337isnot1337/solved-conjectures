@@ -16,7 +16,13 @@ if $`P`$ lies in the zero set of a nonzero real polynomial of degree $`D\ge 1`$.
 
 The key step is to find one branch of a possible point on the unit circle that coalesces with an unused branch while the other two chosen points vary regularly. An additive description of the three parameters cannot survive this degeneration. For a nonlinear component other than a circle, permutation of the branches lets us choose which sheets coalesce.
 
-The proof combines the [Raz–Sharir–de Zeeuw theorem](https://arxiv.org/pdf/1504.05012#page=2) with the [real estimate of Solymosi and Zahl](https://arxiv.org/pdf/2211.13294#page=2). It is a written candidate awaiting independent mathematical review. No computer search, formal proof, external refereeing or priority certification is claimed.
+The proof combines the [Raz–Sharir–de Zeeuw theorem](https://arxiv.org/pdf/1504.05012#page=2) with the [real estimate of Solymosi and Zahl](https://arxiv.org/pdf/2211.13294#page=2). An [independent internal review](https://github.com/1337isnot1337/solved-conjectures/issues/1355#issuecomment-7632949789) found no blocking error in this proof.
+
+## Only two sites need be constrained
+
+The [second argument](TWO-SITES.md) gives $`O_{D,\epsilon}(n^{15/8+\epsilon})`$ distinct circles if each circle has a witness with two sites on bounded-degree supports and an arbitrary third site. For two free sites $`p,p'`$ we compare witnesses sharing one supported site. The other two supported sites trace a plane curve. Keeping that curve fixed under a motion of $`p,p'`$ is obstructed by antipodal positions on the unit circles.
+
+This extension is a written research candidate. It has not yet had independent mathematical review. Neither result has been formally verified or externally refereed.
 
 ## What remains
 

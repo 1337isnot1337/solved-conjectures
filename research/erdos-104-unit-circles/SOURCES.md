@@ -4,7 +4,7 @@
 
 [Erdős, *Some Problems on Elementary Geometry* (1975), printed p. 2, display (2)](https://users.renyi.hu/~p_erdos/1975-41.pdf#page=1) asks about the maximum number of distinct unit circles determined by triples. The scan separates the general-position modification from the unrestricted question. [Bloom's catalogue](https://www.erdosproblems.com/104) and its [discussion](https://www.erdosproblems.com/forum/thread/104) distinguish the subquadratic problem from the stronger question of an upper bound of order $`n^{3/2}`$. See also the [1983 account by Erdős](https://www.renyi.hu/~p_erdos/1983-15.pdf#page=18). The [Elekes construction](https://erdosproblems.ai/problems/104) already yields order $`n^{3/2}`$. A general subquadratic upper bound would separate unit circles from straight lines for triple intersections, even without designated points or any restriction on the centers.
 
-The proof here concerns sites on **an arbitrary algebraic support of bounded degree**. It also yields a condition on the number of curves needed to cover almost all the sites. The full problem allows arbitrary sites. Counting all triples on each circle instead of counting each circle once gives a different extremal problem.
+The first proof concerns sites on **an arbitrary algebraic support of bounded degree**. The second allows one of the three sites to be completely free. It also yields a condition on the number of curves needed to cover almost all the sites. The full problem allows arbitrary sites. Counting all triples on each circle instead of counting each circle once gives a different extremal problem.
 
 ## What is used
 
@@ -25,3 +25,11 @@ The bounded external search used variants of these terms, equal radii, concurren
 * Searched Omega issues, PRs, indexed problem paths and research listings, Principia MathDB and archived TeX, Lee Marshall's releases and result paths, Mathlib, personal GitHub repositories, OpenAI's manuscript index, mathdiscoveries.org, the two graph-theory-AI catalogues, the 10m-u and count-ex-machina catalogues and the Wikipedia solved list. Some recursive GitHub path listings were truncated, including Omega and Open Math Agents, so targeted searches supplemented them. Ulam's problem PDF and the Erdős Problem a Day report URLs returned 404. OpenAlex rate-limited searches and the citation request. Indexed searches and direct paper reads cannot exclude unpublished or unindexed work.
 
 I found no matching proof of either the unrestricted statement or the uniform bounded-degree result in this screen. This records a search boundary, with no claim of exhaustive priority.
+
+## Two-site extension
+
+[Sharir and Zahl, *Cutting Algebraic Curves into Pseudo-segments and Applications*, Definition 3.1 and Theorem 1.3, pp. 13–14](https://arxiv.org/pdf/1604.07877#page=13) use a bounded-complexity projective coefficient family, with no shared irreducible components among the input curves. The [trace argument](TWO-SITES.md) verifies these hypotheses with family dimension four. The family dimension does not by itself bound repetitions. The generic irreducibility and antipodal argument supply that separate step.
+
+I extended the earlier search to two fixed points, arbitrary third families, algebraic supports and triple points of unit circles, including arXiv, the associated journal records, DataCite, Crossref, Hexagon and Palomar. OpenAlex again returned rate limits. [Raz, Sharir and Solymosi](https://arxiv.org/abs/1407.6625) use a designated point for each of the three families. In dual language that constrains all three sets of sites. I found no matching two-support theorem in this search.
+
+The arithmetic proof of the [power saving for planar unit distances](https://github.com/openai/math/tree/main/preprints/A-power-saving-for-planar-unit-distances-September-23-2026) was considered separately. Its estimates for many neighbors of a center do not apply directly when every center may have only three. Neither support theorem depends on that paper.
