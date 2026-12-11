@@ -8,7 +8,7 @@ For $`D\subset(0,\infty)`$, let $`G_d(D)`$ have vertex set $`\mathbb R^d`$ and e
  \chi_4(D)\ \ge\ 1+\frac{k+1}{24}.
 ```
 
-This disproves [Bukh's conjecture immediately before Theorem 22](https://arxiv.org/pdf/math/0703856#page=21). Restriction to a four-dimensional subspace gives the same obstruction in every larger dimension. The proof here does not decide the separate cases of dimensions two and three.
+This disproves [Bukh's conjecture immediately before Theorem 22](https://arxiv.org/pdf/math/0703856#page=21). Restriction to a four-dimensional subspace gives the same obstruction in every larger dimension. See also the [three-dimensional improvement](three.md) and the [finite proof](finite.md).
 
 The external rigidity input is [OpenAI, *The Euclidean plane is not five-colorable*, Theorem 2.3, September 23, 2026](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-Euclidean-plane-is-not-five-colorable-September-23-2026/build/sections/spectral.tex). It will be used only on individual copies of the **algebraic** plane. The forbidden lengths themselves are transcendental. The bridge between the two is a family of balanced signs.
 
