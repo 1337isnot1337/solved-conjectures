@@ -4,6 +4,8 @@
 
 Write $`r_S(n)`$ for the number of ordered pairs in $`S^2`$ summing to $`n`$ in the ambient group, including diagonal pairs.
 
+Two-sided finite results are known. See [MathLab, §5](https://hexagonmath.org/pdf/2612.01081v1#page=11) and the work of Cilleruelo, Vinuesa and Zumalacárregui credited there. Here we move the exceptional sum using the middle digit. This avoids adding random points to the plane and keeps every line intersection small for the later mixed estimate.
+
 ## Statement
 
 Let $`k,L\ge 2`$, $`s=L^2`$, and let $`p`$ be an odd prime with $`p\ge \max(10k,k^2)`$. There exists a set $`A`$ in the cycle of order $`M=p^2s`$ with
