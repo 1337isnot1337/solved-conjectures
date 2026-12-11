@@ -340,3 +340,20 @@ A nonzero selection whose trace has weight two cannot project to a forest (even 
 In particular a weight-two trace cannot use one row-port coordinate and one branch-port coordinate that are adjacent in $F$. If it did, the selected row port would also be the unique selected neighbor at that active branch port, and therefore receive both units of deficit, leaving degree one. The analogous restriction holds in the reverse direction with the coordinate roles exchanged.
 
 The dual-code statement uses MathLab's local parity projection, but adds the joint boundary pairing and the weight-two localization. The targeted source check did not locate this pairing in that work. No priority claim. The nonbipartite two-defect graphs and the six-distinct-columns case remain to be handled; neither is a resolution of the Erdős–Gyárfás conjecture.
+
+
+## 16:38 UTC: a two-defect output cannot be bipartized by one vertex or one edge
+
+**Partial, self-audited, independently unreviewed.** In the weight-two branch of the balanced six-port argument, the projected two-defect graph remains nonbipartite after deletion of any one vertex or one edge. If exactly two edge deletions make it bipartite, they are disjoint cubic–cubic edges, one inside each resulting color class, and the original ports are in opposite classes. The projected graph is not ruled out.
+
+Let $J$ be the connected simple dyadic-free projected graph from a weight-two trace, of order $m\le a$ and with exactly two ports (degree two), all other vertices cubic. Its degree sum $3m-2$ implies even $m$. Minimum degree two rules out $m\le2$; at $m=4$ this degree sequence would give $K_4$ minus an edge, with a four-cycle. Thus $m\ge6$.
+
+Use the earlier transfer statement: a cyclic subcubic bipartite comparison of order at most $|G|$ and total deficit at most five is impossible. Indeed, peel its vertices of degree at most one without losing the cycle; the remaining minimum-degree-two graph has at most five ports. A forest with $v\ge1$ vertices has total deficit at least $v+2$, including any isolated vertices.
+
+* Deleting one edge leaves $m$ vertices and total deficit four, hence preserves some cycle. If it made the graph bipartite, the transfer statement would apply.
+* Deleting a vertex of degree $d\in\{2,3\}$ leaves $m-1$ vertices and total deficit $2+2d-3$, at most five. Again there is a cycle because any forest on $m-1$ vertices has deficit at least $m+1\ge7$. So this deletion cannot yield a bipartite graph either.
+* Deleting two distinct edges leaves $m$ vertices and total deficit six, and a cycle since $m+2>6$. If this graph is bipartite, no vertex can have degree at most one: peeling even one would give a cyclic bipartite comparison with deficit at most five. Thus the deleted edges had four distinct cubic endpoints (a repeated cubic endpoint, or any endpoint already a port, would now have degree at most one). The resulting graph has degrees two and three, exactly six ports, and minimum degree two. Each connected component is a bipartite comparison to which the six-port lower bound applies. There can be only one component, and its port split is exactly three per side.
+
+In the resulting bipartition each deleted edge had its endpoints in the same class, since otherwise restoring that edge would make a single-edge deletion sufficient. If the two edges belonged to the same class, that class would have at least four ports. Thus one edge is in each class; the two deleted-edge endpoints per class leave one slot for an original port, so the two original ports have opposite colors.
+
+This applies to the nonbipartite two-defect output itself, without making it a subgraph of the original minimum counterexample. MathLab's binary suppression and two-defect framework supply the setup; the vertex/edge bipartization restrictions here follow from the six-port bound in this note. The targeted search did not locate these exact restrictions; no priority claim. In the rigid two-edge equality case the bipartite remainder is again a balanced six-port graph, so this is a constraint, not a descent that automatically terminates.
