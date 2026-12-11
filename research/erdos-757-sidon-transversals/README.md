@@ -104,3 +104,25 @@ n m tau admissible simultaneous paired-sizes
 11 10 4 19 9 [0, 2]
 20 19 8 345 186 [1, 3]
 ```
+
+## Counting the residual components
+
+The [second argument](residual.md) bounds the slack in the proposed
+inequality after maximizing the score and then the number of chosen stars.
+It separates contributions of odd components with at most 13 triples from
+the density term on the perfectly matched part. A 52-point integer example
+shows why the density term cannot simply be discarded. Run
+`python3 obstruction.py` for its arithmetic and incidence checks.
+
+For the catalogue test, download the [near-tight list](https://github.com/kyleglsn22-spec/open-problems-lab/blob/fe9f14889f/explorer/erdos757/tight/results/near_tight_classes.log.gz)
+and run `python3 residual.py near_tight_classes.log.gz`. The SHA-256 of the
+compressed input used here is
+`9ee89fd69e2a18b5d7832453392162145c3e4a7416edb5c637282c6f1f9d010f`.
+The [check](residual.py) uses every subcubic record irrespective of its
+realizability label. It recomputes the cover number and tests the count
+on all 10,186 optimizing choices across 2,180 records, and the orientation
+restrictions over 10,204 perfect matchings of their matched parts.
+In 79 records at least one choice meets the numerical sufficient condition.
+In 246 records at least one pairing gives an odd-edge component. No record
+in this sample has a residual cubic point at an optimizing choice, so
+the last incidence test in the proof is vacuous on this sample.

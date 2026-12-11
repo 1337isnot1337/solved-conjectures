@@ -38,7 +38,7 @@ can remove any prescribed point and some second point to obtain a paired set.
 
 The hypotheses need no additional forbidden configurations. They include
 the saturated subcubic progression systems with $`m=n-2`$ and also the
-auxiliary circuits in [Gilson, Case (A), `0](https://github.com/kyleglsn22-spec/open-problems-lab/blob/fe9f14889f/explorer/erdos757/aprime/CASEA.md).
+auxiliary circuits in [Gilson, Case (A), section 0](https://github.com/kyleglsn22-spec/open-problems-lab/blob/fe9f14889f/explorer/erdos757/aprime/CASEA.md).
 For the latter, $`n=9k+2`$ and $`m=9k+1`$. The question whether $`\tau\le 4k`$
 is exactly the search for $`k+1`$ points with a perfectly matchable remainder.
 
@@ -103,7 +103,7 @@ The result proves both assertions. $`\square`$
 
 ## Proof of Theorem 2
 
-We use [Gilson's star identity, `2](https://github.com/kyleglsn22-spec/open-problems-lab/blob/fe9f14889f/explorer/erdos757/aprime/STARS.md).
+We use [Gilson's star identity, section 2](https://github.com/kyleglsn22-spec/open-problems-lab/blob/fe9f14889f/explorer/erdos757/aprime/STARS.md).
 
 ```math
 m-2\tau(H)=\max_{I} \bigl(|I|-d(I)\bigr).
@@ -173,4 +173,4 @@ and the antecedents there. The point of the variant is the descent from a
 specified optimizer. Theorem 1 instead gives simultaneous assignments for
 arbitrary admissible sets under its density assumptions. The use of
 Gallai–Edmonds and incidence counts for Case (A) already appears in
-[Gilson, ``3.4–3.6](https://github.com/kyleglsn22-spec/open-problems-lab/blob/fe9f14889f/explorer/erdos757/aprime/CASEA.md).
+[Gilson, sections 3.4–3.6](https://github.com/kyleglsn22-spec/open-problems-lab/blob/fe9f14889f/explorer/erdos757/aprime/CASEA.md).
