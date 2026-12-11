@@ -20,6 +20,8 @@ jobs:
         run: |
           python3 results/erdos-1095-uniform-lcm/witnesses.py
           python3 results/erdos-1095-uniform-lcm/bridge.py
+      - name: Check symmetric repairs and consecutive-sum avoidance
+        run: python3 results/erdos-consecutive-reciprocal-growth/check_reciprocal_growth.py
       - name: Check Shiu's overlapping harmonic cancellation intervals
         run: python3 results/shiu-harmonic-denominators/check_example.py
       - name: Check Soukup equality relations on four-by-four shores
