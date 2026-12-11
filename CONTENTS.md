@@ -147,6 +147,12 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 | --- | --- | --- | --- |
 | [Erdős’s nine-color critical graph conjecture](results/erdos-917-critical-graphs/) | The maximum edge count in an n-vertex 9-critical graph has lower coefficient 2/5, exceeding the predicted 1/3. The construction works for every fixed k ≥ 7. The six-color problem remains separate. | ⬜ Not formalized | [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Sources and checks](results/erdos-917-critical-graphs/REVIEW.md) |
 
+## Additive decompositions of the squares
+
+| Problem | Result | Formalization | Evidence |
+| --- | --- | --- | --- |
+| [Erdős’s additive irreducibility conjecture for perturbed squares](results/erdos-perturbed-squares/) | Every nontrivial sumset differs from the squares through $X$ in at least $`(1-o(1))\sqrt X`$ places. The constant 1 is sharp. | Not formalized | [Proof](results/erdos-perturbed-squares/PROOF.md) · [Audit](results/erdos-perturbed-squares/REVIEW.md) · [Checks](results/erdos-perturbed-squares/check.py) |
+
 ## Erdős–Selfridge binomial coefficients
 
 | Result | Scope | Lean status | Evidence |

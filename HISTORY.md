@@ -4,6 +4,10 @@
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
 
+## 11 December 2026 — Erdős’s additive irreducibility conjecture for perturbed squares
+
+Erdős asked whether changing a vanishing proportion of the squares could produce a nontrivial sumset. A weighted count of distinct sums proves the sharp lower limit 1 for the number of changes through $X$ divided by $`\sqrt X`$. [Result](results/erdos-perturbed-squares/) · [Proof](results/erdos-perturbed-squares/PROOF.md) · [Self-review and prior work](results/erdos-perturbed-squares/REVIEW.md) · [Issue 428](https://github.com/1337isnot1337/solved-conjectures/issues/428).
+
 ## 8 December 2026 — Window moments for Erdős’s minimum overlap problem
 
 Records the reviewed reconstruction of a balanced profile from degree-two moment tables, with an explicit convergence rate, and the two-prefix exclusion for three published mixtures. The exact minimum-overlap constant remains open. [Proof and review](results/erdos-36-minimum-overlap/)
