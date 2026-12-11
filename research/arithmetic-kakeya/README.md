@@ -1,5 +1,6 @@
 # What the starting points must reveal about the steps
 
+[Proposed strict improvement of the Katz–Tao exponent](strict.md) uses a different argument. This draft is under verification. The full arithmetic Kakeya problem remains open.
 For each positive integer $`d\le N`$, choose an arbitrary integer $`a_d`$ and put
 
 ```math
