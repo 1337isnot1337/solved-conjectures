@@ -1,0 +1,57 @@
+# Scope and source screen
+
+Checked 11 December 2026 for [issue 1363](https://github.com/1337isnot1337/solved-conjectures/issues/1363).
+The target is all odd orders, including uniqueness. The problem originates
+on p. 143 of Erdős, Herzog and Piranian, *Metric properties of polynomials*
+(1958). [Bloom's problem record](https://www.erdosproblems.com/1045)
+uses ordered pairs. [Cambie, Decadt, Dong, Hu and Tang](https://arxiv.org/abs/2603.07088v1)
+state the odd-order question as Conjecture 4(i) and supply the diameter-endpoint
+fact in Lemma 6. Their even counterexamples rule out an all-parities
+regular-polygon answer.
+
+## Earlier results
+
+- [Boyang Hu's manuscript](https://github.com/Rogerhu12/Erdos1045/blob/278303faeaad3d74b9e6eac8a82e2fe51e390a28/paper/Erdos1045.pdf)
+  and [JSP submission 5580](https://github.com/TheJustinSunPrize/awards/pull/5580)
+  report the eventual perimeter and diameter theorems. The stated odd
+  threshold is $`2^{100000000}`$. I did not replay that Lean development.
+- [Efe Eren](https://doi.org/10.5281/zenodo.23730135) treats odd orders
+  through 15 by a window argument. The [order 17 paper](https://doi.org/10.5281/zenodo.24664002)
+  relies on that reduction. Other deposits concern [orders 6–9](https://doi.org/10.5281/zenodo.23433568)
+  or [local maximality](https://doi.org/10.5281/zenodo.24797805).
+  The [Open Math Agents estimate](https://github.com/lefttosolve2/open-math-agents/pull/9568)
+  gives Pommerenke's exponential factor, which is insufficient for the exact answer.
+- Classical mean-chord inequalities impose other normalizations.
+  [Lükő's paper](https://ems.press/content/serial-article-files/45469)
+  includes fixed sums of squared side lengths. Our comparison assumes
+  radial and angular hypotheses and uses the ordinary perimeter.
+
+## Search limits
+
+I looked for the problem number, the source identifiers, author combinations,
+products of distances, extremal discriminants, Fekete points and diameter-
+or perimeter-constrained polygons. The checks covered the
+[discussion](https://www.erdosproblems.com/forum/thread/1045) and
+[claims](https://www.erdosproblems.com/forum/thread/1045/proof-claims),
+the two project branches and issue and PR searches, arXiv, DataCite,
+Hexagon, Palomar, the [formal-conjectures proposal](https://github.com/google-deepmind/formal-conjectures/pull/8425),
+Mathlib and Open Math Agents paths, and the Justin Sun Prize, Omega and
+Principia records. I also screened the OpenAI index, mathdiscoveries,
+the graph-theory AI repositories, open-problems-catalog, count-ex-machina,
+aiXiv and Erdős Problem a Day. Some of these checks used cached indices and
+file paths, with no guarantee that the underlying text was indexed.
+The numbered Ulam and formal-conjectures direct file URLs returned 404.
+Semantic Scholar returned no citing papers for arXiv:2603.07088 and
+only that paper for [Sothanaphan's earlier lower bound](https://arxiv.org/abs/2512.14251).
+OpenAlex metadata agreed with these counts but the citation-list requests
+were rate-limited. I found no all-odd solution. Priority is unverified.
+
+## Checks on the argument
+
+The chain cost is homogeneous of degree one in the radii. The clipping
+step uses the mixed derivative with both arguments positive, including
+when two adjacent values agree. The factor $`k\tan(\pi/n)/\tan(k\pi/n)`$
+is strictly below one for $`1\lt k\lt n/2`$. At a half-turn the excess vanishes.
+The numerical cross-check tests the stronger inequality retaining this
+factor, along with random chains, including intermediate radii above and
+below the straight interpolation. It is a floating-point diagnostic.
