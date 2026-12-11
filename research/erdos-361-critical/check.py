@@ -100,7 +100,62 @@ def small_examples():
                 yield n, t, actual, eventual
 
 
+def check_inverse_range():
+    """Compare the predicted obstruction with all cyclic two-class choices."""
+    def prime(n):
+        return n >= 2 and all(n % i for i in range(2, isqrt(n) + 1))
+
+    cases = 0
+    for q in range(8, 129):
+        base = lcm(*range(1, q))
+        if base % q == 0:
+            continue
+        for s in (base, base * (q + 1), base * (q + 2), base * (q + 3)):
+            if s % q == 0:
+                continue
+            p = q
+            while not prime(p) or s % p == 0:
+                p += 1
+            predicted = max((q - 1) ** 2, (p - 1) * (2 * q - p))
+            # Work in units of 1/q. The target residues run through the
+            # multiples of gcd(s,d) as T varies, with the extra class 1.
+            best = (q - 1) ** 2
+            for d in range(q, 2 * q):
+                for j in range(gcd(s, d), d, gcd(s, d)):
+                    best = max(best, j * (2 * q - d))
+            assert best == predicted, (q, s, p, best, predicted)
+            cases += 1
+    return cases
+
+
+def check_three_classes():
+    """Exhaust the possible small-doubling triples at the two critical orders."""
+    triples = 0
+    for q in range(8, 51):
+        for d in (2 * q - 2, 2 * q - 1):
+            for u in range(1, d):
+                for v in range(u + 1, d):
+                    if gcd(u, v, d) > 1:
+                        continue
+                    if len({0, u, v, (2 * u) % d, (u + v) % d, (2 * v) % d}) == 6:
+                        continue
+                    reached = {0}
+                    for _ in range(q - 2):
+                        reached = {(x + y) % d for x in reached for y in (0, u, v)}
+                    step = gcd(lcm(*range(1, q)), d)
+                    targets = set(range(step, d, step)) - reached
+                    missing = targets - {(x + y) % d for x in reached for y in (0, u, v)}
+                    assert not missing, (q, d, u, v, missing)
+                    if d % 2 == 0 and targets:
+                        assert (2 * u) % d not in (0, u, v)
+                        assert (2 * v) % d not in (0, u, v)
+                    triples += 1
+    return triples
+
+
 if __name__ == "__main__":
+    print("Inverse range cases:", check_inverse_range())
+    print("Three-class supports:", check_three_classes())
     print("Surplus comparisons:", check_surplus())
     print("Restricted sums checked:", check_distinct_sums())
     print("Construction checks:", check_constructions())
