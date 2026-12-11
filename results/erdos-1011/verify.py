@@ -57,6 +57,17 @@ def pentagons():
             sizes = [k, k, k, a, n-3*k-a]
             assert min(sizes) == k
             assert sum(x*y for x, y in zip(sizes, sizes[1:] + sizes[:1])) == T(n-k) + k*k
+    # Every cyclic size vector, including unequal noncanonical extremizers.
+    for sizes in product(range(1, 10), repeat=5):
+        n, k = sum(sizes), min(sizes)
+        edges = sum(x*y for x, y in zip(sizes, sizes[1:] + sizes[:1]))
+        described = False
+        for i in range(5):
+            s, p, u, v, q = sizes[i:] + sizes[:i]
+            if s == min(p, q) == k and abs((p+v) - (q+u)) <= 1:
+                described = True
+        assert edges <= T(n-k) + k*k
+        assert (edges == T(n-k) + k*k) == described
     for m in range(40):
         for u, v in product(range(m+1), repeat=2):
             if u + v <= m:

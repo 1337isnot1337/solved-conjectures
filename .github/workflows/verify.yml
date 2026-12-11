@@ -123,6 +123,14 @@ jobs:
       - name: Check countable and continuum rainbow-star construction invariants
         run: python3 scripts/check_rainbow_star.py
 
+      - name: Verify the exact six-color triangle threshold for Erdos problem 1011
+        working-directory: results/erdos-1011
+        run: |
+          python3 verify.py
+          python3 classify.py
+          python3 construction.py
+          c++ -O3 -std=c++20 -Wall -Wextra -Wpedantic upper.cpp -o "$RUNNER_TEMP/erdos1011-upper"
+          "$RUNNER_TEMP/erdos1011-upper"
       - name: Check the triangle-free occupancy score and conditional star laws
         run: |
           python3 results/buys-van-den-heuvel-kang-occupancy/verify.py
