@@ -1,0 +1,326 @@
+# A necessary recurrence condition for two permutable sets
+
+**Partial theorem for [Erdős #197](https://www.erdosproblems.com/197).**
+Call a subset of the positive integers admissible here if it admits a one-sided
+enumeration in which no **increasing** three-term arithmetic progression occurs
+as a subsequence. The original question also forbids decreasing progressions.
+
+Suppose $`A,B`$ partition the positive integers and both are admissible. Then
+inside **every infinite arithmetic progression** there is a subprogression
+on which both colours have arbitrarily long runs. More precisely, inside the
+given progression there are fixed $`b,q\ge1`$ such that for every $`k`$, each
+colour contains a set
+
+```math
+\{b+qj,b+q(j+1),\ldots,b+q(j+k-1)\}
+```
+
+for some $`j\ge0`$ depending on the colour and $`k`$. The same step works for all
+lengths. Thus it is impossible for even one colour to meet every arithmetic
+progression of each fixed step with bounded gaps, where the bound may depend
+on the step.
+
+The [original question](https://mathweb.ucsd.edu/~ronspubs/77_06_no_long_aps.pdf#page=9)
+allows arbitrarily long runs. This argument leaves that case open.
+See the [source and scope notes](ANCHOR-SOURCES.md) for context.
+
+## 1. Equal densities and finite propagation
+
+For $`S\subseteq\mathbb Z`$ write $`d^*(S)`$ for its upper Banach density,
+the limit over lengths $`L`$ of the supremum of $`|S\cap I|/L`$ over intervals
+of $`L`$ integers. The limit exists by subadditivity. For sets of positive
+integers use positive intervals for the analogous lower density $`d_*(S)`$.
+
+If $`a\lt y`$ are in an admissible set, $`a`$ occurs before $`y`$, and $`2y-a`$
+is in the set, then $`2y-a`$ occurs **before** $`y`$. In particular, no admissible
+set contains all of an infinite arithmetic progression. Restrict its enumeration
+to that progression, take the first term as $`a`$, and iterate this observation
+starting at any larger member. Enumeration ranks would decrease forever.
+
+Both colours are infinite. For every finite $`F\subset A`$, choose a new record
+high value $`y`$ in the enumeration of $`A`$ after all of $`F`$. Then $`2y-F\subset B`$.
+This copies any finite portion of $`A`$ into $`B`$ by reflection, and conversely.
+Consequently, writing $`[R]=\{1,\ldots,R\}`$, we have
+
+```math
+d^*(A)=d^*(B)=d,\qquad d_*(A)=d_*(B)=1-d .
+\tag{1}
+```
+
+In fact the maximum counts in intervals of any fixed length agree.
+
+Suppose towards a contradiction that neither colour has arbitrarily long runs
+of any fixed step. For every $`q\ge1`$ each colour then has bounded gaps along
+all residue classes modulo $`q`$. In particular $`d\lt1`$. Choose $`\eta>0`$ such
+that along either parity each sufficiently long segment of that parity contains
+at least a proportion $`\eta`$ of each colour. Fix
+
+```math
+0\lt\delta\lt\min\{\eta,1-d\}.
+```
+
+A limit word of $`A`$ is a pointwise limit on $`\mathbb Z`$ of
+$`1_A(y_i+\cdot)`$ with $`y_i\to+\infty`$. These form a compact shift-invariant
+space $`X`$. Every finite block occurs in the original colouring. We identify
+a word with its set of ones.
+
+**Propagation lemma.** For every sufficiently large $`R`$, with
+$`k=\lceil\delta R\rceil`$, there are $`T_R\subseteq[R]`$ of size $`k`$ and
+$`w_R\in X`$ for which
+
+```math
+|I\cap w_R\cap(2\cdot T_R-A)|\lt k
+\quad\text{for every interval }I\text{ of length }R .
+\tag{2}
+```
+
+Here $`2\cdot T=\{2t:t\in T\}`$.
+
+Indeed, if this fails, for each $`k`$-set $`T`$ and each word $`w`$ one can
+find $`k`$ distinct positions $`2t-a`$ in $`w`$ in a common interval of length
+$`R`$, with $`t\in T`$ and $`a\in A`$. Each witness uses finitely many coordinates.
+By compactness and the finite number of choices of $`T`$, there is a finite list
+of witnesses that works for all these pairs. The list works also for all
+sufficiently far translates $`1_A(2y+\cdot)`$, since otherwise a subsequence
+would give a limit word and a fixed $`T`$ where the list fails.
+
+Start at a sufficiently large $`y`$ with $`y+T\subset A`$. This is possible
+by (1), since $`\delta\lt1-d`$. Take $`y`$ so large that all numbers in $`A`$
+above $`y`$ occur after the finitely many anchors on the list. The resulting
+$`k`$ distinct numbers $`2(y+t)-a`$ are in $`A`$, lie in an interval
+$`y'+[R]`$ with $`y'=2y+O_R(1)>y`$, and each occurs before its corresponding
+$`y+t`$. The bound implicit here may depend on the fixed colouring and list.
+Iterating strictly decreases the maximum enumeration rank of the $`k`$ current
+numbers. This proves (2).
+
+Write $`U_R=A-2\cdot T_R`$. Reflecting (2), partitioning long intervals into
+length-$`R`$ intervals and using the bound $`d`$ on the upper Banach density
+of the zeros of $`w_R`$ gives
+
+```math
+d^*(U_R)\le d+(k-1)/R\le d+\delta.
+\tag{3}
+```
+
+## 2. Two facts about rotations
+
+A rotation here has the form $`x\mapsto x+\gamma`$ on a compact metrizable
+abelian group with dense cyclic subgroup generated by $`\gamma`$. Its only
+invariant probability is normalized Haar measure, by continuity of translations.
+
+**An open set of returns with sparse omissions.**
+If a set $`S`$ of positive integers contains all $`n`$ with $`n\gamma\in O`$ for
+some nonempty open set $`O`$, apart from a set $`E`$ with $`d^*(E)=0`$, it is
+not admissible.
+
+To see this, take $`u\in O`$ and a symmetric open neighborhood $`V`$ of zero
+small enough that $`u+V+V+V\subseteq O`$. For every $`x\in u+V`$ there are at
+least $`\rho L`$ integers $`1\le a\le L`$ with $`a\gamma\in 2x-u+V`$ for some
+fixed $`\rho>0`$ and all sufficiently large $`L`$. Indeed the translates
+$`j\gamma+V`$ for finitely many positive $`j`$ cover the group, which gives a
+hit in every block of a fixed length for every translate of $`V`$.
+Fix $`L`$ large enough that any interval of that length has fewer than
+$`\rho L/3`$ exceptions. Starting with large $`y\in S`$ with $`y\gamma\in u+V`$,
+take $`x=y\gamma`$. There is an anchor $`a`$ as above with both $`a,2y-a`$
+outside $`E`$. Then $`a\in S`$, $`2y-a\in S`$ and $`(2y-a)\gamma\in u+V`$.
+Start after all anchors in the enumeration, with $`y`$ greater than all numbers
+listed up to that point. Iteration gives the same infinite descent as in
+Section 1. This argument also applies after any increasing integral affine
+change of variable, by restriction of the enumeration.
+
+**Spectral facts used below.**
+In an invertible ergodic probability system on a compact metric space, let
+$`P`$ be projection onto the closed span of the eigenfunctions of the shift
+operator $`Vf=f\circ\sigma`$ on $`L^2`$. This is conditional expectation onto
+the Kronecker factor, a rotation as above. For clarity, one can use the
+countable list of normalized eigenfunctions as circle coordinates. Each
+has modulus one almost everywhere by ergodicity. Their joint distribution
+is Haar measure on a single coset of the closed group generated by the vector
+of eigenvalues, since the quotient is invariant. Translate this coset to the
+group. Products of these coordinates and their conjugates are eigenfunctions
+and span the factor's $`L^2`$ by trigonometric approximation.
+
+If $`Pf=0`$ then for every $`g\in L^2`$ and every nonzero integer $`s`$,
+
+```math
+\lim_{L\to\infty}\sup_{M\in\mathbb Z}
+\frac1L\sum_{j=M+1}^{M+L}
+  |\langle V^{sj}f,g\rangle|^2=0 .
+\tag{4}
+```
+
+Indeed the spectral theorem writes the correlation as a Fourier coefficient of
+a finite atomless complex measure. In the double integral for the squared
+modulus, the geometric average tends to zero uniformly in $`M`$ off the pairs
+with equal $`s`$-th powers. Those pairs have product total variation zero.
+Dominated convergence proves (4). This also gives, for $`|a_j|\le1`$,
+
+```math
+\left\|\frac1R\sum_{j=1}^R a_j V^{sj}f\right\|_2^2
+\le \frac1R \sum_{|i|\lt R} |\langle V^{si}f,f\rangle|=o(1).
+\tag{5}
+```
+
+A consequence used in the last step is that for two events $`C,D`$ of positive
+probability in an ergodic system the set
+
+```math
+\{j\ge1:\ \mu(D\cap\sigma^{-j}C)>0\}
+\tag{6}
+```
+
+contains an open set of rotation returns apart from a set of upper Banach
+density zero. On the rotation the correlation of the two projections is a
+continuous nonnegative function of the translation, by continuity in $`L^2`$.
+It has positive integral $`\mu(C)\mu(D)`$, so it is bounded below by a
+positive constant on some nonempty open set. The discrepancy from the
+original correlation has uniformly vanishing mean square by (4).
+
+## 3. Equality in a sumset bound
+
+Let $`\sigma`$ be the shift $`(\sigma w)(i)=w(i+1)`$ on $`X`$ and let
+$`E=\{w:w(0)=1\}`$. There is an ergodic invariant probability $`\mu`$ on $`X`$ with
+$`\mu(E)=d`$. Average the translates of the original word over intervals
+approaching the upper Banach density, extending the word by zeros on the left.
+A limit is invariant and supported on $`X`$. Every invariant probability there
+has $`E`$-measure at most $`d`$ by averaging the pointwise bound on counts in
+finite windows. We may therefore take an ergodic component attaining $`d`$.
+The same window argument for membership in a union of translates gives
+
+```math
+\mu\left(\bigcup_{t\in T_R}\sigma^{-2t} E\right)
+\le d^*(U_R)\le d+\delta .
+\tag{7}
+```
+
+Write $`G,\gamma`$ for the Kronecker group and its generator and $`f=P1_E`$
+for the factor function. Put $`H=\overline{\langle2\gamma\rangle}`$.
+This is a subgroup of index at most two. Write $`m_G,m_H`$ for the two Haar
+probabilities. Pass to a subsequence so that
+
+```math
+\frac1R\sum_{t\in T_R}\delta_{2t\gamma}
+\ \longrightarrow\ a\,m_H
+\quad\text{weakly},\qquad
+0\le a\le1,\qquad \int_H a\,dm_H=\delta.
+\tag{8}
+```
+
+Here the subscript on $`\delta`$ denotes a point mass. Domination by Haar
+follows by comparison with the full average over $`[R]`$, which converges
+by unique ergodicity. Define $`J=\{a>0\}`$. We show that $`m_H(J)=\delta`$,
+so $`a=1_J`$ almost everywhere.
+
+By (5) the functions $`R^{-1}\sum_{t\in T_R}V^{2t}1_E`$ converge in $`L^2`$ to
+the pullback of
+
+```math
+g(x)=\int_H f(x+z)a(z)\,dm_H(z).
+```
+
+For the rotation part, (8) proves this for characters and then by approximation
+for $`f`$, since all averaging operators are contractions. Passing to a further
+almost everywhere convergent subsequence in (7) gives
+$`m_G(\{g>0\})\le d+\delta`$.
+
+We use the following consequence of
+[Kneser and Kemperman, as stated by Björklund, Theorem 1.4](https://www.impan.pl/shop/publication/transaction/download/product/92076#page=2).
+For positive-measure Borel sets $`C,J\subseteq H`$, if $`C`$ has positive
+measure in every coset of every open subgroup of $`H`$, then
+
+```math
+m_H\{x:m_H(C\cap(x+J))>0\}
+\ge \min(1,m_H(C)+m_H(J)).
+\tag{9}
+```
+
+Here is the passage from an ordinary sumset to the positive-overlap set.
+Choose symmetric neighborhoods shrinking to zero along which the local
+averages of both indicators converge to them almost everywhere. This is
+possible by continuity of translations in $`L^1`$ and subsequence extraction.
+At points of full limiting density $`c\in C' \subset C`$ and $`j\in J'\subset J`$
+the translated sets overlap in positive measure at shift $`c-j`$, by comparing
+inside the same small neighborhood. Thus the set on the left contains
+$`C'-J'`$ for conull Borel subsets of the original sets. If the measure of this
+difference set is less than the sum of the measures, the cited theorem makes
+it invariant under an open subgroup. Since $`C'`$ meets all cosets and $`J'`$
+is nonempty, this gives the entire group, proving (9).
+
+On each coset $`Q=x_0+H`$ let $`e_Q`$ be the mean of $`f`$ there.
+We have $`e_Q\le1-\eta`$. Indeed, the corresponding event in $`X`$ is invariant
+under $`\sigma^2`$. The uniform frequency bound on zeros along a parity passes to
+every word in $`X`$, and hence to averages with respect to the conditional
+probability on that event. Likewise the set
+$`C=\{x\in H:f(x_0+x)>0\}`$ has positive measure in every coset of every
+open subgroup of $`H`$. Such a subgroup is open in $`G`$ and has some finite
+index $`q`$ in $`G`$. The event for each coset is invariant under $`\sigma^q`$,
+and the uniform bound on gaps of ones along step $`q`$ gives a positive
+conditional frequency.
+
+If $`m_H(J)>\delta`$, apply (9) on each coset. Since $`m_H(C)\ge e_Q`$ and
+$`e_Q+\delta\lt1`$, the fraction of $`Q`$ where $`g>0`$ would be strictly greater
+than $`e_Q+\delta`$. Averaging gives $`m_G(\{g>0\})>d+\delta`$, a contradiction.
+This proves the assertion about (8).
+
+## 4. Putting the shift sets and the missing positions together
+
+In the interval $`\{2,3,\ldots,2R+1\}`$, (2) allows at most $`2(k-1)`$ points of
+$`w_R`$ on $`2\cdot T_R-A`$. The word has at least $`(1-d-o(1))2R`$ ones there,
+uniformly in the word. On a subsequence choose a fixed parity $`p\in\{0,1\}`$
+such that
+
+```math
+Z_R=\{j\in[R]: 2j+p\in w_R\setminus(2\cdot T_R-A)\}
+\quad\text{satisfies}\quad
+|Z_R|\ge(1-d-\delta-o(1))R .
+```
+
+In particular
+
+```math
+t\in T_R,\ j\in Z_R \quad\Longrightarrow\quad 2(t-j)-p\notin A .
+\tag{10}
+```
+
+Take a weak limit of the empirical laws, for uniform $`i\in[R]`$, of
+
+```math
+\left(2i\gamma,\ (1_{T_R}(i+s))_{s\in\mathbb Z},
+                   (1_{Z_R}(i+s))_{s\in\mathbb Z}\right).
+```
+
+It is invariant under translation by $`2\gamma`$ on $`H`$ and simultaneous shift
+of the two words. Write $`C,D`$ for the events of a one at zero in the first
+and second word respectively. The marginal on $`H`$ is Haar and, by (8),
+its restriction to $`C`$ projects to $`1_Jm_H`$. Hence $`C`$ agrees almost surely
+with the event that the rotation coordinate is in $`J`$. Every ergodic component
+projects to Haar by uniqueness of the invariant probability on $`H`$.
+It follows that almost every component has $`C`$-probability $`\delta`$.
+Since $`D`$ has positive probability, choose a component with both probabilities
+positive. This saturation step prevents the two events from living on disjoint
+components.
+
+For every fixed $`j\ge1`$ with $`2j-p\in A`$, (10) makes
+$`D\cap\sigma^{-j}C`$ null, using $`\sigma`$ now for the joint transformation.
+These countably many null conditions hold simultaneously on almost every
+component, so we take the preceding component to satisfy them. By (6) the set
+$`\{j\ge1:2j-p\in B\}`$ contains an open set of rotation returns apart from a set
+of zero upper Banach density. Section 2 rules out its admissibility. But it
+inherits an admissible enumeration by restricting that of $`B`$ and undoing
+the affine map. This is the contradiction.
+
+Thus some colour has arbitrarily long runs at a fixed step $`q`$, and by the
+pigeonhole principle in one fixed class modulo $`q`$. Restrict the original
+partition to that residue class and rescale. The reflection argument of
+Section 1 gives arbitrarily long runs for the other colour there too.
+The argument applies unchanged after first restricting to any infinite
+arithmetic progression, as claimed.
+
+## What is left
+
+The condition permits colourings with very long monochromatic blocks.
+The spectral argument uses positive frequencies on each fixed progression.
+If that fails, (9) can fail for a support that misses a whole coset.
+The proof supplies no lower bound on the length of a run compared with
+its starting position, which is important in the
+[known interval obstructions](intervals-and-displacement.md).
