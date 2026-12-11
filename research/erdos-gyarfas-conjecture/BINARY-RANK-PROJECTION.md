@@ -357,3 +357,32 @@ Use the earlier transfer statement: a cyclic subcubic bipartite comparison of or
 In the resulting bipartition each deleted edge had its endpoints in the same class, since otherwise restoring that edge would make a single-edge deletion sufficient. If the two edges belonged to the same class, that class would have at least four ports. Thus one edge is in each class; the two deleted-edge endpoints per class leave one slot for an original port, so the two original ports have opposite colors.
 
 This applies to the nonbipartite two-defect output itself, without making it a subgraph of the original minimum counterexample. MathLab's binary suppression and two-defect framework supply the setup; the vertex/edge bipartization restrictions here follow from the six-port bound in this note. The targeted search did not locate these exact restrictions; no priority claim. In the rigid two-edge equality case the bipartite remainder is again a balanced six-port graph, so this is a constraint, not a descent that automatically terminates.
+
+
+## 16:50 UTC: the distinct-trace branch is the cut/cycle pair of a tetrahedron
+
+**Partial, self-audited and independently unreviewed.** In the six-distinct-generator-column branch, the two boundary traces are canonically of cut/cycle type on a labeled copy of $K_4$. This gives three exact port-split profiles, determines when the full incidence matrix is singular in this branch, and supplies a strict descent test for projected graphs. It does not exclude any of the three profiles outright.
+
+Use the six boundary coordinates $R$ (row ports) and $P$ (branch ports) of the 16:26 entry. After a change of basis taking the missing vector to $111$, the six columns of the first trace-code generator are $e_i$ and $e_i+e_j$ for $1\le i<j\le3$. They are exactly the reduced incidence columns for the six edges on vertices $0,1,2,3$: $e_i$ labels $0i$ and $e_i+e_j$ labels $ij$. Thus the first trace runs over the cuts of this auxiliary $K_4$; its orthogonal complement, the reverse trace, runs over even edge sets, i.e. its cycle space. These labels describe the boundary code, not edges in $F$. No identification of graph vertices or new cycle lift is implicit.
+
+The weight-three words are the four vertex stars in the forward code and the four triangles in the reverse code. The following counts refer to selected **row** ports in those four projections. In reverse, the row ports lie on the triple $P$, not $R$.
+
+| Shape of $P$ in the auxiliary $K_4$ | Complement $R$ | Forward row-port counts | Reverse row-port counts |
+| --- | --- | --- | --- |
+| Triangle | Star | $3,1,1,1$ | $3,1,1,1$ |
+| Star | Triangle | $0,2,2,2$ | $0,2,2,2$ |
+| Three-edge path | Three-edge path | $1,1,2,2$ | $1,1,2,2$ |
+
+Indeed the first list consists of the vertex degrees of $R$, and the second consists of $3-\deg_P(v)$ as the triangle omits vertex $v$. A 3-edge subgraph of $K_4$ is one of the displayed three types. The other three nonzero words have weight four, represented by the $2+2$ cuts and by the four-cycles respectively.
+
+The rank of the full incidence matrix $M$ is $a-3$ plus the rank of the three additional branch-port columns modulo the cubic background. Their cosets are precisely the generator columns on coordinates $P$ of the forward trace (the functionals $x\mapsto(M^Tx)_P$ on the three-dimensional background annihilator). In the auxiliary representation, they have rank two if $P$ is a triangle and rank three if $P$ is a tree. Thus within this branch the full incidence matrix is singular with nullity one exactly for the first profile, and is invertible for the other two. For tree $P$, requiring a unit syndrome on one branch port corresponds to the fundamental cut obtained by removing that edge of the tree: in the star profile all three such projections have deficit three; in the path profile the end edges have deficit three and the middle edge has deficit four.
+
+### A strict descent if a projection can be bipartized cheaply
+
+If a balanced six-port witness exists, take one of smallest order among such dyadic-free bipartite subcubic comparisons of order at most $|G|$. Let a projection have $v$ vertices, deficit $D$, and let $\tau$ be the least number of edges to delete to make it bipartite. If $v\ge5$, then
+$$
+D+2\tau\ge7.
+$$
+Otherwise the resulting graph is bipartite with total deficit at most six and cannot be a forest ($v+2\ge7$). Peel vertices of degree at most one. A cycle remains, so the earlier port theorem forces exactly six ports, three per side. Starting with at most six deficits, no peeling could have been needed (it would drop the deficit below six). Either way the resulting balanced six-port witness would have order at most $v\le a<2a$, contradicting the size choice. Consequently any weight-two or weight-three projection on at least five vertices must need at least three or two edge deletions, respectively, to become bipartite; any weight-four projection on at least five vertices must need at least two. The inequality has no asserted extension to tiny projections that may become forests.
+
+The standard reduced-incidence representation is used only as linear algebra. MathLab's projection framework and the preceding duality provide the connection to Erdős–Gyárfás. No priority claim. The remaining test is to use each labeled profile to find a cheap bipartization or to force a dyadic cycle directly without one.
