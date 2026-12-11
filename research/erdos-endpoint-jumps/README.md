@@ -8,7 +8,7 @@
 
 A [quantitative refinement](SMOOTH.md) gives the first two terms of the four-uniform excess. It proves smooth approximation at 3/32 in the sense of Liu and Pikhurko.
 
-The [weighted replacement lemma](REPLACEMENT.md) requires any vertex-minimal 3-graph above the threshold with at least twenty vertices to have full binary column rank. It gives an explicit gap for a restricted class.
+The [weighted replacement lemma](REPLACEMENT.md) requires any vertex-minimal 3-graph above the threshold with at least twenty vertices to have full binary column rank. Its edge vectors also generate the full integer lattice of vectors whose total is divisible by three. These restrictions give an explicit gap for a class of group labelings.
 
 ## The target
 

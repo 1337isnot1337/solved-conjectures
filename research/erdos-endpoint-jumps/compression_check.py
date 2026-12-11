@@ -41,7 +41,28 @@ def test(edges, r, x, known=False):
         assert reweighted <= h**r and expected >= h
 
 
+def labels():
+    """Test the case analysis for odd cyclic groups up to order 25."""
+    for order in range(1, 26, 2):
+        for k in (2, 3, 4):
+            for s in combinations(range(order), k):
+                if any((-a-b) % order not in s for a, b in combinations(s, 2)):
+                    continue
+                assert k < 4
+                arcs = {(a, (-2*a) % order) for a in s
+                        if (3*a) % order and (-2*a) % order in s}
+                if k == 2:
+                    assert len(arcs) == 1
+                elif sum(s) % order == 0:
+                    assert not arcs
+                else:
+                    assert len(arcs) == 3
+                if arcs:
+                    assert all((3*a) % order for a in s)
+
+
 def check():
+    labels()
     rng = Random(1075)
     count = 0
     for r in range(2, 6):
@@ -69,7 +90,7 @@ def check():
     assert 3*4030 < 2**14
     assert 12 + 14*(2*18 + 3) == 558
     assert 559*3**18 < 2**38
-    print(f"Checked {count} replacement examples and the coefficient bounds.")
+    print(f"Checked {count} replacement examples and checked label patterns and coefficient bounds.")
 
 
 if __name__ == "__main__":

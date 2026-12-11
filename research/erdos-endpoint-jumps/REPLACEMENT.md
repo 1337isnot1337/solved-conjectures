@@ -2,9 +2,9 @@
 
 [Endpoint project](README.md) · [Exact examples](compression_check.py) · [Issue 1383](https://github.com/1337isnot1337/solved-conjectures/issues/1383)
 
-**Partial result on the ordinary jump problem at $`2/9`$.** Any vertex-minimal 3-graph above the single-edge Lagrangian on at least twenty vertices has linearly independent vertex columns in its edge-by-vertex incidence matrix over $`\mathbb F_2`$. More generally, it has no proper subset of at least four vertices such that every edge meeting that subset twice lies entirely inside it.
+**Partial result on the ordinary jump problem at $`2/9`$.** Any vertex-minimal 3-graph above the single-edge Lagrangian on at least twenty vertices has linearly independent vertex columns in its edge-by-vertex incidence matrix over $`\mathbb F_2`$. More generally, it has no proper subset of at least four vertices such that every edge containing at least two of its vertices lies entirely inside it.
 
-Here and below, *vertex-minimal* means that every induced subgraph on fewer vertices is at or below the threshold. In particular, to disprove the jump at $`2/9`$ via Lagrangians, one must handle full binary rank. The unrestricted three-uniform problem is open here.
+Here and below, *vertex-minimal* means that every induced subgraph on fewer vertices is at or below the threshold. In fact its edge vectors generate the entire integer lattice allowed by the edge size, as shown in Section 3. In particular, to disprove the jump at $`2/9`$ via Lagrangians, one must handle full binary rank. The unrestricted three-uniform problem is open here.
 
 ## 1. A weighted replacement principle in any uniformity
 
@@ -62,7 +62,49 @@ But $`|Z|\ge17`$. In a three-coloring of all pairs on seventeen points, a vertex
 
 In particular, in **any** 3-graph with $`L(G)>1`$ admitting such a set $`Z`$ with $`L(G[A])\le1`$, some induced subgraph on **at most nineteen** vertices already exceeds one. Take a vertex-minimal witness. It must use a vertex of $`Z`$, so the relation restricts to a nonzero relation on it. This covers arbitrarily many edges in the part $`A`$ when its Lagrangian is at most one.
 
-## 3. An explicit separation for this case
+## 3. The full integer lattice
+
+The rank argument can be strengthened. Under the same vertex-minimality and order assumptions, the integer span $`\Lambda`$ of the edge incidence vectors is
+
+```math
+\Lambda=\left\{v\in\mathbb Z^{V(G)}:\ \sum_i v_i\equiv0\pmod 3\right\}.
+```
+
+Thus a labeling by **any abelian group** with sum zero on every edge is constant.
+
+Let $`\Gamma=\mathbb Z^{V(G)}/\Lambda`$ and label each vertex $`i`$ by the image $`g_i`$ of its unit vector. The binary rank result says $`\Gamma/2\Gamma=0`$. As a finitely generated abelian group, $`\Gamma`$ must therefore be finite of odd order. In particular doubling is invertible. Write $`S`$ for the set of occurring labels.
+
+### At most four labels
+
+At a maximizing weighting of sum three, all vertices have positive weights by minimality. All first derivatives are equal by mass transfers and their common value is $`L(G)`$ by Euler's identity. For every group element $`t`$ let $`p_t`$ be the total weight of its class divided by three. For each $`s\in S`$, bound the derivative at a vertex of label $`s`$ by counting all ordered pairs of possible other labels with multiplicities. This gives
+
+```math
+2\lt2L(G)\le9\sum_{t\in\Gamma}p_t p_{-s-t}.
+```
+
+Summing in $`s`$ gives $`2|S|\lt9`$. The right side summed over the whole group is nine.
+
+### The label patterns
+
+Every pair of distinct labels $`s,t`$ occurs together on an edge by pair coverage. It has a unique third label $`-s-t`$. Thus the pairs of distinct labels partition into triangles of three distinct labels summing to zero and individual directed pairs $`s\to t`$ of type $`s,s,t`$. The direction requires $`t=-2s`$, so indegrees and outdegrees are both at most one. A monochromatic edge on a label $`s`$ requires $`3s=0`$. Such a label cannot have a directed pair going out or coming in, by invertibility of doubling.
+
+* Four labels are impossible. There can be at most one triangle, as two would share a pair. Without a triangle there are too many pairs for the four outdegrees. With one, the remaining three pairs meet the fourth label, exceeding its total degree bound of two.
+* For three labels forming a triangle, each class is closed in the sense of Section 1. An edge using a class twice and another class once would require a directed pair. Thus each class has at most three vertices, impossible at this order.
+* With three labels and no triangle all three pairs must form a directed cycle. With two labels there is just one directed pair.
+
+The last cases are impossible by a weight estimate. The link at any vertex is triangle-free, as before. Its restriction to another class of weight $`a`$ therefore has edge sum at most $`a^2/4`$. To see this, combine nonadjacent positive weights without decreasing the sum until the support is a clique of size at most two. Hence a directed pair from a class of weight $`a`$ to a class of weight $`b`$ contributes at most $`a^2 b/4`$. These cases have no monochromatic edges. For class weights $`a+b+c=3`$, allowing $`c=0`$ in the two-label case,
+
+```math
+a^2b+b^2c+c^2a\le4.
+```
+
+On the boundary this follows from AM–GM. At an interior maximum the three partial derivatives are equal. The first minus the second is $`(b-c)^2-(a-b)^2`$, so all three pair distances are equal and all three weights are one. This proves the estimate and would give $`L(G)\le1`$.
+
+Thus all labels $`g_i`$ are identical. Their common value generates $`\Gamma`$ and has order dividing three. The coordinate sum modulo three factors onto $`\mathbb Z/3\mathbb Z`$ from $`\Gamma`$, proving the lattice assertion. An arbitrary labeling with zero edge sums factors through this quotient and is therefore constant. $`\square`$
+
+**Consequence.** Suppose a 3-graph admits any labeling by an abelian group with zero sum on every edge and with $`L\le1`$ inside each label class. Then every excess above one has a witness of order at most nineteen. Indeed, the labeling must stay nonconstant on a vertex-minimal witness.
+
+## 4. An explicit separation for this case
 
 Finiteness already gives a uniform positive gap in the last assertion. Here is an elementary, very small explicit bound. If $`L(G)>1`$ in that assertion, then
 
@@ -88,6 +130,6 @@ Remove all factors of $`T`$. The constant term now has absolute value at least o
 
 The [three-uniform source history](SOURCES.md) and [Baber and Talbot, pp. 2–4](https://arxiv.org/pdf/1004.3733#page=2) give the endpoint context. Singletons plus uniform edges also occur in non-uniform versions of the Motzkin–Straus problem. Compare [Theorems 4 and 5 here](https://arxiv.org/pdf/1310.8442), [Theorem 2.11 here](https://arxiv.org/pdf/1312.3034) and [Theorem 1.4 here](https://arxiv.org/pdf/1312.4135). The lemma uses the single-edge upper bound and allows arbitrary real linear coefficients. Its proof is included above.
 
-I supplemented the endpoint search on 11 December 2026 with the linear objective, incidence rank, parity and non-uniform Lagrangian formulations. The search included the two branches, issues and PRs, recent combinatorics papers, DataCite, Hexagon and Palomar. I found no earlier resolution of the endpoint or this obstruction in those checks. Some sources were unavailable, including rate-limited OpenAlex requests. This bounded search cannot establish priority.
+I supplemented the endpoint search on 11 December 2026 with the linear objective, incidence rank, parity, divisibility barriers, edge lattices and non-uniform Lagrangian formulations. The search included the two branches, issues and PRs, recent combinatorics papers, DataCite, Hexagon and Palomar. I found no earlier resolution of the endpoint or this obstruction in those checks. Some sources were unavailable, including rate-limited OpenAlex requests. This bounded search cannot establish priority.
 
-The [checker](compression_check.py) uses exact rational weights to test the replacement identities, including zero weights and vertices outside all positive edges. It also checks the arithmetic in the explicit bound. These are examples. The argument is by hand. The unrestricted endpoint requires ruling out or constructing a sequence of minimal witnesses of unbounded order. There is no independent review, refereeing or Lean verification.
+The [checker](compression_check.py) uses exact rational weights to test the replacement identities, including zero weights and vertices outside all positive edges. It also checks the possible label patterns in small odd cyclic groups and the arithmetic in the explicit bound. These are examples. The argument is by hand. The unrestricted endpoint requires ruling out or constructing a sequence of minimal witnesses of unbounded order. There is no independent review, refereeing or Lean verification.
