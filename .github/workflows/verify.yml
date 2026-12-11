@@ -16,6 +16,10 @@ jobs:
           python-version: '3.12'
       - name: Check the grid colorings for Erdos problem 917
         run: python3 results/erdos-917-critical-graphs/verify.py
+      - name: Check Skolem pivot counts and triangular cactus labellings
+        run: |
+          python3 -B results/rosa-skolem-pivots/check.py
+          python3 -B results/rosa-skolem-pivots/check_linear.py
       - name: Check the strong six-cycle construction
         run: python3 results/erdos-584-strong-c6/check.py
       - name: Check the Erdos-Selfridge exception certificates
