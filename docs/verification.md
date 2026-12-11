@@ -4,6 +4,10 @@ New to the repository? Complete the [setup and local smoke tests](setup.md) firs
 Run the result-specific commands below from the repository root; their additional
 dependencies and proof scope are separate from the site checks.
 
+## Ulam decompositions of triple systems
+
+This is a written proof. For two systems compare the [labelled embedding](../results/ulam-triple-decompositions/embedding.md) with the [matching examples](../results/ulam-triple-decompositions/examples.md). For larger families check the [density ranges](../results/ulam-triple-decompositions/many.md), [reduction](../results/ulam-triple-decompositions/simultaneous.md) and [second moments](../results/ulam-triple-decompositions/moments.md). The [source record](../results/ulam-triple-decompositions/sources.md) identifies the published theorem on unavoidable stars used for three or more systems. No computation or Lean proof is required by the argument.
+
 ## Duke–Erdős–Rödl’s strong six-cycle problem
 
 Run `python3 results/erdos-584-strong-c6/check.py` to verify the polynomial dimension inequalities and small examples for the row constraint, the signed-digit construction and character orthogonality. The [proof](../results/erdos-584-strong-c6/proof.md) is self-contained on the asymptotic estimates. See the [test scope and self-audit](../results/erdos-584-strong-c6/audit.md).
