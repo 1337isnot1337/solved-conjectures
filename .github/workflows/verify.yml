@@ -255,6 +255,8 @@ jobs:
           python3 results/erdos-85-four-cycle-threshold/check_affine_paths.py
       - name: Check the minimum-overlap window and prefix estimates
         run: python3 -I -O -B results/erdos-36-minimum-overlap/verify.py
+      - name: Check the binomial Sidon constructions
+        run: python3 -I -B results/binomial-sidon/verify.py
       - name: Check the big-descent Schur expansion
         run: |
           python3 results/erz-big-descent-schur/verify.py
