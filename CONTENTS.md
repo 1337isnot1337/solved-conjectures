@@ -147,6 +147,12 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 | --- | --- | --- | --- |
 | [Erdős’s nine-color critical graph conjecture](results/erdos-917-critical-graphs/) | The maximum edge count in an n-vertex 9-critical graph has lower coefficient 2/5, exceeding the predicted 1/3. The construction works for every fixed k ≥ 7. The six-color problem remains separate. | ⬜ Not formalized | [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Sources and checks](results/erdos-917-critical-graphs/REVIEW.md) |
 
+## Kneser’s theorem for rectangular lower density
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Kneser’s theorem for rectangular lower density](results/rectangular-kneser/) | A diagonal strip construction disproves both conclusions of Ackelsberg and Richter’s Question 16.4. For a single set of lattice points the lower density of its sumset falls strictly below twice its lower density, while the sumset has upper density one. | ⬜ Not formalized | [Proof](results/rectangular-kneser/PROOF.md) · [Audit](results/rectangular-kneser/REVIEW.md) · [Checks](results/rectangular-kneser/check.py) |
+
 ## Erdős–Selfridge binomial coefficients
 
 | Result | Scope | Lean status | Evidence |
