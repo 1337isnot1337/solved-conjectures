@@ -23,6 +23,8 @@ In fact one can use one of the following two pairs. The notation $`x\bmod h`$ in
 
 This answers [Ackelsberg and Richter, Question 16.7](https://arxiv.org/pdf/2604.12864v1#page=113) affirmatively. Their requested equality only concerns the subsequence, and they do not prescribe the two new densities. The condition on meeting all classes applies to the input $`B`$.
 
+The [linear estimate](LINEAR.md) bounds the change by a constant times the density excess when the latter is sufficiently small. The [finite comparison](COMPARISON.md) gives a direct proof of the local inputs used below.
+
 ## Proof strategy
 
 Write AR for [Ackelsberg and Richter](https://arxiv.org/abs/2604.12864v1). We use their intermediate scales and a finite inverse argument following their Sections 4 and 10. One interval near the beginning of a long sample suffices. It gives a model of the local first summand and of the prefix of the second summand. There are two possibilities.
