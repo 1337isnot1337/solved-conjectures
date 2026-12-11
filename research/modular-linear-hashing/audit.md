@@ -1,13 +1,15 @@
 # Audit of the modular linear hashing bound
 
-**11 December 2026.** Author audit of a partial theorem. No independent mathematical review, external refereeing or Lean verification. The [temporary owner exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) permits publication with this disclosure.
+**11 December 2026.** Author audit of two related partial theorems. No independent mathematical review, external refereeing or Lean verification. The [temporary owner exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) permits publication with this disclosure.
 
 ## Source match and credit
 
-- [Or Zamir, version 2, Definition 3.1 and Theorem 3.2](https://arxiv.org/pdf/2608.23502v2#page=7) connects maximum load to intersections with modular progressions. [Open Problem 6.1](https://arxiv.org/pdf/2608.23502v2#page=16) asks about a polynomial lower bound for the worst-case expectation, also asking separately about multiply-shift. The [proof](proof.md) is an upper bound uniform over key sets for a restricted range of prime moduli. [Issue 1536](https://github.com/1337isnot1337/solved-conjectures/issues/1536) stays open.
+- [Or Zamir, version 2, Definition 3.1 and Theorem 3.2](https://arxiv.org/pdf/2608.23502v2#page=7) connects maximum load to intersections with modular progressions. [Open Problem 6.1](https://arxiv.org/pdf/2608.23502v2#page=16) asks about a polynomial lower bound for the worst-case expectation, also asking separately about multiply-shift. The [small-prime](proof.md) and [large-prime](large.md) proofs give upper bounds uniform over key sets in two ranges of prime moduli. [Issue 1536](https://github.com/1337isnot1337/solved-conjectures/issues/1536) stays open.
 - [Mathias Bæk Tejs Knudsen, Lemma 1 and Theorem 1](https://arxiv.org/abs/1706.02783), [SIAM Journal on Computing 48 (2019), 736–741](https://doi.org/10.1137/17M1126801), uses coprime multipliers and weighted pair counts to obtain $`O((n\log n)^{1/3})`$. The proof here uses a greatest-common-divisor sum for the overlap. The additional ingredients are the third point in the same residue class, keeping its integer label, and bounding common neighbors across the original progressions.
 - [Bakshi, Conway, Komlós, Kuszmaul and Westover, version 2](https://arxiv.org/abs/2608.24866v2) and Zamir independently give super-polylogarithmic lower bounds. These are compatible with the new upper bound. [Westover](https://arxiv.org/abs/2307.13016) compares variants of the hashing question. Reductions with a large prime hypothesis need that hypothesis.
 - [Gilboa and Pinchasi](https://arxiv.org/abs/1310.4348) study unions of progressions with distinct differences. The second application in the proof is explicitly cyclic. It does not resolve the integer arithmetic Kakeya conjecture in [Green and Ruzsa](https://arxiv.org/abs/1712.02108).
+
+- [Konyagin, Ruzsa and Schlag](https://doi.org/10.1006/jnth.1999.2420) studied uniformly distributed dilates. The upper bound in [Bakshi et al., Section 3.1, Proposition 3.4](https://arxiv.org/pdf/2608.24866v2#page=12) uses their third-moment argument and estimates of Alon–Peres and Alon–Ruzsa. I use the same underlying connection to ratios of integer differences. The trace bound is the elementary product-counting method for such ratios. The new argument studies near equality using the locations of cancellations along a walk. The transfer to real hashing by taking finer grids is the direction in [Section 3 of Bakshi et al.](https://arxiv.org/pdf/2608.24866v2#page=11) needed here.
 
 ## Bounded prior-result check
 
@@ -25,6 +27,18 @@ No matching earlier theorem was identified. This is a bounded search. Some resul
 4. **Powers.** Squaring the last inequality in Section 2 gives a factor $`M^4K^6`$ on the left and $`M K^{-3}`$ on the right after moving the other factors. Thus the tail has exponent $`9/3=3`$. Substituting $`L=K`$ in (3) gives the fifth power of $`K`$ on the left. The smaller power of $`p`$ in (2) at length $`p^{1/4}`$ is $`4/5`$.
 5. **Hashing.** One uniform nonzero step works for every bin. This avoids multiplying the probability bound by the number of bins. The constant multiplier zero is handled separately.
 
+## Large-prime argument
+
+The [large-prime theorem](large.md) is qualitative. Neither the constant $`C`$ nor the power saving $`\delta`$ is made explicit. The source check included real rotations, uniform dilations, the third-moment estimate, and small and large universe bounds. I used the estimate recorded in Bakshi et al. for comparison. The large-prime proof derives its own counts.
+
+- The even trace counts labeled alternating walks, allowing signs, repeated vertices and unreduced ratios. Each fixed moment lifts to the integers along the contradiction sequence. This is where the argument needs very large primes.
+- The shortest vector need not give the minimum symmetric height. The two heights differ by at most a factor two. Both the lattice-area term and the contribution of heights above $`n^2`$ are discarded only after checking their size.
+- In the walk, cancelling separately can remove the same numerator factor several times. Thus the product of the per-step remainders **divides** the true reduced denominator. Reversing that inequality would invalidate the entropy estimate.
+- Both predictable parts use conditional independence of the next edge from the past, or of the previous edge from the future. The divisor itself need not be independent of either. In the reordered triples the denominators become the other two primitive coefficients in absolute value. The two different counts in (20) handle a product of divisors larger than the height.
+- The count of progression overlaps includes both exceptional initial points $`a=x,y`$. In passing to the real model we keep the integer key set fixed and first take the prime arbitrarily large. The transfer requires no estimate on the rate of Riemann sum convergence.
+
 ## Reproducible checks
 
 Run `python3 -I -B check.py` from the package directory with Python 3.12 or later. The [standard-library script](check.py) exercises overlapping progressions modulo 4099 with 64 selected points out of 99. It checks 20,626 ordered pairs, 35,728 labeled pairs, 445 field ratios and 12 cases of overlap in multiple residue classes, with common-neighbor checks on six graphs. It also tests 7,056 affine hashes over five small primes. These examples test the counting steps and the reduction. The general inequalities rely on the written proof.
+
+Run `python3 -I -B walk_check.py` for the [walk cross-check](walk_check.py). It verifies 72,576 four-step paths, including 23,556 with strict divisibility in the cancellation step, the three denominators on 2,730 ordered triples and both counting bounds on 2,605 divisor classes. It does not test an asymptotic limit.

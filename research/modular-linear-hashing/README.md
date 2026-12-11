@@ -1,14 +1,14 @@
 # Zamir’s modular linear hashing problem
 
-**Partial theorem.** For $`n`$ distinct keys modulo a prime $`p>n`$, the expected size of the fullest of $`n`$ bins under affine modular linear hashing is
+**Partial theorems.** For $`n`$ distinct keys modulo a prime $`p>n`$, the expected size of the fullest of $`n`$ bins under affine modular linear hashing is
 ```math
  O\left((p\log(2n))^{2/9}\right).
 ```
-This saves a fixed power over the cube-root exponent for $`p\le n^{3/2-\epsilon}`$, for each fixed $`\epsilon>0`$. Whether the worst-case expectation over all primes grows at least as a fixed positive power of $`n`$ remains open.
+This saves a fixed power over the cube-root exponent for $`p\le n^{3/2-\epsilon}`$, for each fixed $`\epsilon>0`$. I also obtain absolute $`C`$ and $`\delta>0`$ giving $`O(n^{1/3-\delta})`$ for $`p\ge n^C`$, and the latter bound for real linear hashing with arbitrary distinct integer keys. The interval of intermediate prime sizes is still open. Whether the worst-case expectation over all primes grows at least as a fixed positive power of $`n`$ remains open.
 
 **Lean status:** none. Written proof and finite checks. No independent mathematical review or external refereeing.
 
-[Proof](proof.md) · [Sources and audit](audit.md) · [Cross-checks](check.py) · [Research issue](https://github.com/1337isnot1337/solved-conjectures/issues/1536)
+[Small primes and progressions](proof.md) · [Large primes and real hashing](large.md) · [Sources and audit](audit.md) · [Pair counts](check.py) · [Walk checks](walk_check.py) · [Research issue](https://github.com/1337isnot1337/solved-conjectures/issues/1536)
 
 ## Why progressions matter
 
@@ -16,11 +16,13 @@ The hash first multiplies and shifts a key modulo $`p`$, then reduces the ordina
 
 The proof groups occupied positions by small moduli. Three keys in one residue class give an affine relation with a pair of small integer coefficients. Keeping both integers lets us count repeated occurrences without paying for the same pair many times. A second count bounds the number of such relations by looking at how many neighbors two keys share.
 
-The same estimate shows that a set in the prime field containing a full progression of length $`\lfloor p^{1/4}\rfloor`$ for each nonzero step must have size at least a constant times $`p^{4/5}/(\log p)^{2/5}`$ for large $`p`$.
+For large primes a different step is needed. Many heavily loaded bins would produce many triples of keys with ratios given by small fractions. The proof follows these ratios along a walk. Their product is fixed by the endpoints, forcing cancellations between numerators and denominators. The locations of those cancellations reveal progressions containing enough keys to contradict the first count.
+
+The small-prime argument also shows that a set in the prime field containing a full progression of length $`\lfloor p^{1/4}\rfloor`$ for each nonzero step must have size at least a constant times $`p^{4/5}/(\log p)^{2/5}`$ for large $`p`$.
 
 <details>
 <summary>Citation and credit</summary>
 
-If you use this result, please credit the authors of the [collection](https://github.com/1337isnot1337/solved-conjectures), cite [Cinna Davis](https://itsdavis.com/) and link to the [specific proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/modular-linear-hashing/proof.md) or [calculation](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/modular-linear-hashing/check.py) you use. Please cite the [original sources](audit.md#source-match-and-credit) for their contributions. Where author context helps, link to Cinna Davis on [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337).
+If you use this result, please credit the authors of the [collection](https://github.com/1337isnot1337/solved-conjectures), cite [Cinna Davis](https://itsdavis.com/) and link to the [small-prime proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/modular-linear-hashing/proof.md), [large-prime proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/modular-linear-hashing/large.md) or [calculation](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/modular-linear-hashing/check.py) you use. Please cite the [original sources](audit.md#source-match-and-credit) for their contributions. Where author context helps, link to Cinna Davis on [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337).
 
 </details>
