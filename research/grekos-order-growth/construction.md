@@ -1,116 +1,98 @@
-# A basis with the same order after every nonempty deletion of marks
+# A basis with prescribed deletion orders
 
-Fix positive integers $`t,h`$ with $`7t\le h\le7t^2+6t`$ and put
-
-```math
-d=5t,\qquad w=h-5t,\qquad v=h-2t,\qquad K=w+v=2h-7t.
-```
-
-In particular $`K\ge h`$. We construct $`A\subseteq\mathbb N_0`$ of least order $`h`$ and an infinite set $`C\subseteq A`$ with $`G(A\setminus D)=K`$ for every nonempty $`D\subseteq C`$. We use only the [three properties of the cyclic cover](cover.md), including its formulas for $`L`$ and $`I_q`$.
-
-## Thin sets in prescribed residue classes
-
-Let $`m,r`$ be positive integers and $`\Omega`$ a nonempty set of residue classes modulo $`m`$. Above any cutoff $`R`$ there is a set $`T`$ of nonnegative integers in these classes for which
+Fix $`h\ge3`$ and integers $`h\le k_i\le 2h-2`$ for $`i=1,2,\ldots`$. For an index set $`J`$ write
 
 ```math
-|T\cap[0,X]|=O(1+X^{1/r}),\qquad
-rT\ \text{contains every sufficiently large integer in the classes }r\Omega.
+k(J)=\max\bigl(\{h\}\cup\{k_i:i\in J\}\bigr).
 ```
 
-The constant may depend on all the fixed data. For $`0\le u\lt r`$ take the set of nonnegative integers whose nonzero binary digits occur only at positions congruent to $`u`$ modulo $`r`$, numbering from zero. Let $`W`$ be the union of these sets. Splitting digits gives $`rW=\mathbb N_0`$. Below $`2^k`$ each set has at most $`2^{\lceil k/r\rceil}`$ elements.
+We construct one basis and increasing marks $`b_i`$ giving [this exact order](README.md#definitions-and-quantitative-bounds) after any of the indicated deletions.
 
-Represent $`\Omega`$ by integers from zero through $`m-1`$ and choose $`H`$ with $`mH>R`$. Use
+## The invariant
+
+At a finite stage we have a cutoff $`R`$, a fixed set $`E\subseteq[0,R]`$ including zero, and the first $`s`$ marks in $`E`$. Zero is never marked. We have the [blocks](blocks.md) of these marks, with current period $`m`$ and ordinary residue set $`P`$. Except for the marks, all elements of $`E`$ are ordinary. Consider the provisional set
 
 ```math
-T=\{m(H+z)+a:z\in W,\ a\in\Omega\}.
+A_R=E\cup\{n>R:n\bmod m\in P\}.
 ```
 
-This has the required count. If $`n`$ is large with residue in $`r\Omega`$, choose $`a_1,\ldots,a_r`$ giving that residue. Write the nonnegative integer $`(n-\sum a_i)/m-rH`$ as a sum of $`r`$ members of $`W`$. The same threshold works for all residue choices since there are only finitely many.
-
-## The finite stages
-
-A stage has fixed all decisions through an integer $`R`$. Let $`E\subseteq[0,R]`$ be the elements kept there, including zero, which will never be marked. Each mark $`b`$ in the current finite set of marks $`C_R\subseteq E`$ has its own prime $`q_b`$. Write $`m`$ for the product of the assigned primes, with empty product one. Define the ordinary set
+For every $`J\subseteq\{1,\ldots,s\}`$ we maintain
 
 ```math
-P=\{x\in\mathbb N_0:x\bmod q_b\in I_{q_b}\text{ for every } b\in C_R\}.
+k(J)\bigl(A_R\setminus\{b_i:i\in J\}\bigr)=\mathbb N_0.
 ```
 
-An unmarked element lies in $`P`$. A mark $`b`$ has residue $`B_{q_b}`$ at its own prime and satisfies the ordinary restrictions at every other prime. All primes are distinct. By the Chinese remainder theorem, $`v`$ ordinary residues can realize any sum modulo $`m`$. Indeed, split the sum into $`v`$ residues in each interval separately and combine the coordinates for each position.
+We start with $`R=1`$, $`E=\{0,1\}`$, no marks and no restrictions. All future operations increase the cutoff without changing membership or mark status up to the old cutoff.
 
-For the argument at this stage consider a provisional infinite set
+To **introduce a mark**, impose its [new block](blocks.md#one-more-block) on the ordinary tail. Below $`X`$ nothing changes. At and above $`X`$, the [transition argument](blocks.md#coverage-across-the-change-of-period) gives $`h`$ unmarked terms. Add the new mark and fix everything through it, retaining all ordinary tail elements up to that point. The invariant holds also for subsets containing the new index, since the earlier representations without the new mark still work and we can pad by zeros.
+
+## Choosing rows for an omission
+
+To make a gap after removing a current mark $`b_i`$, put $`b=b_i`$, $`k=k_i`$ and
 
 ```math
-A_R=E\cup\{x\in P:x>R\}.
+P_i=P\cup\{b_u\bmod m:1\le u\le s,\ u\ne i\}.
 ```
 
-We keep two covering properties at every stage,
+This includes **every** residue that can occur after removing $`b`$, in particular the other marks. All of them satisfy the block of $`b`$. Hence by [separation](blocks.md#separation-at-every-later-stage),
 
 ```math
-hA_R=\mathbb N_0,\qquad K(A_R\setminus C_R)=\mathbb N_0.
+b\notin(h-2)P_i-(h-3)P_i\pmod m.
 ```
 
-Initially $`R=1`$, $`E=\{0,1\}`$, and there are no marks. The provisional set is all of $`\mathbb N_0`$.
+A row is a list of labelled positions, each carrying one prescribed ordinary residue from $`P`$. For each $`y`$ modulo $`m`$, make the following two rows, using different labels for all positions even when residues coincide.
 
-Each of the next three operations increases the cutoff and leaves all decisions, including mark status, through the old cutoff unchanged. If in an operation we obtain both covering properties using only a subset of the provisional set, we may keep just that subset through a new cutoff and restore the full ordinary tail beyond it. This retains coverage, since all its terms above the new cutoff are ordinary. Also a sum of nonnegative terms equal to $`n`$ uses only terms at most $`n`$. Thus we can make an omission permanent by fixing the set through $`n`$.
+* If $`-y\notin(h-3)P_i`$, the first row has $`h`$ positions with sum $`y`$ modulo $`m`$. Otherwise it has $`h-1`$ positions with sum $`y-b`$ modulo $`m`$. In this latter case $`b-y\notin(h-2)P_i`$ by separation.
+* The second row has $`k`$ positions with sum $`y`$ modulo $`m`$.
 
-## Adding a mark and a prime
+Such choices exist because $`(h-1)P`$ is full and $`0\in P`$. If $`b`$ is available, the first row can provide a sum in residue $`y`$ with $`h`$ terms, using $`b`$ once in the shorter case. The second row works regardless of the deletion.
 
-Choose a new prime $`q`$ larger than all assigned primes and large enough for the cyclic cover and
+Conversely, a sum of $`k-1`$ terms in residue zero **without** $`b`$ cannot contain all the positions of any row, with a separate summand for each position.
+
+* The second row is too long.
+* After a first row of length $`h`$, there are at most $`h-3`$ terms left, which would have to sum to $`-y`$. After one of length $`h-1`$, there are at most $`h-2`$ left and they would have to sum to $`b-y`$. Both are impossible by the row choices, since the remaining terms have residues in $`P_i`$ and can be padded by zeros. A row longer than the whole sum is already excluded.
+
+For a separate operation to make a gap **before deletion** at order $`h-1`$, use just one row of length $`h`$ and sum $`y`$ for each residue $`y`$. All use only ordinary positions. A sum with $`h-1`$ terms cannot contain even one such row.
+
+## Forcing an entire row
+
+We use the digit device from the [concurrent work of mk03133-netizen, “Forcing a complete row”](https://github.com/mk03133-netizen/grekos-typical-order/blob/17d1c7818838ac4a7ff45554522099d06ba88e7d/PAPER.md#forcing-a-complete-row). In the two operations let $`r=k-1`$ or $`r=h-1`$, respectively. Set $`F=r+2`$. List all choices of one position from each row, and number these choices from $`0`$ to $`p-1`$. For a position $`u`$, permit a nonnegative integer quotient if its base-$`F`$ digit at each place $`d\lt p`$ is zero unless choice $`d`$ selected $`u`$. Higher digits are unrestricted.
+
+Any row can supply any nonnegative quotient as a sum of permitted quotients, one per position. Assign each low digit to the selected position from that row and all high digits to any one position in the row.
+
+Choose an even multiple $`H`$ of $`m`$ so large that
 
 ```math
-L/h> R+hm.
+H/(4h)>R+2hm.
 ```
 
-Restrict the ordinary tail also to $`I_q`$ modulo $`q`$. The old prefix satisfies this restriction since $`R\lt L`$. Both covering properties through $`L`$ persist, because all terms up to $`L`$ are unchanged.
+Set $`N=H(F^p-1)`$. Keep all of $`A_R`$ below $`H`$. From $`H`$ through $`N`$ keep only ordinary integers $`x`$ matching at least one position, meaning that $`x`$ has its prescribed residue modulo $`m`$ and $`\lfloor x/H\rfloor`$ is permitted there. Above $`N`$ restore the full ordinary tail. The new cutoff is $`N`$.
 
-For any integer $`n>L`$ we can use just $`h`$ ordinary terms from the new tail. Let $`y`$ be the unique integer in $`[L,L+q)`$ congruent to $`n`$ modulo $`q`$. Then $`n-y`$ is a nonnegative multiple of $`q`$, and
+Suppose $`r`$ surviving terms sum to $`N`$. Label each occurrence at least $`H`$ by one matching position, leaving smaller terms unlabelled. If no row has all its positions used, select an unused position from each. For the resulting choice $`d`$, every quotient has digit zero in place $`d`$, including the zero quotients of the unlabelled terms. The carry from the remainders modulo $`H`$ is at most $`r-1`$. The lower quotient digits together with this carry contribute at most
 
 ```math
-L\le y\lt L+q\le (v+1)L\le (h-1)L.
+r(F^d-1)+r-1=rF^d-1.
 ```
 
-Choose $`h`$ old ordinary residues $`a_1,\ldots,a_h`$ summing to $`n`$ modulo $`m`$, possible since $`h\ge v`$ and zero is ordinary. Split $`y=y_1+\cdots+y_h`$ with
+Thus the digit at $`d`$ of the total quotient is at most $`r-1`$, whereas $`N/H`$ has digit $`F-1=r+1`$ there. Hence some complete row occurs. Since $`N\equiv0\pmod m`$, the row exclusions give the desired omission, after removal of $`b`$ in the first operation and with no deletion in the second.
 
-```math
-y_1\equiv a_1-(n-y)\pmod m,\qquad
-y_i\equiv a_i\pmod m\quad(2\le i\le h).
-```
+## Coverage during either operation
 
-For the first $`h-1`$ terms choose integers in the required classes within $`m`$ of $`y/h`$. The last term is forced, has the right residue and is within $`(h-1)m`$ of $`y/h`$. This center is at distance at least $`L/h`$ from both zero and $`L`$. Hence all $`y_i`$ are in $`(R,L]`$. Add $`n-y`$ to the first. The resulting $`h`$ terms meet all the ordinary restrictions and sum to $`n`$. Padding with zeros gives the unmarked $`K`$-term property as well.
+Targets below $`H`$ keep their earlier representations. For $`n\ge H`$ and deletion set indexed by $`J`$, take $`y=n\bmod m`$.
 
-Finally choose $`b>R`$ with $`b\equiv B_q\pmod q`$ and $`b\equiv 0\pmod m`$. Add it as a new mark with prime $`q`$ and fix everything through $`b`$, retaining all ordinary tail elements up to that point. This gives both properties for the enlarged list.
+* At the operation for $`b_i`$, use the first row for $`y`$ if $`i\notin J`$ and the second if $`i\in J`$.
+* At the operation before deletion, use the unique row for $`y`$.
 
-## Making a gap at one mark
+Let $`\ell`$ be its length and $`c`$ the extra term $`b`$ when we use a first row of length $`h-1`$, or zero when no extra term is needed. In every case $`2\le\ell\le2h-2`$, $`0\le c\le R`$, and the row residues sum to $`n-c`$ modulo $`m`$. The total number of terms required, counting the mark if used, is at most $`k(J)`$.
 
-Fix a current mark $`b`$ and let $`q=q_b`$. Use the thin-set construction above with $`r=w`$ and with $`\Omega`$ the ordinary classes modulo $`m`$ having coordinate zero at $`q`$. Let $`F`$ consist of $`E`$ and one ordinary integer above $`R`$ in every ordinary class modulo $`m`$. In particular $`F`$ is finite. We claim that both
+Write $`n=S+HQ`$ with $`H/2\le S\lt 3H/2`$ and $`Q\ge0`$ integral. Split $`S-c`$ into $`\ell`$ integers in the prescribed classes, all in $`(R,H)`$. Indeed, their mean $`(S-c)/\ell`$ is greater than $`H/(4h)`$ because $`R\lt H/(4h)`$ and $`\ell\le2h-2`$. The mean is less than $`3H/4`$ because $`\ell\ge2`$. Choose the first $`\ell-1`$ terms within $`m`$ of the mean. The last is forced, has the right residue and differs from the mean by at most $`(\ell-1)m`$. Our choice of $`H`$ gives the claimed margins.
 
-```math
-dF+wT,\qquad v(F\setminus C_R)+wT
-```
+Distribute $`Q`$ among the positions of the row as above. Add $`H`$ times each assigned quotient to its corresponding term. The residues are unchanged and each term is unmarked, above $`R`$ and permitted wherever the digit restriction applies. The terms, together with $`b`$ if required, sum to $`n`$. Pad with zeros to $`k(J)`$ terms. This proves the invariant for the new cutoff.
 
-contain every sufficiently large integer.
+## The infinite set
 
-For the first sumset take any target residue modulo $`m`$. At $`q`$, use the cyclic cover to choose $`j\le 2t`$ copies of $`b`$ and $`d-j`$ interval residues. The $`w`$ positions from $`T`$ have coordinate zero there. At every other prime, subtract $`jb`$ and split what remains among the $`h-j\ge v`$ ordinary positions, using the full interval in each. Combine coordinates by the Chinese remainder theorem. For the $`d-j`$ ordinary positions of $`F`$ choose the corresponding representatives. Together with $`j`$ copies of $`b`$ this fixes a finite sum. After subtracting it the target residue lies in $`w\Omega`$, so $`wT`$ supplies the difference for every sufficiently large target. The bound can be taken uniform over the finite list of residues.
+At step $`s=1,2,\ldots`$, introduce mark $`b_s`$, make an omission at mark $`b_{1+\nu_2(s)}`$, then make an omission at order $`h-1`$ before deletion. Here $`\nu_2(s)`$ is the exponent of two in $`s`$. The index is at most $`s`$, and every positive index occurs infinitely often.
 
-For the second sumset, $`v`$ ordinary representatives in $`F`$ already suffice modulo $`m`$. Subtract their sum and use $`wT`$ in residue zero. This proves the claim.
+Let $`A`$ be the union of the fixed prefixes. For any index set $`J`$ and target $`n`$, take a cutoff at least $`n`$. Use the invariant for the already introduced indices of $`J`$. The representation uses only terms at most $`n`$, no later mark can affect it, and zero pads it to $`k(J)`$ terms.
 
-Enlarge $`F`$ by all elements of $`A_R`$ up to a common threshold for these two assertions. Below the threshold both old covering properties are now preserved by $`F`$ alone. Thus $`F\cup T`$ has both covering properties at every nonnegative integer.
-
-Consider a sum of $`K-1`$ elements from $`(F\cup T)\setminus\{b\}`$ congruent to $`-1`$ modulo $`q`$. Every term has residue in $`I_q`$ and every term from $`T`$ has residue zero. Since $`(v-1)I_q`$ misses $`-1`$ and contains every shorter sum of interval residues, at least $`v`$ positions must come from $`F\setminus T`$. At most $`w-1`$ can come from $`T`$. This remains true for repeated terms. The number of such sums up to $`X`$ is at most
-
-```math
-O\left((1+|T\cap[0,X]|)^{w-1}\right)
-= O\left(1+X^{(w-1)/w}\right)=o(X),
-```
-
-since $`F`$ is fixed and all terms are nonnegative. The residue class itself has positive density $`1/q`$. Choose a missed $`n>R`$ in that class, fix $`F\cup T`$ through $`n`$ and restore the ordinary tail above $`n`$. The omission after removing $`b`$ is permanent, and both covering properties hold.
-
-## Making the original order exact
-
-Use the thin-set construction with $`r=h`$ and all ordinary classes modulo $`m`$, obtaining $`U`$ above $`R`$. Since $`h\ge v`$, $`hU`$ contains every sufficiently large integer. Padding with zero gives the unmarked $`K`$-term property there. Adjoin to $`U`$ the finite initial segment of $`A_R`$ through a threshold at least $`R`$ for this coverage. Both covering properties hold everywhere. Its $`(h-1)`$-term sumset has only $`O(1+X^{(h-1)/h})`$ members through $`X`$. Choose a missed $`n>R`$, fix the set through $`n`$ and restore the ordinary tail.
-
-## Passage to the limit
-
-At step $`s=1,2,\ldots`$, add mark $`b_s`$, make a gap at $`b_{1+\nu_2(s)}`$ and then make a gap at order $`h-1`$ for the whole set. Here $`\nu_2(s)`$ is the exponent of two in $`s`$. The index is at most $`s`$, and every positive index occurs infinitely often.
-
-Let $`A`$ be the union of the fixed prefixes and $`C=\{b_1,b_2,\ldots\}`$. Both covering properties pass to the limit by considering a cutoff at least the target integer. Each omission persists for the same reason. Thus $`hA=\mathbb N_0`$ with infinitely many omissions at order $`h-1`$. For any nonempty $`D\subseteq C`$, choose $`b\in D`$. The infinitely many omissions at order $`K-1`$ after removing $`b`$ persist after removing $`D`$, while $`K(A\setminus C)=\mathbb N_0`$. Since zero remains available, these omissions exclude all smaller orders as well. This proves the [simultaneous assertion and lower bound](README.md#definitions-and-quantitative-bounds).
+All omissions are permanent for the same reason. There are arbitrarily large gaps at order $`h-1`$ even before deletion. For each $`i\in J`$ the gaps at order $`k_i-1`$ after removing $`b_i`$ persist after all the other indicated deletions. The maximum defining $`k(J)`$ is attained because the values belong to a finite set. Zero is always present, so omissions at order $`k(J)-1`$ exclude every smaller order as well. This proves the assertion.

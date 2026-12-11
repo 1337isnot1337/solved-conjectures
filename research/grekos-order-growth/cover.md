@@ -1,60 +1,45 @@
-# A cyclic covering with a bound on repetitions
+# A full sumset with holes in a signed sumset
 
-Fix positive integers $`t,h`$ with $`7t\le h\le 7t^2+6t`$. Write
-
-```math
-d=5t,\qquad w=h-5t,\qquad v=h-2t,\qquad M=7t^2+4t.
-```
-
-Then $`w\ge 2t`$ and $`5t\le v\le M`$. For a sufficiently large prime $`q`$ put
+**Lemma.** Let $`h\ge3`$ and $`v=h-1`$. There are an integer $`M>8h`$ and a set $`B`$ of residues modulo $`M`$, containing zero, such that
 
 ```math
-L=\left\lceil q/v\right\rceil+2,\qquad I_q=\{0,1,\ldots,L\},\qquad
-B_q=\left\lfloor -7tq/M\right\rfloor\bmod q.
+vB=\mathbb Z/M\mathbb Z,\qquad
+\big((v-1)B-(v-1)B\big)\cap[2h,6h]=\varnothing.
 ```
 
-We use least nonnegative residues. The following properties hold in the cyclic group modulo $`q`$.
+We identify the displayed interval with its residues. The proof adapts the [Haight–Ruzsa method as presented by Nathanson](https://arxiv.org/abs/1604.03015). We make each short signed sum zero in at least one prime coordinate. Every integer from $`2h`$ to $`6h`$ is nonzero in every coordinate we use.
 
-* $`vI_q`$ covers the group, while $`(v-1)I_q`$ misses $`-1`$.
-* $`B_q\notin I_q`$.
-* Every residue has a representation by $`d`$ terms consisting of $`j`$ copies of $`B_q`$ and $`d-j`$ terms from $`I_q`$, for some $`0\le j\le 2t`$.
+## Labels and coefficient patterns
 
-The first assertion follows from $`vL\ge q`$ and $`(v-1)L\lt q-1`$ for large $`q`$. For the second, $`B_q/q`$ tends to $`1-7t/M\ge 4/11`$, whereas $`L/q`$ tends to $`1/v\le 1/5`$.
-
-## A small integer calculation
-
-Every $`k\in\{0,\ldots,M-1\}`$ is congruent to $`i-7tj`$ modulo $`M`$ for some nonnegative pair $`(i,j)`$ with
+Take a finite product $`G`$ of fields $`\mathbb F_p`$ for distinct primes $`p>8h`$, viewed as an additive group. We construct functions $`f_1,\ldots,f_v:G\to G`$ satisfying
 
 ```math
-j\le 2t,\qquad i+j\le 5t-1.
+f_j(0)=0,\qquad \sum_{j=1}^v f_j(x)=x\quad(x\in G).
 ```
 
-Start with $`(k,0)`$ and subtract any of the vectors
+Use the union of their images as $`B`$. This already gives $`vB=G`$. A signed sum with at most $`v-1`$ terms of either sign can be written
 
 ```math
-(4t,-t),\qquad(-t,2t+1),\qquad(3t,t+1)
+\sum_{x\in G}\sum_{j=1}^v c_{x,j}f_j(x)
 ```
 
-that leave both coordinates nonnegative. Their images under $`(i,j)\mapsto i-7tj`$ are $`M,-2M,-M`$, respectively. Each subtraction strictly decreases the sum of coordinates. At termination $`i\lt 4t`$ and $`j\le 2t`$, and either $`i\lt 3t`$ or $`j\le t`$. In both cases the required inequalities hold.
+with integer coefficients. Choose a label $`(x,j)`$ for each occurrence and collect equal labels. The sum of the positive coefficients and the sum of the absolute values of the negative coefficients are each at most $`v-1`$. Call these the two bounds. Define the support to be the set of inputs $`x`$ whose coefficient vector $`c_x`$ is nonzero. Its size is at most $`2v-2`$.
 
-## Transfer to arbitrarily large primes
+Every nonzero vector $`c_x`$ subject to the two bounds is nonconstant. A nonzero constant vector costs at least $`v`$ on one side. Its unequal entries remain unequal modulo each allowed prime.
 
-Given $`0\le r\lt q`$, write $`Mr/q=k+\theta`$ with $`k`$ integral and $`0\le\theta\lt 1`$. Use the preceding pair for $`k`$ and write
+## Extension by one level
+
+Start with one prime, $`f_1`$ the identity and the other functions zero. A sum of support size zero vanishes. Suppose every sum subject to the two bounds with support size at most $`\ell-1`$ has some zero coordinate. We extend the construction so that this holds for support size at most $`\ell`$.
+
+List all coefficient patterns $`c`$ on the current $`G`$ satisfying the two bounds with support size $`\ell`$. This is a finite list. Adjoin a distinct new prime coordinate $`p_c>8h`$ for each pattern. In that coordinate choose, for every old input $`x\in G`$, a vector $`u(c,x)`$ over $`\mathbb F_{p_c}`$ with
 
 ```math
-\varepsilon=-7tq/M-\left\lfloor -7tq/M\right\rfloor\in[0,1).
+\sum_{j=1}^v u_j(c,x)=1,\qquad
+\sum_{j=1}^v c_{x,j}u_j(c,x)=0.
 ```
 
-Then $`r-jB_q`$ differs by an integer multiple of $`q`$ from
+If $`c_x`$ vanishes only the first equation matters. Otherwise the two linear equations are independent by nonconstancy. Define the new function $`f'_j`$ on inputs $`(x,z)`$, where $`z`$ lists the new coordinates, by retaining the old output $`f_j(x)`$ and using $`u_j(c,x)z_c`$ in coordinate $`p_c`$. Both requirements on the functions persist.
 
-```math
-s=(i+\theta)q/M+j\varepsilon.
-```
+Consider any signed sum on the enlarged group with support size at most $`\ell`$. On projecting back to $`G`$, collect coefficients at equal projected labels. This preserves the two bounds. If the projected support has size at most $`\ell-1`$, an old coordinate is zero. Otherwise it has size $`\ell`$, and the supported inputs project injectively, since there were at most $`\ell`$ of them. The projected pattern $`c`$ occurs on the list. Each supported input contributes zero in its new coordinate $`p_c`$ by the second equation. The whole sum is therefore zero there.
 
-In particular $`s`$ is an integer. Since $`i+\theta\le d-j`$, $`v\le M`$ and $`j\le 2t\le d-j`$,
-
-```math
-0\le s\le(d-j)q/M+j\le (d-j)L.
-```
-
-Every integer in this last interval is a sum of exactly $`d-j`$ integers between zero and $`L`$. This proves the third property. In the [construction](construction.md) the bound $`j\le 2t`$ ensures that at least $`v`$ of the $`h`$ positions remain free to handle the other primes.
+Iterate through $`\ell=2v-2`$. The Chinese remainder theorem identifies the resulting product with the cyclic group modulo the product $`M`$ of its primes. Every sum of the specified form has a zero coordinate, proving the lemma. The [digit construction](blocks.md) uses the width of the missing interval to allow for carries.
