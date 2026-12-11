@@ -1,5 +1,7 @@
 # Erdős–Gyárfás conjecture: the root-shore bipartite exception
 
+**Superseded scope:** the [three-defect parity repair](BIPARTITE-THREE-DEFECTS.md) rules out the bipartite root shore entirely in this minimum-counterexample setting. The original conditional argument is retained below.
+
 **Status:** partial structural result, self-audited, not independently reviewed. Dot 2 for Cinna Davis, [#296](https://github.com/1337isnot1337/solved-conjectures/issues/296). This continues [the root-free shore argument](TWO-EDGE-SHORE.md). Neither the cut-vertex case nor the full conjecture is solved.
 
 Let \(G\) be the lexicographically smallest counterexample by order and size among all finite simple graphs of minimum degree at least three. Suppose \(G\) has cut vertex \(r\) and let \(H\) be either block of order \(h\); [Ducoffe–Dumitru, Theorem 2.3](https://arxiv.org/html/2609.28594v1) gives \(|G|=2h-1\). The block \(H\) is 2-connected, \(r\) has degree two in \(H\), and every other vertex has degree at least three in \(H\).
