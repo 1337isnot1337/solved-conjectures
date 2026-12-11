@@ -4,7 +4,7 @@ For each fixed integer $r\ge1$ construct one set $H$ of nonnegative integers inc
 ```math
  |H\cap[0,x]|\ll_r(\log x)^{1+1/r}.
 ```
-The initial segment can be listed deterministically in time polynomial in $\log x$. Take densities on $[1,N]$, using respectively the lower limit as $N\to\infty$ or the infimum over $N\ge1$. For either lower asymptotic density or Schnirelmann density, if $A$ has density $\alpha$ in that sense, $A+H$ has density at least
+The initial segment can be listed deterministically in time polynomial in $\log x$. For a set $A$ of nonnegative integers, lower asymptotic density takes the lower limit of $|A\cap[1,N]|/N$ as $N\to\infty$, and Schnirelmann density takes the infimum over $N\ge1$. For either convention, if $A$ has density $\alpha$, then $A+H$ has density at least
 ```math
  \alpha+\frac{\alpha(1-\alpha)}{1024(r+2)}.
 ```
@@ -43,4 +43,24 @@ Average the resulting at most $r+2$ distributions with equal weights for the int
 
 For $X$ of density $z$ in the cyclic group modulo $q=2^k$, the expected number of elements of $X$ that leave $X$ under a random shift, divided by $q$, is at least $\gamma z(1-z)$. Indeed expand the indicator in the orthonormal character basis with normalized counting measure. The difference between its squared norm and the real part of its expected correlation with its translate is the sum of its squared Fourier coefficients times the respective real-part gaps. The nonconstant coefficients have squared mass $z-z^2$. Therefore the union of $X$ and its shifts has at least $q\gamma z(1-z)$ points outside $X$.
 
-For $N\ge4$ take the largest dyadic $q\le N/2$ and $X=A\cap[1,q]$ viewed as residues. In $[1,2q]$ there are both copies $X,X+q$ and at least $q\gamma z(1-z)$ further points of $A+H$ by the preceding paragraph, since all used shifts are at most $q$. In $(2q,N]$ we have $(A\cap[1,N-2q])+2q$. For Schnirelmann density use $z\ge\alpha$, monotonicity of $2z+\gamma z(1-z)$, and $q>N/4$. If $N<4$ and $\alpha>0$, the element $1\in A$ and $0,1,2\in H$ suffice. For lower density use $\alpha-\epsilon$ when positive in the two initial intervals, with a bounded loss when the remainder length is small, and let $\epsilon\downarrow0$.
+For $N\ge4$ take the largest dyadic $q\le N/2$ and $X=A\cap[1,q]$ viewed as residues. In $[1,2q]$ there are both copies $X,X+q$ and at least $q\gamma z(1-z)$ further points of $A+H$ by the preceding paragraph, since all used shifts are at most $q$. In $(2q,N]$ we have $(A\cap[1,N-2q])+2q$. For Schnirelmann density write $A(m)=|A\cap[1,m]|$. Using $z\ge\alpha$ and monotonicity of $2z+\gamma z(1-z)$, we get
+```math
+ |(A+H)\cap[1,N]|\ge q(2z+\gamma z(1-z))+A(N-2q)
+ \ge N\alpha+q\gamma\alpha(1-\alpha).
+```
+Now $q>N/4$. If $N<4$ and $\alpha>0$, the element $1\in A$ and $0,1,2\in H$ suffice. For lower density use $\alpha-\epsilon$ when positive in the two initial intervals, with a bounded loss when the remainder length is small, and let $\epsilon\downarrow0$.
+
+## A single shift suffices
+
+The deterministic set also gives a quantitative refinement of the [already solved Erdős #38](https://www.erdosproblems.com/38). For $0<\alpha<1$ equal to the Schnirelmann density of $A$ and **every** $N\ge1$, some positive $b\in H$ satisfies
+```math
+ \frac{|(A\cup(A+b))\cap[1,N]|}{N}
+ \ge\alpha+\frac{\alpha(1-\alpha)}{3072(r+2)}.
+```
+In fact one may use the least prefix density through $N$ in place of $\alpha$.
+
+For $N\ge4$, the Fourier estimate gave an **average** of at least $q\gamma z(1-z)$ elements leaving $X$. Choose one shift $s$ attaining at least this many. The preceding proof therefore used only three positive shifts, $s,q,2q$. Write $U=|A\cap[1,N]|$ and let $M$ be the greatest size of the union with one of these translates in $[1,N]$. The union with all three has size at most $U+3(M-U)$. Combining this with $U\ge\alpha N$ and the lower bound for the three-shift union proves the assertion. For $N<4$ the same argument works with the shifts $1,2$ since $1\in A$ when $\alpha>0$. The cases of prefix density zero or one are immediate.
+
+For fixed $r$ the dependence on density is best possible up to a constant factor. Take $A$ with prefix counts $\lceil\alpha N\rceil$, which are realized since each step increases the count by zero or one. Every one-shift union has at most $\min(N,2\lceil\alpha N\rceil)$ points. As $N$ tends to infinity this bounds the possible gain by $\min(\alpha,1-\alpha)\le2\alpha(1-\alpha)$.
+
+The positive part of $H$ is not even an asymptotic additive basis. For each fixed order $m$ it has only $O_{r,m}((\log x)^{m(1+1/r)})=o(x)$ possible sums of that order up to $x$. The [April 2026 solution of the existence question, Theorem 1](https://github.com/spicylemonade/erdos-38/blob/bcb7d915ebdde042e443760d1b26c1f9fdb24a45/38.pdf) used a random construction with counting bound $O((\log x)^6)$. See the [discussion](https://www.erdosproblems.com/forum/thread/38) also for a probabilistic argument at smaller exponents. The result here combines deterministic enumeration, all fixed exponents above one and the displayed density dependence.

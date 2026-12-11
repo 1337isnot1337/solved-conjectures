@@ -2,7 +2,7 @@
 
 [Research thread #1563](https://github.com/1337isnot1337/solved-conjectures/issues/1563) · [Obstruction](polynomial.md) · [Integer construction](deterministic.md) · [Vector spaces](vector.md)
 
-**Research draft.** Written proofs with [finite checks of the obstruction](check_polynomial.py). The full source and proof audit is in progress. No independent review or Lean verification.
+**Verification.** Written proofs with [author checks](REVIEW.md) and [sources](sources.md). No independent review. No Lean formalization.
 
 ## A negative answer to Ge and Lê
 
@@ -16,10 +16,14 @@ A triangular change of coordinates makes the shifts sparse. Digits at different 
 
 [Ruzsa](https://doi.org/10.1112/plms/s3-54.1.38) proved that essential components of the nonnegative integers can have counting function $O((\log x)^{1+c})$ for every fixed $c>0$, and ruled out exponent $1+o(1)$. [Ge and Lê, page 2](https://home.olemiss.edu/~leth/papers/essential_components.pdf#page=2) identify an explicit construction at the first bound as a gap.
 
-* The [integer construction](deterministic.md) lists the set up to $x$ in time polynomial in $\log x$ and gives a quantitative gain for both lower asymptotic and Schnirelmann density.
+* The [integer construction](deterministic.md) lists the set up to $x$ in time polynomial in $\log x$ and gives a quantitative gain for both lower asymptotic and Schnirelmann density. For every initial interval, [one shift suffices](deterministic.md#a-single-shift-suffices) for a gain of order $\alpha(1-\alpha)$, with a constant depending on the exponent. This strengthens the quantitative guarantee in the [prior solution of Erdős #38](https://github.com/spicylemonade/erdos-38/blob/bcb7d915ebdde042e443760d1b26c1f9fdb24a45/38.pdf).
 * The [finite-field construction](vector.md) lists a component in dimension $n$ in polynomial time with at most $O_{q,c}(n^{1+c})$ elements. The lists are the initial segments of one set. This reaches the exponent in Ge and Lê's probabilistic Theorem 4 with an explicit construction.
 
 The [specific integer set in Erdős #1146](https://www.erdosproblems.com/1146) remains a separate question. The polynomial argument uses Frobenius in positive characteristic. The integer construction chooses its shifts freely.
+
+## Reproduce the finite tests
+
+In this directory run `python3 -I -O -B check_polynomial.py` and `python3 -I -O -B components.py`. Both scripts use only the standard library. See the [coverage and limits](REVIEW.md#reproduction).
 
 ## Source
 
