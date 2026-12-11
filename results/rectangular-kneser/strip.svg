@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 484" width="920" height="484" role="img" aria-labelledby="title desc">
+  <title id="title">The diagonal strip and an anchored rectangle</title>
+  <desc id="desc">On the left the square shows the construction with an exaggerated strip width of one eighth. On the right the upper right corner of a test rectangle reaches past the strip into the filled region.</desc>
+  <rect width="920" height="484" fill="#fff"/>
+  <g font-family="DejaVu Sans, sans-serif" fill="#172f46">
+    <g font-size="21" font-weight="bold">
+      <text x="72" y="36">At one scale</text>
+      <text x="523" y="36">An anchored rectangle</text>
+    </g>
+    <g transform="translate(72,70)">
+      <rect width="320" height="320" fill="#f3f6fb"/>
+      <path d="M1 160 H320" stroke="#bdccdc" stroke-width="320" stroke-dasharray="3 5"/>
+      <path d="M0 0 H320 V320 Z" fill="#1a7569"/>
+      <path d="M80 80 L240 240 H200 L80 120 Z" fill="#f5b85e" stroke="#ad5c0b" stroke-width="1.5"/>
+      <path d="M0 0 L320 320" stroke="#16433f" stroke-width="1.6"/>
+      <path d="M80 120 V320 M200 240 H0" fill="none" stroke="#526981" stroke-width="1.25" stroke-dasharray="4 5"/>
+      <rect width="320" height="320" fill="none" stroke="#243f59" stroke-width="1.6"/>
+      <g font-size="16" text-anchor="middle">
+        <text x="80" y="345">N/4</text>
+        <text x="320" y="345">N</text>
+        <text x="-16" y="5">N</text>
+        <text x="-23" y="246">N/4</text>
+        <text x="-13" y="340">0</text>
+        <text x="227" y="65" fill="#fff">Filled triangle</text>
+        <text transform="translate(132,158) rotate(45)" font-size="15">Empty strip</text>
+      </g>
+    </g>
+    <g transform="translate(523,70)">
+      <rect width="320" height="320" fill="#f3f6fb"/>
+      <path d="M0 0 H320 V320 Z" fill="#d6e9e6"/>
+      <path d="M80 80 L240 240 H200 L80 120 Z" fill="#ffe9c7"/>
+      <path d="M0 0 L320 320" stroke="#719794" stroke-width="1.4"/>
+      <rect width="320" height="320" fill="none" stroke="#7b90a5" stroke-width="1.6"/>
+      <path d="M1 220 H200" stroke="#bdccdc" stroke-width="200" stroke-dasharray="3 5"/>
+      <path d="M120 120 H200 V200 Z" fill="#1a7569"/>
+      <path d="M80 120 H120 L200 200 V240 Z" fill="#f5b85e" stroke="#ad5c0b" stroke-width="1.5"/>
+      <path d="M0 320 V120 H200 V320 Z" stroke="#132f54" stroke-width="3.4" fill="none"/>
+      <circle cx="200" cy="120" r="5" fill="#132f54"/>
+      <path d="M206 114 l29 -29" stroke="#132f54" stroke-width="1.6" fill="none"/>
+      <g font-size="16" text-anchor="middle">
+        <text x="262" y="78">(U, V)</text>
+        <text x="200" y="345">U</text>
+        <text x="320" y="345">N</text>
+        <text x="-16" y="5">N</text>
+        <text x="-16" y="126">V</text>
+        <text x="-13" y="340">0</text>
+      </g>
+    </g>
+    <g font-size="16">
+      <rect x="72" y="448" width="22" height="16" fill="#f3f6fb" stroke="#8298ac"/>
+      <path d="M74 456 H93" stroke="#bdccdc" stroke-width="16" stroke-dasharray="3 5"/>
+      <text x="104" y="462">Even columns only</text>
+      <rect x="352" y="448" width="22" height="16" fill="#f5b85e" stroke="#ad5c0b"/>
+      <text x="385" y="462">No points</text>
+      <rect x="568" y="448" width="22" height="16" fill="#1a7569"/>
+      <text x="602" y="462">Both parities</text>
+    </g>
+  </g>
+</svg>
