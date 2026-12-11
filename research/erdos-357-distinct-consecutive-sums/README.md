@@ -16,7 +16,18 @@ In particular $`f(N)/\sqrt N`$ tends to infinity. This answers the boundedness q
 
 [Source comparison, proof audit and finite checks](lower-review.md) · [Check the configuration reduction](check_lower.py). Written proof with a self-check. There has been no independent review or Lean verification.
 
-## Infinite sequence with a uniform growth estimate
+## One sequence with quadratic terms
+
+The [infinite construction using cubic marks](quadratic.md) proves, with one absolute $`c>0`$, that every prescribed valid finite prefix has an extension with
+
+```math
+a_n=c n^2+O(n^{3/2}).
+```
+
+This estimate holds at all sufficiently large indices. When three old marks would collide with a new mark, the two interior endpoints may be at quite different scales. Conditioning on the later one and counting close coincidences of the earlier one controls that case. [Proof audit and scope](sequence-review.md) · [Finite check](check_quadratic.py).
+
+## A separate 2-adic construction
+
 
 The [infinite construction](infinite.md) gives, for each fixed $`\epsilon>0`$, a single sequence with all these sums distinct and
 
