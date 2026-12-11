@@ -1,5 +1,14 @@
 # The augmented pentagon and simultaneous bipartite links
 
+**New proof, 11 December 2026.** The [alternating checksum construction](PROOF.md)
+gives density at least $`1/(728r)`$ with every link bipartite. This gives the
+requested order for the augmented pentagon and every fixed three-chromatic graph.
+See the [source comparison and self-audit](REVIEW.md) and [finite checks](verify_checksum.py).
+The argument below is the earlier partial approach. The proof uses its ordered-set
+lemma and bypasses its sufficient product condition.
+
+## Earlier product approach
+
 [Issue #1356](https://github.com/1337isnot1337/solved-conjectures/issues/1356) · [Source and scope](SOURCES.md) · [Finite checks](verify.py)
 
 **Partial result, 11 December 2026.** The [question of Pikhurko, Yang and Zhu](https://arxiv.org/pdf/2610.11757v2#page=23) asks for the order of the Turán density of the five-cycle with the same set of $`r-2`$ new vertices added to each edge. The upper bound is $`1/r`$. I give a reduction to a product of families with bipartite links, and a product construction with a bound independent of the number of factors. Its dependence on the maximum local uniformity is still too costly.
