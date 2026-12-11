@@ -18,8 +18,15 @@ radii and side lengths. In that case it gives precisely
 n^n\sec\left(\frac{\pi}{2n}\right)^{n(n-1)}
 ```
 
-under the diameter constraint. Extending the cyclic averaging argument to
-nonuniform angles remains open. The even-order symmetry and classification
+under the diameter constraint. A [second proof](angular-stability.md) reaches that same bound with
+**unequal angles** when all angular gaps are within 3% of their mean,
+the log radii lie within 0.1 of their mean and have zero first harmonic
+in the vertex index, and their successive differences are at most 0.3
+times the corresponding angular gaps. The proof works for every order
+from four on and includes a sharp perimeter inequality.
+
+It remains to cover configurations outside these two regimes.
+The even-order symmetry and classification
 questions have a [separate campaign](https://github.com/1337isnot1337/solved-conjectures/issues/1379).
 
 [Sources and scope](audit.md) record the prior-art check. The proof is written,
