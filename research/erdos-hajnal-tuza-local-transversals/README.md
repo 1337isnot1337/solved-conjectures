@@ -11,6 +11,7 @@ conditional construction obstruction as an answer.
 
 | Note | What it rules out |
 |---|---|
+| [Repeated traces](MULTIPLICITY.md) and [the asymptotic bound](COVER.md) | A sequence approaching the unrestricted upper coefficient 1/5. The written candidate proves a strict asymptotic gap, without an explicit constant. |
 | [Near-threshold petals](NEAR-THRESHOLD-PETALS.md) | A minimum pair without the required large, almost-disjoint exterior witnesses. |
 | [Two-wing balance](TWO-WING-BALANCE.md) | Concentrating essentially all overlap of two disjoint-cut witnesses in only one wing, when r−5t is sublinear. |
 | [Linear trace cliques](LINEAR-TRACE-CLIQUES.md) | Many minimum-neighbour traces with pair overlap s and no triple overlap when the petal inequality is saturated. |
@@ -36,7 +37,7 @@ conditional construction obstruction as an answer.
 | [Near-minimum dense-core barrier](NEAR-MINIMUM-DENSE-CORE.md) | For a wider fixed-core class, beating the classical construction near its start even with unrestricted shared padding and no core three-wise assumption. |
 | [Shared-padding dense-core barrier](../erdos-hajnal-tuza-local-transversal/DENSE-CORE-SHARED-PADDING-BARRIER.md) | Beating the classical threshold near its start by arbitrary shared padding around a fixed dense core. |
 
-The main unresolved step is to derive a fixed dense core (possibly
-above the rigid minimum rank) from the unconditional minimum-pair
-structure, or to build a candidate that provably escapes such
-cores. No such reduction or construction is established.
+The new candidate forces a common core in the hypothetical limit
+at the old upper coefficient, where the local condition then fails.
+The precise asymptotic coefficient and the optimal finite function
+remain open. The argument has no independent review or Lean check.
