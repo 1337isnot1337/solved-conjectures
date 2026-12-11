@@ -1,6 +1,6 @@
 # A random induced subgraph can preserve the full independence number
 
-Let $`\alpha(G)`$ be the maximum cardinality of an independent set in a finite simple graph $`G`$. For a number $`0<p\le 1`$ let $`W_p`$ contain each vertex independently with probability $`p`$.
+Let $`\alpha(G)`$ be the maximum cardinality of an independent set in a finite simple graph $`G`$. For a number $`0\lt p\le 1`$ let $`W_p`$ contain each vertex independently with probability $`p`$.
 
 **Theorem.** For every fixed $`p`$ in this range there are graphs $`G_j`$ with $`n_j=|V(G_j)|\to\infty`$ such that
 
@@ -93,7 +93,7 @@ Outside these two failure events, choose $`T`$ to index the unique bad copy if t
 The probability bound to this point averages over marks and retention. Hence some **fixed** marking has conditional failure probability at most
 
 ```math
-L^4\eta^2+KQ(1-p_1)^s. \tag{1}
+L^4\eta^2+KQ(1-p_1)^s. \qquad (1)
 ```
 
 Whenever this is less than one, the deterministic upper bound is attained in $`G`$ itself, so $`\alpha(G)=(L+m)K`$. Only the retained vertices are random in subsequent uses of this fixed graph.
@@ -186,3 +186,9 @@ Set $`p=1/2`$ and put $`a=1/8192`$. We can fix the independence ratio **exactly*
 since $`\delta\lt\tau 4^{-B}`$. This contradicts the probability tending to one. Only the maximum sets were needed from the proposed partition of near-maximum maximal independent sets.
 
 These are three implications of a single construction. The graphs are general graphs. No corresponding claim is made about Hamming powers of Kneser graphs, the success probabilities in Levine's original game, or the size of the smallest deterministic transversal of the maximum independent sets.
+
+## 5. A regular version
+
+The failure of the gap also occurs in regular graphs of degree half their order. Apply the augmented switching construction of [Bai, Chang and Yan, Lemma 3.1](https://arxiv.org/pdf/2608.18963v1#page=5) to $`H_j`$. Here is the argument for the sampling claim.
+
+Let $`D`$ be the disjoint union of three copies of $`H_j`$ and take two layers, each inducing $`D`$. Join two vertices in opposite layers exactly when their underlying vertices in $`D`$ are equal or nonadjacent. Each vertex has degree $`|V(D)|`$. An independent set using both layers projects onto sets whose cross pairs are all edges of $`D`$. Both projections must therefore lie in a single common copy of $`H_j`$, and together have size at most $`2K_j`$. A single layer has independence number $`3K_j`$. Thus the regular graph has independence ratio $`1/16384`$. With probability at least $`1-3\eta_j`$, the first layer alone contains an independent set of size $`3K_j`$ after sampling, by the union bound on its three copies.
