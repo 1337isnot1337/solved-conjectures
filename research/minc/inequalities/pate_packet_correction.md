@@ -1,8 +1,12 @@
 # Pate's indicator inequality and Gaussian packet replacement
 
-Research checkpoint, 20 November 2026 (America/Chicago). This is a prior-art correction and a deduction from an established theorem. It is not a new resolution of Marcus's or Chollet's conjecture.
+**Correction, 11 December 2026.** The 20 November deduction used an incorrect general assertion. [Sharp logarithmic growth of the Bapat–Sunder eigenvalue ratio, `7, Corollary 7.1](https://doi.org/10.5281/zenodo.24509057) reports counterexamples to Pate's Theorem 7 for every fixed compound order at least two. See also the [later fixed-rank examples](https://www.evidencepress.org/releases/higher-permanental-compounds-fixed-rank/). These are preprints. Section 7 distinguishes a valid case, the indicator of all subsets of a given size inside one fixed set, from arbitrary families.
 
-## The established inequality
+The obstruction is visible in the direct sum construction in that source. Taking one index from each summand gives a principal submatrix equal to a tensor power of the first compound. A large eigenvalue can then give a large indicator quotient. The argument does not say that the violating sets are disjoint packets or paired subsets.
+
+The formulas below are **conditional reductions**. In (1), the identity for the derivative holds, but the sign requires an additional argument for the packet indicator. In (2)–(6), the estimates invoking the indicator bound also require separate proofs for the indicated families. The subset indexing and the expansions survive. None of these implications should be used here as an unconditional proof. The later [Zhang preprint on Chollet's conjecture](https://arxiv.org/abs/2612.07595) treats the original endpoint by another method.
+
+## The failed premise
 
 For a positive semidefinite Hermitian matrix `H` of order `N`, define the complementary-permanent matrix
 
@@ -14,7 +18,7 @@ For a positive semidefinite Hermitian matrix `H` of order `N`, define the comple
 ```
 
 
-Pate proved that every indicator vector `x` satisfies
+Pate's Theorem 7 states that every indicator vector `x` satisfies
 
 
 ```math
@@ -24,7 +28,7 @@ x^*\mathcal C_s(H)x\leq \|x\|_2^2\mathop{\mathrm{per}}H. \tag{P}
 
 The source is T. H. Pate, [*On permanental compounds*](https://www.sciencedirect.com/science/article/pii/S0024379507002273), Linear Algebra and its Applications 429 (2008), 1093–1101, DOI [10.1016/j.laa.2007.05.019](https://doi.org/10.1016/j.laa.2007.05.019). The primary publisher abstract states this precise indicator-vector result; the abstract is also available in the [author publication record](https://www.researchgate.net/publication/242987400_On_permanental_compounds). The full 2008 text was not obtained in this pass. Its statement and notation are reproduced explicitly in Section 5 of M. A. Aouichaoui and F. Zhang, [*A Solution to a Permanent Conjecture of Pate*](https://www.preprints.org/manuscript/202609.2464), posted 29 September 2026. That section was read in full. The 2026 article's new two-index theorem is separate from the older indicator theorem used here.
 
-The restriction to indicator vectors matters. The inequality for every complex vector would assert a spectral bound that is false. No such extension is used below.
+The restriction to indicator vectors is insufficient in general. In the deductions below, (P) stands for its special instance on the indicated family.
 
 ## The endpoint derivative in Marcus's replacement path
 
@@ -68,7 +72,7 @@ M'(1)=m\mathop{\mathrm{per}}A-
 ```
 
 
-The inequality is exactly (P) for the indicator of the `m` packet subsets. Thus the endpoint derivative is already controlled in every order and at every packet size. This does not prove that `M'(t)` is nonnegative in the interior, or that `M(1)>=M(0)`.
+The sign would follow from (P) for the indicator of the `m` packet subsets. The arbitrary-indicator assertion cannot supply this step. This does not prove that `M'(t)` is nonnegative in the interior, or that `M(1)>=M(0)`.
 
 ## Every two-part Chollet occupation coefficient
 
@@ -82,7 +86,7 @@ T_r(B)=\sum_{\substack{S,T\subseteq[n]\\|S|=|T|=r}}
 ```
 
 
-Then the established theorem implies
+The proposed estimate is
 
 
 ```math
@@ -109,9 +113,9 @@ Both blocks of `H` are positive semidefinite. There are `binom(n,r)` selected su
 ```
 
 
-and the same identity holds for the complementary minors. Hence the selected principal sum of `C_{2r}(H)` is `T_r(B)`, while `per(H)=(per B)^2`. This proves (2). The cases `r=0,n` are equalities by direct inspection.
+and the same identity holds for the complementary minors. Hence the selected principal sum of `C_{2r}(H)` is `T_r(B)`, while `per(H)=(per B)^2`. Consequently (2) is exactly this instance of (P). The cases `r=0,n` are equalities by direct inspection.
 
-In particular, taking `r=1` proves
+In particular, the case `r=1` would give
 
 
 ```math
@@ -121,9 +125,9 @@ In particular, taking `r=1` proves
 ```
 
 
-The earlier note [Gaussian replacement note](../sign-matrices/chollet_gaussian_replacement.md) treated (3) as an unproved residual. That status should be corrected: (3), and the entire two-part family (2), follow from Pate's 2008 theorem.
+See the [Gaussian replacement note](../sign-matrices/chollet_gaussian_replacement.md) for the related sufficient coefficient comparisons.
 
-The same correction applies to the standard-representation discussion in [quadratic-dominance note](../combinatorial/quadratic_permanental_dominance.md). The natural permutation representation on `n` points is the direct sum of the trivial representation and the standard representation. The Fourier matrix in that module is `C_1(B)`, up to a transpose convention. Its trivial block is the scalar `p=per B`, so (3) gives
+The same caveat applies to the standard-representation discussion in [quadratic-dominance note](../combinatorial/quadratic_permanental_dominance.md). The natural permutation representation on `n` points is the direct sum of the trivial representation and the standard representation. The Fourier matrix in that module is `C_1(B)`, up to a transpose convention. Its trivial block is the scalar `p=per B`, so (3) gives
 
 
 ```math
@@ -133,7 +137,7 @@ The same correction applies to the standard-representation discussion in [quadra
 ```
 
 
-Thus the standard-representation case of quadratic permanental dominance is established in every order by this implication of the older theorem. Equivalently, the total Fischer-deficit compensation written in the earlier note is established. Its stronger row-by-row variant does not follow from this argument and is not asserted.
+Thus (3) would give the standard-representation case of quadratic permanental dominance, equivalently the total Fischer-deficit comparison in that note. Neither it nor the stronger row-by-row bound is proved by this reduction.
 
 For general `r<=n/2`, (2) gives
 
@@ -145,7 +149,7 @@ For general `r<=n/2`, (2) gives
 ```
 
 
-This is a bound on a sum of two-row Fourier blocks. For `r>=2`, subtracting the upper bound for `r-1` is invalid: two upper bounds do not bound their difference. Therefore this observation does not prove the separate quadratic inequality for every two-row shape, much less for every irreducible character.
+This would bound a sum of two-row Fourier blocks. For `r>=2`, subtracting the upper bound for `r-1` is invalid: two upper bounds do not bound their difference. Therefore this observation does not prove the separate quadratic inequality for every two-row shape, much less for every irreducible character.
 
 ## Two-copy mixing and the exact limit of this deduction
 
@@ -160,7 +164,7 @@ Let `X` and `W` be independent proper complex Gaussian vectors with covariances 
 ```
 
 
-Thus every mixture of two independent copies satisfies the required upper product-moment bound. In particular, equal two-copy averaging cannot violate the Chollet comparison at its first averaging step.
+The equality is the two-copy expansion. The inequality would follow from (2).
 
 Equation (4) is not a proof for an arbitrary number of independent copies. In the occupation-coefficient induction, after fixing the first row and column sets `S,T`, the remaining matrix is `B[S^c,T^c]`. When `S!=T`, this is a cross-minor, which need not be Hermitian or positive semidefinite. Applying (2) to that matrix is invalid. Equivalently, after one mixing step the coordinate is a sum of two products of independent Gaussian forms, and it generally has no representation as one product of two Gaussian linear forms. The class used in the proof has not been shown closed under mixing.
 
@@ -177,7 +181,7 @@ For at least three occupied copies, the still-unproved sufficient coefficient co
 ```
 
 
-The all-singleton case of (5) is already Chollet's self-pair inequality, after division by `n!`. The two-part deduction therefore does not remove the full conjecture's remaining difficulty. No solved-entry count changes.
+The all-singleton case of (5) is Chollet's self-pair inequality after division by `n!`.
 
 ## A further cofactor-product consequence
 
@@ -189,7 +193,7 @@ D_{ij}=b_{ij}\mathop{\mathrm{per}}B(i\mid j).
 ```
 
 
-Another direct consequence of (P) is
+Another conditional consequence of (P) is
 
 
 ```math
@@ -216,12 +220,12 @@ b_{\sigma(r),\tau(r)}\mathop{\mathrm{per}}B(\sigma(r)\mid\tau(r))
 ```
 
 
-The selected matrix is the Schur power matrix of `D`. Each of its row sums is `per D`, so applying (P) gives `n! per D <= n! per H = n!(per B)^n`, proving (6) without a limit or asymptotic extraction.
+The selected matrix is the Schur power matrix of `D`. Each of its row sums is `per D`, so the corresponding instance of (P) would give `n! per D <= n! per H = n!(per B)^n`, equivalent to (6).
 
 The matrix `D` is positive semidefinite by the Gram representation of permanental minors and the Schur product theorem. Its row sums are `per B` by Laplace expansion. When `per B>0`, (6) says that the permanent of `D/(per B)` is at most one. This concerns a specific cofactor product, whose entries can have complex phases. It does not assert the same upper bound for every positive semidefinite line-sum-one matrix.
 
-No transformation is known here that converts (6) into `per(|B|^2)<=(per B)^2`. In particular, appending an identity block only appends the corresponding scalar block to `D`; it cancels out of (6) and yields the same original inequality. A padding argument that discards the complementary cofactors would be invalid. This is recorded as a corollary of a prior theorem, with no claim that the corollary's formulation is new.
+No transformation is known here that converts (6) into `per(|B|^2)<=(per B)^2`. In particular, appending an identity block only appends the corresponding scalar block to `D`; it cancels out of (6) and yields the same original inequality. A padding argument that discards the complementary cofactors would be invalid. The reduction is conditional.
 
 ## Check of the reduction
 
-The accompanying [exact certificate script](pate_packet_certificates.py) checks the selected-subset indexing and the two-copy polynomial identity in exact arithmetic on a fixed rational Gram example. It also exhibits a nonprincipal cross-minor that is not Hermitian, so the proposed induction's missing hypothesis is explicit. The proof of (2) is the general block-diagonal argument above; a bounded check is not used as its justification.
+The accompanying [exact certificate script](pate_packet_certificates.py) checks the selected-subset indexing and the two-copy polynomial identity in exact arithmetic on a fixed rational Gram example. It also exhibits a nonprincipal cross-minor that is not Hermitian, so the proposed induction's missing hypothesis is explicit. A bounded check cannot certify (2).

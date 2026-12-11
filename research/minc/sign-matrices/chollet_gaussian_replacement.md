@@ -159,9 +159,9 @@ For alpha=(n−1,1), it becomes
 ```
 
 
-Correction, 20 November 2026: this quadratic cofactor inequality, and every occupation with only two nonzero parts, follows from Pate's 2008 indicator-vector theorem. Apply that theorem to `A direct_sum conjugate(A)` and the paired subsets `S union (n+S)`. The complete deduction is in [the Pate correction](../inequalities/pate_packet_correction.md), with [exact indexing checks](../inequalities/pate_packet_certificates.py).
+**Correction, 11 December 2026.** The [updated Pate note](../inequalities/pate_packet_correction.md) withdraws the general indicator bound previously used for the quadratic cofactor and two-part occupation inequalities. The [exact indexing checks](../inequalities/pate_packet_certificates.py) remain valid.
 
-Consequently, mixing two independent copies has the required product-moment bound. The sufficient family for three or more occupied copies is still unproved. Iteration through a cross-minor is invalid because that minor need not be Hermitian or positive semidefinite, and a mixture of two packets need not remain a single product packet. The all-singleton occupation case is already the self-Chollet inequality. Neither the two-part result nor the exact interpolation above proves the full conjecture.
+The two-part estimates would imply the product-moment bound for mixing two independent copies. The sufficient family for three or more occupied copies is still unproved. Iteration through a cross-minor is invalid because that minor need not be Hermitian or positive semidefinite, and a mixture of two packets need not remain a single product packet. The all-singleton occupation case is already the self-Chollet inequality. See the later [Zhang preprint](https://arxiv.org/abs/2612.07595) for a different approach to the original conjecture.
 
 ## Source scope
 

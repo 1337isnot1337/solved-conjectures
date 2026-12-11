@@ -4,7 +4,7 @@ Independent algebraic review, 20 November 2026 (America/Chicago), of [the quadra
 
 ## Source-status correction
 
-The algebraic reductions in this review remain correct. A later source check on the same research date found that the standard-block norm inequality and the equivalent total Fischer-deficit comparison follow from Pate's 2008 indicator theorem by using `A direct_sum conjugate(A)`. [The correction](pate_packet_correction.md) records the general proof and the source-access limit. Thus the total standard-block compensation is established. The stronger rowwise inequality and the separate bounds for all other irreducible blocks are not established by this deduction. The earlier review verified the displayed algebra; it did not justify treating the standard case as a new open target.
+**11 December 2026.** The algebraic reductions remain valid. The [updated source check](pate_packet_correction.md) withdraws the November assertion that Pate's general indicator statement justifies the standard-block norm and total Fischer-deficit estimates. This review does not prove these estimates.
 
 ## Direct sums
 

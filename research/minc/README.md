@@ -186,9 +186,9 @@ Both notes have been checked as partial results. No completed entry is added. A 
 
 ## Pate source correction
 
-The [Pate indicator-theorem correction](inequalities/pate_packet_correction.md) establishes the Marcus replacement endpoint derivative, every two-part Chollet occupation bound, the standard-representation case of quadratic permanental dominance in every order, and a cofactor-product permanent bound as consequences of the 2008 theorem. [Exact checks](inequalities/pate_packet_certificates.py) verify the subset indexing and polynomial identities. The Gaussian replacement and quadratic-dominance notes, including the review's source-status paragraph, have been corrected: the total standard-block Fischer-deficit compensation is established, rather than an unresolved target.
+**11 December 2026.** The [Pate correction](inequalities/pate_packet_correction.md) withdraws the general indicator premise in view of [Corollary 7.1 of the Bapat–Sunder ratio preprint](https://doi.org/10.5281/zenodo.24509057). This leaves only conditional reductions here for the Marcus replacement derivative, the two-part occupation estimates, the standard representation and the cofactor-product bound. The [exact checks](inequalities/pate_packet_certificates.py) concern indexing and polynomial identities.
 
-The result does not extend by subtracting cumulative two-row upper bounds, by applying the PSD theorem to cross-minors, or by silently iterating two-copy mixing. Full quadratic dominance, Chollet and Marcus remain open here. This source correction adds no newly resolved conjecture.
+The [December solution claim for Chollet](https://arxiv.org/abs/2612.07595) uses a different argument. No new resolution is claimed here.
 
 
 ## Polynomial-recurrence obstruction

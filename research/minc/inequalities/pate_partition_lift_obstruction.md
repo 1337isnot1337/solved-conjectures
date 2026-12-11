@@ -41,7 +41,7 @@ For each `S`, select `S_j` from the `j`th copy of each of the two conjugate fami
 ```
 
 
-Pate's established indicator-vector theorem therefore yields exactly
+The [failed general indicator bound](pate_packet_correction.md) would yield the following conditional estimate
 
 
 ```math
@@ -152,4 +152,4 @@ Q(B)\leq p^2,
 
 which is self-Chollet. When `p=0`, a PSD input has a zero row, so self-Chollet is immediate. This argument proves an implication, not the converse or (4). It prevents the nonlinear repair from being treated as a routine intermediate estimate.
 
-Pate's theorem and its primary-source access limits are recorded in [the Pate correction](pate_packet_correction.md). All examples and padding identities above are exact. No new named conjecture resolution is claimed.
+The failure of the general assertion and the primary-source access limits are recorded in [the Pate correction](pate_packet_correction.md). All examples and padding identities above are exact. No new named conjecture resolution is claimed.
