@@ -239,10 +239,26 @@ See [the scope notes](CONTENTS.md#precise-scope) and each result's proof for hyp
 
 Sources are linked in the [catalogue](CONTENTS.md#primary-sources) and individual proofs.
 
+## Sponsors
 
+<!-- SPONSORS:START -->
+<p align="center">
+  <a href="https://variadic.sh">
+    <img src="https://avatars.githubusercontent.com/u/348547174?v=4&amp;s=128" width="64" alt="Variadic" /><br />
+    <strong>Variadic</strong>
+  </a>
+</p>
 
+### Supporters
 
+- [@YouKnowChatta](https://github.com/YouKnowChatta)
+<!-- SPONSORS:END -->
 
+<p align="center">
+  <a href="https://github.com/sponsors/1337isnot1337">
+    <img src="https://img.shields.io/badge/Sponsor_on_GitHub-compute_%26_research-805e74?style=flat-square&logo=githubsponsors&logoColor=white&labelColor=514150" alt="Sponsor @1337isnot1337 on GitHub" />
+  </a>
+</p>
 
 <details>
 <summary>Citation and sources</summary>
