@@ -24,6 +24,7 @@ See the [working catalogue on `research`](https://github.com/1337isnot1337/solve
 
 ## Partial results on open problems
 
+- **The arithmetic Kakeya conjecture.** The finite-slope sum-difference exponent is strictly below the largest root of the Katz–Tao cubic. The proof gives a gap of ten to the power minus 24,000 and consequences for long progressions and self-powers modulo primes. The infimum-one problem remains open. [Proof, audit and exact checks](results/arithmetic-kakeya/). No independent review or Lean verification.
 - **Erdős’s triangle-free bipartization conjecture (partial).** The sharp weighted bound holds for all four Vega families and all homomorphic preimages, allowing arbitrary missing template edges. The full conjecture remains open. [Written proof and independent review](results/erdos-23-vega/).
 
 The [26 November theorem collection](docs/research-results/README.md) gives the proofs for five open Erdős problems and four other open conjectures, the separately reviewed resolutions, and the review status of the graphical zero-density extension.
