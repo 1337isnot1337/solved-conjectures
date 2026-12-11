@@ -550,6 +550,10 @@ Complete for both written conclusions. The literal count has exact degree `2r` i
 The pinned strict source build, all-owned transitive axiom audit (815 declarations, 719 theorems), and stock kernel replay passed for the exact six-module closure. The aggregate repository gate is separate. [Lean scope and receipt](../results/burstein-a218225-enumeration/FORMALIZATION.md).
 
 
+## Martins’s sharp counting question for minimal covering systems
+
+Run `python3 -I -B results/erdos-1188-covering-systems/check.py` with assertions enabled. This checks the two-group construction by exact congruences, including all 512 individual assignments and 81 private integers after minimization. The [self-audit](../results/erdos-1188-covering-systems/audit.md) describes the finite scope and separately checks the limiting argument. There has been no independent review or Lean verification.
+
 ## Pomerance–Sárközy’s fluctuation conjecture
 
 With the pinned Lean toolchain and Mathlib installed, run the target

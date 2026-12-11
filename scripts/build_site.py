@@ -221,6 +221,7 @@ STATUS_LABEL_SLUGS = {
     "Ferroni–Higashitani’s edge-polytope Ehrhart positivity conjecture": "ferroni-higashitani-edge-polytope-ehrhart",
     "Parashar’s regular constituent conjecture": "parashar-gln-regular-principal-series",
     "Shiu’s harmonic denominator counting conjecture": "shiu-harmonic-denominators",
+    "Martins’s sharp counting question for minimal covering systems": "erdos-1188-covering-systems",
     "Hegyvári’s conjecture": "hegyvari-floor-doubling",
     "Ma–Tang’s random subset-sum threshold conjecture": "ma-tang-random-subset-sums",
     "Féray’s conjugate-power word-measure conjectures": "feray-conjugate-power-word",

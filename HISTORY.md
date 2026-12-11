@@ -1,5 +1,9 @@
 # History
 
+## 11 December 2026 — Minimal distinct covering systems
+
+A [construction using binary linear maps](results/erdos-1188-covering-systems/proof.md) answers both limits in Pedro Martins’s Question 6.7. The leading constant is $`1-\log 2`$ for both the logarithmic count and the maximum number of classes at their respective scales. The [source note](results/erdos-1188-covering-systems/sources.md) distinguishes this sharpening of the Erdős 1188 catalogue question from the earlier estimates and the historical packing problem. [Self-audit and checks](results/erdos-1188-covering-systems/audit.md)
+
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
