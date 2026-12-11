@@ -147,6 +147,12 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 | --- | --- | --- | --- |
 | [Erdős’s nine-color critical graph conjecture](results/erdos-917-critical-graphs/) | The maximum edge count in an n-vertex 9-critical graph has lower coefficient 2/5, exceeding the predicted 1/3. The construction works for every fixed k ≥ 7. The six-color problem remains separate. | ⬜ Not formalized | [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Sources and checks](results/erdos-917-critical-graphs/REVIEW.md) |
 
+## Density of residue intervals at square moduli
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős’s square-modulus density question](results/erdos-676-square-density/) | At any set of bases with proper initial intervals, the exceptions have positive density exactly when the sum of width divided by the square of the base converges. Includes quantitative concentration. Eventual coverage is a separate question. | ⬜ Not formalized | [Proof](results/erdos-676-square-density/proof.md) · [Sources and checks](results/erdos-676-square-density/audit.md) |
+
 ## Erdős–Selfridge binomial coefficients
 
 | Result | Scope | Lean status | Evidence |
@@ -636,6 +642,8 @@ The [wild-number proof](results/wild-number-complete-graphs/) covers Conjecture 
 These are mathematical claims with explicit proofs and computer checks, **not peer-reviewed publications**. A literature search cannot establish that a counterexample or stronger theorem is the first discovery. Please cite the primary publications when discussing the original conjectures.
 
 ## Primary sources
+
+- **Erdős’s square-modulus density question.** [Paul Erdős, *Some Unconventional Problems in Number Theory*, Mathematics Magazine 52 (1979), p. 68, problem 3](https://users.renyi.hu/~p_erdos/1979-22.pdf#page=2), the reciprocal-sum prediction and the almost-all version of (3).
 
 - **Ferroni–Pagaria–Vecchi’s type B real-rootedness conjecture.** [Ferroni–Pagaria–Vecchi, arXiv:2603.01956v3, Conjecture 4.13 and Theorem 4.15](https://arxiv.org/html/2603.01956v3). [Bérczi–Kiem's type A proof](https://arxiv.org/html/2605.29151v2) supplies the model for the moving-root argument, not the type B zero count.
 
