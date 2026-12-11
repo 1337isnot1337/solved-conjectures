@@ -121,6 +121,7 @@ PARTIAL_CATEGORIES = {
     "frankl-generator-families": "Combinatorics",
     "lonely-runner-two-insertions": "Lonely runners",
     "erdos-gyarfas-abelian-covers": "Graph theory and discrete geometry",
+    "gyires-rank-two": "Permanent minima",
     "hadamard-2396": "Combinatorics",
 }
 SOURCE_TITLES = {
@@ -316,6 +317,7 @@ STATUS_LABEL_SLUGS = {
     "Chen–Kitaev–Zhang's record conjectures": "chen-kitaev-zhang-records",
     "Zhu's generalized Jacobi–Stirling conjecture": "zhu-jacobi-stirling",
     "Baricz–Pogány's asymptotic-coefficient positivity conjecture": "baricz-pogany-coefficients",
+    "Gyires’s permanent inequality in rank two": "gyires-rank-two",
     "Malek's conjecture": "malek-subpermanent",
     "Pula–Song–Wanless conjecture": "pula-song-wanless",
     "Perron root of permanental compounds": "perron-root-permanental-compounds",

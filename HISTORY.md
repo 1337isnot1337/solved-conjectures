@@ -1,5 +1,9 @@
 # History
 
+## 11 December 2026 — Gyires’s permanent inequality in rank two
+
+The [rank-two argument](results/gyires-rank-two/) proves the squared Gram bound in every order from 16 onwards. Together with Goyal’s theorem through order 15 this gives the rank-two case of Minc’s Conjecture 20. It leaves higher ranks open. The exact checks cover the numerical estimates. The new proof has no independent review or Lean verification.
+
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
