@@ -8,4 +8,6 @@ This implies that the only real symmetric matrices supported on the edges and di
 
 The proof assumes no symmetries of the graph. Its existence remains open. The [earlier triangle-exterior work](https://github.com/1337isnot1337/solved-conjectures/tree/research/research/conway-99-triangle) studies a different question.
 
-Written proof with a self-audit, no independent mathematical review, refereeing or Lean verification. If you use the result, please cite [Cinna Davis](https://itsdavis.com/) and the [proof in this repository](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/conway-99-transport/PROOF.md). For author context see [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337).
+Developed with OpenAI Codex in Cinna Davis’s solved-conjectures project. Written proof with a self-audit. There is no Lean formalization, independent mathematical review or external refereeing.
+
+If you use the result, please cite [Cinna Davis](https://itsdavis.com/) and the [proof in this repository](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/conway-99-transport/PROOF.md). For author context see [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337).
