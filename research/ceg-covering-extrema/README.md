@@ -1,6 +1,6 @@
 # Chung–Erdős–Graham covering products
 
-Research on [#1255](https://github.com/1337isnot1337/solved-conjectures/issues/1255) and [#1258](https://github.com/1337isnot1337/solved-conjectures/issues/1258). These are working proofs awaiting independent review. The candidate theorem gives both extrema for every n ≥ r ≥ 3, together with an equality test for all hypergraphs, including ties. The written proof uses a small finite search and explicit block systems, checked by [a standard-library verifier](verify.py). No Lean verification or external refereeing is claimed.
+Research on [#1255](https://github.com/1337isnot1337/solved-conjectures/issues/1255) and [#1258](https://github.com/1337isnot1337/solved-conjectures/issues/1258). The proposed solution gives both extrema for every n ≥ r ≥ 3, together with an equality test for all hypergraphs, including ties. The written proof uses a small finite search and explicit block systems, checked by [a standard-library verifier](verify.py). [Self-review and scope](sources.md#scope-and-self-review). The proof has had no independent mathematical review, Lean verification or external refereeing.
 
 ## Question and scope
 
@@ -10,7 +10,7 @@ The [1979 paper, pp. 600–601](https://users.renyi.hu/~p_erdos/1979-16.pdf) tre
 
 The [minimum](#the-minimum) is a single ceiling. The [maximum and equality test](#maximum-product-and-extremizers) use a list of n−r+1 integers.
 
-For n−r+1 ≥ max(74, 2r²) there is also an explicit [classification of all maximizers](structure.md). Every one has a core, a fixed (r−1)-set in it and single edges attaching the other vertices to that set. All core edges missing any member of the fixed set are forced. The remaining core edges are optional.
+For n−r+1 ≥ max(74, 2r²) there is also an explicit [classification of all maximizers](structure.md). Every one has a core, a fixed (r−1)-set in it and single edges attaching the other vertices to that set. Every core r-set omitting at least one member of the fixed set is forced. The remaining core edges are optional.
 
 ## The minimum
 
@@ -75,7 +75,7 @@ For k from 1 to n−r+1 put q = ⌈k/r⌉, d = k−(q−1)r−1 and h = n−k−
 
 **The maximum of τρ is the largest k b(k) in this list.** All listed products are attainable. The complete system gives the first case and the complete core construction gives the last. The exceptional examples in the middle case are supplied by [parity](boundary.md#the-divisibility-obstruction-giving-examples) and [intersecting blocks](finite.md). The [matching induction](all-matchings.md) proves the upper bound when h ≥ 2. When h = 1 the [parameter comparison](boundary.md) and [small cases](finite.md) exclude every further exception that could equal or exceed the best ordinary product. The formula makes no claim about the greatest ρ at fixed k when even the one-unit upper bound is strictly below the maximum product.
 
-For example at order 15 and uniformity 8, the seven-set construction on 15 points gives τρ = 7 × 3 = 21, beating the ordinary maximum 20. At order 16 and uniformity 9 the corresponding construction is impossible by the [colour count](finite.md#the-colour-count-at-n--2k2). The maximum is 20, attained at both (τ,ρ) = (4,5) and (5,4).
+For example at order 15 and uniformity 8, the seven-set construction on 15 points gives τρ = 7 × 3 = 21, beating the ordinary maximum 20. At order 16 and uniformity 9 the corresponding construction is impossible by the [colour count](finite.md#the-colour-count). The maximum is 20, attained at both (τ,ρ) = (4,5) and (5,4).
 
 Here is a uniform structural test for all ties, using only containment and disjointness. Retain each pair (k,b) with b = b(k) attaining the largest product. A system without isolates is extremal if and only if it passes the following two tests for one retained pair.
 

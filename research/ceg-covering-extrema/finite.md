@@ -21,9 +21,9 @@ Given a family at a larger order, identify two points outside a block. Keep the 
 
 The first two exclusions follow from the [elementary pair and triple arguments](boundary.md#reading-the-table). For the last three we give a uniform counting argument.
 
-## The colour count at n = 2k+2
+## The colour count
 
-Suppose 5 ≤ k ≤ 7. Take an inclusion-minimal transversal T of the **blocks**. Such a set has at most k points if we start with a block and remove redundant points. It has at least two since the total intersection is empty. Let U be its complement. Give each (k−1)-set in U all the colours in T by which it extends to a block. Every list is nonempty because T meets all blocks. Every point of T is used because T is minimal.
+Let n = 2k+2. Suppose 5 ≤ k ≤ 7. Take an inclusion-minimal transversal T of the **blocks**. Such a set has at most k points if we start with a block and remove redundant points. It has at least two since the total intersection is empty. Let U be its complement. Give each (k−1)-set in U all the colours in T by which it extends to a block. Every list is nonempty because T meets all blocks. Every point of T is used because T is minimal.
 
 First take a (k+1)-set J in U whose lists together contain at least two colours. Such a J exists since two (k−1)-sets in U can be joined by successive one-point exchanges. Either a single list has two colours or one encounters a change of colour along the way. Call the union of lists on J its palette, of size m. Call the k-subsets of J its rows.
 
