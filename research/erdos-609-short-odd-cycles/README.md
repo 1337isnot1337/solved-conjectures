@@ -3,7 +3,7 @@
 **Research on [Erdős #609](https://www.erdosproblems.com/609), [issue #1371](https://github.com/1337isnot1337/solved-conjectures/issues/1371).**
 The question of Erdős and Graham is to estimate the largest possible odd girth of a `k`-edge-colouring of the complete graph on $`2^k+1`$ vertices. Here odd girth means the length of a shortest monochromatic odd cycle. See [question (iii), printed page 526](https://users.renyi.hu/~p_erdos/1975-23.pdf#page=12) and the [source and scope notes](sources.md).
 
-The [strongest upper bound here](gaussian-upper.md) is of order at most $`k^{5/2}`$. It refines the [cubic bound](polynomial-upper.md) by replacing random partitions with Gaussian weights. The separate result below is an exact optimum for a specified family of expansions. One new coordinate can increase the lengths of arbitrarily many old coordinates at once. It does not give the order of the unrestricted Ramsey function. The argument is self-checked, with no independent review or Lean proof.
+The [quadratic upper bound](quadratic-upper.md) applies to every colouring. It uses the bipartite double cover of each colour and factors the overlaps of half-dimensional subspaces. The earlier [Gaussian](gaussian-upper.md) and [random partition](polynomial-upper.md) proofs give the weaker exponents five halves and three. The separate result below is an exact optimum for a specified family of expansions. One new coordinate can increase the lengths of arbitrarily many old coordinates at once. It does not give the order of the unrestricted Ramsey function. The argument is self-checked, with no independent review or Lean proof.
 
 ## What an expansion must do
 
