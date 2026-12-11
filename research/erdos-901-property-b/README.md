@@ -1,0 +1,104 @@
+# The Property B problem and large intersections
+
+[Erdős 901](https://www.erdosproblems.com/901) asks for the order
+of the smallest number $`m(n)`$ of edges of an $`n`$-uniform
+hypergraph with chromatic number three. For $`n\ge2`$ this is the
+same as the smallest size of a family without a proper two-coloring.
+In an edge-minimal such family, removing one edge permits a proper
+two-coloring. Recolor one point of the removed edge with a third
+color to obtain a proper three-coloring of the whole family.
+
+[Erdős and Lovász, p. 610](https://users.renyi.hu/~p_erdos/1975-34.pdf#page=2)
+suggested $`m(n)=\Theta(n2^n)`$. The classical general bounds are
+
+```math
+2^n\sqrt{n/\log n}\ \ll\ m(n)\ \ll\ n^2 2^n.
+```
+
+**Partial result.** Fix $`0\lt\epsilon\lt1`$ and $`A\ge3`$. If a
+non-two-colorable family has at most $`n^{1-\epsilon}2^n`$ edges,
+even after deleting any $`2^n/16`$ or fewer edges the surviving
+family $`J`$ must have
+
+```math
+\sum_{\substack{e,f\in J,\ e\ne f\\ j=|e\cap f|>s}}
+j n^{-Aj/n} 2^{-|e\cup f|}
+\ \gg_{\epsilon,A}\ \frac{n}{(\log n)^3},
+\qquad
+s=\frac{\log_2 n}{\binom{1+\lceil6/\epsilon\rceil}{2}} .
+```
+
+The theorem concerns the weighted tail of the intersection sizes.
+It still allows an obstruction with sufficiently many large overlaps.
+In particular it gives no improvement to the unrestricted lower
+bound in this note.
+
+[Proof](PROOF.md) · [Finite checks](check_restrictions.py) ·
+[Issue and source search](https://github.com/1337isnot1337/solved-conjectures/issues/1607)
+
+## What the condition measures
+
+The factor $`2^{-|e\cup f|}`$ is the probability that both edges
+are red in a fair coloring. The polynomial damping allows some
+nearly identical edges. For example, suppose that in $`J`$ each edge
+$`e`$ has at most $`C 2^{n-j}/j^2`$ other edges meeting it in exactly
+$`j`$ places whenever $`j>s`$. Then the sum is
+$`O(n^{1-\epsilon}\log n)`$ and the original family has Property B
+for sufficiently large $`n`$. There is no maximum degree assumption
+or restriction on the number of intersections of size at most $`s`$.
+
+For comparison, sample at most $`n^{1-\epsilon}2^n`$ independent
+uniform $`n`$-subsets of an $`n^2`$-element set. Given the first set,
+the probability that a second set contains any specified $`j`$ of
+its points is at most $`n^{-j}`$. Thus the probability of intersection
+at least $`j`$ is at most $`1/j!`$. The expected weighted tail is
+at most
+
+```math
+n^{2-2\epsilon}\sum_{j>s} j 2^j/j!,
+```
+
+which decays faster than any inverse power of $`n`$, since
+$`s`$ is a fixed positive multiple of $`\log n`$. This is a scale
+comparison only. The theorem is deterministic.
+
+## Argument and checks
+
+An adaptive partial coloring exposes first the vertices carrying
+the most weight above a threshold. The rule needs only the weights
+of constraints still alive. The difference between expected red
+and blue counts is a martingale. Conditioning on a single specified
+monochromatic edge turns the exposure of any vertex of that edge
+into a predictable drift. This bounds the weight of edges shortened
+substantially by the adaptive phase.
+
+A second random restriction preserves only a sparse set of free
+variables. A fixed high moment handles tuples with small pairwise
+intersections. In a tuple with a large intersection it is enough to
+charge a pair. The asymmetric local lemma completes the coloring
+and allows a separate exceptional family.
+
+Run `python3 check_restrictions.py` for exact arithmetic checks of
+the conditional expectation and stopped pair identities, the drift
+and the free-intersection formula. It runs all 128 full assignments
+for each of two seven-vertex families at each of three stopping
+thresholds. It also checks 60 small residual pair configurations.
+The proof does not use a finite cutoff.
+
+## Prior work and limits
+
+- [Radhakrishnan and Srinivasan](https://doi.org/10.1002/%28SICI%291098-2418%28200001%2916%3A1%3C4%3A%3AAID-RSA2%3E3.0.CO%3B2-2)
+  and [Cherkashin and Kozik](https://arxiv.org/abs/1310.1368) give
+  the general lower order above. The latter analyze random greedy
+  coloring through pairs meeting once.
+- [Ferber and Shapira](https://arxiv.org/abs/1903.04968) study the
+  minimum number of pairs meeting once and its equality case.
+  [Akhmejanova and Shabanov](https://arxiv.org/abs/1909.00448)
+  impose an upper bound on the largest pairwise intersection and
+  consider maximum edge degree.
+- The December 11, 2026 search in the issue includes primary papers,
+  available citing records, recent preprints, proof claims, repository
+  history and search limitations. Further searches on weighted
+  intersections, martingale restrictions and bounded edge intersections
+  turned up no matching theorem. This is self-checked research, with
+  no independent review or Lean formalization.
