@@ -51,3 +51,7 @@ In particular, if the progression hypergraph has maximum degree three and no Ber
 - A single degree-three deletion uses up the entire leading budget in Ouahchi's inequality. Merely changing the three coefficients while keeping that deletion free runs into the hypertree obstruction in [Open Problems Lab's analysis](https://github.com/kyleglsn22-spec/open-problems-lab/tree/main/explorer/erdos757/proof/six-elevenths).
 - Instead give a small cost to each deletion and use local sparsity to pay the initial cost. The point of the packing term is to get this cost back with a gain.
 - The minimum counterexample argument for the stronger estimate eliminates degrees above three. The uniform step treats the short-cycle configurations left by the claw estimate.
+
+## Work toward 6/11
+
+For the stronger sparse I11 proposal, the [leaf reduction](I11.md) leaves degrees two and three in any minimum-edge counterexample. The [matching bridge bound](BRIDGES.md) makes the perfectly matched part contribute nonnegative slack and identifies four types of small unmatched components that could still give a deficit.
