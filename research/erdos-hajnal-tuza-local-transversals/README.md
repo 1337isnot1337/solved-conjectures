@@ -12,6 +12,7 @@ conditional construction obstruction as an answer.
 | Note | What it rules out |
 |---|---|
 | [Repeated traces](MULTIPLICITY.md) and [the asymptotic bound](COVER.md) | A sequence approaching the unrestricted upper coefficient 1/5. The written candidate proves a strict asymptotic gap, without an explicit constant. |
+| [Disjoint omissions](DISJOINT-OMISSIONS.md) | Any improvement on the classical threshold with a sufficiently dense core, even allowing arbitrary shared padding. [Sources and checks for the two bounds](GAP-AUDIT.md) |
 | [Near-threshold petals](NEAR-THRESHOLD-PETALS.md) | A minimum pair without the required large, almost-disjoint exterior witnesses. |
 | [Two-wing balance](TWO-WING-BALANCE.md) | Concentrating essentially all overlap of two disjoint-cut witnesses in only one wing, when r−5t is sublinear. |
 | [Linear trace cliques](LINEAR-TRACE-CLIQUES.md) | Many minimum-neighbour traces with pair overlap s and no triple overlap when the petal inequality is saturated. |
