@@ -55,3 +55,5 @@ In particular, if the progression hypergraph has maximum degree three and no Ber
 ## Work toward 6/11
 
 For the stronger sparse I11 proposal, the [leaf reduction](I11.md) leaves degrees two and three in any minimum-edge counterexample. The [matching bridge bound](BRIDGES.md) makes the perfectly matched part contribute nonnegative slack and identifies four types of small unmatched components that could still give a deficit.
+
+[Leaf obstructions at zero slack](ZERO.md) include two different ten-point systems. The [direct count](check_zero.py) distinguishes them by the number of minimum transversals.
