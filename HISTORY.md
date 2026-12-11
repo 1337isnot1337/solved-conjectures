@@ -1,12 +1,80 @@
 # History
 
+## 11 December 2026 — Growth of the gap from the Moore bound
+
+[Biggs and Ito’s first question](results/moore-fixed-radius/EVEN.md) has an affirmative answer for every even girth they specify. A determinant and a polynomial trace estimate settle the positive-excess cases at girths eight and twelve and give a growing lower bound for positive bipartite defect at every fixed diameter from four on. The [companion theorem](results/moore-fixed-radius/PROOF.md) gives a power lower bound for both odd-girth excess and diameter defect at every fixed radius at least three.
+
+## 11 December 2026 — Ulam decompositions of triple systems
+
+[The growth orders](results/ulam-triple-decompositions/) answer the triple-system part of the question of Chung, Erdős and Graham for every fixed number of systems. The [two-system estimate](results/ulam-triple-decompositions/overlap.md) also covers every possible common edge count. For [larger families](results/ulam-triple-decompositions/many.md) the order changes at three and again at four systems. [Sources and self-review](results/ulam-triple-decompositions/sources.md) record the scope. No independent review or Lean verification.
+
+## 11 December 2026 — Sumsets modulo a prime
+
+[Green–Ruzsa’s prediction](results/green-ruzsa-prime-sumsets/) fails by a polynomial factor. The companion theorem gives the asymptotic for distinct difference sets and corrects the lower bounds for this case.
+
+## 11 December 2026 — Erdős–Pomerance’s mean matching conjecture
+
+The [two proofs](results/erdos-pomerance-mean-matching/) establish the conjectured polylogarithmic upper bound for the average length needed to match distinct multiples and give a two-term asymptotic for the prime case. The exact order for all integers and both worst-case questions remain open here. No independent mathematical review or Lean verification is claimed.
+
+## 11 December 2026 — Erdős’s square-modulus density question
+
+[The density criterion](results/erdos-676-square-density/) for arbitrary bases and widths answers the almost-all question in Erdős’s 1979 problem 3. It includes a uniform finite-interval estimate and a strong law for random consistent residues. The proof has finite cross-checks and no independent review or Lean verification.
+
+## 11 December 2026 — Chung–Erdős–Graham’s covering product problem
+
+[The exact extrema](results/ceg-covering-extrema/) hold for every uniformity at least three and every admissible order. The [structural theorem](results/ceg-covering-extrema/structure.md) identifies the forced and optional edges of every maximizer at large orders. The proof includes [finite checks](results/ceg-covering-extrema/verify.py) and a [self-review and source record](results/ceg-covering-extrema/sources.md). Independent review and Lean verification are absent.
+
+## 11 December 2026 — The one-third threshold for ordinary eight-cycle connectivity
+
+The [converse](results/fox-sudakov-eight-cycles/) to [Li’s internal theorem](https://arxiv.org/abs/2606.06522v1) answers [Fox and Sudakov’s question on p. 1061](https://people.math.ethz.ch/~sudakovb/cycle-connected.pdf). The quadratic guarantee holds through $`\beta=1/3`$ and fails by a power above it. The [sparse estimate](results/fox-sudakov-eight-cycles/sparse.md) also determines when unbounded growth stops. These written proofs have author checks only.
+
+## 11 December 2026 — Plagne’s conjectures on exact additive bases
+
+[A packing of difference sets](results/plagne-exact-order/) proves Plagne’s 2004 Conjecture 28 for finite cyclic groups. His reduction gives Conjecture 2 on the Erdős–Graham function for every order. The proof uses an exhaustive integer check at orders 7 through 47 and has no Lean verification or independent review.
+
+## 11 December 2026 — Mauldin’s matrix-ring dimension problem
+
+Answers [Problem 4.6](https://sites.math.unt.edu/~mauldin/papers/no153.pdf#page=6) for all Borel and analytic subrings of the real two-by-two matrices. The dimensions above one are exactly 2, 3 and 4. The [proof](results/mauldin-matrix-subrings/PROOF.md) gives a gap theorem for coordinatewise subrings in any finite dimension. [Sources, self-audit and verification scope](results/mauldin-matrix-subrings/REVIEW.md)
+
+## 11 December 2026 — Restricted sums can lose cofiniteness at the next order
+
+[Hegyvári, Hennecart and Plagne’s Conjecture 6](results/hhp-gap-monotonicity/) fails. For each h ≥ 27 the construction gives a set whose exact restricted sums cover the tail at h and all orders ≥ h+2, with limsup gap two at h+1. The [elementary proof](results/hhp-gap-monotonicity/COUNTEREXAMPLE.md) works for larger starting orders. [Checks and source audit](results/hhp-gap-monotonicity/REVIEW.md) · [Issue 1359](https://github.com/1337isnot1337/solved-conjectures/issues/1359)
+
+## 11 December 2026 — Prescribed tournaments of dice
+
+[One set of fair dice](results/jeffries-dice-tournaments/) can realize any finite schedule of wins and ties at consecutive roll counts. For bounded integer-valued dice a tie at infinitely many roll counts forces a tie at every count. [Finite construction](results/jeffries-dice-tournaments/proof.md) · [Infinite obstruction](results/jeffries-dice-tournaments/ties.md) · [Sources](results/jeffries-dice-tournaments/prior-art.md) · [Exact examples and self-review](results/jeffries-dice-tournaments/review.md). No independent review or Lean verification.
+
+## 11 December 2026 — Jeffries’s hypertournament conjecture
+
+[One family of fair dice](results/jeffries-hypertournaments/) can prescribe who is most likely to win in each group and the entire ranking, including ties. The construction works for all group sizes through $r$ simultaneously. It gives the exact factorial budget and a separate polynomial bound for fixed $r$. [Proof](results/jeffries-hypertournaments/proof.md) · [Sources](results/jeffries-hypertournaments/prior-art.md) · [Checks and self-review](results/jeffries-hypertournaments/review.md). No independent review or Lean verification.
+
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
 
+## 11 December 2026 — The four-uniform jump conjecture
+
+[A cyclic construction](results/erdos-1075-uniformity-four/) gives normalized 4-graph Lagrangians strictly above one and tending to one. It disproves the four-uniform case of Erdős’s 1974 conjecture. Gu had already settled the general question by disproving each case from five onward. The three-uniform case remains open.
+
+## 11 December 2026 — Random vertex sampling
+
+[Quadratic polynomial labels](results/afkk-random-induced-subgraphs/) give a counterexample to Alon, Friedgut, Kalai and Kindler’s Conjectures 2.8, 2.9 and 5.1. The unrestricted hat conjecture remains open. The written proof has no independent review or Lean verification.
+
+## 11 December 2026 — Dense higher sumsets
+
+[The construction for Chae and Lee’s Conjecture 5.1](results/chae-lee-threefold-sumsets/) represents the complement of every sufficiently small set of holes by a sum of k copies of one set. Its exponent exceeds 1/k for each fixed k from three onward. The [separate upper bound](results/chae-lee-threefold-sumsets/UPPER.md) determines the exponent for three summands in the stated group families. [Scope and checks](results/chae-lee-threefold-sumsets/AUDIT.md)
+
 ## 11 December 2026 — Duke–Erdős–Rödl’s strong six-cycle problem
 
 The [matrix construction](results/erdos-584-strong-c6/) separates strong and ordinary six-cycle connectivity by a power of the graph order for each fixed exponent between zero and one half. This answers the small-exponent question in §3 of [Duke, Erdős and Rödl (1984)](https://users.renyi.hu/~p_erdos/1984-09.pdf). The written proof has author checks only, with no independent review or Lean formalization. The optimal strong exponent remains open.
+
+## 11 December 2026 — Erdős’s additive irreducibility conjecture for perturbed squares
+
+Erdős asked whether changing a vanishing proportion of the squares could produce a nontrivial sumset. A weighted count of distinct sums proves the sharp lower limit 1 for the number of changes through $X$ divided by $`\sqrt X`$. [Result](results/erdos-perturbed-squares/) · [Proof](results/erdos-perturbed-squares/PROOF.md) · [Self-review and prior work](results/erdos-perturbed-squares/REVIEW.md) · [Issue 428](https://github.com/1337isnot1337/solved-conjectures/issues/428).
+
+## 11 December 2026 — Progressions in random sumsets at every density
+
+[The proposed answer to Alon and Pham](results/random-sumset-progressions/) gives the growing-length asymptotic and the bounded-length threshold laws for every input probability in the prime cyclic model. It extends [earlier regimes proved by Talia](results/random-sumset-progressions/SOURCES.md) and gives a conditional limit for any growing subpolynomial number of missing points. [Scope and checks](results/random-sumset-progressions/AUDIT.md)
 
 ## 8 December 2026 — Window moments for Erdős’s minimum overlap problem
 
