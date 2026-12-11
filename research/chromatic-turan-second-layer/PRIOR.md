@@ -6,13 +6,17 @@
 
 The ordinary spectral Turán theorem covers $`s\le r`$. Lin, Ning and Wu treated $`(2,3)`$, and Li and Peng established the case $`s=r+1`$. Zhu and Lin's Theorem 1.4 treats $`(2,4)`$, identifying a blow-up of the Grötzsch graph for sufficiently large orders. They credit [Ren, Wang, Wang and Yang](https://arxiv.org/abs/2404.07486) for the corresponding edge characterization.
 
-Here we give an explicit unique graph for all fixed $`s=r+k`$, $`k\ge2`$, $`r\ge\lceil3k/2\rceil`$, at all sufficiently large orders. This includes the entire remaining range at $`s=r+2`$. The theorem also gives the exact edge number and proves simultaneous extremality for the described graph. A separate finite procedure determines the eventual list of spectral winners for every fixed $`r,s`$. A finite procedure need not give a convenient closed formula, and the proof gives no small uniform threshold.
+Here we give an explicit unique graph for all fixed $`s=r+k`$, $`k\ge2`$, $`r\ge\lceil4k/3\rceil`$, at all sufficiently large orders. This includes the entire remaining range at $`s=r+2`$. The theorem also gives the exact edge number and proves simultaneous extremality for the described graph. A separate finite procedure determines the eventual list of spectral winners for every fixed $`r,s`$. A finite procedure need not give a convenient closed formula, and the proof gives no small uniform threshold.
 
 ## The edge problem and the method
 
 - [Mykhaylo Tyomkyn and Andrew Uzzell, *Strong Turán Stability*, arXiv:1409.8665v1](https://arxiv.org/pdf/1409.8665v1) and [published article](https://doi.org/10.37236/4717). We use the preprint numbering. Theorem 1.4 gives the earlier Simonovits structure result for edges. Corollary 3.10 gives the abundance of twins in saturated graphs at the density used here. Section 4 defines the linear charge $`\Lambda_r`$ used here as $`L`$ with a distinguished clique. Theorem 4.3 gives the linear loss for edges. Remark 4.6 explicitly records the existence of an algorithm for the exact edge maximum and credits Simonovits for $`r=2`$. Theorem 4.8 gives the answer up to bounded error for $`s=r+2`$, and Lemma 4.12 constructs a three-part witness of charge two. We claim no priority for any of these.
 - The [2013 MathOverflow question](https://mathoverflow.net/questions/145451) motivates the edge problem. The distinction here is the exact constant and rounding, the larger range of color requirements and the characterization for spectral radius. We do not count the already answered asymptotic question as a new resolution.
 - The proof uses the classical Mycielski construction, symmetrization, the Motzkin–Straus inequality and elementary Perron theory. The [finite reductions](FINITE.md) give a direct quantitative argument for the needed twin bound and a realization of admissible costs. The effective comparison at the end of the [structure theorem](STRUCTURE.md) uses the standard quantifier elimination theorem for real closed fields. No test over finitely many orders is used to infer a large-order assertion.
+
+## The leading loss and the further parameter range
+
+The [extension](PATHS.md) gives the exact range of equality in Tyomkyn and Uzzell’s Lemma 4.11 and a general realization by rooted subtrees. Their Theorem 4.8 treats two additional colors up to bounded error. Their Lemma 4.12 supplies an example on three parts. The additional comparison here treats a four-part path and determines the exact constant and the spectral classification also when $`4k\le3r`$ and $`2r\lt3k`$. A follow-up search for the charge parameter, the authors, the clique and chromatic restrictions and later work citing *Strong Turán stability* found no earlier proof of this range.
 
 ## Nearby spectral statements
 

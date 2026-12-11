@@ -13,8 +13,34 @@ def require(test, detail):
         raise AssertionError(detail)
 
 
+def four_parts():
+    """Build Q directly from the rooted path and missed sets in PATHS.md."""
+    # Edge labels a, b, c are the bits 1, 2, 4 respectively.
+    types = [(0, 1), (1, 3), (2, 6), (3, 4),
+             (0, 0), (0, 2), (1, 0), (1, 1), (1, 2),
+             (2, 0), (2, 2), (2, 4), (3, 0), (3, 2)]
+    size = len(types)
+
+    def missing(x, y):
+        if x > y:
+            return missing(y, x)
+        if x >= size:
+            return x == y
+        i, a = types[x]
+        if y >= size:
+            return a & (1 << (y - size))
+        j, b = types[y]
+        path = abs((1 << j) - (1 << i))
+        return not (path & (a | b))
+
+    keys = range(size + 3)
+    return 4, [2, 3, 3, 2], [[int(bool(missing(i, j))) for j in keys] for i in keys]
+
+
 def cells(block):
     """Return the number of parts, mark counts, and nonadjacency matrix."""
+    if block == "Q":
+        return four_parts()
     if block == "P":
         names = ["o1", "o2", "b1", "b2", "x"]
         removed = [("b1", "b2")]
@@ -78,7 +104,16 @@ def ties():
         check([d1, p0], [d0, p1], [0, 0, b**2 * (4*b - 2*g*(1 - 2*g))])
         check([d1], [d3], [0, 0, 0, 6 * b**2 * (1 - g + g*g)])
         check([d13, d0], [d1, d3], [0, 0, 0, (2*g - 4) * b**4])
-    print("All four polynomial comparisons passed at six distinct integer points.")
+        q0, q1, q14, q124, q1234 = [
+            coefficients("Q", s, g)
+            for s in ((), (1,), (1, 4), (1, 2, 4), (1, 2, 3, 4))
+        ]
+        d123 = coefficients("D", (1, 2, 3), g)
+        check([q1, d0], [q0, d1], [0, 0, 4*b**3])
+        check([q1, q1], [q14, q0], [0, 0, 0, 2*b**4])
+        check([q124, d13], [q14, d123], [0, 0, 2*b**2*(g*g - 3*g + 3)])
+        check([q1234, q14], [q124, q124], [0, 0, 2*b**4])
+    print("All eight polynomial comparisons passed at six distinct integer points.")
 
 
 def colorable(adjacency, q):
@@ -102,7 +137,7 @@ def colorable(adjacency, q):
 
 
 def blocks():
-    for name, chromatic in [("P", 3), ("D", 5)]:
+    for name, chromatic in [("P", 3), ("D", 5), ("Q", 7)]:
         parts, _, nonedges = cells(name)
         n = len(nonedges)
         adjacency = [[1 - x for x in row] for row in nonedges]
@@ -130,13 +165,18 @@ def edge_count(name, sizes):
 def joins():
     count = 0
     for k in range(2, 11):
-        for r in range((3*k + 1)//2, 3*k + 1):
-            a = max(0, 2*k - r)
-            names = ["I"] * (r - 2*k + a) + ["D"] * a + ["P"] * (k - 2*a)
-            sizes = [[6] * {"I": 1, "D": 3, "P": 2}[name] for name in names]
+        for r in range((4*k + 2)//3, 3*k + 1):
+            if 2*r < 3*k:
+                names = ["D"] * (3*r - 4*k) + ["Q"] * (3*k - 2*r)
+            else:
+                a = max(0, 2*k - r)
+                names = ["I"] * (r - 2*k + a) + ["D"] * a + ["P"] * (k - 2*a)
+            sizes = [[6] * {"I": 1, "D": 3, "P": 2, "Q": 4}[name] for name in names]
             order = [(j, 0) for j, name in enumerate(names) if name == "I"]
+            order += [(j, h) for h in (0, 3) for j, name in enumerate(names) if name == "Q"]
             order += [(j, h) for h in (0, 2) for j, name in enumerate(names) if name == "D"]
             order += [(j, h) for j, name in enumerate(names) if name == "P" for h in (0, 1)]
+            order += [(j, h) for j, name in enumerate(names) if name == "Q" for h in (1, 2)]
             order += [(j, 1) for j, name in enumerate(names) if name == "D"]
             require(len(order) == len(set(order)) == r, (k, r))
             for residue, (j, h) in enumerate(order):
@@ -148,7 +188,7 @@ def joins():
                 require(n == 6*r + residue + k, n)
                 p, b = divmod(n+k, r)
                 turan = comb(n+k, 2) - (r-b)*comb(p, 2) - b*comb(p+1, 2)
-                require(e == turan - k*n + k - comb(k, 2) - 2*a, (k, r, n))
+                require(e == turan - k*n + k - comb(k, 2) - max(0, 4*k-2*r, 16*k-10*r), (k, r, n))
                 sizes[j][h] += 1
                 count += 1
     print(f"Edge count passed for {count} joins covering all tested residues.")
