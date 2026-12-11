@@ -10,6 +10,8 @@ Let $`a_1,\ldots,a_n`$ be nonzero elements of a torsion-free abelian group or of
 
 In particular, as $`h\to0`$ the longest progression has at least $`c'\ln(1/h)/h`$ terms, provided a prime modulus is large enough for this length. In the prime application $`n=\lfloor\log_2p\rfloor`$ this proviso holds for all sufficiently large primes since $`K\ge2`$ implies $`1/h\le n/\ln2`$. The proof counts distinct endpoints directly. Its constants are absolute across the lists, their lengths and the target lengths.
 
+For distinct positive integer generators, inequality (1) answers the support-growth question posed in equation (7.2) of Korsky's preprint. [Korsky, Section 7, equation (7.2)](https://arxiv.org/html/2606.24139v1#S7.E2)
+
 For a geometric list the same scale occurs in exponentially many directions through a single ordinary endpoint, as quantified below. This strengthens the elementary consecutive-residue bound of order $`1/h`$. To prove Lehmer by the progression criterion, the lengths would have to diverge with the prime in one fixed positive rate band. [The fixed-band criterion, PR #1334](https://github.com/1337isnot1337/solved-conjectures/pull/1334)
 
 ## A collision between positional encodings gives a long progression
@@ -84,7 +86,15 @@ Let $`g_k(n)`$ be the least $`N`$ for which some $`n`$ distinct positive integer
  \liminf_{n\to\infty}\frac{\ln g_k(n)}n\ge c\,\frac{\ln k}{k}.
 ```
 
-Korsky's distinct-generator construction gives the upper bound $`(2+o(1))\ln k/k`$ on the corresponding limit superior as $`k\to\infty`$. Thus the lower and upper exponential rates have the same order in $`k`$. The leading constant and equality of the two rates are separate questions. [Korsky, Theorem 1.3 and Corollary 1.4](https://arxiv.org/html/2606.24139v1#S1)
+Korsky's distinct-generator construction gives the upper bound $`(2+o(1))\ln k/k`$ on the corresponding limit superior as $`k\to\infty`$. Thus the lower and upper exponential rates have the same order in $`k`$. [Korsky, Theorem 1.3 and Corollary 1.4](https://arxiv.org/html/2606.24139v1#S1)
+
+The exponential rate actually has a limit for each fixed $`k`$. Let $`W_k(n)`$ be the minimum total sum of an admissible set of $`n`$ distinct positive integers. Then $`g_k(n)\le W_k(n)\le n g_k(n)`$. Given minimizers $`A,B`$ at lengths $`n,m`$, take $`A\cup (2W_k(n)+1)B`$. The generators are distinct. Every three-point equality among its endpoints separates into the corresponding equalities on the two blocks, since the second difference of the lower block has magnitude at most $`2W_k(n)`$. A nonconstant progression therefore projects to one of the same length in at least one block. The new list is admissible and its total gives
+
+```math
+             1+2W_k(n+m)\le (1+2W_k(n))(1+2W_k(m)).
+```
+
+Subadditivity yields the limit of $`n^{-1}\ln(1+2W_k(n))`$, hence of $`n^{-1}\ln g_k(n)`$. Combining the bounds determines the order of this limit as $`k\to\infty`$. The optimal leading constant remains undetermined.
 
 A simple repeated-generator example also gives sharpness at the prime width itself. For fixed $`k\ge5`$ put $`m=k-2`$ and $`B=2m+1`$. Use $`m`$ copies of each successive $`B^j`$, stopping after $`n=\lfloor\log_2p\rfloor`$ sites. The possible digits in each full position are exactly $`0,\ldots,m`$. Since $`B^{1/m}<2`$, all integer endpoints are $`O_k(B^{n/m})=o(p)`$, so every three-point midpoint equality is preserved by reduction for sufficiently large primes. In a native midpoint equality the absolute second difference of each digit is at most $`2m<B`$, so reducing successively modulo $`B`$ shows that all digit second differences vanish. A nonconstant progression must vary in some digit, giving length at most $`m+1=k-1`$, and an entire single digit attains it. The support rate tends to $`\ln(k-1)/(k-2)`$. These lists establish the scale of (1) for general prime-field generators. The Lehmer criterion uses the additional condition that the generators are successive powers of one element.
 
