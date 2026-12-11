@@ -22,4 +22,4 @@ Let $`g(r)`$ be the least number of vertices that must be deleted to obtain a bi
 
 The [small checks](verify.py) test the deletion inequalities on all labeled triangle-free graphs through order six and check balancing and construction identities. They are separate from the finite proof of the six-color upper bound. The [classification](classify.py), [construction](construction.py) and [upper-bound verifier](upper.cpp) are proof components. See [replay instructions](CONSTANT.md#6-replay).
 
-This is a written and computational result. It has no independent mathematical review or Lean verification. See [tracking issue #1344](https://github.com/1337isnot1337/solved-conjectures/issues/1344).
+**Lean status:** none. This written and computational result has no independent mathematical review. See [tracking issue #1344](https://github.com/1337isnot1337/solved-conjectures/issues/1344).
