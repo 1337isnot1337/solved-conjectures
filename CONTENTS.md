@@ -25,6 +25,7 @@ See the [working catalogue on `research`](https://github.com/1337isnot1337/solve
 ## Partial results on open problems
 
 - **Erdős’s triangle-free bipartization conjecture (partial).** The sharp weighted bound holds for all four Vega families and all homomorphic preimages, allowing arbitrary missing template edges. The full conjecture remains open. [Written proof and independent review](results/erdos-23-vega/).
+- **Erdős–Pach on rare distances.** At least $`c n^{1/32768}`$ distinct positive distances occur between at most $`n`$ unordered pairs in every sufficiently large planar set of $`n`$ points. The estimate counts the 2-cores of many long-distance graphs together. The two-distance question for every $`n\ge5`$ remains open. [Proof and sources](results/erdos-132-rare-distances/)
 
 The [26 November theorem collection](docs/research-results/README.md) gives the proofs for five open Erdős problems and four other open conjectures, the separately reviewed resolutions, and the review status of the graphical zero-density extension.
 
