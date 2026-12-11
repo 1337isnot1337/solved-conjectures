@@ -1,13 +1,13 @@
 # One coloring below the logarithmic scale in Cohen's problem
 
-**Candidate theorem.** There is a two-coloring of the integers for which the longest monochromatic arithmetic progression of positive common difference $`d`$ has length
+**Theorem.** There is a two-coloring of the integers for which the longest monochromatic arithmetic progression of positive common difference $`d`$ has length
 
 ```math
 L(d)=O\left(\frac{\log d}{\log\log d}\right)
 \qquad(d\to\infty).
 ```
 
-In particular no positive constant times $`\log d`$ is guaranteed infinitely often. The theorem concerns the [specific rate question in Erdős 187](README.md). It does not give a matching lower bound.
+In particular no positive constant times $`\log d`$ is guaranteed infinitely often. The theorem concerns the [specific rate question in Erdős 187](README.md). Section 8 also gives a version with many points of each color. The best general lower bound remains a separate question.
 
 ## Outline and attribution
 
@@ -56,7 +56,7 @@ y_r(n)=\frac{n'}{A q^r}\pmod 1
 \quad(1\le r\le D),\qquad y(n)=(y_1(n),\ldots,y_D(n)).
 ```
 
-Take representatives in $`[-1/2,1/2)`$. A box records which of $`U`$ equal half-open intervals contains each coordinate, using this centered interval. The **key** at level $`j`$ is
+Choose representatives in $`[-1/2,1/2)`$. A box records which of $`U`$ equal half-open intervals contains each coordinate, using this centered interval. The **key** at level $`j`$ is
 
 ```math
 F_j(n)=\left(\mathrm{box}(y(n)),\ \left\lfloor q^2|y(n)|^2\right\rfloor\right).
@@ -130,7 +130,7 @@ Now take a close pair $`s,t`$. For $`r<D`$ the number
 q(w_{t,r+1}-w_{s,r+1})-(w_{t,r}-w_{s,r})
 ```
 
-is integral with modulus less than one. Therefore the difference is parallel to $`\Delta`$, possibly zero. In particular
+is integral with modulus less than one. Therefore the vector difference $`w_t-w_s`$ is parallel to $`\Delta`$, possibly zero. In particular
 
 ```math
 \|(t-s)d/P\|\le |w_{t,D}-w_{s,D}|<1/(3q^D),
@@ -188,6 +188,7 @@ For a full label word in (3) let $`h`$ be the least gap between equal labels, an
 
 - For $`h<k`$, the logarithm of the number of words containing a **specified tuple**, and also of the number of equality patterns without specifying a tuple, is $`O(k^{1/10}\log k)`$. In each uniform coordinate use the relative bound. At a specified position the tuple restores absolute values. In the refined coordinates the total number of bins per coordinate is polynomial in $`k`$. Sum the bounds over $`\sum_{j\le i+2}D_j=O(k^{1/10})`$ coordinates up to a constant factor. The arbitrary higher tail is constant, hence irrelevant to equality and fixed by one tuple.
 - For $`h=k`$, the log count through any given tuple is at most $`C_1\eta k+o(k)`$ for an absolute $`C_1`$. Use (5) directly. The large uniform labels cost at most a constant times
+
 ```math
 \sum_{j\le i+2}\bigl(D_j\log M_j+\log L_j+(D_j+1)\log k\bigr)
 =O(k^{3/5})+O(\eta k)+O(k^{1/10}\log k).
@@ -206,7 +207,7 @@ O(k^{9/10}\log k).
 
 At levels $`K_j<k^{4/5}`$ we may count by $`P_j^2`$ since the entire key word depends only on the two residues of the start and step. The sum of these logarithmic costs is $`O(k^{4/5}\log k)`$.
 
-At any higher active level use its unsubscripted parameters. Then $`h\le K^{1/2}`$ divides $`M`$. Equality at a pair with gap $`h`$ of the uniform labels with $`M U`$ bins gives
+At any higher active level use its unsubscripted parameters. Then $`h\le K^{1/2}`$, so $`h`$ divides $`M`$. Equality at a pair with gap $`h`$ of the uniform labels with $`M U`$ bins gives
 
 ```math
 \left|\frac{hd}{Aq^r}-lM\right|\le 1/U+\Delta_r
@@ -307,10 +308,12 @@ Join events sharing any variable. The sum of neighboring weights for an event on
 z_E\prod_{F\sim E}(1-z_F)\ge e^{-r/4-r/8}\ge 2^{-r}.
 ```
 
-The finite asymmetric Lovász local lemma now gives positive probability of avoiding every event. For example see [the finite version, Lemma 4.1](https://github.com/openai/math/tree/main/preprints/Quantitative-Superexponential-Bounds-for-van-der-Waerden-Numbers-September-23-2026). Its independence condition holds by disjointness of the underlying variables from the union of the nonneighbors' variable sets.
+The finite asymmetric Lovász local lemma now gives positive probability of avoiding every event. See [the finite version, Lemma 4.1 of the September paper](https://github.com/openai/math/tree/main/preprints/Quantitative-Superexponential-Bounds-for-van-der-Waerden-Numbers-September-23-2026). Its independence condition holds by disjointness of the underlying variables from the union of the nonneighbors' variable sets.
 
 The short-gap cases with at most $`k^{15/16}`$ labels were already covered by Section 5. In the long-gap case at least one of the tested blocks has its actual perturbation word in the prescribed family. We conclude that all required words (3) are nonconstant.
 
 ## 8. Passing to one coloring
 
 For each $`J`$ we have a coloring avoiding monochromatic progressions of length $`2K_i`$ whenever $`j_0\le i\le J`$ and $`A_i\le d<A_{i+1}`$. The constant $`c`$ and the starting level are independent of $`J`$. As $`J`$ increases take a subsequence converging pointwise on the integers. Each forbidden progression is a finite set with a fixed step, so its prohibition survives in the limit. In its band we have $`\log d\ge cK_i\log K_i`$ and $`\log\log d=O(\log K_i)`$ by the upper endpoint. This gives the claimed bound for the single limiting coloring.
+
+**Stability under sparse changes.** In fact in every progression of length $`2K_i`$ in the same band one can guarantee more than $`\lfloor K_i^{9/10}\rfloor`$ terms of each color. To check this, allow an arbitrary error word of at most $`\lfloor k^{9/10}\rfloor`$ ones to be added modulo two on the selected length-$`k`$ subprogression before testing constancy. For both short-gap arguments the number of prescriptions gains at most a factor $`\exp(O(k^{9/10}\log k))`$, absorbed by the same strict exponent inequalities. In the long-gap argument add the error word to the contribution of levels $`K>h/\eta`$, including when there are none. This adds at most $`2k^{9/10}=o(k)`$ changes to the whole word before selecting a block. The count in Section 6 is unchanged to first order. Thus the same argument prevents a constant word after any such errors. If either color appeared at most the error budget in the longer progression, changing that color on the selected subprogression would contradict the guarantee.
