@@ -1,5 +1,9 @@
 # History
 
+## 11 December 2026 — A surface-dependent threshold for four colors
+
+The [uniform width question of Hutchinson, Richter and Seymour](results/hutchinson-richter-seymour/) has a negative answer. Simple Eulerian triangulations of orientable surfaces can have any prescribed width of at least three and chromatic number of at least five in every sufficiently large genus. The [genus bounds](results/hutchinson-richter-seymour/GROWTH.md) give logarithmic growth for the largest possible width at each fixed chromatic number of at least six. The sharp growth at five colors remains open.
+
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
