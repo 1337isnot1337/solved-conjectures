@@ -422,6 +422,8 @@ Run `python3 results/welton-khudairi-tuite-lower-gp-product/verify.py`. It build
 
 ## Bollobás–Erdős–Tuza conjecture
 
+Run `python3 results/erdos-611-clique-transversals/check_phase_construction.py` to test the multipartite lift, the two grid separation properties, the choice of blocks and the final maximal independent sets with and without a selector. The [new audit](../results/erdos-611-clique-transversals/PHASE-AUDIT.md) records the model sizes. The asymptotic bounds use the [written proof](../results/erdos-611-clique-transversals/TWO-MEASURES.md).
+
 Run `python3 results/erdos-611-clique-transversals/check.py`, `python3 results/erdos-611-clique-transversals/check_recursive.py` and `python3 results/erdos-611-clique-transversals/check_structure.py`. These check the base graphs, the substitution formula, 150 exact recurrence steps and the independent-block counting identity. The [review](../results/erdos-611-clique-transversals/AUDIT.md) identifies the arguments giving the asymptotic bounds.
 
 ## Alexandersson’s graphical dist conjecture

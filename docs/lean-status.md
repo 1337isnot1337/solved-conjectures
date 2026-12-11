@@ -92,7 +92,7 @@ Both [all-orders classifications](research-results/README.md#all-orders-graph-cl
 
 ## Bollobás–Erdős–Tuza conjecture
 
-The [transversal bounds](../results/erdos-611-clique-transversals/) have written proofs and exact finite checks. The unrestricted conjecture remains open. No formalization is registered for these bounds.
+The [transversal bounds](../results/erdos-611-clique-transversals/) include a [written disproof of the two logarithmic estimates](../results/erdos-611-clique-transversals/TWO-MEASURES.md) and [finite checks](../results/erdos-611-clique-transversals/PHASE-AUDIT.md). The unrestricted sublinear conjecture remains open. No formalization is registered for these bounds.
 
 ## Written partial results on eleven open problems
 
