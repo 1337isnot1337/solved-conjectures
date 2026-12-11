@@ -1,4 +1,5 @@
 {
+  "liu-mubayi-nonjump": ["Xizhi Liu", "Dhruv Mubayi", "2605.13567", "Conjecture 1.2", "non-jumping density", "4/9", "2/5", "81/200", "non-jump intervals", "one third", "0.33025", "0.331", "3/7", "5/12", "3-uniform hypergraphs", "jumping constant", "Turán density", "Lagrangian"],
   "erdos-36-minimum-overlap": ["Erdős problem 36", "Erdos 36", "minimum overlap constant", "signed differences", "window moments", "Swinnerton-Dyer"],
   "akbari-ghandehari-hadian-mohammadian-commuting-graphs": ["Akbari Ghandehari Hadian Mohammadian", "AGHM conjecture", "commuting graph", "finite matrix rings", "M_m(F_q)", "arXiv:2610.37150", "Shahverdi Shahverdi", "Abdollahi", "Dorbidi", "Jacobson radical", "odd matrix rings"],
   "micheli-papikian-drinfeld-isogeny-stabilization": ["Micheli Papikian", "Conjecture 3.10", "arXiv:2604.17080", "Drinfeld module", "supersingular Drinfeld module", "isogeny spaces", "stabilization index", "skew polynomial", "division algebra", "maximal order"],
