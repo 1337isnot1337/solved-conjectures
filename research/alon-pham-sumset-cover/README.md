@@ -2,6 +2,8 @@
 
 **Research on [issue #1376](https://github.com/1337isnot1337/solved-conjectures/issues/1376).** The conjecture remains open in this note. We give a sufficient dimension bound, construct a lower bound even at small doubling, and isolate the loss in a general upper bound. See [source and prior work](PRIOR-ART.md).
 
+The [restricted covering theorem](LOCAL.md) gives the conjectured cost when many input pairs lie in a fixed relation of degree at most the input size times a polylogarithmic factor. It uses a direct matrix prediction bound.
+
 ## Target
 
 Alon and Pham state the conjecture in [v1, Conjecture 15, p. 17](https://arxiv.org/pdf/2509.02561v1#page=17) and [the author copy, Conjecture 17, p. 19](https://web.math.princeton.edu/~nalon/PDFS/randomss6.pdf#page=19).
