@@ -557,6 +557,12 @@ Both complete arguments passed independent internal mathematical review. They ar
 | :--- | :--- | :---: | :--- |
 | [Currie's conjecture on complexity 2n+1 and critical exponent](results/currie-conjecture-19/) | Currie, Electron. J. Combin. 33(3) #P3.31, Conjecture 19 (arXiv Conjecture 1): each of the ten listed morphic images of the fixed point `G` of `[01,2,02]` or of its reversal has factor complexity `2n+1` and critical exponent exactly `μ = 2+1/(λ²-1)`, where `λ` is the real root of `x³-2x²+x-1`; the supremum is not attained. The proof reduces the words to three languages, describes all their bispecial factors and proves the final inequalities by exact arithmetic in `Q(λ)`. One independent model referee pass. **Proof and checks contributed by [@aadrianvv](https://github.com/1337isnot1337/solved-conjectures/pull/154)**, who prepared the package with Claude Opus 5.5, credited as a commit co-author. | Not formalized | [Proof](results/currie-conjecture-19/PROOF.md) · [Exact checks](results/currie-conjecture-19/verify.py) |
 
+## Strong and weak orders in cyclic groups
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Lê–Qiu’s order ratio for cyclic groups](results/le-qiu-order-ratio/) | Problem 3. The maximum strong-to-weak order ratio is asymptotic to √(n/3). From n = 10 onwards every maximizer has two points, and no noncyclic abelian group of the same order ties. | ⬜ Not formalized | [Proof](results/le-qiu-order-ratio/PROOF.md) · [Computer-assisted finite supplement](results/le-qiu-order-ratio/verify.py) · [Checks](results/le-qiu-order-ratio/REVIEW.md) |
+
 ## Number theory, packing and partitions
 
 | Result | Finding | Lean | Evidence |
