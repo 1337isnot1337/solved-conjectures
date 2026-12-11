@@ -16,6 +16,8 @@ jobs:
           python-version: '3.12'
       - name: Check the grid colorings for Erdos problem 917
         run: python3 results/erdos-917-critical-graphs/verify.py
+      - name: Check the Chung-Erdos-Graham covering product cases
+        run: python3 results/ceg-covering-extrema/verify.py
       - name: Check the Erdos-Selfridge exception certificates
         run: |
           python3 results/erdos-1095-uniform-lcm/witnesses.py
