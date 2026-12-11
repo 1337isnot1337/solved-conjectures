@@ -2,6 +2,10 @@
 
 **Research note for [#1555](https://github.com/1337isnot1337/solved-conjectures/issues/1555).** The general conjecture is open. We give an exact exchange criterion, prove that it finds an improvement in several classes, and show with a rational example why testing only one exchange cannot suffice. This is a written argument with author checks. It has had no independent review or Lean verification.
 
+## Sharp result for equal row norms
+
+For a six-by-three matrix with orthonormal columns and equal row norms, the [exact worst-case squared least singular value](sharp.md) of the best row triple is $`(1-\sin(\pi/5))/2`$. This sharpens the earlier bound in this subclass. The proof uses a [three-pair decomposition](blocks.md) and includes an attaining example.
+
 ## Question and prior work
 
 [Goreinov, Tyrtyshnikov and Zamarashkin (1997), equation (2.6)](https://doi.org/10.1016/S0024-3795(96)00301-1) ask whether every real $`n\times r`$ matrix with orthonormal columns has $r$ rows forming a square submatrix of least singular value at least $`1/\sqrt n`$. Such a bound would control the conditioning of a row basis used in low-rank approximation.
