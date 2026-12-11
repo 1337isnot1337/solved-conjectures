@@ -1,5 +1,9 @@
 # History
 
+## 11 December 2026 — Opposite edges in Conway’s 99-graph problem
+
+Proves [connectivity under opposite-edge moves](results/conway-99-transport/PROOF.md) in any hypothetical Conway graph. The argument gives a restriction on symmetric matrices commuting with adjacency and leaves existence open. [Scope, sources and checks](results/conway-99-transport/REVIEW.md)
+
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
