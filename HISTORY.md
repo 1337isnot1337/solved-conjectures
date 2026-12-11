@@ -1,5 +1,9 @@
 # History
 
+## 11 December 2026 — Sharp rainbow seven-cycle densities and stability
+
+The [seven-cycle theorem](results/rainbow-seven-cycle/) determines the leading number of colors at every fixed interior density. It gives the same coefficient for a family of edges lying pairwise on common seven-cycles, and proves stability with a linear error at the threshold. A spectral proof of the cleaning step avoids Szemerédi’s regularity lemma. These results answer the five follow-up questions of Plasma AI. The earlier leading threshold asymptotic for Erdős 809 is credited to its original sources.
+
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)

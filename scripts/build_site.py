@@ -120,6 +120,7 @@ PARTIAL_CATEGORIES = {
     "steinke-zakynthinou-agnostic-vc": "Information complexity of learning",
     "frankl-generator-families": "Combinatorics",
     "lonely-runner-two-insertions": "Lonely runners",
+    "rainbow-seven-cycle": "Graph theory and discrete geometry",
     "erdos-gyarfas-abelian-covers": "Graph theory and discrete geometry",
     "hadamard-2396": "Combinatorics",
 }
@@ -145,6 +146,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős’s arbitrary-cardinal bipartization conjecture": "erdos-arbitrary-cardinal-bipartization",
     "Steinerberger’s one-sided delay rigidity conjecture": "steinerberger-one-sided-delay-rigidity",
     "Buys–van den Heuvel–Kang’s average-degree occupancy conjecture": "buys-van-den-heuvel-kang-occupancy",
+    "Plasma AI’s rainbow seven-cycle questions": "rainbow-seven-cycle",
     "Dall’Ara–Dumitrescu’s higher-dimensional cube covering question": "dallara-dumitrescu-cube-covering",
     "Lambie-Hanson–Uhrik’s disjoint-type guessing problem": "lambie-hanson-uhrik-disjoint-type-guessing",
     "Steinerberger’s closed-geodesic compactness problem": "steinerberger-closed-geodesic-compactness",
