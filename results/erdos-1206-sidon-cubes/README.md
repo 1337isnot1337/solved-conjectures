@@ -15,7 +15,7 @@ The identity $`1^3+12^3=9^3+10^3`$ illustrates the difficulty. A collision can i
 1. The [two-small-root estimate](two-small-roots.md) counts collisions by the second-smallest root. It follows from three conic fibrations with unequal height cutoffs.
 2. The [infinite construction](infinite.md) sends every cube through the same affine map modulo one. The allowed phase intervals move with scale, so that any collision still present has its two smallest roots within a factor of eight. Fourier estimates control how many collisions survive. Independent thinning followed by deleting only the largest root of each collision leaves many roots in every half of every sufficiently large dyadic block.
 
-See the [source and proof audit](audit.md) for scope, references and verification. The proof is written mathematics with a finite arithmetic cross-check. No Lean verification or independent review is claimed.
+See the [source and proof audit](audit.md) for scope, references and verification. The proof is written mathematics with a finite arithmetic cross-check. The proof is not formalized in Lean and has not received independent review.
 
 ## Reproduction
 
