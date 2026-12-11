@@ -1,0 +1,18 @@
+# Problem and literature check, 11 December 2026
+
+[Issue 1362](https://github.com/1337isnot1337/solved-conjectures/issues/1362) concerns only the arithmetic nature of the limit. The exact optimization formula belongs to Li, Li and Yang. The [new results](README.md) are a denominator exclusion and a criterion. Neither claims a resolution of irrationality.
+
+## Sources
+
+* R. L. Graham, J. H. Spencer and H. S. Witsenhausen, *On extremal density theorems for linear forms*, Number Theory and Algebra (1977), pp. 103–109, give the original convergence and series. F. Chung, P. Erdős and R. L. Graham, *On sparse sets hitting linear forms*, Number Theory for the Millennium I (2002), pp. 257–272, study the colour cover.
+* [J. Li, S. Li and X. Yang, 2612.11149v1](https://arxiv.org/abs/2612.11149v1), posted 7 December 2026, Theorems 1.1 and 1.2, give the corrected minimum and series used here. Their [accompanying Lean project](https://github.com/daizisheng/erdos-168) distinguishes part (i) from part (ii). The preprint and its explicit formulas are mathematical inputs. I did not repeat the authors' Lean verification.
+* [Bloom's problem record](https://www.erdosproblems.com/168), [forum](https://www.erdosproblems.com/forum/thread/168), [proof claims](https://www.erdosproblems.com/forum/thread/168/proof-claims), [OEIS A386439](https://oeis.org/A386439) and the [formal-conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/168.lean) were checked. A decimal expansion cannot decide irrationality. The [Open Math Agents auxiliary result](https://github.com/lefttosolve2/open-math-agents/blob/main/proofs/Erdos168.erdos_168.parts.ii.R1.H1.lean) concerns monotonicity and passage to a subsequence.
+* [aiXiv 2612.00965](https://aixiv.online/abs/2612.00965), [2612.00990](https://aixiv.online/abs/2612.00990) and [2612.01534](https://aixiv.online/abs/2612.01534) concern means and variance of the discrepancy. These statements do not determine the arithmetic nature of its leading coefficient.
+
+## Bounded search
+
+I checked both branch catalogues, the shared #1138 screening notes, the issue and PR inventory including closed titles and bodies, and active work. The existing screen records the difficulty of controlling the optimization sum. I found no earlier treatment of the continued fraction test here.
+
+Search terms included Erdős 168, the authors, 3-smooth density, the three-term pattern, A386439, the decimal prefix and 2612.11149. I checked available records from arXiv, DataCite including Valency, Hexagon, Palomar, OpenAlex, the problem lists, the [aiXiv index](https://aixiv.online/problems/erdos-168), [Erdős Problems AI](https://erdosproblems.ai/wiki/problems/additive_combinatorics/E0168), GitHub, indexed social results and the authors' materials. The OpenAlex record for the new paper listed zero citations. I also screened available source or tree indexes for Principia, the Omega tracker, Mathlib, Open Math Agents, Lee Marshall's results and releases, the Justin Sun Prize, OpenAI's collection, Math Discoveries, the graph-theory-AI projects, the open-problems catalogue and count-ex-machina.
+
+This is a bounded search. Some GitHub and OpenAlex queries were rate limited, a direct Wikipedia request was refused, Semantic Scholar and Crossref did not return a record for the new paper, the Ulam PDF and one daily-report route returned 404, and social search was limited to indexed material. No earlier proof settling part (ii) was located. The table of linked sources and the formalization of part (i) take precedence over stale open labels.
