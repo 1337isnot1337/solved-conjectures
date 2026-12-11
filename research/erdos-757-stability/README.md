@@ -1,0 +1,21 @@
+# Stability in the Sidon subset problem
+
+[Tracking issue 1345](https://github.com/1337isnot1337/solved-conjectures/issues/1345) · [Source and overlap audit](SOURCES.md) · [Proof](PACKING.md)
+
+**Research draft, 11 December 2026.** The sharp constant in [Erdős #757](https://www.erdosproblems.com/757) remains open here. The [bounds ledger](https://teorth.github.io/optimizationproblems/constants/5b.html) records the interval from 8/15 to 5/9. No independent review or Lean verification of this draft.
+
+Suppose every four points of a finite set of reals determine at least five distances. Draw a triple for every three-term progression. Let $N$ count all points, $n$ the nonisolated points, $m$ the triples, and $c$ the nontrivial components. Let $h$ be the largest size of a subset with all positive distances distinct.
+
+For $b$ disjoint [local configurations](PACKING.md#configuration), the argument gives
+
+```math
+60h \ge 32N + 28(N-n) + 15(n-m) - 6c + b.
+```
+
+The improvement over four times [Ouahchi's inequality](https://github.com/aminouahchiao-lab/erdos-757-8-15-Proposed-Improved-Bound) is $b-(n-m-2c)$. Thus for a sequence approaching density 8/15, even a positive density of disjoint configurations is impossible. In particular the configuration occurs around every point with a cubic, tree-like neighborhood. The key calculation tracks the cuts left by deleting **two** neighbors of a point. If the rest stays connected, both remaining neighbors would have to tolerate a new leaf. If it disconnects, compatibility of small transversals restricts how the pieces attach.
+
+## Attempt ledger
+
+- A single degree-three deletion uses up the entire leading budget in Ouahchi's inequality. Merely changing the three coefficients while keeping that deletion free runs into the hypertree obstruction in [Open Problems Lab's analysis](https://github.com/kyleglsn22-spec/open-problems-lab/tree/main/explorer/erdos757/proof/six-elevenths).
+- Instead give a small cost to each deletion and use local sparsity to pay the initial cost. The point of the packing term is to get this cost back with a gain.
+- The remaining obstacle is a dense supply of short cycles, and possibly large degrees. A packed set of vertices of degree at least four or a reduction for the missing neighborhoods would extend the argument. No uniform improvement for unrestricted sets is asserted by this step.
