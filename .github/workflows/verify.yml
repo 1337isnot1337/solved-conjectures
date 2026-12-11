@@ -396,6 +396,10 @@ jobs:
           python3 results/chern-fu-lin-joint-eulerian/joint-certificate.py
           python results/gilmore-crossing-nesting/verify.py
           python results/chow-conjecture/verify.py
+      - name: Check the sharp GTZ bound for six equal-norm rows
+        run: |
+          python3 -I -B results/gtz-real-submatrices/check_sharp.py
+          python3 -I -B results/gtz-real-submatrices/check_identities.py
       - name: Verify the book-root and circulant classifications
         run: |
           python3 docs/research-results/rather-book-domination-roots/check.py
