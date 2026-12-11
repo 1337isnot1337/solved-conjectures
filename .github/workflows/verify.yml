@@ -375,6 +375,10 @@ jobs:
         run: python results/baricz-pogany-coefficients/verify.py
       - name: Check Malek transform scalar identities
         run: python results/malek-subpermanent/verify.py
+      - name: Check the abelian bias construction and the register walk
+        run: |
+          python3 -I -O -B results/jalan-moshkovitz-abelian-bias/check_construction.py
+          python3 -I -O -B results/jalan-moshkovitz-abelian-bias/check_walk.py
       - name: Check permanental-compound trace and support identities
         run: python results/perron-root-permanental-compounds/verify.py
       - name: Check Wright disproof curvature identities

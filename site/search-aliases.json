@@ -573,6 +573,7 @@
     "Cantor gap",
     "modulo one"
   ],
+  "jalan-moshkovitz-abelian-bias": ["Akhil Jalan", "Dana Moshkovitz", "Alon Roichman", "abelian Cayley expanders", "small-bias sets", "derandomization", "wide replacement product", "character bias"],
   "haralambis-three-differences": [
     "Haralambis conjecture",
     "three forbidden differences",
