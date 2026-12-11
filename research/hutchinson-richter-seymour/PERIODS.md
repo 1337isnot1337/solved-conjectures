@@ -30,7 +30,7 @@ Here are the details of the Gaussian argument. Write $`\rho(B)=\sum_{z\in B}\exp
  {\rho(s\Lambda^*)}.
 ```
 
-In particular a shift cannot increase the Gaussian mass. See [Rothvoss, *Lattices*, Lemmas 4.20–4.21](https://sites.math.washington.edu/~rothvoss/599-winter-2023/lattices.pdf). If the mass of the dual vectors detecting x is small, then the ratio is close to one, regardless of the number of short dual vectors annihilating x modulo the integers.
+In particular a shift cannot increase the Gaussian mass. See [Rothvoss, *Lattices*, Lemmas 4.20–4.21](https://sites.math.washington.edu/~rothvoss/archive/lecturenotes/lattices.pdf). If the mass of the dual vectors detecting x is small, then the ratio is close to one, regardless of the number of short dual vectors annihilating x modulo the integers.
 
 ### Explicit estimate
 
@@ -48,7 +48,7 @@ Indeed remove half of each exponent to get the first bound, drop the shift, and 
 
 ### Sharper asymptotic estimate
 
-Let K be the original unit ball and $`K^\circ`$ its polar. Use the following two standard inputs from the proof of Banaszczyk’s transference theorem, in the notation of [Rothvoss, Theorem 4.39 and Lemma 4.41](https://sites.math.washington.edu/~rothvoss/599-winter-2023/lattices.pdf#page=93). For a symmetric convex body B write $`\ell(B)`$ for the root mean square of the B-norm of a standard Gaussian.
+Let K be the original unit ball and $`K^\circ`$ its polar. Use the following two standard inputs from the proof of Banaszczyk’s transference theorem, in the notation of [Rothvoss, Theorem 4.39 and Lemma 4.41](https://sites.math.washington.edu/~rothvoss/archive/lecturenotes/lattices.pdf#page=93). For a symmetric convex body B write $`\ell(B)`$ for the root mean square of the B-norm of a standard Gaussian.
 
 1. Coordinates can be chosen so that $`\ell(K)\ell(K^\circ)\le C_0 n\log(2n)`$.
 2. There is an absolute $`b>0`$ such that for **any** lattice L and shift y, the Gaussian mass of $`(L+y)\setminus b\ell(B)B`$ is at most one eighth of $`\rho(L)`$. This is the cited lemma with error one eighth, after scaling B.

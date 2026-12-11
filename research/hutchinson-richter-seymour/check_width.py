@@ -66,7 +66,17 @@ def check_example(r, extra):
         d = hex_norm(x-u, y-v)
         if d < length:
             assert d == min(j-i, len(w)-j+i)
+    # Mark the two perimeter neighbors of each corner with one color.
+    # They must be distinct, pairwise nonadjacent vertices of the base graph.
+    marked = {w[(i + j) % len(w)] for i in range(0, len(w), length) for j in (-1, 1)}
+    assert len(marked) == 12 and all((u, v) not in darts for u, v in combinations(marked, 2))
     label = dict(zip(rim, w))
+    # Every list on the next hexagon loses at most two distinct colors.
+    for x, y in perimeter(length - 1):
+        outer = {label[x + u, y + v] for u, v in perimeter(1) if (x + u, y + v) in label}
+        assert len(outer) in (2, 3)
+        if len(outer) == 3:
+            assert 0 in outer and len(outer & marked) == 2
     for x, y in product(range(1-length, length), repeat=2):
         if hex_norm(x, y) < length:
             label[x, y] = size
@@ -128,4 +138,5 @@ if __name__ == '__main__':
         raise SystemExit('Run without -O to keep assertions enabled.')
     check_example(3, [(0, 2), (0, 3), (1, 3)])  # K4 plus a leaf
     check_example(5, [(0, 4)])                  # C5
+    check_example(3, [(i, j) for i, j in combinations(range(5), 2) if j > i + 1])  # K5
     check_palettes()

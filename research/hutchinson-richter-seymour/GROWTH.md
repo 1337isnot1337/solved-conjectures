@@ -14,7 +14,7 @@ In particular, uniformly in these two parameters,
 \log M(g,r)=\Theta\left(1+\frac{\log g}{r}\right).
 ```
 
-The order estimate holds also on allowing arbitrary even degrees and even on dropping the degree condition completely. For any **fixed** chromatic number at least eight, the maximum attainable width is of order $`\log g`$ as g increases, even when every degree must be divisible by six.
+The order estimate holds also on allowing arbitrary even degrees and even on dropping the degree condition completely. For any **fixed** chromatic number at least six, the maximum attainable width is of order $`\log g`$ as g increases, even when every degree must be divisible by six.
 
 ## Lower bound
 
@@ -52,4 +52,12 @@ Thus
 \left(\frac{q-4}{3}\right)^t\le |V(H)|\le\frac{12(g-1)}{q-7}.
 ```
 
-For $`q\ge14`$ both $`q-4`$ and $`q-7`$ are at least $`q/2`$, which gives $`(q/6)^{t+1}\le4g`$ as claimed. Since $`\lfloor r/2\rfloor\ge r/3`$, taking logarithms gives the uniform upper estimate. For each fixed $`q\ge8`$ the base $`(q-4)/3`$ exceeds one, giving the asserted logarithmic upper bound on r. For the lower bound on the attainable width at that same q, apply the theorem with $`k=q`$ and $`r=\lfloor \log(g/9)/\log d\rfloor`$.
+For $`q\ge14`$ both $`q-4`$ and $`q-7`$ are at least $`q/2`$, which gives $`(q/6)^{t+1}\le4g`$ as claimed. Since $`\lfloor r/2\rfloor\ge r/3`$, taking logarithms gives the uniform upper estimate. For each fixed $`q\ge8`$ the base $`(q-4)/3`$ exceeds one, giving the asserted logarithmic upper bound on r.
+
+## Fixed chromatic number
+
+For any fixed integer $`q\ge6`$, the maximum possible width at chromatic number exactly q is $`\Theta_q(\log g)`$. This remains true when we impose both the divisibility by six and the constant maximum-degree bound from the construction for $`k=q`$.
+
+The lower bound follows by choosing $`r=\lfloor \log(g/9)/\log d\rfloor`$ in the construction, which now includes $`q=6`$. For the upper bound use [Postle and Thomas, *Hyperbolic families and coloring graphs on surfaces*, Theorem 3.9](https://arxiv.org/pdf/1609.06749v2#page=15). With the same five colors available at every vertex this theorem gives a five-coloring whenever the shortest noncontractible cycle has length greater than $`\gamma(1+\log(2g))`$, since the Euler genus here is $`2g`$. It requires no parity condition. The explicit ball count above gives an elementary alternative when $`q\ge8`$.
+
+At $`q=5`$ the same construction gives the logarithmic lower bound, but the five-color theorem gives no upper bound. The [separate argument for four colors](UPPER.md) gives a polynomial upper bound. The sharp order at five is open here.

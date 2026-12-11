@@ -1,10 +1,10 @@
 # The width threshold for four-coloring Eulerian triangulations depends on the surface
 
-[Issue #1494](https://github.com/1337isnot1337/solved-conjectures/issues/1494) · Research manuscript · 11 December 2026
+[Issue #1494](https://github.com/1337isnot1337/solved-conjectures/issues/1494) · Written proof · 11 December 2026
 
 Hutchinson, Richter and Seymour prove that for **each fixed closed orientable surface** there is a threshold of representativity beyond which all Eulerian triangulations are four-colorable. Immediately after (1.2) on [page 226](https://web.math.princeton.edu/~pds/papers/coleul/paper.pdf#page=2) they ask whether the threshold can be uniform, suggesting 100 as a possibility. [Kotrbčík et al., §5](https://tgt.ynu.ac.jp/ozeki/2015KMMNNOV.pdf#page=18) ask this again.
 
-**Answer.** No absolute threshold works. Even requiring every vertex degree to be divisible by six, one can prescribe an arbitrarily large width and an arbitrarily large chromatic number simultaneously. The threshold for four-colorability must grow at least logarithmically in the genus, even with a fixed bound on maximum degree.
+**Answer.** No absolute threshold works. Even requiring every vertex degree to be divisible by six, one can prescribe any width of at least three and any chromatic number of at least five simultaneously, in every sufficiently large genus. The threshold for four-colorability must grow at least logarithmically in the genus, even with a fixed bound on maximum degree.
 
 The [upper bound](UPPER.md) gives a sufficient width of $`9000g^3`$ in genus g and improves this to $`O(g^2\log^2(2g))`$ using general Gaussian transference estimates. The [lattice and surface lemmas](PERIODS.md) support that argument. The construction below is independent of these upper bounds. See the [verification notes](AUDIT.md).
 
@@ -12,7 +12,7 @@ Here width means representativity, the minimum number of points at which an esse
 
 ## Theorem
 
-For integers $`k\ge 7`$ and $`r\ge 3`$, put $`d=\lceil 16k\log(2ek)\rceil`$, using natural logarithms. For **every** integer $`g\ge 9d^r`$ there exists a finite simple triangulation T of the closed orientable surface of genus g such that
+For integers $`k\ge 5`$ and $`r\ge 3`$, put $`d=\lceil 16k\log(2ek)\rceil`$, using natural logarithms. For **every** integer $`g\ge 9d^r`$ there exists a finite simple triangulation T of the closed orientable surface of genus g such that
 
 ```math
 \mathop{\mathrm{rep}}(T)=r,\qquad
@@ -100,14 +100,24 @@ and the region $`\max(|x|,|y|,|x+y|)\le L`$. Nonadjacent sides have mutual latti
 
 **Width.** A simple essential cycle of length less than r cannot lie inside the open disk. Break it at its visits to B. Each excursion through the disk lifts to a path in the hexagon of length less than L. Replace it by the perimeter path from the distance fact, with the same two **occurrences** as endpoints. The replacement is homotopic relative to its endpoints in the disk before gluing. We obtain an essential closed walk in B of length less than r, impossible by the girth bound. Conversely a length-r cycle of B is essential. A simple separating cycle in B would have points of its unique open face on both sides, contrary to connectedness of that face. Thus the width is exactly r.
 
-**Colors.** The copy of G requires k colors. Extend a k-coloring to B as above, then color the remaining vertices in any order. Each has degree six and $`k\ge 7`$. This completes the proof.
+### Extending a coloring with five or six colors
+
+Here is the extra step that makes the theorem work down to five colors. For seven or more colors one can simply color the interior in any order, since every interior degree is six.
+
+First color the graph B up to the last six torus graphs, extending any k-coloring of G. Let c be the color of the neighbor immediately following v on the old facial walk, starting at the chosen occurrence. It differs from the color at v. On each of the twelve cycles of the final six torus graphs, give the first neighbor of v in the forward traversal color c. These are distinct fresh vertices. The coloring extends around each cycle since the rest is a path back to v of length at least two. In the torus word the last traversal is the reverse of the second forward cycle. Thus the neighbors immediately before and after **each of the six marked corners** both have color c, including at the join to the old walk. There is no prescription at unmarked occurrences of v.
+
+Delete the perimeter of the lattice hexagon. The remaining graph is the plane triangular lattice disk of radius $`L-1`$. Remove from each vertex list the colors already used by its neighbors on the deleted perimeter. A vertex strictly inside the smaller hexagon keeps all k colors. A noncorner on its boundary sees two old perimeter neighbors. A corner sees three, consisting of the old corner and the two neighbors just given the same color. For instance $`(L-1,0)`$ sees $`(L,0)`$, $`(L,-1)`$ and $`(L-1,1)`$. Consequently every vertex of the new outer cycle has at least $`k-2\ge3`$ colors available.
+
+Apply the boundary form of [Thomassen's five-list-color theorem](https://doi.org/10.1006/jctb.1994.1062). A plane near-triangulation is list-colorable when its interior lists have size at least five and its outer-cycle lists size at least three. In the formulation with two adjacent precolored boundary vertices, choose any two distinct allowed colors on a boundary edge first. This fills the disk compatibly with the chosen coloring of B. The induced copy of G forces the chromatic number to be exactly k.
 
 ## Consequences
 
-Taking $`k=7`$ already answers the uniformity question. For all sufficiently large g take $`r=\lfloor\log(g/9)/\log d\rfloor`$. Any threshold guaranteeing four-colorability in genus g must be larger than r. The same lower bound holds for the threshold guaranteeing six-colorability.
+Taking $`k=5`$ already answers the uniformity question. For instance, $`r=100`$ gives counterexamples to the specific suggested threshold. For all sufficiently large g take $`r=\lfloor\log(g/9)/\log d\rfloor`$. Any threshold guaranteeing four-colorability in genus g must be larger than r. Taking $`k=6`$ or $`k=7`$ gives logarithmic lower bounds for the thresholds guaranteeing five or six colors.
 
 The [upper and lower estimates](GROWTH.md) give the order of the logarithm of the maximum chromatic number as a function of both genus and width. They do not give a logarithmic upper bound for the four-color threshold.
 
 Grünbaum edge coloring is a different question. Four vertex colors suffice for it, but a high chromatic number alone never certifies a failure of the edge-coloring condition.
 
 See the [source and scope check](SOURCES.md) for earlier results on high-width quadrangulations and the distinction between vertex and edge coloring.
+
+The project is directed by Cinna Davis. OpenAI Codex developed the construction and the upper bound, then a second session checked the arguments and extended the construction to five and six colors. These are written proofs. No external refereeing or Lean verification has been done. If you use this work, please credit its authors and the cited ingredients, and cite [Cinna Davis](https://itsdavis.com/) and this [specific proof](https://github.com/1337isnot1337/solved-conjectures/issues/1494).
