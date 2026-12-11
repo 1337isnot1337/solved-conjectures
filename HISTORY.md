@@ -1,5 +1,9 @@
 # History
 
+## 11 December 2026 — Jeffries’s hypertournament conjecture
+
+[One family of fair dice](results/jeffries-hypertournaments/) can prescribe who is most likely to win in each group and the entire ranking, including ties. The construction works for all group sizes through $r$ simultaneously. It gives the exact factorial budget and a separate polynomial bound for fixed $r$. [Proof](results/jeffries-hypertournaments/proof.md) · [Sources](results/jeffries-hypertournaments/prior-art.md) · [Checks and self-review](results/jeffries-hypertournaments/review.md). No independent review or Lean verification.
+
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
