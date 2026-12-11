@@ -1,0 +1,26 @@
+# A sharp density formula for unit-fraction-free sets
+
+How large a set of denominators can we take up to $N$ if no member's reciprocal is the sum of the reciprocals of two or more other distinct members?
+
+Write $f(N)$ for the largest size. Each positive integer $M$ gives a finite upper bound by grouping denominators into disjoint scaled copies of the divisors of $M$. Write $C$ for the infimum of the resulting asymptotic coefficients.
+
+**The infimum is exactly the upper limit, and the ratio is close to it for most sizes.** We prove
+
+```math
+ \limsup_{N\to\infty} f(N)/N=C,\qquad
+ \sum_{\substack{N\ge2\\ |f(N)/N-C|\ge\varepsilon}}\frac1{N\log N}
+ \lt\infty
+ \quad\text{for every }\varepsilon\gt0 .
+```
+
+Thus no asymptotic linear upper bound can improve on the infimum. This answers part of [Della Pietra's question](https://github.com/donalddellapietra/erdos-301-proof/blob/789c6f045dbc81da3811031247d186a7128dafce/README.md#what-this-settles-and-what-it-does-not).
+
+The proof works for any condition preserved under taking subsets and dividing by a common factor. Restricting the prime factors to a fixed list gives an upper bound. As the list grows, the cost of each new prime is nonnegative. The sum of these costs bounds how often the actual maximum can fall below the predicted density.
+
+[Proof](proof.md) · [Prior work and verification](prior-art.md) · [Finite checks](check_density.py)
+
+## Scope
+
+This is a partial theorem on the estimate requested by [Erdős and Graham, p. 37](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf#page=33), listed as [Erdős problem 301](https://www.erdosproblems.com/301). The exact numerical value and convergence at every sufficiently large scale remain open here. Previous work includes a claim beating one half and several numerical upper bounds. This theorem is independent of those estimates.
+
+**Lean status:** None. Written proof with self-checks. No independent review or external refereeing is claimed.
