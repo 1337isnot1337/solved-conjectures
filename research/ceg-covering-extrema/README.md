@@ -1,6 +1,6 @@
 # Chung–Erdős–Graham covering products
 
-Research on [#1255](https://github.com/1337isnot1337/solved-conjectures/issues/1255) and [#1258](https://github.com/1337isnot1337/solved-conjectures/issues/1258). These are working proofs awaiting independent review. The full maximum and equality problem is open in this note.
+Research on [#1255](https://github.com/1337isnot1337/solved-conjectures/issues/1255) and [#1258](https://github.com/1337isnot1337/solved-conjectures/issues/1258). These are working proofs awaiting independent review. The [induction on matching size](all-matchings.md) gives the exact maximum at fixed τ for h ≥ 2. The case h = 1 and the full extremal classification remain to be treated.
 
 ## Question and scope
 
@@ -60,11 +60,3 @@ for some a in I. Give X all such colours a. Every colour occurs because no verte
 If U has at least 2d+1 points, two d-sets differing by one replacement have a common disjoint partner. All d-sets then have the same colour, a contradiction.
 
 If U has exactly 2d points, complementary d-sets have the same colour. Choose two d-sets differing by one replacement and of different colours, which exist because one can go from any d-set to any other by successive replacements. The first and the complement of the second meet in a singleton. From a third colour choose a d-set missing that point, using complementation if needed. Complete this choice to one d-set of every colour. Their h+1 blocks have empty intersection both inside I and outside it. This contradicts ρ = h+2 and proves the exclusion.
-
-## Reduction after a partial matching
-
-In an exceptional example with q ≥ 2, delete the vertices of any q−1 disjoint edges. Among the remaining r+d+h vertices, at least h−1 are isolated in the induced hypergraph.
-
-Indeed, the induced transversal number is at least d+1. If it exceeded this, the induced independence number would be at most r+h−2. Choose one remaining edge and then another covering at least d+1 new vertices by the same augmentation argument, adding r−d−1 old points to the unused set. This would give an edge cover of size at most q+h in the original graph. Thus the induced transversal number equals d+1. If there are i isolates, removing them leaves a system on r+d+h−i vertices. Its edge cover number is at least h−i+2, since the deleted matching and at most i other original edges suffice to cover everything else. The preceding exclusion forces h−i ≤ 1.
-
-This argument treats isolates created by deletion separately. It does not imply that the original graph has isolated vertices.
