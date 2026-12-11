@@ -1,0 +1,71 @@
+# The growth of the Balan–Jiang factorization constant
+
+Research on [issue 1513](https://github.com/1337isnot1337/solved-conjectures/issues/1513), based on [Oberwolfach Report 21/2024, p. 1174, Open Problem 11](https://ems.press/content/serial-article-files/49476#page=12).
+
+**Initial result, 11 December 2026.** A positive rank-one decomposition of cost at most
+
+```math
+O\left(\frac{n}{\log^2(2+n)}\right)\sum_{i,j}|A_{ij}|
+```
+
+exists for every real symmetric or complex Hermitian positive semidefinite $`n\times n`$ matrix $A$. This improves the linear estimate. The [known lower bound](https://arxiv.org/abs/2405.06154) is of order at least $`\sqrt n`$. The growth problem remains open in this argument. No independent review or Lean verification.
+
+## Normalization
+
+Write $`|M|`$ for the entrywise absolute value and $`\|M\|`$ for the Euclidean operator norm. We seek to minimize $`\sum_k\|x_k\|_1^2`$ over decompositions $`A=\sum_k x_k x_k^*`$. Denote the infimum by $`\gamma_+(A)`$ and its worst ratio to the entrywise sum for nonzero $A$ by $`C_n`$.
+
+Assume $`A\ne0`$ and omit any zero rows and the corresponding columns. Zeros can be reinserted in all the vectors. Put
+
+```math
+d_i=\sum_j |A_{ij}|,\qquad D=\mathop{\mathrm{diag}}(d_i),\qquad
+v_i=\sqrt{d_i},\qquad B=D^{-1/2}AD^{-1/2}.
+```
+
+Then $`|B|v=v`$, and $`|B|`$ has operator norm one. Indeed it is symmetric and similar, by scaling with $v$, to a stochastic matrix. Entrywise domination implies operator norm domination, by applying the triangle inequality to each coordinate. Consequently $`0\preceq B\preceq I`$. Take the columns of $`D^{1/2}B^{1/2}`$ as the factors. Their cost satisfies
+
+```math
+\sum_k\|x_k\|_1^2=\big\||B^{1/2}|^T v\big\|_2^2
+\le\big\||B^{1/2}|\big\|^2\sum_{i,j}|A_{ij}|.
+```
+
+The factorization uses the exact positive square root. A polynomial will estimate its cost.
+
+## Approximation
+
+For a polynomial $p$ write $`L(p)`$ for the sum of the absolute monomial coefficients. For all integers $`m\ge0`$ there is a real polynomial $`p_m`$ of degree at most $m$ with
+
+```math
+\max_{0\le x\le1}|\sqrt{x}-p_m(x)|\le\frac{2}{\pi(2m+1)},
+\qquad L(p_m)\le\frac{4}{\pi}\,7^m .
+```
+
+For this, let $`T_j(\cos\theta)=\cos(j\theta)`$ and set
+
+```math
+p_m(x)=\frac2\pi+\frac4\pi\sum_{j=1}^m
+  \frac{(-1)^{j-1}}{4j^2-1}T_j(2x-1).
+```
+
+The infinite series represents $`\sqrt{x}`$. Setting $`x=(1+\cos\theta)/2`$ turns it into the cosine series of $`\cos(\theta/2)`$ on $`[0,\pi]`$. The coefficients follow by integrating products of cosines, and the series converges absolutely and uniformly. The error bound follows by telescoping the absolute coefficients, since
+
+```math
+\frac{1}{4j^2-1}=\frac12\left(\frac{1}{2j-1}-\frac{1}{2j+1}\right).
+```
+
+By the recurrence $`T_{j+1}(z)=2zT_j(z)-T_{j-1}(z)`$, the coefficient norms of $`T_j(2x-1)`$ start at one and three, and each next norm is at most six times the last plus the preceding one. Thus they are at most $`7^j`$. The bound on $`L(p_m)`$ follows by summing the absolute coefficients of the cosine series.
+
+## Cost estimate
+
+For all $`j\ge0`$ we have $`|B^j|\le |B|^j`$ entrywise, so $`\big\||p_m(B)|\big\|\le L(p_m)`$. For the error $`E=B^{1/2}-p_m(B)`$ we use its Frobenius norm. The spectral theorem gives
+
+```math
+\big\||E|\big\|\le\|E\|_F\le\sqrt n\,\|E\|\le\frac{2\sqrt n}{\pi(2m+1)} .
+```
+
+Combining these estimates gives the explicit bound
+
+```math
+C_n\le\left(\frac4\pi\,7^m+\frac{2\sqrt n}{\pi(2m+1)}\right)^2 .
+```
+
+Taking $`m=\lfloor(\log n)/(4\log 7)\rfloor`$ proves the asserted order. The construction works over the original scalar field.
