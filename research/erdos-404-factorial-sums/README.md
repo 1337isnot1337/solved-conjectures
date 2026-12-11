@@ -18,7 +18,7 @@ A second [density theorem](integer-levels.md) gives a multiplier $`A_p=p^{H/3}`$
 
 equals the Haar measure of all p-adic starts admitting exact cancellation. The exceptional proportion is $`p^{-1+o(1)}`$ as $`p`$ grows. This uses a [recursive estimate on the Fourier coefficients of the tail](tail-estimate.md).
 
-[Prior work and scope](sources.md) include the correction to the earlier density claim.
+[Proof checks](review.md) include a small exact-arithmetic script. [Prior work and scope](sources.md) include the correction to the earlier density claim.
 
 ## Background from 28 November
 
