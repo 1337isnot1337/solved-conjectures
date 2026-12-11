@@ -2,7 +2,7 @@
 
 **Conditional theorem, December 2026.** Both [Erdős #727](https://www.erdosproblems.com/727) and [Erdős #396](https://www.erdosproblems.com/396) would follow from a fixed-order joint smoothness law with **no assumptions on carries**. The hypothesis concerns large prime factors alone. I do not know how to prove the required joint law. The [source comparison and checks](transfer-audit.md) discuss the gap.
 
-The [two-site proof](pair-density.md) replaces the full smoothness hypothesis in this special case.
+The [two-site proof](pair-density.md) replaces the full smoothness hypothesis in this special case. The subsequent [relative estimate](relative-carries.md) reduces the logarithmic version for all lengths to positive mass of the particular smooth block.
 
 ## Statement
 

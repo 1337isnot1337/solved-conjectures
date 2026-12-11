@@ -93,7 +93,7 @@ Run `python3 -I -O -B results/erdos-36-minimum-overlap/verify.py` for the pinned
 
 ## Consecutive governors and Erdős’s binomial divisibility problems
 
-Run `python3 -I -O -B results/erdos-727-governor-pairs/verify-transfer.py` to check the two-sided prime translations, simple-prime boxes, affine substitutions and complete phase periods. The [proof audit](../results/erdos-727-governor-pairs/pair-checks.md) gives the ranges and the analytic steps that require a written argument. The checks use only the Python standard library.
+Run `python3 -I -O -B results/erdos-727-governor-pairs/verify-transfer.py` to check the two-sided prime translations, simple-prime boxes, affine substitutions and complete phase periods. The [proof audit](../results/erdos-727-governor-pairs/pair-checks.md) gives the ranges and the analytic steps that require a written argument. The [longer-run audit](../results/erdos-727-governor-pairs/group-audit.md) includes a reproducible residue calculation. The checks use only the Python standard library.
 
 ## Erdős’s triangle-free bipartization conjecture (Vega partial theorem)
 

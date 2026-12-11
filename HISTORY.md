@@ -10,7 +10,7 @@ The [matrix construction](results/erdos-584-strong-c6/) separates strong and ord
 
 ## 11 December 2026 — Consecutive governors and binomial divisibility
 
-The [two-site theorem](results/erdos-727-governor-pairs/) gives positive lower natural density for the simultaneous length-two tests in Erdős problems 727 and 396. Its extension treats arbitrary fixed powers of two affine factors. Both questions remain open for unbounded lengths.
+The [two-site theorem](results/erdos-727-governor-pairs/) gives positive lower natural density for the simultaneous length-two tests in Erdős problems 727 and 396. Its extension treats arbitrary fixed powers of two affine factors. A [relative bound](results/erdos-727-governor-pairs/relative-carries.md) reduces the general case to positive logarithmic mass of sufficiently smooth blocks. Both questions remain open for unbounded lengths.
 
 ## 8 December 2026 — Window moments for Erdős’s minimum overlap problem
 

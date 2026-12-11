@@ -22,12 +22,24 @@ n^r(n+1)^r\mid\binom{2n}{n}
 
 holds for a positive lower density of $`n`$.
 
+## Longer runs
+
+The [relative estimate](relative-carries.md) handles any fixed length $`k`$. Suppose each of the $`k`$ consecutive integers has every prime factor at most its own $`L`$-th root. On logarithmic windows whose endpoint ratio tends to infinity, the weight of simultaneous successes is at least
+
+```math
+\left(1-k(L+1)2^{1-L}\right)
+\times \text{weight of these smooth blocks} - o(1),
+```
+
+where all weights are normalized by the total window weight. For instance the coefficient for three integers and sixth roots is $`11/32`$. Proving that the smooth blocks occupy positive weight on some such windows would suffice when the coefficient is positive. This remains open in general.
+
 ## The argument
 
 A pair of smooth integers can still have the wrong base-prime digits. The proof averages a digit test at one integer over its small prime divisors. This changes the other integer into a linear expression with a prime slope. A fourth moment estimate then controls the interaction of the two tests.
 
 - The [elementary carry estimates](dilation-transfer.md) give a conditional theorem for any fixed length.
 - The [mixed moments at distinct prime slopes](stable-slopes.md) and the [ergodic roots lemma](prime-roots.md) supply the input needed to make the [two-site proof](pair-density.md) unconditional.
+- For longer runs the [progression comparison](progression-roots.md) and [grouped moments](grouped-slopes.md) remove the additional independence assumption in the earlier transfer. See the [audit and residue checks](group-audit.md).
 - The [source comparison](pair-sources.md) distinguishes the density conclusion from earlier existence results. The [proof audit](pair-checks.md) records the order of limits, the treatment of exceptional primes and the finite checks.
 
 ## Verification
