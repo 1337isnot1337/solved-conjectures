@@ -131,6 +131,7 @@ SOURCE_TITLES = {
     "docs/formalization.md": "Lean formalization guide",
 }
 STATUS_LABEL_SLUGS = {
+    "Fox–Sudakov’s eight-cycle exponent question": "fox-sudakov-eight-cycles",
     "Erdős’s minimum overlap problem": "erdos-36-minimum-overlap",
     "Bressoud–Goulden’s unimodality conjecture": "bressoud-goulden-unimodality",
     "Fu–Tang–Han–Zeng’s gamma-positivity conjecture for 123-avoiding derangements": "fu-tang-han-zeng-gamma",
