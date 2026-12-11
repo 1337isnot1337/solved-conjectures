@@ -17,7 +17,7 @@ One may take $`R`$ to be an initial interval of nonnegative integers by an affin
 
 In the usual sum-difference coordinates $`g=(y,x-y)`$, a finite parameter gives $`tx+(1-t)y`$, hence, up to scaling, a rational slope other than the target $`-1`$, with the coordinate projections included. This would strictly improve the unrestricted finite-slope exponent of [Katz and Tao](https://arxiv.org/abs/math/0102135). The proof does not give a numerical gap, a constructible graph certificate, or the conjectured infimum one.
 
-**Idea.** Suppose the Katz–Tao bound is sharp. In a chain of three random lines meeting at two specified parameters, two applications of the very exponent under study must then be sharp. One consequence is a dense relation between directions and a projection, with small restricted sums for many coefficients. A second consequence is that a conditional family is again extremal at a smaller scale. Inside that family we turn restricted sums into ordinary sums by asymmetric Balog–Szemerédi–Gowers and a maximality argument. On lifting back, we can repeat at six distinct parameters. Interpolation then packs five independent lines into too few outputs.
+**Idea.** Suppose the Katz–Tao bound is sharp. In a chain of three random lines meeting at two specified parameters, two applications of the very exponent under study must then be sharp. One consequence is a dense relation between directions and a projection, with small restricted sums for many coefficients. A second consequence is that a conditional family is again extremal at a smaller scale. Inside that family we turn restricted sums into ordinary sums by counting popular translations and short walks in a graph. On lifting back, we can repeat at six distinct parameters. Interpolation then packs five independent lines into too few outputs.
 
 ## 1. Extremal sequences and conditioning
 
@@ -169,33 +169,45 @@ Apply this to $`(D,X)`$ and $`X`$ in (6), with exponents $`h+1`$ and $`1`$. For 
 
 Keep pairs typical for all these quantities, with tolerances tending to zero sufficiently slowly that the retained probability tends to one. They number $`M^{h+1+o(1)}`$, and each sum has at most $`M^{h+o(1)}`$ retained values. Uniformity of $`A`$ gives the preimage count for each retained $`x`$. Delete vertices $`x`$ of degree below half the average on that side. At least half the edges remain, and the maximum degree is at most $`|G|`$. This proves the claim.
 
-**From restricted sums to ordinary sums.** We use the following form of asymmetric Balog–Szemerédi–Gowers. If $`|U|=M^{h+o(1)}`$, $`|V|=M^{1+o(1)}`$ and a relation of size $`M^{h+1+o(1)}`$ has at most $`M^{h+o(1)}`$ sums, there are full-exponent subsets $`U',V'`$ with $`|U'+V'|\le M^{h+o(1)}`$. By Cauchy–Schwarz the additive energy is at least $`M^{h+2+o(1)}`$. Apply [Tao and Vu, *Additive Combinatorics*, Corollary 2.36](https://doi.org/10.1017/CBO9780511755149) with one positive summand and no negative summands. For fixed $`\epsilon>0`$ the size and growth losses are bounded by a constant depending on $`\epsilon`$, a fixed power depending on $`\epsilon`$ of the reciprocal normalized energy, and $`(|U|/|V|)^\epsilon`$. The normalized energy is $`M^{-o(1)}`$. Taking $`\epsilon`$ to zero sufficiently slowly gives the stated conclusion.
+**Popular shifts.** Put $`\mathcal D=d(G)`$. Call a family of shifts $`K`$ popular if every $`k\in K`$ has $`M^{h+o(1)}`$ representations as a difference of two elements of $`\mathcal D`$, uniformly. Let $`\kappa`$ be the supremum of the limiting exponents of $`|K|`$ over all subsequences and popular families. It lies in $`[0,h]`$ by taking the zero shift and by counting representations. As for $`q`$, pass to a subsequence on which this supremum is attained.
 
-We also use the ordinary Plünnecke inequality. If $`|S+L|\le K|S|`$ there is a nonempty subset $`S'\subset S`$ with $`|S'+jL|\le K^j|S'|`$ for fixed positive integer $`j`$, where $`jL`$ denotes repeated addition. See [Petridis](https://arxiv.org/abs/1101.3507). One can ensure $`|S'|\ge |S|/2`$ at cost $`(2K)^j`$ in place of $`K^j`$. Apply the inequality successively to the remainder while at least half remains, removing a good piece each time, and take the union of the removed pieces.
-
-**Combining different direction subsets.** Let $`\mathcal D=d(G)`$. Pass to a subsequence and choose $`D_*\subset\mathcal D`$ of full exponent and a finite nonempty set $`K`$ in the same vector space such that
+We first make the maximizing $`K`$ have few differences. Write $`N_k=\{d\in\mathcal D:d+k\in\mathcal D\}`$. By Cauchy–Schwarz,
 
 ```math
- |K|=M^{\kappa+o(1)},\qquad |D_*+K|\le M^{h+o(1)}
+ \sum_{k,l\in K}|N_k\cap N_l|
+ \ge\frac{(\sum_k|N_k|)^2}{|\mathcal D|}
+ =M^{2\kappa+h+o(1)}.
 ```
 
-with $`\kappa`$ as large as possible over all subsequences and such choices. A singleton always works and $`\kappa\le h`$. As with $`q`$, taking successively better witnesses with errors at most $`1/j`$ at increasing indices attains the supremum.
-
-Suppose $`D'\subset D_*`$ has full exponent and $`|D'+L|\le M^{h+o(1)}`$. Then
+Join $`k,l`$ when their intersection size is at least half the average. There are $`M^{2\kappa+o(1)}`$ ordered edges and their differences lie in a popular family $`P`$ of size at most $`M^{\kappa+o(1)}`$. The following elementary form of the Balog–Szemerédi–Gowers argument gives, after shrinking $`K`$ without changing its exponent,
 
 ```math
- |K+L|\le M^{\kappa+o(1)}.
+ |K-K|\le M^{\kappa+o(1)} .
  \tag{8}
 ```
 
-Indeed $`|D'+(K\cup L)|\le M^{h+o(1)}`$. The half-size version of Plünnecke with two additions gives a full-exponent subset of $`D'`$ whose sum with $`K+L`$ has size at most $`M^{h+o(1)}`$. A larger exponent in (8) on any subsequence would contradict maximality. Consequently for a fixed number of sets $`L_i`$ with this property, **each possibly using a different** $`D'_i\subset D_*`$,
+For details let $`n=|K|`$ before shrinking and $`\delta`$ be the ordered edge density, so $`\delta=M^{-o(1)}`$. Call a pair bad if it has fewer than $`\delta^2 n/128`$ common neighbors. A random vertex has expected neighborhood size $`\delta n`$ and the expected number of ordered bad pairs in its neighborhood is at most $`\delta^2 n^2/128`$. By averaging the neighborhood size minus $`64/(\delta n)`$ times the bad-pair count, there is a neighborhood $`W`$ of size at least $`\delta n/2`$ with at most $`|W|^2/32`$ bad pairs. Keep those members with at most $`|W|/4`$ bad partners in $`W`$. At least half remain. For any two retained endpoints, at least $`|W|/2`$ middle vertices form good pairs with both. Thus there are at least $`(|W|/2)(\delta^2 n/128)^2`$ walks of length four between the endpoints. Walks from a fixed endpoint give distinct ordered lists of four differences from $`P`$, summing to the endpoint difference. Counting lists proves (8).
+
+Let $`\mathcal D_*\subset\mathcal D`$ consist of those $`d`$ with at least half the average number of shifts $`k\in K`$ taking $`d`$ back to $`\mathcal D`$. Thus $`|\mathcal D_*|=M^{h+o(1)}`$ and each of its members has $`M^{\kappa+o(1)}`$ such shifts, by popularity and counting incidences.
+
+**Combining several restrictions.** Suppose that for each of a fixed number of sets $`L_i`$ there is a set $`S_i`$ of size at most $`M^{h+o(1)}`$ such that every $`\ell\in L_i`$ takes $`M^{h+o(1)}`$ elements of $`\mathcal D_*`$ into $`S_i`$ by translation. We claim that
 
 ```math
- |L_1+\cdots+L_m|\le M^{\kappa+o(1)}.
+ |L_1+\cdots+L_m|\le M^{\kappa+o(1)} .
  \tag{9}
 ```
 
-Indeed $`K+\bigcup_i L_i`$ has size at most $`M^{\kappa+o(1)}`$ by (8). Apply Plünnecke with $`m`$ additions to $`K`$ and this union of summands, then take a single translate of the sum inside the result.
+First, for any such $`S`$ a family $`T_0`$ of translations each taking $`M^{h+o(1)}`$ elements of $`\mathcal D`$ into $`S`$ has size at most $`M^{\kappa+o(1)}`$. Indeed the sets $`(t+\mathcal D)\cap S`$ have average pair intersection $`M^{h+o(1)}`$ by Cauchy–Schwarz. Fixing one $`t_0`$ leaves at least $`|T_0|M^{-o(1)}`$ values $`t`$ with intersection of size $`M^{h+o(1)}`$. Their distinct differences $`t-t_0`$ are popular. This proves the bound by maximality.
+
+Now for fixed $`\ell\in L_i`$, count pairs $`(d,k)`$ with $`d\in\mathcal D_*`$, $`d+\ell\in S_i`$, $`k\in K`$ and $`d+k\in\mathcal D`$. There are $`M^{h+\kappa+o(1)}`$ such pairs. Hence $`M^{\kappa+o(1)}`$ shifts $`k`$ have $`M^{h+o(1)}`$ witnesses $`d`$ each. Use the same thresholds for all $`\ell`$ by taking half a uniform lower bound on the average. The translations $`\ell-k`$ so obtained, over **all** $`\ell\in L_i`$, take $`M^{h+o(1)}`$ elements of $`\mathcal D`$ into $`S_i`$. They form a set of size at most $`M^{\kappa+o(1)}`$ by the preceding paragraph. For any $`k_0\in K`$ we have
+
+```math
+ \ell-k_0=(\ell-k)+(k-k_0)
+```
+
+in $`M^{\kappa+o(1)}`$ distinct ways. The two summand sets have size at most $`M^{\kappa+o(1)}`$ each by the translation bound and (8). Therefore $`|L_i-K|\le M^{\kappa+o(1)}`$.
+
+For completeness, let $`L=\bigcup_i L_i`$. Then $`|L-K|/|K|=M^{o(1)}`$. Here is the [Petridis argument](https://arxiv.org/abs/1101.3507) for the needed Plünnecke inequality. Choose a nonempty subset $`J\subset -K`$ minimizing $`c=|J+L|/|J|`$. For any finite $`C`$, order the translates $`J+t`$, $`t\in C`$. When adding one to the preceding union $`U`$, put $`J_0=\{j\in J:j+t\in U\}`$. After adding $`L`$, the contribution of this translate is at most $`|J+L|-|J_0+L|\le c(|J|-|J_0|)`$, since $`J_0+t+L`$ was already covered. Summing gives $`|J+C+L|\le c|J+C|`$. Iterating $`m`$ times bounds the $`m`$-fold sum of $`L`$ by $`c^m|J|\le M^{\kappa+o(1)}`$, proving (9).
 
 **Structure at a prescribed parameter.** For every small $`w`$, even a member of $`F`$, after a subsequence there exists a full-exponent subgraph $`G'`$ such that
 
@@ -204,9 +216,7 @@ Indeed $`K+\bigcup_i L_i`$ has size at most $`M^{\kappa+o(1)}`$ by (8). Apply Pl
  \tag{10}
 ```
 
-The sum uses independent choices and $`w^0=1`$. To prove it, first restrict $`G`$ to directions in $`D_*`$. Apply the dense relation claim with $`w`$ added to the exceptions. For its parameter $`t`$ use coefficients $`w^j`$ for $`0\le j\le4`$, omitting zeros. Successively for each coefficient $`\lambda`$ apply asymmetric Balog–Szemerédi–Gowers to the direction set and $`\lambda V`$ using the relation. This gives a full-exponent direction subset and a full-exponent subset of $`V`$ with ordinary sum small after scaling by $`\lambda`$.
-
-For the next coefficient restrict **only the vertex set on the projection side** to that subset of $`V`$. Keep every original neighbor of each remaining vertex. The degree condition supplies $`M^{h+1+o(1)}`$ edges again. Hence at the end we have a single $`V_1`$ of full exponent for which every $`w^j V_1`$ qualifies as an $`L_i`$ in (9). The corresponding direction subsets may differ. Restrict the lines to those with $`P_t`$ in $`V_1`$. The preimage condition leaves $`M^{h+o(1)}`$ lines.
+The sum uses independent choices and $`w^0=1`$. To prove it, first restrict $`G`$ to directions in $`\mathcal D_*`$. Apply the dense relation claim with $`w`$ added to the exceptions. For its parameter $`t`$ use coefficients $`w^j`$ for $`0\le j\le4`$, omitting zeros. For the vertex set $`V_1`$ it gives, every $`w^j V_1`$ qualifies as an $`L_i`$ in (9), using the corresponding restricted sum as $`S_i`$. Indeed the degree of each vertex counts directions in $`\mathcal D_*`$ witnessing the required translation property. Retain the lines with $`P_t`$ in $`V_1`$. By the preimage counts this leaves $`M^{h+o(1)}`$ lines.
 
 Apply the dense relation claim afresh to these lines, excluding both $`t`$ and $`w`$. For the resulting $`t'`$ use coefficients
 
@@ -214,7 +224,7 @@ Apply the dense relation claim afresh to these lines, excluding both $`t`$ and $
  w^j\frac{w-t}{t'-w},\qquad 0\le j\le 4,
 ```
 
-again omitting zeros. The procedure leaves a full-exponent subgraph $`G'`$ with $`P_{t'}(G')\subset V_2`$ where each scaled $`V_2`$ qualifies for (9) with the **original** $`D_*`$. This holds because all new directions are still in $`D_*`$, and maximality survives passage to a subsequence. Now use
+again omitting zeros. Retain the lines projecting into the new vertex set $`V_2`$ at $`t'`$, giving a full-exponent subgraph $`G'`$. Each scaled $`V_2`$ qualifies for (9) with the **original** $`\mathcal D_*`$, since all new directions are still in $`\mathcal D_*`$ and maximality survives a subsequence. Now use
 
 ```math
  P_w=\frac{t'-w}{t'-t}\left(P_t+\frac{w-t}{t'-w}P_{t'}\right)
