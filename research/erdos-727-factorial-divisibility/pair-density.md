@@ -29,7 +29,7 @@ The [carry transfer](dilation-transfer.md) gives the elementary steps and explai
 
 ## Smooth pairs
 
-Put $`S(m)={\bf1}_{P^+(m)\le m^{1/5}}`$ and $`\sigma=\rho(5)`$, taking $`S(m)=0`$ for nonpositive arguments. This set is stable and has the required uniform distribution in short intervals by [Tao and Teräväinen, Section 6, proof of Theorem 1.2](https://arxiv.org/abs/1904.05096), applied to $`Q_{0,1/5}`$. Equality at the upper threshold can differ only at fifth powers. We work on an arbitrary sequence of windows as in (1). Pass to a subsequence realizing the lower limit in (1) and then to one supporting the joint limiting process in the prime-slope theorem. Use $`\mathbb E`$ for process expectations and $`\mathbb E_{Y,X}`$ for the finite logarithmic average.
+Put $`S(m)=\mathbf{1}_{P^+(m)\le m^{1/5}}`$ and $`\sigma=\rho(5)`$, taking $`S(m)=0`$ for nonpositive arguments. This set is stable and has the required uniform distribution in short intervals by [Tao and Teräväinen, Section 6, proof of Theorem 1.2](https://arxiv.org/abs/1904.05096), applied to $`Q_{0,1/5}`$. Equality at the upper threshold can differ only at fifth powers. We work on an arbitrary sequence of windows as in (1). Pass to a subsequence realizing the lower limit in (1) and then to one supporting the joint limiting process in the prime-slope theorem. Use $`\mathbb E`$ for process expectations and $`\mathbb E_{Y,X}`$ for the finite logarithmic average.
 
 We need
 
@@ -109,7 +109,7 @@ For either $`j=\pm1`$ we claim
      \sum_{q\in Q(m)}e(\theta_q(m))\longrightarrow0. \tag{5}
 ```
 
-Insert $`\sum_{2\lt p\le B}{\bf1}_{p\mid m}/R_B`$ at cost $`O_a(R_B^{-1/2})`$ in limiting upper absolute value by counting multiples. Substitute $`m=pt`$ and use stability of $`S,Q`$ for fixed $`p`$. The change of endpoints costs $`o(1)`$ for fixed $`B`$. The phase becomes $`p\theta_q(t)`$. Split $`S(pt+j)=\sigma+U_p(t)`$. The term with $`U_p`$ tends to zero by (4) and $`|Q(t)|\le1/a`$. For the constant part apply Cauchy–Schwarz over $`(t,q)`$. Before division by $`R_B`$ the resulting bound in the limit superior is
+Insert $`\sum_{2\lt p\le B}\mathbf{1}_{p\mid m}/R_B`$ at cost $`O_a(R_B^{-1/2})`$ in limiting upper absolute value by counting multiples. Substitute $`m=pt`$ and use stability of $`S,Q`$ for fixed $`p`$. The change of endpoints costs $`o(1)`$ for fixed $`B`$. The phase becomes $`p\theta_q(t)`$. Split $`S(pt+j)=\sigma+U_p(t)`$. The term with $`U_p`$ tends to zero by (4) and $`|Q(t)|\le1/a`$. For the constant part apply Cauchy–Schwarz over $`(t,q)`$. Before division by $`R_B`$ the resulting bound in the limit superior is
 
 ```math
 \sigma \log(b/a)\left(\sum_{2\lt p\le B}p^{-2}\right)^{1/2}.

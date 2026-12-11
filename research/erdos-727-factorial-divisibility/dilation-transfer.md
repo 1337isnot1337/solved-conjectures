@@ -7,7 +7,7 @@
 Write $`P^+(m)`$ for the largest prime factor of $`m`$, with $`P^+(1)=1`$. Fix integers $`k\ge2`$ and $`L\ge2`$. Use the indicator
 
 ```math
-S(m)={\bf 1}_{P^+(m)\le m^{1/L}},
+S(m)=\mathbf{1}_{P^+(m)\le m^{1/L}},
 \qquad
 \sigma=\rho(L),
 ```
@@ -100,7 +100,7 @@ In particular $`W=S`$ is allowed. This point is essential because $`Q(m)`$ itsel
 Fix a cutoff $`B_0>k`$. Use primes $`k\lt p\le B_0`$ and put
 
 ```math
-R=\sum_p1/p,\qquad D(m)=\sum_p{\bf 1}_{p\mid m}.
+R=\sum_p1/p,\qquad D(m)=\sum_p\mathbf{1}_{p\mid m}.
 ```
 
 The limiting mean of $`D`$ is $`R`$ and its limiting variance is at most $`R`$ by counting multiples of two distinct primes. Inserting $`D/R`$ into (2) costs at most $`1/(a\sqrt R)`$ in the limit superior. For each $`p`$ put $`m=pt`$. The normalization contributes $`1/p`$ up to a factor tending to one. We may replace $`W(pt),Q(pt)`$ by $`W(t),Q(t)`$ with error tending to zero. Crucially the new phase is $`p\theta_q(t)`$.
@@ -159,7 +159,7 @@ Legendre's formula gives
 
 ```math
 c_q(m)=v_q(B(m))
-=\sum_{h\ge1}{\bf 1}_{\{m/q^h\}\ge 1/2},
+=\sum_{h\ge1}\mathbf{1}_{\{m/q^h\}\ge 1/2},
 ```
 
 where inner braces denote fractional part. We first bound failures at very small primes without any smoothness constraints.
@@ -207,7 +207,7 @@ and the logarithms of the distinct prime factors sum to at most $`\log m`$. Ther
 
 ```math
 \limsup_{X\to\infty}
-\mathbb E_X Z(n){\bf 1}_{m\nmid B(m)}
+\mathbb E_X Z(n)\mathbf{1}_{m\nmid B(m)}
 \le (L+1)2^{1-L}\sigma^k.
 ```
 

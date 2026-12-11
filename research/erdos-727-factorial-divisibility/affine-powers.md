@@ -16,7 +16,7 @@ Only sufficiently large arguments are considered. The same result holds in every
 We use the windows and limits of the [pair proof](pair-density.md). Fix an integer $`L\ge2`$, to be chosen large at the end. Put
 
 ```math
-S(m)={\bf1}_{P^+(m)\le m^{1/L}},\qquad
+S(m)=\mathbf{1}_{P^+(m)\le m^{1/L}},\qquad
 \sigma=\rho(L),\qquad Z(n)=S(F(n))S(G(n)).
 ```
 
