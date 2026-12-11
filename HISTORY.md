@@ -8,6 +8,10 @@
 
 The [discrepancy bounds](results/erdos-177-discrepancy/) characterize when exponentially many colorings can coexist and give restrictions on a possible square-root coloring. The proofs build on Korsky’s signing construction and Shi’s measure rigidity. The [author checks](results/erdos-177-discrepancy/CHECKS.md) include exact finite tests. There is no independent review or Lean verification. The square-root question remains open.
 
+## 11 December 2026 — Duke–Erdős–Rödl’s strong six-cycle problem
+
+The [matrix construction](results/erdos-584-strong-c6/) separates strong and ordinary six-cycle connectivity by a power of the graph order for each fixed exponent between zero and one half. This answers the small-exponent question in §3 of [Duke, Erdős and Rödl (1984)](https://users.renyi.hu/~p_erdos/1984-09.pdf). The written proof has author checks only, with no independent review or Lean formalization. The optimal strong exponent remains open.
+
 ## 8 December 2026 — Window moments for Erdős’s minimum overlap problem
 
 Records the reviewed reconstruction of a balanced profile from degree-two moment tables, with an explicit convergence rate, and the two-prefix exclusion for three published mixtures. The exact minimum-overlap constant remains open. [Proof and review](results/erdos-36-minimum-overlap/)
