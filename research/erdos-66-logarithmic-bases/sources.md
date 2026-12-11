@@ -24,6 +24,10 @@ The checks included both branches and the issue and pull request history of this
 
 Relevant hits included [the Open Math Agents thread on a fractional model](https://github.com/lefttosolve2/open-math-agents/pull/8931), [aiXiv](https://aixiv.online/problems/erdos-66), and [the Erdős problem wiki](https://erdosproblems.ai/wiki/problems/additive_bases/E0066). We found no checked proof of the exact all-integers limit in this search. A search for the combination of pointwise upper control and logarithmic density did not turn up the precise intermediate theorem either. Its novelty remains subject to review.
 
+## The strengthened construction
+
+[The rotation argument](rotation.md) uses a common linear field translation per row number. The terminal carry specifies which of two row sums to use. For a given carry pattern, the resulting field equation is constant across the participating rows, which allows a box discrepancy estimate for each solution individually. [The nested construction](nested.md) makes the finite estimates uniform when the number of row types grows. The argument combines a fixed logarithmic lower bound, an upper bound by the logarithm, and an asymptotic with upper constant 1 on a set of logarithmic density one. The intervals of low counts still prevent an all-integers limit. The stronger checkpoint is unreviewed.
+
 ## Checks and limits
 
 Run `python3 check_cyclic.py` in this directory with Python 3.12. The five instances compare direct enumeration with the field and cyclic digit identities. The first two numerical columns below specify the modulus and the size of the set.

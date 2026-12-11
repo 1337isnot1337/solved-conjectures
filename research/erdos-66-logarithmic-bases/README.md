@@ -2,6 +2,8 @@
 
 **Research candidate, partial.** [Erdős's question (4), p. 98](https://users.renyi.hu/~p_erdos/1980-03.pdf#page=10) asks for a single sequence with representation function asymptotic to the logarithm. [Problem 66](https://www.erdosproblems.com/66) asks for a positive finite limit after division by the logarithm. We count ordered pairs, including the diagonal, and use natural logarithms.
 
+**Stronger checkpoint.** The [rotation construction](rotation.md) with [nested plane sets](nested.md) removes the divergent lower-bound loss in the statement below. It also gives the exact eventual upper bound by the logarithm. Its ratio still has dips on infinitely many intervals. Both arguments are research drafts.
+
 ## Theorem under study
 
 Given **any** positive nondecreasing $`f(x)\to\infty`$, there is one set $`A`$ of positive integers such that for all sufficiently large integers $`n`$,
