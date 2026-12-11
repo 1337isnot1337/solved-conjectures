@@ -306,7 +306,9 @@ Run `python3 results/langi-wang-convex-tiling/check_sectors.py` with standard Py
 
 Run `python3 docs/research-results/dual-a-universal-cold-spots/verify.py` with standard Python. The verifier compares thirty degrees of the exact theta and product series in ranks one through ten. Direct lattice sums separately check the value, the directional Hessian and a displaced point for nine choices of rank and parameter. [Mathematical proof](research-results/dual-a-universal-cold-spots/PROOF.md) · [Review and reproduction details](research-results/dual-a-universal-cold-spots/REVIEW.md)
 
-## Gaussian cold spots of high-rank type-A root lattices
+## Gaussian cold spots of type-A root lattices
+
+Run `python3 -I -O -B docs/research-results/root-a-high-rank-cold-spots/check_universal.py` to check the scalar inequalities in the all-rank proof using rational arithmetic. The [self-review](research-results/root-a-high-rank-cold-spots/ALL-RANK-REVIEW.md) explains the analytical steps and scope. The scripts below test the earlier results.
 
 Run `python3 docs/research-results/root-a-high-rank-cold-spots/check_central.py` and `python3 docs/research-results/root-a-high-rank-cold-spots/check_displaced.py`. The first script certifies 700 strict central-class comparisons across ranks 4 through 23 and ten more in ranks 4 and 5 at large scales that test both parities. The second compares four noncentral translates and two origin translates with the deep classes in ranks 5 and 9 at four times the natural logarithm of two. Both use explicit bounds on omitted Gaussian tails. The uniform all-translation theorem has a written proof. [Combined theorem](research-results/root-a-high-rank-cold-spots/README.md) · [Small-scale review](research-results/root-a-high-rank-cold-spots/SMALL-SCALE-REVIEW.md) · [Half-line review](research-results/root-a-high-rank-cold-spots/HALF-LINE-REVIEW.md)
 

@@ -404,6 +404,8 @@ jobs:
         run: python3 results/langi-wang-convex-tiling/check_sectors.py
       - name: Check dual type-A Gaussian cold spots
         run: python3 docs/research-results/dual-a-universal-cold-spots/verify.py
+      - name: Check all-rank type-A cold-spot estimates
+        run: python3 -I -O -B docs/research-results/root-a-high-rank-cold-spots/check_universal.py
       - name: Check high-rank root type-A examples
         run: |
           python3 docs/research-results/root-a-high-rank-cold-spots/check_central.py
