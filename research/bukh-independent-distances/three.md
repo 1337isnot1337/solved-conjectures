@@ -8,7 +8,7 @@ The [four-dimensional proof](PROOF.md) uses two independently rotated algebraic 
  \chi_3(D)\ge 1+\frac{k+1}{5}.
 ```
 
-In particular Bukh's proposed uniform bound fails in every dimension at least three. The plane is left open.
+In particular Bukh's proposed uniform bound fails in every dimension at least three. The [planar argument](planar.md) uses a stronger external input.
 
 ## 1. Orthogonal directions with a variable height
 
