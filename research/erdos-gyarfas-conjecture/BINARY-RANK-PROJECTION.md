@@ -1,6 +1,6 @@
-# Erdős–Gyárfás conjecture: binary rank rules out the all-cubic spanning tie
+# Erdős–Gyárfás conjecture: binary rank rules out the spanning tie
 
-**Status:** partial structural theorem, self-audited, not independently reviewed. Dot 2 for Cinna Davis; [#296](https://github.com/1337isnot1337/solved-conjectures/issues/296). This excludes the all-cubic nonroot version of the spanning tie, not the unrestricted spanning tie or the full conjecture.
+**Status:** partial structural theorem, self-audited, not independently reviewed. Dot 2 for Cinna Davis; [#296](https://github.com/1337isnot1337/solved-conjectures/issues/296). The 15:14 argument at the end rules out the entire spanning tie and a bipartite minimum counterexample, not the full conjecture. Earlier restricted statements are retained as the derivation record.
 
 ## Rank obstruction
 
@@ -160,3 +160,39 @@ The branch-side sizes and exact degree identities are those audited in the 14:50
 Trimmed neighbors are cubic nonports (the high vertices are independent by size minimality and the ports have only cubic neighbors). Both branch directions keep a strict order budget. The four-high conclusion is a necessary condition only. For three or more variable branch vertices, the two-variable argument does not establish that the rank losses add: a relation can use one or two incidences in one block while using many in others. That is the next gap.
 
 Attribution: [MathLab, Dec. 10 v1, §7](https://hexagonmath.org/pdf/2612.01080v1) supplies the fixed-code comparison. The variable-generator quotient argument and its two-trimming application are the additions in this note; they were not found in the cited section or the targeted source search. No priority claim.
+
+
+## 15:14 UTC: a polynomial rank bound closes the spanning tie
+
+**Partial structural theorem, self-audited and not independently reviewed.** A lexicographically minimum unrestricted counterexample is not bipartite; if it has a cut vertex, deleting any one edge of either cut block leaves a nonbipartite graph. Neither assertion proves that a minimum counterexample is 2-connected, or excludes the remaining nonbipartite cases.
+
+### All variable neighborhoods at once
+
+Use the preceding projection setting: the right rows are subcubic and the left, or branch, side consists of ordinary vertices with fixed admissible local codes, and $m\ge1$ variable vertices with retained degrees $d_1,\ldots,d_m\ge3$. Allow a zero fixed code where desired. The quotient $Q$ by the fixed background image has dimension at least
+$$
+\dim Q\ge \sum_{i=1}^m d_i-2(m-1).
+$$
+To prove this, distinguish variable vertex 1. Its neighbor row cosets in $Q$ are independent by the 14:38 lemma (take zero codes at the other variable vertices), and span $Z$ of dimension $d_1$. Map the binary incidence choices at vertices $2,\ldots,m$ to $Q/Z$. Call its kernel $K$. Every nonzero point of $K$ has some block of weight one or two. Otherwise fix the single chosen word as a local generator at each nonempty block, with no generator at empty blocks. These are admissible since each nonempty block has weight at least three. The simultaneous sum in $Q$ lies in $Z$. If it is zero, the enlarged background map is not injective. If it is nonzero, it kills a nontrivial linear combination of the first neighborhood in the quotient by that enlarged image, contrary to full neighborhood independence. Hence neither is possible.
+
+For a block of binary variables $u$ define the quadratic $f(u)=1+\sum_j u_j+\sum_{j<k}u_ju_k$ over $\mathbf F_2$. It equals one at zero and vanishes on weights one and two, since at weight two the linear sum is zero and the quadratic sum is one. Thus the product of the $m-1$ block quadratics restricts on $K$ to the indicator of its zero. If $k=\dim K>2(m-1)$, substitute a linear parametrization of $K$ by $\mathbf F_2^k$. This gives a polynomial of degree strictly below $k$ with odd sum on $\mathbf F_2^k$, impossible: each monomial omits some variable and its two contributions for that variable cancel. Consequently $k\le2(m-1)$. Rank-nullity in $Q/Z$ proves the claim, including the empty product when $m=1$. This is a parity-counting argument of Chevalley–Warning type with the count proved directly; it does not assume the neighborhoods are disjoint.
+
+### Order budget without a balance hypothesis
+
+For a bipartite subgraph of $G$ with left side at most $a$ and $b\ge1$ rows, $a+b\le|G|$. At any nonzero kernel or unit preimage of an admissible local-code map, the selected left support size is at most $\lfloor(2b+1)/3\rfloor$: there are at least three selected edges per used vertex and at most two per row except for at most one row with three. If $a\le b$, duplication of at most $a$ vertices with one identification uses at most $2a-1<a+b$ vertices. If $a>b$, the analogous order bound is at most $2\lfloor(2b+1)/3\rfloor-1\le2b-1<a+b$. The kernel case needs no duplication, so is smaller as well. The row labels remain distinct on every lifted cycle. Thus both orientations of the projection and their quotient bounds are valid even for a large or unbalanced bipartite subgraph. The incidence bound is also in MathLab's Lemma 7.1.
+
+### Exclude bipartite subgraphs with at most three ports under the stated adjacency assumptions
+
+Let a nonempty bipartite subgraph $F$ have minimum degree at least two, at most three degree-two vertices (ports), and no edge joining a high vertex (degree at least four) to another high vertex or a port. Write $a,b$ for its class sizes, $P_A,P_B$ for the port counts, $s,t$ for the high counts, and $E_A,E_B$ for the total excess degrees above three at high vertices in the two classes. In particular $3a-P_A+E_A=3b-P_B+E_B$.
+
+If $s>0$, use class $A$ as branch side and omit its ports. Make every row subcubic by removing at most $E_B$ neighboring cubic branch vertices in total; each removal counts for all affected rows. All high branch vertices retain all their incident edges. At least $a-P_A-s-E_B$ cubic vertices remain (the lower bound need not be positive); use repetition codes at all of them. The quotient dimension is at most $b-a+P_A+s+E_B$. The joint bound gives at least $3s+E_A-2(s-1)=s+E_A+2$. The corresponding implication in the other direction holds when $t>0$. Substituting the degree identity yields
+$$
+2(E_A-E_B)\le 2P_A+P_B-6\quad(s>0),\qquad
+2(E_B-E_A)\le P_A+2P_B-6\quad(t>0).
+$$
+If both classes have high vertices, adding forces $P_A+P_B\ge4$. If just one does, its excess is positive and its right-hand side is nonpositive since $P_A+P_B\le3$. Both are contradictions.
+
+If neither side has high vertices, each side has a cubic vertex: otherwise one class consists of at most three ports. It must have at least three vertices to support any cubic vertex on the opposite side. In that case all three would be ports, the opposite side has only cubic vertices, and their minimum incident requirements force two cubic vertices with the same three neighbors, yielding a four-cycle. If both sides consist entirely of ports they contain at least four vertices by minimum degree two. Thus both repetition-code domains are nonzero and contain an odd word, so each codimension is at least two by the kernel, unit and odd-word tests. In the two directions their codimensions sum to $P_A+P_B$, again impossible.
+
+Apply this to $G$ itself if bipartite (no ports, high vertices independent by edge minimality). If a cut block $H$ is bipartite, its one port is the root and its two neighbors are cubic by the cut-block results, so the same contradiction applies. Finally if $H-e$ is bipartite for some edge $e$, the preceding [three-defect repair analysis](ODD-CYCLE-TRANSVERSALS.md) reduces to the spanning tie with exactly three ports, all in one class, all their neighbors cubic. High vertices are still independent, so this entire tie is impossible. In particular deleting a cubic nonroot vertex $x$ cannot make $H-x$ bipartite: for any such coloring, assign $x$ the opposite color to the majority of its three neighbors, which would make either $H$ itself or $H-e$ bipartite. Deleting the degree-two root also cannot make the block bipartite, as one can assign a color meeting at least one of its two edges.
+
+Credit: Ducoffe–Dumitru's cut-block structure and MathLab's Dec. 10 v1, §7 binary projection and fixed-code map underlie the proof. The block quadratic bound and the simultaneous two-orientation degree argument are the additions; the targeted prior-art check did not locate this exact unrestricted-minimality conclusion. No priority claim. This concerns minimum order among all counterexamples (then minimum size for high independence), not minimum order restricted to bipartite counterexamples: the projection can yield a nonbipartite graph.
