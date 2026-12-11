@@ -2,7 +2,7 @@
 
 from fractions import Fraction
 from itertools import combinations
-from math import gcd, prod
+from math import floor, gcd, prod
 
 
 def require(condition, context):
@@ -53,6 +53,34 @@ def line(records, x, tag):
     return 1
 
 
+def row(records, height, j, count, tag):
+    """Horizontal intervals, with coordinates exponentiated to base b."""
+    _, b, c = tag
+    start = c**j
+    cuts = sorted((lo[0], 1 / (lo[2] * start), Fraction(start, lo[1]))
+                  for _, lo, hi in records if lo[1] <= start < hi[1])
+    require(len(cuts) <= 2 * count + 1, tag)
+    require(all(u <= v for (_, u, _), (v, _, _) in zip(cuts, cuts[1:])), tag)
+    # The residual M_y(1) is nondecreasing between births, so test the left
+    # limit just before the next grid row. A dying interval contributes zero.
+    residual = b**height / prod((max(1, end / (left * b * c))
+                                  for left, end, _ in cuts), start=Fraction(1))
+    require(b <= residual <= b**(3 * count + 1), tag)
+    for t in (1, 2):
+        for u in (1, 3):
+            for v in (2, 4):
+                scale = b**t
+                kept = [(x, y, age) for x, y, age in cuts if y > x * scale]
+                very_long = sum(y > x * scale**v for x, y, _ in kept)
+                young = sum(y > x * scale**v and age < scale**u for x, y, age in kept)
+                middle = len(kept) - very_long
+                required = u * t * (very_long - middle - 2 * young)
+                if required > 0:
+                    remainder = b**height / prod((y / (x * scale) for x, y, _ in kept),
+                                                  start=Fraction(1))
+                    require(remainder >= b**required, (tag, j, t, u, v))
+
+
 def rectangle(a, b, c, height=8, rows=12):
     """Compare exact nearest-integer data with the boxes, in exponentiated coordinates."""
     tag = (a, b, c)
@@ -101,8 +129,71 @@ def rectangle(a, b, c, height=8, rows=12):
             key = (h - d, j)
             counts[key] = counts.get(key, 0) + 1
         require(max(counts.values()) <= 4, tag)
+    for j in range(rows):
+        count = sum(4 * b * c * distance(grid[h, j]) >= 1 for h in range(1, height+1))
+        row(records, height, j, count, tag)
     lines = sum(line(records, Fraction(b + 1, 2 * b**h), tag) for h in range(1, height+1))
-    return len(records), lines
+    return len(records), lines, rows
+
+
+def moving_intervals(a, b, c, height=24, rows=18):
+    """Check the shared-prime section geometry at integer and half-integer times."""
+    primes = [p for p in range(2, max(b, c)+1)
+              if b*c % p == 0 and all(p % d for d in range(2, p))]
+    tag = (a, b, c)
+    kappa = 4*b*c
+
+    def valuation(n, p):
+        require(n != 0, tag)
+        v = 0
+        while n % p == 0:
+            v += 1
+            n //= p
+        return v
+
+    weights = [(p, valuation(b, p), valuation(c, p)) for p in primes]
+    grid = {(h, j): Fraction(a * c**j, b**h)
+            for j in range(rows) for h in range(1, height+1)}
+    centers = {Fraction(round(t) * b**h, c**j)
+               for (h, j), t in grid.items() if kappa * distance(t) < 1}
+    records = []
+    for xi in centers:
+        levels = []
+        for p, w, q in weights:
+            threshold = -w*height
+            if xi:
+                threshold = max(threshold, valuation(xi.denominator, p) - valuation(xi.numerator, p))
+            levels.append((w, q, threshold))
+        records.append((xi, levels))
+
+    for step in range(2 * rows):
+        time = Fraction(step, 2)
+        j = step // 2
+        cuts = []
+        for xi, levels in records:
+            if any(q*time < z for w, q, z in levels if not w):
+                continue
+            left = max((z-q*time)/w for w, q, z in levels if w)
+            # The right endpoint is stored as b^(2R). Compare without logarithms.
+            end = 1 / ((kappa*abs(a-xi))**2 * c**step)
+            if Fraction(b)**(2*left.numerator) >= end**left.denominator:
+                continue
+            require(-height <= left and end <= Fraction(1, kappa**2), tag)
+            h = floor(-left)
+            target = Fraction(a * c**(j+1), b**h)
+            require(xi * c**(j+1) == round(target)*b**h and 4*distance(target) <= 1, tag)
+            cuts.append((left, end, h, xi))
+
+        cuts.sort()
+        for (_, end, _, _), (x, _, _, _) in zip(cuts, cuts[1:]):
+            require(end**x.denominator <= Fraction(b)**(2*x.numerator), tag)
+        require(len({h for _, _, h, _ in cuts}) == len(cuts), tag)
+        good = [h for h in range(1, height+1) if kappa*b*c*distance(grid[h, j]) < 1]
+        require(len(cuts) <= 2*(height-len(good)) + 1, tag)
+        for h in good:
+            xi = Fraction(round(grid[h, j])*b**h, c**j)
+            require(any(z == xi and x <= -h and end >= Fraction(b)**(2-2*h)
+                        for x, end, _, z in cuts), tag)
 
 
 def section(t, r):
@@ -117,19 +208,36 @@ def section(t, r):
 
 
 if __name__ == "__main__":
-    trials = boxes = lines = sections = 0
+    trials = boxes = lines = sections = strips = 0
     for b in range(2, 8):
         for c in range(2, 8):
             if gcd(b, c) != 1:
                 continue
             for a in range(1, 65):
                 if a % b:
-                    count, tested = rectangle(a, b, c)
+                    count, tested, nrows = rectangle(a, b, c)
                     boxes += count
                     lines += tested
                     trials += 1
+                    strips += nrows
+    for a, b, c in [(1, 2, 3), (2**20 - 1, 2, 3), (3**24 + 1, 3, 2),
+                    (2**80 + 1, 6, 5), (5**18 - 1, 5, 6)]:
+        count, tested, nrows = rectangle(a, b, c, height=32, rows=24)
+        boxes += count
+        lines += tested
+        trials += 1
+        strips += nrows
     for r in range(1, 22):
         for numerator in range(8*r + 2):
             section(Fraction(numerator, 4), r)
             sections += 1
-    print(f"{trials} rectangles, {boxes} cubes, {lines} vertical sections, {sections} section areas checked.")
+    samples = 0
+    for b, c, missing in [(10, 2, 5), (10, 8, 5), (6, 50, 3), (12, 8, 3),
+                          (18, 27, 2), (12, 20, 3), (35, 45, 7), (30, 18, 5)]:
+        for a in (1, b-1, b**8 + 1, c**6 + 1, b**14 - 1):
+            if a % missing:
+                moving_intervals(a, b, c)
+                samples += 36
+    print(f"{trials} rectangles, {boxes} cubes, {strips} horizontal strips, "
+          f"{lines} vertical sections, {sections} section areas, "
+          f"{samples} shared-prime sections checked.")
