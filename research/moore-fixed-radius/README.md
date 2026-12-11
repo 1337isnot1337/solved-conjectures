@@ -1,20 +1,32 @@
-# Growing excess and defect at every fixed radius from three on
+# Biggs and Ito’s even-girth question and fixed-radius Moore bounds
 
-[Proof](PROOF.md) · [Sources and scope](SOURCES.md) · [Exact checks](check.py) · [Issue #1415](https://github.com/1337isnot1337/solved-conjectures/issues/1415)
+[Even girth](EVEN.md) · [Odd girth and diameter](PROOF.md) · [Sources and checks](SOURCES.md) · [Issue #1415](https://github.com/1337isnot1337/solved-conjectures/issues/1415)
 
-Let $`M(d,k)=1+d\sum_{a=0}^{k-1}(d-1)^a`$ be the Moore bound. For each fixed $`k\ge3`$ we obtain a positive exponent $`\eta_k`$. For all sufficiently large $`d`$,
+How close can a graph of high degree come to the Moore bound? We hold the girth or the diameter fixed and let the degree $`d`$ tend to infinity. The results concern the **additive** difference in the number of vertices.
+
+## Even girth
+
+[Biggs and Ito (1980), p. 1](https://doi.org/10.1017/S0305004100057303) ask whether the minimum excess tends to infinity at each fixed even girth outside $`\{4,6,8,12\}`$. The [answer is yes](EVEN.md). For minimum degree at least $`d`$ and girth at least $`2h`$, the excess is
+
+```math
+|V(G)|-2\sum_{a=0}^{h-1}(d-1)^a.
+```
+
+At every fixed even girth from fourteen on we obtain a lower bound by a positive power of $`d`$. Girth ten needs a separate argument using the two clusters obtained after squaring the adjacency eigenvalues.
+
+On p. 2 they also ask about the smallest **positive** excess for girths six, eight and twelve. We prove growth at eight and twelve. The method isolates the part of the adjacency spectrum on which the matrix of missing endpoints is nonzero. An integer determinant and a trace estimate give incompatible bounds on its mass near zero. Girth six remains open here.
+
+The same proof works for the defect below the bipartite Moore bound at diameter at most $`h`$ and maximum degree at most $`d`$. In both settings, for $`h=4,5,6`$ a positive gap is at least $`\tfrac14(\log(d-1))^{1/8}`$ for all sufficiently large $`d`$. When $`h=5`$ we also exclude zero. When $`h\ge7`$ the gap is at least a positive power of $`d`$.
+
+## Odd girth and diameter
+
+Let $`M(d,k)=1+d\sum_{a=0}^{k-1}(d-1)^a`$. The [companion theorem](PROOF.md) gives, for every fixed $`k\ge3`$, an exponent $`\eta_k\gt0`$ such that for all sufficiently large $`d`$,
 
 - graphs of minimum degree at least $`d`$ and girth at least $`2k+1`$ have order at least $`M(d,k)+d^{\eta_k}`$,
 - graphs of maximum degree at most $`d`$ and diameter at most $`k`$ have order at most $`M(d,k)-d^{\eta_k}`$.
 
-The new cases are $`k=4`$ and all $`k\ge6`$. [Garbe](https://arxiv.org/abs/2611.26037) already proves stronger estimates for $`k=3,5`$. The proof compares integer discriminants for large irreducible factors with integral traces for small factors. The two constraints together would force rational spectral weights at the endpoint of a path, which are impossible in the new cases.
+The new cases are $`k=4`$ and all $`k\ge6`$. [Garbe](https://arxiv.org/abs/2611.26037) already proves stronger estimates for $`k=3,5`$. Our proof combines integer discriminants of large irreducible factors with traces of small factors. Together these would force rational spectral weights at an endpoint of a path, which are impossible in the new cases.
 
-This concerns fixed radius and growing degree. It does not decide the fixed-degree problems of Bollobás, the existence of a degree-57 Moore graph of diameter two or the best exponent of the gap.
+These results leave open the fixed-degree problems of Bollobás, the existence of a degree-57 Moore graph of diameter two and the best exponents of the gaps.
 
-Written argument with supplementary finite checks. No Lean formalization, independent review or external refereeing is claimed.
-
-## Even girth
-
-[The even-girth theorem](EVEN.md) answers the first question on [p. 1 of Biggs and Ito (1980)](https://doi.org/10.1017/S0305004100057303). For every fixed even girth outside $`\{4,6,8,12\}`$, the minimum excess over the even Moore bound tends to infinity with the degree. At every fixed even girth from fourteen on the proof gives a positive power of the degree. Girth ten uses a separate argument with an integer matrix and a spectral projection. [Matrix checks](check_even.py)
-
-The separate positive-excess question for girths six, eight and twelve remains outside the result.
+Written proofs with supplementary checks of [walk polynomials](check.py) and [excess matrices](check_even.py). No Lean formalization, independent review or external refereeing is claimed.
