@@ -96,7 +96,119 @@ def rook():
     print("All 64 unions of classes on the smaller rook graph passed.")
 
 
+def directed_control():
+    # Product of two directed triangles. Squares are oriented in parallel.
+    v = list(product(range(3), repeat=2))
+    f = [[int(((c-a) % 3, (d-b) % 3) in [(1, 0), (0, 1)])
+          for c, d in v] for a, b in v]
+    r = list(zip(*f))
+
+    def add(x, y):
+        return [[a+b for a, b in zip(row, other)] for row, other in zip(x, y)]
+
+    def trace(x):
+        return sum(row[i] for i, row in enumerate(x))
+
+    a = add(f, r)
+    u = multiply(f, r)
+    assert u == multiply(r, f)
+    a2 = multiply(a, a)
+    assert all(a2[i][j] + a[i][j] == 2+2*(i == j)
+               for i, j in product(range(9), repeat=2))
+    d = [[x-2*(i == j) for j, x in enumerate(row)] for i, row in enumerate(u)]
+    f2 = multiply(f, f)
+    c = [[int(x == 2) for x in row] for row in f2]
+    assert f2 == add(r, add(c, c))
+    assert all(sum(row) == 1 for row in c) and all(sum(row) == 2 for row in d)
+    for i, j in product(range(9), repeat=2):
+        counts = [0]*4
+        for p, q in product(range(9), repeat=2):
+            if a[i][p]*a[p][q]*a[q][j]:
+                counts[3-f[i][p]-f[p][q]-f[q][j]] += 1
+        if c[i][j]:
+            assert counts == [0, 0, 6, 0]
+    assert trace(multiply(f2, f2)) == 0
+    lhs = 4*trace(multiply(list(zip(*c)), multiply(f, f2)))
+    assert lhs == trace(multiply(a, multiply(d, d))) == 0
+    print("Directed rook control passed.")
+
+
+def walk_ranges():
+    valid = []
+    for a, b, c in product(range(13), range(7), range(1, 13)):
+        d = 14-b-2*c
+        if 2*b+c != 12-a or d < 0:
+            continue
+        if not all(n == 0 or (n % 2 == 0 and n >= 6) for n in (a, d)):
+            continue
+        valid.append((a, b, c, d))
+    assert valid == [(6, 2, 2, 8), (8, 0, 4, 6), (10, 0, 2, 10)]
+    assert 4*21*min(x[0] for x in valid) > 42*(26//3)
+    print("Walk multiplicities for forward pairs:", valid)
+
+
+def torus(n):
+    return {(i, j): {((i-1) % n, j), ((i+1) % n, j),
+                     (i, (j-1) % 3), (i, (j+1) % 3)}
+            for i, j in product(range(n), range(3))}
+
+
+def cover_rules():
+    base, cover = torus(3), torus(6)
+
+    def pi(r):
+        return r[0] % 3, r[1]
+
+    t = {}
+    for r in cover:
+        x = pi(r)
+        assert {pi(u) for u in cover[r]} == base[x]
+        for s in cover[r]:
+            y = pi(s)
+            z, = base[x] & base[y]
+            for u in cover[r]:
+                a = pi(u)
+                if a == y:
+                    b = z
+                elif a == z:
+                    b = x
+                else:
+                    b, = (base[y] & base[a]) - {x}
+                v, = [w for w in cover[s] if pi(w) == b]
+                t[r, s, u] = v
+    for (r, s, u), v in t.items():
+        assert v in cover[u]
+        assert t[s, r, v] == u
+        assert t[r, u, s] == v
+        assert t[u, v, r] == s
+    # Check the unnormalized averaging identity on every point mass.
+    for a, r in product(cover, repeat=2):
+        for u in cover[r]:
+            delta = int(u == a)-int(r == a)
+            lhs = delta+int(a in cover[u])-int(a in cover[r])
+            rhs = delta+sum(int(t[r, s, u] == a)-int(s == a) for s in cover[r])
+            assert lhs == rhs
+    # One base triangle closes upstairs, the other direction takes six steps.
+    assert (0, 0) in cover[0, 2] and (0, 0) not in cover[2, 0]
+    print("Triangle and square rules on the double cover:", len(t), "transfers")
+
+
+def traces():
+    # k = 0 through 4 on the base eigenvalues, compared with the SRG recurrence.
+    diag, edge, other = 1, 0, 0
+    for k in range(5):
+        assert 99*diag == 14**k + 54*3**k + 44*(-4)**k
+        diag, edge, other = 14*edge, diag+edge+12*other, 2*edge+12*other
+    p = lambda x: (x+4)**2 * (x-14)**2
+    assert p(3) > 0 and p(-4) == p(14) == 0
+    print("Base spectral traces through degree four passed.")
+
+
 if __name__ == "__main__":
     parity()
     ranges()
     rook()
+    walk_ranges()
+    directed_control()
+    cover_rules()
+    traces()
