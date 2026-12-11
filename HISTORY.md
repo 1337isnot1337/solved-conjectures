@@ -1,5 +1,9 @@
 # History
 
+## 11 December 2026 — Three-rich unit circles on algebraic supports
+
+[Two partial theorems for Erdős 104](results/erdos-104-unit-circles/) give subquadratic bounds when all three sites or just two sites lie on prescribed bounded-degree curves. The unrestricted conjecture remains open. [Review record](results/erdos-104-unit-circles/REVIEW.md)
+
 ## 8 December 2026 — Window moments for Erdős’s minimum overlap problem
 
 Records the reviewed reconstruction of a balanced profile from degree-two moment tables, with an explicit convergence rate, and the two-prefix exclusion for three published mixtures. The exact minimum-overlap constant remains open. [Proof and review](results/erdos-36-minimum-overlap/)
