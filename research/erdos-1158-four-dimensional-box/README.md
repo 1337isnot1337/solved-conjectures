@@ -1,10 +1,20 @@
-# Affine constructions for the three-dimensional Erdős box problem
+# Rank and affine obstructions for the Erdős box problem
 
 [Research thread #1472](https://github.com/1337isnot1337/solved-conjectures/issues/1472) · [Sources and scope](sources.md) · [Author checks](REVIEW.md) · [Finite examples](verify.py)
 
+What prevents a sharp three-dimensional construction from giving the conjectured exponent in four dimensions? The finite-difference lines extend to every odd extension degree. A rank obstruction appears when two arrays are paired.
+
+* **Four parts.** For four sets of size $q^{d+1}$, write each vertex as a label from a set of size $q^d$ and one free field coordinate. Add the four field coordinates to a table of the four labels and set the sum equal to zero. For $d\ge6$, every box-free table must have rank at least $d+1$ after centering across **each** split into two pairs. In particular no pairing of two arbitrary seven-dimensional arrays with arbitrary pair offsets yields the exponent $31/8$ in this way. [Rank theorem](paired.md) · [Dimension seven](seven.md) · [Explicit boxes](witness.py)
+* **Finite-difference lines.** A power permutation with the line property of [Menezes, Theorem 2.1](https://arxiv.org/pdf/2609.22381v2#page=2) exists in degree $d\ge2$ exactly for $q$ even and $d$ odd. For $q>2$ the same criterion applies to arbitrary permutations if one requires the property in every direction. [Precise hypotheses and proof](skew.md)
+* **Three parts.** The classification below gives the structure used in the four-part proof. The rank obstruction does not assume in advance that the arrays have this structure.
+
+The unrestricted four-dimensional exponent in [Erdős #1158](https://www.erdosproblems.com/1158) stays open. The [published construction](https://arxiv.org/abs/2611.17378v1) uses $d=4$ and gives $19/5$. Even the paired construction with $d=5$, which would give $23/6$, remains undecided here.
+
+## The three-part construction
+
 [Menezes, Construction 3.1 and §4.2, Question 3](https://arxiv.org/pdf/2609.22381v2#page=3) gives a sharp three-dimensional box construction in characteristic two and asks about an analogue in odd characteristic. We rule out **all** odd-characteristic constructions of the same affine form, allowing an arbitrary coefficient array and arbitrary scalar offsets. In even characteristic we [classify exactly which coefficient arrays admit an offset](classification.md). They all come from addition and a quadratic permutation over the prime field. The proof gives an explicit working offset for every such array.
 
-The result concerns the form of a construction. It leaves open other ways to build box-free sets over odd fields and the four-dimensional growth problem in [Erdős #1158](https://www.erdosproblems.com/1158).
+The three-part obstruction leaves open other ways to build box-free sets over odd fields.
 
 ## Statement
 
