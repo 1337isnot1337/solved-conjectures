@@ -134,6 +134,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős’s minimum overlap problem": "erdos-36-minimum-overlap",
     "Bressoud–Goulden’s unimodality conjecture": "bressoud-goulden-unimodality",
     "Fu–Tang–Han–Zeng’s gamma-positivity conjecture for 123-avoiding derangements": "fu-tang-han-zeng-gamma",
+    "Draganić and Girão’s linear chord question": "linear-chord-fraction",
     "Erdős’s nine-color critical graph conjecture": "erdos-917-critical-graphs",
     "Duke–Erdős–Rödl’s strong six-cycle problem": "erdos-584-strong-c6",
     "Erdős–Selfridge least-common-multiple exceptions": "erdos-1095-uniform-lcm",
