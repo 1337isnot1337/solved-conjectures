@@ -2,7 +2,9 @@
 
 [Issue 1347](https://github.com/1337isnot1337/solved-conjectures/issues/1347) · [Sources and scope](sources.md) · [Erdős 584](https://www.erdosproblems.com/584)
 
-**Open.** Section 3 of [Duke, Erdős and Rödl (1984)](https://users.renyi.hu/~p_erdos/1984-09.pdf) asks whether one can replace $`5\varepsilon`$ by $`3\varepsilon`$ in their Theorem 3. They consider small positive exponents. The witnesses must be in the subgraph.
+**Candidate negative answer, 11 December 2026.** The [proof](proof.md) gives a power saving against the proposed order for each fixed exponent strictly between zero and one half. This is a written argument under self-review.
+
+Section 3 of [Duke, Erdős and Rödl (1984)](https://users.renyi.hu/~p_erdos/1984-09.pdf) asks whether one can replace $`5\varepsilon`$ by $`3\varepsilon`$ in their Theorem 3. They consider small positive exponents. The witnesses must be in the subgraph.
 
 Specifically, let $`G`$ have $`n`$ vertices and at least $`n^{2-\beta}`$ edges. For all sufficiently small fixed $`\beta>0`$, must there be a subgraph $`H`$ with
 
@@ -20,4 +22,6 @@ Conversely, when both active sides have size at least two, the two codegree cond
 
 Consequently it suffices to study induced rectangles. Adding missing edges between active vertices preserves the two codegree conditions. An ambient pair with at most one witness gives a forbidden pair for an entire side. Even when every ambient pair has many witnesses, two must survive the restriction to the opposite side.
 
-The first approach is to force an upper bound on the diameters of both sides by separating the common witnesses in a geometric graph. The cost of a smaller diameter must beat any increase in edge density inside the resulting two sets. A bound on the number of vertices alone can lose a factor of $`n^\beta`$.
+## Route to the proposed answer
+
+A direct diameter bound would still have to control the edge density on the two restricted vertex sets. The [matrix construction](proof.md) addresses these tasks separately. It bounds the size of one side by extracting an affine piece with a forbidden difference. It then controls edges between arbitrary choices of labels by character orthogonality. The final random shifts interpolate the full exponent range.
