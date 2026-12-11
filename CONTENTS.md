@@ -133,7 +133,7 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Zhu–Lin’s spectral Turán problem with two extra colors](results/chromatic-turan-second-layer/) | The unique spectral maximizer also attains the exact edge maximum for $`K_{r+1}`$-free graphs requiring at least $`r+k`$ colors when $`k\ge2`$, $`2r\ge3k`$ and the order is sufficiently large for fixed parameters. An algorithm gives the eventual spectral maximizers for every fixed chromatic lower bound. | ⬜ Not formalized | [Structure](results/chromatic-turan-second-layer/STRUCTURE.md) · [Edge theorem](results/chromatic-turan-second-layer/PROOF.md) · [Spectral theorem](results/chromatic-turan-second-layer/SPECTRAL.md) · [Checks](results/chromatic-turan-second-layer/REVIEW.md) |
+| [Zhu–Lin’s spectral Turán problem with two extra colors](results/chromatic-turan-second-layer/) | The unique spectral maximizer also attains the exact edge maximum for $`K_{r+1}`$-free graphs requiring at least $`r+k`$ colors when $`k\ge2`$, $`3r\ge4k`$ and the order is sufficiently large for fixed parameters. An algorithm gives the eventual spectral maximizers for every fixed chromatic lower bound. | ⬜ Not formalized | [Structure](results/chromatic-turan-second-layer/STRUCTURE.md) · [Edge theorem](results/chromatic-turan-second-layer/PROOF.md) · [Spectral theorem](results/chromatic-turan-second-layer/SPECTRAL.md) · [Path extension](results/chromatic-turan-second-layer/PATHS.md) · [Checks](results/chromatic-turan-second-layer/REVIEW.md) |
 
 ## Ehrhart theory of graph edge polytopes
 

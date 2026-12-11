@@ -18,7 +18,7 @@ Run `python3 results/micheli-papikian-drinfeld-isogeny-stabilization/verify.py` 
 
 ## Zhu–Lin’s spectral Turán problem with two extra colors
 
-Run `python3 -I -B results/chromatic-turan-second-layer/verify.py` to check the four exact polynomial comparisons, the two nonsingleton blocks and 1,400 sample joins. The [review](../results/chromatic-turan-second-layer/REVIEW.md) describes a second calculation by determinants. The [structure theorem](../results/chromatic-turan-second-layer/STRUCTURE.md) and the [two optimization proofs](../results/chromatic-turan-second-layer/) supply the all-orders argument above the parameter-dependent threshold.
+Run `python3 -I -B results/chromatic-turan-second-layer/verify.py` to check the eight exact polynomial comparisons, the three nonsingleton blocks and 1,479 sample joins. The [review](../results/chromatic-turan-second-layer/REVIEW.md) describes a second calculation by determinants. The [structure theorem](../results/chromatic-turan-second-layer/STRUCTURE.md) and the [optimization proofs](../results/chromatic-turan-second-layer/) apply above a parameter-dependent threshold. The [forest argument](../results/chromatic-turan-second-layer/PATHS.md) gives the equality range for the leading cost.
 
 ## Shramov’s p-Jordan exponent conjecture (Kourovka 21.121(b))
 

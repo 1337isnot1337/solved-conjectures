@@ -10,7 +10,7 @@ The [matrix construction](results/erdos-584-strong-c6/) separates strong and ord
 
 ## 11 December 2026 — Zhu–Lin’s spectral Turán problem with two extra colors
 
-The [chromatic Turán theorem](results/chromatic-turan-second-layer/) identifies the unique spectral maximizer for all sufficiently large orders when $`k\ge2`$ extra colors are required and the clique bound satisfies $`2r\ge3k`$. It gives the exact edge maximum and a finite procedure for the spectral problem for every fixed pair of parameters. Two internal checks include independent calculations of the final comparisons. The proof has no external review or Lean verification.
+The [chromatic Turán theorem](results/chromatic-turan-second-layer/) identifies the unique spectral maximizer for all sufficiently large orders when $`k\ge2`$ extra colors are required and the clique bound satisfies $`3r\ge4k`$. It gives the exact edge maximum and a finite procedure for the spectral problem for every fixed pair of parameters. The [forest argument](results/chromatic-turan-second-layer/PATHS.md) also gives the exact equality range for the leading cost of Tyomkyn and Uzzell. The proof has no external review or Lean verification.
 
 ## 8 December 2026 — Window moments for Erdős’s minimum overlap problem
 
