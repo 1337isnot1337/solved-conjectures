@@ -111,6 +111,7 @@ UNRANKED_SUPPLEMENTS = {
 }
 SCOPE_LABELS = {"partial": "Partial result on an open problem", "supplement": "Unranked supplement"}
 PARTIAL_CATEGORIES = {
+    "turan-growing-facets": "Graph theory and discrete geometry",
     "erdos-36-minimum-overlap": "Number theory, packing and partitions",
     "circular-index-upper-half-remaining-deltas": "Graph theory and discrete geometry",
     "wild-number-complete-graphs": "Graph theory and discrete geometry",
@@ -131,6 +132,7 @@ SOURCE_TITLES = {
     "docs/formalization.md": "Lean formalization guide",
 }
 STATUS_LABEL_SLUGS = {
+    "Turán density on one more vertex than the uniformity": "turan-growing-facets",
     "Erdős’s minimum overlap problem": "erdos-36-minimum-overlap",
     "Bressoud–Goulden’s unimodality conjecture": "bressoud-goulden-unimodality",
     "Fu–Tang–Han–Zeng’s gamma-positivity conjecture for 123-avoiding derangements": "fu-tang-han-zeng-gamma",

@@ -24,6 +24,8 @@ See the [working catalogue on `research`](https://github.com/1337isnot1337/solve
 
 ## Partial results on open problems
 
+- **Turán density on one more vertex than the uniformity.** For every growing number $`k`$ of forbidden facets the density is asymptotic to $`k/r`$. Repeated colors and maximal arcs remove a logarithmic growth condition. The same argument gives the elementary reciprocal-mass asymptotic for growing representation caps in Erdős problem 538. [Proof and checks](results/turan-growing-facets/).
+
 - **Erdős’s triangle-free bipartization conjecture (partial).** The sharp weighted bound holds for all four Vega families and all homomorphic preimages, allowing arbitrary missing template edges. The full conjecture remains open. [Written proof and independent review](results/erdos-23-vega/).
 
 The [26 November theorem collection](docs/research-results/README.md) gives the proofs for five open Erdős problems and four other open conjectures, the separately reviewed resolutions, and the review status of the graphical zero-density extension.
