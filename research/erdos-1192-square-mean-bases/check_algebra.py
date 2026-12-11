@@ -1,7 +1,7 @@
 """Independent small-field checks for ALGEBRAIC.md. Run with Python 3.11+."""
 
 from collections import Counter
-from itertools import combinations_with_replacement, product
+from itertools import combinations, combinations_with_replacement, product
 from math import factorial, prod
 
 
@@ -53,21 +53,42 @@ def moments(p, r, d):
 def average():
     p, r, d = 5, 3, 1
     v, diagonal = moments(p, r, d)
-    # With b=h=1, all functions occur equally by interpolation.
-    # Subtracting an affine function preserves all energy counts
-    # because x is retained. Normalize f(0)=f(1)=0.
+    # With b=h=1, subtracting the affine part of a cubic
+    # preserves all energy counts because x is retained.
     energies = []
     for a in range(p):
-        for tail in product(range(p), repeat=p - 2):
-            f = (0, 0, *tail)
-            points = [(x, a * x**2 % p, f[x]) for x in range(p)]
+        for u, w in product(range(p), repeat=2):
+            points = [(x, a * x**2 % p, (u*x**2 + w*x**3) % p)
+                      for x in range(p)]
             energies.append(counts(points, p, r)[0])
     scaled = p**2 * diagonal + p * (v - diagonal) + p ** (2*r - 1) - v
     assert sum(energies) * p**2 == len(energies) * scaled
-    print(f"{len(energies)} normalized graphs, exact mean {scaled}/{p**2}")
+    print(f"{len(energies)} normalized cubic graphs, exact mean {scaled}/{p**2}")
+
+
+def frames():
+    # Every signed affine frame of the plane over F_5.
+    p = 5
+    monomials = [(i, j) for i in range(4) for j in range(4-i)]
+    seen = set()
+    seconds = set()
+    for points in combinations(product(range(p), repeat=2), 3):
+        (a, b), (c, d), (e, f) = points
+        if ((c-a)*(f-b) - (d-b)*(e-a)) % p == 0:
+            continue
+        for signs in product((-1, 1), repeat=3):
+            moments = tuple(sum(w*x**i*y**j for (x, y), w in zip(points, signs)) % p
+                            for i, j in monomials)
+            assert moments not in seen
+            seen.add(moments)
+            seconds.add(tuple(t for t, (i, j) in zip(moments, monomials) if i+j <= 2))
+    assert len(seen) == 25 * 24 * 20 * 8 // 6
+    assert len(seconds) < len(seen)
+    print(f"{len(seen)} signed frames, {len(seconds)} second-moment signatures")
 
 
 if __name__ == "__main__":
+    frames()
     average()
     for case in [(5, 3, 2), (5, 3, 3), (5, 4, 2), (7, 3, 2), (7, 5, 1)]:
         moments(*case)

@@ -18,7 +18,7 @@ For example, $`\delta=1`$ in order three in **every** input dimension. In order 
 **Theorem.** Let $`0\le h\le (r-1)d`$ be an integer.
 
 1. Suppose $B$ contains at least $`c p^d`$ distinct points of the form $`Q(x)+e`$, where $`x\in\mathbb F_p^d`$, the coordinates of $Q$ have total degree at most two and the errors belong to a set $T$ with $`|rT|\le p^h`$. Then $`E_r(B)\gg_{r,d,c} p^{rd}(1+p^{\delta-h})`$.
-2. There exist graphs $`B=\{(x,Q_0(x),f(x)):x\in\mathbb F_p^d\}`$ with $`(r-1)d-h`$ quadratic coordinates in $Q_0$ and $h$ further coordinates in $f$ for which $`E_r(B)\ll_{r,d} p^{rd}(1+p^{\delta-h})`$. The latter coordinates can have degree at most $`2r-1`$.
+2. There exist graphs $`B=\{(x,Q_0(x),f(x)):x\in\mathbb F_p^d\}`$ with $`(r-1)d-h`$ quadratic coordinates in $Q_0$ and $h$ further coordinates in $f$ for which $`E_r(B)\ll_{r,d} p^{rd}(1+p^{\delta-h})`$. The latter coordinates can have degree at most $r$. In dimensions $`d\ge 2r-4`$, degree three suffices, irrespective of the order.
 
 An $h$-dimensional error subspace permits $h$ completely arbitrary coordinate functions. At least $`\delta`$ are necessary, and exactly that many suffice **for energy**. For a bounded number of colors with these parameters and union of size $`\gg p^d`$, apply the lower bound to a largest color. The quadratic maps need not be injective or the same in different colors.
 
@@ -64,22 +64,56 @@ Suppose the first $a$ independent basis vectors have been chosen. Their orthogon
 
 Successive differences are $`d+2n-3j+1\ge 1`$ through $k$, and $`d+L(k)=rd+\delta`$. This proves (1).
 
-## 3. Matching graphs
+## 3. How many tuples survive further moments?
 
-Take $`b=(r-1)d-h`$. Choose $b$ independent uniform linear forms on the upper triangle of $`xx^{\mathsf T}`$ to make $Q_0$. Independently sample $h$ polynomials $f$ with uniform coefficients on all monomials of degree at most $`2r-1`$.
+For $`3\le s\le r`$ write $V_s$ for the count of pairs agreeing on all monomials of degree at most $s$. We will use
 
-Write $D$ for the count of pairs with the same multiset, so $`D\le r!p^{rd}`$. For any other pair, one of its at most $2r$ distinct points has nonzero multiplicity difference modulo $p$. A polynomial of degree at most $`2r-1`$ can equal 1 there and 0 at all the others. Multiply one separating affine linear form per other point, normalized at the chosen point. Consequently each random polynomial has uniform sum difference for this pair.
+```math
+ V_s\ll_{r,d} p^{rd}
+ \quad\text{if }s=r\text{, or if }s=3\text{ and }d\ge 2r-4.    \tag{2}
+```
 
-There are $`p^{(2r-1)d}`$ pairs with equal first moments. Among these, if the second moments differ, each linear measurement of the difference is uniform. By independence,
+For $s=r$, apply the moment equalities to the powers of the linear form $`z\cdot x`$, with formal indeterminates $z$. Newton's identities, valid here since $p>r$, show that the two products of the $r$ factors $`T-z\cdot x_i`$ agree. Unique factorization gives the same multiset of input vectors. There are at most $`r!p^{rd}`$ such pairs.
+
+Here is a different count that only uses cubics. For each input $x$ form the augmented column $`u=(1,x)`$. Give the first $r$ columns sign $+1$ and the others sign $-1$. The signed sums of the second and third tensor powers vanish, entry by entry. Suppose the $2r$ columns together have rank $j$. Choose $j$ independent columns. Their signed second moment has rank $j$, since it is $`U D U^{\mathsf T}`$ with $U$ of full column rank and $D$ invertible diagonal. The other columns therefore include another $j$ independent ones, and $j\le r$.
+
+Fix the two index sets. Choose the first frame in at most $`p^{dj}`$ ways. Choose all the columns outside both frames in at most $`p^{(2r-2j)(j-1)}`$ ways, since they lie in the span of the first frame with first coordinate 1. The second frame has only $`O_r(1)`$ possibilities.
+
+To see this, use coordinates in the common span. In these coordinates let $U$ now denote the unknown square matrix of second-frame columns $u_i$. Its signed second moment $M$ and every contraction $`T_\ell`$ of its signed third moment against a linear functional $`\ell`$ are known from the other columns. The passage to coordinates can be made by applying a fixed left inverse of the first frame in every tensor factor. We have
+
+```math
+ M=UDU^{\mathsf T},\qquad
+ T_\ell M^{-1}=U\,\mathrm{diag}(\ell(u_i))\,U^{-1}.
+```
+
+The common eigenlines of this family are exactly the column lines of $U$. Indeed, two different columns can be separated by some linear functional. Each line has one normalization with original first coordinate 1. Only a permutation can remain.
+
+The exponent in this count is
+
+```math
+ dj+(2r-2j)(j-1)=rd+(r-j)(2j-2-d).
+```
+
+For $j=r$ the last term vanishes, and for $j\le r-1$ it is nonpositive under $`d\ge 2r-4`$. This proves (2).
+
+## 4. Matching graphs
+
+Take $`b=(r-1)d-h`$. Choose $b$ independent uniform linear forms on the upper triangle of $`xx^{\mathsf T}`$ to make $Q_0$. Independently sample $h$ polynomials $f$ with uniform coefficients on all monomials of degree at most $s$, choosing $s$ as in (2).
+
+There are $`p^{(2r-1)d}`$ pairs with equal first moments. Among these, if the second moments differ, each linear measurement of the difference is uniform. For any pair counted outside $V_s$, at least one monomial has a nonzero sum difference. Its random coefficient makes the sum difference of each sampled polynomial uniform. By independence,
 
 ```math
  \mathbb E E_r(B)
- = D+p^{-h}\left[V-D+p^{-b}\left(p^{(2r-1)d}-V\right)\right]
+ = V_s+p^{-h}\left[V-V_s+p^{-b}\left(p^{(2r-1)d}-V\right)\right]
  \ll_{r,d} p^{rd}+p^{rd+\delta-h}.
 ```
 
-Some choice meets the bound. The graph contains $`p^d`$ distinct points. Its energy estimate at $`h=\delta`$ implies positive-proportion coverage by Cauchy–Schwarz. It gives no power saving on the **uncovered** proportion. Obtaining that much coverage while retaining the energy estimate is the missing step.
+Some choice meets the bound. The graph contains $`p^d`$ distinct points. At $`h=\delta`$ Cauchy–Schwarz guarantees positive-proportion coverage. The estimate gives no power saving on the **uncovered** proportion.
+
+## 5. The loss survives digit encoding
+
+Encode vectors as integers in base $p$ with digits in $`[0,p-1]`$. For any fixed vector sum in the field, its ordinary coordinate totals have at most $`r^{rd}`$ possible tuples, since each total is between 0 and $`r(p-1)`$ with prescribed residue. Each such tuple gives a single integer sum. Cauchy–Schwarz inside each vector fiber shows the integer energy is at least $`r^{-rd}`$ times the vector energy. Extra collisions between different fibers can only increase this. The bound persists on reducing modulo $`p^{rd}`$, adding translates to correct carries or enlarging the encoded set. Thus even a separate coverage argument for bounded unions with $`h\lt\delta`$ cannot make this encoding work at linear energy.
 
 ## Checks and limits
 
-[check_algebra.py](check_algebra.py) counts the two-moment fibers on small fields, checks the row-space count independently, and exhausts small families to test the averaging formula. The proof uses elementary moment matrices, orthogonal spaces and interpolation. The numerical checks do not establish an asymptotic estimate. This is a self-checked research note with no Lean verification or independent review.
+[check_algebra.py](check_algebra.py) counts the two-moment fibers on small fields, checks the row-space count independently, checks frame recovery, and exhausts a small family to test the averaging formula. The numerical checks do not establish an asymptotic estimate. This is a self-checked research note with no Lean verification or independent review.
