@@ -10,7 +10,7 @@ For an edge-containing graph $`G`$, let $`T(G)`$ be the largest number of edges 
 f_4(n,m)\ge c\left(1+\min\{d,d^4/n\}\right).
 ```
 
-If $`d=\Theta(n^\alpha)`$ for a fixed $`0\lt\alpha\lt1/3`$, then
+If $`d=\Theta(n^\alpha)`$ for a fixed $`0\lt\alpha\le1/3`$, then
 
 ```math
 f_4(n,m)=\Theta(1+d^4/n).
@@ -26,7 +26,7 @@ A layered family of paths of length $`r`$ from $`u`$ to $`v`$ has its vertices a
 
 **Proof.** The case $`r=1`$ is immediate. Choose one path $`P`$ as an anchor. Partition the family according to the first internal vertex of $`P`$ encountered, with a separate class for no internal meeting. Include $`P`$ itself in the partition. There are at most $`r`$ classes. At least one class covers $`E/r`$ edges.
 
-If its paths all pass through one internal vertex, either their prefixes to that vertex or their suffixes from it cover at least $`E/(2r)`$ edges. Induct on those shorter paths.
+If the class was defined by an internal meeting, either their prefixes to that vertex or their suffixes from it cover at least $`E/(2r)`$ edges. Induct on those shorter paths.
 
 Otherwise take the entire class avoiding the interior of $`P`$, together with $`P`$. Each path of the class forms a cycle with $`P`$. For edges on two paths of the class, split the paths at their common vertices. If both edges can be placed on one path by choosing between the two segments in each interval, use that path and $`P`$. Splicing is simple by layering. The only obstruction is when the two edges require different segments in the same interval. Those segments are internally disjoint and form the required cycle. This proves the lemma.
 
@@ -65,59 +65,80 @@ The first estimate counts two-edge walks via the intermediate vertex. For the se
 
 Except for $`x=z`$, every member counted at $`z`$ has a path $`x,w,z`$ in $`H-v`$. At most $`L`$ have $`w=y(x)`$, by the bound on common neighbors of $`v,z`$. All others give distinct simple paths $`v,y(x),x,w,z`$, so $`s_z\le 1+L+R`$. This proves Lemma 2.
 
-## 3. A random host below degree $`n^{1/3}`$
+## 3. Random hosts through degree $`n^{1/3}`$
 
-Fix $`0\lt\alpha\lt1/3`$, $`\alpha\ne1/4`$. Use a random bipartite graph on two parts as equal as possible with independent edge probability $`p=8d/n`$. Let $`\ell=\log n`$ and $`\gamma=(1-3\alpha)/2>0`$. All estimates here hold with probability tending to one.
+Fix $`0\lt\alpha\le1/3`$, $`\alpha\ne1/4`$. Use a random bipartite graph on two parts as equal as possible with independent edge probability $`p=8d/n`$. Let $`\ell=\log n`$. Constants may depend on the fixed density parameters.
 
-The host has at least $`m`$ edges and maximum degree $`O(d)`$ by binomial concentration. The following three uniform estimates will be used.
+### Path estimates in the host
 
-1. For all subsets of opposite parts of orders $`x,y`$, the edge count is at most
-   $`C(pxy+(x+y)\ell)`$ for some absolute constant $`C`$. Indeed, for a binomial variable of mean $`\mu`$ the probability of at least $`s\ge\mu`$ successes is at most $`(e\mu/s)^s`$. Take $`s\ge e^2\mu+4(x+y)\ell`$ and sum over at most $`n^{x+y}`$ choices per size pair.
-2. There are no opposite sets of sizes $`a\ge b\ge1`$ such that every vertex of the larger set has two neighbors in the smaller set and
-   $`a\ge K b`$, $`n(pb)^2/a\le n^{-\gamma}`$, for a sufficiently large constant $`K=K(\alpha)`$. Indeed the union bound for each size pair is
-   $`2n^b(en/a)^a(pb)^{2a}`$, since different vertices of the larger set use independent edges. For $`K>4/\gamma`$ this is at most $`2n^{-\gamma a/2}`$ for large $`n`$. Summing over $`a`$ and the at most $`a`$ choices of $`b`$ gives a vanishing bound.
-3. Any two opposite subsets of sizes $`x,y\le d\ell^4`$ span at most $`C_\alpha(x+y)`$ edges. Apply the binomial estimate in step 1 with $`s=C_\alpha(x+y)`$. Now $`epxy/s=O(pd\ell^4)=O(n^{2\alpha-1}\ell^4)`$, so a large constant suffices in the same union bound.
+The host has at least $`m`$ edges and maximum degree at most $`C d`$ with probability tending to one, by binomial concentration. We use the binomial upper tail $`(e\mu/s)^s`$ at thresholds $`s\ge\mu`$ for mean $`\mu`$. With probability tending to one the following hold simultaneously for all distinct endpoints.
 
-We show that every $`H`$ as in Section 2 in this host has a vertex of degree $`\Omega_\alpha(M)`$. Write $`D`$ for its maximum degree and $`d_x`$ for the degree of a vertex in $`H`$. Counting opposing pairs by edges and the middle edges of three-edge paths gives
+* Codegrees are bounded by a constant, since $`np^2=O(n^{-1/3})`$.
+* There are $`O(\ell)`$ simple paths of length three, and only $`O(1)`$ when $`\alpha\lt1/3`$. Expose the neighborhoods of the two opposite endpoints. The simple paths use edges between the resulting neighbor sets after excluding the endpoints. These edges have not been exposed and the conditional mean is at most $`C^2d^2p`$ on the degree bounds for these endpoints. This is bounded, and decays as a power if $`\alpha\lt1/3`$.
+* There are $`O(1+d^4/n)`$ simple paths of length four. For same-side endpoints expose their neighborhoods. Each possible middle vertex distinct from them needs edges to two distinct neighbors, one in each exposed set. These events are independent across possible middle vertices, with probabilities at most $`C^2d^2p^2`$ on the endpoint degree bounds. The mean number of such vertices is $`O(d^4/n)`$. Each supplies only boundedly many choices of a path on the codegree bound.
 
-```math
-ab\le M+\sum_{xy\in E(H)}d_x d_y
-\le M+C(pM^2+2MD\ell).
-```
+In each case choose the implied constants to make the failure probability for one pair $`o(n^{-2})`$, apart from the degree and codegree exceptions already bounded. In the last estimate the mean bound grows or decays as a power, since $`\alpha\ne1/4`$.
 
-For the second inequality sum estimate 1 over the pairs of level sets of vertices of degree at least $`i`$ on the first side and $`j`$ on the second, for $`1\le i,j\le D`$. The sizes of the level sets sum to $`M`$ on either side. Applying estimate 1 again gives
+### Restricting the smaller side
+
+First, with probability tending to one there are no two opposite sets of size $`s=\lceil K\ell\rceil`$ with the following property. There are no edges between the two sets and every opposing pair has a three-edge path whose internal vertices are private neighbors of its respective endpoints. Here private means adjacent to just that one selected vertex on the relevant side. We only need this assertion on the maximum degree bound.
+
+Indeed, for fixed sets expose all edges incident with the selected vertices. The private neighbor sets are disjoint on each side. When there are no edges between the selected sets, all $`s^2`$ tests for an edge between corresponding private neighbor sets are independent conditional on this exposure. Each succeeds with probability at most
 
 ```math
-M\le C(pab+2a\ell)
-\le O\left((p+p^2M+pd\ell)M+a\ell\right).
+1-(1-p)^{C^2d^2}\le 1-\varepsilon
 ```
 
-Here $`p^2M=O(d^3/n)=o(1)`$ since $`M=O(nd)`$. It follows that
+for some constant $`\varepsilon>0`$, since $`pd^2=O(1)`$. Choose $`K`$ so large that $`n^{2s}(1-\varepsilon)^{s^2}=o(1)`$.
+
+It follows that every $`H`$ as in Section 2 has $`b\le d\ell^4`$. Otherwise sample $`s`$ vertices without replacement from each side of $`H`$ independently. The probability of any host edge between the two samples is $`O(s^2 d/b)`$. For each opposite pair of vertices in $`H`$ nonadjacent in the host, preselect one three-edge path. Conditional on such a pair being sampled, the chance of a further sampled vertex spoiling privacy of either internal vertex is $`O(sd/b)`$ by the host degree bound. Thus the chance of any failure is $`O(s^3d/b)=o(1)`$. This would give the two forbidden sets.
+
+We also have the following simultaneous sparsity estimate with probability tending to one. Opposite sets of sizes $`x,y`$ with $`\min(x,y)\le d\ell^4`$ span at most $`C_0(x+y)`$ edges. In the binomial bound take $`s'=C_0(x+y)`$. Then $`epxy/s'=O(pd\ell^4)`$ decays as a power of $`n`$, so a large constant $`C_0`$ suffices to sum over at most $`2n^{x+y}`$ choices at each size.
+
+Apply this to $`H`$, so $`M\le C_0(a+b)`$. Write $`D`$ for its maximum degree and $`d_x`$ for degrees in $`H`$. Count all opposing pairs by edges and the middle edges of three-edge paths, obtaining
 
 ```math
-a\gg M/\ell,\qquad b\ll (pM+d\ell)\ell.
+ab\le M+\sum_{xy\in E(H)} d_xd_y\le M+2C_0 MD.
 ```
 
-If $`M\ge d\ell^4`$ these estimates imply $`b/a=o(1)`$ and
+For the second bound sum the sparsity estimate over the pairs of level sets of degree at least $`i`$ on one side and $`j`$ on the other, for $`1\le i,j\le D`$. On either side the sizes of the level sets sum to $`M`$. Consequently $`b=O(D)=O(d)`$.
+
+### Below the boundary
+
+If $`\alpha\lt1/3`$, we must also have $`a=O(b)`$ with probability tending to one, simultaneously for all $`H`$. Fix a constant $`C_1`$ bounding $`b/d`$ above. Opposite sets of orders $`a\ge b`$, $`b\le C_1d`$, in which each vertex of the larger set has at least two neighbors in the smaller set, have union bound at most
 
 ```math
-\frac{n(pb)^2}{a}
-\ll np^4 M\ell^3+\frac{np^2d^2\ell^5}{M}
-\ll \left(\frac{d^5}{n^2}+\frac{d^3}{n}\right)\ell^5
-\le n^{-\gamma}.
+2n^b(en/a)^a(pb)^{2a}.
 ```
 
-This contradicts estimate 2 by the minimum degree condition. Hence $`M\lt d\ell^4`$. In this smaller range $`n(pb)^2/a\le np^2 b\le n^{-\gamma}`$, so estimate 2 forces $`a\lt K b`$. Estimate 3 gives $`M=O_\alpha(a+b)`$, whence $`ab\gg_\alpha M^2`$. Using estimate 3 on the same level sets gives $`ab\le M+2C_\alpha MD`$. Thus $`D\gg_\alpha M`$ as required.
+Here $`en(pb)^2/a=O(d^3/n)`$ decays as a power. Summing the bound over $`a\ge C_2 b`$ gives $`o(1)`$ for a sufficiently large constant $`C_2`$. The minimum degree condition therefore gives $`M=O(b)=O(D)`$. Lemma 2 and the path estimates prove the required bound.
 
-It remains to bound path counts in the host. For fixed distinct endpoints the probability of $`j`$ internally disjoint simple paths of length $`r`$ is at most
+### At the boundary $`\alpha=1/3`$
+
+Now $`n=\Theta(d^3)`$, $`p=\Theta(d^{-2})`$, and our target is $`O(d)`$. Write $`A,B`$ for the sides of $`H`$, of sizes $`a,b`$, respectively. We still have $`b\le C_1d`$. The preceding union bound gives $`a\le d\ell^2`$ with probability tending to one. Indeed at $`a\ge d\ell^2`$ its parenthesized base after extracting $`2n^b`$ is $`O(1/\ell^2)`$, and $`b=O(d)`$.
+
+Fix $`\tau=1/20`$. We use one additional uniform estimate. For any $`B`$ of size at most $`C_1d`$ and $`Y\subset B`$ of size at most $`d^{1-\tau/2}`$, at most $`C_3d`$ opposite vertices have two distinct neighbors in $`B`$ with at least one in $`Y`$. Indeed for fixed sets the events are independent over opposite vertices, with mean count at most $`np^2|B||Y|=O(d^{1-\tau/2})`$. The binomial tail at $`C_3d`$ beats the $`\exp(O(d\log n))`$ choices of sets for a sufficiently large constant $`C_3`$.
+
+In $`H`$ put
 
 ```math
-\frac{(n^{r-1}p^r)^j}{j!},
+Z=\{z\in A:d_z>d^{1-3\tau}\}.
 ```
 
-by choosing the paths. For $`r=2,3`$ this is $`o(n^{-2})`$ for a sufficiently large fixed $`j`$ since $`d^3/n`$ decays as a power. The same holds for $`r=4`$ when $`\alpha\lt1/4`$. For $`r=4`$ and $`\alpha>1/4`$ take $`j=\lceil 4e n^3p^4\rceil`$ and use $`j!\ge(j/e)^j`$ to get $`o(n^{-2})`$. These bounds hold simultaneously after a union bound.
+Then $`|Z|=O(d^{3\tau}\ell^2)`$ since $`M=O(a)=O(d\ell^2)`$. Exclude from $`B`$ those vertices of degree greater than $`d^\tau`$ and those with more than $`2C_0`$ neighbors in $`Z`$. The first group has size $`O(d^{1-\tau}\ell^2)`$. The second has size at most $`|Z|`$ by the sparsity estimate. Their union $`Y`$ thus satisfies $`|Y|\le d^{1-\tau/2}`$ for large $`n`$.
 
-To convert from disjoint paths to all simple paths, induct on the length, starting from the bound one for length one. A maximal internally disjoint family meets every path in an internal vertex, when $`r\ge2`$. At each such vertex and position, the prefix and suffix have shorter lengths. If the bound for shorter lengths is $`L`$, the total count is at most $`(r-1)^2 L^2`$ times the maximal family size. Hence the bounds in Section 2 hold with $`L=O_\alpha(1)`$ and $`R=O_\alpha(1+d^4/n)`$. Lemma 2 proves the required upper bound.
+Discard from $`A`$ all vertices touching $`Y`$ and all of degree greater than $`2C_0`$. The former account for $`O(d)`$ vertices by the extra uniform estimate and minimum degree. The latter number at most $`b`$ by sparsity. Call the remainder $`X`$. We have $`|X|\ge a-O(d)`$. Each vertex of $`X`$ has bounded degree and each of its neighbors sees only boundedly many members of $`Z`$.
+
+Count ordered pairs of distinct members of $`X`$. Only $`O(Md^\tau)`$ share a neighbor, by summing squares of the numbers of neighbors in $`X`$ over $`B\setminus Y`$. For $`z\in A\setminus Z`$, at most $`d_z d^\tau`$ members of $`X`$ are joined to it by a two-edge path. The number of pairs linked by any four-edge path with such a middle vertex is at most
+
+```math
+\sum_{z\in A\setminus Z} (d_z d^\tau)^2
+\le M d^{1-\tau}.
+```
+
+Every remaining pair must lie on an eight-cycle as opposite vertices. Each of the two arcs has length four, since no common neighbor exists. The arcs have **distinct** middle vertices $`z,z'\in Z`$. Moreover each endpoint in $`X`$ is itself the middle of a simple four-edge path from $`z`$ to $`z'`$, by following the cycle the other way around.
+
+For each unordered pair $`\{z,z'\}\subset Z`$ count such possible middle vertices in $`X`$ by $`m_{zz'}`$, allowing all simple paths in $`H`$. The path estimate gives $`m_{zz'}=O(d)`$. Also $`\sum m_{zz'}=O(|X|)`$ because every $`x\in X`$ has only boundedly many choices of the two neighbors and their respective neighbors in $`Z`$. Thus the remaining pairs number at most $`\sum m_{zz'}^2=O(d|X|)`$. Altogether $`|X|(|X|-1)=O(ad)`$. As $`|X|\ge a-O(d)`$, we get $`a=O(d)`$ and $`M=O(d)`$. This uses the common-cycle condition in an essential way.
 
 ## 4. The endpoint $`d=\Theta(n^{1/4})`$
 

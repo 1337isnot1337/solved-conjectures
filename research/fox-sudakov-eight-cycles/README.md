@@ -4,15 +4,15 @@ This is a partial answer to the [exponent question of Fox and Sudakov](https://p
 
 Write $`f_4(n,m)`$ for the minimum, over simple graphs with $`n`$ vertices and $`m`$ edges, of the largest number of edges in a subgraph in which every two distinct edges lie on a common simple cycle of length at most eight **inside that subgraph**. A single edge qualifies. This is ordinary connectivity. No shorter cycle is required for incident edges.
 
-For every fixed $`2/3\lt\beta\lt 1`$ and $`m=\lceil n^{2-\beta}\rceil`$, the [proof](sparse.md) gives
+For every fixed $`2/3\le\beta\lt 1`$ and $`m=\lceil n^{2-\beta}\rceil`$, the [proof](sparse.md) gives
 
 ```math
 f_4(n,m)=\Theta_\beta\left(1+n^{3-4\beta}\right).
 ```
 
-The same result holds with the floor, or any fixed positive constant multiplying the host edge count. This excludes the proposed order $`n^{2-2\beta}`$ throughout the displayed interval. In the subinterval $`2/3\lt\beta\lt3/4`$ the guaranteed size still grows polynomially. It is bounded at and above $`3/4`$. Boundedness here does not require a graph of girth greater than eight.
+The same result holds with the floor, or any fixed positive constant multiplying the host edge count. This excludes the proposed order $`n^{2-2\beta}`$ throughout the displayed interval. In the subinterval $`2/3\le\beta\lt3/4`$ the guaranteed size still grows polynomially. It is bounded at and above $`3/4`$. Boundedness here does not require a graph of girth greater than eight.
 
-[Li](https://arxiv.org/abs/2606.06522) proves the proposed order through $`\beta=1/3`$. The interval $`1/3\lt\beta\le2/3`$ remains to be classified in this note. In particular the lower bound of order $`n^{1/3}`$ at $`\beta=2/3`$ is not a matching upper bound.
+[Li](https://arxiv.org/abs/2606.06522) proves the proposed order through $`\beta=1/3`$. The interval $`1/3\lt\beta\lt2/3`$ remains to be classified in this note.
 
 ## Sources and scope
 
