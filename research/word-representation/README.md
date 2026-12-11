@@ -7,6 +7,7 @@ A word represents a finite simple graph when its alphabet is the vertex set and 
 **Question.** For all orders $`n\ge4`$, is $`R(G)\le\lfloor n/2\rfloor`$?
 
 - [Joining many cycles in two orders](blocks.md) gives the strongest bound here, $`\lfloor(5n+5)/9\rfloor`$ copies at every order $`n\ge3`$. It uses both the count construction and the assignment estimate below.
+- [Adding a source and a sink](insertion.md) gives a recursive way to add two vertices for one copy if the smaller count construction passes through an appropriate vector. It proves the half-order bound for orientations admitting the indicated reductions. [Checks](check_insertion.py) also test the count differences at every ordered pair.
 - [Scheduling disjoint visits](schedule.md) gives the minimum number of copies for a fixed orientation and prescribed disjoint visits in any order, allowing any subset of the sources to be omitted. [Direct checks](check_schedule.py) construct and test 29,334 words.
 - [An antichain and its neighbors](neighborhood.md) combines the two types of visits in one word. It proves the half-order bound in additional cases when an antichain has more vertices than its neighborhood and the remaining vertices admit a covering by disjoint edges and odd cycles.
 - [A construction using occurrence counts](tour.md) proves the bound for graphs with a Hamiltonian cycle, including a refinement that depends on its orientation. It also proves it for even orders with a Hamiltonian path. It gives an upper bound for every order in terms of vertex-disjoint paths.
