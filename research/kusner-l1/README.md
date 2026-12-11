@@ -1,0 +1,22 @@
+# Equilateral sets in Manhattan space
+
+[Research issue #1401](https://github.com/1337isnot1337/solved-conjectures/issues/1401), opened 11 December 2026. Work in progress. The full question is open in the sources checked below.
+
+## Target and status
+
+Kusner asks whether $`e(\ell_1^d)=2d`$ for every positive integer $`d`$. Here $`e`$ is the maximum size of an equilateral set. The points $`\pm e_j/2`$ attain the proposed answer. A counterexample would give $`2d+1`$ points with every pair at distance one after scaling and taking a subset. There is no restriction on coordinate values or on ties.
+
+- [The exact optimization for an individual coordinate](chain.md) uses all the cumulative masses in that coordinate. It gives the best possible bound available from its own quadratic inequality and span alone. Its proof also gives an exact dual test for any prescribed family of orders. The general problem requires a bound uniform over all families of orders.
+- These are written arguments. They have no independent review or formal verification. I am keeping this work on the research branch.
+
+## Source and scope audit, 11 December 2026
+
+R. K. Guy recorded the problem in *An Olla-Podrida of Open Problems, Often Oddly Posed*, American Mathematical Monthly **90** (1983), 196–200. For the precise statement I used [Alon and Pudlák, Conjecture 1.1 and Theorem 1.3](https://web.math.princeton.edu/~nalon/PDFS/l12.pdf) and [Ge, Xu and Zhou, arXiv:2606.03987v1, Conjecture 1.1](https://arxiv.org/abs/2606.03987v1). I have not checked Guy's original pages directly. The known general bound I found for this norm is $`O(d\log d)`$. Even a bound linear in $`d`$ with a larger constant would leave the sharp problem open.
+
+[Koolen, Laurent and Schrijver](https://ir.cwi.nl/pub/1171/1171D.pdf) treat the small cases through dimension four. [Drew Gallinger, September 2026, Theorem 1.1](https://doi.org/10.5281/zenodo.22984024) gives dimensions five and six. His Proposition 7.1 explicitly shows the limit of the two averaged scalar inequalities in dimension seven. I use his terminal clipping, reciprocal weights and test-function method. The two advertised theorems in the [associated Lean repository](https://github.com/kusner-l1/kusnerl1-lean) have the same dimensional restriction. I did not run that development.
+
+The results for other exponents have different statements. Ge, Xu and Zhou prove the $`d+1`$ assertion for $`2\le p\le4`$. [Chalmers](https://arxiv.org/abs/2608.14013) at $`p=5`$ and [Xiong](https://arxiv.org/abs/2609.14794) for all $`p>4`$ give counterexamples to that assertion. None of these conclusions answers the $`2d`$ question.
+
+The bounded search used Kusner, equilateral sets and equilateral dimension, equidistant, Manhattan, taxicab, path and cut metrics, the cardinality and the preprint identifier. It included arXiv, DataCite including Zenodo, indexed personal and author pages, GitHub repositories and issues, the Omega tracker, Principia Math, Lee Marshall's results index, Mathlib, formal-conjectures and open-math-agents. The latter's `wp-kusner-conjecture` proofs I located concern small dimensions or a rank restriction involving the numbers of individual coordinate values. [Another formal project](https://github.com/lixiaoms/Kusner) targets dimension five. I found no proof of the full statement in these sources, the two branches or the open and closed issue and pull request searches.
+
+I checked the available Semantic Scholar citations of Ge, Xu and Zhou. OpenAlex listed more citations, but requests for the full list and some related citation lookups were rate-limited. This search can miss unindexed work or a theorem under a different name. I make no priority claim for the general optimization tools used here.
