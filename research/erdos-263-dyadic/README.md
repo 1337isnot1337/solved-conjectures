@@ -16,6 +16,8 @@ then, uniformly as $n\to\infty$ through such pairs,
 
 Thus there are at most $\log_2 N+O(1)$ such indices up to $N$. For example, if $|b_j-E_j|\le E_j^{0.99}$ at infinitely many pairs $n,\lfloor 3n/2\rfloor$, the series is irrational. Only relative convergence is needed between the two indices. This leaves the general [Erdős–Graham question](https://www.erdosproblems.com/263) open.
 
+The [one-index estimate](quadratic-gap.md) rules out isolated visits at a smaller absolute error scale. It also allows rational multiples of the reference sequence.
+
 ## Integer coordinates
 
 Write the sum as $p/q$ with positive integers $p,q$. For $n\ge1$ put
