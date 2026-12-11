@@ -1,6 +1,6 @@
 # Separating quadratic roots by a small coloring
 
-We need [Shi and Dong's layered norm method](https://arxiv.org/pdf/2607.20752#page=4) for symmetric pairs whose spacings have **prescribed squared ratios**, rather than just the spacings in an arithmetic progression. The ratios are rational before reduction modulo a prime. The square roots need not be rational. We give the extension in detail.
+We extend [Shi and Dong's layered norm method](https://arxiv.org/pdf/2607.20752#page=4) from arithmetic progressions to symmetric pairs whose spacings have **prescribed squared ratios**. The ratios are rational before reduction modulo a prime. The square roots need not be rational. We give the extension in detail.
 
 ## 1. Coloring lemma
 
