@@ -220,6 +220,7 @@ STATUS_LABEL_SLUGS = {
     "Filipin–Fujita–Jurasić’s triangular D(n)-quadruple conjecture": "filipin-fujita-jurasic-triangular-dn-quadruples",
     "Ferroni–Higashitani’s edge-polytope Ehrhart positivity conjecture": "ferroni-higashitani-edge-polytope-ehrhart",
     "Parashar’s regular constituent conjecture": "parashar-gln-regular-principal-series",
+    "Lê–Qiu’s order ratio for cyclic groups": "le-qiu-order-ratio",
     "Shiu’s harmonic denominator counting conjecture": "shiu-harmonic-denominators",
     "Hegyvári’s conjecture": "hegyvari-floor-doubling",
     "Ma–Tang’s random subset-sum threshold conjecture": "ma-tang-random-subset-sums",
