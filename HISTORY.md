@@ -1,5 +1,9 @@
 # History
 
+## 11 December 2026 — Erdős’s nine-color critical graph conjecture
+
+[Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
+
 ## 11 December 2026 — A constant loss in Erdős’s dissociated-subset problem
 
 The [new partial theorem](results/erdos-963-dissociated-subsets/) puts the guaranteed size of a dissociated subset within six elements of Erdős’s proposed lower bound, uniformly over finite real sets. The sharp inequality remains open. The ranked results are unchanged.
