@@ -2,7 +2,7 @@
 
 **Written proof candidate, 11 December 2026.** This addresses the last question in [Allen, Böttcher, Skokan and Sudakov, Section 7, arXiv:2607.17808v2](https://arxiv.org/pdf/2607.17808v2#page=16). It has no independent review or Lean verification.
 
-**Theorem.** For every sufficiently large integer $d$ and every integer $n\ge d^{24}$, let $H$ and $F$ be simple graphs of order $n$. If $H$ is triangle-free, $\Delta(H)\le d$, and
+**Theorem.** For every sufficiently large integer $d$ and every integer $n\ge 2d^5$, let $H$ and $F$ be simple graphs of order $n$. If $H$ is triangle-free, $\Delta(H)\le d$, and
 
 ```math
 \Delta(F)\le 10^{-13}n\log(d)/d ,
@@ -10,7 +10,7 @@
 
 then there is a bijection from the vertices of $H$ to the vertices of $F$ taking no edge to an edge. Logarithms are natural.
 
-Taking $F$ to be the complement of the host gives the minimum-degree assertion with the same constant. This answers the triangle-free question with a polynomial size condition. The order of the gain is sharp by the bipartite example in Theorem 2 of the source. This does not give a constant missing fraction for hypercubes.
+Taking $F$ to be the complement of the host gives the minimum-degree assertion with the same constant. This answers the triangle-free question across the source theorem's degree range for all sufficiently large $d$. The order of the gain is sharp by the bipartite example in Theorem 2 of the source. This does not give a constant missing fraction for hypercubes.
 
 ## 1. Idea and parameters
 
@@ -22,7 +22,7 @@ Throughout, put
 
 ```math
 \begin{aligned}
-B&=d^{20}, & K&=d^{1/10000}, & q&=10^{-12}\log(d)/d,
+B&=d^3, & K&=d^{1/10000}, & q&=10^{-12}\log(d)/d,
 \\ \rho&=d^{-0.01}, & \theta&=d^{-1/8}, & L&=d^{0.02},
 \\ \eta&=d^{-0.19}, & \nu&=d^{-0.27}.
 \end{aligned}
@@ -32,7 +32,7 @@ Write $p_t=(1-\theta)^t$ and stop at the first $T$ with $p_T\le\rho$. We have $T
 
 ## 2. Initial partition
 
-Equitably color the square of $H$ with $\lfloor n/B\rfloor$ colors by the Hajnal–Szemerédi theorem. This is possible since the maximum degree of the square is at most $d^2$. Use the color classes as groups. Each group $A$ has size $B_A$ between $B$ and $2B$. Distinct rows in a group have distance at least three in $H$. Thus there are no edges inside groups, and the edges between any two groups form a matching. Join two groups in an auxiliary graph if an edge of $H$ runs between them. Its maximum degree is at most $2Bd$.
+Equitably color the square of $H$ with $\lfloor n/B\rfloor$ colors by the Hajnal–Szemerédi theorem. This is possible since the maximum degree of the square is at most $d^2$ and the number of colors is at least $2d^2$. Use the color classes as groups. Each group $A$ has size $B_A$ between $B$ and $2B$. Distinct rows in a group have distance at least three in $H$. Thus there are no edges inside groups, and the edges between any two groups form a matching. Join two groups in an auxiliary graph if an edge of $H$ runs between them. Its maximum degree is at most $2Bd$.
 
 Assign labels bijectively to slots in these groups, with $B_A$ slots in group $A$. We can arrange that each label has at most $q B_A$ forbidden partners in every group $A$ neighboring its own. Here and below, a pair of labels is forbidden when it is an edge of $F$, with indicator $F_{ij}$.
 
@@ -61,7 +61,7 @@ For $y\in N_R(x)$ we have $a_{yi}\le 64Kq/\rho\le L/d$ by the initial partition.
 Define the new weights on the old domain before restricting to the remaining rows and labels. They are
 
 ```math
-w'_{xi}=\frac{w_{xi}}{P_{xi}}\,
+w^{\prime}_{xi}=\frac{w_{xi}}{P_{xi}}\,
 \mathbf 1_{S_{xi}}\,\mathbf 1_{w_{xi}/P_{xi}\le K}.
 ```
 
@@ -76,7 +76,7 @@ g(0)=0,\qquad g(w)=w(1-\log(w)/\log K)\quad(w>0).
 A nonzero retained weight is at least one, so $0\le g(w)\le w$ on the retained values. Dropping a weight over $K$ can only increase its potential relative to the formula for $g$. Therefore
 
 ```math
-\mathbb E g(w'_{xi})\ge g(w_{xi})-\frac{2\theta}{\log K} w_{xi}h_{xi}.
+\mathbb E g(w^{\prime}_{xi})\ge g(w_{xi})-\frac{2\theta}{\log K} w_{xi}h_{xi}.
 ```
 
 On survival, scaling up the argument of $g$ by $1/P_{xi}$ increases its value to at most $g(w_{xi})/P_{xi}$, including when the cutoff applies. Thus if the cell is also required to retain its row **or** its label, the expected potential, counted as zero on that removal, is at least
@@ -90,7 +90,7 @@ This last bound only uses the upper bound $\theta$ on the removal probability.
 
 ## 4. Two product estimates
 
-For an edge $xy$ of the remaining guest, take $i\in I(x)$ and $j\in I(y)$. In a sum of products $w'_{xi}w'_{yj}$ we will require that either
+For an edge $xy$ of the remaining guest, take $i\in I(x)$ and $j\in I(y)$. In a sum of products $w^{\prime}_{xi}w^{\prime}_{yj}$ we will require that either
 
 - the labels $i,j$ both remain, or
 - the rows $x,y$ and the label $j$ all remain.
@@ -98,7 +98,7 @@ For an edge $xy$ of the remaining guest, take $i\in I(x)$ and $j\in I(y)$. In a 
 Denote the chosen requirement by $D$ and its number of objects by $s$, respectively 2 or 3. Then
 
 ```math
-\mathbb E[\mathbf 1_D w'_{xi}w'_{yj}]
+\mathbb E[\mathbf 1_D w^{\prime}_{xi}w^{\prime}_{yj}]
 \le w_{xi}w_{yj}\big(1-s\theta+O(\theta^2L)\big).
 ```
 
@@ -117,7 +117,7 @@ u_{xik}=\sum_{y\in N_R(x)}\sum_{j\in I(y)} M_{yj} F_{ij}F_{kj}.
 Then
 
 ```math
-\mathbb E[\mathbf 1_{\{x\text{ remains}\}}w'_{xi}w'_{xk}]
+\mathbb E[\mathbf 1_{\{x\text{ remains}\}}w^{\prime}_{xi}w^{\prime}_{xk}]
 \le w_{xi}w_{xk}\big(1-\theta+2\theta u_{xik}+O(\theta^2L)\big).
 ```
 
@@ -162,27 +162,27 @@ D_{xy}
 
 Initially $s_A,r_x,c_i,C_{ik}$ are one, $f_{iA},k_x$ are at most one and $D_{xy},J_{Ai}$ are at most four. In $J_{Ai}$ the fixed column $i$ is tested against the neighborhoods of the different rows of $A$.
 
-Primes indicate values after a round. For probability estimates evaluate each queried statistic even when its fixed indices disappear, using the weights on the old domain. Only summation indices are restricted to remaining objects. Thus, for example, $D'_{xy}$ restricts the two labels, and $J'_{Ai}$ restricts the two rows and the summed label. Only the estimates for surviving fixed indices are needed.
+Primes indicate values after a round. For probability estimates evaluate each queried statistic even when its fixed indices disappear, using the weights on the old domain. Only summation indices are restricted to remaining objects. Thus, for example, $D^{\prime}_{xy}$ restricts the two labels, and $J^{\prime}_{Ai}$ restricts the two rows and the summed label. Only the estimates for surviving fixed indices are needed.
 
 There is a choice in every round satisfying **all** the following bounds, as long as the hypotheses at the start of Section 3 hold.
 
 ```math
 \begin{aligned}
-|s'_A-(1-\theta)s_A|&\le\eta,&
-f'_{iA}&\le(1-\theta) f_{iA}+\eta,&
-k'_x&\le (1-\theta)k_x+\eta,
-\\ D'_{xy}&\le (1-2\theta)D_{xy}+\eta,&
-J'_{Ai}&\le (1-3\theta)J_{Ai}+\eta,
-\\ C'_{ik}&\le(1-\theta)C_{ik}+\eta+G_{ik},&
+|s^{\prime}_A-(1-\theta)s_A|&\le\eta,&
+f^{\prime}_{iA}&\le(1-\theta) f_{iA}+\eta,&
+k^{\prime}_x&\le (1-\theta)k_x+\eta,
+\\ D^{\prime}_{xy}&\le (1-2\theta)D_{xy}+\eta,&
+J^{\prime}_{Ai}&\le (1-3\theta)J_{Ai}+\eta,
+\\ C^{\prime}_{ik}&\le(1-\theta)C_{ik}+\eta+G_{ik},&
 G_{ik}&=\frac{2\theta K^2}{B_A}\sum_{x\in X_A}u_{xik},
-\\ r'_x&\ge(1-\theta)r_x-\eta-
+\\ r^{\prime}_x&\ge(1-\theta)r_x-\eta-
 \frac{2\theta}{B_{A(x)}\log K}\sum_{i\in I(x)}w_{xi}h_{xi},
-\\ c'_i&\ge(1-\theta)c_i-\eta-
+\\ c^{\prime}_i&\ge(1-\theta)c_i-\eta-
 \frac{2\theta}{B_A\log K}\sum_{x\in X_A}w_{xi}h_{xi}.
 \end{aligned}
 ```
 
-Indeed, except for $k'_x$, take expectations using Section 3 for the linear and potential estimates and Section 4 for products. The supports in $D$ and $J$ have at most $4qB^2$ and $4dqB^2$ summands with $F_{ij}=1$, respectively. Hence the normalized error terms are $O(\theta^2 L K^2)=o(\eta)$. The [one-round concentration proof](CONCENTRATION.md) supplies simultaneous deviations at most $\nu=o(\eta)$ for the first-moment estimates, with an upper deviation $\nu+o(\eta)$ sufficient for $J'_{Ai}$ and a direct bound for $k'_x$.
+Indeed, except for $k^{\prime}_x$, take expectations using Section 3 for the linear and potential estimates and Section 4 for products. The supports in $D$ and $J$ have at most $4qB^2$ and $4dqB^2$ summands with $F_{ij}=1$, respectively. Hence the normalized error terms are $O(\theta^2 L K^2)=o(\eta)$. The [one-round concentration proof](CONCENTRATION.md) gives simultaneous errors $o(\eta)$ relative to the expectations and a direct bound for $k^{\prime}_x$.
 
 For each fixed $i$, the extra term in the product estimate is small on average over $k$. Indeed,
 

@@ -33,7 +33,7 @@ Suppose $s+t>1$. If $t\le 1/2$, subtract the mass on $A^c\times J$ from the full
 Use the following parameters throughout this lemma.
 
 ```math
-B=d^{20},\qquad K=d^{1/10000},\qquad
+B=d^3,\qquad K=d^{1/10000},\qquad
 b=\lfloor d^{1/200}\rfloor,\qquad q=10^{-12}\log(d)/d .
 ```
 

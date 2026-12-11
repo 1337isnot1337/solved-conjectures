@@ -1,43 +1,57 @@
 # Simultaneous estimates in one round
 
-This proves the concentration assertion used in [Section 5 of the proof](PROOF.md). Fix the current state and the fractional matchings before the round. The only random variables are the independent proposals, one per remaining row. All references to groups, forbidden labels and neighborhoods here use the notation of that proof.
+This proves the concentration assertion used in [Section 5 of the proof](PROOF.md). Fix the current state and the fractional matchings. The only random variables are the independent proposals, one per remaining row. We use the notation of the proof, in particular $B=d^3$.
 
-## 1. Bounded differences
+We will use two descriptions of the residual sets. A row is *provisionally retained* if it makes no proposal and a label is provisionally retained if no row proposes it. These sets are contained in the actual remaining sets. Their sizes need not agree. For every primed statistic $Z^{\prime}$ of Section 5, let $\widehat Z$ use provisional retention for its summation indices. In both cases use the very same updated weights on the old domain. Fixed query indices are unrestricted, as in the proof.
 
-For a statistic $Z$, let $c_z$ be an upper bound for its change when just the proposal of row $z$ is changed. We bound the Euclidean norm of this vector. Different sources of change can be estimated separately and the resulting norms added by the triangle inequality. For example, to compare two sums of products of indicators and weights, first change the indicators with the weights fixed, then change the weights with the indicators fixed. The bounds below are uniform over the other factors in these comparisons.
+## 1. Concentration with provisional retention
 
-There are two basic observations.
+Changing a single proposal at $z$ changes the provisional retention of at most one row and two labels. It can change weights only in rows neighboring $z$, and in any one of those rows on at most $4qB$ labels. Indeed, the nonzero value of a cell and the decision whether to cut it off are specified before the proposals. Changes require a label forbidden by the old or new proposal. The weights and potentials are bounded by $K$.
 
-- Changing the proposal at $z$ can change acceptance only at $z$, its at most $d$ neighbors, and at most two other rows. For a collision at the old or new label to change another row's acceptance, that row must be the unique other proposer there. Thus $O(d)$ row or label removal indicators change, counting also a change of label at $z$. The updated weights of at most $d$ rows change, since only neighbors of $z$ are affected.
-- In any single updated row at most $4qB$ entries can change. The survival factors and cutoffs used to compute the possible nonzero values are fixed before the proposals. An entry can change only if a forbidden pair involves the old or the new proposed label. The same support bound holds for changes to the potentials. The magnitudes of weights and potentials are at most $K$.
+For a provisional statistic take a vector of bounded differences, one coordinate per independent proposal. We show its Euclidean norm is $O(d^{-0.45})$. We may separate changes of different factors in a product, using the triangle inequality for these norms. For instance, we can first vary the retention indicators with weights fixed, then vary the weights with the new indicators fixed. The bounds are uniform over the factors held fixed.
 
-For $J'_{Ai}$ use the auxiliary sum $J^0_{Ai}$ which keeps a summed neighbor $y$ only if $y$ made **no proposal**. It still requires that the row $x$ and the label $j$ were not removed, with the same updated weights. We have $J^0_{Ai}\le J'_{Ai}$ pointwise. For each statistic other than $k'_x$, with this replacement, we show that the norm is $O(d^{-0.45})$. Constants and all claims here are for sufficiently large $d$.
-
-**Group counts, column potentials and column products.** For $s'_A,f'_{iA},c'_i,C'_{ik}$, only $O(Bd)$ coordinates can matter. Indeed, to determine acceptance of rows in $A$ one uses the group and the neighbors of those rows. The same coordinates determine the weights there. Each change costs at most $O(dK^2/(qB))$ after normalization, using the first observation. Thus the norm is at most
+**Group counts and column statistics.** For $\widehat s_A,\widehat f_{iA}$ only the at most $2B$ proposals within $A$ matter and the effect of one is $O(1/(qB))$. For $\widehat c_i,\widehat C_{ik}$ at most $2B(d+1)$ coordinates matter. Each affects at most one row of weights in $A$, because a vertex has at most one neighbor there. Its effect is $O(K^2/B)$. The respective norm bounds are
 
 ```math
-O\left(\sqrt{Bd}\frac{dK^2}{qB}\right).
+O\left(\frac{1}{q\sqrt B}\right),\qquad
+O\left(K^2\sqrt{\frac dB}\right).
 ```
 
-The same bound applies to changes of just the label removal indicators in a fixed group in any sum where the coefficient per label is at most $O(K^2/(qB))$. This statement concerns only the removal indicators. The coefficients themselves may depend on the proposals and are handled separately.
-
-**Row potentials and the edge statistic.** For $r'_x$ the label removal term is covered above. For $D'_{xy}$ fix either of the two label sets. Each label there has at most $2qB$ forbidden partners in the opposite set, so its coefficient is at most $2K^2/B$. Apply the same bound twice. Changes to the weights in these statistics have only $2d$ possible coordinates, and affect at most $4qB$ entries per updated row. For the edge statistic, each affected entry is paired with at most $2qB$ entries on the opposite side before division by $qB^2$. For the potential we divide by at least $B$. In either case the additional norm is at most
+**Row potentials and the edge statistic.** For $\widehat r_x$ or $\widehat D_{xy}$, changes to label retention in a queried group affect at most two labels per proposal. Each contributes at most $O(K^2/B)$ after normalization, since for the edge statistic a label has at most $2qB$ forbidden partners in the opposite group. Only $4B$ coordinates need consideration for these indicators. Weight changes involve at most $2d$ coordinates and affect at most $4qB$ entries per queried row. For the edge statistic, each such entry is paired with at most $2qB$ entries on the opposite side before division by $q B^2$. The resulting norm bound is
 
 ```math
-O(\sqrt d\, qK^2).
+O\left(\frac{K^2}{\sqrt B}+\sqrt d\,qK^2\right).
 ```
 
-**The auxiliary statistic $J^0_{Ai}$.** First deal with changes of the removal indicators of the summed labels $j$. For each fixed oriented edge $xy$ with $x\in X_A$, these have the form of a single group sum with coefficients at most $K^2/(qB)$, multiplied by $1/(dB)$. There are at most $2Bd$ such edges. Adding their norms costs at most twice the single-group bound, irrespective of any overlap of the sets of proposals on which they depend.
+**The statistic $\widehat J_{Ai}$.** First vary the provisional retention indicators of the summed labels $j$. For each fixed oriented edge $xy$ with $x\in X_A$ the contribution before including the factor $1/(dB)$ has the form of a sum over one group with coefficients bounded by $K^2/(qB)$. Thus each such contribution has norm bound $O(K^2/(q\sqrt B))$ before that factor. There are at most $2Bd$ oriented edges. The triangle inequality gives at most twice this bound for the combined term, regardless of overlap.
 
-For changes to the weights and the two row indicators, only $O(Bd^2)$ coordinates matter. The indicator at $x$ needs the proposals in $A$ and at its neighbors. The indicator at $y$ needs just the proposal of $y$ itself. Updating the weights uses proposals at neighbors of $x$ and of $y$. This is why we made the auxiliary replacement. Changing one coordinate affects $O(d)$ queried rows in these factors and weights. Each such row is incident to at most $d$ summands indexed by an oriented edge. Each such summand after summing $j$ is at most $2qB K^2$ before division by $dq B^2$. This gives an additional norm at most
+For changes of weights and row indicators, only $O(Bd^2)$ coordinates matter. These are the two endpoints of each oriented edge and their neighbors. One coordinate affects weights or provisional row indicators at at most one row in $A$ and at most $d+1$ rows outside $A$. A row in $A$ starts at most $d$ oriented edges. Each outside row ends at most **one** of them, by the distance condition in $A$. Thus only $O(d)$ edge contributions are affected. Each is bounded by $2qB K^2$ before division by $dqB^2$. The total norm bound for this statistic is therefore
 
 ```math
-O\left(\sqrt{Bd^2}\frac{dK^2}{B}\right).
+O\left(\frac{K^2}{q\sqrt B}+\sqrt{Bd^2}\frac{K^2}{B}\right).
 ```
 
-All the displayed bounds are $O(d^{-0.45})$ by the chosen powers of $d$. McDiarmid's bounded differences inequality now bounds the probability of deviation from the mean by more than $\nu=d^{-0.27}$ by $2\exp(-\Omega(d^{0.36}))$ for each statistic so treated.
+Finally $\widehat k_x$ involves at most $d$ indicators of range $1/d$. All the norm bounds above are $O(d^{-0.45})$. McDiarmid's bounded differences inequality bounds the chance of deviation from the mean by more than $\nu=d^{-0.27}$ by $2\exp(-\Omega(d^{0.36}))$ for each statistic.
 
-## 2. Proposals and rejections around one row
+## 2. Rejections within a group
+
+Write $\gamma=d^{-0.21}$. For a fixed group $A$ consider a test set $U$ of labels, either all of $I_A$ or the forbidden partners there of any original label in a neighboring group. Put $b_U=B$ or $qB$, respectively, so $|U|\le 2b_U$. Count rejected proposals from $X_A$ to $U$ with multiplicity. Their expected number is at most
+
+```math
+|U|\theta^2(1+L)=o(\gamma b_U)
+```
+
+by the conditional rejection estimate and the column sums in Section 3.
+
+To concentrate this count, group together for each row in $X_A$ its own proposal and the proposals of all its neighbors. These tuples are independent, since distinct rows of $A$ have distance at least three. The count is a function of the tuples. They specify each row's proposed label and whether it has a conflicting neighbor. Collisions are then determined by the proposed labels within the group. Changing a tuple can affect the count by at most three. Besides the row itself, only a unique other proposer at the old label or a unique other proposer at the new label can change collision status. By bounded differences the probability of exceeding $\gamma b_U$ is at most
+
+```math
+\exp(-\Omega(\gamma^2 b_U^2/B))\le\exp(-\Omega(d^{0.5})).
+```
+
+In particular we can control differences between provisional and actual label retention even on each of the smaller forbidden sets.
+
+## 3. Proposals and rejections around one row
 
 For a fixed row $x$, write $U=N_R(x)$. With failure probability at most $\exp(-\Omega(d^{0.3}))$, the following two facts hold.
 
@@ -50,18 +64,32 @@ For the other type of rejection, first expose all proposals outside $U$. As $H$ 
 
 Conditional on any such good exposure, the events that $y\in U$ proposes a label conflicting with an exposed neighbor are independent across $y$. Each exposed incidence contributes at most $\theta L/d$ to the conditional probability by the bound for $a_{yi}$ in Section 3 of the proof, with the roles reversed. Their total conditional expectation is at most $2\theta^2 d L=2d^{0.77}$. Another Chernoff bound gives the second fact by a union bound with the collision estimate.
 
-The first two facts imply $k'_x\le(1-\theta)k_x+\nu+4d^{-0.21}$, as required. They also allow us to put back the rejected $y$ in the auxiliary statistic. For each $x\in X_A$, at most $4d^{0.79}$ terms indexed by its neighbors have to be restored. Each contributes at most $2qB K^2$ before normalization. Thus, if the estimates hold at all relevant rows,
+## 4. Comparing the two descriptions
+
+For any given row the probability of being provisionally omitted but retained is at most $\theta^2(1+L)$. The same is true for a label by summing over possible rejected proposals to it. Thus for every statistic
 
 ```math
-0\le J'_{Ai}-J^0_{Ai}
-\le\frac{2B\cdot 4d^{0.79}\cdot 2qB K^2}{dq B^2}
-=16d^{-0.21}K^2=o(\eta).
+|\mathbb E Z'-\mathbb E\widehat Z|=O(\theta^2 L K^2)=o(\eta).
 ```
 
-The upper bound $J'_{Ai}\le\mathbb E J'_{Ai}+\nu+o(\eta)$ follows from concentration of $J^0_{Ai}$ and the pointwise comparison. This avoids a bounded differences estimate involving every possible collision partner of every neighbor of $A$.
+Indeed each summand uses at most three retention indicators, and the product of weight or potential factors is bounded by $K^2$. The number of possible summands is at most four times the normalization denominator, counting only pairs where $F_{ij}=1$ when that indicator occurs.
 
-## 3. Simultaneous choice
+When all the rejection estimates above hold, we also have
 
-Root each requirement at the group of its fixed row, label or edge endpoint, choosing $A$ for the group statistics. This includes the two neighborhood requirements in Section 2 above for each remaining row. The input proposals for any requirement are confined to groups within distance at most three of its root in the auxiliary graph. This holds even for label removals, since testing if a label was used needs proposals in its own group and groups adjacent to it. The number of requirements at a group is bounded by a fixed polynomial in $d$, since the group size is at most $2B$ and the auxiliary degree is at most $2Bd$.
+```math
+|Z'-\widehat Z|=O(\gamma K^2)=o(\eta).
+```
+
+Here are the charges for this deterministic comparison.
+
+- At most $\gamma B$ rows and $\gamma B$ labels are restored per group. For the forbidden count $f_{iA}$ at most $\gamma qB$ labels are restored. This gives the claimed bound for the linear, potential and column-product statistics. In $D_{xy}$ a restored label has at most $2qB$ opposite partners.
+- For $k_x$, at most $4\gamma d$ proposals are restored by Section 3.
+- For $J_{Ai}$, at most $\gamma B$ restored $x$ start at most $\gamma Bd$ oriented edges. For each of the at most $2B$ starting rows at most $4\gamma d$ neighbors $y$ are restored. Each such edge carries at most $2qB K^2$ before division by $dqB^2$. For a fixed oriented edge at most $\gamma qB$ forbidden labels $j$ are restored by Section 2, each with weight product at most $K^2$.
+
+In particular the provisional concentration estimates suffice with total error $o(\eta)$. For $k_x$ we may use $\mathbb E\widehat k_x=(1-\theta)k_x$ directly.
+
+## 5. Simultaneous choice
+
+Root each requirement at the group of its fixed row, label or edge endpoint, choosing $A$ for group statistics. Include the group and neighborhood requirements of Sections 2 and 3. The proposals needed by each condition are confined to groups within distance at most three of its root in the auxiliary graph. For the neighborhood rejection estimate, even the possible collision partners of a neighbor lie in that neighbor's group. There are at most a polynomial in $d$ conditions at any group, since group sizes are at most $2B$ and the auxiliary degree is at most $2Bd$.
 
 Combine all failures with one root into a single bad event. A dependency graph joins roots at distance at most six, of degree at most a polynomial in $d$. The individual probabilities are bounded by a polynomial times $\exp(-\Omega(d^{0.3}))$. The symmetric Lovász local lemma gives a choice with no failures. This argument is conditional on any fixed admissible state at the start of one round. It requires no independence between successive rounds.
