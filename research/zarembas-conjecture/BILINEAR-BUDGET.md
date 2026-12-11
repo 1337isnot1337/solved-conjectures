@@ -3,18 +3,18 @@
 **Status:** self-audited obstruction to a specific proof method, not an impossibility for Zaremba or for stronger Kloosterman estimates. Dot 2 for Cinna Davis. This explains the gap between the [latest composite arm theorem](COMPOSITE-REPEATED-FACTORS.md) and the [exact certificate](EXACT-JOIN-STATUS.md).
 
 Consider separate nonnegative cap-five Hausdorff profiles convolved with compact smooth bumps of widths comparable to $c^{-m},c^{-n}$. These scales allow arm continuants of orders $c^{m/2},c^{n/2}$, respectively. Restrict attention to the exponent regime where the dual Fourier blocks are estimated by [Pascadi, Theorem 7.1](https://link.springer.com/article/10.1007/s00039-026-00746-0), as in the previous composite notes. Here $0<n\le m\le1$ with dual lengths $N=c^{n+o(1)}, M=c^{m+o(1)}$. Write $s=(m+n)/2$. Even for the primitive block alone, optimizing the factorization and making the scales asymmetric cannot produce a power-saving error via that theorem's stated norm bound and these profile scales if
-$$
+```math
  s\ \ge\ \frac1{4(4/3-w)}=0.5035207\ldots .
-$$
+```
 In the balanced case this is an arm-exponent budget of about $0.2517604$ each, not the exact $1/2$.
 
 **The norm exponents are matched for the profiles.** For either normalized conformal measure $\nu_i$ from [the prime proof](BILINEAR-PRIME-ARMS.md), including restriction to the first-digit-2 branch, the mass of a centered interval of radius $1/(2H)$ about any point of its support is $\gg H^{-w}$. Indeed a cap-five stop cylinder for that point at continuant $\sqrt{2H}$ has diameter at most $1/(2H)$, continuant bounded by $6\sqrt{2H}$, and conformal mass $\gg H^{-w}$. The Fejér kernel with frequencies $|k|<H$ is $\gg H$ at circle distances $\le1/(2H)$ (from the sine formula), and is nonnegative everywhere. Integration on pairs hence gives $\sum_{|k|\le H}|\widehat\nu_i(k)|^2\gg H^{1-w}$, matching the upper bound in the prime proof. The same exponent holds for smoothed coefficients on the needed Fourier interval: $\widehat\psi(hk)$ stays bounded away from zero on a fixed positive fraction of the reciprocal bump scale, since $\widehat\psi(0)=1$. The constant term alone is negligible in the energy asymptotic since $w<1$.
 
 **Arithmetic budget.** For any allowed factorization the largest square divisor parameter $f$ has $f\ge d$ because $d^2\mid cd$. The terms $d M^3N/c^3$ and $f/d^2$ in the sixth-root bracket therefore have product at least $M^3N/c^3$. Their sum is at least twice the square root of this product. After multiplication by the two profile norms, the *right-hand side of the available upper bound* is at least of exponent
-$$
+```math
  1+\frac{m+n}{2}(1-w)+\frac{3m+n-3}{12}
  =1+s(4/3-w)-\tfrac14+\frac{m-n}{12}.
-$$
+```
 The main-term exponent is one. Thus even before treating nonprimitive frequencies, axes, spectral tails or the other bracket term, a saving requires the strict inequality stated above; unequal lengths only make this budget less favorable at the same $s$. This is not a lower bound on the actual bilinear sum. It rules out obtaining the desired power saving just by rebalancing the factors and scales in this particular black-box estimate, not by modifying the test functions, using cancellation across ranges, or exploiting extra arithmetic of the coefficients.
 
 At the exact prime certificate scale the full nonzero-frequency Kloosterman matrix also has operator norm $p$ in unnormalized convention: the complete additive Fourier transform is $\sqrt p$ times a unitary, and inserting inversion on nonzero residues gives a partial isometry supported away from the coordinate zero. Vectors supported away from both the coordinate zero and the constant direction form a dimension $p-2$ subspace; inversion preserves it, and the Fourier transform carries it to itself. On that subspace the Kloosterman matrix, restricted to nonzero frequencies, acts as $p$ times an isometry. Hence a general norm-only estimate cannot provide the missing exact-scale saving. A viable next route would need cancellation specific to the joint cap-five coefficients or a different exact arithmetic reduction. No new claim about the status of the conjecture is made here.
