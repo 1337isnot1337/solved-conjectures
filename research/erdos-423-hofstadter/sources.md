@@ -16,6 +16,8 @@
 
 ## Omissions
 
+[On 16 January 2026](https://www.erdosproblems.com/forum/thread/423#post-3250) Quanyu Tang specifically asked for a lower bound of the form $`(\log n)^c`$ for some fixed $`c>0`$. His later Theorem 5 gives an iterated logarithm. Our estimate answers the single-logarithm power question. The order of the defect remains open, as in [Wang, Problem 9.2](https://doi.org/10.5281/zenodo.21459840).
+
 [Our lower bound](omissions.md) starts with Tang’s observation that a power of two forces a representation across a missing integer. Taking an odd exponent makes the comparison square exact. The main gain comes from replacing one test by many products of a prime and a power of two, then counting the eligible representations through each possible block of holes. I repeated the search for omitted values, bounds on gaps, prime products, logarithmic excess and the general representation-only hypothesis. I found no earlier lower bound of this order. [Tao’s theorem on Erdős 358](https://terrytao.wordpress.com/wp-content/uploads/2026/02/erdos-358-1-1.pdf) constructs a set with many representations of all large numbers. Its quantifiers differ and it does not give a lower bound on omissions in every such sequence.
 
 ## Bounded search
