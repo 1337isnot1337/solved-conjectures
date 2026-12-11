@@ -1,15 +1,25 @@
-# Triangle thresholds under a chromatic constraint
+# Erdős's triangle threshold at six colors
 
-**Research candidate, [issue #1344](https://github.com/1337isnot1337/solved-conjectures/issues/1344).** No independent review or Lean verification. This is an advance toward [Erdős #1011](https://www.erdosproblems.com/1011). An exact-algorithm existence observation is already in the literature.
+**Partial result for [Erdős #1011](https://www.erdosproblems.com/1011).** For all $`n\ge372`$, the least number of edges forcing a triangle in an $`n`$-vertex graph of chromatic number at least six is
 
-[Written argument](PROOF.md) · [Sources and scope](PRIOR.md) · [Six-color reduction](SIX.md) · [Small checks](verify.py)
+```math
+f_6(n)=\left\lfloor n^2/4\right\rfloor-6n+1.
+```
 
-Let $`g(r)`$ be the smallest number of vertices one can delete to make a triangle-free graph of chromatic number at least $`r`$ bipartite, minimizing over all such graphs. Let $`h(k)`$ be the smallest order at chromatic number at least $`k`$ among triangle-free graphs.
+The proof is computer-assisted. The extremal example starts from a 46-vertex, 237-edge graph. The upper bound reduces a priori unbounded graphs to three possible 12-vertex deletions.
 
-- For $`r\ge3`$ the candidate bound is $`h(r-2)\le g(r)\le h(r-2)+1`$. In particular $`g(6)=12`$, fixing the linear term in the six-color threshold.
-- For $`n\ge5k`$ the proposed sharp maximum edge count if at least $`k`$ vertex deletions are necessary is $`\lfloor(n-k)^2/4\rfloor+k^2`$. There is an additional improvement for a nonindependent minimum deletion.
-- The proof gives a finite list independent of $`n`$ to evaluate all orders and an explicit transition to a single shifted quadratic. The numerical evaluation of the six-color constant remains open here.
+[Six-color proof and replay](CONSTANT.md) · [Three-case reduction](SIX.md) · [General theorems](PROOF.md) · [Sources and attribution](PRIOR.md) · [Audit](REVIEW.md)
 
-The [classification proof](SIX.md) and [second check](classify.py) reduce the possible 12-vertex deletions at six colors to three graphs. Each is the Grötzsch graph with one more vertex.
+## General results
 
-The standard-library check `python3 research/erdos-1011/verify.py` from the repository root exhausts labelled triangle-free graphs through order six for the two deletion inequalities, checks the constrained product and pentagon counts on finite ranges, and checks the six-color construction and extension arithmetic. It does not establish the universal theorems.
+Let $`g(r)`$ be the least number of vertices that must be deleted to obtain a bipartite graph, minimized over triangle-free graphs of chromatic number at least $`r`$. Let $`h(k)`$ be the least order of a triangle-free graph of chromatic number at least $`k`$.
+
+- For $`r\ge3`$, we obtain $`h(r-2)\le g(r)\le h(r-2)+1`$. In particular $`g(6)=12`$.
+- Among triangle-free graphs on $`n\ge5k`$ vertices requiring at least $`k`$ vertex deletions to become bipartite, the sharp maximum edge count is $`\lfloor(n-k)^2/4\rfloor+k^2`$. A stronger inequality uses the independence number of the deleted graph.
+- A finite list depending only on $`r`$ evaluates the edge maximum at every order, with an effective transition to a single shifted quadratic. The observation that an exact algorithm exists is due to Simonovits, as reported by Tyomkyn and Uzzell. The general numerical coefficients and the optimal cutoff for six colors remain undetermined here.
+
+## Verification
+
+The [small checks](verify.py) test the deletion inequalities on all labeled triangle-free graphs through order six and check balancing and construction identities. They are separate from the finite proof of the six-color upper bound. The [classification](classify.py), [construction](construction.py) and [upper-bound verifier](upper.cpp) are proof components. See [replay instructions](CONSTANT.md#6-replay).
+
+This is a written and computational result. It has no independent mathematical review or Lean verification. See [tracking issue #1344](https://github.com/1337isnot1337/solved-conjectures/issues/1344).

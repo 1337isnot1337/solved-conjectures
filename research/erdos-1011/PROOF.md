@@ -1,6 +1,6 @@
 # An exact formula for triangle thresholds with a chromatic constraint
 
-**Research draft for [Erdős #1011](https://www.erdosproblems.com/1011).** The formula is a finite maximum over data depending only on the number of colors. Its cost in that parameter is large. No external review or formal verification is claimed. See the [source and overlap audit](PRIOR.md).
+**General results for [Erdős #1011](https://www.erdosproblems.com/1011).** The formula is a finite maximum over data depending only on the number of colors. Its cost in that parameter is large. No independent review or formal verification is claimed. See the [source and overlap audit](PRIOR.md).
 
 Write $`\chi`$ for chromatic number and $`\tau(G)`$ for the minimum number of **vertices** whose removal makes a graph bipartite. Write $`T(m)=\lfloor m^2/4\rfloor`$ for nonnegative integers $`m`$. All graphs are finite, simple and undirected.
 
@@ -140,10 +140,10 @@ Each side of a record at $`g`$ has at most $`2^g`$ vertices, so a maximizing rec
 
 Suppose a deletion of 11 vertices leaves independent parts $`P,Q`$ in a triangle-free graph requiring six colors. The deleted graph needs at least four colors and thus is $`\mu(C_5)`$. Color its original pentagon with three colors and its shadows by their originals' colors. Give its apex a fourth color. Give every vertex of $`P`$ missing the apex that same fourth color. Any remaining vertex of $`P`$ sees the apex, hence no shadow, and sees at most two pentagon vertices since its neighborhood is independent. It can take a missing color among the first three. Color all of $`Q`$ with a fifth color, a contradiction.
 
-For example, in the six-color case $`H=\mu(C_5)`$ has 20 edges. The construction in Section 1 works as soon as $`n-12\ge 46`$ and gives $`M_6(n)\ge T(n-12)-40`$. If the minimum deletion is 12, its independence number is at most seven, since the remainder of the deletion after removing a largest independent set must still need at least three colors, hence at least five vertices. Section 3 then gives $`M_6(n)\le T(n-12)+119`$ in this case. For a larger minimum deletion use $`T(n-13)+169`$ when $`n\ge 65`$. In particular
+The twice-iterated Mycielski construction from Section 1 gives $`M_6(n)\ge T(n-12)-40`$ for $`n\ge58`$. The [six-color proof](CONSTANT.md) improves this construction by four edges and proves that $`C_6=-36`$. Consequently the sharp threshold for $`n\ge372`$ is
 
 ```math
-T(n-12)-40\le M_6(n)\le T(n-12)+119\qquad(n\ge112).
+f_6(n)=T(n)-6n+1.
 ```
 
-This determines the linear term $`-6n`$ and gives an effective interval for the constant. The numerical evaluation of $`C_6`$ is separate from the uniform finite formula above.
+The proof of the coefficient $`g(6)`$ above is independent of the calculation of $`C_6`$. The [classification check](SIX.md) also recovers the minimality and uniqueness result used in the coefficient proof.
