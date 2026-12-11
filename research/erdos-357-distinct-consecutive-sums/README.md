@@ -4,7 +4,19 @@
 
 Let $`f(N)`$ be the largest length of a strictly increasing list of positive integers at most $`N`$ for which the sums over all nonempty consecutive blocks are distinct. Erdős and Harzheim asked how fast $`f(N)`$ grows and whether $`f(N)=o(N)`$.
 
-## Partial theorem, 11 December 2026
+## A lower bound beyond the square-root scale
+
+The [finite proof](lower.md) gives, for some absolute positive constant $`c`$ and all sufficiently large $`N`$,
+
+```math
+f(N)\ge c\sqrt{N\log N}.
+```
+
+In particular $`f(N)/\sqrt N`$ tends to infinity. This answers the boundedness question raised by Chandler Snively in Section 8. The argument first controls near coincidences of differences at every index of a random convex sequence. It then chooses actual marks using a theorem of Delcourt and Postle. Any prescribed valid prefix can be extended, so a single infinite sequence attains $`a_n=O(n^2/\log n)`$ along a subsequence. The full density question remains open.
+
+[Source comparison, proof audit and finite checks](lower-review.md) · [Check the configuration reduction](check_lower.py). Written proof with a self-check. There has been no independent review or Lean verification.
+
+## Infinite sequence with a uniform growth estimate
 
 The [infinite construction](infinite.md) gives, for each fixed $`\epsilon>0`$, a single sequence with all these sums distinct and
 
@@ -14,7 +26,7 @@ a_n\sim 3 n^2(\log_2 n)^{2+\epsilon}.
 
 The associated Sidon marks have strictly increasing successive gaps and grow as $`n^3(\log_2 n)^{2+\epsilon}`$. The construction permits prescribing any valid finite prefix. A random odd 2-adic multiplier is chosen once for all the marks. A collision would force the earliest mark to have a small positive residual at the band of the next endpoint. The proof bounds how many candidate marks can have such a residual at any later band.
 
-This answers the existence question with subcubic terms if the choices are free. Erdős's text also discusses a specific greedy rule. No assertion about its growth is made here. There is no conclusion about whether every infinite sequence has density zero or a convergent reciprocal sum. For the finite problem, the lower bounds of order $`\sqrt N`$ from earlier work are stronger than truncating this construction.
+This answers the existence question with subcubic terms if the choices are free. Erdős's text also discusses a specific greedy rule. The next estimate concerns that rule. There is no conclusion about whether every infinite sequence has density zero or a convergent reciprocal sum. For the finite problem, even the lower bounds of order $`\sqrt N`$ from earlier work are stronger than truncating this construction.
 
 **Checks.** Written proof, self-checked. No independent review or Lean verification. Running `python3 check.py` from this directory checks 4,032 conditional bit permutations, all 4,095 nonempty selections of twelve late scales, and a finite construction with 1,023 increasing gaps. All 523,776 consecutive sums are distinct. The finite sample encounters 50,205 exclusions including 20,987 beyond the first per index and scale. The script tests the mechanism. The infinite quantifiers use the probability estimates in the proof.
 
