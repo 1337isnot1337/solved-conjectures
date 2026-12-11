@@ -1,5 +1,9 @@
 # History
 
+## 11 December 2026 — The fixed-power question for locally Ramsey graphs
+
+A [minimax and relative entropy argument](results/erdos-805-local-ramsey/LOWER.md) shows that every fixed power of the logarithm fails as a local Ramsey threshold. This answers Alon, Bucić and Sudakov's question and the earlier power-100 case of Alon and Sudakov. Balogh, Bucić, Luo and Methuku already resolved the cubic case. [Four-way merging](results/erdos-805-local-ramsey/PROOF.md) lowers the upper coefficient from $`9/2`$ to $`65/24`$ and a separate merging estimate gives the optimal order of the largest homogeneous set over a range of thresholds.
+
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
