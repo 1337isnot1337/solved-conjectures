@@ -287,6 +287,8 @@ jobs:
           python3 results/gyarfas-nearly-bipartite/check_grid.py
       - name: Check exact-weight strong WOM encoding and decoding
         run: python3 results/constant-weight-strong-wom/verify.py
+      - name: Check the finite covering rules for Mauldin's circle subgroup
+        run: python3 results/mauldin-circle-origami/check.py
       - name: Check the Steiner triple system sail counts
         run: python3 results/steiner-triple-system-sail/verify.py
       - name: Check finite-field blocking pencils

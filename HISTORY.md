@@ -1,5 +1,9 @@
 # History
 
+## 11 December 2026 — Mauldin’s circle subgroup problem
+
+Answers [Problem 4.8](https://sites.math.unt.edu/~mauldin/papers/no153.pdf#page=6) with a circle subgroup whose generated field has Hausdorff dimension zero in all finite powers. Every countable cover of the subgroup has a member of lower box dimension one. The [construction](results/mauldin-circle-origami/PROOF.md) permits any countable list of Hausdorff gauges. [Sources, self-audit and scope](results/mauldin-circle-origami/REVIEW.md)
+
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)

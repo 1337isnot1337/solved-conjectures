@@ -231,6 +231,7 @@ STATUS_LABEL_SLUGS = {
     "Ulas’s disjoint-block square-product conjecture": "ulas-disjoint-square-blocks",
     "Kovalev’s linear Lipschitz clustering questions": "kovalev-lipschitz-clustering",
     "Revised Tan–Zhou conjecture": "revised-tan-zhou-luroth",
+    "Mauldin’s circle subgroup problem": "mauldin-circle-origami",
     "Simmons–Weiss’s Hausdorff-measure question": "simmons-weiss-hausdorff",
     "Gravgaard–Lee’s mixed Lüroth sumset conjecture": "gravgaard-lee-mixed-luroth",
     "Gravgaard–Lee’s large-digit Lüroth sumset conjecture": "gravgaard-lee-large-luroth",
