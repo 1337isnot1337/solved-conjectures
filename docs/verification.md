@@ -370,6 +370,10 @@ Run `python3 results/builder-blocker-general-position-complexity/verify.py` to c
 
 Run `python3 results/fractional-general-position-square-grids/verify.py --limit 110 --also 199 200` to check the rank marginals, legal mass couplings and primal longest paths in exact rational arithmetic. The [written proof](../results/fractional-general-position-square-grids/PROOF.md) treats every even and odd order.
 
+## Bukh’s algebraically independent distance conjecture
+
+Run `python3 -I -O -B results/bukh-independent-distances/verify.py` for the sign involutions, a number-field example, height counts and numerical inequalities. The [finite proof](../results/bukh-independent-distances/finite.md) is self-contained. The [linear bound](../results/bukh-independent-distances/three.md) uses a character rigidity theorem. See the [author review](../results/bukh-independent-distances/REVIEW.md).
+
 ## Erdős’s one-third pinned-distance conjecture
 
 The Lean audit includes `erdos_1987_general_position` for sets with no three collinear, `erdos_654_one_third` for sets with no four cocircular, and `meanGap` for the uniform mean bound under either hypothesis. Summing the single-pin upper bounds would contradict the strict mean bound, so the same constants give both conclusions. The proof correspondence lists the replay commands. [Proof correspondence](../results/erdos-general-position-pinned-distances/FORMALIZATION.md).
