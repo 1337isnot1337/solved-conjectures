@@ -141,6 +141,12 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 | --- | --- | --- | --- |
 | [Parashar’s regular constituent conjecture](results/parashar-gln-regular-principal-series/) | For every $`n\ge2`$, every $`\ell\ge2`$, every finite commutative local principal ideal ring $`\mathcal{O}_\ell`$, and every torus character $`\chi`$, the principal series representation $`\mathop{\mathrm{Ind}}_B^{\mathrm{GL}_n(\mathcal{O}_\ell)}(\chi)`$ contains a unique irreducible regular constituent, with multiplicity one and an explicit closed-form dimension. | ⬜ Not formalized | [Proof](results/parashar-gln-regular-principal-series/PROOF.md) · [Independent review and prior art](results/parashar-gln-regular-principal-series/REVIEW.md) · [Exact verifier](results/parashar-gln-regular-principal-series/verify.py) |
 
+## Positive difference sets and cycle spectra
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Botsford’s interval-difference and cycle-spectrum conjectures](results/botsford-cycle-spectra/) | The number of different positive difference sets on an interval of $`m`$ integers is $`\Theta(2^{m/2})`$ with exponentially convergent parity limits after normalization. The two restricted graph families and both weighted boundary questions are settled. The problem for arbitrary graphs remains open. | ⬜ Not formalized | [Differences](results/botsford-cycle-spectra/DIFFERENCES.md) · [Boundaries](results/botsford-cycle-spectra/BOUNDARY.md) · [Review and checks](results/botsford-cycle-spectra/REVIEW.md) · [Sources](results/botsford-cycle-spectra/SOURCES.md) |
+
 ## Dense color-critical graphs
 
 | Result | Scope | Lean status | Evidence |
