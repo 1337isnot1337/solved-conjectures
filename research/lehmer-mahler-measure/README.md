@@ -18,6 +18,7 @@ compares the Fourier decay of their readings with an explicit sum of squared
 phase distances. The [small-phase estimate](how-small-phases-accumulate-along-positive-plastic-expansions.md) determines this decay to
 second order even when the total phase energy diverges. An exponential bound on
 the number of frequencies with low energy is still needed for the uniform gap.
+For [reductions of each fixed Salem number of measure below two](counting-decaying-fourier-coefficients-at-reductions-of-a-salem-number.md), the Fourier coefficients admit an asymptotic count in shrinking annuli, while a [lower bound near one prescribed wave](counting-prime-frequencies-near-one-prescribed-unit-circle-wave.md) applies under explicit hypotheses as the degree varies.
 
 ## The target and earlier work
 
