@@ -68,6 +68,10 @@ python3 scripts/verify_lean_target.py \
   --out /tmp/fu-tang-han-zeng-gamma-check
 ```
 
+## Carlet’s linear structure question for APN maps
+
+Run `python3 -B results/carlet-apn-linear-structures/check.py` with assertions enabled. The script enumerates normalized functions through dimension three, tests the cube maps in dimensions three through six, verifies the pair counts and Walsh identities, and checks a Sidon set in nine dimensions with nonzero vector sum. The [general proof](../results/carlet-apn-linear-structures/PROOF.md) needs no computation. See [sources and scope](../results/carlet-apn-linear-structures/REVIEW.md).
+
 ## Erdős’s nine-color critical graph conjecture
 
 Run `python3 results/erdos-917-critical-graphs/verify.py` for the explicit coloring checks on four graphs. For an optional SAT cross-check with `python-sat` installed, run `python3 results/erdos-917-critical-graphs/check_sat.py`. Both scripts use the same graph generator. The [proof](../results/erdos-917-critical-graphs/PROOF.md) is independent of the calculations. See the [test cases and review limits](../results/erdos-917-critical-graphs/REVIEW.md).
