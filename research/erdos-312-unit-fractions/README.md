@@ -4,7 +4,15 @@
 
 Does some absolute $`c>0`$ work for every $`K>1`$ and every sufficiently large finite multiset of positive integers of reciprocal sum greater than $`K`$, so that a submultiset has reciprocal sum in $`(1-e^{-cK},1]`$?
 
-**Partial theorem, written proof awaiting independent review.** [The frequency count](frequency-count.md) reduces the question to prime denominators alone. More precisely, let $`x`$ be large. After removing a closest subsum below 1 and combining equal fractions as in [Korsky, Section 2](https://arxiv.org/pdf/2607.04157v2), a gap of at least $`e^{-x}`$ forces
+**Proposed improved general bound, awaiting independent review.** The [prime-frequency packing proof](prime-spectrum.md) gives
+
+```math
+ \Delta(A)\le\exp(-c\sqrt K\log K)
+```
+
+for every multiset of reciprocal sum above $`K`$ and all sufficiently large $`K`$. This improves the exponent in [Korsky v2](https://arxiv.org/abs/2607.04157v2) by a factor of order $`\sqrt{\log K}`$. It falls short of the conjectured linear exponent. The proof samples prime coordinates where the residues of the exceptional frequencies are small. An integral determinant bounds their dimension, which permits a volume estimate. Randomizing over several coefficient scales then controls their combined contribution.
+
+**Reduction to prime denominators.** [The frequency count](frequency-count.md) reduces the question to prime denominators alone. More precisely, let $`x`$ be large. After removing a closest subsum below 1 and combining equal fractions as in [Korsky, Section 2](https://arxiv.org/pdf/2607.04157v2), a gap of at least $`e^{-x}`$ forces
 
 ```math
  \sum_{n\ {\rm composite}}\frac{m_n}{n}
