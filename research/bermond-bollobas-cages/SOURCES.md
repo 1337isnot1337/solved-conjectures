@@ -1,0 +1,13 @@
+# Sources and checks
+
+[Proof](PROOF.md) · [Issue #1510](https://github.com/1337isnot1337/solved-conjectures/issues/1510)
+
+The source is [Eze and Jajcay, Analogues of Bermond–Bollobás conjecture for cages yield expander families, Electronic Journal of Graph Theory and Applications 14 (2026), pp. 139–152](https://doi.org/10.5614/ejgta.2026.14.1.9), [BB2 on p. 142](https://ejgta.org/index.php/ejgta/article/download/2325/pdf_352#page=4). The constant may depend on degree, and every girth must be covered. Our progression of half-girths disproves that statement for each fixed degree. It does not address all possible subsequences in BB3.
+
+[Garbe, pp. 20–21](https://arxiv.org/pdf/2611.26037#page=21) settles BB1 by varying degree. [The related fixed-radius work](https://github.com/1337isnot1337/solved-conjectures/tree/64c7e1e7b72f9abb45fc3aef099989f586d8caa2/research/moore-fixed-radius) also varies degree. The spectral walk polynomials and integrality ideas have prior history as described there. Here the radius grows, the prime divisor stays fixed, and conjugacy controls exact zeros before applying the integer-product bound. The bipartite diameter consequence shares the proof.
+
+The [prior venue screen](https://github.com/1337isnot1337/solved-conjectures/blob/64c7e1e7b72f9abb45fc3aef099989f586d8caa2/research/moore-fixed-radius/SOURCES.md) was supplemented on 11 December 2026 by author, title, DOI, BB2, bounded excess, fixed degree, girth, cages and Moore-bound queries. I checked the primary article, recent combinatorics arXiv records, DataCite, Semantic Scholar, Palomar, Hexagon, indexed web results and project and proof-repository searches. The Semantic Scholar citation lookup returned no records and OpenAlex rate-limited searches. I checked main `68cd93d75`, research `c34af45bd`, GitHub issues and PRs including closed work, coordination and reservations. I found no earlier resolution in this bounded screen.
+
+I checked the distinction between the two parity matrices, the exceptional eigenvalues at the ends of the spectrum, the normalization by the full graph order in (3), and the need to group both signs before using rational conjugacy. Truncation in the last step is from below and at a fixed threshold before taking the graph limit. The presence of exact zero factors is handled by a characteristic coefficient. No independent review has occurred.
+
+Run `python3 -B check.py` with assertions enabled. The primality and two strict numerical margins use exact arithmetic. The trigonometric checks are floating-point consistency tests on sample nodes. The proof uses no computational assumption.
