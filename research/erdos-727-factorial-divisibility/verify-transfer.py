@@ -48,5 +48,37 @@ def check():
           f"governorship at the given prime) and {boxes} digit boxes.")
 
 
+def check_affine():
+    primes = (3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43)
+    samples = ((2, 3, 5, -2, 3, 7), (4, -6, 9, 8, 7, -13),
+               (1, 1, 1, 2, 1, 0), (3, 0, 6, 1, 4, 3), (6, 5, 2, 3, 5, 1))
+    substitutions = periods = 0
+    for a, b, c, d, u, v in samples:
+        for p in primes:
+            if (p - 1) % a or a * c * (a * d - b * c) % p == 0:
+                continue
+            for t in range(6, 150):
+                n = p * t + (p - 1) * b // a
+                if (a * n + b != p * (a * t + b)
+                        or a * (c * n + d) != p * c * (a * t + b) + a * d - b * c
+                        or u * n + v - p * (u * t + v) != u * ((p - 1) * b // a) - (p - 1) * v):
+                    raise ArithmeticError(("affine substitution", n, t, p))
+                substitutions += 1
+        for q in primes[:5]:
+            if a * u % q == 0:
+                continue
+            first = (-b * pow(a, -1, q)) % q
+            for h in (2, 3, 4):
+                for first_terms, last in ((1, 1), (3, -1), (0, 2)):
+                    coeff = last + first_terms * sum(q**i for i in range(1, h - 1))
+                    residues = {((u * (first + q * j) + v) * coeff) % (q**h)
+                                for j in range(q**(h - 1))}
+                    if len(residues) != q**(h - 1) or len({x % q for x in residues}) != 1:
+                        raise ArithmeticError(("incomplete phase period", q, h, coeff))
+                    periods += 1
+    print(f"Checked {substitutions} affine substitutions and {periods} complete periods.")
+
+
 if __name__ == "__main__":
     check()
+    check_affine()
