@@ -16,6 +16,8 @@ jobs:
           python-version: '3.12'
       - name: Check the grid colorings for Erdos problem 917
         run: python3 results/erdos-917-critical-graphs/verify.py
+      - name: Check the strong six-cycle construction
+        run: python3 results/erdos-584-strong-c6/check.py
       - name: Check the Erdos-Selfridge exception certificates
         run: |
           python3 results/erdos-1095-uniform-lcm/witnesses.py
@@ -251,10 +253,11 @@ jobs:
           python3 results/byrne-tait-odd-sidon/verify.py
           python3 results/blitvic-kammoun-steingrimsson-packing-cutoff/check.py
           python3 results/erdos-85-four-cycle-threshold/check_affine_paths.py
-      - name: Check the eight-cycle path and polynomial examples
+      - name: Check the eight-cycle threshold and sparse estimates
         run: |
           python3 results/fox-sudakov-eight-cycles/check.py
           python3 results/fox-sudakov-eight-cycles/polynomial.py
+          python3 results/fox-sudakov-eight-cycles/center.py
       - name: Check the minimum-overlap window and prefix estimates
         run: python3 -I -O -B results/erdos-36-minimum-overlap/verify.py
       - name: Check the big-descent Schur expansion
