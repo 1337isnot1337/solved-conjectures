@@ -28,6 +28,8 @@ See the [working catalogue on `research`](https://github.com/1337isnot1337/solve
 
 The [26 November theorem collection](docs/research-results/README.md) gives the proofs for five open Erdős problems and four other open conjectures, the separately reviewed resolutions, and the review status of the graphical zero-density extension.
 
+- **Frankl–Füredi's zero-or-two problem.** The density lower bound improves from order $`r^{-3}`$ to $`r^{-2}`$. For any fixed allowed list $`0,2,\ldots,2k`$ the same construction gives a lower bound of order $`r^{-1-1/k}`$. The maximum remains open. [Proof and checks](results/frankl-furedi-zero-two/).
+
 - **Blitvić–Kammoun–Steingrímsson packing cutoff question.** No fixed number of occurrences determines all subsequent packing counts. [Proof and remaining length-dependent question](results/blitvic-kammoun-steingrimsson-packing-cutoff/).
 - **Erdős’s four-cycle threshold conjecture.** Regular candidates have large leave components and must differ from an affine polarity graph by a superlinear number of edge deletions in the plane order. The component-balance identities behind the first statement were proved earlier in [Walters et al.'s Lean development](https://github.com/rjwalters/lean-genius/blob/erdos85-paper-v1/proofs/Proofs/Erdos85BinarySquareRegularParity.lean). [Proofs and exact scope](results/erdos-85-four-cycle-threshold/).
 - **Erdős’s minimum overlap problem.** First and second moments with a moving-window variance bound approximate the unrestricted constant with error of order $`n^{-2/3}`$. Two prefix sums on 192 cells exclude the 262-profile family at cap 0.382. The exact value remains open. [Proof, review and checks](results/erdos-36-minimum-overlap/).
