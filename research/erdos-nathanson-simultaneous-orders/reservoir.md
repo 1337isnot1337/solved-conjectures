@@ -22,7 +22,7 @@ There is an infinite Sidon set $`R`$ of positive integers with the following pro
 
 in **distinct** elements of $`R`$ is bounded independently of the integer $`t`$. The number of $`t`$ in $`[-X,X]`$ admitting such a solution is $`o(X)`$.
 
-**3. Sums with prescribed residues.** For any fixed modulus $`q\ge1`$ and residue list $`r_1,\ldots,r_w`$, every sufficiently large $`z\equiv\sum r_i\pmod q`$ has at least $`(\log z)^2`$ pairwise disjoint representations
+**3. Sums with prescribed residues.** For any fixed modulus $`q\ge1`$ and residue list $`r_1,\ldots,r_w`$, every sufficiently large $`z\equiv\sum r_i\pmod q`$ has at least $`(\log z)^3/3`$ pairwise disjoint representations
 
 ```math
 z=x_1+\cdots+x_w,\qquad
@@ -91,6 +91,6 @@ Choose a fixed $`k`$ with $`k\eta\gt4`$. The probability of $`k`$ completions di
 
 Now consider any family with disjoint main tuples, allowing arbitrary overlap in auxiliary entries. A maximal collection of completions disjoint outside the roots supplies at most $`(k-1)(w+3)`$ nonroot entries meeting all completions. Each of these entries occurs as a main variable in at most one member of the family. In all remaining members at least one of these entries is an auxiliary variable. Split according to that entry and its auxiliary position and include it among the roots. Induction on the number of free auxiliary positions gives a uniform bound on the size of the family. When there are none left, the main tuples themselves are disjoint outside the roots.
 
-Summing over patterns costs a constant. Thus at least $`L/2-O(1)`$ disjoint representations survive. This eventually exceeds $`(\log z)^2`$. Intersect the probability-one events for all choices of modulus and residue list and fix a realization. This proves the lemma.
+Summing over patterns costs a constant. Thus at least $`L/2-O(1)`$ disjoint representations survive. This eventually exceeds $`(\log z)^3/3`$. Intersect the probability-one events for all choices of modulus and residue list and fix a realization. This proves the lemma.
 
 [Construction using the lemma](construction.md) · [Statement and scope](README.md)

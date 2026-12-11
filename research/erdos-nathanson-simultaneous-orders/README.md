@@ -1,34 +1,35 @@
-# Exact order after every nonempty finite deletion
+# Minimal bases of orders four and five
 
-**Research candidate for a uniform finite-deletion theorem.** In [*Minimal asymptotic bases for the natural numbers*, p. 155 (1980)](https://www.theoryofnumbers.com/melnathanson/pdfs/nath1980-42.pdf#page=2) they ask whether one set can be a minimal asymptotic basis of two different orders. A positive answer already follows from [an earlier order-five construction](https://github.com/AAdityaisme/open-math-problem/blob/54ad63b49fad50ca91f5117bcb874172e3512e50/erdos-881/order5-proof.tex). The question pursued here is whether the order after **every** nonempty finite deletion can be prescribed exactly.
+**Theorem.** For every integer $`h\ge4`$ and every $`\varepsilon\gt0`$ there exists a set $`A`$ of nonnegative integers containing zero with the following properties.
 
-Write $`jA`$ for sums of exactly $`j`$ elements of $`A`$ with repetitions allowed. A basis of order $`j`$ means that $`jA`$ contains every sufficiently large integer. It is minimal at that order if deleting any one element makes the complement of the sumset infinite. The order in this definition need not be the least possible order.
+* $`A`$ has least order $`h`$ and is a minimal asymptotic basis at both orders $`h`$ and $`h+1`$.
+* **Every nonempty finite deletion raises the least order to exactly $`h+2`$.** In particular, the order increase does not grow with the number of elements removed.
+* At the least order, both before and after deletion, all sufficiently large integers are sums of distinct elements. The lower bounds on the orders allow repetitions.
+* $`A`$ is Sidon, meaning each pair sum determines its unordered pair, including multiplicities. Also $`|A\cap[0,X]|=O(X^{1/(h-1)+\varepsilon})`$ and $`(h-1)A`$ has lower asymptotic density zero.
 
-**Theorem.** For each integer $`h\ge5`$ and each $`\varepsilon\gt0`$ there exists a Sidon set $`A\subseteq\mathbb Z_{\ge0}`$ containing zero such that
+Here $`jA`$ consists of sums of exactly $`j`$ elements of $`A`$ with repetitions allowed. A basis of order $`j`$ means that $`jA`$ contains every sufficiently large integer. Its least order is the smallest such $`j`$. Minimality at a specified order means that deleting any one element makes the complement of the sumset infinite. The threshold for coverage after deletion may depend on the deleted set.
 
-* every sufficiently large integer is a sum of $`h`$ **distinct** elements of $`A`$,
-* for every $`b\in A`$, including $`b=0`$, infinitely many positive integers lie outside $`(h+1)(A\setminus\{b\})`$, even allowing repetitions,
-* for every **nonempty finite** $`D\subset A`$, the set $`A\setminus D`$ has least order **exactly** $`h+2`$, and at this order all sufficiently large integers have representations using distinct entries,
-* $`|A\cap[0,X]|=O(X^{1/(h-1)+\varepsilon})`$ and $`(h-1)A`$ has lower asymptotic density zero.
+At $`h=4`$, one set therefore covers every sufficiently large integer with four terms. Delete **one** element and infinitely many integers cannot be covered even with five. Delete **any positive finite number** of elements and six terms still suffice.
 
-The threshold after deletion may depend on $`D`$. Thus $`A`$ has least order $`h`$ and is minimal at both $`h`$ and $`h+1`$. Sidon means that each pair sum determines the unordered pair, including multiplicities.
+## Relation to existing questions
 
-The paper also asks about the particular orders 2 and 3. That pair is impossible by the order-two deletion theorem discussed in [Yan, p. 2](https://arxiv.org/pdf/2612.11282v1#page=2). We make no assertion here about the pairs $`3,4`$ or $`4,5`$. The related [Erdős problem 881](https://www.erdosproblems.com/881) concerns deletion of an infinite set and already has negative answers.
+[Erdős and Nathanson, p. 155 (1980)](https://www.theoryofnumbers.com/melnathanson/pdfs/nath1980-42.pdf#page=2) ask whether the same set can be minimal at two different orders. The **general existence** answer already follows from [AAdityaisme's order-five construction](https://github.com/AAdityaisme/open-math-problem/blob/54ad63b49fad50ca91f5117bcb874172e3512e50/erdos-881/order5-proof.tex). See the [priority analysis](REVIEW.md) for the deduction. We give the smaller pair $`4,5`$ and the exact finite-deletion theorem above. The specific pair $`2,3`$ is impossible by [Lee's deletion theorem](https://github.com/google-deepmind/formal-conjectures/pull/7858). This proof leaves $`3,4`$ undecided.
 
 In the notation of [Grekos, Section 6](https://doi.org/10.5281/zenodo.8346384), this gives
 
 ```math
-h+2\le N(h)\le I(h)\le S(h)\qquad(h\ge5).
+h+2\le N(h)\le I(h)\le S(h)\qquad(h\ge4).
 ```
 
-Indeed, every element is regular and every single deletion has the same order $`h+2`$. This bounds from below the maximum over bases of the minimum deletion order, as well as the corresponding maxima using the limit inferior or limit superior.
+Indeed, every element of our basis is regular and every single deletion has order $`h+2`$. This bounds from below the maximum over bases of the minimum single-deletion order, as well as the corresponding maxima using the limit inferior or limit superior. In particular $`N(4)\ge6`$.
 
 ## Proof
 
-1. [A sparse Sidon set](reservoir.md) supplies many disjoint representations with prescribed residues. The main estimate counts the representations damaged by removing pair collisions.
-2. [Making one integer indispensable](stage.md) excludes a single large target from $`h+1`$ sums after deleting a selected element. Two kinds of repairs keep all the $`h`$-term representations needed for coverage.
-3. [Iteration](construction.md) changes the residue class, treats the minimum on equal terms with every other element, and proves minimality, sparsity and least order. A final step gives the matching upper bound after every finite deletion.
+1. [Iteration and the exact order](construction.md) state the stage lemma, change the protected element at each step and pass to the limit. Start here for the global argument.
+2. [One stage](stage.md) prevents an $`h+1`$ sum after a specified deletion. A small family of prescribed sums repairs the damage to the $`h`$-term coverage. The key new case at order four involves a group of just **one integer**, which has no freedom once its sum is prescribed.
+3. [Thinning while preserving coverage](thinning.md) handles the forbidden sums and all potential Sidon collisions with the infinite set at once.
+4. [The sparse sets](sets.md) provide many disjoint sums in prescribed residue classes. For three summands we refine [Pilatte's construction](pilatte.md). For four or more we give a [random construction](reservoir.md).
 
-The construction builds on the residue method of [Max Guillabert and C. Camelo](https://arxiv.org/abs/2612.07791v1), [AAdityaisme](https://github.com/AAdityaisme/open-math-problem/tree/04d04f8299933cb7e9cbc7e606320d5b3355439e/erdos-881) and [Zixuan He](https://doi.org/10.5281/zenodo.25036630). See the [source and review record](REVIEW.md) for the comparison, including the scope of their positive-element schedules.
+The residue method builds on work of Guillabert and Camelo, AAdityaisme, He and Yan on [Erdős problem 881](https://www.erdosproblems.com/881), which asks about infinite deletion. See the [sources and review](REVIEW.md) and [issue 1530](https://github.com/1337isnot1337/solved-conjectures/issues/1530).
 
-Research draft by OpenAI Codex in Cinna Davis's project. [Issue 1530](https://github.com/1337isnot1337/solved-conjectures/issues/1530) tracks the proof and checks. No independent review or Lean verification has occurred.
+Written proof candidate by OpenAI Codex in Cinna Davis's research project. Self-reviewed. No independent review or Lean verification.
