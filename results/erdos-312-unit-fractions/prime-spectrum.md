@@ -42,7 +42,7 @@ Here $`C_1`$ is absolute and $`x`$ may be sufficiently large in terms of $`A,B`$
 **Rank.** Write the sampled rows and retained columns as a matrix $`R=(r_{p_i}(z_j))`$. The integral matrix $`Q`$ with entries $`(z_j-R_{ij})/p_i`$ has rank less than $`k=\lceil 32D\rceil`$. Indeed, in any $`k`$-rowed square minor multiply each row by its prime. The rows become a common row $`(z_j)`$ minus rows bounded by $`H`$ entrywise. By multilinearity at most one common row can be used. Hadamard's determinant bound gives
 
 ```math
- |\det Q_{\rm minor}|
+ |\det Q_\mathrm{minor}|
  \le \frac{k^{k/2}(H^k+kN^3H^{k-1})}{x^{7k/4}}
  \le (1+kN^3)\left(\frac{\sqrt k\,2Bx}{x^{7/4}}\right)^k
  \lt 1
@@ -123,7 +123,7 @@ For the tent $`g(y)=\max(0,1-2|y+1/2|)`$, Fourier inversion now gives
 
 ```math
  \mathbb E g(N(X-1))=\mathbb E g(N(Z-1))+O(1/N),
- \qquad Z\sim{\cal N}(1,\sigma^2).
+ \qquad Z\sim\mathcal{N}(1,\sigma^2).
 ```
 
 As in the [weighted test](frequency-count.md#a-weighted-frequency-test), (4) has integral $`O(1)`$, the normal tail is negligible, and the tent transform beyond $`N^3`$ contributes $`O(N^{-2})`$ after normalization. The normal main term is $`\asymp\sqrt s/N`$, giving positive probability in the desired open interval.
