@@ -12,9 +12,11 @@ How close can a graph of high degree come to the Moore bound? We hold the girth 
 |V(G)|-2\sum_{a=0}^{h-1}(d-1)^a.
 ```
 
-At every fixed even girth from fourteen on we obtain a lower bound by a positive power of $`d`$. Girth ten needs a separate argument. There the trace forces a single nonzero eigenvalue to account for almost the entire dimension of an auxiliary graph of bounded degree, contradicting its zero diagonal.
+At every fixed even girth from fourteen on we obtain a lower bound by a positive power of $`d`$. Girth ten needs a separate argument using the two clusters obtained after squaring the adjacency eigenvalues.
 
-The separate question on p. 2 about the smallest **positive** excess at girths six, eight and twelve remains outside the result.
+On p. 2 they also ask about the smallest **positive** excess for girths six, eight and twelve. We prove growth at eight and twelve. The method isolates the part of the adjacency spectrum on which the matrix of missing endpoints is nonzero. An integer determinant and a trace estimate give incompatible bounds on its mass near zero. Girth six remains open here.
+
+The same proof works for the defect below the bipartite Moore bound at diameter at most $`h`$ and maximum degree at most $`d`$. In both settings, for $`h=4,5,6`$ a positive gap is at least $`\tfrac14(\log(d-1))^{1/8}`$ for all sufficiently large $`d`$. When $`h=5`$ we also exclude zero. When $`h\ge7`$ the gap is at least a positive power of $`d`$.
 
 ## Odd girth and diameter
 
