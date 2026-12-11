@@ -106,3 +106,16 @@ check(420*24708 > 1460*7095 and 418*24710 < 1459*7094)
 check((459+580-18)*42727 > 582*(2*24710+25470))
 check((459-18)*42727 > 582*24710 and 580-460 > 18)
 print("Four derivatives and positive coefficients for all edge losses verified.")
+
+# Regularization and the case of adjacent maximizers.
+u, r, b, s, M = symbols("u r b s M")
+half = Rational(1, 2)
+tau = (r-u)/(r-b)
+check(cancel(r-tau**2*(r-b) - ((1-tau)*r+tau*u)) == 0)
+check(cancel(r-(r-u)**2/(r-half) - (half-2*(half-u)-(half-u)**2/(r-half))) == 0)
+check(cancel(a**2/2+s*(3*b-2*M)+(1-a-s)*(a-s)-a*M
+             - (a*(1-M)-a**2/2-s*(1-3*b+2*M-s))) == 0)
+check(cancel(s*(1-3*b+2*M-s)-(2*M-1)*(2-3*b)-(s-2*M+1)*(2-3*b-s)) == 0)
+threshold = Rational(".575")
+check((2*threshold-1)*(2-3*Rational(".464")) > (1-threshold)**2/2)
+print("Regularity identities and adjacent-maximizer bound verified.")

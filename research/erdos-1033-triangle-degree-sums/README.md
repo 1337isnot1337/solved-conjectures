@@ -21,6 +21,8 @@ for **every** independent set of mean degree at least $`1/2`$ in a graph above t
 * [Extremal structure](extremizers.md) derives the butterfly proportions from equality and checks sharpness using the prior construction.
 * [Source and scope](sources.md) distinguishes the old disproof from this target. [Exact arithmetic checks](check.py) verify the scalar calculations.
 
+**Unrestricted reduction.** The [finite regularity criterion](regularization.md) is equivalent to the existence of a counterexample. It uses a regular weighted matrix and a distribution on triangles. The maximizing choice also satisfies explicit restrictions on the largest degree for the second distribution.
+
 **Remaining question.** If every triangle has degree sum at most $`y`$, a putative counterexample of density above the threshold must defeat every such choice of $`A`$. An edge detected by the inequality might have no common neighbor in $`A`$, or all of its common neighbors in $`A`$ might have degree below the mean. Picking a vertex of maximum degree does not remove these possibilities.
 
 **Lean status.** Not formalized. The [mathematical self-review](REVIEW.md) describes the proof checks. No independent review.
