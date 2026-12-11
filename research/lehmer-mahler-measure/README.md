@@ -10,6 +10,8 @@ near one. There is no independent review, Lean verification, or
 priority claim.
 [Tracking issue #359](https://github.com/1337isnot1337/solved-conjectures/issues/359).
 
+[Counting subset sums with two prescribed histograms](counting-subset-sums-with-two-prescribed-histograms.md) gives an exponential endpoint count for almost every multiplier of each high order and counts eigenvalues near one in the associated graph. [Subset sums at longer widths](how-many-subset-sums-a-slow-multiplier-reaches-at-longer-widths.md) bounds how many endpoints a multiplier reaches when its initial set of sums grows slowly.
+
 ## The target and earlier work
 
 For a nonzero integer polynomial $`P=a\prod_j(z-\beta_j)`$,
