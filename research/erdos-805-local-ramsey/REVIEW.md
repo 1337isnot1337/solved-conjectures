@@ -78,7 +78,45 @@ check. Missing records remain possible.
   [issue 1370](https://github.com/1337isnot1337/solved-conjectures/issues/1370)
   records the precise scope.
 
-## Checks and limits
+### Additional search before promoting the fixed-power proof
+
+I repeated the eligibility search on 11 December under the two paper identifiers and the phrases locally Ramsey, fixed power, superpolynomial, entropy, homogeneous subsets and Erdős 805. I rechecked the preprints, the formal statements, BBLM's repository and Palomar entry, the literature and issue indexes, the relevant registered partial results and the citation records available from Semantic Scholar by DOI. The mathematical questions are on page 10 of the 2020 preprint and page 7 of the 2007 preprint. The formal-conjectures variants named after these authors state their earlier bounds. The corresponding open-math-agents entries and the cubic case do not assert this fixed-power conclusion. The earlier repository screening note listed the older bounds. The other matching branches and open issue belong to [this campaign](https://github.com/1337isnot1337/solved-conjectures/issues/1370).
+
+DataCite also returned records on [near-homogeneous blocks](https://doi.org/10.5281/zenodo.24738186), [mean inter-block impurity](https://doi.org/10.5281/zenodo.24738175) and [powers of odd cycles](https://doi.org/10.5281/zenodo.24738116). These impose structural hypotheses. OpenAlex citation searches and some Semantic Scholar requests by arXiv number were throttled. Some author and problem report URLs returned errors. I found no prior resolution of the fixed-power assertion in the material checked.
+
+## The lower bound and its scope
+
+The [lower bound](LOWER.md) proves the fixed-power assertion for every fixed exponent and all sufficiently large orders. It also applies to the natural-logarithm target in Alon and Sudakov, since the proof only needs the target to be proportional to the logarithm of the number of vertices. Taking a set of the exact requested size inside a larger set missing one kind of clique preserves the omission. The exact rate of growth between the two bounds remains open. No priority is claimed for the separate cubic problem.
+
+### Self-review of the minimax step
+
+Each test uses **two** probability densities, so each side of a pair can be changed separately. A finite mixture of signals still has the prescribed means. In the separation argument the net is taken only after fixing the finite spaces and the density bound. No uniform bound on the number of net points is needed. The separating functional gives one bad law per color under the assumption of failure.
+
+The trimming ensures pointwise mean at most one. Merely dividing every trimmed function by its own integral could change this mean. The common residual density instead fills exactly the missing mass of each individual function and the missing pointwise means simultaneously. Mixing with weight seven eighths keeps the density bound even for an arbitrarily small mean loss. In the final product estimate the two adverse tests are independent. The left and right overlaps of those tests need not be independent. The inequality used there follows by truncating each overlap at one and adding the two deficits.
+
+### Self-review of the information bound
+
+I checked the data given to each conditional law separately.
+
+- The underlying experiment chooses the next signal and its assigned color using previous signals only. Revealing a vertex earlier is legitimate precisely when all of its incident pairs have been processed. Conditional on past signals, the already revealed vertices are then independent of all future signals.
+- After conditioning on a bad event, the reverse channel of the original model is still the reference law in the divergence. The conditioned distribution of a signal can differ from its prescribed law. Its divergence is counted at most twice in the potential calculation. Including this cost is essential.
+- A conditioned vertex density need not satisfy the cap in Lemma 1. Lemma 2 truncates using relative entropy. The integrated error uses the pointwise mean of the signal, so it has no factor of the cap. The mean of the marginal divergence at each history is bounded by the cost of the entire event. Summing the truncation error over at most half the square of the branching number is harmless with the chosen cap.
+- The mutual information of the two endpoints is conditional on the history **after** their signal. In a row, the second endpoint never appears in a later pair. This lets the remaining information gains of that marginal in that row pay for the pair. Even if many pairs carry the same correlation, their charges use disjoint terms of the chain rule.
+- In a proper subset of the children, signals with only one active endpoint still contribute its full change to the potential. Signals with no active endpoints can still convey information. No cost is omitted by summing over all reveals.
+
+### Self-review of the tree argument
+
+The global pair colors in the given graph and the adaptive assignments on the child pairs are different objects. The transversal bound conditions on an event involving both and is uniform in the incoming measures. For a fixed choice of descendant leaves the law reduces to one draw per relevant child by averaging all lower levels. We take a union bound over all these choices before picking the subtree. The atom estimate excludes duplicates independently of the pruning argument.
+
+At a type B node the independent child set has at least the required order by the average-degree estimate. In the induction the two maximum heights need not be attained by the same subtree. They are compared separately and only one is used at the root. Both resulting maximum clique orders of the forbidden color are bounded by the square root of the target. The floors and ceilings do not affect the displayed leading constants because both depths diverge.
+
+### Finite checks and review status
+
+The [script](check.py) tests trimming and filling with 2,025 pairs of probability vectors on a nonuniform space. It builds the full joint table of six adaptive binary signals and four binary vertices with rational masses. It conditions on a joint event involving both the signals and the vertices, tests all four children and two proper subsets, and computes divergences from projected tables. It verifies the chain rule and both information budgets numerically to tolerance $`10^{-9}`$. This checks the accounting on a finite model. The binary signals in that test use only the mean constraints of the accounting argument. They are not asserted to attain the minimax guarantee. Lemmas 1–3 and the asymptotic tree argument are proved in the text.
+
+The authorship is Cinna Davis with OpenAI Codex. The [temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies. This is a self-review, with no independent review, peer review or Lean verification.
+
+## Checks of the upper bound
 
 Self-review covered the following potential gaps.
 
