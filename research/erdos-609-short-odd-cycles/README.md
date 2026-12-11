@@ -5,6 +5,8 @@ The question of Erdős and Graham is to estimate the largest possible odd girth 
 
 The [quadratic upper bound](quadratic-upper.md) applies to every colouring. It uses the bipartite double cover of each colour and factors the overlaps of half-dimensional subspaces. The earlier [Gaussian](gaussian-upper.md) and [random partition](polynomial-upper.md) proofs give the weaker exponents five halves and three. The separate result below is an exact optimum for a specified family of expansions. One new coordinate can increase the lengths of arbitrarily many old coordinates at once. It does not give the order of the unrestricted Ramsey function. The argument is self-checked, with no independent review or Lean proof.
 
+A [separate obstruction](weight-path-obstruction.md) rules out a class of label assignments that record a position determined by the total weight of the binary word and the number of ones already read.
+
 ## What an expansion must do
 
 Use the path labels $`1,\ldots,2n`$ for an input coordinate of half-length $`n`$. A pair is served if its labels differ by one in some coordinate. A boundary row has a first or last label in at least one coordinate.
