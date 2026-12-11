@@ -6,6 +6,18 @@
 
 Suppose every four points of a finite set of reals determine at least five distances. Draw a triple for every three-term progression. Let $N$ count all points, $n$ the nonisolated points, $m$ the triples, and $c$ the nontrivial components. Let $h$ be the largest size of a subset with all positive distances distinct.
 
+## Strongest estimate here
+
+The [three-point deletion proof](CLAWS.md) counts $g$ nonisolated points which either have degree at most two, or have degree three with three pairwise nonadjacent neighbors. It gives
+
+```math
+60h \ge 32N+28(N-n)+15(n-m)-25c/4+g/512.
+```
+
+This includes all the points counted in the earlier overlap argument. Thus the density can approach 8/15 only if almost every point has degree three and its six neighbors contain no independent triple. The graph joining points in a common progression would be locally claw-free at almost every point.
+
+## Earlier steps
+
 For $b$ disjoint [local configurations](PACKING.md#configuration), the argument gives
 
 ```math
