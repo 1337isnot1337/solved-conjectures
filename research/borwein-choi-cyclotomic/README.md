@@ -16,7 +16,9 @@ Here the coefficients are signs from degree zero through $`N-1`$, the $`p_j`$ ar
 
 **Partial theorem.** The factorization holds for all lengths $`N=2^tM`$ where $`t\ge0`$ and $`M`$ is odd with **at most seven prime factors counted with multiplicity**. This includes the unrestricted squarefree seven-prime case and extends Corollary 9.6 of the preprint below by one factor. The general conjecture remains open.
 
-Read the proof in order.
+**A second partial theorem.** The [large-prime argument](large-primes.md) treats every number of odd factors, with repetitions, at every binary height. For at most $`k`$ odd factors counted with multiplicity it suffices that each exceeds $`(1024\cdot3^k)^{256\cdot3^k}`$. The proof uses Fathi’s signed jump test and a [bound on products of signs of rational sines](sines.md). The cost of removing the extra divisor condition in Fathi’s Theorem H.20 is a much larger threshold. It leaves the general case open.
+
+The proof of the seven-factor result proceeds in order.
 
 1. [Four times an odd integer](seven.md) proves the height-two case and sets out the signed count.
 2. [The first reflection](free.md) forces a common odd prime in the lower row of any remaining obstruction. The proof includes a separate count for pairs of upper divisors sharing one prime and tracks the exceptional divisor 105 down the reflection tower.
@@ -32,6 +34,8 @@ The key source is [Kevin Fathi, *Prime Blocks and Additive Divisor Obstructions 
 - This is a Codex-assisted research note for this repository. The proof is conditional on the quoted preprint results as stated. No independent review of the argument or full audit of the preprint has been performed. There is no Lean formalization.
 
 ## Arithmetic check
+
+For the large-prime result, run `python3 -I -B check_sines.py`. The exact checks covered 15,264 residue and representation comparisons, 16,572 nonempty graphs of coprime pairs, 3,087 first crossings including 699 joint crossings, 845 conditioned classes and 379 constant-term counts. These verify finite arithmetic used in the proof. The asymptotic assertion depends on the written argument.
 
 Run `python3 check_seven.py` from this folder. It independently enumerates abstract prime supports using the three required pairs, allowing extra distances and counting overlapping prescriptions. It checks 408 nonempty groups. Its largest ratio bounds for one, two and three exterior primes are respectively $`1/8,27/64,21/80`$. It checks the end of the count. The analytic reduction and the derivation of the prime restrictions are in the proof.
 
