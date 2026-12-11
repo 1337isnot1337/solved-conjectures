@@ -18,6 +18,8 @@ jobs:
         run: python3 results/erdos-917-critical-graphs/verify.py
       - name: Check the strong six-cycle construction
         run: python3 results/erdos-584-strong-c6/check.py
+      - name: Check hypercube routing loads and compensation identities
+        run: python3 -I -B results/szymanski-almost-all/verify.py
       - name: Check the Erdos-Selfridge exception certificates
         run: |
           python3 results/erdos-1095-uniform-lcm/witnesses.py
