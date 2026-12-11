@@ -1,4 +1,4 @@
-# A staircase obstruction for the W triangle
+# An obstruction with a backtracking interface for the W triangle
 
 Research on [#1580](https://github.com/1337isnot1337/solved-conjectures/issues/1580), 11 December 2026. This is a **restricted nonexistence proof**. Both unrestricted questions remain open here. No independent review or formal verification has been performed.
 
@@ -41,10 +41,10 @@ These are genuine orientations by $`a+bz+cz^3=0`$ and $`c+bz^2+az^3=0`$, and ref
 
 **Theorem.** Under (1) there is no tiling with a simple polygonal arc from $`O`$ to a point $`Q`$ strictly between $`A`$ and $`B`$, otherwise interior to the triangle, with the following properties.
 
-* Along the arc from $`O`$, the coordinate $`u`$ never increases and $`v`$ never decreases.
+* Along the arc from $`O`$, the coordinate $`v`$ never decreases. The coordinate $`u`$ may reverse direction arbitrarily.
 * The region on the $`A`$ side is tiled by L and K, and that on the $`B`$ side by R and G.
 
-There are no prescribed subdivisions within the wings and no prescribed vertices, number of runs or matching of edges on the arc. For orientation, in the six-piece layout the two left pieces are 0 and 2 and the arc goes from $`O`$ to $`P_2`$ to $`Q`$. Our question is whether a more complicated staircase could get past the threshold.
+There are no prescribed subdivisions within the wings and no prescribed vertices, number of runs or matching of edges on the arc. For orientation, in the six-piece layout the two left pieces are 0 and 2 and the arc goes from $`O`$ to $`P_2`$ to $`Q`$. Our question is whether a more complicated interface could get past the threshold.
 
 ## Proof
 
@@ -61,19 +61,30 @@ Indeed $`d`$ cannot divide $`f`$, and $`f\lt Md\lt f+d`$. In particular $`M\ge3`
 Every straight run of the arc has a direction present in both wings. The possible directed unit vectors are
 
 ```math
-I=-z,\qquad J=1,\qquad V=-z^2=1-(e/f)z.
+\pm I=\mp z,\qquad J=1,\qquad V=-z^2=1-(e/f)z.
 ```
 
-We record two rules for dealing with T-junctions. Call the union of tile sides the skeleton.
+Call the union of tile sides the skeleton. There is a useful common lattice even when the interface doubles back. **Every tile vertex has integral $`v`$ and integral $`fu`$.** Indeed, up to signs, the pairs of components $`(\Delta v,f\Delta u)`$ in the direction table come from
 
-* In direction I, every side has length $`b`$. On a maximal connected straight piece of skeleton in this direction, the two banks are each partitioned into whole sides. They start at the same end, so their vertices coincide. A turn must be a vertex on at least one bank, hence on both. Thus each I run has length $`nb`$ for a positive integer $`n`$.
+```math
+\begin{aligned}
+s&\mapsto (s,0),\quad bz\mapsto(0,fb),\quad
+s z^2\mapsto(-s,es),
+\\ s z^{-1}&\mapsto (se/f,-fs),\qquad
+s z^3\mapsto(-se/f,-sb/f).
+\end{aligned}
+```
+
+The last two use only $`s=a,c`$, both multiples of $`f`$. On each maximal connected straight piece of skeleton each bank present is a partition into whole tile sides. All tile vertices on the piece are endpoints on at least one bank. Otherwise a tile would have to meet the interior of two opposite sides with no angular space left, or meet the outer edge through the interior of its covering tile. Thus the integrality of the differences propagates from one end of the piece to every vertex on it. The pieces form a connected graph since the triangles tile a triangle. Starting at O proves the claim.
+
+Two more rules deal with T-junctions.
+
+* In direction I, every side has length $`b`$. On a maximal connected straight piece of skeleton in this direction, the two banks are each partitioned into whole sides. They start at the same end, so their vertices coincide. A turn must be a vertex on at least one bank, hence on both. Thus each run in either I direction has length $`nb`$ for a positive integer $`n`$.
 * At any fixed line in direction V the **sum** of lengths of V runs is a multiple of $`fb`$. At a fixed interior line in direction J the same holds for J runs.
 
 For the second rule, sum the lengths of whole left-wing sides on one bank of the line and subtract the sum on the other bank. Almost everywhere the contributions cancel where both incident tiles are left-wing tiles. There is no outer boundary interval on this line. Precisely the interface intervals remain, all with the same sign by the prescribed directions of traversal. Repeating with right-wing sides gives the opposite signed sum. In direction V the left contributions have lengths $`b`$, the right contributions lengths $`a,c`$. In direction J the roles reverse. Hence the sum is divisible by $`b`$ and by $`f`$, which are coprime. This proof never splits a tile side into integer lengths at a T-junction.
 
-We need one further observation about J. There is at most one J run on a given line since $`u`$ is nonincreasing. It consists of whole G sides, and wherever two G sides face each other they coincide. To see this, on that line take the two unions of G sides, one on each bank. Their indicators agree except on the J run. More precisely one union is obtained from the other by adding the run, up to endpoints. Each union is partitioned into intervals of length $`b`$, and the added run has length divisible by $`b`$ by the preceding rule. Starting at the leftmost endpoint of each connected component of the larger union therefore gives the same subdivision off the run. On the base $`QB`$ only whole G sides occur, since this is an outer edge and $`Q`$ separates the wings there.
-
-Write $`fb t_X`$ for the total V length on a supporting line indexed by $`X`$ below, and $`fb s_j`$ for the length of the $`j`$-th J run. All these indices of length are positive integers. Both unit vectors increase $`v`$ by one and I leaves it fixed. Consequently
+Write $`fb t_X`$ for the total V length on a supporting line indexed by $`X`$ below, and $`fb s_j`$ for the total J length on the $`j`$-th supporting line of J runs. All these indices of length are positive integers. Both V and J increase $`v`$ by one and I leaves it fixed. Consequently
 
 ```math
 v_Q=fbT,\qquad T=\sum_X t_X+\sum_j s_j,\qquad
@@ -96,13 +107,21 @@ bI\mapsto(f,e),\qquad bJ\mapsto(-e,-f),\qquad
 V\mapsto(0,-1/f).
 ```
 
-Thus the V lines in (2) are $`x=X`$. The arc begins in direction I, since the other two choices leave the triangle across $`OB`$ at once. Following the arc, then $`QB`$, then $`BO`$, traverses the right wing clockwise in the chart.
+Thus the V lines in (2) are $`x=X`$. The arc begins in direction I, since J and V leave the triangle across $`OB`$ at once and the opposite of I points above O. Following the arc, then $`QB`$, then $`BO`$, traverses the right wing clockwise in the chart.
 
-For each class $`r\in\mathbb R/e\mathbb Z`$, orient the boundary of every right-wing tile clockwise in the chart. Add its signed vertical displacements on vertical edges with $`x\equiv r`$ and on G diagonals with endpoints of that class. Those endpoints always have the same class. Each R contributes a multiple of $`e`$. Each G contributes zero since the vertical leg and diagonal cancel in the same class. The total in each class belongs to $`e\mathbb Z`$.
+Give each vertex the residue
 
-Interior vertical sides cancel even with T-junctions. Interior G diagonals cancel by the alignment proved above. On the arc, each V line contributes $`-bt_X`$ in its own class, and each J run contributes $`-f^2s_j`$ in the common class of its vertices. The only other contributions come from $`QB`$, all in the class of $`Mb`$. As $`b\equiv f^2\pmod e`$ and $`\gcd(e,f)=1`$, in every other class the sum of the corresponding positive $`t_X,s_j`$ must be divisible by $`e`$. By (2) it vanishes.
+```math
+\rho=fu\bmod e\qquad\text{in }\mathbb Z/e\mathbb Z.
+```
 
-**All V lines and all J endpoints have $`x\equiv Mb\pmod e`$.** In particular every I run after the first has $`n`$ divisible by $`e`$ whenever it ends at a V or J run or at $`Q`$, since it advances $`x`$ by $`nf`$. The conclusion at $`Q`$ uses the whole G sides of $`QB`$.
+For the vertices on any fixed V line, $`fu=fH-bx-ev`$ has a single residue, by integrality of $`v`$. On any J line, $`u`$ is constant. Thus **all** the edges in either direction on a given line have the same endpoint residue, regardless of offsets on the two banks.
+
+Orient the boundary of every right-wing tile clockwise in the chart. Separately for each residue, add the signed vertical displacements on vertical sides and on G diagonals with that residue. Each R contributes a multiple of $`e`$. Each G contributes zero since the vertical side and diagonal cancel in the same residue. The total in each residue belongs to $`e\mathbb Z`$.
+
+Interior contributions cancel by line, even for G diagonals that only partly overlap. Each V line contributes $`-bt_X`$ and each interior J line contributes $`-f^2s_j`$, by the displayed displacements. The only other contributions come from $`QB`$, all at residue zero. As $`b\equiv f^2\pmod e`$ and $`\gcd(e,f)=1`$, in each nonzero residue the sum of the corresponding positive $`t_X,s_j`$ must be divisible by $`e`$. By (2) it vanishes.
+
+**Every V or J run has residue zero at its endpoints.** Every I run after the first therefore has $`e\mid n`$. Indeed the endpoints are turns or lie on the base, and the change in $`fu`$ is $`\pm nfb`$, with $`fb`$ coprime to $`e`$.
 
 ### 3. The extreme vertical line
 
@@ -112,7 +131,7 @@ Take the largest $`x=X`$ of the right wing. It satisfies
 X\ge x_Q=Mf^2-efT\gt Mb,
 ```
 
-since $`Me\gt fT`$. At the first point $`P=(X,Y)`$ of the arc attaining this maximum, we have arrived along I. We cannot continue along J, including the possibility of continuing along the base at $`Q`$. The right-wing sector then lies strictly between two southwest diagonal rays of slopes $`e/f`$ and $`f/e`$, including no axis ray. Every tile angle in the chart uses at least one axis ray. So P begins a V run.
+since $`Me\gt fT`$. Consider the top $`P=(X,Y)`$ of **any** V run on this line. It can only be reached by travelling along positive I, since J and negative I both decrease $`x`$. There is at least one such V run. At the first point attaining the maximum the incoming ray is again positive I. Continuing along negative I would retrace the path, and continuing along J, even onto the base at $`Q`$, would leave the right-wing sector between two southwest diagonal rays, without an axis ray. Every tile angle in the chart uses at least one axis ray.
 
 The incoming I run has at least $`e`$ sides. For any run after the first this follows from the residue balance. For the first it follows from $`nf=X\gt Mb`$ and $`Mb=Md(e+f)\ge f(e+f)`$.
 
@@ -122,13 +141,15 @@ Every vertical right-wing side at this maximum is exposed in its entirety. No po
 em+fh=bt_X=(e+f)k,\qquad k=dt_X\le d(M-2)\lt e.
 ```
 
-The only nonnegative solution is $`m=h=k`$. Indeed all solutions have $`m=k+f\ell,\ h=k-e\ell`$ with $`\ell`$ integral. Thus there are fewer than $`e`$ R sides on this line.
+The only nonnegative solution is $`m=h=k`$. Indeed all solutions have $`m=k+f\ell,\ h=k-e\ell`$ with $`\ell`$ integral. Thus there are fewer than $`e`$ R sides on this line, and at least one G side.
 
 ### 4. Rows forced by the corner
 
-We show that at least $`e`$ R sides occur on that very line. We use the following local fact. In a sector between the downward vertical and the southwest I ray, if the entire sector is to be filled from its vertex, one R corner fills it. The two available diagonal slopes are $`e/f`$ and $`f/e`$. A G diagonal inside the sector would leave the angle between the two diagonals without an axis ray, which is impossible. The only available corner on the I ray therefore uses the downward vertical. The sector is smaller than a half-plane, so a tile cannot meet its vertex in the interior of a side.
+Choose a V run on the extreme line containing a G side. At this point the option to turn through negative I matters. Other V runs could end after just a few R sides. On the chosen run, we will force $`e`$ R sides **before the first G side**, an impossibility.
 
-Apply this at P. The R tile reaches $`P-(f,e)`$ and $`P-(0,e)`$. More generally we force, for $`1\le j\le e`$, a triangular block with vertices
+We use the following local fact. In a sector between the downward vertical and the southwest I ray, if the entire sector is to be filled from its vertex, one R corner fills it. The two available diagonal slopes are $`e/f`$ and $`f/e`$. A G diagonal inside the sector would leave the angle between the two diagonals without an axis ray, which is impossible. The only available corner on the I ray therefore uses the downward vertical. The sector is smaller than a half-plane, so a tile cannot meet its vertex in the interior of a side.
+
+Apply this at the top P of the chosen run. The R tile reaches $`P-(f,e)`$ and $`P-(0,e)`$. More generally we force, for $`1\le j\le e`$, a triangular block with vertices
 
 ```math
 P,\quad P-(jf,je),\quad P-(0,je),
@@ -138,7 +159,7 @@ with $`j`$ horizontal R sides along its bottom and $`j`$ vertical R sides at $`X
 
 Suppose such a block has been forced for $`j\lt e`$. Its bottom chord cannot extend in the horizontal skeleton on either end. The left endpoint is strictly inside the incoming I run, with the left wing immediately beyond it. Only right-wing tiles have horizontal sides in this chart. The right endpoint is at the largest $`x`$. The open chord has right-wing tiles along its lower bank, since no interface or outer boundary there can run horizontally. In particular the lower bank partitions the chord into whole sides of lengths $`f`$ and $`e`$. If $`rf+se=jf`$, coprimality forces $`f\mid s`$, while $`s\le jf/e\lt f`$. Hence it consists of $`j`$ more R tiles. Each has its upper horizontal side on the chord and its vertical side down from the **left** endpoint of that side, by the positive slope of the diagonal.
 
-At the right end the boundary must still continue vertically down. It cannot go in direction I by maximality. If it turned along J, including onto $`QB`$, a G tile would have its top horizontal side ending here, since its diagonal goes southwest and the wing is above that diagonal. This contradicts the forced lower bank. The boundary cannot have departed earlier in the interior of an exposed R side.
+At the right end the boundary must still continue vertically down. All $`j`$ exposed sides so far are R sides and the chosen run includes a G side further down. This is why the proof still works when the arc may reverse in $`u`$.
 
 At the $`j-1`$ interior division points the new R tiles leave precisely the sector of the local fact between them. At the left endpoint the incoming I run supplies its diagonal boundary, and at the right endpoint the continuing V run supplies its vertical boundary. These are sectors of the right wing. For clarity, no other arc can enter the open chord from below at an isolated point. Its $`v`$ values lie strictly between $`v_P`$ and $`v_P+fje`$, and these values are already traversed once, strictly increasingly, on the V run from P. At each of the $`j+1`$ vertices the local fact now forces one R tile, giving the next block. In particular the new rightmost vertical side lies wholly on the boundary by maximality, and the new leftmost diagonal fits because the incoming run has at least $`e`$ sides.
 
@@ -146,4 +167,4 @@ Taking $`j=e`$ contradicts $`m\lt e`$. This proves the theorem.
 
 ## Limits of the argument
 
-The obstruction is the combination of a short total displacement in (2) with a separate balance for every class of vertical lines. It uses both the direction table and the interface hypotheses. In particular, oppositely traversed V runs could cancel in the signed sums. The proof does not classify all possible directions or force arbitrary tilings to have this interface. It gives no exclusion of a tile count from [Erdős 634](https://www.erdosproblems.com/634) merely from the failure of these layouts.
+The obstruction is the combination of a short total displacement in (2) with a separate balance for every residue of the vertices. It uses both the direction table and the interface hypotheses. In particular, oppositely traversed V runs could cancel in the signed sums. The proof does not classify all possible directions or force arbitrary tilings to have this interface. It gives no exclusion of a tile count from [Erdős 634](https://www.erdosproblems.com/634) merely from the failure of these layouts.
