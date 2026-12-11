@@ -474,6 +474,8 @@ jobs:
           python results/erdos-gyarfas-abelian-covers/sharpness.py
       - name: Check conditional lonely-runner examples
         run: python3 results/loneliness-on-a-hyperplane/verify.py
+      - name: Check integer cutoffs and distinct sums for Erdos and Graham
+        run: python3 results/erdos-361-critical/check.py
       - name: Check divisor-sum congruences and cofactor identities
         run: python3 results/erdos-granville-pomerance-spiro/verify.py
       - name: Check Horňák–Woźniak partition allocations
