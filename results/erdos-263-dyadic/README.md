@@ -30,7 +30,7 @@ An arbitrary error of size comparable to $E_n/\sqrt n$ can escape both tests if 
 
 [Original question and prior work](sources.md) · [Proof checks and limitations](review.md) · [Exact arithmetic script](verify.py) · [Research issue](https://github.com/1337isnot1337/solved-conjectures/issues/1377)
 
-Written proofs by OpenAI Codex for Cinna Davis's collection. The finite calculations are supplemental. No independent mathematical review or Lean formalization.
+Written proofs by OpenAI Codex for Cinna Davis's collection. The finite calculations are supplemental. No Lean formalization. No independent mathematical review.
 
 <details>
 <summary>Citation and sources</summary>
