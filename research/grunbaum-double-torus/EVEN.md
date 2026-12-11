@@ -1,12 +1,34 @@
-# A smallest counterexample with representativity two
+# Minimum even triangulations without a Grünbaum coloring
 
-**Theorem.** The minimum number of triangles in a loopless even triangulation of the orientable double torus with no Grünbaum coloring is **18**. This minimum is attained at representativity exactly two.
+[Issue #1598](https://github.com/1337isnot1337/solved-conjectures/issues/1598) · Written proof with finite enumeration · 11 December 2026
 
-This answers the S₂, r = 2 question in [Kotrbčík, Matsumoto, Mohar, Nakamoto, Noguchi, Ozeki and Vodopivec, Table 1](https://tgt.ynu.ac.jp/ozeki/2015KMMNNOV.pdf#page=3) in the negative. See also the [journal record](https://doi.org/10.1002/jgt.22169). In that question all vertex degrees must be even, but **parallel edges are allowed**. The construction has such edges. The usual simple double-torus problem is still open.
+A Grünbaum coloring assigns three colors to the edges of a triangulation, using all three on every triangle. An even triangulation has even degree at every vertex. Its **representativity** is the minimum number of points in which an essential simple closed curve meets its graph. On a triangulation this equals the length of a shortest essential cycle. We consider closed connected surfaces and require representativity at least two. **Parallel edges are allowed.**
+
+[Kotrbčík, Matsumoto, Mohar, Nakamoto, Noguchi, Ozeki and Vodopivec, Table 1](https://tgt.ynu.ac.jp/ozeki/2015KMMNNOV.pdf#page=3) ask whether every such triangulation of the orientable double torus admits a Grünbaum coloring. [Journal record](https://doi.org/10.1002/jgt.22169).
+
+**Answer.** No. The smallest counterexample has **18 triangles on seven vertices**, and it is unique up to map isomorphism, allowing reflection. It has representativity exactly two. The [simple double-torus problem](https://github.com/1337isnot1337/solved-conjectures/issues/1342) remains open.
+
+## Minimum on every surface
+
+Write S for an orientable surface of genus g and N for a nonorientable surface with k crosscaps. The table gives the minimum among even triangulations of representativity at least two without a Grünbaum coloring. Every finite minimum is attained at representativity exactly two.
+
+| Surface | Vertices | Triangles |
+| --- | ---: | ---: |
+| Sphere, projective plane, torus, Klein bottle | None | None |
+| S, g = 2 | 7 | 18 |
+| S, g ≥ 3 | 5 | $`4g+6`$ |
+| N, k = 3 | 7 | 16 |
+| N, k = 4 | 7 | 18 |
+| N, k = 5 | 6 | 18 |
+| N, k ≥ 6 | 5 | $`2k+6`$ |
+
+The first row is [Kotrbčík et al., Theorem 1](https://tgt.ynu.ac.jp/ozeki/2015KMMNNOV.pdf#page=3). Their Proposition 20 already establishes existence in the ranges g ≥ 3 and k ≥ 3. The [minimum proof](MINIMA.md) determines all the finite entries. The [enumeration](MAPS.md) also gives the number of minimum maps in orientable genus three and on the nonorientable surfaces with five and six crosscaps.
+
+We first give the explicit double-torus example. Its construction and failure of three-edge-coloring can be checked directly, without an exhaustive search. Minimality and uniqueness use [small graph and embedding enumerations](EVEN-AUDIT.md).
 
 ## Seven oriented cycles
 
-Take polygons with these boundary cycles, in the listed directions, starting the face indices at zero.
+We construct the cubic dual first. Take polygons with these boundary cycles, in the listed directions, starting the face indices at zero.
 
 ```text
 12  0  4  2  7  3  5  1 14 15
@@ -37,35 +59,10 @@ Take the induced subgraph on {0, 2, 3, 4, 5, 7, 8, 9}. The edges leaving it are 
 
 In a Tait coloring the four cut colors sum to zero in the Klein group. If the first two differ, so do the last two, with the same sum. The first Petersen graph would be colored by assigning that sum to 18–19. If they agree, so do the last two, and the second Petersen graph would be colored. Both are impossible. Indeed every perfect matching in Petersen leaves two pentagons, whereas the complement of a color class has alternating even cycles. For the perfect matching check, the number of spokes must be odd. Three would require the remaining two indices to be adjacent on both pentagons. Five leaves the two pentagons, and with one spoke the rest of the matching is forced and gives two pentagons again.
 
-As an independent check the displayed cubic graph has 19 perfect matchings. The complement lengths are 5 and 13 in twelve cases, 9 and 9 in four, and 5, 5 and 8 in three.
+As a computational check the displayed cubic graph has 19 perfect matchings. The complement lengths are 5 and 13 in twelve cases, 9 and 9 in four, and 5, 5 and 8 in three.
 
-## Lower bound
+## Proof and checks
 
-Consider a loopless even triangulation of the double torus with no coloring and fewer than 18 triangles. A cut of the cubic dual of size at most three is the mod-two boundary of a set of triangles. Thus no bridge is possible, and any cut of size two or three gives a simple separating digon or triangle. Indeed the edge set has even degree everywhere and the cycle has zero mod-two class. A loopless triangular walk has three distinct corners.
-
-Whenever such a cut separates cycles in the dual, split along it and close both sides. At a triangle add a triangular face. At a digon identify the two edges, matching endpoints. Topologically one can first cap the digon with a disk and then collapse it across to an interval. Both resulting closed triangulations are loopless. If both admit colorings then the original does too, by permuting the three colors on one side. Each triangular cap is rainbow and both copies of an identified edge have the same color. Keep an uncolorable side and repeat. Each step decreases the face count, since the discarded side contains a cycle in its cubic fragment. **Parity of degrees is not assumed during the reduction.**
-
-The final dual is bridgeless, with no two-edge cut and with every three-edge cut isolating one vertex. A connected cubic graph with a cut of size two has cycles on both sides, and an acyclic side of a three-edge cut can only be a single vertex. A parallel pair would imply a two-edge cut, apart from the colorable graph on two vertices. A loop would imply a bridge. A triangle would give a cyclic three-edge cut except in the colorable complete graph on four vertices. Thus we have a simple cyclically four-edge-connected snark of girth at least four.
-
-By the **weak** column in [Brinkmann, Goedgebeur, Hägglund and Markström, Table 2](https://arxiv.org/pdf/1206.6690#page=8), the only such graph below order 18 is Petersen. This is the published small-order enumeration used in the lower bound. Its facial walks in our orientable embedding are simple cycles, since the primal has no loops and a repeated vertex on a cubic facial walk would force a repeated edge.
-
-For completeness, the following tiny calculation classifies the possible facial lengths of Petersen here. Fix a cyclic order at one vertex, since global reversal preserves the lengths. At each of the other nine choose one of two cyclic orders. Follow the directed edges, always taking the next edge in the cyclic order after the one just traversed. Reject any orbit repeating a vertex. Of the 512 choices, 20 survive. All have lengths 5, 5, 5, 6, 9. Thus the core triangulation is toroidal, with **four odd vertices**.
-
-## Why one additional handle does not suffice
-
-Reverse the reductions. Initially let every triangular face of the core be a separate region. At every step these regions have the same triangular boundaries combinatorially, with the same core corner vertices. Their interiors may acquire new edges, vertices or topology.
-
-- Replacing a face by a triangulated surface with that triangular boundary enlarges the region that contained the face.
-- Expanding an edge into a triangulated digon attaches the inserted surface to the region on one chosen side along the edge. If it was a boundary edge, use the copy on the far side as the new boundary. If it was internal, the insertion is internal as well.
-
-Consequently each region is a connected orientable surface with one simple triangular boundary. The interiors are disjoint and contain no core vertices. Their genera add to the increase in genus, by Euler characteristic. Exactly one region has genus one and all others are disks.
-
-In any disk region all interior degrees are even in the finished triangulation. Properly three-color the disk's vertices by propagating from one triangle. Circling an interior vertex is consistent by even degree, and these walks generate all consistency checks since the disk is simply connected. More explicitly, the adjacency graph of its triangles with the dual cells about interior vertices filled in is a spine of the disk. The three boundary vertices have distinct colors. At a boundary corner its neighbors in the disk alternate between the other two colors, starting and ending with different colors. Its degree in the disk is therefore even. Replacing one core face by this disk adds an even number of incident edges at each corner, namely the degree in the disk minus two.
-
-At least one of the four odd core vertices misses the sole region of positive genus. Its degree stays odd, a contradiction. This proves minimality.
-
-## Verification and scope
-
-Run `python3 check_even.py` from this directory. The [standard-library verifier](check_even.py) checks the surface, the essential digon, the two Petersen identifications, all matching complements and the 512 rotation choices. It does not need a graph database. The lower bound separately invokes the published enumeration above. The upper bound can be checked just by reading the cycles.
-
-The underlying graph is classical. The claim here concerns its even orientable embedding and the extremal argument. [Orbanić, Pisanski, Randić and Servatius, §3](https://www.researchgate.net/publication/27187061_Blanusa_double) give the torus embedding of the 19-matching graph and a double-torus embedding of the *other* 18-vertex snark. Their displayed face lists include odd lengths.
+- [Minimum sizes and constructions on the other surfaces](MINIMA.md)
+- [Classification of the small maps and explicit facial cycles](MAPS.md)
+- [Source comparison, attribution and verification commands](EVEN-AUDIT.md)
