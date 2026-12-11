@@ -68,13 +68,14 @@ def trial(q, seed):
         repairs.update((b + u + v, b + y + u, b + y + v))
     for t, value in zip(tags, added):
         repairs.update((value + b + z, value + b + t))
+
     def add_label(total, x, y):
         value = total - x - y
         added.append(value)
         repairs.add(value + x + y)
 
     for i, (x, y) in enumerate(plain):
-        add_label(n + b - x - y, tags[2*i], tags[2*i + 1])
+        add_label(n + b - x - y, tags[2 * i], tags[2 * i + 1])
     for i, t in enumerate(tags):
         for f in g - {b}:
             if eligible(t, f):
@@ -130,6 +131,7 @@ def trial(q, seed):
 
 
 if __name__ == "__main__":
-    assert __debug__, "Run without Python optimization so all checks execute."
+    if not __debug__:
+        raise SystemExit("Run without Python optimization so all checks execute.")
     for modulus in (7, 11, 13, 25):
         print(modulus, trial(modulus, 20261211 + modulus))

@@ -16,7 +16,7 @@ For $`p\ne b`$ we add a second representative of its class. For $`p=b`$ this wou
 
 ## The finite set
 
-The number of labels below can be bounded before choosing the two cutoffs of the thinning lemma. Choose those cutoffs $`L,J`$ with $`L\gt 2\max(O\cup\{M,N\})`$ and $`J\gt L`$. All new labels will exceed $`J`$. Write $`T_J=T\cap[0,J]`$.
+The number of labels below can be bounded before choosing the two cutoffs of the thinning lemma, as shown at the end of this section. Choose those cutoffs $`L,J`$ with $`L\gt 2\max(O\cup\{M,N\})`$ and $`J\gt L`$. All new labels will exceed $`J`$. Write $`T_J=T\cap[0,J]`$.
 
 **Second representatives.** For each $`p\in O\setminus\{b\}`$ introduce a label $`s_p\equiv p`$. Let
 
