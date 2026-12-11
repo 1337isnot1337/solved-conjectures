@@ -1,10 +1,12 @@
-# Lower bounds for the factorial excess, with repeated summands
+# The factorial excess of Erdős and Graham
 
-**Partial theorems for [Erdős 400](https://www.erdosproblems.com/400), [issue 1394](https://github.com/1337isnot1337/solved-conjectures/issues/1394).** The existence of the typical and mean constants remains open.
+**Partial results for [Erdős 400](https://www.erdosproblems.com/400), [issue 1394](https://github.com/1337isnot1337/solved-conjectures/issues/1394).** The [two-factor proof](two-factors/README.md) gives the sharp typical and summatory asymptotics for $k=2$, with coefficient $1/\log 2$. It uses a [finite interval-arithmetic verification](two-factors/verify.py). The existence of both limiting coefficients for $k\ge3$ remains open. The results are unrefereed and have no independent mathematical review or Lean verification.
+
+## Lower bounds with repeated summands
 
 For fixed $k\ge2$, put $h=k-1$ and let $g_k(n)$ be the greatest excess $`a_1+\cdots+a_k-n`$ with positive integers $a_i$ satisfying $`\prod_i a_i!\mid n!`$. Natural logarithms are used unless a base is shown. Set $`C_0=3/\log 12`$.
 
-**Theorem.** There is an absolute $`\delta>0`$ such that the following hold for each fixed $h\ge1$.
+**General lower bounds.** There is an absolute $`\delta>0`$ such that the following hold for each fixed $h\ge1$.
 
 **Part 1.** For all but $`O_h(X^{1-\eta_h})`$ integers $`X\le n\lt 2X`$, with $`\eta_h>0`$, there are positive integers $a,b$ with
 
@@ -27,7 +29,7 @@ Consequently $`g_k(n)\ge h(C_0+\delta/2)\log n`$ outside a set of natural densit
 
 For the last assertion sum over a fixed number of dyadic intervals below $x$, take the lower limit, then let the number of intervals tend to infinity. We have $g_k(n)\ge0$ by taking $n$ and $k-1$ ones.
 
-**Comparison.** [Li, Theorems 1.1 and 1.2](https://arxiv.org/pdf/2606.23661v2), crediting an independent announcement by Sam Korsky, gives density-one lower coefficient $`hC_0`$ and pointwise upper coefficient $`h/\log 2`$. [Jacob Branch's research drafts](https://github.com/oakplank/mathematics/tree/8dd31629d838fb84831cf430c31e83dd02926c6c/erdos/400-factorial-excess) give a much better coefficient of 1.361 for two factors and a lower bound of $`1.26+(h-1)C_0`$ in density for general $h$. Here the gain over $hC_0$ grows **linearly** with $h$, the first $h$ factorials can all be identical, and there is also a lower bound valid at every large input. The value of $\delta$ furnished by the proof is small.
+**Comparison.** [Li, Theorems 1.1 and 1.2](https://arxiv.org/pdf/2606.23661v2), crediting an independent announcement by Sam Korsky, gives density-one lower coefficient $`hC_0`$ and pointwise upper coefficient $`h/\log 2`$. [Jacob Branch's research drafts](https://github.com/oakplank/mathematics/tree/8dd31629d838fb84831cf430c31e83dd02926c6c/erdos/400-factorial-excess) give a coefficient of 1.361 for two factors and a lower bound of $`1.26+(h-1)C_0`$ in density for general $h$. Here the gain over $hC_0$ grows **linearly** with $h$, the first $h$ factorials can all be identical, and there is also a lower bound valid at every large input. The value of $\delta$ furnished by the proof is small.
 
 **Idea.** Choose the same argument $a$ for the first $h$ factorials. Work down through successive blocks of scales. In each block place a smaller interval for $a$ immediately below a multiple of a large power of 2 or 3. This gives nearly full digits in the chosen base. There are polynomially many choices of the multiple in terms of the block length $L$. On most blocks they reproduce the first four moments of the other base's carry score. Favouring its better values earns order $`\sqrt L`$ extra normalized carries and costs only $`O(\log L)`$ discarded positions. The gain is uniform even for large fixed $h$. A final short interval handles the growing primes.
 
@@ -243,6 +245,6 @@ Thus one choice meets every prime demand. This proves the theorem.
 
 ## Scope
 
-The gain comes from selecting the multiple separately in each block using the other base's **conditional** score. This selection is compatible with all later refinements. No joint independence of different prime expansions of the target is assumed. The proof supplies neither a matching upper coefficient nor convergence of the normalized excess.
+The gain comes from selecting the multiple separately in each block using the other base's **conditional** score. This selection is compatible with all later refinements. No joint independence of different prime expansions of the target is assumed. The argument on this page alone supplies neither a matching upper coefficient nor convergence of the normalized excess. A different argument gives both asymptotics [for two factors](two-factors/README.md).
 
 [Source and verification notes](SOURCES.md) give related work and the finite checks. The argument is a written proof without independent review or Lean verification.

@@ -4,7 +4,7 @@
 
 [Erdős and Graham, *Old and New Problems and Results in Combinatorial Number Theory*, 1980, printed p. 77](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf#page=73) asks for a limit on the $x\log x$ summatory scale and an asymptotic on the $\log x$ scale for almost all integers below $x$. The [problem record](https://www.erdosproblems.com/400) separates these from the optimal pointwise upper bound. The [formal statement](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/400.lean) allows zero arguments. Replacing zero by one keeps the factorial and increases the excess, so this convention leaves the maximum unchanged.
 
-The two lower bounds here leave both asymptotic questions open. A typical limiting coefficient would also give the summatory coefficient by the pointwise logarithmic upper bound. The pointwise **lower** bound in part 2 of our theorem is a different assertion.
+The two general lower bounds leave both asymptotic questions open for $k\ge3$. The [two-factor argument](two-factors/README.md) treats both questions for $k=2$. A typical limiting coefficient would also give the summatory coefficient by the pointwise logarithmic upper bound. The pointwise **lower** bound in part 2 of our theorem is a different assertion.
 
 ## Closest earlier work checked on 11 December 2026
 
@@ -15,9 +15,23 @@ The two lower bounds here leave both asymptotic questions open. A typical limiti
 
 ## Scope of the search
 
-Searches used the problem number and URL, factorial divisibility, factorial excess, simultaneous digit sums, prime-power rarefaction, Korsky, Li, the arXiv identifier, and after finding Branch's work, the specific coefficients and pointwise lower-bound formulation. Also checked both branch catalogues and research paths, issues and PRs, arXiv and DataCite results, the Omega tracker, Principia Math material, Lee Marshall's releases and result paths, Mathlib and formal-library indexes, other public repository searches, the OpenAI manuscript index, Palomar, Hexagon, aiXiv and Erdős problem trackers. The searches located no proof of convergence. Some sources are indexes or snapshots. Broader OpenAlex searches were rate limited, its record for Li listed no forward citations, and the attempted citing-work query for Bloom and Croot failed. Semantic Scholar, the Ulam problem URL, direct Wikipedia access and social search gave limited or no coverage. This is a bounded priority check. A new paper, a different formulation or an unindexed source could change the comparison.
+Searches used the problem number and URL, factorial divisibility, factorial excess, simultaneous digit sums, prime-power rarefaction, Korsky, Li, the arXiv identifier, and after finding Branch's work, the specific coefficients and pointwise lower-bound formulation. Also checked both branch catalogues and research paths, issues and PRs, arXiv and DataCite results, the Omega tracker, Principia Math material, Lee Marshall's releases and result paths, Mathlib and formal-library indexes, other public repository searches, the OpenAI manuscript index, Palomar, Hexagon, aiXiv and Erdős problem trackers. The searches located no earlier proof of the two-factor convergence or of the general law. Some sources are indexes or snapshots. Broader OpenAlex searches were rate limited, its record for Li listed no forward citations, and the attempted citing-work query for Bloom and Croot failed. The Ulam problem URL, direct Wikipedia access and social search gave limited or no coverage. This is a bounded priority check. A new paper, a different formulation or an unindexed source could change the comparison.
 
-## Verification
+## Recheck of the two-factor case
+
+A further search on 11 December covered the exact typical upper coefficient, factorial products with excess, simultaneous digit conditions, sharp logarithmic asymptotics, the authors and the known numerical coefficients. The problem page still had 11 comments and zero proof claims. The indexed Semantic Scholar citations by arXiv identifier gave no citing paper for Li and four for Bloom–Croot. We checked Li and the following three papers.
+
+* [Erdős 728](https://arxiv.org/abs/2601.07421) allows the additional factorial of the excess on the right and seeks infinitely many triples. This does not give divisibility by the target factorial alone.
+* [Erdős 731](https://arxiv.org/abs/2606.29062) concerns the least nondivisor of the central binomial coefficient, with no maximization over the splitting variable.
+* [Ratio of sum of digits functions in two bases](https://arxiv.org/abs/2608.14241), Theorem 1.3, concerns individual integers realizing specified ratios of digit sums. That problem does not prescribe a typical target sum for two integers.
+
+[Carl Pomerance, *Remarks on the middle binomial coefficient*, Theorem 1](https://math.colgate.edu/~integers/aa47/aa47.pdf) is also relevant to Korsky's initial bound on the forum. The upper and lower estimates of Li, the mixed-digit constructions of Branch and the block method of Bloom and Croot are the closest comparisons found. The two-factor argument uses a conditional carry law and estimates the entropy of the Fourier coefficients of its square root. Its computation does not need the validity of the earlier lower bounds.
+
+## Verification of the two-factor proof
+
+Run the [ball arithmetic verifier](two-factors/verify.py) with Python and `python-flint==0.9.0`. The entire computation was run with assertions enabled and precision 240 bits. It gave a lower bound exceeding 0.33466 for (T3), an upper bound below 0.298556 for the coefficient in (E5) at 3 and an upper bound below 0.032186 at 5. The small-word cross-check compared 1,458 ternary and 1,250 quinary amplitudes with a direct Fourier transform from the word probabilities. This checks digit and transfer conventions. It is separate from the interval verification that the asymptotic proof uses.
+
+## Verification of the general lower bounds
 
 Run `python3 check.py` in this directory with assertions enabled. On 11 December 2026 the exact tests covered
 
