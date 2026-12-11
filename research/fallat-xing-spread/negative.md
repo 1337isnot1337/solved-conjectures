@@ -190,3 +190,17 @@ by the sum and sum of squares of the two extreme eigenvalues. Subtracting $`F(x)
 ```
 
 since $`w\le x-r`$. This eliminates the last pattern and proves the theorem.
+
+## Exact choice of the root in the cited face certificate
+
+For clarity, the floating point anchor calls in the external verifier can be dispensed with for the part used here. Take its normalized masses $`x,y,z>0`$ on the three groups of $`(2,1,0)`$. Write $`T`$ and $`e_2`$ for the trace and the second elementary symmetric function of the three quotient eigenvalues, $`\Gamma=T^2-3e_2`$, and $`D`$ for the cubic discriminant. The seven negative-parameter patches in Part 2 of the linked program certify, by rational Bernstein coefficients,
+
+```math
+W(W-\Gamma)^2-D\ge0
+```
+
+for the indicated choice $`W=F(nu)/n^2`$ with $`u=x,z`$ or $`x+z`$. This polynomial in $`W`$ is the product over the three squared gaps. To identify the largest one, it suffices to know $`W>\Gamma`$ since the polynomial strictly increases above $`\Gamma`$.
+
+In the interior $`-1<a<0`$ the quotient has negative determinant $`-\beta^2(1+a)xyz`$ and a positive diagonal entry. A repeated eigenvalue could only be the positive one. In that case the quotient is $`\lambda I-vv^T`$ with $`\lambda>0`$. Its three off-diagonal entries force $`v_1^2=-ax`$, so the first diagonal entry $`ax`$ gives $`\lambda=0`$, impossible. Thus $`D>0`$ and the certified inequality precludes $`W=\Gamma`$.
+
+Each patch at fixed $`a`$ has connected interior (linear inequalities in the masses). In the closure of patches 1, 2, 4a and 4b use $`x=0,z=M`$. There the selected $`W`$ is the squared spread of a single clique with a third eigenvalue zero strictly between its two extremes, giving $`W>\Gamma`$. For patches 3, 5a and 5b use $`z=0,x=M`$. At $`a=0`$ the latter point has $`\Gamma=(1-M)^2<W=4M`$, and the patches vary continuously with $`a`$ (equivalently use the unit-cube parametrizations in the certificate). Hence in each connected open patch $`W>\Gamma`$ throughout, with the squared-gap bound extending to the boundary by continuity. This supplies the root choice using just the exact part of the cited check.
