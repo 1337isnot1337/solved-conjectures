@@ -3,7 +3,7 @@
 from collections import Counter
 from fractions import Fraction
 from itertools import product
-from math import isqrt
+from math import factorial, isqrt
 
 
 def box(n, d):
@@ -85,9 +85,37 @@ def check_digits():
     return len(primes)
 
 
+def check_contour():
+    """Bound the elementary functions in the planar proof by rational series."""
+    q = Fraction
+    tail = q(5**31, factorial(31)) / (1 - q(5, 32))
+
+    def series(x, odd=0, hyperbolic=False):
+        assert 0 <= x <= 5
+        sign = 1 if hyperbolic else -1
+        return sum(sign**(j//2) * x**j / factorial(j) for j in range(odd, 31, 2))
+
+    k, delta = q("0.2172"), q("0.0028")
+    theta = q("4.5")
+    assert series(theta, odd=1) + tail < -theta*k
+    for x, low in [(q("0.4"), q("1.2")), (q(1), q("1.2")), (q("0.25"), q(9,16))]:
+        assert 1 - series(theta*x) - tail > low
+    height = q("4.8")
+    ch = series(height, hyperbolic=True)
+    assert 60 + tail < ch < 61 - tail
+    assert series(q("3.36"), hyperbolic=True) + tail < 15
+    assert series(q(1), odd=1, hyperbolic=True) + tail < 2
+    assert sum(height**j / factorial(j) for j in range(31)) > 100
+    assert (18**2 + 4*height**2)/15 < 28
+    assert 16**2 + height**2 < 280
+    assert 67*delta < min(k, q(118,280) - k)
+    assert max(q(4,25) + 19*delta, q(1,9) + 37*delta) < k
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Run without -O to enable assertions.")
+    check_contour()
     a = Fraction(1, 5)
     assert a**4 / (96 * (a*a + 128)) == Fraction(1, 7682400)
     assert (1 - Fraction(1, 4))**2 >= 2 * Fraction(1, 4)
