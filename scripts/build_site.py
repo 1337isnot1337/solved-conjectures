@@ -121,6 +121,7 @@ PARTIAL_CATEGORIES = {
     "frankl-generator-families": "Combinatorics",
     "lonely-runner-two-insertions": "Lonely runners",
     "erdos-gyarfas-abelian-covers": "Graph theory and discrete geometry",
+    "balan-jiang-factorization": "Matrix analysis",
     "hadamard-2396": "Combinatorics",
 }
 SOURCE_TITLES = {
@@ -140,6 +141,7 @@ STATUS_LABEL_SLUGS = {
     "Zhang’s uncountable triple rainbow problem": "zhang-uncountable-triple-rainbow",
     "Heinig’s Andrásfai bipartification conjecture": "heinig-andrasfai-bipartification",
     "Soukup’s complementary graph product problem": "soukup-complementary-graph-product",
+    "Balan–Jiang factorization constant": "balan-jiang-factorization",
     "Bourin’s crossed-Heinz common-shift theorem": "bourin-crossed-heinz",
     "Bourin’s crossed-Heinz partial theorems": "bourin-crossed-heinz",
     "Erdős’s arbitrary-cardinal bipartization conjecture": "erdos-arbitrary-cardinal-bipartization",

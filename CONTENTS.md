@@ -24,6 +24,7 @@ See the [working catalogue on `research`](https://github.com/1337isnot1337/solve
 
 ## Partial results on open problems
 
+- **The growth of the Balan–Jiang factorization constant.** For positive rank-one decompositions, the largest ratio of the optimal sum of squared vector ℓ₁ norms to the sum of the absolute matrix entries has exponent one. Diagonal scaling gives an upper bound of order $`n/\log^2 n`$. Sparse Gaussian matrices give lower bounds of order $`n^{1-\varepsilon}`$ for each fixed positive $`\varepsilon`$. [Written arguments and exact polynomial checks](results/balan-jiang-factorization/).
 - **Erdős’s triangle-free bipartization conjecture (partial).** The sharp weighted bound holds for all four Vega families and all homomorphic preimages, allowing arbitrary missing template edges. The full conjecture remains open. [Written proof and independent review](results/erdos-23-vega/).
 
 The [26 November theorem collection](docs/research-results/README.md) gives the proofs for five open Erdős problems and four other open conjectures, the separately reviewed resolutions, and the review status of the graphical zero-density extension.
