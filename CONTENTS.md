@@ -24,6 +24,8 @@ See the [working catalogue on `research`](https://github.com/1337isnot1337/solve
 
 ## Partial results on open problems
 
+- **Erdős and Graham’s odd-cycle Ramsey ratios (Erdős 554).** The [triangle construction](results/erdos-554-odd-cycle-ratios/triangle.md) raises the exponent in the multicolour lower bound from one third to one half up to a vanishing error. For every fixed odd cycle of length at least seven, its Ramsey number divided by the triangle Ramsey number tends to zero. The remaining case is the five-cycle. [Sources and checks](results/erdos-554-odd-cycle-ratios/).
+
 - **Erdős’s triangle-free bipartization conjecture (partial).** The sharp weighted bound holds for all four Vega families and all homomorphic preimages, allowing arbitrary missing template edges. The full conjecture remains open. [Written proof and independent review](results/erdos-23-vega/).
 
 The [26 November theorem collection](docs/research-results/README.md) gives the proofs for five open Erdős problems and four other open conjectures, the separately reviewed resolutions, and the review status of the graphical zero-density extension.

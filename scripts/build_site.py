@@ -111,6 +111,7 @@ UNRANKED_SUPPLEMENTS = {
 }
 SCOPE_LABELS = {"partial": "Partial result on an open problem", "supplement": "Unranked supplement"}
 PARTIAL_CATEGORIES = {
+    "erdos-554-odd-cycle-ratios": "Graph theory and discrete geometry",
     "erdos-36-minimum-overlap": "Number theory, packing and partitions",
     "circular-index-upper-half-remaining-deltas": "Graph theory and discrete geometry",
     "wild-number-complete-graphs": "Graph theory and discrete geometry",
@@ -343,6 +344,7 @@ STATUS_LABEL_SLUGS = {
     "Loneliness on a fixed hyperplane": "loneliness-on-a-hyperplane",
     "Graffiti.pc Conjecture 318": "graffiti-pc-318",
     "Li coefficient sign": "li-coefficient-sign",
+    "Erdős–Graham odd-cycle Ramsey ratios": "erdos-554-odd-cycle-ratios",
     "Frankl generating families": "frankl-generator-families",
     "Hadamard order-2396 automorphism obstruction": "hadamard-2396",
     "Hadamard order-2396 partial results": "hadamard-2396",
