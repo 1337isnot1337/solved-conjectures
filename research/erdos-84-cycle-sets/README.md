@@ -4,6 +4,16 @@
 
 **Status:** the lower-limit assertion $`f(n)/2^{n/2}\to\infty`$ remains open. The first assertion $`f(n)=o(2^n)`$ is [Verstraëte's theorem](https://mathweb.ucsd.edu/~jverstra/numcyc.pdf), strengthened by [Nenadov](https://arxiv.org/abs/2501.09904). [Botsford](https://zenodo.org/records/22966207) gives a constant-factor lower bound, not divergence. This note proves an exact obstruction for *all widths* of his zero-extra-vertex tile construction, including any final tile with the same terminal-path condition. It does not bound general cycle sets.
 
+## Boundary counts, 11 December 2026
+
+The [new proof](BOUNDARY.md) answers both parts of [Botsford's Question 10.3](https://zenodo.org/records/24356011/files/erdos_bound_paper.pdf#page=21), subject to review. All headers together give
+
+```math
+ \sum_{U,Z}2^{-\lambda j(U,Z)}\ll_\lambda 2^{3L/2}
+```
+
+for any fixed $`\lambda>0`$ with no restriction on path heights. Here $`j`$ is the minimum total pendant height. The proof controls the markers contributed by a sparse source set even on paths carrying many marks. It treats the counting questions in [issue 1405](https://github.com/1337isnot1337/solved-conjectures/issues/1405). The unrestricted Erdős–Faudree question is separate.
+
 ## The zero-cost theorem
 
 Let $`H`$ be a finite simple graph on $`2r+2`$ vertices with terminals $`s,t`$. Assume its set of odd lengths of simple $`s`$-to-$`t`$ paths is exactly $`\{2r+1\}`$. Define $`X=\{x:2x+1\text{ is an odd cycle length of }H\}`$ and $`Q=\{r+1-\ell/2:\ell\text{ is an even terminal path length}\}`$, as in Botsford §5.
