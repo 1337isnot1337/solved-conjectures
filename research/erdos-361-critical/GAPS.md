@@ -11,6 +11,8 @@ This supplement extends [Theorem B of the range proof](RANGE.md) in [Matijasevic
 
 Thus the finite residue recipe in Theorem B gives **all** the limit points for $`0<c\le1/7`$ and $`6/7\le c<1`$, including each endpoint. The extension uses two Apéry windows, one reading the last small element and the other reading the next element. If the first window has too many elements left over at its lower end, the second forces a gap. We then bound the mass on the far side of that gap using repeated sums. The finite inequalities below have [an exact rational certificate](gaps.py).
 
+The [sixth-band supplement](SIX.md) extends the formula to $x\ge6$.
+
 ## 1. Setup
 
 Only the upper bound for $`7\le k\le22`$ is new. Pass to a sequence violating it by a fixed margin, and use the transfer in [the integer proof, Section 3](PROOF.md) to get an additive monoid $S$ missing $t$. Throughout, positions and counts are divided by $N$. Write $f(z)$ for the limiting count through $z$ in $[0,1]$ and $\rho=f(1)$. These limits exist on a subsequence by the unit Lipschitz bound on normalized counts up to rounding. We may always pass to further subsequences to fix bounded data or take limits. Use the same letter for an integer cutoff in a subscript and its normalized limit when the meaning is clear.
