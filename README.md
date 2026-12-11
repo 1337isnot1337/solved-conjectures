@@ -141,6 +141,7 @@ This repository takes Anthropic's VP ≠ VNP theorem and its stated lower bounds
 
 This section is ordered by the significance of the partial contributions.
 
+- [Erdős’s distinct products problem at even orders](results/erdos-425-even-products/). For every even $`r\ge4`$ the error above the primes is $`O_r(n^{1/2+2/(3r)}/(\log n)^{3/2+2/r})`$, even when only disjoint equal-product sets are forbidden. The exponent sought in #425(ii) remains open.
 - [Erdős’s triangle-free bipartization conjecture](results/erdos-23-vega/). The sharp weighted bound holds for all four Vega families and all homomorphic preimages, allowing arbitrary missing template edges. The full conjecture remains open. [Independent review](results/erdos-23-vega/REVIEW.md)
 - [Blitvić–Kammoun–Steingrímsson packing cutoff question](results/blitvic-kammoun-steingrimsson-packing-cutoff/). No fixed number of occurrences determines all subsequent packing counts. Whether a small cutoff depending on pattern length suffices remains open.
 - [Erdős’s four-cycle threshold conjecture](results/erdos-85-four-cycle-threshold/). Regular candidates have large leave components and must differ from an affine polarity graph by a superlinear number of edge deletions in the plane order. The component-balance identities behind the first statement were proved earlier in [Walters et al.'s Lean development](https://github.com/rjwalters/lean-genius/blob/erdos85-paper-v1/proofs/Proofs/Erdos85BinarySquareRegularParity.lean).
