@@ -222,6 +222,7 @@ STATUS_LABEL_SLUGS = {
     "Parashar’s regular constituent conjecture": "parashar-gln-regular-principal-series",
     "Shiu’s harmonic denominator counting conjecture": "shiu-harmonic-denominators",
     "Hegyvári’s conjecture": "hegyvari-floor-doubling",
+    "Cilleruelo’s infinite quasi-sum-Sidon question": "cilleruelo-infinite-quasi-sidon",
     "Ma–Tang’s random subset-sum threshold conjecture": "ma-tang-random-subset-sums",
     "Féray’s conjugate-power word-measure conjectures": "feray-conjugate-power-word",
     "Xu–Zhou’s diameter–Laplacian conjecture": "xu-zhou-laplacian-diameter",
