@@ -4,13 +4,13 @@
 
 For $`A\subseteq\mathbb N`$ let $`r_A(n)`$ count ordered pairs of positive integers in $`A`$ with sum $`n`$, including the diagonal. [Ruzsa (1989), printed pp. 77–78, (2.13) and Problem 2.8](https://www.imo.universite-paris-saclay.fr/media/filer_public/9e/65/9e659f35-dad7-4d8c-9e10-ab5b06125011/groupe-de-travail-en-theorie-analytique-et-elementaire-des-nombres_1987-1988.pdf#page=76) asks whether two-sided stability is possible at a smaller order of magnitude than the logarithm. He gives the logarithm divided by its iterated logarithm as a specific scale and suggests a negative answer.
 
-The target here is **one set** satisfying
+The candidate proof gives **one set** satisfying
 
 ```math
 r_A(n)\asymp\frac{\log n}{(\log\log n)^{1/100}}
 ```
 
-at every sufficiently large integer. This would give stability at a strictly smaller order. It would leave [the particular rate with exponent one](https://github.com/1337isnot1337/solved-conjectures/issues/1533), the [positive logarithmic limit](https://github.com/1337isnot1337/solved-conjectures/issues/1382) and the [Erdős–Turán conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/379) open.
+at every sufficiently large integer. The [parameter extension](rates.md) would allow **any fixed exponent strictly between zero and one half**, with the set allowed to depend on the exponent. Either result would give stability at a strictly smaller order. It would leave [the particular rate with exponent one](https://github.com/1337isnot1337/solved-conjectures/issues/1533), the [positive logarithmic limit](https://github.com/1337isnot1337/solved-conjectures/issues/1382) and the [Erdős–Turán conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/379) open.
 
 ## Argument
 
@@ -18,6 +18,7 @@ at every sufficiently large integer. This would give stability at a strictly sma
 2. [Random matrix bounds and the distant past](ranks.md).
 3. [Nearby pairs](near.md) and [counting all their graphs](lists.md).
 4. [Intermediate gaps](middle.md) and [the probability argument and conclusion](proof.md).
+5. [The range of exponents](rates.md).
 
 ## Starting point
 

@@ -24,7 +24,7 @@ representations of $`(a,b)`$. The sum of the error terms is bounded in absolute 
  \sum_r\left|\sum_{i+j=r}\chi((\tau+i)(\tau+j))\right|.
 ```
 
-Over all $`\tau`$ its mean square is $`O(s^3+s^4/\sqrt q)`$. Indeed apply Cauchy–Schwarz over at most $`2s`$ values of $`r`$ and expand. The $`O(s^2)`$ identical or reversed pairs contribute at most one each to the inner averages. For the other $`O(s^3)`$ terms the four shifts are distinct by the equality of pair sums. The quadratic-character Weil bound gives $`O(1/\sqrt q)`$ for each average. Deleting the $`O(s)`$ forbidden translates still permits the required choice. Removing labelled zeros costs at most $`2s`$ at a nonzero target. For zero, nonopposite denominators force both horizontal coordinates to vanish.
+Over all $`\tau`$ its mean square is $`O(s^3+s^4/\sqrt q)`$. Indeed apply Cauchy–Schwarz over at most $`2s`$ values of $`r`$ and expand. Write the two pairs as $`(i,j)`$ and $`(k,l)`$. Bound a term trivially by one if they agree up to order, or if either pair is diagonal. This accounts for $`O(s^2)`$ terms in all. For instance, if $`i=j`$, then choosing $`i,k`$ fixes $`l=2i-k`$. In the remaining $`O(s^3)`$ terms the four shifts are distinct, since the two pairs have equal sums and any common entry would force agreement up to order. The quadratic-character Weil bound gives $`O(1/\sqrt q)`$ for each average. Deleting the $`O(s)`$ forbidden translates still permits the required choice. Removing labelled zeros costs at most $`2s`$ at a nonzero target. For zero, nonopposite denominators force both horizontal coordinates to vanish.
 
 For the auxiliary set modulo $`\sigma^2`$, the same construction with $`e=1`$ and a sufficiently large **fixed** $`s`$ covers the plane after adding the origin, with bounded counts. Encode $`(a,b)`$ by $`[a]_\sigma+\sigma[b]_\sigma`$. Take both the image and its translate by $`-\sigma`$. The carry from the first digit is either zero or one, so the resulting set covers the cyclic group by sums. Guessing the two translates and the carry bounds the counts by eight times the plane bound. This is the finite carry correction used in [Astronage, Section 5](https://hexagonmath.org/pdf/2612.00888v1#page=6).
 
@@ -58,9 +58,26 @@ The vectors $`v_p`$ can be fixed with the following property. Use any pair of st
 
 The bound also holds for arbitrary translates on the torus. Here the interval is within the legal row range, of length at most $`2R_{\min}`$ for the adjacent stages being considered.
 
-Indeed take independent uniform entries of $`v_p`$. For a nonzero integer frequency vector with coordinates bounded in magnitude by $`M=\lceil\exp(4d^2)\rceil`$, the mean squared modulus of the character sum on the progression equals its length. For distinct indices the expectation of the mixed term is zero by averaging one nonzero frequency over the corresponding prime. The progression length and the full row modulus are smaller than that prime. For a maximal partial-sum estimate, test only a grid with step $`\max(1,\lfloor R_{\min}\exp(-d^3)\rfloor)`$ **in the progression index**. There are $`\exp(O(d^3))`$ tests including frequencies, lengths, exponents, phases and the powers of two used for the rows during the lifetimes. By the second moment bound, with failure probability at most $`\exp(O(d^3))/R_{\min}`$ all tested sums have modulus at most $`R_{\min}\exp(-d^3)`$. The same bound up to a constant then holds for arbitrary subintervals. The Erdős–Turán–Koksma inequality in dimension $`O(d)`$, with cutoff $`M`$, gives the assertion. Indeed the sum of frequency weights times the dimensional factor is at most $`(C\log(2M))^{O(d)}`$. Splitting translates at the edges of the torus costs at most $`2^{O(d)}`$.
+Here is a version of the estimate that also allows faster growth of $`d`$. Write $`T=\exp(d^2)`$ for now. We use only $`T=j^{o(1)}`$, $`\log T\gg d\log d`$ with ratio tending to infinity, and $`\log\log T=O(\log d)`$. In the estimates for an epoch use the largest value of $`T`$ there and in its two neighbors.
 
-These probability estimates are summable over the geometric epochs of the schedule, since $`R_{\min}`$ has the order of the epoch index measured in stages, which grows geometrically. Throughout we can discard finitely many initial stages.
+Take independent uniform entries of $`v_p`$. Use the Erdős–Turán–Koksma inequality in dimension $`m=O(d)`$ with cutoff $`F=\lceil T^4\rceil`$. For a contiguous portion $`I`$ of one progression and $`u_i`$ its points, the unnormalized error on a box is at most
+
+```math
+ C^m\left(
+ \frac{|I|}{F}+\sum_{0\lt\|\nu\|_\infty\le F}
+ \frac{\left|\sum_{i\in I}\exp(2\pi\mathrm i\,\nu\cdot u_i)\right|}
+ {\prod_{a=1}^m\max(1,|\nu_a|)}\right).
+```
+
+For each such frequency the mean squared modulus of the character sum equals $`|I|`$. For distinct indices the mixed term has mean zero by averaging one nonzero frequency over its prime. Both $`F`$ and the row ranges are smaller than that prime. By Cauchy–Schwarz and the sum of the weights, the expected value of the second term including its dimensional factor is at most
+
+```math
+ \sqrt{|I|}\,(C'\log(2F))^m=\sqrt{|I|}\exp(O(d\log d)).
+```
+
+We bound the **sum** before applying Markov's inequality. For each progression starting in the legal row range, test prefixes from its first term on a grid of step $`\max(1,\lfloor R_{\min}/T^3\rfloor)`$ in the progression index. Here one progression is a whole residue class in the row range. There are $`j^{o(1)}`$ tests per epoch. Indeed there are boundedly many choices of primes and row powers in adjacent epochs, polynomially many exponents and phase classes in $`d`$, and $`O(T^3)`$ grid points per class. The matrix values, partitions, target sums, boxes and translates require no additional tests. With failure probability at most $`j^{-1/2+o(1)}`$ the second term is at most $`R_{\min}/T^2`$ on the grid. The first term is smaller. Extending to all prefixes costs $`O(R_{\min}/T^3)`$ in absolute counting error. Take differences for subintervals and split translated boxes at the edges of the torus at cost at most $`2^m`$. This proves the displayed claim since $`2^m=o(T)`$.
+
+These failure bounds are summable over the epochs, whose left endpoints grow geometrically. We can discard finitely many initial stages.
 
 ## 5. From vectors to raw residues
 
