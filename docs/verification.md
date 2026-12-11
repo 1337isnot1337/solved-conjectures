@@ -87,6 +87,10 @@ Run `python3 results/shiu-harmonic-denominators/check_example.py` to reproduce S
 
 Run `python3 -I -O -B results/erdos-36-minimum-overlap/verify.py` for the pinned prefix certificate and step-profile checks. The convergence and error estimate follow from the [written proof](../results/erdos-36-minimum-overlap/PROOF.md). [Review and data attribution](../results/erdos-36-minimum-overlap/REVIEW.md)
 
+## Erdős’s edge-distance problem
+
+Read the [limit theorem](../results/erdos-934-line-diameter/LIMIT.md), [spectral proof](../results/erdos-934-line-diameter/GAP.md) and [marked-edge extension](../results/erdos-934-line-diameter/MARKED.md). The [audit](../results/erdos-934-line-diameter/SOURCES.md) lists the commands for reproducing the finite product, exact moment and edge-marking checks. They supplement the written arguments.
+
 ## Erdős’s triangle-free bipartization conjecture (Vega partial theorem)
 
 Read the [written proof](../results/erdos-23-vega/PROOF.md) and [independent mathematical review](../results/erdos-23-vega/REVIEW.md). Run `python3 results/erdos-23-vega/verify.py` for exact scalar checks. No graph-order search or Lean formalization is used.

@@ -251,6 +251,11 @@ jobs:
           python3 results/byrne-tait-odd-sidon/verify.py
           python3 results/blitvic-kammoun-steingrimsson-packing-cutoff/check.py
           python3 results/erdos-85-four-cycle-threshold/check_affine_paths.py
+      - name: Check the edge-distance product, walk estimates and marked-edge counts
+        run: |
+          python3 -B results/erdos-934-line-diameter/check.py
+          python3 -B results/erdos-934-line-diameter/check_gap.py
+          python3 -B results/erdos-934-line-diameter/check_marked.py
       - name: Check the minimum-overlap window and prefix estimates
         run: python3 -I -O -B results/erdos-36-minimum-overlap/verify.py
       - name: Check the big-descent Schur expansion

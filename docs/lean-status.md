@@ -82,6 +82,10 @@ The high-rank theorem, both dimension-independent endpoint intervals, the all-ra
 
 The mixed-hole stability criterion and the local $`A_{24}`$ expansion have written proofs and no Lean formalization. Rational enumeration verifies the two Leech coefficients. [Supplement and checks](research-results/leech-cold-spots-asymptotics/MIXED-HOLES-REVIEW.md)
 
+## Erdős’s edge-distance problem
+
+The [limit formula and upper bounds](../results/erdos-934-line-diameter/) have written proofs with supplementary finite checks. There is no Lean formalization. These are partial results on Erdős problem 934.
+
 ## Pattern packing and four-cycle partial results
 
 The [packing cutoff construction](../results/blitvic-kammoun-steingrimsson-packing-cutoff/) and [four-cycle regularity obstructions](../results/erdos-85-four-cycle-threshold/) have written proofs and exact checks. No formalization is registered for either package.
