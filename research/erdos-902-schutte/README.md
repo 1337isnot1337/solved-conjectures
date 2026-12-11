@@ -1,8 +1,25 @@
-# Schütte’s tournament problem and binary reversals
+# Schütte’s tournament problem
 
-[Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1428) · [Proof](RANK.md) · [Finite checks](check.py)
+[Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1428) · [Lower bound](ENTROPY.md) · [Reversal rank](RANK.md) · [Rank checks](check.py)
 
 For [Erdős problem 902](https://www.erdosproblems.com/902), let $`f(k)`$ be the smallest order of a tournament with property $`S_k`$. This property requires that every $`k`$ vertices have a common dominator, a vertex beating them all. Equivalently the domination number is greater than $`k`$. The problem asks for the order of growth of $`f(k)`$.
+
+## Two-round lower bound
+
+The [entropy argument](ENTROPY.md) gives
+
+```math
+ \liminf_{k\to\infty}\frac{f(k)}{k2^k}\ge 0.771 .
+```
+
+The corresponding coefficient for the sum of the two side sizes in
+the bipartite version is at least 1.542. The argument compares the
+information used by two successive covering choices. The
+[rational checks](check_entropy.py) certify the numerical inequalities.
+This improves the lower coefficient in Mukunda's paper below. The gap
+in order of growth remains open.
+
+## Earlier obstruction for binary reversals
 
 **Partial result.** Start from any linear order. Encode the pairs reversed from that order by a symmetric binary matrix, with an arbitrary diagonal. If the result has property $`S_k`$, the matrix has binary rank at least
 
