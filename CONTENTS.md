@@ -26,6 +26,8 @@ See the [working catalogue on `research`](https://github.com/1337isnot1337/solve
 
 - **Erdős’s triangle-free bipartization conjecture (partial).** The sharp weighted bound holds for all four Vega families and all homomorphic preimages, allowing arbitrary missing template edges. The full conjecture remains open. [Written proof and independent review](results/erdos-23-vega/).
 
+- **Mubayi’s non-jump interval question (partial).** A five-uniform construction gives an interval of ordinary Turán densities starting at the first positive value, with a common relative width for all uniformities at least five. This lowers the previous initial-interval threshold from ten to five. [Proof](results/mubayi-initial-interval/)
+
 The [26 November theorem collection](docs/research-results/README.md) gives the proofs for five open Erdős problems and four other open conjectures, the separately reviewed resolutions, and the review status of the graphical zero-density extension.
 
 - **Blitvić–Kammoun–Steingrímsson packing cutoff question.** No fixed number of occurrences determines all subsequent packing counts. [Proof and remaining length-dependent question](results/blitvic-kammoun-steingrimsson-packing-cutoff/).
