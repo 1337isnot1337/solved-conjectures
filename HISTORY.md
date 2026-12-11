@@ -1,8 +1,8 @@
 # History
 
-## 11 December 2026 — Local Ramsey thresholds
+## 11 December 2026 — The fixed-power question for locally Ramsey graphs
 
-[Four-way merging](results/erdos-805-local-ramsey/) lowers the upper coefficient for the Erdős–Hajnal local Ramsey threshold from $`9/2`$ to $`65/24`$. A second merging argument matches the one-sided lower order for the largest homogeneous set while satisfying both local requirements. This partial result leaves the Alon–Bucić–Sudakov fixed-power question open.
+A [minimax and relative entropy argument](results/erdos-805-local-ramsey/LOWER.md) shows that every fixed power of the logarithm fails as a local Ramsey threshold. This answers Alon, Bucić and Sudakov's question and the earlier power-100 case of Alon and Sudakov. Balogh, Bucić, Luo and Methuku already resolved the cubic case. [Four-way merging](results/erdos-805-local-ramsey/PROOF.md) lowers the upper coefficient from $`9/2`$ to $`65/24`$ and a separate merging estimate gives the optimal order of the largest homogeneous set over a range of thresholds.
 
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 

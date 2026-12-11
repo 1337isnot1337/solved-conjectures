@@ -1,9 +1,6 @@
 # Four-way merging for locally Ramsey graphs
 
-**Written proof, 11 December 2026.** This is a partial result on
-[Erdős #805](https://www.erdosproblems.com/805). The question about every
-fixed power of the logarithm remains open here. See the
-[source and scope notes](REVIEW.md).
+**Upper bounds, 11 December 2026.** The [lower bound](LOWER.md) resolves the fixed-power question for [locally Ramsey graphs](README.md). This part treats constructions and the size of the largest homogeneous set. See the [source and scope notes](REVIEW.md).
 
 ## Results
 

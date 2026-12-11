@@ -25,7 +25,6 @@ See the [working catalogue on `research`](https://github.com/1337isnot1337/solve
 ## Partial results on open problems
 
 - **Erdős’s triangle-free bipartization conjecture (partial).** The sharp weighted bound holds for all four Vega families and all homomorphic preimages, allowing arbitrary missing template edges. The full conjecture remains open. [Written proof and independent review](results/erdos-23-vega/).
-- **Erdős–Hajnal local Ramsey thresholds (partial).** Put $`T=\lceil\log_2 n\rceil`$ and $`L=\log_2 T`$. Given any fixed positive $`\varepsilon`$, for $`2^{(65/24+\varepsilon)L^2}\le m\le n`$ one can force a clique and an independent set of order $T$ in every $m$ vertices and keep the largest homogeneous set of optimal order $`T^2/\log_2 m`$. The fixed-power question remains open. [Proof](results/erdos-805-local-ramsey/PROOF.md) · [Audit](results/erdos-805-local-ramsey/REVIEW.md)
 
 The [26 November theorem collection](docs/research-results/README.md) gives the proofs for five open Erdős problems and four other open conjectures, the separately reviewed resolutions, and the review status of the graphical zero-density extension.
 
@@ -141,6 +140,12 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
 | [Parashar’s regular constituent conjecture](results/parashar-gln-regular-principal-series/) | For every $`n\ge2`$, every $`\ell\ge2`$, every finite commutative local principal ideal ring $`\mathcal{O}_\ell`$, and every torus character $`\chi`$, the principal series representation $`\mathop{\mathrm{Ind}}_B^{\mathrm{GL}_n(\mathcal{O}_\ell)}(\chi)`$ contains a unique irreducible regular constituent, with multiplicity one and an explicit closed-form dimension. | ⬜ Not formalized | [Proof](results/parashar-gln-regular-principal-series/PROOF.md) · [Independent review and prior art](results/parashar-gln-regular-principal-series/REVIEW.md) · [Exact verifier](results/parashar-gln-regular-principal-series/verify.py) |
+
+## Local Ramsey graphs
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Alon–Bucić–Sudakov’s fixed-power conjecture for locally Ramsey graphs](results/erdos-805-local-ramsey/) | For $`r=\lceil\log_2 n\rceil`$, the least threshold forcing both cliques and independent sets of order $r$ in every subset of that size in some graph grows faster than every fixed power of $`\log n`$. The logarithm of the threshold is at least $`(\log r)^{3/2}/(32\sqrt{\log\log r})`$. The construction also improves the upper coefficient and controls global homogeneous sets. | ⬜ Not formalized | [Lower bound](results/erdos-805-local-ramsey/LOWER.md) · [Upper bound](results/erdos-805-local-ramsey/PROOF.md) · [Audit](results/erdos-805-local-ramsey/REVIEW.md) · [Checks](results/erdos-805-local-ramsey/check.py) |
 
 ## Dense color-critical graphs
 
