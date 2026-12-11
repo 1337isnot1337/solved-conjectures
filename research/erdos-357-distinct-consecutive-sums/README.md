@@ -16,6 +16,16 @@ In particular $`f(N)/\sqrt N`$ tends to infinity. This answers the boundedness q
 
 [Source comparison, proof audit and finite checks](lower-review.md) · [Check the configuration reduction](check_lower.py). Written proof with a self-check. There has been no independent review or Lean verification.
 
+## An infinite sequence below quadratic growth
+
+The [block construction](all-scales.md) and its [window estimates](windows.md) give a single infinite sequence satisfying
+
+```math
+a_n\ll\frac{n^2\log\log n}{\log n}
+```
+
+at every sufficiently large index. Within each block, randomly thinned lists control overlaps of old differences at the next stage. Across recent blocks, congruences distinguish the newest difference from all earlier differences. Any fixed valid prefix can be prescribed. This is a written research proof under self-review. The first [publication PR](https://github.com/1337isnot1337/solved-conjectures/pull/1403) concerns the preceding finite and infinite results.
+
 ## One sequence with quadratic terms
 
 The [infinite construction using cubic marks](quadratic.md) proves, with one absolute $`c>0`$, that every prescribed valid finite prefix has an extension with
