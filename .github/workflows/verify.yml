@@ -305,6 +305,8 @@ jobs:
         run: python3 results/mcnamara-steingrimsson-rank-unimodality/verify.py
       - name: Certify the two stable Waring-gap symmetry defects
         run: python3 results/benfield-lippard-waring-gap-symmetry/check.py
+      - name: Check random-sumset witnesses and gap identities
+        run: python3 -I -B results/random-sumset-progressions/check_witnesses.py
       - name: Check Burstein’s Ferrers-board mismatch on short suffixes
         run: python3 results/burstein-descent-top-shape-wilf/check.py
       - name: Certify the finite Rossi permutohedron sign grids
