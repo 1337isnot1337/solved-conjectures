@@ -10,6 +10,10 @@ near one. There is no independent review, Lean verification, or
 priority claim.
 [Tracking issue #359](https://github.com/1337isnot1337/solved-conjectures/issues/359).
 
+## Counting at a small measure or a large binary atom
+
+The [height-sensitive count](counting-polynomials-of-small-log-mahler-measure.md) bounds the number of integer polynomials through a given degree and log Mahler measure. Its finite-field corollary bounds the number of high-order multipliers with a large binary atom at every sufficiently large prime. The implied growth exponent depends on the size of the family of multipliers.
+
 ## The target and earlier work
 
 For a nonzero integer polynomial $`P=a\prod_j(z-\beta_j)`$,
