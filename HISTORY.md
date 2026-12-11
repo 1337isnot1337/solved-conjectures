@@ -1,5 +1,9 @@
 # History
 
+## 11 December 2026 — The factorial excess for two factors
+
+[The two-factor case of Erdős and Graham’s question](results/erdos-400-factorial-excess/) has typical and mean coefficient $1/\log 2$. The computer-assisted argument combines a binary construction with entropy bounds for Fourier coefficients in bases 3 and 5. There are also lower bounds for every fixed number of factors. The asymptotics for general $k$ remain open.
+
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
