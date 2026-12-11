@@ -1,6 +1,6 @@
 # Chung–Erdős–Graham covering products
 
-Research on [#1255](https://github.com/1337isnot1337/solved-conjectures/issues/1255) and [#1258](https://github.com/1337isnot1337/solved-conjectures/issues/1258). These are working proofs awaiting independent review. The [induction on matching size](all-matchings.md) gives the exact maximum at fixed τ for h ≥ 2. The case h = 1 and the full extremal classification remain to be treated.
+Research on [#1255](https://github.com/1337isnot1337/solved-conjectures/issues/1255) and [#1258](https://github.com/1337isnot1337/solved-conjectures/issues/1258). These are working proofs awaiting independent review. The arguments below give the minimum and a candidate formula for the maximum, including a forbidden-configuration description of equality. The only outstanding product comparison is at **n = 16 and r = 9**.
 
 ## Question and scope
 
@@ -60,3 +60,20 @@ for some a in I. Give X all such colours a. Every colour occurs because no verte
 If U has at least 2d+1 points, two d-sets differing by one replacement have a common disjoint partner. All d-sets then have the same colour, a contradiction.
 
 If U has exactly 2d points, complementary d-sets have the same colour. Choose two d-sets differing by one replacement and of different colours, which exist because one can go from any d-set to any other by successive replacements. The first and the complement of the second meet in a singleton. From a third colour choose a d-set missing that point, using complementation if needed. Complete this choice to one d-set of every colour. Their h+1 blocks have empty intersection both inside I and outside it. This contradicts ρ = h+2 and proves the exclusion.
+
+## Maximum product and extremizers
+
+For each k from 1 through n−r+1 put q = ⌈k/r⌉, d = k−(q−1)r−1 and h = n−k−r+1. Associate a number b to k by the following rules.
+
+1. For h = 0 take b = ⌈n/r⌉.
+2. For h ≥ 1 start with b = q+h.
+3. For h = 1 increase b by one if d = r−1, or if q = 1 and the pair (n,k) is one of (7,3), (11,5), (13,6), (15,7).
+
+Outside (n,r) = (16,9), the proposed answer is the largest kb in this list. All listed products are attainable. The [matching induction](all-matchings.md) proves the bound when h ≥ 2. The [competitive cases](boundary.md) and [finite certificates](finite.md) settle the product comparison at h = 1 apart from the outstanding pair. A smaller product is allowed to have a non-sharp conditional bound in this list only when even the higher value is strictly below the maximum. At (16,9) the maximum is 21 if a nontrivial intersecting family of seven-sets covers every six-set on 16 points, and 20 otherwise.
+
+Here is a uniform structural test for all ties, using only containment and disjointness. Retain each pair k,b attaining the largest product. A system without isolates is extremal if and only if it passes the following two tests for one retained pair.
+
+- Every set of n−k+1 points contains an edge.
+- Form the family of all sets of size at least two contained in an edge. It must contain no disjoint collection with sum of (size minus one) equal to n−b+1. Equivalently, for every partition of n−b+1 into parts between 1 and r−1, forbid the matching whose sizes are those parts increased by one.
+
+Indeed the first test says τ ≥ k. A forbidden matching in the second test can be enlarged part by part to original edges, covering any unused points individually, for a total of at most b−1 edges. Conversely an edge cover of size at most b−1 partitions the points by assigning each to a covering edge. Discard empty parts and singletons. The sum of (size minus one) is at least n−b+1, so shrinking parts and dropping singletons yields the forbidden matching. Passing both tests forces the maximum product, and an extremizer must occur at a retained pair by the upper bounds including ties.

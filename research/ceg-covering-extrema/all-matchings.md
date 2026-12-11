@@ -4,7 +4,7 @@ Use the [notation and one-unit interval](README.md). In particular n = qr+d+h an
 
 **Theorem.** For h ≥ 2 the greatest possible ρ at prescribed τ is q+h.
 
-The complete core construction attains it. It suffices to rule out ρ = q+h+1 when d ≥ 1. Call this equality exceptional. We induct on q. The [block argument](README.md#excluding-the-exceptional-case-when-q--1-and-h--2) proves the case q = 1.
+The complete core construction attains it. It suffices to rule out ρ = q+h+1 when d ≥ 1. Call this equality exceptional. We induct on q. The [block argument](README.md) proves the case q = 1.
 
 Two points are neighbours if some edge contains both. A point is universal if it is a neighbour of every other point. We use these terms within a specified hypergraph. A pair having no common edge in an induced hypergraph may have one in the original hypergraph.
 
