@@ -1,5 +1,9 @@
 # History
 
+## 11 December 2026 — Minimal bases of orders four and five
+
+The [new construction](results/erdos-nathanson-simultaneous-orders/) yields a Sidon basis of order four for which deleting any nonempty finite subset gives least order six. The proof works with the same increase of two for all initial orders at least four. It uses a residue refinement of Pilatte’s three-summand construction. The [source record](results/erdos-nathanson-simultaneous-orders/REVIEW.md) credits the earlier order-five argument for the general existence question of Erdős and Nathanson.
+
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
