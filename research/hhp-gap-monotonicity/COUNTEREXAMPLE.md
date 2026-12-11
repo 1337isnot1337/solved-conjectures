@@ -26,7 +26,8 @@ For each index $`i`$ in the table let $`X_i`$ be the set of nonnegative integers
 | 3 | 0, 4, 6 | 4, 0, 6 |
 | 4 | 0, 7 | 5, 8, 9 |
 | 5 | 0, 2, 5, 7 | 4, 8, 9 |
-| 6, 7 | 0, 1, 8 | 2, 1, 8 |
+| 6 | 0, 1, 8 | 2, 1, 9 |
+| 7 | 0, 1, 8 | 2, 1, 8 |
 | 8, 9 | 0, 1, 11 | 3, 6, 7 |
 
 Put $`T_i=\sum_{j\in J_i}D_j`$ using ordinary sumsets. Here are the sums for checking the table. Ranges are inclusive.
