@@ -147,6 +147,12 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 | --- | --- | --- | --- |
 | [Erdős’s nine-color critical graph conjecture](results/erdos-917-critical-graphs/) | The maximum edge count in an n-vertex 9-critical graph has lower coefficient 2/5, exceeding the predicted 1/3. The construction works for every fixed k ≥ 7. The six-color problem remains separate. | ⬜ Not formalized | [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Sources and checks](results/erdos-917-critical-graphs/REVIEW.md) |
 
+## Grünbaum colorings of even triangulations
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Kotrbčík et al.’s double-torus coloring question](results/grunbaum-even-double-torus/) | At representativity two the smallest uncolorable even double torus has 18 triangles and is unique. The minimum sizes are determined on every closed surface. Parallel edges are allowed. | ⬜ Not formalized | [Example](results/grunbaum-even-double-torus/README.md) · [Minimum proof](results/grunbaum-even-double-torus/MINIMA.md) · [Computer-assisted classification](results/grunbaum-even-double-torus/MAPS.md) · [Review](results/grunbaum-even-double-torus/EVEN-AUDIT.md) |
+
 ## Erdős–Selfridge binomial coefficients
 
 | Result | Scope | Lean status | Evidence |

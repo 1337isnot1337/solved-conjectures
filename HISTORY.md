@@ -1,5 +1,9 @@
 # History
 
+## 11 December 2026 — Even triangulations without a Grünbaum coloring
+
+The [double-torus entry of Table 1 in Kotrbčík et al.](results/grunbaum-even-double-torus/) has a negative answer at representativity two. A seven-vertex example with 18 triangles is unique at the minimum. A [reduction](results/grunbaum-even-double-torus/MINIMA.md) and [finite map enumeration](results/grunbaum-even-double-torus/MAPS.md) give the minimum sizes for every closed surface. Parallel edges are allowed. The simple double-torus case remains open.
+
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
