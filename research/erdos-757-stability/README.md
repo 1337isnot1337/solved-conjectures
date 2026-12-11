@@ -11,10 +11,10 @@ Suppose every four points of a finite set of reals determine at least five dista
 The [hand proof](UNIFORM.md) gives the candidate bound
 
 ```math
-h\ge\left(\frac8{15}+\frac1{1965600}\right)N.
+h\ge\left(\frac8{15}+\frac1{104640}\right)N.
 ```
 
-The key step is to forbid a ball of radius five consisting entirely of cubic points in a smallest counterexample. Three simultaneous deletions handle claws, and small local covers rule out the remaining shapes. This is a lower bound only.
+The key step is to forbid a ball of radius four consisting entirely of cubic points in a smallest counterexample. Three simultaneous deletions handle claws, and small local covers rule out the remaining shapes. The [local check](check_local.py) independently enumerates the neighborhood table and checks the inequalities for the deletion steps. The improved layer count uses the parallel common-neighbor work linked in the proof. This is a lower bound only.
 
 ## Earlier claw count
 

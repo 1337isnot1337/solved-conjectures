@@ -74,30 +74,70 @@ def classify():
     print("No internal triple here or at neighbors: two triangles")
 
 
+# Maximize the deletion bounds at the upper endpoint of the eta interval.
+ETA = Fraction(1, 16)
+A, B, C, P, LIGHT = 105 - ETA, 119, 49, 480, 160
+D = P - A - 3 * B
+
+
+def possible(parent, paid, points, edges, ends, strict=True):
+    """All (components, heavy, isolates) satisfying the two necessary bounds."""
+    cases = set()
+    for k in range(ends + 1):
+        for h in range(k + 1):
+            for i in range(ends + 1):
+                if 2 * k - h + i > ends:
+                    continue
+                upper = parent + P * paid - A * (points + i) - B * edges + C * (k - 1)
+                if upper > LIGHT * h or (not strict and upper == LIGHT * h):
+                    cases.add((k, h, i))
+    return cases
+
+
+def require(condition, label):
+    if not condition:
+        raise ValueError(label)
+
+
+def deletion_tests():
+    require(B - 2 * C == 21 and A + B - C > LIGHT, "single edge and availability")
+    require(P - A - C - 5 * (B - C) < 0 and B > C, "all degrees >= 5")
+    require(possible(0, 1, 1, 4, 8) == {(4, 0, 0)}, "degree four")
+    require(possible(D, 1, 1, 3, 6, strict=False) == {(k, 0, 0) for k in (1, 2, 3)},
+            "cubic deletion")
+    require(all(i == 0 for _, _, i in possible(21, 1, 1, 3, 6)), "cubic next to leaf")
+    require(21 + P - 3 * A - 2 * B + C < 0, "two leaves")
+    for edges, ends in ((3, 5), (4, 8)):
+        require(not possible(36, 1, 2, edges, ends), "incompatible pair")
+    # The replacement estimate is exactly 21 - 2 eta for all positive eta.
+    require(D + 3 * A + B + C - P == 21 - 2 * ETA,
+            "replacement")
+    require(P - 2 * A - 2 * B >= 32 and D + C - 32 < 36, "private pair")
+    require(B - C > 36 and 36 - (B - 2 * C) < 32, "redundant edge")
+    # Initially the three deletions can leave at most 7-i components.
+    allowed = {(i, k) for i in range(1, 7) for k in range(8 - i)
+               if 3 * D + C * (k - 1) - A * i > 0}
+    require(allowed == {(1, 3), (1, 4), (1, 5), (1, 6), (2, 5)}, "claw counts")
+    require(3 * D + 4 * C - A < 146 < LIGHT, "claw lightness")
+    require(3 * D + 2 * C - A < 48 < 2 * 32, "three components")
+    require(48 + 3 * A + 4 * B - 2 * P < 0, "two full members")
+    print("Deletion, replacement and claw bounds passed")
+
+
 def cover_cases():
-    eta = Fraction(1, 32760)
-    a, c = 13 - eta, Fraction(25, 4)
     for paid, edges in ((3, range(7, 10)), (4, [10]), (5, range(12, 15))):
-        possible = []
-        points = 2 * paid
+        cases = set()
         for e in edges:
-            terminals = 3 * (e - points)
-            for k in range(terminals + 1):
-                for h in range(k + 1):
-                    for i in range(terminals + 1):
-                        if 2 * k - h + i > terminals:
-                            continue
-                        upper = 60 * paid - a * (points + i) - 15 * e + c * (k - 1)
-                        if upper > 20 * h:
-                            possible.append((e, k, h, i))
-                            if upper > 20 * h + 60:
-                                raise ValueError("smaller drop not excluded")
-        expected = [(12, 3, 0, 0)] if paid == 5 else []
-        if possible != expected:
-            raise ValueError((paid, possible))
-        print(f"{paid} covering {paid}: possible (edges, components, heavy, isolates) = {possible}")
+            t = 2 * paid
+            ends = 3 * (e - t)
+            cases.update((e, *case) for case in possible(0, paid, t, e, ends))
+            require(not possible(0, paid - 1, t, e, ends), "smaller drop")
+        expected = {(12, 3, 0, 0)} if paid == 5 else set()
+        require(cases == expected, (paid, cases))
+        print(f"{paid} covering {paid}: (edges, components, heavy, isolates) = {sorted(cases)}")
 
 
 if __name__ == "__main__":
     classify()
+    deletion_tests()
     cover_cases()
