@@ -215,23 +215,11 @@ including any surplus at zero. This proves the theorem.
 
 ## 3. One central triangle
 
-For a triangle with arbitrary numbers of new triangles at its
-three corners we can lower the threshold to $`n\ge229`$. This
-application concerns the total order, including the central
-triangle.
-
-Take $`q=1`$. For $`n\equiv0,1,2\pmod3`$ use respectively
-$`b=5,9,4`$ and set $`s=(n+2b-1)/3`$. Then $`s`$ is integral and
-$`s\ge9b+1`$ since $`n\ge25b+4`$. Start with a regular windmill
-of $`b`$ triangles at the corner with the most additions. An
-ordinary Skolem sequence gives a graceful labelling with zero
-at that corner.
-
-The windmill and the lemma together require
-$`b-1+t=(n-4b-4)/3`$ additions at this corner. This is at most
-$`(n-1)/3`$, so enough are available. The remaining $`L`$ additions
-can be distributed as prescribed across the three original labels.
-The lemma applies since $`n=b+t+L`$.
+The [diameter-three theorem](diameter-three.md) applies the lemma
+to the case of additions at the three corners of a single triangle.
+Its written argument covers every order from 229 onward and two
+residue classes earlier. A separate computer-assisted argument
+settles all the remaining orders.
 
 ## Scope and checks
 

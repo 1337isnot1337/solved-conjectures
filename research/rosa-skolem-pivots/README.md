@@ -75,16 +75,25 @@ labellings with attachments at several vertices. This further
 partial theorem belongs to the research campaign on unrestricted
 Rosa.
 
+The [diameter-three theorem](diameter-three.md) proves the
+prediction for **every triangular cactus of diameter at most
+three**. One central triangle can carry arbitrary numbers of
+new triangles at its three corners. The general construction
+covers all large orders. The remaining cases use
+[certificates](diameter-three.txt) with a [checker](check_diameter.py).
+Larger diameters remain open in general.
+
 ## Reproduce the checks
 
 In this directory, run the following commands with Python 3.12 or
-later and assertions enabled. All three scripts use only the standard
+later and assertions enabled. All four scripts use only the standard
 library.
 
 ```sh
 python3 -B check.py
 python3 -B check_linear.py
 python3 -B check_distributed.py
+python3 -B check_diameter.py
 ```
 
 * [Configuration and pivot checks](check.py) grow all 23,261
@@ -98,8 +107,12 @@ python3 -B check_distributed.py
   They reconstruct the graph from vertex identifications and
   verify every edge difference.
 
-Only the finite supplement depends on computation. See the
-[audit](audit.md) for the exact scope of the checks.
+Within the three pivot questions only the finite supplement to
+Question 2 depends on computation. The [audit](audit.md) gives
+details. The further diameter-three result uses its own finite
+certificate covering 132,261 configurations. Adding `--direct`
+to the last command expands all the examples and recomputes
+every edge difference.
 
 <details>
 <summary>Citing this work</summary>
