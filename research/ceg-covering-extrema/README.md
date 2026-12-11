@@ -10,6 +10,8 @@ The [1979 paper, pp. 600–601](https://users.renyi.hu/~p_erdos/1979-16.pdf) tre
 
 The [minimum](#the-minimum) is a single ceiling. The [maximum and equality test](#maximum-product-and-extremizers) use a list of n−r+1 integers.
 
+For n−r+1 ≥ max(74, 2r²) there is also an explicit [classification of all maximizers](structure.md). Every one has a core, a fixed (r−1)-set in it and single edges attaching the other vertices to that set. All core edges missing any member of the fixed set are forced. The remaining core edges are optional.
+
 ## The minimum
 
 The minimum equals the ceiling of (n−1)/(r−1). The minimizers are exactly the families with a common vertex in which that many edges already cover all vertices.
