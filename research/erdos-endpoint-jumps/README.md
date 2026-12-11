@@ -1,6 +1,6 @@
 # The first possible jump in uniformities three and four
 
-[Research issue 1383](https://github.com/1337isnot1337/solved-conjectures/issues/1383) · [Sources and scope](SOURCES.md) · [Exact checks](check.py)
+[Research issue 1383](https://github.com/1337isnot1337/solved-conjectures/issues/1383) · [Sources and scope](SOURCES.md) · [Exact checks](check.py) · [Initial interval in uniformity six](INTERVAL.md)
 
 **Research note, 11 December 2026.** The two endpoint questions remain open in this note. Here is an obstruction to transferring [Gu's construction](https://zenodo.org/records/22667633) to four vertices per edge. Even arbitrary branching and extra arcs in the two systems of links cannot eliminate a bounded witness, as long as the dependency graph has a directed cycle.
 
