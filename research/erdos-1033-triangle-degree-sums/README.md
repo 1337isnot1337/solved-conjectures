@@ -23,4 +23,4 @@ for **every** independent set of mean degree at least $`1/2`$ in a graph above t
 
 **Remaining question.** If every triangle has degree sum at most $`y`$, a putative counterexample of density above the threshold must defeat every such choice of $`A`$. An edge detected by the inequality might have no common neighbor in $`A`$, or all of its common neighbors in $`A`$ might have degree below the mean. Picking a vertex of maximum degree does not remove these possibilities.
 
-Written research proof, self-checked only. No independent review or Lean formalization.
+**Lean status.** Not formalized. The [mathematical self-review](REVIEW.md) describes the proof checks. No independent review.

@@ -20,7 +20,7 @@ All missing cross weight must be on $`X`$, since the allowance $`sM/(c+s)`$ is t
 
 The remaining class $`W`$ in $`B`$ has mass $`w`$. It is complete to $`A`$ and has only internal neighbors in $`W`$ within $`B`$, with internal degree $`c`$. In particular if all triangles have degree sum at most $`y`$ then almost every vertex of $`A`$ has degree at most $`y-2t=D`$ by using edges of $`W`$. Equality in the mean makes $`A`$ regular as well.
 
-This derivation permits arbitrary regular structure inside $`W`$ and arbitrary weights between $`A`$ and $`X`$ with the required marginals. It does not assert uniqueness of a graphon.
+As previously observed in [Section 6(a)](https://github.com/ukniusanqian-alt/erdos1033-bounds/blob/e0942c817/k3/RESULTS.md), one may vary the regular graphon on the final class. This derivation permits arbitrary regular structure inside $`W`$ and arbitrary weights between $`A`$ and $`X`$ with the required marginals. It does not assert uniqueness of a graphon.
 
 ## Attainment and finite approximation
 
