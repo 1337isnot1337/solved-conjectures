@@ -1,5 +1,9 @@
 # History
 
+## 11 December 2026 — Ulam decompositions of triple systems
+
+[The growth orders](results/ulam-triple-decompositions/) answer the triple-system part of the question of Chung, Erdős and Graham for every fixed number of systems. The [two-system estimate](results/ulam-triple-decompositions/overlap.md) also covers every possible common edge count. For [larger families](results/ulam-triple-decompositions/many.md) the order changes at three and again at four systems. [Sources and self-review](results/ulam-triple-decompositions/sources.md) record the scope. No independent review or Lean verification.
+
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
