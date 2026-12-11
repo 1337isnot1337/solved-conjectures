@@ -16,3 +16,5 @@ The candidate uses the ordered flag construction of Bradač and the entropy and 
 This package is a written derivation with a self-audit. There is no independent mathematical review or Lean verification of the change of parameters. Do not count it as a resolution of the constant-factor problem or of any of the earlier numbered Erdős questions.
 
 An [auxiliary line-count argument](high-hit.md) addresses a separate obstacle in dimension three. It applies even when a target has no known rank or marginal bounds.
+
+A [direct sparsity reduction](sparse-reduction.md) in projective dimension three bounds the number of frequently hit positions simultaneously in all consistent subsequences. The same note tracks entropy after removing positions that can be reconstructed in order and uses the first exposed hit to control later tests. The remaining low-incidence problem is open here.
