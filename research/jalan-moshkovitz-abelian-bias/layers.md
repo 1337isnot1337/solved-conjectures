@@ -22,7 +22,7 @@ On all labeled walks of $2r$ steps take the sums of the $2r+1$ visited labels. T
 
 If the resulting length is $b$, take the least $a$ with $a^2\ge b/\theta$. Repeat the list evenly to size $a^2$. The extra incomplete repetition has weight at most $\theta$, so the new list has bias at most $2\theta$.
 
-On this square take a power $P_0$ of the lazy square walk with $`\|P_0-J\|\le\theta`$, degree $h=p^{O(1)}$ a power of 16. Use one block of $h$ labels per starting vertex, namely the list entries at its labeled neighbors. For any nontrivial character let $f$ be its values on the square list. The mean of the **absolute values** of the block means is at most
+On this square take a power $P_0$ of the lazy square walk with $`\|P_0-J\|\le\theta/2`$, degree $h=p^{O(1)}$ a power of 16. Use one block of $h$ labels per starting vertex, namely the list entries at its labeled neighbors. For any nontrivial character let $f$ be its values on the square list. The mean of the **absolute values** of the block means is at most
 ```math
  \|P_0 f\|_2\le|\mathbb E f|+\theta\le3\theta.
 ```
@@ -44,7 +44,7 @@ Here are details ensuring both requirements. In each batch of $b'$ symbols for o
 ```
 Every factor is positive. The average factor over the entire group is one, so restricting to unused points gives inflation at most $(1-E/B)^{-1}$ per choice. Hence the final sum is at most $2B(1-E/B)^{-E}\le2B\exp(2)$. If a character mean in this batch exceeds $\theta$ in absolute value, one product has log to base $e$ at least $b'(u\theta-u^2)$ by $\ln(1+x)\ge x-x^2$ for $|x|\le1/2$. This contradicts the bound since $b'\ge p^{24}$ and $\log B=O(\log p)$. It suffices to check $p^{12}>100\lceil\log_2 B\rceil$ when choosing parameters. This is a polynomial-time greedy search over a group of size polynomial in $p$ using rational arithmetic.
 
-The shifts give distinct images. On the trivial character space of $T$, the transition differs from $P_0$ in norm by at most $h/e_i$ due to rounding the counts. To ensure the sum of the two errors is at most $\theta$, choose $P_0$ above with $`\|P_0-J\|\le\theta/2`$. On each nontrivial character space it is a weighted average of permutations of the square, each multiplied by a batch mean of magnitude at most $\theta$. This proves property 1.
+The shifts give distinct images. On the trivial character space of $T$, the transition differs from $P_0$ in norm by at most $h/e_i$ due to rounding the counts. The two errors sum to at most $\theta$. On each nontrivial character space it is a weighted average of permutations of the square, each multiplied by a batch mean of magnitude at most $\theta$. This proves property 1.
 
 ## Choosing the partitions
 
