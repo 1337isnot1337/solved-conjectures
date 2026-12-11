@@ -213,6 +213,7 @@ STATUS_LABEL_SLUGS = {
     "Hajdu–Sárközy’s shifted-power perturbation conjecture": "hajdu-sarkozy-shifted-power-perturbations",
     "Hajdu–Sárközy’s shifted-product total primitivity conjecture": "hajdu-sarkozy-shifted-products",
     "Akbari–Ghandehari–Hadian–Mohammadian’s commuting-graph conjecture": "akbari-ghandehari-hadian-mohammadian-commuting-graphs",
+    "Ackelsberg–Richter’s density sumset stability problem": "ackelsberg-richter-density-stability",
     "Micheli–Papikian’s Drinfeld isogeny stabilization conjecture": "micheli-papikian-drinfeld-isogeny-stabilization",
     "Shramov’s p-Jordan exponent conjecture (Kourovka 21.121(b))": "shramov-kourovka-21-121b-p-jordan",
     "Bogo–Li’s partial Hasse self-reciprocity conjecture": "bogo-li-pi17-partial-hasse",
