@@ -120,6 +120,7 @@ PARTIAL_CATEGORIES = {
     "steinke-zakynthinou-agnostic-vc": "Information complexity of learning",
     "frankl-generator-families": "Combinatorics",
     "lonely-runner-two-insertions": "Lonely runners",
+    "erdos-711-distinct-multiples": "Number theory, packing and partitions",
     "erdos-gyarfas-abelian-covers": "Graph theory and discrete geometry",
     "hadamard-2396": "Combinatorics",
 }
@@ -131,6 +132,7 @@ SOURCE_TITLES = {
     "docs/formalization.md": "Lean formalization guide",
 }
 STATUS_LABEL_SLUGS = {
+    "Erdős–Pomerance distinct multiples": "erdos-711-distinct-multiples",
     "Erdős’s minimum overlap problem": "erdos-36-minimum-overlap",
     "Bressoud–Goulden’s unimodality conjecture": "bressoud-goulden-unimodality",
     "Fu–Tang–Han–Zeng’s gamma-positivity conjecture for 123-avoiding derangements": "fu-tang-han-zeng-gamma",

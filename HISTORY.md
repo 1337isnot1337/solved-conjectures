@@ -1,5 +1,9 @@
 # History
 
+## 11 December 2026 — Prime reduction for distinct multiples
+
+Adds a [quantitative comparison](results/erdos-711-distinct-multiples/) for the worst-interval problem of Erdős and Pomerance and the arbitrary-modulus problem of Erdős and Surányi. The subpower bounds remain open. The comparison is an unranked partial result.
+
 ## 8 December 2026 — Window moments for Erdős’s minimum overlap problem
 
 Records the reviewed reconstruction of a balanced profile from degree-two moment tables, with an explicit convergence rate, and the two-prefix exclusion for three published mixtures. The exact minimum-overlap constant remains open. [Proof and review](results/erdos-36-minimum-overlap/)
