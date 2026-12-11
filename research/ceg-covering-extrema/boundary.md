@@ -95,10 +95,10 @@ Once D is complete, deleting any four-set of C leaves D, forcing the complete al
 
 ## Reading the table
 
-For q = 1 the complementary blocks have size d+1. They are intersecting, have empty common intersection, and cover all d-sets. The small boundary tests needed by the q ≥ 2 table are the following.
+For q = 1 the complementary blocks have size d+1. They are intersecting, have empty common intersection, and cover all d-sets. We need three small boundary tests for the q ≥ 2 table.
 
 - For d = 1 and r ≥ 3, intersecting pairs with no common point form a triangle and cannot cover all points.
 - For d = 2 and r ≥ 5, the complementary triples cannot exist. Fix a triple T. Every pair outside T extends by a colour in T. As there are at least five points outside T, disjoint pairs force the same unique colour, say x, throughout. A triple avoiding x has to meet every outside pair, hence contains at least four outside points, impossible.
-- For d = 3, r = 5 the impossible system is four-sets on nine points. This is the first of the [finite exclusions](finite.md) checked separately.
+- For d = 3, r = 5, four-sets on nine points are excluded by the [four-case recursion](finite.md#the-nine-point-check).
 
 Thus for each fixed r,d in the table with d less than r−1, start at q = 1. If that case is excluded, every deletion for q = 2 must be complete and the two-edge argument applies. The seven-point case instead needs the Fano argument just given. Increasing q one at a time, exclusion at q−1 forces complete deletions and hence exclusion at q. In particular the only contributing exceptional systems in the table have d = r−1.

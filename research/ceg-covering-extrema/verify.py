@@ -1,13 +1,58 @@
-"""Check the small witnesses, parameter table and positive-hint LRAT refutations.
-
-Run with Python 3.12+ and no third-party packages. Supply n and k to print DIMACS.
-"""
+"""Finite parts of the Chung–Erdős–Graham proof. No dependencies or solver."""
 from itertools import combinations
 from math import comb
-from pathlib import Path
-import sys
 
-HERE = Path(__file__).resolve().parent
+# A digit is a point label in hexadecimal, not a mask.
+SEEDS = {
+    7: "013",
+    11: "01235 01269",
+    13: "012347 012348 012357 01235b 012367 012378 012379 01237a 01245b 01256b 01257b 012679 012689 0127ab 013578",
+    15: "012345e 012347e 012378e 012478c 0125789 01278ae 013789b 015789a 01789ce 0789abe 789abce",
+}
+
+
+def witness(n, k):
+    if n < 15:
+        factors = {7: (1,), 11: (1, 3, 9, 5, 4), 13: (1, 3, 9)}[n]
+        group = [[(a*x + b) % n for x in range(n)] for a in factors for b in range(n)]
+    else:
+        # Independent actions on two seven-point sets. Fix the last point.
+        small = [[(a*x + b) % 7 for x in range(7)] for a in (1, 2, 4) for b in range(7)]
+        group = [p + [7+x for x in q] + [14] for p in small for q in small]
+    assert all(sorted(p) == list(range(n)) for p in group)
+    family = {frozenset(p[int(x, 16)] for x in word)
+              for word in SEEDS[n].split() for p in group}
+    assert all(len(b) == k for b in family)
+    assert not frozenset.intersection(*family)
+    assert all(not b.isdisjoint(c) for b, c in combinations(family, 2))
+    shadow = {b - {x} for b in family for x in b}
+    assert len(shadow) == comb(n, k - 1)
+    print(n, "points,", len(family), "blocks,", len(shadow), "covered subsets")
+
+
+def nine():
+    v = range(9)
+    blocks = tuple(map(frozenset, combinations(v, 4)))
+    triples = tuple(map(frozenset, combinations(v, 3)))
+    meet = {e: {f for f in blocks if e & f} for e in blocks}
+    through = {t: {f for f in blocks if t <= f} for t in triples}
+
+    def possible(todo, pool):
+        if not todo:
+            return True
+        options = min((through[t] & pool for t in todo), key=len)
+        for b in options:
+            if possible([t for t in todo if not t <= b], pool & meet[b]):
+                return True
+        return False
+
+    for a, b in [(1, 1), (1, 2), (1, 3), (2, 2)]:
+        g = set(range(1, a+1)) | set(range(4, 4+b)) | set(range(7, 11-a-b))
+        fixed = [frozenset(s) for s in ({0, 1, 2, 3}, {0, 4, 5, 6}, g)]
+        todo = [t for t in triples if not any(t <= f for f in fixed)]
+        pool = set.intersection(*(meet[f] for f in fixed))
+        assert not possible(todo, pool)
+    print("Nine-point exclusion passed in all four cases")
 
 
 def table():
@@ -30,92 +75,10 @@ def table():
     print(len(pairs), "competitive triples with q >= 2")
 
 
-def witness(n, k):
-    period = 7 if n == 15 else n
-    reps = [0b1011] if n == 7 else [
-        int(h, 16) for size, h in map(str.split, (HERE / "orbits.txt").read_text().splitlines())
-        if int(size) == n
-    ]
-    family = set()
-    for word in reps:
-        assert 0 < word < 1 << n and word.bit_count() == k
-        for shift in range(period):
-            family.add(sum(1 << ((i+shift) % period if i < period else i)
-                           for i in range(n) if word & (1 << i)))
-    common = (1 << n) - 1
-    shadow = set()
-    for b in family:
-        common &= b
-        shadow.update(b ^ (1 << i) for i in range(n) if b & (1 << i))
-    assert common == 0
-    assert all(x & y for x, y in combinations(family, 2))
-    assert len(shadow) == comb(n, k - 1)
-    print(n, "points,", len(family), "intersecting blocks covering", len(shadow), "subsets")
-
-
-def clauses(n, k):
-    vertices = frozenset(range(n))
-    number = {frozenset(e): i for i, e in enumerate(combinations(range(n), k), 1)}
-    B = frozenset(range(k))
-    A = frozenset(range(k, 2*k))
-    S = vertices - A - B
-    s = len(S)
-    # The normal form in finite.md. Labels in A start at k.
-    yield [number[B]]
-    for j in range(s + 2):
-        yield [number[(A - {k+j}) | {j}]]
-        for a in range(j):
-            yield [-number[(A - {k+j}) | {a}]]
-    yield [number[(B - set(range(s+1))) | S | {k+s+1}]]
-    if s == 2:
-        yield [number[(B - {0, 1, c}) | S | {k+2}] for c in (3, 4)]
-    for e, i in number.items():
-        for f in combinations(sorted(vertices-e), k):
-            j = number[frozenset(f)]
-            if i < j:
-                yield [-i, -j]
-    for f in combinations(range(n), k-1):
-        F = frozenset(f)
-        yield [number[F | {j}] for j in sorted(vertices-F)]
-
-
-def refute(n, k):
-    # Each line is a new clause, 0, then earlier clause numbers, 0.
-    db = [None, *clauses(n, k)]
-    first = len(db)
-    with (HERE / "certificates" / f"{n}.lrat").open() as trace:
-        for line in trace:
-            index, *rest = map(int, line.split())
-            sep = rest.index(0)
-            clause, hints = rest[:sep], rest[sep+1:-1]
-            assert index == len(db) and rest[-1] == 0 and hints
-            # Assume the new clause false. Follow the indicated unit propagations.
-            false = set(clause)
-            for i, h in enumerate(hints):
-                assert 0 < h < index
-                remaining = [lit for lit in db[h] if lit not in false]
-                if i + 1 == len(hints):
-                    assert not remaining
-                else:
-                    assert len(remaining) == 1
-                    false.add(-remaining[0])
-            db.append(clause)
-    assert len(db) > first and db[-1] == []
-    print(n, "points,", first-1, "input clauses,", len(db)-first, "checked deductions to contradiction")
-
-
 if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Run with assertions enabled")
-    if len(sys.argv) == 3:
-        n, k = map(int, sys.argv[1:])
-        cnf = list(clauses(n, k))
-        print("p cnf", comb(n, k), len(cnf))
-        for clause in cnf:
-            print(*clause, 0)
-    else:
-        table()
-        for n, k in [(7, 3), (11, 5), (13, 6), (15, 7)]:
-            witness(n, k)
-        for n, k in [(9, 4), (12, 5), (14, 6), (17, 7)]:
-            refute(n, k)
+    table()
+    for n, k in [(7, 3), (11, 5), (13, 6), (15, 7)]:
+        witness(n, k)
+    nine()

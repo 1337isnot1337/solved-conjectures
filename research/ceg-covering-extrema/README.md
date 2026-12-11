@@ -1,12 +1,14 @@
 # Chung–Erdős–Graham covering products
 
-Research on [#1255](https://github.com/1337isnot1337/solved-conjectures/issues/1255) and [#1258](https://github.com/1337isnot1337/solved-conjectures/issues/1258). These are working proofs awaiting independent review. The arguments below give the minimum and a candidate formula for the maximum, including a forbidden-configuration description of equality. The only outstanding product comparison is at **n = 16 and r = 9**.
+Research on [#1255](https://github.com/1337isnot1337/solved-conjectures/issues/1255) and [#1258](https://github.com/1337isnot1337/solved-conjectures/issues/1258). These are working proofs awaiting independent review. The candidate theorem gives both extrema for every n ≥ r ≥ 3, together with an equality test for all hypergraphs, including ties. The written proof uses a small finite search and explicit block systems, checked by [a standard-library verifier](verify.py). No Lean verification or external refereeing is claimed.
 
 ## Question and scope
 
 For each order n and uniformity r, which hypergraphs without isolated vertices minimize and maximize the product of the minimum vertex cover size τ and the minimum edge cover size ρ? We take n ≥ r ≥ 3. Repeated edges do not affect either parameter. A vertex cover meets every edge. An edge cover has union the entire vertex set.
 
-The [1979 paper, pp. 600–601](https://users.renyi.hu/~p_erdos/1979-16.pdf) treats the graph case separately, proves general bounds and asks for the exact extremizers. See also [Chung's problem list](https://mathweb.ucsd.edu/~erdosproblems/erdos/newproblems/CoveringNumbers.html) and [survey, problem 102](https://fanchung.ucsd.edu/wp/ep.pdf). The paper gives the asymptotically sharp upper bound rn²/(4(r−1)). The aim here is an exact finite theorem. See [source and priority checks](sources.md).
+The [1979 paper, pp. 600–601](https://users.renyi.hu/~p_erdos/1979-16.pdf) treats the graph case separately, proves general bounds and asks for the exact extremizers. See also [Chung's problem list](https://mathweb.ucsd.edu/~erdosproblems/erdos/newproblems/CoveringNumbers.html) and [survey, problem 102](https://fanchung.ucsd.edu/wp/ep.pdf). The paper gives the asymptotically sharp upper bound rn²/(4(r−1)). See [source and priority checks](sources.md).
+
+The [minimum](#the-minimum) is a single ceiling. The [maximum and equality test](#maximum-product-and-extremizers) use a list of n−r+1 integers.
 
 ## The minimum
 
@@ -63,15 +65,17 @@ If U has exactly 2d points, complementary d-sets have the same colour. Choose tw
 
 ## Maximum product and extremizers
 
-For each k from 1 through n−r+1 put q = ⌈k/r⌉, d = k−(q−1)r−1 and h = n−k−r+1. Associate a number b to k by the following rules.
+For k from 1 to n−r+1 put q = ⌈k/r⌉, d = k−(q−1)r−1 and h = n−k−r+1. Compute b(k) by the following rules.
 
-1. For h = 0 take b = ⌈n/r⌉.
-2. For h ≥ 1 start with b = q+h.
-3. For h = 1 increase b by one if d = r−1, or if q = 1 and the pair (n,k) is one of (7,3), (11,5), (13,6), (15,7).
+- If h = 0, use b(k) = ⌈n/r⌉.
+- If h = 1 and either d = r−1 or (q,n,k) is one of (1,7,3), (1,11,5), (1,13,6), (1,15,7), use b(k) = q+2.
+- In every other case use b(k) = q+h.
 
-Outside (n,r) = (16,9), the proposed answer is the largest kb in this list. All listed products are attainable. The [matching induction](all-matchings.md) proves the bound when h ≥ 2. The [competitive cases](boundary.md) and [finite certificates](finite.md) settle the product comparison at h = 1 apart from the outstanding pair. A smaller product is allowed to have a non-sharp conditional bound in this list only when even the higher value is strictly below the maximum. At (16,9) the maximum is 21 if a nontrivial intersecting family of seven-sets covers every six-set on 16 points, and 20 otherwise.
+**The maximum of τρ is the largest k b(k) in this list.** All listed products are attainable. The complete system gives the first case and the complete core construction gives the last. The exceptional examples in the middle case are supplied by [parity](boundary.md#the-divisibility-obstruction-giving-examples) and [intersecting blocks](finite.md). The [matching induction](all-matchings.md) proves the upper bound when h ≥ 2. When h = 1 the [parameter comparison](boundary.md) and [small cases](finite.md) exclude every further exception that could equal or exceed the best ordinary product. The formula makes no claim about the greatest ρ at fixed k when even the one-unit upper bound is strictly below the maximum product.
 
-Here is a uniform structural test for all ties, using only containment and disjointness. Retain each pair k,b attaining the largest product. A system without isolates is extremal if and only if it passes the following two tests for one retained pair.
+For example at order 15 and uniformity 8, the seven-set construction on 15 points gives τρ = 7 × 3 = 21, beating the ordinary maximum 20. At order 16 and uniformity 9 the corresponding construction is impossible by the [colour count](finite.md#the-colour-count-at-n--2k2). The maximum is 20, attained at both (τ,ρ) = (4,5) and (5,4).
+
+Here is a uniform structural test for all ties, using only containment and disjointness. Retain each pair (k,b) with b = b(k) attaining the largest product. A system without isolates is extremal if and only if it passes the following two tests for one retained pair.
 
 - Every set of n−k+1 points contains an edge.
 - Form the family of all sets of size at least two contained in an edge. It must contain no disjoint collection with sum of (size minus one) equal to n−b+1. Equivalently, for every partition of n−b+1 into parts between 1 and r−1, forbid the matching whose sizes are those parts increased by one.
