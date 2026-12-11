@@ -196,6 +196,12 @@ Earlier sources established the exceptional orders. These companion theorems are
 | --- | --- | --- | --- |
 | [Tom–Vailaya’s weighted trace conjecture](results/tom-vailaya-weighted-trace/) | Complete proposed proof of journal Conjecture 74, for every natural unit interval graph on at least two vertices: the ascent-weighted chromatic quasisymmetric function after identifying the endpoints is the trace of the published forest-triple matrix. Directed edge multiplicities are retained. This trace identity is separate from Ellzey’s positivity and unimodality conjecture. | Partial Lean. The literal finite-color closure trace, endpoint gluing product, weighted path tests, symbolic color-basis invertibility, and endpoint reflection are checked. | [Proof](results/tom-vailaya-weighted-trace/PROOF.md) · [Source and review audit](results/tom-vailaya-weighted-trace/AUDIT.md) · [Replay](results/tom-vailaya-weighted-trace/verify.py) · [Issue #338](https://github.com/1337isnot1337/solved-conjectures/issues/338) |
 
+## Hypertournaments
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Jeffries’s hypertournament conjecture](results/jeffries-hypertournaments/) | A single set of fair dice realizes arbitrary weak orders of winning probabilities on every group of two through $r$ players. The construction gives the exact factorial budget in Conjecture 6.27 and a polynomial alternative for fixed $r$. | ⬜ Not formalized | [Proof](results/jeffries-hypertournaments/proof.md) · [Sources](results/jeffries-hypertournaments/prior-art.md) · [Checks](results/jeffries-hypertournaments/review.md) |
+
 ## Word-count games
 
 | Problem | Result | Formalization | Evidence |
