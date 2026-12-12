@@ -225,3 +225,60 @@ Run the [integer cross-check](check_two_vertex_intervals.py) with Python
 from the checkout root. The second parameter $p=3$ gave 311 negative
 exclusions, 217 wide cost checks, 356 full interval checks and six missing
 required intervals in 890 families.
+
+## Short terminal unions, second screen
+
+[Metric and parity arguments](SHORT-TERMINAL-UNION.md), checked
+20:44–21:05 UTC on 12 December 2026. The relevant independent
+literature includes the following.
+
+* [David Eppstein, J. Michael McCarthy and Brian E. Parrish,
+  1504.04931v1](https://arxiv.org/pdf/1504.04931v1), Section 4.
+  Their greedy rooted cycle basis and consistent tie breaking already
+  imply the short-path cycle-space and bipartition conclusions by a
+  fresh two-edge return. The direct prefix argument in the note is
+  included to keep that dependency transparent.
+* [Petra M. Gleiss, Josef Leydold and Peter F. Stadler](https://statmath.wu.ac.at/papers/2001-05a.pmg-ley-pfs.pdf)
+  on minimum path bases, [Yusuke Kobayashi and Sho Toyooka, METR 2015-19](https://www.keisu.t.u-tokyo.ac.jp/data/2015/METR15-19.pdf)
+  on shortest nonzero paths, [Yutaro Yamaguchi, ISAAC 2016](https://doi.org/10.4230/LIPIcs.ISAAC.2016.63)
+  on shortest disjoint paths and [Alpár Jüttner and coauthors,
+  2308.12653v1](https://arxiv.org/pdf/2308.12653v1) on shortest odd
+  paths with conservative weights. The present problem uses nonnegative
+  unit weights, an unrestricted pairing of the two terminals with the
+  feet, and a gap in the set of all simple terminal lengths.
+* [EvanDashRust, short return core](https://github.com/EvanDashRust/Conjecture-Killers/blob/9395a3784e28031f6006cfc873461f359f6784d5/Research/Erdos64/work/astra63/short_return_core.md)
+  is the closest direct overlap. Their gap hypothesis also rules out
+  internal long paths. Here we drop that conclusion and bound outside
+  ears at any gap, with a distance correction. I also compared
+  [two fixed marks](https://github.com/EvanDashRust/Conjecture-Killers/blob/9395a3784e28031f6006cfc873461f359f6784d5/Research/Erdos64/work/shore_push/ShortestLinkageRigidity.md)
+  and [derekszen's port spectra](https://github.com/derekszen/erdos-64/blob/cec563dd81a1c72563b47f01e3b460fa3d07da43/research/proof-attempts/structural.md).
+  Further checks through [revision 44dac0cf67f6](https://github.com/EvanDashRust/Conjecture-Killers/commit/44dac0cf67f69934e433204d5091ca0e1f7219db)
+  include the report on an [immediate predecessor at the detour
+  margin](https://github.com/EvanDashRust/Conjecture-Killers/commit/53d3cd27a1f4).
+  No reliance on the latter computer-assisted claim here.
+
+Searches included [Hexagon Math](https://hexagonmath.org/api/v1/works?q=rooted%20cycle%20bases),
+[Zenodo](https://zenodo.org/api/records?q=%22rooted%20cycle%20bases%22&size=20),
+[DataCite](https://api.datacite.org/dois?query=%22rooted%20cycle%20bases%22),
+OpenAIRE, Crossref, indexed full text and GitHub issues, commits and
+code. Terms included `shortest odd path`, `shortest non-zero path`,
+`bipartite union`, `parity paths`, `shortest cycle through an edge`,
+`rooted cycle basis`, `length-bounded path`, `cycle space`, `terminal
+gap` and combinations with `Gyárfás`, `dyadic` or `Erdos64`. Hexagon's
+`shortest paths` hits concerned other algorithms. Zenodo's `Gyarfas`
+and `parity` returned four records including the spectral-motivic
+claim in the earlier audit. OpenAlex rate limited a further request.
+Search results are incomplete. No novelty determination.
+
+The [short-union checker](check_short_terminal_union.py) ran with
+Python 3.14.6. From the repository root run
+`python3 research/erdos-gyarfas-conjecture/check_short_terminal_union.py`.
+For each order two through six it enumerates all labeled simple graphs
+with two fixed distinct terminals, which suffices by relabeling. Of
+33,866 graphs, 31,192 had connected terminals. It tested 205,103 edge
+thresholds and 93,261 distinct length thresholds with a nonempty union.
+At 34,661 thresholds the parity was constant. For 169,713 exterior
+ears, the metric correction was positive in 151,381 cases and the
+corrected bound was exact in 72,309 cases, including 10,352 at the
+basic gap. All assertions passed. The checks are independent of the
+minimum-obstruction hypotheses and do not certify the conjecture.
