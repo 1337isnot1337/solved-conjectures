@@ -1,5 +1,7 @@
 # Lagrangian perfection for linear hypergraphs
 
+**Transversal lemma for linear constraints, research candidate.** The [conditional-pair argument](PAIR.md) seeks the matching input for general uniformity. It treats lists of possible assignments with fixed slack and small conditional probabilities on pairs, even if fixing more assignments nearly forces a violation. The passage from an arbitrary spare host with a positive minimum pair degree to such lists is a separate step.
+
 **Exact triple case, research candidate.** The [new argument](EXACT.md) gives the exact density for every sufficiently large linear triple system, including the exact ordinary Turán density for Steiner triple systems. It reduces the full conjecture to a robust embedding theorem in each uniformity. The triple input is [available](ROBUST.md). The higher-uniformity input remains open here. [Source and self-audit](EXACT-AUDIT.md).
 
 **Exact bound for a restricted range.** For each fixed $`r\ge3`$ there is $`c_r>0`$ such that every sufficiently large linear $`r`$-graph on $`t`$ vertices with at most $`c_r t^2`$ edges is Lagrangian-perfect. The same holds if each pair is in at most $`k`$ edges, with the constant also allowed to depend on the fixed integer $`k`$.
