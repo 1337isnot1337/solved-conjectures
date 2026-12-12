@@ -115,9 +115,11 @@ With Python 3.12 and assertions enabled, run
 python3 results/bollobas-erdos-tuza-maximum-sets/check.py
 python3 results/bollobas-erdos-tuza-maximum-sets/check_graph.py
 python3 results/bollobas-erdos-tuza-maximum-sets/check_buckets.py
+python3 results/bollobas-erdos-tuza-maximum-sets/check_network.py
+python3 results/bollobas-erdos-tuza-maximum-sets/check_assignment.py
 ```
 
-The first checks rational exponents and local graph rules. The second exhausts the maximum independent sets in a 52-vertex specialization and all five-vertex deletions. The third checks the [new parameter schedule and small assignments](../results/bollobas-erdos-tuza-maximum-sets/progress.md). The [asymptotic proof](../results/bollobas-erdos-tuza-maximum-sets/buckets.md) is written. See the [scope and review](../results/bollobas-erdos-tuza-maximum-sets/audit.md) for the distinction between maximum and inclusion-maximal sets.
+The first three scripts check the earlier constructions, including every five-vertex deletion in a 52-vertex example. The last two test the [network, damaged certificates and assignment estimates](../results/bollobas-erdos-tuza-maximum-sets/network-review.md), including a direct graph test on 88 vertices. The [asymptotic proof](../results/bollobas-erdos-tuza-maximum-sets/logarithms.md) is written. See the [scope and sources](../results/bollobas-erdos-tuza-maximum-sets/audit.md) for the distinction between maximum and inclusion-maximal sets.
 
 ## Soukup’s complementary graph products
 

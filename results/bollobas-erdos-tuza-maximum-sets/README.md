@@ -1,21 +1,25 @@
 # Hitting maximum independent sets
 
-**Partial result on the Bollobás–Erdős–Tuza conjecture.** For every fixed $a<2/3$, graphs of every sufficiently large order $n$ can have both
+**Partial result on the Bollobás–Erdős–Tuza conjecture.** For every fixed $0<c<1/2$ and every sufficiently large $n$, there are graphs of order $n$ with
 
 ```math
- \alpha(G)\ge c_a n,\qquad h(G)\ge c_a n^a
+ \alpha(G)\ge cn,\qquad h(G)\gg \frac{n}{(\log n)^{75}} .
 ```
 
-for some $c_a>0$. Here $h(G)$ is the smallest number of vertices whose deletion lowers the independence number. The construction improves on the exponent in [Alon's square-root examples](https://arxiv.org/pdf/2103.05998v2#page=2) at some fixed positive density. It does not retain his density above one quarter. Whether $h(G)=o(n)$ at every fixed positive density [remains open](https://github.com/1337isnot1337/solved-conjectures/issues/1631).
+Here $h(G)$ is the least number of vertices whose removal lowers the independence number. This rules out every upper bound of the form $O_c(n^{1-\varepsilon})$ with fixed $\varepsilon>0$, even at a single such density. The conjecture that $h(G)=o(n)$ for each fixed positive density [remains open](https://github.com/1337isnot1337/solved-conjectures/issues/1631).
 
-The proof assigns each lost unit of the optimum to a different group of replacement vertices. To earn an extra vertex a group must certify which unit it rules out. A path inside the group limits its size even if some of the certificate is missing. Higher layers cover deliberate deletions inside earlier groups.
+A group of replacement vertices can earn one extra vertex by ruling out a particular part of the original optimum. To prevent two groups from taking credit for the same loss, the graph routes their claims to outputs that must be strictly ordered. Each route that stops early costs a vertex where it stops. The graph has to preserve its optimum even if someone deliberately deletes vertices of this checking network.
 
-1. [The three-layer construction](proof.md) gives the exponent $27/50$ and sets up the graph rules.
-2. [Two-label packing](packing.md) makes the bottom layer work uniformly against all allowed deletions.
-3. [Iteration with balanced evaluations](iteration.md) gives every exponent below $3/5$.
-4. [Several roles per bucket](buckets.md) uses one shared partition and separate permutations for its roles, giving the full range above. See the [review](progress.md) and [finite checks](check_buckets.py).
-5. [Sources, comparison, self-review and commands](audit.md) cover the preceding proofs. [Parameter and local checks](check.py) and a [52-vertex graph test](check_graph.py) supplement the written argument.
+1. [The theorem and its proof](logarithms.md) apply the amplification lemma twice, starting from a family of Alon.
+2. [Amplification](amplification.md) assembles the graph and proves the upper bound and deletion resistance.
+3. [The network](routing.md) enforces distinctness and accounts for incomplete routes.
+4. [Assignment](assignment.md) finds and certifies replacements after every allowed deletion.
+5. [Sources, mathematical review and reproduction](network-review.md) include the [network checks](check_network.py) and [assignment checks](check_assignment.py).
 
-This concerns **maximum-cardinality** independent sets. The family of all inclusion-maximal sets in [Erdős #611](https://www.erdosproblems.com/611) and preservation under [random sampling](https://github.com/1337isnot1337/solved-conjectures/issues/1452) give different problems.
+## Earlier constructions
+
+The [three-layer construction](proof.md) and [packing lemma](packing.md) give the exponent $27/50$. [Balanced evaluations](iteration.md) give all powers below $3/5$, and [a shared partition](buckets.md) gives all powers below $2/3$, with density depending on the exponent. The [source audit](audit.md) and [shared partition review](progress.md) include the earlier finite checks.
+
+This concerns **maximum-cardinality** independent sets. For inclusion-maximal sets see [Erdős #611](https://www.erdosproblems.com/611). Preservation under [random sampling](https://github.com/1337isnot1337/solved-conjectures/issues/1452) is a separate question.
 
 **Lean status:** none. The proof was self-reviewed. There was no independent mathematical review.
