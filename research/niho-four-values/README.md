@@ -1,6 +1,6 @@
 # Four-valued binary Niho decimations
 
-**Partial classification for [issue 1856](https://github.com/1337isnot1337/solved-conjectures/issues/1856).** We classify the maximal fourth value, exclude a second infinite family of possible exceptions, and give a necessary parity test. The proof of the two infinite statements is written. The [bounded check](SIEVE.md) uses a short [C++ program](parity.cpp). No Lean verification or independent review is claimed.
+**Partial classification for [issue 1856](https://github.com/1337isnot1337/solved-conjectures/issues/1856).** We classify the maximal fourth value, exclude a second infinite family of possible exceptions, give a necessary parity test and bound possible exceptions for rational exponents. The infinite statements have written proofs. The [bounded check](SIEVE.md) uses a short [C++ program](parity.cpp). No Lean verification or independent review is claimed.
 
 ## Target and results
 
@@ -77,6 +77,10 @@ Choose the pair $`(0,0)`$ as the new infinity by inversion in both coordinates. 
 These polynomials give all linear maps by dimension and the root bound. In $`F(x)G(1/x)=1`$ the nonzero frequencies $`t^i-t^k`$ are distinct modulo $`q-1`$ for $`t>2`$. Their range has width less than $`q-1`$ and the exact power of $`t`$ dividing a positive difference recovers its smaller index. Thus each off-diagonal $`a_i b_k`$ vanishes and both maps use just one common exponent. In the square case that exponent must be $`t`$, as the graph is not a line.
 
 Returning to $`U`$ gives $`z^e=M(z^t)`$ with $`M`$ fractional linear over $`E`$. A fractional linear map agreeing on $`U`$ with a power permutation $`v\mapsto v^c`$ is $`v`$ or $`1/v`$. Indeed, choose $`1\le c\le q`$ and compare the four terms of $`(\gamma v+\delta)v^c=\alpha v+\beta`$ modulo $`v^n-1`$. Unless $`c=1`$ or $`q`$ the four frequencies are distinct. Hence $`e\equiv\pm t`$, giving $`r\equiv\mp t`$ by $`t^2\equiv-1\pmod n`$. For $`t=2`$ and $`q=4`$ the direct check above gives the same conclusion.
+
+## Rational exponents
+
+The [height restriction](HEIGHT.md) converts equality of correlations into a point-count problem for a surface. For $`t\ge4`$ each counterexample must satisfy $`q(t-3)\le9[3(a+b-3)]^{13/3}`$ whenever one of $`\pm e,\pm e^{-1}`$ is $`b/a`$ modulo $`n`$ with $`1\le a\lt b`$ coprime and both units. In particular the conjecture holds for every fixed rational parameter over sufficiently large fields.
 
 ## A criterion for the remaining case
 
