@@ -23,6 +23,8 @@ for **every** independent set of mean degree at least $`1/2`$ in a graph above t
 
 **Unrestricted reduction.** The [finite regularity criterion](regularization.md) is equivalent to the existence of a counterexample. It uses a regular weighted matrix and a distribution on triangles. The maximizing choice also satisfies explicit restrictions on the largest degree for the second distribution.
 
+**Graphon continuation, 12 December 2026.** The [variation argument](clone-kkt.md) tests all strictly compatible new vertex classes with a common multiplier. The [minimum-degree argument](minimum-block.md) forces a positive-mass class of minimum degree in a hypothetical density maximizer and describes its neighbors after averaging its rows. These written arguments are unreviewed. They do not exclude all counterexamples. [Discussion and source checks](https://github.com/1337isnot1337/solved-conjectures/issues/1361#issuecomment-7643400532).
+
 **Remaining question.** If every triangle has degree sum at most $`y`$, a putative counterexample of density above the threshold must defeat every such choice of $`A`$. An edge detected by the inequality might have no common neighbor in $`A`$, or all of its common neighbors in $`A`$ might have degree below the mean. Picking a vertex of maximum degree does not remove these possibilities.
 
 **Lean status.** Not formalized. The [mathematical self-review](REVIEW.md) describes the proof checks. No independent review.
