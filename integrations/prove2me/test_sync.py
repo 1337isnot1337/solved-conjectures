@@ -102,18 +102,53 @@ class SyncTests(unittest.TestCase):
             self.run_queue(platform, mission)
         self.assertEqual(platform.writes, [])
 
-    def test_reviewed_collection_membership_is_idempotent(self):
+    def reviewed(self):
         platform = FakePlatform()
         mission = pilot()
         self.run_queue(platform, mission)
         platform.writes.clear()
-        platform.proposal["status"] = "Reviewed"
-        platform.public = [{"id": "live", "name": mission["name"]}]
+        platform.proposal.update(status="Reviewed", mission_id="live", visibility="public")
+        goal = mission["items"][mission["goal"]]
+        platform.public = [{"id": "live", "name": mission["name"], "mission_type": "ResearchPaper",
+                            "goals": [goal | {"deprecated_at": None}]}]
+        return platform, mission
+
+    def test_reviewed_collection_membership_is_idempotent(self):
+        platform, mission = self.reviewed()
         members = set()
         for _ in range(2):
             self.run_queue(platform, mission, "/collections/example/missions", members)
         self.assertEqual(platform.writes, [("POST", "/collections/example/missions")])
         self.assertEqual(members, {"live"})
+
+    def test_collection_excludes_open_questions_and_private_missions(self):
+        for kind, visibility in (("OpenProblem", "public"), ("ResearchPaper", "private")):
+            with self.subTest(kind=kind, visibility=visibility):
+                platform, mission = self.reviewed()
+                mission["mission_type"] = kind
+                platform.proposal.update(mission_type=kind, visibility=visibility)
+                platform.public[0]["mission_type"] = kind
+                self.run_queue(platform, mission, "/collections/example/missions")
+                self.assertEqual(platform.writes, [])
+
+    def test_collection_rejects_title_match_with_different_mission_or_goal(self):
+        for change in ({"id": "other"}, {"goals": []}, {"mission_type": "OpenProblem"},
+                       {"goals": [{"theorem_name": "Other.goal"}]}):
+            with self.subTest(change=change):
+                platform, mission = self.reviewed()
+                platform.public[0].update(change)
+                with self.assertRaisesRegex(ValueError, "public mission"):
+                    self.run_queue(platform, mission, "/collections/example/missions")
+                self.assertEqual(platform.writes, [])
+
+    def test_collection_rejects_retired_or_changed_statement(self):
+        for change in ({"deprecated_at": "2026-12-01"}, {"formal_statement": "theorem goal : True := by sorry"}):
+            with self.subTest(change=change):
+                platform, mission = self.reviewed()
+                platform.public[0]["goals"][0].update(change)
+                with self.assertRaisesRegex(ValueError, "public mission goal"):
+                    self.run_queue(platform, mission, "/collections/example/missions")
+                self.assertEqual(platform.writes, [])
 
     def test_draft_progress_omits_private_proposal_identifier(self):
         platform = FakePlatform()
