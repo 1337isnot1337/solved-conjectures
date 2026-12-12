@@ -212,6 +212,8 @@ jobs:
         run: python3 results/erdos-584-strong-c6/check.py
       - name: Check the Keszegh-Palvolgyi Property S certificate
         run: python3 results/keszegh-palvolgyi-property-s/check.py
+      - name: Check selection of summands for the Chae-Lee exponent limit
+        run: python3 -I -B -O results/chae-lee-large-order/check_selection.py
       - name: Check forbidden subset sum residues and small extremizers
         run: python3 results/erdos-361/check.py
       - name: Check the Ackelsberg–Richter Bohr width examples
@@ -238,6 +240,8 @@ jobs:
         run: |
           python3 results/duke-erdos-rodl-ten-cycles/check.py
           python3 results/duke-erdos-rodl-ten-cycles/incidence.py
+      - name: Check fixed-term Erdos-Graham representations and one-omission counts
+        run: python3 results/tengely-ulas-zygadlo/check.py
       - name: Check the Erdos-Selfridge exception certificates
         run: |
           python3 results/erdos-1095-uniform-lcm/witnesses.py
@@ -585,6 +589,12 @@ jobs:
           python3 -B results/erdos-934-line-diameter/check_regular_three.py
           python3 -B results/erdos-934-line-diameter/check_walks.py
           python3 -B results/erdos-934-line-diameter/check_witt.py
+      - name: Check the fixed-boundary kernel and overlap-one Hankel forms
+        run: python3 -I -O -B results/blitvic-kammoun-steingrimsson-overlap-one/check_range.py
+      - name: Check the overlap-one packing recurrences and contour calculations
+        run: python3 -I -O -B results/blitvic-kammoun-steingrimsson-overlap-one/check_tail.py
+      - name: Check the Erdős–Sárközy squarefree sumset calculations
+        run: python3 -I -O -B results/erdos-1109-squarefree-sumsets/check_slicing.py
       - name: Check the digit-change and 3-smooth expansion calculations
         run: |
           python3 -I -O -B results/erdos-1146-expansion/check.py
@@ -703,6 +713,10 @@ jobs:
         run: python3 results/steiner-triple-system-sail/verify.py
       - name: Check finite-field blocking pencils
         run: python3 results/asgarli-ghioca-yip-blocking-pencil/verify.py
+      - name: Check the rare-distance reconstruction calculations
+        run: python3 -I -O -B results/erdos-132-rare-distances/verify.py
+      - name: Check the angular and separation bounds for rare distances
+        run: python3 -I -B results/erdos-132-rare-distances/check_middle.py
       - name: Check the Erdős–Gyárfás point-degree spectrum inequality
         run: python3 results/erdos-gyarfas-point-degree-spectrum/verify.py
       - name: Count the incident lines in the Gyárfás planar construction
@@ -917,6 +931,8 @@ jobs:
         run: python results/mccrea-single-crossover/verify.py
       - name: Check Pula–Song–Wanless identities and parameter conventions
         run: python results/pula-song-wanless/verify.py
+      - name: Check the four-cycle replacement for the Erdős–Sós Ramsey gap
+        run: python3 -I -O -B results/erdos-544-ramsey-gaps/check_four.py
       - name: Verify partial results at Hadamard order 2396
         working-directory: results/hadamard-2396
         run: |
@@ -940,6 +956,8 @@ jobs:
           done
           g++ -std=c++17 -O3 -Wall -Wextra -Wpedantic -fsanitize=undefined -fno-sanitize-recover=all check_unequal.cpp -o "$RUNNER_TEMP/check-erdos-1033"
           "$RUNNER_TEMP/check-erdos-1033"
+      - name: Check finite cases of the Borel VC selection supplement
+        run: python3 results/steinke-zakynthinou-agnostic-vc/verify_borel.py
       - name: Check the agnostic VC projection estimates
         run: python results/steinke-zakynthinou-agnostic-vc/verify.py
       - name: Check the Boros–Moll moment identities and row bounds
