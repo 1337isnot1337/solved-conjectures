@@ -14,7 +14,7 @@ The exact exception list has an independently reviewed written proof and exact i
 
 ## Blázsik–Lemons one-intersection conjecture
 
-The [matroid case, two unrestricted types and minimum-order bound](../results/blazsik-lemons-one-intersection/) have written proofs with finite checks. Neither these partial results nor the earlier transversal theorem have Lean verification. [Scope and checks](../results/blazsik-lemons-one-intersection/AUDIT.md)
+The [matroid case, strong coloring extension and minimum-order bound](../results/blazsik-lemons-one-intersection/) have written proofs with finite checks. Neither these partial results nor the earlier transversal theorem have Lean verification. [Scope and checks](../results/blazsik-lemons-one-intersection/AUDIT.md)
 
 ## Erdős’s triangle-free bipartization conjecture (Vega partial theorem)
 

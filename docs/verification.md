@@ -186,7 +186,7 @@ Run `python3 results/de-verclos-projective-rigidity/check_geometry.py` for exact
 
 ## Blázsik–Lemons one-intersection conjecture
 
-Use Python 3.12 with NetworkX 3.6.1 for the graph enumeration. The [proof audit](../results/blazsik-lemons-one-intersection/AUDIT.md) gives expected counts and the limits of each check.
+Use Python 3.12 with NetworkX 3.6.1 for the graph enumeration. The [proof audit](../results/blazsik-lemons-one-intersection/AUDIT.md) gives expected counts and the limits of each check. The [strong coloring argument](../results/blazsik-lemons-one-intersection/strong-blocks.md) is entirely deductive.
 
 ```sh
 python3 results/blazsik-lemons-one-intersection/check_balance.py
