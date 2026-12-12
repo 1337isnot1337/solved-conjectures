@@ -470,6 +470,10 @@ Run `python3 results/fox-sudakov-eight-cycles/check.py`, `python3 results/fox-su
 
 Run `python3 -I -O -B results/erdos-66-logarithmic-bases/check.py` for the norm colors, lifted ratios, signs, plane counts, carries, rank losses, changes of modulus and reconstructed lists. See the [audit](../results/erdos-66-logarithmic-bases/audit.md) for exact counts and the [proof guide](../results/erdos-66-logarithmic-bases/) for the asymptotic argument. The earlier partial construction has a separate [row rotation test](../results/erdos-66-logarithmic-bases/earlier/check_rotation.py), run with `python3 -I -B results/erdos-66-logarithmic-bases/earlier/check_rotation.py`.
 
+## Bollobás–Eldridge–Catlin matched clusters (partial results)
+
+Read the [cycle-factor proof](../results/bec-matched-triangle-factors/CYCLE-FACTORS.md), [forest proof](../results/bec-matched-triangle-factors/FORESTS.md), and [scope and source audit](../results/bec-matched-triangle-factors/AUDIT.md). The mathematical arguments use equitable coloring, Hall's theorem, degree budgets, matching products for cycles, and pinned switching for forests. Direct written self-audit only. The repository’s format and site checks are not proof verification. There is no independent review or Lean formalization.
+
 ## Erdős’s minimum overlap problem
 
 Run `python3 -I -O -B results/erdos-36-minimum-overlap/verify.py` for the pinned prefix certificate and step-profile checks. The convergence and error estimate follow from the [written proof](../results/erdos-36-minimum-overlap/PROOF.md). [Review and data attribution](../results/erdos-36-minimum-overlap/REVIEW.md)

@@ -1144,3 +1144,7 @@ The full verification receipts are collected in [Lean verification checkpoints, 
 ## Hartke–Stolee–West–Yancey matching-excess conjecture
 
 [Read checkpoint](lean-checkpoints-2.md#hartkestoleewestyancey-matching-excess-conjecture).
+
+## Bollobás–Eldridge–Catlin matched clusters (partial results)
+
+Not formalized. [Cycle factors](../results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forests](../results/bec-matched-triangle-factors/FORESTS.md) are written structural results within the stated matched-cluster model. No independent review. Unrestricted BEC remains open.
