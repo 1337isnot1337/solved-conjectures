@@ -6,6 +6,7 @@ A word represents a finite simple graph when its alphabet is the vertex set and 
 
 **Question.** For all orders $`n\ge4`$, is $`R(G)\le\lfloor n/2\rfloor`$?
 
+- [Two shortened visits](pairs.md) gives $`\lfloor(5n-1)/9\rfloor`$ copies for $`n\ge10`$. It separates the two orders needed at a common neighbor. [Direct checks](check_pairs.py) exercise both schedules.
 - [Cutting chains and shortening visits](half.md) gives $`\lfloor(5n+2)/9\rfloor`$ copies at every order $`n\ge4`$. It proves the half-order conjecture for assignment cost $`q\ge\lceil n/2\rceil`$ and gives an additional width criterion. [Direct checks](check_half.py) test the shortened words.
 - [Joining many cycles in two orders](blocks.md) gives $`\lfloor(5n+5)/9\rfloor`$ copies at every order $`n\ge3`$. It uses both the count construction and the assignment estimate below.
 - [Grouping visits](groups.md) saves one copy for each additional member of a group passing two order tests. This includes a half-order criterion using the components of the incomparability graph. [Direct word checks](check_groups.py) exercise the construction.
