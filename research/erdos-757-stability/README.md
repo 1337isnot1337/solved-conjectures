@@ -8,6 +8,8 @@ Suppose every four points of a finite set of reals determine at least five dista
 
 ## Beyond six elevenths
 
+The [exceptional-edge proof](FIFTY-THREE.md) gives $h\ge(29N+15c)/53$. The uniform gain over $95/174$ is $11/9222$. The gap to $5/9$ is $4/477$. The main new step is a linear compression of the ten-point attachments. It allows copies of $F$ through selected edges and charges four units per selected edge in the degree-three theorem.
+
 The [simultaneous argument](CENTRES.md) gives $h\ge(95N+57c)/174$. It uses the earlier degree-three and transfer estimates and a matching of pairs after several high points are deleted. The uniform gain over $131/240$ is $1/6960$. The gap to $5/9$ is $5/522$.
 
 The [degree-three bound](FORTY-TWO.md) and [transfer argument](TRANSFER.md) give the candidate bound $h\ge(131N+79c)/240$ in unrestricted degree. The gain over $6/11$ is $1/2640$ and the gap to $5/9$ is $7/720$. This uses the exclusion of $Q_8$ proved by Open Problems Lab. The degree-three result alone gives $23N/42$ when no point is in more than three progressions. The [chains](CHAIN.md) explain why some stronger choices of coefficients fail even without $Q_8$.
