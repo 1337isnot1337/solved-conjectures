@@ -165,6 +165,12 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 | --- | --- | --- | --- |
 | [Eze–Jajcay’s cage questions and the fixed-degree Moore bounds](results/bermond-bollobas-cages/) | For every fixed degree at least three, excess tends to infinity with girth, and defect tends to infinity with diameter. An exponential bound holds on a progression. | ⬜ Not formalized | [All girths](results/bermond-bollobas-cages/all-girths/PROOF.md) · [Progression](results/bermond-bollobas-cages/PROOF.md) · [Review](results/bermond-bollobas-cages/all-girths/REVIEW.md) · [Checks](results/bermond-bollobas-cages/all-girths/check.py) |
 
+## Binary Sidon spaces
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Binary Sidon spaces and cyclic orbit codes at half dimension](results/binary-sidon-spaces/) | No binary Sidon space of dimension $`k`$ in dimension $`2k`$ for $`k\ge4`$. At distance at least $`2k-2`$, the only cyclic code is the subfield spread. The maximum distance for a full-length orbit is $`2k-4`$. | ⬜ Not formalized | [Proof](results/binary-sidon-spaces/PROOF.md) · [Review](results/binary-sidon-spaces/REVIEW.md) · [Checks](results/binary-sidon-spaces/check.py) |
+
 ## Dense color-critical graphs
 
 | Result | Scope | Lean status | Evidence |

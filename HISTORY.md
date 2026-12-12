@@ -20,6 +20,10 @@ A [sharp bound in terms of the Fourier denominator](results/plateaued-fourier-ra
 
 [The all-girth proof](results/bermond-bollobas-cages/all-girths/PROOF.md) rules out bounded excess even on an infinite subsequence for any fixed degree at least three, answering BB3 and giving analogous diameter results. [The progression proof](results/bermond-bollobas-cages/PROOF.md) answers BB2 with an exponential estimate at sufficiently large half-girths divisible by 257. Both are written proofs with finite checks.
 
+## 11 December 2026 — Binary Sidon spaces and cyclic orbit codes at half dimension
+
+[Binary power sums and a ten-row determinant](results/binary-sidon-spaces/PROOF.md) rule out all binary Sidon spaces at half dimension from dimension four onward. This answers the remaining binary cases of the question of Gluesing-Luerssen, Morrison and Troha, and determines both the largest cyclic code at distance at least $`2k-2`$ and the best distance for a full-length orbit. The [review](results/binary-sidon-spaces/REVIEW.md) credits the known constructions and the earlier finite searches.
+
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)

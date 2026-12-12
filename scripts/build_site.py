@@ -138,6 +138,7 @@ STATUS_LABEL_SLUGS = {
     "Sharp Fourier rank and the dimension of bent families": "plateaued-fourier-rank",
     "Eriksson’s high-dimensional sparse-ruler conjecture": "eriksson-high-dimensional-rulers",
     "Eze–Jajcay’s cage questions and the fixed-degree Moore bounds": "bermond-bollobas-cages",
+    "Binary Sidon spaces and cyclic orbit codes at half dimension": "binary-sidon-spaces",
     "Erdős’s nine-color critical graph conjecture": "erdos-917-critical-graphs",
     "Duke–Erdős–Rödl’s strong six-cycle problem": "erdos-584-strong-c6",
     "Matijasevick’s odd-target conjecture": "erdos-361",
