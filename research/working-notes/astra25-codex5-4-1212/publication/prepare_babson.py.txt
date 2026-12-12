@@ -1,0 +1,93 @@
+"""Reapply only the publication delta to a clean checkout of current main."""
+from pathlib import Path
+import sys,subprocess,json,re
+def git(*args):
+    return subprocess.check_output(['git',*args]).decode()
+slug='babson-steingrimsson-integrality'
+title='Babson–Steingrímsson’s higher-degree integrality question'
+wit='NSXSHINOBI'
+repo='https://github.com/1337isnot1337/solved-conjectures'
+p=Path('results')/slug
+def replace1(file,anchor,rep,after=False):
+    path=Path(file)
+    s=path.read_text()
+    assert s.count(anchor)==1,(file,anchor,s.count(anchor))
+    s=s.replace(anchor,(anchor+rep) if after else (rep+anchor))
+    path.write_text(s)
+base=git('rev-parse','HEAD').strip()
+assert base==git('rev-parse','origin/main').strip()
+assert git('status','--porcelain')==''
+assert not p.exists()
+sys.path.insert(0,'scripts')
+from check_readme_verification import parse_results,cells
+text=Path('README.md').read_text()
+old=parse_results(text)
+part=text.split('\n## Results\n',1)[1].strip().split('\n\n',1)[0]
+lines=part.splitlines()
+rows=[cells(row) for row in lines[2:]]
+pairs=[(row[q],row[q+1]) for q in [0,2] for row in rows if row[q]]
+assert len(pairs)==len(old)
+i=[x[1] for x in old].index('fu-tang-han-zeng-gamma')
+print('Old neighbors',old[i-1:i+1])
+assert old[i-1][0]==old[i][0]
+news=[]
+for j,(cell,emoji) in enumerate(pairs):
+    if j==i:
+        news.append((f'**{old[i][0]}.** [{title}]({p}/)','⬜'))
+    rank=old[j][0]
+    if rank>old[i][0]:
+        cell=cell.replace(f'**{rank}.**',f'**{rank+1}.**',1)
+    news.append((cell,emoji))
+L=(len(news)+1)//2
+newrows=lines[:2]+['| '+' | '.join([*a,*b])+' |' for a,b in zip(news[:L],news[L:]+[('','')])]
+newtext=text.replace(part,'\n'.join(newrows))
+new=parse_results(newtext)
+assert [(s,e) for r,s,e in new if s!=slug]==[(s,e) for r,s,e in old]
+assert [re.sub(r'^\*\*\d+[.]\*\*','',s) for s,e in news if slug not in s]==[re.sub(r'^\*\*\d+[.]\*\*','',s) for s,e in pairs]
+Path('README.md').write_text(newtext)
+replace1('CONTENTS.md','| [Fu–Tang–Han–Zeng’s gamma-positivity',f'| [{title}]({p}/) | For each mean degree from four upward, an integer-valued permutation statistic admits a nonnegative half-integer expression in open vincular patterns but no nonnegative integer expression at the same length limit. [@NSXSHINOBI]({repo}/pull/1268) constructed the family with Codex. | Not formalized | [Proof]({p}/PROOF.md) · [Review and priority]({p}/AUDIT.md) · [Finite check]({p}/verify.py) |\n')
+replace1('docs/lean-status.md','| Fu–Tang–Han–Zeng’s gamma-positivity',f'| {title} | Not formalized | [Written counterexamples](../{p}/PROOF.md) for every mean degree at least four at the original length limit. The [finite verifier](../{p}/verify.py) checks the base case. The contributor’s separate quartic development uses `native_decide` and receives no Lean credit here. |\n')
+replace1('docs/verification.md','## Duke–Erdős–Rödl’s strong six-cycle problem',f'''## {title}
+
+Run `python3 {p}/verify.py` from the repository root with Python assertions enabled. The [verifier](../{p}/verify.py) checks the 64 assignments, the three linear combinations of equations and every selection of 26 positions in each of 64 test permutations. The [proof](../{p}/PROOF.md) handles all permutations and all mean degrees from four upward. See the [review and source comparison](../{p}/AUDIT.md).
+
+''')
+replace1('HISTORY.md','# History\n',f'''
+## 12 December 2026 — Integrality of permutation statistics
+
+[@NSXSHINOBI’s contribution]({repo}/pull/1268), developed with Codex, disproves the unrestricted extension of [Babson and Steingrímsson’s Remark 6](https://arxiv.org/html/2612.05763v1#Thmtheorem6) to higher mean degrees with the same pattern length limit. The [construction]({p}/) works in every degree from four upward. The [audit]({p}/AUDIT.md) distinguishes separate cubic and quartic results reported elsewhere and records the written review and verification scope.
+''',True)
+replace1('scripts/build_site.py','EXTERNAL_CREDIT = {\n',f'''    "{slug}": ExternalCredit(
+        "@NSXSHINOBI",
+        f"{{REPOSITORY}}/pull/1268",
+        "NSXSHINOBI developed the construction, proof and finite verifier with Codex.",
+    ),
+''',True)
+replace1('scripts/build_site.py','STATUS_LABEL_SLUGS = {\n',f'    "{title}": "{slug}",\n',True)
+replace1('site/search-aliases.json','  "fu-tang-han-zeng-gamma":',f'  "{slug}": ["Eric Babson", "Einar Steingrimsson", "Question 7", "Remark 6", "arXiv:2612.05763", "open vincular patterns", "nonnegative integral representation", "Mahonian pattern functions", "NSXSHINOBI"],\n')
+replace1('.github/workflows/verify.yml','      - name: Check the strong six-cycle construction\n',f'      - name: Check the Babson–Steingrímsson integrality obstruction\n        run: python3 {p}/verify.py\n')
+p.mkdir()
+src=f'28cf76d2150c69248fd6f48c4c04d065147fee11:results/{slug}/'
+def fetch(name):
+    return git('show',src+name).replace('\r\n','\n')
+(p/'verify.py').write_text(fetch('verify.py'))
+pr=fetch('PROOF.md')
+pr=pr.replace('Thmquestion7','Thmtheorem7')
+pr=pr.replace('This concerns the proposed extension of Theorem 5, which preserves the maximum pattern length.', 'The proposed extension of Remark 6 keeps the maximum pattern length fixed.').replace('html/2612.05763#','html/2612.05763v1#')
+pr=pr.replace('[Lean formalization and replay](FORMALIZATION.md) · ', f'[NSXSHINOBI, with Codex]({repo}/pull/1268) · ')
+pr=pr.replace('`Certificate.lean` verifies the entire table parity and the arithmetic obstruction without relying on a solver. `verify.py` independently checks the same certificate with exact integers.', 'The [finite verifier](verify.py) checks all assignments and the three linear combinations with exact integers.')
+pr=pr.replace('The two bits can agree, and when the gap contains a single letter they necessarily agree.', 'When the gap contains a single letter, the two bits necessarily agree.')
+pr=pr.replace('This proves that the mean of our nonzero $F$ has degree $b+1$.','The test permutations below realize assignments of positive weight, so at least one coefficient is positive. The mean of $F$ therefore has degree $b+1$.')
+pr=pr.replace('This forces the whole marker.', 'This forces the whole marker. Passing to a subword may create new adjacencies but cannot create a new subsequence in the required relative order.')
+pr=pr.split('## Scope and priority')[0].rstrip()+'''
+
+## Scope
+
+The argument makes no assertion about cubic growth or representations with a longer output length. It leaves intact the quadratic result of Remark 6 and the separate Mahonian questions. The [source and priority record](AUDIT.md) discusses the other constructions.
+'''
+pr=re.sub(r'\$([^$\n]+)\$',lambda m:'$`'+m.group(1)+'`$',pr)
+(p/'PROOF.md').write_text(pr)
+for f in ['README.md','AUDIT.md']:
+    (p/f).write_text((Path(__file__).parent/('B'+f)).read_text())
+print('New rows',len(new),'rank and neighbors',new[i-1:i+2])
+print('Proof $ symbols',pr.count('$'),'inline ticks',pr.count('`'))

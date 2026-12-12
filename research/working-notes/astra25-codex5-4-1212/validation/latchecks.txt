@@ -1,0 +1,44 @@
+#!/usr/bin/env bash
+set -eu
+source "$W/pc/use"
+cd "$W/latpub"
+sha=$(git rev-parse HEAD)
+out="$W/check-$sha"
+mkdir -p "$out"
+echo "$sha $(git rev-parse HEAD^{tree}) $(git rev-parse origin/main)" | tee "$out/tree"
+date -u | tee "$out/begin"
+test -z "$(git status --porcelain)"
+python3 -c 'import sys,markdown_it; print(sys.version,markdown_it.__version__);assert sys.version_info>=(3,12) and markdown_it.__version__=="4.2.0"'
+pandoc --version | head -1
+git diff origin/main HEAD --check
+check() {
+    name=$1
+    shift
+    echo "$(date -u +%T) start $name"
+    if "$@" >"$out/$name.log" 2>&1; then
+        echo "PASS $(date -u +%T)" >"$out/$name.status"
+        echo "$(date -u +%T) PASS $name"
+        tail -3 "$out/$name.log" | cut -c1-200
+    else
+        code=$?
+        echo "FAIL $code" >"$out/$name.status"
+        echo "$(date -u +%T) FAIL $name ($code)"
+        tail -12 "$out/$name.log" | cut -c1-180
+        return "$code"
+    fi
+}
+check readme python3 scripts/check_readme_verification.py
+{ for retry in 1 2 3; do
+if check github python3 scripts/check_github_math.py --changed-since origin/main; then exit 0; fi
+grep -qiE "timeout|temporar|reset by peer|tls hand|rate limit|HTTP [45]|EOF" "$out/github.log" || exit 3
+done; exit 1; } & mathpid=$!
+check docs python3 scripts/check_lean_docs.py & docpid=$!
+check math bash "$W/lat-math" & verifier=$!
+check sitetest python3 scripts/test_build_site.py
+wait "$verifier"; wait "$docpid"; wait "$mathpid"
+check build python3 scripts/build_site.py --workers 2 --base-url https://itsdavis.com/solved-conjectures/
+check site python3 scripts/check_site.py _site
+
+test "$sha" = "$(git rev-parse HEAD)"
+test -z "$(git status --porcelain)"
+date -u | tee "$out/finish"
