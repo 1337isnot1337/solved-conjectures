@@ -1,5 +1,9 @@
 # History
 
+## 11 December 2026 — Exact forbidden subset sums
+
+[The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
+
 ## 11 December 2026 — Growth of the gap from the Moore bound
 
 [Biggs and Ito’s first question](results/moore-fixed-radius/EVEN.md) has an affirmative answer for every even girth they specify. A determinant and a polynomial trace estimate settle the positive-excess cases at girths eight and twelve and give a growing lower bound for positive bipartite defect at every fixed diameter from four on. The [companion theorem](results/moore-fixed-radius/PROOF.md) gives a power lower bound for both odd-girth excess and diameter defect at every fixed radius at least three.
@@ -24,9 +28,9 @@ The [two proofs](results/erdos-pomerance-mean-matching/) establish the conjectur
 
 [The exact extrema](results/ceg-covering-extrema/) hold for every uniformity at least three and every admissible order. The [structural theorem](results/ceg-covering-extrema/structure.md) identifies the forced and optional edges of every maximizer at large orders. The proof includes [finite checks](results/ceg-covering-extrema/verify.py) and a [self-review and source record](results/ceg-covering-extrema/sources.md). Independent review and Lean verification are absent.
 
-## 11 December 2026 — The one-third threshold for ordinary eight-cycle connectivity
+## 11 December 2026 — The one-third threshold for ordinary and strong eight-cycle connectivity
 
-The [converse](results/fox-sudakov-eight-cycles/) to [Li’s internal theorem](https://arxiv.org/abs/2606.06522v1) answers [Fox and Sudakov’s question on p. 1061](https://people.math.ethz.ch/~sudakovb/cycle-connected.pdf). The quadratic guarantee holds through $`\beta=1/3`$ and fails by a power above it. The [sparse estimate](results/fox-sudakov-eight-cycles/sparse.md) also determines when unbounded growth stops. These written proofs have author checks only.
+The [converse](results/fox-sudakov-eight-cycles/) to [Li’s internal theorem](https://arxiv.org/abs/2606.06522v1) answers [Fox and Sudakov’s question on p. 1061](https://people.math.ethz.ch/~sudakovb/cycle-connected.pdf). The quadratic guarantee holds through $`\beta=1/3`$ and fails by a power above it. The [strong version](results/fox-sudakov-eight-cycles/strong.md) also supplies a cycle of length at most six for incident pairs throughout the positive range. The [sparse estimate](results/fox-sudakov-eight-cycles/sparse.md) also determines when unbounded growth stops. These written proofs have author checks only.
 
 ## 11 December 2026 — Plagne’s conjectures on exact additive bases
 
@@ -52,6 +56,10 @@ Answers [Problem 4.6](https://sites.math.unt.edu/~mauldin/papers/no153.pdf#page=
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
 
+## 11 December 2026 — Binary digit changes and expansion by 3-smooth numbers
+
+Proves an elementary lower bound of order $`m^{\log_2 3}`$ and an ineffective bound of order $`m^{2-\epsilon}`$ for every fixed $\epsilon\gt0$ for the total number of binary digit changes among the first $m$ powers of three. Both bounds hold uniformly after multiplication by an odd positive integer. The density-one theorem also gives $`n^{1-o(1)}`$ changes in the digits of $c^n$ in base $b$ for multiplicatively independent $b,c\ge2$, outside a set of exponents of natural density zero. The resulting gain in prefix density still tends to zero. [Partial result on Erdős #1146](results/erdos-1146-expansion/) · [Sources and checks](results/erdos-1146-expansion/AUDIT.md)
+
 ## 11 December 2026 — The four-uniform jump conjecture
 
 [A cyclic construction](results/erdos-1075-uniformity-four/) gives normalized 4-graph Lagrangians strictly above one and tending to one. It disproves the four-uniform case of Erdős’s 1974 conjecture. Gu had already settled the general question by disproving each case from five onward. The three-uniform case remains open.
@@ -67,6 +75,10 @@ Answers [Problem 4.6](https://sites.math.unt.edu/~mauldin/papers/no153.pdf#page=
 ## 11 December 2026 — Duke–Erdős–Rödl’s strong six-cycle problem
 
 The [matrix construction](results/erdos-584-strong-c6/) separates strong and ordinary six-cycle connectivity by a power of the graph order for each fixed exponent between zero and one half. This answers the small-exponent question in §3 of [Duke, Erdős and Rödl (1984)](https://users.renyi.hu/~p_erdos/1984-09.pdf). The written proof has author checks only, with no independent review or Lean formalization. The optimal strong exponent remains open.
+
+## 11 December 2026 — Erdős–Graham’s integer cutoffs for forbidden subset sums
+
+[The proof](results/erdos-361-critical/PROOF.md) gives the eventual exact maximum for every fixed positive integer cutoff parameter. It separates two limiting densities at the same least nondivisor and [determines the optimal inverse range](results/erdos-361-critical/RANGE.md). See the [source and verification record](results/erdos-361-critical/REVIEW.md) for the limits of the real-cutoff results and finite tests. No independent review or Lean verification.
 
 ## 11 December 2026 — Erdős’s additive irreducibility conjecture for perturbed squares
 

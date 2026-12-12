@@ -1,7 +1,8 @@
 {
+  "erdos-1146-expansion": ["Erdős problem 1146", "Erdos 1146", "essential component", "Schnirelmann density", "binary digit changes", "powers of three", "multiplicatively independent bases", "decimal powers of two", "3-smooth numbers", "Subspace Theorem"],
   "ulam-triple-decompositions": ["Chung Erdos Graham", "Chung Erdős Spencer", "minimal decompositions of hypergraphs", "mutually isomorphic subhypergraphs", "U-decomposition", "triple systems", "common subhypergraphs", "Stanislaw Ulam"],
   "green-ruzsa-prime-sumsets": ["Green Ruzsa", "Verstraëte", "counting sumsets", "cyclic difference sets", "Sargsyan", "10.1556/SSCMath.41.2004.3.2"],
-  "fox-sudakov-eight-cycles": ["Erdős 584", "Erdos 584", "Duke Erdos Rodl", "Fox Sudakov", "ordinary cycle-connected subgraphs", "C8-connected", "eight-cycle threshold", "eight-cycle connectivity", "one-third threshold", "short common cycles"],
+  "fox-sudakov-eight-cycles": ["Erdős 584", "Erdos 584", "Duke Erdos Rodl", "Fox Sudakov", "ordinary cycle-connected subgraphs", "strong eight-cycle connectivity", "strongly C8-connected", "C8-connected", "eight-cycle threshold", "eight-cycle connectivity", "one-third threshold", "short common cycles"],
   "erdos-36-minimum-overlap": ["Erdős problem 36", "Erdos 36", "minimum overlap constant", "signed differences", "window moments", "Swinnerton-Dyer"],
   "akbari-ghandehari-hadian-mohammadian-commuting-graphs": ["Akbari Ghandehari Hadian Mohammadian", "AGHM conjecture", "commuting graph", "finite matrix rings", "M_m(F_q)", "arXiv:2610.37150", "Shahverdi Shahverdi", "Abdollahi", "Dorbidi", "Jacobson radical", "odd matrix rings"],
   "micheli-papikian-drinfeld-isogeny-stabilization": ["Micheli Papikian", "Conjecture 3.10", "arXiv:2604.17080", "Drinfeld module", "supersingular Drinfeld module", "isogeny spaces", "stabilization index", "skew polynomial", "division algebra", "maximal order"],
@@ -18,6 +19,7 @@
   "erdos-1075-uniformity-four": ["Erdős Problem 1075", "Erdos 1075", "Erdős 837", "3/32", "1/256", "four-uniform hypergraphs", "jumping constant", "non-jump", "Lagrangian", "Turán density", "Qiyuan Gu"],
   "afkk-random-induced-subgraphs": ["AFKK", "Alon Friedgut Kalai Kindler", "random vertex sampling", "independence number", "arXiv:2208.06858", "Conjecture 2.9", "bounded blockers", "Conjecture 5.1"],
   "erdos-584-strong-c6": ["Erdős Problem 584", "Erdos 584", "Duke Erdos Rodl", "strongly C6-connected", "cycle-connected subgraphs", "internal four-cycles", "matrix lifts", "short common cycles"],
+  "erdos-361": ["Erdős Problem 361", "Erdos 361", "Matijasevick", "forbidden subset sums", "least nondivisor", "2611.17205"],
   "erdos-1095-uniform-lcm": ["Erdős Problem 1095", "Erdos 1095", "A003458", "Ecklund", "Erdős–Selfridge function", "binomial coefficients", "least common multiple"],
   "erdos-23-vega": ["Erdős Problem 23", "Erdos 23", "Vega graphs", "triangle-free Max Cut", "bipartization", "LPR 2002.01498"],
   "soukup-complementary-graph-product": ["Lajos Soukup", "Daniel T. Soukup", "Hedetniemi", "arXiv:2610.08027", "Problem 1.4", "complementary graphs", "Countryman line", "finite order dimension", "Boolean combinations of permutation graphs", "Boolean order representations", "Galvin–Shelah four colors", "Aronszajn grid", "well-order threshold", "monochromatic induced matching", "chain graph cover", "semi-open coloring axiom", "SOCA", "bounded proper forcing axiom"],
@@ -482,6 +484,7 @@
     "Legendre pairs",
     "automorphism obstruction"
   ],
+  "erdos-361-critical": ["Erdős Problem 361", "Erdos 361", "Erdos Graham", "Alon subset sums", "integer cutoff", "Matijasevick 9.1", "Matijasevick 9.2", "inverse range", "least nondivisor", "2611.17205"],
   "hhp-gap-monotonicity": ["Hegyvari Hennecart Plagne", "restricted sumsets", "restricted addition", "gap monotonicity", "restricted additive basis", "Conjecture 6", "S0963548306008224"],
   "hegyvari-floor-doubling": [
     "Norbert Hegyvari",

@@ -111,7 +111,7 @@ UNRANKED_SUPPLEMENTS = {
 }
 SCOPE_LABELS = {"partial": "Partial result on an open problem", "supplement": "Unranked supplement"}
 PARTIAL_CATEGORIES = {
-    "fox-sudakov-eight-cycles": "Graph theory and discrete geometry",
+    "erdos-1146-expansion": "Number theory, packing and partitions",
     "erdos-36-minimum-overlap": "Number theory, packing and partitions",
     "circular-index-upper-half-remaining-deltas": "Graph theory and discrete geometry",
     "wild-number-complete-graphs": "Graph theory and discrete geometry",
@@ -132,6 +132,7 @@ SOURCE_TITLES = {
     "docs/formalization.md": "Lean formalization guide",
 }
 STATUS_LABEL_SLUGS = {
+    "Erdős essential-component conjecture": "erdos-1146-expansion",
     "Erdős–Pomerance’s mean matching conjecture": "erdos-pomerance-mean-matching",
     "Fox–Sudakov’s eight-cycle exponent question": "fox-sudakov-eight-cycles",
     "Erdős’s minimum overlap problem": "erdos-36-minimum-overlap",
@@ -146,6 +147,7 @@ STATUS_LABEL_SLUGS = {
     "Ulam decompositions of triple systems": "ulam-triple-decompositions",
     "Alon–Friedgut–Kalai–Kindler’s random independent-set conjecture": "afkk-random-induced-subgraphs",
     "Duke–Erdős–Rödl’s strong six-cycle problem": "erdos-584-strong-c6",
+    "Matijasevick’s odd-target conjecture": "erdos-361",
     "Erdős’s additive irreducibility conjecture for perturbed squares": "erdos-perturbed-squares",
     "Erdős’s square-modulus density question": "erdos-676-square-density",
     "Erdős–Selfridge least-common-multiple exceptions": "erdos-1095-uniform-lcm",
@@ -238,6 +240,7 @@ STATUS_LABEL_SLUGS = {
     "Ferroni–Higashitani’s edge-polytope Ehrhart positivity conjecture": "ferroni-higashitani-edge-polytope-ehrhart",
     "Parashar’s regular constituent conjecture": "parashar-gln-regular-principal-series",
     "Shiu’s harmonic denominator counting conjecture": "shiu-harmonic-denominators",
+    "Erdős–Graham’s integer cutoffs for forbidden subset sums": "erdos-361-critical",
     "Hegyvári–Hennecart–Plagne’s restricted-gap conjecture": "hhp-gap-monotonicity",
     "Hegyvári’s conjecture": "hegyvari-floor-doubling",
     "Ma–Tang’s random subset-sum threshold conjecture": "ma-tang-random-subset-sums",

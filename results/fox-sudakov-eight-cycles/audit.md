@@ -35,3 +35,7 @@ It also tests all 65,536 labelled subgraphs of the complete bipartite graph on f
 [The polynomial checker](polynomial.py) tests an interpolation example over $`\mathbb F_{13}`$ and 62,000 translated differences for small shift spaces over $`\mathbb F_5`$. The tests do not establish the asymptotic probability estimates.
 
 [The center checker](center.py) enumerates translates for triples of quadratic directions over $`\mathbb F_5`$ after translating one intersection to the origin. A three-line example at degree three checks why the number of directions matters. In the small binary matrix system the largest family drops from 16 to 4 when one requires two witnesses. The script enumerates the use of four indices across three arms and checks sample exponent identities in rational arithmetic.
+
+## The shorter witness for incident edges
+
+The [additional argument](strong.md) uses the same one-third threshold and the same obstruction. It upgrades the positive conclusion to six edges for incident pairs. The order estimates away from the quadratic range remain statements about ordinary connectivity. See the [research supplement](https://github.com/1337isnot1337/solved-conjectures/tree/a1395fb17aef6abad9aa5d42fd6729a97883c178/research/fox-sudakov-eight-cycles), the [finite routing checker](strong.py) and the source comparison in the new proof.

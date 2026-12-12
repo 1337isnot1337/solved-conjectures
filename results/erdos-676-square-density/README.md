@@ -1,6 +1,6 @@
 # Erdős’s square-modulus density question
 
-Choose any set of integers $`m\ge2`$ and, for each one, a width $`0\le w_m\lt m^2`$. Ask whether almost every positive integer $`n`$ has a representation $`n=a m^2+b`$ with $`a\ge1`$ and $`0\le b\lt w_m`$.
+Choose any set of integers $`m\ge2`$ and, for each one, an integer width $`0\le w_m\lt m^2`$. Ask whether almost every positive integer $`n`$ has a representation $`n=a m^2+b`$ with $`a\ge1`$ and $`0\le b\lt w_m`$.
 
 **Almost every integer has a representation exactly when $`\sum_m w_m/m^2`$ diverges.** In the convergent case the exceptions have a positive natural density. In the divergent case almost every integer has at least any prescribed fixed number of distinct hitting bases. At width $`m`$ this proves the reciprocal-sum criterion proposed by Erdős in 1979.
 
