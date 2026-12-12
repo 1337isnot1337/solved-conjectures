@@ -79,7 +79,7 @@ By averaging over $`y`$ first, its bias satisfies
 =\mathbb E_w 2^{-\mathop{\mathrm{rank}}\beta(v,w)}\ge 2^{-o(m)}.
 ```
 
-Thus its analytic rank, the negative binary logarithm of the bias, is $`o(m)`$. By [Chen and Ye, Theorem 1.1](https://arxiv.org/pdf/2611.30721v1#page=2), its partition rank is $`o(m)`$. Each term of a partition rank decomposition of a trilinear form is a linear factor in one variable times a bilinear factor in the others. Intersect the kernels of the linear factors separately in each variable. We obtain subspaces $`W_v\le H`$, $`Y_v,X_v\le V`$, each of codimension $`o(m)`$, with
+Thus its analytic rank, the negative binary logarithm of the bias, is $`o(m)`$. By [Lampert, Theorem 1.2](https://arxiv.org/pdf/2404.19704v2#page=2), or [Chen and Ye, Theorem 1.1](https://arxiv.org/pdf/2611.30721v1#page=2), its partition rank is $`o(m)`$. Each term of a partition rank decomposition of a trilinear form is a linear factor in one variable times a bilinear factor in the others. Intersect the kernels of the linear factors separately in each variable. We obtain subspaces $`W_v\le H`$, $`Y_v,X_v\le V`$, each of codimension $`o(m)`$, with
 
 ```math
 R_v(W_v,Y_v,X_v)=0.
@@ -171,7 +171,7 @@ The density of $`B`$ in $`H`$ is at least $`2^{-o(m)}`$. Averaging contradicts (
 
 ## 5. A weaker bound with an elementary matrix step
 
-For comparison, one can still get $`|N_F|\ge c' 2^m m/\log(2m)`$ without the recent theorem of Chen and Ye. The rest of the [main proof](PROOF.md), including its additive combinatorics inputs, stays the same. Suppose $`C=|E_{\mathrm{masks}}|/2^m`$ satisfies $`C\log(2m)=o(m)`$, where $`E_{\mathrm{masks}}`$ is the full mask set including zero from that proof. The flat has dimension $`m+O(C)`$, the density is at least $`2^{-O(C)}`$ and the nullities are $`m+O(h)`$ with $`h=\log_2(2C)`$. Every rank error in Section 1 is $`O(h)`$. For a given $`v\in B`$, a proportion $`2^{-O(C)}`$ or more of the $`w\in H`$ satisfy $`\mathop{\mathrm{rank}}\beta(v,w)=O(h)`$. Use the following two facts.
+For comparison, one can still get $`|N_F|\ge c' 2^m m/\log(2m)`$ without invoking a trilinear rank theorem. The rest of the [main proof](PROOF.md), including its additive combinatorics inputs, stays the same. Suppose $`C=|E_{\mathrm{masks}}|/2^m`$ satisfies $`C\log(2m)=o(m)`$, where $`E_{\mathrm{masks}}`$ is the full mask set including zero from that proof. The flat has dimension $`m+O(C)`$, the density is at least $`2^{-O(C)}`$ and the nullities are $`m+O(h)`$ with $`h=\log_2(2C)`$. Every rank error in Section 1 is $`O(h)`$. For a given $`v\in B`$, a proportion $`2^{-O(C)}`$ or more of the $`w\in H`$ satisfy $`\mathop{\mathrm{rank}}\beta(v,w)=O(h)`$. Use the following two facts.
 
 **Dense sums.** If $`B`$ has density at least $`\exp(-O(C))`$ in a binary vector space, sums of $`O(C)`$ elements of $`B`$ contain a subspace of codimension $`O(C)`$.
 

@@ -2,7 +2,7 @@
 
 Let $`V`$ and $`Y`$ be binary vector spaces of dimension $`2m`$. A map $`F:V\to Y`$ is almost perfect nonlinear (APN) if for each $`x\ne0`$ every value of $`F(z+x)+F(z)`$ occurs at most twice. A Boolean function on $`V`$ is bent if all its unnormalized Walsh coefficients have absolute value $`2^m`$.
 
-**Theorem.** There is an absolute constant $`c>0`$ such that for every $`m\ge2`$ and every quadratic APN map as above,
+**Theorem.** With the absolute constant $`c=2^{-21}`$, for every $`m\ge2`$ and every quadratic APN map as above,
 
 ```math
 \#\{b\in Y^\vee\setminus\{0\}: b\circ F\text{ is not bent}\}
@@ -46,7 +46,7 @@ K_b\cap K_{b'}=0 \quad (b,b'\ne 0,\ b\ne b'),
 
 Second, $`1_E`$ has Boolean degree at most $`m`$. In fact it is one plus the Pfaffian of $`A_b`$. The Pfaffian is homogeneous of degree $`m`$ in the matrix entries and its square is the determinant. This also follows in characteristic two by pairing inverse permutations in the determinant expansion, leaving just perfect matchings. In particular, $`|E|\ge M`$. We use here and below the elementary minimum weight bound. A nonzero multilinear binary polynomial of degree at most $`j`$ in $`s`$ variables has at least $`2^{s-j}`$ ones. Fixing all variables outside a monomial of maximum degree leaves that monomial and hence at least one nonzero value per fixing.
 
-It suffices to rule out a sequence with
+First, to prove the bound with some absolute positive constant, it suffices to rule out a sequence with
 
 ```math
 m\to\infty,\qquad C=o(m).
@@ -113,6 +113,42 @@ By (3) and $`|S|\ge M/(2C)`$ we have $`\mathcal E(S)\ge |S|^3/L`$ with $`L\le\ex
 
 The ambient group has exponent two. By [Gowers, Green, Manners and Tao, Theorem 1.2](https://arxiv.org/pdf/2311.05762#page=2), $`S'`$ is covered by $`\exp(O(C))`$ cosets of a subspace of size at most $`|S'|`$. Some such affine flat contains at least $`M\exp(-O(C))`$ points of $`S`$. It has dimension $`m+O(C)`$, and the density of $`S`$ in it is at least $`\exp(-O(C))`$.
 
-This contradicts the [matrix lemma](MATRICES.md) with the linear family $`b\mapsto A_b`$, by (1), (2) and the definition of $`S`$. This proves the theorem.
+This contradicts the [matrix lemma](MATRICES.md) with the linear family $`b\mapsto A_b`$, by (1), (2) and the definition of $`S`$. This proves the theorem up to the explicit choice of constant.
 
 The argument gives no classification of the possible Walsh spectra, and does not assume that the non-bent components all have the same Walsh amplitude.
+
+## 4. An explicit constant
+
+One may take $`c=2^{-21}`$. We give the estimates to make the bound effective. There is substantial slack and the constant is not optimized.
+
+Suppose $`m\ge 2^{20} C`$. Set $`t=\log_2(4C)\le 2C`$. Nullities on $`S`$ lie between $`m-t`$ and $`m+t`$. By (3) the energy parameter in Section 3 can be taken to satisfy
+
+```math
+L=2C^2\exp(16C)\le 2^{27C}.
+```
+
+Reiher and Schoen give $`|S'|\ge (3/4)L^{-1/2}|S|\ge 2^{m-16C}`$ with doubling constant at most $`K=2^{51} L^4\le 2^{160C}`$. Gowers, Green, Manners and Tao give at most $`2K^{12}`$ cosets. Thus the chosen flat contains at least $`2^{m-1937C}`$ members of $`S`$ and has dimension
+
+```math
+m-1937C\le k\le m+C .
+```
+
+Follow the [matrix argument](MATRICES.md) with those members in the flat. Its initial density is at least $`2^{-2000C}`$. The nonzero difference can be chosen with $`\eta\ge 2^{-4100C}`$ by averaging, using that there are at least two members. Thus $`|B|\ge 2^{m-6200C}`$ and $`|B|/2^k\ge 2^{-4101C}`$.
+
+We now use the notation and equation numbers of the matrix argument.
+
+* In (1) the nullity is at most $`2t`$. Thus $`J-A_d`$ has rank at most $`2t`$ and $`T_b^2+T_b`$ has rank at most $`4t`$ for $`b\in E`$. Indeed it vanishes on the first kernel, has rank at most $`2t`$ on the second, and their sum has codimension at most $`2t`$.
+* The restricted radical in the construction of $`V_1`$ has dimension at most $`2t`$ before perturbation and at most $`4t`$ afterwards. Take $`m-5t\le\dim V_1\le m+t`$. The intersection of $`\ker A_{a+d}`$ with $`V_2`$ has dimension at least $`m-3t`$, since only the perturbation can pair that kernel with $`V_1`$. Its codimension in $`V_2`$ is at most $`8t`$, and $`T_a-P`$ has rank at most $`2t`$ on that intersection. Hence $`T_a-P`$ has rank at most $`10t`$. In (2) the error rank is at most $`2(4t)+2(10t)=28t`$.
+* For fixed $`v\in B`$, the commutator has rank at most $`84t`$ on at least a $`2^{-8201C}`$ proportion of the shifts. The analytic rank of $`R_v`$ is therefore at most $`8500C`$. By [Lampert, Theorem 1.2](https://arxiv.org/pdf/2404.19704v2#page=2), a binary trilinear form of analytic rank $`a_0`$ has slice rank at most $`5a_0+4\log_2(a_0+1)+29`$. For three variables this is partition rank. Thus (3) holds with **total** codimension at most $`45000C`$.
+* In (4), $`\alpha\le(1+1/25)^k 25^l\le 2^{m/16+226000C}`$ by $`(26/25)^{16}<2`$ and $`l\le 45000C`$. In (5), squaring costs at most $`4t`$ in nullity by (1), the endpoint errors cost at most $`56t`$, and the commutator costs at most $`45000C`$. Using $`\dim V_1\ge m-5t`$ gives rank at least $`m-46000C`$ on each edge.
+
+The collision estimate (6) now gives
+
+```math
+\mathbb E_x 2^{-r_x}
+\le 2^{m/16+226000C}\left(2^{-m+6200C}+2^{-m+46000C}\right).
+```
+
+Since $`\mathop{\mathrm{rank}}g_x\ge \max(0,2r_x-\dim V_1)`$, the probability in (7) is at most $`2^{\dim V_1/2}\mathbb E_x2^{-r_x}\le 2^{-7m/16+273000C}`$. The lower estimate in Section 4 of the matrix argument costs at most $`4101C`$ in the exponent for sampling $`v\in B`$, at most $`28t`$ for (2), and at most twice the total codimension in (3) for all other restrictions. It gives probability at least $`2^{-95000C}`$. These estimates contradict $`m\ge 2^{20} C`$.
+
+Consequently $`C>m/2^{20}`$. Removing the zero mask costs at most half the count, proving the claimed constant.
