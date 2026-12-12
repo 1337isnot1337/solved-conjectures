@@ -1,7 +1,7 @@
 # Review of the planar degree bounds
 
 Cinna Davis directed this project. Codex developed the proofs,
-wrote the verifier and conducted the following author audit on
+wrote the verifiers and conducted the following author audit on
 12 December 2026. There has been no independent review, external
 refereeing or Lean verification. The [temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264)
 applies to this partial result.
@@ -24,7 +24,9 @@ obtain $`2n/3`$ at multiples of six. The [construction here](README.md)
 uses four hubs, edges within pairs of common neighbours and an
 assignment argument to obtain $`n/2+3`$ for every even
 $`n\ge4`$. The [lower bound](LOWER.md) is $`2n/5-O(1)`$.
-The leading coefficient and eventual exact value remain open.
+The [square obstruction](square.md) and [integral upper bound](fullcells.md)
+determine the minimum to within an additive constant as $4n/9+O(1)$.
+The eventual exact value remains open.
 
 For separators we apply [Joret, Lochet and Seweryn, Theorem 1](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v30i4p12/pdf/#page=2)
 to the planar case, which also follows from earlier planar
@@ -36,7 +38,41 @@ clique to be at least five, increasing it if necessary, and use
 edge expansion at least one. This covers the adjacent Conjecture 15
 of Girão and coauthors, which we exclude from the claim.
 
-## Proof audit
+## Audit of the sharp leading coefficient
+
+* The [lower bound](square.md) keeps the same pairing for both
+  cuts forming the square metric. Only as many collapsed positions
+  as there are opposite spokes receive the high price. The block
+  loss is required to diverge, with all strip and exceptional
+  losses bounded. The obstruction gives equal type counts to
+  bounded error for graphs within bounded error of the optimum.
+* The [upper bound](fullcells.md) uses a price on each refined
+  metric ray. The two-step test checks a common repair for the rays
+  of a chamber, so the proof applies to any nonnegative combination
+  in the chamber. The split at a repeated step retains both
+  closing triples and uses nonnegative slack. A constant odd
+  subword has a two-step repair by changing one relation.
+* Reversal affects long runs only through the two end vectors
+  and boundary demands. Blocked runs consume distinct numerical
+  incidences. This leaves either a margin on the nonsingleton
+  tests or enough assignable triangle cells. The case split
+  precedes separation and uses only the pairing.
+* The rounding preserves the twelve mark counts and ten demands
+  to absolute error by bisecting local vectors. Reopening a closed
+  artificial pair removes its bonus. The original eight edges
+  give degree excess two at every hub after accounting for the
+  six special terminals. The final operation switches preserve
+  all five degree sums and the missing apex pair.
+* The [cycle audit](audit-runs.py) is a supplemental stress test.
+  Up to relabelling, rotation and choice of traversal it includes
+  every oriented assignment on cycles of lengths two through five.
+  The first spoke can be taken to enter at apex 0 and leave at
+  hub 2. With only triangles the first cell can use 2 then 3.
+  It checks 112,704 words, 329,820 reversals, 28,575 loop gains
+  and 31,552 forced marks. These are distinct test cases with
+  repetitions under symmetry, not counts of orbits.
+
+## Earlier proof audit
 
 * **Planarity and counts.** Repeated insertions can keep every
   face triangular until auxiliary edges are removed. No auxiliary
@@ -90,7 +126,25 @@ of Girão and coauthors, which we exclude from the claim.
 
 ## Reproducible checks
 
-Run `python3 -I -B verify.py` from this directory. The program
+For the sharp coefficient run the following from this directory.
+The price certificate imports the ray enumerator, so keep the files together.
+
+```sh
+python3 -I -B exact-lower.py
+python3 -I -B square.py
+python3 -I -B exact-half.py
+python3 -I -B fullcells.py
+python3 -I -B audit-runs.py
+```
+
+The full-cell price proof checks 100 rays, 426 chambers, 46 chamber
+classes and 4,480 prefixes in the 16 classes requiring the two-step
+argument. The cycle audit and lower-bound checks support the written
+arguments. The [restricted construction](exact-routing.md) has its
+own `python3 -I -B exact-routing.py` check.
+
+Run `python3 -I -B verify.py` for the four-hub construction and
+initial lower bound. The program
 uses exact arithmetic and the Python standard library.
 
 1. It tests all prescriptions through 600 cells for the degree
@@ -143,3 +197,14 @@ the [unrestricted degree problem](https://github.com/1337isnot1337/solved-conjec
 from this [planar problem](https://github.com/1337isnot1337/solved-conjectures/issues/1655).
 The [bounded-error argument and checks](https://github.com/1337isnot1337/solved-conjectures/commit/7a166284c9d71b62719aaee98cb1ede8513b4155)
 are preserved in the research history.
+
+On 12 December 2026 the renewed search for the four-ninths
+coefficient, integral planar path-pairability, the DOI, the
+preprint and related results again found only the diameter paper
+among citations returned by Semantic Scholar. The OpenAlex forward
+query was still throttled. Searches of main `c568ea65d` and research
+`f93cfc399`, open and closed issues and PRs distinguished the
+unrestricted work on [PR 1550](https://github.com/1337isnot1337/solved-conjectures/pull/1550)
+from this [single planar package](https://github.com/1337isnot1337/solved-conjectures/pull/1746).
+The new rounding argument uses the established
+[Hobby–Rice theorem](https://ntrl.ntis.gov/NTRL/dashboard/searchResults/titleDetail/ADA024078.xhtml).

@@ -3,7 +3,8 @@
 **Partial result on [Problem 16 of Girão, Mészáros, Popielarz and Snyder](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v26i2p18/pdf/#page=13).**
 See also [Problem 4.2 of the preprint](https://arxiv.org/pdf/1705.06068v1#page=13)
 and [issue 1655](https://github.com/1337isnot1337/solved-conjectures/issues/1655).
-The written proofs have [finite checks and an author audit](REVIEW.md).
+The upper bound uses a [finite price certificate](fullcells.py).
+See [reproduction and author audit](REVIEW.md).
 There is no Lean formalization. The proofs have had no independent
 review.
 
@@ -13,14 +14,21 @@ The paths may share vertices. The question asks for the least possible
 maximum degree $`\Delta_{\min}^p(n)`$ among such planar graphs for all
 sufficiently large even $`n`$.
 
-**Theorem.** For every even $`n\ge4`$,
+**Theorem.** As even $n$ tends to infinity,
 
 ```math
-4n/9-O(1)\le\Delta_{\min}^p(n)\le n/2+3.
+\Delta_{\min}^p(n)=4n/9+O(1).
 ```
 
-For $`n\equiv4\pmod{12}`$ the construction has maximum degree $`n/2+1`$.
-This improves the leading constant in the $`2n/3`$ construction of
+The [integral construction](fullcells.md) uses five hubs and adjacent
+pairs of positions along the nine edges of a triangular bipyramid.
+An extra constant number of cells on the triangle edges allows
+rounding an assignment and routing every pairing. In contrast,
+[half-integral routing](exact-half.md) has leading coefficient $2/5$.
+
+For all even $n\ge4$, the simpler four-hub proof below gives
+$\Delta_{\min}^p(n)\le n/2+3$, with $n/2+1$ when $n\equiv4\pmod{12}$.
+Compare the $2n/3$ construction of
 [Theorem 3 of the paper](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v26i2p18/pdf/#page=4).
 The [lower bound and structure theorem](LOWER.md) show that for
 any fixed $`c<1/2`$, if the maximum degree is at most $`cn`$
@@ -56,7 +64,7 @@ including pairs involving the hubs. The lower bound to within
 an additive constant holds even for arbitrary fractional flow.
 [Exact finite verifier](exact-half.py).
 
-## 1. The graph and its local routes
+## 1. The four-hub graph and its local routes
 
 Start with a plane $`K_4`$ and call its vertices hubs. Put $`m=(n-4)/2`$.
 Distribute $`m`$ cells over the six hub edges, with $`m_e`$ cells
