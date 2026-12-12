@@ -1,5 +1,9 @@
 # History
 
+## 11 December 2026 — Opposite edges in Conway’s 99-graph problem
+
+Proves [connectivity under opposite-edge moves](results/conway-99-transport/PROOF.md) in any hypothetical Conway graph. The [ordered version](results/conway-99-transport/DIRECTED.md) also determines the commuting matrices supported on edges and the diagonal. It implies [finiteness of connected covers preserving squares](results/conway-99-transport/COVERS.md). An [integral bound](results/conway-99-transport/RANK.md) proves the unsigned square rank in odd characteristic, including the characteristic-three question in the Wave 181 audit. The existence question remains open. [Scope, sources and checks](results/conway-99-transport/REVIEW.md)
+
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
