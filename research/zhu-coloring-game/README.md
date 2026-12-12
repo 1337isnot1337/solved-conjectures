@@ -4,6 +4,8 @@
 
 **Partial result, 11 December 2026.** On odd orders it is equivalent to ask for preservation of *each particular winning opening vertex*. Prescribing two opening vertices can already reverse the winner, even when the two vertices are adjacent, neither color is prescribed, and the rest of the order is entirely free. The ordinary question remains open in this work. See [the tracker and source search](https://github.com/1337isnot1337/solved-conjectures/issues/1567).
 
+**Finite result, 12 December 2026.** On at most eleven vertices every winning opening vertex with three colors remains winning with four. [The proof and complete enumeration](finite.md) also apply to list positions and give a second consequence for late moves on graphs of any order. [The C++ verifier](check_lists.cpp) generates all its inputs.
+
 [Restrictions on winning play](pairs.md) exclude the seven-blank obstruction below from any winning strategy in the ordinary three-color game. The proof also gives a forbidden configuration for every palette of at least three colors.
 
 [A bipartite family of list positions](groups.md) shows a different obstruction. There is no forced equal pair in the blank graph, and the new common color still reverses the winner.
