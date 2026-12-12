@@ -1,5 +1,7 @@
 # Goodman's conjecture, sources and verification
 
+This earlier note records one stage of the [all-degree result](all-degrees.md).
+
 [Result](README.md) · [Quadratic case](quadratic.md) · [Linear cutoff](linear.md)
 
 ## The problem and the subclass

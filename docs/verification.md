@@ -95,9 +95,19 @@ Run `python3 results/shiu-harmonic-denominators/check_example.py` to reproduce S
 
 Run `python3 -I -O -B results/erdos-1146-expansion/check.py` to check the rational records, digit positions, cube sections, primitive vectors, products of absolute values and interval endpoints for bases with common prime factors. The [proofs](../results/erdos-1146-expansion/) are analytic. The tests cover finite examples and do not verify the ineffective uniform estimate.
 
-## Goodman’s coefficient conjecture
+## Grinshpan’s coefficient conjecture
 
-Run `python3 -B results/goodman-multivalent/check_quadratic.py`, `python3 -B results/goodman-multivalent/check_linear.py`, `python3 -B results/goodman-multivalent/check_deletion.py` and `python3 -B results/goodman-multivalent/check_degree.py` with assertions enabled. They verify the finite rational comparisons and sample the coefficient identities, both deletion laws, the divided difference and the inverse splitting ratios. The [written proofs](../results/goodman-multivalent/) establish the analytic estimates. [Scope and self-checks](../results/goodman-multivalent/audit.md)
+From the repository root, run the following commands with Python assertions enabled.
+
+```sh
+python3 -B results/goodman-multivalent/check_energy.py
+python3 -B results/goodman-multivalent/check_quadratic.py
+python3 -B results/goodman-multivalent/check_linear.py
+python3 -B results/goodman-multivalent/check_deletion.py
+python3 -B results/goodman-multivalent/check_degree.py
+```
+
+The [all-degree checker](../results/goodman-multivalent/check_energy.py) verifies all 320 finite inequalities and samples the logarithmic evolution, part counts and energy identities. The quadratic and linear checks cover the numerical comparisons used in the proof. The last two scripts reproduce checks of the earlier partial results. See the [audit](../results/goodman-multivalent/all-degrees-audit.md) for the analytic arguments and limits of verification.
 
 ## Bollobás–Eldridge–Catlin matched clusters (partial results)
 

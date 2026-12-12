@@ -1,5 +1,7 @@
 # The sharp Goodman weights for polynomial compositions at every sufficiently large degree
 
+This earlier note records one stage of the [all-degree result](all-degrees.md).
+
 [Goodman project](README.md) · [Coefficient estimates](smoothing.md) · [Sources](audit.md)
 
 ## Theorem

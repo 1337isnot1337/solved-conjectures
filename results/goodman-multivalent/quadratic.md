@@ -1,5 +1,7 @@
 # Goodman's sharp bound for quadratic compositions at every index
 
+This earlier note records one stage of the [all-degree result](all-degrees.md).
+
 [Goodman project](README.md) · [Source audit](audit.md) · [Issue 1516](https://github.com/1337isnot1337/solved-conjectures/issues/1516)
 
 ## Theorem and scope

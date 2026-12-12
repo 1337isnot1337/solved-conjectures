@@ -1,8 +1,8 @@
 # History
 
-## 12 December 2026 — Goodman's coefficient conjecture for polynomial compositions
+## 12 December 2026 — Grinshpan’s coefficient conjecture
 
-The [partial theorem](results/goodman-multivalent/) proves the sharp weights at every index above the degree for all sufficiently large degrees. Together with explicit ranges and the quadratic and cubic theorems this leaves at most finitely many pairs of degree and index for polynomial compositions. No numerical degree threshold is claimed. The general analytic conjecture remains open. [Sources, research history and rational checks](results/goodman-multivalent/audit.md)
+The [all-degree theorem](results/goodman-multivalent/all-degrees.md) resolves the several-variable coefficient conjecture and the equivalent Lyzzaik–Styer determinant inequalities. The earlier partial estimates reduced polynomial compositions to finitely many possible exceptional pairs. The new proof covers every pair. [Goodman’s broader multivalent problem](https://github.com/1337isnot1337/solved-conjectures/issues/1516) remains open. [Sources and author review](results/goodman-multivalent/all-degrees-audit.md)
 
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
