@@ -147,3 +147,23 @@ Indeed $`L^\mathsf T\pi_D C^\mathsf T f=(14-t)N^\mathsf T f/(14+t)`$ and $`\pi_D
 ### Checks and limits
 
 Run `python3 -B edge_forms.py` here. The [checker](edge_forms.py) verifies the two entrywise identities for $H$ and $`\Pi`$ on the nine-vertex rook and 243-vertex Golay graphs, using their own valencies and restricted eigenvalues. It also verifies the rational endpoints for the two mixed components at the target parameters. No graph of order 99 is supplied by these controls. There was no independent review or Lean verification.
+
+## The factor 192 in a square exterior
+
+This separate consequence sharpens the square test in [Zhang's exterior reduction](https://github.com/mxym/math/blob/08aa76b1bf8930a5745eb02af9cf49525ec1d5f9/research/conway-99/unpublished-neighbor-sieve/square-exterior.md). Take an induced square $Q$ in the full graph and let $W$ be the vertices outside $Q$ that see it. As in that reduction, $W$ has four caps, each adjacent to the ends of one edge, and ten private neighbors per corner. Opposite corners have already used both common neighbors, and the unique common neighbor of adjacent corners is their cap. Let $F$ be the induced adjacency on the remaining 51 vertices. Put $T=4I+F$, $G=3I-A+J/9$ and let $r$ be the Seidel rank modulo seven. For some integer $m$ one must have
+```math
+9\det G_{WW}=192^2\cdot7^{44-r}m^2,\qquad
+\det T=384\cdot7^{54-r}m^2,\qquad
+6\det(T+J)=35\det T.
+```
+These allow zero determinants.
+
+For the first identity write $G$ as the Gram matrix of $y_i$. Each vertex satisfies $`4y_i+\sum_{j\sim i}y_j=0`$ since $G(4I+A)=0$. Replace one private neighbor at each corner in $W$ by that corner to get $W'$. Express the 44 vectors on $W$ using the vectors on $W'$ and the four relations at the corners. This change has determinant of absolute value $`\det(4I+A_{QQ})=6\cdot4\cdot2\cdot4=192`$, by the private incidences. By [Davis's principal-minor calculation](https://github.com/1337isnot1337/conway-99/blob/483b97d5f3799a25b64244ab7a628b11eacfd485/research/eigenlattices/square_certificate.md), $`9\det G_{W'W'}`$ is a rational square and $r$ is even. This square is integral by expanding the rank-one summand, and divisible by $`7^{44-r}`$ since $9G$ has rank $r$ modulo seven. Thus it equals $`7^{44-r}m^2`$. Squaring the change determinant proves the first identity, even for dependent vectors.
+
+On the complement $Z$ of $W$ the matrix $4I+A$ restricts to $`(4I+A_{QQ})\oplus T`$. Its nonzero eigenvalues on the full graph are 18 and 54 copies of seven, on the orthogonal complement of the image of $G$. Completing orthonormal bases of the two spaces to an orthogonal matrix and equating complementary minors in absolute value gives
+```math
+192\det T=18\cdot7^{54-44}\det G_{WW}.
+```
+This proves the second identity. If $T$ is singular then its image contains the all-ones vector, since the kernel of a principal block of a positive semidefinite matrix extends by zero to its kernel and $`(4I+A)\mathbf1=18\mathbf1`$. Both determinants in the last identity vanish. Otherwise the 55 Gram vectors of $4I+A$ indexed by $Z$ span. The vector with pairing one with all vectors is the sum of all 99 vectors divided by 18, of squared norm $99/18$. Projecting to the corners accounts for $4/6$ of this squared norm. Thus $`\mathbf1^\mathsf T T^{-1}\mathbf1=29/6`$ and the determinant lemma gives the last identity.
+
+In Zhang's notation this yields $`\Delta_F=28\det T-3\det(T+J)=21\det T/2`$. The [augmented product formula by c9920](https://github.com/1337isnot1337/solved-conjectures/blob/bbcf768f847f813228f4febad7aa6aa9d8794d0f/research/conway-99-claims/PRODUCT.md) uses the factor 192 with both eigenspaces and also works with a singular exterior. Neither calculation eliminates all candidate exteriors.
