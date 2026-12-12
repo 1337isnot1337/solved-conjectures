@@ -1,6 +1,6 @@
 # The asymptotic range of finite additive 2-bases
 
-**Written candidate for the estimate in [Erdős Problem 791](https://www.erdosproblems.com/791).** Let $`g(N)`$ be the minimum size of $`A\subseteq\{0,\ldots,N\}`$ such that $`A+A`$ contains every integer from zero through $`N`$. Let $`n(k)`$ be the largest $`N`$ for which $`k`$ nonnegative integers suffice. Repeated summands are allowed.
+**Written proof for the estimate in [Erdős Problem 791](https://www.erdosproblems.com/791).** Let $`g(N)`$ be the minimum size of $`A\subseteq\{0,\ldots,N\}`$ such that $`A+A`$ contains every integer from zero through $`N`$. Let $`n(k)`$ be the largest $`N`$ for which $`k`$ nonnegative integers suffice. Repeated summands are allowed.
 
 Define the continuous constant
 
@@ -14,17 +14,19 @@ The inequality is domination of measures, so atoms are allowed. The maximum exis
 **Theorem.** The two limits exist and are given by
 
 ```math
- \lim_{N\to\infty}\frac{g(N)^2}{N}=\frac{2}{\beta}\le\frac8\pi,\qquad
- \lim_{k\to\infty}\frac{n(k)}{k^2}=\frac{\beta}{2}\ge\frac\pi8 .
+ \lim_{N\to\infty}\frac{g(N)^2}{N}=\frac{2}{\beta}\lt\frac52,\qquad
+ \lim_{k\to\infty}\frac{n(k)}{k^2}=\frac{\beta}{2}\gt0.4019 .
 ```
 
-The numerical bounds follow by taking density $`1/(2\sqrt{x})`$ on $`(0,1)`$. Its convolution with itself at $`0\lt y\le1`$ equals
+The numerical bounds use an [exact rational witness](witness.md) with a single atom and a piecewise constant density. Two-sided [finite brackets](brackets.md) determine the coefficient to arbitrary precision in principle. The [restricted version](restricted.md), with all elements in the first half of the target interval, has its own limit. See the [sources and self-audit](REVIEW.md) for the scope and finite checks. There has been no independent mathematical review or formal verification.
+
+For a simpler preliminary bound take density $`1/(2\sqrt{x})`$ on $`(0,1)`$. Its convolution with itself at $`0\lt y\le1`$ equals
 
 ```math
  \frac14\int_0^y\frac{dx}{\sqrt{x(y-x)}}=\frac\pi4 .
 ```
 
-This gives a range ratio at least $`0.39269`$. The formula identifies the sharp coefficient by a continuous optimization. It leaves open whether the displayed test density is optimal.
+This gives range ratio at least $`\pi/8`$, about $`0.39270`$. The rational witness shows that this initial test density is suboptimal. The exact analytic value of $`\beta`$ remains open.
 
 [Rohrbach (1937)](https://doi.org/10.1007/BF01160061) introduced the problem. See [Erdős, printed pp. 130–131](https://users.renyi.hu/~p_erdos/1973-21.pdf) and [Bloom's entry](https://www.erdosproblems.com/791). Mrose had already disproved the proposed $`g(N)\sim2\sqrt N`$. [Kohonen, arXiv v2](https://arxiv.org/abs/1606.04770v2) gives a constructive range ratio of $`85/294`$. The target here is the leading asymptotic and the passage from continuous domination to **complete** integer coverage.
 

@@ -16,7 +16,7 @@ Call $`m`$ **good** if both $`m-1`$ and $`m`$ are used and in the same bucket. W
  \begin{gathered}
  |A_v|\le(1+o(1))\sqrt{P/g},
  \qquad A_v\subseteq P[h_v-o(1),h_v+1+o(1)],
- \\ [mP,(m+1)P)\cap\mathbb Z
+ \\ {}[mP,(m+1)P)\cap\mathbb Z
  \subseteq\bigcup_{vw\in E}(A_v+A_w)
  \quad\text{for every good }m .
  \end{gathered}
