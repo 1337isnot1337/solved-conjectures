@@ -28,3 +28,5 @@ For arbitrary hosts, the [complete graph criterion](matchings.md) shows that the
 ## Sparse monochromatic sails in arbitrary hosts
 
 For every sufficiently large admissible order, [a 45-color construction](mixed-fields.md) gives a system and a small set of points meeting every monochromatic sail in at least three points. The relative size of the set is smaller than every fixed inverse power of the logarithm of the order for sufficiently large orders. Thus neither a uniform positive density nor a linear packing extends to all hosts at every fixed palette size. The construction leaves the single-sail question open. [Finite checks](check_mixed.py)
+
+The [rank bound](obstruction.md) shows that a fixed number of logarithmic-dimensional tests of this form must leave many pairs uncovered, even if the field characteristics differ. It uses the biased submatrix lemma of Bhowmick, Dvir and Lovett.
