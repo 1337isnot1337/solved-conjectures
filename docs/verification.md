@@ -97,7 +97,7 @@ Read the [written proof](../results/erdos-23-vega/PROOF.md) and [independent mat
 
 ## Green 27 and sets without unique sums
 
-Run `python3 -I -B results/green-27-no-unique-sums/check.py`. It checks two independent samples in 2,555 colored cases, short forests on 32,768 rooted graphs and redundant coordinates for 940 minimal sets containing zero. The [asymptotic proof](../results/green-27-no-unique-sums/proof.md) is written and has no independent review.
+Run `python3 -I -B results/green-27-no-unique-sums/check.py`. It checks two independent samples in 2,555 colored cases, short forests on 32,768 rooted graphs and redundant coordinates for 940 minimal sets containing zero. Run `python3 -I -B results/green-27-no-unique-sums/sampling_check.py` as well. The second script checks 3,858 sample moment examples, 729 tables, 4,094 signed paths, 743 parameter and coordinate tests and 1,392 classifications. The [asymptotic proof](../results/green-27-no-unique-sums/proof.md) is written and has no independent review.
 
 ## Heinig’s Andrásfai bipartification conjecture
 
