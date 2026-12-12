@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
+
+The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
+
 ## 12 December 2026 — Fixed-term multiplicity for the Erdős–Graham equation
 
 The [November proof of Tengely–Ulas–Zygadło Conjecture 3.3](https://github.com/1337isnot1337/solved-conjectures/blob/a20b6adc35040d411a6a977eeb2e57267895d4d8/research/erdos-261-binary-representations/fixed-term-multiplicity.md) now has a [quantitative extension](results/tengely-ulas-zygadlo/) to every arithmetic progression, a complete one-omission classification and sharp final-index bounds. [The source audit](results/tengely-ulas-zygadlo/REVIEW.md) credits the authors’ earlier data on Conjecture 3.7. Neither of the remaining Erdős 261 questions is claimed.
