@@ -1,0 +1,18 @@
+set +e
+D=$SOURCES_ROOT
+mkdir -p sources
+cd sources
+for d in $D/prior-repos/* $D/prior/* $D/sources-20261212/state/sc-8b28d6e5/screen/formal-conjectures-main $SHARED_REPO/lean/.lake/packages/mathlib/Mathlib
+do
+ b=${d##*/}
+ echo "$d"
+ git -C "$d" log -1 --format='%h %cd' --date=short 2>/dev/null
+ rg --no-ignore -g "!.git" -i --threads 2 --max-columns=330 -l 'Erd.s ?901|Erdos901|property.?B.*hypergr|hypergr.*property.?B|3-chromatic hypergraph|non-2-colou?rable|non-two-colou?rable|1975-34.pdf' "$d" -g '!*.lock' >"$b.hits"
+ wc -l "$b.hits"
+done
+for s in 'issues|"property B" "hypergraph" repo:the-omega-institute/trureturing repo:google-deepmind/formal-conjectures repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards' 'issues|"Erdos 901" repo:the-omega-institute/trureturing repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards repo:google-deepmind/formal-conjectures' 'issues|"non-two-colorable" hypergraph' 'repositories|"property B" "hypergraph" graph in:readme' 'repositories|"Erdos 901" hypergraph in:readme' 'issues|"property B" "hypergraph" repo:1337isnot1337/solved-conjectures' 'issues|"Property B" repo:1337isnot1337/solved-conjectures' 'issues|"Erdős 901" repo:1337isnot1337/solved-conjectures' 'issues|"901.lean" repo:lefttosolve2/open-math-agents repo:google-deepmind/formal-conjectures'
+do
+ i=$(($i+1))
+ gh api -X GET "search/${s%|*}" -f q="${s#*|}" -f per_page=80 --jq '{count:.total_count,links:[.items[]|[.html_url,.title]]}' > "gh$i"
+ head -c 340 "gh$i"; echo
+done

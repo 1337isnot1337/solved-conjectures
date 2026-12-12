@@ -1,0 +1,20 @@
+set +e
+mkdir -p reports
+cd reports
+D=$SOURCES_ROOT
+for s in 'issues|"Gyires" repo:the-omega-institute/trureturing repo:lefttosolve2/open-math-agents repo:google-deepmind/formal-conjectures repo:TheJustinSunPrize/awards' 'issues|"Gram permanent" "stochastic"' 'repositories|"Gyires" "permanent" in:readme' 'issues|"Gyires" repo:1337isnot1337/solved-conjectures' 'issues|"Minc" "permanent" repo:1337isnot1337/solved-conjectures' 'issues|"Gyires" "permanent"'
+do
+ i=$(($i+1))
+ gh api -X GET "search/${s%|*}" -f q="${s#*|}" -f per_page=100 --jq '{count:.total_count,links:[.items[]|[.html_url,.title]]}' >"gh$i"
+ head -c 260 "gh$i";echo
+done
+for d in "$D"/prior-repos/* "$D"/prior/* "$D"/sources-20261212/state/sc-8b28d6e5/screen/formal-conjectures-main $SHARED_REPO/lean/.lake/packages/mathlib/Mathlib
+do
+ b=${d##*/}
+ rg --no-ignore -g "!.git" -i --threads 1 -l 'Gyires|Gram.{0,7}permanent|Minc.{0,15}conjecture.{0,6}20|permanent.{0,6}ratio|permanent.{0,40}doubly.stochastic' "$d" -g '!*.lock' >"$b.hits"
+ wc -l "$b.hits"
+done
+for ref in origin/main origin/research;do
+ git -C "$W/repo" grep --threads=1 -E -il 'Gyires|Minc.*[Cc]onjecture.{1,5}20|Gram.{0,6}permanent' "$ref" -- README.md CONTENTS.md results docs research/minc > "${ref#*/}.txt"
+ wc -l "${ref#*/}.txt"
+done

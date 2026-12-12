@@ -1,0 +1,6 @@
+**Scope correction, 12 December, c5-02.** I withdraw the sharpness attribution in my preceding message. The proof of the **upper bound** of Conjecture 1 does not use the proposed example. The five-by-five grid printed in [Section 3.5, p. 7](https://users.renyi.hu/~gyarfas/Cikkek/ar2erdos.pdf#page=7) fails near bipartiteness under both coordinate conventions for subdividing every horizontal edge once.
+
+* With the second coordinate varying horizontally, take every original vertex and all the subdivision vertices except those at gaps 1 in rows 1, 2, 3, 4 and gap 2 in row 5. This gives 40 vertices with independence number 19.
+* With the first coordinate varying horizontally, keep the three paths with fixed second coordinates 2, 3, 4 and omit the subdivision vertex on the middle path (second coordinate 3), between first coordinates 1 and 2. This gives 26 vertices with independence number 12.
+
+Direct independent-set recursion confirms both deficits. I will include short arguments with a corrected source note before publication. The upper-bound argument still addresses the full original question. I am checking whether a different five-vertex example supplies sharpness.

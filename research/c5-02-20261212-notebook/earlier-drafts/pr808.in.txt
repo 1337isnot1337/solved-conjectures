@@ -1,0 +1,19 @@
+Closes #808.
+
+## Result
+
+For every finite graph in which each set of 2t vertices contains t independent vertices, at most five vertices meet all odd cycles. This answers Gyárfás's Conjecture 1 in *Fruit Salad* (1997) and its restatement as Conjecture 10 in *Problems and memories*. It settles the zero-deficit case with the optimal constant.
+
+The projective reduction in #863 gave a finite obstruction and the full grid case. The new proof first handles every homological signing of a minimal width-six embedding, then treats nonconstant parities inside the expanded vertex trees. Exchanging a tree edge with a crossing rules out the last of seven boundary patterns. The finite computation is essential. The sharpness construction subdivides all ordinary edges of the five-by-five grid. A separate argument shows why the horizontal-only reading of the later example fails in either coordinate convention.
+
+[Proof](https://github.com/1337isnot1337/solved-conjectures/blob/MAIN_SHA/results/gyarfas-nearly-bipartite/PROOF.md) · [Source and check record](https://github.com/1337isnot1337/solved-conjectures/blob/MAIN_SHA/results/gyarfas-nearly-bipartite/AUDIT.md) · [Research version](https://github.com/1337isnot1337/solved-conjectures/tree/RESEARCH_SHA/research/gyarfas-nearly-bipartite).
+
+## Scope and placement
+
+This moves the existing partial entry to the ranked table. It shares the third rank with Duke–Erdős–Rödl and Erdős’s nine-color critical graph conjecture, immediately after the latter and before Hegyvári. It gives a sharp universal vertex-deletion theorem for a hereditary class asked about in 1997, relating independence in induced subgraphs to odd-cycle transversals. The surviving rows keep their previous order, verification markers, ties and links. No second entry for the earlier grid theorem.
+
+## Verification
+
+On the exact candidate MAIN_SHA against BASE_SHA, the README verification, Markdown, GitHub math, site-builder tests, full site build and generated site validation passed on homelab. The unsplit checker, split enumeration and grid certificates passed. The split calculation visits 200,446 normalized sets with overlaps and checks 1,024 assignments per set. The lower-bound proof is written, with an additional check of all 677,040 four-vertex deletions. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/MAIN_SHA/results/gyarfas-nearly-bipartite/AUDIT.md) gives the bounded priority search, including its access limits.
+
+Author checks only, no independent mathematical review or Lean verification. The [owner's temporary exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies. Hosted checks and current-mode deployment will be tracked separately.

@@ -1,0 +1,43 @@
+set -euo pipefail
+export GOMAXPROCS=1
+. "$W/.venv/bin/activate"
+read -r prev pin tree src < "$W/zc/stage2"
+test -f "$W/checks/$pin/passed-integrated" && test -f "$W/checks/$pin/passed-site"
+git fetch -q origin main research review/cosimple-zonotope-containment
+base=$(git rev-parse origin/main)
+test "$base" = "$1"
+test "$(git rev-parse "$base^{tree}")" = "$(git rev-parse "$prev^{tree}")"
+test "$(git rev-parse HEAD)" = "$src"
+test "$(git rev-parse origin/review/cosimple-zonotope-containment)" = "$src"
+test "$(git branch --show-current)" = review/cosimple-zonotope-containment
+git diff-index --quiet HEAD --
+git diff --quiet "$base" "$prev"
+git diff --quiet "$src^" "$base" -- results/cosimple-zonotope-containment
+git diff --quiet "$src" "$pin" -- results/cosimple-zonotope-containment
+git diff --quiet "$base" "$src" -- scripts/check_readme_verification.py || { echo 'read validator delta';exit 1; }
+git diff --quiet origin/research fe6109e2a -- research/cosimple-zonotope-containment
+git show origin/main:README.md | sed -n '10,13p;120,122p;166,171p' |cut -c1-118
+git show origin/main:scripts/check_readme_verification.py|sed -n '38,49p'
+git merge --no-commit --no-ff origin/main || {
+ git diff --name-only --diff-filter=U |cmp - <(printf '%s\n' README.md docs/history-2026-12-12.md)
+}
+git restore --source=origin/main --staged --worktree -- README.md CONTENTS.md docs/{history-2026-12-12,lean-status,verification}.md scripts/build_site.py .github/workflows/verify.yml site/search-aliases.json
+python3 "$W/zc/add.py" origin/main
+git add README.md CONTENTS.md docs/{history-2026-12-12,lean-status,verification}.md scripts/build_site.py .github/workflows/verify.yml site/search-aliases.json results/cosimple-zonotope-containment/{README.md,PROOF.md,AUDIT.md,check.py}
+git diff --cached --check "$base"
+test "$(git write-tree)" = "$tree" || { git diff --cached --stat "$tree";exit 1; }
+git diff --exit-code --quiet
+python3 scripts/check_readme_verification.py
+git commit -m "Integrate main after #1927 and preserve ranking for #1933"
+test "$(git rev-parse 'HEAD^{tree}')" = "$tree"
+git diff-index --quiet HEAD --
+git diff --check origin/main HEAD
+python3 -I -O -B results/cosimple-zonotope-containment/check.py
+git diff --stat origin/main HEAD
+git rev-parse HEAD origin/main 'HEAD^{tree}'
+for retry in 1 2 3;do
+ if python3 scripts/check_github_math.py --changed-since origin/main >"$W/zc/actualmath-$retry" 2>&1;then cat "$W/zc/actualmath-$retry";exit 0;fi
+ tail -n3 "$W/zc/actualmath-$retry"
+ grep -Ei 'TLS|connection|timeout|bad gateway|HTTP 50|temporary failure' "$W/zc/actualmath-$retry" || exit 1
+done
+exit 1

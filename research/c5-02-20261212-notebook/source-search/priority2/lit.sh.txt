@@ -1,0 +1,18 @@
+set +e
+D=$SOURCES_ROOT
+mkdir -p sources
+cd sources
+for d in $D/prior-repos/* $D/prior/* $D/sources-20261212/state/sc-8b28d6e5/screen/formal-conjectures-main $SHARED_REPO/lean/.lake/packages/mathlib/Mathlib
+do
+ b=${d##*/}
+ echo "$d"
+ git -C "$d" log -1 --format='%h %cd' --date=short 2>/dev/null
+ rg --no-ignore -g "!.git" -i --threads 2 --max-columns=330 -l 'nearly[ -]?bipartite|fruit salad|10\.37236/1293|totally[ -]odd (subdivision|K.?4)|[Gg]y.rf.s.{1,40}five vertices' "$d" -g '!*.lock' >"$b.hits"
+ wc -l "$b.hits"
+done
+for s in 'issues|"nearly bipartite" repo:the-omega-institute/trureturing repo:google-deepmind/formal-conjectures repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards' 'issues|"Fruit Salad" Gyárfás' 'issues|"nearly bipartite" Gyárfás' 'repositories|"nearly bipartite" Gyárfás in:readme' 'repositories|"totally odd" "subdivision" in:readme'
+do
+ i=$(($i+1))
+ gh api -X GET "search/${s%|*}" -f q="${s#*|}" -f per_page=70 --jq '{count:.total_count,links:[.items[]|[.html_url,.title]]}' > "gh$i"
+ head -c 490 "gh$i"; echo
+done

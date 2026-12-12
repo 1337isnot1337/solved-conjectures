@@ -1,0 +1,15 @@
+Refs #1097. The unrestricted problem stays open.
+
+## Statement and method
+
+A properly three-colourable triangle-free graph with total vertex mass N has a cut missing at most N²/25 in product edge mass. This is sharp on a balanced pentagon, with strict inequality at positive mass for normalized ordered density at most 8/25. No balance or regularity assumption. Two simultaneous switching estimates control the second and fourth moments of the directional degree differences. A six-draw certificate combines these estimates, rooted cuts and conditional squares. The dense tail uses Balogh–Clemen–Lidický Theorem 2(b) by blow-ups.
+
+[Proof](https://github.com/1337isnot1337/solved-conjectures/blob/30facdbb6f38cd0845096293da7fa8e9e5c496e0/results/erdos-23-vega/THREE-COLOURS.md) · [Priority, scope and audit](https://github.com/1337isnot1337/solved-conjectures/blob/30facdbb6f38cd0845096293da7fa8e9e5c496e0/results/erdos-23-vega/THREE-COLOUR-AUDIT.md) · [Research argument](https://github.com/1337isnot1337/solved-conjectures/blob/cbf5dfeef9c24ccea6af6fe0918239ca4aa32a0d/research/erdos-triangle-free-bipartization/THREE-COLOURS.md).
+
+## Catalogue
+
+This extends the existing partial entry from #1106, preserving its independently reviewed Vega theorem and the separate Heinig theorem. No new ranked result. All 206 ranked rows, links, verification symbols and their order are unchanged. No Lean work. The [owner's temporary exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies. The new proof has author checks only and no independent mathematical review.
+
+## Checks
+
+On homelab with head 30facdbb6f38cd0845096293da7fa8e9e5c496e0 and base 46484a50184642412b6600d825e5cc336263630d, the ranked README, Markdown, GitHub math, site-builder unit tests, Vega arithmetic and exact three-colour check passed. All 307 orbit means are negative, covering 622,995 labelled states. A separate author computation by adjacent swaps agreed exactly on all sorted fractions. Full site build, site audit and hosted checks are pending. I will refresh this record as checks finish. Coordinating overlapping catalogue merges with #1695.

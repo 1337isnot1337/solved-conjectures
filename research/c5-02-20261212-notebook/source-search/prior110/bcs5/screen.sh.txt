@@ -1,0 +1,8 @@
+set +e
+python screen.py >runlog 2>&1 &
+for q in '"lonely vector property"' '"shifted lonely runner" "15/94"' '"coloopless zonotopes"' '"shifted lonely runner" "five"' 'repo:the-omega-institute/trureturing "2603.24784"' 'repo:lefttosolve2/open-math-agents "2603.24784"' 'repo:google-deepmind/formal-conjectures "shifted lonely"' 'repo:1337isnot1337/solved-conjectures "15/94" "runner"' 'repo:TheJustinSunPrize/awards "lonely runner"' '"shifted" "runner" "zonotopes"'; do
+ i=$((i+1))
+ gh api -XGET search/issues -f q="$q" -f per_page=100 --jq '{count:.total_count,links:[.items[]|[.html_url,.title]]}' > gh$i;echo "$q";head -c 220 gh$i;echo
+done
+wait
+python ../mins/inspectlit.py >bcsdata;head -n 22 bcsdata;tail -n 7 runlog

@@ -1,0 +1,18 @@
+set +e
+D=$SOURCES_ROOT
+mkdir -p sources
+cd sources
+for d in $D/prior-repos/* $D/prior/* $D/sources-20261212/state/sc-8b28d6e5/screen/formal-conjectures-main $SHARED_REPO/lean/.lake/packages/mathlib/Mathlib
+do
+ b=${d##*/}
+ echo "$d"
+ git -C "$d" log -1 --format='%h %cd' --date=short 2>/dev/null
+ rg --no-ignore -g "!.git" -i --threads 2 --max-columns=330 -l 'uncountably chromatic|uncountable chromatic|Hall ratio|Erdos75\b|Erdos 75\b|Erd.s 75\b|almost bipartite large chromatic|1982-11.pdf|Burling graph' "$d" -g '!*.lock' >"$b.hits"
+ wc -l "$b.hits"
+done
+for s in 'issues|"uncountably chromatic" repo:the-omega-institute/trureturing repo:google-deepmind/formal-conjectures repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards' 'issues|"Erdos 75" repo:the-omega-institute/trureturing repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards repo:google-deepmind/formal-conjectures' 'issues|"Hall ratio" graph' 'repositories|"uncountably chromatic" graph in:readme' 'repositories|"Erdos 75" graph in:readme' 'issues|"uncountably chromatic" repo:1337isnot1337/solved-conjectures' 'issues|"Hall ratio" repo:1337isnot1337/solved-conjectures' 'issues|"independence ratio" repo:1337isnot1337/solved-conjectures' 'issues|"75.lean" repo:lefttosolve2/open-math-agents repo:google-deepmind/formal-conjectures'
+do
+ i=$(($i+1))
+ gh api -X GET "search/${s%|*}" -f q="${s#*|}" -f per_page=80 --jq '{count:.total_count,links:[.items[]|[.html_url,.title]]}' > "gh$i"
+ head -c 340 "gh$i"; echo
+done

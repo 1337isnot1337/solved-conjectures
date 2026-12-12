@@ -1,0 +1,18 @@
+set +e
+D=$SOURCES_ROOT
+mkdir -p sources
+cd sources
+for d in $D/prior-repos/* $D/prior/* $D/sources-20261212/state/sc-8b28d6e5/screen/formal-conjectures-main $SHARED_REPO/lean/.lake/packages/mathlib/Mathlib
+do
+ b=${d##*/}
+ echo "$d"
+ git -C "$d" log -1 --format='%h %cd' --date=short 2>/dev/null
+ rg --no-ignore -g "!.git" -i --threads 2 --max-columns=330 -l 'one[- ]intersection|1[- ]intersection graph|2406\.12118|disc\.2025\.114810|Bl.zsik|chromatic Ramsey number.*star' "$d" -g '!*.lock' >"$b.hits"
+ wc -l "$b.hits"
+done
+for s in 'issues|"2406.12118" OR "10.1016/j.disc.2025.114810"' 'issues|"one-intersection" hypergraph repo:the-omega-institute/trureturing repo:google-deepmind/formal-conjectures repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards' 'issues|"Blazsik" "Lemons" repo:the-omega-institute/trureturing repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards repo:google-deepmind/formal-conjectures' 'repositories|"Blázsik" "Lemons" hypergraph in:readme' 'repositories|"1-intersection" hypergraph color in:readme' 'issues|"one-intersection" repo:1337isnot1337/solved-conjectures' 'issues|"Blázsik" repo:1337isnot1337/solved-conjectures'
+do
+ i=$(($i+1))
+ gh api -X GET "search/${s%|*}" -f q="${s#*|}" -f per_page=70 --jq '{count:.total_count,links:[.items[]|[.html_url,.title]]}' > "gh$i"
+ head -c 490 "gh$i"; echo
+done

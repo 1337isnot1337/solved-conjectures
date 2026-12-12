@@ -1,0 +1,24 @@
+from pathlib import Path
+old=Path("pr3-reval").read_text().split("## Catalogue")[0]
+base="https://github.com/1337isnot1337/solved-conjectures/blob/"
+sha=Path("pubthree").read_text().strip()
+research=Path("rind23head").read_text().strip()
+old=old.replace("a436da5259e45c296f58178faa0de79f6458e329",sha)
+page=base+sha+"/results/erdos-23-vega/"
+b=old+f'''The deletion bound also holds at the original weights when an independent set carries at least half the mass, including every ordinary triangle-free graph of maximum degree at least half its order. For a different statement, at weights maximizing the loss on a fixed graph above the target, every independent set has mass below 47 percent. The latter conclusion concerns the maximizing weights only. Two five-draw certificates use the stationary distribution on minimum-loss cuts. The constrained argument hides signs on the marked independent set and interpolates the conditional degrees.
+
+[Half-weight proof]({page}LARGE-INDEPENDENT-SET.md) · [Independence cap]({page}INDEPENDENCE.md) · [Source and audit]({page}INDEPENDENCE-AUDIT.md) · [Research record](https://github.com/1337isnot1337/solved-conjectures/commit/{research}).
+
+## Catalogue
+
+This extends the existing partial entry from #1106, preserving its independently reviewed Vega theorem and the separate Heinig theorem. No new ranked result. The 206 ranked entries, links, verification symbols and their order are unchanged. No Lean work. The [owner's temporary exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies. The additions have author checks only and no independent mathematical review.
+
+## Checks
+
+For head {sha}, tree 33ca6ad7aa8673973eb39ab39377c5f3a3313950 against base 8b9b4119de0c37e8c9ba796abcba3d46a1f369ea, homelab passed the ranked table, 2,220 document scan, GitHub math for 13 files on retry after a TLS timeout, all four mathematical programs, 13 builder unit tests, the site build and site audit. The site had 1,390 HTML pages, 255 results, 1,389 sitemap URLs and 74,706 MathML formulas. I matched the raw GitHub files, checked the rendered formulas, table shapes and links and confirmed the partial catalogue status.
+
+The three-colour program checks 307 orbits of 622,995 states. An alternate author implementation gave the same fractions. The domination proof has exact scalar checks and 4,848 small weighted controls. The two new integer programs each cover 469 orbits of 67,017 states. Another author implementation, growing graphs by independent neighbourhoods and generating orbits by adjacent swaps, matched all three maximum fractions exactly.
+
+The final base comparison detected the merge of workflow-only #1711 while this was running. Rechecking the combined candidate before merge. Hosted checks are separate. Coordinating catalogue integration with #1695.
+'''
+Path('pr3-half').write_text(b)

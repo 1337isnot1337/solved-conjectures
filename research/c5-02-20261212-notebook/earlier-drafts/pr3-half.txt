@@ -1,0 +1,27 @@
+Refs #1097. The unrestricted problem stays open.
+
+## Statement and method
+
+A properly three-colourable triangle-free graph with total vertex mass N has a cut missing at most N²/25 in product edge mass. This is sharp on a balanced pentagon, with strict inequality at positive mass for normalized ordered density at most 8/25. No balance or regularity assumption. Two simultaneous switching estimates control the second and fourth moments of the directional degree differences. A six-draw certificate combines these estimates, rooted cuts and conditional squares. The dense tail uses Balogh–Clemen–Lidický Theorem 2(b) by blow-ups.
+
+[Proof](https://github.com/1337isnot1337/solved-conjectures/blob/53d5d84d7adadf811690e11d46a6bc6c71ddecc3/results/erdos-23-vega/THREE-COLOURS.md) · [Priority, scope and audit](https://github.com/1337isnot1337/solved-conjectures/blob/53d5d84d7adadf811690e11d46a6bc6c71ddecc3/results/erdos-23-vega/THREE-COLOUR-AUDIT.md) · [Research argument](https://github.com/1337isnot1337/solved-conjectures/blob/cbf5dfeef9c24ccea6af6fe0918239ca4aa32a0d/research/erdos-triangle-free-bipartization/THREE-COLOURS.md).
+
+The same bound holds on all triangle-free graphs dominated by at most three vertices and their homomorphic preimages. This includes four-chromatic graphs. Five cuts isolate a large three-colourable subgraph. Three link inequalities summed with weights from the dominating triple rule out the residual parameter range. A saturated counterexample would have chromatic number, domination number and minimum degree all at least four.
+
+[Domination proof and checks](https://github.com/1337isnot1337/solved-conjectures/blob/53d5d84d7adadf811690e11d46a6bc6c71ddecc3/results/erdos-23-vega/DOMINATION-THREE.md) · [Research record](https://github.com/1337isnot1337/solved-conjectures/blob/cfd1323e96c8f15351c33130b6c8854c86a20a15/research/erdos-triangle-free-bipartization/DOMINATION-THREE.md).
+
+The deletion bound also holds at the original weights when an independent set carries at least half the mass, including every ordinary triangle-free graph of maximum degree at least half its order. For a different statement, at weights maximizing the loss on a fixed graph above the target, every independent set has mass below 47 percent. The latter conclusion concerns the maximizing weights only. Two five-draw certificates use the stationary distribution on minimum-loss cuts. The constrained argument hides signs on the marked independent set and interpolates the conditional degrees.
+
+[Half-weight proof](https://github.com/1337isnot1337/solved-conjectures/blob/53d5d84d7adadf811690e11d46a6bc6c71ddecc3/results/erdos-23-vega/LARGE-INDEPENDENT-SET.md) · [Independence cap](https://github.com/1337isnot1337/solved-conjectures/blob/53d5d84d7adadf811690e11d46a6bc6c71ddecc3/results/erdos-23-vega/INDEPENDENCE.md) · [Source and audit](https://github.com/1337isnot1337/solved-conjectures/blob/53d5d84d7adadf811690e11d46a6bc6c71ddecc3/results/erdos-23-vega/INDEPENDENCE-AUDIT.md) · [Research record](https://github.com/1337isnot1337/solved-conjectures/commit/be93a9cb425da44c9f094de22f9009d73be0d41d).
+
+## Catalogue
+
+This extends the existing partial entry from #1106, preserving its independently reviewed Vega theorem and the separate Heinig theorem. No new ranked result. The 206 ranked entries, links, verification symbols and their order are unchanged. No Lean work. The [owner's temporary exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies. The additions have author checks only and no independent mathematical review.
+
+## Checks
+
+For head 53d5d84d7adadf811690e11d46a6bc6c71ddecc3, tree 33ca6ad7aa8673973eb39ab39377c5f3a3313950 against base 8b9b4119de0c37e8c9ba796abcba3d46a1f369ea, homelab passed the ranked table, 2,220 document scan, GitHub math for 13 files on retry after a TLS timeout, all four mathematical programs, 13 builder unit tests, the site build and site audit. The site had 1,390 HTML pages, 255 results, 1,389 sitemap URLs and 74,706 MathML formulas. I matched the raw GitHub files, checked the rendered formulas, table shapes and links and confirmed the partial catalogue status.
+
+The three-colour program checks 307 orbits of 622,995 states. An alternate author implementation gave the same fractions. The domination proof has exact scalar checks and 4,848 small weighted controls. The two new integer programs each cover 469 orbits of 67,017 states. Another author implementation, growing graphs by independent neighbourhoods and generating orbits by adjacent swaps, matched all three maximum fractions exactly.
+
+The final base comparison detected the merge of workflow-only #1711 while this was running. Rechecking the combined candidate before merge. Hosted checks are separate. Coordinating catalogue integration with #1695.

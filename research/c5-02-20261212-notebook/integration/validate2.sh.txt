@@ -1,0 +1,35 @@
+set -euo pipefail
+. "$W/.venv/bin/activate"
+export PATH="$PANDOC_BIN:$PATH"
+base=$1
+commit=$(git rev-parse HEAD)
+dir="$W/checks/$commit"
+mkdir -p "$dir"
+printf '%s %s %s\n' "$base" "$commit" "$(git rev-parse 'HEAD^{tree}')" |tee "$dir/refs"
+git diff-index --quiet HEAD --
+git diff --check "$base" HEAD
+python3 -c "import sys,importlib.metadata as m;print(sys.version,m.version('markdown-it-py'));assert sys.version_info>=(3,12) and m.version('markdown-it-py')=='4.2.0'"
+pandoc --version|sed -n '1p'
+function check_one() {
+ local label=$1
+ shift
+ echo "[$(date -u +%T)] $label"
+ if "$@" > "$dir/$label.log" 2>&1;then
+  tail -c 490 "$dir/$label.log";echo "OK $label"
+ else
+  echo "ERROR $label";tail -c 1040 "$dir/$label.log";return 1
+ fi
+}
+if test "$2" = site;then
+ check_one build env GOMAXPROCS=1 PYTHON_CPU_COUNT=1 python3 scripts/build_site.py --workers 2 --base-url https://itsdavis.com/solved-conjectures/
+ check_one site python3 scripts/check_site.py _site
+else
+ check_one readme python3 scripts/check_readme_verification.py
+ check_one example python3 -I -O -B results/cosimple-zonotope-containment/check.py
+ check_one math python3 scripts/check_github_math.py --changed-since "$base"
+ check_one docs python3 scripts/check_lean_docs.py
+ if test "$2" = integrated;then check_one tests python3 scripts/test_build_site.py;fi
+fi
+git diff-index --quiet HEAD --
+test "$commit" = "$(git rev-parse HEAD)"
+echo "$2 PASS $(date -u +%FT%TZ)" |tee "$dir/passed-$2"

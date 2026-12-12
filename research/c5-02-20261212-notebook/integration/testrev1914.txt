@@ -1,0 +1,56 @@
+set -euo pipefail
+. "$W/.venv/bin/activate"
+export PATH="$PANDOC_BIN:$PATH"
+base=$(git rev-parse HEAD^1)
+commit=$(git rev-parse HEAD)
+out="$W/checks/$commit"
+mkdir -p "$out"
+printf '%s %s %s\n' "$base" "$commit" "$(git rev-parse 'HEAD^{tree}')" | tee "$out/refs"
+git diff --check "$base" HEAD
+git diff --exit-code --quiet HEAD
+test -z "$(git status --porcelain --untracked-files=no)"
+python3 -c "import sys,importlib.metadata as m;print(sys.version,m.version('markdown-it-py'));assert sys.version_info>=(3,12) and m.version('markdown-it-py')=='4.2.0'"
+pandoc --version | sed -n '1p'
+function checked_run() {
+ local label=$1
+ shift
+ echo "[$(date -u +%T)] $label"
+ if "$@" >"$out/$label.log" 2>&1; then
+   tail -c 450 "$out/$label.log"
+   echo "OK $label"
+ else
+   echo "ERROR $label"
+   tail -c 1024 "$out/$label.log"
+   return 1
+ fi
+}
+p=results/shifted-lonely-runner-counterexamples
+cmp "$p/check_six.cpp" "$W/six/check_six.cpp"
+cmp "$p/check_six_small.py" "$W/six/check_six_small.py"
+sha256sum "$p/check_six.cpp" "$p/check_six_small.py"
+if test "$1" = site;then
+ checked_run build env GOMAXPROCS=1 PYTHON_CPU_COUNT=1 python3 scripts/build_site.py --workers 2 --base-url https://itsdavis.com/solved-conjectures/
+ checked_run site python3 scripts/check_site.py _site
+else
+ checked_run readme python3 scripts/check_readme_verification.py
+ for tries in 1 2 3; do
+  if checked_run math python3 scripts/check_github_math.py --changed-since "$base"; then break;fi
+  if test "$tries" = 3 || ! grep -Ei 'TLS|timeout|HTTP 50|connection reset' "$out/math.log";then exit 1;fi
+  mv "$out/math.log" "$out/math-$tries.log"
+ done
+ checked_run docs python3 scripts/check_lean_docs.py
+ checked_run newcovers python3 "$p/check_new_covers.py"
+ checked_run examples python3 -I -O -B "$p/check_minimizers.py"
+ test -s "$W/six/complete-gcc"
+ cmp "$W/six/final-six.log" "$W/six/first.log"
+ grep -q "Exit status: 0" "$W/six/final-six.time"
+ cp "$W/six/final-six.log" "$out/final-six.log"
+ echo "Verified identical GCC verifier source and complete log"
+ checked_run small python3 -I -O -B "$p/check_six_small.py"
+ checked_run original python3 "$p/verify.py" --quick
+ checked_run tests python3 scripts/test_build_site.py
+fi
+git diff --exit-code --quiet HEAD
+test "$commit" = "$(git rev-parse HEAD)"
+echo "$1 PASS $(date -u +%FT%TZ)" | tee "$out/passed-$1"
+cat "$out/refs"

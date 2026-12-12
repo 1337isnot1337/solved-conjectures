@@ -1,0 +1,20 @@
+set +e
+mkdir -p reports
+cd reports
+D=$SOURCES_ROOT
+for s in 'issues|"essential component" repo:the-omega-institute/trureturing repo:lefttosolve2/open-math-agents repo:google-deepmind/formal-conjectures repo:TheJustinSunPrize/awards' 'issues|"1146" "Erdos" repo:the-omega-institute/trureturing repo:lefttosolve2/open-math-agents repo:google-deepmind/formal-conjectures repo:TheJustinSunPrize/awards' 'repositories|"1146" "Erdos" in:readme' 'issues|"essential component" repo:1337isnot1337/solved-conjectures' 'issues|"1146" repo:1337isnot1337/solved-conjectures' 'issues|"essential component" "Schnirelmann"' 'repositories|"binary digit changes" "powers" in:readme'
+do
+ i=$(($i+1))
+ gh api -X GET "search/${s%|*}" -f q="${s#*|}" -f per_page=100 --jq '{count:.total_count,links:[.items[]|[.html_url,.title]]}' >"gh$i"
+ head -c 280 "gh$i";echo
+done
+for d in "$D"/prior-repos/* "$D"/prior/* "$D"/sources-20261212/state/sc-8b28d6e5/screen/formal-conjectures-main $SHARED_REPO/lean/.lake/packages/mathlib/Mathlib
+do
+ b=${d##*/}
+ rg --no-ignore -g "!.git" -i --threads 1 -l 'essential.{0,4}component|schnirel|schnirelmann|shnirel|digit.{0,4}change.{0,16}power|erdosproblems.com/(forum/thread/)?1146|1146.{0,8}erd[oöő]s' "$d" -g '!*.lock' >"$b.hits"
+ wc -l "$b.hits"
+done
+for ref in origin/main origin/research;do
+ git -C "$W/repo" grep --threads=1 -E -il 'essential.{0,4}component|schnirel|shnirel|digit.{0,4}change.{0,24}power|erdosproblems.com/(forum/thread/)?1146|1146.{0,8}erd[oöő]s' "$ref" -- README.md CONTENTS.md results docs research > "${ref#*/}.txt"
+ wc -l "${ref#*/}.txt"
+done

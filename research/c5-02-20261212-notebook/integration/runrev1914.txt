@@ -1,0 +1,10 @@
+set -euo pipefail
+pin="$1"
+git diff-index --quiet HEAD --
+git switch --detach "$pin"
+tag="$W/stage1914-$(git rev-parse --short=9 HEAD)"
+bash "$W/six/testrev1914" site > "$tag-site.log" 2>&1 &
+site_pid=$!
+bash "$W/six/testrev1914" docs > "$tag-docs.log" 2>&1 || { tail -n14 "$tag-docs.log"; wait "$site_pid" || :;exit 1; }
+tail -n8 "$tag-docs.log";wait "$site_pid" || { tail -n14 "$tag-site.log";exit 1; }
+tail -n10 "$tag-site.log"

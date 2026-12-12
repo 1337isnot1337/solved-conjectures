@@ -1,0 +1,19 @@
+Refs #73. The strict Schnirelmann-density gain for 3-smooth numbers remains open.
+
+## Counting exceptional exponents
+
+For multiplicatively independent integer bases b,c ≥ 2, at most O((L+1)m^ε) among the first m powers of c have at most L digit changes in base b, for each fixed ε > 0. At L = m^α, 0 < α < 1, the count has the sharp exponent α. The beginning of the range gives the lower bound. This also applies to nonzero digits and digit sums. The binary version is uniform over odd multipliers of powers of three in the lowest m places. The earlier result gave o(m) exceptions at these thresholds.
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/72347f1327b854fa82ebec481531ea3c4be168d1/results/erdos-1146-expansion/reciprocals.md) controls the sum of the reciprocal counts. It bounds the height of a difference vector using the two inside endpoints, charges intervening gaps and counts exceptional times in nested intervals. [Sources, overlap check and author audit](https://github.com/1337isnot1337/solved-conjectures/blob/72347f1327b854fa82ebec481531ea3c4be168d1/results/erdos-1146-expansion/reciprocal-audit.md) · [research commit](https://github.com/1337isnot1337/solved-conjectures/commit/25809b75e74cbe99e0886015cdca4f9ab57883ee) · [issue receipt](https://github.com/1337isnot1337/solved-conjectures/issues/73#issuecomment-7652095867).
+
+The existing unranked partial entry stays in place. All 206 ranked rows, statuses and links are unchanged. No independent review or Lean verification. The [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies.
+
+## Checked on homelab
+
+Head 72347f1327b854fa82ebec481531ea3c4be168d1 over c568ea65d55750500c3a29a1f12802b3fe9d41e6, tree af0531969ea9b737b3d21abaca20d700883dff16. All of the following passed at 13:11 UTC with Python 3.14.6, markdown-it-py 4.2.0 and Pandoc 3.9.
+
+- Whitespace, README verification, documentation across 2,215 files, and GitHub math on 8 changed Markdown files.
+- The existing verifier and the [new exact check](https://github.com/1337isnot1337/solved-conjectures/blob/72347f1327b854fa82ebec481531ea3c4be168d1/results/erdos-1146-expansion/check_reciprocals.py) on 12,528 lists including 6,495 with auxiliary endpoint and 2,300 with a shared prime. These are arithmetic checks. The asymptotic theorem rests on the written argument.
+- 13 site tests, the canonical build, and site validation across 1,385 HTML pages, 255 entries and 74,591 MathML formulas. The entry remains partial, number theory, no Lean. The GitHub raw and rendered documents and built pages were inspected.
+
+Hosted CI and live deployment are separate. I will coordinate with #1695 before merging the overlapping catalogue edits and revalidate on a changed base.

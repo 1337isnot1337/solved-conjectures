@@ -105,3 +105,44 @@ The second six-speed run (Clang with undefined-behaviour checks) exited zero.
 Its progress and summary output agrees byte-for-byte with the GCC run.
 Log SHA-256 53bc22603a923dc8404c47eb4493b9659656ff61536098f256ab8c7c44ff1c9d
 This is cross-compiler confirmation of one program, not an independent proof.
+
+Publication handoff on 12 December 2026
+----------------------------------------
+The PRs and their separate Git histories are authoritative. The file in
+integration/1914-1933-combined.patch is only a tested conflict-resolution
+example for use by the next integrator. Never merge this notebook branch.
+The example uses these inputs in order.
+
+* c41a0102a8a2773ef101881db4fe7e5c50c23e9d was main during this trial.
+* PR #1914, review/shifted-runner-minimizers at
+  5797674669f8443ce254fbf8d53f192a8285f4e2, merged without conflicts.
+  Intermediate tree 522a3d3e077b9dca87ce27fb6166084fe5e04ac6.
+* PR #1933, review/cosimple-zonotope-containment at
+  b95d0cb4d312627e12ddd7a69d8243ea8a06eb08, preserves existing ranks
+  and adds one entry tied with Lángi–Wang and Kovalev. Tree after both
+  d08724e55666413562648ef41732732f09fbd47f.
+
+The two result directories compared byte for byte with their source PRs.
+Applying the patch to a fresh index of the stated base gave that final tree.
+The changed path set matched the union of the two PRs, with no extra paths.
+See integration/wrapend.log.txt for the checks of 319 ranks, 530 triples,
+both cover witnesses, minimizer examples and six-speed small certificates.
+The cumulative patch is a reference for resolving conflicts only. Its
+exact base has moved. It has no full integrated documentation or site pass.
+The older full checks on the projected #1933 integration were for tree
+0c2ac7117beb67c6bcb6d3b60928e1146d49a841 and are stale.
+
+The standalone integration/rank1933.py handles the ranked table only.
+To resolve a table conflict while integrating PR #1933, first preserve the
+whole latest pre-#1933 README, including the unranked #1914 paragraph if
+already landed. Use this as README.md and run the helper from the checkout
+root with Python 3.12 or later. Review the generated diff. The helper verifies
+unchanged prior order, status and labels. It stops on a neighbourhood change.
+Check the other changes manually, especially both the Zhang and Blanco,
+Criado and Santos bibliography entries in CONTENTS.md and the dated history.
+Run the full repository checks on the exact new integration before merging.
+Do not count the five-speed work. No new Lean or independent review.
+
+The additional early notes, publication drafts, search and historical check
+scripts in this archive may reflect superseded claims or stale local paths.
+They document the course of the work. The corrected PRs set the final scope.

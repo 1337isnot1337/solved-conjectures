@@ -1,0 +1,17 @@
+Refs #1607. The unrestricted minimum in [Erdős 901](https://www.erdosproblems.com/901) remains open.
+
+## Result
+
+Every non-two-colorable n-uniform family with at most 2ⁿ times a fixed power of n edges has an exponentially large subfamily J with the following property. In each edge of J we can mark a fixed positive fraction of its vertices. Every choice of ⌊cn / log₂ n⌋ marked vertices in that edge occurs together in exponentially many edges of J, for all small fixed c > 0. The [ordered form](https://github.com/1337isnot1337/solved-conjectures/blob/c12e03b4fad3faa0ac0939719c466ccd22d41bce/results/erdos-901-property-b/CODEGREES.md) gives quantitative bounds at every prefix. It counts an adaptively exposed low-codegree witness when its last vertex is revealed, then uses a central interval and a weighted local lemma for clauses of different lengths.
+
+[Source and author audit](https://github.com/1337isnot1337/solved-conjectures/blob/c12e03b4fad3faa0ac0939719c466ccd22d41bce/results/erdos-901-property-b/AUDIT.md) · [Research commit](https://github.com/1337isnot1337/solved-conjectures/commit/f092c9aabd55fa2b724046d111af5fb0575d4715) · [Finite diagnostics](https://github.com/1337isnot1337/solved-conjectures/blob/c12e03b4fad3faa0ac0939719c466ccd22d41bce/results/erdos-901-property-b/check_codegrees.py)
+
+## Placement and review
+
+This is an unranked partial theorem. All 206 ranked rows and their order, links and verification symbols are unchanged. In the separate partial list the entry follows the Blitvić–Kammoun–Steingrímsson cutoff obstruction and precedes the four-cycle threshold result. It gives a structural condition throughout the polynomial range for Property B, without improving the general lower bound. The existing Komjáth entry concerns infinite sets. No Lean work or independent mathematical review. The [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies.
+
+## Validation
+
+On homelab at 10:54 UTC the exact candidate c12e03b4fad3faa0ac0939719c466ccd22d41bce (tree fd672ad9460e758632357561853176c3e4019ffb over main 8b9b4119de0c37e8c9ba796abcba3d46a1f369ea) passed the Property B checker, whitespace check, README verification, documentation checks across 2,216 files, GitHub math on 8 changed Markdown files, 13 site tests, canonical build and generated-site check. Python 3.14.6, markdown-it-py 4.2.0, Pandoc 3.9. The site contained 1,386 HTML pages, 256 result entries and 74,368 MathML formulas. The build manifest records the new entry as partial, combinatorics, no Lean. The finite checks illustrate the exposure argument and verify its arithmetic. They do not prove the asymptotic claim.
+
+The GitHub source files match this commit and the rendered proof and indexes were previewed. Hosted checks and public deployment are separate. Holding the overlapping catalogue merge for #1695, with revalidation on a changed base.

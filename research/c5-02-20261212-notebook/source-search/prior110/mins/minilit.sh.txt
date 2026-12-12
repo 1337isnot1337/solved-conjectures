@@ -1,0 +1,20 @@
+set +e
+mkdir -p reports
+cd reports
+D=$SOURCES_ROOT
+for s in 'issues|"lonely runner spectra"' 'issues|"cosimple zonotopes"' 'issues|"shifted lonely" "minimizers"' 'issues|"shifted lonely" "minimisers"' 'repositories|"lonely runner" "zonotope" in:readme' 'issues|"2603.24784"' 'issues|"Kravitz" "lonely runner"' 'issues|"Lonely Runner" "subtori"' 'issues|"lonely runner" "cosimple"'
+do
+ i=$(($i+1))
+ gh api -X GET "search/${s%|*}" -f q="${s#*|}" -f per_page=100 --jq '{count:.total_count,links:[.items[]|[.html_url,.title]]}' >"gh$i"
+ head -c 280 "gh$i";echo
+done
+for d in "$D"/prior-repos/* "$D"/prior/* "$D"/sources-20261212/state/sc-8b28d6e5/screen/formal-conjectures-main $SHARED_REPO/lean/.lake/packages/mathlib/Mathlib
+do
+ b=${d##*/}
+ rg --no-ignore -g "!.git" -i --threads 1 -l 'shifted.{0,16}lonely|lonely.{0,6}runner|2411[.]06903|2304[.]01462|2411[.]12684|cosimple.{0,9}zonotope|2608[.]13599|2609[.]23952|2603[.]24784|pol[yi]akova.{0,20}runner' "$d" -g '!*.lock' >"$b.hits"
+ wc -l "$b.hits"
+done
+for ref in origin/main origin/research;do
+ git -C "$W/repo" grep --threads=1 -E -il 'shifted.{0,16}lonely|lonely.{0,6}runner|2411[.]06903|2304[.]01462|2411[.]12684|cosimple.{0,9}zonotope|2608[.]13599|2609[.]23952|2603[.]24784|pol[yi]akova.{0,20}runner' "$ref" -- README.md CONTENTS.md results docs research > "${ref#*/}.txt"
+ wc -l "${ref#*/}.txt"
+done

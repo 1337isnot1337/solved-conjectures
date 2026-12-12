@@ -1,0 +1,18 @@
+set -euo pipefail
+. "$W/.venv/bin/activate"
+p=results/shifted-lonely-runner-counterexamples
+test "$(git rev-parse HEAD)" = 9dff58b46f6740b1837dbbeb5cc2c77196decd8d
+git diff-index --quiet HEAD --
+cat "$W/six/revise.py" "$W/six/additional.py" > "$W/six/pubrevise.py"
+python3 "$W/six/pubrevise.py" "$p"
+for f in MINIMIZERS.md SIX.md SIX-AUDIT.md SIX-PHASES.md;do cmp "$p/$f" "$W/repo/research/shifted-lonely-runner/$f";done
+git add -u "$p" README.md CONTENTS.md docs/verification.md docs/history-2026-12-12.md .github/workflows/verify.yml site/search-aliases.json
+git diff --cached --check
+git diff --cached --stat
+git commit -m 'Credit Aoireumhal and withdraw the overlapping five-speed package (#110)'
+git rev-parse HEAD
+git diff --check 7fc643ae8 HEAD
+python3 scripts/check_readme_verification.py
+python3 scripts/check_github_math.py --changed-since 7fc643ae8
+python3 scripts/check_lean_docs.py
+date -u

@@ -1,0 +1,13 @@
+Checked 319 README importance ranks and verification emojis.
+Generators: 38 dimension: 36
+Triples: 530 minimum through a signed point: 11
+Closure sizes: 4 8 20 44 76
+Differences with at most two representations: 12 primitive: 0
+n=81, maximum 12151/1000000 at 939793/2000000, 6915 right endpoints covered
+n=84, maximum 103528213/8800000000 at 4899687789/17600000000, 7511 right endpoints covered
+Checked 1476 shifted pairs, 3 contact lists and 48 strict improvements.
+23 strict and 21 weak witnesses at 1/7. Nodes: 16191.
+22 empty trees at 2/15. Nodes: 43326.
+c41a0102a8a2773ef101881db4fe7e5c50c23e9d 522a3d3e077b9dca87ce27fb6166084fe5e04ac6 d08724e55666413562648ef41732732f09fbd47f
+ 28 files changed, 2133 insertions(+), 188 deletions(-)
+final 5e920bda2d69c4fd6f8b79c5c035434b9473b7a3

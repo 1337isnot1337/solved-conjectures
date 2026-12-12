@@ -1,0 +1,17 @@
+set +e
+cd files
+D=$SOURCES_ROOT
+PAT='triangle[- ]free.{0,60}(bipart|cut)|biparti[sz].{0,55}triangle[- ]free|erd[oöő]s[-_. /#]*0*23([^0-9]|$)|2103\.14179|2606\.28041|ErdosProblems\.23\b|ErdosProblems/23\.lean|edge.deletion.{0,16}25|n.{1,4}2.{0,4}/25.{0,42}(graph|edge)'
+for d in $D/prior-repos/* $D/prior/* $D/sources-20261212/state/sc-8b28d6e5/screen/formal-conjectures-main $SHARED_REPO/lean/.lake/packages/mathlib/Mathlib
+do
+ b=${d##*/}
+ rg --threads 2 --no-ignore -g '!.git' -ig '!*.lock' -l "$PAT" "$d" > "$b.hits"
+ wc -l "$b.hits"
+done
+for s in 'issues|"Erdos 23" repo:the-omega-institute/trureturing repo:google-deepmind/formal-conjectures repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards' 'issues|"Erdős 23" "triangle-free"' 'issues|"triangle-free" "bipartization" repo:the-omega-institute/trureturing repo:google-deepmind/formal-conjectures repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards' 'issues|"2606.28041"' 'repositories|"erdos23" OR "erdos-23" triangle-free in:name,description,readme' 'repositories|"Erdős" "bipartization" "triangle-free" in:readme' 'issues|repo:1337isnot1337/solved-conjectures "triangle-free" "bipartization"' 'issues|"triangle-free" "max cut" "25" repo:the-omega-institute/trureturing repo:google-deepmind/formal-conjectures repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards'
+do
+ i=$(($i+1))
+ gh api -X GET "search/${s%|*}" -f q="${s#*|}" -f per_page=100 --jq '{count:.total_count,links:[.items[]|[.html_url,.title]]}' > "gh$i"
+ head -c 154 "gh$i"; echo
+done
+for f in "$W"/priority2/sources/{marshall,disco,aixiv,openai,epday} ; do echo "${f##*/}"; rg -oi "$PAT" "$f" | head -c 820; done
