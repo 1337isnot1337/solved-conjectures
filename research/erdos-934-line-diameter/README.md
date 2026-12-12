@@ -68,3 +68,5 @@ A **single** strict violation implies a fixed positive excess for all sufficient
 At $`t=3`$ the truncated Witt graph gives $`c_3\ge253/225`$ by the cited work of Kumar, Mohar and Pragada. A finite strict improvement would also disprove their Problem 1.12. Equality of the limit with $`253/225`$ alone would leave that question open, because it asks for an eventual inequality for $`h_3`$ itself.
 
 Run `python3 check.py` from this directory for finite illustrations and consistency checks. The proof of the limit uses the cited asymptotic theorem, independently of those checks.
+
+[Exact lifts for certain regular seeds](EXACT.md) preserve the normalized edge count at an unbounded sequence of degrees. This partial construction excludes the degree of the truncated Witt graph. [Checks](check_exact.py)
