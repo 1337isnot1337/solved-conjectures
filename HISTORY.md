@@ -4,6 +4,10 @@
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
 
+## 12 December 2026 — Primitive sets at prescribed scales
+
+The [counting theorem](results/erdos-primitive-sequence/counting-test.md) gives a sharp threshold for positive density along prescribed powers of two under a spacing hypothesis. The [interval estimate](results/erdos-primitive-sequence/intervals.md) and matching examples determine all possible lower bounds on the frequency of peaks. A [transport theorem](results/erdos-primitive-sequence/transport.md) covers arbitrary integer cutoffs by a uniform bound on finite linear programs. These extend the [November partial results](docs/research-results/erdos-primitive-sequence/) and are unranked in view of the [earlier prefix-counting test](results/erdos-primitive-sequence/REVIEW.md). No new solved-conjecture entry or Lean verification.
+
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
