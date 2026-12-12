@@ -285,6 +285,8 @@ jobs:
       - name: Check finite cases for five open-problem results
         run: |
           python3 results/erdos-block-size-multiplicity/check_field.py
+          python3 results/erdos-block-size-multiplicity/check_polynomial_layers.py
+          python3 results/erdos-block-size-multiplicity/check_quadratic_subsets.py
           python3 results/erdos-hajnal-set-mapping/check.py
           python3 results/erdos-hammer-838/check_binary.py
           python3 results/erdos-bounded-blocking-set/check_spread.py
