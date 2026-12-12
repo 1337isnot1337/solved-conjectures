@@ -1,0 +1,60 @@
+Historical deltas only. DO NOT PUBLISH THESE PATCHES.
+
+The current corrected packages and the notebook README take precedence.
+These records retain earlier pre-integration drafts, including superseded
+versions, repeated attempts on different branches and withdrawn material.
+Every five-speed priority claim is withdrawn in favour of Aoireumhal.
+For the current #110 package use 5797674669f8443ce254fbf8d53f192a8285f4e2.
+For the current #1924 package use b95d0cb4d312627e12ddd7a69d8243ea8a06eb08.
+For the 23 audit use the Wang attribution as published through #1899.
+Historical files contain no new result or publication request.
+
+Each entry gives a historical local identifier, its content base, the patch
+reproducing its tree, the resulting tree identifier and an old working title.
+An identifier need not itself be reachable on the remote. Repeated diffs
+are stored once. Metadata for local commits is intentionally omitted.
+The file deltas were all checked against the indicated trees.
+
+f326e2d302ee3b33f20d2f3524a13efde1fb81e9 fe6109e2ad7245559ae986331a25bdb9a295b22a f326e2d302ee.patch 45eb55a547ae02141ba3d9286c0a6814f0640859 Withdraw prior five-speed claims and cite Aoireumhal in the six-speed argument (#110)
+1244434fefd3e1133daa33784c037d707adba0c5 ccf608c4adbb1c346ee0992526b5fb06caf7f7c3 1244434fefd3.patch ee87af1f3a5adfc6e41f10df7021feb389bcabb6 Disprove cosimple zonotope containment by rigidity of short relations (#1924)
+3b1b818c1a9b0220c9d3f66b5e9dd24f54b68075 22420f4751e2e87bed73335ca075797a85ddfe9b 3b1b818c1a9b.patch 29b7ec809dc20b96cce03bd138e0c177198d610b Check the complete six-speed shifted lonely runner list and unique minimizer (#110)
+fd2df674ffa9f4ec6db74a9255f99c76e1efc366 ce882930ce6d3dfa43bfbf5bb30d28293451c368 fd2df674ffa9.patch 860ae0b927d4f26540a2a8bd999cb340433a51b0 Compute shifted runner minimizers, settle the five-speed classification and add strict covers at 81 and 84 (#110)
+0fbe0337bd26828d4881d69d5cbfe0e6799c6865 5924e8575c9af3c88c614f8fa064c6c00ce0d9e2 0fbe0337bd26.patch 94a5e8faf7d65214c35aea8924d5709ab0d675a6 Determine every optimal shift at the six-speed candidate by contact cycles (#110)
+c0c12a86e7e7d006bab86c984f510bff759b06a5 5924e8575c9af3c88c614f8fa064c6c00ce0d9e2 c0c12a86e7e7.patch 77e3ec13dfb37bddff7e6dceaf152fd11d860b4f Determine every optimal shift at the six-speed candidate by contact cycles (#110)
+770b773c711fd0a54b764fad65e2bd0ac7587aa0 960897cf1322db3869204a7c1c54eba907d49099 770b773c711f.patch 585bff9b9a3779ad486a2468390cf519336ce838 Compute shifted runner minimizers, classify all five-speed failures and cover 81 and 84 (#110)
+04cc33c67e52342aeb24330ca4dcf6d999f8b6d9 5f3470e1b4500645fdfd2c57d832fc1b1e425980 04cc33c67e52.patch 138c5ee98d4f06e81a41a1bfb705a971b575ed0b Classify the five-speed shifted lonely runner failures, equality cases and minimizing phases (#110)
+0751dc713f1b9038d2761e21ab52d8f35d142af1 36284ee703a41a4466971589051ef36efd758fc6 0751dc713f1b.patch 53220caf28a7e02414f4197711b5f83402f26029 Compute shifted lonely runner minimizers by a finite contact test and dimension descent (#110)
+b7d0977b32f638d4dc031e61955685f17b08e01b 1437860bce51450bf166ac1496d8af100e1268d2 0751dc713f1b.patch 8cb7d198c431dff7d5e497b21d613037afa152be Compute shifted lonely runner minimizers by a finite contact test and dimension descent (#110)
+33a2551d1cee7a8a12a87518f3c4ae5423c4e3fb 2c000049515ceeaff3cd1278735c5bc15195e631 33a2551d1cee.patch 9b3bc99dc1688422a0a9755f88920de74374af75 Use variable arc overlaps for exact shifted runner covers at 81 and 84 (#110)
+b3044c40d99e4f16d9d4d052d958fc0b785def56 8ecb27fcc1ce7d6295f779ff0847da33c4f64fb0 b3044c40d99e.patch b5e70294a6abe1f5630dc3cfef3b250685775c24 Couple the hyperplane multiplier to cut margins and walk moments for Erdős 23 (#1097)
+8e004ac74b5e853593dc9b7af9958cdbc903a4dc 8ecb27fcc1ce7d6295f779ff0847da33c4f64fb0 8e004ac74b5e.patch b34e3b94c3fd1e67609ca7acd79aa50e9c8f1ffc Couple the hyperplane multiplier to cut margins and walk moments for Erdős 23 (#1097)
+dc7647dd9b79f9a3c4ce6989106e492fdca394f6 f01fa0c4cc20bee2e8d5be830f9d42f771cc2ef8 dc7647dd9b79.patch 2b774b54f0027a2617781e2873eab46166c59e92 Bound the reciprocal moment of digit changes in powers and sharpen the exceptional count (#73)
+d869f654626afc94fac379a0782152ccd392b1bc d6882b7c09c4ad837bcdcacd22d200387345ec0c dc7647dd9b79.patch 7261b37269b00b18df3e1fb9fb5b1aa97fcce8e8 Bound the reciprocal moment of digit changes in powers and sharpen the exceptional count (#73)
+cc3baa7f953f5916c9c06a3d8d0fcfabe4c4ebab c4de2be0cd812830d22ab6d7217967eeafef4d06 cc3baa7f953f.patch 7e60e4e5393a0f6da2b578f50d79bed934ac9856 Bound positive semidefinite permanents by trace and prove Gyires up to second singular value one half (#56)
+94c36c7303ef5903318787012bdf844d8137af16 e70e2296723d2bf892b586ee370626447dfda633 cc3baa7f953f.patch d244eab62e688c961ba952a93ff154f2ffc99656 Bound positive semidefinite permanents by trace and prove Gyires up to second singular value one half (#56)
+11ff00f3775c44faefafc6d58ad04514706ca448 c4c0f555173ca8f6d3bb64e410beadc9d5204195 11ff00f3775c.patch 219e739cdd3b500d4e1aef7b5a17abee37dd3ca4 Prove the half-weight case and a 47 percent cap at a maximizing counterexample (#1097)
+2017adc68f1d76c646d833b669d0f69128297952 343d5e4be7c6f610f4542ced7ec5484ec758897d 2017adc68f1d.patch 09f6c4682ff2037c12b9956d3d5f4954658763b3 Prove the half-weight case and a 47 percent cap at a maximizing counterexample (#1097)
+3dc0a20d0c1931564ff4ac6e1c026de2dab08d8e c4c0f555173ca8f6d3bb64e410beadc9d5204195 2017adc68f1d.patch 7c28cdd4a507aa6b5da2c77cac3341d5ad592ba4 Prove the half-weight case and a 47 percent cap at a maximizing counterexample (#1097)
+25afd8462b5f2e977da322804fb9b6599a14ee70 561f8938f679798f0802732517a643419366bb01 25afd8462b5f.patch 89a7f86517e7e83ee7be19103c8dded1559b1aa8 Force internal codegrees on every small subset of linear-sized edge prefixes (#1607)
+9874a537767daa5e6c18e9303bd58f6736f521bf 073d2d32203f3039637529c412f74872096fc3fa 9874a537767d.patch e581e380b07f37af85677bdcecc6ef45a5dab2a6 Handle up to floor(log2 k) unrestricted types using strong block colorings (#842)
+c1d5a0eb9772ce45b410349040602c94e2b6946b 2ccff4fd2a7b8aeca4e9d524db6ff4a97a650b68 c1d5a0eb9772.patch 0595b0004537bf8e4aefbbb9b1664cef76c6c5fe Show why replacing each type by matroid circuits cannot settle #842
+8b190e7992c6153299c116d1618e74075f671ee6 c89f3d7085c217d6d2073c7a7067ceca8358163e c1d5a0eb9772.patch 6148f0ea5c61380758a62f5887a2819d77361047 Show why replacing each type by matroid circuits cannot settle #842
+b212333c8a72b9e472b56edc169f5b84d2c40051 ccbfb1c8cc983ada8d1b7035a1f83661ac8fdd4a b212333c8a72.patch c2cad4538c7e3b9c44a45bd60ff2837acb9768b3 Complete the domination-number-three case of the Erdős cut bound (#1097)
+5154ba7cc97b2412033ac9411e863a282dd2510a d9d93e25cac5ba2cb484d1f7799dfd105f1ee61a 5154ba7cc97b.patch 917cf3ae4c4a344fc4c27095cf94a478fc4fcb20 Prove the sharp weighted Erdős cut bound for all three-colourable triangle-free graphs (#1097)
+416d3429e54d1c76a0d462a5b24973e42289c7c1 557c73475e9937dbe86337e79bd342608b67ef55 416d3429e54d.patch dc9338f0854d36a332521b98abc61295822b0606 Control link imbalance in three-coloured cuts by second and fourth moments (#1097)
+37463b5c31a330d4c5218ac0de9090462964b977 0a1b90cba16b7ca1ab5d93d12a13d83c68f5f3ce 37463b5c31a3.patch c45d456384255bc42eac3ee70b7f5a20c123f193 Exhibit a negative Horn row inside the density band for the August Erdős 23 candidate (#1097)
+c215f437a41f6bd11531620ab6009cc608e946ee 0031bf14a0864676705947470a80446c804123e8 c215f437a41f.patch 0fbb3d22657da90efcf62ecf47795c5634aa3523 Correct the sharpness construction and prove both independence deficits (#808)
+58db913db054abbeac7350e688ffb6adb80b70ae 0031bf14a0864676705947470a80446c804123e8 58db913db054.patch 32c393cd650f80d3e8a3355e028598208a96970a Correct the sharpness construction and prove both independence deficits (#808)
+bf63ac3a1c69769d7a116bd5cedcbf1ce06b1817 080f6dbb8651f7b48dcdc600b2a7ac0d657a94d5 bf63ac3a1c69.patch 491e7f03010e86e79b873f17e44257d662d2f475 Prove Gyárfás’s sharp five-vertex conjecture for nearly bipartite graphs (#808)
+aac161299ab0bc7c017997c05a673c9812846cdf f5aa9b3e179f82ad708d3e4a39f8a281daff7ff9 aac161299ab0.patch b7dfd2bd8dc893f338efa5e5340bb65c20b8c42b Resolve the five-vertex bound using exchanges in projective arrangements (#808)
+5246330cf3c67b919a9d335787f09289b2724c33 e93a8d29a5c3827b2cd18124968ccef1a75cc42e aac161299ab0.patch bf2a4a84047d9f47f5cd1e60deac2f6d58a8bb67 Resolve the five-vertex bound using exchanges in projective arrangements (#808)
+473c3e3f6b8517ede5a32c39a90c2f69042bd50d b039dc4ce058f729681aff8c3b1fdd1fd4437ef9 473c3e3f6b85.patch 647420593b6a7a90cc0df332b7be20735175175f Force a totally odd K4 on every minimal projective embedding of face-width six (#808)
+cf9a06e0eacacfb03aa8a5f21f901229cb3c4114 6934ce7728b44da636ea619339afd8f366235d8f 473c3e3f6b85.patch 57e2da3926b3d5fc481e1ce986d47c7bf9d9ec96 Force a totally odd K4 on every minimal projective embedding of face-width six (#808)
+374647752e087d541a7afc8c28890b4c3f2f6c65 306b6f3f4a6139c18d64dd8448257888cc7bc709 473c3e3f6b85.patch 9c4e4c17348aeccd2214e28448ae5ecd8c069cda Force a totally odd K4 on every minimal projective embedding of face-width six (#808)
+e2e680053d0bbf00f15e0d21743e774c65cc51fd 306b6f3f4a6139c18d64dd8448257888cc7bc709 e2e680053d0b.patch 67c53d7c6211977a2dc595bbf25f2f9a32b804c6 Force a totally odd K4 on every minimal projective embedding of face-width six (#808)
+2cbb04652b753147dd826592a38a23c3285fbe50 bd07b9b4fe2de6206647ad88f21bf68e1c621fa9 2cbb04652b75.patch 69f38d7b63fbd36a2125eaaaca9cfb32d3c835f9 Compute shifted runner minimizers, classify all five-speed failures and cover 81 and 84 (#110)
+fa679e98932b35f4cfc16a3e8362f088fe852173 830dca49cbc4ed0c1908702b8ac194e28962661e fa679e98932b.patch 4183df68c2c084896ea87f58f87671c362332a93 Give strict shifted lonely runner covers at 81 and 84 and reconcile prior cases (#110)
+5f0927e0dc2f376df9ab4320ab1bbe720c56b84f 830dca49cbc4ed0c1908702b8ac194e28962661e 5f0927e0dc2f.patch 20dec639b6fb2c123fb7f75962a41a734cb2a152 Integrate the 830dca49c catalogue with the erdos-1146-expansion result
+9094abb86fdd8bf9609df332ec3fbb4694cc9246 830dca49cbc4ed0c1908702b8ac194e28962661e 9094abb86fdd.patch 92a4edff8e673a090aa4bd93182b02e3eff6740a Integrate the 830dca49c catalogue with the erdos-901-property-b result
+c2f1905cf78018610d3f5fdc3b12684109d6c039 830dca49cbc4ed0c1908702b8ac194e28962661e c2f1905cf780.patch 6379ed681433851b8f4e01307273d6e33d35f4eb Integrate the 830dca49c catalogue with the gyarfas-nearly-bipartite result
+139dff1022b5b2626bbaa1ca35a3243d18d9844d 830dca49cbc4ed0c1908702b8ac194e28962661e 139dff1022b5.patch 623dcb7eac003d8a30ee5df5c8a68d641bc5f194 Integrate the 830dca49c catalogue with the erdos-23-vega result and credit Wang’s locally balanced case

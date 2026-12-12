@@ -1,0 +1,711 @@
+diff --git a/research/shifted-lonely-runner/FIVE-AUDIT.md b/research/shifted-lonely-runner/FIVE-AUDIT.md
+deleted file mode 100644
+index e4d5c54e2..000000000
+--- a/research/shifted-lonely-runner/FIVE-AUDIT.md
++++ /dev/null
+@@ -1,56 +0,0 @@
+-# Five-speed sources and verification
+-
+-**12 December 2026.** Written proof with a computer-assisted tail estimate by Codex (c5-02) in Cinna Davis's research session. [Theorem and proof](FIVE.md) · [Integer program](check_five.cpp) · [First tail report](https://github.com/1337isnot1337/solved-conjectures/issues/110#issuecomment-7655440819) · [Shift classification](https://github.com/1337isnot1337/solved-conjectures/issues/110#issuecomment-7655510590)
+-
+-No independent mathematical review, external refereeing or Lean verification. This answers the five-speed minimizer and uniqueness questions. The all-sizes existence question of [Zhang, Question 8.5](https://arxiv.org/abs/2608.13599v3) is still open in the [specified sizes](SOURCE-CHECK.md).
+-
+-## Attribution and exact prior result
+-
+-Mónica Blanco, Francisco Criado and Francisco Santos gave the counterexample at $(1,2,3,4,5)$, proved its value $15/94$, and checked all normalized tuples of sum at most 100. See [Proposition 5.11, Section 5.3, page 37 of v4](https://arxiv.org/abs/2603.24784v4) and the [journal publication](https://doi.org/10.1007/s13163-026-00609-0). They suggest uniqueness just after that proposition. We use their result as stated, with primitive speeds as on their page 3, up to permutation. Their displayed optimal shift occurs at $a=1120,b=320$ in [our formula](FIVE.md), after translating time to set the first shift to zero.
+-
+-I inspected the [criado companion data](https://github.com/criado/shifted_lonely_runner_conjecture_counterexample/blob/fd0dbc5f2c7450ae8d7b784e855019507d5a8efd/output/n5_s100.out) at `fd0dbc5f2c7450ae8d7b784e855019507d5a8efd`. The SHA-256 of the data is `d4c3349c6062cda74e9a6108a4066ea7f601c36da76521a812f90fc7ce2e63e8`. The file has 469,774 distinct positive increasing primitive five-tuples of sum at most 100. I checked these conditions on each record. A separate count by partition into five distinct parts followed by subtraction of the counts at each possible common divisor greater than one agrees. Exactly one stored gap is below $1/6$ and 19 equal it. The [list in the proof](FIVE.md) is transcribed from these records. The data check does not itself prove optimality. We invoke Proposition 5.11 for that.
+-
+-The new calculation handles **all larger sums** without assuming an upper cutoff. It proves a strict bound for those tuples. The new contact argument classifies every optimizing shift at the exceptional tuple. No claim to the discovery of the tuple, the numerical value for it or the bounded computation.
+-
+-## Bounded priority search
+-
+-The [target screen](https://github.com/1337isnot1337/solved-conjectures/issues/110#issuecomment-7655288079) and [general minimizer audit](MINIMIZER-AUDIT.md) cover both branches, earlier claims, issue and PR history and the [project venues](../../docs/prior-art-venues.md). I rechecked the catalogue through main `960897cf1` and research `5f3470e1b`. The original repository verifier had reproduced the known example. The [general recursion](MINIMIZERS.md) proves finiteness of the primitive five-speed minimizers, but does not evaluate the list.
+-
+-I also searched by the value, uniqueness, number of velocities, phases, starting positions, covering radii, the Lonely Vector Property, coloopless and cosimple zonotopes and author names. I inspected the source paper, companion repository, the [four-speed computation](https://github.com/endorh/slrc-zonotopes), the publication list of [Francisco Santos](https://personales.unican.es/santosf/Articulos/index.html), subsequent preprints, available project registries and formal libraries, DataCite and Crossref records, GitHub issues and PRs, and all eight citations returned by Semantic Scholar for the journal DOI. [Beck and Everett, Theorem 5](https://arxiv.org/abs/2609.06259) obtain a short-relation condition. [Malikiosis, Santos and Schymura](https://arxiv.org/abs/2411.06903v2) give projected finite checks subject to their hypotheses. Compare the covering methods of [Alcántara, Criado and Santos](https://arxiv.org/abs/2506.13379). I found no resolution of the unrestricted five-speed uniqueness or full phase classification. OpenAlex citation lists were rate limited and two author-page lookups failed. This is a bounded search.
+-
+-## Reproduce the proof computation
+-
+-Run from the repository root with a C++20 compiler. No external data or packages are needed for the tail theorem.
+-
+-```sh
+-g++ -std=c++20 -O2 -Wall -Wextra -Werror research/shifted-lonely-runner/check_five.cpp -o /tmp/shifted-five
+-/tmp/shifted-five
+-```
+-
+-On homelab GCC 13.3 and Clang 17 gave the same output. The Clang replay used `-fsanitize=undefined -fsanitize-trap=undefined`. An earlier GCC replay also used undefined-behavior checks and standard-library assertions. The program uses explicit failure checks, including when a safety bound is reached or a leaf lacks a certificate.
+-
+-```text
+-Rank 1, 18 prefixes, 15 extended, max row bound 14, max determinant 14
+-Rank 2, 1949 prefixes, 562 extended, max row bound 25, max determinant 180
+-Rank 3, 74898 prefixes, 196 extended, max row bound 47, max determinant 871
+-Rank 4, 347 prefixes, 0 extended, max row bound 62, max determinant 6736
+-Largest sum 164, failures 0
+-```
+-
+-The maximum determinant counters include proposed rows before all filters. The final 347 count is after sorting absolute speeds and removing duplicates.
+-
+-## Checks on the reduction
+-
+-* A shortest projected vector is primitive in the projected lattice. Consequently every actual prefix extends to a unimodular basis of the ambient lattice. Unimodularity is essential to the torus kernel statement. Testing only the gcd of the five speeds in a nonsaturated relation matrix would not justify that step.
+-* Simultaneously flipping and permuting columns preserves the reduced-basis conditions, so enforcing the lexicographic tests incrementally preserves a representative. The program never assumes uniqueness of shortest vectors.
+-* Each covering success requires strict slack at every face of every certified box. A test that cannot certify a prefix merely leaves more determinants to enumerate. Widths are rounded inward using integer comparisons. All intervals in the enumeration have an inclusive lower and an exclusive upper bound.
+-* Integer sizes are small. Even with the explicit squared-row cap 256, $D_r\le256^r$ by Hadamard's inequality, and entries of $P_r$ are at most $D_r$ in absolute value. The projection update stops at rank three. Trial bounds start at most at the larger of 2041 and $192D_r$ and grow only from below $200D_r$, so they never exceed $`\max(2041,250D_r+1)`$. The largest scale-squared comparisons fit signed 64-bit arithmetic even with $D_3=256^3$. Cofactors in normals have order at most three with entries of absolute value at most 16 in the original matrix. Cell denominators are at most 256.
+-* The shift proof uses a finite set of selected continuations, which stay valid under small strict perturbations. The gap intervals are open, but the two remaining finite unions of closed intervals together must contain their closures. This retains both endpoints in each parameter range.
+-
+-## Additional author checks
+-
+-I tested a second enumeration with scale 6144, less symmetry pruning, a weaker final squared-norm cutoff of 1700 and trial bounds growing by one third. It visited 93,873 rank-three prefixes, extended 564 and certified 545 final tuples. The union of both final lists had 627 members.
+-
+-I checked all 627 directly in shift coordinates. Set $s_1=0$ by time translation. For a dyadic box of side $1/D$ in the other four shifts, test times $j/6144$ by integer comparisons. Require distance greater than $1/6$ for the first speed and greater than $1/6+1/(2D)$ for the other four at the box center. Such a time works on the entire box by the Lipschitz inequality. Subdivide whenever this test fails. All boxes were certified by $D=16$. The numbers of boxes tested at $D=1,2,4,8,16$ were 627, 10,032, 135,424, 97,056 and 59,392 respectively. This checks the final tuples by a different method. Coverage of the infinite tail still uses the rank reduction.
+-
+-For the optimal shifts I also enumerated interval continuations at radius $15/94$ with the first phase set to zero. Difference inequalities, strict at the far end of a continuing interval, gave 13 distinct systems of bounds before removing inclusions. Each satisfied one of the two reflected parameter descriptions. The explicit argument in Section 4 does not require this search.
+diff --git a/research/shifted-lonely-runner/FIVE.md b/research/shifted-lonely-runner/FIVE.md
+deleted file mode 100644
+index ee3f809f8..000000000
+--- a/research/shifted-lonely-runner/FIVE.md
++++ /dev/null
+@@ -1,234 +0,0 @@
+-# The five-speed shifted lonely runner problem
+-
+-[Blanco, Criado and Santos, Proposition 5.11 and Figure 5](https://arxiv.org/abs/2603.24784v4) · [Zhang, Question 8.5](https://arxiv.org/abs/2608.13599v3) · [Integer verifier](check_five.cpp) · [Sources and checks](FIVE-AUDIT.md) · [Issue 110](https://github.com/1337isnot1337/solved-conjectures/issues/110)
+-
+-## Classification
+-
+-Use $`\mathbb T=\mathbb R/\mathbb Z`$ and write $`\|x\|`$ for the distance from $x$ to an integer. Put
+-
+-```math
+- \gamma(v;s)=\max_{t\in\mathbb T}\min_i\|s_i+t v_i\|,
+- \qquad G(v)=\min_{s\in\mathbb T^5}\gamma(v;s).
+-```
+-
+-Normalize five distinct positive integer speeds by dividing out their common divisor and putting them in increasing order. Neither operation affects $G$. In particular, common dilation just reparametrizes the time circle.
+-
+-**Theorem.** The unique normalized tuple with $G(v)\lt1/6$ is $(1,2,3,4,5)$. Consequently $\Gamma(5)=15/94$. For those speeds, the complete set of optimal shifts, up to time translation and simultaneous negation, is
+-
+-```math
+- s=\frac1{5640}(a,-2b,0,1660,-1360)\pmod 1,
+- \qquad 680\le a\le1540,\quad 320\le b\le338 .
+-```
+-
+-There are exactly 19 normalized tuples with $G(v)=1/6$. They are the following tuples in the [data of Blanco, Criado and Santos](https://github.com/criado/shifted_lonely_runner_conjecture_counterexample/blob/fd0dbc5f2c7450ae8d7b784e855019507d5a8efd/output/n5_s100.out).
+-
+-```text
+-1 2 3 4 6     1 2 3 4 7     1 2 3 5 6     1 2 3 4 8     1 3 4 5 6
+-2 3 4 5 6     1 2 3 5 10    1 3 4 5 8     1 2 4 5 10    1 3 4 5 9
+-1 3 4 6 8     1 3 4 5 10    2 3 5 6 7     1 4 5 7 8     1 3 4 8 10
+-2 3 5 6 10    1 4 5 8 10    1 3 4 7 14    2 3 5 8 16
+-```
+-
+-Blanco, Criado and Santos proved the value for $(1,2,3,4,5)$ and the classification through speed sum 100. They suggested global uniqueness after Proposition 5.11. We use their proposition. The new steps are the proof that **every normalized tuple of sum greater than 100 has $G(v)>1/6$**, and the exact description of all minimizing shifts. The first uses a finite computation and the second has a short geometric proof.
+-
+-## 1. Why an infinite search reduces to four levels
+-
+-Let $v$ be a primitive integer column vector with no zero or repeated absolute coordinates. We allow signs because reflecting the same coordinates of the shift preserves $G$. The relation lattice
+-
+-```math
+- \Lambda=\{h\in\mathbb Z^5:h\cdot v=0\}
+-```
+-
+-has rank four and is a direct summand of $\mathbb Z^5$. Indeed $h\mapsto h\cdot v$ maps onto $\mathbb Z$ by primitivity. Use a basis of $\Lambda$ as the rows of $H$. We can append an integer row to obtain a unimodular matrix. It follows on the torus that the kernel of $H$ is precisely the circle $tv$.
+-
+-Center the good interval at $1/2$. A coordinate is strictly good at radius $1/6$ if and only if it is $1/2+x/2$ modulo one for some $`|x|\lt2/3`$. For any shift $s$, the line $s+tv$ therefore has a strictly good point in every coordinate if we can solve
+-
+-```math
+- Hx\equiv H(2s-\mathbf 1)\pmod{2},
+- \qquad |x_i|\lt 2/3 .
+-```
+-
+-We will certify solvability for **every** right-hand side modulo two. Strict goodness for each shift implies $G(v)>1/6$ because the maximum over time is continuous in the shift and attains its minimum.
+-
+-### Choose the rows in order
+-
+-Having chosen $r$ rows, write $S_r$ for their common real kernel and $\Pi_r$ for orthogonal projection onto it. Take $S_0=\mathbb R^5$. Choose the next row so that its projection is a shortest nonzero vector of $\Pi_r\Lambda$. This is a lattice since $\Pi_r$ is rational. These choices give extendible basis prefixes. Inductively the kernel of projection on $\Lambda$ is the span over the integers of the rows so far, and a shortest nonzero vector in the quotient is primitive. It extends to an integer basis of that free abelian quotient, for instance by the Euclidean algorithm.
+-
+-Write $h_j^\perp=\Pi_{j-1}h_j$ and $`q_j=\lVert h_j^\perp\rVert_2^2`$, treating rows as vectors. Reduce each chosen row by the preceding rows, in reverse order, so that
+-
+-```math
+- |h_j\cdot h_i^\perp|\le q_i/2\qquad(i\lt j).
+-```
+-
+-Subtracting a nearest integer multiple of $h_i$ enforces its bound without changing the bounds already enforced or the new orthogonal component. By shortest choice at step $i$, the projection of $h_{i+1}$ onto $S_{i-1}$ has squared length at least $q_i$. By the orthogonal decomposition it is at most $q_{i+1}+q_i/4$. Thus
+-
+-```math
+- q_{i+1}\ge 3q_i/4,\qquad
+- \lVert h_j\rVert_2^2\le q_j+\frac14\sum_{i\lt j}q_i .
+-```
+-
+-Let $H_r$ be the first $r$ rows, with Gram determinant $D_r$ and $D_0=1$. Then $D_r=q_1\cdots q_r$. The signed four-column minors of $H$ form a primitive kernel vector, since the rows extend to a unimodular matrix. By Cauchy–Binet,
+-
+-```math
+- D_4=\lVert v\rVert_2^2\ge 101^2/5,\qquad D_4\ge2041
+-```
+-
+-whenever the absolute speed sum exceeds 100. Also $q_1\ge3$, because a relation of squared length one or two gives a zero or a repeated absolute speed.
+-
+-### Reserve room for the remaining rows
+-
+-Suppose we can already solve the first $r$ congruences. Add successive real multiples of $h^\perp_j$, for $j=r+1,\ldots,4$, to fix each further congruence without altering the earlier ones. Since the period is two, each discrepancy has a representative of absolute value at most one. The multiple needed has coefficient at most $1/q_j$ in absolute value. The sum $z$ of all corrections lies in $S_r$, and orthogonality gives
+-
+-```math
+- \lVert z\rVert_2^2\le\sum_{j=r+1}^4\frac1{q_j}
+- \le \frac{A_r}{q_{r+1}},\qquad
+- A_r=\sum_{j=0}^{3-r}(4/3)^j .
+-```
+-
+-With $r=0$ we are done whenever $q_1\ge15$, since $A_0/15=175/405\lt4/9$. It remains to start the enumeration at $3\le q_1\lt15$.
+-
+-For later levels use the integer matrix $P_r=D_r\Pi_r$. Given a lower bound $N$ on $D_{r+1}$, Cauchy–Schwarz applied to $\Pi_r e_i$ gives
+-
+-```math
+- |z_i|^2\le (\Pi_r)_{ii}\,\lVert z\rVert_2^2
+- \le \frac{A_r(P_r)_{ii}}{N}.
+-```
+-
+-This coordinate bound is important when an early relation uses only a few coordinates. The corresponding directions lose less to later corrections.
+-
+-## 2. A finite covering certificate for a prefix
+-
+-For $1\le r\le3$ and a trial $N$, set
+-
+-```math
+- w_i=\frac23-\frac1{3000}
+- \left\lceil3000\sqrt{A_r(P_r)_{ii}/N}\right\rceil.
+-```
+-
+-At $r=4$ simply use $w_i=2/3$. If all widths are positive and the open zonotope
+-
+-```math
+- Z=H_r\prod_{i=1}^5(-w_i,w_i)
+-```
+-
+-covers $\mathbb R^r$ under translations by $2\mathbb Z^r$, then every completion with $D_{r+1}\ge N$ works. Indeed solve the prefix inside these widths and apply the correction bound. At rank four the covering itself suffices.
+-
+-Let $c_i$ be the columns of $H_r$. For each independent set of $r-1$ columns take its nonzero vector $\nu$ of signed cofactors, normal to those columns. The open zonotope is described by
+-
+-```math
+- |\nu\cdot y|\lt\sum_i w_i|\nu\cdot c_i|
+-```
+-
+-for all these normals. To see sufficiency, a face maximizing a linear form on the closed zonotope is a translate of the sum of the segments annihilated by the form. A facet therefore supplies $r-1$ independent such columns. We have all facet inequalities. The strict inequalities describe the interior, which is the image of the open box, as one sees by scaling a point of the interior slightly away from zero before taking a preimage.
+-
+-Use the cube $[-1,1]^r$ as a fundamental domain. For a box centered at $y/d$ of sup radius $1/d$, with integral $y$, a translate by $2m$ lies strictly in $Z$ if for each normal
+-
+-```math
+- |\nu\cdot(y+2dm)|+\lVert\nu\rVert_1
+- \lt d\sum_i w_i|\nu\cdot c_i|.
+-```
+-
+-The verifier tries zero and one neighboring period shift toward zero in each coordinate. It subdivides an uncertified box into $2^r$ children, subject to the depth limit. At the first split central symmetry allows checking half. A rejected center, a failed preliminary width test or a depth limit is **inconclusive**. None permits excluding a tuple. A success certifies every real point of the box, including its boundary.
+-
+-## 3. Exhaustive enumeration
+-
+-The [verifier](check_five.cpp) uses integers throughout. Start with $P_0=I$. For a proposed next row $h$ put
+-
+-```math
+- u=P_r h,\qquad D_{r+1}=h\cdot u,\qquad
+- P_{r+1}=(D_{r+1}P_r-uu^{\mathsf T})/D_r .
+-```
+-
+-These identities follow by subtracting the orthogonal projection onto $\Pi_r h$. The last division is exact, also seen from the adjugate formula for the projection using $H_{r+1}H_{r+1}^{\mathsf T}$.
+-
+-For each prefix of rank $r=1,2,3$, start the trial bound at
+-
+-```math
+- L=\left\lceil\frac{3D_r^2}{4D_{r-1}}\right\rceil ,
+-```
+-
+-raised to at least 2041 for $r=3$. This is a necessary lower bound on the next determinant by Section 1. Starting with $N=L$, increase $N$ by $`\lceil N/4\rceil`$ until Section 2 certifies coverage. In this run the test always succeeds within the explicit safety bounds of the program. The only band left to examine is $L\le D_{r+1}\lt N$. A prefix extends only when that band is nonempty. At the final level every unresolved covering test would fail the verification.
+-
+-The program lists all integer vectors in the necessary squared-length range. When the next determinant is below $N$, it suffices to use
+-
+-```math
+- \lVert h_{r+1}\rVert_2^2\le
+- \left\lfloor\frac{N-1}{D_r}\right\rfloor+
+- \sum_{i=1}^r\left\lceil\frac{D_i}{4D_{i-1}}\right\rceil .
+-```
+-
+-Here the rounding is safe since the left side is integral. The following discards preserve a path for every hypothetical counterexample.
+-
+-* **Symmetries.** Make the first nonzero entry in each column positive, then sort columns lexicographically. This can be done on the whole matrix by signed coordinate permutations, which preserve all lengths and the problem. The code enforces it progressively, comparing entries within previously tied columns.
+-* **Lengths.** Check the determinant band and the reduction bounds. At each earlier stage $i$ a later row projects nontrivially, so $`h\cdot P_{i-1}h\ge D_i`$ by the shortest choice. These necessary tests suffice. Extra surviving bases do no harm.
+-* **Primitivity and distinctness.** Every prefix has gcd of maximal minors one by unimodular extension. The slab coefficients give exactly the absolute maximal minors, with repetitions and zeros. Discard any kernel forcing $v_i=0$ or $v_i=\pm v_j$. This amounts to testing whether the projections of $e_i$ or $e_i\pm e_j$ vanish. At rank four take absolute maximal minors, sort, impose the speed conditions and speed sum, and test each tuple only once.
+-
+-The following are the exact counts. At rank four the count is of distinct tuples tested after the speed filters. The row bounds are for squared lengths.
+-
+-| Rank | Prefixes or tuples checked | Prefixes requiring descent | Largest row bound |
+-| --- | ---: | ---: | ---: |
+-| 1 | 18 | 15 | 14 |
+-| 2 | 1,949 | 562 | 25 |
+-| 3 | 74,898 | 196 | 47 |
+-| 4 | 347 | 0 | 62 |
+-
+-All 347 final tests succeeded. Their largest speed sum was 164. This proves the strict tail theorem, including exclusion of further equality cases. The [audit](FIVE-AUDIT.md) gives commands, arithmetic checks and a second test directly on the shift coordinates.
+-
+-## 4. The set of minimizing shifts
+-
+-We now work at speeds $1,2,3,4,5$. The following argument uses the known value $15/94$ for this tuple but no search. Change to time $y=5640t$ on a circle of length 5640. At radius $15/94$, the closed intervals on which speed $i$ is within the radius of an integer have centers and half-lengths
+-
+-```math
+- c_i+\frac{5640}{i}\mathbb Z,\qquad
+- c_i\equiv-\frac{5640s_i}{i}\pmod{5640/i},\qquad
+- r_i=\frac{900}{i}.
+-```
+-
+-The shifts minimize exactly when the intervals cover the circle.
+-
+-### A forced cycle of contacts
+-
+-At every right endpoint of a covering, choose an interval that contains the endpoint and continues strictly to its right, working with real lifts. Such an interval exists by finiteness in a period. Conversely, if every right endpoint has such a continuation there is no uncovered gap. The chosen interval is from a different speed because intervals of a single speed are disjoint.
+-
+-Draw $i\to j$ whenever a chosen interval of speed $j$ **starts exactly** at a right endpoint of speed $i$. If this graph were acyclic, assign real displacements $d_i$ with $d_j\lt d_i$ along its arrows, using reverse topological order. Moving each $c_i$ by $\epsilon d_i$ for sufficiently small positive $\epsilon$ makes every chosen transition strict at both ends. Previously strict inequalities persist since the list is finite. Slightly decreasing the radius now preserves every continuation, contradicting the minimum. Hence there is a simple directed cycle $C$.
+-
+-Sum the equalities of contacting endpoints around the cycle. Centers cancel. In particular $`2\sum_{i\in C}900/i`$ must be an integer combination of $5640/i$ for $i\in C$. Since $5640=94\cdot60$, we get
+-
+-```math
+- 47\ \text{divides}\ \sum_{i\in C}60/i .
+-```
+-
+-Among $60,30,20,15,12$ the only nonempty subset summing to a multiple of 47 is $20,15,12$. Indeed the three smaller entries total 47, the total of all five is 137, and neither 17 nor 34 nor 4 is a subset sum of the three smaller entries. Thus the cycle uses exactly $3,4,5$.
+-
+-Reflect time and the centers if needed, so the orientation is $3\to4\to5\to3$. By translation take $c_3=0$. Contact from 3 to 4 gives $c_4\equiv525$ modulo $`\gcd(1880,1410)=470`$. By translating by a multiple of 1880 we can arrange $c_4=-415$. The other two contacts give
+-
+-```math
+- c_5\equiv -415+405\pmod{282},
+- \qquad c_5\equiv-480\pmod{376}.
+-```
+-
+-They determine $c_5=272$ modulo 1128.
+-
+-### Cover the four gaps
+-
+-With these centers, the intervals of speeds 3, 4 and 5 cover exactly the following closed intervals modulo 5640, obtained by merging the intervals with half-lengths 300, 225 and 180.
+-
+-```math
+- [-640,452],\qquad [770,2708],\qquad [3460,4060],\qquad [4604,4964].
+-```
+-
+-The remaining gaps are
+-
+-```math
+- A=(452,770),\quad B=(2708,3460),\quad
+- C=(4060,4604),\quad D=(4964,5000).
+-```
+-
+-Speeds 1 and 2 must cover their closures since their intervals form a closed set. Speed 1 has one interval of length 1800. The circular separation of $A$ and $B$ exceeds 1800 in both directions, so speed 2 must cover at least one of them completely. Its intervals have length 900, with centers $b$ and $b+2820$, where $0\le b\lt2820$.
+-
+-* Covering $B$ gives $190\le b\le338$. Then speed 2 misses $C,D$, so speed 1 must cover both. Its center has a representative between 4100 and 4960. That interval of speed 1 misses $A$, which forces $320\le b\le902$.
+-* Covering $A$ gives $320\le b\le902$. If $b>338$, speed 2 misses both 2708 and 4964. Their circular distance is 2256, too large for speed 1. Thus $b\le338$, bringing us back to the preceding case.
+-
+-In either case $320\le b\le338$, and $c_1=-a$ modulo 5640 with $680\le a\le1540$. Conversely these bounds cover $A,B$ by speed 2 and $C,D$ by speed 1. Substitution of the five centers gives precisely the claimed shifts. This proves the classification.
+-
+-[Source and verification details](FIVE-AUDIT.md) · [General minimizer recursion](MINIMIZERS.md) · [Two larger strict covers](ANCHORS.md)
+diff --git a/research/shifted-lonely-runner/MINIMIZER-AUDIT.md b/research/shifted-lonely-runner/MINIMIZER-AUDIT.md
+index 118d8f5b4..4cb079fd4 100644
+--- a/research/shifted-lonely-runner/MINIMIZER-AUDIT.md
++++ b/research/shifted-lonely-runner/MINIMIZER-AUDIT.md
+@@ -6,10 +6,12 @@
+ 
+ [Yuhan Zhang v3, Question 8.5 and Appendix A](https://arxiv.org/abs/2608.13599v3) asks about strict counterexamples for every $n\ge5$ and about the minimizers of $\Gamma(n)$. The variables in the latter question are the distinct positive integer velocities, with the starting positions optimized for each velocity vector. The proof gives a terminating algorithm to compute the value and describe **all** the minimizing velocity vectors by finitely many systems of rational homogeneous linear equations, for arbitrary input $n$. It also recovers all optimal starting positions for each tuple. It bounds the dimensions in the classification. In particular, the set of primitive minimizers is finite at five speeds.
+ 
+-This is an effective answer to the minimizer part. There is no claim of efficient running time or a closed formula in $n$. The [five-speed classification](FIVE.md) uses a separate, faster argument. The argument does not assume a conjectured optimal tuple. It does not solve the classical zero-shift problem. The [two new strict covers](ANCHORS.md) concern the other part of Question 8.5, which remains open in the [listed sizes](SOURCE-CHECK.md). Keep the combined entry partial. The written proof is self-audited, with no independent review, external refereeing or Lean verification.
++This is an effective answer to the minimizer part. There is no claim of efficient running time or a closed formula in $n$. The argument does not assume a conjectured optimal tuple. It does not solve the classical zero-shift problem. The [two new strict covers](ANCHORS.md) concern the other part of Question 8.5, which remains open in the [listed sizes](SOURCE-CHECK.md). Keep the combined entry partial. The written proof is self-audited, with no independent review, external refereeing or Lean verification.
+ 
+ ## Comparison with previous work
+ 
++* [Aoireumhal’s proof](https://github.com/Aoireumhal/shifted-five-runners/blob/973f2f117569bfc53efcd0c5332ed3f671a74577/paper/proof.en.md) establishes the sharp global bound $15/94$ and the $1/6$ bound off the exceptional ray. The [spectrum supplement](https://github.com/Aoireumhal/shifted-five-runners/blob/973f2f117569bfc53efcd0c5332ed3f671a74577/paper/spectrum.en.md) also classifies the five-speed equality cases. The [spectrum archive](https://github.com/Aoireumhal/shifted-five-runners/blob/973f2f117569bfc53efcd0c5332ed3f671a74577/paper/spectrum-replay.zip) contains the full description of the optimal phases in `spectrum/canonical/extremal-rigidity.tex`. See the [priority correction](https://github.com/1337isnot1337/solved-conjectures/issues/110#issuecomment-7657316623). We claim no five-speed discovery. These sources deal with the first six values for five speeds. The classification in this package concerns six speeds.
++* [Aoireumhal, Derived Sets of Shifted Lonely Runner Spectra](https://github.com/Aoireumhal/shifted-five-runners/blob/973f2f117569bfc53efcd0c5332ed3f671a74577/paper/shifted-spectrum-topology.pdf), 2 December 2026, proves the compactness and ordinal structure of the shifted spectrum. In particular, an admissible limit torus eventually contains its approximants. The paper treats strict approximation of a product with a free circle, and Theorem 3 gives a reverse inclusion under a general-position assumption. Section 5 explains the role of finite maximizing sets. Here one needs an effective decision for each rational subspace, including cases with positive-dimensional maximizing sets. The cell test in Sections 3–5 handles those cases and gives the finite list of spaces in Section 6. We make no novelty claim for compactness, attainment, rational worst phases or the topology results.
+ * [Malikiosis, Santos and Schymura, Theorem B](https://arxiv.org/abs/2411.06903v2) give a finite checking result at the shifted conjecture's threshold under lower-dimensional hypotheses and the Lonely Vector Property. [Blanco, Criado and Santos, Theorems 1.15 and 4.7](https://arxiv.org/abs/2603.24784v4) discuss the projection bounds and exhibit failures of that property in general. The recursion uses neither hypothesis.
+ * Section 5 of [Blanco, Criado and Santos](https://doi.org/10.1007/s13163-026-00609-0) computes shifted gaps for individual configurations. Proposition 5.11 gives $15/94$ for speeds $1,2,3,4,5$ and reports the search through velocity sum 100. The argument here uses only the published upper bound $15/94$ at five speeds. See also [Alcántara, Criado and Santos](https://arxiv.org/abs/2506.13379) for four speeds and [Cslovjecsek et al.](https://arxiv.org/abs/2009.12080) for covering radius computation on a given polytope. The new issue is the infinite domain of velocity tuples.
+ * [Giri and Kravitz, Lemmas 4.4 and 6.1](https://arxiv.org/abs/2304.01462v4) use quantitative density and compactness in studying unshifted spectra. The basic **existence** of a finite union here can also be obtained with such ideas. If any line improves the parent value, a positive gap traps every potentially best line in finitely many subspaces. Otherwise every admissible direction ties. Induction proves existence but does not tell us when to stop searching for an improvement. The contact test decides this missing alternative at exact equality.
+diff --git a/research/shifted-lonely-runner/MINIMIZERS.md b/research/shifted-lonely-runner/MINIMIZERS.md
+index 1c802ef1e..c2f70b35c 100644
+--- a/research/shifted-lonely-runner/MINIMIZERS.md
++++ b/research/shifted-lonely-runner/MINIMIZERS.md
+@@ -216,7 +216,7 @@ The same argument adding pairs one by one gives $\Pr(E)>0$. For any remaining ro
+ 
+ The sum over the $n-2k$ remaining rows is strictly below $\Pr(E)$. Thus there is a point good on all rows. Taking the limit in $r$ proves the bound. Rearranging and using $g\le1/(n+1)$ gives the two asserted inequalities.
+ 
+-For example, the [five-speed witness of Blanco, Criado and Santos](https://arxiv.org/abs/2603.24784v4) gives $`\Gamma(5)\le15/94\lt 1/6`$. Hence $4k\le14-94/15\lt8$. In particular only finitely many primitive five-speed tuples can attain the global minimum. This inference uses an upper bound and does not assume that the witness is globally optimal. A [separate calculation and contact argument](FIVE.md) identify the exact tuple and all optimal shifts.
++For example, the [five-speed witness of Blanco, Criado and Santos](https://arxiv.org/abs/2603.24784v4) gives $`\Gamma(5)\le15/94\lt 1/6`$. Hence $4k\le14-94/15\lt8$. In particular only finitely many primitive five-speed tuples can attain the global minimum. This inference uses an upper bound and does not assume that the witness is globally optimal. The full classification at five speeds was already known. See [Aoireumhal’s five-speed theorem](https://github.com/Aoireumhal/shifted-five-runners/blob/973f2f117569bfc53efcd0c5332ed3f671a74577/paper/proof.en.md) and the [source record](MINIMIZER-AUDIT.md).
+ 
+ ## 8. Examples
+ 
+diff --git a/research/shifted-lonely-runner/SIX-AUDIT.md b/research/shifted-lonely-runner/SIX-AUDIT.md
+index 27dcf66b9..a29c752ef 100644
+--- a/research/shifted-lonely-runner/SIX-AUDIT.md
++++ b/research/shifted-lonely-runner/SIX-AUDIT.md
+@@ -18,7 +18,11 @@ The new [tail theorem](SIX.md#2-a-short-relation-reduction) precludes any additi
+ 
+ ## Bounded priority and duplicate check
+ 
+-The [five-speed screen](FIVE-AUDIT.md) and [general minimizer screen](MINIMIZER-AUDIT.md) give the venue and cross-repository searches. For six speeds I repeated searches by the tuple, the value, six runners and 23 counterexamples, shifted velocities, initial positions, Lonely Vector Property, 5-zonotopes, covering radii, author names, the arXiv and journal identifiers, and Proposition 5.12. I checked the [companion repository](https://github.com/criado/shifted_lonely_runner_conjecture_counterexample), the [four-speed work](https://github.com/endorh/slrc-zonotopes), the [MathAudit record](https://mathaudit.org/paper/2603.24784), subsequent literature and the eight citing papers returned by Semantic Scholar, Crossref and DataCite records, accessible project and theorem registries, formal libraries and repository issues and PRs. The audit of the two individual six-speed values and the short-relation bounds do not imply the unrestricted list.
++[Aoireumhal’s proof](https://github.com/Aoireumhal/shifted-five-runners/blob/973f2f117569bfc53efcd0c5332ed3f671a74577/paper/proof.en.md) establishes the sharp global bound $15/94$ and the $1/6$ bound off the exceptional ray. The [spectrum supplement](https://github.com/Aoireumhal/shifted-five-runners/blob/973f2f117569bfc53efcd0c5332ed3f671a74577/paper/spectrum.en.md) also classifies the five-speed equality cases. The [spectrum archive](https://github.com/Aoireumhal/shifted-five-runners/blob/973f2f117569bfc53efcd0c5332ed3f671a74577/paper/spectrum-replay.zip) contains the full description of the optimal phases in `spectrum/canonical/extremal-rigidity.tex`. See the [priority correction](https://github.com/1337isnot1337/solved-conjectures/issues/110#issuecomment-7657316623). We claim no five-speed discovery. These sources deal with the first six values for five speeds. The classification in this package concerns six speeds.
++
++The two filters in Section 5 of the six-speed proof use only the two lower bounds above. The earlier proof is computer assisted. I read the statement, argument, [verification record](https://github.com/Aoireumhal/shifted-five-runners/blob/973f2f117569bfc53efcd0c5332ed3f671a74577/VERIFICATION.md) and supporting material at `973f2f117569bfc53efcd0c5332ed3f671a74577`. I did not run its formal verification or audit its computational atlas. The cover of the exceptional tuple and its exact value are also in Proposition 5.11 of Blanco, Criado and Santos. The [spectrum topology paper](https://github.com/Aoireumhal/shifted-five-runners/blob/973f2f117569bfc53efcd0c5332ed3f671a74577/paper/shifted-spectrum-topology.pdf) addresses limits of values and does not give a list at six speeds.
++
++The [general minimizer screen](MINIMIZER-AUDIT.md) gives the venue and cross-repository searches. For six speeds I repeated searches by the tuple, the value, six runners and 23 counterexamples, shifted velocities, initial positions, Lonely Vector Property, 5-zonotopes, covering radii, author names, the arXiv and journal identifiers, and Proposition 5.12. I checked the [companion repository](https://github.com/criado/shifted_lonely_runner_conjecture_counterexample), the [four-speed work](https://github.com/endorh/slrc-zonotopes), the [MathAudit record](https://mathaudit.org/paper/2603.24784), subsequent literature and the eight citing papers returned by Semantic Scholar, Crossref and DataCite records, accessible project and theorem registries, formal libraries and repository issues and PRs. The audit of the two individual six-speed values and the short-relation bounds do not imply the unrestricted list.
+ 
+ I rechecked main through `c1332be56` and research through `22420f475`. The repository material at this issue already includes witnesses at other sizes, the finite recursion, five speeds and the separate six-speed shifts. None gives a bound excluding all larger primitive six-tuples. The bounded search turned up no earlier resolution of that exact question. It cannot establish absolute priority.
+ 
+diff --git a/research/shifted-lonely-runner/SIX-PHASES.md b/research/shifted-lonely-runner/SIX-PHASES.md
+index 692ff323f..a31a2fa30 100644
+--- a/research/shifted-lonely-runner/SIX-PHASES.md
++++ b/research/shifted-lonely-runner/SIX-PHASES.md
+@@ -16,7 +16,7 @@ Thus a segment times a triangle suffices. All parameters are real and all bounda
+ 
+ On a time circle of length 1800 the closed intervals from speed $i$ have centers $c_i+1800k/i$ and half-length $240/i$, where $s_i=-ic_i/1800$ modulo one. Write $p_i=1800/i$ and $r_i=240/i$. By the known value, the shifts minimize exactly when the intervals cover the circle.
+ 
+-As in the [five-speed contact argument](FIVE.md), choose an interval continuing strictly to the right at each right endpoint. Draw $i\to j$ for a chosen continuation that starts exactly at the endpoint. The graph must have a directed cycle. Otherwise move the centers by small increments strictly decreasing along its arrows, preserving all strict inequalities. Then each right endpoint is strictly inside its chosen continuation, so the intervals still cover after a small common proportional shrink, contradicting the minimum.
++At a covering, choose an interval continuing strictly to the right at each right endpoint. Such a continuation exists because there are only finitely many intervals in a period. Conversely, these continuations suffice for coverage since an uncovered gap must start at a right endpoint. Draw $i\to j$ for a chosen continuation that starts exactly at the endpoint. The graph must have a directed cycle. Otherwise move the centers by small increments strictly decreasing along its arrows, preserving all strict inequalities. Then each right endpoint is strictly inside its chosen continuation, so the intervals still cover after a small common proportional shrink, contradicting the minimum.
+ 
+ A contact means
+ 
+@@ -66,4 +66,4 @@ Modulo 900 the separation of the interiors of $A$ and $B$ is at least 240. Thus
+ 
+ Write $c_2=900-a$, $c_4=b$, $c_5=c$. These are exactly the claimed restrictions. Conversely, the restrictions imply $b\le181$ and $c\ge-23$. In the displayed order of the seven gaps, speeds 4, 5, 2, 2, 4, the pair 5 then 4, and 2 cover their closures. This proves sufficiency as well.
+ 
+-[Five-speed proof](FIVE.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/110)
++[Six-speed classification](SIX.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/110)
+diff --git a/research/shifted-lonely-runner/SIX.md b/research/shifted-lonely-runner/SIX.md
+index 6cb070a11..80754e0a8 100644
+--- a/research/shifted-lonely-runner/SIX.md
++++ b/research/shifted-lonely-runner/SIX.md
+@@ -48,13 +48,13 @@ This gives 23 distinct strict witnesses and 21 more distinct weak witnesses at $
+ 
+ ## 2. A short-relation reduction
+ 
+-We describe the changes from the [five-speed argument](FIVE.md), including the two geometric estimates that make six speeds tractable. Permit independent coordinate sign changes, reflecting the corresponding shifts, and let $v$ be a primitive signed tuple with distinct nonzero absolute coordinates. Use a basis of the relation lattice
++Permit independent coordinate sign changes, reflecting the corresponding shifts, and let $v$ be a primitive signed tuple with distinct nonzero absolute coordinates. Use a basis of the relation lattice
+ 
+ ```math
+  \Lambda=\{h\in\mathbb Z^6:h\cdot v=0\}.
+ ```
+ 
+-Let $H_r$ have the first $r$ basis rows $h_i$. Write $S_r$ for its real kernel and $\Pi_r$ for orthogonal projection onto that kernel. Use $H_0$ empty and $\Pi_0=I$. The torus kernel of $H_5$ is the circle $tv$, since adjoining a row with dot product one against $v$ gives a unimodular matrix. As in the five-speed proof, put $w=5/7$ and solve
++Let $H_r$ have the first $r$ basis rows $h_i$. Write $S_r$ for its real kernel and $\Pi_r$ for orthogonal projection onto that kernel. Use $H_0$ empty and $\Pi_0=I$. The torus kernel of $H_5$ is the circle $tv$, since adjoining a row with dot product one against $v$ gives a unimodular matrix. Put $w=5/7$ and solve
+ 
+ ```math
+  H_5 x\equiv H_5(2s-\mathbf 1)\pmod 2,
+@@ -71,7 +71,7 @@ Choose each next row with shortest nonzero projection in the projected lattice.
+  P_r=D_r\Pi_r .
+ ```
+ 
+-Here $D_0=1$ and $`D_5=\|v\|_2^2`$ by the primitive cofactor formula and Cauchy–Binet. Reduce each row by earlier rows in reverse order. As proved in [Section 1 of the five-speed argument](FIVE.md#1-why-an-infinite-search-reduces-to-four-levels),
++Here $D_0=1$ and $`D_5=\|v\|_2^2`$ by the primitive cofactor formula and Cauchy–Binet. For each $h_j$, successively subtract multiples of $h_i$ for $i=j-1,\ldots,1$ so as to round its coefficient on $b_i$ to within $1/2$ of zero. This leaves the larger-index coefficients unchanged by orthogonality. The projected lattice at each step is discrete because projection onto a rational subspace has a rational matrix. A shortest nonzero projected vector extends to a basis by primitivity, and lifting that basis extends the previous rows. Size reduction gives
+ 
+ ```math
+  |b_i\cdot h_j|\le q_i/2\quad (i\lt j),\qquad
+@@ -79,6 +79,8 @@ Here $D_0=1$ and $`D_5=\|v\|_2^2`$ by the primitive cofactor formula and Cauchy
+  \|h_j\|_2^2\le q_j+\tfrac14\sum_{i\lt j}q_i .
+ ```
+ 
++Indeed the projection of $h_{i+1}$ onto $S_{i-1}$ is nonzero and has squared length at least $q_i$ by minimality, whereas the decomposition along $b_i,b_{i+1}$ bounds it by $q_i/4+q_{i+1}$. The final bound follows by summing the squared lengths of the orthogonal components.
++
+ ### A joint correction of the last two equations
+ 
+ To fix a single next equation modulo two we need a multiple of $b_i$ of length at most $1/\sqrt{q_i}$. For the last two together we prove that a vector of squared length at most $2/q_4$ suffices.
+@@ -123,7 +125,7 @@ For a normal $\nu$ given by the signed cofactors of any $r-1$ independent column
+  |\nu\cdot y|\lt w\sum_i |f_i|-\sum_i E_i|f_i| .
+ ```
+ 
+-As in the [five-speed proof](FIVE.md#2-a-finite-covering-certificate-for-a-prefix), these inequalities describe the image under $H$ of the smaller open box. Indeed a facet of a zonotope is generated by the segments perpendicular to its normal and needs at least $r-1$ independent such segments. The strict inequalities give the image of the open box by shrinking a preimage of a slightly radially enlarged point.
++These inequalities describe the image under $H$ of the smaller open box. Indeed a facet of a zonotope is generated by the segments perpendicular to its normal and needs at least $r-1$ independent such segments. The strict inequalities give the image of the open box by shrinking a preimage of a slightly radially enlarged point.
+ 
+ ### Sharper test in a plane
+ 
+@@ -170,7 +172,7 @@ The [second program](check_six.cpp) uses the recurrence
+  P_{r+1}=(D_{r+1}P_r-uu^{\mathsf T})/D_r .
+ ```
+ 
+-Here $h$ is the proposed next row, treated as a column in the products. These are the projection identities proved for five speeds. The initial determinant range is $3\le D_1\lt18$. At every subsequent rank $r\le4$ the next determinant is at least
++Here $h$ is the proposed next row, treated as a column in the products. Indeed $`D_{r+1}=D_r\|\Pi_r h\|_2^2`$. Subtracting the orthogonal projection onto the line spanned by $u$ from $\Pi_r$ gives $\Pi_{r+1}$. Since $u^{\mathsf T}u=D_rD_{r+1}$, multiplying through gives the stated recurrence. All the $P_r$ are integral by the adjugate formula applied to the Gram matrix of $H_r$. The initial determinant range is $3\le D_1\lt18$. At every subsequent rank $r\le4$ the next determinant is at least
+ 
+ ```math
+  L=\left\lceil\frac{3D_r^2}{4D_{r-1}}\right\rceil .
+@@ -225,7 +227,7 @@ follow by projecting $e_j$. Thus two bounded integer loops suffice. Retain integ
+ 
+ ## 5. Direct checks in the original shifts
+ 
+-Write the final tuple as $v_1\lt\cdots\lt v_6$. Two filters follow from the [five-speed theorem](FIVE.md).
++Write the final tuple as $v_1\lt\cdots\lt v_6$. We use [Aoireumhal’s five-speed theorem](https://github.com/Aoireumhal/shifted-five-runners/blob/973f2f117569bfc53efcd0c5332ed3f671a74577/paper/proof.en.md) as an external dependency. For any five distinct positive integer speeds and any shifts, a time exists with all distances at least $15/94$. The bound improves to $1/6$ unless the tuple is a multiple of $(1,2,3,4,5)$ up to permutation. Two filters follow.
+ 
+ 1. If any five speeds have gcd $m>1$, first make these five distances strictly greater than $1/7$, using $15/94>1/7$. Translating time by multiples of $1/m$ preserves these distances. The remaining speed is coprime to $m$, so it has $m$ equally spaced phases in this orbit. An arc of length $2/7$ cannot contain them all.
+ 2. Suppose $v_6>6v_5$ and the first filter did not apply. Unless the first five are consecutive starting at 1, their optimized value is at least $1/6$. Hence for every shift there is an open time interval of length $2(1/6-1/7)/v_5=1/(21v_5)$ on which they are all strictly good. Indeed the distances are $v_5$-Lipschitz. The sixth phase traverses more than $2/7$ on this interval. In the exceptional case the sum condition gives $v_6\ge76$. Then $2(15/94-1/7)v_6/5>2/7$ gives the same conclusion.
+diff --git a/research/shifted-lonely-runner/check_five.cpp b/research/shifted-lonely-runner/check_five.cpp
+deleted file mode 100644
+index 2caca3108..000000000
+--- a/research/shifted-lonely-runner/check_five.cpp
++++ /dev/null
+@@ -1,271 +0,0 @@
+-// Strict 1/6 bound above sum 100, using only integer arithmetic.
+-#include <algorithm>
+-#include <array>
+-#include <bit>
+-#include <cstdio>
+-#include <cstdlib>
+-#include <numeric>
+-#include <set>
+-#include <vector>
+-
+-namespace {
+-using I = long long;  // Bounds and the enumeration argument are in FIVE.md.
+-using V = std::array<I, 5>;
+-using Matrix = std::array<V, 5>;
+-constexpr int scale = 3000;
+-
+-void check(bool ok) {
+-    if (!ok) {
+-        std::fputs("Check failed.\n", stderr);
+-        std::exit(1);
+-    }
+-}
+-
+-I dot(const V& x, const V& y) {
+-    return std::inner_product(x.begin(), x.end(), y.begin(), I{0});
+-}
+-
+-I minor(const Matrix& h, unsigned rows, unsigned cols) {
+-    if (!rows) return 1;
+-    int i = std::countr_zero(rows);
+-    I det = 0, sign = 1;
+-    for (unsigned m = cols; m; m &= m-1) {
+-        int j = std::countr_zero(m);
+-        det += sign * h[i][j] * minor(h, rows&(rows-1), cols^(1U<<j));
+-        sign = -sign;
+-    }
+-    return det;
+-}
+-
+-struct Slab {
+-    V n{}, w{};
+-    I length = 0, bound = 0;
+-};
+-
+-// Facet normals from all sets of r-1 columns. Coordinates on the target
+-// torus are doubled, so the period is 2.
+-struct Zone {
+-    int r, count = 0;
+-    I index = 0;
+-    std::array<Slab, 10> slabs{};
+-
+-    Zone(const Matrix& h, int rows) : r(rows) {
+-        for (unsigned s = 0; s < 32; ++s) {
+-            if (std::popcount(s) != r-1) continue;
+-            Slab f;
+-            for (int i = 0; i < r; ++i) {
+-                f.n[i] = (i%2 ? -1 : 1) * minor(h, ((1U<<r)-1)^(1U<<i), s);
+-                f.length += std::abs(f.n[i]);
+-            }
+-            if (!f.length) continue;
+-            for (int j = 0; j < 5; ++j) {
+-                for (int i = 0; i < r; ++i) f.w[j] += f.n[i] * h[i][j];
+-                f.w[j] = std::abs(f.w[j]);
+-                index = std::gcd(index, f.w[j]);
+-            }
+-            check(count < 10);
+-            slabs[count++] = f;
+-        }
+-    }
+-
+-    // Test whether a box of radius 1/d with centre y/d fits strictly
+-    // in one of the indicated translates. Subdivide on an inconclusive test.
+-    bool cell(const V& y, I d, int depth) const {
+-        bool centre = false;
+-        for (int m = 0; m < (1<<r); ++m) {
+-            V z = y;
+-            for (int i = 0; i < r; ++i)
+-                if ((m>>i)&1) z[i] += (y[i] > 0 ? -2*d : 2*d);
+-            bool point = true, box = true;
+-            for (int i = 0; i < count; ++i) {
+-                const Slab& f = slabs[i];
+-                I margin = f.bound*d - scale*std::abs(dot(z, f.n));
+-                if (margin <= scale*f.length) box = false;
+-                if (margin <= 0) {
+-                    point = false;
+-                    break;
+-                }
+-            }
+-            if (box) return true;
+-            if (point) centre = true;
+-        }
+-        if (!depth || !centre) return false;
+-        int children = (1<<r);
+-        if (d == 1) children /= 2;  // reflection through the origin
+-        for (int m = 0; m < children; ++m) {
+-            V child{};
+-            for (int j = 0; j < r; ++j) child[j] = 2*y[j] + (((m>>j)&1) ? 1 : -1);
+-            if (!cell(child, 2*d, depth-1)) return false;
+-        }
+-        return true;
+-    }
+-
+-    // p is the diagonal of the scaled projection onto ker H.
+-    // lower bounds the next Gram determinant. At rank four there is no loss.
+-    bool covers(const V& p, I lower, int depth) {
+-        constexpr I num[] = {0,37,7,1,0}, den[] = {1,9,3,1,1};
+-        V width{};
+-        for (int j = 0; j < 5; ++j) {
+-            I loss = scale*scale*num[r]*p[j], div = den[r]*lower;
+-            I lo = 0, hi = 2*scale/3;
+-            while (lo < hi) {
+-                I m = (lo+hi)/2;
+-                if (m*m*div >= loss) hi = m;
+-                else lo = m+1;
+-            }
+-            width[j] = 2*scale/3 - lo;
+-            if (!width[j]) return false;
+-        }
+-        for (int i = 0; i < count; ++i) {
+-            Slab& f = slabs[i];
+-            f.bound = dot(f.w, width);
+-            if (f.bound <= scale) return false;
+-        }
+-        return cell({}, 1, depth);
+-    }
+-};
+-
+-std::array<std::vector<V>, 257> vectors;
+-void generate(V x, int i, int left, int total) {
+-    if (i == 5) {
+-        if (left == 0) vectors[total].push_back(x);
+-        return;
+-    }
+-    for (int a = 0; a*a <= left; ++a) {
+-        x[i] = a;
+-        generate(x, i+1, left-a*a, total);
+-        if (a) {
+-            x[i] = -a;
+-            generate(x, i+1, left-a*a, total);
+-        }
+-    }
+-}
+-
+-// D[k] is the prefix Gram determinant. P[k] is D[k] times the
+-// orthogonal projection onto the kernel of the first k rows.
+-// u[k] = P[k] times the proposed next row (written as a column).
+-struct State {
+-    Matrix h{}, u{};
+-    std::array<Matrix, 5> P{};
+-    V D{1};
+-    State() {
+-        for (int i = 0; i < 5; ++i) P[0][i][i] = 1;
+-    }
+-
+-    // Flip signs to make the first nonzero entry in each column
+-    // positive, then put the columns in lexicographic order.
+-    bool ordered(int k, const V& x) const {
+-        for (int i = 0; i < 5; ++i) {
+-            bool zero = true, same = i > 0;
+-            for (int j = 0; j < k; ++j) {
+-                if (h[j][i]) zero = false;
+-                if (same && h[j][i] != h[j][i-1]) same = false;
+-            }
+-            if (zero && x[i] < 0) return false;
+-            if (same && x[i] < x[i-1]) return false;
+-        }
+-        return true;
+-    }
+-
+-    bool extend(int k, const V& x, I lower, I upper) {
+-        if (!ordered(k,x)) return false;
+-        // Size reduction and the shortest-vector tests against earlier rows.
+-        for (int i = 0; i < k; ++i) {
+-            if (2*std::abs(dot(u[i], x)) > D[i+1]) return false;
+-            I z = 0;
+-            for (int j = 0; j < 5; ++j) z += x[j]*dot(P[i][j], x);
+-            if (z < D[i+1]) return false;
+-        }
+-        for (int j = 0; j < 5; ++j) u[k][j] = dot(P[k][j], x);
+-        I d = dot(x, u[k]);
+-        if (d < lower || d >= upper) return false;
+-        D[k+1] = d;
+-        h[k] = x;
+-        if (k == 3) return true;
+-        auto& next = P[k+1];
+-        for (int i = 0; i < 5; ++i) {
+-            for (int j = 0; j < 5; ++j) {
+-                I a = d*P[k][i][j] - u[k][i]*u[k][j];
+-                check(a % D[k] == 0);
+-                next[i][j] = a / D[k];
+-            }
+-            if (next[i][i] <= 0) return false;
+-            for (int j = 0; j < i; ++j)
+-                if (next[i][i]+next[j][j] == 2*std::abs(next[i][j])) return false;
+-        }
+-        return true;
+-    }
+-};
+-
+-std::set<V> tested;
+-I prefixes[5]{}, branched[5]{}, largest[5]{}, maxD[5]{}, largestSum = 0;
+-int failed = 0;
+-
+-// The next Gram determinant must be in [lower, upper).
+-void enumerate(State& s, int k, I lower, I upper) {
+-    I sq = (upper-1)/s.D[k];
+-    for (int i = 0; i < k; ++i) sq += (s.D[i+1]+4*s.D[i]-1)/(4*s.D[i]);
+-    largest[k+1] = std::max(sq,largest[k+1]);
+-    check(sq <= 256);
+-    for (int n = 3; n <= sq; ++n) {
+-        if (vectors[n].empty()) generate({},0,n,n);
+-        for (const V& x : vectors[n]) {
+-            if (!s.extend(k, x, lower, upper)) continue;
+-            int r = k+1;
+-            I d = s.D[r];
+-            maxD[r] = std::max(maxD[r],d);
+-            if (r == 4) {
+-                V v{};
+-                for (int j = 0; j < 5; ++j) v[j] = std::abs(minor(s.h, 15, 31^(1U<<j)));
+-                check(dot(v,v)==d);
+-                std::sort(v.begin(),v.end());
+-                if (!v[0] || std::adjacent_find(v.begin(),v.end())!=v.end()) continue;
+-                I sum = std::accumulate(v.begin(),v.end(),I{0});
+-                if (sum <= 100 || tested.count(v)) continue;
+-                Zone zone(s.h,4);
+-                if (zone.index != 1) continue;
+-                ++prefixes[r];
+-                largestSum = std::max(largestSum,sum);
+-                tested.insert(v);
+-                if (!zone.covers({}, 1, 8)) {
+-                    ++failed;
+-                    std::printf("Uncertified tuple");
+-                    for (I y : v) std::printf(" %lld", y);
+-                    std::puts("");
+-                }
+-                continue;
+-            }
+-            Zone zone(s.h,r);
+-            if (zone.index != 1) continue;
+-            ++prefixes[r];
+-            V p{};
+-            for (int i = 0; i < 5; ++i) p[i] = s.P[r][i][i];
+-            // Successive squared lengths decrease by a factor of at most 4/3.
+-            // At rank four the determinant is the squared length of v.
+-            I lo = (3*d*d+4*s.D[k]-1)/(4*s.D[k]);
+-            if (r == 3) lo = std::max(lo,I{2041});
+-            I hi = lo;
+-            // A successful test covers every completion with D[r+1] >= hi.
+-            while (!zone.covers(p, hi, r == 1 ? 0 : 6)) {
+-                check(hi < d*200);
+-                hi += (hi+3)/4;
+-            }
+-            if (hi > lo) {
+-                ++branched[r];
+-                enumerate(s,r,lo,hi);
+-            }
+-        }
+-    }
+-}
+-
+-} // namespace
+-
+-int main() {
+-    State s;
+-    enumerate(s, 0, 3, 15);
+-    for (int i = 1; i <= 4; ++i)
+-        std::printf("Rank %d, %lld prefixes, %lld extended, max row bound %lld, max determinant %lld\n",
+-                    i, prefixes[i], branched[i], largest[i], maxD[i]);
+-    std::printf("Largest sum %lld, failures %d\n", largestSum, failed);
+-    check(failed == 0);
+-}

@@ -1,0 +1,978 @@
+diff --git a/research/shifted-lonely-runner/SIX-AUDIT.md b/research/shifted-lonely-runner/SIX-AUDIT.md
+new file mode 100644
+index 000000000..27dcf66b9
+--- /dev/null
++++ b/research/shifted-lonely-runner/SIX-AUDIT.md
+@@ -0,0 +1,64 @@
++# Six speeds, sources and verification
++
++**12 December 2026.** Computer-assisted written argument by Codex (c5-02) in Cinna Davis’s research session. [Classification](SIX.md) · [Optimal shifts](SIX-PHASES.md) · [First full tail receipt](https://github.com/1337isnot1337/solved-conjectures/issues/110#issuecomment-7656605425) · [Target screen](https://github.com/1337isnot1337/solved-conjectures/issues/110#issuecomment-7655647509).
++
++No independent mathematical review, external refereeing or Lean verification. This addresses the complete list of failures at six speeds and the six-speed minimizers, without resolving the [outstanding sizes](SOURCE-CHECK.md) of the all-sizes question.
++
++## Source and scope
++
++Mónica Blanco, Francisco Criado and Francisco Santos, [v4, Proposition 5.12 and discussion following Proposition 5.13, pages 37–38](https://arxiv.org/abs/2603.24784v4), [journal article](https://doi.org/10.1007/s13163-026-00609-0), report the following.
++
++* Their value at $(2,3,4,5,6,8)$ is $2/15$. Their example occurs at $a=20$, $b=175$, $c=-20$ in [the phase formula](SIX-PHASES.md), after time translation.
++* The consecutive tuple has the strictly larger value $9/67$.
++* Among 493,314 increasing primitive tuples of sum at most 90, there are 23 strict failures of the $1/7$ bound and 21 equality cases. They suggest the counterexample list is complete.
++
++We use their proposition. I inspected the [six-speed data](https://github.com/criado/shifted_lonely_runner_conjecture_counterexample/blob/fd0dbc5f2c7450ae8d7b784e855019507d5a8efd/output/n6_s90.out) at commit `fd0dbc5f2c7450ae8d7b784e855019507d5a8efd`. The SHA-256 of the file is `5809ac1da7e8423fe6b7f77431a337bcefe5d8b78a059d038a4ee3256e663e7e`. I checked positivity, order, distinctness, primitivity, sum and no duplicate records. Comparing integer numerators and denominators gives the stated counts. A separate count by partitions into six distinct parts, subtracting the tuples at each common divisor greater than one, also gives 493,314. The two tuple lists in [the finite check](check_six_small.py) are from these data. The program constructs its own witnesses and checks that no second strict tuple attains $2/15$. It uses the published counts for exhaustiveness through 90.
++
++The new [tail theorem](SIX.md#2-a-short-relation-reduction) precludes any additional strict or equality cases, with no speed cutoff. Jointly this answers the proposed completeness question and gives the six-speed infimum asked for in [Beck and Everett, Section 5](https://arxiv.org/abs/2609.06259v3). The [contact argument](SIX-PHASES.md) is a separate exact classification of the continuously varying optimizing shifts.
++
++## Bounded priority and duplicate check
++
++The [five-speed screen](FIVE-AUDIT.md) and [general minimizer screen](MINIMIZER-AUDIT.md) give the venue and cross-repository searches. For six speeds I repeated searches by the tuple, the value, six runners and 23 counterexamples, shifted velocities, initial positions, Lonely Vector Property, 5-zonotopes, covering radii, author names, the arXiv and journal identifiers, and Proposition 5.12. I checked the [companion repository](https://github.com/criado/shifted_lonely_runner_conjecture_counterexample), the [four-speed work](https://github.com/endorh/slrc-zonotopes), the [MathAudit record](https://mathaudit.org/paper/2603.24784), subsequent literature and the eight citing papers returned by Semantic Scholar, Crossref and DataCite records, accessible project and theorem registries, formal libraries and repository issues and PRs. The audit of the two individual six-speed values and the short-relation bounds do not imply the unrestricted list.
++
++I rechecked main through `c1332be56` and research through `22420f475`. The repository material at this issue already includes witnesses at other sizes, the finite recursion, five speeds and the separate six-speed shifts. None gives a bound excluding all larger primitive six-tuples. The bounded search turned up no earlier resolution of that exact question. It cannot establish absolute priority.
++
++## Reproduction
++
++From this directory with Python 3.12+ and a C++20 compiler run
++
++```sh
++python3 -I -O -B check_six_small.py
++g++ -O3 -std=c++20 -Wall -Wextra -Werror check_six.cpp -o /tmp/shifted-six
++/tmp/shifted-six
++```
++
++[Small tuple program](check_six_small.py) · [Tail verifier](check_six.cpp). The programs require no data downloads and contain explicit failure checks. The first successful homelab run used GCC 13.3. Its detailed results follow, omitting progress lines.
++
++```text
++23 strict and 21 weak witnesses at 1/7. Nodes: 16191.
++22 empty trees at 2/15. Nodes: 43326.
++Rank 1, 29 prefixes, 24 extended, max row bound 17, max determinant 17
++Rank 2, 8865 prefixes, 2427 extended, max row bound 32, max determinant 209
++Rank 3, 1320038 prefixes, 18660 extended, max row bound 47, max determinant 1608
++Rank 4, 7201496 prefixes, 26541 extended, max row bound 49, max determinant 6298
++Rank 5, 471528 prefixes, 0 extended, max row bound 0, max determinant 43171
++Largest sum 459, failures 0
++Distinct four-row keys 2626842. Tuple visits 947379, gcd 137888, ratio 3806, sampled 329834
++Boxes at subdivision 4: 84437504
++Boxes at subdivision 8: 6213600
++Boxes at subdivision 16: 70400
++Boxes at subdivision 32: 32
++Boxes at subdivision 64: 0
++```
++
++The last rank counts distinct final tuples. No fifth row is enumerated. The maximum determinants for the first four ranks are recorded before all filters. The largest sum visited is an outcome of the finite reduction. It is not an assumption bounding the problem.
++
++The initial implementation gave the output above. The attached version adds internal consistency checks including testing all four relations at each accepted tuple visit. Replay on the final source is tracked in [#110](https://github.com/1337isnot1337/solved-conjectures/issues/110).
++
++## Audit of the arithmetic and coverage
++
++* The verifier uses signed 64-bit integers for lattice arithmetic. A checked upper bound of 64 on squared row length gives $D_r\le64^r$. Projection entries are bounded in absolute value by $D_r$. Before the last projection update $r\le3$. Hence the two products in its numerator are bounded by $64^7$ using Cauchy–Schwarz on the projected row. The update checks divisibility.
++* At ranks three and four an array used for reuse is filled only after checking positive diagonals below 30,000, and likewise the stored preceding determinant. Positive semidefiniteness bounds every off-diagonal entry by the largest diagonal, so signed 16-bit storage suffices. Testing equality of entire arrays avoids relying on hash collisions or uniqueness of a reduced basis.
++* In the trial bounds before rank four $D_r\le64^3$. At rank four the diagonal checks give $2D_4\lt180000$ by trace. A starting trial is at most the larger of $48D_r$ and 8281, using the mean sign quadratic form $2D_4$ at rank four. The growth loop only increases a trial below $1200D_r$ and increases by at most a quarter rounded up. Thus even the product of the squared scale, denominator 9 and trial bound is below $5\cdot10^{16}$. Cofactors have order at most four with entries of magnitude at most eight, and dyadic denominators are at most 64.
++* The final speed loop requires its upper bound at most $512^2$. Each of the two free coordinates has magnitude below 512. Complementary minors have magnitude at most $\sqrt{D_4}\lt300$. Thus the intermediate coordinates before the norm filter have magnitude below $2\cdot512\cdot300$. All subsequent tested speeds are below 512. The largest modular cell expressions use denominators at most $2\cdot64\cdot4093$, and the time numerator product is explicitly widened. Mask shifts are by 0 through 63 on unsigned words. Unused bits remain zero.
++* For the small cases the strict inequalities are tightened only after multiplying integer bounds by six. Negative-cycle checks follow shortest-path closure and every returned witness is checked directly. As a further author check on the [phase proof](SIX-PHASES.md), exact strict and weak real difference bounds on the exceptional tuple gave 3,059 nodes and 31 feasible visits to 9 distinct systems. Each implies the stated parameter inequalities after translation and possible reflection. All six vertices of the parameter region also pass direct interval merging. The [geometric proof](SIX-PHASES.md) supplies the general argument, including the boundary.
+diff --git a/research/shifted-lonely-runner/SIX.md b/research/shifted-lonely-runner/SIX.md
+new file mode 100644
+index 000000000..6cb070a11
+--- /dev/null
++++ b/research/shifted-lonely-runner/SIX.md
+@@ -0,0 +1,258 @@
++# The six-speed shifted lonely runner problem
++
++[All minimizing shifts](SIX-PHASES.md) · [Finite cases](check_six_small.py) · [Unbounded tail](check_six.cpp) · [Audit and sources](SIX-AUDIT.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/110)
++
++## The complete list
++
++For six distinct positive integers $v_i$ let
++
++```math
++ G(v)=\min_{s\in(\mathbb R/\mathbb Z)^6}\max_{t\in\mathbb R/\mathbb Z}
++       \min_{1\le i\le6}\|s_i+t v_i\| ,
++```
++
++where the norm is distance to the nearest integer. Normalize by ordering the speeds and dividing by their greatest common divisor. These operations just relabel the coordinates and reparametrize time.
++
++**Theorem.** The list of counterexamples proposed by Blanco, Criado and Santos is complete. Exactly 23 normalized tuples have $G(v)\lt1/7$ and exactly 21 have $G(v)=1/7$. They are precisely the [listed tuples](check_six_small.py) of their [companion data](https://github.com/criado/shifted_lonely_runner_conjecture_counterexample/blob/fd0dbc5f2c7450ae8d7b784e855019507d5a8efd/output/n6_s90.out). In particular the largest speed sum of a counterexample is 31. The largest sum in the equality list is 53.
++
++The global minimum $\Gamma(6)$ is $2/15$. Its unique normalized speed tuple is $(2,3,4,5,6,8)$. Up to translation of time and simultaneous negation, all the minimizing shifts in this order are
++
++```math
++ \frac{(2a,0,-4b,-5c,-720,-320)}{1800}\pmod 1,
++ \quad 20\le a\le40,\quad b\ge175,\quad c\le-17,\quad b-c\le198 .
++```
++
++In particular the consecutive speeds are no longer optimal at six runners.
++
++**Attribution and dependence.** [Blanco, Criado and Santos, Proposition 5.12](https://arxiv.org/abs/2603.24784v4) give the value at the displayed tuple, the larger $9/67$ at consecutive speeds and the counts through speed sum 90. They suggest completeness after Proposition 5.13. We invoke their Proposition 5.12. The proof below verifies that none of the other 22 strict cases attains $2/15$ and, crucially, that **every primitive tuple of sum greater than 90 has $G(v)>1/7$**. The [contact argument](SIX-PHASES.md) determines the shifts. This settles the six-speed question for unbounded integer speeds. The [existence question](https://arxiv.org/abs/2608.13599v3) still has [unresolved sizes](SOURCE-CHECK.md).
++
++## 1. The finite part
++
++The [first program](check_six_small.py) uses the tuples only. For the threshold $a/b$ use a time circle of integer length $T=6bL$ with $L$ the least common multiple of the six speeds. Denote by $p_i=T/v_i$ and $r_i=ap_i/b$ the period and half-length of the intervals of speed $v_i$. The shift is encoded by the center $x_i$ modulo $p_i$. We can take $x_1=0$ and $0\le x_i\le p_i$.
++
++A closed cover of the circle exists for these centers exactly when every right endpoint has a continuation to its right. For a strictly smaller gap all the intervals at this threshold can be taken open. Then each right endpoint lies in the interior of some other interval. Conversely this condition suffices, since a gap or uncovered point has a right endpoint of some interval immediately to its left or at the point. Compactness also allows all radii to shrink slightly in the strict case.
++
++For the right endpoint $x_i+kp_i+r_i$, choose a continuing interval centered at $x_j+hp_j$. With $z=kp_i+r_i-hp_j$ the constraints are
++
++```math
++ x_j-x_i\le z+r_j,\qquad x_i-x_j\lt r_j-z .
++```
++
++In the open case the first inequality is strict too. Take $0\le k\lt v_i$ and $-1\le h\le2v_j$. This covers all possible continuations since the tested endpoints are between zero and $2T$ and $0\le x_j\le p_j$. One speed cannot continue its own intervals.
++
++For fixed choices these are difference constraints, with all right sides divisible by six. We can subtract one from each strict bound and make it weak. Indeed, along each simple directed cycle of constraints the sum of the bounds must be nonnegative, and at least six if any inequality on it is strict. Such a cycle has at most six edges. The tightened system thus has no negative cycle whenever the original is feasible. Shortest path distances from vertex 1 give a solution to the tightened system. The reverse implication is immediate.
++
++The program closes the upper bounds on $x_j-x_i$ by shortest paths. It rejects a negative cycle, skips a disjunction already implied and removes options contradicting the reverse bound. It then branches on every remaining continuation of a most constrained endpoint. At a success it independently merges the actual integer intervals. For a strict witness it first shortens each half-length by $1/3$ in these units, preserving all continuations since the original strict slack was at least one.
++
++This gives 23 distinct strict witnesses and 21 more distinct weak witnesses at $1/7$ in the published range. By the two counts of Proposition 5.12 this exhausts both lists, with equality on the second one. With closed intervals at $2/15$ there is no solution on the other 22 strict tuples. There are 16,191 search nodes in the witness checks and 43,326 in the exclusions.
++
++## 2. A short-relation reduction
++
++We describe the changes from the [five-speed argument](FIVE.md), including the two geometric estimates that make six speeds tractable. Permit independent coordinate sign changes, reflecting the corresponding shifts, and let $v$ be a primitive signed tuple with distinct nonzero absolute coordinates. Use a basis of the relation lattice
++
++```math
++ \Lambda=\{h\in\mathbb Z^6:h\cdot v=0\}.
++```
++
++Let $H_r$ have the first $r$ basis rows $h_i$. Write $S_r$ for its real kernel and $\Pi_r$ for orthogonal projection onto that kernel. Use $H_0$ empty and $\Pi_0=I$. The torus kernel of $H_5$ is the circle $tv$, since adjoining a row with dot product one against $v$ gives a unimodular matrix. As in the five-speed proof, put $w=5/7$ and solve
++
++```math
++ H_5 x\equiv H_5(2s-\mathbf 1)\pmod 2,
++ \qquad |x_j|\lt w .
++```
++
++Then the shifted line has a point with all distances strictly greater than $1/7$. Solvability for every right-hand side proves $G(v)>1/7$ by compactness and continuity.
++
++Choose each next row with shortest nonzero projection in the projected lattice. It is primitive there, so every prefix extends to a basis. Set
++
++```math
++ b_i=\Pi_{i-1}h_i,\quad q_i=\|b_i\|_2^2,\quad
++ D_r=\det(H_r H_r^{\mathsf T})=\prod_{i=1}^r q_i,\quad
++ P_r=D_r\Pi_r .
++```
++
++Here $D_0=1$ and $`D_5=\|v\|_2^2`$ by the primitive cofactor formula and Cauchy–Binet. Reduce each row by earlier rows in reverse order. As proved in [Section 1 of the five-speed argument](FIVE.md#1-why-an-infinite-search-reduces-to-four-levels),
++
++```math
++ |b_i\cdot h_j|\le q_i/2\quad (i\lt j),\qquad
++ q_{i+1}\ge3q_i/4,\qquad
++ \|h_j\|_2^2\le q_j+\tfrac14\sum_{i\lt j}q_i .
++```
++
++### A joint correction of the last two equations
++
++To fix a single next equation modulo two we need a multiple of $b_i$ of length at most $1/\sqrt{q_i}$. For the last two together we prove that a vector of squared length at most $2/q_4$ suffices.
++
++In their plane choose orthonormal axes so the last two rows projected onto $S_3$, divided by $\sqrt{q_4}$, are $(1,0)$ and $(a,b)$ where $0\le a\le1/2$ and $b^2\ge1-a^2$, $b>0$. A row sign may be reversed here. The inequality for $b^2$ follows from the shortest choice at step four. In the coordinates of a correction multiplied by $\sqrt{q_4}$, the solutions of any two prescribed discrepancies are a translate of the lattice with basis
++
++```math
++ u=(2,-2a/b),\qquad z=(0,2/b).
++```
++
++Split a fundamental parallelogram along the diagonal $u+z$. Each of the two triangles has squared circumradius
++
++```math
++ (1+a^2/b^2)(1+(1-a)^2/b^2)
++ \le \frac{2}{(1-a)(1+a)^2}\le2.
++```
++
++The formula follows from the three side lengths and area $2/b$. The last denominator is at least one since $a(1-a-a^2)\ge0$. Every point of a triangle is within its circumradius of some vertex. Indeed the barycentrically weighted average of the squared distances to the vertices equals the squared circumradius minus the squared distance to the circumcenter. This proves the joint correction estimate.
++
++Use this last pair after fixing any intervening single equations. The corrections are orthogonal. Thus after $r$ solved rows the squared norm of the total remaining correction is at most $A_r/q_{r+1}$, where
++
++```math
++ (A_0,A_1,A_2,A_3,A_4)=(239/27,53/9,11/3,2,1).
++```
++
++Here $A_4=1$ is the single remaining equation and $A_r=1+4A_{r+1}/3$ for $r=0,1,2$. If $q_1\ge18$ then $A_0/q_1\lt w^2$, so we are done without enumeration. On the other hand $q_1\ge3$ by the speed conditions.
++
++## 3. Certifying an entire family of completions
++
++Fix a prefix $H=H_r$, $1\le r\le4$, with columns $c_i$, and a proposed lower bound $N$ on $D_{r+1}$. Use the upward rounded quantities
++
++```math
++ E_i=\frac1{3500}
++ \left\lceil3500\sqrt{A_r(P_r)_{ii}/N}\right\rceil .
++```
++
++We only try a certificate when every $E_i\lt w$. For $r\le3$, it suffices to solve the first $r$ equations in the open box $`|x_i|\lt w-E_i`$. Indeed the remaining correction lies in $S_r$, so its $i$-th coordinate is bounded by the product of its norm and $`\|\Pi_r e_i\|_2`$. Section 2 bounds this product by $E_i$.
++
++For a normal $\nu$ given by the signed cofactors of any $r-1$ independent columns, put $f_i=\nu\cdot c_i$. At these first three ranks our test for a chosen lift $y$ of the right-hand side modulo two is therefore
++
++```math
++ |\nu\cdot y|\lt w\sum_i |f_i|-\sum_i E_i|f_i| .
++```
++
++As in the [five-speed proof](FIVE.md#2-a-finite-covering-certificate-for-a-prefix), these inequalities describe the image under $H$ of the smaller open box. Indeed a facet of a zonotope is generated by the segments perpendicular to its normal and needs at least $r-1$ independent such segments. The strict inequalities give the image of the open box by shrinking a preimage of a slightly radially enlarged point.
++
++### Sharper test in a plane
++
++At rank four use instead
++
++```math
++ |\nu\cdot y|\lt w\sum_i |f_i|-2\max_i E_i|f_i| .
++```
++
++Here is why it suffices. Write $Z=H(-w,w)^6$. The new test puts $y$ and each $y\pm2E_i c_i$ in $Z$. The section
++
++```math
++ F=\{x:Hx=y,\ |x_i|\le w\}
++```
++
++is a polygon with interior in its affine plane. Its relative interior consists of the points satisfying every box bound strictly since $y\in Z$.
++
++The minimum width of a polygon is attained perpendicular to an edge. Indeed between successive changes of supporting vertices the width as a function of angle has the form $A\cos\theta+B\sin\theta$ and is positive. Its second derivative equals minus the width, so there is no interior minimum. At a change at least one supporting line contains an edge.
++
++Suppose that such an edge lies in $x_i=w$. Its normal inside the plane is $\Pi_4 e_i$, which is nonzero. Since $y+2E_i c_i$ lies in $Z$, take an open-box preimage and subtract $2E_i e_i$. This gives a point in the affine plane with $x_i\lt w-2E_i$ satisfying all the other box bounds. If it lies beyond the opposite face, interpolate toward the original edge. Since $2E_i\lt 2w$ we still get a point of $F$ with $x_i\lt w-2E_i$. For an edge in $x_i=-w$ use the opposite sign. The minimum width thus exceeds
++
++```math
++ \frac{2E_i}{\|\Pi_4 e_i\|_2}\ge 2\sqrt{D_4/N}\ \ge\ \frac{2}{\sqrt{q_5}} .
++```
++
++On this plane the last equation has gradient $b_5$ of norm $\sqrt{q_5}$. Its values on the relative interior consequently contain an open interval of length greater than two. Every remaining congruence is attained, as required.
++
++### Check all lifts needed for the torus
++
++For each rank we cover the fundamental cube $[-1,1]^r$ by dyadic boxes. A box with center $a/d$ and sup radius $1/d$ is certified if for a common integer vector $m$ the relevant strict inequalities hold with the left side replaced by
++
++```math
++ \frac{|\nu\cdot(a+2dm)|+\|\nu\|_1}{d}.
++```
++
++This proves the conditions for every point of that box. The verifier tries the unshifted interval and one neighboring translate in each coordinate, then subdivides as needed. Central symmetry halves the first subdivision. A failure or depth cut-off gives no exclusion. It simply increases the bound $N$ at which a certificate is sought. Width rounding uses integer square comparisons.
++
++## 4. Reduction to an explicit finite list
++
++The [second program](check_six.cpp) uses the recurrence
++
++```math
++ u=P_r h,\qquad D_{r+1}=h\cdot u,\qquad
++ P_{r+1}=(D_{r+1}P_r-uu^{\mathsf T})/D_r .
++```
++
++Here $h$ is the proposed next row, treated as a column in the products. These are the projection identities proved for five speeds. The initial determinant range is $3\le D_1\lt18$. At every subsequent rank $r\le4$ the next determinant is at least
++
++```math
++ L=\left\lceil\frac{3D_r^2}{4D_{r-1}}\right\rceil .
++```
++
++At rank four raise the lower bound if necessary to
++
++```math
++ \left\lceil\frac{91^2D_4}
++ {\max_{\varepsilon\in\{-1,1\}^6}\varepsilon^{\mathsf T}P_4\varepsilon}\right\rceil .
++```
++
++Indeed for the absolute speed sum to be at least 91, some sign vector must have $|\varepsilon\cdot v|\ge91$, and $v$ lies in $S_4$. Apply Cauchy–Schwarz to $\Pi_4\varepsilon$ and $v$ and recall $`D_5=\|v\|_2^2`$. Opposite signs give the same quadratic form.
++
++Starting at $N=L$, increase $N$ by $\lceil N/4\rceil$ until Section 3 certifies the whole tail $D_{r+1}\ge N$. It remains to examine $L\le D_{r+1}\lt N$. For $r\lt4$ enumerate the next row among integer vectors satisfying
++
++```math
++ 3\le\|h\|_2^2\le
++ \left\lfloor\frac{N-1}{D_r}\right\rfloor+
++ \sum_{i=1}^r\left\lceil\frac{D_i}{4D_{i-1}}\right\rceil .
++```
++
++This follows from size reduction in Section 2, including integrality of the squared length. The verifier tests this reduction, the determinant band and the following conditions.
++
++* Make the first nonzero entry of each column positive and sort the columns lexicographically. These signed permutations preserve all the required properties. At each step only columns tied or zero so far need new constraints.
++* For the first three rows demand that projection at each earlier stage have squared length at least that of the chosen shortest row at that stage. We deliberately omit these earlier shortest tests on row four, for the reason below.
++* Each actual prefix has gcd of maximal minors one since it extends to a unimodular basis. The absolute values $|f_i|$ of Section 3 give the absolute maximal minors, with repetitions and zeros. Discard a prefix that forces a zero or repeated absolute speed, by testing whether the projections of $e_i$ or $e_i\pm e_j$ vanish.
++
++### Reusing a prefix
++
++At rank three when descent is required, and at rank four, the program can reuse a previously treated prefix with the same $D_{r-1}$ and the same $P_r$ up to signed coordinate permutations. The recorded array consists of $D_{r-1}$ and the full lower triangle of one signed permutation of $P_r$. It sorts by diagonal entries, permutes ties and chooses signs along spanning forests. Only equality of these full arrays allows reuse. Thus even a missed symmetry would just retain more cases.
++
++To justify reuse, first align the coordinates. Equal $P_r$ implies equal $D_r$ by the trace, and also identical real row spaces. Both integer row bases generate the saturated lattice in that space by the maximal-minor condition. Their change of basis is unimodular. So any actual completion can be transferred to the retained prefix. In particular $q_r=D_r/D_{r-1}$ is unchanged. All later projected shortest choices and lengths depend only on the common kernel and the later rows. The test for all $D_{r+1}\ge N$ still applies, even if the new prefix used a different value of $N$.
++
++At rank three reduce the fourth row again in the retained basis, then use any column symmetries still available for the ordering test. The size bound applies with the retained prefix lengths by orthogonal decomposition. Its earlier individual rows need not be shortest for this particular completion, which is why the extra shortest tests are omitted at this step. The lower bound for $q_4$ uses only the unchanged $q_3$. At rank four all remaining candidates are generated directly in the common plane.
++
++### Enumerating the speeds in a plane
++
++For $i\lt j$ let $W_{ij}$ be $(-1)^{i+j}$ times the determinant after deleting columns $i,j$ of $H_4$. Extend by skew symmetry and zeros on the diagonal. The columns of $W$ belong to $S_4$ by expansion of a determinant with a repeated row. Take $a,b$ with $W_{ab}\ne0$. Columns $a,b$ are independent by their coordinates at $a,b$, so every $v\in S_4$ satisfies
++
++```math
++ v_i=\frac{v_a W_{ib}-v_b W_{ia}}{W_{ab}}.
++```
++
++Up to overall negation take $v_a>0$ and try both signs for $v_b$. The constraints
++
++```math
++ v_j^2D_4\lt N(P_4)_{jj}\qquad(j=a,b)
++```
++
++follow by projecting $e_j$. Thus two bounded integer loops suffice. Retain integral, nonzero, pairwise distinct absolute coordinates with gcd one, absolute sum at least 91 and $`L\le\|v\|_2^2\lt N`$. Sort their absolute values and check each tuple just once.
++
++## 5. Direct checks in the original shifts
++
++Write the final tuple as $v_1\lt\cdots\lt v_6$. Two filters follow from the [five-speed theorem](FIVE.md).
++
++1. If any five speeds have gcd $m>1$, first make these five distances strictly greater than $1/7$, using $15/94>1/7$. Translating time by multiples of $1/m$ preserves these distances. The remaining speed is coprime to $m$, so it has $m$ equally spaced phases in this orbit. An arc of length $2/7$ cannot contain them all.
++2. Suppose $v_6>6v_5$ and the first filter did not apply. Unless the first five are consecutive starting at 1, their optimized value is at least $1/6$. Hence for every shift there is an open time interval of length $2(1/6-1/7)/v_5=1/(21v_5)$ on which they are all strictly good. Indeed the distances are $v_5$-Lipschitz. The sixth phase traverses more than $2/7$ on this interval. In the exceptional case the sum condition gives $v_6\ge76$. Then $2(15/94-1/7)v_6/5>2/7$ gives the same conclusion.
++
++For the remaining tuples translate time to put $s_6=0$. A further translation by a multiple of $1/v_6$ moves the phase of speed $v_j$ through an equally spaced orbit of size $v_6/\gcd(v_6,v_j)$. Choose an index $j\lt6$ maximizing this size $m$. By translation and simultaneous negation take $0\le s_j\le1/(2m)$. All other four phases are unrestricted.
++
++Choose a power of two $B$ with $4\le B\le2m$, capped at 64, and cover the distinguished phase by $[0,1/B]$. Start the other phases in the $4^4$ boxes of side $1/4$. At subdivision $d$ the ordinary phases have cell width $1/d$ and the distinguished one has width $`1/\max(d,B)`$. Split each ordinary cell in half on doubling $d$, splitting the distinguished cell too when $d\ge B$.
++
++Test times $1697j/4093$, $0\le j\lt4093$. The condition for a phase interval $[k/d,(k+1)/d]$ is
++
++```math
++ \left\|v_i t+\frac{2k+1}{2d}\right\|>\frac17+\frac1{2d}.
++```
++
++Use the appropriate denominator for the distinguished phase and require only $`\|v_6t\|>1/7`$ for the fixed phase. A time passing all six tests works for the entire closed box by the Lipschitz inequality. The program stores the tests as bit sets and uses intersection to find a common time. If no time is found it subdivides. No conclusion is drawn from missing a time on a finite grid. At the deepest allowed subdivision any uncertified box makes the verification fail.
++
++## 6. Results of the reduction
++
++The following are the counts from [the integer verifier](check_six.cpp). At ranks three and four, the prefix counts include repeated keys. Only distinct keys requiring further work are counted as extended. The squared row bounds include all generated shells.
++
++| Rank | Prefixes checked | Extended | Largest squared row bound |
++| --- | ---: | ---: | ---: |
++| 1 | 29 | 24 | 17 |
++| 2 | 8,865 | 2,427 | 32 |
++| 3 | 1,320,038 | 18,660 | 47 |
++| 4 | 7,201,496 | 26,541 | 49 |
++
++The last enumeration gives 471,528 distinct speed tuples above sum 90. The gcd filter covers 137,888 and the ratio filter covers 3,806 more. The direct phase checks certify all 329,834 remaining tuples. The largest subdivision needed is 32. Thus every possible tuple above the published bound is excluded by strict goodness for every real shift. Section 1 and the [optimal-shift proof](SIX-PHASES.md) complete the theorem.
++
++[Sources, integer bounds and verification](SIX-AUDIT.md) · [General minimizer theorem](MINIMIZERS.md)
+diff --git a/research/shifted-lonely-runner/check_six.cpp b/research/shifted-lonely-runner/check_six.cpp
+new file mode 100644
+index 000000000..1c23a5c67
+--- /dev/null
++++ b/research/shifted-lonely-runner/check_six.cpp
+@@ -0,0 +1,504 @@
++// Strict 1/7 bound above sum 90, using only integer arithmetic.
++#include <algorithm>
++#include <array>
++#include <bit>
++#include <cstdio>
++#include <cstdlib>
++#include <numeric>
++#include <set>
++#include <vector>
++
++namespace {
++using I = long long; // Bounds and the enumeration argument are in SIX.md.
++using V = std::array<I, 6>;
++using Matrix = std::array<V, 6>;
++
++constexpr int scale = 3500;
++
++void check(bool ok) {
++    if (!ok) {
++        std::fputs("Check failed.\n", stderr);
++        std::exit(1);
++    }
++}
++
++I dot(const V& x, const V& y) { return std::inner_product(x.begin(), x.end(), y.begin(), I{0}); }
++
++I minor(const Matrix& h, unsigned rows, unsigned cols) {
++    if (!rows) return 1;
++    int i = std::countr_zero(rows);
++    I det = 0, sign = 1;
++    for (unsigned m = cols; m; m &= m - 1) {
++        int j = std::countr_zero(m);
++        det += sign * h[i][j] * minor(h, rows & (rows - 1), cols ^ (1U << j));
++        sign = -sign;
++    }
++    return det;
++}
++
++struct Slab {
++    V n{}, w{};
++    I length = 0, bound = 0;
++};
++
++// Facet normals from all sets of r-1 columns. Coordinates on the target
++// torus are doubled, so the period is 2.
++struct Zone {
++    int r, count = 0;
++    I index = 0;
++    std::array<Slab, 20> slabs{};
++
++    Zone(const Matrix& h, int rows) : r(rows) {
++        for (unsigned s = 0; s < 64; ++s) {
++            if (std::popcount(s) != r - 1) continue;
++            Slab f;
++            for (int i = 0; i < r; ++i) {
++                f.n[i] = (i % 2 ? -1 : 1) * minor(h, ((1U << r) - 1) ^ (1U << i), s);
++                f.length += std::abs(f.n[i]);
++            }
++            if (!f.length) continue;
++            for (int j = 0; j < 6; ++j) {
++                for (int i = 0; i < r; ++i) f.w[j] += f.n[i] * h[i][j];
++                f.w[j] = std::abs(f.w[j]);
++                index = std::gcd(index, f.w[j]);
++            }
++            check(count < 20);
++            slabs[count++] = f;
++        }
++    }
++
++    // Test whether a box of radius 1/d with centre y/d fits strictly
++    // in one of the indicated translates. Subdivide on an inconclusive test.
++    bool cell(const V& y, I d, int depth) const {
++        bool centre = false;
++        for (int m = 0; m < (1 << r); ++m) {
++            V z = y;
++            for (int i = 0; i < r; ++i)
++                if ((m >> i) & 1) z[i] += (y[i] > 0 ? -2 * d : 2 * d);
++            bool point = true, box = true;
++            for (int i = 0; i < count; ++i) {
++                const Slab& f = slabs[i];
++                I margin = f.bound * d - scale * std::abs(dot(z, f.n));
++                if (margin <= scale * f.length) box = false;
++                if (margin <= 0) {
++                    point = false;
++                    break;
++                }
++            }
++            if (box) return true;
++            if (point) centre = true;
++        }
++        if (!depth || !centre) return false;
++        int children = (1 << r);
++        if (d == 1) children /= 2; // reflection through the origin
++        for (int m = 0; m < children; ++m) {
++            V child{};
++            for (int j = 0; j < r; ++j) child[j] = 2 * y[j] + (((m >> j) & 1) ? 1 : -1);
++            if (!cell(child, 2 * d, depth - 1)) return false;
++        }
++        return true;
++    }
++
++    // p is the diagonal of the scaled projection onto ker H.
++    // lower bounds the next Gram determinant. Reject if any required
++    // width is nonpositive, so clipped square roots cannot help the test.
++    bool covers(const V& p, I lower, int depth) {
++        constexpr I num[] = {0, 53, 11, 2, 1}, den[] = {1, 9, 3, 1, 1};
++        V width{};
++        for (int j = 0; j < 6; ++j) {
++            I loss = scale * scale * num[r] * p[j], div = den[r] * lower;
++            I lo = 0, hi = 5 * scale / 7;
++            while (lo < hi) {
++                I m = (lo + hi) / 2;
++                if (m * m * div >= loss)
++                    hi = m;
++                else
++                    lo = m + 1;
++            }
++            width[j] = 5 * scale / 7 - lo;
++            if (!width[j]) return false;
++        }
++        for (int i = 0; i < count; ++i) {
++            Slab& f = slabs[i];
++            if (r == 4) {
++                // Every lifted point displaced by 2 E_j times column j
++                // must still lie in the full open zonotope (planar section).
++                I loss = 0;
++                f.bound = 0;
++                for (int j = 0; j < 6; ++j) {
++                    I cap = 5 * scale / 7;
++                    loss = std::max(loss, 2 * f.w[j] * (cap - width[j]));
++                    f.bound += cap * f.w[j];
++                }
++                f.bound -= loss;
++            } else
++                f.bound = dot(f.w, width);
++            if (f.bound <= scale) return false;
++        }
++        return cell({}, 1, depth);
++    }
++};
++
++std::array<std::vector<V>, 65> vectors;
++void generate(V x, int i, int left, int total) {
++    if (i == 6) {
++        if (left == 0) vectors[total].push_back(x);
++        return;
++    }
++    for (int a = 0; a * a <= left; ++a) {
++        x[i] = a;
++        generate(x, i + 1, left - a * a, total);
++        if (a) {
++            x[i] = -a;
++            generate(x, i + 1, left - a * a, total);
++        }
++    }
++}
++
++// D[k] is the prefix Gram determinant. P[k] is D[k] times the
++// orthogonal projection onto the kernel of the first k rows.
++// u[k] = P[k] times the proposed next row (written as a column).
++struct State {
++    Matrix h{}, u{};
++    std::array<Matrix, 6> P{};
++    V D{1};
++    State() {
++        for (int i = 0; i < 6; ++i) P[0][i][i] = 1;
++    }
++
++    // Flip signs to make the first nonzero entry in each column
++    // positive, then put the columns in lexicographic order.
++    bool ordered(int k, const V& x) const {
++        for (int i = 0; i < 6; ++i) {
++            bool zero = true, same = i > 0;
++            for (int j = 0; j < k; ++j) {
++                if (h[j][i]) zero = false;
++                if (same && h[j][i] != h[j][i - 1]) same = false;
++            }
++            if (zero && x[i] < 0) return false;
++            if (same && x[i] < x[i - 1]) return false;
++        }
++        return true;
++    }
++
++    bool extend(int k, const V& x, I lower, I upper) {
++        check(k >= 0 && k < 4);
++        if (!ordered(k, x)) return false;
++        // Size reduction and the shortest-vector tests against earlier rows.
++        for (int i = 0; i < k; ++i) {
++            if (2 * std::abs(dot(u[i], x)) > D[i + 1]) return false;
++            // The rank-three key can change the earlier basis for row four.
++            if (k < 3) {
++                I z = 0;
++                for (int j = 0; j < 6; ++j) z += x[j] * dot(P[i][j], x);
++                if (z < D[i + 1]) return false;
++            }
++        }
++        for (int j = 0; j < 6; ++j) u[k][j] = dot(P[k][j], x);
++        I d = dot(x, u[k]);
++        if (d < lower || d >= upper) return false;
++        D[k + 1] = d;
++        h[k] = x;
++        auto& next = P[k + 1];
++        for (int i = 0; i < 6; ++i) {
++            for (int j = 0; j < 6; ++j) {
++                I a = d * P[k][i][j] - u[k][i] * u[k][j];
++                check(a % D[k] == 0);
++                next[i][j] = a / D[k];
++            }
++            if (next[i][i] <= 0) return false;
++            for (int j = 0; j < i; ++j)
++                if (next[i][i] + next[j][j] == 2 * std::abs(next[i][j])) return false;
++        }
++        return true;
++    }
++};
++
++// Equal keys certify agreement of D[r-1] and the full scaled projection
++// up to signed permutations. Sort by diagonal, permute ties, and select
++// signs along a spanning forest of nonzero off-diagonal entries.
++using Key = std::array<short, 22>;
++Key canonical(const Matrix& P, I d) {
++    V perm{0, 1, 2, 3, 4, 5};
++    auto cmp = [&](int i, int j) { return P[i][i] < P[j][j]; };
++    auto tie = [&](int i, int j) { return cmp(i, j) || (!cmp(j, i) && i < j); };
++    std::sort(perm.begin(), perm.end(), tie);
++    Key best;
++    check(0 < d && d < 30000);
++    for (int i = 0; i < 6; ++i) check(0 < P[i][i] && P[i][i] < 30000);
++    best.fill(30000);
++    do {
++        V sgn{};
++        Key t;
++        int k = 0;
++        t[k++] = d;
++        for (int v : perm)
++            if (!sgn[v]) {
++                sgn[v] = 1;
++                V todo{v};
++                int end = 1;
++                for (int l = 0; l < end; l++) {
++                    int i = todo[l];
++                    for (int j : perm)
++                        if (P[i][j] && !sgn[j]) {
++                            sgn[j] = sgn[i] * (P[i][j] > 0 ? 1 : -1);
++                            todo[end++] = j;
++                        }
++                }
++            }
++        for (int i = 0; i < 6; i++)
++            for (int j = 0; j <= i; j++) t[k++] = P[perm[i]][perm[j]] * sgn[perm[i]] * sgn[perm[j]];
++        best = std::min(t, best);
++    } while (std::next_permutation(perm.begin(), perm.end(), tie) &&
++             std::is_sorted(perm.begin(), perm.end(), cmp));
++    return best;
++}
++std::set<Key> kernels[5];
++
++// The sum of absolute speeds is at least 91.
++I visited = 0;
++I min_norm(const Matrix& P, I d) {
++    I len = 0;
++    for (int mask = 0; mask < 32; ++mask) {
++        V a{};
++        for (int j = 0; j < 6; ++j) a[j] = (mask & (1 << j)) ? 1 : -1;
++        I cur = 0;
++        for (int j = 0; j < 6; ++j) cur += a[j] * dot(a, P[j]);
++        len = std::max(len, cur);
++    }
++    return (8281 * d + len - 1) / len;
++}
++
++std::set<V> tested;
++I prefixes[6]{}, branched[6]{}, largest[6]{}, maxD[6]{}, largestSum = 0;
++int failed = 0;
++
++// Direct proof at a final tuple. Entries of a mask are times j / times.
++// Use a permutation of the sample times for faster short-circuit evaluation.
++using Word = unsigned long long;
++constexpr int times = 4093, parts = (times + 63) / 64, maxSide = 64;
++using Mask = std::array<Word, parts>;
++struct Samples {
++    Mask zero{};
++    std::array<Mask, 2 * maxSide> cells{};
++    bool ready = false;
++    // At t = 1697*j/times the cell [k/d,(k+1)/d] is safe if its
++    // midpoint has distance strictly above 1/7 + 1/(2*d).
++    void prepare(int speed) {
++        if (ready) return;
++        ready = true;
++        for (int j = 0; j < times; ++j) {
++            int a = (I(j) * 1697 * speed) % times;
++            Word bit = Word{1} << (j % 64);
++            if (7 * std::min(a, times - a) > times) zero[j / 64] |= bit;
++            for (int d = 4; d <= maxSide; d *= 2)
++                for (int k = 0; k < d; ++k) {
++                    int b = (2 * d * a + (2 * k + 1) * times) % (2 * d * times);
++                    if (7 * std::min(b, 2 * d * times - b) > times * (2 * d + 7))
++                        cells[d + k][j / 64] |= bit;
++                }
++        }
++    }
++};
++std::array<Samples, 512> grid;
++I boxes[128]{}, congruences = 0, ratios = 0, checked_grid = 0;
++
++struct Test {
++    const Mask* zero;
++    std::array<const Samples*, 5> p;
++    int start;
++    // The last coordinate has denominator max(d,start) and only
++    // subdivides once d has reached start.
++    bool box(const V& a, int d) const {
++        ++boxes[d];
++        const auto& b = p[0]->cells[d + a[0]];
++        const auto& c = p[1]->cells[d + a[1]];
++        const auto& e = p[2]->cells[d + a[2]];
++        const auto& f = p[3]->cells[d + a[3]];
++        const auto& g = p[4]->cells[std::max(d, start) + a[4]];
++        for (int j = 0; j < parts; ++j)
++            if ((*zero)[j] & b[j] & c[j] & e[j] & f[j] & g[j]) return true;
++        if (d == maxSide) return false;
++        int end = d < start ? 16 : 32;
++        for (int k = 0; k < end; ++k) {
++            V x{};
++            for (int l = 0; l < 5; ++l) x[l] = 2 * a[l] + ((k >> l) & 1);
++            if (!box(x, 2 * d)) return false;
++        }
++        return true;
++    }
++
++    bool certify(V t) {
++        // Two direct consequences of the five-speed theorem.
++        for (int i = 0; i < 6; ++i) {
++            I g = 0;
++            for (int j = 0; j < 6; ++j)
++                if (i != j) g = std::gcd(g, t[j]);
++            if (g > 1) {
++                ++congruences;
++                return true;
++            }
++        }
++        if (t[5] > 6 * t[4]) {
++            ++ratios;
++            return true;
++        }
++        // Set the fastest phase to zero. Among translations preserving it,
++        // choose a second phase with the longest orbit. Reflect to make
++        // its representative lie in [0,1/(2*best)].
++        ++checked_grid;
++        check(t[5] < 512);
++        int best = 0, index = 0;
++        for (int j = 0; j < 5; ++j) {
++            int m = t[5] / std::gcd(t[5], t[j]);
++            if (m > best) {
++                best = m;
++                index = j;
++            }
++        }
++        std::swap(t[4], t[index]);
++        start = 4;
++        while (start < maxSide && start <= best) start *= 2;
++        check(start <= 2 * best);
++        for (I i : t) grid[i].prepare(i);
++        zero = &grid[t[5]].zero;
++        for (int i = 0; i < 5; ++i) p[i] = &grid[t[i]];
++        for (int k = 0; k < 256; ++k) {
++            V x{};
++            for (int i = 0; i < 4; ++i) x[i] = (k >> (2 * i)) & 3;
++            if (!box(x, 4)) return false;
++        }
++        return true;
++    }
++};
++
++I attempts = 0;
++void leaves(State& s, I lo, I hi) {
++    Matrix W{};
++    I cost = 1LL << 60;
++    int a = 0, b = 0;
++    const Matrix& P = s.P[4];
++    I d = s.D[4];
++    // W is the alternating matrix of complementary minors of H_4.
++    // A nonzero pivot W_ab gives coordinates v_a and v_b on the plane.
++    for (int i = 0; i < 6; ++i)
++        for (int j = i + 1; j < 6; ++j) {
++            I w = minor(s.h, 15, 63 ^ (1U << i) ^ (1U << j));
++            if ((i + j) % 2) w = -w;
++            if (!w) continue;
++            W[i][j] = w;
++            W[j][i] = -w;
++            if (P[i][i] * P[j][j] < cost) {
++                cost = P[i][i] * P[j][j];
++                a = i;
++                b = j;
++            }
++        }
++    check(W[a][b] != 0);
++    for (I x = 1; x * x * d < hi * P[a][a]; ++x)
++        for (I y = 1; y * y * d < hi * P[b][b]; ++y) {
++            if (x == y) continue;
++            for (I z : {y, -y}) {
++                V v{}, t{};
++                int i = 0;
++                for (; i < 6; ++i) {
++                    I n = x * W[i][b] - z * W[i][a];
++                    if (!n || n % W[a][b]) break;
++                    v[i] = n / W[a][b];
++                    t[i] = std::abs(v[i]);
++                }
++                if (i < 6) continue;
++                I q = dot(v, v);
++                if (q < lo || q >= hi) continue;
++                I sum = std::accumulate(t.begin(), t.end(), I{0});
++                if (sum <= 90) continue;
++                std::sort(t.begin(), t.end());
++                if (std::adjacent_find(t.begin(), t.end()) != t.end()) continue;
++                I div = 0;
++                for (I j : t) div = std::gcd(div, j);
++                if (div != 1) continue;
++                for (int j = 0; j < 4; ++j) check(dot(s.h[j], v) == 0);
++                ++attempts;
++                if (!tested.insert(t).second) continue;
++                ++prefixes[5];
++                maxD[5] = std::max(maxD[5], q);
++                largestSum = std::max(largestSum, sum);
++                if (!Test{}.certify(t)) {
++                    ++failed;
++                    std::printf("Uncertified tuple");
++                    for (I val : t) std::printf(" %lld", val);
++                    std::puts("");
++                }
++            }
++        }
++}
++
++// The next Gram determinant must be in [lower, upper).
++void enumerate(State& s, int k, I lower, I upper) {
++    I sq = (upper - 1) / s.D[k];
++    for (int i = 0; i < k; ++i) sq += (s.D[i + 1] + 4 * s.D[i] - 1) / (4 * s.D[i]);
++    largest[k + 1] = std::max(sq, largest[k + 1]);
++    check(sq <= 64);
++    for (int n = 3; n <= sq; ++n) {
++        if (vectors[n].empty()) generate({}, 0, n, n);
++        for (const V& x : vectors[n]) {
++            if (!s.extend(k, x, lower, upper)) continue;
++            int r = k + 1;
++            I d = s.D[r];
++            maxD[r] = std::max(maxD[r], d);
++            Zone zone(s.h, r);
++            if (zone.index != 1) continue;
++            ++prefixes[r];
++            if (r == 4) {
++                if (prefixes[4] % 500000 == 0) {
++                    std::printf("Four-row matrices %lld, distinct keys %lld, extended %lld, final "
++                                "tuples %lld\n",
++                                prefixes[4], visited, branched[4], prefixes[5]);
++                    std::fflush(stdout);
++                }
++                if (!kernels[4].insert(canonical(s.P[4], s.D[3])).second) continue;
++                ++visited;
++            }
++            V p{};
++            for (int i = 0; i < 6; ++i) p[i] = s.P[r][i][i];
++            // Successive squared lengths decrease by a factor of at most 4/3.
++            // At rank five the determinant is the squared length of v.
++            I lo = (3 * d * d + 4 * s.D[k] - 1) / (4 * s.D[k]);
++            if (r == 4) lo = std::max(lo, min_norm(s.P[r], d));
++            I hi = lo;
++            // A successful test covers every completion with D[r+1] >= hi.
++            while (!zone.covers(p, hi, r == 1 ? 0 : 6)) {
++                check(hi < 1200 * d);
++                hi += (hi + 3) / 4;
++            }
++            if (hi > lo) {
++                if (r == 3 && !kernels[3].insert(canonical(s.P[3], s.D[2])).second) continue;
++                ++branched[r];
++                if (r == 4) {
++                    check(hi <= 512 * 512);
++                    leaves(s, lo, hi);
++                } else
++                    enumerate(s, r, lo, hi);
++            }
++        }
++    }
++}
++
++} // namespace
++
++int main() {
++    State s;
++    enumerate(s, 0, 3, 18);
++    for (int i = 1; i <= 5; ++i)
++        std::printf(
++            "Rank %d, %lld prefixes, %lld extended, max row bound %lld, max determinant %lld\n", i,
++            prefixes[i], branched[i], largest[i], maxD[i]);
++    std::printf("Largest sum %lld, failures %d\n", largestSum, failed);
++    std::printf(
++        "Distinct four-row keys %lld. Tuple visits %lld, gcd %lld, ratio %lld, sampled %lld\n",
++        visited, attempts, congruences, ratios, checked_grid);
++    for (int d = 4; d <= maxSide; d *= 2)
++        std::printf("Boxes at subdivision %d: %lld\n", d, boxes[d]);
++    check(congruences + ratios + checked_grid == prefixes[5]);
++    check(failed == 0);
++}
+diff --git a/research/shifted-lonely-runner/check_six_small.py b/research/shifted-lonely-runner/check_six_small.py
+new file mode 100644
+index 000000000..14341e989
+--- /dev/null
++++ b/research/shifted-lonely-runner/check_six_small.py
+@@ -0,0 +1,128 @@
++"""Finite part of SIX.md. Tuple lists from Blanco, Criado and Santos, Prop. 5.12."""
++from math import gcd, lcm
++
++STRICT = [
++    (2, 3, 4, 5, 6, 8), (1, 2, 3, 4, 5, 6), (1, 2, 3, 4, 5, 7),
++    (1, 2, 3, 4, 6, 9), (1, 2, 3, 4, 7, 9), (1, 2, 3, 4, 8, 9),
++    (1, 3, 4, 5, 6, 9), (2, 3, 4, 5, 6, 9), (1, 2, 3, 4, 8, 12),
++    (1, 2, 3, 4, 7, 8), (1, 2, 3, 4, 5, 12), (2, 3, 4, 5, 6, 10),
++    (1, 2, 3, 4, 5, 8), (1, 2, 3, 5, 7, 8), (1, 2, 3, 4, 6, 7),
++    (1, 3, 4, 5, 7, 11), (1, 2, 4, 5, 6, 7), (2, 3, 4, 5, 6, 7),
++    (1, 2, 3, 4, 8, 10), (1, 2, 3, 4, 8, 11), (1, 2, 3, 4, 5, 9),
++    (1, 2, 3, 4, 8, 13), (1, 3, 4, 5, 7, 8),
++]
++TIGHT = [
++    (1, 2, 3, 4, 6, 8), (1, 2, 3, 4, 5, 10), (1, 2, 3, 5, 7, 9),
++    (1, 3, 4, 5, 6, 8), (1, 2, 3, 4, 6, 12), (1, 3, 4, 5, 6, 10),
++    (1, 2, 3, 4, 5, 15), (1, 2, 3, 4, 9, 12), (1, 2, 3, 4, 8, 14),
++    (1, 4, 5, 6, 7, 9), (1, 2, 3, 4, 8, 15), (1, 2, 3, 4, 8, 16),
++    (1, 3, 4, 5, 6, 15), (1, 4, 5, 6, 8, 10), (1, 3, 4, 5, 10, 13),
++    (1, 3, 4, 5, 6, 18), (1, 3, 4, 5, 10, 15), (2, 3, 4, 5, 6, 18),
++    (1, 2, 3, 4, 8, 24), (1, 3, 4, 5, 10, 20), (1, 3, 4, 5, 10, 30),
++]
++
++SIZE = 6
++INDEX = range(SIZE)
++
++
++def solve(v, num, den, strict):
++    # Simple cycles have length at most six, so one unit of slack after
++    # multiplication by six suffices for each strict difference inequality.
++    period = 6*den*lcm(*v)
++    p = [period//i for i in v]
++    r = [num*t//den for t in p]
++
++    # Every right endpoint must have a continuation, strictly beyond it.
++    def clauses():
++        for i in INDEX:
++            for k in range(v[i]):
++                choices = []
++                for j in INDEX:
++                    if j == i:
++                        continue
++                    for h in range(-1, 2*v[j]+1):
++                        z = k*p[i]+r[i]-h*p[j]
++                        choices.append((i, j, z+r[j]-strict, r[j]-z-1))
++                yield choices
++
++    visits = 0
++
++    def visit(d, pending):
++        nonlocal visits
++        visits += 1
++        for k in INDEX:
++            for i in INDEX:
++                for j in INDEX:
++                    if d[i][j] > d[i][k]+d[k][j]:
++                        d[i][j] = d[i][k]+d[k][j]
++            if any(d[i][i] < 0 for i in INDEX):
++                return None
++        unsolved = []
++        for group in pending:
++            options = []
++            for i, j, a, b in group:
++                if d[i][j] <= a and d[j][i] <= b:
++                    break
++                if d[j][i]+a >= 0 and d[i][j]+b >= 0:
++                    options.append((i, j, a, b))
++            else:
++                if not options:
++                    return None
++                unsolved.append(options)
++        if not unsolved:
++            return d[0]
++        unsolved.sort(key=len)
++        for i, j, a, b in unsolved[0]:
++            child = [row.copy() for row in d]
++            child[i][j] = min(d[i][j], a)
++            child[j][i] = min(d[j][i], b)
++            centers = visit(child, unsolved[1:])
++            if centers is not None:
++                return centers
++        return None
++
++    initial = [[p[j] if j != 0 and i != j else 0 for j in INDEX] for i in INDEX]
++    centers = visit(initial, list(clauses()))
++    if centers is None:
++        return False, visits
++
++    # Independently merge the intervals of the returned solution.
++    # For a strict witness shorten each half-length by a third of a unit.
++    arcs = []
++    for i in INDEX:
++        radius = 3*r[i]-strict
++        for k in range(-1, v[i]+1):
++            t = 3*(centers[i]+k*p[i])
++            arcs.append((t-radius, t+radius))
++    reach = 0
++    for a, b in sorted(arcs):
++        if a > reach:
++            break
++        reach = max(reach, b)
++    if reach < 3*period:
++        raise ValueError(("Bad witness", v))
++    return True, visits
++
++def main():
++    if len(STRICT) != 23 or len(TIGHT) != 21 or len(set(STRICT+TIGHT)) != 44:
++        raise ValueError("Check the tuple lists.")
++    attained = excluded = 0
++    for v in STRICT+TIGHT:
++        if not (len(v) == SIZE and 0 < v[0] and tuple(sorted(set(v))) == v
++                and sum(v) <= 90 and gcd(*v) == 1):
++            raise ValueError(("Bad tuple", v))
++        found, steps = solve(v, 1, 7, v in STRICT)
++        if not found:
++            raise ValueError(("No witness", v))
++        attained += steps
++        if v in STRICT and v != (2, 3, 4, 5, 6, 8):
++            found, steps = solve(v, 2, 15, False)
++            if found:
++                raise ValueError(("Possible second minimum", v))
++            excluded += steps
++    print(f"23 strict and 21 weak witnesses at 1/7. Nodes: {attained}.")
++    print(f"22 empty trees at 2/15. Nodes: {excluded}.")
++
++
++if __name__ == "__main__":
++    main()

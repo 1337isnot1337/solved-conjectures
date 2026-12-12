@@ -1,0 +1,383 @@
+diff --git a/research/minc/gyires-centered/AUDIT.md b/research/minc/gyires-centered/AUDIT.md
+new file mode 100644
+index 000000000..c15808ea6
+--- /dev/null
++++ b/research/minc/gyires-centered/AUDIT.md
+@@ -0,0 +1,32 @@
++# Sources and checks for the spectral range
++
++## Target and scope
++
++On 12 December 2026 I checked [Cheon and Wanless, Conjecture 20, equation (18), p. 327](https://users.monash.edu.au/~iwanless/papers/permsurveyLAA.pdf#page=14), which credits B. Gyires, *On permanent inequalities* (1978), pp. 471–484. I used the survey's exact formulation. I did not inspect the 1978 proceedings. [Lavi's list](https://yair-lavi.com/mincs-list/conjecture-20/index.html) records the same ratio and equality condition.
++
++The [theorem](README.md) implies the original inequality, including strictness away from $J$, under the single hypothesis on the second singular value. It doubles the threshold in the repository's [previous operator bound](https://github.com/1337isnot1337/solved-conjectures/blob/b34656d5b031120c28c160eb440a1edb71975972/research/minc/gyires-operator/README.md). The matrix $`(I+J)/2`$ illustrates a boundary point of the new range with full rank, but is also covered by positive semidefinite arguments. For a nonsymmetric class, $`(J+B)/2`$ is covered for every doubly stochastic $B$, since such a matrix $B$ is a contraction.
++
++The [trace theorem](TRACE.md) applies to general centered positive semidefinite perturbations, for every operator bound strictly below one. The application uses only the interval up to $1/4$ for the **squared** singular value. The proof does not give the full Gyires conjecture. In particular, the upper estimate grows rapidly as the operator bound tends to one.
++
++## Dependencies and checks of the argument
++
++- I used [Chen, Dafnis and Paouris, Theorem 1(i)](https://arxiv.org/pdf/1306.2410v2#page=1) with two real coordinates per complex variable. The block powers can be real. The common scalar Gaussian is held fixed in this step, then integrated in an ordinary Hölder inequality. Splitting the covariance this way keeps track of the leading direction exactly.
++- The heat equation in the [trace proof](TRACE.md) uses variance as time, hence a factor of $1/4$ for the real two-dimensional Laplacian. I checked the sign from the decreasing outer variance, both integration endpoints, and the cases $p=1$ and $p=n$. In the latter case the power outside the inner expectation is one, so its logarithmic derivative vanishes.
++- The [multicolumn bound](https://github.com/1337isnot1337/solved-conjectures/blob/54e5c55eb18f6d13dbf8c5d60b2d18122140770f/research/minc/nov20-independent/inequalities/explicit_eventual_zero_diagonal.md) uses [Lelarge, Theorem 4, (11)](https://arxiv.org/pdf/1507.04739v2#page=6). Its matrix has exactly the selected columns nonzero for positive input, so the maximum matching size equals the number selected and the binomial factor is one. The remaining capacity factor is [Gurvits's coefficient bound](https://arxiv.org/pdf/2609.29262v1#page=3). The lemma includes boundary matrices by continuity.
++- The [cut estimate](https://github.com/1337isnot1337/solved-conjectures/blob/d3b5a6f6f3058a288796c55f69872a8cebd8c1e4/research/minc/gyires-entropy/cut.md) credits [Eriksson, Theorem 4(a)](https://airr.science/papers/ARR-2026-5P2KW45T778HQAJN/versions/v1/) and supplies the proof using [Sra, Theorem 2.1](https://hexagonmath.org/pdf/2611.00118v1#page=3). Apply the row version to the transpose. The upper bound uses $AA^T$, so the singular vector in the cut estimate is a right singular vector of $A-J$. The same proof applies when the two Gram matrices are exchanged.
++
++## Earlier work checked
++
++The [12 December issue record](https://github.com/1337isnot1337/solved-conjectures/issues/56#issuecomment-7651028353) and the [earlier audit](https://github.com/1337isnot1337/solved-conjectures/blob/77a65eac4/research/minc/gyires-transport/AUDIT.md) give the bounded literature and formal-library checks. I searched the permanent and research branches, open and closed issues and pull requests, the maintained Minc list, Hexagon, DataCite, Crossref, arXiv, Semantic Scholar citations, Palomar, GitHub, indexed social posts and the project venue list. The Semantic Scholar response for the survey contained 56 records, 25 with abstracts. OpenAlex rate-limited the citation query. Some registry checks used repository snapshots.
++
++Relevant comparisons include [McBee's order-four result and small neighbourhoods](https://hexagonmath.org/pdf/2612.00116v1), [Wang and Zhu](https://hexagonmath.org/pdf/2611.01267v1), [Goyal's structured cases](https://github.com/dvgyl/math-and-theory/blob/8f1442ce2683f482365437b1ab0910f1e9a2a0d9/papers/mathematics/gyires/paper.tex), [Schubr's two-group inequality](https://doi.org/10.5281/zenodo.25030498) and the project's rank and moment results. These do not cover the operator range in arbitrary rank. I also checked the spectral permanent inequalities of Han and Niles-Weed in [Approximate independence of permutation mixtures](https://arxiv.org/pdf/2408.09341#page=8) and [Elementary Symmetric Polynomial Inequalities for Centered Vectors and Matrices, Corollary 1.3](https://arxiv.org/pdf/2607.23836#page=5). The first product estimate has exponent at least the centered trace. The second controls the centered expansion by spectral polynomials. I found no prior derivation of the trace estimate or the half-threshold theorem in these searches. This is not an exhaustive priority determination.
++
++## Reproduction
++
++Run `python3 check.py` without optimization. The [standard-library checker](check.py) uses rational logarithm bounds for the constants. It also checks the derivative inequality in the trace proof separately for all 279 integer pairs of powers with product between 2 and 64. For integer $p,r$ and $n=pr$, put $x=s/(1-s)$ and write $`n!F_{n,p}(s)=P(x)/(1+x)^n`$. The script integrates monomials using Gaussian moments. It verifies coefficient by coefficient that
++```math
++ (n-1)(1+x)P'(x)\le\big(n(n-1)+n(r-1)x\big)P(x).
++```
++These finite examples exercise the normalization and the derivative bound. The proof for arbitrary real powers is analytical. On homelab all rational checks and the 279 examples passed.
++
++Developed with OpenAI Codex in Cinna Davis's project. Author checks only. No independent mathematical review, external refereeing or Lean verification. The [temporary owner exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies.
+diff --git a/research/minc/gyires-centered/README.md b/research/minc/gyires-centered/README.md
+new file mode 100644
+index 000000000..094a583f9
+--- /dev/null
++++ b/research/minc/gyires-centered/README.md
+@@ -0,0 +1,139 @@
++# Gyires's inequality up to second singular value one half
++
++**Theorem.** Let $A$ be a real nonnegative doubly stochastic matrix of order $n$, $J$ the matrix of entries $1/n$, and $`d_n=n!/n^n`$. If $`\|A-J\|_{\mathrm{op}}\le 1/2`$, then
++```math
++ d_n \max\{\mathop{\mathrm{per}}(AA^T),\mathop{\mathrm{per}}(A^TA)\}
++     \le \mathop{\mathrm{per}}(A)^2,
++ \tag{1}
++```
++with equality precisely at $A=J$. For $`n\ge2`$ the norm in the hypothesis is the second singular value of $A$. There is no condition on its rank or support.
++
++This proves [Gyires's permanent ratio conjecture, Minc 20](https://users.monash.edu.au/~iwanless/papers/permsurveyLAA.pdf#page=14) in this range. Indeed $`\mathop{\mathrm{per}}(A^2)`$ is at most the geometric mean of the two Gram permanents by Cauchy–Schwarz applied to the products of the row forms of $A$ and $A^T$ in the Fischer inner product. Equivalently, take expectations of those products on a vector of independent standard complex Gaussians, conjugating the second product. The pairing formula gives $`\mathop{\mathrm{per}}(A^2)`$ as their inner product and the two Gram permanents as the squared norms. Thus
++```math
++ 4\mathop{\mathrm{per}}(A)^2
++ \ge d_n\left(\mathop{\mathrm{per}}(AA^T)
++           +\mathop{\mathrm{per}}(A^TA)+2\mathop{\mathrm{per}}(A^2)\right)
++```
++with the same equality case. The unrestricted conjecture remains open.
++
++[Gaussian trace estimate](TRACE.md) · [Sources, verification and scope](AUDIT.md)
++
++## Outline
++
++The [trace estimate](TRACE.md) bounds the Gram permanent in terms of the total squared deviation from $J$ and the operator norm. To bound the original permanent from below, a multicolumn inequality first rules out large total deviation. A cut from the signs of a singular vector then suffices unless that vector is highly concentrated. In this last case we apply the same multicolumn inequality to the largest coordinates.
++
++The flat case, including order one, is immediate. Assume $`A\ne J`$ and set
++```math
++ B=A-J,\quad q=\|B\|_{\mathrm{op}}^2,\quad Y=\|B\|_F^2,\quad
++ D=2\log\frac{\mathop{\mathrm{per}} A}{d_n}.
++```
++Here $`0\lt q\le 1/4`$ and $Y\ge q$. Suppose (1) fails or is an equality. Transpose $A$ if necessary so that the larger Gram permanent is that of $AA^T$. Apply the trace estimate to $`T=BB^T=AA^T-J`$. We get
++```math
++ D\le\log\frac{\mathop{\mathrm{per}}(AA^T)}{d_n}
++ \le\frac{n}{n-1}\frac{Y}{q}L(q)
++ \lt c qY,\qquad c=\frac{731}{1000}\frac{n}{n-1}.
++ \tag{2}
++```
++Indeed $`L(q)/q^2`$ is increasing by its power series and $`16L(1/4)\lt731/1000`$.
++
++## Two lower bounds
++
++For a set $K$ of $k$ columns, $`1\le k\lt n`$, we use the [multicolumn inequality, Lemma 1](https://github.com/1337isnot1337/solved-conjectures/blob/54e5c55eb18f6d13dbf8c5d60b2d18122140770f/research/minc/nov20-independent/inequalities/explicit_eventual_zero_diagonal.md). It follows from [Lelarge, Theorem 4](https://arxiv.org/pdf/1507.04739v2#page=6) at the maximum matching size and the [coefficient-capacity bound of Gurvits](https://arxiv.org/pdf/2609.29262v1#page=3). It states
++```math
++ \mathop{\mathrm{per}} A\ge d_{n-k}
++       \prod_{j\in K}\prod_i (1-A_{ij})^{1-A_{ij}} ,
++ \tag{3}
++```
++with the continuous convention at one. In particular for $k=1$ the function $`(1-x)\log(1-x)`$ has second derivative at least one. Subtract the tangent at $1/n$ and use the column sum to get $`D\ge \|B_{\cdot j}\|^2`$ for each column $j$. Thus $`D\ge Y/n`$. By (2) this excludes $`n\le4`$.
++
++The second bound, [the cut estimate and its entropy proof](https://github.com/1337isnot1337/solved-conjectures/blob/d3b5a6f6f3058a288796c55f69872a8cebd8c1e4/research/minc/gyires-entropy/cut.md#entropy-derivation-of-4), holds for every such $K$:
++```math
++ D\ge \frac{n-1}{k(n-k)}\|B\mathbf1_K\|^2
++ \ge \frac{(n-1)q}{k(n-k)}
++       \left(\sum_{j\in K}u_j\right)^2 .
++ \tag{4}
++```
++Here $u$ is a unit right singular vector of $B$ for $`\sqrt q`$. It has sum zero. The second inequality is projection on the corresponding left singular vector.
++
++## The trace must be small
++
++Write $`R(t)=-t-\log(1-t)`$ for $`0\le t\lt1`$. For $t=k/n$, (3) gives
++```math
++ D\ge \sum_{j\in K}\|B_{\cdot j}\|^2-R(t)
++       +\frac13\sum_{j\in K}\sum_i A_{ij}^3 .
++ \tag{5}
++```
++To see this, use $`2(1-x)\log(1-x)\ge-2x+x^2+x^3/3`$ on the unit interval. Also $`2\log(d_{n-k}/d_n)\ge2k+\log(1-t)`$, because $`m+\log d_m-(\log m)/2`$ decreases with $m$, by $`(m+1/2)\log(1+1/m)\gt1`$.
++
++Average (5) over all sets of size $k$. Cauchy–Schwarz gives $`\sum_{ij}A_{ij}^3\ge(1+Y)^2/n`$. Hence
++```math
++ D\ge tY-R(t)+\frac{t}{3n}(1+Y)^2 .
++ \tag{6}
++```
++For $t=1/3$ interpolate the bounds at the two adjacent grid points. Since $`n\ge5`$, $`R''(t)=(1-t)^{-2}\lt5`$ throughout that interval. Linear interpolation on an interval of length $1/n$ overestimates $R$ by at most $`5/(8n^2)`$ by the second derivative bound. We obtain
++```math
++ D\ge \frac{Y}{3}-R(1/3)+\frac{(1+Y)^2}{9n}-\frac{5}{8n^2}.
++```
++At $Y=1/2$ the right side is strictly above $c/8$. In fact $`1/2-\log(3/2)\gt731/8000`$ and $`1/4-5/(8n)\ge1/8\gt c/8`$. As a function of $Y$ this lower bound has slope greater than $1/3$, whereas (2) has slope at most $c/4\lt1/3$. It follows that
++```math
++ Y\lt1/2.
++ \tag{7}
++```
++
++## Orders five through fifteen
++
++Sort the coordinates of $u$ in decreasing order. Apply (4) to each prefix. Set $`b_i=\sqrt{i(1-i/n)}`$ for $`0\le i\le n`$. Since $u$ has sum zero, summation by parts followed by Cauchy–Schwarz gives
++```math
++ \begin{aligned}
++ 1&=\sum_{i=1}^{n-1}(u_i-u_{i+1})\sum_{j\le i}u_j
++ \\ &\le \sqrt{\frac{nD}{(n-1)q}}\sum_{i=1}^n u_i(b_i-b_{i-1})
++ \\ &\le \sqrt{\frac{nD}{(n-1)q}}\left(\sum_{i=1}^n(b_i-b_{i-1})^2\right)^{1/2}.
++ \end{aligned}
++```
++For $`b(x)=\sqrt{x(1-x/n)}`$, bound each interior squared difference by the integral of $`b'(x)^2`$ on its unit interval. Including the two endpoint terms, this gives
++```math
++ \sum_{i=1}^n(b_i-b_{i-1})^2
++ \le 2(1-1/n)+\int_1^{n-1}
++      \left(\frac{1}{4x}+\frac{1}{4(n-x)}-\frac1n\right)\,dx
++ =1+\frac12\log(n-1).
++```
++But for $`5\le n\le15`$,
++```math
++ (1-1/n)^2\gt\frac{731}{2000}\left(1+\frac12\log(n-1)\right).
++```
++Indeed the difference has its minimum at an endpoint, since $`(x-1)^2/x^3`$ is decreasing there and the sign of the derivative is the sign of $`2(x-1)^2/x^3-731/4000`$. Check the endpoints using $`\log4\lt1.4`$ and $`\log14\lt2.64`$. This contradicts $D\lt c q/2$ from (2) and (7).
++
++## Orders at least sixteen
++
++Here $c\lt0.78$. In (5), take the columns in decreasing order of $`|u_j|`$ and write $s(t)$ for the sum of $u_j^2$ over the first $tn$ columns, with linear interpolation for a fractional last column. We claim that for all $`0\le t\le1/3`$,
++```math
++ D\ge q s(t)-R(t),\qquad D\ge tY-R(t).
++ \tag{8}
++```
++On the first grid interval these follow from $`D\ge\max_j\|B_{\cdot j}\|^2`$ and $`\|B_{\cdot j}\|^2\ge q u_j^2`$. On later intervals linearly interpolate (5) and (6), keeping at least $t/(3n)$ from the cubes since every column has cube sum at least $1/n^2$. For $`1/n\le t\le2/n`$ the interpolation error in $R$ is at most $`2/(8n^2)`$, and for $`2/n\le t\le1/3`$ it is at most $`3/(8n^2)`$, by the corresponding bounds on $R''$ on each grid interval. Both errors are at most $t/(3n)$. This proves (8).
++
++Use $`t=Y/(1+Y)`$ in the second inequality, allowed by (7). Then
++```math
++ D\ge Y-\log(1+Y)\ge \frac38Y^2.
++```
++The last ratio to $Y^2$ is bounded below by $`\int_0^1 x/(1+x/2)\,dx\gt3/8`$. Consequently (2) gives
++```math
++ D\lt\frac83 c^2 q^2\lt1.63 q^2,\qquad D\lt0.39q .
++ \tag{9}
++```
++Use $t=q$ in the first inequality in (8). The power series of $R$ gives $`R(q)/q^2\le16R(1/4)\lt0.61`$. Hence
++```math
++ s(q)\le\frac{D+R(q)}q\lt0.39+0.61q\lt0.55.
++```
++
++Take a threshold $a\gt0$ for the top fraction $q$ of the numbers $`\sqrt n\,|u_j|`$. Such a positive threshold exists since $s(q)\lt1$. In the top fraction these numbers are at least $a$. In the rest each is at least its square divided by $a$. This applies with a split of the threshold entry if necessary. Therefore
++```math
++ \frac{\|u\|_1}{\sqrt n}
++ \ge q a+\frac{1-s(q)}a\ge2\sqrt{q(1-s(q))}.
++```
++Take in (4) the strictly positive coordinates of $u$, whose sum is half its one-norm. Since $`k(n-k)\le n^2/4`$,
++```math
++ D\ge\left(1-\frac1n\right)q\frac{\|u\|_1^2}{n}
++ \gt\frac{15}{16}\cdot4\cdot0.45\,q^2\gt1.63 q^2.
++```
++This contradicts (9) and completes the proof.
+diff --git a/research/minc/gyires-centered/TRACE.md b/research/minc/gyires-centered/TRACE.md
+new file mode 100644
+index 000000000..e0c5411be
+--- /dev/null
++++ b/research/minc/gyires-centered/TRACE.md
+@@ -0,0 +1,124 @@
++# A trace bound for positive semidefinite permanents
++
++Let $J$ be the $n$ by $n$ matrix with every entry $1/n$ and put $`d_n=n!/n^n`$. Define
++```math
++ L(q)=\frac{q}{1-q}+\log(1-q).
++```
++
++**Theorem.** Suppose $n\ge2$, $`0\lt q\lt1`$, and $T$ is a real positive semidefinite matrix with $`T\mathbf1=0`$ and operator norm at most $q$. Then
++```math
++ \log\frac{\mathop{\mathrm{per}}(J+T)}{d_n}
++ \ \le\ \frac{n}{n-1}\frac{\mathrm{tr}\,T}{q}L(q).
++ \tag{1}
++```
++
++No entrywise lower bound on $J+T$ is needed. For each fixed $`0\lt q\le1/2`$ the coefficient of the trace is asymptotically sharp as $n$ tends to infinity. The application to [Gyires's conjecture](README.md) takes $`T=AA^T-J`$. See the [sources and checks](AUDIT.md).
++
++## Splitting off a common Gaussian
++
++Throughout, a standard complex Gaussian has density $`e^{-\lvert z\rvert^2}/\pi`$. Write $`C=qJ+T`$, so $`0\preceq C\preceq qI`$ and $`q/n\le C_{ii}\le q`$. Put
++```math
++ p_i=\frac{q}{C_{ii}},\qquad r_i=\frac{n}{p_i}.
++```
++In particular $`1\le p_i,r_i\le n`$. Take a centered circular complex Gaussian vector $W$ with real covariance $nC$ and an independent standard complex Gaussian $Z$. The vector with entries $`\sqrt{1-q}\,Z+W_i`$ has covariance $n(J+T)$. The expectation of the product of their squared moduli equals the permanent of that covariance. Indeed expand the entries in independent standard complex Gaussians. A monomial and a conjugate monomial integrate to zero unless their exponent vectors coincide, when the answer is the product of the factorials. This counts the pairings in the permanent expansion.
++
++Condition on $Z$. By [Chen, Dafnis and Paouris, Theorem 1(i)](https://arxiv.org/pdf/1306.2410v2#page=1) on the real and imaginary parts grouped into pairs, Hölder's inequality holds for the blocks $W_i$ with powers $p_i$. The joint real covariance is $nC/2$ tensored with the two-dimensional identity. Multiplying each diagonal block by $p_i$ gives $nq/2$ times the identity, which dominates it. Thus
++```math
++ n^n\mathop{\mathrm{per}}(J+T)
++ \le\mathbb E_Z\prod_i
++ \left(\mathbb E_g\left|\sqrt{1-q}\,Z+\sqrt{r_iq}\,g\right|^{2p_i}\right)^{1/p_i},
++```
++where $g$ is a standard complex Gaussian independent of $Z$.
++
++Use ordinary Hölder in $Z$ with all exponents $n$. For $`1\le p\le n`$ real and $r=n/p$, set
++```math
++ F_{n,p}(s)=\frac{1}{n!}\mathbb E_Z
++ \left(\mathbb E_g\left|\sqrt{1-s}\,Z+\sqrt{rs}\,g\right|^{2p}\right)^r,
++ \qquad 0\le s\lt1 .
++```
++The left side of (1) is at most $`n^{-1}\sum_i\log F_{n,p_i}(q)`$. We will prove
++```math
++ \log F_{n,p}(q)\le \frac{n}{n-1}(r-1)L(q).
++ \tag{2}
++```
++Since $`\sum_i(r_i-1)=n\,\mathrm{tr}(T)/q`$, this suffices.
++
++## A concavity calculation
++
++For $`t\ge0`$ write
++```math
++ h(t)=\mathbb E|\sqrt{t}+g|^{2p},\qquad
++ v=\frac{h'}h,\qquad w=tv,\qquad b=\frac1v .
++```
++Polar integration after translating the Gaussian gives
++```math
++ h(t)=e^{-t}\sum_{j\ge0}\frac{\Gamma(p+j+1)}{(j!)^2}t^j,
++ \qquad t h''+(1+t)h'-p h=0.
++ \tag{3}
++```
++For the series, expand the two exponential factors from the translation before integrating over the angle. Equal powers survive, and the remaining radial integral is a gamma integral. The series converges locally uniformly with all derivatives. The equation follows by comparing its coefficients. Here $`h'(0)=p h(0)`$ and $`h'\gt0`$ by (3), since at a first positive zero of $h'$ the equation would give $`h''\gt0`$.
++
++**Claim.** The function $b$ is concave. For $p=1$ it is $1+t$. Otherwise define $`k=t h''/h'`$. Equation (3) and its derivative give
++```math
++ pb=1+t+k,\qquad
++ k'=p-1-k-\frac{k+k^2}{t}.
++ \tag{4}
++```
++We have $k(0)=0$, $k'(0)=(p-1)/2$ and $`k''(0)=-2(k'(0)+k'(0)^2)/3\lt0`$ from the power series. Differentiating (4),
++```math
++ k''=-\left(1+\frac{1+2k}{t}\right)k'
++        +\frac{k+k^2}{t^2}.
++```
++At a first positive zero of $k'$ this would give $`k''\gt0`$. Hence $`k'\gt0`$. At a positive zero of $k''$, differentiating once more and using the preceding identity gives
++```math
++ k'''=-\frac{2}{t}\big((k')^2+k'\big)\lt0 .
++```
++Consequently $k''$ has no first zero, proving the claim. Also $`k\to p-1`$ by (4), since it is increasing, bounded above by $p-1$, and any smaller limit would keep $k'$ bounded away from zero. Its decreasing integrable derivative satisfies $`tk'(t)\to0`$ by integration over $[t/2,t]$.
++
++The consequence we need is the pointwise inequality
++```math
++ (n-1)w'\ \le\ n v^2+p v' .
++ \tag{5}
++```
++In fact, after division by $v^2$ and rearrangement this says
++```math
++ (n-1)(b-tb')+pb'\le n .
++```
++The derivative of the left side is $`(p-(n-1)t)b''`$, so its supremum is at an endpoint. At infinity it tends to $n$ by (4) and the limits just proved. At zero its value is $`(n-1)/p+(p+1)/2`$, at most $n$ since $`(p-1)(2n-2-p)\ge0`$. The linear case $p=1$ gives equality in (5).
++
++## Integrating the differential inequality
++
++For $`0\lt s\lt1`$ define
++```math
++ H_s(z)=\mathbb E_g|z+\sqrt{rs}\,g|^{2p}
++       =(rs)^p h\left(\frac{|z|^2}{rs}\right).
++```
++Let $`\Delta_c=(\partial_x^2+\partial_y^2)/4`$ for $z=x+iy$. Gaussian convolution of variance $rs$ solves $`\partial_s H_s=r\Delta_c H_s`$. In the outer integral of $H_s^r$ the variance is $1-s$. Its derivative therefore contributes $`-\Delta_c(H_s^r)`$ after integration by parts. By the chain rule
++```math
++ \partial_s(H_s^r)-\Delta_c(H_s^r)
++    =r(r-1)H_s^r\Delta_c\log H_s .
++```
++All differentiations here are on compact subintervals of $`(0,1)`$. The Gaussian convolutions and their derivatives have at most polynomial growth, and $H_s$ is bounded below there by its positive value at zero. Thus the boundary terms vanish. At zero, dominated convergence gives $F_{n,p}(0)=1$.
++
++With $`t=|z|^2/(rs)`$, the radial Laplacian gives $`\Delta_c\log H_s=w'(t)/(rs)`$. Let angle brackets denote expectation for the probability density proportional to
++```math
++ h(t)^r e^{-r a t},\quad t\ge0,\qquad a=\frac{s}{1-s}.
++```
++This density includes the weight $H_s^r$ in the outer integral. We have
++```math
++ \frac{d}{ds}\log F_{n,p}(s)=\frac{r-1}{s}\langle w'\rangle.
++```
++Integrate the derivative of the unnormalized density on the half-line, then the derivative of $v$ times that density. The boundary terms at zero are nonpositive in both integrations. This yields
++```math
++ \langle v\rangle\le a,\qquad
++ \langle v'+r v^2\rangle\le r a\langle v\rangle\le r a^2 .
++```
++By (5), $`\langle w'\rangle\le n a^2/(n-1)`$. Since $`L'(s)=s/(1-s)^2`$, the derivative bound integrates to (2). This proves (1).
++
++## Sharpness of the leading term
++
++For $T=q(I-J)$ the normalized permanent is
++```math
++ (1-q)^n\sum_{j=0}^n\frac{(nq/(1-q))^j}{j!},
++```
++by expanding on the diagonal. For fixed $`0\lt q\le1/2`$ this is $`e^{nL(q)}`$ times the probability that a Poisson variable of mean $`nq/(1-q)`$ is at most $n$. The mass at the integer part of the mean alone has logarithm $`O(\log n)`$ by Stirling's formula. Thus the logarithm of the normalized permanent divided by $n$ tends to $L(q)$, exactly the rate in (1).
+diff --git a/research/minc/gyires-centered/check.py b/research/minc/gyires-centered/check.py
+new file mode 100644
+index 000000000..f245b312c
+--- /dev/null
++++ b/research/minc/gyires-centered/check.py
+@@ -0,0 +1,64 @@
++"""Exact scalar checks and integral examples for the trace bound."""
++
++from fractions import Fraction as Q
++from math import comb, factorial
++
++
++def logs(x):
++    # atanh series with its remaining denominators replaced by the first one.
++    t = (x - 1) / (x + 1)
++    a = sum(2 * t**i / i for i in range(1, 81, 2))
++    return a, a + 2 * t**81 / (81 * (1 - t*t))
++
++
++def constants():
++    lo, hi = logs(Q(4, 3))
++    c = Q(731, 1000)
++    assert 16 * (Q(1, 3) - lo) < c
++    assert 16 * (hi - Q(1, 4)) < Q(61, 100)
++    _, hi = logs(Q(3, 2))
++    assert Q(1, 2) - hi > c / 8
++    assert 2 - 4 * hi > Q(3, 8)
++    for n in (5, 15):
++        _, hi = logs(Q(n - 1))
++        assert (1 - Q(1, n))**2 > c/2 * (1 + hi/2)
++    assert c * 16/15 < Q(78, 100)
++    assert Q(8, 3) * Q(78, 100)**2 < Q(163, 100) < Q(15, 16) * 4 * Q(45, 100)
++
++
++def multiply(a, b):
++    z = [0] * (len(a) + len(b) - 1)
++    for i, x in enumerate(a):
++        for j, y in enumerate(b):
++            z[i + j] += x * y
++    return z
++
++
++def integral_example(p, r):
++    # For integer powers integrate the complex monomials directly.
++    n = p * r
++    h = [comb(p, j)**2 * factorial(p - j) for j in range(p + 1)]
++    g = [1]
++    for _ in range(r):
++        g = multiply(g, h)
++    # x = s/(1-s). The integral times n! is P(x)/(1+x)^n.
++    a = [g[n - j] * factorial(n - j) * r**j for j in range(n + 1)]
++    assert a[0] == factorial(n)
++    # Check the derivative estimate coefficientwise after clearing denominators.
++    for j in range(n):
++        lhs = (n - 1) * ((j + 1) * a[j + 1] - (n - j) * a[j])
++        rhs = n * (r - 1) * (a[j - 1] if j else 0)
++        assert lhs <= rhs, (n, p, j)
++
++
++if __name__ == "__main__":
++    if not __debug__:
++        raise RuntimeError("Run with assertions enabled.")
++    constants()
++    count = 0
++    for n in range(2, 65):
++        for p in range(1, n + 1):
++            if n % p == 0:
++                integral_example(p, n // p)
++                count += 1
++    print("Rational bounds passed. Integral examples:", count)

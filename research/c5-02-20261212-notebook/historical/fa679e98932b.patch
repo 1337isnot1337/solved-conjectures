@@ -1,0 +1,468 @@
+diff --git a/.github/workflows/verify.yml b/.github/workflows/verify.yml
+index 824fa08ff..1d38c5e76 100644
+--- a/.github/workflows/verify.yml
++++ b/.github/workflows/verify.yml
+@@ -802,6 +802,8 @@ jobs:
+         run: |
+           python3 results/shifted-lonely-runner-counterexamples/generate_lean.py --check
+           python3 results/shifted-lonely-runner-counterexamples/verify.py --quick
++      - name: Verify shifted lonely runner covers at 81 and 84
++        run: python3 results/shifted-lonely-runner-counterexamples/check_new_covers.py
+       - name: Verify the fixed-seed one-runner extension
+         run: python3 results/shifted-lonely-runner-counterexamples/verify_frozen_extension.py
+       - name: Verify the seven-speed loneliness spectrum
+diff --git a/CONTENTS.md b/CONTENTS.md
+index fc0c87118..69dfec580 100644
+--- a/CONTENTS.md
++++ b/CONTENTS.md
+@@ -37,7 +37,7 @@ The [26 November theorem collection](docs/research-results/README.md) gives the
+ - [Seven upper-half circular chromatic index certificates](results/circular-index-upper-half-remaining-deltas/). Tomdif’s examples at degrees $9,11,13,15,17,19,23$, together with the earlier notes, cover every maximum degree $\Delta\ge8$. [Lean proof for every degree](results/circular-index-upper-half-remaining-deltas/FORMALIZATION.md).
+ - [Upper-half circular chromatic index for degrees congruent to 1 or 2 modulo 4](results/circular-index-upper-half-delta-2-mod-4/). Constructions for degrees $\Delta=4g+1$ and $4g+2$ with $g\ge6$, plus finite certificates for degrees $10,14,18,22$. [Lean proof for every parameter](results/circular-index-upper-half-delta-2-mod-4/FORMALIZATION.md). [Lean certificates for the 17 stored nonregular graphs](results/circular-index-upper-half-circulants/FORMALIZATION.md).
+ - [Upper-half circular chromatic index for degrees congruent to 3 modulo 4](results/circular-index-upper-half-delta-3-mod-4/). Examples for every $\Delta\equiv3\pmod4$ with $\Delta\ge27$. Together with [tomdif’s seven certificates](results/circular-index-upper-half-remaining-deltas/), the combined results cover every maximum degree $\Delta\ge8$. [Complete Lean verification](results/circular-index-upper-half-delta-3-mod-4/FORMALIZATION.md).
+-- **Shifted Lonely Runner.** Lean verifies 40 exact configurations below Zhang’s bound, one for each $18\le n\le57$. They give strict upper bounds for the infimum over configurations. Exact counterexamples for $18\le n\le38$ and $n=63$ were first published by [Xavier Callens](https://doi.org/10.5281/zenodo.23842167), and $n=79$ was settled later. The other sizes from 58 to 94 and the minimizer question remain open. [Counterexamples and verification](results/shifted-lonely-runner-counterexamples/).
++- **Shifted Lonely Runner.** The [two new configurations](results/shifted-lonely-runner-counterexamples/ANCHORS.md) at 81 and 84 have exact maxima below Zhang’s bound. Lean verifies the earlier 18–57 configurations. Xavier Callens first gave 18–38 and 63. Zehao Ma and MV2 found the other examples in 64–67 and 79–83. [Attribution and checked ranges](results/shifted-lonely-runner-counterexamples/SOURCE-CHECK.md) · [Counterexamples and verification](results/shifted-lonely-runner-counterexamples/).
+ - **Steinke–Zakynthinou’s agnostic VC learning conjecture.** Lean proves the companion paper’s distribution-free Conjecture 4.18 for every positive sample size. For $`n\ge d`$, the same proper learner attains fixed-pairing information at most $`19{,}712d`$ nats and expected empirical excess at most $`583\sqrt{d/n}`$ on every sample. For the iid version, a written disproof uses standard Borel names and jointly universally measurable evaluation. Other Lean-verified statements give positive and negative results under distinct measurability hypotheses. [Manuscript and Lean verification](results/steinke-zakynthinou-agnostic-vc/) · [Written iid disproof](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/steinke-zakynthinou-agnostic-vc/universally-measurable-evaluation-obstruction.md)
+ - **Erdős essential-component conjecture.** For multiplicatively independent integer bases $b,c\ge2$, the number of changes between adjacent digits of $c^n$ in base $b$ is $`n^{1-o(1)}`$ outside an exceptional set of exponents of density zero. The uniform binary estimate for odd multiples of powers of three gives a lower bound of order $`k^{-\epsilon}`$ for expansion at half density modulo $2^k$ for every fixed $\epsilon\gt0$. A positive constant is still needed. [Proofs and checks](results/erdos-1146-expansion/) · [Expansion criterion](docs/erdos-essential-component-research.md) · [Issue #73](https://github.com/1337isnot1337/solved-conjectures/issues/73).
+ - **Erdős–Purdy conjecture.** In a nontrivial pairwise balanced design on $`v`$ points with a point-transitive abelian automorphism group, at least $`v`$ blocks have one size. A power improvement over the square-root lower bound also holds for finite noncollinear point sets in a projective plane over any field. [Proof](results/erdos-block-size-multiplicity/regularity.md) · [Scope and sources](results/erdos-block-size-multiplicity/) · [Issue #780](https://github.com/1337isnot1337/solved-conjectures/issues/780).
+@@ -893,7 +893,7 @@ The necklace result refutes **only** Pham's exact-degree guess. It does **not**
+ 
+ The Li example answers the non-spider partition-count and leaf-neighbor questions. Tang, Wang and Wang’s earlier non-spider caterpillar already gives a positive target coefficient. The 31-vertex tree has a different positive target coefficient and also has a negative elementary coefficient, consistent with the Dahlberg–She–van Willigenburg non-e-positivity conjecture. [Scope and earlier witness](results/li-coefficient-sign/NOVELTY.md).
+ 
+-For each runner count from 18 through 57, Lean proves that the recorded shifts and distinct positive integer speeds have the claimed global maximum over real time. Each maximum is strictly less than $1/(n+1)$. For $41\le n\le57$ the speed sets differ from $1,\ldots,n$. Zhang’s question stays open for $58\le n\le94$, as does the classification of minimizing configurations. [Lean proof and receipt](results/shifted-lonely-runner-counterexamples/FORMALIZATION.md).
++For each runner count from 18 through 57, Lean proves that the recorded shifts and distinct positive integer speeds have the claimed global maximum over real time. Each maximum is strictly less than $1/(n+1)$. For $41\le n\le57$ the speed sets differ from $1,\ldots,n$. The [new examples](results/shifted-lonely-runner-counterexamples/ANCHORS.md) at 81 and 84 have exact interval and endpoint checks without Lean. The outstanding cases in this record are 58–62, 68–78 and 85–94. Minimizers are a separate question. [Lean proof and receipt](results/shifted-lonely-runner-counterexamples/FORMALIZATION.md).
+ 
+ The [wild-number proof](results/wild-number-complete-graphs/) covers Conjecture 6.1 for `n >= 155`. Its local-lemma criterion fails for odd `141 <= n <= 153` in the form used. The finite searches and continuation material leave the local result at that threshold. @NOELOO6 reports external exact Lean proofs for all minimum colorings at orders at least 77 and further small orders. [External theorem](https://github.com/NOELOO6/wild-number/blob/1e499a486d3f778e59600c0c92ec9f64357ec25b/cases/sieve/AllLarge.lean#L9) · [Pending submission](https://github.com/1337isnot1337/solved-conjectures/pull/1102).
+ 
+@@ -953,7 +953,7 @@ These are mathematical claims with explicit proofs and computer checks, **not pe
+ - Tomack Gilmore, [*Trees, forests, and total positivity: I. q-trees and q-forests matrices*](https://doi.org/10.37236/10465), *Electronic Journal of Combinatorics* 28(3) (2021), P3.54, Conjecture 6.16.
+ - Chak-On Chow, [*New proofs of interlacing of zeros of Eulerian polynomials*](https://doi.org/10.1016/j.jmaa.2022.126019), *Journal of Mathematical Analysis and Applications* 510 (2022), 126019, Section 5. The proof uses Carla D. Savage and Mirkó Visontai, [*The s-Eulerian polynomials have only real roots*](https://arxiv.org/abs/1208.3831), *Transactions of the AMS* 367 (2015), 1441–1466.
+ 
+-- Y. Zhang, *Tight instances of the Lonely Runner Conjecture*, [arXiv:2608.13599](https://arxiv.org/abs/2608.13599), version 3, Question 8.5 and Appendix A (shifted Lonely Runner Conjecture, open range `18 <= n <= 94`). Earlier counterexamples: M. Blanco, F. Criado, F. Santos, [arXiv:2603.24784](https://arxiv.org/abs/2603.24784), Theorem 1.8 (`5 <= n <= 17`); D. Poliakova, [*More (shifted) runners, less loneliness*](https://arxiv.org/abs/2609.23952) (`n >= 95`).
++- Y. Zhang, *Tight instances of the Lonely Runner Conjecture*, [arXiv:2608.13599](https://arxiv.org/abs/2608.13599), version 3, Question 8.5 and Appendix A (shifted Lonely Runner Conjecture, original open range `18 <= n <= 94`). Earlier counterexamples: M. Blanco, F. Criado, F. Santos, [arXiv:2603.24784](https://arxiv.org/abs/2603.24784), Theorem 1.8 (`5 <= n <= 17`); D. Poliakova, [*More (shifted) runners, less loneliness*](https://arxiv.org/abs/2609.23952) (`n >= 95`).
+ - Matthias Beck and Samuel Everett, [*Lonely Runner Relations*, §4](https://arxiv.org/html/2609.06259v2#S4), ask for the statistical behavior on one prescribed relation hyperplane.
+ - Ermelinda DeLaViña, [*Written on the Wall II*, Graffiti.pc Conjecture 318](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf), announced March 4, 2007; catalogue updated November 5, 2026. Proof shared by [@JesterInABarrel](https://x.com/JesterInABarrel/status/2123233964827812334) on November 18, 2026; an externally contributed result, not authored by this repository's maintainer.
+ - Kimmo Eriksson, Markus Jonsson, Jonas Sjoestrand, [*Limit shapes of stable and recurrent configurations of a generalized Bulgarian solitaire*](https://combinatorialpress.com/article/ojac/vol15/192.pdf), *Online Journal of Analytic Combinatorics* 15 (2020), paper 10. Definitions 2--4, Theorems 3--5, Conjecture 1.
+diff --git a/HISTORY.md b/HISTORY.md
+index 2791afde7..50b2f6e33 100644
+--- a/HISTORY.md
++++ b/HISTORY.md
+@@ -1,5 +1,9 @@
+ # History
+ 
++## 12 December 2026 — Shifted lonely runners at 81 and 84
++
++[Two exact configurations](results/shifted-lonely-runner-counterexamples/ANCHORS.md) extend the partial answer to Zhang’s Question 8.5. The [source record](results/shifted-lonely-runner-counterexamples/SOURCE-CHECK.md) credits the earlier constructions, including nine cases beyond 57 by Callens, Ma and MV2. The new witnesses have exact checks without independent review or Lean. The original verification at 18–57 is unchanged.
++
+ ## 11–12 December 2026 — Catalogue additions
+ 
+ The [publication record for 11–12 December](docs/history-2026-12-11-12.md) links the proofs, counterexamples, source records and verification details for the new catalogue entries.
+diff --git a/README.md b/README.md
+index 40c02f40e..5228bcb6f 100644
+--- a/README.md
++++ b/README.md
+@@ -191,7 +191,7 @@ This section is ordered by the significance of the partial contributions.
+ - [Seven upper-half circular chromatic index certificates](results/circular-index-upper-half-remaining-deltas/). Tomdif’s examples at degrees $9,11,13,15,17,19,23$, together with the earlier notes, cover every maximum degree $\Delta\ge8$. [Lean proof for every degree](results/circular-index-upper-half-remaining-deltas/FORMALIZATION.md).
+ - [Upper-half circular chromatic index for degrees congruent to 1 or 2 modulo 4](results/circular-index-upper-half-delta-2-mod-4/). Constructions for degrees $\Delta=4g+1$ and $4g+2$ with $g\ge6$, plus finite certificates for degrees $10,14,18,22$. [Lean proof for every parameter](results/circular-index-upper-half-delta-2-mod-4/FORMALIZATION.md). [Lean certificates for the 17 stored nonregular graphs](results/circular-index-upper-half-circulants/FORMALIZATION.md).
+ - [Upper-half circular chromatic index for degrees congruent to 3 modulo 4](results/circular-index-upper-half-delta-3-mod-4/). Examples for every $\Delta\equiv3\pmod4$ with $\Delta\ge27$. Together with [tomdif’s seven certificates](results/circular-index-upper-half-remaining-deltas/), the combined results cover every maximum degree $\Delta\ge8$. [Complete Lean verification](results/circular-index-upper-half-delta-3-mod-4/FORMALIZATION.md).
+-- [Shifted Lonely Runner](results/shifted-lonely-runner-counterexamples/). Lean verifies the exact maximum for each counterexample with $18\le n\le57$. Exact counterexamples for $18\le n\le38$ and $n=63$ were first published by [Xavier Callens](https://doi.org/10.5281/zenodo.23842167), and $n=79$ was settled later. The other sizes from 58 to 94 remain open.
++- [Shifted Lonely Runner](results/shifted-lonely-runner-counterexamples/). Lean verifies the examples for 18–57 and exact rational checks establish [81 and 84](results/shifted-lonely-runner-counterexamples/ANCHORS.md). With the [earlier work of Callens, Ma and MV2](results/shifted-lonely-runner-counterexamples/SOURCE-CHECK.md), the remaining sizes are 58–62, 68–78 and 85–94.
+ - [Steinke–Zakynthinou’s agnostic VC learning conjecture](results/steinke-zakynthinou-agnostic-vc/). Lean verifies the rates under the stated measurable-selection hypothesis.
+ - [Frankl’s union-closed sets conjecture](results/frankl-generator-families/). A four-position generator theorem and a frequency bound for regular, high-girth incidence graphs. Both all-point frequency bounds are fully Lean-verified, including the high-girth theorem for every uniform generator size at least three. The cyclic span-four formalization remains incomplete. [Checked scope](docs/lean-status.md#complete-frankl-high-girth-frequency-theorem).
+ - [Lonely Runner Conjecture](results/lonely-runner-two-insertions/). Two arbitrary speeds can be adjoined to every Goddyn–Wong simultaneous acceleration. The full prescribed-interval theorem, acceleration bridge, unbounded and finite cases, common-dilation value bound, and three-insertion obstruction are Lean-verified. [Checked scope](docs/lean-status.md#complete-unrestricted-two-speed-insertion-theorem).
+diff --git a/docs/formalization.md b/docs/formalization.md
+index 2c2a59c04..e718c2603 100644
+--- a/docs/formalization.md
++++ b/docs/formalization.md
+@@ -102,7 +102,7 @@ Complete for both written conclusions. The literal count has exact degree `2r` i
+ 
+ ## Shifted Lonely Runner counterexamples
+ 
+-Lean verifies the exact maximum at each of the 40 reported sizes, including attainment at a rational time. The upper bound holds at every real time. [Proof and reproduction](../results/shifted-lonely-runner-counterexamples/FORMALIZATION.md).
++Lean verifies the exact maximum at each of the 40 original sizes from 18 through 57, including attainment at a rational time. The upper bound holds at every real time. [Proof and reproduction](../results/shifted-lonely-runner-counterexamples/FORMALIZATION.md).
+ 
+ ## Chern–Fu–Lin’s three-statistic equidistribution conjecture
+ 
+diff --git a/docs/lean-status.md b/docs/lean-status.md
+index 9cdb681f7..b815b2d11 100644
+--- a/docs/lean-status.md
++++ b/docs/lean-status.md
+@@ -614,7 +614,7 @@ proofs are documented separately in the catalogue and result package.
+ | Lonely-runner two insertions | Complete | Every `p ≥ 3` and arbitrary positive integer speeds have a common witness in `[1/(p+2),1/p]` with clearance at least `1/(p+2)`. The unbounded branch, all small cases, interval-good base insertion, Goddyn–Wong acceleration criterion, common-dilation value bound, and literal three-insertion obstruction are proved. |
+ | Zhang's Question 8.4: deletion values of the lonely runner | Complete theorem; full gate pending | Lean proves the exact values in both ranges for every n≥3, 1≤r≤n−1, and the strict inequality for n≥4, using actual real distances and speeds. The small-deletion upper bound is proved internally via rational maximizers and the modular certificate; Liu's theorem is not assumed. The seven-module closure passed local kernel replay, and the theorem endpoints use only allowed axioms. Full repository gate pending. · [Current scoped replay](../results/zhang-deletion-values/FORMALIZATION.md). |
+ | Seven upper-half circular chromatic index certificates | Complete | Lean checks the seven literal examples and proves the combined upper-half existence theorem for every maximum degree from eight. At degree 15 it establishes the stated bracket. [Complete scope](../results/circular-index-upper-half-remaining-deltas/FORMALIZATION.md). |
+-| Zhang's Question 8.5 for 18 ≤ n ≤ 57: shifted lonely runner counterexamples | Complete for the published range | All 40 rational certificates attain their recorded maxima over all real times. Each explicit configuration gives $\Gamma(n)<1/(n+1)$ for the infimum over configurations at its size $18\le n\le57$. The remaining sizes 58–94 and the minimizer question remain open here. [Lean proof and receipt](../results/shifted-lonely-runner-counterexamples/FORMALIZATION.md). |
++| Shifted lonely runner counterexamples at 18–57, 81 and 84 | Partial | Lean verifies the exact maxima and attainment for the [original forty configurations](../results/shifted-lonely-runner-counterexamples/FORMALIZATION.md) at 18–57. The [81- and 84-runner examples](../results/shifted-lonely-runner-counterexamples/ANCHORS.md) have exact rational checks without Lean. The open sizes in this record are 58–62, 68–78 and 85–94. |
+ | Erdős–Gyárfás abelian covers | Complete for the stated voltage-cover theorem and sharpness | Every seven-label voltage cover of the singly subdivided tetrahedron over every abelian group contains an actual simple cycle of length 4, 8, 16, or 32. The 64-node literal certificate, its collision-branch soundness, and voltage normalization are checked. The connected 95-vertex cyclic cover attains least power-of-two cycle length 32. The general minimum-degree-three conjecture is outside this result. The separate [mixed-seam ring certificate](../results/erdos-gyarfas-abelian-covers/RING-WINDOW.md) is not Lean-formalized. |
+ | Li coefficient sign | Complete for the explicit counterexample | Full coefficients +29 and −6304, all 6,842 partition types, exact count eight, and `2^30` genuine connected partitions. All 44 source checks, 25 literal contracts, owned and raw-occurrence audits, and 44 exact stock replays passed. Alternative Python proof implementations remain outside this Lean scope. |
+ | Frankl generating families | Partial: both frequency bounds complete; cyclic span-four pending | The all-point high-girth bound is checked for every `k ≥ 3`: incidence girth at least 16 and exactly three generators through each point imply frequency at least `518208/1000000` among distinct unions. The `k ≥ 15` linear-family bound is also checked with frequency `657/1000`. Both include the empty union. The complete Vaughan shortcut, small-cycle cases, local checker semantics, and conditional all-period assembly are checked. The remaining cyclic span-four graph/transport certificates and unconditional assembly are still being verified. |
+diff --git a/docs/verification.md b/docs/verification.md
+index 61548139d..00e39d816 100644
+--- a/docs/verification.md
++++ b/docs/verification.md
+@@ -1779,6 +1779,8 @@ The optional SAT search is not needed for verification. The [scoped Lean replay]
+ 
+ ## Zhang's Question 8.5: shifted lonely runner counterexamples
+ 
++Run `python3 results/shifted-lonely-runner-counterexamples/check_new_covers.py` to check the [81- and 84-runner certificates](../results/shifted-lonely-runner-counterexamples/ANCHORS.md). It verifies the exact maximum by closed coverage and attainment, and checks every right endpoint at the target radius with integers. These two cases have no Lean verification.
++
+ Run `python3 results/shifted-lonely-runner-counterexamples/generate_lean.py --check` to compare the Lean witnesses with all 40 records in the published JSON. The [target replay command](../results/shifted-lonely-runner-counterexamples/FORMALIZATION.md) rebuilds the proof of the real-time maxima, audits every declaration and replays the stock kernel. For an independent rational calculation run `python3 results/shifted-lonely-runner-counterexamples/verify.py --full`. Its `--quick` option checks arc coverage for every record and recomputes the exact maximum for $18\le n\le24$ and $n=41$.
+ 
+ Run `python3 results/shifted-lonely-runner-counterexamples/verify_frozen_extension.py` to check the exact optimum, the full interval of optimal phases and the stability margin for adding one runner to the fixed 57-runner seed. [Statement and proof](../results/shifted-lonely-runner-counterexamples/FROZEN_EXTENSION.md).
+diff --git a/results/shifted-lonely-runner-counterexamples/ANCHORS.md b/results/shifted-lonely-runner-counterexamples/ANCHORS.md
+new file mode 100644
+index 000000000..0c5043550
+--- /dev/null
++++ b/results/shifted-lonely-runner-counterexamples/ANCHORS.md
+@@ -0,0 +1,72 @@
++# Two more counterexamples to the shifted lonely runner inequality
++
++[Question 8.5 in Zhang v3](https://arxiv.org/abs/2608.13599v3) · [Issue 110](https://github.com/1337isnot1337/solved-conjectures/issues/110) · [Exact data](new-covers.json) · [Verifier](check_new_covers.py) · [Source and check record](SOURCE-CHECK.md)
++
++## Theorem
++
++For $n=81$ and $n=84$ there are distinct positive integer speeds $v_i$ and rational shifts $s_i$ such that
++
++```math
++ \gamma(v;s)=\max_{t\in\mathbb R}
++ \min_{1\le i\le n}\lVert v_i t+s_i\rVert
++ \lt \frac{1}{n+1}.
++```
++
++Here the norm means distance to the nearest integer. The following values of the maximum are exact **for the displayed configurations**. This proves upper bounds for Zhang's minimum over configurations.
++
++| Runners | Common shift denominator | Maximum | An attaining time | Binding speeds there |
++| --- | --- | --- | --- | --- |
++| 81 | 1000000 | $12151/1000000$ | $939793/2000000$ | 66 and 100 |
++| 84 | 100000000 | $103528213/8800000000$ | $4899687789/17600000000$ | 18 and 158 |
++
++Start with the even speeds up to $2(n+1)$. Following [MV2 of Munim's construction for 79 runners](https://github.com/munimtechnologies/shifted-lonely-runner/tree/194fcdc0fce0aa45a9d18374f7012c4dc49300e3#the-n--79-counterexample), remove 4, 16, 20, 40, 96 and 120 and insert 3, 5, 9, 15 and 45. Make one further substitution.
++
++* At 81 replace 164 by 492.
++* At 84 replace 168 by 588, keeping 170.
++
++Sort the speeds. The shifts in that order are the integers in `shift_num` divided by `shift_den` in the [data](new-covers.json). The 81-runner substitution follows the multiplication at the largest base speed in MV2's 65-runner example. For 84 the substitution uses the penultimate speed. At a time $k/168$ with $k$ odd, $588t$ is half-integral. This is why the search placed the phase of this runner near a half.
++
++## Proof by rational intervals
++
++All the functions have period one. With a trial radius $g$ and a shift $s_i$, runner $i$ covers the intervals
++
++```math
++ \left[\frac{k-s_i-g}{v_i},\,\frac{k-s_i+g}{v_i}\right]
++ \pmod 1,\qquad 0\le k\lt v_i .
++```
++
++Take $g$ from the table. Translate the left endpoints into the unit interval and include the copy one period earlier for any arc wrapping around. In order of left endpoints, start the covered prefix at zero. A left endpoint beyond the prefix means a gap. Otherwise extend the prefix to the farther of its endpoint and the right endpoint of the current interval. The prefix reaches one for both records. At the tabulated time take all fractional parts of $v_i t+s_i$ and their complements. Their minimum equals $g$ in each case. Both $82\cdot12151\lt1000000$ and $85\cdot103528213\lt8800000000$. This proves the claims.
++
++There is a second test of the strict inequality. Write $q=n+1$ and $s_i=b_i/D$. At radius $1/q$ a right endpoint for runner $i$ has the form $a/m$ with
++
++```math
++ a=q(kD-b_i)+D,\qquad m=qv_i D.
++```
++
++Check for some runner $j$ that the least absolute residue of $v_j a+q v_i b_j$ modulo $m$ is less than $v_i D$. Thus the endpoint lies strictly inside another open arc. This succeeds at all 6,915 and 7,511 right endpoints respectively. If the union of the open arcs missed a point, cut the circle there. The farthest right endpoint of the resulting finite family would not lie inside an open arc. This proves coverage, and the continuous minimum attains its maximum on the circle.
++
++The [verifier](check_new_covers.py) checks the inputs, reuses [aadrianvv's rational sweep](verify.py) for the first test, checks attainment, and performs the integer test separately. From the repository root run
++
++```sh
++python3 results/shifted-lonely-runner-counterexamples/check_new_covers.py
++```
++
++## How the shifts were found
++
++Use a nominal phase $a_i$ and let $s_i=a_i-v_i x_i$ with $`|x_i|\le r_i/v_i`$ for some $r_i\le g$. Work on the real line, using periodic copies. The arc about the nominal time $`A=(k-a_i)/v_i`$ moves to
++
++```math
++ [A+x_i-g/v_i,\ A+x_i+g/v_i].
++```
++
++Every such arc contains its nominal time, which we call its anchor. Consider two **consecutive distinct** anchors $a\lt b$. For each speed $v_i$ let $A_i$ be its last anchor at or before $a$, and $B_i$ its first at or after $b$. The gap is covered if and only if **some** pair $i,j$ satisfies
++
++```math
++ x_j-x_i\le A_i-B_j+g(1/v_i+1/v_j). \tag{1}
++```
++
++Indeed, within the gap all intervals anchored on the left cover prefixes, possibly empty, and those anchored on the right cover suffixes. For a given speed its closest anchor on each side gives the farthest reach from that side. Comparing the best two reaches proves the assertion, including the case that a single interval covers the whole gap.
++
++Consequently, it is enough to store one disjunction of difference inequalities per gap in a period. Keep upper bounds on all differences, closing under addition along paths. Discard an alternative if it contradicts a reverse bound. When only one remains, insert it and close the bounds again. Branch on unresolved alternatives. A feasible selection can be realized by shortest-path distances from the vertex representing zero, with the box bounds included as edges both ways. This handles changing choices of adjacent intervals within a phase box. [Blanco, Criado and Santos, Section 5](https://arxiv.org/abs/2603.24784) use interval geometry in phase space. [MV2](https://github.com/munimtechnologies/shifted-lonely-runner/blob/194fcdc0fce0aa45a9d18374f7012c4dc49300e3/lpshift.py) optimizes a fixed covering chain by difference constraints.
++
++I tried boxes around the quarter- and half-period phases from the 79-runner pattern and varied which high speed to replace and its multiplier. The search used floating point. I rounded successful phases to integer numerators and checked the resulting configurations from scratch. The search does not certify any negative conclusion about the other sizes.
+diff --git a/results/shifted-lonely-runner-counterexamples/FORMALIZATION.md b/results/shifted-lonely-runner-counterexamples/FORMALIZATION.md
+index 959698be8..82384ac07 100644
+--- a/results/shifted-lonely-runner-counterexamples/FORMALIZATION.md
++++ b/results/shifted-lonely-runner-counterexamples/FORMALIZATION.md
+@@ -1,8 +1,8 @@
+ # Lean verification of the shifted Lonely Runner counterexamples
+ 
+-**Related earlier work (note added 29 November 2026).** Xavier Callens published exact counterexample certificates for every $`18\le n\le38`$ on Zenodo on 31 October 2026 ([doi:10.5281/zenodo.23842167](https://doi.org/10.5281/zenodo.23842167)) and for $`n=63`$ on 8 November 2026 ([doi:10.5281/zenodo.24051700](https://doi.org/10.5281/zenodo.24051700)). Both came before this result. Cite those notes for those sizes. The sizes $`39\le n\le57`$ were first settled here. MV2 settled $`n=79`$ later ([doi:10.5281/zenodo.24637916](https://doi.org/10.5281/zenodo.24637916)). Statements below that every size from 58 to 94 is open are superseded for 63 and 79.
++**Related earlier work (note added 29 November 2026).** Xavier Callens published exact counterexample certificates for every $`18\le n\le38`$ on Zenodo on 31 October 2026 ([doi:10.5281/zenodo.23842167](https://doi.org/10.5281/zenodo.23842167)) and for $`n=63`$ on 8 November 2026 ([doi:10.5281/zenodo.24051700](https://doi.org/10.5281/zenodo.24051700)). Both came before this result. Cite those notes for those sizes. The sizes $`39\le n\le57`$ were first settled here. MV2 settled $`n=79`$ later ([doi:10.5281/zenodo.24637916](https://doi.org/10.5281/zenodo.24637916)). See the [updated source record](SOURCE-CHECK.md) for later cases.
+ 
+-Lean proves Zhang’s inequality for every integer from 18 through 57. For each size it verifies the exact maximum for the speeds and shifts in the published JSON, including a rational time attaining that maximum. Aadrianvv contributed the configurations for 18–54 and tomdif contributed 55–57. The range 58–94 and Zhang’s question about minimizing configurations remain open. [Certificate data](certificates.json) · [Contributors and search record](PROOF.md) · [Zhang, Question 8.5 and Appendix A](https://arxiv.org/html/2608.13599v3#S8).
++Lean proves Zhang’s inequality for every integer from 18 through 57. For each size it verifies the exact maximum for the speeds and shifts in the published JSON, including a rational time attaining that maximum. Aadrianvv contributed the configurations for 18–54 and tomdif contributed 55–57. The [additional cases](ANCHORS.md) at 81 and 84 lie outside this formalization. [Certificate data](certificates.json) · [Contributors and search record](PROOF.md) · [Zhang, Question 8.5 and Appendix A](https://arxiv.org/html/2608.13599v3#S8).
+ 
+ The endpoint `ShiftedLonelyRunner.zhang_question_8_5` proves
+ 
+diff --git a/results/shifted-lonely-runner-counterexamples/PROOF.md b/results/shifted-lonely-runner-counterexamples/PROOF.md
+index 235a9a4c7..286335be1 100644
+--- a/results/shifted-lonely-runner-counterexamples/PROOF.md
++++ b/results/shifted-lonely-runner-counterexamples/PROOF.md
+@@ -1,6 +1,6 @@
+ # Shifted Lonely Runner: exact counterexample certificates for 18 <= n <= 57
+ 
+-**Related earlier work (note added 29 November 2026).** Xavier Callens published exact counterexample certificates for every $`18\le n\le38`$ on Zenodo on 31 October 2026 ([doi:10.5281/zenodo.23842167](https://doi.org/10.5281/zenodo.23842167)) and for $`n=63`$ on 8 November 2026 ([doi:10.5281/zenodo.24051700](https://doi.org/10.5281/zenodo.24051700)). Both came before this result. Cite those notes for those sizes. The sizes $`39\le n\le57`$ were first settled here. MV2 settled $`n=79`$ later ([doi:10.5281/zenodo.24637916](https://doi.org/10.5281/zenodo.24637916)). Statements below that every size from 58 to 94 is open are superseded for 63 and 79.
++**Related earlier work (note added 29 November 2026).** Xavier Callens published exact counterexample certificates for every $`18\le n\le38`$ on Zenodo on 31 October 2026 ([doi:10.5281/zenodo.23842167](https://doi.org/10.5281/zenodo.23842167)) and for $`n=63`$ on 8 November 2026 ([doi:10.5281/zenodo.24051700](https://doi.org/10.5281/zenodo.24051700)). Both came before this result. Cite those notes for those sizes. The sizes $`39\le n\le57`$ were first settled here. MV2 settled $`n=79`$ later ([doi:10.5281/zenodo.24637916](https://doi.org/10.5281/zenodo.24637916)). See the [updated source record](SOURCE-CHECK.md) for later cases.
+ 
+ **Status.** Lean verifies the forty stated counterexamples and their exact maxima. The mathematical result is unrefereed. [Formalization](FORMALIZATION.md) · [Landing page and scope](README.md) · [Certificates](certificates.json) · [Independent verifier](verify.py).
+ 
+@@ -28,7 +28,7 @@ For every n in {18, 19, ..., 57} there are n distinct positive integer speeds v_
+ 
+ so the shifted Lonely Runner Conjecture fails for n runners, and `Gamma(n) < 1/(n+1)` for these n. For 18 <= n <= 40 the speeds are 1, 2, ..., n. For 41 <= n <= 57 they are other sets of distinct speeds (largest speed 120 to 216), listed in the certificates. The certificates are in [`certificates.json`](certificates.json), with speeds, shifts s_i = shift_num[i]/shift_den and the exact value of gamma. Run `python3 verify.py` in this folder, or `python3 results/shifted-lonely-runner-counterexamples/verify.py` from the repository root (standard library only), to check them. The final run in the original working folder on 22 Nov 2026 printed `SUMMARY: 37 certificates, 37 passed, 0 failed; certified n = [18, ..., 54]` and took 238 s, mostly for the large-speed certificates n >= 41. `python3 verify.py --quick` runs check 2 below for every certificate and check 1 for n <= 24 and n = 41 only, in about 10 s.
+ 
+-Each listed n has an exact counterexample. Nothing is claimed either way for 58 <= n <= 94: no counterexample is known here, and no proof that none exists. Poliakova's construction (arXiv:2609.23952) covers all n >= 95. The search methods below are heuristic (annealing with random restarts). Their failure so far at n = 58 says only that they did not reach it in the time spent; it is no evidence that the conjecture holds there.
++Each listed n has an exact counterexample. The [scope update](SOURCE-CHECK.md) covers later examples between 58 and 94. Poliakova's construction (arXiv:2609.23952) covers all n >= 95. The search methods below are heuristic (annealing with random restarts). Their failure so far at n = 58 says only that they did not reach it in the time spent; it is no evidence that the conjecture holds there.
+ 
+ ## The two verification methods (verify.py runs both)
+ 
+@@ -43,7 +43,7 @@ Adding runners can only decrease min_i ||s_i + v_i t|| at every t, so gamma(v 
+ 
+ - Blanco, Criado, Santos (arXiv:2603.24784, Thm 1.8): counterexamples for 5 <= n <= 17. During the work our verifier reproduced their 1..5 example (gamma = 15/94) and their 6-runner examples (2/15 and 9/67); these examples are not stored in `certificates.json`.
+ - Poliakova (arXiv:2609.23952): counterexamples for all n >= 95. We reproduced her rule exactly at N = 96 (base 2,4,...,192; remove {8,32,192}; {12,24,48,96} at (1+δ)/2, {16,64} at −δ, add {3,9} at 1/4; δ = 1/97). It is an exact cover, so it proves n = 95 with gamma <= 1/97. **The sign convention as stated is correct for ||s_i + v_i t||.** The mirrored choice ((1−δ)/2 with +δ) also works. Mixed signs fail.
+-- Zhang (arXiv:2608.13599v3, Question 8.5, Appendix A): asks about 18 <= n <= 94. This note settles 18..57 only. 58..94 remain open here.
++- Zhang (arXiv:2608.13599v3, Question 8.5, Appendix A): asks about 18 <= n <= 94. This note covers 18..57 only. See the [updated ranges](README.md).
+ 
+ ## How the certificates were found (heuristic; irrelevant to correctness)
+ 
+diff --git a/results/shifted-lonely-runner-counterexamples/README.md b/results/shifted-lonely-runner-counterexamples/README.md
+index d718a4134..a89c46da6 100644
+--- a/results/shifted-lonely-runner-counterexamples/README.md
++++ b/results/shifted-lonely-runner-counterexamples/README.md
+@@ -1,18 +1,18 @@
+-# Zhang's Question 8.5 for 18 ≤ n ≤ 57: shifted lonely runner counterexamples
++# Shifted lonely runner counterexamples at 18–57, 81 and 84
+ 
+ [Catalogue](../../CONTENTS.md) · [Proof and search record](PROOF.md) · [Certificates](certificates.json) · [Exact checks](verify.py) · [Issue #110](https://github.com/1337isnot1337/solved-conjectures/issues/110)
+ 
+-**Related earlier work (note added 29 November 2026).** Xavier Callens published exact counterexample certificates for every $`18\le n\le38`$ on Zenodo on 31 October 2026 ([doi:10.5281/zenodo.23842167](https://doi.org/10.5281/zenodo.23842167)) and for $`n=63`$ on 8 November 2026 ([doi:10.5281/zenodo.24051700](https://doi.org/10.5281/zenodo.24051700)). Both came before this result. Cite those notes for those sizes. The sizes $`39\le n\le57`$ were first settled here. MV2 settled $`n=79`$ later ([doi:10.5281/zenodo.24637916](https://doi.org/10.5281/zenodo.24637916)). Statements below that every size from 58 to 94 is open are superseded for 63 and 79.
++**Related earlier work (note added 29 November 2026).** Xavier Callens published exact counterexample certificates for every $`18\le n\le38`$ on Zenodo on 31 October 2026 ([doi:10.5281/zenodo.23842167](https://doi.org/10.5281/zenodo.23842167)) and for $`n=63`$ on 8 November 2026 ([doi:10.5281/zenodo.24051700](https://doi.org/10.5281/zenodo.24051700)). Both came before this result. Cite those notes for those sizes. The sizes $`39\le n\le57`$ were first settled here. MV2 settled $`n=79`$ later ([doi:10.5281/zenodo.24637916](https://doi.org/10.5281/zenodo.24637916)). See the [updated source record](SOURCE-CHECK.md) for later cases.
+ 
+-**Status:** Computer-assisted partial answer, unrefereed. For every `n` with `18 <= n <= 57` an explicit exact certificate shows that the shifted Lonely Runner Conjecture fails for `n` runners. The range `58 <= n <= 94` stays open.
++**Computer-assisted partial answer.** The [new proof](ANCHORS.md) gives exact counterexamples at 81 and 84 runners, extending the [earlier series](PROOF.md) from 18 to 57. Together with the external examples of Callens, Ma and MV2, the sizes left by the [source check](SOURCE-CHECK.md) are **58–62, 68–78 and 85–94**. The minimizer question remains open. The new cases have no independent review or external refereeing.
+ 
+-**Contributors:** [@aadrianvv](https://github.com/aadrianvv): certificates for 18 ≤ n ≤ 54, verifier and search tools. [@tomdif](https://github.com/tomdif): certificates for n = 55, 56, 57, found with the same search tools (see [PROOF.md](PROOF.md#n--55-56-and-57)).
++**Contributors.** Codex (c5-02) in Cinna Davis’s research session found the 81- and 84-runner examples using MV2’s speed pattern and variable overlaps. [Sources and credit](SOURCE-CHECK.md). [@aadrianvv](https://github.com/aadrianvv): certificates for 18 ≤ n ≤ 54, verifier and search tools. [@tomdif](https://github.com/tomdif): certificates for n = 55, 56, 57, found with the same search tools (see [PROOF.md](PROOF.md#n--55-56-and-57)).
+ 
+ Tomdif’s [PR #660](https://github.com/1337isnot1337/solved-conjectures/pull/660)
+ adds the case `n=57` and strengthens the two certificates in [PR #646](https://github.com/1337isnot1337/solved-conjectures/pull/646).
+ See the [independent rational review](REVIEW.md) for the exact values and attaining times.
+ 
+-**Lean status:** full for the published counterexamples from 18 through 57 runners. Lean proves the exact maximum over all real times and a rational time attaining it in every case. [Formalization and replay](FORMALIZATION.md).
++**Lean status:** partial. Lean verifies the exact maximum and an attaining time for each of the original forty configurations at 18–57. The [new certificates](new-covers.json) at 81 and 84 have [exact Python checks](check_new_covers.py) only. [Earlier formalization and replay](FORMALIZATION.md).
+ 
+ ## Result
+ 
+@@ -25,7 +25,9 @@ For distinct positive integer speeds $`v_1,\ldots,v_n`$ and shifts $`s_1,\ldots,
+ 
+ where $`\|x\|`$ is the distance to the nearest integer. The infimum runs over all configurations with $n$ distinct positive integer speeds and shifts in $`[0,1)`$. Zhang writes a minimum, while the strict counterexample question is equivalent to asking whether any configuration lies below the bound. The shifted Lonely Runner Conjecture predicts $`\gamma(\mathbf v;\mathbf s)\ge1/(n+1)`$ for all speeds and shifts. Blanco, Criado and Santos found counterexamples for $`5\le n\le17`$, and Poliakova for all $`n\ge95`$. Zhang's Question 8.5 asks whether $`\Gamma(n)\lt1/(n+1)`$ for every $`n\ge5`$. After those two papers it was open for $`18\le n\le94`$.
+ 
+-**Theorem (computer-certified).** For every $`n\in\{18,\ldots,57\}`$ the file [`certificates.json`](certificates.json) gives $n$ distinct positive integer speeds and rational shifts with $`\gamma(\mathbf v;\mathbf s)\lt1/(n+1)`$, together with the exact value of $`\gamma`$. Hence $`\Gamma(n)\lt1/(n+1)`$ and the shifted conjecture fails for these $n$.
++**New cases.** At 81 runners the maximum for our configuration is $12151/1000000$, below $1/82$. At 84 it is $103528213/8800000000$, below $1/85$. The [proof](ANCHORS.md) gives attaining times and checks all real times in two ways. The search allows the covering intervals to change their order of overlap while the phases vary.
++
++**Earlier theorem (computer-certified).** For every $`n\in\{18,\ldots,57\}`$ the file [`certificates.json`](certificates.json) gives $n$ distinct positive integer speeds and rational shifts with $`\gamma(\mathbf v;\mathbf s)\lt1/(n+1)`$, together with the exact value of $`\gamma`$. Hence $`\Gamma(n)\lt1/(n+1)`$ and the shifted conjecture fails for these $n$.
+ 
+ For $`18\le n\le40`$ the speeds are $`1,2,\ldots,n`$. For $`41\le n\le57`$ they are other sets of $n$ distinct speeds, with largest speed between 120 and 216. The excess $`1/\gamma-(n+1)`$ ranges from about 0.015 (n = 38) to 0.98 (n = 45); it is 0.607 at n = 55, 0.668 at n = 56 and 0.111 at n = 57.
+ 
+@@ -35,37 +37,49 @@ Primary source: Y. Zhang, *Tight instances of the Lonely Runner Conjecture*, [ar
+ 
+ Please read this section before building on the result.
+ 
+-1. **Only 18 ≤ n ≤ 57 is settled**, each value by one explicit, exactly checked counterexample. Combined with the literature, the shifted conjecture is now known to fail for $`5\le n\le57`$ and for $`n\ge95`$.
+-2. **58 ≤ n ≤ 94 is open.** No counterexample is known for these $n$, and there is no proof that none exists. The searches that produced the certificates are heuristic (simulated annealing with random restarts, followed by a linear-programming polish). The first round stopped at $`n=55`$ after about 25 attempts; a longer run of the same chain later reached $`n=55`$, $`56`$ and $`57`$ (see [PROOF.md](PROOF.md#n--55-56-and-57)). Not having reached $`n=58`$ yet is **not evidence** for the conjecture there; it only says the search did not get there in the time spent. Zhang's question therefore stays open for $`58\le n\le94`$, and so does his second question on the minimisers of $`\Gamma(n)`$, which this package does not address.
++1. **Scope.** These are upper bounds for the infimum over configurations. The exact maxima concern the particular speeds and shifts displayed. The classical question with all starting positions zero is separate.
++2. **Remaining sizes.** A counterexample for each of the 26 sizes above would complete the existence part of Zhang's question. A failed search gives no lower bound. The earlier annealing and linear programming search reached 55, 56 and 57 after multiple restarts ([search record](PROOF.md#n--55-56-and-57)).
+ 3. **For n ≥ 41 the speeds are not 1, …, n.** The shifted conjecture and Zhang's $`\Gamma(n)`$ concern arbitrary sets of $n$ distinct positive integer speeds (Zhang, Appendix A), so these certificates are valid counterexamples. They say nothing about the narrower question whether the consecutive speeds $`1,\ldots,n`$ fail for $`41\le n\le57`$; the searches with consecutive speeds were not pursued beyond $`n=40`$, where they had become slow.
+ 4. **Pointers for whoever continues** (observations, not theorems; details in [PROOF.md](PROOF.md) and [search/NOTES.md](search/NOTES.md)):
+    - *Speed-set pattern for n = 41..54.* The sets are $`1,\ldots,n`$ with numbers having a large prime factor removed (29, 31, 37, 41 and 43 always, when at most $n$; 17, 19, 23, 47 and multiples such as 34, 38, 46 usually; also often 13, 25, 35) and smooth numbers above $n$ added (60 in all 14 sets; 72, 84, 90, 120 in 13; 80, 96 in 12; 54, 108 in most). The largest speed stays far below the allowed $3n$ or $4n$ except at $`n=54`$ (216).
+    - *What worked.* Heat-bath annealing that may also change speeds, run as a warm chain from the certificate for $`n-1`$ plus one new runner, with a beam of several solutions per $n$ near the end.
+    - *What failed.* Superposing certificates at different scales; freezing large speeds at shift 0; structured shift families; truncations and a "remove-top" variant of Poliakova's rule (stuck at exactly $`1/\gamma=n+1`$); set-cover integer programs over structured candidate classes (several proven infeasible, others timed out); exact lattice annealing with SAT repair beyond $`n\approx28`$. Many runs end pinned at exactly $`1/\gamma=n+1`$ by a two-runner obstruction explained in [search/NOTES.md](search/NOTES.md).
+-   - The exhaustive SAT check of Poliakova-type rules in [search/NOTES.md](search/NOTES.md) indicates that rules of her local type with speeds built from the primes 2, 3 (and 5) cannot lower her threshold of 95 within the menus tested. Closing $`58\le n\le94`$ will need either more search with the speed-changing chain or a different construction.
++   - The exhaustive SAT check of Poliakova-type rules in [search/NOTES.md](search/NOTES.md) indicates that rules of her local type with speeds built from the primes 2, 3 (and 5) cannot lower her threshold of 95 within the menus tested. The [later constructions](SOURCE-CHECK.md) use other speed choices and phase adjustments.
+ 5. **Verification.** Lean checks the exact upper bound and an attaining time for each of the forty configurations. The independent Python verifier checks the same data by exact rational arithmetic. [Lean proof and receipt](FORMALIZATION.md).
+ 
+ The [fixed-seed extension theorem](FROZEN_EXTENSION.md) gives the exact optimum for adding one runner to tomdif’s 57-runner certificate. It also bounds how far the old phases must move to make a strict 58-runner counterexample possible.
+ 
+ ## Verification
+ 
+-Run from the repository root with Python 3 and no other dependencies:
++From the repository root, check the new cases with Python 3 and its standard library.
++
++```sh
++python3 results/shifted-lonely-runner-counterexamples/check_new_covers.py
++```
++
++For each configuration the script checks closed arc coverage at its stated maximum, equality at its stated time and strict coverage at every right endpoint for the target radius.
++
++For the earlier forty cases run
+ 
+ ```sh
+ python3 results/shifted-lonely-runner-counterexamples/verify.py --quick   # about 10 seconds; run in CI
+ python3 results/shifted-lonely-runner-counterexamples/verify.py           # full check, about 4 minutes
+ ```
+ 
+-For each certificate the script checks that the speeds are $n$ distinct positive integers, and then uses two independent exact methods:
++For each earlier certificate `verify.py` checks that the speeds are $n$ distinct positive integers, and then uses two independent exact methods:
+ 
+ 1. **Exact $`\gamma`$.** A maximum of $`t\mapsto\min_i\|s_i+v_it\|`$ occurs where $`(v_i+v_j)t+s_i+s_j`$ is an integer for some pair $`i\le j`$. The script evaluates the minimum exactly at all such times and checks that the maximum equals the recorded $`\gamma`$ and is below $`1/(n+1)`$.
+ 2. **Arc cover.** With $`\delta=(\gamma+1/(n+1))/2`$ it checks with exact rationals that the closed arcs on which some runner is within $\delta$ of an integer cover the whole circle. This alone proves $`\gamma\le\delta\lt1/(n+1)`$.
+ 
+ The default (full) mode runs both methods for all 40 certificates. `--quick` runs the arc cover for all 40 certificates, with $\delta$ formed from the recorded $\gamma$ after checking that it is below $`1/(n+1)`$, and the exact $`\gamma`$ only for $`n\le24`$ and $`n=41`$. Since the arc cover is a proof on its own, the quick mode still proves the theorem for every $n$; it skips only the exact recomputation of the recorded $\gamma$ for the other values. Both modes exit non-zero if a check fails or if the certified $n$ are not exactly $`18,\ldots,57`$. The full run ends with `SUMMARY (full): 40 certificates, 40 passed, 0 failed`.
+ 
+-## Files
++## Files for the original series
+ 
+ - [`PROOF.md`](PROOF.md): statement, correctness argument for both checks, relation to the literature, how the certificates were found, and the methods that failed.
+ - [`certificates.json`](certificates.json): one certificate per $n$, with `n`, `speeds`, `shift_den`, `shift_num` (shift $`s_i=`$ `shift_num[i]/shift_den`) and the exact `gamma` as a fraction string.
+ - [`verify.py`](verify.py): the exact verifier (standard library only).
+ - [`search/`](search/): the heuristic search tools. They are **not needed to check the result**. See [search/README.md](search/README.md).
++
++## Citation
++
++If you use these results, please cite [Cinna Davis](https://itsdavis.com/) and the [specific proof](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/shifted-lonely-runner-counterexamples/) or [original source](SOURCE-CHECK.md) you relied on. Credit the authors of each construction. For author context, you can link Cinna Davis’s [GitHub](https://github.com/1337isnot1337) and [X (Twitter)](https://x.com/1337isnot1337) profiles.
+diff --git a/results/shifted-lonely-runner-counterexamples/SOURCE-CHECK.md b/results/shifted-lonely-runner-counterexamples/SOURCE-CHECK.md
+new file mode 100644
+index 000000000..92a1e85c4
+--- /dev/null
++++ b/results/shifted-lonely-runner-counterexamples/SOURCE-CHECK.md
+@@ -0,0 +1,40 @@
++# Source and check record for the two shifted covers
++
++**12 December 2026.** [Proof](ANCHORS.md) · [Explicit witnesses](new-covers.json) · [Verifier](check_new_covers.py) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/110)
++
++Computer-assisted partial answer by Codex (c5-02) in Cinna Davis's research session. No independent mathematical review, external refereeing or Lean verification of the new witnesses. No new solved-conjecture count.
++
++## Target and earlier work
++
++[Yuhan Zhang v3, Question 8.5 and Appendix A](https://arxiv.org/abs/2608.13599v3) asks first whether $`\Gamma(n)\lt1/(n+1)`$ for every $n\ge5$, with arbitrary shifts and **distinct positive integer** speeds, and separately for minimizers. Our claims concern existence at two sizes. Neither optimality nor a consequence for the classical zero-phase problem follows.
++
++* [Blanco, Criado and Santos](https://arxiv.org/abs/2603.24784) cover 5 through 17. [Daria Poliakova, Theorem 2](https://arxiv.org/abs/2609.23952) covers every size from 95 and provides the local replacement method.
++* [Xavier Callens](https://doi.org/10.5281/zenodo.23842167) first exhibited 18 through 38, with [63](https://doi.org/10.5281/zenodo.24051700) in a separate note. In this collection [aadrianvv](https://github.com/1337isnot1337/solved-conjectures/pull/243) contributed the configurations for 18 through 54, search tools and verifier. [tomdif](https://github.com/1337isnot1337/solved-conjectures/pull/660) supplied the configurations through 57. Their verification record is separate. The [one-runner extension bound](FROZEN_EXTENSION.md) fixes an existing configuration.
++* [Zehao Ma](https://doi.org/10.5281/zenodo.25010443) found 64 and 66. [MV2 of Munim, Inc.](https://github.com/munimtechnologies/shifted-lonely-runner/tree/194fcdc0fce0aa45a9d18374f7012c4dc49300e3) found 65, 67, 79, 80, 82 and 83. The speed changes here build on MV2's 79-runner pattern and their change of the largest speed in Ma's family. The phases are new. Credit to each source for its own construction. The deposits for 63, 64 and 66 and the MV2 data give [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
++* The first [81-runner data](https://github.com/1337isnot1337/solved-conjectures/issues/110#issuecomment-7653593392) passed at radius $100000/8200009$. We use the [improved phases](https://github.com/1337isnot1337/solved-conjectures/issues/110#issuecomment-7653632827). The [84-runner data](https://github.com/1337isnot1337/solved-conjectures/issues/110#issuecomment-7653645030) change the speed just below the highest base speed. The first case was posted at 14:49 UTC and the second at 14:53 UTC.
++
++## Checks
++
++For each new record I tested closed coverage at its stated maximum using rational arithmetic, evaluated all distances at a time attaining it, and used integer arithmetic to check all right endpoints at the target radius. These checks run without the search software. They test all times by the two interval arguments in the [proof](ANCHORS.md#proof-by-rational-intervals). The first certificate at 81, superseded by the stronger one, also passed these tests.
++
++I applied the same tests on homelab to the original Callens, Ma and MV2 data for the nine earlier cases beyond 57. For Callens I read `cert_n063.json` in the deposited archive. For Ma I read the two integer numerator arrays. For MV2 I used the six `cover_nNNN.json` files at the pinned commit. The Callens archive and Ma JSON downloads matched the respective Zenodo checksums. These are reproduction checks on other authors' results.
++
++| Runners | Right endpoints | Maximum | Attaining time |
++| --- | --- | --- | --- |
++| 63 | 3961 | 66/4225 | 33/4225 |
++| 64 | 4166 | 10213/670000 | 579959/1340000 |
++| 65 | 4562 | 101012741/6700000000 | 237426151/1675000000 |
++| 66 | 4432 | 10131/680000 | 629821/1360000 |
++| 67 | 4772 | 23870157/1625000000 | 548460323/13000000000 |
++| 79 | 6261 | 82/6561 | 6479/13122 |
++| 80 | 6423 | 100670697/8200000000 | 6101723241/16400000000 |
++| 82 | 6753 | 50821519/4250000000 | 3983700227/17000000000 |
++| 83 | 6921 | 25179479/2125000000 | 7199377297/17000000000 |
++
++## Bounded priority search
++
++The [initial screen](https://github.com/1337isnot1337/solved-conjectures/issues/110#issuecomment-7653369992) compared both branches, open and closed issues and PRs, the fixed-configuration extensions and earlier local searches. I rechecked the MV2 history through `194fcdc0f`, issue activity, main `c568ea65d` and research `2c0000495`. Searches used authors, identifiers, shifted runners, counterexamples, covering radii and individual sizes. I checked the source papers, subsequent arXiv papers, Zenodo and DataCite records including Figshare, ResearchGate and Valency, Crossref, available citation data, public repositories and releases, and the other [project venues](../../docs/prior-art-venues.md) as recorded in the issue. The [aiXiv registry](https://aixiv.online/problems/shifted-lonely-runner-conjecture) marks the original universal inequality as disproved. That requires only one counterexample.
++
++Before publication I compared main `830dca49c` and research `7bc42f77d` with the tracking issue, the full MV2 commit list since the initial screen, repository and issue searches, the source identifiers and venue queries. The only new exact matches in this collection were the [research checkpoint](https://github.com/1337isnot1337/solved-conjectures/commit/5404dd8ccedd5aa6725565768712ad200c594fda) and associated reports. The 18–57 configurations, the fixed 57-runner extension problem and the [one-deletion question](../zhang-deletion-values/README.md) have different statements.
++
++OpenAlex citation lists and some Semantic Scholar requests were rate limited. The screen cannot establish priority over unindexed work. I found no earlier solution for either new size. The remaining sizes in this record are 58–62, 68–78 and 85–94.
+diff --git a/results/shifted-lonely-runner-counterexamples/check_new_covers.py b/results/shifted-lonely-runner-counterexamples/check_new_covers.py
+new file mode 100644
+index 000000000..02073fa71
+--- /dev/null
++++ b/results/shifted-lonely-runner-counterexamples/check_new_covers.py
+@@ -0,0 +1,50 @@
++"""Check the new shifted covers using exact interval, attainment and endpoint tests."""
++from fractions import Fraction
++import json
++from pathlib import Path
++import runpy
++
++HERE = Path(__file__).resolve().parent
++covers = runpy.run_path(str(HERE / "verify.py"))["covers"]
++
++
++def require(test, message):
++    if not test:
++        raise ValueError(message)
++
++
++def check(row):
++    n, speeds, nums, den = (row[key] for key in ("n", "speeds", "shift_num", "shift_den"))
++    require(all(type(x) is int for x in (n, den, *speeds, *nums)), "noninteger input")
++    require(len(set(speeds)) == len(speeds) == n == len(nums), "count or duplicate")
++    require(min(speeds) > 0 and all(0 <= b < den for b in nums), "speed or shift")
++    g, t = Fraction(row["gamma"]), Fraction(row["time"])
++    require(0 < g < Fraction(1, n + 1) and 0 <= t < 1, "radius or time")
++
++    shifts = [Fraction(b, den) for b in nums]
++    require(covers(speeds, shifts, g), "closed intervals leave a gap")
++    residues = [(v*t + s) % 1 for v, s in zip(speeds, shifts)]
++    require(min(min(r, 1-r) for r in residues) == g, "attainment")
++
++    # At a right endpoint t = a / m of runner v at radius 1/(n+1),
++    # find a runner strictly inside its arc using integer arithmetic.
++    q = n + 1
++    pairs = list(zip(speeds, nums))
++    for v, b in pairs:
++        m = q * v * den
++        for k in range(v):
++            a = q * (k * den - b) + den
++            for w, c in pairs:
++                r = (w*a + q*v*c) % m
++                if min(r, m-r) < v * den:
++                    break
++            else:
++                raise ValueError(f"uncovered endpoint at speed {v}, lift {k}")
++    print(f"n={n}, maximum {g} at {t}, {sum(speeds)} right endpoints covered")
++
++
++if __name__ == "__main__":
++    records = json.loads((HERE / "new-covers.json").read_text())
++    require([row["n"] for row in records] == [81, 84], "unexpected runner counts")
++    for record in records:
++        check(record)
+diff --git a/results/shifted-lonely-runner-counterexamples/new-covers.json b/results/shifted-lonely-runner-counterexamples/new-covers.json
+new file mode 100644
+index 000000000..68d29760b
+--- /dev/null
++++ b/results/shifted-lonely-runner-counterexamples/new-covers.json
+@@ -0,0 +1,4 @@
++[
++  {"n": 81, "speeds": [2, 3, 5, 6, 8, 9, 10, 12, 14, 15, 18, 22, 24, 26, 28, 30, 32, 34, 36, 38, 42, 44, 45, 46, 48, 50, 52, 54, 56, 58, 60, 62, 64, 66, 68, 70, 72, 74, 76, 78, 80, 82, 84, 86, 88, 90, 92, 94, 98, 100, 102, 104, 106, 108, 110, 112, 114, 116, 118, 122, 124, 126, 128, 130, 132, 134, 136, 138, 140, 142, 144, 146, 148, 150, 152, 154, 156, 158, 160, 162, 492], "shift_den": 1000000, "shift_num": [0, 254878, 254470, 0, 984146, 250000, 10, 506149, 125, 249989, 122, 287, 506233, 215, 999978, 243, 982317, 999804, 999849, 41, 999960, 55, 249425, 57, 505517, 178, 999882, 999931, 999787, 999638, 505903, 999240, 998869, 998982, 998588, 999462, 998729, 998540, 998413, 998377, 987815, 998294, 998252, 997882, 998169, 998121, 998159, 998341, 997965, 998199, 997932, 998590, 998035, 999034, 999278, 999541, 999415, 128, 420, 151, 156, 62, 322, 999928, 999739, 998973, 1100, 999890, 1489, 807, 1878, 1724, 1231, 1855, 1465, 2603, 1851, 3009, 7814, 1630, 999645], "gamma": "12151/1000000", "time": "939793/2000000"},
++  {"n": 84, "speeds": [2, 3, 5, 6, 8, 9, 10, 12, 14, 15, 18, 22, 24, 26, 28, 30, 32, 34, 36, 38, 42, 44, 45, 46, 48, 50, 52, 54, 56, 58, 60, 62, 64, 66, 68, 70, 72, 74, 76, 78, 80, 82, 84, 86, 88, 90, 92, 94, 98, 100, 102, 104, 106, 108, 110, 112, 114, 116, 118, 122, 124, 126, 128, 130, 132, 134, 136, 138, 140, 142, 144, 146, 148, 150, 152, 154, 156, 158, 160, 162, 164, 166, 170, 588], "shift_den": 100000000, "shift_num": [0, 25470588, 25737737, 16838, 98420567, 25009004, 10004, 50588235, 27833, 25176713, 72024, 46531, 50636707, 49580, 0, 30012, 98294120, 43139, 0, 62911, 55653, 58303, 25039488, 11968, 50581003, 35515, 36935, 67306, 49141, 49675, 50652979, 36076, 38233, 6139, 6325, 99967611, 6697, 34457, 12741, 99967306, 98942696, 99988133, 99937995, 8961, 99992884, 19043, 99986686, 99930614, 99961946, 99989169, 99985903, 99986952, 9860, 99968776, 10232, 10418, 57111, 42216, 103548, 86656, 138287, 31138, 127894, 156663, 179243, 177559, 219586, 201516, 251132, 110902, 300272, 153899, 208961, 317258, 321488, 544078, 367682, 240187, 958279, 241356, 368882, 465861, 275504, 50588235], "gamma": "103528213/8800000000", "time": "4899687789/17600000000"}
++]
+diff --git a/scripts/build_site.py b/scripts/build_site.py
+index e41d7a3ae..3cb73e585 100644
+--- a/scripts/build_site.py
++++ b/scripts/build_site.py
+@@ -431,7 +431,7 @@ STATUS_LABEL_SLUGS = {
+     "Hadamard order-2396 partial results": "hadamard-2396",
+     "Lonely-runner two insertions": "lonely-runner-two-insertions",
+     "Zhang's Question 8.4: deletion values of the lonely runner": "zhang-deletion-values",
+-    "Zhang's Question 8.5 for 18 ≤ n ≤ 57: shifted lonely runner counterexamples": "shifted-lonely-runner-counterexamples",
++    "Shifted lonely runner counterexamples at 18–57, 81 and 84": "shifted-lonely-runner-counterexamples",
+     "Erdős–Gyárfás abelian covers": "erdos-gyarfas-abelian-covers",
+     "Erdős 607 line sizes": "erdos-607-line-sizes",
+     "Growing rectangles": "rectangle-partition-asymptotics",
+diff --git a/site/search-aliases.json b/site/search-aliases.json
+index d6f7da0b5..58e6c17c8 100644
+--- a/site/search-aliases.json
++++ b/site/search-aliases.json
+@@ -683,7 +683,9 @@
+     "lonely runners with starting positions",
+     "Zhang Question 8.5",
+     "Blanco Criado Santos counterexamples",
+-    "Poliakova shifted runners"
++    "Poliakova shifted runners",
++    "Callens Zehao Ma MV2",
++    "81 and 84 shifted runner covers"
+   ],
+   "six-speed-spectrum": [
+     "6 speed loneliness spectrum",

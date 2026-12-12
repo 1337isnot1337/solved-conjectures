@@ -1,0 +1,645 @@
+diff --git a/research/erdos-triangle-free-bipartization/REVIEW-INDEX.md b/research/erdos-triangle-free-bipartization/REVIEW-INDEX.md
+index 2c9ae8eb5..57beccfc5 100644
+--- a/research/erdos-triangle-free-bipartization/REVIEW-INDEX.md
++++ b/research/erdos-triangle-free-bipartization/REVIEW-INDEX.md
+@@ -1,6 +1,6 @@
+ # Erdős's triangle-free bipartization conjecture
+ 
+-This is the research index for [Erdős Problem 23](https://www.erdosproblems.com/23) and [coordination issue #1097](https://github.com/1337isnot1337/solved-conjectures/issues/1097). The task is the full all-order theorem: every triangle-free graph of order N admits a cut missing at most N²/25 edges. No full resolution is claimed. The [Vega partial theorem was independently reviewed and published on main](https://github.com/1337isnot1337/solved-conjectures/pull/1106). The remaining notes are research material, not an entry under solved conjectures.
++This is the research index for [Erdős Problem 23](https://www.erdosproblems.com/23) and [coordination issue #1097](https://github.com/1337isnot1337/solved-conjectures/issues/1097). The task is the full all-order theorem: every triangle-free graph of order N admits a cut missing at most N²/25 edges. No full resolution is claimed. The [Vega partial theorem was independently reviewed and published on main](https://github.com/1337isnot1337/solved-conjectures/pull/1106). The [three-colourable case](THREE-COLOURS.md) now has a proof with an exact six-draw certificate. Both results are partial for the unrestricted conjecture.
+ 
+ ## Prior-resolution check
+ 
+@@ -16,6 +16,7 @@ The product-weighted formulation is equivalent to the full finite statement by r
+ 
+ | Scope | Proof | What to check |
+ | --- | --- | --- |
++| Every three-colourable triangle-free graph with arbitrary product weights | [THREE-COLOURS.md](THREE-COLOURS.md), [moments](THREE-COLOUR-IMBALANCE-MOMENTS.md) | [Exact checker](check_three_colours.py) over all 307 six-draw orbits, [audit](THREE-COLOUR-AUDIT.md). This subsumes the three-colour hypotheses below. |
+ | All circular chromatic number below three, including unbounded Andrásfai templates and preimages | [CIRCULAR-THREE.md](CIRCULAR-THREE.md) | Median split of an acyclic cyclic orientation, the sign rotation, and the density normalization. |
+ | All four Vega families and their arbitrary edge-deleted preimages, even with an acyclic three-colour core more general than the classical templates | [VEGA-TEMPLATES.md](VEGA-TEMPLATES.md) | Edge-weight capacity bounds, the two mirrored crown cuts, and the strict .0399 middle-band margin. |
+ | All triangle-free induced-six-path-free graphs and their homomorphic preimages | [INDUCED-PATH-FREE.md](INDUCED-PATH-FREE.md) | The published structural theorem, homogeneous-pair folding, and the weight-stationarity reduction uniform in the size of the climbable template. |
+diff --git a/research/erdos-triangle-free-bipartization/THREE-COLOUR-AUDIT.md b/research/erdos-triangle-free-bipartization/THREE-COLOUR-AUDIT.md
+new file mode 100644
+index 000000000..df035ae12
+--- /dev/null
++++ b/research/erdos-triangle-free-bipartization/THREE-COLOUR-AUDIT.md
+@@ -0,0 +1,25 @@
++# Three-colour theorem — source and verification record
++
++## Scope checked on 12 December 2026
++
++[Erdős Problem 23](https://www.erdosproblems.com/23) asks for every triangle-free graph. See [Erdős, Faudree, Pach and Spencer (1988), p. 87, immediately after Theorem 2](https://old.renyi.hu/~p_erdos/1988-12.pdf#page=2). The [new theorem](THREE-COLOURS.md) gives the exact best constant on the entire three-colourable class with arbitrary product weights, including the balanced pentagon extremizer. In particular the unresolved range for a counterexample now requires chromatic number at least four. This is a partial result on the original conjecture.
++
++The proof imports [Balogh, Clemen and Lidický, Theorem 2(b), arXiv:2103.14179v1](https://arxiv.org/pdf/2103.14179#page=2) for the dense tail. Their statement uses the fraction of all unordered pairs, and holds for sufficiently large graphs. The proof gives the required passage to weights explicitly. We use the published result as a theorem, without repeating the authors' flag computation. Rooted cut tests and conditional squares have precedents in that paper and the flag algebra literature. The new work here is the [switching moment argument](THREE-COLOUR-IMBALANCE-MOMENTS.md) and its combination with coloured cuts and squares in a strict six-draw certificate. The first-order optimum-cut argument is also in the [earlier research on induced optima](https://github.com/1337isnot1337/solved-conjectures/blob/233024dd5f8f5ea685c682c736230a87372614a8/research/erdos-triangle-free-bipartization/INDUCED-OPTIMUM-BALANCE.md).
++
++### Overlap and priority
++
++- [Issue 1097](https://github.com/1337isnot1337/solved-conjectures/issues/1097) tracks the unrestricted problem. The [Vega theorem](https://github.com/1337isnot1337/solved-conjectures/pull/1106) is a separate template result. [Heinig's Conjecture 6](https://github.com/1337isnot1337/solved-conjectures/issues/1099) concerns homomorphisms into Andrásfai graphs. The present argument covers their three-colourable preimages without a template hypothesis. The [earlier research index](https://github.com/1337isnot1337/solved-conjectures/blob/233024dd5f8f5ea685c682c736230a87372614a8/research/erdos-triangle-free-bipartization/REVIEW-INDEX.md) includes circular, equitable and approximately row-balanced cases. They do not cover arbitrary three-colourings.
++- [Sorbalo, certXiv 2612.00021 v3](https://certxiv.org/pdf/certxiv%3A2612.00021.pdf) gives reductions and necessary conditions for a balanced three-colour residual, leaving that residual open. [Xiang, 7 December 2026](https://hexagonmath.org/pdf/2612.00911v1) gives obstructions to several methods and a numerical benchmark. [Li's five-set studies](https://doi.org/10.5281/zenodo.22894110) and the [weighted circulant and pentagon certificates](https://doi.org/10.5281/zenodo.23987646) give restricted evidence or sufficient conditions.
++- [Ferudun v2](https://arxiv.org/abs/2606.28041v2) withdrew the order-ten certificate. A separate August candidate has a [negative implemented row on an in-band bipartite example](https://github.com/1337isnot1337/solved-conjectures/blob/0871dfddddd5adfa51c208d000e79470a5e15e1e/research/erdos-23-bipartization/HORN-WITNESS.md). Neither certificate enters this proof.
++
++The bounded search included the graph order and $N^2/25$ formulations, Max Cut, edge bipartization and bipartification, tripartite, three-colourable and spelling variants, the authors, identifiers and statement numbers. Both repository branches, issues and PRs were checked, including the earlier results above. External checks included the [problem forum](https://www.erdosproblems.com/forum/thread/23), [OEIS A389646](https://oeis.org/A389646), the problem wiki, author sites, arXiv, the Semantic Scholar citation lists for the 1988 paper and Balogh–Clemen–Lidický (89 and 11 titles, 43 and 10 available abstracts), and DataCite including Zenodo, figshare, ResearchGate and Valency Hub. The registry and repository checks included Omega, Principia, `formal-conjectures`, Mathlib, personal proof repositories, `open-math-agents`, `ai-math-results`, Hexagon, Palomar, Justin Sun Prize submissions, OpenAI Math, MathDiscoveries, the graph-theory-AI collections, `open-problems-catalog`, `count-ex-machina`, Erdős Problem a Day and aiXiv. Indexed searches included social posts and solved-problem lists. OpenAlex rate-limited citation requests, the Ulam PDF route returned 404, and indexing, snapshots and abstract coverage are incomplete. No earlier proof of the unrestricted or entire three-colourable case was identified. Priority remains subject to correction.
++
++## Checking the proof
++
++Read the two arguments, then run `python3 check_three_colours.py` beside [the data](three_colours.json). The [checker](check_three_colours.py) needs only the Python standard library. Do not enable optimized mode. The finite check is essential and uses no floating point. A numerical semidefinite search suggested the rows, which were rounded to integer vectors and checked anew after collecting repeated cuts. The proof depends only on the displayed inequalities and the integer data.
++
++- Three weight vectors on all 4,096 tripartite edge subsets with class sizes 2, 2, 2 gave 12,288 exact controls for the two switching inequalities, with four parameter pairs for the fourth-moment estimate. A balanced pentagon control exposed a factor-of-two error in an exploratory expansion. The corrected term is $`-BP`$ in the estimator for $J$, since each link occurs in two orientations. The main proof expands this explicitly.
++- The verifier enumerated 622,995 labelled states in 307 orbits. Largest average $`-16135989855478977257/16204387500`$. The [data](three_colours.json) SHA-256 is `d9d77c8e8fec005eac8d650d1391a851f63be984267cb2d677dffbe36cd5d4ba`.
++- In a separate author check on homelab, the alternative enumeration grew all triangle-free masks by adding vertices with independent neighbourhoods, intersected with every proper colour string, and generated the equivalence classes by adjacent swaps. It evaluated directed colour pairs, used cyclic signs for the degree differences and contracted the square rows individually. All 307 sorted reduced fractions agreed exactly with the standalone verifier. Their SHA-256 in increasing numerical order, one fraction per line with LF including the last, is `1496b99630b17d3c5c8c7649161c3bf47b61f59a4b917c77acdc436c8c971ca8` using Python `str(Fraction)`.
++
++These are author checks. There is no independent mathematical review, external refereeing or Lean verification of this supplement. The [temporary owner exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies. The earlier independent review of the Vega theorem covers that theorem alone.
+diff --git a/research/erdos-triangle-free-bipartization/THREE-COLOUR-IMBALANCE-MOMENTS.md b/research/erdos-triangle-free-bipartization/THREE-COLOUR-IMBALANCE-MOMENTS.md
+index 10bf8cb40..1bf6849d7 100644
+--- a/research/erdos-triangle-free-bipartization/THREE-COLOUR-IMBALANCE-MOMENTS.md
++++ b/research/erdos-triangle-free-bipartization/THREE-COLOUR-IMBALANCE-MOMENTS.md
+@@ -66,6 +66,6 @@ With $v=1$ and $H>0$, optimizing (2) gives $Q\ge V^3/(4H^2)$, also obtainable fr
+  (3s^2-L^2)V \le 2s^3(1+\lambda)H+
+  \frac{4s^3(1-\lambda)}{t^2}J.
+ ```
+-One can substitute $B=1/25$ in a search for a counterexample. The estimates restrict the distribution of the directional error. They leave open whether any properly three-coloured triangle-free graph violates the target, as well as the unrestricted question.
++One can substitute $B=1/25$ in a search for a counterexample. The estimates restrict the distribution of the directional error. Combined with [a six-draw certificate](THREE-COLOURS.md), they give the sharp cut bound for all three-colourable triangle-free graphs. The unrestricted question remains open.
+ 
+ [Coordination and checks](https://github.com/1337isnot1337/solved-conjectures/issues/1097). Author argument only, no independent review or Lean verification.
+diff --git a/research/erdos-triangle-free-bipartization/THREE-COLOURS.md b/research/erdos-triangle-free-bipartization/THREE-COLOURS.md
+new file mode 100644
+index 000000000..3cdb9ffef
+--- /dev/null
++++ b/research/erdos-triangle-free-bipartization/THREE-COLOURS.md
+@@ -0,0 +1,114 @@
++# A sharp cut in every three-colourable triangle-free graph
++
++**Theorem.** Let $G$ be a finite simple triangle-free graph admitting a proper colouring with at most three colours. Give the vertices nonnegative masses $w_x$ with sum $M$. Some bipartition misses edges of total weight at most $`M^2/25`$, each edge $xy$ having weight $w_xw_y$. In particular one can make any such $N$-vertex graph bipartite by removing at most $`\lfloor N^2/25\rfloor`$ edges.
++
++This proves the three-colourable case of [Erdős Problem 23](https://www.erdosproblems.com/23). No class-size, degree or density conditions enter the statement. For sharpness take an equally weighted five-cycle. Any cut misses at least one edge and alternating around a path of four edges misses just one. For ordinary graphs the same ratio occurs on balanced blow-ups. The unrestricted problem remains open.
++
++The proof uses a published density bound and a finite certificate. The key extra information in the colouring is that a vertex has just two possible neighbour colours. Switching vertices between sides of a cut then controls the second and fourth moments of the difference in the two degrees. Six independent samples suffice to combine those estimates with cuts determined by four roots and conditional squares.
++
++- [Switching inequalities and proof](THREE-COLOUR-IMBALANCE-MOMENTS.md)
++- [Integer certificate](three_colours.json) and [standalone checker](check_three_colours.py)
++- [Sources, checks and scope](THREE-COLOUR-AUDIT.md)
++
++## Constraints at a smallest counterexample
++
++Drop zero masses and normalize to $M=1$, the zero-total case being immediate. Put $B=1/25$. Write $W(x,y)$ for the adjacency indicator with $W(x,x)=0$, $d(x)$ for weighted degree and $p$ for twice the edge mass. The cost of a cut counts unordered edges with both ends on the same side. Write $\beta$ for minimum cost.
++
++Suppose $\beta>B$. Among all such examples take one of smallest order. Keeping that graph and a proper colouring fixed, maximize $\beta$ over the closed simplex of weights. This maximum exists by continuity of the minimum of finitely many quadratic functions. All coordinates are positive by minimality.
++
++There is a probability law on optimal cuts for which the expected monochromatic degree at each vertex is $2\beta$. Indeed the gradient of each cut cost is its vector of monochromatic degrees. Project the gradients of the active cuts onto the subspace of vectors with coordinate sum zero. Their convex hull contains zero. Otherwise strict separation gives a feasible direction increasing all active costs to first order, and the finitely many inactive costs start strictly higher. The resulting increase of $\beta$ contradicts maximality. The convex combination with zero projection gives a constant vector. Taking its scalar product with the mass vector gives $2\beta$, since every missed edge is counted twice.
++
++Flipping a single vertex in an optimal cut shows its monochromatic degree is at most half its degree. Also, in an independent set the sum of mass times monochromatic degree counts each missed edge at most once. Averaging both facts gives
++```math
++ d(x)\ge 4\beta>4B,\qquad
++ 2\beta\,w(I)\le\beta\quad\text{for every independent set } I.
++```
++In particular every colour class has mass at most $1/2$, and so does every neighbourhood by triangle-freeness. Write $e_{ij}$ for unordered edge mass joining the classes $i,j$. Putting those two classes together opposite the third gives $e_{ij}\ge\beta$ for each pair.
++
++Finally $p\le8/25$. In fact [Balogh, Clemen and Lidický, Theorem 2(b)](https://arxiv.org/pdf/2103.14179#page=2) give the desired bound for all sufficiently large triangle-free graphs with at least $`0.3197\binom{n}{2}`$ edges. If $p\ge8/25$, approximate the weights by positive rationals preserving $p>0.3197$ and $\beta>B$. Replace each vertex by an independent class of proportional size, making the indicated pairs complete. Arbitrarily large such blow-ups exist. Their edge counts are $pn^2/2$ for the rational weights. Their normalized minimum costs are exactly the weighted minimum. Cuts constant on classes give one direction. For the other, given any cut of the blow-up, choose one representative from each class independently and uniformly. The expected cost on the weighted graph is the cut cost divided by $n^2$. This contradicts the cited theorem.
++
++## What is averaged
++
++Draw six vertices independently with replacement, numbered 0 through 5, and independently apply one uniform permutation to the three colour names. Write $c_i$ for the resulting colours in $`\{0,1,2\}`$ and $W_{ij}$ for sampled adjacencies. The distribution is invariant under all permutations of the positions and of the colour names. A repeated vertex causes no loop or improper edge. In proving expectation inequalities below we can first fix the permutation of the colours.
++
++The certificate defines a score on the labelled coloured graph on these positions. Each of the next three groups of summands has nonnegative expectation under the counterexample assumptions. The checker will find a strictly negative mean on every orbit, a contradiction.
++
++### Switching moments
++
++Use $H,J,V,Q,D$ as in the [switching proof](THREE-COLOUR-IMBALANCE-MOMENTS.md), with $h_{ij}=e_{ij}-B$ and $a_i$ the mass of class $A_i$. Define the following sample variables, where brackets denote indicators.
++```math
++\begin{aligned}
++ P &= W_{01},\qquad R=[c_0=c_2][c_1=c_3],\qquad L=P W_{23} R,
++ \\ T &= P W_{02}(2[c_1=c_2]-1),
++ \\ U &= T W_{03} W_{04}(2[c_3=c_4]-1),
++ \\ \widehat H &= P/2-3B,\qquad
++ \widehat J = L/2-BP+3B^2.
++\end{aligned}
++```
++The two orientations of each link give $`\mathbb E L=2\sum_{i\lt j}e_{ij}^2`$ and $`\mathbb E(PR)=2\sum_{i\lt j}a_i a_j e_{ij}`$. Thus the hatted variables have means $H,J$. Conditional on vertex 0, each pair of neighbours in the formula for $U$ contributes the square of the difference of the two neighbour-colour masses, with non-neighbours contributing zero. Hence $T,U$ have means $V,Q$ and $`\mathbb E(T[c_0=c_3])=\sum_i a_i\int_{A_i}D^2`$.
++
++The field `second` multiplies
++```math
++ W_{45}\left(\frac{PR-B[c_0\ne c_1]}{2}
++         +2\widehat J-T[c_0=c_3]\right).
++```
++The mean of the parenthesis is the slack in (1) of the switching proof. The extra factor is independent and nonnegative. For each `fourth` entry $[i,k,m]$, set $v=i/10$, $s=k/50$, $\lambda=v^3$ and $`t=2s(1+v+v^2)/(3(1+v))`$. Add
++```math
++ m\left((1+\lambda)\widehat H+
++ \frac{2(1-\lambda)}{t^2}\widehat J
++ -\frac{3T}{2s}+\frac{U}{2s^3}\right).
++```
++This uses (2) of the switching proof. Only $v=1/2$ and $s=18/50,19/50$ occur.
++
++### Cuts from four roots
++
++Fix the first four draws. An entry in `cuts` applies only if their ordered graph and colours have its specified code. It assigns a sign $f(x)$ in $`\{-1,0,1\}`$ using only the colour of $x$ and its adjacencies to the four roots. Put $f_i=f(x_i)$. Add the entry's nonnegative weight times
++```math
++ [ (f_4,f_5)\ne(0,0) ]\big(W_{45}(1+f_4 f_5)-4B\big).
++```
++To see why, leave the zero set of mass $z$ unassigned. If $z=1$ the expression vanishes. Otherwise by minimality there is a cut on this smaller induced subgraph costing at most $Bz^2$ in the original weights, also true for the empty set. Orient it by a fair coin relative to the two prescribed sides. Every edge with exactly one unassigned end is missed with probability one half. Thus
++```math
++ \beta\le Bz^2+\frac14\mathbb E\left[
++ [(f_4,f_5)\ne(0,0)] W_{45}(1+f_4f_5)
++ \,\middle|\, x_0,\ldots,x_3\right].
++```
++The indicator has conditional mean $1-z^2$. This proves nonnegativity of the conditional score. There are 26 ordinary cut rules and one using the residual set.
++
++### Conditional squares
++
++Fix the first $r$ roots. A row of a `squares` block specifies an integer function of the colours and induced graph of those roots extended by $k$ further draws. Use it on the next $k$ positions and again on the following $k$ positions. Multiply the values and restrict to the specified ordered root code. Conditional on the actual roots the extensions are independent and identically distributed. The product has conditional mean equal to a square. Sum over all rows. The checker evaluates this sum as a dot product of the corresponding columns.
++
++Multiply by the factor in the table. Each uses only the roots and spare draws, so its conditional mean multiplies the squared mean. Nonnegativity follows from the constraints above.
++
++| Tag | Root count $r$ | Extension size $k$ | Factor |
++| --- | --- | --- | --- |
++| `1` | 0, 2, 4 | $(6-r)/2$ | $1$ |
++| `density` | 0, 2 | $(4-r)/2$ | $8/25-W_{45}$ |
++| `pair` followed by $i$ | 0 | 2 | $`W_{45}[c_4\ne i][c_5\ne i]-2B`$ |
++| `class` | 1 | 2 | $`1/2-[c_5=0]`$ |
++| `max` | 1 | 2 | $1/2-W_{05}$ |
++| `min` | 1 | 2 | $W_{05}-4B$ |
++
++In the pair row the mean is twice the excess $h_{jk}$ on the two other colours. Fixing the names of the colours before conditioning is important because the two extensions use the same names.
++
++## Encoding and finite check
++
++Use the [data](three_colours.json) as follows.
++
++1. The first $r$ vertices have graph mask $g$ with bit $`j(j-1)/2+i`$ for each edge $i\lt j$. The root code is $`3^r g+\sum_{i=0}^{r-1}3^i c_i`$.
++2. For an ordered extension, start at zero. Append binary adjacency digits first from each root in turn to all free positions in order, then for pairs of free positions in lexicographic order of their indices in this extension. Finally append the free colours in order as base-three digits. Appending a digit multiplies by the base and adds the digit. Minimize over all orders of the free positions. This is the flag code.
++3. A cut entry lists the four-root code, the flag codes receiving $+1$, those receiving zero, and the weight. Other flags receive $-1$. A square block lists the tag, $r$, root code, ordered flag codes and the integer rows on these columns. The checker requires a column for every flag encountered in an applicable block.
++4. Use every length-six colour string sorted into consecutive classes with nonincreasing sizes, allowing empty classes, one per possible size triple. For each string enumerate every edge subset between unlike colours, discarding triangles. For each unvisited mask generate all images under vertex and colour permutations, keeping distinct labelled images and marking every mask reached with that starting string. This exhausts the orbits exactly once because the sorted sizes determine the starting string. Every distinct image in an orbit has the same probability by invariance.
++
++Run `python3 check_three_colours.py` in this directory using the standard library. The checker uses a common integer denominator, evaluates all summands on each labelled image, and averages with exact fractions. It checks 30 blocks with 79 rows in total, and prints
++
++```text
++orbits 307 labelled states 622995
++largest average -16135989855478977257/16204387500
++```
++
++Every orbit therefore has negative mean. Any distribution invariant under both permutation groups is a mixture of uniform orbit distributions. This contradicts the nonnegative expected score proved above and proves the theorem.
++
++## Equality in the middle range
++
++For a graph in the theorem with positive total mass and normalized ordered density $p\le8/25$, the bound is strict. Indeed, if $\beta=B$ after normalization, the theorem just proved makes these weights global maximizers on their positive support. The first-order argument yields the same constraints with $d(x)\ge4B$, which is sufficient. The theorem also bounds every residual cost by $Bz^2$, so the cut argument needs no minimality now. All terms still have nonnegative expectation, contradicting the same strict orbit bound.
+diff --git a/research/erdos-triangle-free-bipartization/check_three_colours.py b/research/erdos-triangle-free-bipartization/check_three_colours.py
+new file mode 100644
+index 000000000..178053a6e
+--- /dev/null
++++ b/research/erdos-triangle-free-bipartization/check_three_colours.py
+@@ -0,0 +1,246 @@
++"""Verify the six-draw three-colour certificate with integers. Python 3.10+."""
++
++import json
++from collections import defaultdict
++from fractions import Fraction as F
++from itertools import combinations, combinations_with_replacement, permutations
++from math import lcm
++from pathlib import Path
++
++B = F(1, 25)
++UPPER = F(8, 25)
++VERTICES = tuple(range(6))
++COLOURS = tuple(range(3))
++EDGES = tuple((i, j) for j in VERTICES for i in range(j))
++BIT = {(u, v): 1 << t for t, (i, j) in enumerate(EDGES) for u, v in ((i, j), (j, i))}
++PERMS = list(permutations(VERTICES))
++RELABEL = list(permutations(COLOURS))
++DATA = Path(__file__).with_name("three_colours.json")
++
++
++def orbits():
++    # Start with consecutive classes in nonincreasing order of size.
++    for c in combinations_with_replacement(COLOURS, 6):
++        if not c.count(0) >= c.count(1) >= c.count(2):
++            continue
++        allowed = [BIT[i, j] for i, j in EDGES if c[i] != c[j]]
++        triangles = [
++            BIT[i, j] | BIT[i, k] | BIT[j, k]
++            for i, j, k in combinations(VERTICES, 3)
++            if len({c[i], c[j], c[k]}) == 3
++        ]
++        seen = set()
++        for mask in range(1 << len(allowed)):
++            g = sum(b for i, b in enumerate(allowed) if mask >> i & 1)
++            if g in seen or any(g & t == t for t in triangles):
++                continue
++            edges = [e for e in EDGES if g & BIT[e]]
++            orbit = set()
++            for p in PERMS:
++                image = sum(BIT[p[i], p[j]] for i, j in edges)
++                for q in RELABEL:
++                    d = [0] * 6
++                    for i in VERTICES:
++                        d[p[i]] = q[c[i]]
++                    colours = tuple(d)
++                    if colours == c:
++                        seen.add(image)
++                    orbit.add((image, colours))
++            yield orbit
++
++
++def root(g, c, r):
++    """Induced graph on the first r positions and their ordered colours."""
++    return (g % (1 << (r * (r - 1) // 2))) * 3**r + sum(c[i] * 3**i for i in range(r))
++
++
++def flag(g, c, r, free):
++    """Minimize the extension code over orders of the free positions."""
++
++    def code(p):
++        n = 0
++        for i in range(r):
++            for j in p:
++                n = 2 * n + bool(g & BIT[i, j])
++        for i, j in combinations(p, 2):
++            n = 2 * n + bool(g & BIT[i, j])
++        for j in p:
++            n = 3 * n + c[j]
++        return n
++
++    return min(map(code, permutations(free)))
++
++
++def moment_coefficients(data):
++    # H, J, V, Q in the switching note
++    h = j = v = q = F(0)
++    for i, k, w in data["fourth"]:
++        y, s = F(i, 10), F(k, 50)
++        assert 0 <= y <= 1 and s > 0 and w >= 0
++        t = 2 * s * (1 + y + y * y) / (3 * (1 + y))
++        h += w * (1 + y**3)
++        j += w * 2 * (1 - y**3) / t**2
++        v -= w * 3 / (2 * s)
++        q += w / (2 * s**3)
++    return h, j, v, q
++
++
++def scorer(data):
++    h, j, v, q = moment_coefficients(data)
++    a = data["second"]
++    assert a >= 0
++    # Integral common scaling for all coefficients, including H and J.
++    unit = lcm(UPPER.denominator, 2, *(x.denominator for x in (h, j, v, q))) * 1250
++
++    def scaled(x):
++        y = F(x) * unit
++        assert y.denominator == 1
++        return y.numerator
++
++    # (1) times the edge indicator on draws 4,5 and (2) without extra factors.
++    # Use J = E[L]/2 - B E[E01] + 3 B^2.
++    second = tuple(map(scaled, (a * 6 * B**2, -a * 2 * B, a, -a * B / 2, F(a, 2), -a)))
++    fourth = tuple(map(scaled, (-3 * B * h + 3 * B**2 * j, h / 2 - B * j, j / 2, v, q)))
++
++    # The signs are fixed functions of each one-vertex extension of four roots.
++    cuts = defaultdict(list)
++    for key, plus, zeros, w in data["cuts"]:
++        assert w >= 0 and 0 <= key < 64 * 81
++        assert set(plus).isdisjoint(zeros)
++        assert all(0 <= t < 48 for t in plus + zeros)
++
++        signs = [-1] * 48
++        for i in plus:
++            signs[i] = 1
++        for i in zeros:
++            signs[i] = 0
++        cuts[key].append((w, signs))
++    matrices = defaultdict(list)
++    for tag, r, key, types, rows in data["squares"]:
++        if tag == "1":
++            assert r in (0, 2, 4)
++            k = (6 - r) // 2
++        elif tag in ("density", "pair0", "pair1", "pair2"):
++            assert r in (0, 2) and (tag == "density" or r == 0)
++            k = (4 - r) // 2
++        else:
++            assert r == 1 and key == 0 and tag in ("max", "min", "class")
++            k = 2
++        assert len(types) == len(set(types)) and all(
++            len(row) == len(types) for row in rows
++        )
++        assert rows and types
++        # Each column lists the values of all functions at a single flag.
++        columns = dict(zip(types, zip(*rows)))
++        entries = {
++            (i, j): sum(x * y for x, y in zip(u, z))
++            for i, u in columns.items()
++            for j, z in columns.items()
++        }
++        matrices[r, key].append((k, tag, entries))
++    m = scaled(2 * B)
++    weights = {
++        "1": unit,
++        "density": scaled(UPPER),
++        "max": unit // 2,
++        "min": -2 * m,
++        "class": unit // 2,
++        "pair0": -m,
++        "pair1": -m,
++        "pair2": -m,
++    }
++
++    def score(g, c):
++        # W01, W45, ordered-colour match, repeated link, and moments of D.
++        e = g & 1
++        d = bool(g & BIT[4, 5])
++        same = c[0] == c[2] and c[1] == c[3]
++        link = e * same * bool(g & BIT[2, 3])
++        two = e * bool(g & BIT[0, 2]) * (2 * (c[1] == c[2]) - 1)
++        four = (
++            two * bool(g & BIT[0, 3]) * bool(g & BIT[0, 4]) * (2 * (c[3] == c[4]) - 1)
++        )
++        t = (
++            fourth[0]
++            + fourth[1] * e
++            + fourth[2] * link
++            + fourth[3] * two
++            + fourth[4] * four
++        )
++        if d:
++            t += (
++                second[0]
++                + second[1] * e
++                + second[2] * link
++                + second[3] * (c[0] != c[1])
++                + second[4] * e * same
++                + second[5] * two * (c[0] == c[3])
++            )
++        # Products on disjoint extensions, restricted to the specified roots.
++        for r in (0, 1, 2, 4):
++            key = root(g, c, r)
++            if not matrices.get((r, key)) and not (r == 4 and cuts.get(key)):
++                continue
++            ids = {}
++            for k, tag, entries in matrices.get((r, key), ()):
++                if k not in ids:
++                    ids[k] = (
++                        flag(g, c, r, range(r, r + k)),
++                        flag(g, c, r, range(r + k, r + 2 * k)),
++                    )
++                weight = weights[tag]
++                if tag == "density":
++                    weight -= unit * d
++                elif tag.startswith("pair"):
++                    weight += unit * d * (int(tag[-1]) not in c[4:])
++                elif tag == "class":
++                    weight -= unit * (c[5] == 0)
++                elif tag in ("min", "max"):
++                    weight += unit * bool(g & BIT[0, 5]) * (1 if tag == "min" else -1)
++                t += weight * entries[ids[k]]
++            # Ignore pairs entirely in the residual set (two zero signs).
++            if r == 4 and cuts.get(key):
++                left, right = (
++                    ids[1] if 1 in ids else (flag(g, c, r, [4]), flag(g, c, r, [5]))
++                )
++                for w, signs in cuts[key]:
++                    x, y = signs[left], signs[right]
++                    if x or y:
++                        t += w * (unit * d * (1 + x * y) - 2 * m)
++        return t
++
++    return score, unit
++
++
++def main():
++    if not __debug__:
++        raise RuntimeError("Run without -O. Assertions are required.")
++
++    def integer_data(x):
++        if type(x) is list:
++            return all(map(integer_data, x))
++        return type(x) in (int, str)
++
++    with DATA.open(encoding="utf-8") as f:
++        data = json.load(f)
++    assert set(data) == {"second", "fourth", "cuts", "squares"}
++    assert all(map(integer_data, data.values()))
++    s, unit = scorer(data)
++    count = total = 0
++    largest = None
++    for orbit in orbits():
++        count += 1
++        total += len(orbit)
++        value = F(sum(s(g, c) for g, c in orbit), len(orbit) * unit)
++        if largest is None or value > largest:
++            largest = value
++        if value >= 0:
++            print("failed", min(orbit), value, count)
++            raise ValueError("orbit inequality")
++    print("orbits", count, "labelled states", total)
++    print("largest average", largest)
++    assert (count, total) == (307, 622995)
++
++
++if __name__ == "__main__":
++    main()
+diff --git a/research/erdos-triangle-free-bipartization/three_colours.json b/research/erdos-triangle-free-bipartization/three_colours.json
+new file mode 100644
+index 000000000..949e64c1e
+--- /dev/null
++++ b/research/erdos-triangle-free-bipartization/three_colours.json
+@@ -0,0 +1,204 @@
++{
++  "second": 470599124175549,
++  "fourth": [[5, 18, 8845996467573], [5, 19, 8930936975083]],
++  "cuts": [
++    [4, [0, 1, 2, 5, 8, 14, 17, 20, 26, 29, 32], [], 203668144171692],
++    [82, [0, 1, 2, 24, 26, 29, 32], [], 8006202496651750],
++    [82, [0, 2, 13, 14, 16, 17, 19, 20, 23], [], 1456058294909342],
++    [91, [0, 2, 6, 8, 11, 13, 14, 20, 23, 30, 32], [], 845249773182287],
++    [91, [0, 2, 6, 8, 13, 14, 20, 23, 30, 32], [], 845249773182287],
++    [91, [0, 6, 8, 11, 13, 14, 20, 23, 30, 32], [], 845249773182287],
++    [91, [0, 6, 8, 13, 14, 20, 23, 30, 32], [], 1690499546364574],
++    [92, [0, 1, 13, 24, 25, 28, 30], [], 16665266726405256],
++    [92, [0, 6, 8, 20, 24, 25, 30], [], 1556829139640682],
++    [248, [0, 1, 2, 7, 8, 10, 11, 20, 25], [], 14058525561088624],
++    [248, [0, 7, 8, 10, 12, 14, 20, 23], [], 446274713871997],
++    [257, [0, 1, 24, 25, 28], [], 4687085544564512],
++    [257, [0, 2, 6, 8, 11, 12, 14, 17, 18, 20, 23], [], 2403342903556500],
++    [257, [0, 2, 6, 8, 12, 14, 18, 20, 23], [], 10206538211665806],
++    [258, [0, 1, 2, 25, 26, 28, 29], [], 6743859291341086],
++    [258, [0, 6, 8, 12, 13, 18], [], 521666728135550],
++    [258, [0, 6, 12, 25, 26, 28, 29], [], 659935154902920],
++    [896, [0, 1, 2, 5, 8, 24, 25], [], 6744690564807520],
++    [976, [0, 1, 4, 5, 7, 8, 10, 11], [], 1801024475281828],
++    [976, [0, 1, 12, 14, 24, 26, 36, 38], [], 3602048950563656],
++    [976, [4, 5, 12, 14, 17], [0, 1, 2, 10, 11, 36, 38], 5482478920320608],
++    [977, [0, 1, 2, 12, 14, 24, 25, 36], [], 13424006858712430],
++    [977, [0, 4, 5, 12, 17, 36], [], 1347696335436154],
++    [977, [0, 7, 8, 24, 31, 36], [], 2695392670872308],
++    [1058, [0, 1, 4, 5, 10, 12, 17], [], 765179217989636],
++    [1058, [0, 2, 7, 8, 11, 24, 31], [], 1530358435979272],
++    [1064, [0, 6, 8, 24, 25, 30], [], 15294366890401348]
++  ],
++  "squares": [
++    ["1", 0, 0,
++      [0, 1, 2, 4, 5, 8, 13, 14, 17, 26, 28, 29, 32, 37, 38, 41, 46, 47, 50, 82, 83, 86, 88, 93, 95, 96, 105, 106], [
++        [0, -1144734, 1144733, 683906, 0, -683905, -1268407, 1828639, -1828639, 1268407, 1901392, -1901392, 0, 1449646, -2081866, -451745, 2081866, -1449647, 451745, -1314330, 1314330, 881384, -881385, -1264350, 49980, 0, 1264350, -49980],
++        [-1464630, 1450618, 1450618, -1716677, 0, -1716677, 732315, 266059, 266059, 732315, 576139, 576138, -2403932, 1358584, 1201966, -1934723, 1201966, 1358584, -1934723, -701117, -701117, 508868, 508868, -787685, 1488802, -1017735, -787685, 1488802],
++        [0, 622651, -622651, -1979999, 0, 1979999, 5024155, -2602650, 2602650, -5024155, 4205830, -4205831, 0, -1119990, -2975903, -5325820, 2975903, 1119990, 5325820, 1294827, -1294828, 2253530, -2253530, -3716445, -5011272, 0, 3716445, 5011272],
++        [5801395, -2645794, -2645793, 1862129, 0, 1862128, -2900698, 783665, 783665, -2900697, -3721491, -3721490, -3436276, 5503101, 1718138, -1781611, 1718138, 5503101, -1781611, -5038950, -5038950, 1301076, 1301077, 3640829, 1398122, -2602153, 3640828, 1398121],
++        [-706805, 1323251, 1323251, 1323251, -2273298, 1323251, -706805, 1323251, 1323251, -706805, 368360, 368360, -8881537, 368360, -8881537, 368360, -8881537, 368360, 368360, -791848, -791848, 4304204, 4304204, -791848, -791848, 4304204, -791848, -791848]
++      ]],
++    ["1", 2, 0,
++      [0, 1, 2, 4, 5, 8, 10, 11, 14, 19, 20, 22, 23, 25, 26, 28, 29, 32, 34, 58, 59, 62, 73, 74, 76, 77, 79, 80, 82, 83, 86, 88, 91, 92, 94, 95, 97, 98, 100, 101, 104, 106, 112, 113, 115, 116, 122, 124, 130, 131, 133, 134, 220, 221, 224, 238, 239, 241, 242, 274, 275, 278], [
++        [0, -1382288, 1382288, 1828998, 0, -1828998, 1726607, -1726607, 0, 2003252, -2003252, 1197400, -272510, 272510, -1197400, -793608, 793608, 3250594, -3250594, -563038, 0, 563038, 2003252, -2003252, 1197400, -272510, 272510, -1197400, -793608, 793608, 3250594, -3250594, 2234644, -2234644, 1367390, 1168733, -1168733, -1367390, -444397, 444397, -2717568, 2717568, -4616879, 0, 0, 4616879, 0, 0, -544311, -2853065, 2853065, 544311, -563038, 0, 563038, -544311, -2853065, 2853065, 544311, -1785130, 0, 1785130],
++        [-327706, 1797892, 1797892, -5402092, 2885967, -5402092, -1489773, -1489773, 6360704, 2334579, 2334579, 81648, -4788662, -4788662, 81648, -4185342, -4185342, -2616729, -2616729, 4055458, -9810903, 4055458, 2334579, 2334579, 81648, -4788662, -4788662, 81648, -4185342, -4185342, -2616729, -2616729, 4015357, 4015357, -8303598, 3373896, 3373896, -8303598, -214447, -214447, 5406464, 5406464, 13588496, -4234939, -4234939, 13588496, -2316280, -2316280, 854530, 3183985, 3183985, 854530, 4055458, -9810903, 4055458, 854530, 3183985, 3183985, 854530, -5866709, 6664497, -5866709],
++        [0, 0, 0, 0, 0, 0, 0, 0, 0, -1672775, 1672775, -11369431, -11356327, 11356327, 11369431, 4420109, -4420109, -10503186, 10503186, -1333096, 0, 1333096, 1672775, -1672775, 11369431, 11356327, -11356327, -11369431, -4420109, 4420109, 10503186, -10503186, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2273605, -2273605, 0, -2983771, 2983771, -11264323, 11333904, -11333904, 11264323, 1333096, 0, -1333096, 11264323, -11333904, 11333904, -11264323, 0, 0, 0],
++        [-6538248, -262547, -262547, 10346103, -17443921, 10346103, 13671513, 13671513, 25042332, 7628351, 7628351, 1424732, 4337803, 4337803, 1424732, -9155685, -9155685, -1999379, -1999379, 4493915, -11396057, 4493915, 7628351, 7628351, 1424732, 4337803, 4337803, 1424732, -9155685, -9155685, -1999379, -1999379, -9664347, -9664347, 7167851, 1983420, 1983420, 7167851, 5807558, 5807558, -25366194, -25366194, 4324370, -30806068, -30806068, 4324370, 15009521, 15009521, 11200491, -15617629, -15617629, 11200491, 4493915, -11396057, 4493915, 11200491, -15617629, -15617629, 11200491, 9965887, -4685277, 9965887],
++        [0, -3617960, 3617960, -279730, 0, 279730, -572220, 572220, 0, 5610758, -5610758, 21594568, -20569247, 20569247, -21594568, -5219250, 5219250, -3312256, 3312256, -8124508, 0, 8124508, 5610758, -5610758, 21594568, -20569247, 20569247, -21594568, -5219250, 5219250, -3312256, 3312256, -33496611, 33496611, -17615953, -17450441, 17450441, 17615953, -6978128, 6978128, 3401399, -3401399, 9078576, 0, 0, -9078576, 0, 0, 21924700, 9077563, -9077563, -21924700, -8124508, 0, 8124508, 21924700, 9077563, -9077563, -21924700, 15682458, 0, -15682458],
++        [0, 0, 0, 0, 0, 0, 0, 0, 0, 19881000, 19881000, 36646652, 29956579, 29956579, 36646652, -6653028, -6653028, 16480304, 16480304, -17463389, -2712135, -17463389, -19881000, -19881000, -36646652, -29956579, -29956579, -36646652, 6653028, 6653028, -16480304, -16480304, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5569554, 6504155, 6504155, 5569554, 17463389, 2712135, 17463389, -5569554, -6504155, -6504155, -5569554, 0, 0, 0]
++      ]],
++    ["1", 2, 1,
++      [0, 1, 2, 4, 5, 8, 10, 11, 14, 19, 20, 22, 23, 25, 26, 28, 29, 32, 34, 58, 59, 62, 72, 74, 75, 77, 78, 80, 83, 84, 86, 87, 92, 95, 98, 101, 104, 111, 113, 114, 116, 120, 122, 123, 131, 134, 216, 218, 224, 236, 242, 278], [
++        [1055477, 0, -6246004, -1055477, 6246004, 0, 0, 7627152, -7627152, 2933022, 645002, -197753, -1166586, 2827431, -4910541, 3890841, 4074534, 3911868, 6147857, -10338638, 2313960, 7075721, 197753, 1166586, -2933022, -645002, -2827431, 4910541, -3911868, -3890841, -4074534, -6147857, -11662161, 11662161, 0, -3714929, 3714929, 0, -1003743, 1003743, 0, 0, 3380641, -3380641, -12553261, -21116413, 10338638, -2313960, -7075721, 12553261, 21116413, 0],
++        [4571890, -11354625, 793248, 4571890, 793248, -8323697, 2161609, -3999139, -3999139, -2642518, 6579749, 3900240, -3907466, 112405, -9073, -3353014, 5263286, -3926653, -3117652, 12452527, -9106690, -3797515, 3900240, -3907466, -2642518, 6579749, 112405, -9073, -3926653, -3353014, 5263286, -3117652, 118014, 118014, 5033497, 7941380, 7941380, -155591, 11164249, 11164249, 26017390, -15519504, 1137002, 1137002, -1847293, -9812962, 12452527, -9106690, -3797515, -1847293, -9812962, -9595945],
++        [2720275, 0, -13934533, -2720275, 13934533, 0, 0, -6375404, 6375404, 1881529, -7154288, -3100795, 3200598, 13341351, 10319523, -1394141, 1860660, 9538616, -2177862, 687392, -7216107, -10404898, 3100795, -3200598, -1881529, 7154288, -13341351, -10319523, -9538616, 1394141, -1860660, 2177862, 1392720, -1392720, 0, 946368, -946368, 0, -2128894, 2128894, 0, 0, 1683496, -1683496, 19985381, 12284617, -687392, 7216107, 10404898, -19985381, -12284617, 0],
++        [3872691, -6086288, -1113458, 3872691, -1113458, -1658719, 17006614, 3893403, 3893403, 9867799, -22435480, 2362903, 2041077, 3626317, 17885542, -8152671, 6819128, -24694351, -1861997, 3825391, -6421791, 5396347, 2362903, 2041077, 9867799, -22435480, 3626317, 17885542, -24694351, -8152671, 6819128, -1861997, 2161550, 2161550, -8765858, -1709930, -1709930, -15154702, -5484100, -5484100, 9994229, 14843879, -17872157, -17872157, 5559847, 23971064, 3825391, -6421791, 5396347, 5559847, 23971064, -11792169],
++        [1153815, 0, 8833709, -1153815, -8833709, 0, 0, 4624492, -4624492, -12500696, -15374931, -7043009, 3605437, 13639686, 20879812, -4392237, -5781428, -11203950, -15003283, 3419165, 1585571, 31016232, 7043009, -3605437, 12500696, 15374931, -13639686, -20879812, 11203950, 4392237, 5781428, 15003283, -22025375, 22025375, 0, 3125608, -3125608, 0, 3755739, -3755739, 0, 0, 28268855, -28268855, -7949671, -14952799, -3419165, -1585571, -31016232, 7949671, 14952799, 0],
++        [1958052, 0, 10681207, -1958052, -10681207, 0, 0, 1101606, -1101606, 9310187, -18753959, -16661532, -10164331, -4004322, -6343509, -4156040, 6756887, 29157697, 4148790, -13625576, -370907, -17482494, 16661532, 10164331, -9310187, 18753959, 4004322, 6343509, -29157697, 4156040, -6756887, -4148790, -3521263, 3521263, 0, 7724631, -7724631, 0, -44577481, 44577481, 0, 0, 26848164, -26848164, 4161266, 7015284, 13625576, 370907, 17482494, -4161266, -7015284, 0],
++        [-15420012, -1885807, 6384716, -15420012, 6384716, -6537754, 39746945, -7648578, -7648578, 2181644, 286797, -12824167, 12158926, 13846960, -2654092, 24057784, 7218667, 6573738, 11496649, -3603141, 11004610, -3952503, -12824167, 12158927, 2181644, 286797, 13846960, -2654092, 6573738, 24057784, 7218667, 11496649, -5253641, -5253641, -13128478, 25152934, 25152934, -24796847, -3725107, -3725107, 9502647, -16254274, -3789775, -3789775, -11526763, -31199329, -3603141, 11004610, -3952503, -11526763, -31199329, -25533337],
++        [-2632134, -8344734, -963371, -2632134, -963371, -13622498, -12515059, 51297758, 51297758, -17452027, 5012298, 11359085, 23210712, -5261972, 6536909, 4382847, 7264439, 19851302, 20071331, -2422175, -22785651, -13630517, 11359085, 23210712, -17452027, 5012298, -5261972, 6536909, 19851302, 4382847, 7264439, 20071331, 5502631, 5502631, -58198301, 4937054, 4937054, -8610383, -2856029, -2856029, 2576260, 3439810, -15280363, -15280363, -7871230, -12636217, -2422175, -22785651, -13630517, -7871230, -12636217, -6356252],
++        [7052669, 0, -11092051, -7052669, 11092050, 0, 0, -15288076, 15288074, -19424587, -29392733, -26681214, 16776498, -26158579, -36293789, -3149316, -15494254, -9725914, -13184035, 18554467, 22676970, 4692999, 26681215, -16776497, 19424587, 29392734, 26158578, 36293790, 9725914, 3149316, 15494254, 13184036, -24770390, 24770389, 0, -3663740, 3663739, 0, 20126913, -20126912, 0, 0, -12524410, 12524409, 28230347, -2721042, -18554467, -22676971, -4693000, -28230347, 2721042, 1],
++        [5665105, 701657, 11833006, 5665104, 11833006, -20213491, 1692263, 36942075, 36942076, -1253336, -6975383, -15430761, -36176052, 22933334, -27574405, 1697628, 3812957, -8071382, -20873464, 15631034, 16718186, 28113454, -15430760, -36176053, -1253335, -6975382, 22933335, -27574403, -8071382, 1697629, 3812958, -20873464, 14726893, 14726894, 13828152, 3107616, 3107616, -24091705, -11387666, -11387667, -10203304, -3538400, 16116773, 16116773, 4506627, 6178602, 15631033, 16718186, 28113454, 4506626, 6178602, -33211372]
++      ]],
++    ["1", 2, 10,
++      [0, 1, 2, 4, 5, 8, 10, 11, 14, 19, 20, 22, 23, 25, 26, 28, 29, 32, 34, 58, 59, 62, 72, 74, 75, 77, 78, 80, 83, 84, 86, 87, 111, 113, 114, 116, 120, 122, 123, 216, 218, 224], [
++        [-5201088, -608295, 5707893, -5201088, 5707893, 1740645, 1165876, 3017724, 3017724, -4736493, -1103087, 7154650, 4276320, 6879959, -4763518, -825403, 7533294, -7445577, -5533214, 2149260, -4423294, 7248661, 7154650, 4276320, -4736493, -1103087, 6879959, -4763518, -7445577, -825403, 7533294, -5533214, -7948785, 6604614, 6604614, 5230804, -1746832, -3253473, -3253473, 2149260, -4423294, 7248661],
++        [-1180715, 0, -1801286, 1180715, 1801286, 0, 0, -2123468, 2123468, 9484358, 20504670, 7779918, 513217, -5873936, 5105075, 11546233, -5157436, -197231, 15288931, -7062235, -728483, 24205136, -7779918, -513217, -9484358, -20504670, 5873936, -5105075, 197231, -11546233, 5157436, -15288931, 0, 170818, -170818, 0, 0, 14465374, -14465374, 7062235, 728483, -24205136],
++        [1889534, 13124215, 1010661, 1889534, 1010661, -31545342, -6988068, -19011656, -19011656, -1638704, 4414959, -1629362, -2758970, 16859812, -911422, 2762460, 13505769, -4533425, 2458270, -4962212, 4773145, 1427190, -1629362, -2758970, -1638704, 4414959, 16859812, -911422, -4533425, 2762460, 13505769, 2458270, 1705671, 2290107, 2290107, -24508683, -2885876, 5018542, 5018542, -4962212, 4773145, 1427190],
++        [-4486411, 0, 12793560, 4486411, -12793560, 0, 0, 4457181, -4457181, 7848891, 14997026, -1939766, -3186484, 22120132, 19078812, -656479, 278718, 927856, -51881359, -4920785, 11708109, 876264, 1939766, 3186484, -7848891, -14997026, -22120132, -19078812, -927856, 656479, -278718, 51881359, 0, -6600026, 6600026, 0, 0, 23280101, -23280101, 4920785, -11708109, -876264],
++        [-12813126, 21590784, 14290811, -12813126, 14290811, 4538720, 17104577, -1738615, -1738615, -8477174, -5422795, -17177014, 20449496, -14890896, 1404941, 8052140, 2897461, 17210931, 17448492, -9776630, 2641511, -18534758, -17177014, 20449496, -8477174, -5422794, -14890896, 1404941, 17210931, 8052140, 2897461, 17448492, -14129060, -7001560, -7001560, -18298750, 25887106, 13908038, 13908038, -9776630, 2641511, -18534758],
++        [-29068639, -19655210, -18501069, -29068639, -18501069, -27534801, 21870510, 14461339, 14461339, 24900628, 284280, 8207949, 36174328, 19304845, 7662700, -24899705, -21348204, 12502873, -249156, -14001742, 6330867, -26002935, 8207949, 36174328, 24900628, 284280, 19304845, 7662700, 12502873, -24899705, -21348204, -249156, 2304328, -5244711, -5244711, -16244357, 7565497, 4094944, 4094944, -14001742, 6330867, -26002935]
++      ]],
++    ["1", 4, 5,
++      [0, 1, 2, 4, 5, 7, 8, 10, 11, 12, 14, 17, 20, 23, 24, 25, 28, 31, 34, 36], [
++        [6276437, -11916004, -11916004, 1869571, 1869571, 1869571, 1869571, -17919447, -17919447, 6792963, 4523174, -11307475, -11307475, 824180, 6792963, 4523174, -11307475, -11307475, 824180, 28635772]
++      ]],
++    ["1", 4, 82,
++      [0, 1, 2, 4, 5, 7, 8, 10, 11, 13, 14, 16, 17, 19, 20, 22, 23, 24, 26, 29, 32, 35], [
++        [-3255349, 6193509, 9316700, -756717, 25958825, -756717, 25958825, 5328823, -5017187, 9630644, -3969865, -41031804, -5202052, -41031804, -5202052, 13104769, 8453726, -5938437, -4743904, 34687749, 34687749, -14474330],
++        [0, 0, 0, 31575054, -38842935, -31575054, 38842935, 0, 0, 0, 0, -66623956, 61829561, 66623956, -61829561, 0, 0, 0, 0, -45282759, 45282759, 0]
++      ]],
++    ["1", 4, 86,
++      [0, 1, 2, 4, 5, 7, 8, 10, 11, 12, 14, 17, 20, 23, 24, 25, 28, 31, 34], [
++        [0, 2834343, -2834343, 83140636, -83140636, 83140636, -83140636, -15289914, 15289914, 30911886, 9612014, -47981458, -47981458, 55624617, -30911886, -9612014, 47981458, 47981458, -55624617]
++      ]],
++    ["1", 4, 91,
++      [0, 1, 2, 4, 5, 6, 8, 11, 13, 14, 16, 17, 20, 23, 24, 26, 29, 30, 32, 35], [
++        [-5825254, 5825254, 0, -44265793, -9923655, 44265793, 9923655, 0, -19585477, -37427425, -23078019, 60672206, 58608812, -22053683, 19585477, 37427425, -58608812, 23078019, -60672206, 22053683],
++        [15800533, -15800533, 0, 43047747, -52214618, -43047747, 52214618, 0, 43939752, -58295289, -59296350, 5425891, 918244, 110536466, -43939752, 58295289, -918244, 59296350, -5425891, -110536466],
++        [-6813712, -6813712, -11528879, 72637748, -43559179, 72637748, -43559179, -49536822, 29995583, -73338680, -16333446, -18598269, -100345760, 19778273, 29995583, -73338680, -100345760, -16333446, -18598269, 19778273]
++      ]],
++    ["1", 4, 92,
++      [0, 1, 2, 4, 5, 6, 8, 11, 13, 14, 16, 17, 20, 23, 24, 25, 28, 30], [
++        [35038357, -58054120, -23277794, -126595429, -47380473, -41927809, -76631263, -142375250, 23368559, -46904913, 3112370, -108238644, 130566719, 42365691, -11479059, 12284300, -39423816, 140263154],
++        [13713827, 2529090, -11059258, 112525515, 27993517, -143769439, -170484849, -5292746, 5652700, -101510381, 90874285, 62098774, -85221430, 37207415, -31795796, 53527278, 122632476, -19084301],
++        [-31773759, 1036487, 14214908, -102415475, 163995075, -120766399, -30317691, 81838937, -21113475, 136190663, 204633735, 127854614, 213101681, -690479, -100240308, -42926383, -103848861, -97518795]
++      ]],
++    ["1", 4, 244,
++      [0, 1, 2, 4, 5, 7, 8, 10, 11, 13, 14, 16, 17, 19, 20, 22, 23, 24, 26, 29], [
++        [0, 0, 0, 0, 0, -75412427, 33953075, 78093645, -118409174, 75412427, -33953075, -78093645, 118409174, 0, 0, 0, 0, 0, 0, 0]
++      ]],
++    ["1", 4, 248,
++      [0, 1, 2, 4, 5, 7, 8, 10, 11, 12, 14, 17, 20, 23, 24, 25, 28], [
++        [2111493, 5125991, -21640163, -3821013, -647194, 60137044, 23238097, 4018344, 67494586, -19679455, 71450011, -65817995, -33929652, -14901363, -3953990, 9292106, 12017081],
++        [-40872623, -12665081, -35318383, 4205441, -110148327, 51747821, -75021179, -84709548, -62388587, 27345189, -27733191, -17901918, -81048063, 104367313, 22367414, -28616703, 131258352],
++        [-61200751, -40293722, -54659934, -195122320, 7309038, 4958098, 173417828, 76340506, -28194938, -75322839, -64328351, 83177675, 5371611, 29491866, 41373608, -61221897, 58207531]
++      ]],
++    ["1", 4, 255,
++      [0, 1, 2, 4, 5, 6, 8, 11, 12, 14, 17, 18, 20, 23, 25, 26, 28, 29], [
++        [3656034, 4916860, 2181269, -2808207, -3922573, -28054824, 40777280, 38999667, -28054824, 40777280, 38999667, 26129443, 4246843, -12619194, -8271819, -15029692, -17515646, -13072392]
++      ]],
++    ["1", 4, 257,
++      [0, 1, 2, 4, 5, 6, 8, 11, 12, 14, 17, 18, 20, 23, 24, 25, 28], [
++        [0, 0, 0, 0, 0, 121031891, 71110300, 144741303, -121031891, -71110300, -144741303, 0, 0, 0, 0, 0, 0]
++      ]],
++    ["1", 4, 258,
++      [0, 1, 2, 4, 5, 6, 8, 11, 12, 13, 16, 18, 25, 26, 28, 29], [
++        [0, 686150, -686150, 8483296, -8483296, 5832423, 5597808, -3338893, -5832423, -5597808, 3338893, 0, 8493702, -8493702, -6081754, 6081754]
++      ]],
++    ["1", 4, 976,
++      [0, 1, 2, 4, 5, 7, 8, 10, 11, 12, 14, 17, 24, 26, 32, 36, 38], [
++        [13439923, -13439923, 0, -45415330, 39463402, -45415330, 39463402, 19927766, -21459480, 45415330, -39463402, 0, 45415330, -39463402, 0, -19927766, 21459480]
++      ]],
++    ["1", 4, 977,
++      [0, 1, 2, 4, 5, 7, 8, 10, 11, 12, 14, 17, 24, 25, 31, 36], [
++        [0, 19475372, -19475372, 9549563, 71218181, -71218181, -9549563, 10640861, -10640861, -12900989, 19759243, 15066279, 12900989, -19759243, -15066279, 0],
++        [-21905435, 23416918, 23416918, 28071865, -32050757, -32050757, 28071865, 68156680, 68156680, -66195188, -9868873, 42307478, -66195188, -9868873, 42307478, -24240174],
++        [0, 72457721, -72457721, -75703049, -22685992, 22685992, 75703049, 31219201, -31219201, 40969045, 5775084, -71427023, -40969045, -5775084, 71427023, 0],
++        [-64035981, -68948078, -68948078, 36632200, 55827701, 55827701, 36632200, -28908828, -28908828, -37303047, -56472424, 39779920, -37303047, -56472424, 39779920, 27121184]
++      ]],
++    ["1", 4, 1058,
++      [0, 1, 2, 4, 5, 7, 8, 10, 11, 12, 14, 17, 24, 25, 31], [
++        [0, 3243147, -3243147, -44913024, 3217470, -3217470, 44913024, 18598956, -18598956, -31297854, -33961403, -27877150, 31297854, 33961403, 27877150]
++      ]],
++    ["1", 4, 1063,
++      [0, 1, 2, 4, 5, 6, 8, 11, 13, 14, 16, 17, 24, 26, 30, 32], [
++        [-4680760, -4680760, 1838252, -24151008, 15052734, -24151008, 15052734, 24388675, -13015492, 28441314, 7354590, -1557761, -13015492, 28441314, 7354590, -1557761],
++        [-434070, 434070, 0, -62951401, 25943466, 62951401, -25943466, 0, -38748082, 48096782, 14601668, -42760531, 38748082, -48096782, -14601668, 42760531]
++      ]],
++    ["1", 4, 1064,
++      [0, 1, 2, 4, 5, 6, 8, 11, 13, 14, 16, 17, 24, 25, 30], [
++        [1120254, -1326278, -3518798, 18194328, -6479137, 3800174, -592513, 1966220, -4750431, -26533134, -9944928, -6389986, 2699442, 4987014, 11294529]
++      ]],
++    ["1", 4, 2435,
++      [0, 1, 2, 4, 5, 7, 8, 10, 11, 12, 14, 24, 25, 36], [
++        [0, -8509367, 8509367, 75768740, -75768740, 75768740, -75768740, -39247552, 39247552, 11040639, 11036411, -11040639, -11036411, 0],
++        [0, 0, 0, 109700424, 109700424, -109700424, -109700424, 0, 0, 0, 0, 0, 0, 0]
++      ]],
++    ["class", 1, 0,
++      [0, 1, 2, 4, 5, 8, 10, 11, 14, 19, 20, 22, 23, 25, 26, 28, 29, 32, 34, 58, 59, 62], [
++        [13742210, -1738294, -1738294, -1395577, 171087, -1395577, -4036696, -4036696, 5518377, -6378067, -6378067, -1477979, 1870116, 1870116, -1477979, -8100468, -8100468, 3854332, 3854332, 2053519, 4902796, 2053519]
++      ]],
++    ["density", 0, 0,
++      [0, 1, 2, 4, 5, 8, 10, 11, 14], [
++        [668743, 1483706, -2634720, -1530781, 1151014, 862038, -2536477, 4504198, -1967722],
++        [-1381495, 2185694, 192080, 111599, -2377774, 1269896, -3736565, -328371, 4064936],
++        [-4782692, -1384655, 8321114, 5737412, -6936460, -954720, -2330117, 14002889, -11672772],
++        [3863704, -8808964, 3205336, 2210080, 5603629, -6073785, -14823850, 5393984, 9429865],
++        [12086507, -9535970, -9535970, 12086507, -9535970, 12086507, -1142705, -1142705, -1142705]
++      ]],
++    ["density", 2, 0,
++      [0, 1, 2, 4, 5, 7, 8, 10, 11], [
++        [0, 4447703, -4447703, 35024800, -35024800, 35024800, -35024800, -14758732, 14758732]
++      ]],
++    ["density", 2, 1,
++      [0, 1, 2, 4, 5, 6, 8, 11], [
++        [6191259, -6191259, 0, 19668892, 21831161, -19668892, -21831161, 0]
++      ]],
++    ["density", 2, 10,
++      [0, 1, 2, 4, 5, 6, 8], [
++        [-19926744, 19926744, 0, 2475931, -21497951, -2475931, 21497951],
++        [-27121740, -27121740, -49926662, 31328071, 17653103, 31328071, 17653103]
++      ]],
++    ["max", 1, 0,
++      [0, 1, 2, 4, 5, 8, 10, 11, 14, 19, 20, 22, 23, 25, 26, 28, 29, 32, 34, 58, 59, 62], [
++        [8688332, -1959719, -1959719, 6742677, -4765942, 6742677, -1076894, -1076894, -5601379, -7709486, -7709486, 7967554, -9764006, -9764006, 7967554, -18952382, -18952382, -12748286, -12748286, 35034084, 19957361, 35034084]
++      ]],
++    ["min", 1, 0,
++      [0, 1, 2, 4, 5, 8, 10, 11, 14, 19, 20, 22, 23, 25, 26, 28, 29, 32, 34, 58, 59, 62], [
++        [2226597, -13060591, -13060591, -12023654, -9566524, -12023654, -15606628, -15606628, -5660515, 22485235, 22485235, 25769191, 10542462, 10542462, 25769191, -5032703, -5032703, 12240146, 12240146, -5513595, -17774594, -5513595]
++      ]],
++    ["pair0", 0, 0,
++      [0, 1, 2, 4, 5, 8, 10, 11, 14], [
++        [-5517428, -3527854, -3527854, -1855962, 4303803, -1855962, 7506941, 7506941, -186446],
++        [6878354, -7305997, -7305997, 8326173, -5010446, 8326173, 2977501, 2977501, -6712931],
++        [-24673464, 9314317, 9314317, 8853452, -11553606, 8853452, 7636165, 7636165, -16851505],
++        [0, -19370790, 19370790, 8413586, 0, -8413586, -16112721, 16112721, 0]
++      ]],
++    ["pair1", 0, 0,
++      [0, 1, 2, 4, 5, 8, 10, 11, 14], [
++        [1855962, 3527854, -4303803, 5517428, 3527854, 1855962, -7506941, 186446, -7506941],
++        [-8326173, 7305997, 5010446, -6878354, 7305997, -8326173, -2977501, 6712931, -2977501],
++        [8853452, 9314317, -11553606, -24673464, 9314317, 8853452, 7636165, -16851505, 7636165],
++        [-8413586, 19370790, 0, 0, -19370790, 8413586, 16112721, 0, -16112721]
++      ]],
++    ["pair2", 0, 0,
++      [0, 1, 2, 4, 5, 8, 10, 11, 14], [
++        [-1855962, 4303803, -3527854, -1855962, -3527854, -5517428, -186446, 7506941, 7506941],
++        [-8326173, 5010446, 7305997, -8326173, 7305997, -6878354, 6712931, -2977501, -2977501],
++        [8853452, -11553606, 9314317, 8853452, 9314317, -24673464, -16851505, 7636165, 7636165],
++        [-8413586, 0, 19370790, 8413586, -19370790, 0, 0, 16112721, -16112721]
++      ]]
++  ]
++}

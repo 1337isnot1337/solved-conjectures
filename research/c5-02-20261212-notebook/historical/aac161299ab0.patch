@@ -1,0 +1,576 @@
+diff --git a/research/gyarfas-nearly-bipartite/AUDIT.md b/research/gyarfas-nearly-bipartite/AUDIT.md
+new file mode 100644
+index 000000000..45188ab5f
+--- /dev/null
++++ b/research/gyarfas-nearly-bipartite/AUDIT.md
+@@ -0,0 +1,41 @@
++# Source and verification record for the five-vertex bound
++
++**12 December 2026.** The [written argument](PROOF.md) with two finite checks claims the full bound. This is the authors' own audit. It has not received independent mathematical review, refereeing or Lean verification. The [owner's review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies at the time of this record.
++
++## Target and credit
++
++András Gyárfás, [*Fruit Salad*, Electronic Journal of Combinatorics 4 (1997), R8, p. 2, Conjecture 1](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v4i1r8/pdf#page=2), [DOI](https://doi.org/10.37236/1293). The property on sets of $2t$ vertices is equivalent to the floor-half condition on arbitrary sets by dropping one vertex of an odd set. The target is a set of **vertices** of size at most five meeting every odd cycle. Theorem 1 of the same paper characterizes the class. We only need the easy forbidden-subgraph direction, proved at the start of the argument.
++
++Gyárfás restates this as [*Problems and memories*, Section 3.5, Conjecture 10](https://users.renyi.hu/~gyarfas/Cikkek/ar2erdos.pdf#page=7), gives the sharp five-by-five example and reports an expectation of Molloy and Reed without a worked-out proof. [Reed's theorem](https://doi.org/10.1007/s004930050056) establishes bounded deletion for the more general Erdős–Hajnal question with an additive deficit. We address the sharp constant for zero deficit only. There is no claim here about optimal constants for positive deficits.
++
++This is a continuation of [issue #808](https://github.com/1337isnot1337/solved-conjectures/issues/808) in Cinna Davis's collection. The projective reduction, finite bound and grid certificate are the earlier [partial publication](https://github.com/1337isnot1337/solved-conjectures/pull/863). The present argument adds [the disk proof for the minimal embeddings](https://github.com/1337isnot1337/solved-conjectures/commit/a9c64605e1a83acf622a4a1e9e2d4223baa95853), the analysis of nonconstant tree expansions and the exchange. The exploratory approach by six chords is unnecessary. The proof was developed with AI assistance.
++
++## Dependencies and checks of the deductions
++
++* [Slilaty, Theorem 1.2](https://doi.org/10.1016/j.jctb.2006.10.002), [author manuscript](https://www.academia.edu/390665/Projective_Planar_Signed_Graphs_and_Tangled_Signed_Graphs). We checked the balanced-side thresholds 2, 3 and 5. The [reduction](core.md) produces a connected signed graph with neither disjoint negative cycles nor a balancing vertex. Replacing a balanced side by a tree preserves the transversal number even when one of the deleted vertices is internal to the tree. At most three attachment points allow a single extra boundary deletion after a common bit flip.
++* [Randby's theorem](https://doi.org/10.1002/%28SICI%291097-0118%28199706%2925%3A2%3C153%3A%3AAID-JGT7%3E3.0.CO%3B2-L), as stated in [Mohar, Theorem 4.3](https://users.fmf.uni-lj.si/mohar/Reprints/1997/BM97_MS47_Mohar_FaceWidth.pdf#page=12). Both the number of edges and the star-triangle equivalence are used. The width calculation is justified for these signed embeddings in the [finite reduction](finite.md). The checkerboard argument uses the arrangement only after passing to a minimal embedded minor.
++* [Lam, arXiv:1402.6261v4](https://arxiv.org/pdf/1402.6261v4), Section 2.5, Theorem 2.13, Proposition 4.4, Corollary 4.18, Theorem 5.28 and the proof of Theorem 5.32. The [disk criterion](eleven.md#a-disk-routing-fact) compares the medial matching to that of the desired partition. Replacing the number of internal pairs by the number of ends leaving the interval reverses the inequality. Unused nodes are singleton parts. The two diagonals used to make a tripod need only be routable one at a time.
++* Sign checks matter at the ends of paths. Only a label-zero edge can be contracted in the minimality argument that lifts a signed subdivision. The second forest in the [exchange](PROOF.md#exchanging-a-split-with-a-crossing) is an unsigned minor model, with every label still read in the original graph. A gate fixes a bit by choosing an actual tree median. At an interior tripod the median bit is free and there is a path list for each value.
++* The split enumeration admits an overestimate of the possible configurations. The two restrictions applied to pairs of sites are necessary on every retained subset, so accepting impossible configurations cannot omit a counterexample. At the end the two intervening edges appear in reverse order in the other model. This uses the uniqueness of the split on **both** partner lines.
++
++## Reproduction
++
++Run these commands from the repository root with ordinary Python assertions enabled. Only the standard library is required.
++
++```sh
++python3 research/gyarfas-nearly-bipartite/check_eleven.py
++python3 research/gyarfas-nearly-bipartite/check_splits.py
++python3 research/gyarfas-nearly-bipartite/check_grid.py
++```
++
++On homelab with Python 3.12.3 the [first check](check_eleven.py) verified four path lists. Of 2,048 words the first tests leave 22 with one odd edge and 22 with three, the latter excluded by the tripod. The [second check](check_splits.py) verified respectively 3,200, 4,224, 3,744, 1,888, 4,224 and 2,560 local cases for the six rows. It visited 200,446 normalized site sets including repetitions, using 1,024 bit assignments per set. It reproduced all seven words, checked the path witnesses and reflection and found odd crossing indices zero and two in the last word. The search for the tests used a Boolean solver. Reproduction uses direct enumeration and explicit paths. The geometry and the last contradiction are proved in writing.
++
++The older [grid check](check_grid.py) verified 68 subdivisions, 408 paths, 136 forbidden patterns and a 247-node search. This check concerns the earlier special case only.
++
++## Bounded earlier-resolution search
++
++Before taking up the released target and again before publication we looked for Gyárfás or Gyarfas, *Fruit Salad*, the DOI, both statement numbers, vertex deletion to bipartiteness, independent sets of half the order, odd-cycle transversals, the two-disjoint-odd-cycles exclusion and totally odd subdivisions. In both permanent branches, issues and pull requests the matching entry was the partial result above. Other questions from the paper, including path coloring, have different conclusions. The near-bipartiteness in Rödl's work associated with [Erdős problem 1092](https://www.erdosproblems.com/1092) measures edge deletion on subgraphs.
++
++We checked the author site and later accounts, indexed papers and arXiv, the 19 Semantic Scholar citing records returned for the DOI with available abstracts, DataCite including Zenodo, figshare, ResearchGate and Valency Hub, and targeted GitHub searches. We searched the Omega tracker and its development records, Principia Math, Lee Marshall's results and releases, Formal Conjectures, Mathlib, personal proof repositories, Open Math Agents and Justin Sun Prize submissions. Further checks covered Hexagon, Palomar, the OpenAI manuscript index, Math Discoveries, graph-theory-AI, the 10m-u catalogue, Count Ex Machina, Erdős Problem a Day, aixiv, Wikipedia and indexed forum and social posts.
++
++No earlier full resolution was found. This is a bounded search. OpenAlex's forward-citation query was rate-limited. Some sources exposed only metadata or indexed excerpts. Direct forum searches were incomplete and repository searches used snapshots and search indexes. This is a named conjecture from the paper, with no identified numbered Erdős entry of its own. No priority claim is made about inaccessible manuscripts or private work.
+diff --git a/research/gyarfas-nearly-bipartite/PROOF.md b/research/gyarfas-nearly-bipartite/PROOF.md
+new file mode 100644
+index 000000000..f2e50227c
+--- /dev/null
++++ b/research/gyarfas-nearly-bipartite/PROOF.md
+@@ -0,0 +1,56 @@
++# Five vertices suffice for nearly bipartite graphs
++
++**Theorem.** Let $G$ be a finite simple graph in which every set of $2t$ vertices contains $t$ independent vertices, for every nonnegative integer $t$. There is a set of at most five vertices whose deletion makes $G$ bipartite.
++
++This is the assertion of [Gyárfás, *Fruit Salad*, Conjecture 1, p. 2](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v4i1r8/pdf#page=2). The constant is sharp by his example, also given in [*Problems and memories*, Section 3.5](https://users.renyi.hu/~gyarfas/Cikkek/ar2erdos.pdf#page=7). The proof below uses a finite computation. See the [source and check record](AUDIT.md).
++
++The key issue is the difference between controlling **cycles** and controlling **paths**. Contracting a tree does not affect which cycles wind around the surface. It can change the parity of a path that ends at a branch of the tree. We record where those parities change, along twelve circuits. A disk calculation leaves just one possible pattern on a circuit with a change. Describing the very same graph by a different set of contracted trees forces that pattern to run backwards and gives a contradiction.
++
++## Reduction
++
++All labels and bit differences are modulo two. Call an edge or path odd if its label sum is one. A totally odd subdivision of $K_4$ requires each of its six branch paths to be odd. Write $\tau$ for the minimum number of vertices meeting every odd cycle.
++
++Initially label all edges one. The hypothesis excludes two vertex-disjoint odd cycles by applying it to their union. It also excludes a totally odd subdivision. Indeed, if the six paths have lengths $2m_e+1$, there are $4+2\sum_e m_e$ vertices. Selecting $r$ branch vertices for an independent set gives at most
++```math
++  r+\sum_e m_e-\binom r2 \ \le\ 1+\sum_e m_e
++```
++vertices, since a path with both ends selected loses at least one internal selection. A length-one path already forbids that choice of ends.
++
++Suppose $\tau\ge6$. By the [projective subgraph reduction](core.md) we obtain a signed graph embedded in the projective plane, still with $\tau\ge6$ and no totally odd subdivision, in which odd cycles are exactly the noncontractible cycles. Call this the homology rule. We prove that no such signed embedding exists.
++
++## The minimal embedding and its trees
++
++Among all counterexamples to this last assertion take $D$ with the fewest edges, omitting isolated vertices. The component with a noncontractible cycle suffices, since two disjoint noncontractible cycles cannot occur. It is cellular, as cutting along its one-sided cycle leaves a disk subdivided by a graph attached to the boundary. A negative loop or negative digon would give a transversal of size at most two. Positive loops and duplicate equally labelled edges can be dropped. We can prune leaves and suppress degree-two vertices, using the sum on the suppressed path. These operations preserve the transversal number and any forbidden subdivision in the smaller graph lifts. Thus $D$ is simple with minimum degree at least three.
++
++By the [face-width and minor argument](finite.md), $D$ has a surface minor $H$ minor-minimal at face-width six. It has 66 edges. Use a model consisting of a tree for each vertex and one edge per edge of $H$. A transversal in this model projects to a transversal in $H$, by lifting any noncontractible cycle avoiding the projection. The model therefore still has transversal number at least six. By minimality it uses all edges of $D$. Write $F$ for its tree edges. Contracting $F$ gives $H$. In what follows the edges outside $F$ keep their individual labels from $D$.
++
++**Every edge in $F$ is odd.** Contracting a zero-labelled tree edge preserves the homology rule, still leaves the model of $H$, and cannot introduce a totally odd subdivision. At a contracted vertex of such a subdivision at most three edge ends are in use. Two are joined through the contracted tree, or three are joined at their median. Restoring a zero-labelled edge changes none of the path sums. This contradicts minimality. This reasoning applies to any choice of the model.
++
++Use the [checkerboard description](eleven.md#a-disk-for-each-pseudoline) of $H$ by twelve projective pseudolines meeting once per pair. A black chamber represents a tree. The chamber is a disk with each bounding pseudoline occurring only once. For instance on the sphere the sides relative to the other lines change one at a time on a given line. Between antipodal points each of the other lines is crossed just once, so the same chamber cannot occur on two separated segments of that line. Cutting on the line also gives the distinctness argument in the linked proof. Its corners give the external edge ends in their cyclic order. An edge $x$ of the tree separates these ends into two intervals, each of size at least two, by the embedding and the minimum degree. It gives two gaps between corners, on distinct nonadjacent sides of the chamber. Call their pseudolines $p,q$. Equivalently, contracting the other tree edges splits this chamber in two at $x$. A transverse arc through $x$ joins the two gaps. We call this a split on $p$ and on $q$. All these transverse arcs can be recorded simultaneously in each chamber. Take a small disk neighborhood of its tree, including the external half-edges up to its boundary. Disjoint short transverse arcs in that disk separate the incident leaves exactly as the corresponding tree edges do.
++
++## Exchanging a split with a crossing
++
++Let $C$ be the crossing of $p$ and $q$, writing $C$ also for its edge. The two sides containing the split are in one sector of the pair $p,q$. In that sector follow the two boundary arcs from the gaps to the common corner $C$. To specify them without ambiguity, lift the chamber to the sphere. Two lifted pseudolines cut the sphere into four disks, each bounded by semicircles between their two crossings. Either corner of the disk containing the chamber can be used. The little joining arc through $x$ and the two chosen boundary arcs bound a disk in this sector. Call the chosen arcs $P,Q$. Each other line crosses each at most once, and crosses both or neither by parity on that disk. Say $m$ other lines cross them. The other choice of corner uses the complementary set of $10-m$ lines.
++
++The crucial claim is that $m$ is even and $C$ has label one. To see this, contract all of $F$ except $x$. In the medial picture, make a crossing at $x$ by bringing the two sides together through the chamber. More explicitly, there are four half-strands there, the ends of $P,Q$ and of their complementary arcs $P',Q'$ on $p,q$. The two ends belonging to $P,Q$ are consecutive, as are the ends belonging to $P',Q'$. The sectors between these two pairs are black, corresponding to the two sides of the tree edge. The straight continuations pair $P$ with $Q'$ and $Q$ with $P'$. The choice of the sector lift means that $P,Q$ approach $C$ in consecutive positions too.
++
++At $C$ smooth the crossing by also joining $P$ to $Q'$ and $Q$ to $P'$. This gives two new simple projective pseudolines, one made of $P,Q'$ and one of $Q,P'$. Their constituent arcs have disjoint interiors, since the old lines met only at $C$. Each replaces one arc by the other across the disk just described, so it retains the nontrivial homology class. They meet just at $x$. Each other line still meets each of them exactly once because it met both chosen arcs or neither. The other ten lines have not changed. Thus the resulting black graph has face-width at least six, by the same radial crossing argument as for $H$.
++
++The sector at $C$ between $P$ and $Q$ is black for even $m$ and white for odd $m$, since the chamber at the split is black and each intervening crossing reverses the adjacent color. Our smoothing pairs along the two sectors of the **other** color. Pairing along black sectors keeps the two black cells separate, deleting the graph edge. Pairing along white sectors joins the black cells, contracting it. If $m$ were odd, deleting $C$ from $D$ would consequently leave a model of width six after contracting the other tree edges. This contradicts minimality. For even $m$ the same contradiction follows by contracting $C$ if its label is zero. This proves the claim.
++
++In particular the even case provides a second model in the **same** $D$, with tree edges
++```math
++ F'=(F\setminus\{x\})\cup\{C\}.
++```
++Indeed $C$ joined distinct original trees, so these edges form a forest. The resulting 66-edge embedding is minimal by the edge count. We do not use contraction of an odd edge to lift signed paths. We only change which tree model is used to analyze $D$.
++
++## Finishing the proof
++
++For any pseudoline with a split, the [disk calculation](splits.md) proves the following restriction, using only the preceding exchange claim and absence of a totally odd subdivision.
++
++* There is exactly one split on that line. In one direction from the split to its partner crossing $C$ there are exactly two intervening crossings.
++* The first intervening edge from the split is odd, the second is even. The only other odd crossing edge on the line is $C$.
++
++Suppose $x$ is a tree edge. Apply this restriction to both of its lines. The two arcs with two intervening crossings are paired arcs $P,Q$ of the exchange, since the complementary arcs have eight. Change to the second model. The only split on either new line is the former $C$. To see this directly, the other split marks on the medial diagram lie on unchanged strands, since $p$ and $q$ had no other marks. In the transverse-arc picture the operations are local, leaving every arc away from the two surgery disks in place. Smoothing at $C$ introduces one mark on each new strand there, and crossing at $x$ removes the two marks there. In the new model the two-crossing arcs now run **from $C$ toward $x$**. Their first edge is the former second edge, which is even. This contradicts the same restriction applied to the second model.
++
++Hence there are no tree edges. But the [eleven-edge circuits theorem](eleven.md) excludes a counterexample on $H$ itself. This proves the theorem.
+diff --git a/research/gyarfas-nearly-bipartite/README.md b/research/gyarfas-nearly-bipartite/README.md
+index 2d412eeb9..8f1c6f674 100644
+--- a/research/gyarfas-nearly-bipartite/README.md
++++ b/research/gyarfas-nearly-bipartite/README.md
+@@ -1,15 +1,23 @@
+ # Gyárfás’s nearly bipartite graph conjecture
+ 
++**Full written proof with a finite computation, 12 December 2026.** Every nearly bipartite graph becomes bipartite after deleting at most five vertices. The [proof](PROOF.md) handles arbitrary parity changes inside the trees of the projective reduction. [Source audit, checks and review status](AUDIT.md). Author checks only, without independent review or Lean verification.
++
+ A finite graph is nearly bipartite if every set of $2t$ vertices contains $t$ independent vertices. Gyárfás conjectured that deleting at most five vertices always makes such a graph bipartite. His grid example needs five. His Theorem 1 characterizes the class by two forbidden subgraphs, a pair of vertex-disjoint odd cycles and a subdivision of $K_4$ whose six branch paths all have odd length. Write $\tau(G)$ for the minimum number of vertices meeting all odd cycles. [Original paper, Conjecture 1 and Theorem 1](https://www.combinatorics.org/ojs/index.php/eljc/article/view/v4i1r8) · [Author’s account, §3.5](https://users.renyi.hu/~gyarfas/Cikkek/ar2erdos.pdf) · [Research issue #808](https://github.com/1337isnot1337/solved-conjectures/issues/808).
+ 
+-The Erdős–Hajnal question with a general additive independent-set deficit was answered by Reed with a bound depending on the deficit. Gyárfás reports that Molloy and Reed believed they could obtain five but had not worked out the details. Searches of the original paper, later author account, Reed’s theorem, signed-graph decomposition literature, projective-plane width literature and repository claims found no completed proof of the five-vertex conjecture. [Reed, *Mangoes and Blueberries*](https://doi.org/10.1007/s004930050056) · [Gyárfás, p. 7](https://users.renyi.hu/~gyarfas/Cikkek/ar2erdos.pdf).
++The Erdős–Hajnal question with a general additive independent-set deficit was answered by Reed with a bound depending on the deficit. Gyárfás reports that Molloy and Reed believed they could obtain five but had not worked out the details. The [source audit](AUDIT.md) records the bounded search for a prior resolution. [Reed, *Mangoes and Blueberries*](https://doi.org/10.1007/s004930050056) · [Gyárfás, p. 7](https://users.renyi.hu/~gyarfas/Cikkek/ar2erdos.pdf).
++
++## Proof components
+ 
+-The [projective reduction](core.md) retains the parities of paths in an actual subgraph of a hypothetical counterexample. The strong condition on each individual branch path prevents replacing it without proof by a statement about signs of cycles alone. The five-vertex bound remains open here.
++The [projective reduction](core.md) retains the parities of paths in an actual subgraph of a hypothetical counterexample. The strong condition on each individual branch path prevents replacing it without proof by a statement about signs of cycles alone.
+ 
+ The [finite obstruction theorem](finite.md) bounds a counterexample to the five-vertex conjecture, if one exists, by 330 vertices. More generally it gives a quadratic bound for every transversal threshold at least six. The argument lifts a minor-minimal projective embedding into an actual subgraph before shortening paths.
+ 
+-The [Möbius grid theorem](grids.md) proves the conjecture for arbitrary subdivisions of a rectangular Möbius grid, the family from the original sharp example. A short certificate covers every parity switching on its six-by-six subgrid.
++The [eleven-edge circuits theorem](eleven.md) proves that a signed minor-minimal projective embedding of face-width six always contains a totally odd subdivision under the required homology rule. This covers subdivisions and expansions with constant parity at the branch vertices of each tree.
+ 
+-The [six-chord calculation](six-chords.md) restricts possible bit patterns when a single interior component reaches every gap. The [structural draft](middle-band.md) studies the existence of the chords. The required interior attachments remain unproved.
++The [disk calculation](splits.md) allows changes of parity at the boundary. An [exchange of two edges](PROOF.md#exchanging-a-split-with-a-crossing) rules out the only surviving pattern. The finite checks are [the eleven-node enumeration](check_eleven.py) and [the split enumeration](check_splits.py).
++
++## Earlier work
++
++The [Möbius grid theorem](grids.md) proves the conjecture for arbitrary subdivisions of a rectangular Möbius grid, the family from the original sharp example. A short certificate covers every parity switching on its six-by-six subgrid.
+ 
+-The [eleven-edge circuits theorem](eleven.md) proves that a signed minor-minimal projective embedding of face-width six always contains a totally odd subdivision under the required homology rule. This covers subdivisions and expansions with constant parity at the branch vertices of each tree. The case of varying parities within a tree remains open.
++The [six-chord calculation](six-chords.md) restricts possible bit patterns when a single interior component reaches every gap. The [structural draft](middle-band.md) studies the existence of the chords. The required interior attachments remain unproved. Neither of these last two approaches is needed for the full proof.
+diff --git a/research/gyarfas-nearly-bipartite/check_eleven.py b/research/gyarfas-nearly-bipartite/check_eleven.py
+index f28f9e38c..20e2682c4 100644
+--- a/research/gyarfas-nearly-bipartite/check_eleven.py
++++ b/research/gyarfas-nearly-bipartite/check_eleven.py
+@@ -3,6 +3,9 @@
+ from itertools import combinations, product
+ 
+ 
++if not __debug__:
++    raise RuntimeError("Enable Python assertions")
++
+ PORTS = "abcdefghijk"
+ FIRST = ("aj", "be", "cd", "fi", "gh")
+ SECOND = ("ab", "ef", "hj")
+diff --git a/research/gyarfas-nearly-bipartite/check_splits.py b/research/gyarfas-nearly-bipartite/check_splits.py
+new file mode 100644
+index 000000000..e39742878
+--- /dev/null
++++ b/research/gyarfas-nearly-bipartite/check_splits.py
+@@ -0,0 +1,253 @@
++"""Check the disk routings and exhaust the colored circuits in splits.md.
++
++Standard library only. Assertions are part of the verifier.
++"""
++
++from functools import cache
++from itertools import combinations, product
++
++if not __debug__:
++    raise RuntimeError("Enable Python assertions")
++
++ABC = "abcdefghijklm"
++SITES = tuple(product(range(11), (3, 5, 7, 9)))
++# Interior matching, branch ports and gate numbers, required bits, six paths.
++TESTS = (
++    ("ai bd fh", "bdhi", "5275", "0101", "bd bgai bh di djekfh hci"),
++    ("ai bd fh", "adfi", "4592", "0101", "af agbd ai di djekf fhci"),
++    ("aj be cd fi gh", "cegj", "5735", "0000", "cdj chg cifke ebg ej gaj"),
++    ("ai be cd fh", "acef", "9572", "0010", "af agbe aic cdje chf ekf"),
++    ("ai bd fh", "adfi", "4532", "0101", "af agbd ai di djekf fhci"),
++    ("aj be cd fi gh", "dehj", "8662", "0000", "dch difke dj ebh ej hgaj"),
++)
++
++
++def cross(a, b):
++    i, j = sorted(a)
++    u, v = b
++    return (i < u < j) != (i < v < j)
++
++
++def network(sites):
++    """Return the medial matching and the ordered copies of the eleven ports."""
++    groups, ends, cuts = [], {}, {}
++    count = 0
++    for i in range(11):
++        ks = sorted((k for j, k in sites if j == i), reverse=True)
++        groups.append(range(count, count + len(ks) + 1))
++        ends[(2*i - 1) % 22] = 2*count
++        for k in ks:
++            forward = (2*i + k - 1) % 22
++            cuts.setdefault(forward, []).append((k, 2*count + 1, 2*count + 2))
++            count += 1
++        ends[2*i] = 2*count + 1
++        count += 1
++    arcs = []
++    for j in range(11):
++        if j in cuts and j+11 in cuts:
++            return None
++        head = j if j in cuts else j+11
++        prev = ends[(head + 11) % 22]
++        for _, left, right in sorted(cuts.get(head, ()), reverse=True):
++            arcs.append((prev, left))
++            prev = right
++        arcs.append((prev, ends[head]))
++    assert sorted(sum(arcs, ())) == list(range(2*count))
++    if sum(cross(x, y) for x, y in combinations(arcs, 2)) != 55:
++        return None
++    return arcs, groups
++
++
++def prefix(arcs):
++    """Xor of two entries gives the set of chords across that interval."""
++    changes = [0] * (2 * len(arcs))
++    for j, (a, b) in enumerate(arcs):
++        changes[a] = changes[b] = 1 << j
++    out = [0]
++    for delta in changes:
++        out.append(out[-1] ^ delta)
++    return out
++
++
++def linked(arcs, pairs):
++    """Lam's interval inequalities for a partial matching, including singletons."""
++    n = len(arcs)
++    perm = list(range(n))
++    for a, b in pairs:
++        assert a != b and perm[a] == a and perm[b] == b
++        perm[a], perm[b] = b, a
++    target = [(2*i+1, 2*perm[i]) for i in range(n)]
++    assert not any(cross(e, f) for e, f in combinations(target, 2))
++    m, t = prefix(arcs), prefix(target)
++    return all((m[i] ^ m[j]).bit_count() >= (t[i] ^ t[j]).bit_count()
++               for j in range(1, 2*n+1) for i in range(j))
++
++
++def paths(rim, disk, bits, routes):
++    """rim gives cyclic order and the original port at each node."""
++    edges = {frozenset((u, v)): int(a != b)
++             for (u, a), (v, b) in zip(rim, rim[1:] + rim[:1])}
++    for e in disk:
++        assert frozenset(e) not in edges
++        edges[frozenset(e)] = 0
++    used, pairs = set(bits), set()
++    for walk in routes.split():
++        assert len(set(walk)) == len(walk) and used.isdisjoint(walk[1:-1])
++        used.update(walk[1:-1])
++        pairs.add(frozenset((walk[0], walk[-1])))
++        parity = bits[walk[0]] ^ bits[walk[-1]]
++        for a, b in zip(walk, walk[1:]):
++            parity ^= edges[frozenset((a, b))]
++        assert parity == 1
++    assert len(bits) == 4 and len(routes.split()) == 6
++    assert pairs == set(map(frozenset, combinations(bits, 2)))
++
++
++def rim_order(groups):
++    return [(ABC[j], i) for r in range(11) for i in [5*r % 11]
++            for j in reversed(groups[i])]
++
++
++def check_tests():
++    counts = []
++    for matching, branches, digits, bits, routes in TESTS:
++        pairs = matching.split()
++        ports = {ABC.index(a): int(h) for a, h in zip(branches, digits)}
++        paths(rim_order([[i] for i in range(11)]), pairs,
++              dict(zip(branches, map(int, bits))), routes)
++        local = [s for s in SITES if s[0] in ports]
++        count = 0
++        for cuts in subsets(local):
++            arcs, groups = network(cuts)
++            def node(a):
++                i = ABC.index(a)
++                return groups[i][sum(k > ports[i] for j, k in cuts if j == i)]
++            assert linked(arcs, [(node(a), node(b)) for a, b in pairs])
++            count += 1
++        counts.append(count)
++    assert counts == [3200, 4224, 3744, 1888, 4224, 2560]
++    print("Local four-port tests:", counts)
++
++
++@cache
++def compatible(a, b):
++    return network([a, b]) is not None
++
++
++def subsets(options, fixed=()):
++    """List every subset extending fixed whose pairs pass the geometric tests."""
++    yield fixed
++    for j, a in enumerate(options):
++        tail = [b for b in options[j+1:] if compatible(a, b)]
++        yield from subsets(tail, fixed + (a,))
++
++
++def words():
++    # One bit of an integer for each assignment to the ten free initial colors.
++    # Gate 10 has color 0 at port a. All other colors follow from the cuts.
++    all_bits = (1 << 1024) - 1
++    initial = [0] + [sum(1 << t for t in range(1024) if t & (1 << j))
++                            for j in range(10)]
++    tests = []
++    for _, branches, digits, bits, _ in TESTS:
++        for d, r in product((1, -1), range(11)):
++            tests.append([((d*ABC.index(a)+r) % 11,
++                           int(h) if d == 1 else 11-int(h), int(b))
++                          for a, h, b in zip(branches, digits, bits)])
++    checked = 0
++    for anchor in [(0, 3), (0, 5)]:
++        rest = [s for s in SITES if s != anchor and compatible(anchor, s)]
++        for cuts in subsets(rest, (anchor,)):
++            checked += 1
++            offsets = [0] * 11
++            for i, k in cuts:
++                offsets[i] ^= 1 << k
++            def color(i, h):
++                return initial[i] ^ (all_bits if (offsets[i] >> (h+1)).bit_count() % 2 else 0)
++            live = all_bits
++            for i, k in cuts:
++                # The original crossing of the two wires must be an odd edge.
++                j = (i - 5*k) % 11
++                live &= ~(color(j, 10) ^ color((j+5) % 11, 1))
++            for test in tests:
++                if not live:
++                    break
++                same, opposite = live, live
++                for i, h, b in test:
++                    c = color(i, h)
++                    same &= c if b else ~c
++                    opposite &= ~c if b else c
++                live &= ~(same | opposite)
++            while live:
++                bit = live & -live
++                live -= bit
++                word = "".join(str(int(bool(bit & color(i, h)))) for i in range(11)
++                               for h in (10, 8, 6, 4, 2) if h == 10 or (i, h+1) in cuts)
++                yield tuple(sorted(cuts)), word
++    assert checked == 200446
++    print("Normalized cut sets checked (including overlaps):", checked)
++
++
++# One pair-only witness and four witnesses using a single tripod.
++# Each tuple lists cuts, word, fixed pairs, tripod leaves and the auxiliary node,
++# then the six-path lists (center bit 0 first, 1 second).
++CASES = (
++    (((0, 3), (8, 9)), "0101111101000", "ae bc fh jm", "",
++     ("ab ae agmj bcidj bhfle ekj",)),
++    (((0, 3), (9, 7)), "0110011011100", "bd fh jl", "aeim",
++     ("hbaz hci hfl idjl iz lkez", "ab agmflke az bdje bhciz ez")),
++    (((0, 5),), "011101100110", "ac ef ij", "dhkl",
++     ("abhz acid aglfk djek dz kz", "fej fkz flgabh hcij hz jdz")),
++    (((0, 5),), "011100100110", "be gh kl", "afji",
++     ("hbaz hcidj hgl jekl jz lfz", "ab aglf az bekf bhcidjz fz")),
++    (((0, 5), (10, 7)), "0111001001110", "ak ce gh", "bfji",
++     ("ab agmlfz akej bhcidj bz jz", "cekf chg cidjz flmg fz gabz")),
++)
++REFLECTED = (((0, 5), (9, 9)), "0111011001100")
++LAST = (((0, 3),), "010111110000")
++
++
++def check_cases(found):
++    assert found == {REFLECTED, LAST} | {(s, w) for s, w, *_ in CASES}
++    sites, word = REFLECTED
++    _, groups = network(sites)
++    new_sites = tuple(sorted(((9-i) % 11, 12-k) for i, k in sites))
++    new_word = "".join(word[j] for i in range(11) for j in reversed(groups[(9-i) % 11]))
++    assert (new_sites, new_word) == CASES[1][:2]
++    for sites, word, fixed, tripod, lists in CASES:
++        arcs, groups = network(sites)
++        pairs = fixed.split()
++        links = [""]
++        if tripod:
++            a, b, c, d = sorted(tripod)
++            links = [a+c, b+d]
++            # The outermost fixed paths cut off pairwise disjoint intervals
++            # missing the four terminals of the two diagonals.
++            boundary = ABC[:len(arcs)]
++            covered = set()
++            for x, y in pairs:
++                i, j = sorted((boundary.index(x), boundary.index(y)))
++                intervals = [boundary[i:j+1], boundary[j:] + boundary[:i+1]]
++                cap, = (s for s in intervals if set(tripod).isdisjoint(s))
++                assert covered.isdisjoint(cap)
++                covered.update(cap)
++        for arc in links:
++            matching = pairs + ([arc] if arc else [])
++            assert linked(arcs, [(ABC.index(x), ABC.index(y)) for x, y in matching])
++        disk = pairs + [v+"z" for v in tripod[:3]]
++        colors = dict(zip(ABC, map(int, word)))
++        assert len(lists) == len(links)
++        for b, walks in enumerate(lists):
++            colors["z"] = b
++            ends = {end for walk in walks.split() for end in (walk[0], walk[-1])}
++            paths(rim_order(groups), disk, {u: colors[u] for u in ends}, walks)
++    _, groups = network(LAST[0])
++    w = LAST[1]
++    odd = {(2*i-1) % 11 for i in range(11) if w[groups[i][0]] == w[groups[(i+5) % 11][-1]]}
++    assert odd == {0, 2}
++    print("Seven words. Six ruled out by paths. Last crossing indices:", sorted(odd))
++
++
++if __name__ == "__main__":
++    check_tests()
++    check_cases(set(words()))
+diff --git a/research/gyarfas-nearly-bipartite/eleven.md b/research/gyarfas-nearly-bipartite/eleven.md
+index 4f9b92e7e..83bdc34df 100644
+--- a/research/gyarfas-nearly-bipartite/eleven.md
++++ b/research/gyarfas-nearly-bipartite/eleven.md
+@@ -1,14 +1,14 @@
+ # Cutting along the eleven-edge circuits
+ 
+-**Partial theorem for [Gyárfás's five-vertex conjecture](https://doi.org/10.37236/1293), 12 December 2026.** Let $H$ be a minor-minimal projective-plane embedding of face-width six. Label its edges modulo two so that the cycles of sum one are precisely the noncontractible cycles. Then $H$ contains a subdivision of $K_4$ with sum one on **each** of the six branch paths. In particular this holds for every choice of vertex switches.
++**First step for [Gyárfás's five-vertex conjecture](https://doi.org/10.37236/1293), 12 December 2026.** Let $H$ be a minor-minimal projective-plane embedding of face-width six. Label its edges modulo two so that the cycles of sum one are precisely the noncontractible cycles. Then $H$ contains a subdivision of $K_4$ with sum one on **each** of the six branch paths. In particular this holds for every choice of vertex switches.
+ 
+-Thus the obstruction in the [finite reduction](finite.md) cannot be just a subdivision of such a minimal embedding. There is also a restriction on expansion into trees, explained below. The full [question in #808](https://github.com/1337isnot1337/solved-conjectures/issues/808) remains open here.
++Thus the obstruction in the [finite reduction](finite.md) cannot be just a subdivision of such a minimal embedding. There is also a restriction on expansion into trees, explained below. The [full proof](PROOF.md) handles the remaining expansions separately.
+ 
+ ## A disk routing fact
+ 
+ A grove of a graph in a closed disk is a spanning forest in which every tree meets the set of boundary nodes. Its partition of the boundary records which nodes are in the same tree. A prescribed noncrossing partition is attainable if and only if there are vertex-disjoint connected subgraphs for the parts, each containing just its prescribed boundary nodes, provided every graph component meets the boundary. Indeed we may prune to trees and attach omitted vertices one by one.
+ 
+-We use the following form of [Lam, *Electroid varieties and a compactification of the space of electrical networks*, arXiv v4](https://arxiv.org/pdf/1402.6261v4), Theorems 5.28 and 5.32, Corollary 4.18 and `4.7. Give the edges positive conductances. By Theorem 2.13 and Proposition 4.4 we may use an electrically equivalent critical disk network without changing the attainable partitions. In a critical network the medial strands run between the $2n$ positions flanking the $n$ boundary nodes, without self-crossings or repeated crossings of a pair. Denote their matching by $M$. For a partition $P$, draw its noncrossing matching $M_P$ by joining the position just after each node to the position just before its cyclic successor in its part, including singleton parts.
++We use the following form of [Lam, *Electroid varieties and a compactification of the space of electrical networks*, arXiv v4](https://arxiv.org/pdf/1402.6261v4), Theorems 5.28 and 5.32, Corollary 4.18 and Section 4.7. Give the edges positive conductances. By Theorem 2.13 and Proposition 4.4 we may use an electrically equivalent critical disk network without changing the attainable partitions. In a critical network the medial strands run between the $2n$ positions flanking the $n$ boundary nodes, without self-crossings or repeated crossings of a pair. Denote their matching by $M$. For a partition $P$, draw its noncrossing matching $M_P$ by joining the position just after each node to the position just before its cyclic successor in its part, including singleton parts.
+ 
+ For a matching $A$ put $c_A(I)$ equal to the number of pairs with exactly one end in the circular interval $I$ of positions. The criterion for $P$ is
+ ```math
+@@ -28,13 +28,13 @@ is attainable. In fact, on any interval of twelve positions consisting of both p
+ 
+ More generally let a connected cellular projective graph have the signing in the theorem, transversal number at least six and exactly six edges of label one. The duals of these six edges form a mod-two cycle, by the facial sums. It is homologically nonzero by its intersection with a noncontractible cycle. In a decomposition into simple dual cycles some cycle is noncontractible. Its crossed edges meet every noncontractible primal cycle, so choosing one endpoint per crossed edge gives a transversal. It therefore uses all six.
+ 
+-Cut along this dual cycle and retain the cut ends as degree-one boundary vertices. They are paired oppositely in the twelve-term boundary order. Every remaining whole edge has label zero. Every component meets the boundary by connectedness before cutting. For any six consecutive leaves, a separator of size at most five from the complementary leaves would give a transversal. Replace any separator leaves by their neighbors. Color the surviving disk components by bits so that those touching one half receive zero and those touching the other receive one. Restoring the cut edges then gives the prescribed labels as differences of endpoint bits, a contradiction. Hence the disjoint paths needed above exist by Menger's theorem.
++Cut along this dual cycle and retain the cut ends as degree-one boundary vertices. They are paired oppositely in the twelve-term boundary order. Every remaining whole edge has label zero. The cut is a disk since the simple dual curve is one-sided. Every component meets the boundary by connectedness before cutting. For any six consecutive leaves, a separator of size at most five from the complementary leaves would give a transversal. Replace any separator leaves by their neighbors. Color the surviving disk components by bits so that those touching one half receive zero and those touching the other receive one. Restoring the cut edges then gives the prescribed labels as differences of endpoint bits, a contradiction. Hence the disjoint paths needed above exist by Menger's theorem.
+ 
+ Prune the four trees of the displayed partition to tripods. The leaves have degree one so the four centers are internal. Restoring the six cut edges joins the four tripods once per pair. This gives the required subdivision, with one odd edge on each path.
+ 
+ ## A disk for each pseudoline
+ 
+-The [medial description](middle-band.md#the-radial-graph-as-a-chamber-graph) gives a checkerboard arrangement of twelve projective pseudolines, each pair meeting once, with no triple point. Here are the details of the input. [Randby's theorem as stated by Mohar, Theorem 4.3](https://users.fmf.uni-lj.si/mohar/Reprints/1997/BM97_MS47_Mohar_FaceWidth.pdf#page=12) gives 66 edges and connects all such minimal embeddings by star-triangle moves. Start with twelve straight lines in general position. The complement is checkerboard colorable since any closed curve transverse to them has even total crossing parity. Connect opposite black cells at each crossing. The radial graph is the chamber graph. Any noncontractible radial walk crosses each line, so the width is at least six. By the [face-width argument](finite.md) and Randby's edge count this 66-edge example is minimal. In the medial diagram each exchange is the passage of a pseudoline past the opposite crossing of an empty triangle. Its sides use three different pseudolines, and the move preserves the stated arrangement properties.
++The medial description gives a checkerboard arrangement of twelve projective pseudolines, each pair meeting once, with no triple point. Here are the details of the input. [Randby's theorem as stated by Mohar, Theorem 4.3](https://users.fmf.uni-lj.si/mohar/Reprints/1997/BM97_MS47_Mohar_FaceWidth.pdf#page=12) gives 66 edges and connects all such minimal embeddings by star-triangle moves. Start with twelve straight lines in general position. The complement is checkerboard colorable since any closed curve transverse to them has even total crossing parity. Connect opposite black cells at each crossing. The radial graph is the chamber graph. Any noncontractible radial walk crosses each line, so the width is at least six. By the [face-width argument](finite.md) and Randby's edge count this 66-edge example is minimal. In the medial diagram each exchange is the passage of a pseudoline past the opposite crossing of an empty triangle. Its sides use three different pseudolines, and the move preserves the stated arrangement properties.
+ 
+ Fix one line $p$ and cut the surface along it. The other eleven pseudolines give simple arcs in the disk, each pair crossing once. Their ends on the boundary are paired oppositely. The black chambers touching the boundary give eleven different nodes. Indeed a chamber cannot reach two separated open boundary intervals, since on the shorter boundary arc between them some strand changes side exactly once. Successive boundary chambers alternate in color. The disk graph joining the black chambers at interior crossings is a critical network with these eleven arcs as medial strands. It is connected, as one can also see by walking around the white cells, where consecutive black neighbors are joined at a corner. Every noncrossing partition is therefore available.
+ 
+diff --git a/research/gyarfas-nearly-bipartite/finite.md b/research/gyarfas-nearly-bipartite/finite.md
+index 052319ffe..735a89460 100644
+--- a/research/gyarfas-nearly-bipartite/finite.md
++++ b/research/gyarfas-nearly-bipartite/finite.md
+@@ -2,7 +2,7 @@
+ 
+ **Theorem.** Let $k\ge6$. Suppose a finite simple graph $G$ has no two vertex-disjoint odd cycles and needs at least $k$ vertices deleted to become bipartite. Then a subgraph of $G$ can be shortened along internally disjoint degree-two paths, preserving each path’s parity, to give a simple graph $J$ with at most $5(2k^2-k)$ vertices that still needs at least $k$ deletions. Every totally odd $K_4$ subdivision in $J$ lifts to one in $G$.
+ 
+-In particular, if Gyárfás’s conjecture is false, it has a counterexample on at most **330 vertices**. The theorem does not decide whether a counterexample exists. The finite bound applies uniformly to the transversal threshold; the proof does not enumerate graphs.
++In particular, if Gyárfás’s conjecture is false, it has a counterexample on at most **330 vertices**. This reduction by itself gives a size bound. The [five-vertex proof](PROOF.md) excludes such a counterexample. The finite bound applies uniformly to the transversal threshold; the proof does not enumerate graphs.
+ 
+ ## Face-width and hitting sets
+ 
+diff --git a/research/gyarfas-nearly-bipartite/splits.md b/research/gyarfas-nearly-bipartite/splits.md
+new file mode 100644
+index 000000000..1ea2b3b35
+--- /dev/null
++++ b/research/gyarfas-nearly-bipartite/splits.md
+@@ -0,0 +1,104 @@
++# The disk calculation with split vertices
++
++This proves the restriction used in the [five-vertex theorem](PROOF.md#finishing-the-proof). Fix one pseudoline $p$ with at least one split in the model of that proof. Denote by $D$ the original minimal signed graph and by $H$ the result of contracting its trees. Assume there is no totally odd subdivision.
++
++**Restriction.** There is just one split on $p$. In one direction from this split to the crossing with its partner line there are two intervening crossings. The first of them has label one. The partner crossing has label one and all nine remaining crossings have label zero.
++
++## Reading the disk
++
++Cut along $p$ as in the [eleven-edge argument](eleven.md#a-disk-for-each-pseudoline). The black boundary chambers, called ports, are $i=0,\ldots,10$ in cyclic order. Number the 22 strand ends modulo 22, with end $2i$ just after port $i$ and end $2i-1$ just before it. Opposite ends belong to one strand, so crossings on $p$ are numbered modulo eleven. The exterior edge from $i$ to $i+5$ uses ends $2i-1$ and $2i+10$. It leaves $i$ at its **before** end and enters $i+5$ at its **after** end.
++
++For a port $i$, number the other strands by $k=1,\ldots,11$ according to their forward end
++```math
++ r=2i+k-1\pmod {22}.
++```
++Their backward ends are $r+11$. A strand incident with the port's black chamber gives one side. From the before corner to the after corner along the interior boundary of the chamber, these sides are in **decreasing** order of $k$, starting at 11 and ending at 1. Here and below positions in a chamber refer to the unsplit arrangement.
++
++To check the order, the chamber is on a fixed side of every strand. Each strand has a single interval adjacent to it, if any, since the other strands each cross that strand once. For two incident strands with indices $k<l$, their crossing is on the forward part of strand $l$ from the chamber and on the backward part of strand $k$. Indeed, going forward along the disk boundary from the port, end $k$ comes before end $l$, and each strand separates the disk. Thus the forward tails from the chamber to the forward ends are disjoint. In the region between the chamber boundary and the rest of the disk boundary their order gives the assertion.
++
++A split at port $i$ uses an intervening strand $k$. Its partner crossing on $p$ is $r$ modulo eleven. The arc forward to it passes $k-1$ crossings. To see that this is one of the two sector choices in the [exchange](PROOF.md#exchanging-a-split-with-a-crossing), the boundary interval from the port to that end stays on the chamber side of the partner strand. The part of the strand from the chamber to that end completes the sector. Since the two sides at a split are nonadjacent, and since $k-1$ is even, the possibilities are
++```math
++ k\in\{3,5,7,9\}.
++```
++Call $(i,k)$ a site. A strand cannot occur twice at the same port. Two different tree edges cannot define the same site either. The corresponding partitions of the leaves would agree, although each intermediate vertex has another branch.
++
++## The circuit in the actual graph
++
++At $i$, join the two exterior contacts by their tree path. Regard the external half-edges as attached leaves when describing the tree. Every vertex on the path between the two contacts has at least one interior arm, by minimum degree. Here an arm leads to a corner of the chamber other than the two exterior corners, and its attachment to the path is the median of the three contacts. The arms are consecutive at each path vertex and their attachments respect the disk order by planarity. The edges between successive path vertices are exactly the tree edges marked by splits on this side.
++
++Together these paths and the exterior edges give a circuit. A disk part of it is traversed from after to before when the exterior steps are $+5$. Cutting away the exterior edges leaves the rest drawn in a disk, with these paths on its boundary. This follows also by expanding each boundary chamber into its tree inside a small disk and drawing the boundary along the path between its two exterior half-edges. The homology rule gives vertex bits in the disk. Disk paths have sum the difference of endpoint bits and exterior edges have sum one plus this difference. We may complete an exterior edge by any disk route between its endpoints, since the result passes across $p$ once. The disk graph before expansion is connected and keeping the boundary paths preserves this property.
++
++Use gates $h=1,\ldots,10$ to name arms. If the consecutive chamber sides at an interior corner have indices $l>r$, that arm serves every gate $r\le h<l$. Let $b(i,h)$ be its attachment bit. The bits change between consecutive gates exactly at the splits, since every tree edge is odd. Thus the ordered copies of port $i$ in disk order have the values encountered while reading $h$ from 10 down to 1, taking one copy per run. Gate 10 is at the before contact and gate 1 at the after contact.
++
++The partner crossing for $(i,k)$ is the exterior edge leaving $j=i-5k$ modulo eleven, because $2j-1$ is congruent to $2i+k-1$ modulo eleven. Its known oddness says
++```math
++ b(j,10)=b(j+5,1).
++```
++
++## Which disk routes are available?
++
++Temporarily retain any subset of the splits on $p$. At each retained site separate the interior arms into the groups before and after that site. For the disk network use one boundary node per resulting group, omitting the circuit edges. In the interior use $H$ without further expansion. Every component meets the boundary, since splitting boundary nodes preserves each interior vertex’s path to its first boundary contact. This network has the same 55 internal crossings as the unsplit disk. In its medial graph the old strand segment at the gap between consecutive arms has simply been cut, with its two loose ends taken out to the boundary through that gap. This is the inverse of identifying those consecutive boundary nodes. In particular the strands are lensless, being pieces of the old ones.
++
++The following gives its medial matching using only the listed sites.
++
++1. For each retained site $(i,k)$ insert two new strand ends between the resulting neighboring copies of $i$. These are the after end of the earlier copy and the before end of the later one. Sites at one port are taken in decreasing order of $k$.
++2. All cuts on a given strand use the same forward end $r$. Indeed, fix one end of that strand. On its two sides the other ten ends from it to the opposite end occur in reverse orders, since all pairs cross. At a port touching the strand, the set of strands crossed up to the contact, starting at the fixed end, must be an initial segment of the list on that side. Indeed a strand separates the initial end from the port exactly when its endpoint occurs before that port along this side. The contact and the port are in the closure of the same chamber, hence on the same side of every other strand. These initial segments are nonempty and proper for retained cuts. Nonempty proper prefixes in the two reverse orders cannot be nested, whereas the sets along the strand are nested. Hence all cuts are on one side.
++3. From the backward end to the forward end those contacts are in decreasing order of $k$. In fact there are $k-1$ crossings still to go from a contact to its forward end by the sector disk argument. For a fixed forward end, $k$ also determines $i$ uniquely. At each cut the incoming piece ends at the after end of the earlier copy and the outgoing piece starts at the before end of the later copy. For a single cut this is forced by nonalternation of the two disjoint tails, since the forward end is reached first from the port along the boundary. Further cuts just subdivide these pieces. Uncut strands still join their original ends.
++
++Every pair of sites present must pass two necessary tests even when all other sites are ignored. The common-forward-end condition must hold. Also exactly 55 pairs of pieces have alternating endpoints, since each original pair of strands crossed once, every crossing remains, and any two pieces cross at most once. We use these only as necessary conditions.
++
++For a noncrossing partial matching of the new nodes the [disk routing criterion](eleven.md#a-disk-routing-fact) tests the matching with all other nodes singletons. The paths obtained then avoid all other nodes. Expanding interior vertices back into their trees lifts any chosen paths. If there is a tripod center in the interior, use the median of the three contacts. We never require its bit in advance.
++
++## Six tests at specified gates
++
++Return to letters `a` through `k` for the **original** eleven ports. Each row asks for disjoint disk pairs and specifies a gate at each of four branch ports. In the bit column the four bits are in the order shown by the gates. The same test works for the complementary word. The six paths use either a named disk pair or one exterior step at a time.
++
++| Pairs | Gates | Bits | Six paths |
++| --- | --- | --- | --- |
++| `ai bd fh` | `b5 d2 h7 i5` | `0101` | `bd bgai bh di djekfh hci` |
++| `ai bd fh` | `a4 d5 f9 i2` | `0101` | `af agbd ai di djekf fhci` |
++| `aj be cd fi gh` | `c5 e7 g3 j5` | `0000` | `cdj chg cifke ebg ej gaj` |
++| `ai be cd fh` | `a9 c5 e7 f2` | `0010` | `af agbe aic cdje chf ekf` |
++| `ai bd fh` | `a4 d5 f3 i2` | `0101` | `af agbd ai di djekf fhci` |
++| `aj be cd fi gh` | `d8 e6 h6 j2` | `0000` | `dch difke dj ebh ej hgaj` |
++
++For each row retain **all** splits at the four branch ports and none at other ports. At a branch use the copy serving the specified gate. The [checker](check_splits.py) enumerates subsets of the sixteen possible sites at these four ports satisfying the two pairwise tests. It verifies every required matching by the interval inequalities. There are respectively 3,200, 4,224, 3,744, 1,888, 4,224 and 2,560 subsets. For an unmarked port the disk path may arrive at any arm.
++
++To use the paths, keep the circuit and the selected matching. There is at most one matching endpoint per original port. At each such port the two exterior contacts and this one arm meet at a median. At the four branches those medians have the specified bits. Elsewhere the actual bit cancels along each branch path. No two parts can conflict inside a tree, since at most three incidences are used there. In particular this table uses one symbol per original port even if it has several copies. For instance, in the first row `bgai` has two exterior steps, `bg` and `ga`, and uses `ai` in the disk. Its endpoint bits differ, so its label is one. Each listed path has label the sum of the branch bits plus its number of exterior steps. All six sums are odd for the indicated tuple. This excludes the tuple and its complement. Rotate the ports in all eleven ways and reflect as well, replacing $h$ by $11-h$ upon reflection.
++
++## Enumeration and final witnesses
++
++Rotate and reflect so that a split is at $(0,3)$ or $(0,5)$, then complement all bits if necessary to make $b(0,10)=0$. The verifier enumerates every pairwise admissible subset of the 44 sites extending either choice. There are 200,446 visits counting overlaps. For each, the ten remaining gate-10 bits have 1,024 assignments. A bit of a Python integer represents one whole assignment. At each port toggle the gate-10 bit once for every split above the requested gate. Intersect with the partner equalities and remove the two forbidden tuples for every transformed row.
++
++The seven distinct survivors are below. Words now give the bits of **all copies** in disk order. A site `ik` in this table means port letter `i` and index `k`.
++
++| Sites | Word | Disposition |
++| --- | --- | --- |
++| `a3` | `010111110000` | Exchange |
++| `a3 i9` | `0101111101000` | Pair paths |
++| `a3 j7` | `0110011011100` | Tripod I |
++| `a5 j9` | `0111011001100` | Tripod I after reflection |
++| `a5` | `011101100110` | Tripod II |
++| `a5` | `011100100110` | Tripod III |
++| `a5 k7` | `0111001001110` | Tripod IV |
++
++Reflect the fourth row by $i\mapsto 9-i$ modulo eleven and reverse each port's copies to obtain the third. For the remaining path witnesses **reletter the individual copies** in disk order starting at `a`. Retain all splits. For example the second row has circuit order `bagmflekjdich`. On the circuit, moves within one original port have zero exterior count. The move from one port to the next counts one. The endpoint-bit formula therefore handles both kinds of step, including the actual odd tree edges.
++
++The pair witness uses `ae bc fh jm` and the six paths `ab ae agmj bcidj bhfle ekj`.
++
++For the tripod rows below take the indicated three leaves and the auxiliary fourth node. In their cyclic order the two diagonals cross. The checker verifies the fixed pairs together with **either** diagonal separately. Just as in the [eleven-node tripod argument](eleven.md#the-boundary-calculation), take the peripheral paths outermost away from these four nodes. Each fixed pair cuts off a boundary interval containing none of the four, and these intervals for the listed pairs have disjoint interiors. The two diagonals can then be drawn as graph paths avoiding the same fixed pairs. Use the whole diagonal that joins two leaves. From the leaf opposite the auxiliary node follow the other diagonal up to its first meeting with that path. This gives the tripod with internal center `z`.
++
++| Case | Fixed pairs | Leaves | Auxiliary | Paths for center bit zero | Paths for center bit one |
++| --- | --- | --- | --- | --- | --- |
++| I | `bd fh jl` | `aei` | `m` | `hbaz hci hfl idjl iz lkez` | `ab agmflke az bdje bhciz ez` |
++| II | `ac ef ij` | `dhk` | `l` | `abhz acid aglfk djek dz kz` | `fej fkz flgabh hcij hz jdz` |
++| III | `be gh kl` | `afj` | `i` | `hbaz hcidj hgl jekl jz lfz` | `ab aglf az bekf bhcidjz fz` |
++| IV | `ak ce gh` | `bfj` | `i` | `ab agmlfz akej bhcidj bz jz` | `cekf chg cidjz flmg fz gabz` |
++
++All copies are now retained, so different copies of one original port are genuinely distinct vertices along its tree path. The interior connections meet that path only at the indicated copies. In each witness the six paths have distinct branch pairs, disjoint interiors, and odd label sums. The checker verifies these facts for both possible center bits.
++
++Only `a3` with `010111110000` remains. Its odd exterior crossings have indices zero and two. Crossing two is the partner crossing, so the first intervening edge is odd and the second even. This proves the restriction used in the [exchange argument](PROOF.md#finishing-the-proof).
++
++## Replay
++
++Run `python3 research/gyarfas-nearly-bipartite/check_splits.py` from the research root with ordinary assertions enabled. It uses only the Python standard library. The verifier checks a finite part of a written proof. In particular the exchange and the lift from disk connections to the original signed graph are mathematical arguments above.

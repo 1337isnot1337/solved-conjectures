@@ -1,0 +1,1171 @@
+diff --git a/.github/workflows/verify.yml b/.github/workflows/verify.yml
+index 824fa08ff..c2d16c9d0 100644
+--- a/.github/workflows/verify.yml
++++ b/.github/workflows/verify.yml
+@@ -473,12 +473,16 @@ jobs:
+         run: |
+           python3 results/fiscus-grid-game/verify_strategy.py
+           python3 results/fiscus-grid-game/check_minimax.py
+-      - name: Check finite cases for five open-problem results
++      - name: Check finite cases for four open-problem results
+         run: |
+           python3 results/erdos-block-size-multiplicity/check_field.py
+           python3 results/erdos-hajnal-set-mapping/check.py
+           python3 results/erdos-hammer-838/check_binary.py
+           python3 results/erdos-bounded-blocking-set/check_spread.py
++      - name: Check Gyárfás's five-vertex bound and the earlier grid case
++        run: |
++          python3 results/gyarfas-nearly-bipartite/check_eleven.py
++          python3 results/gyarfas-nearly-bipartite/check_splits.py
+           python3 results/gyarfas-nearly-bipartite/check_grid.py
+       - name: Check exact-weight strong WOM encoding and decoding
+         run: python3 results/constant-weight-strong-wom/verify.py
+diff --git a/CONTENTS.md b/CONTENTS.md
+index fc0c87118..1b734f06f 100644
+--- a/CONTENTS.md
++++ b/CONTENTS.md
+@@ -47,7 +47,6 @@ The [26 November theorem collection](docs/research-results/README.md) gives the
+ - **Soukup’s complementary graph product problem.** Under the bounded proper forcing axiom, every graph on an infinite set of size at most the first uncountable cardinal whose adjacency is a Boolean function of finitely many order comparisons satisfies the exact chromatic product equality with its complement. A single Cohen real gives a counterexample in dimension two. In ZFC each witness would have a monochromatic induced infinite matching under every countable edge coloring on every uncountable restriction of either factor. This gives chromatic equality for open decoders using countably many well-orders shorter than the square of the first uncountable ordinal. [Induced-matching proof](results/soukup-complementary-graph-product/DIRECTED-OPEN.md) [Ordinal thresholds and equivalent axiom](results/soukup-complementary-graph-product/SOCA-CONVERSE.md) · [Grids and higher-arity order patterns](results/soukup-complementary-graph-product/ARONSZAJN-GRIDS.md) · [Boolean order theorem and sharp four-color bound](results/soukup-complementary-graph-product/BOOLEAN-ORDERS.md) · [Construction, sources and scope](results/soukup-complementary-graph-product/).
+ - **Komjáth’s property B problem.** Cinna Davis proved that the full family has property B exactly when its stable core does. The discarded sets admit pairwise disjoint cofinite subsets, and recoloring recovers both colors on every edge. [Core reduction](results/komjath-property-b/LOW-CODEGREE-PEELING.md) · [Independent review](results/komjath-property-b/PEELING-REVIEW.md). There is an almost-disjoint family of infinite sets on a countable ground set, with no singleton intersections, that admits a proper two-coloring yet defeats every attempt to put two points of each color in every edge. [Proof](results/komjath-property-b/PROOF.md) · [Scope and sources](results/komjath-property-b/) · [Issue #846](https://github.com/1337isnot1337/solved-conjectures/issues/846).
+ - **Erdős’s bounded blocking-set problem.** Translation planes of bounded dimension over a kernel field of bounded characteristic have blocking sets meeting each line in a uniformly bounded number of points. [Proof](results/erdos-bounded-blocking-set/PROOF.md) · [Scope and sources](results/erdos-bounded-blocking-set/) · [Issue #803](https://github.com/1337isnot1337/solved-conjectures/issues/803).
+-- **Gyárfás’s nearly bipartite graph conjecture.** If Gyárfás’s conjecture has a counterexample, one exists on at most 330 vertices. The conjecture holds for arbitrary subdivisions of rectangular Möbius grids. [Proof](results/gyarfas-nearly-bipartite/finite.md) · [Scope and sources](results/gyarfas-nearly-bipartite/) · [Issue #808](https://github.com/1337isnot1337/solved-conjectures/issues/808).
+ - **Multicolor Steiner triple system sail problem.** For every fixed number of colors, almost every Steiner triple system has a positive density of monochromatic sails in every vertex subset of fixed positive density, simultaneously for all block colorings. [Proof](results/multicolor-steiner-sail/random-systems.md) · [Scope and sources](results/multicolor-steiner-sail/) · [Issue #852](https://github.com/1337isnot1337/solved-conjectures/issues/852).
+ - **Blázsik–Lemons one-intersection conjecture.** A finite hypergraph whose edges have size at least two and whose distinct edges never meet in exactly one vertex admits a proper weak coloring that is rainbow on every part of any prescribed partition into equal-sized blocks of size at least two. [Proof](results/blazsik-lemons-one-intersection/PROOF.md) · [Scope and sources](results/blazsik-lemons-one-intersection/) · [Issue #842](https://github.com/1337isnot1337/solved-conjectures/issues/842).
+ - **Erdős–Sauer conjecture.** The leading asymptotic for each fixed uniformity follows from earlier covering and packing theorems. The note gives explicit packing savings starting at uniformity three. The exact bound holds with at most two cliques through each edge. [Research note](docs/erdos-sauer-research.md) · [Issue #72](https://github.com/1337isnot1337/solved-conjectures/issues/72).
+@@ -744,6 +743,7 @@ Both complete arguments passed independent internal mathematical review. They ar
+ | [Plasma AI’s rainbow seven-cycle questions and exact odd-cycle thresholds](results/rainbow-seven-cycle/) | For $`1/4\lt q\lt1/2`$, the sharp seven-cycle coefficient is $`q-s^3`$ where $`q=1/2-3s^2+4s^3`$ and $`0\lt s\lt1/2`$. For some $`c>0`$, all large $`n`$, odd $`7\le\ell\le cn`$ and $`1\le j\le cn`$ edges above the bipartite threshold, the minimum palette and the minimum largest common-cycle family are determined exactly, including all extremal hosts. | ⬜ Not formalized | [Exact theorem](results/rainbow-seven-cycle/EXACT.md) · [Density](results/rainbow-seven-cycle/WALKS.md) · [Stability](results/rainbow-seven-cycle/PROOF.md) · [Cleaning](results/rainbow-seven-cycle/CLEANING.md) · [Review](results/rainbow-seven-cycle/REVIEW.md) · [Checks](results/rainbow-seven-cycle/check.py) |
+ | [Liu–Mubayi’s conjecture on jumps below 4/9](results/liu-mubayi-nonjump/) | There is a non-jump for triples in (0.33025, 0.331). Other non-jumps fill a subinterval of (0.400, 0.405) and a left neighborhood of 4/9. The first non-jump remains undetermined. | ⬜ Not formalized | [Below one third](results/liu-mubayi-nonjump/CHAIN.md) · [Intervals](results/liu-mubayi-nonjump/PROOF.md) · [Tree estimates](results/liu-mubayi-nonjump/TREE.md) · [Cuts](results/liu-mubayi-nonjump/CUTS.md) · [Audit](results/liu-mubayi-nonjump/REVIEW.md) |
+ | [Duke–Erdős–Rödl’s ten-cycle threshold](results/duke-erdos-rodl-ten-cycles/) | The quadratic bound for short common cycles holds up to and including $`\beta=1/2`$ for ten edges, even with six for incident pairs. Beyond that threshold a power loss holds even for 2-connected subgraphs of diameter at most five. | ⬜ Not formalized | [Positive proof](results/duke-erdos-rodl-ten-cycles/positive.md) · [Construction](results/duke-erdos-rodl-ten-cycles/negative.md) · [Review](results/duke-erdos-rodl-ten-cycles/review.md) |
++| [Gyárfás’s nearly bipartite graph conjecture](results/gyarfas-nearly-bipartite/) | Every finite graph in which every set of $2t$ vertices contains $t$ independent vertices becomes bipartite after at most five vertex deletions. The bound is sharp. The proof uses a finite computation on projective embeddings. | ⬜ Not formalized | [Proof](results/gyarfas-nearly-bipartite/PROOF.md) · [Source audit](results/gyarfas-nearly-bipartite/AUDIT.md) · [Circuits](results/gyarfas-nearly-bipartite/check_eleven.py) · [Splits](results/gyarfas-nearly-bipartite/check_splits.py) |
+ | [Erdős–Galvin–Hajnal’s Shelah-graph avoidance problem](results/erdos-galvin-hajnal-shelah-graph-avoidance/) | Settles the 1975 avoidance problem by relative independence over ZFC with GCH. A partition into countably many induced Hajnal–Máté-type graphs transfers the earlier model theorems to arbitrary Shelah-free graphs. | Not formalized | [Proof](results/erdos-galvin-hajnal-shelah-graph-avoidance/PROOF.md) · [Sources](results/erdos-galvin-hajnal-shelah-graph-avoidance/PRIOR-ART.md) · [Review](results/erdos-galvin-hajnal-shelah-graph-avoidance/REVIEW.md) · [Consequences](results/erdos-galvin-hajnal-shelah-graph-avoidance/CONSEQUENCES.md) |
+ | [Lambie-Hanson–Uhrik’s disjoint-type guessing problem](results/lambie-hanson-uhrik-disjoint-type-guessing/) | Later derivation of an answer to Question 6.1 first published by [Haoxuan Ye on Zenodo, 19 September 2026](https://doi.org/10.5281/zenodo.22845536). Unranked; not counted as a new resolution. Stronger results here: two finite interleaving bounds suffice for strong guessing in ZFC and characterize both ordinary and strong guessing under the restricted proper forcing axiom. The characterization persists after any countable forcing, any $`\omega_1`$-preserving forcing with a dense subset of size $`\aleph_1`$, and the addition of any number of Cohen reals. | Not formalized | [Proof](results/lambie-hanson-uhrik-disjoint-type-guessing/PROOF.md) · [Sources](results/lambie-hanson-uhrik-disjoint-type-guessing/PRIOR-ART.md) · [Review](results/lambie-hanson-uhrik-disjoint-type-guessing/REVIEW.md) · [Strong guessing on stationary sets](results/lambie-hanson-uhrik-disjoint-type-guessing/STRONG-GUESSING.md) · [Preservation](results/lambie-hanson-uhrik-disjoint-type-guessing/COUNTABLE-FORCING.md) · [Small and Cohen forcing](results/lambie-hanson-uhrik-disjoint-type-guessing/SMALL-FORCING.md) · [Supplement review](results/lambie-hanson-uhrik-disjoint-type-guessing/SMALL-FORCING-REVIEW.md) · [Finite flag checks](results/lambie-hanson-uhrik-disjoint-type-guessing/check_flags.py) · [Cofinal coordinates with fixed or exchanged roles](results/lambie-hanson-uhrik-disjoint-type-guessing/ROLE-EXCHANGE-TAIL.md) · [Tail review](results/lambie-hanson-uhrik-disjoint-type-guessing/TAIL-REVIEW.md) |
+ | [Erdős–Galvin–Hajnal’s half-overlap hypergraph problem](results/erdos-galvin-hajnal-half-overlap-hypergraphs/) | For every finite width at least three, a ZFC construction gives a hypergraph on aleph-two vertices with uncountable chromatic number in which no two edges share more than half their vertices. Includes the full finite-parameter threshold. | Not formalized | [Proof](results/erdos-galvin-hajnal-half-overlap-hypergraphs/PROOF.md) · [Threshold](results/erdos-galvin-hajnal-half-overlap-hypergraphs/THRESHOLD.md) · [Review](results/erdos-galvin-hajnal-half-overlap-hypergraphs/REVIEW.md) · [Sources](results/erdos-galvin-hajnal-half-overlap-hypergraphs/PRIOR-ART.md) · [Finite checks](results/erdos-galvin-hajnal-half-overlap-hypergraphs/verify_rectangles.py) |
+diff --git a/HISTORY.md b/HISTORY.md
+index 2791afde7..5382e5980 100644
+--- a/HISTORY.md
++++ b/HISTORY.md
+@@ -8,6 +8,10 @@ The [publication record for 11–12 December](docs/history-2026-12-11-12.md) lin
+ 
+ The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
+ 
++## 12 December 2026 — Gyárfás’s five-vertex bound
++
++The [proof](results/gyarfas-nearly-bipartite/PROOF.md) extends the earlier [finite reduction](results/gyarfas-nearly-bipartite/finite.md) and [grid case](results/gyarfas-nearly-bipartite/grids.md) to all nearly bipartite graphs. A change of the contracted trees rules out the last boundary pattern. A [corrected grid example](results/gyarfas-nearly-bipartite/PROOF.md#sharpness) shows that five deletions are necessary. The [source and verification record](results/gyarfas-nearly-bipartite/AUDIT.md) describes the essential computation and the absence of independent review and Lean verification.
++
+ ## 11 December 2026 — Exact forbidden subset sums
+ 
+ [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
+diff --git a/README.md b/README.md
+index 40c02f40e..608d0151d 100644
+--- a/README.md
++++ b/README.md
+@@ -10,147 +10,148 @@ Curated by [Cinna Davis](https://itsdavis.com/) and GPT-6.2 Astra. External cont
+ 
+ | Problem | Lean verification status | Problem | Lean verification status |
+ | :--- | :---: | :--- | :---: |
+-| **1.** [Steinke–Zakynthinou agnostic threshold problem](results/steinke-zakynthinou-thresholds/) | ✅ | **140.** [Revised Tan–Zhou conjecture](results/revised-tan-zhou-luroth/) | ✅ |
+-| **2.** [Németh–Seberry–Shu conjecture ★](results/nemeth-seberry-shu/) | ✅ | **140.** [Gravgaard–Lee’s mixed Lüroth sumset conjecture](results/gravgaard-lee-mixed-luroth/) | ✅ |
+-| **2.** [Faust–Tait’s fixed-order postage stamp limit](results/faust-tait-postage-limit/) | ⬜ | **140.** [Gravgaard–Lee’s large-digit Lüroth sumset conjecture](results/gravgaard-lee-large-luroth/) | ✅ |
+-| **4.** [Brown–Mol's conjecture](results/brown-mol/) | ✅ | **140.** [Gravgaard–Lee’s Lüroth diameter question](results/gravgaard-lee-diameter-condition/) | ✅ |
+-| **4.** [Haralambis’s three-difference conjecture](results/haralambis-three-differences/) | ✅ | **140.** [Gravgaard–Lee’s mixed upper/lower Lüroth conjecture](results/gravgaard-lee-upper-lower-luroth/) | ✅ |
+-| **4.** [Perron root of permanental compounds](results/perron-root-permanental-compounds/) | ⬜ | **140.** [Parashar’s regular constituent conjecture](results/parashar-gln-regular-principal-series/) | ⬜ |
+-| **4.** [Kotesovec’s line-size asymptotic (OEIS A401948)](results/erdos-607-line-sizes/) | ✅ | **140.** [Djellout–Yang’s Hayashi–Yoshida large-deviation conjecture](results/djellout-yang-hayashi-yoshida-ldp/) | ⬜ |
+-| **4.** [Erdős’s one-third pinned-distance conjecture](results/erdos-general-position-pinned-distances/) | ✅ | **149.** [Natalchenko–Sagdeev nonmixed-gap packing](results/nonmixed-gap-packing/) | ✅ |
+-| **4.** [Duke–Erdős–Rödl’s strong six-cycle problem](results/erdos-584-strong-c6/) | ⬜ | **149.** [Vishnyakova's conjecture](results/vishnyakova-root-radius/) | ✅ |
+-| **4.** [Erdős’s nine-color critical graph conjecture](results/erdos-917-critical-graphs/) | ⬜ | **149.** [Liu–Zhu packing and Natalchenko–Sagdeev covering](results/symmetric-four-point-density/) | ✅ |
+-| **4.** [Jalan–Moshkovitz’s constant-bias problem](results/jalan-moshkovitz-abelian-bias/) | ⬜ | **149.** [Sonntag–Teichert conjecture](results/sonntag-teichert/) | ✅ |
+-| **4.** [Erdős’s additive irreducibility conjecture for perturbed squares](results/erdos-perturbed-squares/) | ⬜ | **149.** [Erdős–Gyárfás point-degree spectrum conjecture](results/erdos-gyarfas-point-degree-spectrum/) | ✅ |
+-| **4.** [Chung–Erdős–Graham’s covering product problem](results/ceg-covering-extrema/) | ⬜ | **149.** [En Gad–Yaakobi–Jiang–Bruck constant-weight strong WOM coding problem](results/constant-weight-strong-wom/) | ⬜ |
+-| **4.** [Rohrbach’s two-stamp problem (Erdős 791)](results/rohrbach-finite-bases/) | ⬜ | **149.** [Asgarli–Ghioca–Yip blocking-pencil logarithmic order](results/asgarli-ghioca-yip-blocking-pencil/) | ✅ |
+-| **4.** [Erdős–Freud sumsets and quasi-Sidon sets](results/erdos-819-quasi-sidon/) | ⬜ | **149.** [Two-difference Motzkin density](results/two-difference-motzkin/) | ✅ |
+-| **4.** [Fox–Sudakov’s eight-cycle exponent question](results/fox-sudakov-eight-cycles/) | ⬜ | **149.** [Frankl–Gehér–Sagdeev–Tóth’s strictly convex coloring conjecture](results/frankl-geher-sagdeev-toth-strict-convexity/) | ⬜ |
+-| **4.** [Alon–Bucić–Sudakov’s fixed-power conjecture for locally Ramsey graphs](results/erdos-805-local-ramsey/) | ⬜ | **149.** [Dyer–Payne–Shalaby–Wicks’s Skolem pivot questions](results/rosa-skolem-pivots/) | ⬜ |
+-| **4.** [Erdős’s logarithmic representation problem](results/erdos-66-logarithmic-bases/) | ⬜ | **159.** [Pula–Song–Wanless conjecture](results/pula-song-wanless/) | ⬜ |
+-| **4.** [Biggs and Ito’s even-girth question and fixed-radius Moore bounds](results/moore-fixed-radius/) | ⬜ | **159.** [Malek's conjecture](results/malek-subpermanent/) | ⬜ |
+-| **4.** [Allen–Böttcher–Skokan–Sudakov’s triangle-free packing question](results/abss-triangle-free-packing/) | ⬜ | **159.** [de Berg–Sadhukhan–Spieksma’s stable domination threshold](results/de-berg-sadhukhan-spieksma-stable-domination-threshold/) | ⬜ |
+-| **4.** [Ulam decompositions of triple systems](results/ulam-triple-decompositions/) | ⬜ | **159.** [de Berg–Sadhukhan–Spieksma’s one-stable domination conjecture](results/de-berg-sadhukhan-spieksma-one-stable-domination/) | ⬜ |
+-| **4.** [Erdős’s jump conjecture for 4-graphs](results/erdos-1075-uniformity-four/) | ⬜ | **159.** [Cameron–Clow’s co-diamond path-perfect conjecture](results/cameron-clow-co-diamond-path-perfect/) | ⬜ |
+-| **4.** [Fishburn’s regular-polygon threshold](results/fishburn-polygon-rigidity/) | ⬜ | **159.** [Cameron–Clow’s claw-free path-perfect conjecture](results/cameron-clow-claw-free-path-perfect/) | ⬜ |
+-| **4.** [Asymptotic degree conjecture for path-pairable graphs](results/path-pairable-degree/) | ⬜ | **159.** [Cameron–Clow’s 2K₂-free path-perfect conjecture](results/cameron-clow-twok2-free-path-perfect/) | ⬜ |
+-| **4.** [Regular-simplex sphere covering conjecture](results/simplex-sphere-cover/) | ⬜ | **159.** [Coulangeon–Lazzarini’s two-shell conjecture](results/coulangeon-lazzarini-two-shells/) | ✅ |
+-| **4.** [Bukh’s algebraically independent distance conjecture](results/bukh-independent-distances/) | ⬜ | **159.** [Kovalev's conjecture](results/kovalev-hardy-duality/) | 🟡 |
+-| **4.** [Plasma AI’s rainbow seven-cycle questions and exact odd-cycle thresholds](results/rainbow-seven-cycle/) | ⬜ | **159.** [Coffey–Smith conjecture](results/coffey-smith/) | ⬜ |
+-| **4.** [Liu–Mubayi’s conjecture on jumps below 4/9](results/liu-mubayi-nonjump/) | ⬜ | **159.** [Merlini–Sala–Sala conjecture](results/merlini-sala-sala/) | ⬜ |
+-| **4.** [Ruzsa’s question on two-sided stability below the logarithm](results/ruzsa-slow-bases/) | ⬜ | **159.** [Chaudhary–Khmiri–Mazhouda conjecture](results/chaudhary-khmiri-mazhouda/) | ⬜ |
+-| **4.** [Duke–Erdős–Rödl’s ten-cycle threshold](results/duke-erdos-rodl-ten-cycles/) | ⬜ | **171.** [Fractional general position conjecture for square grids](results/fractional-general-position-square-grids/) | ⬜ |
+-| **4.** [Hutchinson–Richter–Seymour’s uniform width question](results/hutchinson-richter-seymour/) | ⬜ | **172.** [Cioba–Savvas shutout number conjecture](results/cioba-savvas-shutout-number/) | ✅ |
+-| **4.** [Bollobás–Erdős–Tuza conjecture (Erdős 611)](results/erdos-611-clique-transversals/) | ⬜ | **173.** [Mobile general position complexity](results/mobile-general-position-complexity/) | ⬜ |
+-| **4.** [Plagne’s asymptotic typical order problem](results/grekos-order-growth/) | ⬜ | **174.** [Builder–Blocker general position complexity conjecture](results/builder-blocker-general-position-complexity/) | ⬜ |
+-| **4.** [Yan–Peng’s sparse hypergraph conjecture](results/yan-peng-sparse-perfection/) | ⬜ | **175.** [Misère Domination Game](results/misere-domination-game/) | ⬜ |
+-| **4.** [Expanding generators for arbitrary permutation groups](results/permutation-group-expanders/) | ⬜ | **176.** [Plambeck–Siegel infinite quotient conjecture for 0.3312](results/plambeck-siegel-03312/) | ⬜ |
+-| **4.** [Kostrykin–Makarov–Motovilov subspace perturbation conjectures](results/kmm-subspace-perturbation/) | ⬜ | **177.** [Chandran–Di Stefano–Haritha–Thomas–Tuite general-position conjecture](results/general-position-nordhaus-gaddum/) | ⬜ |
+-| **4.** [The logarithmic gap in Fourier dimension](results/fourier-sparsity-dimension/) | ⬜ | **178.** [The lower oriented general position NP-hardness conjecture](results/lower-oriented-general-position-np-hardness/) | ⬜ |
+-| **4.** [Eze–Jajcay’s cage questions and the fixed-degree Moore bounds](results/bermond-bollobas-cages/) | ⬜ | **178.** [Fernandes et al.’s two-token chromatic conjecture](results/fernandes-two-token-chromatic/) | ⬜ |
+-| **4.** [Erdős’s minimum-degree problem for four-critical graphs](results/erdos-1032-order/) | ⬜ | **178.** [Bonfioli’s double-angle tiling conjecture](results/erdos-634-double-angle/) | ⬜ |
+-| **40.** [Hegyvári’s conjecture](results/hegyvari-floor-doubling/) | ⬜ | **181.** [Permutation digraph general position conjecture](results/permutation-digraph-general-position/) | ⬜ |
+-| **40.** [Erdős–Graham’s integer cutoffs for forbidden subset sums](results/erdos-361-critical/) | ⬜ | **182.** [General position number of oriented trees](results/general-position-oriented-trees/) | ⬜ |
+-| **40.** [Pomerance–Sárközy’s fluctuation conjecture](results/pomerance-sarkozy-fluctuations/) | 🟡 | **183.** [Oriented general position spectrum nonconstancy conjecture](results/oriented-general-position-spectrum-nonconstancy/) | ⬜ |
+-| **40.** [Féray’s conjugate-power word-measure conjectures](results/feray-conjugate-power-word/) | 🟡 | **184.** [Chappelon–Ramírez Alfonsín–Stamate’s leaf-type conjecture](results/chappelon-ramirez-stamate-leaf-type/) | ✅ |
+-| **40.** [Shumyatsky’s conjugate prime-spectrum conjecture](results/shumyatsky-conjugate-prime-spectrum/) | 🟡 | **184.** [Hartke–Stolee–West–Yancey matching-excess conjecture](results/hartke-stolee-west-yancey-matching-excess/) | ✅ |
+-| **40.** [Buys–van den Heuvel–Kang’s average-degree occupancy conjecture](results/buys-van-den-heuvel-kang-occupancy/) | ⬜ | **184.** [Mallik–Diwan–Kothari degree-count conjecture](results/mallik-diwan-kothari-degree-count/) | ✅ |
+-| **40.** [Shramov’s p-Jordan exponent conjecture (Kourovka 21.121(b))](results/shramov-kourovka-21-121b-p-jordan/) | ⬜ | **184.** [Chandran–Di Stefano–Haritha–Thomas–Tuite monophonic product conjecture](results/monophonic-product-nordhaus-gaddum/) | 🟡 |
+-| **40.** [Erlbacher’s five-positive-summand conjecture](results/erdos-866-positive-five/) | ⬜ | **184.** [Gyárfás’s planar degree-repetition problem](results/gyarfas-planar-degree-repetition/) | ✅ |
+-| **40.** [Hegyvári–Hennecart–Plagne’s restricted-gap conjecture](results/hhp-gap-monotonicity/) | ⬜ | **184.** [Fan’s interval Riesz capacity-ratio conjecture](results/fan-interval-riesz-capacity/) | ⬜ |
+-| **40.** [Erdős–Pomerance’s mean matching conjecture](results/erdos-pomerance-mean-matching/) | ⬜ | **184.** [Steinerberger’s greedy-energy Fourier conjecture](results/steinerberger-greedy-fourier/) | ✅ |
+-| **40.** [Kohonen’s symmetry question for extremal two-stamp bases](results/kohonen-extremal-symmetry/) | ⬜ | **184.** [Steinerberger’s quantitative Feldheim-tail conjecture](results/steinerberger-feldheim-tail/) | ✅ |
+-| **40.** [Draganić and Girão’s linear chord question](results/linear-chord-fraction/) | ⬜ | **192.** [Simon's stable-infimum conjecture](results/simon-stable-infimum/) | ⬜ |
+-| **40.** [Alon–Friedgut–Kalai–Kindler’s random independent-set conjecture](results/afkk-random-induced-subgraphs/) | ⬜ | **192.** [Ferreira–Simon's stochastic-order conjecture](results/ferreira-simon-stochastic/) | ⬜ |
+-| **40.** [Green–Ruzsa’s prime sumset prediction](results/green-ruzsa-prime-sumsets/) | ⬜ | **192.** [Ferreira–Simon's conjecture](results/ferreira-simon-beta-prime/) | ⬜ |
+-| **40.** [Chae–Lee’s dense sumset conjecture](results/chae-lee-threefold-sumsets/) | ⬜ | **192.** [Karp–Vishnyakova–Zhang's gamma-quotient conjecture](results/kvz-gamma-quotient/) | ✅ |
+-| **40.** [Fallat–Xing rank-two spread conjecture](results/fallat-xing-spread/) | ⬜ | **192.** [Wang–Yang's Fuss–Narayana conjecture](results/wang-yang-fuss-narayana/) | ✅ |
+-| **40.** [Cilleruelo’s infinite quasi-sum-Sidon question](results/cilleruelo-infinite-quasi-sidon/) | ⬜ | **192.** [Ferreira–Simon's Wright log-concavity conjecture](results/ferreira-simon-wright/) | ✅ |
+-| **40.** [Minimal bases of orders four and five](results/erdos-nathanson-simultaneous-orders/) | ⬜ | **192.** [López Pouso–Segura's conjectures](results/lopez-pouso-segura-bessel/) | 🟡 |
+-| **40.** [Zhu–Lin’s spectral Turán problem with two extra colors](results/chromatic-turan-second-layer/) | ⬜ | **199.** [Cardon–Forgács–Piotrowski–Sorensen–White conjecture](results/cardon-zero-sector/) | ✅ |
+-| **40.** [Klotz’s logarithmic density question for one linear equation](results/klotz-linear-equation/) | ⬜ | **199.** [Brown–Cameron’s independence-root sector and stability problems](results/brown-cameron-stability/) | ⬜ |
+-| **40.** [Grekos’s typical order problem](results/grekos-typical-order/) | ⬜ | **199.** [Csordas–Vishnyakova conjecture](results/csordas-vishnyakova/) | ✅ |
+-| **40.** [Pikhurko–Yang–Zhu’s augmented pentagon problem](results/turan-augmented-pentagon/) | ⬜ | **199.** [Novelli–Thibon's corrected monomial-product conjecture](results/novelli-thibon/) | 🟡 |
+-| **40.** [Hall–Tenenbaum’s mean minimum conjecture](results/hall-tenenbaum-minimum/) | ⬜ | **203.** [Bernardi–Morales's delta-process conjecture](results/bernardi-morales-delta/) | ✅ |
+-| **40.** [Weetman’s finiteness conjecture](results/weetman-locally-strongly-regular/) | ⬜ | **203.** [Gilmore's crossing–nesting conjecture](results/gilmore-crossing-nesting/) | ✅ |
+-| **40.** [Sharp Fourier rank for plateaued spectra and the dimension of bent families](results/plateaued-fourier-rank/) | ⬜ | **203.** [Zeng’s unscaled interlacing question](results/zeng-unscaled-interlacing/) | ⬜ |
+-| **40.** [Binary Sidon spaces and cyclic orbit codes at half dimension](results/binary-sidon-spaces/) | ⬜ | **203.** [Sagan–Swanson conjecture](results/sagan-swanson-normality/) | ⬜ |
+-| **40.** [Van Doorn–Liu–Tang’s eventual uniqueness question](results/eventual-additive-complements/) | ⬜ | **207.** [Chern–Fu–Lin’s joint Eulerian equidistribution conjecture](results/chern-fu-lin-joint-eulerian/) | ⬜ |
+-| **40.** [Tyomkyn–Uzzell’s twin threshold in strong Turán stability](results/tyomkyn-uzzell-twins/) | ⬜ | **207.** [Elizalde–Rivera–Zhuang’s big-descent Schur-positivity conjecture](results/erz-big-descent-schur/) | ⬜ |
+-| **40.** [Kneser’s theorem for rectangular lower density](results/rectangular-kneser/) | ⬜ | **207.** [Chern–Fu–Lin’s three-statistic equidistribution conjecture](results/chern-fu-lin-three-statistic/) | ✅ |
+-| **40.** [Volkmann’s small Davenport conjecture](results/extraspecial-davenport/) | ⬜ | **207.** [Defant–Engen–Miller’s Lassalle refinement conjecture](results/defant-engen-miller-lassalle/) | 🟡 |
+-| **70.** [Caiolo–Ferroni–Hoster conjecture](results/caiolo-ferroni-hoster/) | ✅ | **207.** [Sagan–Wilson’s plactic centralizer conjecture](results/sagan-wilson-plactic/) | ⬜ |
+-| **70.** [Ferroni–Pagaria–Vecchi’s type B real-rootedness conjecture](results/ferroni-pagaria-vecchi-type-b/) | ⬜ | **207.** [Sagan–Wilson’s plactic coefficient-mode conjecture](results/sagan-wilson-plactic-mode/) | 🟡 |
+-| **70.** [Johnson's conjecture](results/johnson-pfaffian/) | ✅ | **213.** [Liang’s 0.3123 slice problem](results/liang-03123-slice/) | ⬜ |
+-| **70.** [Chen–Khare–Sahi's conjecture](results/chen-khare-sahi-macdonald/) | 🟡 | **214.** [Liang’s slice-period conjecture](results/liang-slice-period/) | ⬜ |
+-| **70.** [Chen–Khare–Sahi’s Jack semiring conjecture](results/chen-khare-sahi-jack/) | ✅ | **215.** [Athanasiadis–Chapoton’s polar preorder duality conjecture](results/athanasiadis-chapoton-polar-duality/) | ✅ |
+-| **70.** [Dospolova–Germanskov–Zaporozhets's conjecture](results/dospolova-germanskov-zaporozhets/) | 🟡 | **216.** [Fan–Tringali’s power-monoid length-set conjecture](results/fan-tringali-power-monoid-lengths/) | ✅ |
+-| **70.** [Roos–Seiringer's conjecture](results/roos-seiringer-kernel/) | ⬜ | **217.** [Dukes’s revstack interlacing conjecture](results/dukes-revstack/) | 🟡 |
+-| **70.** [McNamara–Steingrímsson’s interval rank-unimodality conjecture](results/mcnamara-steingrimsson-rank-unimodality/) | ✅ | **217.** [Almirón–Moyano-Fernández’s Wilf-module questions](results/almiron-moyano-wilf-module-questions/) | ✅ |
+-| **70.** [Ferroni–Higashitani’s edge-polytope Ehrhart positivity conjecture](results/ferroni-higashitani-edge-polytope-ehrhart/) | ⬜ | **219.** [Gawron–Miska–Ulas’s Thue–Morse valuation conjecture](results/gawron-miska-ulas-thue-morse-valuation/) | ✅ |
+-| **70.** [Akbari–Ghandehari–Hadian–Mohammadian’s commuting-graph conjecture](results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/) | ⬜ | **219.** [Sobolewski–Ulas’s binary-partition exception regularity conjecture](results/sobolewski-ulas-exception-regularity/) | 🟡 |
+-| **70.** [Jeffries’s hypertournament conjecture](results/jeffries-hypertournaments/) | ⬜ | **219.** [Erdős–Selfridge least-common-multiple exceptions](results/erdos-1095-uniform-lcm/) | ⬜ |
+-| **70.** [Mauldin’s matrix-ring dimension problem](results/mauldin-matrix-subrings/) | ⬜ | **219.** [Gawron–Ulas’s partition-sign nonperiodicity conjecture](results/gawron-ulas-partition-signs/) | ✅ |
+-| **82.** [Bétermin’s FCC/BCC cold-spot conjecture](results/betermin-fcc-bcc-cold-spots/) | ⬜ | **219.** [Gawron–Miska–Ulas’s Thue–Morse sign-density conjecture](results/gawron-miska-ulas-thue-morse-sign-density/) | ✅ |
+-| **82.** [Lángi–Wang’s disk-average question for convex tilings](results/langi-wang-convex-tiling/) | ⬜ | **224.** [Dougherty-Bliss–Galván–Polley–Shuster’s separable derangement conjecture](results/separable-derangements-limit/) | 🟡 |
+-| **82.** [Kovalev’s linear Lipschitz clustering questions](results/kovalev-lipschitz-clustering/) | ⬜ | **224.** [Dougherty-Bliss–Galván–Polley–Shuster’s separable derangement asymptotic conjecture](results/separable-derangements-asymptotic/) | ⬜ |
+-| **82.** [Feldheim–Feldheim’s weighted tail conjecture](results/feldheim-weighted-tail/) | ✅ | **224.** [Ćurgus–Mascioni’s Fréchet root-matching extremizer question](results/curgus-mascioni-frechet/) | 🟡 |
+-| **82.** [Matijasevick’s odd-target conjecture](results/erdos-361/) | ⬜ | **227.** [Burstein’s A218225 enumeration conjecture](results/burstein-a218225-enumeration/) | ✅ |
+-| **82.** [Hajdu–Sárközy’s shifted-power perturbation conjecture](results/hajdu-sarkozy-shifted-power-perturbations/) | ✅ | **227.** [Burstein’s descent-top shape-Wilf conjecture](results/burstein-descent-top-shape-wilf/) | ✅ |
+-| **82.** [Hajdu–Sárközy’s shifted-product total primitivity conjecture](results/hajdu-sarkozy-shifted-products/) | ✅ | **227.** [Benfield–Lippard’s stable Waring-gap symmetry conjecture](results/benfield-lippard-waring-gap-symmetry/) | ✅ |
+-| **82.** [Micheli–Papikian’s Drinfeld isogeny stabilization conjecture](results/micheli-papikian-drinfeld-isogeny-stabilization/) | ⬜ | **230.** [Heim–Neuhauser–Tröger’s plane-partition polynomial Turán conjecture](results/heim-neuhauser-troeger-plane-partition-turan/) | ✅ |
+-| **82.** [Ackelsberg–Richter’s Freiman theorem for density](results/ackelsberg-richter-density-freiman/) | ⬜ | **230.** [Heim–Neuhauser’s plane-partition polynomization conjecture](results/heim-neuhauser-plane-partition-polynomization/) | ✅ |
+-| **82.** [Plagne’s exact-order bound for additive bases](results/plagne-exact-order/) | ⬜ | **230.** [Charlton et al.’s distinct D’Arcais zeros question](results/darcais-distinct-right-half-plane-zeros/) | ⬜ |
+-| **82.** [Prescribed dice tournaments and recurring ties](results/jeffries-dice-tournaments/) | ⬜ | **233.** [Meylender–Thalmaier’s truncated-square conjecture](results/meylender-thalmaier-truncated-square/) | 🟡 |
+-| **82.** [Martins’s sharp counting question for minimal covering systems](results/erdos-1188-covering-systems/) | ⬜ | **233.** [Rossi’s permutohedron characteristic-polynomial conjecture](results/rossi-permutohedron-roots/) | ✅ |
+-| **82.** [Erdős’s square-modulus density question](results/erdos-676-square-density/) | ⬜ | **233.** [Ferroni–Higashitani’s first-three interior Ehrhart question](results/ferroni-higashitani-early-interior-ehrhart/) | ✅ |
+-| **82.** [Alon–Pham’s all-density question for random sumsets](results/random-sumset-progressions/) | ⬜ | **233.** [Ferroni–Morales–Panova’s cylindric Ehrhart-positivity conjecture](results/fmp-cylindric/) | 🟡 |
+-| **82.** [Ackelsberg–Richter’s density sumset stability problem](results/ackelsberg-richter-density-stability/) | ⬜ | **237.** [Braun–Bruegge’s bicyclic facet conjectures](results/braun-bruegge-bicyclic-facets/) | ✅ |
+-| **82.** [Johnson’s question on blocks in nearly Sidon sumsets](results/johnson-nearly-sidon-blocks/) | ⬜ | **237.** [Braun–Bruegge’s minimum facet conjecture](results/braun-bruegge-minimum-facets/) | ✅ |
+-| **82.** [Ge–Lê’s polynomial essential-component problem](results/ge-le-essential-components/) | ⬜ | **237.** [Cyrusian–Kaplan’s ordinarization quasipolynomial question](results/cyrusian-kaplan-ordinarization/) | ✅ |
+-| **82.** [Kotrbčík et al.’s double-torus coloring question](results/grunbaum-even-double-torus/) | ⬜ | **240.** [Tom–Vailaya’s weighted trace conjecture](results/tom-vailaya-weighted-trace/) | 🟡 |
+-| **82.** [Eriksson’s high-dimensional sparse-ruler conjecture](results/eriksson-high-dimensional-rulers/) | ⬜ | **240.** [Pantone–Bóna’s asymptotic conjecture](results/pantone-bona-asymptotic/) | ⬜ |
+-| **82.** [Botsford’s interval-difference and cycle-spectrum conjectures](results/botsford-cycle-spectra/) | ⬜ | **240.** [Pantone–Bóna’s second-largest-terminal asymptotic conjecture](results/pantone-bona-second-largest-terminal/) | 🟡 |
+-| **102.** [Erdős–Galvin–Hajnal’s Shelah-graph avoidance problem](results/erdos-galvin-hajnal-shelah-graph-avoidance/) | ⬜ | **240.** [Pantone–Bóna’s third-largest-terminal asymptotic conjecture](results/pantone-bona-third-largest-terminal/) | ⬜ |
+-| **102.** [Erdős’s arbitrary-cardinal bipartization conjecture](results/erdos-arbitrary-cardinal-bipartization/) | ⬜ | **240.** [Pantone–Bóna’s second-smallest-terminal asymptotic conjecture](results/pantone-bona-second-smallest-terminal/) | ⬜ |
+-| **102.** [Erdős–Galvin–Hajnal’s rainbow-star girth problem](results/erdos-galvin-hajnal-rainbow-star-girth/) | ⬜ | **245.** [Currie's conjecture on complexity 2n+1 and critical exponent](results/currie-conjecture-19/) | ⬜ |
+-| **102.** [Erdős–Galvin–Hajnal’s continuum rainbow-star problem](results/erdos-galvin-hajnal-continuum-rainbow-star/) | ⬜ | **245.** [Horňák–Woźniak conjecture](results/hornak-wozniak/) | 🟡 |
+-| **102.** [Erdős–Galvin–Hajnal’s half-overlap hypergraph problem](results/erdos-galvin-hajnal-half-overlap-hypergraphs/) | ⬜ | **245.** [López Pouso–Segura's node conjecture](results/lopez-pouso-segura-quadrature/) | 🟡 |
+-| **102.** [Erdős–Galvin–Hajnal’s link-path partition problem](results/erdos-galvin-hajnal-link-path-partition/) | ⬜ | **245.** [Kauers–Koutschan recurrence conjecture](results/kauers-koutschan-recurrence/) | ✅ |
+-| **102.** [Erdős–Galvin–Hajnal’s repeated-pair partition problem](results/erdos-galvin-hajnal-repeated-pair-partition/) | ⬜ | **245.** [Ekhad–Zeilberger’s most unfair bet conjecture](results/ekhad-zeilberger-unfair-bet/) | 🟡 |
+-| **102.** [Dall’Ara–Dumitrescu’s higher-dimensional cube covering question](results/dallara-dumitrescu-cube-covering/) | ⬜ | **250.** [McCrea's conjecture](results/mccrea-single-crossover/) | ⬜ |
+-| **102.** [Erdős–Galvin–Hajnal’s four-configuration avoidance problem](results/erdos-galvin-hajnal-four-configuration-avoidance/) | ⬜ | **250.** [Lyon's conjecture](results/lyon-gamma-median/) | ⬜ |
+-| **102.** [Carlet’s linear structure question for APN maps](results/carlet-apn-linear-structures/) | ⬜ | **250.** [Chen–Kitaev–Zhang's record conjectures](results/chen-kitaev-zhang-records/) | ✅ |
+-| **112.** [Chen’s prescribed-parity exact-one-marker conjecture](results/chen-prescribed-parity-exact-one-marker/) | ⬜ | **250.** [Ferreira–Simon's diagonal Mittag–Leffler conjecture](results/ferreira-simon-diagonal/) | 🟡 |
+-| **112.** [Chen’s parity-free exact-one-marker conjecture](results/chen-parity-free-exact-one-marker/) | ⬜ | **254.** [Generalized Bulgarian solitaire limit shapes](results/l-solitaire-limit-shapes/) | ✅ |
+-| **112.** [Larsson–Saha–Yokoo’s periodicity and Gurvich–Vyalyi’s semilinearity conjectures](results/planar-subtraction-games/) | ⬜ | **254.** [Distance graphs with three missing differences](results/distance-graph-densities/) | ✅ |
+-| **112.** [Zhang’s uncountable triple rainbow problem](results/zhang-uncountable-triple-rainbow/) | ⬜ | **254.** [Li's non-spider connected-partition-count prediction](results/li-coefficient-sign/) | ✅ |
+-| **116.** [Barrett–Evans–Hall–Kempton’s spectrally extreme graph conjecture](results/barrett-evans-hall-kempton-se/) | ⬜ | **254.** [Zhu's generalized Jacobi–Stirling conjecture](results/zhu-jacobi-stirling/) | ✅ |
+-| **116.** [Barrett–Evans–Hall–Kempton’s dandelion conjecture and connected-complement minimum](results/barrett-evans-hall-kempton-dandelion/) | ⬜ | **258.** [Spivey's three-player War](results/spivey-multiplayer-war/) | ✅ |
+-| **116.** [Abreu–Brondani–de Lima–Oliveira’s adjacency Nordhaus–Gaddum conjecture](results/abreu-brondani-adjacency-nordhaus-gaddum/) | ⬜ | **258.** [Batista's Egyptian fractions](results/batista-egyptian-fractions/) | ✅ |
+-| **119.** [Kempton–Zaitzeff–Muthuprakash’s normalized Nordhaus–Gaddum conjecture](results/normalized-nordhaus-gaddum/) | ⬜ | **258.** [Pham's Bulgarian solitaire denominator degree](results/pham-denominator-degree/) | ✅ |
+-| **119.** [Heinig’s Andrásfai bipartification conjecture](results/heinig-andrasfai-bipartification/) | ⬜ | **258.** [Graffiti.pc Conjecture 318](results/graffiti-pc-318/) | ✅ |
+-| **119.** [Xu–Zhou’s diameter–Laplacian conjecture](results/xu-zhou-laplacian-diameter/) | ✅ | **258.** [Baricz–Pogány's asymptotic-coefficient positivity conjecture](results/baricz-pogany-coefficients/) | ✅ |
+-| **119.** [Han’s simultaneous spherical-harmonic saturation question](results/han-spherical-harmonic-saturation/) | ⬜ | **258.** [Johnson–Kaya–Matzke conjecture on Babai spectra of paths](results/babai-spectrum-paths/) | ✅ |
+-| **119.** [Steinerberger’s small-average eigenfunction norm question](results/steinerberger-small-average-eigenfunction-norms/) | ⬜ | **258.** [Logarithmic asymptotic for growing rectangles](results/rectangle-partition-asymptotics/) | ✅ |
+-| **119.** [Ulas’s disjoint-block square-product conjecture](results/ulas-disjoint-square-blocks/) | ✅ | **265.** [Alexandersson’s parking-function excedance conjecture](results/alexandersson-parking-excedance/) | ✅ |
+-| **119.** [Shiu’s harmonic denominator counting conjecture](results/shiu-harmonic-denominators/) | ⬜ | **265.** [Alexandersson’s transportation polytope conjecture](results/alexandersson-transportation/) | ✅ |
+-| **119.** [Simmons–Weiss’s Hausdorff-measure question](results/simmons-weiss-hausdorff/) | ⬜ | **265.** [Alexandersson’s graphical dist conjecture](results/alexandersson-graphical-dist/) | 🟡 |
+-| **119.** [The Steiner triple system sail problem](results/steiner-triple-system-sail/) | ✅ | **265.** [Mazák–Zrubák conjecture on complete graphs minus an edge](results/circular-index-complete-minus-edge/) | 🟡 |
+-| **119.** [de Joannis de Verclos’s projective rigidity conjecture](results/de-verclos-projective-rigidity/) | ⬜ | **265.** [Circular chromatic index of complete graphs minus a few edges](results/circular-index-complete-minus-edges/) | 🟡 |
+-| **119.** [Gajser–Mohar’s polynomial normal-cover conjecture](results/gajser-mohar-polynomial-normal-cover/) | ⬜ | **265.** [Circulants with circular chromatic index in the upper half](results/circular-index-upper-half-circulants/) | 🟡 |
+-| **119.** [Steinerberger’s closed-geodesic compactness problem](results/steinerberger-closed-geodesic-compactness/) | ⬜ | **271.** [Random lonely runners on a fixed hyperplane](results/loneliness-on-a-hyperplane/) | ✅ |
+-| **119.** [Bressoud–Goulden’s unimodality conjecture](results/bressoud-goulden-unimodality/) | ✅ | **271.** [CUT arithmetic-tail test for finite cut sets](results/cut-arithmetic-periodicity/) | ✅ |
+-| **119.** [Bogo–Li’s partial Hasse self-reciprocity conjecture](results/bogo-li-pi17-partial-hasse/) | ⬜ | **273.** [Eight-speed Loneliness Spectrum Conjecture](results/eight-speed-spectrum/) | 🟢 |
+-| **119.** [Filipin–Fujita–Jurasić’s triangular D(n)-quadruple conjecture](results/filipin-fujita-jurasic-triangular-dn-quadruples/) | ⬜ | **273.** [Seven-speed Amended Loneliness Spectrum Conjecture](results/seven-speed-spectrum/) | 🟢 |
+-| **119.** [Kurşungöz’s generalized q-Bessel unimodality conjecture](results/kursungoz-generalized-q-bessel/) | ⬜ | **273.** [Six-speed Loneliness Spectrum Conjecture](results/six-speed-spectrum/) | 🟢 |
+-| **119.** [Erdős’s reciprocal growth question for consecutive sums](results/erdos-consecutive-reciprocal-growth/) | ⬜ | **273.** [Five-speed Loneliness Spectrum Conjecture](results/five-speed-spectrum/) | 🟢 |
+-| **119.** [Lê–Qiu’s order ratio for cyclic groups](results/le-qiu-order-ratio/) | ⬜ | **277.** [Oravcová–Soták classification for five to eight distances under spectrum hypotheses](results/oravcova-sotak/) | 🟢 |
+-| **119.** [Mauldin’s circle subgroup problem](results/mauldin-circle-origami/) | ⬜ | **278.** [Eleven through fourteen lonely runners, all equality cases](results/tight-eleven-to-fourteen/) | 🟢 |
+-| **119.** [Hart–Rowley’s involution length profile conjectures](results/hart-rowley-involution-lengths/) | ⬜ | **278.** [Ten lonely runners, unique equality case](results/tight-nine-speeds/) | 🟢 |
+-| **119.** [Dukes’s parity conjectures for signed involutions](results/dukes-signed-involutions/) | ⬜ | **278.** [Nine lonely runners, unique equality case](results/tight-eight-speeds/) | 🟢 |
+-| **140.** [Claesson–Dukes–Steingrímsson’s stack-sorting conjecture](results/claesson-dukes-steingrimsson-stack-sorting/) | ⬜ | **281.** [Fiscus–Hurlbert–Myzelev–Pence grid conjecture](results/fiscus-grid-game/) | ✅ |
+-| **140.** [Fu–Tang–Han–Zeng’s gamma-positivity conjecture for 123-avoiding derangements](results/fu-tang-han-zeng-gamma/) | ✅ | **282.** [Nathanson’s linear-form Sidon systems conjecture](results/nathanson-sidon-systems/) | ✅ |
++| **1.** [Steinke–Zakynthinou agnostic threshold problem](results/steinke-zakynthinou-thresholds/) | ✅ | **141.** [Revised Tan–Zhou conjecture](results/revised-tan-zhou-luroth/) | ✅ |
++| **2.** [Németh–Seberry–Shu conjecture ★](results/nemeth-seberry-shu/) | ✅ | **141.** [Gravgaard–Lee’s mixed Lüroth sumset conjecture](results/gravgaard-lee-mixed-luroth/) | ✅ |
++| **2.** [Faust–Tait’s fixed-order postage stamp limit](results/faust-tait-postage-limit/) | ⬜ | **141.** [Gravgaard–Lee’s large-digit Lüroth sumset conjecture](results/gravgaard-lee-large-luroth/) | ✅ |
++| **4.** [Brown–Mol's conjecture](results/brown-mol/) | ✅ | **141.** [Gravgaard–Lee’s Lüroth diameter question](results/gravgaard-lee-diameter-condition/) | ✅ |
++| **4.** [Haralambis’s three-difference conjecture](results/haralambis-three-differences/) | ✅ | **141.** [Gravgaard–Lee’s mixed upper/lower Lüroth conjecture](results/gravgaard-lee-upper-lower-luroth/) | ✅ |
++| **4.** [Perron root of permanental compounds](results/perron-root-permanental-compounds/) | ⬜ | **141.** [Parashar’s regular constituent conjecture](results/parashar-gln-regular-principal-series/) | ⬜ |
++| **4.** [Kotesovec’s line-size asymptotic (OEIS A401948)](results/erdos-607-line-sizes/) | ✅ | **141.** [Djellout–Yang’s Hayashi–Yoshida large-deviation conjecture](results/djellout-yang-hayashi-yoshida-ldp/) | ⬜ |
++| **4.** [Erdős’s one-third pinned-distance conjecture](results/erdos-general-position-pinned-distances/) | ✅ | **150.** [Natalchenko–Sagdeev nonmixed-gap packing](results/nonmixed-gap-packing/) | ✅ |
++| **4.** [Duke–Erdős–Rödl’s strong six-cycle problem](results/erdos-584-strong-c6/) | ⬜ | **150.** [Vishnyakova's conjecture](results/vishnyakova-root-radius/) | ✅ |
++| **4.** [Erdős’s nine-color critical graph conjecture](results/erdos-917-critical-graphs/) | ⬜ | **150.** [Liu–Zhu packing and Natalchenko–Sagdeev covering](results/symmetric-four-point-density/) | ✅ |
++| **4.** [Gyárfás’s nearly bipartite graph conjecture](results/gyarfas-nearly-bipartite/) | ⬜ | **150.** [Sonntag–Teichert conjecture](results/sonntag-teichert/) | ✅ |
++| **4.** [Jalan–Moshkovitz’s constant-bias problem](results/jalan-moshkovitz-abelian-bias/) | ⬜ | **150.** [Erdős–Gyárfás point-degree spectrum conjecture](results/erdos-gyarfas-point-degree-spectrum/) | ✅ |
++| **4.** [Erdős’s additive irreducibility conjecture for perturbed squares](results/erdos-perturbed-squares/) | ⬜ | **150.** [En Gad–Yaakobi–Jiang–Bruck constant-weight strong WOM coding problem](results/constant-weight-strong-wom/) | ⬜ |
++| **4.** [Chung–Erdős–Graham’s covering product problem](results/ceg-covering-extrema/) | ⬜ | **150.** [Asgarli–Ghioca–Yip blocking-pencil logarithmic order](results/asgarli-ghioca-yip-blocking-pencil/) | ✅ |
++| **4.** [Rohrbach’s two-stamp problem (Erdős 791)](results/rohrbach-finite-bases/) | ⬜ | **150.** [Two-difference Motzkin density](results/two-difference-motzkin/) | ✅ |
++| **4.** [Erdős–Freud sumsets and quasi-Sidon sets](results/erdos-819-quasi-sidon/) | ⬜ | **150.** [Frankl–Gehér–Sagdeev–Tóth’s strictly convex coloring conjecture](results/frankl-geher-sagdeev-toth-strict-convexity/) | ⬜ |
++| **4.** [Fox–Sudakov’s eight-cycle exponent question](results/fox-sudakov-eight-cycles/) | ⬜ | **150.** [Dyer–Payne–Shalaby–Wicks’s Skolem pivot questions](results/rosa-skolem-pivots/) | ⬜ |
++| **4.** [Alon–Bucić–Sudakov’s fixed-power conjecture for locally Ramsey graphs](results/erdos-805-local-ramsey/) | ⬜ | **160.** [Pula–Song–Wanless conjecture](results/pula-song-wanless/) | ⬜ |
++| **4.** [Erdős’s logarithmic representation problem](results/erdos-66-logarithmic-bases/) | ⬜ | **160.** [Malek's conjecture](results/malek-subpermanent/) | ⬜ |
++| **4.** [Biggs and Ito’s even-girth question and fixed-radius Moore bounds](results/moore-fixed-radius/) | ⬜ | **160.** [de Berg–Sadhukhan–Spieksma’s stable domination threshold](results/de-berg-sadhukhan-spieksma-stable-domination-threshold/) | ⬜ |
++| **4.** [Allen–Böttcher–Skokan–Sudakov’s triangle-free packing question](results/abss-triangle-free-packing/) | ⬜ | **160.** [de Berg–Sadhukhan–Spieksma’s one-stable domination conjecture](results/de-berg-sadhukhan-spieksma-one-stable-domination/) | ⬜ |
++| **4.** [Ulam decompositions of triple systems](results/ulam-triple-decompositions/) | ⬜ | **160.** [Cameron–Clow’s co-diamond path-perfect conjecture](results/cameron-clow-co-diamond-path-perfect/) | ⬜ |
++| **4.** [Erdős’s jump conjecture for 4-graphs](results/erdos-1075-uniformity-four/) | ⬜ | **160.** [Cameron–Clow’s claw-free path-perfect conjecture](results/cameron-clow-claw-free-path-perfect/) | ⬜ |
++| **4.** [Fishburn’s regular-polygon threshold](results/fishburn-polygon-rigidity/) | ⬜ | **160.** [Cameron–Clow’s 2K₂-free path-perfect conjecture](results/cameron-clow-twok2-free-path-perfect/) | ⬜ |
++| **4.** [Asymptotic degree conjecture for path-pairable graphs](results/path-pairable-degree/) | ⬜ | **160.** [Coulangeon–Lazzarini’s two-shell conjecture](results/coulangeon-lazzarini-two-shells/) | ✅ |
++| **4.** [Regular-simplex sphere covering conjecture](results/simplex-sphere-cover/) | ⬜ | **160.** [Kovalev's conjecture](results/kovalev-hardy-duality/) | 🟡 |
++| **4.** [Bukh’s algebraically independent distance conjecture](results/bukh-independent-distances/) | ⬜ | **160.** [Coffey–Smith conjecture](results/coffey-smith/) | ⬜ |
++| **4.** [Plasma AI’s rainbow seven-cycle questions and exact odd-cycle thresholds](results/rainbow-seven-cycle/) | ⬜ | **160.** [Merlini–Sala–Sala conjecture](results/merlini-sala-sala/) | ⬜ |
++| **4.** [Liu–Mubayi’s conjecture on jumps below 4/9](results/liu-mubayi-nonjump/) | ⬜ | **160.** [Chaudhary–Khmiri–Mazhouda conjecture](results/chaudhary-khmiri-mazhouda/) | ⬜ |
++| **4.** [Ruzsa’s question on two-sided stability below the logarithm](results/ruzsa-slow-bases/) | ⬜ | **172.** [Fractional general position conjecture for square grids](results/fractional-general-position-square-grids/) | ⬜ |
++| **4.** [Duke–Erdős–Rödl’s ten-cycle threshold](results/duke-erdos-rodl-ten-cycles/) | ⬜ | **173.** [Cioba–Savvas shutout number conjecture](results/cioba-savvas-shutout-number/) | ✅ |
++| **4.** [Hutchinson–Richter–Seymour’s uniform width question](results/hutchinson-richter-seymour/) | ⬜ | **174.** [Mobile general position complexity](results/mobile-general-position-complexity/) | ⬜ |
++| **4.** [Bollobás–Erdős–Tuza conjecture (Erdős 611)](results/erdos-611-clique-transversals/) | ⬜ | **175.** [Builder–Blocker general position complexity conjecture](results/builder-blocker-general-position-complexity/) | ⬜ |
++| **4.** [Plagne’s asymptotic typical order problem](results/grekos-order-growth/) | ⬜ | **176.** [Misère Domination Game](results/misere-domination-game/) | ⬜ |
++| **4.** [Yan–Peng’s sparse hypergraph conjecture](results/yan-peng-sparse-perfection/) | ⬜ | **177.** [Plambeck–Siegel infinite quotient conjecture for 0.3312](results/plambeck-siegel-03312/) | ⬜ |
++| **4.** [Expanding generators for arbitrary permutation groups](results/permutation-group-expanders/) | ⬜ | **178.** [Chandran–Di Stefano–Haritha–Thomas–Tuite general-position conjecture](results/general-position-nordhaus-gaddum/) | ⬜ |
++| **4.** [Kostrykin–Makarov–Motovilov subspace perturbation conjectures](results/kmm-subspace-perturbation/) | ⬜ | **179.** [The lower oriented general position NP-hardness conjecture](results/lower-oriented-general-position-np-hardness/) | ⬜ |
++| **4.** [The logarithmic gap in Fourier dimension](results/fourier-sparsity-dimension/) | ⬜ | **179.** [Fernandes et al.’s two-token chromatic conjecture](results/fernandes-two-token-chromatic/) | ⬜ |
++| **4.** [Eze–Jajcay’s cage questions and the fixed-degree Moore bounds](results/bermond-bollobas-cages/) | ⬜ | **179.** [Bonfioli’s double-angle tiling conjecture](results/erdos-634-double-angle/) | ⬜ |
++| **4.** [Erdős’s minimum-degree problem for four-critical graphs](results/erdos-1032-order/) | ⬜ | **182.** [Permutation digraph general position conjecture](results/permutation-digraph-general-position/) | ⬜ |
++| **41.** [Hegyvári’s conjecture](results/hegyvari-floor-doubling/) | ⬜ | **183.** [General position number of oriented trees](results/general-position-oriented-trees/) | ⬜ |
++| **41.** [Erdős–Graham’s integer cutoffs for forbidden subset sums](results/erdos-361-critical/) | ⬜ | **184.** [Oriented general position spectrum nonconstancy conjecture](results/oriented-general-position-spectrum-nonconstancy/) | ⬜ |
++| **41.** [Pomerance–Sárközy’s fluctuation conjecture](results/pomerance-sarkozy-fluctuations/) | 🟡 | **185.** [Chappelon–Ramírez Alfonsín–Stamate’s leaf-type conjecture](results/chappelon-ramirez-stamate-leaf-type/) | ✅ |
++| **41.** [Féray’s conjugate-power word-measure conjectures](results/feray-conjugate-power-word/) | 🟡 | **185.** [Hartke–Stolee–West–Yancey matching-excess conjecture](results/hartke-stolee-west-yancey-matching-excess/) | ✅ |
++| **41.** [Shumyatsky’s conjugate prime-spectrum conjecture](results/shumyatsky-conjugate-prime-spectrum/) | 🟡 | **185.** [Mallik–Diwan–Kothari degree-count conjecture](results/mallik-diwan-kothari-degree-count/) | ✅ |
++| **41.** [Buys–van den Heuvel–Kang’s average-degree occupancy conjecture](results/buys-van-den-heuvel-kang-occupancy/) | ⬜ | **185.** [Chandran–Di Stefano–Haritha–Thomas–Tuite monophonic product conjecture](results/monophonic-product-nordhaus-gaddum/) | 🟡 |
++| **41.** [Shramov’s p-Jordan exponent conjecture (Kourovka 21.121(b))](results/shramov-kourovka-21-121b-p-jordan/) | ⬜ | **185.** [Gyárfás’s planar degree-repetition problem](results/gyarfas-planar-degree-repetition/) | ✅ |
++| **41.** [Erlbacher’s five-positive-summand conjecture](results/erdos-866-positive-five/) | ⬜ | **185.** [Fan’s interval Riesz capacity-ratio conjecture](results/fan-interval-riesz-capacity/) | ⬜ |
++| **41.** [Hegyvári–Hennecart–Plagne’s restricted-gap conjecture](results/hhp-gap-monotonicity/) | ⬜ | **185.** [Steinerberger’s greedy-energy Fourier conjecture](results/steinerberger-greedy-fourier/) | ✅ |
++| **41.** [Erdős–Pomerance’s mean matching conjecture](results/erdos-pomerance-mean-matching/) | ⬜ | **185.** [Steinerberger’s quantitative Feldheim-tail conjecture](results/steinerberger-feldheim-tail/) | ✅ |
++| **41.** [Kohonen’s symmetry question for extremal two-stamp bases](results/kohonen-extremal-symmetry/) | ⬜ | **193.** [Simon's stable-infimum conjecture](results/simon-stable-infimum/) | ⬜ |
++| **41.** [Draganić and Girão’s linear chord question](results/linear-chord-fraction/) | ⬜ | **193.** [Ferreira–Simon's stochastic-order conjecture](results/ferreira-simon-stochastic/) | ⬜ |
++| **41.** [Alon–Friedgut–Kalai–Kindler’s random independent-set conjecture](results/afkk-random-induced-subgraphs/) | ⬜ | **193.** [Ferreira–Simon's conjecture](results/ferreira-simon-beta-prime/) | ⬜ |
++| **41.** [Green–Ruzsa’s prime sumset prediction](results/green-ruzsa-prime-sumsets/) | ⬜ | **193.** [Karp–Vishnyakova–Zhang's gamma-quotient conjecture](results/kvz-gamma-quotient/) | ✅ |
++| **41.** [Chae–Lee’s dense sumset conjecture](results/chae-lee-threefold-sumsets/) | ⬜ | **193.** [Wang–Yang's Fuss–Narayana conjecture](results/wang-yang-fuss-narayana/) | ✅ |
++| **41.** [Fallat–Xing rank-two spread conjecture](results/fallat-xing-spread/) | ⬜ | **193.** [Ferreira–Simon's Wright log-concavity conjecture](results/ferreira-simon-wright/) | ✅ |
++| **41.** [Cilleruelo’s infinite quasi-sum-Sidon question](results/cilleruelo-infinite-quasi-sidon/) | ⬜ | **193.** [López Pouso–Segura's conjectures](results/lopez-pouso-segura-bessel/) | 🟡 |
++| **41.** [Minimal bases of orders four and five](results/erdos-nathanson-simultaneous-orders/) | ⬜ | **200.** [Cardon–Forgács–Piotrowski–Sorensen–White conjecture](results/cardon-zero-sector/) | ✅ |
++| **41.** [Zhu–Lin’s spectral Turán problem with two extra colors](results/chromatic-turan-second-layer/) | ⬜ | **200.** [Brown–Cameron’s independence-root sector and stability problems](results/brown-cameron-stability/) | ⬜ |
++| **41.** [Klotz’s logarithmic density question for one linear equation](results/klotz-linear-equation/) | ⬜ | **200.** [Csordas–Vishnyakova conjecture](results/csordas-vishnyakova/) | ✅ |
++| **41.** [Grekos’s typical order problem](results/grekos-typical-order/) | ⬜ | **200.** [Novelli–Thibon's corrected monomial-product conjecture](results/novelli-thibon/) | 🟡 |
++| **41.** [Pikhurko–Yang–Zhu’s augmented pentagon problem](results/turan-augmented-pentagon/) | ⬜ | **204.** [Bernardi–Morales's delta-process conjecture](results/bernardi-morales-delta/) | ✅ |
++| **41.** [Hall–Tenenbaum’s mean minimum conjecture](results/hall-tenenbaum-minimum/) | ⬜ | **204.** [Gilmore's crossing–nesting conjecture](results/gilmore-crossing-nesting/) | ✅ |
++| **41.** [Weetman’s finiteness conjecture](results/weetman-locally-strongly-regular/) | ⬜ | **204.** [Zeng’s unscaled interlacing question](results/zeng-unscaled-interlacing/) | ⬜ |
++| **41.** [Sharp Fourier rank for plateaued spectra and the dimension of bent families](results/plateaued-fourier-rank/) | ⬜ | **204.** [Sagan–Swanson conjecture](results/sagan-swanson-normality/) | ⬜ |
++| **41.** [Binary Sidon spaces and cyclic orbit codes at half dimension](results/binary-sidon-spaces/) | ⬜ | **208.** [Chern–Fu–Lin’s joint Eulerian equidistribution conjecture](results/chern-fu-lin-joint-eulerian/) | ⬜ |
++| **41.** [Van Doorn–Liu–Tang’s eventual uniqueness question](results/eventual-additive-complements/) | ⬜ | **208.** [Elizalde–Rivera–Zhuang’s big-descent Schur-positivity conjecture](results/erz-big-descent-schur/) | ⬜ |
++| **41.** [Tyomkyn–Uzzell’s twin threshold in strong Turán stability](results/tyomkyn-uzzell-twins/) | ⬜ | **208.** [Chern–Fu–Lin’s three-statistic equidistribution conjecture](results/chern-fu-lin-three-statistic/) | ✅ |
++| **41.** [Kneser’s theorem for rectangular lower density](results/rectangular-kneser/) | ⬜ | **208.** [Defant–Engen–Miller’s Lassalle refinement conjecture](results/defant-engen-miller-lassalle/) | 🟡 |
++| **41.** [Volkmann’s small Davenport conjecture](results/extraspecial-davenport/) | ⬜ | **208.** [Sagan–Wilson’s plactic centralizer conjecture](results/sagan-wilson-plactic/) | ⬜ |
++| **71.** [Caiolo–Ferroni–Hoster conjecture](results/caiolo-ferroni-hoster/) | ✅ | **208.** [Sagan–Wilson’s plactic coefficient-mode conjecture](results/sagan-wilson-plactic-mode/) | 🟡 |
++| **71.** [Ferroni–Pagaria–Vecchi’s type B real-rootedness conjecture](results/ferroni-pagaria-vecchi-type-b/) | ⬜ | **214.** [Liang’s 0.3123 slice problem](results/liang-03123-slice/) | ⬜ |
++| **71.** [Johnson's conjecture](results/johnson-pfaffian/) | ✅ | **215.** [Liang’s slice-period conjecture](results/liang-slice-period/) | ⬜ |
++| **71.** [Chen–Khare–Sahi's conjecture](results/chen-khare-sahi-macdonald/) | 🟡 | **216.** [Athanasiadis–Chapoton’s polar preorder duality conjecture](results/athanasiadis-chapoton-polar-duality/) | ✅ |
++| **71.** [Chen–Khare–Sahi’s Jack semiring conjecture](results/chen-khare-sahi-jack/) | ✅ | **217.** [Fan–Tringali’s power-monoid length-set conjecture](results/fan-tringali-power-monoid-lengths/) | ✅ |
++| **71.** [Dospolova–Germanskov–Zaporozhets's conjecture](results/dospolova-germanskov-zaporozhets/) | 🟡 | **218.** [Dukes’s revstack interlacing conjecture](results/dukes-revstack/) | 🟡 |
++| **71.** [Roos–Seiringer's conjecture](results/roos-seiringer-kernel/) | ⬜ | **218.** [Almirón–Moyano-Fernández’s Wilf-module questions](results/almiron-moyano-wilf-module-questions/) | ✅ |
++| **71.** [McNamara–Steingrímsson’s interval rank-unimodality conjecture](results/mcnamara-steingrimsson-rank-unimodality/) | ✅ | **220.** [Gawron–Miska–Ulas’s Thue–Morse valuation conjecture](results/gawron-miska-ulas-thue-morse-valuation/) | ✅ |
++| **71.** [Ferroni–Higashitani’s edge-polytope Ehrhart positivity conjecture](results/ferroni-higashitani-edge-polytope-ehrhart/) | ⬜ | **220.** [Sobolewski–Ulas’s binary-partition exception regularity conjecture](results/sobolewski-ulas-exception-regularity/) | 🟡 |
++| **71.** [Akbari–Ghandehari–Hadian–Mohammadian’s commuting-graph conjecture](results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/) | ⬜ | **220.** [Erdős–Selfridge least-common-multiple exceptions](results/erdos-1095-uniform-lcm/) | ⬜ |
++| **71.** [Jeffries’s hypertournament conjecture](results/jeffries-hypertournaments/) | ⬜ | **220.** [Gawron–Ulas’s partition-sign nonperiodicity conjecture](results/gawron-ulas-partition-signs/) | ✅ |
++| **71.** [Mauldin’s matrix-ring dimension problem](results/mauldin-matrix-subrings/) | ⬜ | **220.** [Gawron–Miska–Ulas’s Thue–Morse sign-density conjecture](results/gawron-miska-ulas-thue-morse-sign-density/) | ✅ |
++| **83.** [Bétermin’s FCC/BCC cold-spot conjecture](results/betermin-fcc-bcc-cold-spots/) | ⬜ | **225.** [Dougherty-Bliss–Galván–Polley–Shuster’s separable derangement conjecture](results/separable-derangements-limit/) | 🟡 |
++| **83.** [Lángi–Wang’s disk-average question for convex tilings](results/langi-wang-convex-tiling/) | ⬜ | **225.** [Dougherty-Bliss–Galván–Polley–Shuster’s separable derangement asymptotic conjecture](results/separable-derangements-asymptotic/) | ⬜ |
++| **83.** [Kovalev’s linear Lipschitz clustering questions](results/kovalev-lipschitz-clustering/) | ⬜ | **225.** [Ćurgus–Mascioni’s Fréchet root-matching extremizer question](results/curgus-mascioni-frechet/) | 🟡 |
++| **83.** [Feldheim–Feldheim’s weighted tail conjecture](results/feldheim-weighted-tail/) | ✅ | **228.** [Burstein’s A218225 enumeration conjecture](results/burstein-a218225-enumeration/) | ✅ |
++| **83.** [Matijasevick’s odd-target conjecture](results/erdos-361/) | ⬜ | **228.** [Burstein’s descent-top shape-Wilf conjecture](results/burstein-descent-top-shape-wilf/) | ✅ |
++| **83.** [Hajdu–Sárközy’s shifted-power perturbation conjecture](results/hajdu-sarkozy-shifted-power-perturbations/) | ✅ | **228.** [Benfield–Lippard’s stable Waring-gap symmetry conjecture](results/benfield-lippard-waring-gap-symmetry/) | ✅ |
++| **83.** [Hajdu–Sárközy’s shifted-product total primitivity conjecture](results/hajdu-sarkozy-shifted-products/) | ✅ | **231.** [Heim–Neuhauser–Tröger’s plane-partition polynomial Turán conjecture](results/heim-neuhauser-troeger-plane-partition-turan/) | ✅ |
++| **83.** [Micheli–Papikian’s Drinfeld isogeny stabilization conjecture](results/micheli-papikian-drinfeld-isogeny-stabilization/) | ⬜ | **231.** [Heim–Neuhauser’s plane-partition polynomization conjecture](results/heim-neuhauser-plane-partition-polynomization/) | ✅ |
++| **83.** [Ackelsberg–Richter’s Freiman theorem for density](results/ackelsberg-richter-density-freiman/) | ⬜ | **231.** [Charlton et al.’s distinct D’Arcais zeros question](results/darcais-distinct-right-half-plane-zeros/) | ⬜ |
++| **83.** [Plagne’s exact-order bound for additive bases](results/plagne-exact-order/) | ⬜ | **234.** [Meylender–Thalmaier’s truncated-square conjecture](results/meylender-thalmaier-truncated-square/) | 🟡 |
++| **83.** [Prescribed dice tournaments and recurring ties](results/jeffries-dice-tournaments/) | ⬜ | **234.** [Rossi’s permutohedron characteristic-polynomial conjecture](results/rossi-permutohedron-roots/) | ✅ |
++| **83.** [Martins’s sharp counting question for minimal covering systems](results/erdos-1188-covering-systems/) | ⬜ | **234.** [Ferroni–Higashitani’s first-three interior Ehrhart question](results/ferroni-higashitani-early-interior-ehrhart/) | ✅ |
++| **83.** [Erdős’s square-modulus density question](results/erdos-676-square-density/) | ⬜ | **234.** [Ferroni–Morales–Panova’s cylindric Ehrhart-positivity conjecture](results/fmp-cylindric/) | 🟡 |
++| **83.** [Alon–Pham’s all-density question for random sumsets](results/random-sumset-progressions/) | ⬜ | **238.** [Braun–Bruegge’s bicyclic facet conjectures](results/braun-bruegge-bicyclic-facets/) | ✅ |
++| **83.** [Ackelsberg–Richter’s density sumset stability problem](results/ackelsberg-richter-density-stability/) | ⬜ | **238.** [Braun–Bruegge’s minimum facet conjecture](results/braun-bruegge-minimum-facets/) | ✅ |
++| **83.** [Johnson’s question on blocks in nearly Sidon sumsets](results/johnson-nearly-sidon-blocks/) | ⬜ | **238.** [Cyrusian–Kaplan’s ordinarization quasipolynomial question](results/cyrusian-kaplan-ordinarization/) | ✅ |
++| **83.** [Ge–Lê’s polynomial essential-component problem](results/ge-le-essential-components/) | ⬜ | **241.** [Tom–Vailaya’s weighted trace conjecture](results/tom-vailaya-weighted-trace/) | 🟡 |
++| **83.** [Kotrbčík et al.’s double-torus coloring question](results/grunbaum-even-double-torus/) | ⬜ | **241.** [Pantone–Bóna’s asymptotic conjecture](results/pantone-bona-asymptotic/) | ⬜ |
++| **83.** [Eriksson’s high-dimensional sparse-ruler conjecture](results/eriksson-high-dimensional-rulers/) | ⬜ | **241.** [Pantone–Bóna’s second-largest-terminal asymptotic conjecture](results/pantone-bona-second-largest-terminal/) | 🟡 |
++| **83.** [Botsford’s interval-difference and cycle-spectrum conjectures](results/botsford-cycle-spectra/) | ⬜ | **241.** [Pantone–Bóna’s third-largest-terminal asymptotic conjecture](results/pantone-bona-third-largest-terminal/) | ⬜ |
++| **103.** [Erdős–Galvin–Hajnal’s Shelah-graph avoidance problem](results/erdos-galvin-hajnal-shelah-graph-avoidance/) | ⬜ | **241.** [Pantone–Bóna’s second-smallest-terminal asymptotic conjecture](results/pantone-bona-second-smallest-terminal/) | ⬜ |
++| **103.** [Erdős’s arbitrary-cardinal bipartization conjecture](results/erdos-arbitrary-cardinal-bipartization/) | ⬜ | **246.** [Currie's conjecture on complexity 2n+1 and critical exponent](results/currie-conjecture-19/) | ⬜ |
++| **103.** [Erdős–Galvin–Hajnal’s rainbow-star girth problem](results/erdos-galvin-hajnal-rainbow-star-girth/) | ⬜ | **246.** [Horňák–Woźniak conjecture](results/hornak-wozniak/) | 🟡 |
++| **103.** [Erdős–Galvin–Hajnal’s continuum rainbow-star problem](results/erdos-galvin-hajnal-continuum-rainbow-star/) | ⬜ | **246.** [López Pouso–Segura's node conjecture](results/lopez-pouso-segura-quadrature/) | 🟡 |
++| **103.** [Erdős–Galvin–Hajnal’s half-overlap hypergraph problem](results/erdos-galvin-hajnal-half-overlap-hypergraphs/) | ⬜ | **246.** [Kauers–Koutschan recurrence conjecture](results/kauers-koutschan-recurrence/) | ✅ |
++| **103.** [Erdős–Galvin–Hajnal’s link-path partition problem](results/erdos-galvin-hajnal-link-path-partition/) | ⬜ | **246.** [Ekhad–Zeilberger’s most unfair bet conjecture](results/ekhad-zeilberger-unfair-bet/) | 🟡 |
++| **103.** [Erdős–Galvin–Hajnal’s repeated-pair partition problem](results/erdos-galvin-hajnal-repeated-pair-partition/) | ⬜ | **251.** [McCrea's conjecture](results/mccrea-single-crossover/) | ⬜ |
++| **103.** [Dall’Ara–Dumitrescu’s higher-dimensional cube covering question](results/dallara-dumitrescu-cube-covering/) | ⬜ | **251.** [Lyon's conjecture](results/lyon-gamma-median/) | ⬜ |
++| **103.** [Erdős–Galvin–Hajnal’s four-configuration avoidance problem](results/erdos-galvin-hajnal-four-configuration-avoidance/) | ⬜ | **251.** [Chen–Kitaev–Zhang's record conjectures](results/chen-kitaev-zhang-records/) | ✅ |
++| **103.** [Carlet’s linear structure question for APN maps](results/carlet-apn-linear-structures/) | ⬜ | **251.** [Ferreira–Simon's diagonal Mittag–Leffler conjecture](results/ferreira-simon-diagonal/) | 🟡 |
++| **113.** [Chen’s prescribed-parity exact-one-marker conjecture](results/chen-prescribed-parity-exact-one-marker/) | ⬜ | **255.** [Generalized Bulgarian solitaire limit shapes](results/l-solitaire-limit-shapes/) | ✅ |
++| **113.** [Chen’s parity-free exact-one-marker conjecture](results/chen-parity-free-exact-one-marker/) | ⬜ | **255.** [Distance graphs with three missing differences](results/distance-graph-densities/) | ✅ |
++| **113.** [Larsson–Saha–Yokoo’s periodicity and Gurvich–Vyalyi’s semilinearity conjectures](results/planar-subtraction-games/) | ⬜ | **255.** [Li's non-spider connected-partition-count prediction](results/li-coefficient-sign/) | ✅ |
++| **113.** [Zhang’s uncountable triple rainbow problem](results/zhang-uncountable-triple-rainbow/) | ⬜ | **255.** [Zhu's generalized Jacobi–Stirling conjecture](results/zhu-jacobi-stirling/) | ✅ |
++| **117.** [Barrett–Evans–Hall–Kempton’s spectrally extreme graph conjecture](results/barrett-evans-hall-kempton-se/) | ⬜ | **259.** [Spivey's three-player War](results/spivey-multiplayer-war/) | ✅ |
++| **117.** [Barrett–Evans–Hall–Kempton’s dandelion conjecture and connected-complement minimum](results/barrett-evans-hall-kempton-dandelion/) | ⬜ | **259.** [Batista's Egyptian fractions](results/batista-egyptian-fractions/) | ✅ |
++| **117.** [Abreu–Brondani–de Lima–Oliveira’s adjacency Nordhaus–Gaddum conjecture](results/abreu-brondani-adjacency-nordhaus-gaddum/) | ⬜ | **259.** [Pham's Bulgarian solitaire denominator degree](results/pham-denominator-degree/) | ✅ |
++| **120.** [Kempton–Zaitzeff–Muthuprakash’s normalized Nordhaus–Gaddum conjecture](results/normalized-nordhaus-gaddum/) | ⬜ | **259.** [Graffiti.pc Conjecture 318](results/graffiti-pc-318/) | ✅ |
++| **120.** [Heinig’s Andrásfai bipartification conjecture](results/heinig-andrasfai-bipartification/) | ⬜ | **259.** [Baricz–Pogány's asymptotic-coefficient positivity conjecture](results/baricz-pogany-coefficients/) | ✅ |
++| **120.** [Xu–Zhou’s diameter–Laplacian conjecture](results/xu-zhou-laplacian-diameter/) | ✅ | **259.** [Johnson–Kaya–Matzke conjecture on Babai spectra of paths](results/babai-spectrum-paths/) | ✅ |
++| **120.** [Han’s simultaneous spherical-harmonic saturation question](results/han-spherical-harmonic-saturation/) | ⬜ | **259.** [Logarithmic asymptotic for growing rectangles](results/rectangle-partition-asymptotics/) | ✅ |
++| **120.** [Steinerberger’s small-average eigenfunction norm question](results/steinerberger-small-average-eigenfunction-norms/) | ⬜ | **266.** [Alexandersson’s parking-function excedance conjecture](results/alexandersson-parking-excedance/) | ✅ |
++| **120.** [Ulas’s disjoint-block square-product conjecture](results/ulas-disjoint-square-blocks/) | ✅ | **266.** [Alexandersson’s transportation polytope conjecture](results/alexandersson-transportation/) | ✅ |
++| **120.** [Shiu’s harmonic denominator counting conjecture](results/shiu-harmonic-denominators/) | ⬜ | **266.** [Alexandersson’s graphical dist conjecture](results/alexandersson-graphical-dist/) | 🟡 |
++| **120.** [Simmons–Weiss’s Hausdorff-measure question](results/simmons-weiss-hausdorff/) | ⬜ | **266.** [Mazák–Zrubák conjecture on complete graphs minus an edge](results/circular-index-complete-minus-edge/) | 🟡 |
++| **120.** [The Steiner triple system sail problem](results/steiner-triple-system-sail/) | ✅ | **266.** [Circular chromatic index of complete graphs minus a few edges](results/circular-index-complete-minus-edges/) | 🟡 |
++| **120.** [de Joannis de Verclos’s projective rigidity conjecture](results/de-verclos-projective-rigidity/) | ⬜ | **266.** [Circulants with circular chromatic index in the upper half](results/circular-index-upper-half-circulants/) | 🟡 |
++| **120.** [Gajser–Mohar’s polynomial normal-cover conjecture](results/gajser-mohar-polynomial-normal-cover/) | ⬜ | **272.** [Random lonely runners on a fixed hyperplane](results/loneliness-on-a-hyperplane/) | ✅ |
++| **120.** [Steinerberger’s closed-geodesic compactness problem](results/steinerberger-closed-geodesic-compactness/) | ⬜ | **272.** [CUT arithmetic-tail test for finite cut sets](results/cut-arithmetic-periodicity/) | ✅ |
++| **120.** [Bressoud–Goulden’s unimodality conjecture](results/bressoud-goulden-unimodality/) | ✅ | **274.** [Eight-speed Loneliness Spectrum Conjecture](results/eight-speed-spectrum/) | 🟢 |
++| **120.** [Bogo–Li’s partial Hasse self-reciprocity conjecture](results/bogo-li-pi17-partial-hasse/) | ⬜ | **274.** [Seven-speed Amended Loneliness Spectrum Conjecture](results/seven-speed-spectrum/) | 🟢 |
++| **120.** [Filipin–Fujita–Jurasić’s triangular D(n)-quadruple conjecture](results/filipin-fujita-jurasic-triangular-dn-quadruples/) | ⬜ | **274.** [Six-speed Loneliness Spectrum Conjecture](results/six-speed-spectrum/) | 🟢 |
++| **120.** [Kurşungöz’s generalized q-Bessel unimodality conjecture](results/kursungoz-generalized-q-bessel/) | ⬜ | **274.** [Five-speed Loneliness Spectrum Conjecture](results/five-speed-spectrum/) | 🟢 |
++| **120.** [Erdős’s reciprocal growth question for consecutive sums](results/erdos-consecutive-reciprocal-growth/) | ⬜ | **278.** [Oravcová–Soták classification for five to eight distances under spectrum hypotheses](results/oravcova-sotak/) | 🟢 |
++| **120.** [Lê–Qiu’s order ratio for cyclic groups](results/le-qiu-order-ratio/) | ⬜ | **279.** [Eleven through fourteen lonely runners, all equality cases](results/tight-eleven-to-fourteen/) | 🟢 |
++| **120.** [Mauldin’s circle subgroup problem](results/mauldin-circle-origami/) | ⬜ | **279.** [Ten lonely runners, unique equality case](results/tight-nine-speeds/) | 🟢 |
++| **120.** [Hart–Rowley’s involution length profile conjectures](results/hart-rowley-involution-lengths/) | ⬜ | **279.** [Nine lonely runners, unique equality case](results/tight-eight-speeds/) | 🟢 |
++| **120.** [Dukes’s parity conjectures for signed involutions](results/dukes-signed-involutions/) | ⬜ | **282.** [Fiscus–Hurlbert–Myzelev–Pence grid conjecture](results/fiscus-grid-game/) | ✅ |
++| **141.** [Claesson–Dukes–Steingrímsson’s stack-sorting conjecture](results/claesson-dukes-steingrimsson-stack-sorting/) | ⬜ | **283.** [Nathanson’s linear-form Sidon systems conjecture](results/nathanson-sidon-systems/) | ✅ |
++| **141.** [Fu–Tang–Han–Zeng’s gamma-positivity conjecture for 123-avoiding derangements](results/fu-tang-han-zeng-gamma/) | ✅ |  |  |
+ 
+ The [December 11 index](#proofs-and-counterexamples-from-december-11-2026) links to 19 written proofs and counterexamples in this table. They await independent mathematical review and Lean verification.
+ 
+@@ -203,7 +204,6 @@ This section is ordered by the significance of the partial contributions.
+ - [Erdős–Hammer convex-subset problem](results/erdos-hammer-838/). The binary Erdős–Szekeres order-type limit has convex-subset probability $`2^{-k^2/4+O(k\log k)}`$. Balanced substitutions give a quadratic exponent of at least one half for the minimum limiting density.
+ - [Komjáth’s property B problem](results/komjath-property-b/). A transfinite deletion reduces ordinary two-colorability exactly to the surviving core. There is an almost-disjoint family of infinite sets on a countable ground set, with no singleton intersections, that admits a proper two-coloring yet defeats every attempt to put two points of each color in every edge. Komjáth's question itself was answered affirmatively later, by a Lean proof merged on 28 November 2026 in [`lefttosolve2/open-math-agents`](https://github.com/lefttosolve2/open-math-agents/pull/43816). [Core reduction](results/komjath-property-b/LOW-CODEGREE-PEELING.md)
+ - [Erdős’s bounded blocking-set problem](results/erdos-bounded-blocking-set/). Translation planes of bounded dimension over a kernel field of bounded characteristic have blocking sets meeting each line in a uniformly bounded number of points.
+-- [Gyárfás’s nearly bipartite graph conjecture](results/gyarfas-nearly-bipartite/). If Gyárfás’s conjecture has a counterexample, one exists on at most 330 vertices. The conjecture holds for arbitrary subdivisions of rectangular Möbius grids.
+ - [Multicolor Steiner triple system sail problem](results/multicolor-steiner-sail/). For every fixed number of colors, almost every Steiner triple system has a positive density of monochromatic sails in every vertex subset of fixed positive density, simultaneously for all block colorings.
+ - [Blázsik–Lemons one-intersection conjecture](results/blazsik-lemons-one-intersection/). A finite hypergraph whose edges have size at least two and whose distinct edges never meet in exactly one vertex admits a proper weak coloring that is rainbow on every part of any prescribed partition into equal-sized blocks of size at least two.
+ - [Erdős–Sauer conjecture](docs/erdos-sauer-research.md). Earlier packing and covering theorems give the leading asymptotic. The note gives explicit packing savings and an exact bound when each edge belongs to at most two cliques.
+diff --git a/docs/lean-status.md b/docs/lean-status.md
+index 9cdb681f7..0a692f2cc 100644
+--- a/docs/lean-status.md
++++ b/docs/lean-status.md
+@@ -92,7 +92,7 @@ Both [all-orders classifications](research-results/README.md#all-orders-graph-cl
+ 
+ ## Written partial results on eleven open problems
+ 
+-The eleven notes on finite designs, set mappings, independence ratios, convex subsets, blocking sets, odd cycles, hypergraph colorings, Steiner sails, projective rigidity and normed spaces have written proofs. Their landing pages report `none` for formalization. The [partial-results catalogue](../CONTENTS.md#partial-results-on-open-problems) gives each statement, and the [verification record](verification.md#written-results-on-eleven-open-problems) identifies the five executable checks.
++The eleven notes on finite designs, set mappings, independence ratios, convex subsets, blocking sets, odd cycles, hypergraph colorings, Steiner sails, projective rigidity and normed spaces have written proofs. Their landing pages report `none` for formalization. See the [partial-results catalogue](../CONTENTS.md#partial-results-on-open-problems) and the [five original checks](verification.md#written-results-on-eleven-open-problems). The [five-vertex theorem](../results/gyarfas-nearly-bipartite/) now covers the full odd-cycle problem and remains without Lean verification.
+ 
+ ## Wang–Yang's Fuss–Narayana conjecture
+ 
+@@ -540,6 +540,7 @@ proofs are documented separately in the catalogue and result package.
+ | Mallik–Diwan–Kothari degree-count conjecture | Complete | Lean constructs a minimal extendable bipartite counterexample for every stated even order and verifies its exact edge and degree counts. Explicit permutations identify the original 16-vertex search witness with the smallest family member. [Lean theorems and verification receipt](../results/mallik-diwan-kothari-degree-count/FORMALIZATION.md). |
+ | Asgarli–Ghioca–Yip blocking-pencil problem | Complete for the stated pencil and all-graph bounds | Lean proves `regularOrderingEstimate`, `missing_lines` and `pencil_bounds` with no geometric hypothesis. [Scope and replay](../results/asgarli-ghioca-yip-blocking-pencil/FORMALIZATION.md). |
+ | Erdős–Gyárfás point-degree spectrum conjecture | Complete | Lean bounds the degree spectrum in nontrivial finite linear spaces, rules out the proposed square-root deficit and proves the same bound for real planar sets of at least three points. [Lean scope](../results/erdos-gyarfas-point-degree-spectrum/FORMALIZATION.md). |
++| Gyárfás’s nearly bipartite graph conjecture | Not formalized | [Five-vertex bound](../results/gyarfas-nearly-bipartite/PROOF.md) for all nearly bipartite graphs. Written proof with essential finite [checks](../results/gyarfas-nearly-bipartite/AUDIT.md#reproduction). |
+ | Gyárfás’s planar degree-repetition problem | Complete | For every order from 16, Lean constructs noncollinear rational points in the real plane, proves optimal maximum degree multiplicity two and determines the entire interval of distinct degrees. [Lean scope](../results/gyarfas-planar-degree-repetition/FORMALIZATION.md). |
+ | Ferroni–Pagaria–Vecchi’s type B real-rootedness conjecture | Not formalized | The [written proof](../results/ferroni-pagaria-vecchi-type-b/PROOF.md) proves Conjecture 4.13 at every rank and strict consecutive-rank interlacing. The exact rational checks validate the algebra and normalized source slice; no Lean code is claimed. |
+ | Caiolo–Ferroni–Hoster conjecture | Complete | For every prime power q ≥ 17, Lean constructs the simple rank-five matroid, counts its flat flags, and proves both dual polynomials fail to split over the reals. The quartic is positive on the real line; the quintic has the single simple real root −1. [Theorem](../lean/Conjectures/CaioloFerroniHoster.lean) · [Review and replay](../results/caiolo-ferroni-hoster/LEAN_REVIEW.md) · Supplement: dual Chow real-rootedness holds exactly in ranks at most four ([theorem](../lean/Conjectures/CaioloFerroniHosterRanks.lean), [scope](../results/caiolo-ferroni-hoster/RANKS.md)). The [inverse-KL first-index supplement](../results/caiolo-ferroni-hoster/FIRST-INDEX.md) has independent written review and exact arithmetic checks. Its inverse-polynomial assertions have no Lean formalization. |
+diff --git a/docs/verification.md b/docs/verification.md
+index 61548139d..9a8e3f055 100644
+--- a/docs/verification.md
++++ b/docs/verification.md
+@@ -874,9 +874,19 @@ The [Lean verification receipt](../results/gawron-ulas-partition-signs/verificat
+ 
+ Run `python3 results/monophonic-product-nordhaus-gaddum/verify.py` to verify all triples in the 45-vertex witness, enumerate 262,144 possible star-center sets, and check exact optimal independent monophonic colorings with 20 and 27 colors. The [written proof](../results/monophonic-product-nordhaus-gaddum/PROOF.md) covers the infinite family without the enumeration. [Source and review](../results/monophonic-product-nordhaus-gaddum/AUDIT.md). Lean verifies the 45-vertex counterexample, the exact color counts 20 and 27, and the complement count for every prism length. The original graph’s all-order color formula remains in the written proof. [Formal proof and verification receipt](../results/monophonic-product-nordhaus-gaddum/FORMALIZATION.md).
+ 
++## Gyárfás’s nearly bipartite graph conjecture
++
++The [five-vertex proof](../results/gyarfas-nearly-bipartite/PROOF.md) uses the first two checks below. Run from the repository root with Python assertions enabled. The [audit](../results/gyarfas-nearly-bipartite/AUDIT.md) separates the computations from the geometric arguments.
++
++| Command | What it checks |
++| --- | --- |
++| `python3 results/gyarfas-nearly-bipartite/check_eleven.py` | Four subdivision witnesses and 2,048 boundary words. |
++| `python3 results/gyarfas-nearly-bipartite/check_splits.py` | Disk routings, 200,446 visits to normalized sets of splits, the seven surviving words and their path and parity checks. |
++| `python3 results/gyarfas-nearly-bipartite/check_grid.py` | Earlier special case with 68 subdivisions, 408 paths and 136 forbidden patterns. |
++
+ ## Written results on eleven open problems
+ 
+-The [partial-results catalogue](../CONTENTS.md#partial-results-on-open-problems) links the statements, proofs, primary sources and open cases. The following checkers reproduce finite parts of five arguments. Their conclusions and scope are described on the individual result pages.
++Of the five executable checks in the [original publication](https://github.com/1337isnot1337/solved-conjectures/pull/863), the grid certificate now appears with [the full five-vertex proof](../results/gyarfas-nearly-bipartite/). The following four checks concern the [partial results](../CONTENTS.md#partial-results-on-open-problems). Their landing pages give the statements and scope.
+ 
+ | Problem | Run from the repository root | Exact checks |
+ | --- | --- | --- |
+@@ -884,7 +894,6 @@ The [partial-results catalogue](../CONTENTS.md#partial-results-on-open-problems)
+ | [Erdős–Hajnal set-mapping conjecture](../results/erdos-hajnal-set-mapping/) | `python3 results/erdos-hajnal-set-mapping/check.py` | 5,484 matching requests across 1,272 eligible colorings and 3,690 circuits across 930 matrices. |
+ | [Erdős–Hammer convex-subset problem](../results/erdos-hammer-838/) | `python3 results/erdos-hammer-838/check_binary.py` | 65,808 nonempty planar subsets and 43 exact probability coefficients. |
+ | [Erdős’s bounded blocking-set problem](../results/erdos-bounded-blocking-set/) | `python3 results/erdos-bounded-blocking-set/check_spread.py` | All 4,161 lines of the example, plus a Pappus witness in the non-Desarguesian plane. |
+-| [Gyárfás’s nearly bipartite graph conjecture](../results/gyarfas-nearly-bipartite/) | `python3 results/gyarfas-nearly-bipartite/check_grid.py` | 68 subdivisions, 408 paths and 136 forbidden parity patterns covering all switchings. |
+ 
+ ## Asgarli–Ghioca–Yip blocking-pencil problem
+ 
+diff --git a/results/gyarfas-nearly-bipartite/AUDIT.md b/results/gyarfas-nearly-bipartite/AUDIT.md
+new file mode 100644
+index 000000000..63419109f
+--- /dev/null
++++ b/results/gyarfas-nearly-bipartite/AUDIT.md
+@@ -0,0 +1,43 @@
++# Source and verification record for the five-vertex bound
++
++**12 December 2026.** The [written argument](PROOF.md) with two finite checks claims the full bound. This is the authors' own audit. It has not received independent mathematical review, refereeing or Lean verification. The [owner's review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies at the time of this record.
++
++## Target and credit
++
++András Gyárfás, [*Fruit Salad*, Electronic Journal of Combinatorics 4 (1997), R8, p. 2, Conjecture 1](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v4i1r8/pdf#page=2), [DOI](https://doi.org/10.37236/1293). The property on sets of $2t$ vertices is equivalent to the floor-half condition on arbitrary sets by dropping one vertex of an odd set. The target is a set of **vertices** of size at most five meeting every odd cycle. Theorem 1 of the same paper characterizes the class. We only need the easy forbidden-subgraph direction, proved at the start of the argument.
++
++Gyárfás restates this as [*Problems and memories*, Section 3.5, Conjecture 10](https://users.renyi.hu/~gyarfas/Cikkek/ar2erdos.pdf#page=7), proposes a five-by-five example and reports an expectation of Molloy and Reed without a worked-out proof. [Reed's theorem](https://doi.org/10.1007/s004930050056) establishes bounded deletion for the more general Erdős–Hajnal question with an additive deficit. We address the sharp constant for zero deficit only. There is no claim here about optimal constants for positive deficits.
++
++This is a continuation of [issue #808](https://github.com/1337isnot1337/solved-conjectures/issues/808) in Cinna Davis's collection. The projective reduction, finite bound and grid certificate are the earlier [partial publication](https://github.com/1337isnot1337/solved-conjectures/pull/863). The present argument adds [the disk proof for the minimal embeddings](https://github.com/1337isnot1337/solved-conjectures/commit/a9c64605e1a83acf622a4a1e9e2d4223baa95853), the analysis of nonconstant tree expansions and the exchange. The exploratory approach by six chords is unnecessary. The proof was developed with AI assistance.
++
++The [sharpness section](PROOF.md#sharpness) distinguishes the grid idea from the literal horizontal-only subdivision in that later account. For each coordinate convention it gives a violating vertex set. Direct independent-set recursion, branching on exclusion of a vertex or selection of it with deletion of its closed neighborhood, also gave 19 on 40 vertices and 12 on 26 vertices. The repaired example subdivides every ordinary edge once. As an additional check, the 25 choices of a row and a column gave 21 distinct odd cycles (the middle one occurs five times), covering all 677,040 possible four-vertex deletion sets on its 65 vertices. The written lower-bound argument is independent of these calculations.
++
++## Dependencies and checks of the deductions
++
++* [Slilaty, Theorem 1.2](https://doi.org/10.1016/j.jctb.2006.10.002), [author manuscript](https://www.academia.edu/390665/Projective_Planar_Signed_Graphs_and_Tangled_Signed_Graphs). We checked the balanced-side thresholds 2, 3 and 5. The [reduction](core.md) produces a connected signed graph with neither disjoint negative cycles nor a balancing vertex. Replacing a balanced side by a tree preserves the transversal number even when one of the deleted vertices is internal to the tree. At most three attachment points allow a single extra boundary deletion after a common bit flip.
++* [Randby's theorem](https://doi.org/10.1002/%28SICI%291097-0118%28199706%2925%3A2%3C153%3A%3AAID-JGT7%3E3.0.CO%3B2-L), as stated in [Mohar, Theorem 4.3](https://users.fmf.uni-lj.si/mohar/Reprints/1997/BM97_MS47_Mohar_FaceWidth.pdf#page=12). Both the number of edges and the star-triangle equivalence are used. The width calculation is justified for these signed embeddings in the [finite reduction](finite.md). The checkerboard argument uses the arrangement only after passing to a minimal embedded minor.
++* [Lam, arXiv:1402.6261v4](https://arxiv.org/pdf/1402.6261v4), Section 2.5, Theorem 2.13, Proposition 4.4, Corollary 4.18, Theorem 5.28 and the proof of Theorem 5.32. The [disk criterion](eleven.md#a-disk-routing-fact) compares the medial matching to that of the desired partition. Replacing the number of internal pairs by the number of ends leaving the interval reverses the inequality. Unused nodes are singleton parts. The two diagonals used to make a tripod need only be routable one at a time.
++* Sign checks matter at the ends of paths. Only a label-zero edge can be contracted in the minimality argument that lifts a signed subdivision. The second forest in the [exchange](PROOF.md#exchanging-a-split-with-a-crossing) is an unsigned minor model, with every label still read in the original graph. A gate fixes a bit by choosing an actual tree median. At an interior tripod the median bit is free and there is a path list for each value.
++* The split enumeration admits an overestimate of the possible configurations. The two restrictions applied to pairs of sites are necessary on every retained subset, so accepting impossible configurations cannot omit a counterexample. At the end the two intervening edges appear in reverse order in the other model. This uses the uniqueness of the split on **both** partner lines.
++
++## Reproduction
++
++Run these commands from the repository root with ordinary Python assertions enabled. Only the standard library is required.
++
++```sh
++python3 results/gyarfas-nearly-bipartite/check_eleven.py
++python3 results/gyarfas-nearly-bipartite/check_splits.py
++python3 results/gyarfas-nearly-bipartite/check_grid.py
++```
++
++On homelab with Python 3.12.3 the [first check](check_eleven.py) verified four path lists. Of 2,048 words the first tests leave 22 with one odd edge and 22 with three, the latter excluded by the tripod. The [second check](check_splits.py) verified respectively 3,200, 4,224, 3,744, 1,888, 4,224 and 2,560 local cases for the six rows. It visited 200,446 normalized site sets including repetitions, using 1,024 bit assignments per set. It reproduced all seven words, checked the path witnesses and reflection and found odd crossing indices zero and two in the last word. The search for the tests used a Boolean solver. Reproduction uses direct enumeration and explicit paths. The geometry and the last contradiction are proved in writing.
++
++The older [grid check](check_grid.py) verified 68 subdivisions, 408 paths, 136 forbidden patterns and a 247-node search. This check concerns the earlier special case only.
++
++## Bounded earlier-resolution search
++
++Before taking up the released target and again before publication we looked for Gyárfás or Gyarfas, *Fruit Salad*, the DOI, both statement numbers, vertex deletion to bipartiteness, independent sets of half the order, odd-cycle transversals, the two-disjoint-odd-cycles exclusion and totally odd subdivisions. In both permanent branches, issues and pull requests the matching entry was the partial result above. Other questions from the paper, including path coloring, have different conclusions. The near-bipartiteness in Rödl's work associated with [Erdős problem 1092](https://www.erdosproblems.com/1092) measures edge deletion on subgraphs.
++
++We checked the author site and later accounts, indexed papers and arXiv, the 19 Semantic Scholar citing records returned for the DOI with available abstracts, DataCite including Zenodo, figshare, ResearchGate and Valency Hub, and targeted GitHub searches. We searched the Omega tracker and its development records, Principia Math, Lee Marshall's results and releases, Formal Conjectures, Mathlib, personal proof repositories, Open Math Agents and Justin Sun Prize submissions. Further checks covered Hexagon, Palomar, the OpenAI manuscript index, Math Discoveries, graph-theory-AI, the 10m-u catalogue, Count Ex Machina, Erdős Problem a Day, aixiv, Wikipedia and indexed forum and social posts.
++
++No earlier full resolution was found. This is a bounded search. OpenAlex's forward-citation query was rate-limited. Some sources exposed only metadata or indexed excerpts. Direct forum searches were incomplete and repository searches used snapshots and search indexes. This is a named conjecture from the paper, with no identified numbered Erdős entry of its own. No priority claim is made about inaccessible manuscripts or private work.
+diff --git a/results/gyarfas-nearly-bipartite/PROOF.md b/results/gyarfas-nearly-bipartite/PROOF.md
+index 57a381975..91d02f32a 100644
+--- a/results/gyarfas-nearly-bipartite/PROOF.md
++++ b/results/gyarfas-nearly-bipartite/PROOF.md
+@@ -1,11 +1,75 @@
+-# Gyárfás’s nearly bipartite graph conjecture
++# Five vertices suffice for nearly bipartite graphs
+ 
+-A finite graph is nearly bipartite if every set of $`2t`$ vertices contains $`t`$ independent vertices. Gyárfás conjectured that deleting at most five vertices always makes such a graph bipartite. His grid example needs five. His Theorem 1 characterizes the class by two forbidden subgraphs, a pair of vertex-disjoint odd cycles and a subdivision of $`K_4`$ whose six branch paths all have odd length. Write $`\tau(G)`$ for the minimum number of vertices meeting all odd cycles. [Original paper, Conjecture 1 and Theorem 1](https://www.combinatorics.org/ojs/index.php/eljc/article/view/v4i1r8) · [Author’s account, §3.5](https://users.renyi.hu/~gyarfas/Cikkek/ar2erdos.pdf) · [Research issue #808](https://github.com/1337isnot1337/solved-conjectures/issues/808).
++**Theorem.** Let $G$ be a finite simple graph in which every set of $2t$ vertices contains $t$ independent vertices, for every nonnegative integer $t$. There is a set of at most five vertices whose deletion makes $G$ bipartite.
+ 
+-The Erdős–Hajnal question with a general additive independent-set deficit was answered by Reed with a bound depending on the deficit. Gyárfás reports that Molloy and Reed believed they could obtain five but had not worked out the details. Searches of the original paper, later author account, Reed’s theorem, signed-graph decomposition literature, projective-plane width literature and repository claims found no completed proof of the five-vertex conjecture. [Reed, *Mangoes and Blueberries*](https://doi.org/10.1007/s004930050056) · [Gyárfás, p. 7](https://users.renyi.hu/~gyarfas/Cikkek/ar2erdos.pdf).
++This is the assertion of [Gyárfás, *Fruit Salad*, Conjecture 1, p. 2](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v4i1r8/pdf#page=2). The [sharpness argument](#sharpness) uses a modification of his grid example. The proof below uses a finite computation. See the [source and check record](AUDIT.md).
+ 
+-The [projective reduction](core.md) retains the parities of paths in an actual subgraph of a hypothetical counterexample. The strong condition on each individual branch path prevents replacing it without proof by a statement about signs of cycles alone. The five-vertex bound remains open here.
++The key issue is the difference between controlling **cycles** and controlling **paths**. Contracting a tree does not affect which cycles wind around the surface. It can change the parity of a path that ends at a branch of the tree. We record where those parities change, along twelve circuits. A disk calculation leaves just one possible pattern on a circuit with a change. Describing the very same graph by a different set of contracted trees forces that pattern to run backwards and gives a contradiction.
+ 
+-The [finite obstruction theorem](finite.md) bounds a counterexample to the five-vertex conjecture, if one exists, by 330 vertices. More generally it gives a quadratic bound for every transversal threshold at least six. The argument lifts a minor-minimal projective embedding into an actual subgraph before shortening paths.
++## Reduction
+ 
+-The [Möbius grid theorem](grids.md) proves the conjecture for arbitrary subdivisions of a rectangular Möbius grid, the family from the original sharp example. A short certificate covers every parity switching on its six-by-six subgrid.
++All labels and bit differences are modulo two. Call an edge or path odd if its label sum is one. A totally odd subdivision of $K_4$ requires each of its six branch paths to be odd. Write $\tau$ for the minimum number of vertices meeting every odd cycle.
++
++Initially label all edges one. The hypothesis excludes two vertex-disjoint odd cycles by applying it to their union. It also excludes a totally odd subdivision. Indeed, if the six paths have lengths $2m_e+1$, there are $4+2\sum_e m_e$ vertices. Selecting $r$ branch vertices for an independent set gives at most
++```math
++  r+\sum_e m_e-\binom r2 \ \le\ 1+\sum_e m_e
++```
++vertices, since a path with both ends selected loses at least one internal selection. A length-one path already forbids that choice of ends.
++
++Suppose $\tau\ge6$. By the [projective subgraph reduction](core.md) we obtain a signed graph embedded in the projective plane, still with $\tau\ge6$ and no totally odd subdivision, in which odd cycles are exactly the noncontractible cycles. Call this the homology rule. We prove that no such signed embedding exists.
++
++## The minimal embedding and its trees
++
++Among all counterexamples to this last assertion take $D$ with the fewest edges, omitting isolated vertices. The component with a noncontractible cycle suffices, since two disjoint noncontractible cycles cannot occur. It is cellular, as cutting along its one-sided cycle leaves a disk subdivided by a graph attached to the boundary. A negative loop or negative digon would give a transversal of size at most two. Positive loops and duplicate equally labelled edges can be dropped. We can prune leaves and suppress degree-two vertices, using the sum on the suppressed path. These operations preserve the transversal number and any forbidden subdivision in the smaller graph lifts. Thus $D$ is simple with minimum degree at least three.
++
++By the [face-width and minor argument](finite.md), $D$ has a surface minor $H$ minor-minimal at face-width six. It has 66 edges. Use a model consisting of a tree for each vertex and one edge per edge of $H$. A transversal in this model projects to a transversal in $H$, by lifting any noncontractible cycle avoiding the projection. The model therefore still has transversal number at least six. By minimality it uses all edges of $D$. Write $F$ for its tree edges. Contracting $F$ gives $H$. In what follows the edges outside $F$ keep their individual labels from $D$.
++
++**Every edge in $F$ is odd.** Contracting a zero-labelled tree edge preserves the homology rule, still leaves the model of $H$, and cannot introduce a totally odd subdivision. At a contracted vertex of such a subdivision at most three edge ends are in use. Two are joined through the contracted tree, or three are joined at their median. Restoring a zero-labelled edge changes none of the path sums. This contradicts minimality. This reasoning applies to any choice of the model.
++
++Use the [checkerboard description](eleven.md#a-disk-for-each-pseudoline) of $H$ by twelve projective pseudolines meeting once per pair. A black chamber represents a tree. The chamber is a disk with each bounding pseudoline occurring only once. For instance on the sphere the sides relative to the other lines change one at a time on a given line. Between antipodal points each of the other lines is crossed just once, so the same chamber cannot occur on two separated segments of that line. Cutting on the line also gives the distinctness argument in the linked proof. Its corners give the external edge ends in their cyclic order. An edge $x$ of the tree separates these ends into two intervals, each of size at least two, by the embedding and the minimum degree. It gives two gaps between corners, on distinct nonadjacent sides of the chamber. Call their pseudolines $p,q$. Equivalently, contracting the other tree edges splits this chamber in two at $x$. A transverse arc through $x$ joins the two gaps. We call this a split on $p$ and on $q$. All these transverse arcs can be recorded simultaneously in each chamber. Take a small disk neighborhood of its tree, including the external half-edges up to its boundary. Disjoint short transverse arcs in that disk separate the incident leaves exactly as the corresponding tree edges do.
++
++## Exchanging a split with a crossing
++
++Let $C$ be the crossing of $p$ and $q$, writing $C$ also for its edge. The two sides containing the split are in one sector of the pair $p,q$. In that sector follow the two boundary arcs from the gaps to the common corner $C$. To specify them without ambiguity, lift the chamber to the sphere. Two lifted pseudolines cut the sphere into four disks, each bounded by semicircles between their two crossings. Either corner of the disk containing the chamber can be used. The little joining arc through $x$ and the two chosen boundary arcs bound a disk in this sector. Call the chosen arcs $P,Q$. Each other line crosses each at most once, and crosses both or neither by parity on that disk. Say $m$ other lines cross them. The other choice of corner uses the complementary set of $10-m$ lines.
++
++The crucial claim is that $m$ is even and $C$ has label one. To see this, contract all of $F$ except $x$. In the medial picture, make a crossing at $x$ by bringing the two sides together through the chamber. More explicitly, there are four half-strands there, the ends of $P,Q$ and of their complementary arcs $P',Q'$ on $p,q$. The two ends belonging to $P,Q$ are consecutive, as are the ends belonging to $P',Q'$. The sectors between these two pairs are black, corresponding to the two sides of the tree edge. The straight continuations pair $P$ with $Q'$ and $Q$ with $P'$. The choice of the sector lift means that $P,Q$ approach $C$ in consecutive positions too.
++
++At $C$ smooth the crossing by also joining $P$ to $Q'$ and $Q$ to $P'$. This gives two new simple projective pseudolines, one made of $P,Q'$ and one of $Q,P'$. Their constituent arcs have disjoint interiors, since the old lines met only at $C$. Each replaces one arc by the other across the disk just described, so it retains the nontrivial homology class. They meet just at $x$. Each other line still meets each of them exactly once because it met both chosen arcs or neither. The other ten lines have not changed. Thus the resulting black graph has face-width at least six, by the same radial crossing argument as for $H$.
++
++The sector at $C$ between $P$ and $Q$ is black for even $m$ and white for odd $m$, since the chamber at the split is black and each intervening crossing reverses the adjacent color. Our smoothing pairs along the two sectors of the **other** color. Pairing along black sectors keeps the two black cells separate, deleting the graph edge. Pairing along white sectors joins the black cells, contracting it. If $m$ were odd, deleting $C$ from $D$ would consequently leave a model of width six after contracting the other tree edges. This contradicts minimality. For even $m$ the same contradiction follows by contracting $C$ if its label is zero. This proves the claim.
++
++In particular the even case provides a second model in the **same** $D$, with tree edges
++```math
++ F'=(F\setminus\{x\})\cup\{C\}.
++```
++Indeed $C$ joined distinct original trees, so these edges form a forest. The resulting 66-edge embedding is minimal by the edge count. We do not use contraction of an odd edge to lift signed paths. We only change which tree model is used to analyze $D$.
++
++## Finishing the proof
++
++For any pseudoline with a split, the [disk calculation](splits.md) proves the following restriction, using only the preceding exchange claim and absence of a totally odd subdivision.
++
++* There is exactly one split on that line. In one direction from the split to its partner crossing $C$ there are exactly two intervening crossings.
++* The first intervening edge from the split is odd, the second is even. The only other odd crossing edge on the line is $C$.
++
++Suppose $x$ is a tree edge. Apply this restriction to both of its lines. The two arcs with two intervening crossings are paired arcs $P,Q$ of the exchange, since the complementary arcs have eight. Change to the second model. The only split on either new line is the former $C$. To see this directly, the other split marks on the medial diagram lie on unchanged strands, since $p$ and $q$ had no other marks. In the transverse-arc picture the operations are local, leaving every arc away from the two surgery disks in place. Smoothing at $C$ introduces one mark on each new strand there, and crossing at $x$ removes the two marks there. In the new model the two-crossing arcs now run **from $C$ toward $x$**. Their first edge is the former second edge, which is even. This contradicts the same restriction applied to the second model.
++
++Hence there are no tree edges. But the [eleven-edge circuits theorem](eleven.md) excludes a counterexample on $H$ itself. This proves the theorem.
++
++## Sharpness
++
++Use the five-by-five grid idea of [Gyárfás, Section 3.5](https://users.renyi.hu/~gyarfas/Cikkek/ar2erdos.pdf#page=7) with a modification. Index rows and columns by 1 through 5. **Subdivide all 40 grid edges once**, in both directions. Add the five unsubdivided edges joining $(1,j)$ to $(5,6-j)$.
++
++This graph is nearly bipartite. The five added edges run across the reversing seam of a Möbius band. Any cycle uses the ordinary grid edges in whole two-edge paths, so an odd cycle crosses the seam an odd number of times. Such a cycle is one-sided, and two such cycles cannot be disjoint, as is also clear by capping the band to a projective plane. Moreover the branch vertices of a subdivision must be original grid vertices if their degree is at least three. Every odd path between them needs a seam edge. There are only five, so six edge-disjoint odd branch paths are impossible. Now apply [Gyárfás’s Theorem 1](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v4i1r8/pdf#page=2).
++
++Five vertices suffice, by deleting the first row's five original vertices. After any four deletions some entire horizontal subdivided row $r$ survives. For each $j$, go from $(r,j)$ up column $j$ to row 1, across the seam to row 5, then up column $6-j$ to row $r$. These five walks have disjoint interiors off the row. At least one survives. Close it along the even horizontal path in the row, using a trivial path for $j=3$. The resulting cycle is odd. This proves that five is best possible.
++
++### Why the subdivision convention matters
++
++The account cited above says to subdivide horizontal edges. Under the reading that each such edge alone receives one new vertex, the following sets violate the independent-set condition. We give both coordinate conventions. This concerns only the stated construction.
++
++In either case the selected vertices first decompose into paths alternating between original and inserted vertices, starting and ending at original vertices. A path with $a$ inserted vertices has a unique independent set of size $a+1$, consisting of all its original vertices. Call a path full if all these vertices are chosen. Otherwise it contributes at most $a$, attainable by taking its inserted vertices. A single original vertex also counts as a path.
++
++* **Second coordinate varies horizontally.** Take all 25 original vertices. Take every inserted vertex except the one in the first gap in each of rows 1 through 4 and the one in the second gap in row 5. There are 40 vertices, split into two paths in each row. Each pair of successive rows, including rows 5 and 1 via the reversing matching, has a matching between the two paths of one row and the two of the other. Thus at most two of those four paths are full. Five full paths would force equality for each pair of rows and hence one full path per row. In rows 1 through 4 the choices must alternate between column 1 and columns 2 through 5. Row 4 cannot take columns 2 through 5 since they meet both choices in row 5. Hence row 4 takes column 1 and row 1 takes columns 2 through 5. Row 5 must then take columns 3 through 5, conflicting with row 1 across the seam. So at most four paths are full and the independence number is at most $15+4=19$. Taking both paths in rows 1 and 3 full and inserted vertices elsewhere attains 19.
++* **First coordinate varies horizontally.** Keep the three paths with fixed second coordinate 2, 3 or 4 and omit the inserted vertex between $(1,3)$ and $(2,3)$. There are 26 vertices on four paths. The two outer paths are joined by a seam edge, the two middle pieces are joined by another seam edge and each middle piece has an edge to both outer paths. At most one path is full. Thus the independence number is $11+1=12$, attained by filling one path and choosing inserted vertices elsewhere.
++
++The corrected construction above uses both directions throughout.
+diff --git a/results/gyarfas-nearly-bipartite/README.md b/results/gyarfas-nearly-bipartite/README.md
+index 036df6e55..68aaba3c9 100644
+--- a/results/gyarfas-nearly-bipartite/README.md
++++ b/results/gyarfas-nearly-bipartite/README.md
+@@ -1,20 +1,30 @@
+ # Gyárfás’s nearly bipartite graph conjecture
+ 
+-**Lean status:** none.
++**Theorem.** Suppose every set of $2t$ vertices of a finite graph contains an independent set of size $t$, for every nonnegative integer $t$. Deleting at most five vertices makes the graph bipartite.
+ 
+-If Gyárfás’s conjecture has a counterexample, one exists on at most 330 vertices. The conjecture holds for arbitrary subdivisions of rectangular Möbius grids.
++This gives the sharp bound asked for in [András Gyárfás’s *Fruit Salad*, Conjecture 1](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v4i1r8/pdf#page=2). A [modification of his five-by-five grid](PROOF.md#sharpness) requires all five deletions. It subdivides every ordinary grid edge once. The [source note](PROOF.md#why-the-subdivision-convention-matters) explains why subdividing just the horizontal edges fails.
+ 
+-The finite reduction preserves the obstruction to deleting five vertices to make the graph bipartite. The grid result covers all parity assignments arising from subdivisions. The existence of a counterexample in the remaining class is open. [Gyárfás, Conjecture 1](https://www.combinatorics.org/ojs/index.php/eljc/article/view/v4i1r8)
++**Verification.** Written proof with an essential finite computation. The [source audit and reproduction record](AUDIT.md) gives the checks performed by the authors. No independent review or Lean verification. [Research discussion](https://github.com/1337isnot1337/solved-conjectures/issues/808) · [Research version](https://github.com/1337isnot1337/solved-conjectures/tree/9df603501e25c9f79cf5063070d4de9be6f3c723/research/gyarfas-nearly-bipartite).
+ 
+-## Proofs
++## Reading the proof
+ 
+-- [Reduction to at most 330 vertices](finite.md)
+-- [Projective subgraph preserving the transversal number](core.md)
+-- [All subdivisions of Möbius grids](grids.md)
+-- [Original conjecture and structural background](PROOF.md)
++Start with the [full argument](PROOF.md). Two features of a hypothetical counterexample are incompatible. Its odd cycles force a large projective embedding, but none of its subdivisions of the complete graph on four vertices can have all six paths odd.
+ 
+-**Reproducible check.** Möbius grid paths and all parity switchings. Run `python3 results/gyarfas-nearly-bipartite/check_grid.py` from the repository root. [Verifier](check_grid.py) · [Path certificate](grid-paths.json)
++1. The [projective reduction](core.md) keeps actual path parities. The [face-width argument](finite.md) gives a minor with 66 edges.
++2. [Cutting along the eleven-edge circuits](eleven.md) excludes every possible signing of this minor. The issue in returning to the original graph is that a branch vertex may move inside a contracted tree, changing a path parity.
++3. [Splitting the boundary vertices](splits.md) tracks those changes. Only one local pattern survives the path tests. The [exchange argument](PROOF.md#exchanging-a-split-with-a-crossing) reverses the order of two edges of different parity and rules it out.
+ 
+-**Review record.** Independent proof review is pending. [Discussion and checks](https://github.com/1337isnot1337/solved-conjectures/issues/808) · [Original research files](https://github.com/1337isnot1337/solved-conjectures/tree/17fbd24838da0aff7b8081d6338b5e03d601893b/research/gyarfas-nearly-bipartite).
++## Reproduce the finite checks
+ 
+-If you use these results, please credit the authors of the original problem and the proof you use, and cite [Cinna Davis’s site](https://itsdavis.com/) and [the specific proof in this repository](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gyarfas-nearly-bipartite/finite.md).
++From the repository root, with ordinary Python assertions enabled, run
++
++```sh
++python3 results/gyarfas-nearly-bipartite/check_eleven.py
++python3 results/gyarfas-nearly-bipartite/check_splits.py
++```
++
++The [first verifier](check_eleven.py) checks the 2,048 unsplit words and the [second](check_splits.py) checks the interval inequalities, split configurations and path lists. Both use only the standard library.
++
++The earlier [Möbius grid theorem](grids.md) has its own [path certificate](grid-paths.json) and [verifier](check_grid.py). Run `python3 results/gyarfas-nearly-bipartite/check_grid.py` to check this special case.
++
++If you use this result, please credit Gyárfás for the problem and example and the authors of the proof you use. Cite [Cinna Davis’s site](https://itsdavis.com/) and [the proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gyarfas-nearly-bipartite/PROOF.md) or the specific source you used. When author context helps, link to Cinna Davis on [GitHub](https://github.com/1337isnot1337) or [X](https://x.com/1337isnot1337).
+diff --git a/results/gyarfas-nearly-bipartite/check_eleven.py b/results/gyarfas-nearly-bipartite/check_eleven.py
+new file mode 100644
+index 000000000..20e2682c4
+--- /dev/null
++++ b/results/gyarfas-nearly-bipartite/check_eleven.py
+@@ -0,0 +1,76 @@
++"""Verify the four path lists and the boundary dichotomy in eleven.md."""
++
++from itertools import combinations, product
++
++
++if not __debug__:
++    raise RuntimeError("Enable Python assertions")
++
++PORTS = "abcdefghijk"
++FIRST = ("aj", "be", "cd", "fi", "gh")
++SECOND = ("ab", "ef", "hj")
++TARGET = (0, 1, 1, 0, 0, 1, 1, 0, 0, 1, 0)
++
++
++def check_paths(branches, paths, inside):
++    pairs = set()
++    used = set(branches)
++    disk = {frozenset(e) for e in inside}
++    for path in paths.split():
++        assert len(path) == len(set(path))
++        pairs.add(frozenset((path[0], path[-1])))
++        assert used.isdisjoint(path[1:-1])
++        used.update(path[1:-1])
++        parity = 0
++        for u, v in zip(path, path[1:]):
++            if frozenset((u, v)) not in disk:
++                assert (PORTS.index(u) - PORTS.index(v)) % 11 in (5, 6)
++                parity ^= 1
++        assert parity == 1
++    assert len(paths.split()) == 6
++    assert pairs == set(map(frozenset, combinations(branches, 2)))
++
++
++def noncrossing(matching):
++    ends = "".join(matching)
++    assert len(set(ends)) == len(ends) and set(ends) <= set(PORTS)
++    for (x, y), (u, v) in combinations(matching, 2):
++        assert x < y and u < v
++        assert (x < u < y) == (x < v < y)
++
++
++def orbit(word):
++    return {tuple(word[(i + d*j) % 11] ^ s for j in range(11))
++            for i in range(11) for d in (1, -1) for s in (0, 1)}
++
++
++def check():
++    noncrossing(FIRST)
++    noncrossing(SECOND + ("cg",))
++    noncrossing(SECOND + ("dk",))
++    assert "c" < "d" < "g" < "k"
++    check_paths("cegj", "cdj chg cifke ebg ej gaj", FIRST)
++    check_paths("dehj", "dch difke dj ebh ej hgaj", FIRST)
++    tripod = SECOND + ("dz", "gz", "kz")
++    check_paths("bfjz", "baf bgz bhj fej fkz jdz", tripod)
++    check_paths("aehz", "abh afe agz ejh ekz hcidz", tripod)
++    for bit, triple in enumerate(("aeh", "bfj")):
++        assert all(TARGET[PORTS.index(v)] == bit for v in triple)
++
++    tests = {tuple((i + d*PORTS.index(v)) % 11 for v in group)
++             for group in ("cegj", "dehj") for i in range(11) for d in (1, -1)}
++    survivors = {w for w in product((0, 1), repeat=11)
++                 if all(len({w[j] for j in t}) == 2 for t in tests)}
++    by_count = {}
++    for w in survivors:
++        odd = sum(w[i] == w[(i+5) % 11] for i in range(11))
++        by_count.setdefault(odd, set()).add(w)
++    assert set(by_count) == {1, 3}
++    assert len(by_count[1]) == 22
++    assert by_count[3] == orbit(TARGET) and len(by_count[3]) == 22
++    print("All four subdivisions checked. Of 2048 words, 22 have one odd edge")
++    print("and 22 have three after the pair tests. The tripod excludes the latter.")
++
++
++if __name__ == "__main__":
++    check()
+diff --git a/results/gyarfas-nearly-bipartite/check_splits.py b/results/gyarfas-nearly-bipartite/check_splits.py
+new file mode 100644
+index 000000000..e39742878
+--- /dev/null
++++ b/results/gyarfas-nearly-bipartite/check_splits.py
+@@ -0,0 +1,253 @@
++"""Check the disk routings and exhaust the colored circuits in splits.md.
++
++Standard library only. Assertions are part of the verifier.
++"""
++
++from functools import cache
++from itertools import combinations, product
++
++if not __debug__:
++    raise RuntimeError("Enable Python assertions")
++
++ABC = "abcdefghijklm"
++SITES = tuple(product(range(11), (3, 5, 7, 9)))
++# Interior matching, branch ports and gate numbers, required bits, six paths.
++TESTS = (
++    ("ai bd fh", "bdhi", "5275", "0101", "bd bgai bh di djekfh hci"),
++    ("ai bd fh", "adfi", "4592", "0101", "af agbd ai di djekf fhci"),
++    ("aj be cd fi gh", "cegj", "5735", "0000", "cdj chg cifke ebg ej gaj"),
++    ("ai be cd fh", "acef", "9572", "0010", "af agbe aic cdje chf ekf"),
++    ("ai bd fh", "adfi", "4532", "0101", "af agbd ai di djekf fhci"),
++    ("aj be cd fi gh", "dehj", "8662", "0000", "dch difke dj ebh ej hgaj"),
++)
++
++
++def cross(a, b):
++    i, j = sorted(a)
++    u, v = b
++    return (i < u < j) != (i < v < j)
++
++
++def network(sites):
++    """Return the medial matching and the ordered copies of the eleven ports."""
++    groups, ends, cuts = [], {}, {}
++    count = 0
++    for i in range(11):
++        ks = sorted((k for j, k in sites if j == i), reverse=True)
++        groups.append(range(count, count + len(ks) + 1))
++        ends[(2*i - 1) % 22] = 2*count
++        for k in ks:
++            forward = (2*i + k - 1) % 22
++            cuts.setdefault(forward, []).append((k, 2*count + 1, 2*count + 2))
++            count += 1
++        ends[2*i] = 2*count + 1
++        count += 1
++    arcs = []
++    for j in range(11):
++        if j in cuts and j+11 in cuts:
++            return None
++        head = j if j in cuts else j+11
++        prev = ends[(head + 11) % 22]
++        for _, left, right in sorted(cuts.get(head, ()), reverse=True):
++            arcs.append((prev, left))
++            prev = right
++        arcs.append((prev, ends[head]))
++    assert sorted(sum(arcs, ())) == list(range(2*count))
++    if sum(cross(x, y) for x, y in combinations(arcs, 2)) != 55:
++        return None
++    return arcs, groups
++
++
++def prefix(arcs):
++    """Xor of two entries gives the set of chords across that interval."""
++    changes = [0] * (2 * len(arcs))
++    for j, (a, b) in enumerate(arcs):
++        changes[a] = changes[b] = 1 << j
++    out = [0]
++    for delta in changes:
++        out.append(out[-1] ^ delta)
++    return out
++
++
++def linked(arcs, pairs):
++    """Lam's interval inequalities for a partial matching, including singletons."""
++    n = len(arcs)
++    perm = list(range(n))
++    for a, b in pairs:
++        assert a != b and perm[a] == a and perm[b] == b
++        perm[a], perm[b] = b, a
++    target = [(2*i+1, 2*perm[i]) for i in range(n)]
++    assert not any(cross(e, f) for e, f in combinations(target, 2))
++    m, t = prefix(arcs), prefix(target)
++    return all((m[i] ^ m[j]).bit_count() >= (t[i] ^ t[j]).bit_count()
++               for j in range(1, 2*n+1) for i in range(j))
++
++
++def paths(rim, disk, bits, routes):
++    """rim gives cyclic order and the original port at each node."""
++    edges = {frozenset((u, v)): int(a != b)
++             for (u, a), (v, b) in zip(rim, rim[1:] + rim[:1])}
++    for e in disk:
++        assert frozenset(e) not in edges
++        edges[frozenset(e)] = 0
++    used, pairs = set(bits), set()
++    for walk in routes.split():
++        assert len(set(walk)) == len(walk) and used.isdisjoint(walk[1:-1])
++        used.update(walk[1:-1])
++        pairs.add(frozenset((walk[0], walk[-1])))
++        parity = bits[walk[0]] ^ bits[walk[-1]]
++        for a, b in zip(walk, walk[1:]):
++            parity ^= edges[frozenset((a, b))]
++        assert parity == 1
++    assert len(bits) == 4 and len(routes.split()) == 6
++    assert pairs == set(map(frozenset, combinations(bits, 2)))
++
++
++def rim_order(groups):
++    return [(ABC[j], i) for r in range(11) for i in [5*r % 11]
++            for j in reversed(groups[i])]
++
++
++def check_tests():
++    counts = []
++    for matching, branches, digits, bits, routes in TESTS:
++        pairs = matching.split()
++        ports = {ABC.index(a): int(h) for a, h in zip(branches, digits)}
++        paths(rim_order([[i] for i in range(11)]), pairs,
++              dict(zip(branches, map(int, bits))), routes)
++        local = [s for s in SITES if s[0] in ports]
++        count = 0
++        for cuts in subsets(local):
++            arcs, groups = network(cuts)
++            def node(a):
++                i = ABC.index(a)
++                return groups[i][sum(k > ports[i] for j, k in cuts if j == i)]
++            assert linked(arcs, [(node(a), node(b)) for a, b in pairs])
++            count += 1
++        counts.append(count)
++    assert counts == [3200, 4224, 3744, 1888, 4224, 2560]
++    print("Local four-port tests:", counts)
++
++
++@cache
++def compatible(a, b):
++    return network([a, b]) is not None
++
++
++def subsets(options, fixed=()):
++    """List every subset extending fixed whose pairs pass the geometric tests."""
++    yield fixed
++    for j, a in enumerate(options):
++        tail = [b for b in options[j+1:] if compatible(a, b)]
++        yield from subsets(tail, fixed + (a,))
++
++
++def words():
++    # One bit of an integer for each assignment to the ten free initial colors.
++    # Gate 10 has color 0 at port a. All other colors follow from the cuts.
++    all_bits = (1 << 1024) - 1
++    initial = [0] + [sum(1 << t for t in range(1024) if t & (1 << j))
++                            for j in range(10)]
++    tests = []
++    for _, branches, digits, bits, _ in TESTS:
++        for d, r in product((1, -1), range(11)):
++            tests.append([((d*ABC.index(a)+r) % 11,
++                           int(h) if d == 1 else 11-int(h), int(b))
++                          for a, h, b in zip(branches, digits, bits)])
++    checked = 0
++    for anchor in [(0, 3), (0, 5)]:
++        rest = [s for s in SITES if s != anchor and compatible(anchor, s)]
++        for cuts in subsets(rest, (anchor,)):
++            checked += 1
++            offsets = [0] * 11
++            for i, k in cuts:
++                offsets[i] ^= 1 << k
++            def color(i, h):
++                return initial[i] ^ (all_bits if (offsets[i] >> (h+1)).bit_count() % 2 else 0)
++            live = all_bits
++            for i, k in cuts:
++                # The original crossing of the two wires must be an odd edge.
++                j = (i - 5*k) % 11
++                live &= ~(color(j, 10) ^ color((j+5) % 11, 1))
++            for test in tests:
++                if not live:
++                    break
++                same, opposite = live, live
++                for i, h, b in test:
++                    c = color(i, h)
++                    same &= c if b else ~c
++                    opposite &= ~c if b else c
++                live &= ~(same | opposite)
++            while live:
++                bit = live & -live
++                live -= bit
++                word = "".join(str(int(bool(bit & color(i, h)))) for i in range(11)
++                               for h in (10, 8, 6, 4, 2) if h == 10 or (i, h+1) in cuts)
++                yield tuple(sorted(cuts)), word
++    assert checked == 200446
++    print("Normalized cut sets checked (including overlaps):", checked)
++
++
++# One pair-only witness and four witnesses using a single tripod.
++# Each tuple lists cuts, word, fixed pairs, tripod leaves and the auxiliary node,
++# then the six-path lists (center bit 0 first, 1 second).
++CASES = (
++    (((0, 3), (8, 9)), "0101111101000", "ae bc fh jm", "",
++     ("ab ae agmj bcidj bhfle ekj",)),
++    (((0, 3), (9, 7)), "0110011011100", "bd fh jl", "aeim",
++     ("hbaz hci hfl idjl iz lkez", "ab agmflke az bdje bhciz ez")),
++    (((0, 5),), "011101100110", "ac ef ij", "dhkl",
++     ("abhz acid aglfk djek dz kz", "fej fkz flgabh hcij hz jdz")),
++    (((0, 5),), "011100100110", "be gh kl", "afji",
++     ("hbaz hcidj hgl jekl jz lfz", "ab aglf az bekf bhcidjz fz")),
++    (((0, 5), (10, 7)), "0111001001110", "ak ce gh", "bfji",
++     ("ab agmlfz akej bhcidj bz jz", "cekf chg cidjz flmg fz gabz")),
++)
++REFLECTED = (((0, 5), (9, 9)), "0111011001100")
++LAST = (((0, 3),), "010111110000")
++
++
++def check_cases(found):
++    assert found == {REFLECTED, LAST} | {(s, w) for s, w, *_ in CASES}
++    sites, word = REFLECTED
++    _, groups = network(sites)
++    new_sites = tuple(sorted(((9-i) % 11, 12-k) for i, k in sites))
++    new_word = "".join(word[j] for i in range(11) for j in reversed(groups[(9-i) % 11]))
++    assert (new_sites, new_word) == CASES[1][:2]
++    for sites, word, fixed, tripod, lists in CASES:
++        arcs, groups = network(sites)
++        pairs = fixed.split()
++        links = [""]
++        if tripod:
++            a, b, c, d = sorted(tripod)
++            links = [a+c, b+d]
++            # The outermost fixed paths cut off pairwise disjoint intervals
++            # missing the four terminals of the two diagonals.
++            boundary = ABC[:len(arcs)]
++            covered = set()
++            for x, y in pairs:
++                i, j = sorted((boundary.index(x), boundary.index(y)))
++                intervals = [boundary[i:j+1], boundary[j:] + boundary[:i+1]]
++                cap, = (s for s in intervals if set(tripod).isdisjoint(s))
++                assert covered.isdisjoint(cap)
++                covered.update(cap)
++        for arc in links:
++            matching = pairs + ([arc] if arc else [])
++            assert linked(arcs, [(ABC.index(x), ABC.index(y)) for x, y in matching])
++        disk = pairs + [v+"z" for v in tripod[:3]]
++        colors = dict(zip(ABC, map(int, word)))
++        assert len(lists) == len(links)
++        for b, walks in enumerate(lists):
++            colors["z"] = b
++            ends = {end for walk in walks.split() for end in (walk[0], walk[-1])}
++            paths(rim_order(groups), disk, {u: colors[u] for u in ends}, walks)
++    _, groups = network(LAST[0])
++    w = LAST[1]
++    odd = {(2*i-1) % 11 for i in range(11) if w[groups[i][0]] == w[groups[(i+5) % 11][-1]]}
++    assert odd == {0, 2}
++    print("Seven words. Six ruled out by paths. Last crossing indices:", sorted(odd))
++
++
++if __name__ == "__main__":
++    check_tests()
++    check_cases(set(words()))
+diff --git a/results/gyarfas-nearly-bipartite/eleven.md b/results/gyarfas-nearly-bipartite/eleven.md
+new file mode 100644
+index 000000000..21fd4dd77
+--- /dev/null
++++ b/results/gyarfas-nearly-bipartite/eleven.md
+@@ -0,0 +1,71 @@
++# Cutting along the eleven-edge circuits
++
++**First step for [Gyárfás's five-vertex conjecture](https://doi.org/10.37236/1293), 12 December 2026.** Let $H$ be a minor-minimal projective-plane embedding of face-width six. Label its edges modulo two so that the cycles of sum one are precisely the noncontractible cycles. Then $H$ contains a subdivision of $K_4$ with sum one on **each** of the six branch paths. In particular this holds for every choice of vertex switches.
++
++Thus the obstruction in the [finite reduction](finite.md) cannot be just a subdivision of such a minimal embedding. There is also a restriction on expansion into trees, explained below. The [full proof](PROOF.md) handles the remaining expansions separately.
++
++## A disk routing fact
++
++A grove of a graph in a closed disk is a spanning forest in which every tree meets the set of boundary nodes. Its partition of the boundary records which nodes are in the same tree. A prescribed noncrossing partition is attainable if and only if there are vertex-disjoint connected subgraphs for the parts, each containing just its prescribed boundary nodes, provided every graph component meets the boundary. Indeed we may prune to trees and attach omitted vertices one by one.
++
++We use the following form of [Lam, *Electroid varieties and a compactification of the space of electrical networks*, arXiv v4](https://arxiv.org/pdf/1402.6261v4), Theorems 5.28 and 5.32, Corollary 4.18 and Section 4.7. Give the edges positive conductances. By Theorem 2.13 and Proposition 4.4 we may use an electrically equivalent critical disk network without changing the attainable partitions. In a critical network the medial strands run between the $2n$ positions flanking the $n$ boundary nodes, without self-crossings or repeated crossings of a pair. Denote their matching by $M$. For a partition $P$, draw its noncrossing matching $M_P$ by joining the position just after each node to the position just before its cyclic successor in its part, including singleton parts.
++
++For a matching $A$ put $c_A(I)$ equal to the number of pairs with exactly one end in the circular interval $I$ of positions. The criterion for $P$ is
++```math
++ c_{M_P}(I)\le c_M(I) \quad\text{for every circular interval } I.
++```
++Indeed the electroid criterion compares the numbers of pairs internal to each interval, with at least as many for $M_P$ as for $M$. Subtract twice the internal count from the size of the interval. Positivity of the grove weight is precisely existence. We will only need two immediate uses.
++
++If every strand ends opposite its start, every noncrossing partition is attainable. In this case $c_M(I)$ is the smaller of the sizes of the interval and its complement.
++
++Suppose there are twelve boundary leaves labelled cyclically $0$ through $11$. Suppose every six consecutive leaves can be linked by six vertex-disjoint paths to the other six. Then the partition
++```math
++ \{0,4,8\},\quad\{1,2,3\},\quad\{5,6,7\},\quad\{9,10,11\}
++```
++is attainable. In fact, on any interval of twelve positions consisting of both positions of six consecutive nodes, one of the given linkages has all twelve matching arcs crossing the cut. Thus $M$ saturates all such intervals, and also every shorter interval since each lies in one of these. A remaining interval of length twelve has $c_M$ at least ten by deleting one endpoint. For the displayed partition such an interval contains the two positions of at least five consecutive nodes. Among them are consecutive nodes of a common peripheral triple, so at least one matching arc is internal and the demand is at most ten. Complements finish the proof.
++
++## Six odd edges suffice
++
++More generally let a connected cellular projective graph have the signing in the theorem, transversal number at least six and exactly six edges of label one. The duals of these six edges form a mod-two cycle, by the facial sums. It is homologically nonzero by its intersection with a noncontractible cycle. In a decomposition into simple dual cycles some cycle is noncontractible. Its crossed edges meet every noncontractible primal cycle, so choosing one endpoint per crossed edge gives a transversal. It therefore uses all six.
++
++Cut along this dual cycle and retain the cut ends as degree-one boundary vertices. They are paired oppositely in the twelve-term boundary order. Every remaining whole edge has label zero. The cut is a disk since the simple dual curve is one-sided. Every component meets the boundary by connectedness before cutting. For any six consecutive leaves, a separator of size at most five from the complementary leaves would give a transversal. Replace any separator leaves by their neighbors. Color the surviving disk components by bits so that those touching one half receive zero and those touching the other receive one. Restoring the cut edges then gives the prescribed labels as differences of endpoint bits, a contradiction. Hence the disjoint paths needed above exist by Menger's theorem.
++
++Prune the four trees of the displayed partition to tripods. The leaves have degree one so the four centers are internal. Restoring the six cut edges joins the four tripods once per pair. This gives the required subdivision, with one odd edge on each path.
++
++## A disk for each pseudoline
++
++The medial description gives a checkerboard arrangement of twelve projective pseudolines, each pair meeting once, with no triple point. Here are the details of the input. [Randby's theorem as stated by Mohar, Theorem 4.3](https://users.fmf.uni-lj.si/mohar/Reprints/1997/BM97_MS47_Mohar_FaceWidth.pdf#page=12) gives 66 edges and connects all such minimal embeddings by star-triangle moves. Start with twelve straight lines in general position. The complement is checkerboard colorable since any closed curve transverse to them has even total crossing parity. Connect opposite black cells at each crossing. The radial graph is the chamber graph. Any noncontractible radial walk crosses each line, so the width is at least six. By the [face-width argument](finite.md) and Randby's edge count this 66-edge example is minimal. In the medial diagram each exchange is the passage of a pseudoline past the opposite crossing of an empty triangle. Its sides use three different pseudolines, and the move preserves the stated arrangement properties.
++
++Fix one line $p$ and cut the surface along it. The other eleven pseudolines give simple arcs in the disk, each pair crossing once. Their ends on the boundary are paired oppositely. The black chambers touching the boundary give eleven different nodes. Indeed a chamber cannot reach two separated open boundary intervals, since on the shorter boundary arc between them some strand changes side exactly once. Successive boundary chambers alternate in color. The disk graph joining the black chambers at interior crossings is a critical network with these eleven arcs as medial strands. It is connected, as one can also see by walking around the white cells, where consecutive black neighbors are joined at a corner. Every noncrossing partition is therefore available.
++
++Label the eleven boundary nodes `abcdefghijk` in cyclic order, using numbers $0$ through $10$ in that order. The missing eleven edges at the crossings on $p$ join nodes at cyclic difference five, since opposite boundary positions are identified and consecutive black intervals are two steps apart. They form one eleven-cycle. Call these edges exterior. All disk cycles are balanced, so disk paths have label the difference of endpoint bits. Each exterior edge completed by a disk path crosses $p$ once. Hence its label is one plus the difference of endpoint bits.
++
++## The boundary calculation
++
++Use disjoint internal paths for the five pairs `aj be cd fi gh`, with `k` a singleton. The following two rows each describe six paths joining the four indicated vertices once per pair. Consecutive letters use the indicated internal pair if available and otherwise an exterior edge. Every path uses an odd number of exterior edges.
++
++| Branches | Paths |
++| --- | --- |
++| `cegj` | `cdj chg cifke ebg ej gaj` |
++| `dehj` | `dch difke dj ebh ej hgaj` |
++
++Consequently neither four-set can be monochromatic, also after rotation or reflection, unless the required subdivision exists. Of the 2,048 binary words, just 44 survive. In 22 there is exactly one exterior edge of label one. The other 22 are the rotations, reversals and complements of `01100110010`. The [standalone checker](check_eleven.py) verifies the path lists and this short enumeration.
++
++For the latter word use the disjoint internal pairs `ab ef hj` and a tripod to `d g k` with internal center `z`. To see these are available, the partitions adding `cg` or adding `dk` separately to those three pairs are both noncrossing. Unspecified nodes are singletons. Choose the three peripheral paths as close as possible to their own boundary intervals. More precisely, for each pair take the two routes in the two linkages and the outermost path in their union next to the boundary interval between that pair. This path lies in both closed disks cut off by the corresponding routes on the side of that interval. To see this, trace the face of the union incident with the open boundary interval and erase any detours. The face cannot go through either route to its other side. All other routes of each linkage avoid its corresponding closed disk since they are disjoint and their ends are outside the interval. Thus the three chosen paths are mutually disjoint and avoid both additional paths. The latter two meet by alternation. Attaching `g` along the `gc` path up to its first meeting with `dk` gives the tripod.
++
++Now use these two lists. A step between `z` and a leaf denotes a tripod arm.
++
++| Branches | Paths |
++| --- | --- |
++| `bfjz` | `baf bgz bhj fej fkz jdz` |
++| `aehz` | `abh afe agz ejh ekz hcidz` |
++
++Again each path uses an odd number of exterior edges. The bits at `bfj` are one and those at `aeh` are zero. Either bit at `z` works.
++
++If there is no totally odd subdivision, each of the twelve pseudolines therefore sees just one odd edge. Each edge belongs to exactly two line lists, those of its two crossing strands. There are exactly six odd edges, and the preceding six-edge argument finishes the proof.
++
++## Scope and checks
++
++Run `python3 results/gyarfas-nearly-bipartite/check_eleven.py` from the repository root. The check is finite. The topological reductions and disk routing arguments are written proofs. This is an author check without external review or Lean verification.
++
++In the [tree model of the finite reduction](finite.md#lift-before-shortening), one may absorb each attachment path into its inter-tree edge up to the first branch vertex. If all branch vertices in each tree have the same bit in a disk lift, the result applies. Indeed label each edge downstairs by the path between chosen representatives of its two trees. The six paths of a subdivision lift using the unique tree routes, with three contacts joined at their median at each branch. Moving a branch from its representative to that median costs zero by hypothesis. In general distinct medians in a single tree may have different bits. The argument above does not identify them.
+diff --git a/results/gyarfas-nearly-bipartite/finite.md b/results/gyarfas-nearly-bipartite/finite.md
+index dc7800c49..e41ab86b9 100644
+--- a/results/gyarfas-nearly-bipartite/finite.md
++++ b/results/gyarfas-nearly-bipartite/finite.md
+@@ -2,7 +2,7 @@
+ 
+ **Theorem.** Let $`k\ge6`$. Suppose a finite simple graph $`G`$ has no two vertex-disjoint odd cycles and needs at least $`k`$ vertices deleted to become bipartite. Then a subgraph of $`G`$ can be shortened along internally disjoint degree-two paths, preserving each path’s parity, to give a simple graph $`J`$ with at most $`5(2k^2-k)`$ vertices that still needs at least $`k`$ deletions. Every totally odd $`K_4`$ subdivision in $`J`$ lifts to one in $`G`$.
+ 
+-In particular, if Gyárfás’s conjecture is false, it has a counterexample on at most **330 vertices**. The theorem does not decide whether a counterexample exists. The finite bound applies uniformly to the transversal threshold; the proof does not enumerate graphs.
++In particular, if Gyárfás’s conjecture is false, it has a counterexample on at most **330 vertices**. This reduction by itself gives a size bound. The [five-vertex proof](PROOF.md) excludes such a counterexample. The finite bound applies uniformly to the transversal threshold; the proof does not enumerate graphs.
+ 
+ ## Face-width and hitting sets
+ 
+diff --git a/results/gyarfas-nearly-bipartite/grids.md b/results/gyarfas-nearly-bipartite/grids.md
+index 2d2af1a07..9210dee6c 100644
+--- a/results/gyarfas-nearly-bipartite/grids.md
++++ b/results/gyarfas-nearly-bipartite/grids.md
+@@ -1,6 +1,6 @@
+ # Subdivisions of Möbius grids
+ 
+-Take a rectangular grid with $`h`$ rows and $`w`$ columns, $`h,w\ge3`$, and join its first row to its last row by the matching that reverses column order. Subdivide the edges into paths of arbitrary positive lengths. This is the family appearing in Gyárfás’s example for sharpness. The following argument treats all lengths, heights and widths.
++Take a rectangular grid with $`h`$ rows and $`w`$ columns, $`h,w\ge3`$, and join its first row to its last row by the matching that reverses column order. Subdivide the edges into paths of arbitrary positive lengths. This is the family underlying [the sharpness example and its correction](PROOF.md#sharpness). The following argument treats all lengths, heights and widths.
+ 
+ **Theorem.** Every nearly bipartite graph obtained by subdividing a Möbius grid can be made bipartite by deleting at most five vertices.
+ 
+diff --git a/results/gyarfas-nearly-bipartite/splits.md b/results/gyarfas-nearly-bipartite/splits.md
+new file mode 100644
+index 000000000..e0b37f53b
+--- /dev/null
++++ b/results/gyarfas-nearly-bipartite/splits.md
+@@ -0,0 +1,104 @@
++# The disk calculation with split vertices
++
++This proves the restriction used in the [five-vertex theorem](PROOF.md#finishing-the-proof). Fix one pseudoline $p$ with at least one split in the model of that proof. Denote by $D$ the original minimal signed graph and by $H$ the result of contracting its trees. Assume there is no totally odd subdivision.
++
++**Restriction.** There is just one split on $p$. In one direction from this split to the crossing with its partner line there are two intervening crossings. The first of them has label one. The partner crossing has label one and all nine remaining crossings have label zero.
++
++## Reading the disk
++
++Cut along $p$ as in the [eleven-edge argument](eleven.md#a-disk-for-each-pseudoline). The black boundary chambers, called ports, are $i=0,\ldots,10$ in cyclic order. Number the 22 strand ends modulo 22, with end $2i$ just after port $i$ and end $2i-1$ just before it. Opposite ends belong to one strand, so crossings on $p$ are numbered modulo eleven. The exterior edge from $i$ to $i+5$ uses ends $2i-1$ and $2i+10$. It leaves $i$ at its **before** end and enters $i+5$ at its **after** end.
++
++For a port $i$, number the other strands by $k=1,\ldots,11$ according to their forward end
++```math
++ r=2i+k-1\pmod {22}.
++```
++Their backward ends are $r+11$. A strand incident with the port's black chamber gives one side. From the before corner to the after corner along the interior boundary of the chamber, these sides are in **decreasing** order of $k$, starting at 11 and ending at 1. Here and below positions in a chamber refer to the unsplit arrangement.
++
++To check the order, the chamber is on a fixed side of every strand. Each strand has a single interval adjacent to it, if any, since the other strands each cross that strand once. For two incident strands with indices $k<l$, their crossing is on the forward part of strand $l$ from the chamber and on the backward part of strand $k$. Indeed, going forward along the disk boundary from the port, end $k$ comes before end $l$, and each strand separates the disk. Thus the forward tails from the chamber to the forward ends are disjoint. In the region between the chamber boundary and the rest of the disk boundary their order gives the assertion.
++
++A split at port $i$ uses an intervening strand $k$. Its partner crossing on $p$ is $r$ modulo eleven. The arc forward to it passes $k-1$ crossings. To see that this is one of the two sector choices in the [exchange](PROOF.md#exchanging-a-split-with-a-crossing), the boundary interval from the port to that end stays on the chamber side of the partner strand. The part of the strand from the chamber to that end completes the sector. Since the two sides at a split are nonadjacent, and since $k-1$ is even, the possibilities are
++```math
++ k\in\{3,5,7,9\}.
++```
++Call $(i,k)$ a site. A strand cannot occur twice at the same port. Two different tree edges cannot define the same site either. The corresponding partitions of the leaves would agree, although each intermediate vertex has another branch.
++
++## The circuit in the actual graph
++
++At $i$, join the two exterior contacts by their tree path. Regard the external half-edges as attached leaves when describing the tree. Every vertex on the path between the two contacts has at least one interior arm, by minimum degree. Here an arm leads to a corner of the chamber other than the two exterior corners, and its attachment to the path is the median of the three contacts. The arms are consecutive at each path vertex and their attachments respect the disk order by planarity. The edges between successive path vertices are exactly the tree edges marked by splits on this side.
++
++Together these paths and the exterior edges give a circuit. A disk part of it is traversed from after to before when the exterior steps are $+5$. Cutting away the exterior edges leaves the rest drawn in a disk, with these paths on its boundary. This follows also by expanding each boundary chamber into its tree inside a small disk and drawing the boundary along the path between its two exterior half-edges. The homology rule gives vertex bits in the disk. Disk paths have sum the difference of endpoint bits and exterior edges have sum one plus this difference. We may complete an exterior edge by any disk route between its endpoints, since the result passes across $p$ once. The disk graph before expansion is connected and keeping the boundary paths preserves this property.
++
++Use gates $h=1,\ldots,10$ to name arms. If the consecutive chamber sides at an interior corner have indices $l>r$, that arm serves every gate $r\le h<l$. Let $b(i,h)$ be its attachment bit. The bits change between consecutive gates exactly at the splits, since every tree edge is odd. Thus the ordered copies of port $i$ in disk order have the values encountered while reading $h$ from 10 down to 1, taking one copy per run. Gate 10 is at the before contact and gate 1 at the after contact.
++
++The partner crossing for $(i,k)$ is the exterior edge leaving $j=i-5k$ modulo eleven, because $2j-1$ is congruent to $2i+k-1$ modulo eleven. Its known oddness says
++```math
++ b(j,10)=b(j+5,1).
++```
++
++## Which disk routes are available?
++
++Temporarily retain any subset of the splits on $p$. At each retained site separate the interior arms into the groups before and after that site. For the disk network use one boundary node per resulting group, omitting the circuit edges. In the interior use $H$ without further expansion. Every component meets the boundary, since splitting boundary nodes preserves each interior vertex’s path to its first boundary contact. This network has the same 55 internal crossings as the unsplit disk. In its medial graph the old strand segment at the gap between consecutive arms has simply been cut, with its two loose ends taken out to the boundary through that gap. This is the inverse of identifying those consecutive boundary nodes. In particular the strands are lensless, being pieces of the old ones.
++
++The following gives its medial matching using only the listed sites.
++
++1. For each retained site $(i,k)$ insert two new strand ends between the resulting neighboring copies of $i$. These are the after end of the earlier copy and the before end of the later one. Sites at one port are taken in decreasing order of $k$.
++2. All cuts on a given strand use the same forward end $r$. Indeed, fix one end of that strand. On its two sides the other ten ends from it to the opposite end occur in reverse orders, since all pairs cross. At a port touching the strand, the set of strands crossed up to the contact, starting at the fixed end, must be an initial segment of the list on that side. Indeed a strand separates the initial end from the port exactly when its endpoint occurs before that port along this side. The contact and the port are in the closure of the same chamber, hence on the same side of every other strand. These initial segments are nonempty and proper for retained cuts. Nonempty proper prefixes in the two reverse orders cannot be nested, whereas the sets along the strand are nested. Hence all cuts are on one side.
++3. From the backward end to the forward end those contacts are in decreasing order of $k$. In fact there are $k-1$ crossings still to go from a contact to its forward end by the sector disk argument. For a fixed forward end, $k$ also determines $i$ uniquely. At each cut the incoming piece ends at the after end of the earlier copy and the outgoing piece starts at the before end of the later copy. For a single cut this is forced by nonalternation of the two disjoint tails, since the forward end is reached first from the port along the boundary. Further cuts just subdivide these pieces. Uncut strands still join their original ends.
++
++Every pair of sites present must pass two necessary tests even when all other sites are ignored. The common-forward-end condition must hold. Also exactly 55 pairs of pieces have alternating endpoints, since each original pair of strands crossed once, every crossing remains, and any two pieces cross at most once. We use these only as necessary conditions.
++
++For a noncrossing partial matching of the new nodes the [disk routing criterion](eleven.md#a-disk-routing-fact) tests the matching with all other nodes singletons. The paths obtained then avoid all other nodes. Expanding interior vertices back into their trees lifts any chosen paths. If there is a tripod center in the interior, use the median of the three contacts. We never require its bit in advance.
++
++## Six tests at specified gates
++
++Return to letters `a` through `k` for the **original** eleven ports. Each row asks for disjoint disk pairs and specifies a gate at each of four branch ports. In the bit column the four bits are in the order shown by the gates. The same test works for the complementary word. The six paths use either a named disk pair or one exterior step at a time.
++
++| Pairs | Gates | Bits | Six paths |
++| --- | --- | --- | --- |
++| `ai bd fh` | `b5 d2 h7 i5` | `0101` | `bd bgai bh di djekfh hci` |
++| `ai bd fh` | `a4 d5 f9 i2` | `0101` | `af agbd ai di djekf fhci` |
++| `aj be cd fi gh` | `c5 e7 g3 j5` | `0000` | `cdj chg cifke ebg ej gaj` |
++| `ai be cd fh` | `a9 c5 e7 f2` | `0010` | `af agbe aic cdje chf ekf` |
++| `ai bd fh` | `a4 d5 f3 i2` | `0101` | `af agbd ai di djekf fhci` |
++| `aj be cd fi gh` | `d8 e6 h6 j2` | `0000` | `dch difke dj ebh ej hgaj` |
++
++For each row retain **all** splits at the four branch ports and none at other ports. At a branch use the copy serving the specified gate. The [checker](check_splits.py) enumerates subsets of the sixteen possible sites at these four ports satisfying the two pairwise tests. It verifies every required matching by the interval inequalities. There are respectively 3,200, 4,224, 3,744, 1,888, 4,224 and 2,560 subsets. For an unmarked port the disk path may arrive at any arm.
++
++To use the paths, keep the circuit and the selected matching. There is at most one matching endpoint per original port. At each such port the two exterior contacts and this one arm meet at a median. At the four branches those medians have the specified bits. Elsewhere the actual bit cancels along each branch path. No two parts can conflict inside a tree, since at most three incidences are used there. In particular this table uses one symbol per original port even if it has several copies. For instance, in the first row `bgai` has two exterior steps, `bg` and `ga`, and uses `ai` in the disk. Its endpoint bits differ, so its label is one. Each listed path has label the sum of the branch bits plus its number of exterior steps. All six sums are odd for the indicated tuple. This excludes the tuple and its complement. Rotate the ports in all eleven ways and reflect as well, replacing $h$ by $11-h$ upon reflection.
++
++## Enumeration and final witnesses
++
++Rotate and reflect so that a split is at $(0,3)$ or $(0,5)$, then complement all bits if necessary to make $b(0,10)=0$. The verifier enumerates every pairwise admissible subset of the 44 sites extending either choice. There are 200,446 visits counting overlaps. For each, the ten remaining gate-10 bits have 1,024 assignments. A bit of a Python integer represents one whole assignment. At each port toggle the gate-10 bit once for every split above the requested gate. Intersect with the partner equalities and remove the two forbidden tuples for every transformed row.
++
++The seven distinct survivors are below. Words now give the bits of **all copies** in disk order. A site `ik` in this table means port letter `i` and index `k`.
++
++| Sites | Word | Disposition |
++| --- | --- | --- |
++| `a3` | `010111110000` | Exchange |
++| `a3 i9` | `0101111101000` | Pair paths |
++| `a3 j7` | `0110011011100` | Tripod I |
++| `a5 j9` | `0111011001100` | Tripod I after reflection |
++| `a5` | `011101100110` | Tripod II |
++| `a5` | `011100100110` | Tripod III |
++| `a5 k7` | `0111001001110` | Tripod IV |
++
++Reflect the fourth row by $i\mapsto 9-i$ modulo eleven and reverse each port's copies to obtain the third. For the remaining path witnesses **reletter the individual copies** in disk order starting at `a`. Retain all splits. For example the second row has circuit order `bagmflekjdich`. On the circuit, moves within one original port have zero exterior count. The move from one port to the next counts one. The endpoint-bit formula therefore handles both kinds of step, including the actual odd tree edges.
++
++The pair witness uses `ae bc fh jm` and the six paths `ab ae agmj bcidj bhfle ekj`.
++
++For the tripod rows below take the indicated three leaves and the auxiliary fourth node. In their cyclic order the two diagonals cross. The checker verifies the fixed pairs together with **either** diagonal separately. Just as in the [eleven-node tripod argument](eleven.md#the-boundary-calculation), take the peripheral paths outermost away from these four nodes. Each fixed pair cuts off a boundary interval containing none of the four, and these intervals for the listed pairs have disjoint interiors. The two diagonals can then be drawn as graph paths avoiding the same fixed pairs. Use the whole diagonal that joins two leaves. From the leaf opposite the auxiliary node follow the other diagonal up to its first meeting with that path. This gives the tripod with internal center `z`.
++
++| Case | Fixed pairs | Leaves | Auxiliary | Paths for center bit zero | Paths for center bit one |
++| --- | --- | --- | --- | --- | --- |
++| I | `bd fh jl` | `aei` | `m` | `hbaz hci hfl idjl iz lkez` | `ab agmflke az bdje bhciz ez` |
++| II | `ac ef ij` | `dhk` | `l` | `abhz acid aglfk djek dz kz` | `fej fkz flgabh hcij hz jdz` |
++| III | `be gh kl` | `afj` | `i` | `hbaz hcidj hgl jekl jz lfz` | `ab aglf az bekf bhcidjz fz` |
++| IV | `ak ce gh` | `bfj` | `i` | `ab agmlfz akej bhcidj bz jz` | `cekf chg cidjz flmg fz gabz` |
++
++All copies are now retained, so different copies of one original port are genuinely distinct vertices along its tree path. The interior connections meet that path only at the indicated copies. In each witness the six paths have distinct branch pairs, disjoint interiors, and odd label sums. The checker verifies these facts for both possible center bits.
++
++Only `a3` with `010111110000` remains. Its odd exterior crossings have indices zero and two. Crossing two is the partner crossing, so the first intervening edge is odd and the second even. This proves the restriction used in the [exchange argument](PROOF.md#finishing-the-proof).
++
++## Replay
++
++Run `python3 results/gyarfas-nearly-bipartite/check_splits.py` from the repository root with ordinary assertions enabled. It uses only the Python standard library. The verifier checks a finite part of a written proof. In particular the exchange and the lift from disk connections to the original signed graph are mathematical arguments above.
+diff --git a/scripts/build_site.py b/scripts/build_site.py
+index e41d7a3ae..d4d2b91df 100644
+--- a/scripts/build_site.py
++++ b/scripts/build_site.py
+@@ -257,6 +257,7 @@ STATUS_LABEL_SLUGS = {
+     "The Steiner triple system sail problem": "steiner-triple-system-sail",
+     "Asgarli–Ghioca–Yip blocking-pencil problem": "asgarli-ghioca-yip-blocking-pencil",
+     "Erdős–Gyárfás point-degree spectrum conjecture": "erdos-gyarfas-point-degree-spectrum",
++    "Gyárfás’s nearly bipartite graph conjecture": "gyarfas-nearly-bipartite",
+     "Gyárfás’s planar degree-repetition problem": "gyarfas-planar-degree-repetition",
+     "Shumyatsky’s conjugate prime-spectrum conjecture": "shumyatsky-conjugate-prime-spectrum",
+     "McNamara–Steingrímsson’s interval rank-unimodality conjecture": "mcnamara-steingrimsson-rank-unimodality",
+diff --git a/site/search-aliases.json b/site/search-aliases.json
+index d6f7da0b5..946ce1593 100644
+--- a/site/search-aliases.json
++++ b/site/search-aliases.json
+@@ -487,6 +487,7 @@
+     "plane line size sets",
+     "Kotesovec asymptotic conjecture"
+   ],
++  "gyarfas-nearly-bipartite": ["Gyarfas nearly bipartite", "Fruit Salad Conjecture 1", "10.37236/1293", "Problems and memories Conjecture 10", "five vertex deletion", "odd cycle transversal", "totally odd K4 subdivision", "projective plane face-width"],
+   "erdos-gyarfas-abelian-covers": [
+     "Erdos Gyarfas conjecture",
+     "power of two cycles",

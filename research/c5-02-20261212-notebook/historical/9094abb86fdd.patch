@@ -1,0 +1,572 @@
+diff --git a/.github/workflows/verify.yml b/.github/workflows/verify.yml
+index 824fa08ff..b3e38d310 100644
+--- a/.github/workflows/verify.yml
++++ b/.github/workflows/verify.yml
+@@ -192,6 +192,8 @@ jobs:
+         run: |
+           python3 results/soukup-complementary-graph-product/verify_grid_patterns.py
+           python3 results/soukup-complementary-graph-product/verify_ordinal_decoders.py
++      - name: Check Property B codegrees and rank integrals
++        run: python3 results/erdos-901-property-b/check_codegrees.py
+       - name: Check the protected recoloring step in Komjáth’s problem
+         run: python3 results/komjath-property-b/verify_core_repair.py
+       - name: Check Bourin matrix identities and finite-witness bounds
+diff --git a/CONTENTS.md b/CONTENTS.md
+index fc0c87118..32e2cdb64 100644
+--- a/CONTENTS.md
++++ b/CONTENTS.md
+@@ -31,6 +31,7 @@ See the [working catalogue on `research`](https://github.com/1337isnot1337/solve
+ The [26 November theorem collection](docs/research-results/README.md) gives the proofs for five open Erdős problems and four other open conjectures, the separately reviewed resolutions, and the review status of the graphical zero-density extension.
+ 
+ - **Blitvić–Kammoun–Steingrímsson packing cutoff question.** No fixed number of occurrences determines all subsequent packing counts. [Proof and remaining length-dependent question](results/blitvic-kammoun-steingrimsson-packing-cutoff/).
++- **Erdős–Lovász Property B problem (partial).** For fixed $`\alpha\ge0`$, any non-two-colorable $n$-uniform family of at most $`2^n n^\alpha`$ edges contains two edges meeting in at least $`(1/(\alpha+1/2)-o(1))n/\log_2 n`$ vertices. The stronger theorem forces exponential codegrees on every small subset of ordered prefixes inside a common subfamily. The minimum size remains open. [Proof, sources and checks](results/erdos-901-property-b/).
+ - **Erdős’s four-cycle threshold conjecture.** Regular candidates have large leave components and must differ from an affine polarity graph by a superlinear number of edge deletions in the plane order. The component-balance identities behind the first statement were proved earlier in [Walters et al.'s Lean development](https://github.com/rjwalters/lean-genius/blob/erdos85-paper-v1/proofs/Proofs/Erdos85BinarySquareRegularParity.lean). [Proofs and exact scope](results/erdos-85-four-cycle-threshold/).
+ - **Erdős’s minimum overlap problem.** First and second moments with a moving-window variance bound approximate the unrestricted constant with error of order $`n^{-2/3}`$. Two prefix sums on 192 cells exclude the 262-profile family at cap 0.382. The exact value remains open. [Proof, review and checks](results/erdos-36-minimum-overlap/).
+ - **Wild-number conjecture for complete graphs.** For every $n\ge155$ and every minimum proper edge colouring of $K_n$, the wild number equals $\lfloor4\lceil n/2\rceil/3\rfloor$. [Proofs and exact checks](results/wild-number-complete-graphs/) · [External Lean follow-up under review](https://github.com/1337isnot1337/solved-conjectures/pull/1102).
+diff --git a/HISTORY.md b/HISTORY.md
+index 2791afde7..00c0a9611 100644
+--- a/HISTORY.md
++++ b/HISTORY.md
+@@ -1,5 +1,9 @@
+ # History
+ 
++## 12 December 2026 — Internal codegrees for Property B
++
++Added a [partial result for Erdős 901](results/erdos-901-property-b/) on large intersections in small obstructions to two-coloring. The theorem forces exponential codegrees for all small subsets of a linear-sized set in each retained edge. The minimum number of edges remains open.
++
+ ## 11–12 December 2026 — Catalogue additions
+ 
+ The [publication record for 11–12 December](docs/history-2026-12-11-12.md) links the proofs, counterexamples, source records and verification details for the new catalogue entries.
+diff --git a/README.md b/README.md
+index 40c02f40e..9ee3653c0 100644
+--- a/README.md
++++ b/README.md
+@@ -185,6 +185,7 @@ This section is ordered by the significance of the partial contributions.
+ - [Bollobás–Eldridge–Catlin conjecture](results/bec-matched-triangle-factors/). The exact threshold holds in the matched-cluster model against arbitrary red for all quotient cycle factors and all bounded-degree quotient forests, under the stated size and degree hypotheses. The unrestricted conjecture remains open. Written self-audit only.
+ - [Erdős’s triangle-free bipartization conjecture](results/erdos-23-vega/). The sharp weighted bound holds for all four Vega families and all homomorphic preimages, allowing arbitrary missing template edges. The full conjecture remains open. [Independent review](results/erdos-23-vega/REVIEW.md)
+ - [Blitvić–Kammoun–Steingrímsson packing cutoff question](results/blitvic-kammoun-steingrimsson-packing-cutoff/). No fixed number of occurrences determines all subsequent packing counts. Whether a small cutoff depending on pattern length suffices remains open.
++- [Erdős–Lovász Property B problem](results/erdos-901-property-b/). If a non-two-colorable $n$-uniform family has at most $`2^n`$ times a fixed power of $n$ edges, a large subfamily has a linear-sized set in every edge whose subsets of size $`\lfloor cn/\log_2 n\rfloor`$ all occur in exponentially many of its edges, for small fixed $c>0$.
+ - [Erdős’s four-cycle threshold conjecture](results/erdos-85-four-cycle-threshold/). Regular candidates have large leave components and must differ from an affine polarity graph by a superlinear number of edge deletions in the plane order. The component-balance identities behind the first statement were proved earlier in [Walters et al.'s Lean development](https://github.com/rjwalters/lean-genius/blob/erdos85-paper-v1/proofs/Proofs/Erdos85BinarySquareRegularParity.lean).
+ - [Erdős’s minimum overlap problem](results/erdos-36-minimum-overlap/). A degree-two moment relaxation converges for arbitrary balanced profiles with an explicit reconstruction error. Two prefix masses rule out every reweighting of three published mixture examples at cap 0.382. [Independent review](results/erdos-36-minimum-overlap/REVIEW.md)
+ - [Wild number of complete graphs](results/wild-number-complete-graphs/). The written proof gives the conjectured value for all $n\ge155$. [External follow-up reporting additional exact Lean results](https://github.com/1337isnot1337/solved-conjectures/pull/1102).
+diff --git a/docs/lean-status.md b/docs/lean-status.md
+index 9cdb681f7..2f2a39316 100644
+--- a/docs/lean-status.md
++++ b/docs/lean-status.md
+@@ -320,6 +320,7 @@ proofs are documented separately in the catalogue and result package.
+ | --- | --- | --- |
+ | Soukup’s complementary graph product problem | Not formalized | The [ZFC induced-matching obstruction](../results/soukup-complementary-graph-product/DIRECTED-OPEN.md), [ordinal thresholds](../results/soukup-complementary-graph-product/SHORT-ORDINALS.md), [higher-arity order patterns](../results/soukup-complementary-graph-product/ARONSZAJN-GRIDS.md), [Boolean order theorem](../results/soukup-complementary-graph-product/BOOLEAN-ORDERS.md), [finite-dimensional obstruction](../results/soukup-complementary-graph-product/ORDER-DIMENSION.md), [one-Cohen construction](../results/soukup-complementary-graph-product/ONE-COHEN.md) and [component description](../results/soukup-complementary-graph-product/COMPONENTS.md) have written proofs with internal review. The general ZFC existence question remains open. |
+ | Bourin’s crossed-Heinz partial theorems | Not formalized | The [bounded-input-rank decision theorem](../results/bourin-crossed-heinz/FIXED-INPUT-RANK.md) is exact at fixed rational exponents. The [fixed-Ky-Fan-rank computation](../results/bourin-crossed-heinz/EFFECTIVE-GAP.md) gives certified additive accuracy across all finite dimensions and exponents. Local validity at every positive definite centre is independently reviewed in every dimension and for all exponents. [Theorem](../results/bourin-crossed-heinz/ARBITRARY-CENTRES.md). Reviewed written proofs cover a common spectral interval of endpoint ratio at most √2 and give the leading deficit along every common-shift ray. The general conjecture remains open. [Proof](../results/bourin-crossed-heinz/COMMON-SHIFT.md). |
++| Erdős–Lovász Property B problem | Not formalized | [Written structural theorem](../results/erdos-901-property-b/) with finite checks of the exposure and rank arguments. The unrestricted minimum is open. |
+ | Nuttall's conjecture | Complete | Literal cumulants are strictly sign-reverse regular on all ordered nonnegative grids through any prescribed finite order for all sufficiently large cumulant indices; the least index exists. |
+ | Coffey–Smith conjecture | Not formalized | Complete proposed unconditional disproof of Smith’s named conjunction: if RH holds the dyadic coefficient square mass is O(N^(-1/2) log³ N), so both proposed positive-fraction sets have density zero for 0<ε<1/4; without RH the polynomial upper bound fails. The weaker Coffey upper-bound assertion alone is not refuted. Internally reviewed; no Lean verification. |
+ | Chaudhary–Khmiri–Mazhouda conjecture | Not formalized | Complete proposed computer-assisted disproof of the universal automorphic Li-coefficient monotonicity claim. The admissible GL1 imaginary norm twist L(s+8i,χ₋₃) has Re(λ(2)−λ(1))<−3/2, certified by rational interval bounds. No GRH assumption. Internally reviewed; no Lean verification. |
+diff --git a/docs/verification.md b/docs/verification.md
+index 61548139d..b0458946e 100644
+--- a/docs/verification.md
++++ b/docs/verification.md
+@@ -523,6 +523,10 @@ Run `python3 results/bourin-crossed-heinz/verify_arbitrary_centres.py` for 225 e
+ 
+ Run `python3 results/bourin-crossed-heinz/verify_common_shift.py` for the exact quadratic coefficients and spectral-block conjugations used in the proof. The [common-shift expansion](../results/bourin-crossed-heinz/COMMON-SHIFT.md) and the [dimension-free spectral interval](../results/bourin-crossed-heinz/UNIFORM-BAND.md) have written proofs.
+ 
++## Erdős–Lovász Property B problem
++
++Run `python3 results/erdos-901-property-b/check_codegrees.py`. It checks the deletion and adaptive exposure argument on an eight-vertex example and compares two exact computations of the rank integral. The [proof](../results/erdos-901-property-b/CODEGREES.md) establishes the asymptotic codegree theorem. [Scope and sources](../results/erdos-901-property-b/AUDIT.md) record the limits of the finite checks.
++
+ ## Komjáth’s stable-core reduction
+ 
+ Run `python3 results/komjath-property-b/verify_core_repair.py` to check each legal recoloring choice on the finite test families, including initially split edges whose coloring changes. The transfinite deletion and limit-stage protection arguments are in the [proof](../results/komjath-property-b/LOW-CODEGREE-PEELING.md). [Independent review](../results/komjath-property-b/PEELING-REVIEW.md)
+diff --git a/results/erdos-901-property-b/AUDIT.md b/results/erdos-901-property-b/AUDIT.md
+new file mode 100644
+index 000000000..eb86b6eee
+--- /dev/null
++++ b/results/erdos-901-property-b/AUDIT.md
+@@ -0,0 +1,25 @@
++# Internal codegrees and Property B — sources and audit
++
++**12 December 2026.** Author checks by Astra for Cinna Davis’s project. The [research version](https://github.com/1337isnot1337/solved-conjectures/blob/f092c9aabd55fa2b724046d111af5fb0575d4715/research/erdos-901-property-b/CODEGREES.md) and its [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1607) record the scope. No independent mathematical review, refereeing or Lean verification is claimed. The [owner’s temporary exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies.
++
++## Source and comparison
++
++The original quantity is $`m_2(r)`$ in [Erdős and Lovász, *Problems and results on 3-chromatic hypergraphs and some related questions*, p. 610](https://users.renyi.hu/~p_erdos/1975-34.pdf#page=2). We use $n$ for $r$. The hypothesis concerns the number of edges of an arbitrary uniform family. We obtain a necessary condition, leaving the order of $m(n)$ open. The classical bounds are
++
++```math
++ 2^n\sqrt{n/\log n}\ll m(n)\ll n^2 2^n.
++```
++
++See [Radhakrishnan and Srinivasan](https://doi.org/10.1002/%28SICI%291098-2418%28200001%2916%3A1%3C4%3A%3AAID-RSA2%3E3.0.CO%3B2-2) and the [survey of bounds and order argument in Grill and Linzmayer, Section 2](https://arxiv.org/pdf/2403.05674#page=3). The coloring step adapts [Cherkashin and Kozik](https://arxiv.org/abs/1310.1368).
++
++* [Ferber and Shapira, Proposition 1.1](https://arxiv.org/pdf/1903.04968#page=1) count pairs meeting once. The [earlier project argument](https://github.com/1337isnot1337/solved-conjectures/blob/ceab9041f96d1ce25b7a5de2c4657a323e0d5bd6/research/erdos-901-property-b/CONTACTS.md) locates intersecting neighbors with disjoint contacts. The new theorem controls every small subset in a linear-sized prefix of each retained edge.
++* [Kostochka and Kumbhat, (4)](https://kostochk.web.illinois.edu/docs/2012/rsa09k.pdf#page=3) give lower bounds with a fixed maximum intersection. [Akhmejanova and Shabanov](https://arxiv.org/abs/1909.00448) give an edge-degree theorem with a uniformity threshold depending on the intersection bound. The new sizes grow on the scale $`n/\log n`$ and the codegrees are internal to the selected family.
++* The [search record](https://github.com/1337isnot1337/solved-conjectures/issues/1607#issuecomment-7649493747) covers the original question, recent papers, theorem collections and prior repository work. Additional searches covered bounded intersections, partial Steiner systems, high codegrees and non-two-colorable families. Neither the distinct transfinite problem in [Komjáth’s entry](../komjath-property-b/) nor the directed hypergraph question in [issue 1750](https://github.com/1337isnot1337/solved-conjectures/issues/1750) addresses this extremal quantity. The bounded search found no equivalent statement. Priority remains subject to further literature evidence.
++
++## Checks of the proof
++
++1. The first deletion witnessing a low degree at $T$ bounds all such deletions for that prefix length. The exposed order can be chosen after the deletion process.
++2. At the last reveal of a proposed witness, both membership and the count of exposed positions are known. Conditional expectation thus applies even if later choices depend on the colors. Charging each signed copy at most $k$ times bounds the exposure cap without independence of selected vertices.
++3. For unequal lengths the paired factors in the rank integral are at most one. The unmatched factors cost at most $`n^{a\beta}`$. The identity $`a(2-\beta)=1`$ makes each of the two long-event load terms of order at most $1/n$. Short events use a single bound on their total probability.
++4. A conflict of first and last requests requires a unique common vertex. The argument permits repeated residual sets. Any surviving empty constraint would already violate the short-weight bound.
++5. [The finite checks](check_codegrees.py) retain 18 of 22 edges with illustrative small thresholds. All 256 underlying colorings for each of three stopping rules give nine distinct exposure paths. The shortest cap selects no witnesses, while the full cap gives positive witness weight. The checks compare expected charges and conditional weights and evaluate 147 rank integrals by a second count. They do not decide the asymptotic statement.
+diff --git a/results/erdos-901-property-b/CODEGREES.md b/results/erdos-901-property-b/CODEGREES.md
+new file mode 100644
+index 000000000..1fa2405a2
+--- /dev/null
++++ b/results/erdos-901-property-b/CODEGREES.md
+@@ -0,0 +1,247 @@
++# Large sets on which every small subset has high codegree
++
++[Problem and earlier restrictions](README.md) · [Finite checks](check_codegrees.py) ·
++[Issue 1607](https://github.com/1337isnot1337/solved-conjectures/issues/1607)
++
++**Partial theorem for [Erdős 901](https://www.erdosproblems.com/901), 12 December 2026.**
++Write $`d_J(T)`$ for the number of edges of a family $J$ containing $T$.
++Suppose a finite $n$-uniform family $H$ has no proper two-coloring and
++$`|H|\le 2^n n^\alpha`$ for some fixed $`\alpha\ge0`$.
++Fix $`0\lt\beta\lt1`$ and put $`a=1/(2-\beta)`$.
++For all sufficiently large $n$ there is a subfamily $J$ with
++
++```math
++ |J|\ge \frac{2^n}{1024 n^a}
++```
++
++such that **every** $`e\in J`$ has a subset $S_e$ of size
++$`\lfloor\beta n\rfloor`$ with the following property. For any fixed
++$`c>0`$, put $`t=\lfloor cn/\log_2 n\rfloor`$. Then
++
++```math
++ d_J(T)\ge 2^{(1-\beta-c(\alpha+a)-o(1))n}
++ \qquad (T\subseteq S_e,\ |T|=t).
++```
++
++The leading exponent is positive for $`c\lt(1-\beta)/(\alpha+a)`$.
++The same family and sets work at all these scales. In particular
++there are two different edges meeting in at least
++
++```math
++ \left(\frac{1}{\alpha+1/2}-o(1)\right)\frac{n}{\log_2 n}
++```
++
++vertices. Indeed any fixed smaller positive coefficient can be used
++as $c$ with a sufficiently small fixed $\beta$.
++
++The [earlier neighborhood result](https://github.com/1337isnot1337/solved-conjectures/blob/ceab9041f96d1ce25b7a5de2c4657a323e0d5bd6/research/erdos-901-property-b/CONTACTS.md) asks for disjoint
++contacts with a center and controls intersections among its neighbors.
++Here the intersections are much larger, and the conclusion about all
++subsets holds internally after passing to a subfamily. There is no
++prescribed singleton contact with a separate center.
++
++## A finite form with ordered prefixes
++
++Write
++
++```math
++ k=\lfloor\beta n\rfloor,\qquad R=2|H|2^{-n},\qquad
++ \tau=\frac{n^{-a}}{128\sqrt{\log n}},\qquad
++ N=n+\left\lceil\frac{8 k R}{\tau}\right\rceil .
++```
++
++Here $\log$ without a subscript is natural. We prove the size assertion
++for $J$ together with the following stronger conclusion. Each $`e\in J`$
++has a list of $k$ distinct vertices of $e$. For every $`1\le t\le j\le k`$
++and every $t$-set $T$ among the first $j$ vertices,
++
++```math
++ d_J(T)\ge L_{j,t},\qquad
++ L_{j,t}=\frac{2^{n-j}}{n^5\binom Nt}.                         \tag{1}
++```
++
++For the asymptotic statement use $j=k$ and
++$`\log_2\binom Nt\le t\log_2(\mathrm e N/t)\le c(\alpha+a)n+o(n)`$.
++The proof of (1) does not require a polynomial bound on $R$.
++
++## 1. Deleting edges and recording witnesses
++
++Start with $H$. Delete one edge whenever it has no list satisfying (1)
++with degrees taken just before this deletion. Stop when this is
++impossible and call the remaining family $J$.
++
++For fixed $j$ and a fixed $t$-set $T$, let $B_{j,T}$ consist of the
++deleted edges containing $T$ for which the degree of $T$ was below
++$L_{j,t}$ when they were deleted. Then
++
++```math
++ |B_{j,T}|\lt L_{j,t}.
++```
++
++If this set is nonempty, the first deletion in it sees every member
++still in the family. All these sets are defined before coloring. For
++each deleted edge, **any** ordered list of $k$ of its vertices has
++some $j,t,T$ as in (1) with the edge in $B_{j,T}$.
++
++## 2. A bounded adaptive exposure
++
++Use [the two signed copies per edge](https://github.com/1337isnot1337/solved-conjectures/blob/ceab9041f96d1ce25b7a5de2c4657a323e0d5bd6/research/erdos-901-property-b/PROOF.md#1-adaptive-restriction).
++A copy $`i=(e,\sigma)`$ forbids constant color $\sigma$ on $e$. Take
++independent fair signs on all vertices, revealing them one at a time.
++Write $F_i$ for the prohibited event in this underlying assignment.
++At any stage with unexposed part $U_i$, write
++
++```math
++ w_i=\Pr(F_i\mid\text{history})
++     =\mathbf 1_{\{\text{exposed colors on }e\text{ agree with }\sigma\}}
++       2^{-|U_i|}.
++```
++
++Call a copy long if fewer than $k$ of its vertices have been exposed.
++Its contribution to the load at each of its unexposed vertices is
++$w_i$. Other copies contribute zero to these loads. Reveal a vertex
++with load greater than $\tau$, using a fixed tie rule, until none
++exists or $N$ vertices have been revealed. Call the final weights
++$`w_i^*`$.
++
++The expected sum of the loads charged at the chosen vertices is at
++most $kR$. In fact the decision to charge $w_i$ is made before the
++reveal. Thus in expectation we may replace each charge by
++$`\mathbf 1_{F_i}`$. Each copy is charged at most $k$ times, and
++$`\sum_i\Pr(F_i)=R`$. Consequently the probability of reaching the
++cap is at most $`kR/(N\tau)\le1/8`$.
++
++### Counting witnesses at the right time
++
++For a deleted edge that becomes short, take its first $k$ exposed
++vertices in exposure order. Use the witness property in Section 1,
++taking $j$ to be the position of the last vertex of $T$ in this list.
++This is allowed because reducing $j$ to that position only increases
++$L_{j,t}$.
++
++For fixed $j,t$, choose $t$ exposure indices among the first $N$.
++When the last of these reveals occurs, let $T$ be the corresponding
++vertex set. Select the copies of edges in $B_{j,T}$ with exactly $j$
++vertices already exposed, including this last vertex. Their total
++current weight is at most
++
++```math
++ L_{j,t} 2^{-(n-j)}=\frac{1}{n^5\binom Nt},
++```
++
++since at most one sign per such edge remains possible. Use an empty
++selection if the last reveal never occurs. The selection is known
++at this time. Its expected total final weight equals its expected
++current weight, by conditional expectation. Summing over the
++$`\binom Nt`$ index sets and fewer than $n^2$ choices of $j,t$ gives
++
++```math
++ \mathbb E\sum_{\substack{i\text{ short at the stop}\\e_i\notin J}} w_i^*
++ \le n^{-3}.                                                \tag{2}
++```
++
++Every short deleted copy is covered. The fact that we count index
++sets at their last reveal matters. The colors on the final exposed
++set need not be independent conditional on the set.
++
++Suppose $`|J|\lt2^n/(1024 n^a)`$. Both copies of all edges of $J$
++together have expected final weight $`2|J|2^{-n}\lt1/(512 n^a)`$.
++By (2) and Markov's inequality, with positive probability the cap is
++not reached and
++
++```math
++ \sum_{i\text{ short}} w_i^*\le\frac{1}{128 n^a}.             \tag{3}
++```
++
++Fix such a history. The long loads are at most $\tau$ everywhere.
++Discard the unseen signs. We now complete the coloring using fresh
++randomness.
++
++## 3. A central interval for the remaining constraints
++
++Use the surviving signed copies only. Put $`r_i=|U_i|`$, so
++$`w_i^*=2^{-r_i}`$. No empty copy survives by (3). Give the free
++vertices independent continuous uniform ranks in $[0,1]$. Write
++
++```math
++ p=\frac{a\log n}{n},\qquad l=\frac{1-p}{2},\qquad h=\frac{1+p}{2}.
++```
++
++Assign $+$ below $l$ and $-$ above $h$. Avoid the following events.
++
++1. A short copy has no vertex already assigned the opposite sign.
++   Its probability is at most $`(1+p)^{r_i}w_i^*\le n^a w_i^*`$.
++2. A long positive copy lies entirely below $l$, or a long negative
++   copy entirely above $h$. For each copy the probability is
++   $`(1-p)^{r_i} w_i^*\le n^{-a(1-\beta)} w_i^*`$.
++3. A long positive copy $i$ and long negative copy $j$ meet in a
++   unique free vertex which is last in $U_i$, first in $U_j$, and
++   ranked in $[l,h]$.
++
++A pair event in item 3 has probability
++
++```math
++ \int_l^h x^{r_i-1}(1-x)^{r_j-1}\,dx
++ \le 4 p\, n^{a\beta} w_i^*w_j^* .
++```
++
++Indeed with $`z=2x-1`$ the product
++$`(1+z)^{r_i-1}(1-z)^{r_j-1}`$ is bounded by
++$`(1+p)^{|r_i-r_j|}\le\exp(pk)`$ after pairing the common powers.
++
++If none occurs, each still threatened positive long copy can demand
++$-$ at its last vertex, and each still threatened negative long copy
++can demand $+$ at its first. Item 2 puts these requests in the central
++interval. A conflict would have only one common vertex, as any other
++common vertex would have to be both earlier and later. Thus item 3
++rules out conflicts. Assign all remaining colors arbitrarily.
++
++## 4. Checking the local lemma
++
++At any free vertex the sum of probabilities of incident events of
++kinds 2 and 3 is at most
++
++```math
++ \tau n^{-a(1-\beta)} + 4 p\, n^{a\beta} n\tau^2
++ \le \frac{1/128+4/128^2}{n}.
++```
++
++For the pair term sum first over copies containing the vertex. Each
++has opposite neighbors of total weight at most $`n\tau`$ by summing
++the loads over its own vertices. The estimate uses $`a(2-\beta)=1`$
++and $`\log n\ge1`$. The sum for kind 1 over the whole instance is at
++most $1/128$ by (3).
++
++Use overlapping free supports for dependency. Each event involves at
++most $2n$ variables. Thus even including itself the sum of neighboring
++probabilities is less than $1/4$. With local lemma parameters twice
++the event probabilities, every product of complementary parameters
++over neighbors is at least $1/2$. The asymmetric Lovász local lemma
++gives positive probability of avoiding all events. This contradicts
++the assumption on $H$, proving (1).
++
++## Sources and scope
++
++The target is the order of $m(n)$ from
++[Erdős and Lovász, page 610](https://users.renyi.hu/~p_erdos/1975-34.pdf#page=2).
++This theorem leaves the unrestricted order open. Sections 3 and 4
++adapt the first/last conflict and central interval method in
++[Cherkashin and Kozik](https://arxiv.org/abs/1310.1368) to variable
++lengths and a separately controlled family of short copies.
++
++[Kostochka and Kumbhat, pp. 349–350](https://kostochk.web.illinois.edu/docs/2012/rsa09k.pdf#page=3)
++give size bounds for fixed intersection cap, and
++[Akhmejanova and Shabanov](https://arxiv.org/abs/1909.00448) give
++edge-degree bounds with a uniformity threshold depending on that cap.
++The conclusion here concerns growing subsets, all prefixes and
++internal degrees after deletion. The [research issue](https://github.com/1337isnot1337/solved-conjectures/issues/1607)
++records the literature checks. This is an author-checked written
++argument, without independent review or Lean verification.
++
++
++Run `python3 check_codegrees.py` for the finite diagnostics. They use
++small illustrative deletion thresholds on an eight-vertex family,
++check every sign assignment for three exposure rules, compare the
++weight at selection to the final weight in expectation for each
++index set, and evaluate 147 pair integrals by a second count. The
++asymptotic claim uses the argument above.
+diff --git a/results/erdos-901-property-b/README.md b/results/erdos-901-property-b/README.md
+new file mode 100644
+index 000000000..52793aa94
+--- /dev/null
++++ b/results/erdos-901-property-b/README.md
+@@ -0,0 +1,29 @@
++# Erdős–Lovász Property B problem
++
++**Partial result.** A small obstruction to two-coloring must contain a large family in which we can mark a fixed fraction of each edge. Within one edge, **every** subset of the marked vertices of a specified size must occur together in exponentially many edges of this family.
++
++**Lean status:** none.
++
++[Proof](CODEGREES.md) · [Sources and audit](AUDIT.md) · [Finite checks](check_codegrees.py) · [Research discussion](https://github.com/1337isnot1337/solved-conjectures/issues/1607)
++
++## The question
++
++[Erdős Problem 901](https://www.erdosproblems.com/901) asks for the order of the minimum number $m(n)$ of edges in an $n$-uniform hypergraph of chromatic number three. This is also the minimum for failure of Property B, the existence of a coloring with two colors in which no edge is monochromatic. Indeed in an edge-minimal obstruction one can delete an edge, two-color the remainder and use a third color on one vertex of the deleted edge, for $`n\ge2`$.
++
++[Erdős and Lovász, p. 610](https://users.renyi.hu/~p_erdos/1975-34.pdf#page=2) suggested order $`n2^n`$. The structural result below leaves this question open.
++
++## What the theorem forces
++
++Suppose a family without Property B has at most $`2^n n^\alpha`$ edges for fixed $`\alpha\ge0`$. Fix $`0\lt\beta\lt1`$ and set $`a=1/(2-\beta)`$. For all sufficiently large $n$ there is a subfamily $J$ with at least $`2^n/(1024 n^a)`$ edges. In each edge of $J$ we can choose $`\lfloor\beta n\rfloor`$ vertices such that every $`\lfloor cn/\log_2 n\rfloor`$ of the chosen vertices occur together in at least
++
++```math
++ 2^{(1-\beta-c(\alpha+a)-o(1))n}
++```
++
++edges of $J$. Here $c$ is any fixed positive constant below $`(1-\beta)/(\alpha+a)`$. The [ordered statement](CODEGREES.md#a-finite-form-with-ordered-prefixes) controls every prefix of the chosen list.
++
++For example, if $`|H|\le n2^n`$, take $`\beta=1/2`$ and $`c=1/5`$. Every subset of the indicated size among the chosen vertices then lies in at least $`2^{(1/6-o(1))n}`$ edges of $J$.
++
++The proof deletes edges without the required internal degrees, then colors vertices with high conditional loads. Counting a witness at the step revealing its last vertex controls how much weight the discarded edges can have. A random ordering and the local lemma complete the coloring if the surviving family is too small.
++
++If you use the result, please credit the authors of the original problem and Cinna Davis’s project, and cite [itsdavis.com](https://itsdavis.com/) and [the specific proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-901-property-b/CODEGREES.md). For author context see [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337).
+diff --git a/results/erdos-901-property-b/check_codegrees.py b/results/erdos-901-property-b/check_codegrees.py
+new file mode 100644
+index 000000000..802f47801
+--- /dev/null
++++ b/results/erdos-901-property-b/check_codegrees.py
+@@ -0,0 +1,137 @@
++"""Finite diagnostics for CODEGREES.md. Only standard-library code."""
++
++from collections import defaultdict
++from fractions import Fraction
++from itertools import combinations, permutations, product
++from math import comb
++
++
++def subsets(edge):
++    for size in range(1, 4):
++        yield from map(frozenset, combinations(edge, size))
++
++
++def peel(family):
++    # Use small nontrivial thresholds, decreasing in the prefix length.
++    limit = {(1, 1): 8, (2, 1): 6, (2, 2): 5, (3, 1): 4, (3, 2): 3, (3, 3): 3}
++    bad = defaultdict(set)
++    live = list(family)
++    while True:
++        degree = defaultdict(int)
++        for edge in live:
++            for t in subsets(edge):
++                degree[t] += 1
++
++        def valid(order):
++            return all(
++                degree[t] >= limit[j, len(t)]
++                for j in (1, 2, 3)
++                for t in subsets(order[:j])
++            )
++
++        edge = next(
++            (e for e in live if not any(valid(p) for p in permutations(e, 3))), None
++        )
++        if edge is None:
++            break
++        for t in subsets(edge):
++            for j in range(len(t), 4):
++                if degree[t] < limit[j, len(t)]:
++                    bad[j, t].add(edge)
++        live.remove(edge)
++    for (j, t), edges in bad.items():
++        assert len(edges) < limit[j, len(t)]
++    return set(live), bad
++
++
++def exposure():
++    # A complete core with extra edges. Work in multiples of 1/16.
++    family = list(map(frozenset, combinations(range(6), 4)))
++    family.extend(map(frozenset, combinations(range(3, 8), 4)))
++    family.extend(map(frozenset, [(0, 1, 6, 7), (0, 2, 5, 7)]))
++    core, bad = peel(family)
++    assert 0 < len(core) < len(family)
++    histories = set()
++    for cap, threshold in [(4, 6), (7, 2), (8, 0)]:
++        charges = actual = 0
++        current, final = defaultdict(int), defaultdict(int)
++        for signs in product((-1, 1), repeat=8):
++            order = []
++            observed = set()
++            selected = defaultdict(list)
++            charged = []
++
++            def weight(edge):
++                fixed = edge & observed
++                if not fixed:
++                    return 2
++                return 2 ** len(fixed) if len({signs[v] for v in fixed}) == 1 else 0
++
++            while len(order) < cap:
++                load = defaultdict(int)
++                for edge in family:
++                    if len(edge & observed) < 3:
++                        for v in edge - observed:
++                            load[v] += weight(edge)
++                if max(load.values(), default=0) <= threshold:
++                    break
++                v = max(load, key=lambda x: (load[x], -x))
++                charges += load[v]
++                charged.extend(
++                    e for e in family if v in e and len(e & observed) < 3
++                )
++                order.append(v)
++                observed.add(v)
++                for t in subsets(order):
++                    if v not in t:
++                        continue
++                    indices = tuple(i for i, x in enumerate(order) if x in t)
++                    for j in range(len(t), 4):
++                        key = j, indices
++                        for edge in bad.get((j, t), ()):
++                            if len(edge & observed) == j:
++                                selected[key].append(edge)
++                                current[key] += weight(edge)
++
++            histories.add(tuple(order))
++            actual += 16 * sum(len({signs[x] for x in e}) == 1 for e in charged)
++            for e in set(family) - core:
++                if len(e & observed) >= 3:
++                    assert any(e in batch for batch in selected.values())
++            for key, batch in selected.items():
++                final[key] += sum(map(weight, batch))
++        assert charges == actual
++        assert current == final
++        if cap == 8:
++            assert sum(final.values()) > 0
++    assert len(histories) > 3
++    print("exposure paths", len(histories), "core", len(core), "of", len(family))
++
++
++def interval():
++    # Compare the exact integral with a sum over positions of the pivot
++    # among the ranks between the two cutoffs.
++    cases = 0
++    for a, b in product(range(1, 8), repeat=2):
++        for p in [Fraction(1, 5), Fraction(1, 2), Fraction(3, 4)]:
++            low = (1 - p) / 2
++            high = 1 - low
++            value = sum(
++                (-1) ** j * comb(b - 1, j) * (high ** (a + j) - low ** (a + j))
++                / (a + j)
++                for j in range(b)
++            )
++            by_position = sum(
++                comb(a - 1, i) * comb(b - 1, j)
++                * low ** (a + b - 2 - i - j) * p ** (i + j + 1)
++                / ((i + j + 1) * comb(i + j, i))
++                for i in range(a) for j in range(b)
++            )
++            assert value == by_position <= 4 * p * (1 + p) ** abs(a - b) / 2 ** (a + b)
++            cases += 1
++    print("pair integrals", cases)
++
++
++if __name__ == "__main__":
++    exposure()
++    interval()
+diff --git a/scripts/build_site.py b/scripts/build_site.py
+index e41d7a3ae..07d1f51f1 100644
+--- a/scripts/build_site.py
++++ b/scripts/build_site.py
+@@ -122,6 +122,7 @@ PARTIAL_CATEGORIES = {
+     "circular-index-upper-half-delta-3-mod-4": "Graph theory and discrete geometry",
+     "shifted-lonely-runner-counterexamples": "Lonely runners",
+     "steinke-zakynthinou-agnostic-vc": "Information complexity of learning",
++    "erdos-901-property-b": "Combinatorics",
+     "frankl-generator-families": "Combinatorics",
+     "lonely-runner-two-insertions": "Lonely runners",
+     "rainbow-seven-cycle": "Graph theory and discrete geometry",
+@@ -195,6 +196,7 @@ STATUS_LABEL_SLUGS = {
+     "Erdős–Selfridge least-common-multiple exceptions": "erdos-1095-uniform-lcm",
+     "Zhang’s uncountable triple rainbow problem": "zhang-uncountable-triple-rainbow",
+     "Heinig’s Andrásfai bipartification conjecture": "heinig-andrasfai-bipartification",
++    "Erdős–Lovász Property B problem": "erdos-901-property-b",
+     "Soukup’s complementary graph product problem": "soukup-complementary-graph-product",
+     "Bourin’s crossed-Heinz common-shift theorem": "bourin-crossed-heinz",
+     "Bourin’s crossed-Heinz partial theorems": "bourin-crossed-heinz",
+diff --git a/site/search-aliases.json b/site/search-aliases.json
+index d6f7da0b5..9864ed00a 100644
+--- a/site/search-aliases.json
++++ b/site/search-aliases.json
+@@ -52,6 +52,7 @@
+   "duke-erdos-rodl-ten-cycles": ["Duke Erdos Rodl", "C10-connected", "ten-cycle connectivity", "internal short cycles", "ten-cycle threshold", "diameter five", "cycle-connected subgraphs", "square-root degree"],
+   "erdos-1095-uniform-lcm": ["Erdős Problem 1095", "Erdos 1095", "A003458", "Ecklund", "Erdős–Selfridge function", "binomial coefficients", "least common multiple"],
+   "fishburn-polygon-rigidity": ["Fishburn", "Convex polygons with few intervertex distances", "regular polygon containment", "concentric circles"],
++  "erdos-901-property-b": ["Erdős Problem 901", "Erdos 901", "Erdos Lovasz", "property B", "non-two-colorable hypergraphs", "internal codegrees", "partial Steiner systems"],
+   "erdos-23-vega": ["Erdős Problem 23", "Erdos 23", "Vega graphs", "triangle-free Max Cut", "bipartization", "LPR 2002.01498"],
+   "soukup-complementary-graph-product": ["Lajos Soukup", "Daniel T. Soukup", "Hedetniemi", "arXiv:2610.08027", "Problem 1.4", "complementary graphs", "Countryman line", "finite order dimension", "Boolean combinations of permutation graphs", "Boolean order representations", "Galvin–Shelah four colors", "Aronszajn grid", "well-order threshold", "monochromatic induced matching", "chain graph cover", "semi-open coloring axiom", "SOCA", "bounded proper forcing axiom"],
+   "bourin-crossed-heinz": ["Bourin Question 4", "arXiv:0805.1954", "crossed-Heinz inequality", "common scalar shifts", "Ky Fan deficits", "bounded input rank", "gap-independent finite witness"],
