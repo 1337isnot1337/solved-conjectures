@@ -12,7 +12,7 @@
 ```
 Here and below logarithms are natural. No degree, order, connectivity beyond the component of $C$, bound on switch lengths or regular spacing assumption is needed.
 
-In particular every ball of radius $o(n)$ meets only $o(n)$ such switches at their selected ends. The statement also applies to an arbitrary subfamily with its own $X$. It does not bound the density of switches on an arbitrary longer cycle.
+In particular every ball of radius $o(n)$ meets only $o(n)$ such switches at their selected ends. The statement also applies to an arbitrary subfamily with its own $X$. For arbitrary longer cycles with a diameter bound on all their vertices, see [the density argument](FRONTIER-DENSITY.md) for increments of one and the bipartite case of increments of two.
 
 **Theorem 2.** Fix $`0<\eta\le1`$ and a dyadic $P_0$. Suppose a graph avoids **even** cycle lengths in
 ```math
@@ -321,4 +321,4 @@ The example obstructs the passage to [eg16's ordered choices](https://github.com
 
 ## What is missing
 
-The minimum-degree hypothesis has not yet supplied the routes in Theorem 4 or controlled the unavoidable vertices. A large packing away from a boundary does not guarantee a positive density of independent detours **on the shortest even cycle above the chosen threshold**. Theorem 6 allows us to rule out any proposed supply of short replacements that persists after changing a vanishing fraction of a shortest cycle in its class. Minimum degree alone has not been shown to force that persistence. The argument also permits cycles whose marked ends are spread over ambient distances comparable to the cycle length. It leaves these cases of the full minimum-degree-three problem unresolved.
+The minimum-degree hypothesis has not yet supplied the routes in Theorem 4 or controlled the unavoidable vertices. A large packing away from a boundary does not guarantee a positive density of independent detours **on the shortest even cycle above the chosen threshold**. Theorem 6 allows us to rule out any proposed supply of short replacements that persists after changing a vanishing fraction of a shortest cycle in its class. Minimum degree alone has not been shown to force that persistence. The [density argument for an arbitrary cycle](FRONTIER-DENSITY.md) still permits cycles whose vertices are spread over ambient distances comparable to the cycle length. It leaves these cases of the full minimum-degree-three problem unresolved.
