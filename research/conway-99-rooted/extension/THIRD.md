@@ -88,4 +88,4 @@ At a point of value two the neighbour sum of $q$ is zero. If it sees both member
 
 If the two points of $L$ were matched together, each would see five points of value two by $Aq=9$ there. The other six octad points would each see one by $Aq=3$ there. The two totals must agree by the previous paragraph. Thus $L$ is independent and its members have different mates among the six value-one points. Each member of $L$ sees four points of value two, giving exactly eight points of value two with octad contacts.
 
-This leaves the cases $2\le h\le7$ open. All arguments are author checks and assume the first translated minimum, with no independent review or formal verification.
+The [matching octad extension test](OCTAD.md) excludes $h=2$ using these constraints. The cases $3\le h\le7$ remain open. All arguments are author checks and assume the first translated minimum, with no independent review or formal verification.
