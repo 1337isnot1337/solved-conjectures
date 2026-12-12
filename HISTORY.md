@@ -1,5 +1,13 @@
 # History
 
+## 12 December 2026 — Fixed transport in Conway’s 99-graph problem
+
+[Primitivity](results/conway-99-transport/holonomy/primitive.md) for a single rule on the fourteen directions leads to [solvability of the square fundamental group](results/conway-99-transport/holonomy/covers.md) and an abelian normal subgroup of index at most 22. The [cube bound](results/conway-99-transport/holonomy/fixed.md) assumes projective transport. Written partial results with author checks only. Existence remains open.
+
+## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
+
+The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
+
 ## 11 December 2026 — Opposite edges in Conway’s 99-graph problem
 
 Proves [connectivity under opposite-edge moves](results/conway-99-transport/PROOF.md) in any hypothetical Conway graph. The [ordered version](results/conway-99-transport/DIRECTED.md) also determines the commuting matrices supported on edges and the diagonal. It implies [finiteness of connected covers preserving squares](results/conway-99-transport/COVERS.md). An [integral bound](results/conway-99-transport/RANK.md) proves the unsigned square rank in odd characteristic, including the characteristic-three question in the Wave 181 audit. The existence question remains open. [Scope, sources and checks](results/conway-99-transport/REVIEW.md)
@@ -23,6 +31,10 @@ The [matrix construction](results/erdos-584-strong-c6/) separates strong and ord
 ## 11 December 2026 — Erdős–Graham’s integer cutoffs for forbidden subset sums
 
 [The proof](results/erdos-361-critical/PROOF.md) gives the eventual exact maximum for every fixed positive integer cutoff parameter. It separates two limiting densities at the same least nondivisor and [determines the optimal inverse range](results/erdos-361-critical/RANGE.md). See the [source and verification record](results/erdos-361-critical/REVIEW.md) for the limits of the real-cutoff results and finite tests. No independent review or Lean verification.
+
+## 11 December 2026 — Erdős–Gyárfás mixed-seam ring certificate
+
+Adds a [written partial theorem](results/erdos-gyarfas-abelian-covers/RING-WINDOW.md) with an exact mixed-seam interval test and sharp worst-case copy bound. [Attribution and finite check](results/erdos-gyarfas-abelian-covers/RING-WINDOW-AUDIT.md). It is unranked and does not resolve the conjecture.
 
 ## 8 December 2026 — Window moments for Erdős’s minimum overlap problem
 

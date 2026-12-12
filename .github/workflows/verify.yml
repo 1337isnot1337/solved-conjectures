@@ -1,10 +1,32 @@
 name: verify conjecture results
 on:
+  # main is protected. Check proposed changes once, and direct research edits.
   push:
+    branches: [research]
+    paths: &computations
+      - 'results/**'
+      - 'docs/research-results/**'
+      - 'docs/nss/**'
+      - 'docs/rank-six-power-ranks/**'
+      - 'research/erdos-654-arbitrary-collinearities/**'
+      - '!**/*.md'
+      - '!**/*.mdx'
+      - '!**/*.markdown'
+      # The strategy checker reads the written proof.
+      - 'results/fiscus-grid-game/PROOF.md'
+      - 'lean/Conjectures/CutPeriodWeight*Tables.lean'
+      - 'scripts/check_rainbow_star.py'
+      - '.github/workflows/verify.yml'
   pull_request:
+    paths: *computations
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
 concurrency:
-  group: computational-results-${{ github.ref }}
-  cancel-in-progress: false
+  group: computational-results-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   verify:
@@ -258,7 +280,10 @@ jobs:
       - name: Check the digit-change and 3-smooth expansion calculations
         run: python3 -I -O -B results/erdos-1146-expansion/check.py
       - name: Check opposite-edge transport in Conway's 99-graph problem
-        run: python3 results/conway-99-transport/check.py
+        run: |
+          python3 results/conway-99-transport/check.py
+          python3 results/conway-99-transport/holonomy/check.py
+          python3 results/conway-99-transport/holonomy/cover_check.py
       - name: Check the minimum-overlap window and prefix estimates
         run: python3 -I -O -B results/erdos-36-minimum-overlap/verify.py
       - name: Check the big-descent Schur expansion

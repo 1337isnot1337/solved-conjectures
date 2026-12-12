@@ -8,6 +8,7 @@
 2. [Ordered edges and square boundaries](DIRECTED.md). Counting three-step walks rules out a consistent choice of parallel orientations. Every real matrix supported on the edges and diagonal and commuting with adjacency is a linear combination of adjacency and the identity. The oriented boundaries of squares span the real cycle space.
 3. [Covers](COVERS.md). Every connected graph cover in which the squares lift to closed squares is finite, even when triangles need not close. Equivalently, filling the squares alone gives a complex with finite fundamental group.
 4. [Integral and odd-characteristic square ranks](RANK.md). Alternating square vectors have rank 594 over every field of odd characteristic, answering a question from Wave 181 of the YesterdaysLemon archive. Over the integers they generate four times every vector in the unsigned incidence kernel.
+5. [Fixed neighbour transport](holonomy/README.md). Using the same cyclic rule on every crossing gives a doubly transitive group on fourteen directions. The [square fundamental group](holonomy/covers.md) has derived length at most three, with an abelian normal subgroup of index at most 22. If the transport acts projectively, the index is at most 14 and [each square is in at most two induced cubes](holonomy/fixed.md).
 
 The proof assumes no symmetries of the graph. Its existence remains open. The [earlier triangle-exterior work](https://github.com/1337isnot1337/solved-conjectures/tree/research/research/conway-99-triangle) studies a different question.
 
