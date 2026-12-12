@@ -233,7 +233,7 @@ def double_lattice(graph, doubled):
     return basis([tuple(int(i==j) + chi[i]*int(j==t) for j in range(m)) for i in range(m)])
 
 
-def check_extensions():
+def small_graphs():
     tetra = toggles([1,2,3], False)
     doubled = toggles([1,2,3]*2, False)
     four = [[(i+1) % 4 + 4*t, (i-1) % 4 + 4*t,
@@ -242,6 +242,11 @@ def check_extensions():
     central = [[(i+(-1)**s) % 3 + 3*s + 6*((t+1) % 3),
                 (i-(-1)**s) % 3 + 3*s + 6*((t-1) % 3), i + 3*(1-s) + 6*t]
                for t in range(3) for s in range(2) for i in range(3)]
+    return tetra, doubled, four, central
+
+
+def check_extensions():
+    tetra, doubled, four, central = small_graphs()
     for graph in [tetra, doubled, four, central]:
         label_symmetry(graph)
     lattice = double_lattice(tetra, doubled)
