@@ -26,6 +26,8 @@ See the [working catalogue on `research`](https://github.com/1337isnot1337/solve
 
 - **Bollobás–Eldridge–Catlin conjecture (partial).** The exact threshold holds in the matched-cluster model against arbitrary red for all quotient cycle factors and all bounded-degree quotient forests, under the stated size and degree hypotheses. The unrestricted conjecture remains open. [Proofs and audit](results/bec-matched-triangle-factors/). No independent review or Lean formalization.
 
+- **Burr–Erdős–Graham–Li conjecture on powers.** For finite coprime families of reciprocal sum at least one, omissions among labelled subset sums have upper Banach density zero at every fixed positive exponent cutoff. If the family splits into two parts of reciprocal sum at least one each, every sufficiently large integer has a linear asymptotic number of splits between them. General cofiniteness remains open. [Proof](results/erdos-124-powers/) · [Replay](results/erdos-124-powers/density-audit.md) A [supplement on general sequences](results/erdos-124-powers/quadratic-growth.md) proves natural density for a class with unbounded jumps, extending Ruzsa’s doubling theorem. The unrestricted bounded-gap question remains open.
+
 - **Erdős’s triangle-free bipartization conjecture (partial).** The sharp weighted bound holds for all four Vega families and all homomorphic preimages, allowing arbitrary missing template edges. The full conjecture remains open. [Written proof and independent review](results/erdos-23-vega/).
 
 The [26 November theorem collection](docs/research-results/README.md) gives the proofs for five open Erdős problems and four other open conjectures, the separately reviewed resolutions, and the review status of the graphical zero-density extension.
