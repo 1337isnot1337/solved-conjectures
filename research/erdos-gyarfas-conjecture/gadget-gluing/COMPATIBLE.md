@@ -20,7 +20,7 @@ Write $`\lambda=483/250`$ and $`c=42/625`$. Let $`H`$ have maximum degree at mos
 
 The constants satisfy $`2-\lambda-c=1/1250`$ and $`1+\lambda-2c>47/17`$.
 
-Take a breadth-first spanning tree of this component. Following [Yuta110972, ``2–5](https://zenodo.org/records/24267487), call a non-tree edge a closure and the lowest common ancestor of its ends its apex. The two ends have depths differing by at most one. Neither is an ancestor of the other by simplicity. Its fundamental cycle consists of the tree path and the closure. All cycles of $`H`$ have lengths in the open intervals
+Take a breadth-first spanning tree of this component. Following [Yuta110972, sections 2–5](https://zenodo.org/records/24267487), call a non-tree edge a closure and the lowest common ancestor of its ends its apex. The two ends have depths differing by at most one. Neither is an ancestor of the other by simplicity. Its fundamental cycle consists of the tree path and the closure. All cycles of $`H`$ have lengths in the open intervals
 
 ```math
 (P,4P/3),\qquad P=16,32,64,\ldots .
