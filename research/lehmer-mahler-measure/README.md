@@ -10,6 +10,10 @@ near one. There is no independent review, Lean verification, or
 priority claim.
 [Tracking issue #359](https://github.com/1337isnot1337/solved-conjectures/issues/359).
 
+## Full-width binary sums and five-term polynomials
+
+At $`n=\lfloor\log_2 p\rfloor`$, ordinary binary sums grow exponentially for every prime-field root of an explicit family of reciprocal polynomials, simultaneously over $`k\le p^\theta`$ for each fixed $`0<\theta<1/2`$, on a set of primes of relative density one. The largest conjugate moduli in this family tend to one. A companion result bounds the primitive exponent width of a nonreciprocal signed pentanomial having a nontorsion reciprocal root. [Full-width bound and its range](reciprocal-factors-with-uniform-binary-growth-after-splitting-over-a-cm-field.md#full-width-growth-for-indices-as-large-as-a-power-of-the-prime) · [Five-term classification](reciprocal-roots-of-nonreciprocal-signed-pentanomials-come-from-finitely-many-lines.md)
+
 ## The target and earlier work
 
 For a nonzero integer polynomial $`P=a\prod_j(z-\beta_j)`$,
