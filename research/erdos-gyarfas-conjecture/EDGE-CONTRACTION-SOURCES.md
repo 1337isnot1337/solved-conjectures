@@ -138,3 +138,45 @@ included the following.
   forward citation query and Semantic Scholar returned 429. Ulam and
   the specific problem-day path returned 404. Index searches do not
   rule out missing, deleted, private or unindexed work.
+
+## Additional screen on short witness covers, 12 December, 20:05–20:21 UTC
+
+See [four-scale maps and matching contractions](FOUR-SCALE-MAPS.md).
+
+- [C. H. Cashen, Notes on Coxeter groups, 31 October 2023](https://www.mat.univie.ac.at/~cashen/Notes_on_Coxeter_groups.pdf),
+  Exercise 2.3.25 and Theorem 2.5.9, supply the polygon setting and
+  reflection theorem. [B. Nica, Three theorems on linear groups](https://www.math.mcgill.ca/~bnica/threetheorems.pdf)
+  gives Mal'cev's residual finiteness theorem. I checked both PDFs.
+  These are standard inputs for the finite quotients.
+- [EvanDashRust, HexagonEarHorizon](https://github.com/EvanDashRust/Conjecture-Killers/blob/becce34c9485c3251fa008afb5a635cc0b16041d/Research/Erdos64/work/shore_push/HexagonEarHorizon.md)
+  gives all pairs of one hexagon external dyadic paths while postponing
+  dyadic cycles to an arbitrary finite horizon. The four-scale example
+  is cubic, prescribes odd successors on **every** turn of the entire
+  graph, and controls matching contractions with a sharp threshold.
+  Their [FourHexSurface](https://github.com/EvanDashRust/Conjecture-Killers/blob/becce34c9485c3251fa008afb5a635cc0b16041d/Research/Erdos64/work/shore_push/FourHexSurface.md)
+  and [PrimitiveCurvaturePacking](https://github.com/EvanDashRust/Conjecture-Killers/blob/becce34c9485c3251fa008afb5a635cc0b16041d/Research/Erdos64/work/shore_push/PrimitiveCurvaturePacking.md)
+  use surface counts for bipartite or marked obstructions.
+  [Research Fusion notes](https://github.com/kavanaghpatrick/aristotle-math-problems/blob/2425339a625bf9e9edef22efee04471db6562bcb/research_fusion/runs/erdos_64/debates/obstruction_diagnosis.md)
+  discuss hyperbolic groups and the finite-quotient obstruction
+  speculatively. No reliance on that discussion.
+- [The repository's abelian theorem](../../results/erdos-gyarfas-abelian-covers/README.md)
+  concerns an edge-subdivided tetrahedron and abelian voltages. The
+  four-color construction gives regular covers of the unsubdivided
+  tetrahedron with no commutativity assumption. It does not improve
+  the abelian bound. [Prixkuri §4.5](https://github.com/Prixkuri/Erdos-64/blob/8d41cb4ca7a4570541980f94cfcc91fdd58533c6/docs/results.en.md)
+  studies **existence** at high girth, consistent with an explicit
+  first dyadic length here.
+- Additional searches matched hyperbolic, tiling, tessellation, facial
+  cycles, dual and cubic maps, four scales, shortest dyadic, star and
+  matching contraction, closed neighborhood and power of two plus two,
+  against the problem and variants. Checked [GitHub code](https://github.com/search?q=%22dyadic+cycle%22+%22facial%22&type=code)
+  (including the four surface/rail hits at EvanDashRust), research
+  trees, [Hexagon](https://hexagonmath.org/api/v1/works?q=odd%20cycles),
+  [DataCite](https://api.datacite.org/dois?query=%22power%20of%20two%22%20%22cubic%20map%22),
+  [OpenAIRE](https://api.openaire.eu/search/publications?keywords=hyperbolic%20Erdos%20Gyarfas%20girth&format=json&size=30)
+  and [Zenodo](https://zenodo.org/api/records?q=Gyarfas%20hyperbolic&size=20).
+  Zenodo rejected larger page sizes with HTTP 400. Retried with 20
+  for Gyarfas hyperbolic, Erdos Gyarfas, dyadic cycles and cubic maps.
+  These returned broad, weakly related sets. A negative screen is
+  especially weak for a short corollary such as contracting a closed
+  neighborhood. No priority claim for this observation.
