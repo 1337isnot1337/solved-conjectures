@@ -6,6 +6,8 @@
 
 **[Opposite triangles](OPPOSITE.md).** Independently of any reconstruction input, the 18 points meeting two anticomplete triangles span at most fourteen edges. The independent case has nine possible neighbour-count distributions after the necessary tests.
 
+**[Reconstruction in the reverse direction](SHIFT.md).** For a supplied 60-point exterior with a connected shell, a determinant test recovers the shell and all contacts. It is independent of the requirement that the earlier lattice index be at most three.
+
 There is a substantive condition on the input. The proof does **not** supply the simultaneous incidence rows or the matchings. The unrestricted existence question remains open here.
 
 ## Input and algorithm
