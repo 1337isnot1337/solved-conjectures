@@ -1,0 +1,140 @@
+# Source and overlap record for odd edge witnesses
+
+12 December 2026, 19:20–19:45 UTC. Research for [issue #296](https://github.com/1337isnot1337/solved-conjectures/issues/296#issuecomment-7658375092).
+See [the argument and its limits](EDGE-CONTRACTION-WITNESSES.md). These
+are bounded searches. No priority, external review or general solution
+is claimed.
+
+## Target and inputs
+
+The question is whether every nonempty finite simple graph of minimum
+degree at least three contains a simple cycle of length a power of two
+at least four. See [Erdős, 1995, p. 174](https://revistas.usp.br/resenhasimeusp/article/download/74798/78366/0#page=10)
+(earlier source pointed out by eg15),
+[Erdős, 1997](https://doi.org/10.1016/S0012-365X(96)00173-2),
+[problem 64 and its discussion](https://www.erdosproblems.com/forum/thread/64),
+and [Montgomery, 2026, Question 5.1](https://arxiv.org/abs/2607.26049v1).
+The 1995 scan and Montgomery text were accessible. The 1997 publisher PDF
+returned 403, so the bibliographic record and
+[article guide](https://erdosproblems.ai/wiki/library/integer_sequences/erdos_1997_some_old_new_problems_various_branches_combinatorics)
+were used for that version. [Liu and Montgomery](https://arxiv.org/abs/2010.15802v2)
+give a sufficiently large degree condition. The threshold three is a
+different question.
+
+- [Ducoffe and Dumitru, v1, 23 September](https://arxiv.org/html/2609.28594v1#S2)
+  give the contraction for every specified edge in Lemma 2.1,
+  the cut structure in Theorem 2.3 and the basic low and high degree
+  facts in Lemma 3.2. See also [Carr](https://arxiv.org/abs/2605.22844).
+- [MathLab, Chengyi Fang, §9, 10 December](https://hexagonmath.org/2612.01080v1)
+  give the mixed-edge argument for a cubic graph with an edge-covering
+  family of cycles. Their Theorem 9.2 exploits the common *girth* length
+  to guarantee a connected intersection. The [12 December v2](https://doi.org/10.5281/zenodo.25118064)
+  retains §9. The v1 PDF has 26 pages and the v2 PDF 33. I checked
+  the Hexagon TeX against its source manifest and v2 against its Zenodo
+  checksum. [Repository text](https://github.com/F1Justin/MathLab/blob/ca827f257368c80c404b1eeae616ad51a79a193f/papers/editions/erdos-64/erdos-64.tex).
+  The present argument needs a turn condition at high neighbors to
+  keep strict containment inside a component of cubic vertices. It also
+  treats equal lengths with disconnected intersections, without assuming
+  they are shortest cycles.
+- [Cameron Lyons, identification](https://github.com/Cameron-Lyons/formal-math-lab/blob/38106d72c9812c4edcfb8de714539c71d40d2506/erdos/64-power-of-two-cycles/notes/counterexample-search.md)
+  already records the dyadic path between two vertices with no common
+  cubic neighbor. [derekszen, September 29](https://github.com/derekszen/erdos-64/blob/main/docs/PROOF_ROADMAP.md)
+  records specified-edge, small-carrier and exchange work, with
+  counterexamples to some attempts to align paths.
+  [Prixkuri, §§4 and 6](https://github.com/Prixkuri/Erdos-64/blob/8d41cb4ca7a4570541980f94cfcc91fdd58533c6/docs/results.en.md)
+  treats packing, simultaneous contraction of selected short cycles
+  and triangles on an odd witness. [EvanDashRust](https://github.com/EvanDashRust/Conjecture-Killers/tree/9395a3784e28031f6006cfc873461f359f6784d5/Research/Erdos64)
+  studies cubic graphs covered by cycles of length at most six and
+  many terminal obstructions. [Olsen](https://github.com/mcolsen/erdos-gyarfas)
+  records independent searches, traces and the single-defect block
+  reduction. These do not give a bound on all witness scales here.
+- [Weiqi Jiang](https://doi.org/10.5281/zenodo.24088400) treats pentagon
+  covers. [Michael Devine, December 11](https://doi.org/10.5281/zenodo.25075222)
+  obtains a dyadic even subgraph, which may have several components.
+  [Peiwei Wu, December 12](https://doi.org/10.5281/zenodo.25121782)
+  gives order and circumference bounds under short-cycle exclusions.
+  [Burkhart](https://arxiv.org/abs/2611.05060) treats Cayley cases.
+  [Garcia](https://arxiv.org/abs/2609.04686) treats small orders and
+  constructions. The [bipartite minimal connectivity result](https://www.trureturing.org/research/ducoffe-dumitru-2026-bipartite-minimal-two-edge-connected/)
+  concerns a different minimum, within a restricted class.
+
+## Claims checked at source
+
+- [Duran-Ballester's August 19 deposit](https://doi.org/10.5281/zenodo.22019344)
+  claims exhaustion. Both PDF and TeX matched the deposit hashes. In
+  the TeX, lines 10370–10385 make compression conditional on a smaller
+  connected representative. Lines 14948–14957 dismiss that alternative
+  without furnishing such a representative. The
+  [author's register, entry 348](https://github.com/FragileTech/hypostructure/blob/main/audits/erdos-64-red-team/lean-vs-paper-discrepancies.md)
+  flags this problem. The
+  [October 1 manuscript](https://github.com/FragileTech/hypostructure/blob/32ad1942a82e2e2845bdcf14b50e09d307b0d501/to_formalize/erdos_64_proof.tex)
+  explicitly returns six residual families. The original title cannot
+  be used as evidence of a complete result.
+- Jonas Jakob Gebendorfer's January 13 [DataCite record](https://api.datacite.org/dois/10.5281/zenodo.18232846)
+  claims that girth at least five forces an eight-cycle. Cubic graphs
+  of girth greater than eight already contradict that step. The Zenodo
+  record and its version 18232847 returned 410. The related
+  [January 14 version](https://zenodo.org/records/18249575) and
+  [successor](https://zenodo.org/records/18291162) are explicitly
+  marked falsified. The [later version](https://zenodo.org/records/22663448)
+  concerns honeycomb toroidal graphs.
+- [doublegate](https://github.com/doublegate/Erdos_64) withdrew its
+  general claim on November 3. Contracting a triangle changes lengths
+  and a positive nonbacktracking trace need not give a simple cycle.
+  [CreizyLabs, September 25 submission](https://github.com/TheJustinSunPrize/awards/pull/4548)
+  advertises the general result under the number 82. The
+  [revised snapshot](https://github.com/CreizyLabs/bounty_solves/blob/990e5189faaa0105e349cfe01402da63e3c041b9/papers/JSP-000082-Power-Of-Two-Cycles-Degree-Three.md)
+  substitutes the large-average-degree result. Its checks on the complete
+  graph of order four and on arithmetic do not supply the general implication.
+  The [infinite tree](https://github.com/TheJustinSunPrize/awards/pull/667)
+  lies outside the finite question.
+
+## Search record and limits
+
+I checked the current catalogues at main `4480a4d4a` and research
+`71c25ca1b`, the discussion through #296 comment 7658311813 and the
+claim recheck through 7658375092. The opening paginated issue list
+returned 626 records, 110 of them pull requests. The
+[abelian cover](../../results/erdos-gyarfas-abelian-covers/README.md),
+[mixed-seam certificate](https://github.com/1337isnot1337/solved-conjectures/pull/1400),
+[exterior matching criterion](https://github.com/1337isnot1337/solved-conjectures/pull/1800)
+and [equal-half research](MONOCHROMATIC-PORT-TRACE.md) have different
+hypotheses. No claim on those packages or unrelated discoveries.
+
+Searched accented and ASCII variants of Erdős–Gyárfás, Erdős 64,
+JSP-000082, 2609.28594, power-of-two cycles, minimum degree, dyadic
+cycles, odd successor, mixed at both, different continuations,
+edge contraction, and specified-edge cycles. Principal search routes
+included the following.
+
+- [GitHub repository search with forks](https://github.com/search?q=erdos-gyarfas+fork%3Atrue&type=repositories)
+  (57 hits), [code on the primary preprint](https://github.com/search?q=%222609.28594%22&type=code),
+  code on the overlap phrases above, issues and PRs including closed
+  claims, [discussions](https://github.com/search?q=%22Erd%C5%91s%E2%80%93Gy%C3%A1rf%C3%A1s%22+%22cycle%22&type=discussions),
+  and targeted branch, fork, author and commit history. Some searches
+  were limited to the first 100 or rate limited. In particular
+  [open-math-agents #33848](https://github.com/lefttosolve2/open-math-agents/pull/33848)
+  discusses covered edges under biconnected minimality.
+- Checked [Principia](https://github.com/PrincipiaMathOrg/math-solutions/commit/a1b33719539381f690f2658716ce496d796bd7c9),
+  graph-theory-AI's [graph-conjectures](https://github.com/graph-theory-AI/graph-conjectures)
+  and [Graph-Theory-LLM-Proofs](https://github.com/graph-theory-AI/Graph-Theory-LLM-Proofs),
+  [10m-u](https://github.com/10m-u/open-problems-catalog),
+  [count-ex-machina](https://github.com/suvrit/count-ex-machina),
+  [Lee Marshall's releases and results](https://github.com/LeeMarshall1113/ai-math-results),
+  [TrureTuring](https://github.com/the-omega-institute/trureturing/tree/dev/Problems),
+  [formal conjectures](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/64.lean),
+  Mathlib graph sources, [Palomar](https://data.palomar-registry.org/api/v1/results?q=Gyarfas),
+  and [OpenAI's index](https://raw.githubusercontent.com/openai/math/main/CONTENTS.md).
+  These were text and statement checks. No Lean execution.
+- [Hexagon](https://hexagonmath.org/api/v1/works?q=power-of-two%20cycles),
+  [DataCite](https://api.datacite.org/dois?query=%22power-of-two%20cycles%22),
+  [Zenodo](https://zenodo.org/api/records?q=Gyarfas&size=20),
+  [OpenAIRE](https://api.openaire.eu/search/publications?keywords=Erdos%20Gyarfas%20power%20cycles&format=json&size=50),
+  bibliography chains, arXiv, author and public research pages, including
+  [the forum claims](https://www.erdosproblems.com/forum/thread/64/proof-claims).
+  Searched for ResearchGate, figshare, Valency, AI registries, OEIS,
+  MathOverflow, social posts and renamed results. The OpenAlex record
+  [W2123293563](https://openalex.org/W2123293563) was accessible but its
+  forward citation query and Semantic Scholar returned 429. Ulam and
+  the specific problem-day path returned 404. Index searches do not
+  rule out missing, deleted, private or unindexed work.
