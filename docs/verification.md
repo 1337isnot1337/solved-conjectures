@@ -24,16 +24,25 @@ Run `python3 -I -O -B results/fast-johnson-lindenstrauss/check.py` for exact che
 
 Run `python3 results/unavoidable-hypergraphs/check.py` to test the [ordering inequality](../results/unavoidable-hypergraphs/ordering.md) on small integer tables and mixtures in larger dimensions. The [embedding](../results/unavoidable-hypergraphs/embedding.md) and [source audit](../results/unavoidable-hypergraphs/sources.md) give the proof and its scope. Run `python3 results/unavoidable-hypergraphs/sparse_check.py` to test the [one-centre ordering](../results/unavoidable-hypergraphs/sparse.md) in part of the adjacent interval. Run `python3 results/unavoidable-hypergraphs/interval_check.py` for the [two transitions](../results/unavoidable-hypergraphs/interval.md) over the whole interval in large uniformity. Use `python3 results/unavoidable-hypergraphs/middle_check.py` to test the [shorter blocks](../results/unavoidable-hypergraphs/middle.md). For the [seven-position lemmas](../results/unavoidable-hypergraphs/seven.md) in the cases of uniformities nine and ten, each solver must also return `210 unsat` for each of four cases.
 
+For the [seven-uniform estimate](../results/unavoidable-hypergraphs/uniform-seven.md) and the [remaining phases in eight](../results/unavoidable-hypergraphs/eight-finish.md), `branch_check.py` directly tests all interval inequalities on samples. Both solvers must report `unsat` in each of two [initial cases](../results/unavoidable-hypergraphs/seven-start.md) with 21 trial pairs each, four [terminal cases](../results/unavoidable-hypergraphs/seven-finish.md) with 198, 690, 60 and 180 orders, and the [pair case in eight](../results/unavoidable-hypergraphs/eight-pair.md) with 180 orders.
+
 For the [first interval](../results/unavoidable-hypergraphs/first.md), [uniformity five](../results/unavoidable-hypergraphs/five.md) and the [entropy formula](../results/unavoidable-hypergraphs/entropy.md), use the first two commands below as supplementary checks. The [six-uniform lower bound](../results/unavoidable-hypergraphs/six.md) relies on a linear real arithmetic lemma. Run both encodings of its negation. Each must report `180 unsat`. cvc5 also checks its proof internally.
 
 ```sh
 python3 results/unavoidable-hypergraphs/first_check.py
 python3 results/unavoidable-hypergraphs/entropy_check.py
+python3 results/unavoidable-hypergraphs/branch_check.py
 python3 -m pip install z3-solver==5.5.0.0 cvc5==1.5.0
 python3 results/unavoidable-hypergraphs/six_order.py z3
 python3 results/unavoidable-hypergraphs/six_order.py cvc5
 python3 results/unavoidable-hypergraphs/seven_order.py z3
 python3 results/unavoidable-hypergraphs/seven_order.py cvc5
+python3 results/unavoidable-hypergraphs/seven_start.py z3
+python3 results/unavoidable-hypergraphs/seven_start.py cvc5
+python3 results/unavoidable-hypergraphs/seven_finish.py z3
+python3 results/unavoidable-hypergraphs/seven_finish.py cvc5
+python3 results/unavoidable-hypergraphs/eight_pair.py z3
+python3 results/unavoidable-hypergraphs/eight_pair.py cvc5
 ```
 
 ## Clique partition ratio
@@ -747,9 +756,10 @@ The [checks](../results/erdos-810-typical-latin/RANDOM-LATIN-AUDIT.md) enumerate
 ```sh
 python3 -I -B results/plateaued-apn-exclude-multiplicities/check.py
 python3 -I -B results/plateaued-apn-exclude-multiplicities/check_scalars.py
+python3 -I -O -B results/plateaued-apn-exclude-multiplicities/check_quotient.py
 ```
 
-The checker enumerates cosets of alternating matrices for the [six-variable obstruction](../results/plateaued-apn-exclude-multiplicities/extremes.md) and tests the identities for the cube maps on four and six variables. The [concentration theorem](../results/plateaued-apn-exclude-multiplicities/concentration.md) is asymptotic and has a written proof. The second checker enumerates small Boolean functions and tests the [scalar and field-line bounds](../results/plateaued-apn-exclude-multiplicities/scalars.md).
+The checker enumerates cosets of alternating matrices for the [six-variable obstruction](../results/plateaued-apn-exclude-multiplicities/extremes.md) and tests the identities for the cube maps on four and six variables. The [concentration theorem](../results/plateaued-apn-exclude-multiplicities/concentration.md) is asymptotic and has a written proof. The second checker enumerates small Boolean functions and tests the [scalar and field-line bounds](../results/plateaued-apn-exclude-multiplicities/scalars.md). The third compares the [quotient and stability bounds](../results/plateaued-apn-exclude-multiplicities/QUOTIENT.md) with direct triple counts in dimensions four through ten.
 
 ## The real van der Waerden radius under an entry bound
 
@@ -784,6 +794,15 @@ g++ -O3 -std=c++17 -Wall -Wextra results/niho-four-values/parity.cpp -o /tmp/nih
 ```
 
 The [parity test](../results/niho-four-values/SIEVE.md) rejects every remaining candidate through half-degree 24, using the [projective reduction](../results/niho-four-values/) and the [secant product theorem](../results/niho-four-values/PRODUCT.md). The two infinite cases have written proofs. The full conjecture remains open.
+
+## Order-three symmetry in quadratic 3-to-1 functions
+
+```sh
+python3 -I -B results/quadratic-triplicate-functions/check.py
+python3 -I -B results/quadratic-triplicate-functions/check_radicals.py
+```
+
+The first script checks the local factorizations in the [projection proof](../results/quadratic-triplicate-functions/PROOF.md) and enumerates all candidate actions on two cube examples. The second solves the dimension-five constraints in the [stability lemma](../results/quadratic-triplicate-functions/RADICALS.md) and compares radical counts with the pair test. Both are cross-checks of written partial results. The universal conjectures stay open.
 
 ## Erdős’s minimum overlap problem
 
@@ -1027,7 +1046,7 @@ Run `python3 results/de-verclos-projective-rigidity/check_geometry.py` for exact
 
 ## Blázsik–Lemons one-intersection conjecture
 
-Use Python 3.12 with NetworkX 3.6.1 for the graph enumeration. The [proof audit](../results/blazsik-lemons-one-intersection/AUDIT.md) gives expected counts and the limits of each check. The [strong coloring argument](../results/blazsik-lemons-one-intersection/strong-blocks.md) is entirely deductive.
+Use Python 3.12 with NetworkX 3.6.1 for the graph enumeration. The [proof audit](../results/blazsik-lemons-one-intersection/AUDIT.md) gives expected counts and the limits of each check. The [strong coloring argument](../results/blazsik-lemons-one-intersection/strong-blocks.md) and [rank theorem](../results/blazsik-lemons-one-intersection/bounded-rank.md) use written proofs. The scripts below do not check the asymptotic estimates in the rank theorem.
 
 ```sh
 python3 results/blazsik-lemons-one-intersection/check_balance.py
@@ -1457,6 +1476,10 @@ For every integer maximum degree from eight, Lean constructs a finite simple gra
 ## Bell–Skandera conjecture
 
 Run `python3 -I -O -B results/bell-skandera/check_constants.py` from the repository root. The [checker](../results/bell-skandera/check_constants.py) uses exact rational arithmetic for the two critical points, the interpolation inequalities and the 18 surviving pairs in the last table. The [proof](../results/bell-skandera/PROOF.md) supplies the uniform argument. See the [source and check record](../results/bell-skandera/CHECKS.md) for the earlier shadow bound and other inputs.
+
+## Alexandersson’s border-strip conjecture
+
+The [proof](../results/alexandersson-border-strip/ALL-DEGREES.md) uses four [exact computations](../results/alexandersson-border-strip/VERIFICATION.md). In `results/alexandersson-border-strip/` compile each of `pairs.cpp` and `derangements.cpp` with `g++ -std=c++20 -O2 -Wall -Wextra -Werror` and run the two executables. Then run `python3 -IB interior_bounds.py` and `python3 -IB edge_bounds.py`. The C++ checks cover the two-shape recurrence and unsigned counts. The Python comparisons bound the remaining induction losses and the small-defect discrepancy. No floating-point decision enters the proof.
 
 ## Ferroni–Pagaria–Vecchi’s type B real-rootedness conjecture
 
