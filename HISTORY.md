@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — A sharp gap for the one-intersection graph
+
+[Unions of matching pairs](results/gyarfas-one-intersection/) disprove Question 9 of Gyárfás, Riasanovsky and Sherman-Bennett and answer Blázsik and Lemons’ Problem 3.3 with the same construction. It attains the chromatic Ramsey upper bound in every even uniformity from four and every odd number of colors from three. The even-color conjecture remains separate.
+
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.

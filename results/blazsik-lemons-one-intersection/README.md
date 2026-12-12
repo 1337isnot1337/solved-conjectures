@@ -6,6 +6,8 @@ A finite hypergraph whose edges have size at least two and whose distinct edges 
 
 The proof partitions all vertices into independent transversals. The original weak-coloring conjecture for an arbitrary even chromatic number of the one-intersection graph remains open. [Blázsik and Lemons, Conjecture 3.1](https://doi.org/10.1016/j.disc.2025.114810)
 
+The separate [counterexample to Problem 3.3](../gyarfas-one-intersection/) has minimum edge size four and odd one-intersection chromatic number. Conjecture 3.1 asks about even chromatic number.
+
 ## Proofs
 
 - [Partition into independent transversals and the Fano obstruction](PROOF.md)
