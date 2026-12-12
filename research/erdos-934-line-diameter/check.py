@@ -60,6 +60,7 @@ def truncated_witt():
     assert len(pairs(adj)) == 3795
     line_check(adj, 3)
     print("Truncated Witt: 506 vertices, 3795 edges, degree 15, line diameter <= 3")
+    return adj
 
 
 def lift(seed, t, marked=None):

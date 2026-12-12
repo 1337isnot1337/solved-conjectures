@@ -70,3 +70,5 @@ At $`t=3`$ the truncated Witt graph gives $`c_3\ge253/225`$ by the cited work of
 Run `python3 check.py` from this directory for finite illustrations and consistency checks. The proof of the limit uses the cited asymptotic theorem, independently of those checks.
 
 [Exact lifts for certain regular seeds](EXACT.md) preserve the normalized edge count at an unbounded sequence of degrees. This partial construction excludes the degree of the truncated Witt graph. [Checks](check_exact.py)
+
+[Sharp edge count above the truncated Witt graph](WITT.md). At line diameter three the coefficient 253/225 is an exact upper bound for graphs mapping locally surjectively onto that graph. Equality forces equal fibers and unique two-step lifts. The eventual threshold in Problem 1.12 remains open. [Checks](check_witt.py)
