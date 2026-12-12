@@ -201,3 +201,293 @@ The remaining terms agree for the two coefficient families, proving
 the error estimate without bounding signed summands by their absolute
 values.
 
+## 4. Deleting a vertex
+
+Take a connected graph of maximum degree $d$, with unit masses, rooted at
+an unmarked $v$ of degree $h$. Suppose its radius $L$ ball is a tree with
+no marks and the old marks from Section 2 have pairwise distance at least
+$L$. Add one new terminal at each neighbor of $v$ in $H-v$. Every component
+has a new label and all labels there are separated by at least $L-1$.
+Indeed, a shorter path between neighbors would give a cycle in the ball.
+A path to an old mark would also violate the ball condition.
+
+Fix a subset of the edges of $H-v$. For a component $X$ there let $j$
+count its new labels and evaluate $\theta$ using only the old labels.
+Summing the choices of incident edges in $H$ gives the following factors.
+
+* In $W_0$ the component contributes $(1+w)^j+c\theta(X)$, since the
+  missing-edge choice retains its ordinary factor. This is $(1+w)^j$
+  times the factor with each new multiplier equal to $b$.
+* In $W_1$ the component contributes $1+(c+(1+w)^j-1)\theta(X)$.
+  The root itself costs another factor $z$. If $j=0$ or $1$, this component
+  factor is exactly the one with each new multiplier equal to $a$.
+
+Write $Z_b,Z_a$ for the two corresponding marked sums on $H-v$.
+The second rule and the multiplicative rule with new multipliers $a$
+agree for every singleton label. Their coefficients are bounded at fixed
+$d,M$. Section 3 gives
+
+```math
+ \rho(H,v)=\frac{z}{(1+w)^h}\frac{Z_a}{Z_b}+O(z^{L-1}),
+```
+
+using Section 2 to bound $Z_b$ below by a positive multiple of $Z^0$.
+Replace $b$ by $a$ one label at a time. If $\rho_j$ is rooted at the
+corresponding neighbor in its own component with just that label omitted,
+the ratio in this step is
+
+```math
+ \frac{1+(w+c)\rho_j}{1+bc\rho_j}=(1+w)f(\rho_j).
+```
+
+Thus the recursion is $\rho(H,v)=z\prod_j f(\rho_j)+O(z^{L-1})$.
+The indexing here is over neighbors in the chosen replacement order,
+including earlier replacements in the boundary data for later ones.
+
+Apply this at a vertex with a regular tree ball of radius $L$ (degree $d$
+at every interior vertex). Iterate to any fixed depth $s$ first. At
+every subsequent root there are $d-1$ forward neighbors, the available
+radius can be decreased by one per step, and the old marks lie outside
+that smaller ball, including the marks on siblings. For siblings this
+follows because a short path between them after deleting the parent
+would lie in the previous tree ball. Restricting to the current connected
+component never increases the number of marks, which is at most $M+sd$.
+All errors vanish uniformly as $L\to\infty$ with $s$ fixed. At the leaves
+the ratios lie in $[-o(1),z]$ by Section 2. Continuity on this interval
+and monotonicity of $f$ on $[0,1]$ bound the limiting root values between
+the results of iteration with leaf inputs zero and one. Let $s\to\infty$.
+The scalar convergence above proves the uniform limit
+
+```math
+ \rho(H,v)\longrightarrow z f(r(z))^d.
+```
+
+## 5. Integrating with permanent pins
+
+Choose one permanent pin in each connected component, in a set $P$.
+Let $Z_P(z)$ denote the unit-mass sum with these pins only, and put
+$\widehat Z_Q=Z_Q(1)$ for any larger pin set $Q$. We have
+$Z_P(z)=\mathbb E\widehat Z_{P\cup S}$ where vertices enter $S$
+independently with probability $1-z$. Indeed a component misses $S$
+with probability $z^{|X|}$, independently for disjoint components.
+At $z=1$ all these pinned sums are nonnegative and increase on adding
+pins, by Section 1 and continuity.
+
+When each vertex has its own variable $z_v$ in place of $z$, the same
+representation makes the dependence on one variable
+$(1-z_v)V+z_v U$ with $0\le U\le V$. At equal $z\lt1$ this is positive
+and the log derivative has absolute value at most $1/(1-z)$. At each
+unpinned vertex that derivative is $c\rho_v/(z(1+c\rho_v))$ for
+$0\lt z\lt1$, by separating the root factor on its connected component.
+For each fixed radius all but $o(n)$ vertices have a regular tree ball
+avoiding pins since $k=o(n)$. Section 4 therefore gives
+
+```math
+ \lim_{n\to\infty}\frac1n\frac{d}{dz}\log Z_P(z)
+  =\frac{c f(r(z))^d}{1+c z f(r(z))^d}.
+```
+
+Integrate up to any fixed $z\lt1$ by dominated convergence, starting at
+$Z_P(0)=(1+w)^{dn/2}$. The answer is
+
+```math
+ \lim_{n\to\infty}\frac1n\log Z_P(z)
+  =\log \frac{A(r(z))^d+c z B(r(z))^d}{J(r(z))^{d/2}}.
+```
+
+Indeed $J'=2cB$ and on the fixed point $t=r(z)$ the numerator is
+$A^{d-1}J$, positive by the scalar bound. Its partial derivative in $t$
+is $dc A^{d-1}(1+(w+c)t)=dc A^{d-1}B$. Hence the partial derivative
+of the logarithm in $t$ vanishes. The remaining derivative and initial
+value agree with the integral. Simplicity gives differentiability of
+$r(z)$ inside the interval.
+
+## 6. Passing to the endpoint
+
+At $z=1$ each component disjoint from the pins has weight $q$.
+Consequently, with $k(F)$ counting all components,
+
+```math
+ \widehat Z_P=q^{-k}\sum_{F\subseteq E} w^{|F|}q^{k(F)}
+             =w^{n-k}T_G(x,1+w).
+```
+
+This follows directly from the rank and nullity formula for the Tutte
+polynomial. For more pins, identify all pins within each original
+component and keep loops. The same formula holds with the resulting
+graph and its new order, since the number of components missing the
+pins is unchanged. The sums are strictly positive when $x>0$ or when
+the graph is bridgeless. For the latter assertion apply deletion and
+contraction at ordinary edges, always retaining the contraction branch.
+Contraction preserves bridgelessness, and loops give factors $1+w>0$.
+
+Adding a pin adjacent to the current pinned set costs a factor at most
+
+```math
+ C=\begin{cases}
+ (1+w)/(q+w),&x>0,\\
+ (1+w)/w,& x=0\text{ and the graph is bridgeless}.
+ \end{cases}
+```
+
+To see this, work in one identified component and let $e$ join the
+identified vertex to the proposed pin. The new sum is $1+w$ times
+the pinned sum on the contraction $G/e$ since $e$ becomes a loop.
+For a nonbridge the old sum is at least $w$ times that contraction sum
+by the nonnegative deletion term, using the Tutte identity on the
+connected deletion. For a bridge the old sum is exactly $q+w$ times
+the contraction sum by the bridge rule. The latter case does not arise
+at $x=0$. Pins added along connected paths amount to successive edge
+contractions with loops retained, so this reasoning can be repeated.
+
+In each component take a maximal set of vertices at mutual distances
+greater than $2R$, including the original pin, for fixed integer $R$.
+Their radius $R$ balls are disjoint, and all but $o(n)$ of them contain
+at least $(d-1)^R$ vertices. The centers cover within $2R$, so the
+graph joining centers at distance at most $4R+1$ is connected in each
+component, as one sees by mapping each vertex along a path to a covering
+center. Pin connecting paths along spanning trees of these graphs,
+starting at the original pins. This takes at most
+$N_R=(4R+1)(n/(d-1)^R+o(n))$ additional pins. Then each requested
+extra vertex costs at most $2R$ pin additions. The independent-pin
+representation and monotonicity give
+
+```math
+ 1\le \frac{Z_P(z)}{\widehat Z_P}\le
+ C^{N_R}\bigl(z+(1-z)C^{2R}\bigr)^n .
+```
+
+For the upper bound, adding all the auxiliary path vertices only
+increases the final sum. Take log per vertex, let $n\to\infty$ first
+using upper and lower limits, then $z\uparrow1$, then $R\to\infty$.
+The upper error tends to zero since $d\ge3$. Section 5 at $r(1)$ now
+gives the claimed rate on dividing by $w$ since $k=o(n)$.
+
+## 7. The line at one
+
+For $0\le x\lt1$ and $d\ge3$, keep the bridge condition at zero.
+Nonnegative Tutte coefficients and the degree bound give
+
+```math
+ T_G(x,1)\le T_G(x,1+w)\le(1+w)^{dn/2}T_G(x,1).
+```
+
+Write $u=f(r)$ so that $r=u^{d-1}$ and $0\lt u\lt1$.
+From $A-B=w(1-r)$ we get $A=w(1+u+\cdots+u^{d-2})$.
+Since $A=1-r+w(1+(x-1)r)$, this first shows $r\to1$ as $w\downarrow0$,
+then
+
+```math
+ \frac{1-r}{w}\longrightarrow d-1-x,\qquad
+ \frac{1+c u^d}{w}
+ =\frac{1-u^d}{w}+(x-1)u^d
+ \longrightarrow d-1-\frac{x}{d-1}.
+```
+
+Using $J=A(1+c u^d)$ gives the rate
+
+```math
+ \left(\frac A w\right)^{d/2}
+ \left(\frac{1+c u^d}{w}\right)^{1-d/2}
+ \longrightarrow
+ (d-1)\left(\frac{(d-1)^2}{(d-1)^2-x}\right)^{d/2-1}.
+```
+
+Taking $n$ to infinity before $w$ goes to zero, the squeeze gives this
+last formula at $y=1$.
+
+## 8. Edge activities below one
+
+For a spanning forest $F$ (a tree in each component) and a linear order
+of the edges, a forest edge is internally active if least in its fundamental
+cut. A nonforest edge is externally active if least in its fundamental
+cycle. Write $i,e$ for the two counts. We use
+$T_G(x,y)=\sum_F x^i y^e$ for **every** order, with $0^0=1$.
+Indeed, process the largest remaining edge. A loop or bridge always
+contributes its activity factor and is deleted or contracted, respectively.
+An ordinary edge cannot be active, and the forests split by its deletion
+or contraction according to absence or presence. In the fundamental comparisons
+for surviving edges the only competitor removed is the largest edge.
+This follows directly by contracting a forest edge in each path, or deleting
+a nonforest edge from each cut. Induction gives the Tutte recursion.
+
+For each fixed forest choose a set $H$ of $o(n)$ forest edges meeting
+the tree path of every nonforest edge, uniformly over the forest.
+Indeed sample each forest edge with probability $\epsilon$, then add one
+edge from each missed path. The expected total is at most
+
+```math
+ \epsilon n+\#\{\text{cycles of length at most }L+1\}
+             +(dn/2)(1-\epsilon)^L.
+```
+
+Distinct nonforest edges give distinct fundamental cycles. Taking $n$
+to infinity at fixed $\epsilon,L$, then $L$ large and $\epsilon$ small
+proves the claim by minimizing. Discard edges of $H$ meeting no path.
+
+First let $0\lt y\le1$. Choose for each member of $H$ a nonforest edge
+crossing its cut, and call the set of distinct representatives $D$.
+From a uniform random order move $D$ first, then $H$, then the remaining
+edges, preserving the order inside the three groups. Each member of $H$
+has an earlier representative, and any other forest edge sees all its
+previously earlier cut competitors still earlier. Thus internal activity
+cannot increase. Every nonforest edge outside $D$ has an earlier path
+edge, so the new external activity is at most $|D|$. This works even
+at $x=0$.
+
+The resulting order has the uniform law conditional on the specified
+group positions, an event of probability
+
+```math
+ \binom{dn/2}{|D|}^{-1}
+ \binom{dn/2-|D|}{|H|}^{-1}=\exp(-o(n))
+```
+
+uniformly, by the binomial bound $\binom{m}{j}\le(em/j)^j$ for $j>0$.
+Hence the unrestricted expected weight for this forest at $(x,y)$ is at
+least $\exp(-o(n))$ times its expected weight at $(x,1)$, since
+$y^{|D|}=\exp(-o(n))$. Although the grouping depends on the forest, the
+expectation on both sides is now over the unrestricted order. Sum these
+inequalities and use order independence.
+
+If $y=0$ and $0\lt x\lt1$, move only $H$ first. This eliminates all
+external activity. At most $|H|$ new internal activities appear and
+$x^{|H|}=\exp(-o(n))$. The same argument gives the lower bound.
+The reverse inequality in both cases follows from monotonicity in $y$.
+This proves the same rate as at $y=1$.
+
+## 9. Scope and boundary checks
+
+For $d=2$, each cycle of length $s$ gives
+$T_{C_s}=y+x+\cdots+x^{s-1}$. Away from the origin these factors are
+bounded above by $(s+y)\max(1,x)^s$ and below by a positive constant
+depending only on $x,y$ times $\max(1,x)^s$. The logarithmic overhead
+per vertex is at most $(k/n)\log(n/k+y)$ on the upper side, and tends
+to zero on both sides. The rate is $\max(1,x)$. At $(0,0)$ every graph
+under consideration gives zero since the globally least edge is active.
+
+An assertion at $x=0$ without any bridge restriction would be false.
+For example, take two copies of a connected cubic graph of large girth,
+subdivide one edge in each and join the subdivision vertices by a bridge.
+The new graph is cubic with at least the starting girth and has zero Tutte
+value at $x=0$. For an unbounded supply, start from $K_4$ and repeatedly
+lift with a binary coordinate for every base edge, flipping that coordinate
+when traversing the edge, and take a connected component. Each shortest
+cycle upstairs projects to a closed nonbacktracking walk. A walk of length
+at most the base girth would have to be a simple cycle, whose flips cannot
+close, so the girth increases. The starting graph and these lifts have no
+bridges, since lifts of cycles are unions of cycles covering their edges.
+The bridgeless sequence gives a positive rate off the origin (already at
+$y=1$ each value is a positive integer). Interleaving gives nonexistence
+without the qualification. In particular we read the conjecture on the
+axes with the authors' explicit no-bridge hypothesis.
+
+Together with [the nonnegative-parameter analysis](tutte.md), this would
+give the full positive quadrant, including the stated axes. The proposed
+extension for $x\lt1$ depends on the signed arguments above. A detailed
+review should concentrate on the terminal partition inversion in Section 3,
+the nested marked graphs in Section 4 and the order of limits in Section 6.
+The earlier [audit](AUDIT.md) concerns Worker 12's range only. Its checker
+does not validate these new steps. For priority and the exact scope see
+[the issue record](https://github.com/1337isnot1337/solved-conjectures/issues/1937).
+
