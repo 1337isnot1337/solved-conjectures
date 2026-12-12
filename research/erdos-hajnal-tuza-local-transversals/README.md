@@ -11,6 +11,7 @@ conditional construction obstruction as an answer.
 
 | Note | What it rules out |
 |---|---|
+| [Four subfamilies](FOUR-SUBFAMILIES.md) | Four subfamilies of large transversal number in which every choice of one edge from each has a common point. The bound also controls pair intersections after prescribed deletions. |
 | [Repeated traces](MULTIPLICITY.md) and [the asymptotic bound](COVER.md) | A sequence approaching the unrestricted upper coefficient 1/5. The written candidate proves a strict asymptotic gap, without an explicit constant. |
 | [Disjoint omissions](DISJOINT-OMISSIONS.md) | Any improvement on the classical threshold with a sufficiently dense core, even allowing arbitrary shared padding. [Sources and checks for the two bounds](GAP-AUDIT.md) |
 | [Near-threshold petals](NEAR-THRESHOLD-PETALS.md) | A minimum pair without the required large, almost-disjoint exterior witnesses. |
