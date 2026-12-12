@@ -15,7 +15,7 @@ Following [Zhu, Section 2](https://arxiv.org/abs/2402.10025), start with a set o
 
 Add one all-zero row and interpret the labels in a coordinate of half-length $`a`$ modulo $`2a+1`$. Each pair now has some coordinate with difference $`\pm1`$ modulo its cycle length. Colour the pair by any such coordinate. An odd closed walk of length less than $`2a+1`$ cannot map to that cycle, since its signed steps would have to sum to zero. This gives the Ramsey lower bound and, for equal lengths, an independent set in a strong power of the cycle complement.
 
-The [general limit on a single-coordinate expansion](fixed-dimension.md) says that the shortest output half-length is at most $`n+O_d(\sqrt n)`$ for a fixed number $`d`$ of outputs. In particular, increasing every half-length by a fixed factor greater than one requires at least $`(1/3-o(1))\log_2 n`$ outputs. This uses only the pair and endpoint conditions above, with all columns free.
+The [general limit on a single-coordinate expansion](fixed-dimension.md) says that the shortest output half-length is at most $`n+O_d(\sqrt n)`$ for a fixed number $`d`$ of outputs. In particular, increasing every half-length by a fixed factor greater than one requires at least $`(1/3-o(1))\log_2 n`$ outputs. This uses only the pair and endpoint conditions above, with all columns free. Conversely, a [four-output construction](four-outputs.md) increases the shortest half-length by four using just three additional coordinates, for every odd $`n\ge9`$.
 
 ## The simultaneous shift
 
