@@ -4,6 +4,8 @@ Research checkpoint for [#155](https://github.com/1337isnot1337/solved-conjectur
 
 The [earlier large-order result](../../results/wild-number-complete-graphs/) and [NOELOO6's subsequent work](https://github.com/NOELOO6/wild-number/tree/94729409d8ef452d4998e4e6e83ae3c95839bf37) leave this order open. I use the latter's [two-block cut reduction](https://github.com/NOELOO6/wild-number/blob/94729409d8ef452d4998e4e6e83ae3c95839bf37/cases/k15/endgame/README.md), [first-triple setup](https://github.com/NOELOO6/wild-number/blob/94729409d8ef452d4998e4e6e83ae3c95839bf37/cases/k15/first-triple.md) and [count by halves](https://github.com/NOELOO6/wild-number/blob/94729409d8ef452d4998e4e6e83ae3c95839bf37/cases/k15/half-splits.md). The step here is to combine **all five choices of the first triple** with weights determined by their degrees.
 
+[Conditional overlap bounds](conditional-overlap.md) constrain the joint blocking counts for two disjoint outside triples, including repeated closures. This is a separate test of proposed counting data.
+
 ## The test
 
 In a proper 15-colouring of $K_{15}$ each colour consists of seven edges, since the 105 edges exhaust the 15 capacities. Each vertex misses one colour and each colour misses one vertex. Complete the matchings by pairing each missed vertex with an added root in its missing colour. Call a set closed if some completed matching pairs all its points within it.
