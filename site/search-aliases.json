@@ -14,7 +14,7 @@
   "erdos-584-strong-c6": ["Erdős Problem 584", "Erdos 584", "Duke Erdos Rodl", "strongly C6-connected", "cycle-connected subgraphs", "internal four-cycles", "matrix lifts", "short common cycles"],
   "erdos-361": ["Erdős Problem 361", "Erdos 361", "Matijasevick", "forbidden subset sums", "least nondivisor", "2611.17205"],
   "erdos-1095-uniform-lcm": ["Erdős Problem 1095", "Erdos 1095", "A003458", "Ecklund", "Erdős–Selfridge function", "binomial coefficients", "least common multiple"],
-  "erdos-23-vega": ["Erdős Problem 23", "Erdos 23", "Vega graphs", "triangle-free Max Cut", "bipartization", "LPR 2002.01498"],
+  "erdos-23-vega": ["Erdős Problem 23", "Erdos 23", "Vega graphs", "three-colourable triangle-free graphs", "3-colorable", "tripartite", "triangle-free Max Cut", "bipartization", "LPR 2002.01498"],
   "soukup-complementary-graph-product": ["Lajos Soukup", "Daniel T. Soukup", "Hedetniemi", "arXiv:2610.08027", "Problem 1.4", "complementary graphs", "Countryman line", "finite order dimension", "Boolean combinations of permutation graphs", "Boolean order representations", "Galvin–Shelah four colors", "Aronszajn grid", "well-order threshold", "monochromatic induced matching", "chain graph cover", "semi-open coloring axiom", "SOCA", "bounded proper forcing axiom"],
   "bourin-crossed-heinz": ["Bourin Question 4", "arXiv:0805.1954", "crossed-Heinz inequality", "common scalar shifts", "Ky Fan deficits", "bounded input rank", "gap-independent finite witness"],
   "lambie-hanson-uhrik-disjoint-type-guessing": ["Lambie-Hanson", "Uhrik", "Uhrík", "Question 6.1", "arXiv:2312.01828", "disjoint type guessing", "ladder systems", "bounded depth", "tail-coordinate guessing", "mixed orientations", "role exchange"],

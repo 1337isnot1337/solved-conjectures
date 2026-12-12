@@ -1,9 +1,20 @@
 # Erdős's triangle-free bipartization conjecture
 
-**Partial theorem.** The sharp weighted $`N^2/25`$ bound holds on every Vega template and all homomorphic preimages, for all template orders and arbitrary nonnegative vertex weights. For total mass one and edge mass at most $`4/25`$, the uniform bound is $`399/10000`$.
+**Partial results.** The sharp weighted $`N^2/25`$ deletion bound holds on each of the following classes. Here $N$ denotes total vertex mass and edges have product weights. The unrestricted [Erdős Problem 23](https://www.erdosproblems.com/23) remains open. Neither result is counted as a solution of that conjecture. No Lean formalization or external refereeing.
+
+## Three-colourable graphs
+
+Every properly three-colourable triangle-free graph satisfies the bound, with no assumptions on the sizes of the colour classes or the degrees between them. A balanced five-cycle attains equality. The proof uses a finite certificate with exact arithmetic and has author checks only.
+
+- [Proof of the three-colour theorem](THREE-COLOURS.md)
+- [Switching estimates](THREE-COLOUR-IMBALANCE-MOMENTS.md)
+- [Sources and checks](THREE-COLOUR-AUDIT.md)
+- [Standalone verifier](check_three_colours.py) and [certificate](three_colours.json)
+
+## Vega templates
+
+The bound holds on every Vega template and all homomorphic preimages, for all template orders and arbitrary nonnegative vertex weights. For total mass one and edge mass at most $`4/25`$, the uniform bound is $`399/10000`$.
 
 - [Written proof](PROOF.md)
-- [Independent review and sources](REVIEW.md)
+- [Independent AI review and sources for the Vega theorem](REVIEW.md)
 - [Exact rational arithmetic checks](verify.py)
-
-The unrestricted [Erdős Problem 23](https://www.erdosproblems.com/23) remains open. This is not counted as a solved conjecture. Independent AI written-proof review; no Lean formalization or external refereeing.
