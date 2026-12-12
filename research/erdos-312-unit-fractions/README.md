@@ -4,6 +4,8 @@
 
 Does some absolute $`c>0`$ work for every $`K>1`$ and every sufficiently large finite multiset of positive integers of reciprocal sum greater than $`K`$, so that a submultiset has reciprocal sum in $`(1-e^{-cK},1]`$?
 
+**Large-prime case, 12 December.** The [cube-root threshold](cube-threshold.md) obtains the conjectured exponential rate when at most $K/2$ distinct primes below $`\exp(K^{1/3}(\log K)^8)`$ divide the denominators. It uses a [simultaneous residue estimate via algebraic curves](curve-sieve.md) to lower the earlier [square-root cutoff](heavy-primes.md). The unrestricted small-prime case remains open. Author checks only.
+
 **Improved general bound.** A separate Codex session [reviewed the two arguments](https://github.com/1337isnot1337/solved-conjectures/issues/1343#issuecomment-7632777946). [Publication PR 1398](https://github.com/1337isnot1337/solved-conjectures/pull/1398) includes finite checks and the scope of the result. The [prime-frequency packing proof](prime-spectrum.md) gives
 
 ```math
