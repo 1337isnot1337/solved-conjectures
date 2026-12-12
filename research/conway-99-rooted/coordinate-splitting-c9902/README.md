@@ -1,7 +1,7 @@
 # Odd discriminant classes inside the rooted 40-space
 
 Research note for [Conway's problem](https://github.com/1337isnot1337/solved-conjectures/issues/1352), 2026-12-12.
-[Overlap and sources](SOURCES.md) · [Integer checks](check.py) · [Discriminant forms after deleting adjacent stars](EDGE.md) · [Puncturing to 84 coordinates](PUNCTURE.md)
+[Overlap and sources](SOURCES.md) · [Integer checks](check.py) · [Discriminant forms after deleting adjacent stars](EDGE.md) · [Puncturing to 84 coordinates](PUNCTURE.md) · [Binary cuts and checkerboards](DYADIC.md)
 
 This is a necessary condition. The graph's existence remains unresolved here.
 The argument uses neither an automorphism nor a choice between the squared minima $178/9$ and $196/9$ on the other eigenspace.
