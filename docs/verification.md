@@ -244,7 +244,7 @@ Run `python3 results/planar-subtraction-games/check_planar_game.py` to verify th
 
 ## Cameron–Clow path-perfectness with a forbidden path and three isolates
 
-Read the [cut criterion](../results/cameron-clow-path-perfect-cut/TRACEABILITY-CUT.md), [forced forest](../results/cameron-clow-path-perfect-cut/OMISSION-FOREST.md) and [ten-color theorem](../results/cameron-clow-path-perfect-cut/TEN-COLORS.md). The [finite checks](../results/cameron-clow-path-perfect-cut/AUDIT.md#reproduction) test the crossing detours and the two final partition counts. They leave the unrestricted classification open.
+Read the [cut criterion](../results/cameron-clow-path-perfect-cut/TRACEABILITY-CUT.md), [forced forest](../results/cameron-clow-path-perfect-cut/OMISSION-FOREST.md) and [ten-color theorem](../results/cameron-clow-path-perfect-cut/TEN-COLORS.md). Check the one- and two-chain recolorings separately in the [unrestricted leaf bound](../results/cameron-clow-path-perfect-cut/OMISSION-PATHS.md). The [finite checks](../results/cameron-clow-path-perfect-cut/AUDIT.md#reproduction) test the crossing detours and the two final partition counts. They leave the unrestricted classification open.
 
 ```sh
 python3 -I -O -B results/cameron-clow-path-perfect-cut/verify.py

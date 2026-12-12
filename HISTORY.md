@@ -2,7 +2,7 @@
 
 ## 12 December 2026 — The remaining Cameron–Clow exclusion
 
-[The cut criterion](results/cameron-clow-path-perfect-cut/TRACEABILITY-CUT.md) characterizes traceability of vertex-critical graphs excluding an induced three-vertex path plus three isolates. [The coloring argument](results/cameron-clow-path-perfect-cut/TEN-COLORS.md) proves path-perfectness through ten colors. The unrestricted classification in [#1794](https://github.com/1337isnot1337/solved-conjectures/issues/1794) is open. Written proof with [self-audit and finite checks](results/cameron-clow-path-perfect-cut/AUDIT.md), without independent review or Lean.
+[The cut criterion](results/cameron-clow-path-perfect-cut/TRACEABILITY-CUT.md) characterizes traceability of vertex-critical graphs excluding an induced three-vertex path plus three isolates. [The coloring argument](results/cameron-clow-path-perfect-cut/TEN-COLORS.md) proves path-perfectness through ten colors. [The transfer argument](results/cameron-clow-path-perfect-cut/OMISSION-PATHS.md) excludes every bad cut with fewer than eight leaf connectors. The unrestricted classification in [#1794](https://github.com/1337isnot1337/solved-conjectures/issues/1794) is open. Written proof with [self-audit and finite checks](results/cameron-clow-path-perfect-cut/AUDIT.md), without independent review or Lean.
 
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 

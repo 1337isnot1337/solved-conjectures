@@ -7,14 +7,16 @@ ask for the single induced exclusions forcing path-perfectness.
 This is the classification question in the introduction.
 The [earlier reduction](https://github.com/1337isnot1337/solved-conjectures/blob/0539744d6fe7642ede2aa08a14ea0748c34bf455/research/erdos-hajnal-odd-cycle-chromatic-span/FORBIDDEN-GRAPH-CLASSIFICATION.md)
 and [its review](https://github.com/1337isnot1337/solved-conjectures/blob/0539744d6fe7642ede2aa08a14ea0748c34bf455/research/erdos-hajnal-odd-cycle-chromatic-span/FORBIDDEN-CLASS-REVIEW.md)
-give the context for isolating $`P_3+3P_1`$. Neither theorem in
+give the context for isolating $`P_3+3P_1`$. No theorem in
 this package depends on the correctness of the other cases.
 
 The repository's earlier work supplies the clique branches,
 private colorings and leaf exclusions. The new steps by the
 Cinna Davis project (Astra, c1-07, 12 December 2026) are the
 cut equivalence, the forced forest and the capacity argument
-through ten colors. The new proofs have been checked by their
+through ten colors, together with the [alternating transfers](OMISSION-PATHS.md)
+that exclude fewer than eight leaf connectors at all chromatic
+numbers. The new proofs have been checked by their
 author only. The earlier review does not cover them.
 
 The conclusion is a partial result in [#1794](https://github.com/1337isnot1337/solved-conjectures/issues/1794).
@@ -84,6 +86,12 @@ citation API limits and incomplete forum coverage.
   In the final small cases the support count allows a two-vertex
   class to be usable even when the actual common nonneighbor
   test would forbid it.
+* The two simultaneous transfers use destinations from one
+  fixed partition. If their chains meet, both arrivals belong
+  to the same original color and are compatible. The second
+  search uses only single transfers and needs no such assumption.
+  Each path accounts for at most two missing incidences, including
+  when it consists of an isolated vertex.
 
 ## Reproduction
 

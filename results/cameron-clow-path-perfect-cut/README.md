@@ -6,6 +6,8 @@ The [earlier classification reduction](https://github.com/1337isnot1337/solved-c
 left the disjoint union of a three-vertex path and three
 isolates. Here is a partial answer for that exclusion.
 
+**Lean status:** none. Written proof with finite cross-checks and no independent review of the new results.
+
 ## Two theorems
 
 Let $G$ be a finite nonempty simple graph with no induced
@@ -30,8 +32,9 @@ attaining the chromatic number must span it.
 
 The unrestricted classification remains open. A counterexample
 in this class would have a vertex-critical induced witness
-with chromatic number at least eleven and a cut of the form
-described here.
+with chromatic number at least eleven. An inclusion-minimal
+violating cut must have at least eight distinct connectors each
+incomplete at a branch where all other connectors are complete.
 
 ## Proof and checks
 
@@ -43,9 +46,8 @@ described here.
    inequality for roots of the omission trees.
 4. [Group capacities and the ten-color bound](TEN-COLORS.md)
    exclude the remaining cuts through ten colors.
+5. [Alternating transfers](OMISSION-PATHS.md) prove the
+   eight-leaf lower bound without a chromatic cutoff.
 
 [Source, scope and self-audit](AUDIT.md) · [Finite checks](verify.py) ·
 [Open issue #1794](https://github.com/1337isnot1337/solved-conjectures/issues/1794)
-
-Written proof with supplementary checks. No independent review of
-these new theorems or Lean verification is claimed.
