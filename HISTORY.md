@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Exclude multiplicities of plateaued APN maps
+
+Added [partial results on Mihaila–Thornburgh 8.2](results/plateaued-apn-exclude-multiplicities/). The proofs describe the set of extremal offsets, use symmetries to bound the minimum and locate all small counts for large quadratic maps in a low-dimensional subspace. The general minimum remains open.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
