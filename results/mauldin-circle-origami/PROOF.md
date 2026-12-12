@@ -7,7 +7,7 @@
 **The answer is yes.** We can take $`G`$ to be a countable union of compact sets, with the following stronger properties.
 
 1. Every positive finite Cartesian power of the **field** $`\mathbb Q(G)`$ has Hausdorff dimension zero.
-2. Every countable cover of $`G`$ has a member of lower box dimension one.
+2. Every countable cover of $`G`$ has a member $`E`$ for which $`E\cap G`$ has lower box dimension one.
 3. Every countable cover of either the ordinary ring $`\mathbb Z[G]`$ or the origami ring $`R(G)`$ has a member of lower box dimension two.
 
 Use bounded covering sets in the definition of box dimension. For unbounded sets the assertions mean that a member contains a bounded subset of the stated dimension. Covering sets need no measurability. Write $`N(E,r)`$ for the least number of closed radius-$`r`$ balls covering $`E`$. The lower box dimension is the lower limit of $`\log N(E,r)/\log(1/r)`$ as $`r`$ decreases to zero.

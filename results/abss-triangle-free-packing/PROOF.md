@@ -79,7 +79,7 @@ A nonzero retained weight is at least one, so $0\le g(w)\le w$ on the retained v
 \mathbb E g(w^{\prime}_{xi})\ge g(w_{xi})-\frac{2\theta}{\log K} w_{xi}h_{xi}.
 ```
 
-On survival, scaling up the argument of $g$ by $1/P_{xi}$ increases its value to at most $g(w_{xi})/P_{xi}$, including when the cutoff applies. Thus if the cell is also required to retain its row **or** its label, the expected potential, counted as zero on that removal, is at least
+On survival, the potential after scaling by $1/P_{xi}$ is at most $g(w_{xi})/P_{xi}$ because $g(w)/w$ decreases for positive $w$. If the cutoff applies, the new potential is zero and the bound still holds. Thus if the cell is also required to retain its row **or** its label, the expected potential, counted as zero on that removal, is at least
 
 ```math
 (1-\theta)g(w_{xi})-\frac{2\theta}{\log K} w_{xi}h_{xi}

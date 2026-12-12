@@ -12,7 +12,7 @@ Assume to the contrary that for some fixed $`r+s=h\ge2`$ there are sets $`A`$ wi
 For each choice of input blocks $`i_1,\ldots,i_h`$ and output block $`j`$ realized by a signed sum of marks, impose the equation
 ```math
  \sum_{\nu=1}^h \epsilon_\nu x_{i_\nu}-x_j
-  =\frac{u_j-\sum_{\nu=1}^h\epsilon_\nu u_{i_\nu}}{d},
+  =\frac{\sum_{\nu=1}^h\epsilon_\nu u_{i_\nu}-u_j}{d},
 ```
 with the first $`r`$ signs positive and the rest negative. The right hand side is an integer of magnitude at most $`(h+1)n^h`$ by using the actual within-block indices. The system is consistent by taking $`x_i=u_i/d`$. It has a real solution with $`|x_i|=O_{b,h}(n^h)`$. Indeed there are only finitely many coefficient matrices. Set nonpivot variables to zero and solve on an invertible minor of full rank, using zero for the rank-zero system.
 

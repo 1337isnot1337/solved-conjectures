@@ -58,7 +58,17 @@ At order $`h+1=q+4`$, each
 
 would require exactly five words and all markers but one. If the omitted marker is $`qv`$, then the five labels sum to $`v`$ modulo 900. The first finite fact gives the precise repeated pattern and equality of the label sum to $`v`$ over the integers. Hence the five word values sum to $`23^s-1`$. The base-23 argument in Section 1 of the elementary proof forces equality of the two words of the repeated type. This rules out the representation.
 
-No smaller order than $`h`$ is cofinite either. At order below $`q`$ a multiple of $`q`$ can only use markers. At order $`q`$ a number congruent to 1 modulo $`q`$ needs exactly one word and omits one marker. For such a number $`n`$, the residue of $`(n-1)/q-C`$ must be among at most $`10\cdot24`$ possibilities, since the omitted value has only 24 possible residues modulo 900. At orders $`q+1`$ and $`q+2`$ take $`n`$ congruent to 1 and 2 modulo $`q`$, respectively. All markers must then occur, and the analogous quotient after subtracting the number of words and dividing by $`q`$ has at most 10 or 55 possible residues. In each case entire progressions are missed.
+No smaller order than $`h`$ is cofinite either. At order below $`q`$ a multiple of $`q`$ can only use markers. At order $`q`$ a number congruent to 1 modulo $`q`$ needs exactly one word and omits one marker. For such a number $`n`$, the residue of $`(n-1)/q-C`$ must be among at most $`10\cdot24`$ possibilities, since the omitted value has only 24 possible residues modulo 900. Thus infinitely many targets are missed at each of these orders.
+
+For the two remaining orders write $`r=q+k-1`$ with $`k=2`$ or $`3`$. Choose arbitrarily large positive integers $`N\equiv3\pmod{23}`$ and consider
+
+```math
+n=k+q\big(C-(5-k)u_2+900N\big).
+```
+
+The number of words would be $`k`$ modulo $`q`$. Since $`r\lt q+k`$, exactly $`k`$ words and all but one marker must occur. If the missing marker is $`qv`$, the word labels together with $`5-k`$ additional copies of $`u_2`$ sum to $`v`$ modulo 900. By the first finite fact these five labels form a pattern with exactly one repeated index, occurring twice. This rules out $`k=2`$, which would require three copies.
+
+For $`k=3`$ the repeated index must be 2. The actual word types are therefore 3, 6 and 7. The five labels sum to $`v`$ as an integer, since none of the added marker values can match. Thus the three word values must sum to $`N`$. Their units digits have sum at most $`6+8+8=22`$ and cannot sum to 3, since each of the last two digits must then be 0 or 1 and the first must be 0. This excludes every such $`N`$.
 
 ## Coverage at every remaining order
 

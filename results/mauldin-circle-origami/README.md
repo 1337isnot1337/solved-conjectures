@@ -1,6 +1,6 @@
 # Mauldin’s circle subgroup problem
 
-**Yes.** There is a subgroup of the unit circle for which every countable cover has a member of lower box dimension one, yet the entire field it generates has Hausdorff dimension zero. This answers [R. Daniel Mauldin, Problem 4.8](https://sites.math.unt.edu/~mauldin/papers/no153.pdf#page=6).
+**Yes.** There is a subgroup of the unit circle for which every countable cover has a member whose intersection with the subgroup has lower box dimension one, yet the entire field it generates has Hausdorff dimension zero. This answers [R. Daniel Mauldin, Problem 4.8](https://sites.math.unt.edu/~mauldin/papers/no153.pdf#page=6).
 
 The [proof](PROOF.md) builds a compact set of angles. At each stage there are more labels than points in the tuples under consideration. The branch belonging to a chosen label can expand while the others stay put. Every tuple misses at least one label, which gives it a very fine, cheap cover. At the same time every open piece of the compact set has many points at every sufficiently fine resolution.
 
