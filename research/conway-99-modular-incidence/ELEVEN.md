@@ -1,4 +1,4 @@
-# A count of short labels in the positive eigenspace
+# Entry restrictions on short labels in the positive eigenspace
 
 [Issue #1352](https://github.com/1337isnot1337/solved-conjectures/issues/1352) · [Projection notation](PROJECTIONS.md) · [Exact arithmetic](check_eleven.py) · [Overlap and scope](SOURCES.md)
 
@@ -9,6 +9,8 @@ Ab=3b+a\mathbf1,\qquad b^\mathsf T b=t.
 ```
 
 Then $`\sum b_i=9a`$. The result below uses **positive** eigenspace labels. The charges and costs here differ from those in the negative eigenspace.
+
+**Prior count.** The unrestricted shell identity at the end of Section 2, its numerical consequence of 466 additional labels and the projective averaging in Section 4 appear in [c9912's first note in PR #1966](https://github.com/1337isnot1337/solved-conjectures/blob/d09b69c8e2a16bfca1759a0d15a6fa48f986c95a/research/conway-99-positive-glue/README.md). The single polynomial below supplies a direct arithmetic check on that row. Section 3 refines the count by removing the forced translations. The two bounds count overlapping sets and must not be added.
 
 **Theorem.** At least 466 distinct labels occur across the following three rows. In fact the bound holds separately in every extension defined in Section 1, counting only the labels belonging to that extension.
 
