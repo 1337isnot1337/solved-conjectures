@@ -1,0 +1,36 @@
+run 0 unsat
+['arith', 'farkas', '1', '191/106', '191/106', '191/106', '191/106', '244/53', '297/106', '297/106', '297/106', '297/106', '297/106', '297/106', '297/106', '297/106', '297/106'] th-lemma(unit-resolution(lemma(unit-resolution(unit-resolution(lemma(th-lemma(asserted(A16 >=
+                                        0),
+                                        mp(asserted(A29 +
+                                        A15 <=
+                                        A13 + A31),
+                                        trans(monotonicity(rewrite(A29 +
+                                        A15 ==
+                                        A15 + A29),
+                                 
+Counter({'unit-resolution': 3012, 'th-lemma': 1236, 'lemma': 995, 'rewrite': 494, 'trans': 321, 'monotonicity': 290, 'hypothesis': 181, 'mp': 135, 'asserted': 99, 'not-or-elim': 25}) 9416
+run 1 unsat
+['arith', 'farkas', '1', '691/300', '1', '2', '2', '2', '1', '1', '1', '1', '1', '2', '1', '1', '1', '1', '1', '1'] th-lemma(asserted(A16 >= 0),
+         asserted(x >= 0),
+         mp(asserted(A16 + A2 <= A0 + A18),
+            trans(monotonicity(rewrite(A16 + A2 == A2 + A16),
+                               (A16 + A2 <= A0 + A18) ==
+                               (A2 + A16 <= A0 + A18)),
+                  rewrite((A2 + A16 <= A0 + A18) ==
+                          (A0 + -1*A2 + -1*A16 + A18 >= 0)),
+                  (A16 + A2 <= A0 + A18) ==
+                  (A0 + -1*A2 + -1*A16 + A18 >= 0)),
+            A0 
+Counter({'rewrite': 242, 'trans': 155, 'monotonicity': 131, 'mp': 63, 'asserted': 61, 'th-lemma': 43, 'hypothesis': 37, 'unit-resolution': 34, 'lemma': 28, 'not-or-elim': 8}) 1556
+run 2 unsat
+['arith', 'farkas', '1', '1', '1', '1', '49/50', '1', '1', '1', '1', '1', '1', '1', '1', '1'] th-lemma(mp(asserted(A24 + A9 <= A8 + A25),
+            trans(monotonicity(rewrite(A24 + A9 == A9 + A24),
+                               (A24 + A9 <= A8 + A25) ==
+                               (A9 + A24 <= A8 + A25)),
+                  rewrite((A9 + A24 <= A8 + A25) ==
+                          (A8 + -1*A9 + -1*A24 + A25 >= 0)),
+                  (A24 + A9 <= A8 + A25) ==
+                  (A8 + -1*A9 + -1*A24 + A25 >= 0)),
+            A8 + -1*A9 + -1*A24 + A25 >= 0),
+         not-or-elim(mp(as
+Counter({'unit-resolution': 6703, 'th-lemma': 2900, 'lemma': 2335, 'rewrite': 646, 'monotonicity': 445, 'trans': 415, 'hypothesis': 287, 'mp': 207, 'asserted': 99, 'not-or-elim': 61}) 18825

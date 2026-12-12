@@ -1,0 +1,4 @@
+z3 initial path 210 unsat
+z3 initial disjoint 210 unsat
+z3 terminal path 210 unsat
+z3 terminal disjoint 210 unsat

@@ -1,0 +1,1 @@
+Orders 298 {(2, False, False): 42, (2, False, True): 4, (2, True, False): 9, (3, False, False): 164, (3, False, True): 13, (3, True, False): 66}

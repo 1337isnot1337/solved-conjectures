@@ -1,0 +1,13 @@
+### Lower bound and auxiliary conjecture, 12 December
+
+For $`r\ge4,\ k\ge3`$ take $`j=\lfloor(r-1)/k\rfloor`$, $`q=r-j`$ and
+```math
+ p=(\log n/n^{r-1})^{q/(kq-1)},\qquad t=np^{1/q}.
+```
+I obtain $`U_k(n,r)\gg p^{1-k}`$. For instance the three-input 4-uniform bound is $`n^{9/4}/(\log n)^{3/4}`$ up to constants. This improves on just a clique and random hosts when j is positive.
+
+Use a first host in which all edges have j fixed vertices, with independent random q-edges of probability $`c n^j p`$ in the link. This probability tends to zero since $`q(r-1)>j(kq-1)`$. In a second host group each of r disjoint vertex classes into b groups of size comparable to t, where b is a power of two comparable to $`n/t`$. Take the complete r-partite blocks indexed by evaluation words of degree below j at r distinct field elements over the field of order b. There are $`b^j`$ blocks with disjoint edge sets, hence order $`n^r p`$ edges. For j zero use one complete block. Use independent random hosts of density p for the remaining k−2 inputs. With high probability all systems admit trimming to the same positive constant times $`n^r p`$ edges, rounded down.
+
+The j fixed vertices force every nonempty common piece into a single block. There are at most $`n^{O(t)}`$ ways to choose this block, the images of the j vertices and maps on the block. For each choice there are $`O(t^q)`$ possible edges through the j positions. The hits are independent with mean in total at most $`O(t^q n^j p^{k-1})=O(t\log n)`$. A binomial upper tail and union bound give the claim.
+
+For the universal pattern needed in the upper bound, I have a [candidate solution of the related all-host Conjecture 6.2](https://github.com/1337isnot1337/solved-conjectures/issues/1731#issuecomment-7647875563). The general matching upper bound in #1721 remains open.

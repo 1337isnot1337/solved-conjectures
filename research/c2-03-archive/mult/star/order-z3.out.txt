@@ -1,0 +1,24 @@
+z3 4 1 6 4 unsat
+z3 4 2 9 6 unsat
+z3 4 3 4 4 unsat
+z3 4 12 13 12 unsat
+z3 4 13 14 12 unsat
+z3 4 23 13 12 unsat
+z3 4 123 21 24 unsat
+Total 4 80 74
+z3 5 1 8 5 unsat
+z3 5 2 15 10 unsat
+z3 5 3 16 10 unsat
+z3 5 4 5 5 unsat
+z3 5 12 19 20 unsat
+z3 5 13 32 30 unsat
+z3 5 14 23 20 unsat
+z3 5 23 34 30 unsat
+z3 5 24 35 30 unsat
+z3 5 34 21 20 unsat
+z3 5 123 42 60 unsat
+z3 5 124 43 60 unsat
+z3 5 134 47 60 unsat
+z3 5 234 48 60 unsat
+z3 5 1234 64 120 unsat
+Total 5 452 540

@@ -1,0 +1,1 @@
+Two fewer inputs 7663 {'first-greedy': 3063, 'first-last': 12, 'fixed': 2417, 'fixed-initial': 17, 'fixed-last': 11, 'fixed-prescribed': 38, 'second': 1460, 'second-large': 15, 'second-last': 11, 'second-pair': 10, 'second-prescribed': 32, 'seven': 526, 'seven-initial': 8, 'seven-last': 5, 'seven-prescribed': 38}

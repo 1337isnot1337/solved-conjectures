@@ -1,0 +1,4 @@
+cvc5 four 198 unsat
+cvc5 five 690 unsat
+cvc5 pair 60 unsat
+cvc5 singleton 180 unsat

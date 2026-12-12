@@ -1,0 +1,3 @@
+z3 moderate unsat
+z3 large unsat
+z3 small unsat

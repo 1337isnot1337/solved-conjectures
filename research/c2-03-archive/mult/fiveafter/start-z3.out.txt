@@ -1,0 +1,2 @@
+z3 disjoint 21 unsat
+z3 path 21 unsat

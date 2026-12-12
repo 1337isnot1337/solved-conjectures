@@ -1,0 +1,5 @@
+z3 180 unsat
+
+real	0m29.816s
+user	0m10.658s
+sys	0m0.069s

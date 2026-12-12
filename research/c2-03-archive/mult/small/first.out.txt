@@ -1,0 +1,9 @@
+k 2 {'no-later-position': 1, 'pivot': 2, 'fixed': 3}
+k 3 {'fixed': 8, 'pivot': 12}
+k 4 {'fixed': 40, 'pivot': 30}
+k 5 {'fixed': 192, 'pivot': 60}
+k 6 {'fixed': 819, 'pivot': 105}
+k 7 {'fixed': 3264, 'pivot': 168}
+k 8 {'fixed': 12618, 'pivot': 252}
+k 9 {'fixed': 48260, 'pivot': 360}
+Orders 11090 {('cycle', False): 261, ('cycle', True): 120, ('light', False): 7380, ('light', True): 2760, ('single', False): 449, ('single', True): 120}

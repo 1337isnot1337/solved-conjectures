@@ -1,0 +1,6 @@
+path 2981 17082 0.168574886
+path False {'restarts': 7, 'conflicts': 64, 'decisions': 94, 'propagations': 14693} 0.170622486
+pair 2981 17080 0.210569815
+pair False {'restarts': 0, 'conflicts': 2, 'decisions': 2, 'propagations': 2245} 0.210569815
+heavy 2981 17080 0.247840872
+heavy False {'restarts': 43, 'conflicts': 1363, 'decisions': 2169, 'propagations': 502396} 0.314157875

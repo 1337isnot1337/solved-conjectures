@@ -1,0 +1,3 @@
+cvc5.pythonic moderate unsat
+cvc5.pythonic large unsat
+cvc5.pythonic small unsat

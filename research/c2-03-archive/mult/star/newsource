@@ -1,0 +1,5 @@
+### Large products
+
+The [argument for all uniformities at large products](large.md) uses the Frankl–Katona intersection lemma as stated in [Bradač, Bucić and Sudakov, Proposition 6](https://people.math.ethz.ch/~sudakovb/sunflowers-turan-number.pdf#page=7). Our application allows a range of sizes. I checked the ordering when only one coordinate in the selected set has small full conditional support and when the last split is at the penultimate level. In extending a minimal safe set, one of its positions is specified freely. The stronger bound on the final position pays for the loss.
+
+Run `python3 large_check.py`. The [direct checks](large_check.py) verified 9,865 instances of the set selection conclusion on union-closed families with up to four points and 82,251 extension inequalities through uniformity 40. The script compared the estimates with the lower construction in the small-uniformity formula on 4,141 degree lists with specified n in uniformities three through seven. In 3,063 cases the new upper and lower bounds coincide at the level of the monomials. These are sample and arithmetic checks of a written proof.

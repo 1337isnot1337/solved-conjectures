@@ -1,0 +1,9 @@
+C2-03 mathematical scratch archive, 12 December 2026
+
+This is a preservation branch only. Do not merge it into main. It includes partial work, false leads, incomplete searches, and historical versions replaced by the written proofs. Some scripts rewrite scratch inputs. Run only on a disposable copy after reading their inputs. Documents ending in .md.txt are original working notes, with links relative to their former context. Timings, optimizer results, and exploratory assignments are not proof receipts.
+
+The active discoveries and source checks are under research/unavoidable-hypergraphs (#1815), research/generalized-stars (#1893), research/ulam-triple-decompositions (#1515 and #1721) and research/unavoidable-near-complete (#1848). The three current research questions are still open in full. See the handoff in the corresponding issues for the authoritative status.
+
+In mult/mid8 the adaptive bound supersedes the exploratory 15d/7 phase. The two live Boolean programs were skfree.py free and eqvalid.py both, with raw results in free1 and eqv. A value False here is the solver's satisfiability answer, so it rules out the encoded failure. The implication from the problem to the clauses needs separate checking. Python 3.14.6, python-sat 1.9.dev27, Z3 and cvc5 were used in these experiments. Other programs in that directory include abandoned trial rates. In particular skequals.py is superseded and should not be used for a proof.
+
+In mult/star, the programs extra.py, extra2.py and extra3.py extend mask.py and homo.py. Look for the line beginning with each mask before reading the satisfiability answer. No answer after such a line means an incomplete search. These do not settle uniformity six. Other mult directories and draft store earlier constructions, experiments, proofs and checks, some subsequently incorporated into the research and publication branches. Third-party papers and project administration data are excluded.

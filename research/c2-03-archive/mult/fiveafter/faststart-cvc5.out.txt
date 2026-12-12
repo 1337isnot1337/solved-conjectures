@@ -1,0 +1,2 @@
+cvc5 disjoint 21 unsat
+cvc5 path 21 unsat

@@ -1,0 +1,2 @@
+cvc5 terminal path 210 unsat
+cvc5 terminal disjoint 210 unsat

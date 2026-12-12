@@ -1,0 +1,6 @@
+0 120 illegal test 560 unsat
+0 120 excess rate 560 unsat
+120 140 illegal test 280 unsat
+120 140 excess rate 280 unsat
+140 200 illegal test 280 unsat
+140 200 excess rate 280 unsat

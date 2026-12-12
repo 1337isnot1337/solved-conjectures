@@ -1,0 +1,7 @@
+If no point is distinguished, take a trial pair by the two-position fact at D. Five points remain, and call an increment over the pair above J a failure.
+
+* With no failure use the two-position fact at $`1/3`$ to leave three. With at least three failures the pair together with three failures forms a five-set of weight above $`3J=6/7`$. Use its complementary pair instead. Every increment over this new pair is below $`1/7+U=J`$ since adding the pair to any singleton in the five-set costs less than $`1/7`$.
+* With exactly two failures keep the three passing points if their increments over their complement are at most $`1/3`$. Otherwise the pair, the failures and a point violating this last bound form a five-set of weight above $`2J+1/3>6/7`$. Again use its complementary pair.
+* With one failure, let F consist of the trial pair and the failing point. Among the remaining four, if one point can be fixed so the three others have increments at most $`1/3`$ over F and that point, we are done. Otherwise each has an outgoing arc at threshold $`1/3`$ given F. By the one-position fact $`w(F)\lt1/3`$. We now have exactly the hypotheses of the [terminal check](seven.md). This gives the required pair B and triple Y, possibly changing the trial pair.
+
+In every successful choice above take the first point of Y by the one-position fact at $`1/2`$.

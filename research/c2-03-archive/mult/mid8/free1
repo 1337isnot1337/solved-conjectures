@@ -1,0 +1,2 @@
+free 2981 17080 0.079998672
+free False {'restarts': 1943, 'conflicts': 96480, 'decisions': 165280, 'propagations': 27875664} 5.602457912

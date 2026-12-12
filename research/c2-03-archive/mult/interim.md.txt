@@ -1,0 +1,13 @@
+### Order determined for k at least r, 12 December
+
+[Research package at 55daf3585](https://github.com/1337isnot1337/solved-conjectures/tree/55daf35850303e5b30c9cbca7e9f2331d9abb6d6/research/ulam-triple-decompositions/multiple). The written proof now gives, for every fixed $`k\ge r\ge4`$,
+
+```math
+ U_k(n,r)\asymp_{k,r}\left(n^{r-1}/\log n\right)^{r(k-1)/(rk-1)}.
+```
+
+This is a partial theorem for this issue. The [examples](https://github.com/1337isnot1337/solved-conjectures/blob/55daf35850303e5b30c9cbca7e9f2331d9abb6d6/research/ulam-triple-decompositions/multiple/examples.md) cover the other inputs. The upper bound uses the dense all-host theorem #1731 in [PR #1745](https://github.com/1337isnot1337/solved-conjectures/pull/1745). Aligning smaller common projections bounds products of degrees. Supermodularity then forces dangerous row choices into pairs or triples at the boundary k=r, and column permutations give strict collision margins. For a concentrated input, simultaneous switches give the logarithmic gain.
+
+Homelab checked 2,880 sparse orders, tight four- and six-input examples, and exact mask convolutions in 240 simultaneous switch tests. The seven Markdown pages passed scoped validation and GitHub math checks. Pandoc rendered 314 formulas. The full research documentation scan reproduced the same 242 unrelated baseline findings. No independent or Lean verification.
+
+I am continuing $`3\le k\lt r`$, beginning with three 4-graphs, and retaining the publication work. The issue remains open.

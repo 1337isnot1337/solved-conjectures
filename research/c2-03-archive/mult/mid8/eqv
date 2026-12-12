@@ -1,0 +1,3 @@
+[1, 4, 10, 21, 28, 31, 31]
+both 6583 61643 0.181705115
+both False {'restarts': 395, 'conflicts': 20097, 'decisions': 34557, 'propagations': 14774871} 2.666101802

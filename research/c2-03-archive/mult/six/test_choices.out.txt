@@ -1,0 +1,1 @@
+Two fewer inputs 17814 {'first-greedy': 12680, 'first-large': 10, 'first-last': 94, 'second': 4245, 'second-large': 95, 'second-last': 80, 'second-pair': 57, 'second-prescribed': 553}

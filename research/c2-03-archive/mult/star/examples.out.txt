@@ -1,0 +1,3 @@
+Direct comparisons 4 108
+Direct comparisons 5 324
+Polynomial tests 124

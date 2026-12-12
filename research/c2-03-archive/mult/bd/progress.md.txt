@@ -1,0 +1,9 @@
+### Candidate proof, 12 December 08:06 UTC
+
+I have a written-proof plan that gives the full claimed order with constant factors, using the authors' suggested unions of generalized stars. I am checking and writing it out.
+
+Take an ordered uniform random edge X of a partite subgraph. For almost all edges, the logarithms of their conditional point probabilities increase under conditioning up to an additive constant, simultaneously over all subtuples. Adding a fixed quadratic correction to the logarithmic density ratios gives a supermodular function. Its increments control how many nodes at the same level of a branching tree can collide, even when their paths share a prefix. One order works on a constant proportion of the edges. Trimming prefixes and pruning the random tree keep a constant fraction of the branching factors.
+
+The key ordering step has total weight R = r−1. A large singleton permits greedy ordering. When all singletons are small, a position whose deletion leaves less than one unit of weight needs special treatment. Two such positions go last. With at most one, the other positions can be scheduled by their largest earlier conditional increment minus the corresponding prefix length. This controls all interval products of branching factors without a logarithmic loss.
+
+The upper bound uses the three obstructions from the source, namely a small clique, bounded components together with a small cover, and a random host. I will add the proof, supplemental tests and precise scope here before promotion. No independent or Lean verification.

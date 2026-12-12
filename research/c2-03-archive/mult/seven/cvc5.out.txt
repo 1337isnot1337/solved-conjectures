@@ -1,0 +1,2 @@
+cvc5 initial path 210 unsat
+cvc5 initial disjoint 210 unsat

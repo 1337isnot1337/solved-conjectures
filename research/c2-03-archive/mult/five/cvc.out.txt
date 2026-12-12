@@ -1,0 +1,7 @@
+Using Python 3.14.6 environment at: ./scratch/env
+Resolved 1 package in 896ms
+Downloading cvc5 (13.9MiB)
+ Downloaded cvc5
+Prepared 1 package in 892ms
+Installed 1 package in 2ms
+ + cvc5==1.5.0
