@@ -257,6 +257,10 @@ jobs:
           python3 results/erdos-general-position-pinned-distances/check_atomic_limits.py
           python3 results/erdos-general-position-pinned-distances/check_atomic_children.py
           python3 results/erdos-general-position-pinned-distances/check_radial_profiles.py
+      - name: Check the Erdős 761 orientation bounds
+        run: |
+          python3 results/erdos-761-orientations/checks/check-forbidden-colour-record.py
+          python3 results/erdos-761-orientations/recursive/check_covers.py
       - name: Check the shutout risk updates and Breaker strategy
         run: python3 results/cioba-savvas-shutout-number/verify.py
       - name: Check oriented spectrum nonconstancy witnesses

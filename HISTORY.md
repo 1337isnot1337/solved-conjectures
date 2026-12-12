@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Partial results on Erdős–Neumann-Lara
+
+The [orientation bounds](results/erdos-761-orientations/) improve the order estimate for every fixed palette and give near-linear growth for set-defined graphs. A sparse construction rules out bounding every common acyclic set via degeneracy alone. These written theorems leave the unrestricted problem open.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
