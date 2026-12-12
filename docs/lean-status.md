@@ -72,9 +72,9 @@ Complete for the global degree inequalities underlying Conjectures 3.2 and 3.3 o
 
 The all-rank theorem, its equality cases and its positive Hessian have a reviewed written proof. No Lean formalization is registered. [Statement and verification scope](research-results/dual-a-universal-cold-spots/README.md)
 
-## Gaussian cold spots of high-rank type-A root lattices
+## Gaussian cold spots of type-A root lattices
 
-The high-rank theorem, both dimension-independent endpoint intervals, the all-rank ordering of scalar levels, the one-outlier classification and the positive Hessian and paired-displacement estimates have internally reviewed written proofs and exact finite comparisons. These results have no Lean formalization. [All central levels](research-results/root-a-high-rank-cold-spots/ALL-CENTRAL.md) · [One-outlier theorem](research-results/root-a-high-rank-cold-spots/ONE-OUTLIER.md) · [Scope and checks](research-results/root-a-high-rank-cold-spots/README.md)
+The [all-rank proof](research-results/root-a-high-rank-cold-spots/CONTOUR.md) and its [complementary parameter range](research-results/root-a-high-rank-cold-spots/UNIVERSAL.md) are written arguments with rational checks and no independent review or Lean formalization. The earlier high-rank theorem, both dimension-independent endpoint intervals, the all-rank ordering of scalar levels, the one-outlier classification and the positive Hessian and paired-displacement estimates have internally reviewed written proofs and exact finite comparisons. These results have no Lean formalization. [All central levels](research-results/root-a-high-rank-cold-spots/ALL-CENTRAL.md) · [One-outlier theorem](research-results/root-a-high-rank-cold-spots/ONE-OUTLIER.md) · [Scope and checks](research-results/root-a-high-rank-cold-spots/README.md)
 
 ## Leech lattice cold-spot limit
 
