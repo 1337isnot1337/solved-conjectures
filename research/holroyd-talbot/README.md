@@ -4,6 +4,8 @@ Research note, 2026-11-24. See [issue #348](https://github.com/1337isnot1337/sol
 
 ## December continuation
 
+The [unanchored double-partition theorem](double-partitions.md) proves the maximum-star bound and strictness for all widths at least three, arbitrary part sizes, and arbitrary positive weights on the admitted ranks. Strictness holds at the boundary as well. The proof uses a [weighted bound for traces on an independent set](independent-traces.md). The [audit and source comparison](trace-review.md) records the scope, dependencies and [finite tests](check_double_partitions.py). The unrestricted graph problem remains open here.
+
 The [separator theorem](clique-trees.md) proves both sharp-range conclusions for graphs whose complements are chordal with all maximal cliques of equal size, and for graphs in which distinct maximal independent sets intersect in at most the tested rank. It gives a common allocation for eligible mixed levels and includes a more general component criterion. The [finite checks](check_clique_trees.py) exercise the counting steps.
 
 The private-clique note below records the November approach. Subsequent work includes [Peng on independent witnesses](https://doi.org/10.5281/zenodo.25019793) and [the theorem for ordinary coronas and well-covered chordal graphs](https://doi.org/10.5281/zenodo.25075310). Ordinary coronas are therefore no longer a separate open target. Chordality of the complement in the December result concerns a different graph.
