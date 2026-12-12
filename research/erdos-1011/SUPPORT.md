@@ -19,7 +19,7 @@ Omit the first term when $`g(r)=d`$. Here $`g(r)`$ is the minimum possible size 
 
 The two thresholds are bounded by $`\exp(r\log r+O(r\log\log r))`$ and $`\exp(2r\log r+O(r\log\log r))`$, respectively. Indeed $`h=\Theta(k^2\log k)`$ by [Tyomkyn and Uzzell, Remark 4.14, (16)](https://arxiv.org/pdf/1409.8665#page=17), and $`\binom ak\le(ea/k)^k`$. The [previous support count](PROOF.md#4-an-effective-constant-in-simonovitss-formula) used up to $`2^{g(r)}`$ vertices per side even before accounting for the size of the correction. These bounds concern the order from which the formulas apply. They do not bound the time to find the coefficients by the same expressions.
 
-The proof below also gives the seven-color formula for $`n\ge197953`$ in place of $`23+2^{24}`$, without determining the additive constant.
+The proof below also gives the seven-color formula for $`n\ge197919`$ in place of $`23+2^{24}`$, without determining the additive constant.
 
 ## 1. Records with expansion on independent sets
 
@@ -105,13 +105,13 @@ Only pairs of nonempty labels can be missing. Thus $`D_h\ge-J(J+h)`$. Since $`D_
 
 ## 5. Seven colors
 
-The [order-22 census argument](SEVEN.md) gives $`g(7)=23`$ and the option $`D_{23}\ge-276`$ by choosing a 72-edge graph for $`H`$. In every record of deletion size 23, removing a maximum independent subset of $`F`$ from the whole graph leaves chromatic number at least six. The remaining deletion has size $`23-\alpha`$, so $`23-\alpha\ge g(6)=12`$. Hence $`U\le385`$ and $`D_{23}\le385`$. With $`t=0`$, (1) gives at most
+The [order-22 census argument](SEVEN.md) gives $`g(7)=23`$ and the [89-vertex construction](LIFT.md) gives $`D_{23}\ge-259`$. Its deletion is minimum, so the neighborhood inequalities hold. In every record of deletion size 23, removing a maximum independent subset of $`F`$ from the whole graph leaves chromatic number at least six. The remaining deletion has size $`23-\alpha`$, so $`23-\alpha\ge g(6)=12`$. Hence $`U\le385`$ and $`D_{23}\le385`$. With $`t=0`$, (1) gives at most
 
 ```math
- 1+23+\binom{28}{5}+385+276=98965
+ 1+23+\binom{28}{5}+385+259=98948
 ```
 
-vertices per part. Thus from order $`23+2\cdot98965=197953`$ the optimum fits, and minimum deletions of at least 24 lose by the comparison in Section 3. This gives $`M_7(n)=T(n-23)+D_{23}`$ in that range. The exact correction and first valid order are still open here.
+vertices per part. Thus from order $`23+2\cdot98948=197919`$ the optimum fits, and minimum deletions of at least 24 lose by the comparison in Section 3. This gives $`M_7(n)=T(n-23)+D_{23}`$ in that range. The exact correction and first valid order are still open here.
 
 ## Credit and scope
 
