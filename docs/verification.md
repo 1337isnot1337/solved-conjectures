@@ -4,6 +4,21 @@ New to the repository? Complete the [setup and local smoke tests](setup.md) firs
 Run the result-specific commands below from the repository root; their additional
 dependencies and proof scope are separate from the site checks.
 
+## Verifying rainbow disjoint triangles
+
+The [proof](../results/erdos-tuza-rainbow-triangles/proof.md) uses exact computer assistance. Run Python 3 with assertions enabled and compile the six-point checker with C++17 and the Boost.Multiprecision headers. No numerical solver is required.
+
+```sh
+d=results/erdos-tuza-rainbow-triangles
+python3 "$d/connected_palette_orbits.py"
+python3 "$d/verify_star_leaf_A.py"
+python3 "$d/verify_five_palette_certificate.py"
+c++ -O2 -std=c++17 "$d/check_six.cpp" -o /tmp/check-erdos-tuza-six
+/tmp/check-erdos-tuza-six < "$d/six-weights.txt"
+```
+
+Expect four link-family orbits. The four-point minimum is 16. The five-point minimum is 72 for the original family and the penalty is 699,516 per triangle of one extra palette. The six-point checker covers 3,329,856 labeled roots and checks 3,901,025 extensions of their representatives. See the [verification receipt](../results/erdos-tuza-rainbow-triangles/audit.md#verification-receipt) for scope and counts.
+
 ## Duke–Erdős–Rödl’s strong six-cycle problem
 
 Run `python3 results/erdos-584-strong-c6/check.py` to verify the polynomial dimension inequalities and small examples for the row constraint, the signed-digit construction and character orthogonality. The [proof](../results/erdos-584-strong-c6/proof.md) is self-contained on the asymptotic estimates. See the [test scope and self-audit](../results/erdos-584-strong-c6/audit.md).
