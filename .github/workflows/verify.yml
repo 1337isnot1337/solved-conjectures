@@ -257,6 +257,13 @@ jobs:
           python3 results/erdos-general-position-pinned-distances/check_atomic_limits.py
           python3 results/erdos-general-position-pinned-distances/check_atomic_children.py
           python3 results/erdos-general-position-pinned-distances/check_radial_profiles.py
+      - name: Check the one-sided signed permanent theorem
+        run: |
+          python3 results/real-van-der-waerden-radius/limit/one_side.py
+          python3 results/real-van-der-waerden-radius/limit/check.py
+          python3 results/real-van-der-waerden-radius/limit/matching.py
+          python3 results/real-van-der-waerden-radius/verify_hall_bound.py
+          python3 results/real-van-der-waerden-radius/verify_signed_unit_ball.py
       - name: Check the shutout risk updates and Breaker strategy
         run: python3 results/cioba-savvas-shutout-number/verify.py
       - name: Check oriented spectrum nonconstancy witnesses

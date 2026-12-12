@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — The signed permanent with small row deviations
+
+The [one-sided theorem](results/real-van-der-waerden-radius/) gives the sharp limiting Frobenius radius one when the Euclidean deviations of all rows are uniformly small. It permits arbitrary rank and imposes no further bound on the column deviations. A [Gaussian estimate](results/real-van-der-waerden-radius/limit/phase.md) with a rational certificate supplies the lower bound. This is a partial result for Sinkhorn’s problem and Lavi’s limit conjecture. The unrestricted radius remains open. No independent review or Lean verification.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
