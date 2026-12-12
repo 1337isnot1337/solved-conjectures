@@ -12,6 +12,8 @@ For even $k\ge 6$, any counterexample to the full bound has at least $3k+1$ vert
 
 The original weak-coloring conjecture for an arbitrary even chromatic number of the one-intersection graph remains open. [Blázsik and Lemons, Conjecture 3.1](https://doi.org/10.1016/j.disc.2025.114810)
 
+The separate [counterexample to Problem 3.3](../gyarfas-one-intersection/) has minimum edge size four and odd one-intersection chromatic number. Conjecture 3.1 asks about even chromatic number.
+
 ## Proofs
 
 - [Rank growing with the number of colors](bounded-rank.md) and [the clique reduction](dense-blocks.md)
