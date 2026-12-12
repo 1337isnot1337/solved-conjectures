@@ -72,8 +72,7 @@ def eliminate(system, n):
     return pivots
 
 
-def completions(lines, k=14):
-    """The degree argument allows checks on other graphs with lambda=1, mu=2."""
+def pack_rows(lines, k):
     size = 1 + k * k // 2
     if not isinstance(lines, list) or len(lines) != size:
         raise ValueError("incorrect row count")
@@ -85,6 +84,13 @@ def completions(lines, k=14):
             rows.append(int(line[::-1], 2))
         else:
             raise ValueError("expected a binary row or null")
+    return rows
+
+
+def completions(lines, k=14):
+    """The degree argument allows checks on other graphs with lambda=1, mu=2."""
+    rows = pack_rows(lines, k)
+    size = len(rows)
     missing = [i for i, r in enumerate(rows) if r is None]
     known = [i for i, r in enumerate(rows) if r is not None]
     n = len(missing)

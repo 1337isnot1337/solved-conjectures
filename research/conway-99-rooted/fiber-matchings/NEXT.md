@@ -4,7 +4,7 @@
 
 **Research claim, 12 December 2026.** Consider 74 or more compatible full adjacency rows of a putative $`\mathrm{srg}(99,14,1,2)`$. For each missing vertex subtract its known neighbors from 14. Choose **any** vertex of minimum residual degree. If the input extends to a graph, this vertex has just one possible row compatible with the currently known rows, even before requiring the new row to extend further.
 
-Consequently a test for existence at 74 rows can proceed without branching. At each step enumerate the rows at the chosen vertex that are compatible with the known rows. Reject on zero **or more than one**. Otherwise append the unique row. Twelve successful steps suffice by the [86-row extension](BRIDGE.md). This proves conditional uniqueness again and isolates the missing implication. We do not know whether a compatible 74-row input always passes the test.
+Consequently a test for existence at 74 rows can proceed without branching. At each step enumerate the rows at the chosen vertex that are compatible with the known rows. Reject on zero **or more than one**. Otherwise append the unique row. Twelve successful steps suffice by the [86-row extension](BRIDGE.md). This proves conditional uniqueness again and isolates the missing implication. The [spectral version](SPECTRUM.md) needs a local candidate list at most once. We do not know whether a compatible 74-row input always passes the test.
 
 ## At most five unknown neighbors
 
