@@ -12,6 +12,10 @@ The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
 
+## 11–12 December 2026 — Exceptional integers in the Erdős–Szekeres binomial gcd problem
+
+[The exceptional-set bound](results/erdos-700-binomial-gcd/) saves a power over counting smooth numbers and supplies many small indices for the remaining inputs. The extensions give an arbitrary fixed cumulative loss in the digit test and attain any prescribed logarithmic power after boundedly many prime deletions. These unranked partial results leave the pointwise bound in #700(iii) open. The written proof has a self-audit and finite checks, without independent review or Lean verification.
+
 ## 11 December 2026 — Binary digit changes and expansion by 3-smooth numbers
 
 Proves an elementary lower bound of order $`m^{\log_2 3}`$ and an ineffective bound of order $`m^{2-\epsilon}`$ for every fixed $\epsilon\gt0$ for the total number of binary digit changes among the first $m$ powers of three. Both bounds hold uniformly after multiplication by an odd positive integer. The density-one theorem also gives $`n^{1-o(1)}`$ changes in the digits of $c^n$ in base $b$ for multiplicatively independent $b,c\ge2$, outside a set of exponents of natural density zero. The resulting gain in prefix density still tends to zero. [Partial result on Erdős #1146](results/erdos-1146-expansion/) · [Sources and checks](results/erdos-1146-expansion/AUDIT.md)

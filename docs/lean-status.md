@@ -16,6 +16,10 @@ The exact exception list has an independently reviewed written proof and exact i
 
 Independent AI review of a written proof. No Lean formalization is registered or claimed. [Proof and review](../results/erdos-23-vega/).
 
+## Erdős–Szekeres on the least binomial gcd
+
+The [exceptional-set, digit and divisor theorems](../results/erdos-700-binomial-gcd/) are written partial results with a [proof audit](../results/erdos-700-binomial-gcd/audit.md). There is no Lean formalization.
+
 ## Heinig’s Andrásfai bipartification conjecture
 
 The result has a written proof. No Lean formalization is registered. [Proof and review record](../results/heinig-andrasfai-bipartification/).
