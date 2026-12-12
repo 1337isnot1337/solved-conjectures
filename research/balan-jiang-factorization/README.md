@@ -2,6 +2,14 @@
 
 **Partial result.** See [issue 1513](https://github.com/1337isnot1337/solved-conjectures/issues/1513), based on [Oberwolfach Report 21/2024, p. 1174, Open Problem 11](https://ems.press/content/serial-article-files/49476#page=12).
 
+**12 December 2026, stronger written lower bound.** The [path construction](paths.md) and [sparse orthogonal products](mixing.md) give
+
+```math
+ C_n\ge c n/(\log n)^{35}
+```
+
+for all sufficiently large orders over both fields. This reduces the gap to the upper bound below to a power of the logarithm. [Scope, checks and limitations](paths-audit.md). The bounds still differ, and no full solution is claimed.
+
 **Written argument, 11 December 2026.** The worst cost ratio has exponent one, yet it is sublinear. Over both the real and complex fields, for every $`\varepsilon>0`$ and all sufficiently large $n$,
 
 ```math
