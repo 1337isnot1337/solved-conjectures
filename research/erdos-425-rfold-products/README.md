@@ -2,6 +2,8 @@
 
 Tracking issue: [#1163](https://github.com/1337isnot1337/solved-conjectures/issues/1163). Status: **open for higher orders**.
 
+**12 December 2026.** [Localization of the crossed graph](localization.md) gives the requested error exponent at every even order from four for linear triples admitting a controlled number of label sums and controlled difference multiplicities. It includes arbitrary restrictions of abelian group tables. The [finite checker](check_localization.py) tests the counting identities. No general labeling result is known here.
+
 **11 December 2026.** The [source update](sources.md) records an external proof package for triples. The [even-order reduction](even-reduction.md) confines any violation at even order at least four to a linear three-partite system. The [coset obstruction](coset-obstruction.md) excludes the quadratic-residue grid construction and a class of variants at order four. The remaining extremal bound is open. The notes below record the November argument.
 
 ## Question
@@ -19,7 +21,7 @@ Source: [Erdős problem 425](https://www.erdosproblems.com/425) ([Er68], [ErGr80
 - **Case $`r=2`$.** Erdős [Er68] proved $`\pi(n)+c_1n^{3/4}(\log n)^{-3/2}\le F(n)\le\pi(n)+c_2n^{3/4}(\log n)^{-3/2}`$.
 - **Pach's weaker condition.** Pach studies multiplicative $`k`$-Sidon sets, which only forbid $`a_1\cdots a_k=b_1\cdots b_k`$ when all $`2k`$ elements are distinct. For $`k=3`$ he proves an upper bound of $`\pi(n)+\pi(n/2)+n^{2/3}(\log n)^{2^{1/3}-1/3+o(1)}`$ and a lower bound of $`\pi(n)+\pi(n/2)+c\,n^{2/3}(\log n)^{-4/3}`$ ([arXiv:1801.08733](https://arxiv.org/abs/1801.08733); J. Number Theory 157 (2015)).
 - **Other related work.** Erdős–Sárközy–Sós (Europ. J. Combin. 16 (1995)) and Győri (Discrete Math. 165/166 (1997)) study a related square-product problem.
-- **Literature gap.** We found no work on Erdős's distinct-$`r`$-subset version itself.
+- **Literature gap.** For the overlapping-subset version the [later source update](sources.md) records an external triple proof. Orders four and above remain open here.
 
 ## Observations
 
