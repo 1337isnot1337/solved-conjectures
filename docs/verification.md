@@ -109,7 +109,15 @@ Read the [written proof](../results/heinig-andrasfai-bipartification/PROOF.md) f
 
 ## Transversals of maximum independent sets
 
-Run `python3 results/bollobas-erdos-tuza-maximum-sets/check.py` and `python3 results/bollobas-erdos-tuza-maximum-sets/check_graph.py` with Python 3.12. The first checks rational exponents and local graph rules. The second exhausts the maximum independent sets in a 52-vertex specialization and all five-vertex deletions. The [asymptotic proof](../results/bollobas-erdos-tuza-maximum-sets/iteration.md) is written. See the [scope and review](../results/bollobas-erdos-tuza-maximum-sets/audit.md) for the distinction between maximum and inclusion-maximal sets.
+With Python 3.12 and assertions enabled, run
+
+```sh
+python3 results/bollobas-erdos-tuza-maximum-sets/check.py
+python3 results/bollobas-erdos-tuza-maximum-sets/check_graph.py
+python3 results/bollobas-erdos-tuza-maximum-sets/check_buckets.py
+```
+
+The first checks rational exponents and local graph rules. The second exhausts the maximum independent sets in a 52-vertex specialization and all five-vertex deletions. The third checks the [new parameter schedule and small assignments](../results/bollobas-erdos-tuza-maximum-sets/progress.md). The [asymptotic proof](../results/bollobas-erdos-tuza-maximum-sets/buckets.md) is written. See the [scope and review](../results/bollobas-erdos-tuza-maximum-sets/audit.md) for the distinction between maximum and inclusion-maximal sets.
 
 ## Soukup’s complementary graph products
 

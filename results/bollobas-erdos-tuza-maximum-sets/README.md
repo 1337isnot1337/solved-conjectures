@@ -1,6 +1,6 @@
 # Hitting maximum independent sets
 
-**Partial result on the Bollobás–Erdős–Tuza conjecture.** For every fixed $a<3/5$, graphs of every sufficiently large order $n$ can have both
+**Partial result on the Bollobás–Erdős–Tuza conjecture.** For every fixed $a<2/3$, graphs of every sufficiently large order $n$ can have both
 
 ```math
  \alpha(G)\ge c_a n,\qquad h(G)\ge c_a n^a
@@ -12,8 +12,9 @@ The proof assigns each lost unit of the optimum to a different group of replacem
 
 1. [The three-layer construction](proof.md) gives the exponent $27/50$ and sets up the graph rules.
 2. [Two-label packing](packing.md) makes the bottom layer work uniformly against all allowed deletions.
-3. [Iteration with balanced evaluations](iteration.md) gives the full range of exponents above.
-4. [Sources, comparison, self-review and commands](audit.md) cover both proofs. [Parameter and local checks](check.py) and a [52-vertex graph test](check_graph.py) supplement the written argument.
+3. [Iteration with balanced evaluations](iteration.md) gives every exponent below $3/5$.
+4. [Several roles per bucket](buckets.md) uses one shared partition and separate permutations for its roles, giving the full range above. See the [review](progress.md) and [finite checks](check_buckets.py).
+5. [Sources, comparison, self-review and commands](audit.md) cover the preceding proofs. [Parameter and local checks](check.py) and a [52-vertex graph test](check_graph.py) supplement the written argument.
 
 This concerns **maximum-cardinality** independent sets. The family of all inclusion-maximal sets in [Erdős #611](https://www.erdosproblems.com/611) and preservation under [random sampling](https://github.com/1337isnot1337/solved-conjectures/issues/1452) give different problems.
 

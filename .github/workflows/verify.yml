@@ -30,6 +30,7 @@ jobs:
         run: |
           python3 results/bollobas-erdos-tuza-maximum-sets/check.py
           python3 results/bollobas-erdos-tuza-maximum-sets/check_graph.py
+          python3 results/bollobas-erdos-tuza-maximum-sets/check_buckets.py
       - name: Check Soukup equality relations on four-by-four shores
         run: python3 results/soukup-complementary-graph-product/verify_components.py
       - name: Check all Boolean decoders for three order comparisons

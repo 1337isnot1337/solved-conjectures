@@ -2,7 +2,7 @@
 
 ## 12 December 2026 — Hitting maximum independent sets
 
-A [layered construction](results/bollobas-erdos-tuza-maximum-sets/) gives linear independence number with minimum transversal size $`\Omega_a(n^a)`$ for every fixed $`a<3/5`$. The [iteration](results/bollobas-erdos-tuza-maximum-sets/iteration.md) uses balanced polynomial evaluations to go beyond the square-root examples at some fixed positive density. The Bollobás–Erdős–Tuza sublinearity question remains open. [Written proof and checks](results/bollobas-erdos-tuza-maximum-sets/audit.md), without independent review or Lean verification.
+A [layered construction](results/bollobas-erdos-tuza-maximum-sets/) gives linear independence number with minimum transversal size $`\Omega_a(n^a)`$ for every fixed $`a<2/3`$. The [new first layer](results/bollobas-erdos-tuza-maximum-sets/buckets.md) uses one partition with separately permuted roles to go beyond the square-root examples at some fixed positive density. The Bollobás–Erdős–Tuza sublinearity question remains open. [Written proof and checks](results/bollobas-erdos-tuza-maximum-sets/progress.md), without independent review or Lean verification.
 
 ## 11 December 2026 — Exact forbidden subset sums
 
