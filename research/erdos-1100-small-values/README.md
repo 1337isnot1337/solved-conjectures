@@ -49,6 +49,8 @@ For a strict order with $`k`$ positive integer weights $`w_i`$, choose a prime $
 
 These candidates were found by varying one weight at a time. For a fixed base vector, the score changes only at integer differences of its subset sums. The sweep counts unshifted edges that survive and edges that cross between the unshifted and shifted copies. It tests each positive unit interval at its midpoint. The resulting lower bounds leave the exact maxima open at these sizes.
 
+A [paired ternary construction analysis](TERNARY.md) bounds every additive refinement of that primary order below the golden-ratio growth rate.
+
 The seven-factor census finished with `Completed 214580603 chambers, maximum 21, maximum disjoint 38`. The finite results through seven primes are complete. The larger examples give lower bounds, and the asymptotic growth question remains open.
 
 ## Replay
