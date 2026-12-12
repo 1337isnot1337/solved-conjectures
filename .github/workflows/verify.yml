@@ -426,6 +426,7 @@ jobs:
         run: |
           python3 results/audenaert-norm-compression/check_completion.py
           python3 results/audenaert-norm-compression/check_mixed.py
+          python3 results/audenaert-norm-compression/check_stieltjes.py
           python3 results/audenaert-norm-compression/check_entropy.py
       - name: Verify the book-root and circulant classifications
         run: |

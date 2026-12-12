@@ -35,9 +35,15 @@ $`q\ge4`$ and a [double boundary integral](mixed.md) and
 For two block columns the [signed theorem](signed.md) proves the
 lower comparison for every $`1<p<2`$ whenever the gradient of
 $`\|C_p(T)\|_p^p/p`$ in the scalar table has a negative entry.
-It also handles several such columns with the sign pattern
-specified there. For two columns the full lower and upper
-inequalities at conjugate exponents are equivalent.
+For two columns the full lower and upper inequalities at
+conjugate exponents are equivalent.
+
+For any number of columns the [max-min theorem](opposite.md)
+gives the lower comparison when at most one column of the
+gradient has both entries strictly positive. The
+[Stieltjes formula](stieltjes.md) gives a shorter proof of
+the interpolation inequalities and controls the subtraction
+of a norm power at the maximizing block.
 
 ## Trace equality
 
@@ -51,13 +57,15 @@ of the power gap. The proof uses a
 
 - [Interval audit](interval-audit.md) and [exact interpolation checks](check_completion.py)
 - [Mixed-kernel and double boundary checks](check_mixed.py)
+- [Stieltjes density checks](check_stieltjes.py)
 - [Endpoint audit](audit.md) and [exact resolvent checks](check_entropy.py)
 - [Tracking issue and remaining exponents](https://github.com/1337isnot1337/solved-conjectures/issues/213)
 
-Use Python 3.12 with SymPy 1.14.0 for the third command.
+Use Python 3.12 with SymPy 1.14.0 for the fourth command.
 
 ```bash
 python3 check_completion.py
 python3 check_mixed.py
+python3 check_stieltjes.py
 python3 check_entropy.py
 ```
