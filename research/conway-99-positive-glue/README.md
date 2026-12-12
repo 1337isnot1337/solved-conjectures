@@ -12,6 +12,8 @@ Both signs count. In fact this lower bound applies inside each of a family of co
 
 See also the [reciprocal construction](TWIST.md). It recovers the 99 vertices from a short shell and relates the other short shell to independent sets of size 18.
 
+The [positive root restriction](ROOTS.md) excludes an integral scaled copy of A₃. In particular each completion used below has at most 140 roots.
+
 ## Completing the positive lattice at 7
 
 Let $`A`$ be the putative adjacency matrix, $`J`$ the all-ones matrix, $`\mathbf 1`$ the constant vector and $`e_i`$ the vertex basis. The equations $`A^2+A=12I+2J`$ and $`A\mathbf 1=14\mathbf 1`$, together with the trace, give multiplicities 54 and 44 at 3 and $`-4`$. Let
