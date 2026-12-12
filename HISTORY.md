@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Fast angular embedding in the Hamming cube
+
+The [binary embedding construction](results/fast-binary-embedding/) answers the fast finite-set question of Yi, Caramanis and Price for ordinary normalized Hamming distance. It uses $`O(\delta^{-2}\log N)`$ bits and nearly linear time in the input and output sizes, with arbitrary dimension and set size. The [audit](results/fast-binary-embedding/audit.md) distinguishes angular distance from shifted embeddings of Euclidean distance and records the finite arithmetic checks. Written proof with no independent review or Lean verification.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.

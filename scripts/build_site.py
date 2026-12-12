@@ -332,6 +332,7 @@ STATUS_LABEL_SLUGS = {
     "Gilmore's crossing–nesting conjecture": "gilmore-crossing-nesting",
     "Strict consecutive interlacing of type-D Eulerian polynomials": "chow-conjecture",
     "Currie's conjecture on complexity 2n+1 and critical exponent": "currie-conjecture-19",
+    "Fast binary embedding with ordinary Hamming distance": "fast-binary-embedding",
     "Németh–Seberry–Shu conjecture": "nemeth-seberry-shu",
     "Sonntag–Teichert conjecture": "sonntag-teichert",
     "Horňák–Woźniak conjecture": "hornak-wozniak",

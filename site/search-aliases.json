@@ -576,6 +576,7 @@
     "Cantor gap",
     "modulo one"
   ],
+  "fast-binary-embedding": ["Yi Caramanis Price", "fast binary embedding", "normalized Hamming distance", "geodesic distance", "angular distance", "one-bit dimension reduction", "hyperplane tessellation", "binary Johnson Lindenstrauss", "Walsh transform", "arXiv:1502.05746", "arXiv:2204.04109"],
   "haralambis-three-differences": [
     "Haralambis conjecture",
     "three forbidden differences",

@@ -661,6 +661,10 @@ The [local receipt](../results/revised-tan-zhou-luroth/verification/receipt.json
 
 The complete [scoped receipt](../results/nuttall-cumulants/verification/full/receipt.json) records strict compilation, transitive all-owned axiom verification, and stock-kernel replay of the twenty-module closure. It checks the exact least-order conjecture and the eventual sign-reverse regularity of the literal kernel. The aggregate repository gate is separate. [Lean scope](../results/nuttall-cumulants/FORMALIZATION.md).
 
+## Fast binary embedding with ordinary Hamming distance
+
+Run `python3 -I -O -B results/fast-binary-embedding/check.py` for exact comparisons of the pre-sign output of the fast circuit against the dense matrix and checks of the energy identity for selected coordinates. The [written probability proof](../results/fast-binary-embedding/proof.md) and [source and verification record](../results/fast-binary-embedding/audit.md) specify what is proved and what the finite checks cover.
+
 ## Németh–Seberry–Shu conjecture
 
 The 32-module scoped closure for `Conjectures.NemethSeberryShu` checks strict source compilation, the all-owned transitive axiom audit, and stock-kernel replay. Required endpoints include the prime-order limit, the negation of an eventual linear bound, the quadratic count, and the near-full per-row families. [Lean scope and command](../results/nemeth-seberry-shu/FORMALIZATION.md) · [Receipt](../results/nemeth-seberry-shu/verification/full/receipt.json).

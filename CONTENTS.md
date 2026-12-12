@@ -186,6 +186,12 @@ Earlier sources established the exceptional orders. These companion theorems are
 | --- | --- | --- | --- |
 | [Frankl–Gehér–Sagdeev–Tóth’s strictly convex coloring conjecture](results/frankl-geher-sagdeev-toth-strict-convexity/) | There is a strictly convex norm on real five-space and a fixed countably infinite set such that every coloring with countably infinitely many colors has an isometric copy missing a color. The separate two-color question remains open. [Adam Benazouz contributed the counterexample and proof](https://github.com/1337isnot1337/solved-conjectures/pull/961). | Not formalized | [Proof](results/frankl-geher-sagdeev-toth-strict-convexity/PROOF.md) · [Review](results/frankl-geher-sagdeev-toth-strict-convexity/AUDIT.md) · [Issue #856](https://github.com/1337isnot1337/solved-conjectures/issues/856) |
 
+## Binary dimension reduction
+
+| Problem | Result | Formalization | Evidence |
+| --- | --- | --- | --- |
+| [Fast binary embedding with ordinary Hamming distance](results/fast-binary-embedding/) | For any fixed $`N\ge2`$ unit vectors in $`\mathbb R^d`$, the signs of one random linear map into $`m=O(\delta^{-2}\log N)`$ coordinates preserve normalized angles within additive error $`\delta`$ for all pairs with probability at least $`0.99`$. The metric is the fraction of differing bits. Time per vector is $`O((d+m)\log(2m))`$, with unrestricted set size and dimension for every $`0\lt\delta\lt1`$. | ⬜ Not formalized | [Proof](results/fast-binary-embedding/proof.md) · [Source audit](results/fast-binary-embedding/audit.md) · [Exact checks](results/fast-binary-embedding/check.py) |
+
 ## Projective rigidity of planar measures
 
 | Problem | Result | Formalization | Evidence |
