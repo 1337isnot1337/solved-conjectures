@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Shifted lonely runner minimizers and strict covers
+
+A [finite recursion](results/shifted-lonely-runner-counterexamples/MINIMIZERS.md) determines the value and minimizing speed tuples for each input size. The [five-speed theorem](results/shifted-lonely-runner-counterexamples/FIVE.md) proves the uniqueness suggested by Blanco, Criado and Santos, excludes further equality cases and classifies the optimal shifts. The [six-speed contact argument](results/shifted-lonely-runner-counterexamples/SIX-PHASES.md) gives every optimal shift for their example of value $2/15$. [Two exact configurations](results/shifted-lonely-runner-counterexamples/ANCHORS.md) extend the partial answer to Zhang’s Question 8.5. The [source record](results/shifted-lonely-runner-counterexamples/SOURCE-CHECK.md) credits the earlier constructions, including nine cases beyond 57 by Callens, Ma and MV2. The new witnesses have exact checks without independent review or Lean. The original verification at 18–57 is unchanged.
+
 ## 12 December 2026 — Proofs, counterexamples and partial results
 
 The [December 12 research record](docs/history-2026-12-12.md) links the written arguments and checks. It includes the [fast Johnson–Lindenstrauss embedding](results/fast-johnson-lindenstrauss/), the [triangle-free correspondence packing theorem](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/). The [partial results](CONTENTS.md#partial-results-on-open-problems) retain their open cases.

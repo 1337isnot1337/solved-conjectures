@@ -1138,6 +1138,13 @@ jobs:
         run: |
           python3 results/shifted-lonely-runner-counterexamples/generate_lean.py --check
           python3 results/shifted-lonely-runner-counterexamples/verify.py --quick
+      - name: Verify shifted lonely runner minimizer examples and the five-speed theorem
+        run: |
+          python3 -I -O -B results/shifted-lonely-runner-counterexamples/check_minimizers.py
+          g++ -std=c++20 -O2 -Wall -Wextra -Werror results/shifted-lonely-runner-counterexamples/check_five.cpp -o "$RUNNER_TEMP/shifted-five"
+          "$RUNNER_TEMP/shifted-five"
+      - name: Verify shifted lonely runner covers at 81 and 84
+        run: python3 results/shifted-lonely-runner-counterexamples/check_new_covers.py
       - name: Verify the fixed-seed one-runner extension
         run: python3 results/shifted-lonely-runner-counterexamples/verify_frozen_extension.py
       - name: Verify the seven-speed loneliness spectrum

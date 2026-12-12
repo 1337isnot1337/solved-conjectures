@@ -1,0 +1,271 @@
+// Strict 1/6 bound above sum 100, using only integer arithmetic.
+#include <algorithm>
+#include <array>
+#include <bit>
+#include <cstdio>
+#include <cstdlib>
+#include <numeric>
+#include <set>
+#include <vector>
+
+namespace {
+using I = long long;  // Bounds and the enumeration argument are in FIVE.md.
+using V = std::array<I, 5>;
+using Matrix = std::array<V, 5>;
+constexpr int scale = 3000;
+
+void check(bool ok) {
+    if (!ok) {
+        std::fputs("Check failed.\n", stderr);
+        std::exit(1);
+    }
+}
+
+I dot(const V& x, const V& y) {
+    return std::inner_product(x.begin(), x.end(), y.begin(), I{0});
+}
+
+I minor(const Matrix& h, unsigned rows, unsigned cols) {
+    if (!rows) return 1;
+    int i = std::countr_zero(rows);
+    I det = 0, sign = 1;
+    for (unsigned m = cols; m; m &= m-1) {
+        int j = std::countr_zero(m);
+        det += sign * h[i][j] * minor(h, rows&(rows-1), cols^(1U<<j));
+        sign = -sign;
+    }
+    return det;
+}
+
+struct Slab {
+    V n{}, w{};
+    I length = 0, bound = 0;
+};
+
+// Facet normals from all sets of r-1 columns. Coordinates on the target
+// torus are doubled, so the period is 2.
+struct Zone {
+    int r, count = 0;
+    I index = 0;
+    std::array<Slab, 10> slabs{};
+
+    Zone(const Matrix& h, int rows) : r(rows) {
+        for (unsigned s = 0; s < 32; ++s) {
+            if (std::popcount(s) != r-1) continue;
+            Slab f;
+            for (int i = 0; i < r; ++i) {
+                f.n[i] = (i%2 ? -1 : 1) * minor(h, ((1U<<r)-1)^(1U<<i), s);
+                f.length += std::abs(f.n[i]);
+            }
+            if (!f.length) continue;
+            for (int j = 0; j < 5; ++j) {
+                for (int i = 0; i < r; ++i) f.w[j] += f.n[i] * h[i][j];
+                f.w[j] = std::abs(f.w[j]);
+                index = std::gcd(index, f.w[j]);
+            }
+            check(count < 10);
+            slabs[count++] = f;
+        }
+    }
+
+    // Test whether a box of radius 1/d with centre y/d fits strictly
+    // in one of the indicated translates. Subdivide on an inconclusive test.
+    bool cell(const V& y, I d, int depth) const {
+        bool centre = false;
+        for (int m = 0; m < (1<<r); ++m) {
+            V z = y;
+            for (int i = 0; i < r; ++i)
+                if ((m>>i)&1) z[i] += (y[i] > 0 ? -2*d : 2*d);
+            bool point = true, box = true;
+            for (int i = 0; i < count; ++i) {
+                const Slab& f = slabs[i];
+                I margin = f.bound*d - scale*std::abs(dot(z, f.n));
+                if (margin <= scale*f.length) box = false;
+                if (margin <= 0) {
+                    point = false;
+                    break;
+                }
+            }
+            if (box) return true;
+            if (point) centre = true;
+        }
+        if (!depth || !centre) return false;
+        int children = (1<<r);
+        if (d == 1) children /= 2;  // reflection through the origin
+        for (int m = 0; m < children; ++m) {
+            V child{};
+            for (int j = 0; j < r; ++j) child[j] = 2*y[j] + (((m>>j)&1) ? 1 : -1);
+            if (!cell(child, 2*d, depth-1)) return false;
+        }
+        return true;
+    }
+
+    // p is the diagonal of the scaled projection onto ker H.
+    // lower bounds the next Gram determinant. At rank four there is no loss.
+    bool covers(const V& p, I lower, int depth) {
+        constexpr I num[] = {0,37,7,1,0}, den[] = {1,9,3,1,1};
+        V width{};
+        for (int j = 0; j < 5; ++j) {
+            I loss = scale*scale*num[r]*p[j], div = den[r]*lower;
+            I lo = 0, hi = 2*scale/3;
+            while (lo < hi) {
+                I m = (lo+hi)/2;
+                if (m*m*div >= loss) hi = m;
+                else lo = m+1;
+            }
+            width[j] = 2*scale/3 - lo;
+            if (!width[j]) return false;
+        }
+        for (int i = 0; i < count; ++i) {
+            Slab& f = slabs[i];
+            f.bound = dot(f.w, width);
+            if (f.bound <= scale) return false;
+        }
+        return cell({}, 1, depth);
+    }
+};
+
+std::array<std::vector<V>, 257> vectors;
+void generate(V x, int i, int left, int total) {
+    if (i == 5) {
+        if (left == 0) vectors[total].push_back(x);
+        return;
+    }
+    for (int a = 0; a*a <= left; ++a) {
+        x[i] = a;
+        generate(x, i+1, left-a*a, total);
+        if (a) {
+            x[i] = -a;
+            generate(x, i+1, left-a*a, total);
+        }
+    }
+}
+
+// D[k] is the prefix Gram determinant. P[k] is D[k] times the
+// orthogonal projection onto the kernel of the first k rows.
+// u[k] = P[k] times the proposed next row (written as a column).
+struct State {
+    Matrix h{}, u{};
+    std::array<Matrix, 5> P{};
+    V D{1};
+    State() {
+        for (int i = 0; i < 5; ++i) P[0][i][i] = 1;
+    }
+
+    // Flip signs to make the first nonzero entry in each column
+    // positive, then put the columns in lexicographic order.
+    bool ordered(int k, const V& x) const {
+        for (int i = 0; i < 5; ++i) {
+            bool zero = true, same = i > 0;
+            for (int j = 0; j < k; ++j) {
+                if (h[j][i]) zero = false;
+                if (same && h[j][i] != h[j][i-1]) same = false;
+            }
+            if (zero && x[i] < 0) return false;
+            if (same && x[i] < x[i-1]) return false;
+        }
+        return true;
+    }
+
+    bool extend(int k, const V& x, I lower, I upper) {
+        if (!ordered(k,x)) return false;
+        // Size reduction and the shortest-vector tests against earlier rows.
+        for (int i = 0; i < k; ++i) {
+            if (2*std::abs(dot(u[i], x)) > D[i+1]) return false;
+            I z = 0;
+            for (int j = 0; j < 5; ++j) z += x[j]*dot(P[i][j], x);
+            if (z < D[i+1]) return false;
+        }
+        for (int j = 0; j < 5; ++j) u[k][j] = dot(P[k][j], x);
+        I d = dot(x, u[k]);
+        if (d < lower || d >= upper) return false;
+        D[k+1] = d;
+        h[k] = x;
+        if (k == 3) return true;
+        auto& next = P[k+1];
+        for (int i = 0; i < 5; ++i) {
+            for (int j = 0; j < 5; ++j) {
+                I a = d*P[k][i][j] - u[k][i]*u[k][j];
+                check(a % D[k] == 0);
+                next[i][j] = a / D[k];
+            }
+            if (next[i][i] <= 0) return false;
+            for (int j = 0; j < i; ++j)
+                if (next[i][i]+next[j][j] == 2*std::abs(next[i][j])) return false;
+        }
+        return true;
+    }
+};
+
+std::set<V> tested;
+I prefixes[5]{}, branched[5]{}, largest[5]{}, maxD[5]{}, largestSum = 0;
+int failed = 0;
+
+// The next Gram determinant must be in [lower, upper).
+void enumerate(State& s, int k, I lower, I upper) {
+    I sq = (upper-1)/s.D[k];
+    for (int i = 0; i < k; ++i) sq += (s.D[i+1]+4*s.D[i]-1)/(4*s.D[i]);
+    largest[k+1] = std::max(sq,largest[k+1]);
+    check(sq <= 256);
+    for (int n = 3; n <= sq; ++n) {
+        if (vectors[n].empty()) generate({},0,n,n);
+        for (const V& x : vectors[n]) {
+            if (!s.extend(k, x, lower, upper)) continue;
+            int r = k+1;
+            I d = s.D[r];
+            maxD[r] = std::max(maxD[r],d);
+            if (r == 4) {
+                V v{};
+                for (int j = 0; j < 5; ++j) v[j] = std::abs(minor(s.h, 15, 31^(1U<<j)));
+                check(dot(v,v)==d);
+                std::sort(v.begin(),v.end());
+                if (!v[0] || std::adjacent_find(v.begin(),v.end())!=v.end()) continue;
+                I sum = std::accumulate(v.begin(),v.end(),I{0});
+                if (sum <= 100 || tested.count(v)) continue;
+                Zone zone(s.h,4);
+                if (zone.index != 1) continue;
+                ++prefixes[r];
+                largestSum = std::max(largestSum,sum);
+                tested.insert(v);
+                if (!zone.covers({}, 1, 8)) {
+                    ++failed;
+                    std::printf("Uncertified tuple");
+                    for (I y : v) std::printf(" %lld", y);
+                    std::puts("");
+                }
+                continue;
+            }
+            Zone zone(s.h,r);
+            if (zone.index != 1) continue;
+            ++prefixes[r];
+            V p{};
+            for (int i = 0; i < 5; ++i) p[i] = s.P[r][i][i];
+            // Successive squared lengths decrease by a factor of at most 4/3.
+            // At rank four the determinant is the squared length of v.
+            I lo = (3*d*d+4*s.D[k]-1)/(4*s.D[k]);
+            if (r == 3) lo = std::max(lo,I{2041});
+            I hi = lo;
+            // A successful test covers every completion with D[r+1] >= hi.
+            while (!zone.covers(p, hi, r == 1 ? 0 : 6)) {
+                check(hi < d*200);
+                hi += (hi+3)/4;
+            }
+            if (hi > lo) {
+                ++branched[r];
+                enumerate(s,r,lo,hi);
+            }
+        }
+    }
+}
+
+} // namespace
+
+int main() {
+    State s;
+    enumerate(s, 0, 3, 15);
+    for (int i = 1; i <= 4; ++i)
+        std::printf("Rank %d, %lld prefixes, %lld extended, max row bound %lld, max determinant %lld\n",
+                    i, prefixes[i], branched[i], largest[i], maxD[i]);
+    std::printf("Largest sum %lld, failures %d\n", largestSum, failed);
+    check(failed == 0);
+}
