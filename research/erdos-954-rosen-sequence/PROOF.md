@@ -195,3 +195,5 @@ The [finite-scale estimate](finite-continuation.md) bounds the surplus and the g
 The [short-difference inequality](short-pairs.md) relates clustering in intervals of width $\sqrt X$ to the mean squared surplus and gives an infinite-scale disproof criterion.
 
 The [phase propagation theorem](phase-bias.md) shows that persistent periodic bias in a prefix forces mean surplus of order the period by twice the end of that prefix. Establishing such bias along unbounded scales remains open.
+
+The [mean square and pointwise estimates](inverse.md) bound the counting error in terms of the pair-count error. The proposed fourth-root estimate would give mean squared counting error $X^{o(1)}$ and gaps at most $a_k^{4/7+o(1)}$.
