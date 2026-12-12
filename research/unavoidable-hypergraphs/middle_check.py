@@ -40,7 +40,7 @@ def heavy(q):
     N, T, t = q-2, Q(1, q), Q(1, q-1)
     U = Q(1, N)
     P = U+Q(1, 6)
-    b = 3 if N <= 10 else 4
+    b = 2 if N == 7 else (3 if N <= 10 else 4)
     assert Q(3, q) <= min(P+U-t, Q(1, 3)) and 2*t <= Q(1, 3)
     assert 6*t-Q(1, 3) <= Q(1, 3) and 5*t-Q(1, 3) <= P
     assert N-3-(Q(1, 3)-T)/T >= (3 if q == 14 else 2)
@@ -70,11 +70,14 @@ def sample(q, delta, terms):
     h = 2 if delta <= hi-mid else 3
     T = max(lo, min(mid, hi-delta))
     N, H = q+1-h, Q(1, 2)+delta
-    b = 3 if N <= 10 else 4
+    b = 2 if N == 7 else (3 if N <= 10 else 4)
     U = Q(1, N)
     s = U-T
-    rates = ([0, 0] if h == 2 else [0, s, 0])+[Q(1, 6)]+[0]*(b-1)
-    rates += [Q(1, 6)-U+delta-s]+[0]*(N-b-4)+[Q(1, 6), s, 0]
+    p = Q(1, 7) if N == 7 else Q(1, 6)
+    rates = ([0, 0] if h == 2 else [0, s, 0])+[p]+[0]*(b-1)
+    rates += [Q(1, 3)-p-U+delta-s]+[0]*(N-b-4)+[Q(1, 6), s, 0]
+    if N == 6:
+        rates = rates[:h]+[Q(1, 6)+delta-s, 0, 0, Q(1, 6), s, 0]
     assert min(rates) >= 0 and sum(rates) == H-T
 
     @cache
@@ -82,23 +85,27 @@ def sample(q, delta, terms):
         return sum(a*max(0, (S & A).bit_count()-d) for A, d, a in terms)
 
     base = lcm(6, H.denominator, T.denominator, U.denominator)
-    unit = base*w(V)
+    unit = lcm(7, base)*w(V)
 
     def cost(x, A):
-        return base*(w(A+x)-w(A))
+        return lcm(7, base)*(w(A+x)-w(A))
 
     if any(cost(x, V-x) > H*unit for x in points):
         return
 
     # Directly find any order with the four groups of bounds.
     def orders():
-        P, D = int(unit*(U+Q(1, 6))), int(unit*(U+Q(1, 3)))
+        P = int(unit*(U+Q(1, 6)))
+        D = int(unit*(U+p+Q(1, 6)))
+        J = int(unit*(U+p))
         for Z in combinations(points, h):
             left = [x for x in points if x not in Z]
             A = sum(Z)
-            if any(3*cost(x, A) > unit for x in left):
+            if any(cost(x, A) > (Q(1, 2)-p)*unit for x in left):
                 continue
             must = [x for x in left if cost(x, A) > P]
+            if len(must) > b:
+                continue
             for z in Z:
                 if h == 3 and any(2*cost(y, z) > unit for y in Z if y != z):
                     continue
@@ -114,14 +121,17 @@ def sample(q, delta, terms):
                         if h == 3 and cost(u, z) > U*unit:
                             continue
                         Y = [u, *pair]
-                        if any(3*cost(x, V-sum(Y)) > unit for x in Y):
+                        if any(cost(x, V-sum(Y)) > (Q(1, 3)+s*(x == u and N == 6))*unit for x in Y):
+                            continue
+                        if N == 6:
+                            yield first+[x for x in left if x not in Y]+Y
                             continue
                         other = [x for x in left if x not in must+Y]
                         for more in combinations(other, b-len(must)):
                             B = must+list(more)
                             X = [x for x in other if x not in B]
                             F = A+sum(B)
-                            if all(cost(y, F) <= P+s*unit*(y == u) for y in Y) and all(
+                            if all(cost(y, F) <= J+s*unit*(y == u and N != 7) for y in Y) and all(
                                     cost(x, F) <= D for x in X):
                                 yield first+B+X+Y
 
@@ -159,14 +169,14 @@ def main():
     rng = Random(1815)
     counts = Counter()
     print("Candidate counts", [bounds(n) for n in range(9, 14)])
-    for q in range(9, 15):
+    for q in range(7, 15):
         if q >= 10:
             heavy(q)
         V = (1 << (q+1))-1
         first = Q(1, q-2)-Q(1, q-1)
         second = Q(1, q-2)-Q(1, q)
         values = [Q(0), first/2, first]
-        if q >= 10:
+        if q >= 8:
             values += [(first+second)/2, second, Q(1, 2)]
         for delta in values:
             profiles = [[(V, d, 1)] for d in range(q)]
