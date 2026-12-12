@@ -4,6 +4,10 @@
 
 The [renewal equation proof](results/arista-rivero-uniqueness/proof.md) identifies the probability law of the exponential functional without assuming a finite positive moment. It gives a stability estimate for Laplace transforms. The [audit](results/arista-rivero-uniqueness/audit.md) distinguishes the authors' earlier conditional uniqueness result and credits the classical Feynman–Kac identity. Written argument without independent review or Lean verification.
 
+## 12 December 2026 — Proofs, counterexamples and partial results
+
+The [December 12 research record](docs/history-2026-12-12.md) links the written arguments and checks. It includes the [fast Johnson–Lindenstrauss embedding](results/fast-johnson-lindenstrauss/), the [triangle-free correspondence packing theorem](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/). The [partial results](CONTENTS.md#partial-results-on-open-problems) retain their open cases.
+
 ## 12 December 2026 — Hankel minors of packing counts
 
 The [overlap-one partial results](results/blitvic-kammoun-steingrimsson-overlap-one/) give Stieltjes moments from the first occurrence for all sufficiently long patterns with fixed endpoint gap. They also give quantitative log-convexity, positivity of increasing orders of Hankel minors for late shifts, and Stieltjes tails under an endpoint inequality. The unrestricted question remains open.
