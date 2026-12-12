@@ -2,6 +2,8 @@
 
 **Partial theorem for [Conway's 99-graph problem](https://github.com/1337isnot1337/solved-conjectures/issues/1352), 12 December 2026.** Fix a labelled triangle, its 36 neighbours and the incidence of the 60 exterior points with those neighbours. Also prescribe the induced matching on the ten exterior neighbours of each of the 36 shell points. Then there is at most one completion to a strongly regular graph with parameters $`(99,14,1,2)`$. A procedure using only individual exterior rows and pairwise compatibility decides whether that completion exists. No assumption on symmetry, rank, connectivity of the shell, grids or prisms is needed.
 
+**[Stronger bound](MARKS.md).** Any one shell matching may be withheld if one additional test on pairs of retained neighbours is used. With the same contact sets, at least six marked edges must be lost in any change of completion.
+
 There is a substantive condition on the input. The proof does **not** supply the simultaneous incidence rows or the matchings. The unrestricted existence question remains open here.
 
 ## Input and algorithm
