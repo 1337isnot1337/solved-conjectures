@@ -13,22 +13,7 @@ Suppose $100\sqrt{sp\log s}\le h\le s/4$ and the **global** mean attachment sati
 ```math
 \frac{1}{L}\sum_C A_C\le \frac{h}{32(e-1)}.
 ```
-Let $b$ be the maximum blue degree from $W$ into $U$, let $D=\Delta(B[W])$, and put # Global average attachment to the blue buffer
-
-**Status:** Structural partial for ordinary Bollobás–Eldridge–Catlin packing. Direct written audit only; no independent review, formal verification, priority claim, or unrestricted resolution.
-
-As in the [uniform-red-reserve theorem](UNIFORM-RED-RESERVE.md), take $s+2\le L\le4s$, red and blue graphs of order $Ls$, and red degree cap $s$. Let blue have a core $U$ of $L$ clusters of size $s-h$ and a buffer $W$ of size $N=Lh$. In the core, let the external maximum degree be at most $\eta s$ and the maximum number of neighbors a vertex has in any one other cluster at most $k$, where $(e-1)\eta\le1/256$ and $k\ge1$.
-
-For $x$ in $U$, put $A(x)=|N_B(x)\cap W|$ and $a=\max_x A(x)$. For each core cluster $C$ write $A_C$ for its average of $A$. Let
-```math
-K=\max\{1,\max_C A_C/h\},\qquad
-p=\lceil10000\max(k,K)\log s\rceil .
-```
-Suppose $100\sqrt{sp\log s}\le h\le s/4$ and the **global** mean attachment satisfies
-```math
-\frac{1}{L}\sum_C A_C\le \frac{h}{32(e-1)}.
-```
-Let $b$ be the maximum blue degree from $W$ into $U$, let $D=\Delta(B[W])$, and put T=\min\{s,\lceil h+10\sqrt{h\log s}\rceil\}`$. For sufficiently large $s$, a sufficient condition for packing is
+Let $b$ be the maximum blue degree from $W$ into $U$, let $D=\Delta(B[W])$, and put $`T=\min\{s,\lceil h+10\sqrt{h\log s}\rceil\}`$. For sufficiently large $s$, a sufficient condition for packing is
 ```math
 sh/8+6a\log s+T(b+2D)\lt Lh.
 ```
