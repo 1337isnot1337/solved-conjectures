@@ -10,6 +10,8 @@
 
 **[An explicit middle interval](MIDDLE.md).** For $`n\ge79`$ and at least 27 cells off a longest line, we propose a computer-assisted proof of strict increase whenever $`(D+1)/2-k\le0.83 V_0/n`$ on the lower side of the middle. Here $`V_0`$ is the variance. The [Fourier bounds](FREQUENCIES.md), [width estimates](WIDTHS.md) and [interval checker](check_middle.py) are uniform in size. There is still a gap between the known initial and middle ranges.
 
+**[Extended middle interval](BAND.md).** The new proof increases the displacement factor from 0.83 to 60/17 under the same hypotheses. The [outer calculation](BAND-OUTER.md), [end ranges for the width](BAND-WIDTHS.md) and [interval checker](check_band.py) give strict increase through a scaled tilt of five. Larger tilts still require attention.
+
 [Additional hook estimates](COMPARISON.md) give a convex comparison with the filled rows of a square, an explicit bound for each harmonic and a gap bound for the modulus at every angle. The middle-interval proof uses these estimates.
 
 The uniform theorem asserts strict log-concavity after removing an **absolute** number of coefficients at both ends, for every shape with at least five cells off a longest row or column. It also implies that only polynomially many shapes of each size can fail log-concavity. The key combinatorial estimates are [subadditivity of hook counts and dispersion of their phases](HOOKS.md). Even a staircase, which skips every even hook length, is covered.
