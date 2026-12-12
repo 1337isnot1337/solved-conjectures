@@ -1,23 +1,25 @@
 # Sharp large-sample bounds for local transversals
 
-**Partial theorems for the [Erdős–Hajnal–Tuza problem](https://kostochk.web.illinois.edu/docs/2000/dm1999FlaWoo.pdf).** Let $`f(k,p,r)`$ denote the largest transversal number of a family of $`k`$-element sets in which every subfamily of at most $`p`$ sets can be met by at most $`r`$ vertices. For $`r=2`$ and for $`r=3`$,
+**Partial answer to the [Erdős–Hajnal–Tuza problem](https://kostochk.web.illinois.edu/docs/2000/dm1999FlaWoo.pdf).** Consider families of $`k`$-element sets in which every subfamily of at most $`p`$ members can be met by at most $`r`$ points. How many points might be needed to meet the whole family?
+
+For every **fixed** positive integer $`r`$, the [general theorem](GROWING.md) determines the sharp leading term of the maximum transversal number,
 
 ```math
  f(k,p,r)=(1+o(1))\frac{k}{p^{1/r}}
- \qquad\text{if }p\to\infty\text{ and }k/p^{1/r}\to\infty .
+ \qquad\text{as}\quad p\to\infty,\qquad k/p^{1/r}\to\infty.
 ```
 
-There is no restriction on the ground set or on the relative rates of growth. Complete uniform families attain the leading term. Both proofs also give the adjustment necessary if one tests exactly $`p`$ sets and admits smaller families.
+There is no further growth restriction and no bound on the ground set. Complete families attain the leading term. Section 7 also treats tests on exactly $`p`$ members.
 
-## The witness bounds
+## How many members witness failure?
 
-Suppose no $`T`$ points meet every member. Each time we specify up to $`T`$ points, we can select a member missing all of them. Our aim is to eliminate all possible transversals of size $`r`$ using as few selections as possible. Both bounds give $`(1+o(1))(k/T)^r`$ selections when $`T`$ and $`k/T`$ grow.
+If no $`T`$ vertices meet every member, some subfamily of at most $`(1+o(1))(k/T)^r`$ members already needs more than $`r`$ points, provided $`T`$ and $`k/T`$ grow. Each selection can avoid $`T`$ specified vertices. The proof finds groups of vertices that become almost unavoidable after earlier groups have been excluded. It combines many such choices in one selection using polynomial interpolation and bounds the cost of repeated vertices and oversized selections.
 
-- **Two points.** The [quantitative proof](PROOF.md) bounds frequent and infrequent vertices together, then uses an array of lines for the remaining pairs. [Attribution and checks](AUDIT.md) · [Test program](check_large_sample.py)
-- **Three points.** The [three-point proof](THREE-POINT.md) first separates a set almost forced into the selected members. A quadratic array covers triples in that set and also handles certain triples with an external point. [Sources and checks](THREE-POINT-CHECKS.md) · [Test program](check_three_point.py)
+* [General proof](GROWING.md) · [Sources, attribution and audit](GROWING-CHECKS.md) · [Finite checks](check_growing.py)
+* [Quantitative two-point bound](PROOF.md) · [Two-point audit](AUDIT.md) · [Finite checks](check_large_sample.py)
 
-## What remains open
+## Remaining questions
 
-Neither the proposed coefficient $`3/4`$ for seven sets nor convergence for each fixed sample size in [Erdős 644](https://www.erdosproblems.com/644) follows. The full extremal function is also outside these conclusions. See the [earlier restricted models](../../docs/research-results/erdos-fon-der-flaass-kostochka-tuza/README.md) and [tracking issue 786](https://github.com/1337isnot1337/solved-conjectures/issues/786).
+Neither the proposed coefficient $`3/4`$ for seven members nor convergence for each fixed sample size in [Erdős 644](https://www.erdosproblems.com/644) follows. See the [earlier restricted models](../../docs/research-results/erdos-fon-der-flaass-kostochka-tuza/README.md) and [tracking issue 786](https://github.com/1337isnot1337/solved-conjectures/issues/786).
 
-**Lean status:** none. Both are written proofs with author review and finite cross-checks. Neither has independent mathematical review or external refereeing.
+**Lean status:** none. Both arguments are written proofs with author checks. There has been no independent mathematical review or external refereeing.

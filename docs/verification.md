@@ -93,11 +93,11 @@ Run `python3 results/shiu-harmonic-denominators/check_example.py` to reproduce S
 
 ## Local transversals of uniform hypergraphs
 
-Read the [two-point proof](../results/erdos-local-transversals/PROOF.md) and [three-point proof](../results/erdos-local-transversals/THREE-POINT.md) with the corresponding [two-point](../results/erdos-local-transversals/AUDIT.md) and [three-point](../results/erdos-local-transversals/THREE-POINT-CHECKS.md) audits. Both arguments are written proofs. Run the following finite checks of the arrays, sampling estimates and algebraic bounds.
+Read the [general proof](../results/erdos-local-transversals/GROWING.md) and [quantitative two-point proof](../results/erdos-local-transversals/PROOF.md) with the [general](../results/erdos-local-transversals/GROWING-CHECKS.md) and [two-point](../results/erdos-local-transversals/AUDIT.md) audits. The programs check finite examples of the group construction, interpolation and estimates. The asymptotic claims rely on the written proofs.
 
 ```sh
 python3 -I -B results/erdos-local-transversals/check_large_sample.py
-python3 -I -B results/erdos-local-transversals/check_three_point.py
+python3 -I -B results/erdos-local-transversals/check_growing.py
 ```
 
 ## Erdős essential-component conjecture

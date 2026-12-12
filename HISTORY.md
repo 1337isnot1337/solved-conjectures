@@ -1,8 +1,8 @@
 # History
 
-## 12 December 2026 — Two- and three-point transversals for growing samples
+## 12 December 2026 — Local transversals of every fixed size for growing samples
 
-The [local-transversal theorems](results/erdos-local-transversals/) give the sharp leading constant one for local covers of size two and three when the sample size and predicted transversal size both grow. They extend the [earlier restricted results](docs/research-results/erdos-fon-der-flaass-kostochka-tuza/README.md). Both fixed-sample questions of Erdős 644 remain open. [Two-point audit](results/erdos-local-transversals/AUDIT.md) · [Three-point audit](results/erdos-local-transversals/THREE-POINT-CHECKS.md)
+The [general theorem](results/erdos-local-transversals/GROWING.md) gives the sharp leading constant one for every fixed local transversal size when the sample size and predicted transversal number both grow. A [two-point bound](results/erdos-local-transversals/PROOF.md) also gives an explicit error estimate. These results extend the [earlier restricted models](docs/research-results/erdos-fon-der-flaass-kostochka-tuza/README.md). Both fixed-sample questions of Erdős 644 remain open. [General audit](results/erdos-local-transversals/GROWING-CHECKS.md) · [Two-point audit](results/erdos-local-transversals/AUDIT.md)
 
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
