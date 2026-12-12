@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Graph packing with bounded codegree
+
+[The proof](results/packing-bounded-codegree/PROOF.md) answers the degree-product improvement problem of Cames van Batenburg and Kang. It gives a logarithmic saving under a fixed bound on triple common neighborhoods and a second sufficient order for bounded pair codegrees. The [self-audit](results/packing-bounded-codegree/REVIEW.md) records finite checks and scope. No independent or Lean review.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
