@@ -881,3 +881,20 @@ Allow a defect-to-anchor bijection with fixed incidences, meaning that a defect 
 Thus all assignments except exactly one fixed incidence have a forced obstruction under one of three explicitly described smaller comparisons. The price of allowing two fixed incidences can be a change in both parity and length, so this does **not** justify inserting those assignments into the old weighted inequality with its unchanged witness counts. The exact probability of $h$ fixed incidences is obtained from $\Pr(h=j)=\sum_{t\ge j}(-1)^{t-j}\binom{t}{j}e_t/(k)_t$: inclusion–exclusion for exactly $j$ events, since $e_t/(k)_t$ sums the probabilities of $t$ specified fixed incidences. For a fully defined injective touched-anchor map, the exactly-one-fixed fraction is $3/8$ at $k=5$ and $11/30$ at $k=6$. The differing witness classes must be kept separate.
 
 The contraction lift is related to [Ducoffe–Dumitru v1, Lemma 2.1](https://arxiv.org/html/2609.28594v1#S2). This is a self-audited necessary condition, not a solution; independent review and priority are unestablished.
+
+
+## The sole fixed incidence also admits a repair, 16:50 UTC
+
+The 16:38 gap was in the restricted choice of spokes, not an obstruction to repairing the assignment. There is a smaller minimum-degree-three comparison for **every** defect-to-anchor bijection. Let $Q$ be the simplified simultaneous quotient of $J$ and let $T$ be the set of anchor labels of its fixed pairs. The only vertices below degree three in $Q$ are the fixed pair vertices, of degree two (16:26–16:38). For any anchor subset $U$ containing $T$ with at least three members, reinsert $z$ adjacent to the merged vertices indexed by $U$. All deficient degrees are restored and $z$ has degree at least three. The result is simple, with order strictly below $N$. It is exactly the simplified quotient of the original bipartite graph retaining only the $z$ edges indexed by $U$. This includes the previously untreated $|T|=1$: keep that spoke and any two others.
+
+If $Q$ already has a dyadic cycle, it supplies the even-switch linkage in $J$. Otherwise define a graph $L$ on anchor labels: a pair is adjacent if its two merged vertices in $Q$ are joined by a simple path of length a power of two minus two. A dyadic cycle of the repaired graph must go through $z$ and use two spokes, so every eligible $U$ spans an edge of $L$. In particular:
+
+- If $T$ is the singleton $\{t\}$, the nonneighbors of $t$ in $L$ other than $t$ form a clique: for any two such labels, the forced edge of the triple must be between them.
+- If $T=\{s,t\}$ and $st$ is absent from $L$, every other label is adjacent to at least one of $s,t$.
+- If $|T|\ge3$, $L[T]$ has an edge.
+
+These statements allow different powers for different pairs. Each witnessed path produces a cycle in the corresponding smaller comparison; splitting that cycle at its switches gives positive even switch count and a disjoint dyadic-total linkage in the original preimage using just the two selected spokes.
+
+There is an additional no-spoke test for exactly one fixed incidence. Suppose $Q$ is dyadic-free and let $p$ be its sole degree-two vertex. For **every** vertex $v$ of $Q$ distinct from and nonadjacent to $p$, adding $pv$ repairs all degrees. Minimality forces a dyadic cycle through that edge, so $Q$ contains a simple $p$–$v$ path of length a power of two minus one. Applied to the other anchor vertices, this covers all but at most one of them: the fixed defect meets no other anchor, while its fixed anchor meets at most one additional defect. These paths are in the quotient $Q$, not asserted to lift unchanged to $J$.
+
+Thus the single-fixed assignments now have two simultaneous, differently shifted tests instead of no test. The conclusion is an obstruction in smaller comparisons, not yet a contradiction in $K$. Contraction-and-lifting antecedent: [Ducoffe–Dumitru v1, Lemma 2.1](https://arxiv.org/html/2609.28594v1#S2). Self-audited working reduction; no independent review or priority claim.
