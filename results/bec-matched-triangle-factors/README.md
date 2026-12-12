@@ -2,9 +2,30 @@
 
 **Lean status:** none.
 
-**Unranked structural partial.** For sufficiently large even class size $`s`$ and even class count $`L\ge s+2`$ divisible by three, arbitrary red graphs of maximum degree at most $`s`$ pack against blue matched-cluster triangle factors, with arbitrary cluster interiors and matching products. At $`L=s+2`$, full interfaces and clique-minus-perfect-matching interiors reach the exact degree-product threshold with both degree caps $`s`$. The unrestricted conjecture remains open.
+**Unranked structural partial.** For sufficiently large even class size # Bollobás–Eldridge–Catlin conjecture
 
-- [Full structural theorem and proof](GENERAL.md)
+**Lean status:** none.
+
+**Unranked structural partial.** s`$ and even class count # Bollobás–Eldridge–Catlin conjecture
+
+**Lean status:** none.
+
+**Unranked structural partial.** L\ge s+2`$, arbitrary red graphs of maximum degree at most # Bollobás–Eldridge–Catlin conjecture
+
+**Lean status:** none.
+
+**Unranked structural partial.** s`$ pack against blue matched-cluster cycle factors. The cycle length profile, cluster interiors, and interface matchings may be arbitrary within this model. At # Bollobás–Eldridge–Catlin conjecture
+
+**Lean status:** none.
+
+**Unranked structural partial.** L=s+2`$, full interfaces and clique-minus-perfect-matching interiors reach the exact degree-product threshold with both degree caps # Bollobás–Eldridge–Catlin conjecture
+
+**Lean status:** none.
+
+**Unranked structural partial.** s`$. The proof does not cover branching quotients or settle the unrestricted conjecture.
+
+- [Arbitrary cycle factors: theorem and proof](CYCLE-FACTORS.md)
+- [Triangle-factor case](GENERAL.md)
 - [Sparse cuts and reservation transfer](CUTS.md)
 - [Triangle product lemmas](ROTORS.md)
 - [Original extremal-cut proof](PROOF.md)
