@@ -1,6 +1,6 @@
 # Arbitrarily long losing intervals in the vertex coloring game
 
-**Theorem.** Let $k,L$ be integers with $26\le k\lt L$. There is a finite connected simple graph $G$ with
+**Theorem.** Let $k,L$ be integers with $6\le k\lt L$. There is a finite connected simple graph $G$ with
 ```math
 \chi(G)=\chi_g(G)=k
 ```
@@ -8,13 +8,13 @@ on which Bob wins with **every** palette size $\ell$ satisfying $k\lt\ell\le L$.
 
 Here $\chi_g$ is the least number of colors with which Alice wins. The board starts empty. Alice moves first. On a turn the player chooses any blank vertex and gives it any color absent from its colored neighbors. Completion wins for Alice. A blank vertex with no available color wins for Bob. There are no passes, lists or prescribed moves in the theorem.
 
-This answers both [Zhu's Question 1 on p. 255](https://www.sciencedirect.com/science/article/pii/S0095895698918780/pdf#page=11) and [the companion question on p. 256](https://www.sciencedirect.com/science/article/pii/S0095895698918780/pdf#page=12) negatively. It also answers [Hollom's Questions 1.1 and 1.2](https://doi.org/10.1016/j.dam.2024.01.007). Already $L=k+1$ gives a failure of monotonicity. For a fixed $k\ge 26$ no other single number of colors works for all graphs of game chromatic number $k$. Fewer colors cannot suffice by definition, and any proposed larger number can be taken as $L$. In particular there is no uniform threshold above which Alice always wins. The graph depends on $L$.
+This answers both [Zhu's Question 1 on p. 255](https://www.sciencedirect.com/science/article/pii/S0095895698918780/pdf#page=11) and [the companion question on p. 256](https://www.sciencedirect.com/science/article/pii/S0095895698918780/pdf#page=12) negatively. It also answers [Hollom's Questions 1.1 and 1.2](https://doi.org/10.1016/j.dam.2024.01.007). Already $L=k+1$ gives a failure of monotonicity. For a fixed $k\ge 6$ no other single number of colors works for all graphs of game chromatic number $k$. Fewer colors cannot suffice by definition, and any proposed larger number can be taken as $L$. In particular there is no uniform threshold above which Alice always wins. The graph depends on $L$.
 
-The proof first constructs a position right after one possible opening. Two kinds of vertices can reserve a color for opposite sides of the construction. In the critical case Alice has just enough of them to deal with all $k-3$ remaining colors. With a larger palette Bob can leave a color unreserved. A binary tree lets him remove the other unwanted colors without letting Alice spoil the copy he will use.
+For instance $k=6$ and $L=7$ give a graph on 4,325 vertices. The proof first constructs a position right after one possible opening. Two kinds of vertices can reserve a color for opposite sides of the construction. In the critical case Alice has just enough of them to deal with all $k-3$ remaining colors. With a larger palette Bob can leave a color unreserved. A binary tree lets him remove the other unwanted colors without letting Alice spoil the copy he will use.
 
 ## 1. A board after one opening
 
-Set $m=k-3$ and $h=L-1$. We describe a graph $F$ with Bob to move. Color 0 is initially forbidden exactly on a specified independent set $W$. Think of an already colored vertex outside $F$, adjacent just to $W$. No other initial restriction is imposed.
+Set $m=k-3$ and $h=L-4$. We describe a graph $F$ with Bob to move. Color 0 is initially forbidden exactly on a specified independent set $W$. Think of an already colored vertex outside $F$, adjacent just to $W$. No other initial restriction is imposed.
 
 A **leaf** of the construction contains the following fourteen vertices.
 
@@ -51,11 +51,11 @@ We give two defenses and then show how to reach one of them. A core is called sa
 
 Fix three protected colors. Suppose that just before a Bob turn every core is safe or has at most one of these three colors represented in it. We only need this assertion about the three fixed colors. Other protected colors can be ignored.
 
-If Bob plays in an unsafe core and it acquires a second distinct one of the three colors, both must be on the same side. The opposite side has a blank, as otherwise the core is safe. Alice puts the third color there immediately. This makes the core safe. While at most two of the three colors occur, no blank in the core can be blocked. Each Bob move can require this reply in at most one core.
+If a core acquires a second distinct one of the three colors on Bob’s move and is still unsafe, both colors must be on the same side. The opposite side has a blank, as otherwise the core is safe. Alice puts the third color there immediately. This makes the core safe. While at most two of the three colors occur, no blank in the core can be blocked. Each Bob move can require this reply in at most one core.
 
 If $b$ is already colored this suffices. All noncore vertices have permanent choices by facts 1 and 3. On a free turn Alice can play there, in a safe core, or in any other core using a protected color. In the last case she represents the opposite side if one side is already represented and the opposite side is incomplete. If neither side is represented she can start either side. Thus her free move preserves the condition.
 
-We will also use the argument with $b$ still blank, early enough that fresh colors are available. If at most two unsafe cores initially have a representative of the fixed colors, Alice can color $b$ on her first free turn, within three replies. Each compulsory reply makes one of those cores safe, and the Bob move requiring that reply cannot at the same time start another core. A move by Bob at $b$ himself suffices too.
+**Getting a color on $b$.** We may also start this defense with $b$ blank if at most four colors are forbidden there, counting the initial 0. These include all three fixed colors. Alice colors $b$ on her first free turn unless Bob has already colored it. Indeed a compulsory reply and the move requiring it both use fixed colors, so do not change this count. Every compulsory reply makes a core safe. Thus eventually a free turn comes, and even if Bob has just forbidden one more color, at most five are forbidden. Since $k\ge 6$, a choice remains. Every blank in $W$ also has a choice throughout this process by the neighborhood inclusion in fact 3.
 
 ### 2.2. Two protected colors and $m$ remaining colors
 
@@ -87,22 +87,22 @@ On any free reply, if $r$ is positive Alice may assign another color in $A$. The
 
 ### 2.3. Reaching a defense
 
-A fresh color here means one not previously used, counting the initial 0 as used. The following short opening will take at most twelve rounds of one Bob move and one Alice move before $b$ has a color and a defense is established. Even including 0 this uses at most 25 colors. Throughout these rounds an unused color is legal everywhere, so in particular there is no early block.
+A fresh color has not been used anywhere, counting 0 as used. The following opening takes at most three replies. We will use at most five distinct colors in all during this opening, so there is always a fresh color and no block. When entering Section 2.1 we check separately that if $b$ is blank, at most four colors are forbidden there.
 
-**If Bob first uses 0 on $U$**, Alice plays a fresh $p$ on a second vertex of $U$. If Bob takes the last vertex there, Alice gives $b$ a fresh color. This gives Section 2.2 if Bob repeated 0 or $p$, and Section 2.1 otherwise. If Bob plays anywhere else, Alice takes the last vertex of $U$ with a fresh color. Now the three protected colors meet the condition of Section 2.1, with at most one move in any core.
+**If Bob first uses 0 on $U$**, Alice plays a fresh $p$ on a second vertex of $U$. If Bob takes the last vertex there, Alice gives $b$ a fresh color. This gives Section 2.2 if Bob repeated 0 or $p$, and Section 2.1 otherwise. If Bob plays anywhere else, Alice takes the last vertex of $U$ with a fresh color. Now the three protected colors meet the condition of Section 2.1, with at most one move in any core. At most four colors have been used.
 
 **If Bob first uses a nonzero color on $U$**, Alice puts a fresh color on another vertex of $U$. There are three protected colors counting 0, and no core has been touched. Use Section 2.1.
 
-**If Bob starts outside $U$**, Alice puts a fresh $p$ on $U$. After Bob's second move at least one vertex of $U$ remains blank. Ordinarily Alice gives it a fresh $q$, and uses Section 2.1 with $0,p,q$. There have been at most two core moves. The only way two distinct colors from this triple could already occur in the same part is if Bob used 0 in a core and then $p$ on the same side. Indeed $p$ was fresh after his first move and $q$ would be fresh after his second. If 0 and $p$ occur in opposite parts of a core, that core is safe.
+**If Bob starts outside $U$**, Alice puts a nonzero color $p$ on $U$. She copies Bob's color if he used a nonzero color outside $W$, which is legal as $W$ is still blank in this case. Otherwise she uses a fresh color. If $b$ is blank, the only colors forbidden there are now 0 and $p$. Indeed a move in $W$ cannot forbid a color there.
 
-**The exception.** Bob has played 0 and $p$ in the same part of one core. Two vertices of $U$ are blank. On her second turn Alice puts a fresh color in the opposite part. She wants to put that color on $U$ next, thereby protecting the opposite part.
+After Bob's second move at least one vertex of $U$ remains blank. Ordinarily Alice gives it a fresh $q$ and uses Section 2.1 with $0,p,q$. The two latest moves could have forbidden at most two more colors at $b$, and there have been at most five colors used including 0. As $q$ is fresh and there were at most two core moves, the only exception to the condition in Section 2.1 is that Bob used 0 and $p$, in either order, in the same part of one core. If he used them on opposite sides that core is safe.
 
-If the opposite part is still incomplete and Bob plays that color on $W$, Alice uses a new fresh color on another vertex of the opposite part. She repeats this rule until the opposite part is complete or Bob does something else. The delaying moves by Bob are all in $W$ and hence neither take a vertex of $U$ nor play in a core.
+**The exception.** There are two blanks in $U$ and only 0 and $p$ have been used. The three vertices of $X$ have identical neighborhoods, including outside the leaf. Hence a color played on one remains available to all others.
 
-- If Bob does something else while the opposite part remains incomplete, Alice can put her most recent fresh color on $U$. At least one of the two blanks there remains, and no vertex of $W$ has that color. Use 0, $p$ and this color in Section 2.1. Both parts of the core are protected.
-- If Alice completes the opposite part, the core is safe already. After the next Bob move she puts a fresh color on a remaining vertex of $U$ and uses this color with 0 and $p$.
+- If both Bob moves were in $X$, Alice fills the last vertex of $X$ with 0. After the next Bob move Alice takes a remaining vertex of $U$ with a fresh color $q$. Now $Y$ has $q$ permanently, since $X$ is complete without it.
+- If both Bob moves were in $Y$, Alice puts a fresh $d$ on one vertex of $X$. This secures all of $X$ by the identical neighborhoods, and $Y$ already has 0. After the next Bob move Alice puts $q=d$ on a remaining vertex of $U$ unless Bob just used $d$ on $W$. In that case she takes a fresh $q$ instead.
 
-In either case at most one move could have touched any other core. Alice needs at most seven moves in the opposite part, beginning with her second move. Thus she reaches Section 2.1 by her ninth move. In every invocation of that section at most two unsafe cores initially have any of the three representatives, so at most three further replies are needed for $b$. This proves the promised bound and finishes the smaller game.
+In the second case Bob's intervening move and Alice's last move introduce at most one new color between them. Thus in both cases at most four colors have been used including 0. The exceptional core is safe and at most one other core has been touched. Apply Section 2.1 with $0,p,q$.
 
 ## 3. Bob with $\ell$ colors, $k\lt\ell\le L$
 
@@ -128,7 +128,9 @@ The rules introduce no new nonzero color on the controls by Bob except possibly 
 
 At the next Bob turn all controls have colors. This includes letting Alice move once if Bob colored the last control. She has played at most $2k-2$ moves, so at least one of the $2k$ trees is entirely untouched. Bob chooses one.
 
-In its cores the available colors are exactly those missing from $B$ and $b$. Keep 0, the possible protected color $p$, and $v$. On successive turns Bob removes each other available color by playing it at the current internal vertex, starting at the root of the tree. There are at most $\ell-1\le h$ colors to remove, since 0 is kept. Fill unused steps with the color at $b$. Each intended removal is legal because the color is absent from $U$ and the descendant cores are untouched. The filler color is legal by fact 3.
+In its cores the available colors are exactly those missing from $B$ and $b$. There are at least $`\ell-(m+1)\ge 3`$ such colors. Keep 0 and $v$. Also keep the nonzero color $p$ on $U$ if it exists, since neither $B$ nor $b$ could use it. Otherwise call any third available color $p$ and keep it. In this last case $p$ need not be protected.
+
+On successive turns Bob removes each other available color by playing it at the current internal vertex, starting at the root of the tree. Since the color of $b$ is already absent from the core, there are at most $`\ell-1-3\le L-4=h`$ colors to remove. Fill unused steps with the color at $b$. Each intended removal is legal because the color is absent from $U$ and the descendant cores are untouched. The filler color is legal by fact 3.
 
 After each such move Alice can touch at most one child subtree. Bob goes to an untouched child. Previously colored internal vertices are not adjacent to the new internal vertex. At depth $h$ Bob has an untouched leaf with the desired core lists. All controls and all internal vertices meeting its cores are now colored. No exterior move can affect any list in the leaf, and conversely no move in it affects a blank outside.
 
@@ -136,11 +138,9 @@ At this Bob turn the outside blank count is even, since $F$ and the leaf both ha
 
 ## 4. The leaf attack
 
-All four satellites admit $v$, and none admits 0 or the possible $p$. Each can also use the color of $b$, which is absent from the core. Any other satellite choice besides $v$ is equally harmless to the core.
+Every core vertex admits exactly $`\{0,p,v\}`$. The satellites all admit $v$ and the color of $b$, which is absent from the core. None admits 0. They may or may not admit $p$.
 
-Bob puts $v$ on the satellite seeing $X$. If there is no $p$, the core lists were just $`\{0,v\}`$. Now all of $X$ must take 0 and all of $Y$ must take $v$. After Alice's reply Bob can put $v$ on the satellite of an untouched pair in $Y$. No completion is then possible.
-
-Suppose there is a $p$. This is the three-pair attack from the [earlier bipartite list construction](https://github.com/1337isnot1337/solved-conjectures/blob/af9c80442050108fde85ea1dd690002cde93acb0/research/zhu-coloring-game/groups.md). Now $X$ has only $0,p$, while $Y$ still has $0,p,v$.
+Bob puts $v$ on the satellite seeing $X$. Now $X$ has only $0,p$, while $Y$ still has $0,p,v$. We adapt the three-pair attack from the [earlier bipartite list construction](https://github.com/1337isnot1337/solved-conjectures/blob/af9c80442050108fde85ea1dd690002cde93acb0/research/zhu-coloring-game/groups.md).
 
 If Alice immediately plays 0 or $p$ in a part, Bob gives another vertex of that part the other color. Doing this on $Y$ blocks $X$. Doing it on $X$ forces every vertex of $Y$ to take $v$. Alice cannot touch every pair and its satellite on her next move. Bob plays $v$ on the satellite of an untouched pair, blocking it.
 
@@ -149,10 +149,10 @@ Otherwise a delay means playing a satellite or using $v$ on $Y$. Bob answers Ali
 To see that Bob can keep answering delays, count one unit for each untouched pair together with its satellite, and one for the extra vertex of $Y$. Initially there are four units. The first delay in a pair leaves either zero or two individual delays there.
 
 - If the satellite takes $v$, none remains.
-- If the satellite takes anything else, both vertices can take $v$.
+- If the satellite takes anything else, even $p$, both vertices can take $v$.
 - If a vertex of the pair takes $v$, the other can take $v$ and the satellite can take the color of $b$.
 
-The individual delays do not interfere. Each delay changes parity, so Bob receives an odd positive number of units after every Alice delay. He can answer until Alice must use 0 or $p$ in the core. He plays the other color in the same part. The three vertices of $X$ and the two reserved vertices of $Y$ supply the needed second blank and a vertex to block on the opposite side. This proves the larger-game win on $F$.
+The individual delays do not interfere. Each delay changes parity, so Bob receives an odd positive number of units after every Alice delay. He can answer until Alice must use 0 or $p$ in the core. He plays the other color in the same part. The three vertices of $X$ and the two reserved vertices of $Y$ all retained both 0 and $p$ throughout the delays. They supply the needed second blank and a vertex to block on the opposite side. This proves the larger-game win on $F$.
 
 ## 5. Removing the prescribed opening
 

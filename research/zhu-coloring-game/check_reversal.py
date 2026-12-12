@@ -3,16 +3,17 @@
 from functools import cache
 
 
-def leaf(protected):
+def leaf(extra):
     """Exact minimax after Bob colors the satellite at X with v.
 
-    Colors are bits. All extra satellite colors act identically to f.
+    Colors are bits. The bit 2 may also be legal on satellites. Satellite colors absent
+    from the core all act identically to f.
     A zero mask indicates a played vertex. A newly emptied mask is tested
     on the move that produces it and is never passed down the recursion.
     """
     v, f = 4, 8
-    base = 1 if protected == 1 else 3
-    start = (base,) * 3 + (base | v,) * 7 + (v | f,) * 3
+    base = 3
+    start = (base,) * 3 + (base | v,) * 7 + (v | f | extra,) * 3
     adj = [set() for _ in start]
 
     def join(i, j):
@@ -48,7 +49,7 @@ def leaf(protected):
         return not bob
 
     assert bob_wins(start, False)
-    print("protected", protected, "leaf states", bob_wins.cache_info().currsize)
+    print("extra satellite color", bool(extra), "leaf states", bob_wins.cache_info().currsize)
 
 
 def counts(k, h):
@@ -131,8 +132,8 @@ def larger(m):
 if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Run without -O so the assertions are checked.")
-    for k in (26, 32, 37):
-        print("k", k, "L", k + 1, "vertices", counts(k, k))
+    for k in (6, 7, 26, 37):
+        print("k", k, "L", k + 1, "vertices", counts(k, k - 3))
         print("smaller triples", smaller(k - 3), "larger prefixes", larger(k - 3))
-    for p in (1, 2):
+    for p in (0, 2):
         leaf(p)
