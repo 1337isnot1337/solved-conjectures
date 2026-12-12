@@ -471,6 +471,10 @@ python3 results/green-ruzsa-prime-sumsets/verify.py
 python3 results/green-ruzsa-prime-sumsets/check_differences.py
 ```
 
+## Malen’s five-colour sphere question
+
+Run `python3 -I -O -B results/malen-five-sphere/verify.py` for exact rational checks on 68 angular samples, 2,258 transverse pairs and 88 boundary chords. The [proof](../results/malen-five-sphere/proof.md) uses measure, topology and compactness to exclude four measurable colours. The program only checks selected identities and the endpoint colouring convention. See the [audit](../results/malen-five-sphere/audit.md) for sources and limits.
+
 ## Regular-simplex sphere covering conjecture
 
 Run `python3 -I -O -B results/simplex-sphere-cover/verify.py` to check the stationary equations, second-order coefficients and their redistribution in dimensions four through nine. See the [proof](../results/simplex-sphere-cover/proof.md) for why all global diameter pairs are covered and the [author audit](../results/simplex-sphere-cover/sources.md) for the expected values. Dimension four is a zero-gain control for the deformation. For the [sharp lower bound](../results/simplex-sphere-cover/global.md), the script checks the endpoint inequalities, the energy margin, the discriminant and the graph cases among all 618 connected supports of minimum degree two in the Petersen graph. The [linear stability proof](../results/simplex-sphere-cover/stability.md) is analytic. The same command checks all 32,768 ordered generator pairs for the [four-dimensional cube construction](../results/simplex-sphere-cover/limit.md), with 64 exact equalities. The [volume bound](../results/simplex-sphere-cover/deficit.md) and the limiting argument are analytic. These results have no independent review or Lean verification.

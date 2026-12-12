@@ -67,6 +67,8 @@ jobs:
         run: |
           python3 results/green-ruzsa-prime-sumsets/verify.py
           python3 results/green-ruzsa-prime-sumsets/check_differences.py
+      - name: Check circle tangencies and the five-colour sphere construction
+        run: python3 -I -O -B results/malen-five-sphere/verify.py
       - name: Check the sphere cover coefficients, Petersen subgraphs and cube inequalities
         run: python3 -I -O -B results/simplex-sphere-cover/verify.py
       - name: Check field counts and quotient transfers for Ruzsa stability

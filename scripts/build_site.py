@@ -218,6 +218,7 @@ STATUS_LABEL_SLUGS = {
     "Biggs and Ito’s even-girth question and fixed-radius Moore bounds": "moore-fixed-radius",
     "Green–Ruzsa’s prime sumset prediction": "green-ruzsa-prime-sumsets",
     "Asymptotic degree conjecture for path-pairable graphs": "path-pairable-degree",
+    "Malen’s five-colour sphere question": "malen-five-sphere",
     "Regular-simplex sphere covering conjecture": "simplex-sphere-cover",
     "Liu–Mubayi’s conjecture on jumps below 4/9": "liu-mubayi-nonjump",
     "Zhu–Lin’s spectral Turán problem with two extra colors": "chromatic-turan-second-layer",
