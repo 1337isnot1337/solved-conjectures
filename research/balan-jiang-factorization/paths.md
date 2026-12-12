@@ -150,3 +150,33 @@ For $`H`$ the two spatial maps are orthogonal, so the boundary penalties contrib
 Choose $`\eta`$ so that $`20(3b+1)\eta\le1/200`$. Summing (5) proves $`\sum_x\|x\|_1^2\ge c'kbN/T`$ for an absolute $`c'>0`$. A complex decomposition of this real matrix gives a real one by splitting real and imaginary parts. The cost cannot increase, by the triangle inequality in two dimensions applied to the pairs of absolute values. The lower bound therefore holds also for complex factors.
 
 Dividing by (3) yields $`C_{n_p}\ge c''k/T^2`$. This is at least a constant times $`N/(p^2\log p)`$, and $`n_p`$ is of order $`Np`$. Finally $`n_{p+1}/n_p`$ stays bounded. Padding with zero rows and columns preserves both costs, since a zero diagonal forces every factor to vanish there. If positive definiteness is desired at intermediate orders, append a positive diagonal block of entrywise norm at most that of the example. Restricting factors back to the first block retains the lower bound up to a factor two. This proves the assertion.
+
+## An upper bound specific to these examples
+
+There is a limitation to this construction. For **any** choices of the changes of basis above satisfying (1), the matrix (2) satisfies
+
+```math
+ \frac{\gamma_+(A)}{\sum_{j,l}|A_{jl}|}
+ \le C \frac{n_p}{(\log n_p)^3}.
+ \tag{8}
+```
+
+In particular a better test on these same examples can save at most a factor of order $`\log\log n_p`$. This is not a bound on all positive semidefinite matrices.
+
+To prove (8), keep the two ends and a bounded number of intermediate times, partitioning the path into intervals with lengths between $`p/8`$ and $`p/2`$. For instance use $`\lceil 3T/p\rceil`$ intervals as equal in length as possible. Here $`T`$ is a fixed multiple of $`p`$ up to rounding, and $`p`$ is large. Write $`C`$ for the retained coordinates and $`I`$ for their complement in this argument. Eliminate $`I`$. The two positive semidefinite summands in the resulting decomposition of $`A`$ are
+
+```math
+ A_{:,I} A_{I,I}^{-1} A_{I,:}
+ \quad\text{and}\quad
+ S=A_{C,C}-A_{C,I} A_{I,I}^{-1} A_{I,C}
+```
+
+with $`S`$ extended by zeros. The inverse exists by positive definiteness.
+
+For the first summand work one interval $`[a,d]`$ and one copy at a time. Rotate every slice of this interval to the coordinates at $`a`$ by $`O_{ia}^T O_{it}`$. In these coordinates the interior block is a scalar tridiagonal matrix tensored with the identity, and the two couplings from the interior to the ends are negative identities. Thus the first summand from this interval and copy splits over the $`N`$ spatial coordinates, each supported on this interval. Factor the scalar positive semidefinite matrices separately. Returning to the original coordinates, each factor is supported on at most $`(d-a+1)2^{d-a}`$ positions, since each inverse transition has at most two nonzeros per column. Intervals may use different rotations at their common end since the summands are factored separately.
+
+By Cauchy–Schwarz the cost of these factors is at most $`O(p 2^{p/2})`$ times their total squared Euclidean norm, bounded by $`\mathop{\mathrm{tr}} A=O(bNT)`$. Hence this part costs $`o(N^2/T)`$.
+
+For the second summand the quadratic form of $`S`$ on arbitrary retained data is the minimum of (2) over the interior coordinates, by completing the square. Interpolate the retained vectors linearly in the transported coordinates. On $`[a,d]`$ the energy is $`\|y_a-y_d\|_2^2/(d-a)`$, and the two outer penalties have weight $`1/T`$. Discard the negative shift. Thus $`\|S\|=O(1/T)`$. There are $`O(bN)`$ retained coordinates. Cauchy–Schwarz now bounds the cost of any spectral decomposition of $`S`$ by $`O(bN)\mathop{\mathrm{tr}} S=O(N^2/T)`$, since $`b`$ is fixed.
+
+Finally the diagonal of (2) alone contributes at least $`bNT`$ to the entrywise norm. Division gives (8). The same estimate holds for complex decompositions since the factors just constructed are real.
