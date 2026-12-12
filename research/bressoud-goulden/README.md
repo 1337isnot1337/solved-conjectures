@@ -1,6 +1,10 @@
 # Bressoud–Goulden’s conjecture
 
-Tracking issue: [#350](https://github.com/1337isnot1337/solved-conjectures/issues/350).
+## Major-index progress, 12 December 2026
+
+[The triangle theorem](triangle.md) proves unimodality of the major-index enumerator for arbitrary multiplicities when all strongly connected components have at most three vertices. It combines earlier partial results with a symmetric decomposition and an [exact check of the remaining Gaussian shifts](check_triangle.py). The unrestricted [major-index question](https://github.com/1337isnot1337/solved-conjectures/issues/1263) remains open here. [Smara's counterexample](https://doi.org/10.5281/zenodo.24799614) settled the joint conjecture by disproving its inversion part.
+
+## Earlier reciprocity checkpoint for [issue 350](https://github.com/1337isnot1337/solved-conjectures/issues/350)
 
 **The unimodality conjecture is not resolved here.** We give an infinite family refuting the distinct reciprocity claim printed immediately before it, and isolate the exact tournamented-major-index factors. Do not count this as a disproof of unimodality. Priority of the reciprocity correction is not established.
 
