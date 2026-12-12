@@ -13,6 +13,8 @@ Write $C$ for the number of induced copies of the three-dimensional cube, counte
 
 Thus $`C\le 2858`$, sharpening to $`C\le2598`$ in a prism-free graph. In the second inequality one can replace $4U$ by $42a$, where $a$ counts the oriented norm-fourteen fields in [Davis's cube-shell argument](https://github.com/1337isnot1337/conway-99/blob/483b97d5f3799a25b64244ab7a628b11eacfd485/research/eigenlattices/cube_shells.md). That argument assigns the 21 ordered opposite-sign nonedges of each field injectively to eight-cycle components on ordered nonedges.
 
+A separate [row reconstruction theorem](ROWS.md) proves that any 74 full rows uniquely determine a labeled solution, if one exists. With 73 rows the only possible ambiguity is a transposition. This gives a uniqueness test for any 58 outer rows together with the closed root neighborhood.
+
 ## The fourteen fibers
 
 Fix a vertex $x$. Each vertex $a$ of its neighborhood has a unique mate $A$ there. Use upper case also for other mates. The 84 nonneighbors of $x$ have distinct labels $ab$, the unordered pairs of nonmates from the fourteen neighbors. The row $ab$ is the other common neighbor of $a,b$ besides $x$. Its two neighbors in the first layer are precisely $a,b$.
