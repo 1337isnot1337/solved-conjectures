@@ -57,4 +57,6 @@ The [order-43 proof](order-43/) gives the sharp value 29 at orders 43 and 44. Th
 
 The [seven-point argument](order-37/) proves the sharp value 25 at orders 37 and 38. For each minimum proper colouring at order 37, more than one in 3,500 partitions into eleven triples and one four-set succeeds. The [component counts](order-37/components.md) and [replay](order-37/audit.md) give the quantitative margin.
 
-The [subdivision argument](order-45/) proves the sharp value 30 at orders 45 and 46. Together with the other cases above and [Boruszewski's results](https://github.com/NOELOO6/wild-number/tree/94729409d8ef452d4998e4e6e83ae3c95839bf37#results-by-graph-size), this establishes the formula at every order from 41 onward.
+The [subdivision argument](subdivision/) proves the sharp values 13 at 19 and 20, 17 at 25 and 26, 21 at 31 and 32, and 30 at 45 and 46. For the odd orders, the uniform success proportions are greater than 1 in 2,000, 1 in 400, 1 in 130 and 1 in 20,000 respectively. The [record](subdivision/audit.md) describes the sources, scope and exact checks.
+
+The cases above, [Theorem 3.23 of the paper](https://arxiv.org/html/2610.22142v1#S3) and [Boruszewski's results](https://github.com/NOELOO6/wild-number/tree/94729409d8ef452d4998e4e6e83ae3c95839bf37#results-by-graph-size) cover every order except 15, 21, 22, 27, 28, 33, 34, 39 and 40. In particular the formula holds at every order from 41 on. These are partial results on one conjecture.
