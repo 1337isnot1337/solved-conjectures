@@ -45,6 +45,11 @@ class ExternalCredit:
 
 
 EXTERNAL_CREDIT = {
+    "babson-steingrimsson-integrality": ExternalCredit(
+        "@NSXSHINOBI",
+        f"{REPOSITORY}/pull/1268",
+        "NSXSHINOBI developed the construction, proof and finite verifier with Codex.",
+    ),
     "bressoud-goulden-unimodality": ExternalCredit(
         "@Krabs-dev",
         "https://github.com/Krabs-dev",
@@ -132,6 +137,7 @@ SOURCE_TITLES = {
     "docs/formalization.md": "Lean formalization guide",
 }
 STATUS_LABEL_SLUGS = {
+    "Babson–Steingrímsson’s higher-degree integrality question": "babson-steingrimsson-integrality",
     "Erdős essential-component conjecture": "erdos-1146-expansion",
     "Erdős’s minimum overlap problem": "erdos-36-minimum-overlap",
     "Bressoud–Goulden’s unimodality conjecture": "bressoud-goulden-unimodality",
