@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Tyomkyn–Uzzell’s twin threshold in strong Turán stability
+
+[The threshold theorem](results/tyomkyn-uzzell-twins/) gives the sharp leading deficit for twin-free saturated graphs at every fixed rank. It answers Problem 5.1 of Tyomkyn and Uzzell. Counting the possible neighborhoods in all parts simultaneously yields the upper bound on edges. [Proof](results/tyomkyn-uzzell-twins/PROOF.md) · [Examples](results/tyomkyn-uzzell-twins/CONSTRUCTIONS.md) · [Sources and checks](results/tyomkyn-uzzell-twins/REVIEW.md)
+
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
