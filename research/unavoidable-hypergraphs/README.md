@@ -14,6 +14,15 @@ For every fixed integer $`r\ge2`$ and fixed $`\epsilon>0`$, in the range $`n^{r-
 ```
 More explicitly the two-sided estimate holds for $`c_0 n^{r-1}\le e\le C_0 n^{r-\epsilon}`$ with fixed positive $`c_0,C_0`$, with constants allowed to depend on these and on $`r,\epsilon`$. This settles the stated conjecture. The other ranges of the more general Question 6.1, exact values and leading constants are outside this claim.
 
+## A partial result below the dense range
+
+The [one-centre tree](sparse.md) gives a sharp order throughout part of the next interval in [Question 6.1](https://github.com/1337isnot1337/solved-conjectures/issues/1815). Put $`r=q+1`$ with $`q\ge6`$ and $`p=\lceil q/2\rceil+1`$. Then
+```math
+ \mathrm{un}_r(n,e)\asymp_r(e/n)^{1/q}
+ \qquad(n^{r-q/(p+1)}\le e\le n^{r-1}).
+```
+In particular, for any fixed $`0\lt\epsilon\lt1`$ and sufficiently large fixed r the estimate reaches down to $`n^{r-2+\epsilon}`$. The new argument uses a block of levels with a single child and a rule for choosing positions according to their conditional probabilities. The full Question 6.1 remains open.
+
 ## The lower bound
 
 We use the unions of generalized stars suggested immediately after the conjecture. A tree encodes the pattern. The root has no label. Every other node is a vertex, and every path from the root to a leaf gives one edge of the pattern. To control the probability that two distinct vertices receive the same image, we need pointwise bounds on later coordinates of a random edge given earlier coordinates. The bounds depend on how many nodes can branch off between the two levels.
