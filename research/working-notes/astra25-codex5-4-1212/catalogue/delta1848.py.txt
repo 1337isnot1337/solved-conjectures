@@ -1,0 +1,23 @@
+import os,sys,json,collections,pathlib
+w=pathlib.Path(os.environ['W'])
+exec((w/'sync1848.py').read_text().split("islist=collect")[0])
+ti=sys.argv[2]
+s0=json.loads((r/'issues.raw').read_text());p0=json.loads((r/'pullRequests.raw').read_text())
+for kind,old,extra in [('issues',s0,''),('pullRequests',p0,' '+prfields)]:
+ cs=None;seen={}
+ while True:
+  query='query($cs:String){repository(owner:"1337isnot1337",name:"solved-conjectures"){'+kind+'(first:50,after:$cs,orderBy:{field:UPDATED_AT,direction:DESC}){totalCount pageInfo{hasNextPage endCursor} nodes{'+common+extra+'}}}}'
+  d=call(query,dict(cs=cs))[kind];seen.update({v['number']:v for v in d['nodes'] if v["updatedAt"]>=ti})
+  if not d['pageInfo']['hasNextPage'] or d['nodes'][-1]["updatedAt"]<ti:break
+  cs=d['pageInfo']['endCursor']
+ was=set(v['number'] for v in old)
+ for n,v in seen.items():
+  add(n,v["comments"])
+  if (n not in was or v["state"]!="OPEN") and v["state"]!="CLOSED":
+   print(kind,n,v['title'][:65],v['state'])
+  elif v["state"]=="CLOSED":print(kind,n,v["title"][:65],"CLOSED")
+  elif n in (1695,1703,1747,1784,1402):print(n,v["headRefOid"][:10],v["mergeStateStatus"],v["commits"]["nodes"][0]['commit']['statusCheckRollup'])
+  if v["comments"]["totalCount"]>len(comments[n]):print("gap",n)
+ print(now(),kind,'delta',len(seen),'merged count',len(was-set(seen))+sum(1 for v in seen.values() if v["state"]=="OPEN"),flush=True)
+ save(kind+'delta.json',list(seen.values()))
+dump()

@@ -1,0 +1,32 @@
+import os,subprocess as s,re,json,sys
+from pathlib import Path
+d=Path(os.environ['D'])
+os.environ['GIT_INDEX_FILE']=str(d/'hindex')
+def g(*a,data=None):return s.check_output(['git',*a],input=data,text=True)
+b=g('rev-parse','origin/main').strip()
+h=g('show',b+':HISTORY.md')
+assert len(h.encode())>=399400
+f='docs/history-2026-12-01-08.md'
+assert not g('ls-tree',b,f)
+start=h.index('## 8 December 2026 — Window')
+end=h.index('## 29 November 2026 — Partial results')
+m=h[start:end]
+root=h[:start]+'## 1–8 December 2026\n\n[Read the history for 1–8 December](docs/history-2026-12-01-08.md), including the proof records, attribution changes and verification updates.\n\n'+h[end:]
+arch='# Research history for 1–8 December 2026\n\n[Full history](../HISTORY.md) · [Catalogue](../CONTENTS.md)\n\n'+m.replace('](results/','](../results/').replace('](docs/','](../docs/').rstrip()+'\n'
+assert arch.split('\n\n',2)[2].replace('](../results/','](results/').replace('](../docs/','](docs/').rstrip()==m.rstrip()
+assert max(len(root.encode()),len(arch.encode()))<390000
+files=set(g('ls-tree','-r','--name-only',b).splitlines())
+for l in re.findall(r'\]\(([^)]+)',m):
+ if l.startswith('https:'):continue
+ l=l.split('#')[0]
+ assert l in files or l.rstrip('/')+'/README.md' in files,l
+g('read-tree',b)
+for path,v in [('HISTORY.md',root),(f,arch)]:
+ blob=g('hash-object','-w','--stdin',data=v).strip()
+ g('update-index','--add','--cacheinfo','100644',blob,path)
+t=g('write-tree').strip()
+g('diff','--check',b,t)
+hsha=g('commit-tree',t,'-p',b,'-m','Keep the history below the GitHub Markdown API limit by linking the 1–8 December entries').strip()
+(d/'hsha').write_text(hsha+'\n')
+print(b,hsha,len(h.encode()),len(root.encode()),m.count('## '),'sections',flush=True)
+print(g('diff','--shortstat',b,hsha),flush=True)

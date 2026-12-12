@@ -1,0 +1,22 @@
+--- e946fc78c/research/erdos-burr-graham-sos-rainbow-four-cycle/check_latin_exponent.py
++++ early-draft/research/erdos-burr-graham-sos-rainbow-four-cycle/check_latin_exponent.py
+@@ -1,3 +1,3 @@
+-"""Small exact checks of pattern counts in the exponent and finite optimization proofs."""
++"""Small exact checks of pattern counts in LATIN-EXPONENT.md."""
+
+ from collections import Counter
+@@ -37,14 +37,4 @@
+                     for x,u,y,v in product(range(a),range(a),range(b),range(b)))
+         assert h == other
+-        # Keep pairs with symbol density >= q/2. Count the two
+-        # diagonals using one independent label per opposite pair.
+-        m = mask.bit_count()
+-        trimmed = {xy: z if 2*len(z)*a*b >= m else set()
+-                   for xy, z in labels.items()}
+-        assert 2*sum(map(len, trimmed.values())) >= m
+-        intercalates = sum(len(trimmed[x,y] & trimmed[u,v])
+-                           * len(trimmed[x,v] & trimmed[u,y])
+-                           for x,u,y,v in product(range(a),range(a),range(b),range(b)))
+-        assert intercalates * m <= 2*h*a*b
+         assert h * len(cells)**6 >= total * mask.bit_count()**6
+         actual = sum(1 for e in edges if e & mask == e)

@@ -1,0 +1,10 @@
+from pathlib import Path
+import sys, os
+sys.path.insert(0,'scripts')
+import check_lean_docs as docs
+for path in sys.argv[1:]:
+ f=Path(path)
+ print(f,flush=True)
+ e=list(docs.check_document(docs.ROOT,f,f.read_text()))
+ assert not e,(path,e[:10])
+print('All changed files pass check_document',flush=True)

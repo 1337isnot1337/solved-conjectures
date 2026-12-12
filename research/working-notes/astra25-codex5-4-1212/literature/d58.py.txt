@@ -1,0 +1,16 @@
+import os
+src=open(os.environ['W']+'/scan.py').read()
+exec(src.split("for term in")[0])
+w=w.parent/'d58';w.mkdir(exist_ok=True)
+for term in ['"Borwein" AND "Choi" AND "cyclotomic"','"cyclotomic Littlewood"','"Littlewood cyclotomic"','"Kevin Fathi"','"Littlewood polynomials" AND "unit circle"','"prime blocks" AND "Littlewood"']:
+ add('d'+str(len(qs)), 'https://api.datacite.org/dois?'+u.urlencode({'query':term,'page[size]':82}))
+for i,term in enumerate(['Borwein Choi','cyclotomic Littlewood','Littlewood polynomial']):
+ add('hex'+str(i),'https://hexagonmath.org/api/v1/works?q='+u.quote(term)+'&per_page=100')
+ add('pal'+str(i),'https://data.palomar-registry.org/api/v1/results?q='+u.quote(term))
+for i,url in enumerate(['https://www.sfu.ca/~schoia/paper/cyclo1.pdf','https://www.sfu.ca/~schoia/paper/cyclo2.pdf','https://zenodo.org/api/records/24850536','https://www.erdosproblems.com/search?q=cyclotomic','https://api.openalex.org/works?search=cyclotomic%20Littlewood%20polynomials&per_page=90','https://export.arxiv.org/api/query?search_query=all:%22cyclotomic%20Littlewood%22&sortBy=submittedDate&sortOrder=descending&max_results=70','https://raw.githubusercontent.com/openai/math/main/overview.tex','https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics','https://arxiv.org/search/?query=cyclotomic+littlewood&searchtype=all','https://www.ulam.ai/research/','https://oeis.org/search?q=cyclotomic%20Littlewood&fmt=json','https://raw.githubusercontent.com/openai/math/main/CONTENTS.md','https://api.crossref.org/works?query.bibliographic=Littlewood%20Borwein%20Choi%20cyclotomic%20polynomials&rows=40']):
+ add('src'+str(i),url)
+for i,term in enumerate(['repo:1337isnot1337/solved-conjectures "Borwein" "Choi" in:title,body','repo:the-omega-institute/trureturing repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards "cyclotomic Littlewood" OR "Borwein Choi"','repo:FlareZ123/sniper "Littlewood" "cyclotomic"','repo:1337isnot1337/solved-conjectures "cyclotomic Littlewood" in:comments','repo:google-deepmind/formal-conjectures repo:leanprover-community/mathlib4 "Borwein" "Choi"','repo:the-omega-institute/trureturing "Littlewood polynomial"','repo:lefttosolve2/open-math-agents "Littlewood polynomial"']):
+ add('gh'+str(i),'gh:search/issues?'+u.urlencode({'q':term,'per_page':100}))
+for i,term in enumerate(['"cyclotomic Littlewood"','"Borwein Choi"','"Littlewood cyclotomic"']):
+ add('repo'+str(i),'gh:search/repositories?'+u.urlencode({'q':term,'per_page':55}))
+exec('def go(k):'+src.split('def go(k):')[1].replace("'35'","'128'").replace("timeout=50","timeout=155").replace("max_workers=4","max_workers=2"))

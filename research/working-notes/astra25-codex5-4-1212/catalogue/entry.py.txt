@@ -1,0 +1,78 @@
+import sys,os,pathlib,json,re,collections,subprocess
+D=pathlib.Path(os.environ['W'])
+def read(name):return json.loads((D/name).read_text())
+def git(*args):return subprocess.check_output(['git',*args]).decode(errors='ignore')
+def write(name,items): (D/name).write_text('\n'.join(items)+'\n')
+prs={pr['number']:pr for pr in read('prs.json')}
+bypr={pr['number']:pr for pr in read('status.json')}
+issues={p['number']:p for p in read('opens.json') if not p.get('pull_request')}
+comments=collections.defaultdict(dict)
+for line in (D/'comments.jsonl').read_text().splitlines():
+ n,k,dt,b=json.loads(line); comments[n][k]=(dt,b)
+for name in ['recent.json','entryrecent.json']:
+ if not (D/name).exists():continue
+ for p in read(name):comments[int(p['issue_url'].split('/')[-1])][p['id']]=(p['created_at'],p['body'])
+print('issues, PRs, comments, missing',len(issues),len(prs),sum(len(comments[i]) for i in issues),[(i,v['comments'],len(comments[i])) for i,v in issues.items() if len(comments[i])<v['comments']][:20])
+print('PR status rows',collections.Counter((p['baseRefName'],p['mergeStateStatus']) for p in bypr.values()),'head mismatch', [n for n,p in prs.items() if p['head']['sha']!=bypr.get(n,{}).get('headRefOid')])
+print('Changes requested',[(n,p['reviewDecision']) for n,p in bypr.items() if p['reviewDecision']])
+print('closed',[(p['number'],p['closed_at'],p.get('pull_request',{}).get('merged_at')) for page in read('closed.json') for p in page if p.get('closed_at','')>'2026-12-11T18:00:00Z'])
+main=git('rev-parse','origin/main').strip()
+research=git('rev-parse','origin/research').strip()
+print(main,research)
+names=['results/','research/','docs/research-results/']
+filex=re.compile(r'(?i)/(?:[^/]*?(?:proof|verif|prior|review|audit)[^/]*|readme|solut.*)\.md$')
+def get_paths(ref):
+ return {f.split('\t')[1]:f.split()[2] for f in git('ls-tree','-r',ref,'--',*names).splitlines() if f.endswith('.md')}
+mp=get_paths(main);rp=get_paths(research);print('catalogued',len(set(p.split('/')[1] for p in mp if p.startswith('results/'))))
+def result_new(path):
+ return (path.startswith('results/') or path.startswith('docs/research-results/')) and filex.search(path)
+refs={}
+for n,p in bypr.items():
+ sha=p['headRefOid']
+ if p['baseRefName']!='main':continue
+ refs[n]=sha
+proc=subprocess.Popen(['git','cat-file','--batch-check'],stdin=subprocess.PIPE,stdout=subprocess.PIPE)
+g=proc.communicate(('\n'.join(refs.values())+'\n').encode())[0].decode().splitlines()
+print('missing objects',[n for n,r in zip(refs,g) if 'missing' in r])
+covered=collections.defaultdict(set); audit=[]
+for n,desc in zip(refs,g):
+ if 'missing' in desc:continue
+ raw=git('diff','--name-only','--diff-filter=ACM',main+'...'+refs[n],'--','results/','docs/research-results/')
+ for f in raw.splitlines():
+  if result_new(f):
+   covered[f.split('/')[1 if f.startswith('results/') else 2]].add(n)
+   audit.append((n,refs[n]+':'+f))
+print('publishable dirs collected',len(covered),'artifacts',len(audit))
+write('packages.tsv',[k+'\t'+','.join(map(str,sorted(v))) for k,v in sorted(covered.items())])
+topics=collections.defaultdict(list);ev=[];candidates=[]
+for n,v in issues.items():
+ cs=sorted(comments[n].values())
+ s=(v['body'] or '')+'\n'+'\n'.join(b for d,b in cs)
+ links=set(map(int,re.findall(r'(?:#|pull/)([0-9]+)\b',s))).intersection(prs)
+ links.update(i for i,p in bypr.items() if n in [z['number'] for z in p['closingIssuesReferences']['nodes']])
+ dirs=set(re.findall(r'(?:research|results|docs/research-results)/([\w.-]+)',s))
+ for name in dirs:
+  topics[name].append(n)
+  links.update(covered[name])
+ handoff=cs[-1][1] if cs else v['body'] or ''
+ if re.search('(?i)prior resolution|withdraw|priority correction|full (?:proof|solution|disproof|answer|resolution)|reviewed (?:proof|complete)|solved (?:the|this|on)|complete (?:argument|proof|solution|disproof|resolution)|counterexample|ready for publication|landed on',s):
+  ev.append(f'{n}\t{",".join(map(str,sorted(links)))}\t{v["title"][:75]}\t{re.sub(chr(10)," ",handoff[:240])}')
+  if not links:candidates.append(ev[-1])
+write('candidate.tsv',ev);write('triage.tsv',candidates)
+print('screened',len(ev),'needing triage',len(candidates))
+for f,oid in rp.items():
+ if f.startswith('research/') and filex.search(f):
+  audit.append((topics[f.split('/')[1]],oid))
+for f,oid in mp.items():
+ if result_new(f):audit.append(('main',oid))
+print('reviewing',len(audit),flush=True)
+with open(D/'evidence.tsv','w') as out:
+ pr=subprocess.Popen(['git','cat-file','--batch'],stdin=subprocess.PIPE,stdout=subprocess.PIPE)
+ for n,key in audit:
+  pr.stdin.write((key+'\n').encode());pr.stdin.flush(); line=pr.stdout.readline().decode().split()
+  if line[-1]=='missing':continue
+  text=pr.stdout.read(int(line[-1])+1).decode(errors='replace')
+  hits=[l[:340] for l in text.splitlines() if re.search('(?i)full (?:proof|solution|answer|conjecture)|prior resolution|independent (?:mathematical )?review|remains open|settl(?:ed|es)|resolv(?:e|es)|disprov(?:ed|es)|counterexample|partial|theorem[*. ]*[0-9]',l)]
+  print(n,key,line[0],re.sub(r'\s+',' ',text[:460]),' | '.join(hits[:3]+hits[-2:])[:1200],sep='\t',file=out)
+ pr.stdin.close();pr.wait()
+print('done')

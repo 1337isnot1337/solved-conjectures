@@ -1,0 +1,12 @@
+import os,sys
+from pathlib import Path
+w=Path(os.environ['W'])
+s=(w/'fresh.py').read_text()
+head=sys.argv[1]
+assert len(head)==40
+s=s.replace("w/'pubfresh'","w/'pub'").replace('e14c9886488fd3ba50ce3173c99ec5c51c145e53',head)
+s=s.replace(" assert slug in data,file"," assert slug in data,file")
+s=s.replace("assert set(newa)==matching",'''newa['HISTORY.md']=olda['HISTORY.md'].replace('# History\\n','# History\\n\\n## 12 December 2026 — Permutation statistics\\n\\n[@NSXSHINOBI and Codex](results/babson-steingrimsson-integrality/) disprove the unrestricted extension of Babson and Steingrímsson’s fixed cutoff in every mean degree from four on.\\n',1)
+assert len(newa['HISTORY.md'].encode()) < 400000
+assert set(newa)==matching''')
+(w/'intnext.py').write_text(s)

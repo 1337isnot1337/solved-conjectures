@@ -1,0 +1,16 @@
+import os
+src=open(os.environ['W']+'/scan.py').read()
+exec(src.split("for term in")[0])
+w=w.parent/'d864';w.mkdir(exist_ok=True)
+for term in ['"one repeated sum"','"Erdős 864"','"Sidon" AND "exceptional sum"','"quasi Sidon" AND "Freud"','"Erdős" AND "Freud" AND "Sidon"','"A389182"']:
+ add('d'+str(len(qs)), 'https://api.datacite.org/dois?'+u.urlencode({'query':term,'page[size]':80}))
+for i,term in enumerate(['Erdős 864','Sidon','one repeated sum']):
+ add('hex'+str(i),'https://hexagonmath.org/api/v1/works?q='+u.quote(term)+'&per_page=100')
+ add('pal'+str(i),'https://data.palomar-registry.org/api/v1/results?q='+u.quote(term))
+for i,url in enumerate(['https://www.erdosproblems.com/864','https://www.erdosproblems.com/forum/thread/864','https://hrj.episciences.org/125/pdf','https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/864.lean','https://www.erdosproblemaday.com/report/864','https://zenodo.org/api/records/25120594','https://www.erdosproblems.com/forum/thread/864/proof-claims','https://export.arxiv.org/api/query?search_query=all:%22Sidon%20set%22&sortBy=submittedDate&sortOrder=descending&max_results=85','https://raw.githubusercontent.com/conjectures-io/conjectures-contribution/main/contributions/erdos-864/index.md','https://api.openalex.org/works?search=Sidon%20Freud%20repeated%20sum&per_page=70','https://www.ulam.ai/research/erdos864.pdf','https://raw.githubusercontent.com/teorth/erdosproblems/main/data/problems.yaml','https://oeis.org/A389182/internal','https://api.crossref.org/works?query.bibliographic=Erdos%20Freud%20Sidon%20repeated%20sum&rows=28','https://erdosproblems.ai/wiki/problems/additive_bases/E0864','https://api.scinet.pub/p/a0663382-832f-4f5d-8b25-ad9244403904','https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/0022-314X(91)90083-N/citations?fields=title,abstract,year&limit=400','https://api.opencitations.net/index/v2/citations/doi:10.1016/0022-314X(91)90083-N','https://raw.githubusercontent.com/openai/math/main/CONTENTS.md']):
+ add('src'+str(i),url)
+for i,term in enumerate(['repo:1337isnot1337/solved-conjectures "Erdős 864" OR "Erdős #864" OR "repeated sum" in:title,body','repo:the-omega-institute/trureturing repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards "Erdos 864" OR "one repeated sum"','repo:FlareZ123/sniper "Erdős 864" OR "A389182"','repo:1337isnot1337/solved-conjectures "Erdős 864" OR "A389182" in:comments','repo:google-deepmind/formal-conjectures repo:leanprover-community/mathlib4 "864" "Erdos" "Sidon"','repo:the-omega-institute/trureturing "A389182"','repo:lefttosolve2/open-math-agents "Erdős 864" OR "Erdos #864"']):
+ add('gh'+str(i),'gh:search/issues?'+u.urlencode({'q':term,'per_page':100}))
+for i,term in enumerate(['erdos864','"Erdős 864"','"Erdos-864"']):
+ add('repo'+str(i),'gh:search/repositories?'+u.urlencode({'q':term,'per_page':55}))
+exec('def go(k):'+src.split('def go(k):')[1].replace("'35'","'110'").replace("timeout=50","timeout=128").replace("max_workers=4","max_workers=2"))

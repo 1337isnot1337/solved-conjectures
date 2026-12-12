@@ -1,0 +1,23 @@
+diff --git a/research/erdos-1060-divisor-sum/SIEVE.md b/research/erdos-1060-divisor-sum/SIEVE.md
+index 89f6cadf8..60ae31f6b 100644
+--- a/research/erdos-1060-divisor-sum/SIEVE.md
++++ b/research/erdos-1060-divisor-sum/SIEVE.md
+@@ -55,12 +55,12 @@ For a solution, record all exponents above $`X`$. For each prime at most $`X`$ d
+ The small indices give
+
+ ```math
+- \sigma(p)=p+1,\qquad \sigma(p^2)= F_1(p),
+-```
+-
+-```math
+- \sigma(p^3)=(p+1)F_0(p),\qquad
+- \sigma(p^5)=(p+1)F_1(p)F_{-1}(p).
++\begin{aligned}
++ \sigma(p)&=p+1,&
++ \sigma(p^2)&= F_1(p),\\
++ \sigma(p^3)&=(p+1)F_0(p),&
++ \sigma(p^5)&=(p+1)F_1(p)F_{-1}(p).
++\end{aligned}
+ ```
+
+ A larger prime can divide $`p+1`$ only for $`p=2`$. Thus among the exponents $`1,2,3,5`$ any active ones occur at $`O(X/(\log X)^2)`$ bases by (3). Their extra cost is at most a factor 5 per such base, even in the presence of $`B_p`$, since $`1+|B_p|+4\le5(1+|B_p|)`$. This proves (2). Restricting the record directly to the exponents in (1) and omitting the fixed zero tail proves (1).

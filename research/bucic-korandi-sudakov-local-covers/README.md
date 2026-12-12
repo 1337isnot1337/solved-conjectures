@@ -26,3 +26,9 @@ almost all those covers.
 
 **Lean status:** none. Written proof, [finite diagnostics](check_partitions.py)
 and author checks. No independent review.
+
+## Separate cutoff draft
+
+[Sharp tests with two choices in each part](BINARY.md) and
+[unfinished extensions](CUTOFF-NOTES.md) address the cutoff question.
+The unrestricted cutoff remains open.

@@ -1,0 +1,4 @@
+import json,subprocess
+names=['b2f1d79b','598a73ed','5ce7d711','a25f7656']
+fields=' '.join(f't{i}: object(expression:"{p["sha"]}"){{...on Commit{{oid committedDate pushedDate}}}}' for i,p in enumerate(json.load(open('flcommits'))) if p['sha'][:8] in names)
+q='query{repository(owner:"FlareZ123",name:"sniper"){'+fields+'}}';subprocess.run(['gh','api','graphql','-f','query='+q])

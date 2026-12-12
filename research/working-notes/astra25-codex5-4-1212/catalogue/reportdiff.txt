@@ -1,0 +1,12 @@
+from pathlib import Path
+import sys, re,collections
+a,b=[{x.split('\t')[2]:x.split('\t') for x in Path(t+'/evidence.tsv').read_text().splitlines()} for t in sys.argv[1:]]
+p={s.split()[2]:s.split('\t')[1] for s in Path(sys.argv[2]+'/tree').read_text().splitlines()}
+print("new",len(b.keys()-a.keys()))
+rs=collections.defaultdict(list)
+for k in b.keys()-a.keys():
+ i,f,sha,title,hits=b[k][:5]
+ if i.startswith('[') and re.search('(?i)full (?:proof|resolution|solution|answer)|complete (?:proof|argument|resolution)|independent (?:mathematical )?review|proves? (?:the )?(?:conjecture|original|full)|resolves? (?:the )?(?:problem|conjecture)|counterexample|settles?',title+' '+hits):
+  rs[p[k].split('/')[1]].append((i,p[k].split('/')[-1]))
+print(len(rs))
+for k,v in sorted(rs.items()):print(k,','.join(sorted(set(a for a,b in v)))[:40],','.join(b for a,b in v)[:52])

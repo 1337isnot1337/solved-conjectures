@@ -1,0 +1,8 @@
+--- e946fc78c/research/erdos-burr-graham-sos-rainbow-four-cycle/LATIN-PROFILE.md
++++ early-draft/research/erdos-burr-graham-sos-rainbow-four-cycle/LATIN-PROFILE.md
+@@ -106,5 +106,4 @@
+ 1. [Erdős 810](https://www.erdosproblems.com/810) has a positive answer. There exists $`\epsilon>0`$ such that every sufficiently large $`n`$ admits an $`n`$-vertex graph with at least $`\epsilon n^2`$ edges and at most $`n`$ colors in which every four-cycle is rainbow.
+ 2. There is a constant $`K\ge1`$ such that for each sufficiently large integer $`N`$ there is a finite template $`F`$ on three nonempty parts of arbitrary sizes with
+-
+ ```math
+  \frac1{KN}\le q=q(F)\le\frac K N,\qquad

@@ -1,0 +1,91 @@
+import os, shutil, sys, subprocess
+from pathlib import Path
+d=Path(os.environ['d'])
+stem="holroyd-talbot"
+wd=Path.cwd()
+work=Path((d/'htworkdir').read_text().strip())
+research=wd/'research'/stem
+os.chdir(work)
+def git(*a):return subprocess.check_output(('git',)+a,text=True).strip()
+assert not git('status','--porcelain')
+assert git('rev-parse','origin/main')==git('rev-parse','HEAD')
+assert git('rev-parse','HEAD')=='c568ea65d55750500c3a29a1f12802b3fe9d41e6'
+idx=Path('README.md')
+old=idx.read_text()
+sys.path.insert(0,str(work/'scripts'))
+from check_readme_verification import parse_results
+from check_lean_docs import check_document, ROOT
+ranks=parse_results(old)
+print('base',len(ranks),'ranked rows')
+dest=Path('results')/stem
+dest.mkdir()
+for leaf in ['clique-trees.md','independent-traces.md','double-partitions.md','trace-review.md','check_clique_trees.py','check_double_partitions.py']:
+ shutil.copy2(research/leaf,dest/leaf)
+def change(path,anchor,replacement):
+ p=Path(path)
+ t=p.read_text()
+ assert t.count(anchor)==1,(p,anchor,t.count(anchor))
+ p.write_text(t.replace(anchor,replacement))
+def before(path,anchor,addition):change(path,anchor,addition+anchor)
+def after(path,anchor,addition):change(path,anchor,anchor+addition)
+p=dest/'clique-trees.md'
+change(p,'Written research checkpoint, 12 December 2026.', 'Written partial theorem, 12 December 2026.')
+change(p,'Partial theorem, with imported exterior trace estimates.', 'The proof uses imported exterior trace estimates.')
+change(p,'python3 research/holroyd-talbot/check_clique_trees.py','python3 results/holroyd-talbot/check_clique_trees.py')
+change(p,'[November note](README.md)', '[November note](https://github.com/1337isnot1337/solved-conjectures/blob/99ed4da99dec528dee5cc19fea764af8e5c722f2/research/holroyd-talbot/README.md)')
+(dest/'README.md').write_text(r"""# Holroyd–Talbot and unanchored double partitions
+
+**Partial result on the graph conjecture.** In every disjoint union of at least three complete multipartite graphs, each with at least two nonempty parts, every largest intersecting family of independent $r$-sets is a full star whenever $2r$ is at most the sum of the smallest part sizes. This includes equality at the threshold. The part sizes are arbitrary.
+
+The conclusion also holds with arbitrary positive weights on a set of ranks up to this threshold. This answers the anchor-removal question in [Borg and Holroyd's discussion between Theorems 1.5 and 1.6](https://staff.um.edu.mt/peter.borg/publications/paper1_final.pdf) for widths at least three. A two-component example in the proof explains the width restriction on strictness.
+
+| Argument | Scope |
+|---|---|
+| [Independent traces](independent-traces.md) | A weighted star bound when a single independent set meets every pairwise intersection. |
+| [Double partitions](double-partitions.md) | Compression, all part sizes and the equality case, including the boundary. |
+| [Clique separators](clique-trees.md) | Both Holroyd–Talbot conclusions for a different class, including equal-facet chordal complements and small overlaps of maximal independent sets. |
+| [Audit and finite checks](trace-review.md) | Sources, precise assumptions, proof checks and commands for the [trace checks](check_double_partitions.py) and [separator checks](check_clique_trees.py). |
+
+[Conjecture 12 of Holroyd and Talbot](https://arxiv.org/pdf/math/0307073) concerns all finite graphs. The hypotheses here leave the [general case](https://github.com/1337isnot1337/solved-conjectures/issues/348) open. This entry is outside the ranked solutions table.
+
+Written proofs with an author audit and finite cross-checks. No Lean formalization. No independent review or external refereeing.
+""")
+before(idx,'- [Erdős’s triangle-free bipartization conjecture](results/erdos-23-vega/).', '- [Holroyd–Talbot and unanchored double partitions](results/holroyd-talbot/). Every extremizer is a full star for arbitrary widths at least three, even at the threshold. A separate theorem treats graphs with small overlaps of maximal independent sets.\n')
+assert parse_results(idx.read_text())==ranks
+before('CONTENTS.md','- **Erdős’s triangle-free bipartization conjecture (partial).**',"""- **Holroyd–Talbot and unanchored double partitions.** The [weighted theorem](results/holroyd-talbot/) proves strict Erdős–Ko–Rado for arbitrary part sizes and widths at least three, including the boundary. An independent-set trace inequality and a separate clique-tree argument give further cases. The unrestricted graph conjecture remains open. Written proofs, author audit and finite checks.
+
+""")
+before('HISTORY.md','## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold',"""## 12 December 2026 — Removing the anchor from double partitions
+
+The [Holroyd–Talbot partial results](results/holroyd-talbot/) include the strict weighted star theorem for every unanchored double partition of width at least three, the independent-trace inequality and a clique-separator theorem. The general graph conjecture stays open. The ranked table is unchanged.
+
+""")
+before('docs/lean-status.md','| Erdős–Gyárfás abelian covers |','| Holroyd–Talbot and unanchored double partitions | Not formalized | [Written results](../results/holroyd-talbot/) for independent traces, unanchored double partitions and clique separators. The finite checks test counting identities and small examples. The arbitrary graph case is open. |\n')
+before('docs/verification.md','## Erdős’s triangle-free bipartization conjecture (Vega partial theorem)',"""## Holroyd–Talbot and unanchored double partitions
+
+The [audit](../results/holroyd-talbot/trace-review.md) describes the finite tests of the cyclic inequalities, exact available sets, balanced profiles and separator merges. Run both scripts with Python 3.12 from the repository root.
+
+```sh
+python3 results/holroyd-talbot/check_double_partitions.py
+python3 results/holroyd-talbot/check_clique_trees.py
+```
+
+The general arguments are written proofs. The checks use only the standard library.
+
+""")
+before('.github/workflows/verify.yml','      - name: Verify partial results for Frankl, Lonely Runner and Erdős–Gyárfás',"""      - name: Check trace and separator counts for the Holroyd–Talbot partial results
+        run: |
+          python3 results/holroyd-talbot/check_double_partitions.py
+          python3 results/holroyd-talbot/check_clique_trees.py
+""")
+before('scripts/build_site.py','    "wild-number-complete-graphs": "Graph theory and discrete geometry",','    "holroyd-talbot": "Graph theory and discrete geometry",\n')
+before('scripts/build_site.py','    "Erdős–Gyárfás abelian covers": "erdos-gyarfas-abelian-covers",','    "Holroyd–Talbot and unanchored double partitions": "holroyd-talbot",\n')
+before('site/search-aliases.json','  "erdos-23-vega": [','  "holroyd-talbot": ["Holroyd Talbot", "Borg Holroyd", "unanchored double partitions", "independent traces", "complete multipartite graphs", "clique trees", "Erdos Ko Rado", "math/0307073", "10.1016/j.disc.2008.05.052"],\n')
+subprocess.check_call(['git','add','--','README.md','CONTENTS.md','HISTORY.md','docs/lean-status.md','docs/verification.md','.github/workflows/verify.yml','scripts/build_site.py','site/search-aliases.json',str(dest)])
+paths=[Path(f) for f in git('diff','--cached','--name-only').splitlines() if f.endswith('.md')]
+errors=[f'{p}:{n}:{e}' for p in paths for n,e in check_document(ROOT,p,p.read_text())]
+print('Markdown',len(paths),'issues',len(errors),*errors[:10],sep='\n')
+assert not errors
+subprocess.check_call(['git','diff','--cached','--check'])
+subprocess.check_call(['git','commit','-m','Prove strict weighted EKR for unanchored double partitions and give graph partials (#348)'])
+print(git('rev-parse','HEAD'))

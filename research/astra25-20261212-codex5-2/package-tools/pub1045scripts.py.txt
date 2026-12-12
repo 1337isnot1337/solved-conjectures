@@ -1,0 +1,55 @@
+from pathlib import Path
+import subprocess as sp
+import os
+slug = "erdos-1045-even"
+folder = "results/"+slug
+out = Path(folder)
+out.mkdir(exist_ok=True)
+sha = Path(os.environ["D"]+"/pushed7").read_text().strip()
+orig = "https://github.com/1337isnot1337/solved-conjectures/blob/41f872f988379833fa0efb09b66a58d9ee5d5219/research/"+slug+"/tree-instability.md"
+def get(f):
+    return sp.check_output(["git","show",sha+":research/"+slug+"/"+f],text=True)
+for file in ["check_fourier.py", "check_trace.py", "fourier.md", "trace.md"]:
+    s = get(file).replace('tree-instability.md#1-the-graph-and-its-multipliers','graph.md').replace('](tree-instability.md)',']('+orig+')')
+    (out/file).write_text(s)
+s = get("tree-instability.md").split("## 1. The graph and its multipliers")[1].split("It remains to rule out a tree")[0]
+s = s.replace("Tang, "+chr(96)+"2]","Tang, Section 2]").replace("The points are distinct.","The points at any local maximum of positive product are distinct.")
+(out/"graph.md").write_text("# The diameter graph and its multipliers\n\nThis is the common setup from the [earlier research proof]("+orig+"#1-the-graph-and-its-multipliers). It applies to local maxima with distinct sites. The [two-motion test](trace.md) rescales the diameter to one, and the [Fourier estimate](fourier.md) uses diameter two."+s.rstrip()+"\n")
+def before(path,anchor,line):
+    p=Path(path)
+    s=sp.check_output(["git","show","HEAD:"+path],text=True)
+    assert s.count(anchor)==1,(path,anchor,s.count(anchor))
+    p.write_text(s.replace(anchor,line+"\n"+anchor))
+def after(path,anchor,line):
+    p=Path(path)
+    s=sp.check_output(["git","show","HEAD:"+path],text=True)
+    assert s.count(anchor)==1,(path,anchor,s.count(anchor))
+    p.write_text(s.replace(anchor,anchor+"\n"+line))
+label="Even orders in the Erdős–Herzog–Piranian distance product problem"
+before("README.md","- [Erdős’s bounded blocking-set problem]",f"- [{label}]({folder}/). For at least 1,600 points, every maximizer has a single odd cycle in its diameter graph and all its active multipliers are positive. The cycle length and symmetries for general even orders remain open.")
+before("CONTENTS.md","- **Erdős’s bounded blocking-set problem.",f"- **{label}.** For every order from 1,600 onward the diameter graph of any planar maximizer is connected with a unique odd cycle and every active multiplier is positive. A [second-variation inequality]({folder}/trace.md) holds at all orders for a tree or a zero multiplier. A [Fourier comparison]({folder}/fourier.md) rules both out above the stated cutoff using Puniru’s computer-assisted entropy estimate. The three-leaf and symmetry predictions for even orders remain open. [Statement, scope and checks]({folder}/)")
+before("docs/lean-status.md","| Erdős’s minimum overlap problem |",f"| {label} | Not formalized | Written proof with an external computer-assisted entropy estimate. No Lean formalization. [Scope and checks](../{folder}/) |")
+before("docs/verification.md","## Erdős’s arbitrary-cardinal bipartization conjecture",f"""## {label}
+
+Run both commands from the repository root with assertions enabled.
+
+    python3 -I -B {folder}/check_trace.py
+    python3 -I -B {folder}/check_fourier.py
+
+The [algebra check](../{folder}/check_trace.py) tests the trace and elimination identities on 248 rational point and origin pairs. The [Fourier check](../{folder}/check_fourier.py) verifies the new polynomial and rational estimates, including the strict final bound. These scripts do not rerun the external chord-layer entropy proof. See the [audit and dependency record](../{folder}/audit.md).
+""")
+before(".github/workflows/verify.yml","      - name: Check the protected recoloring step in Komjáth’s problem",f"""      - name: Check the diameter graph trace and Fourier constants for Erdős 1045
+        run: |
+          python3 -I -B {folder}/check_trace.py
+          python3 -I -B {folder}/check_fourier.py""")
+after("HISTORY.md","# History",f"""
+## 12 December 2026 — Diameter graphs of distance-product maximizers
+
+For [Erdős problem 1045]({folder}/), two tree motions and a Fourier estimate rule out a tree or a zero diameter multiplier at every order from 1,600 onward. The proof uses Puniru’s chord-layer entropy theorem. The partial result leaves the exact even-order graph and symmetry questions open. The ranked results table is unchanged.""")
+p=Path("scripts/build_site.py")
+s=sp.check_output(["git","show","HEAD:"+str(p)],text=True)
+for marker,addition in [('PARTIAL_CATEGORIES = {','    "'+slug+'": "Graph theory and discrete geometry",'),('STATUS_LABEL_SLUGS = {','    "'+label+'": "'+slug+'",')]:
+    assert s.count(marker)==1
+    s=s.replace(marker,marker+"\n"+addition)
+p.write_text(s)
+before("site/search-aliases.json",'  "erdos-1146-expansion":','  "erdos-1045-even": ["Erdős problem 1045", "Erdos 1045", "Erdos Herzog Piranian", "Cambie Decadt Dong Hu Tang", "Conjecture 4", "arXiv:2603.07088", "planar diameter graph", "product of distances", "Fekete points", "maximum discriminant"],')

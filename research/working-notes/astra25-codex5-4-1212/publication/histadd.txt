@@ -1,0 +1,11 @@
+from pathlib import Path
+p=Path('docs/history-2026-12-12.md')
+s=p.read_text()
+assert s.startswith('# Research history for 12 December 2026\n') and '\n## ' in s and 'NSXSHINOBI' not in s
+t="""## 12 December 2026 — Permutation statistics
+
+[@NSXSHINOBI and Codex](../results/babson-steingrimsson-integrality/) disprove the unrestricted fixed-cutoff extension of Babson and Steingrímsson’s question in every mean degree from four on. Their integer-valued pattern statistics admit nonnegative half-integer coefficients but no nonnegative integer coefficients at the same length limit. The construction does not treat cubic growth or larger output lengths.
+
+"""
+print(len(s))
+p.write_text(s.replace('\n## ','\n'+t+'## ',1))

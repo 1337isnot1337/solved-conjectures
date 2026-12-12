@@ -1,0 +1,29 @@
+from pathlib import Path
+import json,re,sys,subprocess
+sys.path.insert(0,'../pubfresh/scripts')
+from check_readme_verification import parse_results
+from collections import Counter
+m=json.load(open('new-build-manifest.json'));p=json.load(open('latestprovenance.json'));r=json.load(open('deploylatest.json'))
+s=Path('hostedREADME').read_text();slug='erdos-810-typical-latin';t=m['results']
+print(p['mode'],p['rendered_source']['commit'],r['conclusion'],m['source_dirty'],Counter(i['scope'] for i in t),Counter(i['status'] for i in t))
+assert p['mode']=='current' and p['rendered_source']['commit']==m['source_commit']=='ce882930ce6d3dfa43bfbf5bb30d28293451c368'
+assert r['conclusion']=='success' and not m['source_dirty']
+assert all(any(n['name']==j and n['conclusion']=='success' for n in r['jobs']) for j in ['build','publish','catalogue-freshness'])
+ranked=parse_results(s); primary=[z for z in t if z['slug'] in {a for _,a,b in ranked}]
+print('Ranked',len(ranked),len(primary),'exact order', [z['slug'] for z in primary]==[a for _,a,b in ranked])
+print('Statuses',Counter((b,z['status']) for (_,a,b),z in zip(ranked,primary)))
+f=[z['slug']for z in t if z['scope']=='partial'];partial=s.split('## Partial results on open problems')[1].split('## ')[0]
+print('Partials first',f[:3],len(f),f.index(slug))
+ss=re.findall(r'(?m)^- \[.*?\]\(results/([^/\)]+)/',partial);print('README partials',len(ss),ss.index(slug),ss[:3],ss==f)
+print('rel',set(ss)^set(f))
+entry=[z for z in t if z['slug']==slug];print(entry);assert len(entry)==1 and entry[0]['scope']=='partial' and entry[0]['status']=='none'
+landing=Path('new-index810').read_text()
+routes=[z['route']for z in m['pages']if z['route'].startswith('results/'+slug+'/')]
+assert len(routes)==7
+for i,path in enumerate(routes):
+ assert '/solved-conjectures/'+path in landing
+ fname='page-'+path.rstrip('/').split('/')[-1]
+ if not Path(fname).exists():subprocess.run(['curl','-fsSL','--retry','2','--max-time','100','-o',fname,'https://itsdavis.com/solved-conjectures/'+path+'?after=1731'],check=True)
+ h=Path(fname).read_text()
+ assert 'latin' in h.lower() and '<math' in h
+ print(fname,len(h),h.count('<math'))

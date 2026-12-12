@@ -1,0 +1,64 @@
+"""Inspect published-branch GitHub HTML and the corresponding native MathML."""
+from pathlib import Path
+from html.parser import HTMLParser
+import os, sys, subprocess as sp, json, re
+from concurrent.futures import ThreadPoolExecutor
+from collections import Counter
+d=Path(os.environ['d'])
+topic=sys.argv[1]
+if topic=='er':
+ dest=d/'erhtml'; head=(d/'erpub-sha').read_text().strip()
+ root=Path((d/'erworkdir').read_text().strip())
+elif topic=='ht':
+ dest=d/'hthtml'; head=(d/'htpub-sha').read_text().strip()
+ root=Path((d/'htworkdir').read_text().strip())
+else:
+ dest=d/'preview2'; head='48b20d9c45db9ed472f1d3970631e29af8d07318'
+ root=d/'pub2'
+os.chdir(root)
+dest.mkdir(exist_ok=True)
+names=sp.check_output(['git','diff','--name-only',head+'~1' if topic in ('ht','er') else '8b9b4119de0c37e8c9ba796abcba3d46a1f369ea',head,'--','*.md'],text=True).splitlines()
+def ensure(name):
+ path=dest/name.replace('/','_')
+ if path.exists() and path.stat().st_size>100:return
+ for i in range(6):
+  try:
+   link='repos/1337isnot1337/solved-conjectures/contents/'+name+'?ref='+head
+   res=sp.run(['gh','api','-H','Accept: application/vnd.github.html+json',link],capture_output=True,timeout=150)
+   if res.returncode==0 and b'<article' in res.stdout:
+    path.write_bytes(res.stdout);print('downloaded',name,len(res.stdout),flush=True);return
+   print('retry',name,i,res.stderr[:87],flush=True)
+  except Exception as e: print(str(e)[:90],flush=True)
+ raise RuntimeError(name)
+
+class Inspection(HTMLParser):
+ def __init__(self):
+  super().__init__()
+  self.tags=Counter();self.urls=[];self.wrong=[]
+ def handle_starttag(self, tag, attrs):
+  self.tags[tag]+=1
+  data=dict(attrs)
+  if tag=='a':self.urls.append(data.get('href',''))
+  if tag in ('merror','math-error') or 'math-error' in data.get('class',''): self.wrong.append((tag,data.get('id')))
+def preview(a):
+ path=dest/a.replace('/','_')
+ html=path.read_text()
+ gh=Inspection();gh.feed(html)
+ if gh.tags['article']==0 or gh.wrong:raise ValueError(a)
+ r=Path(a).with_suffix('')
+ if r.name=='README': r=r.parent
+ if a=='CONTENTS.md': r=Path('catalogue')
+ top=Path('_site')/str(r).lower()/'index.html'
+ here='PENDING'
+ if top.exists():
+  native=Inspection();native.feed(top.read_text())
+  if native.wrong:raise ValueError((a,native.wrong[:2]))
+  here=(native.tags['math'],native.tags['table'],len(native.urls))
+ print(a,(gh.tags['math-renderer'],gh.tags['table'],len(gh.urls)),here,flush=True)
+ if 'results/' in a:
+  print('proof links',[(u[:150]) for u in gh.urls if '.md' in u or '.py' in u][:4],flush=True)
+if len(sys.argv)>2 and sys.argv[2]=='get':
+ with ThreadPoolExecutor(2) as pool:list(pool.map(ensure,names))
+else:
+ for n in names:preview(n)
+ print("completed",len(names),head,flush=True)

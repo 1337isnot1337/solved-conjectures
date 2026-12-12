@@ -1,0 +1,35 @@
+# Archival source only. Requires the original snapshot and working files.
+from pathlib import Path
+import os,subprocess,json
+def old(ref,name):return subprocess.check_output(['git','show',ref+':'+name],text=True)
+base=os.environ['MERGE_BASE']
+p='docs/history-2026-12-12.md'
+t=old(base,p)
+early=old('8136844cc',p)
+initial=old('7fc643ae8',p)
+anchor='## 12 December 2026 — Restricted sharp bounds'
+x=initial.index(anchor)
+assert initial[:x]==early[:x] and early.endswith(initial[x:])
+addition=early[x:early.index(anchor)]
+assert 'yan-peng-linear-perfection' in addition and 'yan-peng-disjoint-unions' in addition and addition[:100] not in t
+pos=t.index(anchor)
+Path(p).write_text(t[:pos]+addition+t[pos:])
+h=old(base,'HISTORY.md')
+lines=h.splitlines(True)
+for i,s in enumerate(lines):
+ if '](docs/history-2026-12-12.md)' in s:
+  print('BEFORE',s[:600])
+  if 'covers Chen' in s:
+   lines[i]=s.replace('covers Chen','covers both Yan–Peng conjectures, Chen',1).replace('including Erdős 312.','e.g. Erdős 312.')
+  elif 'includes ' in s and 'includes the Chen' in s:
+   lines[i]=s.replace('includes the Chen','includes both Yan–Peng conjectures, the Chen',1)
+  else:
+   lines[i]=s.rstrip()+' The dated record also includes both Yan–Peng conjectures.\n'
+  print('AFTER',lines[i][:600])
+  break
+else:
+ print('No prior daily index in root')
+ lines.insert(2,'## 12 December 2026 — Linear hypergraphs and disjoint unions\n\n[Both Yan–Peng conjectures](docs/history-2026-12-12.md) hold for sufficiently large orders at fixed uniformity.\n\n')
+h=''.join(lines)
+Path('HISTORY.md').write_text(h)
+print('history',len(h.encode()),len(json.dumps({'mode':'gfm','text':h}).encode()))

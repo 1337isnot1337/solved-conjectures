@@ -1,0 +1,1757 @@
+Historical source archive, 12 December 2026
+
+One-off publication, inventory and validation helpers, preserved as plain text.
+The helpers refer to historical refs and intermediate inputs that are no
+longer available. Some change files, commits or branches if run. Do not
+execute the archive. The scratch directory is replaced by <scratch>.
+Outputs, dependencies, downloaded sources, caches and run records are
+excluded. Mathematical scripts are separate. The exact energy additions
+are in the Goodman verifier.
+
+Contents
+checkprs.sh
+checkround.py
+compress-status.py
+delta.sh
+fast85.sh
+finish1516.py
+gates.sh
+gates85-current.sh
+inventory.sh
+latest.py
+local.py
+mkreview.py
+ms804.sh
+newproof.py
+plane-pub.py
+promote.py
+promote769.py
+promote804.py
+pub85-mathsite.sh
+push-single.sh
+push1516c.sh
+push1516r.sh
+push769.sh
+push954.sh
+pushplane.sh
+pushrat.sh
+quick1516.sh
+quick769.sh
+quick769v2.sh
+quick804.sh
+quick85.sh
+read.py
+recon.py
+refresh1.sh
+research-push.sh
+resolve830.py
+review-inventory.py
+review-scan.py
+round.sh
+round2.sh
+scoped.py
+send-wy.sh
+site769.sh
+site769v2.sh
+site804.sh
+site85.sh
+stage1516.py
+targets.py
+triple-gates.sh
+triple.py
+
+===== checkprs.sh =====
+#!/usr/bin/env bash
+set -eu
+cd <scratch>/pub85
+for n in "$@"; do
+ gh pr view "$n" --json state,headRefOid,mergeStateStatus,mergedAt,statusCheckRollup --jq '[.state,.headRefOid[:9],.mergeStateStatus,.mergedAt],(.statusCheckRollup|group_by([.name,.conclusion,.status])|map([.[0].name,.[0].conclusion,.[0].status,length]))' >"../host$n.txt"
+ echo "PR $n"; head -c 900 "../host$n.txt"; echo
+done
+git ls-remote origin 'refs/heads/main'
+
+===== checkround.py =====
+import json, re,collections,pathlib,sys
+def jl(p): return [json.loads(l) for l in open(p)]
+I={i['number']:i for i in jl('../open.jsonl')}
+pr={p['number']:p for p in jl('../pr.jsonl')}
+oldP={p['number']:p for p in jl('prev-pr.jsonl')}
+P={p['number']:p for p in json.load(open('review/status.json'))}
+C=collections.defaultdict(list)
+for n,i,t,b in jl('review/comments.jsonl'):C[n].append((t,i,b or ''))
+def checks(v):
+ return {x.get('name',x.get('context')):x.get('conclusion') or x.get('status',x.get('state')) for x in ((v['commits']['nodes'][0]['commit']['statusCheckRollup'] or {}).get('contexts',{}).get('nodes',[]))}
+if __name__=='__main__':
+ print(collections.Counter((p['baseRefName'],p['mergeStateStatus']) for p in P.values()))
+ for b in ('main','research'):
+  for k in ['FAILURE','CANCELLED','QUEUED','IN_PROGRESS','PENDING']:
+   a=[n for n,p in P.items() if p['baseRefName']==b and k in checks(p).values()]; print(b,k,len(a),a[:12])
+ print('NEW PRs main')
+ for n,p in pr.items():
+  if n in oldP or p['base']!='main':continue
+  print(n,p['title'][:58],P.get(n,{}).get('mergeStateStatus'),str(sorted(set(checks(P[n]).values()))) if n in P else '')
+ for n in [1695,1699,1702,1704,1707,1703,1711,1323]:
+  if n in P: print(n,P[n]['mergeStateStatus'],checks(P[n]).get('github-math'),checks(P[n]).get('build'))
+ if pathlib.Path('review/handoffs.tsv').exists():
+  H={int(l.split('\t')[0]):l.rstrip('\n').split('\t') for l in open('review/handoffs.tsv')}
+  print('published?',[(n,I[n]['title'][:18]) for n,h in H.items() if h[1]=='published?'])
+  print('candidates',[(n,I[n]['title'][:19]) for n,h in H.items() if h[1]=='candidate'])
+  print('other possible',[(n,I[n]['title'][:18]) for n,h in H.items() if h[1]=='other' and re.search('complete (?:written )?(?:resolution|proof)|fully (?:solved|proved)|close[sd]? #|already published|prior resolution',h[-1],re.I)])
+
+===== compress-status.py =====
+from pathlib import Path
+s=Path('docs/lean-status.md')
+a=s.read_text()
+assert a.count('## Wang–Yang’s Eulerian square conjecture')==1
+a=a[:a.index('## Wang–Yang’s Eulerian square conjecture')]+a[a.index("## Wang–Yang's Fuss–Narayana conjecture"):]
+a=a[:a.index('The [packing cutoff construction]')]+"""[Packing cutoff](../results/blitvic-kammoun-steingrimsson-packing-cutoff/) and [four-cycle obstructions and rigidity](../results/erdos-85-four-cycle-threshold/) have written proofs and checks only.
+
+## Two further partial results
+
+[Eulerian square](research-results/wang-yang-eulerian-square/) and [cube dissection](research-results/erdos-769-cube-dissection/) have no Lean proofs.
+
+"""+a[a.index('## Book domination roots and monophonic circulants'):]
+print(len(a.encode()))
+assert len(a.encode())<204800
+s.write_text(a)
+
+===== delta.sh =====
+set -e
+cd <scratch>
+gh api --paginate "repos/1337isnot1337/solved-conjectures/issues/comments?since=${1:-2026-12-12T06:36:00Z}&per_page=100" --jq '.[]|[(.issue_url|split("/")|last|tonumber),.id,.created_at,.body]' > scan-tmp.jsonl
+wc -l scan-tmp.jsonl; head -c 130 scan-tmp.jsonl; echo
+cat scan-tmp.jsonl >>delta.jsonl
+
+===== fast85.sh =====
+#!/usr/bin/env bash
+# Send the checked 804-only commit, inheriting all upstream changes.
+set -eu
+p=research/erdos-85-four-cycle-threshold
+old=$(git rev-parse HEAD)
+test "$(git log -1 --format=%s)" = 'Repair two source section references in the Erdős 85 notes (#835)'
+test -z "$(git status --porcelain)"
+before=$(git rev-parse "$old^:$p")
+after=$(git rev-parse "$old:$p")
+test -z "$(git diff --name-only "$old^" "$old" | grep -v "^$p/" || true)"
+for i in {1..12}; do
+  git fetch --quiet origin research || continue
+  base=$(git rev-parse origin/research)
+  current=$(git rev-parse "$base:$p")
+  if [[ $current == $after ]]; then
+    tip=$(git log -1 --format=%H origin/research -- "$p")
+    echo "already present $tip"
+    break
+  fi
+  if [[ $current != $before ]]; then echo 'other edits in package; inspect before reapplying'; exit 3; fi
+  tree=$(git merge-tree --write-tree "$base" "$old")
+  test "$(git rev-parse "$tree:$p")" = "$after"
+  tip=$(git log -1 --format=%B "$old" | git commit-tree "$tree" -p "$base")
+  if git push -q origin "$tip:refs/heads/research"; then echo "pushed $tip"; break; fi
+done
+git fetch --quiet origin research
+test "$(git rev-parse origin/research:$p)" = "$after"
+git rebase origin/research
+git log -1 --format='%H %s' origin/research -- "$p"
+
+===== finish1516.py =====
+from pathlib import Path
+from check_lean_docs import repair_document
+from os import environ
+d=Path(environ['TASK_DIR']); p=Path(environ['PKG'])
+file=p/'all-degrees.md'
+s=file.read_text()
+s=s.replace('**Research candidate, 12 December 2026.** The author is checking the proof and its dependencies. No independent review or Lean verification.', '**Written proof, 12 December 2026.** [Author review and scope](all-degrees-audit.md). No independent review or Lean verification.')
+s=s.replace('### Approach', (d/'grin.md').read_text()+'### Approach')
+s=s.replace('values:', 'values.').replace('values.\n\n'+chr(96)*3+'math\n [z^j]', 'values.\n\n'+chr(96)*3+'math\n [z^j]')
+s=s.replace('We claim\n\n'+chr(96)*3+'math\n 1-|B|','The source obeys the following inequality.\n\n'+chr(96)*3+'math\n 1-|B|')
+s=s.replace('of the right side\nof (14) with multiplier', 'of the right side\nof (14) with multiplier')
+s=s.replace('At the top', 'At the top')
+file.write_text(repair_document(s).rstrip()+'\n')
+file=p/'README.md'; s=file.read_text();i=s.index('**Status on research.**');j=s.index('For an analytic',i)
+s=s[:i]+'''**All degrees and indices, 12 December 2026.** The [written proof](all-degrees.md)
+establishes the Lyzzaik–Styer determinant inequalities, equivalently
+Grinshpan’s several-variable coefficient conjecture and Goodman's
+sharp bounds for every polynomial composition with a univalent function.
+The general question about arbitrary multivalent functions remains open.
+See the [author review and attribution](all-degrees-audit.md) and
+[exact checker](check_energy.py). No independent review or Lean verification.
+
+## Earlier results
+
+'''+s[j:]
+s=s.replace('Together with the linear bound below, only finitely many\npairs of degree and index can remain in that subclass. No numerical\ndegree threshold or decision procedure for those cases is given.', 'Together with the linear bound below, this left only finitely\nmany possible exceptions before the all-degree proof.')
+s=s.replace('Possible exceptional pairs of\ndegree and index and the extension to general analytic multivalent\nfunctions remain open here.', 'The all-degree argument gives the sharp estimates\nat the remaining pairs.')
+file.write_text(s)
+
+===== gates.sh =====
+#!/bin/bash
+set -u
+source <scratch>/env
+cd "$TASK_DIR/main85"
+id=$(git rev-parse HEAD)
+log=$TASK_DIR/pub-$id
+mkdir -p "$log"
+echo "$id" > "$log/commit"
+function record_check(){
+ name=$1
+ shift
+ date -u +%FT%TZ|tr -d '\n'; echo " $name started"
+ "$@" > "$log/$name" 2>&1
+ rc=$?
+ echo "$name $rc" | tee -a "$log/status"
+ tail -3 "$log/$name" | cut -c1-201
+ return "$rc"
+}
+record_check readme python3 scripts/check_readme_verification.py
+record_check finite python3 results/erdos-85-four-cycle-threshold/check_extensions.py
+record_check old python3 results/erdos-85-four-cycle-threshold/check_affine_paths.py
+record_check math python3 scripts/check_github_math.py --changed-since origin/main
+record_check docs python3 scripts/check_lean_docs.py
+record_check unit python3 scripts/test_build_site.py
+record_check build python3 scripts/build_site.py --base-url https://itsdavis.com/solved-conjectures/ && record_check site python3 scripts/check_site.py _site
+git rev-parse HEAD
+git status -sb
+
+===== gates85-current.sh =====
+#!/bin/bash
+set -u
+source <scratch>/env
+cd "$TASK_DIR/pub85"
+id=$(git rev-parse HEAD)
+log=$TASK_DIR/pub-$id
+mkdir -p "$log"
+echo "$id" > "$log/commit"
+function record_check(){
+ name=$1
+ shift
+ date -u +%FT%TZ|tr -d '\n'; echo " $name started"
+ "$@" > "$log/$name" 2>&1
+ rc=$?
+ echo "$name $rc" | tee -a "$log/status"
+ tail -3 "$log/$name" | cut -c1-201
+ return "$rc"
+}
+record_check readme python3 scripts/check_readme_verification.py
+record_check finite python3 results/erdos-85-four-cycle-threshold/check_extensions.py
+record_check old python3 results/erdos-85-four-cycle-threshold/check_affine_paths.py
+record_check math python3 scripts/check_github_math.py --changed-since origin/main
+record_check docs python3 scripts/check_lean_docs.py
+record_check unit python3 scripts/test_build_site.py
+source "$TASK_DIR/pcache/enable.sh"; export SC_PANDOC_TRACE=$TASK_DIR/logcache85
+record_check build python3 scripts/build_site.py --base-url https://itsdavis.com/solved-conjectures/ && record_check site python3 scripts/check_site.py _site
+git rev-parse HEAD
+git status -sb
+
+===== inventory.sh =====
+set -eu
+D=<scratch>
+gh api --paginate 'repos/1337isnot1337/solved-conjectures/issues?state=open&per_page=100&sort=created&direction=desc' --jq '.[]|{number,title,comments,body,labels:[.labels[].name],updated_at,pr:.pull_request.url}' > "$D/open.tmp"
+mv "$D/open.tmp" "$D/open.jsonl"
+wc -l "$D/open.jsonl"
+gh api --paginate 'repos/1337isnot1337/solved-conjectures/pulls?state=open&per_page=100' --jq '.[]|{number,title,base:.base.ref,head:.head.sha,branch:.head.ref,merged_at,updated_at}' > "$D/pr.tmp"
+mv "$D/pr.tmp" "$D/pr.jsonl"
+wc -l "$D/pr.jsonl"
+
+===== latest.py =====
+import json,sys,collections,pathlib
+I={u['number']:u for u in map(json.loads,open('open.jsonl'))}
+C=collections.defaultdict(dict)
+for p in ['comments','delta']:
+ for n,i,t,b in map(json.loads,open(p+'.jsonl')):C[n][i]=(t,b or '')
+for arg in sys.argv[1:]:
+ n=int(arg)
+ i=I.get(n,{})
+ t,b=max(C[n].values(),default=('',''))
+ print(n,i.get('title','')[:66],t[5:16])
+ print('body',i.get('body','')[:350].replace('\n',' '))
+ print('last',b[:420].replace('\n',' '),b[-145:].replace('\n',' ') if len(b)>470 else '')
+
+===== local.py =====
+import sys,os,pathlib
+sys.path.insert(0,'scripts')
+from check_lean_docs import check_document,ROOT
+from check_github_math import check_document as github
+pkg=pathlib.Path(os.environ['PKG'])
+files=[pkg/f for f in ['README.md','RIGIDITY.md','EXTENSIONS.md','RIGIDITY-AUDIT.md']] if len(sys.argv)==1 else [pathlib.Path(f) for f in sys.argv[1:]]
+for file in files: print(file,list(check_document(ROOT,file,file.read_text())))
+
+===== mkreview.py =====
+from pathlib import Path
+import json,collections,subprocess
+def jl(fn):
+    return [json.loads(line) for line in Path(fn).read_text().split('\n') if line]
+def save(fn,data):
+    Path(fn).write_text(json.dumps(data))
+I={i['number']:i for i in jl('../open.jsonl')}
+prev={i['number']:i for i in jl('prev.jsonl')}
+for n,i in I.items():
+    if i['pr']: i['pull_request']={'url':i['pr']}
+P=jl('../pr.jsonl')
+before={x['number']:x for x in jl('prev-pr.jsonl')}
+print('PR snapshot',len(P),'Open regular issues',len(I)-len(P),'closed since entry',sorted(set(prev)-set(I)),flush=True)
+save('open.json',[list(I.values())])
+save('closed.json',[jl('newclosed.jsonl')])
+save('latest.json',[])
+save('review/pulls.json',P)
+if not Path('review/status.json').exists():
+    save('review/status.json',jl('qs.tmp'))
+seen={i['number']:i for i in json.load(open('review/status.json'))}
+print('PRs different before / during snapshot',[(p['number'],p['head'][:9]) for p in P if seen.get(p['number'],{}).get('headRefOid')!=p['head']],flush=True)
+print('new issues',[(n,i['title'][:30]) for n,i in I.items() if not i['pr'] and n not in prev],flush=True)
+C=collections.defaultdict(dict)
+for rec in jl('../comments.jsonl')+jl('../delta.jsonl'):C[rec[0]][rec[1]]=rec
+miss=[n for n,i in I.items() if len(C[n])<i['comments']]
+print('Need extra comments',miss,flush=True)
+for n in miss:
+    output=subprocess.check_output(['gh','api','--paginate',f'repos/1337isnot1337/solved-conjectures/issues/{n}/comments?per_page=100','--jq','.[]|[.id,.created_at,.body]'],text=True)
+    for line in output.splitlines():
+        i,t,b=json.loads(line);C[n][i]=[n,i,t,b]
+with open('review/comments.jsonl','w') as f:
+    for n,cc in C.items():
+        for i in sorted(cc):f.write(json.dumps(cc[i])+'\n')
+dates=[d for n in I for _,i,d,b in C[n].values()]
+print('covered',len(dates),'through',max(dates),flush=True)
+print('closed PRs and issues',[(i['number'],i['state_reason'],bool(i['merged_at'])) for i in jl('newclosed.jsonl')],flush=True)
+
+===== ms804.sh =====
+#!/bin/bash
+set -u
+source <scratch>/env
+cd "$TASK_DIR/pub804"
+id=$(git rev-parse HEAD)
+log=$TASK_DIR/pub-$id
+mkdir -p "$log"
+echo "$id" > "$log/commit"
+function record_check(){
+ name=$1
+ shift
+ date -u +%FT%TZ|tr -d '\n'; echo " $name started"
+ "$@" > "$log/$name" 2>&1
+ rc=$?
+ echo "$name $rc" | tee -a "$log/status"
+ tail -3 "$log/$name" | cut -c1-201
+ return "$rc"
+}
+record_check readme python3 scripts/check_readme_verification.py
+record_check finite python3 docs/research-results/wang-yang-eulerian-square/check_order_three.py
+record_check old python3 docs/research-results/wang-yang-eulerian-square/check_normalized.py
+record_check unit python3 scripts/test_build_site.py
+source "$TASK_DIR/pcache/enable.sh"; export SC_PANDOC_TRACE=$TASK_DIR/logcache804
+record_check build python3 scripts/build_site.py --base-url https://itsdavis.com/solved-conjectures/ && record_check site python3 scripts/check_site.py _site
+git rev-parse HEAD
+git status -sb
+
+===== newproof.py =====
+from checkround import *
+import os, subprocess
+w=os.environ['W']
+def git(*a): return subprocess.check_output(['git','-C',w,*a]).decode(errors='replace')
+after,before=sys.argv[1:3]
+changed=set(s.split('/')[1] for s in git('diff','--name-only',before,after,'--','research/').splitlines() if s.count('/')>1)
+ev=json.load(open("review/evidence.json"))
+matches=collections.defaultdict(set)
+for n,r in ev.items():
+ for sha,name,oid,h in r:
+  if sha==after[:9] and name.split('/')[0]=='research':matches[name.split('/')[1]].add(int(n))
+H={int(r[0]):r for r in (l.rstrip('\n').split('\t') for l in open('review/handoffs.tsv'))}
+for k in sorted(changed):
+ nums=matches[k]
+ linked={int(x) for n in nums if n in H and H[n][4] for x in H[n][4].split(',')}
+ linked |= {i for i,r in I.items() if i in P and k in (r['body']or'')}
+ linked |= nums&P.keys()
+ text=' '.join(e[3][:185] for n in nums for e in ev[str(n)] if ('/'+k+'/')in e[1] and e[0]==after[:9])
+ if len(text)<12:text='?'
+ print(k,','.join(map(str,sorted(nums)))or'-',','.join(map(str,sorted(linked)))or'-',' '.join(text.split())[:220],sep='\t')
+
+===== plane-pub.py =====
+from pathlib import Path
+from subprocess import check_output
+def git(*args):return check_output(['git',*args],text=True)
+def sub(file,a,b):
+    p=Path(file)
+    s=p.read_text()
+    assert s.count(a)==1,(file,a)
+    p.write_text(s.replace(a,b))
+assert git("rev-parse","HEAD").strip()=='abce78ff4c7045bf939ddc740a90fabf0b8c780b'
+assert git("status","--porcelain")==''
+source='51dd1b15cf6e1827e200350e6839e5f25ee995e6'
+old='research/erdos-769-cube-dissection/'
+prefix='https://github.com/1337isnot1337/solved-conjectures/blob/'+source+'/'+old
+pr=Path('docs/research-results/erdos-769-cube-dissection')
+for name in ['nearest-integer.md','check_nearest_integer.py']:
+    s=git('show',source+':'+old+name).replace('(slice-obstruction.md)','('+prefix+'slice-obstruction.md)')
+    (pr/name).write_text(s)
+with (pr/'two-way-audit.md').open('a') as f:
+    f.write('\n\n## Planar supplement'+git('show',source+':'+old+'two-way-audit.md').split('## Planar supplement')[1])
+sub(pr/'README.md','## Verification',r'''## A lower bound for restricted tile sizes
+
+For an integer-sided box tiled by cubes, let $\delta_i$ be the distance of the side of tile $i$ to the nearest integer. If any tile has a nonintegral side, the [planar section argument](nearest-integer.md) gives the sharp inequality
+
+```math
+ \sum_i \delta_i^{d/2}\ge2^{d/2}.
+```
+
+For example, if the outer side is divisible by the prime $p$ and all nonzero side residues of integer tiles lie in a single pair of opposite residues, at least $(2p)^{d/2}$ such tiles are required whenever any occur. The argument also applies to unequal side lengths of the outer box.
+
+## Verification''')
+sub(pr/'README.md','The proof is written and author-checked.', 'A [second checker](check_nearest_integer.py), run with `python3 check_nearest_integer.py`, tests the two cut orientations and 34 small board and scale combinations. The proofs are written and author-checked.')
+sub('README.md',r'''If $d+1$ is prime, every count from the cutoff $c(d)\lt (39/40)d^{d+1}$ onward is attainable. The proposed lower bound $c(d)>d^d$ remains open.''',r'''For $d+1$ prime the cutoff is below $(39/40)d^{d+1}$. A sharp inequality for distances to integers restricts possible tile sizes. The lower bound $c(d)>d^d$ remains open.''')
+sub('CONTENTS.md',r'''with $d+1$ prime. The conjectured lower bound remains open.''',r'''with $d+1$ prime. A [sharp inequality](docs/research-results/erdos-769-cube-dissection/nearest-integer.md) handles opposite side residues. The conjectured lower bound remains open.''')
+sub('HISTORY.md',r'''in every dimension with $d+1$ prime. This partial result''',r'''in every dimension with $d+1$ prime. A [planar section argument](docs/research-results/erdos-769-cube-dissection/nearest-integer.md) also bounds the number of tiles with opposite side residues. This partial result''')
+sub('docs/lean-status.md','The [uniform upper bound](research-results/erdos-769-cube-dissection/README.md) has a written proof and exact arithmetic checks. It has no Lean formalization.', 'The [uniform upper bound and tile-size inequality](research-results/erdos-769-cube-dissection/README.md) have written proofs and exact arithmetic checks. Neither has a Lean formalization.')
+sub('docs/verification.md','[written upper bound](research-results/erdos-769-cube-dissection/two-way-cutoff.md).','[written upper bound](research-results/erdos-769-cube-dissection/two-way-cutoff.md). Run `python3 docs/research-results/erdos-769-cube-dissection/check_nearest_integer.py` for the [planar inequality checks](research-results/erdos-769-cube-dissection/check_nearest_integer.py).')
+sub('.github/workflows/verify.yml','        run: python3 docs/research-results/erdos-769-cube-dissection/check_two_way.py','''        run: |
+          python3 docs/research-results/erdos-769-cube-dissection/check_two_way.py
+          python3 docs/research-results/erdos-769-cube-dissection/check_nearest_integer.py''')
+assert Path('README.md').read_text().split('## Partial results')[0]==git('show','origin/main:README.md').split('## Partial results')[0]
+
+===== promote.py =====
+from pathlib import Path
+import subprocess
+import re
+import sys
+
+def git(*args):
+    return subprocess.check_output(('git',*args),text=True).strip()
+
+def sub(file, old, new):
+    p=Path(file)
+    data=p.read_text()
+    if data.count(old)!=1:
+        raise ValueError((str(file), old[:65],data.count(old)))
+    p.write_text(data.replace(old,new))
+
+root=Path(sys.argv[1])
+source=root/'research/erdos-85-four-cycle-threshold'
+dest=Path('results/erdos-85-four-cycle-threshold')
+draft=git('rev-parse','16ef2bd78')
+draftlink='https://github.com/1337isnot1337/solved-conjectures/blob/'+draft+'/research/erdos-85-four-cycle-threshold/QUADRATIC-EDIT.md'
+for f in ['RIGIDITY.md','EXTENSIONS.md','RIGIDITY-AUDIT.md','check_extensions.py']:
+    new=(source/f).read_text()
+    new=new.replace('(QUADRATIC-EDIT.md)','('+draftlink+')')
+    new=new.replace('(POLARITY-EDIT-LOWER-BOUND.md)','(PROOF.md)')
+    new=new.replace('python3 research/erdos-85-four-cycle-threshold/','python3 results/erdos-85-four-cycle-threshold/')
+    (dest/f).write_text(new)
+
+old='Regular candidates have large leave components and must differ from an affine polarity graph by a superlinear number of edge deletions in the plane order. The component-balance identities behind the first statement were proved earlier in'
+prefix='Near the binary construction one vertex below a square, all four-cycle-free extensions that preserve the minimum degree add vertices in pairs. Arbitrary graphs at the square remain open. The earlier leave-component identities are due to'
+sub('README.md',old,prefix)
+sub('CONTENTS.md',old,'A [rigidity theorem](results/erdos-85-four-cycle-threshold/RIGIDITY.md) classifies [small extensions](results/erdos-85-four-cycle-threshold/EXTENSIONS.md) of the binary construction and gives quadratic deletion bounds for the affine and Baer models. Eventual monotonicity remains open. [Author checks](results/erdos-85-four-cycle-threshold/RIGIDITY-AUDIT.md). The earlier component-balance identities are due to')
+sub(dest/'README.md','**Lean status:** none.',r'''**Lean status:** none.
+
+## New partial results on changes of order
+
+For a power of two $`q\ge16`$, start with the nonzero vectors in the plane over the field of order $q$, joining pairs of determinant one. Let $`c=1/8000000`$. Consider any simple four-cycle-free graph of minimum degree at least $q$ on $`q^2-1+t`$ vertices with $`0\le t\le cq`$. Suppose it omits at most $`cq^2/2`$ old edges under some embedding of the old vertex set.
+
+The [classification](EXTENSIONS.md) says $t$ is even. Up to relabelling, pair off $t$ distinct directions, delete the perfect matching between each paired set of directions and add two adjacent vertices per pair, each joined to its entire direction. This gives all the possibilities. In particular, every witness at $`q^2`$ must omit more than $`cq^2/2`$ old edges under every embedding. This leaves graphs far from the construction open.
+
+The [general rigidity theorem](RIGIDITY.md) also gives quadratic bounds for the affine and Baer models. [Sources and author checks](RIGIDITY-AUDIT.md) · [Finite checker](check_extensions.py). Run `python3 results/erdos-85-four-cycle-threshold/check_extensions.py` from the repository root. The new arguments have no independent review or formal verification.
+
+## Earlier partial results''')
+sub('docs/lean-status.md','No formalization is registered for either package.', 'No formalization is registered for either package. The newer [rigidity and extension theorems](../results/erdos-85-four-cycle-threshold/EXTENSIONS.md) have a written argument and [finite checks](../results/erdos-85-four-cycle-threshold/RIGIDITY-AUDIT.md) only.')
+sub('docs/verification.md','Each proof has a separate review identifying the arguments that cover its unrestricted parameters.', '''Each of these earlier proofs has a separate review identifying the arguments that cover its unrestricted parameters.
+
+For the [rigidity and extension theorems](../results/erdos-85-four-cycle-threshold/EXTENSIONS.md), run `python3 results/erdos-85-four-cycle-threshold/check_extensions.py` with assertions enabled. It checks the constant inequalities, examples of the paired construction, the one-vertex matching test at degree four and two Baer deletions. The [author audit](../results/erdos-85-four-cycle-threshold/RIGIDITY-AUDIT.md) distinguishes these checks from the proof for all stated parameters. There is no independent review of this addition.''')
+sub('.github/workflows/verify.yml','          python3 results/erdos-85-four-cycle-threshold/check_affine_paths.py','''          python3 results/erdos-85-four-cycle-threshold/check_affine_paths.py
+          python3 results/erdos-85-four-cycle-threshold/check_extensions.py''')
+sub('HISTORY.md','# History\n','''# History
+
+## 12 December 2026 — Rigidity near the binary construction for Erdős 85
+
+The [classification of small extensions](results/erdos-85-four-cycle-threshold/EXTENSIONS.md) forces an even number of added vertices under the stated order and loss bounds. The [incidence argument](results/erdos-85-four-cycle-threshold/RIGIDITY.md) gives quadratic deletion bounds in several models. The [author checks](results/erdos-85-four-cycle-threshold/RIGIDITY-AUDIT.md) cover this unranked partial result. Eventual monotonicity remains open.
+''')
+before=git('show','HEAD:README.md').split('## Major theorem consequences')[0]
+assert Path('README.md').read_text().split('## Major theorem consequences')[0]==before
+print('ranked table and preceding material unchanged')
+
+===== promote769.py =====
+from pathlib import Path
+from subprocess import check_output
+def git(*args):
+    return check_output(['git',*args], text=True)
+def sub(file, a,b):
+    p=Path(file)
+    s=p.read_text()
+    assert s.count(a)==1,(file,a)
+    p.write_text(s.replace(a,b))
+def before(file, a,b):
+    sub(file,a,b+'\n\n'+a)
+def row(file,a,b):
+    sub(file,a,b+'\n'+a)
+slug='erdos-769-cube-dissection'
+source='c914dc85bb8d464356dedc587e08b41bc2fad432'
+old='research/'+slug+'/'
+prefix='https://github.com/1337isnot1337/solved-conjectures/blob/'+source+'/'+old
+project=Path('docs/research-results')/slug
+assert git('status','--porcelain')==''
+assert git('rev-parse','HEAD')==git('rev-parse','origin/main')
+project.mkdir()
+for name in ['two-way-cutoff.md','two-way-audit.md','residues.md','check_two_way.py']:
+    content=git('show',source+':'+old+name)
+    if name=='two-way-audit.md':
+        content=content.replace('(README.md#source-screen', '('+prefix+'README.md#source-screen')
+        content=content.replace('(README.md#source-and-prior-', '('+prefix+'README.md#source-and-prior-')
+        content=content.replace('(prime-seven-certificate.md)','('+prefix+'prime-seven-certificate.md)')
+        content=content.replace('Only this research package', 'At promotion I repeated the catalogue and issue search on main at `c568ea65d` and research at `9a9c26cbd`. The Dall’Ara–Dumitrescu covering result concerns disjoint subfamilies. PR 769 concerns a chromatic index. Only this research package')
+    (project/name).write_text(content)
+(project/'README.md').write_text(r'''# A uniform upper bound for Erdős’s cube-dissection problem
+
+How many smaller cubes suffice to tile a cube in every larger count? In dimension $d$, let $c(d)$ be the least integer such that **every** integer at least $c(d)$ is a possible tile count. The tiles are homothetic cubes and may have different sizes.
+
+For every $d\ge2$ with $d+1$ prime, we obtain
+
+```math
+ c(d)\lt \frac{39}{40}d^{d+1}.
+```
+
+[Connor and Marmorino](https://doi.org/10.1007/s00022-018-0424-4) give $1.8d^{d+1}$ under the same prime condition. [Erdős’s original conjecture, `II, p. 199](https://users.renyi.hu/~p_erdos/1974-27.pdf) is the lower bound $c(d)>d^d$. This upper estimate leaves that question open.
+
+The construction uses dissections that change the count by one in either direction modulo $d+1$. For an odd divisor of $d$ the smaller cubes can choose which corner they overlap. When $d$ is a power of two, a different placement replaces parts of the shell around a marked cube. Grid subdivisions finish each progression.
+
+- The [proof](two-way-cutoff.md) gives both constructions, their costs and the estimates in every eligible dimension.
+- The [grid lemma](residues.md) controls the cost of reaching later counts in a residue.
+- The [source and scope audit](two-way-audit.md) gives attribution and the limits of the search. [Issue 1225](https://github.com/1337isnot1337/solved-conjectures/issues/1225) tracks the unresolved conjecture.
+
+## Verification
+
+Run `python3 check_two_way.py` here. The [checker](check_two_way.py) verifies the numerical comparisons with exact fractions and reconstructs small placements one cell at a time. The proof is written and author-checked. There has been no independent mathematical review or Lean verification.
+''')
+row('README.md','- [Erdős–Sauer conjecture]',r'''- [Erdős’s cube-dissection conjecture](docs/research-results/erdos-769-cube-dissection/README.md). If $d+1$ is prime, every count from the cutoff $c(d)\lt (39/40)d^{d+1}$ onward is attainable. The proposed lower bound $c(d)>d^d$ remains open.''')
+row('CONTENTS.md','- **Erdős–Sauer conjecture.**',r'''- **Erdős’s cube-dissection conjecture.** The cutoff for tiling a cube by smaller homothetic cubes is less than $(39/40)d^{d+1}$ in every dimension $d\ge2$ with $d+1$ prime. The conjectured lower bound remains open. [Proof and scope](docs/research-results/erdos-769-cube-dissection/README.md) · [Exact checks](docs/research-results/erdos-769-cube-dissection/check_two_way.py)''')
+row('docs/research-results/README.md','| Straus’s coprime sumset problem, Erdős 432',r'''| Erdős’s cube-dissection conjecture, Erdős 769 | For $d+1$ prime, the cutoff is below $(39/40)d^{d+1}$. The proposed lower bound $d^d$ remains open. [Proof and checks](erdos-769-cube-dissection/README.md) |''')
+before('docs/lean-status.md','## Written partial results on eleven open problems',r'''## Erdős’s cube-dissection conjecture
+
+The [uniform upper bound](research-results/erdos-769-cube-dissection/README.md) has a written proof and exact arithmetic checks. It has no Lean formalization. The original lower bound remains open.''')
+before('docs/verification.md','## Erdős essential-component conjecture',r'''## Erdős’s cube-dissection upper bound
+
+Run `python3 docs/research-results/erdos-769-cube-dissection/check_two_way.py` with ordinary Python 3 and assertions enabled. The [checker](research-results/erdos-769-cube-dissection/check_two_way.py) verifies the rational estimates, nine finite cases and example placements for the [written upper bound](research-results/erdos-769-cube-dissection/two-way-cutoff.md).''')
+before('HISTORY.md','## 11 December 2026 — Exact forbidden subset sums',r'''## 12 December 2026 — A smaller cutoff for cube dissections
+
+A [pair of constructions](docs/research-results/erdos-769-cube-dissection/README.md) gives $c(d)\lt(39/40)d^{d+1}$ in every dimension with $d+1$ prime. This partial result leaves Erdős’s lower bound open.''')
+row('.github/workflows/verify.yml','      - name: Check the minimum-overlap window and prefix estimates','''      - name: Check the cube-dissection cutoff and small placements
+        run: python3 docs/research-results/erdos-769-cube-dissection/check_two_way.py''')
+assert git('show','HEAD:README.md').split('## Partial results')[0]==Path('README.md').read_text().split('## Partial results')[0]
+
+===== promote804.py =====
+from pathlib import Path
+import sys,subprocess
+def state(*args):
+    return subprocess.check_output(['git',*args],text=True)
+def sub(file,needle,replacement):
+    p=Path(file)
+    s=p.read_text()
+    assert s.count(needle)==1,(file,needle[:40])
+    p.write_text(s.replace(needle,replacement))
+def before(file,needle,addition):
+    sub(file,needle,addition+'\n\n'+needle)
+
+slug="wang-yang-eulerian-square"
+old=Path('docs/research-results')/slug
+src=Path(sys.argv[1])/'research'/slug
+prefix='https://github.com/1337isnot1337/solved-conjectures/blob/bc422e0cd4792ece97a623f3d35de4f5bf3a20b3/research/'+slug+'/'
+assert state('status','--porcelain')==''
+assert (src/'README.md').read_text().startswith((old/'README.md').read_text())
+for name in ['check_normalized.py','check_order_three.py','normalized.md','order-three.md']:
+    assert not (old/name).exists()
+    txt=(src/name).read_text()
+    txt=txt.replace('(source-screen.md)','('+prefix+'source-screen.md)')
+    (old/name).write_text(txt)
+sub(old/'README.md', '## A Gram integral', '''## All third-order minors
+
+[The order-three proof](order-three.md) gives strict positivity for the original square at arbitrary indices. It first controls the change in adjacent two-by-two minors along each antidiagonal. This allows a factorial normalization to be reversed for the three-by-three test. Higher orders in the original square remain open in general.
+
+The [normalized determinant identity](normalized.md) works at every order for $E(a,b)/(a+b+2)!$. This factor depends on both indices. The note includes a three-by-three example showing why multiplying back by the factorial needs a separate argument.
+
+The [order-three check](check_order_three.py) reproduces the coefficient bounds with rational interpolation and tests 27,225 minors. The [normalization check](check_normalized.py) tests the cofactor formula and the example. The authoring session checked the proofs, without independent review or Lean verification.
+
+## A Gram integral''')
+sub('docs/research-results/README.md','At every fixed order, all minors through that order are strictly positive once all chosen row indices, or all chosen column indices, exceed a threshold. Arbitrary gaps are allowed. Finitely many contiguous minors per order remain.', 'All [third-order minors](wang-yang-eulerian-square/order-three.md) are positive for arbitrary indices. The [factorially normalized square](wang-yang-eulerian-square/normalized.md) has this property at every order. In the original square the fixed-order tail bounds reduce the remaining cases to finitely many tests per order.')
+sub('README.md','- [Gaussian cold spots of dual type A]', '''- [Wang–Yang’s Eulerian square conjecture](docs/research-results/wang-yang-eulerian-square/README.md). All minors through order three are positive. Dividing each entry by the factorial of the permutation length plus one gives strict total positivity at every order.
+- [Gaussian cold spots of dual type A]''')
+assert Path('README.md').read_text().split('## Major theorem consequences')[0]==state('show','HEAD:README.md').split('## Major theorem consequences')[0]
+before('CONTENTS.md','The [26 November theorem collection]', '''- **Wang–Yang’s Eulerian square conjecture (partial).** The [order-three theorem](docs/research-results/wang-yang-eulerian-square/order-three.md) allows arbitrary gaps and offsets. A [cofactor recurrence](docs/research-results/wang-yang-eulerian-square/normalized.md) proves strict total positivity of the factorially normalized matrix at every order. The question for larger minors of the original square remains open in general. The [landing page](docs/research-results/wang-yang-eulerian-square/README.md) links the proofs and exact checks.''')
+before('HISTORY.md','## 12 December 2026 — Matched clusters', '''## 12 December 2026 — Third-order minors of the Eulerian square
+
+[Wang and Yang’s partial entry](docs/research-results/wang-yang-eulerian-square/README.md) now covers all three-by-three minors of the original square, and every minor after a factorial normalization. The new proofs have author checks and exact arithmetic tests. The all-orders conjecture stays open.''')
+before('docs/lean-status.md','## Universal Gaussian cold spots of dual type A','''## Wang–Yang’s Eulerian square conjecture
+
+[The order-three theorem and the normalized square](research-results/wang-yang-eulerian-square/README.md) have written proofs and arithmetic checks. There is no Lean formalization of either theorem here. The original all-orders statement remains open.''')
+before('docs/verification.md','## Universal Gaussian cold spots of dual type A','''## Wang–Yang’s Eulerian square conjecture
+
+Run `python3 docs/research-results/wang-yang-eulerian-square/check_normalized.py` and `python3 docs/research-results/wang-yang-eulerian-square/check_order_three.py` with standard Python. The first checks permutation counts, a recurrence on 2,769 minors, and the failure of general factorial preservation. The second reproduces the coefficient table in the [proof](research-results/wang-yang-eulerian-square/order-three.md) and checks 27,225 three-by-three minors. Neither computation establishes the open all-orders assertion.''')
+sub('.github/workflows/verify.yml','      - name: Check Stanley subdivision and repeated-branch reconstruction','''      - name: Check the Eulerian square determinant identities
+        run: |
+          python3 docs/research-results/wang-yang-eulerian-square/check_normalized.py
+          python3 docs/research-results/wang-yang-eulerian-square/check_order_three.py
+      - name: Check Stanley subdivision and repeated-branch reconstruction''')
+
+===== pub85-mathsite.sh =====
+#!/bin/bash
+set -u
+source <scratch>/env
+cd "$TASK_DIR/pub85"
+id=$(git rev-parse HEAD)
+log=$TASK_DIR/pub-$id
+mkdir -p "$log"
+echo "$id" > "$log/commit"
+function record_check(){
+ name=$1
+ shift
+ date -u +%FT%TZ|tr -d '\n'; echo " $name started"
+ "$@" > "$log/$name" 2>&1
+ rc=$?
+ echo "$name $rc" | tee -a "$log/status"
+ tail -3 "$log/$name" | cut -c1-201
+ return "$rc"
+}
+record_check readme python3 scripts/check_readme_verification.py
+record_check finite python3 results/erdos-85-four-cycle-threshold/check_extensions.py
+record_check old python3 results/erdos-85-four-cycle-threshold/check_affine_paths.py
+record_check unit python3 scripts/test_build_site.py
+source "$TASK_DIR/pcache/enable.sh"; export SC_PANDOC_TRACE=$TASK_DIR/logcache85
+record_check build python3 scripts/build_site.py --base-url https://itsdavis.com/solved-conjectures/ && record_check site python3 scripts/check_site.py _site
+git rev-parse HEAD
+git status -sb
+
+===== push-single.sh =====
+#!/usr/bin/env bash
+# Send the checked 804-only commit, inheriting all upstream changes.
+set -eu
+p=research/wang-yang-eulerian-square
+old=$(git rev-parse HEAD)
+test "$(git log -1 --format=%s)" = 'Prove all third-order minors of the Eulerian square strictly positive (#804)'
+test -z "$(git status --porcelain)"
+before=$(git rev-parse "$old^:$p")
+after=$(git rev-parse "$old:$p")
+test -z "$(git diff --name-only "$old^" "$old" | grep -v "^$p/" || true)"
+for i in {1..12}; do
+  git fetch --quiet origin research || continue
+  base=$(git rev-parse origin/research)
+  current=$(git rev-parse "$base:$p")
+  if [[ $current == $after ]]; then
+    tip=$(git log -1 --format=%H origin/research -- "$p")
+    echo "already present $tip"
+    break
+  fi
+  if [[ $current != $before ]]; then echo 'other edits in package; inspect before reapplying'; exit 3; fi
+  tree=$(git merge-tree --write-tree "$base" "$old")
+  test "$(git rev-parse "$tree:$p")" = "$after"
+  tip=$(git log -1 --format=%B "$old" | git commit-tree "$tree" -p "$base")
+  if git push -q origin "$tip:refs/heads/research"; then echo "pushed $tip"; break; fi
+done
+git fetch --quiet origin research
+test "$(git rev-parse origin/research:$p)" = "$after"
+git rebase origin/research
+git log -1 --format='%H %s' origin/research -- "$p"
+
+===== push1516c.sh =====
+#!/usr/bin/env bash
+# Send the checked 1516-only commit, inheriting all upstream changes.
+set -eu
+p=research/goodman-multivalent
+old=$(git rev-parse HEAD)
+test "$(git log -1 --format=%s)" = 'Give an all-degree candidate for the Lyzzaik–Styer inequalities (#1516)'
+test -z "$(git status --porcelain)"
+before=$(git rev-parse "$old^:$p")
+after=$(git rev-parse "$old:$p")
+test -z "$(git diff --name-only "$old^" "$old" | grep -v "^$p/" || true)"
+for i in {1..12}; do
+  git fetch --quiet origin research || continue
+  base=$(git rev-parse origin/research)
+  current=$(git rev-parse "$base:$p")
+  if [[ $current == $after ]]; then
+    tip=$(git log -1 --format=%H origin/research -- "$p")
+    echo "already present $tip"
+    break
+  fi
+  if [[ $current != $before ]]; then echo 'other edits in package; inspect before reapplying'; exit 3; fi
+  tree=$(git merge-tree --write-tree "$base" "$old")
+  test "$(git rev-parse "$tree:$p")" = "$after"
+  tip=$(git log -1 --format=%B "$old" | git commit-tree "$tree" -p "$base")
+  if git push -q origin "$tip:refs/heads/research"; then echo "pushed $tip"; break; fi
+done
+git fetch --quiet origin research
+test "$(git rev-parse origin/research:$p)" = "$after"
+git rebase origin/research
+git log -1 --format='%H %s' origin/research -- "$p"
+
+===== push1516r.sh =====
+#!/usr/bin/env bash
+# Send the checked 1516-only commit, inheriting all upstream changes.
+set -eu
+p=research/goodman-multivalent
+old=$(git rev-parse HEAD)
+test "$(git log -1 --format=%s)" = 'Prove Grinshpan’s coefficient conjecture and audit the all-degree bound (#1516)'
+test -z "$(git status --porcelain)"
+before=$(git rev-parse "$old^:$p")
+after=$(git rev-parse "$old:$p")
+test -z "$(git diff --name-only "$old^" "$old" | grep -v "^$p/" || true)"
+for i in {1..12}; do
+  git fetch --quiet origin research || continue
+  base=$(git rev-parse origin/research)
+  current=$(git rev-parse "$base:$p")
+  if [[ $current == $after ]]; then
+    tip=$(git log -1 --format=%H origin/research -- "$p")
+    echo "already present $tip"
+    break
+  fi
+  if [[ $current != $before ]]; then echo 'other edits in package; inspect before reapplying'; exit 3; fi
+  tree=$(git merge-tree --write-tree "$base" "$old")
+  test "$(git rev-parse "$tree:$p")" = "$after"
+  tip=$(git log -1 --format=%B "$old" | git commit-tree "$tree" -p "$base")
+  if git push -q origin "$tip:refs/heads/research"; then echo "pushed $tip"; break; fi
+done
+git fetch --quiet origin research
+test "$(git rev-parse origin/research:$p)" = "$after"
+git rebase origin/research
+git log -1 --format='%H %s' origin/research -- "$p"
+
+===== push769.sh =====
+#!/usr/bin/env bash
+# Send the checked 1225-only commit, inheriting all upstream changes.
+set -eu
+p=research/erdos-769-cube-dissection
+old=$(git rev-parse HEAD)
+test "$(git log -1 --format=%s)" = 'Reach every cube-count residue in prime-minus-one dimensions (#1225)'
+test -z "$(git status --porcelain)"
+before=$(git rev-parse "$old^:$p")
+after=$(git rev-parse "$old:$p")
+test -z "$(git diff --name-only "$old^" "$old" | grep -v "^$p/" || true)"
+for i in {1..12}; do
+  git fetch --quiet origin research || continue
+  base=$(git rev-parse origin/research)
+  current=$(git rev-parse "$base:$p")
+  if [[ $current == $after ]]; then
+    tip=$(git log -1 --format=%H origin/research -- "$p")
+    echo "already present $tip"
+    break
+  fi
+  if [[ $current != $before ]]; then echo 'other edits in package; inspect before reapplying'; exit 3; fi
+  tree=$(git merge-tree --write-tree "$base" "$old")
+  test "$(git rev-parse "$tree:$p")" = "$after"
+  tip=$(git log -1 --format=%B "$old" | git commit-tree "$tree" -p "$base")
+  if git push -q origin "$tip:refs/heads/research"; then echo "pushed $tip"; break; fi
+done
+git fetch --quiet origin research
+test "$(git rev-parse origin/research:$p)" = "$after"
+git rebase origin/research
+git log -1 --format='%H %s' origin/research -- "$p"
+
+===== push954.sh =====
+#!/usr/bin/env bash
+# Send the checked 1152-only commit, inheriting all upstream changes.
+set -eu
+p=research/erdos-954-rosen-sequence
+old=$(git rev-parse HEAD)
+test "$(git log -1 --format=%s)" = 'Control Rosen counting discrepancy in mean square and pointwise (#1152)'
+test -z "$(git status --porcelain)"
+before=$(git rev-parse "$old^:$p")
+after=$(git rev-parse "$old:$p")
+test -z "$(git diff --name-only "$old^" "$old" | grep -v "^$p/" || true)"
+for i in {1..12}; do
+  git fetch --quiet origin research || continue
+  base=$(git rev-parse origin/research)
+  current=$(git rev-parse "$base:$p")
+  if [[ $current == $after ]]; then
+    tip=$(git log -1 --format=%H origin/research -- "$p")
+    echo "already present $tip"
+    break
+  fi
+  if [[ $current != $before ]]; then echo 'other edits in package; inspect before reapplying'; exit 3; fi
+  tree=$(git merge-tree --write-tree "$base" "$old")
+  test "$(git rev-parse "$tree:$p")" = "$after"
+  tip=$(git log -1 --format=%B "$old" | git commit-tree "$tree" -p "$base")
+  if git push -q origin "$tip:refs/heads/research"; then echo "pushed $tip"; break; fi
+done
+git fetch --quiet origin research
+test "$(git rev-parse origin/research:$p)" = "$after"
+git rebase origin/research
+git log -1 --format='%H %s' origin/research -- "$p"
+
+===== pushplane.sh =====
+#!/usr/bin/env bash
+# Send the checked 1225-only commit, inheriting all upstream changes.
+set -eu
+p=research/erdos-769-cube-dissection
+old=$(git rev-parse HEAD)
+test "$(git log -1 --format=%s)" = 'Prove a sharp nearest-integer obstruction for cubical tilings (#1225)'
+test -z "$(git status --porcelain)"
+before=$(git rev-parse "$old^:$p")
+after=$(git rev-parse "$old:$p")
+test -z "$(git diff --name-only "$old^" "$old" | grep -v "^$p/" || true)"
+for i in {1..12}; do
+  git fetch --quiet origin research || continue
+  base=$(git rev-parse origin/research)
+  current=$(git rev-parse "$base:$p")
+  if [[ $current == $after ]]; then
+    tip=$(git log -1 --format=%H origin/research -- "$p")
+    echo "already present $tip"
+    break
+  fi
+  if [[ $current != $before ]]; then echo 'other edits in package; inspect before reapplying'; exit 3; fi
+  tree=$(git merge-tree --write-tree "$base" "$old")
+  test "$(git rev-parse "$tree:$p")" = "$after"
+  tip=$(git log -1 --format=%B "$old" | git commit-tree "$tree" -p "$base")
+  if git push -q origin "$tip:refs/heads/research"; then echo "pushed $tip"; break; fi
+done
+git fetch --quiet origin research
+test "$(git rev-parse origin/research:$p)" = "$after"
+git rebase origin/research
+git log -1 --format='%H %s' origin/research -- "$p"
+
+===== pushrat.sh =====
+#!/usr/bin/env bash
+# Send the checked 1516-only commit, inheriting all upstream changes.
+set -eu
+p=research/goodman-multivalent
+old=$(git rev-parse HEAD)
+test "$(git log -1 --format=%s)" = 'Prove the first-index Goodman bound with arbitrary omitted poles (#1516)'
+test -z "$(git status --porcelain)"
+before=$(git rev-parse "$old^:$p")
+after=$(git rev-parse "$old:$p")
+test -z "$(git diff --name-only "$old^" "$old" | grep -v "^$p/" || true)"
+for i in {1..12}; do
+  git fetch --quiet origin research || continue
+  base=$(git rev-parse origin/research)
+  current=$(git rev-parse "$base:$p")
+  if [[ $current == $after ]]; then
+    tip=$(git log -1 --format=%H origin/research -- "$p")
+    echo "already present $tip"
+    break
+  fi
+  if [[ $current != $before ]]; then echo 'other edits in package; inspect before reapplying'; exit 3; fi
+  tree=$(git merge-tree --write-tree "$base" "$old")
+  test "$(git rev-parse "$tree:$p")" = "$after"
+  tip=$(git log -1 --format=%B "$old" | git commit-tree "$tree" -p "$base")
+  if git push -q origin "$tip:refs/heads/research"; then echo "pushed $tip"; break; fi
+done
+git fetch --quiet origin research
+test "$(git rev-parse origin/research:$p)" = "$after"
+git rebase origin/research
+git log -1 --format='%H %s' origin/research -- "$p"
+
+===== quick1516.sh =====
+#!/usr/bin/env bash
+set -eu
+source <scratch>/env
+cd "$TASK_DIR/pub1516"
+export PATH="$TASK_DIR/retry:$PATH"
+export PKG=results/goodman-multivalent
+id=$(git rev-parse HEAD)
+log="$TASK_DIR/pub-$id"
+mkdir -p "$log"
+echo "$id" >"$log/commit"
+date -u
+function record_check(){
+ name=$1
+ shift
+ date -u +%FT%TZ|tr -d '\n'; echo " $name started"
+ rc=0
+ "$@" > "$log/$name" 2>&1 || rc=$?
+ echo "$name $rc" | tee -a "$log/status"
+ tail -3 "$log/$name" | cut -c1-201
+ return "$rc"
+}
+record_check readme python3 scripts/check_readme_verification.py
+for i in energy quadratic linear deletion degree; do record_check "$i" python3 -B "$PKG/check_$i.py";done
+record_check docs python3 scripts/check_lean_docs.py
+record_check math python3 scripts/check_github_math.py --changed-since origin/main
+record_check unit python3 scripts/test_build_site.py
+test "$(git rev-parse HEAD)" = "$id"
+source "$TASK_DIR/pcache/enable.sh"
+export SC_PANDOC_TRACE="$TASK_DIR/logcache1516-$id"
+record_check build python3 scripts/build_site.py --workers 1 --base-url https://itsdavis.com/solved-conjectures/
+record_check site python3 scripts/check_site.py _site
+git rev-parse HEAD
+git status -sb
+date -u
+
+===== quick769.sh =====
+#!/bin/bash
+set -u
+source <scratch>/env
+cd "$TASK_DIR/pub769"
+id=$(git rev-parse HEAD)
+log=$TASK_DIR/pub-$id
+mkdir -p "$log"
+echo "$id" > "$log/commit"
+function record_check(){
+ name=$1
+ shift
+ date -u +%FT%TZ|tr -d '\n'; echo " $name started"
+ "$@" > "$log/$name" 2>&1
+ rc=$?
+ echo "$name $rc" | tee -a "$log/status"
+ tail -3 "$log/$name" | cut -c1-201
+ return "$rc"
+}
+record_check readme python3 scripts/check_readme_verification.py
+record_check finite python3 docs/research-results/erdos-769-cube-dissection/check_two_way.py
+record_check docs python3 scripts/check_lean_docs.py
+record_check math python3 scripts/check_github_math.py --changed-since origin/main
+record_check unit python3 scripts/test_build_site.py
+git rev-parse HEAD
+
+===== quick769v2.sh =====
+#!/bin/bash
+set -u
+source <scratch>/env
+cd "$TASK_DIR/pub769"
+id=$(git rev-parse HEAD)
+log=$TASK_DIR/pub-$id
+mkdir -p "$log"
+echo "$id" > "$log/commit"
+function record_check(){
+ name=$1
+ shift
+ date -u +%FT%TZ|tr -d '\n'; echo " $name started"
+ "$@" > "$log/$name" 2>&1
+ rc=$?
+ echo "$name $rc" | tee -a "$log/status"
+ tail -3 "$log/$name" | cut -c1-201
+ return "$rc"
+}
+record_check readme python3 scripts/check_readme_verification.py
+record_check finite python3 docs/research-results/erdos-769-cube-dissection/check_two_way.py
+record_check plane python3 docs/research-results/erdos-769-cube-dissection/check_nearest_integer.py
+record_check docs python3 scripts/check_lean_docs.py
+record_check math python3 scripts/check_github_math.py --changed-since origin/main
+record_check unit python3 scripts/test_build_site.py
+git rev-parse HEAD
+
+===== quick804.sh =====
+#!/bin/bash
+set -u
+source <scratch>/env
+cd "$TASK_DIR/pub804"
+id=$(git rev-parse HEAD)
+log=$TASK_DIR/pub-$id
+mkdir -p "$log"
+echo "$id" > "$log/commit"
+function record_check(){
+ name=$1
+ shift
+ date -u +%FT%TZ|tr -d '\n'; echo " $name started"
+ "$@" > "$log/$name" 2>&1
+ rc=$?
+ echo "$name $rc" | tee -a "$log/status"
+ tail -3 "$log/$name" | cut -c1-201
+ return "$rc"
+}
+record_check readme python3 scripts/check_readme_verification.py
+record_check finite python3 docs/research-results/wang-yang-eulerian-square/check_order_three.py
+record_check old python3 docs/research-results/wang-yang-eulerian-square/check_normalized.py
+record_check docs python3 scripts/check_lean_docs.py
+record_check math python3 scripts/check_github_math.py --changed-since origin/main
+record_check unit python3 scripts/test_build_site.py
+git rev-parse HEAD
+
+===== quick85.sh =====
+#!/bin/bash
+set -u
+source <scratch>/env
+cd "$TASK_DIR/pub85"
+id=$(git rev-parse HEAD)
+log=$TASK_DIR/pub-$id
+mkdir -p "$log"
+echo "$id" > "$log/commit"
+function record_check(){
+ name=$1
+ shift
+ date -u +%FT%TZ|tr -d '\n'; echo " $name started"
+ "$@" > "$log/$name" 2>&1
+ rc=$?
+ echo "$name $rc" | tee -a "$log/status"
+ tail -3 "$log/$name" | cut -c1-201
+ return "$rc"
+}
+record_check readme python3 scripts/check_readme_verification.py
+record_check finite python3 results/erdos-85-four-cycle-threshold/check_extensions.py
+record_check old python3 results/erdos-85-four-cycle-threshold/check_affine_paths.py
+record_check docs python3 scripts/check_lean_docs.py
+record_check math python3 scripts/check_github_math.py --changed-since origin/main
+record_check unit python3 scripts/test_build_site.py
+git rev-parse HEAD
+
+===== read.py =====
+import json, pathlib,collections
+def load(name):return [json.loads(l) for l in pathlib.Path('<scratch>/'+name+'.jsonl').read_text().splitlines()]
+def bynum(name):return {o['number']:o for o in load(name)}
+I=bynum('open')
+if __name__=='__main__':
+ print(len(I),sum(1 for x in I.values() if x['pr']),sum(x['comments'] for x in I.values()),collections.Counter(l for x in I.values() for l in x['labels']).most_common(30))
+ for n,x in list(I.items())[:29]:print(n,x['title'][:102])
+ for n in (156,842,808,852,835,830,1352):print(n,[(k,I[n][k]) for k in ['updated_at','comments','labels']] if n in I else 'closed')
+ if pathlib.Path('recent.jsonl').exists():
+  for c in load('recent')[:20]:print(c['created_at'][11:16],c['issue'],c['body'][:128].replace('\n',' '))
+C=collections.defaultdict(list)
+for n,i,t,b in load('comments'):
+ C[n].append((t,i,b))
+def view(n,k=3,w=440):
+ print(n,I[n]['title'] if n in I else "-")
+ for t,i,b in sorted(C[n])[-k:]:print(t,i,b.replace('\n',' ')[:w])
+
+===== recon.py =====
+from read import *
+import re,json,sys
+P={p['number']:p for p in json.load(open('status.json'))}
+E={int(n):e for n,e in json.load(open('evidence.json')).items()}
+H={int(l.split('\t')[0]):l.rstrip('\n').split('\t') for l in open('handoffs.tsv')}
+R=bynum('pr')
+for a in json.load(open('src85/today')):
+ n=int(a['issue_url'].split('/')[-1])
+ if a['id'] not in {i for t,i,b in C[n]}:C[n].append((a['created_at'],a['id'],a['body']))
+def checks(v):
+ return {x.get('name',x.get('context')):x.get('conclusion') or x.get('status',x.get('state')) for x in ((v['commits']['nodes'][0]['commit']['statusCheckRollup'] or {}).get('contexts',{}).get('nodes',[]))}
+def ana():
+ print('missing',[(n,len(C[n]),x['comments']) for n,x in I.items() if len(C[n])<x['comments']],len(P),len(H),len(E),'head diff',[(n,x["head"][:9]) for n,x in R.items() if n not in P or P[n]['headRefOid']!=x["head"]])
+ print(collections.Counter((p['baseRefName'],p['mergeStateStatus']) for p in P.values()))
+ for k in ['FAILURE','CANCELLED','QUEUED']:
+  for b in ('main','research'):
+   a=[n for n,p in P.items() if p['baseRefName']==b and k in checks(p).values()]; print(b,k,len(a),a[:23])
+ print('published?',[(n,I[n]['title'][:18]) for n,h in H.items() if h[1]=='published?'])
+ print('candidates',[(n,I[n]['title'][:18]) for n,h in H.items() if h[1]=='candidate' and not re.match(r'.*(not solved|remains open|status.*open|not done|partial|no resolution|not a (?:full )?proof)',h[-1],re.I)])
+ print('other possible',[(n,I[n]['title'][:18]) for n,h in H.items() if h[1]=='other' and re.search('complete (?:written )?(?:resolution|proof)|fully (?:solved|proved)|close[sd]? #|already published|prior resolution',h[-1],re.I)])
+ print('pending',[(n,P[n]['mergeStateStatus'],checks(P[n]).get('github-math')) for n in [1695,1699,1702,1704,1707,1703,1711,1323]])
+if __name__=='__main__':ana()
+
+===== refresh1.sh =====
+set -eu
+cd <scratch>
+source ./env
+export PATH=$TASK_DIR/retry:$PATH
+export GIT_MERGE_AUTOEDIT=no
+for d in 85 804; do
+ (cd pub$d
+  base=$(git rev-parse origin/main)
+  test "$base" = "$(git rev-parse c568ea65d)"
+  test -z "$(git status --porcelain)"
+  old=$(git rev-parse HEAD)
+  git merge -q --no-ff -m "Apply updated main CI scope to existing partial publication" "$base"
+  id=$(git rev-parse HEAD)
+  echo "$id" >../target$d-v2
+  git diff --check "$base" HEAD
+  git diff --name-only "$old" HEAD|grep -v '^.github/workflows/' >../other$d || true
+  test ! -s ../other$d
+  git diff --stat "$base" HEAD|tail -15
+  f=../pub85-mathsite.sh; if [[ $d = 804 ]]; then f=../ms804.sh; fi
+  sed -e 's@^record_check unit python3 scripts/test_build_site.py@record_check docs python3 scripts/check_lean_docs.py\nrecord_check math python3 scripts/check_github_math.py --changed-since origin/main\nrecord_check unit python3 scripts/test_build_site.py@' -e '/^source .*enable.sh/,$d' "$f" >../quick$d.sh
+  echo 'git rev-parse HEAD' >>../quick$d.sh
+  sed -e '/^record_check readme/,/^record_check unit/d' -e 's@--base-url@--workers 1 --base-url@g' -e "s@logcache$d@logcache$d-v2@" "$f" >../site$d.sh
+ )
+done
+for d in 85 804; do
+ bash quick$d.sh >quick$d-v2.log 2>&1
+ tail -n4 quick$d-v2.log
+done
+for d in 85 804; do
+ bash site$d.sh >site$d-v2.log 2>&1
+ tail -n4 site$d-v2.log
+done
+
+===== research-push.sh =====
+set -eu
+source <scratch>/env
+checked=$(git rev-parse HEAD:"$PKG")
+for try in {1..7}; do
+ git fetch --quiet origin research
+ test "$(git rev-list --count origin/research..HEAD)" = 1
+ if ! git diff --quiet HEAD^ origin/research -- "$PKG"; then echo 'concurrent edits here'; exit 3; fi
+ git rebase origin/research
+ test "$(git rev-parse HEAD:"$PKG")" = "$checked"
+ git diff --check HEAD^ HEAD
+ python3 "$TASK_DIR/local.py" $(git diff --name-only HEAD^ HEAD -- '*.md')
+ if git push origin HEAD:research; then
+  git log -1 --format='%H %s'
+  echo "tree=$checked"
+  exit 0
+ fi
+done
+exit 2
+
+===== resolve830.py =====
+from pathlib import Path
+from collections import Counter
+import subprocess as sp,sys,os,re,json
+D=Path(os.environ['TASK_DIR']);n=sys.argv[1];os.chdir(D/('pub'+n))
+sys.path.insert(0,'scripts')
+from check_readme_verification import parse_results,cells
+def git(*a,inp=None):
+ return sp.check_output(['git',*a],input=inp)
+def g(*a):return git(*a).decode().strip()
+head,pr={'804':('585b00e9b',1833),'769':('7cb79f498',1859),'1516':('d49aea43a',1880)}[n]
+main=g('rev-parse','830dca49c')
+mb=g('merge-base',main,head)
+assert g('status','--porcelain')=='' and g('rev-parse','HEAD')[:9] in [head,'80bc8da23']
+raw=(D/('combine'+n+'.raw')).read_text().split('\n\n',1)[0].splitlines()
+tree,conflicts=raw[0],raw[1:]
+assert len(conflicts)=={'804':1,'769':2,'1516':8}[n]
+def show(ref,fn):
+ return git('show',ref+':'+fn).decode()
+def solve(f,a,b):
+ if f=='docs/lean-status.md' and n=='769':
+  assert not a;b=b[b.index('## Erdős’s cube-dissection conjecture'):]
+ if f=='HISTORY.md':return b+'\n'+a
+ if f in ('CONTENTS.md','docs/verification.md') and a.startswith('## '):return a+'\n'+b
+ return a+b
+def ranks(s):
+ old=parse_results(s)
+ assert len(old)==282
+ start=s.index('| Problem | Lean verification status |')
+ end=s.index('\n\n',start);lines=s[start:end].splitlines()
+ c=[cells(l) for l in lines[2:]]
+ entries=[(a[i],a[i+1]) for i in (0,2) for a in c if a[i]]
+ target='perron-root-permanental-compounds'
+ pos=next(k for k,z in enumerate(old) if z[1]==target)+1
+ assert old[pos][0]==old[pos-1][0] and old[pos][1]=='erdos-607-line-sizes'
+ slug='goodman-multivalent'
+ entries.insert(pos,(f'**{old[pos][0]}.** [Grinshpan’s coefficient conjecture (Lyzzaik–Styer inequalities)](results/{slug}/)','⬜'))
+ rs=[int(z[0].split('.')[0][2:]) for z in entries]
+ fixed=[]
+ for k,(problem,emoji) in enumerate(entries):
+  if k==0 or rs[k]!=rs[k-1]:rank=k+1
+  fixed.append([re.sub(r'^\*\*\d+','**'+str(rank),problem),emoji])
+ half=(len(fixed)+1)//2
+ rows=['| '+' | '.join(fixed[k]+(fixed[k+half] if k+half<len(fixed) else ['','']))+' |' for k in range(half)]
+ s=s[:start]+'\n'.join(lines[:2]+rows)+s[end:]
+ z=parse_results(s)
+ assert [(sl,e) for r,sl,e in old]==[(sl,e) for r,sl,e in z if sl!=slug]
+ assert [a[a.index('['):] for a,e in entries]==[a[a.index('['):] for a,e in fixed]
+ print('rank neighbors',z[pos-1:pos+2])
+ return s
+idx=D/f'idx830{n}-{os.getpid()}'
+os.environ['GIT_INDEX_FILE']=str(idx)
+g('read-tree',tree)
+for f in conflicts:
+ s=show(tree,f)
+ if f=='README.md':
+  s=ranks(show(main,f))
+ else:
+  s,k=re.subn(r'^<<<<<<< [^\n]*\n(.*?)^=======\n(.*?)^>>>>>>> [^\n]*\n',lambda m:solve(f,m[1],m[2]),s,flags=re.S|re.M)
+  assert k>0
+ assert '<<<<<<<' not in s
+ digest=git('hash-object','-w','--stdin',inp=s.encode()).decode().strip()
+ mode=g('ls-tree',main,f).split()[0]
+ g('update-index','--cacheinfo',f'{mode},{digest},{f}')
+fixed=g('write-tree')
+del os.environ['GIT_INDEX_FILE'];idx.unlink()
+def changes(refA,refB):
+ d={}
+ for ln in g('diff','--no-renames','--numstat',refA,refB).splitlines():
+  plus,minus,f=ln.split('\t')
+  d[f]=(int(plus),int(minus))
+ return d
+expected=changes(mb,head);actual=changes(main,fixed)
+assert expected.keys()==actual.keys(),set(expected)^set(actual)
+for f in actual:
+ if n=='1516' and f=='README.md': continue
+ if f.startswith(('results/goodman-multivalent/','docs/research-results/erdos-769-cube-dissection/')):
+  assert g('rev-parse',head+':'+f)==g('rev-parse',fixed+':'+f)
+  continue
+ def lines(ref,other):
+  ss=git('diff','-U0',ref,other,'--',f).decode().splitlines()
+  return Counter(s for s in ss if len(s)>1 and s[0] in '+-' and not s.startswith(('+++ ','--- ')))
+ a=lines(mb,head);b=lines(main,fixed)
+ assert a==b,(f,list((a-b).keys())[:2],list((b-a).keys())[:2])
+print('base',main,'combined tree',fixed,len(expected),'files',flush=True)
+g('diff','--check',main,fixed)
+id=g('commit-tree',fixed,'-p',head,'-p',main,'-m',f'Reconcile #{pr} with the expanded 12 December catalogue')
+g('switch','--detach','-q',id)
+assert not g('status','--porcelain')
+(D/f'target{n}-v3').write_text(id+'\n')
+print(id)
+
+===== review-inventory.py =====
+import json,collections,re,pathlib,os,subprocess,hashlib
+p=pathlib.Path('review')
+w=pathlib.Path(os.environ['W'])
+def git(*args,binary=False):
+ return subprocess.check_output(['git','-C',str(w),*args],text=not binary)
+def read(j):return json.loads(pathlib.Path(j).read_text())
+issues={x['number']:x for l in read('open.json') for x in l}
+closed={x['number']:x for l in read('closed.json') for x in l}
+prs={x['number']:x for x in read(p/'status.json')}
+pub={x['number']:x for x in read(p/'pulls.json')}
+comments=collections.defaultdict(dict)
+for n,i,t,b in map(json.loads,open(p/'comments.jsonl')): comments[n][i]=(t,b or '')
+for i in read('latest.json'):
+ n=int(i['issue_url'].split('/')[-1]);comments[n][i['id']]=(i['created_at'],i['body'] or '')
+print('issues, prs, comments missing',len(issues)-len(prs),len(prs),[(n,x['comments']-len(comments[n])) for n,x in issues.items() if x['comments']>len(comments[n])][:30])
+main,rs,integ=[git('rev-parse','origin/'+b).strip() for b in ['main','research','pr-1695']]
+print('refs',main,rs,integ)
+reach=collections.defaultdict(set)
+out=(p/'handoffs.tsv').open('w')
+itemproof=collections.defaultdict(list)
+access={}
+for b in [main,integ,rs]:
+ roots=('results','docs/research-results') if b!=rs else ('research',)
+ if b!=rs:
+  access[b]=set(re.findall(r'\((?:\./)?results/([^/)#]+)',git('show',b+':README.md')+'\n'+git('show',b+':CONTENTS.md')))
+ allnames=git('ls-tree','-r','--name-only',b,'--',*roots).splitlines()
+ chosen=[x for x in allnames if x.lower().endswith('.md') and ('/' in x) and (len(x.split('/'))==3 or x.startswith('docs/research-results/') or (b==rs and re.search('review|audit|proof|result|readme|prior',x,re.I)))]
+ proc=subprocess.Popen(['git','-C',str(w),'cat-file','--batch'],stdin=subprocess.PIPE,stdout=subprocess.PIPE)
+ for name in chosen:
+  proc.stdin.write(f'{b}:{name}\n'.encode());proc.stdin.flush()
+  head=proc.stdout.readline().split();body=proc.stdout.read(int(head[-1])+1).decode(errors='replace')
+  ids=set(map(int,re.findall(r'(?:solved-conjectures/(?:issues|pull)/|\bissue\s+#?|(?<!\w)#)([1-9][0-9]{1,3})\b',body,re.I)))
+  proof=' '.join(line for line in body.splitlines() if re.search(r'(complete proof|independent.{0,30}review|resolution|proof candidate|pointwise problem|open problem|remains open|not resolve|we (?:dis)?prove|retract|withdraw|prior resolution|verified proof)',line,re.I))
+  for i in ids:
+   if i in issues:
+    itemproof[i].append((b[:9],name,head[0][:10].decode(),proof[:420]))
+ proc.stdin.close();proc.wait()
+print('indexed',len(access[main]),len(access[integ]),'linked records',len(itemproof))
+for n,pr in prs.items():
+ prbody=issues.get(n,pub.get(n,{})).get('body') or ''
+ ids=set(map(int,re.findall(r'(?:solved-conjectures/(?:issues|pull)/|\bissue\s+#?|(?<!\w)#)([1-9][0-9]{1,3})\b',prbody,re.I)))|{x['number'] for x in pr['closingIssuesReferences']['nodes']}
+ for i in ids&issues.keys():reach[i].add(n)
+ if n in (1695,1521,1703,1268,1492):
+  checks=pr['commits']['nodes'][0]['commit']['statusCheckRollup'] or {}
+  print(n,pr['mergeStateStatus'],[(x.get('name',x.get('context')),(x.get('conclusion') or x.get('status',x.get('state')))) for x in checks.get('contexts',{}).get('nodes',[]) if x.get('name','') in ('markdown','github-math','build','verification-emojis')])
+for n,x in issues.items():
+ if 'pull_request' in x: continue
+ cm=[b for t,b in sorted(comments[n].values())]
+ joined=(x['body'] or '')+'\n'+'\n'.join(cm)
+ ref=set(map(int,re.findall(r'(?:solved-conjectures/pull/|\bPR\s+#?|(?<!\w)#)([1-9][0-9]{1,3})\b',joined)))
+ linked=reach[n]|(ref&prs.keys())
+ final=' '.join(cm[-2:]) if cm else joined
+ tag='linked' if linked else 'candidate' if re.search(r'full proof|complete (?:written |mathematical )?(?:resolution|proof|solution|answer)|proves? the (?:full|original)|unrestricted proof|(?:candidate|written) (?:dis)?proof|ready for (?:publication|promotion)|checked (?:counterexample|resolution)|(?:found|have|obtained) (?:a |an )?(?:proof|counterexample|disproof)',final,re.I) else 'published?' if any(t[0]==main[:9] for t in itemproof[n]) else 'other'
+ print(n,tag,x['updated_at'],' '.join(x['title'].split()),','.join(str(t) for t in sorted(linked)),str(len(itemproof[n])),' '.join(final[:420].split()),sep='\t',file=out)
+out.close();(p/'evidence.json').write_text(json.dumps(itemproof))
+t=(p/'handoffs.tsv').read_text().rstrip('\n').split('\n')
+print(collections.Counter(s.split('\t')[1] for s in t))
+for s in t:
+ n,tag,d,name,ls,c,f=s.split('\t',6)
+ if tag=='candidate' or (tag=='published?' and d>'2026-12-10'):print(n,tag,name[:76],c,f[:58])
+
+===== review-scan.py =====
+import json,collections,re,pathlib,os,subprocess,hashlib
+p=pathlib.Path('review')
+w=pathlib.Path(os.environ['W'])
+def git(*args,binary=False):
+ return subprocess.check_output(['git','-C',str(w),*args],text=not binary)
+def read(j):return json.loads(pathlib.Path(j).read_text())
+issues={x['number']:x for l in read('open.json') for x in l}
+closed={x['number']:x for l in read('closed.json') for x in l}
+prs={x['number']:x for x in read(p/'status.json')}
+pub={x['number']:x for x in read(p/'pulls.json')}
+comments=collections.defaultdict(dict)
+for n,i,t,b in map(json.loads,open(p/'comments.jsonl')): comments[n][i]=(t,b or '')
+for i in read('latest.json'):
+ n=int(i['issue_url'].split('/')[-1]);comments[n][i['id']]=(i['created_at'],i['body'] or '')
+print('issues, prs, comments missing',len(issues)-len(prs),len(prs),[(n,x['comments']-len(comments[n])) for n,x in issues.items() if x['comments']>len(comments[n])][:30])
+main,rs,integ=[git('rev-parse','origin/'+b).strip() for b in ['main-scan','research','pr-1892']]
+print('refs',main,rs,integ)
+reach=collections.defaultdict(set)
+out=(p/'handoffs.tsv').open('w')
+itemproof=collections.defaultdict(list)
+access={}
+for b in [main,integ,rs]:
+ roots=('results','docs/research-results') if b!=rs else ('research',)
+ if b!=rs:
+  access[b]=set(re.findall(r'\((?:\./)?results/([^/)#]+)',git('show',b+':README.md')+'\n'+git('show',b+':CONTENTS.md')))
+ allnames=git('ls-tree','-r','--name-only',b,'--',*roots).splitlines()
+ chosen=[x for x in allnames if x.lower().endswith('.md') and ('/' in x) and (len(x.split('/'))==3 or x.startswith('docs/research-results/') or (b==rs and re.search('review|audit|proof|result|readme|prior',x,re.I)))]
+ proc=subprocess.Popen(['git','-C',str(w),'cat-file','--batch'],stdin=subprocess.PIPE,stdout=subprocess.PIPE)
+ for name in chosen:
+  proc.stdin.write(f'{b}:{name}\n'.encode());proc.stdin.flush()
+  head=proc.stdout.readline().split();body=proc.stdout.read(int(head[-1])+1).decode(errors='replace')
+  ids=set(map(int,re.findall(r'(?:solved-conjectures/(?:issues|pull)/|\bissue\s+#?|(?<!\w)#)([1-9][0-9]{1,3})\b',body,re.I)))
+  proof=' '.join(line for line in body.splitlines() if re.search(r'(complete proof|independent.{0,30}review|resolution|proof candidate|pointwise problem|open problem|remains open|not resolve|we (?:dis)?prove|retract|withdraw|prior resolution|verified proof)',line,re.I))
+  for i in ids:
+   if i in issues:
+    itemproof[i].append((b[:9],name,head[0][:10].decode(),proof[:420]))
+ proc.stdin.close();proc.wait()
+print('indexed',len(access[main]),len(access[integ]),'linked records',len(itemproof))
+for n,pr in prs.items():
+ prbody=issues.get(n,pub.get(n,{})).get('body') or ''
+ ids=set(map(int,re.findall(r'(?:solved-conjectures/(?:issues|pull)/|\bissue\s+#?|(?<!\w)#)([1-9][0-9]{1,3})\b',prbody,re.I)))|{x['number'] for x in pr['closingIssuesReferences']['nodes']}
+ for i in ids&issues.keys():reach[i].add(n)
+ if n in (1695,1521,1703,1268,1492):
+  checks=pr['commits']['nodes'][0]['commit']['statusCheckRollup'] or {}
+  print(n,pr['mergeStateStatus'],[(x.get('name',x.get('context')),(x.get('conclusion') or x.get('status',x.get('state')))) for x in checks.get('contexts',{}).get('nodes',[]) if x.get('name','') in ('markdown','github-math','build','verification-emojis')])
+for n,x in issues.items():
+ if 'pull_request' in x: continue
+ cm=[b for t,b in sorted(comments[n].values())]
+ joined=(x['body'] or '')+'\n'+'\n'.join(cm)
+ ref=set(map(int,re.findall(r'(?:solved-conjectures/pull/|\bPR\s+#?|(?<!\w)#)([1-9][0-9]{1,3})\b',joined)))
+ linked=reach[n]|(ref&prs.keys())
+ final=' '.join(cm[-2:]) if cm else joined
+ tag='linked' if linked else 'candidate' if re.search(r'full proof|complete (?:written |mathematical )?(?:resolution|proof|solution|answer)|proves? the (?:full|original)|unrestricted proof|(?:candidate|written) (?:dis)?proof|ready for (?:publication|promotion)|checked (?:counterexample|resolution)|(?:found|have|obtained) (?:a |an )?(?:proof|counterexample|disproof)',final,re.I) else 'published?' if any(t[0]==main[:9] for t in itemproof[n]) else 'other'
+ print(n,tag,x['updated_at'],' '.join(x['title'].split()),','.join(str(t) for t in sorted(linked)),str(len(itemproof[n])),' '.join(final[:420].split()),sep='\t',file=out)
+out.close();(p/'evidence.json').write_text(json.dumps(itemproof))
+t=(p/'handoffs.tsv').read_text().rstrip('\n').split('\n')
+print(collections.Counter(s.split('\t')[1] for s in t))
+for s in t:
+ n,tag,d,name,ls,c,f=s.split('\t',6)
+ if tag=='candidate' or (tag=='published?' and d>'2026-12-10'):print(n,tag,name[:76],c,f[:58])
+
+===== round.sh =====
+#!/usr/bin/env bash
+set -eu
+export W=$PWD
+cd "$TASK_DIR"
+d=$1
+mkdir -p "$d/review"
+if ! test -f "$d/prev.jsonl"; then cp open.jsonl "$d/prev.jsonl"; fi
+if ! test -f "$d/prev-pr.jsonl"; then cp pr.jsonl "$d/prev-pr.jsonl"; fi
+repo=1337isnot1337/solved-conjectures
+cd "$d"
+cat >query.gql <<'EOF'
+query($endCursor:String){
+ repository(owner:"1337isnot1337", name:"solved-conjectures"){
+  pullRequests(first:35,after:$endCursor,states:OPEN,orderBy:{field:CREATED_AT,direction:DESC}) {
+   nodes {number title state baseRefName headRefOid mergeStateStatus mergeable reviewDecision changedFiles
+     closingIssuesReferences(first:60){nodes{number}}
+     commits(last:1){nodes{commit{statusCheckRollup{contexts(first:65){nodes{
+      ... on CheckRun{name status conclusion} ... on StatusContext{context state}
+     }}}}}}
+   }
+   pageInfo { hasNextPage endCursor }
+  }
+ }
+}
+EOF
+if ! test -s review/status.json; then
+ gh api graphql --paginate -f query="$(cat query.gql)" --jq '.data.repository.pullRequests.nodes[]' >qs.tmp && python3 -c 'import json;json.dump([json.loads(l) for l in open("qs.tmp")],open("review/status.json","w"))'
+fi
+if ! test -f pr.ok; then
+ bash ../inventory.sh && touch pr.ok
+fi
+if ! test -f comm.ok; then
+ bash ../delta.sh "$2" && touch comm.ok
+fi
+if ! test -f closed.ok; then
+ gh api --paginate "repos/$repo/issues?state=closed&per_page=100&since=$2" --jq '.[]|{number,title,closed_at,state_reason,merged_at:.pull_request.merged_at}' >newclosed.jsonl && touch closed.ok
+fi
+if ! test -f cached.ok; then
+ git -C "$W" fetch --quiet origin +refs/heads/main:refs/remotes/origin/main +refs/heads/research:refs/remotes/origin/research +refs/pull/1695/head:refs/remotes/origin/pr-1695
+ touch cached.ok
+fi
+git -C "$W" rev-parse origin/main origin/research origin/pr-1695
+wc -l ../pr.jsonl ../open.jsonl qs.tmp ../scan-tmp.jsonl newclosed.jsonl
+
+===== round2.sh =====
+#!/usr/bin/env bash
+set -eu
+export W=$PWD
+cd "$TASK_DIR"
+d=$1
+mkdir -p "$d/review"
+if ! test -f "$d/prev.jsonl"; then cp open.jsonl "$d/prev.jsonl"; fi
+if ! test -f "$d/prev-pr.jsonl"; then cp pr.jsonl "$d/prev-pr.jsonl"; fi
+repo=1337isnot1337/solved-conjectures
+cd "$d"
+cat >query.gql <<'EOF'
+query($endCursor:String){
+ repository(owner:"1337isnot1337", name:"solved-conjectures"){
+  pullRequests(first:35,after:$endCursor,states:OPEN,orderBy:{field:CREATED_AT,direction:DESC}) {
+   nodes {number title state baseRefName headRefOid mergeStateStatus mergeable reviewDecision changedFiles
+     closingIssuesReferences(first:60){nodes{number}}
+     commits(last:1){nodes{commit{statusCheckRollup{contexts(first:65){nodes{
+      ... on CheckRun{name status conclusion} ... on StatusContext{context state}
+     }}}}}}
+   }
+   pageInfo { hasNextPage endCursor }
+  }
+ }
+}
+EOF
+if ! test -s review/status.json; then
+ gh api graphql --paginate -f query="$(cat query.gql)" --jq '.data.repository.pullRequests.nodes[]' >qs.tmp && python3 -c 'import json;json.dump([json.loads(l) for l in open("qs.tmp")],open("review/status.json","w"))'
+fi
+if ! test -f pr.ok; then
+ bash ../inventory.sh && touch pr.ok
+fi
+if ! test -f comm.ok; then
+ bash ../delta.sh "$2" && touch comm.ok
+fi
+if ! test -f closed.ok; then
+ gh api --paginate "repos/$repo/issues?state=closed&per_page=100&since=$2" --jq '.[]|{number,title,closed_at,state_reason,merged_at:.pull_request.merged_at}' >newclosed.jsonl && touch closed.ok
+fi
+if ! test -f cached.ok; then
+ git -C "$W" fetch --quiet --refmap='' origin +refs/heads/main:refs/remotes/origin/main-scan +refs/heads/research:refs/remotes/origin/research +refs/pull/1695/head:refs/remotes/origin/pr-1695 +refs/pull/1892/head:refs/remotes/origin/pr-1892 +refs/pull/1899/head:refs/remotes/origin/pr-1899
+ touch cached.ok
+fi
+git -C "$W" rev-parse origin/main-scan origin/research origin/pr-1695 origin/pr-1892 origin/pr-1899
+wc -l ../pr.jsonl ../open.jsonl qs.tmp ../scan-tmp.jsonl newclosed.jsonl
+
+===== scoped.py =====
+import sys,os,pathlib
+sys.path.insert(0,'scripts')
+from check_lean_docs import check_document,ROOT
+from check_github_math import check_document as github
+pkg=pathlib.Path(os.environ['PKG'])
+files=[pkg/f for f in ['README.md','RIGIDITY.md','EXTENSIONS.md','RIGIDITY-AUDIT.md']] if len(sys.argv)==1 else [pathlib.Path(f) for f in sys.argv[1:]]
+for file in files:
+ txt=file.read_text()
+ print(file,list(check_document(ROOT,file,txt)),flush=True)
+for file in files:
+ txt=file.read_text()
+ print('GH',file,github(txt) or 'ok',flush=True)
+
+===== send-wy.sh =====
+set -eu
+source <scratch>/env
+export PKG=research/wang-yang-eulerian-square
+checked=$(git rev-parse HEAD:"$PKG")
+for try in {1..7}; do
+ git fetch --quiet origin research
+ test "$(git rev-list --count origin/research..HEAD)" = 1
+ if ! git diff --quiet HEAD^ origin/research -- "$PKG"; then echo 'concurrent edits here'; exit 3; fi
+ git rebase origin/research
+ test "$(git rev-parse HEAD:"$PKG")" = "$checked"
+ git diff --check HEAD^ HEAD
+ python3 "$TASK_DIR/local.py" $(git diff --name-only HEAD^ HEAD -- '*.md')
+ if git push origin HEAD:research; then
+  git log -1 --format='%H %s'
+  echo "tree=$checked"
+  exit 0
+ fi
+done
+exit 2
+
+===== site769.sh =====
+#!/bin/bash
+set -u
+source <scratch>/env
+cd "$TASK_DIR/pub769"
+id=$(git rev-parse HEAD)
+log=$TASK_DIR/pub-$id
+mkdir -p "$log"
+echo "$id" > "$log/commit"
+function record_check(){
+ name=$1
+ shift
+ date -u +%FT%TZ|tr -d '\n'; echo " $name started"
+ "$@" > "$log/$name" 2>&1
+ rc=$?
+ echo "$name $rc" | tee -a "$log/status"
+ tail -3 "$log/$name" | cut -c1-201
+ return "$rc"
+}
+source "$TASK_DIR/pcache/enable.sh"; export SC_PANDOC_TRACE=$TASK_DIR/logcache769
+record_check build python3 scripts/build_site.py --workers 1 --base-url https://itsdavis.com/solved-conjectures/ && record_check site python3 scripts/check_site.py _site
+git rev-parse HEAD
+git status -sb
+
+===== site769v2.sh =====
+#!/bin/bash
+set -u
+source <scratch>/env
+cd "$TASK_DIR/pub769"
+id=$(git rev-parse HEAD)
+log=$TASK_DIR/pub-$id
+mkdir -p "$log"
+echo "$id" > "$log/commit"
+function record_check(){
+ name=$1
+ shift
+ date -u +%FT%TZ|tr -d '\n'; echo " $name started"
+ "$@" > "$log/$name" 2>&1
+ rc=$?
+ echo "$name $rc" | tee -a "$log/status"
+ tail -3 "$log/$name" | cut -c1-201
+ return "$rc"
+}
+source "$TASK_DIR/pcache/enable.sh"; export SC_PANDOC_TRACE=$TASK_DIR/logcache769-v2
+record_check build python3 scripts/build_site.py --workers 1 --base-url https://itsdavis.com/solved-conjectures/ && record_check site python3 scripts/check_site.py _site
+git rev-parse HEAD
+git status -sb
+
+===== site804.sh =====
+#!/bin/bash
+set -u
+source <scratch>/env
+cd "$TASK_DIR/pub804"
+id=$(git rev-parse HEAD)
+log=$TASK_DIR/pub-$id
+mkdir -p "$log"
+echo "$id" > "$log/commit"
+function record_check(){
+ name=$1
+ shift
+ date -u +%FT%TZ|tr -d '\n'; echo " $name started"
+ "$@" > "$log/$name" 2>&1
+ rc=$?
+ echo "$name $rc" | tee -a "$log/status"
+ tail -3 "$log/$name" | cut -c1-201
+ return "$rc"
+}
+source "$TASK_DIR/pcache/enable.sh"; export SC_PANDOC_TRACE=$TASK_DIR/logcache804-v2
+record_check build python3 scripts/build_site.py --workers 1 --base-url https://itsdavis.com/solved-conjectures/ && record_check site python3 scripts/check_site.py _site
+git rev-parse HEAD
+git status -sb
+
+===== site85.sh =====
+#!/bin/bash
+set -u
+source <scratch>/env
+cd "$TASK_DIR/pub85"
+id=$(git rev-parse HEAD)
+log=$TASK_DIR/pub-$id
+mkdir -p "$log"
+echo "$id" > "$log/commit"
+function record_check(){
+ name=$1
+ shift
+ date -u +%FT%TZ|tr -d '\n'; echo " $name started"
+ "$@" > "$log/$name" 2>&1
+ rc=$?
+ echo "$name $rc" | tee -a "$log/status"
+ tail -3 "$log/$name" | cut -c1-201
+ return "$rc"
+}
+source "$TASK_DIR/pcache/enable.sh"; export SC_PANDOC_TRACE=$TASK_DIR/logcache85-v2
+record_check build python3 scripts/build_site.py --workers 1 --base-url https://itsdavis.com/solved-conjectures/ && record_check site python3 scripts/check_site.py _site
+git rev-parse HEAD
+git status -sb
+
+===== stage1516.py =====
+from pathlib import Path
+import sys,re,subprocess,os,json
+sys.path.insert(0,"scripts")
+from check_readme_verification import parse_results, cells
+D=Path(os.environ['TASK_DIR'])
+slug='goodman-multivalent'
+path=Path('results/'+slug)
+title="Grinshpan’s coefficient conjecture"
+name=title+' (Lyzzaik–Styer inequalities)'
+ref='f4ae60e976c542b5078a3330cfe88562cfbfce0d'
+for fn in ('all-degrees.md','all-degrees-audit.md','check_energy.py'):
+ (path/fn).write_bytes(subprocess.check_output(['git','show',ref+':research/'+slug+'/'+fn]))
+f=path/'README.md'
+s=f.read_text()
+s=(D/'good-intro.md').read_text().rstrip()+'\n\n'+s[s.index('The [large-degree proof]'):]
+s=s.replace('**Lean status:** none. Written proofs with rational checks. No\nindependent review or external refereeing is claimed.', '**Lean status:** none. Written proofs with rational checks and author\nreview. No independent review or external refereeing.')
+s=s.replace('identified in the [source record](audit.md)', 'identified in the [all-degree audit](all-degrees-audit.md) and [earlier source record](audit.md)')
+f.write_text(s)
+for fn in ('large-degrees.md','quadratic.md','audit.md'):
+ f=path/fn;s=f.read_text();a,body=s.split('\n\n',1)
+ s=a+'\n\nThis earlier note records one stage of the [all-degree result](all-degrees.md).\n\n'+body
+ f.write_text(s)
+f=Path('README.md')
+s=f.read_text();old=parse_results(s)
+assert not any(sl==slug for r,sl,e in old)
+start=s.index('| Problem | Lean verification status |')
+end=s.index('\n\n',start);lines=s[start:end].splitlines()
+c=[cells(l) for l in lines[2:]]
+entries=[(a[i],a[i+1]) for i in (0,2) for a in c if a[i]]
+target='perron-root-permanental-compounds'
+pos=next(k for k,z in enumerate(old) if z[1]==target)+1
+assert old[pos][0]==old[pos-1][0] and old[pos][1]=='erdos-607-line-sizes'
+entries.insert(pos,(f'**{old[pos][0]}.** [{name}](results/{slug}/)','⬜'))
+ranks=[int(z[0].split('.')[0][2:]) for z in entries]
+fixed=[]
+for k,(problem,emoji) in enumerate(entries):
+ if k==0 or ranks[k]!=ranks[k-1]:rank=k+1
+ fixed.append([re.sub(r'^\*\*\d+','**'+str(rank),problem),emoji])
+n=(len(fixed)+1)//2
+rows=['| '+' | '.join(fixed[k]+(fixed[k+n] if k+n<len(fixed) else ['','']))+' |'for k in range(n)]
+s=s[:start]+'\n'.join(lines[:2]+rows)+s[end:]
+s,count=re.subn(r'^- \[Goodman’s coefficient conjecture\].*\n','',s,flags=re.M)
+assert count==1
+z=parse_results(s)
+assert [(sl,e)for r,sl,e in old]==[(sl,e)for r,sl,e in z if sl!=slug]
+assert [a[a.index('['):] for a,e in entries]==[a[a.index('['):] for a,e in fixed]
+print('rank neighbors',z[pos-1:pos+2])
+f.write_text(s)
+
+f=Path('CONTENTS.md');s=f.read_text()
+s,count=re.subn(r'^- \*\*Goodman’s coefficient conjecture\.\*\*.*\n','',s,flags=re.M)
+assert count==2
+k='## Commuting graphs of finite matrix rings'
+entry="""## Complex analysis
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| ["""+name+"""](results/goodman-multivalent/) | Proves the several-variable Koebe extremum, equivalently the sharp coefficient bounds for every polynomial of degree at most $`P`$ in a univalent function at every $`n>P`$. The extension to all multivalent functions remains open. | ⬜ | [Proof](results/goodman-multivalent/all-degrees.md) · [Audit](results/goodman-multivalent/all-degrees-audit.md) · [Checks](results/goodman-multivalent/check_energy.py) |
+
+"""
+assert k in s and '## Complex analysis\n' not in s
+s=s.replace(k,entry+k,1)
+src='- **Grinshpan’s coefficient conjecture.** [Lyzzaik and Styer (1978), Theorem 2](https://doi.org/10.1090/S0002-9939-1978-0460619-7) and [Grinshpan (1997), Section 5, Theorem 2(a)](https://www.mathnet.ru/eng/aa788). [Exact scope and earlier work](results/goodman-multivalent/all-degrees-audit.md).\n'
+k='- **Fu–Tang–Han–Zeng’s gamma-positivity conjecture for 123-avoiding derangements.** [Fu'
+assert k in s
+s=s.replace(k,src+k,1)
+f.write_text(s)
+f=Path('HISTORY.md');s=f.read_text()
+i=s.index('## 12 December 2026 — Goodman');j=s.index('\n## ',i)
+s=s[:i]+"""## 12 December 2026 — Grinshpan’s coefficient conjecture
+
+The [all-degree theorem](results/goodman-multivalent/all-degrees.md) resolves the several-variable coefficient conjecture and the equivalent Lyzzaik–Styer determinant inequalities. The earlier partial estimates reduced polynomial compositions to finitely many possible exceptional pairs. The new proof covers every pair. [Goodman’s broader multivalent problem](https://github.com/1337isnot1337/solved-conjectures/issues/1516) remains open. [Sources and author review](results/goodman-multivalent/all-degrees-audit.md)
+
+"""+s[j+1:]
+f.write_text(s)
+f=Path('docs/lean-status.md');s=f.read_text()
+row='| '+title+' | Not formalized | [All-degree proof](../results/goodman-multivalent/all-degrees.md) of the several-variable and polynomial-composition bounds. Written proof with rational checks and [author review](../results/goodman-multivalent/all-degrees-audit.md). |'
+s,n=re.subn(r'^\\?\\?\| Goodman’s coefficient conjecture \|.*$',row,s,flags=re.M)
+assert n==1
+f.write_text(s)
+f=Path('docs/verification.md');s=f.read_text()
+i=s.index('## Goodman’s coefficient conjecture'); j=s.index('\n## ',i)
+s=s[:i]+"""## Grinshpan’s coefficient conjecture
+
+From the repository root, run the following commands with Python assertions enabled.
+
+```sh
+python3 -B results/goodman-multivalent/check_energy.py
+python3 -B results/goodman-multivalent/check_quadratic.py
+python3 -B results/goodman-multivalent/check_linear.py
+python3 -B results/goodman-multivalent/check_deletion.py
+python3 -B results/goodman-multivalent/check_degree.py
+```
+
+The [all-degree checker](../results/goodman-multivalent/check_energy.py) verifies all 320 finite inequalities and samples the logarithmic evolution, part counts and energy identities. The quadratic and linear checks cover the numerical comparisons used in the proof. The last two scripts reproduce checks of the earlier partial results. See the [audit](../results/goodman-multivalent/all-degrees-audit.md) for the analytic arguments and limits of verification.
+
+"""+s[j+1:]
+f.write_text(s)
+f=Path('.github/workflows/verify.yml');s=f.read_text();k='          python3 -B results/goodman-multivalent/check_quadratic.py'
+assert s.count(k)==1
+f.write_text(s.replace(k,k.replace('quadratic','energy')+'\n'+k))
+f=Path('scripts/build_site.py');s=f.read_text().replace('    "goodman-multivalent": "Complex analysis",\n','').replace('"Goodman’s coefficient conjecture": "goodman-multivalent"','"'+title+'": "goodman-multivalent"')
+f.write_text(s)
+f=Path('site/search-aliases.json');s=f.read_text();k='"goodman-multivalent": ['
+s=s.replace(k,k+'"Grinshpan", "Lyzzaik", "Styer", "Goodman’s coefficient conjecture", "10.1090/S0002-9939-1978-0460619-7", "several-variable coefficient conjecture", ')
+json.loads(s);f.write_text(s)
+
+===== targets.py =====
+from read import *
+for n,i,t,b in load('delta'):C[n].append((t,i,b))
+for n in (1414,1587,1516,1390,804,1136,883,879,809,870,786,1226,1225,1203,934,1122,1110,1131,1199,1204,1228,1229,1230,1401,803):
+ t,i,b=max(C[n]) if C[n] else ('-',None,'')
+ print(n,t[5:16],b[:104].replace('\n',' '))
+
+===== triple-gates.sh =====
+#!/usr/bin/env bash
+set -eu
+source <scratch>/env
+cd "$TASK_DIR/pub804"
+export PATH="$TASK_DIR/retry:$PATH"
+id=$(cat "$TASK_DIR/triple-id")
+base=$(git rev-parse "$id^4")
+test "$(git rev-parse HEAD)" = "$id"
+log="$TASK_DIR/pub-$id"
+mkdir -p "$log"
+echo "$id" >"$log/commit"
+function record_check(){
+ local name=$1 rc=0
+ shift
+ date -u +%FT%TZ|tr -d '\n'; echo " $name started"
+ "$@" >"$log/$name" 2>&1 || rc=$?
+ echo "$name $rc" | tee -a "$log/status"
+ tail -3 "$log/$name" | cut -c1-193
+ return "$rc"
+}
+record_check readme python3 scripts/check_readme_verification.py
+record_check extensions python3 -B results/erdos-85-four-cycle-threshold/check_extensions.py
+record_check affine python3 -B results/erdos-85-four-cycle-threshold/check_affine_paths.py
+dir=docs/research-results/wang-yang-eulerian-square
+record_check normalized python3 -B "$dir/check_normalized.py"
+record_check order3 python3 -B "$dir/check_order_three.py"
+dir=docs/research-results/erdos-769-cube-dissection
+record_check two_way python3 -B "$dir/check_two_way.py"
+record_check plane python3 -B "$dir/check_nearest_integer.py"
+record_check docs python3 scripts/check_lean_docs.py
+if [ "$base" = "$(git rev-parse origin/main)" ];then ref=origin/main;else ref="$base";echo "Checking original main $base while more work lands.";fi
+record_check math python3 scripts/check_github_math.py --changed-since "$ref"
+record_check unit python3 scripts/test_build_site.py
+test "$(git rev-parse HEAD)" = "$id"
+source "$TASK_DIR/pcache/enable.sh"
+export SC_PANDOC_TRACE="$TASK_DIR/logcache-partials-$id"
+record_check build python3 scripts/build_site.py --workers 1 --base-url https://itsdavis.com/solved-conjectures/
+record_check site python3 scripts/check_site.py _site
+git rev-parse HEAD
+git status -sb
+date -u
+
+===== triple.py =====
+import re,sys,subprocess as sp,os,collections,difflib
+from pathlib import Path
+D=Path(os.environ['TASK_DIR'])
+os.chdir(D/'pub804')
+sys.path.insert(0,'scripts')
+from check_readme_verification import parse_results
+def git(*a):return sp.check_output(['git',*a]).decode().strip()
+src=[('85','cb0b92b22','results/erdos-85-four-cycle-threshold'),('804','585b00e9b','docs/research-results/wang-yang-eulerian-square'),('769','7cb79f498','docs/research-results/erdos-769-cube-dissection')]
+base=git('rev-parse',sys.argv[1] if len(sys.argv)>1 else 'bd07b9b4f')
+mb='c568ea65d'
+assert git('rev-parse','HEAD')==base and not git('status','--porcelain')
+readme='README.md';contents='CONTENTS.md';st='docs/lean-status.md';guide='docs/verification.md';reg='docs/research-results/README.md';ci='.github/workflows/verify.yml';hist='HISTORY.md'
+common=[readme,contents,st,guide,reg,ci,hist]
+def delta(q,f):
+ p=(D/f'partial{q}.diff').read_text()
+ k=f'diff --git a/{f} b/{f}\n'
+ if k not in p:return [],[]
+ patch=p.split(k,1)[1].split('\ndiff --git ',1)[0].splitlines()
+ return tuple([s[1:] for s in patch if s.startswith(sign) and not s.startswith(sign*3+' ')] for sign in ['-','+'])
+def insert(s,position,before=None,after=None):
+ assert s.count(position)==1,position
+ i=s.index(position)
+ if before is not None:
+  return s[:i]+before+s[i:]
+ i=s.index('\n',i)+1
+ return s[:i]+after+s[i:]
+def block(ls):return '\n'.join(ls).strip('\n')+'\n'
+def apply(s,q,f):
+ minus,plus=delta(q,f)
+ if not minus and not plus:return s
+ if minus:
+  assert len(minus)==1 and s.count(minus[0])==1,(f,q,[x[:100] for x in minus])
+  return s.replace(minus[0]+'\n',block(plus))
+ if f in [contents,readme]:
+  assert len([x for x in plus if x.strip()])==1
+  if q=='85':
+   k='- [Erdős’s four-cycle threshold conjecture]' if f==readme else '- **Erdős’s four-cycle threshold conjecture.'
+   assert s.count(k)==1
+   return s[:s.index(k)]+block(plus)+s[s.index('\n',s.index(k))+1:]
+  p=('- [Erdős’s minimum overlap problem]' if f==readme else '- **Erdős’s minimum overlap problem.') if q=='804' else ('- [Erdős–Graham’s two-colour prime covering problem]' if f==readme else '- **Erdős–Graham’s two-colour prime covering problem.')
+  if s.count(p)!=1:
+   p=next(l for l in s.splitlines() if l.startswith('- ') and ('minimum-overlap/' in l if q=='804' else 'erdos-467-two-prime-covers/' in l))
+  return insert(s,p,before=block(plus))
+ if f==hist:
+  return insert(s,'# History\n',after='\n'+block(plus))
+ if f==ci:
+  if q=='85':return insert(s,'python3 results/erdos-85-four-cycle-threshold/check_affine_paths.py',after=block(plus))
+  return insert(s,'      - name: Check edge-distance proofs, intersection arrays and lift constructions',before=block(plus))
+ if f==st:
+  return insert(s,"## Wang–Yang's Fuss–Narayana conjecture",before=block(plus)+'\n')
+ if f==guide:
+  return insert(s,'## Book domination roots and monophonic circulants',before=block(plus)+'\n')
+ if f==reg:
+  return insert(s,'| Wang–Yang’s Eulerian square conjecture |',after=block(plus))
+ raise ValueError((q,f))
+docs={}
+for f in common:
+ a=Path(f).read_text()
+ s=a
+ exp=collections.Counter(a.splitlines())
+ for q,_,_ in src:
+  m,p=delta(q,f)
+  exp.subtract(m)
+  exp.update(p)
+  s=apply(s,q,f)
+ actual=collections.Counter(s.splitlines())
+ exp.pop('',None);actual.pop('',None)
+ assert not actual-exp and not exp-actual,(f,[(x[:70],y)for x,y in (exp-actual).items()][:3],[(x[:70],y)for x,y in (actual-exp).items()][:3])
+ if f==readme:
+  assert parse_results(s)==parse_results(a)
+  assert a[:a.index('## Partial results on open problems')]==s[:s.index('## Partial results on open problems')]
+  print('ranked pairs identical',len(parse_results(s)))
+ docs[f]=s
+for q,sha,p in src:
+ assert not git('diff','--name-only',mb,base,'--',p),p
+for q,sha,p in src:
+ git('restore','--source',sha,'--worktree','--staged','--',p)
+for f,s in docs.items():Path(f).write_text(s)
+git('add','--',*docs)
+git('diff','--cached','--check')
+tree=git('write-tree')
+for q,sha,p in src:
+ assert git('rev-parse',tree+':'+p)==git('rev-parse',sha+':'+p)
+print(tree,flush=True)
+id=git('commit-tree',tree,'-p',src[0][1],'-p',src[1][1],'-p',src[2][1],'-p',base,'-m','Publish checked partial results for Erdős 85, the Eulerian square and Erdős 769')
+git('switch','--detach','-q',id)
+assert not git('status','--porcelain')
+print(id)
+(D/'triple-id').write_text(id+'\n')
+print(git('diff','--stat',base,id).splitlines()[-1])

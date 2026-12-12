@@ -1,0 +1,24 @@
+{
+  "problem": "degree-diameter",
+  "terms": [
+    "\"2611.26037\"",
+    "\"diameter\" \"linear defect\"",
+    "\"degree-diameter\" \"defect\"",
+    "\"Garbe\" \"Moore\"",
+    "\"Moore bound\" \"diameter three\"",
+    "\"degree diameter problem\" \"upper bound\"",
+    "\"maximum order\" \"diameter 3\"",
+    "\"girths seven and eleven\""
+  ],
+  "ids": [
+    "10.48550/arXiv.2611.26037"
+  ],
+  "urls": {
+    "paper": "https://arxiv.org/pdf/2611.26037v1",
+    "latest": "https://arxiv.org/pdf/2611.26037",
+    "dd": "https://combgraph.upc.edu/en/resources/large-graphs/diameter-3",
+    "garbe": "https://frederikgarbe.github.io/",
+    "wiki": "https://en.wikipedia.org/wiki/Degree_diameter_problem",
+    "ax": "https://export.arxiv.org/api/query?search_query=all:%22Garbe%22+AND+all:%22Moore%22"
+  }
+}

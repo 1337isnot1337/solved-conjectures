@@ -1,0 +1,30 @@
+from pathlib import Path
+f=Path("rec.py")
+s=f.read_text()
+if "git('ls-files'" in s:
+ s=s[:s.index("main=git('ls-tree'")]+'''base,tip=(d/'refs').read_text().splitlines()
+main=git('ls-tree','-d','--name-only',base+':results').splitlines()
+paths=[x for x in git('ls-tree','-r','--name-only',tip,'--','research/').splitlines() if x.endswith('.md')]
+def read_blobs():
+ proc=subprocess.Popen(['git','cat-file','--batch'],stdin=subprocess.PIPE,stdout=subprocess.PIPE)
+ for path in paths:
+  proc.stdin.write((tip+':'+path+'\\n').encode());proc.stdin.flush()
+  line=proc.stdout.readline().decode()
+  length=int(line.split()[-1])
+  data=proc.stdout.read(length)
+  assert len(data)==length and proc.stdout.read(1)==b'\\n'
+  yield path,data.decode(errors='replace')
+ proc.stdin.close()
+ assert proc.wait()==0
+rs=collections.defaultdict(list); cnt=0
+for p,t in read_blobs():
+''' + s[s.index(" hits=[l[:190]"):];f.write_text(s)
+f=Path("refresh.py");s=f.read_text()
+if 't.submit(fn)' in s:
+ s=s.replace('timeout=180','timeout=330').replace('max(x[','max(x[')
+ s=s.replace("for f in [t.submit(fn) for fn in functions]:f.result()", """work={fn:t.submit(fn) for fn in functions}
+ for fn,f in work.items():
+  if f.exception():
+   print('recovering',fn.__name__,str(f.exception())[:90],flush=True)
+   fn()""")
+ f.write_text(s)

@@ -1,0 +1,27 @@
+from pathlib import Path
+import os,sys,subprocess as sp
+d=Path(os.environ["D"])
+root=Path(os.environ["SCROOT"])
+num=sys.argv[1]
+scr=(root/'transplant.py').read_text()
+scr=scr.replace("assert base!=git('rev-parse',src+\"^1\")","")
+scr=scr.replace("        hits=[j",'''        if file=="HISTORY.md":
+            special='docs/history-2026-12-12.md'
+            hist=get(base,special)
+            if num=='1045':
+                marker='## 12 December 2026 — Borel selection for agnostic VC learning'
+                before='## 12 December 2026 — Disjoint monochromatic sails'
+                intro='## 12 December 2026 — [Distance products](results/erdos-1045-even/)\\n\\nPartial result for 1,600 or more points.\\n\\n'
+            else:
+                marker='## 12 December 2026 — Matched clusters at the Bollobás'
+                before='## 12 December 2026 — Unavoidable hypergraphs in the dense range'
+                intro='## 12 December 2026 — [Primorial gaps](results/erdos-854-primorial-gaps/)\\n\\nDensity-one theorem.\\n\\n'
+            assert hist.count(before)==1
+            portable[special]=hist.replace(before,''.join(ins).replace('](results/','](../results/')+before)
+            ins=intro.splitlines(keepends=True)
+        hits=[j''')
+scr=scr.replace("assert git('diff','--numstat',base,tree)==git('diff','--numstat',old+'^1',old)","""def stats(a,b):return [l for l in git('diff','--numstat',a,b).splitlines() if not l.endswith(('HISTORY.md','docs/history-2026-12-12.md'))]
+assert stats(base,tree)==stats(old+'^1',old)
+assert not any(int(l.split()[1]) for l in git('diff','--numstat',base,tree).splitlines())""")
+scr=scr.replace("if num=='854' or len(sys.argv)>2:","if True:").replace("if num=='854' else src","if num=='854' else git('rev-parse','origin/review/erdos-1045-even-cycle')")
+exec(compile(scr,'transplant.py','exec'))

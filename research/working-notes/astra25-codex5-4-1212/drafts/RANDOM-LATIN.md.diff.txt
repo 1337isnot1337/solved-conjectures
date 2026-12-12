@@ -1,0 +1,17 @@
+--- e946fc78c/research/erdos-burr-graham-sos-rainbow-four-cycle/RANDOM-LATIN.md
++++ early-draft/research/erdos-burr-graham-sos-rainbow-four-cycle/RANDOM-LATIN.md
+@@ -13,5 +13,5 @@
+ In particular, the largest selection with every rectangle rainbow is $`O(n^{9/5})`$ with high probability. Every selection of density bounded below has $`\Omega(n^3)`$ bad rectangles, which is the right order since each equal-symbol pair determines at most one rectangle. The choice of cells can depend on the entire square.
+
+-The proof counts possible assignments of symbols on a smaller set of cells. It uses neither a spectral hypothesis nor independence of the entries of the Latin square. The [comparison below](#a-lower-bound-for-every-square) gives a rainbow selection of size $`\Omega(n^{5/3}(\log n)^{1/3})`$ in **every** Latin square. The [block construction](LATIN-DEVIATIONS.md) improves this to $`n^{7/4-o(1)}`$ for a typical square. There is still a gap between the exponents.
++The proof counts possible assignments of symbols on a smaller set of cells. It uses neither a spectral hypothesis nor independence of the entries of the Latin square. The [comparison below](#a-lower-bound-for-every-square) gives a rainbow selection of size $`\Omega(n^{5/3}(\log n)^{1/3})`$ in **every** Latin square. There is still a gap between the exponents.
+
+ ## 1. Encoding one set of cells
+@@ -92,5 +92,6 @@
+        \frac{64 C_1 n^2}{r\sqrt k}
+        \frac{e^2}{n}\right)^b
+- \\ &\qquad\le \exp\big(O(n\log^2 n)\big)
++ \\
++ &\qquad\le \exp\big(O(n\log^2 n)\big)
+  \left(\frac{C_5}{p^2\sqrt{k}}\right)^b .
+  \end{aligned}

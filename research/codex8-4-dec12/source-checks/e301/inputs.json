@@ -1,0 +1,30 @@
+{
+  "problem": 301,
+  "terms": [
+    "\"Erdos 301\"",
+    "\"Erdős problem 301\"",
+    "\"unit fraction free\"",
+    "\"Della Pietra\" \"Egyptian\"",
+    "\"A390394\"",
+    "\"unit fraction\" \"density\"",
+    "\"Erdős\" \"reciprocals\" \"divisor\"",
+    "creators.name:Orakwue \"fraction\"",
+    "\"Della Pietra\" \"reciprocal\""
+  ],
+  "ids": [
+    "10.5281/zenodo.20404609",
+    "10.5281/zenodo.24413618"
+  ],
+  "urls": {
+    "book.pdf": "https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf",
+    "dp": "https://raw.githubusercontent.com/donalddellapietra/erdos-301-proof/main/README.md",
+    "dpo": "https://raw.githubusercontent.com/donalddellapietra/erdos-301-proof/789c6f045dbc81da3811031247d186a7128dafce/README.md",
+    "sales": "https://www.erdosproblemaday.com/day/301-della-pietra-half-plus-epsilon-refereed-and-lean-rebuilt",
+    "more": "https://www.erdosproblemaday.com/day/301-divisor-block-bound-checked-and-pushed-further",
+    "oeis": "https://oeis.org/A390394",
+    "oeishist": "https://oeis.org/A390394/history",
+    "ext": "https://erdosproblems.ai/wiki/problems/unit_fractions/E0301",
+    "fst": "https://github.com/google-deepmind/formal-conjectures/pull/7918",
+    "left": "https://lefttosolve.com/p/Erdos301.erdos_301"
+  }
+}

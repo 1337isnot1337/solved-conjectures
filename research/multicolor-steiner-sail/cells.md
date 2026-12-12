@@ -34,7 +34,7 @@ For $r=1$ take $\kappa=b$. Otherwise fix two colors in $I$, red and blue. Start 
 ```
 A row in $X$ is good if in every cell it sees at least $q_{i+1}n$ columns in each of red and blue. A good row extends the sequence by retaining these red and blue subcells, discarding any other columns. No earlier row can be good again.
 
-If some sequence reached this way has fewer than $bn/2$ good extensions, then at least $bn/2$ rows are bad. At least $`bn/2^{i+2}\ge b_i n`$ rows fail on the same cell and the same color, say $e$, by pigeonholing among $2^{i+1}$ possibilities. The edges of color $e$ between these rows and this cell number at most $q_{i+1} n^2$. Apply the induction hypothesis there with $`I\setminus\{e\}`$ and error function $f/2$. In the rectangle outcome $a\ge k_i$, so even after adding back color $e$ the error is at most
+If some sequence reached this way has fewer than $bn/2$ good extensions, at least $bn/2$ rows fail. Assign one failing cell and color to each such row. There are $`2^{i+1}`$ possibilities, so at least $`bn/2^{i+2}\ge b_i n`$ rows fail on the same cell and the same color, say $e$. The edges of color $e$ between these rows and this cell number at most $q_{i+1} n^2$. Apply the induction hypothesis there with $`I\setminus\{e\}`$ and error function $f/2$. In the rectangle outcome $a\ge k_i$, so even after adding back color $e$ the error is at most
 ```math
  \big(f(a)/2+q_{i+1}\big)n^2 \le f(a)n^2.
 ```
@@ -114,7 +114,7 @@ Indeed $g/2$ satisfies the hypothesis with $G+1$. With $H=H_{r-1}(G+1)$, start w
  q_i\ge x^{T_i},\qquad b_i\ge x^{T_i},\qquad
  k_i\ge x^{(T_i+1)H},\qquad q_{i+1}\ge x^{T_{i+1}}.
 ```
-For the second inequality, $`i\lt d`$, $`T_i\ge d+2`$ and $x\le b/8$ give $`x^{T_i}\le b/2^{i+2}`$. For the last inequality use $x\le1/8$ and $((T_i+1)H+1)G+1\le T_{i+1}$. Both terms of the final minimum are at least $x^{H_r(G)}$.
+The bound on $`b_i`$ uses $`x^{T_i}\le (b/8)^{d+2}\le b/2^{i+2}`$ for $`0\le i\lt d`$. For the last inequality use $x\le1/8$ and $((T_i+1)H+1)G+1\le T_{i+1}$. Both terms of the final minimum are at least $x^{H_r(G)}$.
 
 Take $D_0=2$. If $\lambda_{s-1}(b)\ge x^{D_{s-1}}$, set $D=D_{s-1}$, $H=H_s(2D+1)$ and $D_s=6H(D+1)$. Then
 ```math
@@ -124,7 +124,7 @@ Take $D_0=2$. If $\lambda_{s-1}(b)\ge x^{D_{s-1}}$, set $D=D_{s-1}$, $H=H_s(2D+1
 ```
 The formula for $\lambda_s$ now gives $\lambda_s(b)\ge x^{(4H+2)(D+1)}\ge x^{D_s}$. Taking logarithms in the two recursions gives $\log H_r(G)=O_r((d+1)^{r-1}\log(G+2))$ and then the stated bound on $\log D_t$.
 
-For $m$ matchings use $C=\max(1,m/n)$ and the full vertex set and palette. Our hypotheses give $(8C)^{-D_t}\le2n^{-\eta}$, proving the power loss. For a sail-free system take $C=t$ and no missing pairs. The absence of the array would imply $\log n\le D_t\log(8t)$, giving the asserted shattering depth by taking $d$ a sufficiently small constant times the displayed power of $\log\log n$.
+For $m$ matchings use $C=\max(1,m/n)$ and the full vertex set and palette. Our hypotheses give $(8C)^{-D_t}\le2n^{-\eta}$, which forces $C>1$ for fixed $`\eta>0`$ and sufficiently large $n$, proving the power loss. For a sail-free system take $C=t$ and no missing pairs. The absence of the array would imply $\log n\le D_t\log(8t)$, giving the asserted shattering depth by taking $d$ a sufficiently small constant times the displayed power of $\log\log n$.
 
 ## Scope
 

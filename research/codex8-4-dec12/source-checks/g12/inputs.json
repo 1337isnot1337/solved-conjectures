@@ -1,0 +1,27 @@
+{
+  "problem": "Sidorenko Mobius ladders",
+  "terms": [
+    "\"Green\" \"Sidorenko\" \"12\"",
+    "\"Möbius ladder\" \"Sidorenko\"",
+    "\"Moebius ladder\" \"Sidorenko\"",
+    "\"Mobius ladder\" \"Sidorenko\"",
+    "\"Sidorenko\" \"abelian\"",
+    "\"Sidorenko\" \"ladder\"",
+    "\"Peng\" \"Wu\" \"Sidorenko\"",
+    "\"25032663\"",
+    "\"Green\" \"additive Sidorenko\"",
+    "\"Sidorenko\" \"ten vertices\""
+  ],
+  "ids": [
+    "10.5281/zenodo.25032663",
+    "10.5281/zenodo.25018435",
+    "10.48550/arXiv.2606.23018"
+  ],
+  "urls": {
+    "green": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf",
+    "peng": "https://zenodo.org/api/records/25032663",
+    "pw": "https://zenodo.org/records/25032663",
+    "r": "https://users.cs.duke.edu/~br148/sidorenko-mobius.pdf",
+    "export": "https://export.arxiv.org/api/query?search_query=all:%22Mobius%20ladder%22+AND+all:Sidorenko"
+  }
+}
