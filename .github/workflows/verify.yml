@@ -20,6 +20,8 @@ jobs:
         run: |
           python3 results/ulam-multiple-decompositions/check.py
           python3 results/ulam-multiple-decompositions/four_check.py
+          python3 results/ulam-multiple-decompositions/strip_check.py
+          python3 results/ulam-multiple-decompositions/one_less_check.py
       - name: Check the strong six-cycle construction
         run: python3 results/erdos-584-strong-c6/check.py
       - name: Check forbidden subset sum residues and small extremizers

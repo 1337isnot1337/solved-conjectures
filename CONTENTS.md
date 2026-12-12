@@ -26,7 +26,7 @@ See the [working catalogue on `research`](https://github.com/1337isnot1337/solve
 
 - **Bollobás–Eldridge–Catlin conjecture (partial).** The exact threshold holds in the matched-cluster model against arbitrary red for all quotient cycle factors and all bounded-degree quotient forests, under the stated size and degree hypotheses. The unrestricted conjecture remains open. [Proofs and audit](results/bec-matched-triangle-factors/). No independent review or Lean formalization.
 
-- **Simultaneous Ulam decompositions in higher uniformity (partial).** The worst-case order is determined for every fixed input count at least the uniformity and for three four-uniform systems. The other multiple-input cases in uniformity five or higher have a general lower bound. [Proof](results/ulam-multiple-decompositions/) · [Source and argument audit](results/ulam-multiple-decompositions/sources.md). No independent review or Lean verification.
+- **Simultaneous Ulam decompositions in higher uniformity (partial).** The worst-case order is determined for all fixed input counts at least one less than the uniformity, in uniformities four and above. The other multiple-input cases in uniformity five or higher have a general lower bound. [Proof](results/ulam-multiple-decompositions/) · [Source and argument audit](results/ulam-multiple-decompositions/sources.md). No independent review or Lean verification.
 
 - **Erdős’s triangle-free bipartization conjecture (partial).** The sharp weighted bound holds for all four Vega families and all homomorphic preimages, allowing arbitrary missing template edges. The full conjecture remains open. [Written proof and independent review](results/erdos-23-vega/).
 

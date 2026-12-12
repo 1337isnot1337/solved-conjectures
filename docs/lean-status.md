@@ -1075,7 +1075,7 @@ The full verification receipts are collected in [Lean verification checkpoints, 
 
 ## Simultaneous Ulam decompositions in higher uniformity (partial result)
 
-Not formalized. The [written proofs](../results/ulam-multiple-decompositions/) use the [dense unavoidable hypergraph theorem](https://github.com/1337isnot1337/solved-conjectures/issues/1731) and include [supplemental finite checks](../results/ulam-multiple-decompositions/sources.md).
+Not formalized. The [written proofs](../results/ulam-multiple-decompositions/) include the [one-fewer-input case](../results/ulam-multiple-decompositions/one-less.md), use the [dense unavoidable hypergraph theorem](https://github.com/1337isnot1337/solved-conjectures/issues/1731) and include [supplemental finite checks](../results/ulam-multiple-decompositions/sources.md).
 
 ## Bollobás–Eldridge–Catlin matched clusters (partial results)
 

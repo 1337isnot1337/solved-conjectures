@@ -97,7 +97,14 @@ Run `python3 -I -O -B results/erdos-1146-expansion/check.py` to check the ration
 
 ## Simultaneous Ulam decompositions in higher uniformity (partial result)
 
-Run `python3 results/ulam-multiple-decompositions/check.py` and `python3 results/ulam-multiple-decompositions/four_check.py` to check the sparse orders, row choices and switching counts on the stated families. The [written proof](../results/ulam-multiple-decompositions/) and [audit](../results/ulam-multiple-decompositions/sources.md) give the general argument and its scope.
+Run the four commands below to check the sparse orders, row choices and switching counts on the stated families. The [written proof](../results/ulam-multiple-decompositions/) and [audit](../results/ulam-multiple-decompositions/sources.md) give the general argument and its scope.
+
+```sh
+python3 results/ulam-multiple-decompositions/check.py
+python3 results/ulam-multiple-decompositions/four_check.py
+python3 results/ulam-multiple-decompositions/strip_check.py
+python3 results/ulam-multiple-decompositions/one_less_check.py
+```
 
 ## Bollobás–Eldridge–Catlin matched clusters (partial results)
 
