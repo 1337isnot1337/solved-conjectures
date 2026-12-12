@@ -1,0 +1,20 @@
+all 2 15
+('ab', 'ab', 'ac ca')
+('ab', 'ac', 'bc ca')
+('ab', 'ac', 'ba cc')
+('ab', 'bc', 'ac ba')
+('ab', 'bc', 'aa bc')
+all 3 12
+('ab', 'ab', 'ab', 'ac ca', 'ac ca', 'ac ca')
+('ab', 'ab', 'ac', 'ac ca', 'ba cc', 'ba cc')
+('ab', 'ac', 'ab', 'ba cc', 'ac ca', 'ab cc')
+('ab', 'bc', 'bc', 'aa bc', 'aa bc', 'ab ba')
+('ac', 'ab', 'ab', 'ab cc', 'ab cc', 'ac ca')
+all 4 15
+('ab', 'ab', 'ab', 'ab', 'ac ca', 'ac ca', 'ac ca', 'ac ca', 'ac ca', 'ac ca')
+('ab', 'ab', 'ab', 'ac', 'ac ca', 'ac ca', 'ba cc', 'ac ca', 'ba cc', 'ba cc')
+('ab', 'ab', 'ac', 'ab', 'ac ca', 'ba cc', 'ac ca', 'ba cc', 'ac ca', 'ab cc')
+('ab', 'ac', 'ab', 'ab', 'ba cc', 'ac ca', 'ac ca', 'ab cc', 'ab cc', 'ac ca')
+('ab', 'bc', 'bc', 'bc', 'aa bc', 'aa bc', 'aa bc', 'ab ba', 'ab ba', 'ab ba')
+4+1 0
+C4 0

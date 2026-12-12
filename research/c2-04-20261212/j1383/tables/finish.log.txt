@@ -1,0 +1,15 @@
+disc837 32902
+proof837 37048
+proof1075 40095
+disc1075 39524
+leeindex 11423
+mub 4152
+liuweb 0 curl: (22) The requested URL returned error: 404
+
+gupdf 96881
+oaB 0 curl: (22) The requested URL returned error: 429
+
+day 188859
+claimom 1147820
+qedh 542105
+fontTools is required to fully parse the encoding of a CFF Type1 font in font dictionary {'/Type': '/Font', '/Subtype': '/Type1', '/ToUnicode': IndirectObject(256, 0, 139594811939664), '/Widths': IndirectObject(257, 0, 139594811939664), '/FirstChar': 90, '/LastChar': 90, '/BaseFont': '/NOZZKN+MSBM10', '/FontDescriptor': IndirectObject(290, 0, 139594811939664)}, but is not installed. Consider installing fontTools if you encounter encoding problems.

@@ -1,0 +1,70 @@
+Erdős 1075 in uniformity three, issue #1383. Unfinished extension, 12 December.
+This is a research sketch for testing. It is separate from the proof in #1936.
+
+Use the notation of the uniform separation proof at e2ade1cbd. A vertex-minimal
+witness is a simple triple graph with L=max P>1 for sum x=3 and no such proper
+induced subgraph. At a maximizing weighting every coordinate is positive and
+every derivative is L. Exclude the three small obstructions there. In particular
+no four vertices span three edges, no five span five, and no pair neighborhood
+contains an edge.
+
+Can one replace the three-row hypothesis by the following? The vertices split
+into colors A,B,C of mass 1+o(1) each. For every v in A its link differs in
+weight o(1) from the complete bipartite graph between B and C, uniformly in v,
+and cyclically. This is a strong purity assumption, not just global proximity.
+I have not proved this sufficient or established it for general witnesses.
+
+Local rules
+
+By the Gram argument in section 3 of diffuse.md the codegree of any two
+same-color vertices is o(1) and any cross-color pair has codegree 1+o(1).
+By the small forbidden configurations it is concentrated in a single color.
+To use the diffuse argument verbatim one may assume maximum atom o(1).
+Alternatively the only possible collisions in the two-neighbor tests are
+avoided by using distinct colors and the tested pair's actual neighbors.
+Check this explicitly before dropping the atom hypothesis.
+
+Give a cross-color pair its neighborhood color as label. If this is neither
+endpoint, call it ordinary. Else draw an arrow to the endpoint of that color.
+Write rho for the largest mass of all arrow-neighbors (in and out) at a vertex.
+Purity gives rho=o(1) since each arrow incident with v forces a loss
+1-o(1) in the complementary link of v per unit mass of that neighbor.
+With maximum atom o(1), for each fixed bounded tuple one can choose three more
+vertices, one of each color, giving an ordinary rainbow edge. All tuple
+vertices complete their prescribed two generic positions and tuple pairs
+complete exactly their label among the three generic vertices, with none for
+same-color pairs. This follows by the union bound over finitely many o(1)
+exceptions. Use these three as the anchors of anchor.py and flags.py.
+
+For a rainbow triple, if two of its pairs have arrows and the third is
+ordinary, the arrows must have a common source. Eligible edges are
+all-ordinary triples, these two-arrow triples, and directed cycles only.
+For singleton v with the other two vertices of one other color, eligibility
+requires an arrow from v to exactly one of the two. No monochrome edge is
+possible. These local implications can be read off from anchor.py. A cycle
+means a cyclically oriented triangle which IS an edge, in either direction.
+
+Signed mass identity
+
+Let p_v,r_v be outgoing masses to the successor and predecessor colors
+respectively, d_v=p_v-r_v, D_A=B-C with letters also denoting total masses.
+Let T be the sum of edge products over the cycles defined above. Let E be
+the sum of the products of eligible two-color triples that are missing.
+Counting admissible rainbow patterns gives
+
+ P <= ABC + sum_cyc sum_{v in A} x_v d_v (D_A-d_v) + 3T - E.      (1)
+
+Indeed the two-color contribution is p_v(B-p_v)+r_v(C-r_v) at v in A,
+apart from missing terms. Count a rainbow triple by 1 minus its arrow count
+plus two for a common source of two arrows. This is exact for eligible
+noncyclic triples when present and gives zero on a transitive tournament.
+On a cyclic triple it gives -2, so ADD TWO for each missing cyclic triple
+or use 3 times the weight of ALL directed triangles as the upper bound.
+This is a critical caveat. For (1) as written with T counting present edges
+only, the missing cyclic triples need separate treatment. The no-cycle argument
+below is valid as stated only when even the label digraph has no cycles.
+In particular never replace the -2 on a missing cycle by zero without accounting
+for that correction elsewhere.
+
+Open. Rule out the cyclic correction, or recover its cost from repeated
+edge losses or a new inequality. See the follow-up notes in this folder.
