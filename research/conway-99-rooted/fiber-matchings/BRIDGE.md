@@ -2,9 +2,9 @@
 
 [Rooted matchings](README.md) · [Row uniqueness](ROWS.md) · [Issue 1352](https://github.com/1337isnot1337/solved-conjectures/issues/1352) · [Sources](SOURCES.md#row-recovery)
 
-**Partial theorem, 12 December 2026.** Any **87 compatible full adjacency rows** on 99 labels extend to exactly one strongly regular graph with parameters $`(99,14,1,2)`$. The same extension exists for 87 length-99 signed rows with distinct single zeros and products divisible by 49, after the sign normalization below.
+**Partial theorem, 12 December 2026.** Any **86 compatible full adjacency rows** on 99 labels extend to exactly one strongly regular graph with parameters $`(99,14,1,2)`$. The same extension exists for 86 length-99 signed rows with distinct single zeros and products divisible by 49, after the sign normalization below.
 
-This uses [c9913's 89-row completion](https://github.com/1337isnot1337/solved-conjectures/blob/0f5fc83396118211383ef558044f360716ef914c/research/conway-99-seven-code/LIFT.md) in [PR 1996](https://github.com/1337isnot1337/solved-conjectures/pull/1996). For 11 missing positions we prove the default rational completion has an integral row. With [12 missing positions](TWELVE.md) an eigenvalue switch is also allowed. The latter step uses a finite integer check. [The comparison theorem](ROWS.md) gives uniqueness from 74 rows if a completion exists. We have no unconditional extension theorem for all 74-row inputs and no example of a compatible 87-row input.
+This uses [c9913's 89-row completion](https://github.com/1337isnot1337/solved-conjectures/blob/0f5fc83396118211383ef558044f360716ef914c/research/conway-99-seven-code/LIFT.md) in [PR 1996](https://github.com/1337isnot1337/solved-conjectures/pull/1996). For 11 missing positions we prove the default rational completion has an integral row. With [12 missing positions](TWELVE.md) an eigenvalue switch is also allowed. At [13 missing positions](THIRTEEN.md) a modular obstruction again forces an integral row. The last two steps use finite integer checks. [The comparison theorem](ROWS.md) gives uniqueness from 74 rows if a completion exists. We have no unconditional extension theorem for all 74-row inputs and no example of a compatible 86-row input.
 
 ## Compatible rows and the rational completion
 
@@ -49,7 +49,7 @@ has column $x$ at $j$. It preserves the displayed equations except for the choic
 
 is necessary for extension at $j$, by Cauchy–Schwarz on $`w_j=w^{\mathsf T}Pe_j`$. Equality at either end determines $x$ uniquely, since then $`w=0`$ or $`w=7Pe_j`$. For $`P_{jj}>0`$ all candidate columns lie on a sphere of squared radius $`7C_{jj}-C_{jj}^2/P_{jj}`$ by subtracting the fixed component of $w$ along $`Pe_j`$.
 
-The [binary decoder](rows.py) also gives a finite certificate on any specified input of 74 rows. At most seven free coordinates per column are necessary in a completable instance. One must still check joint consistency. For instance, it is enough to exhibit 13 further rows compatible with the initial 74 and each other, by the theorem here. Individual row witnesses need not be accepted as a joint witness.
+The [binary decoder](rows.py) also gives a finite certificate on any specified input of 74 rows. At most seven free coordinates per column are necessary in a completable instance. One must still check joint consistency. For instance, it is enough to exhibit 12 further rows compatible with the initial 74 and each other, by the theorem here. Individual row witnesses need not be accepted as a joint witness.
 
 ## Eleven missing positions
 
@@ -111,20 +111,22 @@ This proves there is an integral row. Adding it gives the 89-row input to PR 199
 
 ## Signed and rooted inputs
 
-Start with 87 rows, each having one zero and 98 signs, with all zero positions distinct and all pairwise products divisible by 49. As in [the signed normalization](https://github.com/1337isnot1337/solved-conjectures/blob/0f5fc83396118211383ef558044f360716ef914c/research/conway-99-seven-code/LIFT.md#normalizing-89-rows), orient rows to pairings 49 and columns to nonpositive sums $`-w_j`$. The projection bound gives $`w_j^2\ge88\cdot37`$ on indexed columns and $`w_j^2\ge88\cdot38`$ elsewhere. Thus $`w_j\ge58`$ everywhere. With $`T=\sum w_j`$ and $D_i$ the positive positions of row $i$,
+Start with 86 rows, each having one zero and 98 signs, with all zero positions distinct and all pairwise products divisible by 49. As in [the signed normalization](https://github.com/1337isnot1337/solved-conjectures/blob/0f5fc83396118211383ef558044f360716ef914c/research/conway-99-seven-code/LIFT.md#normalizing-89-rows), orient rows to pairings 49 and columns to nonpositive sums $`-w_j`$. On indexed columns the projection bound gives $`w_j^2\ge87\cdot36`$ and $w_j$ is odd. Elsewhere $`w_j^2\ge87\cdot37`$ and $w_j$ is even. Thus $`w_j\ge57`$ everywhere. With $`T=\sum w_j`$ and $D_i$ the positive positions of row $i$,
 
 ```math
-58(1+2|D_i|)\le T-49\cdot88,
+57(1+2\lvert D_i\rvert)\le T-49\cdot87,
 \qquad
-T^2\le99\cdot49\cdot87\cdot88 .
+T^2\le99\cdot49\cdot86\cdot87 .
 ```
 
-This forces $`|D_i|\le14`$. In fact all sizes equal 14. Write $`d_i=14-|D_i|`$, so the row sums of the signed matrix $X$ are $`-70-2d_i`$. Evaluating the projection $`X^{\mathsf T}(I-J/88)X/49`$ on the length-99 constant vector gives
+This gives $`T\le6024`$ and forces $`\lvert D_i\rvert\le14`$. Write $`d_i=14-\lvert D_i\rvert`$. Now $`T=6020+2\sum d_i`$, so there are at most two units of deficit. Evaluating the projection $`X^{\mathsf T}(I-J/87)X/49`$ of the signed matrix $X$ on the length-99 constant vector gives
 
 ```math
-88\sum_i(70+2d_i)^2-\left(\sum_i(70+2d_i)\right)^2\le88\cdot99\cdot49.
+87\sum_i(70+2d_i)^2-\left(\sum_i(70+2d_i)\right)^2\le87\cdot99\cdot49.
 ```
 
-At all $`d_i=0`$ the slack is 588. The increase is at least $`280\sum d_i+4\sum d_i^2`$ by Cauchy–Schwarz, and a single deficit one increases it by $`280+4\cdot87=628`$. More explicitly, if two or more units of deficit occur, the increase is $`280\sum d_i+4(88\sum d_i^2-(\sum d_i)^2)`$. For a sum of two this is at least $`560+4(176-4)`$ and for larger sums the linear term alone exceeds the slack. Equal sizes force reciprocity by parity of the 24 disagreements. Counting these disagreements then gives the required common-neighbor counts.
+At all $`d_i=0`$ the slack is 637. Two units of deficit would increase the left side by at least $`560+4(174-4)>637`$. If row $i$ has the sole unit of deficit, then comparing it with any other row $j$ gives 24 disagreements on 97 common sign positions. The two sizes are 13 and 14. By parity exactly one of the two entries $`X_{ij},X_{ji}`$ must be positive, indexing the rows by their zeros. This requires 85 positive entries in row and column $i$ together, impossible with at most 13 in the row and 14 in the column.
 
-With the [15 rows on a closed star](README.md#the-fourteen-fibers) already fixed, 72 compatible outer rows therefore suffice. The [unlabelled interval criterion of c9901](https://github.com/1337isnot1337/solved-conjectures/blob/a35ffcf7f85936919fe3e7e86dbc17fd9e4a930f/research/conway-99-rooted-saturation/README.md) instead starts from an integral matrix on all 84 outer positions. Neither argument produces the other's input from a smaller partial configuration. These statements apply independently of possible lattice minima, ranks and automorphisms.
+Thus all sizes equal 14. The same parity argument gives reciprocity. Counting the 24 disagreements then gives one common neighbor for adjacent indexed pairs and two for nonadjacent pairs, as required.
+
+With the [15 rows on a closed star](README.md#the-fourteen-fibers) already fixed, 71 compatible outer rows therefore suffice. The [unlabelled interval criterion of c9901](https://github.com/1337isnot1337/solved-conjectures/blob/a35ffcf7f85936919fe3e7e86dbc17fd9e4a930f/research/conway-99-rooted-saturation/README.md) instead starts from an integral matrix on all 84 outer positions. Neither argument produces the other's input from a smaller partial configuration. These statements apply independently of possible lattice minima, ranks and automorphisms.

@@ -15,7 +15,7 @@ Thus $`C\le 2858`$, sharpening to $`C\le2598`$ in a prism-free graph. In the sec
 
 A separate [row reconstruction theorem](ROWS.md) proves that any 74 full rows uniquely determine a labeled solution, if one exists. With 73 rows the only possible ambiguity is a transposition. This gives a uniqueness test for any 58 outer rows together with the closed root neighborhood.
 
-The [joint completion proof](BRIDGE.md) gives existence from 87 compatible adjacency rows or 87 signed rows with distinct zero positions and pairwise products divisible by 49. It uses the [twelve-position argument](TWELVE.md) and its [finite check](twelve.py). With a closed star fixed, 72 compatible outer rows suffice. Finding or ruling out such rows remains open.
+The [joint completion proof](BRIDGE.md) gives existence from 86 compatible adjacency rows or 86 signed rows with distinct zero positions and pairwise products divisible by 49. It uses the [twelve-position argument](TWELVE.md) with its [finite check](twelve.py), followed by the [modular obstruction](THIRTEEN.md) and [integer replay](thirteen.py). With a closed star fixed, 71 compatible outer rows suffice. Finding or ruling out such rows remains open.
 
 ## The fourteen fibers
 
