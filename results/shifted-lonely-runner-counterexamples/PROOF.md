@@ -16,7 +16,7 @@ Zhang works with n distinct positive integer speeds v = (v_1, ..., v_n) and star
 
 where `||x||` is the distance from x to the nearest integer. The shifted Lonely Runner Conjecture, as stated in [Z26, Appendix A] (citing its reference [5, Conj. 1]), asserts `gamma^min(v) >= 1/(n+1)` for all such v. Blanco, Criado and Santos disproved it for 5 <= n <= 17, and Poliakova for all n >= 95. Zhang's Question 8.5 asks whether `Gamma(n) < 1/(n+1)` for every n >= 5, and his Appendix A notes that after these two results the question is open only for 18 <= n <= 94. [Z26, Question 8.5 and Appendix A]
 
-The speeds in the question are arbitrary distinct positive integers. They are not restricted to 1, ..., n. See the [general minimizer theorem](MINIMIZERS.md) and [five-speed classification](FIVE.md) for the second part of the question.
+The speeds in the question are arbitrary distinct positive integers. They are not restricted to 1, ..., n. See the [general minimizer theorem](MINIMIZERS.md) and [six-speed classification](SIX.md) for the second part of the question.
 
 ## Statement
 

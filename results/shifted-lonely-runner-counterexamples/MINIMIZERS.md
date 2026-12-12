@@ -216,7 +216,7 @@ The same argument adding pairs one by one gives $\Pr(E)>0$. For any remaining ro
 
 The sum over the $n-2k$ remaining rows is strictly below $\Pr(E)$. Thus there is a point good on all rows. Taking the limit in $r$ proves the bound. Rearranging and using $g\le1/(n+1)$ gives the two asserted inequalities.
 
-For example, the [five-speed witness of Blanco, Criado and Santos](https://arxiv.org/abs/2603.24784v4) gives $`\Gamma(5)\le15/94\lt 1/6`$. Hence $4k\le14-94/15\lt8$. In particular only finitely many primitive five-speed tuples can attain the global minimum. This inference uses an upper bound and does not assume that the witness is globally optimal. A [separate calculation and contact argument](FIVE.md) identify the exact tuple and all optimal shifts.
+For example, the [five-speed witness of Blanco, Criado and Santos](https://arxiv.org/abs/2603.24784v4) gives $`\Gamma(5)\le15/94\lt 1/6`$. Hence $4k\le14-94/15\lt8$. In particular only finitely many primitive five-speed tuples can attain the global minimum. This inference uses an upper bound and does not assume that the witness is globally optimal. The full classification at five speeds was already known. See [Aoireumhal’s five-speed theorem](https://github.com/Aoireumhal/shifted-five-runners/blob/973f2f117569bfc53efcd0c5332ed3f671a74577/paper/proof.en.md) and the [source record](MINIMIZER-AUDIT.md).
 
 ## 8. Examples
 

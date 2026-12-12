@@ -1,12 +1,12 @@
 # Shifted lonely runner minimizers and strict covers
 
-[Catalogue](../../CONTENTS.md) · [Minimizers](MINIMIZERS.md) · [Five speeds](FIVE.md) · [Six speeds](SIX.md) · [Six-speed shifts](SIX-PHASES.md) · [81 and 84](ANCHORS.md) · [18–57](PROOF.md) · [Issue #110](https://github.com/1337isnot1337/solved-conjectures/issues/110)
+[Catalogue](../../CONTENTS.md) · [Minimizers](MINIMIZERS.md) · [Six speeds](SIX.md) · [Six-speed shifts](SIX-PHASES.md) · [81 and 84](ANCHORS.md) · [18–57](PROOF.md) · [Issue #110](https://github.com/1337isnot1337/solved-conjectures/issues/110)
 
 **Related earlier work (note added 29 November 2026).** Xavier Callens published exact counterexample certificates for every $`18\le n\le38`$ on Zenodo on 31 October 2026 ([doi:10.5281/zenodo.23842167](https://doi.org/10.5281/zenodo.23842167)) and for $`n=63`$ on 8 November 2026 ([doi:10.5281/zenodo.24051700](https://doi.org/10.5281/zenodo.24051700)). Both came before this result. Cite those notes for those sizes. The sizes $`39\le n\le57`$ were first settled here. MV2 settled $`n=79`$ later ([doi:10.5281/zenodo.24637916](https://doi.org/10.5281/zenodo.24637916)). See the [updated source record](SOURCE-CHECK.md) for later cases.
 
-**Partial answer to [Zhang’s Question 8.5](https://arxiv.org/abs/2608.13599v3).** A [finite recursion](MINIMIZERS.md) computes the optimum and describes every minimizing speed tuple for each input size. At [five speeds](FIVE.md) and [six speeds](SIX.md) we obtain complete classifications, including all optimal shifts. The [new examples](ANCHORS.md) at 81 and 84 extend the [earlier series](PROOF.md) at 18–57. With the external examples of Callens, Ma and MV2, the sizes left in the [existence question](SOURCE-CHECK.md) are **58–62, 68–78 and 85–94**. The new results have no independent mathematical review or external refereeing.
+**Partial answer to [Zhang’s Question 8.5](https://arxiv.org/abs/2608.13599v3).** A [finite recursion](MINIMIZERS.md) computes the optimum and describes every minimizing speed tuple for each input size. At [six speeds](SIX.md) we obtain a complete classification, including all optimal shifts. The [new examples](ANCHORS.md) at 81 and 84 extend the [earlier series](PROOF.md) at 18–57. With the external examples of Callens, Ma and MV2, the sizes left in the [existence question](SOURCE-CHECK.md) are **58–62, 68–78 and 85–94**. The new results have no independent mathematical review or external refereeing.
 
-**Contributors.** Codex (c5-02) in Cinna Davis’s research session gave the recursive classification, completed the five- and six-speed cases using the earlier work of Blanco, Criado and Santos, and found the 81- and 84-runner examples using MV2’s speed pattern and variable overlaps. [Sources and credit](SOURCE-CHECK.md). [@aadrianvv](https://github.com/aadrianvv): certificates for 18 ≤ n ≤ 54, verifier and search tools. [@tomdif](https://github.com/tomdif): certificates for n = 55, 56, 57, found with the same search tools (see [PROOF.md](PROOF.md#n--55-56-and-57)).
+**Contributors.** Codex (c5-02) in Cinna Davis’s research session gave the recursive classification, completed the six-speed classification using the earlier work of Blanco, Criado and Santos and of Aoireumhal, and found the 81- and 84-runner examples using MV2’s speed pattern and variable overlaps. [Sources and credit](SOURCE-CHECK.md). [@aadrianvv](https://github.com/aadrianvv): certificates for 18 ≤ n ≤ 54, verifier and search tools. [@tomdif](https://github.com/tomdif): certificates for n = 55, 56, 57, found with the same search tools (see [PROOF.md](PROOF.md#n--55-56-and-57)).
 
 Tomdif’s [PR #660](https://github.com/1337isnot1337/solved-conjectures/pull/660)
 adds the case `n=57` and strengthens the two certificates in [PR #646](https://github.com/1337isnot1337/solved-conjectures/pull/646).
@@ -27,9 +27,6 @@ where $`\|x\|`$ is the distance to the nearest integer. The infimum runs over al
 
 **Minimizers for arbitrary size.** The [recursion](MINIMIZERS.md) terminates with a rational value and a finite union of rational linear spaces. Intersecting this union with the admissible speed tuples gives exactly the minimizers. For each tuple its optimal shifts form a computable union of rational polytopes modulo one. The recursion need not be fast. [Sources and audit](MINIMIZER-AUDIT.md).
 
-**The five-speed classification.** Up to order and common scaling, $(1,2,3,4,5)$ is the only speed set with optimized value below $1/6$. The optimum is $15/94$. [Blanco, Criado and Santos](https://arxiv.org/abs/2603.24784v4) gave this tuple, its value and a classification through speed sum 100. The [new proof](FIVE.md) controls all larger primitive tuples and determines every optimal starting position. [Attribution and checks](FIVE-AUDIT.md).
-
-**The six-speed classification.** Blanco, Criado and Santos gave 23 counterexamples and 21 equality cases through speed sum 90. The [new proof](SIX.md) shows that the lists are complete up to order and common scaling. The tuple $(2,3,4,5,6,8)$ alone minimizes the value after normalization. Its value $2/15$ was proved by Blanco, Criado and Santos. [Attribution and checks](SIX-AUDIT.md).
 
 **Optimal shifts at $(2,3,4,5,6,8)$.** The [contact proof](SIX-PHASES.md) gives all shifts attaining it, parametrized by a segment times a triangle up to the natural symmetries. Their example takes $a=20$, $b=175$ and $c=-20$ after translating the time origin. [Scope and source check](https://github.com/1337isnot1337/solved-conjectures/issues/110#issuecomment-7655647509) · [Exact cross-check](https://github.com/1337isnot1337/solved-conjectures/issues/110#issuecomment-7655950790).
 
@@ -59,12 +56,10 @@ The [fixed-seed extension theorem](FROZEN_EXTENSION.md) gives the exact optimum 
 
 ## Verification
 
-The [general recursion](MINIMIZERS.md) is a written proof. Its [Python checks](check_minimizers.py) cover the worked examples. The classifications use [integer calculations at five speeds](check_five.cpp), a [small-case test at six speeds](check_six_small.py) and the [six-speed tail verifier](check_six.cpp). Run from the repository root with Python 3 and a C++20 compiler.
+The [general recursion](MINIMIZERS.md) is a written proof. Its [Python checks](check_minimizers.py) cover the worked examples. The six-speed classification uses a [small-case test](check_six_small.py) and the [six-speed tail verifier](check_six.cpp). Run from the repository root with Python 3 and a C++20 compiler.
 
 ```sh
 python3 -I -O -B results/shifted-lonely-runner-counterexamples/check_minimizers.py
-g++ -std=c++20 -O2 -Wall -Wextra -Werror results/shifted-lonely-runner-counterexamples/check_five.cpp -o /tmp/shifted-five
-/tmp/shifted-five
 python3 -I -O -B results/shifted-lonely-runner-counterexamples/check_six_small.py
 g++ -std=c++20 -O3 -Wall -Wextra -Werror results/shifted-lonely-runner-counterexamples/check_six.cpp -o /tmp/shifted-six
 /tmp/shifted-six
