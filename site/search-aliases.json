@@ -32,6 +32,7 @@
   "generalized-stars": ["generalised stars", "Bucic Draganic Sudakov Tran", "arXiv:2011.12944 Question 6.4", "branching degrees", "nested sunflowers", "10.1016/j.jctb.2021.06.010"],
   "erdos-616-local-transversals": ["Erdős problem 616", "Erdos 616", "Erdos Hajnal Tuza", "local constraints ensuring small representing sets", "10.1016/0097-3165(91)90074-Q", "covering number"],
   "erdos-810-typical-latin": ["Erdős problem 810", "Erdos 810", "Burr Erdős Graham Sós", "rainbow C4", "random Latin squares", "nearly induced matchings", "intercalates", "Sidorenko exponent"],
+  "triangle-free-independence-ratio": ["Davies Jenssen Perkins Roberts", "DJPR Conjecture 1", "arXiv:1606.01043", "triangle-free graphs", "average independent set size", "maximum to mean ratio", "hard-core model", "large girth", "occupancy fraction"],
   "strong-colorability": ["Strong 2Δ-colorability", "strong colouring", "Aharoni Alon Haxell", "strong chromatic number", "partial independent transversals", "10.1007/s00493-007-2086-y", "1711.08214"],
   "ma-zalcman": ["William Ma", "generalized Zalcman inequality", "off-diagonal coefficient bound", "univalent functions", "Koebe function", "Bieberbach theorem", "10.1006/jmaa.1999.6378"],
   "real-van-der-waerden-radius": ["Sinkhorn", "Minc Problem 13", "Lavi Conjecture 1.3", "signed van der Waerden radius", "Frobenius radius", "diffuse rows", "entry bound", "small entries", "centered rook sum", "Gaussian product inequality"],
