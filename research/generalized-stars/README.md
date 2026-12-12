@@ -16,6 +16,11 @@ be the largest number of edges in a simple r-graph on n vertices avoiding this s
  \min\big\{n^4,\max\{n(abc)^3,n^2(bc)^2,n^3c,n^2a^2b\}\big\}.
 ```
   See the [complete rule allowing ones](small.md) and [integer evaluator](examples.py). These bounds use a computer-assisted ordering lemma in exact real arithmetic.
+* In **every uniformity**, with at least two genuine splits, write D for the product of all degrees and B for the larger of the two products obtained by removing the first or last split. For $`D\lt n`$ we give an [explicit maximum of monomials G](large.md) with
+```math
+ G\ll_r E_r(n,d)\ll_r\max\{G,n^{r-2}B^2\}.
+```
+  This yields the constant-factor order whenever $`G\ge n^{r-2}B^2`$. For $`D\ge n`$ the order is always $`n^r`$. The proof is combinatorial.
 * In **every uniformity** we obtain an [entropy formula](entropy.md) for the growth exponent, uniformly for all degree lists with a genuine split. It is a maximization over a fixed number of coordinates, independent of n, allowing subpolynomial losses.
 * If the last split occurs at level t, padding with levels of degree one [stabilizes](stability.md) from $`s=t(t+2)`$ onward. For every fixed $`r\ge s`$, retaining the same degrees through t gives
 ```math
