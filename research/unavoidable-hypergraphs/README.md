@@ -33,6 +33,10 @@ The [six-uniform theorem](six.md) gives the order for **all edge counts** in uni
 
 The [seven-uniform theorem](uniform-seven.md) gives the order for **all edge counts** in uniformity seven. An extra transition crosses the threshold at $`n^5`$. Between $`n^{53/11}`$ and $`n^{41/8}`$ the order is $`(e/n^4)^{5/9}`$. Three restrictions on triples and a [starting pair lemma](seven-start.md) account for this phase. The latter lemma also enters the eight-uniform argument.
 
+## Middle interval in uniformity eight
+
+The [simultaneous prefix lemma](prefix.md) applies to any fixed uniformity. It gives an [upper bound in uniformity eight](eight-upper.md) throughout the remaining interval from $`n^5`$ to $`n^6`$. A [placement check](eight_upper.py) tests the inequalities symbolically. The lower estimates for this interval are a separate question.
+
 ## Results below the dense range
 
 For all fixed $`r\ge8`$ we determine the order over the [entire adjacent interval](interval.md). Set $`K_j=(e/n^j)^{1/(r-j)}`$. Then
