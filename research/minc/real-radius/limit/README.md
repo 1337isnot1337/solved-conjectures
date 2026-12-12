@@ -111,3 +111,7 @@ a contradiction. Padding again gives the result for $R$.
 ## A complementary reduction
 
 The [matching formulation](matching.md) removes both line sum constraints from the limit problem. It gives the sharp bound for a rectangular matrix of nonpositive edge weights and a centered example showing why arbitrary signed rays need not be monotone.
+
+### A one-sided extension
+
+The [one-sided theorem](one-side.md) removes the column hypothesis entirely when the row norms tend uniformly to zero, and vice versa. Its [Gaussian inequality](phase.md) treats any covariance of trace at most one. A counterexample must have both a large row and a large column.
