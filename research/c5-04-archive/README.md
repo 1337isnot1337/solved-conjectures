@@ -14,3 +14,15 @@
 The wild-number work builds on [NOELOO6's wild-number repository](https://github.com/NOELOO6/wild-number/tree/94729409d8ef452d4998e4e6e83ae3c95839bf37). Credit the original authors for the existing proofs, data, constructions and verifier components. See each proof for the exact dependency revision. Some scripts expect a separate checkout named `ext`, working folders beside it, or input from another experiment. Hardware-specific paths have been removed. This archive is for recovering research, not a standalone build. The prototypes used C++20 and Python with packages including NumPy, SciPy, python-flint, CVXPY, Clarabel and HiGHS. Some scripts generate or overwrite data. Read the relevant driver first and use a disposable working directory.
 
 The [reuse list](reuse.tsv) identifies files already present by Git blob ID on the listed branch or upstream revision. Original proof drafts are stored as plain text with the suffix `.md.txt` so that their superseded cross-references cannot be mistaken for current navigation. [Numerical outputs](tables.tar.gz) include coefficient tables, working certificates, diagnostic results and finite-search transcripts, with a [SHA-256 inventory](tables.sha256). The data archive contains no builds, toolchains or pickled Python objects. Regenerate disposable binaries and intermediate caches using the research sources. External papers, repository clones, private coordination and access data are excluded.
+
+## Supplementary inputs
+
+The final source inventory also recovered the [early root experiments](wild/side/) and their exploratory linear programs. In a fresh disposable directory, run `init.py` there to regenerate its own local pairs cache before using `lp2.py`. The original scripts assume local input paths. The reference snapshots for the literature searches are external dependencies. The two [inventory scripts](coordination/) used public issue and pull request data for reconciliation. Their local inputs are omitted.
+
+| Working data | SHA-256 list | Contents |
+| --- | --- | --- |
+| [Additional tables](extra-tables.tar.gz) | [Hashes](extra-tables.sha256) | Numerical transcripts, coefficient tables, moment computations and price data |
+| [NumPy arrays](arrays.tar.gz) | [Hashes](arrays.sha256) | Root scores, incidence matrices and reduced systems |
+| [Pair indices](pair-indices.tar.gz) | [Hashes](pair-indices.sha256) | Order 15 enumeration used by [the merging experiment](wild/fifteen/merge/base.py), stored as little-endian signed 32-bit integers |
+
+These data include exploratory calculations that were later superseded. The checksums verify preservation only. For mathematical statements use the proofs and verifiers linked above.
