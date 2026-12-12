@@ -64,6 +64,10 @@ The [November proof of Tengely–Ulas–Zygadło Conjecture 3.3](https://github.
 
 [When every point meets one of the two longest lengths](results/erdos-132-rare-distances/middle-separation.md), a counterexample must have minimum separation in an explicit interval controlled by their gap. A [second criterion](results/erdos-132-rare-distances/middle-distances.md) uses how many points have a single neighbor at the second-largest distance. The [shorter-pair argument](results/erdos-132-rare-distances/shorter-pair.md) extends the angular argument to the full interval $d(1-d)\ge D^2-1$ after scaling the second-largest length to one and writing $D$ for the diameter. These criteria apply at every order above four. [Scope and checks](results/erdos-132-rare-distances/middle-audit.md)
 
+## 12 December 2026 — Bounded gaps with Poissonian correlations
+
+The [explicit sequence](results/poisson-correlations-bounded-gaps/PROOF.md) answers the existence question of [Aistleitner, Blomer and Radziwiłł](https://doi.org/10.4171/JEMS/1356) with a limsup gap of three. The [finite-order theorem](results/poisson-correlations-bounded-gaps/FINITE-ORDER.md) determines the optimal leading asymptotic as the number of required correlations grows. The precise optimum for triples remains open here. [Written proofs and author checks](results/poisson-correlations-bounded-gaps/REVIEW.md) without independent review or Lean verification.
+
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
