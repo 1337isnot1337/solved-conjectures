@@ -1,5 +1,6 @@
-"""Finite checks for the gap above the minimum directed two-step diameter."""
+"""Finite checks for gaps and intervals of prime cyclic basis orders."""
 
+from itertools import product
 from math import isqrt
 
 
@@ -7,13 +8,15 @@ def prime(n):
     return n >= 2 and all(n % p for p in range(2, isqrt(n) + 1))
 
 
-def diameter(p, r):
-    # Breadth first search with steps 1 and r.
+def diameter(p, *other):
+    # Breadth first search with the indicated steps.
+    steps = (1, *other)
     queue = [0]
     dist = [-1]*p
     dist[0] = 0
     for x in queue:
-        for y in ((x+1) % p, (x+r) % p):
+        for a in steps:
+            y = (x+a) % p
             if dist[y] < 0:
                 dist[y] = dist[x] + 1
                 queue.append(y)
@@ -45,6 +48,47 @@ def spectrum(p):
     return orders
 
 
+def check_diagrams():
+    counts = [0, 0]
+    for left in range(3, 14):
+        for v in range(1, 14):
+            n = left+v
+            for u in range(1, left):
+                for y in range(1, left-u):
+                    if u+y <= left-v:
+                        continue
+                    p = left*v + u*y
+                    if not prime(p):
+                        continue
+                    assert n*n - 4*p == (v-left)**2 - 4*u*y
+                    r = left*pow(y, -1, p) % p
+                    assert 1 < r < p and diameter(p, r) == n-2
+                    counts[int(n*n > 4*p)] += 1
+    print("Diagrams with negative and positive discriminant", *counts)
+
+
+def check_radices():
+    for k, limit in [(3, 7), (4, 6)]:
+        count = 0
+        for bases in product(range(2, limit), repeat=k):
+            weights = [1]
+            for radix in bases[:-1]:
+                weights.append(weights[-1]*radix)
+            total = weights[-1]*bases[-1]
+            for p in range(total-weights[-1]+1, total):
+                if not prime(p):
+                    continue
+                residue = total-p
+                cost = 0
+                for radix in bases[:-1]:
+                    residue, digit = divmod(residue, radix)
+                    cost += digit
+                if cost <= bases[-1]:
+                    assert diameter(p, *weights[1:]) == sum(bases)-k-1
+                    count += 1
+        print("Radix lists and primes", k, count)
+
+
 def examples():
     # First examples and a pair of longer obstructions.
     for a, b, gap in [(6, 1, 1), (14, 1, 1), (67, 2, 2), (598, 1, 3)]:
@@ -71,3 +115,5 @@ if __name__ == "__main__":
             count += p-2
     print("Normalized bases checked below 100", count)
     examples()
+    check_diagrams()
+    check_radices()

@@ -41,9 +41,11 @@ E(h,k)=
 \right).
 ```
 
-## A gap at the minimum in prime cyclic groups
+## Two interval questions in prime cyclic groups
 
 The [last question of Section 5](https://www.math.chalmers.se/~hegarty/ess_jun04_2010.pdf#page=14) has a negative answer. For some $`\eta>0`$ and all sufficiently large $`X`$, there are $`\gg X^{3/4}/\log X`$ primes in $`[X,2X]`$ for which the smallest order of a three-element basis is $`\lceil\sqrt{3p}\rceil-2`$ and **none** of the next $`\lfloor\eta(\log p)^{1/4}\rfloor`$ orders occurs. In particular $`C(p,2)=0`$ infinitely often. The [gap proof](gaps.md) uses an L-shaped diagram, a sieve over all candidate shifts and a [prime estimate in a real quadratic sector](sector.md). The proof of Conjecture 1.3 above is independent of this result.
+
+The question about [Hegarty's Theorem 4.4](https://www.math.chalmers.se/~hegarty/ess_jun04_2010.pdf#page=11) has a positive answer. The [interval theorem](intervals.md) realizes every order between $`k\lfloor p^{1/k}\rfloor`$ and $`Cp^{1/k}`$ for every fixed $`C>k\ge2`$ and all sufficiently large primes. For three-element bases one can start at $`(\sqrt3+\epsilon)\sqrt p`$ for every fixed $`\epsilon>0`$.
 
 ## Proof and verification
 
