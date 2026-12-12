@@ -28,3 +28,5 @@ Kim–Liu v1, introduction following Theorem 1.4, also credits Kun's announcemen
 ## Blue-buffer proofs
 
 The [initial attached-buffer proof](BLUE-BUFFER.md) and its [frugal](FRUGAL-BUFFER.md) and [uniform](UNIFORM-RED-RESERVE.md) strengthenings have a direct written audit only. The audit checks exact reserve sizes, hypergeometric tails at every red vertex, equitable class sizes, the conditioned core endpoint sums, and the directed walk loads when the core is frozen. The fixed-degree and fixed-slack sources, and the unverified Kun announcement, are distinguished in the proofs. No independent review or Lean formalization. No new ranked entry or unrestricted BEC claim.
+
+The [average-attachment extension](AVERAGE-BUFFER-ATTACHMENT.md) additionally checks the canonical pin-release coupling and the conditional exponential moment after enforcing the core packing. It keeps the same written-only scope and does not assume the conditioned permutations remain uniform.
