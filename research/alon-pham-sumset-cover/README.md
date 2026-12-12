@@ -8,6 +8,8 @@ The [reduction to graphs of functions](TABLES.md) replaces many scales of repres
 
 [The Walsh bound](WALSH.md) limits how many tests can be shattered if the choice of inputs has small Fourier norm as a function of the test bits. It gives the optimal order in the affine table model for a range of parameters. Arbitrary witnesses need not be affine.
 
+The [quadratic selection bound](selection/README.md) and [cubic extension](CUBIC.md) control more choices with a subpolynomial loss. For general groups the cubic argument only needs local certificates at the all-ones pattern. We do not know how to produce these certificates for arbitrary witnesses.
+
 ## Target
 
 Alon and Pham state the conjecture in [v1, Conjecture 15, p. 17](https://arxiv.org/pdf/2509.02561v1#page=17) and [the author copy, Conjecture 17, p. 19](https://web.math.princeton.edu/~nalon/PDFS/randomss6.pdf#page=19).
