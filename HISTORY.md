@@ -1,8 +1,8 @@
 # History
 
-## 12 December 2026 — A 6/11 Sidon subset for Erdős 757
+## 12 December 2026 — A 131/240 Sidon subset for Erdős 757
 
-The [I11 transversal inequality](results/erdos-757-sidon-subsets/) raises the guaranteed Sidon subset density in a (4,5)-set from the reported $7/13$ to $6/11$. The [extension](results/erdos-757-sidon-subsets/GENERAL.md) proves Ouahchi’s proposed transversal inequality without a sparsity assumption. The exact Sidon density remains open. Both written proofs use finite checks, without independent review or Lean verification.
+The [Sidon subset bound](results/erdos-757-sidon-subsets/) for (4,5)-sets improves from the reported $7/13$ to $131/240$. The [I11 proof](results/erdos-757-sidon-subsets/PROOF.md) gives $6/11$. The [transfer](results/erdos-757-sidon-subsets/TRANSFER.md) uses a degree-three estimate and an additional exclusion of Open Problems Lab. The [general result](results/erdos-757-sidon-subsets/GENERAL.md) proves Ouahchi’s proposed transversal inequality without a sparsity assumption. The exact Sidon density remains open. These written proofs use finite checks, without independent review or Lean verification.
 
 ## 12 December 2026 — Hankel minors of packing counts
 

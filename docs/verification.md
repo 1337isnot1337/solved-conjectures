@@ -494,7 +494,9 @@ Read the [cycle-factor proof](../results/bec-matched-triangle-factors/CYCLE-FACT
 
 ## Erdős’s Sidon subset problem
 
-Run `python3 results/erdos-757-sidon-subsets/check_local.py`, `python3 results/erdos-757-sidon-subsets/check_leaf.py` and `python3 results/erdos-757-sidon-subsets/check_thirty_three.py` for the ten-point systems, four-color obstruction, contact tests and final extensions. The [sparse proof](../results/erdos-757-sidon-subsets/PROOF.md) yields the density guarantee. Also run `python3 results/erdos-757-sidon-subsets/check_general.py` for the claw, deletion and sharpness cases in the [general theorem](../results/erdos-757-sidon-subsets/GENERAL.md). See the [verification record](../results/erdos-757-sidon-subsets/REVIEW.md) for the scope of the finite checks.
+Run `python3 results/erdos-757-sidon-subsets/check_local.py`, `python3 results/erdos-757-sidon-subsets/check_leaf.py` and `python3 results/erdos-757-sidon-subsets/check_thirty_three.py` for the ten-point systems, four-color obstruction, contact tests and final extensions. The [sparse proof](../results/erdos-757-sidon-subsets/PROOF.md) gives $6/11$. Also run `python3 results/erdos-757-sidon-subsets/check_general.py` for the claw, deletion and sharpness cases in the [general theorem](../results/erdos-757-sidon-subsets/GENERAL.md).
+
+For [the degree-three estimate](../results/erdos-757-sidon-subsets/FORTY-TWO.md) run `python3 results/erdos-757-sidon-subsets/check_prescriptions.py` and `python3 results/erdos-757-sidon-subsets/check_forty_two.py`. For [the unrestricted bound](../results/erdos-757-sidon-subsets/TRANSFER.md) run `python3 results/erdos-757-sidon-subsets/check_transfer.py`. See the [verification record](../results/erdos-757-sidon-subsets/REVIEW.md) for the scope of the finite checks.
 
 ## Erdős’s minimum overlap problem
 

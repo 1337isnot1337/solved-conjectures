@@ -1,4 +1,4 @@
-# Verification of the six-elevenths bound
+# Verification of the Sidon and transversal bounds
 
 **Written proof with finite case checks.** See the [theorem and argument](PROOF.md) and [source and scope record](SOURCES.md). The result has had author checks only, with no independent mathematical review, external refereeing or Lean verification. The [owner’s temporary exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies to this submission. The exact density in [Erdős 757](https://www.erdosproblems.com/757) remains open.
 
@@ -21,6 +21,12 @@ The [extension](GENERAL.md) changes the domain and adds a sharp component term. 
 * **Shortest cycle.** The two-link cuts are excluded again for each system in the deletion argument. The remaining slack does not grow. The exterior path check uses incidence graph distances, including a separate choice at length five in the hypergraph.
 * **Equality and high degree.** The final minimality argument includes failures of the two-point prescription at equality. It invokes the critical result after the cubic case has been excluded. The two-edge augmentation in the remaining degree-four split uses fewer edges than the system under consideration.
 
+## Degree-three and unrestricted steps
+
+The [degree-three induction](FORTY-TWO.md) is for connected critical systems of maximum degree three with a noncubic point. Its finite prescription test propagates guarantees for arbitrary marked contacts, including the repeated leaf in the split-centre join. The last enumeration checks the two possible join levels on 27 points. It is not a size cutoff for the original problem.
+
+The [transfer](TRANSFER.md) works in class Q of Open Problems Lab. Its leaf replacement has changes $(7,6,3)$ in the point, edge and transversal counts and increases the weight by four. This is why a two-contact piece with weight eleven has to be a ten in the proof with two pieces. In the three-piece case where the edge count can tie, the comparison uses fewer high points. The joint deletion uses an inclusion-maximal set of pairwise nonadjacent high points. Its total cost is bounded from above before equality is deduced. The reduction at the last step uses the degree-three classification specifically at deficit two and slack at most three. The upstream certificate for $Q_8$ was checked by matching all 729 middle choices and evaluating the integer identities coefficient by coefficient.
+
 ## Reproduction
 
 Run from the repository root with standard Python 3.12 or later and assertions enabled.
@@ -30,6 +36,9 @@ python3 results/erdos-757-sidon-subsets/check_local.py
 python3 results/erdos-757-sidon-subsets/check_leaf.py
 python3 results/erdos-757-sidon-subsets/check_thirty_three.py
 python3 results/erdos-757-sidon-subsets/check_general.py
+python3 results/erdos-757-sidon-subsets/check_prescriptions.py
+python3 results/erdos-757-sidon-subsets/check_forty_two.py
+python3 results/erdos-757-sidon-subsets/check_transfer.py
 ```
 
 | Check | Output and role |
@@ -44,6 +53,9 @@ python3 results/erdos-757-sidon-subsets/check_general.py
 | [Claw attachments](check_general.py) | Two five-point supports in each of 32 connected cases, 225 two-leaf extensions examined, 1,116 extensions with a single triple covered by six points. |
 | [Triangle-free deletion](check_general.py) | Three remaining assignments have enough incidences and none satisfies the strict matching rule. |
 | [Sharpness](check_general.py) | The two order-nine examples each have 27 minimum covers. The order-thirteen example has 104. Each admits every pair. |
+| [Prescriptions](check_prescriptions.py) | The closure for six ordinary points retains 55, 29 and 56 records at that size in the three types. |
+| [Degree-three attachments](check_forty_two.py) | Six four-colour patterns, 721,754 and 36,960 three-link records, and 4,984 final inputs. Of the latter, 416 have four missed ordered choices each. All 1,664 choices fail the structural tests. |
+| [Transfer](check_transfer.py) | 914 completions, 76 labelled lists after the two exclusions, and 864 missed choices. Every corresponding two-edge extension creates a forbidden configuration. |
 
 Counts are labelled generation records, with symmetries retained as in the [proof](PROOF.md). The three-pair attachment program uses integer bit sets and exact minimum cover recursion. It checks a sample of witnesses before falling back on exact enumeration of the eight possible prescriptions for any remaining attachment. Sampling cannot accept an unverified attachment.
 

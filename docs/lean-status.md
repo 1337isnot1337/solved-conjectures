@@ -14,7 +14,7 @@ The exact exception list has an independently reviewed written proof and exact i
 
 ## Erdős’s Sidon subset problem (partial lower bound)
 
-The $6/11$ bound and Ouahchi’s general transversal inequality have written proofs with finite checks. Neither has Lean verification. [Proof and verification record](../results/erdos-757-sidon-subsets/).
+The $131/240$ bound, the intermediate I11 estimate and Ouahchi’s general transversal inequality have written proofs with finite checks. None has Lean verification. [Proof and verification record](../results/erdos-757-sidon-subsets/).
 
 ## Erdős’s triangle-free bipartization conjecture (Vega partial theorem)
 
