@@ -26,7 +26,7 @@ The [uniform bound](results/gyarfas-tree-ramsey/) is linear in the number of edg
 
 ## 12 December 2026 — Hankel minors of packing counts
 
-The [overlap-one partial results](results/blitvic-kammoun-steingrimsson-overlap-one/) give Stieltjes moments from the first occurrence for all sufficiently long patterns with fixed endpoint gap. They also give quantitative log-convexity, positivity of increasing orders of Hankel minors for late shifts, and Stieltjes tails under an endpoint inequality. The unrestricted question remains open.
+The [overlap-one results](results/blitvic-kammoun-steingrimsson-overlap-one/) give Stieltjes moments through length six and for all sufficiently long patterns at fixed endpoint gap. They give quantitative log-convexity, Hankel positivity at late shifts and Stieltjes tails under a gap condition. The general question remains open.
 
 ## 12 December 2026 — A uniform gap of four between triangle Ramsey numbers
 
