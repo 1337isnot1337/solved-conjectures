@@ -11,3 +11,5 @@ The [proof](sphere.md) builds on [Pelleriti's work on nine colours in space](htt
 The [consequences](consequences.md) include a uniform positive uncovered area fraction for five colours on spheres with radius near one. In a hypothetical nine-class spatial palette every fourfold overlap is negligible at the scale of the persistent triples. The triples cannot contain the boundary of a tetrahedron.
 
 The unrestricted ten-colour bound in space, the exact value in space and the six-colour lower bound for arbitrary colourings of the sphere are not proved here. [Source and author review](sources.md) · [Finite checks](verify.py). No independent review or Lean proof of these arguments.
+
+The [research note on projections](projections.md) gives further geometric restrictions in any rescaling limit of a hypothetical nine-class palette. The link from integral persistence to connected pieces in those limits is open.
