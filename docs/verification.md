@@ -54,6 +54,35 @@ python3 scripts/verify_lean_target.py \
   --require BressoudGoulden.family_coeff_symm \
   --out /tmp/bressoud-goulden-unimodality-check
 
+## Hart–Rowley’s involution class conjecture in type B
+
+The [proof](../results/hart-rowley-type-b/PROOF.md) uses finite polynomial checks,
+exact interpolation and interval bounds. See the
+[verification guide](../results/hart-rowley-type-b/VERIFICATION.md) for the hypotheses,
+expected counts and checks of the type A dependency. Use an x86-64
+environment with Python 3.12, a C++20 compiler and GMP with its C++
+development files. Keep assertions enabled and use strict binary64
+operations. The moment calculation needs several GiB of memory.
+
+```bash
+(
+  set -e
+  cd results/hart-rowley-type-b
+  python3 -m pip install python-flint==0.9.0 sympy==1.14.0
+  python3 check_profiles.py
+  python3 check_finite.py
+  python3 check_small.py
+  python3 check_constants.py
+  out=$(mktemp -d)
+  g++ -std=c++20 -Wall -Wextra -pedantic -O3 -fno-fast-math -ffp-contract=off fourier.cpp -o "$out/fourier"
+  "$out/fourier"
+  g++ -std=c++20 -Wall -Wextra -pedantic -O3 moments.cpp -lgmpxx -lgmp -o "$out/moments"
+  "$out/moments" > "$out/moments.txt"
+  python3 check_low.py "$out/moments.txt"
+  python3 check_samples.py "$out/moments.txt"
+)
+```
+
 ## Fu–Tang–Han–Zeng’s gamma-positivity conjecture for 123-avoiding derangements
 
 The scoped Lean gate rebuilds the nine modules under `Conjectures.FuTangHanZengGamma` with warnings as errors, audits every owned declaration for the three standard axioms, and replays the closure in the stock kernel. It does not certify the repository-wide gate. [Written proof](../results/fu-tang-han-zeng-gamma/PROOF.md) · [Lean scope](../results/fu-tang-han-zeng-gamma/README.md#lean-verification) · [Receipt](../results/fu-tang-han-zeng-gamma/verification/receipt.json)

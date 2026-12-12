@@ -135,6 +135,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős essential-component conjecture": "erdos-1146-expansion",
     "Erdős’s minimum overlap problem": "erdos-36-minimum-overlap",
     "Bressoud–Goulden’s unimodality conjecture": "bressoud-goulden-unimodality",
+    "Hart–Rowley’s involution class conjecture in type B": "hart-rowley-type-b",
     "Fu–Tang–Han–Zeng’s gamma-positivity conjecture for 123-avoiding derangements": "fu-tang-han-zeng-gamma",
     "Erdős’s nine-color critical graph conjecture": "erdos-917-critical-graphs",
     "Duke–Erdős–Rödl’s strong six-cycle problem": "erdos-584-strong-c6",

@@ -335,6 +335,21 @@ jobs:
           python3 results/heim-neuhauser-ordinary-darcais-root/heim-neuhauser-ordinary-small.py
           g++ -O3 -Wall -Wextra results/heim-neuhauser-ordinary-darcais-root/heim-neuhauser-ordinary-finite.cpp -lgmpxx -lgmp -o /tmp/ordinary-darcais-check
           /tmp/ordinary-darcais-check
+      - name: Check the Hart–Rowley type B involution class certificates
+        working-directory: results/hart-rowley-type-b
+        run: |
+          python3 -m pip install python-flint==0.9.0 sympy==1.14.0
+          python3 check_profiles.py
+          python3 check_finite.py
+          python3 check_small.py
+          python3 check_constants.py
+          out=$(mktemp -d)
+          g++ -std=c++20 -Wall -Wextra -pedantic -O3 -fno-fast-math -ffp-contract=off fourier.cpp -o "$out/fourier"
+          "$out/fourier"
+          g++ -std=c++20 -Wall -Wextra -pedantic -O3 moments.cpp -lgmpxx -lgmp -o "$out/moments"
+          "$out/moments" > "$out/moments.txt"
+          python3 check_low.py "$out/moments.txt"
+          python3 check_samples.py "$out/moments.txt"
       - name: Check Pantone–Bóna third-largest-terminal enumeration
         run: python3 results/pantone-bona-third-largest-terminal/verify.py
       - name: Check Pantone–Bóna second-smallest-terminal enumeration
