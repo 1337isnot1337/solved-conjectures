@@ -25,13 +25,13 @@ def verify(data):
          if {tuple(sorted(p[i] for i in t)) for t in F} == F]
     allowed = {x for x in product(H, repeat=3)
                if len(set(x)) < 3 or tuple(sorted(x)) in F}
-    four_faces = [tuple(E4.index(e) for e in combinations(t, 2))
-                  for t in combinations(range(4), 3)]
+    five_faces = [tuple(E5.index(e) for e in combinations(t, 2))
+                  for t in combinations(range(5), 3)]
     fp = [indices(E4, E4, p) for p in P4]
     base = {}
     for x in product(H, repeat=6):
-        if x in base or any(tuple(x[i] for i in t) not in allowed
-                            for t in four_faces):
+        # Include forbidden roots too. An absent leaf-table entry is zero.
+        if x in base:
             continue
         for a in A:
             inverse_hue = tuple(a.index(c) for c in H)
@@ -80,7 +80,7 @@ def verify(data):
         for a in A:
             if a[r] in mat:
                 coeff, m = mat[a[r]]
-                total += coeff * m[a[u], a[v]] * m[a[w], a[x]]
+                total += coeff * m.get((a[u], a[v]), 0) * m.get((a[w], a[x]), 0)
         return total
 
     leaf_positions = [indices(E5, E4+[(0, 4)], p) for p in P5]
@@ -105,14 +105,18 @@ def verify(data):
         return True
 
     count, minimum = 0, None
+    exceptional = Counter()
+    penalty = 0
     for y in sorted({z for z, _ in base.values()}):
         for z in product(H, repeat=4):
-            if any((c, z[i], z[j]) not in allowed for c, (i, j) in zip(y, E4)):
-                continue
             x = y + z
             if not is_representative(x):
                 continue
-            count += 1
+            # A single extra palette may occur on several triangles.
+            triples = [tuple(x[k] for k in t) for t in five_faces]
+            bad = [tuple(sorted(t)) for t in triples if t not in allowed]
+            if len(set(bad)) > 1:
+                continue
             score = 120 * W.get('1', 0)
             score += sum(tree_values[j][tuple(x[i] for i in p)]
                          for j, p in tree_positions)
@@ -122,14 +126,25 @@ def verify(data):
             if mat:
                 score -= sum(pairweight(tuple(x[i] for i in p))
                              for p in pair_positions)
-            minimum = score if minimum is None else min(minimum, score)
+            if bad:
+                exceptional[len(bad)] += 1
+                penalty = max(penalty, -((score - data.MINIMUM_GOOD) // len(bad)))
+            else:
+                count += 1
+                minimum = score if minimum is None else min(minimum, score)
     assert minimum == data.MINIMUM_GOOD and minimum >= 0
     assert count == data.EXPECTED_REPRESENTATIVES
+    assert exceptional == {1: 1260, 2: 697, 3: 164, 4: 63, 5: 9, 6: 1, 7: 2}
+    assert penalty == 699516
+    print("one extra palette, representatives:", sum(exceptional.values()))
+    print("penalty per extra triangle:", penalty)
     print("allowed K5 representatives:", count)
     print("minimum accepted score:", minimum)
     print("upper bound on expectation:", expectation)
 
 if __name__ == '__main__':
+    if not __debug__:
+        raise RuntimeError("Run without -O")
     import importlib
     import sys
     verify(importlib.import_module(sys.argv[1] if len(sys.argv) > 1

@@ -1,5 +1,9 @@
 # Erdős–Tuza’s rainbow disjoint-triangles problem
 
+**Affirmative resolution for all sufficiently large orders, 12 December 2026.** If every vertex has degree $d$ in each color and $d\ge104$, then two vertex-disjoint triangles use all six colors between them. See the [six-point proof](proof.md), [explicit palette reduction](palette-reduction.md), [verification and source audit](audit.md), [integer table](six-weights.txt) and [standalone verifier](check_six.cpp). Computer-assisted, without independent mathematical review or Lean verification.
+
+The notes below record earlier stages of this project. References there to the unrestricted problem remaining open describe those stages.
+
 Erdős and Tuza singled out the disjoint union of two triangles among the graphs for which the balanced rainbow question was open. The host is $K_{6d+1}$, with each of six colors occurring on exactly $d$ edges at each vertex. Necessarily $d$ is even. The question asks for two vertex-disjoint triangles whose six edges use all six colors. The all-cliques result claimed by Kitamura in September 2026 concerns a different family of target graphs. [Erdős–Tuza (1993), p. 81](https://doi.org/10.1016/S0167-5060(08)70377-7) · [Clemen–Wagner, introduction](https://arxiv.org/abs/2303.15476) · [Problem 811 discussion](https://www.erdosproblems.com/forum/thread/811) · [Issue 809](https://github.com/1337isnot1337/solved-conjectures/issues/809)
 
 ## Every partition of the palette into three classes occurs on a triangle
