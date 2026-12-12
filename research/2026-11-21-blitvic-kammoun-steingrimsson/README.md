@@ -4,7 +4,9 @@ Date: 21 November 2026. Status: research in progress; no resolution or result-co
 
 ## 12 December continuation
 
-**Partial results.** The [Hankel and Stieltjes tail theorem](TAIL.md) gives strict positivity of all Hankel minors up to order proportional to the starting index, for sufficiently late starts. With both endpoints internal and their gap at least three, a [contour estimate](CONTOUR.md) also gives a Stieltjes tail under an explicit inequality, in particular whenever the sum of the two outer chain lengths is at least twice the gap. A [positive recurrence](ROWS.md) proves a quantitative log-convexity bound from the first occurrence. The Stieltjes assertion from the first occurrence remains open. [Source audit and checks](TAIL-AUDIT.md)
+**Partial results.** The [uniform range theorem](FROM-ZERO.md) proves the Stieltjes property from the first occurrence whenever $K-1-c\ge C c^3\log^2(2c)$ for an absolute constant $C$, with $c\ge3$ the endpoint gap and $K$ the length. This settles every fixed gap for all sufficiently long patterns. There is no numerical cutoff claim.
+
+The [Hankel and Stieltjes tail theorem](TAIL.md) gives strict positivity of all Hankel minors up to order proportional to the starting index, for sufficiently late starts. With both endpoints internal and their gap at least three, a [contour estimate](CONTOUR.md) also gives a Stieltjes tail under an explicit inequality, in particular whenever the sum of the two outer chain lengths is at least twice the gap. A [positive recurrence](ROWS.md) proves a quantitative log-convexity bound from the first occurrence. The unrestricted Stieltjes assertion remains open. [Source audit and checks](TAIL-AUDIT.md)
 
 ## Exact target
 

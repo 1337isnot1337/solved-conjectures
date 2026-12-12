@@ -32,3 +32,22 @@ The positive rows reproduced 2,112 original counts from the earlier [alternating
 ## Search boundaries
 
 I checked both branch catalogues and matching research paths at `8b9b4119d` and `85211daf8`, old and new GitHub claims, source versions, author and talk records, the original and companion preprints, Semantic Scholar citations by arXiv identifier, recent arXiv work, Crossref, DataCite including Zenodo, figshare, ResearchGate and Valency, the Omega tracker and problem records, Principia, Lee Marshall's releases, personal repositories, formal-conjectures, Mathlib and related registry searches, open-math-agents, the Justin Sun Prize, Palomar, Hexagon, aiXiv, MathDiscoveries and the OpenAI manuscript index. Terms included `2611.12829`, author and spelling variants, pattern packings, overlap one, Hankel and Stieltjes moments, log-convexity, and related production-matrix and moment results. The Semantic Scholar DOI lookup and a Crossref identifier lookup failed. OpenAlex rate limited the citation and keyword searches. I found no full proof or counterexample in this bounded search. It is not a priority certification for each intermediate result.
+
+## Uniform result from the first occurrence
+
+The [range theorem](FROM-ZERO.md) strengthens the tail theorem for large lengths. Its hypothesis is $p\ge C c^3\log^2(2c)$, for an unspecified absolute $C$, with $p=K-1-c$. Thus there is no numerical threshold here for a particular pair $(p,c)$. In the complementary range even an entire Stieltjes tail leaves a genuine question about the initial moments. The original conjecture remains open in this work.
+
+* The new argument uses **fixed** outside anchors. The [bordered determinant](KERNEL.md) for that problem has a nonnegative spectrum on every finite mesh. This uses the classical total positivity argument via exterior powers, supplied in the proof. No claim of real zeros of the mixture over anchors is needed. For background see Allan Pinkus, *Totally Positive Matrices*, §5.2.
+* The new argument does not use He's asymptotic, which has parameters fixed. Uniformity now comes from the ODE norm bounds, the comparison from below on the central interval and the tilt estimates. The angular decay, the gamma factor and the two separate radii in [the integral](UNIFORM.md) are all needed. In particular with $R=(cq)^c$ Fourier extraction contributes $c^{cn}G_n$, with a **positive** exponent, in (5).
+* [Coefficient extraction](COEFFICIENTS.md) bounds the cost of testing a polynomial of any degree. The cutoff $\lceil\sqrt{pc}\rceil$ balances early off-diagonal loss against late moment error. The proof tests both shifts $s=0$ and $s=1$. It does not assemble a law by separately fitting two different sequences of moments.
+* As a warning about more aggressive gamma cancellations, for $a=b=1,c=3$ the leading three-by-three Hankel determinant of $M_n/(2n+1)!$ is $-38875/254016$. The unmodified counts begin $1,25,2100,373500,114435000$. This is only a counterexample to that particular normalization.
+
+In addition to the earlier replay run the [range checks](check_range.py).
+
+```sh
+python3 -I -O -B check_range.py
+```
+
+The replay checked 13,724 grid minors at gaps 3, 4, 5 and 7 with integer arithmetic, including 508 principal identities. It also compared 270 exact moment normalizations for monomial weights and found 270 positive rational Hankel pivots for the two shifts in those examples. Finally, 18 numerical checks used tilted weights for constant and nonconstant monomials to compare two angular mesh sizes and two evaluations of the minimum boundary exponent. The proof for all degrees and the asymptotic regime is analytic.
+
+On the repeated screen the given branches were at `8b9b4119d` and `c7ad6b8a7`, with a further refresh to `bd250c241` on research. I checked the same primary statement, related Part I work, citations, current catalogue, issue and PR records and the earlier venue set. I also looked for the fixed-gap and sufficiently-long-pattern formulations and for the total positivity and Green kernel route. The classical spectral fact is used as a tool. I found no earlier answer for this range of the packing question. This is a bounded search, subject to the earlier limitations. The new results have author checks only.
