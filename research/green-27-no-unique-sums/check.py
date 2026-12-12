@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Finite cross-checks for the two-list no-unique-sums proof."""
+"""Finite cross-checks for the three-list no-unique-sums proof."""
 
 from collections import Counter, defaultdict
 from fractions import Fraction
@@ -107,7 +107,7 @@ def full_minor(rows, dim):
     raise AssertionError("missing pivot")
 
 
-def two_lists():
+def three_lists():
     """Test signed redundant coordinates on small minimal admissible sets."""
     tested = 0
     for p in (3, 5, 7, 11, 13):
@@ -122,13 +122,14 @@ def two_lists():
                 minimal.append(set(a))
                 if 0 not in a:
                     continue
-                # Two copies of the first nonzero label, with one in each list.
-                marks = list(a[1:]) + [a[1]]
+                # One copy of the first nonzero label in each of the three lists.
+                marks = list(a[1:]) + [a[1], a[1]]
                 dim = len(marks)
                 f = {v: [0] * dim for v in a}
                 for i, v in enumerate(a[1:]):
                     f[v][i] = 1
-                    f[v][0] += 1
+                    f[v][0] += 2
+                    f[v][-2] -= 1
                     f[v][-1] -= 1
                 matrix = [
                     [x + y - z - w for x, y, z, w in zip(f[b], f[c], f[d], f[e])]
@@ -139,7 +140,7 @@ def two_lists():
                 assert all(sum(x * y for x, y in zip(row, marks)) % p == 0
                            for row in matrix)
                 det = full_minor(matrix, dim)
-                assert det % p == 0 and 0 < det <= 12 ** (dim - 1) * 6
+                assert det % p == 0 and 0 < det <= 18 ** (dim - 2) * 6 ** 2
                 tested += 1
     return tested
 
@@ -147,4 +148,4 @@ def two_lists():
 if __name__ == "__main__":
     print("Colored sampling cases:", sampling())
     print("Rooted graphs:", forests())
-    print("Minimal sets with redundant marks:", two_lists())
+    print("Minimal sets with redundant marks:", three_lists())
