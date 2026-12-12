@@ -1,5 +1,7 @@
 # Exact triple case, source and proof audit
 
+This page records an earlier stage. See the [full theorem](GENERAL.md) and [later audit](GENERAL-AUDIT.md) for the current scope.
+
 [Theorem and proof](EXACT.md) · [Earlier audit](AUDIT.md) · [Finite checks](exact_check.py) · [Issue 1648](https://github.com/1337isnot1337/solved-conjectures/issues/1648)
 
 **12 December 2026 UTC.** Written proof of the exact triple theorem and a conditional implication for other uniformities. The checks below are a self-audit, with no independent mathematical review, external refereeing or Lean verification.

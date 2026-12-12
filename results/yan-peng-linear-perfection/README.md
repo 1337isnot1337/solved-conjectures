@@ -1,30 +1,35 @@
-# Exact Lagrangian density for large linear triple systems
+# Yan–Peng’s linear hypergraph conjecture
 
 **Lean status:** none.
 
-Every sufficiently large linear triple system on $`t`$ vertices has normalized Lagrangian density
+Fix $`r\ge3`$. For every sufficiently large $`t`$, every linear $`r`$-uniform hypergraph $`F`$ on $`t`$ vertices has normalized Lagrangian density
 
 ```math
-\frac{(t-2)(t-3)}{(t-1)^2}.
+\pi_\lambda(F)=\frac{(t-1)_r}{(t-1)^r}.
 ```
 
-In a linear system two different triples meet in at most one vertex. In a Steiner triple system every pair is in exactly one triple. For every sufficiently large **Steiner triple system**, the same formula gives its ordinary Turán density. The quantifier includes every prescribed system of that order.
+Here linear means that each pair occurs in at most one edge. The right side is the probability of getting distinct vertices in $`r`$ independent uniform draws from a set of $`t-1`$ vertices. The threshold for $`t`$ may depend on $`r`$ and is uniform over the choice of $`F`$.
 
-This proves the triple case of [Yan and Peng, Conjecture 1.5(1)](https://arxiv.org/pdf/1810.13077v1#page=4). The conjecture covers all fixed uniformities at least three. The proof reduces each higher uniformity to an embedding statement with a fixed fraction of spare vertices. That input remains open in the unrestricted higher-uniformity case.
+This is [Yan and Peng, Conjecture 1.5(1)](https://arxiv.org/pdf/1810.13077v1#page=4). If every pair occurs exactly once, so that $`F`$ is a Steiner system $`S(2,r,t)`$, the **ordinary Turán density** has the same value. The disjoint-union assertion in part (2) is separate.
 
-## Reading the proof
+## Proof
 
-Start with the [theorem and reduction](EXACT.md). At an optimum the square roots of pair completion probabilities are distances between points. This gives [a partition into cells](CELLS.md) when there are too few separated points to use the spare-vertex theorem. [Weighted counting](ROUNDING.md) and [selection of stars](SELECTION.md) produce the required number of vertices. The [spanning lemma](NEAR.md) embeds the pattern even when there is no spare vertex left.
+Start with the [statement, definitions and proof](GENERAL.md). The three main steps are as follows.
 
-The proof uses two earlier results from this project, the [quadratic range theorem](QUADRATIC.md) and the [embedding theorem with spare vertices](ROBUST.md). The latter originally gave a [first-order estimate](ASYMPTOTIC.md). The earlier results and their checks are included here. The separate [sparse perfection theorem](https://github.com/1337isnot1337/solved-conjectures/blob/51c0780f7fec0b31152f4ca7630132cce845cf6e/research/yan-peng-sparse-perfection/PROOF.md) addresses [Conjecture 1.12](https://arxiv.org/pdf/2209.13250v1#page=5), allowing arbitrary intersections under a smaller edge bound.
+1. A [list selection theorem](PAIR.md) handles forbidden choices on intersecting blocks using bounds on single assignments and pairs.
+2. An [embedding theorem with spare vertices](SPARE.md) applies the list theorem after placing a small initial set of vertices to handle difficult pairs.
+3. The [exact threshold argument](EXACT.md#reduction-in-all-uniformities) converts a strict excess over the clique value into either a host with spare vertices or a [spanning embedding](NEAR.md). The latter includes arbitrarily small positive excesses.
 
-## Verification
+The [earlier triple proof](EXACT.md) uses a [special embedding theorem](ROBUST.md). Both routes use the [quadratic range](QUADRATIC.md).
 
-[Source, attribution and self-audit](EXACT-AUDIT.md) · [Earlier audit](AUDIT.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1648)
+## Evidence and scope
 
-This is a written proof with finite checks. It has had no independent mathematical review, external refereeing or Lean verification. This entry is a partial result on the general conjecture and adds no solved-conjecture row.
+[Source, prior work, attribution and self-audit](GENERAL-AUDIT.md) · [Triple case audit](EXACT-AUDIT.md) · [Earlier checks](AUDIT.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1648)
+
+This written proof has had no independent mathematical review, external refereeing or Lean verification. The following standard-library scripts check finite calculations used in the argument. The asymptotic theorem rests on the written proof.
 
 ```bash
+python3 results/yan-peng-linear-perfection/full_check.py
 python3 results/yan-peng-linear-perfection/exact_check.py
 python3 results/yan-peng-linear-perfection/quadratic_check.py
 python3 results/yan-peng-linear-perfection/robust_check.py

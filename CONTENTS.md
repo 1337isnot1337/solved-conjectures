@@ -24,8 +24,6 @@ See the [working catalogue on `research`](https://github.com/1337isnot1337/solve
 
 ## Partial results on open problems
 
-- **Yan–Peng conjecture for linear hypergraphs (partial).** The [proof for triples](results/yan-peng-linear-perfection/EXACT.md) gives normalized Lagrangian density $`(t-2)(t-3)/(t-1)^2`$ for every sufficiently large linear triple system on $`t`$ vertices. This is also the exact ordinary Turán density for Steiner triple systems. A [spanning lemma](results/yan-peng-linear-perfection/NEAR.md) reduces higher uniformities to an embedding problem with spare vertices. [Self-audit and checks](results/yan-peng-linear-perfection/EXACT-AUDIT.md).
-
 - **Bollobás–Eldridge–Catlin conjecture (partial).** The exact threshold holds in the matched-cluster model against arbitrary red for all quotient cycle factors and all bounded-degree quotient forests, under the stated size and degree hypotheses. The unrestricted conjecture remains open. [Proofs and audit](results/bec-matched-triangle-factors/). No independent review or Lean formalization.
 
 - **Erdős’s triangle-free bipartization conjecture (partial).** The sharp weighted bound holds for all four Vega families and all homomorphic preimages, allowing arbitrary missing template edges. The full conjecture remains open. [Written proof and independent review](results/erdos-23-vega/).
@@ -144,6 +142,12 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
 | [Parashar’s regular constituent conjecture](results/parashar-gln-regular-principal-series/) | For every $`n\ge2`$, every $`\ell\ge2`$, every finite commutative local principal ideal ring $`\mathcal{O}_\ell`$, and every torus character $`\chi`$, the principal series representation $`\mathop{\mathrm{Ind}}_B^{\mathrm{GL}_n(\mathcal{O}_\ell)}(\chi)`$ contains a unique irreducible regular constituent, with multiplicity one and an explicit closed-form dimension. | ⬜ Not formalized | [Proof](results/parashar-gln-regular-principal-series/PROOF.md) · [Independent review and prior art](results/parashar-gln-regular-principal-series/REVIEW.md) · [Exact verifier](results/parashar-gln-regular-principal-series/verify.py) |
+
+## Lagrangian and Turán densities of linear hypergraphs
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Yan–Peng’s linear hypergraph conjecture](results/yan-peng-linear-perfection/) | For every fixed $`r\ge3`$ and every sufficiently large $`t`$, each linear $`r`$-graph on $`t`$ vertices has normalized Lagrangian density $`(t-1)_r/(t-1)^r`$. This is also the ordinary Turán density for Steiner systems $`S(2,r,t)`$. | ⬜ Not formalized | [Proof](results/yan-peng-linear-perfection/GENERAL.md) · [Source and self-audit](results/yan-peng-linear-perfection/GENERAL-AUDIT.md) · [Finite checks](results/yan-peng-linear-perfection/full_check.py) |
 
 ## Dense color-critical graphs
 

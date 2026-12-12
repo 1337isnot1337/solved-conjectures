@@ -267,8 +267,9 @@ jobs:
         run: python3 results/welton-khudairi-tuite-lower-gp-product/verify.py
       - name: Check the independent general-position inequalities
         run: python3 results/general-position-nordhaus-gaddum/verify.py
-      - name: Check the Yan–Peng linear triple system calculations
+      - name: Check the Yan–Peng linear hypergraph calculations
         run: |
+          python3 results/yan-peng-linear-perfection/full_check.py
           python3 results/yan-peng-linear-perfection/exact_check.py
           python3 results/yan-peng-linear-perfection/quadratic_check.py
           python3 results/yan-peng-linear-perfection/robust_check.py

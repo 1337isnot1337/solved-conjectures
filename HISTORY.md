@@ -1,8 +1,8 @@
 # History
 
-## 12 December 2026 — Exact density for linear triple systems
+## 12 December 2026 — Exact density for large linear hypergraphs
 
-The [exact-density proof](results/yan-peng-linear-perfection/) establishes the triple case of Yan and Peng's linear hypergraph conjecture, including the Turán density of all sufficiently large Steiner triple systems. The general question remains open. This unranked partial result uses the earlier quadratic range and spare-vertex embedding theorems. It has a written self-audit and finite checks, with no independent review or formalization.
+The [proof of Yan and Peng’s Conjecture 1.5(1)](results/yan-peng-linear-perfection/) establishes Lagrangian perfection for every sufficiently large linear hypergraph of each fixed uniformity $`r\ge3`$. It also determines the ordinary Turán density of each sufficiently large Steiner system $`S(2,r,t)`$. A [list selection theorem](results/yan-peng-linear-perfection/PAIR.md) and an [embedding with spare vertices](results/yan-peng-linear-perfection/SPARE.md) supply the input to the earlier exact threshold argument. [Author self-audit and finite checks](results/yan-peng-linear-perfection/GENERAL-AUDIT.md) only. No independent review or Lean verification.
 
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
