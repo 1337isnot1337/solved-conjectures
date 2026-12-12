@@ -488,3 +488,16 @@ For the case $x_0'$ to $z_1'$, let $P$ be its oriented length-six path. If $Z$ l
 For $x_2'$ to $z_0'$, neither $X$ nor $Z$ can lie on $P$: either would occur at position two or four and give a length-two path to one of the endpoints, but none of those four pairs is the exceptional pair pattern of 08:51. Thus $P$ must meet the short path at $m$ only. Positions one and five give a forbidden length-two path using $Xm$ and the nearer endpoint. At position three, the edge $Xm$ and the suffix give an exterior path of length four from $x_0'$ to $z_0'$. This closes to length 16 using the length-ten wheel path `x0 a0 z2 b2 x2 a2 z1 b1 x1 a1 z0` and the two attachment edges. Every concatenation used here is simple by the stated intersection conditions.
 
 This proves a constraint on the shape of the surviving exterior linkage, not its nonexistence. Longer obstructions to the single-vertex collapse, and the exterior degree-two defects, are not addressed. Self-audited working reduction; no independent review or priority claim.
+
+
+## At most one long extension of a short obstruction, 09:38 UTC
+
+In the situation of 09:27, the two nominally surviving extensions cannot coexist. Write the unique short path as $X-m-Z$, where $X=x_0'$ and $Z=z_2'$. The two length-six obstructions would have to extend it by a length-four path $Q$ from $Z$ to $z_1'$ and another length-four path $R$ from $X$ to $x_1'$. By simplicity $Q$ avoids $X,m$ and $R$ avoids $Z,m$.
+
+If $Q,R$ meet, take the first intersection along $Q$. Their prefixes up to that vertex meet only there, so concatenate them to get a simple exterior $X$–$Z$ path that avoids $m$. Its length is even and lies between two and eight. Length two contradicts uniqueness of the short path. Lengths four, six and eight are forbidden by the exact wheel spectrum for $x_0,z_2$: choose internal lengths ten, eight and six, respectively, and add the two attachment edges to get a 16-cycle in every case.
+
+Hence $Q,R$ are disjoint. Now $R$, the short path, and $Q$ concatenate to an exterior path of length ten between $x_1'$ and $z_1'$. The length-four wheel path `x1 a1 o a2 z1` and the two attachment edges give a 16-cycle. This eliminates coexistence.
+
+The surviving alternative is not forbidden by local wheel data alone. Take an exterior that is just a path of length six with the distinguished vertices $x_0',z_2',z_1'$ at positions zero, two and six, and put the other six distinguished vertices in isolated components. A cycle that uses the exterior has exactly two attachment edges (the nontrivial component has only three attachments). For the three connected endpoint pairs its lengths belong, respectively, to {6,10,12,14}, {10,12,14,18} and {12,14,18}, using the exact spectra of 08:51. Internal wheel cycles have lengths 6,10,12. This is a dyadic-free example of the simultaneous length-two obstruction and **one** length-six obstruction, but it does not meet the exterior degree hypotheses of the campaign. In particular a local linkage-only proof cannot eliminate that last extension without using additional constraints.
+
+Working reduction only. No conclusion for longer exterior paths, no minimum-order descent, and no independent review or claim of priority.
