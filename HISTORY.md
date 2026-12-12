@@ -4,6 +4,10 @@
 
 The [two theorems](results/proper-conflict-free-coloring/APPLICATIONS.md) settle Conjectures 7 and 11 of Chuet, Dai, Ouyang and Pirot. A common [partial coloring argument](results/proper-conflict-free-coloring/PROOF.md) preserves many singleton colors on large sets. The [list proof](results/proper-conflict-free-coloring/LIST.md) answers Cranston’s extension after Conjecture 47 and gives both bounds for arbitrary lists. [List source and audit](results/proper-conflict-free-coloring/LIST-AUDIT.md). The general bounded-degree cases of Caro, Petruševski and Škrekovski remain open. [Author audit and finite checks](results/proper-conflict-free-coloring/AUDIT.md). No independent review or Lean verification.
 
+## 11–12 December 2026 — Catalogue additions
+
+The [publication record for 11–12 December](docs/history-2026-12-11-12.md) links the proofs, counterexamples, source records and verification details for the new catalogue entries.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
