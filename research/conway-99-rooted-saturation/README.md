@@ -2,6 +2,8 @@
 
 **Research note, 12 December 2026.** [Problem 2](https://oeis.org/A248380/a248380.pdf) asks for a simple graph on 99 vertices with one common neighbor at each edge and two at every nonedge. This is equivalent to existence of an $`\mathrm{srg}(99,14,1,2)`$. [Issue 1352](https://github.com/1337isnot1337/solved-conjectures/issues/1352) remains open. The following are reductions. I have neither a construction nor a nonexistence proof.
 
+**[Automatic completion of 75 specified rows](ROWS.md).** One may instead fix the star and sixty outer rows avoiding one mate pair. With the equations and caps in that note the remaining 24 rows always extend uniquely. The proof uses a finite classification.
+
 **Theorem 1.** A Conway graph exists if and only if there is a symmetric integer matrix $B$ of order 84 with every row sum 12 such that
 
 ```math
