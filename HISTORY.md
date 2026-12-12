@@ -6,7 +6,7 @@
 
 ## 12 December 2026 — Proofs, counterexamples and partial results
 
-The [December 12 research record](docs/history-2026-12-12.md) links the written arguments and checks. It includes the [fast Johnson–Lindenstrauss embedding](results/fast-johnson-lindenstrauss/), the [triangle-free correspondence packing theorem](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/). The [partial results](CONTENTS.md#partial-results-on-open-problems) retain their open cases.
+The [December 12 research record](docs/history-2026-12-12.md) covers both Yan–Peng conjectures, the [fast Johnson–Lindenstrauss embedding](results/fast-johnson-lindenstrauss/), the [triangle-free correspondence packing theorem](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/). [Partial results](CONTENTS.md#partial-results-on-open-problems) retain their open cases.
 
 ## 12 December 2026 — Tree chromatic Ramsey numbers
 
@@ -15,14 +15,6 @@ The [uniform bound](results/gyarfas-tree-ramsey/) is linear in the number of edg
 ## 12 December 2026 — Hankel minors of packing counts
 
 The [overlap-one partial results](results/blitvic-kammoun-steingrimsson-overlap-one/) give Stieltjes moments from the first occurrence for all sufficiently long patterns with fixed endpoint gap. They also give quantitative log-convexity, positivity of increasing orders of Hankel minors for late shifts, and Stieltjes tails under an endpoint inequality. The unrestricted question remains open.
-
-## 12 December 2026 — Disjoint unions of Lagrangian-perfect hypergraphs
-
-The [weighted splitting theorem](results/yan-peng-disjoint-unions/PROOF.md) proves Yan and Peng’s Conjecture 1.5(2) for every fixed uniformity at least three. It permits one constituent to stay bounded and describes the maximizing weights at equality. A further corollary removes the perfection hypothesis for the smaller constituent under order and degree bounds. [Self-audit and rational checks](results/yan-peng-disjoint-unions/AUDIT.md) only. No independent review or Lean verification.
-
-## 12 December 2026 — Exact density for large linear hypergraphs
-
-The [proof of Yan and Peng’s Conjecture 1.5(1)](results/yan-peng-linear-perfection/) establishes Lagrangian perfection for every sufficiently large linear hypergraph of each fixed uniformity $`r\ge3`$. It also determines the ordinary Turán density of each sufficiently large Steiner system $`S(2,r,t)`$. A [list selection theorem](results/yan-peng-linear-perfection/PAIR.md) and an [embedding with spare vertices](results/yan-peng-linear-perfection/SPARE.md) supply the input to the earlier exact threshold argument. [Author self-audit and finite checks](results/yan-peng-linear-perfection/GENERAL-AUDIT.md) only. No independent review or Lean verification.
 
 ## 12 December 2026 — A uniform gap of four between triangle Ramsey numbers
 
@@ -63,6 +55,12 @@ The [November proof of Tengely–Ulas–Zygadło Conjecture 3.3](https://github.
 ## 12 December 2026 — Two long distances and the Erdős–Pach question
 
 [When every point meets one of the two longest lengths](results/erdos-132-rare-distances/middle-separation.md), a counterexample must have minimum separation in an explicit interval controlled by their gap. A [second criterion](results/erdos-132-rare-distances/middle-distances.md) uses how many points have a single neighbor at the second-largest distance. The [shorter-pair argument](results/erdos-132-rare-distances/shorter-pair.md) extends the angular argument to the full interval $d(1-d)\ge D^2-1$ after scaling the second-largest length to one and writing $D$ for the diameter. These criteria apply at every order above four. [Scope and checks](results/erdos-132-rare-distances/middle-audit.md)
+
+## 12 December 2026 — Erdős 624 priority correction
+
+We withdrew the unranked Erdős–Hajnal set-mapping entry and its verification request. [Conjectures.io](https://conjectures.io/results/6f349986-c876-4902-8b27-52f19652d5cb) certified the disproof submitted by JenW1N on 19 November, before our [26 November work](https://github.com/1337isnot1337/solved-conjectures/issues/796). The [team’s attribution](https://github.com/TheJustinSunPrize/awards/commit/5feb2b5ead7a54623294947a8b4c6508ed44ff85) credits Will Howe, Grant Huffman, Jensen Kohlmeyer and Liam Kruer equally. The [binary-matroid obstruction](https://github.com/1337isnot1337/solved-conjectures/blob/6503671fc4c996a716111c74eea82fbd9d4844c9/research/erdos-hajnal-set-mapping/binary-circuits.md) remains on `research` as a separate result.
+
+The [source comparison](docs/verification/prior-art-audit-20261129/README.md#erdős-624-correction) shows why the disproof also covers the original exterior-map formulation.
 
 ## 12 December 2026 — Bounded gaps with Poissonian correlations
 
@@ -743,9 +741,9 @@ Both general-position assertions of Conjecture 9.3 are true. A matching that avo
 
 The monophonic product assertion of Conjecture 9.3 fails on a uniform family built from prisms, starting at 45 vertices with exact product 540 against 529. A subdivision lemma classifies all triples ruled out of induced paths. [Proof](results/monophonic-product-nordhaus-gaddum/PROOF.md) · [Scope and audit](results/monophonic-product-nordhaus-gaddum/AUDIT.md) · [Issue #847](https://github.com/1337isnot1337/solved-conjectures/issues/847). Lean verifies the 45-vertex counterexample, the exact color counts 20 and 27, and the complement count for every prism length. The original graph’s all-order color formula remains in the written proof. [Lean verification](results/monophonic-product-nordhaus-gaddum/FORMALIZATION.md).
 
-## 2026-11-26 — Partial results on eleven open problems
+## 2026-11-26 — Partial results on eleven problems
 
-Published the complete research records from eleven open problems in the [partial-results catalogue](CONTENTS.md#partial-results-on-open-problems). They include a linear block-size multiplicity bound under abelian symmetry, an improved set-mapping upper bound, a two-occurrence obstruction for Komjáth’s problem, and proofs for specific classes in the projective rigidity and norm-coloring conjectures. The [verification record](docs/verification.md#written-results-from-the-november-26-group) lists the exact finite checks. The Erdős–Hammer entry credits the earlier finite upper bound and identifies the new limiting-density calculations.
+The [original publication](https://github.com/1337isnot1337/solved-conjectures/pull/863) included the set-mapping bound we withdrew on 12 December. The [retained results](CONTENTS.md#partial-results-on-open-problems) include a linear block-size multiplicity bound under abelian symmetry, a two-occurrence obstruction for Komjáth’s problem, and proofs for specific classes in the projective rigidity and norm-coloring conjectures. The [verification record](docs/verification.md#written-results-from-the-november-26-group) lists the exact finite checks. The Erdős–Hammer entry credits the earlier finite upper bound and identifies the new limiting-density calculations.
 
 **12 December 2026 update.** The [Erdős–Hajnal–Szemerédi independence-ratio problem](results/erdos-hajnal-szemeredi-independence/) moves from the partial list to the ranked results. The [tree construction](results/erdos-hajnal-szemeredi-independence/continuum-tree.md) answers the original linear question affirmatively under CH. The [forcing argument](results/erdos-hajnal-szemeredi-independence/iteration.md) gives a model with no such graph, starting from GCH. This establishes independence relative to consistency of ZFC. The package includes the Baire-space strengthening, ordered repetitions, and the [source and proof audit](results/erdos-hajnal-szemeredi-independence/coloring-audit.md). No independent review or Lean verification.
 
