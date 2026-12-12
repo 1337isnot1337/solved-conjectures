@@ -39,6 +39,8 @@ The [ordered partition theorem](BATCHES.md) replaces the chromatic factor by a m
 
 [Reusing the bound at clique separators](SEPARATORS.md) allows arbitrarily deep joins of pieces from the ordered partition theorem along old cliques. The exponent depends on the largest local position budget and separator size. This covers the nested cones obstructing the earlier argument. The extension admits some additional steps with arbitrary earlier neighbours but encounters a new obstruction with pairs of ancestors. [Checks and sources](SEPARATOR-CHECKS.md).
 
+[Choosing unrelated ancestors in a tree of graphs](ANCESTORS.md) gives the exponential bound for that paired-ancestor example and a more general family. It allows arbitrary parent sets at the edges of a rooted tree, with a cost given by the largest sum on one branch. [Audit and finite checks](ANCESTOR-CHECKS.md).
+
 ## Strategy
 
 Peel off vertices of degree at most $`2^T`$ one layer at a time, with
