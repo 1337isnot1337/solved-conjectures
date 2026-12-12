@@ -79,3 +79,9 @@ python3 six_order.py cvc5
 ```
 
 Both returned `180 unsat` on 12 December 2026. They share the constraints defining the weight function and the symmetry rule. The negated order tests are encoded separately. Each is over all real weights and all real s in the interval, with strict violations and no discretization. cvc5 runs with internal proof production and checking enabled. This is a computer-assisted step in the proof of the six-uniform lower bound. There is no independent mathematical review or Lean verification.
+
+## Adjacent interval in intermediate uniformities
+
+The [additional argument](middle.md) for the same Question 6.1 lowers the cutoff from sixteen to twelve, including the first phase in eleven as well. No extra conjecture is counted. The [selection lemma](middle-tail.md) distinguishes one of five possible terminal positions. The remaining weight bound for four candidates is smaller, because a single large interaction could otherwise prevent the distinguished point from going first. The [four-set case](middle-heavy.md) reserves the points not already chosen before counting the remaining weight. The primary sources, branch and venue checks for this interval above apply.
+
+Run `python3 middle_check.py` for [exact arithmetic checks](middle_check.py). The counts of possible middle and terminal parameters tested are 26, 35, 36, 39 and 51 as N runs from nine to thirteen. The tests include the exceptional four-set inequalities and every embedding inequality in 1,194 sample orders on sums of convex functions of intersection sizes. The latter search selects blocks directly from the sufficient conditions, separately from the existence proof. It includes the first transition in uniformity eleven and both in uniformities twelve through fifteen. The proof is analytic, without independent mathematical review or Lean verification.
