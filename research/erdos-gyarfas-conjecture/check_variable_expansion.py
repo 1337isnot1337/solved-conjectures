@@ -188,13 +188,17 @@ def check_rigid():
 
 def check_leaf_blocks():
     """Try every single edge loss in each connected atlas graph."""
-    tests = new_leaves = 0
+    tests = new_leaves = sides = 0
     for g in nx.graph_atlas_g():
         if len(g) < 2 or not nx.is_connected(g):
             continue
         old = list(nx.biconnected_components(g))
         old_cut = set(nx.articulation_points(g))
         old_leaves = [b for b in old if len(b & old_cut) == 1]
+        for v in old_cut:
+            for side in nx.connected_components(g.subgraph(set(g) - {v})):
+                sides += 1
+                assert any(leaf - old_cut <= side for leaf in old_leaves)
         for u, v in list(g.edges):
             tests += 1
             g.remove_edge(u, v)
@@ -208,7 +212,42 @@ def check_leaf_blocks():
                     new_leaves += 1
                     assert (leaf - cuts) & {u, v}
             g.add_edge(u, v)
-    print("Leaf block checks", tests, "edge losses,", new_leaves, "new leaves")
+    print("Leaf block checks", tests, "edge losses,", new_leaves, "new leaves,",
+          sides, "one-cut sides")
+
+
+def check_model_returns():
+    """Lift auxiliary circuits through actual label contacts on disjoint diamonds."""
+    count = 0
+    for d in range(2, 7):
+        # Model 0 starts a primary diamond into model 1. On subsequent
+        # links either direction and any of the three local exits can occur.
+        for links in product(range(6), repeat=d - 1):
+            g = nx.Graph()
+            x, y = (0, 'x'), (0, 'y')
+            root_labels = [(0, i) for i in range(3)]
+            g.add_edges_from([(x, y), (x, root_labels[0]),
+                              (y, root_labels[1]), (y, root_labels[2])])
+            previous = (1, 0, 3)
+            g.add_edge(x, previous)
+            for i, link in enumerate(links, 1):
+                j = (i + 1) % d
+                first, second = (i, 'x'), (i, 'y')
+                a, b = (i, i, link % 3), (j, i, 3)
+                if link >= 3:
+                    a, b = (j, i, link % 3), (i, i, 3)
+                path = [a, first, b] if link % 3 == 0 else [a, second, first, b]
+                if link >= 3:
+                    path.reverse()
+                assert previous[0] == path[0][0] and previous != path[0]
+                nx.add_path(g, [previous, *path])
+                previous = path[-1]
+            leaves = {v for v, k in g.degree if k == 1}
+            assert previous[0] == 0 and leaves == set(root_labels) | {previous}
+            assert nx.is_tree(g) and {v for v, k in g.degree if k > 2} == {x, y}
+            assert g.degree[x] == g.degree[y] == 3
+            count += 1
+    print("Model return checks", count, "oriented circuit and exit choices")
 
 
 def check_incidence():
@@ -312,6 +351,7 @@ if __name__ == "__main__":
     check_weighted()
     check_rigid()
     check_leaf_blocks()
+    check_model_returns()
     check_incidence()
     graphs = [nx.random_regular_graph(3, 160, seed=i) for i in range(8)]
     graphs += [nx.path_graph(161), nx.barbell_graph(21, 110), nx.star_graph(159),

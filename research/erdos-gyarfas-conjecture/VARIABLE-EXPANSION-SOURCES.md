@@ -101,3 +101,49 @@ The [routing proof](VARIABLE-EXPANSION-ROUTING.md) and the [comparison for spars
 * [Gulmohar v1.0.1](https://doi.org/10.5281/zenodo.22697825), submission source in the archived 7261818 tree, claims a treewidth argument that would be stronger than the separator conclusion. Its asserted fixed interval of even lengths in a graph containing a grid minor does not follow from the unit grid. See the [eg17 counterexample to this step](https://github.com/1337isnot1337/solved-conjectures/blob/29e5552c7/research/erdos-gyarfas-conjecture/EG17-WIDTH.md). One can preserve the minor and have arbitrarily large girth by subdividing and bridging in private high-girth cubic graphs at new degree-two sites. This invalidates the interval inference and does not refute the conjecture.
 
 **Checks.** The script now also separates the two visits at all common skeletons but one, then exchanges the two continuations there. All 541 tested incidence patterns were simple connected cycles after resolving visits. They include two parallel entries, a single common skeleton and multiple common skeletons. For moduli 1 through 32 the 39,510 tested recurrent residue choices with half-lengths 1, $`1+g`$ or $`1+2g`$ all retained recurrence. This checks the finite arithmetic and reconnection, without certifying the general routing proof or its bounds. I did not run Lean or obtain independent review.
+
+### Simultaneous shallow models and unrestricted local cuts
+
+On 12 December 2026 at 21:47–21:54 UTC the extra search for
+[Theorem G](VARIABLE-EXPANSION-BOUNDARIES.md) used shallow clique minor,
+treewidth, Plotkin, separator, packing, dyadic and cycle-length terms.
+
+* The direct input is [eg17, 29e5552c7](https://github.com/1337isnot1337/solved-conjectures/blob/29e5552c71859e91896e0f8710f7e00d7794d5b6/research/erdos-gyarfas-conjecture/EG17-WIDTH.md).
+  See also [eg17, 03e19e6a7](https://github.com/1337isnot1337/solved-conjectures/blob/03e19e6a78797a9fd7d084e484e3d77db4df58fa/research/erdos-gyarfas-conjecture/EG17-TERMINALS.md)
+  on arbitrary degrees under additional assumptions. I used the
+  bounded-degree proof, including its local flow, scale chains and
+  parity arithmetic. The extension routes between different models
+  and sums separator costs over unboundedly many levels.
+  I checked Plotkin–Rao–Smith in [Dvořák v2, Theorem 1](https://arxiv.org/pdf/2001.09679v2#page=2).
+  The older input from [EvanDashRust](https://github.com/EvanDashRust/Conjecture-Killers/blob/becce34c9485c3251fa008afb5a635cc0b16041d/Research/Erdos64/work/shore_push/LinearTreewidthRouting.md)
+  concerns linear width. Their [latest inspected update, e155a5d](https://github.com/EvanDashRust/Conjecture-Killers/commit/e155a5d33448fb81bd477a235b8a9efe9bbf1197)
+  treats disjoint bounded cycles beyond triangles and switches with
+  variable costs on turns in a high-girth quotient.
+* [GitHub code](https://github.com/search?q=%22dyadic%22+%22shallow%22+%22clique+minor%22&type=code)
+  gave four hits without a matching statement. [GitHub issues and PRs](https://github.com/search?q=%22shallow%22+%22Erd%C5%91s-Gy%C3%A1rf%C3%A1s%22+in%3Atitle%2Cbody%2Ccomments&type=issues)
+  gave #296 and #1994. Another GitHub code query with Plotkin,
+  Gyárfás and power of two was rate limited.
+  [Hexagon](https://hexagonmath.org/api/v1/works?q=shallow%20minors)
+  gave empty responses under `shallow minors`, `dyadic cycle` and
+  `Erdős-Gyárfás`. The OpenAIRE title/keywords query
+  [Erdos Gyarfas treewidth cycles](https://api.openaire.eu/search/publications?format=json&size=50&keywords=Erdos%20Gyarfas%20treewidth%20cycles)
+  and Crossref variants added no close match. These searches have
+  incomplete coverage, especially of newly uploaded branches.
+* [Zenodo](https://zenodo.org/api/records?size=20&q=%28%22Erdos-Gyarfas%22%20OR%20%22dyadic%20cycle%22%20OR%20%22conjecture%2064%22%29%20AND%20%28%22treewidth%22%20OR%20%22minor%22%20OR%20%22separator%22%29)
+  returned Gulmohar above. [DataCite](https://api.datacite.org/dois?query=%22Erd%C5%91s%E2%80%93Gy%C3%A1rf%C3%A1s%22%20AND%20%28%22minor%22%20OR%20%22treewidth%22%20OR%20%22separator%22%29)
+  led also to [Manuel Tröger, v1.0.0](https://doi.org/10.5281/zenodo.24579634)
+  on exact small pathwidth and treewidth thresholds, and
+  [Reid Ryo Kawane](https://doi.org/10.5281/zenodo.25120781)
+  on sextet graph bounds and gadget obstructions. I checked the
+  deposited PDFs. The latter is marked version 6, despite the
+  indexed description starting with version 4. It explicitly
+  leaves the full problem open.
+
+**Checks.** Using [the finite script](check_variable_expansion.py)
+I checked the interior mark property on all 1,486 one-cut sides of
+connected atlas representatives. I tested the return through an
+auxiliary circuit on two through six models, choosing a direction
+and one of three exits independently on each nonprimary edge.
+All 9,330 tests gave a tree with four leaves in the initial model and
+the required two adjacent branch vertices. These are tests of the
+local interfaces only.
