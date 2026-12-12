@@ -18,6 +18,8 @@ In particular the largest set that cannot be expressed as $A+A$ in an abelian gr
 
 The same bound holds in the more general random entangled graph model of Conlon, Fox, Pham and Yepremyan with bounded local colour degree. The implicit constant then depends on the degree bound. The customary case of polynomially small $p$ is where the exponent matters. For a complete bipartite Latin square, an empty rectangle must either have a short side of order at most $(\log n)/p$ or have area of order at most $p^{-3}\log^4(2n)$.
 
+**Selection under resampling, 12 December 2026.** [Correlated colour samples](RESAMPLING.md) give a bound independent of $n$. Choose an independent set by any rule. After resampling a fraction $`\theta`$ of the colour bits independently, apply any rule to the new graph alone. For bounded local colour degree the expected overlap is at most $`O((\theta p)^{-1}\log^2(2/(\theta p)))`$. The proof also gives the conjectured $`p^{-1}`$ scale up to logarithms for normalized polynomial scores of polylogarithmic degree, even with unrestricted search among high scores. These selection results leave the maximum-size question open.
+
 ### Question and significance
 
 [Alon–Pham, Conjecture 2](https://arxiv.org/pdf/2509.02561v1#page=2) asks for an upper bound of $1/p$ times a polylogarithm in the group order. Select each inverse pair independently with probability $p$, joining distinct vertices whose quotient belongs to a selected pair. The problem is to control all vertex sets despite the fact that selecting one generator can insert a linear number of edges at once. Here the probability parameter can depend on the group order. The result leaves a factor of $p^{-1/2}$ beyond the desired polynomial dependence.
@@ -33,8 +35,9 @@ This is a written proof. The check below uses exact rational arithmetic for 384 
 ```sh
 python3 check_thinning.py
 python3 check_layers.py
+python3 check_sharing.py
 ```
 
-The second script checks the arithmetic of 17,928 mixed-radix triples, 11,664 pairs of child lists with their translations, and 729 sums in a nonsplit extension. The size estimates are proved in the text.
+The second script checks the arithmetic of 17,928 mixed-radix triples, 11,664 pairs of child lists with their translations, and 729 sums in a nonsplit extension. The third checks the colour coupling, the lift of polynomial scores and the projection formula. The size estimates are proved in the text.
 
 The [source and prior-work notes](SOURCES.md) give the novelty limits. Work is tracked in [issue 1378](https://github.com/1337isnot1337/solved-conjectures/issues/1378). The separate deterministic optimal covering problem is [issue 1376](https://github.com/1337isnot1337/solved-conjectures/issues/1376).
