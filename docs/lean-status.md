@@ -2,7 +2,7 @@
 
 ## Bollobás–Eldridge–Catlin matched triangles (partial theorem)
 
-Not formalized. [Written proof and scope](../results/bec-matched-triangle-factors/); no independent review.
+Not formalized. [The written structural theorem](../results/bec-matched-triangle-factors/GENERAL.md) handles arbitrary red against matched-cluster triangle factors. No independent review.
 
 ## Bressoud–Goulden’s unimodality conjecture
 

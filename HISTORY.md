@@ -8,6 +8,10 @@
 
 The [matrix construction](results/erdos-584-strong-c6/) separates strong and ordinary six-cycle connectivity by a power of the graph order for each fixed exponent between zero and one half. This answers the small-exponent question in §3 of [Duke, Erdős and Rödl (1984)](https://users.renyi.hu/~p_erdos/1984-09.pdf). The written proof has author checks only, with no independent review or Lean formalization. The optimal strong exponent remains open.
 
+## 12 December 2026 — Arbitrary-red matched triangles at the Bollobás–Eldridge–Catlin threshold
+
+Extends the earlier sparse-cut result to the full specified matched-cluster triangle-factor family with arbitrary red. [Written theorem](results/bec-matched-triangle-factors/GENERAL.md) · [Audit](results/bec-matched-triangle-factors/AUDIT.md). No independent review or Lean. General BEC remains open.
+
 ## 11 December 2026 — Matched triangles at the Bollobás–Eldridge–Catlin threshold
 
 Records an unranked partial theorem on extremal sparse cuts, using red-free exchanges to correct the triangle divisibility constraint. [Proof and audit](results/bec-matched-triangle-factors/). Direct written self-audit only; the general conjecture remains open.

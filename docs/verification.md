@@ -10,7 +10,7 @@ Run `python3 results/erdos-584-strong-c6/check.py` to verify the polynomial dime
 
 ## Bollobás–Eldridge–Catlin matched triangles (partial theorem)
 
-The [proof and audit](../results/bec-matched-triangle-factors/) use symbolic degree budgets and Hall's theorem, not computation or Lean. The verification scope is a direct written self-audit only.
+The [full structural proof](../results/bec-matched-triangle-factors/GENERAL.md) and [audit](../results/bec-matched-triangle-factors/AUDIT.md) use symbolic degree budgets, equitable coloring and Hall's theorem. Written self-audit only; there is no independent review or Lean.
 
 ## Akbari–Ghandehari–Hadian–Mohammadian’s commuting-graph conjecture
 

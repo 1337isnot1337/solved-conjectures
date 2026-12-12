@@ -2,10 +2,12 @@
 
 **Lean status:** none.
 
-**Unranked partial theorem.** Matched-cluster triangle factors pack at the exact degree-product threshold on the stated extremal sparse cuts, with arbitrary cyclic matching products. The cut condition is on an auxiliary equitable coloring; it is not guaranteed for every red graph. The result does not settle the general conjecture or the full matched-triangle family.
+**Unranked structural partial.** For sufficiently large even class size $`s`$ and even class count $`L\ge s+2`$ divisible by three, arbitrary red graphs of maximum degree at most $`s`$ pack against blue matched-cluster triangle factors, with arbitrary cluster interiors and matching products. At $`L=s+2`$, full interfaces and clique-minus-perfect-matching interiors reach the exact degree-product threshold with both degree caps $`s`$. The unrestricted conjecture remains open.
 
-- [Theorem and written proof](PROOF.md)
-- [Source, priority and audit record](AUDIT.md)
-- [Research checkpoint](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7633640731)
+- [Full structural theorem and proof](GENERAL.md)
+- [Sparse cuts and reservation transfer](CUTS.md)
+- [Triangle product lemmas](ROTORS.md)
+- [Original extremal-cut proof](PROOF.md)
+- [Sources, priority, and verification scope](AUDIT.md)
 
-Direct written self-audit only; no independent review or Lean formalization.
+Direct written self-audit. No independent review or Lean formalization.
