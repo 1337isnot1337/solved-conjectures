@@ -288,6 +288,8 @@ jobs:
           python3 -I -B results/planar-path-pairable-degree/exact-routing.py
           python3 -I -B results/planar-path-pairable-degree/square.py
           python3 -I -B results/planar-path-pairable-degree/exact-half.py
+          python3 -I -B results/planar-path-pairable-degree/fullcells.py
+          python3 -I -B results/planar-path-pairable-degree/audit-runs.py
       - name: Check the big-descent Schur expansion
         run: |
           python3 results/erz-big-descent-schur/verify.py

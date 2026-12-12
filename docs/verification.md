@@ -113,9 +113,11 @@ python3 -I -B results/planar-path-pairable-degree/exact-lower.py
 python3 -I -B results/planar-path-pairable-degree/exact-routing.py
 python3 -I -B results/planar-path-pairable-degree/square.py
 python3 -I -B results/planar-path-pairable-degree/exact-half.py
+python3 -I -B results/planar-path-pairable-degree/fullcells.py
+python3 -I -B results/planar-path-pairable-degree/audit-runs.py
 ```
 
-The first three cross-check the [integral bounds](../results/planar-path-pairable-degree/), the fourteen-position obstruction and restricted five-hub routing. The square-metric checker tests the Hall inequalities, prices and terminal imbalances for the [stronger integral lower bound](../results/planar-path-pairable-degree/square.md). The final enumeration of metric cones, prices, minors and rounding patterns is required by the [half-integral proof](../results/planar-path-pairable-degree/exact-half.md). The exact integral extremum remains open.
+The first three cross-check the [integral bounds](../results/planar-path-pairable-degree/), the fourteen-position obstruction and restricted five-hub routing. The square-metric checker tests the Hall inequalities, prices and terminal imbalances for the [stronger integral lower bound](../results/planar-path-pairable-degree/square.md). The enumeration of metric cones, prices, minors and rounding patterns is required by the [half-integral proof](../results/planar-path-pairable-degree/exact-half.md). The [integral construction](../results/planar-path-pairable-degree/fullcells.md) requires the cycle prices and two-step checks in `fullcells.py`. The run audit stress-tests the repairs on short cycles. The exact integral extremum remains open.
 
 ## Erdős’s triangle-free bipartization conjecture (Vega partial theorem)
 
