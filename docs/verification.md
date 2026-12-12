@@ -930,6 +930,8 @@ c++ -O3 -std=c++20 results/erdos-1011/deletions.cpp -o "$tmp/check"
 
 Run `python3 results/gyarfas-tree-ramsey/check_linear.py` with assertions enabled. It checks schedules of directed pair requests on up to four vertices and the exact conditioning bounds through tree size 14. See the [audit](../results/gyarfas-tree-ramsey/AUDIT.md#reproduction) for the counts and the [proof](../results/gyarfas-tree-ramsey/PROOF.md) for the general argument.
 
+Run `python3 results/gyarfas-tree-ramsey/check_height.py` to check the reciprocal margins, intersections and constants for the [bounded-depth estimate](../results/gyarfas-tree-ramsey/HEIGHT.md). The [supplementary audit](../results/gyarfas-tree-ramsey/AUDIT.md#bounded-depth-supplement) explains the tests.
+
 ## Heinig’s Andrásfai bipartification conjecture
 
 Read the [written proof](../results/heinig-andrasfai-bipartification/PROOF.md) for the three sector cuts and the six-mass bound. The proof imports the published dense-tail theorem. No finite search is used. The [source and review record](../results/heinig-andrasfai-bipartification/REVIEW.md) identifies the exact assertion and its checks.

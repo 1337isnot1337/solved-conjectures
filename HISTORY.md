@@ -10,7 +10,7 @@ The [December 12 research record](docs/history-2026-12-12.md) links the written 
 
 ## 12 December 2026 — Tree chromatic Ramsey numbers
 
-The [uniform bound](results/gyarfas-tree-ramsey/) is linear in the number of edge colors and polynomial in the number of tree edges. The [question of Gyárfás, Riasanovsky and Sherman-Bennett](https://users.renyi.hu/~gyarfas/Cikkek/176_disc_10594.pdf#page=3) asks for linear dependence on both. This is an unranked partial result.
+[The two bounds](docs/history-2026-12-12.md#tree-chromatic-ramsey-numbers) leave the general question open.
 
 ## 12 December 2026 — Hankel minors of packing counts
 
