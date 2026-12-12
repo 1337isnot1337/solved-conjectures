@@ -8,6 +8,30 @@ The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
 
+## 12 December 2026 — The logarithmic gap in Fourier dimension
+
+[A graph of four-term relations and a random walk](results/fourier-sparsity-dimension/PROOF.md) give the optimal $`O(\sqrt s)`$ dimension for arbitrary Boolean spectra of size $`s`$, answering [the question in Section 1.3 of Chakraborty et al.](https://arxiv.org/pdf/2012.02335v2). The same proof improves the square-root upper bound for adaptive parity query complexity by a power.
+
+## 12 December 2026 — Sharp Fourier rank and the dimension of bent families
+
+A [sharp bound in terms of the Fourier denominator](results/plateaued-fourier-rank/PROOF.md) gives the exact maximum affine rank of plateaued spectra in [Khalyavin, Lobanov and Tarannikov's question](https://doi.org/10.17377/semi.2016.13.105). The same inequality answers [Carlet's Open problem 3](https://opencryptology.org/2020/1587/versions/20240114T061314Z.pdf#page=13) for affine spaces of bent functions on every even positive number of variables.
+
+## 11 December 2026 — Eriksson’s high-dimensional sparse-ruler conjecture
+
+[Counting triangles among representatives of the differences](results/eriksson-high-dimensional-rulers/) proves the sharp leading factor √2 and an exponential error in Eriksson’s Conjecture 4.3. The argument applies also to unrestricted difference bases. A separate bound in the opposite direction uses Eriksson’s transfer theorem. [A second proof](results/eriksson-high-dimensional-rulers/PLANAR.md) follows one complex zero through a half-turn to prove the strict planar separation asked for in Section 5. This is a written proof with finite checks and no independent review or Lean formalization.
+
+## 11 December 2026 — Eze–Jajcay’s cage questions and the fixed-degree Moore bounds
+
+[The all-girth proof](results/bermond-bollobas-cages/all-girths/PROOF.md) rules out bounded excess even on an infinite subsequence for any fixed degree at least three, answering BB3 and giving analogous diameter results. [The progression proof](results/bermond-bollobas-cages/PROOF.md) answers BB2 with an exponential estimate at sufficiently large half-girths divisible by 257. Both are written proofs with finite checks.
+
+## 11 December 2026 — Binary Sidon spaces and cyclic orbit codes at half dimension
+
+[Binary power sums and a ten-row determinant](results/binary-sidon-spaces/PROOF.md) rule out all binary Sidon spaces at half dimension from dimension four onward. This answers the remaining binary cases of the question of Gluesing-Luerssen, Morrison and Troha, and determines both the largest cyclic code at distance at least $`2k-2`$ and the best distance for a full-length orbit. The [review](results/binary-sidon-spaces/REVIEW.md) credits the known constructions and the earlier finite searches.
+
+## 11 December 2026 — Carlet’s linear structure question for APN maps
+
+[Two sums over a binary Sidon set](results/carlet-apn-linear-structures/PROOF.md) exclude nonzero translation periods for every set of positive size divisible by eight. Applied to the graph of an almost perfect nonlinear map, this answers [Carlet's Open problem 1](https://opencryptology.org/2020/1587/versions/20240114T061314Z.pdf#page=13). The only exceptional dimension is two. The proof also bounds the number of changed entries and the number of bent components.
+
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)

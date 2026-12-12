@@ -36,6 +36,20 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Check Fourier dimension and parity query identities
+        run: python3 -B results/fourier-sparsity-dimension/check.py
+      - name: Check sharp Fourier rank and affine families of bent functions
+        run: python3 -B results/plateaued-fourier-rank/check.py
+      - name: Check sparse ruler constructions and contour estimates
+        run: python3 results/eriksson-high-dimensional-rulers/verify.py
+      - name: Check the fixed-degree Moore bounds
+        run: |
+          python3 -B results/bermond-bollobas-cages/check.py
+          python3 -B results/bermond-bollobas-cages/all-girths/check.py
+      - name: Check binary Sidon space identities and examples
+        run: python3 -B results/binary-sidon-spaces/check.py
+      - name: Check Carlet differential support examples and identities
+        run: python3 -B results/carlet-apn-linear-structures/check.py
       - name: Check the grid colorings for Erdos problem 917
         run: python3 results/erdos-917-critical-graphs/verify.py
       - name: Check the strong six-cycle construction

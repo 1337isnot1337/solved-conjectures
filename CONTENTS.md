@@ -143,6 +143,42 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 | --- | --- | --- | --- |
 | [Parashar’s regular constituent conjecture](results/parashar-gln-regular-principal-series/) | For every $`n\ge2`$, every $`\ell\ge2`$, every finite commutative local principal ideal ring $`\mathcal{O}_\ell`$, and every torus character $`\chi`$, the principal series representation $`\mathop{\mathrm{Ind}}_B^{\mathrm{GL}_n(\mathcal{O}_\ell)}(\chi)`$ contains a unique irreducible regular constituent, with multiplicity one and an explicit closed-form dimension. | ⬜ Not formalized | [Proof](results/parashar-gln-regular-principal-series/PROOF.md) · [Independent review and prior art](results/parashar-gln-regular-principal-series/REVIEW.md) · [Exact verifier](results/parashar-gln-regular-principal-series/verify.py) |
 
+## Fourier dimension and parity queries
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [The logarithmic gap in Fourier dimension](results/fourier-sparsity-dimension/) | A Boolean function of Fourier sparsity $`s`$ has Fourier dimension $`O(\sqrt s)`$, optimal in order, and adaptive parity decision tree depth $`O(s^{1/2-1/4000})`$. | ⬜ Not formalized | [Proof](results/fourier-sparsity-dimension/PROOF.md) · [Review](results/fourier-sparsity-dimension/REVIEW.md) · [Checks](results/fourier-sparsity-dimension/check.py) |
+
+## Plateaued spectra and bent families
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Sharp Fourier rank and the dimension of bent families](results/plateaued-fourier-rank/) | For plateaued spectra of size $`4^m`$ the maximum affine rank is $`2^{m+1}-2`$. On $`2m`$ bits the maximum dimension of an affine space of bent functions is $`2^{m+1}-1`$. | ⬜ Not formalized | [Proof](results/plateaued-fourier-rank/PROOF.md) · [Review](results/plateaued-fourier-rank/REVIEW.md) · [Checks](results/plateaued-fourier-rank/check.py) |
+
+## High-dimensional difference bases
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Eriksson’s high-dimensional sparse-ruler conjecture](results/eriksson-high-dimensional-rulers/) | The leading factor $`c_d/2^{d/2}`$ tends to $`\sqrt 2`$ with exponentially small error. The lower bound allows arbitrary real marks. For restricted rulers the first two normalized constants satisfy α₂² > 1.22 > α₁². | ⬜ Not formalized | [Proof](results/eriksson-high-dimensional-rulers/PROOF.md) · [Planar theorem](results/eriksson-high-dimensional-rulers/PLANAR.md) · [Gap](results/eriksson-high-dimensional-rulers/gap.md) · [Review](results/eriksson-high-dimensional-rulers/REVIEW.md) · [Checks](results/eriksson-high-dimensional-rulers/verify.py) |
+
+## Fixed-degree Moore bounds
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Eze–Jajcay’s cage questions and the fixed-degree Moore bounds](results/bermond-bollobas-cages/) | For every fixed degree at least three, excess tends to infinity with girth, and defect tends to infinity with diameter. An exponential bound holds on a progression. | ⬜ Not formalized | [All girths](results/bermond-bollobas-cages/all-girths/PROOF.md) · [Progression](results/bermond-bollobas-cages/PROOF.md) · [Review](results/bermond-bollobas-cages/all-girths/REVIEW.md) · [Checks](results/bermond-bollobas-cages/all-girths/check.py) |
+
+## Binary Sidon spaces
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Binary Sidon spaces and cyclic orbit codes at half dimension](results/binary-sidon-spaces/) | No binary Sidon space of dimension $`k`$ in dimension $`2k`$ for $`k\ge4`$. At distance at least $`2k-2`$, the only cyclic code is the subfield spread. The maximum distance for a full-length orbit is $`2k-4`$. | ⬜ Not formalized | [Proof](results/binary-sidon-spaces/PROOF.md) · [Review](results/binary-sidon-spaces/REVIEW.md) · [Checks](results/binary-sidon-spaces/check.py) |
+
+## APN maps and binary Sidon sets
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Carlet’s linear structure question for APN maps](results/carlet-apn-linear-structures/) | In dimension $`n\ge3`$ every nonzero translation changes at least $`4\cdot2^n`$ entries of the differential support. In dimension $`2m\ge4`$ at most $`2^{2m}-2^m-m`$ components are bent. | ⬜ Not formalized | [Proof](results/carlet-apn-linear-structures/PROOF.md) · [Review](results/carlet-apn-linear-structures/REVIEW.md) · [Checks](results/carlet-apn-linear-structures/check.py) |
+
 ## Dense color-critical graphs
 
 | Result | Scope | Lean status | Evidence |
