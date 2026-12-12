@@ -1,6 +1,6 @@
 # The Johansen–Helleseth–Kholosha exponential-sum conjectures
 
-[Gold sum](PROOF.md) · [Kloosterman identity](COMPANION.md) · [Cross-correlation distribution](CORRELATION.md) · [Sources and checks](AUDIT.md)
+[Gold sum](PROOF.md) · [Kloosterman identity](COMPANION.md) · [Cross-correlation distribution](CORRELATION.md) · [L-polynomial factorization](FACTORS.md) · [Sources and checks](AUDIT.md)
 
 **Gold sum.** The exponential sum depends only on the greatest common divisor. For every $`n,k\ge1`$, with the absolute trace of the binary field and $`d=\gcd(n,k)`$,
 
@@ -32,9 +32,16 @@ For any extension $`L/E`$ of finite fields of characteristic two, choose a gener
 
 is independent of the choice. The proof encodes the consecutive products of the conjugates as weights on a cycle. The coefficients of the cycle's matching polynomial recover the statistics. On the associated spectral curve, a square of a line bundle changes the Frobenius rotation while preserving the recurrence. This works even when the curve is singular.
 
-## Consequences and limits
+## Polynomial factors and cross-correlation
 
-The smooth projective models of $`y^2+y=x^{2^k+1}+x^{-1}`$ and the same equation with $`k`$ replaced by $`d`$ have equal point counts over $`\mathbb F_{2^n}`$. In particular the coprime point-count conjecture holds, giving the divisibility of L-polynomials in [Ahmadi, McGuire and Rojas-León, Theorem 23](https://arxiv.org/pdf/1409.8510). These are consequences of the same result.
+The smooth projective models of $`y^2+y=x^{2^k+1}+x^{-1}`$ and the same equation with $`k`$ replaced by $`d`$ have equal point counts over $`\mathbb F_{2^n}`$. In particular the coprime point-count conjecture holds, giving the divisibility of L-polynomials in [Ahmadi, McGuire and Rojas-León, Theorem 23](https://arxiv.org/pdf/1409.8510). There is a further [factorization theorem](FACTORS.md) resolving their [Conjecture 12](https://arxiv.org/pdf/1409.8510v1#page=10). For the smooth model $`D_k`$ of the first equation,
+
+```math
+L(D_k,T)=L(D_1,T)\prod_{\substack{a\mid k\\a\gt1}}H_a(T^a),
+\qquad H_a\in\mathbb Z[T].
+```
+
+The proof realizes each factor as a determinant on a Frobenius eigenspace. The main additional step is to compare cyclic recurrences when Frobenius has several orbits on the positions. The [block classification](BLOCKS.md) describes the extra objects, and a [count of pairs of ideals](FLAGS.md) gives the sign for even periods.
 
 For the companion identity two projective coordinates turn the original rational expression into the weights of the same cycle. The period matrix at one controls the number of lifts of a labelled cycle. Its similarity class is preserved by the same twist. The correlation consequence uses the published four-variable count for odd degrees.
 
