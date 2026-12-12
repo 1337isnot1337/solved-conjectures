@@ -4,10 +4,6 @@
 
 [Quotient and stability estimates](results/plateaued-apn-exclude-multiplicities/QUOTIENT.md) give uniform multiplicity bounds under changes to output coordinates. Mihaila–Thornburgh 8.2 remains open.
 
-## 12 December 2026 — Turán numbers of generalized stars
-
-The [partial answer](results/generalized-stars/) gives the order in four and five for arbitrary branching and a sharp large-product range in every uniformity. [Question 6.4](https://github.com/1337isnot1337/solved-conjectures/issues/1893) remains open in general.
-
 ## 12 December 2026 — Proofs, counterexamples and partial results
 
 The [December 12 research record](docs/history-2026-12-12.md) links the written arguments and checks. It includes the [fast Johnson–Lindenstrauss embedding](results/fast-johnson-lindenstrauss/), the [triangle-free correspondence packing theorem](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/). The [partial results](CONTENTS.md#partial-results-on-open-problems) retain their open cases.
