@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Limits for forbidden subset sums in the outer thirds
+
+[The extension](results/erdos-361-critical/TRANSITIONS.md) determines all subsequential limits for cutoff ratios at most one third or at least two thirds in the open unit interval. At ratio 67/220, divisibility by 11 and 13 distinguishes three limits even when the least nondivisor is fixed at eight. See the [source and verification record](results/erdos-361-critical/REVIEW.md) for the prior lower envelope, exact finite calculations and correction at the first crossing. The middle third remains open in general. No independent review or Lean verification.
+
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
