@@ -7,7 +7,7 @@
  \le \frac{1+\sqrt5}{8}.
 ```
 
-The coefficient is about $0.40451$. The [individual coordinate estimate](chain.md) used separately gives $1/2$ in this normalization. The order $`O(d\log d)`$ is due to [Alon and Pudlák, Theorem 1.3](https://web.math.princeton.edu/`nalon/PDFS/l12.pdf). The proof below is a joint estimate for all coordinate orders. It does not remove the logarithm or settle [Kusner's proposed value](README.md) of $2d$.
+The coefficient is about $0.40451$. The [individual coordinate estimate](chain.md) used separately gives $1/2$ in this normalization. The order $`O(d\log d)`$ is due to [Alon and Pudlák, Theorem 1.3](https://web.math.princeton.edu/~nalon/PDFS/l12.pdf). The proof below is a joint estimate for all coordinate orders. It does not remove the logarithm or settle [Kusner's proposed value](README.md) of $2d$.
 
 The idea is to split off the smaller sides of cuts of size well below the square root of the number of points. On a vector supported on one of these sets, subtracting the mean has little cost, even summed over all small cuts. Before subtracting the mean the other coordinates give matrices with nonnegative entries. Their diagonals reduce the allowance for each individual chain of small sets.
 
