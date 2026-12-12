@@ -114,6 +114,7 @@ UNRANKED_SUPPLEMENTS = {
 SCOPE_LABELS = {"partial": "Partial result on an open problem", "supplement": "Unranked supplement"}
 PARTIAL_CATEGORIES = {
     "cameron-clow-path-perfect-cut": "Graph theory and discrete geometry",
+    "erdos-1075-triples": "Combinatorics",
     "erdos-934-line-diameter": "Graph theory and discrete geometry",
     "ulam-multiple-decompositions": "Graph theory and discrete geometry",
     "erdos-616-local-transversals": "Combinatorics",
@@ -245,6 +246,7 @@ STATUS_LABEL_SLUGS = {
     "Kohonen’s symmetry question for extremal two-stamp bases": "kohonen-extremal-symmetry",
     "Erdős–Freud sumsets and quasi-Sidon sets": "erdos-819-quasi-sidon",
     "Ulam decompositions of triple systems": "ulam-triple-decompositions",
+    "Erdős’s jump problem for triples": "erdos-1075-triples",
     "Erdős’s jump conjecture for 4-graphs": "erdos-1075-uniformity-four",
     "Alon–Friedgut–Kalai–Kindler’s random independent-set conjecture": "afkk-random-induced-subgraphs",
     "Bukh’s algebraically independent distance conjecture": "bukh-independent-distances",
