@@ -78,3 +78,44 @@ If a map defined on all three is nonconstant there, it must separate $x,y$. Othe
 ## Limits
 
 The triple argument only needs both finite homogeneous-set posets to have uncountable antichains. Martin's axiom supplies this for a witness. A general predecessor enumeration can split its domains so widely that the three vertices have no common map. The pair and triple obstructions do not prove nonexistence of a witness, and the unconditional ZFC question remains open here. Written proof with author checks only.
+
+## Allowing the maps to run both ways
+
+The terminal condition only checks one downward step. A stronger obstruction survives **all finite paths**, including moves using inverse relations. Here is a formulation in which the graph bit is initially absent.
+
+Fix a countable family of partial regressive maps on $\omega_1$ enumerating every predecessor at every vertex. On unordered pairs of distinct vertices generate an equivalence relation by
+```math
+\{x,y\}\sim\{p(x),p(y)\}
+```
+whenever both images exist and differ. Write $\Omega$ for the set of classes and $[x,y]$ for a class. A move in either direction is allowed, always keeping the two endpoints distinct. A representative of a class is any one pair in that class, chosen once and for all.
+
+### A splitting criterion
+
+For $S\subseteq\Omega$ say that $S$ is small if there is an uncountable set $A$ with no pair whose class belongs to $S$. In that case **all** vertices can be partitioned into countably many sets avoiding $S$ on pairs. Indeed, for each $x$ choose a map having uncountably many preimages of $x$ in $A$. Such a map exists because all members of $A$ above $x$ enumerate $x$, using only countably many maps. If $x,y$ chose the same map, lift them to distinct points of $A$ by that map. Their class is unchanged. This proves the assertion, and the converse follows by taking an uncountable piece.
+
+Consequently small sets are closed under subsets and finite unions, and $\Omega$ is not small. For the fixed family a witness constant on classes exists **exactly when $\Omega$ can be partitioned into two sets neither of which is small**. A split defines the bit and excludes uncountable homogeneous sets of either bit. The maps give the product coloring by the [map criterion](COMPONENTS.md). Conversely the homogeneous-set argument for a witness rules out smallness of either bit. In particular the unrestricted problem can be asked purely about finding a predecessor enumeration whose small sets fail to decide some subset of its pair classes.
+
+### Rectangles from paths
+
+Every single class is a countable union of complete bipartite graphs, each having all its cross pairs in that class. More generally, for **any** union of classes, saturating any complete bipartite subgraph of this union under the moves yields a countable union of such subgraphs. It suffices to check one step and then take all finite words in the countable alphabet.
+
+For an inverse step take the preimages of the two shores. For a forward step take the images on the domain and discard coincidences. Two possibly overlapping image sets $B,C$ give all the pairs between them with different endpoints. Assign distinct binary sequences to the vertices. Split $B,C$ at each digit in opposite directions, in both orders, giving countably many disjoint-shore rectangles covering exactly those pairs. For a single class start from its representative.
+
+For a witness constant on classes, write $\ell(x,y)$ for the least possible **smaller** endpoint of a pair in $[x,y]$. For each countable $\delta$ and each bit, the pairs of that bit with $\ell(x,y)\lt\delta$ are a countable union of complete bipartite graphs. Start from the stars of that bit centered below $\delta$ and saturate them. Under the open coloring axiom the vertices therefore have a countable partition on each piece of which **every** pair has $\ell(x,y)\ge\delta$. Indeed each bit's relation is open in a separable metric topology obtained by recording shore memberships and distinct real labels. It has no uncountable clique. Apply the axiom twice and intersect the two countable partitions. See the [open coloring axiom statement](https://pi.math.cornell.edu/~justin/Ftp/OCA_c2.pdf#page=1).
+
+### Every choice of representatives carries the two bits
+
+There is a stronger unconditional conclusion than merely having uncountably many classes. Suppose a witness is constant on the classes. Color the chosen representatives in any countable number of colors. For **each** bit $r$ and every uncountable vertex set $X$ there are an uncountable $I\subseteq X$ and pairwise disjoint representatives $e_i$ for $i\in I$ with the following properties.
+
+* The representatives have bit $r$ and the same assigned color.
+* For $i\ne j$ **all four** pairs joining $e_i$ to $e_j$ belong to $[i,j]$.
+
+To prove this, first choose a single map $p$ for uncountably many $i\in X$ such that its fibers over these $i$ are uncountable. Choose a pair $d_i$ of bit $r$ in each fiber. For every $i$ fix a path taking $d_i$ to its representative $e_i$. Thin to uncountably many indices with the same assigned color and the same finite word of moves, and label the endpoints consistently along each path.
+
+For each of the finitely many positions in a path record a digit distinguishing its two endpoints and the bit at that digit on its first endpoint. Thin once more to make these records constant. The first endpoint at a given position on **any** path now differs from the second endpoint at that position on **any other** path. Thus both opposite-coordinate comparisons between paths are legitimate throughout. Their classes at every position equal $[i,j]$, as seen by applying $p$ at the start.
+
+For each endpoint position thin further so its values are either constant or injective as the index varies. This is possible by regularity of $\omega_1$. A constant endpoint would make both opposite-coordinate comparisons have bit $r$, by the within-pair bit at that position. This would make the index set uncountably homogeneous, a contradiction. Hence every endpoint position is injective. Both same-coordinate comparisons now travel along the same paths too, proving disjointness and the assertion about all four classes.
+
+In particular take the representative minimizing the smaller endpoint and then the larger one. Such pairs are terminal and remain minimal even after arbitrary finite detours through larger pairs. In each bit they still contain, in a single assigned color, a countably infinite induced matching in the original graph. Apply the Erdős–Dushnik–Miller relation to the index set as in the [induced matching proof](DIRECTED-OPEN.md). This also shows why a countable family of chain graphs cannot cover even just these representatives for a given bit.
+
+This argument does not supply an enumeration satisfying the splitting criterion or show that all enumerations fail it under a forcing axiom.
