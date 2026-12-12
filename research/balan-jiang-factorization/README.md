@@ -8,7 +8,7 @@
  C_n\ge c\,\frac{n}{(\log n)^3\log\log n}
 ```
 
-for all sufficiently large orders over both fields. The upper and lower bounds are now within a factor of order $`\log n\log\log n`$. [Scope, checks and limitations](paths-audit.md). For these particular matrices a [separate upper bound](paths.md#an-upper-bound-specific-to-these-examples) narrows the gap to a doubly logarithmic factor. The order over all matrices remains open.
+for all sufficiently large orders over both fields. The upper and lower bounds are now within a factor of order $`\log n\log\log n`$. [Scope, checks and limitations](paths-audit.md). A [spectral estimate](bands.md) also gives the cubic logarithm in the denominator whenever the count of positive normalized eigenvalues up to $u$ is at most $K n\sqrt u$ for fixed $K$. For these particular matrices a [separate upper bound](paths.md#an-upper-bound-specific-to-these-examples) narrows the gap to a doubly logarithmic factor. The order over all matrices remains open.
 
 **Written argument, 11 December 2026.** The worst cost ratio has exponent one, yet it is sublinear. Over both the real and complex fields, for every $`\varepsilon>0`$ and all sufficiently large $n$,
 
