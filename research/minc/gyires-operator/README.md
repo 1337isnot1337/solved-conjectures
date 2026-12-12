@@ -167,3 +167,5 @@ For $`0\lt w\le1/15`$ take $`z=\sqrt w\,g_1`$, so $`s`$ has exponential law of m
 ```
 
 The right side before the last comparison increases up to $`1/15`$ by differentiation. At that endpoint use $`e^{14}\gt(27/10)^{14}\gt10^6`$. The case $`w=0`$ is immediate.
+
+See also the [obstruction to choosing a column by minimum Fischer norm](minimum-norm.md). It occurs even within the operator range proved here.
