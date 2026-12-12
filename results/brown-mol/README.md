@@ -2,6 +2,12 @@
 
 Proposed full disproof of the translated-annulus conjecture for subtree roots. The construction gives an infinite family of trees of diameter four with roots strictly inside the conjectured forbidden disk.
 
+**Sharp threshold in this family.** The [written supplement](THRESHOLD.md)
+shows that a forbidden root occurs exactly for branch counts of 41 or more.
+The first tree has 206 vertices. The [exact checker](threshold.py) and
+[regression tests](test_threshold.py) support the boundary estimates.
+The threshold has no Lean formalization here.
+
 ## Files
 
 - [Complete proof](PROOF.md): the tree construction, local analytic zero argument, and a separate exact finite certificate.
