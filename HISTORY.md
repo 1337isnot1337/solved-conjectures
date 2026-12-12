@@ -1,5 +1,9 @@
 # History
 
+## 11 December 2026 — Sharp threshold for the Brown–Mol family
+
+The [written supplement](results/brown-mol/THRESHOLD.md) proves that exactly the members with at least 41 branches violate the inner bound. The result uses exact rational boundary estimates. The catalogue count and Lean scope are unchanged.
+
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.

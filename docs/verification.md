@@ -1040,7 +1040,7 @@ The [analytic proof](../results/coulangeon-lazzarini-two-shells/PROOF.md) uses p
 
 ## Analytic disproofs with supplementary exact checks
 
-The [Brown–Mol disproof](../results/brown-mol/PROOF.md) establishes an infinite tree counterfamily by an analytic local zero argument. Its checker verifies exact polynomial identities, independently enumerates the connected vertex sets of three small trees, and proves a separate Rouché certificate for a 1001-vertex example. The finite checks are not the basis for the infinite-family conclusion.
+The [Brown–Mol disproof](../results/brown-mol/PROOF.md) establishes an infinite tree counterfamily by an analytic local zero argument. Its checker verifies exact polynomial identities, independently enumerates the connected vertex sets of three small trees, and proves a separate Rouché certificate for a 1001-vertex example. The original infinite-family conclusion is analytic. Its [sharp threshold supplement](../results/brown-mol/THRESHOLD.md) uses an argument-principle proof and exact Bernstein bounds on 100 closed cells.
 
 The [Kovalev disproof](../results/kovalev-hardy-duality/PROOF.md) uses a supporting functional and analytic expectation bounds for every matrix order in its counterfamily. Its two independently written checkers verify the fixed rational comparisons in the proof, including the positive gap above the conjectured constant. They do not approximate Gaussian integrals or perform a finite-dimensional matrix search.
 
@@ -1048,11 +1048,13 @@ Lean proves the pointwise transfer inequality, the dimension threshold, the four
 
 ```bash
 python3 results/brown-mol/check.py
+python3 -I -B results/brown-mol/threshold.py
+python3 -I -B results/brown-mol/test_threshold.py
 python3 results/kovalev-hardy-duality/verify.py
 python3 results/kovalev-hardy-duality/review_constants.py
 ```
 
-All three scripts use only the Python standard library and exact integer or rational arithmetic. The packages contain independent mathematical reviews, root reviews, exact source statements, and current prior-resolution audits. No Lean formalization is claimed for either package.
+These scripts use only the Python standard library and exact integer or rational arithmetic. See the [Lean status table](lean-status.md) for the scope of each formalization.
 
 ## Computer-assisted proof of Roos–Seiringer's conjecture
 
