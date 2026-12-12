@@ -12,9 +12,9 @@ For a power function on $`N=2^n`$ elements, the multiplicity at every point off 
 
 positions. The [two-square argument](ALL-POWERS.md) uses three Walsh sums related by multiplication and squaring. It does not assume the known families exhaust the APN powers.
 
-### A linked question on the vertical axis
+### An exact count on the vertical axis
 
-The [twisted moment criterion](MOMENT.md) treats the stronger [Kaleyski conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/1906). For the Dobbertin powers it reduces the exact count to a calculation over the smaller field. The finite checks reach binary dimension 50. The criterion leaves a general character identity open.
+For every Dobbertin power in even dimension $`n`$, put $`G=(-1)^{n/2+1}2^{n/2}`$. At $`(0,b)`$ with $`b\ne0`$ the multiplicity is $`(2^n-2+2G)/6`$ on cubes and $`(2^n-2-G)/6`$ on noncubes. A [twisted moment criterion](MOMENT.md) and its [evaluation](TRANSFER.md) complete the vertical equality for the six classical APN power families. [Kaleyski's conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/1906) for arbitrary even-dimensional APN powers remains open here. This [supplement](AXIS-AUDIT.md) is a written proof with author checks only.
 
 ## A sharp leading term for Dobbertin
 

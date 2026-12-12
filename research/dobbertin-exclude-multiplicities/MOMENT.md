@@ -1,6 +1,6 @@
 # The vertical count as a twisted third moment
 
-**Partial result for [Kaleyski, Conjecture 21](https://github.com/1337isnot1337/solved-conjectures/issues/1906).** The [power theorem](ALL-POWERS.md) proves positivity on the exceptional vertical cube orbit. The stronger question asks for the **exact** value on this orbit. The conjecture is [attributed to Kaleyski](https://doi.org/10.1007/s12095-019-00366-6) and [restated after Mihaila–Thornburgh, Proposition 5.3](https://arxiv.org/pdf/2509.02280#page=22). We obtain an equivalence for every APN power in even binary dimension. For the Dobbertin family this reduces to a convolution calculation over the field of one fifth the binary dimension.
+**Partial result for [Kaleyski, Conjecture 21](https://github.com/1337isnot1337/solved-conjectures/issues/1906).** The [power theorem](ALL-POWERS.md) proves positivity on the exceptional vertical cube orbit. The stronger question asks for the **exact** value on this orbit. The conjecture is [attributed to Kaleyski](https://doi.org/10.1007/s12095-019-00366-6) and [restated after Mihaila–Thornburgh, Proposition 5.3](https://arxiv.org/pdf/2509.02280#page=22). We obtain an equivalence for every APN power in even binary dimension. For the Dobbertin family the [transfer and evaluation](TRANSFER.md) prove the required identity in all even dimensions of the family.
 
 ## The moment criterion
 
@@ -39,6 +39,12 @@ For $`b=0`$, $`W(a,0)=G(\eta(a)+\overline\eta(a))`$ and the contribution is $`3(
 ```
 
 The required value of $`S`$ is $`G`$, proving the criterion.
+
+## Comparison with the other classical families
+
+If every nonzero component of the APN power is plateaued, the criterion follows at once. For fixed $`a\ne0`$ every nonzero Walsh value has the same modulus as $`W(a,0)`$, which is nonzero. Thus $`W(a)^3-3QW(a)`$ equals $`QW(a)`$ on cubes and $`-2QW(a)`$ on noncubes. The sums of $`W(a)`$ on the two noncube classes agree by squaring. As $`\eta`$ takes conjugate cube-root values there, the weighted sum in the criterion is $`Q\sum_{a\ne0}W(a)=Q^2`$, by orthogonality.
+
+This covers the Gold powers by quadraticity and the Kasami powers by [Yoshiara's plateaudness theorem](https://doi.org/10.1016/j.ffa.2017.05.004). Combined with the [Dobbertin calculation](TRANSFER.md) and the known odd-dimensional case, the equality holds for the six classical families in [Kölsch, Table 1](https://arxiv.org/pdf/2611.18907v1#page=2). We refer to the power representatives in that table. A general affine equivalence of graphs need not preserve a specified vertical point.
 
 ## Removing a fifth-degree extension
 
@@ -123,7 +129,7 @@ Hence multiplying the coefficient at $`[s,b]`$ by $`\gamma(s)`$ converts our alg
 
 ## Exact checks
 
-The [integer computation](moment_check.py) checks the boxed identity for $`q=4,16,64,256,1024`$. This proves the exact count for the Dobbertin powers in binary dimensions 10, 20, 30, 40 and 50, using the stated Walsh theorem. The first three agree with a separate direct count using the two-input formula. The computation gives no conclusion for larger even values of $`m`$.
+The [integer computation](moment_check.py) checks the boxed identity for $`q=4,16,64,256,1024`$. These correspond to binary dimensions 10, 20, 30, 40 and 50. They serve as finite cross-checks on the [written proof](TRANSFER.md).
 
 ```sh
 python3 -I -B moment_check.py
@@ -162,4 +168,4 @@ The last character sum is $`Gg/q=q^2`$, again by additive orthogonality and the 
 
 ## Status
 
-The source and prior-work search is logged in [issue 1906](https://github.com/1337isnot1337/solved-conjectures/issues/1906) and the [original extension claim](https://github.com/1337isnot1337/solved-conjectures/issues/1722#issuecomment-7653849315). The statement of the numbered conjecture follows the cited later restatement because the original full text was access restricted. The repeat check covered the Walsh-spectrum paper, the exact vertical count, the cubic twist and trace–norm moments. This is a reduction with bounded verification. A proof of the boxed identity for arbitrary even $`m`$, and the general even-dimensional question beyond this family, remain open here. Written by OpenAI Codex in Cinna Davis's project. Author checks only, without independent review or Lean.
+The [source and verification record](AXIS-AUDIT.md) distinguishes the result for the classical power families from the unrestricted even-dimensional question. The latter remains open here.
