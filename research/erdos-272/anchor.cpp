@@ -138,10 +138,10 @@ bool hit(int d) {
 
 // n >= 600. Compute a lower bound on the quadratic coefficient and
 // an upper bound on the linear cost, both in units of 10^-6.
-bool enough(const vector<int>& selected) {
+bool enough(const vector<int>& selected, int cutoff = 600, bool core = false) {
     constexpr Long scale = 1000000;
     auto up = [](Long a, Long b) { return (a+b-1)/b; };
-    Long quad = 0, linear = up(2*scale, D) - 3*scale/2;
+    Long quad = 0, linear = core ? 0 : up(2*scale, D) - 3*scale/2;
     for (int x : selected) {
         quad += scale / (x*x);
         linear += 5 * up(scale, x);
@@ -156,7 +156,7 @@ bool enough(const vector<int>& selected) {
         quad -= up(scale, 2*d*d);
         linear += up(scale, d);
     }
-    return quad >= 0 && 600*quad >= linear;
+    return quad >= 0 && cutoff*quad >= linear;
 }
 
 void process() {
@@ -454,8 +454,10 @@ void verify() {
 }
 } // namespace side
 
+#ifndef ERDOS272_ANCHOR_LIBRARY
 int main() {
     sparse::verify();
     straddle::verify();
     side::verify();
 }
+#endif
