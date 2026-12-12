@@ -1,6 +1,14 @@
 # Erdős’s primitive sequence problem
 
-Erdős asks which increasing sequences of positive exponents $`E=\{n_1,n_2,\ldots\}`$ admit a primitive set $A$ and a constant $c>0$ with $A(2^n)\ge c2^n$ for every $n\in E$. Here $A(x)$ counts positive integers in $A$ up to $x$, and two distinct members of a primitive set cannot divide one another. This is the prescribed-scale part of [Erdős Problem 892](https://www.erdosproblems.com/892), stated on [p. 101 of Erdős’s 1980 survey](https://www.renyi.hu/~p_erdos/1980-03.pdf). The unrestricted characterization and the separate gcd-free domination question remain open. [Research issue 821](https://github.com/1337isnot1337/solved-conjectures/issues/821)
+Erdős asks which increasing sequences of positive exponents $`E=\{n_1,n_2,\ldots\}`$ admit a primitive set $A$ and a constant $c>0$ with $A(2^n)\ge c2^n$ for every $n\in E$. Here $A(x)$ counts positive integers in $A$ up to $x$, and two distinct members of a primitive set cannot divide one another. This is the prescribed-scale part of [Erdős Problem 892](https://www.erdosproblems.com/892), stated on [p. 101 of Erdős’s 1980 survey](https://www.renyi.hu/~p_erdos/1980-03.pdf). The [transport criterion](transport.md) reduces the prescribed-scale question to a uniform bound in finite linear programs. The more general domination question allows the required relative densities to vanish. The separate gcd hypothesis has [a public solution by Shubham Phal](https://github.com/shubhamphal/erdos-892). [Research issue 821](https://github.com/1337isnot1337/solved-conjectures/issues/821)
+
+## A criterion for all prescribed peaks
+
+Consider every finite mixture of uniform samples from the prescribed initial intervals. Couple two samples of that same law with arbitrary dependence. The [proof](transport.md) shows that one primitive set meets every density requirement exactly when the probability that the second is a proper multiple of the first stays uniformly below one. The test consists of finite linear programs with a uniform gap. A prime-division argument and a rank coloring convert the fractional bound to a single set at the original cutoffs.
+
+**Prior criterion.** The [3 December proposal by CGandGameEngineLearner](https://github.com/CGandGameEngineLearner/goldbach-proofs/issues/7834) already gives an exact counting test by inclusion–exclusion on all forbidden pairs and compactness. The [associated PR](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/7835) concerns both characterizations. The result here replaces the simultaneous integer quotas by a fractional transport problem of polynomial size in the largest cutoff. The new implication is that fractional feasibility suffices after a uniform loss in density. We make no claim to the first finite criterion or to resolving the general domination problem.
+
+[Exact finite checks](check_transport.py) compare matching and enumeration in 858 instances and check the averaging and marking steps in finite examples. These checks do not establish the infinite theorem. This is a written proof without independent review or Lean verification.
 
 ## A sufficient condition for prescribed peaks
 
