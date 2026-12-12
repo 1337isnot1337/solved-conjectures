@@ -1,0 +1,11 @@
+**Short-equation transfer, 12 December UTC.** I have a proof of stronger sufficient parity-check cutoffs in the setting of [Wu–Peng, Theorem 4.1](https://doi.org/10.5281/zenodo.25063292). This remains a reduction, with the general conjecture open.
+
+Take the relation code $K$ of two bases of order $n$ and a subspace $U$ of dimension $u$. Write $d$ for the least weight of a relation outside $U$. For arbitrary forbidden values let $Z(U)$ be the probability of avoiding them in $U^\perp$ normalized by $(1-1/q)^{2n}$. Character expansion shows that the absolute change upon restoring all the checks is bounded by the sum of $(q-1)^{-w}$ over the missing words of weight $w$. I obtain the following upper bound for every $h>1$.
+
+```math
+ \min\{4^n q^{1-d},\ h^{-d}(1+h^2/(q-1))^n\}.
+```
+
+For the first estimate, retain each position with probability $1/(q-1)$ independently. If the supported subcode contains a missing word, some systematic basis row is missing. Thus the subcode dimension is at most the retained length minus $d-1$. Take expectations. For the second use Cauchy–Schwarz on the two block projections, which are both bijections on $K$. The Alon–Füredi bound on information coordinates gives $Z(U)\ge(q/(q-1)^{1+1/(q-2)})^u$ if positive.
+
+For $U$ spanned by the short checks, this gives sufficient maximum weights of $0.383n$, $0.314n$ and $0.297n$ rounded down at 23, 29 and 31 respectively. There are also cutoffs at 7, 11, 13, 17 and 19, and a rank-dependent result at five. I am checking the constants and finite examples. This does not prove that the shorter systems always admit solutions.

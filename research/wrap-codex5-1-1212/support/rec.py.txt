@@ -1,0 +1,60 @@
+import os, json, re, sys, subprocess, pathlib, datetime, collections
+d=pathlib.Path(os.environ['d'])
+def get(f): return json.loads((d/(f+'.json')).read_text())
+def save(f,obj): (d/(f+'.json')).write_text(json.dumps(obj,ensure_ascii=False))
+def git(*args):return subprocess.check_output(['git',*args],text=True,errors='replace')
+def api(url):return json.loads(subprocess.check_output(['gh','api',url],text=True))
+op=get('open'); prs=get('prs')
+base=os.environ['PRIOR_COMMENTS_PATH']
+cc={x['id']:dict(x,n=int(n)) for n,v in json.load(open(base)).items() for x in v}
+cc.update({x['id']:x for x in get('delta')})
+cs=collections.defaultdict(list)
+for v in cc.values():cs[v['n']].append(v)
+missing=[]
+for x in op:
+ n=x['number']
+ if len(cs[n])<x['comments']: missing.append((n,x['comments'],len(cs[n])))
+print('issues',len(op)-len(prs),'PRs',collections.Counter(x['base']['ref'] for x in prs),'listed',sum(x['comments'] for x in op),'gaps',len(missing),missing[:12],flush=True)
+if len(missing)<30:
+ for n,c,l in missing:
+  try: cs[n]=[dict(y,n=n) for i in range(1,2+c//100) for y in api(f'repos/{{owner}}/{{repo}}/issues/{n}/comments?per_page=100&page={i}')]
+  except Exception as e: print(e)
+save('com',cs)
+print('current comments',sum(len(cs[x['number']]) for x in op),'remaining gaps',[(x['number'],x['comments'],len(cs[x['number']])) for x in op if x['comments']>len(cs[x['number']])])
+for t in ('open','closed'):
+ if not (d/(t+'.json')).exists() or (d/(t+'.json')).stat().st_size==0:continue
+ with (d/(t+'-scan')).open('w') as out:
+  for i in get(t):
+   n=i['number']; ss=cs[n]; a=[i['body'] or '']+[x['body'] or '' for x in ss]; title=i['title']
+   hits=[x[:250] for x in a if re.search(r'(?i)bl[aá]zsik|2406[.]12118|114810|one.intersection|1.intersection graph',x+title)]
+   if hits: print(t,n,title,len(hits),hits[-1][:120])
+   if ss: status=' | '.join(x[:240].replace('\n',' ') for x in a[-2:])
+   else: status=a[0][:125].replace('\n',' ')
+   signals=[j for j,s in enumerate(a) if re.search(r'(?i)(complete (?:proof|solution|resolution)|full (?:resolution|solution)|claim (?:released|withdrawn)|prior (?:proof|resolution)|published on|now on main|published in|already settled|ready for (?:publication|promotion))',s)]
+   print(n,'PR' if i.get('pull_request') else 'I',title,ss[-1]['created_at'] if ss else '--',len(signals),status,sep='\t',file=out)
+base,tip=(d/'refs').read_text().splitlines()
+main=git('ls-tree','-d','--name-only',base+':results').splitlines()
+paths=[x for x in git('ls-tree','-r','--name-only',tip,'--','research/').splitlines() if x.endswith('.md')]
+def read_blobs():
+ proc=subprocess.Popen(['git','cat-file','--batch'],stdin=subprocess.PIPE,stdout=subprocess.PIPE)
+ for path in paths:
+  proc.stdin.write((tip+':'+path+'\n').encode());proc.stdin.flush()
+  line=proc.stdout.readline().decode()
+  length=int(line.split()[-1])
+  data=proc.stdout.read(length)
+  assert len(data)==length and proc.stdout.read(1)==b'\n'
+  yield path,data.decode(errors='replace')
+ proc.stdin.close()
+ assert proc.wait()==0
+rs=collections.defaultdict(list); cnt=0
+for p,t in read_blobs():
+ hits=[l[:190] for l in t.splitlines() if re.search(r'(?i)\b(full (?:proof|solution|resolution)|complete (?:proof|resolution|solution)|independent (?:audit|review)|resolves |settles |prior resolution|already (?:proved|settled|resolved)|publish(?:ed|able)|withdrawn|unconditional disproof)\b',l)]
+ rs[p.split('/')[1]].append((p,len(t),t[:140].strip(),hits[:5]));cnt+=len(hits)
+save('docs',rs)
+print('markdown',len(paths),'research dirs',len(rs),'signals',cnt,'audit/review',sum(any(re.search('audit|review',a[0],re.I) for a in v) for v in rs.values()),'catalogue',len(main))
+with (d/'hot').open('w') as o:
+ for p,v in rs.items():
+  if p in main:continue
+  for f,l,t,hs in v:
+   hits=[u for u in hs if re.search(r'(?i)(resolves|settles|full resolution|complete (?:resolution|solution)|ready for promotion|independent review.*pass)',u) and not re.search(r'(?i)\b(no|not|partial|would|whether|only|if|this does|nothing|earlier|known|before|without)\b',u)]
+   if hits:print(f,hits[0],file=o)

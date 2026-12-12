@@ -1,0 +1,7 @@
+import sys,subprocess
+from pathlib import Path
+sys.path.insert(0,'scripts')
+from check_lean_docs import check_document, ROOT
+paths=[Path(i) for i in sys.argv[1:]] or [Path(p) for p in subprocess.check_output(['git','diff','--name-only','HEAD^','HEAD','--','*.md'],text=True).splitlines() if Path(p).is_file()]
+errors=[f'{p}:{n}: {t}' for p in paths for n,t in check_document(ROOT,p,p.read_text())]
+print('Checked',len(paths),'files. Errors',len(errors));print(*errors,sep='\n');sys.exit(bool(errors))
