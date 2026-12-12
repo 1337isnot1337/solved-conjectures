@@ -1,14 +1,13 @@
 # History
 
-## 12 December 2026 — Hart–Rowley’s involution class conjecture in type B
+## 12 December 2026 — Hart–Rowley’s involution length profile conjectures
 
-The [proposed argument](results/hart-rowley-type-b/) covers every class of
-involutions in the signed permutation groups. Exact moment polynomials
-and Fourier estimates control the three deletion branches. The
-[verification guide](results/hart-rowley-type-b/VERIFICATION.md) records the
-type A dependency, essential computations and absence of independent
-review or Lean verification. The odd-length aggregate is a separate
-question.
+The [class argument](results/hart-rowley-involution-lengths/PROOF.md) proposes a proof of
+Conjecture 6.2(i), with the [type A dependency and computational checks](results/hart-rowley-involution-lengths/VERIFICATION.md)
+recorded separately. A [counterexample of order 96](results/hart-rowley-involution-lengths/ODD.md)
+disproves 6.2(ii). The classification through rank five includes
+[direct orbit checks](results/hart-rowley-involution-lengths/ODD-AUDIT.md). Both arguments
+lack independent review and Lean verification.
 
 ## 11 December 2026 — Exact forbidden subset sums
 

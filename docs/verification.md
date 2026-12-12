@@ -54,11 +54,15 @@ python3 scripts/verify_lean_target.py \
   --require BressoudGoulden.family_coeff_symm \
   --out /tmp/bressoud-goulden-unimodality-check
 
-## Hart–Rowley’s involution class conjecture in type B
+## Hart–Rowley’s involution length profile conjectures
 
-The [proof](../results/hart-rowley-type-b/PROOF.md) uses finite polynomial checks,
+The [disproof of (ii)](../results/hart-rowley-involution-lengths/ODD.md) is elementary.
+The [odd profile checker](../results/hart-rowley-involution-lengths/ODD-AUDIT.md) uses the Python
+standard library to enumerate the small groups and verify the tables.
+
+For (i), the [proof](../results/hart-rowley-involution-lengths/PROOF.md) uses finite polynomial checks,
 exact interpolation and interval bounds. See the
-[verification guide](../results/hart-rowley-type-b/VERIFICATION.md) for the hypotheses,
+[verification guide](../results/hart-rowley-involution-lengths/VERIFICATION.md) for the hypotheses,
 expected counts and checks of the type A dependency. Use an x86-64
 environment with Python 3.12, a C++20 compiler and GMP with its C++
 development files. Keep assertions enabled and use strict binary64
@@ -67,7 +71,8 @@ operations. The moment calculation needs several GiB of memory.
 ```bash
 (
   set -e
-  cd results/hart-rowley-type-b
+  cd results/hart-rowley-involution-lengths
+  python3 check_odd.py
   python3 -m pip install python-flint==0.9.0 sympy==1.14.0
   python3 check_profiles.py
   python3 check_finite.py

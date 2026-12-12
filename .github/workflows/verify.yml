@@ -335,9 +335,10 @@ jobs:
           python3 results/heim-neuhauser-ordinary-darcais-root/heim-neuhauser-ordinary-small.py
           g++ -O3 -Wall -Wextra results/heim-neuhauser-ordinary-darcais-root/heim-neuhauser-ordinary-finite.cpp -lgmpxx -lgmp -o /tmp/ordinary-darcais-check
           /tmp/ordinary-darcais-check
-      - name: Check the Hart–Rowley type B involution class certificates
-        working-directory: results/hart-rowley-type-b
+      - name: Check the Hart–Rowley class certificates and odd profiles
+        working-directory: results/hart-rowley-involution-lengths
         run: |
+          python3 check_odd.py
           python3 -m pip install python-flint==0.9.0 sympy==1.14.0
           python3 check_profiles.py
           python3 check_finite.py
