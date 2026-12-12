@@ -10,4 +10,6 @@ For every interval of roots from $N$ to $N+H$, with $1\le H\le N$, the [uniform 
 
 For roots selected by a periodic residue mask of density $\alpha$ and modulus at most $N^{1/2-\varepsilon}$, the [periodic-mask bound](periodic-masks.md) gives at least a constant times $\alpha^4N^2\log N$ collisions on four distinct roots in $[N,2N]$. Its [finite check](check_periodic.py) exhausts all masks at twelve small moduli. Arbitrary sparse subsets of the retained roots remain outside this bound.
 
+The [long-run estimates](runs.md) allow different runs at unrelated starting positions. At step $`q`$, runs of length at least $`L\ge N^\varepsilon`$ occupy at most $`O(Nq/(L\varphi(q)))`$ terms of any square-Sidon selection in $`[1,N]`$. If these runs cover a fraction $`\alpha\ge L^{-1/2+\delta}`$ of the ambient range for fixed $`0\lt\delta\lt1/2`$, a [rational rotation argument](rotations.md) counts at least $`c_{\varepsilon,\delta}\alpha^4N^2\log L`$ four-root collisions. This includes periodic selections of near-linear size even at periods above the square root. [Scope, sources and arithmetic checks](rotation-checks.md).
+
 The [source search](prior-art.md) records the relevant previous bounds and the claim checks.
