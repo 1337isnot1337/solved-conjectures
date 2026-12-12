@@ -88,6 +88,7 @@ EXTERNAL_CREDIT = {
 UNRANKED_SUPPLEMENTS = {
     "chow-conjecture",
     "quadratic-apn-mask-bound",
+    "chen-diameter-conjecture",
     # Kept as later derivations after a confirmed earlier public resolution.
     "alexandersson-fuss-catalan",
     "benfield-lippard-waring-gap-parity",
@@ -176,6 +177,7 @@ SOURCE_TITLES = {
     "docs/formalization.md": "Lean formalization guide",
 }
 STATUS_LABEL_SLUGS = {
+    "Davies–Kang occupancy conjecture": "davies-kang-occupancy",
     "Triangle-free correspondence packing conjecture": "triangle-free-correspondence-packing",
     "Clique-free correspondence packing conjecture": "clique-free-correspondence-packing",
     "Burr–Erdős–Graham–Li conjecture on powers": "erdos-124-powers",
@@ -358,6 +360,7 @@ STATUS_LABEL_SLUGS = {
     "Hartke–Stolee–West–Yancey matching-excess conjecture": "hartke-stolee-west-yancey-matching-excess",
     "Chappelon–Ramírez Alfonsín–Stamate’s leaf-type conjecture": "chappelon-ramirez-stamate-leaf-type",
     "Prescribed dice tournaments and recurring ties": "jeffries-dice-tournaments",
+    "Arista–Rivero's uniqueness conjecture": "arista-rivero-uniqueness",
     "Feldheim–Feldheim’s weighted tail conjecture": "feldheim-weighted-tail",
     "Alon–Pham’s all-density question for random sumsets": "random-sumset-progressions",
     "Johnson’s question on blocks in nearly Sidon sumsets": "johnson-nearly-sidon-blocks",
@@ -399,6 +402,7 @@ STATUS_LABEL_SLUGS = {
     "Ma–Tang’s random subset-sum threshold conjecture": "ma-tang-random-subset-sums",
     "Johansen–Helleseth–Kholosha exponential-sum conjectures": "johansen-helleseth-kholosha",
     "Féray’s conjugate-power word-measure conjectures": "feray-conjugate-power-word",
+    "Chen’s diameter bound for neighbor counts": "chen-diameter-conjecture",
     "Xu–Zhou’s diameter–Laplacian conjecture": "xu-zhou-laplacian-diameter",
     "Han’s simultaneous spherical-harmonic saturation question": "han-spherical-harmonic-saturation",
     "Steinerberger’s small-average eigenfunction norm question": "steinerberger-small-average-eigenfunction-norms",
@@ -480,6 +484,7 @@ STATUS_LABEL_SLUGS = {
     "Ekhad–Zeilberger’s most unfair bet conjecture": "ekhad-zeilberger-unfair-bet",
     "Kauers–Koutschan recurrence conjecture": "kauers-koutschan-recurrence",
     "Kovalev's conjecture": "kovalev-hardy-duality",
+    "Rivero's tail-equivalence conjecture": "rivero-tail-equivalence",
     "Roos–Seiringer's conjecture": "roos-seiringer-kernel",
     "Pereira–Plosker's trumping conjecture at a boundary zero": "pereira-plosker-trumping",
     "Dospolova–Germanskov–Zaporozhets's conjecture": "dospolova-germanskov-zaporozhets",

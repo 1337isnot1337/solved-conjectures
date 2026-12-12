@@ -6,7 +6,7 @@
 
 ## 12 December 2026 — Proofs, counterexamples and partial results
 
-The [December 12 record](docs/history-2026-12-12.md) includes the [fast Johnson–Lindenstrauss embedding](results/fast-johnson-lindenstrauss/), the [triangle-free correspondence packing theorem](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/). [Partials](CONTENTS.md#partial-results-on-open-problems) include induced cycles and Erdős 301 and 425.
+The [December 12 research record](docs/history-2026-12-12.md) includes the Chen diameter supplement, [two results on exponential functionals](docs/history-2026-12-12.md#exponential-functionals), the [fast Johnson–Lindenstrauss embedding](results/fast-johnson-lindenstrauss/), [hard-core occupancy](results/davies-kang-occupancy/), [triangle-free packing](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/). See [partial results](CONTENTS.md#partial-results-on-open-problems), including Erdős 312.
 
 ## 12 December 2026 — Tree chromatic Ramsey numbers
 
@@ -38,7 +38,7 @@ Added [partial results on the two triplicate-function conjectures](results/quadr
 
 ## 11–12 December 2026 — Catalogue additions
 
-The [publication record for 11–12 December](docs/history-2026-12-11-12.md) links the proofs, counterexamples, source records and verification details for the new catalogue entries.
+[11–12 December](docs/history-2026-12-11-12.md) · [Erdős 301 and 425, induced cycles](docs/history-2026-12-12.md)
 
 ## 12 December 2026 — Schur positivity for border-strip tableaux
 
