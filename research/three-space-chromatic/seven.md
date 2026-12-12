@@ -6,7 +6,7 @@ We prove this by ruling out the octahedral alternative of [the six-support theor
 
 The new argument is local to a thin shell about a putative octahedral point. Its six labels have restrictions on which side of the sphere they can occupy. Where the masses on the two sides balance, we can discard the labels from one side. This leaves a cover of multiplicity at most two except at a few points. We bound the number of those points by twelve and show that twelve cannot suffice.
 
-This is a necessary condition for a nine-class covering. The [ten-colour question](https://github.com/1337isnot1337/solved-conjectures/issues/1688) remains open. The proof uses the hypotheses on the whole space even when the conclusion is stated for one cube.
+This is a necessary condition for a nine-class covering. The [proof of the lower bound of ten](ten.md) uses the exclusion of the octahedral configuration below. The proof uses the hypotheses on the whole space even when the conclusion is stated for one cube.
 
 ## 1. Geometry of the octahedral alternative
 

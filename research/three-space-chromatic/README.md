@@ -1,13 +1,23 @@
 # Unit-distance colourings in three and four dimensions
 
-**Three-space research candidate.** A [new draft](ten.md) proposes the unrestricted lower bound of ten. Its author audit is in progress. The status below describes the earlier results pending that audit.
+Every colouring of Euclidean three-space separating points at distance one uses at least **ten colours**. In four-space it uses at least **thirteen colours**. Both lower bounds apply to arbitrary colourings. Both are **partial results** on the respective Hadwiger–Nelson problems. The exact chromatic numbers remain open.
 
-**Four-space.** Every colouring of Euclidean four-space separating points at distance one uses at least **thirteen** colours. The [proof](four-space.md) applies to arbitrary colourings. It first excludes five measurable colours on a sphere of radius $`\sqrt3/2`$. Two reflections put a forbidden chord between points of the same forced colour. The two palette reductions of [Pokutta](https://lemmata.iol.berlin/three-space-color-bounds) then give nine measurable colours as a lower bound on the unit three-sphere and thirteen ordinary colours as a lower bound in four-space. [Issue 1701](https://github.com/1337isnot1337/solved-conjectures/issues/1701) · [Sources and author review](four-sources.md) · [Finite checks](check_four_space.py).
+## Three dimensions
 
-**Three-space.** Five independent Borel sets cannot cover almost all of the unit two-sphere in three-space, with chord length one forbidden. The [proof](sphere.md) builds on [Pelleriti's nine-colour theorem](https://lemmata.iol.berlin/three-space-nine). Common neighbours of two poles rule out accumulation of cyclic interfaces. At a pentagonal interface five signs would have to change at least twice on average in one angular step. The actual average is strictly less than two. [Issue 1688](https://github.com/1337isnot1337/solved-conjectures/issues/1688) · [Sources and author review](sources.md) · [Finite checks](verify.py).
+[Proof of the lower bound of ten](ten.md) · [Sources and author audit](ten-sources.md) · [Finite checks](check_ten.py) · [Issue 1688](https://github.com/1337isnot1337/solved-conjectures/issues/1688)
 
-The [area gap and overlap bounds](consequences.md) are uniform for the five-colour area question near unit radius and rule out tetrahedral boundaries of persistent triples in a nine-class spatial palette. The [projection argument](projections.md) restricts connected pieces in rescaling limits. In a putative nine-class spatial covering, [at least seven essential supports meet in each closed unit cube](seven.md). The [six-support reduction](closures.md) produces an octahedral alternative. A cover of a separating set in a spherical shell rules it out. [Finite checks](check_closures.py).
+The proof starts with a hypothetical nine-class covering up to volume zero. The set of points where a two-dimensional obstruction can persist is totally disconnected. To localize the obstruction, record the degrees of sphere maps modulo two, separating a colour into parts by unit spheres about density points. Locally, at most two critical points can share the same record for a colour. This forces an isolated obstruction. A cover of a separating set in a thin spherical shell rules it out.
 
-Both results are **partial** for the respective Hadwiger–Nelson problems. The unrestricted ten-colour lower bound in three-space and the exact chromatic numbers in both dimensions are open. The six-colour lower bounds for the two-spheres use measurability.
+The supporting arguments are arranged in the following order.
 
-**Verification.** No Lean formalization of the new arguments. The written proofs and finite checks have author review only, with no independent mathematical review or external refereeing.
+1. [The unit two-sphere needs six measurable colours](sphere.md). Two poles rule out accumulation of cyclic interfaces. At a pentagonal interface the signs would have to change too often in one angular step. [Sphere sources](sources.md) · [Checks](verify.py).
+2. [Area gap and spatial overlap](consequences.md). The [projection argument](projections.md) explains the regularity of plane integrals used in the localization.
+3. [Closure and degree arguments](closures.md) for regions with at most six supports. The [separating shell](seven.md) rules out the octahedral case. [Checks](check_closures.py).
+
+## Four dimensions
+
+[Proof of the lower bound of thirteen](four-space.md) · [Sources and author audit](four-sources.md) · [Finite checks](check_four_space.py) · [Issue 1701](https://github.com/1337isnot1337/solved-conjectures/issues/1701)
+
+The proof excludes five measurable colours on the two-sphere of radius $`\sqrt3/2`$. Two reflections put a forbidden chord between points of the same forced colour. The comparison inequalities of [Pokutta](https://lemmata.iol.berlin/three-space-color-bounds) then give a lower bound of nine measurable colours on the unit three-sphere and thirteen colours in four-space.
+
+**Verification.** The two-sphere results use measurability. The new written proofs and finite checks have author review only, with no independent mathematical review, external refereeing or Lean verification.

@@ -4,7 +4,7 @@
 
 ## Exact questions
 
-The ordinary three-dimensional Hadwiger–Nelson problem asks for the chromatic number of the graph on Euclidean three-space with edges at distance one. We are working on the open lower bound of ten. The intermediate theorem here excludes five measurable colours on the **surface** of the sphere of radius one in three-space, with the same forbidden chord length. This does not exclude five arbitrary colours on that surface. It improves a premise in the spatial reduction, but by itself gives nine, which was already known.
+The ordinary three-dimensional Hadwiger–Nelson problem asks for the chromatic number of the graph on Euclidean three-space with edges at distance one. The [spatial argument](ten.md) gives a lower bound of ten. The intermediate theorem here excludes five measurable colours on the **surface** of the sphere of radius one in three-space, with the same forbidden chord length. This does not exclude five arbitrary colours on that surface. It improves a premise in the spatial reduction, but by itself gives nine, which was already known.
 
 [Greg Malen, Theorem 1.1](https://arxiv.org/abs/1412.2091) gives a lower bound of five measurable colours at this radius. The step angle has cosine $`1/3`$. [Voronov](https://arxiv.org/abs/2203.08666) treats three colours. [Cherkashin and Voronov](https://arxiv.org/abs/2611.38307) obtain four in ambient dimension three and sharp values for small radii. [Five-chromatic distance graphs at selected radii](https://arxiv.org/abs/2106.11824), the [icosahedral-radius constructions](https://doi.org/10.5281/zenodo.23241818) and [eight-colour upper certificates](https://doi.org/10.5281/zenodo.24098036) are distinct from this lower bound.
 
