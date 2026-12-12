@@ -12,5 +12,5 @@ gh api repos/$GH_REPO/commits/5e8b7010dc26b55652a5b7900d2f3cd5f10a1960/pulls --j
 for t in 'Skandera repo:1337isnot1337/solved-conjectures' 'Skandera' '"2503.24076"' '"simplicial complex" "real-rooted"' 'Skandera repo:the-omega-institute/trureturing' 'Skandera repo:google-deepmind/formal-conjectures repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards' '"Multicomplexes"';do
  echo "--$t";gh api -X GET search/issues -f q="$t" -f per_page=100 --jq '.total_count,(.items[]|[.html_url,.created_at,.title]|@tsv)' || :;done > gh-issues
 for t in 'Skandera' '"Bell-Skandera"' '"real-rooted" "simplicial"';do gh api -X GET search/repositories -f q="$t" -f per_page=100 --jq '.total_count,(.items[]|[.full_name,.created_at,.description]|@tsv)' || :;done > gh-repos
-wc -l matches main.matches research.matches gh-issues gh-repos rg-errors 
+wc -l matches main.matches research.matches gh-issues gh-repos rg-errors
 cat refs middle-prs;head -4 rg-errors;grep '^--' -A1 gh-issues;date -u

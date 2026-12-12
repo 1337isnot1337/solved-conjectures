@@ -4,7 +4,7 @@ def matrix(n,a,g):
  m=n+1
  T=[[P([1]) if not i and not j else P([]) for j in range(m)] for i in range(m)]
  for j in range(m):
-  if j: 
+  if j:
    for i in range(m-j):T[i+j][j]=T[i+j-1][j-1]-a*T[i+j-2][j-1] if i else P([1])
   else:
    for i in range(m): T[i][j]=g[i] if i<len(g) else P([])
