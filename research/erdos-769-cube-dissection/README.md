@@ -4,6 +4,10 @@ Let $c(n)$ be the first integer from which every tile count is attainable by a d
 
 The conjecture remains open in the sources examined. The [residue theorem](residues.md) estimates how much the cutoff can exceed the most expensive first occurrence of a residue modulo $n+1$. Arbitrary geometric tilings enter through those first occurrences. Their sizes remain unknown.
 
+## A uniform upper bound for the prime dimensions
+
+The [two-way construction](two-way-cutoff.md) gives $c(d)\lt (39/40)d^{d+1}$ whenever $d+1$ is prime. An odd divisor of $d$ lets small cubes choose among corner boxes according to a residue modulo three. A different pair of constructions covers powers of two. This improves the upper estimate and leaves the proposed lower bound open. [Scope and audit](two-way-audit.md) · [Arithmetic and geometric checks](check_two_way.py)
+
 ## Source and prior-resolution audit, 1 December 2026
 
 - The live entry and its sole forum comment record Hudelson's bounds and the refinements of Connor and Marmorino. The latter bound in the prime case is $1.8n^{n+1}$. I used the original paper to distinguish Erdős's prime-condition statement from the all-dimensions asymptotic lower bound on the problem page. [Discussion](https://www.erdosproblems.com/forum/thread/769) · [Hudelson](https://doi.org/10.1006/jcta.1997.2837) · [Connor–Marmorino](https://doi.org/10.1007/s00022-018-0424-4)
@@ -23,4 +27,4 @@ The [prime-board bound](prime-board.md) applies to any integral dissection of a 
 
 The full conjecture remains open. The exact two-size theorem rules out $d^d+1$ tiles for nested two-size dissections, since this count is two modulo $p=d+1$ and lies below the first exception. A proof that this same count is impossible for unrestricted dissections would settle the conjecture in that dimension. Prather's three-size example shows why the larger two-size threshold cannot simply carry over.
 
-A counterexample would require a dimension in which every count from $d^d$ onward occurs. The residue theorem bounds the cost of filling the tail after reaching every residue. The unresolved step on that route is to construct sufficiently inexpensive representatives for **all** residues and control any counts before the tail bound takes effect.
+A counterexample would require a dimension in which every count from $d^d$ onward occurs. The residue theorem bounds the cost of filling the tail after reaching every residue. The two-way construction reaches all residues at a cost of order $d^{d+1}$. The unresolved step on that route is to construct sufficiently inexpensive representatives for **all** residues and control any counts before the tail bound takes effect.
