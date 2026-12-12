@@ -88,7 +88,7 @@ The [packing cutoff construction](../results/blitvic-kammoun-steingrimsson-packi
 
 ## Transversals of maximum independent sets
 
-The [partial lower bound](../results/bollobas-erdos-tuza-maximum-sets/) has a written proof and [finite checks](../results/bollobas-erdos-tuza-maximum-sets/network-review.md). There is no Lean formalization or independent review of the new construction.
+The [partial results](../results/bollobas-erdos-tuza-maximum-sets/) have written proofs and finite checks for the [construction](../results/bollobas-erdos-tuza-maximum-sets/network-review.md) and [degree threshold](../results/bollobas-erdos-tuza-maximum-sets/regular-review.md). There is no Lean formalization or independent review.
 
 ## Book domination roots and monophonic circulants
 

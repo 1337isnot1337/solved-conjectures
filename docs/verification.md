@@ -117,9 +117,10 @@ python3 results/bollobas-erdos-tuza-maximum-sets/check_graph.py
 python3 results/bollobas-erdos-tuza-maximum-sets/check_buckets.py
 python3 results/bollobas-erdos-tuza-maximum-sets/check_network.py
 python3 results/bollobas-erdos-tuza-maximum-sets/check_assignment.py
+python3 results/bollobas-erdos-tuza-maximum-sets/check_regular.py
 ```
 
-The first three scripts check the earlier constructions, including every five-vertex deletion in a 52-vertex example. The last two test the [network, damaged certificates and assignment estimates](../results/bollobas-erdos-tuza-maximum-sets/network-review.md), including a direct graph test on 88 vertices. The [asymptotic proof](../results/bollobas-erdos-tuza-maximum-sets/logarithms.md) is written. See the [scope and sources](../results/bollobas-erdos-tuza-maximum-sets/audit.md) for the distinction between maximum and inclusion-maximal sets.
+The first three scripts check the earlier constructions, including every five-vertex deletion in a 52-vertex example. The next two test the [network, damaged certificates and assignment estimates](../results/bollobas-erdos-tuza-maximum-sets/network-review.md), including a direct graph test on 88 vertices. The final script tests [the tuple inequalities and regular completions](../results/bollobas-erdos-tuza-maximum-sets/regular-review.md). The [asymptotic proof](../results/bollobas-erdos-tuza-maximum-sets/logarithms.md) is written. See the [scope and sources](../results/bollobas-erdos-tuza-maximum-sets/audit.md) for the distinction between maximum and inclusion-maximal sets.
 
 ## Soukup’s complementary graph products
 

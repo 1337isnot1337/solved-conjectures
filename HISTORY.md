@@ -2,7 +2,7 @@
 
 ## 12 December 2026 — Hitting maximum independent sets
 
-The [maximum independent set construction](results/bollobas-erdos-tuza-maximum-sets/logarithms.md) gives a hitting number of order at least $`n/(\log n)^{75}`$ at any fixed independence ratio below one half. Each replacement sends a message through a [network](results/bollobas-erdos-tuza-maximum-sets/routing.md) that charges an extra vertex for an incomplete route. The Bollobás–Erdős–Tuza sublinearity conjecture remains open. The [author review and finite checks](results/bollobas-erdos-tuza-maximum-sets/network-review.md) accompany a written proof without independent review or Lean verification.
+The [maximum independent set construction](results/bollobas-erdos-tuza-maximum-sets/logarithms.md) gives a hitting number of order at least $`n/(\log n)^{75}`$ at any fixed independence ratio below one half. A [regular completion and weighted count of tuples](results/bollobas-erdos-tuza-maximum-sets/regular.md) locate the threshold for a power saving in regular graphs at independence ratio one quarter. The Bollobás–Erdős–Tuza sublinearity conjecture remains open. The [network review](results/bollobas-erdos-tuza-maximum-sets/network-review.md) and [degree review](results/bollobas-erdos-tuza-maximum-sets/regular-review.md) record author checks. No independent review or Lean verification.
 
 ## 11 December 2026 — Exact forbidden subset sums
 
