@@ -107,6 +107,37 @@ Run `python3 -I -O -B results/erdos-36-minimum-overlap/verify.py` for the pinned
 
 Read the [written proof](../results/erdos-23-vega/PROOF.md) and [independent mathematical review](../results/erdos-23-vega/REVIEW.md). Run `python3 results/erdos-23-vega/verify.py` for exact scalar checks. No graph-order search or Lean formalization is used.
 
+## Erdős’s triangle threshold at six colors
+
+Read the [six-color proof](../results/erdos-1011/CONSTANT.md) and [audit](../results/erdos-1011/REVIEW.md). Run the following from the repository root with Python 3.10 or newer and a C++20 compiler.
+
+```sh
+python3 results/erdos-1011/verify.py
+python3 results/erdos-1011/classify.py
+python3 results/erdos-1011/construction.py
+c++ -O3 -std=c++20 results/erdos-1011/upper.cpp -o /tmp/erdos1011-upper
+/tmp/erdos1011-upper
+```
+
+The first script checks small instances and all 59,049 positive pentagon size vectors with entries through nine. The other three programs prove finite steps in the six-color theorem. They classify the deletion graphs, verify the 46-vertex example, and exclude every correction greater than −36. Pass `--no-symmetry` to the executable for a longer replay without the pentagon orbit reduction. No data download is needed for the six-color case.
+
+The separate [seven-color proof](../results/erdos-1011/SEVEN.md#reproduction) uses a published graph6 census. The check pins its SHA-256 digest and checks all 80 certificates. It assumes completeness of the census.
+
+```sh
+set -e
+corpus=$(mktemp)
+trap 'rm -f "$corpus"' EXIT
+curl -fsSL --retry 3 https://houseofgraphs.org/data/kchromatic/5chromatic/tf_graphs_22v_5chrom.g6 -o "$corpus"
+python3 results/erdos-1011/seven.py "$corpus"
+```
+
+The [seven-color lower bound](../results/erdos-1011/LIFT.md) uses the following standalone check. It verifies the graph and excludes extensions of all 5,515,140 projected colorings.
+
+```sh
+c++ -O3 -std=c++20 results/erdos-1011/lift.cpp -o /tmp/erdos1011-lift
+/tmp/erdos1011-lift
+```
+
 ## Heinig’s Andrásfai bipartification conjecture
 
 Read the [written proof](../results/heinig-andrasfai-bipartification/PROOF.md) for the three sector cuts and the six-mass bound. The proof imports the published dense-tail theorem. No finite search is used. The [source and review record](../results/heinig-andrasfai-bipartification/REVIEW.md) identifies the exact assertion and its checks.
