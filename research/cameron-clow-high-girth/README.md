@@ -48,4 +48,20 @@ Take a deepest internal node $v$. A cap at any of its children sees at most one 
 
 If every copy with its marked set removed has a proper coloring with $q\ge3$ colors, so does the entire graph with those sets removed. Use the same $q$ colors on every remaining copy. Each cap has at most two colored neighbors. Under the preceding path-union hypotheses the whole graph therefore has chromatic number at most $`q+2b`$ by coloring the marked sets with a separate common palette. Using a fresh palette at every level of a recursive construction gives no uniform bound.
 
+## A path through the whole boundary of a copy
+
+A second construction uses a finite hypergraph on a set $U$, with every edge of size $n\ge2$. For every edge $e$, take a separate connected graph $F_e$ on $n$ vertices and add a perfect matching between it and $e$. Keep $U$ independent. Use no other edges. For the construction and its history see [Kostochka and Nešetřil, §1](https://kostochk.web.illinois.edu/docs/2000/cpc1999Nes.pdf#page=1). If every $F_e$ has chromatic number $m$ and the hypergraph has no coloring with $m$ colors avoiding monochromatic edges, the graph has chromatic number $m+1$. In fact a monochromatic edge would remove one color from its entire copy, and an extra color on $U$ always suffices.
+
+If the copies have girth at least $g$ and the incidence graph has girth at least $g$, so does the construction. A cycle using a matching edge projects, after contracting the copies, to a nonempty closed trail in the incidence graph. Every incidence corresponds to just one matching edge. That trail contains a cycle of length at most its own.
+
+**Boundary lemma.** Call an edge $e$ exposed if some simple path entirely outside $F_e$ contains every vertex of $e$. The unexposed hyperedges are weakly two-colorable. Consequently, if the entire hypergraph needs $q$ colors, the exposed edges on their own need at least $\lceil q/2\rceil$. In particular there is an exposed copy whenever the construction above is used with $m\ge2$.
+
+Run a depth-first search on the incidence graph, starting each tree on the $U$ side. Assign a binary color to each vertex of $U$ by taking **half** its depth modulo two. Every nonleaf hyperedge node has a parent and a child on the $U$ side. Their depths differ by two, so such an edge is bichromatic.
+
+For each leaf hyperedge $e$, every neighbor is on its root path by comparability of endpoints. Delete the last node $e$ of that path. Every internal hyperedge node $f$ of the remaining path is between two vertices of $U$. Replace this step by the two matching edges and a simple path inside $F_f$ between their matched ends. The resulting path is simple because the copies are disjoint and no incidence node is visited twice. This proves exposure for every leaf. Thus the binary coloring works on all unexposed edges. Pairing this coloring with an optimal weak coloring of the exposed edges proves the quantitative assertion.
+
+There is even a choice of the exposing path that separates any two points of $e$ by at least $g-2$ edges if the incidence girth is at least $g$. The intervening incidence segment closes to a cycle by going through $e$, and the replacement only increases length.
+
+This prevents an argument that bounds path intersections with every attachment set just by taking a hypergraph of very large girth. A path passing all the attachment vertices outside a copy need not visit many vertices inside it. The problem of using multiple visits to that copy remains.
+
 These arguments are written partial results. They do not settle Conjecture 7.5. Author checks only, no independent review or Lean verification.
