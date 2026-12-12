@@ -28,6 +28,10 @@ $`q`$ it rules out counterexamples coming from arbitrary subgraphs
 on $`N\ge q^2`$ vertices. A trace identity gives the order requested
 in the $`t=3`$, even-field case of Mubayi and Williford's problem.
 
+## Shifted norm graphs
+
+The [shifted construction](SHIFTED.md) changes the norm equation by one and removes two exceptional layers. Over every odd field of order $`q\ge5`$ it gives a $`K_{3,3}`$-free graph with about $q^3$ vertices and degree about $q^2$. Every independent set in an affine hyperplane of its four-dimensional representation has size $`O(q^{15/8})`$. In particular the preceding cover method cannot work with these sections. The [sparse opponents](SHIFTED.md#6-sparse-opponents-forcing-dispersed-images) have $`o(q^3)`$ edges and force each blue embedding, if one exists, to spread over a growing number of sections. See the [finite checks](check_shifted.py). This still leaves the unrestricted question open.
+
 ## Why these graphs are relevant
 
 Let $`R`$ be a transversal of an additive subgroup $`H`$ of index $`r`$.
