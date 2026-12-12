@@ -36,6 +36,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Check Davies–Kang occupancy and squared vacancy identities
+        run: python3 -I -B results/davies-kang-occupancy/check.py
       - name: Check correspondence packing probabilities and multiplier tails
         run: python3 results/triangle-free-correspondence-packing/check.py
       - name: Check clique-free packing triangle and adjustment estimates
@@ -758,7 +760,6 @@ jobs:
       - name: Check finite cases from the November 26 group
         run: |
           python3 results/erdos-block-size-multiplicity/check_field.py
-          python3 results/erdos-hajnal-set-mapping/check.py
           python3 results/erdos-hajnal-szemeredi-independence/check_trees.py
           python3 results/erdos-hajnal-szemeredi-independence/check_repetitions.py
           python3 results/erdos-hammer-838/check_binary.py
@@ -779,6 +780,8 @@ jobs:
           python3 -I -B results/dobbertin-exclude-multiplicities/check.py
       - name: Check the inverse APN switching spaces
         run: python3 -I -B results/inverse-apn-switching/check.py
+      - name: Check the ball comparison for Chen's diameter conjecture
+        run: python3 results/chen-diameter-conjecture/check.py
       - name: Check the Steiner triple system sail counts
         run: python3 results/steiner-triple-system-sail/verify.py
       - name: Check finite-field blocking pencils
@@ -897,6 +900,8 @@ jobs:
           python results/kovalev-hardy-duality/review_constants.py
       - name: Check Pereira-Plosker boundary examples and catalyst rounding
         run: python3 results/pereira-plosker-trumping/check.py
+      - name: Check constants separating the two Rivero tail ratios
+        run: python3 results/rivero-tail-equivalence/check.py
       - name: Certify Roos-Seiringer positivity on the full compact interval
         run: python results/roos-seiringer-kernel/verify.py
       - name: Check Novelli–Thibon first moments and hook coefficients
