@@ -1,0 +1,45 @@
+#!/usr/bin/env python3
+"""Finite sanity replay for the explicit separating-exterior construction."""
+from itertools import product
+
+
+def verify() -> int:
+    cases = 0
+    for r in range(1, 10):
+        parity_profiles = [
+            [(mask >> i) & 1 for i in range(r)]
+            for mask in range(0, 1 << r, max(1, (1 << r) // 14))
+        ]
+        for n, f in product(range(r, 23), range(r, 23, 2)):
+            bound = n + f + 8 * r + 1
+            quantum = 1 << bound.bit_length()
+            threshold = 6 * r * quantum
+            power = 1 << (threshold - 1).bit_length()
+            assert threshold <= power < 24 * r * bound
+            for internal in range(f - r + 1):
+                for parity in parity_profiles:
+                    if (sum(parity) - internal) % 2:
+                        continue
+                    lengths = [
+                        3 * quantum + p
+                        for p in parity[:-1]
+                    ]
+                    lengths.append(power - 2 * r - internal - sum(lengths))
+                    assert all(length > 0 and length % 2 == p
+                               for length, p in zip(lengths, parity))
+                    assert sum(lengths) + 2 * r + internal == power
+                    for mask in range(1, (1 << r) - 1):
+                        total = sum(length for i, length in enumerate(lengths)
+                                    if mask & (1 << i))
+                        pairs = mask.bit_count()
+                        low, high = total + 2 * pairs, total + n + pairs
+                        assert 1 << (low - 1).bit_length() > high
+                    for old_internal in range(n - r + 1):
+                        x = sum(lengths) + 2 * r + old_internal
+                        assert (x & (x - 1) == 0) == (old_internal == internal)
+                    cases += 1
+    return cases
+
+
+if __name__ == "__main__":
+    print(f"Checked {verify():,} separating-exterior profiles.")
