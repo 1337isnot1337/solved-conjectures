@@ -93,5 +93,41 @@ finite certificates in the diagonal paper.
   independently generated Laurent coefficients. The [script](check_kernel.py)
   uses 90-digit decimal arithmetic as a cross-check only.
 
-The threshold is existential. No bounded-index completion or
-resolution of the full conjecture is asserted.
+### The bounded smaller indices
+
+The [extension](bounded.md) separates a fixed smaller index from the
+first argument's unbounded smaller index. I checked the following
+points when combining the estimates.
+
+* The contribution of the first fixed logarithmic coefficients uses
+  the weights $`1-j/m`$ on both sides before subtraction. A free
+  $`O(1/m)`$ error would be too large when the deficit tends to zero
+  arbitrarily fast.
+* The mass estimate uses the derivative of a rotation-minimized
+  expression. The moving cutoff absorbs its last-coordinate terms.
+  The odd version first separates the linear forcing on odd indices.
+  Its initial interval cannot simply be discarded.
+* In the step of length two the small parity weight is retained by
+  differentiating the Chebyshev difference. For the step of length
+  one, comparison uses both shifts. The estimate in just one
+  direction could have equality to leading order at smaller index two.
+* The threshold is existential. A proof by contradiction for each
+  fixed smaller index gives a common threshold because the first
+  argument leaves only finitely many such indices. This does not
+  locate or settle all the remaining pairs.
+
+The [second check](check_neighbors.py) uses a radial chain with a
+single change of driving point. In the notation of
+[the mass estimate](motion.md), take $`\xi=-1`$ through time $`T`$
+and $`\xi=1`$ afterwards. The normalized map on the first interval is
+$`K/(1+4e^{u-T} K)`$ and on the second it is $`-K(-z)`$.
+This follows by substitution in the radial equation. The denominator
+of the first map written with numerator $`z`$ is
+$`1-2(1-2e^{u-T})z+z^2`$, so the logarithmic coefficients are
+Chebyshev polynomials of the first kind. The check compares these
+coefficients against 17 chain equations and compares the
+[common integral (2)](neighbors.md#1-a-common-integral-and-the-matching-parity-comparison)
+against the direct Milin sums for indices 2 through 18 by exact
+polynomial identities in $`e^{-T}`$. All 34 comparisons passed on
+homelab with `python3 -B check_neighbors.py`. They test the conventions
+used in the proof. No finite calculation supplies the uniform bound.

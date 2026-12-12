@@ -1,4 +1,4 @@
-# Ma's generalized Zalcman inequality at independently varying large indices
+# Ma's generalized Zalcman inequality with finitely many possible exceptional pairs
 
 [Issue 1804](https://github.com/1337isnot1337/solved-conjectures/issues/1804) ·
 [Sources and audit](audit.md) · [Kernel](kernel.md) ·
@@ -7,8 +7,8 @@
 **Proposed partial theorem, 12 December 2026.** Let $`S`$ be the
 class of univalent analytic functions
 $`f(z)=z+\sum_{j\ge2}a_j z^j`$ on the open unit disk, with $`a_1=1`$.
-There exists an absolute integer $`n_0`$ such that for every $`f\in S`$
-and all $`m\gt n\ge n_0`$,
+There exists an absolute integer $`M_0`$ such that for every $`f\in S`$,
+every $`m\ge M_0`$ and every $`2\le n\lt m`$,
 
 ```math
  |a_n a_m-a_{n+m-1}|\le(n-1)(m-1).
@@ -17,10 +17,20 @@ and all $`m\gt n\ge n_0`$,
 
 Equality in this range holds exactly for rotations of the Koebe
 function $`K(z)=z/(1-z)^2`$. There is no restriction on $`m/n`$.
-The estimate is exact at the indicated pairs and the threshold
-is ineffective here. The proof leaves open pairs with bounded
-smaller index. See the [audit](audit.md) for the published claim
-of the general inequality and the difficulty with its stated proof.
+Only finitely many off-diagonal pairs can be exceptional.
+The threshold is ineffective here. The unresolved finite set is
+neither specified nor checked. See the [audit](audit.md) for the
+published claim of the general inequality and the difficulty with
+its stated proof.
+
+There is no Lean formalization or independent mathematical review.
+
+This page proves (1) when the **smaller** index is sufficiently
+large. The [second part](bounded.md) then treats every fixed smaller
+index as the larger one tends to infinity. It uses the
+[kernel difference estimates](oscillation.md),
+[single-frequency estimate](motion.md) and
+[neighboring Milin sums](neighbors.md).
 
 ## Plan and dependencies
 
@@ -69,7 +79,7 @@ sequence $`L_j`$ is nondecreasing
 The convolution for $`a_j`$ yields
 $`|a_j|\le A_j\le j`$ by Cauchy–Schwarz.
 
-## Reduction
+## Reduction for large smaller index
 
 Suppose that there are non-Koebe examples with $`n\to\infty`$ and
 left side of (1) at least the right side. Here and below
@@ -190,5 +200,8 @@ It follows that
  \lt 1-1/m
 ```
 
-eventually, again a contradiction. Finally
-$`a_j=j\lambda^{j-1}`$ for a Koebe rotation gives equality in (1).
+eventually, again a contradiction. Thus there is an absolute
+threshold on the smaller index. For each of the finitely many
+smaller indices below that threshold, the [fixed-index argument](bounded.md)
+supplies a threshold on the larger index. Taking the maximum suffices.
+Finally $`a_j=j\lambda^{j-1}`$ for a Koebe rotation gives equality in (1).
