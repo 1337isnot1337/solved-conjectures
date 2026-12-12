@@ -32,6 +32,16 @@ f_k\gg k(\log k)^2\,/\log_3 k.
 
 The [proof](transfer.md#prescribed-lengths) transfers the [August 2026 tilted residue-class covering bound, (1.2)](https://github.com/DottedCalculator/ai-math/blob/main/Erdos_4_GPT_5.6_Sol.pdf#page=3) to **every prescribed even length** in a constant fraction of that range. This does not give an upper bound for $`M_k`$.
 
+## Using the actual maximum at the same index
+
+The [same-level transfer](same-level.md) uses short gaps at smaller primorials to find a common interval where many of the original primes can be reassigned. It gives an additional lower bound depending on $`G=(M_k-1)/p_k`$,
+
+```math
+f_k\gg p_k(\log G)\log_2 G/\log_4 G.
+```
+
+For example, this improves the previous pointwise bound along any subsequence with $`M_k\ge p_k^{1+\delta}`$ for fixed $`\delta>0`$. The existence of such a subsequence is unknown here. The same note gives a necessary condition on the private hits of covering classes in a putative counterexample. Run `python3 check_spares.py` for its [finite checks](check_spares.py).
+
 ## Comparing two levels
 
 The [elementary transfer step](transfer.md) starts with an arbitrary covered interval of length $`N`$, which can be as long as $`M_j-1`$ at level $`j`$. The quantity $`r`$ counts the additional primes allowed. Each row gives a sufficient size of $`r`$, with rounding up and a sufficiently large constant $`C`$. Constants can depend on the fixed exponent.
