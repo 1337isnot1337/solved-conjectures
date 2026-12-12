@@ -1,5 +1,13 @@
 # History
 
+## 12 December 2026 — Power maps and Erdős 509
+
+Added the [sharp inverse-image inequality for disk covers](results/erdos-509-disk-covering/POWER-MAPS.md), its applications to rotation-invariant roots and quadratic compositions, and the earlier [collinear and strip estimates](results/erdos-509-disk-covering/COLLINEAR.md). These are partial results. [Source and review status](results/erdos-509-disk-covering/POWER-AUDIT.md) The [capacity comparison](results/erdos-509-disk-covering/TWO-CONTINUA.md) also gives the desired disk cover for two components with diametral support.
+
+## 12 December 2026 — Finite coverage in Sylver Coinage
+
+Added the [lower bound in Guy’s Question 11](results/sylver-coinage-grundy-four/). Every finite ordinal occurs after a reply to 4. The [separate computation](results/sylver-coinage-grundy-four/strips.md) gives exact values for twelve infinite positions. The question stays in the partial results section. The [linear cutoff](results/sylver-coinage-grundy-four/cutoff.md) bounds the last possible occurrence of a finite value. For opening 16 the [finite-memory argument](results/sylver-coinage-16/memory.md) rules out an entire class of strategies even during the first 100 rounds. The winner remains unknown.
+
 ## 12 December 2026 — A smaller cutoff for cube dissections
 
 [Full entry](docs/history-2026-12-12.md#december-detail-1).
@@ -18,7 +26,7 @@
 
 ## 12 December 2026 — Proofs, counterexamples and partial results
 
-The [record](docs/history-2026-12-12.md) covers Chen’s supplement, [exponential functionals](docs/history-2026-12-12.md#exponential-functionals), [fast Johnson–Lindenstrauss](results/fast-johnson-lindenstrauss/), [hard-core occupancy](results/davies-kang-occupancy/), [triangle-free packing](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/), plus four Erdős partials and Fang’s theorem. See [partial results](CONTENTS.md#partial-results-on-open-problems), including Erdős 312. See also the Sidon results for Erdős 153 and 357.
+The [record](docs/history-2026-12-12.md) covers both Yan–Peng conjectures, Chen’s supplement, [exponential functionals](docs/history-2026-12-12.md#exponential-functionals), [fast Johnson–Lindenstrauss](results/fast-johnson-lindenstrauss/), [hard-core occupancy](results/davies-kang-occupancy/), [triangle-free packing](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/), plus four Erdős partials and Fang’s theorem. See [partial results](CONTENTS.md#partial-results-on-open-problems), e.g. Erdős 312. See also the Sidon results for Erdős 153 and 357.
 
 ## 12 December 2026 — Tree chromatic Ramsey numbers
 
@@ -48,9 +56,9 @@ The [Erdős–Sárközy partial theorem](results/erdos-1109-squarefree-sumsets/)
 
 The [two-sided estimate](results/ruzsa-slow-bases/endpoint/solution.md) now includes $`\log n/\log\log n`$, the specific scale in Problem 2.8. A single set achieves both bounds at every sufficiently large integer. This strengthens the existing result. The [audit](results/ruzsa-slow-bases/endpoint/review.md) records the source, the author’s checks and the absence of independent review and Lean verification.
 
-## 12 December 2026 — Borel selection for agnostic VC learning
+## 12 December 2026 — VC learning, designs, equilateral sets and hypergraph coloring
 
-A [sharp incidence theorem for Borel VC families](results/steinke-zakynthinou-agnostic-vc/MINIMAX.md) yields [proper learning](results/steinke-zakynthinou-agnostic-vc/RECONSTRUCTION.md) with information independent of sample size for all jointly Borel classes on standard Borel spaces. A [trace-cell criterion](results/steinke-zakynthinou-agnostic-vc/CELLS.md) gives linear dependence on dimension in a subclass. This written supplement leaves the general linear-rate problem and the previous verification status unchanged.
+See the [daily history](docs/history-2026-12-12.md) for the Borel selection theorem and three partial results.
 
 ## 12 December 2026 — Order-three symmetry in quadratic 3-to-1 functions
 
@@ -58,7 +66,7 @@ Added [partial results on the two triplicate-function conjectures](results/quadr
 
 ## 11–12 December 2026 — Catalogue additions
 
-The [publication record for 11–12 December](docs/history-2026-12-11-12.md) links the proofs, counterexamples, source records and verification details for the new catalogue entries.
+[11–12 December](docs/history-2026-12-11-12.md) · [Erdős 301 and 425, induced cycles](docs/history-2026-12-12.md)
 
 ## 12 December 2026 — Schur positivity for border-strip tableaux
 
