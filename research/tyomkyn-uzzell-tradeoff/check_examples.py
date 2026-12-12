@@ -1,15 +1,60 @@
-"""Tests for BINARY.md and EXAMPLES.md, using the checked threshold clique routine."""
+"""Finite family constructions in BINARY.md, EXAMPLES.md and the integer proofs."""
 
 from collections import Counter
 from fractions import Fraction
+from functools import lru_cache
 from itertools import combinations, product
-from pathlib import Path
-from runpy import run_path
 
-tools = run_path(
-    str(Path(__file__).resolve().parents[1] / "tyomkyn-uzzell-twins" / "check_twins.py")
-)
-clique_search, turan = tools["clique_search"], tools["turan"]
+
+def turan(n, r):
+    q, extra = divmod(n, r)
+    return (n * n - (r - extra) * q * q - extra * (q + 1) ** 2) // 2
+
+
+def clique_search(adj):
+    """An independent set contributes either zero or one vertex to a clique."""
+
+    @lru_cache(maxsize=50000)
+    def has(mask, size):
+        if size <= 1:
+            return size == 0 or bool(mask)
+        if mask.bit_count() < size:
+            return False
+        rest, candidates = mask, mask
+        choices = set()
+        while candidates:
+            v = candidates.bit_length() - 1
+            rest ^= 1 << v
+            choices.add(mask & adj[v])
+            candidates &= rest & ~adj[v]
+        return has(rest, size) or any(has(neighbors, size - 1) for neighbors in choices)
+
+    return has
+
+
+def cross_check():
+    """Direct enumeration on every five-vertex graph and every induced subset."""
+    n = 5
+    edges = list(combinations(range(n), 2))
+    count = 0
+    for code in range(1 << len(edges)):
+        adj = [0] * n
+        for z, (i, j) in enumerate(edges):
+            if code >> z & 1:
+                adj[i] |= 1 << j
+                adj[j] |= 1 << i
+        search = clique_search(adj)
+        omega = [0] * (1 << n)
+        for mask in range(1 << n):
+            vertices = [v for v in range(n) if mask >> v & 1]
+            if all(adj[i] >> j & 1 for i, j in combinations(vertices, 2)):
+                omega[mask] = len(vertices)
+            else:
+                omega[mask] = max(omega[mask ^ (1 << v)] for v in vertices)
+            assert search(mask, omega[mask])
+            assert not search(mask, omega[mask] + 1)
+            count += 1
+    print("Induced subsets compared against direct clique numbers", count)
 
 
 class Graph:
@@ -205,6 +250,7 @@ def many_parts(n, r, active, triangles=(), edges=(), pivots=None):
 
 
 if __name__ == "__main__":
+    cross_check()
     print("Binary star deficits", [binary(160, 5, 0, j) for j in range(5)])
     print("Binary two-side deficits", [binary(192, 7, q) for q in [1, 4, 6, 7]])
     print("Disjointness deficits", [disjointness(160, 5, s) for s in [5, 15, 31]])

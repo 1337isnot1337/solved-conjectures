@@ -20,7 +20,7 @@ We treat $`0\lt\alpha\le1`$, so the allowed deficit is $`\alpha nL`$. Write $`k=
                 \lt\limsup_{n\to\infty}J_n\le C+\alpha .       \tag{1}
 ```
 
-In particular the threshold coefficient in [Problem 5.1](../tyomkyn-uzzell-twins/PROOF.md) forces twins even **at equality**. At $`c=1/\log_2 d`$ the minimum is of order $`n/\log n`$ and the lower limit of $`T_r(n,c)L/n`$ is $`r-2-\log_d r`$. The coefficient of this scale cannot be a single constant valid up to a vanishing error for all orders.
+In particular the threshold coefficient in [Problem 5.1](https://github.com/1337isnot1337/solved-conjectures/blob/f88295be75745c75d8817dff9e40e5f7991a7632/research/tyomkyn-uzzell-twins/PROOF.md) forces twins even **at equality**. At $`c=1/\log_2 d`$ the minimum is of order $`n/\log n`$ and the lower limit of $`T_r(n,c)L/n`$ is $`r-2-\log_d r`$. The coefficient of this scale cannot be a single constant valid up to a vanishing error for all orders.
 
 We first prove the lower estimates. The [examples](EXAMPLES.md) prove the upper estimates and sharpness of the lower limit.
 
@@ -37,7 +37,7 @@ Consider any sequence of graphs for which $`D\le\alpha n L`$ and $`L(\alpha-s/n)
 
 Here the second lower bound counts the atoms of mass $`1/u_i`$ from single vertices. In particular $`s/n=\alpha+O_r(1/L)`$.
 
-We need the following strict form of the [cover lemma](../tyomkyn-uzzell-twins/COVERS.md) for $`q=1/d`$. For each part choose a minimum cover of the forbidden pairs, and write $`p_*`$ for the sum of their sizes. There is $`\rho=\rho_r\lt1`$ such that
+We need the following strict form of the [cover lemma](https://github.com/1337isnot1337/solved-conjectures/blob/f88295be75745c75d8817dff9e40e5f7991a7632/research/tyomkyn-uzzell-twins/COVERS.md) for $`q=1/d`$. For each part choose a minimum cover of the forbidden pairs, and write $`p_*`$ for the sum of their sizes. There is $`\rho=\rho_r\lt1`$ such that
 
 ```math
                 q^B\prod_i W(\mathcal H_i;q)\le\rho^{B+p_*}.   \tag{3}

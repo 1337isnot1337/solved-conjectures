@@ -44,7 +44,7 @@ Set $`x_i=\min(m_i,\tau_i-p_i)`$. We claim
                     W(\mathcal H_i;1/2)\le(3/2)^{x_i}.         \tag{1}
 ```
 
-Use the [elementary branching operations](../tyomkyn-uzzell-twins/COVERS.md) for minimal covers. Testing a vertex, taking it into the cover or omitting it, has combined weight $`3/2`$. Once only pairs and smaller edges remain, branching on any edge costs at most one. Testing the marked vertices proves the bound with exponent $`m_i`$.
+Use the [elementary branching operations](https://github.com/1337isnot1337/solved-conjectures/blob/f88295be75745c75d8817dff9e40e5f7991a7632/research/tyomkyn-uzzell-twins/COVERS.md) for minimal covers. Testing a vertex, taking it into the cover or omitting it, has combined weight $`3/2`$. Once only pairs and smaller edges remain, branching on any edge costs at most one. Testing the marked vertices proves the bound with exponent $`m_i`$.
 
 For the other bound, fix a minimum cover $`C`$ of the full family. Track all original pairs still unhit. They still have two endpoints because we will force **all** remaining pair neighbors whenever we omit a tested vertex. The remaining vertices of $`C`$ meet every tracked pair and every unshrunk triple. Suppose there are $`v`$ such remaining vertices of $`C`$ and the tracked pairs have cover number $`p`$. The weight is at most $`(3/2)^{v-p}`$, by the following induction.
 

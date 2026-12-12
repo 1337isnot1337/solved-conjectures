@@ -12,7 +12,7 @@ where $`t_r(n)`$ counts the edges of the balanced complete $`r`$-partite graph. 
 
 ## Accounting for the core
 
-We use [Sections 1–2 of the threshold proof](../tyomkyn-uzzell-twins/PROOF.md). The input from [Popielarz, Sahasrabudhe and Snyder](https://arxiv.org/pdf/1608.04675v3#page=2) gives a complete $`r`$-partite induced core with parts $`U_i`$. Let $`u_i=|U_i|`$ and let $`Z`$ be the rest of the graph. In the range $`c\le1`$ we have
+We use [Sections 1–2 of the threshold proof](https://github.com/1337isnot1337/solved-conjectures/blob/f88295be75745c75d8817dff9e40e5f7991a7632/research/tyomkyn-uzzell-twins/PROOF.md). The input from [Popielarz, Sahasrabudhe and Snyder](https://arxiv.org/pdf/1608.04675v3#page=2) gives a complete $`r`$-partite induced core with parts $`U_i`$. Let $`u_i=|U_i|`$ and let $`Z`$ be the rest of the graph. In the range $`c\le1`$ we have
 
 ```math
  |Z|=O_r(n^{1-1/r}\log n),\qquad
@@ -64,7 +64,7 @@ with the sum over inclusion-minimal covers. Write $`H_b`$ for entropy with base 
         D_i\ge H_b(P'_i)-\log_b W(\mathcal H_i;1/b).       \tag{2}
 ```
 
-Indeed apply it to $`b^{-|C|}/p_C`$ for a random cover of law $`p_C`$. The [simultaneous cover lemma](../tyomkyn-uzzell-twins/COVERS.md) gives $`\prod_i W(\mathcal H_i;1/b)\le b^B`$ at $`b=2,\sqrt 6,r-1`$ for $`r=2,3,\ge4`$, respectively. Thus
+Indeed apply it to $`b^{-|C|}/p_C`$ for a random cover of law $`p_C`$. The [simultaneous cover lemma](https://github.com/1337isnot1337/solved-conjectures/blob/f88295be75745c75d8817dff9e40e5f7991a7632/research/tyomkyn-uzzell-twins/COVERS.md) gives $`\prod_i W(\mathcal H_i;1/b)\le b^B`$ at $`b=2,\sqrt 6,r-1`$ for $`r=2,3,\ge4`$, respectively. Thus
 
 ```math
            B+\sum_iD_i\ge\sum_i H_b(P'_i).                \tag{3}
