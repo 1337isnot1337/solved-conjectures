@@ -19,3 +19,9 @@ On 12 December 2026 I checked the exact problem, author, source identifier, ordi
 I checked both repository branches and open and closed issues and pull requests, as well as DataCite, Crossref, Semantic Scholar, arXiv and searches covering the venues in the [repository guide](../../docs/prior-art-venues.md). This includes repository indexes and local snapshots for the Omega tracker, Principia, Lee Marshall, Mathlib and formal-conjectures, the other AI proof and problem registries, the author's game pages, OEIS and indexed public forums. Some sources could only be searched by indexed text, several repository trees were truncated, some requests were rate limited and OpenAlex did not return its citation list. I found no prior resolution or earlier finite coverage proof in the material checked. These searches cannot establish priority.
 
 These are author checks. There was no independent mathematical review, external refereeing or Lean verification.
+
+## Checking the linear cutoff
+
+In the [cutoff proof](cutoff.md), a row attaining the maximum witnesses every hole via a legal option. Near the row there are only $2k+2$ possible opposite labels outside the absorption argument. Beyond the initial segment, the lists of surviving labels are fixed for each truncation, so they need no fresh choice at each step. The state count bounds the wait until repetition for that fixed truncation. A recurring terminal label would repeat in a parity class. This uses the distinctness of terminal values, without imposing distinctness on the interior cells.
+
+I compared 270 entries with the direct recurrence for the sharp example. The [research version](https://github.com/1337isnot1337/solved-conjectures/commit/ed94f3a4db527623e34d4d744b0f2bcf5b3a05b5) records the infinite argument. This supplement has the same review limits as the lower bound.
