@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
+
+The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
+
 ## 12 December 2026 — Typical order after deletion in translatable semigroups
 
 The [uniform theorem](results/grekos-group-orders/) gives $`S_T(h)/h\to2`$ for every translatable semigroup. The group constructions use symmetric bases and a count of simultaneous omissions in a vector space. The proof credits the earlier [one-sided theorem](https://github.com/1337isnot1337/solved-conjectures/issues/1597) and [upper bound](https://github.com/1337isnot1337/solved-conjectures/issues/1620). The exact value is obtained for groups of exponent two and those with every positive integral dilate of full cardinality. The [prime-field extension](results/grekos-group-orders/sharp.md) gives the exact value at orders three through five in every infinite abelian group.
