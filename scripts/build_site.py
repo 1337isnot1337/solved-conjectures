@@ -189,6 +189,9 @@ SOURCE_TITLES = {
     "docs/formalization.md": "Lean formalization guide",
 }
 STATUS_LABEL_SLUGS = {
+    "Dong–Mani–Pham–Tidor’s odd-length conjecture": "odd-linear-equations",
+    "Costello–Elvin’s interval Ramsey multiplicity limit": "costello-elvin-interval-limit",
+    "Erdős–Graham’s proportional discrepancy question (Erdős 176)": "erdos-176-proportional",
     "Yan–Peng disjoint-union conjecture": "yan-peng-disjoint-unions",
     "Yan–Peng linear hypergraph conjecture": "yan-peng-linear-perfection",
     "Babson–Steingrímsson’s higher-degree integrality question": "babson-steingrimsson-integrality",

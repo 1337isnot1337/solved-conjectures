@@ -190,6 +190,24 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 | --- | --- | --- | --- |
 | [Mauldin’s matrix-ring dimension problem](results/mauldin-matrix-subrings/) | The dimensions above one for Borel subrings of the real two-by-two matrices are 2, 3 and 4. An analytic subring of any finite real coordinate product has dimension zero or at least one. | ⬜ Not formalized | [Proof](results/mauldin-matrix-subrings/PROOF.md) · [Sources and self-audit](results/mauldin-matrix-subrings/REVIEW.md) · [Algebra check](results/mauldin-matrix-subrings/check.py) |
 
+## Discrepancy of arithmetic progressions
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős–Graham’s proportional discrepancy question (Erdős 176)](results/erdos-176-proportional/) | For every fixed $`0<c<1`$, $`N(k,ck)`$ exceeds $`\exp(b_c k^{3/2}/\sqrt{\log k})`$ for all large $`k`$ and some $`b_c>0`$. One signing of all integers works for all sufficiently large lengths and every step up to this scale. | ⬜ Not formalized | [Proof](results/erdos-176-proportional/PAIRED-SCALES.md) · [One coloring](results/erdos-176-proportional/ONE-COLORING.md) · [Sources and author audit](results/erdos-176-proportional/AUDIT.md) · [Checks](results/erdos-176-proportional/check_scales.py) |
+
+## Arithmetic Ramsey multiplicity
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Costello–Elvin’s interval Ramsey multiplicity limit](results/costello-elvin-interval-limit/) | The minimum monochromatic proportion converges. For any fixed palette and finite list of homogeneous integer systems, all attainable color-pattern distributions converge as sets to the closure of the distributions from finite residue tables on subintervals. | ⬜ Not formalized | [Proof](results/costello-elvin-interval-limit/PROOF.md) · [Transfer](results/costello-elvin-interval-limit/TRANSFER.md) · [Orbit lemma](results/costello-elvin-interval-limit/ORBITS.md) · [Author audit](results/costello-elvin-interval-limit/AUDIT.md) · [Exact checks](results/costello-elvin-interval-limit/check_templates.py) |
+
+## Uncommon linear equations on intervals
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Dong–Mani–Pham–Tidor’s odd-length conjecture](results/odd-linear-equations/) | Every homogeneous equation of odd length at least three with nonzero integer coefficients of both signs is uncommon on the integers. One balanced coloring beats all individual random benchmarks for any fixed finite list of these equations. | ⬜ Not formalized | [Proof](results/odd-linear-equations/PROOF.md) · [Author audit](results/odd-linear-equations/AUDIT.md) · [Exact checks](results/odd-linear-equations/check_odd.py) |
+
 ## Commuting graphs of finite matrix rings
 
 | Result | Scope | Lean status | Evidence |
