@@ -209,3 +209,7 @@ measure of Lehmer's original example. The estimate leaves
 open the unrestricted problem and sequences whose block
 separation is insufficient relative to their exterior-root count.
 [Lehmer, 1933](https://doi.org/10.2307/1968172).
+
+## Short collisions among slow multipliers
+
+At sufficiently small absolute height, each short zero sum splits into vanishing subsums whose term ratios are roots of unity. On a density-one set of primes this gives an exact product formula in the stated degree ranges. Any $`t`$ distinct eligible multipliers within the allowed arity have at least $`\exp(t/5)`$ subset sums. The logarithmic bound on the total number of slow multipliers remains open. [Collision theorem](which-short-subset-sum-collisions-among-slow-multipliers-come-from-roots-of-unity.md) · [Entropy proof](an-exponential-lower-bound-for-subset-sums-of-distinct-roots-of-unity.md) · [Finite verifier](verify_cyclotomic_entropy_constant.py)
