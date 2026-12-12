@@ -19,10 +19,12 @@ This improves the lower coefficient $`1/4`$ from double counting. The gap to Sav
 
 Let $`L=\log_2 N`$. The [chain-count reduction](LOWER.md) compares the minimum number of convex subsets with the minimum product of the numbers of cups and caps over all point sets. Their base-two logarithms differ by $`O(L^{3/2}\sqrt{\log L})`$. Dividing by $`L^2`$ gives the same convergence question for either minimum. [Sources, scope and author checks](LOWER-REVIEW.md) · [Research proof](https://github.com/1337isnot1337/solved-conjectures/blob/2ced98d1201999cb23bfea6cda4767d712fa2ce2/research/erdos-hammer-838/LOWER.md)
 
+**Sharp bound for trees of clusters.** Partition recursively to singletons with at most $`N^{o(1)}`$ children per node. For each child require that each point in a sibling lies above all lines through pairs in that child or below all of them. There is no balance condition, and the children may interleave in horizontal order. The minimum log count in this class is $`(1/2+o(1))L^2`$. The proof also restricts the families of clusters that an unrestricted near-minimizer can contain if the general lower coefficient is below one half. [Proof](CLUSTERS.md) · [Scope, priority and tests](CLUSTERS-REVIEW.md) · [Research record](https://github.com/1337isnot1337/solved-conjectures/blob/2edeff3b0394624d645a952f948ee49927f81eef/research/erdos-hammer-838/CLUSTERS.md)
+
 ## Proofs
 
 - [Lower bound by counting chains at two resolutions](LOWER.md)
-
+- [The sharp coefficient for interleaved cluster trees](CLUSTERS.md)
 - [Exact convex probabilities in the binary limit](BINARY-LIMIT.md)
 - [Extremal density from balanced substitutions](DENSITY.md)
 - [Varying templates](FLAT-SUBSTITUTION.md)
@@ -30,6 +32,8 @@ Let $`L=\log_2 N`$. The [chain-count reduction](LOWER.md) compares the minimum n
 - [Earlier size-profile recurrence](COUNT-PROFILE.md)
 
 **Reproducible check.** Enumeration of planar subsets and exact limit coefficients. Run `python3 results/erdos-hammer-838/check_binary.py` from the repository root. [Verifier](check_binary.py) For the new lower bound, run `python3 results/erdos-hammer-838/check_lower.py` to verify the rational matrix certificate used in the proof. It also checks threshold counts and the numbers of inputs giving the same hull in finite configurations. [Certificate and hull checks](check_lower.py)
+
+Run `python3 results/erdos-hammer-838/check_clusters.py` to check the marked chain lengths, their encodings and the turns when an internal chain replaces a representative. [Cluster checker](check_clusters.py)
 
 **Review record.** Independent proof review is pending. [Discussion and checks](https://github.com/1337isnot1337/solved-conjectures/issues/832) · [Original research files](https://github.com/1337isnot1337/solved-conjectures/tree/17fbd24838da0aff7b8081d6338b5e03d601893b/research/erdos-hammer-838).
 
