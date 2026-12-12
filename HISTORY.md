@@ -14,27 +14,27 @@ The [uniform bound](results/gyarfas-tree-ramsey/) is linear in the number of edg
 
 ## 12 December 2026 — Hankel minors of packing counts
 
-The [overlap-one partial results](results/blitvic-kammoun-steingrimsson-overlap-one/) give Stieltjes moments from the first occurrence for all sufficiently long patterns with fixed endpoint gap. They also give quantitative log-convexity, positivity of increasing orders of Hankel minors for late shifts, and Stieltjes tails under an endpoint inequality. The unrestricted question remains open.
+[Partial results](docs/history-2026-12-12.md#hankel-minors-of-packing-counts)
 
 ## 12 December 2026 — A uniform gap of four between triangle Ramsey numbers
 
-The [four-cycle replacement](results/erdos-544-ramsey-gaps/) gives $`R(3,k+1)-R(3,k)\ge4`$ for all $`k\ge4`$, with equality at $`k=5`$. This partial result leaves the Erdős–Sós divergence problem open. The proof has author-side finite checks, no independent review and no Lean verification.
+[Lower bound and checks](docs/history-2026-12-12.md#a-uniform-gap-of-four-between-triangle-ramsey-numbers)
 
 ## 12 December 2026 — The exponent for dense iterated sumsets
 
-[Chae and Lee’s limit prediction](results/chae-lee-large-order/) holds for every finite abelian group. The proof selects a small set of summands that still generates many sums, then chooses a single set of holes meeting every large output. This resolves the question preceding Conjecture 5.1. The [separate disproof of the fixed-order formula](https://github.com/1337isnot1337/solved-conjectures/issues/1471) has its own record. The limit proof has author checks only and no Lean verification.
+[Limit theorem](docs/history-2026-12-12.md#the-exponent-for-dense-iterated-sumsets)
 
 ## 12 December 2026 — Energy and size of sets with squarefree sums
 
-The [Erdős–Sárközy partial theorem](results/erdos-1109-squarefree-sumsets/) bounds the energy by recursion over residue classes. With Yi Yu's four-fraction estimate it saves a factor larger than every fixed power of a logarithm against $N^{11/15}$. The subpower conjecture remains open.
+[Partial theorem](docs/history-2026-12-12.md#energy-and-size-of-sets-with-squarefree-sums)
 
 ## 12 December 2026 — Borel selection for agnostic VC learning
 
-A [sharp incidence theorem for Borel VC families](results/steinke-zakynthinou-agnostic-vc/MINIMAX.md) yields [proper learning](results/steinke-zakynthinou-agnostic-vc/RECONSTRUCTION.md) with information independent of sample size for all jointly Borel classes on standard Borel spaces. A [trace-cell criterion](results/steinke-zakynthinou-agnostic-vc/CELLS.md) gives linear dependence on dimension in a subclass. This written supplement leaves the general linear-rate problem and the previous verification status unchanged.
+[Learning bounds](docs/history-2026-12-12.md#borel-selection-for-agnostic-vc-learning)
 
 ## 12 December 2026 — Order-three symmetry in quadratic 3-to-1 functions
 
-Added [partial results on the two triplicate-function conjectures](results/quadratic-triplicate-functions/). In even dimension at least six the projection theorem lifts a symmetry after two output coordinates are discarded. Local criteria test the pairwise summation condition from one fibre or from quadratic forms on two copies of the inputs. The unrestricted questions remain open.
+[Partial results](docs/history-2026-12-12.md#order-three-symmetry-in-quadratic-3-to-1-functions)
 
 ## 11–12 December 2026 — Catalogue additions
 
