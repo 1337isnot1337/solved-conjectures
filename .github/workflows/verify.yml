@@ -38,6 +38,12 @@ jobs:
           python-version: '3.12'
       - name: Check the grid colorings for Erdos problem 917
         run: python3 results/erdos-917-critical-graphs/verify.py
+      - name: Check the cut bounds for Erdos problem 23
+        run: |
+          python3 results/erdos-23-vega/check_three_colours.py
+          python3 results/erdos-23-vega/check_independence.py
+          python3 results/erdos-23-vega/check_large.py
+          python3 results/erdos-23-vega/verify.py
       - name: Check the strong six-cycle construction
         run: python3 results/erdos-584-strong-c6/check.py
       - name: Check forbidden subset sum residues and small extremizers
