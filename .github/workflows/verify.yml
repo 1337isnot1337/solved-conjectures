@@ -83,6 +83,10 @@ jobs:
         run: python3 -B results/binary-sidon-spaces/check.py
       - name: Check Carlet differential support examples and identities
         run: python3 -B results/carlet-apn-linear-structures/check.py
+      - name: Check quadratic 3-to-1 symmetries and radical counts
+        run: |
+          python3 -I -B results/quadratic-triplicate-functions/check.py
+          python3 -I -B results/quadratic-triplicate-functions/check_radicals.py
       - name: Check Botsford boundary counts and path-hub cycle spectra
         run: python3 results/botsford-cycle-spectra/verify_counts.py
       - name: Check the four-critical minimum-degree construction
@@ -112,6 +116,8 @@ jobs:
           python3 -I -B results/proper-conflict-free-coloring/check.py
           python3 -I -B results/proper-conflict-free-coloring/check_lists.py
           python3 -I -B results/proper-conflict-free-coloring/random/check.py
+      - name: Check Poisson correlation and bounded gap identities
+        run: python3 results/poisson-correlations-bounded-gaps/check.py
       - name: Check the grid colorings for Erdos problem 917
         run: python3 results/erdos-917-critical-graphs/verify.py
       - name: Check AFKK random induced subgraphs
@@ -353,6 +359,8 @@ jobs:
         run: python3 -I -B results/plateaued-apn-exclude-multiplicities/check.py
       - name: Check APN scalar and field-line bounds
         run: python3 -I -B results/plateaued-apn-exclude-multiplicities/check_scalars.py
+      - name: Check quotient APN multiplicity bounds
+        run: python3 -I -O -B results/plateaued-apn-exclude-multiplicities/check_quotient.py
 
       - name: Check the binary Niho parity exclusion
         run: |
@@ -450,6 +458,8 @@ jobs:
           printf '%s  %s\n' 478d4a2390b93abf7832a289d46f991c7cb1afb56c64139809a8734f33dc16bb "$RUNNER_TEMP/erdos1011-23.g6" | sha256sum -c -
           c++ -O3 -std=c++20 -Wall -Wextra -Wpedantic deletions.cpp -o "$RUNNER_TEMP/erdos1011-deletions"
           "$RUNNER_TEMP/erdos1011-deletions" "$RUNNER_TEMP/erdos1011-23.g6" exceptions23.txt
+      - name: Check tree chromatic Ramsey charge transfers and conditioning bounds
+        run: python3 results/gyarfas-tree-ramsey/check_linear.py
       - name: Check the triangle-free occupancy score and conditional star laws
         run: |
           python3 results/buys-van-den-heuvel-kang-occupancy/verify.py
