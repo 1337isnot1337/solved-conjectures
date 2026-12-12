@@ -11,7 +11,7 @@ The [character argument](FOURIER.md) improves these bounds to $`\ell\le10`$, inc
 
 This removes low ranks in the [centered code formulation](https://github.com/YesterdaysLemon/conway-99-research/tree/85e705cc6c2a14d123120c93a847e30aaab1789e/attempts/wave171-pq-centered-code). It does not eliminate the high ranks. The constants alone would give $`\ell=1`$ and rank 43. No automorphism or absence of prisms is assumed.
 
-The [two-code test](MOD33.md) gives a separate equivalence using minimum vectors of a pair of lattices built from the full ternary and eleven-element projections. The existence of a passing pair is open.
+The [two-code test](MOD33.md) gives a separate equivalence using minimum vectors of a pair of lattices built from the full ternary and eleven-element projections. The existence of a passing pair is open. The [two projected triangle lattices](PROJECTIONS.md) give a limitation of the approach. After separate membership tests, matching the two projections of an integer combination has only a seven-primary obstruction.
 
 ## 1. Lift the point labels
 
