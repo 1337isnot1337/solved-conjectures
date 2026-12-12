@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — A sharp gap for the one-intersection graph
+
+[Unions of matching pairs](results/gyarfas-one-intersection/) disprove Question 9 of Gyárfás, Riasanovsky and Sherman-Bennett and answer Blázsik and Lemons’ Problem 3.3 with the same construction. It attains the chromatic Ramsey upper bound in every even uniformity from four and every odd number of colors from three. The [star extension](results/gyarfas-one-intersection/STARS.md) classifies when the ordinary Ramsey lower bound is sharp for stars in even uniformity at least four. The even-color conjecture remains separate.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
