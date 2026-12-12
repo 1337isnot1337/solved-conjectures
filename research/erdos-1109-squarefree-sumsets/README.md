@@ -11,3 +11,7 @@ For $N\ge1$, define $f(N)$ to be the largest cardinality of a set $A\subseteq[1,
 * [Low-energy examples at the known lower-bound scale](lower-bound-relations.md). Konyagin’s construction can avoid every short additive relation up to order proportional to the logarithm of the ambient size divided by its iterated logarithm. The size scale is credited to Konyagin.
 * [How often allowed residues must alternate](residue-intervals.md). For a polynomial-size counterexample, most prime squares in each suitable range would require polynomially many intervals of allowed residues, simultaneously in many orderings.
 * [Induced graph patterns after sieving small squares](graph-patterns.md). A single set that survives the small-prime sieve realizes every graph on a constant times the logarithm of the ambient size through square divisors of pair sums. This limits arguments based on a forbidden induced pattern.
+
+## 12 December continuation
+
+* [Energy by recursive slicing and an unrestricted saving](slicing.md). With $m=|A|$, the argument gives $E(A)\le m^{3-c/\log\log N}$ and, using Yu’s four-fraction estimate, $m\le N^{11/15-c'/\log\log N}$ for absolute positive constants and large $N$. The leading exponent is unchanged. The original subpower question and the stronger polylogarithmic suggestion remain open. [Dependencies and checks](slicing-audit.md)
