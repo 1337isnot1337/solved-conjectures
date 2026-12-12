@@ -8,7 +8,7 @@ Suppose a strongly regular graph with parameters $(99,14,1,2)$ exists and the [f
 * Given the marked graph and its incidence to the other 66 vertices, the only remaining choice is an orthogonal projection of rank **13** in dimension 37, or of rank **14** in dimension 38 in six exceptional cases. One entrywise integrality condition is necessary and sufficient. Each exceptional case forces a 3-eigenvector of squared length 14 on the marking.
 * Separately, **none of the 52 particular incidence matrices** in the [earlier test](../SHORT.md#three-forced-paths-and-a-limit-of-the-incidence-test) admits an exterior adjacency. That test supplied only one witness per orbit. This observation by itself excludes **zero** path orbits.
 
-The projection problem remains open. A graph could also have minimum $196/9$, where these marked graphs are not required. There is no symmetry assumption on the graph.
+The [third fibre obstruction](THIRD.md) requires between two and seven of the twelve other neighbours of $p$ to miss the marked six-cycle. The projection problem remains open. A graph could also have minimum $196/9$, where these marked graphs are not required. There is no symmetry assumption on the graph.
 
 ## How to encode both markings
 
