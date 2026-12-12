@@ -58,15 +58,44 @@ def binary_averages():
 def rail(q, step):
     graph = nx.path_graph(q+2)
     graph.add_edge(0, q+1)
-    for i in range(0, q, 4):
+    for i in range(1, q, 4):
         nx.add_path(graph, [i, *((i, j) for j in range(2*step-1)), i+step])
     return graph
+
+
+def pieces(q, step):
+    """Compressed ladder. Lengths stand for private paths in the graph."""
+    ladder = nx.Graph()
+    first, second = 6, 18*q
+    for i in range(1, q+1):
+        ladder.add_edge(i-1, i, cost=first)
+        ladder.add_edge(1-i, -i, cost=second)
+        if step == 2:
+            ladder.add_edge(i, -i, cost=3)
+    # Closing at a fresh vertex avoids enumerating exponentially many dead ends.
+    closed = ladder.copy()
+    closed.add_edge("cap", q, cost=0)
+    closed.add_edge("cap", -q, cost=0)
+    paths, cycles = Counter(), []
+    for cycle in nx.simple_cycles(closed):
+        length = nx.path_weight(closed, cycle+[cycle[0]], "cost")
+        if "cap" in cycle:
+            paths[length] += 1
+        else:
+            cycles.append(length)
+    base = (first+second)*q
+    expected = [base]
+    if step == 2:
+        expected += [3+i*(first+second) for i in range(q)]
+    assert paths == Counter(expected)
+    assert all(n % 3 == 0 for n in cycles)
+    assert len(cycles) == (q*(q+1)//2 if step == 2 else 0)
+    return ladder, set(paths), len(cycles)
 
 
 def examples():
     counts = Counter()
     for q in (8, 16, 32):
-        length = 18*q*q
         for step in (1, 2):
             piece = rail(q, step)
             local = Counter(map(len, nx.simple_cycles(piece)))
@@ -75,37 +104,32 @@ def examples():
             lengths = {len(p)-1 for p in nx.all_simple_paths(piece, 0, q+1)}
             assert lengths == {1} | {q+1+step*i for i in range(q//4+1)}
             counts["rail cycles"] += local.total()
-            whole = nx.path_graph(length+1)
-            start = 0
-            chain = {0}
+            ladder, other, count = pieces(q, step)
+            counts["ladder cycles"] += count
+            whole = nx.Graph()
+            for x, y, length in ladder.edges(data="cost"):
+                nx.add_path(whole, [x, *(("ladder", x, y, j) for j in range(length-1)), y])
+            start = q
+            chain = {2*(q+1)}
             for i in range(q):
-                end = (i, "end") if i < q-1 else length
-                names = {x: (i, x) for x in piece}
-                names.update({0: start, q+1: end})
-                whole.add_edges_from((names[x], names[y]) for x, y in piece.edges)
-                start = end
+                nx.add_path(whole, [start, ("link", i), (i, 0)])
+                whole.add_edges_from(((i, x), (i, y)) for x, y in piece.edges)
+                start = (i, q+1)
                 chain = {x+y for x in chain for y in lengths}
-            other = {length}
-            if step == 2:
-                for i in range(6, length+1, 6):
-                    nx.add_path(whole, [0, ("in", i), ("out", i), i])
-                    other.add(3+length-i)
-                # Deleting the common terminal leaves a tree on this side.
-                spoke_cycles = {3+i for i in range(6, length+1, 6)}
-                spoke_cycles |= {6+i for i in range(6, length, 6)}
-                assert all(n & (n-1) for n in spoke_cycles)
+            nx.add_path(whole, [start, ("link", q), -q])
             crossing = {x+y for x in chain for y in other}
             assert all(n & (n-1) for n in crossing)
-            assert 19*q*q+q in crossing
-            assert min(dict(whole.degree()).values()) == 2 and nx.is_biconnected(whole)
-            distances = nx.single_source_shortest_path_length(whole, 0)
+            assert 19*q*q+9*q+2 in crossing
+            assert set(dict(whole.degree()).values()) == {2, 3}
+            assert nx.is_biconnected(whole)
+            distances = nx.single_source_shortest_path_length(whole, q)
             if step == 2:
-                assert max(distances.values()) <= 2*q+5
+                assert max(distances.values()) <= 16*q+3
             else:
-                assert distances[length//2] == length//2
-                assert max(distances[x] for x in whole if isinstance(x, tuple)) <= 2*q+5
+                assert distances[-q//2] >= 9*q*q
+                assert max(distances[i, x] for i in range(q) for x in piece) <= 5*q+2
             counts["graphs"] += 1
-            counts["distinct crossing lengths per graph"] += len(crossing)
+            counts["crossing lengths summed over graphs"] += len(crossing)
     print("Obstructions", counts)
 
 
