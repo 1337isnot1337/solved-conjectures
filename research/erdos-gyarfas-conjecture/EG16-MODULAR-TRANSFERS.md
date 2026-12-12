@@ -8,16 +8,19 @@ Fix distinct vertices $`s,t`$ of a 3-vertex-connected graph $`G`$. Call a simple
 
 **Theorem.**
 
-1. The image of $`L`$ modulo two is the entire binary cycle space. Some edge $`e`$ disjoint from $`s,t`$ admits four monitored cycles satisfying
-   ```math
+**Binary span and one edge.** The image of $`L`$ modulo two is the entire binary cycle space. Some edge $`e`$ disjoint from $`s,t`$ admits four monitored cycles satisfying
+
+```math
                      C_1+C_2-C_3-C_4=2\mathbf1_e .
-   ```
-2. Suppose also that $`G`$ is cubic. Then the displayed identity holds for **every** edge outside the union of all three-edge cuts separating $`s`$ from $`t`$, and for none inside this union. At least $`(|V(G)|-2)/2`$ edges qualify.
-3. In the cubic case $`L`$ consists exactly of the integer vectors $`z`$ satisfying
-   ```math
+```
+
+**Eligible edges.** Suppose also that $`G`$ is cubic. Then the displayed identity holds for **every** edge outside the union of all three-edge cuts separating $`s`$ from $`t`$, and for none inside this union. At least $`(|V(G)|-2)/2`$ edges qualify.
+**Integer lattice.** In the cubic case $`L`$ consists exactly of the integer vectors $`z`$ satisfying
+
+```math
    \sum_{e\ni v} z_e\equiv0\pmod2 \quad(v\in V(G)),\qquad
    \sum_{e\in F} z_e=0\quad(F\text{ a three-edge cut separating }s,t).
-   ```
+```
 
 This concerns connected representatives. In particular, fixing integer weights on the edges of a cubic graph, one can test **all** congruences shared by the simple cycles through both vertices using only vertex parities and the minimum cuts between them. We give the test below. This still leaves the problem of obtaining one prescribed total length. A signed sum equal to two need not exhibit a pair with difference two.
 
