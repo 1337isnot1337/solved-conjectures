@@ -313,6 +313,8 @@ jobs:
           python3 results/gyarfas-nearly-bipartite/check_grid.py
       - name: Check exact-weight strong WOM encoding and decoding
         run: python3 results/constant-weight-strong-wom/verify.py
+      - name: Check the inverse APN switching spaces
+        run: python3 -I -B results/inverse-apn-switching/check.py
       - name: Check the Steiner triple system sail counts
         run: python3 results/steiner-triple-system-sail/verify.py
       - name: Check finite-field blocking pencils

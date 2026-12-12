@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — An invariant under APN switching
+
+[The inverse switching theorem](results/inverse-apn-switching/) determines every Boolean switch of inversion in odd dimensions. It answers Edel and Pott's invariant question by identifying an entire switching class through a graph symmetry. The unrestricted APN degree and single-change questions remain open.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
