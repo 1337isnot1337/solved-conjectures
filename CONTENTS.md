@@ -143,6 +143,12 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 | --- | --- | --- | --- |
 | [Parashar’s regular constituent conjecture](results/parashar-gln-regular-principal-series/) | For every $`n\ge2`$, every $`\ell\ge2`$, every finite commutative local principal ideal ring $`\mathcal{O}_\ell`$, and every torus character $`\chi`$, the principal series representation $`\mathop{\mathrm{Ind}}_B^{\mathrm{GL}_n(\mathcal{O}_\ell)}(\chi)`$ contains a unique irreducible regular constituent, with multiplicity one and an explicit closed-form dimension. | ⬜ Not formalized | [Proof](results/parashar-gln-regular-principal-series/PROOF.md) · [Independent review and prior art](results/parashar-gln-regular-principal-series/REVIEW.md) · [Exact verifier](results/parashar-gln-regular-principal-series/verify.py) |
 
+## Graph packing with bounded common neighborhoods
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Cames van Batenburg–Kang’s bounded-codegree graph packing problem](results/packing-bounded-codegree/) | For maximum degrees $`D,d`$ a fixed bound on triple common neighborhoods in the first graph gives packing at $`n\ge D+1+C_t Dd/\log(D+2)`$. With bounded pair codegrees it also suffices that $`n\ge D+C_t d^2`$. | ⬜ Not formalized | [Proof](results/packing-bounded-codegree/PROOF.md) · [Random bijection](results/packing-bounded-codegree/BIJECTION.md) · [Larger orders](results/packing-bounded-codegree/GROUPS.md) · [Sources](results/packing-bounded-codegree/SOURCES.md) · [Self-audit](results/packing-bounded-codegree/REVIEW.md) |
+
 ## Dense color-critical graphs
 
 | Result | Scope | Lean status | Evidence |
@@ -645,6 +651,8 @@ The [wild-number proof](results/wild-number-complete-graphs/) covers Conjecture 
 These are mathematical claims with explicit proofs and computer checks, **not peer-reviewed publications**. A literature search cannot establish that a counterexample or stronger theorem is the first discovery. Please cite the primary publications when discussing the original conjectures.
 
 ## Primary sources
+
+- **Cames van Batenburg–Kang’s bounded-codegree graph packing problem.** [Cames van Batenburg and Kang, *Packing Graphs of Bounded Codegree*, pp. 738–739](https://doi.org/10.1017/S0963548318000032). The [source note](results/packing-bounded-codegree/SOURCES.md) identifies the request about degree-product terms preceding the separate triangle-free question.
 
 - **Matijasevick’s odd-target conjecture.** [Matijasevick, *Forbidden subset sums in a linear range*, Section 9, Conjecture 9.4](https://arxiv.org/abs/2611.17205v1). See also [Erdős and Graham (1980), p. 59](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf#page=55) for the original strict cutoff.
 
