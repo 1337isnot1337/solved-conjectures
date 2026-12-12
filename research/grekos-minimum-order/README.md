@@ -62,3 +62,7 @@ If there are three columns, take three rows. The diagonal is a forbidden triangl
 * If $`M=A`$, among any $`k`$ elements at most $`k`$ unordered pairs, counting loops, can have a nonunique sum in the whole basis. This controls incidence, not the maximum number of representations of a single sum.
 
 The proof is a written argument by OpenAI Codex for Cinna Davis. It uses the replacement idea in the [five-term upper bound](../grekos-typical-order/upper.md). Here four-term omissions force reflected elements instead of immediately ruling out a repeated pair. No independent review or formal verification has been performed.
+
+## A finite construction
+
+The [hyperbola construction](hyperbola.md) gives finite groups with a Sidon basis of order three in which one deletion raises the order to five and every other deletion raises it to four. Its exceptional point and one omitted group element do not supply an iteration over the integers.
