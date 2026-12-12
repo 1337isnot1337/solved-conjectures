@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Fixed proportional discrepancy in arithmetic progressions
+
+[The paired-scale construction](results/erdos-176-proportional/) answers the interior exponential question in [Erdős 176](https://www.erdosproblems.com/176) negatively for every fixed positive proportion below one. It also gives a stronger lower bound at the previously resolved monochromatic endpoint. The [audit](results/erdos-176-proportional/AUDIT.md) records the sources, earlier constructions and finite checks. Written proof without independent review or Lean verification.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.

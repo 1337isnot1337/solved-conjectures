@@ -95,6 +95,12 @@ If deleting an edge leaves components of orders $`g\ge h`$, replacing it by a pa
 
 For an internal tree of any topology, separated sums of exterior arm orders identify the internal splits once the decorated arms are recovered. This gives density-one results for independent exterior orders in explicit intervals. [Theorem](docs/research-results/stanley-tree-subdivisions/ARBITRARY-CORE.md) · [Review](docs/research-results/stanley-tree-subdivisions/ARBITRARY-CORE-REVIEW.md)
 
+## Discrepancy of arithmetic progressions
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős–Graham’s proportional discrepancy question (Erdős 176)](results/erdos-176-proportional/) | For every fixed $`0<c<1`$, $`N(k,ck)`$ exceeds $`\exp(b_c k^{3/2}/\sqrt{\log k})`$ for all large $`k`$ and some $`b_c>0`$. One signing of all integers works for all sufficiently large lengths and every step up to this scale. | ⬜ Not formalized | [Proof](results/erdos-176-proportional/PAIRED-SCALES.md) · [One coloring](results/erdos-176-proportional/ONE-COLORING.md) · [Sources and author audit](results/erdos-176-proportional/AUDIT.md) · [Checks](results/erdos-176-proportional/check_scales.py) |
+
 ## Commuting graphs of finite matrix rings
 
 | Result | Scope | Lean status | Evidence |
