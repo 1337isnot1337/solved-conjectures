@@ -83,8 +83,39 @@ def check_deletion_bounds():
         require(((r - 2 - a/2)/(r - 1))**(r - 1) < F(2, r - 1))
 
 
+def check_pinned_seven():
+    a, d, g = F(7, 12), F(23, 125), F(33, 200)
+    b, t, upper = F(319, 2000), F(18, 25), F(5, 6)**6
+    p = 1 - b
+
+    def excludes(x, lower):
+        require(x > ((5 - lower) / 6)**6)
+
+    def phi(y):
+        return (1 - y/7)**7
+
+    excludes(b, a)
+    excludes(F(1, 3), a + 1 - 3*upper)
+    second = 4*a*p**2 / (4*p - 1) - t*b
+    third = F(1, 2) + t*(F(1, 2) - 2*b) - phi(1 + 2*t*p - phi(t*(1 + 2*p)))/2
+    for lower in (second, third):
+        excludes(b, lower)
+        require(lower >= a*(1 - d))
+    excludes(F(1, 4), t/2)
+    require((a + t)**6 < 2**5 and (4*t)**6 < 4**5 and (2*t)**6 < 2**5)
+    A = F(267, 10)
+    require(1 + 900*(d - b)/(1 - b) > A)
+    disc = (g - A*(1 - d))**2 - 4*(1 - d)*g*(900 - A)
+    require(disc == -F(70122879, 25000000) < 0)
+    c = F(79, 5) * F(4, 5)**4
+    require(5*A - 900*(6*d - 1) - 6*c == F(6687, 6250) > 0)
+    require(900*(1 - d) - 5*A - c == F(3715177, 6250) > 0)
+    require(900*d - 5*A + c == F(241073, 6250) > 0)
+
+
 if __name__ == "__main__":
     check_examples()
     check_bounds()
     check_deletion_bounds()
+    check_pinned_seven()
     print("Passed both 5 x 5 x 5 grids and the link and deletion inequalities through r = 8.")
