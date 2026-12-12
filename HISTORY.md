@@ -1,5 +1,9 @@
 # History
 
+## 11–12 December 2026 — Catalogue additions
+
+The [publication record for 11–12 December](docs/history-2026-12-11-12.md) links the proofs, counterexamples, source records and verification details for the new catalogue entries.
+
 ## 12 December 2026 — Erdős–Sauer decomposition at bounded multiplicity
 
 The [new partial theorem](docs/research-results/erdos-sauer-multiplicity/MULTIPLICITY.md) gives the exact decomposition bound at multiplicity three for $`r\ge3`$ and up to $`c\,r\log r`$ for each fixed $`0<c\lt1/2`$ and sufficiently large uniformity. The [source audit](docs/research-results/erdos-sauer-multiplicity/MULTIPLICITY-AUDIT.md) tracks earlier results including Yu’s linear range. The unrestricted conjecture stays open.
