@@ -6,6 +6,8 @@ The [sharp inverse power-map inequality](POWER-MAPS.md) gives the conjectured bo
 
 The [finite force inequality](FORCES.md) bounds the product of the geometric mean pair distance and total normalized force from below by one half. The [extremal-set reduction](EXTREMAL.md) gives necessary conditions on any first failure, including a rational square, ties between covering partitions and an integral identity. The estimate needed for several disks remains open.
 
+The [two-interval comparison](TWO-CONTINUA.md) proves the conjecture for two components when the smallest enclosing disk is supported by a diameter. The proof transfers logarithmic energy from two intervals using inverse coefficient estimates and nested equilibrium measures.
+
 ## Exact cover for collinear zeros
 
 Let $Q(z)=\prod_{j=1}^n(z-x_j)$ with each $x_j$ real, and let $`I=\{t\in\mathbb R:|Q(t)|\le1\}`$. This is compact and is a finite union of disjoint closed intervals $[a_i,b_i]$. Every component contains a root: otherwise $\log|Q(t)|$ is strictly concave between the nearest roots, and cannot have a sublevel component strictly inside that gap. On either infinite outer gap, $|Q|$ is monotone away from the roots. Thus the number of intervals $m$ is at most $n$, and none of them is a singleton.
