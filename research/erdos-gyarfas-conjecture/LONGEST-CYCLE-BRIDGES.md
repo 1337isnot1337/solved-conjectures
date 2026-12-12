@@ -96,6 +96,93 @@ Also, some region has at most two assigned vertices with both cycle
 neighbors in $S$, since otherwise all $b_i$ vanish. This observation
 applies repeatedly on deleting regions and recomputing $S$.
 
+## Two mixed marks and one skipped vertex
+
+The following refinement of the parity step is useful when a gap has
+a single obstruction.
+
+**Lemma.** Let $B$ be a cycle and $P$ a set of at least two
+nonconsecutive marks on it. Add chords from unmarked vertices to marks,
+at most one per unmarked vertex. Call a mark mixed on a Hamilton cycle
+if exactly one incident edge of that cycle is a chord. If any Hamilton
+cycle other than $B$ exists, each such cycle minimizing the number of
+chords has at least two mixed marks.
+
+**Proof.** Let $D$ be a minimizing cycle and work in $J=B\cup D$.
+Let $R$ be the marks incident to a chord of $D$. All edges of $B$ not
+incident to $P$ remain on $D$. Indeed, $P$ is independent in $J$, so
+both cycles have exactly twice as many edges incident to $P$ as there
+are marks and all edges off $P$ are old. In particular $J-R=B-R$, a
+union of as many paths as there are vertices of $R$. At least two marks
+are active, since a Hamilton cycle agreeing off a single vertex must
+also agree there, by the degrees required at its two neighbors.
+
+Suppose there is at most one mixed mark. At most one edge of $B$
+incident to $R$ is retained by $D$. Every endpoint of a path of $B-R$
+has degree three in $J$ unless it has no chord in $D$, in which case
+all old edges there are retained. Thus at most one endpoint has degree
+two. It cannot be a singleton path, since both its incident edges would
+be retained at active marks.
+
+Choose the path with this exceptional endpoint, or any path if there
+is none. Some endpoint of the chosen path has an incident chord $e$
+in $D$. All endpoints of the other paths have odd degree. Apply
+[Li and Liu, Lemma 2.4(2)](https://arxiv.org/pdf/2406.07942v2) to
+$J$ with marked set $R$ and the chosen path last. Another Hamilton
+cycle $D'$ uses $e$. It can use only chords of $D$, so minimality
+forces it to use all of them. By Lemma 2.4(1) both cycles contain all
+edges off $R$. With at most one old edge incident to $R$ left to
+choose, they must coincide, since two distinct simple cycles cannot
+differ by just a single edge exchange. This contradicts the choice of
+$D'$.
+
+**Shortening a gap.** Return to the original longest $C$ and the
+assigned sets, now assuming no four-cycle. Choose one mark per region,
+independent on $C$, with at least two marks. If the sum of their
+weights is two, each edge from a mark to the complement of $S$ leads
+into a run of at least two vertices outside $S$.
+
+Indeed the two edges lead into different gaps by the gap test. Suppose
+one starts a segment $pxy$ with $p$ marked, $x$ outside $S$, and $y$
+in $S$. The vertex $y$ is unmarked, since otherwise both boundary
+edges concern the same gap. It is assigned to a different region from
+$p$ by the two-step restriction. Temporarily delete $x$ and join $p$
+to $y$, forming a shorter cycle $B$ with the same independent marks.
+The star chords joining unmarked assigned vertices to their marks
+remain genuine chords. All gaps except at most one now have support at
+both endpoints, including a singleton gap if the shortened gap has
+only one vertex.
+
+[Li and Liu, Lemma 2.5](https://arxiv.org/pdf/2406.07942v2) gives a
+second Hamilton cycle on this auxiliary graph. Take one minimizing its
+number of chords. By the lemma above it has at least two mixed marks.
+Lifting each region as in the gap test gains at least two edges overall.
+If the temporary edge is retained, put back the original two-edge path
+through $x$. Otherwise the lifted cycle already lies in $G$. Even
+without putting $x$ back, the length is at least one more than that of
+$C$, impossible.
+
+**Consequences.** In a graph without a four-cycle, a cut with $D=6$
+requires all three runs of the complement of $S$ to have length at
+least two. Indeed all boundary vertices in $S$ occur in the minimizing
+triples and each color has total weight two. With just one region this
+follows directly from the two-step restriction.
+
+More generally, at least five vertices of $C$ lie outside $S$. Otherwise
+there are at most eight crossing edges. Six would require at least six
+vertices outside by the preceding paragraph. With eight, all four
+outside vertices are isolated along $C$. Among the three color classes
+of minimizing triples some class has total weight two, since each has
+weight at least two and the sum is at most eight. This contradicts the
+shortening argument. The single-region case again follows directly.
+
+In particular **every longest cycle in a 3-connected cubic graph
+without a four-cycle has at least three chords**. In the non-Hamiltonian
+case the vertices outside $S$ are exactly the chord ends, in pairs. In
+the Hamiltonian case each vertex is a chord end and the order is at
+least six, since the only smaller simple cubic graph is the complete
+graph on four vertices. The Petersen graph again attains the bound.
+
 ## Cubic specialization and a dyadic restriction
 
 Let $G$ be 3-connected, cubic and non-Hamiltonian. Each component off
@@ -196,3 +283,32 @@ conjecture repositories and Mathlib searches. Coverage is bounded.
 Some GitHub, OpenAlex and citation requests were rate limited, indexing
 of new deposits is incomplete and private work is outside the search.
 No claim of priority or of independent review.
+
+A second scan on the same date included “three chords” with “every
+longest cycle”, “C4-free”, “3-connected cubic”, “girth” and “bound
+vertices”, and the exact phrases “component bound” and “four-edge
+switch” with “chordless longest cycle”. The last two identify the
+November note directly. [Wu and Zhang, Theorem 1.5](https://arxiv.org/abs/2511.03422)
+use a lower bound on circumference to force a chord. The three-chord
+consequence above uses cubicity, 3-connectivity and the exclusion of
+a four-cycle instead. The earlier two-chord theorem of Li and Liu
+allows four-cycles. GitHub code search was intermittently rate limited.
+
+## Finite check
+
+Run the [Python check](check_longest_cycle_bridges.py) with Python 3.12
+from this directory using the following command.
+
+```sh
+python3 check_longest_cycle_bridges.py
+```
+
+It enumerates base cycles of orders four through eleven with marked sets
+up to rotation and reflection, allowing at most one chord per unmarked
+vertex. It lists all Hamilton cycles, minimizing the pair consisting of
+the number of chords and then the number of mixed marks among alternatives.
+The 12 December run checked 147,961 configurations. All 68,536 with at
+most one deficient gap had an alternative. Of the 95,119 configurations
+with an alternative, all minima had at least two mixed marks and 81,027
+had exactly two. This tests the auxiliary lemma only. The arbitrary-order
+argument above is independent of enumeration.
