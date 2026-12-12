@@ -18,6 +18,10 @@ Here $\tau$ denotes the minimum number of points meeting all triples. The proof 
 
 The [finite check](check_thirteen.py) tests deletion counts and enumerates completions with ten vertices and seven edges after fixing the leaf and its two outer edges. It finds 372 admissible labelings when those two edges are disjoint and 318 when they intersect. Exactly two types with the distinguished leaf are tight, with 32 and 33 minimum transversals, agreeing with [the earlier examples](ZERO.md). These checks do not prove the general inequality. The proof is written, with no independent review or Lean verification.
 
+## The remaining 6/11 case
+
+The [I11 leaf classification](LEAF.md) shows that under the smaller-system induction hypothesis the only connected subcubic zero-slack systems with a leaf are a single edge and the two ten-point examples. It uses a [finite obstruction and extension check](check_leaf.py). In particular a smallest violation of the [6/11 proposal](I11.md) must have slack minus one. The slack-one component after a cubic deletion remains an obstruction.
+
 ## Earlier uniform gain
 
 The [hand proof](UNIFORM.md) gives the candidate bound
