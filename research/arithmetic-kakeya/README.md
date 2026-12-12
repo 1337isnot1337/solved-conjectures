@@ -1,6 +1,9 @@
 # What the starting points must reveal about the steps
 
 [A strict improvement of the Katz–Tao exponent](strict.md) uses a different argument. See the [explicit gap](gap.md) and [author audit](audit.md). The full arithmetic Kakeya problem remains open.
+
+[Long progressions with arbitrary positive real steps](long.md) gives a separate lower bound for the union, including a version with missing terms. For example, when the length is the fourth root of the number of steps, the exponent in the union size is at least seven eighths up to a vanishing loss. See the [audit](long-audit.md) and [finite checks](long_check.py).
+
 For each positive integer $`d\le N`$, choose an arbitrary integer $`a_d`$ and put
 
 ```math
