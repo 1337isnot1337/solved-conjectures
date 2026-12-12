@@ -393,3 +393,33 @@ z0 a1 o a2 z1 b1
 z0 a1 o a2 x2 b2
 ```
 Thus the rim's direct exterior attachments cannot shortcut each other. The wheel itself has only 6-, 10-, and 12-cycles (two spokes and one or two rim segments, or the full rim), so this does not yet eliminate the cluster. The next question is whether the exterior can meet all nine separated attachments without a dyadic lift. Working deduction, self-audited, independently unreviewed; no priority claim.
+
+## The wheel forbids short exterior connections across its attachment classes, 08:14 UTC
+
+Delete the induced wheel from the original bipartite graph, leaving exterior graph H. For a rim port p write p' for its distinguished exterior neighbor. An exterior p'-to-q' path of length L together with an internal wheel p-to-q path of length D gives a simple cycle of length L+D+2: the two paths are vertex-disjoint and the two attachment edges are distinct. In particular the following separation holds in H (infinite distance is allowed):
+- Between two distinct b_i' the distance is at least 12.
+- Between any b_i' and any of the six x_j',z_j' the distance is at least 7.
+
+For the first assertion, bipartiteness and distinctness give a positive even length. For b0,b1 the wheel has path lengths 4,6,8,10, with witnesses below. The required exclusions for L=2,4,6,8,10 use D=4,10,8,6,4 respectively. Rotation and reversal cover the other pairs.
+```
+b0 z0 a1 x1 b1
+b0 x0 a0 o a1 x1 b1
+b0 x0 a0 z2 b2 x2 a2 z1 b1
+b0 x0 a0 z2 b2 x2 a2 o a1 x1 b1
+```
+For the second assertion L is odd. Independence already excludes 1. To exclude L=3,5 it suffices to give wheel paths of lengths 11 and 9 respectively, which close to 16. For each rotated pair these are the two witnesses (length nine first):
+```
+x0 a0 o a2 z1 b1 x1 a1 z0 b0
+x0 a0 z2 b2 x2 a2 z1 b1 x1 a1 z0 b0
+x0 a0 z2 b2 x2 a2 o a1 x1 b1
+x0 b0 z0 a1 o a0 z2 b2 x2 a2 z1 b1
+x0 a0 o a1 x1 b1 z1 a2 x2 b2
+x0 b0 z0 a1 x1 b1 z1 a2 o a0 z2 b2
+z0 a1 x1 b1 z1 a2 o a0 x0 b0
+z0 a1 x1 b1 z1 a2 x2 b2 z2 a0 x0 b0
+z0 b0 x0 a0 z2 b2 x2 a2 z1 b1
+z0 b0 x0 a0 z2 b2 x2 a2 o a1 x1 b1
+z0 a1 x1 b1 z1 a2 o a0 z2 b2
+z0 b0 x0 a0 o a1 x1 b1 z1 a2 x2 b2
+```
+These conditions apply to arbitrary exterior size and exclude connecting paths, not just overlapping immediate neighbors. No upper bound on the exterior distances has been shown, and this does not eliminate the wheel cluster. Self-audited working deduction, independently unreviewed, with no priority claim.
