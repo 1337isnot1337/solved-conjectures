@@ -6,15 +6,21 @@
 
 Suppose every four points of a finite set of reals determine at least five distances. Draw a triple for every three-term progression. Let $N$ count all points, $n$ the nonisolated points, $m$ the triples, and $c$ the nontrivial components. Let $h$ be the largest size of a subset with all positive distances distinct.
 
+## Beyond six elevenths
+
+The [degree-three bound](FORTY-TWO.md) and [transfer argument](TRANSFER.md) give the candidate bound $h\ge(203N+119c)/372$ in unrestricted degree. The gain over $6/11$ is $1/4092$ and the gap to $5/9$ is $11/1116$. This uses the exclusion of $Q_8$ proved by Open Problems Lab. The degree-three result alone gives $23N/42$ when no point is in more than three progressions. The [chains](CHAIN.md) explain why some stronger choices of coefficients fail even without $Q_8$.
+
+The finite checks for the new steps are [prescription closure](check_prescriptions.py), [small configurations and 27-point attachments](check_forty_two.py) and [the 17-point test](check_transfer.py). These results continue the same unresolved problem. No independent review or Lean verification.
+
 ## Six elevenths
 
-The [new proof](THIRTY-THREE.md) gives the sparse I11 inequality $11\tau\le3n+2m$ of [Turcotte, Section 7](https://github.com/hturcotte1/Erdos-757/blob/19e4584ad10efc9dcff1c781035a97eaeb098fc4/results/FINAL_REPORT.md). It uses $33\tau\le8n+7m+4$ on connected critical systems, where every edge deletion lowers the minimum transversal size. It follows that $h\ge(6N+4c)/11$. The gap to the construction is $1/99$ in density.
+The [proof](THIRTY-THREE.md) gives the sparse I11 inequality $11\tau\le3n+2m$ of [Turcotte, Section 7](https://github.com/hturcotte1/Erdos-757/blob/19e4584ad10efc9dcff1c781035a97eaeb098fc4/results/FINAL_REPORT.md). It uses $33\tau\le8n+7m+4$ on connected critical systems, where every edge deletion lowers the minimum transversal size. It follows that $h\ge(6N+4c)/11$. The gap to the construction is $1/99$ in density.
 
-The [ten-point](check_thirteen.py), [four-colour](check_leaf.py) and [attachment checks](check_thirty_three.py) are part of the argument. The last checks 87,140,145 ways of attaching a new point on three triples to the remaining leaf cases. This is a candidate proof without independent review. The earlier bounds and intermediate steps below are historical.
+The [ten-point](check_thirteen.py), [four-colour](check_leaf.py) and [attachment checks](check_thirty_three.py) are part of the argument. The last checks 103,880,481 ways of attaching a new point on three triples to the remaining leaf cases. This is a candidate proof without independent review. The earlier bounds and intermediate steps below are historical.
 
 ## Thirteen twenty-fourths
 
-The [new proof](TWENTY-FOUR.md) gives a candidate lower bound of $13/24$ using
+The [proof](TWENTY-FOUR.md) gives a candidate lower bound of $13/24$ using
 
 ```math
 24\tau\le6n+5m+c,\qquad h\ge(13N+9c)/24.
