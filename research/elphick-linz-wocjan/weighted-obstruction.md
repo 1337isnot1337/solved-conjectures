@@ -2,7 +2,7 @@
 
 Date: 2026-11-24. Coordination: [issue #314](https://github.com/1337isnot1337/solved-conjectures/issues/314).
 
-**Status: rigorous partial result / method obstruction. The original simple-graph conjecture remains open.** No Lean verification and no independent specialist review. The finite arithmetic below was checked using exact integer arithmetic. Priority of this particular obstruction has not been established.
+**Historical partial result.** No Lean verification and no independent specialist review. The finite arithmetic below was checked using exact integer arithmetic. Priority of this particular obstruction has not been established.
 
 ## Target and literature check
 
@@ -133,4 +133,8 @@ Run [check.py](check.py) with Python 3. It uses only the standard library, check
 
 Discovery: random greedy maximal $K_4$-free supports, alternating projection onto nonnegative supported matrices and rank-three positive spectral parts, followed by integer rounding of the Gram vectors and exact validation. The weighted theorem and completely positive approach are credited to the authors above. No claim is made about first discovery of this particular counterexample.
 
-Next mathematical task: determine whether a rank-constrained inequality can be proved specifically for diagonal scalings of unweighted adjacency matrices, or construct an actual simple graph that violates the original conjecture. The arbitrary-weight route is obstructed. No active reservation is asserted.
+## Subsequent disproof for simple graphs
+
+On 12 December 2026, Fu-Tao Hu posted [*Infinitely Many Counterexamples to a Conjecture of Elphick, Linz and Wocjan*](https://doi.org/10.5281/zenodo.25109542). [Corollary 10, p. 7](https://zenodo.org/records/25109542/files/deterministic_clique_counterexamples.pdf#page=7) gives a connected simple graph for which the sum in [Conjecture 2](https://arxiv.org/pdf/2101.05229v3#page=6) strictly exceeds its proposed upper bound. In the paper's notation, $`D_k`$ uses squared positive parts, so taking the clique number for $`k`$ includes exactly the required terms even when there are fewer positive eigenvalues. Theorem 1 and Corollary 2 give infinite families.
+
+Hu's manuscript is a preliminary draft. This update records a source and statement check, with no independent verification of the construction. The November work here concerned arbitrary edge weights and the limits of a specific transfer. Credit for the simple-graph disproof belongs to Hu. [Issue #314](https://github.com/1337isnot1337/solved-conjectures/issues/314) is withdrawn as a discovery target.
