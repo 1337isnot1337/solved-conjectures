@@ -2,11 +2,7 @@
 
 Research bound for [#155](https://github.com/1337isnot1337/solved-conjectures/issues/155) and [Dawkins, Nappo, Tong and Zimbizi, Conjecture 6.1](https://arxiv.org/html/2610.22142v1#S6). This controls a third-order term in counting cuts. It applies at all four unresolved odd orders. It does not settle any of them.
 
-Adjoin the root $z$ as in the [five-triple reduction](README.md). Fix any one-factorization on $n+1$ points with $n=2s+1$ and $s\ge5$. Write $x_A$ for the number of colours pairing # Simultaneous closures of two triples
-
-Research bound for [#155](https://github.com/1337isnot1337/solved-conjectures/issues/155) and [Dawkins, Nappo, Tong and Zimbizi, Conjecture 6.1](https://arxiv.org/html/2610.22142v1#S6). This controls a third-order term in counting cuts. It applies at all four unresolved odd orders. It does not settle any of them.
-
-Adjoin the root $z$ as in the [five-triple reduction](README.md). Fix any one-factorization on $n+1$ points with $n=2s+1$ and $s\ge5$. Write $x_A$ for the number of colours pairing A\cup\{z\}`$ internally when $A$ is an ordinary triple, $b_A$ for the indicator of $x_A>0$ and $m=\sum_A b_A$. For an ordinary six-set $S$ write $y_S$ for its number of internal pairing colours. We count unordered splits into triples. Define
+Adjoin the root $z$ as in the [five-triple reduction](README.md). Fix any one-factorization on $n+1$ points with $n=2s+1$ and $s\ge5$. Write $x_A$ for the number of colours pairing $`A\cup\{z\}`$ internally when $A$ is an ordinary triple, $b_A$ for the indicator of $x_A>0$ and $m=\sum_A b_A$. For an ordinary six-set $S$ write $y_S$ for its number of internal pairing colours. We count unordered splits into triples. Define
 
 ```math
 D=\sum_{|S|=6} y_S\sum_{\{A,B\}:\, A\sqcup B=S} b_A b_B .
