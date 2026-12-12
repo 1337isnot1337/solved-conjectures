@@ -11,7 +11,7 @@ we prove
  \qquad(n^{r-\lambda_0}\le e\le n^{r-1}).
  \tag{1}
 ```
-The constants are uniform throughout the interval. In particular the result applies in all sufficiently large fixed uniformities to $`n^{r-2+\epsilon}\le e\le n^{r-1}`$ for each fixed $`0\lt\epsilon\lt1`$. The [further extension](interval.md) covers the entire interval for $`r\ge241`$. The full Question 6.1 remains open.
+The constants are uniform throughout the interval. In particular the result applies in all sufficiently large fixed uniformities to $`n^{r-2+\epsilon}\le e\le n^{r-1}`$ for each fixed $`0\lt\epsilon\lt1`$. The [further extension](interval.md) covers the entire interval for $`r\ge16`$. The full Question 6.1 remains open.
 
 For the upper bound we can restrict to $`e\le\binom{n-1}{r-1}`$ by the dense theorem for the rest. An r-graph occurring in all hosts is contained in the star on one centre, so all its edges have a common vertex. It occurs in the disjoint union of cliques of order $`O_r((e/n)^{1/q})`$ from the dense proof, hence has at most this many nonisolated vertices. The same random e-edge host as there bounds its number of edges by a constant times this vertex count since $`\log(\binom nr/e)\gg\log n`$.
 

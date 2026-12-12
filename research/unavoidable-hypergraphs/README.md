@@ -16,7 +16,7 @@ More explicitly the two-sided estimate holds for $`c_0 n^{r-1}\le e\le C_0 n^{r-
 
 ## Results below the dense range
 
-For all fixed $`r\ge241`$ we determine the order over the [entire adjacent interval](interval.md). Set $`K_j=(e/n^j)^{1/(r-j)}`$. Then
+For all fixed $`r\ge16`$ we determine the order over the [entire adjacent interval](interval.md). Set $`K_j=(e/n^j)^{1/(r-j)}`$. Then
 ```math
  \mathrm{un}_r(n,e)\asymp_r
  \min\{K_1,\max\{K_2,(e/n^{r-2})^{1/2}K_3\}\}
