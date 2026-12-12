@@ -134,7 +134,7 @@ SOURCE_TITLES = {
 }
 STATUS_LABEL_SLUGS = {
     "Erdős essential-component conjecture": "erdos-1146-expansion",
-    "The real van der Waerden radius with diffuse rows": "real-van-der-waerden-radius",
+    "The real van der Waerden radius under an entry bound": "real-van-der-waerden-radius",
     "Erdős’s minimum overlap problem": "erdos-36-minimum-overlap",
     "Bressoud–Goulden’s unimodality conjecture": "bressoud-goulden-unimodality",
     "Fu–Tang–Han–Zeng’s gamma-positivity conjecture for 123-avoiding derangements": "fu-tang-han-zeng-gamma",

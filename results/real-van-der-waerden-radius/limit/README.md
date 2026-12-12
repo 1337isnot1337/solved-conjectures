@@ -115,3 +115,7 @@ The [matching formulation](matching.md) removes both line sum constraints from t
 ### A one-sided extension
 
 The [one-sided theorem](one-side.md) removes the column hypothesis entirely when the row norms tend uniformly to zero, and vice versa. Its [Gaussian inequality](phase.md) treats any covariance of trace at most one. A counterexample must have both a large row and a large column.
+
+### A uniform entry bound
+
+The [block approximation and entry theorem](entries.md) allow large row and column norms simultaneously. The sharp limiting radius still holds under one fixed absolute bound on the magnitude of each perturbation entry. A violation of the unrestricted limit criterion requires a single large entry.

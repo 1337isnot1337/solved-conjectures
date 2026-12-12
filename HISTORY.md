@@ -2,7 +2,7 @@
 
 ## 12 December 2026 — The signed permanent with small row deviations
 
-The [one-sided theorem](results/real-van-der-waerden-radius/) gives the sharp limiting Frobenius radius one when the Euclidean deviations of all rows are uniformly small. It permits arbitrary rank and imposes no further bound on the column deviations. A [Gaussian estimate](results/real-van-der-waerden-radius/limit/phase.md) with a rational certificate supplies the lower bound. This is a partial result for Sinkhorn’s problem and Lavi’s limit conjecture. The unrestricted radius remains open. No independent review or Lean verification.
+The [entry theorem](results/real-van-der-waerden-radius/) gives the sharp limiting Frobenius radius one when all entries are sufficiently close to the flat value. It permits arbitrary rank, including matrices with large row and column deviations simultaneously. A [Gaussian estimate](results/real-van-der-waerden-radius/limit/phase.md) with a rational certificate supplies the lower bound. This is a partial result for Sinkhorn’s problem and Lavi’s limit conjecture. The unrestricted radius remains open. No independent review or Lean verification.
 
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
