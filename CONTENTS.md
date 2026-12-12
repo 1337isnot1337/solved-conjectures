@@ -26,6 +26,7 @@ See the [working catalogue on `research`](https://github.com/1337isnot1337/solve
 
 - **Bollobás–Eldridge–Catlin conjecture (partial).** The exact threshold holds in the matched-cluster model against arbitrary red for all quotient cycle factors and all bounded-degree quotient forests, under the stated size and degree hypotheses. The unrestricted conjecture remains open. [Proofs and audit](results/bec-matched-triangle-factors/). No independent review or Lean formalization.
 
+- **Strong colorability at fixed partition width (partial).** For $`k\ge d\ge1`$ the worst-case number of colors is $`(1+o(1))\max\{k,2d\}`$ as $k$ grows, with no restriction on order or local degree. The exact strong coloring problem is open. [Result](results/strong-colorability/) · [Sampling](results/strong-colorability/LOCAL.md) · [Packing](results/strong-colorability/PACKING.md) · [Author checks](results/strong-colorability/AUDIT.md)
 - **Erdős’s triangle-free bipartization conjecture (partial).** The sharp weighted bound holds for all four Vega families and all homomorphic preimages, allowing arbitrary missing template edges. The full conjecture remains open. [Written proof and independent review](results/erdos-23-vega/).
 
 The [26 November theorem collection](docs/research-results/README.md) gives the proofs for five open Erdős problems and four other open conjectures, the separately reviewed resolutions, and the review status of the graphical zero-density extension.
