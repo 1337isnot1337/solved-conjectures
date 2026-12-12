@@ -170,13 +170,20 @@ jobs:
           python3 results/unavoidable-hypergraphs/middle_check.py
           python3 results/unavoidable-hypergraphs/first_check.py
           python3 results/unavoidable-hypergraphs/entropy_check.py
-      - name: Check six- and seven-position lemmas in exact real arithmetic
+          python3 results/unavoidable-hypergraphs/branch_check.py
+      - name: Check unavoidable hypergraph lemmas in exact real arithmetic
         run: |
           python3 -m pip install z3-solver==5.5.0.0 cvc5==1.5.0
           python3 results/unavoidable-hypergraphs/six_order.py z3
           python3 results/unavoidable-hypergraphs/six_order.py cvc5
           python3 results/unavoidable-hypergraphs/seven_order.py z3
           python3 results/unavoidable-hypergraphs/seven_order.py cvc5
+          python3 results/unavoidable-hypergraphs/seven_start.py z3
+          python3 results/unavoidable-hypergraphs/seven_start.py cvc5
+          python3 results/unavoidable-hypergraphs/seven_finish.py z3
+          python3 results/unavoidable-hypergraphs/seven_finish.py cvc5
+          python3 results/unavoidable-hypergraphs/eight_pair.py z3
+          python3 results/unavoidable-hypergraphs/eight_pair.py cvc5
       - name: Check the cut bounds for Erdos problem 23
         run: |
           python3 results/erdos-23-vega/check_three_colours.py

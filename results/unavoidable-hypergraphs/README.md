@@ -18,7 +18,7 @@ More explicitly the two-sided estimate holds for $`c_0 n^{r-1}\le e\le C_0 n^{r-
 
 The [entropy formula](entropy.md) determines $`\log_n\mathrm{un}_r(n,e)`$ up to $`o(1)`$ uniformly in the edge count, for every fixed $`r\ge3`$. For $`e\le\binom nr/2`$, one tree attains the lower bound $`c_r n^{B_r(\log_n e)}`$. The exponent is characterized by an optimization on entropy vectors of r variables. See the [exact type-class checks](entropy_check.py). An exponent formula alone leaves the order up to constants open in general.
 
-## The first growing interval and uniformities five and six
+## The first growing interval and uniformities five through seven
 
 For every fixed $`r\ge5`$ with $`k=\lfloor r/2\rfloor`$ the [first interval](first.md) satisfies
 ```math
@@ -31,15 +31,17 @@ The [five-uniform theorem](five.md) gives the order for **all edge counts** in u
 
 The [six-uniform theorem](six.md) gives the order for **all edge counts** in uniformity six. Throughout $`n^4\le e\le n^5`$ the order is $`\min\{e^{5/6}/n^3,(e/n)^{1/5}\}`$. This supplement uses a [computer-assisted six-position lemma](six_order.py). The proof of Conjecture 6.2 itself does not require that computation.
 
+The [seven-uniform theorem](uniform-seven.md) gives the order for **all edge counts** in uniformity seven. An extra transition crosses the threshold at $`n^5`$. Between $`n^{53/11}`$ and $`n^{41/8}`$ the order is $`(e/n^4)^{5/9}`$. Three restrictions on triples and a [starting pair lemma](seven-start.md) account for this phase. The latter lemma also enters the eight-uniform argument.
+
 ## Results below the dense range
 
-For all fixed $`r\ge9`$ we determine the order over the [entire adjacent interval](interval.md). Set $`K_j=(e/n^j)^{1/(r-j)}`$. Then
+For all fixed $`r\ge8`$ we determine the order over the [entire adjacent interval](interval.md). Set $`K_j=(e/n^j)^{1/(r-j)}`$. Then
 ```math
  \mathrm{un}_r(n,e)\asymp_r
  \min\{K_1,\max\{K_2,(e/n^{r-2})^{1/2}K_3\}\}
  \qquad(n^{r-2}\le e\le n^{r-1}).
 ```
-The [upper bound](interval-upper.md) works for $`r\ge7`$. The [intermediate construction](middle.md), [shorter block](seven.md) and [six-position continuation](six-after.md) cover uniformities nine through fifteen and the first phase in eight. The cases with seven positions left after the initial block use [exact real arithmetic](seven_order.py). The [construction from sixteen onward](interval-order.md) uses a [closure lemma](interval-ends.md) to choose both ends of the tree. See the [exact tests](interval_check.py) for the two transitions.
+The [upper bound](interval-upper.md) works for $`r\ge7`$. The [intermediate construction](middle.md), [shorter block](seven.md) and [six-position continuation](six-after.md) cover uniformities nine through fifteen and the first phase in eight. The [remaining phases in eight](eight-finish.md) use a two-point closure check. The cases with seven positions left after the initial block use [exact real arithmetic](seven_order.py). The [construction from sixteen onward](interval-order.md) uses a [closure lemma](interval-ends.md) to choose both ends of the tree. See the [exact tests](interval_check.py) for the two transitions.
 
 
 The [one-centre tree](sparse.md) gives a sharp order throughout part of the next interval in [Question 6.1](https://github.com/1337isnot1337/solved-conjectures/issues/1815). Put $`r=q+1`$ with $`q\ge6`$ and $`p=\lceil q/2\rceil+1`$. Then
