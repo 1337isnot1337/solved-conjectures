@@ -385,3 +385,83 @@ had insufficient reserve for the selected crossing. These are tests
 of the construction **below** the theorem's depth requirement, with
 a small reserve in place of its sufficient size. They are neither
 failed instances of the theorem nor tests of general dyadic exclusion.
+
+## Fan packing and ordered exchanges
+
+[Proof](FAN-COVERS-EG07.md) and [checker](check_fan_covers_eg07.py).
+Focused update on 12 December 2026 UTC to the earlier screens.
+
+* [eg17](https://github.com/1337isnot1337/solved-conjectures/blob/96fc694bdbb93c5bdb7767a83d79ca1d08255c3c/research/erdos-gyarfas-conjecture/EG17-CYCLE-ROOTS.md)
+  gives the one- and two-tripod switches, the cuts of a decomposition
+  and the original width-dependent deep-vertex separator. The bound
+  here uses a different passage from disjoint fans to a path separator.
+  [eg20](https://github.com/1337isnot1337/solved-conjectures/blob/8d6fcc317ba87e8021dcc66e7e7588b3faaea94a/research/erdos-gyarfas-conjecture/DETOUR-MATRIX-EG20.md)
+  gives two simultaneous exchanges, the recurrence for pairs and the
+  $`3/2`$ exponent. The elementary three-fan switch and Hall assignment
+  here provide another input to that argument. The weaker $`5/3`$
+  proof via a bipartite subgraph is included to isolate the effect
+  of the simultaneous exchanges. Compare [eg09](https://github.com/1337isnot1337/solved-conjectures/pull/1973)
+  on attachment gaps and [eg05](https://github.com/1337isnot1337/solved-conjectures/pull/1987)
+  on the question allowing loss of old cycle edges.
+* [Claus, Joret, Rambaud and Robinson, Theorem 1, v1](https://arxiv.org/pdf/2607.26638v1)
+  pack or hit tree minor models with **every** branch set meeting
+  a specified set. [Hodor, La, Micek and Rambaud, Theorem 7, v3](https://arxiv.org/pdf/2404.17306v3)
+  control rooted pathwidth by an excluded rooted forest. Our centre
+  must be the branching vertex itself in a second prescribed set,
+  and the separator sought meets even single paths. Neither a
+  connected branch set containing the centre nor a set meeting all
+  fans automatically gives that conclusion.
+  [Chasing Tripods to Obtain a Rooted Subdivision, section 2.2](https://doi.org/10.1137/23M157082X)
+  uses “triad” for a three-fan and “tripod” for a different object.
+  [Google DeepMind's fan augmentation](https://github.com/google-deepmind/formal-papers/blob/6fbdced1be1cb1154052f19f5ca64052e32dc819/PaperLib/Combinatorics/SimpleGraph/GeneralizedConnectivity/FanAugmentation.lean)
+  concerns a fixed centre. The rank used here is ordinary
+  vertex-disjoint linkage rank. All closure facts used are proved in
+  the note.
+* [Wu and Peng, v1.0.0](https://doi.org/10.5281/zenodo.25121782)
+  (both authors as on the PDF) give ear and circumference bounds for
+  the four forbidden lengths through 32.
+  [Gülebay, v1.0, English PDF, Theorem 4](https://doi.org/10.5281/zenodo.24839927)
+  assumes a claw-free cubic graph with a sufficiently long cycle.
+  [Wu and Peng, v1.22.0](https://doi.org/10.5281/zenodo.24640263)
+  study Pósa rotations in cubic Cayley graphs.
+  [EvanDashRust on bounded sites](https://github.com/EvanDashRust/Conjecture-Killers/blob/c9b85ce2d9d78f017f85e53903e155e201aa5384/Research/Erdos64/work/astra63/bounded_sites.md)
+  uses a quotient girth condition and
+  [the subsequent packing argument](https://github.com/EvanDashRust/Conjecture-Killers/blob/3093e2eaaee76513d760d53d9d1f561a2c12a0f6/Research/Erdos64/work/astra63/rank_packing.md)
+  uses cycle rank in bounded subgraphs. This differs from the
+  path rank of a set of prescribed centres.
+* Additional search terms included “packing disjoint fans”, “gammoid”,
+  “rooted subdivision”, “vertex-disjoint tripods”, “longest cycle”,
+  “ordered chords”, “cycle exchange” and “prescribed matching”.
+  [Hexagon](https://hexagonmath.org/api/v1/works?per_page=100&q=disjoint%20paths)
+  returned four records for “disjoint paths” and one unrelated record
+  for “longest cycle”, none for “tripods”, “rooted minors”,
+  “gammoid”, “ordered chords” or “cycle exchange”. [DataCite](https://api.datacite.org/dois?query=%22longest%20cycle%22%20AND%20%22Erd%C5%91s-Gy%C3%A1rf%C3%A1s%22),
+  [Zenodo](https://zenodo.org/api/records?size=20&q=%22longest%20cycle%22%20AND%20%28tripod%20OR%20%22chords%22%20OR%20%223-connected%22%20OR%20distance%29),
+  [OpenAIRE](https://api.openaire.eu/search/publications?format=json&keywords=graph%20packing%20disjoint%20fans%20terminals)
+  and Crossref searches returned the above related works or results
+  with different targets. The Zenodo queries needed a retry at size
+  20. [GitHub code](https://github.com/search?q=%22disjoint+fans%22+%22paths%22&type=code)
+  returned 12 hits, including the fixed-centre lemma above, Hadwiger
+  work on plane torso faces and path vector counts for Erdős 571.
+  “Tripods” with “longest cycle” returned five code hits including
+  a cycle survey using tripods in a tree decomposition problem.
+  The two issue hits with this conjunction were in this project.
+  Also checked indexed discussions for “disjoint fans” with “graph”
+  and repositories for “ordered chords” with “graph”. These are
+  bounded keyword and citation checks. Search omissions, terminology
+  differences and concurrent research preclude a priority claim.
+
+With CPython 3.14.6, the checker considered all labelled graphs on
+four through six vertices for a fixed terminal set of each possible
+size from three to one below the order (other choices follow by
+relabelling), 600 seeded graphs on eight through eleven vertices
+and two constructed cases. Across 101,018 graph/terminal choices
+it tested all 119,653 nonempty admissible centre sets, including
+two uses of an arbitrary exit, four uses of the other exit rule
+and 44 instances with multiple adjacent classes in the final
+argument. For the ordered exchange test all local orders on three
+rows were generated by inserting columns. Any exchange available on
+a prefix still works after further columns. The numbers of surviving
+extensions for one through five columns were 6 of 6, 51 of 288,
+133 of 8,262, 37 of 51,072 and 0 of 27,750. The hand argument
+does not rely on these enumerations.
