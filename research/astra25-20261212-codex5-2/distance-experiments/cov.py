@@ -16,4 +16,3 @@ if __name__=='__main__':
   for c,d in [(1,0),(1,1),(0,1),(1.1,0)]:
    b,o,z,p,x=cv(s,t,c,d)
    print(''.join(['+' if i==1 else '-' for i in s]),c,d,sorted([(int(k),round(float(bb),6)) for k,bb in zip(o[:,-1],b) if k>2]),flush=True)
-
