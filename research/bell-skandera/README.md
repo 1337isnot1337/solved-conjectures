@@ -1,6 +1,8 @@
 # Bell–Skandera conjecture: finite irreducible-exception reduction
 
-**Status: substantial partial result.** The unrestricted conjecture is not proved. This note proves an all-large-degree irreducible theorem using a recently posted Kruskal–Katona estimate and classical trace theorems. It reduces the conjecture to finitely many irreducible polynomials over all degrees. The remaining finite set is not enumerated or checked. External review, priority checking and review of the new preprint dependency remain outstanding.
+**12 December 2026.** The [full written proof](PROOF.md) covers all degrees by strengthening the estimates in this earlier note. The [sources and author checks](CHECKS.md) record the dependencies and the scope of the [exact arithmetic checks](check_constants.py). No independent review or Lean verification.
+
+**Earlier partial reduction.** This note proves an all-large-degree irreducible theorem using a recently posted Kruskal–Katona estimate and classical trace theorems. It reduces the conjecture to finitely many irreducible polynomials over all degrees. The remaining finite set is not enumerated or checked. External review, priority checking and review of the new preprint dependency remain outstanding.
 
 ## 1. Original question and literature screen
 
@@ -233,7 +235,7 @@ Every f with constant term 1 factors over Z[t] into factors of constant term 1 a
 - The inverse-root ratio uses all possible remaining subsets and positive weights, avoiding any assumption of bounded maximum without proof.
 - The disjoint-simplex construction operates separately at each adjacent rank; this is sufficient by the exact Kruskal–Katona characterization and does not assert that these separate complexes are nested.
 - The proof of the large-degree theorem is conditional on the cited result of Shing–Xie, which was posted one day before this research session. Its statement and relevant displayed formulas were checked in the primary PDF; a separate complete review of that source is not claimed.
-- No finite search over the outstanding degrees has been performed. The original conjecture remains unresolved.
+- This earlier reduction left the bounded degrees open. The [full argument](PROOF.md) avoids a search over those polynomials.
 - The companion verify.py checks the constants in the elementary inequalities using exact rational arithmetic; it is not a substitute for the proof.
 
 Original conjecture attribution belongs to Bell and Skandera. The trace and Kruskal–Katona input is attributed above. The discriminant/random-pairing lemma and the finite-reduction argument were derived in this ChatGPT research session at the repository owner's request. Priority for these deductions is unestablished.
