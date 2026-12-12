@@ -1,0 +1,15 @@
+set -e
+kw='little.?Domb|Domb polynomials?|Domb.{0,90}(Hankel|positivity)|(Hankel|positivity).{0,90}Domb|coefficientwise.Hankel|A00289[35]|P1.4.{0,25}Sokal'
+bash ../prior-rg.sh "$kw" > matches 2>errors || :
+rg -il "$kw" ../bs/wiki ../gy-prior/{catalog,counter,mathdisco,lee,openai} > cat-matches || :
+for term in '"little Domb"' '"coefficientwise Hankel" Sokal' '"Domb polynomials"' '"Domb" repo:1337isnot1337/solved-conjectures' 'Sokal repo:the-omega-institute/trureturing repo:google-deepmind/formal-conjectures repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards' ;do
+ echo "--$term";gh api -X GET search/issues -f q="$term" -f per_page=100 --jq '.total_count,(.items[]|[.html_url,.created_at,.title]|@tsv)' || :;done > gh-issues
+for term in '"little Domb"' '"coefficientwise Hankel"' 'Sokal Hankel';do gh api -X GET search/repositories -f q="$term" -f per_page=100 --jq '.total_count,(.items[]|[.full_name,.created_at,.description]|@tsv)' || :;done > gh-repos
+for term in '"Domb polynomials"' '"little Domb"' ; do gh api -X GET search/code -f q="$term" -f per_page=100 --jq '.total_count,(.items[]|[.html_url,.name]|@tsv)' || :;done > gh-code
+cd ../work
+git fetch --quiet origin main research
+git rev-parse origin/main origin/research >../dm/refs
+for b in main research;do git grep --threads=1 -ilE "$kw" origin/$b -- ':!*.json' >../dm/$b.matches || :;done
+cd ../dm
+wc -l *matches gh-* errors;grep '^--' -A1 gh-issues
+cat refs;cat main.matches|head -5;head -12 research.matches;date -u

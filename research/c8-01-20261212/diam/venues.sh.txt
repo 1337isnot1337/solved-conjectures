@@ -1,0 +1,15 @@
+set -eu
+kw='2610\.36620|[sS], ?c, ?a, ?k.{0,9}graph|Terwilliger.{0,45}(finite|diameter)|Chen.{0,20}diameter conjecture|diameter bounds and finiteness|graphs from local intersection data|0095-8956.{0,12}90015'
+bash ../prior-rg.sh "$kw" >matches 2>errors || :
+for term in '"2610.36620"' '"Terwilliger" "diameter" "graphs"' '"Chen" "diameter" repo:1337isnot1337/solved-conjectures' '"Terwilliger" repo:the-omega-institute/trureturing repo:google-deepmind/formal-conjectures repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards';do
+ echo "--$term"; gh api -X GET search/issues -f q="$term" -f per_page=100 --jq '.total_count,(.items[]|[.html_url,.created_at,.title]|@tsv)' || :;done >gh-issues
+for term in '"Terwilliger" graphs' '"2610.36620"' '"Kaizhe Chen" graphs';do
+ echo "--$term";gh api -X GET search/repositories -f q="$term" -f per_page=100 --jq '.total_count,(.items[]|[.full_name,.created_at,.description]|@tsv)' || :; done >gh-repos
+for term in '"2610.36620"' '"Diameter Bounds and Finiteness"'; do echo "--$term";gh api -X GET search/code -f q="$term" -f per_page=100 --jq '.total_count,(.items[]|[.html_url,.name]|@tsv)' || :;done >gh-code
+cd ../work
+git fetch -q origin main research
+git rev-parse origin/main origin/research >../diam/refs
+for b in main research;do git grep --threads=1 -ilE "$kw" origin/$b -- ':!*.json' >../diam/$b.matches || :;done
+cd ../diam
+wc -l *matches gh-* errors;grep '^--' -A1 gh-issues
+cat refs;head -6 main.matches;head -12 research.matches;date -u

@@ -1,0 +1,17 @@
+import sys,contextlib
+sys.path.insert(0,'../..')
+from prior import *
+add(['"Mu-Welker"','"Bell" AND "Skandera"','"real-rooted" AND "simplicial complex"','"polynomials with real zeros" AND "Multicomplexes"','"f-polynomials" AND "real rooted"','"Bell-Skandera"','"2503.24076"','"Skandera" AND "complexes"'], 'Multicomplexes and polynomials with real zeros','10.1016/j.disc.2006.07.020')
+queries.update(ss2='https://api.semanticscholar.org/graph/v1/paper/arXiv:2503.24076/citations?fields=title,externalIds,publicationDate,abstract&limit=1000',oa2='https://api.openalex.org/works/https://doi.org/10.1016/j.aam.2026.103041',arxiv='https://export.arxiv.org/api/query?search_query=all:%22Skandera%22&start=0&max_results=100',hex='https://hexagonmath.org/api/v1/works?q=Skandera&per_page=100',pal='https://data.palomar-registry.org/api/v1/results?q=Skandera',pal2='https://data.palomar-registry.org/api/v1/results?q=real-rooted',hex2='https://hexagonmath.org/api/v1/works?q=real-rooted&per_page=100',bell='https://www.lehigh.edu/~mas906/papers/logc.pdf',skand='https://www.lehigh.edu/~mas906/papers.html',mu='https://arxiv.org/pdf/2503.24076',liu='https://arxiv.org/pdf/2609.23694',shing='https://hexagonmath.org/pdf/2611.00919v1',gen='https://zenodo.org/api/records/24827064',gdc='https://api.datacite.org/dois/10.5281/zenodo.24827064',gz='https://zenodo.org/records/24827064',wiki='https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics')
+run()
+if pathlib.Path('oa2').exists():
+ doc=json.load(open("oa2"))
+ if 'id' in doc:
+  queries['oac2']='https://api.openalex.org/works?filter=cites:'+doc['id'].split('/')[-1]+'&per_page=200'
+  fetch('oac2')
+with open('titles','w') as f:
+ with contextlib.redirect_stdout(f):results()
+from pypdf import PdfReader
+for name in ['mu','liu','shing','bell']:
+ try:Path(name+".txt").write_text("\n".join(page.extract_text() for page in PdfReader(name).pages))
+ except Exception as e:print(name,str(e)[:65])

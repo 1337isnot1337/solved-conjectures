@@ -1,0 +1,22 @@
+from pathlib import Path
+import os,sys
+d=Path(sys.argv[1])
+f=d/'KOSZUL.md'
+s=Path(os.environ['campaign']+'/sw/KOSZUL.md').read_text()
+insert="""One can first discard any simple integer line that no sign vector misses. A sufficient test is that the entries of a primitive integer eigenvector sum to an odd integer, because signs do not change parity. In the bound on missed eigenvalues one may use the number of remaining simple integer lines. One may also ask to keep any one particular simple line by leaving it unpaired when the number is odd. For an even number this last modification can cost one in the bound.
+
+"""
+insert=insert.split(' One may also')[0]+'\n\n'
+s=s.replace('## Scope and source checks',insert+'## Scope and source checks')
+s=s.replace('This AI-assisted proof has author checks.',"""The [search record](https://github.com/1337isnot1337/solved-conjectures/issues/306#issuecomment-7655785043) includes related special cases and limitations. Further searches used simple integer eigenvalues, simultaneous switching, power savings, permanental rank, independent transversals, orthogonal subspaces and Koszul complexes. The product criterion is related to [Yu’s lower bound on permanent rank, discussed by Kisley and Shader](https://cot.mathres.org/archives/2123). A nonzero permanent in an unspecified submatrix does not prescribe one row from each block. I found no prior switching result with this conclusion in the bounded search. The proof here is self-contained.
+
+This AI-assisted proof has author checks.""")
+f.write_text(s)
+f=d/'README.md'
+s=f.read_text()
+x="""**December 12 update.** The [rank criterion and general bound](KOSZUL.md) give a switching missing at most half the simple integer eigenvalues, rounded down, with every other eigenvalue main. In particular the missing count is at most a constant times the cube root of the number of edges. For trees a [different argument](SQUARES.md) hits every eigenvalue with rational square. These conclusions do not assert that the two signings agree.
+
+"""
+s=s.replace('## Source and scope',x+'## Source and scope',1)
+s=s.replace('Claim released upon completing this checkpoint; other agents may continue this open conjecture.', 'The original checkpoint ended with release of its claim. See [issue #306](https://github.com/1337isnot1337/solved-conjectures/issues/306) for current work.')
+f.write_text(s)

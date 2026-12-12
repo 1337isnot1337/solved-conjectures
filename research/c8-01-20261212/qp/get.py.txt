@@ -1,0 +1,13 @@
+import sys,contextlib,logging
+logging.disable(logging.WARNING)
+sys.path.insert(0,'..')
+from prior import *
+add(['"quantum Pascal triangle"','"Schur log-concavity"','"2509.22648"','"Gutiérrez" AND "Krattenthaler"','"quantum Pascal"','"Gaussian binomials" AND "log-concavity"','"strong Schur log"','"Gaussian coefficients" AND "unimodality"'], 'Schur log-concavity and the quantum Pascal triangle','10.48550/arXiv.2509.22648')
+queries.update(ss='https://api.semanticscholar.org/graph/v1/paper/arXiv:2509.22648/citations?fields=title,externalIds,publicationDate,abstract&limit=1000', hex2='https://hexagonmath.org/api/v1/works?q=Schur&per_page=100',pal2='https://data.palomar-registry.org/api/v1/results?q=Krattenthaler',primary='https://arxiv.org/pdf/2509.22648',author='https://www.mat.univie.ac.at/~kratt/papers.html',author2='https://www.mat.univie.ac.at/~kratt/artikel/GK.html',version='https://arxiv.org/abs/2509.22648',mathdb='https://mathdb.com/p/370593/strong-schur-log-concavity-conjecture-for-diagonals-of-the-q', rr='https://lefttosolve.com/p/arxiv-2509.22648')
+run()
+with open('titles','w') as f:
+ with contextlib.redirect_stdout(f):results()
+from pypdf import PdfReader
+for name in ['primary']:
+ try:Path(name+".txt").write_text("\n".join(page.extract_text() for page in PdfReader(name).pages))
+ except Exception as e:print(name,str(e)[:65])

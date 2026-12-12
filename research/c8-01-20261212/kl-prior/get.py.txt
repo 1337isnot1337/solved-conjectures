@@ -1,0 +1,9 @@
+import sys
+sys.path.insert(0,"..")
+from prior import *
+add(['"Kusner" AND "equilateral"','"Kusner conjecture"','"equilateral" AND "Manhattan"','"equilateral sets" AND "normed"','"equidistant" AND "taxicab"','"Kusner" AND "taxicab"'],'Equilateral sets in l_p^n','10.48550/arXiv.2606.03987')
+queries.update(dict(ss='https://api.semanticscholar.org/graph/v1/paper/arXiv:2606.03987/citations?fields=title,publicationDate,abstract&limit=1000',al='https://web.math.princeton.edu/~nalon/PDFS/l12.pdf',ge='https://arxiv.org/pdf/2606.03987',kls='https://ir.cwi.nl/pub/1171/1171D.pdf',wiki='https://en.wikipedia.org/wiki/Kusner%27s_conjecture',gal='https://api.datacite.org/dois/10.5281/zenodo.22984024',hex='https://hexagonmath.org/api/v1/works?q=Kusner&per_page=100',pal='https://data.palomar-registry.org/api/v1/results?q=Kusner',arxiv='https://export.arxiv.org/api/query?search_query=all:Kusner&start=0&max_results=80'))
+run()
+with open('titles','w') as f:
+ import contextlib
+ with contextlib.redirect_stdout(f):results()

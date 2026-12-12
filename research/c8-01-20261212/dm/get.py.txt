@@ -1,0 +1,16 @@
+import sys,contextlib,logging
+logging.disable(logging.WARNING)
+sys.path.insert(0,'..')
+from prior import *
+add(['"little Domb"', '"Domb polynomials"', '"coefficientwise Hankel"', '"Domb" AND "Sokal"', '"Domb" AND "total positivity"', '"Hankel-TP"', '"Domb" AND "Stieltjes moment"', '"Hankel" AND "Sokal"'], 'Domb polynomials coefficientwise total positivity Sokal')
+queries.update(primary='https://bishaldeb.com/positivity/themes/SMSCHTP/hankel.html',source='https://www.qmul.ac.uk/maths/media/maths/research/sokal.pdf',work='https://rtca2023.github.io/pages_Paris/DocM6/Sokal.pdf', author='https://www.ucl.ac.uk/~ucahad0/',talk='https://lipn.univ-paris13.fr/~duchamp/Conferences/CAP19/Talks/Sokal/AS_IHES-2019.pdf',hex2='https://hexagonmath.org/api/v1/works?q=Domb&per_page=100',hex3='https://hexagonmath.org/api/v1/works?q=Hankel&per_page=100',pal2='https://data.palomar-registry.org/api/v1/results?q=Domb',oe1='https://oeis.org/A002893',oe2='https://oeis.org/A002895',meta='https://bishaldeb.com/positivity/',db='https://www.ucl.ac.uk/~ucahad0/sokal_EPSRC_research.pdf')
+run()
+with open('titles','w') as f:
+ with contextlib.redirect_stdout(f):results()
+from pypdf import PdfReader
+for name in ['source','work','talk','db']:
+ try:
+  doc=PdfReader(name);o=open(name+'.txt','w')
+  for i,p in enumerate(doc.pages):o.write(f"\nPAGE {1+i}\n"+p.extract_text())
+  o.close()
+ except Exception as e: print(str(e)[:80])

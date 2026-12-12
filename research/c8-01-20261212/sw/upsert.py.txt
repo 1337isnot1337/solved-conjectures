@@ -1,0 +1,35 @@
+from pathlib import Path
+import os,subprocess as sp
+source='3a15ad4fd9190780ff021823daf64083e5be60bd'
+scratch=Path(os.environ['campaign'])/'sw'
+slug='switching-main-eigenvalues'
+title='Switching for main eigenvalues'
+old=title+' on trees'
+d=Path('results')/slug
+for file in ('FINITE.md','KOSZUL.md'):
+ assert not (d/file).exists()
+ (d/file).write_bytes(sp.check_output(['git','show',source+':research/'+slug+'/'+file]))
+(d/'README.md').write_bytes((scratch/'newlanding.md').read_bytes())
+def line(file,part,r):
+ p=Path(file)
+ s=p.read_text()
+ oldline,=[x for x in s.splitlines() if part in x]
+ p.write_text(s.replace(oldline,r))
+def edit(file,part,r):
+ p=Path(file)
+ s=p.read_text();assert s.count(part)==1,(file,s.count(part))
+ p.write_text(s.replace(part,r))
+line('README.md','(results/switching-main-eigenvalues/)',r'- [Switching for main eigenvalues](results/switching-main-eigenvalues/). One switching misses at most half the simple integer eigenvalues, rounded down, and hits all others. There are finite tests at each degree bound. On every tree except $K_2$ one switching hits every eigenvalue with rational square.')
+line('CONTENTS.md','(results/switching-main-eigenvalues/)',r'- **Switching for main eigenvalues (partial).** For $s$ simple integer eigenvalues and $e$ edges, one switching misses at most $`\lfloor s/2\rfloor`$ eigenvalues, all simple integers, giving $`O(e^{1/3})`$ misses. Finite tests decide the universal question at each degree bound. On trees except $K_2$, one switching hits all eigenvalues with rational square. [Scope](results/switching-main-eigenvalues/) · [Rank bound](results/switching-main-eigenvalues/KOSZUL.md) · [Reduction](results/switching-main-eigenvalues/FINITE.md) · [Trees](results/switching-main-eigenvalues/SQUARES.md) · [Tree checks](results/switching-main-eigenvalues/check_squares.py)')
+line('docs/lean-status.md','(../results/switching-main-eigenvalues/)',r'| Switching for main eigenvalues | Not formalized | [General bound, finite reductions and tree theorem](../results/switching-main-eigenvalues/). Written partial results. The tree theorem uses two exact finite checks. |')
+edit('scripts/build_site.py','"'+old+'": "'+slug+'"','"'+title+'": "'+slug+'"')
+edit('site/search-aliases.json','"rational square", "arXiv:2609.27046"','"rational square", "simple integer eigenvalues", "Koszul rank criterion", "bounded degree switching", "arXiv:2609.27046"')
+edit('docs/verification.md','## '+old,'## '+title+'''
+
+Read the [rank proof](../results/switching-main-eigenvalues/KOSZUL.md) for the bound in terms of simple integer eigenvalues. The [finite reduction](../results/switching-main-eigenvalues/FINITE.md) proves the deletion criterion, the algorithm for a given graph and the universal reductions at fixed degree. The proofs do not depend on running the resulting universal tests.''')
+edit('docs/history-2026-12-12.md','## 12 December 2026 — Simultaneous switching on trees','''## 12 December 2026 — Switching for main eigenvalues
+
+The [rank criterion](../results/switching-main-eigenvalues/KOSZUL.md) bounds the number of missed eigenvalues in an arbitrary graph by half the number of simple integer eigenvalues, rounded down. The [finite reduction](../results/switching-main-eigenvalues/FINITE.md) gives decision procedures at bounded degree. The graph proof uses principal minors to preserve multiplicities, and the tree proof bounds the order needed to witness an obstruction.
+
+## 12 December 2026 — Simultaneous switching on trees''')
+edit('HISTORY.md','](docs/history-2026-12-12.md) includes ','](docs/history-2026-12-12.md) includes the switching bound, ')

@@ -1,0 +1,43 @@
+from pathlib import Path
+s=Path("verify.py").read_text()
+s=s.replace("from fractions import Fraction","from fractions import Fraction as F").replace("    F=Fraction\n","").replace("from math import isqrt","from math import ceil, floor, isqrt")
+s=s.replace('from collections import Counter\n\ncounts=Counter()', '''from collections import Counter
+
+counts = Counter()
+PRIMES = {p for p in range(2,132) if all(p%q for q in range(2,isqrt(p)+1))}''')
+s=s.replace('    print(d,c,b,n,*rev)', '''    # Entries at step j count walks to the root, one value per level.
+    cs=[0]+[1]*len(bs[:-1])+[c]
+    bs.append(0)
+    steps=[(u,d-u-v,v) for u,v in zip(cs,bs,strict=True)]
+    row=[1]+[0]*(len(bs)-1)
+    for j in range(1,max(PRIMES)+1):
+        padded=[0]+row+[0]
+        row=[u*padded[i]+a*padded[i+1]+v*padded[i+2] for i,(u,a,v) in enumerate(steps)]
+        if j in PRIMES and n*row[0]%j:
+            counts["last prime"]=max(j,counts["last prime"])
+            return
+    raise ValueError(("array survived", d,c,b,n,rev))''')
+s=s.replace("len(bs[:-1])","(len(bs)-1)")
+s=s.replace("    # N/D is the remaining slack in the necessary order inequality.","""    # N/D starts at ((b+c)/c)/(2-1/(d-1)). Each extension
+    # contributes a factor (d-1-a)/d. Keep only ratios above one.
+    # For z>0 also reconstruct the W ratios backwards from v/w.""")
+s=s.replace("def small():",'''def small():
+    """Enumerate valencies through 279, including possible irrational eigenvalues."""''')
+s=s.replace("                    U=T+M+1",'''                    # W_i <= M. One substitution in z = T + h gives
+                    # z <= T + (r+U)(M+1)/(d+U) for U = T+M+1.
+                    U=T+M+1''')
+s=s.replace('    def visit(x,X,u,U,g):','''    def visit(x,X,u,U,g):
+        # a,A enclose a_(k-1)/valency, w,W enclose W_(k-1)
+        # and b,B enclose a_(k-2)/valency.''')
+s=s.replace("def large():","""def large():
+    # A box is valid for every valency at or above its lower cutoff.
+    # Shared boundaries can visit the same tuple more than once.""")
+s=s.replace("        print('range',low,high,len(rects),file=__import__('sys').stderr,flush=True)","        print('Valencies',low,'to',high-1,'boxes',len(rects),flush=True)")
+s=s.replace("range(-(-x*d//1),X*d//1+1)", "range(ceil(x*d),floor(X*d)+1)").replace("range(-(-u*d//1),U*d//1+1)","range(ceil(u*d),floor(U*d)+1)")
+s=s[:s.index("    import sys")]+'''    for phase in (small,large):
+        counts.clear()
+        phase()
+        print(phase.__name__,dict(counts), flush=True)
+    print("All arrays excluded.")
+'''
+Path("check_power.py").write_text(s)

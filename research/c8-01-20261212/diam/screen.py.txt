@@ -1,0 +1,13 @@
+import sys,contextlib
+sys.path.insert(0,'..')
+from prior import *
+add(['"2610.36620"','"s,c,a,k" AND "graphs"','"local intersection data" AND "graphs"','"Diameter Bounds and Finiteness"','"logarithmic diameter" AND "Terwilliger"','"Kaizhe Chen" AND "conjecture"','"Terwilliger" AND "graph diameter"','"Terwilliger" AND "finiteness" AND "graphs"'], 'Diameter Bounds and Finiteness of Graphs from Local Intersection Data','10.48550/arXiv.2610.36620')
+queries.update(source='https://arxiv.org/pdf/2610.36620v2',orig='https://arxiv.org/abs/2610.36620',ss='https://api.semanticscholar.org/graph/v1/paper/arXiv:2610.36620/citations?fields=title,externalIds,publicationDate,abstract&limit=1000',ss2='https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/0095-8956(83)90015-1/citations?fields=title,externalIds,publicationDate&limit=1000',arxiv2='https://export.arxiv.org/api/query?search_query=all:%22local%20intersection%20data%22&start=0&max_results=50',hex2='https://hexagonmath.org/api/v1/works?q=Terwilliger&per_page=100',pal2='https://data.palomar-registry.org/api/v1/results?q=Terwilliger',recent='https://arxiv.org/list/math.CO/recent',aixiv='https://aixiv.online/search?q=2610.36620',wiki='https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics')
+run()
+with open('titles','w') as f:
+ with contextlib.redirect_stdout(f):results()
+if Path('source').exists():
+ import pypdf
+ pdf=pypdf.PdfReader('source')
+ for j in [3,6,14,34]:
+  Path('page%d'%j).write_text(pdf.pages[j-1].extract_text())

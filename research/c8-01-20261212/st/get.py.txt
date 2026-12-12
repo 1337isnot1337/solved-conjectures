@@ -1,0 +1,18 @@
+import sys,contextlib,logging
+logging.disable(logging.WARNING)
+sys.path.insert(0,'..')
+from prior import *
+add(['"pure O-sequence" AND "matroid"','"Stanley" AND "matroid h-vectors"','"pure multicomplex" AND "matroid"','"relaxed coparking"','"Stanley" AND "coparking"','"rank-five matroid"','"h-vector" AND "matroids"','"pure O-sequences" AND "Stanley"'], 'Cohen-Macaulay complexes','10.1007/978-94-010-1240-8_3')
+queries.update(ss2='https://api.semanticscholar.org/graph/v1/paper/arXiv:2609.17446/citations?fields=title,externalIds,publicationDate,abstract&limit=1000',ss3='https://api.semanticscholar.org/graph/v1/paper/arXiv:2509.11460/citations?fields=title,externalIds,publicationDate,abstract&limit=1000',oa2='https://api.openalex.org/works/https://doi.org/10.48550/arXiv.2609.17446',arxiv='https://export.arxiv.org/api/query?search_query=all:%22pure%20O-sequence%22&start=0&max_results=100',hex='https://hexagonmath.org/api/v1/works?q=matroid&per_page=100',pal='https://data.palomar-registry.org/api/v1/results?q=matroid',hex2='https://hexagonmath.org/api/v1/works?q=pure%20O-sequence&per_page=100',pal2='https://data.palomar-registry.org/api/v1/results?q=coparking',primary='https://math.mit.edu/~rstan/pubs/pubfiles/34.pdf',author='https://math.mit.edu/~rstan/pubs/',oh='https://arxiv.org/pdf/2609.17446',coparking='https://arxiv.org/pdf/2509.11460',rank='https://hexagonmath.org/pdf/2612.01255v1',trunc='https://arxiv.org/pdf/1212.3426',mathdb='https://mathdb.com/p/370340/stanley-s-pure-o-sequence-conjecture-for-matroid-h-vectors', rr='https://www.symmetricfunctions.com/realRootedOpenProblems.htm')
+run()
+if pathlib.Path('oa2').exists():
+ doc=json.load(open("oa2"))
+ if 'id' in doc:
+  queries['oac2']='https://api.openalex.org/works?filter=cites:'+doc['id'].split('/')[-1]+'&per_page=200'
+  fetch('oac2')
+with open('titles','w') as f:
+ with contextlib.redirect_stdout(f):results()
+from pypdf import PdfReader
+for name in ['primary','oh','coparking','rank','trunc']:
+ try:Path(name+".txt").write_text("\n".join(page.extract_text() for page in PdfReader(name).pages))
+ except Exception as e:print(name,str(e)[:65])

@@ -1,0 +1,15 @@
+set -e
+kw='quantum Pascal|[Ss]chur.log.?concav|[Gg]uti.rrez.{1,50}[Kk]rattenthaler|2509\.22648|370593\.lean|log.?concav.{0,30}quantum binomial'
+bash ../prior-rg.sh "$kw" > matches 2>errors || :
+rg -il "$kw" ../bs/wiki ../gy-prior/{catalog,counter,mathdisco,lee,openai} > cat-matches || :
+for term in '"quantum Pascal triangle"' '"Schur log-concavity" Krattenthaler' '"2509.22648"' '"quantum Pascal" repo:1337isnot1337/solved-conjectures' 'Krattenthaler repo:the-omega-institute/trureturing repo:google-deepmind/formal-conjectures repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards' ;do
+ echo "--$term";gh api -X GET search/issues -f q="$term" -f per_page=100 --jq '.total_count,(.items[]|[.html_url,.created_at,.title]|@tsv)' || :;done > gh-issues
+for term in '"quantum Pascal triangle"' '"Schur log-concavity"' 'Krattenthaler Gutiérrez';do gh api -X GET search/repositories -f q="$term" -f per_page=100 --jq '.total_count,(.items[]|[.full_name,.created_at,.description]|@tsv)' || :;done > gh-repos
+for term in '"2509.22648"' '"quantum Pascal triangle"' ; do gh api -X GET search/code -f q="$term" -f per_page=100 --jq '.total_count,(.items[]|[.html_url,.name]|@tsv)' || :;done > gh-code
+cd ../work
+git fetch --quiet origin main research
+git rev-parse origin/main origin/research >../qp/refs
+for b in main research;do git grep --threads=1 -ilE "$kw" origin/$b -- ':!*.json' >../qp/$b.matches || :;done
+cd ../qp
+wc -l *matches gh-* errors;grep '^--' -A1 gh-issues
+cat refs;cat main.matches|head -5;head -12 research.matches;date -u

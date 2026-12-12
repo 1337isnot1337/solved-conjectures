@@ -1,0 +1,7 @@
+for repo in the-omega-institute/trureturing google-deepmind/formal-conjectures lefttosolve2/open-math-agents 1337isnot1337/solved-conjectures;do
+ for t in '"line graph" "diameter"' '"2607.02698"' '"Erdos 934"' '"Erdős 934"' ;do
+  gh api search/issues -XGET -f q="repo:$repo $t" -F per_page=100 --paginate --jq '.items[]|[.html_url,.title,.state]|@tsv'
+ done
+done >gitissues 2>gh.err
+for t in 'erdos934' 'erdos-934' '"line graph diameter"' '"Erdős 934" in:readme';do gh search repos "$t" --limit 60 --json fullName,description --jq '.[]|[.fullName,.description]|@tsv';done >gitrepos 2>>gh.err
+sort -u gitissues|head -20;head -10 gitrepos;head -5 gh.err

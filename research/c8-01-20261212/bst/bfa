@@ -1,0 +1,26 @@
+from pathlib import Path
+import os,sys,subprocess as sp,tempfile,json,re
+from itertools import groupby
+
+def git(*args,data=None):
+    return sp.check_output(['git',*args],input=data)
+def g(*args,**kwargs):
+    return git(*args,**kwargs).decode().strip()
+slug='alexandersson-border-strip'
+label='Alexandersson’s border-strip conjecture'
+base=g('rev-parse',sys.argv[1])
+ref=g('rev-parse',sys.argv[2])
+paths=['README.md','CONTENTS.md','docs/verification.md','docs/lean-status.md','HISTORY.md','scripts/build_site.py','.github/workflows/verify.yml','site/search-aliases.json']
+def source(p):
+    return git('show',base+':'+p).decode()
+ns={'__name__':'rank_helpers','__file__':'scripts/check_readme_verification.py'}
+exec(source('scripts/check_readme_verification.py'),ns)
+parse_results=ns['parse_results']
+cells=ns['cells']
+docs={p:source(p) for p in paths}
+assert not any(slug in s for s in docs.values())
+def inject(p,anchor,addition):
+    text=docs[p]
+    assert text.count(anchor)==1,(p,anchor)
+    docs[p]=text.replace(anchor,addition+anchor,1)
+old=docs['README.md']

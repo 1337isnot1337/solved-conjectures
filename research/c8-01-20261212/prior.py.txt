@@ -1,0 +1,41 @@
+import json, urllib.request as req, urllib.parse as url, concurrent.futures as cf, subprocess, sys, re, pathlib, os
+from pathlib import Path
+q=url.quote
+queries={}
+def add(terms,paper,identifier=None):
+ for i,term in enumerate(terms):
+  queries['dc%d'%i]='https://api.datacite.org/dois?query='+q(term)+'&page%5Bsize%5D=100'
+  if i==0:
+   s=term.strip('"')
+   queries['hex']='https://hexagonmath.org/api/v1/works?q='+q(s)+'&per_page=100'
+   queries['pal']='https://data.palomar-registry.org/api/v1/results?q='+q(s)
+   queries['arxiv']='https://export.arxiv.org/api/query?search_query=all:'+q(term)+'&start=0&max_results=75'
+ queries['crossref']='https://api.crossref.org/works?query.title='+q(paper)+'&rows=60'
+ queries['oa']='https://api.openalex.org/works?search='+q(paper)+'&per_page=5'
+ queries['ss']='https://api.semanticscholar.org/graph/v1/paper/search?query='+q(paper)+'&limit=5&fields=title,year,citationCount'
+ if identifier:
+  queries['oa']='https://api.openalex.org/works/https://doi.org/'+identifier
+  queries['ss']='https://api.semanticscholar.org/graph/v1/paper/DOI:'+identifier+'/citations?fields=title,externalIds,publicationDate,abstract&limit=1000'
+def erdos(n):
+ queries.update(dict(page=f'https://www.erdosproblems.com/{n}',thread=f'https://www.erdosproblems.com/forum/thread/{n}',ulam=f'https://www.ulam.ai/research/erdos{n}.pdf',formal=f'https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/{n}.lean',aixiv=f'https://aixiv.online/problems/erdos-{n}',wiki=f'https://erdosproblems.ai/wiki/research/erdos_{n}/',cairn=f'https://cairn-commons.com/problems/erdos-{n}'))
+def fetch(k):
+ v=queries[k]
+ try:
+  request=req.Request(v,headers={'User-Agent':'math-literature-check/1.0'})
+  with req.urlopen(request,timeout=26) as h:body=h.read()
+  pathlib.Path(k).write_bytes(body);print(k,len(body),flush=True)
+ except Exception as e:print(k,str(e),flush=True)
+def run():
+ with cf.ThreadPoolExecutor(max_workers=3) as E:list(E.map(fetch,sys.argv[1:] or queries))
+ if pathlib.Path('oa').exists():
+  doc=json.load(open('oa'))
+  if 'id' in doc:
+   queries['oac']='https://api.openalex.org/works?filter=cites:'+doc['id'].split('/')[-1]+'&per_page=200'
+   fetch('oac')
+def results():
+ for p in sorted(Path('.').glob('dc[0-9]*')):
+  v=json.loads(p.read_text())
+  data=v.get('data',[])
+  for r in data:
+   a=r['attributes']
+   print(p.name,a['created'][:10],r['id'],a['titles'][0]['title'])

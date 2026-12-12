@@ -1,0 +1,9 @@
+from combine import *
+with tempfile.TemporaryDirectory() as tmp:
+    os.environ['GIT_INDEX_FILE']=tmp+'/idx'
+    base=sys.argv[1]
+    for h in sys.argv[2:]:
+        common=g('merge-base',base,h)
+        print('Rehearsing',h,common[:9])
+        try:run(base,h,common)
+        except Exception as err:print('conflict',h,err)

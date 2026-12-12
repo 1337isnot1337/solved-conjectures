@@ -1,0 +1,8 @@
+import json,sys
+def read(which):return [json.loads(l) for l in open(which+'.jsonl')]
+if __name__=='__main__':
+ a=read('issues');b=read('pulls')
+ print(len(a)-len(b),'open issues',len(b),'PRs')
+ for x in a:
+  if 'pull_request' not in x and (not sys.argv[1:] or any(w.lower() in x['title'].lower() or w==str(x['number']) for w in sys.argv[1:])):
+   print(x['number'],x['updated_at'][5:16],x['comments'],x['title'][:92])

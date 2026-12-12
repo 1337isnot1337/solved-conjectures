@@ -1,0 +1,50 @@
+from pathlib import Path
+import os, sys, subprocess as sp, tempfile, difflib, json
+def git(*args, data=None):return sp.check_output(['git',*args],input=data)
+def g(*args,**kwargs):return git(*args,**kwargs).decode().strip()
+def show(rev,p):return git('show',f'{rev}:{p}').decode().splitlines(keepends=True)
+def combine(p,common,head,other):
+    old=show(common,p)
+    own=show(head,p)
+    new=show(other,p)
+    M=difflib.SequenceMatcher(None,old,own,autojunk=False)
+    locmap={}
+    for a,b,n in difflib.SequenceMatcher(None,old,new,autojunk=False).get_matching_blocks():
+        for j in range(n):locmap[a+j]=b+j
+    for kind,i,k,j,l in reversed(M.get_opcodes()):
+        if kind=='equal':continue
+        assert kind=='insert',(p,kind,i,k)
+        add=own[j:l]
+        assert ''.join(add) not in ''.join(new)
+        pos=locmap.get(i)
+        if pos is None and i-1 in locmap:pos=locmap[i-1]+1
+        assert pos is not None,(p,i)
+        new[pos:pos]=add
+    if p.endswith('.json'):json.loads(''.join(new))
+    if p.endswith('.py'):compile(''.join(new),p,'exec')
+    return ''.join(new).encode()
+files=set('README.md CONTENTS.md HISTORY.md docs/verification.md docs/lean-status.md site/search-aliases.json scripts/build_site.py .github/workflows/verify.yml'.split())
+def run(base,head,common):
+    git('read-tree',base)
+    diff=g('diff','--name-status',common,head).splitlines()
+    for line in diff:
+        status,p=line.split('\t')
+        mode=g('ls-tree',head,'--',p).split()[0]
+        if status=='M':
+            assert p in files
+            data=combine(p,common,head,base)
+            oid=g('hash-object','-w','--stdin',data=data)
+        else:
+            assert status=='A' and p.startswith('results/') and not g('ls-tree',base,'--',p)
+            oid=g('rev-parse',head+':'+p)
+        git('update-index','--add','--cacheinfo',f'{mode},{oid},{p}')
+    tree=g('write-tree')
+    git('diff','--check',base,tree)
+    assert g('diff','--numstat',base,tree)==g('diff','--numstat',common,head)
+    print(head,'onto',base,tree,len(diff),'paths',flush=True)
+    return tree
+if __name__=='__main__':
+    with tempfile.TemporaryDirectory() as tmp:
+        os.environ['GIT_INDEX_FILE']=tmp+'/idx'
+        b=sys.argv[1]
+        for h in sys.argv[2:]:b=run(b,h,'8b9b4119d')

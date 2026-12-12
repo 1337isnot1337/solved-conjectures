@@ -1,0 +1,7 @@
+Refs #1357. This is a partial theorem on [Erdős problem 934](https://www.erdosproblems.com/934). The sharp extremal functions and their values from diameter three onward remain open. It belongs in the unranked partial results.
+
+For each fixed exponent at least two, the maximum number of edges divided by the corresponding power of the maximum degree converges to the supremum of the finite ratios. The same limit formula applies separately to the clique problem in a power of a line graph. A walk count and a positive semidefinite moment inequality improve the upper coefficient 3/2 strictly at every fixed exponent. The marked-edge estimate permits paths to use edges outside the clique.
+
+The [research record](https://github.com/1337isnot1337/solved-conjectures/tree/b076a159c57a504ec222f9bc6ea1d5e5c15457d3/research/erdos-934-line-diameter) contains the proofs and the bounded prior-work audit. The package credits the product and near-Moore constructions and the earlier 3/2 bound. The three finite checks are supplementary.
+
+I checked the result scripts, README ranks, all Markdown, changed GitHub math, diff whitespace and site unit tests on the publication branch. Full site generation and validation are in progress. No Lean verification or independent review has occurred. The [owner's temporary review instruction](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies.

@@ -1,0 +1,105 @@
+from pathlib import Path
+import os,sys,subprocess as sp,tempfile,json,re
+from itertools import groupby
+
+def git(*args,data=None):
+    return sp.check_output(['git',*args],input=data)
+def g(*args,**kwargs):
+    return git(*args,**kwargs).decode().strip()
+slug='alexandersson-border-strip'
+label='Alexandersson’s border-strip conjecture'
+base=g('rev-parse',sys.argv[1])
+ref=g('rev-parse',sys.argv[2])
+paths=['README.md','CONTENTS.md','docs/verification.md','docs/lean-status.md','HISTORY.md','scripts/build_site.py','.github/workflows/verify.yml','site/search-aliases.json']
+def source(p):
+    return git('show',base+':'+p).decode()
+ns={'__name__':'rank_helpers','__file__':'scripts/check_readme_verification.py'}
+exec(source('scripts/check_readme_verification.py'),ns)
+parse_results=ns['parse_results']
+cells=ns['cells']
+docs={p:source(p) for p in paths}
+assert not any(slug in s for s in docs.values())
+def inject(p,anchor,addition):
+    text=docs[p]
+    assert text.count(anchor)==1,(p,anchor)
+    docs[p]=text.replace(anchor,addition+anchor,1)
+old=docs['README.md']
+original=parse_results(old)
+assert all(n!=slug for _,n,_ in original)
+block=old.split('\n## Results\n',1)[1].lstrip('\n').split('\n\n',1)[0]
+lines=block.splitlines()
+a=[cells(row) for row in lines[2:]]
+items=[row[i:i+2] for i in (0,2) for row in a if row[i]]
+assert len(items)==len(original)
+def strip_rank(it):return (re.sub(r'^\*\*\d+\.\*\* ','',it[0]),it[1])
+initial=list(map(strip_rank,items))
+new=[]
+done=False
+for _,bundle in groupby(zip(original,items),lambda z:z[0][0]):
+    rank=len(new)+1
+    for (_,ident,_),entry in bundle:
+        link,emoji=strip_rank(entry)
+        new.append([f"**{rank}.** {link}",emoji])
+        if ident=='feray-conjugate-power-word':
+            assert not done
+            new.append([f'**{rank}.** [{label}](results/{slug}/)','⬜'])
+            done=True
+assert done
+left=(len(new)+1)//2
+if len(new)%2:new.append(['',''])
+tab=lines[:2]+['| '+' | '.join(a+b)+' |' for a,b in zip(new[:left],new[left:])]
+now=old.replace(block,'\n'.join(tab),1)
+parsed=parse_results(now)
+assert len(parsed)==len(original)+1
+assert initial==[strip_rank(it) for it in new if it[0] and slug not in it[0]]
+index=next(i for i,it in enumerate(parsed) if it[1]==slug)
+print('Neighbors and placement',parsed[index-1:index+2])
+docs['README.md']=now
+inject('CONTENTS.md','| [Caiolo–Ferroni–Hoster conjecture](results/',"""| [Alexandersson’s border-strip conjecture](results/alexandersson-border-strip/) | For every input partition the unsigned border-strip power-sum expression is Schur-positive. In degrees at least three each Schur coefficient is at least one third of the product of the two standard tableau counts. The constant is sharp. | Not formalized | [Computer-assisted proof](results/alexandersson-border-strip/ALL-DEGREES.md), [exact checks](results/alexandersson-border-strip/VERIFICATION.md), [source audit](results/alexandersson-border-strip/AUDIT.md) |
+""")
+inject('CONTENTS.md','- **Matijasevick’s odd-target conjecture.**',"""- **Alexandersson’s border-strip conjecture.** [MathOverflow 353150](https://mathoverflow.net/questions/353150/schur-positive-expression-involving-border-strip-tableaux) and the [author’s research list](https://www.symmetricfunctions.com/various-research.htm#schurPositive). Add the strips in weakly decreasing length order. Each partition occurs once and the multiplicity counts all fillings before cancellation. See the [scope and earlier work](results/alexandersson-border-strip/AUDIT.md).
+
+""")
+inject('docs/lean-status.md','| Caiolo–Ferroni–Hoster conjecture |',"""| Alexandersson’s border-strip conjecture | Not formalized | [All-degree proof](../results/alexandersson-border-strip/ALL-DEGREES.md) with a sharp one-third lower bound from degree three. [Four exact computations](../results/alexandersson-border-strip/VERIFICATION.md) are part of the proof. |
+""")
+inject('docs/verification.md','## Ferroni–Pagaria–Vecchi’s type B real-rootedness conjecture',"""## Alexandersson’s border-strip conjecture
+
+The [proof](../results/alexandersson-border-strip/ALL-DEGREES.md) uses four [exact computations](../results/alexandersson-border-strip/VERIFICATION.md). In `results/alexandersson-border-strip/` compile each of `pairs.cpp` and `derangements.cpp` with `g++ -std=c++20 -O2 -Wall -Wextra -Werror` and run the two executables. Then run `python3 -IB interior_bounds.py` and `python3 -IB edge_bounds.py`. The C++ checks cover the two-shape recurrence and unsigned counts. The Python comparisons bound the remaining induction losses and the small-defect discrepancy. No floating-point decision enters the proof.
+
+""")
+inject('HISTORY.md','## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold',"""## 12 December 2026 — Schur positivity for border-strip tableaux
+
+The [all-degree argument](results/alexandersson-border-strip/) resolves [Alexandersson’s question](https://mathoverflow.net/questions/353150/schur-positive-expression-involving-border-strip-tableaux) and gives the optimal one-third lower bound for degrees at least three. The proof combines a singleton recurrence with signed generating functions and [four exact checks](results/alexandersson-border-strip/VERIFICATION.md). The [earlier asymptotic result](https://github.com/1337isnot1337/solved-conjectures/tree/60b371a4e1e9bff113cf0069a2afb682a510718f/research/alexandersson-border-strip) concerns this same question. There is no independent mathematical review or Lean verification.
+
+""")
+inject('scripts/build_site.py','    "Caiolo–Ferroni–Hoster conjecture": "caiolo-ferroni-hoster",','    "Alexandersson’s border-strip conjecture": "alexandersson-border-strip",\n')
+inject('site/search-aliases.json','  "bressoud-goulden-unimodality":',"""  "alexandersson-border-strip": ["Per Alexandersson", "MO 353150", "border strip tableaux", "Schur positivity", "Murnaghan–Nakayama", "rim hooks", "power sums", "symmetric group"],
+""")
+assert slug in json.loads(docs['site/search-aliases.json'])
+inject('.github/workflows/verify.yml','      - name: Check the permutation-pattern interval rank dip\n',"""      - name: Check Alexandersson’s Schur positivity proof and sharp lower bound
+        working-directory: results/alexandersson-border-strip
+        run: |
+          g++ -std=c++20 -O2 -Wall -Wextra -Werror pairs.cpp -o "$RUNNER_TEMP/border-pairs"
+          "$RUNNER_TEMP/border-pairs"
+          g++ -std=c++20 -O2 -Wall -Wextra -Werror derangements.cpp -o "$RUNNER_TEMP/border-derangements"
+          "$RUNNER_TEMP/border-derangements"
+          python3 -IB interior_bounds.py
+          python3 -IB edge_bounds.py
+""")
+compile(docs['scripts/build_site.py'],'build_site.py','exec')
+for p in g('diff','--name-only',ref+'^',ref,'--','research/'+slug).splitlines():
+    assert p.startswith('research/'+slug+'/')
+    docs['results/'+p[len('research/'):]]=git('show',ref+':'+p).decode()
+assert len(docs)==19
+with tempfile.TemporaryDirectory(dir=os.environ['campaign']) as td:
+    os.environ['GIT_INDEX_FILE']=os.path.join(td,'idx')
+    g('read-tree',base)
+    for p,s in docs.items():
+        old=g('ls-files','--stage','--',p).split()
+        mode=old[0] if old else '100644'
+        blob=g('hash-object','-w','--stdin',data=s.encode())
+        g('update-index','--add','--cacheinfo',mode,blob,p)
+    tree=g('write-tree')
+    g('diff','--check',base,tree)
+    print(base,ref,tree,flush=True)
+    print(g('diff','--stat',base,tree).splitlines()[-1])

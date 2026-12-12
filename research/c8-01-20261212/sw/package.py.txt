@@ -1,0 +1,42 @@
+from pathlib import Path
+import os,sys,subprocess
+def git(*x):
+ return subprocess.check_output(['git',*x]).decode()
+def add(file,at,text):
+ p=Path(file);t=p.read_text()
+ if t.count(at)!=1:raise ValueError((file,at))
+ p.write_text(t.replace(at,text+'\n'+at))
+ref='c4de2be0cd812830d22ab6d7217967eeafef4d06'
+slug='switching-main-eigenvalues'
+root=Path('results')/slug
+base=git('rev-parse','origin/main').strip()
+assert not git('status','--porcelain') and base==git('rev-parse','HEAD').strip()
+assert slug not in Path('README.md').read_text()
+root.mkdir()
+for name in ['SQUARES.md','check_squares.py']:
+ s=git('show',f'{ref}:research/{slug}/{name}')
+ if name.endswith('.md'):
+  target="https://github.com/1337isnot1337/solved-conjectures/blob/"+ref+"/research/"+slug+"/README.md"
+  s=s.replace('(README.md#2-rational-spectral-grouping)','('+target+'#2-rational-spectral-grouping)').replace('research here](README.md)','research here]('+target+')')
+ (root/name).write_text(s)
+(root/'README.md').write_bytes((Path(os.environ['campaign'])/'sw/landing.md').read_bytes())
+add('README.md','- [Erdős–Hammer convex-subset problem]', '- [Switching for main eigenvalues on trees](results/switching-main-eigenvalues/). For every tree except $K_2$, one switching makes all adjacency eigenvalues with rational square main, regardless of the other eigenvalues.')
+add('CONTENTS.md','- **Erdős–Hammer convex-subset problem.**','- **Switching for main eigenvalues on trees (partial).** A single choice of signs works for all eigenvalues whose squares are rational, on every tree other than $K_2$. This includes the full spectrum of any integral tree. [Scope](results/switching-main-eigenvalues/) · [Proof](results/switching-main-eigenvalues/SQUARES.md) · [Finite checks](results/switching-main-eigenvalues/check_squares.py)')
+add('docs/lean-status.md','| Shramov’s p-Jordan exponent conjecture (Kourovka 21.121(b)) |','| Switching for main eigenvalues on trees | Not formalized | [Simultaneous switching for eigenvalues with rational square](../results/switching-main-eigenvalues/). Written partial theorem using two exact finite checks. |')
+add('docs/verification.md','## Shramov’s p-Jordan exponent conjecture (Kourovka 21.121(b))','''## Switching for main eigenvalues on trees
+
+Read the [proof for eigenvalues with rational square](../results/switching-main-eigenvalues/SQUARES.md) and run `python3 -I -O -B results/switching-main-eigenvalues/check_squares.py`. The [script](../results/switching-main-eigenvalues/check_squares.py) checks all unlabelled trees of orders three through twelve and the 28 small grids used in the proof.
+''')
+add('HISTORY.md','## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold','''## 12 December 2026 — Simultaneous switching on trees
+
+[One signing](results/switching-main-eigenvalues/) hits every eigenspace whose eigenvalue has rational square on any tree except $K_2$. The unrestricted conjecture remains open. The partial proof uses integer elimination and a finite covering check, with no independent review or Lean formalization.
+''')
+add('scripts/build_site.py','    "wild-number-complete-graphs": "Graph theory and discrete geometry",','    "switching-main-eigenvalues": "Graph theory and discrete geometry",')
+add('scripts/build_site.py','    "Shramov’s p-Jordan exponent conjecture (Kourovka 21.121(b))":','    "Switching for main eigenvalues on trees": "switching-main-eigenvalues",')
+add('site/search-aliases.json','  "shramov-kourovka-21-121b-p-jordan":','  "switching-main-eigenvalues": ["Akbari switching conjecture", "signed graphs", "main eigenvalues", "integral trees", "rational square", "arXiv:2609.27046"],')
+add('.github/workflows/verify.yml','      - name: Verify rectangle packing and multiset recovery','''      - name: Check switching on trees and the pendant-star grids
+        run: python3 -I -O -B results/switching-main-eigenvalues/check_squares.py''')
+def rank(t):
+ return t.split('## Results\n')[1].split('## Major theorem')[0]
+assert rank(git('show','origin/main:README.md'))==rank(Path('README.md').read_text())
+print('All main ranks unchanged')

@@ -1,0 +1,53 @@
+from list import read,json
+from collections import Counter,defaultdict
+import re,os,subprocess,sys,pathlib
+def git(*a):return subprocess.check_output(['git','-C','work',*a],text=True)
+def fetch(n,cmd):
+ s=subprocess.check_output(['gh','api','--paginate',*cmd],text=True)
+ pathlib.Path(n+'.jsonl').write_text(s)
+issue={x['number']:x for x in read('issues')}
+pr={x['number']:x for x in read('pulls')}
+closed={x['number']:x for x in read('closed')}
+both=issue|closed
+print('issues, pr, closed, merged, pr targets:',len(issue)-len(pr),len(pr),len(closed),sum(bool(x.get('pull_request',{}).get('merged_at')) for x in closed.values()),Counter(x['base']['ref'] for x in pr.values()))
+comments=defaultdict(dict)
+for x in read('base-comments')+read('delta-comments'):
+ i,k,t,b=x
+ comments[int(i)][k]=t,b or ''
+missing=[]
+for i,x in issue.items():
+ if x['comments']>len(comments[i]):missing.append(i)
+print('missing',len(missing),missing[:10], 'comments',sum(len(comments[i]) for i in issue))
+if missing and len(missing)<35:
+ for i in missing:
+  name='c'+str(i)
+  if True:fetch(name,[f"repos/{os.environ['GH_REPO']}/issues/{i}/comments?per_page=100",'--jq','.[]'])
+  for x in read(name): comments[i][x['id']]=x['updated_at'],x.get('body') or ''
+main,rs=git('rev-parse','origin/main','origin/research').split()
+print(main,rs)
+files=git('ls-tree','-r','--name-only',rs,'research').splitlines()
+mfiles=git('ls-tree','-r','--name-only',main).splitlines()
+catalog=git('show',main+':README.md')+git('show',main+':CONTENTS.md')
+slugs=set(re.findall(r'(?:results|docs/research-results)/([\w.-]+)/',catalog))
+print(len(slugs),'catalogued,',len(files),'research paths')
+heads=defaultdict(list)
+for i in pr:
+ for k in set(map(int,re.findall(r'(?:#|/issues/)(\d+)\b',(pr[i]['body'] or '')+' '+pr[i]['title']))):heads[k].append(i)
+status=[]
+for i,x in issue.items():
+ c=sorted(comments[i].values())
+ txt=(x['body'] or '')+'\n'+'\n'.join(b for t,b in c)
+ urls=set(re.findall(r'/(?:pull|pulls)/(\d+)',txt))
+ refs=sorted(({int(k) for k in urls}|set(heads[i])) & set(pr))
+ path=set(re.findall(r'(?:research|results)/([\w.-]+)/',txt))
+ detection=bool(re.search(r'(?:full|complete) (?:written |candidate )?(?:resolution|counterexample|disproof|proof)|published on|ready for (?:publication|promotion)|verified on [` ]*main',txt,re.I))
+ if i not in pr:status.append((i,x['title'],str(refs),';'.join(sorted(path&slugs)),str(detection),c[-1][1][:150].replace('\n',' ') if c else ''))
+with open('status.tsv','w') as f:
+ for row in status:print(*row,sep='\t',file=f)
+print('flags no PR',sum(r[4]=='True' and r[2]=='[]' for r in status))
+pats=re.compile('prior (?:resolution|solution|disproof)|already (?:solved|resolved)|earlier (?:proof|solution|disproof)',re.I)
+for i,x in issue.items():
+ c=sorted(comments[i].values())
+ if c and c[-1][0]>'2026-12-12T10:26' and pats.search(c[-1][1]) and len(c[-1][1])<5500: print(i,c[-1][1][:78])
+d='b48ad539f'
+print('changed since last reconciliation',git('diff','--stat',d,rs,'--','research')[-1200:])

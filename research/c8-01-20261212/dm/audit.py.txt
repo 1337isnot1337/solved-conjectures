@@ -1,0 +1,49 @@
+from exact import *
+from cmath import sqrt,exp
+from math import pi
+from random import Random
+R=Random(167)
+def H(w):return (1+abs(w)+abs(1-w))*0.5
+def check(v,p):
+ a=v*exp(1j*p);s=(1+abs(a*a-1))**0.5
+ q=(a.imag/v)**2
+ z=(2*a+1)**2
+ A=abs(z)*H((2*a-1)**2/z)*H(1/z)
+ assert A+5.99999*q < (2*s+1)**2,(v,p,A)
+ z=(a+1)**2;P=(v+1)**2
+ if v<=1 or (p<=pi/4 and v<=2.5):
+  A=abs(z)*H((a-1)**2/z)*H(1/z)*H(a*a/z)
+  assert A<P+(28/9 if v<=1 else 8/3)*q,(v,p,A,P,(A-P)/q)
+  i=0 if v<=1 else 1
+ else:
+  t=(v+sqrt(v*v-4*exp(-2j*p)))/2
+  assert abs(t)>1
+  xi=(t+1/t+2)/(v+1/v+2)
+  assert abs(P*(1-xi))<=1+2e-9
+  A=P*H(xi)*H(0.5-1/(4*a))
+  B=29/12 if v<=2.5 else 2.5 if v<=3 else (16/15)*(25/21)**2+17/140
+  assert A<P+B*q,(v,p,A,P,(A-P)/q)
+  i=2 if v<=2.5 else 3 if v<=3 else 4
+ assert A+0.2*q < (s+1)**2,(v,p,A,P)
+ return i
+counts=[0]*5
+for v in [0.001,0.1,0.49,0.99,1,1.00001,1.5,1.99,2,2.00001,2.499,2.5,2.50001,2.999,3,3.01,5,100]+[10**R.uniform(-2,2) for _ in range(380)]:
+ for p in [pi*j/200 for j in range(1,101)]:
+  counts[check(v,p)]+=1
+print('cut inequalities, branches',counts,sum(counts))
+for e,m in [(0,4),(1,8)]:
+ d=minor(range(m),range(m),e)
+ print('unshifted',m,[(j,c) for j,c in enumerate(d) if c<0])
+for e in [0,1]:
+ d=3+e
+ for i in range(80):
+  m=R.randrange(1,6)
+  I,J=tuple(sorted(R.sample(range(10),m)) for _ in range(2))
+  N=sum(I)+sum(J)
+  c=minor(I,J,e)
+  a=shift(c)
+  assert sum(c)==a[0]
+  assert (a[1] if N else 0)*d == 2*N*a[0]
+  assert sum((j**2)*t for j,t in enumerate(c)) == 2*a[2]+a[1] if N>=2 else True
+  assert c[-1]==fmpz_mat([[comb(2*(x+y),x+y) for y in J] for x in I]).det()
+print('160 endpoint identities passed')

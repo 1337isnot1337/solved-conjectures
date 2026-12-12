@@ -1,0 +1,92 @@
+from pathlib import Path
+from subprocess import check_output
+import json,sys,os,re
+from itertools import groupby
+sys.path.insert(0,os.getcwd())
+from scripts.check_readme_verification import cells,parse_results
+
+def git(*cmd):
+    return check_output(['git',*cmd]).decode().strip()
+def inject(filename,anchor,addition):
+    p=Path(filename)
+    text=p.read_text()
+    assert text.count(anchor)==1,(filename,anchor)
+    assert slug not in text
+    p.write_text(text.replace(anchor,addition+anchor,1))
+
+slug="bell-skandera"
+label="Bell–Skandera conjecture"
+ref=git('rev-parse',sys.argv[1])
+assert git('rev-parse','HEAD')==git('rev-parse','origin/main')
+assert not git('status','--porcelain')
+out=Path('results',slug)
+out.mkdir()
+for f in ('PROOF.md','CHECKS.md','check_constants.py'):
+    content=check_output(['git','show',f'{ref}:research/{slug}/{f}']).decode()
+    if f=='CHECKS.md':
+        content=content.replace('research/bell-skandera/check_constants.py','results/bell-skandera/check_constants.py')
+    (out/f).write_text(content)
+(out/'README.md').write_text(Path(os.environ['campaign'],'bs','landing.md').read_text().replace('FULLREF',ref))
+
+path=Path('README.md')
+old=path.read_text()
+original=parse_results(old)
+assert all(n!=slug for _,n,_ in original)
+block=old.split('\n## Results\n',1)[1].lstrip('\n').split('\n\n',1)[0]
+lines=block.splitlines()
+a=[cells(row) for row in lines[2:]]
+items=[row[i:i+2] for i in (0,2) for row in a if row[i]]
+assert len(items)==len(original)
+def strip_rank(it):return (re.sub(r'^\*\*\d+\.\*\* ','',it[0]),it[1])
+initial=list(map(strip_rank,items))
+new=[]
+done=False
+for _,g in groupby(zip(original,items),lambda z:z[0][0]):
+    rank=len(new)+1
+    for (_,ident,_),entry in g:
+        link,emoji=strip_rank(entry)
+        new.append([f"**{rank}.** {link}",emoji])
+        if ident=='shramov-kourovka-21-121b-p-jordan':
+            assert not done
+            new.append([f'**{rank}.** [{label}](results/{slug}/)','⬜'])
+            done=True
+assert done
+left=(len(new)+1)//2
+if len(new)%2:new.append(['',''])
+tab=lines[:2]+['| '+' | '.join(a+b)+' |' for a,b in zip(new[:left],new[left:])]
+now=old.replace(block,'\n'.join(tab),1)
+parsed=parse_results(now)
+assert len(parsed)==len(original)+1
+assert initial==[strip_rank(it) for it in new if it[0] and slug not in it[0]]
+index=next(i for i,it in enumerate(parsed) if it[1]==slug)
+print('Neighbors and placement',parsed[index-1:index+2])
+path.write_text(now)
+
+inject('CONTENTS.md','| [Caiolo–Ferroni–Hoster conjecture](results/',"""| [Bell–Skandera conjecture](results/bell-skandera/) | Every real-rooted polynomial with nonnegative integer coefficients and constant term one is the face polynomial of a finite simplicial complex. The result includes the equivalent Mu–Welker coefficient inequalities. | Not formalized | [Proof](results/bell-skandera/PROOF.md), [source and check record](results/bell-skandera/CHECKS.md), [exact comparisons](results/bell-skandera/check_constants.py) |
+""")
+extra=Path('CONTENTS.md')
+anchor='- **Matijasevick’s odd-target conjecture.**'
+s=extra.read_text()
+assert s.count(anchor)==1
+extra.write_text(s.replace(anchor,"""- **Bell–Skandera conjecture.** [Bell and Skandera, *Multicomplexes and polynomials with real zeros*, Question 1.1 and Conjecture 4.1](https://www.lehigh.edu/~mas906/papers/logc.pdf#page=8). Faces are indexed by cardinality, including the empty face. See the [scope and earlier work](results/bell-skandera/CHECKS.md).
+
+"""+anchor))
+inject('docs/lean-status.md','| Caiolo–Ferroni–Hoster conjecture |',"""| Bell–Skandera conjecture | Not formalized | The [written proof](../results/bell-skandera/PROOF.md) covers all degrees. The [exact comparisons](../results/bell-skandera/check_constants.py) check the constants and the short table of possible violations. |
+""")
+inject('docs/verification.md','## Ferroni–Pagaria–Vecchi’s type B real-rootedness conjecture',"""## Bell–Skandera conjecture
+
+Run `python3 -I -O -B results/bell-skandera/check_constants.py` from the repository root. The [checker](../results/bell-skandera/check_constants.py) uses exact rational arithmetic for the two critical points, the interpolation inequalities and the 18 surviving pairs in the last table. The [proof](../results/bell-skandera/PROOF.md) supplies the uniform argument. See the [source and check record](../results/bell-skandera/CHECKS.md) for the earlier shadow bound and other inputs.
+
+""")
+inject('HISTORY.md','## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold',"""## 12 December 2026 — Face polynomials of simplicial complexes
+
+The [Bell–Skandera proof](results/bell-skandera/) gives the ordinary simplicial realization of every real-rooted integer polynomial with nonnegative coefficients and constant term one. A bound on the shadow of a partial simplex and two integer resultants complete the earlier partial estimates. The equivalent Mu–Welker coefficient inequalities are included in the same entry.
+
+""")
+inject('scripts/build_site.py','    "Caiolo–Ferroni–Hoster conjecture": "caiolo-ferroni-hoster",','    "Bell–Skandera conjecture": "bell-skandera",\n')
+inject('site/search-aliases.json','  "bressoud-goulden-unimodality":',"""  "bell-skandera": ["Bell-Skandera", "Jason Bell", "Mark Skandera", "real-rooted integer polynomials", "simplicial complexes", "f-polynomial", "face vector", "Kruskal-Katona", "Mu-Welker Conjecture 3.8", "10.1016/j.disc.2006.07.020"],
+""")
+assert slug in json.loads(Path('site/search-aliases.json').read_text())
+inject('.github/workflows/verify.yml','      - name: Check the permutation-pattern interval rank dip\n',"""      - name: Check the Bell–Skandera shadow and resultant estimates
+        run: python3 -I -O -B results/bell-skandera/check_constants.py
+""")

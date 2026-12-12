@@ -1,0 +1,59 @@
+import sys, os, json, subprocess as sp, re, concurrent.futures as cf, hashlib
+from pathlib import Path
+from urllib.request import Request, urlopen
+from urllib.error import HTTPError
+p=Path(os.environ['campaign'])/'iClose'/'public'
+source=json.loads((p/'catalogue-provenance.json').read_text())
+manifest=json.loads((p/'build-manifest.json').read_text())
+sha=manifest['source_commit']
+assert not manifest['source_dirty'] and source['mode']=='current'
+assert source['rendered_source']['commit']==sha==source['attempted_source']['commit']
+assert source['current_catalogue_validation']==source['rendered_catalogue_validation']=='passed'
+def git(*cmd):return sp.check_output(['git',*cmd]).decode().strip()
+repo='https://github.com/1337isnot1337/solved-conjectures'
+items={"erdos-934-line-diameter":"e58a027a2372041741892a596810215f55b81393","sokal-boros-moll":"650b2801899d164e51764ca1a5feabae85450d52","kusner-l1":"ef98023bcfe068e0a55aa20cf9f404e0c611c3bd","bell-skandera":"9f12d528af4a996f5ba208a7e7000ceca65803b4","switching-main-eigenvalues":"57d16848d7cb9575e02bdd2d5b2a2a96ebdc4bdf","sokal-domb":"d9e6835963e7f3204887b2a065054f44e46f0048","alexandersson-border-strip":"db4aa73fd380c883efecd28b3740be091a63ba13"}
+if sys.argv[1]=='chen':items={'chen-diameter-conjecture':'26d5be53b55ae788cd26dc9469964b04d4b0d105'}
+if sys.argv[1]=='switch':items={'switching-main-eigenvalues':sys.argv[3]}
+git('merge-base','--is-ancestor',sys.argv[2],sha)
+ns={'__name__':'verify_functions','__file__':'scripts/check_readme_verification.py'}
+exec(git('show',sha+':scripts/check_readme_verification.py'),ns)
+ordered=ns['parse_results'](git('show',sha+':README.md'))
+st={'✅':'full','🟢':'partial','🟡':'partial','⬜':'none'}
+actual=[(r['slug'],r['status']) for r in manifest['results'] if r['scope']=='result']
+assert [(slug,st[mark]) for rank,slug,mark in ordered]==actual, (len(actual),len(ordered))
+print('Deployed',sha,'all ranked order and marks',len(actual),'all',len(manifest['results']),flush=True)
+print(source['website_run'],flush=True)
+base='https://itsdavis.com/solved-conjectures/'
+pages=[]
+for slug,head in items.items():
+ d='results/'+slug
+ assert git('rev-parse',head+':'+d)==git('rev-parse',sha+':'+d),slug
+ row,=[r for r in manifest['results'] if r['slug']==slug]
+ scope='result' if slug in {'bell-skandera','alexandersson-border-strip'} else 'supplement' if slug=='chen-diameter-conjecture' else 'partial'
+ assert (row['scope'],row['status'])==(scope,'none')
+ k=manifest['results'].index(row)
+ rank=next((r for r,s,_ in ordered if s==slug),'-')
+ print(slug,'position',k+1,'rank',rank,scope,flush=True)
+ for file in git('ls-tree','-r','--name-only',sha,'--',d).splitlines():
+  if file.endswith('.md'):
+   sub=str(Path(file).parent) if file.endswith('/README.md') else file[:-3].lower()
+   pages.append((file,sub+'/'))
+def check(t):
+ src,route=t
+ url=base+route
+ for i in range(3):
+  try:
+   with urlopen(Request(url,headers={'User-Agent':'solved-conjectures live catalogue check'}),timeout=35) as rs:
+    assert rs.status==200,url
+    html=rs.read().decode()
+    assert '<h1' in html and '<merror' not in html and '<title>' in html and url in html
+    assert src in html,('missing source reference',url)
+    return [src,html.count('<math'),hashlib.sha256(html.encode()).hexdigest()]
+  except Exception as e:
+   problem=str(e)
+ return [src,'failure',problem]
+with cf.ThreadPoolExecutor(max_workers=3) as pool: out=list(pool.map(check,pages))
+(p/('pages-'+sha+'-'+sys.argv[1]+'.json')).write_text(json.dumps(out))
+bad=[v for v in out if v[1]=='failure']
+print('Page checks',len(out),'failures',len(bad),'math',sum(x[1] for x in out if x[1]!='failure'))
+if bad:raise SystemExit(str(bad[:3]))

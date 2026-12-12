@@ -1,0 +1,42 @@
+    0 cat-matches
+   11 main.matches
+    1 matches
+   18 research.matches
+  103 gh-code
+   89 gh-issues
+    4 gh-repos
+    0 errors
+  226 total
+--"little Domb"
+3
+--
+--"coefficientwise Hankel" Sokal
+8
+--
+--"Domb polynomials"
+0
+--"Domb" repo:1337isnot1337/solved-conjectures
+2
+--
+--Sokal repo:the-omega-institute/trureturing repo:google-deepmind/formal-conjectures repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards
+66
+c568ea65d55750500c3a29a1f12802b3fe9d41e6
+4758e642a5429635ac482dce6003a165f6ade550
+origin/main:CONTENTS.md
+origin/main:docs/research-results/wang-yang-fuss-narayana/README.md
+origin/main:docs/verification/published-statement-audit-2026-11-28.md
+origin/main:integrations/prove2me/missions/zhu-jacobi-stirling/description.md
+origin/main:results/alexandersson-fuss-catalan/NOVELTY.md
+origin/research:CONTENTS.md
+origin/research:research/2026-11-21-combinatorics-screening.md
+origin/research:research/2026-11-21-joint-results/README.md
+origin/research:research/2026-11-21-principia-fulltext-audit/scan.py
+origin/research:research/2026-11-21-special-functions-domb/BULK.md
+origin/research:research/2026-11-21-special-functions-domb/CHECKPOINT.md
+origin/research:research/2026-11-21-special-functions-domb/CUTS.md
+origin/research:research/2026-11-21-special-functions-zhu-jacobi-stirling/LITERATURE.md
+origin/research:research/2026-11-21-special-functions-zhu-jacobi-stirling/PROOF.md
+origin/research:research/alexandersson-fuss-catalan/NOVELTY.md
+origin/research:research/lin-ma-schett/README.md
+origin/research:research/rh-transfer/nuttall.md
+Sat Dec 12 12:55:55 PM UTC 2026

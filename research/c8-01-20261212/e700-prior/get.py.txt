@@ -1,0 +1,10 @@
+import sys
+sys.path.insert(0,"..")
+from prior import *
+add(['"Erdos 700"','"binomial" AND "Szekeres"','"binomial coefficients" AND "gcd"','"binomial" AND "Erdős"','"Erdős problem 700"','"Erdos problem #700"'],'Some number theoretic problems on binomial coefficients')
+erdos(700)
+queries.update(dict(source="https://static.renyi.hu/~p_erdos/1978-46.pdf",nanomap='https://raw.githubusercontent.com/gakonst/nanocodex-erdos700/main/map/part-3.md',nanofront='https://raw.githubusercontent.com/gakonst/nanocodex-erdos700/main/part-iii-frontier.pdf',epd='https://www.erdosproblemaday.com/day/700-gcd-binomial',nanoread='https://raw.githubusercontent.com/gakonst/nanocodex-erdos700/main/README.md'))
+run()
+with open('titles','w') as f:
+ import contextlib
+ with contextlib.redirect_stdout(f):results()

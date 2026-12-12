@@ -1,0 +1,12 @@
+small {'full': 826919, 'candidate': 193618, 'last prime': 131}
+Valencies 280 to 499 boxes 1635
+Valencies 500 to 799 boxes 712
+Valencies 800 to 1199 boxes 265
+Valencies 1200 to 1599 boxes 103
+Valencies 1600 to 2199 boxes 41
+Valencies 2200 to 2999 boxes 17
+Valencies 3000 to 3999 boxes 5
+Valencies 4000 to 4999 boxes 1
+Valencies 5000 to 5999 boxes 0
+large {'full': 915, 'candidate': 24, 'last prime': 19}
+All arrays excluded.

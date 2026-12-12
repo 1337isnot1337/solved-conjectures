@@ -1,0 +1,15 @@
+set -e
+kw='pure.[O$].?sequence|pure multicomplex|Stanley.{1,40}matroid|matroid.{1,40}Stanley|coparking|2609\.17446|2509\.11460|370340\.lean'
+bash ../prior-rg.sh "$kw" > matches 2>errors || :
+rg -il "$kw" ../bs/wiki ../gy-prior/{catalog,counter,mathdisco,lee,openai} > cat-matches || :
+for term in 'coparking' '"pure O-sequence" "matroid"' '"pure multicomplex" matroid' '"2609.17446"' 'matroid Stanley repo:1337isnot1337/solved-conjectures' '"pure O-sequence" repo:the-omega-institute/trureturing repo:google-deepmind/formal-conjectures repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards' ;do
+ echo "--$term";gh api -X GET search/issues -f q="$term" -f per_page=100 --jq '.total_count,(.items[]|[.html_url,.created_at,.title]|@tsv)' || :;done > gh-issues
+for term in 'matroid "pure O-sequence"' 'coparking' 'Stanley matroid conjecture';do gh api -X GET search/repositories -f q="$term" -f per_page=100 --jq '.total_count,(.items[]|[.full_name,.created_at,.description]|@tsv)' || :;done > gh-repos
+gh api repos/$GH_REPO/contents/research/stanley-pure-o-sequence/simultaneous-marks.md?ref=605fba25baf9cab5dfaff447973e2a68705ca0a5 -H 'Accept: application/vnd.github.raw' > marks.md
+cd ../work
+git fetch --quiet origin main research
+git rev-parse origin/main origin/research >../st/refs
+for b in main research;do git grep --threads=1 -ilE "$kw" origin/$b -- ':!*.json' >../st/$b.matches || :;done
+cd ../st
+wc -l *matches gh-* errors;grep '^--' -A1 gh-issues
+cat refs;cat main.matches|head -5;head -12 research.matches;date -u

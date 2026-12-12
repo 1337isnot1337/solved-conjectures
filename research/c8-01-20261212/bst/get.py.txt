@@ -1,0 +1,11 @@
+import sys,contextlib
+sys.path.insert(0,'..')
+from prior import *
+add(['"border-strip tableaux"','"border strip tableaux"','"Alexandersson" AND "Schur-positive"','"Alexandersson" AND "border-strip"','"Schur positive expression"','"mo-353150"','"rim hook" AND "positivity"','"Sundaram" AND "power sums"','"cancellation-free" AND "border strip"'], 'Schur positive expression involving border-strip tableaux Alexandersson')
+queries.update(primary='https://mathoverflow.net/questions/353150/schur-positive-expression-involving-border-strip-tableaux',author='https://www.symmetricfunctions.com/various-research.htm',defs='https://www.symmetricfunctions.com/borderStripTableaux.htm',wiki='https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics',hex2='https://hexagonmath.org/api/v1/works?q=Alexandersson&per_page=100',pal2='https://data.palomar-registry.org/api/v1/results?q=mo-353150', recent='https://arxiv.org/list/math.CO/recent',mof='https://api.stackexchange.com/2.3/questions/353150/answers?order=desc&sort=activity&site=mathoverflow',left='https://lefttosolve.com/p/mo-353150',aixiv='https://aixiv.online/search?q=border-strip',valency='https://api.datacite.org/dois?query=prefix:10.83295%20AND%20Alexandersson&page%5Bsize%5D=100')
+run()
+with open('titles','w') as f:
+ with contextlib.redirect_stdout(f):results()
+for name in ['author','primary','defs','recent']:
+ p=Path(name)
+ if p.exists():Path(name+'.txt').write_text(re.sub(r'\s+',' ',re.sub('<[^>]*>',' ',p.read_text())))

@@ -1,0 +1,28 @@
+import json,urllib.request,urllib.parse as u, concurrent.futures,subprocess,sys,re,pathlib
+q=u.quote
+queries={
+ "ss":"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/S0377-0427(99)00081-3/citations?fields=title,externalIds,publicationDate,abstract&limit=1000",
+ "oa":"https://api.openalex.org/works/https://doi.org/10.1016/S0377-0427(99)00081-3",
+ 'deb':'https://bishaldeb.com/positivity/themes/SMSCHTP/hankel.html',
+ 'sokal':'https://clisby.net/guttmann2025/talks/Alan_Sokal.pdf',
+ 'dc':'https://api.datacite.org/dois?query=%22Boros-Moll%22&page%5Bsize%5D=100',
+ 'dc2':'https://api.datacite.org/dois?query=Sokal%20AND%20%22Hankel%22&page%5Bsize%5D=100',
+ 'dc3':'https://api.datacite.org/dois?query=%22coefficientwise%20Hankel%22&page%5Bsize%5D=100',
+ 'crossref':'https://api.crossref.org/works?query.bibliographic=Boros-Moll%20Hankel%20total%20positivity&rows=60',
+ 'hex':'https://hexagonmath.org/api/v1/works?q=Boros-Moll&per_page=100',
+ 'pal':'https://data.palomar-registry.org/api/v1/results?q=Boros-Moll',
+ 'arxiv':'https://export.arxiv.org/api/query?search_query=all:%22Boros-Moll%22&start=0&max_results=75',
+ 'arxiv2':'https://export.arxiv.org/api/query?search_query=all:%22Hankel%20total%20positivity%22&sortBy=submittedDate&sortOrder=descending&max_results=80',
+ 'lee':'https://api.github.com/repos/LeeMarshall1113/ai-math-results/releases?per_page=100',
+}
+def fetch(k):
+ v=queries[k]
+ try:
+  req=urllib.request.Request(v,headers={'User-Agent':'math-literature-check/1.0'})
+  with urllib.request.urlopen(req,timeout=24) as h:body=h.read()
+  pathlib.Path(k).write_bytes(body);print(k,len(body),flush=True)
+ except Exception as e:print(k,str(e),flush=True)
+with concurrent.futures.ThreadPoolExecutor(max_workers=3) as E:list(E.map(fetch,sys.argv[1:] or queries))
+if pathlib.Path('oa').exists():
+ queries['oac']='https://api.openalex.org/works?filter=cites:'+json.load(open('oa'))['id'].split('/')[-1]+'&per_page=200'
+ fetch('oac')

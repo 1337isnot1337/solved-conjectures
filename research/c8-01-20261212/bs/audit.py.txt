@@ -1,0 +1,64 @@
+from math import comb
+from fractions import Fraction as F
+from pathlib import Path
+import sympy as sy
+from itertools import combinations
+d = sy.Symbol("d")
+t = sy.Symbol("t")
+for sign,l,u in ((1,1,sy.oo),(-1,0,1)):
+    polynomial = sy.Poly(500**80*(4+t)**40-1159**80*t**6*(sign*(t-1))**5,t)
+    zeros = polynomial.count_roots(l,u)
+    print("Sturm",l,u,zeros,flush=True)
+    assert zeros == 0 and polynomial(l)>0
+print("sturm done",flush=True)
+count=0
+small={}
+worst=(0,)
+for d in range(4,17):
+ fam=[[] for z in range(d+1)]
+ for x in range(1,1<<d):
+  fam[x.bit_count()].append(x)
+ for p in range(2,d-1):
+  seen=set()
+  u=comb(d,p);v=comb(d,p+1)
+  for n,x in enumerate(fam[p+1],start=1):
+   bits=x
+   while bits:
+    low=bits&-bits
+    seen.add(x^low)
+    bits-=low
+   m=len(seen)
+   assert 3*(m*v-n*u)<=u*v,(d,p,m,n)
+   count+=1
+   worst=max(worst,(F(m*v-n*u,u*v),d,p,n))
+print("colex differences",count,worst,flush=True)
+for d in range(4,8):
+ p=d-2;u=comb(d,p)
+ tree=[]
+ for x in range(1,1<<10):
+  if x.bit_count()==p+1:
+   tree.append(x)
+ bounds=F(5*d,4)*sy.binomial(sy.Rational(2*d+3,2),p)/u
+ survivors=[]
+ for n in range((7*d+3)//4,int(bounds)+1):
+  seen={x^(1<<i) for x in tree[:n] for i in range(10) if x&(1<<i)}
+  m=len(seen)-1
+  if 4*n*u<=5*d*m:
+   a=n*u;b=d*m
+   survivors.append((n,m))
+   assert 4*d*1159**d*a**(d-1)*b>5*n*500**d*(a+b)**d
+ print("pairs",d,bounds,survivors,flush=True)
+print("exact derivative, endpoints and interpolation")
+for d in range(4,121):
+ for k in range(2,d-1):
+  p=d-k
+  for w in (F(21,25), F(5,4) if k==2 else F(7,6),F(7,4)):
+   a=w.numerator;b=w.denominator
+   def fall(n,m):return __import__('math').prod(range(n-m+1,n+1))
+   denom=b**p*fall(d,p)
+   numerator=__import__('math').prod((p+1-i)*b+k*a for i in range(p))
+   if w==F(7,4):assert numerator<=a**p*fall(d,p)
+   elif k!=2 or d>7 or w<1:
+    assert numerator*(500*(b+a))**d<=a**p*fall(d,p)*(1159*b)**d
+   if w>1:assert numerator*4<=7*b*a**(p-1)*fall(d,p)
+print("direct comparisons d<=120 OK")

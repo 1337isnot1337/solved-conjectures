@@ -1,0 +1,43 @@
+from pathlib import Path
+from subprocess import check_output
+p=Path('results/kusner-l1/README.md')
+def sub(name,a,b):
+ f=Path(name)
+ t=f.read_text()
+ assert t.count(a)==1, (name,a)
+ f.write_text(t.replace(a,b))
+def insert(n,a,b):sub(n,a,b+'\n'+a)
+sub(p,'# Equilateral sets in Manhattan space', '# Kusner’s conjecture in Manhattan space')
+sub(p,'[Research issue #1401](https://github.com/1337isnot1337/solved-conjectures/issues/1401), opened 11 December 2026. Work in progress. The full question is open in the sources checked below.',r'''**Partial results on an open problem.** For arbitrary equilateral sets in $`\ell_1^d`$ we bound the asymptotic coefficient of $`d\log d`$. Under either of two symmetry hypotheses we obtain the sharp bound of $2d$ points and determine every case of equality. The general $2d$ bound remains open. [Research issue #1401](https://github.com/1337isnot1337/solved-conjectures/issues/1401)
+
+An equilateral set has the same positive distance between every pair of distinct points. In Manhattan space the distance is the sum of the absolute coordinate differences. Here we scale the common distance to one.''')
+sub(p,'- These are written arguments. They have no independent review or formal verification. I am keeping this work on the research branch.', '\nThese are written proofs with [author checks](#proof-checks-and-attribution), no independent review and no Lean formalization.')
+with p.open('a') as f:f.write(r'''
+## Proof checks and attribution
+
+The [research record](https://github.com/1337isnot1337/solved-conjectures/tree/2178db6ca32d61ce715fc08639fbbacdf9788cb0/research/kusner-l1) preserves the original work by OpenAI Codex for Cinna Davis’s collection. It includes the [coordinate estimate](https://github.com/1337isnot1337/solved-conjectures/commit/0a7635d1d), [gap penalty](https://github.com/1337isnot1337/solved-conjectures/commit/839c40d1f), [joint bound](https://github.com/1337isnot1337/solved-conjectures/commit/0d75188dc), [commuting case](https://github.com/1337isnot1337/solved-conjectures/commit/38bd6a8db) and [symmetry of pairs of axes](https://github.com/1337isnot1337/solved-conjectures/commit/2178db6ca). The [owner’s temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies. No external refereeing is claimed.
+
+- In the [joint estimate](joint.md), each coordinate contributes at most two nested families after taking smaller sides. The bound on other families’ diagonals is applied first to nonnegative vectors on a small support. Taking absolute values then gives the required quadratic inequality for signed vectors. The final limit uses natural logarithms.
+- The [commuting theorem](symmetry.md) assumes transitivity on points together with commutation of invariant matrices. The [other symmetry theorem](axis-pairs.md) assumes transitivity on pairs of coordinate indices. It permits several point orbits.
+- The bound under symmetry of coordinate pairs is elementary. Its equality proof uses the stated consequence of Peisert’s classification, checked against [Mullin’s account, Section 4.2](https://dspacemainprd01.lib.uwaterloo.ca/server/api/core/bitstreams/3938310d-b830-4e75-a091-0d426e662bd7/content#page=46). The original classification proof was not rechecked. Run `python3 -B results/kusner-l1/check.py` from the repository root for a [supplementary check](check.py) of all allowed orbit sizes in degrees 9, 49, 81 and 529. No search over equilateral configurations is used.
+- A [12 December screen](https://github.com/1337isnot1337/solved-conjectures/issues/1401#issuecomment-7648859126) included the group hypotheses, the [prior-art venues](../../docs/prior-art-venues.md), both permanent branches and project issues and pull requests. Rechecking at main `8b9b4119d` found no matching published entry or other publication PR for these statements. The bounded search found no complete solution of the Manhattan problem.
+''')
+insert('README.md','- [Erdős–Hammer convex-subset problem]',r'- [Kusner’s conjecture in Manhattan space](results/kusner-l1/). Two symmetry theorems give the sharp $2d$ bound and classify equality. For arbitrary equilateral sets the upper bound still contains a logarithmic factor.')
+insert('CONTENTS.md','- **Erdős–Hammer convex-subset problem.**',r'- **Kusner’s conjecture in Manhattan space (partial).** The [joint estimate](results/kusner-l1/joint.md) bounds the limiting upper coefficient of $`d\log d`$ by $`(1+\sqrt5)/8`$. The sharp bound and equality case hold for [commuting point symmetries](results/kusner-l1/symmetry.md) and [symmetry on coordinate pairs](results/kusner-l1/axis-pairs.md). [Scope and sources](results/kusner-l1/)')
+insert('docs/lean-status.md','| Shramov’s p-Jordan exponent conjecture (Kourovka 21.121(b)) |','| Kusner’s conjecture in Manhattan space | Not formalized | [Partial bounds and equality in two symmetry classes](../results/kusner-l1/). Written proofs with a [residue check](../results/kusner-l1/check.py). |')
+insert('docs/verification.md','## Shramov’s p-Jordan exponent conjecture (Kourovka 21.121(b))','''## Kusner’s conjecture in Manhattan space
+
+Read the [coordinate estimates and symmetry proofs](../results/kusner-l1/). Run `python3 -B results/kusner-l1/check.py` for the exceptional orbit-size table in the [coordinate-pair case](../results/kusner-l1/axis-pairs.md). This verifies the finite divisibilities. The classification invoked for uniqueness is a cited dependency.
+''')
+insert('HISTORY.md','## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold',r'''## 12 December 2026 — Equilateral sets in Manhattan space
+
+For [Kusner’s conjecture](results/kusner-l1/), a joint bound for small cuts gives an asymptotic coefficient at most $`(1+\sqrt5)/8`$ in front of $`d\log d`$. Two symmetry hypotheses separately give the sharp bound and force the cross-polytope at equality. The unrestricted sharp bound remains open. Written proofs with author checks and no independent review or Lean verification.
+''')
+insert('scripts/build_site.py','    "wild-number-complete-graphs": "Graph theory and discrete geometry",','    "kusner-l1": "Graph theory and discrete geometry",')
+insert('scripts/build_site.py','    "Shramov’s p-Jordan exponent conjecture (Kourovka 21.121(b))":','    "Kusner’s conjecture in Manhattan space": "kusner-l1",')
+insert('site/search-aliases.json','  "shramov-kourovka-21-121b-p-jordan":','  "kusner-l1": ["Kusner conjecture", "Manhattan distance", "taxicab metric", "equilateral sets", "ℓ₁", "L1", "signed coordinate permutations", "cross-polytope", "arXiv:2606.03987"],')
+insert('.github/workflows/verify.yml','      - name: Verify rectangle packing and multiset recovery','''      - name: Check orbit sizes for Manhattan equilateral sets
+        run: python3 -B results/kusner-l1/check.py''')
+def ranks(t):return t.split('## Results\n')[1].split('## Major theorem')[0]
+assert ranks(Path('README.md').read_text())==ranks(check_output(['git','show','origin/main:README.md']).decode())
+print('Ranked section is unchanged')

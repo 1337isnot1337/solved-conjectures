@@ -1,0 +1,9 @@
+import sys,json
+sys.path.insert(0,"..")
+from prior import *
+for s in ('2607.02698','2103.11898','2608.03965','2608.27253'):
+ queries['ss'+s]='https://api.semanticscholar.org/graph/v1/paper/arXiv:'+s+'/citations?fields=title,externalIds,publicationDate&limit=1000'
+queries.update({'openai2':'https://raw.githubusercontent.com/openai/math/main/CONTENTS.md','gt1':'https://api.github.com/repos/graph-theory-AI/graph-conjectures/git/trees/main?recursive=1','gt2':'https://api.github.com/repos/graph-theory-AI/Graph-Theory-LLM-Proofs/git/trees/main?recursive=1','wiki2':'https://erdosproblems.ai/wiki/problems/extremal_graph_theory/E0934','hex2':'https://hexagonmath.org/api/v1/works?q=934&per_page=100','pal2':'https://data.palomar-registry.org/api/v1/results?q=934'})
+run()
+for a in Path().glob('ss2*'):
+ print(a,[i['citingPaper']['title'] for i in json.load(open(a)).get('data',[])])

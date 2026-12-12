@@ -1,0 +1,54 @@
+from pathlib import Path
+from subprocess import check_output
+base=Path('results/sokal-boros-moll')
+def sub(name,old,new):
+    p=Path(name)
+    t=p.read_text()
+    assert t.count(old)==1,(name,old)
+    p.write_text(t.replace(old,new))
+def insert(name,s,t):
+    sub(name,s,t+'\n'+s)
+sub(base/'check.py','integral = rising(Q(1, 2), a) * rising(Q(1, 2), b) / factorial(n)','integral = Q(rising(Q(1, 2), a) * rising(Q(1, 2), b), factorial(n))')
+p=base/'README.md'
+text=p.read_text()
+top=r'''# Sokal’s Boros–Moll conjecture
+
+**Partial result on an open problem.** Take any square minor of the Hankel matrix with entries $`B_{i+j}(1+y)`$. Let $N$ be the sum of its row and column indices, starting at zero. The determinant has degree $N$. For every fixed $`\epsilon\gt0`$, once $N$ is sufficiently large, its coefficient of $y^k$ is **strictly positive** throughout
+
+```math
+0\le k\le N,\qquad |k-N/2|\ge\epsilon N.
+```
+
+The threshold depends only on $`\epsilon`$. The order of the minor may grow, and neither index set needs to be consecutive. In particular the proportion of coefficients still in question tends to zero uniformly over the minors. The theorem leaves the middle range and possible finite exceptions open.
+
+- The [proof below the midpoint](lower-half.md) uses a [weighted Vandermonde comparison](weighted-comparison.md) and the [lowest coefficients](lower-layers.md).
+- The [proof above the midpoint](upper-half.md) uses the [highest coefficients](upper-layers.md). The top coefficient is a strictly positive central-binomial minor.
+- A [joint moment representation](linear-moments.md) gives a separate obstruction to a possible proof by ordering random variables.
+- The [scope, sources and checks](AUDIT.md) distinguish the written proof from the finite identity checks. No Lean formalization, independent review or external refereeing is claimed.
+
+'''
+text=top+text[text.index('## Full target and sources'):text.index('## Prior work checked')]
+text=text.replace("attributes to Alan Sokal the following conjecture:", "attributes this conjecture to Alan Sokal.").replace(" and Moll; it is not the target.", " and Moll. The question here is about the individual coefficients.").replace("At $x=1+y$, the derivative multiplier is $2(y^2-1)$; its negative constant term prevents a direct argument using a positive differential operator.","At $x=1+y$ the derivative multiplier $2(y^2-1)$ has a negative constant term, which prevents a direct argument using a positive differential operator.").replace("The distinction is concrete:","For example,").replace('positive moment measure. This is another derivation of the already known numerical moment property, not a resolution of Sokal\'s coefficientwise conjecture.', 'positive moment measure. This recovers the known numerical moment property.')
+p.write_text(text.rstrip()+'\n')
+sub(base/'lower-layers.md','Unreviewed research argument for','Partial theorem for')
+sub(base/'lower-layers.md','This and the [upper range](upper-layers.md) leave a gap. Neither draft has had independent review or Lean verification.', 'This estimate and the [upper range](upper-layers.md) handle the ends in the proof of the [uniform theorem](README.md).')
+sub(base/'upper-half.md','It leaves the transition at the midpoint and the rest of [the conjecture](https://bishaldeb.com/positivity/themes/SMSCHTP/hankel.html) to be settled.', 'The [lower-half theorem](lower-half.md) covers the other side. The transition and possible finite exceptions in [the conjecture](https://bishaldeb.com/positivity/themes/SMSCHTP/hankel.html) remain open.')
+insert('README.md','- [Frankl’s union-closed sets conjecture](results/frankl-generator-families/)',r'- [Sokal’s Boros–Moll conjecture](results/sokal-boros-moll/). For every fixed $`\epsilon\gt0`$ the coefficients of every Hankel minor of sufficiently large degree $N$ are strictly positive outside $`|k-N/2|\lt\epsilon N`$, uniformly in the order and both index sets.')
+insert('CONTENTS.md','- **Frankl’s conjecture (partial).**',r'- **Sokal’s Boros–Moll conjecture (partial).** The [uniform coefficient theorem](results/sokal-boros-moll/) gives strict positivity outside every fixed relative neighborhood of the midpoint for all minors of sufficiently large degree. The middle range and possible finite exceptions remain open. [Proof below](results/sokal-boros-moll/lower-half.md) · [Proof above](results/sokal-boros-moll/upper-half.md) · [Sources and checks](results/sokal-boros-moll/AUDIT.md)')
+insert('docs/lean-status.md','| Bressoud–Goulden’s unimodality conjecture | Complete |','| Sokal’s Boros–Moll conjecture | Not formalized | [Uniform positivity away from the midpoint](../results/sokal-boros-moll/) for arbitrary Hankel minors of sufficiently large degree. Written partial theorem with [supplementary checks](../results/sokal-boros-moll/AUDIT.md). |')
+insert('docs/verification.md','## Bressoud–Goulden’s unimodality conjecture','''## Sokal’s Boros–Moll conjecture
+
+The [two coefficient estimates](../results/sokal-boros-moll/) have written proofs. Run `python3 -B results/sokal-boros-moll/check.py` with assertions enabled for the normalization, differential recurrence, determinant row expansion and numerical majorant. The [audit](../results/sokal-boros-moll/AUDIT.md) records the scope of these checks.
+''')
+insert('HISTORY.md','## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold','''## 12 December 2026 — Coefficients of Boros–Moll Hankel minors
+
+The [uniform theorem](results/sokal-boros-moll/) proves strict positivity outside every fixed relative neighborhood of the midpoint for sufficiently large total degree. It applies to arbitrary index sets, including minors of growing order. The middle range and possible finite exceptions in Sokal’s P1.6 remain open. Written proof with author checks, without independent review or Lean verification.
+''')
+insert('scripts/build_site.py','    "frankl-generator-families": "Combinatorics",','    "sokal-boros-moll": "Combinatorics",')
+insert('scripts/build_site.py','    "Bressoud–Goulden’s unimodality conjecture": "bressoud-goulden-unimodality",','    "Sokal’s Boros–Moll conjecture": "sokal-boros-moll",')
+insert('site/search-aliases.json','  "frankl-generator-families": [','  "sokal-boros-moll": ["Boros-Moll", "Boros Moll polynomials", "Alan Sokal", "Bishal Deb P1.6", "coefficientwise Hankel total positivity", "Hankel determinants", "Stieltjes moment sequence"],')
+insert('.github/workflows/verify.yml','      - name: Verify partial results for Frankl, Lonely Runner and Erdős–Gyárfás','''      - name: Check the Boros–Moll moment identities and row bounds
+        run: python3 -B results/sokal-boros-moll/check.py''')
+def ranks(t):return t.split('## Results\n')[1].split('## Major theorem')[0]
+assert ranks(Path('README.md').read_text())==ranks(check_output(['git','show','origin/main:README.md']).decode())
+print('Ranked section is unchanged')

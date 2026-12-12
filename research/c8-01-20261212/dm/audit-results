@@ -1,0 +1,4 @@
+cut inequalities, branches [20700, 1750, 1750, 500, 15100] 39800
+unshifted 4 [(8, -576)]
+unshifted 8 [(28, -63283755721271659826786034399232)]
+160 endpoint identities passed

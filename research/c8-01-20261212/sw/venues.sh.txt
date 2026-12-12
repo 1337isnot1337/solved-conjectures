@@ -1,0 +1,15 @@
+set -e
+kw='switching conjecture|main eigenvalues?|2609.27046|350999.lean|j.laa.2020.04.029'
+bash ../prior-rg.sh "$kw" > matches 2>errors || :
+rg -il "$kw" ../bs/wiki ../gy-prior/{catalog,counter,mathdisco,lee,openai} > cat-matches || :
+for term in '"switching conjecture"' '"main eigenvalues" Akbari' '"2609.27046"' '"main eigenvalues" repo:1337isnot1337/solved-conjectures' 'Akbari repo:the-omega-institute/trureturing repo:google-deepmind/formal-conjectures repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards' ;do
+ echo "--$term";gh api -X GET search/issues -f q="$term" -f per_page=100 --jq '.total_count,(.items[]|[.html_url,.created_at,.title]|@tsv)' || :;done > gh-issues
+for term in '"switching conjecture"' '"main eigenvalues"' 'Akbari signed';do gh api -X GET search/repositories -f q="$term" -f per_page=100 --jq '.total_count,(.items[]|[.full_name,.created_at,.description]|@tsv)' || :;done > gh-repos
+for term in '"2609.27046"' '"switching conjecture"' ; do gh api -X GET search/code -f q="$term" -f per_page=100 --jq '.total_count,(.items[]|[.html_url,.name]|@tsv)' || :;done > gh-code
+cd ../work
+git fetch --quiet origin main research
+git rev-parse origin/main origin/research >../sw/refs
+for b in main research;do git grep --threads=1 -ilE "$kw" origin/$b -- ':!*.json' >../sw/$b.matches || :;done
+cd ../sw
+wc -l *matches gh-* errors;grep '^--' -A1 gh-issues
+cat refs;cat main.matches|head -5;head -12 research.matches;date -u

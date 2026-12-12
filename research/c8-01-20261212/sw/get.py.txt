@@ -1,0 +1,13 @@
+import sys,contextlib,logging
+logging.disable(logging.WARNING)
+sys.path.insert(0,'..')
+from prior import *
+add(['"main eigenvalues of signed graphs"','"main eigenvalues"','"2609.27046"','"Akbari" AND "switching"','"switching conjecture"','"signed graphs" AND "main eigenvalues"','"main eigenvalue"','"signed graphs" AND "Akbari"'], 'The main eigenvalues of signed graphs','10.1016/j.laa.2020.04.029')
+queries.update(ss='https://api.semanticscholar.org/graph/v1/paper/arXiv:2609.27046/citations?fields=title,externalIds,publicationDate,abstract&limit=1000', hex2='https://hexagonmath.org/api/v1/works?q=signed%20graphs&per_page=100',pal2='https://data.palomar-registry.org/api/v1/results?q=switching',primary='https://arxiv.org/pdf/2609.27046',author='https://doi.org/10.1016/j.laa.2020.04.029',author2='https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.laa.2020.04.029/citations?fields=title,externalIds,publicationDate,abstract&limit=1000',version='https://arxiv.org/abs/2609.27046',mathdb='https://mathdb.com/p/370593/strong-schur-main eigenvalues-conjecture-for-diagonals-of-the-q', rr='https://lefttosolve.com/p/arxiv-2609.27046')
+run()
+with open('titles','w') as f:
+ with contextlib.redirect_stdout(f):results()
+from pypdf import PdfReader
+for name in ['primary']:
+ try:Path(name+".txt").write_text("\n".join(page.extract_text() for page in PdfReader(name).pages))
+ except Exception as e:print(name,str(e)[:65])

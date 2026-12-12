@@ -1,0 +1,15 @@
+set -e
+kw='border.?strip tableaux|rim.?hook tableaux|mo.?353150|353150/(schur|[)" ])|schur.positive expression involving|Alexandersson.{0,30}border.?strip|unsigned.{0,30}Murnaghan'
+bash ../prior-rg.sh "$kw" > matches 2>errors || :
+rg -il "$kw" ../bs/wiki ../gy-prior/{catalog,counter,mathdisco,lee,openai} wiki > cat-matches || :
+for term in '353150 Alexandersson' '"border strip tableaux" Schur' '"border-strip tableaux" Alexandersson' '"border-strip" repo:1337isnot1337/solved-conjectures' '353150 repo:the-omega-institute/trureturing repo:google-deepmind/formal-conjectures repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards';do
+ echo "--$term";gh api -X GET search/issues -f q="$term" -f per_page=100 --jq '.total_count,(.items[]|[.html_url,.created_at,.title]|@tsv)' || :;done > gh-issues
+for term in '"border-strip tableaux"' 'Alexandersson Schur' 'Murnaghan-Nakayama';do echo "--$term";gh api -X GET search/repositories -f q="$term" -f per_page=100 --jq '.total_count,(.items[]|[.full_name,.created_at,.description]|@tsv)' || :;done > gh-repos
+for term in '"mo_353150"' '"border-strip tableaux" Schur' ; do echo "--$term";gh api -X GET search/code -f q="$term" -f per_page=100 --jq '.total_count,(.items[]|[.html_url,.name]|@tsv)' || :;done > gh-code
+cd ../work
+git fetch --quiet origin main research
+git rev-parse origin/main origin/research >../bst/refs
+for b in main research;do git grep --threads=1 -ilE "$kw" origin/$b -- ':!*.json' >../bst/$b.matches || :;done
+cd ../bst
+wc -l *matches gh-* errors;grep '^--' -A1 gh-issues
+cat refs;cat main.matches|head -5;head -12 research.matches;date -u

@@ -1,0 +1,95 @@
+import subprocess as sp, re, os, sys,json
+from pathlib import Path
+from collections import defaultdict as dd, Counter
+def files(f):return [json.loads(l) for l in Path(f+'.jsonl').open()]
+def git(*a):return sp.check_output(['git','-C','work',*a]).decode('utf8','replace')
+proc=sp.Popen(['git','-C','work','cat-file','--batch'],stdin=sp.PIPE,stdout=sp.PIPE)
+def show(sha,p):
+ proc.stdin.write((sha+':'+p+'\n').encode());proc.stdin.flush()
+ sz=proc.stdout.readline().split()[-1]
+ if sz==b'missing':return ''
+ return proc.stdout.read(int(sz)+1).decode('utf8','replace')
+base,dev=Path('refs').read_text().split()
+a={x['number']:x for x in files('issues') if not x.get('pull_request')}
+pr={x['number']:x for x in files('pulls')}
+ci={x['number']:x for x in files('contexts')}
+cls={x['number']:x for x in files('closed')}
+c=dd(dict)
+for f in ['base-comments','delta-comments']:
+ for n,k,d,t in files(f):c[int(n)][k]=d,t or ''
+for f in Path().glob('c[0-9]*.jsonl'):
+ for x in files(f.stem):c[int(f.stem[1:])][x['id']]=x['updated_at'],x['body'] or ''
+def text(i,last=False):
+ l=sorted(c[i].values())
+ if last and l:return l[-1][1]
+ item=a.get(i,pr.get(i,cls.get(i,{})))
+ return ' '.join([item.get('title',''),item.get('body') or '']+[txt for ts,txt in l])
+def brief(s,m=150):
+ return ' '.join(re.sub(r'https?://[^\s\]\)]+','',s).replace('[]','').replace('()','').split())[:m]
+def scope(s):
+ s=s.lower()
+ return ''.join(flag for flag,pat in [('C',r'complete (?:written |mathematical )?(?:solution|proof|disproof|resolution)|answers? (?:the|this)|settles? (?:the|this)|resolves? (?:the|this)|disproves? (?:the|this)|proves? (?:the|this) conjecture|full (?:theorem|claim|conjecture) (?:proved|disproved)|publishable|ready for publication|counterexample to'),('R',r'independent (?:proof |mathematical )?(?:read|review|check|audit)|referee|author.check|self.audit|audit record'),('P',r'\bpartial|unresolved|incomplete|still (?:open|missing)|remains? open|open (?:problem|part|question)|not (?:a )?(?:full|complete)|under (?:the |an? )?(?:hypothesis|assumption)|necessary condition'),('X',r'withdrawn|prior resolution found|previously (?:proved|disproved)|already (?:proved|settled|solved)|not new|credited to|earlier solution|already known') ] if re.search(pat,s))
+def links(s):return {int(n) for n in re.findall(r'(?:#|/issues/|/pull/)([0-9]+)\b',s)}
+def dirs(s):return set(re.findall(r'(?:research|results|docs/research-results)/([\w.-]+)/',s))
+target=dirs(show(base,'README.md')+show(base,'CONTENTS.md'))
+prior=sys.argv[1]
+changed=git('diff','--name-only','--diff-filter=AM',prior,dev,'--','research').splitlines()
+allfiles=git('ls-tree','-r','--name-only',dev,'research').splitlines()
+active=dd(set)
+for ln in git('log','--format=COMMIT:%s','--name-only',prior+'..'+dev,'--','research').splitlines():
+ if ln.startswith('COMMIT:'): tags=links(ln)
+ elif ln.startswith('research/'):active[ln.split('/')[1]] |= tags & set(a)
+paths=dd(list)
+for p in allfiles:
+ if p.endswith(('.md','.tex')):paths[p.split('/')[1]].append(p)
+mtch=dd(set)
+for i in a:
+ for d in dirs(text(i)):mtch[d].add(i)
+match=dd(set);slugs=dd(set);out=open('branches','w');ds=Counter();evidence=dd(list)
+for i,x in pr.items():
+ sha=x['head']['sha'];b=x['base']['ref'];m=base if b=='main' else dev
+ if not i in ci: print('no ci',i);continue
+ st=ci[i]['mergeStateStatus']
+ r=ci[i]['commits']['nodes'][0]['commit']['statusCheckRollup'] or {}
+ vals=[(z.get('name',z.get('context')),z.get('conclusion') or z.get('status') or z.get('state')) for z in r.get('contexts',{}).get('nodes',[])]
+ status=','.join(n+'='+z for n,z in vals if z not in ('SUCCESS','SKIPPED','NEUTRAL','QUEUED','PENDING','IN_PROGRESS')) or (r.get('state') or 'none')
+ ds[(b,st,r.get('state','none'))]+=1
+ changes=git('diff','--name-only','--diff-filter=AM',m+'...'+sha).splitlines()
+ pp=[q for q in changes if q.startswith(('research/','results/','docs/research-results/')) and q.endswith(('.md','.tex'))]
+ ii=links(x['title']+' '+(x['body'] or '')) & set(a)
+ for n in ii: match[n].add(i)
+ for d in dirs('\n'.join(pp)):slugs[d].add(i)
+ src=''
+ for q in pp:
+  t=show(sha,q)
+  if not t:continue
+  src+=t+'\n'
+  evidence[str(i)].append([q,scope(t),brief(t,230)])
+ print(i,b,st,status,sha[:9],len(pp),scope(src),','.join(map(str,sorted(ii))),brief(x['title'],76),sep='\t',file=out)
+out.close()
+print('pr review',dict(ds))
+print('total inspected',sum(len(v) for v in evidence.values()),'grouped packages',len([k for k,vs in slugs.items() if 1695 in vs]))
+roots={p.split('/')[1] for p in changed}
+with open('changed','w') as f:
+ for d in sorted(roots):
+  pp=paths.get(d,[]);ii=(active[d]|mtch[d])
+  if len(ii)>6:ii=active[d] or ii
+  src=''
+  for p in pp:
+   t=show(dev,p)
+   src+=t+'\n'
+   evidence[d].append([p,scope(t),brief(t,240)])
+  prs=slugs[d]|set.union(set(),*(match[i] for i in ii))
+  if 1695 in prs and 1695 not in slugs[d] and len(prs)>1:prs.remove(1695)
+  print(d,len(pp),scope(src),'M' if d in target else '-',','.join(map(str,sorted(ii))),','.join(map(str,sorted(prs))),brief(src,53),sep='\t',file=f)
+Path('evidence.json').write_text(json.dumps(evidence,ensure_ascii=False))
+with open('issues-check','w') as f:
+ for i,x in a.items():
+  s=text(i)
+  claims=dirs(s)
+  prs=match[i]|(links(s)&set(pr))
+  recent=text(i,True)
+  merged=sorted(n for n in links(s)&set(cls) if cls[n].get('pull_request',{}).get('merged_at'))
+  print(i,x['updated_at'][5:16],scope(recent),','.join(map(str,sorted(prs))),','.join(map(str,merged[-4:])),','.join(sorted(claims&target))[:72],brief(x['title'],55),brief(recent,100),sep='\t',file=f)
+print('changed files',len(changed),'roots',len(roots),'proof/review documents',sum(len(evidence[d]) for d in roots))
+proc.stdin.close();proc.wait()

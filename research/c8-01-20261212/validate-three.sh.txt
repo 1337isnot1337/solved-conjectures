@@ -1,0 +1,46 @@
+set -eu
+source "$campaign/setup"
+export PYTHON_CPU_COUNT=1 GOMAXPROCS=1
+root=$1
+cd "$campaign/$root"
+sha=$(git rev-parse HEAD)
+base=$(git rev-parse origin/main)
+git merge-base --is-ancestor "$base" HEAD
+test -z "$(git status --porcelain)"
+dir=$campaign/$root-checks/$sha
+mkdir -p "$dir"
+git diff --check "$base" HEAD
+echo "$base $sha" >"$dir/log"
+python3 --version >>"$dir/log"
+python3 -c 'import markdown_it; print(markdown_it.__version__);assert markdown_it.__version__=="4.2.0"' >>"$dir/log"
+pandoc --version |head -1 >>"$dir/log"
+check(){
+ name=$1;shift
+ echo "$(date -u +%T) START $name" >>"$dir/log"
+ if "$@" >"$dir/$name" 2>&1;then
+  echo "$(date -u +%T) PASS $name" >>"$dir/log"
+ else
+  echo "$(date -u +%T) FAIL $name" >>"$dir/log"
+  tail -n 12 "$dir/$name" |cut -c1-260
+  return 1
+ fi
+}
+check readme python3 scripts/check_readme_verification.py
+(
+check docs python3 scripts/check_lean_docs.py
+) & pidDocs=$!
+(
+check rendering python3 scripts/check_github_math.py --changed-since origin/main
+check tests python3 scripts/test_build_site.py
+) & pidRender=$!
+(
+check build python3 scripts/build_site.py --base-url https://itsdavis.com/solved-conjectures/ --workers 3
+check site python3 scripts/check_site.py _site
+) & pidBuild=$!
+ret=0
+for job in $pidDocs $pidRender $pidBuild;do wait $job || ret=1;done
+test "$sha" = "$(git rev-parse HEAD)"
+test "$base" = "$(git rev-parse origin/main)" || echo "Base changed. Recheck."
+git status --porcelain
+cat "$dir/log"
+exit $ret

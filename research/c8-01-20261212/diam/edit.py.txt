@@ -1,0 +1,25 @@
+from pathlib import Path
+d=Path('research/chen-diameter-conjecture')
+prior='[Armchair Mathematics, entry 213](https://github.com/incrediblecrab/armchair-mathematics/blob/b5804d120e6abf0aaed63abdfcc23c15189210b3/results/arxiv-sweeps/paper-check.md#L58)'
+scope='[scope note](https://github.com/incrediblecrab/armchair-mathematics/blob/b5804d120e6abf0aaed63abdfcc23c15189210b3/results/arxiv-sweeps/triage.md#L57)'
+def sub(name,old,new):
+    p=d/name
+    text=p.read_text()
+    assert text.count(old)==1, (p,old)
+    p.write_text(text.replace(old,new))
+
+sub('README.md','# Chen’s diameter conjecture',f'''# Chen’s diameter bound for neighbor counts
+
+**Unranked supplement.** The five-cycle in {prior} already refuted the reading with an arbitrary label on an empty distance layer. The theorem here gives a positive bound for actual intersection numbers and for labels at most the maximum degree. The catalogue gives no new solved-conjecture credit for the empty-layer example.''')
+sub('README.md','This answers [Chen, Conjecture 3.4]','This proves the estimate of [Chen, Conjecture 3.4]')
+sub('PROOF.md','**Empty layer.** If',f'''**Empty layer.** The earlier {prior} and its {scope} identify the issue at $`s=3`$. If''')
+sub('REVIEW.md','## Exact target and earlier results',fr'''## Prior resolution and scope of the supplement
+
+The [original argument](https://github.com/1337isnot1337/solved-conjectures/tree/5e09f79dafc720261c331be3204941ea4029908b/research/chen-diameter-conjecture) treats two readings of the parameters. A publication check on 12 December 2026 located {prior}, already present in the 1 December commit. The accompanying {scope} explains why the unbounded label matters. In the five-cycle the diameter is two, the maximum degree is two, and each distance-two pair gives one neighbor at the same distance. The distance-three condition never applies. Under the literal formulation admitting arbitrary labels, letting $`c`$ grow disproves the proposed inequality. Credit for this earlier example belongs to incrediblecrab’s Armchair Mathematics project.
+
+That observation gives no upper bound when $`2\le c\le k`$. The present theorem establishes the positive estimate in that range and proves a logarithmic improvement at higher scales. It is an unranked supplement. The [publication handoff](https://github.com/1337isnot1337/solved-conjectures/issues/1775#issuecomment-7654029129) retains the proof and checks from the original research.
+
+A second bounded search on 12 December compared main 830dca49c with research 7bc42f77d, issue and PR history, the venue records below, the source PDF and its version history, DataCite and citation records. The separate [Terwilliger campaign](https://github.com/1337isnot1337/solved-conjectures/issues/1666) concerns finiteness without the same comparison between the two counts. The [Weetman question](https://github.com/1337isnot1337/solved-conjectures/issues/1636) imposes local strong regularity. I found no previous proof of this positive estimate in the records checked. OpenAlex and Semantic Scholar throttled some requests.
+
+## Exact target and earlier results''')
+sub('REVIEW.md','I found no prior proof of this range in the material checked.', 'I found no prior proof of the positive bound in this range in the material checked.')

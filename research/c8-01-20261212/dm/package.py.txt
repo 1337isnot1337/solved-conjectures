@@ -1,0 +1,40 @@
+from pathlib import Path
+import os,subprocess
+def git(*x):
+ return subprocess.check_output(['git',*x]).decode()
+def add(file,at,text):
+ p=Path(file);t=p.read_text()
+ if t.count(at)!=1:raise ValueError((file,at))
+ p.write_text(t.replace(at,text+'\n'+at))
+ref='4fb1658df7fdbb6b6c65eb20be3b28d1930b2416'
+slug='sokal-domb'
+root=Path('results')/slug
+base=git('rev-parse','origin/main').strip()
+assert not git('status','--porcelain') and base==git('rev-parse','HEAD').strip()
+assert slug not in Path('README.md').read_text()
+root.mkdir()
+for name in ['BULK.md','CUTS.md']:
+ s=git('show',f'{ref}:research/2026-11-21-special-functions-domb/{name}')
+ (root/name).write_text(s.replace(r'\rho\le d\alpha(u)=',r'd\rho(u)\le d\alpha(u)='))
+for name,dest in [('landing.md','README.md'),('check.py','check.py')]:
+ (root/dest).write_bytes((Path(os.environ['campaign'])/'dm'/name).read_bytes())
+add('README.md','- [Frankl’s union-closed sets conjecture]', '- [Sokal’s little Domb and Domb conjectures](results/sokal-domb/). For both shifted sequences, the proportion of strictly positive coefficients tends to one uniformly over all Hankel minors as the sum of their indices grows.')
+add('CONTENTS.md','- **Frankl’s conjecture (partial).**','- **Sokal’s little Domb and Domb conjectures (partial).** For arbitrary minors, strict positivity holds asymptotically away from both ends of the coefficient range, with the midpoint also excluded for Domb. [Scope and sources](results/sokal-domb/) · [Proof](results/sokal-domb/BULK.md) · [Contour estimates](results/sokal-domb/CUTS.md) · [Checks](results/sokal-domb/check.py)')
+add('docs/lean-status.md','| Shramov’s p-Jordan exponent conjecture (Kourovka 21.121(b)) |','| Sokal’s little Domb and Domb conjectures | Not formalized | [Interior coefficients of arbitrary Hankel minors](../results/sokal-domb/). Written partial theorem with exact diagnostics. |')
+add('docs/verification.md','## Shramov’s p-Jordan exponent conjecture (Kourovka 21.121(b))','''## Sokal’s little Domb and Domb conjectures
+
+Read the [coefficient proof](../results/sokal-domb/BULK.md) with its [contour estimates](../results/sokal-domb/CUTS.md). Run `python3 -I -O -B results/sokal-domb/check.py` to check the two unshifted examples, their shifts and five rational bounds. The partial theorem is analytic.
+''')
+add('HISTORY.md','## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold','''## 12 December 2026 — Interior coefficients for two Domb families
+
+[The shifted little Domb and Domb sequences](results/sokal-domb/) have a proportion tending to one of strictly positive coefficient positions uniformly over all Hankel minors. Both conjectures remain open. This written partial result has author checks, without independent review or Lean formalization.
+''')
+add('scripts/build_site.py','    "frankl-generator-families": "Combinatorics",','    "sokal-domb": "Combinatorics",')
+add('scripts/build_site.py','    "Sokal’s Apéry moment threshold":','    "Sokal’s little Domb and Domb conjectures": "sokal-domb",')
+add('site/search-aliases.json','  "shramov-kourovka-21-121b-p-jordan":','  "sokal-domb": ["little Domb polynomials", "Domb polynomials", "Alan Sokal", "Bishal Deb P1.4 P1.5", "Hankel total positivity", "A002893", "A002895"],')
+add('.github/workflows/verify.yml','      - name: Verify rectangle packing and multiset recovery','''      - name: Check the little Domb and Domb examples and bounds
+        run: python3 -I -O -B results/sokal-domb/check.py''')
+def rank(t):
+ return t.split('## Results\n')[1].split('## Major theorem')[0]
+assert rank(git('show','origin/main:README.md'))==rank(Path('README.md').read_text())
+print('All main ranks unchanged')

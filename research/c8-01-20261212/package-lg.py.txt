@@ -1,0 +1,67 @@
+import os
+from pathlib import Path
+package=Path('results/erdos-934-line-diameter')
+campaign=Path(os.environ['campaign'])
+def sub(name,old,new):
+    p=Path(name)
+    t=p.read_text()
+    assert t.count(old)==1, (name,old)
+    p.write_text(t.replace(old,new))
+def add(name,extra):
+    p=Path(name)
+    p.write_text(p.read_text().rstrip()+'\n\n'+extra.strip()+'\n')
+sub(package/'README.md','## Evidence',r'''## Line diameter at least four
+
+For **distance-regular graphs** there is a strict finite bound. If $`t\ge4`$, a connected distance-regular graph of degree $`d\ge3`$ and line graph diameter at most $t$ satisfies
+
+```math
+|E(G)|\lt(d-1)d^{t-1}.
+```
+
+The [proof](POWER.md) uses spectral projections and counts of closed walks. The [exact computation](check_power.py) treats the remaining intersection arrays, including a rational interval argument uniform over large degrees.
+
+For fixed $`t\ge4`$ and girth at least $`2t`$, the [walk theorem](WALKS.md) gives the upper coefficient one even for irregular graphs. It also treats graphs with few repeated walks, with an extra condition on adjacent endpoints when $t$ is even. In the [regular high-girth case](RADIAL.md) all sufficiently large degrees force bipartiteness and the exact tree count. See the [walk](check_walks.py) and [layer](check_radial.py) checks.
+
+## Line diameter three
+
+* The [distance-regular classification](REGULAR-THREE.md) leaves just the odd graph $`O_4`$ and the truncated Witt graph above the projective-plane edge count for degree at least three. The [finite calculation](check_regular_three.py) forms part of the proof. Among [connected regular graphs with at most four adjacency eigenvalues](FOUR-EIGENVALUES.md) and degree at least three, only the truncated Witt graph reaches $`(337/300)d^3`$.
+* Any graph mapping locally surjectively to the [truncated Witt graph](WITT.md) has at most $`(253/225)d^3`$ edges. This bound allows equality. Problem 1.12 would require eventual **strict** inequality with room for the extra unit in $`h_3`$. See the [fiber checks](check_witt.py).
+* [Exact lifts](EXACT.md) preserve the ratio at seed degree one more than a prime power. Degree 15 falls outside this construction. A [projection obstruction](PROJECTIONS.md) limits extensions using several affine directions. See the [lift](check_exact.py) and [projection](check_projections.py) checks.
+* With [few repeated two-step walks](STABILITY-THREE.md), the upper coefficient falls to one and graphs near this bound have a large nearly bipartite subgraph.
+
+## Evidence''')
+sub(package/'README.md','Written proofs with supplementary finite checks. No Lean formalization, independent review or external refereeing is claimed. The checks are not needed for the deductions.', 'The two distance-regular proofs use exact finite computations. The other checks illustrate the arguments and test identities. No Lean formalization, independent review or external refereeing is claimed.')
+sub(package/'EXACT.md','**Research checkpoint, 12 December 2026.**','**Partial theorem, 12 December 2026.**')
+extra=(campaign/'work/research/erdos-934-line-diameter/SOURCES.md').read_text().split('## Diameter three, 12 December 2026')[1]
+add(package/'SOURCES.md','## Diameter three, 12 December 2026'+extra)
+add(package/'SOURCES.md',r'''## Additional proofs and computation, 12 December 2026
+
+The [research record](https://github.com/1337isnot1337/solved-conjectures/tree/405abedde143c524d94216e07a70a7ae2ef85989/research/erdos-934-line-diameter) preserves the original work by OpenAI Codex for Cinna Davis's collection. The [diameter-three results](https://github.com/1337isnot1337/solved-conjectures/issues/1357#issuecomment-7649376286) include a separate stability argument. The [distance-regular proof for larger diameters](POWER.md) has its own source screen and [record of the exact computation](https://github.com/1337isnot1337/solved-conjectures/issues/1357#issuecomment-7649505205). The [high-girth proof](RADIAL.md) and [sparse repetition theorem](WALKS.md) use different hypotheses. The latter does not give the sharp coefficient for arbitrary graphs with many repeated walks. All these theorems are partial results on the same problem.
+
+The arithmetic in [the diameter-three classification](REGULAR-THREE.md) and [the higher-diameter theorem](POWER.md) is part of the proofs. Run every check from the repository root with Python 3.10 or later and assertions enabled.
+
+```sh
+for proof in results/erdos-934-line-diameter/check*.py
+do
+    python3 -B "$proof" || exit 1
+done
+```
+
+The two arithmetic checks use integers and exact fractions. The four-eigenvalue theorem invokes the diameter-three classification. The remaining scripts check examples, inequalities and counting identities. The scripts do not replace the written arguments. These are author checks under the [owner's review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264), without independent review or Lean verification.''')
+sub('README.md','The sharp constants remain open from diameter three onward.', 'For line diameter at least four the conjectured upper bound holds for distance-regular graphs. The sharp constants for arbitrary graphs remain open from diameter three onward.')
+sub('CONTENTS.md','when paths may use unmarked edges. [Proof](results/erdos-934-line-diameter/)',r'when paths may use unmarked edges. The [distance-regular theorems](results/erdos-934-line-diameter/POWER.md) give a strict bound for line diameter at least four and a [classification](results/erdos-934-line-diameter/REGULAR-THREE.md) at the projective-plane bound for diameter three. [All proofs and checks](results/erdos-934-line-diameter/)')
+sub('docs/lean-status.md','The [limit formula and upper bounds](../results/erdos-934-line-diameter/) have written proofs with supplementary finite checks. There is no Lean formalization. These are partial results on Erdős problem 934.', 'The [limit formula and general upper bounds](../results/erdos-934-line-diameter/) have written proofs with supplementary checks. The [diameter-three classification](../results/erdos-934-line-diameter/REGULAR-THREE.md) and [higher-diameter bound](../results/erdos-934-line-diameter/POWER.md) for distance-regular graphs use exact computations. These partial results have no Lean formalization.')
+sub('docs/lean-status.md','| Bourin’s crossed-Heinz partial theorems |', '| Erdős’s edge-distance problem | Not formalized | [Partial results](../results/erdos-934-line-diameter/) with computer-assisted proofs for distance-regular graphs. |\n| Bourin’s crossed-Heinz partial theorems |')
+sub('docs/verification.md','the finite product, exact moment and edge-marking checks. They supplement the written arguments.', 'the full suite. The product, moment, edge-marking, lifting, projection, layer and walk checks supplement the written proofs. The [diameter-three computation](../results/erdos-934-line-diameter/check_regular_three.py) and [higher-diameter computation](../results/erdos-934-line-diameter/check_power.py) form part of the distance-regular proofs. Use Python 3.10 or later with assertions enabled.')
+sub('HISTORY.md','# History\n\n', r'''# History
+
+## 12 December 2026 — Restricted sharp bounds for Erdős’s edge-distance problem
+
+The [distance-regular theorems](results/erdos-934-line-diameter/) classify the graphs at or above the projective-plane bound for line diameter three and establish a strict upper bound below $`d^t`$ for every $`t\ge4`$ and degree $`d\ge3`$. Further results cover high girth, few repeated walks and graphs mapping locally surjectively to the truncated Witt graph. These partial results include exact computations and have no independent review or Lean verification.
+
+''')
+sub('site/search-aliases.json','"Erdos 934", "Erdős–Nešetřil"', '"Erdos 934", "truncated Witt graph", "distance-regular graphs", "Kumar Mohar Pragada", "Erdős–Nešetřil"')
+wf='.github/workflows/verify.yml'
+sub(wf,'Check the edge-distance product, walk estimates and marked-edge counts','Check edge-distance proofs, intersection arrays and lift constructions')
+line='          python3 -B results/erdos-934-line-diameter/check_marked.py'
+sub(wf,line,line+'\n'+'\n'.join('          python3 -B '+str(p) for p in sorted(package.glob('check_*.py')) if p.name not in {'check_gap.py','check_marked.py'}))

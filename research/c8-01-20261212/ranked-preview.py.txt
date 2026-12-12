@@ -1,0 +1,8 @@
+from pathlib import Path
+import subprocess as sp, sys,os
+source=Path(os.environ['campaign'],'bs','publish.py').read_text()
+prefix=source.split("ref=git('rev-parse',sys.argv[1])")[0]
+rank=source.split("old=path.read_text()\n")[1].split("path.write_text(now)")[0]
+rank=rank.replace("assert done\n","assert done\n").replace("if ident=='shramov-kourovka-21-121b-p-jordan':","if ident=='shramov-kourovka-21-121b-p-jordan':")
+common=Path(os.environ['campaign'],'combine.py').read_text().replace("    old=show(common,p)","    if p=='README.md' and head.startswith('4c93a0fb'):\n        return ranked(''.join(show(other,p))).encode()\n    old=show(common,p)").replace("    assert g('diff','--numstat',base,tree)==g('diff','--numstat',common,head)","    assert g('diff','--numstat',base,tree,'--','.',':!README.md')==g('diff','--numstat',common,head,'--','.',':!README.md')")
+exec(prefix+"\ndef ranked(old):\n"+'\n'.join('    '+x for x in rank.splitlines())+'\n    return now\n'+common)

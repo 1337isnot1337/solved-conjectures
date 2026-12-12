@@ -1,0 +1,10 @@
+import sys
+sys.path.insert(0,"..")
+from prior import *
+add(['"Erdos 934"','"line graph diameter"','"line graph" AND "Mohar"','"strong clique" AND "diameter"','"Erdős problem 934"','"Erdos problem #934"','"Pragada" AND "diameter"'],'On the maximum number of edges of a graph with bounded degree and line graph diameter')
+erdos(934)
+queries.update(dict(source="https://www.renyi.hu/~p_erdos/1988-27.pdf",epd='https://www.erdosproblemaday.com/report/934',kmp='https://arxiv.org/pdf/2607.02698v1',ccjk='https://arxiv.org/pdf/2103.11898v2',cvk='https://arxiv.org/pdf/2608.03965v1',prod='https://arxiv.org/pdf/2608.27253',github='https://api.github.com/repos/kbuehler17/erdos934-kmp-lean/readme'))
+run()
+with open('titles','w') as f:
+ import contextlib
+ with contextlib.redirect_stdout(f):results()

@@ -97,3 +97,61 @@ by minimality and the remaining forms off N(S) satisfy the expansion
 condition. A surviving top squarefree coefficient survives fixing the
 coordinates in N(S), giving an extension. Without a deficient subset the
 permanent assertion would apply directly. This implication is conditional.
+
+Archive guide
+
+This is a record of work in progress. The mathematical papers and final
+checks at the commits below take precedence over every draft, scratch
+script, test pattern, conditional claim or earlier estimate in this folder.
+Files ending in .md.txt are earlier manuscript versions, sometimes with
+relative links meant for the original result folder. Service queries,
+publication helpers and environment-dependent utilities are inert text.
+Some use the original directory arrangement and require adaptation.
+The proof packages in research and main have their own check instructions.
+Do not include this archive in the published catalogue or use it to count
+results. Exploratory scripts include numerical approximations, abandoned
+bounds and incomplete variants. No blanket claim that they run or verify
+their motivating ideas is intended.
+
+bm     Sokal's shifted Boros–Moll minors, #101. Partial. See 190dfea3a,
+       bf4e0fa6e, 325a0b03e and the current research package. Midpoint
+       uniformity remains a separate difficulty. Noise arrays are numerical.
+dm     Sokal's Domb and little Domb minors, #167. Partial. See 4fb1658df,
+       90a2e2fff and f796ef403 in research/2026-11-21-special-functions-domb.
+       Exact tests and analytic approximations do not settle total positivity.
+kl     Kusner's Manhattan bound, #1401. See 2178db6ca and 54e8d444d.
+       The general sharp bound is open.
+lg     Line diameter, #1357. See b076a159c, 405abedde and f7e9ed456. The
+       constructions, upper bounds and restricted exact results leave
+       the general extremal functions open. The .dat traces are exploratory.
+bs     Bell–Skandera, #342. Manuscript development and shadow experiments.
+       The all-degree paper is at ca2f787d2, published via #1892. Prior
+       degree work was checked against the external Linde repository at
+       b96084aff7886f31b593496439d7c92616f90f6e and other cited sources.
+bst    Alexandersson, #176. Several drafts and approaches to the border-strip
+       problem, including asymptotic and finite calculations. The all-degree
+       sharp bound is at 3e1c3327d and #1875. hard.py and kshape.py build
+       their own transient coefficient caches. Run experiments in a clean
+       folder. The accepted check instructions accompany the published proof.
+diam   Publication and attribution checks for Chen #1775, the actual-count
+       result. See 5e09f79da, e542ba944 and #1897. The broader parameter
+       reading had a prior refutation. Deployment follow-up #1929.
+sw     See above. The 18:35 UTC integration check under theory-checks
+       predates intervening changes to main. The later diam-work-checks
+       folder documents the HISTORY.md rendering size failure on a new
+       candidate and an interrupted build. Neither is a pass for current main.
+       The stable PR head for #1932 is f8d094856ff03ef0133e784dd8b891a026f214d9.
+       When rebasing the edits manually use a main history record small enough
+       for the GitHub Markdown API, retain the dated history entry, and
+       repeat all publication checks. Do not introduce any synthetic parents.
+a-publication   Bounded source refresh only, #967 / #1492, unfinished.
+       Existing documentation and proof remain on the original PR.
+e700   Earlier finite consistency diagnostic only. See the issue dispositions
+       for #233 and #187 at 83122e06e and fbf87ad4a respectively. Neither
+       archived prior-resolution thread counts as a new discovery.
+Other  Earlier open questions on Sidon extensions and Borel minimax were
+       preserved at 190dfea3a. Ancillary folders include prior-art queries,
+       issue reconciliation utilities and publication checks. Source papers,
+       third-party repositories and private or unrelated material are excluded.
+       Local paths in the memoization utility are placeholders. It was only
+       used for already rendered input bytes, never as a proof checker.

@@ -1,0 +1,76 @@
+Truncated Witt: 506 vertices, 3795 edges, degree 15, line diameter <= 3
+Lifted line-distance checks passed for t = 2,...,7
+k=1, verified 49 examples, 44 with no failures
+k=2, verified 49 examples, 45 with no failures
+k=3, verified 49 examples, 46 with no failures
+k=4, verified 49 examples, 46 with no failures
+k=5, verified 49 examples, 46 with no failures
+k=6, verified 49 examples, 46 with no failures
+k=1, qualifying marked graphs 662
+k=2, qualifying marked graphs 662
+k=3, qualifying marked graphs 662
+k=4, qualifying marked graphs 662
+q k order size degree
+2 1 24 72 6
+2 2 96 576 12
+2 3 384 4608 24
+3 2 648 11664 36
+5 1 300 4500 30
+3 1 315 1890 12
+omitted direction, distant pair 2 1 (0, 8) (1, 9)
+omitted direction, distant pair 3 2 (0, 243) (1, 245)
+omitted direction, distant pair 5 1 (0, 125) (1, 129)
+small {'full': 826919, 'candidate': 193618, 'last prime': 131}
+Valencies 280 to 499 boxes 1635
+Valencies 500 to 799 boxes 712
+Valencies 800 to 1199 boxes 265
+Valencies 1200 to 1599 boxes 103
+Valencies 1600 to 2199 boxes 41
+Valencies 2200 to 2999 boxes 17
+Valencies 3000 to 3999 boxes 5
+Valencies 4000 to 4999 boxes 1
+Valencies 5000 to 5999 boxes 0
+large {'full': 915, 'candidate': 24, 'last prime': 19}
+All arrays excluded.
+t=3 degree=3 vertices=14 distinct rows=2
+t=3 degree=4 vertices=26 distinct rows=2
+t=3 degree=6 vertices=62 distinct rows=2
+t=3 degree=8 vertices=114 distinct rows=2
+t=3 degree=4 vertices=35 distinct rows=35
+Layer identities, component counts and cubic test passed
+compatible supports [(2, 9), (3, 34), (4, 105)]
+labeling and matching pairs [(2, 4), (3, 36), (4, 576), (5, 14400), (6, 518400)]
+largest equal label mass, point capacity four 4
+excluded projection orders in [15, 39] [15, 16, 17]
+t=4 degree=2 vertices=8 distinct rows=2
+t=4 degree=2 vertices=9 distinct rows=9
+t=5 degree=2 vertices=10 distinct rows=2
+t=5 degree=2 vertices=11 distinct rows=11
+t=6 degree=2 vertices=12 distinct rows=2
+t=6 degree=2 vertices=13 distinct rows=13
+t=7 degree=2 vertices=14 distinct rows=2
+t=7 degree=2 vertices=15 distinct rows=15
+t=8 degree=2 vertices=16 distinct rows=2
+t=8 degree=2 vertices=17 distinct rows=17
+t=9 degree=2 vertices=18 distinct rows=2
+t=9 degree=2 vertices=19 distinct rows=19
+t=4 degree=3 vertices=30 distinct rows=2
+t=4 degree=4 vertices=80 distinct rows=2
+t=4 degree=6 vertices=312 distinct rows=2
+t=3 degree=4 vertices=35 distinct rows=35
+(35, 4, 1, 3, 2) [(-3, 6), (-1, 14), (2, 14)]
+(63, 6, 2, 4, 3) [(-3, 14), (-1, 27), (3, 21)]
+(135, 8, 1, 5, 4) [(-4, 30), (-1, 50), (3, 54)]
+(506, 15, 1, 12, 9) [(-8, 22), (-3, 253), (4, 230)]
+(819, 18, 2, 16, 9) [(-9, 26), (-3, 468), (5, 324)]
+(4394, 46, 1, 33, 30) [(-19, 46), (-6, 2277), (7, 2070)]
+Cubic tests 94781
+k=3, 15 finite graph checks passed
+k=4, 18 finite graph checks passed
+k=5, 21 finite graph checks passed
+k=6, 24 finite graph checks passed
+k=7, 27 finite graph checks passed
+k=8, 30 finite graph checks passed
+Elimination, discriminants, polynomial identities and small multipliers checked.
+Truncated Witt: 506 vertices, 3795 edges, degree 15, line diameter <= 3
+All 506 roots and 53130 two-edge paths checked, 48 witnesses each.

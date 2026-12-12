@@ -1,0 +1,10 @@
+761702a372b16e2f2885225d12e0dc426a2ba3a1 b0fe7c3de94e812a0241b076c12fec6d6e7ab7e7
+Python 3.14.6
+4.2.0
+pandoc 3.9
+18:43:06 START readme
+18:43:06 PASS readme
+18:43:06 START build
+18:43:06 START docs
+18:43:06 START rendering
+18:43:35 FAIL rendering

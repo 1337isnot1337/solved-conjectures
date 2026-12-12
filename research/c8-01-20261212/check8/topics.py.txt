@@ -1,0 +1,18 @@
+import sys,json,re
+from pathlib import Path
+def read(f):
+ return [json.loads(l) for l in Path(f+'.jsonl').open()]
+I={x['number']:x for a in ['closed','issues']for x in read(a)}
+C={}
+for f in ('base-comments','delta-comments'):
+ for i,id,d,t in read(f):C.setdefault(int(i),{})[id]=(d,t)
+def clean(s):
+ return ' '.join(re.sub(r'https?://[^ )\]\n]+','',s or '').replace("[]","").split())
+for key in sys.argv[1:]:
+ parts=key.split('.')
+ n=int(parts[0]);k=int(parts[1])if len(parts)>1 else 1;w=int(parts[2])if len(parts)>2 else 320
+ r=I.get(n,{})
+ print(n,r.get('title','')[:68],r.get('state'))
+ comments=sorted([(d,id,t)for id,(d,t)in C.get(n,{}).items()],reverse=True)
+ if not comments or not k:print(clean(r.get('body',''))[:w])
+ for d,id,t in comments[:k]:print(d[5:16],id,clean(t)[:w])

@@ -1,0 +1,8 @@
+## Prior work checked
+
+- The primary P1.6 statement and Sokal's 2025 lecture agree that the target is coefficientwise positivity of all Hankel minors.
+- Repository file searches for Boros and Domb found no existing result or active lane. Public issue searches for Boros/Hankel, Boros/coefficientwise, little Domb, and Domb/Sokal found no direct full resolution.
+- Bao-Xuan Zhu, [*Coefficientwise Hankel-total positivity from a universal cumulant lifting*](https://arxiv.org/html/2611.01172v1), posted 31 October 2026, was read at Theorems 1.6–1.7 and the implicit-equation/prefactor criteria in Section 6. The paper explicitly resolves the functional-digraph component conjecture. Its full searchable HTML contains neither Boros nor Domb. Theorem 6.8 concerns exponential coefficients and independent powers, keeping its structural parameters fixed. No application to the present ordinary coefficient sequence has been proved here.
+- Gu, Liu and Xie, [*Inequalities for Higher-Order Logarithmic Differences of Boros–Moll Coefficients*](https://arxiv.org/abs/2610.25381), October 2026, concerns fixed coefficient-index inequalities and reciprocal Hausdorff moments. Its abstract is not a proof of P1.6. Full arXiv HTML retrieval failed in this audit.
+- The separate infinite q-log-convexity conjecture for the usual $P_n$ is weaker than a suitable Hankel theorem and uses a different normalization. It is not silently substituted for P1.6.
+

@@ -1,0 +1,45 @@
+from pathlib import Path
+import os, subprocess, json
+def git(*args):
+    return subprocess.check_output(["git",*args]).decode()
+def add(path,anchor,content):
+    p=Path(path)
+    text=p.read_text()
+    assert text.count(anchor)==1 and 'chen-diameter-conjecture' not in text,(p,anchor)
+    p.write_text(text.replace(anchor,content+'\n'+anchor,1))
+def original(p):
+    diff=git('diff','--unified=0','a41ceff0b^','a41ceff0b','--',p)
+    return '\n'.join(line[1:] for line in diff.splitlines() if line.startswith('+') and not line.startswith('+++')).replace('Chen’s diameter conjecture','Chen’s diameter bound for neighbor counts')
+slug='chen-diameter-conjecture'
+r=Path(os.environ['campaign'],'diam','research-sha').read_text().strip()
+assert git('rev-parse','HEAD')==git('rev-parse','origin/main')
+assert not git('status','--porcelain')
+assert git('rev-parse','a41ceff0b:results/'+slug)==git('rev-parse','5e09f79da:research/'+slug)
+assert not git('ls-tree','HEAD','results/'+slug)
+root=Path('results')/slug
+root.mkdir()
+for n in ('PROOF.md','README.md','REVIEW.md','check.py'):
+    (root/n).write_text(git('show',r+':research/'+slug+'/'+n))
+prior='[Armchair Mathematics, entry 213](https://github.com/incrediblecrab/armchair-mathematics/blob/b5804d120e6abf0aaed63abdfcc23c15189210b3/results/arxiv-sweeps/paper-check.md#L58)'
+label='Chen’s diameter bound for neighbor counts'
+add('README.md','- [Strict interlacing of type-D Eulerian polynomials]',f'- [{label}](results/{slug}/). For Terwilliger’s graphs, the proof gives the conjectured diameter bound whenever the parameter counts actual neighbors, with a logarithmic improvement at higher scales. {prior} had already refuted the reading that permits unbounded labels on empty distance layers.')
+add('CONTENTS.md','| [Xu–Zhou’s diameter–Laplacian conjecture]',original('CONTENTS.md').replace('| For $','| Unranked supplement to the '+prior+' observation on empty distance layers. For $'))
+add('docs/lean-status.md','| Xu–Zhou’s diameter–Laplacian conjecture |',original('docs/lean-status.md'))
+add('docs/verification.md','## Xu–Zhou’s diameter–Laplacian conjecture',original('docs/verification.md'))
+add('scripts/build_site.py','    "Xu–Zhou’s diameter–Laplacian conjecture":',original('scripts/build_site.py'))
+p=Path('scripts/build_site.py')
+text=p.read_text()
+assert text.count('    "chow-conjecture",')==1
+p.write_text(text.replace('    "chow-conjecture",','    "chow-conjecture",\n    "chen-diameter-conjecture",',1))
+add('site/search-aliases.json','  "shramov-kourovka-21-121b-p-jordan":','  "chen-diameter-conjecture": ["Kaizhe Chen", "2610.36620", "Conjecture 3.4", "Terwilliger graphs", "local intersection numbers", "logarithmic diameter"],')
+json.loads(Path('site/search-aliases.json').read_text())
+add('.github/workflows/verify.yml','      - name: Check the Steiner triple system sail counts',original('.github/workflows/verify.yml'))
+s=Path('HISTORY.md').read_text()
+marker=next(x for x in s.splitlines() if x.startswith('## '))
+add('HISTORY.md',marker,f'''## 12 December 2026 — {label}
+
+[The positive diameter theorem](results/{slug}/PROOF.md) gives the estimate of [Chen, Conjecture 3.4](https://arxiv.org/pdf/2610.36620v2#page=14) for $`2\\le c\\le k`$ and $`a\\le c`$, with a logarithmic improvement if $`s,c\\ge3`$. The [unranked supplement](results/{slug}/REVIEW.md) credits {prior} for the earlier counterexample to the empty-layer reading. Author checks only, without independent review or Lean verification.
+''')
+def ranks(t):return t.split('## Results\n')[1].split('## Major theorem')[0]
+assert ranks(git('show','origin/main:README.md'))==ranks(Path('README.md').read_text())
+print('Original ranked catalogue unchanged')

@@ -1,0 +1,42 @@
+from pathlib import Path
+import os, subprocess
+def git(*args):
+ return subprocess.check_output(['git',*args]).decode()
+def add(name,marker,text):
+ p=Path(name)
+ old=p.read_text()
+ assert old.count(marker)==1,(name,marker)
+ p.write_text(old.replace(marker,text+'\n'+marker))
+slug='alexandersson-border-strip'
+ref=Path(os.environ['campaign'],'bst','research-sha').read_text().strip()
+base=git('rev-parse','origin/main').strip()
+assert not git('status','--porcelain') and base==git('rev-parse','HEAD').strip()
+assert slug not in Path('README.md').read_text()
+root=Path('results')/slug
+root.mkdir()
+for name in ['PROOF.md','ESTIMATES.md','TALL.md','README.md','check.py','tall.py']:
+ (root/name).write_text(git('show',f'{ref}:research/{slug}/{name}'))
+add('README.md','- [Steinke–Zakynthinou’s agnostic VC learning conjecture]', '- [Alexandersson’s border-strip conjecture](results/alexandersson-border-strip/). For sufficiently large sizes every input has positive Schur coefficients at indices with at most two-thirds as many rows as boxes. Inputs with no row or column containing a majority of the boxes have positive coefficients at every index.')
+add('CONTENTS.md','- **Steinke–Zakynthinou’s agnostic VC learning conjecture.**','- **Alexandersson’s border-strip conjecture (partial).** In all sufficiently large degrees, strict Schur positivity holds at every index with at most two-thirds as many rows as boxes for arbitrary inputs. It also holds at every index when the longest row and column of the input each contain at most half its boxes. [Scope and source audit](results/alexandersson-border-strip/) · [Written proof](results/alexandersson-border-strip/PROOF.md) · [Character bounds](results/alexandersson-border-strip/ESTIMATES.md) · [Computer-assisted extension](results/alexandersson-border-strip/TALL.md) · [Certificate](results/alexandersson-border-strip/tall.py)')
+add('docs/lean-status.md','| Shramov’s p-Jordan exponent conjecture (Kourovka 21.121(b)) |','| Alexandersson’s border-strip conjecture | Not formalized | [Uniform Schur coefficient bounds](../results/alexandersson-border-strip/). Written proof for the index restriction and computer-assisted extension for the input restriction. |')
+add('docs/verification.md','## Shramov’s p-Jordan exponent conjecture (Kourovka 21.121(b))','''## Alexandersson’s border-strip conjecture
+
+Read the [uniform bound](../results/alexandersson-border-strip/PROOF.md) and the [character and strip estimates](../results/alexandersson-border-strip/ESTIMATES.md). Run `python3 -I -O -B results/alexandersson-border-strip/check.py` to cross-check the rational constants and the commutator and coefficient bounds through size seven.
+
+The [extension to every index for inputs without a majority row or column](../results/alexandersson-border-strip/TALL.md) also requires `python3 -O -B results/alexandersson-border-strip/tall.py`. This checks polynomial coefficients for all 1,002 shapes of size 22 and verifies the rational tail bound. Both programs use the standard library.
+''')
+add('HISTORY.md','## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold','''## 12 December 2026 — Two ranges for border-strip Schur positivity
+
+[Alexandersson’s question](results/alexandersson-border-strip/) has a uniform lower bound for Schur coefficients in two asymptotic ranges. The proof for all inputs at indices of height at most two-thirds of the size is written. The extension to all indices for inputs without a majority row or column is computer-assisted. The full conjecture remains open. Author checks only, without independent review or Lean verification.
+''')
+add('scripts/build_site.py','    "frankl-generator-families": "Combinatorics",','    "alexandersson-border-strip": "Combinatorics",')
+add('scripts/build_site.py','    "Sokal’s Apéry moment threshold":','    "Alexandersson’s border-strip conjecture": "alexandersson-border-strip",')
+add('site/search-aliases.json','  "shramov-kourovka-21-121b-p-jordan":','  "alexandersson-border-strip": ["Per Alexandersson", "MO 353150", "border strip tableaux", "Schur positivity", "Murnaghan–Nakayama", "rim hooks"],')
+add('.github/workflows/verify.yml','      - name: Verify rectangle packing and multiset recovery','''      - name: Check the border-strip estimates and polynomial certificate
+        run: |
+          python3 -I -O -B results/alexandersson-border-strip/check.py
+          python3 -O -B results/alexandersson-border-strip/tall.py''')
+def rank(t):
+ return t.split('## Results\n')[1].split('## Major theorem')[0]
+assert rank(git('show','origin/main:README.md'))==rank(Path('README.md').read_text())
+print('All main ranks unchanged')

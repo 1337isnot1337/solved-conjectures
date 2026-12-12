@@ -1,0 +1,32 @@
+import json,urllib.request,urllib.parse as u, concurrent.futures,subprocess,sys,re,pathlib
+q=u.quote
+queries={
+ 'ss':'https://api.semanticscholar.org/graph/v1/paper/DOI:10.37236/1293/citations?fields=title,externalIds,publicationDate,abstract&limit=1000',
+ 'oa':'https://api.openalex.org/works/https://doi.org/10.37236/1293',
+ 'crossref':'https://api.crossref.org/works?query.title=nearly%20bipartite%20graphs&rows=45',
+ 'author':'https://users.renyi.hu/~gyarfas/Cikkek/ar2erdos.pdf',
+ 'paper':'https://www.combinatorics.org/ojs/index.php/eljc/article/download/v4i1r8/pdf',
+ 'openai':'https://raw.githubusercontent.com/openai/math/main/CONTENTS.md',
+ 'dc':'https://api.datacite.org/dois?query=%22nearly%20bipartite%22&page%5Bsize%5D=100',
+ 'dc2':'https://api.datacite.org/dois?query=Gyarfas%20AND%20%22odd%20cycles%22&page%5Bsize%5D=100',
+ 'dc3':'https://api.datacite.org/dois?query=%22totally%20odd%22%20AND%20K4&page%5Bsize%5D=100',
+ 'hex':'https://hexagonmath.org/api/v1/works?q=nearly%20bipartite&per_page=100',
+ 'pal':'https://data.palomar-registry.org/api/v1/results?q=nearly%20bipartite',
+ 'arxiv':'https://export.arxiv.org/api/query?search_query=all:%22nearly%20bipartite%22&start=0&max_results=60',
+ 'wiki':'https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics',
+ 'mathdisco':'https://mathdiscoveries.org/',
+ 'lee':'https://api.github.com/repos/lee-marshall/ai-math-results/releases?per_page=100',
+ 'catalog':'https://raw.githubusercontent.com/10m-u/open-problems-catalog/main/README.md',
+ 'counter':'https://raw.githubusercontent.com/suvrit/count-ex-machina/main/README.md',
+}
+def fetch(k):
+ v=queries[k]
+ try:
+  req=urllib.request.Request(v,headers={'User-Agent':'math-literature-check/1.0'})
+  with urllib.request.urlopen(req,timeout=24) as h:body=h.read()
+  pathlib.Path(k).write_bytes(body);print(k,len(body),flush=True)
+ except Exception as e:print(k,str(e),flush=True)
+with concurrent.futures.ThreadPoolExecutor(max_workers=3) as E:list(E.map(fetch,sys.argv[1:] or queries))
+if pathlib.Path('oa').exists():
+ queries['oac']='https://api.openalex.org/works?filter=cites:'+json.load(open('oa'))['id'].split('/')[-1]+'&per_page=200'
+ fetch('oac')

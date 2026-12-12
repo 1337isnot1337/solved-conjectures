@@ -1,0 +1,36 @@
+from pathlib import Path
+import os, subprocess
+def git(*args):
+    return subprocess.check_output(['git',*args]).decode()
+def line(name, start, text):
+    p=Path(name)
+    lines=p.read_text().splitlines()
+    i,=[i for i,r in enumerate(lines) if r.startswith(start)]
+    lines[i]=text
+    p.write_text('\n'.join(lines)+'\n')
+slug='alexandersson-border-strip'
+ref=Path(os.environ['campaign'],'bst','research-sha').read_text().strip()
+assert not git('status','--porcelain')
+assert git('rev-parse','HEAD').strip()=='db9d961916fdfeebf90da0d87eaaa20584429dca'
+assert git('rev-parse','origin/main').strip()=='c568ea65d55750500c3a29a1f12802b3fe9d41e6'
+root=Path('results')/slug
+for name in git('ls-tree','--name-only',f'{ref}:research/{slug}').splitlines():
+    data=git('show',f'{ref}:research/{slug}/{name}')
+    if name=='README.md':
+        data=data.replace('From the directory containing',f'See the [research history](https://github.com/1337isnot1337/solved-conjectures/tree/{ref}/research/{slug}). From the directory containing')
+    (root/name).write_text(data)
+line('README.md','- [Alexandersson’s border-strip conjecture]', '- [Alexandersson’s border-strip conjecture](results/alexandersson-border-strip/). In every sufficiently large degree all Schur coefficients are strictly positive for every input. The starting degree is ineffective.')
+line('CONTENTS.md','- **Alexandersson’s border-strip conjecture', '- **Alexandersson’s border-strip conjecture (partial).** For every sufficiently large size and every pair of partitions the Schur coefficient is at least the product of the two standard tableau counts divided by 250. The computer-assisted proof leaves an unspecified finite set of degrees. [Source and scope](results/alexandersson-border-strip/) · [Theorem and proof](results/alexandersson-border-strip/MAJORITY.md) · [Endpoint asymptotic](results/alexandersson-border-strip/EDGE.md) · [Character estimates](results/alexandersson-border-strip/ESTIMATES.md) · [Size-22 certificate](results/alexandersson-border-strip/tall.py) · [Rectangle certificate](results/alexandersson-border-strip/majority.py)')
+line('docs/lean-status.md','| Alexandersson’s border-strip conjecture |','| Alexandersson’s border-strip conjecture | Not formalized | [All sufficiently large degrees](../results/alexandersson-border-strip/). Computer-assisted proof for all pairs of partitions, with no effective threshold. |')
+line('docs/verification.md','Read the [uniform bound](../results/alexandersson-border-strip/','Read the [theorem and proof](../results/alexandersson-border-strip/MAJORITY.md) and the [proof guide](../results/alexandersson-border-strip/). Two exact computations are essential. Run `python3 -O -B results/alexandersson-border-strip/tall.py` to check the size-22 polynomials and the infinite tail estimates. Run `python3 -O -B results/alexandersson-border-strip/majority.py` to check the bounds on the compact parameter region by rational subdivision.')
+line('docs/verification.md','The [extension to every index for inputs', 'Two further programs check identities. Run `python3 -I -O -B results/alexandersson-border-strip/check.py` for the commutator and character estimates, and `python3 -O -B results/alexandersson-border-strip/edge.py` for the [endpoint asymptotic](../results/alexandersson-border-strip/EDGE.md). All four programs use the standard library.')
+line('HISTORY.md','## 12 December 2026 — Two ranges for border-strip','## 12 December 2026 — Border-strip Schur positivity in all sufficiently large degrees')
+line('HISTORY.md','[Alexandersson’s question](results/alexandersson-border-strip/)', '[Alexandersson’s question](results/alexandersson-border-strip/) now has a uniform positive lower bound for every Schur coefficient in all sufficiently large degrees. The computer-assisted proof gives no starting threshold. The all-degree conjecture remains open. Author checks only, without independent review or Lean verification.')
+line('.github/workflows/verify.yml','      - name: Check the border-strip estimates','      - name: Check the border-strip estimates and both exact certificates')
+line('.github/workflows/verify.yml','          python3 -O -B results/alexandersson-border-strip/tall.py','''          python3 -O -B results/alexandersson-border-strip/tall.py
+          python3 -O -B results/alexandersson-border-strip/edge.py
+          python3 -O -B results/alexandersson-border-strip/majority.py''')
+def rank(t):
+    return t.split('## Results\n')[1].split('## Major theorem')[0]
+assert rank(git('show','origin/main:README.md'))==rank(Path('README.md').read_text())
+print('All main ranks unchanged')

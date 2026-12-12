@@ -1,0 +1,13 @@
+import sys,contextlib,logging
+logging.disable(logging.WARNING)
+sys.path.insert(0,'../..')
+from prior import *
+add(['"essential covers" AND "cube"','"Saxton-Yu"','"permanent rank"','"Saxton" AND "permanent"','"essential cover" AND "hypercube"','"Linial" AND "Radhakrishnan"','"termrank"','"Saxton" AND "hyperplanes"','"permanental rank"','"essential positive covers"','"Kahn-Tarsi"'],'Essential positive covers of the cube','10.1016/j.jcta.2013.02.002')
+queries.update(primary='https://doi.org/10.1016/j.jcta.2013.02.002', yu='https://www.preprints.org/frontend/manuscript/7c6cd35370dccb17beada2a8c47a8eef/download_pub', lower='https://arxiv.org/pdf/2209.00140', many='https://arxiv.org/pdf/2310.05775',yu2='https://www.preprints.org/manuscript/202603.0035',hex2='https://hexagonmath.org/api/v1/works?q=essential%20covers&per_page=100',hex3='https://hexagonmath.org/api/v1/works?q=permanent%20rank&per_page=100',pal2='https://data.palomar-registry.org/api/v1/results?q=essential%20covers',pal3='https://data.palomar-registry.org/api/v1/results?q=Saxton')
+run()
+with open('titles','w') as f:
+ with contextlib.redirect_stdout(f):results()
+from pypdf import PdfReader
+for name in ['yu','lower','many']:
+ try:Path(name+".txt").write_text("\n".join(page.extract_text() for page in PdfReader(name).pages))
+ except Exception as e:print(name,str(e)[:65])
