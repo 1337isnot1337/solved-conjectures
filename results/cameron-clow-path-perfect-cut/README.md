@@ -1,5 +1,7 @@
 # Cameron–Clow path-perfectness with a forbidden path and three isolates
 
+**Lean status:** none
+
 [Ben Cameron and Alexander Clow, §1.2, p. 3](https://arxiv.org/pdf/2506.19100v1#page=3)
 ask which single forbidden induced graphs force path-perfectness.
 The [earlier classification reduction](https://github.com/1337isnot1337/solved-conjectures/blob/0539744d6fe7642ede2aa08a14ea0748c34bf455/research/erdos-hajnal-odd-cycle-chromatic-span/FORBIDDEN-GRAPH-CLASSIFICATION.md)

@@ -668,12 +668,12 @@ jobs:
           python3 results/erdos-hajnal-szemeredi-independence/check_repetitions.py
           python3 results/erdos-hammer-838/check_binary.py
           python3 results/erdos-bounded-blocking-set/check_spread.py
+          python3 results/multicolor-steiner-sail/check_mixed.py
       - name: Check Gyárfás's five-vertex bound and the earlier grid case
         run: |
           python3 results/gyarfas-nearly-bipartite/check_eleven.py
           python3 results/gyarfas-nearly-bipartite/check_splits.py
           python3 results/gyarfas-nearly-bipartite/check_grid.py
-          python3 results/multicolor-steiner-sail/check_mixed.py
       - name: Check exact-weight strong WOM encoding and decoding
         run: python3 results/constant-weight-strong-wom/verify.py
       - name: Check the finite covering rules for Mauldin's circle subgroup
