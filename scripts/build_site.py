@@ -45,6 +45,11 @@ class ExternalCredit:
 
 
 EXTERNAL_CREDIT = {
+    "babson-steingrimsson-integrality": ExternalCredit(
+        "@NSXSHINOBI",
+        f"{REPOSITORY}/pull/1268",
+        "NSXSHINOBI developed the construction, proof and finite verifier with Codex.",
+    ),
     "bressoud-goulden-unimodality": ExternalCredit(
         "@Krabs-dev",
         "https://github.com/Krabs-dev",
@@ -122,6 +127,7 @@ PARTIAL_CATEGORIES = {
     "erdos-124-powers": "Number theory, packing and partitions",
     "blitvic-kammoun-steingrimsson-overlap-one": "Combinatorics",
     "erdos-1109-squarefree-sumsets": "Number theory, packing and partitions",
+    "erdos-951-shapiro": "Number theory, packing and partitions",
     "erdos-312-unit-fractions": "Number theory, packing and partitions",
     "erdos-301-density": "Number theory, packing and partitions",
     "erdos-153-sidon-gaps": "Number theory, packing and partitions",
@@ -153,6 +159,7 @@ PARTIAL_CATEGORIES = {
     "shallit-divisibility": "Number theory, packing and partitions",
     "wild-number-complete-graphs": "Graph theory and discrete geometry",
     "circular-index-upper-half-delta-2-mod-4": "Graph theory and discrete geometry",
+    "erdos-813-local-triangle": "Graph theory and discrete geometry",
     "circular-index-upper-half-delta-3-mod-4": "Graph theory and discrete geometry",
     "erdos-132-rare-distances": "Graph theory and discrete geometry",
     "shifted-lonely-runner-counterexamples": "Lonely runners",
@@ -177,6 +184,7 @@ SOURCE_TITLES = {
     "docs/formalization.md": "Lean formalization guide",
 }
 STATUS_LABEL_SLUGS = {
+    "Babson–Steingrímsson’s higher-degree integrality question": "babson-steingrimsson-integrality",
     "Davies–Kang occupancy conjecture": "davies-kang-occupancy",
     "Triangle-free correspondence packing conjecture": "triangle-free-correspondence-packing",
     "Clique-free correspondence packing conjecture": "clique-free-correspondence-packing",
@@ -188,6 +196,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős–Hajnal–Tuza local transversal problem": "erdos-616-local-transversals",
     "Exclude multiplicities of plateaued APN maps": "plateaued-apn-exclude-multiplicities",
     "Four-valued binary Niho decimations": "niho-four-values",
+    "Shapiro’s separated generators": "erdos-951-shapiro",
     "Erdős–Graham on approximation by unit fractions": "erdos-312-unit-fractions",
     "Erdős–Sárközy–Sós on gaps in Sidon sumsets": "erdos-153-sidon-gaps",
     "Erdős–Harzheim distinct consecutive sums": "erdos-357-distinct-consecutive-sums",
@@ -285,6 +294,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős’s edge-distance problem": "erdos-934-line-diameter",
     "Bourin’s crossed-Heinz partial theorems": "bourin-crossed-heinz",
     "Gyárfás–Sumner for edge-stable graphs and shift subgraphs": "gyarfas-sumner-set-defined",
+    "Erdős–Hajnal local triangles and global cliques": "erdos-813-local-triangle",
     "Erdős’s arbitrary-cardinal bipartization conjecture": "erdos-arbitrary-cardinal-bipartization",
     "Steinerberger’s one-sided delay rigidity conjecture": "steinerberger-one-sided-delay-rigidity",
     "Buys–van den Heuvel–Kang’s average-degree occupancy conjecture": "buys-van-den-heuvel-kang-occupancy",
@@ -394,7 +404,7 @@ STATUS_LABEL_SLUGS = {
     "Hegyvári–Hennecart–Plagne’s restricted-gap conjecture": "hhp-gap-monotonicity",
     "Martins’s sharp counting question for minimal covering systems": "erdos-1188-covering-systems",
     "Minimal bases of orders four and five": "erdos-nathanson-simultaneous-orders",
-    "Ruzsa’s question on two-sided stability below the logarithm": "ruzsa-slow-bases",
+    "Ruzsa’s two-sided stability question at the proposed sublogarithmic rate": "ruzsa-slow-bases",
     "Ge–Lê’s polynomial essential-component problem": "ge-le-essential-components",
     "Grekos’s typical order problem": "grekos-typical-order",
     "Plagne’s asymptotic typical order problem": "grekos-order-growth",
@@ -1177,7 +1187,14 @@ class Builder:
                 snippet = re.sub(r"\s*Credited to @JesterInABarrel\.?\s*$", "", snippet)
             description = excerpt(credit_prefix + scope_prefix + role_prefix + snippet)
             parent = f'<a href="{self.url()}">All results</a><span aria-hidden="true">/</span><a href="{self.url(f"results/{result.slug}/")}">{escape(result.title)}</a>'
-            status = f'<p class="article-meta"><span class="status" data-status="{result.status}">{STATUS_LABELS[result.status]}</span><a href="{self.url("docs/lean-status/")}">Exact checked scope</a></p>'
+            # The ranked entry verifies two global hypotheses. Its new site-centered notes use neither.
+            page_status = result.status
+            if document.source in {
+                "results/erdos-general-position-pinned-distances/CONE-EXPANSION.md",
+                "results/erdos-general-position-pinned-distances/CONE-EXPANSION-AUDIT.md",
+            }:
+                page_status = "none"
+            status = f'<p class="article-meta"><span class="status" data-status="{page_status}">{STATUS_LABELS[page_status]}</span><a href="{self.url("docs/lean-status/")}">Exact checked scope</a></p>'
             if result.checked_scope:
                 status += f'<details class="scope-details"><summary>What Lean checks</summary><p>{escape(result.checked_scope)}</p></details>'
             scope = '<p class="scope-note">This entry is a partial result on an open problem. It does not claim a solution of the general conjecture.</p>' if result.scope == "partial" else ""
