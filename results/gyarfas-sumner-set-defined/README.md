@@ -77,6 +77,20 @@ deleted. Those deletions need not preserve the original equality test.
 * [Source and verification record](shift/AUDIT.md)
 * [Finite checks for the two reductions](shift/check.py)
 
+## A comb or a ladder in Hasse diagrams
+
+For every fixed $`n\ge2`$, sufficiently high chromatic number forces
+an induced path with one extra leaf at every vertex or an induced
+ladder, with $`n`$ vertices on the spine or each rail. Both contain
+every caterpillar obtained by adding one leaf at each of any
+nonconsecutive spine positions. This answers that case of
+[Davies and Yuditsky, Problem 4.3](https://igt.centre-mersenne.org/item/10.5802/igt.17.pdf#page=9).
+The case of an arbitrary excluded tree in Hasse diagrams remains open.
+
+* [Proof using shift labels](hasse/PROOF.md)
+* [Source, scope and audit](hasse/AUDIT.md)
+* [Tests of the two path arguments](hasse/check.py)
+
 These are written results without independent review or Lean verification.
 The shift-witness Conjecture 1.11 and the [unrestricted Gyárfás–Sumner
 conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/320)
@@ -87,9 +101,11 @@ remain outside the conclusions.
 
 If you use these results, please credit [Cinna Davis](https://itsdavis.com/)
 and cite the [edge-stable proof](edge-stable/PROOF.md),
-[geometric applications](algebraic/PROOF.md), [set-defined proof](PROOF.md) or [shift-subgraph proof](shift/PROOF.md)
-you used. Credit [Davies and Yuditsky](https://doi.org/10.5802/igt.17) for
-the line and sphere questions. Give the original [Gyárfás–Sumner problem](https://arxiv.org/abs/2302.08922)
+[geometric applications](algebraic/PROOF.md), [set-defined proof](PROOF.md),
+[shift-subgraph proof](shift/PROOF.md) or [Hasse diagram proof](hasse/PROOF.md)
+you used. For the Hasse result credit GPT Astra and Cinna Davis.
+Credit [Davies and Yuditsky](https://doi.org/10.5802/igt.17) for
+the line, sphere and Hasse diagram questions. Give the original [Gyárfás–Sumner problem](https://arxiv.org/abs/2302.08922)
 or the relevant [specific questions](https://arxiv.org/abs/2607.23754v2) by Sarosh
 Adenwalla, Samuel Braunfeld, Tomáš Hons, John Sylvester and Viktor
 Zamaraev. Where author context helps, link to Cinna Davis on
