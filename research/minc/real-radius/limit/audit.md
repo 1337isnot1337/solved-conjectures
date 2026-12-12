@@ -19,3 +19,9 @@ We read the limit paper, the author's current progress page and related entries.
 Run `python3 research/minc/real-radius/limit/check.py` from the repository root. The [standard-library checker](check.py) uses rational arithmetic. On homelab it matched 75 moments from direct disk integration against moments of the projected interval law. For 54 instances it matched direct signed permutation sums, homogeneous complex Gaussian pairing and the changed radial integral. These include $s=1$ and two values below it. The integral bounds, uniformity in the order and asymptotic claims are proved analytically.
 
 Self-checks included the kernel of the real covariance in the gradient estimate, the loss of half the angular exponent under conditional Cauchy–Schwarz, the small-radius part of the Gaussian integral, the normalization by $n!$ and the difference between the normalized permanent and the unweighted rook sum.
+
+## Matching formulation
+
+The [matching argument](matching.md) also uses Theorem 6.1. Compare the repository's [substochastic core calculation](../../inequalities/hwang_substochastic_padding.md) for a different sign regime. Here every rectangular matrix is allowed in the reduction. We also searched for Laplacian matching polynomials, negative matching activities, Bethe bounds for monomer and dimer systems, and signed permanent bounds. No prior resolution of the general signed conjecture or exact match for the sharp nonpositive bound was found in this bounded search.
+
+Run `python3 research/minc/real-radius/limit/matching.py` from the repository root. On homelab the [rational checks](matching.py) covered 81 nonpositive matrices in both orientations, 39 comparisons with direct rook sums and the negative radial derivatives in the note. They support the identities. The argument giving a bound in arbitrary dimension uses the variational proof.

@@ -107,3 +107,7 @@ For $`\|X\|_F\le3/8`$, Lavi's bound gives $`P_n(X)\ge1+\|X\|_F^2/1000`$. For $`\
 ```
 
 a contradiction. Padding again gives the result for $R$.
+
+## A complementary reduction
+
+The [matching formulation](matching.md) removes both line sum constraints from the limit problem. It gives the sharp bound for a rectangular matrix of nonpositive edge weights and a centered example showing why arbitrary signed rays need not be monotone.
