@@ -191,6 +191,7 @@
     "inverse descents",
     "pattern avoiding permutations"
   ],
+  "dobbertin-exclude-multiplicities": ["Mihaila Thornburgh Open Problem 8.1", "Dobbertin function", "APN monomials", "exclude multiplicity", "maximal Sidon sets", "distance between APN functions", "arXiv:2509.02280"],
   "dukes-revstack": [
     "Mark Dukes",
     "revstack",

@@ -313,6 +313,10 @@ jobs:
           python3 results/gyarfas-nearly-bipartite/check_grid.py
       - name: Check exact-weight strong WOM encoding and decoding
         run: python3 results/constant-weight-strong-wom/verify.py
+      - name: Check APN power moments and Dobbertin witnesses
+        run: |
+          python3 -I -B results/dobbertin-exclude-multiplicities/check-power.py
+          python3 -I -B results/dobbertin-exclude-multiplicities/check.py
       - name: Check the Steiner triple system sail counts
         run: python3 results/steiner-triple-system-sail/verify.py
       - name: Check finite-field blocking pencils

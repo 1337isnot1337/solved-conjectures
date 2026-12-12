@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Triple coverage for every APN power
+
+[Both alternatives of Mihaila and Thornburgh's Open Problem 8.1](results/dobbertin-exclude-multiplicities/) follow from written proofs. A fourth moment argument gives maximal Sidon graphs and a linear Hamming distance bound for all APN powers in dimension at least three. Two additional arguments give the sharp leading term and effective bounds for the Dobbertin family. This is one result. The distance problem for arbitrary APN maps remains open.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
