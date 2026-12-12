@@ -2,6 +2,10 @@
 
 Date: 21 November 2026. Status: research in progress; no resolution or result-count increment.
 
+## 12 December continuation
+
+**Partial results.** The [Hankel and Stieltjes tail theorem](TAIL.md) gives strict positivity of all Hankel minors up to order proportional to the starting index, for sufficiently late starts. With both endpoints internal and their gap at least three, a [contour estimate](CONTOUR.md) also gives a Stieltjes tail under an explicit inequality, in particular whenever the sum of the two outer chain lengths is at least twice the gap. A [positive recurrence](ROWS.md) proves a quantitative log-convexity bound from the first occurrence. The Stieltjes assertion from the first occurrence remains open. [Source audit and checks](TAIL-AUDIT.md)
+
 ## Exact target
 
 Conjecture 10.6 in Blitvić, Kammoun and Steingrímsson, *Permutations, Pattern Covers, Posets and Positivity, Part II: Regular Pattern Packings and Moment Sequences*, arXiv:2611.12829v1 (9 November 2026), asserts that the overlap-one packing counts `(N(r+1))` form a Stieltjes moment sequence for every permutation pattern of every length at least two. Prescribed occurrences start at regularly spaced positions; additional occurrences are allowed.
