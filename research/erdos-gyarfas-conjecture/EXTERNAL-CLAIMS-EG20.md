@@ -73,7 +73,7 @@ Indeed, with $`K=2^t`$ the quotient for $r=1$ is $`K/2+3+9/(2(K-1))`$. This prov
 
 For $k=4$ the interval is $`131\lt n\le32771`$ and the example has $n=28672$. The checker constructs the 4096-vertex base with ten matching exchanges. It checks the spanning cycle, chord, degrees and absence of collisions in every radius-five nonbacktracking tree. Any cycle of length at most ten would cause a collision. The graph with 28672 vertices is handled by the exact substitution argument.
 
-Even a **positive** trace at the forbidden scale is compatible with this example. In $H_7$ the triangle $v,a,c,v$ and the five-cycle $c,a,b,d,u,c$ give $c,a,v,c,a,b,d,u,c$. This length-eight closed walk has no reversal, including at its join. Repeating it gives a closed nonbacktracking walk of length $2t$ for every scale above. Hence all of the trace at $2t$ can come from nonsimple walks.
+[M. Olsen’s earlier gap-64 record](https://github.com/mcolsen/erdos-gyarfas/blob/9a6cf9b78a30671806d5a72b6849e2889852e3b2/chat/experiments/02-gap64/research_note.md#L182-L204) already uses repetition of an eight-step walk inside the same small graph to warn against treating trace zero as necessary. Even a **positive** trace at the forbidden scale is compatible with this example. In $H_7$ the triangle $v,a,c,v$ and the five-cycle $c,a,b,d,u,c$ give $c,a,v,c,a,b,d,u,c$. This length-eight closed walk has no reversal, including at its join. Repeating it gives a closed nonbacktracking walk of length $2t$ for every scale above. Hence all of the trace at $2t$ can come from nonsimple walks.
 
 ## What the entropy argument would have to count
 
@@ -191,13 +191,34 @@ For each vertex currently of degree two, use its own fresh copy of a fixed cubic
 
 A simple cycle using all four joining paths must use a perfect matching of the original sides on each square. The two matchings must be different under the correspondence of corners, or there would be two cycles. Thus precisely two simple cycles use all four paths. Their common edges are exactly those paths, of total size $4L$. Every other cycle has length at most $2L+24$ in the core or at most the order of an attachment, both strictly smaller than $4L$. The maximizing pair has symmetric difference equal to the **two disjoint** subdivided squares. If instead one requires the intersection to be one common path, the length formula for the resulting cycle is valid, but the paper supplies no proof of a choice that makes that length dyadic or a decreasing quantity forcing convergence. A large 2-adic valuation alone allows arbitrary odd factors. These examples do not address a strengthened statement restricted to minimal counterexamples.
 
+Worker eg15 also identified a separate problem in Package A. Lemma 2.1 gives at least $n+1$ fundamental cycles under the degree sum bound. In $K_4$ there are three fundamental cycles, and the star spanning tree yields three triangles. Thus a prescribed fundamental basis need not exhibit a power of two.
+
 ### Fixed small lengths
 
-[Jonas Jakob Gebendorfer's surviving abstract](https://api.datacite.org/dois/10.5281/zenodo.18232846) asserts a 4- or 8-cycle from degree three. The linked version was unavailable. The girth-at-least-five step fails on any cubic graph of girth nine or more. For the triangle case replace each Petersen vertex by a triangle with three separate terminals. Every nonlocal simple cycle projects to a simple Petersen cycle and has length at least ten. Every local one has length three.
+[Jonas Jakob Gebendorfer's surviving abstract](https://api.datacite.org/dois/10.5281/zenodo.18232846) asserts a 4- or 8-cycle from degree three. The [linked version](https://zenodo.org/records/18232847) was withdrawn by the owner on 13 January 2026. The girth-at-least-five step fails on any cubic graph of girth nine or more. For the triangle case replace each Petersen vertex by a triangle with three separate terminals. Every nonlocal simple cycle projects to a simple Petersen cycle and has length at least ten. Every local one has length three.
 
 There is also a witness using the repository's [95-vertex example](../../results/erdos-gyarfas-abelian-covers/sharpness.py). Join corresponding degree-two vertices in two copies by a matching. The join vertices in one copy lie over 4. Distinct such vertices have disjoint neighbourhoods over 0 and 1, with no edges inside the union of those neighbourhoods. Their distances are at least four. Hence any crossing cycle has length at least ten and the resulting graph is cubic without 4- or 8-cycles. The 32-cycle in each copy survives.
 
 [The hard-class project](https://github.com/staticroostermedia-arch/eg64-hard-class/blob/42bf6c52446970931ecffb1be86223202b82b169/STATUS_REFUTATION.md) already retracts the implication from cubic bipartite and no 4- or 8-cycle to a 16-cycle. A component of the bipartite double cover of a cubic graph of girth at least 17 gives a counterexample. A simple cycle in that cover projects to a closed nonbacktracking walk containing a simple cycle, so the girth cannot decrease. The dependent cubic argument cannot use the stated implication.
+
+### The second Gebendorfer manuscript
+
+The author labels the [14 January paper](https://zenodo.org/records/18249575) falsified. The following tests concern that version. The subsequent honeycomb toroidal graph paper has a restricted target.
+
+* **Theorem 4.2.** The edge-local assertion of two cycles differing by two fails on the cubic 2-block $K_4$, where all lengths are three or four. Even if one could find such a pair through every edge of a larger graph, this would not place a cycle of prescribed length in the pair.
+* **Theorem 5.5.** At any power of two $`L\ge8`$, the two even lengths $L-2,L+2$ can occur in a Hamiltonian cubic graph with **no other simple cycle lengths through $L+2$**. To see this, begin with a sufficiently long even cycle, add two chords cutting off disjoint arcs of lengths $L-3,L+1$ and leave more than $L+2$ edges in each separating arc. The only cycles of length at most $L+2$ are the two planted ones. Apply the matching exchange from Proposition 1 with $g=L+3$, protecting both chords. Take the initial order at least $`2^{g+1}+2`$ so at least three matching edges are outside the two balls when a switch is needed. The only step requiring a girth check on an old edge is the detour around the deleted matching edge. It belongs to neither short cycle, so every such detour has length at least $g-1$. This preserves precisely the two short cycles. The example refutes closure across the missing middle length even when all lower dyadic lengths are absent.
+* **Lemmas 7.5 and 7.6.** Five identical integers refute the claimed difference-two conclusion within width six. The distinct sequence $`\ell_j=3j`$, $`0\le j\le9`$, has adjacent jumps at most three and never has difference two.
+* **Lemma 7.7.** In the triangle expansion of Petersen above choose a joining edge $uv$, and choose $x,y$ among the other vertices in the respective endpoint triangles. Take the $x,y$ path using direct edges to and from $uv$ and the one taking the two-edge detour in both triangles. Their lengths are three and five. They are the unique paths of these respective lengths within their union. Their shared edge $uv$ is internal, with no shared initial or terminal edge. This refutes the stated uncrossing even for a difference of two. It is also the reason that the indicated use of this lemma in 7.8 cannot be taken for granted.
+
+### A generated DFS submission
+
+Worker eg18 flagged the [13 August merged submission attributed to Charles Edou Nze via Jules](https://github.com/flouzzy/erdos-problems/blob/37e74dd85d7abaf3845ac59e4dd2ef4dfb662672/inprogress/04-Erdos-Gyarfas/proof.tex#L65-L94). Its three terminal cycle lengths need not include a dyadic one, even for a DFS spanning path on an actual cubic graph without a 4- or 8-cycle. Number the Petersen outer rim from zero through four, put vertex $5+i$ on the spoke at $i$, and use steps of two around the inner rim. Take the base path
+
+```math
+0,1,2,3,4,9,6,8,5,7.
+```
+
+In the triangle expansion, follow it visiting all three vertices of each triangle, ending at the port of 7 facing 9. This Hamiltonian path can be a DFS branch by always choosing the prescribed successor first. In zero-based positions the last vertex 29 has earlier neighbours 28, 27 and 16. The port of 9 facing 7 was the middle vertex of triangle 9. The two return edges give lengths 3 and 14, and together give length 13. The distributional inference in Lemma 3 is missing. The [later preprint](https://github.com/flouzzy/erdos-problems/blob/b020392af161e2dc1d80fd6cab8441e724c430d9/preprints/04-Erdos-Gyarfas/erdos_gyarfas_cycle_lengths.tex#L360-L364) acknowledges that the problem is open.
 
 ### A different problem number and a numerical positivity assertion
 
