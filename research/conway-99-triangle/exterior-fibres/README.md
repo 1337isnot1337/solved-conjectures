@@ -8,6 +8,8 @@
 
 **[Oriented cuts](HEIGHT.md).** Each exterior triangle prescribes a feasible indegree sequence on the cubic shell. At most ten shared neighbours lie in components with a cycle. A separate integer variance test retaining all six anchors excludes 36 patterns in one trial distribution.
 
+**[Four counts on eleven points](PAIRS.md).** A six-site inequality for triangles joined by two edges rules out entire trial count vectors, permitting the host distributions to change. Other vectors pass it.
+
 **[Reconstruction in the reverse direction](SHIFT.md).** For a supplied 60-point exterior with a connected shell, a determinant test recovers the shell and all contacts. It is independent of the requirement that the earlier lattice index be at most three.
 
 **[Reconstruction from two overlapping exterior row sets](FORTY.md).** With two triangles through a point, supply just adjacency on the common forty exterior points and their contacts to the two twenty-point differences. Rank at least 37 on the latter rectangle suffices for uniqueness.
