@@ -27,6 +27,8 @@ then $`\rho`$ is transcendental. The weaker requirement that $r-5p$ be unbounded
 
 5. **Unbounded digits after nonexceptional convergents.** The [three-crossing argument](large-digits.md) proves transcendence if $`r/p`$ is unbounded for $`3\nmid p+q`$, without the second congruence. Run `python3 check_large_digits.py`. The two new criteria still leave a case in which every sufficiently large digit follows an exceptional convergent and no fixed bound permits arbitrarily long runs.
 
+6. **Dominant digits at exceptional convergents.** The [third-return argument](exceptional.md) proves transcendence if the next digit divided by one plus the sum of all earlier digits is unbounded along convergents with $`3\mid p+q`$. It leaves the case of unbounded exceptional digits with bounded ratios and no arbitrarily long bounded runs, when the nonexceptional digits stay bounded. In particular, algebraicity of the density would force the irrationality exponent of $`\log_2 3`$ to be exactly two. Run `python3 check_exceptional.py` for the finite checks.
+
 The key is to preserve the original weights even when changing the ordering. Rational ordering slopes have short periods unless the two coordinates of the slope sum to zero modulo three. Precisely that exceptional congruence allows an explicit calculation of the first change of value when moving away from the rational order.
 
 ## 1. Replace the boundary correction by fixed labels
