@@ -22,7 +22,7 @@ We will first place the odd roles by a permutation $`\pi`$. Define
 L_v=\bigcap_{u\in\Gamma(v)}\Gamma(\pi(u))\subseteq B.
 ```
 
-Write $`U`$ for the uniform probability on $`B`$ and $`U_A`$ for the uniform probability on $`A`$. Use natural logarithms. Put
+Write $`U`$ for the uniform probability on $`B`$ and $`U_A`$ for the uniform probability on $`A`$. Use natural logarithms. Inequalities between measures are pointwise. Put
 
 ```math
 \delta=10^{-40},\qquad \lambda=10^{-4},\qquad M=e^{\lambda d}.
@@ -53,7 +53,7 @@ Finally require, for **every** label,
 \tag{3}
 ```
 
-These conditions give a perfect matching. Indeed, for $`J\subseteq B`$ of size at most $`N/2`$, the number of roles with $`L_v\subseteq J`$ is at most
+These conditions give a perfect matching from the even roles to the labels in their lists. Indeed, for $`J\subseteq B`$ of size at most $`N/2`$, the number of roles with $`L_v\subseteq J`$ is at most
 
 ```math
 \frac{N}{0.99}\overline W(J,J)
@@ -87,18 +87,18 @@ Split $`400\lfloor d/400\rfloor`$ coordinates into 400 disjoint blocks of equal 
 For each key $`g`$ draw an ordered tuple $`\alpha_g`$ of $`k=10^{14}`$ independent uniform labels in $`A`$. Use independent tuples for different keys. Denote the entire array by $`\alpha`$. For each $`g`$ let $`D_g\subseteq B`$ be the common neighborhood of every entry of every tuple with key at distance at most one from $`g`$. Define $`\nu_g`$ to be $`\nu`$ conditioned on $`D_g\times D_g`$. If
 
 ```math
-p_g=\nu(D_g\times D_g),\qquad \sigma=10^{-35},
+\xi_g=\nu(D_g\times D_g),\qquad \sigma=10^{-35},
 ```
 
 then
 
 ```math
-p_g^{-1}\le e^\sigma,\qquad
-\mathbb E_\alpha (p_g^{-1}-1)\le 10^{-180}.
+\xi_g^{-1}\le e^\sigma,\qquad
+\mathbb E_\alpha (\xi_g^{-1}-1)\le 10^{-180}.
 \tag{4}
 ```
 
-In fact $`1-p_g\le 2\cdot801 k\epsilon+\delta`$ by (1). Its expectation is at most $`2\cdot801 k\epsilon`$, since for any given pair each uniform auxiliary label fails adjacency to at least one entry with probability at most $`2\epsilon`$. Use $`p_g^{-1}-1\le 2(1-p_g)`$.
+In fact $`1-\xi_g\le 2\cdot801 k\epsilon+\delta`$ by (1). Its expectation is at most $`2\cdot801 k\epsilon`$, since for any given pair each uniform auxiliary label fails adjacency to at least one entry with probability at most $`2\epsilon`$. Use $`\xi_g^{-1}-1\le 2(1-\xi_g)`$.
 
 Let $`r=\lfloor d/1000\rfloor`$, and write $`V`$ for the volume of a radius-$`r`$ Hamming ball. The ball of radius $`r+1`$ has volume at most $`2000V`$, by comparing successive binomial coefficients. Let
 
@@ -131,9 +131,9 @@ Let $`S_{uj}\subseteq A`$ consist of the common neighbors of all entries of all 
 
 For every role and level the probability of being bad is at most $`e^{-0.1 q_j}`$. We need the following additional version. Prescribe that one specified triple is active, retaining the usual distribution of all other activations. The joint probability of being bad and the prescribed triple having pair $`z`$ is at most $`e^{-0.1 q_j}\nu(z)`$. This assertion integrates over the tuples.
 
-For the even count the mean before a prescription is $`2q_j`$. A prescribed activation can only increase it. The odd count has mean at most $`801\cdot2000\cdot7q_j`$, with at most one added under a prescription. The claimed count tails follow by binomial Chernoff bounds, with slack (the even lower tail is at most $`e^{-q_j/4}`$). For a prescribed pair there is at most the additional factor $`e^\sigma\nu(z)`$.
+For the even count the mean before a prescription is $`2q_j`$. A prescribed activation can only increase it. The odd count has mean at most $`801\cdot2000\cdot7q_j`$, with at most one added under a prescription. The factor seven bounds the sum of the three activation rates in units of $`q_j/V`$. The claimed count tails follow by binomial Chernoff bounds, with slack (the even lower tail is at most $`e^{-q_j/4}`$). For a prescribed pair there is at most the additional factor $`e^\sigma\nu(z)`$.
 
-For the second test in (5), fix all activations satisfying the count test. Compare the pair draws in $`\mathcal C_{uj}`$ with independent draws from $`\nu`$. Their likelihood ratio is at most $`\exp(\sigma Cq_j)`$ and vanishes unless the entire tuple $`\alpha_{g(u)}`$ lies in $`S_{uj}`$. For fixed pair values in the comparison law, if the second test fails then the probability of this last requirement for the uniform tuple is at most $`\exp(-10^{-12} kq_j)`$. This proves the estimate. With a specified pair value, take out its factor $`\nu(z)`$ in the comparison, including its triple in the likelihood calculation if outside the collection. This costs at most one extra factor $`e^\sigma`$. The same tuple requirement still holds.
+For the second test in (5), fix all activations satisfying the count test. Compare the pair draws in $`\mathcal C_{uj}`$ with independent draws from $`\nu`$. Their likelihood ratio is at most $`\exp(\sigma Cq_j)`$ and vanishes unless the entire tuple $`\alpha_{g(u)}`$ lies in $`S_{uj}`$. For fixed pair values in the comparison law, if the common neighborhood is too small then the probability of this last requirement for the uniform tuple is at most $`\exp(-10^{-12} kq_j)`$. This proves the estimate. With a specified pair value, take out its factor $`\nu(z)`$ in the comparison, including its triple in the likelihood calculation if outside the collection. This costs at most one extra factor $`e^\sigma`$. The same tuple requirement still holds.
 
 Use the height
 
@@ -149,9 +149,9 @@ It changes by at most one across an edge. If $`h(x)\le J`$, its own level is goo
 \tag{6}
 ```
 
-The same upper bound times $`\nu(z)`$ holds jointly with value $`z`$ for a prescribed active triple. Indeed, a witness at distance $`s`$ requires a bad level $`j\ge i+s-1`$. Sum the preceding bounds over at most $`d^s`$ sites at distance $`s`$ and these levels, using $`q_{i+s-1}=2^s q_{i-1}`$ and $`q_0\ge10^6\log d`$. In particular all heights are at most $`J`$ with probability tending to one, since $`0.02 q_J\ge 20d`$.
+The same upper bound times $`\nu(z)`$ holds jointly with value $`z`$ for a prescribed active triple. No independence between the bad events is needed. Indeed, a witness at distance $`s`$ requires a bad level $`j\ge i+s-1`$. Sum the preceding bounds over at most $`d^s`$ sites at distance $`s`$ and these levels, using $`q_{i+s-1}=2^s q_{i-1}`$ and $`q_0\ge10^6\log d`$. In particular all heights are at most $`J`$ with probability tending to one, since $`0.02 q_J\ge 20d`$.
 
-When $`v`$ and its neighbors have heights at most $`J`$, every candidate in the list at $`v`$ at its own height is consulted at every neighboring $`u`$ at height $`h(u)`$. Consequently **any** assignment of odd labels in the respective $`S_{u,h(u)}`$ leaves both entries of each such pair in $`L_v`$.
+When $`v`$ and its neighbors have heights at most $`J`$, every candidate in the list at $`v`$ at its own height is consulted at every neighboring $`u`$ at height $`h(u)`$. This follows from the key distance bound, the one-step expansion of the ball and the one-step height bound. Consequently **any** assignment of odd labels in the respective $`S_{u,h(u)}`$ leaves both entries of each such pair in $`L_v`$.
 
 ## 3. Laws for the odd roles
 
@@ -161,7 +161,7 @@ For a prescribed $`u,j`$ define $`p_{uj}`$ as the posterior distribution of the 
 2. the activation pattern in the test defining $`\mathcal C_{uj}`$,
 3. the pairs in that collection.
 
-Use this formula at each level without conditioning on the height choice. Explicitly, to try a possible tuple at $`g(u)`$, replace the actual tuple by it, require all its entries to lie in $`S_{uj}`$, and weight it by the product of the inverse normalizers $`p_g^{-1}`$ in (4) for the triples in the collection, recomputed with that replacement. The other adjacency conditions hold for the observed pairs and the fixed tuples. Normalize these weights on all ordered tuples and then take the first coordinate. This formula follows by cancellation of the base pair probabilities. It does not require the actual value of the tuple being inferred.
+The test is at a fixed level. Using its formula later at a random height does not assert a posterior identity conditional on that choice. Explicitly, to try a possible tuple at $`g(u)`$, replace the actual tuple by it, require all its entries to lie in $`S_{uj}`$, and weight it by the product of the inverse normalizers $`\xi_g^{-1}`$ in (4) for the triples in the collection, recomputed with that replacement. The other adjacency conditions hold for the observed pairs and the fixed tuples. Normalize these weights on all ordered tuples and then take the first coordinate. This formula follows by cancellation of the base pair probabilities. It does not require the actual value of the tuple being inferred.
 
 At a good level the support is $`S_{uj}`$ and on that set
 
@@ -241,7 +241,7 @@ Use (10) and (11) for $`N T_u(a)`$, bounded by $`d^{0.0001}`$ by (7), with error
 
 Apply Markov's inequality with threshold $`d^{-45}`$.
 
-**Pairs of odd labels.** For all $`a,a'\in A`$, at least $`Nd^{-0.0001}`$ rows have height zero with both labels in their support. Each of these two entries is at least $`1/(dN)`$ by (7).
+**Pairs of odd labels.** For all $`a,a'\in A`$, at least $`Nd^{-0.0001}`$ rows have height zero with both labels in their support. In each such row both entries are at least $`1/(dN)`$ by (7).
 
 To see this, condition on the tuples and on the activations. When $`|\mathcal C_{u0}|\le Cq_0`$, the chance of both labels being in $`S_{u0}`$ is at least $`(1-10^{-35})^{Cq_0}`$. Each pair draw has failure probability at most $`e^\sigma(4\epsilon+\delta)`$ by the minimum degree and (1), and the draws are conditionally independent. Remove the unconditional probabilities of excess count and of a positive height. The remaining probability is greater than $`2d^{-0.0001}`$ for large $`d`$. Apply (10) and (11) to the indicators and take a union bound over the pairs.
 
@@ -318,7 +318,7 @@ W_v(b,b')=\min\{z_v(b,b'),M\nu(b,b')\}.
 \tag{17}
 ```
 
-Use zero when the conditioning has zero mass or no such event occurs. The function at positive mass is supported on $`L_v(y)^2`$, where $`L_v(y)=\bigcap_{u\sim v}\Gamma(y_u)`$. Indeed, every realization contributing to this conditional law has both labels of every listed pair adjacent to every observed label by Section 2 and the supports in (8).
+Use zero when the conditioning has zero mass or no such event occurs. The uniform choice is from the list positions, counting repeated pairs with multiplicity. The function at positive mass is supported on $`L_v(y)^2`$, where $`L_v(y)=\bigcap_{u\sim v}\Gamma(y_u)`$. Indeed, every realization contributing to this conditional law has both labels of every listed pair adjacent to every observed label by Section 2 and the supports in (8).
 
 Below, $`\mathbb E_{\widehat p}`$ includes the auxiliary data and these independent draws. The notation $`\mathbb E_p`$ uses the same functions (17), **including the same inference rule**, with independent observations from $`p_u`$ instead. Both experiments give zero contribution if all $`E_j`$ fail. Conditional versions will also be used.
 
@@ -373,7 +373,7 @@ For every $`v`$ and pair $`w`$,
 \tag{22}
 ```
 
-With $`\alpha`$ fixed, we also have the rougher bound $`2(J+1)\nu(w)`$. Indeed we may replace $`W_v`$ by $`z_v`$ for an upper bound. Its integral on $`E_j`$ is the expected fraction of entries equal to $`w`$ times the event indicator. Dropping the height tests bounds this contribution by $`p_{g(v)}^{-1}\nu(w)`$, proving the conditional bound. For $`j=0`$ integrate this estimate with (4).
+With $`\alpha`$ fixed, we also have the rougher bound $`2(J+1)\nu(w)`$. Indeed we may replace $`W_v`$ by $`z_v`$ for an upper bound. Its integral on $`E_j`$ is the expected fraction of entries equal to $`w`$ times the event indicator. Dropping the height tests bounds this contribution by $`\xi_{g(v)}^{-1}\nu(w)`$, proving the conditional bound. For $`j=0`$ integrate this estimate with (4).
 
 For $`j\ge1`$, count all active triples at level $`j`$, key $`g(v)`$, within distance $`r`$ of $`v`$ with value $`w`$, on $`h(v)\ge j`$, and divide by $`q_j`$. By the prescribed-activation version of (6), the resulting expectation is at most
 
@@ -400,7 +400,7 @@ First estimate the information entering a single odd row at a fixed level. For $
 \tag{24}
 ```
 
-Fix the activations passing the count test. Condition on the tuples other than the one at $`g(u)`$. The expected relative entropy of the posterior for its first entry is the mutual information between that entry and the observed pairs, given these fixed data. It is bounded by the mutual information for the whole tuple. This in turn is at most the average relative entropy of the pair law given all tuples against a product of copies of $`\nu`$. Indeed this latter quantity is the mutual information plus the relative entropy of the mixed pair law against the reference law, by factoring the likelihood ratio. The product comparison costs $`\sum\log(1/p_g)`$, summed over the active triples in the test. Averaging over the tuples, (4) gives (24).
+Fix the activations passing the count test. Condition on the tuples other than the one at $`g(u)`$. The expected relative entropy of the posterior for its first entry is the mutual information between that entry and the observed pairs, given these fixed data. It is bounded by the mutual information for the whole tuple. This in turn is at most the average relative entropy of the pair law given all tuples against a product of copies of $`\nu`$. Indeed this latter quantity is the mutual information plus the relative entropy of the mixed pair law against the reference law, by factoring the likelihood ratio. The product comparison costs $`\sum\log(1/\xi_g)`$, summed over the active triples in the test. Averaging over the tuples, (4) gives (24).
 
 On $`E_0`$, each odd neighbor has height zero or one. On the height-$`j`$ event the law (8) is a mixture of $`p_{uj}`$ and another probability with mixing weight at most $`2d^{-39}`$ on the latter. The relative entropy of any probability against $`U_A`$ is at most $`\log N`$. By nonnegativity, convexity and (24),
 
@@ -417,7 +417,7 @@ We detail the joint comparison, since the event of selecting level zero can depe
 For a subprobability $`P`$ we use $`D(P\Vert Q)=\sum P\log(P/Q)`$ with zero terms omitted. The log-sum inequality still gives monotonicity under taking marginals. On $`E_0`$ the log likelihood ratio of the restricted law against the comparison is
 
 ```math
-q\log(1/p_{g(v)})+\sum_{u\sim v}\log(N\widehat p_u(y_u)).
+q\log(1/\xi_{g(v)})+\sum_{u\sim v}\log(N\widehat p_u(y_u)).
 ```
 
 Upon integration the first term costs at most $`q\,10^{-180}`$, and the second is bounded by summing (25), since $`E_0`$ is determined before the observations. Take the marginal on $`\alpha,y,\mathbf Z`$ and split the relative entropy into that of $`\alpha,y`$ and the integrated conditional entropy cost for the list. The first part is at least $`-1`$, since a subprobability of mass $`s`$ against a probability has relative entropy at least $`s\log s`$. As in (18)–(20), average the coordinate marginals and use convexity. We get

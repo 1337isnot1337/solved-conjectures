@@ -1,9 +1,23 @@
-# A spanning hypercube under a constant minimum-degree condition
+# Erdős’s spanning hypercube problem
 
-**Written candidate under audit, 12 December 2026.** [Proof](proof.md) · [Erdős problem 1035](https://www.erdosproblems.com/1035) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1151) · [Earlier packing result](../packing/README.md).
+**Positive answer to [Erdős 1035](https://www.erdosproblems.com/1035).** There is a constant $`c>0`$, independent of $`d`$, such that every graph on exactly $`2^d`$ vertices with minimum degree greater than $`(1-c)2^d`$ contains a spanning $`d`$-dimensional cube.
 
-The proposed result is that some absolute $`c>0`$ works in every dimension $`d`$. A graph on exactly $`2^d`$ vertices of minimum degree greater than $`(1-c)2^d`$ then contains the $`d`$-dimensional cube as a spanning subgraph. The proof treats balanced bipartite hosts of sufficiently large order with at most a $`10^{-200}`$ fraction missing at each vertex across the partition. The all-dimensions constant is smaller and is not optimized.
+[Written proof](proof.md) · [Source and prior work](sources.md) · [Mathematical audit](audit.md) · [Finite checks](check.py) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1151)
 
-The proof uses Hamming balls and provisional labels, following ideas from the [OpenAI hypercube Ramsey paper](https://github.com/openai/math/tree/main/preprints/The-hypercube-Ramsey-number-has-linear-order-September-23-2026). The spanning problem requires every label to be used. The proposed argument combines variable list sizes, conditional distributions on both sides of the graph, a cycle switch for exact permutations and a fixed point for the distribution of the second entry of each provisional pair.
+A vertex of the cube is a binary word. Each of its $`d`$ neighbors changes one bit. We need to assign the words to the vertices of the given graph so that every one-bit change gives an edge. The graph and the cube have the same number of vertices, so every vertex has to be used exactly once.
 
-The original problem is attributed to [Erdős (1993), p. 345](https://doi.org/10.1080/16073606.1993.9631741). See the [initial source screen](https://github.com/1337isnot1337/solved-conjectures/issues/1151#issuecomment-7647784744). Source, novelty, probability and matching checks are in progress. No independent review or Lean verification is claimed.
+## Why shared choices help
+
+If we place the odd words first, the possible images of each even word are the common neighbors of $`d`$ already placed vertices. High minimum degree alone gives little control over this intersection when $`d`$ grows. For example, split each side of a complete bipartite graph into $`m`$ equal classes and delete the edges between corresponding classes. Each vertex loses only a $`1/m`$ fraction of its neighbors. Yet any collection meeting all $`m`$ classes on one side has no common neighbor on the other.
+
+The proof gives nearby words shared provisional choices. It adjusts the number of choices in regions where the intersections would be too small. A weighted random permutation places the odd words. Each even word then has a measure on **pairs** of possible images. Bounds on these pairs control how many words could be confined to the same small set of vertices. A separate estimate ensures that even the least accessible vertices can be used. Hall's theorem completes the assignment.
+
+For all sufficiently large $`d`$, the proof gives the stronger bipartite statement with parts of size $`2^{d-1}`$ and at most a $`10^{-200}`$ fraction of missing neighbors across at each vertex. It gives no sharp threshold. A random balanced split and a further reduction of the constant handle the original all-dimensions question.
+
+## Credit and verification
+
+The question is due to [Paul Erdős](https://doi.org/10.1080/16073606.1993.9631741). The argument was developed in Cinna Davis’s project with OpenAI Codex. It builds on the hidden-label and Hamming-ball methods of the [OpenAI hypercube Ramsey paper](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-hypercube-Ramsey-number-has-linear-order-September-23-2026/paper.pdf). The [source record](sources.md) explains which parts of the exact-order problem require further arguments.
+
+This is a written proof with an author self-audit and supplementary finite checks. It has no independent mathematical review, external refereeing or Lean verification.
+
+If you use this result, please credit the authors and cite [Cinna Davis’s project](https://itsdavis.com/), the [specific proof](https://github.com/1337isnot1337/solved-conjectures/blob/efd22c003e6c053bb8d1ab8ae5f8370d8c4afcd8/research/erdos-1035-spanning-hypercube/cube/proof.md) and the original problem. Where author context helps, please link to Cinna Davis on [GitHub](https://github.com/1337isnot1337) and [X (Twitter)](https://x.com/1337isnot1337).
