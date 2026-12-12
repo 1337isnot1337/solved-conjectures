@@ -10,6 +10,10 @@ The [new upper bound](upper.md) improves the general bound $`2h`$ of [Cassaigne 
 
 The [uniform extension](extension.md) gives a finite bound depending only on the order for the number of exceptions. It applies also to translatable semigroups, including all infinite abelian groups.
 
+## Work on the remaining case
+
+At order four a [finite extension with one protected element](finite-extension.md) gives four-term coverage and a six-term omission on deleting that element, while preserving its multiplicity in three-term sums. The statement is for cyclic groups with an arbitrary finite initial configuration satisfying the multiplicity hypothesis. Protecting several marks together and obtaining a compatible sequence of integer cutoffs are still open steps in this approach.
+
 ## Target
 
 [Grekos, p. 92](https://dml.cz/bitstream/handle/10338.dmlcz/120520/ActaOstrav_06-1998-1_11.pdf#page=7) asks to evaluate $`S(h)`$. [Plagne, Problem 4 on p. 199](https://gaceta.rsme.es/abrir.php?id=549#page=9) asks for a simple formula, giving $`2h-1`$ as one possibility. For each basis of order at most $`h`$ take the limit superior of its exact orders after separate single deletions as the deleted element tends to infinity. Maximize over those bases. Sums allow repetitions. The leading constant in Plagne's Problem 6 is treated in [issue 1597](https://github.com/1337isnot1337/solved-conjectures/issues/1597). This exact question is [issue 1620](https://github.com/1337isnot1337/solved-conjectures/issues/1620), which records the prior-work screen.
