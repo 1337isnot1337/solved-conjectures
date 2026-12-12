@@ -2,6 +2,8 @@
 
 **Partial theorem for [Erdős problem 1033](https://www.erdosproblems.com/1033) · [issue 1361](https://github.com/1337isnot1337/solved-conjectures/issues/1361).** The unrestricted sharp constant remains open in this work.
 
+**Unequal endpoints, 12 December 2026.** [A size estimate for the witness classes](witnesses.md) removes the size hypothesis from the previous application of the two-sided count. It gives simultaneous bounds in three measures and a lower bound on the mass exposed by the minimum. The estimate distinguishes triangles seen in full by the smaller endpoint.
+
 **The maximum class is independent, 12 December 2026.** [A counting argument and finite certificate](equal.md) rule out equal endpoint degrees on a largest edge in the maximizing reduction. The [integer replay](check_equal.py) covers the full parameter box and uses no external flag-algebra bound. Every sampled triangle through the minimum now has three distinct degrees.
 
 **Exceptions in both parts, 12 December 2026.** [A degree-class criterion](both-parts.md) pays for violations of both internal edge bounds using disjoint sets of missing cross pairs. It does not require a dominating edge. In the maximizing reduction it yields two simultaneous restrictions on the sizes of the classes in a top triangle.
