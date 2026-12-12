@@ -2,6 +2,8 @@
 
 **Research draft, 12 December 2026.** This is a partial obstruction to constructing a counterexample to [Erdős #64](https://www.erdosproblems.com/64). The minimum-degree-three problem remains open. No independent review or formal verification. See [sources and scope](SOURCES.md) and [finite checks](check.py).
 
+The [interval substitution result](COMPATIBLE.md) treats a separate model of gluing. It gives an all-order obstruction for cubic bases of girth at least 11 or with a small edge set meeting all 5-, 9- and 10-cycles.
+
 Consider a finite chain of disjoint connected simple graphs. Each piece has four distinct ports in two pairs, called left and right. Join the right pair of each piece to the next left pair by two paths in either matching. The paths have private interiors. Each join may instead identify its two ends, at cost zero. Assume that this gives a simple graph and keeps the edges of the pieces distinct. Extra edges in a host graph can be ignored.
 
 In piece $`i`$, let $`T_i`$ consist of the sums of lengths of two vertex-disjoint simple paths from the left pair onto the right pair. Count edges, and allow either matching. Assume $`T_i`$ is nonempty. Call the piece adjustable if the gcd of the differences in $`T_i`$ is one or two. A singleton set does not qualify. Write $`m\ge 1`$ for the number of adjustable pieces. Write $`M`$ for the sum of all piece orders plus the number of internal vertices on the joining paths. Thus identification counts each shared vertex twice, and $`M`$ is at most twice the order of the chain.
