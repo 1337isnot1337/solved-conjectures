@@ -208,6 +208,7 @@ STATUS_LABEL_SLUGS = {
     "Holroyd–Talbot and unanchored double partitions": "holroyd-talbot",
     "Erdős–Ruzsa prime covers and sparse Jacobsthal gaps": "erdos-ruzsa-prime-covers",
     "Erdős’s primitive sets at prescribed scales": "erdos-primitive-sequence",
+    "Kitaev’s half-order bound": "kitaev-word-representation",
     "Clique-free correspondence packing conjecture": "clique-free-correspondence-packing",
     "Burr–Erdős–Graham–Li conjecture on powers": "erdos-124-powers",
     "Overlap-one permutation packings": "blitvic-kammoun-steingrimsson-overlap-one",
