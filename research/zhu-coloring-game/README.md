@@ -2,7 +2,11 @@
 
 [Zhu, Question 1, pp. 255–256](https://doi.org/10.1006/jctb.1998.1878) asks whether Alice can win with every palette larger than the game chromatic number. Equivalently, does winning with $k$ colors imply winning with $k+1$? See also [Hollom, Question 1.1](https://doi.org/10.1016/j.dam.2024.01.007). On a finite simple graph Alice moves first. The two players take turns assigning any legal color to any uncolored vertex. A vertex with no available color wins the game for Bob. A full coloring wins it for Alice.
 
-**Partial result, 11 December 2026.** On odd orders it is equivalent to ask for preservation of *each particular winning opening vertex*. Prescribing two opening vertices can already reverse the winner, even when the two vertices are adjacent, neither color is prescribed, and the rest of the order is entirely free. The ordinary question remains open in this work. See [the tracker and source search](https://github.com/1337isnot1337/solved-conjectures/issues/1567).
+**Full written counterexample, 12 December 2026.** [Arbitrarily long losing intervals](reversal.md) answers both of Zhu’s questions. Given any integers L > k ≥ 26, a connected finite graph has ordinary chromatic number and game chromatic number k but Bob wins with every palette size from k + 1 through L. The proof starts with an empty board. [Sources, scope and author checks](audit.md) · [Optional finite cross-check](check_reversal.py). No independent mathematical review or Lean verification.
+
+## Earlier partial results
+
+**Partial result, 11 December 2026.** On odd orders it is equivalent to ask for preservation of *each particular winning opening vertex*. Prescribing two opening vertices can already reverse the winner, even when the two vertices are adjacent, neither color is prescribed, and the rest of the order is entirely free. The two-move example alone does not settle the ordinary question. See [the tracker and source search](https://github.com/1337isnot1337/solved-conjectures/issues/1567).
 
 **Partial theorem, 12 December 2026.** [Simulating play by color components](components.md) proves the implication for all palettes when no two independent triples share a vertex. It also preserves each winning opening whose deletion leaves no independent triple. The two-witness obstruction applies to arbitrary graphs.
 
@@ -12,7 +16,7 @@
 
 [One shared color in short lists](binary.md) suffices for transfer in every Bob-turn position with at most two choices per blank. The proof classifies how connected groups of identical lists can interact and when Alice must wait for Bob to open one.
 
-[A bipartite family of list positions](groups.md) shows a different obstruction. There is no forced equal pair in the blank graph, and the new common color still reverses the winner.
+[A bipartite family of list positions](groups.md) shows a different obstruction. There is no forced equal pair in the blank graph, and the new common color still reverses the winner. [Three choices with a shared color](opening.md) gives the sharp bound on the list size in the two-choice theorem.
 
 [Arbitrary openings in a list reversal](delay.md) show that Bob can delay the new color for as many moves as desired. This holds even on bipartite blank graphs of arbitrarily high vertex connectivity. The initial restrictions remain essential to the construction.
 
