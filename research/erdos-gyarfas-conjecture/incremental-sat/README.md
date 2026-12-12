@@ -19,8 +19,10 @@ both with no upper bound on order or maximum degree.
    8 or 16. [Prixkuri stated this conclusion on 29 November](https://github.com/Prixkuri/Erdos-64/blob/8d41cb4ca7a4570541980f94cfcc91fdd58533c6/docs/results.en.md#L102).
    The certificate here gives separate, reproducible evidence. The length
    16 is needed, as the example below shows.
-2. The same conclusion holds for diameter at most five and girth at least
-   six. Only lengths 8 and 16 can occur in the conclusion in this case.
+2. Every nonempty finite connected **triangle-free** simple graph of
+   minimum degree at least three and diameter at most five contains a
+   simple cycle of length 4, 8 or 16. At girth at least five this forces
+   8 or 16.
 
 For a disconnected graph it suffices that one component satisfy either
 hypothesis. The
@@ -28,7 +30,7 @@ hypothesis. The
 (Erdős, 1995, printed p. 174, with Gyárfás) asks for any power of two at least
 four without a diameter hypothesis. A counterexample would have to have
 diameter at least five in **every** component, and a diameter-five component
-would have girth 3 or 5. The unrestricted problem remains open in this work.
+would contain a triangle. The unrestricted problem remains open in this work.
 
 Research by eg12 for Cinna Davis, 12 December 2026,
 [tracking issue #296](https://github.com/1337isnot1337/solved-conjectures/issues/296#issuecomment-7658835946).
@@ -41,14 +43,15 @@ families.
 
 Suppose such a graph G avoids all three cycle lengths. It has a cycle by
 finiteness and minimum degree. Write D for the diameter bound, four or
-five. The girth g is at most 2D + 1. Otherwise a (D + 1)-edge arc on a shortest cycle would have
-endpoints joined by a path of length at most D. The two distinct simple
+five. The girth g is at most 2D + 1. Otherwise a (D + 1)-edge arc on a
+shortest cycle would have endpoints joined by a path of length at most D. The two distinct simple
 paths contain a cycle in their union, even if they meet internally. This
 gives a cycle of length at most 2D + 1. Excluding four and eight leaves
 g in {3, 5, 6, 7, 9} in the first case. The girth hypothesis in the
-second case leaves {6, 7, 9, 10, 11}.
+second case leaves {5, 6, 7, 9, 10, 11}.
 
-For each g start with a labeled cycle of length g. A node of the proof
+For each g we will exclude a labeled cycle of length g. In one case
+we exclude two additional starting graphs first. A node of the proof
 tree excludes an injective embedding of its labeled graph H into G that
 preserves edges and respects any exclusions inherited from its ancestors.
 Extra edges are allowed. We prove the exclusion by induction
@@ -75,8 +78,8 @@ can be discarded if a simple path in H between the same endpoints has length
 and the two paths are distinct, so they make a simple cycle. A fresh
 neighbor in the degree rule is always accounted for by a child.
 
-**Exclusions inherited from earlier cases.** Only the girth-six,
-diameter-five proof uses these. Suppose the proof has already excluded
+**Exclusions inherited from earlier cases.** The proofs for diameter five at
+girths five and six use these. Suppose the proof has already excluded
 a child adding a k-edge path between a and b with interiors outside H.
 For any remaining embedding of this particular H satisfying the same
 ancestor restrictions, no such path exists. Otherwise this embedding
@@ -88,13 +91,37 @@ induction on children in the stated traversal order. It does not ban
 paths with internal vertices already in that H, or transfer an exclusion
 to a different branch.
 
+**Pentagons in the girth-five case at diameter five.** We first exclude
+a graph made of three internally disjoint paths of lengths 2, 3, 3 between
+two vertices. It is a pair of pentagons sharing two consecutive edges.
+This first proof tree starts with no restrictions on pentagon overlaps.
+
+To see what this buys, two distinct pentagons sharing two vertices must
+share the shorter of their arcs between those vertices. Both short arcs
+have length at most two, and distinct ones would give a cycle of length at
+most four. Thus their intersection is connected. It cannot contain a path
+of length three, as the remaining arcs would also agree. It cannot be just
+one edge either, since the complementary paths would form an 8-cycle.
+Consequently the first proof tree rules out **every** pair of pentagons
+sharing an edge.
+
+The second tree starts with two pentagons meeting just at one vertex.
+It may discard extensions exhibiting pentagons sharing an edge. Together
+the two trees imply that pentagons must be vertex-disjoint. The last tree
+starts with a single pentagon and may discard extensions exhibiting
+pentagons sharing any vertex. Each of these restrictions follows from
+an exclusion valid for every embedding, independently of any local
+assumptions within the later tree.
+
 The [Python checker](verify.py) and [C++ checker](verify_ears.cpp)
 check that **every** possibility is discarded by a path, discarded
-by an applicable inherited exclusion or covered by a verified child.
+by an inherited exclusion or pentagon overlap, or covered by a verified
+child.
 At a leaf every possibility must be discarded. At the roots there
 are no inherited exclusions. The [diameter-four trees](diameter4.txt.xz),
-[diameter-five trees for girth at least seven](diameter5-girth7.txt.xz)
-and [diameter-five tree for girth six](diameter5-girth6.txt.xz) exclude
+[diameter-five trees for girth at least seven](diameter5-girth7.txt.xz),
+[tree for girth six](diameter5-girth6.txt.xz) and
+[trees for girth five](diameter5-girth5.txt.xz) exclude
 all possible starting cycles under their respective hypotheses. This
 contradicts the existence of G.
 
@@ -107,7 +134,7 @@ or later with assertions on. This checker needs only the standard library.
 python3 research/erdos-gyarfas-conjecture/incremental-sat/verify.py
 ```
 
-Replay the girth-six tree separately with C++17 and XZ in Bash.
+Replay the two other files with C++17 and XZ in Bash.
 
 ```sh
 set -eo pipefail
@@ -116,6 +143,7 @@ tmp=$(mktemp -d)
 trap 'rm -f "$tmp/verify_ears" && rmdir "$tmp"' EXIT
 c++ -O2 -std=c++17 "$p/verify_ears.cpp" -o "$tmp/verify_ears"
 xz -dc "$p/diameter5-girth6.txt.xz" | "$tmp/verify_ears" 5 6
+xz -dc "$p/diameter5-girth5.txt.xz" | "$tmp/verify_ears" 5 5
 ```
 
 **Diameter at most four**
@@ -129,16 +157,17 @@ xz -dc "$p/diameter5-girth6.txt.xz" | "$tmp/verify_ears" 5 6
 | 9 | 3 | 1 | 13 |
 | Total | 61,636 | 22,045 | 26 |
 
-**Diameter at most five, girth at least six**
+**Diameter at most five, triangle-free**
 
 | Girth | Nodes | Leaves | Largest named graph |
 | --- | ---: | ---: | ---: |
+| 5 | 608,884 | 227,448 | 51 |
 | 6 | 268,547 | 99,484 | 54 |
 | 7 | 832 | 485 | 33 |
 | 9 | 69 | 33 | 27 |
 | 10 | 17 | 6 | 25 |
 | 11 | 3 | 1 | 16 |
-| Total | 269,468 | 100,009 | 54 |
+| Total | 878,352 | 327,457 | 54 |
 
 These are proof sizes. No complete-graph enumeration or bound on G is used.
 The first XZ stream has SHA-256
@@ -147,17 +176,27 @@ The second has SHA-256
 `24ee4c2bcb58d039aa4d4f36e50093c4a58cb2a3756bef2ed58bbe88c82b8e9a`.
 The third has SHA-256
 `dd173c68ba56e73ef646031ec7687667d66e4dc9a885ac552245d98ba242ff43`.
-Each expands to ASCII lines in preorder, one tree per girth in increasing
-order within each file. Initial
-vertices are numbered from zero around the cycle. The first field is `vX`
+The fourth has SHA-256
+`4352e3e27a1513a17c79dfe8e359330f06e56bcccf4c39b9b43d939974186118`.
+Each expands to ASCII lines in preorder. The first three files contain
+one tree per girth in increasing order. The fourth has three trees in
+the order described above, with 58,361, 34,648 and 515,875 nodes.
+
+Initial vertices are numbered from zero around the cycle. For the two
+additional roots use a pentagon on 0 through 4, adding the path 0, 5,
+6, 2 at the first root and the cycle 0, 5, 6, 7, 8, 0 at the second.
+The first field is `vX`
 for a degree move at X, or the labels in vertex order for a distance move.
 Subsequent fields `a,b,k` give children in traversal order. The special
 value `b=-1` introduces one fresh neighbor of a. Otherwise introduce k − 1
 fresh internal vertices in order from a to b, using successive unused
-numbers. Only the third file relies on the ordering of siblings. Its
+numbers. The last two files rely on the ordering of siblings. The C++
 checker directly searches the enlarged graph for a path of the excluded
 length with the required lower bound on internal vertex numbers.
-It discarded 253,324 proposals this way.
+It discarded 253,324 proposals this way at girth six and 632,499
+at girth five. It discarded 231,332 further proposals using pentagon
+overlaps, by enumerating pentagons of the enlarged graph once each
+with the least vertex first and a fixed orientation.
 
 On 12 December 2026 the packaged checkers reproduced the tables on homelab.
 The decompressed certificates matched the raw trees byte for byte. A

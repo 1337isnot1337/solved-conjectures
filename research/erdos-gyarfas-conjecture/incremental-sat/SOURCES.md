@@ -52,7 +52,7 @@ each pair at maximum distance.
   enumerating all ways that a short walk can revisit named vertices,
   the present proof needs just one segment violating a labeling. This
   permits unrestricted degree profiles in the diameter-four check and
-  carries over to diameter five with girth at least six. The larger
+  carries over to diameter five with girth at least five. The larger
   proof uses information from previously excluded paths when exploring
   later children.
 - [Derek Blair's diameter-four work](https://github.com/derekblair/math-proofs/pull/140)
@@ -128,6 +128,55 @@ Hexagon, Crossref, DataCite and OpenAIRE. The
 [formal statement discussion](https://github.com/zond/formal-conjectures/discussions/3590)
 had no comments. This was a screen for the exact path hypotheses and
 metric conclusion. It does not exclude other formulations of these results.
+
+## Triangle-free diameter five and further sources
+
+From 21:06 to 21:20 UTC I expanded the searches to include
+`short cycles through a given path`, `prescribed path`, `diameter 5`,
+`diameter five`, `16-cycle`, `C8`, `C16`, `pentagons`, `girth 5`,
+`girth 6`, `nonbacktracking loss` and `triangle-free` in several
+combinations. GitHub issue searches with an unqualified digit sometimes
+matched millions of unrelated issue numbers. In particular the first
+pages alone do not exclude overlap. Crossref, DataCite, OpenAIRE, Hexagon
+and web queries turned up several related papers and notes. I did not
+locate a complete earlier argument for diameter five under the
+triangle-free hypothesis. The following are additional scope checks.
+
+- [Reid Ryo Kawane v6](https://doi.org/10.5281/zenodo.25120781),
+  12 December, p. 5, includes SAT certificates for small orders, gadgets,
+  cuts and bounded-width classes, and cites an earlier bounded-genus
+  result for triangle-free and pentagon-free graphs. The diameter-five
+  proof here permits pentagons, unbounded genus and arbitrary order.
+- [Jonas J. Gebendorfer, 30 May](https://doi.org/10.5281/zenodo.20453405),
+  §3, discusses 14 extremal cubic bipartite vertex-transitive examples of
+  girth six. The diameter five in §3 belongs to a **quotient**. See the
+  [corrected tower bound](https://doi.org/10.5281/zenodo.20788356)
+  and [8 September paper](https://doi.org/10.5281/zenodo.22666267),
+  Theorem 1, for the cubic bipartite vertex-transitive case at girth six.
+  That theorem has no diameter bound. It permits dyadic lengths above 16.
+- [InfinitySpeed, 12 December](https://doi.org/10.5281/zenodo.25130231),
+  Theorem 1, gives a bound of 32 on metabelian Cayley graphs, improving
+  to 16 at valence at least four. This is a different restriction.
+  I checked all five preceding PDF downloads against the Zenodo MD5 values.
+- [oaustegard's experimental notes](https://github.com/oaustegard/experiments/tree/df34bebcde4bab10c4939f7d1d57f332fb1b2fa1/erdos-gyarfas)
+  concern, among other things, arithmetic and order restrictions.
+  [The Proof Foundry](https://github.com/az9713/proof-foundry/blob/1f47b1103512ac3ab7af269820f625d81e98e24b/index.html)
+  discusses consecutive-length mechanisms and adjustable arcs. Neither
+  gives the triangle-free diameter-five result in the material examined.
+
+I followed up two earlier general claims flagged by eg20.
+[Gebendorfer's January abstract](https://api.datacite.org/dois/10.5281/zenodo.18232846)
+claims that girth at least five forces an 8-cycle and a triangle forces
+a 4- or 8-cycle. Graphs of girth at least nine and minimum degree three
+contradict the first assertion. The explicit 28-vertex graph in the
+[proof](README.md#why-the-diameter-four-conclusion-needs-16) contradicts the
+second. The [version URL](https://zenodo.org/records/18232847) returned
+HTTP 410. I do not infer a reason from that status.
+[Forrest M. Anderson's Package C](https://doi.org/10.5281/zenodo.18106719)
+matched the archive MD5. Section 2, Lemma C.2 and Theorem C.2 require an
+overlap producing a prescribed length but do not prove its availability.
+Having 2-adic valuation k alone would also permit three times the desired
+length. A symmetric difference need not be a single simple cycle.
 
 ## Search record and limits
 

@@ -4,6 +4,7 @@
 #include <cstdlib>
 #include <iostream>
 #include <sstream>
+#include <set>
 #include <string>
 #include <tuple>
 #include <vector>
@@ -67,6 +68,39 @@ bool path(const Graph& g, int start, int end, int first,
     return visit(visit,start,0);
 }
 
+// Once excluded at the appropriate roots below, two pentagons
+// cannot share an edge (level 1) or even a vertex (level 2).
+int overlap;
+long long by_overlap;
+
+bool repeated_pentagon(const Graph& g) {
+    set<pair<int,int>> marks;
+    int c[5];
+    auto search = [&](auto& self, int i) -> bool {
+        if (i == 5) {
+            // The first vertex is least. Of the two orientations use one.
+            if (c[1] >= c[4]) return false;
+            const auto& nbr = g[c[4]];
+            if (find(nbr.begin(),nbr.end(),c[0]) == nbr.end()) return false;
+            for (int j=0; j<5; ++j) {
+                int a = c[j], b = overlap == 1 ? c[(j+1)%5] : a;
+                if (!marks.emplace(min(a,b),max(a,b)).second) return true;
+            }
+        } else {
+            for (int b : g[c[i-1]]) {
+                if (b > c[0] && find(c+1,c+i,b) == c+i) {
+                    c[i]=b;
+                    if (self(self,i+1)) return true;
+                }
+            }
+        }
+        return false;
+    };
+    for (c[0]=0; c[0]<int(g.size()); ++c[0])
+        if (search(search,1)) return true;
+    return false;
+}
+
 void prove(const Graph& g, vector<Exclusion>& excluded) {
     ++nodes;
     int n = int(g.size());
@@ -108,6 +142,10 @@ void prove(const Graph& g, vector<Exclusion>& excluded) {
                 return true;
             }
         }
+        if (overlap && repeated_pentagon(augmented)) {
+            ++by_overlap;
+            return true;
+        }
         return false;
     };
     if (tag[0] == 'v') {
@@ -146,9 +184,22 @@ int main(int argc, char** argv) {
     Graph cycle(girth);
     for(int v=0; v<girth; ++v) cycle[v]={(v+girth-1)%girth,(v+1)%girth};
     vector<Exclusion> excluded;
+    if (girth == 5) {
+        // Two pentagons sharing a two-edge path, then one vertex.
+        prove(extend(cycle,0,2,3),excluded);
+        overlap=1;
+        Graph bow(cycle);
+        bow.resize(9);
+        for (auto [a,b] : vector<pair<int,int>>{{0,5},{5,6},{6,7},{7,8},{8,0}}) {
+            bow[a].push_back(b);
+            bow[b].push_back(a);
+        }
+        prove(bow,excluded);
+        overlap=2;
+    }
     prove(cycle,excluded);
     require(cin.peek()==EOF && !cin.bad());
     cout << "D=" << D << " g=" << girth << " nodes=" << nodes << " leaves="
          << leaves << " max_order=" << largest << " sibling exclusions="
-         << by_sibling << '\n';
+         << by_sibling << " pentagon exclusions=" << by_overlap << '\n';
 }
