@@ -87,6 +87,7 @@ EXTERNAL_CREDIT = {
 }
 UNRANKED_SUPPLEMENTS = {
     "chow-conjecture",
+    "quadratic-apn-mask-bound",
     # Kept as later derivations after a confirmed earlier public resolution.
     "alexandersson-fuss-catalan",
     "benfield-lippard-waring-gap-parity",
@@ -331,6 +332,7 @@ STATUS_LABEL_SLUGS = {
     "Bernardi–Morales's delta-process conjecture": "bernardi-morales-delta",
     "Gilmore's crossing–nesting conjecture": "gilmore-crossing-nesting",
     "Strict consecutive interlacing of type-D Eulerian polynomials": "chow-conjecture",
+    "Non-bent components of quadratic APN maps": "quadratic-apn-mask-bound",
     "Currie's conjecture on complexity 2n+1 and critical exponent": "currie-conjecture-19",
     "Németh–Seberry–Shu conjecture": "nemeth-seberry-shu",
     "Sonntag–Teichert conjecture": "sonntag-teichert",
