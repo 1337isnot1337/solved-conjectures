@@ -6,7 +6,7 @@ Let $`V`$ and $`Y`$ be binary vector spaces of dimension $`2m`$. A map $`F:V\to 
 
 ```math
 \#\{b\in Y^\vee\setminus\{0\}: b\circ F\text{ is not bent}\}
-  \ \ge\ c\,2^m\sqrt{\frac{m}{\log(2m)}}.
+  \ \ge\ c\,m2^m.
 ```
 
 All rank and polynomial arguments are over the binary field. We use real arithmetic for counting, entropy and Fourier estimates. Logarithms are to base two. Constants in the proof are absolute unless a parameter is displayed.
@@ -49,7 +49,7 @@ Second, $`1_E`$ has Boolean degree at most $`m`$. In fact it is one plus the Pfa
 It suffices to rule out a sequence with
 
 ```math
-m\to\infty,\qquad C^2\log(2m)=o(m).
+m\to\infty,\qquad C=o(m).
 \tag{2}
 ```
 
@@ -105,7 +105,7 @@ This proves (3). The survival probability was used only for the minimal dependen
 
 ## 3. From energy to a dense flat
 
-By (3) and $`|S|\ge M/(2C)`$ we have $`\mathcal E(S)\ge |S|^3/L`$ with $`L\le\exp(O(C))`$. The polynomial Balog–Szemerédi–Gowers theorem, for example [Reiher and Schoen, Theorem 1.2](https://doi.org/10.1007/s00493-024-00092-5) with $`\varepsilon=1/2`$, yields $`S'\subseteq S`$ with
+By (3) and $`|S|\ge M/(2C)`$ we have $`\mathcal E(S)\ge |S|^3/L`$ with $`L\le\exp(O(C))`$. The polynomial Balog–Szemerédi–Gowers theorem, for example [Reiher and Schoen, Theorem 1.2](https://doi.org/10.1007/s00493-024-00092-5) with $`\varepsilon=1/4`$, yields $`S'\subseteq S`$ with
 
 ```math
 |S'|\ge |S|\exp(-O(C)),\qquad |S'+S'|\le |S'|\exp(O(C)).
