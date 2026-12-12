@@ -6,6 +6,10 @@ Davis, Entringer, Graham and Simmons prove that every enumeration of all positiv
 
 Further interval arguments rule out alternating intervals whose successive endpoint ratios tend to two, odd fractional-octave bands with unrestricted orders, and every eventual rule in which both binary children have the opposite colour from their parent. A separate computation with variable colour classes and a factor-two ordering bound gives the sharp finite threshold of 85, with a DRAT certificate checked independently. [Interval proof and finite verification](intervals-and-displacement.md).
 
+## No convergence in measure along any rescaling
+
+The [rescaling obstruction](LIMITS.md) shows that a two-set answer would have to retain fine colour oscillation on every sequence of scales, even after restriction to any arithmetic progression. In particular, changing a colouring with boundedly many runs per octave on a set of density zero cannot make it work. The [parity stability lemma](PARITY-STABILITY.md) allows a vanishing fraction of holes with no rate assumption. The final argument uses exact coverage at individual integers. [Sources and checks](LIMIT-SOURCES.md)
+
 ## Alternating intervals without a periodicity assumption
 
 The [nonperiodic run theorem](RUNS.md) excludes every alternating interval partition with successive endpoint ratios bounded away from one, even allowing a power saving in the number of holes per interval. The [geometric lemma](DOUBLING-RIGIDITY.md) proves that reflection closure together with the exclusion of doubling inside each label forces a single label of each colour. The necessary lower limit one holds on every arithmetic progression. [Sources and checks](RUN-SOURCES.md#the-extension-to-arbitrary-ratios-bounded-away-from-one)
