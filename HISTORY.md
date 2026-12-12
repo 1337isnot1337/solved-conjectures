@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Unavoidable hypergraphs near complete density
+
+The [near-complete estimate](results/unavoidable-near-complete/) answers [Question 6.5](results/unavoidable-near-complete/sources.md) of Bucić, Draganić, Sudakov and Tran. A transfer through the pairs of missing edges and a packing of complete partite systems give the sharp order, including the transition at $`n\log n`$ missing edges. The proof also treats the complementary universality problem.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
