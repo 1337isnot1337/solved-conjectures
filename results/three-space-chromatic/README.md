@@ -1,15 +1,11 @@
-# Six measurable colours are necessary on the unit sphere
+# Unit-distance colourings in three and four dimensions
 
-**Partial result for the three-dimensional Hadwiger–Nelson problem, [issue #1688](https://github.com/1337isnot1337/solved-conjectures/issues/1688).** Five independent Borel sets cannot cover almost all of the unit sphere in three-space, with chord length one forbidden. In particular
+**Four-space.** Every colouring of Euclidean four-space separating points at distance one uses at least **thirteen** colours. The [proof](four-space.md) applies to arbitrary colourings. It first excludes five measurable colours on a sphere of radius $`\sqrt3/2`$. Two reflections put a forbidden chord between points of the same forced colour. The two palette reductions of [Pokutta](https://lemmata.iol.berlin/three-space-color-bounds) then give nine measurable colours as a lower bound on the unit three-sphere and thirteen ordinary colours as a lower bound in four-space. [Issue 1701](https://github.com/1337isnot1337/solved-conjectures/issues/1701) · [Sources and author review](four-sources.md) · [Finite checks](check_four_space.py).
 
-```math
- \chi_{\mathrm m}(S^2)\ge 6 .
-```
+**Three-space.** Five independent Borel sets cannot cover almost all of the unit two-sphere in three-space, with chord length one forbidden. The [proof](sphere.md) builds on [Pelleriti's nine-colour theorem](https://lemmata.iol.berlin/three-space-nine). Common neighbours of two poles rule out accumulation of cyclic interfaces. At a pentagonal interface five signs would have to change at least twice on average in one angular step. The actual average is strictly less than two. [Issue 1688](https://github.com/1337isnot1337/solved-conjectures/issues/1688) · [Sources and author review](sources.md) · [Finite checks](verify.py).
 
-The [proof](sphere.md) builds on [Pelleriti's work on nine colours in space](https://lemmata.iol.berlin/three-space-nine). Two new arguments remove the restriction that no circle sees every colour. First, common neighbours of two poles rule out accumulation of cyclic interfaces. Second, at a pentagonal interface the associated five signs would have to change at least twice on average in one unit step. The actual average is strictly less than two.
+The [area gap and overlap bounds](consequences.md) are uniform for the five-colour area question near unit radius and rule out tetrahedral boundaries of persistent triples in a nine-class spatial palette. The [projection argument](projections.md) restricts connected pieces in rescaling limits. The [six-closure theorem](closures.md) puts a point in at least six essential supports in every closed unit cube. If no seven meet there, an octahedral configuration is necessary. [Finite checks](check_closures.py).
 
-The [consequences](consequences.md) include a uniform positive uncovered area fraction for five colours on spheres with radius near one. In a hypothetical nine-class spatial palette every fourfold overlap is negligible at the scale of the persistent triples. The triples cannot contain the boundary of a tetrahedron.
+Both results are **partial** for the respective Hadwiger–Nelson problems. The unrestricted ten-colour lower bound in three-space and the exact chromatic numbers in both dimensions are open. The six-colour lower bounds for the two-spheres use measurability.
 
-The unrestricted ten-colour bound in space, the exact value in space and the six-colour lower bound for arbitrary colourings of the sphere are not proved here. [Source and author review](sources.md) · [Finite checks](verify.py).
-
-**Verification.** No Lean formalization. The author checked the proof and the finite enumeration. There has been no independent mathematical review.
+**Verification.** No Lean formalization of the new arguments. The written proofs and finite checks have author review only, with no independent mathematical review or external refereeing.

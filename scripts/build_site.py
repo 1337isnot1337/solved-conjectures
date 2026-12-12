@@ -142,7 +142,7 @@ STATUS_LABEL_SLUGS = {
     "Matijasevick’s odd-target conjecture": "erdos-361",
     "Erdős–Selfridge least-common-multiple exceptions": "erdos-1095-uniform-lcm",
     "Zhang’s uncountable triple rainbow problem": "zhang-uncountable-triple-rainbow",
-    "Measurable chromatic number of the unit sphere": "three-space-chromatic",
+    "Unit-distance colourings in three and four dimensions": "three-space-chromatic",
     "Heinig’s Andrásfai bipartification conjecture": "heinig-andrasfai-bipartification",
     "Soukup’s complementary graph product problem": "soukup-complementary-graph-product",
     "Bourin’s crossed-Heinz common-shift theorem": "bourin-crossed-heinz",

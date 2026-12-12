@@ -103,9 +103,17 @@ Run `python3 -I -O -B results/erdos-36-minimum-overlap/verify.py` for the pinned
 
 Read the [written proof](../results/erdos-23-vega/PROOF.md) and [independent mathematical review](../results/erdos-23-vega/REVIEW.md). Run `python3 results/erdos-23-vega/verify.py` for exact scalar checks. No graph-order search or Lean formalization is used.
 
-## Measurable chromatic number of the unit sphere
+## Unit-distance colourings in three and four dimensions
 
-Run `python3 -I -O -B results/three-space-chromatic/verify.py` to check the line profiles, all ten sign patterns, Hamming distances and disjoint transitions. The [written proof](../results/three-space-chromatic/sphere.md) covers angular traces, cyclic poles and the rotation count. The [review record](../results/three-space-chromatic/sources.md) identifies the earlier results used.
+Run the three checks from the repository root.
+
+```sh
+python3 -I -O -B results/three-space-chromatic/check_four_space.py
+python3 -I -O -B results/three-space-chromatic/verify.py
+python3 -I -O -B results/three-space-chromatic/check_closures.py
+```
+
+The first checks both rational reflections and the transitions at the smaller radius, the second the slice profiles and sign counts at unit radius, and the third the finite cases for persistence in a unit cube. The analytic proofs do not depend on the programs. See the [four-space audit](../results/three-space-chromatic/four-sources.md), the [unit-sphere audit](../results/three-space-chromatic/sources.md) and the [six-closure argument](../results/three-space-chromatic/closures.md).
 
 ## Heinig’s Andrásfai bipartification conjecture
 
