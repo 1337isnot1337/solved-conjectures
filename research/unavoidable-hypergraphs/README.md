@@ -14,7 +14,16 @@ For every fixed integer $`r\ge2`$ and fixed $`\epsilon>0`$, in the range $`n^{r-
 ```
 More explicitly the two-sided estimate holds for $`c_0 n^{r-1}\le e\le C_0 n^{r-\epsilon}`$ with fixed positive $`c_0,C_0`$, with constants allowed to depend on these and on $`r,\epsilon`$. This settles the stated conjecture. The other ranges of the more general Question 6.1, exact values and leading constants are outside this claim.
 
-## A partial result below the dense range
+## Results below the dense range
+
+For all fixed $`r\ge241`$ we determine the order over the [entire adjacent interval](interval.md). Set $`K_j=(e/n^j)^{1/(r-j)}`$. Then
+```math
+ \mathrm{un}_r(n,e)\asymp_r
+ \min\{K_1,\max\{K_2,(e/n^{r-2})^{1/2}K_3\}\}
+ \qquad(n^{r-2}\le e\le n^{r-1}).
+```
+The [upper bound](interval-upper.md) works for $`r\ge7`$. The [construction](interval-order.md) uses a [closure lemma](interval-ends.md) to choose both ends of the tree. See the [exact tests](interval_check.py) for the two transitions.
+
 
 The [one-centre tree](sparse.md) gives a sharp order throughout part of the next interval in [Question 6.1](https://github.com/1337isnot1337/solved-conjectures/issues/1815). Put $`r=q+1`$ with $`q\ge6`$ and $`p=\lceil q/2\rceil+1`$. Then
 ```math
