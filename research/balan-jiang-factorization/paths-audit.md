@@ -31,3 +31,16 @@ Run `python3 -I -O -B check_paths.py` from the directory containing this note. T
 | 176 | 1/2 | −11/625 |
 
 These examples deliberately impose the endpoint angles. They check the coordinate changes and the pairing. They do not establish the random mixing event or certify the asymptotic lower bound by computation.
+
+## Matching upper bound for the random examples
+
+The [random-cut argument](path-order.md) proves the matching order on the distribution in the path proof, conditional on the angle and uniform spreading events which hold with probability tending to one. The lower bound still applies to arbitrary complex decompositions. This does not rule out better lower bounds from differently chosen paths or other matrices.
+
+I checked the following possible sources of error.
+
+* The spreading bound uses the count for **every** input. No independence between a Schur coefficient and the matrices on its own arm is assumed.
+* The middle interval contains repeated bases. All averaging windows stay in the two mixing arms. The gap crossing the middle has at most $p/2$ actual mixing steps.
+* The Schur complement is taken in transported coordinates. The difference between it and the common smaller form is positive semidefinite. Independence of the window choices removes all off-diagonal blocks of the centered term after averaging. Simply averaging a factorization with a common shift at every knot would not justify this step.
+* The cost bound uses an exact finite rank-one decomposition. The Gaussian covariance error is subtracted from the reserved diagonal. Dropping a positive semidefinite error by an assumption of monotonicity of the cost would not suffice.
+
+Run `python3 -B check_order.py` in this directory. The [exact check](check_order.py) groups Gaussian pairings by their number of cross pairs for all 32 odd degrees through 63. It verifies the two polynomial coefficients and the second-moment bounds. For paths of lengths 11 and 23 it compares direct elimination with the gap formulas using rational recurrences, including the two different endpoint conditions. It checks the centered covariance identity on 9 and 20 pairs of moving knots respectively. These checks do not certify the asymptotics. This is an author audit, without independent review or Lean verification.

@@ -153,7 +153,7 @@ Dividing by (3) yields $`C_{n_p}\ge c''k/T^2`$. This is at least a constant time
 
 ## An upper bound specific to these examples
 
-There is a limitation to this construction. For **any** choices of the changes of basis above satisfying (1), the matrix (2) satisfies
+For the random products the [moving-cut estimate](path-order.md) now matches the lower bound with probability tending to one. Here is a limitation that holds even without the random spreading hypothesis. For **any** choices of the changes of basis above satisfying (1), the matrix (2) satisfies
 
 ```math
  \frac{\gamma_+(A)}{\sum_{j,l}|A_{jl}|}
