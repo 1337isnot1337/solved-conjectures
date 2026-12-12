@@ -440,6 +440,7 @@
     "mean number of distinct distances",
     "Szemerédi isosceles triangles"
   ],
+  "erdos-467-two-prime-covers": ["Erdős problem 467", "Erdos 467", "two-color prime covering", "disjoint prime covers", "split sieve", "smooth numbers", "Erdős problem 1204", "admissible tuples", "half-dimensional sieve"],
   "erdos-607-line-sizes": [
     "Erdos Problem 607",
     "OEIS A401948",
