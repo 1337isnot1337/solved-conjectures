@@ -467,6 +467,8 @@ jobs:
           python audit.py
           python border.py
           python automorphisms.py
+      - name: Check finite cases of the Borel VC selection supplement
+        run: python3 results/steinke-zakynthinou-agnostic-vc/verify_borel.py
       - name: Check the agnostic VC projection estimates
         run: python results/steinke-zakynthinou-agnostic-vc/verify.py
       - name: Verify partial results for Frankl, Lonely Runner and Erdős–Gyárfás
