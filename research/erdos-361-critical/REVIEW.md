@@ -76,6 +76,14 @@ c++ -O2 -std=c++17 four-windows.cpp -o "$work/four-windows"
 
 [The first program](four.py) checked three rectangles, 52 support and target pairs, 26 weighted row endpoints and the scalar comparisons. [The second](four-windows.cpp) discharged 54 intervals using 20,820 boxes. A separate build with undefined-behavior sanitization, library assertions and immediate failure on a sanitizer error gave the same output. These computations are parts of a written proof, with their assumptions and interpretation given in Sections 1–7.
 
-A new source and registry check on 11 December found no additional matching limit-set theorem. OpenAlex again rate-limited the repeat and X returned its client page. The [continuing problem](https://github.com/1337isnot1337/solved-conjectures/issues/1512) concerns the open central interval between one quarter and three quarters.
+A new source and registry check on 11 December found no additional matching limit-set theorem. OpenAlex again rate-limited the repeat and X returned its client page.
+
+## Small nondivisors in the third band
+
+The [next argument](THREE.md) uses ChanTinPing's endpoint inequality, complementary identity and residue counts. We derive threefold coverage at the lower bounds for five and seven by controlling the possible periods. A test of sums with both long and short prefixes uses additional capacity constraints at finite orders, including the effect of a period of index seven.
+
+Run `python3 three.py` with assertions enabled in this directory. The [checker](three.py) verifies the list of nine possible order and size pairs, the required support enumerations, the two prime-order inequalities and the rectangle covers. It used 158 terminal rectangles at five and 2,019 at seven. I checked the scale of the holes for multiples at a shorter cutoff, the two kinds of periods in the support test, its tail beyond order 99 and trimming when the budget is sharp. These checks and the proof are by the same author.
+
+The [continuing problem](https://github.com/1337isnot1337/solved-conjectures/issues/1512) still includes $q(t)\ge8$ in $31/120<c<19/60$ and the part between one third and one half, with reflection.
 
 No effective threshold, independent review, external refereeing or Lean verification is claimed. The [temporary review waiver](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies.
