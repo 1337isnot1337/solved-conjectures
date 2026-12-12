@@ -1,6 +1,8 @@
-# A dimension-independent remainder in the stable polynomial coefficient inequality
+# Dimension-free stability for mixed discriminants and real stable polynomials
 
-This is the endpoint estimate for the [finite-order chord argument](README.md) in [issue 60](https://github.com/1337isnot1337/solved-conjectures/issues/60). We obtain a common constant for permanents, mixed discriminants and homogeneous real stable polynomials. It gives a partial result toward the Lih–Wang inequality. The full half-segment remains open here.
+**Written proof.** This answers [Eriksson, Section 8, problem 1](https://airr.science/papers/ARR-2026-1PNT6T3FZ49QC8WS/versions/v1/ARR-2026-1PNT6T3FZ49QC8WS-v1.pdf#page=15) on the full complex quantum Birkhoff polytope. See the [source and proof audit](AUDIT.md) and [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1698).
+
+The proof works in the larger class of real stable polynomials. After each coefficient extraction we still have real stability. We use a separate determinant for each ternary restriction and retain a variance term inside the capacity infimum. This lets us compare the two consecutive polynomials at compatible points even though their minimizing points can differ.
 
 ## Theorem
 
@@ -27,11 +29,11 @@ Indeed take $`p(z)=\prod_j(Az)_j`$. Each $`K_i`$ is a sum of independent Bernoul
  \ge\frac1{50}\sum_i\|A_i-I/n\|_F^2.
 ```
 
-The determinant is stable because the imaginary part of the pencil is positive definite on the specified domain. Its coefficients are nonnegative by Cauchy–Binet applied to square root factors. The variance identity follows from the univariate determinants $`\det(I+(z_i-1)A_i)`$. This formulation specifies the coefficient normalization of the mixed discriminant.
+In particular $`e^s\ge1+s`$ gives the requested lower bound with $`c=1/50`$ simultaneously for all $`n\ge2`$. The determinant is stable because the imaginary part of the pencil is positive definite on the specified domain. Its coefficients are nonnegative by Cauchy–Binet applied to square root factors. The variance identity follows from the univariate determinants $`\det(I+(z_i-1)A_i)`$. This formulation specifies the coefficient normalization of the mixed discriminant.
 
 ## Context
 
-The starting point is [Gurvits's capacity proof](https://arxiv.org/abs/0711.3496). For matrices the repository already has [an absolute coefficient of 1/32,000,000](../nov20-independent/inequalities/uniform_frobenius_stability.md) from a multicolumn estimate and a local expansion. See also [Sra, Corollary 5.3](https://suvrit.github.io/papers/gurvits-lower/) for a different explicit remainder depending on the smallest entry. [Eriksson's December 8 manuscript](https://airr.science/papers/ARR-2026-2P6RNK4XVV815S4M/versions/v1/) discusses dimension-independent stability. His [December 9 manuscript, Theorem 4.1](https://airr.science/papers/ARR-2026-5P2KW45T778HQAJN/versions/v1/) studies conservation under a flat elimination and proposes sufficient averaged estimates for the mixed-discriminant problem. We do not assume those estimates or claim them. We retain a trace term **inside the infimum** in the capacity argument. This lets us work at common evaluation points, without following the motion of successive minimizers.
+[Gurvits](https://arxiv.org/abs/math/0406420) proved Bapat's qualitative mixed-discriminant bound and equality case. The starting point here is [his capacity proof](https://arxiv.org/abs/0711.3496) for stable polynomials. For permanents the repository already has [an absolute coefficient of 1/32,000,000](https://github.com/1337isnot1337/solved-conjectures/blob/403b0029642698dddd883d77f5b43be4428d5573/research/minc/nov20-independent/inequalities/uniform_frobenius_stability.md) from a multicolumn estimate and a local expansion. See also [Sra, Proposition 5.2 and Corollary 5.3](https://suvrit.github.io/papers/gurvits-lower/) for a different explicit remainder depending on a lower spectral bound, or on the smallest entry for permanents. [Eriksson's December 8 manuscript](https://airr.science/papers/ARR-2026-2P6RNK4XVV815S4M/versions/v1/) discusses dimension-independent stability. His [December 9 manuscript, Theorem 4.1](https://airr.science/papers/ARR-2026-5P2KW45T778HQAJN/versions/v1/) studies conservation under a flat elimination and proposes sufficient averaged estimates for the mixed-discriminant problem. We do not assume those estimates or claim them. We retain a trace term **inside the infimum** in the capacity argument. At a single step we lose at most a controlled multiple of the variance deficit in the eliminated variable, plus a factor $`1+O(n^{-2})`$ on the remaining deficit. The gain from the eliminated variable covers the first term. The product of the factors on the remaining deficit stays bounded as the dimension grows.
 
 ## Local data of a stable polynomial
 
@@ -41,13 +43,13 @@ For a positive vector $`y`$, let $`p_y(z)=p(y_1z_1,\ldots,y_nz_n)/p(y)`$. Define
  U(p,y)=\sum_i -\partial_i^2 \log p_y(\mathbf1)-1.
 ```
 
-For the moment we only assume homogeneity, stability and nonnegative coefficients, with $`p`$ nonzero. Each univariate restriction at $`\mathbf1`$ has the form
+For the moment we only assume degree $`n`$ in $`n`$ variables, homogeneity, stability and nonnegative coefficients, with $`p`$ nonzero. Each univariate restriction at $`\mathbf1`$ has the form
 
 ```math
  p_y(\mathbf1+t e_i)=\prod_{\ell=1}^n(1+t\lambda_{i\ell}),\qquad 0\le\lambda_{i\ell}\le1 .
 ```
 
-This follows by real rootedness, positivity on the positive orthant and padding by zeros. Euler's identity gives $`\sum_{i,\ell}\lambda_{i\ell}=n`$. Thus $`U`$ is the sum of $`(\lambda_{i\ell}-1/n)^2`$. In particular it is nonnegative and is the numerator on the right of (1) at the balanced point $`\mathbf1`$, by differentiating the marginal generating functions.
+This follows by real rootedness, positivity on the positive orthant and padding by zeros. Euler's identity gives $`\sum_{i,\ell}\lambda_{i\ell}=n`$. Thus $`U`$ is the sum of $`(\lambda_{i\ell}-1/n)^2`$. In particular it is nonnegative and is the numerator on the right of (1) at the balanced point $`\mathbf1`$, since for each marginal the negative second log derivative is the mean minus the variance. This nonnegative $`U`$ will be used even when the individual means differ from one.
 
 We will use the [ternary Lax theorem of Helton–Vinnikov and Lewis–Parrilo–Ramana](https://arxiv.org/abs/math/0304104) in the following way. For $`f(\mathbf1)=1`$, and $`v\ge0`$, for each $`i`$ there are real symmetric matrices of order $`n`$ with
 
@@ -56,7 +58,7 @@ We will use the [ternary Lax theorem of Helton–Vinnikov and Lewis–Parrilo–
  \tag{3}
 ```
 
-Here $`f`$ has the same polynomial hypotheses. The ternary form is hyperbolic in the first coordinate by stability, and is one at $`(1,0,0)`$. This gives (3) with the identity as first coefficient. Any nonnegative direction in the span corresponds to a positive semidefinite matrix, since a negative eigenvalue would give a zero along a positive ray from $`\mathbf1`$. In particular $`0\preceq A_i\preceq I`$, $`R\succeq0`$, and $`R\succeq v_i A_i`$.
+Here $`f`$ has the same polynomial hypotheses as $`p`$ in this section, including homogeneity of degree $`n`$, without the balance requirement. The ternary form is hyperbolic in the first coordinate by stability, and is one at $`(1,0,0)`$. This gives (3) with the identity as first coefficient. Any nonnegative direction in the span corresponds to a positive semidefinite matrix, since a negative eigenvalue would give a zero along a positive ray from $`\mathbf1`$. In detail, if $`u=b\mathbf1+c v+d e_i\ge0`$ then $`\det(I+s(bI+cR+dA_i))=f(\mathbf1+s u)\gt0`$ for $`s\ge0`$. In particular $`0\preceq A_i\preceq I`$, $`R\succeq0`$, and $`R\succeq v_i A_i`$.
 
 **Compatibility.** We only need separate ternary representations. The spectrum of $`R`$ is fixed by $`f(t\mathbf1+s v)`$, so we can use a common diagonal $`R`$ by changing each basis. For any real function $`g`$ on that spectrum,
 
@@ -118,6 +120,8 @@ Extract the linear term in $`z_n`$ from $`\det(M+t A_i+z_n X)`$ and normalize at
  q_{y'}(\mathbf1+t e_i)=\det(I+tS_i)\,\mathrm{tr}\big(H(I+tS_i)^{-1}\big).
 ```
 
+In fact the coefficient of $`z_n`$ equals $`\det(M+t A_i)\,\mathrm{tr}((M+t A_i)^{-1}X)`$, before normalization. The last trace factor in the normalized expression expands as
+$`1-t\,\mathrm{tr}(HS_i)+t^2\mathrm{tr}(HS_i^2)+O(t^3)`$.
 Taking negative second log derivatives for both polynomials, centering $`S_i`$ at $`I/r`$ and using (6) yields
 
 ```math
@@ -179,7 +183,7 @@ Substitution gives (10). All these bounds hold at an arbitrary positive point $`
 
 Use $`c_2=1/12`$ and $`c_n=(n+1)/(48(n-1))`$ for $`n\ge3`$. For $`n\ge3`$, $`c_n(1+\eta_n)=c_{n-1}`$ and $`c_n C_n\le1/2`$. For the latter check equality at three, and for $`n\ge4`$ clear denominators in $`24(n-1)/(n+1)-C_n`$. With $`z=n-4`$ the numerator is $`16z^3+103z^2+178z+40`$.
 
-For any such polynomial with full support and $`n\ge2`$ we claim
+For any homogeneous real stable polynomial of degree $`n`$ in $`n\ge2`$ variables with full positive support, without assuming balance or normalization, we claim
 
 ```math
  \log\frac{[z_1\cdots z_n]p}{d_n}
@@ -194,7 +198,19 @@ For degree one the claim holds with the trace term omitted. Indeed, $`U`$ vanish
  V/2+c_{n-1}U(q,y')\ge c_n U(p,y).
 ```
 
-For $`n=2`$ use $`U(p,y)=2V`$. Consequently the expression inside the smaller infimum, plus $`\log(d_{n-1}/d_n)`$, is at least the infimum in (11). This proves (11).
+For $`n=2`$ use $`U(p,y)=2V`$. Thus in either case the child expression, after adjusting the factorial, satisfies
+
+```math
+ \begin{aligned}
+ \log\frac{q(y')d_r}{d_n\prod_{i\le r}y_i}+c_r U(q,y')
+ &=\log\frac{p(y)}{\prod_{i\le n}y_i}
+   +\log\left(\frac{y_n q(y')}{p(y)}\frac{d_r}{d_n}\right)
+   +c_r U(q,y')
+ \\ &\ge\log\frac{p(y)}{\prod_{i\le n}y_i}+c_n U(p,y),
+ \end{aligned}
+```
+
+where $`c_1=0`$. Since $`[z_1\cdots z_r]q=[z_1\cdots z_n]p`$, taking the infimum over $`y'`$ proves (11).
 
 ## Returning to the balanced point
 
@@ -230,4 +246,4 @@ Sum over $`i`$. By (4) with $`g(R)=R^{-1}`$, the terms linear in $`d_j`$ and the
 
 Finally, $`c_n\ge1/48`$. Cauchy–Schwarz and (12) give $`U(p,\mathbf1)\le50(L+c_n U(p,y))`$ for every $`y`$. Combining with (11) proves (1). To remove full support replace the input $`z`$ of $`p`$ by $`(1-\epsilon)z+\epsilon Jz`$ for $`0\lt\epsilon\lt1`$. This preserves stability and balance and makes all coefficients positive. Pass to the limit in the exponentiated inequality. The case $`n=1`$ is immediate.
 
-The [exact checks](check.py) test the trace identities and inequalities on rational examples and check the scalar constants. The proof is written and has no independent review or Lean verification.
+The [exact checks](check_stability.py) exercise the two trace calculations, scalar constants, complex Hermitian tuples and stable polynomial examples. The proof is independent of these computations. There is no independent review or Lean verification.
