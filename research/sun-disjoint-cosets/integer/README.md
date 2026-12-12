@@ -18,6 +18,8 @@ Indeed, $W\le D-(k-e)$. In any counterexample we have $W\le e-1$, so at least tw
 
 The proof first decomposes the set left by the smaller moduli. It then assigns different larger classes to different pieces. In particular, a larger class need not itself be contained in one piece.
 
+The [next reduction](three-primes.md) uses this argument to give an effective cutoff for all families involving at most three primes, uniform in the choice of primes. The resulting finite search is still open.
+
 ## Digits and a support bound
 
 Use the uniform probability space of residues modulo the least common multiple of the moduli. By the Chinese remainder theorem this is a product of independent digits. For each prime $q$ there are as many base-$`q`$ digits as the largest exponent of $q$ in a modulus. A class modulo $m$ fixes the first $`v_q(m)`$ digits for each $q$, starting with the least significant.
