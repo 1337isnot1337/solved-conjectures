@@ -97,7 +97,7 @@ Read the [written proof](../results/erdos-23-vega/PROOF.md) and [independent mat
 
 ## Zamir’s modular linear hashing problem
 
-Run `python3 -I -B results/modular-linear-hashing/check.py` and `python3 -I -B results/modular-linear-hashing/walk_check.py` with Python 3.12 or later. The first checks the weighted overlaps, 35,728 labeled pairs and 7,056 affine hash maps. The second checks 72,576 rational walks and 2,605 divisor classes. The [proofs and audit](../results/modular-linear-hashing/) give the general inequalities. No independent review or Lean verification.
+Run `python3 -I -B results/modular-linear-hashing/check.py` and `python3 -I -B results/modular-linear-hashing/walk_check.py` with Python 3.12 or later. The first checks the weighted overlaps, 35,728 labeled pairs, 5,192 tests of the translated intervals and 7,056 affine hash maps. The second checks 72,576 rational walks and 2,605 divisor classes. The [proofs and audit](../results/modular-linear-hashing/) give the general inequalities. No independent review or Lean verification.
 
 ## Heinig’s Andrásfai bipartification conjecture
 

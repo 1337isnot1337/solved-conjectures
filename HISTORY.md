@@ -6,7 +6,7 @@
 
 ## 11 December 2026 — Power savings for linear hashing
 
-[Two partial bounds](results/modular-linear-hashing/) improve the cube-root exponent for real linear hashing and for modular hashing in two ranges of primes. The proofs count labeled pairs in progressions and track the cancellation of fractions along walks. The unrestricted prime question remains open. Written proofs and finite checks, without independent review or Lean verification.
+[Two partial bounds](results/modular-linear-hashing/) improve the cube-root exponent for real linear hashing and for modular hashing in two ranges of primes. The proofs count coincidences between translated intervals to get a fifth-root bound and track the cancellation of fractions along walks. The unrestricted prime question remains open. Written proofs and finite checks, without independent review or Lean verification.
 
 ## 11 December 2026 — Duke–Erdős–Rödl’s strong six-cycle problem
 

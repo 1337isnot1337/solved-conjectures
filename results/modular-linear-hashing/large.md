@@ -91,8 +91,8 @@ The upper bound follows from (9). Pass to a subsequence with $`R=n^{\rho+o(1)}`$
 
 There is an opposing constraint. For every $`\lambda\ne0,1`$, the graph of $`(1-\lambda)a+\lambda b\in A`$ has at most
 ```math
- \frac{4n}{MK}\,n\sqrt{MK(M+2Ln)}
- \le n^{11/6+o(1)}
+ \frac{4n}{MK}\,2n(M+nL)
+ \le n^{5/3+o(1)}
  \tag{13}
 ```
 ordered pairs with first endpoint in $`S`$, by (4) of the first proof and (11). In particular $`\rho>0`$, since otherwise the $`O(R^2)`$ possible ratios in (12) would contradict (13). We will eventually contradict (13) even for this positive $`\rho`$.
@@ -239,7 +239,7 @@ For a fixed $`(x,y)`$ in a progression from Section 5, let their positions be $`
  \le R\sum_{(x,y)\in\mathcal B}(U(x,y)+8R)
  \le n^{1+o(1)}R^2|\mathcal B|^{1/2}.
 ```
-Hence $`|\mathcal B|\ge n^{2-o(1)}`$. But (21) uses at most $`n^{o(1)}`$ ratios, and (13) gives $`|\mathcal B|\le n^{11/6+o(1)}`$, a contradiction. This proves (6).
+Hence $`|\mathcal B|\ge n^{2-o(1)}`$. But (21) uses at most $`n^{o(1)}`$ ratios, and (13) gives $`|\mathcal B|\le n^{5/3+o(1)}`$, a contradiction. This proves (6).
 
 ## 7. Hashing consequences
 
