@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Major index on skew tableaux
+
+The [proof of Billey–Konvalinka–Swanson 8.6](results/bks-skew-normality/) extends the Gaussian criterion from block diagonal shapes to arbitrary skew Young diagrams. The argument controls the variance of the random content sum and compares the lengths of long rows and columns under the skew Schur expansion. [The audit](results/bks-skew-normality/AUDIT.md) records the finite checks and absence of independent review and Lean verification.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
