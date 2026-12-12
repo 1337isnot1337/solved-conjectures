@@ -1,6 +1,6 @@
 # Simultaneous Ulam decompositions in higher uniformity
 
-**Research manuscript, 12 December 2026.** This addresses [Chung, Erdős and Graham (1982), Theorem 5](https://fanchung.ucsd.edu/ron/papers/82_05_hypergraph_decomposition.pdf#page=11). The worst-case order is determined here for $`k\ge r-2`$ with at least three inputs in uniformities at least four. The [general lower bound](examples.md) also applies with fewer inputs. The matching upper bound remains open here for $`3\le k\le r-3`$ in uniformities at least six. [Issue 1721](https://github.com/1337isnot1337/solved-conjectures/issues/1721)
+**Research manuscript, 12 December 2026.** This addresses [Chung, Erdős and Graham (1982), Theorem 5](https://fanchung.ucsd.edu/ron/papers/82_05_hypergraph_decomposition.pdf#page=11). The worst-case order is determined here for $`12k\ge11(r-2)`$ with at least three inputs in uniformities at least four. The [general lower bound](examples.md) also applies with fewer inputs. The matching upper bound remains open here for $`3\le k\lt11(r-2)/12`$ in uniformities at least six. [Issue 1721](https://github.com/1337isnot1337/solved-conjectures/issues/1721)
 
 ## Theorem
 
@@ -43,6 +43,13 @@ For [four systems of six-sets](six.md) we get
  U_4(n,6)\asymp n^{75/19}/(\log n)^{15/19}.
 ```
 The [six-position choices near the transition](six-choices.md) and the [critical row and link bounds](six-rows.md) are analytic. The remaining part of the sparse estimate uses a [computer-assisted ordering lemma](six_order.py). The two-fewer-input formula therefore also holds at q equal to five, and agrees with the five-uniform result at q equal to four.
+
+The [growing-gap argument](band.md) extends these results. Taken together, for all fixed $`r=q+1\ge4`$ and $`3\le k\le q`$ with $`12k\ge11(q-1)`$ we have
+```math
+ U_k(n,q+1)\asymp_{k,q}
+ \left(\frac{n^q}{\log n}\right)^{q(k-1)/(kq-1)}.
+```
+Indeed for $`a=q-k\ge2`$ the condition is $`q\ge12(a-1)+1`$, equivalent to $`q^2>12((a-1)q+1)`$. The new proof uses a [one-centre tree](https://github.com/1337isnot1337/solved-conjectures/blob/bb4cecb301b4f2c2ea5a06fb36045612f568ad19/research/unavoidable-hypergraphs/sparse.md), a [row selection](band-rows.md) limiting the number of [column constraints](band-columns.md) and a separate [link argument](band-links.md).
 
 ## The critical edge count when k is at least r
 
