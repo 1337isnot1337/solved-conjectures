@@ -78,4 +78,4 @@ For the original range $`k^\delta\le r\le k^{1-\delta}`$ and $`L=Cr`$ of the [sh
 
 The two conditions count omissions and choices without recording their locations. In the actual graph it is necessary for a shadow's chosen color to miss **that specific test**. Exploiting locations could give a different sufficient condition. Another possibility is a base on which private colorings are unavailable and which does not map to a minimum graph.
 
-[Sources and checks](AUDIT.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1368)
+[Recoloring options in every optimal coloring](PROFILE.md) · [Finite checks](check_profile.py) · [Sources and checks](AUDIT.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1368)
