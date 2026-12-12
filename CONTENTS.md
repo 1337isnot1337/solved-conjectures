@@ -143,6 +143,12 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 | --- | --- | --- | --- |
 | [Parashar’s regular constituent conjecture](results/parashar-gln-regular-principal-series/) | For every $`n\ge2`$, every $`\ell\ge2`$, every finite commutative local principal ideal ring $`\mathcal{O}_\ell`$, and every torus character $`\chi`$, the principal series representation $`\mathop{\mathrm{Ind}}_B^{\mathrm{GL}_n(\mathcal{O}_\ell)}(\chi)`$ contains a unique irreducible regular constituent, with multiplicity one and an explicit closed-form dimension. | ⬜ Not formalized | [Proof](results/parashar-gln-regular-principal-series/PROOF.md) · [Independent review and prior art](results/parashar-gln-regular-principal-series/REVIEW.md) · [Exact verifier](results/parashar-gln-regular-principal-series/verify.py) |
 
+## Arithmetic progressions in uniform sets
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Ruzsa’s question on progressions in uniform sets](results/ruzsa-uniform-progressions/) | A subpolynomial coloring avoids two repeated pairs in any bounded progression. Uniform sets have pattern densities below every fixed power of the density for each fixed finite family of integer patterns of common length at least four. | Not formalized | [Coloring](results/ruzsa-uniform-progressions/coloring.md) · [Density proof](results/ruzsa-uniform-progressions/density.md) · [Audit](results/ruzsa-uniform-progressions/audit.md) · [Sources](results/ruzsa-uniform-progressions/sources.md) · [Earlier sixth-power bound](results/ruzsa-uniform-progressions/proof.md) |
+
 ## Dense color-critical graphs
 
 | Result | Scope | Lean status | Evidence |
