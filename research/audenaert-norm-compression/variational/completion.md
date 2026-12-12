@@ -3,7 +3,7 @@
 [Interpolation lemma](kernels.md) · [Application](interval.md) · [Source and checks](interval-audit.md)
 
 All matrices are finite dimensional and complex. Use unnormalized
-traces and Schatten norms. Let $q=2r$ with $`2\le r<\infty`$, and
+traces and Schatten norms. Let $q=2r$ with $`1<r<\infty`$, and
 let $`\lambda\ge0`$. Fix a square matrix $C$. For positive
 semidefinite $P,Q$ of the same size put
 ```math
@@ -156,7 +156,10 @@ These replacements can only increase the quadratic form at this
 $i,j$. Indeed the change after division is the block kernel with
 $K_r$ on the two diagonal blocks and $`\sqrt{x}K_{r-1}`$ on the
 two off-diagonal blocks, since $`F_r(x)=x^{r-1}+F_{r-1}(x)`$.
-This kernel is positive semidefinite by (1) of the lemma. The
+This kernel is positive semidefinite by (1) of the [first lemma](kernels.md) for
+$r\ge2$ and by both signs in the [mixed lemma](mixed.md) for
+$`1<r<2`$. Indeed sums and differences diagonalize the two-by-two
+block index on the union of the node lists. The
 statement extends to zero $a_i$ or $a_j$ by continuity **after**
 multiplying back by $a_j^r$. The single-side replacements are
 linear combinations of $a_i^r,a_j^r$ and the mixed replacements

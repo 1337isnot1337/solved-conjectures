@@ -27,7 +27,7 @@ the assertion they certify. Earlier results also include the
 and [local tensor stability](https://doi.org/10.5281/zenodo.24860975).
 
 Our additional input is joint concavity of the penalized corner
-minimum for $`q\ge4`$. The two interpolation terms that cancel
+minimum for $`q>2`$. The two interpolation terms that cancel
 by stationarity are essential to the argument. We use
 [Epstein's concavity theorem, in the form recalled by Hiai](https://arxiv.org/pdf/1210.7524v2#page=2)
 on each of two marginal paths. [Fang's Theorem 3](https://arxiv.org/pdf/2609.14621v2#page=5)
@@ -93,6 +93,42 @@ evaluation points. It verifies the mixed interpolation formula,
 the reciprocal identity, and positivity of 147 rational kernel
 matrices by symmetric elimination, including zero pivots.
 These finite diagnostics play no role in the proof.
+
+## Extension through the rest of the dual range
+
+The [mixed interpolation lemma](mixed.md) and its
+[pointwise estimate](majorant.md) extend the completion argument
+to $`2<q<4`$. It now proves a [signed comparison](signed.md) for
+all $`1<p<2`$, including the negative-gradient case of every
+two-by-two table. For two columns, the full lower problem at $p$
+is equivalent to the full upper problem at $`q=p/(p-1)`$.
+This does not reduce every larger table to two columns above
+$`p=3/2`$. With several columns the proof handles precisely the
+pattern in (1) of the signed comparison.
+
+For this extension I refreshed the searches on 12 December with
+the original identifier, author, two-row norm compression,
+triangular blocks, Schatten completion, mixed derivatives,
+three halves and concavity. I checked the matching branch files,
+GitHub issue and repository hits, indexed web results, arXiv,
+Crossref, Semantic Scholar citations, DataCite, Palomar, Hexagon
+and the sources above. I found the same interval and special cases.
+Ma's Appendix A treats nonpositive entries in the interval ending
+at three halves. No proof of the all-exponent signed statement or
+general completion theorem was located. The access limits and
+bounded scope of the earlier search apply.
+
+I checked the two one-sided boundary values, the sign and
+normalization of the double difference, the endpoint of the
+concavity argument for each sign of $u$, and the zero-penalty
+and prescribed-zero cases in the dual pairing.
+Run `python3 -I -O -B check_mixed.py` with the standard library
+alongside the preceding check. This [extension check](check_mixed.py)
+uses five rational exponents strictly between one and two for $r$,
+both signs and five evaluation points, giving 50 kernel matrices.
+It also compares the complex interpolation line with the real
+jump formula and the hyperbolic normalization on 216 exact
+substitutions. The tests do not supply the integral estimate.
 
 Written by OpenAI Codex in Cinna Davis's project. Author self-check,
 without independent mathematical review, external refereeing or

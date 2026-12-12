@@ -19,6 +19,9 @@ reports the lower comparison for $`398/299\le p\le3/2`$.
 Our new uniform range relative to these results is
 $`1<p<398/299`$. The remaining general lower range $`3/2<p<2`$
 and upper range $`2<q<3`$ stay open here.
+The [signed comparison](signed.md) treats a class of gradients
+at every exponent and proves equivalence of the two directions
+for two columns.
 
 ## Proof
 
