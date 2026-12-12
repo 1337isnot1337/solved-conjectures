@@ -34,3 +34,5 @@ The [full-size clique proof](PREBOOKED-FULL-CLIQUES.md) has a direct written aud
 ## Clique-to-core attachments
 
 The [diffuse attachment theorem](PREBOOKED-DIFFUSE-ATTACHMENTS.md) was directly checked for the weighted sample bound, the two canonical endpoint loads, and the growing-degree equality examples. Its [marked-slot extension](PREBOOKED-HEAVY-CORE-SLOTS.md) was checked for the order of booking and forced-reserve selection, the changed hypergeometric mean, the complete buffer conflict count, and the linear-star examples. See the [pinned research record](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7660138159). No independent review, Lean, priority claim, or unrestricted resolution.
+
+For the [safe-half proof](PREBOOKED-SPLIT-CORE.md), the written audit checked the marked row count, rounded block sizes, probability multipliers, and equality example outside the earlier capacity tests. Review remains direct and non-independent.
