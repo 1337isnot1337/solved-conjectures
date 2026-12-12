@@ -36,17 +36,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Check transport and divisor identities for primitive density peaks
-        run: |
-          python3 results/erdos-primitive-sequence/check_transport.py
-          python3 results/erdos-primitive-sequence/check_divisors.py
-          python3 results/erdos-primitive-sequence/check_intervals.py
-      - name: Check the missing-prime sieve for Erdős 1200
-        run: python3 results/erdos-ruzsa-prime-covers/check_missing.py
-      - name: Check trace and separator counts for the Holroyd–Talbot partial results
-        run: |
-          python3 results/holroyd-talbot/check_double_partitions.py
-          python3 results/holroyd-talbot/check_clique_trees.py
+      - name: Check Davies–Kang occupancy and squared vacancy identities
+        run: python3 -I -B results/davies-kang-occupancy/check.py
       - name: Check correspondence packing probabilities and multiplier tails
         run: python3 results/triangle-free-correspondence-packing/check.py
       - name: Check clique-free packing triangle and adjustment estimates
@@ -58,6 +49,17 @@ jobs:
           "$RUNNER_TEMP/positive-five"
           clang++ -std=c++20 -O3 -Wall -Wextra -Werror -fsanitize=undefined -fsanitize-trap=undefined crosscheck.cpp -o "$RUNNER_TEMP/positive-five-crosscheck"
           "$RUNNER_TEMP/positive-five-crosscheck"
+      - name: Check transport and divisor identities for primitive density peaks
+        run: |
+          python3 results/erdos-primitive-sequence/check_transport.py
+          python3 results/erdos-primitive-sequence/check_divisors.py
+          python3 results/erdos-primitive-sequence/check_intervals.py
+      - name: Check the missing-prime sieve for Erdős 1200
+        run: python3 results/erdos-ruzsa-prime-covers/check_missing.py
+      - name: Check trace and separator counts for the Holroyd–Talbot partial results
+        run: |
+          python3 results/holroyd-talbot/check_double_partitions.py
+          python3 results/holroyd-talbot/check_clique_trees.py
       - name: Check Plagne's exact-order bound for additive bases
         run: python3 results/plagne-exact-order/verify.py
       - name: Check the matching and path estimates for the linear chord question
@@ -127,6 +129,8 @@ jobs:
           python3 -I -B results/proper-conflict-free-coloring/check.py
           python3 -I -B results/proper-conflict-free-coloring/check_lists.py
           python3 -I -B results/proper-conflict-free-coloring/random/check.py
+      - name: Check Poisson correlation and bounded gap identities
+        run: python3 results/poisson-correlations-bounded-gaps/check.py
       - name: Check the grid colorings for Erdos problem 917
         run: python3 results/erdos-917-critical-graphs/verify.py
       - name: Check AFKK random induced subgraphs
@@ -395,6 +399,12 @@ jobs:
           python3 results/kitaev-word-representation/check_independent.py
           python3 results/kitaev-word-representation/check_last.py
           python3 results/kitaev-word-representation/check_slots.py
+          python3 results/kitaev-word-representation/check_fractional.py
+          python3 results/kitaev-word-representation/check_open.py
+          python3 results/kitaev-word-representation/check_tree.py
+          python3 results/kitaev-word-representation/check_forest.py
+          python3 results/kitaev-word-representation/check_splice.py
+          python3 results/kitaev-word-representation/check_components.py
 
       - name: Check path-perfect crossing detours and final color partitions
         run: python3 -I -O -B results/cameron-clow-path-perfect-cut/verify.py
@@ -761,7 +771,6 @@ jobs:
       - name: Check finite cases from the November 26 group
         run: |
           python3 results/erdos-block-size-multiplicity/check_field.py
-          python3 results/erdos-hajnal-set-mapping/check.py
           python3 results/erdos-hajnal-szemeredi-independence/check_trees.py
           python3 results/erdos-hajnal-szemeredi-independence/check_repetitions.py
           python3 results/erdos-hammer-838/check_binary.py
@@ -782,6 +791,8 @@ jobs:
           python3 -I -B results/dobbertin-exclude-multiplicities/check.py
       - name: Check the inverse APN switching spaces
         run: python3 -I -B results/inverse-apn-switching/check.py
+      - name: Check the ball comparison for Chen's diameter conjecture
+        run: python3 results/chen-diameter-conjecture/check.py
       - name: Check the Steiner triple system sail counts
         run: python3 results/steiner-triple-system-sail/verify.py
       - name: Check finite-field blocking pencils
@@ -900,6 +911,8 @@ jobs:
           python results/kovalev-hardy-duality/review_constants.py
       - name: Check Pereira-Plosker boundary examples and catalyst rounding
         run: python3 results/pereira-plosker-trumping/check.py
+      - name: Check constants separating the two Rivero tail ratios
+        run: python3 results/rivero-tail-equivalence/check.py
       - name: Certify Roos-Seiringer positivity on the full compact interval
         run: python results/roos-seiringer-kernel/verify.py
       - name: Check Novelli–Thibon first moments and hook coefficients
@@ -1057,6 +1070,8 @@ jobs:
           python results/lonely-runner-two-insertions/two_additions.py
           python results/erdos-gyarfas-abelian-covers/verify.py
           python results/erdos-gyarfas-abelian-covers/sharpness.py
+      - name: Check the cover-graph word representation bound
+        run: python results/kitaev-word-representation/check_covers.py
       - name: Check conditional lonely-runner examples
         run: python3 results/loneliness-on-a-hyperplane/verify.py
       - name: Check integer cutoffs and distinct sums for Erdos and Graham
