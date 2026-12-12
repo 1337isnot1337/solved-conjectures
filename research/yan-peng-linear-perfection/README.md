@@ -1,8 +1,12 @@
-# Lagrangian perfection for linear hypergraphs
+# Yan–Peng Lagrangian perfection for linear hypergraphs
 
-**Transversal lemma for linear constraints, research candidate.** The [conditional-pair argument](PAIR.md) seeks the matching input for general uniformity. It treats lists of possible assignments with fixed slack and small conditional probabilities on pairs, even if fixing more assignments nearly forces a violation. The passage from an arbitrary spare host with a positive minimum pair degree to such lists is a separate step.
+**Full written candidate for Conjecture 1.5(1).** For every fixed uniformity at least three and all sufficiently large orders, the normalized Lagrangian density of each linear system equals that of the clique on one fewer vertex. This also gives the ordinary Turán density of every sufficiently large Steiner system with one block through each pair.
 
-**Exact triple case, research candidate.** The [new argument](EXACT.md) gives the exact density for every sufficiently large linear triple system, including the exact ordinary Turán density for Steiner triple systems. It reduces the full conjecture to a robust embedding theorem in each uniformity. The triple input is [available](ROBUST.md). The higher-uniformity input remains open here. [Source and self-audit](EXACT-AUDIT.md).
+Start with the [theorem and proof](GENERAL.md) and [audit](GENERAL-AUDIT.md). The new [transversal lemma](PAIR.md) and [embedding with spare vertices](SPARE.md) provide the missing hypothesis of the [all-uniformity reduction](EXACT.md#reduction-in-all-uniformities). The earlier triple case and quadratic range are stages of this result. The separate disjoint-union question, Conjecture 1.5(2), is outside this claim.
+
+This is an author-checked research candidate. There is no independent review, external refereeing or Lean verification. The [issue](https://github.com/1337isnot1337/solved-conjectures/issues/1648) tracks publication.
+
+## Earlier stages
 
 **Exact bound for a restricted range.** For each fixed $`r\ge3`$ there is $`c_r>0`$ such that every sufficiently large linear $`r`$-graph on $`t`$ vertices with at most $`c_r t^2`$ edges is Lagrangian-perfect. The same holds if each pair is in at most $`k`$ edges, with the constant also allowed to depend on the fixed integer $`k`$.
 
@@ -14,4 +18,4 @@
 
 The [earlier sparse theorem](../yan-peng-sparse-perfection/PROOF.md) handles arbitrary overlap up to order $`t^{r/(r-1)}`$ edges, which is best possible without further assumptions. Here we reach quadratic size by using the disjointness of the edges around each vertex after removing that vertex. We control how exposed images can constrain future choices even if the maximum degree is large.
 
-The constant does not cover the full possible $`t(t-1)/(r(r-1))`$ edges of a linear pattern. The leading-term argument instead uses spare vertices and a fixed positive lower bound on pair completion probabilities. See the [exact triple candidate](EXACT.md) for the additional argument at the exact threshold. No independent review or Lean verification.
+That earlier constant does not cover the full possible $`t(t-1)/(r(r-1))`$ edges of a linear pattern. The leading-term argument instead uses spare vertices and a fixed positive lower bound on pair completion probabilities. The [exact reduction](EXACT.md) and [general embedding](SPARE.md) remove both restrictions. No independent review or Lean verification.

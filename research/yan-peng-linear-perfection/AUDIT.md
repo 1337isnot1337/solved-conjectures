@@ -1,5 +1,7 @@
 # Scope, source comparison and self-audit
 
+This page records an earlier stage. See the [full theorem](GENERAL.md) and [later audit](GENERAL-AUDIT.md) for the current scope.
+
 [Campaign](README.md) · [Quadratic bound](QUADRATIC.md) · [Arithmetic checks](quadratic_check.py)
 
 **12 December 2026 UTC.** This is a partial result toward [issue 1648](https://github.com/1337isnot1337/solved-conjectures/issues/1648), with a written proof and optional finite checks. No independent mathematical review, external refereeing or Lean verification.

@@ -2,7 +2,7 @@
 
 [Campaign](README.md) · [Cell argument](CELLS.md) · [Sampling](ROUNDING.md) · [Selection](SELECTION.md) · [Spanning lemma](NEAR.md) · [Audit](EXACT-AUDIT.md)
 
-**Research candidate for the full triple case of [Yan and Peng, Conjecture 1.5(1)](https://arxiv.org/pdf/1810.13077v1#page=4).** The reduction below works for every fixed uniformity. Its spare-vertex input is proved here for triples, via the [earlier robust theorem](ROBUST.md). This does not yet assert the conjecture for every uniformity. No Lean verification.
+**The earlier triple case of [Yan and Peng, Conjecture 1.5(1)](https://arxiv.org/pdf/1810.13077v1#page=4).** The reduction below works for every fixed uniformity. Its spare-vertex input is proved here for triples, via the [earlier robust theorem](ROBUST.md). The [all-uniformity proof](GENERAL.md) now supplies the remaining input through the [new embedding theorem](SPARE.md). No Lean verification.
 
 ## Target
 
