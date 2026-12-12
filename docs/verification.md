@@ -4,6 +4,10 @@ New to the repository? Complete the [setup and local smoke tests](setup.md) firs
 Run the result-specific commands below from the repository root; their additional
 dependencies and proof scope are separate from the site checks.
 
+## Unrestricted fast Johnson–Lindenstrauss embeddings
+
+Run `python3 -I -O -B results/fast-johnson-lindenstrauss/check.py` for exact checks of the numerical inequalities, exponent changes and the recombination and energy of two small circuit decompositions. The [audit](../results/fast-johnson-lindenstrauss/audit.md) separates these tests from the [uniform submatrix estimate](../results/fast-johnson-lindenstrauss/power.md) and the [probability proof](../results/fast-johnson-lindenstrauss/embedding.md).
+
 ## Duke–Erdős–Rödl’s strong six-cycle problem
 
 Run `python3 results/erdos-584-strong-c6/check.py` to verify the polynomial dimension inequalities and small examples for the row constraint, the signed-digit construction and character orthogonality. The [proof](../results/erdos-584-strong-c6/proof.md) is self-contained on the asymptotic estimates. See the [test scope and self-audit](../results/erdos-584-strong-c6/audit.md).

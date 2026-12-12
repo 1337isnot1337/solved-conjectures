@@ -192,6 +192,12 @@ Earlier sources established the exceptional orders. These companion theorems are
 | --- | --- | --- | --- |
 | [de Joannis de Verclos’s projective rigidity conjecture](results/de-verclos-projective-rigidity/) | A line-null planar probability measure whose support has Hausdorff dimension greater than one is determined up to projectivity by its finite order-type laws. [Adam Benazouz contributed the full proof](https://github.com/1337isnot1337/solved-conjectures/pull/960), building on Cinna Davis’s secant and incidence lemmas. The sampling measure itself need not have Hausdorff dimension greater than one. | Not formalized | [Proof](results/de-verclos-projective-rigidity/PROOF.md) · [Review](results/de-verclos-projective-rigidity/AUDIT.md) · [Issue #853](https://github.com/1337isnot1337/solved-conjectures/issues/853) |
 
+## Randomized dimension reduction
+
+| Problem | Result | Formalization | Evidence |
+| --- | --- | --- | --- |
+| [Unrestricted fast Johnson–Lindenstrauss embeddings](results/fast-johnson-lindenstrauss/) | For any prescribed $`n`$ points in $`\mathbb R^d`$ and $`0\lt\varepsilon\lt1`$, a random linear map preserves all squared distances within relative error $`\varepsilon`$ with probability at least $`5/6`$. The output dimension is $`k=O(\min(d,\varepsilon^{-2}\log n))`$ and the cost per vector is $`O(d\log(2k))`$. This also gives restricted isometry for all sparsities. | ⬜ Not formalized | [Orthogonal circuit](results/fast-johnson-lindenstrauss/power.md) · [Embedding proof](results/fast-johnson-lindenstrauss/embedding.md) · [Audit](results/fast-johnson-lindenstrauss/audit.md) · [Exact checks](results/fast-johnson-lindenstrauss/check.py) |
+
 ## Information complexity of learning
 
 | Problem | Result | Formalization | Evidence |

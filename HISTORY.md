@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Fast Johnson–Lindenstrauss embeddings
+
+[The construction](results/fast-johnson-lindenstrauss/) gives the standard $`O(\varepsilon^{-2}\log n)`$ output dimension with $`O(d\log(2k))`$ arithmetic operations per input vector, for output dimension $`k`$ and unrestricted parameters. The [source and proof audit](results/fast-johnson-lindenstrauss/audit.md) distinguishes this general time question from bounds for particular walks and records the finite checks. The restricted isometry consequence belongs to the same result. No independent review or Lean verification.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
