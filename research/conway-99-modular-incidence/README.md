@@ -4,8 +4,10 @@
 
 **Research result, 12 December 2026.** Suppose a simple graph with parameters $`(99,14,1,2)`$ exists. Let $`A`$ be its adjacency matrix and $`B`$ its point-by-triangle incidence matrix. Define $`L=\ker B^\mathsf{T}`$ over the field of three elements, with $`\ell=\dim L`$. Thus each triangle is either monochromatic or has all three colors for each labeling in $`L`$.
 
-* The code $`L`$ is totally isotropic. At every vertex the subcode zero on its closed neighborhood has dimension at most three. Consequently $`1\le\ell\le11`$ and the ternary rank of $`B`$ is at least 88.
+* The code $`L`$ is totally isotropic. At every vertex the subcode zero on its closed neighborhood has dimension at most three. The argument here gives $`1\le\ell\le11`$ and the ternary rank of $`B`$ is at least 88.
 * For the triangle intersection graph with adjacency $`K=B^\mathsf{T}B-3I`$, the ternary rank of $`K-K^2`$ is exactly $`45-2\ell`$. In particular it is odd and at least 23.
+
+The [character argument](FOURIER.md) improves these bounds to $`\ell\le10`$, incidence rank at least **89** and centered rank at least **25**. The [integer certificate](check_fourier.py) checks the finite optimization.
 
 This removes low ranks in the [centered code formulation](https://github.com/YesterdaysLemon/conway-99-research/tree/85e705cc6c2a14d123120c93a847e30aaab1789e/attempts/wave171-pq-centered-code). It does not eliminate the high ranks. The constants alone would give $`\ell=1`$ and rank 43. No automorphism or absence of prisms is assumed.
 
