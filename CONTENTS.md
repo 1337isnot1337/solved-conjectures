@@ -140,6 +140,12 @@ If deleting an edge leaves components of orders $`g\ge h`$, replacing it by a pa
 
 For an internal tree of any topology, separated sums of exterior arm orders identify the internal splits once the decorated arms are recovered. This gives density-one results for independent exterior orders in explicit intervals. [Theorem](docs/research-results/stanley-tree-subdivisions/ARBITRARY-CORE.md) · [Review](docs/research-results/stanley-tree-subdivisions/ARBITRARY-CORE-REVIEW.md)
 
+## Hard-core occupancy and the degree sequence
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Davies–Kang occupancy conjecture](results/davies-kang-occupancy/) | Conjecture A for every finite simple graph and positive common activity. The expected size of a hard-core independent set is at least the sum of the corresponding clique occupancies at the individual degrees. Equality characterizes disjoint unions of cliques. | ⬜ Not formalized | [Proof](results/davies-kang-occupancy/PROOF.md) · [Comparison of squares](results/davies-kang-occupancy/SQUARES.md) · [Scalar estimate](results/davies-kang-occupancy/SCALAR.md) · [Sources and audit](results/davies-kang-occupancy/AUDIT.md) · [Checks](results/davies-kang-occupancy/check.py) |
+
 ## Correspondence packing
 
 | Result | Scope | Lean status | Evidence |

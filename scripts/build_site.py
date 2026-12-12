@@ -173,6 +173,7 @@ SOURCE_TITLES = {
     "docs/formalization.md": "Lean formalization guide",
 }
 STATUS_LABEL_SLUGS = {
+    "Davies–Kang occupancy conjecture": "davies-kang-occupancy",
     "Triangle-free correspondence packing conjecture": "triangle-free-correspondence-packing",
     "Clique-free correspondence packing conjecture": "clique-free-correspondence-packing",
     "Burr–Erdős–Graham–Li conjecture on powers": "erdos-124-powers",

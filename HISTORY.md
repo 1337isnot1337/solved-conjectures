@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Sharp occupancy at every activity
+
+The [Davies–Kang argument](results/davies-kang-occupancy/) proves the proposed lower bound on the mean size of a hard-core independent set by reducing to an ordered bipartite graph and comparing squared vacancy probabilities. Equality holds exactly on unions of cliques. [Sources and author checks](results/davies-kang-occupancy/AUDIT.md)
+
 ## 12 December 2026 — Proofs, counterexamples and partial results
 
 The [December 12 research record](docs/history-2026-12-12.md) links the written arguments and checks. It includes the [fast Johnson–Lindenstrauss embedding](results/fast-johnson-lindenstrauss/), the [triangle-free correspondence packing theorem](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/). The [partial results](CONTENTS.md#partial-results-on-open-problems) retain their open cases.
