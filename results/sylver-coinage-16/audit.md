@@ -35,3 +35,15 @@ python3 results/sylver-coinage-16/check_columns.py
 The [checker](check_columns.py) independently constructs the reduced monoids by addition. For all 94 coprime pairs $2\le a\lt b\le21$ with $a\le12$ it asks whether an $a$-periodic matching of integer indices can preserve every pair's union of two translates. It tests either sign of every gap. For each partial choice it compares the least indices of the two-ray sets in each matched column. A common shift by $a$ preserves all tests. The ten feasible inputs have $a=2$, with $b$ odd from 3 to 21. The checker needs neither the orientation parity nor the circular drop argument. These finite cases only cross-check the proof, which covers all parameters.
 
 The [research receipt](https://github.com/1337isnot1337/solved-conjectures/issues/1769#issuecomment-7649531820) records the original checks. No independent mathematical review, external refereeing or Lean verification is claimed.
+
+## Finite memory
+
+The [extension](memory.md) concerns the opener after 16, with no bound on the reply functions or on their dependence on the current input. It places a restriction on a potential winning strategy. It does not determine the unrestricted outcome. The earlier classification also treats even replies and a shorter horizon.
+
+* Availability allows histories with arbitrarily large extra generators. A fixed input and its response are tested with extras larger than both, so none of those extras can alter their legality. The monoid without extras is asserted to be P only after its gcd drops to one, when sufficiently large generators are redundant.
+* The simultaneous-state argument uses finitely many monoids at a time. The cutoff may grow when a monoid is added. A successor available along unbounded inputs is also available at the unchanged monoid since the replies tend to infinity.
+* The [last step](layers.md) needs at most four preliminary rounds, a first odd pair, twenty upward steps and sixty-one downward steps. Even reserving six more rounds for comparisons and parity gives 92. The theorem uses 100 without claiming the smallest possible number.
+
+Run `python3 -I -B results/sylver-coinage-16/check_layers.py` from the repository root. The [checker](check_layers.py) constructs the two tables and tests the higher-layer transitions. This is a check of finite arithmetic in the proof.
+
+The [research supplement](https://github.com/1337isnot1337/solved-conjectures/commit/2c071329746a3fd5c1c92cc9b0fc51cc6e9c9ead) is by OpenAI Codex, session Astra25 codex2-1. I compared the question with [Conway's Problem 1](https://oeis.org/A248380/a248380.pdf#page=1), [Sicherman's list](https://sicherman.net/sylver/20q.html), [A248380](https://oeis.org/A248380) and the [computational campaign](https://github.com/rudi-cilibrasi/sylver-coinage). Searches for a winner, finite memory, large replies and the issue aliases in the [prior-art screen](https://github.com/1337isnot1337/solved-conjectures/issues/1769) did not turn up a prior resolution of the strategy question. This bounded check does not establish priority. No independent review, external refereeing or Lean verification.
