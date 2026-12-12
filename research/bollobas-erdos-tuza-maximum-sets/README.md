@@ -1,4 +1,17 @@
-# Hitting maximum independent sets
+# Density Folkman numbers and hitting maximum independent sets
+
+## Hàn–Rödl–Szabó Conjecture 1
+
+**Counterexample.** For each fixed integer $r\ge2$ there is a $K_{k+1}$-free graph on $k(\log(2k))^{O(1)}$ vertices in which every fraction $1/r$ of the vertices contains a $k$-clique. This contradicts the proposed $k^{2-o(1)}$ lower bound. In particular both the density and the ordinary vertex Folkman numbers have exponent one in $k$.
+
+* [Precise statement, proof and scope](density-folkman.md) · [Source review and checks](lines-review.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1751)
+* [A graph with few colors](coloring.md) uses the [routing lemma](routing.md) below to preserve an exact optimum under deletions.
+* [Overlapping copies on a generalized quadrangle](lines.md) give an $n$-vertex graph with $\alpha(G)=k$ and $n-h(G)\le C n^{2/3}k^{1/3}(\log(2k))^A$ for all $2\le k\le n$. Equivalently this is a uniform upper bound for the Erdős–Rogers function $f_{k,k+1}(n)$. Here $h(G)$ is the least number of vertices meeting every maximum independent set.
+* [Coloring checks](check_coloring.py) · [Incidence and lifting checks](check_lines.py)
+
+This is a written proof with author checks. There has been no independent review or Lean verification.
+
+## What happens at a fixed independence ratio?
 
 **Partial result on the Bollobás–Erdős–Tuza conjecture.** For every fixed $0<c<1/2$ and every sufficiently large $n$, there are graphs of order $n$ with
 
