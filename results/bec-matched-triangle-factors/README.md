@@ -13,3 +13,7 @@
 - [Sources, priority, and verification scope](AUDIT.md)
 
 Direct written self-audit. No independent review or Lean formalization.
+
+## Hard placement-list complexity
+
+[Proofs and scope](CYCLE-LIST-COMPLEXITY.md). For two matchings, the hard-list problem is polynomial-time solvable with four-vertex blue list components and NP-complete with a six-vertex cap on both sides. This does not resolve unrestricted BEC.
