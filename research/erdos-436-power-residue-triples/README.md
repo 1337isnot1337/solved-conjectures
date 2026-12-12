@@ -1,5 +1,11 @@
 # Lehmer–Lehmer's consecutive power residue triples problem
 
+## December 2026 update
+
+**Partial result under author review.** For fixed odd prime exponent k, the [exceptional-prime density bound](dec-density.md) gives an exponent arbitrarily close to one in every fixed reduced progression. The proof uses a [finite-distance criterion for logarithmic correlations](dec-entropy.md). The same criterion gives an [ordinary-average theorem at almost all scales](dec-scales.md) for products at infinite distance from all fixed twisted characters. The full uniform triple problem remains open. See [issue #1144](https://github.com/1337isnot1337/solved-conjectures/issues/1144) for the claim and audit in progress. No independent mathematical review or formal verification.
+
+## November 2026 note
+
 **Status: partial result.** The question (is $\Lambda(k,3)$ finite for every odd $k$?) is not resolved, not
 even for $k=5$. What is proved: (1) the standard reduction $`\Lambda(k,3)=\sup_f r(f)`$ over completely
 multiplicative $`f:\mathbb N\to\mu_k`$, where $r(f)$ is the first $n$ with $f(n)=f(n+1)=f(n+2)=1$;
