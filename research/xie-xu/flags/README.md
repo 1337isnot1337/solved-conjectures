@@ -14,4 +14,6 @@ This uses only $n+1$ in the binomial normalization regardless of the number of m
 
 The class has unbounded rank and includes systems outside both the two-matroid intersection theorem and the conditional antipodal-pairs criterion. The [examples](audit.md#examples-separating-the-statements) also explain why the proof leaves the unrestricted question open.
 
-Written proof with author checks. The supplementary calculations use integer arithmetic. No independent mathematical review, external refereeing or Lean verification.
+The [common comparison criterion](proof.md#what-would-suffice-for-the-whole-conjecture) works in both directions for arbitrary deletions and links. Finding the comparison from additive augmentation alone is the open step.
+
+Written proof with author checks. The supplementary calculations use integer arithmetic. No Lean formalization, independent mathematical review or external refereeing.
