@@ -27,6 +27,8 @@ Both inequalities are strict unless $`A=J`$. Indeed $`\mathrm{per}(A^2)`$ is the
 
 For instance $`A=3J/4+P/4`$ for a permutation matrix $`P`$ has $`\|A-J\|_F=\sqrt{n-1}/4`$. Thus the theorem reaches unbounded Frobenius distance. See the [comparison with earlier results and checks](AUDIT.md).
 
+The complementary [diagonal dominance theorem](dominant/README.md) covers matrices admitting a permutation of entries at least one half, with no spectral gap assumption.
+
 ## A Gram upper bound
 
 We prove the following estimate. Let $`T`$ be a real symmetric positive semidefinite matrix with $`T\mathbf1=0`$ and $`T\preceq q I`$, where throughout $`q=1/16`$. Put $`R=\mathrm{tr}(T)`$. For $`R\gt0`$,
