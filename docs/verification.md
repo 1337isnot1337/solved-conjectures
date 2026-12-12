@@ -95,6 +95,8 @@ Run `python3 results/shiu-harmonic-denominators/check_example.py` to reproduce S
 
 Read the [growing-sample proof](../results/erdos-644-two-point-transversals/PROOF.md) and [scope and source comparison](../results/erdos-644-two-point-transversals/AUDIT.md). Run `python3 -I -B results/erdos-644-two-point-transversals/check_large_sample.py` for finite tests of the array, incidence descent and sampling inequalities. The asymptotic argument is a written proof.
 
+For the [fixed-seven theorem](../results/erdos-644-two-point-transversals/fixed-seven/README.md), run `python3 -I -B results/erdos-644-two-point-transversals/fixed-seven/check.py` to check the slot patterns, local pricing inequalities and finite switches between tied deletion choices. [Scope and audit](../results/erdos-644-two-point-transversals/fixed-seven/audit.md)
+
 ## Erdős essential-component conjecture
 
 Run `python3 -I -O -B results/erdos-1146-expansion/check.py` to check the rational records, digit positions, cube sections, primitive vectors, products of absolute values and interval endpoints for bases with common prime factors. The [proofs](../results/erdos-1146-expansion/) are analytic. The tests cover finite examples and do not verify the ineffective uniform estimate.
