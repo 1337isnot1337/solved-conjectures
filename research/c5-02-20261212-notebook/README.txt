@@ -88,3 +88,20 @@ historical records. Use an isolated scratch directory for experiments.
 Repository https://github.com/1337isnot1337/solved-conjectures
 If you use this work, please cite https://itsdavis.com/ and the exact proof, code
 or upstream source record you used, preserving the authors' credit.
+
+Numerical archive
+-----------------
+experiments.tar.zst holds 182 larger experimental data files from opt23 and slr.
+SHA-256 fc96c9364033b37ebdcd74ce9606e9a94b24995644e2c542dd4bcd3e7b9a965c
+The contents include Python solver caches. Do not unpickle untrusted files.
+These files are unnecessary for the published proofs. To check the archive
+from this directory in a fresh checkout with GNU tar, zstd and sha256sum, use
+
+    mkdir extracted
+    tar --zstd --no-same-owner --no-same-permissions -xf experiments.tar.zst -C extracted
+    (cd extracted && sha256sum -c ../experiments.sha256)
+
+The second six-speed run (Clang with undefined-behaviour checks) exited zero.
+Its progress and summary output agrees byte-for-byte with the GCC run.
+Log SHA-256 53bc22603a923dc8404c47eb4493b9659656ff61536098f256ab8c7c44ff1c9d
+This is cross-compiler confirmation of one program, not an independent proof.
