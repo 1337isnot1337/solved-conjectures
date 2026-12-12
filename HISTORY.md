@@ -6,7 +6,7 @@
 
 ## 12 December 2026 — Proofs, counterexamples and partial results
 
-The [December 12 research record](docs/history-2026-12-12.md) links the written arguments and checks. It includes the [fast Johnson–Lindenstrauss embedding](results/fast-johnson-lindenstrauss/), the [triangle-free correspondence packing theorem](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/). The [partial results](CONTENTS.md#partial-results-on-open-problems) retain their open cases.
+The [December 12 research record](docs/history-2026-12-12.md) includes the Chen diameter supplement, [two results on exponential functionals](docs/history-2026-12-12.md#exponential-functionals), the [fast Johnson–Lindenstrauss embedding](results/fast-johnson-lindenstrauss/), [hard-core occupancy](results/davies-kang-occupancy/), [triangle-free packing](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/). See also [partial results](CONTENTS.md#partial-results-on-open-problems).
 
 ## 12 December 2026 — Tree chromatic Ramsey numbers
 
@@ -16,10 +16,10 @@ The [uniform bound](results/gyarfas-tree-ramsey/) is linear in the number of edg
 
 The [overlap-one partial results](results/blitvic-kammoun-steingrimsson-overlap-one/) give Stieltjes moments from the first occurrence for all sufficiently long patterns with fixed endpoint gap. They also give quantitative log-convexity, positivity of increasing orders of Hankel minors for late shifts, and Stieltjes tails under an endpoint inequality. The unrestricted question remains open.
 
+## 12 December 2026 — Local transversals
 
-## 12 December 2026 — Linear error bounds for Erdős 616
+The [December record](docs/history-2026-12-12.md) also covers the three local transversal estimates.
 
-The [sharper proof](results/erdos-616-local-transversals/LINEAR-ERRORS.md) replaces $`10^{-28}`$ by $`10^{-8}`$ in the denominator of the upper bound. It controls every edge using two representatives and exploits a symmetry between three ways of splitting the same sets. The [checks](results/erdos-616-local-transversals/LINEAR-AUDIT.md) cover the constants and finite comparisons. The exact extremal function remains open.
 ## 12 December 2026 — A uniform gap of four between triangle Ramsey numbers
 
 The [four-cycle replacement](results/erdos-544-ramsey-gaps/) gives $`R(3,k+1)-R(3,k)\ge4`$ for all $`k\ge4`$, with equality at $`k=5`$. This partial result leaves the Erdős–Sós divergence problem open. The proof has author-side finite checks, no independent review and no Lean verification.
@@ -47,10 +47,6 @@ The [publication record for 11–12 December](docs/history-2026-12-11-12.md) lin
 ## 12 December 2026 — Schur positivity for border-strip tableaux
 
 The [all-degree argument](results/alexandersson-border-strip/) resolves [Alexandersson’s question](https://mathoverflow.net/questions/353150/schur-positive-expression-involving-border-strip-tableaux) and gives the optimal one-third lower bound for degrees at least three. The proof combines a singleton recurrence with signed generating functions and [four exact checks](results/alexandersson-border-strip/VERIFICATION.md). The [earlier asymptotic result](https://github.com/1337isnot1337/solved-conjectures/tree/60b371a4e1e9bff113cf0069a2afb682a510718f/research/alexandersson-border-strip) concerns this same question. There is no independent mathematical review or Lean verification.
-
-## 12 December 2026 — Two regimes for local transversals
-
-The [general theorem](results/erdos-local-transversals/GROWING.md) gives the sharp leading constant one for every fixed local transversal size when the sample size and predicted transversal number both grow. A [two-point bound](results/erdos-local-transversals/PROOF.md) also gives an explicit error estimate. These results extend the [earlier restricted models](docs/research-results/erdos-fon-der-flaass-kostochka-tuza/README.md). Both fixed-sample questions of Erdős 644 remain open. [General audit](results/erdos-local-transversals/GROWING-CHECKS.md) · [Two-point audit](results/erdos-local-transversals/AUDIT.md) The [growing-budget construction](results/erdos-local-transversals/PARTITIONS.md) uses a matching after adversarial deletion to strengthen the middle-range lower bound for the questions of Bucić, Korándi and Sudakov and of Bradač and Bucić. The exact order in that range remains open.
 
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
