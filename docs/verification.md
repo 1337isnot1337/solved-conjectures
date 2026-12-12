@@ -103,6 +103,10 @@ Read the [written proof](../results/erdos-23-vega/PROOF.md) and [independent mat
 
 Read the [written proof](../results/heinig-andrasfai-bipartification/PROOF.md) for the three sector cuts and the six-mass bound. The proof imports the published dense-tail theorem. No finite search is used. The [source and review record](../results/heinig-andrasfai-bipartification/REVIEW.md) identifies the exact assertion and its checks.
 
+## Transversals of maximum independent sets
+
+Run `python3 results/bollobas-erdos-tuza-maximum-sets/check.py` and `python3 results/bollobas-erdos-tuza-maximum-sets/check_graph.py` with Python 3.12. The first checks rational exponents and local graph rules. The second exhausts the maximum independent sets in a 52-vertex specialization and all five-vertex deletions. The [asymptotic proof](../results/bollobas-erdos-tuza-maximum-sets/iteration.md) is written. See the [scope and review](../results/bollobas-erdos-tuza-maximum-sets/audit.md) for the distinction between maximum and inclusion-maximal sets.
+
 ## Soukup’s complementary graph products
 
 Run `python3 results/soukup-complementary-graph-product/verify_components.py` to check the component description on all 65,536 labelled four-by-four bipartite relations. The [review](../results/soukup-complementary-graph-product/REVIEW.md) records the separate mathematical checks for the forcing and order arguments.

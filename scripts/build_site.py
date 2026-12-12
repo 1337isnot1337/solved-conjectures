@@ -117,6 +117,7 @@ PARTIAL_CATEGORIES = {
     "circular-index-upper-half-delta-2-mod-4": "Graph theory and discrete geometry",
     "circular-index-upper-half-delta-3-mod-4": "Graph theory and discrete geometry",
     "shifted-lonely-runner-counterexamples": "Lonely runners",
+    "bollobas-erdos-tuza-maximum-sets": "Graph theory and discrete geometry",
     "steinke-zakynthinou-agnostic-vc": "Information complexity of learning",
     "frankl-generator-families": "Combinatorics",
     "lonely-runner-two-insertions": "Lonely runners",

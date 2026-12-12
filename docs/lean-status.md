@@ -86,6 +86,10 @@ The mixed-hole stability criterion and the local $`A_{24}`$ expansion have writt
 
 The [packing cutoff construction](../results/blitvic-kammoun-steingrimsson-packing-cutoff/) and [four-cycle regularity obstructions](../results/erdos-85-four-cycle-threshold/) have written proofs and exact checks. No formalization is registered for either package.
 
+## Transversals of maximum independent sets
+
+The [partial lower bound](../results/bollobas-erdos-tuza-maximum-sets/) has a written proof and [finite checks](../results/bollobas-erdos-tuza-maximum-sets/audit.md). There is no Lean formalization or independent review of the new construction.
+
 ## Book domination roots and monophonic circulants
 
 Both [all-orders classifications](research-results/README.md#all-orders-graph-classifications) have written proofs and executable checks. Neither manuscript has a registered formalization.
