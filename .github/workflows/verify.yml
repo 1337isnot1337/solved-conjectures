@@ -263,6 +263,15 @@ jobs:
         run: |
           python3 results/erz-big-descent-schur/verify.py
           python3 results/erz-big-descent-schur/check_review.py
+      - name: Verify the Kursungoz generalized q-Bessel unimodality certificates
+        working-directory: results/kursungoz-generalized-q-bessel
+        run: |
+          python3 -m pip install python-flint==0.9.0
+          python3 check_algebra.py
+          python3 check_small.py
+          g++ -std=c++20 -O3 -ffp-contract=off -fno-fast-math -Wall -Wextra -pedantic fourier.cpp -o "$RUNNER_TEMP/kursungoz-fourier"
+          "$RUNNER_TEMP/kursungoz-fourier"
+          python3 check_moments.py
       - name: Reproduce the Claesson–Dukes–Steingrímsson stack-sorting count
         shell: pwsh
         run: ./results/claesson-dukes-steingrimsson-stack-sorting/verify.ps1

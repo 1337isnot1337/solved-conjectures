@@ -1,5 +1,15 @@
 # History
 
+## 12 December 2026 — Kurşungöz’s generalized q-Bessel unimodality conjecture
+
+The [proposed proof](results/kursungoz-generalized-q-bessel/) covers
+every cycle profile. It controls the slopes of all deletion branches
+and the curvature of their sum, with exact rational inequalities for
+small excess. The involution specialization gives the type A clause
+of Hart–Rowley 6.2(i). The [author audit](results/kursungoz-generalized-q-bessel/VERIFICATION.md)
+records the essential computations, earlier results and absence of
+independent review or Lean verification.
+
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
