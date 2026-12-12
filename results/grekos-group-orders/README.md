@@ -34,8 +34,14 @@ X_T(h,k-1)\le S_T(h,k)\le X_T(h,k-1)+h-1.
 * In unbounded exponent, at fixed $`k`$ the maximum grows like $`h^{k+1}`$ up to constants and the typical order like $`h^k`$. At fixed $`h`$ **both** grow like $`k^{h-1}`$. A [quotient counterexample](sets.md#the-quotient-lift-at-fixed-order) identifies the problem in the earlier fixed-order lower bound.
 * In [bounded exponent](bounded.md) the growth is logarithmic in $`k`$ at fixed $`h`$, with a sharp leading constant. In particular equality of the two functions holds for almost all deletion sizes at fixed order. This answers the [question about strict inequality before Theorem 10](https://ems.press/content/serial-article-files/37164?nt=1#page=9) in the negative in general.
 
+## Beyond translatability
+
+The [face criterion](faces.md) characterizes regular finite deletions in any infinite cancellative abelian monoid finitely generated modulo its units. It gives a uniform order bound, finiteness of all essential subsets in a basis and a bound on their number at each fixed size. These address the extension discussed on [page 8 of the same paper](https://ems.press/content/serial-article-files/37164?nt=1#page=8).
+
+The [boundary construction](boundary.md) gives a sharp distinction when the group of differences has unbounded exponent. For fixed deletion size $`k`$ as the order $`h`$ grows, the typical order is of smaller order than the maximum **exactly when the monoid is translatable**. In higher-dimensional positive orthants both grow like $`h^{k+1}`$ up to constants. The construction uses infinitely many intervals of increasing heights in one basis.
+
 ## Scope and verification
 
-The [source comparison and self-review](REVIEW.md) include finite checks of the [symmetric construction](check.py), [length inequalities](check_vector.py), [prime-field construction](check_sharp.py) and [finite-set estimates](check_sets.py). There is no independent review or Lean verification. The proofs do not depend on the computations. [Issue 1719](https://github.com/1337isnot1337/solved-conjectures/issues/1719) records the results.
+The [source comparison and self-review](REVIEW.md) include finite checks of the [symmetric construction](check.py), [length inequalities](check_vector.py), [prime-field construction](check_sharp.py), [finite-set estimates](check_sets.py) and [face bounds](check_faces.py). There is no independent review or Lean verification. The proofs do not depend on the computations. [Issue 1719](https://github.com/1337isnot1337/solved-conjectures/issues/1719) records the results.
 
 The exact group theorem concerns the typical order. Attainment after every deletion is asserted only under the hypotheses of the symmetric construction above. The [simultaneous orders three and four over the nonnegative integers](https://github.com/1337isnot1337/solved-conjectures/issues/1713) and the [one-sided exact formula at higher orders](https://github.com/1337isnot1337/solved-conjectures/issues/1620) are separate questions.
