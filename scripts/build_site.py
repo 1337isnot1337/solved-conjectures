@@ -111,6 +111,7 @@ UNRANKED_SUPPLEMENTS = {
 }
 SCOPE_LABELS = {"partial": "Partial result on an open problem", "supplement": "Unranked supplement"}
 PARTIAL_CATEGORIES = {
+    "sylver-coinage-16": "Solitaire and combinatorial games",
     "erdos-1146-expansion": "Number theory, packing and partitions",
     "erdos-36-minimum-overlap": "Number theory, packing and partitions",
     "circular-index-upper-half-remaining-deltas": "Graph theory and discrete geometry",
@@ -338,6 +339,7 @@ STATUS_LABEL_SLUGS = {
     "Circulants with circular chromatic index in the upper half": "circular-index-upper-half-circulants",
     "Graphs with circular chromatic index in the upper half for Δ ≡ 2 mod 4": "circular-index-upper-half-delta-2-mod-4",
     "Graphs with circular chromatic index in the upper half for Δ ≡ 3 mod 4": "circular-index-upper-half-delta-3-mod-4",
+    "Sylver Coinage after 16": "sylver-coinage-16",
     "L-solitaire": "l-solitaire-limit-shapes",
     "Three-player War": "spivey-multiplayer-war",
     "Pham denominator degree": "pham-denominator-degree",
