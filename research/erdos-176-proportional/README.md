@@ -1,26 +1,27 @@
-# Fixed minority fractions in Erdős's progression problem
+# Erdős 176 at every fixed positive proportion
 
-[Proof](PROOF.md) · [Sources and checks](CHECKS.md) · [Exact verifier](verify.py) · [Issue 1498](https://github.com/1337isnot1337/solved-conjectures/issues/1498) · [Erdős 176](https://www.erdosproblems.com/176)
+[Fixed-length proof](PAIRED-SCALES.md) · [One coloring for all lengths](ONE-COLORING.md) · [Sources and audit](AUDIT.md) · [Integer checks](check_scales.py) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1498)
 
-**Partial result.** For every sufficiently large $`k`$ there is a red-blue coloring of an interval of length $`\lfloor(7/2)^k\rfloor`$ in which **every** $`k`$-term arithmetic progression of positive step has more than $`k/200`$ terms of each color. More generally, the exponential base that can be achieved grows without bound as the prescribed minority fraction decreases to zero. Each fraction is fixed independently of $`k`$.
-
-## Precise rate
-
-Let $`N(k,ck)`$ be the least $`N`$ such that every signing of $`[N]`$ has a $`k`$-term progression of absolute sum at least $`ck`$. Write $`R(c)`$ for the lower limit of $`\log N(k,ck)/k`$ as $`k`$ tends to infinity. For each $`0<c<1`$, the [theorem](PROOF.md) gives
+**Negative answer.** Fix $`0<\varepsilon<1`$. For all sufficiently large $`k`$ one can two-color an interval of length
 
 ```math
-R(c)\ge\frac12\sup_{t\ge0}
-\left(ct-\frac12\log(1+(1-c^2)\sinh^2 t)\right).
+ \left\lfloor\exp\left(c_\varepsilon\frac{k^{3/2}}{\sqrt{\log k}}\right)\right\rfloor
 ```
 
-In particular $`R(c)\ge\tfrac14\log(1/(1-c))+\tfrac14\log 2-o(1)`$ as $`c\uparrow1`$. The elementary local-lemma bound approaches $`\log 2`$. Our improvement is near one. For small $`c`$ the elementary bound can be stronger.
+so that **every** $`k`$-term arithmetic progression of positive step has strictly less than $`\varepsilon k`$ absolute discrepancy. In fact one signing of all the integers works for every sufficiently large length and every positive step up to the displayed bound, with a suitable $`c_\varepsilon>0`$.
 
-**One coloring for all starts and lengths.** For every sufficiently small fixed $`\delta>0`$, a [simultaneous construction](SIMULTANEOUS.md) gives a single coloring of $`\mathbb Z`$ with at least $`\delta m`$ terms of each color in every progression of length $`m\ge\delta^{-100}`$ and every positive step up to $`\delta^{-cm}`$, for an absolute $`c>0`$. This strengthens the uniformity of the lower bound. The preceding finite version gives a better constant in the exponent. [Sources and checks](SIMULTANEOUS-CHECKS.md).
+In the notation of [Erdős 176](https://www.erdosproblems.com/176), $`N(k,\varepsilon k)`$ is the least interval length forcing an absolute sum of at least $`\varepsilon k`$. Its $`k`$-th root tends to infinity for every fixed $`\varepsilon`$ in the given range. For example, take $`\varepsilon=1/2`$. Each progression has more than $`k/4`$ terms of **each** color even on intervals growing faster than any fixed exponential.
 
-## Scope and method
+## How the proof works
 
-The [1980 survey by Erdős](https://users.renyi.hu/~p_erdos/1980-03.pdf), pages 90–91, introduces the corresponding question about how many terms have one color. The [September 2026 van der Waerden lower bound](https://github.com/openai/math/tree/main/preprints/Quantitative-Superexponential-Bounds-for-van-der-Waerden-Numbers-September-23-2026) already addresses the monochromatic endpoint. The question of an exponential **upper** bound at every fixed $`0<c<1`$ remains open. A divergent lower rate as $`c\uparrow1`$ is consistent with a finite rate for each such $`c`$.
+Record coarse digits and fractional parts of scaled squared lengths. Two indices control each squared length. Their sum selects the precision needed to detect three repeated labels. One index alone controls the correction from reducing the coordinates modulo one. Sharing those corrections lets us count the label sequences on a progression cheaply enough to assign independent signs to the labels.
 
-We use a random rotation, a sign attached to a coarse label, and independent changes indexed by a label and a squared-norm interval. One change can affect two positions of the same progression. The proof counts the progressions on which repetitions are possible and the lists of repeated choices separately. Their rank factors cancel when we bound two exponential moments. This uses the repeated-key idea of the [conditional digit-rank refinement](https://github.com/rohanarun/van-der-waerden-refinement/blob/42f4c8a9b7b372f12b67318ef7300c34db6b8d55/digit-rank-proof.md).
+## Scope and verification
 
-**Verification.** Written proof with author checks. There is no Lean formalization or independent mathematical review. Prepared by OpenAI Codex for Cinna Davis's collection.
+This answers the fixed-interior question posed by Erdős and Graham. The related two-color van der Waerden lower bound is a consequence. This result does not determine the optimal growth or address forcing at discrepancy two or at the square-root scale.
+
+Written proof by OpenAI Codex for Cinna Davis's collection, 12 December 2026. Author checks only. No independent mathematical review or Lean verification. Run `python3 -I -B -O check_scales.py` in this directory for the supporting exact-arithmetic checks.
+
+## Earlier research
+
+The earlier [fixed-fraction bound](PROOF.md) and [its checks](CHECKS.md), and the [simultaneous exponential bound](SIMULTANEOUS.md) and [its checks](SIMULTANEOUS-CHECKS.md), are preserved as intermediate research. Their statements about the problem being open describe the stage before the paired-scale proof above.
