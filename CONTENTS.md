@@ -567,6 +567,12 @@ Earlier sources established the exceptional orders. These companion theorems are
 | [Oriented general position spectrum nonconstancy conjecture](results/oriented-general-position-spectrum-nonconstancy/) | Proved for every connected graph on at least three vertices; the only graphs with singleton spectra are matchings with isolates. | Not formalized | [Proof](results/oriented-general-position-spectrum-nonconstancy/PROOF.md) · [Audit](results/oriented-general-position-spectrum-nonconstancy/AUDIT.md) · [Exact checker](results/oriented-general-position-spectrum-nonconstancy/verify.py) |
 | [Welton–Khudairi–Tuite lower general position product conjecture](results/welton-khudairi-tuite-lower-gp-product/) | Later derivation of a disproof first published by [River Zhang on Zenodo, 15 October 2026](https://doi.org/10.5281/zenodo.23383004). Unranked; not counted as a new resolution. False with an unbounded gap. Both connected factors can have lower general position number at least any given $M\ge7$, but their Cartesian product has a maximal general position set of six vertices. | Not formalized | [Proof](results/welton-khudairi-tuite-lower-gp-product/PROOF.md) · [Audit](results/welton-khudairi-tuite-lower-gp-product/AUDIT.md) · [Exact checker](results/welton-khudairi-tuite-lower-gp-product/verify.py) |
 
+## A renewal characterization of exponential functionals
+
+| Problem | Result | Formalization | Evidence |
+| --- | --- | --- | --- |
+| [Arista–Rivero's uniqueness conjecture](results/arista-rivero-uniqueness/) | The density equation alone identifies the law of the exponential functional. The probability measure version includes atoms and gives a uniform Laplace transform error bound. | Not formalized | [Proof](results/arista-rivero-uniqueness/proof.md) · [Sources and checks](results/arista-rivero-uniqueness/audit.md) |
+
 ## Matching excess and plane-partition polynomials
 
 | Problem | Result | Formalization | Evidence |
@@ -1068,6 +1074,8 @@ The [wild-number proofs](results/wild-number-complete-graphs/) establish Conject
 These are mathematical claims with explicit proofs and computer checks, **not peer-reviewed publications**. A literature search cannot establish that a counterexample or stronger theorem is the first discovery. Please cite the primary publications when discussing the original conjectures.
 
 ## Primary sources
+
+- **Arista–Rivero's uniqueness conjecture.** Jonas Arista and Víctor Rivero, [*Implicit renewal theory for exponential functionals of Lévy processes*](https://doi.org/10.1016/j.spa.2023.06.004), [conjecture after Theorem 3 in v1](https://arxiv.org/pdf/1510.01809v1#page=8) and [Theorem 2.1 in v2](https://arxiv.org/pdf/1510.01809v2#page=7).
 
 - **Cames van Batenburg–Kang’s bounded-codegree graph packing problem.** [Cames van Batenburg and Kang, *Packing Graphs of Bounded Codegree*, pp. 738–739](https://doi.org/10.1017/S0963548318000032). The [source note](results/packing-bounded-codegree/SOURCES.md) identifies the request about degree-product terms preceding the separate triangle-free question.
 

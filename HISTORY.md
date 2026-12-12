@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Arista–Rivero's uniqueness conjecture
+
+The [renewal equation proof](results/arista-rivero-uniqueness/proof.md) identifies the probability law of the exponential functional without assuming a finite positive moment. It gives a stability estimate for Laplace transforms. The [audit](results/arista-rivero-uniqueness/audit.md) distinguishes the authors' earlier conditional uniqueness result and credits the classical Feynman–Kac identity. Written argument without independent review or Lean verification.
+
 ## 12 December 2026 — Rivero's tail-equivalence conjecture
 
 The [nonarithmetic example](results/rivero-tail-equivalence/proof.md) disproves the general limiting ratio even with Brownian noise and a smooth jump density. The [two-sided estimate](results/rivero-tail-equivalence/comparison.md) bounds the ratio for all processes in the stated class. The [audit](results/rivero-tail-equivalence/audit.md) distinguishes the earlier lattice observation from the new argument and records the regular-variation cases that remain valid. Written proofs without independent review of the new arguments or Lean verification.

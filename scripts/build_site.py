@@ -353,6 +353,7 @@ STATUS_LABEL_SLUGS = {
     "Hartke–Stolee–West–Yancey matching-excess conjecture": "hartke-stolee-west-yancey-matching-excess",
     "Chappelon–Ramírez Alfonsín–Stamate’s leaf-type conjecture": "chappelon-ramirez-stamate-leaf-type",
     "Prescribed dice tournaments and recurring ties": "jeffries-dice-tournaments",
+    "Arista–Rivero's uniqueness conjecture": "arista-rivero-uniqueness",
     "Feldheim–Feldheim’s weighted tail conjecture": "feldheim-weighted-tail",
     "Alon–Pham’s all-density question for random sumsets": "random-sumset-progressions",
     "Johnson’s question on blocks in nearly Sidon sumsets": "johnson-nearly-sidon-blocks",
