@@ -1,25 +1,35 @@
-# Typical deletion orders in infinite abelian groups
+# Typical deletion orders in translatable semigroups
 
-[Bienvenu, Girard and Lê, Section 1.4, p. 9](https://ems.press/content/serial-article-files/37164?nt=1#page=9) ask for the asymptotic of the typical deletion order for a fixed translatable semigroup. For the two-sided integers and the classes of groups below we determine the entire function.
+[Bienvenu, Girard and Lê, Section 1.4, p. 9](https://ems.press/content/serial-article-files/37164?nt=1#page=9) ask for the asymptotic of the typical deletion order for a fixed translatable semigroup. The leading constant is **two**, uniformly over all such semigroups. For the two-sided integers and other classes of groups we determine the entire function.
 
-**Theorem.** Let $`G`$ be an infinite abelian group. Suppose $`G`$ has exponent two or that $`|\{dg:g\in G\}|=|G|`$ for every positive integer $`d`$. Then
+## Statement
+
+An infinite cancellative abelian semigroup $`T`$ is translatable if $`T\setminus(x+T)`$ is finite for every $`x\in T`$. The order of $`A\subseteq T`$ is the least positive $`h`$ such that $`hA`$ is cofinite in $`T`$, or infinity if none exists. Sums use exactly the indicated number of terms and allow repetitions. The number $`S_T(h)`$ is the least bound on the orders after all but finitely many singleton deletions, valid for every basis of order at most $`h`$.
+
+**Uniform theorem.** For $`h\ge8`$ and $`k=\lfloor\sqrt{h/2}\rfloor`$,
+
+```math
+2h-2k-\lceil h/k\rceil+2\ \le\ S_T(h)\ \le\ 2h-1.
+```
+
+The [proof of the uniform theorem](uniform.md) handles small dilates by a vector space construction. It bounds the number of omissions in translates of short sumsets and uses that bound to choose which marks a representation must contain. The non-group case uses the classification of translatable semigroups and the [earlier one-sided theorem](https://github.com/1337isnot1337/solved-conjectures/issues/1597). The published upper bound $`2h`$ already gives the asserted asymptotic together with the new lower bound.
+
+**Exact theorem.** Let $`G`$ be an infinite abelian group. Suppose $`G`$ has exponent two or that $`|\{dg:g\in G\}|=|G|`$ for every positive integer $`d`$. Then
 
 ```math
 S_G(1)=1,\qquad S_G(h)=2h-1\quad(h\ge2).
 ```
 
-In particular $`S_G(h)/h\to2`$. The dilate hypothesis holds for infinite torsion-free groups, infinite divisible groups and all countable abelian groups of unbounded exponent. In the last case a finite dilate would be killed by some positive integer, giving a bound on the exponent of the whole group. For a fixed $`h\ge2`$ it suffices to impose the dilate hypothesis through $`2h-1`$.
+The dilate hypothesis holds for infinite torsion-free groups, infinite divisible groups and all countable abelian groups of unbounded exponent. In the last case a finite dilate would be killed by some positive integer, giving a bound on the exponent of the whole group. For a fixed $`h\ge2`$ it suffices to impose the dilate hypothesis through $`2h-1`$.
 
 ## Meaning and proof
 
-The order of $`A\subseteq G`$ is the least positive $`h`$ such that $`hA`$ is cofinite in $`G`$, or infinity if none exists. Sums use exactly the indicated number of terms and allow repetitions. The number $`S_G(h)`$ is the least bound on the orders after all but finitely many singleton deletions, valid for every basis of order at most $`h`$.
+The [symmetric construction](proof.md) in the exact theorem produces a basis of order $`h`$ attaining $`2h-1`$ after **every** nonempty deletion of cardinality less than $`|G|`$. In particular this holds for every nonempty finite deletion, giving the lower bound. It follows that the minimum over single deletions, maximized over those bases, also equals $`2h-1`$.
 
-The [symmetric construction](proof.md) produces a basis of order $`h`$ attaining $`2h-1`$ after **every** nonempty deletion of cardinality less than $`|G|`$. In particular this holds for every nonempty finite deletion, giving the lower bound. It follows that the minimum over single deletions, maximized over those bases, also equals $`2h-1`$.
-
-For the matching upper bound use the [uniform group theorem](https://github.com/1337isnot1337/solved-conjectures/blob/b87b25bc55efbef72c2d3485f59e09266ef9b7e4/research/grekos-exact-order/extension.md) and its [array proof](https://github.com/1337isnot1337/solved-conjectures/blob/b87b25bc55efbef72c2d3485f59e09266ef9b7e4/research/grekos-exact-order/upper.md) from [issue 1620](https://github.com/1337isnot1337/solved-conjectures/issues/1620). Take $`T=G`$ there, so every translate equals $`T`$. A basis of order at most $`h`$ has $`hA`$ cofinite by translation. The theorem makes $`(2h-1)(A\setminus\{a\})`$ cofinite except at finitely many $`a`$. The value at one is immediate from cofiniteness.
+For the matching upper bound use the [uniform group and semigroup theorem](https://github.com/1337isnot1337/solved-conjectures/blob/b87b25bc55efbef72c2d3485f59e09266ef9b7e4/research/grekos-exact-order/extension.md) and its [array proof](https://github.com/1337isnot1337/solved-conjectures/blob/b87b25bc55efbef72c2d3485f59e09266ef9b7e4/research/grekos-exact-order/upper.md) from [issue 1620](https://github.com/1337isnot1337/solved-conjectures/issues/1620). A basis of order at most $`h`$ has $`hA`$ cofinite by translation. The theorem makes $`(2h-1)(A\setminus\{a\})`$ cofinite except at finitely many $`a`$. The value at one is immediate from cofiniteness.
 
 ## Scope and verification
 
-The [source comparison and self-review](REVIEW.md) include [finite checks](check.py) of the construction. There is no independent review or Lean verification. The proof is mathematical and does not depend on the computations. The new lower bound is from [issue 1719](https://github.com/1337isnot1337/solved-conjectures/issues/1719). The upper bound is earlier work in this repository.
+The [source comparison and self-review](REVIEW.md) include finite checks of the [symmetric construction](check.py) and the [vector argument](check_vector.py). There is no independent review or Lean verification. The proofs do not depend on the computations. [Issue 1719](https://github.com/1337isnot1337/solved-conjectures/issues/1719) records the new results.
 
-The basis uses both signs. It leaves open the [simultaneous orders three and four over the nonnegative integers](https://github.com/1337isnot1337/solved-conjectures/issues/1713), the separate one-sided exact formula at higher orders, and groups outside the stated hypotheses.
+The exact theorem uses both signs. The [simultaneous orders three and four over the nonnegative integers](https://github.com/1337isnot1337/solved-conjectures/issues/1713), the separate one-sided exact formula at higher orders and the exact values for general groups remain open here.
