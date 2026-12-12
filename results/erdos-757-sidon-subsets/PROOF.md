@@ -1,253 +1,359 @@
-# A thirteen-twenty-fourths bound for Sidon subsets
+# The sparse I11 inequality and a six-elevenths Sidon bound
 
-**Partial theorem for [Erdős 757](https://www.erdosproblems.com/757).** Every finite set of $N$ real numbers with at least five distinct positive distances on every four points has a Sidon subset of size at least $13N/24$. This raises the [reported lower bound of 7/13](https://github.com/teorth/optimizationproblems/pull/706) by $1/312$. The [upper bound](https://erdosproblemaday.com/day/757-reader-five-ninths-refereed) remains $5/9$. The proof uses finite checks given below. It has no independent review or Lean verification.
+**Partial answer to [Erdős 757](https://www.erdosproblems.com/757), 12 December 2026.** We give a proof of [Turcotte's I11 conjecture, Section 7](https://github.com/hturcotte1/Erdos-757/blob/19e4584ad10efc9dcff1c781035a97eaeb098fc4/results/FINAL_REPORT.md) for arithmetic progressions by proving it on a larger class of triple systems. This yields a lower bound of $6/11$ for the Sidon density. It improves [Iqbal's reported lower bound of 7/13](https://github.com/teorth/optimizationproblems/pull/706) by $1/143$. The [5/9 construction](https://erdosproblemaday.com/day/757-reader-five-ninths-refereed) leaves a gap of $1/99$. The proof includes finite checks. There has been no independent review or Lean verification.
 
-## The hypergraph theorem
+The progression reduction is due to [Ma and Tang, v2](https://arxiv.org/pdf/2602.23282v2). We use [Ouahchi's inequality and two-edge test](https://github.com/aminouahchiao-lab/erdos-757-8-15-Proposed-Improved-Bound/blob/c820c6797cb36e4bc1f39d9a0bd1597b78195f92/paper.tex). The approach builds on [our earlier leaf analysis](https://github.com/1337isnot1337/solved-conjectures/blob/727a6461e0b5289bf9192e2995a86fe99cc83a77/research/erdos-757-stability/LEAF.md). The key changes are to charge a different slack on critical components and to control its loss on deletion by a matching argument.
 
-We work with linear triple systems. Distinct edges have at most one point in common. Call such a system **sparse** if every nonempty set of $r$ edges uses at least $r+2$ points. Forbid the configuration
+## The claim
 
-```math
-F=\{012,034,056,135,246\}
-```
-
-on seven distinct points, with each string denoting an edge. Count nonisolated points, edges and nontrivial connected components by $n,m,c$. Write $\tau$ for the minimum size of a transversal, a set meeting all the edges. Our claim on this class is
+We work with finite linear triple systems. This means that any two different edges have at most one point in common. Require every nonempty family of edges to use at least two points more than its size, and exclude the configuration
 
 ```math
-24\tau\le 6n+5m+c. \tag{1}
+ F=\{012,034,056,135,246\}
 ```
 
-To apply (1), take the three-term progressions as edges. A collision of pair sums on four distinct points gives two pairs of equal distances by reflection. Thus avoiding the progressions suffices for the Sidon condition, which allows repeated summands in its test. No point can be the middle of two different progressions. Neither extreme point of the union of a nonempty family of progressions can be a middle in that family. This gives sparsity. Linearity and exclusion of $F$ are [Ma and Tang, v2, Lemmas 2.5 and 5.2](https://arxiv.org/pdf/2602.23282v2). Since $m\le n-2c$ and $n\le N$, the maximum Sidon size satisfies
+on seven distinct points. Write $n,m$ for the numbers of points and edges, and $\tau$ for the least size of a transversal, a set meeting every edge. Put
 
 ```math
-N-\tau\ge N-\frac{11n-9c}{24}\ge \frac{13N+9c}{24}.
+ D=n-m,\qquad p=3n+2m-11\tau,\qquad
+ s=8n+7m+4-33\tau=3p-D+4.
 ```
 
-The proof builds on [Ouahchi’s Theorem 1 and its proof](https://github.com/aminouahchiao-lab/erdos-757-8-15-Proposed-Improved-Bound/blob/c820c6797cb36e4bc1f39d9a0bd1597b78195f92/paper.tex), especially his edge additions and replacements. The slack in (1) is the sum of the slack in the inequality reported by [Iqbal](https://github.com/teorth/optimizationproblems/pull/706) and the slack in [Turcotte’s sparse I11 conjecture](https://github.com/hturcotte1/Erdos-757/blob/19e4584ad10efc9dcff1c781035a97eaeb098fc4/results/FINAL_REPORT.md). Neither of those two inequalities is used as an assumption. The key is a classification with a leaf at slack zero and one, followed by a different argument at slack two.
-
-## Deletion and addition rules
-
-Suppose $H$ is a counterexample with the fewest edges, say $M$. It is connected by additivity. Discard isolates throughout. Put
+We count isolated points unless explicitly discarded. Say that a system is critical if deleting **any one edge** lowers $\tau$. The main claim to prove is
 
 ```math
-s=6n+5m+c-24\tau,\qquad D=n-m.
+ s\ge0\quad\text{on connected critical systems with an edge}. \tag{C}
 ```
 
-Thus $s(H)\le-1$ and every smaller system in the class has nonnegative slack. Smaller always refers to edge count.
+This implies the [sparse I11 inequality](https://github.com/1337isnot1337/solved-conjectures/blob/727a6461e0b5289bf9192e2995a86fe99cc83a77/research/erdos-757-stability/I11.md), namely $p\ge0$. Indeed $D\ge2$ on the systems in (C), so $3p\ge-2$ and $p$ is integral. In an arbitrary system delete edges without changing $\tau$ until every remaining edge is critical. Apply the inequality on each component and add back the deleted edges. The separate contribution from isolates is nonnegative. We make no assertion of (C) on a connected system with redundant edges.
 
-Deleting a point removes the edges through it. If a deletion in a connected $J$ removes $b$ specified points and $j$ edges, creates $i$ other isolates, leaves $k$ nontrivial components and lowers $\tau$ by at most $r$, the sum of the remaining slacks satisfies
+## Keeping track of the deleted edges
+
+Suppose a counterexample $H$ to (C) has the fewest edges, say $M$. Say a point is available if some minimum transversal contains it. Two points are compatible if some minimum transversal contains both. Call points adjacent if on a common edge. A leaf has degree one.
+
+After any deletion we can remove further edges until all remaining ones are critical, without changing the remaining transversal number. If there are $r$ such further edges, $i$ isolates and nontrivial critical components $C_j$, set $w_j=4-s(C_j)$. On the system $K$ **before** the further deletions,
 
 ```math
-S\le s(J)+24r-6b-5j+k-1-6i. \tag{2}
+ s(K)=4+7r+8i-\sum_j w_j . \tag{1}
 ```
 
-We can take $r=b$. A point is **available** if some minimum transversal uses it. Two points are **compatible** if some minimum transversal uses both. They are adjacent when on a common edge. A leaf has degree one and a cubic point degree three.
+Thus we need upper bounds for the sum of the $w_j$. Every critical component used in our estimates will have fewer than $M$ edges.
 
-* In a smaller connected system an unavailable point of degree $d$ costs at least $7+3d$ in slack. Indeed its deletion does not lower $\tau$, and $k+i\le2d$. Call a component heavy if its slack is at least ten.
-* In $J=H$ or any smaller connected system with $s(J)\le2$, every edge is critical. Deleting an edge without lowering $\tau$ would leave total slack at most $2-5+2\lt0$, since at most three components remain. After a point deletion in such a $J$, every remaining component that is not heavy meets at least two different removed edges. Otherwise the component would already be separate after deleting just the one edge it meets. Choosing a minimum transversal there through a contact would make this edge redundant.
-* Suppose in a connected piece $B$ with at most $M-3$ edges, a point $y$ is incompatible with both $p$ and $q$, where the three points are distinct and $p,q$ are nonadjacent. Add $pqw,wyz$ with $w,z$ fresh. This preserves linearity, and peeling off the new edges at leaves proves sparsity and exclusion of $F$. The transversal number rises by one, so $s(B)\ge2$. We call this the two-edge test.
+### A matching rule
 
-Let $h$ count the heavy components after deleting a point of degree $d$ from a critical $J$ as above. Counting contacts and using (2) gives
+Let $J$ be connected and critical. Consider any collection of disjoint smaller critical pieces in $J$, each containing all its own internal edges that are to be kept. All other edges meeting the pieces are called links, even if all their points are in the pieces. There must be a link, and each piece must meet at least one. Suppose each piece $C_j$ can include any prescribed set of at most $c_j$ of its points in a minimum transversal. We use $c_j=0,1,2$, according to the guarantees we have.
+
+For any nonempty group of pieces with positive capacities, the number of links they touch is **strictly larger** than the sum of their capacities. Otherwise take an inclusion-minimal group violating this. All its links can be assigned to adjacent pieces within capacity. To check Hall's condition for a nonempty subfamily of the links, remove from the group the pieces adjacent to that subfamily. The rest touch only the other links and their total capacity is at most the number of those links by minimality. Subtract. For every assigned link prescribe one point on it in its assigned piece. This lets us cover all the links by minimum transversals inside the group. But then deleting any one of these links would not lower $\tau(J)$. In a transversal after the deletion we could replace the choices inside the group with those just prescribed.
+
+Here is a version for unavailable points. Suppose a system $L$ is obtained from $J$ by some deletions and all its contacts with the deleted edges belong to a set $U$ of unavailable points in $L$. Delete $x\in U$ from $L$, then remove $r$ more edges without changing the transversal number to get critical pieces. Count just the $E=\deg_L(x)+r$ links **in $L$**. The sum of positive capacities is at most $E$. Indeed suppose a minimal group has strictly more capacity than its internal links. If none of the pieces in it contains a member of $U$, use the preceding rule in $J$. Otherwise reserve one slot for such a point, and assign all internal links as before. Hall's condition still holds by minimality and the one spare slot. Start with a minimum transversal of $L$. It avoids $x$, so it restricts to minimum transversals on all the pieces and uses no isolates of the remainder. Replace its choices in the group as above. This gives a minimum transversal of $L$ containing a point of $U$, impossible.
+
+### The capacities for small slack
+
+We prove by induction on the edge count, up to and including $H$, that in a connected critical system $J$ with $s(J)\le0$ there is no leaf and every pair of points is compatible. For $J$ with fewer than $M$ edges this claim concerns only $s(J)=0$. We also use elementary consequences for small positive slack. In an application to a smaller piece these consequences require only the induction up to that piece's **proper** subsystems.
+
+First, an unavailable point of degree $d$ in a critical system costs at least $16+3d$ in slack. To prove this by induction on edge count, delete it and use (1) with $E=d+r$ total links. The drop of $\tau$ is zero. Pieces with positive $w_j$ have all points available by induction. Using capacity one gives
 
 ```math
-2k-h+i\le2d,\qquad
-10h\le S\le s(J)+17-5d+k-6i,\qquad
-19h+13i\le2s(J)+34-8d. \tag{3}
+ 4+7r-4(E-1)\le s(J)-8-7d.
 ```
 
-In $H$ this rules out degree above four. Degree four would force $h=i=0$ and $k=4$. For a cubic point in $H$ we have $h=i=0$ and $k\le3$. In either case $k=d$ is impossible. Each component then has exactly two contacts on different removed edges. The incidence graph between components and removed edges is a union of cycles. A perfect matching chooses one contact per component to hit all removed edges. Availability gives transversals covering $H$ without paying for the deleted point, contradicting (2) with $r=0$. Thus $H$ is subcubic. Deleting a cubic point leaves one or two components with total slack at most $k+1$.
-
-In any such critical subcubic $J$ no point of degree two or three has two leaf neighbors by (3). In particular two leaves cannot share an edge unless $J$ is a single edge. A cubic point cannot have even one leaf neighbor if $s(J)\le1$.
-
-If two points in $J$ are incompatible, deleting them lowers $\tau$ by at most one. Otherwise a minimum transversal could be chosen through both. For $j$ removed edges we have
+This proves the bound. An isolated one-point system is treated separately as an isolate. Now give capacity two to each piece with $s=0$ and capacity one when $1\le s\le3$. By induction for the zero case we have $w_j\le3c_j$, ignoring nonpositive $w_j$. Thus
 
 ```math
-2k-h+i\le 2j,\qquad
-10h\le S\le s(J)+11-5j+k-6i,\qquad
-19h+13i\le2s(J)+22-8j. \tag{4}
+ \sum_j w_j\le3(E-1)
+ \quad\text{or}\quad
+ \sum_j w_j\le3E
+ \ \text{in the unavailable-point version}. \tag{2}
 ```
 
-For $j\ge3$ only $j=3$ is possible, with $h=i=0$ and $k\ge4-s(J)$. Equality $k=3$ in the contact bound is excluded by the same perfect matching argument. Thus only $s(J)=2$, $k=2$ can occur, with both components of slack zero. In particular **at slack at most one, two nonleaves are compatible, as are any nonadjacent leaf and nonleaf**.
+More precisely one can count only the links that could meet these pieces. We use the first bound with at least one possible link.
 
-## Two points incompatible with a third
-
-Here is a useful consequence at slack at most one. Let $p,q$ be distinct noncubic contacts of a connected piece with at most $M-3$ edges. If a third point $y$ is incompatible with both, the two-edge test forces $p,q$ adjacent. In a nonsingle piece at least one of them, say $p$, is a nonleaf. By (4), $y$ is a leaf adjacent to $p$. Then $q$ cannot be a leaf, so $y$ is adjacent to both. This makes $y$ the third point of their edge. In particular there is at most one such $y$ and **the contacts are compatible unless the piece is a single edge**. Also, any incompatible pair in a nonsingle piece of slack at most one has a leaf among its members.
-
-We will extend these facts as needed at slack two after proving the small-slack classification.
-
-## A sparsity repair used below
-
-Suppose one edge is added to a connected subcubic system in the class, preserving linearity and maximum degree. Suppose the result $P$ avoids $F$, has fewer than $M$ edges, but violates sparsity. A minimal violating point set spans exactly its size minus one edges, contains the added triple and has minimum induced degree two. These facts follow by removing the new edge or deleting a point of degree at most one.
-
-The minimal set is unique if $P$ has positive $D$. Indeed two such sets have sparse intersection containing the added edge. Their union would span at least as many edges as points, forcing a whole cubic component by the degree bound. This is impossible by connectivity and $D\gt0$. Deleting a cubic point of the minimal set restores sparsity. There is such a point since linearity rules out a violation on three points and only three units of degree deficit from three occur inside the set.
-
-In particular if the added edge joins three leaves, all its points have degree two and account for the full deficit. Every other point inside the minimal set is cubic there. No outside edge can touch the set, so it is all of $P$, with $D(P)=1$. Deleting a cubic point leaves no isolates and gives a connected system with $D=3$, since each component needs at least two units. Thus in this case $s(P)\ge-3$ by (2).
-
-## Three unavailable points and an edge
-
-We record two bounds used for the leaf analysis.
-
-**Three unavailable points.** A connected subcubic piece of slack at most twelve with at most $M-2$ edges cannot have three unavailable points. They would all be leaves by the deletion cost. They are on distinct edges since deleting an unavailable leaf with another left isolated costs at least seventeen. Add a triple on the three leaves. The slack falls by nineteen, to at most minus seven. The preceding repair rules this out if no $F$ is created. In a new $F$ the added edge would avoid its center, as its points have degree two. Their old edges would go through a common cubic point and their other ends would form an edge. Deleting that center from the original piece leaves three isolates and just one nontrivial component, giving slack at most $12+3-18\lt0$.
-
-We will also use that **two unavailable points are impossible at slack at most eleven**, when the piece has at most $M-2$ edges. Deleting one leaves no isolates and one or two components of total slack at most $k-1$. In two components prescribe the second point and hit the deleted edge from the other component. In one component its two contacts are nonadjacent, so availability and the two-edge test let us prescribe the second point while hitting the pair. This contradicts unavailability.
-
-**An edge.** In a nonsingle connected subcubic piece of slack at most two with fewer than $M$ edges, an edge cannot have all three pairs incompatible. At least two of its points are nonleaves. By (4) these have degree two and deleting both leaves no isolates. Hence the third is also a nonleaf and has degree two. Delete all three. Four edges disappear and $\tau$ falls by at most two. The three outer pairs have at least three distinct contacts altogether by linearity. With $k+i\le6$, (2) yields
+If we delete one point, or two incompatible points, $\tau$ drops by at most one. In the second case a larger drop would allow a minimum transversal containing both deleted points. If the number of edges incident with the deletion is $d$, put $E=d+r$. From (1) and (2) we obtain respectively
 
 ```math
-0\le S\le11+k-6i.
+ s(J)\ge4E-18+8i,\qquad s(J)\ge4E-10+8i . \tag{3}
 ```
 
-The decrease of $\tau$ must be exactly two. Every nonisolated contact is unavailable, since otherwise we could restore a minimum transversal with two members of the original edge. Thus $10k\le S$. The contact count rules out $k=0$, and the inequalities force $k=1$, $i=0$. The preceding three-point bound gives the contradiction.
+In particular at slack at most one the only incompatible pairs are two leaves or a leaf and its neighbour. Two leaves cannot share an edge in a nonsingle system of slack at most three, by deleting the third point. No cubic point has a leaf neighbour at slack at most one. At slack at most zero it remains to exclude leaves.
 
-## The leaf classification
+### Two useful tests on smaller pieces
 
-A **small piece** means a single triple or one of the two ten-point systems
+If in a connected critical piece $B$ of slack at most two a point $y$ is incompatible with two distinct nonadjacent points $a,b$, add $abv,vyw$ with $v,w$ new. This is Ouahchi's two-edge test. Peeling off the edges at leaves proves preservation of sparsity and exclusion of $F$. The transversal number rises by one and both added edges are critical because the individual points are available. The new slack is $s(B)-3$. We use this only when the new system has fewer than $M$ edges. If the new system is critical this is impossible. Otherwise delete $r\ge1$ redundant edges to criticality. One component contains the two new edges. The remaining pieces touch at most $r$ links in $B$ and contribute at most $3(r-1)$ to the sum of weights. The new slack is at least $4+7r-4-3(r-1)\ge7$, again impossible. Using just $4(r-1)$ in place of $3(r-1)$ also suffices, without any zero-slack induction on an enlarged piece.
+
+We need the following consequences for connected critical pieces $B$ with $s(B)\le2$ and room for this test. At slack at most one they follow at once from (3) and the test. We include the slack-two details.
+
+* A point incompatible with both of two other points must be unique with that property. The two other points are compatible unless $B$ is a single triple.
+* In particular, three pairwise incompatible points force a single triple.
+
+Indeed, an incompatible leaf and a nonadjacent nonleaf would have to remove three edges by (3). The nonleaf has degree two. Equality forces $E=3$, no isolates and two components of slack one. To see the last assertion, equality in (2) requires two units of capacity, each giving weight three. Each component meets at least two removed edges. The three removed edges each have two contacts. A private pair in one component and a crossing contact can be hit together there by the two-edge test since the pair is nonadjacent. With one or two crossing edges this and availability on the other side allow us to hit all three removed edges, impossible since the transversal number has dropped by one. With three crossing edges, the contacts on either side must be distinct and pairwise incompatible. This is impossible at slack one. At least two would have to be leaves, which the two-edge test forces to share an edge. A single triple has slack two.
+
+Now let $y$ be incompatible with both $a,b$. The test makes $a,b$ adjacent. Outside the single triple, at least one of them is a nonleaf. A leaf incompatible with a nonleaf must be adjacent to it, and a nonleaf cannot have two leaf neighbours by (3). Two incompatible nonleaves must be adjacent of degree two, again by (3). Thus $y$ must be the third point of the edge on $a,b$. In the all-nonleaf case, if the three adjacencies lay on different edges, deleting $y$ and one of $a,b$ would isolate the other, violating (3). This proves uniqueness. To see that $a,b$ are compatible, suppose all three pairs on the edge are incompatible. Deleting two nonleaves cannot leave the third point isolated, so all three have degree two. The deletion again leaves two components of slack one. One contains the third point. Choose it there and a contact in the other component of one of the other two removed edges. Adding the nonleaf on the remaining edge gives a minimum transversal with a forbidden pair.
+
+## Removing the leaf
+
+Some steps will also be used for $s=s(J)\le3$. Suppose $J$ has a leaf $z$ on $zuv$. Apart from the single triple suppose for now that $u,v$ both have degree two. This is forced by (3) at slack at most one. Write $uab,vcd$ for their other edges. There are at least three distinct members of $`U=\{a,b,c,d\}`$. Delete $z,u,v$ to get $L$.
+
+Adding $u,v$ suffices to restore a cover. The drop must be two. Otherwise $s(L)\le s-12$, whereas (1) and (2) applied with at most $r+2$ possible links give $s(L)\ge1+4r$. Hence
+
+```math
+ s(L)=s+21,\qquad D(L)=D(J).
+```
+
+All members of $U$ are unavailable in $L$, since using even one in a minimum transversal would save one of $u,v$. They cannot all be isolated since that would give $s(L)\ge28$. For a nonisolated $x\in U$, delete $x$ and then $r$ redundant edges of the remainder. Write $d=\deg_L(x)$ and $E=d+r$. By (1) and the unavailable-point version of (2),
+
+```math
+ 7E-9-s+8i=\sum_j w_j\le3E,\qquad
+ 4E+8i\le9+s. \tag{4}
+```
+
+At $s=3$ the possible equality $d=1,i=1$ will be dealt with separately. For $s\le2$ there are no isolates after this deletion and $E\le2$. In particular all points of $U$ were nonisolated.
+
+### Completing the induction at slack at most zero
+
+First suppose some $x\in U$ has degree two in $L$. Then $r=0$, and there are at most two remaining components. With just one its slack would be $s-1\lt0$. With two their slacks sum to $s+3$, and both are positive since the capacity total is at most two. Thus the two tests above apply.
+
+The two edges of $x$ have two disjoint pairs of contacts. Any minimum choices on the components hitting both pairs cannot use a member of $U$ other than $x$. If one pair lies wholly in one component and the other crosses, we can hit the private pair and prescribe any member of $U$ there by the two-edge test, taking the crossing contact on the other side. We can also hit the private pair and its crossing contact together, prescribing any member of $U$ on the opposite side. With two private pairs in different components the same test works on each. A component seeing neither pair is impossible since its contacts in $U$ could be prescribed freely, and otherwise it would not be connected to the rest.
+
+So both pairs cross. On either side any member of $U$ other than $x$ must be distinct from and incompatible with each of the two contacts, since the other side can hit either pair. There can be at most one such member per side, so each side has one. If the two contacts are compatible on one side, we may prescribe the member in the opposite component. Thus both pieces would have to be single triples, contrary to the sum of slacks being at most three.
+
+It remains that every member of $U$ is a leaf of $L$. Their edges are distinct by the no-isolate conclusion in (4). Also $L$ is connected. Each component would contain a member of $U$. On deleting $x$ from one, the edge of such a leaf in another component could be discarded without lowering the transversal number, since that leaf is unavailable. This would leave the latter point isolated, contrary to (4).
+
+Add an edge $f$ on three of these leaves to give $P$. It respects linearity and increases the transversal number by one, so $s(P)=s-5$. If $P$ belongs to the class it cannot be critical. In a reduction to criticality the component containing $f$ contributes at most four to the weight sum as $f$ is indispensable. The other components have at most $r+2$ possible links in $J$. Consequently $s(P)\ge4+7r-4-3(r+1)\ge1$ for $r\ge1$, impossible.
+
+**If $F$ is created**, the three old edges through the leaves must share a centre $h$ and their other ends $b_1,b_2,b_3$ must form an edge. Indeed the points of $f$ have degree two. Delete $h$ in $L$, of degree $d\ge3$, and reduce to criticality with $E=d+r$. At least three points are isolated. Only one possible link back to $u,v$ of the original leaf edge remains incident with the nontrivial pieces, in addition to the $E$ links. Thus
+
+```math
+ 7E-18-s\le\sum_j w_j\le3E ,
+```
+
+using $s(L-h)\le s+46-7d$. Hence $E\le4$. For $E=4$ the weight sum must be at least ten. If the edge on $b_1,b_2,b_3$ survives, its component accounts for at most four and the others for at most three. They can touch only the fourth internal link and possibly one link back to the original leaf edge. If that edge is discarded then $d=3,r=1$. At least three components are required, and every one contains some $b_j$ since otherwise it has at most one link and all components are light. For the latter point, at most four pieces can have positive weight by the link count, giving total at most sixteen before the negative weights. In particular no component with an unavailable point can occur. A component with only its one $b_j$ and no extra contact can meet both its links at that point, contrary to criticality of $J$.
+
+Thus $E=d=3$. The weight sum is at least three. Again every piece has all points available, so there is only the component on the $b_j$, by the same link count. It has slack at most one, with exactly three isolates discarded and a drop of one in the transversal number. Some two of the $b_j$ are compatible by the tests above. Prescribe these and add the third leaf to hit the last edge through the centre. This gives a minimum transversal of $L$ using an unavailable leaf.
+
+**If sparsity fails** and $F$ was not created, a minimal violating set $S$ of points contains $f$ and spans exactly $|S|-1$ edges. It has minimum induced degree two, and it is unique. Two distinct minimal sets would have sparse intersection containing $f$, so their union would span at least as many edges as points, impossible after adding just one edge. Deleting any one point of $S$ therefore restores sparsity.
+
+There is a point $v$ of induced degree $t\ge3$, necessarily off $f$. Indeed the total deficit from degree three is three, already accounted for by $f$, and linearity rules out a violation on three points. If any such point has degree $d\ge4$ in $P$, choose it. Otherwise all points off $f$ in $S$ are cubic both inside and overall. Then $S$ is the whole connected system and $D(P)=1$. Deleting a cubic point leaves $D=3$. After $r$ further deletions there are at most $(3+r)/2$ components with edges, since each needs at least two units of deficit. Formula (1) gives slack at least $5r-2$ before the further deletions, and at least zero if $r=0$. This contradicts $s(P-v)\le s-1$.
+
+Now $d\ge4$. Put $E=d+r$ after reducing $P-v$ to criticality. At most one component contains the new edge. For the others the link count in $J$ gives
+
+```math
+ 7E-16-s+8i \le\sum_j w_j\le4+3(E+1).
+```
+
+Here the lower bound uses $s(P-v)\le s+20-7d$. In particular $E\le5$. Let $j\le r$ count the further deleted edges entirely in $S$. The deficit on $S$ after removing $v$ and these edges is $t+j$. Each component meeting $S$ uses at least one unit, and one uses at least two since an internal edge survives. Indeed $|S|\ge7$ by linearity on the three edges at $v$, so $|S|-1-t-j\ge1$. This bounds their number by $t+j-1$.
+
+Components avoiding $S$ have at most $E-t-j+1$ links in $J$, counting at most one from the outer pairs. Thus the total weight is at most $4(t+j-1)+3(E-t-j)\le4E-4$. For $E=5$ this is below nineteen. For $E=4$, $r=0$ so every point of $S$ other than $v$ lies on a surviving internal edge, by minimum degree two and linearity. At most $\lfloor t/2\rfloor$ components meet $S$. Their weight plus the exterior contribution is at most $4\lfloor t/2\rfloor+3(4-t)\lt12$, impossible.
+
+This finishes the induction at slack zero. In particular $H$ has no leaf and all the preceding estimates hold on every proper critical piece.
+
+## Stronger contact tests
+
+We now use the tests on critical pieces with at most $M-3$ edges unless otherwise specified.
+
+1. The two-edge test works through slack three. At equality the augmented system, if critical, would have slack zero and a leaf. More generally, at slack four or five, a failure forces the augmented system to be critical of slack one or two respectively. The calculation with $r\ge1$ still excludes any other outcome.
+2. At slack through three a leaf is compatible with every nonadjacent nonleaf. Indeed deletion of an incompatible pair of this type would remove three edges, leaving no isolates, $r=0$ and two pieces of positive slack with total at most three. To see this, (1) requires total weight at least five and at most six by (2). All points are available in the pieces as an unavailable point would already cost at least nineteen. The capacity sum is at most two, so neither piece has all pairs compatible. The previous argument on the three pairs applies. In the all-crossing case both components would have to be single triples by the tests through slack two, exceeding the slack sum.
+3. Thus the uniqueness and compatibility conclusions of those tests hold through slack three. Again a point $y$ incompatible with both $a,b$ lies on their edge by (3) and the leaf conclusion. If all three are nonleaves, all have degree two and deleting $y,a$ gives the same two-component calculation as in step 2. Prescribe $b$ and hit the other edge of $a$. If both contacts of that edge are on the side of $b$, use the two-edge test there. Otherwise take a contact on the other side. Now add $y$, contradicting incompatibility. In particular, outside a single triple this situation always requires a leaf.
+4. Even at slack four, an edge with all three pairs incompatible forces a single triple. Otherwise two nonleaves on it must have degree two and deleting them cannot isolate the third point by (3). Hence all three have degree two. Deletion leaves $E=3$, with no isolates. There are at most two components, all points available, as total weight is at least four. One component would have slack at most zero and a leaf. With two, prescribe the third point and a contact in the other component of one of the remaining spokes. Add the deleted point of the other spoke to get a forbidden pair.
+
+Here and below whenever deletion of two incompatible points has $E=3$ and small slack, the drop in $\tau$ must be one. A smaller drop would increase the necessary weight sum by 33. The same observation applies to single-point deletions when all points are available.
+
+## What a counterexample would look like
+
+The system $H$ has minimum degree two. By (3) its maximum degree is at most four. Delete a point $x$ of degree three or four. Reduce to criticality as before, writing $E=d+r$. Then $E\le4$, there are no isolates, and
+
+```math
+ \sum_j w_j=7E-21-s(H)\ge7E-20.
+```
+
+Every remaining component has all points available, since an unavailable point contributes weight at most $-15$ and the positive weights sum to at most nine. Hence their number is at most $E-1$. For $E=4$ there are three, with positive slacks of total at most four. Indeed even one with slack zero would use two capacity units, leaving at most one other and weight at most seven in all. For $E=3$ we have either one of slack at most three, or two of total slack at most seven.
+
+Count the incidences of each component with the $E$ links. Each must have at least two. If just two, they are on distinct links, with different and incompatible contacts. Otherwise the component could hit all its links internally for free, contradicting criticality. Its slack is therefore at least one. It has more than one edge, since a single edge would leave a leaf in $H$.
+
+Replace such a component by a single triple on its two contacts and a fresh leaf. This preserves linearity and exclusion of $F$. Sparsity holds by peeling the new triple at the leaf. It costs a minimum transversal locally to prescribe one contact or none, and exactly one extra to prescribe both. This cost rule after subtracting the local minimum is the same before and after replacement. Optimizing over all choices outside the component proves that the change in $\tau$ is exactly one minus the old local minimum. This holds also with any one outside edge deleted, so every outside edge remains critical. The new system has slack at most $s(H)+2-1\le0$. If critical it is smaller with a leaf, impossible. Otherwise delete the replacement edge and its fresh point. This leaves at most two nontrivial components, all critical, with slack on the whole remainder at most $-15$, contrary to (1).
+
+Thus every component has at least three incidences. For $E=4$ the three components need nine in all. This forces $d=3,r=1$, with exactly three incidences each. In each component the three are on different links. A pair on the same link would be nonadjacent, and the two-edge test lets us hit it and the other link in that component alone.
+
+Take a minimal nonempty group of these components meeting just one more link than its size. Such a group exists since all three meet four links. It has at least two members. If one could hit two of its three links internally, match the remaining links bijectively to the other members. Indeed every nonempty proper subgroup originally meets at least two more links than its size, so Hall applies after dropping the two covered links. This contradicts criticality. Thus in every member the three contacts are distinct and pairwise incompatible. This would require at least two single triples, exceeding the total slack budget of four once the third component is counted.
+
+Therefore $H$ is subcubic and every cubic deletion leaves a critical system. If there are two components then each has three incidences. If one has a private pair, so does the other, with the third link crossing. Each would need slack at least four by the two-edge test, since hitting the private pair and the crossing contact allows the other component to hit the remaining link. This exceeds seven. If all three cross, again neither component can hit two links, so each has three pairwise incompatible contacts. At least one has slack at most three, hence is a single triple.
+
+It remains to exclude **a connected cubic deletion leaving a leaf**, meaning that the system $J=H-x$ is connected and contains a leaf. We have
+
+```math
+ 1\le s(J)\le3,\qquad D(J)=D(H)+2\ge4,\qquad m(J)=M-3.
+```
+
+If this case is excluded, each cubic point with a degree-two neighbour has a triple of degree-two neighbours, one from each spoke. It cannot be adjacent to another cubic point. The third point of their shared edge would have degree two and both cubic points would need the other edge through that point as their terminal triple. The remaining edge of each of the other two points of that triple would then contain both cubic points, violating linearity. By connectivity and existence of a degree-two point no cubic pair is adjacent anywhere. For $a$ cubic points and $b$ degree-two points we have $b\ge3a$ by counting neighbours, and $b=3D\ge6$. By [Ouahchi's bound](https://github.com/aminouahchiao-lab/erdos-757-8-15-Proposed-Improved-Bound/blob/c820c6797cb36e4bc1f39d9a0bd1597b78195f92/paper.tex), $15\tau\le3n+4m+2$ for connected systems here. Thus
+
+```math
+ 15s(H)\ge21n-27m-6=3b-6a-6\ge b-6\ge0,
+```
+
+a contradiction.
+
+## The small positive slacks with a leaf
+
+Throughout this part $J$ is connected, critical, subcubic, has a leaf and has at most $M-3$ edges. We proceed in the order $s=s(J)=1,2,3$. The possible families needed for the last step are as follows, up to relabelling. We can overcount, keeping systems that satisfy only some of the necessary conditions.
+
+* For $s=1$ use the two **tens**
 
 ```text
 012 134 235 367 468 479 589
 012 134 235 367 468 569 789
 ```
 
-up to relabeling. Each has slack zero. The ten-point list uses the [ten-point enumeration](check_local.py). Fix the leaf edge $012$ with $1,2$ of degree two. Up to renaming, their remaining edges are $134$ and either $256$ or $235$. Choose the four other triples from the seven remaining points. Test linearity, sparsity, exclusion of $F$, degree at most three and use of all ten points. Of 372 and 318 surviving labelings respectively, those with $\tau=4$ have just the two forms displayed. The program checks the reletterings and counts 33 and 32 minimum transversals.
+These are the only possibilities on ten points with seven edges and $\tau=4$ here. Indeed the leaf has neighbours of degree two. Fix its edge $012$ and the two remaining edges at its neighbours, either $134,256$ or $134,235$. Choose four triples from the remaining seven points and check the hypotheses. The [ten-point enumeration](check_local.py) finds 372 and 318 admissible labellings respectively before testing $\tau$, then checks relabellings to the displayed forms. Each has just one leaf. The only incompatible pairs of noncubic points are this leaf with either neighbour, as verified by the minimum transversal lists.
 
-**Claim.** If $J$ is $H$ or a smaller connected subcubic system of slack at most one, and has a leaf, then $J$ is a small piece.
+* For $s=2$ use a single triple or one of the two constructions below with two tens. The latter systems have 22 points. Call their lists $X,Y$ respectively.
+* For $s=3$ use the same two constructions with one ten and one slack-two piece, in either order. Include an extra slack-two list $Z$ specified below, used only in the second position. The sizes are 15 and 34.
 
-We prove the claim first for slack at most zero, then for slack one. Some common steps are stated for slack at most two to permit their later use. At slack two we will only need systems with $D\ge4$ and at most $M-3$ edges. In the first step we allow $H$ itself, so a conclusion of slack zero excludes $H$.
+Here are the two constructions with ordered inputs $A,B$. Start with disjoint copies. All attachment points are noncubic before attachment.
 
-### The basic removal
-
-Assume $J$ is nonsingle with leaf $z$ on $zuv$. By (3), $u,v$ have degree two when $s(J)\le1$. For now assume degree two also when $s(J)=2$. Put $s=s(J)$. Write the other two edges as $uab,vde$. There are at least three distinct contacts in $`U=\{a,b,d,e\}`$. Delete $z,u,v$ to obtain $R$. We can restore a transversal with $u,v$, so
-
-```math
-0\le S\le s+14+k-6i,\qquad k+i\le4.
-```
-
-The drop of $\tau$ must be two. All nonisolated contacts are unavailable, as otherwise adding just one of $u,v$ suffices. Hence $10k\le S$. We cannot have $k=0$ since that would mean $i\ge3$. Thus $k=1$ and $i\le1$. One isolate would leave two unavailable contacts in slack at most eleven. We conclude that $R$ is connected with
+**First construction.** Take distinct $y,a,b$ of $A$, where $y$ is incompatible with both $a,b$, and an incompatible pair $c,d$ of $B$. Add new points $x,z$ and triples
 
 ```math
-s(R)=s+15,\qquad D(R)=D(J).
+ zxy,\quad xac,\quad xbd.
 ```
 
-Every point in $U$ has degree one or two in $R$.
+**Second construction.** Identify a leaf of $A$ with a noncubic point of $B$ having some incompatible noncubic partner there. In the resulting system $L$, choose two different pairs of nonadjacent, unavailable points, with all points noncubic. Add $zuv$ on new points and one triple joining $u$ to the first pair and one joining $v$ to the second. Enforce the degree limit. To compute availability in $L$, a minimum transversal has to use the shared point and restrict to a minimum transversal in each input. Both inputs have this point available. This gives size $\tau(A)+\tau(B)-1$, the only way to attain it.
 
-### When all the contacts are leaves
+For **list $Z$** take the first construction on two tens, using $z$ also in place of $x$ on the second triple only. Equivalently these three edges are $zxy,zac,xbd$. This list is needed to account for incompatible pairs in pieces with no leaf.
 
-If two contacts share an edge, delete both. The remaining system $B$ is connected, since $R$ cannot be a single triple of unavailable points. The minimum size is unchanged. Thus $s(B)=s-2$, forcing $s=2$. A third contact is a leaf of $B$. Indeed the third point of the deleted edge belongs to $B$ and cannot be unavailable in $R$, since a minimum transversal of $B$ through it still covers $R$. At the slack-two stage the slack-zero classification is already available, so $B$ is small. We have obtained $R$ by identifying a leaf of a single triple with a noncubic point of a small piece. We keep this outcome for the final enumeration.
+### Why these lists suffice
 
-Otherwise add a triple on three of the unavailable leaves. The result has slack $s-4$. If this creates $F$, the three old edges have a common center and their other ends form an edge. Delete the center in $R$, leaving three isolates and one component of slack at most $s$. The drop of $\tau$ must be one by (2). A compatible pair on the surviving contact edge would let us add the leaf of the remaining spoke and get a minimum transversal of $R$ using an unavailable leaf. Hence that component is a single triple by the edge result above. This gives $n(J)=10$, $m(J)=7$ and $\tau(J)=4$, a small piece.
+We will use the conclusions for smaller positive slack only after completing all their cases.
 
-If the addition avoids $F$, the sparsity repair forces $D(J)=2$ and $s\ge1$. We only need $s=1$ in this case. The added system has slack $-3$ and the three added-edge endpoints are its only degree-two points. One has a cubic neighbor, since its two incident edges have four distinct other points. Deleting that neighbor leaves a connected zero-slack system with $D=3$ and a leaf. The slack-zero classification gives one of the ten-point systems. The three-spoke check below rules this out.
+**Cubic neighbour of a leaf.** Delete the cubic point $x$ next to a leaf $z$. By (3) $s\ge2$, $E=3$ and we have one isolate. The weight sum is $8-s\ge5$. Thus we have two pieces of positive slack with sum $s$ and neither has all pairs compatible. In fact the capacity sum is at most two. Each piece has to touch two links, where the contacts of the three links are a single point $y$ and two pairs. Both pairs must cross. Otherwise one belongs to one side, the other crosses and $y$ is on the opposite side. By the two-edge test we can hit the private pair and the crossing link together, taking $y$ on the other side. This is impossible as the drop was one.
 
-### Deleting an unavailable degree-two point
+In the crossing case write $a,b$ for the two contacts on the side of $y$, and $c,d$ for those opposite. We must have $y$ incompatible with both $a,b$, and $c,d$ incompatible, or again the three links are covered at no cost. Thus the first construction applies. The side of $y$ has a leaf by the stronger contact tests. On the opposite side, slack one with an incompatible pair also requires a leaf. Both such leaf cases use smaller slack.
 
-Take $x\in U$ of degree two in $R$. Its two edges have four distinct contacts. Its deletion leaves total slack
+In slack two the opposite piece might have two incompatible nonleaves. By (3) they are adjacent of degree two. Delete both. There are three links with exactly the same contact description as above, the single contact being the third point of their shared edge. There is no isolate, and the same weight sum of six forces two pieces of slack one. Hence both are tens. The crossing argument now gives list $Z$. We also use this observation below when a piece of slack two with an incompatible pair occurs in the second construction.
+
+**Both neighbours of degree two.** Use the removal of $z,u,v$ and notation $U,L$ from (4). Each member of $U$ has degree at most two in $L$, and a repeated member has degree at most one. For a nonisolated $x\in U$ there are just three possibilities to consider.
+
+1. There is an isolate after removing $x$ and reducing to criticality. Then $s=3$, $E=d=1$, $i=1$ and the weight sum is three by (4). The unique critical piece has slack one and cannot have all pairs compatible since it has capacity at most one. It is therefore a ten. If the isolate already existed in $L$, the edge through $x$ meets a nonadjacent pair of this ten. There is a member of $U$ in the ten, and we can prescribe it while hitting the pair, impossible. Thus the isolate is on the edge at $x$. This gives the second construction with $A$ a single triple and $B$ a ten. For clarity, the point of the ten where we attach has an incompatible partner. The isolate and $x$ alone cannot account for $U$, and any other member must be incompatible with the point of attachment, since otherwise we could meet the added edge through that point.
+2. There are no isolates, and all members of $U$ are leaves in $L$. We treat this below.
+3. There is a member $x$ of degree two in $L$. We use such an $x$ in (4). There are no isolates and $E=2$ or $3$.
+
+These exhaust the alternatives. In particular an isolate initially in $U$ persists on deleting a nonisolated member, and if two member leaves share an edge we can delete one of them.
+
+### The case of leaves in $L$
+
+As in the nonpositive case, the leaves of $U$ lie on distinct edges and $L$ is connected. Indeed if an edge at an unavailable leaf in another component could be dropped on deleting $x$, we could choose the reduction in (4) to start that way, giving the first alternative above. Add a triple $f$ on three leaves of $U$. If this gives a system in the class, the previous criticality argument applies unchanged since $s-5\lt0$.
+
+If this creates $F$, delete the common cubic centre and the three resulting isolates. The other ends $b_1,b_2,b_3$ of the three spokes form a triple $g$ in the remaining system $B$. We have $s(B)\le s+1\le4$. Reduce $B$ to criticality. The $r$ removed links, three spokes and at most one more link back to $u,v$ give
 
 ```math
-0\le S=s-2+k-6i,\qquad k+i\le4.
+ 7r+8i\le\sum_j w_j\le3(r+3).
 ```
 
-In particular $i=0$, and every component has all points available. Any component receiving just one contact must contain a member $y$ of $U$ other than $x$, by criticality in $J$ applied to the deletion of $z,u,v,x$. Otherwise it would meet only one removed edge.
+Thus $r\le2$, with no unavailable points in the pieces. The drop on deleting the centre must be one as a smaller drop raises the left side by 33. Therefore no two of the $b_j$ can be compatible in $B$. We could prescribe them and add the third unavailable leaf to get a minimum transversal of $L$.
 
-Suppose $k\ge2$. If a component $B$ receives just one contact, prescribe $y$ there. When $k\ge3$ the other three contacts allow us to hit the two removed edges from distinct other components. This is impossible since we would have a minimum transversal of $R$ through $y$. For $k=2$ the other component $A$ has a pair of nonadjacent contacts $p,q$ from one edge and a contact $r$ from the other. Thus $r$ is incompatible with both $p,q$. The two-edge test forces $s(A)\ge2$, so $s=2$, $s(A)=2$, $s(B)=0$. This is another outcome for the slack-two stage. In fact adding $pqx,xrb$ to $A$, with $b$ the contact of $B$ and now treated as a fresh leaf, gives a zero-slack system with a leaf. It is subcubic since the contacts lost incident edges. The slack-zero classification gives a ten-point system. Also $y$ differs from $b$ and is incompatible with it in $B$, since we can hit the private pair from $A$. Thus $B$ is small. Again $R$ is obtained by identifying a leaf of a small piece with a noncubic point of another small piece.
+If $r=2$, weight at least fourteen with at most five capacity units requires five pieces. At most three contain a $b_j$, and at most one more can meet the extra link back to $u,v$. If $g$ was removed, any other piece has only one possible link. If $g$ survived, the pieces without $b_j$ have total weight at most six, also impossible. If $r=1$, then $i=0$. If $g$ was removed, the $b_j$ would have to be on the same side, since choosing two in different pieces already covers $g$. Other pieces have at most one possible link, and weight four is insufficient. If $g$ survived, its piece contributes at most four, and all others at most three together. Equality would give slack zero on the piece of $g$ and a second piece touching the removed link. Prescribe two of the $b_j$ in the first and hit the link in the second. This contradiction gives $r=0$. Now $B$ is connected, since $L$ was connected and $g$ joins the three ends. By the edge test at slack at most four, $B$ is a single triple. Thus $J$ has ten points, seven edges and transversal number four.
 
-In all remaining disconnected cases $k=2$ and each component receives two contacts. If each receives a whole pair, each must also contain a member of $U$ other than $x$ by criticality. In each component such a member must differ from both contacts and be incompatible with both, as the other component can cover its pair. The two-edge test forces total slack at least four, impossible.
+If there is no $F$, sparsity must fail. The minimal violating set in $L+f$ uses all three units of deficit at the points of $f$, so it is the whole connected system. In particular $D(J)=2$. Since $s=3p-D+4$, this requires $s=2$. We give the repair for this case below.
 
-Thus both removed edges cross. In each component a member of $U$ other than $x$ differs from both contacts and is incompatible with both. Indeed the other component can cover either remaining edge. At slack at most one we proved that there is room for at most one such member in each component and that the contacts are compatible except in a single triple. The extension to slack two will be proved separately below. As there must be at least two members in total, there is one per component. If either pair of contacts is compatible, choose both and prescribe the member in the opposite component. Consequently both components are single triples. Restoring the deleted points gives one of the ten-point systems.
+### Removing a degree-two member of $U$
 
-Now suppose $R-x$ is connected. Its slack is $s-1$, so $s\ge1$, and $D(R-x)=D(J)+1\ge3$. If it has a leaf, the already established classification for the lower slack makes it a ten-point piece. The two-spoke check below rules this out.
+First consider $E=3$. Then $s=3$, $r=1$ and the weight sum is nine. The capacity total is at most three so there are three pieces of slack one, none with all pairs compatible. Thus all three are tens. The links in $L$ have contact sizes $2,2,3$, coming from the two edges of $x$ and one redundant edge. The unavailable-point matching rule applies to every subgroup. Hence there is a perfect matching between links and pieces.
 
-**Spoke checks.** In a restoration of two or three edges through a fresh point the pairs of contacts are disjoint, the members of each pair are nonadjacent and all contacts were noncubic. The [extension check](check_leaf.py) tries all such pairs on each ten-point piece and enforces subcubic degree, linearity and exclusion of $F$. None of the 85 and 83 two-spoke restorations has $\tau=4$ with four unavailable noncubic points or with three such points including a leaf. The repeated member of $U$ would have to be a leaf in $R$. None of the 104 and 98 three-spoke restorations has minimum degree at least two and $\tau=5$.
+Here is a small finite obstruction, implemented in `three_tens` in [the checker](check_thirty_three.py). In a ten label the leaf and its two neighbours $0,1,2$. The only incompatible noncubic pairs are $01,02$. Every member of $U$ other than $x$ must have one of these labels. Indeed assign each link to a different piece by the matching. If the member were compatible with any choice of contact on that assigned link, we could prescribe it while hitting all links by minimum transversals, impossible.
 
-This finishes the slack-zero step, since the connected case requires $s\ge1$. For the higher steps, outside of the small outcomes already recorded we can apply the connected case to every degree-two point of $U$. Therefore $R$ has minimum degree two. Any leaf would either persist or become an isolate. Each member of $U$ occurs only once, so there are four, and every neighbor of each is cubic in $R$ because deletion leaves no leaf. In particular no two lie on a common edge.
+* Enumerate for each link the multiset of its pieces, two pairs and a triple. Keep all choices permitting a perfect matching. For a singleton incidence in a piece record the special label $0,1,2$ or an ordinary contact. A double or triple incidence is treated as ordinary. It can be met together with any prescribed noncubic point, by the two-edge test since contacts on the same link are nonadjacent. Allowing it to consume no degree from the special labels only enlarges the possibilities. For single incidences allow at most two occurrences of $0$, one each of $1,2$, and no label $0$ in a piece on both links at $x$.
+* The list of candidates for $U$ in each piece starts with the special points having room for one more incidence. Try all assignments of the three links to two or three incident pieces. A doubly assigned piece can meet both unless the two labels form a forbidden pair. For each feasible assignment empty the candidate list of any unused piece, and in each singly assigned piece retain only candidates incompatible with its assigned incidence. These removals follow by prescribing a candidate while hitting all links.
+* At least two candidates must remain in total. With exactly two, one has to be a leaf of $L$, for a repeated member. A piece with an empty candidate list has no link to $u,v$. Thus it cannot hit all its internal links alone, by criticality of $J$. In particular it needs at least two, and if just two, their labels must be incompatible.
 
-### Four degree-two contacts
+None of the 74,838 label assignments survives these necessary conditions.
 
-A set of at least two points is tight if its induced edge count is its size minus two. Two tight sets meeting in at least two points have tight union by sparsity. In a tight set with more than two points every point lies on an induced edge.
+We can therefore suppose $E=2$ whenever we remove a degree-two member of $U$. Then $K=L-x$ is critical with weight sum $5-s$. Every point in it is available. The capacity bound in (4) allows at most two components.
 
-**No proper tight set contains $U$.** First consider any $L=R-x$ for $x\in U$. It is connected with slack at most one. Suppose its edges split into two connected parts $A,B$ on their own supports meeting in $q=1$ or $2$ points. Then
+**Two components.** Each has positive slack and their slacks sum to $3+s\le6$. Both have incompatible pairs since neither can have capacity two. Both must meet the links of $x$. A component not meeting them could include any of its members of $U$ while keeping a minimum transversal in the rest of $L$, and without such a member connectivity of $J$ fails.
+
+If one component $B$ receives only one contact $b$, it must contain a member $y$ of $U$ by criticality. The other side $A$ has a private pair and a crossing contact. That crossing contact is incompatible with both points of the private pair, or we could prescribe $y$ in $B$. By the two-edge test $s(A)\ge4$. Consequently $s\ge2$ and $s(B)\le s-1$. Add the two edges of $x$ to $A$, treating $b$ as a fresh leaf. This is exactly the test augmentation and gives a critical system with slack $s(A)-3$ between one and $s-1$. It is subcubic and has fewer edges than $J$. Also $y$ is incompatible with $b$, since $A$ can meet its private pair. Hence $B$ comes from the lower slack lists, including $Z$ if necessary. This is precisely the second construction.
+
+If each component gets a private pair, each must contain a member of $U$ by criticality. In each, that member must be incompatible with both points of its pair since the other side can meet its own pair. Both slacks would be at least four, impossible.
+
+There remain two crossing pairs. In each component every member of $U$ there is incompatible with both contacts, since the other side can hit either pair. We claim that even at slack four or five, among noncubic points there is at most one such member, and the two contacts are compatible unless the component is a single triple.
+
+For nonadjacent contacts, the two-edge test gives a critical augmentation with a leaf, of slack one or two, strictly below the current $s$. Thus it is a ten or in $X,Y$ since it has more than one edge. Undo this augmentation by deleting a leaf and a degree-two neighbour on its edge. The `forks` check tests every such deletion where the transversal number drops by one, and every nonadjacent pair of noncubic points in the remainder. In 59 cases there is a noncubic point incompatible with both. In each of them it is unique and the pair is compatible.
+
+For adjacent contacts, if two different members had the property, they too would have to be adjacent by interchanging the roles of the pairs and applying the nonadjacent case. Outside a single triple, each adjacent pair has at least one nonleaf. Indeed (3) with $i\ge2$ at a neighbour of degree at least two gives slack at least six. Choose a nonleaf from each pair. They are incompatible, so (3) forces them to be adjacent of degree two. Deleting them cannot create any isolate. Thus their partners are also nonleaves. All four have degree two and every cross pair is adjacent. This is impossible since deleting the chosen two isolates either remaining point unless it lies on the common edge of the chosen pair.
+
+If the two contacts were themselves incompatible, there would be three pairwise incompatible noncubic points. They must be pairwise adjacent by the nonadjacent case. Outside a single triple two nonleaves among them have degree two. Deleting them cannot leave an isolate, so all three are nonleaves of degree two on a common edge. Here $E=3$, and the weight sum is at least three. Thus there are one or two components with all points available. With two, prescribe the third point and one contact in the other component as in the edge test. With one its slack is at most one. Prescribe the third point while hitting one of the other two edges by the two-edge test. In either case adding the deleted point on the last edge gives an incompatible pair. This proves the claim.
+
+There are at least two members of $U$ other than $x$, so each component has one. If either can hit both links, the other can prescribe its member. Thus both are single triples. This gives $s=1$, ten points, seven edges and transversal number four.
+
+**One component.** Its slack is $s-1$. If it has a leaf it is a ten, a single triple or in $X,Y$ by induction. To restore $L$ add $x$ on two triples. The four contacts are distinct and noncubic, in nonadjacent pairs. A minimum transversal of $K$ meeting both pairs must exist and these transversals are exactly the minimum transversals of $L$, since $x$ is unavailable. The `two_spokes` test in the checker intersects the two sets of minimum transversals hitting the pairs. Among 68,927 nonempty intersections, at most one point other than $x$ remains noncubic and unavailable. This contradicts $|U|\ge3$.
+
+Consequently for every degree-two $x\in U$, $L-x$ is connected, critical and leafless. In particular $L$ has minimum degree two, each neighbour of $x$ in $L$ is cubic, no two members of $U$ are adjacent, and $U$ has four distinct members.
+
+### Four unavailable points of degree two
+
+Call a point set of size at least two **tight** if it spans its size minus two edges. Two tight sets meeting in at least two points have tight union by counting. Each point of a tight set of size at least three lies on an internal edge.
+
+First we show that **no proper tight set in $L$ contains $U$**. We need a separation calculation in $K=L-x$. Suppose its edges split into two nonempty systems $A,B$ on their own supports sharing $q=1$ or $2$ points. We may assume both are connected. For $q=1$ this is automatic, and after ruling out $q=1$ it follows also for $q=2$, as otherwise some component on one side meets the rest at just one point. Put $\delta=\tau(A)+\tau(B)-\tau(K)\ge0$. We have
 
 ```math
-s(A)+s(B)=s(L)+6q+1-24\bigl(\tau(A)+\tau(B)-\tau(L)\bigr).
+ s(A)+s(B)=s(K)+8q+4-33\delta .
 ```
 
-The bracket is a nonnegative integer and so must be zero. Each shared point is unavailable on at least one side, ruling out $q=1$. The same exclusion holds without connectedness of the two parts, since splitting at a single common point gives a connected split there. For $q=2$ both parts must be connected since otherwise there is such a one-point split.
+Each side has nonnegative slack. For example if $A$ is not critical, discard $r\ge1$ redundant edges to criticality. Pieces containing shared points contribute at most $4q$ to the weight sum. All others see at most the $r$ links in $K$, hence contribute at most $3(r-1)$ by (2). Thus $s(A)\ge7+4r-4q$. Since $s(K)\le2$, we have $\delta=0$. Each shared point must be unavailable on at least one side, as otherwise the two minimum transversals could save one point.
 
-Both unavailable points must be on the same side, of slack at most fourteen. They are leaves. Indeed deleting an unavailable degree-two point here leaves at most $k-3-6i$ units of slack with $k+i\le4$. Thus there are three or four components and all have slack at most one. We can prescribe the other point while meeting both removed edges from distinct components, except possibly when that point is in a component with a whole pair and the other components meet just the opposite edge. Then use the two-edge test to meet the pair while prescribing this point. All these choices contradict unavailability.
-
-The leaves are on distinct edges. Adding a triple on them and a fresh point raises $\tau$ by one, so this side has slack at least thirteen. The other side has slack at most one and its two shared points are incompatible. Indeed deleting both leaves on the first side must lower $\tau$, by (2) with at most four components. Choosing both on the other side would therefore contradict additivity.
-
-Now let $W$ be a proper tight set in $R$ containing $U$. Its six units of degree deficit include four at $U$, leaving at most two incidences from inside points to exterior edges. There are at least two exterior edges by minimum degree two. In $R-x$ the inside and outside edge families are still nonempty, since $W$ has at least four edges meeting $U$ and at most one exterior edge at $x$. At least two shared points are required by the split argument. Hence the two exterior incidences are at distinct points $r,t$ outside $U$, unchanged by each deletion. Each point has degree two inside and one outside.
-
-The exterior part is fixed. If it has slack at most one, $r,t$ must both be leaves inside after every deletion, impossible as each has only two inside edges and each meets at most one member of $U$. If it has slack at least thirteen, $r,t$ are incompatible inside after every deletion, so at least one is a leaf. Every $x$ then meets one of them. All four incidences of $r,t$ inside are needed. In particular the points are nonadjacent and each $x$ meets just one of them. After deleting $x$ they are a nonadjacent leaf and nonleaf, contradicting (4).
-
-**Adding a triple.** For each of the four triples on $U$, the addition preserves linearity and the degree bound. It increases $\tau$ by one, giving slack $s-4\lt0$. Thus it creates $F$ or its points lie in a tight set in $R$. For $D(J)\ge3$ at most one triple can avoid $F$, by the union property and the preceding exclusion.
-
-For $D(J)=2$ we only need $s=1$. If a triple avoids $F$, take the unique minimal violating set in the augmented system, which has $D=1$. If that set contains a degree-two point of the augmented system, the point has a cubic neighbor inside, since only three degree-two points exist altogether. Deleting this neighbor restores sparsity and gives a connected system of slack zero with a leaf and $D=3$. This leads to the excluded three-spoke restoration. Thus the two original degree-two points outside $U$ are both outside the minimal set. Two such sets from different additions, viewed as tight sets in $R$, would have proper tight union containing $U$, again impossible.
-
-In both ranges at least three triples create $F$. Any triple avoiding $F$ lies in a proper tight set containing exactly three members of $U$.
-
-**Finite obstruction.** Write the two edges through each $x\in U$ as pairs on the other points, colored $x$. There are eight distinct pairs, two disjoint pairs of each color. At most four points belong to three pairs. Indeed deleting $U$ lowers $\tau$ by at most three since its points are unavailable. Thus (2) gives $S\le24+k-6i$ with $k+3i\le16$, and each point in three pairs becomes isolated.
-
-A new $F$ on adding a color triple has two possible forms. If its center lies in the new edge, the two pairs of the center color form opposite edges of a four-cycle whose other edges have the other two colors. Otherwise there is a point on three pairs, one per color, with the three other ends forming an old edge. This edge cannot contain a colored pair or a point already incident with three pairs.
-
-Here is the [four-color check](check_leaf.py). Each two colors occur together in a triple creating $F$, so their supports intersect. Enumerate multisets of nonempty subsets of the colors of size at most three, one subset per vertex, with four occurrences of each color and at most four subsets of size three. Pair the four occurrences of each color in all three ways. Reject repeated pairs. When the four-cycle witness is present we need no extra edge. Otherwise try the old edges just described or mark this color triple for the tight-set test. At most one triple can be marked. Retain only linear, subcubic, $F$-free patterns of the eight original edges and the selected old edges.
-
-Thirty patterns already contain eight edges on ten points including all four colors. This tight set cannot be proper and cannot be all of $R$ since $6\cdot10+5\cdot8+1-24\tau$ cannot be sixteen or seventeen. In the other 96 patterns exactly one triple is marked. Test all intersections of a putative tight set with the displayed points containing just the three marked colors among $U$ and at least one whole incident edge for each of them. All edges on these points of $U$ are displayed. At least four incidences from inside points to exterior edges are already visible, exceeding the budget of six together with the three degree deficits at the marked colors.
-
-This proves the classification at slack one. It also completes the four-contact case needed at slack two.
-
-## The slack-two cases
-
-We first justify the extension of the two-contact argument used in the disconnected case. Let $p,q$ be distinct noncubic contacts and $y$ a third noncubic point incompatible with both in a connected subcubic piece $B$ of slack two with at most $M-3$ edges. We show that $y$ is unique and $p,q$ are compatible.
-
-If $p,q$ are nonadjacent, add $pqw,wyz$ as in the two-edge test. The result is subcubic with slack zero and a leaf, hence a ten-point system. The [fork check](check_twenty_four.py) removes either nonleaf neighbor $w$ of the unique leaf, dropping the isolate. It tests all nonadjacent noncubic pairs of the remaining system against its minimum transversals. For the eleven choices with a common incompatible noncubic point, this point is unique and the pair compatible.
-
-For adjacent $p,q$ we need one observation from (4). An incompatible nonadjacent leaf and nonleaf in $B$ force the following eight-point system. Delete the leaf and the nonleaf, which has degree two. The three removed edges each give two contacts. Two zero-slack components remain, each meeting at least two removed edges. If a pair is wholly in one component and another edge crosses, the two-edge test permits hitting that pair together with the contact of the crossing edge. More explicitly, with two crossing edges use the other component to hit the remaining crossing edge. With one crossing edge each component has a whole pair, and the second component can hit its own pair. Either way all three edges could be covered without paying for the removed points, impossible by (2). The meeting condition excludes zero crossing edges.
-
-Thus all three edges cross. The three contacts on each side are distinct and pairwise incompatible, or we could again hit all three edges. In a zero-slack piece this forces a single triple. Indeed the two-edge test would force the contacts pairwise adjacent, and in a nonsingle piece at most one could then be a leaf, leaving two compatible nonleaves. Hence the system has disjoint triples $012,345$ and edges $036,147,257$ where $6$ is the leaf and $7$ the nonleaf. In this system $7$ is the only nonneighbor incompatible with $6$. To include $6$ and any one point on $14$ or $25$, choose a point on the other pair in the opposite triple. Also $7$ is not adjacent to either neighbor of $6$.
-
-Return to the adjacent contacts $p,q$. At least one is a nonleaf. If $y$ is a leaf, it must be adjacent to each nonleaf contact by the observation, since otherwise the other contact could not be adjacent to the exceptional nonleaf and incompatible with $y$. No contact can then be a leaf, since a nonleaf cannot have two leaf neighbors. Thus $y$ is the third member of the edge through $p,q$.
-
-If $y$ is a nonleaf and one contact is a leaf, it is adjacent to that contact by the same eight-point observation. Otherwise the other contact, a neighbor of the leaf, is nonadjacent to $y$ and a nonleaf, hence compatible with $y$ by (4). Again $y$ is the third member of the contact edge. Finally if all three are nonleaves, $y$ must be adjacent to both by (4). If they are on three distinct pair edges, deleting $p,y$ isolates $q$, since $q$ has degree two, contradicting (4). This proves uniqueness in all cases. The edge result rules out incompatibility of $p,q$ as well.
-
-### How slack two can arise
-
-Suppose $J$ results from deleting a cubic point of $H$ and stays connected with a leaf. By (3) there were no isolates, so $D(J)=D(H)+2\ge4$ and $s(J)\le2$. The leaf classification excludes $s(J)\le1$. Thus $s(J)=2$, $s(H)=-1$, and the original cubic point costs one in the minimum transversal.
-
-If a leaf of $J$ has a cubic neighbor $x$, delete $x$. Formula (3) forces exactly one isolate, two components of slack zero and five contacts. Write $z$ for the isolated leaf and $y$ for the remaining contact of $zxy$. The components meet at least two different removed edges each and have two and three contacts respectively. If $y$ is in the smaller contact group, prescribe it there. The opposite group has a private nonadjacent pair and one other contact, so the two-edge test lets us hit both remaining edges. This contradicts (2) with $r=0$. Thus the two other edges both cross, with $y$ in the three-contact group. Its two companions must each be incompatible with $y$, and the two contacts across from them must be incompatible with one another. Otherwise again all edges can be hit without paying for $x$. Each side has a leaf by (4), hence is small. This is the first finite case.
-
-If no leaf has a cubic neighbor, use the basic removal with $s=2$. The extension just proved validates the argument for two contacts on each side. All cases were excluded there except when $R$ is formed by identifying a leaf of a small piece with a noncubic point of a second small piece. This is the second finite case.
-
-### The last extension check
-
-The [checker](check_twenty_four.py) constructs the two families directly, retaining $D(J)\ge4$, linearity, subcubic degree and exclusion of $F$.
-
-1. For the first family choose the three contacts on one small piece with $y$ incompatible with both others. Choose the incompatible pair on the other small piece. Add the two crossing spokes in both orders and the edge on $x,y,z$.
-2. For the second family perform each permitted identification. Use the unique leaf of a ten-point piece or any fixed point of a single triple on the first side by symmetry. In $R$ of slack seventeen choose two distinct pairs of nonadjacent noncubic unavailable points. Allow the pairs to meet. Add $zuv$ and extend the two pairs by $u$ and $v$ respectively.
-
-The checker lists minimum transversals by branching on the chosen point of the first uncovered edge. It retains $J$ of slack two and tries all choices of three disjoint pairs of nonadjacent noncubic points including every leaf among the six contacts. These cover every possible restoration of $H$, which itself has no leaf by the classification. If some minimum transversal of $J$ hits all three pairs then $\tau(H)$ cannot be one larger. Otherwise the checker tests for $F$ in the restoration.
-
-Each family gives 36 records on fifteen points and 16 on twenty-two points, without dividing by symmetries. Among all the choices only 48 restorations from the first family and 40 from the second pass the minimum-transversal test. Every one has $F$. Thus deleting a cubic point with a degree-two neighbor in $H$ must disconnect $H$.
-
-## Finishing the proof
-
-Delete a cubic point $x$ whose removal disconnects $H$. By (3) there are two components with total slack at most three, so every point in them is available. Each component meets at least two of the three spokes through $x$. Call the six neighbors of $x$ its terminals.
-
-If a component $B$ has two terminals, replace it by a single edge on these and a fresh point. If it has three terminals on different spokes, replace it by a single edge on the terminals provided the three opposite terminals do not form an edge. These operations preserve linearity. The first adds an edge with a leaf, and in the second any new $F$ would have to use the replacement edge opposite the edge on the other three terminals, since all three replacement points have degree two. For sparsity check sets containing the new edge. With $b$ points of the opposite side, at most $1+\max(0,b-2)$ edges occur without $x$. Including $x$ adds at most $\min(3,b)$ edges. Both counts give the required deficit.
-
-For the resulting system $H'$ one has $\tau(H')\ge\tau(H)-\tau(B)+1$. Indeed a transversal must use a point of the replacement edge. Extend a selected terminal to a minimum transversal of $B$ retaining the other choices, or exchange the fresh point for a minimum transversal of $B$. Thus $s(H')\le s(H)-s(B)$ because a single triple has slack zero. By minimality a replaceable component must already be a single edge. Two terminals would then leave a leaf in $H$, impossible.
-
-Hence there are three terminals per side. If all spokes cross, at least one side is replaceable since two opposite terminal edges form $F$ with the spokes. Otherwise each side has one private pair and one contact of the crossing spoke. The latter must be incompatible with both members of its private pair, since the other component could hit the remaining spoke. The private pair is nonadjacent. The two-edge test requires at least two slack units in each component, impossible.
-
-We conclude that every cubic point with a degree-two neighbor has a triple of degree-two neighbors, one from each spoke. Such a cubic point cannot be adjacent to another cubic point. The third member of their shared edge would have degree two, so both cubic points would require the other edge through this third member as their terminal triple. The remaining edge of each point of that triple would then contain both cubic points, contradicting linearity.
-
-The system $H$ has minimum degree two and by sparsity contains a degree-two point. Connectivity now implies no two cubic points are adjacent. If $a,b$ count cubic and degree-two points, then $b\ge3a$ by counting neighbors, and $b=3D\ge6$. By [Ouahchi’s inequality](https://github.com/aminouahchiao-lab/erdos-757-8-15-Proposed-Improved-Bound/blob/c820c6797cb36e4bc1f39d9a0bd1597b78195f92/paper.tex) we have $15\tau\le3n+4m+2$. Consequently
+For an unavailable shared point on side $A$, delete it and reduce to criticality. Put $E=d_A+r$ with $d_A$ its degree in $A$. Now at most $q-1$ pieces contain remaining shared points. Hence
 
 ```math
-15s(H)\ge3(6n-7m-11)=3(4b/3-a-11).
+ s(A)\ge8+7E+4-4(q-1)-3(E-1)=19+4E-4q .
 ```
 
-Here $4b/3-a\ge b\ge6$, so a negative integral slack requires $b=6$ and $a=2$. In that case all six edges are covered by the two cubic points, directly contradicting negative slack. This proves (1).
+For $q=1$ this exceeds fourteen. For $q=2$ the two shared points must be unavailable on the same side $A$, since twice fifteen exceeds twenty-two. We can now use the unavailable-point matching rule and get $s(A)\ge12+4E$. Thus $s(A)\ge20$ if either has degree two in $A$.
 
-## Reproduction
+In fact $s(A)\ge19$ in all cases. Deleting **both** shared points has to lower $\tau(A)$, since otherwise (1) and (2) give $s(A)\ge23+4E$ with $E$ now counting all removed edges and no shared points left. This also proves the shared points are incompatible in $B$. A minimum transversal of $B$ containing both would combine with a transversal of the reduced $A$ to beat additivity. If both are leaves of $A$, they must be nonadjacent since otherwise adding either one back alone would give availability. Join them by a triple with a fresh leaf. The resulting system is in the class and has slack $s(A)-18$. If critical it has positive slack because of the leaf. Otherwise the added edge survives deletion of $r\ge1$ redundant edges, and pieces other than its component have at most $r$ possible links in $K$. Hence the slack after addition is at least $4+7r-4-3(r-1)\gt0$.
 
-Use Python 3.12 or later with assertions enabled. Run [the ten-point enumeration](check_local.py), [the spoke and four-color checks](check_leaf.py) and [the two-contact and final extension checks](check_twenty_four.py) from this directory. The enumeration bounds are part of the proof. The checks cover the finite alternatives only.
+Now suppose $S$ were a proper tight set in $L$ containing $U$. Of the six units of degree deficit from three inside $S$, at least four are accounted for by $U$. There are at most two incidences with exterior edges, meaning edges not entirely within $S$. At least two exterior edges exist as $L$ is connected with minimum degree two. After deleting any $x\in U$ both sides still have edges, since $x$ has at least one incident edge inside, and all four members of $U$ lie on distinct internal edges. The two sides must share at least two points in $K$ by the calculation above. Thus there are exactly two exterior incidences, at distinct points $h,j$ outside $U$, unchanged by all four deletions. Each has degree two inside and one outside before deletion. All edges of $L$ through members of $U$ are internal.
+
+The inside after each deletion has deficit $D=3$, since $x$ loses both its edges inside and no other point becomes isolated inside. Its slack is therefore one modulo three. The exterior side is fixed. If it is the side $B$ of smaller slack, the inside has slack at least nineteen and at most twenty-two. It cannot have slack twenty-two since the exterior side would have slack zero with leaves $h,j$, impossible by the noncritical estimate and the zero-slack case. Thus the inside has slack nineteen. Both $h,j$ must be leaves inside after each deletion, since a degree of two costs at least twenty. Neither can be adjacent to all four members of $U$ on just two inside edges.
+
+If the exterior side is $A$, the inside has slack at most three, hence one. It is critical by the noncritical estimate. So $h,j$ are incompatible inside, and at least one is a leaf there. Each of the four members of $U$ must therefore be adjacent in $S$ to at least one of $h,j$. There are just four incidences available at $h,j$, and each can meet at most one member of $U$. Thus each member uses just one incidence, and no edge contains both $h,j$. Deleting any $x$ leaves a nonadjacent leaf and nonleaf, which are compatible. This proves the assertion about tight sets.
+
+### Adding the four possible triples
+
+For each of the four triples $f$ of $U$ the system $P=L+f$ is linear and subcubic, with $s(P)=s-5\lt0$. The same criticality argument as for leaves in $L$ shows that this either creates $F$ or fails sparsity. In the latter case there is a tight set in $L$ containing $f$. When $D(J)\ge3$ at most one triple can avoid $F$, by taking the union of two tight sets and using the preceding assertion.
+
+Here is the promised repair when $D(J)=2$, which as noted requires $s=2$. Suppose there is no $F$ and take the unique minimal violating set of $P$ as in the zero-slack proof. If the set contains a degree-two point of $P$, some neighbour of it in the set is cubic there, since there are only three deficit units and its two edges have four distinct other points. Delete that cubic neighbour $v$. Sparsity is restored and $P-v$ has $D=3$ and slack at most one. If $r\ge1$ redundant edges are then deleted, there are at most $(3+r)/2$ nontrivial components. By (1) the slack before the further deletions is at least $5r-2$, impossible. Thus $P-v$ is critical. There are no isolates since $P$ has minimum degree two in the four-member case. In the earlier case of adding a triple on leaves, the minimal violating set is the entire system, so this also holds. Hence $P-v$ is connected, and has a leaf. By the already completed slack-one case it is a ten. The [three-spoke test on tens](check_leaf.py) tries all restorations by nonadjacent pairs with distinct noncubic contacts. None of the 104 and 98 respective linear subcubic extensions avoiding $F$ has both minimum degree two and transversal number five, as would be required by $s(P)=-3$.
+
+This finishes the earlier case of adding a triple on leaves. In the four-member case $L$ has six degree-two points. The minimal violating set must avoid both such points outside $U$ and the fourth member of $U$, as these have degree two in $P$. Thus it is proper and tight in $L$. Two such sets for different triples would have a proper tight union containing all four, impossible. Consequently in every case at least three of the four additions create $F$. Any exception belongs to a proper tight set containing precisely three of the four points.
+
+Use the [four-colour enumeration](check_leaf.py), as follows. In the eight triples on the four members of $U$ replace each member by a colour on the pair of other points. The pairs form a simple graph of maximum degree three, with two disjoint pairs of each colour. In a new $F$ there are two alternatives.
+
+* If the added edge contains the centre, the two pairs of its centre colour are opposite edges of a four-cycle with the two other colours on the remaining edges.
+* Otherwise three differently coloured pairs meet at the centre and their other ends form an old triple. This triple contains no coloured pair or vertex incident with three pairs.
+
+Since at least three additions create $F$, the supports of any two colours meet. Enumerate the multiset of nonempty incident colour sets at points, of sizes at most three, with each colour used four times. Choose one of the three perfect matchings per colour, discarding repeated pairs. For each colour triple with no four-cycle witness choose an old triple as above, or mark the colour triple as needing the tight set test. At most one mark is allowed. Check linearity, the degree bound and exclusion of $F$ in the displayed old triples together with the eight original ones.
+
+Thirty patterns already have eight edges on ten points including all four members of $U$. They give a tight set, impossible even if it is the whole of $L$ since $8\cdot10+7\cdot8+4-(s+21)$ is not divisible by 33 for $1\le s\le3$. In the remaining 96 patterns there is one mark. Try all intersections of the required tight set with the displayed points, containing precisely the three marked colours and an entire incident edge of each. All edges on the marked colours are displayed, so this is necessary. In each case at least four incidences from inside points to exterior triples are already visible. Together with three deficit units at the marked colours this exceeds six. This excludes the last case and completes the classification in order of slack.
+
+## The final attachments
+
+We return to $J=H-x$ for a cubic point $x$ of $H$, with $J$ connected and containing a leaf. Since $D(J)\ge4$, neither a ten nor a single triple can occur. The list now has only 22, 15 and 34 point cases. To restore $H$ the six contacts on the three edges through $x$ must be distinct noncubic points of $J$ in nonadjacent pairs, and include all its leaves. No minimum transversal of $J$ can meet the three pairs, since $\tau(H)=\tau(J)+1$.
+
+The [attachment verifier](check_thirty_three.py) generates both constructions as specified. It fixes the order of $a,b$ in the first by allowing both orders of $c,d$. In the second the leaf chosen is unique or lies in a single triple. It takes unordered pairs of candidate pairs since $u,v$ are interchangeable. It checks the degree limit, linearity and exclusion of $F$. No quotient by all isomorphisms or test of sparsity on the generated cases is needed.
+
+| Points in $J$ | Generated cases | Choices of three pairs | Choices missed by all minimum transversals |
+| --- | --- | --- | --- |
+| 15 | 72 | 96,428 | 88 |
+| 22 | 32 | 386,827 | 0 |
+| 34 | 672 | 86,656,890 | 0 |
+
+The choice count uses a distinguished leaf to specify the first pair. In each of the 88 missed cases the restored system fails the structural checks. For the minimum transversal calculation, branch on the point used on any one remaining triple, remove its incident edges and add one to the least remaining cost. The empty system has cost zero. A set of three specified contacts extends to a minimum transversal exactly when deleting those points lowers the cost by three. The program first checks a sample of actual minimum transversals for witnesses, then tests all eight ways of prescribing a point from each pair whenever this first step gives no witness. Thus success is independent of sampling. This exhausts the cases and proves (C), hence $11\tau\le3n+2m$.
+
+## Sidon subsets
+
+Suppose $A$ is a finite set of $N$ real numbers with at least five positive distances on any four points. Take the triples in arithmetic progression. By [Ma and Tang, Lemmas 2.5 and 5.2](https://arxiv.org/pdf/2602.23282v2), they form a linear system avoiding $F$. No point can be the middle of two progressions, since two different reflected pairs about it give four points with at most four distances. The least and greatest points used by any nonempty family cannot be middles in the family, giving sparsity. Also a collision of sums of pairs on four distinct points would give two different pairs reflected about the same point. Consequently a set avoiding the progression triples is Sidon, including the condition on repeated summands.
+
+With $n$ nonisolated points, $m$ edges and $c$ nontrivial components we get $m\le n-2c$. Removing a minimum transversal leaves a Sidon subset of size at least
+
+```math
+ N-\frac{3n+2m}{11}\ge\frac{6N+4c}{11}.
+```
+
+For reproduction use Python 3.12 or later with assertions enabled. Run [the ten-point enumeration](check_local.py), [the spoke and four-colour checks](check_leaf.py) and [the slack and attachment checks](check_thirty_three.py). They use only the standard library and verify the finite cases of this argument.

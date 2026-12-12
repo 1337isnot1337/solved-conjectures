@@ -14,7 +14,7 @@ The exact exception list has an independently reviewed written proof and exact i
 
 ## Erdős’s Sidon subset problem (partial lower bound)
 
-No Lean formalization of the $13/24$ bound is claimed. The argument uses a written proof and a finite check of its local cases. [Proof and verification record](../results/erdos-757-sidon-subsets/).
+No Lean formalization of the $6/11$ bound is claimed. The argument uses a written proof and a finite check of its local cases. [Proof and verification record](../results/erdos-757-sidon-subsets/).
 
 ## Erdős’s triangle-free bipartization conjecture (Vega partial theorem)
 

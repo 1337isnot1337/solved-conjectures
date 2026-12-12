@@ -1,4 +1,4 @@
-"""The spoke and four-color reductions in PROOF.md. Standard library only."""
+"""The finite reductions for PROOF.md. Standard library only."""
 
 from collections import Counter
 from functools import reduce
@@ -53,7 +53,7 @@ def eligible_remainder(edges):
 
 
 def small_extensions():
-    # The two representatives in check_local.py.
+    # The two representatives in check_thirteen.py.
     for extra in ("367 468 479 589", "367 468 569 789"):
         base = tuple(sum(1 << int(x) for x in e)
                      for e in ("012 134 235 " + extra).split())
@@ -88,8 +88,7 @@ def supports():
 
     def extend(need, chosen, start):
         if not any(need):
-            if sum(t.bit_count() == 3 for t in chosen) <= 4:
-                yield chosen
+            yield chosen
             return
         for index in range(start, len(masks)):
             t = masks[index]

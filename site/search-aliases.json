@@ -1,7 +1,7 @@
 {
   "erdos-1146-expansion": ["Erdős problem 1146", "Erdos 1146", "essential component", "Schnirelmann density", "binary digit changes", "powers of three", "multiplicatively independent bases", "decimal powers of two", "3-smooth numbers", "Subspace Theorem"],
   "erdos-36-minimum-overlap": ["Erdős problem 36", "Erdos 36", "minimum overlap constant", "signed differences", "window moments", "Swinnerton-Dyer"],
-  "erdos-757-sidon-subsets": ["Erdős Problem 757", "Erdos 757", "Sidon subsets", "(4,5)-sets", "Ma and Tang", "Ouahchi", "Iqbal", "13/24", "constant 5b", "arXiv:2602.23282"],
+  "erdos-757-sidon-subsets": ["Erdős Problem 757", "Erdos 757", "Sidon subsets", "(4,5)-sets", "Ma and Tang", "Ouahchi", "Iqbal", "Turcotte", "I11", "6/11", "constant 5b", "arXiv:2602.23282"],
   "akbari-ghandehari-hadian-mohammadian-commuting-graphs": ["Akbari Ghandehari Hadian Mohammadian", "AGHM conjecture", "commuting graph", "finite matrix rings", "M_m(F_q)", "arXiv:2610.37150", "Shahverdi Shahverdi", "Abdollahi", "Dorbidi", "Jacobson radical", "odd matrix rings"],
   "micheli-papikian-drinfeld-isogeny-stabilization": ["Micheli Papikian", "Conjecture 3.10", "arXiv:2604.17080", "Drinfeld module", "supersingular Drinfeld module", "isogeny spaces", "stabilization index", "skew polynomial", "division algebra", "maximal order"],
   "shramov-kourovka-21-121b-p-jordan": ["Shramov", "Constantin Shramov", "Kourovka 21.121", "Kourovka 21.121(b)", "21.121(b)", "p-Jordan", "p-Jordan group", "p-Jordan exponent", "arXiv:1401.0300", "Chermak Delgado", "CFSG", "Jordan theorem"],

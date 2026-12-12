@@ -1,4 +1,4 @@
-"""Ten-point leaf cases in the proof of the 13/24 bound. Python 3.12+."""
+"""Ten-point leaf cases in the proof of the 6/11 bound. Python 3.12+."""
 
 from collections import Counter
 from itertools import chain, combinations, permutations, product
