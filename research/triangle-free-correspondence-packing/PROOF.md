@@ -4,6 +4,8 @@
 
 In particular, take a $k$-fold correspondence cover of a triangle-free base graph of maximum degree at most $d$. Ignore edges internal to parts, which cannot affect a transversal. Each remaining triangle would project to a triangle of the base, and each vertex has at most one neighbor in each adjacent part. Thus the theorem applies. Consequently the correspondence packing number of the base is at most $(1+o(1))d/\log d$ uniformly over these graphs, as asserted in [Conjecture 12 of Cambie, Cames van Batenburg, Davies and Kang](https://arxiv.org/pdf/2110.05230v2#page=8). This also applies to list packing by using equal-color conflicts. More generally, the theorem requires triangle-freeness and the degree bound only on the cover with internal edges removed. It therefore gives the triangle-free case of Conjecture 15 with leading constant one. We prove a sufficient common integer size for each degree bound, without assuming monotonicity of the packing property.
 
+For clarity, one can take a single sequence of sizes with ratio tending to one. For $C=1+1/a$ choose increasing integer thresholds $d_a$ tending to infinity above which the theorem holds, for $a=1,2,\ldots$. On $d_a\le d\lt d_{a+1}$ use the size for this $C$. The rounding contributes at most $\log d/d$ to the ratio.
+
 ## 1. Model and strategy
 
 Think of each part as a set of local colors. Discard edges internal to parts. Make one square **board** of order $k$ per part, with rows the transversal indices and columns the local colors. For each edge of $H$, join its endpoint columns in the same row across boards by a **conflict**, once for each row. We need a perfect matching of cells in each board with no conflicts among selected cells. This is equivalent to the theorem.
@@ -14,7 +16,7 @@ Call a row or column a resource. In each round, propose cells independently and 
 
 One proposal can affect many terms of a load when there are many four-cycles. We group some of the cells in common neighborhoods. Members of a group skip ordinary proposals in that round. Instead their weights occasionally receive a shared random multiplier. Most such updates erase the group. A rare large increase erases opposing cells that would see too much of it. The multiplier law lets us control both the cost in erased mass and the upward variance by the drop in weighted conflicts. A counter at **each end** of the conflicts keeps track of the remaining effects of the groups.
 
-The proof uses the [group construction and multiplier estimates](groups.md), [one-round calculations](estimates.md), [simultaneous concentration](concentration.md), [flow criterion](flow.md) and [completion lemma](completion.md). The rounds begin with all weights $1/k$.
+The proof uses the [group construction and multiplier estimates](groups.md), [one-round calculations](estimates.md), [simultaneous concentration](concentration.md), [flow criterion](flow.md) and [completion lemma](completion.md). The rounds begin with all weights $1/k$. In the flow argument we use only the deterministic sharp flow estimate. The rectangle bound needed as its input is proved with the group multipliers in the concentration argument.
 
 ## 2. Parameters and state
 
@@ -94,7 +96,7 @@ For use in the estimates define
  D_s'=\sum_{i\in s}u_{si}d_i,
  \qquad d_i=\beta\sum_{S\in\mathcal S}h_i(S)\psi(h_i(S)).
 ```
-Here $`\psi(h)=\mathbb E[X\mathbf1_{\{hX>R\}}]`$ for the mean-one multiplier conditional on a group update. Here $D_s'$ measures the expected loss of incident conflict weight from opposing group updates, before any other deletions.
+Here $`\psi(h)=\mathbb E[X\mathbf1_{\{hX>R\}}]`$ for the mean-one multiplier conditional on a group update. Thus $D_s'$ measures the expected loss of incident conflict weight from opposing group updates, before any other deletions.
 
 **Round lemma.** Under (1)–(2), the random choices can be made so that at each surviving resource
 

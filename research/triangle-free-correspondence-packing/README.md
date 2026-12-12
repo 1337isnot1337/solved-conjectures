@@ -4,7 +4,7 @@
 
 [Proof and roadmap](PROOF.md) · [Groups and multipliers](groups.md) · [One-round estimates](estimates.md) · [Concentration](concentration.md) · [Tracking issue #1508](https://github.com/1337isnot1337/solved-conjectures/issues/1508)
 
-Applied to the cover with internal edges discarded, this gives [Conjecture 12](https://doi.org/10.1002/rsa.21181) and the triangle-free case of Conjecture 15. The general clique-free case is outside the claim. The written argument is undergoing author checks and lacks independent review and Lean verification.
+Applied to the cover with internal edges discarded, this gives [Conjecture 12](https://doi.org/10.1002/rsa.21181) and the triangle-free case of Conjecture 15. The general clique-free case is outside the claim. The [author audit](REVIEW.md) includes a priority screen and [finite diagnostics](check.py). The written proof lacks independent review and Lean verification.
 
 ## Earlier partial theorem and approaches
 
