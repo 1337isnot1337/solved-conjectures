@@ -92,6 +92,7 @@ EXTERNAL_CREDIT = {
 }
 UNRANKED_SUPPLEMENTS = {
     "chow-conjecture",
+    "erdos-primitive-sequence",
     "quadratic-apn-mask-bound",
     "chen-diameter-conjecture",
     # Kept as later derivations after a confirmed earlier public resolution.
@@ -119,6 +120,8 @@ UNRANKED_SUPPLEMENTS = {
 SCOPE_LABELS = {"partial": "Partial result on an open problem", "supplement": "Unranked supplement"}
 PARTIAL_CATEGORIES = {
     "cameron-clow-path-perfect-cut": "Graph theory and discrete geometry",
+    "holroyd-talbot": "Graph theory and discrete geometry",
+    "erdos-ruzsa-prime-covers": "Number theory, packing and partitions",
     "erdos-934-line-diameter": "Graph theory and discrete geometry",
     "ulam-multiple-decompositions": "Graph theory and discrete geometry",
     "erdos-616-local-transversals": "Combinatorics",
@@ -197,6 +200,9 @@ STATUS_LABEL_SLUGS = {
     "Babson–Steingrímsson’s higher-degree integrality question": "babson-steingrimsson-integrality",
     "Davies–Kang occupancy conjecture": "davies-kang-occupancy",
     "Triangle-free correspondence packing conjecture": "triangle-free-correspondence-packing",
+    "Holroyd–Talbot and unanchored double partitions": "holroyd-talbot",
+    "Erdős–Ruzsa prime covers and sparse Jacobsthal gaps": "erdos-ruzsa-prime-covers",
+    "Erdős’s primitive sets at prescribed scales": "erdos-primitive-sequence",
     "Clique-free correspondence packing conjecture": "clique-free-correspondence-packing",
     "Burr–Erdős–Graham–Li conjecture on powers": "erdos-124-powers",
     "Overlap-one permutation packings": "blitvic-kammoun-steingrimsson-overlap-one",

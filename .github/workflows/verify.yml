@@ -49,6 +49,17 @@ jobs:
           "$RUNNER_TEMP/positive-five"
           clang++ -std=c++20 -O3 -Wall -Wextra -Werror -fsanitize=undefined -fsanitize-trap=undefined crosscheck.cpp -o "$RUNNER_TEMP/positive-five-crosscheck"
           "$RUNNER_TEMP/positive-five-crosscheck"
+      - name: Check transport and divisor identities for primitive density peaks
+        run: |
+          python3 results/erdos-primitive-sequence/check_transport.py
+          python3 results/erdos-primitive-sequence/check_divisors.py
+          python3 results/erdos-primitive-sequence/check_intervals.py
+      - name: Check the missing-prime sieve for Erdős 1200
+        run: python3 results/erdos-ruzsa-prime-covers/check_missing.py
+      - name: Check trace and separator counts for the Holroyd–Talbot partial results
+        run: |
+          python3 results/holroyd-talbot/check_double_partitions.py
+          python3 results/holroyd-talbot/check_clique_trees.py
       - name: Check Plagne's exact-order bound for additive bases
         run: python3 results/plagne-exact-order/verify.py
       - name: Check the matching and path estimates for the linear chord question
