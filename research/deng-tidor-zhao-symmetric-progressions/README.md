@@ -1,8 +1,10 @@
 # Ruzsa’s question on progressions in uniform sets
 
-**Partial result.** For every sufficiently small fixed density $`\alpha`$, there are Fourier-uniform subsets of cyclic groups with four-term progression density $`O(\alpha^6)`$. For any fixed even length $`k\ge4`$, one sequence of $`U^{k-2}`$-uniform sets attains $`O_{\mathcal A}(\alpha^{2k-2})`$ simultaneously for any prescribed finite family $`\mathcal A`$ of $k$-point integer patterns. The constants can be large and depend on the family.
+**Update, 12 December 2026.** The [coloring and density proofs](coloring/) now give every fixed power, resolve the symmetric coloring conjectures and disprove Green’s proposed lower bound. The precise growth rate in Erdős 160 remains open. The original fixed-power argument below supplies ingredients for the extension.
 
-This gives the exponent-five case, with coefficient one, of [Ruzsa’s original question](https://ecroot.math.gatech.edu/E2S-01-11.pdf). The assertion for **every exponent** remains open. The bound does not resolve Green’s Problem 13, the symmetric coloring conjecture or Erdős #160.
+**Earlier partial result.** For every sufficiently small fixed density $`\alpha`$, there are Fourier-uniform subsets of cyclic groups with four-term progression density $`O(\alpha^6)`$. For any fixed even length $`k\ge4`$, one sequence of $`U^{k-2}`$-uniform sets attains $`O_{\mathcal A}(\alpha^{2k-2})`$ simultaneously for any prescribed finite family $`\mathcal A`$ of $k$-point integer patterns. The constants can be large and depend on the family.
+
+This gives the exponent-five case, with coefficient one, of [Ruzsa’s original question](https://ecroot.math.gatech.edu/E2S-01-11.pdf). The fixed-power estimate alone leaves the every-exponent, symmetric coloring and order-of-growth questions undecided.
 
 The [proof](proof.md) chooses the height of a thin interval using a field norm. The linear relation on vertical coordinates of a progression then forces the step of its horizontal digit vectors to vanish. This replaces a general encoding of colors by a test tailored to the progression equation.
 

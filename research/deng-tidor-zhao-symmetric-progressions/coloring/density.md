@@ -32,7 +32,7 @@ Represent $`\mathbb T=\mathbb R/\mathbb Z`$ by $`[0,1)`$, write $`\{x\}`$ for fr
 \lambda_i=\frac{D}{\prod_{j\ne i}(a_i-a_j)}
 ```
 
-with $`D`$ a common positive denominator clearing factor. They annihilate every polynomial in $`a_i`$ of degree at most $`s`$ upon weighted summation, by interpolation. Every nonempty proper prefix has nonzero sum of weights. This is the [separation property, Section 1](https://github.com/1337isnot1337/solved-conjectures/blob/b27fb6165c636f0c21f315427c28b21d3e76e2fc/research/deng-tidor-zhao-symmetric-progressions/proof.md#1-weights-and-a-separation-property). Indeed, up to the factor $`D`$, the sum through $`t`$ is the divided difference at the first $`t`$ nodes of $`\prod_{j>t}(z-a_j)^{-1}`$. Its derivative of order $`t-1`$ has constant nonzero sign there, so the divided difference is nonzero.
+with $`D`$ a positive common multiple of the absolute values of the denominator products. They annihilate every polynomial in $`a_i`$ of degree at most $`s`$ upon weighted summation, by interpolation. Every nonempty proper prefix has nonzero sum of weights. This is the [separation property, Section 1](https://github.com/1337isnot1337/solved-conjectures/blob/b27fb6165c636f0c21f315427c28b21d3e76e2fc/research/deng-tidor-zhao-symmetric-progressions/proof.md#1-weights-and-a-separation-property). Indeed, up to the factor $`D`$, the sum through $`t`$ is the divided difference at the first $`t`$ nodes of $`\prod_{j>t}(z-a_j)^{-1}`$. Its derivative of order $`t-1`$ has constant nonzero sign there, so the divided difference is nonzero.
 
 For a large integer $`M`$ take the coloring $`\chi`$ of $`[0,M-1]`$ from the theorem with parameter $`H`$. Give $`x\in\mathbb T`$ the label
 

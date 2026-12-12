@@ -1,7 +1,20 @@
-# Symmetric progressions and Ruzsa’s uniform-set problem
+# Ruzsa’s question on progressions in uniform sets
 
-**Full written argument under author audit, 12 December 2026.** [Coloring theorem](proof.md) · [Uniform sets](density.md) · [Research discussion](https://github.com/1337isnot1337/solved-conjectures/issues/1360)
+**Written proof, 12 December 2026.** Ruzsa asked whether Fourier-uniform sets of small fixed density $`\alpha`$ can have fewer than $`\alpha^b N^2`$ four-term arithmetic progressions for **every fixed power** $`b`$. The answer is yes. The proof starts with a coloring that makes almost every color on a short progression distinct.
 
-For every fixed length, one can use subpolynomially many colors on an interval so that at most one pair repeats a color in any nonconstant arithmetic progression of that length. The proof uses a pair of random list families and an orientation of the complete bipartite graph between them. It gives a positive answer to [Deng, Tidor and Zhao’s Conjecture 1.6](https://doi.org/10.1017/S0305004125000106) and its symmetric pattern extensions.
+## The two theorems
 
-The density argument uses their torus method and the project’s [earlier sixth-power bound](https://github.com/1337isnot1337/solved-conjectures/blob/b27fb6165c636f0c21f315427c28b21d3e76e2fc/research/deng-tidor-zhao-symmetric-progressions/proof.md). It yields the every-power assertion of Ruzsa and a negative answer to [Green’s Problem 13](https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#page=9). The precise order of the coloring number in [Erdős 160](https://www.erdosproblems.com/160) is left open. No independent review or Lean verification.
+* **Coloring.** For every fixed $`H\ge3`$, one can color $`[1,N]`$ with at most $`\exp(C_H\log N/\log\log N)`$ colors for large $`N`$ so that among the terms of any nonconstant progression of length $`H+1`$ in the interval, **at most one unordered pair** has equal colors. The property holds even when only a subset of the terms lies in the interval. This proves the symmetric coloring conjectures of [Deng, Tidor and Zhao](https://doi.org/10.1017/S0305004125000106) and gives a subpolynomial upper bound for [Erdős 160](https://www.erdosproblems.com/160). The precise growth rate in that problem remains open.
+* **Density.** Fix $`k\ge4`$ and a finite nonempty family $`\mathcal A`$ of increasing integer $`k`$-tuples. For every sufficiently small fixed $`\alpha>0`$, there are sets in the cyclic groups of order $`N`$ of size $`\lceil\alpha N\rceil`$ with centered $`U^{k-2}`$ norm tending to zero. The limit superior of the largest pattern density in the family is at most $`\alpha^{c_{\mathcal A}\log\log(1/\alpha)}`$, for some $`c_{\mathcal A}>0`$. This settles [Ruzsa’s Problem 3.2](https://ecroot.math.gatech.edu/E2S-01-11.pdf) and rules out the lower bound in [Green’s Problem 13](https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#page=9).
+
+## Where to start
+
+1. The [coloring proof](proof.md) assigns small sets of coordinates to the vertices of the Boolean lattice. Two comparable vertices far apart must differ on a coordinate chosen by one of them. Squared norms turn two equal-color pairs on a progression into just such an ordered comparison.
+2. The [density proof](density.md) converts the coloring into a set on a two-dimensional torus, then samples along a polynomial to get the required uniformity on every sufficiently large cyclic group.
+3. The [source comparison](sources.md) gives statement numbers, historical bounds and the limits of the literature search. The [audit](audit.md) describes the checks and their scope. Run `python3 -I -B check.py` here to reproduce the [finite examples](check.py).
+
+The project’s [earlier sixth-power construction](https://github.com/1337isnot1337/solved-conjectures/blob/b27fb6165c636f0c21f315427c28b21d3e76e2fc/research/deng-tidor-zhao-symmetric-progressions/proof.md) gives a different direct argument with a fixed exponent. We reuse its interpolation and uniformity steps. See also the [research thread](https://github.com/1337isnot1337/solved-conjectures/issues/1360).
+
+OpenAI Codex developed these arguments in Cinna Davis’s project, building on work of Mingyang Deng, Jonathan Tidor, Yufei Zhao, Ruizhe Shi and Yiqi Dong. No independent mathematical review or Lean verification has been performed.
+
+If you use this result, please credit its authors and the cited ingredients, and cite both [Cinna Davis’s site](https://itsdavis.com/) and the specific [coloring proof](proof.md) or [density proof](density.md) you used. Where author context helps, link [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337).
