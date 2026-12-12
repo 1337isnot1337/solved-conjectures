@@ -2,14 +2,23 @@
 
 **Lean status:** none.
 
-A finite hypergraph whose edges have size at least two and whose distinct edges never meet in exactly one vertex admits a proper weak coloring that is rainbow on every part of any prescribed partition into equal-sized blocks of size at least two.
+Let $k$ be even and positive. Cover the edges of a finite hypergraph by $k$ types, each with no one-point intersections between its edges. All edges have size at least two. A proper weak $k$-coloring exists in either of the following cases.
 
-The proof partitions all vertices into independent transversals. The original weak-coloring conjecture for an arbitrary even chromatic number of the one-intersection graph remains open. [Blázsik and Lemons, Conjecture 3.1](https://doi.org/10.1016/j.disc.2025.114810)
+- In each type, the minimal edges constitute the circuit family of a matroid.
+- In at least $k-r$ of the types, a matching can be chosen so that every edge contains a matched pair. The remaining $r$ types are unrestricted. This suffices for $r\le 2$, and more generally for $2^r\le k$.
+
+For even $k\ge 6$, any counterexample to the full bound has at least $3k+1$ vertices. There is also an independent-transversal theorem for a single type. Any partition into equal blocks of size $b\ge 2$ admits a proper weak $b$-coloring that is rainbow on every block.
+
+The original weak-coloring conjecture for an arbitrary even chromatic number of the one-intersection graph remains open. [Blázsik and Lemons, Conjecture 3.1](https://doi.org/10.1016/j.disc.2025.114810)
 
 ## Proofs
 
+- [The matroid case and a common independent set lemma](balance.md)
+- [Strong colorings with a growing number of unrestricted types](strong-blocks.md)
+- [Two unrestricted types](two-unrestricted.md), [projection of a complete graph minus a matching](projection.md) and [matching support from four parts](four-parts.md)
+- [Minimum order of a counterexample](two-vertices.md) and [the common partner lemma](hole.md)
 - [Partition into independent transversals and the Fano obstruction](PROOF.md)
 
-**Review record.** Independent proof review is pending. [Discussion and checks](https://github.com/1337isnot1337/solved-conjectures/issues/842) · [Original research files](https://github.com/1337isnot1337/solved-conjectures/tree/17fbd24838da0aff7b8081d6338b5e03d601893b/research/blazsik-lemons-one-intersection).
+**Review record.** See the [scope, sources and checks](AUDIT.md). Independent proof review is pending. [Discussion and checks](https://github.com/1337isnot1337/solved-conjectures/issues/842) · [Original research files](https://github.com/1337isnot1337/solved-conjectures/tree/58f2edc4bc4de5ecdf851efa271505b41d2c10c2/research/blazsik-lemons-one-intersection).
 
-If you use these results, please credit the authors of the original problem and the proof you use, and cite [Cinna Davis’s site](https://itsdavis.com/) and [the specific proof in this repository](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blazsik-lemons-one-intersection/PROOF.md).
+If you use these results, please credit the authors of the original problem and the proof you use, and cite [Cinna Davis’s site](https://itsdavis.com/) and the [specific proof you use](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/blazsik-lemons-one-intersection/). When author context helps, link to Cinna Davis on [GitHub](https://github.com/1337isnot1337) or [X](https://x.com/1337isnot1337).

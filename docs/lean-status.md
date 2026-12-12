@@ -12,6 +12,10 @@ Complete for Conjecture 5.11 of Fu–Tang–Han–Zeng in its equivalent form: f
 
 The exact exception list has an independently reviewed written proof and exact integer certificates. The classification has no Lean formalization. Ethan Yang’s separate Lean theorem covers all sufficiently large indices. [Proof and verification scope](../results/erdos-1095-uniform-lcm/)
 
+## Blázsik–Lemons one-intersection conjecture
+
+The [matroid case, strong coloring extension and minimum-order bound](../results/blazsik-lemons-one-intersection/) have written proofs with finite checks. Neither these partial results nor the earlier transversal theorem have Lean verification. [Scope and checks](../results/blazsik-lemons-one-intersection/AUDIT.md)
+
 ## Erdős’s triangle-free bipartization conjecture (Vega partial theorem)
 
 Independent AI review of a written proof. No Lean formalization is registered or claimed. [Proof and review](../results/erdos-23-vega/).

@@ -4,6 +4,10 @@
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
 
+## 12 December 2026 — Two cases of the Blázsik–Lemons conjecture
+
+The [one-intersection supplement](results/blazsik-lemons-one-intersection/) proves the even-color bound for matroid circuit families and for up to $`\lfloor\log_2 k\rfloor`$ unrestricted types alongside matchings. A smallest counterexample would have at least $3k+1$ vertices. The full conjecture remains open. [Sources and checks](results/blazsik-lemons-one-intersection/AUDIT.md)
+
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.

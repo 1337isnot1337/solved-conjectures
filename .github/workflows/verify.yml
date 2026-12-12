@@ -156,6 +156,12 @@ jobs:
           python3 results/erdos-arbitrary-cardinal-bipartization/check_shift_bridges.py
           python3 results/chen-parity-free-exact-one-marker/verify.py --seed 1011 --trials 900
 
+      - name: Check one-intersection state graphs, matroid selection and pair reductions
+        run: |
+          python3 results/blazsik-lemons-one-intersection/check_balance.py
+          python3 results/blazsik-lemons-one-intersection/check_four.py
+          python3 results/blazsik-lemons-one-intersection/check_two.py
+
       - name: Check the 2K2-free path-perfect counterexamples
         run: python3 results/cameron-clow-twok2-free-path-perfect/verify.py
 
