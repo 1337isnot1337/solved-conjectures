@@ -1,0 +1,16 @@
+17 128 True
+21 127 True
+22 128 True
+24 127 True
+25 125 True
+26 126 True
+27 126 True
+28 127 True
+30 129 True
+34 128 True
+35 128 True
+36 129 True
+37 127 True
+38 128 True
+39 130 True
+42 129 True

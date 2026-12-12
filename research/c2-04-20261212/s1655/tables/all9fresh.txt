@@ -1,0 +1,1 @@
+total 133496 direct 131606 swaps 1890 fail 0

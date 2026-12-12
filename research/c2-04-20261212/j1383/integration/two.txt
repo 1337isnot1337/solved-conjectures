@@ -1,0 +1,4 @@
+Tight links: 36 with positive diagonal: 12
+Eight-vertex weight certificates: 174
+Forbidden joint assignments tested for 3 outside vertices: 6
+Forbidden joint assignments tested for 4 outside vertices: 0

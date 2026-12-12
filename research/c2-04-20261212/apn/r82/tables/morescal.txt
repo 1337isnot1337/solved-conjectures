@@ -1,0 +1,4 @@
+succinct 222951
+sparse 436883
+affinv 331175
+hermitian 648864

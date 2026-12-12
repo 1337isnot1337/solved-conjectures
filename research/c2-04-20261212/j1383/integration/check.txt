@@ -1,0 +1,7 @@
+Two rows: 36 possible tight links at equal masses.
+Three rows: (4,4,0) and (4,2,2) excluded, 12 full links identified.
+(4,3,1) gives three links with six distinct oriented four-pair blocks.
+(3, 3, 2) 2268 four-row extensions excluded.
+(4, 3, 1) 27 four-row extensions excluded.
+Saturated pairs: 26 patterns after fixing the first color and row.
+Saturated triples: 98 patterns checked.

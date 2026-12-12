@@ -1,0 +1,6 @@
+Scalar truth tables: 3 63
+Plane counts (k, c, all minimum, vertical minimum): 3 2 9 9
+Scalar truth tables: 4 16383
+Plane counts (k, c, all minimum, vertical minimum): 4 2 37 37
+Plane counts (k, c, all minimum, vertical minimum): 5 1 165 165
+Plane counts (k, c, all minimum, vertical minimum): 6 2 661 661

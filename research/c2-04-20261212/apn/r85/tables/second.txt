@@ -1,0 +1,4 @@
+3 min 1 1 minimizers [0, 2, 3, 4, 5, 6, 7] exceptions 6
+5 min 5 3 minimizers [3, 5, 12, 17, 26] exceptions 30
+7 min 21 18 minimizers [31, 47, 49, 77, 83, 99, 125] exceptions 126
+9 min 85 77 minimizers [28, 332, 336] exceptions 510

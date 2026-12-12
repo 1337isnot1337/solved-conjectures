@@ -50,18 +50,18 @@ Let p_v,r_v be outgoing masses to the successor and predecessor colors
 respectively, d_v=p_v-r_v, D_A=B-C with letters also denoting total masses.
 Let T be the sum of edge products over the cycles defined above. Let E be
 the sum of the products of eligible two-color triples that are missing.
-Counting admissible rainbow patterns gives
+Let U be the weight of cyclic label patterns missing as edges.
+Counting admissible rainbow patterns gives the corrected bound
 
- P <= ABC + sum_cyc sum_{v in A} x_v d_v (D_A-d_v) + 3T - E.      (1)
+ P <= ABC + sum_cyc sum_{v in A} x_v d_v (D_A-d_v) + 3T + 2U - E.      (1)
 
 Indeed the two-color contribution is p_v(B-p_v)+r_v(C-r_v) at v in A,
 apart from missing terms. Count a rainbow triple by 1 minus its arrow count
 plus two for a common source of two arrows. This is exact for eligible
 noncyclic triples when present and gives zero on a transitive tournament.
-On a cyclic triple it gives -2, so ADD TWO for each missing cyclic triple
-or use 3 times the weight of ALL directed triangles as the upper bound.
-This is a critical caveat. For (1) as written with T counting present edges
-only, the missing cyclic triples need separate treatment. The no-cycle argument
+On a cyclic triple it gives -2. This explains the 2U correction. The
+earlier tentative bound without 2U was unjustified. A weaker upper bound
+uses 3 times the weight of ALL directed triangles. The no-cycle argument
 below is valid as stated only when even the label digraph has no cycles.
 In particular never replace the -2 on a missing cycle by zero without accounting
 for that correction elsewhere.

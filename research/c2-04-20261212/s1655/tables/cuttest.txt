@@ -1,0 +1,7 @@
+f=1 pairings=1 minima 2 0
+f=2 pairings=3 minima 2 2 2
+f=3 pairings=15 minima 3 2 3 2
+f=4 pairings=105 minima 4 3 4 3 4
+f=5 pairings=945 minima 4 4 4 4 4 4
+f=6 pairings=10395 minima 5 5 5 5 5 5 5
+f=7 pairings=135135 minima 6 6 6 6 6 6 6 6

@@ -1,0 +1,5 @@
+Compression cases by maximum rank 0 through 4: 1 30 1576 31424 65536
+Normalized projection triples, closed shifts, ordered edges: 8000 5120 2560
+Gold dimension, nonzero non-bent masks, indicator degree: 4 5 2
+Gold dimension, nonzero non-bent masks, indicator degree: 6 21 3
+Gold dimension, nonzero non-bent masks, indicator degree: 8 85 4

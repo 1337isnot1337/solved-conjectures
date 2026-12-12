@@ -1,0 +1,3 @@
+Four-row star candidates excluded: 126
+Homogeneous patterns and one- and two-row extensions checked.
+One-vertex internal masks and pair completion tests: 224

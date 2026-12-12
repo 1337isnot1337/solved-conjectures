@@ -1,0 +1,2 @@
+100 rays, 426 cones, 46 representatives, 16 two-step checks
+4480 prefixes extended
