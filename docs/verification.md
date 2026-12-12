@@ -87,6 +87,10 @@ python3 results/erdos-1095-uniform-lcm/bridge.py
 
 The first checks the five small minima and 448 interval witnesses through 100,000. The second establishes the numerical sieve inequalities in all 740 blocks through four million. The [written proof](../results/erdos-1095-uniform-lcm/PROOF.md) derives the finite certificate tests and proves the bound for every larger index.
 
+## Erdős’s reciprocal growth question for consecutive sums
+
+Run `python3 results/erdos-consecutive-reciprocal-growth/check_reciprocal_growth.py` to check the symmetric repairs, their effect on consecutive sums and small admissible extensions. The [proof](../results/erdos-consecutive-reciprocal-growth/reciprocal-growth.md) establishes the infinite construction without computation. See the [scope and prior work](../results/erdos-consecutive-reciprocal-growth/reciprocal-sources.md).
+
 ## Shiu’s harmonic denominator counting conjecture
 
 Run `python3 results/shiu-harmonic-denominators/check_example.py` to reproduce Shiu’s cancellation interval from 54 through 87 by exact fraction arithmetic. The unbounded multiplicative gaps are proved using prime frequencies and simultaneous approximation. [Proof](../results/shiu-harmonic-denominators/PROOF.md) · [Independent review](../results/shiu-harmonic-denominators/REVIEW.md)

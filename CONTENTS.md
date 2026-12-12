@@ -161,6 +161,12 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 | --- | --- | --- | --- |
 | [Erdős–Selfridge least-common-multiple exceptions](results/erdos-1095-uniform-lcm/) | The only exceptions at indices at least two are 2, 3 and 6. This gives the sharp pointwise cutoff in the least-common-multiple question of Erdős problem 1095. | ⬜ Not formalized | [Proof](results/erdos-1095-uniform-lcm/PROOF.md) · [Review and certificates](results/erdos-1095-uniform-lcm/REVIEW.md) |
 
+## Sums of consecutive earlier terms
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Erdős’s reciprocal growth question for consecutive sums](results/erdos-consecutive-reciprocal-growth/) | A single sequence avoiding consecutive sums has reciprocal sum of order $`(\log\log x)^2`$ at every sufficiently large cutoff. This disproves the suggestion after (20) in 1992. Both density questions in Erdős 839 remain open. | ⬜ Not formalized | [Proof](results/erdos-consecutive-reciprocal-growth/reciprocal-growth.md) · [Sources and checks](results/erdos-consecutive-reciprocal-growth/reciprocal-sources.md) |
+
 ## Denominators of harmonic numbers
 
 | Result | Scope | Lean status | Evidence |
