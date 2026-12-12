@@ -159,3 +159,9 @@ These are bounded searches, not an exhaustive novelty certificate. Before any fu
 Exact symbolic coefficient comparison matched the recurrence through $n=7$ and the beta-integral coefficient identity through $n=8$. The identities are proved uniformly above; the finite checks only guard against normalization errors. No root approximations or finite-minor checks are used as proof.
 
 The remaining task is an argument for arbitrary Hankel minors after the shift $x=1+y$. The matrix integral, scalar recurrence, and inverse equation have not yet supplied it.
+
+## Partial coefficient ranges, 12 December 2026
+
+Worker 09 and its path-model collaborator obtained two unreviewed drafts for [#101](https://github.com/1337isnot1337/solved-conjectures/issues/101). For an arbitrary order $m$ minor of degree $N$, the [lower range](lower-layers.md) covers orders up to $N/10000$ for sufficiently large $N$. The [upper range](upper-layers.md) covers orders within $N/(32m+1)$ of the top. The middle is unresolved. Neither argument has independent review or Lean verification.
+
+The [source](https://bishaldeb.com/positivity/themes/SMSCHTP/hankel.html) still lists this as open. The additional [continued-fraction exclusions](https://doi.org/10.5281/zenodo.24431203) include a Boros–Moll obstruction. The 12 December bounded checks included both branches, issues and PRs, DataCite, the Omega tracker, Principia, formal repositories and AI catalogues. Some citation queries were rate limited. No full prior solution was located.
