@@ -1,13 +1,18 @@
 # Two specified cells in the two-player Levine hat game
 
 [Research issue 1764](https://github.com/1337isnot1337/solved-conjectures/issues/1764)
-tracks the two-player problem. This is a partial structural result. The
-unrestricted upper bound remains open. The proof and calculations here are
-author checks. There is no independent review or Lean verification.
+tracks the two-player problem. This archive contains partial structural
+results. [Guo, Pei and Zhang report the unrestricted bound](SOURCES.md#prior-resolution-report).
+We do not use their proof or claim priority. The arguments here have
+author checks only, without independent review or Lean verification.
 
 The [one-cell reduction](OPPOSITE.md) gives another restriction on
 a smallest counterexample. It covers a prescribed preimage and either
 a concentrated opposite cell or one with a rank-one coefficient matrix.
+The [three-column argument](THREE.md) removes those conditions when at most
+three visible tail positions have nonzero coefficients on that cell.
+Its Harris inequality estimate for the equal-sign cell allows arbitrarily
+many tail positions.
 
 ## Problem and result
 

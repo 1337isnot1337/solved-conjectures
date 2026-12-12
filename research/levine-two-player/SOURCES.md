@@ -15,8 +15,21 @@ The limiting many-player question in
 and the graph sampling question in
 [PR 1525](https://github.com/1337isnot1337/solved-conjectures/pull/1525)
 have different quantifiers. The current argument is about the two-player
-problem alone. A sharp result on a prescribed pair of preimages still
-leaves the global optimization open.
+problem alone. Its structural reductions do not establish the unrestricted
+upper bound.
+
+## Prior-resolution report
+
+After the initial search, [a comment on issue 1764](https://github.com/1337isnot1337/solved-conjectures/issues/1764#issuecomment-7651163290)
+identified William Guo, Jonathan Pei and Vincent Zhang's
+[The value of Levine's two-player hat problem](https://github.com/willdguo/levine_hat_problem/blob/eb9023b3602ad7480cd96c46c70528dc498ebdda/paper/Levine-Hat-Game.tex#L54-L95).
+Their theorem states that arbitrary measurable selectors have optimal
+success probability $`7/20`$. Interchanging the two colors gives the same
+game. Their [project record](https://github.com/willdguo/levine_hat_problem/blob/eb9023b3602ad7480cd96c46c70528dc498ebdda/README.md)
+dates the result to 1 December 2026, before this research.
+We checked the statement and scope only. We have neither audited the proof
+nor replayed the certificates. These notes preserve the restricted
+arguments without claiming priority or a resolution of the conjecture.
 
 ## Dependencies and comparison
 
@@ -44,7 +57,7 @@ leaves the global optimization open.
   play is asserted. A recursive splice can inherit a strict improvement
   from a smaller game, as explained in that report's Appendix E.
 
-## Search record and checks
+## Initial search record and checks
 
 For [issue 1764](https://github.com/1337isnot1337/solved-conjectures/issues/1764)
 I searched for the two-player Levine game, the notorious hat puzzle,

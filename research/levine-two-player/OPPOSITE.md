@@ -22,10 +22,9 @@ The rank condition concerns only degree one and allows arbitrarily
 many labels.
 
 In either case, a score strictly above $`2/5`$ implies a strict
-counterexample with fewer outputs. The unrestricted
-[two-player question](https://github.com/1337isnot1337/solved-conjectures/issues/1764)
-remains open. This argument uses the same [primary question and prior work](SOURCES.md)
-as the two-cell result. There is no independent review or Lean verification.
+counterexample with fewer outputs. This argument does not cover all
+selectors. See the [source comparison and prior-resolution report](SOURCES.md)
+for the unrestricted question. There is no independent review or Lean verification.
 
 ## A bound separating the two restrictions
 
