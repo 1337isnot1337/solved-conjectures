@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Interval arithmetic Ramsey multiplicity
+
+[The interval limit theorem](results/costello-elvin-interval-limit/) answers the question of Costello and Elvin for all homogeneous linear equations. It gives simultaneous Hausdorff convergence of the attainable color distributions for any fixed finite list of homogeneous systems, including proportional coordinates. The [progression application](results/costello-elvin-interval-limit/PROGRESSIONS.md) is partial on Erdős 1186. [Written proof and author audit](results/costello-elvin-interval-limit/AUDIT.md) without independent review or Lean verification.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
