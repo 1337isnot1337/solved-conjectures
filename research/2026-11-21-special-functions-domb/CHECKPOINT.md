@@ -2,6 +2,10 @@
 
 Date: 2026-11-21. Issue: [#167](https://github.com/1337isnot1337/solved-conjectures/issues/167). Status: open; no solution claimed.
 
+## December 12 update
+
+For both families the [interior](BULK.md), [low-end](LOW.md) and [Domb midpoint](MIDDLE.md) arguments prove the following partial theorem. For every fixed positive fraction below one, all coefficients from zero through that fraction of the degree are strictly positive for every minor of sufficiently large degree. The high end and possible finite exceptions remain. The November notes below preserve the earlier status.
+
 ## Exact targets
 
 Deb's [positivity catalog](https://bishaldeb.com/positivity/themes/SMSCHTP/hankel.html), Problems P1.4 and P1.5, attributes to Sokal the coefficientwise Hankel total positivity of the shifted sequences

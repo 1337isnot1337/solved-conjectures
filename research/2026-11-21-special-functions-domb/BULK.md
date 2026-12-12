@@ -19,7 +19,7 @@ Let $I,J$ be strictly increasing lists of $m$ nonnegative integers each, and let
 
 whenever $`\epsilon\le k/N\le1-\epsilon`$ for $H=L$. For $H=D$ the same assertion holds with the additional restriction $`|k/N-1/2|\ge\epsilon`$.
 
-This allows gaps of any size in the two index sets. The conjectures ask for every coefficient at every size. The theorem leaves the two end ranges, the middle transition for Domb and possible finite exceptions open.
+This allows gaps of any size in the two index sets. The conjectures ask for every coefficient at every size. Two subsequent arguments cover [the lower end](LOW.md) and [the Domb midpoint](MIDDLE.md). The combined theorem for both families leaves the upper end and possible finite exceptions open.
 
 ## The integral
 

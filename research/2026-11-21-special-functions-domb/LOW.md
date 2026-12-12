@@ -2,7 +2,7 @@
 
 **Theorem.** For either sequence of [Sokal's problems P1.4 and P1.5](BULK.md#theorem), consider arbitrary minors of total degree $`N\to\infty`$. Along every sequence with $`k/N\to0`$, the coefficient of $y^k$ in the shifted minor is eventually strictly positive.
 
-This includes fixed $k$ and unbounded sublinear $k$. Together with the [interior theorem](BULK.md), it leaves only $`k/N\to1`$ as a possible limiting ratio for nonpositive coefficients of little Domb. For Domb it leaves the ratios $1/2$ and 1. Finite exceptions remain possible.
+This includes fixed $k$ and unbounded sublinear $k$. Together with the [interior theorem](BULK.md), it leaves only $`k/N\to1`$ as a possible limiting ratio for nonpositive coefficients of little Domb. For Domb this combination alone leaves the ratios $1/2$ and 1. The [middle proof](MIDDLE.md) also rules out $1/2$. Finite exceptions remain possible.
 
 We use the notation of [the determinant integral](BULK.md#the-integral) and [the density estimates](DENSITY.md). All constants below may depend on fixed exponents in exponential moment estimates, but are uniform over the minors and all powers in their Schur expansions.
 
@@ -126,7 +126,7 @@ Use the circle of radius $`(c_1\nu_i/M)^2`$ for small fixed $c_1$ and divide out
 When $`M^2r\ge\log^3 M`$, choose $`T=C_B(Mh_0+\log M)`$ with $C_B$ sufficiently large. For $`\nu_i\gt T`$, (8) or (3) gives $`e^{B\nu_i}P_i\le M^{-3}`$ for all sufficiently large $M$. Iterated conditioning, or expansion of the product and the same joint-event bound as before, gives
 
 ```math
- \mathbb E\exp\left(B\sum_{\nu_i>T}\nu_i{\bf1}_{\sqrt{u_i}\le h_0}\right)
+ \mathbb E\exp\left(B\sum_{\nu_i>T}\nu_i\mathbf{1}_{\sqrt{u_i}\le h_0}\right)
  \le\prod_{\nu_i>T}(1+e^{B\nu_i}P_i)=1+o(1).
 ```
 
