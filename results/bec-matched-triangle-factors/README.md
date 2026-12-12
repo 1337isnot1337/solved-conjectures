@@ -29,3 +29,5 @@ The [marked-pair booking theorem](PREBOOKED-MARKED-PAIRS.md) removes the global 
 [Booking several marks per clique](PREBOOKED-MULTIPLE-MARKS.md) preserves arbitrary-red packing when the marked cliques have enough room to choose independent fillers after booking their marked slots.
 
 The [full-capacity variant](PREBOOKED-FULL-CAPACITY-MARKS.md) removes the size loss for multiply marked cliques when fewer cliques need booking.
+
+The [connected-clique extension](PREBOOKED-CONNECTED-CLIQUES.md) allows edges between booked cliques through marked slots, with an explicit charge for affected fillers.
