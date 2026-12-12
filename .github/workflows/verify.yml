@@ -1,10 +1,32 @@
 name: verify conjecture results
 on:
+  # main is protected. Check proposed changes once, and direct research edits.
   push:
+    branches: [research]
+    paths: &computations
+      - 'results/**'
+      - 'docs/research-results/**'
+      - 'docs/nss/**'
+      - 'docs/rank-six-power-ranks/**'
+      - 'research/erdos-654-arbitrary-collinearities/**'
+      - '!**/*.md'
+      - '!**/*.mdx'
+      - '!**/*.markdown'
+      # The strategy checker reads the written proof.
+      - 'results/fiscus-grid-game/PROOF.md'
+      - 'lean/Conjectures/CutPeriodWeight*Tables.lean'
+      - 'scripts/check_rainbow_star.py'
+      - '.github/workflows/verify.yml'
   pull_request:
+    paths: *computations
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
 concurrency:
-  group: computational-results-${{ github.ref }}
-  cancel-in-progress: false
+  group: computational-results-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   verify:
@@ -255,10 +277,11 @@ jobs:
           python3 results/byrne-tait-odd-sidon/verify.py
           python3 results/blitvic-kammoun-steingrimsson-packing-cutoff/check.py
           python3 results/erdos-85-four-cycle-threshold/check_affine_paths.py
-      - name: Check the two-point transversal arrays and sampling estimates
-        run: python3 -I -B results/erdos-644-two-point-transversals/check_large_sample.py
-      - name: Check the seven-slot assignments and local scores
-        run: python3 -I -B results/erdos-644-two-point-transversals/fixed-seven/check.py
+      - name: Check the local-transversal arrays and sampling estimates
+        run: |
+          python3 -I -B results/erdos-local-transversals/check_large_sample.py
+          python3 -I -B results/erdos-local-transversals/check_growing.py
+          python3 -I -B results/erdos-local-transversals/fixed-seven/check.py
       - name: Check the digit-change and 3-smooth expansion calculations
         run: python3 -I -O -B results/erdos-1146-expansion/check.py
       - name: Check the minimum-overlap window and prefix estimates

@@ -91,11 +91,17 @@ The first checks the five small minima and 448 interval witnesses through 100,00
 
 Run `python3 results/shiu-harmonic-denominators/check_example.py` to reproduce Shiu’s cancellation interval from 54 through 87 by exact fraction arithmetic. The unbounded multiplicative gaps are proved using prime frequencies and simultaneous approximation. [Proof](../results/shiu-harmonic-denominators/PROOF.md) · [Independent review](../results/shiu-harmonic-denominators/REVIEW.md)
 
-## Erdős’s two-point transversal problem
+## Local transversals of uniform hypergraphs
 
-Read the [growing-sample proof](../results/erdos-644-two-point-transversals/PROOF.md) and [scope and source comparison](../results/erdos-644-two-point-transversals/AUDIT.md). Run `python3 -I -B results/erdos-644-two-point-transversals/check_large_sample.py` for finite tests of the array, incidence descent and sampling inequalities. The asymptotic argument is a written proof.
+Read the [general proof](../results/erdos-local-transversals/GROWING.md) and [quantitative two-point proof](../results/erdos-local-transversals/PROOF.md) with the [general](../results/erdos-local-transversals/GROWING-CHECKS.md) and [two-point](../results/erdos-local-transversals/AUDIT.md) audits. The programs check finite examples of the group construction, interpolation and estimates. The asymptotic claims rely on the written proofs.
 
-For the [fixed-seven theorem](../results/erdos-644-two-point-transversals/fixed-seven/README.md), run `python3 -I -B results/erdos-644-two-point-transversals/fixed-seven/check.py` to check the slot patterns, local pricing inequalities and finite switches between tied deletion choices. [Scope and audit](../results/erdos-644-two-point-transversals/fixed-seven/audit.md)
+The [fixed-seven proof](../results/erdos-local-transversals/fixed-seven/README.md) uses additive scores on blocks. The third program checks the slot patterns, local pricing inequalities and finite switches between tied deletion choices. [Scope and audit](../results/erdos-local-transversals/fixed-seven/audit.md)
+
+```sh
+python3 -I -B results/erdos-local-transversals/check_large_sample.py
+python3 -I -B results/erdos-local-transversals/check_growing.py
+python3 -I -B results/erdos-local-transversals/fixed-seven/check.py
+```
 
 ## Erdős essential-component conjecture
 
