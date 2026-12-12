@@ -1,5 +1,13 @@
 # History
 
+## 12 December 2026 — Four denominators in Erdős 301
+
+The [four-position theorem](results/erdos-301-density/four/) separates uniform removal with at most three marked pairs from almost perfect packing for every graph with at least four. The [common-position argument](results/erdos-301-density/crossing/) and [prime-fiber transfer](results/erdos-301-density/transfer/) also apply beyond four positions. These extend the partial results in [issue 1487](https://github.com/1337isnot1337/solved-conjectures/issues/1487). The unrestricted density question remains open.
+
+## 12 December 2026 — Induced cycles in cubic graphs with short factors
+
+The [written partial theorem](results/induced-cycles-short-factors/) proves the sharp half-order bound for a spanning factor of triangles and squares and classifies equality. It incorporates the earlier joined three-square construction. The unrestricted conjecture remains open.
+
 ## 12 December 2026 — Quotient bounds for plateaued APN maps
 
 [Quotient and stability estimates](results/plateaued-apn-exclude-multiplicities/QUOTIENT.md) give uniform multiplicity bounds under changes to output coordinates. Mihaila–Thornburgh 8.2 remains open.
@@ -63,6 +71,10 @@ The [explicit sequence](results/poisson-correlations-bounded-gaps/PROOF.md) answ
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
+
+## 11 December 2026 — Distinct products at even orders
+
+[The rainbow cycle bound](results/erdos-425-even-products/) improves the error term in Pach’s even-order multiplicative Sidon estimate and its square-product consequence. This is an unranked partial result on [Erdős #425(ii)](https://www.erdosproblems.com/425). The written proof has author-side checks and no independent review or Lean verification.
 
 ## 11 December 2026 — A power bound for rare distances in the plane
 
