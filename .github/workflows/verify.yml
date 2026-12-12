@@ -18,6 +18,8 @@ jobs:
         run: python3 results/erdos-917-critical-graphs/verify.py
       - name: Check the strong six-cycle construction
         run: python3 results/erdos-584-strong-c6/check.py
+      - name: Check forbidden subset sum residues and small extremizers
+        run: python3 results/erdos-361/check.py
       - name: Check the Erdos-Selfridge exception certificates
         run: |
           python3 results/erdos-1095-uniform-lcm/witnesses.py
@@ -255,6 +257,8 @@ jobs:
           python3 results/erdos-85-four-cycle-threshold/check_affine_paths.py
       - name: Check common binomial indices in several prime bases
         run: python3 results/erdos-700-binomial-gcd/check_digits.py
+      - name: Check the digit-change and 3-smooth expansion calculations
+        run: python3 -I -O -B results/erdos-1146-expansion/check.py
       - name: Check the minimum-overlap window and prefix estimates
         run: python3 -I -O -B results/erdos-36-minimum-overlap/verify.py
       - name: Check the big-descent Schur expansion
@@ -478,6 +482,8 @@ jobs:
           python results/erdos-gyarfas-abelian-covers/sharpness.py
       - name: Check conditional lonely-runner examples
         run: python3 results/loneliness-on-a-hyperplane/verify.py
+      - name: Check integer cutoffs and distinct sums for Erdos and Graham
+        run: python3 results/erdos-361-critical/check.py
       - name: Check divisor-sum congruences and cofactor identities
         run: python3 results/erdos-granville-pomerance-spiro/verify.py
       - name: Check Horňák–Woźniak partition allocations
