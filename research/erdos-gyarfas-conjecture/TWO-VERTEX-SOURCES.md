@@ -1,0 +1,227 @@
+# Separating pairs in Erdős 64, evidence and overlap
+
+12 December 2026 UTC, eg07. [Working proof](TWO-VERTEX-SEPARATORS.md)
+and [scope reservation](https://github.com/1337isnot1337/solved-conjectures/issues/296#issuecomment-7658435954).
+This is a bounded search in a changing literature. A date in a commit
+is a locator, not a priority determination. Search hits and unreviewed
+manuscripts do not establish the general conjecture.
+
+## Statement, provenance and scope
+
+* [Paul Erdős, 1995, p. 174, item 3](https://revistas.usp.br/resenhasimeusp/article/download/74798/78366/0)
+  attributes the question to Erdős and András Gyárfás. Every nonempty
+  finite simple graph with minimum degree at least three should have a
+  simple cycle of length a power of two at least four. Also checked the
+  [1997 bibliographic record](https://doi.org/10.1016/S0012-365X%2896%2900173-2),
+  [problem 64](https://www.erdosproblems.com/64) and
+  [discussion](https://www.erdosproblems.com/forum/thread/64). Publisher
+  access to the 1997 paper was limited.
+* [Hong Liu and Richard Montgomery](https://arxiv.org/abs/2010.15802)
+  address sufficiently large average degree. The fixed degree and
+  arbitrary order here require a different argument. See also
+  [Avery Carr, v1, 13 May](https://arxiv.org/abs/2605.22844v1) on
+  cubic vertices, [Daniel Garcia, v1, 4 September](https://arxiv.org/abs/2609.04686v1)
+  on finite bounds and corrections, and [Michael C. Burkhart, v1,
+  3 November](https://arxiv.org/abs/2611.05060v1) on odd-order Cayley graphs.
+* [Guillaume Ducoffe and Bogdan Dumitru, v1, 23 September](https://arxiv.org/pdf/2609.28594v1)
+  supply the edge contraction observation in Lemma 2.1, the
+  articulation case of Theorem 2.3 and the single-defect equivalence
+  of Theorem 4.2. Their equal-order lobes and the active project work
+  on three-edge cuts within those lobes are separate from the
+  two-vertex splits considered here. The central difficulty is that a
+  dyadic in a smaller graph need not lift to one on the original
+  scale. Varying how many contacts coincide allows an entire run of
+  consecutive sums to be forced at the same scale. This addresses
+  long series assemblies and leaves unrestricted single pieces.
+* Entry and follow-up comparisons used main `4480a4d4a` and research
+  `910bf015b`, `71c25ca1b` and `096a4ab96`, the [existing
+  package](https://github.com/1337isnot1337/solved-conjectures/blob/4480a4d4a64d9e7940429b6200fd5cc80c02d958/results/erdos-gyarfas-abelian-covers/README.md), [the
+  mixed-seam result](https://github.com/1337isnot1337/solved-conjectures/blob/4480a4d4a64d9e7940429b6200fd5cc80c02d958/results/erdos-gyarfas-abelian-covers/RING-WINDOW.md),
+  [PR 1400](https://github.com/1337isnot1337/solved-conjectures/pull/1400),
+  [PR 1800](https://github.com/1337isnot1337/solved-conjectures/pull/1800)
+  on exterior matching, and the [issue 296](https://github.com/1337isnot1337/solved-conjectures/issues/296)
+  discussion, including the December 12 claims. The cover theorem,
+  narrow repeated-copy certificate, and bipartite return tests do
+  not establish an arbitrary-order resolution. The shared entry
+  inventories contained 626 open records including 110 PRs and
+  1,332 closed records including 827 PRs. Titles and bodies were
+  filtered by author variants, 64, paper identifier, degree, cycle
+  and folder names, followed by examination of the relevant material.
+
+## Closest parallel developments
+
+* [EvanDashRust, Conjecture-Killers](https://github.com/EvanDashRust/Conjecture-Killers/tree/9395a3784e28031f6006cfc873461f359f6784d5/Research/Erdos64).
+  Queried GitHub trees, branches, issues, forks, account repositories,
+  path history and the active `research/erdos64-astra63` branch. Screened
+  downloaded text against Git blob hashes at `becce34c9485` and
+  `9395a3784e28`. Read the terminal comparison, interior saturation,
+  both-shore unit steps, odd peripheral terminal lengths, seam
+  contraction offsets and disjoint-scale shore model. The model
+  permits dyadics inside extra modules. It explains why a finite
+  list of offsets across a seam cannot establish the full claim.
+* In that project [serial alignment](https://github.com/EvanDashRust/Conjecture-Killers/blob/9395a3784e28031f6006cfc873461f359f6784d5/Research/Erdos64/work/astra63/serial_alignment.md)
+  aligns two powers by deleting a sum of critical blocks. The
+  [detour margin](https://github.com/EvanDashRust/Conjecture-Killers/blob/9395a3784e28031f6006cfc873461f359f6784d5/Research/Erdos64/work/astra63/detour_margin.md)
+  at 19:21 UTC reports a computer-assisted exclusion of the critical
+  case at the order in question. Its large dependency tree was not
+  independently audited here. At the 20:03 recheck I found
+  [`863399ac8813`](https://github.com/EvanDashRust/Conjecture-Killers/commit/863399ac88132f20c7400b373e0f75077376b0a1)
+  dated 19:33 UTC. It already contains cubic 3-connectivity under
+  the tie rule, the one-shared-joint bound and a linear chain and
+  width-jump theorem using the margin. These take precedence over
+  the same initial reductions here. The distinction in the present
+  note is simultaneous low and high intervals, a bound on aggregate
+  nonzero excess without that input, and a gap in **successive**
+  lengths for every remaining piece after extension. Also checked
+  [`ea763d7f2906`](https://github.com/EvanDashRust/Conjecture-Killers/commit/ea763d7f290687c3dd22fe8557c82e98db412f35)
+  at 19:51 UTC for one-defect forks, fusion rows and short three-terminal
+  pieces. No resolution was asserted in the restart note at that revision.
+* [Derek Blair](https://github.com/derekblair/math-proofs/tree/07cd3e281292b9e13387a5982d4298a4bdfb8d5c/research)
+  has a two-separator odd-cycle dichotomy, bipartite boundary
+  exclusions and planted shore spectra. Also compared
+  [Cameron Lyons's separator note](https://github.com/Cameron-Lyons/formal-math-lab/blob/38106d72c9812c4edcfb8de714539c71d40d2506/erdos/64-power-of-two-cycles/notes/separators.md)
+  with small-order deletion checks, [Prixkuri, sections 6.11–6.12](https://github.com/Prixkuri/Erdos-64/blob/8d41cb4ca7a4570541980f94cfcc91fdd58533c6/docs/results.en.md)
+  on capped ring sizes, [FlareZ123](https://github.com/FlareZ123/sniper/blob/5e22e3020543fcdc15e34f575c836b0281afff4c/problems/erdos-gyarfas-pathwidth-four/im-results/two-terminal-ring-director.md)
+  on repeated copies, and [M. Olsen's project](https://github.com/mcolsen/erdos-gyarfas/tree/9a6cf9b78a30671806d5a72b6849e2889852e3b2).
+
+## Hexagon, Zenodo and other manuscripts
+
+From 19:22 through 20:15 UTC I used shared fetches and targeted
+additional queries. Duplicated versions were distinguished from
+distinct proofs.
+
+* [Hexagon Math](https://hexagonmath.org/api/v1/works?q=Gyarfas&per_page=100)
+  queries included `Gyárfás`, `Gyarfas`, `Erdos-Gyarfas`, `Petersen
+  covers`, `power-of-two cycle`, `power of 2`, `power of two cycle`,
+  `2-connected`, `minimum degree three`, `two-defect`, `dyadic cycle`,
+  `vertex separator`, `terminal path`, `SPQR` and `binary suppression`.
+  The key item was [2612.01080v1](https://hexagonmath.org/pdf/2612.01080v1)
+  published 10 December, sponsored by Chengyi Fang, marked as having
+  no human author. I checked the 26-page PDF, [TeX source](https://hexagonmath.org/api/v1/works/2612.01080v1/source?path=erdos-64.tex),
+  bibliography and [MathLab release](https://github.com/F1Justin/MathLab/releases/tag/erdos-64-v1.0.0).
+  The PDF SHA-256 was `34317cc46c5c23e3be576739e80b220e5edd7419fd170b9b37fcf8d647adfb53`.
+  The [metadata](https://hexagonmath.org/api/v1/works/2612.01080)
+  still returned v1 at 20:04. The v2 identifier gave 404, while
+  attempted citations, related and versions suffixes gave HTML shells.
+  The source cites Ducoffe–Dumitru and Olsen. Its cover, pathwidth,
+  binary suppression and finite two-defect results differ from
+  a chain of arbitrary blocks.
+* [Zenodo](https://zenodo.org/api/records?q=%22Erd%C5%91s%E2%80%93Gy%C3%A1rf%C3%A1s%22&size=20)
+  returned 52 hits for the quoted accented name. Additional searches
+  included `Gyarfas AND cycles`, `power-of-two cycles`, `Erdos Problem
+  64`, `two terminals AND minimum degree`, `one-defect AND dyadic` and
+  `2609.28594`. Retrying with 20 entries per page after errors at 50,
+  I paginated through all of these query results and cross-checked
+  version links. Also used [DataCite](https://api.datacite.org/dois?query=Gyarfas),
+  creator and related records, and [OpenAIRE](https://api.openaire.eu/search/publications?format=json&keywords=Erdos%20Gyarfas).
+  [Fang v1](https://doi.org/10.5281/zenodo.25058929) and [v2, 12 December](https://doi.org/10.5281/zenodo.25118064)
+  share [concept 25058928](https://doi.org/10.5281/zenodo.25058928).
+  The 33-page v2 PDF SHA-256 was `a7d9b708e4331bb395949c337a5160f99c7a8d492674320607ace42bc082edcf`.
+  It adds cubic bipartite exclusions, including the order below 164
+  bound. This version would have been missed by checking Hexagon alone.
+* Compared records and available texts, including [de Vallibus](https://doi.org/10.5281/zenodo.24719655)
+  on bridged versus 2-connected cubic finite thresholds,
+  [Peiwei Wu](https://doi.org/10.5281/zenodo.25121782) on orders and
+  circumferences with one defect, [Adrian Tušar](https://doi.org/10.5281/zenodo.24649874)
+  on a finite length cutoff, [Ali Uyar](https://doi.org/10.5281/zenodo.24765073)
+  on short diameters and forbidden induced paths,
+  [Jonas Gebendorfer](https://doi.org/10.5281/zenodo.20788499) on a necklace
+  amalgam, [Manuel Tröger](https://doi.org/10.5281/zenodo.24579634)
+  on width thresholds, [Nostos](https://doi.org/10.5281/zenodo.24635956)
+  on sufficiently large girth, [Michael Devine](https://doi.org/10.5281/zenodo.25075222)
+  on the even-subgraph relaxation and [Jianming Wang](https://doi.org/10.5281/zenodo.21459884)
+  on a graph-scheme reformulation. In particular a dyadic even
+  subgraph can have more than one cycle.
+* [Gulmohar, Theorem 5.2](https://doi.org/10.5281/zenodo.22697836)
+  invokes a large grid minor to get a consecutive even interval of
+  actual cycle lengths. Contractions do not preserve the length of
+  a rerouting. Even subdivision of every edge of a grid into three
+  edges retains the grid minor while making all cycle lengths multiples
+  of three. That example has bivalent vertices, so it challenges only
+  the cited lifting step. I found no use of the minimum-degree
+  hypothesis to justify that step.
+
+## General claims screened
+
+* [Guillem Duran-Ballester, 20 August](https://doi.org/10.5281/zenodo.22019344)
+  and the [author project's audit](https://github.com/FragileTech/hypostructure/blob/ce38eab15f90798d11e2455d7df769571e77e5fe/audits/erdos-64-red-team/lean-vs-paper-discrepancies.md)
+  leave gaps in covering the residual cases and justifying descent.
+  Audit nodes 82 and 348 concern independent payments and the smaller representative.
+  The [eg20 audit](https://github.com/1337isnot1337/solved-conjectures/pull/1968)
+  covers the [withdrawn Parobek proof](https://github.com/doublegate/Erdos_64/commit/afafdbbee229cf68bdb3f785bb6f02bfba6b1573)
+  and other external claims. I use no asserted universal conclusion
+  from those manuscripts.
+* [Forrest Anderson, 31 December 2025](https://doi.org/10.5281/zenodo.18106719),
+  Package C, pp. 7–8, does not justify the adjustments, termination
+  and simple-cycle requirement. Knowing a 2-adic valuation does
+  not determine that the odd factor is one. The similarly named
+  [18169692](https://doi.org/10.5281/zenodo.18169692) concerns
+  Erdős–Gyárfás–Pyber covering instead. [Songbin Wang, Corollary 5.2](https://doi.org/10.5281/zenodo.24247599)
+  does not justify the claimed divergence control for the paths in the
+  breadth-first search. [Charles Edou Nze, section 5](https://doi.org/10.5281/zenodo.22132318)
+  explicitly leaves the question open.
+* The [DataCite abstract of 18232846](https://api.datacite.org/dois/10.5281/zenodo.18232846)
+  asserts that girth at least five forces an eight-cycle. Cubic graphs
+  of girth greater than eight already disprove that assertion. The
+  Zenodo record and latest-version check returned HTTP 410. For
+  [ziko, 18008627](https://zenodo.org/records/18008627) the one public
+  version returned no attached files, so its abstract could not be
+  verified as a proof.
+
+## Search scope and limits
+
+The first 19:22–19:45 UTC sweep used the target name with and
+without accents, minimum degree three, powers of two, two-pole,
+two-defect, two-edge cut, two-terminal, separator, biconnected, and
+`2609.28594`. The 19:45–20:18 extension included shifted dyadics,
+`one-defect`, `block chain`, `seam`, `terminal`, `detour margin`,
+`port path`, `SPQR` and searches on individual authors and projects.
+
+* Compared the [arXiv literature](https://arxiv.org/search/?query=Gyarfas+power+cycles&searchtype=all),
+  nearby statements such as [Lyngsie and Merker](https://arxiv.org/abs/1904.05076v2)
+  on odd moduli for large 3-connected cubic graphs and [Narins,
+  Pokrovskiy and Szabó](https://arxiv.org/abs/1408.5289v1) on
+  degree-critical graphs with an edge-count assumption, and the
+  bibliographies of the cited primary sources. Used Crossref,
+  zbMATH and [Semantic Scholar](https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/S0012-365X%2896%2900173-2/citations?fields=title,externalIds,abstract&limit=1000).
+  The 1997 citation feed returned 115 items, with 63 abstracts
+  available. OpenAlex gave work IDs W2123293563 and W7214319329.
+  Forward lookups were rate limited. New-paper indexing is incomplete.
+* Queried GitHub [code](https://github.com/search?q=%22Gy%C3%A1rf%C3%A1s%22+%22two-terminal%22&type=code),
+  [repositories including forks](https://github.com/search?q=%22Erdos64%22+in%3Areadme+fork%3Atrue&type=repositories),
+  [issues and PRs](https://github.com/search?q=%22Gy%C3%A1rf%C3%A1s%22+%22block+chain%22&type=issues),
+  histories, discussions, releases and active nondefault branches.
+  Some large ranked responses were sampled. A later code search for
+  `Erdos64 seam terminal` was rate limited. Searched 1,251 hash-checked
+  Markdown, TeX and Lean sources from [Principia Math](https://github.com/PrincipiaMathOrg/math-solutions/tree/a1b33719539381f690f2658716ce496d796bd7c9)
+  for the authors, identifier, 64 and cycle variants. This was text
+  inspection only.
+* Checked the [Omega preregistration](https://github.com/the-omega-institute/trureturing/issues/14778)
+  on the bipartite bridge question, [formal-conjectures 8916](https://github.com/google-deepmind/formal-conjectures/pull/8916)
+  and the [statement](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/64.lean),
+  [lefttosolve 134885](https://github.com/lefttosolve2/open-math-agents/pull/134885),
+  Mathlib name searches, [Lee Marshall](https://github.com/LeeMarshall1113/ai-math-results/releases),
+  [Palomar](https://data.palomar-registry.org/api/v1/results?q=Gyarfas),
+  [Justin Sun Prize](https://github.com/TheJustinSunPrize/awards/pulls),
+  [OpenAI](https://github.com/openai/math/blob/main/CONTENTS.md),
+  [mathdiscoveries](https://mathdiscoveries.org/), [aixiv](https://aixiv.online/),
+  graph-theory-AI, 10m-u, count-ex-machina, and the DataCite prefix
+  queries for ResearchGate, figshare and Valency Hub. The Ulam 64
+  PDF and problem-a-day attempts returned 404. Public text and
+  indexed records leave private work, unindexed revisions, some
+  supplementary files and poorly indexed formulas outside this check.
+
+The interval proof is written, with no independent review. As a
+separate arithmetic cross-check, 890 synthetic charge families at
+$p=2$ tested prefix selection and rounding. Of these, 315 triggered
+the negative-excess contradiction, 213 the wide-case cost check,
+and 356 passed both ring interval tests and full bitset coverage.
+Six further families lacked a required ring interval, so the
+implication did not apply to them. These are tests of integer
+inequalities and sets, with no claim of graph realizability.
+
+Run the [integer cross-check](check_two_vertex_intervals.py) with Python
+3.14.6, using `python3 research/erdos-gyarfas-conjecture/check_two_vertex_intervals.py`
+from the checkout root. The second parameter $p=3$ gave 311 negative
+exclusions, 217 wide cost checks, 356 full interval checks and six missing
+required intervals in 890 families.
