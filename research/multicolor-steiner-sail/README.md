@@ -24,3 +24,7 @@ Small-independence Steiner systems are known to exist. This argument applies to 
 In the uniform random host model there is also a [positive multicolor sail density inside every linear-sized vertex subset](random-systems.md). This holds simultaneously for all block colorings and yields nearly spanning disjoint packings.
 
 For arbitrary hosts, the [complete graph criterion](matchings.md) shows that the all-color question is equivalent to a superlinear lower bound on the number of monochromatic matchings needed to partition a complete graph under a local triangle restriction.
+
+## Sparse monochromatic sails in arbitrary hosts
+
+For every sufficiently large admissible order, [a 45-color construction](mixed-fields.md) gives a system and a small set of points meeting every monochromatic sail in at least three points. The relative size of the set is smaller than every fixed inverse power of the logarithm of the order for sufficiently large orders. Thus neither a uniform positive density nor a linear packing extends to all hosts at every fixed palette size. The construction leaves the single-sail question open. [Finite checks](check_mixed.py)
