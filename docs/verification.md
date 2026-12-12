@@ -91,9 +91,14 @@ The first checks the five small minima and 448 interval witnesses through 100,00
 
 Run `python3 results/shiu-harmonic-denominators/check_example.py` to reproduce Shiu’s cancellation interval from 54 through 87 by exact fraction arithmetic. The unbounded multiplicative gaps are proved using prime frequencies and simultaneous approximation. [Proof](../results/shiu-harmonic-denominators/PROOF.md) · [Independent review](../results/shiu-harmonic-denominators/REVIEW.md)
 
-## Erdős’s two-point transversal problem
+## Local transversals of uniform hypergraphs
 
-Read the [growing-sample proof](../results/erdos-644-two-point-transversals/PROOF.md) and [scope and source comparison](../results/erdos-644-two-point-transversals/AUDIT.md). Run `python3 -I -B results/erdos-644-two-point-transversals/check_large_sample.py` for finite tests of the array, incidence descent and sampling inequalities. The asymptotic argument is a written proof.
+Read the [two-point proof](../results/erdos-local-transversals/PROOF.md) and [three-point proof](../results/erdos-local-transversals/THREE-POINT.md) with the corresponding [two-point](../results/erdos-local-transversals/AUDIT.md) and [three-point](../results/erdos-local-transversals/THREE-POINT-CHECKS.md) audits. Both arguments are written proofs. Run the following finite checks of the arrays, sampling estimates and algebraic bounds.
+
+```sh
+python3 -I -B results/erdos-local-transversals/check_large_sample.py
+python3 -I -B results/erdos-local-transversals/check_three_point.py
+```
 
 ## Erdős essential-component conjecture
 
