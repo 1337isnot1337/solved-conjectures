@@ -4,6 +4,10 @@
 
 The [December 12 research record](docs/history-2026-12-12.md) links the written arguments and checks. It includes the [fast Johnson–Lindenstrauss embedding](results/fast-johnson-lindenstrauss/), the [triangle-free correspondence packing theorem](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/). The [partial results](CONTENTS.md#partial-results-on-open-problems) retain their open cases.
 
+## 12 December 2026 — Cover graphs and matching criteria for word representations
+
+The [Kitaev package](results/kitaev-word-representation/) now proves the half-order bound for [triangle-free graphs](results/kitaev-word-representation/covers.md) and for graphs of [independent-set surplus at most two](results/kitaev-word-representation/forest.md), including those with a matching missing at most two vertices. The [order](results/kitaev-word-representation/splice.md) and [component](results/kitaev-word-representation/components.md) criteria also apply at larger surplus. The unrestricted [question](https://github.com/1337isnot1337/solved-conjectures/issues/1451) remains open.
+
 ## 12 December 2026 — Hankel minors of packing counts
 
 The [overlap-one partial results](results/blitvic-kammoun-steingrimsson-overlap-one/) give Stieltjes moments from the first occurrence for all sufficiently long patterns with fixed endpoint gap. They also give quantitative log-convexity, positivity of increasing orders of Hankel minors for late shifts, and Stieltjes tails under an endpoint inequality. The unrestricted question remains open.
