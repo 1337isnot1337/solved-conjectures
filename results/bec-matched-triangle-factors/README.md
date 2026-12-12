@@ -26,3 +26,11 @@ These are separate sufficient conditions within the equal-size clustered model. 
 - Supporting proofs: [bipartite red](BIPARTITE-RED.md), [color pools](COLOR-POOLS.md), [chromatic bound](CHROMATIC-RED.md), [local red criteria](RED-CRITERIA.md), [constant slack](CONSTANT-RED-SLACK.md), and [slot lift](SLOT-LIFT.md).
 
 The unrestricted exact BEC conjecture remains open. These proofs have direct written self-audits only, with no independent review or Lean formalization.
+
+## Linear blue external degree with red exceptions
+
+- [One unbalanced color](ONE-UNBALANCED-COLOR.md): arbitrary bipartite red is included, with no shore balance requirement; more generally all but one nonempty color pool may be macroscopic.
+- [Many exceptional pieces](EXCEPTIONAL-COLOR-PIECES.md): a linear-size exceptional set may be removed before coloring the core into macroscopic pools, provided the exceptional set has the stated chromatic bound.
+- [Arbitrary exceptional subgraph](PINNED-EXCEPTIONAL-SUBGRAPH.md): a sufficiently small linear-size exceptional set requires no chromatic bound. Its vertices are placed before the independent block bijections.
+
+These are structural partials at the exact equal-cap BEC threshold, with direct written self-audits only. They do not resolve unrestricted BEC.

@@ -99,7 +99,7 @@ Run `python3 -I -O -B results/erdos-1146-expansion/check.py` to check the ration
 
 Read the [cycle-factor proof](../results/bec-matched-triangle-factors/CYCLE-FACTORS.md), [forest proof](../results/bec-matched-triangle-factors/FORESTS.md), and [scope and source audit](../results/bec-matched-triangle-factors/AUDIT.md). The mathematical arguments use equitable coloring, Hall's theorem, degree budgets, matching products for cycles, and pinned switching for forests. Direct written self-audit only. The repository’s format and site checks are not proof verification. There is no independent review or Lean formalization.
 
-The [red-side and interface supplements](../results/bec-matched-triangle-factors/#red-side-criteria-and-arbitrary-blue-interfaces) use slot booking and the permutation local lemma as described in their individual proofs. These are direct author-audited written proofs only; no independent review or Lean formalization.
+The [red-side and interface supplements](../results/bec-matched-triangle-factors/#red-side-criteria-and-arbitrary-blue-interfaces) use slot booking and the permutation local lemma as described in their individual proofs. These are direct author-audited written proofs only; no independent review or Lean formalization. The [red-exception supplements](../results/bec-matched-triangle-factors/#linear-blue-external-degree-with-red-exceptions) also use variable-size block weights, selected blue clusters, or single-assignment events after pinning.
 
 ## Erdős’s minimum overlap problem
 
