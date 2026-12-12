@@ -99,6 +99,19 @@ Run `python3 -I -O -B results/erdos-1146-expansion/check.py` to check the ration
 
 Run `python3 -I -O -B results/erdos-36-minimum-overlap/verify.py` for the pinned prefix certificate and step-profile checks. The convergence and error estimate follow from the [written proof](../results/erdos-36-minimum-overlap/PROOF.md). [Review and data attribution](../results/erdos-36-minimum-overlap/REVIEW.md)
 
+## Maximum degree in path-pairable planar graphs
+
+Run the following with Python 3.12 and assertions enabled. Only the standard library is used.
+
+```sh
+python3 -I -B results/planar-path-pairable-degree/verify.py
+python3 -I -B results/planar-path-pairable-degree/exact-lower.py
+python3 -I -B results/planar-path-pairable-degree/exact-routing.py
+python3 -I -B results/planar-path-pairable-degree/exact-half.py
+```
+
+The first three cross-check the [integral bounds](../results/planar-path-pairable-degree/), the fourteen-position obstruction and restricted five-hub routing. The final enumeration of metric cones, prices, minors and rounding patterns is required by the [half-integral proof](../results/planar-path-pairable-degree/exact-half.md). The exact integral extremum remains open.
+
 ## Erdős’s triangle-free bipartization conjecture (Vega partial theorem)
 
 Read the [written proof](../results/erdos-23-vega/PROOF.md) and [independent mathematical review](../results/erdos-23-vega/REVIEW.md). Run `python3 results/erdos-23-vega/verify.py` for exact scalar checks. No graph-order search or Lean formalization is used.
