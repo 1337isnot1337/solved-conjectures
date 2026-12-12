@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Tyomkyn–Uzzell’s twin threshold in strong Turán stability
+
+[The threshold theorem](results/tyomkyn-uzzell-twins/) gives the sharp leading deficit for twin-free saturated graphs at every fixed rank. It answers Problem 5.1 of Tyomkyn and Uzzell. Counting the possible neighborhoods in all parts simultaneously yields the upper bound on edges. [Proof](results/tyomkyn-uzzell-twins/PROOF.md) · [Examples](results/tyomkyn-uzzell-twins/CONSTRUCTIONS.md) · [Sources and checks](results/tyomkyn-uzzell-twins/REVIEW.md)
+
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
@@ -11,10 +15,6 @@
 ## 11 December 2026 — Erdős’s minimum-degree problem for four-critical graphs
 
 [The maximum minimum degree](results/erdos-1032-order/) is Θ(n/log n) for all sufficiently large n. A construction with binary addresses makes a prescribed set of edges indispensable at every vertex. It matches the bound from Ethan Yang’s sparse certificate theorem. [Proof](results/erdos-1032-order/PROOF.md) · [Construction](results/erdos-1032-order/ROUTING.md) · [Scope and checks](results/erdos-1032-order/REVIEW.md)
-
-## 12 December 2026 — Tyomkyn–Uzzell’s twin threshold in strong Turán stability
-
-[The threshold theorem](results/tyomkyn-uzzell-twins/) gives the sharp leading deficit for twin-free saturated graphs at every fixed rank. It answers Problem 5.1 of Tyomkyn and Uzzell. Counting the possible neighborhoods in all parts simultaneously yields the upper bound on edges. [Proof](results/tyomkyn-uzzell-twins/PROOF.md) · [Examples](results/tyomkyn-uzzell-twins/CONSTRUCTIONS.md) · [Sources and checks](results/tyomkyn-uzzell-twins/REVIEW.md)
 
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
