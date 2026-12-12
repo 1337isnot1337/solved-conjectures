@@ -77,4 +77,6 @@ If shadows of such hypergraphs have unbounded chromatic number for fixed $r$, on
 
 ## Scope
 
+The [order bound](order.md) forces superexponential size in the chromatic number of the pair graph at fixed cut parameter. It gives a doubly logarithmic chromatic bound on this digraph family under a uniform bound on its induced shifts.
+
 The [source and search record](https://github.com/1337isnot1337/solved-conjectures/issues/1864) distinguishes the induced shift question from the [induced-forest result](../gyarfas-sumner/set-defined/PROOF.md). The latter theorem does not require the subdigraphs in this question. The cut condition for arbitrary $K$ and the general conjecture remain unresolved here. No formal check or independent review is claimed.
