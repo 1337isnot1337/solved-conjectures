@@ -243,6 +243,123 @@ def orbit_test():
     return R*R * len(masks[0])*len(masks[1]), len(expected), mult, largest
 
 
+def shifted_guard_tests():
+    """Compare integer enumeration and ordered solution at a change of state."""
+    rows = 8
+    primes = 3, 5, 7
+    length = rows * 9 * 25 * 49
+    periods = {3: 2, 5: 3, 7: 5}
+    # One nonzero labelled parabola per factor, with a different linear map
+    # at each. The small periods only test identities, not phase estimates.
+    def point(p, x):
+        return x, (x*x + (p-2)*x) % p
+
+    def digit_shift(p, i):
+        phase = 2**(i % periods[p])
+        return (2*i + phase) % p, (i + phase) % p
+
+    def table(p, i):
+        a, b = digit_shift(p, i)
+        return [(((x+a) % p + p*((y+b) % p)), (x, y))
+                for x, y in (point(p, x) for x in range(1, p))]
+
+    def shift(mode, side, p, points):
+        if p == 3 or (p == 5 and mode != "live"):
+            return 0
+        x, y = points[0]
+        value = 8*x + 7*y + 3*x*y + 6*side
+        if mode == "ordinary":
+            u, v = points[1]
+            value += u*u + 5*v + 7*u*y
+        return value % (p*p)
+
+    def direct(mode, side):
+        for a in range(length):
+            i = a % rows
+            points = []
+            for p in primes:
+                residue = (a - shift(mode, side, p, points)) % (p*p)
+                d, e = digit_shift(p, i)
+                x, y = (residue % p - d) % p, (residue // p - e) % p
+                if x == 0 or (x, y) != point(p, x):
+                    break
+                points.append((x, y))
+            else:
+                yield a
+
+    def combine(residues):
+        total = 0
+        for m, x in zip((rows, 9, 25, 49), residues, strict=True):
+            factor = length // m
+            total += x * factor * pow(factor, -1, m)
+        return total % length
+
+    # Add one prime at a time. The target and the earlier solutions give
+    # the shift on each side before the new common equation is solved.
+    by_sum = {}
+    for p in primes:
+        for i, j in product(range(rows), repeat=2):
+            by_sum[p, i, j] = defaultdict(list)
+            for (a, x), (b, y) in product(table(p, i), table(p, j)):
+                by_sum[p, i, j][(a+b) % (p*p)].append((a, x, b, y))
+
+    def solve(n, modes, i, j, left, right, X, Y):
+        if len(X) == 3:
+            yield combine(left), combine(right)
+            return
+        p = primes[len(X)]
+        u = shift(modes[0], 0, p, X)
+        v = shift(modes[1], 1, p, Y)
+        target = (n-u-v) % (p*p)
+        for a, x, b, y in by_sum[p, i, j][target]:
+            yield from solve(n, modes, i, j, left+[a+u], right+[b+v],
+                             X+[x], Y+[y])
+
+    cases = [("ordinary", "detached"), ("detached", "live"),
+             ("live", "live")]
+    checked = 0
+    for modes in cases:
+        expected = set(product(direct(modes[0], 0), direct(modes[1], 1)))
+        checked += len(expected)
+        check(len(expected) == (rows*2*4*6)**2, modes)
+        # A given row sum and target modulo the first prime determine the
+        # first equations. It suffices to enumerate nonempty target classes.
+        targets = {(a+b) % length for a, b in expected}
+        for n, i in product(targets, range(rows)):
+            j = (n-i) % rows
+            for a, b in solve(n, modes, i, j, [i], [j], [], []):
+                check((a+b) % length == n, (modes, n, a, b))
+                expected.remove((a, b))
+        check(not expected, ("missed pairs", modes))
+    return checked
+
+
+def frequency_classes():
+    """Check the product-support harmonic bound by exact integer counts."""
+    from math import gcd
+    moduli = 9, 25, 49
+    length = 9 * 25 * 49
+    seen = defaultdict(set)
+    for a in range(1, length):
+        F = 1
+        for m in moduli:
+            if a % m:
+                F *= m
+        check(a % (length // F) == 0, ("frequency support", a, F))
+        seen[F].add(a)
+    checked = 0
+    for F, frequencies in seen.items():
+        multiples = set(range(length // F, length, length // F))
+        for step in (1, 11, -17, 128):
+            check(gcd(length, step) == 1, step)
+            transformed = {a * step % length for a in frequencies}
+            check(frequencies == transformed <= multiples, (F, step))
+            checked += len(transformed)
+    check(len(seen) == 7, len(seen))
+    return checked
+
+
+
 if __name__ == "__main__":
     fields = [plane(p, s, 3) for p, s in ((17, 6), (29, 7), (43, 8))]
     print("Plane and cyclic targets each", sum(n for n, _ in fields))
@@ -252,3 +369,5 @@ if __name__ == "__main__":
     pairs, edges, mult, largest = orbit_test()
     print("Ordered low pairs", pairs, "distinct edge templates", edges)
     print("Multirow pieces", mult, "maximum length", largest)
+    print("Pairs across guard states", shifted_guard_tests())
+    print("Frequency checks", frequency_classes())

@@ -66,4 +66,4 @@ The [nearby graphs](near.md) have weights at most $`C_\alpha d^\eta`$. The [desc
 
 Indeed only the common structural data cost as much as the first term. The remaining cost is bounded by $`O_\alpha((1+T)D(d\log(2R)+T+1))`$. The nearby deviation exponent has magnitude at least a constant times $`g/d^\eta=j/d^{\gamma+\eta}`$, which dominates this description length. For the intermediate graphs $`Tg/D`$ still dominates $`j`$. Finally $`hd/j\to\infty`$ and $`d^2 D=o(g)`$, as required for discarding adjacent selected edges. This proves all the summability assertions in the [last step](proof.md) with the new parameters and gives the claimed result.
 
-The argument does not reach $`\alpha=1/2`$. In particular it leaves open the example $`\alpha=1`$ in Ruzsa's question.
+This parameter substitution stops short of $`\alpha=1/2`$. A [change of construction](guards.md) reaches every fixed exponent below one.
