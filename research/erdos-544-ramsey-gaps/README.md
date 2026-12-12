@@ -2,6 +2,8 @@
 
 **12 December 2026.** The [four-cycle replacement](four/README.md) gives an unconditional gap of at least four for every integer $`k\ge4`$. The question of divergence remains open. The earlier overlap results follow below.
 
+The [simultaneous path argument](contacts/README.md) gives a necessary condition for a short gap in terms of counts of maximal independent sets. In particular, if the gap is below six, every extremal graph has $`\Omega(k^2/\log^2 k)`$ maximum independent sets. A general estimate uses only the first $`b-1`$ size levels for a gap below $`3b`$. The counts needed to deduce divergence are unknown.
+
 The [replacement bound and equality case](REPLACEMENT.md) show why the four-cycle arises and which restrictions on outside contacts can permit larger gains.
 
 This is a partial result on [Erdős–Sós 544(i)](https://www.erdosproblems.com/544), tracked in [issue 1486](https://github.com/1337isnot1337/solved-conjectures/issues/1486). The limit is open. [Sources and scope](#sources-and-scope) distinguish the construction with separated neighborhoods from the overlap tests below.
