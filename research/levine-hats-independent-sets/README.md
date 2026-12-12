@@ -1,5 +1,7 @@
 # Levine's hat game with a common group sum
 
+The [large-message estimate](fibres.md) gives a second route to vanishing success. It allows arbitrary message sizes when few messages lead to the same output for a fixed context. It also covers small average conditional entropy of the message given the output.
+
 [Research issue #1452](https://github.com/1337isnot1337/solved-conjectures/issues/1452) · [Scope and literature](SOURCES.md) · [Finite checks](verify.py)
 
 Separate bounds cover [limited observations and short stacks](observations.md) and [positive clause certificates](monotone-certificates.md). The [graph sampling conjectures](../afkk-random-induced-subgraphs/README.md) have a separate counterexample.
