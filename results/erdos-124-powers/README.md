@@ -30,6 +30,18 @@ two partial results for the [positive-cutoff question](https://www.erdosproblems
 set of exceptions. The second theorem does not apply to a family of
 reciprocal sum below two. We do not claim the conjecture in full.
 
+## Density for general sequences
+
+In 1989 Erdős asked whether bounded gaps alone imply that the subset sums
+of an increasing sequence have a natural density. The
+[quadratic criterion](quadratic-growth.md) gives a positive answer if the
+square of each new term is eventually at most three times the sum of the
+earlier squares plus a fixed constant. This includes Ruzsa’s doubling
+theorem and allows unbounded jumps. Under the separate bounded-gap
+assumption, a [product estimate](product.md) permits the coefficient
+to increase by $`O(1/\log n)`$. The general question remains open.
+[Sources and checks](quadratic-checks.md).
+
 ## How the argument works
 
 In a finite prefix, the word indicating the missing sums is made from

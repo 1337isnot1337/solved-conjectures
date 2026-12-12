@@ -34,7 +34,9 @@ tail sums. We apply thinning to different cuts and count on the entire
 finite domain, including positions beyond the next label.
 [Hegyvári, Hennecart and Pach, Section 3](https://ajc.maths.uq.edu.au/pdf/74/ajc_v74_p001.pdf#page=4)
 give a further sufficient condition close to $`a_{n+1}=S_n`$.
-We make no claim here about the unrestricted infinite-set question.
+The [quadratic growth criterion](quadratic-growth.md) treats further
+sequences beyond part 3, including examples with unbounded jumps.
+The unrestricted question remains open.
 
 ## Tiling from a smaller prefix
 
