@@ -11,6 +11,8 @@ Both statements also hold when each vertex receives its own arbitrary list of th
 
 The first result with $`h=1`$ settles the sufficiently large degree range of [Caro, Petruševski and Škrekovski's Conjecture 6.4](https://arxiv.org/abs/2203.01088). The general assertion starting at maximum degree three remains open here.
 
+[Four colors on a random quartic graph](random/README.md) determines the typical optimum and limiting count law at degree four. The five-color question for all graphs of maximum degree four remains open.
+
 ## Proof
 
 1. [The partial coloring lemma](PROOF.md) supplies many singleton colors in arbitrary large test sets. The first colors come from local minima of random priorities. A second palette fills most remaining places. Erasing a maximal disjoint collection of witnesses to two color collisions preserves enough singletons.

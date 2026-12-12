@@ -111,6 +111,7 @@ jobs:
         run: |
           python3 -I -B results/proper-conflict-free-coloring/check.py
           python3 -I -B results/proper-conflict-free-coloring/check_lists.py
+          python3 -I -B results/proper-conflict-free-coloring/random/check.py
       - name: Check the grid colorings for Erdos problem 917
         run: python3 results/erdos-917-critical-graphs/verify.py
       - name: Check AFKK random induced subgraphs
@@ -407,12 +408,35 @@ jobs:
       - name: Check the ordered matching rule for 2-bounded triple colourings
         run: python3 results/zhang-uncountable-triple-rainbow/check_ordered_matching.py
 
+      - name: Check Cayley graph thinning, forbidden sums and resampling
+        run: |
+          python3 -I -B results/random-cayley-independence/check_thinning.py
+          python3 -I -B results/random-cayley-independence/check_layers.py
+          python3 -I -B results/random-cayley-independence/check_sharing.py
+
       - name: Check half-overlap hypergraph rectangles and monochromatic witnesses
         run: python3 results/erdos-galvin-hajnal-half-overlap-hypergraphs/verify_rectangles.py
 
       - name: Check countable and continuum rainbow-star construction invariants
         run: python3 scripts/check_rainbow_star.py
 
+      - name: Verify the six-color threshold and seven-color bounds for Erdos problem 1011
+        working-directory: results/erdos-1011
+        run: |
+          python3 verify.py
+          python3 classify.py
+          python3 construction.py
+          c++ -O3 -std=c++20 -Wall -Wextra -Wpedantic upper.cpp -o "$RUNNER_TEMP/erdos1011-upper"
+          "$RUNNER_TEMP/erdos1011-upper"
+          curl -fsSL --retry 3 https://houseofgraphs.org/data/kchromatic/5chromatic/tf_graphs_22v_5chrom.g6 -o "$RUNNER_TEMP/erdos1011.g6"
+          python3 seven.py "$RUNNER_TEMP/erdos1011.g6"
+          c++ -O3 -std=c++20 -Wall -Wextra -Wpedantic small_lift.cpp -o "$RUNNER_TEMP/erdos1011-small"
+          "$RUNNER_TEMP/erdos1011-small"
+          curl -fsSL --retry 3 https://houseofgraphs.org/data/kchromatic/5chromatic/tf_graphs_23v_5chrom.g6.gz -o "$RUNNER_TEMP/erdos1011-23.gz"
+          gzip -dc "$RUNNER_TEMP/erdos1011-23.gz" > "$RUNNER_TEMP/erdos1011-23.g6"
+          printf '%s  %s\n' 478d4a2390b93abf7832a289d46f991c7cb1afb56c64139809a8734f33dc16bb "$RUNNER_TEMP/erdos1011-23.g6" | sha256sum -c -
+          c++ -O3 -std=c++20 -Wall -Wextra -Wpedantic deletions.cpp -o "$RUNNER_TEMP/erdos1011-deletions"
+          "$RUNNER_TEMP/erdos1011-deletions" "$RUNNER_TEMP/erdos1011-23.g6" exceptions23.txt
       - name: Check the triangle-free occupancy score and conditional star laws
         run: |
           python3 results/buys-van-den-heuvel-kang-occupancy/verify.py
@@ -595,6 +619,13 @@ jobs:
         run: python3 -I -O -B results/blitvic-kammoun-steingrimsson-overlap-one/check_tail.py
       - name: Check the Erdős–Sárközy squarefree sumset calculations
         run: python3 -I -O -B results/erdos-1109-squarefree-sumsets/check_slicing.py
+      - name: Check reciprocal subsums and prime activation
+        run: python3 -I -O -B results/erdos-312-unit-fractions/verify.py
+      - name: Check unit-fraction maxima, tree sums and three-summand estimates
+        run: |
+          python3 results/erdos-301-density/check_density.py
+          python3 results/erdos-301-density/check_trees.py
+          python3 results/erdos-301-density/ordinary/check_marginals.py
       - name: Check the digit-change and 3-smooth expansion calculations
         run: |
           python3 -I -O -B results/erdos-1146-expansion/check.py
@@ -614,6 +645,7 @@ jobs:
           python3 -I -B results/erdos-810-typical-latin/check_random_latin.py
           python3 -I -B results/erdos-810-typical-latin/check_block_labels.py
           python3 -I -B results/erdos-810-typical-latin/check_latin_exponent.py
+          python3 -I -O -B results/erdos-810-typical-latin/check_commutation.py
       - name: Check the generalized Zalcman kernel formulas
         run: |
           python3 -B results/ma-zalcman/check_kernel.py
@@ -625,6 +657,12 @@ jobs:
           python3 -B results/goodman-multivalent/check_linear.py
           python3 -B results/goodman-multivalent/check_deletion.py
           python3 -B results/goodman-multivalent/check_degree.py
+      - name: Check opposite-edge transport in Conway's 99-graph problem
+        run: |
+          python3 results/conway-99-transport/check.py
+          python3 results/conway-99-transport/holonomy/check.py
+          python3 results/conway-99-transport/holonomy/cover_check.py
+          python3 results/conway-99-transport/binary-incidence/check.py
       - name: Check the minimum-overlap window and prefix estimates
         run: python3 -I -O -B results/erdos-36-minimum-overlap/verify.py
       - name: Verify the planar path-pairability bounds and half-integral routing
@@ -647,6 +685,10 @@ jobs:
           python3 -I -B results/komornik-upper-gaps/check-sparse.py
       - name: Check local search for partial independent transversals
         run: python3 -I -B results/strong-colorability/check.py
+      - name: Check the rank-two Gyires estimates
+        run: python3 results/gyires-rank-two/constants.py
+      - name: Check the Gyires spectral constants and Gaussian powers
+        run: python3 results/gyires-rank-two/centered/check.py
       - name: Check the big-descent Schur expansion
         run: |
           python3 results/erz-big-descent-schur/verify.py
@@ -663,6 +705,11 @@ jobs:
       - name: Reproduce the Claesson–Dukes–Steingrímsson stack-sorting count
         shell: pwsh
         run: ./results/claesson-dukes-steingrimsson-stack-sorting/verify.ps1
+      - name: Check Balan–Jiang polynomial, path and Gaussian identities
+        run: |
+          python3 -I -O -B results/balan-jiang-factorization/verify.py
+          python3 -I -O -B results/balan-jiang-factorization/check_paths.py
+          python3 -B results/balan-jiang-factorization/check_order.py
       - name: Check strictly convex normed coloring identities
         run: python3 -I -S -B -O results/frankl-geher-sagdeev-toth-strict-convexity/verify_dim5.py
       - name: Check projective rigidity of planar measures identities
@@ -872,6 +919,10 @@ jobs:
           python3 results/audenaert-norm-compression/check_mixed.py
           python3 results/audenaert-norm-compression/check_stieltjes.py
           python3 results/audenaert-norm-compression/check_entropy.py
+      - name: Check the Gyires partition, conditional covariance and Gaussian identities
+        run: |
+          python3 results/gyires-rank-two/moment/check.py
+          python3 results/gyires-rank-two/moment/check_counts.py
       - name: Verify the book-root and circulant classifications
         run: |
           python3 docs/research-results/rather-book-domination-roots/check.py
@@ -1087,6 +1138,8 @@ jobs:
         run: |
           python3 results/circular-index-complete-minus-edges/verify.py
           python3 results/circular-index-complete-minus-edges/verify_seq.py
+      - name: Check regular divisors and modular endings in automatic relations
+        run: python3 results/shallit-divisibility/check_regular_divisors.py
       - name: Check the wild-number conditions for complete graphs with n at least 155
         run: python3 results/wild-number-complete-graphs/verify.py
       - name: Check the singleton layout for wild numbers at orders 43 and 44
