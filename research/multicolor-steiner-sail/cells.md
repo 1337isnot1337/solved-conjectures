@@ -92,6 +92,42 @@ Use the matching at each point $z$ for each color $c$ consisting of the opposite
 
 Taking the full palette and $1/n\le\lambda_t(b)/2$ gives the theorem with $\delta=\lambda_t(b)/8$. The matching argument itself also applies to admissible partitions, with $V=0$, and to partitions with $o(n^3)$ violations. In particular a linear-cost counterexample has all these arrays at positive density inside every set of fixed positive relative size.
 
+## A power loss even if some pairs are missing
+
+Here is a quantitative consequence for arbitrary matching labels. Fix $t,d$. A $t$-colored graph missing at most $n^{2-\eta}$ pairs, $0\lt\eta\le1$, that contains no such two-color array and has an admissible partition needs at least
+```math
+ \frac{n^{1+\eta/D_t}}{8\cdot 2^{1/D_t}}
+```
+matchings for sufficiently large $n$. We may take $\log D_t=O_t((d+1)^{t(t-1)/2})$. In particular, for $t\ge2$ an infinite sequence of sail-free systems would require shattering with two colors to depth at least a positive constant times $(\log\log n)^{2/(t(t-1))}$ on every sufficiently large order of the sequence.
+
+To allow missing edges, count them in $E_I$ and leave them out of the matching partition and the array count. The rectangle argument ignores them. In the matching argument a missing pair $x_i y_j$ receives the same charge as a pair of the wrong color.
+
+We verify the exponent. Write $x=b/(8C)$. If $g(z)\ge(z/(8C))^G$ on $(0,1]$ for some $G\ge1$, then
+```math
+ \begin{aligned}
+ \kappa_r(b,g)&\ge x^{H_r(G)},\qquad H_1(G)=1,
+ \\ H_r(G)&=2^{d+2}(d+2)\big(4(G+1)H_{r-1}(G+1)\big)^d\quad(r\ge2).
+ \end{aligned}
+```
+Indeed $g/2$ satisfies the hypothesis with $G+1$. With $H=H_{r-1}(G+1)$, start with $T_0=d+2$ and take $T_{i+1}=4(G+1)H T_i$. The splitting recursion gives successively
+```math
+ q_i\ge x^{T_i},\qquad b_i\ge x^{T_i},\qquad
+ k_i\ge x^{(T_i+1)H},\qquad q_{i+1}\ge x^{T_{i+1}}.
+```
+For the last inequality use $x\le1/8$ and $((T_i+1)H+1)G+1\le T_{i+1}$. Both terms of the final minimum are at least $x^{H_r(G)}$.
+
+Take $D_0=2$. If $\lambda_{s-1}(b)\ge x^{D_{s-1}}$, set $D=D_{s-1}$, $H=H_s(2D+1)$ and $D_s=6H(D+1)$. Then
+```math
+ f(a)\ge\frac14\left(\frac{a^2}{32C^2}\right)^D
+        \ge\left(\frac a{8C}\right)^{2D+1},
+ \qquad \kappa_s(b/3,f)\ge x^{2H}.
+```
+The formula for $\lambda_s$ now gives $\lambda_s(b)\ge x^{(4H+2)(D+1)}\ge x^{D_s}$. Taking logarithms in the two recursions gives $\log H_r(G)=O_r((d+1)^{r-1}\log(G+2))$ and then the stated bound on $\log D_t$.
+
+For $m$ matchings use $C=\max(1,m/n)$ and the full vertex set and palette. Our hypotheses give $(8C)^{-D_t}\le2n^{-\eta}$, proving the power loss. For a sail-free system take $C=t$ and no missing pairs. The absence of the array would imply $\log n\le D_t\log(8t)$, giving the asserted shattering depth by taking $d$ a sufficiently small constant times the displayed power of $\log\log n$.
+
+## Scope
+
 This gives a restricted positive answer to [Sárközy, Problem 1.3](https://real.mtak.hu/162638/1/98.pdf#page=2), following [Granath, Gyárfás, Hardee, Watson and Wu](https://users.renyi.hu/~gyarfas/Cikkek/182_jcd1.pdf#page=3). The [sparse-sail constructions](large-modulus.md) make it important to allow the second alternative. We do not rule out an unrestricted sail-free coloring.
 
 Written research argument, 12 December 2026, [issue 852](https://github.com/1337isnot1337/solved-conjectures/issues/852). Cinna Davis and GPT-6.3 Astra. No independent review or Lean verification claimed.
