@@ -1,8 +1,18 @@
 # Major-index polynomials of rectangular tableaux
 
-**Progress on [Billey–Konvalinka–Swanson 8.3(1)](https://arxiv.org/pdf/1905.00975#page=25).** The goal is this statement for the major index on standard tableaux of a rectangle with both dimensions at least two and area greater than 30. After shifting the minimum to zero, the coefficients start with $`1,0,1`$ and are weakly increasing from degree one to the middle. They are symmetric about the middle.
+**Proposed computer-assisted proof of [Billey–Konvalinka–Swanson 8.3(1)](https://arxiv.org/pdf/1905.00975#page=25).** Let $`\lambda`$ be any rectangle with both dimensions at least two and more than 30 cells. On standard Young tableaux of this shape, the major index sums the labels $`i`$ for which $`i+1`$ lies in a lower row. Subtract its minimum $`\sum_i(i-1)\lambda_i`$ and let $`f_k`$ count tableaux at the shifted value $`k`$.
 
-**Results of this checkpoint.** We verify the claim up to area 1,023. For larger rectangles we prove the comparisons in the central range $`nt\le8`$ defined below, and the elementary initial comparisons. The intervening tail range remains open here. This argument is independent of the unspecified cutoff in [the eventual theorem](PROOF.md).
+**Theorem.** If $`D`$ is the maximum shifted value then
+
+```math
+ f_k=f_{D-k},\qquad
+ f_0=1,\quad f_1=0,\quad f_2=1,\qquad
+ f_{k-1}\le f_k\quad(2\le k\le\lfloor D/2\rfloor).
+```
+
+This is near unimodality with the one-unit dip at the first step. It rules out ordinary unimodality. The proof also covers the two-row MacMahon $`q`$-Catalan polynomials of index at least 16. See [sources, scope and verification](RECTANGLE-AUDIT.md).
+
+We test consecutive differences by extracting coefficients on a circle of radius chosen separately for each difference. Centering the tilted distribution at the **half-integer** between the two degrees keeps the integrand useful even for the comparison at the exact middle. When the tilt grows, the effective number of factors can be much smaller than the area. Two estimates using the grid of remaining hooks handle this change of scale.
 
 ## The polynomial
 
@@ -64,9 +74,9 @@ Consequently the sign of $`f_k-f_{k-1}`$ is the sign of
  \tag{R2}
 ```
 
-* [Central range](CENTRAL-ARCS.md), with [outer arc estimates](OUTER-ARCS.md). For $`s\le8`$ we obtain $`\mathcal I\gt0`$. The proof includes explicit interval checks.
-* **Still needed at this checkpoint:** $`s\gt8`$ when $`k\gt L`$.
+* [Central range](CENTRAL-ARCS.md), with [outer arc estimates](OUTER-ARCS.md). If $`s\le8`$ we obtain $`\mathcal I\gt0`$. This step uses [interval arithmetic](check_center.py).
+* [Remaining tilts](TAILS.md). For $`s\gt8`$ only $`k\gt L`$ needs attention. For the largest tilts an [exact prefix calculation](check_prefix.cpp) suffices. In the remaining range $`\mathcal I\gt0`$ follows by combining a small-angle estimate with bounds for [short rows](SHORT-ROWS.md) when $`Lt\le4`$ or [long rows](LONG-ROWS.md) when $`Lt\ge4`$. The former uses [a second interval calculation](check_tail.py).
 
-Both analytic estimates use exact bounds. [The numerical inequalities](check_center.py) use Python 3.12, `python-flint==0.9.0` and outward-rounded interval arithmetic. Run `python3 check_center.py` with assertions enabled. The output covers 16 variance enclosures, 120 tilt intervals and 346,200 compact outer boxes.
+This covers every comparison in the theorem. The only computation required is in the four linked programs. [The audit](RECTANGLE-AUDIT.md) gives the reproduction commands and the counts checked.
 
-[Tracking issue #1709](https://github.com/1337isnot1337/solved-conjectures/issues/1709) · [Research overview](README.md)
+[Tracking issue #1709](https://github.com/1337isnot1337/solved-conjectures/issues/1709) · [Overview](README.md)

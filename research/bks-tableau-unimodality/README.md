@@ -2,15 +2,13 @@
 
 [Tracking issue #1709](https://github.com/1337isnot1337/solved-conjectures/issues/1709) · [Proposed theorem](PROOF.md) · [Thin cases and finite checks](THIN.md)
 
-**Partial result.** The proposed proof below gives Billey–Konvalinka–Swanson 8.1 and 8.3(1) for all sufficiently large sizes. We do not know how large is sufficient. Neither the completeness of the forty sporadic exceptions nor the cutoff of 30 for rectangles follows yet.
+**[Proposed proof of 8.3(1)](RECTANGLES.md).** Every rectangle of area greater than 30 with at least two rows and columns has exactly the prescribed one-step dip and recovery before weak increase to the middle. The proof uses explicit bounds on all sizes. See the [computer-assisted verification and source audit](RECTANGLE-AUDIT.md).
 
-The main assertion is strict log-concavity after removing an **absolute** number of coefficients at both ends, for every shape with at least five cells off a longest row or column. It also implies that only polynomially many shapes of each size can fail log-concavity. The key combinatorial estimates are [subadditivity of hook counts and dispersion of their phases](HOOKS.md). Even a staircase, which skips every even hook length, is covered.
+**Partial result on 8.1.** The [uniform theorem](PROOF.md) gives the classification for all sufficiently large sizes. Its bound is ineffective. Completeness of the forty sporadic exceptions remains open.
 
-## Effective bounds for rectangles
+The uniform theorem asserts strict log-concavity after removing an **absolute** number of coefficients at both ends, for every shape with at least five cells off a longest row or column. It also implies that only polynomially many shapes of each size can fail log-concavity. The key combinatorial estimates are [subadditivity of hook counts and dispersion of their phases](HOOKS.md). Even a staircase, which skips every even hook length, is covered.
 
-A [separate calculation](RECTANGLES.md) now proves the rectangular clause up to area 1,023, and the first and central comparisons in larger rectangles. It uses its own exact recurrence and a validated interval calculation. The remaining tail range is still needed for the claimed cutoff in 8.3(1).
-
-## Argument
+## Argument for the uniform theorem
 
 1. [The proof and consequences](PROOF.md) give the absolute bound by contradiction and reduce the conjectures to finitely many unknown sizes.
 2. [A fixed diagram below the first row](FIXED.md) gives a continuous spline with enough control of second differences to settle the case of bounded aft at least five.
@@ -28,6 +26,6 @@ Run the following from this directory with Python 3.12.
 python3 check_thin.py
 ```
 
-The certificate checked all eight shapes below a long first row at aft three or four. The separate direct calculation found 242 non-unimodal polynomials among 28,628 nonempty shapes through size 30 and checked 118 rectangles of area 31 through 100 up to transposition. These computations agree with the conjectures. The source already reports larger checks for 8.1. The new progress is the uniform theorem.
+The certificate checked all eight shapes below a long first row at aft three or four. The separate direct calculation found 242 non-unimodal polynomials among 28,628 nonempty shapes through size 30 and checked 118 rectangles of area 31 through 100 up to transposition. These computations agree with the conjectures. The source already reports larger checks for 8.1. For the separate rectangle theorem see the [larger calculations](RECTANGLE-AUDIT.md).
 
 OpenAI Codex developed the argument and performed the checks for Cinna Davis’s project. Author checks only. No independent review or Lean verification.
