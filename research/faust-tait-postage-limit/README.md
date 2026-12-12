@@ -36,9 +36,9 @@ For either support the coefficient lies between $`h!`$ and $`h!/\Gamma(1+1/h)^h`
  \frac{F_h^+(N)}{hN^{1/h}}=\frac1e .
 ```
 
-The inner limit fixes the order. We assert no uniformity in the order as a function of the range. The formulas do not assume that the two continuous optima are equal. The nonnegative case at order two is the [two-stamp result](https://github.com/1337isnot1337/solved-conjectures/tree/b5cba6bee2bb321425ab09f46f716cfcb6fe2e9e/research/rohrbach-finite-bases) and is included in the general proof for clarity.
+The inner limit fixes the order. We assert no uniformity in the order as a function of the range. The formulas do not assume that the two continuous optima are equal. The nonnegative case at order two is the [two-stamp result](https://github.com/1337isnot1337/solved-conjectures/tree/25a329bbc126b2b5b9ad210ad30cc033fa3ab6f4/research/rohrbach-finite-bases) and is included in the general proof for clarity.
 
-The [restricted version](restricted.md) covers the full interval up to the largest possible sum. There are [finite brackets](brackets.md) for the two constants above, including a finite search procedure when the allowed locations are unbounded. See [the proof audit](REVIEW.md) for attribution, related results and computational checks.
+The [restricted version](restricted.md) for orders at least three extends the [known two-stamp limit](https://github.com/yukari-C-byte/restricted-additive-2-bases/blob/7e6d7095bf8c2e5163e844cbd27347dd651d3528/paper/sections/limits.tex). It covers the full interval up to the largest possible sum. There are [finite brackets](brackets.md) for the two constants above, including a finite search procedure when the allowed locations are unbounded. See [the proof audit](REVIEW.md) for attribution, related results and computational checks.
 
 ## Proof guide
 

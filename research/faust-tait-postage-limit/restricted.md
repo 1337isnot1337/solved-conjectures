@@ -1,13 +1,13 @@
-# Restricted bases of arbitrary fixed order
+# Restricted bases at every fixed order from three on
 
-For fixed $`h\ge2`$ let $`G_h(N)`$ be the least size of $`A\subseteq\{0,\ldots,N\}`$ with $`hA=\{0,\ldots,hN\}`$. The upper endpoint is $`hN`$ here. Define
+For fixed $`h\ge3`$ let $`G_h(N)`$ be the least size of $`A\subseteq\{0,\ldots,N\}`$ with $`hA=\{0,\ldots,hN\}`$. The upper endpoint is $`hN`$ here. Define
 
 ```math
  B_h^*=\sup\left\{b:\ \mu^{*h}\ge b\,\mathbf1_{[0,h]}\,dx
  \ \text{for a probability measure on }[0,1]\right\}.
 ```
 
-**Corollary.** We have $`G_h(N)^h/N\to h!/B_h^*`$. Equivalently the maximum full restricted range for $`k`$ elements, divided by $`k^h`$, tends to $`B_h^*/(h-1)!`$. This extends the [restricted two-stamp result](https://github.com/1337isnot1337/solved-conjectures/blob/b5cba6bee2bb321425ab09f46f716cfcb6fe2e9e/research/rohrbach-finite-bases/restricted.md).
+**Corollary.** We have $`G_h(N)^h/N\to h!/B_h^*`$. Equivalently the maximum full restricted range for $`k`$ elements, divided by $`k^h`$, tends to $`B_h^*/(h-1)!`$. The corresponding order-two theorem was already given by [GPT Astra, Discovery Lab, Section 6, last paragraph](https://github.com/yukari-C-byte/restricted-additive-2-bases/blob/7e6d7095bf8c2e5163e844cbd27347dd651d3528/paper/sections/limits.tex).
 
 First $`B_h^*\gt0`$. Mix the [power density](README.md) equally with its reflection about $`1/2`$. Each component gives a positive lower bound for the convolution on its respective end interval of length one. The mixture also dominates a positive constant on $`(0,1)`$, and the sum density of $`h`$ independent uniform variables is continuous and positive inside $`(0,h)`$. This gives a positive bound on the remaining compact portion.
 
