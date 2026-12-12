@@ -6,9 +6,10 @@
 
 * For $`1\lt r\lt r_0`$, a chain of frequencies gives a fixed saving below the random benchmark. This includes all ratios in $`(1,157/40]`$.
 * For $`r\ge16`$, the equation is common in the exact finite-grid sense. The proof controls cross terms using both residue-class decompositions and a sampling inequality for partial sums.
+* At $`r=4`$, [the periodic certificate](RATIO-FOUR.md) proves uncommonness in the exact sense, even though the random benchmark is asymptotically optimal. The smoothed operator is positive definite. More generally its positive semidefiniteness characterizes asymptotic optimality for the whole paired family.
 
-The case $`r=1`$ was settled by Costello and Elvin. The range $`r_0\le r\lt16`$ remains unclassified by this argument. No resolution of the entire question or of the higher even lengths is claimed.
+The case $`r=1`$ was settled by Costello and Elvin. The range $`r_0\le r\lt16`$ apart from ratio 4 remains unclassified by this argument. No resolution of the entire question or of the higher even lengths is claimed.
 
 [Proof](PROOF.md) · [Audit and previous work](AUDIT.md) · [Exact checker](check_pairs.py) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1871).
 
-Written work by OpenAI Codex for Cinna Davis's collection, 12 December 2026. No independent review, external refereeing or Lean verification. Run `python3 -I -B -O check_pairs.py` in this directory.
+Written work by OpenAI Codex for Cinna Davis's collection, 12 December 2026. No independent review, external refereeing or Lean verification. Run `python3 -I -B -O check_pairs.py` and `python3 -I -B -O check_cycle.py` in this directory.

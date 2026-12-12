@@ -27,3 +27,14 @@ On 12 December 2026 the search of main `c568ea65d` and research `9a18b679a`, iss
 5. **Trace.** The interpolated primitive has opposite endpoint values. Extending with a sign flip makes the energy periodic, so the cyclic trace estimate remains valid if a sample lies exactly at $`n`$. The final margin is strict and absorbs the uniform error in (6).
 
 Run `python3 -I -B -O check_pairs.py`. The checker uses exact arithmetic and explicit exceptions. It independently groups solutions by equal values of $`ax+by`$, comparing the resulting quadratic form with the two autocorrelations and cross term. It checks 350,697 ordered solutions across 276 direct grids, 20 longer grids with different residues, the absolute row bounds through 100 interior vertices, the cubic and the rational margins. The long-grid tests exercise the inequalities on sample vectors. The general positivity and negativity arguments are analytic.
+
+
+## Ratio-four supplement
+
+[Additional proof](RATIO-FOUR.md) · [Period vector](cycle320.txt) · [Verifier](check_cycle.py) · [First certificate](https://github.com/1337isnot1337/solved-conjectures/issues/1871#issuecomment-7653444183).
+
+The distinction is between Definition 4 as written and the statement about asymptotic minimization just beneath it. We interpret asymptotic optimality as convergence of the minimum fraction to the random benchmark. For this part we also searched the exact equation at ratio four, asymptotic commonness of linear equations, the kernel and positive semidefiniteness, weighted commonness versus asymptotic density, and the authors together with those terms. No previous matching separation was found in the bounded search on 12 December 2026.
+
+The operator formula on pp. 7–8 is for the real interval. In the asymptotic lower bound, the residue matrices removed by averaging are positive semidefinite, and the cross term uses primitives with a uniform Lipschitz bound. The finite certificate uses a varying perturbation size, with a loss that vanishes in the normalized density. It concerns the exact weighted definition. It does not give actual two-colorings with a fixed relative improvement at ratio four.
+
+Run `python3 -I -B -O check_cycle.py`. The standard-library program checks reflection, both matrix inversions, all three period sums and the finite energy on four grids. The grid of length 202,240 has quadratic value $`-12`$. The proof uses only the period sums and a uniform bounded error to get arbitrarily large counterexamples. The numbers in the file are a fixed certificate, independent of the eigenvalue search used to find them.
