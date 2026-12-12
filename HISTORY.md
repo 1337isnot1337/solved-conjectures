@@ -4,6 +4,10 @@
 
 The [Sidon subset bound](results/erdos-757-sidon-subsets/) for (4,5)-sets improves from the reported $7/13$ to $131/240$. The [I11 proof](results/erdos-757-sidon-subsets/PROOF.md) gives $6/11$. The [transfer](results/erdos-757-sidon-subsets/TRANSFER.md) uses a degree-three estimate and an additional exclusion of Open Problems Lab. The [general result](results/erdos-757-sidon-subsets/GENERAL.md) proves Ouahchi’s proposed transversal inequality without a sparsity assumption. The exact Sidon density remains open. These written proofs use finite checks, without independent review or Lean verification.
 
+## 12 December 2026 — Proofs, counterexamples and partial results
+
+The [December 12 research record](docs/history-2026-12-12.md) links the written arguments and checks. It includes the [fast Johnson–Lindenstrauss embedding](results/fast-johnson-lindenstrauss/), the [triangle-free correspondence packing theorem](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/). The [partial results](CONTENTS.md#partial-results-on-open-problems) retain their open cases.
+
 ## 12 December 2026 — Hankel minors of packing counts
 
 The [overlap-one partial results](results/blitvic-kammoun-steingrimsson-overlap-one/) give Stieltjes moments from the first occurrence for all sufficiently long patterns with fixed endpoint gap. They also give quantitative log-convexity, positivity of increasing orders of Hankel minors for late shifts, and Stieltjes tails under an endpoint inequality. The unrestricted question remains open.
