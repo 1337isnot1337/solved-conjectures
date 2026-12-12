@@ -11,6 +11,7 @@ conditional construction obstruction as an answer.
 
 | Note | What it rules out |
 |---|---|
+| [Linear propagation](LINEAR-ERRORS.md), [split symmetry](SPLIT-SYMMETRY.md) and [author checks](LINEAR-AUDIT.md) | Compares every edge and every pair of rows with linear error. The unrestricted ceiling bound has denominator 5 + 10⁻⁸. The construction threshold remains open. |
 | [Explicit upper bound](EXPLICIT-GAP.md), [finite three-row lemma](FINITE-ROWS.md) and [author checks](EXPLICIT-AUDIT.md) | Makes the strict improvement effective for all ranks. The upper bound is the ceiling of (r+2) divided by (5+10⁻²⁸). |
 | [Four subfamilies](FOUR-SUBFAMILIES.md) | Four subfamilies of large transversal number in which every choice of one edge from each has a common point. The bound also controls pair intersections after prescribed deletions. |
 | [Repeated traces](MULTIPLICITY.md) and [the asymptotic bound](COVER.md) | A sequence approaching the unrestricted upper coefficient 1/5. The written candidate proves a strict asymptotic gap, without an explicit constant. |
