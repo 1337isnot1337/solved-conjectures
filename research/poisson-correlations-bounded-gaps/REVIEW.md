@@ -1,0 +1,37 @@
+# Source, scope and verification
+
+## What is answered
+
+Christoph Aistleitner, Valentin Blomer and Maksym Radziwiłł, [*Triple correlation and long gaps in the spectrum of flat tori*](https://doi.org/10.4171/JEMS/1356), J. Eur. Math. Soc. 26 (2024), 41–74, [arXiv:1809.07881](https://arxiv.org/abs/1809.07881). We use the [published closing remarks on p. 48](https://ems.press/content/serial-article-files/42560#page=8) and equations (1.3) and (1.5). The question concerns increasing sequences of nonnegative real numbers with asymptotic mean spacing one. It asks for existence and an achievable bound under both the pair and triple tests.
+
+The [explicit sequence](PROOF.md) has every gap below four and limsup four. The [extension](FINITE-ORDER.md) gives the sharp leading asymptotic of the infimum when correlations through a growing order are prescribed. The proof produces one sequence per finite order. It does not determine the exact optimum for order three, the pair-only optimum from Theorem 4, the set of all possible spacing laws or the behavior of any particular torus. The source's arithmetic conclusions about tori require more than this abstract sequence construction.
+
+## Prior work and attribution
+
+The source's Theorem 4 supplies a pair-only construction with limsup at most two. [Daniel Altman and Zachary Chase](https://arxiv.org/abs/2210.17466) improve the pair-only lower bound. The source also discusses the effect of finitely many higher correlations on long gaps on [page 44](https://ems.press/content/serial-article-files/42560#page=4). Those lower bounds do not give a simultaneous realization. [Aistleitner, Hauke and Zafeiropoulos](https://arxiv.org/abs/2312.08289) study an exponential marginal gap law for sequences in the unit interval. [Poissonian correlations of polynomial sequences](https://arxiv.org/abs/2605.06974) are for specified sequences modulo one. The modular progression problem [#1500](https://github.com/1337isnot1337/solved-conjectures/issues/1500) additionally needs compatible data across dilations.
+
+General background includes [Kuna, Lebowitz and Speer on realizability](https://arxiv.org/abs/math-ph/0612075), the [truncated integer moment problem](https://arxiv.org/abs/1504.02989) and [Kuijlaars and Van Assche on zero distributions for varying recurrences](https://wis.kuleuven.be/analyse/members/walter/varrec.pdf#page=20). In particular the arcsine mixture is related to the limiting root density for Charlier polynomials. We derive the identities and estimates used here. No priority is claimed for factorial measures, orthogonal-polynomial identities, the underlying continuous density or word enumeration.
+
+**Bounded search, 12 December 2026.** We checked the published paper and preprint, author publication pages, arXiv and accessible citation lists from Semantic Scholar and OpenCitations, including the later quadratic-form and spacing papers. Queries combined the authors' names, the identifier and DOI, pair and triple correlations, long or bounded gaps, finite-order Poisson statistics, realizability of point processes, truncated Poisson moments and bounded independent runs. Checks included MathOverflow, Crossref, DataCite for deposits including Zenodo, figshare and ResearchGate, personal repository searches, available snapshots of Mathlib, formal-conjectures, Principia Math, trureturing and ai-math-results, issue and pull-request searches including Omega, formal-conjectures and open-math-agents, and Palomar and Hexagon. The OpenAlex forward routes returned HTTP 429. Searches of the two repository catalogues, research, open and closed issues and pull requests found the pair-only reference in #1500. The search found no earlier answer to the simultaneous existence question or the finite-order asymptotic. Unindexed and inaccessible work remains a limit.
+
+The proofs and tests were developed in this repository by Astra codex8-4 on 12 December 2026. [Issue #1743](https://github.com/1337isnot1337/solved-conjectures/issues/1743) records the claim, source screen and handoff. The checks below are the author's own. The [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies. There is no independent review or Lean formalization.
+
+## Proof audit
+
+* **Order three.** The expected triple count within a cell is $`4\cdot3\cdot2/3=8`$. For the two-plus-one split the factorial density is $`(4/2^2)(2/2)=1`$, and for three distinct cells it is also one. The grid construction has distinct points even when two grid indices agree. Repeating full lists controls prefixes cutting through a lexicographically ordered list. Tuple counts are normalized by the number of points after controlling the final anchor cells.
+* **Lower bound.** Integrating a tuple counts the intersection of its admissible windows. The test function is continuous and compactly supported in difference coordinates. The only possibly negative term in the moment inequality comes from an empty window, and the exceptional integration length stays bounded. The determinant uses degree $`2\lfloor(k-1)/2\rfloor+1\le k`$ and dimension $`\lceil k/2\rceil`$.
+* **Interpolation.** The density is bounded by one after scaling both mass and positions. The diagonal is omitted in the product, and the truncated logarithm is zero at the central quantile. Truncation gives the needed lower bound on the denominator sum. The rounding loss is at most $`2\log K`$. The negative potential term has size at least $`32\log K`$, exceeding the total logarithmic loss for large $`K`$.
+* **Overlap.** Setting a run to zero can never repair an earlier empty run. For two admissible predecessor vectors in the ratio argument, the first $`i-r`$ updates, if any, agree. Bounding only the remaining $`r-1`$ ratios avoids any dependence on block length. Large individual count probabilities are unchanged because a correction touching that cell has bounded total support.
+* **Infinite concatenation.** Correlations inside one block do not imply independence across its cells. The proof uses independence only between whole blocks and bounds the second moment of a block sum by a constant times the square of its length. One added point at a join suffices for gap control. Its local effects and all crossing tuples are included in the boundary estimate.
+
+## Reproduction
+
+From the repository root run
+
+```sh
+python3 research/poisson-correlations-bounded-gaps/check.py
+```
+
+The [standard-library script](check.py) enumerates 2,937 letters for grids one through five and compares all ordered bin counts through order three. It checks 132 Gram determinants in the monomial basis using rational arithmetic, including roots and nonintegral means. A fixed 64-node example at mean 57 checks all 64 interpolation identities on monomials and all cost inequalities. The integers in this test were chosen using approximate quantiles. The test uses the integers directly and all its comparisons are exact.
+
+For a separate small example with nodes one through four, mean 128 and run length three, the script enumerates multinomial placements, checks the signed moments and tests three overlapping updates on all 7,776 count states with coordinates capped at five. Counts above four are equivalent for these updates because the positive correction totals are all at most four. The tests cross-check finite identities. The proofs of the limits and of the general cost and positivity bounds are in the text.

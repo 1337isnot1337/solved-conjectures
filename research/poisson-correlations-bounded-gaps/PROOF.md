@@ -1,0 +1,85 @@
+# Bounded gaps with Poissonian pair and triple correlation
+
+[Aistleitner, Blomer and Radziwiłł](https://ems.press/content/serial-article-files/42560#page=8) ask in their closing remarks whether the two correlation conditions permit bounded gaps. We give a deterministic example. The [finite-order theorem](FINITE-ORDER.md) treats the growth of the best bound as the number of prescribed correlations increases.
+
+## The statement
+
+For a strictly increasing sequence $`0\le\gamma_1\lt\gamma_2\lt\cdots`$ write
+
+```math
+ T_j(I_2,\ldots,I_j;N)=\frac1N
+ \sum_{\substack{1\le i_1,\ldots,i_j\le N\\ i_a\ne i_b\ \mathrm{for}\ a\ne b}}
+ \prod_{\ell=2}^j
+ \mathbf 1_{I_\ell}(\gamma_{i_\ell}-\gamma_{i_1}).
+```
+
+We say the sequence has Poissonian correlations through order $`k`$ if $`\gamma_N/N\to1`$ and, for every $`2\le j\le k`$ and all bounded intervals $`I_\ell\subset\mathbb R`$,
+
+```math
+ T_j(I_2,\ldots,I_j;N)\longrightarrow
+ \prod_{\ell=2}^j |I_\ell|.
+```
+
+These are the ordered, distinct-index tests of [equation (1.3)](https://ems.press/content/serial-article-files/42560#page=3) with the normalization in [equation (1.5)](https://ems.press/content/serial-article-files/42560#page=5). The pair statistic is unchanged by exchanging the two indices.
+
+**Theorem.** There is an explicitly specified sequence with Poissonian correlations through order three and
+
+```math
+ \gamma_{i+1}-\gamma_i\lt4\quad(i\ge1),
+ \qquad
+ \limsup_{i\to\infty}(\gamma_{i+1}-\gamma_i)=4.
+```
+
+## How to choose one cell
+
+Use cells $`[2a,2a+2)`$. To obtain a reference law, choose a count $`M`$ equal to 1 with probability $`2/3`$ and 4 with probability $`1/3`$. Given the count, take that many independent uniform points of the cell. Use independent choices in different cells. For $`(x)_j=x(x-1)\cdots(x-j+1)`$ the relevant identities are
+
+```math
+ \mathbb E M=2,\qquad \mathbb E(M)_2=4,\qquad \mathbb E(M)_3=8.
+```
+
+Consequently the expected counting measure of ordered tuples of $`j`$ distinct points is Lebesgue measure on $`\mathbb R^j`$ for $`j=1,2,3`$, using cells on the whole line. Indeed fix the cell of each labelled coordinate. A cell used by $`s`$ coordinates supplies a density $`\mathbb E(M)_s/2^s=1`$ on its product of intervals. Multiply these factors over the occupied cells, then sum over the cell assignments. In particular the expected number of qualifying tuples with the first point in a given cell is
+
+```math
+ 2\prod_{\ell=2}^j |I_\ell|.
+```
+
+The empty product for $`j=1`$ counts the points in that cell. Matching the factorial moments takes care of every pattern of shared cells, including two points in one cell and the third in another.
+
+## An explicit infinite sequence
+
+For each positive integer $`b`$ take the alphabet
+
+```math
+ \mathcal A_b=\{1,2,3\}\times\{0,\ldots,b-1\}^4.
+```
+
+A letter $`(c,u_1,u_2,u_3,u_4)`$ gives the following offsets from the left endpoint of its cell. For $`c=1,2`$ use just the first offset. For $`c=3`$ use all four.
+
+```math
+ v_i=\frac{2}{b}\left(u_i+\frac i5\right),\qquad 1\le i\le4 .
+```
+
+The fractional shifts keep the points distinct and strictly inside the cell.
+
+List every word of length $`b`$ over this alphabet once, in lexicographic order, and concatenate the list. Its length in cells is $`P_b=b(3b^4)^b`$. Stage $`b`$ consists of $`P_{b+1}`$ copies of this list. Concatenate stages starting with $`b=1`$, assigning their letters to consecutive cells starting at zero. Sort the points within each cell and read from left to right.
+
+Every cell contains at least one and at most four points. Thus every gap is strictly below four. For each $`b\ge2`$ there is a word starting with two singletons having $`u_1=0`$ and $`u_1=b-1`$ respectively. Their gap is $`4-2/b`$. This proves the limsup claim.
+
+## All prefixes, with all interval tests
+
+Fix a test and include the one-point count as a possible test. Count tuples by the cell of their first point, initially allowing the other points anywhere in the infinite sequence. The contribution from one cell is bounded in terms of the test alone, and depends only on the letters within some fixed number $`D`$ of cells of it. Both facts follow from the bound of four points per cell and boundedness of the intervals.
+
+In a complete list at stage $`b\gt2D`$, at most $`2D/b`$ of the anchors by cell position are within $`D`$ cells of a word boundary. At each other position within the word, the average over the complete list is exactly the expectation with $`2D+1`$ independent uniform letters. Under uniform letters, the count has the reference law, and the four coordinates $`u_i`$ are independent discrete uniforms. Coupling by $`u_i=\lfloor bU_i\rfloor`$ for independent continuous uniforms $`U_i`$ on $`[0,1)`$ shows that the offsets converge to independent continuous uniforms on $`[0,2)`$. Under the limiting law no tested difference of distinct points lies on a prescribed endpoint with positive probability. Bounded convergence therefore gives the limiting list average
+
+```math
+ 2\prod_{\ell=2}^j |I_\ell|.
+```
+
+The error from the boundary cells tends to zero uniformly in the neighboring words. This argument works for any fixed choice of open, closed or half-open intervals, including singleton tests.
+
+For a prefix ending in stage $`b\ge2`$, the incomplete list has length at most $`P_b`$ and the preceding stage alone has length $`P_{b-1}P_b`$. Thus the incomplete part contributes a vanishing fraction. Complete lists have the asserted limiting average, and any fixed set of early stages has vanishing weight. This proves the same limit over arbitrary prefixes of cells.
+
+In particular the first $`m`$ cells have $`2m+o(m)`$ points. For the first $`N`$ points the last occupied cell has index $`N/2+o(N)`$, giving $`\gamma_N/N\to1`$. The partial final cell and removal of tuples reaching past the prefix affect only a bounded number of anchor cells and a bounded number of tuples per such cell. Dividing the cell average by the limiting two points per cell proves the claimed $`T_j`$ limits. The sequence was fixed before choosing the intervals, so the same sequence works for all tests.
+
+This answers the existence question with an achieved bound. The infimum of the possible limsup gaps at order three is a different optimization problem.
