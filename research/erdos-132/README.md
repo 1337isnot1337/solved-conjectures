@@ -9,3 +9,7 @@ A distance is rare if it occurs between at least one and at most $`n`$ unordered
 [Mehta](https://github.com/dwijm12/erdos-132/tree/83ad87b6d1ca47cb606b9518ca75f7042833d17f/part-2/lean) already proves that the number tends to infinity. The candidate adds a rate. It leaves open the proposed nearly linear growth and the assertion of two rare distances for every $`n\ge5`$. No Lean verification or independent review of the new argument is claimed.
 
 The [earlier project work](https://github.com/1337isnot1337/solved-conjectures/issues/1138#issuecomment-7401762769) in this directory concerns the all-orders question and special geometric restrictions.
+
+## All orders under a condition on the two longest lengths
+
+The [middle-distance theorem](middle-distances.md) supplies two rare lengths for every order above four under a ratio and incidence condition. It bounds the total multiplicity excess over an interval of lengths when there are exceptional points. [Source comparison and exact checks](middle-audit.md).
