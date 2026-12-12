@@ -2,13 +2,13 @@
 
 These are the inputs for [the proof](proof.md). Fix $d\ge3$. All dimensions of subspaces are vector dimensions. A projective point is a one-dimensional subspace, and $a\perp b$ means that the dual point $b$ vanishes on $a$. Write $Q_j=1+q+\cdots+q^j$. The construction is due to Bradač. We follow OpenAI (OAI) for the use of entropy, the marking scans and the endpoint cores. See the [source comparison](sources.md).
 
-## 1. Stream, occupancy and entropy
+## 1. Stream and entropy
 
 Let $q$ tend to infinity through primes. Write $\sigma=\log q$, $Y=\log\sigma$. Work along any sequence with $\lambda\to\infty$, $\lambda\le\log Y$, and set
 
 ```math
  \kappa=Y\lambda^{12},\qquad
- N=\lfloor q^d\sigma\rfloor,\qquad
+ N=\lfloor q^d\sigma Y\rfloor,\qquad
  k=\lfloor q\sigma\kappa\rfloor .
 ```
 
@@ -29,17 +29,17 @@ For a probability law $\mu$ on the first system the sum over second points of sq
 
 Indeed, tilting $Q_0$ by $\exp(-\mathbf 1_E)$ and using nonnegativity of relative entropy proves this inequality.
 
-For each dual subspace $V$, its rectangle consists of flags $(a,b)$ with $a\perp V$ and $b\subseteq V$. There are at most $4q^{d-1}$ flags per rectangle, by multiplying the two point counts, and at most $q^{O_d(1)}$ subspaces. By the binomial tail bound and a union bound, with probability at least $1/2$ every rectangle occurs at most $C_d\sigma$ times, counting repetitions. Condition on this event just once. It includes the corresponding assertion for the reversed system by duality.
+For each dual subspace $V$, its rectangle consists of flags $(a,b)$ with $a\perp V$ and $b\subseteq V$. There are at most $4q^{d-1}$ flags per rectangle, by multiplying the two point counts, and at most $q^{O_d(1)}$ subspaces. No bound on the number of visits to a rectangle is assumed.
 
-Suppose every such stream has a consistent $k$-tuple, and select one by any fixed rule. In the entire argument $F$ is a further subsequence, in original order, of random length $n\le k$. Extra randomness is allowed. Any specified tuple of length $n$ has probability at most $2\binom{N}{n}M^{-n}$ by the union bound over its possible locations. Thus
+Suppose the event that the stream has a consistent $k$-tuple has probability at least $e^{-k}$. Condition on this event and choose a consistent $k$-tuple by any fixed rule. In the entire argument $F$ is a further subsequence, in original order, of random length $n\le k$. Extra randomness is allowed. Any specified tuple of length $n$ has probability at most $e^k\binom{N}{n}M^{-n}$ by the union bound over its possible locations before conditioning. Thus
 
 ```math
  H(F)\ge d\sigma\,\mathbb E n
-    +\mathbb E\left[n\log\frac{n}{C q\sigma}\right]-\log 2.
+    +\mathbb E\left[n\log\frac{n}{C q\sigma Y}\right]-k .
  \tag{1}
 ```
 
-Use $0\log0=0$. The second term is always at least $-O(k)$ and is $\Omega(k\log\kappa)$ if $\mathbb E n\ge k/2$, by convexity. We will keep this last property through the iteration. No success event of an individual compression is imposed on the stream law.
+Use $0\log0=0$. The last two terms together are always at least $-O(k)$ and are $\Omega(k\log\lambda)$ if $\mathbb E n\ge k/2$, by convexity and $\kappa/Y=\lambda^{12}$. We will keep this last property through the iteration. No success event of an individual compression is imposed on the stream law.
 
 ## 2. Marking and the target for one step
 
@@ -145,16 +145,14 @@ Define $U_j(y)$ dually from $c$ given $y$. Each core captures at least $.99$ of 
 
 Use the product of the two flag marginals. If, given good $a,y$, the chance of $c\not\perp b$ is at most $\rho^2$, then with probability at least $1-\rho$ the point $c$ is one of the tests defining $V_i(a)$. Each point of $V_i(a)$ is therefore a test for $U_j(y)$, so $U_j(y)\subseteq V_i(a)^\perp$. In an open band the dimensions sum to at least $d+2$, excluding this. In an integer band they sum to at least $d+1$, forcing equality and complementary spaces.
 
-For an integer band let $c_{ij}$ be the probability under the **actual** joint law of good incident $a,y$ with complementary cores and $b\subseteq V_i(a)$, $c\subseteq U_j(y)$. Both flags then belong to the rectangle of $V_i(a)$. At fixed history, for each realized tuple and first index there are at most $C\sigma$ choices of the later index with this property. Consequently
+For example, in an integer band, given good $a,y$ whose labels $V_i(a),U_j(y)^\perp$ differ, the product of the original conditional laws satisfies
 
 ```math
- \sum_{i\lt j}c_{ij}\le C k\sigma,\qquad
- \Pr_{\rm prod}(a,y\text{ good},\ a\perp y)
- \le C(I_{ij}+c_{ij}).
+ \Pr(c\not\perp b\mid a,y)>\rho^2 .
  \tag{8}
 ```
 
-For the probability bound, use event transfer from Section 1 on the forbidden conflict $a\perp y,\ c\not\perp b$ to control the endpoint pairs with conditional conflict probability above $\rho^2$. On the others the charged event has conditional product probability at least $.98$, and event transfer applies again. The charges here are specified at $\theta$ before choosing the fresh indices.
+For integer bands the [proof](proof.md#separating-the-labels) uses small masses of individual core labels to select two supports for which equality is impossible. For open bands we can proceed directly.
 
 ### Open bands
 
@@ -173,7 +171,7 @@ where $y_j$ denotes the second point at $j$ and an empty maximum is zero. Define
 
 Indeed, replace the joint law by the product of $F_i$ and the **entire vector** $`F_{E\setminus\{i\}}`$, leaving correlations within the vector intact. The probability of any forbidden conflict involving $i$ is at most $CI_i$ by event transfer. Given $a$, select an index attaining the maximum, depending only on $a$ and the fixed laws. At that index every good incident pair has conditional conflict probability greater than $\rho^2$ by the open-band dimension gap. This proves (9) and the reversed assertion. Summing a separate information cost for every pair would lose the number of blocks here.
 
-Trim good endpoints for which this maximum exceeds $1/(q\lambda)$. Retention requires both endpoints to survive these trims and the joint atom to be nonheavy. In integer and high classes omit this last trim. By (6), (7), (9) the expected number of target slots with either endpoint removed, plus $m$ times the expected sum of removed probabilities over the representatives, is
+Trim good endpoints for which this maximum exceeds $1/(q\lambda)$. Retention requires both endpoints to survive these trims and the joint atom to be nonheavy. In integer and high classes omit only the trim on the maximum, keeping the endpoint and joint-atom requirements. By (6), (7), (9) the expected number of target slots with either endpoint removed, plus $m$ times the expected sum of removed probabilities over the representatives, is
 
 ```math
  O\left(k e^{-K}+kD/K+q\lambda kD/T\right)=O(k/Y).

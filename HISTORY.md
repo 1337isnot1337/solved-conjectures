@@ -2,7 +2,7 @@
 
 ## 12 December 2026 — Fixed off-diagonal Ramsey numbers
 
-A [partial result](results/off-diagonal-ramsey-order/) bounds $`r(s,t)`$ from below within a factor $`O_s((\log\log t)^{s-1})`$ of the classical upper estimate for each fixed $`s\ge4`$. The [proof](results/off-diagonal-ramsey-order/proof.md) uses ordered projective flags, entropy, smoothed estimates for empty hyperplanes and a common projection for ordered lists. The [self-review](results/off-diagonal-ramsey-order/review.md) distinguishes the written argument from the finite checks. No independent review or Lean verification.
+A [partial result](results/off-diagonal-ramsey-order/) bounds $`r(s,t)`$ from below within a factor $`O_s((\log\log t)^{s-2})`$ of the classical upper estimate for each fixed $`s\ge4`$. The [proof](results/off-diagonal-ramsey-order/proof.md) uses ordered projective flags, entropy, smoothed estimates for empty hyperplanes and a common projection for ordered lists. A [matching lower bound on independence](results/off-diagonal-ramsey-order/flag-obstruction.md) applies to every ordering in the stated length range. A [field size estimate](results/off-diagonal-ramsey-order/field-sizes.md) establishes optimality within this construction across all lengths over prime fields. The [self-review](results/off-diagonal-ramsey-order/review.md) distinguishes the written argument from the finite checks. No independent review or Lean verification.
 
 ## 11 December 2026 — Exact forbidden subset sums
 

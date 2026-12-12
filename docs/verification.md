@@ -109,7 +109,7 @@ Read the [written proof](../results/heinig-andrasfai-bipartification/PROOF.md) f
 
 ## Fixed off-diagonal Ramsey numbers
 
-Run `python3 results/off-diagonal-ramsey-order/check_smoothing.py` and `python3 results/off-diagonal-ramsey-order/check_projection.py` with Python 3.12 and assertions enabled. They check Poisson identities numerically, finite covariance and ordering examples, projective cuts, incidences and subspace intersections. See the [written proof](../results/off-diagonal-ramsey-order/proof.md) and the [scope of the tests](../results/off-diagonal-ramsey-order/review.md).
+Run `python3 results/off-diagonal-ramsey-order/check_smoothing.py`, `python3 results/off-diagonal-ramsey-order/check_projection.py` and `python3 -B results/off-diagonal-ramsey-order/check_flags.py` with Python 3.12 and assertions enabled. They check Poisson identities numerically, finite covariance and ordering examples, projective cuts, incidences, subspace intersections, weighted variance, group thinning, restrictions to earlier neighborhoods and the label separation argument on small examples. See the [written proof](../results/off-diagonal-ramsey-order/proof.md) and the [scope of the tests](../results/off-diagonal-ramsey-order/review.md).
 
 ## Soukup’s complementary graph products
 

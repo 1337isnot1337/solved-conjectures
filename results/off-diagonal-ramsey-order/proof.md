@@ -1,34 +1,42 @@
-# Lower bounds with one factor of log log per dimension
+# Ramsey lower bounds and the order of independence for long flag streams
 
 **Partial theorem, 12 December 2026.** For each fixed integer $d\ge3$ there is $c_d>0$ such that for every sufficiently large $t$,
 
 ```math
- r(d+1,t)\ \ge\ c_d\,\frac{t^d}{(\log t)^{d-1}(\log\log t)^d}.
+ r(d+1,t)\ \ge\ c_d\,\frac{t^d}{(\log t)^{d-1}(\log\log t)^{d-1}}.
  \tag{1}
 ```
 
-The [constant-factor question](https://github.com/1337isnot1337/solved-conjectures/issues/1531) would remove $(\log\log t)^d$. See [sources](sources.md) for the contributions of Bradač, OpenAI (OAI) and others. The [short-row estimate](short-rows.md) uses the Poisson smoothing of Orlitsky, Suresh and Wu.
+The [constant-factor question](https://github.com/1337isnot1337/solved-conjectures/issues/1531) would remove $(\log\log t)^{d-1}$. See [sources](sources.md) for the contributions of Bradač, OpenAI (OAI) and others. The [short-row estimate](short-rows.md) uses the Poisson smoothing of Orlitsky, Suresh and Wu.
 
-Write $\sigma=\log q$. The construction aims for $N$ of order $q^d\sigma$ and independence number $O_d(q\sigma\log\sigma)$. Each step discards some positions in a putative large independent set and describes the rest by much smaller domains. An entropy lower bound remains in force for every subsequence. Once the description is short enough it contradicts this lower bound. The extra $\log\sigma$ pays for losses over many steps.
+**Order for this construction.** Write $\sigma=\log q$, $Y=\log\sigma$. For a prime $q$ consider the [ordered flag graph](foundations.md#1-stream-and-entropy) in $\mathrm{PG}(d,q)$. Uniformly for $M_0\ge q^d\sqrt\sigma$ positions the minimum independence number over all streams, allowing repetitions, is
+
+```math
+ \Theta_d\left(q\sigma Y+M_0/q^{d-1}\right).
+```
+
+The same bounds hold with probability tending to one for independent uniform flags. The [lower bound on independence](flag-obstruction.md) works for prime powers and all choices of flags and order. Here we prove the upper bound over primes and deduce (1).
+
+The key length is $N=\lfloor q^d\sigma Y\rfloor$. We aim to bound the independence number by $O_d(q\sigma Y)$. Each step discards some positions in a putative large independent set and describes the rest by much smaller domains. An entropy lower bound remains in force for every subsequence. Once the description is short enough it contradicts this lower bound. The factor $Y$ pays for losses over many steps. We separate two sets of subspace labels to make the argument work at this length without restricting the number of visits to any particular rectangle.
 
 The geometric tests divide into three cases. A [common projection](ordered.md) preserves ordered sparse pairs through successive dimensions. At the integer sizes we record a bounded list of subspaces arising from complementary endpoint cores. In the remaining high-rank classes, the first of two fresh rows tolerates a small number of errors when selecting a subspace.
 
 ## 1. Parameters, exposure and qualification
 
-Use the setting, graph, conditioning and entropy lower bound in [the construction](foundations.md#1-stream-occupancy-and-entropy), with parameters
+Use the setting, graph, conditioning and entropy lower bound in [the construction](foundations.md#1-stream-and-entropy), with parameters
 
 ```math
  \sigma=\log q,\quad Y=\log\sigma,\quad
  \lambda\to\infty,\quad\lambda\le\log Y,\quad
  \kappa=Y\lambda^{12},\quad
- k=\lfloor q\sigma\kappa\rfloor,\qquad N=\lfloor q^d\sigma\rfloor .
+ k=\lfloor q\sigma\kappa\rfloor,\qquad N=\lfloor q^d\sigma Y\rfloor .
 ```
 
-The integer $q$ runs through primes. All constants may depend on $d$. Assume every stream satisfying the rectangle event admits a consistent $k$-tuple and choose one. Each successive subsequence $F$ of length $n$ has
+The integer $q$ runs through primes. All constants may depend on $d$. Assume along such a sequence that the chance of a consistent $k$-tuple is at least $e^{-k}$. Condition on its existence and choose one. Each successive subsequence $F$ of length $n$ has
 
 ```math
  H(F)\ge d\sigma\,\mathbb E n+
- \mathbb E\left[n\log\frac{n}{Cq\sigma}\right]-\log2 .
+ \mathbb E\left[n\log\frac{n}{Cq\sigma Y}\right]-k .
  \tag{2}
 ```
 
@@ -168,17 +176,36 @@ This gives the count since $e^K=q^{o(1)}$. Send all qualifying spaces by bases i
 
 When $r=1$ take the earliest usable donor and drop its block. The first marginal bound is $e^{O(K)}q^{-d}$. Send $Cq\sigma$ independent samples of that marginal by rejection from uniform points in the full first space for $O(qK\sigma)$ bits. Thin each proposed point by its likelihood ratio to uniform divided by $e^{C K}$ for a sufficiently large fixed $C$, requiring acceptance of every point of the row. This yields the desired conditional law and a table of the specified index length suffices with failure at most $e^{-q}$. Accept second points with fewer than one fifth of the row length divided by $q$ hits. Variance leaves at most $qe^{O(K)}$ points with true probability below $1/(2q)$ and the others are all excluded with probability at least $1-q^{-10}$ by the binomial tail and a union bound, for $C$ large. Declare failure on oversize. Each target with probability below $c_0/q$ passes except with probability $O(q^{-10})$. There are at most $2q^{d-1}$ incident first points per accepted second point. The list above handles (9). For $r=d$ reverse the roles and use the latest usable donor.
 
-For $2\le r\le d-1$ select two donors common to the two passes. Use the earliest usable donor and one from the last $2w_0+1$ usable blocks, where
+### Separating the labels
+
+Work at one middle integer band $2\le r\le d-1$. Choose the earliest and latest usable representatives $i<j$, dropping their blocks and using only strictly intervening blocks. If there are at most two usable blocks drop them all. This costs at most $2m$ beyond the unusable blocks. Use the same representatives for both passes, but perform the next operation in each pass separately.
+
+Fix a pass history. Use the original conditional laws $p_i,p_j$ on flags $(a,b),(c,y)$, and the normalized retained laws $\nu_i,\nu_j$ defined by retaining as in Section 1. Denote their first and second marginals by superscripts $A$ and $B$. Use the [cores](foundations.md#cores) from the original laws. Put a label on each good selected endpoint,
 
 ```math
- w_0=\left\lceil q\sigma\lambda^4/m+C_4\log Y\right\rceil.
+ L_i(a)=V_i(a),\qquad L_j(y)=U_j(y)^\perp .
 ```
 
-The actual charge $c_{ij}$ from [the core argument](foundations.md#cores) has $\sum_{j>i} c_{ij}\le C\sigma$ for **each** fixed unexposed $i$ at a history. The rectangle charged is fixed by the realized first point at $i$ and independent of the later index. A uniform fresh index in each later block thus gives, conditional on the choice of $i$ in its block, expected count at most $Cq\lambda^2\sigma/m$ of later choices with $q c_{ij}>\lambda^{-2}$. They are independent across blocks before testing usability. The probability the count reaches $w_0$ is at most $e^{-c w_0}$ since its expectation is at most $C w_0/\lambda^2$. There are at most $C\kappa w_0$ blocks. Thus by $\log\kappa=O(\log Y)$ we may union-bound over all first choices (one representative per block) and both passes with total failure $o(1/Y)$ by choosing $C_4$ large. On success fewer than $2w_0$ later representatives have excessive charge in either pass. Take one of the final $2w_0+1$ usable representatives with small charge in both, or drop the class if there are at most $2w_0+1$ usable representatives. Keep only strictly intervening blocks. Including endpoints the additional loss is $O(k/Y+m\log Y)$.
+They are subspaces of the same dual vector space. For each label $L$, the mass with this label in either retained marginal is at most $C e^K/q$. Indeed given a good $a$, at least $.97$ of the original conditional mass is in its core and nonheavy. If $L_i(a)=L$, all those flags lie in the rectangle $a\perp L,\ b\subseteq L$. It contains at most $4q^{d-1}$ flags, and each nonheavy joint atom is at most $q^{-d}e^K$. Sum over the indicated $a$ and use domination by a constant times the original law. The argument for $y$ is the dual one.
 
-For the chosen pair, in each pass the first marginal of $\nu_i$ and second marginal of $\nu_j$ have product incidence at most $C/(q\lambda^2)$, by (8) of the first general proof and the representative information bound. Choose independent Bernoulli supports with inclusion probabilities equal to these marginal masses times $q^{d+1-r}e^{-C_5 K}$ and $q^r e^{-C_5 K}$ respectively, with fixed $C_5$ large. There exist outcomes with sizes within a factor $1.1$ of these expectations, incidence fraction $O(1/(q\lambda))$, and with every opposite point of original hit probability below $c_0/q$ having incidence fraction below $3c_0/q$. Indeed both expected sizes are at least $q^2 e^{-C_5K}$, so the last condition follows by a binomial tail and an ambient union bound, and Markov controls the incidence count. Use the full [sparse-pair estimate](sparse-pairs.md) at cost $O(qP\sigma)$. Its two validations use fixed positive fractions of the supports and rows of length at least $C qY$. Taking $c_0$ small ensures the same pointwise rejection bound $\sigma^{-100}$ for the indicated points by the binomial tail. The two resulting caps contain at most $q^d e^{O(K)}$ incident pairs by mixing.
+There is consequently a partition of labels into red and blue for which at least one third of $\nu_i^A$ has red label and at least one third of $\nu_j^B$ has blue label. For independent fair colors each required mass has mean $1/2$ and variance at most $C e^K/q=o(1)$. Let $\alpha,\beta$ be the respective restricted and renormalized marginals.
 
-If either hit probability at the actual target is at least $c_0/q$, use the corresponding list of rectangles instead. A constant-alphabet mask distinguishes the alternatives. This proves the integer-class bounds.
+If $a\perp y$ across these two supports, the conditional probability of $c\not\perp b$ in the original product law given $a,y$ is greater than $\rho^2$, with $\rho=.01/(d+1)$. Otherwise the core argument forces $U_j(y)\subseteq V_i(a)^\perp$. Their dimension lower bounds are $d+1-r,r$ respectively, so the labels agree, impossible. Consistency in the actual law and [event transfer](foundations.md#1-stream-and-entropy) now give
+
+```math
+ \Pr_{\alpha\times\beta}(a\perp y)
+ \le C_d\Pr_{p_i\times p_j}(a\perp y,\ c\not\perp b)
+ \le C_d I_{ij}\le C_d/(q\lambda^2).
+ \tag{10}
+```
+
+Here $I_{ij}$ is bounded by the information against the entire fresh vector omitting $i$, and usability bounds that information. We only use (10) at histories satisfying the deterministic usability conditions. We never condition the laws used in that estimate on the selection in the other pass. Only the encoder uses this partition. The decoder needs the tests that follow.
+
+Use $\alpha,\beta$ to select the two supports. Their atom bounds increase by at most a factor of three. Include independently with probabilities equal to their masses times $q^{d+1-r}e^{-C_5K}$ and $q^r e^{-C_5K}$, respectively, with $C_5$ sufficiently large. Both expected sizes are at least $q^{2-o(1)}$. Some realization has sizes within a factor $1.1$ of their expectations and incidence fraction at most $C/(q\lambda)$, by concentration and Markov using (10). We can simultaneously require every point that had hit probability at most $c_0/q$ under the corresponding **full retained** marginal to have incidence fraction at most $10c_0/q$ into the sampled support. The restricted hit probability was at most $3c_0/q$, so a binomial-type tail pays for the ambient union.
+
+Apply the full [sparse-pair estimate](sparse-pairs.md) at cost $O(qP\sigma)$. Its two validations use fixed positive fractions of the supports and rows of length at least $C qY$. Taking $c_0$ small, accounting for the factor ten, ensures a pointwise rejection bound $\sigma^{-100}$ for the indicated points by the binomial tail. The two resulting caps contain at most $q^d e^{O(K)}$ incident pairs by mixing.
+
+If the actual target has a larger hit probability on either side, use [the rectangle list](#a-list-for-large-hit-probabilities) with the **full retained** law on that side. The list bound uses the size of a rectangle and the nonheavy atom bound, with no assumption on the number of actual visits to it. A constant-alphabet mask distinguishes the alternatives. This proves the integer-class bounds.
 
 ## 5. High ranks
 
@@ -213,8 +240,14 @@ Each produced domain has size at most $q^d e^{O(P)}$. The total length of the de
  \Delta'/\kappa\le CP/\kappa=CD/\lambda^{11}.
 ```
 
-This justifies the scheduled $D'$ with $`C_*`$ large. There are $O(1+Y/\log\lambda)=o(Y)$ performed steps. Consecutive performed values of $K$ decrease by at least a factor $\lambda/2$, so $\sum m\log Y=O(q\sigma(\log Y)/\lambda^8)=o(k)$. All other expected losses are $O(k/Y)$ per step. The final expected length is therefore at least $k/2$. Now (2) and (5) with $`D\le2C_*`$ contradict convexity and $\kappa\to\infty$.
+This justifies the scheduled $D'$ with $`C_*`$ large. There are $O(1+Y/\log\lambda)=o(Y)$ performed steps. Each step has expected loss $O(k/Y)$, including the at most two endpoint blocks of each middle integer band since $m=O(k/Y)$. The final expected length is therefore at least $k/2$. Now (2) has a surplus $\Omega(k\log\lambda)$ above $`d\sigma\,\mathbb E n`$, contradicting (5) with $`D\le2C_*`$.
 
-A subsequence argument removes $\lambda^{12}$. If the minimum independence number divided by $q\sigma Y$ is unbounded along primes, pass to a subsequence with ratio $A(q)\to\infty$ and use $\lambda=\min(\log Y,A(q)^{1/24})$. This gives $A(q)\le\sqrt{A(q)}$. Thus there is a stream with independence number at most $C_d q\sigma Y$. Take a prime in $[x,2x]$ for $`x=c'_d t/(\log t\,\log\log t)`$ with fixed $c'_d$ sufficiently small. Then the independence number is less than $t$ and $N=\lfloor q^d\sigma\rfloor$ gives (1).
+## 7. The tail bound and the Ramsey number
+
+Consequently for some constant $C_d$ the chance of an independent set of size at least $C_d q\sigma Y$ at length $N$ is at most $e^{-q\sigma Y}$ for all large primes. Otherwise take a subsequence on which the chance exceeds that threshold at multiples $A(q)\to\infty$ and set $\lambda=\min(\log Y,A(q)^{1/24})$. Such an event supplies a $k$-tuple with probability at least $e^{-k}$, contradicting the previous paragraph.
+
+Shorter streams can be extended by independent draws. For longer streams split into $\lceil M_0/N\rceil$ blocks and pad the last one independently. The independence number of the whole stream is bounded by the sum of the block independence numbers. The expected sum of excesses over $C_d q\sigma Y$ is at most $\lceil M_0/N\rceil Ne^{-q\sigma Y}$. Markov gives the claimed upper bound with probability tending to one uniformly in $M_0$. Together with [the deterministic lower bound](flag-obstruction.md) this proves the claimed order for streams.
+
+The clique exclusion in [Section 1 of the foundations](foundations.md#1-stream-and-entropy) holds for every stream. Choose a prime between $x$ and $2x$ with $`x=c'_d t/(\log t\,\log\log t)`$ and $c'_d$ sufficiently small. A length-$`N`$ stream with independence number less than $t$ gives (1). Conversely, in the range $M_0\ge q^d\sqrt{\log q}$, the deterministic bound forces $`q\log q\,\log\log q=O_d(t)`$ and $M_0=O_d(t q^{d-1})$ whenever the independence number is less than $t$. Substitution gives $`M_0=O_d(t^d/(\log t\,\log\log t)^{d-1})`$. Thus varying the length within that range and choosing the flags and order arbitrarily cannot improve (1) by an unbounded factor. The [field size argument](field-sizes.md) removes the length restriction from this last statement for prime fields.
 
 See [the review](review.md) for scope and checks. There is no independent mathematical review or Lean verification.
