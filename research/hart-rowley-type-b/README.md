@@ -165,7 +165,14 @@ computes both halves of the array by (1) through rank 80, checks reversal
 and degree and tests weak unimodality for all 46,781 profiles including
 rank zero.
 
-**Partial progress.** The estimates and finite checks do not yet prove
-unimodality for arbitrary positive $`m,a,b`$. Conjecture 6.2(ii), on a sum
-over odd involutions, is a separate problem. These are author checks,
-without independent review or Lean verification.
+**Unbounded partial result.** We now have a [small-parameter proof](SMALL.md)
+for all $`m+\min(a,b)\le14`$ and a finite proof through rank 111.
+Run `python3 check_small.py` and `python3 check_finite.py` here with
+the same dependencies. The first test checks 90 families in a variable
+number of positive fixed points and compares 360 full rational expansions
+with (1). The second checks 76,832 exact arrays.
+
+The remaining case has both signs of fixed points and a larger value
+of $`m+\min(a,b)`$. The Fourier argument for that case is under audit.
+Conjecture 6.2(ii), on a sum over odd involutions, is a separate problem.
+These are author checks, without independent review or Lean verification.
