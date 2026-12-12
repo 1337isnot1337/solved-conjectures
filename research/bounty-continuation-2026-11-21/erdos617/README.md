@@ -80,3 +80,5 @@ The [final source and scope audit](prior-work-and-scope-audit.md) records the ex
 ## Continuation on 12 December 2026
 
 The [quadratic edge gap](surplus.md) uses the missing edges in each part of a minimizing partition. An induced set of $sr+1$ vertices in a hypothetical counterexample can have independence number at most $s$ in one color only if $r<10s(s-1)$. This is a separate written partial result with [exact checks](check_surplus.py) and [a source record](sources-20261212.md). The November review does not cover this continuation.
+
+The [forty-million cutoff](cutoff.md) and [partition lemma with pair costs](penalized-partition.md) give a written proof of the coloring statement for $`r\ge40\,000\,000`$. They use a different argument from the quadratic gap after the initial stability estimates. The [rational checker](check_cutoff.py) handles the numerical comparisons. Smaller orders remain outside the cutoff proof.
