@@ -14,6 +14,8 @@ paths. The large lower bound on $`d`$ simplifies the estimates.
 
 In particular one can make the endpoint deficit exponentially small in $`g`$. For the original problem, [the extraction](../README.md) at order $`N\log\log N`$ allows **fixed** $`d,g`$. Even then the number of paths can grow with the size of the extracted graph. We still need to join the paths in both forests on an identical, possibly smaller, support. The result here does not do this.
 
+A [growing-girth extraction](extract.md) obtains two forests with at most $`m\exp(-(\log\log m)^2)`$ paths each on a common support of size $`m`$, at average degree $`C^{1+\log^* N}\log\log N`$ in a sufficiently large host of order $`N`$.
+
 See [sources and checks](audit.md) for the comparison with known path partitions and cycle factors.
 
 ## 1. Outline and parameters
