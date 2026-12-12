@@ -555,7 +555,9 @@ jobs:
       - name: Verify tight six-speed sets and seven-coordinate critical planes
         run: python3 results/tight-six-speeds/verify.py
       - name: Verify the six-speed loneliness spectrum
-        run: python3 results/six-speed-spectrum/verify.py
+        run: |
+          python3 results/six-speed-spectrum/test_fields.py
+          python3 results/six-speed-spectrum/verify.py
       - name: Verify all equality cases for eight lonely runners
         run: python3 results/tight-seven-speeds/verify.py
       - name: Verify the unique equality case for nine lonely runners

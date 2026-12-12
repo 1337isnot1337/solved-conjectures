@@ -23,6 +23,20 @@ EXPECTED = {
 }
 
 
+def require(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
+def field_manifest(rows):
+    expected=[p for p in range(223,1202) if prime(p) and p not in (229,241,257,271,283)]
+    require(len(rows)==len(expected), "incorrect prime count")
+    for (p,count),q in zip(rows,expected,strict=True):
+        require(type(p) is int and p==q and type(count) is int and count>0,
+                f"invalid field manifest entry for {q}")
+    return rows
+
+
 def determinant(rows):
     if len(rows)==1:
         return rows[0][0]
@@ -90,7 +104,7 @@ def triangle_cover():
             for e,f in product((-1,1),repeat=2):
                 h.add(signed([x+e*y+f*z for x,y,z in zip(r,u,v)]))
     collisions=[tuple(x-y for x,y in zip(a[i],a[j])) for i,j in combinations(range(3),2)]
-    assert len(h)==54
+    require(len(h)==54, "triangle cover size")
     return a,collisions,sorted(h)
 
 
@@ -122,16 +136,15 @@ def prime(p):
 
 
 def main():
-    if not __debug__:
-        raise RuntimeError("run with Python assertions enabled")
     cert=json.loads((HERE/"covers.json").read_text())
     four=cert["four"]
     three=[tuple(map(tuple,s["map"])) for s in cert["three"]]
     three_covers=[s["lines"] for s in cert["three"]]
     generated=restrict(FOUR,four)
-    assert generated==[(1,a) for a in three]
+    require(generated==[(1,a) for a in three], "three-parameter maps")
     critical={canonical(a) for a in CRITICAL}
     leaves=[a for den,a in restrict(three,three_covers) if (den,a) not in critical]
+    require(len(three)==15 and len(leaves)==78, "map counts")
     with TemporaryDirectory() as tmp:
         tmp=Path(tmp)
         sources={"list":HERE.parent/"tight-six-speeds"/"modular.cpp",
@@ -144,8 +157,8 @@ def main():
         gap=run("gap").splitlines()
         for line in gap:
             row=list(map(int,line.split()))
-            assert len(row)==12 and canonical(list(zip(row[:6],row[6:]))) in critical
-        assert len(gap)==190
+            require(len(row)==12 and canonical(list(zip(row[:6],row[6:]))) in critical, "unexpected plane")
+        require(len(gap)==190, "plane count")
         print("Checked the gap above 1/6 on two-dimensional subtori.",flush=True)
 
         hs=triangle_cover()[2]
@@ -153,16 +166,15 @@ def main():
         fields.write_text(serial([[len(s),*flatten(s)] for s in [hs,*four]]))
         limits,powers=field_limits(four)
         products=[1]*4
-        primes=json.loads((HERE/"primes.json").read_text())
-        assert len(primes)==len(set(primes)) and all(prime(p) and p>=53 for p in primes)
-        for p in primes:
+        primes=field_manifest(json.loads((HERE/"primes.json").read_text()))
+        for p,count in primes:
             raw=run("list","--list-sixths",stdin=str(p))
-            flags=list(map(int,run("check",p,fields,stdin=raw).split()))
-            assert len(flags)==4 and set(flags)<={0,1}
+            flags=list(map(int,run("check",p,fields,count,stdin=raw).split()))
+            require(len(flags)==4 and set(flags)<={0,1}, "field flags")
             for i,ok in enumerate(flags):
                 if ok:
                     products[i]*=p
-        assert all(v**n>b for v,n,b in zip(products,powers,limits))
+        require(all(v**n>b for v,n,b in zip(products,powers,limits)), "field products")
         print(f"All four high-dimensional prime-product inequalities passed ({len(primes)} primes).",flush=True)
 
         products=[1]*len(three)
@@ -177,14 +189,14 @@ def main():
                 break
             rows=[[i,*flatten(three[i]),len(three_covers[i]),*flatten(three_covers[i])] for i in active]
             flags=[tuple(map(int,l.split())) for l in run("planes","plane6",p,stdin=serial(rows)).splitlines()]
-            assert [i for i,ok in flags]==active
+            require([i for i,ok in flags]==active, "active map indices")
             for i,ok in flags:
                 if ok==1:
                     products[i]*=p
-        assert all(n*n>b for n,b in zip(products,limits))
+        require(all(n*n>b for n,b in zip(products,limits)), "plane products")
         print(f"Checked all {len(three)} three-parameter covers.",flush=True)
         output=run("leaves",stdin=serial([[i,*flatten(a)] for i,a in enumerate(leaves)]))
-        assert {tuple(map(int,l.split())) for l in output.splitlines()}==EXPECTED
+        require({tuple(map(int,l.split())) for l in output.splitlines()}==EXPECTED, "sporadic values")
         print(f"Checked {len(leaves)} noncritical two-parameter maps and nine exact sporadic values.")
         print(output,end="")
 

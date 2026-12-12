@@ -1263,6 +1263,7 @@ python3 results/circular-index-upper-half-delta-2-mod-4/verify.py
 python3 results/circular-index-upper-half-delta-3-mod-4/verify.py
 python3 results/five-speed-spectrum/verify.py
 python3 results/tight-six-speeds/verify.py
+python3 results/six-speed-spectrum/test_fields.py
 python3 results/six-speed-spectrum/verify.py
 python3 results/tight-seven-speeds/verify.py
 python3 results/tight-eight-speeds/verify.py
