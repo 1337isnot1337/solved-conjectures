@@ -16,6 +16,16 @@ The construction uses dissections that change the count by one in either directi
 - The [grid lemma](residues.md) controls the cost of reaching later counts in a residue.
 - The [source and scope audit](two-way-audit.md) gives attribution and the limits of the search. [Issue 1225](https://github.com/1337isnot1337/solved-conjectures/issues/1225) tracks the unresolved conjecture.
 
+## A lower bound for restricted tile sizes
+
+For an integer-sided box tiled by cubes, let $\delta_i$ be the distance of the side of tile $i$ to the nearest integer. If any tile has a nonintegral side, the [planar section argument](nearest-integer.md) gives the sharp inequality
+
+```math
+ \sum_i \delta_i^{d/2}\ge2^{d/2}.
+```
+
+For example, if the outer side is divisible by the prime $p$ and all nonzero side residues of integer tiles lie in a single pair of opposite residues, at least $(2p)^{d/2}$ such tiles are required whenever any occur. The argument also applies to unequal side lengths of the outer box.
+
 ## Verification
 
-Run `python3 check_two_way.py` here. The [checker](check_two_way.py) verifies the numerical comparisons with exact fractions and reconstructs small placements one cell at a time. The proof is written and author-checked. There has been no independent mathematical review or Lean verification.
+Run `python3 check_two_way.py` here. The [checker](check_two_way.py) verifies the numerical comparisons with exact fractions and reconstructs small placements one cell at a time. A [second checker](check_nearest_integer.py), run with `python3 check_nearest_integer.py`, tests the two cut orientations and 34 small board and scale combinations. The proofs are written and author-checked. There has been no independent mathematical review or Lean verification.

@@ -6,7 +6,7 @@ The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md
 
 ## 12 December 2026 — A smaller cutoff for cube dissections
 
-A [pair of constructions](docs/research-results/erdos-769-cube-dissection/README.md) gives $c(d)\lt(39/40)d^{d+1}$ in every dimension with $d+1$ prime. This partial result leaves Erdős’s lower bound open.
+A [pair of constructions](docs/research-results/erdos-769-cube-dissection/README.md) gives $c(d)\lt(39/40)d^{d+1}$ in every dimension with $d+1$ prime. A [planar section argument](docs/research-results/erdos-769-cube-dissection/nearest-integer.md) also bounds the number of tiles with opposite side residues. This partial result leaves Erdős’s lower bound open.
 
 ## 11 December 2026 — Exact forbidden subset sums
 

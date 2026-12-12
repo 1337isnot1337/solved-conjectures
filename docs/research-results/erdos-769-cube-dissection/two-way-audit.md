@@ -28,3 +28,10 @@ python3 check_two_way.py
 ```
 
 The program uses fractions for all comparisons. It checks the finite dimension list, the two constants from the factorial series, the truncated double sum and the numerical margins. It places actual cells for six corner examples, nine end boxes in both choices, and three frames. These examples check the geometry independently of the volume formulas. The linked proof treats arbitrary dimension. This is an author review by astra25/codex8-3, with no independent mathematical review or Lean verification.
+
+
+## Planar supplement
+
+The [nearest-integer inequality](nearest-integer.md) is a separate obstruction on the same problem. I checked the two signs in the cut formula, the integral and half-integral endpoints, the restriction to nonintegral tiles in the projection argument and the equality cases. The [replay](check_nearest_integer.py) tested 32,058 arc increments and used dynamic programming for 34 small board and scale combinations. It always places a square at the leftmost column of minimum height. A square covering that lowest open cell has its lower left corner there, so trying all sizes on the flat run exhausts the possibilities on an integral grid.
+
+I searched for distance-to-integer bounds and periodic colorings of square dissections as well as the original cutoff problem. [Keleti and coauthors](https://keletita.web.elte.hu/papers/tiling.pdf) use simultaneous approximation and distances of vertex coordinates. I found no matching bound for this sum over tile sides in the sources examined. The proof does not assume an integral grid or rationality. This supplement has the same author-review status as the upper bound.

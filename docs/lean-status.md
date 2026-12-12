@@ -96,7 +96,7 @@ The [transversal bounds](../results/erdos-611-clique-transversals/) have written
 
 ## Erdős’s cube-dissection conjecture
 
-The [uniform upper bound](research-results/erdos-769-cube-dissection/README.md) has a written proof and exact arithmetic checks. It has no Lean formalization. The original lower bound remains open.
+The [uniform upper bound and tile-size inequality](research-results/erdos-769-cube-dissection/README.md) have written proofs and exact arithmetic checks. Neither has a Lean formalization. The original lower bound remains open.
 
 ## Written partial results on eleven open problems
 
