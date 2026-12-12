@@ -53,6 +53,7 @@
   "induced-cycles-short-factors": ["Henning Joos Löwenstein Sasse", "Henning Joos Lowenstein Sasse", "induced cycles vertex number", "1-limited domination", "perfect domination", "cubic graphs", "square factor", "arXiv:1406.0606"],
   "erdos-36-minimum-overlap": ["Erdős problem 36", "Erdos 36", "minimum overlap constant", "signed differences", "window moments", "Swinnerton-Dyer"],
   "erdos-295-unit-fraction-length": ["Erdős problem 295", "Erdos 295", "shortest Egyptian fractions", "first harmonic crossing", "Erdős–Straus E2232"],
+  "erdos-1045-even": ["Erdős problem 1045", "Erdos 1045", "Erdos Herzog Piranian", "Cambie Decadt Dong Hu Tang", "Conjecture 4", "arXiv:2603.07088", "planar diameter graph", "product of distances", "Fekete points", "maximum discriminant"],
   "akbari-ghandehari-hadian-mohammadian-commuting-graphs": ["Akbari Ghandehari Hadian Mohammadian", "AGHM conjecture", "commuting graph", "finite matrix rings", "M_m(F_q)", "arXiv:2610.37150", "Shahverdi Shahverdi", "Abdollahi", "Dorbidi", "Jacobson radical", "odd matrix rings"],
   "ge-le-essential-components": ["Zhenchao Ge", "Thái Hoàng Lê", "Ge Le essential components", "thin essential components", "Ruzsa", "Schnirelmann density", "multiplicative semigroups"],
   "kmm-subspace-perturbation": ["Kostrykin Makarov Motovilov", "Seelmann", "SP-01", "SP-02", "Davis Kahan", "subspace rotation", "half gap", "maximal angle", "spectral projections", "off-diagonal perturbation", "1310.4360", "1412.6294"],
