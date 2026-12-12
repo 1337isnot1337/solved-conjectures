@@ -105,15 +105,16 @@ Read the [written proof](../results/erdos-23-vega/PROOF.md) and [independent mat
 
 ## Unit-distance colourings in three and four dimensions
 
-Run the three checks from the repository root.
+Run the four checks from the repository root.
 
 ```sh
 python3 -I -O -B results/three-space-chromatic/check_four_space.py
 python3 -I -O -B results/three-space-chromatic/verify.py
 python3 -I -O -B results/three-space-chromatic/check_closures.py
+python3 -I -O -B results/three-space-chromatic/check_ten.py
 ```
 
-The first checks both rational reflections and the transitions at the smaller radius, the second the slice profiles and sign counts at unit radius, and the third the finite cases for persistence in a unit cube and the sign changes on the shell. The analytic proofs do not depend on the programs. See the [four-space audit](../results/three-space-chromatic/four-sources.md), the [unit-sphere audit](../results/three-space-chromatic/sources.md) and the [seven-support argument](../results/three-space-chromatic/seven.md).
+The first two scripts check rational reflections, slice profiles, sign counts and transitions for the two sphere radii. The third checks the small persistent complexes and the octahedral signs. The fourth checks loss of sign information under projection, the remaining graphs and 435,474 assignments of their vertices to the two lists and the omitted set. The written proofs are independent of these programs. See the [three-space audit](../results/three-space-chromatic/ten-sources.md), [unit-sphere audit](../results/three-space-chromatic/sources.md) and [four-space audit](../results/three-space-chromatic/four-sources.md).
 
 ## Heinig’s Andrásfai bipartification conjecture
 

@@ -462,6 +462,7 @@ jobs:
           python3 -I -O -B results/three-space-chromatic/check_four_space.py
           python3 -I -O -B results/three-space-chromatic/verify.py
           python3 -I -O -B results/three-space-chromatic/check_closures.py
+          python3 -I -O -B results/three-space-chromatic/check_ten.py
       - name: Verify partial results at Hadamard order 2396
         working-directory: results/hadamard-2396
         run: |
