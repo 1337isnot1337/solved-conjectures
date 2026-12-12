@@ -10,7 +10,7 @@ Imre Z. Ruzsa, [*Solving a linear equation in a set of integers II*](https://mat
 
 Problem 2.8 asks when that supremum is a maximum. The congruence there forbids all solutions. Ruzsa separately discusses the distinct-variable convention. In his general noninvariant setting $b$ and the coefficient sum do not vanish simultaneously.
 
-We determine the supremum and give an attaining modulus for the coefficients $`(1,1,-k)`$ and $b=0$, for every positive integer $k$. In particular, none of the noninvariant members of this family shares the nonattainment behavior of $x=2y$ in the source. The criterion for arbitrary coefficients and constant term remains outside this theorem. The even cases are the substance of the result. The parity construction for odd $k$ is immediate and is included for completeness.
+We determine the supremum and give an attaining modulus for the coefficients $`(1,1,-k)`$ and $b=0$, for every positive integer $k$. In particular, none of the noninvariant members of this family shares the nonattainment behavior of $x=2y$ in the source. For arbitrary coefficients and constant term see the [separate analytic criterion](criterion.md). The even cases are the substance of the result. The parity construction for odd $k$ is immediate and is included for completeness.
 
 ## Results checked for overlap
 
