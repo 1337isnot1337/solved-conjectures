@@ -4,6 +4,10 @@
 
 [Unions of matching pairs](results/gyarfas-one-intersection/) disprove Question 9 of Gyárfás, Riasanovsky and Sherman-Bennett and answer Blázsik and Lemons’ Problem 3.3 with the same construction. It attains the chromatic Ramsey upper bound in every even uniformity from four and every odd number of colors from three. The [star extension](results/gyarfas-one-intersection/STARS.md) classifies when the ordinary Ramsey lower bound is sharp for stars in even uniformity at least four. The even-color conjecture remains separate.
 
+## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
+
+The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
+
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
