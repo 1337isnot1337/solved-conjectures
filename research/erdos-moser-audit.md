@@ -7,10 +7,10 @@
 ## Exact target
 
 The Erdős–Moser conjecture asserts that the only positive-integer solution of
-\[
+```math
 1^k+2^k+\cdots+(m-1)^k=m^k
-\]
-is the trivial solution \((k,m)=(1,3)\). The campaign target is the full conjecture, not a fixed exponent or finite computational range.
+```
+is the trivial solution $`(k,m)=(1,3)`$. The campaign target is the full conjecture, not a fixed exponent or finite computational range.
 
 ## Prior-art/status audit
 

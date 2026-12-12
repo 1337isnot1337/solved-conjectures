@@ -4,21 +4,21 @@
 
 ## Rank obstruction
 
-Let \(G\) be a minimum-order counterexample among finite simple graphs of minimum degree at least three. Let \(B\) be a bipartite subgraph with classes \(U,Y\) such that **every** vertex of \(U\) has degree three and every vertex of \(Y\) has degree at most three in \(B\), and \(2|U|-1<|G|\). Let \(M\) be the binary matrix with columns indexed by \(U\), rows indexed by \(Y\), and ones at incidences. Then \(M\) has full column rank, its column space \(C\subseteq\mathbf F_2^Y\) contains no coordinate unit vector, and, if \(U\ne\varnothing\),
-\[
+Let $`G`$ be a minimum-order counterexample among finite simple graphs of minimum degree at least three. Let $`B`$ be a bipartite subgraph with classes $`U,Y`$ such that **every** vertex of $`U`$ has degree three and every vertex of $`Y`$ has degree at most three in $`B`$, and $`2|U|-1<|G|`$. Let $`M`$ be the binary matrix with columns indexed by $`U`$, rows indexed by $`Y`$, and ones at incidences. Then $`M`$ has full column rank, its column space $`C\subseteq\mathbf F_2^Y`$ contains no coordinate unit vector, and, if $`U\ne\varnothing`$,
+```math
                        |Y|-|U|\ge2 .
-\]
-In the equality case \(Y\) has a three-coloring in which the neighborhood of each \(u\in U\) uses all three colors.
+```
+In the equality case $`Y`$ has a three-coloring in which the neighborhood of each $`u\in U`$ uses all three colors.
 
-**Proof.** An input vector over \(\mathbf F_2\) specifies a set \(W\subseteq U\). If its image is zero, each \(y\) has zero or two neighbors in \(W\), as its degree is at most three. Project each pair into an edge with label \(y\). The graph on \(W\) is simple, since repeated pairs would give a four-cycle in \(G\). Every selected vertex has projected degree three: each of its three original incidences is used. If \(W\) were nonempty, this strictly smaller graph would force a dyadic cycle; expanding its distinct labels gives a simple cycle of double length in \(B\), also dyadic. Thus the kernel is zero.
+**Proof.** An input vector over $`\mathbf F_2`$ specifies a set $`W\subseteq U`$. If its image is zero, each $`y`$ has zero or two neighbors in $`W`$, as its degree is at most three. Project each pair into an edge with label $`y`$. The graph on $`W`$ is simple, since repeated pairs would give a four-cycle in $`G`$. Every selected vertex has projected degree three: each of its three original incidences is used. If $`W`$ were nonempty, this strictly smaller graph would force a dyadic cycle; expanding its distinct labels gives a simple cycle of double length in $`B`$, also dyadic. Thus the kernel is zero.
 
-If the image is a single coordinate unit vector \(e_y\), all other right vertices again yield zero or two selected incidences. At \(y\) there are either one or three selected incidences; discard exactly one, and use the remaining zero or two just as above. Exactly one vertex on the selected left side then has degree two, and all others have degree three. [Ducoffe–Dumitru's one-defect duplication](https://arxiv.org/html/2609.28594v1) puts this within the strict order budget \(2|W|-1\le2|U|-1<|G|\). It forces a dyadic cycle in the projection itself, again impossible by expansion. Therefore no coordinate unit vector belongs to \(C\).
+If the image is a single coordinate unit vector $`e_y`$, all other right vertices again yield zero or two selected incidences. At $`y`$ there are either one or three selected incidences; discard exactly one, and use the remaining zero or two just as above. Exactly one vertex on the selected left side then has degree two, and all others have degree three. [Ducoffe–Dumitru's one-defect duplication](https://arxiv.org/html/2609.28594v1) puts this within the strict order budget $`2|W|-1\le2|U|-1<|G|`$. It forces a dyadic cycle in the projection itself, again impossible by expansion. Therefore no coordinate unit vector belongs to $`C`$.
 
-If \(C\) filled its ambient space then it would contain every unit vector. If \(C\) had codimension one, it would have a nonzero defining linear form. Excluding every unit vector forces each coefficient of that form to be one. This would make \(C\) an even-weight space, whereas every column has odd weight three. This proves codimension at least two. For equality, send a coordinate unit vector to its coset in \(\mathbf F_2^Y/C\). These cosets are all nonzero, so they give three available colors. Each column has weight three and maps to zero; the three nonzero summands of such a sum in \(\mathbf F_2^2\) must all be different. This proves the coloring assertion.
+If $`C`$ filled its ambient space then it would contain every unit vector. If $`C`$ had codimension one, it would have a nonzero defining linear form. Excluding every unit vector forces each coefficient of that form to be one. This would make $`C`$ an even-weight space, whereas every column has odd weight three. This proves codimension at least two. For equality, send a coordinate unit vector to its coset in $`\mathbf F_2^Y/C`$. These cosets are all nonzero, so they give three available colors. Each column has weight three and maps to zero; the three nonzero summands of such a sum in $`\mathbf F_2^2`$ must all be different. This proves the coloring assertion.
 
 ## Application to the spanning tie
 
-In [the surviving spanning branch](ODD-CYCLE-TRANSVERSALS.md), \(F\) is a bipartite block with three degree-two ports all in a class \(A\), of order \(h\). Suppose every nonport in \(F\) is cubic (equivalently, the preceding cut block had no degree above three away from the root). Its other class \(B_0\) is entirely cubic. Counting edges on the two sides gives \(3|A|-3=3|B_0|\), so \(|A|=|B_0|+1\). Use \(U=B_0\) and \(Y=A\) in the rank obstruction. The order budget is strict since \(2|B_0|-1<2h-1=|G|\), and both degree assumptions hold. The rank obstruction instead requires \(|A|\ge |B_0|+2\). Contradiction. Thus the spanning tie necessarily has a nonport vertex of degree at least four.
+In [the surviving spanning branch](ODD-CYCLE-TRANSVERSALS.md), $`F`$ is a bipartite block with three degree-two ports all in a class $`A`$, of order $`h`$. Suppose every nonport in $`F`$ is cubic (equivalently, the preceding cut block had no degree above three away from the root). Its other class $`B_0`$ is entirely cubic. Counting edges on the two sides gives $`3|A|-3=3|B_0|`$, so $`|A|=|B_0|+1`$. Use $`U=B_0`$ and $`Y=A`$ in the rank obstruction. The order budget is strict since $`2|B_0|-1<2h-1=|G|`$, and both degree assumptions hold. The rank obstruction instead requires $`|A|\ge |B_0|+2`$. Contradiction. Thus the spanning tie necessarily has a nonport vertex of degree at least four.
 
 ## Audit and scope
 
@@ -110,9 +110,9 @@ For a vertex of degree $d$, let $c(d)$ be the dimension of the local code obtain
 ### Three on the same side
 
 Put that side on the branch side and use neighborhood independence at the largest degree $p$, fixing local codes at the other high degrees $q,r$. The sum of degrees on the branch side after omitting any ports is $3b-6$ for branch side $A$, or $3a-3$ for branch side $B_0$. Relative to one third of this degree sum, the two fixed codes add $\sigma(q)+\sigma(r)$ and requiring all $p$ independent cosets instead of a fixed code adds $2p/3$. Hence the quotient bound requires
-$$
+```math
 2p/3+\sigma(q)+\sigma(r)\le 2
-$$
+```
 on branch side $A$ (and at most one on branch side $B_0$). The left hand side is at least two, and is greater than two if $p\ge5$. Only three fours in $A$ survive this first comparison.
 
 In that remaining case $a=b$. Take the quotient $Q$ by the image of the $a-6$ ordinary cubic branch columns in $A$ (ports and all three high vertices are omitted in this background). Then $\dim Q=6$. Fix one high vertex $z$; its four neighbor cosets span a four-dimensional subspace $Z$ of $Q$. For each of the other two high vertices, take the set of images in $Q/Z$ of all its three-edge and four-edge choices. These two sets contain no zero and are disjoint: for any one choice at each, adjoining the chosen words to the background gives an injective map, and the four cosets at $z$ remain independent modulo the enlarged image. Thus the chosen pair is independent modulo $Z$. Each of the two sets has size at least two. Indeed if the image of the total four-edge choice equals the image of every triple, then all four individual incidence images vanish modulo $Z$, making the total image zero. But a two-dimensional binary space has only three nonzero vectors. This excludes the last same-side case. It does not assume the two neighborhoods are disjoint or that unions of neighborhood bases are independent.
@@ -122,17 +122,17 @@ In that remaining case $a=b$. Take the quotient $Q$ by the image of the $a-6$ or
 Let the two high degrees in $A$ be $p\ge r$ and the lone high degree in $B_0$ be $q$. The identity is $a-b=2+(q-p-r)/3$. As before, trim high rows by removing excess cubic neighbors on the branch side, keeping all rows. Ports and high branch vertices cannot neighbor any high row; the available cubic neighbors are therefore sufficient. Trimming two high rows costs at most the sum of their excesses: do one row then the other, counting a previously removed common neighbor only once.
 
 With branch side $A$ remove $q-3$ cubic neighbors, and omit the ports. There are $a-q-2$ cubic background columns. Fix the local code of dimension $c(r)$ and use neighborhood independence at degree $p$. With branch side $B_0$, remove at most $p+r-6$ cubic neighbors, leaving at least $b+5-p-r$ cubic background columns; use neighborhood independence at degree $q$. The inequalities are
-$$
+```math
 p+c(r)\le (p+r+2q)/3,\qquad q\le (2p+2r+q)/3-3.
-$$
+```
 Since $p+r-q$ is a multiple of three, these give $6\le p+r-q\le 3(r-c(r))/2$. For $4\le r\le7$ the upper bound is $9/2$, a contradiction.
 
 ### Two on the other side
 
 Let $q\ge r$ be the high degrees in $B_0$ and $p$ the high degree in $A$. Now $a-b=(q+r-p)/3$. Branch side $B_0$ keeps $b-p+1$ cubic vertices after trimming, uses dimension $c(r)$ and neighborhood independence at degree $q$. Branch side $A$ keeps at least $a+2-q-r$ cubic vertices after omitting the ports and trimming both high rows; use neighborhood independence at degree $p$. This gives
-$$
+```math
 q+c(r)\le(q+r+2p)/3-1,\qquad p\le(p+2q+2r)/3-2 .
-$$
+```
 Thus $3\le q+r-p\le 3(r-c(r)-1)/2$. For $4\le r\le7$ both ends equal three. If the two high rows in $B_0$ shared a neighbor, it would be cubic and a nonport. Removing it first counts toward both excesses, increasing the cubic background bound in the second inequality by one. Then $q+r-p\ge9/2$, impossible in the equality case. This proves the claimed disjointness.
 
 In every comparison the strict order budget is unchanged, and trimming vertices on one branch side does not remove edges from other retained vertices on that side. The mixed-color inequalities still admit degree tuples; satisfying them is not evidence of an actual counterexample. The method builds on MathLab's fixed local-code projection in Dec. 10 v1, Section 7, cited above. The quotient-packing step and the three-high degree restrictions were not found in that section or the targeted search; no priority claim.
@@ -145,9 +145,9 @@ In every comparison the strict order budget is unchanged, and trimming vertices 
 ### Joint quotient bound for two variable vertices
 
 Use the setting of the full neighborhood independence lemma above. Fix admissible local codes everywhere except two branch vertices $x,y$ of retained degrees $d_x,d_y\ge3$. Let $Q$ be the quotient by the injective fixed background image. Then
-$$
+```math
 \dim Q\ge d_x+d_y-2.
-$$
+```
 Indeed, the neighbor row cosets at $x$ span a $d_x$-dimensional subspace $Z$ of $Q$, by the independence lemma with the code at $y$ set to zero. Send the $d_y$ individual incidences at $y$ to their row cosets in $Q/Z$. Every nonzero vector in the kernel of this map has weight at most two. If a subset of at least three incidences mapped to zero, use its indicator as a single local generator at $y$. Its image in $Q$ cannot be zero by injectivity. Thus its image is a nonzero vector of $Z$, which would kill at least one independence relation of the $d_x$ neighbor cosets after quotienting by this enlarged background. This contradicts the full neighborhood independence lemma with that generator fixed at $y$. A binary linear space all of whose vectors have weight at most two has dimension at most two: projection onto some information coordinates is surjective, so a space of dimension $k$ contains a vector with ones in all $k$ information coordinates. The map to $Q/Z$ therefore has rank at least $d_y-2$. This argument allows shared row neighbors and never projects two edges with the same label.
 
 ### Mixed placements
@@ -169,9 +169,9 @@ Attribution: [MathLab, Dec. 10 v1, §7](https://hexagonmath.org/pdf/2612.01080v1
 ### All variable neighborhoods at once
 
 Use the preceding projection setting: the right rows are subcubic and the left, or branch, side consists of ordinary vertices with fixed admissible local codes, and $m\ge1$ variable vertices with retained degrees $d_1,\ldots,d_m\ge3$. Allow a zero fixed code where desired. The quotient $Q$ by the fixed background image has dimension at least
-$$
+```math
 \dim Q\ge \sum_{i=1}^m d_i-2(m-1).
-$$
+```
 To prove this, distinguish variable vertex 1. Its neighbor row cosets in $Q$ are independent by the 14:38 lemma (take zero codes at the other variable vertices), and span $Z$ of dimension $d_1$. Map the binary incidence choices at vertices $2,\ldots,m$ to $Q/Z$. Call its kernel $K$. Every nonzero point of $K$ has some block of weight one or two. Otherwise fix the single chosen word as a local generator at each nonempty block, with no generator at empty blocks. These are admissible since each nonempty block has weight at least three. The simultaneous sum in $Q$ lies in $Z$. If it is zero, the enlarged background map is not injective. If it is nonzero, it kills a nontrivial linear combination of the first neighborhood in the quotient by that enlarged image, contrary to full neighborhood independence. Hence neither is possible.
 
 For a block of binary variables $u$ define the quadratic $f(u)=1+\sum_j u_j+\sum_{j<k}u_ju_k$ over $\mathbf F_2$. It equals one at zero and vanishes on weights one and two, since at weight two the linear sum is zero and the quadratic sum is one. Thus the product of the $m-1$ block quadratics restricts on $K$ to the indicator of its zero. If $k=\dim K>2(m-1)$, substitute a linear parametrization of $K$ by $\mathbf F_2^k$. This gives a polynomial of degree strictly below $k$ with odd sum on $\mathbf F_2^k$, impossible: each monomial omits some variable and its two contributions for that variable cancel. Consequently $k\le2(m-1)$. Rank-nullity in $Q/Z$ proves the claim, including the empty product when $m=1$. This is a parity-counting argument of Chevalley–Warning type with the count proved directly; it does not assume the neighborhoods are disjoint.
@@ -185,10 +185,10 @@ For a bipartite subgraph of $G$ with left side at most $a$ and $b\ge1$ rows, $a+
 Let a nonempty bipartite subgraph $F$ have minimum degree at least two, at most three degree-two vertices (ports), and no edge joining a high vertex (degree at least four) to another high vertex or a port. Write $a,b$ for its class sizes, $P_A,P_B$ for the port counts, $s,t$ for the high counts, and $E_A,E_B$ for the total excess degrees above three at high vertices in the two classes. In particular $3a-P_A+E_A=3b-P_B+E_B$.
 
 If $s>0$, use class $A$ as branch side and omit its ports. Make every row subcubic by removing at most $E_B$ neighboring cubic branch vertices in total; each removal counts for all affected rows. All high branch vertices retain all their incident edges. At least $a-P_A-s-E_B$ cubic vertices remain (the lower bound need not be positive); use repetition codes at all of them. The quotient dimension is at most $b-a+P_A+s+E_B$. The joint bound gives at least $3s+E_A-2(s-1)=s+E_A+2$. The corresponding implication in the other direction holds when $t>0$. Substituting the degree identity yields
-$$
+```math
 2(E_A-E_B)\le 2P_A+P_B-6\quad(s>0),\qquad
 2(E_B-E_A)\le P_A+2P_B-6\quad(t>0).
-$$
+```
 If both classes have high vertices, adding forces $P_A+P_B\ge4$. If just one does, its excess is positive and its right-hand side is nonpositive since $P_A+P_B\le3$. Both are contradictions.
 
 If neither side has high vertices, each side has a cubic vertex: otherwise one class consists of at most three ports. It must have at least three vertices to support any cubic vertex on the opposite side. In that case all three would be ports, the opposite side has only cubic vertices, and their minimum incident requirements force two cubic vertices with the same three neighbors, yielding a four-cycle. If both sides consist entirely of ports they contain at least four vertices by minimum degree two. Thus both repetition-code domains are nonzero and contain an odd word, so each codimension is at least two by the kernel, unit and odd-word tests. In the two directions their codimensions sum to $P_A+P_B$, again impossible.
@@ -209,9 +209,9 @@ The high vertices in $F$ are independent since each is also high in $G$, and del
 Keep the notation $A,B_0$, $P_A,P_B,E_A,E_B$ from 15:14, with $P_A+P_B=4$. The degree identity and polynomial rank argument give the following necessary alternatives.
 
 1. **High vertices on both sides.** The two degree inequalities must both be equalities, since their right-hand sides sum to zero. Hence
-$$
+```math
 2(E_A-E_B)=P_A-2,\qquad P_A\in\{0,2,4\}.
-$$
+```
 Any saving of even one cubic column in either trimming would lower its inequality's upper bound by three after multiplication by three, contradicting equality. A high row cannot touch a port because omitting that port saves one removal. Two high rows on the same side cannot share a cubic neighbor, either: if no high row touches a port, remove the shared neighbor first and complete the trimming, counting it toward both excesses. Thus the high vertices have mutually disjoint neighborhoods, as opposite-side neighborhoods are in opposite classes.
 2. **High vertices on just one side.** Say only $A$ has high vertices. Then $2E_A\le P_A-2$ and $E_A\ge1$. Therefore $P_A=4$, $E_A=1$: there is exactly one high vertex and it has degree four, in the class of all four ports. The opposite orientation gives the reflected alternative.
 3. **No high vertices.** Both sides have a cubic vertex. Otherwise a class containing no cubic vertex is all ports, and has at most four vertices. If the opposite side has no cubic vertex either, the entire graph has at most four vertices, and minimum degree two forces a four-cycle in a bipartite graph. If the opposite side has a cubic vertex, the all-port class has size three or four. There can be at most one cubic vertex in the opposite side since two three-element neighborhoods in a ground set of size at most four overlap in at least two vertices. At size three there is at most one opposite port, so the degree sum on the opposite side is at most five versus six on the all-port side. At size four there are no opposite ports, so the discrepancy is three versus eight. This proves the claim. The odd-word codimension bounds are then at least two in both directions and sum to four. Equating them to two gives $P_A=P_B=2$. Each orientation has the three nonzero coset colors from the rank obstruction.
@@ -252,7 +252,7 @@ As in the preceding one-high case, the four ports and the unique degree-four ver
 
 ### If the full matrix is not injective
 
-Its rank is $b-1$, so $C_i=\operatorname{im} M$. The omitted column therefore also meets all three colors. Omit a color containing any port and project the other two: all retained row degrees are exactly their degrees in $F$, since every column containing a retained row supplies an edge at it. There are at most three ports, and at most one high vertex, so the high set is independent. The transfer observation of the preceding entry, using the no-high-to-port-hypothesis version, forbids this dyadic-free bipartite comparison. It is nonempty and of order at most $|G|$.
+Its rank is $b-1$, so $`C_i=\mathop{\mathrm{im}} M`$. The omitted column therefore also meets all three colors. Omit a color containing any port and project the other two: all retained row degrees are exactly their degrees in $F$, since every column containing a retained row supplies an edge at it. There are at most three ports, and at most one high vertex, so the high set is independent. The transfer observation of the preceding entry, using the no-high-to-port-hypothesis version, forbids this dyadic-free bipartite comparison. It is nonempty and of order at most $|G|$.
 
 ### If the full matrix is injective
 
@@ -277,9 +277,9 @@ Credit: the codimension-two colors and binary suppression already occur in [Math
 The cubic degree identity is $3(a-b)=P_A-P_B$, so with five ports the split is four and one. Orient the classes so that $A$ has four; then $a=b+1$. With $B_0$ as the branch side omit its lone port and take the repetition-code columns of all its $b-1$ cubic vertices. They give a codimension-two image and hence three nonzero row coset colors, all met by every included column. This domain is nonzero, since minimum degree two implies $b\ge2$.
 
 The two distinct row neighbors of the omitted branch port have distinct cosets: otherwise their unit sum is in the background image. Selecting the port's two edges plus that background preimage gives an even selection with one deficient branch vertex, contradicting the strict duplication comparison, just as in the 15:38 entry. For each color $k$ let $p_k$ count the $A$ ports having that color, and let $m_k$ be one if the branch port misses color $k$, zero otherwise. Then $\sum_k(p_k+m_k)=5$. Omit a color $k$ with $p_k+m_k\ge2$, keep the remaining rows as vertices, and suppress the branch labels with two retained neighbors, including the branch port if it has two. All pairs have distinct retained colors, so this projection is bipartite. Its exact deficit is
-$$
+```math
 4-p_k+(1-m_k)=5-p_k-m_k\le3.
-$$
+```
 The first term counts surviving original row ports; the second counts singleton incidence loss at the omitted branch port when its other neighbor is excluded. Both kept colors occur, so at least two vertices remain, and any forest on that many vertices would have deficit at least four. Thus it contains a cycle. Peeling leaves a dyadic-free subcubic bipartite graph with at most three ports, contradicting the order-budget comparison. The cases through four ports were excluded earlier for subcubic graphs.
 
 ### Six ports
@@ -300,17 +300,17 @@ The two-color projection again lifts with distinct labels, so all its simple cyc
 Let $F$ be a dyadic-free simple bipartite comparison graph of order at most $|G|$, with both classes of size $a$, each with three ports, and all other vertices cubic. Project from $A$ into rows $B_0$. The cubic background columns have rank $a-3$ and miss every row unit, giving quotient $Q$ of dimension three. Let $\gamma(y)$ be the nonzero coset of the row unit at $y$. These vectors span $Q$. Every cubic branch vertex has a triple of distinct neighbor cosets summing to zero. At each branch port $x$, the sum $\eta(x)$ of its two neighbor cosets is nonzero: the zero case would be a zero-syndrome selection activating the two incidences there, with one defect handled by the strict duplication order bound, as in the 15:38 entry.
 
 For each nonzero binary linear form $\ell$ on $Q$, keep rows satisfying $\ell(\gamma(y))=1$. At each branch vertex retain a pair of selected neighbors if it has two, and suppress that label; an ordinary cubic branch never has one or three. This gives a simple dyadic-free subcubic projection $J_\ell$. The exact deficit is
-$$
+```math
 D_\ell = \#\{y\text{ a row port}:\ell(\gamma(y))=1\}+\#\{x\text{ a branch port}:\ell(\eta(x))=1\}.
-$$
+```
 The second term counts the branch ports with exactly one selected edge. The first counts retained original row ports. Every nonzero element of $Q$ evaluates to one under exactly four of the seven nonzero forms, so $\sum_{\ell\ne0}D_\ell=24$.
 
 No selection is empty because the row cosets span $Q$. If a selection is a singleton, its one row has no cubic branch neighbors: such a branch would have exactly one selected row, violating its zero sum. At most three rows in all of $F$ have only port neighbors, by minimum degree two and the six incidences at branch ports. Distinct forms give distinct selections since the row cosets span $Q$. Thus at most three forms give singletons, each with deficit three. If every nonsingleton selection had deficit at least four, then the seven deficits would sum to at least $28-3=25$, contradictory. Some selection therefore has at least two vertices and deficit at most three, hence a cycle. If its 2-core were bipartite it would be a forbidden subcubic bipartite comparison with at most three ports. Thus its 2-core contains an odd cycle.
 
 For any chosen $\ell$, color each projected vertex by its coset in the affine plane $\ell=1$. Each projected edge has a nonzero direction $d=\gamma(y_1)+\gamma(y_2)$ in the two-dimensional kernel of $\ell$. Distinctness of the pair's cosets holds both for ordinary columns and at branch ports by the nonzero port-sum test. Let $n_d$ count edges in direction $d$. Deleting direction $d$ makes the projection bipartite: a nonzero linear functional on $\ker\ell$ with kernel spanned by $d$ gives a two-coloring of the affine plane that separates edges of either remaining direction. If $J_\ell$ has at least four vertices and $D_\ell+2n_d\le5$, the resulting graph has a cycle (a forest would have deficit at least six), and peeling gives a subcubic bipartite comparison with at most five ports, contradicting 16:02. Therefore
-$$
+```math
 D_\ell+2n_d\ge6
-$$
+```
 for each direction in every such projection. In the cyclic low-deficit projection above, an odd cycle uses each of the three directions an odd number of times: the direction sum around a closed walk is zero and the total count is odd. Its lift is a simple cycle of length two modulo four, not a dyadic cycle.
 
 The same argument works in the reverse orientation. A remaining route is to compare the two quotients or to use a less expensive bipartization of a low-deficit projection than deleting a complete direction. The bound does not eliminate the balanced six-port case or the full conjecture. The fixed-code suppression and coset approach come from MathLab §§6–7; the seven-form deficit count and directional threshold are the additions, with no priority claim.
@@ -320,15 +320,15 @@ The same argument works in the reverse orientation. A remaining route is to comp
 
 **Partial, self-audited, independently unreviewed.** The two systems of seven projections are not independent. Their six-port defect traces are orthogonal complementary binary codes of dimension three. Either both directions have precisely the deficit multiset $3,3,3,3,4,4,4$, or one direction has a two-defect nonbipartite comparison. This improves the preceding average bound in the repeated-coordinate branch, but does not settle the balanced six-port case.
 
-Let $M$ now be the full $B_0$-by-$A$ binary incidence matrix of the balanced six-port comparison (including ports). Write $P\subset A$ and $R\subset B_0$ for the two port triples; subscripts denote coordinate restriction. Each orientation's space of row selections with even parity at every ordinary cubic branch vertex has dimension three by the injectivity result for the cubic columns. More explicitly, put
-$$
+Let $M$ now be the full $B_0$-by-$`A`$ binary incidence matrix of the balanced six-port comparison (including ports). Write $P\subset A$ and $R\subset B_0$ for the two port triples; subscripts denote coordinate restriction. Each orientation's space of row selections with even parity at every ordinary cubic branch vertex has dimension three by the injectivity result for the cubic columns. More explicitly, put
+```math
 U=\{x\in\mathbf F_2^{B_0}:(M^Tx)_{A\setminus P}=0\},\qquad
 V=\{y\in\mathbf F_2^A:(My)_{B_0\setminus R}=0\}.
-$$
+```
 On the common six coordinates $R$ followed by $P$, define the traces
-$$
+```math
 T(x)=(x_R,(M^Tx)_P),\qquad S(y)=((My)_R,y_P).
-$$
+```
 Their weights are exactly the deficits of the corresponding projections, by the 16:14 count. They are orthogonal since $x_R\cdot(My)_R=(M^Tx)_P\cdot y_P$: both equal $x^TMy$ by the ordinary-row equations. Both traces are injective and have no nonzero word of weight one. For any nonzero selection with deficit zero or one, the nonempty simple projected graph has all degrees three except at most one degree-two vertex. Its order is at most $a$ and its cycles lift by doubling. If there is a defect, duplicating and identifying at it gives order at most $2a-1<|G|$; if none it is already smaller. Both cases contradict minimum order. The two images thus have dimension three and are exact orthogonal complements in length six.
 
 For a three-dimensional binary code, a generator column is zero exactly when the corresponding unit belongs to the dual; two generator columns are equal exactly when the corresponding coordinate pair belongs to the dual. Thus both code generators have nonzero columns. If either has repeated columns, the opposite trace has a weight-two word. If neither repeats, each generator uses six of the seven nonzero vectors in $\mathbf F_2^3$. Four nonzero evaluation forms are one on the missing vector and give weight three, while the other three give weight four. This proves the deficit dichotomy in both directions without assuming that the two sets of row cosets are themselves equal.
@@ -351,7 +351,7 @@ Let $J$ be the connected simple dyadic-free projected graph from a weight-two tr
 Use the earlier transfer statement: a cyclic subcubic bipartite comparison of order at most $|G|$ and total deficit at most five is impossible. Indeed, peel its vertices of degree at most one without losing the cycle; the remaining minimum-degree-two graph has at most five ports. A forest with $v\ge1$ vertices has total deficit at least $v+2$, including any isolated vertices.
 
 * Deleting one edge leaves $m$ vertices and total deficit four, hence preserves some cycle. If it made the graph bipartite, the transfer statement would apply.
-* Deleting a vertex of degree $d\in\{2,3\}$ leaves $m-1$ vertices and total deficit $2+2d-3$, at most five. Again there is a cycle because any forest on $m-1$ vertices has deficit at least $m+1\ge7$. So this deletion cannot yield a bipartite graph either.
+* Deleting a vertex of degree $`d\in\{2,3\}`$ leaves $m-1$ vertices and total deficit $2+2d-3$, at most five. Again there is a cycle because any forest on $m-1$ vertices has deficit at least $m+1\ge7$. So this deletion cannot yield a bipartite graph either.
 * Deleting two distinct edges leaves $m$ vertices and total deficit six, and a cycle since $m+2>6$. If this graph is bipartite, no vertex can have degree at most one: peeling even one would give a cyclic bipartite comparison with deficit at most five. Thus the deleted edges had four distinct cubic endpoints (a repeated cubic endpoint, or any endpoint already a port, would now have degree at most one). The resulting graph has degrees two and three, exactly six ports, and minimum degree two. Each connected component is a bipartite comparison to which the six-port lower bound applies. There can be only one component, and its port split is exactly three per side.
 
 In the resulting bipartition each deleted edge had its endpoints in the same class, since otherwise restoring that edge would make a single-edge deletion sufficient. If the two edges belonged to the same class, that class would have at least four ports. Thus one edge is in each class; the two deleted-edge endpoints per class leave one slot for an original port, so the two original ports have opposite colors.
@@ -380,9 +380,9 @@ The rank of the full incidence matrix $M$ is $a-3$ plus the rank of the three ad
 ### A strict descent if a projection can be bipartized cheaply
 
 If a balanced six-port witness exists, take one of smallest order among such dyadic-free bipartite subcubic comparisons of order at most $|G|$. Let a projection have $v$ vertices, deficit $D$, and let $\tau$ be the least number of edges to delete to make it bipartite. If $v\ge5$, then
-$$
+```math
 D+2\tau\ge7.
-$$
+```
 Otherwise the resulting graph is bipartite with total deficit at most six and cannot be a forest ($v+2\ge7$). Peel vertices of degree at most one. A cycle remains, so the earlier port theorem forces exactly six ports, three per side. Starting with at most six deficits, no peeling could have been needed (it would drop the deficit below six). Either way the resulting balanced six-port witness would have order at most $v\le a<2a$, contradicting the size choice. Consequently any weight-two or weight-three projection on at least five vertices must need at least three or two edge deletions, respectively, to become bipartite; any weight-four projection on at least five vertices must need at least two. The inequality has no asserted extension to tiny projections that may become forests.
 
 The standard reduced-incidence representation is used only as linear algebra. MathLab's projection framework and the preceding duality provide the connection to Erdős–Gyárfás. No priority claim. The remaining test is to use each labeled profile to find a cheap bipartization or to force a dyadic cycle directly without one.
