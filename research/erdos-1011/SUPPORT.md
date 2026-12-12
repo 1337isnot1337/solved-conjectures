@@ -19,7 +19,7 @@ Omit the first term when $`g(r)=d`$. Here $`g(r)`$ is the minimum possible size 
 
 The two thresholds are bounded by $`\exp(r\log r+O(r\log\log r))`$ and $`\exp(2r\log r+O(r\log\log r))`$, respectively. Indeed $`h=\Theta(k^2\log k)`$ by [Tyomkyn and Uzzell, Remark 4.14, (16)](https://arxiv.org/pdf/1409.8665#page=17), and $`\binom ak\le(ea/k)^k`$. The [previous support count](PROOF.md#4-an-effective-constant-in-simonovitss-formula) used up to $`2^{g(r)}`$ vertices per side even before accounting for the size of the correction. These bounds concern the order from which the formulas apply. They do not bound the time to find the coefficients by the same expressions.
 
-The proof below also gives the seven-color formula for $`n\ge197783`$ in place of $`23+2^{24}`$, without determining the additive constant.
+The proof below also gives the seven-color formula for $`n\ge197783`$ in place of $`23+2^{24}`$, without determining the additive constant. The [order-23 check](DELETIONS.md) cuts this to $`12675`$ with an additional census input.
 
 ## 1. Records with expansion on independent sets
 
