@@ -16,6 +16,7 @@ The product-weighted formulation is equivalent to the full finite statement by r
 
 | Scope | Proof | What to check |
 | --- | --- | --- |
+| Every triangle-free graph with a dominating set of size at most three and every homomorphic preimage | [DOMINATION-THREE.md](DOMINATION-THREE.md) | Exterior switching costs on singleton profiles, disjoint neighbourhoods and the weighted sum of (3). This completes the degree-three-root case and also covers four-chromatic examples. |
 | Every three-colourable triangle-free graph with arbitrary product weights | [THREE-COLOURS.md](THREE-COLOURS.md), [moments](THREE-COLOUR-IMBALANCE-MOMENTS.md) | [Exact checker](check_three_colours.py) over all 307 six-draw orbits, [audit](THREE-COLOUR-AUDIT.md). This subsumes the three-colour hypotheses below. |
 | All circular chromatic number below three, including unbounded Andrásfai templates and preimages | [CIRCULAR-THREE.md](CIRCULAR-THREE.md) | Median split of an acyclic cyclic orientation, the sign rotation, and the density normalization. |
 | All four Vega families and their arbitrary edge-deleted preimages, even with an acyclic three-colour core more general than the classical templates | [VEGA-TEMPLATES.md](VEGA-TEMPLATES.md) | Edge-weight capacity bounds, the two mirrored crown cuts, and the strict .0399 middle-band margin. |
