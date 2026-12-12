@@ -1,6 +1,6 @@
 # Cap witnesses at every induced square
 
-This is a restriction on all squares in a hypothetical Conway graph. Use the [square notation](README.md). We also use [mxym's definition of a marked corner](https://github.com/mxym/math/blob/08aa76b1bf8930a5745eb02af9cf49525ec1d5f9/research/conway-99/unpublished-neighbor-sieve/four-cell-choice.md). The [six-profile result](https://github.com/mxym/math/blob/08aa76b1bf8930a5745eb02af9cf49525ec1d5f9/research/conway-99/unpublished-neighbor-sieve/square-profiles.md) gives a choice of square with at most one mark. The estimates below need no choice of square.
+This is a restriction on all squares in a hypothetical Conway graph. Use the [square notation](README.md). We also use [mxym's definition of a marked corner](https://github.com/mxym/math/blob/08aa76b1bf8930a5745eb02af9cf49525ec1d5f9/research/conway-99/unpublished-neighbor-sieve/four-cell-choice.md). The [six-profile result](https://github.com/mxym/math/blob/08aa76b1bf8930a5745eb02af9cf49525ec1d5f9/research/conway-99/unpublished-neighbor-sieve/square-profiles.md) gives a choice of square with at most one mark. The [last section of the same note](https://github.com/mxym/math/blob/08aa76b1bf8930a5745eb02af9cf49525ec1d5f9/research/conway-99/unpublished-neighbor-sieve/square-profiles.md#a-square-cannot-have-a-marked-two-step-path-at-every-corner) already rules out four marks at any square. We use this fact and give a short check with the counting formula needed below. The forest and edge estimates need no choice of square.
 
 Let $`h`$ count edges between opposite caps. Among the forty ordinary boundary sites let $`U`$ consist of those seeing exactly one cap and $`L`$ of those seeing exactly two. Write $`\ell=|L|`$ and let $`E`$ count the edges spanned by $`U\cup L`$.
 
@@ -47,7 +47,7 @@ For an induced graph $`K`$ with $`r`$ vertices, $`e`$ edges and internal degrees
  =99+r^2-16r+e-\sum_{i\in K}\binom{d_i}2 \ge 0 .
 ```
 
-Indeed the sum of $`b_x`$ is $`14r-2e`$ and the sum of their binomial pairs is $`r(r-1)-e-\sum_i\binom{d_i}2`$. This immediately excludes four marks. The four corners, four caps and four double witnesses would have 24 edges and four vertices of each degree 3, 4 and 5. The displayed quantity would be $`-1`$.
+Indeed the sum of $`b_x`$ is $`14r-2e`$ and the sum of their binomial pairs is $`r(r-1)-e-\sum_i\binom{d_i}2`$. This also verifies the earlier four-mark obstruction directly. The four corners, four caps and four double witnesses would have 24 edges and four vertices of each degree 3, 4 and 5. The displayed quantity would be $`-1`$.
 
 Choose any $`Y\subseteq U`$. Let $`s=|Y|`$, let $`a`$ be the number of edges in $`Y`$ and put $`p=\sum_{y\in Y}\binom{d_Y(y)}2`$. Let $`b`$ count pairs of sites of $`Y`$ in the same fiber and $`t`$ pairs seeing the same cap. Take $`K`$ on the four corners, four caps and $`Y`$. Then $`r=8+s`$ and $`e=12+h+2s+a`$. The contributions to the degree binomials from the three sets are
 

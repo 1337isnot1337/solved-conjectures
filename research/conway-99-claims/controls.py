@@ -102,6 +102,9 @@ def check_moments(a, k):
         return sum((adj[i] & y).bit_count() for i in bits(x))
 
     count = refined = 0
+    incidence = [[0, 0, 0] for _ in adj]
+    adjacent = turns = paired_triples = double_prisms = 0
+    same = opposite = 0
     for i in range(n):
         for j in range(i + 1, n):
             if a[i, j]:
@@ -132,6 +135,31 @@ def check_moments(a, k):
             assert not h * marks and singles.bit_count() == 8 - 4 * h - 2 * marks
             assert between(doubles, singles | doubles) == 0
             twice_edges = between(singles, singles)
+            mark, alpha, beta = [], [], []
+            mates = 0
+            for u, root in enumerate(roots):
+                first = witnesses[u]
+                last = witnesses[u - 1]
+                mark.append((first & last).bit_count())
+                left = adj[roots[u - 1]] & first & singles
+                right = adj[roots[(u + 1) % 4]] & last & singles
+                alpha.append(between(left, right))
+                beta.append(between(first, first) // 2)
+                incidence[root][0] += mark[u]
+                incidence[root][1] += alpha[u]
+                incidence[next(bits(tips[u]))][2] += beta[u]
+                fiber = adj[root] & singles
+                mates += between(fiber, fiber) // 2
+                triple = contacts[u - 2] & contacts[u - 1] & contacts[u]
+                if tips[u - 2] & rows[u]:
+                    paired_triples += triple.bit_count()
+            across = sum(between(witnesses[u], witnesses[u + 2]) for u in range(2))
+            assert twice_edges == 2 * (sum(alpha) + sum(beta) + mates + across)
+            same += mates
+            opposite += across
+            double_prisms += h == 2
+            adjacent += sum(mark[u] * mark[u - 1] for u in range(4))
+            turns += sum(alpha[u] * (beta[u] + beta[u - 1]) for u in range(4))
             product_sum = 0
             for u in range(4):
                 for v in range(u, 4):
@@ -144,7 +172,12 @@ def check_moments(a, k):
             count += 1
             refined += h == marks == 0
     assert 4 * count == n * (n - 1 - k)
-    print("squares", count, "four-column cases", refined)
+    assert all(m == a == b and not m % 2 for m, a, b in incidence)
+    assert 2 * adjacent == turns and paired_triples == 4 * double_prisms
+    print("adjacent", adjacent, "paired triples", paired_triples,
+          "same fiber", same, "opposite caps", opposite)
+    print("squares", count, "four-column cases", refined,
+          "diagonals", sum(m for m, _, _ in incidence) // 2)
 
 
 if __name__ == "__main__":
