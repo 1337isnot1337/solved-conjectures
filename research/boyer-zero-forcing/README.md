@@ -6,6 +6,8 @@
 
 **Cubic graphs.** A [separate argument](cubic.md) covers all sizes up to a quarter of the order in connected cubic graphs and all sizes if there is a bridge or another cut satisfying the stated condition. It uses a bound on the number of dissociation sets, with [regression checks](check_cubic.py).
 
+**Minimum degree.** An [alteration argument](minimum-degree.md) gives the full inequality for graphs of minimum degree at least seven and linear ranges for minimum degrees three through six, without a spanning factor hypothesis. It includes [exact arithmetic checks](check_min_degree.py).
+
 ## Theorem
 
 The path-extremal conjecture holds for every graph admitting any one of these spanning subgraphs (extra edges of the graph are allowed):
