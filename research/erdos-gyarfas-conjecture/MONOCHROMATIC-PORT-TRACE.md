@@ -1069,3 +1069,21 @@ Suppose the old defect equals \(u\). Its degree in \(S\) is then one, while \(v,
 - If \(y=v\), delete \(u,v\). In addition to \(u\), \(v\) had exactly one neighbor \(q\in A\), distinct from \(u\). The only surviving degree changes are at \(q\), which drops from three to two. Thus the remaining defects are exactly \(q\in A\) and \(w\in B\), excluded by the 17:38 opposite-defect repair (which does not require connectivity). The case \(y=w\) is symmetric.
 
 It follows that the 20:02 four-mark incidence bound and two-bijection linkage tests apply on the one-defect shore of every such lift, including both one-defect shores obtained by moving a crossing subdivision. The forced linkages on opposite shores still need not have matching exponents and this does not rule out the cut. Self-audited, no independent review, no priority claim; parity and minimum-order tools related to [Ducoffe–Dumitru](https://arxiv.org/html/2609.28594v1).
+
+## The nontrivial two-edge cuts on a one-defect shore form one chain, 20:26 UTC
+
+Keep the equal-half graph \(F\). Let \(S\) be any lifted one-old-defect shore, with old defect \(a\) and three distinct boundary vertices \(u,v,w\), all distinct from \(a\) by 20:14. Write \(\delta_S(X)\) for the edges internal to \(S\) leaving \(X\subset S\). For every proper nonempty \(X\),
+\[
+|\delta_F(X)|=|\delta_S(X)|+|X\cap\{u,v,w\}|.
+\]
+The complementary shore of \(S\) in \(F\) has at least two vertices.
+
+The graph on \(S\) is connected and bridgeless. For connectivity, an internal component with at most one boundary vertex would give a cut of size at most one in \(F\); two or more components cannot each contain at least two of the three boundary vertices. For a putative bridge in \(S\), choose its shore having at most one boundary vertex. Its cut in \(F\) has size at most two. The only size-two cuts allowed by 18:14 isolate a single old degree-two vertex in \(F\). This is impossible here: with no boundary vertex the cut has size one, and with one boundary vertex the shore cannot be the singleton \(a\). In particular \(S\) is biconnected, since a cut vertex in a bridgeless graph of maximum degree three would need at least two incident edges to each of two components.
+
+Take a two-edge cut of \(S\), initially allowing singleton shores.
+- Any shore with no boundary vertices must be exactly \(\{a\}\), by 18:14 applied in \(F\).
+- Any shore with one boundary vertex either is that singleton boundary vertex or contains \(a\): otherwise its three-edge cut in \(F\) would have a nontrivial defect-free shore, contrary to 18:26.
+
+Thus for every nontrivial two-edge cut of \(S\), orient it by choosing its shore \(X\) with at most one boundary vertex. This shore contains \(a\) and exactly one boundary vertex. The sets \(X\) so obtained are linearly ordered by inclusion. Indeed, if two are incomparable, both differences are nonempty, the intersection contains \(a\), and the exterior of their union contains at least one boundary vertex. These four corners each have at least two edges leaving in \(S\). The sum of sizes of the two original cuts is four, counting each edge between corners at least once and diagonals twice. Hence each corner has exactly two edges leaving and there are no diagonals. If the oriented shores selected the same boundary vertex, either difference is now a port-free two-cut shore not containing \(a\), impossible. If they selected different boundary vertices, the intersection contains no boundary vertices and must be \(\{a\}\); each of the other three corners has precisely one boundary vertex and does not contain \(a\), hence is a singleton. Then \(S\) has four vertices and is simple, bipartite and of minimum degree two, so contains a forbidden 4-cycle. This excludes incomparability. Nesting also shows that if there are any nontrivial two-cuts, the same boundary vertex is selected by all of them.
+
+This is a restriction on the topology available to the linkage tests, not an exclusion of the lifted three-cut. It uses ordinary cut uncrossing and the preceding equal-half cut exclusions; minimum-order context and parity/doubling precedents: [Ducoffe–Dumitru](https://arxiv.org/html/2609.28594v1). Self-audited, no independent review or priority claim.
