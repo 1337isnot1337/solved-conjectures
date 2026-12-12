@@ -1,6 +1,6 @@
 # Approaching the exponent three fifths
 
-**Partial theorem (candidate).** For every fixed $a\lt 3/5$ there are $c_a>0$ and graphs of every sufficiently large order $n$ with
+**Partial theorem.** For every fixed $a\lt 3/5$ there are $c_a>0$ and graphs of every sufficiently large order $n$ with
 
 ```math
  \alpha(G)\ge c_a n,\qquad h(G)\ge c_a n^a.

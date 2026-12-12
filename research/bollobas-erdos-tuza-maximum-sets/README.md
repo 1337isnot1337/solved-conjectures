@@ -1,10 +1,20 @@
-# Maximum independent sets and adversarial deletions
+# Hitting maximum independent sets
 
-**Research checkpoint for [#1631](https://github.com/1337isnot1337/solved-conjectures/issues/1631).** The Bollobás–Erdős–Tuza question, [Conjecture 1.2 in Alon](https://arxiv.org/pdf/2103.05998v2#page=2) and [Conjecture 4.1 in Alon–Friedgut–Kalai–Kindler](https://arxiv.org/pdf/2208.06858v2#page=13), asks whether $h(G)=o(n)$ whenever $\alpha(G)$ is at least a fixed positive fraction of $n$. Here $h$ is the minimum number of vertices whose deletion strictly decreases the independence number.
+**Partial result on the Bollobás–Erdős–Tuza conjecture.** For every fixed $a<3/5$, graphs of every sufficiently large order $n$ can have both
 
-* [Iterated lower bound](iteration.md). For every fixed $a<3/5$ we obtain $h=\Omega_a(n^a)$ with $\alpha=\Omega_a(n)$. The density is allowed to depend on $a$. The proof balances sets of evaluation points and uses a moment bound for sampling without replacement.
-* [Three-layer lower bound](proof.md). Some fixed positive density permits $h=\Omega(n^{27/50})$. The density restriction matters. Alon's first example gives $\Omega(\sqrt n)$ with independence ratio above one quarter. We do not improve the rate in that density range.
-* [Uniform packing lemma](packing.md). Two labels per record suffice at the bottom of the construction.
-* [Finite checks](check.py). Run `python3 check.py` with Python 3.12. Exact rational arithmetic gives vertex exponents $0.995,0.985,0.990$ apart from logarithms. A grid check also evaluates the iteration at 499 exponents from $0.5501$ through $0.5999$. Local checks cover 131,054 path attacks, 15,930 list queries, 5,460 adjacent marking patterns and 408 small packings. They check individual steps and do not verify the existence argument or the theorem.
+```math
+ \alpha(G)\ge c_a n,\qquad h(G)\ge c_a n^a
+```
 
-The [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1631) records the bounded source search. This is an open campaign, with no independent review or Lean verification. The other [maximal-set question](https://www.erdosproblems.com/611) allows the independent set avoiding a proposed transversal to be smaller than the optimum. The [random-sampling question](https://github.com/1337isnot1337/solved-conjectures/issues/1452) requires success on typical samples. A counterexample here must retain the exact optimum after **all** sufficiently small linear-size deletions. The exponent above is still below one.
+for some $c_a>0$. Here $h(G)$ is the smallest number of vertices whose deletion lowers the independence number. The construction improves on the exponent in [Alon's square-root examples](https://arxiv.org/pdf/2103.05998v2#page=2) at some fixed positive density. It does not retain his density above one quarter. Whether $h(G)=o(n)$ at every fixed positive density [remains open](https://github.com/1337isnot1337/solved-conjectures/issues/1631).
+
+The proof assigns each lost unit of the optimum to a different group of replacement vertices. To earn an extra vertex a group must certify which unit it rules out. A path inside the group limits its size even if some of the certificate is missing. Higher layers cover deliberate deletions inside earlier groups.
+
+1. [The three-layer construction](proof.md) gives the exponent $27/50$ and sets up the graph rules.
+2. [Two-label packing](packing.md) makes the bottom layer work uniformly against all allowed deletions.
+3. [Iteration with balanced evaluations](iteration.md) gives the full range of exponents above.
+4. [Sources, comparison, self-review and commands](audit.md) cover both proofs. [Parameter and local checks](check.py) and a [52-vertex graph test](check_graph.py) supplement the written argument.
+
+This concerns **maximum-cardinality** independent sets. The family of all inclusion-maximal sets in [Erdős #611](https://www.erdosproblems.com/611) and preservation under [random sampling](https://github.com/1337isnot1337/solved-conjectures/issues/1452) give different problems.
+
+**Lean status:** none. The proof was self-reviewed. There was no independent mathematical review.

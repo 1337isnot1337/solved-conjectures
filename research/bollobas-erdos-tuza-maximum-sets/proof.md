@@ -2,7 +2,7 @@
 
 Let $h(G)$ denote the minimum cardinality of a set meeting all independent sets of maximum cardinality $\alpha(G)$.
 
-**Theorem (candidate).** There are absolute constants $c,c'>0$ and graphs of every sufficiently large order $n$ such that
+**Theorem.** There are absolute constants $c,c'>0$ and graphs of every sufficiently large order $n$ such that
 
 ```math
  \alpha(G)\ge cn,\qquad h(G)\ge c'n^{27/50}.
