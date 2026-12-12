@@ -1,6 +1,8 @@
 # Odd discriminant classes inside the rooted 40-space
 
 Research note for [Conway's problem](https://github.com/1337isnot1337/solved-conjectures/issues/1352), 2026-12-12.
+[Overlap and sources](SOURCES.md) · [Integer checks](check.py)
+
 This is a necessary condition. The graph's existence remains unresolved here.
 The argument uses neither an automorphism nor a choice between the squared minima $178/9$ and $196/9$ on the other eigenspace.
 
@@ -151,7 +153,7 @@ v_e=(A-3I)\mathbf1_{S_e}-\mathbf1 .
 
 They vanish at the root and anchors and are $-4$ eigenfields when nonzero, so their restrictions to the exterior are in $K$. Projecting there gives $`v_e|_X=(B-3I)\pi\mathbf1_{C_e}`$. Thus the block tests above are precisely linear relations on these defects.
 
-Write $G_o$ for the number of induced nine-site rook grids through the root. For $k=12,18$ let $L_k$ count, summed over the seven triangles through the root, the unions of components of the cubic wing graph of size $k$ in total.
+Write $G_o$ for the number of induced nine-site rook grids through the root. For $k=12,18$ let $L_k$ count, summed over the seven triangles through the root, the unions of components of the cubic wing graph which together have size $k$.
 Let $Q_o$ count axis triangles with twelve internal edges among their twelve outer sites, and $E_o$ count unordered disjoint axis pairs of blocks with equal defects, including zero defects.
 Then the coefficients $`n_l=\#\{y\in R:15(y\cdot y)=2l\}`$ obey
 
