@@ -406,7 +406,9 @@ Run `python3 results/erz-big-descent-schur/verify.py` for the direct permutation
 
 ## Ruzsa’s finite attainment problem
 
-Run `python3 results/ruzsa-periodic-attainment/verify.py` for the constructions, original congruence checks and exact small maxima. Run `python3 results/ruzsa-periodic-attainment/verify_bounds.py` for rounding checks and finite tests of the parity lemma. The [proof](../results/ruzsa-periodic-attainment/) covers every positive $k$ in $`x+y=kz`$. The [source notes](../results/ruzsa-periodic-attainment/prior-art.md) and [audit](../results/ruzsa-periodic-attainment/checks.md) explain the remaining scope and verification limits.
+Run `python3 results/ruzsa-periodic-attainment/verify_criterion.py` for the Fourier comparisons, cycle counts and binary maxima. Run `python3 results/ruzsa-periodic-attainment/verify_period.py` for exact local congruence and signed density checks. See the [general audit](../results/ruzsa-periodic-attainment/criterion-checks.md) and [source comparison](../results/ruzsa-periodic-attainment/criterion-sources.md). The [criterion](../results/ruzsa-periodic-attainment/criterion.md) involves an infinite sequence.
+
+Run `python3 results/ruzsa-periodic-attainment/verify.py` for the constructions, original congruences and exact small maxima. Run `python3 results/ruzsa-periodic-attainment/verify_bounds.py` for rounding checks and finite tests of the parity lemma. See the [explicit formula](../results/ruzsa-periodic-attainment/) for $`x+y=kz`$ and the [family audit](../results/ruzsa-periodic-attainment/checks.md).
 
 ## Sidon products, pattern packings and the four-cycle threshold
 

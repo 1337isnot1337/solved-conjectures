@@ -2,7 +2,7 @@
 
 ## 12 December 2026 — Ruzsa’s finite attainment problem
 
-The [family theorem](results/ruzsa-periodic-attainment/) determines the exact maximum periodic density avoiding $`x+y=kz`$ for every positive integer $k$ and gives a finite period attaining it. Ruzsa’s broader problem asks for an attainment criterion for general linear equations. [Source and prior work](results/ruzsa-periodic-attainment/prior-art.md) · [Checks](results/ruzsa-periodic-attainment/checks.md)
+The [general argument](results/ruzsa-periodic-attainment/criterion.md) computes the all-modulus supremum for one linear equation to any specified accuracy and characterizes its attainment by a finite right derivative. A [period bound](results/ruzsa-periodic-attainment/bounded-period.md) applies at fixed signed length. The [explicit answer](results/ruzsa-periodic-attainment/) for $`x+y=kz`$ gives a maximum and an attaining modulus for every positive integer $k$. [Sources](results/ruzsa-periodic-attainment/criterion-sources.md) · [Checks](results/ruzsa-periodic-attainment/criterion-checks.md)
 
 ## 11 December 2026 — Exact forbidden subset sums
 
