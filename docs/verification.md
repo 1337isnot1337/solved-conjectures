@@ -656,6 +656,10 @@ Run `python3 -I -B results/erdos-616-local-transversals/check.py` for the numeri
 
 Compare the [construction](../results/erdos-467-two-prime-covers/smooth-split.md) with the [restricted lower bound](../results/erdos-467-two-prime-covers/middle-interval.md). The [author checks](../results/erdos-467-two-prime-covers/audit.md) specify the ranges of the analytic inputs, the character estimates and how the factors of a missed point are recovered. The [admissible-tuple tradeoff](../results/erdos-467-two-prime-covers/balanced-partitions.md) permits arbitrary residues under a different assumption on the primes. The three proofs are written. The unrestricted problem remains open.
 
+## Growing totals in two harmonic intervals
+
+Run `python3 -I -O -B results/erdos-288-harmonic-intervals/check.py` with Python 3.12. The [audit](../results/erdos-288-harmonic-intervals/audit.md) lists the exact rational examples for the inverse expansions, pivots, Taylor orders and derivative ranks. The [uniform separation estimate](../results/erdos-288-harmonic-intervals/proof.md) is a written argument.
+
 ## Burr–Erdős–Graham–Li conjecture on powers
 
 Read the [written proofs](../results/erdos-124-powers/) and [source and proof checks](../results/erdos-124-powers/density-audit.md). Run `python3 results/erdos-124-powers/check_paths.py` to check the index arithmetic on 481,738 far and 107,918 nearby crossing pairs. The general translation bound and the limiting assertions are analytic.
@@ -750,6 +754,10 @@ python3 -I -O -B results/erdos-810-typical-latin/check_commutation.py
 ```
 
 The [checks](../results/erdos-810-typical-latin/RANDOM-LATIN-AUDIT.md) enumerate small selections, prescriptions, block labels and ordered patterns of triples. The [matrix check](../results/erdos-810-typical-latin/COMMUTATION.md#scope-and-checks) compares the trace and operator estimates on 4,096 templates and tests all identifications on one small cyclic example. The [proofs](../results/erdos-810-typical-latin/) give the asymptotic statements. There is no Lean verification.
+
+## Square-free cubes with three endpoint labels
+
+Run `python3 -I -O -B results/erdos-86-ternary/check.py` with Python 3.12. This [computer-assisted proof](../results/erdos-86-ternary/) requires all four path checks and the exact certificate inequalities on all 550 legal four-cube orbits. The [audit](../results/erdos-86-ternary/audit.md) distinguishes the relaxation’s lower bound from the edge-density theorem.
 
 ## Exclude multiplicities of plateaued APN maps
 

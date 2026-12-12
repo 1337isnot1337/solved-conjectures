@@ -260,6 +260,8 @@ jobs:
         run: |
           python3 results/erdos-1095-uniform-lcm/witnesses.py
           python3 results/erdos-1095-uniform-lcm/bridge.py
+      - name: Check harmonic interval expansions and auxiliary polynomials
+        run: python3 -I -O -B results/erdos-288-harmonic-intervals/check.py
       - name: Check translation paths for Erdos problem 124
         run: python3 results/erdos-124-powers/check_paths.py
       - name: Check the restricted-gap counterexample and exact orders
@@ -612,6 +614,8 @@ jobs:
           python3 results/erdos-611-clique-transversals/check_linear_transversals.py
       - name: Check the inverse APN distance certificates
         run: python3 -I -B results/apn-inverse-distance/check.py
+      - name: Verify the three-label cube certificates
+        run: python3 -I -O -B results/erdos-86-ternary/check.py
       - name: Replay the Sidon, pattern-packing and affine four-cycle checks
         run: |
           python3 results/byrne-tait-odd-sidon/verify.py
