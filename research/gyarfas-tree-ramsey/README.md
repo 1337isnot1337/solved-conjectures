@@ -6,6 +6,8 @@
 
 **Second update.** The [linear bound in the number of edge colors](LINEAR.md) gives $`\chi(T,t)\le2+32tk^5`$ uniformly in the edge size for every tree with $`k\ge2`$ edges. This uses a single palette and improves the dependence on both parameters for trees of large depth. The conjectured absolute $O(tk)$ bound is still open here.
 
+**Third update.** At bounded edge depth $h$ and bounded number $b$ of connectors per edge, [choosing the order of extensions](HEIGHT.md) gives $`\chi(T,t)\le 2+8192 b^2(h+1)^6 tk`$. This is linear in both parameters with no bound on the vertex degrees or the edge size. See the [finite checks](check_height.py).
+
 ## Statement
 
 An $r$-uniform tree is a hypergraph whose incidence graph is a tree, with $r\ge2$. A proper vertex coloring, also called a weak coloring, makes no edge monochromatic. The chromatic Ramsey number $\chi(T,t)$ is defined using $t$ colors on the edges of the host and its weak vertex chromatic number. We prove the following stronger threshold statement in which a host of any larger chromatic number also works.
