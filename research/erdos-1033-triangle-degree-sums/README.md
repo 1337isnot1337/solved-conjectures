@@ -2,6 +2,8 @@
 
 **Partial theorem for [Erdős problem 1033](https://www.erdosproblems.com/1033) · [issue 1361](https://github.com/1337isnot1337/solved-conjectures/issues/1361).** The unrestricted sharp constant remains open in this work.
 
+**One neighborhood, 12 December 2026.** The [new inequality](neighborhood.md) gives the sharp coefficient if a vertex with a neighbor of degree at least half the order satisfies a single inequality relating the number of edges among its nonneighbors to their degrees into the neighborhood. The [symbolic checks](check_neighborhood.py) cover the scalar algebra. Finding such a vertex in every possible counterexample remains open here.
+
 **Local optimality without a cut assumption.** The [degree-distribution theorem](local.md) shows that no counterexample can have a normalized degree distribution arbitrarily close to the optimized butterfly law. At equality it recovers the four classes, even for graphons. The argument permits exceptional vertices of arbitrary degree and makes no assumption on the support of the edges.
 
 Write $`d(v)=\deg(v)/n`$ throughout. For an independent set $`A`$ let $`D`$ be the mean of $`d`$ on $`A`$. Say that the following condition holds if $`A`$ is nonempty, $`D\ge 1/2`$, and for **every edge outside** $`A`$ its two endpoints have a common neighbor in $`A`$ of degree at least $`D`$. There is no restriction on how the witnessing neighbor varies with the edge.
