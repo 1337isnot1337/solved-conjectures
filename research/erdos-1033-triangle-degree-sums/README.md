@@ -2,6 +2,8 @@
 
 **Partial theorem for [Erdős problem 1033](https://www.erdosproblems.com/1033) · [issue 1361](https://github.com/1337isnot1337/solved-conjectures/issues/1361).** The unrestricted sharp constant remains open in this work.
 
+**The maximum class is independent, 12 December 2026.** [A counting argument and finite certificate](equal.md) rule out equal endpoint degrees on a largest edge in the maximizing reduction. The [integer replay](check_equal.py) covers the full parameter box and uses no external flag-algebra bound. Every sampled triangle through the minimum now has three distinct degrees.
+
 **Exceptions in both parts, 12 December 2026.** [A degree-class criterion](both-parts.md) pays for violations of both internal edge bounds using disjoint sets of missing cross pairs. It does not require a dominating edge. In the maximizing reduction it yields two simultaneous restrictions on the sizes of the classes in a top triangle.
 
 **The maximum edge sum, 12 December 2026.** In the finite maximizing reduction, after averaging the minimum class, [every edge of largest endpoint sum](top-edge.md) has a maximum-degree endpoint. The proof uses the two regularity measures and [two cubic expansions](check_top_edge.py). This still permits an edge of largest sum to miss some vertices.
