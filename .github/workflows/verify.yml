@@ -491,6 +491,10 @@ jobs:
           python automorphisms.py
       - name: Check the agnostic VC projection estimates
         run: python results/steinke-zakynthinou-agnostic-vc/verify.py
+      - name: Check trace and separator counts for the Holroyd–Talbot partial results
+        run: |
+          python3 results/holroyd-talbot/check_double_partitions.py
+          python3 results/holroyd-talbot/check_clique_trees.py
       - name: Verify partial results for Frankl, Lonely Runner and Erdős–Gyárfás
         run: |
           python -m pip install scipy==1.15.3
