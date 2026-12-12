@@ -1,6 +1,6 @@
 # Erdős–Purdy equal-volume simplices
 
-**Partial result.** The density threshold holds in every simplex dimension. The sharp leading coefficient at the threshold is proved here through simplex dimension five.
+**Partial result.** The density threshold holds in every simplex dimension. The sharp leading coefficient at the threshold is proved here through simplex dimension five. A restricted theorem at all orders covers patterns with ellipse centers in an affine four-flat.
 
 **Lean status:** none. These are written proofs with [exact example checks](verify.py). There has been no independent review. See the [source and proof audit](REVIEW.md) and [tracking issue 1373](https://github.com/1337isnot1337/solved-conjectures/issues/1373).
 
@@ -40,5 +40,6 @@ For $`k\ge6`$, the leading constants are unresolved here. The power savings give
 3. The [equality structure](structure.md) shows that all factors of a threshold product are plane ellipses. A matrix identity controls how their planes and centers can be arranged.
 4. The [link argument](links.md) removes a circle at which the velocity is normal to the simplex span. In a minimum maximizing support, any competing edge must either use this circle in the same role or have at least two factors blocking it. This proves both leading terms through $k=4$. A [direct argument for tetrahedra](tetrahedra.md) gives a different view of the low-dimensional geometry.
 5. [Counting the blockers on perpendicular planes](offsets.md) and using the second derivative test at the maximum yield $k=5$.
+6. The [center restriction](centers.md) proves the sharp weighted bound at every order if all centers lie in an affine subspace of dimension at most four, including the origin in lifted problems. For lifted products it also suffices that each edge separately has its centers in a linear subspace of dimension at most two. Neither hypothesis is known for arbitrary extremizers.
 
 The [audit](REVIEW.md) details the inputs and limits of the argument. To reproduce the exact arithmetic checks, run `python3 -I -O -B results/erdos-purdy-simplex-volumes/verify.py` from the published repository root, or run `python3 -I -O -B verify.py` from this directory.
