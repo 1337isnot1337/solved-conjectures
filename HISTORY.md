@@ -6,11 +6,7 @@
 
 ## 12 December 2026 — Proofs, counterexamples and partial results
 
-The [December 12 research record](docs/history-2026-12-12.md) links the written arguments and checks. It includes the [fast Johnson–Lindenstrauss embedding](results/fast-johnson-lindenstrauss/), the [triangle-free correspondence packing theorem](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/). The [partial results](CONTENTS.md#partial-results-on-open-problems) retain their open cases.
-
-## 12 December 2026 — Binary incidence in Conway’s 99-graph problem
-
-A [four-word bound](results/conway-99-transport/binary-incidence/FOUR-WORDS.md) raises the binary rank required of a point-by-triangle matrix from 88 to 89. It uses the grid crossing argument and [two finite enumerations](results/conway-99-transport/binary-incidence/check_four.py). This supplements the existing partial result. The existence question remains open.
+The [December 12 research record](docs/history-2026-12-12.md) includes the Chen diameter supplement, [two results on exponential functionals](docs/history-2026-12-12.md#exponential-functionals), the [fast Johnson–Lindenstrauss embedding](results/fast-johnson-lindenstrauss/), [hard-core occupancy](results/davies-kang-occupancy/), [triangle-free packing](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/). See also [partial results](CONTENTS.md#partial-results-on-open-problems).
 
 ## 12 December 2026 — Tree chromatic Ramsey numbers
 
