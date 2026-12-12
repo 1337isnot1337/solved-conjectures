@@ -18,20 +18,19 @@ parameter replace the earlier degree-two cutoff. Run
 `python3 research/goodman-multivalent/check_quadratic.py` from the
 repository root for the fifteen rational comparisons in the proof.
 
-The [large-index theorem](large-indices.md) gives the exact proposed
-bound for $`P\circ f`$, with $`f`$ normalized univalent and $`\deg P\le p`$,
-uniformly in $`P,f`$ for sufficiently large index $`n`$. In particular
-$`n\ge2000p^3`$ suffices for $`p\ge5`$. For $`p=3,4`$ the respective
-cutoffs are $`10^{13}`$ and $`64\,000\,000`$. The
-coefficients of the bound are attained by polynomials in the Koebe
-function. Low indices at higher degrees and more general analytic maps
-require further work.
+The [linear threshold theorem](linear.md) proves every sharp weight
+for a polynomial of degree at most $`p`$ in a normalized univalent
+function when $`n\ge20(p-1)`$ and $`p\ge2`$. It uses a positive
+recurrence for the reciprocal of the inverse function and a weighted
+split of one part of a composition of $`n`$. Run
+`python3 research/goodman-multivalent/check_linear.py` for the 117
+rational comparisons and checks of the splitting weights.
 
-The proof needs cancellation. Bounding each summand of the
-Lyzzaik–Styer determinant separately by its Koebe modulus loses the
-sharp constant. The argument compares the losses at two consecutive
-powers by splitting a part in a random composition of $`n`$. Robertson's
-inequality connects the phases before and after that split.
+The [earlier large-index theorem](large-indices.md) gave a cubic
+cutoff for $`p\ge5`$ and separate cutoffs for degrees two through four.
+It also characterizes equality in those ranges. The low indices at
+higher degrees and the extension to general analytic multivalent
+functions remain open here.
 
 - The [inverse coefficient estimate](inverse.md) uses a fractional
   power and the ordered integrals of the radial Loewner equation.

@@ -138,3 +138,15 @@ overlapping indices at $`n=5,6`$. The [finite check](check_quadratic.py)
 verifies the arithmetic of (10) from 5 through 19. It does not check
 the analytic argument or the prior-art question. No independent review
 or Lean verification was performed.
+
+The [linear-threshold continuation](linear.md) addresses all columns
+of the same determinant at every degree. I checked the Laurent
+transport directly at exponent minus one, the sign of the subtracted
+term at Koebe, the two third differences, and the ordered merge
+multiplicities. The permutation average uses symmetry of the whole
+summand, not a pointwise bound for a given ordering. The [second
+check](check_linear.py) verifies the 117 finite comparisons and
+samples the Koebe inverse and splitting identities through degree 32.
+In the searches above I found no all-degree linear cutoff for this
+class. There is no claim here to have settled the range of indices
+between the degree and that cutoff.
