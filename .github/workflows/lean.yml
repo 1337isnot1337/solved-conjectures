@@ -1,12 +1,36 @@
 name: Lean proofs and certificates
 on:
   push:
+    branches: [main, research]
+    paths: &lean_inputs
+      - 'lean/**'
+      - 'lean-toolchain'
+      - 'lakefile.*'
+      - 'lake-manifest.json'
+      - '.gitattributes'
+      - '.gitmodules'
+      - 'scripts/**'
+      - '!scripts/build_site.py'
+      - '!scripts/test_build_site.py'
+      - '!scripts/check_site.py'
+      - '!scripts/check_readme_verification.py'
+      - '!scripts/check_lean_docs.py'
+      - '!scripts/test_check_lean_docs.py'
+      - '!scripts/check_github_math.py'
+      - '!scripts/test_check_github_math.py'
+      - '.github/actions/**'
+      - '.github/workflows/**'
+      - '!.github/workflows/verify.yml'
+      - '!.github/workflows/readme-verification.yml'
+      - '!.github/workflows/site.yml'
+      - '!.github/workflows/lean-docs.yml'
   pull_request:
+    paths: *lean_inputs
   workflow_dispatch:
 # Serialize the complete artifact chain, not just its final audit.
 concurrency:
-  group: accepted-lean-${{ github.ref }}
-  cancel-in-progress: false
+  group: accepted-lean-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 jobs:
   plan:
     name: Select accepted-source verification
@@ -17,7 +41,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 0
+          fetch-depth: ${{ github.event_name != 'push' && 2 || 0 }}
       - name: Check accepted-source selection controls
         run: |
           python3 -m unittest discover -s scripts -p 'test_plan_accepted_lean.py'
