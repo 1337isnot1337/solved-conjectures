@@ -4,6 +4,10 @@
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
 
+## 12 December 2026 — A smaller set meeting every sail in the chosen colors
+
+The [growing-modulus construction](results/multicolor-steiner-sail/large-modulus.md) reduces the fraction needed to $`\exp(-c\log N/\log\log N)`$ at 45 colors. The [matching criterion](results/multicolor-steiner-sail/matchings.md) and [labeling and induced matching bounds](results/multicolor-steiner-sail/MATCHING-AUDIT.md) restrict possible counterexamples to the one-sail question. This extends the same partial result. Author checks only, without independent review or Lean.
+
 ## 12 December 2026 — Disjoint monochromatic sails
 
 The [45-color construction](results/multicolor-steiner-sail/mixed-fields.md) gives a Steiner triple system at every sufficiently large admissible order in which a small set meets every monochromatic sail in at least three points. A linear packing cannot hold uniformly over hosts for every fixed palette. [The general existence question](https://github.com/1337isnot1337/solved-conjectures/issues/852) stays open.
