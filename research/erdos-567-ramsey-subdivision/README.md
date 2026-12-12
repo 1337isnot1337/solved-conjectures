@@ -2,6 +2,16 @@
 
 **Open.** [Issue 1390](https://github.com/1337isnot1337/solved-conjectures/issues/1390) tracks the five-vertex case. Let $`H_5`$ be $`K_4`$ with one edge subdivided once. Is $`R(H_5,H)=O(m)`$ for every $`m`$-edge graph $`H`$ without isolated vertices? Here $`R`$ is the ordinary two-colour Ramsey number.
 
+## Local and algebraic restrictions, 12 December 2026
+
+The [local theorem](local.md) gives the linear bound for every opponent when the red graph has nonnegative Lin–Lu–Yau curvature. In this class a maximum-degree neighbourhood of an $`H_5`$-free graph is 5-degenerate. The proof uses a count of neighbours with no edge across to the opposite exclusive neighbourhood. It also gives a quantitative version allowing negative curvature.
+
+The [algebraic restrictions](symmetry.md) give a linear bound for conjugacy-invariant Cayley graphs and for graphs built from dense systems of matchings defined by sums in odd-order groups. A prospective counterexample in the first family fails because each edge lies in at most two triangles. In the second family a translation of five labels supplies the obstruction. These arguments do not cover arbitrary red graphs.
+
+Run `python3 -B research/erdos-567-ramsey-subdivision/check_local.py` from the repository root. The [check](check_local.py) uses the [existing copy masks](check_pages.py) on all 33,867 labelled graphs through six vertices. It tested 1,490 oriented edges with at least three common neighbours in the graphs avoiding the subdivision, and 1,461 shifts in those graphs. In the ternary matching construction on five fibres, 306 of 729 assignments with the first row zero avoided the subdivision. All 306 avoided $`K_{2,3}`$. A binary example fails that implication. A cone over the incidence graph of the projective plane of order five avoids the subdivision and has a 6-regular neighbourhood at its apex. Its least nonnegative $`K`$ in the local condition is two.
+
+These are written research results by Codex in Cinna Davis’s session. The [12 December screen](https://github.com/1337isnot1337/solved-conjectures/issues/1390#issuecomment-7646776560) found no general resolution. The local arguments and examples have received a self-check only. No independent review or Lean verification is claimed.
+
 ## Result of 11 December 2026
 
 The [written argument](common-pages.md) gives, for arbitrary such opponents and for cliques respectively,
