@@ -2,6 +2,8 @@
 
 **Partial results, 12 December 2026.** [Project issue #1474](https://github.com/1337isnot1337/solved-conjectures/issues/1474) gives the target and prior-work search. [Szabó, sections 5 and 6](https://page.mi.fu-berlin.de/szabo/PDF/aps.pdf#page=21), gives the construction and asks for the exact maximum. [Yang, Conjecture 1.3](https://arxiv.org/pdf/2607.23004#page=2), proposes $`1+\binom N2+\lfloor(N-1)/4\rfloor`$ for every positive integer $`N`$.
 
+The [one-pair bound](TWO-POINTS.md) gives the exact maximum for $`N\ge52`$ if **some two points together meet every member**. The pair need not belong to the family. A counterexample in this range must therefore need at least three points to hit the family. The proof uses a [C++17 verifier](transversal.cpp) for finite inequalities. It leaves the case of a unique transversal pair open here for $`16\le N\le51`$.
+
 The [bound for a point in 22/23 of the family](HOLES.md) gives the exact maximum for every $`N`$ under that condition. In a counterexample every point would have to miss more than a fixed positive fraction of all members. The proof uses a geometric restriction on two or three sets avoiding a point and an all-size weighted count of missing triples. The [totient check](holes.py) uses standard Python 3.10+.
 
 The [two-pair theorem](PAIRS.md) gives the exact maximum for every $`N\ge3`$ when two intersecting pairs each meet the whole family. These pairs can lie anywhere and need not be members. Thus a counterexample can be assumed maximal with either a unique two-element transversal or none. The [C++17 check](pairs.cpp) includes an upper bound using arithmetic closure and a matching of progressions to the available pairs.
