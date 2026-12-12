@@ -153,7 +153,7 @@ the $`K_i`$ on subsets containing this index. For a subset with
 other indices $`Y`$ define the support operation
 
 ```math
- {\cal D}_Y f=\sum_{U\subseteq Y}(-1)^{|Y|-|U|} f(U).
+ \mathcal{D}_Y f=\sum_{U\subseteq Y}(-1)^{|Y|-|U|} f(U).
 ```
 
 For a polynomial in labelled weights this selects terms involving
@@ -161,8 +161,8 @@ all of $`Y`$, treating the selected weight as fixed. On such a subset
 the checker verifies two upper bounds for $`K_i`$, namely
 
 ```math
- c_a\,{\cal D}_Y\left(a+\sum_{b\in U} b\right)^3,\qquad
- \frac1{24}{\cal D}_Y\left[
+ c_a\,\mathcal{D}_Y\left(a+\sum_{b\in U} b\right)^3,\qquad
+ \frac1{24}\mathcal{D}_Y\left[
    \left(a+\sum_{b\in U} b\right)^2
    \sum_{b\in U} b\left(\frac{a-b}{a+b}\right)^2\right].
 \tag{M3}

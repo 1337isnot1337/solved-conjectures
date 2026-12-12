@@ -16,7 +16,7 @@ Use the notation of (7)–(11). For one selected occurrence put
 ```
 
 When $`p=d`$ take $`\Pi=p`$. The required inequality is nonnegative
-mean of $`\Pi-{\cal E}_j/\gamma_j`$. In particular it is harmless
+mean of $`\Pi-\mathcal{E}_j/\gamma_j`$. In particular it is harmless
 for this expression to be negative on some branches.
 
 The routine $`\mathrm{local\_error}`$ implements (9)–(10). To handle
@@ -64,7 +64,7 @@ high-frequency bound. For each selected length we prove
 
 ```math
  \frac{\Pi-(A_j+C_j\beta)t\delta}{l}
- \ \ge\ \frac{{\cal E}_j}{l\gamma_j},
+ \ \ge\ \frac{\mathcal{E}_j}{l\gamma_j},
  \qquad l=\begin{cases}\beta&a=1,\\d&a\gt 1.\end{cases}
 \tag{U1}
 ```
@@ -253,7 +253,7 @@ In particular $`\delta/k=\delta_0`$ for the singleton branch.
 
 Use $`l=f=k`$ for a singleton, and $`l=f=1`$ otherwise.
 Multiply (11) by $`N`$ and group equal lengths. Thus
-$`(\Pi-{\cal E}_j/\gamma_j)/l`$ has weight $`1-r`$ for the
+$`(\Pi-\mathcal{E}_j/\gamma_j)/l`$ has weight $`1-r`$ for the
 singleton branch, and $`a n_a`$ for a nonsingleton branch.
 For a singleton compute
 
