@@ -120,6 +120,34 @@ Finally each cap outside $A_d$ has at most $s$ neighbors outside the marked sets
 
 Taking all $A_i$ empty proves the theorem. For four-cycles the two budgets passed into a copy are $R'$ and $(R')^2$. The former absorbs the neighbors of all prescribed caps, while the latter also absorbs every mark. No palette is spent again at the next depth.
 
+## Replacing vertices by independent sets
+
+The obstruction survives a second way to try to remove short cycles. An $m$-fold blow-up replaces each host vertex by an independent set of at most $m$ vertices, its *fiber*, with all possible edges between fibers of adjacent vertices. We allow arbitrary subsequent deletions. In an ordinary graph lift each host edge gives a matching between its fibers.
+
+**Corollary.** For a host of budget $R$ and $`1\le m\le R^2`$, every four-cycle-free subgraph $L$ of such a blow-up has chromatic number at most 30. The bound is six if each host edge gives a matching between its fibers, in particular for subgraphs of lifts.
+
+**Proof.** At each stage a cap vertex $w$ of the host has edges to specified vertices in distinct copies. For a clone $x$ of $w$ and such a specified vertex $u$, put all the edges from $x$ into the fiber of $u$ in the first part if there is at most one. Put all of them in the second part if there are at least two. Do this at every stage. Put all edges of the blown-up base matchings in the first part.
+
+In the first part, view each blown-up copy as one recursive copy and each clone of a cap as one cap. Give clones their original points. Each cap still has at most one neighbor in each copy. Above a copy there are now at most $mP$ earlier candidate vertices, because each of the fixed positions offers at most $m$ choices. The number of marks is at most
+
+```math
+\binom{mP}{2}\le P^2 R^4\le (2PR^2)^2.
+```
+
+The pair count applies directly to clones. Two distinct caps using the same pair would form a four-cycle in $L$. This bound is enough in the estimate of $B_1$ above, since $`|B_1|\le R^2+(2PR^2)^2`$. The $B_0$ estimate is unchanged. The next budget $R'$ is at least $R$, so the width hypothesis persists down the recursion. At the base, each component is a subgraph of a complete bipartite graph between antipodal fibers, and again the whole base can serve as core. Thus the six-color proof applies to the first part. This proves the assertion for lifts.
+
+For the second part, form a subgraph $Q$ of the **original** host. Keep $wu$ in $Q$ exactly when some clone of the cap $w$ has at least two neighbors in the fiber of $u$ at this stage. In a fixed fiber of $u$ each pair has at most one common neighbor in $L$, so at most $`\binom{m}{2}`$ distinct caps are kept at $u$.
+
+Mark in $Q$ every neighbor of a cap after its **first** neighbor in branch order. A mark in a copy must be witnessed by a cap kept at one of at most $P$ earlier specified vertices. Thus each copy has at most
+
+```math
+P\binom{m}{2}\le PR^4\le (2PR^2)^2
+```
+
+marks. Apply the same nested extension proof with $d=1$ to $Q$. It used the forbidden subgraph only to bound the marks. The displayed estimate suffices for $B_1$, and the $B_0$ argument still holds. Each cap now has at most one unmarked neighbor, so two final colors beyond the first three suffice. This gives five colors on $Q$. Pull them back to the fibers to color the second part.
+
+The ordered pairs of the two colorings give at most $`6\cdot5=30`$ colors on $L$. No assertion about arbitrarily large fibers for a fixed budget is needed or made.
+
 ## Evidence and limits
 
 The [negative solution of the general high-girth extraction problem](https://arxiv.org/abs/2609.40192) gives a different host construction in which every four-cycle-free subgraph is three-colorable. That existence statement alone gives no bound for these specific path-union examples. Conversely the argument here uses their graded recursion. It gives no bound for arbitrary graphs merely from the path-union property.
