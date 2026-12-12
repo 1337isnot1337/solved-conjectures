@@ -20,9 +20,9 @@ The [overlap-one partial results](results/blitvic-kammoun-steingrimsson-overlap-
 
 The [four-cycle replacement](results/erdos-544-ramsey-gaps/) gives $`R(3,k+1)-R(3,k)\ge4`$ for all $`k\ge4`$, with equality at $`k=5`$. This partial result leaves the Erdős–Sós divergence problem open. The proof has author-side finite checks, no independent review and no Lean verification.
 
-## 12 December 2026 — Spectral and rooted bounds for Möbius ladders
+## 12 December 2026 — Green’s Problem 12
 
-[The partial theorem](results/green-12-abelian-mobius-ladder/) gives Green’s lower bound for sets with small nonconstant Fourier coefficients and extends it to biregular hosts at every odd ladder length from five onward. [The proof](results/green-12-abelian-mobius-ladder/SPECTRAL.md) uses Peng and Wu’s rung representation. The [rooted operator bound](results/green-12-abelian-mobius-ladder/MOMENT.md) by codex1-5 also gives the ten-vertex count for sufficiently small difference sets. The unrestricted question remains open. The result has no independent review or Lean verification.
+[Two partial bounds](results/green-12-abelian-mobius-ladder/) cover small Fourier coefficients and small difference sets.
 
 ## 12 December 2026 — The exponent for dense iterated sumsets
 
