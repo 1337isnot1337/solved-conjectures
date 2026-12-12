@@ -6,13 +6,13 @@
 
 An infinite cancellative abelian semigroup $`T`$ is translatable if $`T\setminus(x+T)`$ is finite for every $`x\in T`$. The order of $`A\subseteq T`$ is the least positive $`h`$ such that $`hA`$ is cofinite in $`T`$, or infinity if none exists. Sums use exactly the indicated number of terms and allow repetitions. The number $`S_T(h)`$ is the least bound on the orders after all but finitely many singleton deletions, valid for every basis of order at most $`h`$.
 
-**Uniform theorem.** For $`h\ge8`$ and $`k=\lfloor\sqrt{h/2}\rfloor`$,
+**Uniform theorem.** For $`h\ge8`$ and $`k`$ the least integer at least two with $`h-k\le (k+1)2^{k-1}`$,
 
 ```math
-2h-2k-\lceil h/k\rceil+2\ \le\ S_T(h)\ \le\ 2h-1.
+2h-3k\ \le\ S_T(h)\ \le\ 2h-1.
 ```
 
-The [proof of the uniform theorem](uniform.md) handles small dilates by a vector space construction. It bounds the number of omissions in translates of short sumsets and uses that bound to choose which marks a representation must contain. The non-group case uses the classification of translatable semigroups and the [earlier one-sided theorem](https://github.com/1337isnot1337/solved-conjectures/issues/1597). The published upper bound $`2h`$ already gives the asserted asymptotic together with the new lower bound.
+In particular, the error from $`2h`$ is at most logarithmic, since $`k\le\lceil\log_2 h\rceil`$. The [proof of the uniform theorem](uniform.md) handles small dilates by a vector space construction. It bounds the number of omissions in translates of short sumsets and uses that bound to choose which marks a representation must contain. The non-group case uses the classification of translatable semigroups and the [earlier one-sided theorem](https://github.com/1337isnot1337/solved-conjectures/issues/1597). The published upper bound $`2h`$ already gives the asserted asymptotic together with the new lower bound.
 
 **Exact theorem.** Let $`G`$ be an infinite abelian group. Suppose $`G`$ has exponent two or that $`|\{dg:g\in G\}|=|G|`$ for every positive integer $`d`$. Then
 
