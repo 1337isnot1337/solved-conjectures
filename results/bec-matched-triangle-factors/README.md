@@ -35,3 +35,5 @@ The [connected-clique extension](PREBOOKED-CONNECTED-CLIQUES.md) allows edges be
 The [unmarked-interface extension](PREBOOKED-UNMARKED-INTERFACES.md) permits edges with neither endpoint marked and preserves the light row bounds after conditioning on packing those interfaces.
 
 The [growing-degree variant](PREBOOKED-GROWING-UNMARKED-DEGREE.md) permits unbounded unmarked external degree by conditioning the layout of whole filler pools before their internal permutations.
+
+The [dense-interface variant](PREBOOKED-QUADRATIC-INTERFACES.md) permits quadratically many unmarked edges in a booked-clique interface by pruning a small number of red candidate fillers.
