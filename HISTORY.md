@@ -1,8 +1,8 @@
 # History
 
-## 11 December 2026 — Two-sided stability below the logarithm
+## 12 December 2026 — Two-sided stability below the logarithm
 
-For each fixed $`0\lt\alpha\lt1/2`$, [one additive basis](results/ruzsa-slow-bases/) has between positive constant multiples of $`\log n/(\log\log n)^\alpha`$ ordered representations of every sufficiently large integer. This answers the qualitative question in Ruzsa’s Problem 2.8. His example with exponent one remains open. [Proof and checks](results/ruzsa-slow-bases/audit.md)
+For each fixed $`0\lt\alpha\lt1`$, [one additive basis](results/ruzsa-slow-bases/) has between positive constant multiples of $`\log n/(\log\log n)^\alpha`$ ordered representations of every sufficiently large integer. This answers the qualitative question in Ruzsa’s Problem 2.8. His example with exponent one remains open. [Proof and checks](results/ruzsa-slow-bases/audit.md)
 
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
