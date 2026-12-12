@@ -1,0 +1,16 @@
+import json,pathlib,re,html
+from html.parser import HTMLParser
+P=pathlib.Path;rows={}
+for k in ['se0','se1','se2']:
+ for r in json.load(open(k))['data']:
+  a=r['citingPaper'];rows[a['title']]=a.get('abstract') or ''
+print('Semantic',len(rows),sum(map(bool,rows.values())))
+for i,(k,v)in enumerate(sorted(rows.items())):
+ if v:
+  cut=lambda s:' '.join(s.split())[:175]
+  print(i+1,cut(v), ' | '.join([t for t in re.split('[.] ',v) if re.search('conject|supremum|tail.equival|counter.?exam|conjectur',t,re.I)])[:220])
+class Reader(HTMLParser):
+ def handle_data(self,d):
+  if re.search(r'exponential|conject|Rivero\W.?s conjecture',d,re.I) and len(d)<900:self.data.append(d)
+for k in ['victor','jonas']:
+ r=Reader();r.data=[];r.feed(open(k).read());print(k);print('\n'.join(' '.join(t.split())[:105] for t in r.data if t.strip()))

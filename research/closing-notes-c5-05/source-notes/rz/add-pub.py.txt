@@ -1,0 +1,43 @@
+from pathlib import Path
+import os
+root=Path("betr-pub")
+dst=root/'results/erdos-124-powers'
+src=Path("work/research/erdos-ruzsa-density")
+def replace(p,a,b):
+ s=p.read_text()
+ assert s.count(a)==1, (p,a[:25],s.count(a))
+ p.write_text(s.replace(a,b))
+def after(p,a,b):
+ s=p.read_text()
+ lines=s.splitlines()
+ matches=[l for l in lines if a in l]
+ assert len(matches)==1,(p,a,len(matches))
+ x=matches[0]
+ replace(p,x,x+b)
+for inp,out in [('README.md','quadratic-growth.md'),('product.md','product.md'),('checks.md','quadratic-checks.md')]:
+ s=(src/inp).read_text()
+ s=s.replace('](README.md','](quadratic-growth.md').replace('](checks.md)','](quadratic-checks.md)').replace('](../erdos-124/cutoff/prefix-density.md)','](prefix-density.md)')
+ s=s.replace('Research for [#1813]', 'Supplement to the [finite-prefix lemma](prefix-density.md), [issue 1813]')
+ (dst/out).write_text(s)
+replace(dst/'prefix-density.md','We make no claim here about the unrestricted infinite-set question.', '''The [quadratic growth criterion](quadratic-growth.md) treats further
+sequences beyond part 3, including examples with unbounded jumps.
+The unrestricted question remains open.''')
+replace(dst/'README.md','## How the argument works','''## Density for general sequences
+
+In 1989 Erdős asked whether bounded gaps alone imply that the subset sums
+of an increasing sequence have a natural density. The
+[quadratic criterion](quadratic-growth.md) gives a positive answer if the
+square of each new term is eventually at most three times the sum of the
+earlier squares plus a fixed constant. This includes Ruzsa’s doubling
+theorem and allows unbounded jumps. Under the separate bounded-gap
+assumption, a [product estimate](product.md) permits the coefficient
+to increase by $`O(1/\\log n)`$. The general question remains open.
+[Sources and checks](quadratic-checks.md).
+
+## How the argument works''')
+after(root/'README.md','](results/erdos-124-powers/). At every fixed',' A [quadratic growth condition](results/erdos-124-powers/quadratic-growth.md) also gives a density limit for general subset sums.')
+after(root/'CONTENTS.md','**Burr–Erdős–Graham–Li conjecture on powers.**',' A [supplement on general sequences](results/erdos-124-powers/quadratic-growth.md) proves natural density for a class with unbounded jumps, extending Ruzsa’s doubling theorem. The unrestricted bounded-gap question remains open.')
+after(root/'HISTORY.md','For [Erdős 124](results/erdos-124-powers/)', '''\n\nThe same prefix lemma gives a [quadratic growth criterion](results/erdos-124-powers/quadratic-growth.md) for Erdős’s 1989 question about the density of subset sums. A [product estimate](results/erdos-124-powers/product.md) admits a logarithmic relaxation under bounded overshoot. Both statements are partial results on that question.''')
+replace(root/'docs/lean-status.md','written partial results with a finite check of the comparison paths. |','written partial results with a finite check of the comparison paths. The [general density criterion](../results/erdos-124-powers/quadratic-growth.md) is a written supplement. |')
+after(root/'docs/verification.md','Run `python3 results/erdos-124-powers/check_paths.py`','''\n\nFor the [general density supplement](../results/erdos-124-powers/quadratic-growth.md), see the [witness and packing checks](../results/erdos-124-powers/quadratic-checks.md) and [product estimate](../results/erdos-124-powers/product.md). They use the same finite-prefix lemma and require no computation.''')
+after(dst/'quadratic-checks.md','temporary owner exception. No Lean verification or external refereeing.', '''\n\nCinna Davis and GPT-6.3 Astra, 12 December 2026. The [research theorem](https://github.com/1337isnot1337/solved-conjectures/commit/cf5fc740f54d7f51154016cd011131b3f0be2895) and the [product argument](https://github.com/1337isnot1337/solved-conjectures/commit/b2fe587fcae43adde7ec8a0b7cce57ab4b9d9e04) are separate from the two power theorems above. In the product argument the bound on overshoot is assumed throughout. It controls the stopping index where the mass first doubles. The initial intervals are counted before discarding translates starting beyond the future mass.''')

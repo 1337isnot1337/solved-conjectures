@@ -1,0 +1,20 @@
+import prior,pathlib,concurrent.futures,json
+from urllib.parse import quote
+d=prior.d=pathlib.Path('hf')
+u={'erdos':'https://users.renyi.hu/~p_erdos/1977-27.pdf','tang':'https://arxiv.org/pdf/2603.09939','tang-abs':'https://arxiv.org/abs/2603.09939',
+'ep':'https://www.erdosproblems.com/423','ef':'https://www.erdosproblems.com/forum/thread/423','eg':'https://erdosproblems.ai/wiki/problems/integer_sequences/E0423',
+'œ':'https://oeis.org/A005243/internal','oed':'https://oeis.org/history?seq=A005243',
+'form':'https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/423.lean',
+'day':'https://www.erdosproblemaday.com/report/423','ulam':'https://www.ulam.ai/research/erdos423.pdf','ai':'https://raw.githubusercontent.com/openai/math/main/CONTENTS.md',
+'koch':'https://api.datacite.org/dois/10.5281/zenodo.24694639',
+'se':'https://api.semanticscholar.org/graph/v1/paper/arXiv:2603.09939/citations?fields=title,publicationDate,url&limit=100',
+'oa':'https://api.openalex.org/works/https://doi.org/10.48550/arXiv.2603.09939',
+'cross':'https://api.crossref.org/works?query.title=Hofstadter%20consecutive-sum%20density&rows=30',
+'arxiv':'https://export.arxiv.org/api/query?search_query=all:%22consecutive-sum%22+AND+all:Hofstadter&max_results=50'}
+for j,s in enumerate(['"Hofstadter" AND "consecutive"','"Hofstader" AND "density"','"A005243"','"Erdős 423"','"Erdos 423"','"Erdős Problem 423"','"Consecutive" AND "prefix sums" AND "Erdos"','creators.name:Tang AND "Hofstadter"','"2603.09939"']):
+ u['dc'+str(j)]='https://api.datacite.org/dois?query='+quote(s)+'&page%5Bsize%5D=100&sort=-created'
+for j,s in enumerate(['Hofstadter','A005243','Erdős 423','consecutive sum','423']):
+ u['pal'+str(j)]='https://data.palomar-registry.org/api/v1/results?q='+quote(s)
+ u['hex'+str(j)]='https://hexagonmath.org/api/v1/works?q='+quote(s)+'&per_page=100'
+(d/'urls.json').write_text(json.dumps(u,indent=1))
+with concurrent.futures.ThreadPoolExecutor(4) as p:list(p.map(prior.fetch,u.items()))

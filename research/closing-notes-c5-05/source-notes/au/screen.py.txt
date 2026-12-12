@@ -1,0 +1,29 @@
+import prior,pathlib,concurrent.futures,json
+from urllib.parse import quote
+d=prior.d=pathlib.Path('au')
+u={
+'ori':'https://arxiv.org/pdf/math/0702186v2','abstract':'https://arxiv.org/abs/math/0702186',
+'journal':'https://doi.org/10.1016/j.laa.2007.08.007',
+'md':'https://mathdb.com/p/414283/audenaert-s-conjecture-on-clarkson-mccarthy-inequalities',
+'ai':'https://raw.githubusercontent.com/openai/math/main/CONTENTS.md',
+'mx':'https://raw.githubusercontent.com/mxym/math/main/research/two-row-trace-norm-compression/README.md',
+'tr':'https://raw.githubusercontent.com/the-omega-institute/trureturing/main/Library/QuantumStates/audenaert2008normcompression.md',
+'mi':'https://raw.githubusercontent.com/ajt60gaibb/OpenProblemsInNLA/main/matrix-inequalities-and-norms/MI-01/problem.tex',
+'wp':'https://raw.githubusercontent.com/pxwu24/additivity-of-classical-communication/main/README.md',
+'author':'https://www.royalholloway.ac.uk/research-and-education/departments-and-schools/mathematics/about-us/our-staff/koenraad-audenaert/',
+'cross':'https://api.crossref.org/works?query.title=norm%20compression%20Schatten%20Audenaert%20block%20inequality&rows=60',
+'arxiv':'https://export.arxiv.org/api/query?search_query=all:%22norm%20compression%22+AND+all:%22block%22&max_results=70'}
+for k,t in {'z1':'2410.21961','z2':'2611.00459','h':'2310.03227','wu':'2610.40585','tang':'2609.28592','ct':'2608.15558','ct2':'2608.18112'}.items():
+ u[k]='https://arxiv.org/pdf/'+t
+ u['abs'+k]='https://arxiv.org/abs/'+t
+for i,doi in enumerate(['10.1016/j.laa.2007.08.007','10.48550/arXiv.math/0702186','10.48550/arXiv.2410.21961','10.48550/arXiv.2611.00459']):
+ u['cr'+str(i)]='https://api.crossref.org/works/'+doi
+ u['oa'+str(i)]='https://api.openalex.org/works/https://doi.org/'+doi
+ u['se'+str(i)]='https://api.semanticscholar.org/graph/v1/paper/'+('arXiv:'+doi.split('arXiv.')[-1] if i else 'DOI:'+doi)+'/citations?fields=title,publicationDate,externalIds,abstract&limit=1000'
+for j,s in enumerate(['"Audenaert" AND "compression"','"Schatten" AND "norm compression"','"0702186"','"414283" AND "Schatten"','"j.laa.2007.08.007"','"Audenaert" AND "conjecture"','"Clarkson" AND "Audenaert"','"block matrices" AND "compression"','"norm compression" AND "two"','"norm compression" AND "Hanner"']):
+ u['dc'+str(j)]='https://api.datacite.org/dois?query='+quote(s)+'&page%5Bsize%5D=100&sort=-created'
+for j,s in enumerate(['Audenaert','norm compression','0702186','414283','Schatten']):
+ u['pal'+str(j)]='https://data.palomar-registry.org/api/v1/results?q='+quote(s)
+ u['hex'+str(j)]='https://hexagonmath.org/api/v1/works?q='+quote(s)+'&per_page=100'
+(d/'urls.json').write_text(json.dumps(u,indent=1))
+with concurrent.futures.ThreadPoolExecutor(3) as p:list(p.map(prior.fetch,u.items()))

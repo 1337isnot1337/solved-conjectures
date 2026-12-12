@@ -1,0 +1,34 @@
+from pathlib import Path
+import subprocess
+def replace(file,old,new):
+    file=Path(file)
+    text=file.read_text()
+    assert text.count(old)==1,(file,old)
+    file.write_text(text.replace(old,new))
+d=Path("results/multicolor-steiner-sail")
+oid='cbf1eafd6c16c58ded203749fac65383d9ef2169'
+p='research/multicolor-steiner-sail'
+for name in ['check_mixed.py','mixed-fields.md']:
+    (d/name).write_bytes(subprocess.check_output(['git','show',oid+':'+p+'/'+name]))
+proof=d/'mixed-fields.md'
+replace(proof,'[Matching criterion](matchings.md)','[Author audit](MIXED-AUDIT.md)')
+replace(proof,'[admissible matchings](matchings.md)','[admissible matchings](https://github.com/1337isnot1337/solved-conjectures/blob/'+oid+'/'+p+'/matchings.md)')
+replace(proof,'../../results/steiner-triple-system-sail/', '../steiner-triple-system-sail/')
+replace(proof,'For every sufficiently large $N$', 'A sail consists of a transversal block and the three blocks joining its points to a common outside center. For every sufficiently large $N$')
+replace(d/'README.md','## Proofs','''For every sufficiently large admissible order, some system admits a 45-coloring in which every monochromatic sail meets a small set in at least three points. The fraction of points in that set tends to zero faster than any fixed inverse power of the logarithm of the order. Thus the general multicolor problem cannot be settled by proving a linear packing for all hosts.
+
+## Proofs''')
+replace(d/'README.md','- [Independence bounds and deterministic packings](PROOF.md)','- [Independence bounds and deterministic packings](PROOF.md)\n- [Small sets meeting every monochromatic sail](mixed-fields.md) · [Author audit](MIXED-AUDIT.md) · [Finite checks](check_mixed.py)')
+replace(d/'README.md','and [the specific proof in this repository](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/multicolor-steiner-sail/random-systems.md).','and the specific source you use, such as the [random-host proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/multicolor-steiner-sail/random-systems.md) or the [45-color construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/multicolor-steiner-sail/mixed-fields.md).')
+old='For every fixed number of colors, almost every Steiner triple system has a positive density of monochromatic sails in every vertex subset of fixed positive density, simultaneously for all block colorings.'
+replace('README.md',old,old+' For every sufficiently large admissible order, some system has a 45-coloring in which every family of disjoint monochromatic sails has sublinear size.')
+replace('CONTENTS.md',old+' [Proof](results/multicolor-steiner-sail/random-systems.md)',old+' At every sufficiently large admissible order there are also systems with a 45-coloring in which every monochromatic sail meets a set of vanishing relative size in at least three points. The single-sail question remains open. [Typical hosts](results/multicolor-steiner-sail/random-systems.md) · [Exceptional hosts](results/multicolor-steiner-sail/mixed-fields.md) · [Audit](results/multicolor-steiner-sail/MIXED-AUDIT.md)')
+replace('HISTORY.md','# History\n','# History\n\n## 12 December 2026 — Disjoint monochromatic sails\n\nThe [45-color construction](results/multicolor-steiner-sail/mixed-fields.md) gives a Steiner triple system at every sufficiently large admissible order in which a small set meets every monochromatic sail in at least three points. A linear packing cannot hold uniformly over hosts for every fixed palette. [The general existence question](https://github.com/1337isnot1337/solved-conjectures/issues/852) stays open.\n')
+replace('docs/lean-status.md','identifies the five executable checks.', 'identifies the six executable checks. The [45-color sail construction](../results/multicolor-steiner-sail/mixed-fields.md) has a written proof and finite cross-checks with no Lean formalization.')
+replace('docs/verification.md','The following checkers reproduce finite parts of five arguments.','The following checkers reproduce finite parts of six arguments.')
+row=next(line for line in Path('docs/verification.md').read_text().splitlines() if 'gyarfas-nearly-bipartite/check_grid.py' in line)
+replace('docs/verification.md',row,row+'\n| [Multicolor Steiner sails](../results/multicolor-steiner-sail/mixed-fields.md) | `python3 results/multicolor-steiner-sail/check_mixed.py` | Cell labels, interpolation, matching admissibility on small spaces and all 29,161 translated pairs for the separating forms |')
+wf='.github/workflows/verify.yml'
+replace(wf,'Check finite cases for five open-problem results','Check finite cases for six open-problem results')
+line='          python3 results/gyarfas-nearly-bipartite/check_grid.py'
+replace(wf,line,line+'\n          python3 results/multicolor-steiner-sail/check_mixed.py')

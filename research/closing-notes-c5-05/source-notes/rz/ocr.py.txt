@@ -1,0 +1,10 @@
+from pypdf import PdfReader
+from pathlib import Path
+import subprocess,os
+text=[]
+for i,p in enumerate(PdfReader('ruzsa.pdf').pages):
+ for k,image in enumerate(p.images):
+  name=str(i)+str(k)+'-'+image.name.replace('/','-')
+  Path(name).write_bytes(image.data)
+  text.append(subprocess.check_output(['tesseract',name,'stdout'],env=dict(os.environ,OMP_THREAD_LIMIT='1')).decode())
+Path("ruzsa-ocr").write_text('\n'.join(text))

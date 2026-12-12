@@ -1,0 +1,10 @@
+import prior,concurrent.futures,pathlib
+from urllib.parse import quote
+d=prior.d=pathlib.Path('ri/uni')
+u={'first':'https://arxiv.org/pdf/1510.01809v1','openai':'https://raw.githubusercontent.com/openai/math/main/CONTENTS.md','article':'https://doi.org/10.1016/j.spa.2023.06.004','google':'https://sites.google.com/view/victor-rivero/research','author':'https://jonasarista.wordpress.com/research-publications/','sem':'https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.spa.2023.06.004/citations?fields=title,externalIds,publicationDate,abstract&limit=1000','oa':'https://api.openalex.org/works?filter=cites:W2216213908&per_page=100','arx':'https://export.arxiv.org/api/query?search_query=all:%22exponential+functional%22+AND+all:%22uniqueness%22&max_results=50'}
+for i,s in enumerate(['"Arista" AND "Rivero"','"exponential functionals" AND "integral equation"','"exponential functional" AND "renewal measure"','"exponential functional" AND "uniqueness"','"Levy" AND "renewal" AND "density"','"10.1016/j.spa.2023.06.004"','creators.name:Arista AND "renewal"','"1510.01809"']):
+ u['dc'+str(i)]='https://api.datacite.org/dois?query='+quote(s)+'&page%5Bsize%5D=100'
+for i,s in enumerate(['Arista','exponential functional','renewal measure','1510.01809']):
+ u['hex'+str(i)]='https://hexagonmath.org/api/v1/works?q='+quote(s)+'&per_page=100'
+ u['pal'+str(i)]='https://data.palomar-registry.org/api/v1/results?q='+quote(s)
+with concurrent.futures.ThreadPoolExecutor(3) as p:list(p.map(prior.fetch,u.items()))

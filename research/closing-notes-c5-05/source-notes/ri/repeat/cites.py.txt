@@ -1,0 +1,8 @@
+import pathlib,requests,concurrent.futures,json,prior
+from urllib.parse import quote
+d=prior.d=pathlib.Path('ri/repeat')
+u={'victor':'https://sites.google.com/view/victor-rivero/research','jonas':'https://jonasarista.wordpress.com/research-publications/','se4':'https://api.semanticscholar.org/graph/v1/paper/arXiv:0905.2401/citations?fields=title,externalIds,publicationDate,abstract&limit=1000','ariv':'https://arxiv.org/abs/0905.2401','dc10':'https://api.datacite.org/dois?query=0905.2401&page%5Bsize%5D=100','art':'https://doi.org/10.1016/j.spa.2023.06.004'}
+for j,s in enumerate(['10.1214/12-AIHP477','10.1016/j.spa.2023.06.004','10.48550/arXiv.0905.2401']):
+ u['oa'+str(j+2)]='https://api.openalex.org/works/https://doi.org/'+s
+ if j<2:u['se'+str(j+2)]='https://api.semanticscholar.org/graph/v1/paper/DOI:'+s+'/citations?fields=title,externalIds,publicationDate,abstract&limit=1000'
+with concurrent.futures.ThreadPoolExecutor(4) as p:list(p.map(prior.fetch,u.items()))

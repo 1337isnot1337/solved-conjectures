@@ -1,0 +1,34 @@
+from pathlib import Path
+root=Path('results/audenaert-norm-compression')
+def edit(path,changes):
+ p=Path(path)
+ x=p.read_text()
+ for old,new in changes:
+  assert x.count(old)==1,(path,old)
+  x=x.replace(old,new)
+ p.write_text(x)
+for f in ['opposite.md','stieltjes.md','check_stieltjes.py','signed.md','completion.md','interval.md','interval-audit.md']:
+ p=Path('../work/research/audenaert-norm-compression/variational',f)
+ new=root/f
+ new.write_text(p.read_text().replace('](README.md)','](endpoint.md)'))
+ assert p.read_text()==new.read_text().replace('](endpoint.md)','](README.md)')
+edit(root/'README.md',[
+ ('It also handles several such columns with the sign pattern\nspecified there. For two columns the full lower and upper\ninequalities at conjugate exponents are equivalent.',r"""For two columns the full lower and upper inequalities at
+conjugate exponents are equivalent.
+
+For any number of columns the [max-min theorem](opposite.md)
+gives the lower comparison when at most one column of the
+gradient has both entries strictly positive. The
+[Stieltjes formula](stieltjes.md) gives a shorter proof of
+the interpolation inequalities and controls the subtraction
+of a norm power at the maximizing block."""),
+ ('- [Endpoint audit]', '- [Stieltjes density checks](check_stieltjes.py)\n- [Endpoint audit]'),
+ ('the third command.', 'the fourth command.'),
+ ('python3 check_entropy.py','python3 check_stieltjes.py\npython3 check_entropy.py')])
+edit('CONTENTS.md',[('with a negative scalar gradient entry.', 'with a negative scalar gradient entry. The [opposite-sign case](results/audenaert-norm-compression/opposite.md) extends the conclusion to arbitrary tables with at most one strictly positive gradient column.')])
+edit('HISTORY.md',[('proves two-column dual equivalence.', 'proves two-column dual equivalence. A [Stieltjes formula](results/audenaert-norm-compression/stieltjes.md) allows [opposite signed columns](results/audenaert-norm-compression/opposite.md).')])
+edit('docs/lean-status.md',[('through four thirds, signed comparisons and trace equality theorem','through four thirds, signed comparisons in arbitrary width and trace equality theorem')])
+edit('docs/verification.md',[('The third uses SymPy 1.14.0 for exact operator comparisons.', 'The third checks the Stieltjes density in the [opposite-sign proof](../results/audenaert-norm-compression/opposite.md). The fourth uses SymPy 1.14.0 for exact operator comparisons.')])
+for s in ['docs/verification.md','.github/workflows/verify.yml']:
+ line='python3 results/audenaert-norm-compression/check_entropy.py'
+ edit(s,[(line,line.replace('entropy','stieltjes')+'\n'+(' '*10 if s.endswith('yml') else '')+line)])

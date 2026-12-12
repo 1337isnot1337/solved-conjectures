@@ -1,0 +1,30 @@
+import prior,pathlib,concurrent.futures,json
+from urllib.parse import quote
+d=prior.d=pathlib.Path('tr')
+u={
+'simon':'https://arxiv.org/pdf/1207.6464',
+'author':'https://math.univ-lille1.fr/~simon/Beta-Gamma.pdf',
+'site':'https://math.univ-lille1.fr/~simon/',
+'site2':'https://math.univ-lille.fr/~simon/',
+'final':'https://doi.org/10.1556/SScMath.51.2014.4.1280',
+'sala':'https://arxiv.org/pdf/2606.31647',
+'salaabs':'https://arxiv.org/abs/2606.31647',
+'ism':'https://link.springer.com/article/10.1007/s00365-014-9262-2',
+'ismucf':'https://stars.library.ucf.edu/facultybib2010/6593/',
+'bar':'https://arxiv.org/pdf/1409.1075',
+'conv':'https://arxiv.org/pdf/2610.39023',
+'ai':'https://raw.githubusercontent.com/openai/math/main/CONTENTS.md',
+'se':'https://api.semanticscholar.org/graph/v1/paper/arXiv:1207.6464/citations?fields=title,publicationDate,url,abstract&limit=100',
+'se2':'https://api.semanticscholar.org/graph/v1/paper/DOI:10.1556/SScMath.51.2014.4.1280/citations?fields=title,publicationDate,url,abstract&limit=100',
+'oa':'https://api.openalex.org/works/https://doi.org/10.1556/SScMath.51.2014.4.1280',
+'oa2':'https://api.openalex.org/works/https://doi.org/10.48550/arXiv.1207.6464',
+'oa3':'https://api.openalex.org/works/https://doi.org/10.1007/s00365-014-9262-2',
+'cross':'https://api.crossref.org/works?query.title=Tricomi%20Wronskian%20monotonicity&rows=30',
+'arxiv':'https://export.arxiv.org/api/query?search_query=all:%22Tricomi%22+AND+all:determinant&max_results=50'}
+for j,s in enumerate(['"Tricomi" AND "Wronskian"','"Tricomi" AND "monotonicity"','"Tricomi" AND "determinants"','"1207.6464"','"Beta-Gamma" AND "Simon"','"Tricomi" AND "Hankel"','"SScMath.51.2014.4.1280"','creators.name:Simon AND "Tricomi"','creators.name:Simon AND "confluent"']):
+ u['dc'+str(j)]='https://api.datacite.org/dois?query='+quote(s)+'&page%5Bsize%5D=100&sort=-created'
+for j,s in enumerate(['Tricomi','Wronskian','Beta-Gamma','1207.6464']):
+ u['pal'+str(j)]='https://data.palomar-registry.org/api/v1/results?q='+quote(s)
+ u['hex'+str(j)]='https://hexagonmath.org/api/v1/works?q='+quote(s)+'&per_page=100'
+(d/'urls.json').write_text(json.dumps(u,indent=1))
+with concurrent.futures.ThreadPoolExecutor(4) as p:list(p.map(prior.fetch,u.items()))

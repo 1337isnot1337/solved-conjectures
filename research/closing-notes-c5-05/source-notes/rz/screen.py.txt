@@ -1,0 +1,31 @@
+import prior,pathlib,concurrent.futures,json
+from urllib.parse import quote
+d=prior.d=pathlib.Path('rz')
+u={
+ 'hhp':'https://ajc.maths.uq.edu.au/pdf/74/ajc_v74_p001.pdf',
+ '1995':'https://matwbn.icm.edu.pl/ksiazki/aa/aa69/aa6923.pdf',
+ 'locfin':'https://arxiv.org/pdf/2609.14630',
+ 'zannier':'https://www.sns.it/en/persona/umberto-zannier',
+ 'ruzsa':'https://www.renyi.hu/~ruzsa/',
+ 's2':'https://api.semanticscholar.org/graph/v1/paper/DOI:10.4064/aa-58-2-169-172/citations?fields=title,externalIds,publicationDate,abstract&limit=1000',
+ 'openalex':'https://api.openalex.org/works/https://doi.org/10.4064/aa-58-2-169-172',
+ 'oeis':'https://oeis.org/search?q='+quote('subset sums density')+'&fmt=json',
+ 'erindex':'https://www.erdosproblems.com/search?q=subset+sums',
+ 'erwiki':'https://erdosproblems.ai/wiki/library/additive_combinatorics',
+ 'erdata':'https://raw.githubusercontent.com/teorth/erdosproblems/main/data/erdosproblems.yaml',
+ 'ulam':'https://www.ulam.ai/research',
+ 'arxiv':'https://export.arxiv.org/api/query?search_query=all:%22density+of+subset+sums%22&max_results=80',
+ 'arxiv2':'https://export.arxiv.org/api/query?search_query=all:Zannier+AND+all:Ruzsa&max_results=40'}
+for j,s in enumerate(['"density of the set of sums"','"Zannier" AND "Ruzsa"','"density of subset sums"','"subset sums" AND "asymptotic density"','"Ruzsa" AND "subsequence sums"','"Hennecart" AND "Hegyvari" AND "Pach"','"subset sums" AND "bounded gaps"']):
+ u['dc'+str(j)]='https://api.datacite.org/dois?query='+quote(s)+'&page%5Bsize%5D=100&sort=-created'
+for i,s in enumerate(['density of the set of sums','Zannier Ruzsa','density of subset sums','subset sums','Hegyvári Hennecart Pach']):
+ u['pal'+str(i)]='https://data.palomar-registry.org/api/v1/results?q='+quote(s)
+ u['hex'+str(i)]='https://hexagonmath.org/api/v1/works?q='+quote(s)+'&per_page=100'
+def get(u):
+ with concurrent.futures.ThreadPoolExecutor(4) as p: list(p.map(prior.fetch,u.items()))
+(d/'urls.json').write_text(json.dumps(u,indent=1))
+get(u)
+try:
+ oid=json.loads((d/'openalex').read_text())['id'].split('/')[-1]
+ get({'oaciting':'https://api.openalex.org/works?filter=cites:'+oid+'&per_page=200'})
+except Exception as e:print('cites',str(e)[:80])

@@ -1,0 +1,68 @@
+from pathlib import Path
+import subprocess
+def apply(name,old,new):
+    f=Path(name)
+    s=f.read_text()
+    assert s.count(old)==1, (name,old,s.count(old))
+    f.write_text(s.replace(old,new))
+
+prefix='https://github.com/1337isnot1337/solved-conjectures/blob/'
+head='d9449940c7e8353c4bb0153dcf838e2f0f7b5427'
+source='research/erdos-tuza-rainbow-triangles'
+c6='research/erdos-pyber-tuza-rainbow-six-cycle'
+d=Path('docs/research-results/erdos-tuza-rainbow-triangles')
+def read(path):
+    return subprocess.check_output(['git','show',head+':'+path]).decode()
+for file in ['all-cayley.md','transitive-palettes.md','check_progression.py','progression-weights.json']:
+    s=read(source+'/'+file)
+    if file.endswith('.md'):
+        s=s.replace(source+'/',str(d)+'/').replace(c6+'/',str(d)+'/').replace('../erdos-pyber-tuza-rainbow-six-cycle/','')
+        if file=='all-cayley.md':
+            s=s.replace('[Issue 809]', '[Audit](audit-cayley.md) · [Issue 809]')
+    (d/file).write_text(s)
+for file in ['verify_five_palette_certificate.py','five_palette_certificate_C.py','FIVE-VERTEX-PALETTE-CERTIFICATE.md']:
+    s=read(c6+'/'+file)
+    if file.endswith('.md'):
+        s=s[:s.index('This rules out the')]+'See the\n[application to positive-density palettes](transitive-palettes.md#application-to-the-list-of-palettes).\n\n'+s[s.index('## Exact certificate'):]
+        s=s[:s.index('The argument concerns every balanced graphon')]+('This certificate and its verification code come from the [earlier palette analysis]('+prefix+'500cd6a5c34e7af2f1b82f67452b7e52480afe8c/'+c6+'/'+file+') under [#870](https://github.com/1337isnot1337/solved-conjectures/issues/870).\n')
+    (d/file).write_text(s)
+for file in ['palettes.py','four_vertex.py','four-vertex-weights.json']:
+    assert (d/file).read_text()==read(source+'/'+file)
+anchor='## Every partition of the palette into three classes occurs on a triangle'
+apply(d/'README.md',anchor,r'''## All Cayley colorings and solvable transitive actions
+
+Every balanced Cayley coloring has two disjoint triangles using all six colors. In fact there are $\Omega(n^6)$ such pairs as the order grows. The same conclusions hold for any transitive color-preserving action of a finite group of order coprime to six, and hence for solvable transitive actions. The proof uses a cut estimate for unions of colors and the colors seen from a sixth vertex along a five-point orbit segment. The unrestricted question remains open.
+
+[Theorem and proof](all-cayley.md) · [Positive-density transversals](transitive-palettes.md) · [Integer checker](check_progression.py) · [Scope, sources and audit](audit-cayley.md)
+
+'''+anchor)
+apply(d/'README.md','## The palettes that must actually occur','''The [five-vertex certificate](FIVE-VERTEX-PALETTE-CERTIFICATE.md) also excludes the second of these classes, by the same infinite product argument. The following classification records the earlier step before this exclusion.
+
+## The palettes that must actually occur''')
+apply(d/'README.md','realizes either nine or ten distinct palettes.', 'realizes either nine or ten distinct palettes by the enumeration alone. With the five-vertex exclusion above, only the ten-palette one-flip case survives.')
+apply('docs/research-results/README.md','The manuscript also treats symmetry conditions that guarantee positive density.', 'In the other direction, [all balanced Cayley colorings](erdos-tuza-rainbow-triangles/all-cayley.md) have positive density of rainbow pairs of disjoint triangles.')
+before='- [Stanley’s tree-isomorphism question]'
+apply('README.md',before,'- [Erdős–Tuza’s two-triangle problem]('+str(d)+'/README.md). Every balanced Cayley coloring has two disjoint triangles using all six colors. The number of pairs has positive density, also for solvable transitive actions. [Computer-assisted proof]('+str(d)+'/all-cayley.md). The general problem stays open.\n'+before)
+before='- **Erdős–Gyárfás (partial).**'
+apply('CONTENTS.md',before,'- **Erdős–Tuza’s two-triangle problem (partial).** Every balanced six-coloring admitting a transitive color-preserving group of order coprime to six contains two disjoint triangles using all six colors. There is a uniform positive density, covering all Cayley colorings and solvable transitive actions. [Proof]('+str(d)+'/all-cayley.md) · [Audit and exact checks]('+str(d)+'/audit-cayley.md). The arbitrary-coloring case remains open.\n'+before)
+before='## Tree reconstruction after long subdivisions'
+apply('docs/lean-status.md',before,'''## Erdős–Tuza’s two-triangle problem
+
+[Positive density for Cayley colorings](research-results/erdos-tuza-rainbow-triangles/all-cayley.md) has a computer-assisted written proof with [integer checks](verification.md#erdős–tuzas-two-triangle-problem). No Lean verification. The full problem remains open.
+
+'''+before)
+commands='\n'.join('python3 '+str(d)+'/'+s+'.py' for s in ['palettes','four_vertex','verify_five_palette_certificate','check_progression'])
+apply('docs/verification.md',before,'''## Erdős–Tuza's two-triangle problem
+
+The [Cayley density theorem](research-results/erdos-tuza-rainbow-triangles/all-cayley.md) uses four checks with the Python standard library. Keep assertions enabled.
+
+```sh
+'''+commands+'''
+```
+
+They classify 1,024 palette families, bound the four- and five-vertex integer scores and verify a lower bound of 16 on 90,798 orbit extensions. [Audit](research-results/erdos-tuza-rainbow-triangles/audit-cayley.md)
+
+'''+before)
+before='      - name: Check Stanley subdivision and repeated-branch reconstruction'
+apply('.github/workflows/verify.yml',before,'      - name: Verify the rainbow two-triangle theorem for Cayley colorings\n        run: |\n          '+commands.replace('\n','\n          ')+'\n'+before)
+apply('HISTORY.md','# History\n','# History\n\n## 12 December 2026 — Rainbow pairs of disjoint triangles\n\nThe [Erdős–Tuza partial result]('+str(d)+'/all-cayley.md) now gives positive density for every balanced Cayley coloring and for solvable transitive color-preserving actions. [Erdős 811](https://www.erdosproblems.com/811) remains open.\n')

@@ -1,0 +1,14 @@
+import prior,concurrent.futures,pathlib,json
+from urllib.parse import quote
+prior.d=pathlib.Path("tuza")
+u={'orig':'https://doi.org/10.1016/S0167-5060(08)70377-7','old':'https://arxiv.org/pdf/2303.15476','problem':'https://www.erdosproblems.com/811','forum':'https://www.erdosproblems.com/forum/thread/811','ulam':'https://www.ulam.ai/research/erdos811.pdf','epi':'https://www.erdosproblemaday.com/report/811','tuza':'https://www.renyi.hu/~tuza/','erdos':'https://www.renyi.hu/~p_erdos/1993.html','cref':'https://api.crossref.org/works?query.title=balanced%20rainbow%20Erdos%20Tuza&rows=60','ss':'https://api.semanticscholar.org/graph/v1/paper/arXiv:2303.15476/citations?fields=title,externalIds,publicationDate,abstract&limit=1000','alex':'https://api.openalex.org/works?search=rainbow+Erdos+Tuza&per_page=100','arxiv':'https://export.arxiv.org/api/query?search_query=all:%22completely+balanced%22+AND+all:%22rainbow%22&max_results=45','formal':'https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/811.lean'}
+for name,no in [('w6',24894621),('li',24912213),('fra',24987536)]:
+ u[name]='https://zenodo.org/records/'+str(no)
+ u[name+'doi']='https://api.datacite.org/dois/10.5281/zenodo.'+str(no)
+for i,term in enumerate(['"rainbow" AND "completely balanced"','"rainbow" AND "disjoint triangles"','"rainbow" AND "2K3"','"rainbow" AND "Tuza"','"Erdos 811"','"Erdős Problem #811"','creators.name:Tuza AND rainbow','"rainbow" AND "balanced" AND "triangle"','"rainbow" AND "balanced" AND "2K_3"']):
+ u['dc'+str(i)]='https://api.datacite.org/dois?query='+quote(term)+'&page%5Bsize%5D=50'
+for i,t in enumerate(['rainbow','completely balanced','Erdos 811','Tuza']):
+ u['hex'+str(i)]='https://hexagonmath.org/api/v1/works?q='+quote(t)+'&per_page=100'
+ u['pal'+str(i)]='https://data.palomar-registry.org/api/v1/results?q='+quote(t)
+(prior.d/'urls.json').write_text(json.dumps(u,indent=2))
+with concurrent.futures.ThreadPoolExecutor(5) as pool:list(pool.map(prior.fetch,u.items()))

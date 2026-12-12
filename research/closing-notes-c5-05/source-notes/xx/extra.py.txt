@@ -1,0 +1,13 @@
+import prior,json,concurrent.futures,pathlib
+from urllib.parse import quote
+d=prior.d=pathlib.Path('xx/extra');d.mkdir(exist_ok=True)
+u={'tree':'https://arxiv.org/pdf/2601.02547','dual':'https://arxiv.org/pdf/2304.08399','pol':'https://arxiv.org/pdf/1902.03719','hexai':'https://raw.githubusercontent.com/openai/math/main/CONTENTS.md','morph':'https://arxiv.org/pdf/1906.00481','pm':'https://arxiv.org/pdf/2611.35499','mi':'https://arxiv.org/pdf/2608.23262','miabs':'https://arxiv.org/abs/2608.23262','xie':'https://arxiv.org/abs/2408.09152'}
+for j,s in enumerate(['"matroid parity" AND "concavity"','"matroid quotient" AND "log-concavity"','"log-concavity" AND "dependence polynomials"','"2-matroids" AND "log-concavity"','"2608.23262"','"2408.09152"','"matroid matching" AND "log-concave"','"elementary quotient" AND "Lorentzian"','"ultra log-concavity" AND "matroid"','"2-matroid" AND "augmentation"','"matroid perspective" AND "Lorentzian"']):
+ u['dc'+str(j)]='https://api.datacite.org/dois?query='+quote(s)+'&page%5Bsize%5D=100&sort=-created'
+for j,s in enumerate(['matroid parity','matroid quotient','matroid log concavity','Xie Xu','2408.09152','2608.23262','2-matroid']):
+ u['pal'+str(j)]='https://data.palomar-registry.org/api/v1/results?q='+quote(s)
+ u['hex'+str(j)]='https://hexagonmath.org/api/v1/works?q='+quote(s)+'&per_page=100'
+ u['cr'+str(j)]='https://api.crossref.org/works?query.title='+quote(s)+'&rows=35'
+ u['oa'+str(j)]='https://api.openalex.org/works?search='+quote(s)+'&per_page=70'
+(d/'urls.json').write_text(json.dumps(u,indent=1))
+with concurrent.futures.ThreadPoolExecutor(4)as p:list(p.map(prior.fetch,u.items()))

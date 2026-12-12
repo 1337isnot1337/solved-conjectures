@@ -1,0 +1,38 @@
+from pathlib import Path
+root=Path('results/audenaert-norm-compression')
+def edit(path,changes):
+ p=Path(path)
+ x=p.read_text()
+ for old,new in changes:
+  assert x.count(old)==1,(path,old)
+  x=x.replace(old,new)
+ p.write_text(x)
+for f in ['signed.md','majorant.md','mixed.md','check_mixed.py','completion.md','interval.md','interval-audit.md']:
+ p=Path('../work/research/audenaert-norm-compression/variational',f)
+ new=root/f
+ new.write_text(p.read_text().replace('](README.md)','](endpoint.md)'))
+ assert p.read_text()==new.read_text().replace('](endpoint.md)','](README.md)')
+edit(root/'README.md',[
+ ('minimum at dual exponents at least four. The proof uses a\n[positive kernel comparison](kernels.md) to control simultaneous\nvariations on the two sides of a matrix.',r"""minimum for **every** $`q\ge2`$. It controls simultaneous variations
+on the two sides of a matrix by [interpolation](kernels.md) for
+$`q\ge4`$ and a [double boundary integral](mixed.md) and
+[pointwise bound](majorant.md) below four.
+
+## Signed comparisons through two
+
+For two block columns the [signed theorem](signed.md) proves the
+lower comparison for every $`1<p<2`$ whenever the gradient of
+$`\|C_p(T)\|_p^p/p`$ in the scalar table has a negative entry.
+It also handles several such columns with the sign pattern
+specified there. For two columns the full lower and upper
+inequalities at conjugate exponents are equivalent."""),
+ ('- [Endpoint audit]', '- [Mixed-kernel and double boundary checks](check_mixed.py)\n- [Endpoint audit]'),
+ ('the second command.', 'the third command.'),
+ ('python3 check_entropy.py','python3 check_mixed.py\npython3 check_entropy.py')])
+edit('CONTENTS.md',[('handles the signed case.', 'holds at every dual exponent at least two. It proves the [signed comparison](results/audenaert-norm-compression/signed.md) through two, including every two-column table with a negative scalar gradient entry.')])
+edit('HISTORY.md',[('of a penalized corner minimum.', 'of a penalized corner minimum. The [signed extension](results/audenaert-norm-compression/signed.md) treats negative scalar gradients for two columns and proves two-column dual equivalence.')])
+edit('docs/lean-status.md',[('through four thirds and trace equality theorem','through four thirds, signed comparisons and trace equality theorem')])
+edit('docs/verification.md',[('The first check uses rational interpolation and the standard library. The second uses SymPy 1.14.0 for exact operator comparisons. Both are finite diagnostics of the written proofs.', 'The first two checks use rational interpolation and double boundary differences for the [signed theorem](../results/audenaert-norm-compression/signed.md) and its interpolation lemmas. The third uses SymPy 1.14.0 for exact operator comparisons. All are finite diagnostics of the written proofs.')])
+for s in ['docs/verification.md','.github/workflows/verify.yml']:
+ line='python3 results/audenaert-norm-compression/check_entropy.py'
+ edit(s,[(line,line.replace('entropy','mixed')+'\n'+(' '*10 if s.endswith('yml') else '')+line)])

@@ -1,0 +1,29 @@
+import prior,pathlib,concurrent.futures,json
+from urllib.parse import quote
+d=prior.d=pathlib.Path('xx')
+u={'x1':'https://arxiv.org/pdf/2408.09152v1','x2':'https://arxiv.org/pdf/2408.09152v2','xx':'https://arxiv.org/abs/2408.09152','final':'https://doi.org/10.37236/13310',
+'mi':'https://arxiv.org/pdf/2608.23262','ip':'https://raw.githubusercontent.com/ipitchford/dependence-ultra-log-concavity/main/README.md',
+'front':'https://raw.githubusercontent.com/ipitchford/dependence-ultra-log-concavity/main/supplement/frontier_note.md',
+'rank':'https://raw.githubusercontent.com/ipitchford/dependence-ultra-log-concavity/main/supplement/rank_four_reduction.md',
+'rankp':'https://raw.githubusercontent.com/ipitchford/dependence-ultra-log-concavity/main/supplement/rank_four_analytic_proof.md',
+'ipsite':'https://www.evidencepress.org/releases/dependence-ultra-log-concavity/',
+'crab':'https://crabresearch.com/research/augmentation-gap-log-concavity?lang=en',
+'ai':'https://raw.githubusercontent.com/openai/math/main/CONTENTS.md',
+'cross':'https://api.crossref.org/works?query.title=ultra%20log-concavity%20of%20dependence%20polynomials&rows=15',
+'arxiv':'https://export.arxiv.org/api/query?search_query=all:%222-matroid%22+AND+all:concavity&max_results=50'}
+for j,s in enumerate(['"2-matroids" AND "concavity"','"2-matroid" AND "augmentation"','"ultra log-concavity" AND "Xie"','"2408.09152"','"ultra log-concavity" AND "matroid"','"10.37236/13310"','"Xie" AND "dependence polynomials"','"Mason" AND "2-matroid"','"augmentation gap" AND "concavity"','creators.name:Xie AND "dependence polynomials"']):
+ u['dc'+str(j)]='https://api.datacite.org/dois?query='+quote(s)+'&page%5Bsize%5D=100&sort=-created'
+for j,s in enumerate(['2-matroid','ultra log-concavity','2408.09152','dependence polynomials','augmentation gap']):
+ u['pal'+str(j)]='https://data.palomar-registry.org/api/v1/results?q='+quote(s)
+ u['hex'+str(j)]='https://hexagonmath.org/api/v1/works?q='+quote(s)+'&per_page=100'
+for j,s in enumerate(['10.37236/13310','10.48550/arXiv.2408.09152','10.48550/arXiv.2608.23262']):
+ u['oa'+str(j)]='https://api.openalex.org/works/https://doi.org/'+s
+ q=['DOI:10.37236/13310','arXiv:2408.09152','arXiv:2608.23262'][j]
+ u['se'+str(j)]='https://api.semanticscholar.org/graph/v1/paper/'+q+'/citations?fields=title,externalIds,publicationDate,abstract&limit=1000'
+(d/'urls.json').write_text(json.dumps(u,indent=1))
+with concurrent.futures.ThreadPoolExecutor(4) as p:list(p.map(prior.fetch,u.items()))
+for j in range(3):
+ try:
+  w=json.load(open(d/('oa'+str(j))))['id'].split('/')[-1]
+  prior.fetch(('cit'+str(j),'https://api.openalex.org/works?filter=cites:'+w+'&per_page=200'))
+ except Exception as e:print(e)

@@ -1,0 +1,94 @@
+import re,sys,json,shutil,subprocess
+from pathlib import Path
+sys.path.insert(0, str(Path('scripts').resolve()))
+from check_readme_verification import parse_results,cells,PROBLEM
+slug='arista-rivero-uniqueness'
+title="Arista–Rivero's uniqueness conjecture"
+target=Path('results',slug)
+assert not target.exists()
+base=subprocess.check_output(['git','rev-parse','HEAD']).decode().strip()
+assert base==subprocess.check_output(['git','rev-parse','origin/main']).decode().strip()
+print('Based on',base)
+p=Path('README.md')
+readme=p.read_text()
+entries=parse_results(readme)
+assert all(s!=slug for _,s,_ in entries)
+prefix,section=readme.split('\n## Results\n',1)
+table=section.lstrip('\n').split('\n\n')[0]
+lines=table.splitlines()
+raw=[cells(s) for s in lines[2:]]
+old=[r[k:k+2] for k in [0,2] for r in raw if r[k]]
+assert len(old)==len(entries)
+i=next(k for k,e in enumerate(entries) if e[1]=='feldheim-weighted-tail')+1
+assert entries[i][1]=='erdos-361'
+rank=entries[i][0]
+assert rank==entries[i-1][0]
+pairs=[]
+for j,(cell,status) in enumerate(old):
+ if j==i:
+  pairs.append([f'**{rank}.** [{title}](results/{slug}/)','⬜'])
+ m=PROBLEM.fullmatch(cell)
+ assert (int(m[1]),m[2],status)==entries[j]
+ bump=int(int(m[1])>rank)
+ pairs.append([cell.replace(m[1],str(int(m[1])+bump),1),status])
+half=(len(pairs)+1)//2
+if len(pairs)%2:pairs.append(['',''])
+rows=['| '+' | '.join(pairs[j]+pairs[half+j])+' |' for j in range(half)]
+s=readme.replace(table,'\n'.join(lines[:2]+rows))
+new=parse_results(s)
+assert new[i]==(rank,slug,'⬜')
+assert [e for e in new if e[1]!=slug]==[(k+(k>rank),slug0,emoji) for k,slug0,emoji in entries]
+def norank(v):
+ return [(re.sub(r'^\*\*\d+\.\*\* ','',c),s) for c,s in v if c]
+assert norank(pairs[:i]+pairs[i+1:])==norank(old)
+assert readme.split(table)==s.split('\n'.join(lines[:2]+rows))
+print('Length, rank, neighbors',len(new),rank,new[i-1:i+2])
+p.write_text(s)
+def insert(p,anchor,text,after=False):
+ p=Path(p); s=p.read_text(); assert s.count(anchor)==1,(p,anchor)
+ index=s.index(anchor)
+ if after:index=s.index('\n',index)+1
+ p.write_text(s[:index]+text+s[index:])
+insert('CONTENTS.md','## Matching excess and plane-partition polynomials',"""## A renewal characterization of exponential functionals
+
+| Problem | Result | Formalization | Evidence |
+| --- | --- | --- | --- |
+| [Arista–Rivero's uniqueness conjecture](results/arista-rivero-uniqueness/) | The density equation alone identifies the law of the exponential functional. The probability measure version includes atoms and gives a uniform Laplace transform error bound. | Not formalized | [Proof](results/arista-rivero-uniqueness/proof.md) · [Sources and checks](results/arista-rivero-uniqueness/audit.md) |
+
+""")
+insert('CONTENTS.md','## Primary sources',"""
+- Jonas Arista and Víctor Rivero, [*Implicit renewal theory for exponential functionals of Lévy processes*](https://doi.org/10.1016/j.spa.2023.06.004), [conjecture after Theorem 3 in v1](https://arxiv.org/pdf/1510.01809v1#page=8) and [Theorem 2.1 in v2](https://arxiv.org/pdf/1510.01809v2#page=7).
+""",True)
+insert('docs/lean-status.md',"| Feldheim–Feldheim’s weighted tail conjecture |","""| Arista–Rivero's uniqueness conjecture | Not formalized | [Proof and audit](../results/arista-rivero-uniqueness/) |
+""")
+insert('scripts/build_site.py','    "Feldheim–Feldheim’s weighted tail conjecture": "feldheim-weighted-tail",',"""    "Arista–Rivero's uniqueness conjecture": "arista-rivero-uniqueness",
+""")
+insert('site/search-aliases.json','  "steinerberger-feldheim-tail": [',"""  "arista-rivero-uniqueness": [
+    "Jonas Arista",
+    "Víctor Rivero",
+    "arXiv:1510.01809",
+    "10.1016/j.spa.2023.06.004",
+    "renewal measure",
+    "exponential functional of a Levy process",
+    "implicit renewal theory",
+    "Feynman Kac",
+    "density identification",
+    "Laplace transform"
+  ],
+""")
+assert slug in json.loads(Path('site/search-aliases.json').read_text())
+insert('HISTORY.md','# History',"""
+## 12 December 2026 — Arista–Rivero's uniqueness conjecture
+
+The [renewal equation proof](results/arista-rivero-uniqueness/proof.md) identifies the probability law of the exponential functional without assuming a finite positive moment. It gives a stability estimate for Laplace transforms. The [audit](results/arista-rivero-uniqueness/audit.md) distinguishes the authors' earlier conditional uniqueness result and credits the classical Feynman–Kac identity. Written argument without independent review or Lean verification.
+""",True)
+insert('docs/verification.md',"## Feldheim–Feldheim’s weighted tail conjecture","""## Arista–Rivero's uniqueness conjecture
+
+The [proof](../results/arista-rivero-uniqueness/proof.md) is analytic. To check the normalization, change variables in the renewal equation and integrate against an exponential density. The same factor from the Jacobian must occur in the conditional integral and the exponent of the survival weight. The [self-check](../results/arista-rivero-uniqueness/audit.md) covers infinite means and a deterministic process with a point-mass law.
+
+""")
+src=Path('../work/research',slug)
+target.mkdir()
+for f in ['proof.md','README.md','audit.md']:
+ shutil.copyfile(src/f,target/f)
+ assert (src/f).read_bytes()==(target/f).read_bytes()

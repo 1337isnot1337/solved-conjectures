@@ -1,0 +1,12 @@
+import prior, pathlib, concurrent.futures,json
+from urllib.parse import quote
+d=prior.d=pathlib.Path('au/interval')
+u=json.load(open('au/urls.json'))
+u={k:v for k,v in u.items() if k in ['mx','ai','tr','wp','mi','author','md','cross','arxiv','se1','dc0','dc1','pal0','hex0','dc2','dc7','dc8','dc9','pal1','hex1']}
+for i,q in enumerate(['"Schatten" AND "completion" AND "compression"', '"two-row" AND "Schatten"', '"Schatten" AND "penalized" AND "norm"', '"Schatten" AND "Audenaert" AND "conjecture"', '"Schatten" AND "four thirds"','"norm compression" AND "two"','"Epstein" AND "corner" AND "concavity"'], start=22):
+ u['dc'+str(i)]='https://api.datacite.org/dois?query='+quote(q)+'&page%5Bsize%5D=60'
+u['ma']='https://zenodo.org/api/records/24859135'
+u['epstein']='https://arxiv.org/pdf/1210.7524v2'
+u['full']='https://api.openalex.org/works?search=Audenaert%20two%20rows%20Schatten%20compression&per_page=100'
+(d/'urls.json').write_text(json.dumps(u,indent=1))
+with concurrent.futures.ThreadPoolExecutor(3) as p:list(p.map(prior.fetch,u.items()))

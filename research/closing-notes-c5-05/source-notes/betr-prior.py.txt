@@ -1,0 +1,31 @@
+import prior,pathlib,concurrent.futures,json
+from urllib.parse import quote
+d=prior.d=pathlib.Path('betr')
+d.mkdir(exist_ok=True)
+u={
+ 'original':'https://matwbn.icm.edu.pl/ksiazki/aa/aa77/aa7722.pdf',
+ 'paper':'https://www.impan.pl/shop/publication/transaction/download/product/123497',
+ 'melfi':'https://arxiv.org/pdf/math/0404555',
+ 'berg':'https://people.math.osu.edu/bergelson.1/BS_CompleteSets.pdf',
+ 'fan':'https://arxiv.org/pdf/2607.14071v7',
+ 'wg':'https://www.erdosproblems.com/124','forum':'https://www.erdosproblems.com/forum/thread/124/',
+ 'formal':'https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/124.lean',
+ 'aixiv':'https://aixiv.online/','mathdis':'https://mathdiscoveries.org/','epd':'https://www.erdosproblemaday.com/','ulam':'https://www.ulam.ai/research/erdos124.pdf',
+ 'crossref':'https://api.crossref.org/works?query.title=complete%20sets%20of%20powers&rows=50',
+ 'biblio':'https://api.openalex.org/works/https://doi.org/10.4064/aa-77-2-133-138',
+ 'arxiv':'https://export.arxiv.org/api/query?search_query=all:%22complete+sets+of+powers%22&max_results=80',
+ 'arxiv2':'https://export.arxiv.org/api/query?search_query=all:%22Erdos+problem+124%22&max_results=60',
+ 'openai':'https://raw.githubusercontent.com/openai/math/main/CONTENTS.md',
+ 'om':'https://trureturing.org/',
+ 'oeis':'https://oeis.org/search?q=%22complete%20sets%20of%20powers%22&fmt=json',
+ 'renyi':'https://users.renyi.hu/~p_erdos/','fanarxiv':'https://arxiv.org/abs/2607.14071'
+}
+for i,a in enumerate(['DOI:10.4064/aa-77-2-133-138','arXiv:math/0404555','arXiv:2607.14071','arXiv:1507.02253']):
+ u['s2'+str(i)]='https://api.semanticscholar.org/graph/v1/paper/'+a+'/citations?fields=title,externalIds,publicationDate,abstract&limit=1000'
+for j,s in enumerate(['"complete sets of powers"','"Erdős" AND "124" AND "powers"','"Burr" AND "Graham" AND "Li" AND "powers"','"subset sums" AND "powers"','"complete sequences" AND "powers"','"Erdos124"','"Erdos 124"','"Erdős" AND "124" AND prefix:10.83295','"sums of distinct powers"','"Erdős problem #124"']):
+ u['dc'+str(j)]='https://api.datacite.org/dois?query='+quote(s)+'&page%5Bsize%5D=100&sort=-created'
+for i,s in enumerate(['Erdős 124','Erdos124','complete sets of powers','Burr Erdős Graham Li','distinct powers']):
+ u['pal'+str(i)]='https://data.palomar-registry.org/api/v1/results?q='+quote(s)
+ u['hex'+str(i)]='https://hexagonmath.org/api/v1/works?q='+quote(s)+'&per_page=100'
+(d/'urls.json').write_text(json.dumps(u,indent=1))
+with concurrent.futures.ThreadPoolExecutor(4) as p:list(p.map(prior.fetch,u.items()))

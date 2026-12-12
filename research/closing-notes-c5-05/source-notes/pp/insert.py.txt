@@ -1,0 +1,87 @@
+import re,sys,json,shutil,subprocess
+from pathlib import Path
+sys.path.insert(0, str(Path('scripts').resolve()))
+from check_readme_verification import parse_results,cells,PROBLEM
+slug='pereira-plosker-trumping'
+title="Pereira–Plosker's trumping conjecture at a boundary zero"
+target=Path('results',slug)
+assert not target.exists()
+base=subprocess.check_output(['git','rev-parse','HEAD']).decode().strip()
+assert base==subprocess.check_output(['git','rev-parse','origin/main']).decode().strip()
+print('Based on',base)
+p=Path('README.md')
+readme=p.read_text()
+entries=parse_results(readme)
+assert all(s!=slug for _,s,_ in entries)
+prefix,section=readme.split('\n## Results\n',1)
+table=section.lstrip('\n').split('\n\n')[0]
+lines=table.splitlines()
+raw=[cells(s) for s in lines[2:]]
+old=[r[k:k+2] for k in [0,2] for r in raw if r[k]]
+assert len(old)==len(entries)
+i=next(k for k,e in enumerate(entries) if e[1]=='roos-seiringer-kernel')+1
+assert entries[i][1]=='mcnamara-steingrimsson-rank-unimodality'
+rank=entries[i][0]
+assert rank==entries[i-1][0]
+pairs=[]
+for j,(cell,status) in enumerate(old):
+ if j==i:
+  pairs.append([f'**{rank}.** [{title}](results/{slug}/)','⬜'])
+ m=PROBLEM.fullmatch(cell)
+ assert (int(m[1]),m[2],status)==entries[j]
+ bump=int(int(m[1])>rank)
+ pairs.append([cell.replace(m[1],str(int(m[1])+bump),1),status])
+half=(len(pairs)+1)//2
+if len(pairs)%2:pairs.append(['',''])
+rows=['| '+' | '.join(pairs[j]+pairs[half+j])+' |' for j in range(half)]
+s=readme.replace(table,'\n'.join(lines[:2]+rows))
+new=parse_results(s)
+assert new[i]==(rank,slug,'⬜')
+assert [e for e in new if e[1]!=slug]==[(k+(k>rank),slug0,emoji) for k,slug0,emoji in entries]
+def norank(v):
+ return [(re.sub(r'^\*\*\d+\.\*\* ','',c),s) for c,s in v if c]
+assert norank(pairs[:i]+pairs[i+1:])==norank(old)
+assert readme.split(table)==s.split('\n'.join(lines[:2]+rows))
+print('Length, rank, neighbors',len(new),rank,new[i-1:i+2])
+p.write_text(s)
+def insert(p,anchor,text,after=False):
+ p=Path(p); s=p.read_text(); assert s.count(anchor)==1,(p,anchor)
+ index=s.index(anchor)
+ if after:index=s.index('\n',index)+1
+ p.write_text(s[:index]+text+s[index:])
+insert('CONTENTS.md','## Radial kernels in BCS theory',"""## Exact catalytic majorization
+
+| Problem | Result | Formalization | Evidence |
+| --- | --- | --- | --- |
+| [Pereira–Plosker's trumping conjecture at a boundary zero](results/pereira-plosker-trumping/) | A continuous nonzero boundary derivative permits counterexamples. Dini control suffices, including a simple zero of a holomorphic extension. An exact criterion constructs countable catalysts and distinguishes those of finite entropy. | Not formalized | [Proof](results/pereira-plosker-trumping/PROOF.md) · [Counterexamples](results/pereira-plosker-trumping/counterexample.md) · [Dini estimate](results/pereira-plosker-trumping/dini.md) · [Catalyst entropy](results/pereira-plosker-trumping/catalysts.md) · [Sources and checks](results/pereira-plosker-trumping/audit.md) |
+
+""")
+insert('docs/lean-status.md',"| Roos–Seiringer's conjecture |","""| Pereira–Plosker's trumping conjecture at a boundary zero | Not formalized | Written [counterexamples](../results/pereira-plosker-trumping/counterexample.md) for continuous boundary derivatives and [positive proof](../results/pereira-plosker-trumping/dini.md) at holomorphic simple zeros. [Exact catalyst criteria and checks](../results/pereira-plosker-trumping/). No independent review of the new work. |
+""")
+insert('scripts/build_site.py','"roos-seiringer-kernel",',"""    "Pereira–Plosker's trumping conjecture at a boundary zero": "pereira-plosker-trumping",
+""",True)
+insert('site/search-aliases.json','  "fu-tang-han-zeng-gamma":',"""  "pereira-plosker-trumping": ["Rajesh Pereira", "Sarah Plosker", "arXiv:1405.2845", "Extending a characterization of majorization to infinite dimensions", "Conjecture 1", "catalytic majorization", "infinite-dimensional trumping", "Dirichlet series", "completely monotone", "Shannon entropy", "Dini condition", "MathDB 327870"],
+""")
+assert slug in json.loads(Path('site/search-aliases.json').read_text())
+insert('HISTORY.md','# History',"""
+## 12 December 2026 — Pereira–Plosker and exact countable catalysts
+
+The [boundary examples](results/pereira-plosker-trumping/counterexample.md) disprove Conjecture 1 under the nonzero derivative convention. The [Dini estimate](results/pereira-plosker-trumping/dini.md) proves the holomorphic version. The [criterion](results/pereira-plosker-trumping/PROOF.md) gives exact catalysts, including a [finite-entropy test](results/pereira-plosker-trumping/catalysts.md). The [audit](results/pereira-plosker-trumping/audit.md) records the source ambiguity, earlier repository argument and priority limit for positive convolution methods. Written proofs without Lean or independent review of the new arguments.
+""",True)
+insert('docs/verification.md',"## Computer-assisted proof of Roos–Seiringer's conjecture","""## Pereira–Plosker and exact countable catalysts
+
+The [proof](../results/pereira-plosker-trumping/PROOF.md) and [boundary analysis](../results/pereira-plosker-trumping/) are analytic. The [exact check](../results/pereira-plosker-trumping/check.py) covers six signed blocks and 65 rounded catalyst coefficients. It uses the Python standard library. The [audit](../results/pereira-plosker-trumping/audit.md) explains what remains outside those computations.
+
+```bash
+python3 results/pereira-plosker-trumping/check.py
+```
+
+""")
+insert('.github/workflows/verify.yml','      - name: Certify Roos-Seiringer positivity on the full compact interval',"""      - name: Check Pereira-Plosker boundary examples and catalyst rounding
+        run: python3 results/pereira-plosker-trumping/check.py
+""")
+src=Path('../work/research',slug,'boundary')
+target.mkdir()
+for f in ['check.py','PROOF.md','README.md','audit.md','counterexample.md','dini.md','catalysts.md']:
+ shutil.copyfile(src/f,target/f)
+ assert (src/f).read_bytes()==(target/f).read_bytes()

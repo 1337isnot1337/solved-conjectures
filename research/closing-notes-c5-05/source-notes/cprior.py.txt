@@ -1,0 +1,32 @@
+import prior,pathlib,concurrent.futures,json
+from urllib.parse import quote
+d=prior.d=pathlib.Path('c99')
+d.mkdir(exist_ok=True)
+u={
+ 'alco':'https://alco.centre-mersenne.org/articles/10.5802/alco.418/',
+ 'prim':'https://alco.centre-mersenne.org/item/10.5802/alco.418.pdf',
+ 'table':'https://aeb.win.tue.nl/graphs/srg/srgtab51-100.html',
+ 'wiki':'https://en.wikipedia.org/wiki/Conway%27s_99-graph_problem',
+ 'mor':'https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics',
+ 'aixiv':'https://aixiv.online/','mathdis':'https://mathdiscoveries.org/','epd':'https://www.erdosproblemaday.com/','epp':'https://www.erdosproblems.com/search?search=Conway%2099','ulam':'https://www.ulam.ai/research',
+ 'crossref':'https://api.crossref.org/works?query.title=Conway%27s%2099%20graph&rows=35',
+ 'mathlib':'https://raw.githubusercontent.com/leanprover-community/mathlib4/master/Mathlib/Combinatorics/SimpleGraph/StronglyRegular.lean',
+ 'formal':'https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/Wikipedia/Conway99Graph.lean',
+ 'biblio':'https://api.openalex.org/works/https://doi.org/10.5802/alco.418',
+ 'web':'https://itsdavis.com/projects/conway-99/',
+ 'arxiv':'https://export.arxiv.org/api/query?search_query=all:%22Conway%22+AND+all:%22strongly+regular%22&max_results=60',
+ 'arxiv2':'https://export.arxiv.org/api/query?search_query=all:%2299-graph%22&max_results=60',
+ 'ss':'https://api.semanticscholar.org/graph/v1/paper/DOI:10.5802/alco.418/citations?fields=title,externalIds,publicationDate,abstract&limit=1000',
+ 'openai':'https://raw.githubusercontent.com/openai/math/main/CONTENTS.md',
+ 'om':'https://trureturing.org/'
+}
+for p in ['2610.16266v2','2608.11211v3','2604.23037']:
+ u[p]='https://arxiv.org/pdf/'+p
+ u['s2'+p]='https://api.semanticscholar.org/graph/v1/paper/arXiv:'+p.split('v')[0]+'/citations?fields=title,externalIds,publicationDate,abstract&limit=1000'
+for j,s in enumerate(['"Conway" AND "99-graph"','"srg(99,14,1,2)"','"strongly regular" AND "99"','"Conway graph" AND "nonexistence"','"99,84,71,72"','"Conway" AND "99" AND prefix:10.83295']):
+ u['dc'+str(j)]='https://api.datacite.org/dois?query='+quote(s)+'&page%5Bsize%5D=100&sort=-created'
+for i,s in enumerate(['Conway 99','99-graph','strongly regular','Conway']):
+ u['pal'+str(i)]='https://data.palomar-registry.org/api/v1/results?q='+quote(s)
+ u['hex'+str(i)]='https://hexagonmath.org/api/v1/works?q='+quote(s)+'&per_page=100'
+(d/'urls.json').write_text(json.dumps(u,indent=1))
+with concurrent.futures.ThreadPoolExecutor(4) as p:list(p.map(prior.fetch,u.items()))

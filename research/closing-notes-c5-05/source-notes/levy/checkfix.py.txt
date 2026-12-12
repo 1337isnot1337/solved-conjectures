@@ -1,0 +1,50 @@
+from pathlib import Path
+import sys, json, subprocess, re
+root=Path("ri-pub")
+sys.path.insert(0, str((root/"scripts").resolve()))
+from check_readme_verification import parse_results,cells
+def git(*args):
+ return subprocess.check_output(['git','-C',str(root),*args],text=True).strip()
+pin,tree,base=Path("levy/pinsnew").read_text().strip().split()
+head=pin
+assert git('rev-parse','HEAD','HEAD^{tree}').split()==[pin,tree]
+assert git('write-tree')==git('merge-tree','--write-tree',base,head)==tree
+assert not git('status','--porcelain')
+for slug,sha in [('rivero-tail-equivalence','6c004c5ffe3050f04c2c3dd0fcc5882cc0f28262'),('arista-rivero-uniqueness','979fc9c590408e8fa0fb4993a3efe617879ccbb9')]:
+ assert git('rev-parse',pin+':results/'+slug)==sha
+extras={'rivero-tail-equivalence':91,'arista-rivero-uniqueness':106}
+def entries(ref):
+ md=git('show',ref+':README.md')
+ rows=md.partition('\n## Results\n')[2].lstrip('\n').split('\n\n',1)[0].splitlines()[2:]
+ rows=[cells(r) for r in rows]
+ items=[(re.sub(r'^\*\*[0-9]+\.\*\*\s+','',r[i]),r[i+1]) for i in (0,2) for r in rows if r[i]]
+ parsed=parse_results(md)
+ assert len(parsed)==len(items)
+ counter=0
+ prev=None
+ out=[]
+ for (rank,s,e),label in zip(parsed,items):
+  if rank!=prev:
+   counter+=1
+   prev=rank
+  if s in extras:
+   assert ref==pin and e=='⬜' and rank==extras[s]
+  else: out.append((counter,s,e,label))
+ return out,parsed
+old,_=entries(base)
+kept,new=entries(pin)
+assert old==kept and len(kept)==314 and len(new)==316
+print(tree,'source clean, rank ties, links, text, statuses and credit preserved')
+if '--site' in sys.argv:
+ site=root/'_site'
+ manifest=json.loads((site/'build-manifest.json').read_text())
+ assert manifest['source_commit']==pin and manifest['source_dirty'] is False and manifest['base_url']=='https://itsdavis.com/solved-conjectures/'
+ codes={"✅":"full", "🟢":"partial","🟡":"partial","⬜":"none"}
+ ordered=[(x['slug'],x['status']) for x in manifest['results'] if x['scope']=='result']
+ assert ordered==[(slug,codes[emoji]) for r,slug,emoji in new]
+ for s in extras:
+  for sub in ('','proof/','audit/')+(('comparison/',) if s.startswith('rivero-') else ()):
+   html=(site/'results'/s/sub/'index.html').read_text()
+   assert ('/results/'+s+'/') in html and '<math' in html
+   print(s,sub,len(html),html.count('<math'))
+ print(len(manifest['results']),len(manifest['pages']),len(ordered))

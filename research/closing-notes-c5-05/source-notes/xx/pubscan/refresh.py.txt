@@ -1,0 +1,10 @@
+import prior,json,pathlib,concurrent.futures
+prior.d=pathlib.Path("xx/pubscan")
+u={}
+for pfx,path in [('q','xx/extra/urls.json'),('r','xx/urls.json')]:
+ for k,v in json.load(open(path)).items():
+  if not k.startswith(("dc","pal","hex","se","oa","arxiv","cross","cr","xie","miabs","ai")):continue
+  if v in u.values() or "/pdf/" in v:continue
+  u[pfx+k]=v
+json.dump(u,open(prior.d/"urls.json","w"))
+with concurrent.futures.ThreadPoolExecutor(3)as p:list(p.map(prior.fetch,u.items()))

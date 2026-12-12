@@ -1,0 +1,29 @@
+import prior,pathlib,concurrent.futures,json
+from urllib.parse import quote
+d=prior.d=pathlib.Path('pp')
+u={
+'ori':'https://arxiv.org/pdf/1405.2845','abstract':'https://arxiv.org/abs/1405.2845',
+'early':'https://arxiv.org/pdf/1310.5088',
+'final':'https://doi.org/10.1016/j.laa.2014.01.026',
+'de':'https://doi.org/10.1016/0022-247X(78)90091-4',
+'borel':'https://www.numdam.org/item/JTNB_1989__1_1_67_0.pdf',
+'md':'https://mathdb.com/p/327870/characterization-of-positivity-by-completely-monotone-dirich',
+'dmath':'https://zbmath.org/0377.42007',
+'zbapi':'https://api.zbmath.org/v1/document/_search?search_string=an%3A0377.42007',
+'de-repo':'https://faculty.math.illinois.edu/~diamond/',
+'ppsite':'https://people.brandonu.ca/ploskers/',
+'rpsite':'https://www.uoguelph.ca/mast/people/raj-pereira',
+'ai':'https://raw.githubusercontent.com/openai/math/main/CONTENTS.md',
+'cross':'https://api.crossref.org/works?query.title=positive%20generalized%20Dirichlet%20trumping%20convolution%20multiplier&rows=30',
+'arxiv':'https://export.arxiv.org/api/query?search_query=all:%22trumping%22+AND+all:%22Dirichlet%22&max_results=50'}
+for i,doi in enumerate(['10.1016/j.laa.2014.01.026','10.1016/0022-247X(78)90091-4','10.48550/arXiv.1405.2845','10.1088/1751-8113/46/22/225302']):
+ u['cr'+str(i)]='https://api.crossref.org/works/'+doi
+ u['oa'+str(i)]='https://api.openalex.org/works/https://doi.org/'+doi
+ u['se'+str(i)]='https://api.semanticscholar.org/graph/v1/paper/'+('arXiv:1405.2845'if i==2 else'DOI:'+doi)+'/citations?fields=title,publicationDate,externalIds,abstract&limit=1000'
+for j,s in enumerate(['"Pereira" AND "Plosker" AND "trumping"','"Dirichlet series" AND "trumping"','"Dirichlet" AND "majorization"','"1405.2845"','"j.laa.2014.01.026"','"infinite dimensional trumping"','"functions with non-negative convolutions"','"Dirichlet" AND "Plosker"','"trumping" AND "catalytic"','"nonnegative convolution" AND "positive coefficients"']):
+ u['dc'+str(j)]='https://api.datacite.org/dois?query='+quote(s)+'&page%5Bsize%5D=50&sort=-created'
+for j,s in enumerate(['Plosker','trumping','1405.2845','majorization','positive convolution']):
+ u['pal'+str(j)]='https://data.palomar-registry.org/api/v1/results?q='+quote(s)
+ u['hex'+str(j)]='https://hexagonmath.org/api/v1/works?q='+quote(s)+'&per_page=100'
+(d/'urls.json').write_text(json.dumps(u,indent=1))
+with concurrent.futures.ThreadPoolExecutor(3) as p:list(p.map(prior.fetch,u.items()))

@@ -1,0 +1,70 @@
+from pathlib import Path
+import subprocess as sub
+import sys,json
+base,folder,rs=sys.argv[1:]
+slug='xie-xu-matroid-quotients'
+label="Xie–Xu for two successive matroid quotients"
+root=Path(folder)
+def git(*args):return sub.check_output(['git','-C',folder,*args])
+def read(name):return git('show',base+':'+name).decode()
+def replace(path,anchor,add,before=True):
+ s=read(path)
+ assert slug not in s and label not in s and s.count(anchor)==1, (path,anchor, s.count(anchor))
+ if before:
+  s=s.replace(anchor,add+anchor)
+ else:
+  s=s.replace(anchor,anchor+add)
+ (root/path).write_text(s)
+def row(path,anchor,s):
+ replace(path,anchor,s+'\n')
+
+p='results/'+slug+'/'
+d=root/p
+d.mkdir(exist_ok=True,parents=True)
+for name in ['README.md','proof.md','audit.md','check.py']:
+ (d/name).write_bytes(git('show',rs+':research/xie-xu/flags/'+name))
+assert git('ls-tree',base,'results/'+slug)==b''
+sys.path.insert(0,folder+'/scripts')
+from check_readme_verification import parse_results
+from build_site import landing_lean_status
+old=parse_results(read("README.md"))
+assert landing_lean_status((d/'README.md').read_text())=='none'
+rline=f'- [{label}]({p}). The weighted ultra-log-concavity bound holds when choosing a marker changes the underlying matroid by a quotient of rank drop at most two. Several mutually exclusive markers can share the intermediate matroid. The full additive 2-matroid conjecture remains open.'
+row('README.md','- [Erdős–Lovász Property B problem]',rline)
+assert parse_results((root/'README.md').read_text())==old
+assert read('README.md').split('## Partial results on open problems')[0]==(root/'README.md').read_text().split('## Partial results on open problems')[0]
+row('CONTENTS.md','- **Erdős–Lovász Property B problem (partial).**',f'- **{label} (partial).** [Weighted ultra-log-concavity]({p}) holds for one paired item of a matroid and for several mutually exclusive markers through a common intermediate matroid. The [proof]({p}proof.md) uses complementary quadratic inequalities and includes a criterion for arbitrary links. [Scope and exact checks]({p}audit.md). The general conjecture remains open. No Lean formalization.')
+row('docs/lean-status.md','| Erdős–Lovász Property B problem |',f'| {label} | Not formalized | [Weighted theorem](../{p}) for a class of additive 2-matroids. Written proof and [finite checks](../{p}check.py). The unrestricted conjecture remains open. |')
+replace('docs/verification.md','## Rainbow four-cycles in typical Latin squares\n',f"""## {label}
+
+Run `python3 -I -B {p}check.py`. This checks the [two linear inequalities](../{p}proof.md#a-comparison-for-one-step) for all ordinary matroids through four points with an extra matroid constraint and two weight vectors. It checks the rank descriptions and the examples in the [audit](../{p}audit.md). The general argument for these quotients is a written proof. The unrestricted question is open.
+
+""")
+replace('.github/workflows/verify.yml','      - name: Cross-check the Sylver Coinage column obstruction\n',f"""      - name: Check the weighted matroid quotient comparisons
+        run: python3 -I -B {p}check.py
+""")
+row('scripts/build_site.py','    "erdos-901-property-b": "Combinatorics",',f'    "{slug}": "Combinatorics",')
+s=(root/'scripts/build_site.py').read_text()
+k='    "Erdős–Lovász Property B problem": "erdos-901-property-b",'
+assert s.count(k)==1
+(root/'scripts/build_site.py').write_text(s.replace(k,f'    "{label}": "{slug}",\n'+k))
+aliases=['Yan-Ting Xie','Shou-Jun Xu','arXiv:2408.09152','10.37236/13310','Conjecture 17','Conjecture 4.4','ultra log-concavity','additive 2-matroid','matroid quotient','paired item','Lorentzian polynomials']
+s=read('site/search-aliases.json')
+assert slug not in json.loads(s)
+k='  "rivero-tail-equivalence":'
+assert s.count(k)==1
+ss=s.replace(k,f'  "{slug}": '+json.dumps(aliases,ensure_ascii=False)+',\n'+k)
+assert json.loads(ss)=={**json.loads(s),slug:aliases}
+(root/'site/search-aliases.json').write_text(ss)
+replace('docs/history-2026-12-12.md','[Full history](../HISTORY.md) · [Catalogue](../CONTENTS.md)\n',f"""
+## Two elementary matroid quotients
+
+The [Xie–Xu partial theorem](../{p}) proves ultra-log-concavity for arbitrary product weights with a paired item or several exclusive markers using two quotient steps. The comparison works in unbounded rank and reaches examples outside the two-matroid intersection theorem. The additive 2-matroid conjecture remains open.
+
+""",False)
+replace('HISTORY.md','[December 12 research record](docs/history-2026-12-12.md) includes ',f'[Xie–Xu quotients](docs/history-2026-12-12.md#two-elementary-matroid-quotients), ',False)
+for path in ['docs/lean-status.md','HISTORY.md']:
+ print(path,(root/path).stat().st_size)
+print('parent tree',git('rev-parse',base+'^{tree}').decode().strip())
+print(len(old),'ranked links, statuses, credit and ties unchanged')
+print('next to',[(line[:68])for line in (root/'README.md').read_text().splitlines()if any(t in line for t in [slug,'erdos-810-typical-latin/','erdos-901-property-b/'])])

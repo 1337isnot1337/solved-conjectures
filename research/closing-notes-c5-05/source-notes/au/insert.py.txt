@@ -1,0 +1,51 @@
+from pathlib import Path
+import json
+slug="audenaert-norm-compression"
+src=Path("../work/research",slug,"variational")
+target=Path("results",slug)
+assert src.exists() and not target.exists()
+def insert(p,anchor,text,after=False):
+ p=Path(p); s=p.read_text(); assert s.count(anchor)==1,(p,anchor)
+ index=s.index(anchor)
+ if after:index=s.index('\n',index)+1
+ p.write_text(s[:index]+text+s[index:])
+insert('README.md','- [Erdős’s triangle-free bipartization conjecture]',"""- [Audenaert’s two-row norm-compression conjecture](results/audenaert-norm-compression/). The lower bound holds from the trace norm through exponent $4/3$ for any number of block columns. A joint concavity theorem for a penalized matrix completion controls the negative entry of the scalar gradient. The full exponent question remains open.
+""")
+insert('CONTENTS.md','- **Erdős’s triangle-free bipartization conjecture (partial).',"""- **Audenaert’s two-row norm-compression conjecture (partial).** The [uniform lower inequality](results/audenaert-norm-compression/) holds through exponent $4/3$ for any finite number of block columns. A [penalized completion theorem](results/audenaert-norm-compression/completion.md) handles the signed case. A separate [endpoint theorem](results/audenaert-norm-compression/endpoint.md) characterizes vanishing first variation at trace equality. [Sources and remaining exponents](results/audenaert-norm-compression/interval-audit.md).
+
+""")
+insert('docs/lean-status.md','| Erdős’s minimum overlap problem | Not formalized |',"""| Audenaert’s two-row norm-compression conjecture | Not formalized | Written [uniform lower bound through four thirds and trace equality theorem](../results/audenaert-norm-compression/). Exact finite checks. The full exponent question remains open. |
+""")
+insert('scripts/build_site.py','    "erdos-36-minimum-overlap": "Number theory',"""    "audenaert-norm-compression": "Matrix norm inequalities",
+""")
+insert('scripts/build_site.py','    "Erdős’s minimum overlap problem":',"""    "Audenaert’s two-row norm-compression conjecture": "audenaert-norm-compression",
+""")
+insert('site/search-aliases.json','  "erdos-584-strong-c6":',"""  "audenaert-norm-compression": ["Koenraad M. R. Audenaert", "arXiv:math/0702186", "10.1016/j.laa.2007.08.007", "On a Norm Compression Inequality for 2XN Partitioned Block Matrices", "Conjecture 1", "Schatten norm", "two block rows", "penalized corner completion", "trace norm equality", "four thirds"],
+""")
+assert slug in json.loads(Path('site/search-aliases.json').read_text())
+insert('HISTORY.md','# History',"""
+## 12 December 2026 — Two-row Schatten norm compression
+
+The [Audenaert partial theorem](results/audenaert-norm-compression/) proves the lower inequality for all exponents from one to four thirds via joint concavity of a penalized corner minimum. The [first variation theorem](results/audenaert-norm-compression/endpoint.md) treats trace equality. The [source audit](results/audenaert-norm-compression/interval-audit.md) credits Ma’s two-column reduction and separates the new interval from prior results. The full conjecture remains open.
+""",True)
+insert('docs/verification.md',"## Erdős’s triangle-free bipartization conjecture (Vega partial theorem)","""## Audenaert’s two-row norm-compression conjecture
+
+Read the [uniform comparison](../results/audenaert-norm-compression/interval.md), [trace equality theorem](../results/audenaert-norm-compression/endpoint.md) and [scope](../results/audenaert-norm-compression/). The first check uses rational interpolation and the standard library. The second uses SymPy 1.14.0 for exact operator comparisons. Both are finite diagnostics of the written proofs.
+
+```bash
+python3 results/audenaert-norm-compression/check_completion.py
+python3 results/audenaert-norm-compression/check_entropy.py
+```
+
+""")
+insert('.github/workflows/verify.yml','      - name: Verify the book-root and circulant classifications',"""      - name: Check the Audenaert completion and trace equality kernels
+        run: |
+          python3 results/audenaert-norm-compression/check_completion.py
+          python3 results/audenaert-norm-compression/check_entropy.py
+""")
+target.mkdir()
+for f in ['interval.md','completion.md','columns.md','kernels.md','interval-audit.md','README.md','audit.md','resolvent.md','check_entropy.py','check_completion.py']:
+ new=target/('endpoint.md' if f=='README.md' else f)
+ new.write_text((src/f).read_text().replace('](README.md)','](endpoint.md)'))
+ assert new.read_text().replace('](endpoint.md)','](README.md)')==(src/f).read_text()
+(target/'README.md').write_text(Path('../au/landing.md').read_text())

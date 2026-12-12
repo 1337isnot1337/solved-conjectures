@@ -1,0 +1,71 @@
+from pathlib import Path
+from collections import Counter
+import sys,subprocess,re,json
+def git(*args):
+ return subprocess.check_output(['git',*args]).decode()
+base=git('rev-parse','MERGE_HEAD').strip()
+old=git('rev-parse','HEAD').strip()
+parent=git('merge-base',old,base).strip()
+assert parent in (git('rev-parse','670953ae7').strip(),git('rev-parse','c568ea65d').strip())
+print('Head, merge base, fresh main',old,parent,base)
+sys.path.insert(0,str(Path('scripts').resolve()))
+from check_readme_verification import PROBLEM,parse_results,cells
+def doc(h,f):return git('show',h+':'+str(f))
+def pairtable(x):
+ t=x.split('\n## Results\n',1)[1].lstrip('\n').split('\n\n')[0]
+ a=t.splitlines();list0=[cells(r) for r in a[2:]]
+ return t,a[:2],[k[i:i+2] for i in (0,2) for k in list0 if k[i]]
+def ranked():
+ f='README.md'
+ x=doc(base,f); t,header,pairs=pairtable(x); original=parse_results(x)
+ assert len(pairs)==len(original)
+ y=doc(old,f); ty,_,ppy=pairtable(y);A=parse_results(y)
+ z=doc(parent,f);tz,_,_=pairtable(z);B=parse_results(z)
+ assert y.split(ty)==z.split(tz)
+ slugs={b for a,b,c in B}
+ [(idx,slug)]=[(i,b) for i,(a,b,c) in enumerate(A) if b not in slugs]
+ prev=A[idx-1][1];after=A[idx+1][1]
+ assert not any(b==slug for a,b,c in original)
+ i=next(i for i,(_,name,_) in enumerate(original) if name==prev)+1
+ rank=original[i-1][0]
+ assert original[i][0:2]==(rank,after)
+ def up(pair,rank):
+  return [re.sub(r'^\*\*([0-9]+)\.\*\* ',f'**{rank}.** ',pair[0]),pair[1]]
+ new=[up(pair,a+int(a>rank)) for pair,(a,b,c) in zip(pairs,original)]
+ new.insert(i,up(ppy[idx],rank))
+ n=(len(new)+1)//2
+ if len(new)%2:new.append(['',''])
+ rendered='\n'.join(header+['| '+' | '.join(new[k]+new[k+n])+' |' for k in range(n)])
+ out=x.replace(t,rendered)
+ D=parse_results(out)
+ assert D[i]==(rank,slug,'⬜') and D[:i]+D[i+1:]==[(a+int(a>rank),b,c) for a,b,c in original]
+ new.pop(i)
+ assert all(up(v,a)==pair for v,pair,(a,_,_) in zip(new,pairs,original))
+ assert out.split(rendered)==x.split(t)
+ print(len(D),D[i-1:i+2])
+ return out
+for name in git('diff','--name-only','--diff-filter=U').splitlines():
+ p=Path(name)
+ if name=='README.md':
+  data=ranked()
+ else:
+  data=p.read_text()
+  data,n=re.subn(r'^<<<<<<< HEAD\n(.*?)^\|{7} [^\n]+\n=======\n(.*?)^>>>>>>> origin/main\n',r'\1\2',data,flags=re.M|re.S)
+  assert n>=1 and not re.search(r'^(?:<{7}|\|{7}|={7}|>{7})',data,flags=re.M),name
+ p.write_text(data)
+ git('add',name)
+files=git('diff','--cached','--name-only',base).splitlines()
+assert set(files)==set(git('diff','--name-only',parent,old).splitlines())
+for name in files:
+ c=Path(name).read_text()
+ if name.startswith('results/'):
+  assert c==doc(old,name)
+ elif name!='README.md' or Path.cwd().name not in ['tr-pub','pp-pub']:
+  b=doc(base,name);a=doc(parent,name);v=doc(old,name)
+  cnt=lambda s: Counter(s.splitlines(keepends=True))
+  assert cnt(c)+cnt(a)==cnt(b)+cnt(v),name
+  if name=='site/search-aliases.json':
+   assert json.loads(c)==(json.loads(v)|json.loads(b))
+  assert len(c)>=len(b)
+print('All package paths, original proof bytes and shared file line counts match.')
+git('diff','--cached','--check',base)

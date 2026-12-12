@@ -1,0 +1,31 @@
+import prior,pathlib,concurrent.futures,json
+from urllib.parse import quote
+d=prior.d=pathlib.Path('sylver')
+d.mkdir(exist_ok=True)
+u={
+ 'sicherman':'https://sicherman.net/sylver/index.html',
+ 'sichpdf':'https://math.colgate.edu/~integers/g2/g2.pdf',
+ 'y2024':'https://math.colgate.edu/~integers/yg2/yg2.pdf',
+ 'y2023':'https://math.colgate.edu/~integers/xg2/xg2.pdf',
+ 'wiki':'https://en.wikipedia.org/wiki/Sylver_coinage',
+ 'mor':'https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics',
+ 'oeis':'https://oeis.org/A248380/internal',
+ 'md':'https://mathdiscoveries.org/results/sylver-coinage-openings',
+ 'uq':'https://uq.stanford.edu/question/19',
+ 'aixiv':'https://aixiv.online/','mathdis':'https://mathdiscoveries.org/','epd':'https://www.erdosproblemaday.com/','epp':'https://www.erdosproblems.com/search?search=sylver','ulam':'https://www.ulam.ai/research',
+ 'crossref':'https://api.crossref.org/works?query.title=Sylver%20Coinage&rows=50',
+ 'biblio':'https://api.openalex.org/works?search=%22Sylver%20coinage%22&per_page=80',
+ 'arxiv':'https://export.arxiv.org/api/query?search_query=all:%22sylver+coinage%22&max_results=80',
+ 'arxiv2':'https://export.arxiv.org/api/query?search_query=all:A248380&max_results=60',
+ 'openai':'https://raw.githubusercontent.com/openai/math/main/CONTENTS.md',
+ 'om':'https://trureturing.org/'
+}
+for i,a in enumerate(['10.1080/00029890.2020.1785254','10.1080/00927872.2025.2456089','10.1080/00029890.1976.11994197','10.5281/zenodo.7590153','10.5281/zenodo.13909213']):
+ u['s2'+str(i)]='https://api.semanticscholar.org/graph/v1/paper/DOI:'+a+'/citations?fields=title,externalIds,publicationDate,abstract&limit=1000'
+for j,s in enumerate(['"Sylver" AND "coinage"','"A248380"','"Conway" AND "16" AND "coinage"','"numerical semigroup" AND "game"','"Sylver" AND prefix:10.83295','"silver coinage" AND "Conway"']):
+ u['dc'+str(j)]='https://api.datacite.org/dois?query='+quote(s)+'&page%5Bsize%5D=100&sort=-created'
+for i,s in enumerate(['Sylver','A248380','Coinage','numerical semigroup']):
+ u['pal'+str(i)]='https://data.palomar-registry.org/api/v1/results?q='+quote(s)
+ u['hex'+str(i)]='https://hexagonmath.org/api/v1/works?q='+quote(s)+'&per_page=100'
+(d/'urls.json').write_text(json.dumps(u,indent=1))
+with concurrent.futures.ThreadPoolExecutor(4) as p:list(p.map(prior.fetch,u.items()))

@@ -1,0 +1,21 @@
+import prior,pathlib,concurrent.futures,json
+from urllib.parse import quote
+d=prior.d=pathlib.Path('ri/repeat')
+u={
+'ors':'https://www.numdam.org/item/AIHPB_2012__48_4_1081_0/',
+'ars':'https://arxiv.org/abs/1510.01809',
+'surs':'https://arxiv.org/abs/2510.19114',
+'ai':'https://raw.githubusercontent.com/openai/math/main/CONTENTS.md',
+'cross':'https://api.crossref.org/works?query.title='+quote('Tail asymptotics for exponential functionals of Levy processes convolution equivalent')+'&rows=15',
+'cross2':'https://api.crossref.org/works?query.title='+quote('Implicit renewal theory for exponential functionals of Lévy processes')+'&rows=10',
+'arxiv':'https://export.arxiv.org/api/query?search_query=all:%22exponential+functional%22+AND+all:Rivero&max_results=50'}
+for j,s in enumerate(['"exponential functionals" AND "Rivero"','"exponential functional" AND "supremum"','"exponential functionals" AND "tail"','"2510.19114"','"1510.01809"','"Rivero" AND "conjecture"','creators.name:Rivero AND "exponential"','"convolution equivalent" AND "Levy"','"exponential functional" AND "supremum" AND "counterexample"','"conjecture" AND "exponential functionals"']):
+ u['dc'+str(j)]='https://api.datacite.org/dois?query='+quote(s)+'&page%5Bsize%5D=100&sort=-created'
+for j,s in enumerate(['exponential functional','Rivero','2510.19114','1510.01809','Levy processes']):
+ u['pal'+str(j)]='https://data.palomar-registry.org/api/v1/results?q='+quote(s)
+ u['hex'+str(j)]='https://hexagonmath.org/api/v1/works?q='+quote(s)+'&per_page=100'
+for j,s in enumerate(['1510.01809','2510.19114']):
+ u['oa'+str(j)]='https://api.openalex.org/works/https://doi.org/10.48550/arXiv.'+s
+ u['se'+str(j)]='https://api.semanticscholar.org/graph/v1/paper/arXiv:'+s+'/citations?fields=title,externalIds,publicationDate,abstract&limit=1000'
+(d/'urls.json').write_text(json.dumps(u,indent=1))
+with concurrent.futures.ThreadPoolExecutor(4) as p:list(p.map(prior.fetch,u.items()))

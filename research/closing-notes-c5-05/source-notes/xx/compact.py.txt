@@ -1,0 +1,28 @@
+from pathlib import Path
+import re,sys
+p=Path(sys.argv[1])
+h=p/'HISTORY.md'
+d=p/'docs/history-2026-12-12.md'
+s=h.read_text()
+t=d.read_text()
+ins=[]
+for head,desc in [
+ ("Hankel minors of packing counts","Partial results"),
+ ("A uniform gap of four between triangle Ramsey numbers","Lower bound and checks"),
+ ("The exponent for dense iterated sumsets","Limit theorem"),
+ ("Energy and size of sets with squarefree sums","Partial theorem"),
+ ("Borel selection for agnostic VC learning","Learning bounds"),
+ ("Order-three symmetry in quadratic 3-to-1 functions","Partial results")]:
+ hdr="## 12 December 2026 — "+head+"\n\n"
+ assert s.count(hdr)==1 and "## "+head+"\n" not in t
+ paragraph=s.split(hdr)[1].split('\n\n')[0]
+ assert len(paragraph)>200
+ alt=paragraph.replace('](results/','](../results/')
+ assert alt!=paragraph and not re.search(r'\]\((?!https|[.][.]/)',alt)
+ ins.append("## "+head+"\n\n"+alt+"\n\n")
+ anchor=head.replace(" ","-").lower()
+ s=s.replace(hdr+paragraph,hdr+"["+desc+"](docs/history-2026-12-12.md#"+anchor+")")
+where=t.index("\n## ",t.index("## Two elementary matroid quotients"))+1
+d.write_text(t[:where].rstrip()+"\n\n"+''.join(ins)+t[where:])
+h.write_text(s)
+print(h,h.stat().st_size)

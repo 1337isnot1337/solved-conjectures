@@ -1,0 +1,101 @@
+import re,sys,json,shutil,subprocess
+from pathlib import Path
+sys.path.insert(0, str(Path('scripts').resolve()))
+from check_readme_verification import parse_results,cells,PROBLEM
+slug='rivero-tail-equivalence'
+title="Rivero's tail-equivalence conjecture"
+target=Path('results',slug)
+assert not target.exists()
+base=subprocess.check_output(['git','rev-parse','HEAD']).decode().strip()
+assert base==subprocess.check_output(['git','rev-parse','origin/main']).decode().strip()
+print('Based on',base)
+p=Path('README.md')
+readme=p.read_text()
+entries=parse_results(readme)
+assert all(s!=slug for _,s,_ in entries)
+prefix,section=readme.split('\n## Results\n',1)
+table=section.lstrip('\n').split('\n\n')[0]
+lines=table.splitlines()
+raw=[cells(s) for s in lines[2:]]
+old=[r[k:k+2] for k in [0,2] for r in raw if r[k]]
+assert len(old)==len(entries)
+i=next(k for k,e in enumerate(entries) if e[1]=='dospolova-germanskov-zaporozhets')+1
+assert entries[i][1]=='roos-seiringer-kernel'
+rank=entries[i][0]
+assert rank==entries[i-1][0]
+pairs=[]
+for j,(cell,status) in enumerate(old):
+ if j==i:
+  pairs.append([f'**{rank}.** [{title}](results/{slug}/)','⬜'])
+ m=PROBLEM.fullmatch(cell)
+ assert (int(m[1]),m[2],status)==entries[j]
+ bump=int(int(m[1])>rank)
+ pairs.append([cell.replace(m[1],str(int(m[1])+bump),1),status])
+half=(len(pairs)+1)//2
+if len(pairs)%2:pairs.append(['',''])
+rows=['| '+' | '.join(pairs[j]+pairs[half+j])+' |' for j in range(half)]
+s=readme.replace(table,'\n'.join(lines[:2]+rows))
+new=parse_results(s)
+assert new[i]==(rank,slug,'⬜')
+assert [e for e in new if e[1]!=slug]==[(k+(k>rank),slug0,emoji) for k,slug0,emoji in entries]
+def norank(v):
+ return [(re.sub(r'^\*\*\d+\.\*\* ','',c),s) for c,s in v if c]
+assert norank(pairs[:i]+pairs[i+1:])==norank(old)
+assert readme.split(table)==s.split('\n'.join(lines[:2]+rows))
+print('Length, rank, neighbors',len(new),rank,new[i-1:i+2])
+p.write_text(s)
+def insert(p,anchor,text,after=False):
+ p=Path(p); s=p.read_text(); assert s.count(anchor)==1,(p,anchor)
+ index=s.index(anchor)
+ if after:index=s.index('\n',index)+1
+ p.write_text(s[:index]+text+s[index:])
+insert('CONTENTS.md','## Radial kernels in BCS theory',"""## Exponential functionals of Lévy processes
+
+| Problem | Result | Formalization | Evidence |
+| --- | --- | --- | --- |
+| [Rivero's tail-equivalence conjecture](results/rivero-tail-equivalence/) | For a process with Brownian noise and a smooth jump density, the ratio of the two tails has subsequential limits below 13 and above 131. For any drifting process able to reach positive levels, the ratio stays between positive finite constants. | Not formalized | [Counterexample](results/rivero-tail-equivalence/proof.md) · [General bound](results/rivero-tail-equivalence/comparison.md) · [Source audit](results/rivero-tail-equivalence/audit.md) |
+
+""")
+insert('CONTENTS.md','- Roos–Seiringer: *BCS Critical Temperature',"""- Víctor Rivero, [*Tail asymptotics for exponential functionals of Lévy processes: The convolution equivalent case*](https://www.numdam.org/item/AIHPB_2012__48_4_1081_0.pdf#page=2), equation (3), 2012. See also [Arista–Rivero (2.5)](https://arxiv.org/pdf/1510.01809v2#page=9) and [Minchev–Savov (3.50)](https://arxiv.org/pdf/2510.19114v2#page=26).
+""")
+insert('docs/lean-status.md',"| Roos–Seiringer's conjecture |","""| Rivero's tail-equivalence conjecture | Not formalized | [Disproof and checks](../results/rivero-tail-equivalence/) |
+""")
+insert('scripts/build_site.py','    "Roos–Seiringer\'s conjecture": "roos-seiringer-kernel",',"""    "Rivero's tail-equivalence conjecture": "rivero-tail-equivalence",
+""")
+insert('site/search-aliases.json','  "feldheim-weighted-tail": [',"""  "rivero-tail-equivalence": [
+    "Víctor Rivero",
+    "Jonas Arista",
+    "Minchev Savov",
+    "arXiv:0905.2401",
+    "10.1214/12-AIHP477",
+    "arXiv:1510.01809",
+    "arXiv:2510.19114",
+    "exponential functional of a Lévy process",
+    "supremum tail",
+    "nonarithmetic counterexample",
+    "regular variation"
+  ],
+""")
+assert slug in json.loads(Path('site/search-aliases.json').read_text())
+insert('HISTORY.md','# History',"""
+## 12 December 2026 — Rivero's tail-equivalence conjecture
+
+The [nonarithmetic example](results/rivero-tail-equivalence/proof.md) disproves the general limiting ratio even with Brownian noise and a smooth jump density. The [two-sided estimate](results/rivero-tail-equivalence/comparison.md) bounds the ratio for all processes in the stated class. The [audit](results/rivero-tail-equivalence/audit.md) distinguishes the earlier lattice observation from the new argument and records the regular-variation cases that remain valid. Written proofs without independent review of the new arguments or Lean verification.
+""",True)
+insert('docs/verification.md',"## Computer-assisted proof of Roos–Seiringer's conjecture","""## Rivero's tail-equivalence conjecture
+
+The [profile argument](../results/rivero-tail-equivalence/proof.md) and [occupation estimate](../results/rivero-tail-equivalence/comparison.md) are analytic. The [standard-library check](../results/rivero-tail-equivalence/check.py) uses rational bounds to check the constants in (2) and (7), including the separated limits at offsets −1 and 1. The [audit](../results/rivero-tail-equivalence/audit.md) records the source scope and verification limits.
+
+```bash
+python3 results/rivero-tail-equivalence/check.py
+```
+
+""")
+insert('.github/workflows/verify.yml','      - name: Certify Roos-Seiringer positivity on the full compact interval',"""      - name: Check constants separating the two Rivero tail ratios
+        run: python3 results/rivero-tail-equivalence/check.py
+""")
+src=Path('../work/research/2026-11-21-special-functions-rivero/nonlattice')
+target.mkdir()
+for f in ['check.py','proof.md','comparison.md','README.md','audit.md']:
+ shutil.copyfile(src/f,target/f)
+ assert (src/f).read_bytes()==(target/f).read_bytes()

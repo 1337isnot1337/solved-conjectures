@@ -1,0 +1,87 @@
+import re,sys,json,shutil,subprocess
+from pathlib import Path
+sys.path.insert(0, str(Path('scripts').resolve()))
+from check_readme_verification import parse_results,cells,PROBLEM
+slug='simon-tricomi-wronskian'
+title="Simon's Tricomi determinant conjecture"
+target=Path('results',slug)
+assert not target.exists()
+base=subprocess.check_output(['git','rev-parse','HEAD']).decode().strip()
+assert base==subprocess.check_output(['git','rev-parse','origin/main']).decode().strip()
+print('Based on',base)
+p=Path('README.md')
+readme=p.read_text()
+entries=parse_results(readme)
+assert all(s!=slug for _,s,_ in entries)
+prefix,section=readme.split('\n## Results\n',1)
+table=section.lstrip('\n').split('\n\n')[0]
+lines=table.splitlines()
+raw=[cells(s) for s in lines[2:]]
+old=[r[k:k+2] for k in [0,2] for r in raw if r[k]]
+assert len(old)==len(entries)
+i=next(k for k,e in enumerate(entries) if e[1]=='simon-stable-infimum')+1
+assert entries[i][1]=='ferreira-simon-stochastic'
+rank=entries[i][0]
+assert rank==entries[i-1][0]
+pairs=[]
+for j,(cell,status) in enumerate(old):
+ if j==i:
+  pairs.append([f'**{rank}.** [{title}](results/{slug}/)','⬜'])
+ m=PROBLEM.fullmatch(cell)
+ assert (int(m[1]),m[2],status)==entries[j]
+ bump=int(int(m[1])>rank)
+ pairs.append([cell.replace(m[1],str(int(m[1])+bump),1),status])
+half=(len(pairs)+1)//2
+if len(pairs)%2:pairs.append(['',''])
+rows=['| '+' | '.join(pairs[j]+pairs[half+j])+' |' for j in range(half)]
+s=readme.replace(table,'\n'.join(lines[:2]+rows))
+new=parse_results(s)
+assert new[i]==(rank,slug,'⬜')
+assert [e for e in new if e[1]!=slug]==[(k+(k>rank),slug0,emoji) for k,slug0,emoji in entries]
+def norank(v):
+ return [(re.sub(r'^\*\*\d+\.\*\* ','',c),s) for c,s in v if c]
+assert norank(pairs[:i]+pairs[i+1:])==norank(old)
+assert readme.split(table)==s.split('\n'.join(lines[:2]+rows))
+print('Length, rank, neighbors',len(new),rank,new[i-1:i+2])
+p.write_text(s)
+def insert(p,anchor,text,after=False):
+ p=Path(p); s=p.read_text(); assert s.count(anchor)==1,(p,anchor)
+ index=s.index(anchor)
+ if after:index=s.index('\n',index)+1
+ p.write_text(s[:index]+text+s[index:])
+insert('CONTENTS.md','## Mittag–Leffler functions and stochastic ordering',"""## Tricomi determinants
+
+| Result | Finding | Lean | Evidence |
+| :--- | :--- | :---: | :--- |
+| [Simon's Tricomi determinant conjecture](results/simon-tricomi-wronskian/) | The weighted determinant has strictly negative derivative for every order and all positive parameters above Simon's staircase, including the boundary. A ratio identity gives the sign even when the first moment diverges. | Not formalized | [Proof](results/simon-tricomi-wronskian/PROOF.md) · [Source comparison and self-audit](results/simon-tricomi-wronskian/audit.md) · [Exact check](results/simon-tricomi-wronskian/check_identity.py) |
+
+""")
+insert('docs/lean-status.md',"| Simon's stable-infimum conjecture |","""| Simon's Tricomi determinant conjecture | Not formalized | Complete proposed written proof of strict decrease for all orders on the parameter staircase. The [self-audit and exact checks](../results/simon-tricomi-wronskian/audit.md) cover the derivative identity and the boundary indices. No independent review. |
+""",True)
+insert('scripts/build_site.py','"simon-stable-infimum",',"""    "Simon's Tricomi determinant conjecture": "simon-tricomi-wronskian",
+""",True)
+insert('site/search-aliases.json','  "fu-tang-han-zeng-gamma":',"""  "simon-tricomi-wronskian": ["Thomas Simon", "arXiv:1207.6464", "Produit Beta-Gamma et régularité du signe", "Tricomi U", "Wronskien", "weighted Hankel determinant", "confluent hypergeometric function of the second kind", "sign regularity", "beta-gamma product"],
+""")
+assert slug in json.loads(Path('site/search-aliases.json').read_text())
+insert('HISTORY.md','# History',"""
+## 12 December 2026 — Simon's Tricomi determinant conjecture
+
+The [derivative identity](results/simon-tricomi-wronskian/PROOF.md) proves strict decrease for every order throughout Simon's staircase. The [source comparison and self-audit](results/simon-tricomi-wronskian/audit.md) include the edge where a moment index vanishes. This is a proposed written proof without independent review or Lean verification.
+""",True)
+insert('docs/verification.md','The [Ferreira–Simon beta-prime proof]',"""The [proof of Simon's Tricomi determinant conjecture](../results/simon-tricomi-wronskian/PROOF.md) is analytic. The [exact regression](../results/simon-tricomi-wronskian/check_identity.py) checks the differentiated determinant identity on 78 rational arrays through order six. The [self-audit](../results/simon-tricomi-wronskian/audit.md) explains the two shifts of the moment index and the boundary cases.
+
+```bash
+python3 results/simon-tricomi-wronskian/check_identity.py
+```
+
+""")
+insert('.github/workflows/verify.yml','      - name: Check Ferreira-Simon beta-prime symbolic identities',"""      - name: Check Simon's weighted Tricomi determinant identity
+        run: python3 results/simon-tricomi-wronskian/check_identity.py
+""")
+src=Path('../work/research',slug)
+target.mkdir()
+for f in ['check_identity.py','proof.md','README.md','audit.md']:
+ data=(src/f).read_bytes()
+ out='PROOF.md' if f=='proof.md' else f
+ (target/out).write_bytes(data.replace(b'](proof.md)',b'](PROOF.md)'))
+assert (src/'proof.md').read_bytes()==(target/'PROOF.md').read_bytes()

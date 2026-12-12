@@ -1,0 +1,25 @@
+import json,requests,concurrent.futures,pathlib,time,subprocess,re
+from urllib.parse import quote
+d=pathlib.Path("prior")
+d.mkdir(exist_ok=True)
+urls={
+'original':'https://users.renyi.hu/~gyarfas/Cikkek/182_jcd1.pdf','question':'https://real.mtak.hu/162638/1/98.pdf','class':'https://arxiv.org/pdf/2011.13678','survey':'https://real.mtak.hu/162708/1/ejc40.pdf',
+'openai':'https://raw.githubusercontent.com/openai/math/main/CONTENTS.md','palomar':'https://data.palomar-registry.org/api/v1/results?q=Steiner%20triple','hex':'https://hexagonmath.org/api/v1/works?q=Steiner%20triple&per_page=100','mathdis':'https://mathdiscoveries.org/','aixiv':'https://aixiv.online/','epi':'https://erdosproblemaday.com/','trure':'https://trureturing.org/','list':'https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics','author':'https://users.renyi.hu/~gyarfas/',
+'cross':'https://api.crossref.org/works?query.title=Ramsey%20Steiner%20triple%20systems%20sail&rows=40',
+'arxiv':'https://export.arxiv.org/api/query?search_query=all:%22Steiner+triple%22+AND+all:%22sail%22&max_results=50',
+'semorig':'https://api.semanticscholar.org/graph/v1/paper/DOI:10.1002/jcd.21585/citations?fields=title,externalIds,publicationDate,abstract&limit=1000',
+'semsec':'https://api.semanticscholar.org/graph/v1/paper/arXiv:2011.13678/citations?fields=title,externalIds,publicationDate,abstract&limit=1000',
+}
+for s in ['W2755279689','W3107619927','W4296905093','W4318016882']:urls[s]='https://api.openalex.org/works?filter=cites:'+s+'&per_page=100'
+for i,term in enumerate(['"Steiner triple" AND "sail"','"Ramsey" AND "Steiner triple"','"monochromatic sail"','creators.name:Granath AND "Steiner"','"Steiner triple" AND "fan"','"C15" AND "Steiner triple"']):urls['dc'+str(i)]='https://api.datacite.org/dois?query='+quote(term)+'&page%5Bsize%5D=50'
+def fetch(pair):
+ k,u=pair
+ try:
+  h=requests.get(u,timeout=20)
+  (d/k).write_bytes(h.content)
+  if h.content[:4]==b'%PDF':subprocess.run(['pdftotext','-layout',d/k,d/(k+'.txt')],check=True)
+  print(k,h.status_code,len(h.content),flush=True)
+ except Exception as e:print(k,str(e)[:125],flush=True)
+if __name__=='__main__':
+ (d/'urls.json').write_text(json.dumps(urls,indent=2))
+ with concurrent.futures.ThreadPoolExecutor(6) as pool:list(pool.map(fetch,urls.items()))
