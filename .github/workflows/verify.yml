@@ -699,7 +699,9 @@ jobs:
       - name: Check the short-interval sieve and signed unit-fraction sums
         run: python3 results/erdos-295-unit-fraction-length/check_short_intervals.py
       - name: Check the local transversal estimates for Erdos problem 616
-        run: python3 -I -B results/erdos-616-local-transversals/check.py
+        run: |
+          python3 -I -B results/erdos-616-local-transversals/check.py
+          python3 -I -B results/erdos-616-local-transversals/check_linear_errors.py
       - name: Check geometric floor residues and upper gap examples
         run: |
           python3 -I -B results/erdos-349-geometric-completeness/check-single-ray.py

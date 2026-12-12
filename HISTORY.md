@@ -16,6 +16,10 @@ The [uniform bound](results/gyarfas-tree-ramsey/) is linear in the number of edg
 
 The [overlap-one partial results](results/blitvic-kammoun-steingrimsson-overlap-one/) give Stieltjes moments from the first occurrence for all sufficiently long patterns with fixed endpoint gap. They also give quantitative log-convexity, positivity of increasing orders of Hankel minors for late shifts, and Stieltjes tails under an endpoint inequality. The unrestricted question remains open.
 
+
+## 12 December 2026 — Linear error bounds for Erdős 616
+
+The [sharper proof](results/erdos-616-local-transversals/LINEAR-ERRORS.md) replaces $`10^{-28}`$ by $`10^{-8}`$ in the denominator of the upper bound. It controls every edge using two representatives and exploits a symmetry between three ways of splitting the same sets. The [checks](results/erdos-616-local-transversals/LINEAR-AUDIT.md) cover the constants and finite comparisons. The exact extremal function remains open.
 ## 12 December 2026 — A uniform gap of four between triangle Ramsey numbers
 
 The [four-cycle replacement](results/erdos-544-ramsey-gaps/) gives $`R(3,k+1)-R(3,k)\ge4`$ for all $`k\ge4`$, with equality at $`k=5`$. This partial result leaves the Erdős–Sós divergence problem open. The proof has author-side finite checks, no independent review and no Lean verification.
