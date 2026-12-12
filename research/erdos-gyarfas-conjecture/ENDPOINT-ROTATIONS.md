@@ -28,6 +28,58 @@ Each run meeting $A$ lies wholly in $A$, as both incident edges of each of its v
 
 If $G$ has no four-cycle and there are exactly three runs in $A$, another restriction follows. For any run end $x$ the three first vertices in the chosen order are the entire neighborhood of every outside neighbor of $x$. Two such neighbors would give a four-cycle. Therefore each run end has exactly one outside neighbor. All three runs are singletons with a common outside neighbor, or all three have at least two vertices and there are exactly two outside vertices touching run ends. In the latter case their triples partition the six run ends, one per run in each triple. This follows by counting the ends used in each run. It makes no assertion about attachments confined to the interiors of runs.
 
+## The second vertex of a run forces six runs
+
+Use a nonempty family $\mathcal R$ of runs, with $r$ members. It suffices to assume the following two conditions.
+
+1. Both vertices flanking each run on the path are in $E$.
+2. Each component of $G-V(H)$ meeting a run in the family by an edge has all its attachments in those runs.
+
+These hold in the preceding consequence, with all the runs in $A$. In a cubic graph, condition 2 is automatic for the family of all runs. More generally one can use the connected components of the incidence graph of the runs and the outside components whenever there are no outside contacts of higher degree in $H$. A flanking vertex cannot flank two runs, since it can start a path but both edges to those runs would be forced. The two flanks of the same run are distinct by simplicity of the spanning path.
+
+Assume $G$ has no four-cycle or eight-cycle. Then
+
+* If any run in the family has at least three vertices, $r\ge 6$.
+* For $r\le 5$, the only possible patterns of attachments to the family are the following. Either one outside vertex meets all the runs, all singletons, or $r=5$ and two outside vertices each meet three runs with exactly one run in common. In the latter case the common run is a singleton contacted by both, or has two vertices, one contacted by each. The four other runs are singletons.
+
+These are necessary conditions. No existence assertion is intended.
+
+**Splicing.** If two disjoint edges of the original path in order are $ab$ and $cd$, it is impossible to join $a$ to $c$ and $b$ to $d$ by internally disjoint paths each with nonempty interior outside $H$. Follow the path through $a$, go to $c$, traverse the intervening segment backwards to $b$, go to $d$ and continue. In particular, for two different outside vertices $w,t$, there is at most one oriented edge of the path from a neighbor of $w$ to a neighbor of $t$. Two such edges cannot be consecutive either, since $w$ could be inserted into the first one. In fact the same bound holds for contacts of any two distinct outside components, by joining the contacts through their respective components.
+
+**First positions.** Call the first and last vertices of a run its ends, counting a singleton only once. All other vertices of a run are internal. If an outside vertex contacts an end, start a spanning path of $H$ at the corresponding flank. Exchange shows that this outside vertex is isolated outside $H$ and all its contacts are first positions in the resulting order. In particular it has no internal contact. This conclusion applies separately to every outside neighbor of every end.
+
+**Second positions.** Choose a run of at least three vertices and start at its flank, in order $u,x,y,\ldots$ with $y$ internal. Let $w$ be any outside neighbor of $y$. We prove that $w$ is isolated outside $H$ and **every** neighbor of $w$ is the second position of a different run in this order.
+
+Suppose first $w$ has an outside neighbor $v$. The path $v,w,y,\ldots$ has the original maximum order. All neighbors of $v$ other than $w$ are on the retained segment, and can only be internal run vertices by the two conditions and the first-position result. Choose one such vertex $b$ other than $y$, possible by minimum degree. Its predecessor $a$ in the original order belongs to the same run and lies on the retained segment. Rotating at $b$ exposes $a$, so every outside neighbor of $a$ must be $w$ or $v$. An edge to $v$ inserts $v$ between $a,b$ on the original path. An edge to $w$ gives the four-cycle $a,w,v,b,a$. This contradicts the required outside neighbor of $a$.
+
+Thus $w$ has only internal contacts. For any such contact $b$ after $y$, write $a$ for its predecessor. In particular $a\ne y$ by insertion of $w$. In the order $w,y,\ldots,a,b,\ldots$ rotate at $b$, and prepend any outside neighbor $t$ of $a$. Insertion excludes $t=w$. The new path
+
+```math
+t,a,\ldots,y,w,b,\ldots
+```
+
+again has maximum order, with the segment from $a$ to $y$ in reverse. All neighbors of $t$ lie on this path and $tw$ is absent because $w$ is isolated outside $H$.
+
+Suppose $a$ is internal. Then every contact of $t$ is internal. For each contact $f$ other than $a$, let $e$ precede $f$ in the new order. The contact $f=b$ is excluded by inserting $t$ into $ab$. Thus $e$ is in the same run as $f$ and $ef$ is an original path edge, possibly reversed. Rotation at $f$ exposes $e$. Its required outside neighbor can only be $t$ or $w$. The former inserts into $ef$ on the original path, so $e$ contacts $w$.
+
+Now every neighbor of $t$ lies on an original path edge joining a contact of $w$ to a contact of $t$, including $a$ via $ab$. There are at most two such edges by splicing, one in each direction. No edge can contain two contacts of $t$ by insertion. This contradicts $d_G(t)\ge 3$. Thus $a$ is a run end, and $b$ is second in its run, as claimed.
+
+**Counting.** Put $d=d_G(w)\ge3$ and denote the first two positions of these $d$ runs by $x_i,y_i$, with $w$ adjacent to $y_i$. Choose an outside neighbor $z_i$ of each $x_i$. They are distinct by splicing at $x_i y_i,x_j y_j$. Moreover $z_i$ cannot touch *either* end of any of the other $d-1$ runs. To see this, start at the flank next to $x_i$ and apply both position results again. Every $y_j$ is second in its run in that order. Every contact of $z_i$ is first in its run. A contact of $z_i$ in the run of $y_j$ would now allow splicing, even if that run has reversed.
+
+Two different $z_i,z_j$ cannot have a common contact $h$ on a remaining run. Otherwise
+
+```math
+z_i,x_i,y_i,w,y_j,x_j,z_j,h,z_i
+```
+
+is an eight-cycle. Consequently the $d$ vertices $z_i$ need at least $2d$ distinct ends of the $r-d$ remaining runs. Hence $r\ge 2d\ge6$.
+
+**At most five runs.** Each run now has one or two vertices. To each outside vertex touching the family assign the set of runs it contacts, of size at least three. Two such sets intersect in at most one run. Indeed, if both outside vertices touch the same end, start at its flank. A second common run would have the same first contact for both, giving a four-cycle. Otherwise two common runs must both have two vertices, with opposite ends touched. Start at a flank corresponding to the first outside vertex. The two directed run edges permit splicing via the two outside vertices, a contradiction.
+
+If there are two sets, their union has at least five elements. With $r\le5$ this forces two triples meeting in one run. No third set can meet each in at most one and still have size at least three. Every end needs a contact and every outside vertex meets at most one end of a run. This gives exactly the stated restrictions.
+
+In the single outside vertex case the $2r$ flanks are also independent. Indeed, start at any flank $u$. If another flank $v$ adjacent to $u$ follows its singleton, rotation at $v$ exposes that degree-two vertex. If $v$ precedes its singleton, the exchange inequality at that singleton excludes the edge $uv$. For the family of all runs in a connected cubic graph the single outside vertex case would mean precisely one vertex missing from a longest path and three singleton runs.
+
 ## Why endpoint tests alone fail, even on 2-connected induced candidates
 
 Build three disjoint copies of the six-cycle in order $0,1,4,5,2,3,0$. In each copy add internally disjoint paths $1$ to $2$ and $3$ to $4$, each of length $L\ge 2$ with fresh internal vertices. Add two vertices $s,t$, joining $s$ to each $0$ and $t$ to each $5$. Denote the resulting graph by $H_L$. It has $6L+14$ vertices and is 2-connected. Each arm is a cycle with two added ears and remains connected after one vertex deletion. A deleted hub leaves all arms attached to the other hub. A deletion in one arm leaves it attached at least at one end, and the other arms join the hubs.
