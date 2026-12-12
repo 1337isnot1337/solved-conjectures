@@ -1,6 +1,6 @@
 name: verify conjecture results
 on:
-  # main is protected. Check proposed changes once, and direct research edits.
+  # Check proposed changes once, and direct research edits.
   push:
     branches: [research]
     paths: &computations
@@ -12,8 +12,14 @@ on:
       - '!**/*.md'
       - '!**/*.mdx'
       - '!**/*.markdown'
-      # The strategy checker reads the written proof.
+      # Include Markdown read as data when registering a verifier below.
+      - 'results/dobbertin-exclude-multiplicities/FINITE.md'
       - 'results/fiscus-grid-game/PROOF.md'
+      - 'results/hhp-gap-monotonicity/COUNTEREXAMPLE.md'
+      - 'results/hhp-gap-monotonicity/SPECTRUM.md'
+      - 'results/keszegh-palvolgyi-property-s/PROOF.md'
+      - 'results/kusner-l1/axis-pairs.md'
+      - 'results/rosa-skolem-pivots/construction.md'
       - 'lean/Conjectures/CutPeriodWeight*Tables.lean'
       - 'scripts/check_rainbow_star.py'
       - '.github/workflows/verify.yml'
