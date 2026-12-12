@@ -1,24 +1,12 @@
 # History
 
-## 12 December 2026 — Uncommonness in every odd length
-
-Added [Dong–Mani–Pham–Tidor’s odd-length conjecture](results/odd-linear-equations/). The [proof](results/odd-linear-equations/PROOF.md) gives a fixed saving below the random monochromatic proportion on integer intervals. Any finite list of these equations admits a single balanced coloring with simultaneous savings. The [author audit](results/odd-linear-equations/AUDIT.md) distinguishes the known three-variable case and the separate even-length question. No independent review or Lean verification.
-
-## 12 December 2026 — Interval arithmetic Ramsey multiplicity
-
-[The interval limit theorem](results/costello-elvin-interval-limit/) answers the question of Costello and Elvin for all homogeneous linear equations. It gives simultaneous Hausdorff convergence of the attainable color distributions for any fixed finite list of homogeneous systems, including proportional coordinates. The [progression application](results/costello-elvin-interval-limit/PROGRESSIONS.md) is partial on Erdős 1186. [Written proof and author audit](results/costello-elvin-interval-limit/AUDIT.md) without independent review or Lean verification.
-
-## 12 December 2026 — Fixed proportional discrepancy in arithmetic progressions
-
-[The paired-scale construction](results/erdos-176-proportional/) answers the interior exponential question in [Erdős 176](https://www.erdosproblems.com/176) negatively for every fixed positive proportion below one. It also gives a stronger lower bound at the previously resolved monochromatic endpoint. The [audit](results/erdos-176-proportional/AUDIT.md) records the sources, earlier constructions and finite checks. Written proof without independent review or Lean verification.
-
 ## 12 December 2026 — Quotient bounds for plateaued APN maps
 
 [Quotient and stability estimates](results/plateaued-apn-exclude-multiplicities/QUOTIENT.md) give uniform multiplicity bounds under changes to output coordinates. Mihaila–Thornburgh 8.2 remains open.
 
 ## 12 December 2026 — Proofs, counterexamples and partial results
 
-The [December 12 research record](docs/history-2026-12-12.md) links the written arguments and checks. It includes the [fast Johnson–Lindenstrauss embedding](results/fast-johnson-lindenstrauss/), the [triangle-free correspondence packing theorem](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/). The [partial results](CONTENTS.md#partial-results-on-open-problems) retain their open cases.
+The [December 12 research record](docs/history-2026-12-12.md) includes [three interval coloring theorems](docs/history-2026-12-12.md#interval-colorings), the Chen diameter supplement, [two results on exponential functionals](docs/history-2026-12-12.md#exponential-functionals), the [fast Johnson–Lindenstrauss embedding](results/fast-johnson-lindenstrauss/), [hard-core occupancy](results/davies-kang-occupancy/), [triangle-free packing](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/). See also [partial results](CONTENTS.md#partial-results-on-open-problems).
 
 ## 12 December 2026 — Tree chromatic Ramsey numbers
 
