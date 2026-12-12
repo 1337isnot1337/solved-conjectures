@@ -4,6 +4,10 @@
 
 The [December 12 research record](docs/history-2026-12-12.md) links the written arguments and checks. It includes the [fast Johnson–Lindenstrauss embedding](results/fast-johnson-lindenstrauss/), the [triangle-free correspondence packing theorem](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/). The [partial results](CONTENTS.md#partial-results-on-open-problems) retain their open cases.
 
+## 12 December 2026 — Two partial results on Erdős 158
+
+The [infinite construction and rectangle bound](results/erdos-158-two-representations/README.md) give a uniform counting exponent of $`\sqrt6-2`$ and a necessary condition for a counterexample at the square-root scale. The original problem remains open.
+
 ## 12 December 2026 — Hankel minors of packing counts
 
 The [overlap-one partial results](results/blitvic-kammoun-steingrimsson-overlap-one/) give Stieltjes moments from the first occurrence for all sufficiently long patterns with fixed endpoint gap. They also give quantitative log-convexity, positivity of increasing orders of Hankel minors for late shifts, and Stieltjes tails under an endpoint inequality. The unrestricted question remains open.
