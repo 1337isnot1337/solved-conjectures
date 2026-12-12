@@ -1,8 +1,8 @@
 # History
 
-## 11 December 2026 — Sharp rainbow seven-cycle densities and stability
+## 12 December 2026 — Rainbow seven-cycle densities and exact odd-cycle thresholds
 
-The [seven-cycle theorem](results/rainbow-seven-cycle/) determines the leading number of colors at every fixed interior density. It gives the same coefficient for a family of edges lying pairwise on common seven-cycles, and proves stability with a linear error at the threshold. A spectral proof of the cleaning step avoids Szemerédi’s regularity lemma. These results answer the five follow-up questions of Plasma AI. The earlier leading threshold asymptotic for Erdős 809 is credited to its original sources.
+The [rainbow cycle results](results/rainbow-seven-cycle/) give the sharp seven-cycle density curve and answer Plasma AI’s five questions, including quantitative stability and a proof avoiding graph regularity. For a range of odd lengths and edge counts above the threshold the [exact theorem](results/rainbow-seven-cycle/EXACT.md) determines the minimum palette, the minimum possible maximum size of a pairwise compatible family and all extremal graphs. The known leading threshold asymptotic of Erdős 809 keeps its original attribution.
 
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 

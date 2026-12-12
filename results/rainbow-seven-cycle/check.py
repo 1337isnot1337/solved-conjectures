@@ -1,4 +1,4 @@
-"""Finite checks for the seven-cycle proof. Standard-library Python 3."""
+"""Finite checks for rainbow odd cycles. Standard-library Python 3."""
 
 from itertools import combinations, product
 
@@ -169,8 +169,119 @@ def templates():
     print(f"Found common simple seven-cycles for {cases} edge pairs in test graphs.")
 
 
+def check_splits():
+    """Compare the rounding rule with all possible pairs of block capacities."""
+    from math import comb, isqrt
+    count = 0
+    for n in range(8, 151):
+        m = n // 2
+        caps = [(comb(p + 1, 2), comb(n - p, 2)) for p in range(m, n)]
+        for j in range(1, n + 1):
+            e = n*n // 4 + j
+            t = isqrt(j - 1) + 1
+            if n % 2 == 0 and t * (t - 1) >= j:
+                t -= 1
+            excess = t * (t + 1 - n % 2) - j
+            big, small = caps[t]
+            assert 0 <= excess < 2*t and big + small == e + excess
+            # For A >= B with A+B >= e, minimizing max(x,e-x) over
+            # e-B <= x <= A gives max(ceil(e/2), e-B).
+            optima = [(max((e+1)//2, e-b), i)
+                      for i, (a, b) in enumerate(caps) if a+b >= e]
+            assert min(optima) == (big-excess, t)
+            assert sum(v == e-small for v, _ in optima) == 1
+            assert big-excess > small
+            if j == 1:
+                assert e-small == comb(m+2, 2) - (1 - n % 2)
+            count += 1
+    print(f"Checked {count} choices of order and excess against all splits.")
+
+
+def check_labels():
+    """Exhaust the four incident label sets for up to four labels."""
+    count = admissible = 0
+    for u in range(5):
+        for a, c, b, d in product(range(1 << u), repeat=4):
+            count += 1
+            # Reject any distinct x,y as in the cycle test (5).
+            if any((s & t) >> x & 1 and (p | q) & ~(1 << x)
+                   for s, p in ((a, c), (c, a))
+                   for t, q in ((b, d), (d, b))
+                   for x in range(u)):
+                continue
+            admissible += 1
+            total = sum(w.bit_count() for w in (a, c, b, d))
+            assert total <= 2*u + max(0, 3-u)
+    print(f"Checked {count} label patterns, {admissible} allowed by (5).")
+
+
+def cross_tests():
+    """Test Section 5 by enumerating cycles before applying its local tests."""
+    a, b = range(5), range(5, 10)
+    left, right = a[:4], b[:4]
+    cross = list(product(left, right))
+    inside = set(combinations(a, 2)) | set(combinations(b, 2))
+    tests = hits = 0
+    for holes in (set(), {(0, 3), (5, 8)}):
+        remaining = inside - holes
+        # Mark 01 and 56. Allow all sixteen potential crossing edges.
+        adj = [set() for _ in range(10)]
+        for i, j in remaining | set(cross):
+            adj[i].add(j)
+            adj[j].add(i)
+        bit = {frozenset(e): 1 << i for i, e in enumerate(cross)}
+        found = {7: set(), 9: set()}
+
+        def visit(path, mask, marked):
+            u = path[-1]
+            if len(path) in found and marked and 0 in adj[u]:
+                found[len(path)].add(mask | bit.get(frozenset((u, 0)), 0))
+            if len(path) == 9:
+                return
+            for v in adj[u].difference(path):
+                pair = frozenset((u, v))
+                visit(path + (v,), mask | bit.get(pair, 0), marked or pair == {5, 6})
+
+        visit((0, 1), 0, False)
+        # Extend each cycle mask to all its supersets.
+        possible = []
+        for masks in found.values():
+            ok = bytearray(1 << len(cross))
+            for i in masks:
+                ok[i] = 1
+            for j in range(len(cross)):
+                for i in range(len(ok)):
+                    if i & (1 << j):
+                        ok[i] |= ok[i ^ (1 << j)]
+            possible.append(ok)
+
+        # Test two adjacent A vertices 0,1 and two adjacent B vertices
+        # 5,6. Use the actual neighborhoods, including both endpoint cases.
+        for mask in range(1 << len(cross)):
+            tests += 1
+            rows = [(mask >> (4*i)) & 15 for i in left]
+            n5 = sum(r & 1 for r in rows)
+            n6 = sum(r >> 1 & 1 for r in rows)
+            for i, k in ((0, 1), (1, 0)):
+                for j, h, deg in ((5, 6, n6), (6, 5, n5)):
+                    allowed = sum(1 << (v-5) for v in right
+                                  if v == j or v in adj[j])
+                    if not rows[i] & allowed:
+                        continue
+                    see_h = sum(1 << (v-5) for v in right if v in adj[h])
+                    if any(x in adj[k] and rows[x].bit_count() >= 3
+                           and (deg >= 3 or (rows[x] & see_h).bit_count() >= 3)
+                           for x in (2, 3)):
+                        assert all(ok[mask] for ok in possible), (holes, mask)
+                        hits += 1
+    print(f"Checked {tests} crossing patterns, {hits} oriented tests forced both lengths.")
+
+
 if __name__ == "__main__":
     arithmetic()
     density()
     core_checks()
     templates()
+    check_splits()
+    check_labels()
+    cross_tests()
