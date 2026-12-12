@@ -112,12 +112,14 @@ struct Graph {
     // Enumerate proper colorings of the complement of a maximal r-colorable
     // set, disregarding color permutations. A new color always gets index used.
     void enumerate(Mask left, int target, int used, std::array<Mask, k>& classes,
-                   Family& constraints, std::uint64_t& count) const {
+                   Family& constraints, Family& singleton, std::uint64_t& count) const {
         if (!left) {
             if (used != target) throw std::runtime_error("unused color");
             Mask w = full;
             for (int i = 0; i < used; ++i) w &= neighbors(classes[i]);
             constraints.add(w);
+            for (int i = 0; i < used; ++i)
+                if (std::has_single_bit(classes[i])) singleton.add(w);
             ++count;
             return;
         }
@@ -125,7 +127,7 @@ struct Graph {
         for (int i = 0; i < std::min(target, used + 1); ++i) {
             if (adj[v] & classes[i]) continue;
             classes[i] |= bit(v);
-            enumerate(left ^ bit(v), target, std::max(used, i + 1), classes, constraints, count);
+            enumerate(left ^ bit(v), target, std::max(used, i + 1), classes, constraints, singleton, count);
             classes[i] ^= bit(v);
         }
     }
@@ -144,14 +146,32 @@ int main() {
         for (int r = 2; r < k; ++r) {
             level = Graph::next_level(level, independent);
             maximal[r] += level.size();
-            Family constraints;
+            Family constraints, singleton;
             std::array<Mask, k> classes{};
             auto start = colorings[r];
             for (Mask t : level)
-                g.enumerate(full ^ t, k - r, 0, classes, constraints, colorings[r]);
+                g.enumerate(full ^ t, k - r, 0, classes, constraints, singleton, colorings[r]);
             if (start == colorings[r]) throw std::runtime_error("no five-coloring");
             constraints.upward();
             int value = constraints.minimum_transversal();
+            // A private label outside the palette is a singleton in the complement.
+            singleton.upward();
+            if (singleton.bits != constraints.bits) {
+                std::array<int, n + 1> gaps{};
+                std::cerr << "row " << number << " r=" << r << " private minimum "
+                          << singleton.minimum_transversal() << " minimal missed masks";
+                for (Mask x = 0; x <= full; ++x) {
+                    if (!constraints.has(x) || singleton.has(x)) continue;
+                    ++gaps[n - std::popcount(x)];
+                    Mask rest = x;
+                    while (rest && !constraints.has(x ^ low(rest))) rest &= rest - 1;
+                    if (!rest) std::cerr << ' ' << x;
+                }
+                std::cerr << " gaps by selected size";
+                for (int i = 0; i <= n; ++i) if (gaps[i])
+                    std::cerr << ' ' << i << '=' << gaps[i];
+                std::cerr << '\n';
+            }
             ++freq[r][value];
             std::cout << ' ' << value;
         }
