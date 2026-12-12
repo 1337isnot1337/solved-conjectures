@@ -20,6 +20,8 @@ There is no uniform lower bound here on the expansion of an arbitrary 2-connecte
 
 **Larger allowance without 4-cycles.** The [constant allowance supplement](VARIABLE-EXPANSION-POLES.md) replaces $`n/P(r)`$ in the degree-two hypothesis by $`n/1000`$ when the graph has no 4-cycle. It also gives the avoidance and disjoint packing statements below for that setting. A 4-cycle already answers the original question in a graph containing one. That case is retained in the present proof because an exact interval is a stronger conclusion.
 
+**Sparse cuts.** The [separator consequence](VARIABLE-EXPANSION-CUTS.md) analyzes failed attempts to build the interval and gives a polynomial deletion bound for a minimum-order obstruction in the larger class allowing two degree-two vertices. It imposes no degree cap.
+
 ## Proof conventions and strategy
 
 Set $`L=\log(2n)`$ with natural logarithms. In this proof $`O_r(f)`$ always means an upper bound $`C r^C f`$ for an absolute constant $`C`$, with the constant allowed to change. Every requirement expressed as a sufficiently large polynomial or a sufficiently small reciprocal polynomial has this uniform meaning. The proof uses a fixed number of such choices in order. For fixed $`a,b`$ we can impose $`n\ge C r^a L^b`$ by imposing a polynomial lower bound on $`n`$ in terms of $`r`$, since $`L^b\le\sqrt n`$ for large enough $`n`$. No iteration raises a loss factor to a power depending on $`r`$ or $`L`$.

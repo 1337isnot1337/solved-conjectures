@@ -1,4 +1,4 @@
-"""Small finite checks for VARIABLE-EXPANSION.md and its poles supplement.
+"""Small finite checks for VARIABLE-EXPANSION.md and its supplements.
 
 Use Python 3.12 and NetworkX 3.7 without -O. These checks neither certify
 the asymptotic inequalities nor perform a counterexample search.
@@ -6,6 +6,7 @@ the asymptotic inequalities nor perform a counterexample search.
 
 from collections import Counter
 from itertools import combinations, product
+from math import gcd
 
 import networkx as nx
 
@@ -153,6 +154,38 @@ def check_tree(g, y, radius, cap):
     return tested, len(jumps), sum(d < 0 for d in jumps)
 
 
+def check_rigid():
+    """No internal bad vertex, allowing two bad terminals in Lemma 1."""
+    counts = Counter()
+    for g in nx.graph_atlas_g():
+        if len(g) < 3 or not nx.is_connected(g):
+            continue
+        if any(len(set(g[x]) & set(g[y])) > 1 for x, y in combinations(g, 2)):
+            continue
+        for x, y in combinations(g, 2):
+            h = g.copy()
+            h.add_edge(x, y)
+            if not nx.is_biconnected(h):
+                continue
+            inside = set(g) - {x, y}
+            b = {v for v in inside if g.degree(v) == 2}
+            if any(len(b.intersection(g[v])) > 1 for v in inside):
+                continue
+            counts["eligible"] += 1
+            lengths = {len(p) - 1 for p in nx.all_simple_paths(g, x, y)}
+            if gcd(*(k - min(lengths) for k in lengths)) in (1, 2):
+                continue
+            assert b == inside
+            if g.degree(x) == 1:
+                assert max(lengths) <= 3
+                counts["paths"] += 1
+            else:
+                assert lengths == {3} and g.degree(y) == g.degree(x)
+                counts["parallel"] += 1
+    assert counts["parallel"] > 0
+    print("Rigid network checks", dict(counts))
+
+
 def check_weighted():
     """Seek actual integer certificates for every edge off a shortest pair."""
     blocks = roots = forced = 0
@@ -209,6 +242,7 @@ if __name__ == "__main__":
         raise RuntimeError("Run with assertions enabled")
     check_terminals()
     check_weighted()
+    check_rigid()
     graphs = [nx.random_regular_graph(3, 160, seed=i) for i in range(8)]
     graphs += [nx.path_graph(161), nx.barbell_graph(21, 110), nx.star_graph(159),
                nx.convert_node_labels_to_integers(nx.grid_2d_graph(12, 13))]
