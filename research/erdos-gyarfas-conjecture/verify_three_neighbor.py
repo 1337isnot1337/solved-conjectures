@@ -1,4 +1,4 @@
-"""Short returns in disjoint 6- and 10-cycles. Run with plain Python 3."""
+"""Star contractions and short returns in disjoint 6- and 10-cycles. Run with plain Python 3."""
 
 from itertools import product
 
@@ -14,7 +14,44 @@ def check(turns):
     raise AssertionError(turns)
 
 
+def check_stars():
+    """Test possible two-block neighborhoods using just the mandatory edges."""
+    cases = 0
+    for external in range(3):
+        # Keep 3-external leaves so the center still has degree three.
+        leaves = list(range(1, 4 - external))
+        b = leaves + ([0] if external >= 1 else [])
+        c = leaves + ([0] if external == 2 else [])
+        for first, second in product([None, *b], [None, *c]):
+            graph = {}
+
+            def edge(x, y):
+                graph.setdefault(x, set()).add(y)
+                graph.setdefault(y, set()).add(x)
+
+            for u in leaves:
+                edge(0, u)
+            for name, contacts, center in [('B', b, first), ('C', c, second)]:
+                for u in contacts:
+                    edge(u, (name, u))
+                    if u != center:
+                        edge((name, u), (name, center))
+
+            def forbidden(path):
+                if len(path) in (4, 8) and path[0] in graph[path[-1]]:
+                    return True
+                return len(path) < 8 and any(
+                    forbidden([*path, w]) for w in graph[path[-1]] if w not in path
+                )
+
+            if not any(forbidden([v]) for v in graph):
+                raise AssertionError((external, first, second))
+            cases += 1
+    print(f"All {cases} star neighborhoods force a square or octagon.")
+
+
 def main():
+    check_stars()
     rings = (6, 10)
     closures = [(n, d) for n in rings for d in range(1, n // 2 + 1)]
     odd = [(n, d) for n, d in closures if d % 2]

@@ -9,8 +9,9 @@ The following restrictions hold.
 1. Every vertex lies on a cycle of length in $`\mathcal D+2`$ that has no chord incident with the vertex. We give the exact path and linkage tests for a family of simultaneous neighbor repairs.
 2. With $n_3$ cubic vertices, at most $2n_3$ unordered pairs of distinct vertices have no path of length in $`\mathcal D`$. Missing turns give an exact formula. Minimizing edges as well saves at least one more pair per higher-degree vertex and per all-cubic triangle.
 3. If $G$ is cubic and equality holds, its cycles of length in $`\mathcal D+2`$ form a partition into induced cycles. At least one has length at least 18. Every edge $uv$ admits vertex-disjoint cycles through $u$ and $v$ respectively with length sum in $`\mathcal D+2`$.
+4. Contracting an arbitrary forest of stars on edges in no triangle preserves minimum degree at least three. In particular, if the union of all cycles of lengths $D+2,D+4,\ldots,D+2j$ over all $D\in\mathcal D$ is disconnected, any cut between its components must be crossed at least $2j+2$ times by one cycle. This gives a connectivity threshold of order $\sqrt{n\log n}$.
 
-The last length bound will follow from a separate statement about arbitrary disjoint 6- and 10-cycles with external matching edges. It does not bound the order. Overlaps of the covering cycles and longer cycles remain substantial obstacles.
+The ring length bound in item 3 will follow from a separate statement about arbitrary disjoint 6- and 10-cycles with external matching edges. It does not bound the order. Overlaps of the covering cycles and longer cycles remain substantial obstacles.
 
 ## Deleting a vertex
 
@@ -75,6 +76,89 @@ All-cubic triangles are vertex-disjoint since sharing an edge would make a squar
 
 Contract the triangle to a single vertex, simplifying. The new vertex has degree three. A forced dyadic cycle lifts by choosing the two-edge route inside the triangle to a cycle of length $D+2$. Write the route as $x,z,y$, so at $z$ the internal turn is realized. If $t(x)=1$, the chord-free-at-$`x`$ witness must still use the exterior edge at $x$ and the edge $xz$. It cannot visit $y$, which would make $xy$ a chord. It must therefore leave $z$ by the exterior edge at $z$. The same applies to $y$ if $t(y)=1$. These two possible additional turns at $z$ are distinct. Every endpoint with more than one realized turn already contributes a unit itself. Thus the three vertices together contribute at least two, which pays for half their covered edges to $B$ and one more. Summing proves the claim.
 
+## Contracting disjoint stars
+
+**Lemma.** Let $H$ be a finite simple graph of minimum degree at least three with no cycles of lengths four or eight. Take any forest $K$ of vertex-disjoint stars whose edges lie on no triangle of $H$. Contract each star and simplify. The resulting simple graph still has minimum degree at least three.
+
+Here stars mean the nontrivial components of $K$. They need not be components of $H$. Call each vertex outside the stars a singleton block. In any block distinct vertices are either adjacent along $K$ or are fellow leaves. No vertex outside a block is adjacent to two of its vertices. This would give a triangle through an edge of $K$ or a square. Hence singleton blocks retain their degree. Inside any star the leaves are independent by the triangle assumption.
+
+Suppose the star with center $x$ gives a vertex of degree at most two. Each leaf $u$ has at least two neighbors outside the star and they belong to distinct blocks. Thus there are exactly two neighboring blocks $B,C$, and each leaf has a neighbor $b_u$ in $B$ and $c_u$ in $C$. For distinct leaves $u,v$ the contacts $b_u,b_v$ are distinct and likewise $c_u,c_v$. The paths inside $B$ and $C$ between the two pairs of contacts each have length one or two. They cannot both have length two, since the paths and the four contact edges would give an octagon.
+
+If $x$ has a neighbor $y$ in $B$, then $y$ is distinct from and nonadjacent to each $b_u$ by the triangle and square conditions. Hence $y$ and all the $b_u$ are fellow leaves of $B$. The same holds for $C$ if $x$ has a neighbor there. Count the external neighbors of $x$.
+
+- If there are two, one lies in each block. For any leaf $u$ the routes from $x$ to $u$ via those blocks both have length four, giving an octagon.
+- If there is just $y$ in $B$, choose two leaves $u,v$ of the star at $x$, possible by minimum degree. Then $c_u,c_v$ must be adjacent. With $z$ the center of $B$ we get the octagon $x,u,c_u,c_v,v,b_v,z,y,x$.
+- Otherwise there are at least three leaves. Each of $B,C$ has at most one center. For every two leaves, one must meet a center since otherwise both inside paths have length two. Thus there are exactly three leaves and two different ones $u,v$ meet the centers of $B,C$ respectively. Writing $w$ for the third, we get the octagon $x,u,b_u,b_w,w,c_w,c_v,v,x$.
+
+This proves the lemma. For single-edge stars this is [Derek Blair's matching contraction](https://github.com/derekblair/math-proofs/blob/07cd3e281292b9e13387a5982d4298a4bdfb8d5c/research/erdos-gyarfas-planted-root-spectra/PLANTED-SHORE.md). Multiple leaves allow parallel edges between blocks before simplification, which is why the absence of octagons enters.
+
+The [local check](verify_three_neighbor.py) also constructs the mandatory edges of a putative two-block neighborhood. For $a=0,1,2$ external neighbors of $x$ retain just $3-a$ leaves, and name a contacted vertex or a fresh vertex as the center in each neighboring block. This gives $4\cdot4+4\cdot3+3\cdot3=37$ cases. A direct simple-path search closes a square or octagon in all of them.
+
+**Exact test.** Return to the order-minimal $G$. For every nonempty $K$ as in the lemma there is a cycle $Z$ with
+
+```math
+\lvert Z\rvert=D+\lvert E(Z)\cap E(K)\rvert,\qquad
+D\in\mathcal D,\quad \lvert E(Z)\cap E(K)\rvert\ge 1,
+```
+
+meeting each star in at most a single path of that star, allowing a single vertex. Indeed lift a forced dyadic cycle in the quotient by any representatives of its edges and connect the ends within each visited block by its unique tree path. Distinct blocks ensure simplicity, and zero shift would already give a dyadic cycle. Conversely such a cycle projects to a simple dyadic cycle since the visits to each block are contiguous and $D\ge 4$. In particular the shift is at most the sum over stars of two for a star with at least two leaves and one for a single edge.
+
+## Cuts between components of the covering cycles
+
+For each integer $j\ge 1$ write $F_j$ for the spanning subgraph consisting of the edges of all cycles of lengths
+
+```math
+D+2i,\qquad D\in\mathcal D,\quad 1\le i\le j.
+```
+
+In particular the deletion argument gives $\delta(F_1)\ge 2$. Every triangle has all its vertices in one component of $F_1$. Indeed contract the triangle. Its vertices have disjoint sets of external neighbors by square exclusion and the new vertex has degree at least three. A dyadic cycle through it lifts using the two-edge arc through the third vertex.
+
+**Cut assertion.** Take any nontrivial bipartition of $V(G)$ with minimum degree at least two on each induced side. Among the crossing edges retain any inclusion-minimal set $E$ that keeps minimum degree at least three in the whole graph, preserving all edges within sides. Then there is a simple cycle in this graph with exactly $D$ edges within sides for some $D\in\mathcal D$, and a positive even number of crossing edges.
+
+In particular, for any partition into two nonempty unions of components of $F_j$, **one simple cycle crosses at least $2j+2$ times**. The multigraph obtained by contracting the components of $F_j$ and discarding loops is $(2j+2)$-edge-connected if it has at least two vertices.
+
+To prove the assertion, $E$ is nonempty since otherwise each side contradicts order minimality. Each retained crossing edge has an endpoint of internal degree two with just that crossing edge, or it could be deleted. Thus the nontrivial components of the crossing graph are stars. Choose either center for a single edge.
+
+Contract all these stars and simplify. A vertex off the stars keeps all its neighbors distinct since they lie on its own side. Two in the same star would be leaves, giving a square with the center. For a star centered at $x$, its at least two neighbors on its own side have distinct images by the same argument. Fix a leaf $u$. At most one neighbor of $u$ on its own side can be a fellow leaf, by square exclusion. Take another such neighbor $w$. Its image differs from that of every same-side neighbor $y$ of $x$. Indeed $w,y$ on opposite sides in one star would give a retained edge $wy$ and the square $xuwyx$. Thus the star has at least three distinct neighbors after contraction.
+
+The resulting smaller simple graph has a dyadic cycle. Lift its edges to edges within the two sides. At each visited star join their ends by its unique path of length zero, one or two. These paths lie in disjoint sets and the cycle is simple. It must use at least one crossing edge or it would already be dyadic in $G$. It crosses evenly. For a cut between unions of components, a crossing count in $`\{2,4,\ldots,2j\}`$ would put a crossing edge in $F_j$, proving the stronger conclusion.
+
+The count uses at most two edges of each star and at most one of each single-edge star. In particular, every cut between unions of components of $F_j$ still has a crossing edge if all edges at any $j$ original vertices and one further edge are discarded. The vertices here are vertices of $G$, before any contractions.
+
+### Odd cycles for simultaneous choices of edges
+
+Take any star forest $K$ of edges outside $F_j$ and on no triangle. Write $m$ for its number of edges. For each nonempty subset $S$ of these edges with at most $2j+1$ elements the exact test applied to $S$ gives a cycle $Z$ satisfying
+
+```math
+\lvert Z\rvert=D+s,\qquad s=\lvert E(Z)\cap S\rvert\in\{1,3,\ldots,2j+1\}.
+```
+
+Indeed any even positive $s$ in range would put a selected edge in $F_j$. In particular for any two edges of $K$ some cycle of length in $`\mathcal D+1`$ contains exactly one of them.
+
+Form a binary matrix with columns indexed by $E(K)$ and rows the edge incidences of cycles of lengths $D+s$ for all odd $s$ from one through $2j+1$. Any $2j+1$ or fewer columns are linearly independent over $`\mathbb F_2`$, since every nonempty sum of them has a row of odd weight on the chosen columns. In particular its rank $d$ satisfies
+
+```math
+2^d\ge \sum_{i=0}^{j}\binom mi.
+```
+
+Indeed all sums using at most $j$ columns are distinct. If $G$ minimizes the number of edges at its order, the forest $K$ may include **all** edges outside $F_j$ that are on no triangle. Each such edge has a cubic endpoint and each cubic vertex has at most one edge outside $F_j$. Edges joining different components of $F_j$ automatically meet the triangle condition.
+
+### A bound on the number of components
+
+Let $n=\lvert V(G)\rvert$, $c$ the number of components of $F_j$, and $b$ the number of edges of $G$ between distinct such components. Put $L=\lceil\log_2 n\rceil+1$. For every integer $h\ge 0$ with $(2h+1)L\le j+2$ we have, if $c\ge 2$,
+
+```math
+(j+1)c\le b\lt 4\left(c+\frac n{h+1}\right).
+```
+
+The lower bound sums the cut assertion over single components. For the upper bound take a rooted spanning tree in each component. Repeatedly remove a subtree at a deepest vertex of height at least $h$, measuring height in the current tree. Each such piece has height exactly $h$ and at least $h+1$ vertices. There is at most one leftover tree per component. Thus we have $N\le c+n/(h+1)$ disjoint tree pieces of diameter at most $2h$, also $N\le n$.
+
+Bipartition each tree, independently flipping the two colors uniformly. Some choice leaves at least $b/2$ of the intercomponent edges joining opposite colors. Keep just these edges in a multigraph on the pieces. Any circuit on $r$ distinct pieces, allowing two parallel edges when $r=2$, lifts via the unique tree paths to an even simple cycle in $G$ of length at most $(2h+1)r$. A tree path can have length zero, but two parallel edges cannot have the same two ends in $G$. All these cycles have length greater than $2j+4$, since a square is forbidden and every even length from six through $2j+4$ is included using $D=4$ in the definition of $F_j$.
+
+If $b\ge 4N$, the multigraph has at least $2N$ edges. It has no parallel edges by the preceding bound. Repeated deletion of vertices of degree at most two leaves a nonempty subgraph of minimum degree at least three, since the last vertex would remove no edges. A breadth-first search out to depth $L$ would reach at least $1+3(2^L-1)$ vertices unless there were a cycle of length at most $2L$. Indeed a repeated child at a level or an extra edge from a level before the last gives such a cycle. This exceeds $N$, so a circuit lifts to a forbidden even cycle of length at most $(2h+1)2L\le 2j+4$.
+
+In particular $F_j$ is connected as soon as $(j-3)(h+1)\ge 2n$ for an allowed $h$. Choosing $h=\lfloor((j+2)/L-1)/2\rfloor$ when $j+2\ge L$ gives connectivity for $j$ of order $\sqrt{n\log n}$ with a sufficiently large constant. This conclusion allows overlapping cycles, and it does not give connectivity of $F_1$.
+
 ## The cubic case and a two-edge repair
 
 Now let $G$ be cubic. Let $M$ consist of edges lying on no cycle of length in $`\mathcal D+2`$. The other edges have degree at least two at every vertex. Thus $M$ is a matching, and its endpoints are exactly the vertices having $t(v)=1$. In particular
@@ -97,6 +181,31 @@ For each permutation, a dyadic cycle is forced. Its precise alternatives are as 
 Each listed traversal or pairing reverses to a dyadic cycle in the repair. In the second case $u$ and $v$ are on different cycles. In the third case the pairing of the paths matters.
 
 If $uv$ lies in $M$ between different components of $G-M$, neither the first nor the third alternative is possible. If $uv$ lies outside $M$ and $t(u)=t(v)=1$, then the third is impossible since the unique turns use $uv$. Choose the permutation avoiding the unique pair of neighbors used with $uv$ at the two ends. This also rules out the first alternative. Consequently when $M$ is perfect **every edge** satisfies the disjoint-cycle conclusion. At least one of those cycles uses a matching edge, since two rings have length sum zero modulo four.
+
+### Two independent shortenings at an edge
+
+Continue to take $u,v$ cubic but allow arbitrary degrees elsewhere. Assume neither $u$ nor $v$ lies on a triangle. For positive $j$ write $S_j(u)$ for the existence of a cycle of length in $`\mathcal D+j`$ through $u$ avoiding $v$, and write $S_j(v)$ symmetrically. Write $C_j$ for the existence of a cycle of length in $`\mathcal D+j`$ with $uv$ as a chord. Then
+
+```math
+\text{for each }\alpha,\beta\in\{1,2\},\qquad
+S_\alpha(u)\ \lor\ S_\beta(v)\ \lor\ C_{\alpha+\beta}.
+```
+
+Delete $u,v$. On the $a$ side, join the two neighbors by an edge if $\alpha=1$, and identify them if $\alpha=2$. Do the same on the $b$ side with $\beta$. There is no existing edge inside either pair and neither pair has a common neighbor after deletion, by the triangle hypothesis and square exclusion. There is no edge across the pairs. Thus an identification gives degree at least four, and even a vertex adjacent to one terminal in each pair loses no degree. The smaller graph has a dyadic cycle.
+
+For an added edge used by the cycle, restore its two-edge path through the deleted vertex. At an identified vertex follow the original incidences. If both belong to the same terminal, restore only that terminal. If they belong to different terminals, insert the two-edge path through the deleted vertex. The two restorations are disjoint and preserve simplicity. At least one length changes. The changes are independently either zero or $\alpha$ on the first side, zero or $\beta$ on the second. When both are positive, the lifted cycle passes through both $u$ and $v$ without using their edge.
+
+Say a vertex **marks** an incident edge if every cycle through it of length in $`\mathcal D+2`$ uses that edge. For an edge marked at both ends the tests give the following consequences.
+
+- $C_4$ holds, since $S_2(u)$ and $S_2(v)$ are impossible. Here the subscript is a shift, not the number of vertices of the cycle. If its length is $D+4$, then $D\ge 8$. Removing $u,v$ leaves two disjoint paths, each joining the two sides, of length sum $D$.
+- At least one of $S_1(u),S_1(v)$ holds, since $C_2$ is impossible.
+- If either $S_1(u)$ or $S_1(v)$ fails, $C_3$ holds by the corresponding mixed choice.
+
+The powers in different tests need not coincide. More explicitly, if the paths from the first test have lengths $p,q$, the chord closes cycles of lengths $p+3$ and $q+3$. Neither length is dyadic. For example when $D=8$, the only unordered options for $(p,q)$ are $(2,6)$ and $(4,4)$, since $(3,5)$ would give an octagon.
+
+In a triangle-free cubic $G$ write $n$ for its order, $m$ for the size of $M$ and $s$ for the number of vertices with $t(v)=3$. A vertex marks exactly $3-t(v)$ edges. There are $n+2m-s$ marks and only $3n/2-m$ edges eligible for a mark. Thus at least $3m-n/2-s$ edges are marked at both ends. This bound can be vacuous. In the perfect case every ring edge is marked at both ends. The chord witnesses are not claimed to be distinct.
+
+The failure of one turn also has a single-vertex interpretation. If $u$ marks $uv$, delete $u$ and identify $a_0,a_1$. This gives a dyadic-free graph with precisely one degree-two vertex $v$, since a dyadic cycle would lift unchanged or through the missing turn. Its order is $n-2$ for $n$ the order of $G$. For any vertex other than $v$ not adjacent to $v$ in this graph, adding the missing edge to $v$ therefore forces a path between them of length one less than a power. If there is no common cubic neighbor, identifying them instead forces a dyadic path. These implications concern the smaller graph, where the identified vertex can be internal to such a path.
 
 For the next argument the main consequence of equality is that **every cycle using matching edges avoids both $`\mathcal D`$ and $`\mathcal D+2`$**.
 
