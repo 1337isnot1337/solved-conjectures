@@ -95,6 +95,12 @@ If deleting an edge leaves components of orders $`g\ge h`$, replacing it by a pa
 
 For an internal tree of any topology, separated sums of exterior arm orders identify the internal splits once the decorated arms are recovered. This gives density-one results for independent exterior orders in explicit intervals. [Theorem](docs/research-results/stanley-tree-subdivisions/ARBITRARY-CORE.md) · [Review](docs/research-results/stanley-tree-subdivisions/ARBITRARY-CORE-REVIEW.md)
 
+## Uncommon linear equations on intervals
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Dong–Mani–Pham–Tidor’s odd-length conjecture](results/odd-linear-equations/) | Every homogeneous equation of odd length at least three with nonzero integer coefficients of both signs is uncommon on the integers. One balanced coloring beats all individual random benchmarks for any fixed finite list of these equations. | ⬜ Not formalized | [Proof](results/odd-linear-equations/PROOF.md) · [Author audit](results/odd-linear-equations/AUDIT.md) · [Exact checks](results/odd-linear-equations/check_odd.py) |
+
 ## Commuting graphs of finite matrix rings
 
 | Result | Scope | Lean status | Evidence |
