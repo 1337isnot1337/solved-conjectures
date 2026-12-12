@@ -22,3 +22,7 @@ For the five-cycle we also obtain
 This removes an exponential loss in the previous upper bound. A random ordering uses two-edge walks whose last edge belongs to no triangle of its colour. The comparison with the triangle lower bound still has a polylogarithmic gap in the bases.
 
 Both proofs are analytic. Run `python3 -I -O -B verify.py` from this directory to check all 987 nonempty lists of up to three summaries in the specified three-time example, and all 5,778 pairs and 204,156 triples of an explicit colouring of 108 histories. The script also tests the neighbourhood and witness properties on all 13,922 labelled six-vertex graphs containing no five-cycle. There is no Lean formalization or independent review.
+
+## Further work on the open case
+
+The [local degree estimate](degrees.md) gives an upper bound of order $`(Ck^{1/3})^k`$ for five-cycle-free colourings in which every vertex sees at least a constant times a $`1/k`$ fraction of its radius-six ball in each colour at distance at most one. It also gives a weighted inequality for arbitrary colourings. This research step leaves the comparison open when the neighbourhoods have very different sizes.
