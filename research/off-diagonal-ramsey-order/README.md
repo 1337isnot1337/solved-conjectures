@@ -10,6 +10,8 @@
 
 A [common projection](quotients.md) of many ordered pairs at once extends the four-clique argument to all fixed dimensions. Subspace lists and a two-row test handle the boundary sizes. See the [self-audit](all-review.md) and [finite geometry checks](check_projection.py). The constant-factor question remains open here.
 
+**Further geometric progress.** The [alternating description](masked-rows.md) removes the minimum growing deficit from the estimate for one sparse pair. The [pencil estimates](pencil.md) and [pilot argument](pilot.md) give a cost of $O_d(q(b+1)(x+y+h))$ for logarithmic product deficit $b$, domain gaps $x,y$ and individual error parameter $h$. See the [review](masked-review.md). The ordered Ramsey argument still incurs losses over successive rounds.
+
 The [four-clique derivation](sequential.md) gives
 
 ```math
