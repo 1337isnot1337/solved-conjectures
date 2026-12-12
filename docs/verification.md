@@ -111,6 +111,17 @@ Run `python3 results/soukup-complementary-graph-product/verify_boolean_orders.py
 
 Run `python3 results/soukup-complementary-graph-product/verify_grid_patterns.py` to check both grid orientations, every permutation pair through arity six and a finite construction of reserved rational intervals. Run `python3 results/soukup-complementary-graph-product/verify_ordinal_decoders.py` to check the two-sign certificates on six vertices, disjoint-rectangle tests and the six-cycle obstruction. [Grid review](../results/soukup-complementary-graph-product/GRID-REVIEW.md) · [Ordinal comparison review](../results/soukup-complementary-graph-product/ORDINAL-REVIEW.md)
 
+## Kostrykin–Makarov–Motovilov subspace perturbation conjectures
+
+The [proofs](../results/kmm-subspace-perturbation/proof.md) are analytic. Neither uses a computational step. The following optional checks use SymPy 1.14.0 and NumPy 2.2.6 in CI.
+
+```sh
+python3 -I -B results/kmm-subspace-perturbation/check_identities.py
+python3 -I -B results/kmm-subspace-perturbation/stress.py
+```
+
+The first checks nine algebraic identities and rational examples of the reciprocal sum bound. The second tests the two local inequalities and the combined lower bound for 1024 matrices in each perturbation class. The [audit](../results/kmm-subspace-perturbation/REVIEW.md) records hypotheses and verification limits. No independent mathematical review or Lean formalization.
+
 ## Bourin’s crossed-Heinz inequality
 
 The [bounded-input-rank review](../results/bourin-crossed-heinz/INPUT-RANK-REVIEW.md) records two independent rational checks of the resolvent and the comparison budget. Run `python3 results/bourin-crossed-heinz/verify_fixed_input_rank.py` and `python3 results/bourin-crossed-heinz/verify_input_rank_schur.py`.

@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Kostrykin–Makarov–Motovilov subspace perturbation conjectures
+
+The [proposed proofs](results/kmm-subspace-perturbation/) give the sharp perturbation thresholds $`d/2`$ and $`\sqrt3\,d/2`$ for general and off-diagonal perturbations, respectively. A weighted interval estimate controls projection loss even for interlaced spectra. The optimal pointwise angle estimate is a separate question. The [audit](results/kmm-subspace-perturbation/REVIEW.md) documents the source statements, supplementary checks and absence of independent review or Lean verification.
+
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
