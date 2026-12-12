@@ -15,7 +15,7 @@ The inequality is domination of measures, so atoms are allowed. The maximum exis
 
 ```math
  \lim_{N\to\infty}\frac{g(N)^2}{N}=\frac{2}{\beta}\lt\frac52,\qquad
- \lim_{k\to\infty}\frac{n(k)}{k^2}=\frac{\beta}{2}\gt0.4019 .
+ \lim_{k\to\infty}\frac{n(k)}{k^2}=\frac{\beta}{2}\gt0.4025 .
 ```
 
 The numerical bounds use an [exact rational witness](witness.md) with a single atom and a piecewise constant density. Two-sided [finite brackets](brackets.md) determine the coefficient to arbitrary precision in principle. The [restricted version](restricted.md), with all elements in the first half of the target interval, has its own limit. See the [sources and self-audit](REVIEW.md) for the scope and finite checks. There has been no independent mathematical review or formal verification.

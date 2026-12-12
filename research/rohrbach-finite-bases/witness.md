@@ -2,7 +2,7 @@
 
 The initial square-root density from the [proof](README.md) gives range coefficient $`\pi/8`$. A piecewise constant density together with one atom does strictly better.
 
-Let $`L=324`$, take an atom of mass $`a=54408`$ at zero, and assign constant density $`w_i`$ to $`[i,i+1)`$ for $`0\le i\lt L`$. All the nonnegative integer heights, in increasing order of index, are in [certificate.py](certificate.py). Define
+Let $`L=432`$, take an atom of mass $`a=57044`$ at zero, and assign constant density $`w_i`$ to $`[i,i+1)`$ for $`0\le i\lt L`$. All the nonnegative integer heights, in increasing order of index, are in [certificate.py](certificate.py). Define
 
 ```math
  M=a+\sum_i w_i,\qquad c_{-1}=0,\qquad c_i=\sum_{j=0}^i w_jw_{i-j}.
@@ -19,15 +19,15 @@ Indeed the atom contributes the two cross terms. The intervals convolve in trian
 The integer totals are
 
 ```math
- M=2007609,\qquad
- b=\min_{0\le i\lt L}\big(2a w_i+\min(c_{i-1},c_i)\big)=9999793022.
+ M=2316318,\qquad
+ b=\min_{0\le i\lt L}\big(2a w_i+\min(c_{i-1},c_i)\big)=9999852702.
 ```
 
 After making this a probability measure and dividing locations by $`L`$, the density bound becomes $`Lb/M^2`$ on $`[0,1]`$ almost everywhere. The [variational formula](README.md) therefore gives
 
 ```math
  \lim_{k\to\infty}\frac{n(k)}{k^2}
- =\frac{\beta}{2}\ge\frac{Lb}{2M^2}\gt0.4019\gt\frac25 .
+ =\frac{\beta}{2}\ge\frac{Lb}{2M^2}\gt0.4025\gt\frac25 .
 ```
 
 I found the heights by constrained numerical optimization of the two endpoint inequalities per cell, then subdividing cells, optimizing again and rounding. The inputs to the proof are the displayed atom and the list of integers. From the repository root run
