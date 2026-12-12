@@ -4,9 +4,25 @@
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
 
+## 11 December 2026 — Interval differences and cycle spectra
+
+[Botsford’s counting conjectures](results/botsford-cycle-spectra/) give the sharp order of the number of positive difference sets in an interval, the corresponding upper bounds for two graph families, and a uniform bound for decorated boundary counts. The [asymptotic formulas](results/botsford-cycle-spectra/ASYMPTOTICS.md) give limiting constants on each parity class. The general Erdős–Faudree problem remains open.
+
+## 11 December 2026 — Erdős’s minimum-degree problem for four-critical graphs
+
+[The maximum minimum degree](results/erdos-1032-order/) is Θ(n/log n) for all sufficiently large n. A construction with binary addresses makes a prescribed set of edges indispensable at every vertex. It matches the bound from Ethan Yang’s sparse certificate theorem. [Proof](results/erdos-1032-order/PROOF.md) · [Construction](results/erdos-1032-order/ROUTING.md) · [Scope and checks](results/erdos-1032-order/REVIEW.md)
+
+## 12 December 2026 — Tyomkyn–Uzzell’s twin threshold in strong Turán stability
+
+[The threshold theorem](results/tyomkyn-uzzell-twins/) gives the sharp leading deficit for twin-free saturated graphs at every fixed rank. It answers Problem 5.1 of Tyomkyn and Uzzell. Counting the possible neighborhoods in all parts simultaneously yields the upper bound on edges. [Proof](results/tyomkyn-uzzell-twins/PROOF.md) · [Examples](results/tyomkyn-uzzell-twins/CONSTRUCTIONS.md) · [Sources and checks](results/tyomkyn-uzzell-twins/REVIEW.md)
+
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
+
+## 11 December 2026 — Van Doorn–Liu–Tang’s eventual uniqueness question
+
+[Eventual uniqueness implies almost perfectness for additive complements](results/eventual-additive-complements/). The argument counts triples across large gaps. [Author audit and finite checks](results/eventual-additive-complements/REVIEW.md). No independent review or Lean verification is claimed.
 
 ## 11 December 2026 — Duke–Erdős–Rödl’s strong six-cycle problem
 
