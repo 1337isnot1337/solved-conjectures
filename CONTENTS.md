@@ -442,6 +442,12 @@ Earlier sources established the exceptional orders. These companion theorems are
 | :--- | :--- | :---: | :--- |
 | [López Pouso–Segura's conjectures](results/lopez-pouso-segura-bessel/) | Complete proposed proofs of published Conjectures 2, 5, and 8: positivity or negativity, strict monotonicity, and exact limits of all three Bessel-weight sequences. Inverse-phase convexity gives the signs; a Fourier–Bessel resolvent determines the limits. The linked assertions count as one result. Two independent internal reviews passed. | Partial: Lean proves the signs and strict monotonicity of all three sequences from explicit convexity, antiderivative and positive-weight hypotheses; the Bessel identification, convexity and limits remain open. | [Proof](results/lopez-pouso-segura-bessel/PROOF.md) · [Source audit](results/lopez-pouso-segura-bessel/SOURCES.md) · [Root review](results/lopez-pouso-segura-bessel/ROOT_REVIEW.md) · [Algebra review](results/lopez-pouso-segura-bessel/ALGEBRA_REVIEW.md) · [Checks](results/lopez-pouso-segura-bessel/verify.py) · [Issue 177](https://github.com/1337isnot1337/solved-conjectures/issues/177) |
 
+## Tricomi determinants
+
+| Result | Finding | Lean | Evidence |
+| :--- | :--- | :---: | :--- |
+| [Simon's Tricomi determinant conjecture](results/simon-tricomi-wronskian/) | The weighted determinant has strictly negative derivative for every order and all positive parameters above Simon's staircase, including the boundary. A ratio identity gives the sign even when the first moment diverges. | Not formalized | [Proof](results/simon-tricomi-wronskian/PROOF.md) · [Source comparison and self-audit](results/simon-tricomi-wronskian/audit.md) · [Exact check](results/simon-tricomi-wronskian/check_identity.py) |
+
 ## Mittag–Leffler functions and stochastic ordering
 
 | Result | Finding | Lean | Evidence |
