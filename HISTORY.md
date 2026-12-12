@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Letac’s dice conjecture under a representation bound
+
+[The two-representation theorem](results/letac-unfair-dice/) shows that any counterexample to Green’s Problem 28 must give some total in at least three ways. The argument uses return paths between labels of largest probability and counts missing images of the partner maps. This partial result leaves the unrestricted conjecture open.
+
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
