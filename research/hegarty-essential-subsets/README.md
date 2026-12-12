@@ -41,6 +41,10 @@ E(h,k)=
 \right).
 ```
 
+## A gap at the minimum in prime cyclic groups
+
+The [last question of Section 5](https://www.math.chalmers.se/~hegarty/ess_jun04_2010.pdf#page=14) has a negative answer. For some $`\eta>0`$ and all sufficiently large $`X`$, there are $`\gg X^{3/4}/\log X`$ primes in $`[X,2X]`$ for which the smallest order of a three-element basis is $`\lceil\sqrt{3p}\rceil-2`$ and **none** of the next $`\lfloor\eta(\log p)^{1/4}\rfloor`$ orders occurs. In particular $`C(p,2)=0`$ infinitely often. The [gap proof](gaps.md) uses an L-shaped diagram, a sieve over all candidate shifts and a [prime estimate in a real quadratic sector](sector.md). The proof of Conjecture 1.3 above is independent of this result.
+
 ## Proof and verification
 
 * [Prime costs and overlaps](proof.md) explains why one can add diameter costs on almost all the essential sets. An extra prime gives an integer basis of the required **exact** order.
