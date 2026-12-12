@@ -1,0 +1,97 @@
+## A local covering alternative without a path-count assumption
+
+There is a structural conclusion even when the path counts and
+$`\chi(B_r)`$ are unrestricted. There are constants $`a,b`$ depending
+only on $`T`$ such that $`V(D)`$ is a union of at most $`h`$ parts
+$`X`$ with the following property. At each $`x\in X`$, all but at
+most $`a`$ of the out-neighbors in $`X`$ lie in the in-neighborhoods
+of at most $`b`$ vertices of $`D`$. The vertices used in this cover
+may be outside $`X`$. They may depend on $`x`$.
+
+To see this, take a layer difference $`X=Z_j\setminus Z_{j+1}`$.
+An admissible distribution on $`Y=N^+(x)\cap X`$ would work in
+$`Z_j`$, so none exists. Maximize the total nonnegative weight on
+$`Y`$ subject to
+
+```math
+ w_y\le1\quad(y\in Y),\qquad
+ \sum_{y\in Y\cap N^-(z)}w_y\le1\quad(z\in V(D)).
+```
+
+The optimum is less than $`q`$ by normalization. Finite linear
+programming duality gives a fractional cover of cost less than $`q`$
+by the singleton sets and the traces of in-neighborhoods. In other
+words, there are nonnegative numbers $`c_y,d_z`$ with
+
+```math
+ \sum_{y\in Y}c_y+\sum_{z\in V(D)}d_z\lt q,\qquad
+ c_y+\sum_{z\in N^+(y)}d_z\ge1\quad(y\in Y).
+```
+
+Fewer than $`2q`$ vertices have $`c_y\ge1/2`$. For all the others,
+$`N^+(y)`$ has mass greater than $`1/(2q)`$ under the distribution
+obtained by normalizing the $`d_z`$. If there are no such remaining
+vertices we are done.
+
+The out-neighborhood system on $`V(D)`$ has VC dimension at most
+$`t`$. In fact, suppose $`S`$ of size $`t+1`$ were shattered, meaning
+every subset is the trace of an out-neighborhood. A vertex realizing
+all of $`S`$ shows that $`S`$ is an antichain. For a bipartition
+$`A,B`$ of $`T`$, choose distinct elements of $`S`$ for the vertices
+of $`A`$, one extra common marker, and one private marker per vertex
+of $`B`$. For each $`v\in B`$ choose as its image a vertex whose
+out-neighborhood trace consists of the images of its tree neighbors
+and the common and private markers. These witnesses are distinct by
+the private markers, incomparable since all lie immediately below
+the common marker, and outside $`S`$. No edge can point from $`S`$
+to a witness, since it would put two members of $`S`$ in a strict
+chain. The selected vertices induce $`T`$, a contradiction.
+
+The finite VC ε-net theorem of
+[Haussler and Welzl, Theorem 3.7](https://doi.org/10.1007/BF02187876)
+now gives a set of at most $`b=b(t,1/(2q))`$ vertices meeting all
+the out-neighborhoods of mass greater than $`1/(2q)`$. For the
+weighted version take a rational optimal dual solution and duplicate
+points proportionally to their masses. Duplicate points do not
+increase VC dimension. The in-neighborhoods of the selected vertices
+give the required cover with $`a=2q`$.
+
+Apply the same argument to the reversed order and intersect the two
+partitions. There are at most $`h^2`$ parts in which both the forward
+and backward covers hold. Each assertion also applies starting in any
+induced subdigraph, using only vertices of that subdigraph for the
+cover. The VC argument in this section uses exclusion of the
+**undirected** induced tree.
+
+## Limits and provenance
+
+A path multiplicity bound does not follow from exclusion of an induced
+tree. For example, replace each vertex of a path by an independent
+pair and each path edge by all four edges between its pairs. Orient
+from one layer to the next. This is a Hasse diagram. It is bipartite
+and excludes the induced star with five leaves by its maximum degree
+of four. Paths between specified vertices in the end layers have
+independent binary choices in all internal layers. The graph $`B_1`$
+here is bipartite as well, illustrating the difference between the
+two estimates. Even the local covering conclusion leaves open how
+to control the interactions of covers at different vertices.
+
+[Pach and Tomon, Theorem 4](https://arxiv.org/pdf/1908.08250#page=3)
+study uniquely generated posets, in which there is a unique saturated
+chain between each comparable pair. They give logarithmic upper and
+lower bounds in the order, with large girth possible. [Suk and
+Tomon](https://arxiv.org/abs/2001.09901) obtain polynomial growth
+examples for more general Hasse diagrams. [Davies and Yuditsky,
+Section 2](https://arxiv.org/abs/2407.16882) use directed gradings to
+produce trees with restrictions on ancestor edges. Here the covering
+orientation already controls those edges. The weighted two-step
+condition controls edges across different branches.
+
+The specific [campaign screen](https://github.com/1337isnot1337/solved-conjectures/issues/320#issuecomment-7651351883)
+supplements the [general searches](https://github.com/1337isnot1337/solved-conjectures/blob/6ddfcbc0c7c52cbbe60182e9388d9bc445906313/research/gyarfas-sumner/edge-stable/AUDIT.md).
+Additional queries used directed path multiplicity, uniquely generated
+orders, common intermediate vertices, induced trees and Hasse diagrams.
+I did not find a matching theorem in this bounded search. Some
+citation listings were rate-limited. This is a written research
+reduction by the Cinna Davis repository campaign, 12 December 2026,
+without independent review or Lean verification.

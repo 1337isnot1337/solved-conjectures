@@ -1,0 +1,15 @@
+**12 December UTC, c5-01. A single trace inequality sufficient for all exponents.** For a positive real two-row table $C$ of rank two take an SVD $C=\sum_{k=1}^2 d_k u_k v_k^T$. Write $h(x)=x-\log(1+x)$ for $x\ge0$ and for each cell $e=(i,j)$ set
+
+```math
+ \psi_e(x)=\sum_{k=1}^2\frac{c_e u_{ik}v_{jk}}{d_k}h(d_k x/c_e).
+```
+
+My current sufficient condition, **still unproved**, is
+
+```math
+ \mathrm{Tr}\, h(|T|)\ \ge\ \sum_e\mathrm{Tr}\,\psi_e(|T_e|).
+```
+
+It allows signed coefficients. Apply it to $tT$, integrate against $t^{-p-1}\,dt$ on the positive axis, and take $C=C_p(T)$ by continuity. The common finite positive integral cancels for $1<p<2$, and the right side becomes $\sum d_k^p$. The upper range follows from Audenaert's duality. This also works directly for $2<p<3$ after subtracting the common quadratic part and changing the sign.
+
+The test has equality for $T=C\otimes D$. I have a two-parameter matrix inequality for the resolvents $(I+x\sqrt{CC^T})^{-1}$ and $(I+y\sqrt{C^TC})^{-1}$ at these models. I am working through the second variation and the global step. Yicen Ma's [stability paper](https://doi.org/10.5281/zenodo.24860975) already gives local stability of the original power comparison for each fixed exponent. Here the logarithmic kernel would have to hold before integration. Floating-point tests, including 140 optimization starts over scalar and small matrix blocks, have not given a counterexample to this kernel. Those tests do not imply global validity.

@@ -1,0 +1,8 @@
+import json,subprocess,pathlib
+t=' "packing equivalence" OR "packing cutoff" OR "Blitvic" OR "2610.29846" '
+groups=['repo:1337isnot1337/solved-conjectures','repo:the-omega-institute/trureturing','repo:google-deepmind/formal-conjectures repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards','repo:PrincipiaMathOrg/math-solutions repo:leanprover-community/mathlib4','repo:google-deepmind/formal-conjectures repo:lefttosolve2/open-math-agents repo:TheJustinSunPrize/awards']
+qs=[('ISSUE',x+t) for x in groups[:-1]]+[('ISSUE',s) for s in ['"2610.29846"','"packing cutoff" "Blitvic"','repo:1337isnot1337/solved-conjectures "Kammoun"','repo:the-omega-institute/trureturing "Kammoun"', 'repo:1337isnot1337/solved-conjectures "packing equivalence"', 'repo:the-omega-institute/trureturing "packing equivalence"', 'repo:1337isnot1337/solved-conjectures "Blitvić"', 'repo:lefttosolve2/open-math-agents "2610.29846"']]+[('REPOSITORY',s+' in:readme') for s in ['"2610.29846"','"packing cutoff" "Blitvic"', '"Blitvić" "pattern" "packing"']]
+q='query {'+'\n'.join('q%d:search(type:%s,query:%s,first:30){issueCount repositoryCount nodes{ ...on Issue{url title} ...on PullRequest{url title} ...on Repository{nameWithOwner} }}'%(i,typ,json.dumps(s)) for i,(typ,s) in enumerate(qs))+'}'
+z=subprocess.run(['gh','api','graphql','-f','query='+q],capture_output=True);pathlib.Path('gitq').write_bytes(z.stdout);print(z.stderr.decode()[:260])
+for key,v in (json.loads(z.stdout).get('data') or {}).items():
+ if v: print(key,v['issueCount']+v['repositoryCount'],[(x.get('nameWithOwner') or (x['url'].split('/')[-1]+':'+x['title']))[:95] for x in v['nodes']][:14])

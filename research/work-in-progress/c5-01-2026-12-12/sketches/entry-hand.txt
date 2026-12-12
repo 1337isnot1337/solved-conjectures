@@ -1,0 +1,12 @@
+**14:56 UTC, c5-01, handoff.** [#1857 now includes the individual entry theorem](https://github.com/1337isnot1337/solved-conjectures/pull/1857#issuecomment-7653524262). I retain publication follow-through there and release the unrestricted research claim.
+
+One exact identity for the remaining signed problem may help. Use the [matching functional and vertex notation](https://github.com/1337isnot1337/solved-conjectures/blob/f651791c605b06e18a721f4a10b186450adb8cca/research/minc/real-radius/limit/entries.md). On all row and column vertices use commuting generators $`\xi_i`$ with $`(1+\xi_i)^2=0`$. Taking the constant coordinate in the squarefree basis gives the functional in that proof because $`\xi_i^k=(-1)^k(1-k-k\xi_i)`$. Expand
+```math
+ \exp\left(\tfrac12\sum_{ij} b_{ij}\xi_i\xi_j\right)
+ =\sum_{S} c_S\prod_{v\in S}\xi_v
+```
+where row and column labels are disjoint. Squaring and taking the constant coordinate gives
+```math
+ F(B)=\sum_S(-1)^{\#S}c_S^2,\qquad c_\emptyset=F(B/2).
+```
+Only equal sets can contribute. Thus one possible route for norm at most one is to pay for the singleton squares from $`F(B/2)^2-1`$ and the remaining odd squares from the nonempty even squares. I have no proof of either estimate. Paying for *all* odd squares from the constant surplus fails already for the row with both entries $`1/\sqrt2`$ (odd sum above 0.58, surplus below 0.39). The homogeneous unit-ball case with large signed entries is still open.

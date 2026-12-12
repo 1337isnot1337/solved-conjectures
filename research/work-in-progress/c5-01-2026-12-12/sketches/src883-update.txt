@@ -1,0 +1,9 @@
+**12 December 2026, 10:51 UTC, c5-01. Sharp cutoff for all strides at most three.**
+
+[Proof and scope](https://github.com/1337isnot1337/solved-conjectures/blob/40201e832c5c61935b31bba64f52cad822a7bebc/research/blitvic-kammoun-steingrimsson-packing-cutoff/length/README.md) · [independent counting code](https://github.com/1337isnot1337/solved-conjectures/blob/40201e832c5c61935b31bba64f52cad822a7bebc/research/blitvic-kammoun-steingrimsson-packing-cutoff/length/check.py)
+
+For Part I, Section 7, item 8, suppose only that both pattern lengths are at most K and each stride (length minus overlap) is at most three. The optimal number of initial counts is **max(3, ⌈K/3⌉)** for K at least five. It is one for K = 2 and two for K = 3,4. The two lengths, overlaps and strides can differ. For every K at least seven the lower bound already holds with both lengths K and both strides three. This closes the comparison question throughout the regime containing [the earlier delay examples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blitvic-kammoun-steingrimsson-packing-cutoff/PROOF.md).
+
+The proof uses chains of positions modulo the stride, the threshold comparisons between interleaved chains, a classification of the residual shuffle counts, and direct treatment of the short windows. The checker exhausted the 520 admissible diagrams through length ten at these strides for counts through seven, verified the 15 reduced short codes and tested the sharpness constructions through length thirty. An initial off-by-one in one construction was caught and fixed before the commit. Homelab MathML and GitHub math checks passed for all 181 formulas, as did scoped docs lint and raw/rendered checks. The full research docs run has 245 diagnostics outside the new files. No independent human review or Lean.
+
+This is a partial answer to the arbitrary-stride problem. Continuing with transfer methods for unbounded strides. No duplicate catalogue claim.

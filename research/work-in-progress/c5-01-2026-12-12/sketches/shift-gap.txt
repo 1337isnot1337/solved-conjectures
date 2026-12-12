@@ -1,0 +1,16 @@
+## Strict loss at three
+
+There is already a difference between the two parameters at $K=3$. On five ordered points take the four triples
+```math
+(1,2,4),\quad(1,3,5),\quad(2,3,4),\quad(3,4,5).
+```
+
+The graph $H$ contains the complete graph on the first four points and the fifth point has only two neighbours. No cut retains all of the last three triples, since their pairs form a triangle. Omitting any one of the three loses at least one edge on the first four points. Thus each $H_x$ is three-colourable. The bipartite threshold proved above gives $K=3$.
+
+The [finite diagnostic](check.py) checks all 1,042 increasing-triple families on three, four or five ordered points. For the lower estimate on $K$ it uses the chromatic number of shift witnesses obtained by separating the unwanted coordinate and keeping one representative per pair. These already suffice in both inequalities for $K$. The only strict gap in this range is $(s,K)=(4,3)$. This finite example does not bound the ratio in larger families.
+
+## A sufficient condition for the cut problem to yield a counterexample
+
+For a three-uniform hypergraph, its shadow is the graph on all pairs in a hyperedge. For each vertex subset take the graph on pairs that occur as intersections of the subset with a hyperedge. Suppose all these graphs are $r$-colourable. On each side of a cut, the induced part of $H_x$ is a subgraph of that intersection graph, in any ordering. Hence $K\le2r$.
+
+If shadows of such hypergraphs have unbounded chromatic number for fixed $r$, one may always order the vertices to make $\chi(H)$ unbounded as well. In one order $H$ covers the pairs involving the least vertex in each hyperedge. In reverse order it covers those involving the greatest vertex. Together they cover the shadow, so their chromatic numbers multiply to at least the chromatic number of the shadow. Thus this hypergraph construction would also suffice to disprove Conjecture 1.11.

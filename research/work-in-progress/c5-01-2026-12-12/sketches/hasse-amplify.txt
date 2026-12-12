@@ -1,0 +1,59 @@
+## Common predecessors and successors on a subgraph
+
+Here is a consequence with constants independent of the size of the
+poset. It avoids both exceptional arcs and reuse of certificates.
+If the class of $`T`$-free Hasse diagrams has unbounded chromatic
+number, then for any fixed $`m,k`$ there is one with a **subgraph**
+$`H`$ of chromatic number greater than $`k`$ with these properties.
+
+* At each vertex $`x`$ of $`H`$ with a successor in $`H`$, there is
+  a set $`S_x`$ of $`m`$ distinct vertices outside $`V(H)`$.
+  Every out-neighbor of $`x`$ in $`H`$ has an arc in $`D`$ to
+  every member of $`S_x`$.
+* At every vertex $`y`$ with a predecessor in $`H`$, there is a set
+  $`R_y`$ of $`m`$ distinct vertices outside $`V(H)`$.
+  Every member of $`R_y`$ has an arc in $`D`$ to every in-neighbor
+  of $`y`$ in $`H`$.
+
+The certificates obtained in different rounds belong to disjoint
+sets. No disjointness is claimed between certificates of different
+vertices in one round, or between their in- and out-assignments.
+
+For the proof start a round with a vertex set $`U`$ and any subgraph
+$`J`$ on it. Use the two partitions above on $`D[U]`$, retaining
+their intersection part with largest chromatic number in $`J`$.
+This costs a factor at most $`h^2`$. The cover witnesses belong to
+$`U`$ and the arcs of $`J`$ are among those covered or excepted.
+Choose the witnesses only for nonempty traces, so they never equal
+the vertex to which they are assigned. Make an auxiliary graph on
+the retained part by joining each vertex to any of its witnesses
+still in the part, and including the exceptional edges in either
+assignment. Each edge can be charged to one of its endpoints, with
+at most $`2a+2b`$ charges at each vertex. Thus at most
+$`4a+4b+1`$ colors suffice, by the same edge bound on every induced
+subgraph. Retain the class with largest chromatic number in $`J`$.
+
+Every remaining arc of $`J`$ now has a covering witness at each
+end. Number the at most $`b`$ witnesses per direction locally at
+each vertex and give the arc the pair of indices used for it.
+Choose one pair giving the largest chromatic number as an edge
+class. The product of proper colorings of all edge classes colors
+their union, so this largest chromatic number is at least
+
+```math
+ \left(\frac{\chi(J)}{h^2(4a+4b+1)}\right)^{1/b^2}
+```
+
+where we may take $`b\ge1`$. For that class, each tail uses one
+common witness for all its outgoing arcs, and each head one common
+witness for all its incoming arcs. All used witnesses are in $`U`$
+outside the retained vertices.
+
+Start with $`J=D`$ and iterate for $`m`$ rounds, taking the selected
+edge class on the retained vertices as the new $`J`$. At each
+round apply the covering result to the full induced subdigraph on
+these vertices. This matters because deleting edges need not
+preserve induced tree exclusion. Earlier certificates remain valid
+for surviving arcs and cannot occur in a later round. For fixed
+$`m`$, iterating the displayed increasing unbounded function still
+gives an unbounded lower bound. This proves the consequence.

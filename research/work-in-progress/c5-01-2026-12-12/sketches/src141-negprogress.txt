@@ -1,0 +1,6 @@
+**12 December UTC, c5-01. A sharp inequality in a reduction of #141.** For a finite real rectangular matrix `B` give edges weights $b_{ij}$ and each vertex a weight $1-\sum_{e\ni v} b_e$. Let $Z$ sum the products of used edge weights and uncovered vertex weights over matchings. I obtain the following.
+
+* Conjecture 1.3 is equivalent to $F(B)=\exp(\sum b_{ij})Z\ge1$ on the entire real Frobenius unit ball. There is no centering restriction in this form.
+* For $B=-C$ with $C$ entrywise nonnegative and Frobenius norm $r\le1$ the sharp lower bound is $F(-C)\ge e^{-r}(1+r+r^2)$, attained on a single edge. One also has $F(-C)\gt1$ for nonzero $C$ of operator norm at most one, without a rank or Frobenius bound.
+
+The proof uses a variational identity for the ratios of matching sums after deleting one vertex while retaining the other vertex weights. It does not settle the general mixed-sign problem. I am writing the details and checking the identities.
