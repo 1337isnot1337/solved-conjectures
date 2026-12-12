@@ -4,6 +4,8 @@ This is a partial result for [Problem 8/C, p. 473](https://users.renyi.hu/~p_erd
 
 Write $`L_a`$ for the graph whose edges are the pairs $xy$ with $axy$ a triple, treating $a$ as an isolated vertex. All sets below are subsets of $`\omega_1`$. Say a graph **meets every uncountable subset** of $X$ if its restriction to $X$ has no uncountable independent set.
 
+The [split lemma](#a-restriction-on-all-crossing-triples-in-zfc) below uses ZFC alone and controls all crossing triples on a thinning.
+
 **Theorem.** Assume Martin's axiom for $`\aleph_1`$ dense sets. For a Pasch-free triple system $H$, the following statements hold.
 
 1. If $`L_a`$ meets every uncountable subset of $X$, then every other $`L_b`$ is countably chromatic on $X$. In fact the forcing of finite proper colorings for any finite union of these other graphs on $X$ is ccc, a conclusion in ZFC.
@@ -46,6 +48,52 @@ N_{L_a}(p)\cap V_0\quad\text{and}\quad N_{L_a}(p')\cap V_1,
 and $p,q,q',p'$ form an alternating four-cycle. This proves the countable vertex-cover conclusion. Apply the co-countability assertion separately on $U$ and on $V$ to obtain the stated thinning.
 
 Finally, inside any uncountable $X$, either no internal link meets every uncountable subset of any uncountable $Y\subseteq X$, or some $a$ and $Y$ witness this. In the latter case take $`Y\setminus\{a\}`$ and use the first assertion. A countably chromatic graph has an uncountable independent set on every uncountable subset.
+
+## A restriction on all crossing triples in ZFC
+
+Here is a stronger conclusion in the splitting case. A split of an uncountable set consists of disjoint uncountable subsets $U,V$ and an anchor $a$ outside their union such that for all uncountable $P\subseteq U$, $Q\subseteq V$ there are $p\in P$, $q\in Q$ with $p\lt q$ and $apq\in H$. We call this direction $U$ to $V$.
+
+**Split lemma.** Let $H$ be Pasch-free with no uncountable independent set. In any split, one can thin both sides to uncountable subsets so that **every mixed triple** $x\lt y\lt z$ in the retained union satisfies
+```math
+y\in V,\qquad z\in U.
+```
+If the same sides have a split in the reverse direction as well, possibly at a different anchor, one can thus eliminate all mixed triples. Both conclusions are hereditary under further thinning of the retained sets.
+
+**Proof.** Write $`E_{xy}`$ for the set of third points of triples through $x,y$, with $`E_{xx}`$ empty. For each uncountable $W$ put
+```math
+D_W(x)=\{y\in W:\lvert E_{xy}\cap W\rvert=\aleph_1\}.
+```
+
+We use three facts.
+
+**Fact 1.** For all but countably many $x\in W$, the set $`D_W(x)`$ is uncountable. Otherwise, among the uncountably many exceptions choose an independent sequence of length $`\omega_1`$, keeping each pair $xy$ of chosen points light, meaning $`E_{xy}\cap W`$ is countable. At each step avoid the earlier points, their countable $`D_W`$ sets and the countable completions within $W$ of earlier pairs.
+
+**Fact 2.** For $x\ne a$, at least one of $`D_U(x),D_V(x)`$ is countable. If both were uncountable, use the split to choose $`p\in D_U(x)`$ and $`q\in D_V(x)`$ with $apq\in H$. Use it again between $`E_{xp}\cap U`$ and $`E_{xq}\cap V`$, removing the four already named points first. The resulting $u,v$ give the Pasch $apq,auv,xpu,xqv$.
+
+**Fact 3.** For each fixed $x\ne a$, the set
+```math
+B_x=\{u\in U:\lvert E_{xu}\cap V\rvert=\aleph_1\}
+```
+is countable. Suppose otherwise. For each $`u\in B_x`$ put $`W_u=E_{xu}\cap V`$. For any fixed uncountable $W\subseteq V$, all but countably many points in $U$ have uncountably many $`L_a`$-neighbors in $W$, by the increasing-sequence argument above. Recursively choose $`u_\xi\in B_x`$ and $`v_\xi\in W_{u_\xi}`$ for $`\xi\lt\omega_1`$ in strictly increasing interleaved order, all above $x,a$. At step $\xi$ require $`u_\xi`$ to have uncountably many $`L_a`$-neighbors in $`W_{u_\eta}`$ for every $\eta\lt\xi$. This excludes only countably many candidates. Now $`u_\eta v_\xi`$ cannot be an edge of $`L_a`$ for any $\eta\lt\xi$. Indeed choose $`w\in W_{u_\eta}`$ adjacent in $`L_a`$ to $`u_\xi`$, avoiding the other vertices. The four triples
+```math
+a u_\eta v_\xi,\qquad a u_\xi w,\qquad x u_\eta w,\qquad x u_\xi v_\xi
+```
+would form a Pasch. Take disjoint uncountable sets of indices for the two sequences. The interleaving ensures any forward edge would have $\eta\lt\xi$, contrary to the split.
+
+Discard the exceptions from fact 1 on each side. Now for every retained $x$, the set $`D_W(x)`$ for the **opposite** side $W$ is countable by fact 2. We can select an increasing sequence of length $`\omega_1`$ retaining uncountably many points on both sides with the following exclusions. For every earlier $x$, avoid $`D_W(x)`$ for its opposite side and also avoid $`B_x`$. For each earlier pair $x\lt y$ and each side $S$, avoid $`E_{xy}\cap S`$ whenever this intersection is countable. All exclusions together are countable at any one step.
+
+For a mixed triple $x\lt y\lt z$ the two upper points cannot be on the same side, by the exclusions for the opposite side of $x$. They cannot be respectively in $U,V$ by the exclusions using $`B_x`$ and the countable completions. This proves the lemma. A reverse split survives the first thinning, so the reverse conclusion follows by another application.
+
+### A countable family of simultaneous restrictions
+
+Thus in ZFC every Pasch-free system with no uncountable independent set satisfies the following alternative.
+
+- Some uncountable induced system has the rectangle property for all its internal links.
+- Or inside **every** uncountable set, for every nonempty countable linear order $I$, there are disjoint uncountable sets $`X_i`$ for $i\in I$ such that every triple $x\lt y\lt z$ in their union either lies in a single set or has the index of $y$ strictly greater than the index of $z$.
+
+Indeed, if the first conclusion fails, every uncountable set has a split at an internal anchor by the orientation argument in the rectangle criterion. This implication needs no forcing axiom. Apply the split lemma recursively down a binary tree, assigning the retained $U$ to the left child and the retained $V$ to the right. Select a prefix-free family of finite binary words with lexicographic order $I$ and use the corresponding sets. To see that such words exist, enumerate $I$ and assign disjoint closed dyadic subintervals of $(0,1)$ in the required order, always leaving positive gaps between the finitely many intervals assigned so far and the endpoints. A dyadic interval here has length $2^{-n}$ and left endpoint a multiple of $2^{-n}$. The intervals give the words. At the first split separating a mixed triple, the middle point must go right and the last point left. In particular their indices are distinct and in decreasing order.
+
+In the second case, for any countable ordinal $\alpha$ take $I=\alpha+1$. Choosing one increasing point from each of the first $\alpha$ sets gives an independent set of type $\alpha$ followed by an uncountable tail from the last set, with **no** triple using points from both. The tail can still contain triples. This argument reaches arbitrarily large countable types and does not construct a sequence of length $`\omega_1`$.
 
 ## Consequences and limits
 
