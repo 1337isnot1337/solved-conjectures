@@ -288,6 +288,18 @@ k+M
 
 The selector $`g_{2^m}`$ attains it. This answers the plateaued case of the question of [Khalyavin, Lobanov and Tarannikov, page 1355](https://m.mathnet.ru/links/ffa4766f2d6d9df1663916bc79c2b781/semr755.pdf#page=10). The linear rank maximum, allowing arbitrary ambient dimension, is $`2^{m+1}-1`$. A size condition alone on a spectrum of unequal magnitudes does not supply the same denominator.
 
+The specific recursive example proposed in that question also attains the bound. To see the indexing, write $`R_j`$ for the support of their $`f_j`$ translated by the all-ones vector on its inputs. In the base case the exponent in the sign is $`(x_1+x_2)(x_3+x_4)+x_1+x_3`$ over the binary field. Its support consists of the four choices of one coordinate from each pair, as is seen by expanding the two-bit product sign. Translation by the all-ones vector preserves this set. It has affine dimension two and its affine span misses zero.
+
+In the recursion of [the sequence preceding Theorem 5](https://doi.org/10.17377/semi.2016.13.105), the two branches are selected by the sum of two new bits. Each branch adds the parity of the unused block, and both add the first new bit. Thus after translation by all ones the new support is
+
+```math
+R_{j+1}=
+\big((R_j\times\{0\})\cup(\{0\}\times R_j)\big)
+\times\{(1,0),(0,1)\}.
+```
+
+Indeed the two selectors have coefficients of magnitude one half at zero and at the sum of the new bits. The old blocks cannot collide since $`0\notin R_j`$. The last pair has odd parity, so the new affine span also misses zero. If the old affine dimension is $`r`$, the two copies in the first factor have independent linear spans of dimension $`r+1`$ each. Their union is in an affine hyperplane missing zero, by adding linear forms equal to one on the respective copies. Its affine dimension is consequently $`2r+1`$. The last factor adds one. Hence $`f_j`$ is plateaued with $`4^{j+1}`$ coefficients and affine rank $`2^{j+2}-2`$, giving equality at $`m=j+1`$.
+
 **Affine spaces of bent functions.** Let $`b+A`$ be an affine family of Boolean functions on $`X=\mathbb F_2^{2m}`$, with $`A`$ a binary linear space of functions. Bentness means every unnormalized Walsh sum has magnitude $`2^m`$. Enlarge $`A`$ by all affine functions. Every member remains bent because adding an affine function permutes the Walsh sums up to sign.
 
 For $`x\in X`$, let $`e_x\in A^*`$ denote evaluation at $`x`$. These functionals are distinct by separation by linear functions, and they span $`A^*`$ since a function vanishing everywhere is zero. By bentness at frequency zero,
