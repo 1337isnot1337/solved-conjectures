@@ -2,6 +2,10 @@
 
 **Open.** [Issue 1390](https://github.com/1337isnot1337/solved-conjectures/issues/1390) tracks the five-vertex case. Let $`H_5`$ be $`K_4`$ with one edge subdivided once. Is $`R(H_5,H)=O(m)`$ for every $`m`$-edge graph $`H`$ without isolated vertices? Here $`R`$ is the ordinary two-colour Ramsey number.
 
+## Extending the blue embedding, 12 December 2026
+
+The [correspondence-colouring note](correspondence.md) checks a proposed replacement for the greedy extension. Even for a single remaining edge, one candidate image can forbid two images at the opposite end, violating the matching hypothesis. The note gives sufficient extra conditions for that method and explains why the degree split does not supply them. No new Ramsey bound is claimed.
+
 ## A fourth moment bound, 12 December 2026
 
 The [spectral criterion](spectral.md) gives $`n\ll (m/\log(2+m))^{7/6}`$ for a red $`H_5`$-free graph on $n$ vertices whose complement misses an $m$-edge graph without isolates, **under a common-neighbour hypothesis**. For a red $d$-regular graph it suffices that the fourth powers of the nonprincipal adjacency eigenvalues sum to $`O(nd^2)`$. Against a clique the corresponding exponent is $7/3$. The proof permits irregular graphs and a positive semidefinite correction. The condition is additional. It has not been established for arbitrary red graphs.
