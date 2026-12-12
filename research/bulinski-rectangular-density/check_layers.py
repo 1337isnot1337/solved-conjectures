@@ -10,6 +10,19 @@ def require(test, data):
         raise AssertionError(data)
 
 
+def check_area():
+    widths = [15, 27, 41, 73, 109, 153, 218, 298, 388, 504, 628, 763, 879, 1000, 1000]
+    costs = [3 * sum(widths[:j+2]) - 8 * sum(widths[max(0, j-3):j])
+             for j in range(14)]
+    require(max(costs) == 132, costs)
+    c = Fraction(16, 25)
+    for w, expected in [(Fraction(8, 7), Fraction(1, 112)),
+                        (Fraction(8, 5), Fraction(3, 400))]:
+        amount = Fraction(5, 16) * (c * (1 + 1/w) - 1) * (w - 1)
+        require(amount == expected and amount > Fraction(max(costs), 25000), w)
+    print("Area certificate", *costs)
+
+
 def check_weights():
     count = 0
     for k in range(2, 33):
@@ -45,7 +58,7 @@ def compare(a, s, b, d, t, k, r, height):
         good = (b / a) ** (k - r) <= 2**k
     else:
         good = (b / a) ** (k - r) * 5**k <= 6**k
-    if good or a >= Fraction(17, 25) or s / a + t / b >= 1:
+    if good or a >= Fraction(5, 8) or s / a + t / b >= 1:
         require(d**k >= a ** (k - r) * b**r, (a, s, b, d, t, k, r))
     return good
 
@@ -105,6 +118,7 @@ def boxes(width, height):
 
 def main():
     require(17**17 * 625**25 > 42**17 * 336**25, "17/25 cutoff")
+    check_area()
     print("Layer coefficients checked", check_weights())
     print("width height total comparisons z<1 z=1 short-side cases with s<a")
     for n, m in [(4, 2), (3, 3)]:

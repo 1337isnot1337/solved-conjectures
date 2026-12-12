@@ -25,7 +25,7 @@ Take integers $`0\lt r\lt k`$ and put $`q=r/k`$. Assume $`0\in B`$ in the finite
 In condition 3 one can replace $`t`$ by $`H^{-1}(\eta)`$, where
 $`H(u)=1-(1-u)u^{u/(1-u)}`$ on $`(0,1)`$ with $`H(0)=0`$ and $`H(1)=1`$. Also $`s`$ can be replaced by $`H^{-1}(\alpha)`$. This gives a test using only the input densities. The constants here need not be optimal.
 
-The [row argument](ROWS.md) treats other cases, in particular every two-row box covered by $`kB`$. The general questions remain open here.
+A [fixed-box estimate](AREA.md) lowers the cutoff in part 1 to $`5/8`$. The [row argument](ROWS.md) treats other cases, in particular every two-row box covered by $`kB`$. The general questions remain open here.
 
 ## 1. An inequality for the points added
 
