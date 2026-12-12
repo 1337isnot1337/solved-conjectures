@@ -1,0 +1,41 @@
+set -euo pipefail
+. "$W/.venv/bin/activate"
+cd "$W/memo"
+
+. ./env
+export C5_PANDOC_DIR="$(mktemp -d "$W/memo/trial.XXXXXXXX")"
+echo "$C5_PANDOC_REAL";echo "$C5_PANDOC_DIR";command -V pandoc
+file="$W/publish110/results/shifted-lonely-runner-counterexamples/SIX-PHASES.md"
+read_args=(--from markdown+gfm_auto_identifiers+autolink_bare_uris+tex_math_single_backslash+tex_math_dollars+task_lists-smart --to json)
+write_args=(--from json --to html5 --mathml --wrap=none)
+for j in 1 2;do
+ "$C5_PANDOC_REAL" "${read_args[@]}" "$file" > direct.json
+ "$C5_PANDOC_REAL" "${write_args[@]}" <direct.json > direct.html 2>real.warn
+ pandoc "${read_args[@]}" "$file" > test.json
+ pandoc "${write_args[@]}" <test.json > test.html 2>test.warn
+ cmp real.warn test.warn;test -s test.warn
+ cmp direct.json test.json;cmp direct.html test.html
+ echo "exact run $j"
+done
+for t in apple plum cherry;do
+ echo "## $t" > varying.md
+ pandoc "${read_args[@]}" "$PWD/varying.md" |pandoc "${write_args[@]}" |grep -q "$t"
+done
+test "$(find "$C5_PANDOC_DIR" -type f |wc -l)" = 7
+PYTHONPATH="$W/publish110/scripts" python3 -B - "$file" <<'PY'
+import sys,build_site,json
+with open('normalized.json','w') as f: json.dump(build_site.read_markdown([sys.argv[1]]),f)
+PY
+"$C5_PANDOC_REAL" "${write_args[@]}" <normalized.json >norm.html 2>norm.warn
+test ! -s norm.warn;grep -q '<math ' norm.html
+for j in 1 2;do
+  pandoc "${write_args[@]}" <normalized.json > through.html 2>through.warn
+  cmp norm.html through.html;cmp norm.warn through.warn
+done
+before=$(find "$C5_PANDOC_DIR" -type f|wc -l)
+if echo invalid |pandoc "${write_args[@]}" >invalid.out 2>invalid.err;then exit 1;fi
+test -s invalid.err
+test "$before" = "$(find "$C5_PANDOC_DIR" -type f|wc -l)"
+test "$before" = 8
+pandoc --version|sed -n '1p'
+echo "Validations ok, $before entries"

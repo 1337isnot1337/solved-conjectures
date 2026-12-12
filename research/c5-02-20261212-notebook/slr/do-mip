@@ -1,0 +1,8 @@
+export B=2 D=1,2,4 Q=2 ODD=1 TIME=50 LIM=16
+for P in 2,3,5 2,3,5,7;do
+ export P
+ for i in 80 60 72 90 56 84 70 54 64;do
+  t=$i; test $P = 2,3,5 && ((i%7==0))&&continue
+  N=$i python tmip.py 2>>tmstats
+ done
+done

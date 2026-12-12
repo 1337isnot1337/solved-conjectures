@@ -1,0 +1,21 @@
+0.058 labelled 185248 orbits 538
+0.17 labelled marked 2660669
+1.213 marked 6 2660669 3018
+1.259 build local
+Traceback (most recent call last):
+  File "$WORK/opt23/marked.py", line 192, in <module>
+    q=get(k)
+      ^^^^^^
+  File "$WORK/opt23/marked.py", line 186, in get
+    v=list(build(kind))
+      ^^^^^^^^^^^^^^^^^
+  File "$WORK/opt23/marked.py", line 128, in build
+    yield list(local(N-2,expected,False,True))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$WORK/opt23/marked.py", line 108, in local
+    h=hcode(r,hide)
+      ^^^^^^^^^^^^^
+  File "$WORK/opt23/marked.py", line 64, in hcode
+    if hide:u=(u&0x5555)|((u&0xaaaa)>>1)
+                           ~^~~~~~~
+OverflowError: Python integer 43690 out of bounds for int16

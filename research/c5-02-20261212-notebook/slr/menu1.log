@@ -1,0 +1,24 @@
+66 8 0 cuts 36 tests 0 omit [8, 32, 96] extra [] C 0 vars 325 t 0.005
+66 8 19 cuts 30 tests 0 omit [8, 32, 96] extra [] C 7651 vars 2513 t 0.357
+66 8 20 cuts 0 tests 0 omit [8, 32, 96] extra [] C 7681 vars 2513 t 0.361
+result 66 8 M HIT 34 tests 13 budgets 0 best 0 cuts 7957 vars 2515 cpu 0.448 {'restarts': 1, 'conflicts': 71, 'decisions': 4497, 'propagations': 87332}
+68 8 0 cuts 18 tests 0 omit [8, 32, 96] extra [] C 0 vars 327 t 0.003
+68 8 11 cuts 12 tests 0 omit [8, 32, 96, 132, 136] extra [520, 670] C 3750 vars 2439 t 0.191
+68 8 16 cuts 0 tests 1 omit [8, 32, 96, 132, 136] extra [650, 462] C 4095 vars 2473 t 0.223
+result 68 8 M LIMIT 64 tests 22 budgets 0 best 0 cuts 10781 vars 2573 cpu 0.702 {'restarts': 17, 'conflicts': 206, 'decisions': 8295, 'propagations': 210215}
+82 8 0 cuts 53 tests 0 omit [4, 16, 20, 40, 96, 120] extra [] C 0 vars 341 t 0.004
+82 8 13 cuts 6 tests 0 omit [4, 16, 20, 40, 96, 120, 162] extra [468] C 7978 vars 2887 t 0.44
+82 8 14 cuts 0 tests 1 omit [4, 16, 20, 40, 96, 120, 162] extra [546] C 7984 vars 2887 t 0.446
+result 82 8 V LIMIT 64 tests 49 budgets 0 best 0 cuts 8149 vars 2889 cpu 0.924 {'restarts': 1, 'conflicts': 60, 'decisions': 9219, 'propagations': 105545}
+85 8 0 cuts 43 tests 0 omit [4, 16, 20, 40, 96, 120] extra [] C 0 vars 444 t 0.004
+85 8 9 cuts 24 tests 0 omit [4, 16, 20, 40, 96, 120, 168] extra [830] C 5944 vars 3148 t 0.358
+85 8 13 cuts 0 tests 0 omit [4, 16, 20, 40, 96, 120] extra [] C 6568 vars 3164 t 0.409
+result 85 8 V HIT 24 tests 3 budgets 0 best 0 cuts 10471 vars 3204 cpu 0.688 {'restarts': 8, 'conflicts': 118, 'decisions': 4521, 'propagations': 103960}
+69 8 0 cuts 18 tests 0 omit [8, 32, 96] extra [] C 0 vars 428 t 0.003
+69 8 12 cuts 6 tests 0 omit [8, 32, 96] extra [] C 6596 vars 2784 t 0.337
+69 8 20 cuts 0 tests 2 omit [8, 32, 96, 132] extra [396] C 7010 vars 2784 t 0.39
+result 69 8 M LIMIT 64 tests 33 budgets 0 best 0 cuts 9588 vars 2794 cpu 0.741 {'restarts': 3, 'conflicts': 153, 'decisions': 7485, 'propagations': 151165}
+86 8 0 cuts 42 tests 0 omit [4, 16, 20, 40, 96, 120] extra [] C 0 vars 497 t 0.004
+86 8 12 cuts 30 tests 0 omit [4, 16, 20, 40, 96, 120] extra [] C 8431 vars 3377 t 0.52
+86 8 13 cuts 0 tests 0 omit [4, 16, 20, 40, 96, 120] extra [] C 8461 vars 3377 t 0.527
+result 86 8 V LIMIT 64 tests 51 budgets 0 best 0 cuts 8560 vars 3377 cpu 1.06 {'restarts': 0, 'conflicts': 53, 'decisions': 8522, 'propagations': 132965}

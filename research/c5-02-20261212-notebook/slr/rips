@@ -1,0 +1,4 @@
+export P=2,3,5 D=1,2,4 B=2 Q=2 BUD=31000 LIM=17
+for K in 60 54 72 90 50 48 64 80;do
+ N=$K ../one842/env/bin/python rip.py
+done

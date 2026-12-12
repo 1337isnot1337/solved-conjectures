@@ -1,0 +1,11 @@
+
+x=np.r_[np.load('bound060.npy'),np.load('bound020.npy')]/2.
+if not args.cold:
+ for f0 in ('bound060','bound040','bound075','bound020','mark45'):
+  cutupdate(np.load(f0+'.npy'))
+note('seed',len(seen))
+for j in range(args.reps):
+ x=solver(x)
+ a=cutupdate(x[:D0])+cutupdate(x[D0:])
+ note('new cuts',a,'weights',x[:D0].sum(),x[D0:].sum())
+ if not a:break

@@ -1,0 +1,16 @@
+0.055 labelled 185248 orbits 538
+0.063 marked 5 67017 469
+0.486 equality rank 200 1.632935378263697e-16 nvar (938, 738)
+0.634 psd (23398, 938) 273428 32
+1.711 seed 325
+1.773 system (26646, 938) 447650
+2.167 1 norm 0.000215 grad 3.27e-06 mx 3.89e-05 p 0.285222 min -6.88e-06 gap -1.15e-06 d/f -24.9
+2.177 certificate -1.1474583005509663e-06
+0.06 labelled 185248 orbits 538
+0.067 marked 5 67017 469
+before: -6.7448103556227596e-06 1.1474649395610772e-06 full -3.798902135719203e-08 num 515 562 Counter({'cut': 190, 'core': 177, 'mono': 46, 'side': 40, 'max': 34, 'min': 18, 'square': 5, 'high': 3, 'sl': 1, 'sh': 1})
+$WORK/opt23/getlift.py:44: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  lp0=linprog(np.ones(len(M)),A_ub=M.T,b_ub=-np.ones(D),bounds=(0,None),method='highs',options={'threads':1})
+1.976 sparsity Optimization terminated successfully. (HiGHS Status 7: Optimal)
+margin 1.0777689535725608e-05 maxcoeff 92784.26481294211
+terms Counter({'mass': 186, 'side': 16, 'stat': 9, 'square': 4}) cuts Counter({3: 131, 2: 6}) squares Counter({'core': 48, 'mono': 16, 'max': 15, 'min': 7, 'side': 4, 'high': 3, 'sh': 1, 'sl': 1})

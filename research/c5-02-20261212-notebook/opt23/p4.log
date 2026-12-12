@@ -1,0 +1,8 @@
+0.059 labelled 185248 orbits 538
+0.111 color labelled 622995
+1.211 color orbits 307
+1.397 equality rank 1 1.3877787807814457e-17 nvar (307, 306)
+5.285 system (33055, 307) 901485
+5.599 1 norm 0.504 grad 0.285 mx 0.0566 p 0.117014 min 9.48e-09 gap -0.717 d/f -2.82
+5.738 20 norm 0.194 grad 0.00153 mx 0.0189 p 0.268228 min -0.00609 gap 0.0306 d/f 0.813
+5.896 certificate 0.030616907264187056

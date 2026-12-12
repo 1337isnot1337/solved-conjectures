@@ -1,0 +1,91 @@
+0.063 labelled 185248 orbits 538
+0.129 plain 8 4682270 410
+0.452 mark 380 pr 8774
+0.674 equality 410 1 2.0816681711721685e-17
+0.846 A (94545, 410) 1667312
+3.503 cuts 15 -3.935647744297832e-05
+3.987 cuts 196 -0.0041749959183740816
+4.041 1 norm 0.000182 grad 5.1e-06 min -2.88e-05 gap -2.95e-05 rel -894
+4.407 25 norm 0.000123 grad 5.43e-06 min -1.56e-05 gap -3.32e-05 rel -2.2e+03
+5.603 100 norm 1.34e-05 grad 6.2e-07 min 6.84e-06 gap -2.13e-06 rel -1.19e+04
+7.178 200 norm 4.82e-06 grad 1.15e-07 min 7.21e-06 gap -1.03e-06 rel -4.44e+04
+8.755 300 norm 2.47e-06 grad 4.13e-08 min 7.3e-06 gap -2.52e-07 rel -4.14e+04
+10.29 400 norm 1.87e-06 grad 2.21e-08 min 7.32e-06 gap -6.5e-08 rel -1.86e+04
+11.858 500 norm 1.66e-06 grad 9.8e-09 min 7.31e-06 gap -3.64e-08 rel -1.33e+04
+13.407 600 norm 1.59e-06 grad 5.96e-09 min 7.31e-06 gap -3.23e-08 rel -1.28e+04
+14.956 700 norm 1.56e-06 grad 1.04e-08 min 7.31e-06 gap -2.64e-08 rel -1.09e+04
+16.518 800 norm 1.45e-06 grad 9.28e-09 min 7.2e-06 gap -4.13e-08 rel -1.96e+04
+18.067 900 norm 1.3e-06 grad 9.17e-09 min 7.08e-06 gap -2.73e-08 rel -1.61e+04
+18.222 910 norm 1.29e-06 grad 1.26e-08 min 7.08e-06 gap -4.3e-08 rel -2.57e+04
+18.223 p 0.2486593037647733
+18.681 cuts 1 -3.3045225139791677e-07
+18.713 1 norm 1.34e-06 grad 3.29e-08 min 7.08e-06 gap -1.52e-07 rel -8.52e+04
+19.084 25 norm 1.3e-06 grad 6.64e-09 min 7.08e-06 gap -2.18e-08 rel -1.28e+04
+20.261 100 norm 1.26e-06 grad 5.66e-09 min 7.08e-06 gap -2.19e-08 rel -1.38e+04
+21.819 200 norm 1.2e-06 grad 5.16e-09 min 7.1e-06 gap -1.28e-08 rel -8.95e+03
+23.347 300 norm 1.18e-06 grad 3.92e-09 min 7.1e-06 gap -1.65e-08 rel -1.2e+04
+24.89 400 norm 1.15e-06 grad 5.14e-09 min 7.07e-06 gap -1.69e-08 rel -1.27e+04
+26.442 500 norm 1.13e-06 grad 3.86e-09 min 7.05e-06 gap -1.11e-08 rel -8.6e+03
+28.011 600 norm 1.11e-06 grad 5.91e-09 min 7.04e-06 gap -2.88e-08 rel -2.32e+04
+29.548 700 norm 1.08e-06 grad 6.21e-09 min 7.02e-06 gap -4.44e-08 rel -3.77e+04
+31.111 800 norm 1.05e-06 grad 1.25e-08 min 6.99e-06 gap -6.98e-08 rel -6.33e+04
+32.688 900 norm 1.01e-06 grad 3.14e-09 min 6.94e-06 gap -9.24e-09 rel -8.97e+03
+32.96 917 norm 1.01e-06 grad 2.77e-09 min 6.94e-06 gap -1.04e-08 rel -1.01e+04
+32.96 p 0.24860647461816465
+33.427 cuts 1 -1.261527380159251e-07
+33.461 1 norm 1.02e-06 grad 1.22e-08 min 6.94e-06 gap -5.79e-08 rel -5.57e+04
+33.836 25 norm 1.02e-06 grad 2.28e-09 min 6.94e-06 gap -1.17e-08 rel -1.13e+04
+34.99 100 norm 1.01e-06 grad 1.9e-09 min 6.94e-06 gap -6.41e-09 rel -6.28e+03
+36.549 200 norm 1.01e-06 grad 4.25e-09 min 6.94e-06 gap -1.32e-08 rel -1.3e+04
+38.084 300 norm 1e-06 grad 1.77e-09 min 6.94e-06 gap -6.19e-09 rel -6.15e+03
+39.625 400 norm 9.96e-07 grad 1.43e-09 min 6.93e-06 gap -3.02e-09 rel -3.04e+03
+41.194 500 norm 9.93e-07 grad 1.19e-09 min 6.93e-06 gap -4.75e-09 rel -4.81e+03
+42.718 600 norm 9.89e-07 grad 1.68e-09 min 6.92e-06 gap -1.94e-08 rel -1.98e+04
+44.257 700 norm 9.88e-07 grad 1.01e-09 min 6.91e-06 gap -2.15e-09 rel -2.2e+03
+45.826 800 norm 9.87e-07 grad 1.5e-09 min 6.91e-06 gap -4.93e-09 rel -5.06e+03
+47.39 900 norm 9.84e-07 grad 9.98e-10 min 6.9e-06 gap -2.86e-09 rel -2.95e+03
+47.743 923 norm 9.83e-07 grad 2.49e-09 min 6.9e-06 gap -7.8e-09 rel -8.06e+03
+47.744 p 0.24860543985540076
+48.212 cuts 1 -8.075007952628105e-08
+48.245 1 norm 9.87e-07 grad 8.03e-09 min 6.9e-06 gap -3.82e-08 rel -3.92e+04
+48.613 25 norm 9.86e-07 grad 6.5e-10 min 6.9e-06 gap -2.74e-09 rel -2.82e+03
+49.775 100 norm 9.85e-07 grad 5.19e-10 min 6.9e-06 gap -2.13e-09 rel -2.19e+03
+51.317 200 norm 9.84e-07 grad 9.76e-10 min 6.89e-06 gap -3.67e-09 rel -3.79e+03
+52.851 300 norm 9.84e-07 grad 6.06e-10 min 6.89e-06 gap -2.08e-09 rel -2.15e+03
+54.414 400 norm 9.83e-07 grad 5.36e-10 min 6.9e-06 gap -1.72e-09 rel -1.78e+03
+55.94 500 norm 9.83e-07 grad 4.63e-10 min 6.89e-06 gap -3.06e-09 rel -3.17e+03
+57.445 600 norm 9.82e-07 grad 6.59e-10 min 6.89e-06 gap -1.28e-09 rel -1.33e+03
+58.953 700 norm 9.82e-07 grad 3.27e-10 min 6.89e-06 gap -8.71e-10 rel -902
+60.517 800 norm 9.82e-07 grad 2.27e-10 min 6.89e-06 gap -3.81e-10 rel -395
+62.071 900 norm 9.82e-07 grad 2.81e-10 min 6.89e-06 gap -1.93e-09 rel -2e+03
+62.422 923 norm 9.82e-07 grad 7.65e-10 min 6.89e-06 gap -5.95e-09 rel -6.17e+03
+62.422 p 0.2486061050051779
+62.894 cuts 1 -6.119281282686013e-08
+62.926 1 norm 9.84e-07 grad 5.8e-09 min 6.89e-06 gap -3.05e-08 rel -3.15e+04
+63.303 25 norm 9.84e-07 grad 1.66e-10 min 6.89e-06 gap -4.33e-10 rel -448
+64.469 100 norm 9.83e-07 grad 2.29e-10 min 6.89e-06 gap -1.81e-09 rel -1.87e+03
+65.992 200 norm 9.83e-07 grad 1.49e-10 min 6.89e-06 gap -1.3e-09 rel -1.35e+03
+67.499 300 norm 9.83e-07 grad 1.85e-10 min 6.89e-06 gap -1.56e-09 rel -1.61e+03
+69.055 400 norm 9.83e-07 grad 5.82e-10 min 6.89e-06 gap -2.49e-09 rel -2.57e+03
+70.632 500 norm 9.83e-07 grad 3.89e-10 min 6.89e-06 gap -2.67e-09 rel -2.76e+03
+72.142 600 norm 9.83e-07 grad 3.15e-10 min 6.88e-06 gap -1.67e-09 rel -1.73e+03
+73.682 700 norm 9.83e-07 grad 1.26e-10 min 6.88e-06 gap -2.89e-10 rel -299
+75.227 800 norm 9.83e-07 grad 1.68e-10 min 6.88e-06 gap -1.04e-09 rel -1.08e+03
+76.771 900 norm 9.83e-07 grad 1.17e-10 min 6.88e-06 gap -4.94e-10 rel -511
+77.101 921 norm 9.83e-07 grad 1.42e-10 min 6.88e-06 gap -5.72e-10 rel -592
+77.102 p 0.248605833346129
+77.578 cuts 1 -4.936327969006101e-08
+77.612 1 norm 9.84e-07 grad 4.63e-09 min 6.88e-06 gap -2.5e-08 rel -2.58e+04
+77.982 25 norm 9.84e-07 grad 9.96e-11 min 6.88e-06 gap -2.41e-10 rel -249
+79.152 100 norm 9.84e-07 grad 1.21e-10 min 6.88e-06 gap -4.58e-10 rel -472
+80.719 200 norm 9.84e-07 grad 9.42e-11 min 6.88e-06 gap -8.17e-10 rel -844
+82.254 300 norm 9.84e-07 grad 7.33e-11 min 6.88e-06 gap -6.67e-10 rel -689
+83.805 400 norm 9.84e-07 grad 6.28e-11 min 6.88e-06 gap -1.09e-10 rel -113
+85.364 500 norm 9.84e-07 grad 9.77e-11 min 6.88e-06 gap -3.9e-10 rel -403
+86.914 600 norm 9.84e-07 grad 8.13e-11 min 6.88e-06 gap -7.74e-10 rel -799
+88.493 700 norm 9.84e-07 grad 5.34e-11 min 6.88e-06 gap -1.94e-10 rel -200
+90.069 800 norm 9.84e-07 grad 4.28e-11 min 6.88e-06 gap -3.25e-10 rel -336
+91.643 900 norm 9.84e-07 grad 7.5e-11 min 6.88e-06 gap -3.96e-10 rel -409
+92.095 929 norm 9.84e-07 grad 5.04e-11 min 6.88e-06 gap -2.39e-10 rel -247
+92.096 p 0.24860583033596798
+92.548 cuts 1 -4.126360537574968e-08

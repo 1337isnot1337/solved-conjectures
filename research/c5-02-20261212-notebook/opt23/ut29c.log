@@ -1,0 +1,13 @@
+0.062 labelled 185248 orbits 538
+0.088 plain 8 4682270 410
+0.161 mark 380 pr 8774
+0.421 equality 410 301 1.4550546997725095e-16
+0.54 A (92327, 410) 1227162
+0.698 1 norm 0.00218 grad 0.000219 min 1.27e-05 gap -0.000398 rel -83.8
+1.007 25 norm 2.52e-05 grad 1.51e-06 min -1.19e-06 gap -1.63e-06 rel -2.56e+03
+1.687 79 norm 7.29e-16 grad 1.4e-18 min 9.98e-06 gap -1.77e-18 rel -1.77e+11
+2.127 cuts 0 1 -9.337486866864121e-05
+2.143 1 norm 9.34e-05 grad 1.69e-05 min 9.98e-06 gap -3.03e-05 rel -3.47e+03
+2.438 25 norm 1.84e-06 grad 7.77e-08 min 6.1e-06 gap -8.18e-08 rel -2.41e+04
+3.03 73 norm 6.87e-16 grad 6.5e-19 min 5.85e-06 gap -8.29e-19 rel -8.29e+10
+3.451 no more cuts

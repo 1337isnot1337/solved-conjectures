@@ -1,0 +1,62 @@
+[1, 2, 3, 4, 5, 6, 8, 9, 10, 12, 15, 16, 18, 20, 24, 25, 27, 30, 32, 36, 40, 45, 48, 50, 54] 25 35 2681 3416 148 0.0694891
+minimal 3084 0.130001112
+$WORK/slr/local.py:101: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  res=linprog(np.zeros(len(states)),__import__('scipy').sparse.vstack([a,np.ones(len(states))]),np.r_[b,len(A)-1],integrality=1,method='highs',options={'threads':1,'time_limit':INT('TIME',280),'disp':True})
+Running HiGHS 1.12.0 (git hash: 4f96ee8): Copyright (c) 2025 HiGHS under MIT licence terms
+MIP has 3120 rows; 2681 cols; 176446 nonzeros; 2681 integer variables (0 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+00]
+  Cost    [0e+00, 0e+00]
+  Bound   [0e+00, 0e+00]
+  RHS     [1e+00, 2e+01]
+Presolving model
+3120 rows, 2681 cols, 176446 nonzeros  0s
+3120 rows, 859 cols, 104922 nonzeros  0s
+Presolve reductions: rows 3120(-0); columns 859(-1822); nonzeros 104922(-71524) 
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   3120 rows
+   859 cols (859 binary, 0 integer, 0 implied int., 0 continuous, 0 domain fixed)
+   104922 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     1.2s
+         0       0         0   0.00%   0               inf                  inf        0      0      4       227     1.3s
+         0       0         0   0.00%   0               inf                  inf     2129     27     49      3984     6.5s
+         0       0         0   0.00%   0               inf                  inf     2844     30    110      8470    19.3s
+
+Symmetry detection completed in 0.8s
+Found 17 generator(s)
+
+        15       0         7  87.11%   0               inf                  inf     2851     30    132     17150    24.5s
+        47       2        21  93.21%   0               inf                  inf     2864     30    185     25767    29.5s
+        79       2        37  93.45%   0               inf                  inf     2879     30    240     30810    35.1s
+       136      10        63  93.46%   0               inf                  inf     2907     32    413     37677    40.3s
+       197       3        97  93.51%   0               inf                  inf     3221     26    570     46084    45.3s
+       210       0       103  95.51%   0               inf                  inf     3712     33    590     49310    50.4s
+       228       0       114 100.00%   inf             inf                  inf     3723     33    616     53410    52.7s
+
+Solving report
+  Status            Infeasible
+  Primal bound      inf
+  Dual bound        inf
+  Gap               inf
+  P-D integral      0
+  Solution status   -
+  Timing            52.72
+  Max sub-MIP depth 2
+  Nodes             228
+  Repair LPs        0
+  LP iterations     53410
+                    0 (strong br.)
+                    5661 (separation)
+                    7422 (heuristics)
+The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)

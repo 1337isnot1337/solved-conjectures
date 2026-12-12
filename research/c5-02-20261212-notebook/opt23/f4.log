@@ -1,0 +1,9 @@
+0.061 labelled 185248 orbits 538
+0.162 four 5854588 645
+0.6 equality rank 335 2.356394782725042e-16 nvar (645, 310)
+0.693 system (69837, 645) 1109727
+1.618 1 norm 0.148 grad 0.1 mx 0.00534 p 0.290000 min -0.00185 gap -0.156 d/f -7.15
+1.829 20 norm 1.13e-06 grad 4.29e-07 mx 7.52e-08 p 0.290000 min 1.48e-05 gap -4.19e-07 d/f -3.25e+05
+1.954 31 norm 3.57e-16 grad 3.18e-18 mx 1.57e-17 p 0.290000 min 1.48e-05 gap -3.1e-18 d/f -3.1e+12
+1.954 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+2.37 no new cuts

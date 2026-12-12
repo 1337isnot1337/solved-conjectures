@@ -1,0 +1,79 @@
+$WORK/slr/tmip.py:42: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  res=linprog(np.array(obj)*INT('MIN',0),a,np.array(b),bounds=(0,1),integrality=1,method='highs',options={'threads':1,'time_limit':INT('TIME',30),'disp':False,'mip_rel_gap':1})
+80 0 113 273 Optimization terminated successfully. (HiGHS 2.309
+80 1 113 273 Optimization terminated successfully. (HiGHS 3.742
+80 2 113 273 Optimization terminated successfully. (HiGHS 5.802
+80 3 113 273 Optimization terminated successfully. (HiGHS 7.417
+80 4 113 273 Optimization terminated successfully. (HiGHS 9.544
+80 5 113 273 Optimization terminated successfully. (HiGHS 11.45
+80 6 113 273 Optimization terminated successfully. (HiGHS 13.362
+80 7 113 273 The problem is infeasible. (HiGHS Status 8:  15.916
+$WORK/slr/tmip.py:42: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  res=linprog(np.array(obj)*INT('MIN',0),a,np.array(b),bounds=(0,1),integrality=1,method='highs',options={'threads':1,'time_limit':INT('TIME',30),'disp':False,'mip_rel_gap':1})
+60 0 97 230 The problem is infeasible. (HiGHS Status 8:  1.138
+$WORK/slr/tmip.py:42: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  res=linprog(np.array(obj)*INT('MIN',0),a,np.array(b),bounds=(0,1),integrality=1,method='highs',options={'threads':1,'time_limit':INT('TIME',30),'disp':False,'mip_rel_gap':1})
+72 0 107 259 The problem is infeasible. (HiGHS Status 8:  1.467
+$WORK/slr/tmip.py:42: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  res=linprog(np.array(obj)*INT('MIN',0),a,np.array(b),bounds=(0,1),integrality=1,method='highs',options={'threads':1,'time_limit':INT('TIME',30),'disp':False,'mip_rel_gap':1})
+90 0 119 292 The problem is infeasible. (HiGHS Status 8:  2.621
+$WORK/slr/tmip.py:42: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  res=linprog(np.array(obj)*INT('MIN',0),a,np.array(b),bounds=(0,1),integrality=1,method='highs',options={'threads':1,'time_limit':INT('TIME',30),'disp':False,'mip_rel_gap':1})
+54 0 93 223 The problem is infeasible. (HiGHS Status 8:  0.863
+$WORK/slr/tmip.py:42: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  res=linprog(np.array(obj)*INT('MIN',0),a,np.array(b),bounds=(0,1),integrality=1,method='highs',options={'threads':1,'time_limit':INT('TIME',30),'disp':False,'mip_rel_gap':1})
+64 0 101 241 Optimization terminated successfully. (HiGHS 0.826
+64 1 101 241 Optimization terminated successfully. (HiGHS 1.481
+64 2 101 241 Optimization terminated successfully. (HiGHS 2.27
+64 3 101 241 Optimization terminated successfully. (HiGHS 2.955
+64 4 101 241 Optimization terminated successfully. (HiGHS 3.637
+64 5 101 241 Optimization terminated successfully. (HiGHS 4.669
+64 6 101 241 Optimization terminated successfully. (HiGHS 5.784
+64 7 101 241 Optimization terminated successfully. (HiGHS 6.742
+64 8 101 241 Optimization terminated successfully. (HiGHS 7.436
+64 9 101 241 Optimization terminated successfully. (HiGHS 7.867
+64 10 101 241 The problem is infeasible. (HiGHS Status 8:  8.949
+$WORK/slr/tmip.py:42: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  res=linprog(np.array(obj)*INT('MIN',0),a,np.array(b),bounds=(0,1),integrality=1,method='highs',options={'threads':1,'time_limit':INT('TIME',30),'disp':False,'mip_rel_gap':1})
+80 0 151 413 Optimization terminated successfully. (HiGHS 3.791
+80 1 151 413 Optimization terminated successfully. (HiGHS 6.197
+80 2 151 413 Optimization terminated successfully. (HiGHS 8.872
+80 3 151 413 Optimization terminated successfully. (HiGHS 11.568
+80 4 151 413 Optimization terminated successfully. (HiGHS 14.013
+80 5 151 413 Optimization terminated successfully. (HiGHS 15.604
+80 6 151 413 Optimization terminated successfully. (HiGHS 19.058
+80 7 151 413 The problem is infeasible. (HiGHS Status 8:  22.492
+$WORK/slr/tmip.py:42: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  res=linprog(np.array(obj)*INT('MIN',0),a,np.array(b),bounds=(0,1),integrality=1,method='highs',options={'threads':1,'time_limit':INT('TIME',30),'disp':False,'mip_rel_gap':1})
+60 0 127 341 The problem is infeasible. (HiGHS Status 8:  2.165
+$WORK/slr/tmip.py:42: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  res=linprog(np.array(obj)*INT('MIN',0),a,np.array(b),bounds=(0,1),integrality=1,method='highs',options={'threads':1,'time_limit':INT('TIME',30),'disp':False,'mip_rel_gap':1})
+72 0 143 389 The problem is infeasible. (HiGHS Status 8:  3.175
+$WORK/slr/tmip.py:42: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  res=linprog(np.array(obj)*INT('MIN',0),a,np.array(b),bounds=(0,1),integrality=1,method='highs',options={'threads':1,'time_limit':INT('TIME',30),'disp':False,'mip_rel_gap':1})
+90 0 161 447 The problem is infeasible. (HiGHS Status 8:  2.785
+$WORK/slr/tmip.py:42: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  res=linprog(np.array(obj)*INT('MIN',0),a,np.array(b),bounds=(0,1),integrality=1,method='highs',options={'threads':1,'time_limit':INT('TIME',30),'disp':False,'mip_rel_gap':1})
+56 0 123 325 The problem is infeasible. (HiGHS Status 8:  2.816
+$WORK/slr/tmip.py:42: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  res=linprog(np.array(obj)*INT('MIN',0),a,np.array(b),bounds=(0,1),integrality=1,method='highs',options={'threads':1,'time_limit':INT('TIME',30),'disp':False,'mip_rel_gap':1})
+84 0 157 428 The problem is infeasible. (HiGHS Status 8:  5.211
+$WORK/slr/tmip.py:42: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  res=linprog(np.array(obj)*INT('MIN',0),a,np.array(b),bounds=(0,1),integrality=1,method='highs',options={'threads':1,'time_limit':INT('TIME',30),'disp':False,'mip_rel_gap':1})
+70 0 139 381 The problem is infeasible. (HiGHS Status 8:  2.393
+$WORK/slr/tmip.py:42: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  res=linprog(np.array(obj)*INT('MIN',0),a,np.array(b),bounds=(0,1),integrality=1,method='highs',options={'threads':1,'time_limit':INT('TIME',30),'disp':False,'mip_rel_gap':1})
+54 0 119 322 The problem is infeasible. (HiGHS Status 8:  0.749
+$WORK/slr/tmip.py:42: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  res=linprog(np.array(obj)*INT('MIN',0),a,np.array(b),bounds=(0,1),integrality=1,method='highs',options={'threads':1,'time_limit':INT('TIME',30),'disp':False,'mip_rel_gap':1})
+64 0 133 357 Optimization terminated successfully. (HiGHS 1.71
+64 1 133 357 Optimization terminated successfully. (HiGHS 2.736
+64 2 133 357 Optimization terminated successfully. (HiGHS 2.771
+64 3 133 357 Optimization terminated successfully. (HiGHS 5.271
+64 4 133 357 Optimization terminated successfully. (HiGHS 6.289
+64 5 133 357 Optimization terminated successfully. (HiGHS 7.576
+64 6 133 357 Optimization terminated successfully. (HiGHS 8.825
+64 7 133 357 Optimization terminated successfully. (HiGHS 10.255
+64 8 133 357 Optimization terminated successfully. (HiGHS 12.266
+64 9 133 357 Optimization terminated successfully. (HiGHS 14.423
+64 10 133 357 The problem is infeasible. (HiGHS Status 8:  16.073

@@ -1,0 +1,16 @@
+depth 0 count 0 L 3 U 19 sq18
+depth 1 count 1 L 7 U 94 sq32
+ 0 0 0 1 1 1
+depth 2 count 1 L 21 U 412 sq47
+ 0 0 0 1 1 1
+ 0 0 1 -1 0 1
+depth 3 count 1 L 48 U 1110 sq49
+ 0 0 0 1 1 1
+ 0 0 1 -1 0 1
+ 0 1 0 0 1 -1
+depth 4 count 1 L 1381 U 8240 sq175
+ 0 0 0 1 1 1
+ 0 0 1 -1 0 1
+ 0 1 0 0 1 -1
+ 1 0 0 1 -1 0
+overbound R4 sq175

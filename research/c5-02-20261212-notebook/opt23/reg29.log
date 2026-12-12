@@ -1,0 +1,14 @@
+0.06 labelled 185248 orbits 538
+0.481 equality rank 334 1.4406135560910344e-16 nvar (538, 204)
+2.07 system (37697, 538) 672419
+2.311 1 norm 0.0256 grad 0.0161 mx 0.00233 p 0.290000 min -0.00116 gap -0.0114 d/f -17.5
+2.435 20 norm 2.55e-05 grad 3.41e-06 mx 6.24e-06 p 0.290000 min -6.24e-06 gap -2.62e-06 d/f -4.04e+03
+2.6 47 norm 1.64e-16 grad 2.67e-30 mx 1.56e-17 p 0.290000 min 1.77e-08 gap -2.76e-30 d/f -2.76
+2.601 CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL
+2.908 cut update 23 -0.00011612849711675017 0.00012529564270896313
+2.919 system (37720, 538) 672900
+3.144 1 norm 0.000574 grad 0.000119 mx 0.000283 p 0.290000 min 1.77e-08 gap -7.75e-05 d/f -235
+3.271 20 norm 6.38e-06 grad 9.33e-07 mx 1.07e-06 p 0.290000 min -5.7e-07 gap -1.01e-06 d/f -2.47e+04
+3.436 44 norm 1.59e-16 grad 1.7e-31 mx 1.72e-17 p 0.290000 min 5.26e-08 gap -3.56e-32 d/f -0.0356
+3.436 CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL
+3.762 no new cuts

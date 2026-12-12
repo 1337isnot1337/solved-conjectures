@@ -1,0 +1,26 @@
+e791e85732fffd675c338e07d96fab9ca3bc3a56 81a765e9e22bb9fb393f0fbef2146f890ee040b6 0c2ac7117beb67c6bcb6d3b60928e1146d49a841
+3.14.6 (main, Jul 23 2026, 14:45:24) [Clang 22.1.3 ] 4.2.0
+pandoc 3.9
+[18:19:45] readme
+Checked 318 README importance ranks and verification emojis.
+OK readme
+[18:19:46] example
+Generators: 38 dimension: 36
+Triples: 530 minimum through a signed point: 11
+Closure sizes: 4 8 20 44 76
+Differences with at most two representations: 12 primitive: 0
+OK example
+[18:19:46] math
+Checked GitHub math rendering for 8 Markdown files.
+OK math
+[18:21:31] docs
+Checked GitHub math delimiters, Markdown tables, Lean fences, and source links across 3274 files.
+OK docs
+[18:24:29] tests
+.............
+----------------------------------------------------------------------
+Ran 13 tests in 40.459s
+
+OK
+OK tests
+integrated PASS 2026-12-12T18:25:15Z

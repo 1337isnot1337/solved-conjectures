@@ -1,0 +1,32 @@
+0.062 labelled 185248 orbits 538
+0.107 color labelled 622995
+1.17 color orbits 307
+1.468 equality rank 23 2.2877822993673056e-16 nvar (307, 284)
+4.657 system (32876, 307) 846543
+4.926 1 norm 0.328 grad 0.227 mx 0.0511 p 0.290000 min -0.016 gap -1.3 d/f -12
+5.058 20 norm 0.000138 grad 1.64e-05 mx 2.33e-05 p 0.290000 min -2.17e-05 gap -2.21e-05 d/f -1.15e+03
+5.194 40 norm 2.02e-16 grad 9.23e-18 mx 1.84e-17 p 0.290000 min 7.32e-06 gap -1.94e-17 d/f -1.94e+13
+5.195 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+5.411 cut update 316 -0.009815400150612441 0.02168917420595289
+5.433 system (33192, 307) 904611
+5.746 1 norm 0.0991 grad 0.0562 mx 0.0138 p 0.290000 min 7.32e-06 gap -0.0887 d/f -9.03
+5.883 20 norm 0.00129 grad 0.000146 mx 0.000492 p 0.290000 min -0.000132 gap -0.000262 d/f -158
+6.102 50 norm 0.00013 grad 9.63e-06 mx 3.25e-05 p 0.290000 min -1.48e-05 gap -7.51e-06 d/f -444
+6.359 85 norm 2.13e-16 grad 2.27e-31 mx 1.99e-17 p 0.290000 min 8.1e-09 gap -1.86e-31 d/f -0.186
+6.359 CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL
+6.552 cut update 186 -5.026447012250903e-05 0.00011266715174916348
+6.574 system (33378, 307) 925544
+6.889 1 norm 0.00599 grad 0.0026 mx 0.00171 p 0.290000 min 8.1e-09 gap -0.00288 d/f -80.3
+7.025 20 norm 0.000705 grad 3.53e-05 mx 0.000194 p 0.290000 min -1.72e-05 gap -3.26e-05 d/f -65.6
+7.24 50 norm 0.000246 grad 1.43e-05 mx 6.12e-05 p 0.290000 min -4.57e-06 gap -1.32e-05 d/f -219
+7.609 100 norm 1.49e-06 grad 7.89e-08 mx 2.89e-07 p 0.290000 min 2.01e-07 gap -7.32e-08 d/f -3.3e+04
+7.739 118 norm 1.61e-15 grad 1.37e-16 mx 1.4e-16 p 0.290000 min 1.23e-06 gap -1.56e-16 d/f -6.04e+13
+7.739 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+7.929 cut update 16 -2.7493453660776523e-06 4.073873003276562e-06
+7.949 system (33394, 307) 927229
+8.275 1 norm 0.000211 grad 4.35e-05 mx 0.000157 p 0.290000 min 1.23e-06 gap -6.94e-05 d/f -1.55e+03
+8.415 20 norm 1.41e-05 grad 7.42e-07 mx 2.91e-06 p 0.290000 min -3.14e-07 gap -9.88e-07 d/f -4.97e+03
+8.633 50 norm 2.48e-06 grad 1.3e-07 mx 4.02e-07 p 0.290000 min 8.43e-07 gap -1.14e-07 d/f -1.86e+04
+8.889 86 norm 2.06e-16 grad 7.44e-29 mx 2.02e-17 p 0.290000 min 6.56e-07 gap -1.51e-28 d/f -151
+8.889 CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL
+9.065 no new cuts

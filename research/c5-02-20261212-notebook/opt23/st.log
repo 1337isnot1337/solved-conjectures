@@ -1,0 +1,19 @@
+0.063 labelled 185248 orbits 538
+0.092 color labelled 622995
+1.275 color orbits 307
+1.461 equality rank 1 1.3877787807814457e-17 nvar (307, 306)
+3.688 cutupdate 19 -2.037371403732331e-07
+3.692 system (18856, 307) 308370
+3.834 1 norm 2.16e-05 grad 5.27e-06 mx 2.16e-05 p 0.292413 min -4.09e-08 gap -1.16e-05 d/f -2.49e+04
+3.911 20 norm 2.08e-06 grad 1.38e-07 mx 2.73e-07 p 0.292416 min -4.4e-08 gap -7.13e-08 d/f -1.64e+04
+4.045 50 norm 8.42e-08 grad 8.89e-09 mx 7.97e-09 p 0.292414 min -5.77e-09 gap -1.3e-08 d/f -1.83e+06
+4.111 65 norm 0 grad 0 mx 0 p 0.292414 min 2.44e-08 gap 0 d/f 0
+4.238 cutupdate 2 -8.144337201593859e-08
+4.242 system (18858, 307) 308643
+4.385 1 norm 9.48e-06 grad 2.38e-06 mx 8.73e-06 p 0.292414 min 2.44e-08 gap -3.96e-06 d/f -4.41e+04
+4.459 20 norm 5.06e-07 grad 3.49e-08 mx 8.42e-08 p 0.292414 min 1.77e-08 gap -3.56e-08 d/f -1.39e+05
+4.581 50 norm 2.58e-08 grad 2.81e-09 mx 3.42e-09 p 0.292414 min 2.73e-08 gap -3.52e-09 d/f -5.3e+06
+4.658 69 norm 3.61e-13 grad 5.15e-14 mx 5.99e-14 p 0.292414 min 2.89e-08 gap -5.71e-14 d/f -4.38e+11
+4.671 newton 0 1e-06 1
+4.679 72 norm 3.28e-17 grad 4.69e-18 mx 5.45e-18 p 0.292414 min 2.89e-08 gap -5.19e-18 d/f -5.19e+12
+4.8 cutupdate 0 1

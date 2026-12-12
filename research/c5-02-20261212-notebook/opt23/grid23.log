@@ -1,0 +1,19 @@
+size (161, 12512) 174575 p 0.29
+need 0.022913433974795616
+$WORK/opt23/grid23.py:37: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  u=linprog(y,A_eq=M,b_eq=rhs,method='highs-ds',options={'threads':1})
+2 0.024566928696760488
+3 0.02399975217138169
+4 0.02308132421291531
+5 0.02183437845617266
+6 0.02060361402724986
+7 0.0189803889101103
+8 0.01725958439242973
+9 0.015613906951601503
+10 0.01428187804186125
+11 0.013208538447460068
+12 0.012312903139243651
+15 0.009798948737090642
+18 0.008048268066025807
+best 0.02479571277254975
+[(np.int64(9), np.int64(1), np.float64(0.078566)), (np.int64(12), np.int64(0), np.float64(0.072431)), (np.int64(11), np.int64(1), np.float64(0.035951)), (np.int64(8), np.int64(4), np.float64(0.024249)), (np.int64(12), np.int64(-8), np.float64(0.023531)), (np.int64(11), np.int64(3), np.float64(0.023412)), (np.int64(13), np.int64(-1), np.float64(0.02241)), (np.int64(8), np.int64(2), np.float64(0.020544)), (np.int64(7), np.int64(-7), np.float64(0.01936)), (np.int64(12), np.int64(8), np.float64(0.011961)), (np.int64(11), np.int64(-1), np.float64(0.011345)), (np.int64(12), np.int64(2), np.float64(0.010616)), (np.int64(12), np.int64(10), np.float64(0.007603)), (np.int64(6), np.int64(6), np.float64(0.007449)), (np.int64(12), np.int64(6), np.float64(0.00731)), (np.int64(13), np.int64(-13), np.float64(0.005989)), (np.int64(11), np.int64(5), np.float64(0.005455)), (np.int64(9), np.int64(-3), np.float64(0.005441))]

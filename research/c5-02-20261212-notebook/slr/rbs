@@ -1,0 +1,10 @@
+export Q=2 BUD=25000 LIM=6
+for z in '2,3,5 2 1,2,4' '2,3,5,7 2 1,2,4' '2,3,5 4 1,2,4,8' '2,3,5 2 1,2,3,4,6' '2,3 6 1,2,3,4,6';do
+ set -- $z
+ export P=$1 B=$2 D=$3
+ echo "test $z" >&2
+ if test $P = 2,3;then ks='54 72';else ks='60 72 54 90 48';fi
+ for K in $ks;do
+  TAU=$((K*2/3)) N=$K BAN=64,80 ../one842/env/bin/python rb.py
+ done
+done

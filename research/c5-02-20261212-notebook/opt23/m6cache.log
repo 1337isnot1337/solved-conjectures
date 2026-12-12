@@ -1,0 +1,19 @@
+0.061 labelled 185248 orbits 538
+0.212 marked 6 2660669 3018
+0.423 build local
+6.394 local 4
+6.394 local [(1845, 3018), (96, 3018), (35, 3018), (380, 3018)]
+6.395 build core
+7.59 core 104
+7.59 core 115 484203
+7.591 build cuts
+9.559 cuts 128
+9.56 build p
+11.952 p 8
+11.953 build degree
+12.907 degree 24
+12.907 build station
+14.582 station 11
+0.059 labelled 185248 orbits 538
+0.166 marked 6 2660669 3018
+4.028 rows (350, 3018)

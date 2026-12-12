@@ -1,0 +1,21 @@
+82VZ164 [1,47] 1 active 3905 hard 0 tested 0 probes 0
+82VZ164 [48,95] 1 active 3892 hard 0 tested 0 probes 9
+82VZ164 [96,191] 1 active 3847 hard 0 tested 0 probes 30
+82VZ164 [192,539] 1 active 3813 hard 0 tested 4 probes 71
+82VZ164 bound 761 rounds 4 bans 222 exact 15 unknown 0 hit 1 dt 1.06225
+85VZ168 [1,47] 1 active 4258 hard 0 tested 0 probes 0
+85VZ168 [48,95] 1 active 4245 hard 0 tested 0 probes 8
+85VZ168 [96,191] 1 active 4204 hard 0 tested 0 probes 15
+85VZ168 [192,539] 1 active 4165 hard 0 tested 4 probes 49
+85VZ168 [540,760] 1 active 4080 hard 0 tested 153 probes 328
+85VZ168 bound 761 rounds 5 bans 192 exact 154 unknown 0 hit 1 dt 1.32847
+66MZ132 [1,47] 1 active 2556 hard 0 tested 0 probes 0
+66MZ132 [48,95] 1 active 2552 hard 0 tested 0 probes 32
+66MZ132 [96,191] 1 active 2527 hard 0 tested 0 probes 52
+66MZ132 [192,539] 1 active 2501 hard 0 tested 15 probes 109
+66MZ132 bound 761 rounds 4 bans 191 exact 61 unknown 0 hit 1 dt 0.676667
+68MZ136 [1,47] 1 active 2721 hard 0 tested 0 probes 0
+68MZ136 [48,95] 1 active 2717 hard 0 tested 0 probes 14
+68MZ136 [96,191] 1 active 2691 hard 0 tested 0 probes 47
+68MZ136 [192,539] 1 active 2673 hard 0 tested 12 probes 120
+68MZ136 bound 761 rounds 4 bans 176 exact 44 unknown 0 hit 1 dt 0.618181

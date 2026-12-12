@@ -1,0 +1,4 @@
+export B=2 D=1,2,4 Q=2 P=2,3,5,7 ODD=1 BUD=45000 LIM=15
+for i in 64 80 60 72 84 90 96 56 70 54 50 48 42 40;do
+ N=$i ../one842/env/bin/python top.py
+done

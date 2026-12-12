@@ -1,0 +1,28 @@
+set -euo pipefail
+. "$W/.venv/bin/activate"
+cd "$W/memo"
+g++ -Wall -Wextra -Werror -std=c++17 -O2 memo.cpp -lcrypto -o bin/pandoc
+. ./env
+echo "$C5_PANDOC_REAL";echo "$C5_PANDOC_DIR";command -V pandoc
+file="$W/publish110/results/shifted-lonely-runner-counterexamples/SIX-PHASES.md"
+read_args=(--from markdown+gfm_auto_identifiers+autolink_bare_uris+tex_math_single_backslash+tex_math_dollars+task_lists-smart --to json)
+write_args=(--from json --to html5 --mathml --wrap=none)
+for j in 1 2;do
+ "$C5_PANDOC_REAL" "${read_args[@]}" "$file" > direct.json
+ "$C5_PANDOC_REAL" "${write_args[@]}" <direct.json > direct.html
+ pandoc "${read_args[@]}" "$file" > test.json
+ pandoc "${write_args[@]}" <test.json > test.html
+ cmp direct.json test.json;cmp direct.html test.html
+ echo "exact run $j"
+done
+for t in apple plum cherry;do
+ echo "## $t" > varying.md
+ pandoc "${read_args[@]}" "$PWD/varying.md" |pandoc "${write_args[@]}" |grep -q "$t"
+done
+before=$(find "$C5_PANDOC_DIR" -type f|wc -l)
+if echo invalid |pandoc "${write_args[@]}" >invalid.out 2>invalid.err;then exit 1;fi
+test -s invalid.err
+test "$before" = "$(find "$C5_PANDOC_DIR" -type f|wc -l)"
+test "$before" = 8
+pandoc --version|sed -n '1p'
+echo "Validations ok, $before entries"

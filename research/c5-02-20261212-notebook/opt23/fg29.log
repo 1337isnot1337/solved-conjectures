@@ -1,0 +1,28 @@
+0.061 labelled 185248 orbits 538
+0.791 equality rank 86 4.475167099405843e-16 nvar (538, 452)
+2.461 system (37697, 538) 672419
+2.708 1 norm 0.0858 grad 0.0573 mx 0.0135 p 0.290000 min -0.0044 gap -0.147 d/f -20
+2.835 20 norm 5.42e-05 grad 6.48e-06 mx 9.95e-06 p 0.290000 min -3.84e-06 gap -6.04e-06 d/f -2.06e+03
+3.035 50 norm 1.64e-07 grad 6.81e-09 mx 7.18e-08 p 0.290000 min 2.79e-07 gap -5.62e-09 d/f -2.09e+05
+3.138 65 norm 1.01e-16 grad 6.19e-32 mx 1.85e-17 p 0.290000 min 3.25e-07 gap -3.51e-32 d/f -0.0351
+3.138 CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL
+3.421 cut update 56 -0.0001902163879260294 0.00020866762564862335
+3.433 system (37753, 538) 674147
+3.686 1 norm 0.000863 grad 0.00025 mx 0.00034 p 0.290000 min 3.25e-07 gap -0.000284 d/f -381
+3.815 20 norm 5.36e-06 grad 3.79e-07 mx 6.28e-07 p 0.290000 min -6.28e-07 gap -3.84e-07 d/f -1.34e+04
+4.024 50 norm 1.14e-08 grad 2.86e-10 mx 4.67e-09 p 0.290000 min 3.9e-08 gap -3.76e-10 d/f -2.9e+06
+4.053 54 norm 9.99e-17 grad 6.25e-32 mx 1.7e-17 p 0.290000 min 2.6e-08 gap -3.51e-32 d/f -0.0351
+4.053 CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL
+4.334 cut update 16 -9.991455210078738e-07 1.5258161954729644e-06
+4.346 system (37769, 538) 674463
+4.608 1 norm 1.22e-05 grad 1.66e-06 mx 9.23e-06 p 0.290000 min 2.6e-08 gap -4.3e-06 d/f -2.9e+04
+4.738 20 norm 1.32e-07 grad 5.61e-09 mx 5.61e-08 p 0.290000 min 3.36e-07 gap -5.76e-09 d/f -3.32e+05
+4.9 43 norm 3.56e-15 grad 7.5e-17 mx 1.48e-15 p 0.290000 min 3.54e-07 gap -1.78e-16 d/f -1.4e+13
+4.9 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+5.168 cut update 2 -1.0856701789213936e-07 1.5353694912946595e-07
+5.178 system (37771, 538) 674517
+5.432 1 norm 1.23e-06 grad 1.3e-07 mx 8.69e-07 p 0.290000 min 3.54e-07 gap -2.19e-07 d/f -1.45e+05
+5.56 20 norm 5.96e-09 grad 2.4e-10 mx 1.5e-09 p 0.290000 min 3.53e-07 gap -2.99e-10 d/f -8.43e+06
+5.635 31 norm 9.87e-13 grad 1.75e-14 mx 2.64e-13 p 0.290000 min 3.55e-07 gap -2.42e-14 d/f -2.49e+10
+5.635 CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+5.914 no new cuts

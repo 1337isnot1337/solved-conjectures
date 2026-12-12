@@ -1,0 +1,18 @@
+CASE 1 {0: [3], 9: [7]} 0110011011100 [2] star bagmflkejdich
+T= aei Q= bd fh jl u= m
+0 ['hbaz hci hfl idjl iz lkez']
+1 ['ab agmflke az bdje bhciz ez']
+CASE 2 {0: [3], 8: [9]} 0101111101000 [0, 2, 4] star bagmflekjdich
+ae bc fh jm ['ab ae agmj bcidj bhfle ekj']
+CASE 4 {0: [5]} 011101100110 [7, 4] star baglfkejdich
+T= dhk Q= ac ef ij u= l
+0 ['abhz acid aglfk djek dz kz']
+1 ['fej fkz flgabh hcij hz jdz']
+CASE 5 {0: [5]} 011100100110 [4, 8] star baglfkejdich
+T= afj Q= be gh kl u= i
+0 ['hbaz hcidj hgl jekl jz lfz']
+1 ['ab aglf az bekf bhcidjz fz']
+CASE 6 {0: [5], 10: [7]} 0111001001110 [4] star bagmlfkejdich
+T= bfj Q= ak ce gh u= i
+0 ['ab agmlfz akej bhcidj bz jz']
+1 ['cekf chg cidjz flmg fz gabz']

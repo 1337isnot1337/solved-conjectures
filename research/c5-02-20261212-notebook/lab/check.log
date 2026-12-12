@@ -1,0 +1,3 @@
+Local four-port tests: [3200, 4224, 3744, 1888, 4224, 2560]
+Normalized cut sets checked (including overlaps): 200446
+Seven words. Six ruled out by paths. Last crossing indices: [0, 2]

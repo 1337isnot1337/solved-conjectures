@@ -1,0 +1,8 @@
+0.055 labelled 185248 orbits 538
+0.063 marked 5 67017 469
+before: -3.40231976947573e-06 -2.5691196774759495e-09 full -3.0080973945885654e-09 num 446 12 Counter({'gram': 208, 'al': 179, 'cut': 36, 'max': 9, 'min': 7, 'ah': 5, 'mono': 1, 'side': 1})
+$WORK/opt23/getmex.py:43: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  lp0=linprog(np.ones(len(M)),A_ub=M.T,b_ub=-np.ones(D),bounds=(0,None),method='highs',options={'threads':1})
+0.643 sparsity Optimization terminated successfully. (HiGHS Status 7: Optimal)
+margin 4.424364286225096e-06 maxcoeff 226021.1716707448
+terms Counter({'al': 55, 'stat': 11, 'max': 5, 'min': 4, 'ah': 1, 'mono': 1, 'side': 1}) cuts Counter({3: 34, 2: 2}) squares Counter({'core': 22, 'al': 8, 'max': 6, 'mono': 4, 'ah': 3, 'high': 2, 'min': 2, 'side': 2})

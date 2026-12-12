@@ -1,0 +1,11 @@
+row 50 triples 2269 CPU 0.011
+row 100 triples 3980 CPU 0.015
+row 150 triples 5741 CPU 0.021
+row 200 triples 7044 CPU 0.025
+row 250 triples 7636 CPU 0.027
+row 300 triples 7827 CPU 0.029
+total 7827 CPU 0.029
+survivors 49 est 18340 failed 0 CPU 0.045
+2 40
+3 8
+4 1

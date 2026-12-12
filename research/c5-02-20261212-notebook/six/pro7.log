@@ -1,0 +1,22 @@
+r3 568 r4 500000 samples 10705 descend 1198 est 150394 cpu 5.20
+r3 1471 r4 1000000 samples 21177 descend 2484 est 232964 cpu 10.26
+r3 2733 r4 1500000 samples 31796 descend 3162 est 266132 cpu 15.17
+r3 4041 r4 2000000 samples 42387 descend 3313 est 273866 cpu 19.65
+r3 5174 r4 2500000 samples 53086 descend 3763 est 300706 cpu 24.55
+r3 6005 r4 3000000 samples 63770 descend 4826 est 355091 cpu 29.65
+r3 7085 r4 3500000 samples 74268 descend 5508 est 385412 cpu 34.68
+r3 8219 r4 4000000 samples 84792 descend 5790 est 397613 cpu 39.29
+r3 9472 r4 4500000 samples 95220 descend 5831 est 399565 cpu 43.66
+r3 11130 r4 5000000 samples 105763 descend 6195 est 414805 cpu 48.95
+r3 12687 r4 5500000 samples 116386 descend 6407 est 423723 cpu 53.42
+r3 14440 r4 6000000 samples 126891 descend 6570 est 429958 cpu 58.53
+r3 16164 r4 6500000 samples 137613 descend 6660 est 433622 cpu 63.76
+r3 18026 r4 7000000 samples 148466 descend 6722 est 436149 cpu 69.10
+Rank 1, 29 prefixes, 24 extended, max row bound 17, max determinant 17
+Rank 2, 8865 prefixes, 2427 extended, max row bound 32, max determinant 209
+Rank 3, 1320038 prefixes, 18660 extended, max row bound 47, max determinant 1608
+Rank 4, 7201496 prefixes, 6729 extended, max row bound 49, max determinant 6298
+Rank 5, 0 prefixes, 0 extended, max row bound 0, max determinant 39475
+Largest sum 0, failures 0
+samples 152773 descend 6729 est 436447 cpu 73.18
+ 0 0 0 0 0 0 0 0 0 0 0 536 4689 1300 179 22 3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0

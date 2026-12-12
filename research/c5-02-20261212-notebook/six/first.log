@@ -1,0 +1,26 @@
+Four-row matrices 500000, distinct keys 169025, extended 7332, final tuples 253793
+Four-row matrices 1000000, distinct keys 343553, extended 12896, final tuples 323299
+Four-row matrices 1500000, distinct keys 556457, extended 15983, final tuples 357194
+Four-row matrices 2000000, distinct keys 764915, extended 16606, final tuples 368176
+Four-row matrices 2500000, distinct keys 954077, extended 18216, final tuples 388697
+Four-row matrices 3000000, distinct keys 1090736, extended 21154, final tuples 418704
+Four-row matrices 3500000, distinct keys 1251898, extended 23025, final tuples 436466
+Four-row matrices 4000000, distinct keys 1424187, extended 23841, final tuples 445832
+Four-row matrices 4500000, distinct keys 1597157, extended 23944, final tuples 448120
+Four-row matrices 5000000, distinct keys 1783165, extended 25093, final tuples 457853
+Four-row matrices 5500000, distinct keys 1999888, extended 25839, final tuples 465339
+Four-row matrices 6000000, distinct keys 2187590, extended 26223, final tuples 467514
+Four-row matrices 6500000, distinct keys 2366822, extended 26324, final tuples 468836
+Four-row matrices 7000000, distinct keys 2557218, extended 26501, final tuples 470972
+Rank 1, 29 prefixes, 24 extended, max row bound 17, max determinant 17
+Rank 2, 8865 prefixes, 2427 extended, max row bound 32, max determinant 209
+Rank 3, 1320038 prefixes, 18660 extended, max row bound 47, max determinant 1608
+Rank 4, 7201496 prefixes, 26541 extended, max row bound 49, max determinant 6298
+Rank 5, 471528 prefixes, 0 extended, max row bound 0, max determinant 43171
+Largest sum 459, failures 0
+Distinct four-row keys 2626842. Tuple visits 947379, gcd 137888, ratio 3806, sampled 329834
+Boxes at subdivision 4: 84437504
+Boxes at subdivision 8: 6213600
+Boxes at subdivision 16: 70400
+Boxes at subdivision 32: 32
+Boxes at subdivision 64: 0

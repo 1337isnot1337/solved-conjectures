@@ -1,0 +1,13 @@
+e791e85732fffd675c338e07d96fab9ca3bc3a56 81a765e9e22bb9fb393f0fbef2146f890ee040b6 0c2ac7117beb67c6bcb6d3b60928e1146d49a841
+3.14.6 (main, Jul 23 2026, 14:45:24) [Clang 22.1.3 ] 4.2.0
+pandoc 3.9
+[18:19:45] build
+Built 409 result pages and 2448 HTML pages in $WORK/publishzc/_site
+Canonical site: https://itsdavis.com/solved-conjectures/
+Source commit: 81a765e9e22bb9fb393f0fbef2146f890ee040b6
+OK build
+[18:31:34] site
+Verified 2448 HTML pages, 409 results, 2447 sitemap URLs, and 171259 MathML formulas.
+Titles, descriptions, canonicals, source scopes, attribution, internal links, anchors, and local assets passed.
+OK site
+site PASS 2026-12-12T18:33:44Z

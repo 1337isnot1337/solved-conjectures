@@ -1,0 +1,55 @@
+0.061 labelled 185248 orbits 538
+0.07 marked 5 67017 469
+0.586 equality rank 200 1.632935378263697e-16 nvar (938, 738)
+0.725 psd (23398, 938) 273428 32
+1.534 seed 315
+1.612 system (26626, 938) 444964
+1.986 1 norm 0.000832 grad 0.000349 mx 0.000231 p 0.287212 min -1.17e-05 gap -0.00016 d/f -231
+2.091 20 norm 0.000254 grad 1.22e-05 mx 4.29e-05 p 0.287047 min -8.45e-06 gap -7.62e-06 d/f -118
+2.253 50 norm 0.000235 grad 3.9e-06 mx 4.2e-05 p 0.286868 min -8.01e-06 gap -1.73e-06 d/f -31.3
+2.532 100 norm 0.000228 grad 3.55e-06 mx 4.45e-05 p 0.286709 min -6.98e-06 gap -1.2e-06 d/f -22.9
+3.129 199 norm 0.000222 grad 2.15e-06 mx 4.14e-05 p 0.285707 min -6.95e-06 gap -1.25e-06 d/f -25.5
+3.129 density 0.2857072502656142
+3.399 new cuts 36 weights 0.5065764434031191 0.4934235565968808
+3.465 system (26698, 938) 454872
+3.735 1 norm 0.000239 grad 2.74e-05 mx 4.43e-05 p 0.285707 min -6.95e-06 gap -1.32e-05 d/f -232
+3.837 20 norm 0.000227 grad 1.75e-06 mx 4.32e-05 p 0.285702 min -6.77e-06 gap -5.45e-07 d/f -10.6
+4.026 50 norm 0.000225 grad 1.17e-06 mx 4.17e-05 p 0.285755 min -6.64e-06 gap -6.17e-07 d/f -12.2
+4.331 100 norm 0.000224 grad 6.04e-07 mx 4.18e-05 p 0.285775 min -6.98e-06 gap -1.86e-07 d/f -3.71
+4.902 200 norm 0.000222 grad 1.2e-06 mx 4.04e-05 p 0.285554 min -6.98e-06 gap -3.28e-07 d/f -6.66
+4.902 density 0.28555416514336146
+5.513 newton 0 3.6e-05 1
+7.88 217 norm 0.000219 grad 3.21e-07 mx 3.99e-05 p 0.285421 min -6.56e-06 gap -1.53e-07 d/f -3.17
+7.88 density 0.2854213025786891
+8.437 newton 5 0.000216 0.97
+10.647 229 norm 0.000218 grad 6.65e-07 mx 3.95e-05 p 0.285295 min -6.8e-06 gap -7.46e-07 d/f -15.7
+10.647 density 0.2852951549764746
+11.18 newton 10 1e-06 1.02
+12.203 235 norm 0.000215 grad 1.21e-06 mx 3.9e-05 p 0.285219 min -6.7e-06 gap -4.38e-07 d/f -9.46
+12.203 density 0.2852188103058544
+12.482 new cuts 5 weights 0.48012938089263 0.5198706191073698
+12.552 system (26708, 938) 456252
+13.076 1 norm 0.000216 grad 3.69e-06 mx 3.9e-05 p 0.285219 min -6.7e-06 gap -1.83e-06 d/f -39.4
+13.169 20 norm 0.000215 grad 3.98e-07 mx 3.91e-05 p 0.285218 min -6.82e-06 gap -1.59e-07 d/f -3.42
+13.338 50 norm 0.000215 grad 2.41e-07 mx 3.92e-05 p 0.285217 min -6.86e-06 gap -4.78e-08 d/f -1.03
+13.62 100 norm 0.000215 grad 9.77e-08 mx 3.92e-05 p 0.285219 min -6.91e-06 gap -6.81e-09 d/f -0.147
+14.18 200 norm 0.000215 grad 1.53e-07 mx 3.92e-05 p 0.285224 min -6.87e-06 gap -3.01e-08 d/f -0.648
+14.189 201 norm 0.000215 grad 1.53e-07 mx 3.92e-05 p 0.285224 min -6.87e-06 gap -3.01e-08 d/f -0.648
+14.189 density 0.2852244542961026
+15.033 newton 0 1e-06 1
+17.331 211 norm 0.000215 grad 1.82e-15 mx 3.89e-05 p 0.285222 min -6.88e-06 gap 4.63e-08 d/f 1
+17.331 density 0.2852221411237873
+Traceback (most recent call last):
+  File "$WORK/opt23/lift.py", line 269, in <module>
+    x=solver(x)
+      ^^^^^^^^^
+  File "$WORK/opt23/lift.py", line 258, in solver
+    if sol.fun>eps*1.e-27 and j>0 and args.nnewt>0:y=newton(y,args.nnewt)
+                                                     ^^^^^^^^^^^^^^^^^^^^
+  File "$WORK/opt23/lift.py", line 242, in newton
+    f,g=grad(y,itx%5==0)
+        ^^^^^^^^^^^^^^^^
+  File "$WORK/opt23/lift.py", line 212, in grad
+    pickle.dump((args,rawH,rawB,[scalar[j] for j in keep],equal,[(n,blocks[n]) for n in blocks],z,g,hz,x),txt,protocol=5)
+                                                          ^^^^^
+NameError: name 'equal' is not defined. Did you mean: 'dual'?
