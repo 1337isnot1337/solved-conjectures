@@ -1,0 +1,3 @@
+0 finite < 2797663 millionths, total < 2801475 millionths
+12 finite < 1986792 millionths, total < 1990604 millionths
+28 finite < 908904 millionths, total < 912716 millionths

@@ -1,0 +1,29 @@
+3 1 False 24 17
+3 1 False {'restarts': 0, 'conflicts': 0, 'decisions': 0, 'propagations': 17} 0.0
+4 1 False 99 165
+4 1 False {'restarts': 0, 'conflicts': 0, 'decisions': 0, 'propagations': 73} 0.0
+4 2 False 99 13
+4 2 False {'restarts': 0, 'conflicts': 0, 'decisions': 0, 'propagations': 50} 0.0
+5 1 False 448 1210
+5 1 False {'restarts': 0, 'conflicts': 2, 'decisions': 1, 'propagations': 511} 0.01
+5 2 False 448 564
+5 2 False {'restarts': 0, 'conflicts': 1, 'decisions': 0, 'propagations': 265} 0.01
+6 1 False 2069 7440
+6 1 False {'restarts': 0, 'conflicts': 12, 'decisions': 27, 'propagations': 8235} 0.04
+6 2 False 2069 5580
+6 2 False {'restarts': 0, 'conflicts': 44, 'decisions': 77, 'propagations': 17275} 0.03
+6 3 False 2069 115
+6 3 False {'restarts': 0, 'conflicts': 0, 'decisions': 0, 'propagations': 1012} 0.03
+7 1 False 9446 41996
+7 1 False {'restarts': 53, 'conflicts': 539, 'decisions': 1112, 'propagations': 599684} 0.34
+7 2 False 9446 38015
+7 2 False {'restarts': 1372, 'conflicts': 65626, 'decisions': 96630, 'propagations': 36771996} 36.15
+7 3 False 9446 12328
+7 3 True {'restarts': 2, 'conflicts': 76, 'decisions': 2463, 'propagations': 64949} 1.04
+0 [(3, 5, 6), (3, 4, 6), (2, 4, 6), (1, 4, 6), (2, 3, 6), (1, 2, 6), (2, 4, 5), (2, 3, 4), (1, 3, 4), (1, 2, 3)]
+1 [(2, 5, 6), (0, 3, 6), (3, 4, 5), (0, 4, 5), (2, 3, 5), (0, 3, 5), (0, 2, 5), (2, 3, 4), (0, 2, 4), (0, 2, 3)]
+2 [(4, 5, 6), (3, 5, 6), (0, 5, 6), (1, 4, 6), (0, 1, 3, 6), (3, 4, 5), (1, 4, 5), (0, 4, 5), (1, 3, 5), (0, 1, 5), (0, 3, 4)]
+3 [(4, 5, 6), (2, 5, 6), (1, 5, 6), (2, 4, 6), (0, 4, 6), (1, 2, 6), (0, 2, 6), (0, 1, 6), (0, 1, 4, 5), (0, 2, 5), (1, 2, 4)]
+4 [(1, 5, 6), (0, 5, 6), (2, 3, 6), (1, 3, 6), (2, 3, 5), (1, 3, 5), (0, 3, 5), (1, 2, 5), (0, 1, 3), (0, 1, 2)]
+5 [(3, 4, 6), (1, 2, 4, 6), (0, 4, 6), (1, 3, 6), (0, 3, 6), (0, 2, 6), (0, 1, 6), (1, 2, 3, 4), (0, 3, 4), (0, 1, 4), (0, 2, 3), (0, 1, 3)]
+6 [(0, 3, 4, 5), (2, 4, 5), (1, 4, 5), (0, 2, 3, 5), (1, 2, 5), (0, 1, 5), (1, 3, 4), (1, 2, 4), (0, 2, 4), (0, 1, 4), (1, 2, 3), (0, 1, 2)]

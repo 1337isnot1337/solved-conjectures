@@ -1,0 +1,38 @@
+3 1 False 6 6
+3 1 False {'restarts': 0, 'conflicts': 0, 'decisions': 0, 'propagations': 6} 0.76
+4 1 False 16 69
+4 1 False {'restarts': 0, 'conflicts': 3, 'decisions': 2, 'propagations': 18} 0.02
+4 2 False 16 8
+4 2 False {'restarts': 0, 'conflicts': 0, 'decisions': 0, 'propagations': 16} 0.01
+5 1 False 40 297
+5 1 False {'restarts': 0, 'conflicts': 18, 'decisions': 14, 'propagations': 116} 0.06
+5 2 False 40 118
+5 2 False {'restarts': 0, 'conflicts': 2, 'decisions': 1, 'propagations': 28} 0.04
+6 1 False 96 1139
+6 1 False {'restarts': 0, 'conflicts': 172, 'decisions': 173, 'propagations': 2472} 0.3
+6 2 False 96 903
+6 2 False {'restarts': 0, 'conflicts': 81, 'decisions': 56, 'propagations': 358} 0.21
+6 3 False 96 96
+6 3 False {'restarts': 0, 'conflicts': 0, 'decisions': 0, 'propagations': 96} 0.3
+7 1 False 224 4199
+7 1 False {'restarts': 0, 'conflicts': 1458, 'decisions': 1582, 'propagations': 39408} 3.77
+7 2 False 224 4555
+7 2 False {'restarts': 0, 'conflicts': 916, 'decisions': 855, 'propagations': 18307} 0.26
+7 3 False 224 937
+7 3 False {'restarts': 1, 'conflicts': 6, 'decisions': 18, 'propagations': 177} 0.23
+8 1 False 512 15433
+8 1 False {'restarts': 129, 'conflicts': 17579, 'decisions': 21942, 'propagations': 952229} 5.46
+8 2 False 512 20075
+8 2 False {'restarts': 801, 'conflicts': 27367, 'decisions': 38345, 'propagations': 1489784} 11.79
+8 3 False 512 10551
+8 3 False {'restarts': 7, 'conflicts': 1487, 'decisions': 1746, 'propagations': 21518} 1.31
+8 4 False 512 768
+8 4 False {'restarts': 0, 'conflicts': 0, 'decisions': 0, 'propagations': 512} 3.05
+9 1 False 1152 57465
+9 1 False {'restarts': 38922, 'conflicts': 1336562, 'decisions': 2078716, 'propagations': 147743941} 906.19
+9 2 False 1152 83703
+9 2 False {'restarts': 132015, 'conflicts': 4735900, 'decisions': 7167606, 'propagations': 533301045} 3273.72
+9 3 False 1152 63420
+9 3 False {'restarts': 386967, 'conflicts': 8405028, 'decisions': 15094202, 'propagations': 945980316} 7392.96
+9 4 False 1152 6701
+9 4 False {'restarts': 1, 'conflicts': 16, 'decisions': 106, 'propagations': 952} 1.38

@@ -1,0 +1,16 @@
+0 finite < 2797663 millionths, total < 2801475 millionths
+proposed cap 0
+12 finite < 1986792 millionths, total < 1990604 millionths
+proposed cap 0
+14 finite < 1824664 millionths, total < 1828476 millionths
+proposed cap 0
+16 finite < 1665701 millionths, total < 1669513 millionths
+proposed cap 0
+26 finite < 1011119 millionths, total < 1014931 millionths
+proposed cap 0
+28 finite < 908904 millionths, total < 912716 millionths
+proposed cap 0
+30 finite < 815977 millionths, total < 819789 millionths
+proposed cap 0
+32 finite < 731753 millionths, total < 735565 millionths
+proposed cap 0

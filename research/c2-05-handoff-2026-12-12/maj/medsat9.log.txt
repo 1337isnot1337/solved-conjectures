@@ -1,0 +1,9 @@
+9 1 False 30681 67231
+9 1 False {'restarts': 291, 'conflicts': 17417, 'decisions': 27264, 'propagations': 9105458} 3.01
+9 2 False 30681 62434
+9 2 False {'restarts': 370, 'conflicts': 27804, 'decisions': 42309, 'propagations': 8367937} 10.06
+9 3 False 30681 45688
+9 3 False {'restarts': 26, 'conflicts': 4420, 'decisions': 8701, 'propagations': 2938470} 4.62
+9 4 False 30681 2861
+9 4 False {'restarts': 0, 'conflicts': 1, 'decisions': 0, 'propagations': 915} 0.81
+10 1 False 100980 218444

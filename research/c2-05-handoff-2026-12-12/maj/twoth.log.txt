@@ -1,0 +1,12 @@
+3 1 False 51 117
+3 1 False {'restarts': 0, 'conflicts': 7, 'decisions': 6, 'propagations': 88} 0.0
+4 1 False 172 425
+4 1 False {'restarts': 0, 'conflicts': 17, 'decisions': 20, 'propagations': 594} 0.0
+5 1 False 565 1453
+5 1 False {'restarts': 0, 'conflicts': 78, 'decisions': 125, 'propagations': 6438} 0.01
+6 1 False 1842 4797
+6 1 False {'restarts': 0, 'conflicts': 428, 'decisions': 642, 'propagations': 65624} 0.03
+7 1 False 5999 15529
+7 1 False {'restarts': 5, 'conflicts': 946, 'decisions': 1605, 'propagations': 298121} 0.09
+8 1 False 19544 49745
+8 1 False {'restarts': 704, 'conflicts': 48548, 'decisions': 78901, 'propagations': 17193549} 19.59

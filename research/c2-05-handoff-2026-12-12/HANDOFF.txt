@@ -1,0 +1,157 @@
+Research handoff from c2-05, 12 December 2026
+
+Status and scope
+----------------
+
+These are exploratory files kept at the owner's request. This branch is a
+draft archive and should stay off main. The statements in the proof packages
+at the commits below take precedence over any intermediate experiments here.
+No independent proof review or Lean verification is claimed. Some programs
+are development snapshots, have hard-coded parameters, run for hours or
+expect intermediate files. Check inputs before use. There is no combined
+test suite. No search below should be treated as a proof of nonexistence.
+
+Published work
+--------------
+
+* #1720, #1728, integrated by #1892. At main c9f447dff4917b018e1f9896022dec2c262e1362
+  see results/gyarfas-one-intersection for the counterexamples in even
+  uniformity and the star application. The original size estimates are
+  preserved at research 29d4a363e3f3f52ec353cc86b8d426bc2032a6cb and the
+  counterexample at 409ebca66374730a7d51e115232a94e65222f359.
+* #1750, #1763, integrated by #1892 at the same main commit. See
+  results/keszegh-palvolgyi-property-s for the signed rows, exact
+  construction and verification. Research 678f7af3be2b9e7a035846c129793244342d78ca.
+* #836, #1796 and #1817. At main 960897cf1322db3869204a7c1c54eba907d49099
+  see results/erdos-hajnal-szemeredi-independence for the independence
+  argument, including the work of the other contributors. My iteration and
+  audit are at 6a7f4f15f9be331f68e33107fb6ee1005607a117 and
+  bd250c241f1c8a73200f9da30babbdf9e3a33c00 on research.
+
+Exploratory programs
+--------------------
+
+* kp contains the search for the Property S counterexample. Signed
+  subcubes cover the Boolean cube. At a single common coordinate of
+  opposite signs, the ranks have to satisfy an additional separation
+  inequality. The linear, integer and SAT searches explored feasible
+  weights and smaller supports. The best-* and int-* files and w5 retain
+  intermediate candidates. Some searches failed or were abandoned.
+  Use the published construction and checker for the final parameters.
+* checkbounds.py and pair contain two different local tests from the
+  one-intersection work. The second looks for small local systems with
+  an incidence multigraph, avoiding same-type singleton intersections
+  while constraining independent sets and one-hole colorings. The BAD
+  record for degrees 8,5,5 only tests these local necessary conditions.
+  The missing step is to realize it with all global type and coloring
+  constraints. It is not a counterexample to the even-color conjecture.
+* maj contains experiments on majority three-coloring. These include
+  probability estimates, orderings of vertices, integer and linear
+  relaxations, finite Boolean searches and sample tournaments. The
+  annealing program takes three numeric arguments and writes matrices.
+  Some scripts use NumPy, SciPy or python-sat with CaDiCaL. The solver
+  logs report the runs made, with no proof traces or independent replay.
+* pas/pattern.py enumerates the 30 ordered forms of the Pasch and binary
+  cuts for which the two greatest vertices of every triple are on the
+  same side. It is a diagnostic for a real-coding attempt. The split lemma
+  in the actual work makes a different assertion about mixed triples.
+* When available, auxiliary scripts for bibliographic screening and
+  publication record how the original searches and checks were performed.
+  They require external data and the repository state of that time.
+
+Unfinished approaches
+---------------------
+
+#1762. The research result f055f3d82e196db6031616648db40ea29c632f28
+covers dense digraphs and tournament regimes. One stronger sufficient
+condition under investigation used a monotone self-dual Boolean function
+f_i of the other coordinates at each vertex i. Given a binary set X, put
+Y = {i : f_i(X) equals the membership bit of i in X}. Ask for X with
+f_i(Y)=0 for all i in Y. If such an X exists, move Y to a third color.
+Every vertex that stays already disagreed with its binary prediction,
+and deleting members from its class preserves the losing vote. Each
+vertex that moves has a losing vote on the third class by construction.
+For ordinary majority, ties can be resolved self-dually at vertices
+with nonempty neighborhoods. Isolated out-neighborhoods impose no
+constraint. For the code, agree.py negates the existence of this X for
+a family of such rules. Its archived run has no satisfiable obstruction
+for n=3 through 9 across the tested minimum winning sizes. This finite
+evidence is exploratory. In contrast quasi.py has a seven-vertex model
+against a stronger partition test. Neither settles majority coloring.
+
+#842. The transport lemma is at 345e8901b3094f0de444f0b987387945eb4d7a01,
+with block bounds at daefba205340d89095ee32563802ff2ef9358420. The
+remaining problem is simultaneous control of independent-set quotas
+across pair components. Repairing one class can change the quotas needed
+for another. The local example above cautions against treating degree
+parity alone as a contradiction.
+
+#1732. The uniform quasipolynomial and restricted polynomial bounds are at
+b49513e500933103bb35ec162053e9ad347aa601. See the later work in the
+same project for the improved dependence on the number of edge colors.
+The absolute O(kt) estimate is a separate objective.
+
+#1067. The two-way orbit criterion at cd121e084581dacc742306ecc43bcde6f54baede
+still needs an actual ZFC construction or a consistency obstruction.
+Using inverse moves prevents choosing the adjacency bits independently
+on pairs that are joined by a finite chain of common-map moves.
+
+#852. Use ac41a91fd0310094e14c22d69490fea7b632af44, which corrects the
+missing factor two in the earlier splitting recursion in a5907d89f.
+This forces large binary arrays in a hypothetical sail-free system.
+The existence of all these arrays has not been contradicted.
+
+#1090. The transfer and deletion theorems for the countable-color edge
+Folkman problem are at 095a8920f4f517fd4140b0e3aa32f4f5c3142382. A transfer
+through the recorded neighborhood construction needs the small-indegree
+orientation. Removing edges represented by the specified ground-model
+graphs from the generic witness still leaves an arrowing graph.
+
+#984. At fc2c72d8746efc9c8bd536ac6084f2950c50c0be there is a common rank
+for neighborhood coverage on some full set. The constructed independent
+sets have finite-rank tail bounds, and each fixed full set has large
+intersections with almost all of them. These quantifiers do not give
+one independent set of full ordinal type.
+
+#1052. For the Pasch problem see 3f880e0e99720958d58c668feb606b6be84d0439
+and 428e3406fbc585de818a706b4cfc82ee02ed4b50. Under PFA, a counterexample
+has either persistent directed splits or an uncountable subsystem with
+the rectangle property at every link and the repeated finite pair covers
+in every uncountable subset. In the first case, finite binary splitting
+allows any countable linear order of separated classes. There is no
+argument passing from those countable prefix codes to an uncountable
+independent set. In the second case, a fixed upper point has a lower link
+in which two stars share at most one leaf after closure. A potential
+route was to forbid pairs whose common completions cover the trace of
+an uncountable set from a previous countable model. For one prescribed
+trace, fixed upper point and two fixed earlier markers the lower four-cycle
+restriction gives uniqueness. There may be countably many different
+traces and their markers need not overlap. Also different covering
+blocks may be disjoint. Forcing with just finite independent colorings
+and separated models only yields the obstruction in PAIR-COVERS.md.
+It does not eliminate it. A large book a,b_i,Z forces any other link
+across the leaves and Z to have matching number at most one, since an
+opposite matching in L_a completes a Pasch. Iterating this observation
+still needs control at countable limits.
+
+#1054. Preliminary screening only. No new claim or completed proof.
+Erdős, Galvin and Hajnal, Problem 1, page 441,
+https://users.renyi.hu/~p_erdos/1975-24.pdf#page=17
+already credits Máté for a counterexample from a dense ideal. The ZFC
+question was the issue being screened when work stopped. Compare the
+existing local coloring note at 31b179e822da84c3524253ac835099c8635fa86c
+and Taylor's theorem as stated in https://arxiv.org/abs/1901.02822.
+The following possible obstruction is left as an unchecked idea.
+Consider the sigma ideal of countably colorable sets of a hypothetical
+counterexample. Try a family of aleph-two positive sets with pairwise
+countable intersections. At each vertex take a maximal family of disjoint
+petals using edges contained in members of this family. There are at most
+countably many chosen petals per vertex. Mark one supporting set for each.
+An unmarked positive set meets each marked set countably. Inside it, the
+points supplied by the chosen petals through each vertex should give a
+countable set meeting the other points of every incident edge. Test the
+closure argument of Theorem 4.2 against these sets. Even if that argument
+works, ordinary antichains modulo the coloring ideal can have uncountable
+intersections, and normality of this ideal has not been established.
+There is no conclusion here about consistency strength. Bibliographic
+screening was incomplete, including citation-index rate limits.
