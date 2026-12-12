@@ -293,7 +293,7 @@ STATUS_LABEL_SLUGS = {
     "Hegyvári–Hennecart–Plagne’s restricted-gap conjecture": "hhp-gap-monotonicity",
     "Martins’s sharp counting question for minimal covering systems": "erdos-1188-covering-systems",
     "Minimal bases of orders four and five": "erdos-nathanson-simultaneous-orders",
-    "Ruzsa’s question on two-sided stability below the logarithm": "ruzsa-slow-bases",
+    "Ruzsa’s two-sided stability question at the proposed sublogarithmic rate": "ruzsa-slow-bases",
     "Ge–Lê’s polynomial essential-component problem": "ge-le-essential-components",
     "Grekos’s typical order problem": "grekos-typical-order",
     "Plagne’s asymptotic typical order problem": "grekos-order-growth",

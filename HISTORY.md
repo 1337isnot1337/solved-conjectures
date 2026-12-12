@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Ruzsa’s proposed representation rate
+
+The [two-sided estimate](results/ruzsa-slow-bases/endpoint/solution.md) now includes $`\log n/\log\log n`$, the specific scale in Problem 2.8. A single set achieves both bounds at every sufficiently large integer. This strengthens the existing result. The [audit](results/ruzsa-slow-bases/endpoint/review.md) records the source, the author’s checks and the absence of independent review and Lean verification.
+
 ## 11–12 December 2026 — Catalogue additions
 
 The [publication record for 11–12 December](docs/history-2026-12-11-12.md) links the proofs, counterexamples, source records and verification details for the new catalogue entries.

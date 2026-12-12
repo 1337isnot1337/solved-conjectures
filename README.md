@@ -38,7 +38,7 @@ Curated by [Cinna Davis](https://itsdavis.com/) and GPT-6.2 Astra. External cont
 | **4.** [Bukh’s algebraically independent distance conjecture](results/bukh-independent-distances/) | ⬜ | **159.** [Kovalev's conjecture](results/kovalev-hardy-duality/) | 🟡 |
 | **4.** [Plasma AI’s rainbow seven-cycle questions and exact odd-cycle thresholds](results/rainbow-seven-cycle/) | ⬜ | **159.** [Coffey–Smith conjecture](results/coffey-smith/) | ⬜ |
 | **4.** [Liu–Mubayi’s conjecture on jumps below 4/9](results/liu-mubayi-nonjump/) | ⬜ | **159.** [Merlini–Sala–Sala conjecture](results/merlini-sala-sala/) | ⬜ |
-| **4.** [Ruzsa’s question on two-sided stability below the logarithm](results/ruzsa-slow-bases/) | ⬜ | **159.** [Chaudhary–Khmiri–Mazhouda conjecture](results/chaudhary-khmiri-mazhouda/) | ⬜ |
+| **4.** [Ruzsa’s two-sided stability question at the proposed sublogarithmic rate](results/ruzsa-slow-bases/) | ⬜ | **159.** [Chaudhary–Khmiri–Mazhouda conjecture](results/chaudhary-khmiri-mazhouda/) | ⬜ |
 | **4.** [Duke–Erdős–Rödl’s ten-cycle threshold](results/duke-erdos-rodl-ten-cycles/) | ⬜ | **171.** [Fractional general position conjecture for square grids](results/fractional-general-position-square-grids/) | ⬜ |
 | **4.** [Hutchinson–Richter–Seymour’s uniform width question](results/hutchinson-richter-seymour/) | ⬜ | **172.** [Cioba–Savvas shutout number conjecture](results/cioba-savvas-shutout-number/) | ✅ |
 | **4.** [Bollobás–Erdős–Tuza conjecture (Erdős 611)](results/erdos-611-clique-transversals/) | ⬜ | **173.** [Mobile general position complexity](results/mobile-general-position-complexity/) | ⬜ |
