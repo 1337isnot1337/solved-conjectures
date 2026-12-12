@@ -1,5 +1,7 @@
 # Lagrangian perfection for linear hypergraphs
 
+**Exact triple case, research candidate.** The [new argument](EXACT.md) gives the exact density for every sufficiently large linear triple system, including the exact ordinary Turán density for Steiner triple systems. It reduces the full conjecture to a robust embedding theorem in each uniformity. The triple input is [available](ROBUST.md). The higher-uniformity input remains open here. [Source and self-audit](EXACT-AUDIT.md).
+
 **Exact bound for a restricted range.** For each fixed $`r\ge3`$ there is $`c_r>0`$ such that every sufficiently large linear $`r`$-graph on $`t`$ vertices with at most $`c_r t^2`$ edges is Lagrangian-perfect. The same holds if each pair is in at most $`k`$ edges, with the constant also allowed to depend on the fixed integer $`k`$.
 
 **Leading term for all linear triple systems.** Uniformly over every linear 3-graph on $`t`$ vertices we obtain $`\pi_\lambda(F)=1-(3+o(1))/t`$. The same estimate holds for ordinary Turán density of every Steiner triple system of order $`t`$. There is no edge-count restriction in this estimate.
@@ -10,4 +12,4 @@
 
 The [earlier sparse theorem](../yan-peng-sparse-perfection/PROOF.md) handles arbitrary overlap up to order $`t^{r/(r-1)}`$ edges, which is best possible without further assumptions. Here we reach quadratic size by using the disjointness of the edges around each vertex after removing that vertex. We control how exposed images can constrain future choices even if the maximum degree is large.
 
-The constant does not cover the full possible $`t(t-1)/(r(r-1))`$ edges of a linear pattern. The leading-term argument instead uses spare vertices and a fixed positive lower bound on pair completion probabilities. The exact value when every pair is covered remains unresolved here. No independent review or Lean verification.
+The constant does not cover the full possible $`t(t-1)/(r(r-1))`$ edges of a linear pattern. The leading-term argument instead uses spare vertices and a fixed positive lower bound on pair completion probabilities. See the [exact triple candidate](EXACT.md) for the additional argument at the exact threshold. No independent review or Lean verification.
