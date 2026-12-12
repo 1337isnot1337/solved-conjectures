@@ -2,19 +2,19 @@
 
 [Research issue #1351](https://github.com/1337isnot1337/solved-conjectures/issues/1351) · [Erdős problem 854](https://www.erdosproblems.com/854) · [Source and status check](sources.md)
 
-**Partial results, December 11, 2026.** The question comparing the number of lengths with the true maximum at every sufficiently large primorial is open in this work. The arguments have a [self-audit](audit.md) and [finite checks](check.py). They have no independent review or Lean verification.
+**Partial results, December 12, 2026.** The question comparing the number of lengths with the true maximum at every sufficiently large primorial is open in this work. The arguments have a [self-audit](audit.md) and [finite checks](check.py). They have no independent review or Lean verification.
 
 Write $`P_k=\prod_{i=1}^k p_i`$, where $`p_i`$ is prime number $`i`$. Take consecutive differences of the increasing list of integers in $`[1,P_k)`$ coprime to $`P_k`$. Let $`D_k`$ be the set of these differences, $`M_k=\max D_k`$, and $`f_k`$ the first positive even integer missing from $`D_k`$. We work with $`k\ge3`$. Erdős asked for estimates for $`f_k`$ and whether $`|D_k|\gg M_k`$.
 
 ## Density-one theorem
 
-For each fixed $`\delta>0`$ and $`0<\rho<1/2`$, all but $`O_{\delta,\rho}(K/((\log K)^{1/2-\rho}\log\log K))`$ indices $`k\in[K,2K]`$ satisfy
+For each fixed $`\delta>0`$ and $`0\lt\rho\lt1/4`$, all but $`O_{\delta,\rho}(K/((\log K)^{3/4-\rho}\log\log K))`$ indices $`k\in[K,2K]`$ satisfy
 
 ```math
 2|D_k|\ge (1-\delta)M_k.
 ```
 
-In particular $`2|D_k|/M_k`$ tends to 1 in natural density. The exceptional set may depend on $`\delta`$. The [transfer to primorials](density.md) uses a [difference theorem for survivors of arbitrary residue classes](almost-all.md). Its proof uses a [Fourier estimate](fourier.md) for a signed minorant and [estimates at the boundary of the linear sieve](rosser.md).
+In particular $`2|D_k|/M_k`$ tends to 1 in natural density. The exceptional set may depend on $`\delta`$. The [shorter transfer](short-transfer.md) uses a [sampling argument](sampling.md) on missing differences. It improves the [earlier exponent](density.md) by a quarter, using the [translated Fourier estimate](fourier.md) and [boundary estimates for the linear sieve](rosser.md) at a higher cutoff. The [earlier difference theorem](almost-all.md) explains the starting point. The estimates are uniform in the classes being sieved.
 
 ## A long initial interval at every large index
 
@@ -51,8 +51,10 @@ The [elementary transfer step](transfer.md) starts with an arbitrary covered int
 | Every even length up to $`N/2`$ | $`C N^{1-a}/\log N`$ for fixed $`0\lt a\lt 1/\beta_2`$, with $`\beta_2`$ the dimension-two lower sifting limit |
 | At least $`cN`$ distinct lengths | $`C N^{1-a}/\log N`$ for fixed $`0\lt a\lt 1/2`$ |
 | At least $`cN(\log\log N)^2/((\log N)^2\log\log\log N)`$ distinct lengths | $`C\sqrt N/(\log N)^2`$ |
-| All but $`o(N)`$ even lengths through $`N`$ | $`C\sqrt N/(\log N)^{1/2-\rho}`$ for fixed $`0\lt\rho\lt 1/2`$ |
+| All but $`o(N)`$ even lengths through $`N`$ | $`C\sqrt N/(\log N)^{3/4-\rho}`$ for fixed $`0\lt\rho\lt1/4`$ |
 
-The third row uses [OpenAI, Theorem 1.2](https://github.com/openai/math/blob/main/preprints/A-quadratic-bound-for-Jacobsthals-function-September-25-2026/paper.pdf). The first two use classical sieves. The [fourth row](density.md) gives the density-one theorem above. The third row has a smaller cost in primes and gives [a smaller exceptional set for a weaker comparison, and equality of growth exponents](consequences.md).
+The third row uses [OpenAI, Theorem 1.2](https://github.com/openai/math/blob/main/preprints/A-quadratic-bound-for-Jacobsthals-function-September-25-2026/paper.pdf). The first two use classical sieves. The [fourth row](short-transfer.md) gives the density-one theorem above. The third row has a smaller cost in primes and gives [a smaller exceptional set for a weaker comparison, and equality of growth exponents](consequences.md).
 
 [Exact finite check](check.py) exercises assignment, deletion, repair, and passage back to internal gaps. It also checks signs and complete-period means for finite lower sieves. It does not test the analytic estimates or their asymptotic thresholds.
+
+Run `python3 check_sampling.py` for the new short-shift examples and upper sieve checks. The [audit](audit.md) explains their scope.
