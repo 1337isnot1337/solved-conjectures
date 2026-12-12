@@ -84,7 +84,7 @@ The mixed-hole stability criterion and the local $`A_{24}`$ expansion have writt
 
 ## Pattern packing and four-cycle partial results
 
-The [packing cutoff construction](../results/blitvic-kammoun-steingrimsson-packing-cutoff/) and [four-cycle regularity obstructions](../results/erdos-85-four-cycle-threshold/) have written proofs and exact checks. No formalization is registered for either package.
+The [packing cutoff construction](../results/blitvic-kammoun-steingrimsson-packing-cutoff/) and [four-cycle regularity obstructions](../results/erdos-85-four-cycle-threshold/) have written proofs and exact checks. No formalization is registered for either package. The newer [rigidity and extension theorems](../results/erdos-85-four-cycle-threshold/EXTENSIONS.md) have a written argument and [finite checks](../results/erdos-85-four-cycle-threshold/RIGIDITY-AUDIT.md) only.
 
 ## Book domination roots and monophonic circulants
 
