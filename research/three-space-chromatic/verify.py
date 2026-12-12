@@ -1,4 +1,4 @@
-"""Finite checks in the proof that the unit sphere needs six measurable colours."""
+"""Finite checks in the six-colour lower bounds for two-spheres."""
 
 from itertools import combinations, product
 
@@ -89,8 +89,64 @@ def pentagon():
     return len(states), checked
 
 
+def five_arcs():
+    """Every closed walk has ten choices of initial edge and forces all labels."""
+    walks = 0
+    for path in product(D, repeat=5):
+        successive = list(zip(path, path[1:] + path[:1]))
+        if any(a & c for a, c in successive):
+            continue
+        walks += 1
+        require(len(set(path)) == 5, path)
+        require({V - (a | c) for a, c in successive} ==
+                {frozenset((i,)) for i in V}, path)
+    require(walks == 10, walks)
+    return walks
+
+
+def dodecahedron():
+    """Coordinates in Z[phi], a + b phi represented by (a, b)."""
+    def mul(x, y):
+        a, b = x
+        c, d = y
+        return a*c+b*d, a*d+b*c+b*d
+
+    def dot(x, y):
+        return tuple(map(sum, zip(*(mul(a, b) for a, b in zip(x, y)))))
+
+    def cycles(t):
+        for j in range(3):
+            yield t[j:] + t[:j]
+
+    vertices = {tuple((s, 0) for s in signs)
+                for signs in product((-1, 1), repeat=3)}
+    normals = set()
+    for s, t in product((-1, 1), repeat=2):
+        vertices.update(cycles(((0, 0), (-s, s), (0, t))))
+        normals.update(cycles(((0, 0), (s, 0), (-t, t))))
+    require(len(vertices) == 20 and len(normals) == 12, "coordinates")
+    require(all(dot(x, x) == (3, 0) for x in vertices), "unit after scaling")
+    for v in normals:
+        face = [x for x in vertices if dot(x, v) == (0, 1)]
+        require(len(face) == 5, (v, face))
+        for x in vertices:
+            a, b = dot(x, v)
+            # The supporting height is phi, with 3/2 < phi < 5/3.
+            require((a, b) == (0, 1) or
+                    (2*a+3*(b-1) < 0 and 3*a+5*(b-1) < 0), (v, x))
+        pairs = [dot(x, y) for x, y in combinations(face, 2)]
+        require(pairs.count((1, 0)) == pairs.count((-1, 2)) == 5, (v, pairs))
+    root5 = (-1, 2)
+    require(mul(root5, root5) == (5, 0), root5)
+    # (sqrt(5) + 1)(sqrt(5) - 1) = 4 gives both step identities.
+    require(mul((0, 2), (-2, 2)) == (4, 0), "opposite circle")
+    return len(normals)
+
+
 if __name__ == "__main__":
     n = palettes()
     count, transitions = pentagon()
     print(f"Checked {n} line profiles, {count} sign patterns, "
           f"{count**2} Hamming distances and {transitions} disjoint transitions.")
+    print(f"Checked {five_arcs()} ordered walks on five arcs and "
+          f"all {dodecahedron()} dodecahedral faces.")

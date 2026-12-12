@@ -20,4 +20,10 @@ The supporting arguments are arranged in the following order.
 
 The [first step](four-space.md) excludes five measurable colours on the two-sphere of radius $`\sqrt3/2`$. Two reflections put a forbidden chord between points of the same forced colour. The [next step](fourteen.md) uses this result to adapt the three-dimensional argument to the unit three-sphere. It gives ten measurable colours there, and the spatial inequality of [Pokutta](https://lemmata.iol.berlin/three-space-color-bounds) gives fourteen colours in four-space.
 
+## Spheres of varying radius
+
+[Six colours on two-spheres](radii.md) · [Sources and author checks](radii.md#7-sources-scope-and-author-checks) · [Exact arithmetic](verify.py)
+
+For $`r>1/\sqrt2`$, let $`\theta`$ be the angle of a unit step on the circle of neighbours at distance one. When $`\theta/\pi`$ is irrational or the rotation has odd order, six measurable colours are necessary. For $`r\le\sqrt3/2`$ under these hypotheses, six suffice. The argument uses a separating set in a thin band, the possible changes of the two traces along the circle, and both poles when the rotation has order five.
+
 **Verification.** The two-sphere results use measurability. No Lean formalization of the new arguments. The written proofs and finite checks have author review only, with no independent mathematical review or external refereeing.
