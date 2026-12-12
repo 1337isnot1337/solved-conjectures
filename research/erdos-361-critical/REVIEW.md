@@ -84,6 +84,14 @@ The [next argument](THREE.md) uses ChanTinPing's endpoint inequality, complement
 
 Run `python3 three.py` with assertions enabled in this directory. The [checker](three.py) verifies the list of nine possible order and size pairs, the required support enumerations, the two prime-order inequalities and the rectangle covers. It used 158 terminal rectangles at five and 2,019 at seven. I checked the scale of the holes for multiples at a shorter cutoff, the two kinds of periods in the support test, its tail beyond order 99 and trimming when the budget is sharp. These checks and the proof are by the same author.
 
-The [continuing problem](https://github.com/1337isnot1337/solved-conjectures/issues/1512) still includes $q(t)\ge8$ in $31/120<c<19/60$ and the part between one third and one half, with reflection.
+## The crossing at 79/280
+
+[The first middle crossing](MIDDLE.md) uses the earlier lower envelope, constructions, crossing reduction and upper-point intervals of [ChanTinPing, supplement S4](https://github.com/ChanTinPing/Erdos-361/blob/a38a1eef97dee85f04db2d99a90a4cf3857c71c7/paper/supplement.pdf#page=12). That proof gives the limit as the least nondivisor tends to infinity. The new conclusion holds on all multiples of 420. We also obtain the threefold residue reduction at the next two crossings from S5 and S6. The distribution of the elements at those cuts still needs analysis.
+
+Run `python3 middle.py` and `python3 middle-windows.py` with assertions enabled in this directory. [The first](middle.py) uses [integer linear inequalities](linear.py). It checks 263 ordinary cases and 33 additional cases at the first crossing. At each later crossing it checks 192 ordinary cases and 23 additional ones including the reductions and exceptional supports in Sections 2–4. A separate C++ enumeration in the proof development gave the same 263 ordinary pairs up to unit scaling. [The second program](middle-windows.py) certified 48 intervals and 430 boxes. Neither published checker depends on a numerical optimization library.
+
+I checked the sparse branch at equality of the half cutoff, the movement of zero in the support normalization, and the period when the fully occupied cosets omit zero at order eight. A separate argument in Section 2 rules out that last possibility. I also checked the comparison of deficits across the two cutoffs, the active indices in the interval check, and the assumptions needed for the last two layers of S4. This is a self-audit.
+
+The [continuing problem](https://github.com/1337isnot1337/solved-conjectures/issues/1512) still includes $q(t)\ge8$ in $2/7<c<19/60$ and the part between one third and one half, with reflection.
 
 No effective threshold, independent review, external refereeing or Lean verification is claimed. The [temporary review waiver](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies.
