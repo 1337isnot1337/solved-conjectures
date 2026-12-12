@@ -30,6 +30,11 @@ Lee's embedding argument. The estimate here improves the general
 exponent for large chromatic number. The earlier bound remains better
 for small chromatic number.
 
+[Two further estimates](LAYERS.md) use the order or the maximum degree
+in the exponent. In particular the Ramsey number is $`n^{1+o(1)}`$
+when $`d\log^3(2d)=o(\log n)`$. This gives part of
+[Conlon–Fox–Sudakov Conjecture 2.16](https://people.math.ethz.ch/~sudakovb/ramsey-survey.pdf#page=19).
+
 ## Strategy
 
 Peel off vertices of degree at most $`2^T`$ one layer at a time, with

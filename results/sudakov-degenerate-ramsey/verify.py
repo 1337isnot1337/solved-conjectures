@@ -258,9 +258,124 @@ def check_parameters():
     print(f"{len(logs)} dyadic parameter choices")
 
 
+def fixed_layers(adj, cutoff, K):
+    """Compare simultaneous updates of nested sets with local rank constraints."""
+    universe = set(range(len(adj)))
+    d = max(1, order(adj, universe)[1]) if len(adj) <= 20 else 1
+    # The large examples below are trees.
+    if len(adj) > 20:
+        remaining = set(universe)
+        while remaining:
+            leaves = {v for v in remaining if len(adj[v] & remaining) <= 1}
+            assert leaves
+            remaining -= leaves
+    sets = [universe]
+    for _ in range(50):
+        updated = [universe]
+        for i in range(1, len(sets) + 1):
+            seed = {v for v in universe if len(adj[v] & sets[i - 1]) > cutoff}
+            if i + K < len(sets):
+                for v in sets[i + K]:
+                    seed.update(adj[v])
+            result = close(adj, universe, seed, d)
+            assert result <= updated[-1]
+            assert i >= len(sets) or sets[i] <= result
+            if not result:
+                break
+            updated.append(result)
+        if updated == sets:
+            break
+        sets = updated
+    else:
+        raise AssertionError("The nested sets did not stabilize.")
+    # A vertex of rank t is in exactly the sets numbered 0 through t.
+    rank = [0] * len(adj)
+    for _ in range(50):
+        new = rank.copy()
+        for v in universe:
+            seq = sorted((rank[u] for u in adj[v]), reverse=True)
+            if len(seq) > cutoff:
+                new[v] = max(new[v], seq[cutoff] + 1)
+            if len(seq) >= 4 * d:
+                new[v] = max(new[v], seq[4 * d - 1])
+            if seq:
+                new[v] = max(new[v], seq[0] - K)
+        if rank == new:
+            break
+        rank = new
+    else:
+        raise AssertionError("The local ranks did not stabilize.")
+    assert sets == [{v for v in universe if rank[v] >= i}
+                    for i in range(max(rank) + 1)]
+    for v in universe:
+        assert sum(rank[u] >= rank[v] for u in adj[v]) <= cutoff
+        assert sum(rank[u] > rank[v] for u in adj[v]) < 4 * d
+        assert all(abs(rank[u] - rank[v]) <= K for u in adj[v])
+    return rank
+
+
+def check_layers():
+    comparisons = 0
+    for n in range(1, 6):
+        pairs = list(combinations(range(n), 2))
+        for bits in range(1 << len(pairs)):
+            adj = graph(n, [e for i, e in enumerate(pairs) if bits >> i & 1])
+            width = max(1, order(adj, range(n))[1])
+            for K in (1, 2):
+                fixed_layers(adj, width, K)
+                comparisons += 1
+
+    # Every internal node of the rooted tree gets an additional leaf.
+    for degree, height in ((3, 6), (5, 4), (9, 3)):
+        internal = (degree ** height - 1) // (degree - 1)
+        n = 1 + degree * internal
+        edges = [((i - 1) // degree, i) for i in range(1, n)]
+        edges.extend((i, n + i) for i in range(internal))
+        adj = graph(n + internal, edges)
+        for K in (1, 2, 3, height):
+            rank = fixed_layers(adj, degree - 1, K)
+            assert rank[0] == height
+            assert rank[n] == max(0, height - K)
+            comparisons += 1
+    print(f"{comparisons} comparisons of nested sets with local ranks")
+
+
+def check_layer_parameters():
+    cases = 0
+    for h in range(10, 81, 5):
+        d = (1 << h) - 1
+        for x in (h, h ** 2, d, d * h, d * h ** 3, d ** 2, d ** 4):
+            for rule in ("A", "B"):
+                if rule == "A":
+                    # Use dyadic upper approximations to the roots in A and B.
+                    power = 1 << ceildiv((d * x * x).bit_length(), 3)
+                    T = 10 ** 8 * (d * h + power)
+                    Z = x + T
+                    J = ceildiv(2 * x, T)
+                    b = ceildiv(10 ** 4 * d * Z, T)
+                    assert 2 * J * (2 + 2 * b) <= T
+                    assert (4 * d + 1).bit_length() + 1000 * d * Z + b + 1 < T * b
+                else:
+                    power = 1 << ceildiv((d * x).bit_length(), 2)
+                    T = 10 ** 16 * (d * h ** 3 + h * power)
+                    Z = x + T * h
+                    K = ceildiv(8 * x, T)
+                    g = 10 ** 7 * h
+                    b = ceildiv(10 ** 4 * d * Z, T)
+                    assert g * (2 + 2 * b * (1 + 8 * h)) <= T
+                    assert (4 * d + 1).bit_length() + 1000 * d * Z + 8 * h * b + 1 < T * b
+                    assert 25 * T * h * (2 * g + K) <= 100 * Z * g
+                    assert 8 * x <= K * T
+                assert x + 4 * T < 100 * Z
+                cases += 1
+    print(f"{cases} parameter tests for the layer estimates")
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Run with assertions enabled.")
     check_graphs()
     check_neutralization()
     check_parameters()
+    check_layers()
+    check_layer_parameters()
