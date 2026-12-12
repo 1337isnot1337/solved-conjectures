@@ -5,7 +5,7 @@
 **12 December 2026, stronger written lower bound.** The [path construction](paths.md) and [sparse orthogonal products](mixing.md) give
 
 ```math
- C_n\ge c n/(\log n)^{35}
+ C_n\ge c\,\frac{n}{(\log n)^6\log\log n}
 ```
 
 for all sufficiently large orders over both fields. This reduces the gap to the upper bound below to a power of the logarithm. [Scope, checks and limitations](paths-audit.md). The bounds still differ, and no full solution is claimed.
