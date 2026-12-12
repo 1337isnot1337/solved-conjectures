@@ -1,37 +1,30 @@
 # Typical deletion orders in translatable semigroups
 
-[Bienvenu, Girard and Lê, Section 1.4, p. 9](https://ems.press/content/serial-article-files/37164?nt=1#page=9) ask for the asymptotic of the typical deletion order for a fixed translatable semigroup. The leading constant is **two**, uniformly over all such semigroups. For the two-sided integers and other classes of groups we determine the entire function.
+The typical order after deleting one element from an additive basis of order at most $`h`$ is **exactly $`2h-1`$ in every infinite abelian group**. Over all translatable semigroups it is within one of this value. This answers the [asymptotic question of Bienvenu, Girard and Lê, Section 1.4, p. 9](https://ems.press/content/serial-article-files/37164?nt=1#page=9) and gives the sharp bound in the group setting of [Lambert, Lê and Plagne, Theorem 7](https://arxiv.org/pdf/1508.02662#page=5).
 
 ## Statement
 
 An infinite cancellative abelian semigroup $`T`$ is translatable if $`T\setminus(x+T)`$ is finite for every $`x\in T`$. The order of $`A\subseteq T`$ is the least positive $`h`$ such that $`hA`$ is cofinite in $`T`$, or infinity if none exists. Sums use exactly the indicated number of terms and allow repetitions. The number $`S_T(h)`$ is the least bound on the orders after all but finitely many singleton deletions, valid for every basis of order at most $`h`$.
 
-**Uniform theorem.** For $`h\ge8`$ and $`k`$ the least integer at least two with $`h-k\le (k+1)2^{k-1}`$,
+**Theorem.** For every such $`T`$ and every infinite abelian group $`G`$,
 
 ```math
-2h-3k\ \le\ S_T(h)\ \le\ 2h-1.
+2h-2\ \le\ S_T(h)\ \le\ 2h-1,\qquad
+S_G(h)=2h-1\qquad(h\ge2).
 ```
 
-In particular, the error from $`2h`$ is at most logarithmic, since $`k\le\lceil\log_2 h\rceil`$. The [proof of the uniform theorem](uniform.md) handles small dilates by a vector space construction. It bounds the number of omissions in translates of short sumsets and uses that bound to choose which marks a representation must contain. The non-group case uses the classification of translatable semigroups and the [earlier one-sided theorem](https://github.com/1337isnot1337/solved-conjectures/issues/1597). The published upper bound $`2h`$ already gives the asserted asymptotic together with the new lower bound.
-
-**Exact theorem.** Let $`G`$ be an infinite abelian group. Suppose $`G`$ has exponent two or that $`|\{dg:g\in G\}|=|G|`$ for every positive integer $`d`$. Then
-
-```math
-S_G(1)=1,\qquad S_G(h)=2h-1\quad(h\ge2).
-```
-
-The dilate hypothesis holds for infinite torsion-free groups, infinite divisible groups and all countable abelian groups of unbounded exponent. In the last case a finite dilate would be killed by some positive integer, giving a bound on the exponent of the whole group. For a fixed $`h\ge2`$ it suffices to impose the dilate hypothesis through $`2h-1`$.
-
-**Prime-field quotients.** The [common-term construction](sharp.md) gives the same exact value at each $`h\ge3`$ if $`G/(p\cdot G)`$ is infinite for a prime $`p=2`$ or $`p\ge h-2`$. In particular $`S_G(h)=2h-1`$ at orders three, four and five in **every infinite abelian group**. This extension concerns infinitely many singleton deletions. The simultaneous assertion below uses the hypotheses of the symmetric construction.
+At one the value is one by cofiniteness. In particular $`S_T(h)/h\to2`$ uniformly in $`T`$. For every $`T`$ the values at two and three are respectively three and five. The value for groups at two was already known.
 
 ## Meaning and proof
 
-The [symmetric construction](proof.md) in the exact theorem produces a basis of order $`h`$ attaining $`2h-1`$ after **every** nonempty deletion of cardinality less than $`|G|`$. In particular this holds for every nonempty finite deletion, giving the lower bound. It follows that the minimum over single deletions, maximized over those bases, also equals $`2h-1`$.
+For an upper bound, the [uniform group and semigroup theorem](https://github.com/1337isnot1337/solved-conjectures/blob/b87b25bc55efbef72c2d3485f59e09266ef9b7e4/research/grekos-exact-order/extension.md) and its [array proof](https://github.com/1337isnot1337/solved-conjectures/blob/b87b25bc55efbef72c2d3485f59e09266ef9b7e4/research/grekos-exact-order/upper.md) from [issue 1620](https://github.com/1337isnot1337/solved-conjectures/issues/1620) give $`2h-1`$. For a lower bound we need infinitely many bad deletions in a single basis at each order.
 
-For the matching upper bound use the [uniform group and semigroup theorem](https://github.com/1337isnot1337/solved-conjectures/blob/b87b25bc55efbef72c2d3485f59e09266ef9b7e4/research/grekos-exact-order/extension.md) and its [array proof](https://github.com/1337isnot1337/solved-conjectures/blob/b87b25bc55efbef72c2d3485f59e09266ef9b7e4/research/grekos-exact-order/upper.md) from [issue 1620](https://github.com/1337isnot1337/solved-conjectures/issues/1620). A basis of order at most $`h`$ has $`hA`$ cofinite by translation. The theorem makes $`(2h-1)(A\setminus\{a\})`$ cofinite except at finitely many $`a`$. The value at one is immediate from cofiniteness.
+* The [symmetric construction](proof.md) gives a stronger result if $`G`$ has exponent two or $`|\{dg:g\in G\}|=|G|`$ for $`1\le d\le 2h-1`$. One basis of order $`h`$ attains $`2h-1`$ after **every** nonempty deletion of cardinality less than $`|G|`$. This includes the two-sided integers, all infinite torsion-free or divisible groups and every countable abelian group of unbounded exponent. In the last case a finite dilate would be killed by some positive integer, bounding the exponent of the whole group.
+* The [prime-field construction](sharp.md) handles every remaining group. In a vector space we arrange that deleting each of infinitely many specified elements loses its sum with a common element. Passing to an infinite kernel makes the losses infinite. For odd primes the key is to protect the common sum even for new unmarked terms. This limits the cancellation possible when two short words of different lengths have the same value.
+* The [reduction and lifting argument](uniform.md) combines these results and treats non-groups by the classification of translatable semigroups and the earlier one-sided theorems [at general orders](https://github.com/1337isnot1337/solved-conjectures/issues/1597) and [at order three](https://github.com/1337isnot1337/solved-conjectures/issues/1575).
 
 ## Scope and verification
 
-The [source comparison and self-review](REVIEW.md) include finite checks of the [symmetric construction](check.py), the [vector argument](check_vector.py) and the [prime-field extension](check_sharp.py). There is no independent review or Lean verification. The proofs do not depend on the computations. [Issue 1719](https://github.com/1337isnot1337/solved-conjectures/issues/1719) records the new results.
+The [source comparison and self-review](REVIEW.md) include finite checks of the [symmetric construction](check.py), [length inequalities](check_vector.py) and [prime-field construction](check_sharp.py). There is no independent review or Lean verification. The proofs do not depend on the computations. [Issue 1719](https://github.com/1337isnot1337/solved-conjectures/issues/1719) records the results.
 
-The exact theorem uses both signs. The [simultaneous orders three and four over the nonnegative integers](https://github.com/1337isnot1337/solved-conjectures/issues/1713), the separate one-sided exact formula at higher orders and the exact values for general groups remain open here.
+The exact group theorem concerns the typical order. Attainment after every deletion is asserted only under the hypotheses of the symmetric construction above. The [simultaneous orders three and four over the nonnegative integers](https://github.com/1337isnot1337/solved-conjectures/issues/1713) and the [one-sided exact formula at higher orders](https://github.com/1337isnot1337/solved-conjectures/issues/1620) are separate questions.
