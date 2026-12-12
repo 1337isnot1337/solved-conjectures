@@ -184,6 +184,16 @@ Run `python3 scripts/check_rainbow_star.py` to replay finite template profiles a
 
 Run `python3 results/de-verclos-projective-rigidity/check_geometry.py` for exact secant determinants and transverse cross-ratio identities. The [review](../results/de-verclos-projective-rigidity/AUDIT.md) distinguishes these checks from the full written argument.
 
+## Blázsik–Lemons one-intersection conjecture
+
+Use Python 3.12 with NetworkX 3.6.1 for the graph enumeration. The [proof audit](../results/blazsik-lemons-one-intersection/AUDIT.md) gives expected counts and the limits of each check.
+
+```sh
+python3 results/blazsik-lemons-one-intersection/check_balance.py
+python3 results/blazsik-lemons-one-intersection/check_four.py
+python3 results/blazsik-lemons-one-intersection/check_two.py
+```
+
 ## Fernandes et al.’s two-token chromatic conjecture
 
 Read the [cycle-factor counterexample](../results/fernandes-two-token-chromatic/PROOF.md).
