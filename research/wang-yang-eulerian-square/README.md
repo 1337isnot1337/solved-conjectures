@@ -83,3 +83,5 @@ A [fixed-offset asymptotic](diagonal-minors.md) proves strict positivity of ever
 For every fixed order, [both infinite tail rectangles](tail-minors.md) are strictly totally positive through that order, allowing arbitrary gaps and all indices on the other axis. Fixed-order verification is consequently reduced to a finite initial collection of solid minors.
 
 A [determinant recurrence](normalized.md) proves strict total positivity at all orders after dividing each entry $E(a,b)$ by $(a+b+2)!$. A three-by-three example shows why the normalization cannot be undone by a general preservation theorem.
+
+The [antidiagonal estimate and transfer proof](order-three.md) give **strict positivity of every minor of order three in the original square**, with no restriction on the indices. The argument controls a ratio of neighboring minors in the normalized matrix before restoring the factorial.
