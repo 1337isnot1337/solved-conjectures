@@ -245,6 +245,12 @@ jobs:
         run: |
           python3 -B results/induced-cycles-short-factors/check_squares.py
           python3 -B results/induced-cycles-short-factors/check_short_factors.py
+      - name: Check paired scales for arithmetic progression discrepancy
+        run: python3 -I -B -O results/erdos-176-proportional/check_scales.py
+      - name: Check the arithmetic Ramsey multiplicity calculations
+        run: python3 -I -B -O results/costello-elvin-interval-limit/check_templates.py
+      - name: Check odd-length equation slice integrals
+        run: python3 -I -B -O results/odd-linear-equations/check_odd.py
       - name: Check the strong six-cycle construction
         run: python3 results/erdos-584-strong-c6/check.py
       - name: Check the Keszegh-Palvolgyi Property S certificate
@@ -626,6 +632,8 @@ jobs:
         run: python3 results/lower-oriented-general-position-np-hardness/verify.py
       - name: Check the counterexamples to the lower general position product bound
         run: python3 results/welton-khudairi-tuite-lower-gp-product/verify.py
+      - name: Check the Yan–Peng disjoint-union calculations
+        run: python3 results/yan-peng-disjoint-unions/check.py
       - name: Check the independent general-position inequalities
         run: python3 results/general-position-nordhaus-gaddum/verify.py
       - name: Check the Moore walk polynomials and excess matrices
@@ -634,6 +642,12 @@ jobs:
           python3 -B results/moore-fixed-radius/check_even.py
           python3 -B results/moore-fixed-radius/diameter-three/check.py
           python3 -B results/moore-fixed-radius/diameter-three/check_lists.py
+      - name: Check the Yan–Peng linear hypergraph calculations
+        run: |
+          python3 results/yan-peng-linear-perfection/full_check.py
+          python3 results/yan-peng-linear-perfection/exact_check.py
+          python3 results/yan-peng-linear-perfection/quadratic_check.py
+          python3 results/yan-peng-linear-perfection/robust_check.py
       - name: Check the Bollobás–Erdős–Tuza transversal bounds
         run: |
           python3 results/erdos-611-clique-transversals/check.py
@@ -751,6 +765,12 @@ jobs:
           python3 results/conway-99-transport/holonomy/cover_check.py
           python3 results/conway-99-transport/binary-incidence/check.py
           python3 results/conway-99-transport/binary-incidence/check_four.py
+      - name: Check finite states for Sylver Coinage after 4
+        run: python3 -I -B results/sylver-coinage-grundy-four/check.py
+      - name: Check large replies with finite memory after opening 16
+        run: python3 -I -B results/sylver-coinage-16/check_layers.py
+      - name: Check inverse power maps and disk covers
+        run: python3 -I -B results/erdos-509-disk-covering/check_power_maps.py
       - name: Check the minimum-overlap window and prefix estimates
         run: python3 -I -O -B results/erdos-36-minimum-overlap/verify.py
       - name: Verify the planar path-pairability bounds and half-integral routing
