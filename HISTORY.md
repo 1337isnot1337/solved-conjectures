@@ -4,6 +4,10 @@
 
 The [all-degree theorem](results/goodman-multivalent/all-degrees.md) resolves the several-variable coefficient conjecture and the equivalent Lyzzaik–Styer determinant inequalities. The earlier partial estimates reduced polynomial compositions to finitely many possible exceptional pairs. The new proof covers every pair. [Goodman’s broader multivalent problem](https://github.com/1337isnot1337/solved-conjectures/issues/1516) remains open. [Sources and author review](results/goodman-multivalent/all-degrees-audit.md)
 
+## 11–12 December 2026 — Catalogue additions
+
+The [publication record for 11–12 December](docs/history-2026-12-11-12.md) links the proofs, counterexamples, source records and verification details for the new catalogue entries.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
