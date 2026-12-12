@@ -890,6 +890,8 @@ jobs:
           python results/kovalev-hardy-duality/review_constants.py
       - name: Check Pereira-Plosker boundary examples and catalyst rounding
         run: python3 results/pereira-plosker-trumping/check.py
+      - name: Check constants separating the two Rivero tail ratios
+        run: python3 results/rivero-tail-equivalence/check.py
       - name: Certify Roos-Seiringer positivity on the full compact interval
         run: python results/roos-seiringer-kernel/verify.py
       - name: Check Novelli–Thibon first moments and hook coefficients

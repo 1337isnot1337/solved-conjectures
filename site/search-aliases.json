@@ -154,6 +154,19 @@
     "Mersenne division"
   ],
   "random-sumset-progressions": ["Noga Alon", "Huy Tuan Pham", "arXiv:2509.02561", "longest arithmetic progression", "random sumset", "coverage threshold", "missing sums", "Miyazaki", "Talia", "Gumbel", "Gaussian", "Hecke"],
+  "rivero-tail-equivalence": [
+    "Víctor Rivero",
+    "Jonas Arista",
+    "Minchev Savov",
+    "arXiv:0905.2401",
+    "10.1214/12-AIHP477",
+    "arXiv:1510.01809",
+    "arXiv:2510.19114",
+    "exponential functional of a Lévy process",
+    "supremum tail",
+    "nonarithmetic counterexample",
+    "regular variation"
+  ],
   "feldheim-weighted-tail": [
     "mean and minimum of independent random variables",
     "Feldheim Feldheim",
@@ -167,6 +180,18 @@
     "Ferrers board",
     "231 and 312",
     "shape-Wilf equivalence"
+  ],
+  "arista-rivero-uniqueness": [
+    "Jonas Arista",
+    "Víctor Rivero",
+    "arXiv:1510.01809",
+    "10.1016/j.spa.2023.06.004",
+    "renewal measure",
+    "exponential functional of a Levy process",
+    "implicit renewal theory",
+    "Feynman Kac",
+    "density identification",
+    "Laplace transform"
   ],
   "steinerberger-feldheim-tail": [
     "Feldheim–Feldheim",

@@ -574,6 +574,12 @@ Earlier sources established the exceptional orders. These companion theorems are
 | [Oriented general position spectrum nonconstancy conjecture](results/oriented-general-position-spectrum-nonconstancy/) | Proved for every connected graph on at least three vertices; the only graphs with singleton spectra are matchings with isolates. | Not formalized | [Proof](results/oriented-general-position-spectrum-nonconstancy/PROOF.md) · [Audit](results/oriented-general-position-spectrum-nonconstancy/AUDIT.md) · [Exact checker](results/oriented-general-position-spectrum-nonconstancy/verify.py) |
 | [Welton–Khudairi–Tuite lower general position product conjecture](results/welton-khudairi-tuite-lower-gp-product/) | Later derivation of a disproof first published by [River Zhang on Zenodo, 15 October 2026](https://doi.org/10.5281/zenodo.23383004). Unranked; not counted as a new resolution. False with an unbounded gap. Both connected factors can have lower general position number at least any given $M\ge7$, but their Cartesian product has a maximal general position set of six vertices. | Not formalized | [Proof](results/welton-khudairi-tuite-lower-gp-product/PROOF.md) · [Audit](results/welton-khudairi-tuite-lower-gp-product/AUDIT.md) · [Exact checker](results/welton-khudairi-tuite-lower-gp-product/verify.py) |
 
+## A renewal characterization of exponential functionals
+
+| Problem | Result | Formalization | Evidence |
+| --- | --- | --- | --- |
+| [Arista–Rivero's uniqueness conjecture](results/arista-rivero-uniqueness/) | The density equation alone identifies the law of the exponential functional. The probability measure version includes atoms and gives a uniform Laplace transform error bound. | Not formalized | [Proof](results/arista-rivero-uniqueness/proof.md) · [Sources and checks](results/arista-rivero-uniqueness/audit.md) |
+
 ## Matching excess and plane-partition polynomials
 
 | Problem | Result | Formalization | Evidence |
@@ -732,6 +738,12 @@ Earlier sources established the exceptional orders. These companion theorems are
 | Problem | Result | Formalization | Evidence |
 | --- | --- | --- | --- |
 | [Pereira–Plosker's trumping conjecture at a boundary zero](results/pereira-plosker-trumping/) | A continuous nonzero boundary derivative permits counterexamples. Dini control suffices, including a simple zero of a holomorphic extension. An exact criterion constructs countable catalysts and distinguishes those of finite entropy. | Not formalized | [Proof](results/pereira-plosker-trumping/PROOF.md) · [Counterexamples](results/pereira-plosker-trumping/counterexample.md) · [Dini estimate](results/pereira-plosker-trumping/dini.md) · [Catalyst entropy](results/pereira-plosker-trumping/catalysts.md) · [Sources and checks](results/pereira-plosker-trumping/audit.md) |
+
+## Exponential functionals of Lévy processes
+
+| Problem | Result | Formalization | Evidence |
+| --- | --- | --- | --- |
+| [Rivero's tail-equivalence conjecture](results/rivero-tail-equivalence/) | For a process with Brownian noise and a smooth jump density, the ratio of the two tails has subsequential limits below 13 and above 131. For any drifting process able to reach positive levels, the ratio stays between positive finite constants. | Not formalized | [Counterexample](results/rivero-tail-equivalence/proof.md) · [General bound](results/rivero-tail-equivalence/comparison.md) · [Source audit](results/rivero-tail-equivalence/audit.md) |
 
 ## Radial kernels in BCS theory
 
@@ -1071,6 +1083,8 @@ These are mathematical claims with explicit proofs and computer checks, **not pe
 
 ## Primary sources
 
+- **Arista–Rivero's uniqueness conjecture.** Jonas Arista and Víctor Rivero, [*Implicit renewal theory for exponential functionals of Lévy processes*](https://doi.org/10.1016/j.spa.2023.06.004), [conjecture after Theorem 3 in v1](https://arxiv.org/pdf/1510.01809v1#page=8) and [Theorem 2.1 in v2](https://arxiv.org/pdf/1510.01809v2#page=7).
+
 - **Cames van Batenburg–Kang’s bounded-codegree graph packing problem.** [Cames van Batenburg and Kang, *Packing Graphs of Bounded Codegree*, pp. 738–739](https://doi.org/10.1017/S0963548318000032). The [source note](results/packing-bounded-codegree/SOURCES.md) identifies the request about degree-product terms preceding the separate triangle-free question.
 
 - **Bell–Skandera conjecture.** [Bell and Skandera, *Multicomplexes and polynomials with real zeros*, Question 1.1 and Conjecture 4.1](https://www.lehigh.edu/~mas906/papers/logc.pdf#page=8). Faces are indexed by cardinality, including the empty face. See the [scope and earlier work](results/bell-skandera/CHECKS.md).
@@ -1117,6 +1131,7 @@ These are mathematical claims with explicit proofs and computer checks, **not pe
 
 - Kovalev: *Hardy-type norms of matrices*, [arXiv:2607.17373v1](https://arxiv.org/abs/2607.17373v1), Conjecture 6.1, printed page 9. The lower inequality is refuted; the separately stated upper comparison is not resolved.
 
+- Víctor Rivero, [*Tail asymptotics for exponential functionals of Lévy processes: The convolution equivalent case*](https://www.numdam.org/item/AIHPB_2012__48_4_1081_0.pdf#page=2), equation (3), 2012. See also [Arista–Rivero (2.5)](https://arxiv.org/pdf/1510.01809v2#page=9) and [Minchev–Savov (3.50)](https://arxiv.org/pdf/2510.19114v2#page=26).
 - Roos–Seiringer: *BCS Critical Temperature on Half-Spaces*, Archive for Rational Mechanics and Analysis 249 (2025), article 20, [DOI 10.1007/s00205-025-02088-x](https://link.springer.com/article/10.1007/s00205-025-02088-x), §5, the unnumbered radial-kernel nonnegativity assertion following Lemma 5.1 and Figures 1–2. The full scalar assertion is distinct from positivity of the unaveraged kernel.
 
 
