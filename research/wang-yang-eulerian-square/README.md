@@ -81,3 +81,5 @@ The [mixed-difference argument](differences.md) proves absolute monotonicity of 
 A [fixed-offset asymptotic](diagonal-minors.md) proves strict positivity of every fixed mixed minor after translating both index sets sufficiently far along the diagonal. Its leading constant is a product of the two Vandermonde determinants.
 
 For every fixed order, [both infinite tail rectangles](tail-minors.md) are strictly totally positive through that order, allowing arbitrary gaps and all indices on the other axis. Fixed-order verification is consequently reduced to a finite initial collection of solid minors.
+
+A [determinant recurrence](normalized.md) proves strict total positivity at all orders after dividing each entry $E(a,b)$ by $(a+b+2)!$. A three-by-three example shows why the normalization cannot be undone by a general preservation theorem.
