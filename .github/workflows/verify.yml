@@ -250,10 +250,6 @@ jobs:
           python3 results/erdos-611-clique-transversals/check.py
           python3 results/erdos-611-clique-transversals/check_recursive.py
           python3 results/erdos-611-clique-transversals/check_structure.py
-      - name: Check the rare-distance reconstruction calculations
-        run: python3 -I -O -B results/erdos-132-rare-distances/verify.py
-      - name: Check the angular and separation bounds for rare distances
-        run: python3 -I -B results/erdos-132-rare-distances/check_middle.py
       - name: Replay the Sidon, pattern-packing and affine four-cycle checks
         run: |
           python3 results/byrne-tait-odd-sidon/verify.py
@@ -299,6 +295,10 @@ jobs:
         run: python3 results/steiner-triple-system-sail/verify.py
       - name: Check finite-field blocking pencils
         run: python3 results/asgarli-ghioca-yip-blocking-pencil/verify.py
+      - name: Check the rare-distance reconstruction calculations
+        run: python3 -I -O -B results/erdos-132-rare-distances/verify.py
+      - name: Check the angular and separation bounds for rare distances
+        run: python3 -I -B results/erdos-132-rare-distances/check_middle.py
       - name: Check the Erdős–Gyárfás point-degree spectrum inequality
         run: python3 results/erdos-gyarfas-point-degree-spectrum/verify.py
       - name: Count the incident lines in the Gyárfás planar construction

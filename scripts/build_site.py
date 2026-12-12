@@ -114,10 +114,10 @@ PARTIAL_CATEGORIES = {
     "erdos-1146-expansion": "Number theory, packing and partitions",
     "erdos-36-minimum-overlap": "Number theory, packing and partitions",
     "circular-index-upper-half-remaining-deltas": "Graph theory and discrete geometry",
-    "erdos-132-rare-distances": "Graph theory and discrete geometry",
     "wild-number-complete-graphs": "Graph theory and discrete geometry",
     "circular-index-upper-half-delta-2-mod-4": "Graph theory and discrete geometry",
     "circular-index-upper-half-delta-3-mod-4": "Graph theory and discrete geometry",
+    "erdos-132-rare-distances": "Graph theory and discrete geometry",
     "shifted-lonely-runner-counterexamples": "Lonely runners",
     "steinke-zakynthinou-agnostic-vc": "Information complexity of learning",
     "frankl-generator-families": "Combinatorics",
@@ -355,6 +355,7 @@ STATUS_LABEL_SLUGS = {
     "Zhang's Question 8.4: deletion values of the lonely runner": "zhang-deletion-values",
     "Zhang's Question 8.5 for 18 ≤ n ≤ 57: shifted lonely runner counterexamples": "shifted-lonely-runner-counterexamples",
     "Erdős–Gyárfás abelian covers": "erdos-gyarfas-abelian-covers",
+    "Erdős–Pach on rare distances": "erdos-132-rare-distances",
     "Erdős 607 line sizes": "erdos-607-line-sizes",
     "Growing rectangles": "rectangle-partition-asymptotics",
     "Distance graphs with three missing differences": "distance-graph-densities",
@@ -375,7 +376,6 @@ STATUS_LABEL_SLUGS = {
     "Eleven-through-fourteen-runner equality": "tight-eleven-to-fourteen",
     "Mazák–Zrubák conjecture on complete graphs minus an edge": "circular-index-complete-minus-edge",
     "Circular chromatic index of complete graphs minus a few edges": "circular-index-complete-minus-edges",
-    "Erdős–Pach on rare distances": "erdos-132-rare-distances",
     "Dawkins–Nappo–Tong–Zimbizi wild-number conjecture for n ≥ 155": "wild-number-complete-graphs",
 }
 
