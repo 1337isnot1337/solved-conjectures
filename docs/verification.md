@@ -103,6 +103,19 @@ Run `python3 -I -O -B results/erdos-36-minimum-overlap/verify.py` for the pinned
 
 Read the [written proof](../results/erdos-23-vega/PROOF.md) and [independent mathematical review](../results/erdos-23-vega/REVIEW.md). Run `python3 results/erdos-23-vega/verify.py` for exact scalar checks. No graph-order search or Lean formalization is used.
 
+## Unit-distance colourings in three and four dimensions
+
+Run the four checks from the repository root.
+
+```sh
+python3 -I -O -B results/three-space-chromatic/check_four_space.py
+python3 -I -O -B results/three-space-chromatic/verify.py
+python3 -I -O -B results/three-space-chromatic/check_closures.py
+python3 -I -O -B results/three-space-chromatic/check_ten.py
+```
+
+The first two scripts check rational reflections, slice profiles, sign counts and transitions for the two sphere radii. The third checks the small persistent complexes and the octahedral signs. The fourth checks loss of sign information under projection, the remaining graphs and 435,474 assignments of their vertices to the two lists and the omitted set. It also verifies the rational estimates for the curved shell. The written proofs are independent of these programs. See the [three-space audit](../results/three-space-chromatic/ten-sources.md), [unit-sphere audit](../results/three-space-chromatic/sources.md) and [four-space audit](../results/three-space-chromatic/fourteen.md).
+
 ## Heinig’s Andrásfai bipartification conjecture
 
 Read the [written proof](../results/heinig-andrasfai-bipartification/PROOF.md) for the three sector cuts and the six-mass bound. The proof imports the published dense-tail theorem. No finite search is used. The [source and review record](../results/heinig-andrasfai-bipartification/REVIEW.md) identifies the exact assertion and its checks.

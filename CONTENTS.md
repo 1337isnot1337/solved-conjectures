@@ -26,6 +26,8 @@ See the [working catalogue on `research`](https://github.com/1337isnot1337/solve
 
 - **Erdős’s triangle-free bipartization conjecture (partial).** The sharp weighted bound holds for all four Vega families and all homomorphic preimages, allowing arbitrary missing template edges. The full conjecture remains open. [Written proof and independent review](results/erdos-23-vega/).
 
+- **Unit-distance colourings in three and four dimensions.** [Ten colours are necessary in three-space](results/three-space-chromatic/ten.md) and [fourteen in four-space](results/three-space-chromatic/fourteen.md). The [unit two-sphere](results/three-space-chromatic/sphere.md) and the two-sphere of radius √3/2 each require at least six measurable colours. In three-space, tracking degrees modulo two near a totally disconnected set of points gives an obstruction in a spherical shell. An adaptation to the unit three-sphere gives ten measurable colours there and raises the bound in four-space to fourteen. Both lower bounds on ordinary chromatic numbers leave the exact values open. [Three-space audit](results/three-space-chromatic/ten-sources.md) · [Four-space audit](results/three-space-chromatic/fourteen.md).
+
 The [26 November theorem collection](docs/research-results/README.md) gives the proofs for five open Erdős problems and four other open conjectures, the separately reviewed resolutions, and the review status of the graphical zero-density extension.
 
 - **Blitvić–Kammoun–Steingrímsson packing cutoff question.** No fixed number of occurrences determines all subsequent packing counts. [Proof and remaining length-dependent question](results/blitvic-kammoun-steingrimsson-packing-cutoff/).

@@ -1,0 +1,96 @@
+"""Finite checks in the proof that the unit sphere needs six measurable colours."""
+
+from itertools import combinations, product
+
+
+def require(test, information):
+    if not test:
+        raise ValueError(information)
+
+
+V = frozenset(range(5))
+E = [frozenset({i, (i + 1) % 5}) for i in V]
+D = [frozenset({(i - 1) % 5, (i + 1) % 5}) for i in V]
+small = [frozenset(x) for r in (1, 2) for x in combinations(V, r)]
+
+
+def palettes():
+    square = [frozenset({i, (i + 1) % 4}) for i in range(4)]
+    for cycle in (E, square):
+        possible = {p for p in small if all(not p <= edge for edge in cycle)}
+        if cycle == E:
+            require(possible == set(D), possible)
+        else:
+            expected = [frozenset({0, 2}), frozenset({1, 3})]
+            require({p for p in possible if 4 not in p} == set(expected), possible)
+            for x, y in product(possible, repeat=2):
+                if x.isdisjoint(y):
+                    require(not (4 in x and 4 in y) and x != y, (x, y))
+
+    # Each slice lies inside the complement of a diagonal. Its components
+    # in the persistent graph have sizes one and two.
+    profiles = set()
+    for i in V:
+        allowed = V - D[i]
+        pair = allowed - {i}
+        require(pair in E and all(i not in e for e in E if e <= allowed), allowed)
+        profiles.update((pair, frozenset({i})))
+    for line in profiles:
+        covered = set().union(*(other for other in profiles if line & other))
+        require(len(covered) <= 4, (line, covered))
+    return len(profiles)
+
+
+def signed_states():
+    states = {}
+    for signs in product((-1, 1), repeat=5):
+        # Supports of the one-sided traces can only use vertices in these sets.
+        plus = {i for i in V if signs[i - 1] == signs[i] == 1}
+        minus = {i for i in V if signs[i - 1] == signs[i] == -1}
+        if not plus or not minus:
+            continue
+        permitted = {i for i in V if D[i] & plus and D[i] & minus}
+        require(len(plus) + len(minus) == 3 and len(permitted) == 2, signs)
+        minority = plus if len(plus) == 1 else minus
+        m, = minority
+        require(permitted == {(m - 1) % 5, (m + 1) % 5}, signs)
+        states[signs] = (m, signs[m], permitted)
+    require(len(states) == 10, len(states))
+    return states
+
+
+def pentagon():
+    states = signed_states()
+    by_name = {v[:2]: s for s, v in states.items()}
+    strings = [by_name[(2*j % 5, (-1)**j)] for j in range(10)]
+    for i, s in enumerate(strings):
+        m, b, _ = states[s]
+        t = strings[(i + 1) % 10]
+        require(states[t][:2] == ((m + 2) % 5, -b), (s, t))
+        for j, w in enumerate(strings):
+            d = sum(a != b for a, b in zip(s, w))
+            require(d == min(abs(i-j), 10-abs(i-j)), (s, w))
+    checked = 0
+    for i, s in enumerate(strings):
+        # A half-turn contains five individual changes, including ties.
+        for changes in range(6):
+            t = strings[(i + changes) % 10]
+            m, _, first = states[s]
+            n, _, second = states[t]
+            for j, k in product(first, second):
+                if D[j] & D[k]:
+                    continue
+                x = 1 if j == (m + 1) % 5 else -1
+                y = 1 if k == (n + 1) % 5 else -1
+                require(2*changes + y - x >= 4, (i, changes, j, k))
+                checked += 1
+    # cos(2 pi/5) < 1/3 iff 3 sqrt(5) < 7.
+    require(3**2 * 5 < 7**2, "angle")
+    return len(states), checked
+
+
+if __name__ == "__main__":
+    n = palettes()
+    count, transitions = pentagon()
+    print(f"Checked {n} line profiles, {count} sign patterns, "
+          f"{count**2} Hamming distances and {transitions} disjoint transitions.")

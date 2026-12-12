@@ -457,6 +457,12 @@ jobs:
         run: python results/mccrea-single-crossover/verify.py
       - name: Check Pula–Song–Wanless identities and parameter conventions
         run: python results/pula-song-wanless/verify.py
+      - name: Check unit-distance colourings in three and four dimensions
+        run: |
+          python3 -I -O -B results/three-space-chromatic/check_four_space.py
+          python3 -I -O -B results/three-space-chromatic/verify.py
+          python3 -I -O -B results/three-space-chromatic/check_closures.py
+          python3 -I -O -B results/three-space-chromatic/check_ten.py
       - name: Verify partial results at Hadamard order 2396
         working-directory: results/hadamard-2396
         run: |
