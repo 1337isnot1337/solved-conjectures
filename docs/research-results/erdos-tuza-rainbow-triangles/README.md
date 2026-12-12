@@ -1,4 +1,4 @@
-# Erdős–Tuza’s rainbow disjoint-triangles problem
+# Density and symmetry for Erdős–Tuza rainbow disjoint triangles
 
 The [full large-order existence proof](../../../results/erdos-tuza-rainbow-triangles/proof.md) now gives degree at least 104 per color. This page preserves earlier results on density, constructions and special cases.
 
