@@ -4,6 +4,10 @@
 
 The exact target is [Erdős #810](https://www.erdosproblems.com/810), from [Burr–Erdős–Graham–Sós, pp. 273 and 277](https://www.renyi.hu/~p_erdos/1989-10.pdf). In their notation they expect that for no fixed $\epsilon>0$ can $\chi_S(n,\epsilon n^2,C_4)\le n$ hold for all sufficiently large $n$. The following results are separate from both the odd-cycle question and the question about six balanced colors in complete graphs.
 
+## A matrix obstruction for arbitrary colorings
+
+The [commutation bounds](COMMUTATION.md) give an additional necessary condition for a dense proper construction. For every identification of the two parts, the total number of disagreements between the two products of each color matrix with the transpose of the adjacency matrix must grow faster than the square of the order. Exact commutation also gives the sharp fifth-power inequality on its class of finite templates, including all abelian difference templates. [Checks and limitations](COMMUTATION.md#scope-and-checks).
+
 ## Uniformly random Latin squares
 
 The [exponent theorem](LATIN-EXPONENT.md) proves that the logarithm of the largest rainbow selection divided by the logarithm of the order converges in probability to a constant between $`7/4`$ and $`9/5`$. It gives an exact formula for that constant in terms of a finite-pattern inequality. Evaluating the exponent numerically is open here. The [finite optimization and threshold test](LATIN-PROFILE.md) determine the typical size up to absolute constant factors at each order. They also give a necessary and sufficient condition for the original problem in terms of triple sets with bounded pair densities.
