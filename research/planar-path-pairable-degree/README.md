@@ -132,15 +132,17 @@ by fixing all choices outside it and using the parity of the total cut.
   two and its variance is at most one.
 * An even cycle on $`k`$ vertices, including a double edge for
   $`k=2`$, has variance at most $`k/2`$ by the alternating argument.
-  A triangle has variance at most one by parity. The only other
-  possible odd cycle is a pentagon. There the five sums of indicators
-  over pairs of nonconsecutive edges each have variance at most
-  $`1/2`$. Their sum is twice the count. By Cauchy–Schwarz the
-  variance of the count is at most $`5\cdot5/(2\cdot4)=25/8`$.
+  A triangle has variance at most one by parity. For each
+  remaining odd cycle $`k=2a+1`$ with $`a=2,3`$, take all
+  $`k`$ cyclic shifts of a set of $`a`$ pairwise nonconsecutive
+  edges. The sum of indicators on each shift has variance at most
+  $`a/4`$. Their total is $`a`$ times the count. By Cauchy–Schwarz
+  the variance of the count is at most $`k^2/(4a)`$, giving
+  $`25/8`$ for a pentagon and $`49/12`$ for a heptagon.
 
 A component of independence number one therefore costs at most one
 in variance. One of independence number two costs at most $`25/8`$,
-and one of independence number three costs at most $`7/2`$.
+and one of independence number three costs at most $`49/12`$.
 Independence numbers add across components, giving the bound.
 
 By parity, a failure requires demand at least two above supply, hence
