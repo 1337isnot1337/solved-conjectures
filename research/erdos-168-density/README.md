@@ -23,6 +23,8 @@ then $`\rho`$ is transcendental. The weaker requirement that $r-5p$ be unbounded
 
 3. **Metric result.** Varying only the order of the terms in the construction below gives a Liouville number at Lebesgue almost every slope in $`(19/12,8/5)`$. This does not single out $`\alpha`$.
 
+4. **Bounded runs.** The [bounded-run criterion](bounded-runs.md) gives transcendence if there is one fixed bound on the partial quotients in arbitrarily long consecutive stretches. It applies in particular to every badly approximable ordering slope in the interval. The [arithmetic lemma](width.md) controls exact dependencies among the block sums. Run `python3 check_bounded_runs.py` for the separate finite checks. We do not know whether the actual logarithm ratio meets this hypothesis.
+
 The key is to preserve the original weights even when changing the ordering. Rational ordering slopes have short periods unless the two coordinates of the slope sum to zero modulo three. Precisely that exceptional congruence allows an explicit calculation of the first change of value when moving away from the rational order.
 
 ## 1. Replace the boundary correction by fixed labels
