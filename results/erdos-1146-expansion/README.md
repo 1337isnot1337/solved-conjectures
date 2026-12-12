@@ -4,6 +4,10 @@
 
 **Lean status:** none. These are written proofs with exact finite cross-checks. They have not received independent mathematical review. [Sources, checks and scope](AUDIT.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/73)
 
+## A sharp exponent for the exceptional count
+
+Among the first $m$ powers of $c$ in base $b$, at most $`O_{b,c,\epsilon}((L+1)m^\epsilon)`$ have at most $L$ digit changes, whenever $`\log_b c`$ is irrational. This holds also for nonzero digits and digit sums. At $`L=m^\alpha`$ for fixed $`0\lt\alpha\lt1`$ the count is $`m^{\alpha+o(1)}`$, since even the first few powers supply the matching lower bound. The proof bounds a sum of reciprocals and includes a version uniform in the odd multiplier for the lowest $m$ binary places of powers of three. [Proof](reciprocals.md) · [Sources and checks](reciprocal-audit.md)
+
 ## How many changes occur in a typical power?
 
 For every fixed $\epsilon\gt0$, **all but $o(m)$** of the $m$ powers $`a3^j`$ have at least $`m^{1-\epsilon}`$ binary digit changes in the lowest $m$ positions, uniformly in odd positive $a$. The proof controls the geometric mean of a sequence of counts, so a few unusually large terms cannot account for the result. [Proof for coprime bases](typical.md)
