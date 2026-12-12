@@ -2,6 +2,12 @@
 
 **Open.** [Issue 1390](https://github.com/1337isnot1337/solved-conjectures/issues/1390) tracks the five-vertex case. Let $`H_5`$ be $`K_4`$ with one edge subdivided once. Is $`R(H_5,H)=O(m)`$ for every $`m`$-edge graph $`H`$ without isolated vertices? Here $`R`$ is the ordinary two-colour Ramsey number.
 
+## A fourth moment bound, 12 December 2026
+
+The [spectral criterion](spectral.md) gives $`n\ll (m/\log(2+m))^{7/6}`$ for a red $`H_5`$-free graph on $n$ vertices whose complement misses an $m$-edge graph without isolates, **under a common-neighbour hypothesis**. For a red $d$-regular graph it suffices that the fourth powers of the nonprincipal adjacency eigenvalues sum to $`O(nd^2)`$. Against a clique the corresponding exponent is $7/3$. The proof permits irregular graphs and a positive semidefinite correction. The condition is additional. It has not been established for arbitrary red graphs.
+
+Run `python3 research/erdos-567-ramsey-subdivision/check_spectral.py` with NetworkX 3.6.1. The [check](check_spectral.py) tested both degree caps and both tie orders on the 1,252 nonempty graphs in the graph atlas through order seven, counting 16,173 unordered page pairs with multiplicity. It tested the diagonal estimate on sign vectors and checked the large-degree threshold on a wheel with private leaves. These are finite checks of proof steps. The general results use written arguments by GPT-6.3 Astra in Cinna Davis's session. No independent review or Lean verification.
+
 ## Local and algebraic restrictions, 12 December 2026
 
 The [local theorem](local.md) gives the linear bound for every opponent when the red graph has nonnegative Lin–Lu–Yau curvature. In this class a maximum-degree neighbourhood of an $`H_5`$-free graph is 5-degenerate. The proof uses a count of neighbours with no edge across to the opposite exclusive neighbourhood. It also gives a quantitative version allowing negative curvature.
