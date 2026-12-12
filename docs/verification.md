@@ -1454,6 +1454,10 @@ For every integer maximum degree from eight, Lean constructs a finite simple gra
 
 Run `python3 -I -O -B results/bell-skandera/check_constants.py` from the repository root. The [checker](../results/bell-skandera/check_constants.py) uses exact rational arithmetic for the two critical points, the interpolation inequalities and the 18 surviving pairs in the last table. The [proof](../results/bell-skandera/PROOF.md) supplies the uniform argument. See the [source and check record](../results/bell-skandera/CHECKS.md) for the earlier shadow bound and other inputs.
 
+## Alexandersson’s border-strip conjecture
+
+The [proof](../results/alexandersson-border-strip/ALL-DEGREES.md) uses four [exact computations](../results/alexandersson-border-strip/VERIFICATION.md). In `results/alexandersson-border-strip/` compile each of `pairs.cpp` and `derangements.cpp` with `g++ -std=c++20 -O2 -Wall -Wextra -Werror` and run the two executables. Then run `python3 -IB interior_bounds.py` and `python3 -IB edge_bounds.py`. The C++ checks cover the two-shape recurrence and unsigned counts. The Python comparisons bound the remaining induction losses and the small-defect discrepancy. No floating-point decision enters the proof.
+
 ## Ferroni–Pagaria–Vecchi’s type B real-rootedness conjecture
 
 Run `python3 results/ferroni-pagaria-vecchi-type-b/verify.py` to check 132 rational source-series comparisons and 352 exact cancellation and coefficient-sign identities. The [all-rank proof](../results/ferroni-pagaria-vecchi-type-b/PROOF.md) uses Descartes' rule and a weighted Rolle argument; it does not use the finite checks. [Source and audit](../results/ferroni-pagaria-vecchi-type-b/AUDIT.md). No Lean verification is claimed.
