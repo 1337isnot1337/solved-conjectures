@@ -2,7 +2,7 @@
 
 **Theorem.** In every cover of the unit sphere in $`\mathbb R^4`$ by five arbitrary sets, some set has Euclidean diameter at least $`\sqrt{10/3}`$. This is sharp, both on the sphere and on the unit ball.
 
-The regular simplex gives the upper bound by [the cell calculation](proof.md). This proves the four-dimensional case of the conjecture in [Kalai, Section 4.4](https://arxiv.org/pdf/1505.04952#page=9). Together with Hadwiger's two- and three-dimensional results and the [strict improvement in higher dimensions](proof.md), this decides in which dimensions the simplex is optimal.
+The regular simplex gives the upper bound by [the cell calculation](proof.md). This proves the four-dimensional case of the conjecture in [Kalai, Section 4.4](https://arxiv.org/pdf/1505.04952#page=9). Together with Hadwiger's two- and three-dimensional results and the [strict improvement in higher dimensions](proof.md), this decides in which dimensions the simplex is optimal. A [further argument](stability.md) shows that the ten critical points of the simplex persist in every optimal cover, with a linear stability estimate.
 
 ## Outline
 

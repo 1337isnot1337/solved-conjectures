@@ -4,7 +4,7 @@
 
 **The regular simplex is optimal exactly in ambient dimensions two, three and four** among dimensions $`n\ge2`$. In dimension four every cover of the unit three-sphere by five arbitrary sets has a part of diameter at least $`\sqrt{10/3}`$, attained by the simplex. The same holds for the unit ball. [Hadwiger](https://gazeta.spm.pt/getArtigo?gid=904) proved the cases of dimensions two and three.
 
-The [four-dimensional lower bound](global.md) uses [ten paths and a matrix lemma](selection.md) for the Petersen graph. A degree argument forces a system of positive linear dependences to degenerate. We show that every possible degeneration violates the geometric bounds. There is also a [local rigidity result at equality](four.md).
+The [four-dimensional lower bound](global.md) uses [ten paths and a matrix lemma](selection.md) for the Petersen graph. A degree argument forces a system of positive linear dependences to degenerate. We show that every possible degeneration violates the geometric bounds. A [stability theorem](stability.md) shows that every optimal cover contains the ten critical simplex points in its closures with the prescribed incidences, up to a common isometry. An excess diameter of $`\epsilon`$ permits point errors of order at most $`\epsilon`$. There is a shorter [local argument](four.md) at equality.
 
 **Disproof in all higher dimensions.** In every ambient dimension $`n\ge5`$, the unit sphere and unit ball admit a cover by $`n+1`$ sets whose largest Euclidean diameter is strictly smaller than the diameter of a regular-simplex cell. The improvement comes from an arbitrarily small smooth deformation of the spherical partition.
 
@@ -16,7 +16,7 @@ With $`r=\lfloor n/2\rfloor`$, $`s=\lceil n/2\rceil`$, the old diameter is
 
 [Kalai, Section 4.4](https://arxiv.org/pdf/1505.04952#page=9) records the conjecture that this benchmark is optimal. The proof improves it even after accounting for motion of the farthest points inside the faces. For example, in dimension five we change six face centres at first order and distribute a positive gain over all sixty critical pairs at second order.
 
-As a consequence, a sphere of radius slightly above $`1/D_n`$ still has ordinary and measurable unit-distance chromatic number $`n+1`$ for $`n\ge5`$. This uses the lower bound of [Cherkashin and Voronov](https://arxiv.org/abs/2611.38307) and answers the above-threshold existence questions in their Section 6 in these dimensions.
+As a consequence, a sphere of radius slightly above $`1/D_n`$ still has ordinary and measurable unit-distance chromatic number $`n+1`$ for $`n\ge5`$. This uses the lower bound of [Cherkashin and Voronov](https://arxiv.org/abs/2611.38307) and answers the above-threshold existence questions in their Section 6 in these dimensions. For $`n=4`$ the sharp diameter rules out five sets of diameter at most one at any radius above $`1/D_4`$. The existence of a proper five-colouring at a larger radius is a separate question.
 
 **Asymptotic diameter deficit.** With the ball normalized to diameter one, let $`u_n`$ be the optimal largest part diameter for $`n+1`$ parts. A [separate volume argument](deficit.md) closes the logarithmic gap in [Kalai's Problem 4.5](https://arxiv.org/pdf/1505.04952#page=9). It gives $`1-u_n=\Theta(1/n)`$ for both the ball and the sphere. The image of a map built from the covering sets has a volume lower bound by Borsuk–Ulam and an upper bound by its Jacobian.
 
