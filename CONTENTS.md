@@ -372,6 +372,12 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 | --- | --- | --- | --- |
 | [Cames van Batenburg–Kang’s bounded-codegree graph packing problem](results/packing-bounded-codegree/) | For maximum degrees $`D,d`$ a fixed bound on triple common neighborhoods in the first graph gives packing at $`n\ge D+1+C_t Dd/\log(D+2)`$. With bounded pair codegrees it also suffices that $`n\ge D+C_t d^2`$. | ⬜ Not formalized | [Proof](results/packing-bounded-codegree/PROOF.md) · [Random bijection](results/packing-bounded-codegree/BIJECTION.md) · [Larger orders](results/packing-bounded-codegree/GROUPS.md) · [Sources](results/packing-bounded-codegree/SOURCES.md) · [Self-audit](results/packing-bounded-codegree/REVIEW.md) |
 
+## Poissonian correlations and spectral gaps
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Aistleitner–Blomer–Radziwiłł on bounded gaps with Poissonian correlations](results/poisson-correlations-bounded-gaps/) | An explicit mean-spacing-one sequence has Poissonian pair and triple correlations and every gap below three. With correlations through order $`k`$, the optimal limsup gap is asymptotic to $`k/2`$. | ⬜ Not formalized | [Construction](results/poisson-correlations-bounded-gaps/PROOF.md) · [Finite orders](results/poisson-correlations-bounded-gaps/FINITE-ORDER.md) · [Sources and checks](results/poisson-correlations-bounded-gaps/REVIEW.md) |
+
 ## Dense color-critical graphs
 
 | Result | Scope | Lean status | Evidence |
