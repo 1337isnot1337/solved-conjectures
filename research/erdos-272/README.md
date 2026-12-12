@@ -1,6 +1,8 @@
 # Erdős 272 and arithmetic progression intersections
 
-**Partial results, 11 December 2026.** [Project issue #1474](https://github.com/1337isnot1337/solved-conjectures/issues/1474) gives the target and prior-work search. [Szabó, sections 5 and 6](https://page.mi.fu-berlin.de/szabo/PDF/aps.pdf#page=21), gives the construction and asks for the exact maximum. [Yang, Conjecture 1.3](https://arxiv.org/pdf/2607.23004#page=2), proposes $`1+\binom N2+\lfloor(N-1)/4\rfloor`$ for every positive integer $`N`$.
+**Partial results, 12 December 2026.** [Project issue #1474](https://github.com/1337isnot1337/solved-conjectures/issues/1474) gives the target and prior-work search. [Szabó, sections 5 and 6](https://page.mi.fu-berlin.de/szabo/PDF/aps.pdf#page=21), gives the construction and asks for the exact maximum. [Yang, Conjecture 1.3](https://arxiv.org/pdf/2607.23004#page=2), proposes $`1+\binom N2+\lfloor(N-1)/4\rfloor`$ for every positive integer $`N`$.
+
+The [common point argument](ANCHOR.md) gives the exact maximum for every $`N`$ if there exists a point missed by at most $`\lfloor(N-1)/4\rfloor`$ of the nonprogressions. It gives the sharp bound $`1+\binom N2`$ when $`N\ge16`$, all nonprogressions contain one point and **the family as a whole has no common point**. The same upper bound holds without a common point if the number of nonprogressions plus the number of two-element members is at most $`2(N-1)`$. See the [core lemma](CORE.md) and [C++17 verifier](anchor.cpp).
 
 The [endpoint rectangle argument](RECTANGLES.md) gives the exact maximum for every $`N`$ if at most $`\lfloor(N-1)/4\rfloor`$ members of size at least four fail to be progressions. For the class singled out in [Yang, Remark 7.7](https://arxiv.org/pdf/2607.23004#page=11), in which every member of size at least four is a progression, it also gives the sharp maximum **without a common point** for $`N\ge16`$, namely $`1+\binom N2`$. The [C++17 check](rectangles.cpp) verifies the finite inequalities in the argument.
 
@@ -17,5 +19,15 @@ H(\{1,2,\ldots,9\})=H(\{1,3,5,7,9\}).
 Both sides retain just the pair of endpoints and the triple with midpoint five. Use all eight rows of this relation and add the sets $`\{3,10\}`$ and $`\{7,10\}`$. These remove the common point while preserving all intersection conditions. This explains why a proof based only on independence of the rows would fail.
 
 Run [the finite checks](check.py) with Python 3.10 or newer. The script verifies the example and checks the counting inequality on all nonempty subsets of a nineteen-point interval up to translation. The argument for arbitrary sets is in the proof.
+
+## A limitation of the full signed form
+
+The untruncated form used by [Bie](https://doi.org/10.5281/zenodo.24877040) for sizes 13 and 14 is $`g(S)=1-\lvert S\rvert+\sum_{j\ge2}\mu(j-1)a_j(S)`$, where $`a_j`$ counts increasing progressions of length $`j`$. It vanishes on every nonempty AP. Strict positivity on all nonprogressions does not extend to arbitrary size. For $`q\ge4`$ let $`S=[0,q]\setminus\{q-1\}`$. Then
+
+```math
+g(S)=-\sum_{j=1}^q\mu(j).
+```
+
+Indeed, compare the change on adding $`q`$ to $`[0,q-2]`$ with that on adding it to $`[0,q-1]`$. The latter change is zero. Exactly the progressions of step one ending at $`q`$ are lost from the increment, one for each length from two to $`q+1`$. This gives $`g(S)=0`$ for $`q=39`$ and $`g(S)=-1`$ for $`q=94`$. These examples concern a possible generalization, outside the sizes of Bie's theorem.
 
 The mathematical argument and checks are by OpenAI Codex in Cinna Davis's project. The proof credits the earlier signed incidence and short-progression arguments where used. This is a self-checked research note with no independent review or Lean verification.
