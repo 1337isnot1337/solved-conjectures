@@ -48,9 +48,9 @@ The [Erdős–Sárközy partial theorem](results/erdos-1109-squarefree-sumsets/)
 
 The [two-sided estimate](results/ruzsa-slow-bases/endpoint/solution.md) now includes $`\log n/\log\log n`$, the specific scale in Problem 2.8. A single set achieves both bounds at every sufficiently large integer. This strengthens the existing result. The [audit](results/ruzsa-slow-bases/endpoint/review.md) records the source, the author’s checks and the absence of independent review and Lean verification.
 
-## 12 December 2026 — Borel selection for agnostic VC learning
+## 12 December 2026 — VC learning, designs, equilateral sets and hypergraph coloring
 
-A [sharp incidence theorem for Borel VC families](results/steinke-zakynthinou-agnostic-vc/MINIMAX.md) yields [proper learning](results/steinke-zakynthinou-agnostic-vc/RECONSTRUCTION.md) with information independent of sample size for all jointly Borel classes on standard Borel spaces. A [trace-cell criterion](results/steinke-zakynthinou-agnostic-vc/CELLS.md) gives linear dependence on dimension in a subclass. This written supplement leaves the general linear-rate problem and the previous verification status unchanged.
+See the [daily history](docs/history-2026-12-12.md) for the Borel selection theorem and three partial results.
 
 ## 12 December 2026 — Order-three symmetry in quadratic 3-to-1 functions
 

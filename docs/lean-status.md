@@ -24,7 +24,7 @@ The [uniform bound and signed construction](../results/erdos-951-shapiro/) have 
 
 ## Blázsik–Lemons one-intersection conjecture
 
-The [rank theorem, matroid case, strong coloring extension and minimum-order bound](../results/blazsik-lemons-one-intersection/) have written proofs with finite checks. Neither these partial results nor the earlier transversal theorem have Lean verification. [Scope and checks](../results/blazsik-lemons-one-intersection/AUDIT.md)
+The [rank theorem, matroid case, strong coloring extension and minimum-order bound](../results/blazsik-lemons-one-intersection/) have written proofs with finite checks. Neither these partial results nor the earlier transversal theorem have Lean verification. [Scope and checks](../results/blazsik-lemons-one-intersection/AUDIT.md) The [reconfiguration theorem](../results/blazsik-lemons-one-intersection/reconfiguration.md) is a written proof with finite checks and no formalization.
 
 ## Kitaev’s half-order question
 
@@ -97,6 +97,8 @@ Both [all-orders classifications](research-results/README.md#all-orders-graph-cl
 ## Written results from the November 26 group
 
 The original group includes written results on finite designs, independence ratios, convex subsets, blocking sets, odd cycles, hypergraph colorings, Steiner sails, projective rigidity and normed spaces. See the [partial-results catalogue](../CONTENTS.md#partial-results-on-open-problems) for the remaining cases and the [verification record](verification.md#written-results-from-the-november-26-group) for finite checks. The [independence-ratio problem](../results/erdos-hajnal-szemeredi-independence/) now has a written relative independence proof. The [45-color construction](../results/multicolor-steiner-sail/mixed-fields.md) and the [five-vertex theorem](../results/gyarfas-nearly-bipartite/) also have written proofs without Lean verification.
+
+The [Erdős–Purdy supplement](../results/erdos-block-size-multiplicity/polynomial-layers.md) on polynomial families, including the [dense-set extension](../results/erdos-block-size-multiplicity/quadratic-subsets.md), also has a written proof and no formalization.
 
 ## Wang–Yang's Fuss–Narayana conjecture
 
@@ -343,7 +345,7 @@ proofs are documented separately in the catalogue and result package.
 | Chae–Lee’s dense sumset conjecture | Not formalized | Written disproof for every fixed number of summands from three onward. Finite tests check deletion, cancellations, repeated summands and small thresholds. [Author’s audit](../results/chae-lee-threefold-sumsets/AUDIT.md) |
 | Weetman’s finiteness conjecture | Not formalized | [Written proof](../results/weetman-locally-strongly-regular/PROOF.md) of the remaining local parameter case and [self-audit](../results/weetman-locally-strongly-regular/REVIEW.md). No independent review. |
 | Volkmann’s small Davenport conjecture | Not formalized | [Written high-rank disproof](../results/extraspecial-davenport/REALIZATION.md) and [explicit counterexample](../results/extraspecial-davenport/PROOF.md) with a finite computation for the numerical threshold. No independent review. |
-| Kusner’s conjecture in Manhattan space | Not formalized | [Partial bounds and equality in two symmetry classes](../results/kusner-l1/). Written proofs with a [residue check](../results/kusner-l1/check.py). |
+| Kusner’s conjecture in Manhattan space | Not formalized | [General upper bound](../results/kusner-l1/reflection.md) and [equality in two symmetry classes](../results/kusner-l1/). Written proofs with a [residue check](../results/kusner-l1/check.py). |
 | Switching for main eigenvalues on trees | Not formalized | [Simultaneous switching for eigenvalues with rational square](../results/switching-main-eigenvalues/). Written partial theorem using two exact finite checks. |
 | Sokal’s little Domb and Domb conjectures | Not formalized | [Low and interior coefficients of arbitrary Hankel minors](../results/sokal-domb/). Written partial theorem with exact diagnostics. |
 | Shramov’s p-Jordan exponent conjecture (Kourovka 21.121(b)) | Not formalized | Independently reviewed written CFSG proof of Kourovka Problem 21.121(b) showing $`e(\Gamma) \le 3`$ (with attainment at $`3`$ via a characteristic abelian $`p'`$-subgroup) for every $`p`$-Jordan group $`\Gamma`$, backed by exact eight-suite Python verification across 2,892 Lie-type groups, all 27 sporadic/Tits groups, unipotent matrix laws, and brute-force subgroup lattices. [Proof](../results/shramov-kourovka-21-121b-p-jordan/PROOF.md) · [Review and checks](../results/shramov-kourovka-21-121b-p-jordan/REVIEW.md). |
