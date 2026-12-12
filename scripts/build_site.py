@@ -134,7 +134,6 @@ SOURCE_TITLES = {
 }
 STATUS_LABEL_SLUGS = {
     "Erdős essential-component conjecture": "erdos-1146-expansion",
-    "Erdős–Graham’s two-colour prime covering problem": "erdos-467-two-prime-covers",
     "Erdős’s minimum overlap problem": "erdos-36-minimum-overlap",
     "Bressoud–Goulden’s unimodality conjecture": "bressoud-goulden-unimodality",
     "Fu–Tang–Han–Zeng’s gamma-positivity conjecture for 123-avoiding derangements": "fu-tang-han-zeng-gamma",
@@ -226,6 +225,7 @@ STATUS_LABEL_SLUGS = {
     "Ferroni–Higashitani’s edge-polytope Ehrhart positivity conjecture": "ferroni-higashitani-edge-polytope-ehrhart",
     "Parashar’s regular constituent conjecture": "parashar-gln-regular-principal-series",
     "Shiu’s harmonic denominator counting conjecture": "shiu-harmonic-denominators",
+    "Erdős–Graham’s two-colour prime covering problem": "erdos-467-two-prime-covers",
     "Erdős–Graham’s integer cutoffs for forbidden subset sums": "erdos-361-critical",
     "Hegyvári’s conjecture": "hegyvari-floor-doubling",
     "Ma–Tang’s random subset-sum threshold conjecture": "ma-tang-random-subset-sums",
