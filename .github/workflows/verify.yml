@@ -290,6 +290,9 @@ jobs:
           python3 results/erdos-bounded-blocking-set/check_spread.py
           python3 results/gyarfas-nearly-bipartite/check_grid.py
           python3 results/multicolor-steiner-sail/check_mixed.py
+          python3 results/multicolor-steiner-sail/check_modulus.py
+          python3 results/multicolor-steiner-sail/check_common_labels.py
+          python3 results/multicolor-steiner-sail/check_products.py
       - name: Check exact-weight strong WOM encoding and decoding
         run: python3 results/constant-weight-strong-wom/verify.py
       - name: Check the Steiner triple system sail counts

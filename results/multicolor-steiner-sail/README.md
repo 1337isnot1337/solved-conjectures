@@ -6,13 +6,19 @@ For every fixed number of colors, almost every Steiner triple system has a posit
 
 A deterministic bound also gives nearly spanning disjoint sail packings in systems with a sufficiently small independence number. The arbitrary-host multicolor question remains open. The previously settled two-color question has a [separate proof](../steiner-triple-system-sail/PROOF.md). [Granath, Gyárfás, Hardee, Watson and Wu](https://users.renyi.hu/~gyarfas/Cikkek/182_jcd1.pdf)
 
-For every sufficiently large admissible order, some system admits a 45-coloring in which every monochromatic sail meets a small set in at least three points. The fraction of points in that set tends to zero faster than any fixed inverse power of the logarithm of the order. Thus the general multicolor problem cannot be settled by proving a linear packing for all hosts.
+For every sufficiently large admissible order, some system admits a 45-coloring in which every monochromatic sail meets a small set in at least three points. The [sharper construction](large-modulus.md) bounds the size of the set by $`N\exp(-c\log N/\log\log N)`$ for an absolute constant $`c>0`$, where $N$ is the order. Thus the general multicolor problem cannot be settled by proving a linear packing for all hosts.
+
+An opposite conclusion holds for systems with a common group labeling in which the pairs completing each point have few distinct differences on average. For every fixed number of colors and every $`0\lt\epsilon\lt 1`$ there is $`\rho>0`$ such that at most $`N^\rho`$ differences up to inversion on average suffice to force more than $`N^{2-\epsilon}`$ monochromatic sails and more than $`N^{1-\epsilon}`$ disjoint ones in a single color, for all large $N$. The group may be noncommutative. The [matching criterion](matchings.md) separates these special hosts from the task of treating all hosts.
 
 ## Proofs
 
 - [Uniformly random systems and positive sail density](random-systems.md)
 - [Independence bounds and deterministic packings](PROOF.md)
 - [Small sets meeting every monochromatic sail](mixed-fields.md) · [Author audit](MIXED-AUDIT.md) · [Finite checks](check_mixed.py)
+- [Smaller exceptional sets with the same 45 colors](large-modulus.md) · [Checks](check_modulus.py)
+- [A common abelian labeling and mixtures of sums and differences](common-labels.md) · [Checks](check_common_labels.py)
+- [Triangle labels and group differences](tuple-records.md) · [Products of induced matchings](induced-products.md) · [Checks](check_products.py)
+- [Source comparison, author audit and limits of the matching arguments](MATCHING-AUDIT.md)
 
 **Review record.** Independent proof review is pending. [Discussion and checks](https://github.com/1337isnot1337/solved-conjectures/issues/852) · [Original research files](https://github.com/1337isnot1337/solved-conjectures/tree/17fbd24838da0aff7b8081d6338b5e03d601893b/research/multicolor-steiner-sail).
 
