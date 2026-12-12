@@ -42,3 +42,13 @@ These are structural partials at the exact equal-cap BEC threshold, with direct 
 - [Growing red chromatic bound](GROWING-CHROMATIC-SMOOTH-BLUE.md): no lower bound on any red color class. The large-order chromatic bound is proportional to cluster size divided by the fourth power of its logarithm.
 
 The blue hypothesis bounds the number of neighbors of each vertex in each individual other cluster, not the total external degree or quotient degree. These remain author-audited structural partials, not unrestricted BEC.
+
+## Zero red slack and dense blue zones
+
+- [Dense macroscopic zones](DENSE-MACROSCOPIC-ZONES.md): existing blue per-interface bounds can be dropped within zones served by designated large independent red colors.
+- [Equitable frugal palettes](EQUITABLE-FRUGAL-PALETTES.md): deduce packing without a red chromatic bound for the stated component or degree-slack hypotheses.
+- [Attached sublinear buffer](ATTACHED-SUBLINEAR-BUFFER.md): pack arbitrary red at zero degree slack with a smooth blue core and a separate or sparsely attached blue buffer.
+- [Dense sublinear buffer](DENSE-SUBLINEAR-BUFFER.md): allow internal blue buffer degree proportional to cluster size, or concentrated attachment under a global cut bound.
+- [Bounded dense zones](BOUNDED-DENSE-ZONES.md): no bound on the degree or density of intra-zone interfaces on the permitted small supports. Across zones the blue interface bound remains.
+
+The five proofs are distinct structural partials, not a resolution of BEC. Direct written self-audits only; no independent review or Lean certification.
