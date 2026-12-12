@@ -96,7 +96,7 @@ The [transversal bounds](../results/erdos-611-clique-transversals/) have written
 
 ## Written partial results on eleven open problems
 
-The eleven notes on finite designs, set mappings, independence ratios, convex subsets, blocking sets, odd cycles, hypergraph colorings, Steiner sails, projective rigidity and normed spaces have written proofs. Their landing pages report `none` for formalization. The [partial-results catalogue](../CONTENTS.md#partial-results-on-open-problems) gives each statement, and the [verification record](verification.md#written-results-on-eleven-open-problems) identifies the five executable checks.
+The eleven notes on finite designs, set mappings, independence ratios, convex subsets, blocking sets, odd cycles, hypergraph colorings, Steiner sails, projective rigidity and normed spaces have written proofs. Their landing pages report `none` for formalization. The [partial-results catalogue](../CONTENTS.md#partial-results-on-open-problems) gives each statement, and the [verification record](verification.md#written-results-on-eleven-open-problems) identifies the six executable checks. The [45-color sail construction](../results/multicolor-steiner-sail/mixed-fields.md) has a written proof and finite cross-checks with no Lean formalization.
 
 ## Wang–Yang's Fuss–Narayana conjecture
 
