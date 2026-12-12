@@ -102,3 +102,23 @@ Both solvers reported `210 unsat` in each of the two initial and two terminal ca
 ## Six positions after the initial block
 
 The [next construction](six-after.md) is analytic. It completes the second phase and the rest in uniformity nine, and handles the first phase in eight. The first phase in nine still uses the preceding computer-assisted argument. This is distinct from the [six-uniform theorem](six.md). I checked the small intersection in the initial pair argument and the exchange in the four-candidate case. The latter needs the individual full increments of both moved points for the bound at p, but their joint increment only on sets avoiding p for the two final points. The tests above include those uniformities. The same source search, scope and review limitations apply.
+
+## Seven-uniform order and the full adjacent interval
+
+The [seven-uniform transition table](uniform-seven.md) and the [completion in uniformity eight](eight-finish.md) continue the same [Question 6.1](https://github.com/1337isnot1337/solved-conjectures/issues/1815#issuecomment-7654249527). The preceding primary and alternative-name checks apply. I repeated the bounded search for these uniformities, the intermediate edge counts, the sunflower centre of size three and possible consequences of the general extremal theorem. The published sunflower lower bound continues to the first new transition. The first phase of the higher-uniformity formula fails in uniformity seven, where the [restrictions on triples](seven-first.md) save a power. I found no earlier determination of these orders. The proof for the last two phases in eight also uses the [starting pair lemma](seven-start.md) with no assumption on the individual increment cap.
+
+For the seven-uniform upper bound I checked that each group of edges can be split by positions in all three embeddings at once. The earlier-neighbour order is fixed on the pattern. Once the first two positions are common, a vertex in position three or four determines the first four up to bounded choice in the sum-zero case with last special position four. For the lower bounds I checked the terminal placeholders in [the four-point reduction](seven-finish.md), the conditioning in the path case of the initial pair lemma and the small outside increments in the [six-point closure](eight-finish.md). The [arithmetic script](branch_check.py) checks 15 seven-uniform parameters, five eight-uniform parameters and all interval inequalities for 547 and 279 sample orders respectively.
+
+Run the following with the exact solver versions given above.
+
+```sh
+python3 branch_check.py
+python3 seven_start.py z3
+python3 seven_start.py cvc5
+python3 seven_finish.py z3
+python3 seven_finish.py cvc5
+python3 eight_pair.py z3
+python3 eight_pair.py cvc5
+```
+
+The counterexample searches are over **all real weights** subject to the stated hypotheses. The [starting pair checker](seven_start.py) tests 21 pairs in each of the disjoint-cycle and path cases. The [last phases in seven](seven_finish.py) test 198, 690, 60 and 180 orders in the four-point, five-point, pair and singleton cases respectively. The [pair in eight](eight_pair.py) tests 180 orders. Both solvers must report `unsat` in each case. The scripts share reductions and symmetry choices. cvc5 also checks proofs internally. These are computer-assisted supplements. No independent mathematical review or Lean verification is claimed.
