@@ -6,7 +6,7 @@ The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md
 
 ## 12 December 2026 — Rainbow selections in Latin squares
 
-The [partial result on Erdős 810](results/erdos-810-typical-latin/) gives a constant-factor formula and a growth exponent for the largest rainbow selection in a typical Latin square. It also gives a bounded-pair criterion for the original question. The unrestricted problem remains open.
+The [partial result on Erdős 810](results/erdos-810-typical-latin/) gives a constant-factor formula and a growth exponent for the largest rainbow selection in a typical Latin square. It also gives a bounded-pair criterion for the original question. A [supplement](results/erdos-810-typical-latin/COMMUTATION.md) bounds the number of matrix disagreements in dense proper examples and proves the sharp fifth-power inequality for commuting templates. The unrestricted problem remains open.
 
 ## 11 December 2026 — Exact forbidden subset sums
 

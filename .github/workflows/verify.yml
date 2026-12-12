@@ -262,6 +262,7 @@ jobs:
           python3 -I -B results/erdos-810-typical-latin/check_random_latin.py
           python3 -I -B results/erdos-810-typical-latin/check_block_labels.py
           python3 -I -B results/erdos-810-typical-latin/check_latin_exponent.py
+          python3 -I -O -B results/erdos-810-typical-latin/check_commutation.py
       - name: Check the minimum-overlap window and prefix estimates
         run: python3 -I -O -B results/erdos-36-minimum-overlap/verify.py
       - name: Check the big-descent Schur expansion
