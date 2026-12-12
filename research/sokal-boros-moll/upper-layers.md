@@ -46,7 +46,7 @@ It vanishes at repeated entries or if any $a\le -r$. For distinct $a\ge1-r$ we h
  \tag{3}
 ```
 Indeed, factoring out the single-row term leaves in column $j$ the polynomial
-$4^j(a+1/2)_j(a+j+1)_{r-1-j}$, where $(b)_d$ is the rising factorial. This holds also at negative indices by the zero convention. The remaining determinant equals a constant times the Vandermonde, and the constant is positive by applying the identity to $E_r$.
+$`4^j(a+1/2)_j(a+j+1)_{r-1-j}`$, where $(b)_d$ is the rising factorial. This holds also at negative indices by the zero convention. The remaining determinant equals a constant times the Vandermonde, and the constant is positive by applying the identity to $E_r$.
 
 First, for sorted distinct entries $a_i\ge1-r$,
 ```math
@@ -68,7 +68,7 @@ We also need a bound for **simultaneous** decrements ignoring intermediate colli
  \tag{5}
 ```
 Indeed, sort any nonzero endpoint as $b_1\lt\dots\lt b_r$. Then $b_i\le a_i$. The number of assignments giving this endpoint is at most
-$\prod_i (1+a_i-b_i)\le2^d$, since after assigning the first $i-1$ rows the number of remaining values at most $a_i$ is $1+\#\{j\gt i:b_j\le a_i\}$. Apply (4) to the sorted endpoints.
+$\prod_i (1+a_i-b_i)\le2^d$, since after assigning the first $i-1$ rows the number of remaining values at most $a_i$ is $`1+\#\{j\gt i:b_j\le a_i\}`$. Apply (4) to the sorted endpoints.
 
 Second, for sorted distinct **nonnegative** $A$ and $n\in A$,
 ```math
@@ -94,9 +94,9 @@ $d=\sum_{j\in G}j-l(l-1)/2$. For arbitrary nonnegative decrements $b_i$ of the s
  \tag{7}
 ```
 The case $r=0$ is immediate. If the left side is nonzero we can sort $B'$ and may assume its entries are at least $1-m$. The alternant with columns $J$ factors as the Vandermonde times
-$\prod s_i^l\,s_\kappa(s_1^{-1},\ldots,s_r^{-1})$ for a partition $\kappa$ of size $d$. Indeed take the complement of the shape for $J$ inside the $r$ by $l$ rectangle, rotating the missing cells by half a turn. Multiply this last Schur polynomial in reciprocal variables into the alternant for $B'+l$. In the expansion in alternants with sorted integer exponents, the coefficients are nonnegative and dominated individually by those obtained with $(\sum s_i^{-1})^d$ instead of $s_\kappa$. To see this, put $u_i=s_i^{-1}$ and multiply the other alternant by a large common monomial $\prod u_i^T$. Reversing its rows now gives an ordinary alternant in the $u_i$. Use Littlewood–Richardson and the fact that $s_{(1)}^d$ contains every Schur polynomial of degree $d$ in $r$ variables by Pieri. Undo the monomial and row reversal, whose common signs cancel. Multiplying by $\sum s_i^{-1}$ decrements one exponent, summed over the choices, with collisions vanishing. Formula (2) with the Laurent functional $s^a\mapsto C_a$ and repeated use of (4) now give (7). Rows leaving the range below $1-r$ can never return.
+$`\prod s_i^l\,s_\kappa(s_1^{-1},\ldots,s_r^{-1})`$ for a partition $\kappa$ of size $d$. Indeed take the complement of the shape for $J$ inside the $r$ by $l$ rectangle, rotating the missing cells by half a turn. Multiply this last Schur polynomial in reciprocal variables into the alternant for $B'+l$. In the expansion in alternants with sorted integer exponents, the coefficients are nonnegative and dominated individually by those obtained with $(\sum s_i^{-1})^d$ instead of $s_\kappa$. To see this, put $u_i=s_i^{-1}$ and multiply the other alternant by a large common monomial $\prod u_i^T$. Reversing its rows now gives an ordinary alternant in the $u_i$. Use Littlewood–Richardson and the fact that $s_{(1)}^d$ contains every Schur polynomial of degree $d$ in $r$ variables by Pieri. Undo the monomial and row reversal, whose common signs cancel. Multiplying by $\sum s_i^{-1}$ decrements one exponent, summed over the choices, with collisions vanishing. Formula (2) with the Laurent functional $s^a\mapsto C_a$ and repeated use of (4) now give (7). Rows leaving the range below $1-r$ can never return.
 
-For fixed total $D=\sum b_i$, sum (7) using (5), then apply (6) to the removal of the $l$ rows one by one. At the $a$th removal starting from zero, the deleted index is its original value plus $a$. This gives
+For fixed total $D=\sum b_i$, sum (7) using (5), then apply (6) to the removal of the $l$ rows one by one. At the $`a`$th removal starting from zero, the deleted index is its original value plus $a$. This gives
 ```math
  \sum_{\sum b_i=D}\left|\det[C_{a+j}]_{a\in B',j\in J}\right|
  \le V_m(A)\,m^{2D}\,2^l\,m^{l+2\sum_{n\in F}n+2\sum_{j\in G}j}.
@@ -117,7 +117,7 @@ These are polynomials, with $R_0=1,R_1=1/2$ and $R_q(u)=R_{q-1}(u)-u R_{q-2}(u)$
 ```
 Indeed the left side is $C_q$ times the constant term in $p$ of $s^a p^q/(1+p)^q$, by the binomial formula. This is a Laurent polynomial when $2a\ge q$, so averaging with its inversion gives the right side. For $2a\lt q$ the true coefficient is zero. Use the right side nonetheless, and add its negative as a correction. Thus a row of index $n$ in the matrix coefficient of $h^q$ is a combination of two kinds of rows.
 
-* Ordinary rows $[C_{n-b+j}]_j$ for $2b\le q$, each with scalar of absolute value at most $7^q$. Indeed $\sum |r_{q,b}|\le (7/4)^q$ follows by induction and $C_q\le4^q$.
+* Ordinary rows $`[C_{n-b+j}]_j`$ for $`2b\le q`$, each with scalar of absolute value at most $`7^q`$. Indeed $`\sum |r_{q,b}|\le (7/4)^q`$ follows by induction and $C_q\le4^q$.
 * Unit rows in position $j$ when $2(n+j)\lt q$, with scalar of absolute value at most $10^q/4$. For $q\ge1$ we have $C_q\le4^q/2$, $4^{n+j}\le 2^{q-1}$ and $\sum_b |r_{q,b}|4^{-b}\le(5/4)^q$ by the same recurrence.
 
 ## Majorant

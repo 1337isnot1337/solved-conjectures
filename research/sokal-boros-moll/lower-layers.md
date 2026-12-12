@@ -24,7 +24,7 @@ Set
 ```math
  P_x(y)=1-(1-x/4)(2y-y^2),\quad X_x(y)=\frac{x(1+y)}{P_x(y)},\quad W_x(y)=\frac{\sqrt{1-y^2}}{P_x(y)}.
 ```
-Then $B_n(1+y)=\int X_x(y)^n W_x(y)\,d\mu(x)$ near zero. Indeed the proposed moments have the right initial values and satisfy the [differential recurrence](README.md#differential-recurrence) since
+Then $`B_n(1+y)=\int X_x(y)^n W_x(y)\,d\mu(x)`$ near zero. Indeed the proposed moments have the right initial values and satisfy the [differential recurrence](README.md#differential-recurrence) since
 ```math
  2(1-y^2)X'=X(6+2y-X),\qquad
  2(1-y^2)W'=W(4+2y-X).
