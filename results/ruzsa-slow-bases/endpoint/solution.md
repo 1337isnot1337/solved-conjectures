@@ -79,7 +79,7 @@ No integer or low point has been discarded. Degrees with multiplicity and the ol
 
 ## Bounding the exponential moment
 
-Fix any two stages in the nearby window and any target residue in the [finite test](README.md#remaining-finite-test). Let $P$ denote the extra plane modulus, or one when absent. Set $`F=R S_1S_2\sqrt P`$, using the larger row count in a doubling, and let $w$ be the number of low pairs with a given ordered pair of refined keys. The [nearby sum count](../extended.md#1-nearby-sums-after-cyclic-subtraction) gives $`\sum w=O(F)`$.
+Fix any two stages in the nearby window and any target residue in the [finite test](README.md#finite-test). Let $P$ denote the extra plane modulus, or one when absent. Set $`F=R S_1S_2\sqrt P`$, using the larger row count in a doubling, and let $w$ be the number of low pairs with a given ordered pair of refined keys. The [nearby sum count](../extended.md#1-nearby-sums-after-cyclic-subtraction) gives $`\sum w=O(F)`$.
 
 Call a common group regular if the same quadratic group is used on both sides and it is outside the affected part of a split, merge or single matrix-entry change. With given keys the carry bits are forced by the bins for each prescribed cyclic target. Solve the ordinary powers, then the possibly detached power and then the shared live powers. At each step earlier points determine the shifts needed next. After removing the common linear map on a power, a regular group with distinct labels has at most one solution of the prescribed colors, by [separation of the roots](small-labels.md#separating-the-two-roots). With equal labels it has at most two.
 

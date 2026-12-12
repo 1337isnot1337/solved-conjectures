@@ -427,6 +427,8 @@ jobs:
           python3 results/kitaev-word-representation/check_forest.py
           python3 results/kitaev-word-representation/check_splice.py
           python3 results/kitaev-word-representation/check_components.py
+          python3 results/kitaev-word-representation/check_ceiling.py
+          python3 results/kitaev-word-representation/check_sharp.py
 
       - name: Check path-perfect crossing detours and final color partitions
         run: python3 -I -O -B results/cameron-clow-path-perfect-cut/verify.py
@@ -790,6 +792,15 @@ jobs:
         run: |
           python3 -I -O -B results/green-12-abelian-mobius-ladder/check_quarter.py
           python3 -I -O -B results/green-12-abelian-mobius-ladder/check_variance.py
+      - name: Check primorial gap repairs, sample translations and sieve identities
+        run: |
+          python3 -I -B results/erdos-854-primorial-gaps/check.py
+          python3 -B results/erdos-854-primorial-gaps/check_spares.py
+          python3 -I -B results/erdos-854-primorial-gaps/check_sampling.py
+      - name: Check equal-volume simplex examples and link estimates
+        run: python3 -I -O -B results/erdos-purdy-simplex-volumes/verify.py
+      - name: Check the equal-volume exchange examples
+        run: python3 -I -B results/erdos-purdy-simplex-volumes/check_exchange.py
       - name: Check the minimum-overlap window and prefix estimates
         run: python3 -I -O -B results/erdos-36-minimum-overlap/verify.py
       - name: Verify the planar path-pairability bounds and half-integral routing

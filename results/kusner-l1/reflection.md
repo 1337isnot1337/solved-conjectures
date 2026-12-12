@@ -17,7 +17,7 @@ The main point is that the diagonal contribution from cuts larger than a given t
 
 Scale all pairwise distances between distinct points to one. For every gap in the sorted distinct values of a coordinate take the smaller side $S$ of the resulting cut, breaking ties either way. Its weight $`w_S`$ is twice the gap and $`s=\lvert S\rvert`$. Index repeated sets separately. The smaller sides are covered by at most $2d$ chains of nested sets, one from each end of each coordinate. We keep them partitioned into these chains.
 
-Let $P$ project orthogonally off the all-ones vector $`{\bf1}`$, and put $`v_S=P{\bf1}_S`$. Projecting the distance matrix on both sides gives
+Let $P$ project orthogonally off the all-ones vector $`\mathbf{1}`$, and put $`v_S=P\mathbf{1}_S`$. Projecting the distance matrix on both sides gives
 
 ```math
  \sum_S w_S v_S v_S^{\mathsf T}=P,\qquad
@@ -111,8 +111,8 @@ All error bounds here are uniform. Fix one chain $r$ with sets of size in $[a,b]
 **Removing the means.** For $z$ supported on $U$ we have
 
 ```math
- \sum_{S\ \text{selected}} w_S\langle {\bf1}_S,z\rangle^2
- +\sum_{\substack{S\notin r\\ s\le t}} w_S\langle {\bf1}_S,z\rangle^2
+ \sum_{S\ \text{selected}} w_S\langle \mathbf{1}_S,z\rangle^2
+ +\sum_{\substack{S\notin r\\ s\le t}} w_S\langle \mathbf{1}_S,z\rangle^2
  \le (1+O(K^{-1/2}))\|z\|^2.
  \tag{9}
 ```
@@ -126,7 +126,7 @@ The sums are disjoint, even if $`t\ge a`$. With centered indicators this is imme
  \le \|z\|^2\left(4b^2/m^2+2bt/m\right).
 ```
 
-For the first sum, test (2) on $`{\bf1}_U`$. Each selected $S$ contributes $`w_S s^2(1-\lvert U\rvert/m)^2`$, so $`\sum_{S\ \text{selected}}w_S s^2\le4b`$. For the second use $`\sum_S w_S s\le 2m`$. This proves (9). Keeping the selected chain separate is essential when $`b>t`$.
+For the first sum, test (2) on $`\mathbf{1}_U`$. Each selected $S$ contributes $`w_S s^2(1-\lvert U\rvert/m)^2`$, so $`\sum_{S\ \text{selected}}w_S s^2\le4b`$. For the second use $`\sum_S w_S s\le 2m`$. This proves (9). Keeping the selected chain separate is essential when $`b>t`$.
 
 **Subtracting the other diagonals.** Remove from $U$ the following points.
 
@@ -147,7 +147,7 @@ Indeed the centered diagonal from all cuts of size at most $t$ is $`1-1/m-B_i(t)
 For nonnegative $z$ supported on $`U'`$, the second sum in (9) is at least its diagonal contribution. Use (10) and $`K^{-1/2}=L^{-5}`$ to conclude, for sufficiently large $m$, that
 
 ```math
- \sum_{S\ \text{selected}} w_S\langle {\bf1}_{S\cap U'},z\rangle^2
+ \sum_{S\ \text{selected}} w_S\langle \mathbf{1}_{S\cap U'},z\rangle^2
  \le (G(t)+4/L)\|z\|^2 .
  \tag{11}
 ```
@@ -192,7 +192,7 @@ For any remaining interval $[u,v]$ apply (8) with $`a=m^u`$, $`b=m^v`$. We have 
 
 Sum the inequalities. Shared endpoints can only increase the upper bound. Changing variables $`y=1-z`$ proves (13).
 
-The operator $`Tf(x)=\int_{1-x}^1 f(y)\,dy`$ has symmetric kernel $`{\bf1}_{x+y\ge1}`$. The positive test function $`\phi(x)=\sin(\pi x/2)`$ on $`(0,1]`$ satisfies $`T\phi=(2/\pi)\phi`$. Multiplying (13) by $`\phi`$ and integrating gives
+The operator $`Tf(x)=\int_{1-x}^1 f(y)\,dy`$ has symmetric kernel $`\mathbf{1}_{x+y\ge1}`$. The positive test function $`\phi(x)=\sin(\pi x/2)`$ on $`(0,1]`$ satisfies $`T\phi=(2/\pi)\phi`$. Multiplying (13) by $`\phi`$ and integrating gives
 
 ```math
  \left(1-\frac{2\alpha}{\pi}\right)\int_0^1 H(x)\phi(x)\,dx

@@ -76,6 +76,14 @@ Added [partial results on the two triplicate-function conjectures](results/quadr
 
 Partial result for 1,600 or more points.
 
+## 12 December 2026 — [Primorial gaps](results/erdos-854-primorial-gaps/)
+
+Density-one theorem.
+
+## 12 December 2026 — [Simplex volumes](results/erdos-purdy-simplex-volumes/)
+
+Sharp through dimension seven.
+
 ## 11–12 December 2026 — Catalogue additions
 
 [11–12 December](docs/history-2026-12-11-12.md) · [Erdős 301 and 425, induced cycles](docs/history-2026-12-12.md)
