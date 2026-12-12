@@ -45,3 +45,37 @@ In the [upper bound](interval-upper.md), a common centre is ordered first. The c
 The [selection argument](interval-select.md) shortens the tree construction from [the first version](https://github.com/1337isnot1337/solved-conjectures/blob/12c90d8df4224dae215db85b4c4c53d958bbdf2d/research/unavoidable-hypergraphs/interval-order.md) and improves the cutoff to $`r\ge16`$. The delicate case is four low positions. If one is used in the middle block, the witness forcing that choice already accounts for more than two thirds of a unit outside the three terminal positions. The same weight cannot be spent again to violate a terminal bound.
 
 Run `python3 interval_check.py` for [exact calculations](interval_check.py) with both transitions, their midpoint and both density endpoints at q equal to 15, 16, 17, 20, 24 and 36. The program checks every interval of 653 orders. It finds starting positions by direct search and tests choices of the middle and final positions. Specific examples force the second trial block and the four-low-position witness. The examples are positive sums of convex functions of intersection sizes scaled to the required total, excluding profiles violating the increment cap. The analytic argument covers all admissible profiles. No independent review, refereeing or Lean verification.
+
+## First growing interval and the full five-uniform order
+
+I checked [Question 6.1](https://people.math.ethz.ch/~sudakovb/unavoidable-hypergraphs.pdf#page=27), the discussion of the first intervals, the [four-uniform argument in Section 4](https://arxiv.org/pdf/2011.12944v2#page=8) and [Theorem A.3](https://people.math.ethz.ch/~sudakovb/unavoidable-hypergraphs.pdf#page=30). The [sunflower bound](https://people.math.ethz.ch/~sudakovb/sunflowers-turan-number.pdf#page=3) directly supplies the first-interval lower bound. The upper bound there must control every pattern. The [even-uniform argument](first.md) uses a product host. It fails for four-sets exactly when reaching the first polynomial dimension leaves no further position in that half. The two embeddings used to bound the number of first k vertices and the number of extensions of each such tuple are allowed to differ.
+
+For [five-sets](five.md) both terms from the first interval and the middle order are forced at their common endpoint. At the upper endpoint of the middle order the two branching rates each equal one third. Above the dense power range the proof cites the earlier large-partite-system theorem and [Question 6.5 as answered here](https://github.com/1337isnot1337/solved-conjectures/blob/d6882b7c09c4ad837bcdcacd22d200387345ec0c/research/unavoidable-near-complete/README.md).
+
+In addition to the venue checks above I searched for the first nonconstant range, the even case, five-uniform and six-uniform unavoidable hypergraphs, minimum Turán numbers and generalized stars on 12 December 2026. I checked the two branch catalogues, issue and PR matches, and later work on sunflowers and universality. I found no prior answer to these new ranges. The published four-uniform result and the theorem on prescribed sunflowers are dependencies. The general Question 6.1 in every density and uniformity remains open here.
+
+Run `python3 first_check.py` for [finite checks](first_check.py). The program checks every allocation of the positions to two halves for k from two through nine, detecting the exception at two. It also tests every interval of 11,090 five-position orders on sums of two convex functions of intersection sizes, including all three first-position cases and both ways to choose the final pair. The tests are supplementary. No independent review or Lean verification.
+
+## Entropy formula
+
+The [growth exponent](entropy.md) addresses the same Question 6.1 over all densities. I also checked the 12 December search for the broader problem using entropy, entropy cones, growth exponents, unavoidable hypergraphs and conditional degrees, with the source, publication lists, OpenCitations, arXiv, DataCite, GitHub, AI registries and venue checks discussed above. The same limitations on citation services apply.
+
+Entropy bounds on the size of a relation with degree constraints and sharpness by entropy constructions are established tools in database theory. See [Abo Khamis, Ngo and Suciu](https://arxiv.org/abs/1612.02503). The new application here requires a common pattern across hosts. The lower bound uses an edge subset witnessing failure for every possible permutation at once. In the opposite direction, simultaneous embeddings into any finite list of hosts constrain the same sequence of prefix counts on the same class of ordered pattern edges. Compactness is used only after passing to a limit for that fixed list.
+
+Every estimate for a rational type uses its distribution and alphabet fixed as n grows. The closed set of almost-entropic vectors enters through approximation with strict entropy margins. There is no claimed effective rate of convergence uniform over the alphabet sizes, or reduction of the optimization to a finite linear program.
+
+Run `python3 entropy_check.py` for [finite tests of the type construction](entropy_check.py). All binary joint types on three coordinates at length four and four coordinates at length three were tested. The 330 and 816 types give 30,072 coordinate and conditioning-set checks against exact ratios of integer products. No numerical evaluation of the entropy cone enters the analytic proof. No independent or Lean review.
+
+## Full six-uniform order
+
+The same source and venue checks as for the first growing interval include the six-uniform case. The new [intermediate range](six.md) goes beyond the earlier bounds from sunflower Turán numbers. I found no matching earlier formula. The endpoint $`n^4`$ gives order $`n^{1/3}`$, not the $`n^{1/2}`$ that the two-transition expression for large r would predict. The two new hosts in the common-pair case are a product of two dimension-two systems and a system of labelled triples with a common group and modular sum zero. Their embeddings can differ. The order on the pattern, including the two common vertices, is the same for both. The upper transition $`d=8/19`$ also gives $`6u=4/5`$ in the lower bound.
+
+For the six-position lemma run the [two encodings](six_order.py) from this directory in a Python environment with the packages below.
+
+```sh
+python3 -m pip install z3-solver==5.5.0.0 cvc5==1.5.0
+python3 six_order.py z3
+python3 six_order.py cvc5
+```
+
+Both returned `180 unsat` on 12 December 2026. They share the constraints defining the weight function and the symmetry rule. The negated order tests are encoded separately. Each is over all real weights and all real s in the interval, with strict violations and no discretization. cvc5 runs with internal proof production and checking enabled. This is a computer-assisted step in the proof of the six-uniform lower bound. There is no independent mathematical review or Lean verification.
