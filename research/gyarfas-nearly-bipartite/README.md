@@ -11,3 +11,5 @@ The [finite obstruction theorem](finite.md) bounds a counterexample to the five-
 The [Möbius grid theorem](grids.md) proves the conjecture for arbitrary subdivisions of a rectangular Möbius grid, the family from the original sharp example. A short certificate covers every parity switching on its six-by-six subgrid.
 
 The [six-chord calculation](six-chords.md) restricts possible bit patterns when a single interior component reaches every gap. The [structural draft](middle-band.md) studies the existence of the chords. The required interior attachments remain unproved.
+
+The [eleven-edge circuits theorem](eleven.md) proves that a signed minor-minimal projective embedding of face-width six always contains a totally odd subdivision under the required homology rule. This covers subdivisions and expansions with constant parity at the branch vertices of each tree. The case of varying parities within a tree remains open.
