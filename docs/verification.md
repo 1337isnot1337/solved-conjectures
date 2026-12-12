@@ -103,6 +103,10 @@ Run `python3 -I -O -B results/erdos-36-minimum-overlap/verify.py` for the pinned
 
 Read the [written proof](../results/erdos-23-vega/PROOF.md) and [independent mathematical review](../results/erdos-23-vega/REVIEW.md). Run `python3 results/erdos-23-vega/verify.py` for exact scalar checks. No graph-order search or Lean formalization is used.
 
+## Measurable chromatic number of the unit sphere
+
+Run `python3 -I -O -B results/three-space-chromatic/verify.py` to check the line profiles, all ten sign patterns, Hamming distances and disjoint transitions. The [written proof](../results/three-space-chromatic/sphere.md) covers angular traces, cyclic poles and the rotation count. The [review record](../results/three-space-chromatic/sources.md) identifies the earlier results used.
+
 ## Heinig’s Andrásfai bipartification conjecture
 
 Read the [written proof](../results/heinig-andrasfai-bipartification/PROOF.md) for the three sector cuts and the six-mass bound. The proof imports the published dense-tail theorem. No finite search is used. The [source and review record](../results/heinig-andrasfai-bipartification/REVIEW.md) identifies the exact assertion and its checks.
