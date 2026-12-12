@@ -305,3 +305,51 @@ theta with bivalent vertices. I used the written statements, no Lean runs.
   code requests were throttled, later focused queries returned first
   pages only. Searches cannot cover unindexed work, all forks, private
   or withdrawn manuscripts. No general resolution was verified.
+
+## 12 December 2026, 22:16–22:37 UTC · blanket coverage at length nine
+
+[The short odd edge tests](ODD-EDGE-COVERS.md) concern a cubic graph
+where every edge is on some 9-cycle, or on some member of the combined
+3, 5, 9 family. This is an edge hypothesis, with no prescribed pair of
+incident edges. The first result uses finiteness and the three lengths
+4, 8, 16. The mixed test also excludes length 32.
+
+- [Blair's near-girth obstruction](https://github.com/derekblair/math-proofs/blob/9e4de50ffc3e7a27ac37bb4d32cb9320f1bc4653/research/erdos-gyarfas-girth-edge-coverage/GIRTH-UNFORCED.md)
+  applies immediately when the girth is at least seven for length nine.
+  The [localization proof](https://github.com/derekblair/math-proofs/blob/140bce6598ff9d82e1685cad25df05bd96f4816e/research/erdos-gyarfas-girth-edge-coverage/localization/PROOF.md)
+  specifically treats the girth-six exception with three shared edges.
+  We use a local test through the smaller girths, then count oriented
+  pairs between disjoint hexagons.
+- [EvanDashRust's short-cycle cover](https://github.com/EvanDashRust/Conjecture-Killers/blob/e5b90fb5c3f52975b1100ba8bc5cd4fcbbd0ce08/Research/Erdos64/work/shore_push/ShortCycleCoveredCubic.md)
+  allows every edge on cycles of length at most six, with no prescribed
+  power. The [hexagon cover](https://github.com/EvanDashRust/Conjecture-Killers/blob/e5b90fb5c3f52975b1100ba8bc5cd4fcbbd0ce08/Research/Erdos64/work/shore_push/HexagonBoundaryWithoutGirth.md)
+  and [bipartite hexagon factor](https://github.com/EvanDashRust/Conjecture-Killers/blob/e5b90fb5c3f52975b1100ba8bc5cd4fcbbd0ce08/Research/Erdos64/work/shore_push/AlternatingHexagonTurns.md)
+  have related hypotheses. The hexagons in our nine-cycle argument
+  do not contain the links between them, and the graph has odd cycles.
+  The [short-cycle overlap descent](https://github.com/EvanDashRust/Conjecture-Killers/blob/e5b90fb5c3f52975b1100ba8bc5cd4fcbbd0ce08/Research/Erdos64/work/shore_push/ShortCycleOverlapDescent.md)
+  is asymptotic, with a 3-connectivity condition and a bound on an edge
+  set meeting all dyadic cycles in its finite consequence.
+- See also [Jonas J. Gebendorfer, 8 September, Theorem 2 in the issue](https://github.com/google-deepmind/formal-conjectures/issues/7281)
+  for a bipartite hexagon factor with unique hexagons, and
+  [Prixkuri, §§3.1–3.7](https://github.com/Prixkuri/Erdos-64/blob/8d41cb4ca7a4570541980f94cfcc91fdd58533c6/docs/results.en.md)
+  for hexagon variants. The paper attachment to the issue was not
+  required as an input. The [Nostos preprint](https://doi.org/10.5281/zenodo.24635956)
+  gives an absolute bound on girth and a packing statement about
+  short cycles, with no requirement that they have length nine.
+- Rechecked both repository branches, the active issue, and combinations
+  of `9-cycle`, `9-cycles`, `hexagon`, `girth six`, `girth 6`, `cubic`,
+  `edge coverage`, `power-of-two`, `dyadic`, Erdős–Gyárfás and Erdős64.
+  Examples include [GitHub code](https://github.com/search?q=%22girth+six%22+%22dyadic%22+%22graph%22&type=code),
+  [GitHub issues and PRs](https://github.com/search?q=%22hexagons%22+%22Erdos64%22&type=issues),
+  [Hexagon Math](https://hexagonmath.org/api/v1/works?q=9-cycle%20cover),
+  [Zenodo](https://zenodo.org/api/records?q=%22power-of-two%20cycles%22%20AND%20%22edge%22&size=20),
+  [DataCite](https://api.datacite.org/dois?query=%22power-of-two%20cycles%22%20AND%20%22edge%22)
+  and [OpenAIRE](https://api.openaire.eu/search/publications?keywords=power%20of%20two%20cycles%20edge%20cover&format=json&size=50).
+  Reviewed the search records for [Kawane v4](https://doi.org/10.5281/zenodo.25120781),
+  [Pillon v1.0.0](https://doi.org/10.5281/zenodo.24604702) and
+  [de Vallibus v1.0](https://doi.org/10.5281/zenodo.24719655), which
+  concern constructions and extremal bounds. This was a targeted
+  refresh of the earlier searches. Zenodo rejected page size 50 and
+  returned results at size 20. One GitHub code query and OpenAlex were
+  rate-limited. First-page and metadata searches do not settle priority,
+  and no unindexed, withdrawn or private coverage is claimed.

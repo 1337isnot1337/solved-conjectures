@@ -4,6 +4,9 @@
 [Erdős #64](https://www.erdosproblems.com/64), [issue #296](https://github.com/1337isnot1337/solved-conjectures/issues/296#issuecomment-7660481691).
 No general resolution, independent review or priority claim.
 See the [standalone Python checker](check_short_turns.py) and the source record below.
+The [edge-only argument](ODD-EDGE-COVERS.md) also handles cubic
+order minima without requiring coverage of turns. It uses length 32
+as well as 4, 8 and 16 for the mixed-length test.
 
 All graphs are finite and simple. All paths and cycles are simple and their
 lengths count edges. A *turn* is a pair of distinct edges at a common vertex.
