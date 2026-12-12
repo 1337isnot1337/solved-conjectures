@@ -87,8 +87,38 @@ def check_packing():
     print("Packing patterns", cases)
 
 
+def check_iteration():
+    most_layers = 0
+    for numerator in range(5501, 6000):
+        a = Fraction(numerator, 10000)
+        eta = (3 - 5 * a) / 100
+        d = (1 - a) / 2 - 6 * eta
+        g = a + 3 * eta
+        r = 1 - g - eta
+        u = a - d + eta
+        assert 1 + g + 11 * (d - g) < 0
+        assert a + d + 2 * eta + d - g - r == -9 * eta
+        assert max(a - g, 1 + d - g - 2 * r, u + d - g - r) < 0
+        assert u + d > a
+        assert g + max(r, (1 + d - g + eta) / 2, u + eta, d) < 1
+        assert g + u + eta == 1 - 39 * eta
+        assert d - (2 * a - 1) == 44 * eta
+        layers = 1
+        while d <= a:
+            s = a - d + 2 * eta
+            assert a - d < s
+            d += (d - (2 * a - 1)) / 2
+            assert 2 * s + eta + d <= 1 - 17 * eta
+            assert d > eta and s >= 2 * eta
+            layers += 1
+            assert layers < 100
+        most_layers = max(most_layers, layers)
+    print("Iteration grid", 499, "exponents, maximum number of layers", most_layers)
+
+
 if __name__ == "__main__":
     check_exponents()
+    check_iteration()
     check_paths()
     check_lists()
     check_variants()
