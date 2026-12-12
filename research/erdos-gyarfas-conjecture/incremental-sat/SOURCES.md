@@ -219,6 +219,75 @@ I found no proof of the full conjecture or earlier checked diameter-five
 resolution among the materials inspected. This is a bounded negative
 search, with the coverage limits below.
 
+## Equal-length path families and overlapping short cycles
+
+**Follow-up on 12 December, 21:47–22:43 UTC.** For the
+[weighted simple path argument](SHORT-OVERLAP.md) I searched in addition
+for theta and cactus graphs, self-avoiding walks, endpoint multiplicity,
+entropy, nonbacktracking paths, nilpotent adjacency, large even girth,
+consecutive even lengths, prescribed lengths and multiplicative intervals.
+
+- [Nostos](https://doi.org/10.5281/zenodo.24635956), published 29 November,
+  [PDF](https://zenodo.org/records/24635956/files/fixed-girth.pdf)
+  with MD5 `c7d4a6ff5535e9d82dd9d665fafbbd13`, was the latest version
+  returned for concept 24635955. Theorems A and B give the absolute
+  high-girth result and disjoint short-cycle packing. Proposition 5.1
+  places a progression of multiples of four about a chosen target in
+  one of the proof branches. Appendix A uses nonbacktracking traces,
+  and B uses an entropy cost for missing marked distances.
+- [EvanDashRust's earlier bounded-theta theorem](https://github.com/EvanDashRust/Conjecture-Killers/blob/becce34c9485c3251fa008afb5a635cc0b16041d/Research/Erdos64/work/shore_push/BoundedThetaPacking.md)
+  is especially important. It states the dyadic implication with an
+  absolute overlap bound even after sparse deletion, using the marked
+  expander work. I found this in the recursive GitHub tree after the
+  earlier searches missed it and [updated the issue](https://github.com/1337isnot1337/solved-conjectures/issues/296#issuecomment-7661315011).
+  The dyadic overlap application here is therefore **not a new claim**.
+  [Terminal path entropy](https://github.com/EvanDashRust/Conjecture-Killers/blob/becce34c9485c3251fa008afb5a635cc0b16041d/Research/Erdos64/work/shore_push/TerminalPathEntropy.md) tests forbidden
+  distances between marks. [Joint even cycle intervals](https://github.com/EvanDashRust/Conjecture-Killers/blob/becce34c9485c3251fa008afb5a635cc0b16041d/Research/Erdos64/work/shore_push/JointEvenCycleIntervals.md)
+  gives a fixed number of consecutive even lengths in the indicated
+  three-connected setting. The [12 December continuation](https://github.com/EvanDashRust/Conjecture-Killers/blob/1cd5d0b229061b85ce11fa692c378a93ca324229/Research/Erdos64/ASTRA_6_3_RESTART.md)
+  also gives packing at arbitrary fixed rank for sufficiently large
+  minimal obstructions and distinguishes this from the remaining
+  unrestricted question. I read selected source files on both branches.
+  I did not reproduce the computational dependencies of that work.
+- [eg20's tilted-turn result](https://github.com/1337isnot1337/solved-conjectures/blob/63f5b576d59fca2c53936891b5955276fdb70486/research/erdos-gyarfas-conjecture/TILTED-TURNS-EG20.md)
+  gives prescribed even lengths and turn statistics under a girth
+  or projection hypothesis growing with the order.
+  [Neal Patel, 1 October, issue 71](https://github.com/thatnealpatel/proofs/issues/71)
+  gives an interval from logarithmic to linear under fixed vertex
+  expansion and girth growing at least as a constant times the
+  iterated logarithm of the graph order. See also
+  [eg05's expansion work](https://github.com/1337isnot1337/solved-conjectures/blob/543f69ec6363d8e6fbfeace9dc49bdf09dfc16c5/research/erdos-gyarfas-conjecture/VARIABLE-EXPANSION-SOURCES.md)
+  and [Theorem G](https://github.com/1337isnot1337/solved-conjectures/blob/543f69ec6363d8e6fbfeace9dc49bdf09dfc16c5/research/erdos-gyarfas-conjecture/VARIABLE-EXPANSION-BOUNDARIES.md)
+  for polynomial fragmentation of dyadic-free bounded-degree graphs.
+  The present argument needs no expansion or projection and can have
+  girth three. It seeks **all** even lengths over a fixed multiplicative
+  range for some scale with a polylogarithmic upper bound. The graph
+  need not avoid any power of two in its hypotheses.
+- [Sudakov and Verstraëte, Theorems 1.1 and 1.3](https://arxiv.org/pdf/0707.2117v1),
+  [Hou, Jin, Yang and Yang](https://arxiv.org/pdf/2407.01625v2),
+  [Chen, Liu, Wang, Wei and Yang](https://arxiv.org/pdf/2608.27404v2),
+  [Lyngsie and Merker](https://arxiv.org/pdf/1904.05076v2) and
+  [Martinsson and Steiner](https://arxiv.org/pdf/2204.09107v1) treat
+  counts, density or residue questions. A lower bound on an absolute
+  number of consecutive lengths is insufficient without control of the
+  location. [The Proof Foundry](https://az9713.github.io/proof-foundry/#erdos-gyarfas-deep)
+  discusses this distinction and a mechanism using unit adjusters.
+- [Staples](https://arxiv.org/pdf/2502.05678), [Schott and Staples](https://members.loria.fr/RSchott/staceyTOCmay10.pdf)
+  and [Staples on Hamiltonian enumeration](https://arxiv.org/pdf/1408.1036) are
+  background on the alternative nilpotent path encoding. The entropy
+  proof uses ordinary nonnegative path weights. The
+  [Hexagon work 2611.00979](https://hexagonmath.org/pdf/2611.00979v1)
+  concerns mean distance in square-lattice walks, a different target.
+  The search for works on power-of-two cycles returned the Petersen
+  cover work discussed above.
+
+I have not found the full interval assertion in this bounded screen.
+The strongest overlap I found is the earlier absolute theta theorem on
+the dyadic side. Failed requests and potentially incomplete indexing
+remain material limitations. The statements attributed to other recent
+research notes describe their contents, without an independent proof
+audit.
+
 ## Search record and limits
 
 [Query ledger](queries.tsv) gives UTC times, public URLs with exact
@@ -237,7 +306,7 @@ The dated searches include Hexagon works and combinatorics categories,
 DataCite, Zenodo, OpenAIRE, Crossref, arXiv, Palomar, theorem registries,
 authors' pages, GitHub repositories, code, issues, pull requests, histories,
 branches and forks. I also checked the current project on main at
-`4480a4d4` and research through `7e56a264`, the linked work in #296,
+`4480a4d4` and research through `558ec97d`, the linked work in #296,
 selected earlier and parallel research logs, Mathlib source names and
 formal-conjecture statements. Searches included Omega, Principia Math,
 Lee Marshall's catalogue, the OpenAI collection and personal proof

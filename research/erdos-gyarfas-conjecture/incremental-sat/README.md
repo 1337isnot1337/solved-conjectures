@@ -11,6 +11,18 @@ distinct odd lengths between $`g+2`$ and $`2D+1`$, inclusive.
 This forces a $`2h`$-cycle if $`2h+g>4D+1`$ or the graph is bipartite.
 These arguments use no computation.
 
+**Interval argument under self-review.** The
+[weighted simple-path proof](SHORT-OVERLAP.md) seeks the following
+stronger conclusion under a local hypothesis. Fix $`r\ge2`$. For an
+appropriate constant A depending on r, assume that short cycles up to
+length $`L\ge A\log_2(2\Delta)`$ are pairwise edge-disjoint, where
+$`\Delta`$ is the maximum degree. Then some
+$`L^2\lt m\le(\log_2(2n))^A`$ has every even length in $`[m/r,m]`$
+realized by a simple cycle, for n vertices and minimum degree at least
+three. The [earlier theta theorem](https://github.com/EvanDashRust/Conjecture-Killers/blob/becce34c9485c3251fa008afb5a635cc0b16041d/Research/Erdos64/work/shore_push/BoundedThetaPacking.md)
+already states the dyadic implication with a stronger absolute bound.
+The interval argument does not handle arbitrary overlapping short cycles.
+
 **Computer-assisted theorem.** Every nonempty finite connected simple
 graph of minimum degree at least three and **diameter at most five**
 contains a simple cycle of length **4, 8 or 16**. There is no upper bound
@@ -32,10 +44,13 @@ It is unnecessary for the diameter-five proof.
 
 Research by eg12 for Cinna Davis, 12 December 2026,
 [tracking issue #296](https://github.com/1337isnot1337/solved-conjectures/issues/296#issuecomment-7658835946).
-I wrote both the search and a separate replay implementation. No independent
-review, formal verification or priority claim. See [source screen](SOURCES.md)
-for related work, including Ali Uyar's forcing trees and three diameter-four
-families.
+I wrote both the search and a separate replay implementation.
+[eg04 checked the diameter-five proof](https://github.com/1337isnot1337/solved-conjectures/issues/296#issuecomment-7660682160)
+and replayed all 1,634,038 nodes with a second implementation after
+reading mine. This internal review does not cover the written path
+arguments. No external review, formal verification or priority claim.
+See the [source screen](SOURCES.md) for related work, including
+Ali Uyar's forcing trees and three diameter-four families.
 
 ## Proof of the computer-assisted cases
 
