@@ -11,10 +11,10 @@ For subsets $`A,S\subseteq P`$ put $`a=|A|/n`$ and $`b=|S|/n`$. For each perpend
 ```
 In particular $`a>F^3 b`$ since a pin contributes at most $`|S|`$ pairs. Both sets have positive relative size for fixed $`m`$. This forces concentration even if the deletion is chosen using the actual active incidences. Equivalently, for each such $`m`$ there is a uniform mean gap if the displayed strict inequality fails for all the indicated subsets.
 
-Two consequences are proved below.
+Two sufficient conditions and a quantitative hull bound follow.
 
 - The mean gap holds if every subset $`S`$ of size $`s\ge1`$ has at most $`H s^2\exp(c_0\sqrt{\log(n/s)})`$ noncollinear isosceles trapezoids, including rectangles. Here $`H`$ is arbitrary and fixed, and $`c_0>0`$ is an absolute constant.
-- Under a fixed global quadratic trapezoid bound, a **weak three-halves** tail of the remaining pair weights on subsets suffices. This replaces the [previous logarithmically strengthened moment](THIN-EXCEPTIONAL-PAIRS.md), still allowing a sparse exceptional family. A global quadratic bound by itself remains open.
+- Under a fixed global quadratic trapezoid bound, a **weak three-halves** tail of the remaining pair weights on subsets suffices. This replaces the [previous logarithmically strengthened moment](THIN-EXCEPTIONAL-PAIRS.md), still allowing a sparse exceptional family. A global quadratic bound by itself gives a logarithmic rate for the vanishing fraction of sampled convex hull vertices in the iterated limit. Whether it gives a mean gap remains open.
 
 The key step is quantitative. A set with few pairs outside a narrow double cone must expand substantially on adding neighborhoods measured by their site mass. The larger set still has few pairs outside a slightly wider cone. The proof uses several finite scales before taking any limits in the scale parameter.
 
@@ -194,6 +194,31 @@ Apply Szemerédi–Trotter as in the [earlier weighted estimate](THIN-EXCEPTIONA
  \ll_{C,H} a^{2/3}b^{4/3}(1+\log(1/b)),
 ```
 splitting at $`z=b^{-4}`$. On $`b\ge m^{-2}`$ this is a loss $`O_{C,H}(1+\log m)`$, smaller than $`F/2`$ for sufficiently large fixed $`m`$. Take $`b_0=m^{-2}`$ and apply the theorem.
+
+## A hull estimate assuming just the global quadratic bound
+
+There is a further consequence for the outstanding case $`Q(P)\le C n^2`$ with arbitrary fixed $`C`$. Under this hypothesis alone on trapezoids, along a hypothetical sequence approaching the one-third mean barrier,
+```math
+ \limsup_{n\to\infty}\frac{\mathbb E h_m}{m}
+ \ll_C (\log m)^{-\alpha}
+```
+for an absolute $`\alpha>0`$ and large fixed $`m`$. This quantifies the [vanishing hull fraction](RADIAL-SCALE-TREE.md) in the iterated limit. There is no asserted rate in $`n`$ or for sample sizes depending on $`n`$.
+
+Choose one most numerous carrier per axis in the **whole** set. Any family of at most $`q n^2`$ unchosen pairs with fixed $`0<q\le1`$ costs $`O_C(q^{1/3})+o_n(1)`$ in normalized incidences, using the transverse-pair and rich-line estimates above with $`K=\lceil 2 q^{-2/3}\rceil`$. Selected sides of small carriers still have the single-carrier bound for any subsets, and the marked-side restriction holds for this one selection.
+
+We give the changes to the expansion proof, which no longer has a local incidence hypothesis. Use a large fixed parameter $`F`$ in place of the previous function of $`m`$ and put $`t=1/F`$. Keep the definitions of $`h,\gamma,d`$. For (1) the branching estimate stays the same. In one depth residue keep the unary groups of differences **without padding**. For full classes with all three sides selected, the bound used in (1) still holds, since the single-carrier and intersection estimates suffice and apply with any base-set size. All other classes have an unchosen side in some group. The groups in that residue are disjoint, each has mass at most $`2 F^{-24}t`$, so the union of within-group pairs costs at most
+```math
+ O_C\big((2 F^{-24}t)^{1/3}\big)+o_n(1)
+```
+in normalized incidences. Each pin–pair incidence gives at most one class. Dividing by the common pin mass of order $`t`$ costs $`O_C(F^{-22/3})+o_n(1)`$ in base mass. This proves (1) with constants depending on $`C`$.
+
+Start expansion at any aperture between $`\pi/4`$ and $`\pi/3`$ with $`\beta\ge F^{-4}`$ and bad mass at most $`F^{-800}`$. The transport proof gives new bad mass $`O(1/F)`$. If the mass does not increase by the factor $`1+\xi`$, the same record ball has $`p\ge F^{-121}`$ and bad pairs in $`E\cap V`$ of mass $`O(t F^{-800}/\beta)=O(F^{-797})`$. Their relative mass is at most $`O(F^{-555})`$. Use the rank blocks as before for small selected carriers. For the unchosen incomparable pairs use the sparse-family estimate directly, before dividing by the weight normalization. Their weighted cost is at most
+```math
+ O_{C,M}\big(F^{-797/3}F^{242}\big)+o_n(1),
+```
+which tends to zero in the required order of limits. The same marking contradiction proves the growth factor. In particular the choice of $`\xi`$ is absolute.
+
+Set $`F_0=m^{1/4000}`$ and $`F_{j+1}=F_j^{1/1600}`$. Iterate for $`J_*=\lfloor(\log\log m)/(2\log 1600)\rfloor`$ steps. The sampled rank boxes give initial bad mass at most $`m^{-1/5}=F_0^{-800}`$ and true mass at least $`\mathbb E h_m/(8m)-m^{-1/4}`$. At each step the new bad mass is at most $`F_{j+1}^{-800}=F_j^{-1/2}`$ for large $`m,n`$. Also $`\log F_{J_*}\ge\sqrt{\log m}/4000`$, so the sum of all aperture increases tends to zero. If the initial mass exceeds $`(1+\xi)^{-J_*}`$ it exceeds $`F_j^{-4}`$ throughout, and growth gives a final mass above one. Thus the hull estimate follows with $`\alpha=\log(1+\xi)/(2\log 1600)`$. For each fixed $`m`$ only finitely many choices of parameters occur before $`n`$ tends to infinity.
 
 ## Scope, sources and checks
 

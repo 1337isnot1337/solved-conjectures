@@ -158,6 +158,13 @@ def power_controls():
     assert Q(2, 3) * Q(989, 1000) > Q(102, 100) * Q(64, 100) + Q(1, 1000)
     for p in (Q(64, 100), Q(1)):
         assert 2 * (p - Q(11, 1000)) / 3 > (102 * p + Q(1, 10)) / 202
+    # Logarithmic hull rate with only a global quadratic bound.
+    assert Q(-24 - 1, 3) + 1 == Q(-22, 3)
+    assert Q(-800, 4000) == Q(-1, 5)
+    raw = -1 - 800 - beta
+    assert raw == -797 and raw - 2 * (gamma - 1) == -555
+    assert Q(raw, 3) - 2 * (gamma - 1) < -20
+    assert max(-1, -2 * (gamma - 5) - 800) < Q(-800, 1600)
     print("exponent and swap inequalities passed")
 
 

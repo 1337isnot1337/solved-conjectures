@@ -34,4 +34,4 @@ A sharper continuous construction samples its two chords independently given the
 
 ## Concentration at prescribed scales
 
-[The expansion argument](CONE-EXPANSION.md) forces large active bisector counts in a range of positive-density subsets specified in advance. It gives a mean gap with a slowly growing coefficient in the hereditary quadratic trapezoid bound, or with a weak three-halves tail in the residual-weight criterion. The [checker](check_cone_expansion.py) covers finite steps. An arbitrary fixed global quadratic bound alone, and the unrestricted question, remain open.
+[The expansion argument](CONE-EXPANSION.md) forces large active bisector counts in a range of positive-density subsets specified in advance. It gives a mean gap with a slowly growing coefficient in the hereditary quadratic trapezoid bound, or with a weak three-halves tail in the residual-weight criterion. A global quadratic bound on its own gives a logarithmic rate of decay for the expected sampled hull fraction in the iterated limit. The [checker](check_cone_expansion.py) covers finite steps. An arbitrary fixed global quadratic bound alone, and the unrestricted question, remain open.
