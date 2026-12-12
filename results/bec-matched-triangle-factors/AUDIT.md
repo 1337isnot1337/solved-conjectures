@@ -28,3 +28,5 @@ Kim–Liu v1, introduction following Theorem 1.4, also credits Kun's announcemen
 ## Mixed buffer interiors
 
 The [mixed-interior proof](MIXED-BUFFER-INTERIORS.md) uses the pinned unequal-capacity construction and counts canonical events with two assignments in the same permutation. Direct audit checked both orientations, the small-group concentration and size conditions, and the degree product at equality. No independent review, Lean formalization or priority claim.
+
+The [full-size clique proof](PREBOOKED-FULL-CLIQUES.md) has a direct written audit. The initial equitable classes are large enough even at $L=s+2$; the hypergeometric tests use the population remaining after booking, and include red vertices already booked when bounding neighbors into the reserve. No independent review or Lean formalization.
