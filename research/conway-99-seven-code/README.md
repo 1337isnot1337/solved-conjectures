@@ -16,7 +16,7 @@ The code $C$ determines the graph, even up to monomial equivalence. More precise
 
 The proof includes a finite certificate in integers. It uses no rank exclusions, choices of a shortest translate or hypotheses on automorphisms. It does not decide whether a graph exists.
 
-The [two projections](INDUCED.md) give exact tests for completion from the edges among any 91 or more sites. Passing the tests forces a unique graph up to relabeling the missing sites. No such input is known. See also [98 marks](MARKS.md) for a test using just one projection.
+The [two projections](INDUCED.md) and [a test on the pair labels](TEN.md) give exact tests for completion from the edges among any 89 or more sites. Passing the tests forces a unique graph up to relabeling the missing sites. No such input is known. See also [98 marks](MARKS.md) for a test using just one projection.
 
 A [separate characterization](LIFT.md) uses just 89 signed words of length 99 with distinct single zero positions, mutually orthogonal modulo 49. These conditions suffice for completion after row and column sign changes. Finding or excluding the 89 words remains open.
 

@@ -1,4 +1,4 @@
-"""Exact tests and decoder for INDUCED.md. No third-party dependencies."""
+"""Exact tests and decoder for INDUCED.md and TEN.md. No third-party dependencies."""
 from itertools import combinations
 import json
 import sys
@@ -57,27 +57,29 @@ def binary_rank(rows):
     return len(basis)
 
 
-def eight_rows(delta):
-    if binary_rank(delta) > 6:
+def pair_rows(delta, d):
+    """Recover one column from a triangle, then cross a spanning tree."""
+    if d == 8 and binary_rank(delta) > 6:
         raise ValueError("binary test failed")
-    # Collapse coincident nonzero rows. A triangle of a seven-star
-    # determines the other four labels by intersection with all three.
-    labels = list(dict.fromkeys(tuple(row) for row in delta if any(row)))
-    reps = [next(i for i, row in enumerate(delta) if tuple(row) == t)
-            for t in labels]
-    if len(reps) != 28:
-        raise ValueError("expected all 28 pairs")
-    near = {i: {j for j in reps if delta[i][j] == 1} for i in reps}
-    stars = set()
-    for i, j, k in combinations(reps, 3):
-        if j in near[i] and k in near[i] and k in near[j]:
-            group = (near[i] & near[j] & near[k]) | {i, j, k}
-            if len(group) == 7:
-                stars.add(tuple(sorted(group)))
-    if len(stars) != 8:
-        raise ValueError("expected eight stars")
-    words = {tuple(delta[i]): [int(i in c) for c in sorted(stars)] for i in reps}
-    b = [words[tuple(row)] if any(row) else [0]*8 for row in delta]
+    pairs = [i for i, row in enumerate(delta) if row[i] == 2]
+    for i, j, k in combinations(pairs, 3):
+        if delta[i][j] == delta[j][k] == delta[k][i] == 1:
+            col = [x+y-z for x, y, z in zip(delta[i], delta[j], delta[k])]
+            if all(v in (0, 2) for v in col):
+                cols = [[v//2 for v in col]]
+                break
+    else:
+        raise ValueError("no triangle")
+    while len(cols) < d:
+        i = next((i for i in pairs if sum(c[i] for c in cols) == 1), None)
+        if i is None:
+            raise ValueError("disconnected label graph")
+        old = next(c for c in cols if c[i])
+        new = [x-y for x, y in zip(delta[i], old)]
+        if set(new) - {0, 1} or new in cols:
+            raise ValueError("inconsistent pair columns")
+        cols.append(new)
+    b = list(map(list, zip(*cols)))
     if [[dot(x, y) for y in b] for x in b] != delta:
         raise ValueError("pair incidences do not realize the Gram matrix")
     return b
@@ -91,7 +93,7 @@ def entries(a, n, k, i):
 
 def decode(a, n=99, k=14, theta=3):
     m = len(a)
-    if not n-8 <= m <= n or any(len(row) != m for row in a):
+    if not n-10 <= m <= n or any(len(row) != m for row in a):
         raise ValueError("unexpected dimensions")
     if any(type(v) is not int or v not in (0, 1) or v != a[j][i] or (i == j and v)
            for i, row in enumerate(a) for j, v in enumerate(row)):
@@ -103,10 +105,10 @@ def decode(a, n=99, k=14, theta=3):
             x = entries(a, n, k, single)
             a = [row+[v] for row, v in zip(a, x, strict=True)] + [x+[0]]
             continue
-        if (n, len(a)) != (99, 91):
+        if n != 99 or n-len(a) not in (8, 9, 10):
             raise ValueError("no single missing neighbor")
-        delta = [entries(a, n, k, i) for i in range(91)]
-        b = eight_rows(delta)
+        delta = [entries(a, n, k, i) for i in range(len(a))]
+        b = pair_rows(delta, n-len(a))
         rows = [row+x for row, x in zip(a, b, strict=True)]
         check(rows, n, k)
         c = rational_block(rows, k, theta)
@@ -127,9 +129,18 @@ def control():
         b += [[0]*8 for _ in range(91-len(b))]
         delta = [[dot(x, y) for y in b] for x in b]
         assert binary_rank(delta) == 6
-        got = eight_rows(delta)
+        got = pair_rows(delta, 8)
         assert sorted(zip(*got)) == sorted(zip(*b))
         print("Recovered 28 pairs with", sum(map(sum, b))//2, "nonzero rows")
+    for d in (9, 10):
+        # Early triples at a common site precede a triangle. Include a tail
+        # away from the triangle, repeated labels and some larger supports.
+        pairs = [(0, 1), (0, 2), (0, 3), (1, 2)] + [(i-1, i) for i in range(4, d)]
+        b = [[int(i in label) for i in range(d)]
+             for label in pairs*2 + [(3, 4, 5), (1, 2, 6, 7), ()]]
+        delta = [[dot(x, y) for y in b] for x in b]
+        assert sorted(zip(*pair_rows(delta, d))) == sorted(zip(*b))
+        print("Recovered", d, "columns by triangle propagation")
     # Switch the eight edges of an eight-cycle, using doubled coordinates.
     switched = []
     for i, j in combinations(range(8), 2):

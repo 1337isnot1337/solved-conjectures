@@ -17,7 +17,7 @@ are both positive semidefinite with ranks at most 44 and 54, respectively. If $n
 
 Then the graph extends as an **induced subgraph** of an $`\mathrm{srg}(99,14,1,2)`$ if and only if it passes the tests. An extension is unique up to relabeling the deleted vertices, with no nonidentity automorphism fixing the given vertices pointwise.
 
-The input has just the edges among the $n$ given vertices. No incidences to the deleted vertices, common-neighbor bounds, or other labels need to be supplied. For comparison, [98 real marks](MARKS.md) need only the first of the two real Gram tests. These are equivalences. We do not know a matrix passing the tests. Neither a lattice minimum nor an automorphism is assumed.
+For 89 and 90 sites see [the extension](TEN.md). The input has just the edges among the $n$ given vertices. No incidences to the deleted vertices, common-neighbor bounds, or other labels need to be supplied. For comparison, [98 real marks](MARKS.md) need only the first of the two real Gram tests. These are equivalences. We do not know a matrix passing the tests. Neither a lattice minimum nor an automorphism is assumed.
 
 ## Real completion
 
@@ -142,6 +142,6 @@ For uniqueness, every possible binary realization of $B$ now gives the same $D_8
 
 ## Decoding and checks
 
-Use `python3 -B induced.py < input.json` here for a square JSON adjacency matrix. The exact tests use symmetric elimination over the integers and bit elimination at two. In the exceptional eight-site case, $C$ is either empty or a perfect matching since its row sums are $`\epsilon`$. Consequently $`B^\mathsf T B`$ shows that every unordered pair of coordinates occurs at least once. Distinct pairs sharing a coordinate have product one, so the decoder recovers the eight stars of seven distinct pairs. Any pairwise intersecting family of at least four distinct pairs shares a coordinate. The product-two repetitions are then restored. All 99 rows and all pair products are checked before output.
+Use `python3 -B induced.py < input.json` here for a square JSON adjacency matrix. The exact tests use symmetric elimination over the integers and bit elimination at two. In the exceptional eight-site case, $C$ is either empty or a perfect matching since its row sums are $`\epsilon`$. Consequently $`B^\mathsf T B`$ shows that every unordered pair of coordinates occurs at least once. The decoder [recovers one column from a triangle and propagates along pairs](TEN.md#a-short-decoder). All 99 rows and all pair products are checked before output.
 
 `python3 -B induced.py --control` checks the recovered pair incidences on two synthetic eight-coordinate blocks, distinguishes an integral $E_8$ obstruction to the binary test, and reconstructs deleted vertices on two graphs with other parameters. The synthetic rows test only the factorization and rank steps. They are not asserted to come from an order-91 graph. This proof has author checks only, with no independent review or Lean verification.
