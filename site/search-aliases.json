@@ -486,6 +486,7 @@
     "Kohlmeyer Kruer"
   ],
   "ma-tang-random-subset-sums": ["Jie Ma", "Quanyu Tang", "Erdős 543", "Erdős 274", "random subset sums", "Erdős–Rényi threshold", "finite abelian groups", "Walsh spectrum", "loglog threshold", "2602.05768"],
+  "johansen-helleseth-kholosha": ["Johansen Helleseth Kholosha", "Gold exponential sum", "five-valued cross-correlation", "Artin–Schreier curves", "Kloosterman sum", "Liu Harrison Luo Conjectures 2 and 4", "Ahmadi McGuire Rojas-León Conjecture 12", "1409.8510", "10.1016/j.jnt.2015.04.014", "Artin-Schreier L-polynomial factorization", "Carlet Thornburgh Conjecture 5.19", "Open Problem 6", "10.1109/TIT.2009.2032854"],
   "feray-conjugate-power-word": ["Valentin Féray", "word measures", "symmetric groups", "Poisson–Dirichlet", "total variation", "Teyssier Thévenin", "random permutations", "conjugacy class products"],
   "xu-zhou-laplacian-diameter": ["Leyou Xu", "Bo Zhou", "Laplacian eigenvalues", "graph diameter", "clique chains", "tridiagonal inertia", "MathDB 361424", "2401.03777"],
   "han-spherical-harmonic-saturation": ["Xiaolong Han", "spherical harmonics", "Gaussian beams", "zonal kernels", "Sogge norms", "joint saturation", "real orthonormal basis", "isotropic witnesses", "2609.14023"],
