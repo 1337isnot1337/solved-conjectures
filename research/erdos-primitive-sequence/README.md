@@ -2,6 +2,18 @@
 
 Erdős asks which increasing sequences of positive exponents $`E=\{n_1,n_2,\ldots\}`$ admit a primitive set $A$ and a constant $c>0$ with $A(2^n)\ge c2^n$ for every $n\in E$. Here $A(x)$ counts positive integers in $A$ up to $x$, and two distinct members of a primitive set cannot divide one another. This is the prescribed-scale part of [Erdős Problem 892](https://www.erdosproblems.com/892), stated on [p. 101 of Erdős’s 1980 survey](https://www.renyi.hu/~p_erdos/1980-03.pdf). The [transport criterion](transport.md) reduces the prescribed-scale question to a uniform bound in finite linear programs. The more general domination question allows the required relative densities to vanish. The separate gcd hypothesis has [a public solution by Shubham Phal](https://github.com/shubhamphal/erdos-892). [Research issue 821](https://github.com/1337isnot1337/solved-conjectures/issues/821)
 
+## A sharp counting test
+
+The [counting theorem](counting-test.md) gives an analytic necessary and sufficient condition if each successive gap is at least a fixed positive fraction of the average gap so far. In particular it treats every sequence with eventually nondecreasing gaps. For the following family the answer is yes exactly when $`a\ge1/\sqrt2`$, including equality, with natural logarithms and any finite initial adjustment to make the sequence strictly increasing.
+
+```math
+ n_i=\left\lfloor i\exp\left(
+ a\sqrt{\log i\,\log\log\log i}\ \log\log i
+ \right)\right\rfloor ,\qquad a\ge0.
+```
+
+[Simultaneous prime-factor bounds](prime-factors.md) give the construction. The [divisor obstruction](divisor-obstruction.md) uses independent prime valuations shared between scales. [Exact checks](check_divisors.py) compare the second moment with its greatest-common-divisor expansion on finite models. The general transport result below uses no gap condition.
+
 ## A criterion for all prescribed peaks
 
 Consider every finite mixture of uniform samples from the prescribed initial intervals. Couple two samples of that same law with arbitrary dependence. The [proof](transport.md) shows that one primitive set meets every density requirement exactly when the probability that the second is a proper multiple of the first stays uniformly below one. The test consists of finite linear programs with a uniform gap. A prime-division argument and a rank coloring convert the fractional bound to a single set at the original cutoffs.
