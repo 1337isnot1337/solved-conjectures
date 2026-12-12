@@ -465,6 +465,10 @@ jobs:
           python audit.py
           python border.py
           python automorphisms.py
+      - name: Check the two spectral subspace perturbation estimates
+        run: |
+          python3 -I -B results/kmm-subspace-perturbation/check_identities.py
+          python3 -I -B results/kmm-subspace-perturbation/stress.py
       - name: Check the agnostic VC projection estimates
         run: python results/steinke-zakynthinou-agnostic-vc/verify.py
       - name: Verify partial results for Frankl, Lonely Runner and Erdős–Gyárfás

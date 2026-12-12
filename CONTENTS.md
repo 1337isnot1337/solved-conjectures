@@ -360,6 +360,12 @@ Earlier sources established the exceptional orders. These companion theorems are
 | --- | --- | --- | --- |
 | [Kovalev's conjecture](results/kovalev-hardy-duality/) | Complete proposed disproof of Conjecture 6.1. A uniform positive diagonal matrix family violates the lower Hardy-duality comparison in every order at least 500001. The supporting functional has dual norm exactly one; analytic Gaussian bounds give a strict rational separation. The separate upper inequality is not resolved. | Partial Lean | [Lean scope and receipt](results/kovalev-hardy-duality/FORMALIZATION.md) · [Proof](results/kovalev-hardy-duality/PROOF.md) · [Sources](results/kovalev-hardy-duality/SOURCES.md) · [Priority audit](results/kovalev-hardy-duality/PRIOR_AUDIT.md) · [Algebra review](results/kovalev-hardy-duality/ALGEBRA_REVIEW.md) · [Root review](results/kovalev-hardy-duality/ROOT_REVIEW.md) · [Checker](results/kovalev-hardy-duality/verify.py) · [Issue 209](https://github.com/1337isnot1337/solved-conjectures/issues/209) |
 
+## Spectral subspace perturbation
+
+| Problem | Result | Formalization | Evidence |
+| --- | --- | --- | --- |
+| [Kostrykin–Makarov–Motovilov subspace perturbation conjectures](results/kmm-subspace-perturbation/) | Proposed sharp thresholds of $`d/2`$ for general bounded self-adjoint perturbations and $`\sqrt3\,d/2`$ for off-diagonal ones. The spectral sets may interlace and the original operator may be unbounded. No independent review. | Not formalized | [Common proof](results/kmm-subspace-perturbation/proof.md) · [General case](results/kmm-subspace-perturbation/generic.md) · [Off-diagonal case](results/kmm-subspace-perturbation/local.md) · [Sources and checks](results/kmm-subspace-perturbation/REVIEW.md) |
+
 ## Matrix norm inequalities
 
 | Problem | Result | Formalization | Evidence |
