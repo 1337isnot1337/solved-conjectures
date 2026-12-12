@@ -1,6 +1,6 @@
 # Recovering a Conway graph from its code over seven elements
 
-[Tracking issue 1352](https://github.com/1337isnot1337/solved-conjectures/issues/1352) · [Exact profile bounds](PROFILES.md) · [Source comparison and scope](SOURCES.md) · [Verifier](check.py)
+[Tracking issue 1352](https://github.com/1337isnot1337/solved-conjectures/issues/1352) · [Signed words](SIGNED.md) · [Exact profile bounds](PROFILES.md) · [Source comparison and scope](SOURCES.md) · [Verifier](check.py)
 
 **Research result, 12 December 2026.** Let $A$ be the adjacency matrix of a hypothetical strongly regular graph with parameters $`(99,14,1,2)`$. Over $`\mathbb F_7`$ put
 
