@@ -1,8 +1,12 @@
 # History
 
-## 12 December 2026 — A 131/240 Sidon subset for Erdős 757
+## 12 December 2026 — Quotient bounds for plateaued APN maps
 
-The [Sidon subset bound](results/erdos-757-sidon-subsets/) for (4,5)-sets improves from the reported $7/13$ to $131/240$. The [I11 proof](results/erdos-757-sidon-subsets/PROOF.md) gives $6/11$. The [transfer](results/erdos-757-sidon-subsets/TRANSFER.md) uses a degree-three estimate and an additional exclusion of Open Problems Lab. The [general result](results/erdos-757-sidon-subsets/GENERAL.md) proves Ouahchi’s proposed transversal inequality without a sparsity assumption. The exact Sidon density remains open. These written proofs use finite checks, without independent review or Lean verification.
+[Quotient and stability estimates](results/plateaued-apn-exclude-multiplicities/QUOTIENT.md) give uniform multiplicity bounds under changes to output coordinates. Mihaila–Thornburgh 8.2 remains open.
+
+## 12 December 2026 — A 95/174 Sidon subset for Erdős 757
+
+The [Sidon subset bound](results/erdos-757-sidon-subsets/) for (4,5)-sets improves from the reported $7/13$ to $95/174$. The [I11 proof](results/erdos-757-sidon-subsets/PROOF.md) gives $6/11$. The [transfer](results/erdos-757-sidon-subsets/TRANSFER.md) uses a degree-three estimate and an additional exclusion of Open Problems Lab. The [simultaneous argument](results/erdos-757-sidon-subsets/CENTRES.md) improves the transfer by $1/6960$. The [general result](results/erdos-757-sidon-subsets/GENERAL.md) proves Ouahchi’s proposed transversal inequality without a sparsity assumption. The exact Sidon density remains open. These written proofs use finite checks, without independent review or Lean verification.
 
 ## 12 December 2026 — Proofs, counterexamples and partial results
 
@@ -28,9 +32,17 @@ The [Erdős–Sárközy partial theorem](results/erdos-1109-squarefree-sumsets/)
 
 A [sharp incidence theorem for Borel VC families](results/steinke-zakynthinou-agnostic-vc/MINIMAX.md) yields [proper learning](results/steinke-zakynthinou-agnostic-vc/RECONSTRUCTION.md) with information independent of sample size for all jointly Borel classes on standard Borel spaces. A [trace-cell criterion](results/steinke-zakynthinou-agnostic-vc/CELLS.md) gives linear dependence on dimension in a subclass. This written supplement leaves the general linear-rate problem and the previous verification status unchanged.
 
+## 12 December 2026 — Order-three symmetry in quadratic 3-to-1 functions
+
+Added [partial results on the two triplicate-function conjectures](results/quadratic-triplicate-functions/). In even dimension at least six the projection theorem lifts a symmetry after two output coordinates are discarded. Local criteria test the pairwise summation condition from one fibre or from quadratic forms on two copies of the inputs. The unrestricted questions remain open.
+
 ## 11–12 December 2026 — Catalogue additions
 
 The [publication record for 11–12 December](docs/history-2026-12-11-12.md) links the proofs, counterexamples, source records and verification details for the new catalogue entries.
+
+## 12 December 2026 — Schur positivity for border-strip tableaux
+
+The [all-degree argument](results/alexandersson-border-strip/) resolves [Alexandersson’s question](https://mathoverflow.net/questions/353150/schur-positive-expression-involving-border-strip-tableaux) and gives the optimal one-third lower bound for degrees at least three. The proof combines a singleton recurrence with signed generating functions and [four exact checks](results/alexandersson-border-strip/VERIFICATION.md). The [earlier asymptotic result](https://github.com/1337isnot1337/solved-conjectures/tree/60b371a4e1e9bff113cf0069a2afb682a510718f/research/alexandersson-border-strip) concerns this same question. There is no independent mathematical review or Lean verification.
 
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 

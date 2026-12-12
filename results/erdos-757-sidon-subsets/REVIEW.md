@@ -27,6 +27,8 @@ The [degree-three induction](FORTY-TWO.md) is for connected critical systems of 
 
 The [transfer](TRANSFER.md) works in class Q of Open Problems Lab. Its leaf replacement has changes $(7,6,3)$ in the point, edge and transversal counts and increases the weight by four. This is why a two-contact piece with weight eleven has to be a ten in the proof with two pieces. In the three-piece case where the edge count can tie, the comparison uses fewer high points. The joint deletion uses an inclusion-maximal set of pairwise nonadjacent high points. Its total cost is bounded from above before equality is deduced. The reduction at the last step uses the degree-three classification specifically at deficit two and slack at most three. The upstream certificate for $Q_8$ was checked by matching all 729 middle choices and evaluating the integer identities coefficient by coefficient.
 
+The [simultaneous bound](CENTRES.md) uses the earlier transfer estimate at zero slack only. At a high point the new weight forces the two pieces to have weights eleven and eight. The replacement by one edge need not preserve linearity. Only criticality, connectivity and the incidences are used after that change. To avoid spending a slot twice, the proof fixes the witnesses for the redundant edges before assigning the three pairs of any centre. The sharper contact bound uses criticality in the other component after deleting that centre. The new argument requires no further computer classification.
+
 ## Reproduction
 
 Run from the repository root with standard Python 3.12 or later and assertions enabled.
