@@ -2,6 +2,8 @@
 
 **Partial theorem for [Erdős problem 1033](https://www.erdosproblems.com/1033) · [issue 1361](https://github.com/1337isnot1337/solved-conjectures/issues/1361).** The unrestricted sharp constant remains open in this work.
 
+**Edges with no witness, 12 December 2026.** The [missing-neighbor argument](charges.md) allows edges outside an independent set to violate the degree-sum bound used in the original cut theorem below. It charges those edges to missing pairs and gives a sufficient condition in terms of internal degrees, with [symbolic checks](check_charges.py). The independent set need not be regular.
+
 **Two neighborhoods, 12 December 2026.** The [partition theorem](two-neighborhoods.md) proves the sharp bound when a dominating edge has each endpoint of largest degree among the neighbors of the other. More generally it suffices to partition the graph into two parts satisfying three degree bounds. Both parts may contain edges. The [scalar argument](two-block-scalar.md) includes an [exact computer-assisted check](check_two_blocks.py). The remaining obstruction for this approach is a set of vertices missed by both neighborhoods.
 
 **One neighborhood, 12 December 2026.** The [new inequality](neighborhood.md) gives the sharp coefficient if a vertex with a neighbor of degree at least half the order satisfies a single inequality relating the number of edges among its nonneighbors to their degrees into the neighborhood. The [symbolic checks](check_neighborhood.py) cover the scalar algebra. Finding such a vertex in every possible counterexample remains open here.
