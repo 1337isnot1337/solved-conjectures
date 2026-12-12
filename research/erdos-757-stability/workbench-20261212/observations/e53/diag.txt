@@ -1,0 +1,2 @@
+Numerical identities and slack comparisons passed
+Counter({'connected critical subfamilies': 2676, 'saturating 8-point markings': 32, ('full systems', 7, 3, 0): 30, ('full systems', 9, 3, 0): 18, ('full systems', 8, 4, 2): 8, ('full systems', 9, 4, 0): 2})

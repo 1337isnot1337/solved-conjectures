@@ -1,0 +1,3 @@
+Unmarked four-colour patterns 6
+Three links, path and single-edge options 721754 36960
+Final inputs by leaves and missed ordered choices Counter({(1, 0): 2816, (2, 0): 1752, (1, 4): 416})

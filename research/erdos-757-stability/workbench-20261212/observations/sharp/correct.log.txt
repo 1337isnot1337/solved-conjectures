@@ -1,0 +1,4 @@
+Three-ten label assignments 74838
+Parts Counter({'Z': 48, 'X': 16, 'Y': 16, 'S': 1}) Two spokes Counter({0: 68743, 1: 184}) Forks Counter({1: 43, 2: 16})
+Three-spoke tests by order Counter({34: 103397226, 22: 386827, 15: 96428})
+Input order and triples missing a minimum transversal Counter({(34, 0): 800, (15, 2): 44, (22, 0): 32, (15, 0): 28})

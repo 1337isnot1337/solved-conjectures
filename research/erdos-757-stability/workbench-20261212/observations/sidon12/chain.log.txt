@@ -1,0 +1,6 @@
+0 10 7 4 7 5 5 2 5 3 2 1 critical True twin False lin True pair cost 4
+1 22 17 9 7 5 5 1 5 3 2 1 critical True twin False lin True pair cost 10
+2 34 27 14 7 5 5 0 5 3 2 1 critical True twin False lin True pair cost 15
+3 46 37 19 7 5 5 -1 5 3 2 1 critical True twin False lin True pair cost 20
+4 58 47 24 7 5 5 -2 5 3 2 1 critical True twin False lin True pair cost 25
+5 70 57 29 7 5 5 -3 5 3 2 1 critical True twin False lin True pair cost 30
