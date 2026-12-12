@@ -402,6 +402,10 @@ jobs:
           python3 results/chern-fu-lin-joint-eulerian/joint-certificate.py
           python results/gilmore-crossing-nesting/verify.py
           python results/chow-conjecture/verify.py
+      - name: Check the Gyires partition, conditional covariance and Gaussian identities
+        run: |
+          python3 results/gyires-rank-two/moment/check.py
+          python3 results/gyires-rank-two/moment/check_counts.py
       - name: Verify the book-root and circulant classifications
         run: |
           python3 docs/research-results/rather-book-domination-roots/check.py

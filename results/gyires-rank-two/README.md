@@ -1,8 +1,13 @@
-# Gyires's permanent inequality in rank two
+# Gyires's inequality in rank two and under a moment bound
 
 **Lean status:** none
 
-**Partial result on Minc's Conjecture 20.** For every order and every real nonnegative doubly stochastic matrix $A$ of rank at most two, put $d_n=n!/n^n$ and let $J$ have all entries $1/n$. Then
+**Two partial theorems for Minc's Conjecture 20.** Let $A$ be a real nonnegative doubly stochastic matrix of order $n$, $d_n=n!/n^n$ and $J$ the matrix with all entries $1/n$. Each of the following hypotheses suffices.
+
+- The [rank-two proof](#proof-in-orders-at-least-16) applies when the ordinary matrix rank is at most two.
+- The [moment theorem](moment/small-entries.md) applies when $`\sum_{ij} A_{ij}^3\le a\sum_{ij} A_{ij}^2`$ for an absolute $a\gt0$. In particular, it suffices that every entry is at most $a$. This includes the normalized biadjacency matrix of every simple regular bipartite graph of sufficiently large degree. The proof supplies no numerical threshold.
+
+Under either hypothesis we have
 
 ```math
 \mathop{\mathrm{per}}(A)^2\ \ge\ d_n\,\mathop{\mathrm{per}}(AA^T),
@@ -16,9 +21,15 @@ with equality exactly at $J$. The same statement holds with $A$ replaced by its 
 +2\mathop{\mathrm{per}}(A^2)\right)
 ```
 
-with the same equality case. This is [Gyires's original inequality](https://users.monash.edu.au/~iwanless/papers/permsurveyLAA.pdf) in rank at most two. The unrestricted question remains open.
+with the same equality case. This is [Gyires's original inequality](https://users.monash.edu.au/~iwanless/papers/permsurveyLAA.pdf) on the stated classes. The unrestricted question remains open.
 
-[Dev D. Goyal](https://raw.githubusercontent.com/dvgyl/math-and-theory/8f1442ce2683f482365437b1ab0910f1e9a2a0d9/papers/mathematics/gyires/paper.tex) proved the stronger contraction $`\mathop{\mathrm{per}}(AA^T)\le\mathop{\mathrm{per}}(A)`$ in rank two through order 15 and in several all-order classes. We use his finite-order theorem, including its strict squared inequality off $J$. **The contribution here is the squared inequality for every remaining order** $`n\ge16`$, allowing arbitrarily many distinct rows and columns. We leave the all-order unsquared contraction open.
+## Moment theorem and determinant comparison
+
+The [new argument](moment/small-entries.md) compares the two sides in logarithms. A [bound for the entropy of prescribed counts](moment/counts.md) gives a [lower estimate for the original permanent](moment/lower.md). A [Gaussian integral](moment/upper.md) controls the Gram permanent. The [bounded-norm comparison](moment/bounded.md) also applies to matrices with large entries when the sum of squares is bounded. It gives a comparison up to constants in that range. See the [sources and checks](moment/AUDIT.md). These are written results without independent mathematical review or Lean verification.
+
+## Rank-two case
+
+[Dev D. Goyal](https://raw.githubusercontent.com/dvgyl/math-and-theory/8f1442ce2683f482365437b1ab0910f1e9a2a0d9/papers/mathematics/gyires/paper.tex) proved the stronger contraction $`\mathop{\mathrm{per}}(AA^T)\le\mathop{\mathrm{per}}(A)`$ in rank two through order 15 and in several all-order classes. We use his finite-order theorem, including its strict squared inequality off $J$. **The rank-two contribution is the squared inequality for every remaining order** $`n\ge16`$, allowing arbitrarily many distinct rows and columns. We leave the all-order unsquared contraction open.
 
 This is a written proof with [exact arithmetic checks](constants.py). See the [source and verification record](audit.md) and [issue 56](https://github.com/1337isnot1337/solved-conjectures/issues/56). The new argument has no independent mathematical review. The [research version](https://github.com/1337isnot1337/solved-conjectures/tree/d3b5a6f6f3058a288796c55f69872a8cebd8c1e4/research/minc/gyires-entropy) records the initial proof.
 
@@ -110,4 +121,4 @@ The left side increases, as its square is $`(1+w)(1+w^2)/(4(1-w))`$. The check a
 
 ## Citation
 
-If you use this argument, please credit Gyires for the problem and Goyal for the earlier cases. Cite [Cinna Davis’s site](https://itsdavis.com/) and the [rank-two proof](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/gyires-rank-two), with the [source record](audit.md) for the specific inputs you use. Where author context helps, link to Cinna Davis on [GitHub](https://github.com/1337isnot1337) or [X](https://x.com/1337isnot1337).
+If you use these results, please credit Gyires for the problem and Goyal for the earlier rank-two cases. Cite [Cinna Davis’s site](https://itsdavis.com/) and the specific argument you use, such as the [moment theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gyires-rank-two/moment/small-entries.md) or the [rank-two proof](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/gyires-rank-two), with the relevant [rank-two](audit.md) or [moment](moment/AUDIT.md) source record. Where author context helps, link to Cinna Davis on [GitHub](https://github.com/1337isnot1337) or [X](https://x.com/1337isnot1337).
