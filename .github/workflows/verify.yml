@@ -771,6 +771,14 @@ jobs:
         run: python3 -I -B results/sylver-coinage-16/check_layers.py
       - name: Check inverse power maps and disk covers
         run: python3 -I -B results/erdos-509-disk-covering/check_power_maps.py
+      - name: Check Green 12 spectral estimates and cyclic counts
+        run: python3 -I -O -B results/green-12-abelian-mobius-ladder/verify.py
+      - name: Check Green 12 rooted estimates and weight comparisons
+        run: python3 -I -O -B results/green-12-abelian-mobius-ladder/check_moment.py
+      - name: Check Green 12 quarter-density certificates and sparse examples
+        run: |
+          python3 -I -O -B results/green-12-abelian-mobius-ladder/check_quarter.py
+          python3 -I -O -B results/green-12-abelian-mobius-ladder/check_variance.py
       - name: Check the minimum-overlap window and prefix estimates
         run: python3 -I -O -B results/erdos-36-minimum-overlap/verify.py
       - name: Verify the planar path-pairability bounds and half-integral routing
