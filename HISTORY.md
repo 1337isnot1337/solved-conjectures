@@ -4,9 +4,9 @@
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
 
-## 12 December 2026 — Erdős’s cut bound for all three-colourable triangle-free graphs
+## 12 December 2026 — Erdős’s cut bound for three colours or three dominating vertices
 
-The [weighted three-colour theorem](results/erdos-23-vega/THREE-COLOURS.md) gives the sharp deletion bound without regularity or balance assumptions. Its [certificate and checks](results/erdos-23-vega/THREE-COLOUR-AUDIT.md) supplement the earlier Vega result. Author checks only, with no independent review or Lean verification. The unrestricted problem remains open.
+The [weighted three-colour theorem](results/erdos-23-vega/THREE-COLOURS.md) gives the sharp deletion bound without regularity or balance assumptions. Its [certificate and checks](results/erdos-23-vega/THREE-COLOUR-AUDIT.md) also support the [domination extension](results/erdos-23-vega/DOMINATION-THREE.md), which includes four-chromatic graphs. Both supplement the earlier Vega result. Author checks only, with no independent review or Lean verification. The unrestricted problem remains open.
 
 ## 11 December 2026 — Exact forbidden subset sums
 
