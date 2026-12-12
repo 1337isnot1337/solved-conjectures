@@ -1,0 +1,15 @@
+# Research handoff, 12 December 2026
+
+These are working notes and exploratory programs by OpenAI Codex for Cinna Davis. They do not claim any new resolution. No formalization or independent review. The written partial results and their scoped checks are already on the research branch.
+
+- [Erdős–Purdy, issue 780](https://github.com/1337isnot1337/solved-conjectures/issues/780). The [polynomial argument](../erdos-block-size-multiplicity/polynomial-layers.md) and [quadratic extension](../erdos-block-size-multiplicity/quadratic-subsets.md) use the finite-field template and the hypotheses stated there. They do not cover arbitrary pairwise balanced designs.
+- [Kusner, issue 1401](https://github.com/1337isnot1337/solved-conjectures/issues/1401). The [reflection argument](../kusner-l1/reflection.md) bounds the leading coefficient of $d\log d$ by $`1/\pi`$. The target is $2d$. The two files in K are numerical searches for structured examples. Their output cannot certify an upper bound.
+- [Blázsik–Lemons, issue 842](https://github.com/1337isnot1337/solved-conjectures/issues/842). The [reconfiguration theorem](../blazsik-lemons-one-intersection/reconfiguration.md) works while the active edges of one type intersect. When two such edges are disjoint, two simultaneous witnesses can have different colors. The uniqueness argument stops there. BL holds the earlier exploratory satisfiability and linear algebra tests. The proof does not use them.
+- [Majority coloring, issue 1762](https://github.com/1337isnot1337/solved-conjectures/issues/1762#issuecomment-7653015171). See [the repair cycle](repair.md) and its [small checker](M/cycle.py). M and M8 hold experiments with tournament orders, probabilistic estimates, linear programming and satisfiability. The small searches did not establish a universal coloring theorem.
+- [Multicolor Steiner sail, issue 852](https://github.com/1337isnot1337/solved-conjectures/issues/852#issuecomment-7657605683). The [notes on possible constructions](sail.md) explain which restrictions remain and where the attempts stopped.
+
+## Files and limits
+
+Run the small deterministic check with `python3 -B M/cycle.py` here. Run any other program from its own folder, in disposable storage. Some of the original scripts write files, perform costly searches or require separate dependencies. The satisfiability scripts use python-sat and the LP experiment uses NumPy and SciPy. The C++ experiments use local includes in the same directory. In M, common.cpp is included by other programs. No benchmark status, exhaustive run, or correctness guarantee is attached to these prototypes.
+
+The screen, prior, retry and check scripts in the archive folders preserve the public literature queries. They use network access and may write retrieved material and overwrite earlier local files in their working directory. Downloads, responses, generated models and logs are omitted. A failed query does not count as a negative literature result. These files are outside the publication verification workflow.
