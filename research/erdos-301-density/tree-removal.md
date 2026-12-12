@@ -60,14 +60,20 @@ For a leaf $`i`$, let $`u_i`$ be the product of primes whose mark omits just $`i
  Y_0=\sum_{i\ne0}Y_i,\qquad Y_i=c_i u_i P_i .
 ```
 
-At an internal vertex $`v`$ let $`T_v=Y_0/P_v`$. Each incident direction $`d`$ leads to a set $`A(v,d)`$ of leaves. Its number is
+At an internal vertex $`v`$ each incident direction $`d`$ leads to a set $`A(v,d)`$ of leaves. Its number is
 
 ```math
  F_{v,d}=\frac1{P_v}\left|\sum_{i\in A(v,d)}\epsilon_iY_i\right|,
  \qquad \epsilon_0=-1,\quad \epsilon_i=1\ \ (i\ne0).
 ```
 
-The number toward leaf 0 is $`T_v`$, the sum of the other two. All three are between $`\eta T_v`$ and $`T_v`$, since $`Y_i/Y_0=n_0/n_i\ge\eta`$ and either side of a split gives the same absolute sum.
+Define $`T_v`$ to be the number toward leaf 0. It is the sum of the other two numbers, since the signed total is zero. For each direction we can use its side **without** leaf 0 to evaluate the absolute sum. That side contains at least one positive term, each at least $`\eta Y_0`$ by $`Y_i/Y_0=n_0/n_i`$. Thus
+
+```math
+ \eta Y_0/P_v \le F_{v,d}\le T_v\le Y_0/P_v.
+```
+
+In particular every $`F_{v,d}`$ lies between $`\eta T_v`$ and $`T_v`$. The last inequality in the display can be strict when the direction toward leaf 0 includes other leaves.
 
 These are integers. Indeed the denominator of $`P_i/P_v`$ uses only internal edges on the path from $`v`$ to $`i`$. Using the two complementary sides for the same absolute sum gives coprime possible denominators. At a leaf direction we have $`F_{v,d}=c_i u_i`$. On an internal edge $`e=vw`$ with $`v`$ on side $`A`$ and $`w`$ on side $`D`$ the two numbers are
 

@@ -65,6 +65,8 @@ def check_tuple(ns, cutoff):
             flow[d] = value
         up, left, right = vertex
         assert flow[up] == flow[left] + flow[right]
+        assert min(flow[d] for d in vertex) * away * max(ns) >= -y[0] * min(ns)
+        assert (flow[up] * away < -y[0]) == (len(up) > 1)
     h = {}
     for d, value in flow.items():
         if len(d) == 1:
