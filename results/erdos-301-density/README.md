@@ -35,6 +35,16 @@ The proof constructs distinct-denominator identities for which the individual de
 
 [Second moment](ordinary/second-moment.md) · [Sources and checks](ordinary/README.md) · [Finite checks](ordinary/check_marginals.py)
 
+## Which crossing splits permit removal?
+
+The [common-position theorem](crossing/) allows crossing marks of prime powers at every length. It applies when all large-prime marks containing at least two positions and omitting at least two share a position. That position can depend on the identity.
+
+For a reciprocal equal to a sum of three others, draw an edge whenever a prime power with prime above a fixed cutoff divides exactly the two indicated denominators. The [four-position theorem](four/) gives a sharp threshold. With at most three distinct edges, deleting an arbitrarily small proportion of the integers meets all such identities having a split above a sufficiently large second cutoff. For every fixed graph with at least four edges, disjoint identities of exactly that graph, with every split above the second cutoff, can cover all but $o(N)$ integers. The ordinary density exists for the union of the compatible, common-position and at-most-three-edge restrictions.
+
+The [transfer theorem](transfer/) gives ordinary limits for prime-fiber and fractional variants. Its [sampling argument](transfer/sampling.md) also underlies the packing proof. Passing from distributions on admissible sets to one simultaneous integral choice across all fibers is still open.
+
+[Removal](four/removal.md) · [Packing](four/packing.md) · [Second moments for sparse graphs](four/moments.md) · [Matching](four/matching.md)
+
 ## Scope
 
 These are partial theorems on the estimate requested by [Erdős and Graham, p. 37](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf#page=33), listed as [Erdős problem 301](https://www.erdosproblems.com/301). The exact numerical value and convergence at every sufficiently large scale remain open here. Previous work includes a claim beating one half and several numerical upper bounds. The proofs here are independent of those estimates.
