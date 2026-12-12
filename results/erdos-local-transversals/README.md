@@ -20,4 +20,4 @@ Suppose no $`T`$ points meet every member. Each time we specify up to $`T`$ poin
 
 Neither the proposed coefficient $`3/4`$ for seven sets nor convergence for each fixed sample size in [Erdős 644](https://www.erdosproblems.com/644) follows. The full extremal function is also outside these conclusions. See the [earlier restricted models](../../docs/research-results/erdos-fon-der-flaass-kostochka-tuza/README.md) and [tracking issue 786](https://github.com/1337isnot1337/solved-conjectures/issues/786).
 
-**Verification.** Both are written proofs with author review and finite cross-checks. No independent mathematical review, external refereeing or Lean verification has been performed.
+**Lean status:** none. Both are written proofs with author review and finite cross-checks. Neither has independent mathematical review or external refereeing.
