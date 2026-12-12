@@ -1,0 +1,66 @@
+# Rank-one short perpendiculars on the principal binary slice
+
+Use the even-degree finite-split quaternion model of a Salem extension $E/F$ with bounded Salem number $\lambda\le B$. Write $d=[F:\mathbb Q]$, $`D=|\mathop{\mathrm{disc}}F|`$, $R=N_F\mathfrak d_{E/F}$, and $L=\log\beta_0$ for the length of the primitive pure translation. Here $N_F$ on an ideal means absolute norm. Assume $4^d>R$, so that distinct lifted axes are ultraparallel. In the principal binary slice let $N_1(H)$ count ordered perpendiculars with $\cosh\Delta\le H$ and parallel transported tangent lines, with the usual weight $1/|\Gamma_A\cap\Gamma_{A'}|$. Both endpoints range over the entire principal binary slice, with all proper quaternion classes, and the two projected geodesics may agree. Put $m_H=\sum_j1/w_j$ for the quaternion genus mass. For $H\ge1$ and each fixed $\epsilon>0$,
+```math
+ \frac{N_1(H)}{m_H}\ \le
+ \ (8\pi^2)^d D^{-3/2} H^{3+\epsilon}\sinh^2 L\,
+                      \exp(o_{B,\epsilon}(d)).                         \tag{RI1}
+```
+Here and below the subexponential factor is uniform in $H$. The estimate uses the maximal binary order $O_E$ with no condition on generators over $O_F$. It applies along bounded-measure sequences as $d\to\infty$. [Geometric conventions CP1–CP6](common-perpendiculars-and-normal-directions.md). [Arithmetic setup and separation AX1–AX4](integral-norm-plane-projections-and-explicit-collars.md).
+
+## Integral binary projections and their multiplicities
+
+Fix a lifted target axis from record $j$, with its lattice in the coordinates $O_E\oplus M_j$. Orthogonal projection to each summand is integral. Any incoming lift from the principal slice is the image plane of an integral norm-isometric embedding
+```math
+ f=(C,U):O_E\longrightarrow O_E\oplus M_j.
+```
+Indeed rational transport of the source finite coset preserves its norm lattice. A lifted plane determines its geometric axis, and the component and the geometric axis determine the source record up to reversal by JP3–JP4. Thus counting the possible embeddings covers all incoming lift planes without an additional sum over source labels. An embedding counted on the right need not extend to an element of the marked group. [Joint axes and their stabilizers](joint-binary-quaternion-packet.md#2-joint-axes-on-the-actual-compact-quotient).
+
+Write $C(x)=ax+b\bar x$ with $a,b\in E$. Integrality gives $a,b\in\mathfrak D_{E/F}^{-1}$ by the local quadratic integral bases in AX2. Put $w=\det_F C=N_{E/F}(a)-N_{E/F}(b)$. Because $C$ is an endomorphism of the same projective $O_F$-lattice $O_E$, its determinant preserves the determinant ideal, so $w\in O_F$. At the compact places $C$ is a contraction, hence $|w_\sigma|\le1$.
+
+The adjoints in $`U^*U=1-C^*C`$ refer to the norm-polar forms. At the primary place the two eigenvalues of $`C^*C`$ are $h^2$ and $\cos^2\phi$ with $h=\cosh\Delta>1$. Here $\phi$ is the angle between the transported tangent lines. Positivity of the quaternion form gives $`\ker U=\ker(1-C^*C)`$. Thus the required case is exactly rank one. Then $w_0=\pm h$, and $1$ is an eigenvalue of $`C^*C`$ over $F$. Using AX3 and its signed determinant gives the identities in $F$
+```math
+ N_{E/F}(a)=\frac{(1+w)^2}{4},\qquad
+ N_{E/F}(b)=\frac{(1-w)^2}{4}.                                        \tag{RI2}
+```
+In particular both coefficients are nonzero. For each fixed signed $w$, the integral $E$-ideals $a\mathfrak D_{E/F}$ and $b\mathfrak D_{E/F}$ have prescribed ideal norms
+```math
+ \mathfrak n_\pm=\left(\frac{(1\pm w)^2}{4}\right)\mathfrak d_{E/F},
+ \qquad N_F\mathfrak n_\pm\le R(1+h)^2/4.                              \tag{RI3}
+```
+The bound multiplies the compact factors $|(1\pm w_\sigma)/2|\le1$. For a prescribed relative ideal norm $\mathfrak n$ there are at most $\tau_F(\mathfrak n)$ integral $E$-ideals: above a split prime of exponent $e$ there are $e+1$ choices, and above each other prime at most one. Here $\tau_F$ counts ideal divisors.
+
+With each pair of ideals and both element norms fixed, any two choices for the respective generators differ by norm-one units, each in $`\{\pm\beta^k:k\in\mathbb Z\}`$. The two pure translations act on $C$ by $C(x)\mapsto\beta^m C(\beta^nx)$. They change the exponents of $(a,b)$ by $(m+n,m-n)$, a subgroup of index two in $\mathbb Z^2$. Allowing four sign choices proves that the number of relevant $C$-orbits over $w$ is at most
+```math
+                    8\tau_F(\mathfrak n_+)\tau_F(\mathfrak n_-).       \tag{RI4}
+```
+Choose a representative for each orbit that occurs in any of the target lattices. Left translation acts trivially on the quaternion summand and right translation preserves the binary domain. Consequently a representative can be imposed in every target where its orbit occurs.
+
+## One quaternion vector determines a rank-one lift
+
+For a fixed representative $C$, the common kernel of $U$ and $`1-C^*C`$ is the same rational line in all occurrences. At the primary place it is generated by a unit spacelike tangent $t$ at the source foot. On the branch containing $1_E$, the spacelike vectors have the form $x(u)=\cosh(u)t+\sinh(u)y$, with $y$ a unit timelike vector orthogonal to $t$. The units $\beta^k$ form a lattice of step $L$ in this coordinate. Of two consecutive units bracketing zero, both with $|u|\le L$, at least one is outside the kernel. Choose one such unit $x_C$ using $C$ alone. The norms of its quaternion image in all target lattices must then equal the same totally positive integral element
+```math
+ \nu_C=1-N_{E/F}(C x_C),\qquad
+ 0\lt N_{F/\mathbb Q}\nu_C\le(h^2-1)\sinh^2 L.                           \tag{RI5}
+```
+Indeed, at the primary place the squared norm is $(h^2-1)\sinh^2u$, since $Ut=0$ and $`\|Uy\|^2=h^2-1`$. At a compact place projection has squared norm at most the unit norm of $x_C$. Given $C$, the single vector $U x_C$ determines $U$ over $F$ because the kernel and $x_C$ span its binary domain. Thus in any target $j$ there are at most $r_j(\nu_C)$ embeddings with that representative, where $r_j(\nu)$ counts individual vectors of norm $\nu$ in $M_j$. [Projection of spacelike units](geometric-collars-on-the-principal-binary-packet.md#projecting-spacelike-units-onto-the-other-quaternion-lattice).
+
+## Weighted counting and the discriminant exponent
+
+For fixed target $A$ of class $j$, quotient incoming lifts first by the pure translations of $A$. The common stabilizer of distinct ultraparallel lifts meets those translations trivially by uniqueness of the perpendicular foot. The pure translations are normal of index $\rho_j w_j$ in the target stabilizer, where $`\rho_j\in\{1,2\}`$ is its reversal factor. Orbit–stabilizer gives exactly the number of pure-translation orbits divided by $\rho_j w_j$ for the weighted incoming count. Every such orbit admits one of the normalized embeddings just counted. Passing from embeddings to planes may identify embeddings and suffices for the upper bound. Quaternion conjugation under reversal preserves $r_j(\nu)$, so the sum of $r_j(\nu)/(\rho_j w_j)$ over all geometric targets is half the sum of $r_j(\nu)/w_j$ over all proper quaternion labels by JP4. Hence
+```math
+ \frac{N_1(H)}{m_H}
+ \le\frac12\sum_{[C]:\,|w_0|\le H}\mathbb E_{\rm gen}r_j(\nu_C),
+ \qquad
+ \mathbb E_{\rm gen}r_j(\nu)=
+ \frac{(4\pi^2)^d}{D^{3/2}\zeta_F(2)}\sigma_1((\nu)).                 \tag{RI6}
+```
+The second formula is the one-vector genus mean IS9 with content ideal $O_F$; its representation numbers include both signs. [Exact one-vector mean IS9](first-perpendicular-return-in-the-icosian-model.md#rank-one-pairs-and-the-contribution-with-no-saving). [Full reversal weight MG2](counting-marked-salem-geodesics.md#exact-count-and-total-length).
+
+Two distinct signed determinants obey $|w_0-w'_0|\ge2^{1-d}$ by the norm of their difference and the compact bounds. There are at most $1+2^dH$ such determinants. For each fixed $\delta>0$, uniformly in integral ideals $\mathfrak n$,
+```math
+ \tau_F(\mathfrak n)\le (N_F\mathfrak n)^\delta\exp(o_{B,\delta}(d)).
+```
+Indeed primes of norm above $2^{1/\delta}$ satisfy $e+1\le(N_F\mathfrak p)^{\delta e}$. For the others the ratio is bounded by a constant depending only on $\delta$ per prime, and their number is $o_B(d)$ by LF's fixed-small-prime estimate. Also $R=\exp(o_B(d))$ and $\sinh L\le\sinh\log B$. Bound $\sigma_1((\nu_C))\le(N_F(\nu_C))\tau_F((\nu_C))$ by RI5. Taking $\delta$ with $6\delta\le\epsilon$ in RI3–RI6 proves RI1. [Sparse small primes and Euler factors](relative-lvalue-damping.md). [Relative discriminant bound AX1](integral-norm-plane-projections-and-explicit-collars.md).
+
+For $0<\eta<1/2$, take $H=D^{1/2-\eta}$. Choose $\epsilon>0$ so that $(1/2-\eta)\epsilon<3\eta$. Then $(N_1(H)/m_H)^{1/d}\to0$ on any bounded-measure sequence for which $D^{1/d}\to\infty$. Any axis incident to such a perpendicular contributes weight at least $2/(\rho_jw_j)$ to the ordered count, including for distinct records, by the antipodal rotation argument at either endpoint in CP5. Thus the discarded auxiliary probability has vanishing $`d`$th root. This conclusion addresses only perpendiculars with parallel transported tangent lines. [Antipodal weight CP5](common-perpendiculars-and-normal-directions.md#from-a-perpendicular-count-to-a-retained-mass).
