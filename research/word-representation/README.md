@@ -7,6 +7,7 @@ A word represents a finite simple graph when its alphabet is the vertex set and 
 **Question.** For all orders $`n\ge4`$, is $`R(G)\le\lfloor n/2\rfloor`$?
 
 - [Two ways of joining triangles](rate.md) gives $`\lfloor(41n+29)/74\rfloor`$ copies for $`n\ge3`$, decreasing the linear coefficient from $`5/9`$. The [matching construction](triangles.md) and its [direct checks](check_triangles.py) handle simultaneous shortenings.
+- [Independent sets with intersecting neighborhoods](independent.md) gives $`R(G)\le |N(X)|+1+r`$ when each pair in an independent set $`X`$ has a common neighbor and the remaining vertices outside $`X\cup N(X)`$ have a tour of cost $`r`$. [Direct checks](check_independent.py) include examples with directed paths between members of $`X`$.
 - [Two shortened visits](pairs.md) gives $`\lfloor(5n-1)/9\rfloor`$ copies for $`n\ge10`$. It separates the two orders needed at a common neighbor. [Direct checks](check_pairs.py) exercise both schedules.
 - [Cutting chains and shortening visits](half.md) gives $`\lfloor(5n+2)/9\rfloor`$ copies at every order $`n\ge4`$. It proves the half-order conjecture for assignment cost $`q\ge\lceil n/2\rceil`$ and gives an additional width criterion. [Direct checks](check_half.py) test the shortened words.
 - [Joining many cycles in two orders](blocks.md) gives $`\lfloor(5n+5)/9\rfloor`$ copies at every order $`n\ge3`$. It uses both the count construction and the assignment estimate below.
