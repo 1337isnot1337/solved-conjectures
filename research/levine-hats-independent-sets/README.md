@@ -2,6 +2,8 @@
 
 [Research issue #1452](https://github.com/1337isnot1337/solved-conjectures/issues/1452) · [Scope and literature](SOURCES.md) · [Finite checks](verify.py)
 
+Separate bounds cover [limited observations and short stacks](observations.md) and [positive clause certificates](monotone-certificates.md). The [graph sampling conjectures](../afkk-random-induced-subgraphs/README.md) have a separate counterexample.
+
 **Partial theorem, 11 December 2026.** The [Levine conjecture](https://arxiv.org/pdf/2208.06858v2#page=1) asks whether the probability that all players pick black hats tends to zero. Here is a proof for a class of strategies in which each player uses the sum of labels on the other stacks. The group, the labels and the decoders may all change as the number of players grows.
 
 ## Statement
@@ -193,4 +195,4 @@ If $`P`$ were bounded below by a positive constant along a sequence with $`t\to\
 
 ## Limits
 
-The argument controls only decoders that see a common group sum and meet the label assumptions. In particular the first-black-position construction with a geometric label law can fail the upper density condition as the group grows. General strategies can use all visible stacks. The unrestricted conjecture and the independent sampling question in the same paper remain open in this work. The proof has been checked here by hand, with finite tests of the identities. No independent review or Lean verification is claimed.
+The argument controls only decoders that see a common group sum and meet the label assumptions. In particular the first-black-position construction with a geometric label law can fail the upper density condition as the group grows. General strategies can use all visible stacks. The unrestricted hat conjecture remains open in this work. The proof has been checked here by hand, with finite tests of the identities. No independent review or Lean verification is claimed.

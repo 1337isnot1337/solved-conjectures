@@ -1,6 +1,6 @@
 # Target and prior work
 
-The exact target in [#1452](https://github.com/1337isnot1337/solved-conjectures/issues/1452) is the vanishing of unrestricted success probabilities in the many-player game. A second target is the independent sampling gap in the same paper. The [current result](README.md) proves vanishing for one class of decoders. Neither full target is claimed.
+The exact target in [#1452](https://github.com/1337isnot1337/solved-conjectures/issues/1452) is the vanishing of unrestricted success probabilities in the many-player game. A second target is the independent sampling gap in the same paper. The [group-sum result](README.md) and [observation bounds](observations.md) prove vanishing under restrictions. The [graph counterexample](../afkk-random-induced-subgraphs/README.md) concerns the second target.
 
 ## Primary sources and distinctions
 
@@ -15,3 +15,9 @@ The exact target in [#1452](https://github.com/1337isnot1337/solved-conjectures/
 Compared both repository catalogues and texts at 2f6d08539 and a80377872, issue and PR searches, current mail and active reservations. Search terms included the arXiv and DOI identifiers, Levine, AFKK and the authors' surnames, stacks and hats, modular and group-sum strategies, Hamming powers of Kneser graphs, independent sets and random induced subgraphs.
 
 The search included the [project venue list](../../docs/prior-art-venues.md), author pages, arXiv, Semantic Scholar's journal citation list, Crossref, DataCite including Valency, Hexagon, Palomar, personal proof repositories, Omega, Principia, the Lee Marshall release and tree listings, formal-conjectures, open-math-agents, the graph-theory-AI repositories, other listed result indexes, prize submissions, forums and web queries. OpenAlex forward citation search returned a rate limit. The [2026 dense-graph hitting paper](https://academ.us/article/2608.18963/) was screened by its public description after a direct PDF request failed. No earlier proof of the stated group-sum upper bounds was identified in this bounded search. Priority remains unverified.
+
+## Observation bounds, 12 December 2026
+
+The [issue claim](https://github.com/1337isnot1337/solved-conjectures/issues/1452#issuecomment-7647293933) records a renewed search on the unrestricted many-player game. The review of primary statements, the [venue list](../../docs/prior-art-venues.md), available citation lists and both branches used the identifiers above, including searches for limited communication, summaries, entropy and first-black strategies. The journal citation list on Semantic Scholar was accessible, while OpenAlex citation queries were rate-limited. I found no earlier resolution of Conjecture 1.1 or proof of the particular [observation bounds](observations.md) in this bounded search. This is not a priority determination.
+
+The argument uses the two-player conditional expectation identity for arbitrary pairs and a variance calculation on the players whose most frequently selected hats are all white. [Exact arithmetic checks](check_observations.py) test the identity, inequalities and first-black formula on finite games. From the repository root run `python3 research/levine-hats-independent-sets/check_observations.py`. These are supplementary checks of a written argument. No independent review or formal verification is claimed.
