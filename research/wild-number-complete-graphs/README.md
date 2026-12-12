@@ -59,4 +59,6 @@ The [seven-point argument](order-37/) proves the sharp value 25 at orders 37 and
 
 The [subdivision argument](subdivision/) proves the sharp values 13 at 19 and 20, 17 at 25 and 26, 21 at 31 and 32, and 30 at 45 and 46. For the odd orders, the uniform success proportions are greater than 1 in 2,000, 1 in 400, 1 in 130 and 1 in 20,000 respectively. The [record](subdivision/audit.md) describes the sources, scope and exact checks.
 
-The cases above, [Theorem 3.23 of the paper](https://arxiv.org/html/2610.22142v1#S3) and [Boruszewski's results](https://github.com/NOELOO6/wild-number/tree/94729409d8ef452d4998e4e6e83ae3c95839bf37#results-by-graph-size) cover every order except 15, 21, 22, 27, 28, 33, 34, 39 and 40. In particular the formula holds at every order from 41 on. These are partial results on one conjecture.
+The [order-39 proof](order-39/) gives the sharp value 26 at orders 39 and 40. On a passing nine-point frame it compares the [energy required for every subdivision to fail](order-39/frames.md) with an [upper bound from marking one or two exterior triples](order-39/marks.md). The [audit](order-39/audit.md) records the check over all 385 rooted cycle types.
+
+The cases above, [Theorem 3.23 of the paper](https://arxiv.org/html/2610.22142v1#S3) and [Boruszewski's results](https://github.com/NOELOO6/wild-number/tree/94729409d8ef452d4998e4e6e83ae3c95839bf37#results-by-graph-size) cover every order except 15, 21, 22, 27, 28, 33 and 34. In particular the formula holds at every order from 35 on. These are partial results on one conjecture.
