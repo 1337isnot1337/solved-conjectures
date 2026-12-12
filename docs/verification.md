@@ -1315,12 +1315,22 @@ Run `python3 results/circular-index-complete-minus-edge/verify.py` with assertio
 
 Run `python3 results/circular-index-complete-minus-edges/verify.py` and `python3 results/circular-index-complete-minus-edges/verify_seq.py` with assertions enabled. The first standard-library script checks the 32 explicit `(p,q)`-edge-colourings of `K_n-F` in `colourings.json` from the definition and prints the matching lower bound `N/m`. The second searches exhaustively for perfect sequencings of `K_5-e`, `K_7-e`, `K_9-e`, `K_7-P_3` and `K_7-2K_2` and checks Lemmas A2 to A4 and the class counts of A5 on those of `K_5-e`; it takes about 25 seconds. The optional `verify_sat.py` and `drat/mkproof.py` need `python-sat` and are not run by CI, nor are the referee scripts in `review/`. The [written proof](../results/circular-index-complete-minus-edges/PROOF.md) of Theorem A covers every odd `n >= 7`; the exact values for small `n` also rest on exhaustive searches and SAT runs. No Lean verification is included.
 
-## Wild number of complete graphs at orders 43 and 44
+## Wild number of complete graphs at orders 37 and 38
 
-Use Python 3.12 or newer, Git, tar and a C++20 compiler with the undefined-behaviour sanitizer. From the repository root with a fresh directory for the cited dependency, run
+Use Python 3.12+, Git, tar and a C++20 compiler with 128-bit integers and the undefined-behaviour sanitizer. The three wild-number checks below can use the same clone of the external counting dependency.
 
 ```sh
 git clone --no-checkout https://github.com/NOELOO6/wild-number.git wild-number
+python3 results/wild-number-complete-graphs/order-37/verify_37.py wild-number
+```
+
+The [checker](../results/wild-number-complete-graphs/order-37/verify_37.py) uses only the pinned dependency revision `94729409d8ef452d4998e4e6e83ae3c95839bf37`. It checks 297 cycle types and 152,024 parameter boxes across all 445 rooted-triple counts. The minimum gap is 948,421,824 units of 10^−12. See the [proof](../results/wild-number-complete-graphs/order-37/) and [audit](../results/wild-number-complete-graphs/order-37/audit.md).
+
+## Wild number of complete graphs at orders 43 and 44
+
+Use the same dependency and build requirements as at order 37. With the clone above, run
+
+```sh
 python3 results/wild-number-complete-graphs/order-43/verify_43.py wild-number
 ```
 
