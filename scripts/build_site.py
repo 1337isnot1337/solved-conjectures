@@ -121,6 +121,7 @@ PARTIAL_CATEGORIES = {
     "frankl-generator-families": "Combinatorics",
     "lonely-runner-two-insertions": "Lonely runners",
     "erdos-gyarfas-abelian-covers": "Graph theory and discrete geometry",
+    "gdn-primitivity": "Nonnegative matrices",
     "hadamard-2396": "Combinatorics",
 }
 SOURCE_TITLES = {
@@ -343,6 +344,7 @@ STATUS_LABEL_SLUGS = {
     "Loneliness on a fixed hyperplane": "loneliness-on-a-hyperplane",
     "Graffiti.pc Conjecture 318": "graffiti-pc-318",
     "Li coefficient sign": "li-coefficient-sign",
+    "Primitivity of generalized doubly nonnegative matrices": "gdn-primitivity",
     "Frankl generating families": "frankl-generator-families",
     "Hadamard order-2396 automorphism obstruction": "hadamard-2396",
     "Hadamard order-2396 partial results": "hadamard-2396",

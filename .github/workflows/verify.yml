@@ -24,6 +24,12 @@ jobs:
           python3 results/erdos-1095-uniform-lcm/bridge.py
       - name: Check Shiu's overlapping harmonic cancellation intervals
         run: python3 results/shiu-harmonic-denominators/check_example.py
+      - name: Verify the index bounds for generalized doubly nonnegative matrices
+        run: |
+          python3 -I -B results/gdn-primitivity/check_walks.py
+          python3 -B results/gdn-primitivity/check_general.py
+          python3 -m pip install python-sat==1.9.dev27
+          python3 -B results/gdn-primitivity/verify_cover.py
       - name: Check Soukup equality relations on four-by-four shores
         run: python3 results/soukup-complementary-graph-product/verify_components.py
       - name: Check all Boolean decoders for three order comparisons

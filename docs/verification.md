@@ -99,6 +99,19 @@ Read the [written proof](../results/erdos-23-vega/PROOF.md) and [independent mat
 
 Read the [written proof](../results/heinig-andrasfai-bipartification/PROOF.md) for the three sector cuts and the six-mass bound. The proof imports the published dense-tail theorem. No finite search is used. The [source and review record](../results/heinig-andrasfai-bipartification/REVIEW.md) identifies the exact assertion and its checks.
 
+## Primitivity of generalized doubly nonnegative matrices
+
+The [general bound](../results/gdn-primitivity/general.md) and [support criterion](../results/gdn-primitivity/walks.md) have written proofs. From the repository root use Python 3.12 and a C++17 compiler available as `g++`.
+
+```sh
+python3 -I -B results/gdn-primitivity/check_walks.py
+python3 -B results/gdn-primitivity/check_general.py
+python3 -m pip install python-sat==1.9.dev27
+python3 -B results/gdn-primitivity/verify_cover.py
+```
+
+The last command is essential for the [computer-assisted upper bounds](../results/gdn-primitivity/finite.md). It recomputes the graph exclusions, generates proposed refutations and checks them by reverse unit propagation. The [review](../results/gdn-primitivity/REVIEW.md) records the scope and the absence of independent review or Lean verification.
+
 ## Soukup’s complementary graph products
 
 Run `python3 results/soukup-complementary-graph-product/verify_components.py` to check the component description on all 65,536 labelled four-by-four bipartite relations. The [review](../results/soukup-complementary-graph-product/REVIEW.md) records the separate mathematical checks for the forcing and order arguments.
