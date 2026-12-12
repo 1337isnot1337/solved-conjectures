@@ -1,20 +1,12 @@
 # History
 
-## 12 December 2026 — Arista–Rivero's uniqueness conjecture
-
-The [renewal equation proof](results/arista-rivero-uniqueness/proof.md) identifies the probability law of the exponential functional without assuming a finite positive moment. It gives a stability estimate for Laplace transforms. The [audit](results/arista-rivero-uniqueness/audit.md) distinguishes the authors' earlier conditional uniqueness result and credits the classical Feynman–Kac identity. Written argument without independent review or Lean verification.
-
-## 12 December 2026 — Rivero's tail-equivalence conjecture
-
-The [nonarithmetic example](results/rivero-tail-equivalence/proof.md) disproves the general limiting ratio even with Brownian noise and a smooth jump density. The [two-sided estimate](results/rivero-tail-equivalence/comparison.md) bounds the ratio for all processes in the stated class. The [audit](results/rivero-tail-equivalence/audit.md) distinguishes the earlier lattice observation from the new argument and records the regular-variation cases that remain valid. Written proofs without independent review of the new arguments or Lean verification.
-
 ## 12 December 2026 — Quotient bounds for plateaued APN maps
 
 [Quotient and stability estimates](results/plateaued-apn-exclude-multiplicities/QUOTIENT.md) give uniform multiplicity bounds under changes to output coordinates. Mihaila–Thornburgh 8.2 remains open.
 
 ## 12 December 2026 — Proofs, counterexamples and partial results
 
-The [December 12 research record](docs/history-2026-12-12.md) links the written arguments and checks. It includes the [fast Johnson–Lindenstrauss embedding](results/fast-johnson-lindenstrauss/), the [triangle-free correspondence packing theorem](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/). The [partial results](CONTENTS.md#partial-results-on-open-problems) retain their open cases.
+The [December 12 research record](docs/history-2026-12-12.md) includes [two results on exponential functionals](docs/history-2026-12-12.md#exponential-functionals), the [fast Johnson–Lindenstrauss embedding](results/fast-johnson-lindenstrauss/), the [triangle-free correspondence packing theorem](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/). The [partial results](CONTENTS.md#partial-results-on-open-problems) retain their open cases.
 
 ## 12 December 2026 — Tree chromatic Ramsey numbers
 
