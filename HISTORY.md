@@ -8,13 +8,17 @@
 
 The [December 12 research record](docs/history-2026-12-12.md) links the written arguments and checks. It includes the [fast Johnson–Lindenstrauss embedding](results/fast-johnson-lindenstrauss/), the [triangle-free correspondence packing theorem](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/). The [partial results](CONTENTS.md#partial-results-on-open-problems) retain their open cases.
 
-## 12 December 2026 — Shifted lonely runner minimizers and strict covers
+## 12 December 2026 — Tree chromatic Ramsey numbers
 
-A [finite recursion](results/shifted-lonely-runner-counterexamples/MINIMIZERS.md) determines the value and minimizing speed tuples for each input size. The [five-speed theorem](results/shifted-lonely-runner-counterexamples/FIVE.md) proves the uniqueness suggested by Blanco, Criado and Santos, excludes further equality cases and classifies the optimal shifts. The [six-speed contact argument](results/shifted-lonely-runner-counterexamples/SIX-PHASES.md) gives every optimal shift for their example of value $2/15$. [Two exact configurations](results/shifted-lonely-runner-counterexamples/ANCHORS.md) extend the partial answer to Zhang’s Question 8.5. The [source record](results/shifted-lonely-runner-counterexamples/SOURCE-CHECK.md) credits the earlier constructions, including nine cases beyond 57 by Callens, Ma and MV2. The new witnesses have exact checks without independent review or Lean. The original verification at 18–57 is unchanged.
+The [uniform bound](results/gyarfas-tree-ramsey/) is linear in the number of edge colors and polynomial in the number of tree edges. The [question of Gyárfás, Riasanovsky and Sherman-Bennett](https://users.renyi.hu/~gyarfas/Cikkek/176_disc_10594.pdf#page=3) asks for linear dependence on both. This is an unranked partial result.
 
 ## 12 December 2026 — Hankel minors of packing counts
 
 The [overlap-one partial results](results/blitvic-kammoun-steingrimsson-overlap-one/) give Stieltjes moments from the first occurrence for all sufficiently long patterns with fixed endpoint gap. They also give quantitative log-convexity, positivity of increasing orders of Hankel minors for late shifts, and Stieltjes tails under an endpoint inequality. The unrestricted question remains open.
+
+## 12 December 2026 — Shifted lonely runner minimizers and strict covers
+
+A [finite recursion](results/shifted-lonely-runner-counterexamples/MINIMIZERS.md) determines the value and minimizing speed tuples for each input size. The [five-speed theorem](results/shifted-lonely-runner-counterexamples/FIVE.md) proves the uniqueness suggested by Blanco, Criado and Santos, excludes further equality cases and classifies the optimal shifts. The [six-speed contact argument](results/shifted-lonely-runner-counterexamples/SIX-PHASES.md) gives every optimal shift for their example of value $2/15$. [Two exact configurations](results/shifted-lonely-runner-counterexamples/ANCHORS.md) extend the partial answer to Zhang’s Question 8.5. The [source record](results/shifted-lonely-runner-counterexamples/SOURCE-CHECK.md) credits the earlier constructions, including nine cases beyond 57 by Callens, Ma and MV2. The new witnesses have exact checks without independent review or Lean. The original verification at 18–57 is unchanged.
 
 ## 12 December 2026 — A uniform gap of four between triangle Ramsey numbers
 
