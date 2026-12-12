@@ -76,7 +76,7 @@ The [limit formula and general upper bounds](../results/erdos-934-line-diameter/
 
 ## Pattern packing and four-cycle partial results
 
-The [packing cutoff construction](../results/blitvic-kammoun-steingrimsson-packing-cutoff/) and [four-cycle regularity obstructions](../results/erdos-85-four-cycle-threshold/) have written proofs and exact checks. No formalization is registered for either package.
+[Packing cutoff](../results/blitvic-kammoun-steingrimsson-packing-cutoff/), [four-cycle rigidity](../results/erdos-85-four-cycle-threshold/), [Eulerian square](research-results/wang-yang-eulerian-square/) and [cube dissection](research-results/erdos-769-cube-dissection/) have written proofs and checks only, without Lean.
 
 ## Book domination roots and monophonic circulants
 

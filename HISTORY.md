@@ -1,5 +1,17 @@
 # History
 
+## 12 December 2026 — A smaller cutoff for cube dissections
+
+A [pair of constructions](docs/research-results/erdos-769-cube-dissection/README.md) gives $c(d)\lt(39/40)d^{d+1}$ in every dimension with $d+1$ prime. A [planar section argument](docs/research-results/erdos-769-cube-dissection/nearest-integer.md) also bounds the number of tiles with opposite side residues. This partial result leaves Erdős’s lower bound open.
+
+## 12 December 2026 — Third-order minors of the Eulerian square
+
+[Wang and Yang’s partial entry](docs/research-results/wang-yang-eulerian-square/README.md) now covers all three-by-three minors of the original square, and every minor after a factorial normalization. The new proofs have author checks and exact arithmetic tests. The all-orders conjecture stays open.
+
+## 12 December 2026 — Rigidity near the binary construction for Erdős 85
+
+The [classification of small extensions](results/erdos-85-four-cycle-threshold/EXTENSIONS.md) forces an even number of added vertices under the stated order and loss bounds. The [incidence argument](results/erdos-85-four-cycle-threshold/RIGIDITY.md) gives quadratic deletion bounds in several models. The [author checks](results/erdos-85-four-cycle-threshold/RIGIDITY-AUDIT.md) cover this unranked partial result. Eventual monotonicity remains open.
+
 ## 12 December 2026 — Quotient bounds for plateaued APN maps
 
 [Quotient and stability estimates](results/plateaued-apn-exclude-multiplicities/QUOTIENT.md) give uniform multiplicity bounds under changes to output coordinates. Mihaila–Thornburgh 8.2 remains open.

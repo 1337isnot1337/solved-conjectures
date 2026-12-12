@@ -626,6 +626,15 @@ jobs:
           python3 results/byrne-tait-odd-sidon/verify.py
           python3 results/blitvic-kammoun-steingrimsson-packing-cutoff/check.py
           python3 results/erdos-85-four-cycle-threshold/check_affine_paths.py
+          python3 results/erdos-85-four-cycle-threshold/check_extensions.py
+      - name: Check the Eulerian square determinant identities
+        run: |
+          python3 docs/research-results/wang-yang-eulerian-square/check_normalized.py
+          python3 docs/research-results/wang-yang-eulerian-square/check_order_three.py
+      - name: Check the cube-dissection cutoff and small placements
+        run: |
+          python3 docs/research-results/erdos-769-cube-dissection/check_two_way.py
+          python3 docs/research-results/erdos-769-cube-dissection/check_nearest_integer.py
       - name: Check edge-distance proofs, intersection arrays and lift constructions
         run: |
           python3 -B results/erdos-934-line-diameter/check.py
