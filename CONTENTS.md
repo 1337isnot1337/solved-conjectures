@@ -147,6 +147,12 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 | --- | --- | --- | --- |
 | [Erdős’s nine-color critical graph conjecture](results/erdos-917-critical-graphs/) | The maximum edge count in an n-vertex 9-critical graph has lower coefficient 2/5, exceeding the predicted 1/3. The construction works for every fixed k ≥ 7. The six-color problem remains separate. | ⬜ Not formalized | [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Sources and checks](results/erdos-917-critical-graphs/REVIEW.md) |
 
+## Dense iterated sumsets
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Chae–Lee’s vanishing exponent conjecture](results/chae-lee-large-order/) | The upper exponent for the number of arbitrary deletions guaranteed to leave a k-fold sumset tends to zero as k grows, uniformly over finite abelian groups. The proof selects a small common set of summands. It leaves the sharp exponent at fixed k open. | ⬜ Not formalized | [Proof](results/chae-lee-large-order/PROOF.md) · [Sources and audit](results/chae-lee-large-order/AUDIT.md) · [Finite checks](results/chae-lee-large-order/check_selection.py) |
+
 ## Forbidden subset sums
 
 | Result | Scope | Lean status | Evidence |
