@@ -644,6 +644,15 @@ Run `python3 results/shiu-harmonic-denominators/check_example.py` to reproduce S
 
 Run `python3 -I -O -B results/erdos-312-unit-fractions/verify.py` to check the lifting of subsums through compression, the count by cofactors, and the mean and variance of the mixture on finite examples. The general bound and the prime reduction use the [written proofs](../results/erdos-312-unit-fractions/).
 
+Run the two additional checks with assertions enabled.
+
+```sh
+python3 -I -B results/erdos-312-unit-fractions/check_heavy.py
+python3 -I -B results/erdos-312-unit-fractions/check_curve_sieve.py
+```
+
+These check exact probability laws, ranks of residue matrices and interpolation examples. The [review record](../results/erdos-312-unit-fractions/REVIEW.md) describes the analytical steps and the limits of these checks.
+
 ## Erdős’s all-length unit-fraction problem
 
 Run `python3 results/erdos-301-density/check_density.py` for exact subset-sum maxima, the prime decompositions through 16 and two finite divisor bounds. The [proof](../results/erdos-301-density/proof.md) gives the upper limit and controls exceptional sizes. The [source notes](../results/erdos-301-density/prior-art.md) distinguish the result from existing bounds and from the two-summand problem.
