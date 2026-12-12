@@ -6,7 +6,7 @@ Use the size, red degree, smooth blue core and reservoir-width hypotheses of the
 
 Define $A(x)=|N_B(x)\cap W|$ for a blue core slot $x$. Write $a=\max_x A(x)$ and let $\bar a$ be the **maximum of the cluster means** of $A$. Write $b$ for the maximum blue degree from $W$ to the core and $D=\Delta(B[W])$. The pair packs if
 ```math
-2s\bar a+6a\log s+T(b+2D)<N .
+2s\bar a+6a\log s+T(b+2D)\lt N .
 ```
 Thus, for example, $\bar a\le h/16$, $a\le s$ and $b+2D\le3s/4$ are sufficient for large $s$ in the same range. Individual core vertices can now have attachment degree linear in $s$ even when $h$ is of order $\sqrt{s}\log s$. The mean condition is per cluster, not a global mean condition.
 
