@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Dobbertin graph triple counts
+
+[The two proofs](results/dobbertin-exclude-multiplicities/) answer the Dobbertin alternative of Mihaila and Thornburgh’s Open Problem 8.1. Every point outside the graph is a sum of three distinct graph points. The minimum number of unordered representations has leading term one sixth of the field size. The [source and verification record](results/dobbertin-exclude-multiplicities/AUDIT.md) credits earlier finite counts and the Walsh spectrum theorem. Written result with author checks only.
+
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.

@@ -276,6 +276,8 @@ jobs:
         run: python3 results/monophonic-product-nordhaus-gaddum/verify.py
       - name: Check the degree-count counterexamples for minimal extendability
         run: python3 results/mallik-diwan-kothari-degree-count/verify.py
+      - name: Check Dobbertin witnesses and multiplicity identities
+        run: python3 results/dobbertin-exclude-multiplicities/check.py
       - name: Check Nathanson's coefficient-adjusted Sidon systems
         run: python3 results/nathanson-sidon-systems/verify.py
       - name: Replay the even-grid domination-game counterexample
