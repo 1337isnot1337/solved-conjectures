@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — A uniform gap of four between triangle Ramsey numbers
+
+The [four-cycle replacement](results/erdos-544-ramsey-gaps/) gives $`R(3,k+1)-R(3,k)\ge4`$ for all $`k\ge4`$, with equality at $`k=5`$. This partial result leaves the Erdős–Sós divergence problem open. The proof has author-side finite checks, no independent review and no Lean verification.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.

@@ -103,6 +103,10 @@ Read the [cycle-factor proof](../results/bec-matched-triangle-factors/CYCLE-FACT
 
 Run `python3 -I -O -B results/erdos-36-minimum-overlap/verify.py` for the pinned prefix certificate and step-profile checks. The convergence and error estimate follow from the [written proof](../results/erdos-36-minimum-overlap/PROOF.md). [Review and data attribution](../results/erdos-36-minimum-overlap/REVIEW.md)
 
+## Erdős–Sós on gaps between triangle Ramsey numbers
+
+Read the [written argument](../results/erdos-544-ramsey-gaps/PROOF.md). Run `python3 -I -O -B results/erdos-544-ramsey-gaps/check_four.py` to compare both sides of the replacement for all 64 families of nonempty contact types. The same program checks the separated construction for degrees three through seven. The [source and review note](../results/erdos-544-ramsey-gaps/REVIEW.md) explains the general proof and the scope of the finite tests. No Lean formalization or independent review.
+
 ## Erdős’s triangle-free bipartization conjecture (Vega partial theorem)
 
 Read the [written proof](../results/erdos-23-vega/PROOF.md) and [independent mathematical review](../results/erdos-23-vega/REVIEW.md). Run `python3 results/erdos-23-vega/verify.py` for exact scalar checks. No graph-order search or Lean formalization is used.

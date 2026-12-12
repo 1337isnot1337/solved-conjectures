@@ -24,6 +24,7 @@ See the [working catalogue on `research`](https://github.com/1337isnot1337/solve
 
 ## Partial results on open problems
 
+- **Erdős–Sós on gaps between triangle Ramsey numbers.** Replacing a four-cycle by the Wagner graph or separating the neighbors of a vertex gives $`R(3,k+1)-R(3,k)\ge4`$ for every $`k\ge4`$. The bound is sharp at $`k=5`$. The limit in [Erdős 544(i)](https://www.erdosproblems.com/544) remains open. [Proof](results/erdos-544-ramsey-gaps/PROOF.md) · [Sources and checks](results/erdos-544-ramsey-gaps/REVIEW.md)
 - **Bollobás–Eldridge–Catlin conjecture (partial).** The exact threshold holds in the matched-cluster model against arbitrary red for all quotient cycle factors and all bounded-degree quotient forests, under the stated size and degree hypotheses. The unrestricted conjecture remains open. [Proofs and audit](results/bec-matched-triangle-factors/). No independent review or Lean formalization.
 
 - **Erdős’s triangle-free bipartization conjecture (partial).** The sharp weighted bound holds for all four Vega families and all homomorphic preimages, allowing arbitrary missing template edges. The full conjecture remains open. [Written proof and independent review](results/erdos-23-vega/).
