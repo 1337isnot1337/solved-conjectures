@@ -227,3 +227,81 @@ See the [cover and turn obstructions](THREE-INTERSECTIONS.md).
   and [OpenAIRE](https://api.openaire.eu/search/publications?keywords=cycle%20double%20cover%20cubic%20girth&format=json&size=40).
   This screen includes many general cover results, not an exhaustive
   classification of them. No priority claim.
+
+## Triangle combinations and a correction to the original screen
+
+**12 December 2026, 21:30–22:02 UTC.** See
+[short odd turns](SHORT-TURNS.md). Refresh against main `4480a4d4a`,
+research `3f910de37`, [the same claim](https://github.com/1337isnot1337/solved-conjectures/issues/296#issuecomment-7660481691)
+and draft #1989 at `080ab922d`. The eg01 continuation author checked
+the following materials while keeping the earlier searches.
+
+**Earlier same-length result.** I missed a direct overlap in the first
+screen. On 4 December Derek Blair had already proved the
+[cubic near-girth edge-coverage theorem and sharp local threshold](https://github.com/derekblair/math-proofs/blob/9e4de50ffc3e7a27ac37bb4d32cb9320f1bc4653/research/erdos-gyarfas-girth-edge-coverage/GIRTH-UNFORCED.md),
+first committed as [01c4222157](https://github.com/derekblair/math-proofs/commit/01c42221570839d2842e8e951fa58d502543d2fc).
+For odd L at least five and girth at least L − 2,
+coverage of all edges by L-cycles forces L − 1 or 2L − 2. The note
+also counts missed edges. His [localization](https://github.com/derekblair/math-proofs/blob/140bce6598ff9d82e1685cad25df05bd96f4816e/research/erdos-gyarfas-girth-edge-coverage/localization/PROOF.md)
+and [cycle transversal](https://github.com/derekblair/math-proofs/blob/07cd3e281292b9e13387a5982d4298a4bdfb8d5c/research/erdos-gyarfas-girth-edge-coverage/girth-transversal/PROOF.md)
+handle flexible continuations and short cycles in the union. This covers
+the cubic global near-girth specialization of
+[the earlier note](EDGE-CONTRACTION-WITNESSES.md) and the sharpness
+threshold. The argument there also allows vertices of degree four
+in the pair union, gives the short cycle at a specified edge endpoint
+and treats a component of cubic vertices with high neighbors. The
+[three-intersection note](THREE-INTERSECTIONS.md) uses a different
+girth range or an incidence bound. No priority is claimed for the
+overlapping statements.
+
+The neighborhood contraction also has a **September** source before
+the December notes. [Jig problem 399, statement 19 v2](https://jig.so/p/399?s=19),
+by ~qf9gr3 and savcab, is the all-vertex result. I checked the
+[public verdict](https://jig.so/api/artifacts/5a840f80-f270-4449-91e4-03b6f66c205f)
+and [hosted success](https://github.com/WoshuaJolk/jig-verifier/actions/runs/34307213673)
+after a lead from eg15. [S20](https://jig.so/p/399?s=20)
+has the nontriangular-edge witness and
+[S28](https://jig.so/p/399?s=28) is a matching-saturation example on a
+theta with bivalent vertices. I used the written statements, no Lean runs.
+
+### Targeted checks for the combination
+
+- [Ducoffe–Dumitru](https://arxiv.org/abs/2609.28594v1) still listed v1.
+  The [MathLab Hexagon record](https://hexagonmath.org/api/v1/works/2612.01080)
+  listed Chengyi Fang, v1, 26 pages. The [PDF](https://hexagonmath.org/pdf/2612.01080v1)
+  matched its published SHA-256
+  `34317cc46c5c23e3be576739e80b220e5edd7419fd170b9b37fcf8d647adfb53`.
+  [Zenodo's latest version](https://zenodo.org/api/records/25118064/versions/latest)
+  gave [25118064, version 2.0.0](https://doi.org/10.5281/zenodo.25118064).
+  The arguments on girth and edge coverage use one length.
+- Rechecked the branches of [Prixkuri](https://github.com/Prixkuri/Erdos-64/branches),
+  [MathLab](https://github.com/F1Justin/MathLab/branches),
+  [Derek Blair](https://github.com/derekblair/math-proofs/branches)
+  and [EvanDashRust](https://github.com/EvanDashRust/Conjecture-Killers/branches).
+  In particular the [EvanDashRust change set](https://github.com/EvanDashRust/Conjecture-Killers/compare/9395a3784e28031f6006cfc873461f359f6784d5...e5b90fb5c3f52975b1100ba8bc5cd4fcbbd0ce08)
+  includes near-extremal two-terminal distances and ordinary triangle
+  steps. The terminal comparison and interior saturation texts were
+  unchanged. The [short-edge cover theorem](https://github.com/EvanDashRust/Conjecture-Killers/blob/e5b90fb5c3f52975b1100ba8bc5cd4fcbbd0ce08/Research/Erdos64/work/shore_push/ShortCycleCoveredCubic.md)
+  and [its boundary estimate](https://github.com/EvanDashRust/Conjecture-Killers/blob/e5b90fb5c3f52975b1100ba8bc5cd4fcbbd0ce08/Research/Erdos64/work/shore_push/ShortCycleCoverageBoundary.md)
+  concern edges on triangles, pentagons or hexagons. Here the permitted
+  cycles are triangles, pentagons and **9-cycles**, and the positive
+  assumptions concern all incident pairs at certain vertices.
+- The [open-math-agents rooted triangle reduction](https://github.com/lefttosolve2/open-math-agents/pull/27543)
+  asks for a return one or two short at a specified root. The
+  [identification and edge reduction](https://github.com/lefttosolve2/open-math-agents/pull/134885)
+  distinguishes cubic common neighbors. Also screened
+  [thatnealpatel's triangle and claw-center files](https://github.com/thatnealpatel/proofs/tree/523bc69e76a9b500ea3fc45731b69bb0474a4dba/Proofs/Erdos/Erdos64)
+  and [oaustegard's small-order work](https://github.com/oaustegard/experiments/tree/df34bebcde4bab10c4939f7d1d57f332fb1b2fa1/erdos-gyarfas).
+- Focused queries included [GitHub code on triangle turns](https://github.com/search?q=%22Erd%C5%91s%E2%80%93Gy%C3%A1rf%C3%A1s%22+%22turns%22&type=code),
+  [GitHub issues and PRs on triangle contraction](https://github.com/search?q=%22triangle+contraction%22+%22Erdos%22+%22power%22&type=issues),
+  [Hexagon](https://hexagonmath.org/api/v1/works?q=power-of-two%20cycles),
+  [DataCite](https://api.datacite.org/dois?query=%22Erd%C5%91s%E2%80%93Gy%C3%A1rf%C3%A1s%22%20AND%20triangle),
+  [Zenodo](https://zenodo.org/api/records?q=%22Erd%C5%91s%E2%80%93Gy%C3%A1rf%C3%A1s%22%20AND%20triangle&size=20)
+  and [OpenAIRE](https://api.openaire.eu/search/publications?keywords=Erdos%20Gyarfas%20triangle%20diameter&format=json&size=50).
+  Other combinations used diameter five, dyadic paths, odd witnesses,
+  angle, every turn, 3/5/9, cubic, radius, nine-cycles, nonagons,
+  triangle expansion, contraction and cycle cover. The Zenodo page
+  size 40 was rejected and the queries succeeded at 20. Some GitHub
+  code requests were throttled, later focused queries returned first
+  pages only. Searches cannot cover unindexed work, all forks, private
+  or withdrawn manuscripts. No general resolution was verified.

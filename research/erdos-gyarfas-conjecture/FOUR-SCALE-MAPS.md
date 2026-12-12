@@ -337,7 +337,10 @@ bound. At least one copy survives.
 
 ## What minimality adds
 
-For comparison, the following consequence also appears in
+The all-vertex statement below was already filed on 7 September by
+~qf9gr3 and savcab as [Jig 399, statement 19](https://jig.so/p/399?s=19)
+([v2 verification record](https://jig.so/api/artifacts/5a840f80-f270-4449-91e4-03b6f66c205f)).
+It also appears in
 [eg15's three-neighbor argument](https://github.com/1337isnot1337/solved-conjectures/blob/b858381865df77e5cba3944339c41b3b7f523f6e/research/erdos-gyarfas-conjecture/THREE-NEIGHBOR-REPAIR.md)
 ([research PR #1990](https://github.com/1337isnot1337/solved-conjectures/pull/1990)),
 recorded in their 20:08 UTC handoff. See

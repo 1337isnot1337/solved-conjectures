@@ -8,6 +8,14 @@ and [MathLab (Chengyi Fang), Lemma 9.1 and Theorem 9.2](https://hexagonmath.org/
 See the [source and overlap record](EDGE-CONTRACTION-SOURCES.md).
 Author checks only.
 
+**Earlier cubic result.** [Derek Blair, 4 December](https://github.com/derekblair/math-proofs/blob/9e4de50ffc3e7a27ac37bb4d32cb9320f1bc4653/research/erdos-gyarfas-girth-edge-coverage/GIRTH-UNFORCED.md)
+already proved the global cubic near-girth consequence below, with a
+count of missed edges, and gave a sharp subcubic example. See also his
+[localization argument](https://github.com/derekblair/math-proofs/blob/140bce6598ff9d82e1685cad25df05bd96f4816e/research/erdos-gyarfas-girth-edge-coverage/localization/PROOF.md).
+Here the endpoint estimate permits crossings of degree four in the
+witness union and the component argument allows higher degrees elsewhere.
+For a mixed-length calculation at triangles see [short odd turns](SHORT-TURNS.md).
+
 Assume that a nonempty finite simple graph of minimum degree at least three
 with no simple cycle of length $`2^k`$, $`k\ge 2`$, exists. Choose such a graph
 $G$ first of minimum order and then of minimum size. Let $L$ consist of
