@@ -103,6 +103,15 @@ Read the [cycle-factor proof](../results/bec-matched-triangle-factors/CYCLE-FACT
 
 Run `python3 -I -O -B results/erdos-36-minimum-overlap/verify.py` for the pinned prefix certificate and step-profile checks. The convergence and error estimate follow from the [written proof](../results/erdos-36-minimum-overlap/PROOF.md). [Review and data attribution](../results/erdos-36-minimum-overlap/REVIEW.md)
 
+## Audenaert’s two-row norm-compression conjecture
+
+Read the [uniform comparison](../results/audenaert-norm-compression/interval.md), [trace equality theorem](../results/audenaert-norm-compression/endpoint.md) and [scope](../results/audenaert-norm-compression/). The first check uses rational interpolation and the standard library. The second uses SymPy 1.14.0 for exact operator comparisons. Both are finite diagnostics of the written proofs.
+
+```bash
+python3 results/audenaert-norm-compression/check_completion.py
+python3 results/audenaert-norm-compression/check_entropy.py
+```
+
 ## Erdős’s triangle-free bipartization conjecture (Vega partial theorem)
 
 Read the [written proof](../results/erdos-23-vega/PROOF.md) and [independent mathematical review](../results/erdos-23-vega/REVIEW.md). Run `python3 results/erdos-23-vega/verify.py` for exact scalar checks. No graph-order search or Lean formalization is used.
