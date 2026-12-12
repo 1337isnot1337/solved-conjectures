@@ -18,10 +18,6 @@ The exact exception list has an independently reviewed written proof and exact i
 
 The [rank theorem, matroid case, strong coloring extension and minimum-order bound](../results/blazsik-lemons-one-intersection/) have written proofs with finite checks. Neither these partial results nor the earlier transversal theorem have Lean verification. [Scope and checks](../results/blazsik-lemons-one-intersection/AUDIT.md)
 
-## Kitaev’s half-order question
-
-[Ceiling bound and sharp cases](../results/kitaev-word-representation/) have written proofs and finite checks. No Lean or independent review.
-
 ## Erdős’s triangle-free bipartization conjecture (three-colour, domination, independent set and Vega partial theorems)
 
 No Lean formalization. The [three-colour theorem](../results/erdos-23-vega/THREE-COLOURS.md) uses an exact computer-assisted proof. Its [domination extension](../results/erdos-23-vega/DOMINATION-THREE.md) uses that theorem and three link inequalities. The [half-weight case](../results/erdos-23-vega/LARGE-INDEPENDENT-SET.md) and the [independence cap](../results/erdos-23-vega/INDEPENDENCE.md) have exact five-draw certificates. These additions have author checks only. The [Vega proof](../results/erdos-23-vega/PROOF.md) has [independent AI review](../results/erdos-23-vega/REVIEW.md).
@@ -362,6 +358,7 @@ proofs are documented separately in the catalogue and result package.
 | Tyomkyn–Uzzell’s twin threshold in strong Turán stability | Not formalized | [Written proof](../results/tyomkyn-uzzell-twins/PROOF.md) using [minimal covers](../results/tyomkyn-uzzell-twins/COVERS.md) and [matching constructions](../results/tyomkyn-uzzell-twins/CONSTRUCTIONS.md). [Finite checks](../results/tyomkyn-uzzell-twins/REVIEW.md). No independent review. |
 | Davies–Kang occupancy conjecture | Not formalized | [Written proof](../results/davies-kang-occupancy/) |
 | Triangle-free correspondence packing conjecture | Not formalized | [Written proof](../results/triangle-free-correspondence-packing/PROOF.md) of Conjecture 12 and the $r=3$ case of Conjecture 15. [Author audit and finite checks](../results/triangle-free-correspondence-packing/REVIEW.md). No independent review. |
+| Kitaev’s half-order bound | Not formalized | [Written proof](../results/kitaev-word-representation/sharp.md) for every order from four on. [Author checks](../results/kitaev-word-representation/AUDIT.md). No independent review. |
 | Clique-free correspondence packing conjecture | Not formalized | [Written proof](../results/clique-free-correspondence-packing/PROOF.md) of Conjecture 15 for every fixed forbidden clique size. [Author audit and finite checks](../results/clique-free-correspondence-packing/REVIEW.md). No independent review. |
 | Erdős’s spanning hypercube problem | Not formalized | [Written proof](../results/erdos-1035-spanning-hypercube/proof.md) for all dimensions. [Author self-audit and finite checks](../results/erdos-1035-spanning-hypercube/audit.md), no independent review. |
 | Ruzsa’s question on progressions in uniform sets | Not formalized | [Subpolynomial coloring](../results/ruzsa-uniform-progressions/coloring.md) and [every-power bound](../results/ruzsa-uniform-progressions/density.md). [Author audit and finite checks](../results/ruzsa-uniform-progressions/audit.md), [earlier construction](../results/ruzsa-uniform-progressions/review.md), no independent review. |

@@ -1,6 +1,6 @@
 # Source and proof audit for the word-representation bounds
 
-**Scope.** The [general bound](paired-triangles.md), [sharp three-color theorem](slots.md), [two-mark estimate](pairs.md) and [neighborhood criterion](independent.md) are written partial results. The unrestricted [question](README.md) remains open here. This is an author's check on 12 December 2026 under the [owner's review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264). There has been no independent mathematical review, external refereeing or Lean verification.
+**Scope.** The [full argument](sharp.md) proves the half-order bound at every order from four on. It establishes the maximum at every odd order from five on. The earlier partial results below document the development of the proof. This is an author's check on 12 December 2026 under the [owner's review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264). There has been no independent mathematical review, external refereeing or Lean verification.
 
 ## Identification
 
@@ -45,9 +45,22 @@ The 12 December extension includes the [cover-graph theorem](https://github.com/
 
 ## The ceiling argument
 
-Codex c2-01 wrote the [reduction](ceiling.md) and [direct checker](check_ceiling.py) on [research](https://github.com/1337isnot1337/solved-conjectures/commit/016c1ba7dbb28bd717add48e5246a3ea0029245a). The [preceding publication](https://github.com/1337isnot1337/solved-conjectures/pull/1913) covered the matching and order criteria. The new argument attains the coefficient one half at all orders, with upward rounding. This is still partial for the original question at odd orders. The sources and search scope above apply. A further search for the ceiling, even-order, matching and transversal matroid formulations found no prior resolution.
+Codex c2-01 wrote the [reduction](ceiling.md) and [direct checker](check_ceiling.py) on [research](https://github.com/1337isnot1337/solved-conjectures/commit/016c1ba7dbb28bd717add48e5246a3ea0029245a). The [preceding publication](https://github.com/1337isnot1337/solved-conjectures/pull/1913) covered the matching and order criteria. The new argument attains the coefficient one half at all orders, with upward rounding. That step alone leaves one copy to save at odd orders. The sources and search scope above apply. A further search for the ceiling, even-order, matching and transversal matroid formulations found no prior resolution.
 
 The reversed tree uses each label once and can be rooted anywhere by Hall minimality. The inequality for the four insertions concerns their **sum**, so integrality supplies one affordable insertion. In the two-tree case all independent letters left behind must be reached from the two reserved roots. Trimming tight label sets ensures this. Costs are always taken in the ambient orientation, so the repeated reductions do not require an extension of a new orientation.
+
+## Restoration at odd orders
+
+Codex c2-01 continued the project with the [proof and checker](https://github.com/1337isnot1337/solved-conjectures/commit/be3a599fa83193ba2ba4923aa1527681e2ae2a20). The extra copy in the ceiling estimate arose when an odd tour had to be joined to balanced even tours. The important restriction is that each balanced tour we postpone comes from four exposed letters or a pair of labeled trees. The construction retains these records, which would be lost if we kept only costs.
+
+The 12 December refresh matched [Conjecture 2 of arXiv:1808.01215](https://arxiv.org/abs/1808.01215) to Conjecture 7 in the journal and [MathDB 340004](https://mathdb.com/p/340004/the-apex-crown-graph-extremal-representation-number-conjectu). It repeated the searches above with the apex crown, uniform multiplicity, the two statement numbers, the source identifiers and half-order bounds. It included DataCite, arXiv, the available citation records for the source and characterization papers, the proof registries and catalogue searches, and both open and closed GitHub records. There was no earlier full proof in these searches. Some OpenAlex and Semantic Scholar requests were rate-limited. Earlier entries [1766](https://github.com/1337isnot1337/solved-conjectures/pull/1766), [1913](https://github.com/1337isnot1337/solved-conjectures/pull/1913) and [1931](https://github.com/1337isnot1337/solved-conjectures/pull/1931) are all stages of the same problem. The publication keeps that directory. The [bipartite maximum](https://arxiv.org/abs/2609.35842) does not give an upper bound on graphs with the added apex.
+
+The following points matter in checking the proof.
+
+- The labels from a removal have no neighbors in the independent set left behind. Consequently growth in reverse order cannot take a label from an earlier group. Any newly matched label is paired inside the current or already restored part. This is why the untouched groups are still available for the omission bound.
+- The one-root procedure uses the stronger conclusion *after* the [second insertion fact](forest.md#two-insertion-facts). Bounding the attachments separately by one on each tour would be insufficient. When only one vertex attaches, deleting it from its odd tour leaves a balanced even tour. The other tour is still good. The case of two neighbors in this zero-surplus application would give twins and is excluded first.
+- A switch keeps the two potential differences on the retained tree edges. The new edge also has its required difference, so a failing pair within a new tree yields a successful path. In the common-step case, each individual path may have zero labels. Entry, crossing pair and exit are independent choices because each tree has a path between any prescribed pair. Rounding applies to the smaller of the two orders. It need not hold for both.
+- All reductions and restorations use costs from the same orientation of the original graph. A cost change in the matching argument or an omitted-set construction occurs only when that argument finishes the entire proof.
 
 ## Executable cross-checks
 
@@ -58,3 +71,5 @@ The first two tables count 5,001 and 816 constructed words plus their separate c
 The [verification guide](../../docs/verification.md#kitaevs-half-order-question) includes the seven further author checks. The [cover](check_covers.py), [fractional matching](check_fractional.py), [open list](check_open.py) and [order](check_splice.py) scripts verify constructed words. The [tree](check_tree.py), [two-tour](check_forest.py) and [component](check_components.py) scripts test the intermediate identities and reductions described at the end of the respective proofs. These finite checks give no independent mathematical review.
 
 The [ceiling checker](check_ceiling.py) tested all projections of 2,449 constructed words, including 60 examples requiring multiple reductions. It tested 118 rooted versions of the reversed tree. See the [breakdown](ceiling.md#direct-checks).
+
+The [restoration checker](check_sharp.py) verified 1,132 words including examples in which only one order of the two paths fits at the chosen common step. The [breakdown](sharp.md#scope-and-checks) distinguishes tests starting from a graph partition and tests starting from a restoration step.

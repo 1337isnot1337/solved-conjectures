@@ -177,6 +177,7 @@ SOURCE_TITLES = {
 STATUS_LABEL_SLUGS = {
     "Davies–Kang occupancy conjecture": "davies-kang-occupancy",
     "Triangle-free correspondence packing conjecture": "triangle-free-correspondence-packing",
+    "Kitaev’s half-order bound": "kitaev-word-representation",
     "Clique-free correspondence packing conjecture": "clique-free-correspondence-packing",
     "Burr–Erdős–Graham–Li conjecture on powers": "erdos-124-powers",
     "Overlap-one permutation packings": "blitvic-kammoun-steingrimsson-overlap-one",

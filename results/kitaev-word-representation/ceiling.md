@@ -126,7 +126,7 @@ For disconnected graphs of order at least four, apply the connected bound to eac
 
 ## Scope
 
-This continues [issue 1451](https://github.com/1337isnot1337/solved-conjectures/issues/1451) and the [source audit](AUDIT.md). Additional searches for the general ceiling bound, even order, matchings, independent-set deficiency and transversal matroids with word-representability turned up no earlier proof of this bound. The remaining odd-order question asks to save one copy, which the reduction alone does not guarantee. The argument is written, without independent review or Lean verification.
+This continues [issue 1451](https://github.com/1337isnot1337/solved-conjectures/issues/1451) and the [source audit](AUDIT.md). Additional searches for the general ceiling bound, even order, matchings, independent-set deficiency and transversal matroids with word-representability turned up no earlier proof of this bound. The [subsequent argument](sharp.md) proves the bound at every order from four on. The argument is written, without independent review or Lean verification.
 
 ## Direct checks
 
