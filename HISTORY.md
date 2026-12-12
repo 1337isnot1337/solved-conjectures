@@ -16,6 +16,10 @@ The [matrix construction](results/erdos-584-strong-c6/) separates strong and ord
 
 [The proof](results/erdos-361-critical/PROOF.md) gives the eventual exact maximum for every fixed positive integer cutoff parameter. It separates two limiting densities at the same least nondivisor and [determines the optimal inverse range](results/erdos-361-critical/RANGE.md). See the [source and verification record](results/erdos-361-critical/REVIEW.md) for the limits of the real-cutoff results and finite tests. No independent review or Lean verification.
 
+## 11 December 2026 — Zhu–Lin’s spectral Turán problem with two extra colors
+
+The [chromatic Turán theorem](results/chromatic-turan-second-layer/) identifies the unique spectral maximizer for all sufficiently large orders when $`k\ge2`$ extra colors are required and the clique bound satisfies $`3r\ge4k`$. It gives the exact edge maximum and a finite procedure for the spectral problem for every fixed pair of parameters. The [forest argument](results/chromatic-turan-second-layer/PATHS.md) also gives the exact equality range for the leading cost of Tyomkyn and Uzzell. The proof has no external review or Lean verification.
+
 ## 8 December 2026 — Window moments for Erdős’s minimum overlap problem
 
 Records the reviewed reconstruction of a balanced profile from degree-two moment tables, with an explicit convergence rate, and the two-prefix exclusion for three published mixtures. The exact minimum-overlap constant remains open. [Proof and review](results/erdos-36-minimum-overlap/)
