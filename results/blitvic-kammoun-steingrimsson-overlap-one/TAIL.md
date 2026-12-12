@@ -95,7 +95,7 @@ Reality follows from conjugate symmetry, and $|g_j(x)|\le Bx\exp(-Bx\cos(\pi/p))
 
 ```math
  \int_0^\infty x^{pk}g_j(x)\frac{dx}{x}
- ={\bf1}_{k=j}\frac{\Gamma(pk+1)}{B^{pk}} .
+ =\mathbf{1}_{k=j}\frac{\Gamma(pk+1)}{B^{pk}} .
 ```
 
 All these integrals are absolutely convergent by the preceding bound. From (2) and Stirling's formula,

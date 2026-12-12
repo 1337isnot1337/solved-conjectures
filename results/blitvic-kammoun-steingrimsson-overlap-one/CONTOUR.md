@@ -20,7 +20,7 @@ For $0\le u\le t\le1$ let $K_z(t,u)$ solve the equation in $t$
 
 ```math
  Y^{(c)}=z f(t)g(t)Y,\qquad
- Y^{(j)}(u)={\bf1}_{j=c-1}\quad (0\le j\lt c).
+ Y^{(j)}(u)=\mathbf{1}_{j=c-1}\quad (0\le j\lt c).
 ```
 
 Integrating $c$ times gives the Volterra equation with free kernel $K_0(t,u)=(t-u)^{c-1}/(c-1)!$ and integral kernel $z K_0(t,r) f(r)g(r)$. Iteration converges locally uniformly in $z$ by the simplex volume bound. In particular the solution is entire with nonnegative Taylor coefficients. The [ordered integral for the counts](README.md) gives exactly
