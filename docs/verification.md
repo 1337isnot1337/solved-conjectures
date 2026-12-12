@@ -70,7 +70,7 @@ python3 scripts/verify_lean_target.py \
 
 ## Plagne’s asymptotic typical order problem
 
-Run `python3 -I -B results/grekos-order-growth/check.py`. It checks the coefficient vectors, lifts across digit blocks, residue choices, and the condition that forces an entire row of terms. The [written proof](../results/grekos-order-growth/) gives the infinite construction and does not rely on the script. The [review record](../results/grekos-order-growth/REVIEW.md) distinguishes the self-reviewed modular proof from the concurrent external digit-block proof and its reported Lean checks.
+Run `python3 -I -B results/grekos-order-growth/check.py`. It checks the coefficient vectors, lifts across digit blocks, residue choices, and the condition that forces an entire row of terms. The [written proof](../results/grekos-order-growth/) gives the infinite construction and the [array proof](../results/grekos-order-growth/upper.md) of the upper bound. Neither argument relies on the script. The [review record](../results/grekos-order-growth/REVIEW.md) distinguishes the self-reviewed modular proof from the concurrent external digit-block proof and its reported Lean checks.
 
 ## Erdős’s nine-color critical graph conjecture
 

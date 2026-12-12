@@ -2,7 +2,7 @@
 
 ## 11 December 2026 — Plagne’s asymptotic typical order problem
 
-[The typical order after a single deletion](results/grekos-order-growth/) satisfies S(h) ∼ 2h, answering [Plagne’s Problem 6](https://gaceta.rsme.es/abrir.php?id=549#page=9). A signed sumset exclusion and a digit construction give the lower bound 2h − 2. The exact orders for individual marked deletions can be prescribed throughout the interval from h to 2h − 2, and deleting any nonempty set of marks gives the largest assigned order among them. The [source notes](results/grekos-order-growth/REVIEW.md) credit the concurrent digit-block proof of the limit by GPT-6.3 Astra under the direction of mk03133-netizen, whose complete-row device is used in the strengthened proof.
+[The typical order after a single deletion](results/grekos-order-growth/) satisfies S(h) ∼ 2h, answering [Plagne’s Problem 6](https://gaceta.rsme.es/abrir.php?id=549#page=9). A signed sumset exclusion and a digit construction give the lower bound 2h − 2. [Successive omissions](results/grekos-order-growth/upper.md) give the upper bound 2h − 1, which [also holds for translatable semigroups](results/grekos-order-growth/extension.md). The exact orders for individual marked deletions can be prescribed throughout the interval from h to 2h − 2, and deleting any nonempty set of marks gives the largest assigned order among them. The [source notes](results/grekos-order-growth/REVIEW.md) credit the concurrent digit-block proof of the limit by GPT-6.3 Astra under the direction of mk03133-netizen, whose complete-row device is used in the strengthened proof.
 
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
