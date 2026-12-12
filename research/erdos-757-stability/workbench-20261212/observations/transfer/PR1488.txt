@@ -1,0 +1,32 @@
+## HEAD (no branch)
+d4a64ff32ab2e2f271a037ecce440985e00a84fc
+761702a372b16e2f2885225d12e0dc426a2ba3a1
+3.12.3 4.2.0
+pandoc 3.9
+Admissible labeled completions, disjoint/shared 372 318
+Tight 012 134 235 367 468 479 589 minimum covers 33 labelings 24
+Tight 012 134 235 367 468 569 789 minimum covers 32 labelings 24
+Extensions of 367 468 479 589 by two or three spokes 85 104
+Extensions of 367 468 569 789 by two or three spokes 83 98
+Four-point patterns forcing a tight set or excess boundary 30 96
+Connected claw cases with two supports Counter({'X': 16, 'Y': 16})
+Two-leaf extensions of tens 225
+Single-triple case, labelled lists, classes and extensions 86 2 1116
+Triangle-free cases by weight bound {(2, 4, 4): (101, 0), (4, 4, 4): (207, 3), (0, 2, 4, 4): (5462, 0), (2, 2, 2, 4): (77, 0), (2, 2, 4, 4): (214, 0)}
+Equality, order, size, transversal number and minimum covers 9 8 4 27
+Equality, order, size, transversal number and minimum covers 9 8 4 27
+Equality, order, size, transversal number and minimum covers 13 13 6 104
+Checked 318 README importance ranks and verification emojis.
+Checked GitHub math rendering for 13 Markdown files.
+.............
+----------------------------------------------------------------------
+Ran 13 tests in 8.963s
+
+OK
+Checked GitHub math delimiters, Markdown tables, Lean fences, and source links across 3282 files.
+Built 408 result pages and 2456 HTML pages in _site
+Canonical site: https://itsdavis.com/solved-conjectures/
+Source commit: d4a64ff32ab2e2f271a037ecce440985e00a84fc
+Verified 2456 HTML pages, 408 results, 2455 sitemap URLs, and 172498 MathML formulas.
+Titles, descriptions, canonicals, source scopes, attribution, internal links, anchors, and local assets passed.
+Fast 0 tests 0 docs 0 site 0

@@ -1,0 +1,120 @@
+diff --git a/.github/workflows/verify.yml b/.github/workflows/verify.yml
+index ef44cd383..0da5d5e6b 100644
+--- a/.github/workflows/verify.yml
++++ b/.github/workflows/verify.yml
+@@ -742,6 +742,15 @@ jobs:
+           python3 results/conway-99-transport/binary-incidence/check_four.py
+       - name: Check the minimum-overlap window and prefix estimates
+         run: python3 -I -O -B results/erdos-36-minimum-overlap/verify.py
++      - name: Check the finite cases for the Sidon subset bound in Erdos problem 757
++        run: |
++          python3 results/erdos-757-sidon-subsets/check_local.py
++          python3 results/erdos-757-sidon-subsets/check_leaf.py
++          python3 results/erdos-757-sidon-subsets/check_thirty_three.py
++          python3 results/erdos-757-sidon-subsets/check_general.py
++          python3 results/erdos-757-sidon-subsets/check_prescriptions.py
++          python3 results/erdos-757-sidon-subsets/check_forty_two.py
++          python3 results/erdos-757-sidon-subsets/check_transfer.py
+       - name: Verify the planar path-pairability bounds and half-integral routing
+         run: |
+           python3 -I -B results/planar-path-pairable-degree/verify.py
+diff --git a/CONTENTS.md b/CONTENTS.md
+index f3097dbd9..bafb7d72b 100644
+--- a/CONTENTS.md
++++ b/CONTENTS.md
+@@ -74,6 +74,7 @@ The [26 November theorem collection](docs/research-results/README.md) gives the
+ - **Order-three symmetry in quadratic 3-to-1 functions.** In even dimension $`n\ge6`$, a fixed-point-free linear symmetry of order three can be detected even after dropping two output coordinates. A single fibre with more than $`19\cdot2^n/192-1`$ compatible neighbours also suffices. In the absence of symmetry each nonzero input has at least $`2^{n-2}`$ partners witnessing a balanced quadratic on the doubled input space. Neither universal conjecture of Budaghyan, Ivkovic and Kaleyski is decided. [Proofs and checks](results/quadratic-triplicate-functions/)
+ - **Wang–Yang’s Eulerian square conjecture (partial).** The [order-three theorem](docs/research-results/wang-yang-eulerian-square/order-three.md) allows arbitrary gaps and offsets. A [cofactor recurrence](docs/research-results/wang-yang-eulerian-square/normalized.md) proves strict total positivity of the factorially normalized matrix at every order. The question for larger minors of the original square remains open in general. The [landing page](docs/research-results/wang-yang-eulerian-square/README.md) links the proofs and exact checks.
+ - **Erdős’s minimum overlap problem.** First and second moments with a moving-window variance bound approximate the unrestricted constant with error of order $`n^{-2/3}`$. Two prefix sums on 192 cells exclude the 262-profile family at cap 0.382. The exact value remains open. [Proof, review and checks](results/erdos-36-minimum-overlap/).
++- **Erdős’s Sidon subset problem.** Whenever each four points of a finite real set determine at least five positive distances, the set has a Sidon subset of density at least $95/174$. The [simultaneous argument](results/erdos-757-sidon-subsets/CENTRES.md) gains $1/1914$ over the [six-elevenths estimate](results/erdos-757-sidon-subsets/PROOF.md). The upper bound remains $5/9$. The [general theorem](results/erdos-757-sidon-subsets/GENERAL.md) establishes Ouahchi’s sharp $11\tau\le3n+2m+c$ for linear triple systems avoiding the five-edge configuration. [Written proofs and checks](results/erdos-757-sidon-subsets/).
+ - [Gyires’s inequality under rank, moment or spectral bounds](results/gyires-rank-two/). Both Gram bounds hold for all doubly stochastic matrices of rank at most two, extending Goyal’s finite-order squared inequality. A condition on the second and third moments allows unbounded rank, with no spectral gap requirement. A [spectral theorem](results/gyires-rank-two/centered/) proves both bounds for arbitrary rank and support when the second singular value is at most one half. Only the flat matrix attains equality. [Rank-two sources](results/gyires-rank-two/audit.md) · [Moment theorem](results/gyires-rank-two/moment/small-entries.md) · [Checks](results/gyires-rank-two/moment/AUDIT.md)
+ - **Erdős’s minimum-length unit-fraction conjecture (partial).** Write $`h(N)`$ for the first length at which the consecutive block starting at $`N`$ has reciprocal sum at least one. The minimum is at most $`h(N)+1`$ at only $`O_\theta(X^\theta)`$ starts up to $`X`$ for every $`\theta>(4-\sqrt7)/3`$. The proof separates edited sums below the square-root scale and gives an intermediate denominator for short representations with few large terms. [Result](results/erdos-295-unit-fraction-length/) · [Proof](results/erdos-295-unit-fraction-length/short-intervals.md) · [Prior work and verification](results/erdos-295-unit-fraction-length/short-intervals-audit.md)
+ - **Erdős–Graham 349 on geometric floors.** For every algebraic base strictly between one and the plastic constant and every positive multiplier, the subset sums eventually fill exactly the residue classes they meet modulo a computable integer. For real parameters the modulus 6 suffices outside countably many pairs. The general classification remains open. [Proof, scope and checks](results/erdos-349-geometric-completeness/)
+diff --git a/README.md b/README.md
+index 6e6ca3ada..a535f4759 100644
+--- a/README.md
++++ b/README.md
+@@ -241,6 +241,7 @@ This section is ordered by the significance of the partial contributions.
+ - [Order-three symmetry in quadratic 3-to-1 functions](results/quadratic-triplicate-functions/). A symmetry after dropping two output bits lifts to the full function. Two criteria recover the symmetry from a single fibre or input. The general existence question stays open.
+ - [Wang–Yang’s Eulerian square conjecture](docs/research-results/wang-yang-eulerian-square/README.md). All minors through order three are positive. Dividing each entry by the factorial of the permutation length plus one gives strict total positivity at every order.
+ - [Erdős’s minimum overlap problem](results/erdos-36-minimum-overlap/). A degree-two moment relaxation converges for arbitrary balanced profiles with an explicit reconstruction error. Two prefix masses rule out every reweighting of three published mixture examples at cap 0.382. [Independent review](results/erdos-36-minimum-overlap/REVIEW.md)
++- [Erdős’s Sidon subset problem](results/erdos-757-sidon-subsets/). Every (4,5)-set has a Sidon subset of density at least $95/174$. The sharp constant lies between this bound and $5/9$. [Sidon proof](results/erdos-757-sidon-subsets/CENTRES.md) · [I11](results/erdos-757-sidon-subsets/PROOF.md) · [Ouahchi’s general transversal inequality](results/erdos-757-sidon-subsets/GENERAL.md)
+ - [Gyires’s inequality under rank, moment or spectral bounds](results/gyires-rank-two/). The inequality holds in every order if the rank is at most two, the second singular value is at most one half, or the ratio of the sum of cubes to the sum of squares is sufficiently small. The last case covers all simple regular bipartite graphs of sufficiently large degree. The general problem remains open.
+ - [Erdős’s minimum-length unit-fraction conjecture](results/erdos-295-unit-fraction-length/). Up to $`X`$, the first two possible lengths together are optimal for at most $`O(X^{0.452})`$ starts. The pointwise divergence question remains open.
+ - [Erdős–Graham 349 on geometric floors](results/erdos-349-geometric-completeness/). Below the plastic constant, a finite prefix representing all residues modulo an explicit integer characterizes completeness for every algebraic base and every positive multiplier. A series criterion covers strong completeness for general sequences in this ratio range.
+diff --git a/docs/history-2026-12-12.md b/docs/history-2026-12-12.md
+index f8f75a47d..c0a70b973 100644
+--- a/docs/history-2026-12-12.md
++++ b/docs/history-2026-12-12.md
+@@ -94,6 +94,10 @@ The [totally real extremum](../results/erdos-951-shapiro/) is uniform in degree
+ 
+ The [November estimates for the extreme zeros](research-results/alexandersson-ordered-set-partitions/PROGRESS.md) remain archived as partial results. [Fang's 12 December preprint](https://doi.org/10.5281/zenodo.25117011) gives a full interlacing theorem that includes Alexandersson's ordered case. The ranked catalogue is unchanged.
+ 
++## 12 December 2026 — A 95/174 Sidon subset for Erdős 757
++
++The [Sidon subset bound](../results/erdos-757-sidon-subsets/) for (4,5)-sets improves from the reported $7/13$ to $95/174$. The [I11 proof](../results/erdos-757-sidon-subsets/PROOF.md) gives $6/11$. The [transfer](../results/erdos-757-sidon-subsets/TRANSFER.md) uses a degree-three estimate and an additional exclusion of Open Problems Lab. The [simultaneous argument](../results/erdos-757-sidon-subsets/CENTRES.md) improves the transfer by $1/6960$. The [general result](../results/erdos-757-sidon-subsets/GENERAL.md) proves Ouahchi’s proposed transversal inequality without a sparsity assumption. The exact Sidon density remains open. These written proofs use finite checks, without independent review or Lean verification.
++
+ ## 12 December 2026 — Planar path-pairability bounds
+ 
+ [The planar degree bounds](../results/planar-path-pairable-degree/) determine the answer in Girão, Mészáros, Popielarz and Snyder’s Problem 16 to within a constant. The [square obstruction](../results/planar-path-pairable-degree/square.md) and [integral construction](../results/planar-path-pairable-degree/fullcells.md) give $4n/9+O(1)$. This separates integral routing from the [half-integral relaxation](../results/planar-path-pairable-degree/exact-half.md), whose optimal leading coefficient is $2/5$. The exact integral minimum remains open. [Scope and checks](../results/planar-path-pairable-degree/REVIEW.md)
+diff --git a/docs/lean-status.md b/docs/lean-status.md
+index 2c205003f..e3c507cb1 100644
+--- a/docs/lean-status.md
++++ b/docs/lean-status.md
+@@ -671,6 +671,7 @@ proofs are documented separately in the catalogue and result package.
+ | Order-three symmetry in quadratic 3-to-1 functions | Not formalized | [Written proofs with author checks](../results/quadratic-triplicate-functions/) of the projection theorem and two local criteria. Both general conjectures are open. |
+ | Distinct products at even orders | Not formalized | [Written partial bound](../results/erdos-425-even-products/) for multiplicative Sidon sets of even order at least four. The requested exponent in Erdős 425(ii) remains open. |
+ | Erdős’s minimum overlap problem | Not formalized | The reviewed window-moment reconstruction and two-prefix exclusion have a written proof and rational checks. [Review and scope](../results/erdos-36-minimum-overlap/REVIEW.md). |
++| Erdős’s Sidon subset problem | Not formalized | Written bound of 95/174. |
+ | Maximum degree in path-pairable planar graphs | Not formalized | Written [lower bound](../results/planar-path-pairable-degree/square.md) and computer-assisted [integral construction](../results/planar-path-pairable-degree/fullcells.md). The half-integral proof also uses a finite computation. [Proofs](../results/planar-path-pairable-degree/) and [author audit](../results/planar-path-pairable-degree/REVIEW.md). |
+ | Erdős’s minimum-length unit-fraction conjecture | Not formalized | [Written partial results](../results/erdos-295-unit-fraction-length/short-intervals.md) for Erdős 295. The [finite checker](../results/erdos-295-unit-fraction-length/check_short_intervals.py) covers sieve weights and signed differences. [Scope and attribution](../results/erdos-295-unit-fraction-length/short-intervals-audit.md) |
+ | Exclude multiplicities of plateaued APN maps | Not formalized | Extremal offsets, concentration for quadratic maps and [bounds under scalar symmetry](../results/plateaued-apn-exclude-multiplicities/scalars.md). [Quotient bounds](../results/plateaued-apn-exclude-multiplicities/QUOTIENT.md). [Scope and finite checks](../results/plateaued-apn-exclude-multiplicities/AUDIT.md). |
+diff --git a/docs/verification.md b/docs/verification.md
+index bfcc3d8e3..d226fcd2d 100644
+--- a/docs/verification.md
++++ b/docs/verification.md
+@@ -876,6 +876,12 @@ python3 -I -B results/quadratic-triplicate-functions/check_radicals.py
+ 
+ The first script checks the local factorizations in the [projection proof](../results/quadratic-triplicate-functions/PROOF.md) and enumerates all candidate actions on two cube examples. The second solves the dimension-five constraints in the [stability lemma](../results/quadratic-triplicate-functions/RADICALS.md) and compares radical counts with the pair test. Both are cross-checks of written partial results. The universal conjectures stay open.
+ 
++## Erdős’s Sidon subset problem
++
++Run `python3 results/erdos-757-sidon-subsets/check_local.py`, `python3 results/erdos-757-sidon-subsets/check_leaf.py` and `python3 results/erdos-757-sidon-subsets/check_thirty_three.py` for the ten-point systems, four-color obstruction, contact tests and final extensions. The [sparse proof](../results/erdos-757-sidon-subsets/PROOF.md) gives $6/11$. Also run `python3 results/erdos-757-sidon-subsets/check_general.py` for the claw, deletion and sharpness cases in the [general theorem](../results/erdos-757-sidon-subsets/GENERAL.md).
++
++For [the degree-three estimate](../results/erdos-757-sidon-subsets/FORTY-TWO.md) run `python3 results/erdos-757-sidon-subsets/check_prescriptions.py` and `python3 results/erdos-757-sidon-subsets/check_forty_two.py`. For [the unrestricted bound](../results/erdos-757-sidon-subsets/TRANSFER.md) run `python3 results/erdos-757-sidon-subsets/check_transfer.py`. The [simultaneous argument](../results/erdos-757-sidon-subsets/CENTRES.md) uses those same checks. See the [verification record](../results/erdos-757-sidon-subsets/REVIEW.md) for the scope of the finite checks.
++
+ ## Erdős’s minimum overlap problem
+ 
+ Run `python3 -I -O -B results/erdos-36-minimum-overlap/verify.py` for the pinned prefix certificate and step-profile checks. The convergence and error estimate follow from the [written proof](../results/erdos-36-minimum-overlap/PROOF.md). [Review and data attribution](../results/erdos-36-minimum-overlap/REVIEW.md)
+diff --git a/scripts/build_site.py b/scripts/build_site.py
+index 976df59e3..62765e2d7 100644
+--- a/scripts/build_site.py
++++ b/scripts/build_site.py
+@@ -145,6 +145,7 @@ PARTIAL_CATEGORIES = {
+     "audenaert-norm-compression": "Matrix norm inequalities",
+     "erdos-544-ramsey-gaps": "Graph theory and discrete geometry",
+     "quadratic-triplicate-functions": "Combinatorics",
++    "erdos-757-sidon-subsets": "Number theory, packing and partitions",
+     "erdos-36-minimum-overlap": "Number theory, packing and partitions",
+     "erdos-158-two-representations": "Number theory, packing and partitions",
+     "erdos-295-unit-fraction-length": "Number theory, packing and partitions",
+@@ -220,6 +221,7 @@ STATUS_LABEL_SLUGS = {
+     "Grinshpan’s coefficient conjecture": "goodman-multivalent",
+     "Order-three symmetry in quadratic 3-to-1 functions": "quadratic-triplicate-functions",
+     "Erdős’s minimum overlap problem": "erdos-36-minimum-overlap",
++    "Erdős’s Sidon subset problem": "erdos-757-sidon-subsets",
+     "Erdős 158 on infinite sets with at most two representations": "erdos-158-two-representations",
+     "Kurşungöz’s generalized q-Bessel unimodality conjecture": "kursungoz-generalized-q-bessel",
+     "Dukes’s parity conjectures for signed involutions": "dukes-signed-involutions",
+diff --git a/site/search-aliases.json b/site/search-aliases.json
+index 6bd8b489f..f60dfdeab 100644
+--- a/site/search-aliases.json
++++ b/site/search-aliases.json
+@@ -42,6 +42,7 @@
+   "erdos-153-sidon-gaps": ["Erdős problem 153", "Erdos 153", "Erdős #153", "Erdős Sárközy Sós", "Sidon sumset gaps", "On Sum Sets of Sidon Sets I", "mean square gap", "10.1006/jnth.1994.1040", "Welch Costas arrays", "Ruzsa cyclic Sidon sets"],
+   "erdos-357-distinct-consecutive-sums": ["Erdős problem 357", "Erdos 357", "Erdős #357", "Harzheim", "distinct consecutive sums", "convex Sidon sets", "increasing Golomb rulers", "greedy consecutive sums"],
+   "induced-cycles-short-factors": ["Henning Joos Löwenstein Sasse", "Henning Joos Lowenstein Sasse", "induced cycles vertex number", "1-limited domination", "perfect domination", "cubic graphs", "square factor", "arXiv:1406.0606"],
++  "erdos-757-sidon-subsets": ["Erdős Problem 757", "Erdos 757", "Sidon subsets", "(4,5)-sets", "Ma and Tang", "Ouahchi", "Iqbal", "Turcotte", "I11", "F7-free", "linear triple systems", "transversal inequality", "6/11", "131/240", "95/174", "23/42", "Q8", "constant 5b", "arXiv:2602.23282"],
+   "erdos-36-minimum-overlap": ["Erdős problem 36", "Erdos 36", "minimum overlap constant", "signed differences", "window moments", "Swinnerton-Dyer"],
+   "erdos-295-unit-fraction-length": ["Erdős problem 295", "Erdos 295", "shortest Egyptian fractions", "first harmonic crossing", "Erdős–Straus E2232"],
+   "akbari-ghandehari-hadian-mohammadian-commuting-graphs": ["Akbari Ghandehari Hadian Mohammadian", "AGHM conjecture", "commuting graph", "finite matrix rings", "M_m(F_q)", "arXiv:2610.37150", "Shahverdi Shahverdi", "Abdollahi", "Dorbidi", "Jacobson radical", "odd matrix rings"],

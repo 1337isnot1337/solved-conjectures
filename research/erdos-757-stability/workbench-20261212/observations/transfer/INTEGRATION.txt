@@ -1,0 +1,10 @@
+The complete author-check run in PR1488.txt is for d4a64ff32ab2e2f271a037ecce440985e00a84fc.
+Base 761702a372b16e2f2885225d12e0dc426a2ba3a1. Result tree 83cda69c998f8292162f98ead40b3e3b7354718f.
+The publication PR is https://github.com/1337isnot1337/solved-conjectures/pull/1488.
+The later 29/53 research proof is separate. Do not promote the workspace or superseded drafts.
+The enclosed registration patch records the additive integration of the SAME package
+on base 37d493d1365a35718c4d0145d8601afef495520e after resolving the #1909 conflicts.
+It intentionally omits the proof folder already preserved in the PR.
+Port the 757 additions to the latest base, retaining other entries and rerunning checks.
+This patch refers to a fixed historical base and should not be applied blindly.
+The rainbow port script is a historical edit recipe for the already merged #1836 supplement.
