@@ -328,6 +328,12 @@ Earlier sources established the exceptional orders. These companion theorems are
 | --- | --- | --- | --- |
 | [Shumyatsky’s conjugate prime-spectrum conjecture](results/shumyatsky-conjugate-prime-spectrum/) | Answers Kourovka Notebook Question 17.125 affirmatively for every finite group. | Partial Lean | [Lean scope](results/shumyatsky-conjugate-prime-spectrum/FORMALIZATION.md) · [Proof](results/shumyatsky-conjugate-prime-spectrum/PROOF.md) · [Audit](results/shumyatsky-conjugate-prime-spectrum/AUDIT.md) |
 
+## Signed permutation statistics
+
+| Problem | Result | Formalization | Evidence |
+| --- | --- | --- | --- |
+| [Dukes’s parity conjectures for signed involutions](results/dukes-signed-involutions/) | Proposed proof of Conjecture 4.1(iv) and (v). Each parity of the type D statistic is unimodal in each sign sector. For type B the only failure is the known even profile at rank six. | Not formalized. Computer-assisted proof. | [Proof](results/dukes-signed-involutions/PROOF.md) · [Source, checks and scope](results/dukes-signed-involutions/VERIFICATION.md) |
+
 ## Restricted permutations
 
 | Problem | Result | Formalization | Evidence |
@@ -649,6 +655,7 @@ These are mathematical claims with explicit proofs and computer checks, **not pe
 - **Ferroni–Pagaria–Vecchi’s type B real-rootedness conjecture.** [Ferroni–Pagaria–Vecchi, arXiv:2603.01956v3, Conjecture 4.13 and Theorem 4.15](https://arxiv.org/html/2603.01956v3). [Bérczi–Kiem's type A proof](https://arxiv.org/html/2605.29151v2) supplies the model for the moving-root argument, not the type B zero count.
 
 - **Erdős–Graham’s integer cutoffs for forbidden subset sums.** [Old and New Problems and Results in Combinatorial Number Theory, p. 59](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf#page=55) and [Matijasevick, Section 9](https://arxiv.org/pdf/2611.17205v1#page=15).
+- **Dukes’s parity conjectures for signed involutions.** [W. M. B. Dukes, *Permutation statistics on involutions*, Conjecture 4.1(iv) and (v), p. 11](https://arxiv.org/pdf/math/0412222#page=11), [European Journal of Combinatorics 28 (2007), 186–198](https://doi.org/10.1016/j.ejc.2005.07.014). [Hart and Rowley, Corollary 4.1 and Conjecture 6.1(c)](https://eprints.bbk.ac.uk/id/eprint/49281/1/1-s2.0-S0022404922001864-main.pdf#page=13).
 - **Bressoud–Goulden’s unimodality conjecture.** [Bressoud–Goulden, *Constant term identities extending the $`q`$-Dyson theorem*, Trans. Amer. Math. Soc. 291 (1985), §3, p. 216](https://doi.org/10.1090/S0002-9947-1985-0797055-8); stated again as [Problem 9 of Bressoud, *Problems on the $`Z`$-statistic*, Discrete Math. 73 (1988/89)](https://doi.org/10.1016/0012-365X(88)90131-8). The repository's research note on reciprocity is [here](https://github.com/1337isnot1337/solved-conjectures/tree/54e5c55eb18f6d13dbf8c5d60b2d18122140770f/research/bressoud-goulden).
 - **Fu–Tang–Han–Zeng’s gamma-positivity conjecture for 123-avoiding derangements.** [Fu–Tang–Han–Zeng, *(q,t)-Catalan numbers: gamma expansions, pattern avoidances, and the (−1)-phenomenon*, Adv. in Appl. Math. 106 (2019), Conjecture 5.11](https://doi.org/10.1016/j.aam.2019.01.009); [arXiv:1805.08945](https://arxiv.org/abs/1805.08945). Vatter's [DMTCS survey, §4](https://doi.org/10.46298/dmtcs.17543) records Qixuan Fu's reported but unwritten proof of the sign part.
 - **Nuttall's conjecture.** [Nuttall, *Wronskians, Cumulants, and the Riemann Hypothesis*, §4.5, Conjecture 1](https://publish.uwo.ca/~jnuttall/det3CAEXP_2.pdf).
