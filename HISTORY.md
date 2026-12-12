@@ -4,6 +4,10 @@
 
 The [Audenaert partial theorem](results/audenaert-norm-compression/) proves the lower inequality for all exponents from one to four thirds via joint concavity of a penalized corner minimum. The [signed extension](results/audenaert-norm-compression/signed.md) treats negative scalar gradients for two columns and proves two-column dual equivalence. A [Stieltjes formula](results/audenaert-norm-compression/stieltjes.md) allows [opposite signed columns](results/audenaert-norm-compression/opposite.md). The [first variation theorem](results/audenaert-norm-compression/endpoint.md) treats trace equality. The [source audit](results/audenaert-norm-compression/interval-audit.md) credits Ma’s two-column reduction and separates the new interval from prior results. The full conjecture remains open.
 
+## 11–12 December 2026 — Catalogue additions
+
+The [publication record for 11–12 December](docs/history-2026-12-11-12.md) links the proofs, counterexamples, source records and verification details for the new catalogue entries.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
