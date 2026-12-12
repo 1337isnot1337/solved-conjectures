@@ -1,0 +1,39 @@
+# Notes on the remaining ladder case of Problem 4.3
+
+**Unfinished argument, 12 December 2026, c5-01.** [Issue 320](https://github.com/1337isnot1337/solved-conjectures/issues/320) remains open. These notes record a possible use of symmetry after the [comb or ladder theorem](../../gyarfas-sumner/general/hasse/PROOF.md) and the [wide rail reduction](../../gyarfas-sumner/general/wide/README.md). The last transfer is missing. No claim of a solution for all combs, all Hasse diagrams or general graphs. No independent review or formal verification.
+
+## Working setting
+
+Write $T_n$ for a path on $n$ vertices with one extra leaf at every vertex. Assume for this discussion a counterexample sequence of finite directed Hasse diagrams without induced $T_n$, with unbounded chromatic number. Take their disjoint union $D$. Choose a vertex ultrafilter $p$ all of whose sets have unbounded chromatic number. Expand the structure by all unary predicates and work in a sufficiently saturated homogeneous elementary extension. Let $P$ be the realizations of $p$ there. This is a complete one-variable type because every parameter-free definable subset of the ground structure has a predicate. An arc with both endpoints in $P$ exists by compactness. For any such arc $x\to y$, an automorphism $\sigma$ takes $x$ to $y$. All properties of fixed finite patterns used below hold by elementarity.
+
+The next observation concerns **an extra assumption**. Suppose there are two unary labels $I,O$ in a linear order with $I(x)\lt O(x)$ and $O(x)=I(y)$ on the arcs in $P$. Use a language containing these labels, with automorphisms preserving the structure. The labels may have arbitrary common fibers. One application to try is a graph mapping to a shift graph by a many-to-one map. The finite shift-union theorem used in the published argument requires control over distinct vertices with the same labels. It does not immediately handle this situation. Obtaining even the extra assumption for arbitrary Hasse diagrams is another gap.
+
+## Comparing siblings
+
+Let $v_i=\sigma^i x$ for integers $i$. These vertices form an induced directed path by the no-bypass property. Fix $z\in P$ with $x\to z$. If $z$ points to some $v_d$ with $2\le d\le n^2$, then $O(z)=O(v_{d-1})\ge O(y)$. Equality forces $d=2$.
+
+Otherwise set $w_i=\sigma^i z$. On the segment from $0$ to $n^2$, these are private neighbors of the spine. For instance, a later spine vertex pointing to $w_i$ would bypass $v_i\to w_i$. An earlier target of an arc from $w_i$ would create a cycle. A coincidence with the next spine vertex is excluded by the missing two-step return, and all other coincidences or extra backward incidences contradict acyclicity or the no-bypass property. Two different $w_i$ cannot coincide since that would give a bypass. A backward arc between them also gives a bypass. These arguments only use indices at distance at most $n^2$.
+
+If no two of the first $n$ private neighbors are joined then we have $T_n$. Thus one forward distance $1\le d\le n-1$ occurs, and by symmetry every translate occurs. If $d\ge2$, use the vertices $w_{jd}$ for $0\le j\lt n$ as the new path and the vertices $v_{jd}$ as leaves. Longer chords of the new path would give bypasses and the leaves are independent by spacing. This too gives $T_n$. Hence $z\to\sigma z$. Since $y\to\sigma z$ we have $O(z)=O(y)$.
+
+Consequently $O(y)$ is minimal among all outputs of successors of $x$ in $P$. Interchanging $y$ and $z$, using an automorphism taking $x$ to $z$, shows that **all successors agree in their output label**. The return case above must then have $d=2$. Either way, two successors have a common successor in $P$. Reversing the arcs and the label order gives the dual assertion. Two vertices share a successor exactly when they share a predecessor, with all witnesses in $P$.
+
+## A bound on the horizontal diameter inside the type
+
+Join distinct vertices horizontally if they share a successor in $P$. Each horizontal component has a single pair of labels and has a unique successor component. Indeed all successors of one vertex lie together, and horizontally adjacent vertices have a common successor. All vertices have successors and predecessors by homogeneity. The dual assertion gives a unique predecessor component, inverse to the successor operation. Along this chain the labels strictly increase. In particular distinct layers cannot meet, and original arcs go only one layer forward.
+
+Take a shortest horizontal path $x_0,\ldots,x_m$. Choose a common successor $y_i$ for each pair $x_i,x_{i+1}$. These $m$ vertices are a shortest horizontal path in the next layer. Consecutive ones have a common predecessor, and any route with $k$ steps from $y_0$ to $y_{m-1}$ gives a route with at most $k+1$ steps from $x_0$ to $x_m$ by choosing a common predecessor at every step and using the specified endpoints. This also covers a route of length zero. An extra arc $x_j\to y_i$ with $j$ outside the pair would shorten the lower path, since it would give horizontal adjacency to both endpoints of the pair.
+
+Iterating gives a triangle with vertices $g_{i,j}$ indexed by $0\le i\le j\le m$. Start with $g_{i,i}=x_i$. Its only arcs are the extensions of an interval by one at either end. The preceding shortest-path argument rules out all extra incidences between adjacent layers and the component chain rules out all others. For $m\ge n+1$ take $g_{1,j}$ for $2\le j\le n+1$ as a path and choose the leaves $g_{0,j}$ and $g_{2,j}$ alternately. The leaves are pairwise nonadjacent and each sees just its own path vertex. This would give $T_n$. The proposed bound on the horizontal diameter in $P$ is therefore $n$.
+
+## Unresolved transfer
+
+The horizontal relation just obtained uses witnesses in $P$. Even the bounded-distance version is only type-definable by this argument. For each fixed finite length and each prescribed $A\in p$, compactness gives some $B\in p$ on which horizontal walks of that length with witnesses in $B$ shorten using witnesses in $A$. The shortened walk need not stay in $B$. Iterating this conclusion for arbitrarily long walks is unjustified. A genuine partition on a single large set with the same neighbor property would give a coloring from a graph of maximum degree two on its classes. The partition on the type alone does not give that contradiction.
+
+A second approach for a many-to-one shift labeling is a descending edge filtration. In the current graph keep $x\to y$ if $O(y)$ is the least output of any successor of $x$ and $I(x)$ the greatest input of any predecessor of $y$. On each finite component these extrema exist wherever needed. If they are denoted by $m(x)$ and $M(y)$, respectively, the new labels are the overlapping triples
+```math
+ I'(x)=(M(x),I(x),O(x)),\qquad O'(x)=(I(x),O(x),m(x)).
+```
+Use sentinels at missing ends and the lexicographic order. At a fixed point the trajectories of labels in both directions are determined on vertices with the same history. The first disagreement of competing labels may occur arbitrarily far along a trajectory. For a deleted edge one can track the preferred choice along a parallel path. A two-step return or a parallel edge can mask the disagreement by disappearing at a previous round. Bounding that delay or exploiting the entire parallel strip remains open. No uniform bound on the number of rounds has been established.
+
+For the original Hasse problem one could also work directly with the automorphism group. With $S$ the set of elements $s$ such that $x\to sx$, apply the same orbit argument with $y=sx$ and $z=tx$. For every $s,t\in S$, either $t^{-1}s^d\in S$ for some $2\le d\le n^2$, or $t^{-1}st\in S$. This alternative does not use the labels. A way to recover comparable labels or a color bound from it would be useful. These are leads only.
