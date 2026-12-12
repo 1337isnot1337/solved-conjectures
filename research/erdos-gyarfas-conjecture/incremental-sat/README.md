@@ -24,13 +24,12 @@ already states the dyadic implication with a stronger absolute bound.
 The interval argument does not handle arbitrary overlapping short cycles.
 
 **Metric alternative under self-review.** The
-[local detour argument](SHORT-DETOURS.md) assumes that near a geodesic
-of d edges the surviving neighbors of each vertex can still be joined
-in at most r steps after deleting the vertex and at most one more.
-With this test within distance $`5r`$ of the geodesic, every even
-length between $`10^{18}r^6`$ and $`d/10`$ occurs, for minimum degree
-three. No upper bound on degree is required. The test can fail in
-general.
+[local detour argument](SHORT-DETOURS.md) needs tests only on a
+d-edge geodesic. At each of its vertices v, assume that the surviving
+neighbors of v can still be joined in at most r steps after deleting v
+and at most one further vertex. Then every even length between
+$`10^{18}r^6`$ and $`d/10`$ occurs, for minimum degree three. No
+upper bound on degree is required. The test can fail in general.
 
 **Computer-assisted theorem.** Every nonempty finite connected simple
 graph of minimum degree at least three and **diameter at most five**

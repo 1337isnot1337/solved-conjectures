@@ -337,6 +337,23 @@ of [the local distance test](SHORT-DETOURS.md).
   have expansion hypotheses absent from both written interval
   arguments here. I did not independently verify them.
 
+From 23:13 to 23:17 UTC the follow-up on tests only along the path
+included `three rails`, `disjoint paths`, `bypass` and `geodesic`
+with names of the problem and of cycle lengths. I compared the
+[38f6ce94 branch update](https://github.com/EvanDashRust/Conjecture-Killers/blob/38f6ce9485aafb1012ba5abd09d5f89995ef3a4e/Research/Erdos64/ASTRA_6_3_RESTART.md),
+including [geodesic contractions](https://github.com/EvanDashRust/Conjecture-Killers/blob/38f6ce9485aafb1012ba5abd09d5f89995ef3a4e/Research/Erdos64/work/astra63/geodesic_signatures.md)
+in a minimum one-defect graph and
+[universal turns](https://github.com/EvanDashRust/Conjecture-Killers/blob/38f6ce9485aafb1012ba5abd09d5f89995ef3a4e/Research/Erdos64/work/astra63/universal_turns.md)
+for certain infinite random graphs. The [density examples](https://github.com/EvanDashRust/Conjecture-Killers/blob/38f6ce9485aafb1012ba5abd09d5f89995ef3a4e/Research/Erdos64/work/astra63/path_density.md)
+show why a large number of switches in a graph need not suffice
+along a single path. I also compared the distinct [corridor
+question](https://github.com/thatnealpatel/proofs/issues/68) for
+the auxiliary graph on higher-degree vertices and the local
+project work on [ordered returns](https://github.com/1337isnot1337/solved-conjectures/pull/1970)
+and [passage changes](https://github.com/1337isnot1337/solved-conjectures/pull/1988).
+The present argument has neither a minimality hypothesis nor
+a bound on vertex counts in short neighborhoods.
+
 The searches do not rule out other quantitative versions of the
 geodesic result. The full conjecture and the case of long local
 detours in general remain unresolved in this work.
