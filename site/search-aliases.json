@@ -1,5 +1,5 @@
 {
-  "grunbaum-even-double-torus": ["Grünbaum", "Grunbaum coloring", "Kotrbčík", "Kotrbcik", "even triangulations", "double torus", "representativity two", "Tait coloring", "Blanuša snarks", "10.1002/jgt.22169"],
+  "erdos-1146-expansion": ["Erdős problem 1146", "Erdos 1146", "essential component", "Schnirelmann density", "binary digit changes", "powers of three", "multiplicatively independent bases", "decimal powers of two", "3-smooth numbers", "Subspace Theorem"],
   "erdos-36-minimum-overlap": ["Erdős problem 36", "Erdos 36", "minimum overlap constant", "signed differences", "window moments", "Swinnerton-Dyer"],
   "akbari-ghandehari-hadian-mohammadian-commuting-graphs": ["Akbari Ghandehari Hadian Mohammadian", "AGHM conjecture", "commuting graph", "finite matrix rings", "M_m(F_q)", "arXiv:2610.37150", "Shahverdi Shahverdi", "Abdollahi", "Dorbidi", "Jacobson radical", "odd matrix rings"],
   "micheli-papikian-drinfeld-isogeny-stabilization": ["Micheli Papikian", "Conjecture 3.10", "arXiv:2604.17080", "Drinfeld module", "supersingular Drinfeld module", "isogeny spaces", "stabilization index", "skew polynomial", "division algebra", "maximal order"],
@@ -18,6 +18,7 @@
   "soukup-complementary-graph-product": ["Lajos Soukup", "Daniel T. Soukup", "Hedetniemi", "arXiv:2610.08027", "Problem 1.4", "complementary graphs", "Countryman line", "finite order dimension", "Boolean combinations of permutation graphs", "Boolean order representations", "Galvin–Shelah four colors", "Aronszajn grid", "well-order threshold", "monochromatic induced matching", "chain graph cover", "semi-open coloring axiom", "SOCA", "bounded proper forcing axiom"],
   "bourin-crossed-heinz": ["Bourin Question 4", "arXiv:0805.1954", "crossed-Heinz inequality", "common scalar shifts", "Ky Fan deficits", "bounded input rank", "gap-independent finite witness"],
   "lambie-hanson-uhrik-disjoint-type-guessing": ["Lambie-Hanson", "Uhrik", "Uhrík", "Question 6.1", "arXiv:2312.01828", "disjoint type guessing", "ladder systems", "bounded depth", "tail-coordinate guessing", "mixed orientations", "role exchange"],
+  "grunbaum-even-double-torus": ["Grünbaum", "Grunbaum coloring", "Kotrbčík", "Kotrbcik", "even triangulations", "double torus", "representativity two", "Tait coloring", "Blanuša snarks", "10.1002/jgt.22169"],
   "erdos-hajnal-ordinal-square-chromatic": ["Erdős Problem 919", "Erdos 919", "ordinal square", "chromatic incompactness", "Erdős Hajnal 1969", "Foreman Laver", "Baumgartner", "relative independence"],
   "chen-khare-sahi-jack": ["Chen Khare Sahi Conjecture 4", "Jack semiring", "normalized Jack differences", "Schur semiring", "majorization", "equation (4.5)", "arXiv:2509.19649"],
   "liang-slice-period": ["0.3102", "Liang Conjecture 4.3", "arXiv:2611.29198", "misere quaternary diagonal period", "period four counterfamily"],
