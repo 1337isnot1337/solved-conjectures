@@ -1,10 +1,14 @@
 # Grünbaum colorings on the double torus
 
-[Issue #1342](https://github.com/1337isnot1337/solved-conjectures/issues/1342) · Research in progress · 11 December 2026
+[Issue #1342](https://github.com/1337isnot1337/solved-conjectures/issues/1342) · Research in progress · 12 December 2026
 
 Does every finite simplicial triangulation of the closed orientable surface of genus two admit an edge coloring with three colors in which every triangle has all three colors? Here and below, “triangle” in a coloring rule means a triangular **face**. In the dual, the question asks for a proper three-edge-coloring of every cubic graph with a polyhedral embedding on that surface.
 
 This is the remaining surface in the orientable classification. See the [source and status check](SOURCES.md). A counterexample needs both a simplicial surface and a proof that **all** colorings fail. In particular a failure of four-vertex-colorability is insufficient, since edge colors can have nonzero periods around handles.
+
+## Even simple triangulations
+
+Two [new reductions](WIDTH-AUDIT.md) apply when every degree is even. An uncolorable double torus has either a nonseparating cycle of length at most four or a cycle of length at most nine separating the handles. If a square separates the handles, a nonseparating cycle of length at most four is necessary. See the [double-cover proof and general width bound](HEIGHTS.md), its [checker](check_heights.py) and the [square proof](SQUARE-PARITY.md). The low-width cases remain open.
 
 ## Even triangulations allowing parallel edges
 
