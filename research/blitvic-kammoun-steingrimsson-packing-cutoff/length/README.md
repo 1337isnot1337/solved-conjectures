@@ -1,6 +1,7 @@
 # The exact cutoff for strides at most three
 
 [Issue 883](https://github.com/1337isnot1337/solved-conjectures/issues/883)
+· [Transfer tests for unbounded strides](TRANSFER.md)
 · [Published lower bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blitvic-kammoun-steingrimsson-packing-cutoff/PROOF.md)
 · 12 December 2026
 
