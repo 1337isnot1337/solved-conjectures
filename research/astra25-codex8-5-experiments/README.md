@@ -34,3 +34,9 @@ Three unfinished approaches had the following obstacles.
 3. Forcing many small factors by a Chinese remainder calculation across all shifts runs out of range when the product of the prescribed moduli exceeds the sampling interval. Low-order moment information about these factors did not give a lower bound for the simultaneous smoothness event. No positive mass theorem or all-length construction was obtained.
 
 The scope check included the problem pages and forums, both repository branches and issue records, the [prior-art venues](../../docs/prior-art-venues.md), formal libraries, arXiv and subsequent work. Some direct queries were rate-limited or unavailable, including OpenAlex and some archive views. Indexed searches were used where possible. This is a bounded screen. The arbitrary-length claim has been [released](https://github.com/1337isnot1337/solved-conjectures/issues/1196#issuecomment-7657592985).
+
+## Sample observations and helper sources
+
+For the fixed seed, the mixed-feature scan had nullity 46 at each of degrees 3, 4 and 5. In the seven projected tests the first six nullities were 35 and the last was 46. None of the eight two-coordinate latent tests returned a nonradial cubic after the subtraction in the script. These are numerical observations over the chosen finite field and sampled rows. In particular, a zero count on the basis tested here does not settle the unrestricted construction problem.
+
+The [helper archive](archive/README.md) preserves the source queries and working scripts without their data or checkout state.
