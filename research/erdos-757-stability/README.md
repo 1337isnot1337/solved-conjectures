@@ -6,6 +6,12 @@
 
 Suppose every four points of a finite set of reals determine at least five distances. Draw a triple for every three-term progression. Let $N$ count all points, $n$ the nonisolated points, $m$ the triples, and $c$ the nontrivial components. Let $h$ be the largest size of a subset with all positive distances distinct.
 
+## Six elevenths
+
+The [new proof](THIRTY-THREE.md) gives the sparse I11 inequality $11\tau\le3n+2m$ of [Turcotte, Section 7](https://github.com/hturcotte1/Erdos-757/blob/19e4584ad10efc9dcff1c781035a97eaeb098fc4/results/FINAL_REPORT.md). It uses $33\tau\le8n+7m+4$ on connected critical systems, where every edge deletion lowers the minimum transversal size. It follows that $h\ge(6N+4c)/11$. The gap to the construction is $1/99$ in density.
+
+The [ten-point](check_thirteen.py), [four-colour](check_leaf.py) and [attachment checks](check_thirty_three.py) are part of the argument. The last checks 87,140,145 ways of attaching a new point on three triples to the remaining leaf cases. This is a candidate proof without independent review. The earlier bounds and intermediate steps below are historical.
+
 ## Thirteen twenty-fourths
 
 The [new proof](TWENTY-FOUR.md) gives a candidate lower bound of $13/24$ using
@@ -28,9 +34,9 @@ Here $\tau$ denotes the minimum number of points meeting all triples. The proof 
 
 The [finite check](check_thirteen.py) tests deletion counts and enumerates completions with ten vertices and seven edges after fixing the leaf and its two outer edges. It finds 372 admissible labelings when those two edges are disjoint and 318 when they intersect. Exactly two types with the distinguished leaf are tight, with 32 and 33 minimum transversals, agreeing with [the earlier examples](ZERO.md). These checks do not prove the general inequality. The proof is written, with no independent review or Lean verification.
 
-## The remaining 6/11 case
+## Earlier partial reduction for 6/11
 
-The [I11 leaf classification](LEAF.md) shows that under the smaller-system induction hypothesis the only connected subcubic zero-slack systems with a leaf are a single edge and the two ten-point examples. It uses a [finite obstruction and extension check](check_leaf.py). In particular a smallest violation of the [6/11 proposal](I11.md) must have slack minus one. The slack-one component after a cubic deletion remains an obstruction.
+The [I11 leaf classification](LEAF.md) shows that under the smaller-system induction hypothesis the only connected subcubic zero-slack systems with a leaf are a single edge and the two ten-point examples. It uses a [finite obstruction and extension check](check_leaf.py). In particular a smallest violation of the [6/11 proposal](I11.md) must have slack minus one. That approach stopped at the slack-one component after a cubic deletion.
 
 ## Earlier uniform gain
 

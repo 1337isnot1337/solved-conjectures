@@ -1,4 +1,4 @@
-"""The two finite reductions in LEAF.md. Standard library only."""
+"""The finite reductions for LEAF.md and THIRTY-THREE.md. Standard library only."""
 
 from collections import Counter
 from functools import reduce
@@ -88,8 +88,7 @@ def supports():
 
     def extend(need, chosen, start):
         if not any(need):
-            if sum(t.bit_count() == 3 for t in chosen) <= 4:
-                yield chosen
+            yield chosen
             return
         for index in range(start, len(masks)):
             t = masks[index]
