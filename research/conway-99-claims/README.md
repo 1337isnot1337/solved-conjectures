@@ -1,9 +1,10 @@
 # What the 51 vertices outside a square determine
 
-[Conway's 2017 Problem 2](https://oeis.org/A248380/a248380.pdf#page=1) · [Issue 1352](https://github.com/1337isnot1337/solved-conjectures/issues/1352) · [Claim audits and prior work](AUDIT.md) · [Rigidity proof](RIGIDITY.md) · [Finite checks](check.py)
+[Conway's 2017 Problem 2](https://oeis.org/A248380/a248380.pdf#page=1) · [Issue 1352](https://github.com/1337isnot1337/solved-conjectures/issues/1352) · [Claim audits and prior work](AUDIT.md) · [Rigidity proof](RIGIDITY.md) · [Cap witnesses](FOREST.md) · [Finite checks](check.py)
 
 **Partial results, 12 December 2026.** Let $`F`$ be the graph on the 51 vertices outside the closed neighborhoods of the four corners of an induced square in a hypothetical $`\mathrm{srg}(99,14,1,2)`$. We use the same symbols for graphs and adjacency matrices. The [prior reconstruction by mxym](https://github.com/mxym/math/blob/08aa76b1bf8930a5745eb02af9cf49525ec1d5f9/research/conway-99/unpublished-neighbor-sieve/square-exterior.md) tests proposed exteriors by searching for binary contact rows. Here we obtain the following restrictions from $`F`$ alone.
 
+* [The ordinary sites touching a cap induce a forest](FOREST.md) at every square, with at most six edges. Four marked corners are impossible. The degree vector of $`F`$ and its adjacency give the exact number of those forest edges.
 * The characteristic polynomial of the graph induced on the 44 neighbors of the square outside its corners is forced. We determine both multiplicities of full-graph eigenvectors supported there. The formulas include rank loss.
 * A contact lattice has a forced index factor of 2,880. At full rank its index also has a power of seven controlled by the Seidel rank. Both the rank and the full-rank index can be read from $`F`$.
 * **If the contact lattice has rank 44 and index 20,160, the exterior determines the entire graph with its distinguished square up to an isomorphism fixing every labeled exterior point.** In particular, every automorphism of this exterior extends to a full graph automorphism preserving the square. The proof uses a restriction on level-seven orthogonal matrices that also holds independently of the square hypothesis.

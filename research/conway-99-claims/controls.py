@@ -86,6 +86,68 @@ def verify(name, a):
     print(name, roots, "rank", rank(N), "supported", supported)
 
 
+def bits(mask):
+    while mask:
+        low = mask & -mask
+        yield low.bit_length() - 1
+        mask ^= low
+
+
+def check_moments(a, k):
+    """Visit each induced square once, using exact neighbor-set intersections."""
+    n = len(a)
+    adj = [sum(1 << int(j) for j in np.flatnonzero(row)) for row in a]
+
+    def between(x, y):
+        return sum((adj[i] & y).bit_count() for i in bits(x))
+
+    count = refined = 0
+    for i in range(n):
+        for j in range(i + 1, n):
+            if a[i, j]:
+                continue
+            x, y = bits(adj[i] & adj[j])
+            if i > x:
+                continue
+            roots = (i, x, j, y)
+            corners = sum(1 << v for v in roots)
+            shell = adj[i] | adj[x] | adj[j] | adj[y]
+            tips = [adj[u] & adj[v] for u, v in zip(roots, roots[1:] + roots[:1])]
+            assert all(z.bit_count() == 1 for z in tips)
+            caps = sum(tips)
+            assert caps.bit_count() == 4
+            ordinary = shell & ~(caps | corners)
+            far = ((1 << n) - 1) ^ shell
+            # The two lists record ordinary and exterior contacts per cap.
+            rows = [adj[next(bits(t))] for t in tips]
+            witnesses = [row & ordinary for row in rows]
+            contacts = [row & far for row in rows]
+            singles = doubles = 0
+            for row in witnesses:
+                assert not row & doubles
+                doubles |= singles & row
+                singles ^= row
+            h = between(caps, caps) // 2
+            marks = doubles.bit_count()
+            assert not h * marks and singles.bit_count() == 8 - 4 * h - 2 * marks
+            assert between(doubles, singles | doubles) == 0
+            twice_edges = between(singles, singles)
+            product_sum = 0
+            for u in range(4):
+                for v in range(u, 4):
+                    value = between(contacts[u], contacts[v])
+                    product_sum += value if u == v else 2 * value
+                    if h == marks == 0:
+                        base = 2 * k - 12 - (k - 6) * (u == v)
+                        assert value == base + between(witnesses[u], witnesses[v])
+            assert product_sum == 28 * (k - 6) + 2 * (18 - k) * h + 4 * marks + twice_edges
+            count += 1
+            refined += h == marks == 0
+    assert 4 * count == n * (n - 1 - k)
+    print("squares", count, "four-column cases", refined)
+
+
 if __name__ == "__main__":
     for graph_name, adjacency in examples(sys.argv[1]):
         verify(graph_name, adjacency)
+        check_moments(adjacency, int(adjacency[0].sum()))
