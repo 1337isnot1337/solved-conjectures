@@ -44,6 +44,12 @@ jobs:
           python3 results/bourin-crossed-heinz/verify_gap_grid.py
           python3 results/bourin-crossed-heinz/verify_fixed_input_rank.py
           python3 results/bourin-crossed-heinz/verify_input_rank_schur.py
+      - name: Verify the rainbow two-triangle theorem for Cayley colorings
+        run: |
+          python3 docs/research-results/erdos-tuza-rainbow-triangles/palettes.py
+          python3 docs/research-results/erdos-tuza-rainbow-triangles/four_vertex.py
+          python3 docs/research-results/erdos-tuza-rainbow-triangles/verify_five_palette_certificate.py
+          python3 docs/research-results/erdos-tuza-rainbow-triangles/check_progression.py
       - name: Check Stanley subdivision and repeated-branch reconstruction
         run: |
           python3 docs/research-results/stanley-tree-subdivisions/verify_leaf_surplus.py

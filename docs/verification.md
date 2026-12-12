@@ -266,6 +266,19 @@ For the [order classification](../results/erdos-hajnal-ordinal-square-chromatic/
 
 The new step is a written graph transfer, not a numerical test. Check the cofinal row-color lower bound and the small projected-component upper bound in the [proof](../results/erdos-hajnal-ordinal-square-chromatic/PROOF.md). The [audit](../results/erdos-hajnal-ordinal-square-chromatic/AUDIT.md) records the original statement, the forcing references and an alternate local proof. The [review](../results/erdos-hajnal-ordinal-square-chromatic/REVIEW.md) gives an internal independent check and the finite-power extension. No Lean verification is claimed.
 
+## Erdős–Tuza's two-triangle problem
+
+The [Cayley density theorem](research-results/erdos-tuza-rainbow-triangles/all-cayley.md) uses four checks with the Python standard library. Keep assertions enabled.
+
+```sh
+python3 docs/research-results/erdos-tuza-rainbow-triangles/palettes.py
+python3 docs/research-results/erdos-tuza-rainbow-triangles/four_vertex.py
+python3 docs/research-results/erdos-tuza-rainbow-triangles/verify_five_palette_certificate.py
+python3 docs/research-results/erdos-tuza-rainbow-triangles/check_progression.py
+```
+
+They classify 1,024 palette families, bound the four- and five-vertex integer scores and verify a lower bound of 16 on 90,798 orbit extensions. [Audit](research-results/erdos-tuza-rainbow-triangles/audit-cayley.md)
+
 ## Tree reconstruction after long subdivisions
 
 Run `python3 docs/research-results/stanley-tree-subdivisions/verify_core_splits.py` to check recovery of the full labeled core and its internal lengths from oriented cut sizes across 267 reduced trees. Two controls exercise cuts into equal halves. [Verifier](research-results/stanley-tree-subdivisions/verify_core_splits.py) · [Mathematical review](research-results/stanley-tree-subdivisions/ARBITRARY-CORE-REVIEW.md)

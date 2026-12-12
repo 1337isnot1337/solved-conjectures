@@ -30,6 +30,10 @@ No formalization is registered.
 [Proof, review and checks](../results/erdos-arbitrary-cardinal-bipartization/).
 
 
+## Erdős–Tuza’s two-triangle problem
+
+[Positive density for Cayley colorings](research-results/erdos-tuza-rainbow-triangles/all-cayley.md) has a computer-assisted written proof with [integer checks](research-results/erdos-tuza-rainbow-triangles/audit-cayley.md#proof-checks). No Lean verification. The full problem remains open.
+
 ## Tree reconstruction after long subdivisions
 
 Arbitrary-core reconstruction has an independently reviewed written proof and a finite Python check of labeled splits and internal lengths. It has no Lean formalization. [Review and scope](research-results/stanley-tree-subdivisions/ARBITRARY-CORE-REVIEW.md)
