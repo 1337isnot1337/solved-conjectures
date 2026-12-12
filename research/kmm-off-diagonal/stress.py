@@ -2,13 +2,13 @@
 import numpy as np
 
 
-def check(a, b, V, groups, D):
+def check(a, b, V, groups, D, general=False):
     n = len(a)
-    B = np.block([[np.diag(a), V], [V.conj().T, np.diag(b)]])
+    B = np.diag(np.r_[a, b])+V if general else np.block([[np.diag(a), V], [V.conj().T, np.diag(b)]])
     lam, basis = np.linalg.eigh(B)
     tol = 1e-7
     v = np.linalg.norm(V, 2)
-    assert v < np.sqrt(3)/2
+    assert v < (0.5 if general else np.sqrt(3)/2)
     assert np.min(np.abs(a[:, None]-b)) >= D-1e-11
     alpha = np.sqrt(3/8)*(1-1/(2*D-1)**0.5)
     selected = np.zeros(len(lam), dtype=bool)
@@ -26,8 +26,13 @@ def check(a, b, V, groups, D):
         assert beta < 0.5+tol
         h = np.abs(b-c)-r
         G = np.where(h <= 1e-8, -1, 2*h-1+h*(h-2)/(r+1))
-        value = np.max(np.linalg.eigvalsh(W.conj().T @ (G[:, None]*W)))
-        assert value <= -2*(0.75-v*v)/(3+2*r)+tol
+        weight = W.conj().T @ (G[:, None]*W)
+        if general:
+            value = np.max(np.linalg.eigvalsh(weight+U.conj().T @ U))
+            assert value <= -(1-4*v*v)/(2*r+1)+tol
+        else:
+            value = np.max(np.linalg.eigvalsh(weight))
+            assert value <= -2*(0.75-v*v)/(3+2*r)+tol
         blocks.append((beta, value))
     assert sum(selected) == len(b)
     Wfull = basis[n:, selected]
@@ -35,7 +40,7 @@ def check(a, b, V, groups, D):
     return np.max(blocks, axis=0)
 
 
-def sample(rng, count):
+def sample(rng, count, general=False):
     num_groups = 0
     largest = np.array([0., -np.inf])
     for i in range(count):
@@ -63,7 +68,15 @@ def sample(rng, count):
             V = np.linalg.svd(V, full_matrices=False)
             V = V[0] @ V[2]
         V *= (np.sqrt(3)/2-1e-6)/np.linalg.norm(V, 2)
-        largest = np.maximum(largest, check(a, b, V, groups, D))
+        if general:
+            square = (len(a)+len(b),)*2
+            V = rng.normal(size=square)+1j*rng.normal(size=square)
+            V = V+V.conj().T
+            if i % 3 == 0:
+                # Near the boundary, shift adjacent parts towards one another.
+                V += np.diag(np.r_[np.ones(len(a)), -np.ones(len(b))])*75
+            V *= (0.5-1e-6)/np.linalg.norm(V, 2)
+        largest = np.maximum(largest, check(a, b, V, groups, D, general))
         num_groups += len(groups)
     print(count, "block matrices and", num_groups, "intervals passed.")
     print("Largest opposite squared norm and compressed weight", largest)
@@ -73,3 +86,4 @@ if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Run with assertions enabled.")
     sample(np.random.default_rng(1657), 1024)
+    sample(np.random.default_rng(1665), 1024, general=True)

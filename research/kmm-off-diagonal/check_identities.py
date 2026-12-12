@@ -16,6 +16,8 @@ def algebra():
          h*(h-2)*(h+2*r)*(2*r+1)*(h+2*r+2)/(r+1)**2),
         ((r+R(1, 2))+(2*h-1)/2, r+h),
         ((v*v/2-R(3, 8))*4/(3+2*r), -2*(R(3, 4)-v*v)/(3+2*r)),
+        ((r+1)**2/(2*r+2), R(1, 4)+(2*r+1)/4),
+        (R(3, 4)+(3+2*r)*z/4-(R(1, 4)+(2*r+1)*z/4), (1+z)/2),
     ]
     for lhs, rhs in equalities:
         assert cancel(lhs-rhs) == 0
@@ -25,7 +27,7 @@ def algebra():
     scale = 1+a/(2*r+1)
     assert cancel((s-z)**2+a*z*z/(2*r+1) -
                   (scale*(z-s/scale)**2+s*s*a/(2*r+1+a))) == 0
-    print("Seven symbolic identities passed.")
+    print("Nine symbolic identities passed.")
 
 
 def test_intervals():

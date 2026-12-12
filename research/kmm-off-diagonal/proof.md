@@ -1,4 +1,4 @@
-# The sharp off-diagonal subspace threshold
+# Sharp thresholds for spectral subspace perturbation
 
 ## Theorem
 
@@ -6,11 +6,13 @@ Let $`A`$ be a self-adjoint operator on a complex Hilbert space,
 possibly unbounded. Suppose its spectrum is the union of two
 nonempty closed sets $`\sigma_0,\sigma_1`$ with
 $`d=\mathrm{dist}(\sigma_0,\sigma_1)>0`$. Let $`P_i=E_A(\sigma_i)`$.
-Suppose $`V`$ is bounded and self-adjoint and
-```math
-P_0 V P_0=P_1 V P_1=0,\qquad
-\|V\|<\frac{\sqrt3}{2}d.
-```
+Let $`V`$ be bounded and self-adjoint. Use one of the following
+two hypotheses, with its corresponding constant $`\kappa`$.
+
+- **General perturbations.** $`\kappa=1/2`$ and $`\|V\|<\kappa d`$.
+- **Off-diagonal perturbations.** $`\kappa=\sqrt3/2`$,
+  $`P_0VP_0=P_1VP_1=0`$ and $`\|V\|<\kappa d`$.
+
 Put $`B=A+V`$ on the domain of $`A`$. Write $`O_a(S)`$ for the
 open $`a`$-neighborhood of a set $`S`$ in the real line. Then
 ```math
@@ -18,12 +20,14 @@ Q_i=E_B(O_{d/2}(\sigma_i))
 \qquad\text{satisfy}\qquad
 \|P_i-Q_i\|<1\quad(i=0,1).
 ```
-This is the Case I conjecture of
-[Kostrykin, Makarov and Motovilov](https://arxiv.org/abs/math/0306025)
-in the generality of [Seelmann (1.1)–(1.4)](https://arxiv.org/abs/1412.6294v2).
+The two questions are due to Kostrykin, Makarov and Motovilov.
+See the [original generic question](https://arxiv.org/abs/math/0203240v3)
+and the [Case I off-diagonal conjecture](https://arxiv.org/abs/math/0306025v2).
+We use the operator setting of [Seelmann's problem (i)](https://arxiv.org/abs/1310.4360)
+and [its off-diagonal counterpart](https://arxiv.org/abs/1412.6294v2).
 
 Here is a quantitative version. Choose any $`b`$ with
-$`2\|V\|/\sqrt3\lt b\lt d`$ and put
+$`\|V\|/\kappa\lt b\lt d`$ and put
 ```math
 D=d/b,\qquad
 a_D=\sqrt{3/8}\left(1-\frac1{\sqrt{2D-1}}\right).
@@ -37,14 +41,16 @@ angle estimate below it.
 Divide both operators and the two spectral sets by $`b`$. Spectral
 projections are unchanged with the correspondingly scaled sets.
 Use $`A,V,\sigma_i`$ for the normalized data from now on. Their
-separation is at least $`D>1`$ and $`\|V\|=v<\sqrt3/2`$. We allow
+separation is at least $`D>1`$ and $`\|V\|=v<\kappa`$. We allow
 the separation to exceed $`D`$ so the same notation will also apply
 on truncating the spectrum. Use neighborhoods of radius $`D/2`$.
 
 For every $`0\le t\le1`$, the spectrum of $`B_t=A+tV`$ lies at distance
-at most $`1/2`$ from $`\mathrm{spec}(A)`$. We give the short argument
-needed here. For a real number $`z`$ with distance at least $`1/2`$,
-let $`J=\mathrm{sign}(A-z)`$, a self-adjoint unitary. In the real
+at most $`1/2`$ from $`\mathrm{spec}(A)`$. For the general case,
+at a real $`z`$ with distance at least $`1/2`$ we have
+$`\|tV(A-z)^{-1}\|\le 2v<1`$, so $`B_t-z`$ is invertible.
+
+For the off-diagonal case and such a point $`z`$, let $`J=\mathrm{sign}(A-z)`$, a self-adjoint unitary. In the real
 part of $`\langle (B_t-z)x,Jx\rangle`$, cross terms between the
 spectral sides below and above $`z`$ cancel by self-adjointness.
 On each side split $`x`$ according to $`P_0,P_1`$. If both parts
@@ -103,7 +109,9 @@ calculus. Write $`R_j=E_{A_1}(I_j)`$. Then $`G_j`$ is $`-I`$
 on the range of $`R_j`$ and at least $`3I`$ on its orthogonal
 complement.
 
-The main step is a [local estimate](local.md). For every
+The two hypotheses give the following local estimate by different
+arguments. See the [general perturbation lemma](generic.md) and the
+[off-diagonal lemma](local.md). For every
 $`y_j\in\mathcal Y_j(1)`$, writing $`w_j=P_1y_j`$, it gives
 ```math
 \|w_j\|^2\ge\tfrac12\|y_j\|^2,\qquad
@@ -203,8 +211,12 @@ $`P_i`$ passes to the limit by testing on each vector.
 
 ## Sharpness
 
-In the original units take $`A=\mathrm{diag}(0,d)`$ and $`V`$ with
-both off-diagonal entries $`\sqrt3\,d/2`$ and zero diagonal. The two
+In the original units take $`A=\mathrm{diag}(0,d)`$ with
+$`\sigma_1=\{0\}`$. For general perturbations use
+$`V=\mathrm{diag}(d/2,-d/2)`$. Then $`B=(d/2)I`$, so the open
+neighborhood gives $`Q_1=0`$ and $`\|P_1-Q_1\|=1`$.
+
+For the off-diagonal case take $`V`$ with both off-diagonal entries $`\sqrt3\,d/2`$ and zero diagonal. The two
 perturbed eigenvalues are $`-d/2,3d/2`$. For $`\sigma_1=\{0\}`$ the
 specified open neighborhood gives $`Q_1=0`$, while $`P_1`$ has rank
 one. Thus the strict threshold cannot be increased.

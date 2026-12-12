@@ -1,6 +1,6 @@
-# Two estimates on one spectral interval
+# The off-diagonal local estimate
 
-This is the local step in the [off-diagonal threshold proof](proof.md).
+This proves the [local step](proof.md#intervals-in-the-bounded-case) for an off-diagonal perturbation.
 We work with bounded operators. Center the selected interval at zero
 and let its radius be $`r\ge0`$. On $`\mathcal H_0\oplus\mathcal H_1`$
 write the centered operator and its perturbation as
