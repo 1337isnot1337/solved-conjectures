@@ -1,6 +1,6 @@
 # Fewer real than nonreal embeddings
 
-Use the notation and two-representation assumption of the [main proof](README.md). Suppose the dice are unfair. Let x be the first fractional weight of one die and K the common field. Let r denote the number of real embeddings of K and s the number of pairs of conjugate nonreal embeddings.
+Use the notation and two-representation assumption of the [main proof](embeddings.md). Suppose the dice are unfair. Let x be the first fractional weight of one die and K the common field. Let r denote the number of real embeddings of K and s the number of pairs of conjugate nonreal embeddings.
 
 **Claim.** We have $`340^r\lt320^{2s}`$, in particular $`r\lt2s`$.
 

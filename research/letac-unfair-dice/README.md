@@ -1,131 +1,112 @@
-# Real embeddings and Letac's dice conjecture
+# Letac’s dice conjecture with at most two representations per sum
 
 [Green, Problem 28](https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.28) · [Issue #1491](https://github.com/1337isnot1337/solved-conjectures/issues/1491) · 12 December 2026
 
-Let two independent dice have arbitrary finite sets of distinct integer labels. If the sum is uniform on its support, must each die be uniform on its own support? This is Letac's conjecture. Equivalently, must the two monic nonnegative real factors of a polynomial with coefficients zero or one themselves have coefficients zero or one?
+**Theorem.** Let X and Y be independent random variables with finite supports S and T in the integers. Suppose X + Y is uniform on its support and every integer has at most two representations as $`i+j`$ with $`(i,j)\in S\times T`$. Then X and Y are both uniform on their supports. In fact every attainable sum has exactly one representation.
 
-**Partial theorem.** Suppose every attainable sum has at most two representations. Let K be the field generated over the rationals by the probabilities of either die. Let r be its number of real embeddings and s its number of conjugate pairs of nonreal embeddings. If either of the following holds, both dice are fair.
+**Scope.** This is a partial result on Letac’s conjecture. The supports may have arbitrary gaps, and the probabilities have no degree or cardinality restrictions. In the unrestricted problem, a counterexample would have to make some sum in at least three ways. The proof uses the exact partner of a single term at a two-term sum.
 
-* $`s\le1`$.
-* $`r\ge 2s`$, so at least half of the embeddings are real.
+## Proof at a glance
 
-In particular, this settles **all degrees at most four** under the representation bound, regardless of the numbers of labels or distinct weights. In a counterexample, one needs at least two nonreal pairs and strictly more nonreal than real embeddings. Degree five with one real embedding remains possible by these tests.
+Normalize each die so that its largest weight is one. The first two fractional weights sum to one. Write a and b for the minimum weights. We assume at least one die is unfair and derive contradictions in two cases.
 
-The [totally real case](https://hexagonmath.org/2612.00827v1) was known without the representation bound. The first step here shows that **every real embedding** takes the weights back into the probability interval after normalization. The case of one nonreal pair follows from the local system on a difference triple forced by [twinheterodox, §5](https://hexagonmath.org/2612.00755v1). For the proportion of real embeddings we use [a separate auxiliary polynomial](signature.md) and [bounds on the first fractional weight](restrictions.md).
+1. [The minima sum to one.](paths.md) At the first fractional label of one die we follow the partners of the labels on the other die. Two paths must meet. Their lengths give a polynomial of small coefficient norm with a small algebraic integer root, which is impossible.
+2. [The minima sum to less than one.](count.md) We count missing and repeated images in the partner maps for **all** labels of minimum weight on the first die. Each missing image can be used only once in this count. Equality forces a second weight class. [Repeating the count](second.md) there forces a fractional weight above the maximum.
 
-**Open scope.** The general two-representation case and the unrestricted conjecture remain open here. A third representation can destroy both the complement rule and the triple equations.
+Both arguments use the following facts. The partner maps and difference triples are from [twinheterodox, §5](https://hexagonmath.org/2612.00755v1). The common maximum and the argument with products of indicator polynomials are from [C. D. Long, §§4–5](https://github.com/octonion/unfair_dice/blob/30e4820264521cabf5d4cfea66468ea2688d92fb/research/arithmetic/coefficient_fields.md). We include proofs.
 
-## Normalization
+## Weights and partners
 
-Let the supports be S and T. Translate their smallest elements to zero. On each die divide the probabilities by the largest probability, obtaining weights $`a_i`$ and $`b_j`$. The probability of the least sum comes from the pair of least labels alone. The product of the largest probabilities cannot exceed this probability because it contributes to an attainable sum. Thus both weights at zero are one. The same holds at both upper endpoints. The polynomials
-
-```math
-A(X)=\sum_{i\in S}a_iX^i,\qquad
-B(X)=\sum_{j\in T}b_jX^j,\qquad
-C(X)=A(X)B(X)=\sum_{s\in S+T}X^s
-```
-
-are monic. All weights are algebraic integers, being signed elementary symmetric functions of roots of the monic integer polynomial C. Division of C by either factor shows that both weight lists generate the same number field K. Normalizing probabilities to weights and back uses only field operations. Hence the field generated by either list of probabilities is K as well.
-
-Conversely, for a factorization into monic nonnegative real polynomials, remove any initial powers of X. The constant coefficients now have product one and each is at most one by comparison with the term from the leading coefficient of the other factor. They both equal one. Dividing the factors by their values at one gives probability generating functions with uniform sum.
-
-Call a weight strictly between zero and one **fractional**. If any weight is fractional, let f be the first such position on either die. In the coefficient of degree f, all products of two weights at earlier positions are integers. Hence both dice have a fractional weight at f and
+Translate the least labels to zero. Divide each die’s probabilities by its largest probability to obtain weights $`a_i,b_j`$ for $`i\in S,j\in T`$. The sum of the two least labels has just one representation. Its probability is at least the product of the two largest probabilities, since that product contributes to an attainable sum. Hence both least labels have weight one. The same holds for the greatest labels. Thus
 
 ```math
-a_f+b_f=1.
+\left(\sum_{i\in S}a_i z^i\right)
+\left(\sum_{j\in T}b_j z^j\right)
+=\sum_{n\in S+T}z^n.
 ```
 
-In particular the only alternative to two fair dice has both dice unfair.
+Both factors are monic. Each weight is an algebraic integer, being up to sign an elementary symmetric function of roots of the monic polynomial on the right. In particular no product of two weights is $`1/2`$.
 
-## Positivity at every real embedding
-
-For two representations of the same sum, their products add to one. For a unique representation the product is one. These identities survive every embedding.
-
-At a real embedding write $`u_i,v_j`$ for the supported weights after applying the embedding. All are nonzero. Suppose some is negative. A negative product then exists by pairing with a weight one. Let m and M be the smallest and largest products over all pairs of labels. Since every product other than one has a complementary partner,
+A **unit label** has weight one. A **fractional label** has weight strictly between zero and one. Suppose some label is fractional and let d be the first such label on either die. All terms at total d using two positive labels have integral weight. Thus both dice have label d, and
 
 ```math
-m\lt0,\qquad M=1-m>|m|.
+x=a_d,\qquad y=b_d,\qquad x+y=1,\qquad 0\lt x,y\lt1.
 ```
 
-Indeed $`1-m`$ occurs, so $`M>1`$, and then $`1-M`$ occurs as well.
+Every pair whose product of weights is below one has a unique **partner**, the other pair at the same total. Its product is the complement of the first product.
 
-In each factor take the largest absolute weight. Their product of magnitudes is M. All weights of that magnitude in a given factor have the same sign, and the two signs agree, since a product of $`-M`$ is impossible. Every pair giving M uses both of these dominant weights. Every pair giving m uses at least one of them. In fact its two signs disagree. The entry with the dominant sign must have the largest magnitude available in its factor, or increasing that magnitude would give a product strictly below m.
-
-Take the **least sum of labels** carrying either extreme. This sum carries both, on two distinct pairs. In at least one factor the two weights are equal by the preceding paragraph. Now pair the smaller first label with the smaller second label. The two original first labels differ, and so do the second labels, in the opposite order. Hence the new sum is strictly smaller, but its product is still one of m and M because the weights in one factor coincide. This is impossible.
-
-All supported weights at this embedding are therefore positive. Pairing with an endpoint of weight one in the other factor shows that each is at most one. Fractional weights remain strictly below one by injectivity.
-
-## The local obstruction
-
-Suppose there are three distinct pairs $`(p_i,q_i)\in S\times T`$ with the same difference. For each pair of distinct indices j and k the two representations
+For a fixed fractional label i on the first die, put $`t=a_i`$. For every $`j\in T`$ define $`\phi_i(j)=h`$ by taking $`(p,h)`$ to be the partner of $`(i,j)`$. Then
 
 ```math
-p_j+q_k=p_k+q_j
+i+j=p+h,\qquad a_p b_h=1-t b_j,\qquad h\ne j.
 ```
 
-are distinct. Assume each of these three cross sums has exactly two representations. In this paragraph there is **no assumption on any other sum**. With $`x_i=a_{p_i}`$ and $`y_i=b_{q_i}`$, we have
+**Omission.** When $`i=d`$, this map misses $`\max T`$. Indeed, an image $`h=\max T`$ would require $`j\lt h`$, so $`p\lt d`$. Both partner weights would be one. The analogous statement holds with the dice exchanged.
+
+**Difference bound.** At most three pairs can give the same difference $`i-j`$. Indeed, let their weights be $`(s_\ell,t_\ell)`$, one pair for each index $`\ell`$. For distinct indices the two cross terms have the same sum of labels and exhaust it. Thus the matrix with entries
 
 ```math
-x_jy_k+x_ky_j=1\qquad(j\ne k).
+1-s_\ell t_m-s_m t_\ell
 ```
 
-Multiply the equations for the pairs ij and ik by $`x_k`$ and $`x_j`$, respectively, and subtract the equation for jk multiplied by $`x_i`$. This gives
+is diagonal with nonzero diagonal, yet it is a sum of three matrices of rank at most one.
+
+**Collisions.** If distinct j and k have image h with partners $`(p,h),(q,h)`$, then
 
 ```math
-2x_jx_ky_i=x_j+x_k-x_i\qquad(\{i,j,k\}=\{1,2,3\}).
+i-h=p-j=q-k,\qquad a_p b_k+a_q b_j=1.
 ```
 
-**Embedding test.** There is no field embedding into the complex numbers under which all six images have modulus at least one.
-
-Indeed, let $`z_i,w_i`$ denote the images of $`x_i,y_i`$, put $`u_i=|z_i|^2`$, and set $`Z=z_1+z_2+z_3`$. For each i take j and k to be its two complementary indices. The last identity gives
+The three pairs in the difference identity exhaust this difference. In particular no image has more than two inputs. Substituting the two partner products gives
 
 ```math
-4\sum_{i=1}^3 u_ju_k |w_i|^2
-=\sum_{i=1}^3 |Z-2z_i|^2
-=4\sum_{i=1}^3 u_i-|Z|^2.
+b_h=b_j+b_k-2t b_j b_k. \tag{1}
 ```
 
-If all six moduli are at least one, the left side is at least $`4\sum_i u_j u_k`$. Writing $`v_i=u_i-1\ge0`$ gives
+We have $`b_j\ne b_k`$ and $`a_p\ne a_q`$. Equality on either side would imply both equalities and make each cross term $`1/2`$.
+
+## Weight classes and their products
+
+Let $`A_s=\{i\in S:a_i=s\}`$ and $`B_s=\{j\in T:b_j=s\}`$. We also use a set of labels for its indicator polynomial, for instance $`A_s(z)=\sum_{i\in A_s}z^i`$. Every product $`A_s B_t`$ has coefficients zero or one. A repeated sum would give two identical products of weights, each $`1/2`$. This also gives uniqueness of differences between the two classes, since a repeated difference gives a repeated sum by crossing.
+
+**Rectangle lemma.** An identity $`D E=U H`$ is impossible when D is a nonempty fractional class of the first die, $`U=A_1`$ and E and H are nonempty classes of the second die. Indeed,
 
 ```math
-\sum_i u_j u_k-\sum_i u_i
-=\sum_i v_i+\sum_{i\lt j}v_i v_j\ge0.
+(U E)(D H)=(D E)^2.
 ```
 
-But $`Z\ne0`$, since it is the image of a strictly positive real number. This proves the test.
+Remove the lowest powers of z from each of the three products, preserving the identity. The resulting polynomials have constant term one and coefficients zero or one. If their coefficients agree below degree n, the two coefficients on the left at degree n must add to twice the corresponding coefficient of the polynomial being squared. All three must agree. By induction, the normalized products coincide. Comparing the first and third shows that U and D are translates. This is impossible since U contains both endpoints of S and D contains neither.
 
-## At most one nonreal pair
+## The common fractional maximum
 
-If all embeddings are real, a fractional weight has positive integral norm strictly less than one by the positivity result. Otherwise suppose there is just one pair of nonreal embeddings. Write $`\sigma`$ for one of them. Every supported weight c satisfies
+Let a and b be the least weights of the two dice. Relabel the dice so $`a\le b`$. Then
 
 ```math
-1\le N_{K/\mathbb Q}(c)
-=|\sigma(c)|^2\prod_{\rho\ \mathrm{real}}\rho(c)
-\le |\sigma(c)|^2.
+a+b\le1,\qquad a\lt1/2,\qquad M=1-ab>3/4.
 ```
 
-All six moduli in the triple test are thus at least one. This is impossible once a triple occurs.
-
-## Why a triple is forced
-
-Here is the short partner argument of [twinheterodox, §5](https://aixiv.online/abs/2612.02680), included to make the dependence on multiplicities explicit. Suppose both dice are unfair and every sum has at most two representations. For every $`j\in T`$ the term $`a_f b_j`$ falls short of one. Thus there is a unique other pair $`(p,h)`$ at that total. In particular
+Here $`ab\le1/4`$, with equality impossible by integrality. The smallest product is $`ab`$, so the largest product below one is M by complementation. In particular all fractional weights are at most M. A product M uses a unit label. Put
 
 ```math
-p=f+j-h,\qquad a_p b_h=1-a_f b_j.
+F=A_a,\quad G=B_b,\quad U=A_1,\quad V=B_1,\quad P=A_M,\quad Q=B_M.
 ```
 
-The map taking j to h omits $`n=\max T`$. Otherwise $`j\lt h=n`$ gives $`p\lt f`$, hence $`a_p b_h=1`$. Two distinct inputs j and k must therefore have the same image h. With corresponding first coordinates p and q we obtain the three distinct pairs
+Exactly the partners of $`F\times G`$ give the polynomial identity
 
 ```math
-(f,h),\quad(p,j),\quad(q,k),\qquad
-f-h=p-j=q-k.
+FG=UQ+PV. \tag{2}
 ```
 
-Each cross sum has exactly two representations, as required. This completes the case of at most one nonreal pair. The [signature estimate](signature.md) handles the other condition in the theorem.
+The two terms on the right have disjoint supports. Neither is zero by the rectangle lemma, applied in either order. Thus M occurs on **both** dice.
 
-## Further reading
+We will use
 
-- [First weights, units and conjugate bounds](restrictions.md)
-- [Bounding the proportion of real embeddings](signature.md)
-- [The earlier quartic list, now fully excluded](quartic.md)
-- [Sources, attribution and checks](review.md)
+```math
+|F|\ge |U|,\qquad |G|\ge |V|.
+```
+
+In fact each $`(p,h)\in U\times Q`$ with partner $`(i,j)\in F\times G`$ gives $`i-h=p-j`$. The pair $`(i,h)`$ determines $`(p,j)`$ by uniqueness of differences between U and G. Thus $`|U||Q|\le |F||Q|`$. Exchanging sides and using $`P\times V`$ gives the other inequality.
+
+The [path argument](paths.md) rules out $`a+b=1`$. The [count](count.md) and [its second application](second.md) rule out $`a+b\lt1`$. Thus no fractional label exists. With all weights one, the polynomial identity in the first section forces unique sums.
+
+[Sources, attribution and checks](audit.md)

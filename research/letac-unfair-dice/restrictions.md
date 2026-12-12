@@ -1,6 +1,6 @@
 # Restrictions on the first fractional weights
 
-Use the [normalization and notation of the main proof](README.md). Suppose the dice are unfair with uniform sum, and each sum has at most two representations. Denote the first fractional weights by $`x=a_f`$ and $`y=b_f=1-x`$. All results here also hold reading from the upper endpoints, by reversing both label sets about their respective maxima.
+Use the [normalization and notation of the main proof](embeddings.md). Suppose the dice are unfair with uniform sum, and each sum has at most two representations. Denote the first fractional weights by $`x=a_f`$ and $`y=b_f=1-x`$. All results here also hold reading from the upper endpoints, by reversing both label sets about their respective maxima.
 
 ## One parameter generates all the weights
 
@@ -22,7 +22,7 @@ with both indices strictly smaller than the new label. The two earlier weights c
 
 ## Both x and y are units
 
-Suppose x is a nonunit of R and reduce modulo a maximal ideal containing x. In the residue field every weight is zero or one by the recursion above. For every supported j let $`(p,h)`$ be the partner of $`(f,j)`$ as in the [main proof](README.md). Since
+Suppose x is a nonunit of R and reduce modulo a maximal ideal containing x. In the residue field every weight is zero or one by the recursion above. For every supported j let $`(p,h)`$ be the partner of $`(f,j)`$ as in the [main proof](embeddings.md). Since
 
 ```math
 a_p b_h=1-x b_j,
@@ -70,10 +70,10 @@ To see this, suppose both moduli are at least $`\varphi`$. Every fractional weig
 |\sigma(c)|\ge\varphi,\qquad |1-\sigma(c)|\ge\varphi.
 ```
 
-Induct using the first section. If one earlier weight is one, passing to the new weight just interchanges the two moduli. If both are fractional, the product of their images has modulus at least $`\varphi^2=\varphi+1`$. Its distance from one is at least $`\varphi`$. This proves the induction. Thus every supported weight has image of modulus at least one, contradicting the [embedding test on the forced triple](README.md).
+Induct using the first section. If one earlier weight is one, passing to the new weight just interchanges the two moduli. If both are fractional, the product of their images has modulus at least $`\varphi^2=\varphi+1`$. Its distance from one is at least $`\varphi`$. This proves the induction. Thus every supported weight has image of modulus at least one, contradicting the [embedding test on the forced triple](embeddings.md).
 
 In particular $`|\sigma(x)|\lt 1+\varphi`$ at every embedding. For fixed degree this bounds every coefficient of the monic minimal polynomial by elementary symmetric functions, independently of the sizes of the dice.
 
 ## All the real places
 
-The [positivity theorem](README.md) gives the same normalized support and endpoints at every real embedding. The first fractional index remains f. The partner and interval arguments above apply at every such embedding, including the exchange of dice when needed. Thus every real conjugate of x is in the open interval $`(44/125,81/125)`$. The [signature estimate](signature.md) combines this with the complex disk bound.
+The [positivity theorem](embeddings.md) gives the same normalized support and endpoints at every real embedding. The first fractional index remains f. The partner and interval arguments above apply at every such embedding, including the exchange of dice when needed. Thus every real conjugate of x is in the open interval $`(44/125,81/125)`$. The [signature estimate](signature.md) combines this with the complex disk bound.

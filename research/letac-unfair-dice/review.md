@@ -1,14 +1,16 @@
 # Sources and checks
 
+**Earlier argument.** The [full two-representation proof](README.md) now removes the field conditions in this note. See [its audit](audit.md) for scope and checks.
+
 12 December 2026 · [Tracking issue #1491](https://github.com/1337isnot1337/solved-conjectures/issues/1491)
 
 ## Attribution and scope
 
-Cinna Davis directed the research. OpenAI Codex developed the [real positivity and triple tests](README.md), [unit and conjugate restrictions](restrictions.md), [signature estimate](signature.md) and [earlier quartic reduction](quartic.md). These have self-review only. No independent human review, external refereeing or Lean verification has been performed. The current degree and signature theorems are entirely written arguments. The [checker](check_quartics.py) concerns only the superseded numerical reduction.
+Cinna Davis directed the research. OpenAI Codex developed the [real positivity and triple tests](embeddings.md), [unit and conjugate restrictions](restrictions.md), [signature estimate](signature.md) and [earlier quartic reduction](quartic.md). These have self-review only. No independent human review, external refereeing or Lean verification has been performed. The current degree and signature theorems are entirely written arguments. The [checker](check_quartics.py) concerns only the superseded numerical reduction.
 
 The original target is [Green, Problem 28](https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.28). The same problem appears in [Amiot's question](https://math.stackexchange.com/questions/3325163) and [MathOverflow 339137](https://mathoverflow.net/questions/339137). [Ghidelli, §1](https://arxiv.org/abs/2209.09843) gives the history and polynomial formulation. Uniformity on the support allows arbitrary gaps. The degree here is the degree of the field of coefficients over the rationals. It is unrelated to a bound on the degree of the product polynomial.
 
-The global conclusion in this note needs a bound of two on the number of representations of each sum. Neither the unrestricted conjecture nor the two-representation case in general is settled here.
+The global conclusion in this note needs a bound of two on the number of representations of each sum. The [later proof](README.md) covers two representations in general. It leaves the unrestricted conjecture open.
 
 ## Closest preceding results
 
