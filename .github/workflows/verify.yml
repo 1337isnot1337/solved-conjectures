@@ -1538,7 +1538,9 @@ jobs:
         run: python3 results/tight-six-speeds/verify.py
       - name: Verify the six-speed loneliness spectrum
         if: *replay
-        run: python3 results/six-speed-spectrum/verify.py
+        run: |
+          python3 results/six-speed-spectrum/test_fields.py
+          python3 results/six-speed-spectrum/verify.py
       - name: Verify all equality cases for eight lonely runners
         if: *replay
         run: python3 results/tight-seven-speeds/verify.py
