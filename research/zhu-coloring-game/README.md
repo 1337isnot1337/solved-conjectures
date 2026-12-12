@@ -2,7 +2,7 @@
 
 [Zhu, Question 1, pp. 255–256](https://doi.org/10.1006/jctb.1998.1878) asks whether Alice can win with every palette larger than the game chromatic number. Equivalently, does winning with $k$ colors imply winning with $k+1$? See also [Hollom, Question 1.1](https://doi.org/10.1016/j.dam.2024.01.007). On a finite simple graph Alice moves first. The two players take turns assigning any legal color to any uncolored vertex. A vertex with no available color wins the game for Bob. A full coloring wins it for Alice.
 
-**Full written counterexample, 12 December 2026.** [Arbitrarily long losing intervals](reversal.md) answers both of Zhu’s questions. Given any integers L > k ≥ 26, a connected finite graph has ordinary chromatic number and game chromatic number k but Bob wins with every palette size from k + 1 through L. The proof starts with an empty board. [Sources, scope and author checks](audit.md) · [Optional finite cross-check](check_reversal.py). No independent mathematical review or Lean verification.
+**Full written counterexample, 12 December 2026.** [Arbitrarily long losing intervals](reversal.md) answers both of Zhu’s questions. Given any integers L > k ≥ 6, a connected finite graph has ordinary chromatic number and game chromatic number k but Bob wins with every palette size from k + 1 through L. This includes a 4,325-vertex example for six colors versus seven. The proof starts with an empty board. [Sources, scope and author checks](audit.md) · [Optional finite cross-check](check_reversal.py). No independent mathematical review or Lean verification.
 
 ## Earlier partial results
 
