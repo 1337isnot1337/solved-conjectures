@@ -1,6 +1,6 @@
 # Exact signs with few transpositions and minority fixed points
 
-Use $`P=P_{m,a,b}`$ as defined in the [class recurrence](README.md).
+Use $`P=P_{m,a,b}`$ as defined in the [class recurrence](CLASS.md).
 Assume $`a\ge b`$ by reversal and put $`p=m+b`$. We prove the following
 parts of the induction on the rank $`n=2m+a+b`$.
 
