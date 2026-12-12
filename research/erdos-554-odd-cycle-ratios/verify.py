@@ -1,6 +1,6 @@
-"""Small exact checks for the adaptive palette construction. No dependencies."""
+"""Exact examples for the adaptive palettes and the five-cycle bound."""
 
-from itertools import combinations, product
+from itertools import combinations, permutations, product
 
 
 def require(condition):
@@ -123,7 +123,56 @@ def coloring():
     return len(edges) // 2, triples, adaptive
 
 
+def five_cycle_check():
+    """Test the two types of neighbourhoods on all labelled six-vertex graphs."""
+    vertices = range(6)
+    edges = list(combinations(vertices, 2))
+    bit = {e: 1 << i for i, e in enumerate(edges)}
+
+    def cycles(size):
+        masks = set()
+        for path in permutations(vertices, size):
+            cycle = zip(path, path[1:] + path[:1], strict=True)
+            masks.add(sum(bit[tuple(sorted(e))] for e in cycle))
+        return masks
+
+    fives = cycles(5)
+    fours = cycles(4)
+    require(len(fives) == 72 and len(fours) == 45)
+    graphs = triangles = 0
+    for mask in range(1 << len(edges)):
+        if any(mask & cycle == cycle for cycle in fives):
+            continue
+        graphs += 1
+        g = [set() for _ in vertices]
+        for (x, y), edge in bit.items():
+            if mask & edge:
+                g[x].add(y)
+                g[y].add(x)
+        s = [{y for y in g[x] if not g[x] & g[y]} for x in vertices]
+        t = [set().union(*(s[y] for y in g[x])) for x in vertices]
+        for x in vertices:
+            require(not s[x] & t[x] and not g[x] & t[x])
+            for group in (s[x], t[x]):
+                require(all(not g[y] & group for y in group))
+            for y in g[x]:
+                require(s[x] <= t[y])
+        # To retain a four-cycle after discarding witnesses, each of
+        # its four edges would need a witness outside those four vertices.
+        if g != s:
+            triangles += 1
+            for cycle in fours:
+                if mask & cycle != cycle:
+                    continue
+                pairs = [e for e in edges if bit[e] & cycle]
+                ends = set().union(*pairs)
+                require(any(not (g[x] & g[y]) - ends for x, y in pairs))
+    require((graphs, triangles) == (13922, 8745))
+    print(f"{graphs} labelled C5-free graphs, {triangles} with triangles")
+
+
 if __name__ == "__main__":
     print(f"{small_lists()} nonempty lists checked")
     pairs, triples, adaptive = coloring()
     print(f"108 histories, {pairs} pairs, {triples} triples, {adaptive} adaptive edges")
+    five_cycle_check()
