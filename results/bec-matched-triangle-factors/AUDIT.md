@@ -48,3 +48,5 @@ The [full-capacity proof](PREBOOKED-FULL-CAPACITY-MARKS.md) was directly checked
 For the [connected-clique proof](PREBOOKED-CONNECTED-CLIQUES.md), the direct audit checked the extra candidate and filler exclusions, all booked-region edge types, and the connected exact-threshold example. No independent review.
 
 The [unmarked-interface proof](PREBOOKED-UNMARKED-INTERFACES.md) was directly checked for the strict auxiliary packing bound, canonical endpoint counts, and the conditional concentration estimate. No independent review.
+
+The [growing-degree proof](PREBOOKED-GROWING-UNMARKED-DEGREE.md) was directly checked for the two separate conditional laws, the unconditioned candidate-pair tests, and the equality example. No independent review.
