@@ -46,3 +46,9 @@ Additional checks used available files, issues, pull requests or indices for the
 A further search for strong coloring of hypergraphs by one-intersection types and for matching support found no earlier proof of the corresponding general sufficient condition. The block lemma uses the original authors’ two-color theorem and carries no separate priority claim.
 
 Comparison against the permanent branches and open and closed project threads found the existing partial result and the distinct odd-color work. No resolution of the full even-color question was located in this bounded search. Such searches cannot establish exhaustive priority.
+
+## Extension by reconfiguration, 12 December 2026
+
+The [research proof](https://github.com/1337isnot1337/solved-conjectures/commit/4a6535e2520adf6e8a7e311dcca9bcb17803061b) gives a [sufficient condition using one type](reconfiguration.md). Color the other types partially and properly using at most $k-2$ colors. If the edges of the selected type which have yet to see two colors are pairwise intersecting, a proper full $k$-coloring exists. The prescribed colors need not survive. For odd $k$, the source's complete graph on $k+1$ vertices shows that $k-1$ prescribed colors are too many in general. This leaves the arbitrary even case open.
+
+The author checked both directions of the forced color changes in Lemma 2. Earlier vertices inserted with no choice cannot contribute to any later forbidding edge, because each already had a blocker in every type. The [standard-library test](check_reconfiguration.py) enumerates 26, 71 and 110 inclusion-minimal families on four labeled vertices for palettes of two, three and four colors. It checks the components of the extension graphs and respectively 1,768, 11,128 and 24,240 prescription changes. The [research receipt](https://github.com/1337isnot1337/solved-conjectures/issues/842#issuecomment-7656449921) links the code and scope. This is a written proof with author checks only.

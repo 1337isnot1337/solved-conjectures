@@ -8,6 +8,12 @@ The conjecture is $D(G)\le\mathop{\mathrm{ex}}\nolimits_r(n,K)$ for every $r\ge2
 
 Searches by author, title, problem number and the packing and covering formulations found no proof of the exact unrestricted statement. The July 2026 working report proves a range near $n=r$ by complementing edges and identifies a connection to the Aharoni–Zerbib conjecture. Pikhurko and Sousa establish an asymptotic decomposition theorem for ordinary graphs with a fixed piece graph. The argument below obtains a hypergraph bound with a strict saving proportional to the clique packing number before the approximation error. [Problem 719 working report](https://www.erdosproblemaday.com/report/719) · [Pikhurko–Sousa](https://opikhurko.warwick.ac.uk/E/PikhurkoSousa07jctb.pdf) · [Parker on generalized Tuza](https://doi.org/10.37236/13355)
 
+## Exact results at bounded multiplicity
+
+The [multiplicity supplement](research-results/erdos-sauer-multiplicity/MULTIPLICITY.md) proves the exact decomposition bound for any $`r\ge3`$ when each edge belongs to at most three simplices. For any fixed $`0<c\lt1/2`$ and all sufficiently large $`r`$, it allows up to $`c\,r\log r`$ simplices through each edge. It includes a finite test, a direct linear range and a sufficient condition on a maximum packing without a multiplicity restriction. In the supplement the letter $`D`$ denotes a multiplicity bound, separate from the decomposition number $`D(G)`$ on this page.
+
+[Source and proof audit](research-results/erdos-sauer-multiplicity/MULTIPLICITY-AUDIT.md) · [Finite checks](research-results/erdos-sauer-multiplicity/check_multiplicity.py). This partial result extends the two-copy regime below. The general conjecture remains open.
+
 ## Leading asymptotic from earlier work
 
 Take the family of vertex sets of copies of $K$ in $G$. Each member has size $r+1$. A cover of this family by $r$-sets deletes an edge of $G$ from every copy. The fractional matching on the same faces assigns weight to copies subject to capacity one on each edge of $G$, so its optimum is $`\nu^*(G)`$. Basit, McGinnis, Simmons, Sinnwell and Zerbib's Theorem 1.10 bounds the integral cover by $`r\nu^*(G)`$: on $r+1$ vertices the largest $K$-free $r$-graph consists of all but one of the $r+1$ possible edges. [Theorem 1.10, p. 5](https://arxiv.org/pdf/2110.10095v1#page=5)
