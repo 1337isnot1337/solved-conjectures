@@ -19,3 +19,5 @@ The [mixed-interior buffer criterion](MIXED-BUFFER-INTERIORS.md) allows a smooth
 [Prebooking full-size cliques](PREBOOKED-FULL-CLIQUES.md) handles attached clique blocks of order $s$ by fixing them before sampling the red reserve. The remaining buffer is packed using bounds based on its effective width.
 
 The [clique-to-core extension](PREBOOKED-DIFFUSE-ATTACHMENTS.md) allows diffuse edges from the clique blocks into the smooth core. [Marked clique slots](PREBOOKED-HEAVY-CORE-SLOTS.md) may have arbitrarily concentrated core attachments under the stated reserve budget. These are structural partials at the exact degree threshold.
+
+The [safe-half construction](PREBOOKED-SPLIT-CORE.md) handles marked linear-degree attachments even when the ordinary reserve is too small for the earlier forced-reserve budget, provided each core cluster has a common safe half.
