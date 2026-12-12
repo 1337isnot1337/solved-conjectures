@@ -94,6 +94,7 @@ The empty determinant equals one. A positive determinant needs at
 least one positive term at **each** choice of $`i`$. The analogous
 condition holds for negative determinants. This test never requires
 that an arc present in $`G`$ be present in the matrix.
+
 ## A cycle forced at several vertices
 
 The same method can reach the coefficients just below the leading

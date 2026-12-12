@@ -65,12 +65,14 @@ python3 check_walks.py
 python3 -B check_general.py
 ```
 
-The second script checks the radius estimates, small graphs and
-monoid charges. The first script checks all endpoint bounds on 30 triangle-chain supports
+The first script checks all endpoint bounds on 30 triangle-chain supports
 and checks 30 singular or repeated-spectrum examples. For the three
 boundary instances it evaluates the characteristic polynomial directly
 by rational determinants, locates all eigenvalues by opposite signs
-and counts the exact primitivity indices. The general upper bounds are written proofs.
+and counts the exact primitivity indices. The second script checks
+the radius estimates, small graphs and monoid charges. The general
+upper bounds are written proofs.
+
 For the finite proof install Python-SAT and use a C++17 compiler
 available as `g++`. Run
 
