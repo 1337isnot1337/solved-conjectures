@@ -954,6 +954,8 @@ jobs:
           python3 docs/research-results/tuite-thomas-chandran-circulants/check.py
       - name: Check the Lángi–Wang disk-window construction
         run: python3 results/langi-wang-convex-tiling/check_sectors.py
+      - name: Check the cosimple zonotope grid and short relations
+        run: python3 -I -O -B results/cosimple-zonotope-containment/check.py
       - name: Check dual type-A Gaussian cold spots
         run: python3 docs/research-results/dual-a-universal-cold-spots/verify.py
       - name: Check high-rank root type-A examples
