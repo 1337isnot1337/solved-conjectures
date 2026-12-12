@@ -2,7 +2,15 @@
 
 [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1531) · [Proof](proof.md) · [Sparse-pair estimate](sparse-pairs.md) · [Source audit](sources.md) · [Checks and limitations](review.md)
 
-**Research candidate, 12 December 2026. Partial results.** The [latest four-clique estimate](harmonic-scales.md) is
+**Research candidate, 12 December 2026. Partial results.** The [latest four-clique estimate](sequential.md) is
+
+```math
+ r(4,t) \ge c\frac{t^3}{(\log t)^2(\log\log t)^3}.
+```
+
+A [smoothed estimator](short-rows.md) for empty hyperplanes permits shorter samples at sizes away from five thresholds. Ordering the two validation passes in opposite directions controls the sum of the domain gaps. See the [finite checks](check_smoothing.py).
+
+The [previous estimate](harmonic-scales.md) is
 
 ```math
  r(4,t) \ge c\frac{t^3}{(\log t)^2(\log\log t)^3(\log\log\log t)^3}.

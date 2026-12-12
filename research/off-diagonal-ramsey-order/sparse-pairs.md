@@ -7,11 +7,11 @@ This is the geometric input to the [compression argument](proof.md). We use the 
 Write $\sigma=\log q$, $Y=\log\sigma$, with $q$ prime. Let $\lambda$ tend to infinity arbitrarily slowly, with $\lambda\le\log Y$. Use the range
 
 ```math
- Y\le K\le C\sigma/((\log Y)\lambda^{12}),
+ Y\le K\le C\sigma/\lambda^{12},
  \qquad P=K\lambda.
 ```
 
-This covers the [original schedule](proof.md), the [four-clique refinement](scale-budget.md) and the [reciprocal-density version](harmonic-scales.md). The last uses the enlarged upper endpoint. The proof below uses $P=o(\sigma)$, $\log\sigma=o(P)$ and $K=o(P)$, all uniform in this range. In particular $p\ge c(\log Y)\lambda^{11}$ in the moment calculation.
+This covers the [original schedule](proof.md), the [four-clique refinement](scale-budget.md), the [reciprocal-density version](harmonic-scales.md) and [sequential validations](sequential.md). The last uses the enlarged upper endpoint. The proof below uses $P=o(\sigma)$, $\log\sigma=o(P)$ and $K=o(P)$, all uniform in this range. In particular $p\ge c\lambda^{11}$ in the moment calculation.
 
 All dimension bounds and constants in hypotheses are fixed. In opposite point systems of $\mathrm{PG}(j,q)$, $2\le j\le d$, let $S\subseteq U$ and $T\subseteq V$ be nonempty. The decoder knows $U,V$. Suppose
 
