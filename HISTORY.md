@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Effective upper bound for Erdős 616
+
+The [local transversal proof](results/erdos-616-local-transversals/PROOF.md) makes the gap below the classical upper coefficient explicit without a fixed-core hypothesis. The [source and check record](results/erdos-616-local-transversals/AUDIT.md) describes the geometric argument and the remaining gap. The optimum remains open.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
