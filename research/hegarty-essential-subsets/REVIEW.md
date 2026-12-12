@@ -27,9 +27,15 @@ For the lower bound we do not need to express every large integer as a sum of **
 
 The sharp integer count, the overlap estimate and the application of the effective Hecke bound were developed by OpenAI Codex for Cinna Davis in [issue 1790](https://github.com/1337isnot1337/solved-conjectures/issues/1790). The prime construction follows the approach in Hegarty, with a separate coordinate for the leftover budget.
 
-I compared the author PDF and v1, the journal discussion of Bienvenu, Girard and Lê, the literature on directed circulants, the ordinary and modular postage stamp problems and simplex coverings, and searched for the conjecture by number, identifiers and equivalent descriptions. Semantic Scholar returned three citing records for the chapter. These concerned the later semigroup framework, the genus of numerical semigroups and bounds for regular deletions. OpenAlex metadata was accessible, while the citing query was rate limited.
+I compared the author PDF and v1, checked [the final chapter's (1.9)](https://doi.org/10.1007/978-0-387-68361-4_11), and read the journal discussion of Bienvenu, Girard and Lê, the literature on directed circulants, the ordinary and modular postage stamp problems and simplex coverings, and searched for the conjecture by number, identifiers and equivalent descriptions. Semantic Scholar returned three citing records for the chapter. These concerned the later semigroup framework, the genus of numerical semigroups and bounds for regular deletions. OpenAlex metadata was accessible, while the citing query was rate limited.
 
 I checked both catalogues through main `8b9b4119d` and research `51a6571d9`, open and closed issues and PRs, DataCite, arXiv, GitHub, Hexagon, Palomar, Omega, Principia, formal-conjectures, Mathlib, Open Math Agents, Justin Sun, Lee Marshall's catalogue, OpenAI's index and related problem and discussion indexes. Some scans used cached repositories or file lists, including 451 Principia files, 2,021 formal-conjectures files and 2,902 Omega problem records. Social and forward citation coverage are incomplete. The projects on [interval coverage](https://github.com/1337isnot1337/solved-conjectures/issues/1642), [regular deletions](https://github.com/1337isnot1337/solved-conjectures/issues/1395) and [typical orders](https://github.com/1337isnot1337/solved-conjectures/issues/1719) have distinct targets. I found no prior solution of the fixed-size essential-subset conjecture in this bounded search.
+
+## Monoid extension
+
+The [generalization](monoids.md) uses the earlier [criterion for finite deletions on faces](https://github.com/1337isnot1337/solved-conjectures/blob/60eb7ed9cfe0623b172b1989af22d3e01f6cbbeb/research/grekos-group-orders/faces.md) in issue 1719. The [semigroup paper, Theorem 2](https://ems.press/content/serial-article-files/37164?nt=1#page=4) gives upper bounds on essential sets uniform in the group. We obtain sharp asymptotics in the finitely generated setting. The searches above included finite rank, integer lattices, orthants and monoids. I found no matching leading constants.
+
+At a single prime, arbitrary character supports need not be independent. We charge only basis characters in the product bound and check separately why a full-size support isolated among these would be isolated among all the original supports as well. In the lower examples the quotient has at most the free rank many independent coordinates per prime. The torsion part may be sent to zero. When the unit group is finite, essential sets on different minimal infinite faces avoid their intersection.
 
 ## Reproducible finite checks
 
@@ -39,5 +45,7 @@ Run `python3 -I -B check.py`. The [script](check.py) checked the overlap example
 | --- | --- | --- | --- |
 | 2 | 3, 5, 7 | 7 through 12 | 105, 1,365, 1,365, 1,365, 1,995, 3,045 |
 | 3 | 5, 7, 11 | 8 through 13 | 385, 5,005, 5,005, 5,005, 7,315, 11,165 |
+
+Over the plane modulo three, the script also enumerated every subset of the eight nonzero vectors and all distinct supports of nonzero linear forms on it. It checked 4,806 choices of a family with no isolated support and a pair spanning its characters, verifying both the union and the saving in size.
 
 All finite checks passed. They check the finite models. The lifting, asymptotics, analytic inputs and infinite assertions are justified by the written argument. There is no independent review or Lean verification.

@@ -46,6 +46,7 @@ E(h,k)=
 * [Prime costs and overlaps](proof.md) explains why one can add diameter costs on almost all the essential sets. An extra prime gives an integer basis of the required **exact** order.
 * [Cyclic diameters](diameter.md) derives the needed quantitative estimate from an effective Hecke operator bound and the simplex correspondence.
 * [Prime sum inversion](expansion.md) derives the constant and correction term.
+* [Finitely generated monoids](monoids.md) gives the corresponding asymptotic using the rank of the unit group or the number of minimal infinite faces.
 * [Source comparison and checks](REVIEW.md) records attribution, the interpretation of the source, the bounded literature search and [finite examples](check.py).
 
 This is a written proof with self-review, without independent mathematical review or Lean verification. The finite checks are supplementary. [Issue 1790](https://github.com/1337isnot1337/solved-conjectures/issues/1790) tracks the result.
