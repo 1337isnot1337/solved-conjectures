@@ -1,6 +1,6 @@
 # Borwein–Choi on cyclotomic Littlewood polynomials
 
-[Issue 58](https://github.com/1337isnot1337/solved-conjectures/issues/58) · 11 December 2026 · **Open, with partial progress**
+[Issue 58](https://github.com/1337isnot1337/solved-conjectures/issues/58) · 12 December 2026 · **Open, with partial progress**
 
 ## Question and scope
 
@@ -18,6 +18,8 @@ Here the coefficients are signs from degree zero through $`N-1`$, the $`p_j`$ ar
 
 **A second partial theorem.** The [large-prime argument](large-primes.md) treats every number of odd factors, with repetitions, at every binary height. For at most $`k`$ odd factors counted with multiplicity it suffices that each exceeds $`(1024\cdot3^k)^{256\cdot3^k}`$. The proof uses Fathi’s signed jump test and a [bound on products of signs of rational sines](sines.md). The cost of removing the extra divisor condition in Fathi’s Theorem H.20 is a much larger threshold. It leaves the general case open.
 
+**Two unrestricted primes.** For each $`k`$ there is a finite $`C(k)`$ such that factorization holds at every binary height if the odd part has at most $`k`$ prime factors with multiplicity and at most two of its **distinct** prime divisors are at most $`C(k)`$. This removes the divisor restriction of Fathi's Theorem H.22 in the bounded-multiplicity setting. The [proof](two-small.md) studies simultaneous zeros of sine functions on a torus and ends with a [determinant argument](determinants.md) over the field of two elements. It gives no numerical value of $`C(k)`$.
+
 The proof of the seven-factor result proceeds in order.
 
 1. [Four times an odd integer](seven.md) proves the height-two case and sets out the signed count.
@@ -34,6 +36,8 @@ The key source is [Kevin Fathi, *Prime Blocks and Additive Divisor Obstructions 
 - This is a Codex-assisted research note for this repository. The proof is conditional on the quoted preprint results as stated. No independent review of the argument or full audit of the preprint has been performed. There is no Lean formalization.
 
 ## Arithmetic check
+
+For the two unrestricted primes, run `python3 -I -B check_determinants.py`. It checks 9,216 shifted congruences, 22 root ranks, 4,950 pole comparisons and 1,154 prime and prime-power slot cases. Of 12,177 short arrays at 15, 21 and 35 only one passes the mixed-difference condition, at 15. The script checks that the full root equation excludes this last array after the determinant comparison rules out order three. These are finite checks of steps in the proof. They do not test the compactness argument.
 
 For the large-prime result, run `python3 -I -B check_sines.py`. The exact checks covered 15,264 residue and representation comparisons, 16,572 nonempty graphs of coprime pairs, 3,087 first crossings including 699 joint crossings, 845 conditioned classes and 379 constant-term counts. These verify finite arithmetic used in the proof. The asymptotic assertion depends on the written argument.
 
