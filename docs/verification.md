@@ -672,6 +672,17 @@ Run `python3 -I -O -B results/erdos-1109-squarefree-sumsets/check_slicing.py`. T
 
 Run `python3 -I -O -B results/erdos-1146-expansion/check.py` to check the rational records, digit positions, cube sections, primitive vectors, products of absolute values and interval endpoints for bases with common prime factors. Run `python3 -I -O -B results/erdos-1146-expansion/check_reciprocals.py` to check the height bound using the inside endpoints and the gap charges for the [reciprocal estimate](../results/erdos-1146-expansion/reciprocals.md). The [proofs](../results/erdos-1146-expansion/) are analytic. The tests cover finite examples and do not verify the ineffective uniform estimate.
 
+## Turán numbers of generalized stars (partial result)
+
+Use the [pinned solver versions](../results/generalized-stars/sources.md). Run both integer checks and both versions of the [ordering test](../results/generalized-stars/order.py). Each solver should report `unsat` for seven four-uniform and fifteen five-uniform cases. They share the enumeration. The [large-product estimate](../results/generalized-stars/large.md) has a written proof.
+
+```sh
+python3 results/generalized-stars/examples.py
+python3 results/generalized-stars/large_check.py
+python3 results/generalized-stars/order.py z3
+python3 results/generalized-stars/order.py cvc5
+```
+
 ## Simultaneous Ulam decompositions in higher uniformity (partial result)
 
 The [growing-gap proof](../results/ulam-multiple-decompositions/band.md) and its [extension](../results/ulam-multiple-decompositions/half.md) give their parameter comparisons explicitly. The first five commands check the sparse orders, row choices and switching counts on the stated families. The ordering lemmas for [five-sets](../results/ulam-multiple-decompositions/five-sparse.md) and [six-sets](../results/ulam-multiple-decompositions/six.md) use exact real linear arithmetic. Install the indicated versions in an isolated Python environment and check that both solvers report `unsat` on all three five-set formulas and the single six-set formula. The [written proof](../results/ulam-multiple-decompositions/) and [audit](../results/ulam-multiple-decompositions/sources.md) give the general argument and its scope.

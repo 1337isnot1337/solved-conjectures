@@ -1191,7 +1191,11 @@ The full verification receipts are collected in [Lean verification checkpoints, 
 
 ## Simultaneous Ulam decompositions in higher uniformity (partial result)
 
-Not formalized. The [written proofs](../results/ulam-multiple-decompositions/) include the [one-fewer-input case](../results/ulam-multiple-decompositions/one-less.md) and use the [dense unavoidable hypergraph theorem](https://github.com/1337isnot1337/solved-conjectures/issues/1731) with [supplemental finite checks](../results/ulam-multiple-decompositions/sources.md). The [growing-gap theorem](../results/ulam-multiple-decompositions/band.md) and its [extension](../results/ulam-multiple-decompositions/half.md) have analytic proofs. The [two-fewer-input case](../results/ulam-multiple-decompositions/two.md) includes computer-assisted ordering lemmas for [five-sets](../results/ulam-multiple-decompositions/five.md) and [six-sets](../results/ulam-multiple-decompositions/six.md).
+Not formalized. The [proofs and parameter ranges](../results/ulam-multiple-decompositions/) include analytic arguments and [computer-assisted ordering lemmas](../results/ulam-multiple-decompositions/sources.md) in uniformities five and six.
+
+## Turán numbers of generalized stars (partial result)
+
+Not formalized. The [proofs](../results/generalized-stars/) include [ordering checks](../results/generalized-stars/sources.md) in four and five.
 
 ## Bollobás–Eldridge–Catlin matched clusters (partial results)
 
