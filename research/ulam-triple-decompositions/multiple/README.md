@@ -1,6 +1,6 @@
 # Simultaneous Ulam decompositions in higher uniformity
 
-**Research manuscript, 12 December 2026.** This addresses [Chung, Erdős and Graham (1982), Theorem 5](https://fanchung.ucsd.edu/ron/papers/82_05_hypergraph_decomposition.pdf#page=11). The worst-case order is determined here for $`12k\ge11(r-2)`$ with at least three inputs in uniformities at least four. The [general lower bound](examples.md) also applies with fewer inputs. The matching upper bound remains open here for $`3\le k\lt11(r-2)/12`$ in uniformities at least six. [Issue 1721](https://github.com/1337isnot1337/solved-conjectures/issues/1721)
+**Research manuscript, 12 December 2026.** This addresses [Chung, Erdős and Graham (1982), Theorem 5](https://fanchung.ucsd.edu/ron/papers/82_05_hypergraph_decomposition.pdf#page=11). The worst-case order is determined here for $`2k\ge r+9`$ or $`12k\ge11(r-2)`$ with at least three inputs in uniformities at least four. The [general lower bound](examples.md) also applies with fewer inputs. The matching upper bound remains open here for $`3\le k\lt\min\{(r+9)/2,11(r-2)/12\}`$ in uniformities at least six. [Issue 1721](https://github.com/1337isnot1337/solved-conjectures/issues/1721)
 
 ## Theorem
 
@@ -50,6 +50,8 @@ The [growing-gap argument](band.md) extends these results. Taken together, for a
  \left(\frac{n^q}{\log n}\right)^{q(k-1)/(kq-1)}.
 ```
 Indeed for $`a=q-k\ge2`$ the condition is $`q\ge12(a-1)+1`$, equivalent to $`q^2>12((a-1)q+1)`$. The new proof uses a [one-centre tree](https://github.com/1337isnot1337/solved-conjectures/blob/bb4cecb301b4f2c2ea5a06fb36045612f568ad19/research/unavoidable-hypergraphs/sparse.md), a [row selection](band-rows.md) limiting the number of [column constraints](band-columns.md) and a separate [link argument](band-links.md).
+
+The [half-range proof](half.md) gives the same formula whenever $`2k\ge q+10`$ and $`k\le q`$. The new cases start at q equal to 16. Below 16 the inequality on k already implies $`12k\ge11(q-1)`$ by integrality. A [cost per position](half-small.md) permits avoiding every small obstruction simultaneously. With a suitable row, the [smallest remaining obstruction](half-large.md) excludes every larger one. The [case of equality at one column](half-links.md) uses the same idea in links.
 
 ## The critical edge count when k is at least r
 
