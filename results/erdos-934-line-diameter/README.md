@@ -30,6 +30,25 @@ These improve the leading coefficient in Theorems 6 and 8 of Cambie et al. for f
 
 The lower bound is due to [Kumar, Mohar and Pragada](https://arxiv.org/abs/2607.02698). Their Problem 1.12 asks for an eventual exact upper bound on $`h_3`$. For $`t\ge4`$ the conjectured whole-graph coefficient is one.
 
+## Line diameter at least four
+
+For **distance-regular graphs** there is a strict finite bound. If $`t\ge4`$, a connected distance-regular graph of degree $`d\ge3`$ and line graph diameter at most $t$ satisfies
+
+```math
+|E(G)|\lt(d-1)d^{t-1}.
+```
+
+The [proof](POWER.md) uses spectral projections and counts of closed walks. The [exact computation](check_power.py) treats the remaining intersection arrays, including a rational interval argument uniform over large degrees.
+
+For fixed $`t\ge4`$ and girth at least $`2t`$, the [walk theorem](WALKS.md) gives the upper coefficient one even for irregular graphs. It also treats graphs with few repeated walks, with an extra condition on adjacent endpoints when $t$ is even. In the [regular high-girth case](RADIAL.md) all sufficiently large degrees force bipartiteness and the exact tree count. See the [walk](check_walks.py) and [layer](check_radial.py) checks.
+
+## Line diameter three
+
+* The [distance-regular classification](REGULAR-THREE.md) leaves just the odd graph $`O_4`$ and the truncated Witt graph above the projective-plane edge count for degree at least three. The [finite calculation](check_regular_three.py) forms part of the proof. Among [connected regular graphs with at most four adjacency eigenvalues](FOUR-EIGENVALUES.md) and degree at least three, only the truncated Witt graph reaches $`(337/300)d^3`$.
+* Any graph mapping locally surjectively to the [truncated Witt graph](WITT.md) has at most $`(253/225)d^3`$ edges. This bound allows equality. Problem 1.12 would require eventual **strict** inequality with room for the extra unit in $`h_3`$. See the [fiber checks](check_witt.py).
+* [Exact lifts](EXACT.md) preserve the ratio at seed degree one more than a prime power. Degree 15 falls outside this construction. A [projection obstruction](PROJECTIONS.md) limits extensions using several affine directions. See the [lift](check_exact.py) and [projection](check_projections.py) checks.
+* With [few repeated two-step walks](STABILITY-THREE.md), the upper coefficient falls to one and graphs near this bound have a large nearly bipartite subgraph.
+
 ## Evidence
 
 - [Sources, scope, prior-work search and audit](SOURCES.md)
@@ -38,4 +57,4 @@ The lower bound is due to [Kumar, Mohar and Pragada](https://arxiv.org/abs/2607.
 - [Marked-edge counts](check_marked.py)
 - [Research thread](https://github.com/1337isnot1337/solved-conjectures/issues/1357)
 
-Written proofs with supplementary finite checks. No Lean formalization, independent review or external refereeing is claimed. The checks are not needed for the deductions.
+The two distance-regular proofs use exact finite computations. The other checks illustrate the arguments and test identities. No Lean formalization, independent review or external refereeing is claimed.

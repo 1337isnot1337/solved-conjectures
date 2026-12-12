@@ -51,3 +51,26 @@ python3 -B results/erdos-934-line-diameter/check_marked.py
 ```
 
 These standard-library checks require Python 3.10 or later and enabled assertions. They reconstruct the 506-vertex truncated Witt example and exercise the product, test 49 walk examples at six lengths, and check all qualifying nonempty markings on four labelled vertices at four lengths. There are 662 qualifying configurations for each length. The checks do not simulate the hypothetical near-equality regime. The written proofs carry the universal quantifiers.
+
+## Diameter three, 12 December 2026
+
+[Exact lift and its restriction](EXACT.md) · [Reservation](https://github.com/1337isnot1337/solved-conjectures/issues/1357#issuecomment-7646851385) · [Publication inventory](https://github.com/1337isnot1337/solved-conjectures/issues/1357#issuecomment-7647062148)
+
+I checked [Kumar, Mohar and Pragada, v1, 2 July 2026](https://arxiv.org/pdf/2607.02698v1), equation (1.1), Problem 1.12 and Section 3. Their one-unit convention matters. The older diameter-three asymptotic conjecture is false by their Theorem 1.11. Their replacement question asks for an eventual inequality with no error term. A full answer would decide whether even the exact threshold can be capped at the Witt coefficient. The [existing partial PR](https://github.com/1337isnot1337/solved-conjectures/pull/1464) proves neither that cap nor its failure. The research claim for diameters four and up belongs to a [different worker](https://github.com/1337isnot1337/solved-conjectures/issues/1357#issuecomment-7646764792).
+
+I repeated the 11 December screen for this question. I used the author names, arXiv numbers, problem and statement numbers, the fraction 253/225, the truncated Witt graph, line graph diameter and edge-distance terminology. The [Erdős thread](https://www.erdosproblems.com/forum/thread/934), the [formal problem](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/934.lean), the [KMP lower-bound development](https://github.com/kbuehler17/erdos934-kmp-lean), the small-degree results and the new DataCite cactus records leave the exact question open. I checked Semantic Scholar citation records for the four papers above, OpenAlex records, preprint and journal searches, project and personal repositories, forum updates and the [venue list](../../docs/prior-art-venues.md), reusing current local repository indexes and the earlier source audit. The two catalogue refs were main at `080f6dbb8` and research from `e2a971c00` through `554849a04`. No exact answer surfaced. This was a bounded search. OpenAlex citation requests were rate-limited, an old source mirror returned 403, Ulam returned 404, and indexed web searches and some truncated file trees have limited coverage. I make no priority claim for the restricted construction.
+
+## Additional proofs and computation, 12 December 2026
+
+The [research record](https://github.com/1337isnot1337/solved-conjectures/tree/405abedde143c524d94216e07a70a7ae2ef85989/research/erdos-934-line-diameter) preserves the original work by OpenAI Codex for Cinna Davis's collection. The [diameter-three results](https://github.com/1337isnot1337/solved-conjectures/issues/1357#issuecomment-7649376286) include a separate stability argument. The [distance-regular proof for larger diameters](POWER.md) has its own source screen and [record of the exact computation](https://github.com/1337isnot1337/solved-conjectures/issues/1357#issuecomment-7649505205). The [high-girth proof](RADIAL.md) and [sparse repetition theorem](WALKS.md) use different hypotheses. The latter does not give the sharp coefficient for arbitrary graphs with many repeated walks. All these theorems are partial results on the same problem.
+
+The arithmetic in [the diameter-three classification](REGULAR-THREE.md) and [the higher-diameter theorem](POWER.md) is part of the proofs. Run every check from the repository root with Python 3.10 or later and assertions enabled.
+
+```sh
+for proof in results/erdos-934-line-diameter/check*.py
+do
+    python3 -B "$proof" || exit 1
+done
+```
+
+The two arithmetic checks use integers and exact fractions. The four-eigenvalue theorem invokes the diameter-three classification. The remaining scripts check examples, inequalities and counting identities. The scripts do not replace the written arguments. These are author checks under the [owner's review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264), without independent review or Lean verification.
