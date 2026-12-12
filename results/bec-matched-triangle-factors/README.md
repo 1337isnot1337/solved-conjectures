@@ -17,3 +17,5 @@ Direct written self-audit. No independent review or Lean formalization.
 ## Hard placement-list complexity
 
 [Proofs and scope](CYCLE-LIST-COMPLEXITY.md). For two matchings, the hard-list problem is polynomial-time solvable with four-vertex blue list components and NP-complete with a six-vertex cap on both sides. This does not resolve unrestricted BEC.
+
+[Mixed-factor algorithm](MIXED-LIST-REPAIR.md) and [sharp local density threshold](DENSE-FACTOR-SHARP-REPAIR.md). A balanced blue factor with q slots can always be repaired locally when its minimum allowed degree is at least one more than the ceiling of q/2. With one degree less, there are factors that fail even to admit a placement after the external conflicts are removed.
