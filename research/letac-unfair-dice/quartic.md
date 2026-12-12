@@ -1,6 +1,10 @@
-# Nine possible quartics
+# The nine quartics are excluded
 
-This is an auxiliary reduction in the [two-representation case of Letac's conjecture](README.md). The finite exclusions here use [an exact Python checker](check_quartics.py). No computation is needed for the [cubic theorem](README.md) or [the preceding general restrictions](restrictions.md).
+**Update, 12 December 2026.** The [real-embedding argument](README.md) excludes the entire degree-four case with at most two representations per sum. In particular, every polynomial listed below has a negative real root, whereas every real image of the first weight must be positive. None of the finite checks is needed for this conclusion.
+
+## Earlier reduction, 11 December 2026
+
+This is an auxiliary reduction in the [two-representation case of Letac's conjecture](README.md). The finite exclusions here use [an exact Python checker](check_quartics.py). No computation is needed for the [current theorem](README.md) or [the general restrictions](restrictions.md).
 
 **Claim.** If there is a counterexample with coefficient-field degree four, the first fractional weight on one die has minimal polynomial
 

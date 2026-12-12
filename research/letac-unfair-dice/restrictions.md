@@ -74,6 +74,6 @@ Induct using the first section. If one earlier weight is one, passing to the new
 
 In particular $`|\sigma(x)|\lt 1+\varphi`$ at every embedding. For fixed degree this bounds every coefficient of the monic minimal polynomial by elementary symmetric functions, independently of the sizes of the dice.
 
-## The case of a single pair of nonreal embeddings
+## All the real places
 
-If K has exactly one complex pair, some real conjugate of x must lie outside $`[0,1]`$. Otherwise every real conjugate of x is strictly between zero and one, since no embedding sends x to zero or one. The recursion then sends every fractional weight strictly inside the same interval at every real embedding. Nonzero integral norms force the complex modulus of every supported weight to be at least one, again contradicting the embedding test. In degree four this observation determines the two endpoint signs of the minimal polynomial after a possible exchange of the dice. See the [quartic reduction](quartic.md).
+The [positivity theorem](README.md) gives the same normalized support and endpoints at every real embedding. The first fractional index remains f. The partner and interval arguments above apply at every such embedding, including the exchange of dice when needed. Thus every real conjugate of x is in the open interval $`(44/125,81/125)`$. The [signature estimate](signature.md) combines this with the complex disk bound.

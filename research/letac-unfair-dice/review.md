@@ -1,10 +1,10 @@
 # Sources and checks
 
-11 December 2026 · [Tracking issue #1491](https://github.com/1337isnot1337/solved-conjectures/issues/1491)
+12 December 2026 · [Tracking issue #1491](https://github.com/1337isnot1337/solved-conjectures/issues/1491)
 
 ## Attribution and scope
 
-Cinna Davis directed the research. OpenAI Codex developed the [embedding test](README.md), [unit and conjugate restrictions](restrictions.md) and [quartic reduction](quartic.md). These have self-review only. No independent human review, external refereeing or Lean verification has been performed. The quartic exclusions depend on the [checker](check_quartics.py). The embedding test, cubic theorem and general restrictions do not.
+Cinna Davis directed the research. OpenAI Codex developed the [real positivity and triple tests](README.md), [unit and conjugate restrictions](restrictions.md), [signature estimate](signature.md) and [earlier quartic reduction](quartic.md). These have self-review only. No independent human review, external refereeing or Lean verification has been performed. The current degree and signature theorems are entirely written arguments. The [checker](check_quartics.py) concerns only the superseded numerical reduction.
 
 The original target is [Green, Problem 28](https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.28). The same problem appears in [Amiot's question](https://math.stackexchange.com/questions/3325163) and [MathOverflow 339137](https://mathoverflow.net/questions/339137). [Ghidelli, §1](https://arxiv.org/abs/2209.09843) gives the history and polynomial formulation. Uniformity on the support allows arbitrary gaps. The degree here is the degree of the field of coefficients over the rationals. It is unrelated to a bound on the degree of the product polynomial.
 
@@ -19,6 +19,8 @@ The global conclusion in this note needs a bound of two on the number of represe
 
 The [dated initial screen](https://github.com/1337isnot1337/solved-conjectures/issues/1491) records the search across the project, primary sources, theorem libraries, preprint indexes, cited repositories and alternative venues. I rechecked for degree-three fields, difference triples, the two-representation assumption and the unit condition, including the repositories linked above and [Green28-Research](https://github.com/mh436/Green28-Research/tree/51c634d264b8337af2914ee9cb5fcb51847a01aa). [Issue #1493](https://github.com/1337isnot1337/solved-conjectures/issues/1493) was closed as a duplicate. I found no earlier resolution of the cubic case under this multiplicity bound without further restrictions. The search was bounded. Some citation requests, including OpenAlex, were unavailable or rate limited.
 
+On 12 December I repeated the search by real embeddings, positivity, extremal products, signature and two representations. I checked the aiXiv problem list, Hexagon search, DataCite, Palomar, GitHub issues and the current commits of the three repositories just cited. The authors’ repository tips were unchanged from the links above. I found no prior argument for positivity of each real embedding or the one-complex-pair result under this multiplicity bound. This search does not establish priority.
+
 ## Proof checks
 
 1. Normalization uses the unique least and greatest sums. Zero coefficients lie outside the support. The norm argument uses only nonzero algebraic integers.
@@ -26,9 +28,11 @@ The [dated initial screen](https://github.com/1337isnot1337/solved-conjectures/i
 3. The recursion at a later fractional label uses a second representation with both coordinates positive. An earlier peak in that representation can be handled by complementation. Reducing modulo a maximal ideal uses no division by two. The final equality is impossible in every residue characteristic.
 4. The interval restriction orders the two weights by their actual real values. The quartic reduction orders them instead by the sign of the second real embedding. Both real probabilities in the first pair satisfy the interval bound after normalization, so these choices are compatible.
 5. The bound at all embeddings controls the trace and the sum of threefold products of roots. There are 21 choices for s and 151 choices for b. The enumeration is allowed to keep reducible polynomials. It can only overestimate the candidate list.
+6. The largest signed product is strictly larger in magnitude than the most negative one only after using **both** complementary partners. At the earliest sum carrying either extreme, the two pairs have equal weights in one factor at distinct labels.
+7. The [auxiliary polynomial](signature.md) could vanish at two quadratic points inside the probability interval. Each is excluded by positivity at the other real root. The absolute-value bound for a complex embedding uses both disks by reflection, and a complex pair contributes the square of a modulus.
 
 ## Reproduction
 
-From this directory run `python3 -I -B check_quartics.py` with standard Python 3.12 or later. The first stage leaves eleven cases. In the last two exclusions the exact certificates close with 16 and 18 representatives, leaving the nine cases in the [table](quartic.md).
+From this directory run `python3 -I -B check_quartics.py` with standard Python 3.12 or later. The first stage leaves eleven cases. In the last two exclusions the exact certificates close with 16 and 18 representatives, leaving the nine cases in the [earlier table](quartic.md). The current proof excludes them all.
 
 As a second arithmetic check I isolated the two real roots by rational bisection and used the sum and product of the two complex roots to evaluate squared moduli by interval arithmetic. The expanded discriminant formula gave the same eleven cases. The closure tests examined all 136 and 171 unordered products with repetition using the two sets of representatives. These computations also agreed with the included checker. This cross-check was done in the same session.

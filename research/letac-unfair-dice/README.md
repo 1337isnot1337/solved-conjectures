@@ -1,16 +1,19 @@
-# A cubic obstruction for Letac's dice conjecture
+# Real embeddings and Letac's dice conjecture
 
-[Green, Problem 28](https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.28) · [Issue #1491](https://github.com/1337isnot1337/solved-conjectures/issues/1491) · 11 December 2026
+[Green, Problem 28](https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.28) · [Issue #1491](https://github.com/1337isnot1337/solved-conjectures/issues/1491) · 12 December 2026
 
 Let two independent dice have arbitrary finite sets of distinct integer labels. If the sum is uniform on its support, must each die be uniform on its own support? This is Letac's conjecture. Equivalently, must the two monic nonnegative real factors of a polynomial with coefficients zero or one themselves have coefficients zero or one?
 
-**Partial theorem.** Suppose every attainable sum has at most two representations as a pair of supported labels. If the probabilities of either die generate a field of degree at most three over the rationals, uniformity of the sum forces both dice to be fair. The numbers of labels, gaps and distinct probabilities are unrestricted.
+**Partial theorem.** Suppose every attainable sum has at most two representations. Let K be the field generated over the rationals by the probabilities of either die. Let r be its number of real embeddings and s its number of conjugate pairs of nonreal embeddings. If either of the following holds, both dice are fair.
 
-The [totally real case](https://hexagonmath.org/2612.00827v1) was known, even without the bound on representations. For a field with one real embedding and one complex pair, we show that a particular configuration of three pairs cannot occur. The configuration is forced under the representation bound by [twinheterodox, §5](https://hexagonmath.org/2612.00755v1). The new step uses squared complex moduli in that local system of three equations.
+* $`s\le1`$.
+* $`r\ge 2s`$, so at least half of the embeddings are real.
 
-In higher degrees the [first fractional weight on either die](restrictions.md) generates the full coefficient field, is an algebraic unit, and has all its conjugates in the union of two explicit open disks. A [finite reduction in degree four](quartic.md) leaves at most nine polynomials up to exchanging the dice. The cubic theorem and general restrictions have proofs independent of that computation.
+In particular, this settles **all degrees at most four** under the representation bound, regardless of the numbers of labels or distinct weights. In a counterexample, one needs at least two nonreal pairs and strictly more nonreal than real embeddings. Degree five with one real embedding remains possible by these tests.
 
-**Open scope.** The two-representation case in higher degrees and the unrestricted conjecture remain open in this work. A sum with a third representation can destroy one of the three equations.
+The [totally real case](https://hexagonmath.org/2612.00827v1) was known without the representation bound. The first step here shows that **every real embedding** takes the weights back into the probability interval after normalization. The case of one nonreal pair follows from the local system on a difference triple forced by [twinheterodox, §5](https://hexagonmath.org/2612.00755v1). For the proportion of real embeddings we use [a separate auxiliary polynomial](signature.md) and [bounds on the first fractional weight](restrictions.md).
+
+**Open scope.** The general two-representation case and the unrestricted conjecture remain open here. A third representation can destroy both the complement rule and the triple equations.
 
 ## Normalization
 
@@ -33,6 +36,24 @@ a_f+b_f=1.
 ```
 
 In particular the only alternative to two fair dice has both dice unfair.
+
+## Positivity at every real embedding
+
+For two representations of the same sum, their products add to one. For a unique representation the product is one. These identities survive every embedding.
+
+At a real embedding write $`u_i,v_j`$ for the supported weights after applying the embedding. All are nonzero. Suppose some is negative. A negative product then exists by pairing with a weight one. Let m and M be the smallest and largest products over all pairs of labels. Since every product other than one has a complementary partner,
+
+```math
+m\lt0,\qquad M=1-m>|m|.
+```
+
+Indeed $`1-m`$ occurs, so $`M>1`$, and then $`1-M`$ occurs as well.
+
+In each factor take the largest absolute weight. Their product of magnitudes is M. All weights of that magnitude in a given factor have the same sign, and the two signs agree, since a product of $`-M`$ is impossible. Every pair giving M uses both of these dominant weights. Every pair giving m uses at least one of them. In fact its two signs disagree. The entry with the dominant sign must have the largest magnitude available in its factor, or increasing that magnitude would give a product strictly below m.
+
+Take the **least sum of labels** carrying either extreme. This sum carries both, on two distinct pairs. In at least one factor the two weights are equal by the preceding paragraph. Now pair the smaller first label with the smaller second label. The two original first labels differ, and so do the second labels, in the opposite order. Hence the new sum is strictly smaller, but its product is still one of m and M because the weights in one factor coincide. This is impossible.
+
+All supported weights at this embedding are therefore positive. Pairing with an endpoint of weight one in the other factor shows that each is at most one. Fractional weights remain strictly below one by injectivity.
 
 ## The local obstruction
 
@@ -73,13 +94,17 @@ If all six moduli are at least one, the left side is at least $`4\sum_i u_j u_k`
 
 But $`Z\ne0`$, since it is the image of a strictly positive real number. This proves the test.
 
-Now suppose K has one real embedding and one complex pair. For either nonreal embedding $`\sigma`$ and each supported weight c we have
+## At most one nonreal pair
+
+If all embeddings are real, a fractional weight has positive integral norm strictly less than one by the positivity result. Otherwise suppose there is just one pair of nonreal embeddings. Write $`\sigma`$ for one of them. Every supported weight c satisfies
 
 ```math
-c|\sigma(c)|^2=N_{K/\mathbb Q}(c)\in\mathbb Z_{>0}.
+1\le N_{K/\mathbb Q}(c)
+=|\sigma(c)|^2\prod_{\rho\ \mathrm{real}}\rho(c)
+\le |\sigma(c)|^2.
 ```
 
-Since $`0\lt c\le1`$, every such modulus is at least one. The test gives a contradiction.
+All six moduli in the triple test are thus at least one. This is impossible once a triple occurs.
 
 ## Why a triple is forced
 
@@ -96,10 +121,11 @@ The map taking j to h omits $`n=\max T`$. Otherwise $`j\lt h=n`$ gives $`p\lt f`
 f-h=p-j=q-k.
 ```
 
-Each cross sum has exactly two representations, as required. The local obstruction rules out a nonreal cubic field. Every remaining real field of degree at most three is totally real, and [the totally real theorem](https://aixiv.online/abs/2612.03080) finishes the proof.
+Each cross sum has exactly two representations, as required. This completes the case of at most one nonreal pair. The [signature estimate](signature.md) handles the other condition in the theorem.
 
 ## Further reading
 
 - [First weights, units and conjugate bounds](restrictions.md)
-- [A finite list of quartic candidates](quartic.md)
+- [Bounding the proportion of real embeddings](signature.md)
+- [The earlier quartic list, now fully excluded](quartic.md)
 - [Sources, attribution and checks](review.md)
