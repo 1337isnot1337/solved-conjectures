@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Typical order after deletion in infinite abelian groups
+
+[Symmetric bases](results/grekos-group-orders/) attain the typical order $`2h-1`$ after every nonempty deletion smaller than the group, for groups of exponent two and those with every positive integral dilate of full cardinality. The result uses the earlier [group upper bound](https://github.com/1337isnot1337/solved-conjectures/issues/1620). The one-sided problem remains separate.
+
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
