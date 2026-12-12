@@ -474,7 +474,9 @@ The [complete scoped Lean proof](../results/asgarli-ghioca-yip-blocking-pencil/F
 
 Run `python3 results/mallik-diwan-kothari-degree-count/verify.py`. The checker verifies all 3,420 three-edge matchings and all 36 edge deletions on the 16-vertex counterexample directly. Separate Hall checks sample 15 members of the infinite family. The [proof](../results/mallik-diwan-kothari-degree-count/PROOF.md) does not depend on the checker. [Source and audit](../results/mallik-diwan-kothari-degree-count/AUDIT.md). Lean constructs a minimal extendable bipartite counterexample for every stated even order and verifies its exact edge and degree counts. Explicit permutations identify the original 16-vertex search witness with the smallest family member. [Lean theorems and verification receipt](../results/mallik-diwan-kothari-degree-count/FORMALIZATION.md).
 
-## Six and seven common neighbors in Terwilliger’s finiteness problem
+## Degree and girth in Terwilliger’s finiteness conjecture
+
+For the [bounds across girths](../results/terwilliger-graph-finiteness/SCALES.md), run `python3 results/terwilliger-graph-finiteness/check_scales.py` with assertions enabled. The [exact comparisons](../results/terwilliger-graph-finiteness/FOUR.md) include 105 pairs at scale three with eight determinant tests, 741 and 292,995 pairs at scale four with two and three choices respectively, and 574 additional tests at odd scales five through seventeen. These are part of the proof in the indicated ranges. The [proof for `(s,2,3,k)` at every degree](../results/terwilliger-graph-finiteness/TWO.md) is analytic.
 
 The [proof](../results/terwilliger-graph-finiteness/PROOF.md) for amply regular graphs with seven common neighbors at distance two uses the [integer comparison](../results/terwilliger-graph-finiteness/CERTIFICATE.md). Compile and run the [checker](../results/terwilliger-graph-finiteness/check.cpp) from the repository root.
 

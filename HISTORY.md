@@ -1,8 +1,8 @@
 # History
 
-## 12 December 2026 — Six and seven common neighbors in Terwilliger’s finiteness problem
+## 12 December 2026 — Degree and girth in Terwilliger’s finiteness conjecture
 
-Proves [finiteness and an explicit diameter bound](results/terwilliger-graph-finiteness/PROOF.md) for connected amply regular graphs with seven common neighbors at distance two, using a weighted four-cycle count and an [integer comparison](results/terwilliger-graph-finiteness/CERTIFICATE.md). For [six common neighbors](results/terwilliger-graph-finiteness/SIX.md) the exterior labels of a maximal clique give finiteness for all sufficiently large degrees. Both results leave the general problem open. [Sources and checks](results/terwilliger-graph-finiteness/REVIEW.md)
+Uses [harmonic functions](results/terwilliger-graph-finiteness/HARMONIC.md) to prove [degree bounds quadratic in the girth](results/terwilliger-graph-finiteness/SCALES.md), finiteness for [`(s,2,3,k)` at every degree](results/terwilliger-graph-finiteness/TWO.md) and part of the [exception at `(s,c)=(4,3)`](results/terwilliger-graph-finiteness/FOUR.md). For connected amply regular graphs, a weighted four-cycle count gives finiteness at [seven common neighbors at distance two](results/terwilliger-graph-finiteness/PROOF.md), and exterior labels of a maximal clique give finiteness at [six](results/terwilliger-graph-finiteness/SIX.md) for all sufficiently large degrees. The general problem remains open. [Sources and checks](results/terwilliger-graph-finiteness/REVIEW.md)
 
 ## 11 December 2026 — Exact forbidden subset sums
 
