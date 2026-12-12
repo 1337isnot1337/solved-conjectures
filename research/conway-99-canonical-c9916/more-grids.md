@@ -2,7 +2,7 @@
 
 **Theorem.** If every square in an $`\mathop{\mathrm{srg}}(99,14,1,2)`$ lies in a triangular prism, every point lies on at least four induced three-by-three rook grids. Thus there are at least 44 such grids. In particular, a graph with at most 43 grids must have an uncovered square. No automorphism assumption is involved.
 
-This is a partial result. Read the [zero-grid calculation](README.md), [one-grid calculation](one-grid.md) and [sources](SOURCES.md) first. Here we exclude two and three grids through a point, allowing any number of other grids. One exceptional case requires looking at the other two points of a particular triangle. The proof uses integer certificates and the two counting arguments below. There has been no independent review or Lean verification.
+This is a partial result. Read the [zero-grid calculation](README.md), [one-grid calculation](one-grid.md) and [sources](SOURCES.md) first. Here we exclude two and three grids through a point, allowing any number of other grids. The [four-grid case and counting argument](uncovered.md) then exclude full coverage altogether. One exceptional case requires looking at the other two points of a particular triangle. The proof uses integer certificates and the two counting arguments below. There has been no independent review or Lean verification.
 
 ## Coverage of root diagrams
 

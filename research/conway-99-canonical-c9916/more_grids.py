@@ -163,7 +163,7 @@ def sieve(E, data, table, remaining, counts):
     assert not remaining
 
 
-def verify_count(g):
+def verify_count(g, covered=()):
     folder = Path(__file__).parent
     name = 'high.json.gz' if g == 0 else f'grids-{g}.json.gz'
     with gzip.open(folder / name, 'rt') as f:
@@ -171,6 +171,9 @@ def verify_count(g):
     reps = high_sources() if g == 0 else coverage(g)
     label = "Six outgoing arcs and at least four grids" if g == 0 else f"{g} grids"
     print(label, "root diagrams", len(reps), flush=True)
+    previous = set()
+    for diagram_code in covered:
+        reps.remove(diagram_code)
     counts = Counter()
     for key, node in proofs.items():
         E = decode(int(key))
@@ -178,15 +181,26 @@ def verify_count(g):
             assert len(E) <= 17 and any(len(z) == 6 for z in groups(E, 0))
         else:
             assert 21 - len(E) == g
-        reps.remove(canonical(E))
+        code = canonical(E)
+        reps.remove(code)
+        if g == 0 and len(E) == 17:
+            previous.add(code)
         data = diagram(E)
         if node[0] == 'sieve':
             sieve(E, data, node[1], node[2], counts)
         else:
             replay(E, data, [], node, counts)
-    assert not reps
+    if g == 4:
+        last = decode(182715067048)
+        clean = [(0, 1), (4, 5), (4, 6), (5, 6)]
+        assert set(last) == {(j, i) for i, j in combinations(range(7), 2) if (i, j) not in clean}
+        assert reps == {canonical(last)}
+        print('Four-grid exception for the mark argument', 182715067048, flush=True)
+    else:
+        assert not reps
     assert counts['triad'] == (g == 3)
     print('Checked', len(proofs), 'root diagrams, leaf counts', dict(counts), flush=True)
+    return previous
 
 
 if __name__ == '__main__':
@@ -194,5 +208,8 @@ if __name__ == '__main__':
         raise SystemExit('Do not disable Python assertions')
     with gzip.open(Path(__file__).with_name('proofs.json.gz'), 'rt') as f:
         check_six(json.load(f)['six'])
-    for count in (2, 0, 3):
-        verify_count(count)
+    verify_count(2)
+    six_out = verify_count(0)
+    assert len(six_out) == 189
+    verify_count(3)
+    verify_count(4, six_out)

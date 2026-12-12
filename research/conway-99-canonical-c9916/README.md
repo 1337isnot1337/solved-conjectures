@@ -1,8 +1,8 @@
-# Four grids through every point if all squares are covered
+# An uncovered square is unavoidable in a Conway graph
 
 This is a partial, computer-assisted obstruction for [Conway's 99-graph problem](https://github.com/1337isnot1337/solved-conjectures/issues/1352). It does not decide existence. It uses no graph automorphism, lattice-minimum assumption or Lean verification. The derivation and the supplied certificates have not been independently reviewed.
 
-**Strongest conclusion.** [The two- and three-grid calculations](more-grids.md) together with the earlier cases below prove that full square coverage forces four or more grids through every point and at least 44 in total. A graph with at most 43 grids therefore admits the first five exterior degree distributions of the linked square selection, in the sense that one of those five occurs. The four-grid case at a root and the unrestricted graph remain open here.
+**Theorem.** [The full-coverage obstruction](uncovered.md) proves that any such graph contains an induced square in no triangular prism. Hence one can root an exhaustive search at a square with one of [five degree profiles](uncovered.md#consequence-for-an-exhaustive-search). No graph automorphism is required. The arguments below establish the first local input.
 
 **Proposition.** Suppose a strongly regular graph with parameters $`(99,14,1,2)`$ has the property that every induced square lies in a triangular prism. Then each point belongs to an induced three-by-three rook graph. In particular there are at least 11 such grids. Equivalently, a point outside all grids forces an uncovered square somewhere in the graph.
 
