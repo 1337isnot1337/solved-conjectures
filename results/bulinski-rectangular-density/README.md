@@ -4,6 +4,8 @@
 
 The [proof](PROOF.md) gives a quantitative bound for every intermediate sumset and for the finite version with the minimum over all anchored subrectangles. It also determines the optimal conversion from lower rectangular density to lower density on unions of anchored rectangles. The distinction matters because a cluster of points at the origin can contribute to every one of several overlapping rectangles.
 
+The [row and strip estimates](ROWS.md) give Bulinski’s geometric mean with rectangular starting density under conditions on the summands. In particular, whenever $`kB`$ covers a two-row box, every starting set $`A`$ satisfies the proposed finite inequality for every $`0\lt r\lt k`$. The proof sends a probability distribution to the last row and uses a maximum-entropy coupling to track its intermediate sums. [Exact row tests](check_rows.py)
+
 The full geometric-mean bound remains open here. Our interpolation gives that bound when the two input densities of $`A`$ agree, and gives a strict improvement on the previous tableau-based estimate when they differ and $`d_R(A)\lt d_R(kB)`$. The examples proving optimality of the density conversion give no counterexample to the sumset conjecture.
 
 [Scope, sources and self-audit](REVIEW.md) · [Exact checks](check.py) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1411)
