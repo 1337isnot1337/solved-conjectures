@@ -1,6 +1,6 @@
 # Penalized completion at every exponent and the signed cases
 
-[Joint concavity argument](completion.md) · [Mixed kernels](mixed.md) · [Uniform interval](interval.md) · [Audit](interval-audit.md)
+[Opposite signed columns](opposite.md) · [Joint concavity argument](completion.md) · [Mixed kernels](mixed.md) · [Uniform interval](interval.md) · [Audit](interval-audit.md)
 
 Let $`1<p<2`$, $`q=p/(p-1)`$. For a complex matrix $T$ with two
 block rows and any finite number of compatible block columns let
