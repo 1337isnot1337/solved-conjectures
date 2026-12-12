@@ -65,6 +65,8 @@ The audits behind this list are the [26 November audit](https://github.com/1337i
 
 **The conjecture authors' own sites and repositories.** Ryan Halper's proof of Alexandersson's Fuss–Catalan conjecture was first posted on Alexandersson's site, `PerAlexandersson/symmetricfunctions.com`. Problem lists maintained by the authors can also mark solutions.
 
+**Conjectures.io.** Check the [results catalogue](https://conjectures.io/results) by problem number, then read the certification date, review decision and downloadable proof. Compare the exact conclusion and conventions with the primary source. [Erdős 624](https://conjectures.io/results/6f349986-c876-4902-8b27-52f19652d5cb) was certified on 19 November 2026. The 29 November audit missed it. A withdrawn submission to a different registry can still have a certified counterpart here.
+
 **AI-proof registries with Lean checks.** `lefttosolve2/open-math-agents` merges sorry-free Lean proofs of `formal-conjectures` statements. A full answer to Komjáth's property B problem appeared there two days after our partial result. Search its pull requests with `gh search prs --repo lefttosolve2/open-math-agents "<terms>"`.
 
 **Recent arXiv preprints on the same problem.** A full proof of Bourin's crossed-Heinz conjecture appeared on arXiv a day before our partial theorems. Search recent arXiv submissions by the conjecture's name and by the authors who published earlier partial results, not only forward citations.

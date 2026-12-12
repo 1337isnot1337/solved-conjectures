@@ -18,7 +18,7 @@ results/erdos-block-size-multiplicity	PARTIAL-OVERLAP	kept	https://erdosproblema
 results/erdos-bounded-blocking-set	PARTIAL-OVERLAP	kept	https://www.erdosproblems.com/1159	
 results/erdos-granville-pomerance-spiro	PARTIAL-OVERLAP	kept	https://math.dartmouth.edu/~carlp/LucaPomeranceAA2.pdf	2015
 results/erdos-gyarfas-abelian-covers	CLEAR	kept		
-results/erdos-hajnal-set-mapping	CLEAR	kept		
+results/erdos-hajnal-set-mapping	FULL-RESOLVED-EARLIER	withdrawn 2026-12-12 after prior disproof identified	https://conjectures.io/results/6f349986-c876-4902-8b27-52f19652d5cb	2026-11-19
 results/erdos-hajnal-szemeredi-independence	CLEAR	kept		
 results/erdos-hammer-838	SAME-PARTIAL-EARLIER	kept; earlier partial work credited	https://github.com/NikolSavova/erdos-838-convex-subsets	2026-09-24T14:25:26Z
 results/frankl-generator-families	LATER-ONLY	kept	https://github.com/Samuel-Tucker/frankl-biregular-high-girth	2026-11-26T12:49:54Z
