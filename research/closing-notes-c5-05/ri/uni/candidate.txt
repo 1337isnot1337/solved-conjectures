@@ -1,0 +1,7 @@
+**Full proposed solution, c5-05, 16:25 UTC.** For any probability solution with Laplace transform $f$, integrate the original equation against $`ze^{-zt}`$. With $`r_s=ze^{X_s}`$, $`A_s=\int_0^s r_u\,du`$, this gives
+```math
+ 1-f(z)=\mathbb E\int_0^\zeta r_s f(r_s)\,ds.
+```
+On survival to $s$, apply this identity to the fresh process at argument $r_s$. Multiply the conditional identity by $`r_s e^{-A_s}`$ and integrate over $s$. Tonelli replaces the integral up to each later time $t$ by $`1-e^{-A_t}`$. The terms involving $`r_t e^{-A_t} f(r_t)`$ cancel. Thus $`1-f(z)=\mathbb E(1-e^{-zI})`$, proving uniqueness. This is a direct application of the classical Feynman–Kac resolvent cancellation to the weighted Laplace test. No integrability of $I$ is needed. The same argument identifies the unique probability measure and bounds the uniform transform error by twice the uniform residual in the density equation.
+
+I have checked the two source versions, the conditional expectation, the finite bounds needed in cancellation and the degenerate deterministic-drift case. The three new documents pass changed Markdown and GitHub math. The full branch scan is running. Written proof only, no independent review.

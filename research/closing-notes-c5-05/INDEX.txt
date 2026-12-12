@@ -1,0 +1,116 @@
+Unfinished mathematical working notes and experiments, c5-05, 12 December 2026
+
+This is a draft archive on the owner's request to preserve the session. Keep it
+off the publication branch. Nothing in this folder is an additional claimed
+solution. Some items are attempts that failed. Some are earlier versions of
+published arguments. The checked versions and stated limits on main or research
+supersede every working file in this archive, including any tentative labels
+inside old notes. There is no independent review, refereeing or Lean work here.
+
+Xie and Xu, issue 206
+---------------------
+
+See research/xie-xu/flags at a6285bbb9aaebd7b384c5b1e89b8dcfcaeed5579.
+The written proof covers the weighted theorem with two successive elementary
+matroid quotients, a shared intermediate matroid and several exclusive markers.
+The paper's full additive 2-matroid conjecture remains open here. The last
+section of the proof is an equivalence for each weighted one-point problem.
+The missing implication is to obtain a common positive comparison parameter for
+the two rows from additive augmentation alone. The extremal marginal and
+exchange tests in research/xie-xu/exchange give necessary conditions, with
+examples showing that they do not suffice as local optimization tests.
+
+Notes toward this gap, all provisional
+
+1. Paired elements. Group disjoint pairs of elements of a matroid into items.
+   Each pair must be taken together and contributes one to the item count.
+   Leave the remaining points as singleton items. Matroid parity in general
+   need not give an additive 2-matroid. The aim here was to see how far the
+   quotient comparisons themselves extend. With one distinguished singleton,
+   let a count the items when it is deleted and h count the remaining items
+   after contracting it. Try to propagate both inequalities (2) and (3) of
+   flags/proof.md to these rows through earlier pair identifications. If this
+   works, apply the proof to the last pair by deleting both, contracting one
+   and deleting the other, and contracting both. The middle row would again
+   supply a common ratio. For several pairs this propagation is unproved.
+
+   Concretely, for three free elements b,c,e write A_S(j) for the prior counts
+   at j conditioned on choosing exactly S from these three, ignoring S in j.
+   When b,c are folded into an item of weight u the two new rows for e are
+       a(j) = A_empty(j) + u A_bc(j-1)
+       h(j) = A_e(j) + u A_bce(j-1).
+   The difference of the two sides of (2) is a cubic in u. The constant and
+   highest-degree terms are easier than the mixed terms, which are the gap.
+   An unrestricted claim that the remaining polynomial is Lorentzian faces
+   a support obstruction. In a rank-two example take b parallel to one free
+   singleton and c parallel to another, with b,c independent. The folded
+   item cannot be augmented towards the two singletons.
+
+   xx/parity.py uses binary vector matroids, six ordinary items and one
+   distinguished singleton. Its deterministic run (xx/partest.txt) found
+   no failed comparisons in 3,500 draws for each of one through five pairs.
+   This is evidence only. It does not address arbitrary matroids or prove
+   the general additive assertion.
+
+2. Shifting idea. For a shifted downset satisfying the additive axiom, at a
+   fixed index k with a feasible (k+1)-set, each (k-1)-set missing the first
+   point extends to that point by augmentation followed by shifting. The
+   middle count thus equals the convolution with the singleton after deleting
+   the first point. Both neighboring counts are bounded above by the same
+   convolution. This suggests using closure of ultra-log-concavity under
+   convolution and induction. A general shifting step must preserve enough
+   augmentation for the next deletion. The elementary star experiments
+   (xx/star.py, with research/xie-xu on PYTHONPATH) did not give that.
+   The two output snapshots are from different versions of that test.
+
+3. Locality. Join vertices in a common minimal forbidden set of size at most k.
+   For disconnected components the product of the restrictions agrees through
+   k and bounds level k+1 above. This suggests a connectedness condition on
+   a minimal weighted counterexample by the same convolution argument.
+   No proof of the remaining connected case was found.
+
+4. In xx/flow.py, a proposed path-dominance transport has capacity only 275
+   of the required 280 at k=4. See xx/flow.result.txt. This rules out that
+   transport alone. The other xx experiments concern marker constructions,
+   two-level weight tests and preliminary versions of the criterion and
+   stationary examples. They supply no additional resolution.
+
+Other work
+----------
+
+au      Audenaert, issue 213. Kernel calculations, variational optimizations,
+        Hessian tests, early interpolation attempts and notes on the upper
+        range. The arbitrary-block upper problem and the rest of the lower
+        range need further work. Use research/audenaert-norm-compression/
+        variational, including 36284ee70, 7bc42f77d and 31a1e3fed, for the
+        checked statements. The notes on a majorizing integral kernel and
+        moment interpolation are ideas only where they go beyond those texts.
+betr    Erdős 124. Early split-counting and arithmetic checks. See c3c42410a.
+c6-screen  Prior resolution receipt for issue 870, no new result.
+c99     Conway's 99-graph. Binary weight and dimension tests. The checked
+        bound at cdf1cd71f has since been improved in the same project.
+hf      Hofstadter omissions, issue 1456. Conditional density only, 751275ac4.
+pp      Pereira–Plosker. Earlier sketches superseded by 7c46a2995 and main.
+ri      Rivero and Arista–Rivero. Working sections superseded by the proofs
+        under 674ed68c1576e55cc705f0b39a84992456df91b8.
+sylver  Sylver Coinage. Preliminary column calculation, see bded8aabf.
+tr      Simon. Drafts and numerical tests superseded by b03be7ba4 and main.
+tuza    Erdős–Tuza, issue 809. Cayley, progression and small witness searches,
+        LP and symmetry experiments. See d9449940c and the later project
+        developments. Use the tracked exact certificates in research.
+Other   Issue 852 finite-field obstruction and its context in the sail project.
+        For the Erdős–Ruzsa density criterion see cf5fc740f and db681ef04.
+
+Archive conventions
+-------------------
+
+ALREADY-TRACKED.txt locates byte-identical source copies in the parent commit.
+Plain-text drafts preserve exploratory notation and may reference siblings at
+their original research locations. Some references in working scripts assume
+their old relative layout. For matching generator inputs omit the added .txt
+suffix where the script expects an extensionless file. Small numerical solutions
+are included. Large regenerable matrices, serialized search caches, downloaded
+third-party works, executable builds, environments and operational logs are
+excluded. Some experiments need NumPy, SciPy, mpmath, SymPy, CVXPY, PySAT or
+a C++ compiler. They have not been rerun as an archive. Use the project proof
+pages and their own reproducible checks for mathematical claims.

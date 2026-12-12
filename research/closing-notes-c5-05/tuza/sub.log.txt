@@ -1,0 +1,123 @@
+0.015 size (10269, 8)
+2.108 (0, 1, 3, 4, 2) (724, 10269) 193522
+6.521 (0, 1, 3, 4, 5) (724, 10269) 193522
+11.958 (0, 1, 3, 4, 7) (724, 10269) 193522
+12.277 (3, 5, 7, 0) (164, 10269) 174042
+12.527 (3, 5, 7, 1) (164, 10269) 174042
+12.81 (3, 5, 7, 4) (164, 10269) 174042
+13.645 (3, 5, 7, 6) (164, 10269) 174042
+13.647 (0,) (2, 10269) 12028
+13.648 (1,) (2, 10269) 20538
+13.701 (3,) (2, 10269) 13530
+13.725 (7,) (2, 10269) 20538
+16.276 eq (3818, 10269) 4361888
+Running HiGHS 1.12.0 (git hash: 4f96ee8): Copyright (c) 2025 HiGHS under MIT licence terms
+LP has 3819 rows; 10269 cols; 4372157 nonzeros
+Coefficient ranges:
+  Matrix  [1e+00, 2e+01]
+  Cost    [0e+00, 0e+00]
+  Bound   [0e+00, 0e+00]
+  RHS     [1e+00, 1e+00]
+Presolving model
+3819 rows, 10269 cols, 4372157 nonzeros  12s
+Dependent equations search running on 2883 equations with time limit of 4.00s
+Dependent equations search terminated after 0.667s due to expected time exceeding limit
+2883 rows, 10269 cols, 3593829 nonzeros  35s
+Presolve reductions: rows 2883(-936); columns 10269(-0); nonzeros 3593829(-778328)
+Solving the presolved LP
+IPX model has 2883 rows, 10269 columns and 3593829 nonzeros
+Input
+    Number of variables:                                10269
+    Number of free variables:                           0
+    Number of constraints:                              2883
+    Number of equality constraints:                     2883
+    Number of matrix entries:                           3593829
+    Matrix range:                                       [1e+00, 2e+01]
+    RHS range:                                          [1e+00, 1e+00]
+    Objective range:                                    [0e+00, 0e+00]
+    Bounds range:                                       [0e+00, 0e+00]
+Preprocessing
+    Dualized model:                                     no
+    Number of dense columns:                            0
+    Range of scaling factors:                           [5.00e-01, 1.00e+00]
+    Scaled cost norm:                                   0
+    Scaled bounds norm:                                 1
+IPX version 1.0
+Interior point solve
+ Iter       primal obj         dual obj       pinf       dinf       gap     time
+   0    0.00000000e+00  -1.53417328e-03   8.55e-01   1.50e+00  1.53e-03       1s
+   1    0.00000000e+00  -3.34413223e+00   1.72e-01   1.50e-06  1.25e+00       6s
+   2    0.00000000e+00  -3.32694118e+00   1.29e-02   1.50e-12  1.25e+00      10s
+   3    0.00000000e+00  -3.47944625e+00   1.92e-03   1.78e-15  1.27e+00      13s
+   4    0.00000000e+00  -2.42581480e+00   3.52e-04   3.55e-15  1.10e+00      17s
+   5    0.00000000e+00  -1.46540619e+00   8.35e-05   6.22e-15  8.46e-01      26s
+   6    0.00000000e+00  -8.52760491e-01   2.46e-05   1.07e-14  5.98e-01      39s
+   7    0.00000000e+00  -3.85597694e-01   7.37e-06   8.88e-15  3.23e-01      58s
+ Constructing starting basis...
+    Start  factorization   1: nonzeros in basis =      2883                  67s
+      924 fixed variables remaining                                         129s
+      679 fixed variables remaining                                         134s
+      594 fixed variables remaining                                         139s
+      483 fixed variables remaining                                         144s
+      246 fixed variables remaining                                         149s
+      109 fixed variables remaining                                         154s
+    Start  factorization   3: nonzeros in basis =    536270                 161s
+    Finish factorization   4: fill factor =   1.23                          166s
+   8    0.00000000e+00  -2.05018988e-01   1.31e-06   2.47e-10  1.86e-01     175s
+    Start  factorization   5: nonzeros in basis =    540596                 177s
+   9    0.00000000e+00  -2.74030869e-02   1.31e-12   2.26e-11  2.70e-02     184s
+    Start  factorization   6: nonzeros in basis =    541056                 185s
+  10    0.00000000e+00  -6.07232036e-03   2.04e-15   4.90e-12  6.05e-03     189s
+    Finish factorization   7: fill factor =   1.26                          190s
+  11    0.00000000e+00  -1.62354456e-03   1.56e-15   1.26e-12  1.62e-03     200s
+    Start  factorization   8: nonzeros in basis =    542142                 202s
+  12    0.00000000e+00  -2.30166723e-04   3.20e-15   1.31e-13  2.30e-04     209s
+    Start  factorization   9: nonzeros in basis =    542536                 209s
+  13    0.00000000e+00  -7.58981716e-05   1.32e-15   4.20e-14  7.59e-05     217s
+    Start  factorization  10: nonzeros in basis =    542702                 218s
+  14    0.00000000e+00  -8.33184850e-06   3.58e-15   2.64e-18  8.33e-06     221s
+  15    0.00000000e+00  -1.46572793e-06   1.99e-15   5.91e-19  1.47e-06     226s
+    Start  factorization  12: nonzeros in basis =    543657                 227s
+  16    0.00000000e+00  -3.67059957e-07   1.41e-15   1.31e-19  3.67e-07     237s
+    Start  factorization  13: nonzeros in basis =    543867                 237s
+  17    0.00000000e+00  -9.78674081e-08   3.48e-15   3.42e-20  9.79e-08     248s
+    Start  factorization  14: nonzeros in basis =    544363                 250s
+  18    0.00000000e+00  -1.54892000e-08   4.22e-15   4.59e-21  1.55e-08     264s
+    Start  factorization  15: nonzeros in basis =    544976                 266s
+  19*   0.00000000e+00  -3.90856027e-09   3.63e-15   1.26e-21  3.91e-09     284s
+    Start  factorization  16: nonzeros in basis =    545405                 286s
+  20*   0.00000000e+00  -1.31413075e-09   2.56e-15   3.90e-22  1.31e-09     296s
+    Start  factorization  17: nonzeros in basis =    546023                 300s
+  21*   0.00000000e+00  -2.85574338e-10   3.46e-15   3.25e-23  2.86e-10     305s
+Running crossover as requested
+    Primal residual before push phase:                  1.07e-14
+    Dual residual before push phase:                    9.33e-09
+    Number of dual pushes required:                     0
+    Number of primal pushes required:                   8767
+     8557 primal pushes remaining (    209 pivots)
+     8369 primal pushes remaining (    396 pivots)
+    Finish factorization  22: fill factor =   1.28                          323s
+    Finish factorization  23: fill factor =   1.29                          329s
+    Finish factorization  24: fill factor =   1.32                          336s
+    Finish factorization  25: fill factor =   1.30                          341s
+    Finish factorization  26: fill factor =   1.30                          348s
+    Finish factorization  27: fill factor =   1.30                          355s
+     7142 primal pushes remaining (   1607 pivots)
+    Finish factorization  29: fill factor =   1.32                          366s
+Summary
+    Runtime:                                            366.02s
+    Status interior point solve:                        optimal
+    Status crossover:                                   time limit
+    objective value:                                    0.00000000e+00
+    interior solution primal residual (abs/rel):        1.37e-14 / 6.84e-15
+    interior solution dual residual (abs/rel):          2.01e-09 / 2.01e-09
+    interior solution objective gap (abs/rel):          3.18e-10 / 3.18e-10
+WARNING: Ipx: Stopped
+Ipx: IPM       optimal
+WARNING: Ipx: Crossover reached time limit
+Model status        : Time limit reached
+IPM       iterations: 21
+Crossover iterations: 1741
+Objective value     :  0.0000000000e+00
+HiGHS run time      :        403.15
+427.107 lp Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)

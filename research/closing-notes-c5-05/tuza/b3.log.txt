@@ -1,0 +1,17 @@
+0.008 size (6529, 9)
+class 3
+0.164 eq (3199, 6529) 164624
+Running HiGHS 1.12.0 (git hash: 4f96ee8): Copyright (c) 2025 HiGHS under MIT licence terms
+LP has 3200 rows; 6529 cols; 171153 nonzeros
+Coefficient ranges:
+  Matrix  [1e+00, 5e+00]
+  Cost    [0e+00, 0e+00]
+  Bound   [0e+00, 0e+00]
+  RHS     [1e+00, 1e+00]
+Presolving model
+63 rows, 785 cols, 14589 nonzeros  0s
+Problem status detected on presolve: Infeasible
+Model status        : Infeasible
+Objective value     :  0.0000000000e+00
+HiGHS run time      :          0.12
+0.34 lp The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)

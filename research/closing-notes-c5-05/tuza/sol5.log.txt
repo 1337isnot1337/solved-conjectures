@@ -1,0 +1,2 @@
+15.04 5 (2788, 6222) 498909
+615.291 opt 0 Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None) None

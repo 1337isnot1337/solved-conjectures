@@ -1,0 +1,46 @@
+## Opposite signed columns
+
+The [new formulation of the kernel](stieltjes.md) proves a
+Stieltjes property in the evaluation point. This gives another
+proof of the interpolation estimates in the whole range and
+a compression bound preserving one subtracted term. The
+[max-min argument](opposite.md) uses that term to handle
+a third column with the other sign pattern. It proves the
+lower comparison in every dimension for $`1<p<2`$ if at
+most one column of the scalar gradient has two strictly
+positive entries.
+
+- For strictness in the maximizing variable the extra column
+  keeps the other columns jointly surjective. Its coefficient
+  goes to zero after the optimization, using local uniform
+  bounds for both extrema.
+- In the gap comparison the nodes are eigenvalue **ratios**.
+  When translating to the earlier interpolation formula take
+  their $r$-th roots. The two powers in the numerator of (5)
+  give precisely the two mixed moments. The zero singular
+  value limit is taken after normalizing the compression map.
+- The left unitary used to restore the middle column also
+  rotates the prescribed third-column Gram. The proof pulls
+  that Gram back before choosing the right exponential.
+- In scalar calibration the term for the maximum cancels
+  before Hölder. A zero signed entry is fixed at zero. A
+  negative entry whose corresponding norm is zero uses a
+  free variable with zero penalty.
+
+Run `python3 -I -O -B check_stieltjes.py`. The [rational
+diagnostic](check_stieltjes.py) tests 384 substitutions in
+the density calculation, including both signs of the cosine,
+the two divided differences and the cancellation of the
+constant. The Gram integral and its positivity are analytical.
+
+The source and duplicate check was repeated on 12 December for
+the signed three-column case, Stieltjes and completion methods,
+the author, identifier, gradient and two-row variants. The
+branch files, open and closed GitHub matches, indexed sources,
+arXiv, Crossref, Semantic Scholar, DataCite, Palomar, Hexagon
+and the earlier archive checks above yielded the same nearby
+results. The three-column support reduction is due to Ma.
+I found no prior proof of the new all-exponent comparison.
+The access limits above apply. The unrestricted positive
+gradient and the case with two strictly positive columns and
+a signed third one remain open here.

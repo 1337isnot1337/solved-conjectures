@@ -1,0 +1,5 @@
+3 bad single 0 all 0
+4 bad single 0 all 0
+5 first single ('2aug', '24 15 345', '2 13 35 145', '2 35 45', None, (1, 5, 5, 1), (1, 4, 2))
+5 first all ('2aug', '134 125 2345', '14 125 135 2345', '12 13 14 234', None, (1, 5, 10, 6, 1), (1, 4, 6, 1))
+5 bad single 37 all 15

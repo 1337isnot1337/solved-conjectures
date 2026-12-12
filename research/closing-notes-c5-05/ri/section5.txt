@@ -1,0 +1,38 @@
+## 5. Two explicit levels and the size of the oscillation
+
+For $`d\ge512`$ set $`v=d^{-2}`$. Then $`m_d\le v`$ by (2) since
+$`\rho_d\le8\cdot 2^{-d/2}`$ and $`8d^2 2^{-d/2}`$ decreases from
+a value below one on this range. We show
+```math
+ \lim_{n\to\infty}R(b_n-1)<13,\qquad
+ \lim_{n\to\infty}R(b_n+1)>\frac{d^2}{2000}.                \tag{7}
+```
+Here $`\mathbb E L^2=2v`$ and $`\mathbb E A^2=v`$. At $t=-1$, use the
+$j=0$ term and $`M\ge0`$ for the denominator, and (3)–(4) for the
+numerator. This gives
+```math
+ H_M(-1)\ge1-2v,\qquad
+ H_{\log I}(-1)\le 6 e^{1/2}/(1-v)^2.
+```
+The quotient is below 13. At $t=1$ the $j=0$ event for the maximum
+requires $`L>1/2`$ or $`M>1/2`$. The latter requires $`A_1>1/2`$
+or a later interval above $1/2$. Markov's inequality and the sum
+of the terms after the first in (1), using exponent $\alpha$, bound
+this last probability by $`2m_d/(1-m_d)`$. Add the terms of (4)
+with $`j\ge1`$ using (3). Altogether
+```math
+ H_M(1)\le 8v+4v+\frac{2v}{1-v}+\frac{4v}{(1-v)^2}<20v.
+```
+For $`H_{\log I}(1)`$ keep only $j=0$. Require $`L\ge-1/8`$ and in
+the independent copy of $I$ require $`T_1\ge4`$ with $`B_u/d\ge-1/8`$
+through this first interval. Then $`e^L I\ge4e^{-1/4}>e`$ since
+$`e^5<3^5<4^4`$. The negative Brownian excursion has the same
+second moment as $A$. By a union bound,
+```math
+ H_{\log I}(1)\ge e^{-4}-128v-64v>1/100 .
+```
+The two quotients now give (7) by (5), with the elementary constant
+checks reproduced [here](check.py). For example $d=512$ gives a
+second limit above 131. The estimates hold for each fixed $d$ before
+we let $d$ grow. This proves arbitrarily large oscillation across the
+family.

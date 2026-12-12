@@ -1,0 +1,15 @@
+1 0 None
+3 0 None
+7 0 None
+15 0 None
+31 0 None
+63 0 None
+127 0 None
+255 0 None
+511 0 None
+1023 0 None
+2047 0 None
+4095 0 None
+8191 0 None
+16383 0 None
+32767 0 None

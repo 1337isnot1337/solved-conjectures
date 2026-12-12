@@ -1,0 +1,10 @@
+1024 families, 13 isomorphism classes, 3 surviving classes
+color degrees 4 4 4 4 6 8
+color degrees 4 4 4 6 6 6
+color degrees 5 5 5 5 5 5
+The complementary-swap graph is 12 disjoint copies of K(1,10).
+14,172 allowed labeled colorings. Integer score range 12 to 2878.
+allowed K5 representatives: 551
+minimum accepted score: 72
+upper bound on expectation: -164735/9
+patterns 23894 minimum 16 maximum 78936

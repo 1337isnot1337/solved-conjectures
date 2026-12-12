@@ -1,0 +1,5 @@
+3 bad single 0 all 0
+4 bad single 0 all 0
+5 first single ('cone fail', '24 15 345', '2 13 35 145')
+5 first all ('cone fail', '24 15 345', '2 13 35 145')
+5 bad single 37 all 37

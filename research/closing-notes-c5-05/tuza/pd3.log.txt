@@ -1,0 +1,58 @@
+0.353 shape (2010, 3740) 106817
+0.125 A (2010, 3740) (1105, 3740) 79721
+  res=opt.linprog(np.zeros(A.shape[0]),A_ub=-A.T,b_ub=-np.ones(A.shape[1]),bounds=(None,None),method='highs-ipm',options={'disp':True,'time_limit':800,'presolve':True,'run_crossover':'off'})
+Running HiGHS 1.12.0 (git hash: 4f96ee8): Copyright (c) 2025 HiGHS under MIT licence terms
+LP has 3740 rows; 1105 cols; 79721 nonzeros
+Coefficient ranges:
+  Matrix  [1e-01, 1e+01]
+  Cost    [0e+00, 0e+00]
+  Bound   [0e+00, 0e+00]
+  RHS     [1e+00, 1e+00]
+Presolving model
+3732 rows, 1098 cols, 79516 nonzeros  0s
+3635 rows, 1001 cols, 78601 nonzeros  0s
+Presolve reductions: rows 3635(-105); columns 1001(-104); nonzeros 78601(-1120)
+Solving the presolved LP
+IPX model has 3635 rows, 1001 columns and 78601 nonzeros
+Input
+    Number of variables:                                1001
+    Number of free variables:                           1001
+    Number of constraints:                              3635
+    Number of equality constraints:                     0
+    Number of matrix entries:                           78601
+    Matrix range:                                       [1e-01, 8e+00]
+    RHS range:                                          [1e+00, 5e+00]
+    Objective range:                                    [0e+00, 0e+00]
+    Bounds range:                                       [0e+00, 0e+00]
+Preprocessing
+    Dualized model:                                     yes
+    Number of dense columns:                            0
+    Range of scaling factors:                           [5.00e-01, 2.00e+00]
+    Scaled cost norm:                                   5
+    Scaled bounds norm:                                 0
+IPX version 1.0
+Interior point solve
+ Iter       primal obj         dual obj       pinf       dinf       gap     time
+   0    0.00000000e+00   0.00000000e+00   1.50e+00   1.54e+00  0.00e+00       0s
+   1   -7.67705712e+02   0.00000000e+00   1.13e+00   1.01e+00  1.99e+00       0s
+   2   -2.09375900e+03   0.00000000e+00   5.50e-01   7.13e-01  2.00e+00       0s
+ Constructing starting basis...
+   3   -3.73445464e+03   0.00000000e+00   3.60e-01   5.53e-01  2.00e+00       0s
+   4   -7.80389192e+03   0.00000000e+00   2.48e-01   4.25e-01  2.00e+00       0s
+   5   -3.53986548e+04   0.00000000e+00   8.92e-02   3.41e-01  2.00e+00       0s
+   6   -2.88313385e+05   0.00000000e+00   8.92e-08   2.68e-01  2.00e+00       0s
+   7   -5.20463558e+05   0.00000000e+00   8.60e-08   2.53e-01  2.00e+00       0s
+   8   -8.52917927e+05   0.00000000e+00   8.46e-08   2.48e-01  2.00e+00       0s
+   9   -1.58573652e+06   0.00000000e+00   8.33e-08   2.43e-01  2.00e+00       0s
+  10   -2.05779917e+06   0.00000000e+00   8.30e-08   2.38e-01  2.00e+00       0s
+  11   -3.18344289e+06   0.00000000e+00   8.26e-08   2.36e-01  2.00e+00       0s
+Summary
+    Runtime:                                            0.44s
+    Status interior point solve:                        primal infeas
+    Status crossover:                                   not run
+WARNING: Ipx: IPM       primal infeasible
+Model status        : Infeasible
+IPM       iterations: 11
+Objective value     :  0.0000000000e+00
+HiGHS run time      :          0.52
+0.675 The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)

@@ -1,0 +1,2 @@
+1.254 new (712, 171) rank 96
+1.468 plain 1 The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None) None

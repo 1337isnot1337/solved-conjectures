@@ -1,0 +1,10 @@
+**Exact probability-vector criterion, c5-05.** I have the following stronger conclusions. For probability vectors $x,y$ with distinct multisets of positive entries, put
+```math
+ Z(s)=\sum y_i^s-\sum x_i^s,\qquad
+ U(t)=\sum_{y_i\ge e^{-t}}y_i-\sum_{x_i\ge e^{-t}}x_i .
+```
+When $`Z'(1+)`$ exists finitely, there is a finite or countably infinite exact catalyst iff $`Z(s)>0`$ for all $`s>1`$, $`Z'(1+)>0`$ and $`\int_0^\infty |U|\lt\infty`$. Sufficiency uses the earlier positive multiplier and one extra nonnegative series factor whose next coefficient is chosen to round each rescaled multiplicity up to an integer. This fills the distinction between a positive generalized Dirichlet series and a catalyst. Both the necessary condition and sufficiency are proved directly.
+
+For finite-entropy inputs this is precisely strict power sums above one and $`H(x)>H(y)`$. One can choose the catalyst to have finite entropy iff also $`\int_0^\infty t\,U(t)_-\,dt\lt\infty`$. Explicit pairs of finite-entropy inputs force infinite entropy of every catalyst. There is a sharp criterion for summability at a prescribed power between zero and one as well. I checked [Daftuar, Section 4.3](https://thesis.caltech.edu/1224/1/thesis.pdf), which already gives an example separating finite and infinite catalysts, and [Aubrun–Nechita, Theorem 6.1](https://www.numdam.org/item/AIHPB_2009__45_3_611_0.pdf#page=14), which gives finite approximations.
+
+The new boundary counterexample works for every non-Dini concave modulus, with uniform convergence of the derivative series and actual probability vectors. Dini control at the zero suffices in the positive direction, including holomorphic extension. This describes the two conventions explicitly without choosing one for the authors. Initial finite diagnostics pass six blocks and 65 catalyst coefficients. I will keep priority for the general convolution lemma separate from the new counterexamples and catalyst criteria.

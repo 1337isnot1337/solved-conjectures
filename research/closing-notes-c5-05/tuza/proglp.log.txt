@@ -1,0 +1,84 @@
+53.327 shape (30786, 46681) 1628752
+  r=opt.linprog(np.zeros(len(V)),A_eq=eq,b_eq=b,method='highs-ipm',options={'presolve':True,'disp':True,'time_limit':900,'run_crossover':'off'})
+Running HiGHS 1.12.0 (git hash: 4f96ee8): Copyright (c) 2025 HiGHS under MIT licence terms
+LP has 30787 rows; 46681 cols; 1675433 nonzeros
+Coefficient ranges:
+  Matrix  [1e+00, 1e+01]
+  Cost    [0e+00, 0e+00]
+  Bound   [0e+00, 0e+00]
+  RHS     [1e+00, 1e+00]
+Presolving model
+28895 rows, 45661 cols, 1648036 nonzeros  0s
+Dependent equations search running on 14640 equations with time limit of 9.00s
+Dependent equations search terminated after 0.206s due to expected time exceeding limit
+14640 rows, 45124 cols, 1253405 nonzeros  12s
+Presolve reductions: rows 14640(-16147); columns 45124(-1557); nonzeros 1253405(-422028)
+Solving the presolved LP
+IPX model has 14640 rows, 45124 columns and 1253405 nonzeros
+Input
+    Number of variables:                                45124
+    Number of free variables:                           0
+    Number of constraints:                              14640
+    Number of equality constraints:                     14640
+    Number of matrix entries:                           1253405
+    Matrix range:                                       [5e-01, 3e+01]
+    RHS range:                                          [1e+00, 1e+00]
+    Objective range:                                    [0e+00, 0e+00]
+    Bounds range:                                       [0e+00, 0e+00]
+Preprocessing
+    Dualized model:                                     no
+    Number of dense columns:                            0
+    Range of scaling factors:                           [2.50e-01, 1.00e+00]
+    Scaled cost norm:                                   0
+    Scaled bounds norm:                                 1
+IPX version 1.0
+Interior point solve
+ Iter       primal obj         dual obj       pinf       dinf       gap     time
+   0    0.00000000e+00  -6.14298561e-05   8.37e-01   1.50e+00  6.14e-05       0s
+   1    0.00000000e+00  -1.44621768e+00   2.71e-01   1.50e-06  8.39e-01      11s
+   2    0.00000000e+00  -1.44844263e+00   5.70e-02   1.50e-12  8.40e-01      12s
+   3    0.00000000e+00  -1.44632241e+00   1.95e-02   3.11e-15  8.39e-01      12s
+   4    0.00000000e+00  -1.43779679e+00   7.98e-04   3.11e-15  8.36e-01      14s
+   5    0.00000000e+00  -1.24391468e+00   2.48e-04   3.77e-15  7.67e-01      18s
+   6    0.00000000e+00  -8.65913016e-01   4.70e-05   2.66e-15  6.04e-01      29s
+   7    0.00000000e+00  -5.61170546e-01   3.14e-05   5.11e-15  4.38e-01      56s
+ Constructing starting basis...
+    Start  factorization   1: nonzeros in basis =     14640                  61s
+    Start  factorization   5: nonzeros in basis =    408888                  79s
+   8    0.00000000e+00  -3.58605700e-01   2.19e-05   7.45e-11  3.04e-01      96s
+    Start  factorization   7: nonzeros in basis =    407979                  98s
+   9    0.00000000e+00  -1.77223407e-01   1.47e-05   5.79e-11  1.63e-01     113s
+    Start  factorization   8: nonzeros in basis =    408029                 118s
+  10    0.00000000e+00   8.60983339e-02   1.14e-05   3.91e-11  8.25e-02     131s
+    Start  factorization   9: nonzeros in basis =    408107                 134s
+  11    0.00000000e+00   2.60664597e-01   9.17e-06   2.87e-11  2.31e-01     138s
+    Start  factorization  10: nonzeros in basis =    408114                 140s
+  12    0.00000000e+00   3.74326661e-01   7.21e-06   2.39e-11  3.15e-01     150s
+    Start  factorization  11: nonzeros in basis =    407795                 151s
+  13    0.00000000e+00   6.09330081e-01   5.25e-06   1.74e-11  4.67e-01     156s
+    Start  factorization  12: nonzeros in basis =    407058                 159s
+  14    0.00000000e+00   9.59231451e-01   3.76e-06   1.38e-11  6.48e-01     161s
+  15    0.00000000e+00   1.66878975e+00   3.06e-06   1.15e-11  9.10e-01     166s
+    Start  factorization  14: nonzeros in basis =    404731                 171s
+  16    0.00000000e+00   2.80151909e+00   2.63e-06   1.06e-11  1.17e+00     180s
+    Start  factorization  16: nonzeros in basis =    402455                 186s
+  17    0.00000000e+00   6.02738802e+00   2.48e-06   9.82e-12  1.50e+00     196s
+    Start  factorization  18: nonzeros in basis =    399839                 202s
+  18    0.00000000e+00   1.14703375e+01   2.38e-06   9.31e-12  1.70e+00     206s
+    Start  factorization  20: nonzeros in basis =    398198                 207s
+  19    0.00000000e+00   2.89244238e+01   2.29e-06   8.81e-12  1.87e+00     210s
+    Start  factorization  21: nonzeros in basis =    396860                 214s
+  20    0.00000000e+00   7.24304721e+01   2.22e-06   8.87e-12  1.95e+00     219s
+    Start  factorization  22: nonzeros in basis =    395867                 222s
+  21    0.00000000e+00   1.89284632e+02   2.19e-06   1.06e-11  1.98e+00     224s
+  22    0.00000000e+00   5.56620323e+02   2.14e-06   3.64e-11  1.99e+00     228s
+Summary
+    Runtime:                                            227.96s
+    Status interior point solve:                        primal infeas
+    Status crossover:                                   not run
+WARNING: Ipx: IPM       primal infeasible
+Model status        : Infeasible
+IPM       iterations: 22
+Objective value     :  0.0000000000e+00
+HiGHS run time      :        240.50
+298.886 result The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)

@@ -1,0 +1,24 @@
+from vratio import *
+import inspect
+text=inspect.getsource(ratio2).replace('def ratio2','def var').split(' if degree==1')[0]
+exec(text+'''
+ k=n.sqrt((C*T-c*P)**2+Q*Q*(T*T-c*c))
+ I=P*T-c*C; J=C-c*P*T
+ a1=E/P
+ a2=F*(1-D)
+ V=D*Q/(P*S)
+ a0=A/P
+ a=c*E/P+(1-D)*F
+ z=D*n.sinh(v)
+ w=F+c*R
+ l=n.abs(t)
+ H0=n.hypot(n.cosh(l)-c*P,j*Q)
+ Af=c/P;Bf=1-D
+ Ar=E-D*Q/S;Br=c*E/P
+ return n.array([(Af-Bf*n.cosh(l)+D*n.sinh(l))/H0, (Ar-Br*n.cosh(l))/H0/c/R,(A-a*n.cosh(l)+F*D*n.sinh(l))/H0/w,(c*P*a-A)/j/Q/n.sqrt(w**2-a**2), (c*P*Bf-Af)/j/Q/n.sqrt(1-Bf**2), (c*P*Br-Ar)/j/Q/n.sqrt((c*R)**2-Br**2), (a+F*D-A)/(w*(P-c))])
+''')
+for b in [.001,.015,.05,.13,.22,.28,.3,.4,.48]:
+  t,x,y=n.random.default_rng(1).uniform(-60,60,(3,40000))
+  m=n.abs(x);d=n.abs(y);x=m+d;y=m-d
+  V=var(b,t,x,y)
+  print(b,n.round(n.nanmax(V,axis=1),6))

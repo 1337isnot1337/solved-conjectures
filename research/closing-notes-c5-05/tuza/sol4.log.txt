@@ -1,0 +1,19 @@
+0.039 4 (104, 171) 4934
+0.06 opt 0 Optimization terminated successfully. (HiGHS Status 7: Optimal) -0.1713559984368894
+0.06 support 66 triangles [0.042839 0.022274 0.086801 0.012407 0.049043 0.308324 0.009037 0.092712
+ 0.240719 0.006204 0.12964 ]
+0.073 opt 7 Optimization terminated successfully. (HiGHS Status 7: Optimal) -0.4768281819364373
+0.074 support 59 triangles [0.029878 0.044433 0.111777 0.004156 0.044896 0.276446 0.       0.119207
+ 0.238414 0.       0.130793]
+0.085 opt 6 Optimization terminated successfully. (HiGHS Status 7: Optimal) -0.2878892299981205
+0.086 support 66 triangles [0.00926  0.078243 0.109862 0.034114 0.069061 0.136332 0.071972 0.084592
+ 0.313128 0.       0.093436]
+0.099 opt 1 Optimization terminated successfully. (HiGHS Status 7: Optimal) -0.5260404557079752
+0.1 support 61 triangles [0.       0.13151  0.081793 0.036697 0.       0.23698  0.049717 0.081793
+ 0.26302  0.       0.11849 ]
+0.113 opt 2 Optimization terminated successfully. (HiGHS Status 7: Optimal) -0.6666666666666653
+0.113 support 19 triangles [0.       0.       0.166667 0.083333 0.111111 0.166667 0.       0.
+ 0.333333 0.055556 0.083333]
+0.126 opt 3 Optimization terminated successfully. (HiGHS Status 7: Optimal) -0.7999999999999998
+0.126 support 26 triangles [0.       0.       0.05     0.2      0.033333 0.4      0.       0.
+ 0.1      0.016667 0.2     ]

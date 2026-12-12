@@ -1,0 +1,69 @@
+4.771 A (3203, 6529) (1247, 6529) 1547523
+  res=opt.linprog(np.zeros(A.shape[0]),A_ub=-A.T,b_ub=-np.ones(A.shape[1]),bounds=(None,None),method='highs-ipm',options={'disp':True,'time_limit':800,'presolve':True,'run_crossover':'off'})
+Running HiGHS 1.12.0 (git hash: 4f96ee8): Copyright (c) 2025 HiGHS under MIT licence terms
+LP has 6529 rows; 1247 cols; 1547523 nonzeros
+Coefficient ranges:
+  Matrix  [3e-01, 2e+02]
+  Cost    [0e+00, 0e+00]
+  Bound   [0e+00, 0e+00]
+  RHS     [1e+00, 1e+00]
+Presolving model
+6529 rows, 1247 cols, 1547523 nonzeros  1s
+6529 rows, 1247 cols, 1547523 nonzeros  2s
+Presolve reductions: rows 6529(-0); columns 1247(-0); nonzeros 1547523(-0) - Not reduced
+Problem not reduced by presolve: solving the LP
+IPX model has 6529 rows, 1247 columns and 1547523 nonzeros
+Input
+    Number of variables:                                1247
+    Number of free variables:                           1247
+    Number of constraints:                              6529
+    Number of equality constraints:                     0
+    Number of matrix entries:                           1547523
+    Matrix range:                                       [3e-01, 2e+02]
+    RHS range:                                          [1e+00, 1e+00]
+    Objective range:                                    [0e+00, 0e+00]
+    Bounds range:                                       [0e+00, 0e+00]
+Preprocessing
+    Dualized model:                                     yes
+    Number of dense columns:                            0
+    Range of scaling factors:                           [1.25e-01, 1.00e+00]
+    Scaled cost norm:                                   0.5
+    Scaled bounds norm:                                 0
+IPX version 1.0
+Interior point solve
+ Iter       primal obj         dual obj       pinf       dinf       gap     time
+   0    0.00000000e+00   0.00000000e+00   1.50e+00   2.26e+00  0.00e+00       7s
+   1   -1.20872529e+02   0.00000000e+00   1.02e+00   1.42e+00  1.97e+00      12s
+   2   -2.78121322e+02   0.00000000e+00   5.85e-01   1.01e+00  1.99e+00      16s
+   3   -4.11077683e+02   0.00000000e+00   2.68e-01   6.15e-01  1.99e+00      21s
+ Constructing starting basis...
+    Start  factorization   1: nonzeros in basis =      1247                  24s
+      168 fixed variables remaining                                          37s
+    Start  factorization   3: nonzeros in basis =    160484                  46s
+   4   -4.85492579e+02   0.00000000e+00   1.35e-01   3.63e-01  1.99e+00      50s
+    Finish factorization   4: fill factor =   1.37                           51s
+   5   -5.04439382e+02   0.00000000e+00   7.99e-02   2.12e-01  1.99e+00      53s
+   6   -4.25096355e+02   0.00000000e+00   4.35e-02   1.07e-01  1.99e+00      58s
+    Start  factorization   6: nonzeros in basis =    159628                  59s
+   7   -1.31930991e+02   0.00000000e+00   1.18e-02   1.07e-07  1.97e+00      63s
+   8   -1.31931334e-04   0.00000000e+00   1.18e-08   1.09e-13  1.32e-04      64s
+    Finish factorization   8: fill factor =   1.37                           64s
+   9*  -1.31931331e-10   0.00000000e+00   1.18e-14   4.74e-15  1.32e-10      65s
+Summary
+    Runtime:                                            64.66s
+    Status interior point solve:                        optimal
+    Status crossover:                                   not run
+    objective value:                                    0.00000000e+00
+    interior solution primal residual (abs/rel):        7.11e-15 / 3.55e-15
+    interior solution dual residual (abs/rel):          3.93e-11 / 3.93e-11
+    interior solution objective gap (abs/rel):          -1.57e-10 / -1.57e-10
+Ipx: IPM       optimal
+
+Model status        : Optimal
+IPM       iterations: 9
+Objective value     :  0.0000000000e+00
+P-D objective error :  1.5659022375e-10
+HiGHS run time      :         68.21
+77.262 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+77.276 score 1.011503477450792 200.47705224412655 38.40974405474771
+77.449 integer 100 nz 662 max 3797.0 score 4.0 19734.0

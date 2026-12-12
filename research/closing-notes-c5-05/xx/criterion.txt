@@ -1,0 +1,24 @@
+## What would suffice for the whole conjecture
+
+The common comparison has a converse which uses no matroid assumption. Fix positive weights on all but one point in any downset, and give the remaining point weight $u$. Write the three affected levels as
+```math
+ I_j(u)=A_j+uB_{j-1},\qquad j=k-1,k,k+1 .
+```
+Here $A$ counts sets avoiding the point and $B$ counts its link. Suppose $I_{k+1}(1)>0$. With $`\alpha=(k+1)/k`$ and $`\beta=(\ell+1)/\ell`$, inequality (1) holds for **all** $u>0$ if and only if some single $t>0$ satisfies
+```math
+ \begin{aligned}
+ \alpha tA_{k+1}+\beta t^{-1}A_{k-1}&\le2A_k,
+ \\ \alpha tB_k+\beta t^{-1}B_{k-2}&\le2B_{k-1}.
+ \end{aligned}
+```
+Sufficiency is the same addition argument. For necessity, consider the positive points
+```math
+ (x,y)=
+ \left(\frac{\alpha I_{k+1}(u)}{I_k(u)},
+       \frac{\beta I_{k-1}(u)}{I_k(u)}\right).
+```
+Their set is convex. A convex combination before dividing by the middle total yields a convex combination after division, with the mixing coefficient varying continuously between the same endpoints. By hypothesis $xy\le1$. The set is bounded, since midpoints with any one fixed positive point would otherwise have unbounded products.
+
+Maximize the product on the compact closure at $`(a,b)`$. Both coordinates are positive. Differentiating along segments starting there gives $`bx+ay\le2ab`$ throughout. Hence $`t=\sqrt{b/a}`$ gives $`tx+t^{-1}y\le2\sqrt{ab}\le2`$. Multiply by $I_k(u)$ and take the constant and leading coefficient inequalities, using the limits at zero and infinity. This works even when one of the separate middle totals is zero.
+
+The unresolved step is to obtain a common comparison for general deletions and links from additive augmentation. For the quotients the middle matroid supplies it directly.

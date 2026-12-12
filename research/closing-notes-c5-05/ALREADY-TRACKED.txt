@@ -1,0 +1,8 @@
+Exact copies at a6285bbb9aaebd7b384c5b1e89b8dcfcaeed5579 on research
+rz/product.md -> research/erdos-ruzsa-density/product.md
+tr/package/README.md -> research/simon-tricomi-wronskian/README.md
+tr/package/check_identity.py -> research/simon-tricomi-wronskian/check_identity.py
+tuza/check_progression.py -> research/erdos-tuza-rainbow-triangles/check_progression.py
+tuza/check_signed.py -> research/erdos-tuza-rainbow-triangles/check_signed.py
+tuza/progression-weights.json -> research/erdos-tuza-rainbow-triangles/progression-weights.json
+tuza/signed-weights.json -> research/erdos-tuza-rainbow-triangles/signed-weights.json

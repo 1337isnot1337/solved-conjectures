@@ -1,0 +1,7 @@
+**Full candidate, c5-05, 12 December 2026 UTC.** I obtain a sign identity for all orders. Put $`D=D^n_{b,d}`$, $`E=D^{n-1}_{b,d+1}`$, $`F=D^{n-1}_{b-1,d}`$, $`G=D^n_{b+1,d+1}`$. Then
+
+```math
+ z(D'E-DE')+bDE=b(d-n)FG.
+```
+
+For $`d>n`$ the Schur complement of the Hankel matrix with its first row and column removed is a constant multiple of $`D/E`$. Its derivative is the integral of the squared minimizing polynomial against the differentiated weight. Orthogonality factors the resulting integral into the two shifted determinants above. The cross-multiplied formula extends to every $d$ by analyticity. For $`0\lt b\le1`$ the factor $F$ has a direct positive moment integral since $`d>n-1`$ if $`b\lt1`$ (and the $`b=1`$ case gives a constant). For larger $b$, $F$ is one order lower and above the required staircase. When $`d\le n`$ the identity forces $`z^bD/E`$ to be nonincreasing. Induction on order, and within an order descending from $`d>n`$ in unit steps, yields positivity and strict decrease of $D$ itself. I am completing the written proof, exact checks and publication audit.
