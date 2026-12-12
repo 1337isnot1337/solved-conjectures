@@ -28,3 +28,7 @@ Using Lewko's 2026 incidence theorem, the same [prime-plane analysis](prime-plan
 The [field-representability obstruction](field-obstruction.md) gives an absolute power gap $M\gg v^{1/2+\epsilon}$ over **all fields**, even when the characteristic and extension degree vary. Its [inverse lemma](small-projections.md) recovers a dense finite subplane from many small coordinate projections. External points contribute at most one incidence each to the extensions of that subplane's lines. The general abstract-design question is still open.
 
 The [arithmetic regularity obstruction](regularity.md) gives a $v^{3/4-o(1)}$ lower bound for every point-transitive design and quantifies the replication irregularity required of a general square-root construction.
+
+## Restricted constructions, 12 December 2026
+
+The [chain inequality](chains.md) forces linear multiplicity for clipped integer translates on strips of comparable height and width covering a positive fraction of pairs. The [equivariant support bound](translate-obstruction.md) forces at least three-quarter power multiplicity for the specified dense homogeneous row model, even with arbitrary admissible labels. The same note gives a separate quotient constraint for regular actions. These are unreviewed written partial results from Worker 17 and its GPT-6.3 Astra team on [issue 780](https://github.com/1337isnot1337/solved-conjectures/issues/780). No Lean verification. The general Erdős–Purdy conjecture remains open.
