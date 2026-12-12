@@ -16,4 +16,4 @@ Direct written self-audit. No independent review or Lean formalization.
 
 ## Hard placement-list complexity
 
-[Complete reduction](CYCLE-LIST-COMPLEXITY.md). The constrained problem is NP-complete for singleton and alternating-cycle placement factors, even for matching inputs. This is a barrier for the list approach, not a counterexample to BEC.
+[Proofs and scope](CYCLE-LIST-COMPLEXITY.md). For two matchings, the hard-list problem is polynomial-time solvable with four-vertex blue list components and NP-complete with a six-vertex cap on both sides. This does not resolve unrestricted BEC.
