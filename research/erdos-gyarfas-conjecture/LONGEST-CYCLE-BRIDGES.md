@@ -1,0 +1,181 @@
+# Attachment gaps on a longest cycle
+
+Research note for [issue 296](https://github.com/1337isnot1337/solved-conjectures/issues/296).
+The goal is a simple cycle of length a power of two, of length at least four,
+in every nonempty finite simple graph of minimum degree at least three.
+The statements below constrain a possible counterexample at arbitrary
+circumference. They do not establish a dyadic length. Author check only.
+
+## A test for rerouting through several bridges
+
+Let $C$ be a longest cycle in a finite simple graph $G$. Use any family of
+pairwise vertex-disjoint connected subgraphs of $G-V(C)$ as regions. A
+vertex of $C$ attaches to a region if it has a neighbor in that region.
+Vertices attaching to the same region cannot be consecutive on $C$, since
+one could replace their edge by a longer path. If $G$ has no four-cycle
+they also cannot be two steps apart. A replacement path of length at least
+three would increase the circumference, and one of length two would
+complete a four-cycle.
+
+**Gap test.** Choose any set $P$ of at least two pairwise nonconsecutive
+vertices on $C$. Call each component of $C-P$ a gap, counting a single
+vertex as a path with coincident endpoints. Call a gap deficient if some
+endpoint has no region in common with any vertex of $P$. Then there are
+at least two distinct deficient gaps. This allows several regions at one
+vertex and several vertices of $P$ at one region.
+
+**Proof.** For each region meeting $P$ by attachment, designate one such
+vertex $p$ in $P$. Form an auxiliary graph on $V(C)$ from $C$ by joining
+each nonmarked attachment of that region to $p$. These additions are
+genuine chords by nonconsecutiveness of attachments. Retain one witness
+region per added edge if necessary.
+
+If at most one gap is deficient, apply [Li and Liu, version 2, Lemma
+2.5](https://arxiv.org/pdf/2406.07942v2) with independent set $P$ on
+the Hamilton cycle $C$ of this auxiliary graph. Their hypotheses require
+a chord into $P$ at each endpoint of every gap except one, just as here.
+They give a Hamilton cycle agreeing on the gap paths and using both an
+old edge and a chord at some marked vertex.
+
+For a witness region used by just one chord, replace the chord by a
+simple path of length at least two through that region. A region used
+twice has both chords incident to its designated vertex $p$. Replace
+the entire two-edge path through $p$ by a path between its other ends
+through the region, of length at least two. No region is used more
+than twice. These replacements remove disjoint sets of edges and any
+deleted internal vertex is marked, so cannot be an endpoint for any
+other replacement. New interiors are disjoint and outside $C$. The
+result is one simple cycle, with no loss of length. The mixed marked
+vertex guarantees a region used just once and a strict increase, a
+contradiction.
+
+## A weighted cut inequality
+
+For each region $i$ in a nonempty subfamily assign a set $A_i$ of at
+least three of its attachments. Require the assigned sets to be pairwise
+disjoint. Other incidences cause no restriction. Write $S$ for the union,
+$t_i$ for the size of $A_i$, and $w(x)$ for the number of the two
+neighbors of $x$ on $C$ outside $S$. Put $d_i$ equal to the sum of $w$
+over $A_i$, and $b_i$ equal to the sum of its three smallest values
+there. Let $D$ count edges of $C$ with exactly one end in $S$.
+
+**Proposition.** The following hold for every such assignment.
+
+```math
+6 \le \sum_i b_i \le 3\sum_i \frac{d_i}{t_i},
+\qquad
+D=\sum_i d_i \ge 2\min_i t_i.
+```
+
+**Proof.** For one region all its assigned vertices have weight two.
+Otherwise choose three minimizing vertices per region and add a triangle
+on each chosen triple to $C$. The triangles are vertex-disjoint, with no
+edge of $C$. The [Fleischner–Stiebitz coloring theorem as stated by
+Li and Liu, Theorem 2.1](https://arxiv.org/pdf/2406.07942v2) gives a
+proper three-coloring. In each color take only the chosen triple vertices
+of that color. This gives one marked vertex per region, independent on
+$C$. Every endpoint in $S$ has a region in common with a mark. Thus at
+least two different gaps have endpoints outside $S$, by the gap test.
+They contribute at least two edges from the marks to the complement of
+$S$. Sum over the three colors. The second inequality follows by comparing
+the average of the three smallest weights with the full average, and
+the last by bounding each denominator below by the minimum.
+
+In particular $S$ is proper and has at least three runs on the cycle.
+If $D=6$, every region with $d_i>0$ has exactly three assigned vertices.
+Indeed a larger denominator would make the displayed bounds inconsistent.
+With at least two regions, each color then accounts for exactly two
+crossing edges in distinct gaps.
+Also, some region has at most two assigned vertices with both cycle
+neighbors in $S$, since otherwise all $b_i$ vanish. This observation
+applies repeatedly on deleting regions and recomputing $S$.
+
+## Cubic specialization and a dyadic restriction
+
+Let $G$ be 3-connected, cubic and non-Hamiltonian. Each component off
+$C$ has at least three attachments by connectivity. Every cycle vertex
+is either an attachment to exactly one such component or a chord end,
+exclusively. Label $C$ by these components and a common label for all
+chord ends. In the multigraph with one vertex per label and one edge
+per change of label along $C$, every nontrivial edge cut has size at
+least twice the minimum attachment count, hence at least six. Indeed
+use the side without the chord label in the proposition. The chord
+label exists by applying the proposition to all components. In
+particular there are at least three runs of chord ends, which gives
+a placement constraint in addition to [Li and Liu, Corollary 1.6](https://arxiv.org/abs/2406.07942)
+on the number of chords. The Petersen graph attains six with a nine-cycle
+and one outside vertex.
+
+For any disjoint assignment as above, orient $C$. A transition from
+region $i$ to a different region $j$ occurs at most once. Otherwise
+delete two edges $xy$ and $uv$ in that cyclic order, with $x,u$ in
+$A_i$ and $y,v$ in $A_j$. The remaining paths join $y$ to $u$ and $v$
+to $x$. Join $x$ to $u$ and $y$ to $v$ through the two regions. This
+gives one longer cycle.
+
+If the opposite transitions $ij$ and $ji$ both occur in a graph
+without four-cycles, their endpoints are all distinct by the two-step
+restriction. Write $L_i,L_j$ for the sets of lengths of simple paths
+joining the respective pairs with interiors nonempty and wholly in
+their regions. In a counterexample one necessarily has
+
+```math
+(2+L_i+L_j)\cap\{2^k:k\ge 2\}=\varnothing.
+```
+
+Indeed the transition edges close any two such paths into a simple
+cycle. More generally take a simple cycle of region labels, choose one actual
+transition edge for each step, and add an internal path through each
+region between the terminals of the two incident transitions. Use a
+zero-length path if the terminals coincide. The resulting lengths are
+the number of transitions plus the sum of the independent path lengths.
+Disjointness of the assigned sets and the regions proves simplicity.
+
+The cut inequality gives many transitions but does not force the required
+sum. Even a single outside vertex is possible in this setup. The
+remaining gap includes controlling the chords on the original cycle
+and handling graphs without 3-connectivity.
+
+## Overlap check, 2026-12-12 UTC
+
+The [problem record and discussion](https://www.erdosproblems.com/64)
+and [Ducoffe and Dumitru, v1](https://arxiv.org/abs/2609.28594v1)
+give the target and the minimal-counterexample setting. The argument
+above does not assume a cubic reduction of a general counterexample.
+
+- The direct inputs are the two cited statements in Li and Liu, v2
+  (16 April 2025). [Thomassen](https://doi.org/10.1016/j.jctb.2026.03.001),
+  Theorems 1–4 and Corollaries 1–4, is close prior work on selecting
+  independent attachments and exchanging cycles. His conclusion on some
+  longest cycle applies to 3-connected graphs in general. The calculation
+  here counts crossing edges for each disjoint assignment on a fixed
+  longest cycle. [Ma and Xu, v1](https://arxiv.org/abs/2509.06345v1)
+  bound path lengths for overlapping bridges along a tree.
+- [Wu and Peng, v1.0.0](https://doi.org/10.5281/zenodo.25121782),
+  Theorem 1, give bounds on order, circumference and ears for small
+  circumference via finite search. [Gülebay](https://doi.org/10.5281/zenodo.24839927),
+  Theorems 2, 4, 7 and 12, studies a shortest cycle above a power of
+  two under the stronger forbidden intervals arising in triangle
+  expansion. Neither restriction is assumed here.
+- [TheDoctorHow, proof log](https://github.com/TheDoctorHow/erdos-gyarfas-conjecture/blob/a403240c1fc21cd2667e53fbf062895e72ad754b/PROOF-PROGRAM.md)
+  includes failed independent-shortening and matching arguments.
+  [EvanDashRust, research directory](https://github.com/EvanDashRust/Conjecture-Killers/tree/9395a3784e28031f6006cfc873461f359f6784d5/Research/Erdos64)
+  studies a single component's contacts on a spine. The labels here
+  track simultaneous rerouting through disjoint components.
+- The [Duran Ballester manuscript revision](https://github.com/FragileTech/hypostructure/blob/ce38eab15f90798d11e2455d7df769571e77e5fe/to_formalize/erdos_64_proof.tex)
+  leaves explicit open cases. [Anderson, Package A](https://doi.org/10.5281/zenodo.18106719)
+  Lemma 2.1 fails for the complete graph on four vertices, whose
+  fundamental cycle count is three. The [Gebendorfer record](https://zenodo.org/records/18232846)
+  returned HTTP 410. No priority conclusion follows from a missing record.
+
+Queries included “Erdős–Gyárfás”, “Erdos64”, “2609.28594”, “longest
+cycle” with “Gyarfas”, “bridges”, “chord conjecture” or “bound vertices”,
+and “power-of-two cycle” with “chord” or “circumference”. Checked the
+two project branches, issue and pull request inventory, GitHub repositories,
+code, discussions, forks and histories, [DataCite](https://api.datacite.org/dois?query=%22Erd%C5%91s%E2%80%93Gy%C3%A1rf%C3%A1s%22),
+Zenodo version records, OpenAIRE, arXiv, [Hexagon Math](https://hexagonmath.org/pdf/2612.01080v1),
+Semantic Scholar citations, the Omega and Principia collections, formal
+conjecture repositories and Mathlib searches. Coverage is bounded.
+Some GitHub, OpenAlex and citation requests were rate limited, indexing
+of new deposits is incomplete and private work is outside the search.
+No claim of priority or of independent review.
