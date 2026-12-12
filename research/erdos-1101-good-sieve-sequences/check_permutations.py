@@ -82,75 +82,71 @@ def products(pool, length):
     return Counter(prod(xs) for xs in product(pool, repeat=length))
 
 
-def character_identity(counts):
-    # Sum over characters by orthogonality, without floating point roots.
+def moment_at_fixed_modulus(counts):
+    # Compute both moments exactly by character orthogonality.
     pool = (3, 5, 7, 11, 13, 17)
-    for length in (2, 4):
-        a = products(pool, length)
-        norm = sum(v*v for v in a.values())
-        assert norm <= factorial(length)*len(pool)**length
-        assert sum(a.values()) == len(pool)**length
-        maxq, total, sampled = 0, 0, 0
-        for d in (1, 2, 3):
-            for core in combinations(pool, d):
-                R = prod(core)
-                phi = prod(p-1 for p in core)
-                maxq = max(maxq, R)
+    L = len(pool)
+    for length in (1, 2, 3):
+        first = products(pool, length)
+        second = products(pool, 2*length)
+        assert sum(first.values()) == L**length
+        assert max(first.values()) <= factorial(length)
+        for core in combinations(pool, length):
+            R = prod(core)
+            phi = prod(p-1 for p in core)
+            moments = []
+            for distribution in (first, second):
                 by_residue = Counter()
-                for v, k in a.items():
-                    by_residue[v % R] += k
-                starred, reduced = 0, 0
-                for x, bx in by_residue.items():
-                    for y, by in by_residue.items():
-                        # The Ramanujan sum at x-y for squarefree R.
-                        kernel = prod(p-1 if (x-y) % p == 0 else -1 for p in core)
-                        term = bx*by*kernel
-                        reduced += term
-                        if gcd(x*y, R) == 1:
-                            # Among the p-1 characters, exclude the principal.
-                            starred += bx*by*prod(p-2 if (x-y) % p == 0 else -1
-                                                   for p in core)
-                assert 0 <= R*starred <= phi*reduced
-                total += starred
-                sampled += reduced
-                counts["starred character sums"] += 1
-        assert total <= sampled <= (maxq**2 + 13*max(a))*norm
+                for n, weight in distribution.items():
+                    if gcd(n, R) == 1:
+                        by_residue[n % R] += weight
+                moments.append(phi*sum(weight**2 for weight in by_residue.values()))
+                if distribution is first:
+                    assert sum(by_residue.values()) == (L-length)**length
+                    assert max(by_residue.values()) <= (
+                        1 + max(first)//R)*factorial(length)
+            lo, hi = moments
+            assert hi <= lo*L**(2*length)
+            assert lo <= (R+max(first))*factorial(length)*L**length
+            counts["fixed-modulus moment pairs"] += 1
 
 
-def centered_expansion(counts):
-    pool = (5, 7, 11, 13)
-    a = products(pool, 3)
-    for core in combinations(pool, 2):
-        W = prod(core)
-        for k, q in ((1, 2), (2, 3), (3, 1)):
-            targets = {p: {x for x in range(1, p)
-                           if (k*pow(q*(W//p)*x, -1, p) % p)*3 < p}
-                       for p in core}
-            scale = prod(p-1 for p in core)
-            direct = expanded = 0
-            for v, weight in a.items():
-                if all(v % p in targets[p] for p in core):
-                    direct += weight*scale
-                terms = []
+def phase_expansion(counts):
+    # At f=1,2, check the fourth power of (7) without complex arithmetic.
+    # The fourth power sum of the coefficients is the energy / phi^3.
+    # In particular, the test retains principal characters.
+    pool = (5, 7, 11, 13, 17)
+    for f in (1, 2):
+        a = products(pool, 3*f)
+        moment_products = products(pool, 2*f)
+        for core in combinations(pool, f):
+            R = prod(core)
+            phi = prod(p-1 for p in core)
+            by_residue = Counter()
+            for v, weight in moment_products.items():
+                if gcd(v, R) == 1:
+                    by_residue[v % R] += weight
+            moment = phi*sum(z*z for z in by_residue.values())
+            for k, q in ((1, 2), (2, 3), (3, 1)):
+                targets = {p: {x for x in range(1, p)
+                               if (k*pow(q*(R//p)*x, -1, p) % p)*3 < p}
+                           for p in core}
+                direct = sum(w for n, w in a.items()
+                             if all(n % p in targets[p] for p in core))
+                energy = 1
                 for p in core:
-                    mu = len(targets[p])
-                    g = (p-1)*(v % p in targets[p])-mu if v % p else 0
-                    terms.append((mu, g))
-                value = sum(prod(row) for row in product(*terms))
-                assert value >= 0
-                if gcd(v, W) == 1:
-                    assert value == scale*all(v % p in targets[p] for p in core)
-                expanded += value*weight
-            assert expanded >= direct
-            counts["centered expansions"] += 1
+                    mult = Counter(x*y % p for x, y in product(targets[p], repeat=2))
+                    energy *= sum(z*z for z in mult.values())
+                assert direct**4 * phi**3 <= energy * moment**3
+                counts["joint phase fourth powers"] += 1
 
 
 def main():
     counts = Counter()
     covers(counts)
     short_intervals(counts)
-    character_identity(counts)
-    centered_expansion(counts)
+    moment_at_fixed_modulus(counts)
+    phase_expansion(counts)
     print(dict(sorted(counts.items())))
 
 

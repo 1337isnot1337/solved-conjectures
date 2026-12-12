@@ -14,7 +14,7 @@ Use [Erdős's definition](https://www.erdosproblems.com/1101). A strictly increa
 
 The survivors have density $D>0$, by counting for a fixed prefix and bounding the discarded tail in $`[1,x]`$ by $`x\sum_{i>k}1/u_i`$. The sequence is good if $`\limsup_{x\to\infty} DG(x)/t_x\le1`$.
 
-**Theorem 1.** Fix any finite real $`C>7/4`$. In each sufficiently large block $`m=2^j`$ choose a uniform subset of $m$ distinct primes from $`[m^C,(2m)^C)`$. List the chosen primes in increasing order. Almost surely
+**Theorem 1.** Fix any finite real $`C>1`$. In each sufficiently large block $`m=2^j`$ choose a uniform subset of $m$ distinct primes from $`[m^C,(2m)^C)`$. List the chosen primes in increasing order. Almost surely
 
 ```math
  u_i\asymp_C i^C,\qquad
@@ -22,7 +22,9 @@ The survivors have density $D>0$, by counting for a fixed prefix and bounding th
  \tag{1}
 ```
 
-for some $`\eta_C>0`$. Independence between blocks is unnecessary. The conclusion even holds uniformly after discarding a sufficiently small fixed proportion of primes in each block.
+with $`\eta_C=\kappa/(C-\kappa)`$ and $`\kappa=\min(1,C-1)/192`$. Independence between blocks is unnecessary. The conclusion holds simultaneously for all deletions of at most a proportion $`\kappa/(C+1)`$ from each block.
+
+More generally, in each block one may first restrict the available primes to **any prescribed pool** of size at least $`m^{C-\beta+o(1)}`$, with fixed $`0\le\beta\lt\min(1,C-1)/3`$. The same result then holds with $`\kappa=(\min(1,C-1)-3\beta)/192`$. In particular the obstruction survives thinning the pool by a power before sampling and adversarial deletion after sampling.
 
 This settles the behavior of the [earlier random construction](PROOF.md) at **every bounded limiting exponent allowed there**, including its polynomial specialization. See Section 7 for the exact dyadic convention and the dichotomy. Question 1 about the existence of **any** good polynomially bounded sequence remains open. The argument permits an exceptional class of deterministic choices.
 
@@ -30,9 +32,16 @@ The mechanism is a power saving over the elementary Chinese remainder theorem (C
 
 ## 2. A finite statement
 
-Let $m$ tend to infinity through multiples of four and $`Y=m^{C+o(1)}`$. Let $`\mathcal P`$ be a set of $`m^{C+o(1)}`$ primes in $`[Y,AY]`$ for a fixed $A>1$. Choose a uniform ordered list of $m$ **distinct** primes $`p_1,\ldots,p_m`$ from this pool. Write $`P=\prod_i p_i`$. For an invertible residue $v$ modulo $p$, write $`[v^{-1}]_p`$ for its inverse in the field. We view a residue divided by $p$ as an element of $`\mathbb R/\mathbb Z`$.
+Let $m$ tend to infinity through multiples of four and $`Y=m^{C+o(1)}`$. Fix $`C>1`$ and $`0\le\beta\lt\min(1,C-1)/3`$ and put
 
-**Theorem 2.** There are constants $`\kappa,\xi>0`$ depending only on $C$ with the following property outside an event of probability at most $`m^{-\xi m}`$ for all sufficiently large $m$. Keep any index set $I$ of size $`l\ge(1-\kappa)m`$. Write $`P_I=\prod_{i\in I}p_i`$. Take any positive integer $`F\le m^{\kappa m}`$ coprime to $`P_I`$, and any $l$ distinct integer offsets in $`[1,Hm]`$, where $H$ is any fixed constant. There is a permutation $`(b_i)_{i\in I}`$ of those offsets and an integer $z$ such that
+```math
+ \Delta=\min(1,C-1)-3\beta,\qquad
+ \kappa=\Delta/192,\qquad \rho=\kappa/(C+1).
+```
+
+Let $`\mathcal P`$ be a set of $`L\ge m^{C-\beta+o(1)}`$ primes in $`[Y,AY]`$ for a fixed $A>1$. Choose a uniform ordered list of $m$ **distinct** primes $`p_1,\ldots,p_m`$ from this pool. Write $`P=\prod_i p_i`$. For an invertible residue $v$ modulo $p$, write $`[v^{-1}]_p`$ for its inverse in the field. We view a residue divided by $p$ as an element of $`\mathbb R/\mathbb Z`$.
+
+**Theorem 2.** For all sufficiently large $m$, outside an event of probability at most $`m^{-\Delta m/400}`$, the following holds. Keep any index set $I$ of size $`l\ge(1-\rho)m`$. Write $`P_I=\prod_{i\in I}p_i`$. Take any positive integer $`F\le m^{\kappa m}`$ coprime to $`P_I`$, and any $l$ distinct integer offsets in $`[1,Hm]`$, where $H$ is any fixed constant. There is a permutation $`(b_i)_{i\in I}`$ of those offsets and an integer $z$ such that
 
 ```math
  0\lt z\le P_I m^{-\kappa m},\qquad
@@ -67,94 +76,72 @@ Indeed for an interval of $L$ sites with $`2L^2\lt p`$ write $`r(\lambda)`$ for 
 
 By character orthogonality the fourth power in (3) is this energy divided by $`(p-1)^3`$. For a longer interval split into pieces of at most $`\lfloor\sqrt p/2\rfloor`$ sites and use the triangle inequality in the fourth norm. This yields (3) in both ranges, including $`C=2`$. Multiplicative scaling or inversion of $J$ does not change the norm. For the union of at most $`m^\epsilon`$ disjoint intervals as above, followed by a common inversion and scaling, the norm is at most $`m^{-\tau+\epsilon+o(1)}`$.
 
-**Large sieve.** For complex coefficients $`a_1,\ldots,a_N`$ we need only
+**Products at one modulus.** Let $R$ be the product of any $f$ distinct primes in the pool. For $`\chi\bmod R`$ put $`A(\chi)=L^{-1}\sum_{p\in\mathcal P}\chi(p)`$. Then
 
 ```math
- \sum_{\substack{2\le q\le Q\\q\ \mathrm{squarefree}}}
- \sum_{\chi\bmod q}^{*}
- \left|\sum_{n\le N}a_n\chi(n)\right|^2
- \ll (N+Q^2)\sum_{n\le N}|a_n|^2 ,
+ \sum_{\chi\bmod R}|A(\chi)|^{2f}
+ \le (R+(AY)^f)\frac{f!}{L^f}
+ \le m^{(1+\beta+o(1))f}\qquad(1\le f\le m).
  \tag{4}
 ```
 
-where the star requires a nonprincipal component at **each** prime divisor. Here is a proof. Put $`e(t)=\exp(2\pi i t)`$ and $`T(x)=\sum a_n e(nx)`$. The reduced fractions $`b/q`$ modulo one in (4) have mutual distance at least $`1/Q^2`$. On a centered interval of that length the value of $`|T|^2`$ at the center is at most its average plus the integral of $`2|T T'|`$ over the interval. Summing the disjoint intervals and applying Parseval and Cauchy–Schwarz bounds the sum of the sampled squares by $`(Q^2+4\pi N)\sum |a_n|^2`$.
+Here $A$ without an argument is the fixed range constant. To see the first inequality, draw $f$ primes independently with replacement and let $`a_n`$ be the probability their product equals $n$. By unique factorization $`a_n\le f!/L^f`$. Put $`b_v=\sum_{n\equiv v\bmod R}a_n`$. Orthogonality gives $`\varphi(R)\sum_{v\ \mathrm{unit}} b_v^2`$ for the left side of (4), since $`A(\chi)^f=\sum_n a_n\chi(n)`$. The sum of the $`b_v`$ over units is at most one. Each residue contains at most $`1+(AY)^f/R`$ possible integers in the product range. Bound the sum of squares by the largest $`b_v`$ and use $`\varphi(R)\le R`$. For the second inequality in (4), use $`R\le (AY)^f`$, $`f!\le m^f`$ and the hypothesis on $L$.
 
-For a starred character,
-
-```math
- \sum_{b\bmod q}\overline{\chi(b)}e(nb/q)
-   =\chi(n)\sum_{b\bmod q}\overline{\chi(b)}e(b/q).
-```
-
-This follows by substitution for a unit $n$, and by summing the nonprincipal component at a prime dividing $n,q$ otherwise. The squared modulus of the last Gauss sum is $q$ by additive orthogonality on summing over $n$ modulo $q$. Thus the contribution for $q$ in (4) is at most $`\varphi(q)/q`$ times the sum of $`|T(b/q)|^2`$ over its reduced fractions, by multiplicative character orthogonality. This proves (4).
+The moment here is taken over **all** characters of a single modulus. The estimate is uniform in the exposed primes.
 
 ## 4. Most lists avoid phase concentration
 
-Here and below all constants in exponents can be chosen independently of the pool, for fixed $C$. Fix
+Put
 
 ```math
- f=m/4,\qquad \Delta=\tau-\tfrac34(3-C)>0 .
+ f=m/4,\qquad \epsilon=\Delta/8,\qquad \gamma=\Delta/36 .
 ```
 
-For $`7/4\lt C\le2`$ the saving $`\Delta=C-7/4`$ comes from combining (3) with (4). Fix $`0<\epsilon<\min(1/8,\Delta/8)`$ and use the partition of the circle into $m$ half-open intervals of equal length.
+Use the partition of the circle into $m$ half-open intervals of equal length.
 
-**Phase lemma.** There are $`\gamma,\xi>0`$ depending only on $C$ such that, except on an event of probability at most $`m^{-\xi m}`$, the following holds. For **all** positive integers $`k,q\le m^{\gamma m}`$ and every union $U$ of at most $`m^\epsilon`$ partition intervals, fewer than $f$ indices $i$ with $`p_i\nmid kq`$ satisfy
+**Phase lemma.** Except on an event of probability at most $`m^{-\Delta m/400}`$, the following holds. For **all** positive integers $`k,q`$ with $`kq\le m^{\gamma m}`$ and every union $U$ of at most $`m^\epsilon`$ partition intervals, fewer than $f$ indices $i$ with $`p_i\nmid kq`$ satisfy
 
 ```math
  \theta_i=\frac{k[(q P/p_i)^{-1}]_{p_i}}{p_i}\bmod 1\ \in U .
  \tag{5}
 ```
 
-**Proof.** For now fix $k,q,U$ and the $f$ indices, taken by symmetry to be the first $f$. Sample the $m$ primes independently from the pool of size $L$. We bound the probability of (5) at all the prescribed indices together with distinctness. The probability of distinctness itself is at least $`\exp(-O(m^2/L))=m^{-o(m)}`$, since $`L/m\to\infty`$. Consequently we can pass to sampling without replacement at the end.
+**Proof.** Fix $k,q,U$ and $f$ particular indices, by symmetry the first $f$. First sample the $m$ primes independently from the pool. We bound the probability of (5) at all the prescribed indices together with distinctness and coprimality of the prescribed primes to $kq$. The probability that all $m$ draws are distinct is at least $`\exp(-O(m^2/L))=m^{-o(m)}`$ since $`C-\beta>1`$. This allows us to condition at the end.
 
-Expose the first $f$ primes and require that they be distinct and coprime to $kq$. Let $`W=\prod_{i\le f}p_i`$ and $`V=\prod_{i>f}p_i`$. For each $`i\le f`$ the test in (5) requires $V$ modulo $`p_i`$ to lie in a set $`E_i`$ of units. This set is the inversion and scaling by $`k[(q W/p_i)^{-1}]_{p_i}`$ of the nonzero residues whose normalized positions lie in $U$. Its relative size $`\mu_i`$ and the centered function $`g_i=1_{E_i}-\mu_i`$ on the units satisfy
+Expose the first $f$ primes and require they be distinct and coprime to $kq$. Write $`R=\prod_{i\le f}p_i`$ and $`V=\prod_{i>f}p_i`$. For each $`i\le f`$ the test in (5) requires $V$ modulo $`p_i`$ to lie in a set $`E_i`$ of units. This set is the inversion and scaling by $`k[(q R/p_i)^{-1}]_{p_i}`$ of the nonzero residues whose normalized positions lie in $U$. Thus by (3),
 
 ```math
- \mu_i\le m^{-1+\epsilon+o(1)},\qquad
- \left(\sum_\chi |\widehat g_i(\chi)|^4\right)^{1/4}
+ \left(\sum_{\chi_i\bmod p_i}
+  |\widehat{1_{E_i}}(\chi_i)|^4\right)^{1/4}
  \le m^{-\tau+\epsilon+o(1)} .
  \tag{6}
 ```
 
-The latter follows from (3) by removing the principal coefficient. Extend $`g_i`$ by zero at nonunits. Then $`\prod_{i\le f}(\mu_i+g_i(V))`$ is nonnegative even when $V$ meets the exposed primes and it equals one on the desired event. Expand this product.
-
-Fix a subset $J$ of $d$ indices using the $g_i$ terms. At $`d\le(1-\lambda)f`$, with a fixed small $`\lambda>0`$ chosen below, the contribution is bounded absolutely by $`m^{(-1+\epsilon+o(1))(f-d)}`$ using $`|g_i|\le1`$. For the other subsets write $`R=\prod_{i\in J}p_i`$. The product of centered functions has a Fourier expansion only on starred characters modulo $R$. The coefficients factor across the primes. Conditional on the exposed primes, each character has expectation on $V$ equal to $`A(\chi)^{3f}`$, where
+Let $g$ be the indicator of the simultaneous conditions on the units modulo $R$, extended by zero to nonunits. Drop any remaining distinctness requirements for an upper bound on the joint event. Fourier expansion on the units, with every character extended by zero, gives
 
 ```math
- A(\chi)=L^{-1}\sum_{p\in\mathcal P}\chi(p).
-```
-
-Apply Hölder with exponents $4$ and $4/3$ over characters, then average over the exposed primes. Drop the factors $`\mu_i\le1`$ outside $J$. By (6) and concavity of the power $3/4$, the absolute contribution is at most
-
-```math
- m^{(-\tau+\epsilon+o(1))d}
- \left(\mathbb E_{\mathrm{exposed}}
-  1_{\mathrm{valid}}\sum_{\chi\bmod R}^{*}|A(\chi)|^{4f}\right)^{3/4}.
+ \mathbb E[g(V)\mid p_1,\ldots,p_f]
+   = \sum_{\chi\bmod R}\widehat g(\chi) A(\chi)^{3f}
+   \le \left(\sum_\chi|\widehat g(\chi)|^4\right)^{1/4}
+       \left(\sum_\chi|A(\chi)|^{4f}\right)^{3/4}.
  \tag{7}
 ```
 
-The indicator restricts to the valid first $f$ primes. On this event every possible value of $R$ has probability at most $`d!/L^d`$ in the unconditioned sample. Take $`a_n`$ to be the probability that a product of $2f$ independent draws from the pool equals $n$. Unique factorization gives $`\sum a_n^2\le (2f)!/L^{2f}`$. Since $`A(\chi)^{2f}=\sum a_n\chi(n)`$, (4) bounds the quantity inside parentheses in (7) by
+Indeed $V$ uses $3f$ independent draws and the last step is Hölder. By the Chinese remainder theorem, $`\widehat g(\chi)`$ factors into the local coefficients in (6). Also $`|A(\chi)|\le1`$, so we can bound its moment of order $4f$ by the moment of order $2f$ in (4). The exponent of $m$ in the resulting bound is at most
 
 ```math
- \ll\frac{d!}{L^d}
-  \big((AY)^{2f}+(AY)^{2d}\big)\frac{(2f)!}{L^{2f}}
- \le m^{2f-(C-1)d+o(m)} .
+ \left(-\tau+\epsilon+\tfrac34(1+\beta)+o(1)\right)f
+  =(-\Delta/8+o(1))f=(-\Delta/32+o(1))m .
  \tag{8}
 ```
 
-Hence the exponent in (7), apart from $`o(m)`$, is at most
+Here $`\tau-3/4=\min(1,C-1)/4`$ exactly. The argument includes the principal character.
 
-```math
- \tfrac32 f-\big(\tau-\epsilon+\tfrac34(C-1)\big)d .
-```
-
-At $d=f$ this is $`-(\Delta-\epsilon)f`$. Fix $`0\lt\lambda\lt1`$ sufficiently small that for $`(1-\lambda)f\lt d\le f`$ the exponent is at most $`-\Delta f/2`$. Together with the estimate for smaller $d$ this gives a power saving in $`m^m`$ for each subset. The $`2^f`$ terms cost only $`m^{o(m)}`$.
-
-Finally one may choose the $f$ positions in at most $`2^m`$ ways. The number of unions is at most $`(1+m)^{1+\lfloor m^\epsilon\rfloor}=m^{o(m)}`$. Divide by the probability of distinctness and take the union bound over all $k,q$ by choosing $`\gamma`$ sufficiently small. This proves the phase lemma.
+The bound is uniform in the exposed primes. Average over them and divide by the probability of distinctness. There are at most $`2^m`$ choices of the $f$ positions, at most $`(1+m)^{1+\lfloor m^\epsilon\rfloor}=m^{o(m)}`$ choices of $U$, and $`m^{\gamma m+o(m)}`$ pairs $k,q$ by summing $`m^{\gamma m}/k`$ over $k$. Since $`1/32-1/36=1/288>1/400`$, a union bound proves the phase lemma.
 
 ## 5. The permutation average
 
-Fix a list satisfying the phase lemma. Choose $`\kappa>0`$ sufficiently small in terms of $`C,\gamma,\epsilon`$ as specified by the inequalities below. For $I,F$ as in Theorem 2 put $`P_0=P/P_I`$. Consider the uniform law on permutations of the $l$ offsets. The CRT representative in (2), normalized by $`P_I`$ and viewed modulo one, is
+Fix a list satisfying the phase lemma. Use the constants from Sections 2 and 4, and write $`e(t)=\exp(2\pi i t)`$. For $I,F$ as in Theorem 2 put $`P_0=P/P_I`$. Consider the uniform law on permutations of the $l$ offsets. The CRT representative in (2), normalized by $`P_I`$ and viewed modulo one, is
 
 ```math
  -\sum_{i\in I} b_i
@@ -162,7 +149,7 @@ Fix a list satisfying the phase lemma. Choose $`\kappa>0`$ sufficiently small in
  \tag{9}
 ```
 
-For each integer $`1\le h\le m^{3\kappa m}`$, the phases at frequency $h$ in (9), before multiplication by the offsets and the minus sign, are exactly (5) with $`k=h P_0`$, $`q=F`$. Indeed $`P=P_I P_0`$ and the factors of $`P_0`$ are coprime to the retained primes. Since $`P_0\le m^{(C+o(1))\kappa m}`$, it suffices to take $`(C+4)\kappa\lt\gamma`$. At most $`3\kappa m/(C+o(1))`$ retained primes divide $h$. Require $`\kappa\lt1/32`$, so more than $`3m/4`$ indices remain after excluding them and the deletions.
+For each integer $`1\le h\le m^{3\kappa m}`$, the phases at frequency $h$ in (9), before multiplication by the offsets and the minus sign, are exactly (5) with $`k=h P_0`$, $`q=F`$. Indeed $`P=P_I P_0`$ and the factors of $`P_0`$ are coprime to the retained primes. Since $`P_0\le m^{(C+o(1))\rho m}\le m^{\kappa m}`$ for large $m$, we have $`kq\le m^{5\kappa m}`$ and $`5\kappa\lt\gamma`$. At most $`3\kappa m/(C+o(1))`$ retained primes divide $h$. We have $`\rho\le\kappa\lt1/32`$, so more than $`3m/4`$ indices remain after excluding them and the deletions.
 
 Call a bin heavy if it contains more than $`m^{1-\epsilon}`$ of these remaining phases. There are at most $`m^\epsilon`$ heavy bins. The phase lemma puts fewer than $f$ indices in their union. Select any $`r=\lfloor m/2\rfloor`$ remaining rows in nonheavy bins. Form the matrix $`M_{ij}=e(-\theta_i b_j)`$ on the selected rows and all offset columns, using here a fixed ordering of the offsets.
 
@@ -175,7 +162,7 @@ Call a bin heavy if it contains more than $`m^{1-\epsilon}`$ of these remaining 
 
 For any complex $r$ by $r$ matrix $B$, $`|\mathop{\mathrm{per}} B|\le\|B\|^r`$. Indeed the permanent is the matrix coefficient of $`B^{\otimes r}`$ at the unit vector formed by summing all permutations of the tensor of distinct coordinate vectors and dividing by $`\sqrt{r!}`$. Condition on all assignments outside the selected rows. The conditional average of the exponential at frequency $h$ is a unit scalar times the permanent of a square submatrix of $M$ divided by $r!$. Using $`r!\ge(r/e)^r`$ and (10), its absolute value is at most $`m^{-\epsilon m/6}`$ for large $m$. The same holds unconditionally, and also for negative frequencies by conjugacy.
 
-Set $`w=m^{-\kappa m}`$ and take $`\kappa\lt\epsilon/12`$. A triangular test of height one centered in a given interval of length $w$, decreasing linearly to zero at its ends, has integral $w/2$. Its Fourier coefficients have absolute sum one by the convolution formula for two intervals of length $w/2$. The tail beyond frequency $`m^{3\kappa m}`$ has absolute sum $`O(1/(w m^{3\kappa m}))=O(w^2)`$ by the squared geometric integral bound. Consequently the expectation of the test at (9) is at least
+Set $`w=m^{-\kappa m}`$ and note that $`\kappa=\epsilon/24`$. A triangular test of height one centered in a given interval of length $w$, decreasing linearly to zero at its ends, has integral $w/2$. Its Fourier coefficients have absolute sum one by the convolution formula for two intervals of length $w/2$. The tail beyond frequency $`m^{3\kappa m}`$ has absolute sum $`O(1/(w m^{3\kappa m}))=O(w^2)`$ by the squared geometric integral bound. Consequently the expectation of the test at (9) is at least
 
 ```math
  w/2-m^{-\epsilon m/6}-O(w^2)>0.
@@ -192,7 +179,7 @@ Here is a deterministic application. Suppose a pairwise coprime increasing seque
  \tag{11}
 ```
 
-Suppose it contains, for infinitely many $m$, at least $`(1-\kappa)m`$ primes from an $m$-element list as in Theorem 2 satisfying the phase lemma. Then
+Suppose it contains, for infinitely many $m$, at least $`(1-\rho)m`$ primes from an $m$-element list as in Theorem 2 satisfying the phase lemma. Then
 
 ```math
  \limsup_{x\to\infty} D G(x)/t_x\ge C/(C-\kappa)>1 .
@@ -221,7 +208,7 @@ Since $`1\le Fz<x`$, the gap starting at the last survivor at or before $Fz$ has
 
 In particular $x$ tends to infinity. It follows that the limsup in (12) is at least $`(D/D_j)C/(C-\kappa)`$ since $`l\le m`$. Let $j$ tend to infinity. The fixed-prefix choice is made after the list property is known, so the proof needs no independence between this prefix and those lists.
 
-**Proof of Theorem 1.** In the dyadic model the pool has $`m^{C+o(1)}`$ primes by the prime number theorem. The failure probabilities from the phase lemma are summable over the dyadic sizes. Almost surely every sufficiently large block has the list property by the first Borel–Cantelli lemma. The property is invariant under reordering. Any deletion of at most a proportion $`\kappa`$ per block leaves the index of a mark in the block comparable to $m$, by summing over the previous blocks. Thus $`u_i\asymp_C i^C`$, the reciprocal sum converges and (11) holds. Now (12) proves (1), on the same probability-one event for every allowed deletion.
+**Proof of Theorem 1.** In the dyadic model the pool has $`m^{C+o(1)}`$ primes by the prime number theorem. The failure probabilities from the phase lemma are summable over the dyadic sizes. Almost surely every sufficiently large block has the list property by the first Borel–Cantelli lemma. The property is invariant under reordering. The prescribed smaller pools also satisfy Theorem 2 by hypothesis. Any deletion of at most a proportion $`\rho`$ per block leaves the index of a mark in the block comparable to $m$, by summing over the previous blocks. Thus $`u_i\asymp_C i^C`$, the reciprocal sum converges and (11) holds. Now (12) proves (1), on the same probability-one event for every allowed deletion.
 
 ## 7. Dichotomy for the earlier block law
 
