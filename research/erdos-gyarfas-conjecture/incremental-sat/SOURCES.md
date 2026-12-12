@@ -288,6 +288,59 @@ remain material limitations. The statements attributed to other recent
 research notes describe their contents, without an independent proof
 audit.
 
+## Metric detours and related interval results
+
+The 12 December search through 23:05 UTC added `wide diameter`,
+`fault diameter`, `replacement paths`, `geodesic strip`, `bypass`,
+`consecutive cycle lengths`, `two monitors` and combinations with
+the problem names and Lev. It covered GitHub, the EvanDashRust
+research tree, Hexagon, DataCite, OpenAIRE and Crossref. The Hexagon
+API rejected the long exact Lev title and returned the Petersen
+cover work already checked for `minimum degree three`. The returned
+`geodesic strip` and `bypass` items concerned other topics. The
+DataCite search found [an exchanged-cube result](https://doi.org/10.48550/arXiv.2508.07174)
+on fault and wide diameters. The open math agents'
+[use of two bypasses](https://github.com/lefttosolve2/open-math-agents/pull/5859)
+preserves connectivity under deletion of a marked edge. Neither
+addresses a multiplicative interval of cycle lengths in the setting
+of [the local distance test](SHORT-DETOURS.md).
+
+- [EvanDashRust on a prepared geodesic](https://github.com/EvanDashRust/Conjecture-Killers/blob/becce34c9485c3251fa008afb5a635cc0b16041d/Research/Erdos64/work/shore_push/GeodesicBypassStrip.md)
+  is the closest antecedent. It controls radii of repairs in bounded
+  degree and uses a further adjacent-pair condition. It does not
+  require short paths within the allowed ball. I use lengths of the
+  repairs, including after a second deletion, to obtain polynomial
+  size bounds independent of the maximum degree. These are different
+  hypotheses. The [mean-volume version](https://github.com/EvanDashRust/Conjecture-Killers/blob/becce34c9485c3251fa008afb5a635cc0b16041d/Research/Erdos64/work/shore_push/MeanBypassStrip.md)
+  concerns stationary geodesics. Its
+  [renewal example](https://github.com/EvanDashRust/Conjecture-Killers/blob/becce34c9485c3251fa008afb5a635cc0b16041d/Research/Erdos64/work/shore_push/RenewalGeodesicBypass.md) is a warning against
+  assuming integrability. The [local cycle-space argument](https://github.com/EvanDashRust/Conjecture-Killers/blob/becce34c9485c3251fa008afb5a635cc0b16041d/Research/Erdos64/work/shore_push/LocalCycleSpaceBypasses.md)
+  uses radius and bounded degree to count sites near the basis cycles.
+  My proof also adapts the [signed circulation argument](https://github.com/EvanDashRust/Conjecture-Killers/blob/becce34c9485c3251fa008afb5a635cc0b16041d/Research/Erdos64/work/shore_push/GuardedSeparatingRimCalibration.md).
+  I used the versions linked here and checked the relevant notes
+  against the [later research branch](https://github.com/EvanDashRust/Conjecture-Killers/tree/1cd5d0b229061b85ce11fa692c378a93ca324229/Research/Erdos64).
+- [Vsevolod F. Lev, v1](https://arxiv.org/pdf/0806.4580v1),
+  Theorem 4 on p. 3, supplies the sumset assertion. Its hypotheses
+  concern the gcd of differences in **each** set separately.
+- Related interval work includes [the corrected thatnealpatel issue 71](https://github.com/thatnealpatel/proofs/issues/71#issuecomment-7260314996)
+  on high-girth expanders and
+  [issue 73](https://github.com/thatnealpatel/proofs/issues/73#issuecomment-7260829652)
+  on fixed-expansion 3-connected cubic graphs, with an even interval
+  from a constant times $`(\log n)^4`$ to a constant times n. The
+  latter correction by `notnealpatel` flags a gap in revision
+  `2891c2de`. Its one-deletion witness union followed by Menger
+  overlaps the two-deletion argument here. I checked the correction
+  at 23:08 UTC.
+  [Derek Blair's PR 169](https://github.com/derekblair/math-proofs/pull/169)
+  includes the loglog-girth window with bounded degree, inverse
+  polylogarithmic expansion and some degree defects. These variants
+  have expansion hypotheses absent from both written interval
+  arguments here. I did not independently verify them.
+
+The searches do not rule out other quantitative versions of the
+geodesic result. The full conjecture and the case of long local
+detours in general remain unresolved in this work.
+
 ## Search record and limits
 
 [Query ledger](queries.tsv) gives UTC times, public URLs with exact
