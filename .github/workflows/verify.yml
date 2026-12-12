@@ -394,6 +394,7 @@ jobs:
           python3 results/kitaev-word-representation/check_forest.py
           python3 results/kitaev-word-representation/check_splice.py
           python3 results/kitaev-word-representation/check_components.py
+          python3 results/kitaev-word-representation/check_ceiling.py
 
       - name: Check path-perfect crossing detours and final color partitions
         run: python3 -I -O -B results/cameron-clow-path-perfect-cut/verify.py

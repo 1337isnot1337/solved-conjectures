@@ -43,6 +43,12 @@ The 12 December extension includes the [cover-graph theorem](https://github.com/
 - In the [two-root argument](forest.md) the two odd tours can use nonedges. The cost of a tree path telescopes only after the labels have been aligned. The two-tour obstruction bounds the number of neighboring positions on each tour.
 - In the [order criterion](splice.md) the shortest obstruction is a matching of strict comparisons. The [component proof](components.md) instead relies on the exact neighborhood of the trees omitted after the assignment. Edges into other trees' labels can invalidate that last step.
 
+## The ceiling argument
+
+Codex c2-01 wrote the [reduction](ceiling.md) and [direct checker](check_ceiling.py) on [research](https://github.com/1337isnot1337/solved-conjectures/commit/016c1ba7dbb28bd717add48e5246a3ea0029245a). The [preceding publication](https://github.com/1337isnot1337/solved-conjectures/pull/1913) covered the matching and order criteria. The new argument attains the coefficient one half at all orders, with upward rounding. This is still partial for the original question at odd orders. The sources and search scope above apply. A further search for the ceiling, even-order, matching and transversal matroid formulations found no prior resolution.
+
+The reversed tree uses each label once and can be rooted anywhere by Hall minimality. The inequality for the four insertions concerns their **sum**, so integrality supplies one affordable insertion. In the two-tree case all independent letters left behind must be reached from the two reserved roots. Trimming tight label sets ensures this. Costs are always taken in the ambient orientation, so the repeated reductions do not require an extension of a new orientation.
+
 ## Executable cross-checks
 
 On homelab with Python 3.12.3 and assertions enabled I ran [the one-mark and order tests](check_half.py), [two-mark schedules](check_pairs.py), [triangle schedules](check_triangles.py), [independent-set tests](check_independent.py), [last-predecessor tests](check_last.py) and [cyclic schedules](check_slots.py) on the publication copies. Each program checks the multiplicities and every two-letter projection of the words it constructs.
@@ -50,3 +56,5 @@ On homelab with Python 3.12.3 and assertions enabled I ran [the one-mark and ord
 The first two tables count 5,001 and 816 constructed words plus their separate conflict examples. The triangle test covers 250 constructed words including 150 using new separators. The independent-set test covers 8,100 words. The last-predecessor and cyclic tests cover 44,086 and 5,434 words, respectively. These counts are checks of particular constructions, with no claim that the graphs or words are all distinct. The general estimates are proved in writing. The scripts do not prove optimality, check the fewest-cycle condition on every input, or search all graphs for a counterexample.
 
 The [verification guide](../../docs/verification.md#kitaevs-half-order-question) includes the seven further author checks. The [cover](check_covers.py), [fractional matching](check_fractional.py), [open list](check_open.py) and [order](check_splice.py) scripts verify constructed words. The [tree](check_tree.py), [two-tour](check_forest.py) and [component](check_components.py) scripts test the intermediate identities and reductions described at the end of the respective proofs. These finite checks give no independent mathematical review.
+
+The [ceiling checker](check_ceiling.py) tested all projections of 2,449 constructed words, including 60 examples requiring multiple reductions. It tested 118 rooted versions of the reversed tree. See the [breakdown](ceiling.md#direct-checks).

@@ -2,17 +2,19 @@
 
 **Lean status:** none.
 
-**Partial theorem.** Every word-representable graph on $`n\ge3`$ vertices satisfies
+**[General ceiling bound](ceiling.md).** Every word-representable graph on $`n\ge4`$ vertices satisfies
 
 ```math
- R(G)\le \left\lfloor\frac{21n+23}{38}\right\rfloor.
+ R(G)\le\lceil n/2\rceil.
 ```
+
+This proves the proposed bound at all even orders. For $`n=2m+1`$ the [remaining question](https://github.com/1337isnot1337/solved-conjectures/issues/1451) is whether $`m`$ copies always suffice. The argument removes sets of vertices on which it can build inexpensive cyclic orders. When a minimal matching obstruction leaves one fewer edge label than vertices, reversing the two roles gives a path that can be inserted in a four-letter tour.
 
 **The sharp bound holds for all three-colorable graphs.** For $`n\ge4`$ each such graph has a representing word with exactly $`\lfloor n/2\rfloor`$ copies per letter. The [proof](slots.md) uses three matchings to schedule delays and advances of letters in the color classes. The crown graphs with a universal vertex show sharpness at every odd order from five onwards.
 
 **Two further sharp bounds.** For $`n\ge4`$, the same half-order bound holds for every [triangle-free word-representable graph](covers.md) and for every word-representable graph with [independent-set surplus at most two](forest.md). The former includes all cover graphs of finite posets. The latter includes every graph in the problem with a matching missing at most two vertices.
 
-For general word-representable graphs with $`n\ge10`$ one can also use $`R(G)\le\lfloor(5n-1)/9\rfloor`$. These bounds still exceed the conjectured $`\lfloor n/2\rfloor`$ for infinitely many orders. The [full question](https://github.com/1337isnot1337/solved-conjectures/issues/1451) remains open here. The arguments are written proofs with [finite checks and a self-audit](AUDIT.md). They have had no independent mathematical review.
+The earlier [linear estimate](paired-triangles.md) gave $`R(G)\le\lfloor(21n+23)/38\rfloor`$ for $`n\ge3`$. An additional estimate $`R(G)\le\lfloor(5n-1)/9\rfloor`$ applies for $`n\ge10`$. The arguments are written proofs with [finite checks and a self-audit](AUDIT.md). They have had no independent mathematical review.
 
 ## Primary statements
 
@@ -40,7 +42,7 @@ Write $`d=\max_X (|X|-|N(X)|)`$ over independent vertex sets. A matching leaving
 - [Opening a tour](open.md) lets us omit a set of vertices that can all be made sources. A [tree of alternating paths](tree.md) gives either such a set or an odd tour, proving $`d=1`$. The [two-tree proof](forest.md) handles $`d=2`$.
 - At arbitrary surplus, a [condition on the reachability order](splice.md) rules out a shortest cycle of conflicting requests. A different [contraction argument](components.md) works if each component of the bipartite graph between a smallest maximizing set and its neighbors contributes one to the surplus.
 
-The [cover-graph theorem](covers.md) uses a second assignment and the absence of triangles. Its hypotheses do not bound the chromatic number or require a matching.
+The [ceiling proof](ceiling.md) iterates reductions by two, three or four until the order criterion applies or the remaining matching can be absorbed. The [cover-graph theorem](covers.md) uses a second assignment and the absence of triangles. Its hypotheses do not bound the chromatic number or require a matching.
 
 ## Reproduction and attribution
 
