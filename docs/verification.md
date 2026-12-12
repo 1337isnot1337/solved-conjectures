@@ -702,6 +702,34 @@ Run `python3 -I -O -B results/blitvic-kammoun-steingrimsson-overlap-one/check_ta
 
 Run `python3 -I -O -B results/erdos-1109-squarefree-sumsets/check_slicing.py`. The standard-library replay checks weighted convolution inequalities by integer rounding, small partitions into residue classes, identities for quadruples of fractions and exact exponent choices. The [written proof](../results/erdos-1109-squarefree-sumsets/slicing.md) gives the asymptotic argument, including its use of Yu's four-fraction count.
 
+## Sidon sumset gaps
+
+Run the integer and rational checks for [Erdős 153](../results/erdos-153-sidon-gaps/) from the repository root with assertions enabled.
+
+```sh
+python3 -I -B results/erdos-153-sidon-gaps/check_tail.py
+python3 -I -B results/erdos-153-sidon-gaps/check_transfer.py
+python3 -I -B results/erdos-153-sidon-gaps/check_patterns.py
+```
+
+The [distribution audit](../results/erdos-153-sidon-gaps/tail-review.md) covers quadratic tags, progressions, triangular weights and window counts. The [transfer](../results/erdos-153-sidon-gaps/transfer-review.md) and [subset](../results/erdos-153-sidon-gaps/pattern-review.md) checks cover exceptional triples, integer differences, deletions and cyclic cuts. The asymptotic arguments are written proofs.
+
+## Erdős–Harzheim distinct consecutive sums
+
+Run these standard-library checks from the repository root with assertions enabled.
+
+```sh
+python3 -I -B results/erdos-357-distinct-consecutive-sums/check_lower.py
+python3 -I -B results/erdos-357-distinct-consecutive-sums/check_blocks.py
+python3 -I -B results/erdos-357-distinct-consecutive-sums/check_quadratic.py
+python3 -I -B results/erdos-357-distinct-consecutive-sums/check.py
+python3 -I -B results/erdos-357-distinct-consecutive-sums/check_greedy.py
+python3 -I -B results/erdos-357-distinct-consecutive-sums/check_prime_windows.py
+python3 -I -B results/erdos-357-distinct-consecutive-sums/check_short.py
+```
+
+The scripts test conflict lists, block congruences, perturbation slopes, exact floors of perturbed cubic marks, 2-adic rounding, greedy rejections, prime-power congruences and exponential floors. See the [local proof audit](../results/erdos-357-distinct-consecutive-sums/local-review.md) for the two short-sum checks. The asymptotic results use written arguments. See the [finite audit](../results/erdos-357-distinct-consecutive-sums/lower-review.md), [block audit](../results/erdos-357-distinct-consecutive-sums/block-review.md) and [sequence audit](../results/erdos-357-distinct-consecutive-sums/sequence-review.md).
+
 ## Erdős essential-component conjecture
 
 Run `python3 -I -O -B results/erdos-1146-expansion/check.py` to check the rational records, digit positions, cube sections, primitive vectors, products of absolute values and interval endpoints for bases with common prime factors. Run `python3 -I -O -B results/erdos-1146-expansion/check_reciprocals.py` to check the height bound using the inside endpoints and the gap charges for the [reciprocal estimate](../results/erdos-1146-expansion/reciprocals.md). The [proofs](../results/erdos-1146-expansion/) are analytic. The tests cover finite examples and do not verify the ineffective uniform estimate.

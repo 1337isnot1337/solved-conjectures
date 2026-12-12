@@ -2,15 +2,15 @@
 
 ## 12 December 2026 — A smaller cutoff for cube dissections
 
-A [pair of constructions](docs/research-results/erdos-769-cube-dissection/README.md) gives $c(d)\lt(39/40)d^{d+1}$ in every dimension with $d+1$ prime. A [planar section argument](docs/research-results/erdos-769-cube-dissection/nearest-integer.md) also bounds the number of tiles with opposite side residues. This partial result leaves Erdős’s lower bound open.
+[Full entry](docs/history-2026-12-12.md#december-detail-1).
 
 ## 12 December 2026 — Third-order minors of the Eulerian square
 
-[Wang and Yang’s partial entry](docs/research-results/wang-yang-eulerian-square/README.md) now covers all three-by-three minors of the original square, and every minor after a factorial normalization. The new proofs have author checks and exact arithmetic tests. The all-orders conjecture stays open.
+[Full entry](docs/history-2026-12-12.md#december-detail-2).
 
 ## 12 December 2026 — Rigidity near the binary construction for Erdős 85
 
-The [classification of small extensions](results/erdos-85-four-cycle-threshold/EXTENSIONS.md) forces an even number of added vertices under the stated order and loss bounds. The [incidence argument](results/erdos-85-four-cycle-threshold/RIGIDITY.md) gives quadratic deletion bounds in several models. The [author checks](results/erdos-85-four-cycle-threshold/RIGIDITY-AUDIT.md) cover this unranked partial result. Eventual monotonicity remains open.
+[Full entry](docs/history-2026-12-12.md#december-detail-3).
 
 ## 12 December 2026 — Quotient bounds for plateaued APN maps
 
@@ -18,23 +18,23 @@ The [classification of small extensions](results/erdos-85-four-cycle-threshold/E
 
 ## 12 December 2026 — Proofs, counterexamples and partial results
 
-The [record](docs/history-2026-12-12.md) covers Chen’s supplement, [exponential functionals](docs/history-2026-12-12.md#exponential-functionals), [fast Johnson–Lindenstrauss](results/fast-johnson-lindenstrauss/), [hard-core occupancy](results/davies-kang-occupancy/), [triangle-free packing](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/), plus four Erdős partials and Fang’s theorem. See [partial results](CONTENTS.md#partial-results-on-open-problems), including Erdős 312.
+The [record](docs/history-2026-12-12.md) covers Chen’s supplement, [exponential functionals](docs/history-2026-12-12.md#exponential-functionals), [fast Johnson–Lindenstrauss](results/fast-johnson-lindenstrauss/), [hard-core occupancy](results/davies-kang-occupancy/), [triangle-free packing](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/), plus four Erdős partials and Fang’s theorem. See [partial results](CONTENTS.md#partial-results-on-open-problems), including Erdős 312. See also the Sidon results for Erdős 153 and 357.
 
 ## 12 December 2026 — Tree chromatic Ramsey numbers
 
-The [uniform bound](results/gyarfas-tree-ramsey/) is linear in the number of edge colors and polynomial in the number of tree edges. The [question of Gyárfás, Riasanovsky and Sherman-Bennett](https://users.renyi.hu/~gyarfas/Cikkek/176_disc_10594.pdf#page=3) asks for linear dependence on both. This is an unranked partial result.
+[Full entry](docs/history-2026-12-12.md#december-detail-4).
 
 ## 12 December 2026 — Hankel minors of packing counts
 
-The [overlap-one results](results/blitvic-kammoun-steingrimsson-overlap-one/) give Stieltjes moments through length six and for all sufficiently long patterns at fixed endpoint gap. They give quantitative log-convexity, Hankel positivity at late shifts and Stieltjes tails under a gap condition. The general question remains open.
+[Full entry](docs/history-2026-12-12.md#december-detail-5).
 
 ## 12 December 2026 — A uniform gap of four between triangle Ramsey numbers
 
-The [four-cycle replacement](results/erdos-544-ramsey-gaps/) gives $`R(3,k+1)-R(3,k)\ge4`$ for all $`k\ge4`$, with equality at $`k=5`$. This partial result leaves the Erdős–Sós divergence problem open. The proof has author-side finite checks, no independent review and no Lean verification.
+[Full entry](docs/history-2026-12-12.md#december-detail-6).
 
 ## 12 December 2026 — The exponent for dense iterated sumsets
 
-[Chae and Lee’s limit prediction](results/chae-lee-large-order/) holds for every finite abelian group. The proof selects a small set of summands that still generates many sums, then chooses a single set of holes meeting every large output. This resolves the question preceding Conjecture 5.1. The [separate disproof of the fixed-order formula](https://github.com/1337isnot1337/solved-conjectures/issues/1471) has its own record. The limit proof has author checks only and no Lean verification.
+[Full entry](docs/history-2026-12-12.md#december-detail-7).
 
 ## 12 December 2026 — Two partial results on Erdős 158
 
