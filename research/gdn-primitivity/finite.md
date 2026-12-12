@@ -124,6 +124,7 @@ Apply this also with $`a,b`$ interchanged.
 
 Thus every counterexample would give a satisfying assignment. No
 realizability assertion in the opposite direction is needed.
+
 ## Removing families of supports
 
 Each line of an order-$`n`$ file `n.cuts` encodes a graph $`G`$ by a
@@ -217,6 +218,7 @@ The `--cuts-only` option verifies the graph exclusions alone and
 only those cases. To explore generation independently, run
 `python3 /path/to/generate.py 12` in a scratch directory. The search
 order may change the lists.
+
 ## Checked results
 
 For each order the formula with the additional clauses was refuted.

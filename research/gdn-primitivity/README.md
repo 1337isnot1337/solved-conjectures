@@ -69,7 +69,10 @@ The first script checks all endpoint bounds on 30 triangle-chain supports
 and checks 30 singular or repeated-spectrum examples. For the three
 boundary instances it evaluates the characteristic polynomial directly
 by rational determinants, locates all eigenvalues by opposite signs
-and counts the exact primitivity indices. The general upper bounds are written proofs.
+and counts the exact primitivity indices. The second script checks
+the radius estimates, small graphs and monoid charges. The general
+upper bounds are written proofs.
+
 For the finite proof install Python-SAT and use a C++17 compiler
 available as `g++`. Run
 
@@ -85,7 +88,7 @@ of saved clauses. The equality statements use Newton's all-order
 lower bound as a literature input.
 
 The arguments and checks were developed by OpenAI Codex for Cinna
-Davis's research project. This is a self-checked manuscript with no
-independent review or Lean formalization. The
+Davis's research project. The proofs are not formalized in Lean and have had no
+independent mathematical review. The
 [issue](https://github.com/1337isnot1337/solved-conjectures/issues/1615)
 records the bounded prior-work screen and access limitations.

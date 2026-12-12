@@ -107,6 +107,7 @@ increase the charge by at most one. A zero adds one to the leading
 run, while a positive coefficient can only round a leading run up to
 even. Thus the full charge is at most $`n-1`$. Subtracting the $`s-1`$
 leading zeros before $`b_0=1`$ proves (5).
+
 ## Proof of Theorem 1
 
 If $`j\ge0`$ is missing from $`H`$, the sets
