@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Simon's Tricomi determinant conjecture
+
+The [derivative identity](results/simon-tricomi-wronskian/PROOF.md) proves strict decrease for every order throughout Simon's staircase. The [source comparison and self-audit](results/simon-tricomi-wronskian/audit.md) include the edge where a moment index vanishes. This is a proposed written proof without independent review or Lean verification.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.

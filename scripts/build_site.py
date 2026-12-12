@@ -314,6 +314,7 @@ STATUS_LABEL_SLUGS = {
     "Vishnyakova's conjecture": "vishnyakova-root-radius",
     "Novelli–Thibon's conjecture": "novelli-thibon",
     "Simon's stable-infimum conjecture": "simon-stable-infimum",
+    "Simon's Tricomi determinant conjecture": "simon-tricomi-wronskian",
     "López Pouso–Segura's conjectures": "lopez-pouso-segura-bessel",
     "Ferreira–Simon's stochastic-order conjecture": "ferreira-simon-stochastic",
     "Ferreira–Simon's diagonal Mittag–Leffler conjecture": "ferreira-simon-diagonal",

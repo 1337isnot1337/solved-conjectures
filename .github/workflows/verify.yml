@@ -467,6 +467,8 @@ jobs:
           python results/chen-khare-sahi-jack/verify.py
           python results/chen-khare-sahi-jack/independent_gram_check.py
           python results/chen-khare-sahi-jack/lean_certificate.py
+      - name: Check Simon's weighted Tricomi determinant identity
+        run: python3 results/simon-tricomi-wronskian/check_identity.py
       - name: Check Ferreira-Simon beta-prime symbolic identities
         run: python results/ferreira-simon-beta-prime/verify.py
       - name: Certify Lyon gamma-median monotonicity on all real cells
