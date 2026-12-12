@@ -91,6 +91,14 @@ The first checks the five small minima and 448 interval witnesses through 100,00
 
 Run `python3 results/shiu-harmonic-denominators/check_example.py` to reproduce Shiu’s cancellation interval from 54 through 87 by exact fraction arithmetic. The unbounded multiplicative gaps are proved using prime frequencies and simultaneous approximation. [Proof](../results/shiu-harmonic-denominators/PROOF.md) · [Independent review](../results/shiu-harmonic-denominators/REVIEW.md)
 
+## Erdős’s all-length unit-fraction problem
+
+Run `python3 results/erdos-301-density/check_density.py` for exact subset-sum maxima, the prime decompositions through 16 and two finite divisor bounds. The [proof](../results/erdos-301-density/proof.md) gives the upper limit and controls exceptional sizes. The [source notes](../results/erdos-301-density/prior-art.md) distinguish the result from existing bounds and from the two-summand problem.
+
+Run `python3 results/erdos-301-density/check_trees.py` for the [compatible-split theorem](../results/erdos-301-density/tree-removal.md). It reconstructs branch sums and checks the exponent margins on small trees. The [audit](../results/erdos-301-density/tree-audit.md) distinguishes these finite calculations from the written argument and the remaining crossing case.
+
+Run `python3 results/erdos-301-density/ordinary/check_marginals.py` for the [three-summand estimate](../results/erdos-301-density/ordinary/proof.md). It checks the four root descriptions of an exact identity, finite local congruences, the diagonal margin and the interval summation. The [second moment](../results/erdos-301-density/ordinary/second-moment.md) is proved in writing.
+
 ## Erdős essential-component conjecture
 
 Run `python3 -I -O -B results/erdos-1146-expansion/check.py` to check the rational records, digit positions, cube sections, primitive vectors, products of absolute values and interval endpoints for bases with common prime factors. The [proofs](../results/erdos-1146-expansion/) are analytic. The tests cover finite examples and do not verify the ineffective uniform estimate.

@@ -111,6 +111,7 @@ UNRANKED_SUPPLEMENTS = {
 }
 SCOPE_LABELS = {"partial": "Partial result on an open problem", "supplement": "Unranked supplement"}
 PARTIAL_CATEGORIES = {
+    "erdos-301-density": "Number theory, packing and partitions",
     "erdos-1146-expansion": "Number theory, packing and partitions",
     "erdos-36-minimum-overlap": "Number theory, packing and partitions",
     "circular-index-upper-half-remaining-deltas": "Graph theory and discrete geometry",
@@ -151,6 +152,7 @@ STATUS_LABEL_SLUGS = {
     "Dall’Ara–Dumitrescu’s higher-dimensional cube covering question": "dallara-dumitrescu-cube-covering",
     "Lambie-Hanson–Uhrik’s disjoint-type guessing problem": "lambie-hanson-uhrik-disjoint-type-guessing",
     "Steinerberger’s closed-geodesic compactness problem": "steinerberger-closed-geodesic-compactness",
+    "Erdős’s all-length unit-fraction problem": "erdos-301-density",
     "Erdős–Galvin–Hajnal’s repeated-pair partition problem": "erdos-galvin-hajnal-repeated-pair-partition",
     "Erdős–Galvin–Hajnal’s four-configuration avoidance problem": "erdos-galvin-hajnal-four-configuration-avoidance",
     "Erdős–Galvin–Hajnal’s link-path partition problem": "erdos-galvin-hajnal-link-path-partition",
