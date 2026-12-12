@@ -51,6 +51,8 @@ For supports of unrestricted size, the same information bound holds with empiric
 
 For jointly Borel evaluation on standard Borel spaces, a written proof obtains both rates for every marginal dominated by a single reference law chosen in advance. The learner uses a countable subclass that misses at most $`2d`$ sample positions almost surely under that law, with a proper empirical minimizer on the exceptional inputs. [Dominated-marginal theorem](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/steinke-zakynthinou-agnostic-vc/dominated-marginals.md)
 
+For a fixed Borel partial vote whose disagreement sections have VC dimension at most $t$ and are $`F_\sigma`$ in one compatible Polish topology, a written [Borel prefix observation](BOREL_PREFIX.md) shows that either a countable test set covers every proper name or a single sequence satisfies that its first $`kt+1`$ names realize the vote on every $k$-tuple (and $`kt+1`$ is sharp). This observation is written-only and has no Lean verification.
+
 ## Proof and verification
 
 [![Lean build, axiom audit and kernel replay](https://github.com/1337isnot1337/solved-conjectures/actions/workflows/lean-agnostic-vc.yml/badge.svg?branch=main)](https://github.com/1337isnot1337/solved-conjectures/actions/workflows/lean-agnostic-vc.yml)

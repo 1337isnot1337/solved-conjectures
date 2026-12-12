@@ -30,6 +30,7 @@
 - [Sparse cuts and reservation transfer](CUTS.md)
 - [Triangle product lemmas](ROTORS.md)
 - [Original extremal-cut proof](PROOF.md)
+- [Arbitrary quotients under a linear red colour bound](COLOUR-POOLS.md). The proof also allows bounded external degree in place of matching interfaces.
 - [Sources, priority, and verification scope](AUDIT.md)
 
 Direct written self-audit. No independent review or Lean formalization.

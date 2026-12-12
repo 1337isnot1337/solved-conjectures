@@ -4,6 +4,25 @@
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
 
+## 12 December 2026 — Colour classes and arbitrary cluster quotients
+
+The [colour-pool argument](results/bec-matched-triangle-factors/COLOUR-POOLS.md) allows a linear number of red colours for every fixed quotient degree and also permits nonmatching interfaces. The [sparse-cut ledger](results/bec-matched-triangle-factors/CUTS.md) now charges the residual degree of each exchanged column. The [cycle proof](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) reserves room on the smaller side for the last partly filled cycle.
+
+## 12 December 2026 — Conway–99 crossing lower bound, distance-graph multiple colourings, and agnostic VC Borel prefix
+
+- [Conway–99 crossing notes](docs/conway-99-crossings/README.md) raise the necessary lower bound on two-cross-edge triangle pairs in any $`\mathop{\mathrm{SRG}}(99,14,1,2)`$ to 1,224 (equality forcing 95 rook grids), yielding at least 210,510 induced hexagons and at most 978 triangular prisms, with exact Python and $`2^{21}`$-mask C++20 local checks.
+- [Distance-graph multiple colourings](results/oravcova-sotak/PACKING.md) give exact $b$-fold colouring excess, shortest non-$`kb`$-colourable interval lengths on the exceptional families, and an unconditional $`k\ge5`$ local independent-triple reduction (global $`5\le k\le8`$ application conditional on R5–R8), with [finite checks](results/oravcova-sotak/check_packing.py).
+- [Agnostic VC Borel prefix observation](results/steinke-zakynthinou-agnostic-vc/BOREL_PREFIX.md) establishes a sharp $`kt+1`$ prefix bound for a fixed Borel partial vote with VC dimension $t$ and common-Polish $`F_\sigma`$ disagreement sections.
+- [Six-speed field verifier hardening](results/six-speed-spectrum/test_fields.py) rejects empty, truncated, duplicate, or malformed field certificate streams and validates the 145-prime manifest counts.
+
+## 12 December 2026 — Phase perturbations of shifted runners
+
+[Exact bounds](results/shifted-lonely-runner-counterexamples/MA_PROFILE.md) give the minimum over all shifts within each phase budget up to one thousandth of a turn around Zehao Ma’s configurations. The [scope note](results/shifted-lonely-runner-counterexamples/README.md#additional-certificates) records the nine additional sizes supplied by Callens, Ma and MV2.
+
+## 12 December 2026 — Composite parameters for the triangular pair
+
+The [supplement](results/filipin-fujita-jurasic-triangular-dn-quadruples/INERT.md) extends non-extendibility to products of inert primes, including even $n$. The [prime proof](results/filipin-fujita-jurasic-triangular-dn-quadruples/PROOF.md) now identifies the sole survivor of the coarse gcd inequalities and the two Taylor prefactors equal to two.
+
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.

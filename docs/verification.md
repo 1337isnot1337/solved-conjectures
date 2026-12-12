@@ -32,6 +32,8 @@ Run `python3 results/djellout-yang-hayashi-yoshida-ldp/verify.py` from the repos
 
 Run `python3 results/filipin-fujita-jurasic-triangular-dn-quadruples/verify.py` from the repository root (requires Python 3.12+). It verifies all five exact Padé Taylor identities, Rickert integrality/determinant/contour bounds ($`k = 1, \dots, 8`$), certified 80-digit `Decimal` ratio and window-overlap bounds, Zone 2 Pell-divisibility constants and exact integer elimination of $`(6, 21)`$, all 14 small-$`l`$ tuples (489 candidate pairs from raw triangularity), and 2,821 pairs across 42 primes. [Proof](../results/filipin-fujita-jurasic-triangular-dn-quadruples/PROOF.md) · [Independent review](../results/filipin-fujita-jurasic-triangular-dn-quadruples/REVIEW.md)
 
+Run `python3 results/filipin-fujita-jurasic-triangular-dn-quadruples/check_inert.py` for the [composite supplement](../results/filipin-fujita-jurasic-triangular-dn-quadruples/INERT.md). It checks 583 pairs at small indices, 540 separated index bounds and 13 consecutive cases, using only integers and rational numbers.
+
 ## Ferroni–Higashitani’s edge-polytope Ehrhart positivity conjecture
 
 Run `python3 results/ferroni-higashitani-edge-polytope-ehrhart/verify.py` from the repository root (requires Python 3.12+, NumPy, and SciPy). It certifies exact rational primal/Farkas convex-hull lattice membership on small graphs, independently interpolates the full degree-$`d`$ Ehrhart polynomials of all six headline counterexamples through $`t = d + 4`$, checks $`[t^1]E \lt 0`$ in exact rational arithmetic for all $`14 \le a \le 160`$ and $`15 \le a \le 180`$, and certifies the pure-rational monotonic tail bounds at $`a = 160, 180`$. [Proof](../results/ferroni-higashitani-edge-polytope-ehrhart/PROOF.md) · [Independent review](../results/ferroni-higashitani-edge-polytope-ehrhart/REVIEW.md)
@@ -96,6 +98,8 @@ Run `python3 results/shiu-harmonic-denominators/check_example.py` to reproduce S
 Run `python3 -I -O -B results/erdos-1146-expansion/check.py` to check the rational records, digit positions, cube sections, primitive vectors, products of absolute values and interval endpoints for bases with common prime factors. The [proofs](../results/erdos-1146-expansion/) are analytic. The tests cover finite examples and do not verify the ineffective uniform estimate.
 
 ## Bollobás–Eldridge–Catlin matched clusters (partial results)
+
+For the [linear colour bound](../results/bec-matched-triangle-factors/COLOUR-POOLS.md), run `python3 results/bec-matched-triangle-factors/check_pools.py`. This checks finite boundary cases of the remainder transfer and the Hall step. The general proof is written.
 
 Read the [cycle-factor proof](../results/bec-matched-triangle-factors/CYCLE-FACTORS.md), [forest proof](../results/bec-matched-triangle-factors/FORESTS.md), and [scope and source audit](../results/bec-matched-triangle-factors/AUDIT.md). The mathematical arguments use equitable coloring, Hall's theorem, degree budgets, matching products for cycles, and pinned switching for forests. Direct written self-audit only. The repository’s format and site checks are not proof verification. There is no independent review or Lean formalization.
 
@@ -1250,6 +1254,8 @@ c++ -std=c++20 -O3 results/distance-graph-densities/verify.cpp -o /tmp/verify-di
 /tmp/verify-distance-graphs
 python3 results/distance-graph-densities/counterexample.py
 python3 results/oravcova-sotak/verify.py
+python3 results/oravcova-sotak/check_packing.py
+python3 docs/conway-99-crossings/check_all.py
 python3 results/babai-spectrum-paths/verify.py
 python3 results/two-difference-motzkin/verify.py
 python3 results/symmetric-four-point-density/verify.py
@@ -1261,6 +1267,7 @@ python3 results/circular-index-upper-half-delta-2-mod-4/verify.py
 python3 results/circular-index-upper-half-delta-3-mod-4/verify.py
 python3 results/five-speed-spectrum/verify.py
 python3 results/tight-six-speeds/verify.py
+python3 results/six-speed-spectrum/test_fields.py
 python3 results/six-speed-spectrum/verify.py
 python3 results/tight-seven-speeds/verify.py
 python3 results/tight-eight-speeds/verify.py
@@ -1335,6 +1342,8 @@ The optional SAT search is not needed for verification. The [scoped Lean replay]
 
 Run `python3 results/shifted-lonely-runner-counterexamples/generate_lean.py --check` to compare the Lean witnesses with all 40 records in the published JSON. The [target replay command](../results/shifted-lonely-runner-counterexamples/FORMALIZATION.md) rebuilds the proof of the real-time maxima, audits every declaration and replays the stock kernel. For an independent rational calculation run `python3 results/shifted-lonely-runner-counterexamples/verify.py --full`. Its `--quick` option checks arc coverage for every record and recomputes the exact maximum for $18\le n\le24$ and $n=41$.
 
+Run `python3 results/shifted-lonely-runner-counterexamples/check_ma_profile.py` to verify the [exact phase perturbation bounds](../results/shifted-lonely-runner-counterexamples/MA_PROFILE.md) for Ma’s 64- and 66-runner counterexamples.
+
 Run `python3 results/shifted-lonely-runner-counterexamples/verify_frozen_extension.py` to check the exact optimum, the full interval of optimal phases and the stability margin for adding one runner to the fixed 57-runner seed. [Statement and proof](../results/shifted-lonely-runner-counterexamples/FROZEN_EXTENSION.md).
 
 ## Baricz–Pogány coefficient positivity
@@ -1344,6 +1353,12 @@ The existing result package's standard-library diagnostic is `python3 results/ba
 ## Oravcová–Soták distance-graph classification
 
 Run `python3 results/oravcova-sotak/verify.py` with assertions enabled. The standard-library script checks the 65 spectrum-table sets and their exact `L(D)`, the 62 periodic colourings, the three exceptional sets, the 37 loop certificates for the four one-parameter families, the two-parameter family, and the small cases of the clique lemma. The classification is [proved relative to](../results/oravcova-sotak/PROOF.md) the repository's five- to eight-speed spectrum classifications. The optional SAT scan in `search/` is independent of those classifications and is not run by CI. The [Lean checkpoint](verification/lean-named-20261121/oravcova-receipt.json) verifies all explicit coloring certificates and the full relative deduction; `R5`–`R8` remain unproved inputs.
+
+Run `python3 results/oravcova-sotak/check_packing.py` for the [multiple-colouring and local-reduction supplement](../results/oravcova-sotak/PACKING.md). It exhaustively checks sum-free complements for $`5\le k\le 10`$, sharp shortest-interval obstructions for 25 exceptional sets, and 1,716 clique rotations.
+
+## Conway’s 99-graph two-cross-edge triangle-pair lower bound
+
+Run `python3 docs/conway-99-crossings/check_all.py` (requires Python 3.12+ and a C++20 compiler). It verifies the finite degree-profile, fiber-derangement, red-row, and endpoint checks across [verify_base.py](conway-99-crossings/verify_base.py), [refinement.py](conway-99-crossings/refinement.py), and [crossings.py](conway-99-crossings/crossings.py), and compiles and runs [check_labeled.cpp](conway-99-crossings/check_labeled.cpp) over all $`2^{21}=2{,}097{,}152`$ labeled seven-vertex graphs (`1,142,968` without degree five). [Research notes](conway-99-crossings/README.md) · [Stronger crossing bound](conway-99-crossings/CROSSINGS.md).
 
 ## Johnson–Kaya–Matzke path spectra
 

@@ -1,6 +1,6 @@
 # Oravcová–Soták conjecture for five to eight distances under the spectrum classifications
 
-[Catalogue](../../CONTENTS.md) · [Proof](PROOF.md) · [Certificates](certificates.json) · [Exact checks](verify.py) · [Issue #109](https://github.com/1337isnot1337/solved-conjectures/issues/109)
+[Catalogue](../../CONTENTS.md) · [Proof](PROOF.md) · [Multiple colourings and local reduction](PACKING.md) · [Certificates](certificates.json) · [Exact checks](verify.py) · [Issue #109](https://github.com/1337isnot1337/solved-conjectures/issues/109)
 
 **Status:** Written proof with machine-checkable certificates. The proof is conditional on the four loneliness-spectrum classifications of this repository ([five](../../results/five-speed-spectrum/PROOF.md), [six](../../results/six-speed-spectrum/PROOF.md), [seven](../../results/seven-speed-spectrum/PROOF.md) and [eight](../../results/eight-speed-spectrum/PROOF.md) speeds). Those classifications are themselves computer-assisted and unrefereed. The note is unrefereed.
 
@@ -32,15 +32,20 @@ Run from the repository root with Python 3.10 or later and no other dependencies
 
 ```sh
 python3 results/oravcova-sotak/verify.py
+python3 results/oravcova-sotak/check_packing.py
 ```
 
-The script checks all six groups listed in the [proof](PROOF.md#verification) in about one second. Inside the repository it also compares the seven- and eight-speed tables with `../../results/*/sporadic.txt`. It prints one line per group and exits with status 0 only if every check passes.
+The first script checks all six groups listed in the [proof](PROOF.md#verification) in about one second. Inside the repository it also compares the seven- and eight-speed tables with `../../results/*/sporadic.txt`. It prints one line per group and exits with status 0 only if every check passes.
+
+The second script checks the finite cases of the [multiple-colouring and local-reduction supplement](PACKING.md): exhaustive sum-free complements for $`5\le k\le 10`$, sharp interval obstructions for 25 exceptional sets, and 1,716 clique rotations. That supplement is a written argument with Python checks and no Lean verification.
 
 An independent brute-force scan, [`search/bruteforce_scan.py`](search/bruteforce_scan.py), uses neither the spectrum classifications nor the certificates. Its output is [`search/bruteforce_scan.txt`](search/bruteforce_scan.txt). It decides the chromatic number of every primitive $k$-set with maximum at most 80, 60, 48 and 42 for $k=5,6,7,8$, using SAT. In that range it agrees with the theorem. It needs `python-sat`.
 
 ## Files
 
 - [`PROOF.md`](PROOF.md): statement, lemmas, proof and sources.
+- [`PACKING.md`](PACKING.md): written supplement giving exact $b$-fold colouring excess, shortest non-$`kb`$-colourable interval lengths, and the $`k\ge5`$ local independent-triple reduction.
+- [`check_packing.py`](check_packing.py): standard-library finite verifier for [`PACKING.md`](PACKING.md).
 - [`certificates.json`](certificates.json): the 65 table sets with their exact $L(D)$, the 62 periodic colourings, the three shortest non-colourable intervals, the loop certificates for the families A5, A6, W2 and W3, and the base loops for the two-parameter family.
 - [`verify.py`](verify.py): standard-library checker for everything in the certificate.
 - [`search/`](search): the SAT search scripts that produced the certificates, and the brute-force scan. None of them is needed to check the proof. See [`search/NOTES.md`](search/NOTES.md).

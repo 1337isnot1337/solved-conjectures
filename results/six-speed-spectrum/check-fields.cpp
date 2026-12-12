@@ -2,10 +2,13 @@
 // residue can be tested by deleting a member and repeating a surviving one.
 #include <algorithm>
 #include <array>
+#include <charconv>
 #include <cstdint>
 #include <fstream>
 #include <iostream>
+#include <sstream>
 #include <stdexcept>
+#include <string_view>
 #include <vector>
 
 using Speeds = std::array<int,6>;
@@ -27,19 +30,24 @@ struct Check {
         if (x<0) x+=p;
         return std::min(x,p-x);
     }
+    template<std::size_t N>
+    static void read_cover(std::istream& data,std::vector<std::array<int,N>>& rows,int expected) {
+        int count;
+        if (!(data>>count) || count!=expected) throw std::runtime_error("invalid cover size");
+        rows.resize(count);
+        for (auto& h:rows) {
+            for (int& v:h)
+                if (!(data>>v) || v < -4 || v > 4) throw std::runtime_error("invalid coefficient");
+            if (h==std::array<int,N>{}) throw std::runtime_error("zero cover row");
+        }
+    }
     Check(int prime, std::istream& data) : p(prime),words((p/2)/64+1),
         witnesses(p/2+1,std::vector<Word>(words)) {
         for (int a=1;a<=p/2;++a) for (int t=1;t<=p/2;++t)
             if (6*fold(a*t)>=p) witnesses[a][t/64] |= Word(1)<<(t%64);
-        int count;
-        if (!(data>>count)) throw std::runtime_error("missing cover");
-        second.resize(count);
-        for (auto& h:second) for (int& v:h) if (!(data>>v)) throw std::runtime_error("missing five-coefficient row");
-        for (auto& hs:lines) {
-            if (!(data>>count)) throw std::runtime_error("missing four-parameter cover");
-            hs.resize(count);
-            for (auto& h:hs) for (int& v:h) if (!(data>>v)) throw std::runtime_error("missing four-coefficient row");
-        }
+        read_cover(data,second,54);
+        read_cover(data,lines[0],60);
+        read_cover(data,lines[1],41);
     }
     template<std::size_t N>
     bool covered(const std::array<int,N>& u,const std::vector<std::array<int,N>>& hs) const {
@@ -85,7 +93,7 @@ struct Check {
             }
         }
     }
-    bool deletion_witness(const Speeds& s,int one,int two=-1) const {
+    bool deletion_witness(const Speeds& s,int one=-1,int two=-1) const {
         for (int w=0;w<words;++w) {
             Word common=~Word(0);
             for (int i=0;i<6;++i) if (i!=one && i!=two) common &= witnesses[s[i]][w];
@@ -108,17 +116,51 @@ struct Check {
     }
 };
 
-int main(int argc,char** argv) {
-    if (argc!=3) return 2;
+bool integer(std::string_view arg,int& value) {
+    const auto end=arg.data()+arg.size();
+    const auto result=std::from_chars(arg.data(),end,value);
+    return result.ec==std::errc{} && result.ptr==end;
+}
+
+int main(int argc,char** argv) try {
+    int p,expected;
+    if (argc!=4 || !integer(argv[1],p) || p<223 || p>1201 ||
+        !integer(argv[3],expected) || expected<=0) return 2;
+    for (int i=2;i*i<=p;++i) if (p%i==0) return 2;
     std::ifstream data(argv[2]);
-    Check check(std::stoi(argv[1]),data);
-    Speeds d;
-    while (std::cin>>d[0]) {
-        for (int i=1;i<6;++i) if (!(std::cin>>d[i])) return 2;
+    Check check(p,data);
+    if (!(data>>std::ws).eof() || data.bad()) return 2;
+
+    // Require exactly the ordered, normalised support rows promised by the
+    // manifest. A token stream alone cannot detect a split or joined row.
+    std::string line;
+    Speeds previous{};
+    int count=0;
+    while (std::getline(std::cin,line)) {
+        if (count==expected) return 2;
+        std::istringstream row(line);
+        Speeds d;
+        std::string token;
+        int last=0;
+        for (int& x:d) {
+            if (!(row>>token) || !integer(token,x) || x<=last || x>p/2) return 2;
+            last=x;
+        }
+        if (!(row>>std::ws).eof() || d[0]!=1 || d<=previous || check.deletion_witness(d)) return 2;
+        // A folded quotient smaller than d[1] would violate the choice of pair.
+        for (int x:d) for (int a=2;a<d[1];++a)
+            if (std::binary_search(d.begin(),d.end(),check.fold(a*x))) return 2;
+        previous=d;
+        ++count;
         check.visit(d);
     }
+    if (std::cin.bad() || !std::cin.eof() || count!=expected) return 2;
     std::cout<<(check.supports_ok && check.minimum>=2)<<' '
              <<(check.supports_ok && check.second_ok)<<' '
              <<(check.supports_ok && check.four_ok[0])<<' '
              <<(check.supports_ok && check.four_ok[1])<<'\n';
+    return 0;
+} catch (const std::exception& e) {
+    std::cerr<<e.what()<<'\n';
+    return 2;
 }
