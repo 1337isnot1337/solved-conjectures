@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Linear error bounds for Erdős 616
+
+The [sharper proof](results/erdos-616-local-transversals/LINEAR-ERRORS.md) replaces $`10^{-28}`$ by $`10^{-8}`$ in the denominator of the upper bound. It controls every edge using two representatives and exploits a symmetry between three ways of splitting the same sets. The [checks](results/erdos-616-local-transversals/LINEAR-AUDIT.md) cover the constants and finite comparisons. The exact extremal function remains open.
+
 ## 12 December 2026 — Effective upper bound for Erdős 616
 
 The [local transversal proof](results/erdos-616-local-transversals/PROOF.md) makes the gap below the classical upper coefficient explicit without a fixed-core hypothesis. The [source and check record](results/erdos-616-local-transversals/AUDIT.md) describes the geometric argument and the remaining gap. The optimum remains open.
