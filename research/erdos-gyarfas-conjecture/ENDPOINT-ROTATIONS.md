@@ -119,6 +119,8 @@ Consequently there is a simple dyadic-free subdivision of this form with only or
 
 ## A cubic control for rotations on a single path
 
+The [all-path obstruction](ALL-HAMILTON-FANS.md) now covers arbitrarily large 3-connected Hamiltonian cubic graphs and every longest path. The smaller example below illustrates what one rotation component can miss.
+
 [Earlier examples by EvanDashRust](https://github.com/EvanDashRust/Conjecture-Killers/blob/becce34c9485c3251fa008afb5a635cc0b16041d/Research/Erdos64/work/reviewer/findings.md) already refute the general shortcut of using just one rotation component. Here is a control avoiding lengths four and eight and retaining an odd witness through each edge.
 
 On labels $0$ through $22$ take the consecutive edges and the following pairs.
