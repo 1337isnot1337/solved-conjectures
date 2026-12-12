@@ -147,6 +147,12 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 | --- | --- | --- | --- |
 | [The logarithmic gap in Fourier dimension](results/fourier-sparsity-dimension/) | A Boolean function of Fourier sparsity $`s`$ has Fourier dimension $`O(\sqrt s)`$, optimal in order, and adaptive parity decision tree depth $`O(s^{1/2-1/4000})`$. | ⬜ Not formalized | [Proof](results/fourier-sparsity-dimension/PROOF.md) · [Review](results/fourier-sparsity-dimension/REVIEW.md) · [Checks](results/fourier-sparsity-dimension/check.py) |
 
+## Plateaued spectra and bent families
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Sharp Fourier rank and the dimension of bent families](results/plateaued-fourier-rank/) | For plateaued spectra of size $`4^m`$ the maximum affine rank is $`2^{m+1}-2`$. On $`2m`$ bits the maximum dimension of an affine space of bent functions is $`2^{m+1}-1`$. | ⬜ Not formalized | [Proof](results/plateaued-fourier-rank/PROOF.md) · [Review](results/plateaued-fourier-rank/REVIEW.md) · [Checks](results/plateaued-fourier-rank/check.py) |
+
 ## Dense color-critical graphs
 
 | Result | Scope | Lean status | Evidence |
