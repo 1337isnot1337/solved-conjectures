@@ -8,6 +8,6 @@ There is also a limit at the boundary. If the size tends to infinity and exactly
 2. [Long rows and columns](LINES.md) shows that the large line lengths of that partition track the sorted line lengths of the skew diagram. The proof counts interleavings and then uses Greene's theorem.
 3. [Proof of the criterion](PROOF.md) obtains the variance scale, handles the dominant-line case separately and transfers the straight-shape limit laws.
 
-[Exact finite checks](check_skew.py) · [Tracking issue and source screen](https://github.com/1337isnot1337/solved-conjectures/issues/1760)
+[Sources and author audit](AUDIT.md) · [Exact finite checks](check_skew.py) · [Tracking issue and source screen](https://github.com/1337isnot1337/solved-conjectures/issues/1760)
 
 Written proof with author checks. No independent mathematical review or Lean verification.

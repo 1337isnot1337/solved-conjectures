@@ -4,8 +4,9 @@ from bisect import bisect_left
 from collections import Counter
 from fractions import Fraction
 from functools import cache
-from itertools import product
+from itertools import groupby, product
 from math import factorial
+from random import Random
 
 
 def compositions(n):
@@ -126,9 +127,62 @@ def check(lam, mu):
     return total
 
 
+def check_cut(lam, mu, b):
+    """Check directly that the three parts respect every covering relation."""
+    r = [end - start for end, start in zip(lam, mu)]
+    blocks = {}
+    phase = {}
+    for long, group in groupby(range(len(r)), lambda i: r[i] > b):
+        run = list(group)
+        if not long or max(r[i] for i in run) < 2 * b:
+            continue
+        left = mu[run[-1]] + b
+        right = lam[run[0]] - b
+        assert left <= right
+        for i in run:
+            blocks[i] = run[0]
+            for j in range(mu[i] + 1, lam[i] + 1):
+                phase[i, j] = 0 if j <= left else 2 if j > right else 1
+    for i in range(len(r)):
+        if i not in blocks:
+            assert r[i] <= 2 * b
+        for j in range(mu[i] + 1, lam[i] + 1):
+            for x, y in ((i - 1, j), (i, j - 1)):
+                if x < 0 or not mu[x] < y <= lam[x]:
+                    continue
+                a, c = phase.get((x, y), 1), phase.get((i, j), 1)
+                assert a <= c
+                if a == c == 1:
+                    assert blocks.get(x) == blocks.get(i)
+    reserved = Counter(i for (i, _), part in phase.items() if part != 1)
+    assert max(reserved.values(), default=0) <= 2 * b
+
+
+def check_cuts():
+    total = 0
+    for n in range(1, 10):
+        for lam, mu in diagrams(n):
+            longest = max(x - y for x, y in zip(lam, mu))
+            for b in range(1, longest // 2 + 1):
+                check_cut(lam, mu, b)
+                total += 1
+    rng = Random(1760)
+    for _ in range(2000):
+        h = rng.randrange(2, 50)
+        lengths = [rng.randrange(55) for _ in range(h)]
+        mu = [0] * h
+        for i in reversed(range(h - 1)):
+            overlap = rng.randrange(-3, min(lengths[i], lengths[i + 1]) + 1)
+            mu[i] = mu[i + 1] + lengths[i + 1] - overlap
+        lam = [x + y for x, y in zip(mu, lengths)]
+        check_cut(lam, mu, rng.randrange(1, 29))
+    print(f"Row cuts: {total} small cases and 2000 seeded cases")
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Assertions must be enabled.")
     for n in range(1, 8):
         sizes = [check(lam, mu) for lam, mu in diagrams(n)]
         print(f"n={n}: {len(sizes)} diagrams, {sum(sizes)} tableaux", flush=True)
+    check_cuts()
