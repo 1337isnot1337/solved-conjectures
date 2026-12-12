@@ -1,6 +1,6 @@
 # Stability at the three-uniform endpoint under simultaneous extensions
 
-[Endpoint project](../README.md) · [Original boundary construction](../THREE.md) · [Local counts](links.md) · [Finite check](check.py) · [Issue 1383](https://github.com/1337isnot1337/solved-conjectures/issues/1383)
+[Endpoint project](../README.md) · [Original boundary construction](../THREE.md) · [Concentration theorem](radial.md) · [Two-row bound](two.md) · [Local counts](links.md) · [Finite check](check.py) · [Issue 1383](https://github.com/1337isnot1337/solved-conjectures/issues/1383)
 
 **Research result, 12 December 2026.** The three-uniform question of [Erdős, p. 158](https://users.renyi.hu/~p_erdos/1979-17.pdf#page=6) remains open. The earlier derivative test left open the possibility of a higher-order gain, even with just one extra vertex. Here we exclude gains of **any order**, with any number of extra vertices, in an explicit neighborhood of every positive balanced weighting on three or more rows. We also restrict the possible limits of vertex-minimal examples when the number of rows varies.
 
@@ -15,7 +15,7 @@ In $`H_n`$ each row has colors $`a,b,c`$ in cyclic order. The triples are rainbo
 \quad\Longrightarrow\quad P_G(x)\le1.
 ```
 
-There is no bound on the number of new vertices or on the number of edges using two or three of them. The radius depends on the row masses. A separate [necessary condition for minimal witnesses](links.md#varying-the-number-of-rows) does not use the smallest mass. If their maximizing weights approach such balanced vectors in total absolute difference, then along any subsequence with a row of mass bounded away from zero, two rows must approach masses $`1/2,1/2`$ with negligible mass elsewhere.
+There is no bound on the number of new vertices or on the number of edges using two or three of them. The radius depends on the row masses. A separate [necessary condition for minimal witnesses](links.md#varying-the-number-of-rows) does not use the smallest mass. If their maximizing weights approach such balanced vectors in total absolute difference, then along any subsequence with a row of mass bounded away from zero, two rows must approach masses $`1/2,1/2`$ with negligible mass elsewhere. The subsequent [quadratic criterion](radial.md) excludes that alternative once the orders tend to infinity. For the equally weighted two-row graph, [eight vertices suffice](two.md) to witness any positive quadratic coefficient along a feasible direction when every outside link is tight and the three small configurations are absent.
 
 ## 1. A polynomial bound for arbitrary directed bipartite relations
 

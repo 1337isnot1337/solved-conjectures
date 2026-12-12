@@ -25,9 +25,9 @@ def old_links():
                 if tuple(sorted((x, y, z))) in edges) for z in range(12)}
 
 
-def excluded(edges):
-    """Test the three small forbidden configurations directly on 13 vertices."""
-    vertices = range(13)
+def excluded(edges, n=13):
+    """Test the three small forbidden configurations directly."""
+    vertices = range(n)
     for k, minimum in [(4, 3), (5, 5)]:
         for subset in combinations(vertices, k):
             if sum(e in edges for e in combinations(subset, 3)) >= minimum:
@@ -44,6 +44,14 @@ def cross(i, j):
 
 
 def check():
+    banned = forbidden(2)
+    count = 0
+    for four_pairs in combinations(combinations(range(6), 2), 4):
+        mask = sum(pair(x, y) for x, y in four_pairs)
+        if not any(mask & b == b for b in banned):
+            count += 1
+    assert count == 36
+    print("Two rows:", count, "possible tight links at equal masses.")
     assert not links((4, 4, 0)) and not links((4, 2, 2))
     full = links((2, 2, 2), internal=True)
     assert full == old_links() and len(full) == 12
