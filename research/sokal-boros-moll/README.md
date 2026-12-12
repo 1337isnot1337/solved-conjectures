@@ -1,6 +1,6 @@
 # Sokal's Boros–Moll conjecture
 
-**Open, 12 December 2026.** For every fixed $`\epsilon\gt0`$, all coefficients of all minors of sufficiently large degree $N$ are strictly positive outside $`|k-N/2|\lt\epsilon N`$. Here $k$ is the coefficient index. See the [lower half](lower-half.md), [weighted determinant estimates](weighted-comparison.md) and [upper half](upper-half.md). In particular the fraction of coefficients still in question tends to zero uniformly in the order and both index lists. The central range and possible finite exceptions remain open. The arguments have author checks only and no Lean verification.
+**Open, 12 December 2026.** For every fixed $`\epsilon\gt0`$, all coefficients of all minors of sufficiently large degree $N$ are strictly positive outside $`|k-N/2|\lt\epsilon N`$. Here $k$ is the coefficient index. See the [lower half](lower-half.md), [weighted determinant estimates](weighted-comparison.md) and [upper half](upper-half.md). In particular the fraction of coefficients still in question tends to zero uniformly in the order and both index lists. The central range and possible finite exceptions remain open. A [simultaneous moment law](linear-moments.md) explains a sign obstruction to ordering the random variables for all shifts. The arguments have author checks only and no Lean verification.
 
 Coordination: [issue #101](https://github.com/1337isnot1337/solved-conjectures/issues/101).
 
