@@ -679,6 +679,8 @@ The monophonic product assertion of Conjecture 9.3 fails on a uniform family bui
 
 Published the complete research records from eleven open problems in the [partial-results catalogue](CONTENTS.md#partial-results-on-open-problems). They include a linear block-size multiplicity bound under abelian symmetry, an improved set-mapping upper bound, a two-occurrence obstruction for Komjáth’s problem, and proofs for specific classes in the projective rigidity and norm-coloring conjectures. The [verification record](docs/verification.md#written-results-on-eleven-open-problems) lists the exact finite checks. The Erdős–Hammer entry credits the earlier finite upper bound and identifies the new limiting-density calculations.
 
+**12 December 2026 update.** The [Erdős–Hajnal–Szemerédi supplement](results/erdos-hajnal-szemeredi-independence/) constructs a graph of the required order and chromatic number from a nonmeager set of size $\aleph_1$. It excludes finite Burling representations under the Proper Forcing Axiom and proves necessary weighted and ordered-repetition bounds. The ZFC question remains open.
+
 ## 2026-11-26 — Asgarli–Ghioca–Yip blocking-pencil problem
 
 The minimum number of vertical translates of a monomial graph of fixed degree at least two that meet every line has logarithmic order over all finite fields. This gives the previously open order of growth in the permutation regime. The construction also gives an exact minimum for Frobenius powers and a matching order for arbitrary reflexive components of bounded degree in sufficiently large characteristic. [Proof](results/asgarli-ghioca-yip-blocking-pencil/PROOF.md) · [Sources and independent review](results/asgarli-ghioca-yip-blocking-pencil/AUDIT.md).
