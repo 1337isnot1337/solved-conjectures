@@ -2,6 +2,8 @@
 
 ## Major-index progress, 12 December 2026
 
+The [equal-count theorem](repeated-common.md) proves symmetric unimodality at every length for every tournament when each letter present occurs the same number of times, at least twice. It extends the [earlier pairing proof](common-multiplicity.md) through the missing counts three to nine. See the [exact certificate](check_common.py) and [source record](repeated-sources.md). Singleton tournaments and unrestricted unequal counts remain open.
+
 [The eventual theorem](eventual.md) uses Caleshu's local limits and an argument tracking a possible dip through the deletion recurrence. It gives full coefficient unimodality for all sufficiently long words, uniformly over orientations and profiles, with no effective threshold. See the [Gaussian product estimates](gaussian-products.md) and [identity checks](check_eventual.py). This is an unreviewed partial result. A finite counterexample is still possible.
 
 [The triangle theorem](triangle.md) proves unimodality of the major-index enumerator for arbitrary multiplicities when all strongly connected components have at most three vertices. It combines earlier partial results with a symmetric decomposition and an [exact check of the remaining Gaussian shifts](check_triangle.py). The unrestricted [major-index question](https://github.com/1337isnot1337/solved-conjectures/issues/1263) remains open here. [Smara's counterexample](https://doi.org/10.5281/zenodo.24799614) settled the joint conjecture by disproving its inversion part.
