@@ -183,6 +183,75 @@ the Hamiltonian case each vertex is a chord end and the order is at
 least six, since the only smaller simple cubic graph is the complete
 graph on four vertices. The Petersen graph again attains the bound.
 
+## A strict cut for two or more regions
+
+Continue to assume no four-cycle. Write $m$ for the least assigned
+size. With at least two regions the stronger bound is
+
+```math
+D \ge 2m+2.
+```
+
+In particular the six-edge cuts in the cubic specialization that have
+no chord label on one side can only isolate one region on that side.
+
+**One adjacent pair of marks.** Choose one mark per region with just
+one pair consecutive along $C$. Their total weight is still at least
+two. For two regions the outside neighbors of that pair on $C$ are
+outside $S$ by the one-step and two-step restrictions. For at least
+three regions, compress the pair to one mark on a cycle $B$ shorter
+by one. The remaining marks together with the combined one are
+independent. Add star chords from each nonmarked assigned site to
+the mark of its region, using the combined mark for either of its two
+regions. No chord duplicates an edge of $B$, since an assigned site
+just outside the pair cannot belong to either of its regions.
+
+If the total weight were at most one, at most one gap would lack
+support. As above, take a minimum alternative on $B$ with at least
+two mixed marks. At the combined mark, restore the pair if both old
+edges are used. If an old edge and a chord are used, enter on the
+old side, traverse the pair edge if necessary, and exit through the
+correct region. This gains at least one over the corresponding edges
+of $B$. If two chords are used through the same region, bypass the
+pair entirely. If through different regions, traverse the pair edge
+between the two external routes. Neither loses length relative to
+$B$. All other lifts are unchanged. Thus the gain is at least two
+on a cycle shorter by only one. This is impossible.
+
+**Excluding equality.** Fix an integer $m\ge 3$ and suppose a family
+with all sizes at least $m$ and at least two regions has $D=2m$.
+Choose such a family with the fewest regions. Two regions are impossible,
+since the two-edge switch permits at most two internal edges of $C$
+between their assigned sites. Thus for two regions one would have
+$D\ge 4m-4>2m$.
+
+All inequalities in the proof of the weighted cut bound are equalities.
+In particular the sum of the minimizing triple weights is six and
+every region with positive total weight has size $m$. If one such
+region has every site of positive weight, remove it. The cut changes
+by $2t_i-2d_i\le 0$, contradicting the weighted bound or minimality.
+Consequently a region with positive total weight contains a site of
+weight zero. For $m>3$ this contradicts equality between the average
+of the three smallest weights and the full average. It remains to
+consider $m=3$.
+
+Let $u,v$ be sites of one minimizing triple with $w(u)>0$ and $w(v)=0$.
+Orient $C$ so the successor $x$ of $u$ is outside $S$. Write $z$ for
+the successor of $v$, which belongs to $S$. For coloring only, replace
+the edges $ux,vz$ by $uz,vx$. This gives a single cyclic order by
+reversing the segment from $x$ to $v$. No new edge is in a chosen
+triangle. Indeed $x$ is outside, and $z$ cannot be assigned to the
+region of $v$. Color this cycle and the chosen triangles by
+Fleischner–Stiebitz.
+
+Each of the three selections on the original $C$ has at most one
+adjacent pair, namely $v,z$. Thus all have total weight at least two
+and hence exactly two. The color of $u$ includes neither $v$ nor $z$.
+In its selection replace $u$ by $v$. This leaves at most one adjacent
+pair, since the successor $z$ of $v$ is absent. The weight drops below
+two, a contradiction. This proves the strict bound since every cut
+of a cycle is even.
+
 ## Cubic specialization and a dyadic restriction
 
 Let $G$ be 3-connected, cubic and non-Hamiltonian. Each component off
