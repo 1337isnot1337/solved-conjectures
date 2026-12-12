@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Weetman’s finiteness conjecture
+
+[Proves finiteness](results/weetman-locally-strongly-regular/PROOF.md) for connected locally strongly regular graphs in the remaining case of [Conjecture 1.14](https://arxiv.org/pdf/2610.36620v2#page=7). A matching between successive layers of a shortest path gives a growth bound incompatible with the adjacency norm of an infinite graph. The existence of the hypothetical local graphs is a separate question. [Sources, self-audit and checks](results/weetman-locally-strongly-regular/REVIEW.md)
+
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)

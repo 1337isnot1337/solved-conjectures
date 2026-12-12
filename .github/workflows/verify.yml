@@ -594,6 +594,8 @@ jobs:
         run: python3 results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/verify.py
       - name: Check Micheli-Papikian Drinfeld isogeny stabilization lemmas and witnesses
         run: python3 results/micheli-papikian-drinfeld-isogeny-stabilization/verify.py
+      - name: Check the algebra in Weetman's finiteness conjecture
+        run: python3 results/weetman-locally-strongly-regular/check.py
       - name: Check Shramov Kourovka 21.121(b) p-Jordan exponent proof lemmas
         run: python3 results/shramov-kourovka-21-121b-p-jordan/verify.py
       - name: Check Bogo-Li Pi_17 partial Hasse self-reciprocity and p=31327 degree drop
