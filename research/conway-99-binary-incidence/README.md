@@ -2,6 +2,8 @@
 
 [Tracking issue #1352](https://github.com/1337isnot1337/solved-conjectures/issues/1352) · [Source and scope](SOURCES.md) · [Arithmetic checks](check.py)
 
+**Four-point binary syndromes.** [The octad bound](OCTADS.md) gives at most two weight-eight supports of either binary adjacency eigencode through four fixed sites, and at most three in total.
+
 **Recognition from projections.** The [joint tests](JOINT.md) identify the 99 coordinate pairs among short integral labels. A wrong pair differs from a prescribed closed neighborhood on at least 14 of the combined binary and ternary point residues. The tests apply also when the binary kernel is zero. The existence question remains open.
 
 **Even-set size.** The [weight-60 exclusion](WEIGHT-60.md) reduces the largest possible nonzero weight to **56** by a computer-assisted argument. The [source and audit notes](SCREEN-60.md) distinguish the earlier results and the new calculation. The graph may still have no nonempty even sets.
