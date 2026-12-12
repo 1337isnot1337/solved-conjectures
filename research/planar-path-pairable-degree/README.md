@@ -16,7 +16,7 @@ sufficiently large even $`n`$.
 **Theorem.** For every even $`n\ge4`$,
 
 ```math
-2n/5-O(1)\le\Delta_{\min}^p(n)\le n/2+3.
+4n/9-O(1)\le\Delta_{\min}^p(n)\le n/2+3.
 ```
 
 For $`n\equiv4\pmod{12}`$ the construction has maximum degree $`n/2+1`$.
@@ -27,12 +27,12 @@ any fixed $`c<1/2`$, if the maximum degree is at most $`cn`$
 and $`n`$ is large enough, there are five hubs such that all
 but $`O_c(1)`$ of the other vertices have exactly two neighbours
 among them.
-The [rounded lower bound](exact-lower.md) strengthens this to
-$2\lceil n/5\rceil-1$ for all sufficiently large even $n$.
-Near the leading constant $2/5$ all nine edges of a triangular
-bipyramid have linearly many common neighbours. The two apices
-have common-neighbour counts differing by a bounded amount at
-each of the three other hubs. [Finite checks](exact-lower.py).
+The [square-metric argument](square.md) raises the lower coefficient
+from $`2/5`$ to $`4/9`$. Any sequence approaching $`4/9`$ has
+asymptotically equal numbers of positions on all nine edges of
+a triangular bipyramid. [Finite checks](square.py).
+The proof uses an integral obstruction on fourteen positions from
+the [earlier rounded bound](exact-lower.md).
 
 These bounds leave the exact value open.
 
@@ -45,9 +45,7 @@ outside its scope. [Finite checks](exact-routing.py).
 
 The [obstruction for separate cells](exact-cells.md) gives
 $4n/9-O(1)$ as a lower bound when only boundedly many vertices
-have degree above three. In fact, any sequence reaching the
-two-fifths threshold needs at least $(37/110-o(1))n$ vertices
-of degree at least four.
+have degree above three. The square argument removes that restriction.
 
 For [half-integral routing](exact-half.md), every pair may use
 two paths of weight one half, with unit edge capacities.
