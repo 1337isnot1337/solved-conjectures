@@ -2,6 +2,8 @@
 
 **12 December 2026.** The [four-cycle replacement](four/README.md) gives an unconditional gap of at least four for every integer $`k\ge4`$. The question of divergence remains open. The earlier overlap results follow below.
 
+The [replacement bound and equality case](REPLACEMENT.md) show why the four-cycle arises and which restrictions on outside contacts can permit larger gains.
+
 This is a partial result on [Erdős–Sós 544(i)](https://www.erdosproblems.com/544), tracked in [issue 1486](https://github.com/1337isnot1337/solved-conjectures/issues/1486). The limit is open. [Sources and scope](#sources-and-scope) distinguish the construction with separated neighborhoods from the overlap tests below.
 
 Write $`n=R(3,k)-1`$ for $`k\ge 3`$, and $`K=k-1`$. A triangle-free graph $`G`$ of order $`n`$ with $`\alpha(G)\le K`$ exists by definition. In fact $`\alpha(G)=K`$, since otherwise adjoining an isolated vertex gives a contradiction. If we add $`s`$ vertices in a reconstruction with no triangle and independence number at most $`K+1`$, then
