@@ -9,7 +9,7 @@ Divide out the common factor, exchange variables within pairs to remove signs an
 
 Let $`r_0`$ be the unique root greater than 3 of $`13r^3-60r^2+38r-11=0`$. It lies strictly between $`157/40`$ and 4.
 
-**Theorem.** If $`1\lt r\lt r_0`$ then the equation is uncommon over the integers. If $`r\ge16`$ then the equation is common over the integers. The latter conclusion holds for every sufficiently large $`n`$, with no divisibility condition. The case $`r=1`$ was known to be common. The [ratio-four supplement](RATIO-FOUR.md) adds a counterexample inside $`r_0\le r\lt16`$. The [integer-ratio supplement](INTEGER-RATIOS.md) handles all integer ratios in this interval, leaving only nonintegral ones.
+**Theorem.** If $`1\lt r\lt r_0`$ then the equation is uncommon over the integers. If $`r\ge16`$ then the equation is common over the integers. The latter conclusion holds for every sufficiently large $`n`$, with no divisibility condition. The case $`r=1`$ was known to be common. The [ratio-four supplement](RATIO-FOUR.md) adds a counterexample inside $`r_0\le r\lt16`$. The [integer-ratio supplement](INTEGER-RATIOS.md) handles all integer ratios in this interval. The [two-cut argument](STRIPS.md) improves the common range to $`r\ge233/40`$ for arbitrary denominators.
 
 ## 1. The quadratic variation
 
