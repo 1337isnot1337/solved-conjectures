@@ -2,7 +2,7 @@
 
 ## 12 December 2026 — Unit-distance colourings in three and four dimensions
 
-The [lower bound of ten in three-space](results/three-space-chromatic/ten.md) uses [six measurable colours on the unit sphere](results/three-space-chromatic/sphere.md) and localizes degrees of sphere maps on a totally disconnected set. A separate [reflection argument at radius √3/2](results/three-space-chromatic/four-space.md) gives a lower bound of thirteen in four-space. These are partial results with written proofs and finite checks, without independent review or Lean verification.
+The [lower bound of ten in three-space](results/three-space-chromatic/ten.md) uses [six measurable colours on the unit sphere](results/three-space-chromatic/sphere.md) and localizes degrees of sphere maps on a totally disconnected set. A [reflection argument at radius √3/2](results/three-space-chromatic/four-space.md) and [localization on the three-sphere](results/three-space-chromatic/fourteen.md) give a lower bound of fourteen in four-space. These are partial results with written proofs and finite checks, without independent review or Lean verification.
 
 ## 11 December 2026 — Exact forbidden subset sums
 
