@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Regular-simplex sphere covering conjecture
+
+For five sets covering the unit three-sphere, the [sharp minimum](results/simplex-sphere-cover/global.md) of the largest diameter is √(10/3). All optimal covers contain the ten critical simplex points in their closures, with [linear stability](results/simplex-sphere-cover/stability.md) for nearly optimal covers. A [smooth deformation](results/simplex-sphere-cover/proof.md) improves the largest diameter of the regular-simplex cells in every ambient dimension at least five. This disproves the optimality conjecture recorded by Kalai and extends the range of radii with exact chromatic number one more than the ambient dimension. A [volume bound](results/simplex-sphere-cover/deficit.md) and a [construction using antipodal pairs](results/simplex-sphere-cover/limit.md) show that the optimal relative diameter deficit times the dimension converges to a constant strictly above the simplex value of one half. These proofs have author checks only.
+
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
@@ -11,6 +15,10 @@
 ## 11 December 2026 — Binary digit changes and expansion by 3-smooth numbers
 
 Proves an elementary lower bound of order $`m^{\log_2 3}`$ and an ineffective bound of order $`m^{2-\epsilon}`$ for every fixed $\epsilon\gt0$ for the total number of binary digit changes among the first $m$ powers of three. Both bounds hold uniformly after multiplication by an odd positive integer. The density-one theorem also gives $`n^{1-o(1)}`$ changes in the digits of $c^n$ in base $b$ for multiplicatively independent $b,c\ge2$, outside a set of exponents of natural density zero. The resulting gain in prefix density still tends to zero. [Partial result on Erdős #1146](results/erdos-1146-expansion/) · [Sources and checks](results/erdos-1146-expansion/AUDIT.md)
+
+## 11 December 2026 — Bukh’s algebraically independent distance conjecture
+
+The [disproof](results/bukh-independent-distances/) applies in every dimension from two up. The worst-case exponential rate for independent forbidden distances equals the reciprocal one-distance avoidance density. The argument uses Plasma AI’s extension of OpenAI’s character rigidity theorem. A self-contained finite Fourier proof also gives unboundedness in dimension three. The new arguments have author checks only.
 
 ## 11 December 2026 — Duke–Erdős–Rödl’s strong six-cycle problem
 
