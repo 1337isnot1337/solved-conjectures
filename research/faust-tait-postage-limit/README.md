@@ -36,7 +36,9 @@ For either support the coefficient lies between $`h!`$ and $`h!/\Gamma(1+1/h)^h`
  \frac{F_h^+(N)}{hN^{1/h}}=\frac1e .
 ```
 
-The order of limits matters. We assert no uniformity in the order as a function of the range. The formulas do not assume that the two continuous optima are equal. The nonnegative case at order two is the [two-stamp result](https://github.com/1337isnot1337/solved-conjectures/tree/b5cba6bee2bb321425ab09f46f716cfcb6fe2e9e/research/rohrbach-finite-bases) and is included in the general proof for clarity.
+The inner limit fixes the order. We assert no uniformity in the order as a function of the range. The formulas do not assume that the two continuous optima are equal. The nonnegative case at order two is the [two-stamp result](https://github.com/1337isnot1337/solved-conjectures/tree/b5cba6bee2bb321425ab09f46f716cfcb6fe2e9e/research/rohrbach-finite-bases) and is included in the general proof for clarity.
+
+The [restricted version](restricted.md) covers the full interval up to the largest possible sum. There are [finite brackets](brackets.md) for the two constants above, including a finite search procedure when the allowed locations are unbounded. See [the proof audit](REVIEW.md) for attribution, related results and computational checks.
 
 ## Proof guide
 
@@ -72,4 +74,4 @@ For instance $`\gamma\lt0.6`$ gives $`e^\gamma\lt2`$, whereas $`\pi e\gt8`$. Hen
 
 ## Status
 
-Written proof by Cinna Davis with OpenAI Codex. The work is tracked in [issue 1642](https://github.com/1337isnot1337/solved-conjectures/issues/1642). No independent mathematical review or formal verification has taken place.
+Written proof developed with OpenAI Codex under the direction of Cinna Davis. The work is tracked in [issue 1642](https://github.com/1337isnot1337/solved-conjectures/issues/1642). No independent mathematical review or formal verification has taken place.
