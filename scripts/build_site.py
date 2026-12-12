@@ -117,6 +117,7 @@ PARTIAL_CATEGORIES = {
     "fishburn-polygon-rigidity": "Graph theory and discrete geometry",
     "hutchinson-richter-seymour": "Graph theory and discrete geometry",
     "grunbaum-even-double-torus": "Graph theory and discrete geometry",
+    "shallit-divisibility": "Number theory, packing and partitions",
     "wild-number-complete-graphs": "Graph theory and discrete geometry",
     "circular-index-upper-half-delta-2-mod-4": "Graph theory and discrete geometry",
     "circular-index-upper-half-delta-3-mod-4": "Graph theory and discrete geometry",
@@ -454,6 +455,7 @@ STATUS_LABEL_SLUGS = {
     "Mazák–Zrubák conjecture on complete graphs minus an edge": "circular-index-complete-minus-edge",
     "Circular chromatic index of complete graphs minus a few edges": "circular-index-complete-minus-edges",
     "Fishburn’s regular-polygon threshold": "fishburn-polygon-rigidity",
+    "Shallit’s divisibility problem for finite automata": "shallit-divisibility",
     "Dawkins–Nappo–Tong–Zimbizi wild-number conjecture for n ≥ 155": "wild-number-complete-graphs",
 }
 

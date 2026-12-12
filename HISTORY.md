@@ -4,6 +4,10 @@
 
 The [publication record for 11–12 December](docs/history-2026-12-11-12.md) links the proofs, counterexamples, source records and verification details for the new catalogue entries.
 
+## 12 December 2026 — Divisibility in automatic relations
+
+The [partial result on Shallit’s Problem 14](results/shallit-divisibility/) classifies regular divisor languages for which every automatic query admits finite-state recognition of all successful endings. It gives a [decision procedure on those families](results/shallit-divisibility/regular-divisors.md) and a [sharp obstruction](results/shallit-divisibility/residue-obstruction.md) to that procedure outside them.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
