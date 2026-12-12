@@ -847,9 +847,21 @@ python3 results/kitaev-word-representation/check_triangles.py
 python3 results/kitaev-word-representation/check_independent.py
 python3 results/kitaev-word-representation/check_last.py
 python3 results/kitaev-word-representation/check_slots.py
+python3 results/kitaev-word-representation/check_fractional.py
+python3 results/kitaev-word-representation/check_open.py
+python3 results/kitaev-word-representation/check_tree.py
+python3 results/kitaev-word-representation/check_forest.py
+python3 results/kitaev-word-representation/check_splice.py
+python3 results/kitaev-word-representation/check_components.py
 ```
 
-They check letter counts and all two-letter projections of constructed words. The general bounds and their scope depend on the written proofs.
+The [cover-graph theorem](../results/kitaev-word-representation/covers.md) has one further check. Use a Python environment with NumPy 2.2.6 and SciPy 1.15.3 to match the verification workflow.
+
+```bash
+python3 results/kitaev-word-representation/check_covers.py
+```
+
+The word checks test letter counts and all two-letter projections. The tree, forest and component checks test path costs, exchanges and the final partitions. The [proof for surplus at most two](../results/kitaev-word-representation/forest.md) and the [order](../results/kitaev-word-representation/splice.md) and [component](../results/kitaev-word-representation/components.md) criteria are written arguments. The unrestricted bound is open.
 
 ## Sums of geometric powers
 

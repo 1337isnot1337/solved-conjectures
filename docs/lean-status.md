@@ -20,7 +20,7 @@ The [rank theorem, matroid case, strong coloring extension and minimum-order bou
 
 ## Kitaev’s half-order question
 
-The [word-representation bounds](../results/kitaev-word-representation/), including the [sharp three-color theorem](../results/kitaev-word-representation/slots.md), are written partial results with finite cross-checks. No Lean formalization or independent mathematical review is claimed.
+[Three-color, triangle-free and matching bounds](../results/kitaev-word-representation/) are written partial results with finite checks. No Lean or independent review.
 
 ## Erdős’s triangle-free bipartization conjecture (three-colour, domination, independent set and Vega partial theorems)
 
