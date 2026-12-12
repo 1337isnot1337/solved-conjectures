@@ -6,6 +6,7 @@ A word represents a finite simple graph when its alphabet is the vertex set and 
 
 **Question.** For all orders $`n\ge4`$, is $`R(G)\le\lfloor n/2\rfloor`$?
 
+- [Pairing triangles](paired-triangles.md) gives $`\lfloor(21n+23)/38\rfloor`$ for $`n\ge3`$. It uses one triangle's middle vertex to shorten another triangle and includes [direct word checks](check_triangles.py).
 - [Two ways of joining triangles](rate.md) gives $`\lfloor(41n+29)/74\rfloor`$ copies for $`n\ge3`$, decreasing the linear coefficient from $`5/9`$. The [matching construction](triangles.md) and its [direct checks](check_triangles.py) handle simultaneous shortenings.
 - [Independent sets with intersecting neighborhoods](independent.md) gives $`R(G)\le |N(X)|+1+r`$ when each pair in an independent set $`X`$ has a common neighbor and the remaining vertices outside $`X\cup N(X)`$ have a tour of cost $`r`$. [Direct checks](check_independent.py) include examples with directed paths between members of $`X`$.
 - [Two shortened visits](pairs.md) gives $`\lfloor(5n-1)/9\rfloor`$ copies for $`n\ge10`$. It separates the two orders needed at a common neighbor. [Direct checks](check_pairs.py) exercise both schedules.
