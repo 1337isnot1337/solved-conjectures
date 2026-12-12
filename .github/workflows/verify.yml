@@ -88,6 +88,15 @@ jobs:
       - name: Check normal-cover trees and small rectangle partitions
         run: python3 results/gajser-mohar-polynomial-normal-cover/verify.py
 
+      - name: Check word representations by all two-letter projections
+        run: |
+          python3 results/kitaev-word-representation/check_half.py
+          python3 results/kitaev-word-representation/check_pairs.py
+          python3 results/kitaev-word-representation/check_triangles.py
+          python3 results/kitaev-word-representation/check_independent.py
+          python3 results/kitaev-word-representation/check_last.py
+          python3 results/kitaev-word-representation/check_slots.py
+
       - name: Check co-diamond path stitching and endpoint patterns
         run: python3 results/cameron-clow-co-diamond-path-perfect/verify.py
 

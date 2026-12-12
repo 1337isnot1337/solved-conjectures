@@ -103,6 +103,21 @@ Read the [cycle-factor proof](../results/bec-matched-triangle-factors/CYCLE-FACT
 
 Run `python3 -I -O -B results/erdos-36-minimum-overlap/verify.py` for the pinned prefix certificate and step-profile checks. The convergence and error estimate follow from the [written proof](../results/erdos-36-minimum-overlap/PROOF.md). [Review and data attribution](../results/erdos-36-minimum-overlap/REVIEW.md)
 
+## Kitaev’s half-order question
+
+Read the [proof guide](../results/kitaev-word-representation/), [linear estimate](../results/kitaev-word-representation/paired-triangles.md), [three-color proof](../results/kitaev-word-representation/slots.md) and [self-audit](../results/kitaev-word-representation/AUDIT.md). Run these checks from the repository root with Python 3.12 and assertions enabled.
+
+```bash
+python3 results/kitaev-word-representation/check_half.py
+python3 results/kitaev-word-representation/check_pairs.py
+python3 results/kitaev-word-representation/check_triangles.py
+python3 results/kitaev-word-representation/check_independent.py
+python3 results/kitaev-word-representation/check_last.py
+python3 results/kitaev-word-representation/check_slots.py
+```
+
+They check letter counts and all two-letter projections of constructed words. The general bounds and their scope depend on the written proofs.
+
 ## Erdős’s triangle-free bipartization conjecture (Vega partial theorem)
 
 Read the [written proof](../results/erdos-23-vega/PROOF.md) and [independent mathematical review](../results/erdos-23-vega/REVIEW.md). Run `python3 results/erdos-23-vega/verify.py` for exact scalar checks. No graph-order search or Lean formalization is used.
