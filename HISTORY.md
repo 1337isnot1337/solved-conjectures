@@ -6,7 +6,7 @@ The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md
 
 ## 12 December 2026 — A 6/11 Sidon subset for Erdős 757
 
-The [I11 transversal inequality](results/erdos-757-sidon-subsets/) raises the guaranteed Sidon subset density in a (4,5)-set from the reported $7/13$ to $6/11$. This partial theorem leaves the exact constant open. It has a written proof and finite checks, without independent review or Lean verification.
+The [I11 transversal inequality](results/erdos-757-sidon-subsets/) raises the guaranteed Sidon subset density in a (4,5)-set from the reported $7/13$ to $6/11$. The [extension](results/erdos-757-sidon-subsets/GENERAL.md) proves Ouahchi’s proposed transversal inequality without a sparsity assumption. The exact Sidon density remains open. Both written proofs use finite checks, without independent review or Lean verification.
 
 ## 11 December 2026 — Exact forbidden subset sums
 

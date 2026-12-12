@@ -6,16 +6,19 @@ The gain over [Rahim Iqbal’s reported 7/13](https://github.com/teorth/optimiza
 
 Make each three-term arithmetic progression an edge. Deleting a smallest set that meets all edges leaves a largest Sidon subset. The proof establishes [Turcotte’s I11 conjecture](https://github.com/hturcotte1/Erdos-757/blob/19e4584ad10efc9dcff1c781035a97eaeb098fc4/results/FINAL_REPORT.md) by proving $11\tau\le3n+2m$ for sparse linear triple systems avoiding the specified five-edge configuration. Here $\tau$ counts the points in a smallest transversal, $n$ counts points and $m$ counts edges. If the progression system has $c$ components containing an edge, the size guarantee improves to $(6N+4c)/11$.
 
-- [Proof of the transversal theorem and its application](PROOF.md)
+**General transversal theorem.** The [second proof](GENERAL.md) establishes [Amin Ouahchi’s proposed inequality, Section 8](https://github.com/aminouahchiao-lab/erdos-757-8-15-Proposed-Improved-Bound/blob/c820c6797cb36e4bc1f39d9a0bd1597b78195f92/paper.tex), $11\tau\le3n+2m+c$, for all finite linear triple systems avoiding the same configuration. This includes regular systems for which the sparsity assumption fails. The component term is sharp. In any connected equality case, there is a minimum transversal through any two prescribed points.
+
+- [Sparse transversal theorem and Sidon application](PROOF.md)
+- [General theorem](GENERAL.md) and [additional checks](check_general.py)
 - [Sources and prior results](SOURCES.md)
 - [Verification record](REVIEW.md) and [finite checks](check_thirty_three.py)
 - [Research discussion and parallel approaches](https://github.com/1337isnot1337/solved-conjectures/issues/1345)
 
-The written proof includes finite case checks and a self-audit. There is no Lean formalization of the improvement. It has not had independent mathematical review.
+Both proofs use finite case checks and have had author checks only. There has been no independent review. There is no Lean formalization of either result.
 
 <details>
 <summary>Citation</summary>
 
-If you use this bound, please credit its authors and cite [Cinna Davis](https://itsdavis.com/) and the [specific proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-757-sidon-subsets/PROOF.md). Cite the [original sources](SOURCES.md) for their respective results. When author context helps, link Cinna Davis’s [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337) profiles.
+If you use this bound, please credit its authors and cite [Cinna Davis](https://itsdavis.com/) and the [general](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-757-sidon-subsets/GENERAL.md) or [sparse proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-757-sidon-subsets/PROOF.md). Cite the [original sources](SOURCES.md) for their respective results. When author context helps, link Cinna Davis’s [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337) profiles.
 
 </details>

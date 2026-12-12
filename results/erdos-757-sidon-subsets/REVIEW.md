@@ -12,6 +12,15 @@
 * **Finite lists.** A slack-two piece with a marked incompatible pair need not contain a leaf. The additional list $Z$ accounts for it. The three-ten test treats multiple contacts as freely compatible with a single prescription. This follows from the nonadjacent pair test. When it overestimates free degree on a special point it keeps additional cases. The four-colour test allows all nonempty incident sets of at most three colours per vertex, including the case of five vertices with three colours each.
 * **Final count.** Removing a cubic point in the hypothetical counterexample leaves slack at most three. Connected remainders with a leaf are checked by attachment. A disconnected remainder has a terminal triple giving the obstruction to adjacent cubic points. Ouahchi’s inequality applies to this linear connected system avoiding the five triples in the proof.
 
+## General theorem
+
+The [extension](GENERAL.md) changes the domain and adds a sharp component term. It leaves the numerical conclusion for real sets unchanged. No independent review or Lean verification.
+
+* **Where sparsity is used.** The induction for degree and leaf structure can omit branches in which a new edge would only violate sparsity. The eight edges of the all-forbidden four-colour case require a separate incidence check before using the two-point separation argument. The general proof first obtains sparsity for proper subfamilies missing at least two edges of a hypothetical cubic counterexample. Only then does it use sparse I11 for the remainders after deleting a claw or covering a small set.
+* **Cuts and claw cases.** All cuts count points on the two edge supports. In a three-point cut in the cubic system, each side has local degree constant on the shared points by the degree sum. The split after claw deletion allows a single triple as one side. The check on fifteen points keeps this case and every permissible distribution of contact multiplicities. An additional direct run without quotienting the 86 labelled lists gave 44,052 extensions with transversal number six and 4,752 with five.
+* **Shortest cycle.** The two-link cuts are excluded again for each system in the deletion argument. The remaining slack does not grow. The exterior path check uses incidence graph distances, including a separate choice at length five in the hypergraph.
+* **Equality and high degree.** The final minimality argument includes failures of the two-point prescription at equality. It invokes the critical result after the cubic case has been excluded. The two-edge augmentation in the remaining degree-four split uses fewer edges than the system under consideration.
+
 ## Reproduction
 
 Run from the repository root with standard Python 3.12 or later and assertions enabled.
@@ -20,6 +29,7 @@ Run from the repository root with standard Python 3.12 or later and assertions e
 python3 results/erdos-757-sidon-subsets/check_local.py
 python3 results/erdos-757-sidon-subsets/check_leaf.py
 python3 results/erdos-757-sidon-subsets/check_thirty_three.py
+python3 results/erdos-757-sidon-subsets/check_general.py
 ```
 
 | Check | Output and role |
@@ -31,8 +41,11 @@ python3 results/erdos-757-sidon-subsets/check_thirty_three.py
 | [Two spokes and common incompatible points](check_thirty_three.py) | 68,743 choices with no additional unavailable noncubic point and 184 with one. All 59 common incompatibility cases satisfy the uniqueness and compatibility tests. |
 | [Generated pieces](check_thirty_three.py) | 16 records per 22-point family $X,Y,Z$. Only $X,Y$ are needed directly in the final extension. |
 | [Final extensions](check_thirty_three.py) | 87,140,145 ways to attach three pairs over 776 generated pieces. Of these, 88 lack a minimum transversal hitting all three pairs. All fail the structural test. |
+| [Claw attachments](check_general.py) | Two five-point supports in each of 32 connected cases, 225 two-leaf extensions examined, 1,116 extensions with a single triple covered by six points. |
+| [Triangle-free deletion](check_general.py) | Three remaining assignments have enough incidences and none satisfies the strict matching rule. |
+| [Sharpness](check_general.py) | The two order-nine examples each have 27 minimum covers. The order-thirteen example has 104. Each admits every pair. |
 
-Counts are labelled generation records, with symmetries retained as in the [proof](PROOF.md). The final program uses integer bit sets and exact minimum cover recursion. It checks a sample of witnesses before falling back on exact enumeration of the eight possible prescriptions for any remaining attachment. Sampling cannot accept an unverified attachment.
+Counts are labelled generation records, with symmetries retained as in the [proof](PROOF.md). The three-pair attachment program uses integer bit sets and exact minimum cover recursion. It checks a sample of witnesses before falling back on exact enumeration of the eight possible prescriptions for any remaining attachment. Sampling cannot accept an unverified attachment.
 
 ## Additional test
 
