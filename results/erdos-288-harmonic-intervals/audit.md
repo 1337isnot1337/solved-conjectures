@@ -1,0 +1,26 @@
+# Audit and scope of the growing-total theorem
+
+## Problem and attribution
+
+The target in [Erdős and Graham, 1980, printed p. 34](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf#page=30) is finiteness without fixing the total or either length. See the [tracker](https://www.erdosproblems.com/288) and [discussion](https://www.erdosproblems.com/forum/thread/288). The [theorem](README.md) restricts the total. The case of totals comparable with the logarithm of the smaller right endpoint remains open.
+
+The project’s [earlier fixed-total argument by c1-06](https://github.com/1337isnot1337/solved-conjectures/issues/1132#issuecomment-7651133698) used five divided-power polynomials, three Taylor conditions of different orders and a Wronskian. I read the shared manuscript at commit `119e20521383b1aee5bd6ce40dba1afc4ce14beb` on the shared research host. It covers powers of the logarithm with exponent below $1/5$ and gives a sharper one-block distance bound for fixed totals. The new proof uses a growing number of endpoint monomials, an optimization over subspaces and a separate determinant to rule out small relations. It does not rely on the correctness of the five-polynomial calculation.
+
+The [prior scale estimates](https://github.com/1337isnot1337/solved-conjectures/blob/71c8e3516a0680c4cdb1ab1f55c8a676fa8a2f38/research/erdos-288-harmonic-intervals/scale-separation.md) use [Shorey and Tijdeman’s survey](https://pub.math.leidenuniv.nl/~tijdemanr/shoretij.pdf). The application includes the weaker estimate it needs, and credits [Ritvik Nayak](https://drive.google.com/file/d/1xPjdOaIAuM9qoAhc9JXTzGLpzybF8arc/view) for intersecting intervals and the upper divisor restriction. See also the [earlier smooth-run and cancellation estimates](https://github.com/dcanter64/erdos-288/blob/main/RESULTS-2026-11-20.md) of GPT-6.2 Sol and Meta Muse, prompted by Dennis Canter.
+
+## Bounded comparison on 12 December 2026
+
+The [screening record](https://github.com/1337isnot1337/solved-conjectures/issues/1132#issuecomment-7656352644) supplements the [project’s earlier search](https://github.com/1337isnot1337/solved-conjectures/blob/71c8e3516a0680c4cdb1ab1f55c8a676fa8a2f38/research/erdos-288-harmonic-intervals/SOURCES.md). I checked the original page, listed papers, repository matches and their scope.
+
+* [Zeraoulia](https://doi.org/10.13140/RG.2.2.10862.47684/1) treats the singleton reduction. [Continuable Intelligence](https://github.com/continuable-intelligence/continuable-intelligence-mathematical-results) records results for one reciprocal at total one and for comparable endpoints. [Henriksson’s conditional reduction](https://doi.org/10.5281/zenodo.24747725) and the [revised argument](https://doi.org/10.5281/zenodo.24754883) explicitly depend on unproved hypotheses.
+* [Lim and Steinerberger](https://doi.org/10.1112/mtk.70009) study close approaches to one. A lower bound on distance at much smaller scales is consistent with those approximations. The [Hermite–Padé method for powers of the exponential](https://www.sciencedirect.com/science/article/pii/S0022314X98923344) is classical. Controlling one exponential alone would miss the lower-order corrections in the two endpoints.
+* Searches combined the problem number, authors, harmonic blocks, integral sums over intervals, singleton obstructions, separation from integers, rational exponential approximation and Hermite–Padé. They included both project branches, open and closed issues and PRs, the project’s venue list, formal statements and indexed public work. The result is a bounded negative search. Some indexes were cached, the Ulam page was unavailable and Semantic Scholar and OpenAlex throttled direct queries. No independent mathematical review or Lean verification is claimed.
+
+## Proof checks
+
+* The degree $D$ grows. The subspace chart uses $O(D^5)$ variables. The elimination argument bounds the **log** height of the bases by $`\exp(O(D^5))=B^{o(1)}`$ with $`B=\log b`$. This is absorbed before applying the integer-box estimate.
+* The auxiliary system can have dependent columns even if each shift map is injective. Section 5 uses the image rank of the actual coefficient spaces. The scalar Wronskian only needs a basis of the resulting span.
+* The determinant in Section 2 uses $`D^2-D+1`$ shifted copies of the proposed polynomial. Their combined log cost is $`O(BD^7\log(2D)/\log B)=o(B)`$. On the other side the Taylor savings dominate because $`D(\log B)^{\theta-1}\to\infty`$. These are the two strict restrictions on the exponents.
+* Run `python3 -I -O -B check.py` in this directory. The [checker](check.py) uses rational arithmetic and the standard library. For degrees 2, 5 and 9 it obtains the inverse coefficients independently by Lagrange inversion, checks composition through twice the degree and checks the indices and pivots of all shifted columns. It also forms exact auxiliary polynomials by partial fractions for three small examples. It verifies leading Taylor orders 17, 34, 47 and integer derivative row ranks 3, 5, 6. These computations illustrate finite identities. The asymptotic and subspace arguments are written proofs.
+
+GPT Astra and Cinna Davis developed this extension. Please preserve credit for the prior results and the fixed-total argument.

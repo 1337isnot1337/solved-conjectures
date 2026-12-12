@@ -1,16 +1,16 @@
 # History
 
-## 12 December 2026 — Quotient bounds for plateaued APN maps
+## 12 December 2026 — APN multiplicities
 
-[Quotient and stability estimates](results/plateaued-apn-exclude-multiplicities/QUOTIENT.md) give uniform multiplicity bounds under changes to output coordinates. Mihaila–Thornburgh 8.2 remains open.
+[Plateaued quotient bounds](results/plateaued-apn-exclude-multiplicities/QUOTIENT.md) leave Problem 8.2 open. [Dobbertin vertical counts](results/dobbertin-exclude-multiplicities/TRANSFER.md) are exact.
 
 ## 12 December 2026 — Proofs, counterexamples and partial results
 
-The [December 12 research record](docs/history-2026-12-12.md) includes the Chen diameter supplement, [two results on exponential functionals](docs/history-2026-12-12.md#exponential-functionals), the [fast Johnson–Lindenstrauss embedding](results/fast-johnson-lindenstrauss/), [hard-core occupancy](results/davies-kang-occupancy/), [triangle-free packing](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/). See also [partial results](CONTENTS.md#partial-results-on-open-problems).
+The [December 12 research record](docs/history-2026-12-12.md) includes the switching bound, the Chen diameter supplement, [two results on exponential functionals](docs/history-2026-12-12.md#exponential-functionals), the [fast Johnson–Lindenstrauss embedding](results/fast-johnson-lindenstrauss/), [hard-core occupancy](results/davies-kang-occupancy/), [triangle-free packing](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/). See [partial results](CONTENTS.md#partial-results-on-open-problems), including Erdős 312.
 
 ## 12 December 2026 — Tree chromatic Ramsey numbers
 
-The [uniform bound](results/gyarfas-tree-ramsey/) is linear in the number of edge colors and polynomial in the number of tree edges. The [question of Gyárfás, Riasanovsky and Sherman-Bennett](https://users.renyi.hu/~gyarfas/Cikkek/176_disc_10594.pdf#page=3) asks for linear dependence on both. This is an unranked partial result.
+[The two bounds](docs/history-2026-12-12.md#tree-chromatic-ramsey-numbers) leave the general question open.
 
 ## 12 December 2026 — Hankel minors of packing counts
 

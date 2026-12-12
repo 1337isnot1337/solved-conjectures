@@ -113,6 +113,7 @@ jobs:
           python3 results/gyarfas-sumner-set-defined/algebraic/check.py
           python3 results/gyarfas-sumner-set-defined/check.py
           python3 results/gyarfas-sumner-set-defined/shift/check.py
+          python3 results/gyarfas-sumner-set-defined/hasse/check.py
       - name: Check proper conflict-free coloring and singleton estimates
         run: |
           python3 -I -B results/proper-conflict-free-coloring/check.py
@@ -192,6 +193,12 @@ jobs:
           python3 results/unavoidable-hypergraphs/seven_finish.py cvc5
           python3 results/unavoidable-hypergraphs/eight_pair.py z3
           python3 results/unavoidable-hypergraphs/eight_pair.py cvc5
+      - name: Check generalized star bounds and ordering lemmas
+        run: |
+          python3 results/generalized-stars/examples.py
+          python3 results/generalized-stars/large_check.py
+          python3 results/generalized-stars/order.py z3
+          python3 results/generalized-stars/order.py cvc5
       - name: Check the cut bounds for Erdos problem 23
         run: |
           python3 results/erdos-23-vega/check_three_colours.py
@@ -262,6 +269,8 @@ jobs:
         run: |
           python3 results/erdos-1095-uniform-lcm/witnesses.py
           python3 results/erdos-1095-uniform-lcm/bridge.py
+      - name: Check harmonic interval expansions and auxiliary polynomials
+        run: python3 -I -O -B results/erdos-288-harmonic-intervals/check.py
       - name: Check translation paths for Erdos problem 124
         run: python3 results/erdos-124-powers/check_paths.py
       - name: Check the restricted-gap counterexample and exact orders
@@ -460,8 +469,10 @@ jobs:
           printf '%s  %s\n' 478d4a2390b93abf7832a289d46f991c7cb1afb56c64139809a8734f33dc16bb "$RUNNER_TEMP/erdos1011-23.g6" | sha256sum -c -
           c++ -O3 -std=c++20 -Wall -Wextra -Wpedantic deletions.cpp -o "$RUNNER_TEMP/erdos1011-deletions"
           "$RUNNER_TEMP/erdos1011-deletions" "$RUNNER_TEMP/erdos1011-23.g6" exceptions23.txt
-      - name: Check tree chromatic Ramsey charge transfers and conditioning bounds
-        run: python3 results/gyarfas-tree-ramsey/check_linear.py
+      - name: Check tree chromatic Ramsey estimates
+        run: |
+          python3 results/gyarfas-tree-ramsey/check_linear.py
+          python3 results/gyarfas-tree-ramsey/check_height.py
       - name: Check the triangle-free occupancy score and conditional star laws
         run: |
           python3 results/buys-van-den-heuvel-kang-occupancy/verify.py
@@ -620,6 +631,8 @@ jobs:
           python3 results/erdos-611-clique-transversals/check_linear_transversals.py
       - name: Check the inverse APN distance certificates
         run: python3 -I -B results/apn-inverse-distance/check.py
+      - name: Verify the three-label cube certificates
+        run: python3 -I -O -B results/erdos-86-ternary/check.py
       - name: Replay the Sidon, pattern-packing and affine four-cycle checks
         run: |
           python3 results/byrne-tait-odd-sidon/verify.py
@@ -645,7 +658,10 @@ jobs:
       - name: Check the Erdős–Sárközy squarefree sumset calculations
         run: python3 -I -O -B results/erdos-1109-squarefree-sumsets/check_slicing.py
       - name: Check reciprocal subsums and prime activation
-        run: python3 -I -O -B results/erdos-312-unit-fractions/verify.py
+        run: |
+          python3 -I -O -B results/erdos-312-unit-fractions/verify.py
+          python3 -I -B results/erdos-312-unit-fractions/check_heavy.py
+          python3 -I -B results/erdos-312-unit-fractions/check_curve_sieve.py
       - name: Check unit-fraction maxima, tree sums and three-summand estimates
         run: |
           python3 results/erdos-301-density/check_density.py
@@ -690,6 +706,15 @@ jobs:
           python3 results/conway-99-transport/binary-incidence/check.py
       - name: Check the minimum-overlap window and prefix estimates
         run: python3 -I -O -B results/erdos-36-minimum-overlap/verify.py
+      - name: Check the finite cases for the Sidon subset bound in Erdos problem 757
+        run: |
+          python3 results/erdos-757-sidon-subsets/check_local.py
+          python3 results/erdos-757-sidon-subsets/check_leaf.py
+          python3 results/erdos-757-sidon-subsets/check_thirty_three.py
+          python3 results/erdos-757-sidon-subsets/check_general.py
+          python3 results/erdos-757-sidon-subsets/check_prescriptions.py
+          python3 results/erdos-757-sidon-subsets/check_forty_two.py
+          python3 results/erdos-757-sidon-subsets/check_transfer.py
       - name: Verify the planar path-pairability bounds and half-integral routing
         run: |
           python3 -I -B results/planar-path-pairable-degree/verify.py
@@ -708,6 +733,7 @@ jobs:
           python3 -I -B results/erdos-349-geometric-completeness/check-single-ray.py
           python3 -I -B results/komornik-upper-gaps/check-squares.py
           python3 -I -B results/komornik-upper-gaps/check-sparse.py
+          python3 -I -B results/komornik-upper-gaps/check-universal.py
       - name: Check local search for partial independent transversals
         run: python3 -I -B results/strong-colorability/check.py
       - name: Check the rank-two Gyires estimates
@@ -778,6 +804,8 @@ jobs:
         run: |
           python3 -I -B results/dobbertin-exclude-multiplicities/check-power.py
           python3 -I -B results/dobbertin-exclude-multiplicities/check.py
+          python3 -I -B results/dobbertin-exclude-multiplicities/check-axis.py
+          python3 -I -B results/dobbertin-exclude-multiplicities/moment_check.py
       - name: Check the inverse APN switching spaces
         run: python3 -I -B results/inverse-apn-switching/check.py
       - name: Check the ball comparison for Chen's diameter conjecture
@@ -966,6 +994,8 @@ jobs:
           python3 docs/research-results/tuite-thomas-chandran-circulants/check.py
       - name: Check the Lángi–Wang disk-window construction
         run: python3 results/langi-wang-convex-tiling/check_sectors.py
+      - name: Check the cosimple zonotope grid and short relations
+        run: python3 -I -O -B results/cosimple-zonotope-containment/check.py
       - name: Check dual type-A Gaussian cold spots
         run: python3 docs/research-results/dual-a-universal-cold-spots/verify.py
       - name: Check high-rank root type-A examples
