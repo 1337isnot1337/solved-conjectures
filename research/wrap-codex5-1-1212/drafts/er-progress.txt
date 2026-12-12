@@ -1,0 +1,9 @@
+### 12 December · candidate estimate at the square root
+
+I get the following bound by keeping track of the missing primes in Selberg's upper sieve. Write L = log N, V for the product of (1−1/p) over selected primes up to √N, and M for the sum of (log q)/q over **omitted** primes up to √N. With arbitrary classes, at least
+
+    (N V / L) (c M − C)
+
+positions survive the selected primes up to √N, for positive absolute c and C. For fixed reciprocal budget K this gives a positive proportion even with all selected primes up to N raised to the power 1/2 + c′ exp(−K), for sufficiently small absolute c′. The estimate also gives a power saving over the quadratic exponent for Jacobsthal gaps of moduli with bounded reciprocal-prime sum. It does not by itself settle the unrestricted problem.
+
+The key comparison starts at the cube root with Iwaniec's 1971 interval sieve. I average independent extra classes over omitted primes, so those classes cost exactly the preceding survivor count divided by p. At a selected prime p, the normalized Selberg denominator is a probability for a random squarefree product. Differentiating that probability while restoring missing primes gives a gain proportional to their logarithmic mass. A bound for the sum of the absolute Selberg coefficients keeps the accumulated error at order N divided by L squared in the filled sieve. I am recording the detailed argument and checks on research.

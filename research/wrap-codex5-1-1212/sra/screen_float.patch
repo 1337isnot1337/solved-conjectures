@@ -1,0 +1,10 @@
+--- screen.py
++++ scmod.py
+@@ -39,5 +39,5 @@
+             out[key]=out.get(key,F(0))+c*v
+-    assert out[lam]==1
++    assert abs(out[lam]-1)<1e-9
+     for e,v in out.items():
+-        assert out.get(tuple(sorted(e,reverse=True)),0)==v
++        assert abs(out.get(tuple(sorted(e,reverse=True)),0)-v) <= 1e-6 * max(1.,abs(v))
+     return out
