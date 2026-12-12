@@ -14,6 +14,17 @@ For every fixed integer $`r\ge2`$ and fixed $`\epsilon>0`$, in the range $`n^{r-
 ```
 More explicitly the two-sided estimate holds for $`c_0 n^{r-1}\le e\le C_0 n^{r-\epsilon}`$ with fixed positive $`c_0,C_0`$, with constants allowed to depend on these and on $`r,\epsilon`$. This settles the stated conjecture. The other ranges of the more general Question 6.1, exact values and leading constants are outside this claim.
 
+## The first growing interval and uniformity five
+
+For every fixed $`r\ge5`$ with $`k=\lfloor r/2\rfloor`$ the [first interval](first.md) satisfies
+```math
+ \mathrm{un}_r(n,e)\asymp_r\max\{1,(e/n^k)^{1/(r-k)}\}
+ \qquad (1\le e\le n^{k+1}).
+```
+The obstruction in even uniformities uses two independent polynomial systems. The known four-uniform answer has a different form. The lower bound uses Bradač, Bucić and Sudakov's sunflower theorem.
+
+The [five-uniform theorem](five.md) gives the order for **all edge counts** in uniformity five. In the interval from $`n^3`$ to $`n^4`$ the transitions occur at $`n^{7/2}`$ and $`n^{11/3}`$. Between them the order is $`e/n^3`$. See the [finite checks](first_check.py) of the two polynomial blocks and the five-position tree.
+
 ## Results below the dense range
 
 For all fixed $`r\ge16`$ we determine the order over the [entire adjacent interval](interval.md). Set $`K_j=(e/n^j)^{1/(r-j)}`$. Then
