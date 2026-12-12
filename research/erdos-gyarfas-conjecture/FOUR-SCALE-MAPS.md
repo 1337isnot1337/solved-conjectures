@@ -13,6 +13,9 @@ cycle one longer than a dyadic length. A turn is a pair of distinct
 edges incident at a vertex. Contracting a matching means identifying
 the ends of each selected edge and discarding the resulting loops.
 
+See also [a different family](STAR-WITNESS-MAPS.md) which passes
+the single-star test but fails on a four-edge cut.
+
 ## Theorem
 
 Let $`S=2^m`$ with $m$ odd and at least seven. There are arbitrarily

@@ -353,3 +353,44 @@ incident edges. The first result uses finiteness and the three lengths
   returned results at size 20. One GitHub code query and OpenAlex were
   rate-limited. First-page and metadata searches do not settle priority,
   and no unindexed, withdrawn or private coverage is claimed.
+
+## 12 December 2026, 22:42–23:11 UTC · finite stars and ear constructions
+
+[Star witness maps](STAR-WITNESS-MAPS.md) use the simple-cycle and
+large-displacement method of [Four-scale maps](FOUR-SCALE-MAPS.md).
+There is a different map here. Maximal connected collections of the
+smaller faces are stars with all but one leaf selectable for a clean
+shift-two cycle. The covering references in the earlier short-witness screen
+and [Hatcher, Algebraic Topology, §1.2](https://pi.math.cornell.edu/~hatcher/AT/ATch1.pdf)
+supply background for the standard surface facts. The local gluing,
+cycle classification and separate contraction tests are given here.
+
+- [Jig 399 S19 v2](https://jig.so/p/399?s=19) and
+  [eg15](https://github.com/1337isnot1337/solved-conjectures/blob/5e8a57d74bd8e6ede4597f4b3870627b68003e7e/research/erdos-gyarfas-conjecture/THREE-NEIGHBOR-REPAIR.md)
+  motivate the shift-two and paired tests. In particular, eg15's
+  adjacent cubic comparison allows deleting the central edge before
+  identifying its two pairs of outside neighbors. In the four-edge
+  failure the central edge can even be retained. The test already
+  follows from minimum order in the absence of small local collisions.
+- [EvanDashRust, 12 December index](https://github.com/EvanDashRust/Conjecture-Killers/blob/1cd5d0b229061b85ce11fa692c378a93ca324229/Research/Erdos64/ASTRA_6_3_RESTART.md),
+  [paths outside an edge](https://github.com/EvanDashRust/Conjecture-Killers/blob/1cd5d0b229061b85ce11fa692c378a93ca324229/Research/Erdos64/work/astra63/clean_cubic_turns.md)
+  and [geodesic comparisons](https://github.com/EvanDashRust/Conjecture-Killers/blob/1cd5d0b229061b85ce11fa692c378a93ca324229/Research/Erdos64/work/astra63/geodesic_signatures.md)
+  concern physical terminal path ranges and restrictions from
+  simultaneous contractions. They include comparisons in a minimum
+  allowing one bivalent vertex. Our finite examples test the length
+  cutoff in ordinary cubic graphs. They have actual dyadic cycles.
+- Also checked [Blair's odd-witness port comparison](https://github.com/derekblair/math-proofs/blob/07cd3e281292b9e13387a5982d4298a4bdfb8d5c/research/erdos-gyarfas-port-odd-witness/PROOF.md)
+  and the metadata for [Peiwei Wu's order and circumference work](https://doi.org/10.5281/zenodo.25121782).
+  Their specific hypotheses involve terminals or low order. The
+  present construction does not assume a prescribed separator.
+- Follow-up queries used [GitHub code](https://github.com/search?q=%22dyadic%22+%22ear%22+%22cyclic+connectivity%22&type=code),
+  [issues and PRs](https://github.com/search?q=%22power-of-two%22+%22cubic%22+%22triangulation%22+%22girth%22&type=issues),
+  [Hexagon](https://hexagonmath.org/api/v1/works?q=Erd%C5%91s%E2%80%93Gy%C3%A1rf%C3%A1s%20contractions),
+  [Zenodo](https://zenodo.org/api/records?size=20&q=%22power-of-two%20cycles%22%20AND%20%22contraction%22),
+  [DataCite](https://api.datacite.org/dois?query=%22Erd%C5%91s%E2%80%93Gy%C3%A1rf%C3%A1s%22%20AND%20%22surface%22)
+  and [OpenAIRE](https://api.openaire.eu/search/publications?keywords=power%20two%20cycles%20star%20contraction&format=json&size=50).
+  Variants included face lengths, triangulation, regular map,
+  contractions, shift, ear, one-ended, infinite cubic, 17-cycle and odd
+  witnesses. Only public results returned on the first pages were
+  screened. Some code searches were rate-limited. None of this
+  establishes publication priority.
