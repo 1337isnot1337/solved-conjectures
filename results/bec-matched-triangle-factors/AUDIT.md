@@ -44,3 +44,5 @@ For the [marked-pair booking theorem](PREBOOKED-MARKED-PAIRS.md), the direct wri
 The [multiple-marks proof](PREBOOKED-MULTIPLE-MARKS.md) was directly checked for the vertex-exclusion and filler-capacity counts, exact independence of each booked red set, and the example with both complementary stars in the same booked clique. No independent review.
 
 The [full-capacity proof](PREBOOKED-FULL-CAPACITY-MARKS.md) was directly checked for the separation of candidate and filler classes, one lost filler per marked preimage, and the equality example with linearly many marked slots in a near-full clique. No independent review.
+
+For the [connected-clique proof](PREBOOKED-CONNECTED-CLIQUES.md), the direct audit checked the extra candidate and filler exclusions, all booked-region edge types, and the connected exact-threshold example. No independent review.
