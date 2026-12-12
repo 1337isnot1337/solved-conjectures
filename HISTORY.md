@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
+
+The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
+
 ## 12 December 2026 — Dobbertin graph triple counts
 
 [The two proofs](results/dobbertin-exclude-multiplicities/) answer the Dobbertin alternative of Mihaila and Thornburgh’s Open Problem 8.1. Every point outside the graph is a sum of three distinct graph points. The minimum number of unordered representations has leading term one sixth of the field size. The [source and verification record](results/dobbertin-exclude-multiplicities/AUDIT.md) credits earlier finite counts and the Walsh spectrum theorem. Written result with author checks only.
