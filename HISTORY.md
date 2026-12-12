@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Ruzsa’s question on progressions in uniform sets
+
+The [coloring theorem](results/ruzsa-uniform-progressions/coloring.md) proves the symmetric progression conjectures of Deng, Tidor and Zhao and gives a subpolynomial upper bound for Erdős 160. The [density construction](results/ruzsa-uniform-progressions/density.md) answers Ruzsa’s every-power question affirmatively and Green’s Problem 13 negatively. The [earlier sixth-power proof](results/ruzsa-uniform-progressions/proof.md) is preserved with the stronger result. The [author audit](results/ruzsa-uniform-progressions/audit.md) includes finite checks. No independent review or Lean verification.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
