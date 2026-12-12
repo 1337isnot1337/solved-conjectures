@@ -159,6 +159,23 @@ The local terms cancel because neighbour sums are exact. There are 99 vertices a
 
 There are 33 parameter cases. Twelve leave no type. The other 21 have integer certificates, with smallest positive difference 87,907. The search used linear programming and rounding. The displayed inequality with integer weights is what the checker verifies.
 
+### Which of the 52 path types survive this test?
+
+Return to a graph under $n=e=0$, now allowing $X$ in the wings. On the $C$ side, every [path](../SHORT.md#three-forced-paths-and-a-limit-of-the-incidence-test) uses four sites of $S$. A point of $Z_+$ misses $p$ because it is outside $G$, and misses $R$ since it is not a triple. The number of shared path sites, counted over the three unordered pairs of paths, is exactly $`\lvert S\cap X_+\rvert`$. Indeed the membership count of an $S$ site in the paths is $1+t$ there. No site is used three times. Apply the same observation on the $R$ side with $U,X_-$.
+
+Use one-based lines of [the orbit file](../incidence.txt), after the [original orbit check](../check_short.py). Among the first sixteen mask bits, bit zero represents $p$ and bits thirteen through fifteen represent $R$. Keeping path masks all disjoint from `0xe001` and summing the population counts of the three pairwise bitwise intersections gives the following complete table.
+
+| Number of shared sites | Orbit lines |
+| --- | --- |
+| 0 | 30 |
+| 1 | 19 |
+| 2 | 2, 3, 16, 17, 18 |
+| 3 | 1, 14, 15 |
+
+Thus, up to switching sides, the pair of orbit lines must be **19 with 19, or 19 with 30**. This is a restriction on the three path masks in each marking and is independent of all 75 appended columns in a file record. It makes no assertion about these orbits when there is a triple or an edge between doubles.
+
+There is an additional restriction on the two signed sites of a nonempty wing colour class in $X$. They lie in the same fibre. For example each $Z_+$ site sees two members of the fibre at $a$, both in $S$. This gives six incidences on six sites of $S$ in that fibre, so $t$ sums to zero there. The pair must stay together since it is the only signed pair on $S$. Hence its two sites already share their fibre root and their cycle colour, leaving no other common neighbour. The same applies on $U$.
+
 ## Scope
 
 By the [87-row extension result](https://github.com/1337isnot1337/solved-conjectures/blob/d08512814cabf2e63938d606400a8744286486e7/research/conway-99-rooted/fiber-matchings/BRIDGE.md), the [marked completion test](ROWS.md#what-to-impose-on-the-rows) can use 87 in place of 89 compatible full rows. The new equations and, when applicable, the forced wing contacts are necessary in any resulting graph. They do not supply those rows. The case $n=e=0$ with contacts in the wings remains open, as do other double-contact patterns and the $196/9$ minimum. These are author checks only. See the [source comparison](SOURCES.md#the-cubic-support). No independent mathematical review or Lean verification is claimed.
