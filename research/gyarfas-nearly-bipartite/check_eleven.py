@@ -3,6 +3,9 @@
 from itertools import combinations, product
 
 
+if not __debug__:
+    raise RuntimeError("Enable Python assertions")
+
 PORTS = "abcdefghijk"
 FIRST = ("aj", "be", "cd", "fi", "gh")
 SECOND = ("ab", "ef", "hj")
