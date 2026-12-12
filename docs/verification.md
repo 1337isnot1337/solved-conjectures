@@ -76,6 +76,10 @@ Run `python3 results/erdos-917-critical-graphs/verify.py` for the explicit color
 
 Run `python3 results/erdos-361/check.py` from the repository root. It tests the residue classification for prime powers through eleven and enumerates five small subset-sum examples. The [written proof](../results/erdos-361/PROOF.md) establishes the eventual claim. [Source audit and limits](../results/erdos-361/REVIEW.md)
 
+## Tengely–Ulas–Zygadło’s fixed-term multiplicity conjecture
+
+Run `python3 results/tengely-ulas-zygadlo/check.py` from the repository root. It checks the six small term counts and classifies the possible omissions directly through 320 summands. The [written argument](../results/tengely-ulas-zygadlo/PROOF.md) proves unbounded multiplicity in every arithmetic progression of term counts. The [source and audit](../results/tengely-ulas-zygadlo/REVIEW.md) distinguish the other questions about the equation.
+
 ## Erdős–Selfridge least-common-multiple exceptions
 
 Run both commands from the repository root with Python 3.12 or later.

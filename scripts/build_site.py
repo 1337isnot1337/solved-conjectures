@@ -139,6 +139,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős’s nine-color critical graph conjecture": "erdos-917-critical-graphs",
     "Duke–Erdős–Rödl’s strong six-cycle problem": "erdos-584-strong-c6",
     "Matijasevick’s odd-target conjecture": "erdos-361",
+    "Tengely–Ulas–Zygadło’s fixed-term multiplicity conjecture": "tengely-ulas-zygadlo",
     "Erdős–Selfridge least-common-multiple exceptions": "erdos-1095-uniform-lcm",
     "Zhang’s uncountable triple rainbow problem": "zhang-uncountable-triple-rainbow",
     "Heinig’s Andrásfai bipartification conjecture": "heinig-andrasfai-bipartification",
