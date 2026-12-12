@@ -337,6 +337,8 @@ jobs:
           /tmp/ordinary-darcais-check
       - name: Check Pantone–Bóna third-largest-terminal enumeration
         run: python3 results/pantone-bona-third-largest-terminal/verify.py
+      - name: Check tableau major indices and short hooks
+        run: python3 results/bks-tableau-log-concavity/check_shapes.py
       - name: Check Pantone–Bóna second-smallest-terminal enumeration
         run: python3 results/pantone-bona-second-smallest-terminal/verify.py
       - name: Check Pantone–Bóna rank-marker gap counts
