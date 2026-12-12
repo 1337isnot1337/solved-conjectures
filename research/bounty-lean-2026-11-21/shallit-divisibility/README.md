@@ -158,6 +158,8 @@ The independent [decision-procedure investigation](decision-approach.md) and [ar
 
 ## Decision algorithms for structured divisors
 
+The [regular-divisor classification](regular-divisors.md) gives an effective test for exactly which regular divisor languages admit finite automata for **all possible successful endings** under every automatic input relation. In this class every ending has a witness of linear length. Outside it, the [obstruction](residue-obstruction.md) produces a query for which every correct regular sublanguage misses a fraction tending to one along a progression of lengths. The unrestricted existence question remains open. [Sources and checks](source-and-checks.md)
+
 The [branching-prefix argument](branching-prefix.md) decides witnesses visiting a branching component before the divisor starts for coprime divisors in any base and for all divisors in prime-power bases. The [residue length bound](residue-length.md) shortens arbitrary regular representatives in terms of the multiplicative order. Together with block arithmetic this yields an [effective ultimate-periodicity theorem](cyclotomic-divisors.md) when the divisor is a fixed product of distinct cyclotomic polynomials evaluated at a power of the base. In particular, using divisors of the form $`k^m-1`$ cannot yield an undecidability reduction, even if the two tracks have arbitrary regular correlations.
 
 The [repeated-factor proof](repeated-factors.md) extends the decision procedure to products with arbitrary fixed multiplicities. In particular it handles squared repunit-type divisors even when the shortest genuine witness has exponentially many digits.
