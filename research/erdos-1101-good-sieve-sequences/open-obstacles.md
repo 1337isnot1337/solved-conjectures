@@ -1,0 +1,11 @@
+# Scope and remaining obstacles for the sieve construction
+
+**Research draft, 12 December 2026.** [Problem 1101](https://www.erdosproblems.com/1101), [issue 1149](https://github.com/1337isnot1337/solved-conjectures/issues/1149). The general question about polynomially bounded good sequences remains open. These are notes on unsuccessful extensions of the [permutation argument](PERMUTATIONS.md) and the [block criterion](BLOCKS.md).
+
+* **Arbitrary deterministic lists.** The finite proof samples a list of length $m$ from a pool of size $`m^{C-\beta+o(1)}`$. Its character moment at one fixed modulus pays a factor $m^{(1+\beta+o(1))f}$ from the maximum number of ordered factorizations. If the pool consists of only the given $m$ terms at scale $m^C$, substitution of $\beta=C-1$ gives no positive saving in (8). Sampling sublists alone does not put this case inside the theorem.
+* **Searching by differences of assignments.** Two offset assignments with nearby normalized representatives would yield a small difference. Their coordinatewise differences need to cover almost all the required offsets to force a long gap. Agreement on a prescribed set of coordinates forces zero differences there. A small separation on the circle alone gives no bound of the needed strength on this loss.
+* **Near-linear growth.** When the growth exponent tends to one, extracting a shorter random list at scale $m^C$ with fixed $C>1$ does not suffice. The proof saves only $\min(1,C-1)/192$ in the exponent of the period. The resulting exponent is still above one. Comparing it with prefixes of nearly linear growth therefore yields no contradiction to goodness.
+* **Prime powers.** Sampling primes near the square of the index differs from squaring the primes. For example the moment bound counts products of the underlying prime samples against a modulus of the same scale. Replacing that modulus by its square changes the estimate. No conclusion about improved squarefree gaps follows.
+* The deterministic inverse condition in Theorem 3 allows its frequency to depend on the segment. Proving that these concentrations cannot persist across all the indicated replacements remains a possible route. No such argument is claimed.
+
+Cinna Davis with OpenAI Codex. Author checks only. No independent review or Lean verification.

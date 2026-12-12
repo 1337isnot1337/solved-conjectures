@@ -34,6 +34,12 @@ The term $`1/y`$ in (6) is potentially large. Rounding $r$ up and taking $`y=(d+
 
 In applying [the earlier result](PROOF.md), its illustrative growth exponent $`91/\epsilon`$ is for $`0\lt\epsilon\le1`$. Larger tolerances may use the same construction as at tolerance one. The numerical routine in the earlier research directory truncates an infinite sum and has no role in the argument here.
 
+## General dyadic counts
+
+The [dichotomy](BLOCKS.md) drops regularity and monotonicity assumptions on the exponent in the earlier construction. The positive case is a direct product count for feasible sets of hitting primes, using the block index lower bounds on their ordered values. This reuses the certificate mechanism of Peter Li. One must discard infeasible sets **before** applying the lower bound on their product. In the negative case, a large block among the last half of the indices need not contain a constant fraction of them. When the exponents oscillate, choosing a first downward crossing ensures that the initial low-growth segment has length at most a fixed power of the crossing index strictly below one. This controls the shorter prefix as well. The random sampling happens only after the block has been selected using its prescribed count.
+
+I also checked the newly listed [Conjectures.io results catalogue](https://conjectures.io/results) on 12 December 2026. The published records included Erdős 624 but no match for Problem 1101, its title or this sieve question. Absence from a registry is only one part of the source comparison.
+
 ## Reproduction
 
 Run `python3 -I -B research/erdos-1101-good-sieve-sequences/check_permutations.py` from the repository root with assertions enabled. The tests use exact integers. They check 960 permuted covers, 3,840 identities for deletion and frequency changes, 1,014 intervals including cyclic cuts, 1,238 nonsingleton lines, 41 pairs of fixed-modulus character moments and 45 fourth-power tests of (7). For the primes $`11,13,17,19,23`$ with prefix modulus six and the first five prefix survivors, the least $z$ is 14,309 out of modulus 1,062,347. This is a small illustration of the effect of optimizing over the permutation. The asymptotic bounds use the proof.
