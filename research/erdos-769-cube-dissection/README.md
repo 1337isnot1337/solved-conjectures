@@ -8,6 +8,10 @@ The conjecture remains open in the sources examined. The [residue theorem](resid
 
 The [two-way construction](two-way-cutoff.md) gives $c(d)\lt (39/40)d^{d+1}$ whenever $d+1$ is prime. An odd divisor of $d$ lets small cubes choose among corner boxes according to a residue modulo three. A different pair of constructions covers powers of two. This improves the upper estimate and leaves the proposed lower bound open. [Scope and audit](two-way-audit.md) · [Arithmetic and geometric checks](check_two_way.py)
 
+## A sharp obstruction using planar sections
+
+In any finite cubical tiling of an integer-sided box with at least one noninteger side among the cubes, the sum of the distances of the tile sizes to the nearest integer, raised individually to the power $d/2$, is at least $2^{d/2}$. The [proof](nearest-integer.md) uses two periodic cuts and a projection inequality. In particular on a board whose side is divisible by $p$, two opposite nonzero residues together require at least $(2p)^{d/2}$ nonzero-residue tiles if any occur. [Finite checks](check_nearest_integer.py)
+
 ## Source and prior-resolution audit, 1 December 2026
 
 - The live entry and its sole forum comment record Hudelson's bounds and the refinements of Connor and Marmorino. The latter bound in the prime case is $1.8n^{n+1}$. I used the original paper to distinguish Erdős's prime-condition statement from the all-dimensions asymptotic lower bound on the problem page. [Discussion](https://www.erdosproblems.com/forum/thread/769) · [Hudelson](https://doi.org/10.1006/jcta.1997.2837) · [Connor–Marmorino](https://doi.org/10.1007/s00022-018-0424-4)
