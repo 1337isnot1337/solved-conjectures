@@ -6,6 +6,10 @@ For [Erdős 124](results/erdos-124-powers/), the proposed hypotheses imply unifo
 
 The same prefix lemma gives a [quadratic growth criterion](results/erdos-124-powers/quadratic-growth.md) for Erdős’s 1989 question about the density of subset sums. A [product estimate](results/erdos-124-powers/product.md) admits a logarithmic relaxation under bounded overshoot. Both statements are partial results on that question.
 
+## 11–12 December 2026 — Catalogue additions
+
+The [publication record for 11–12 December](docs/history-2026-12-11-12.md) links the proofs, counterexamples, source records and verification details for the new catalogue entries.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
