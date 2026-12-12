@@ -2,7 +2,7 @@
 
 Research on [#1580](https://github.com/1337isnot1337/solved-conjectures/issues/1580), 11 December 2026. This is a **restricted nonexistence proof**. Both unrestricted questions remain open here. No independent review or formal verification has been performed.
 
-[A second theorem](other-coordinate.md) allows reversals in the other coordinate, with an individual length condition on the V runs. Its proof follows a forced row back through successive turns.
+[A second theorem](other-coordinate.md) allows reversals in the other coordinate. Thus a single separating arc would have to reverse in both coordinates. Its proof follows a forced row back through successive turns.
 
 ## The question
 
