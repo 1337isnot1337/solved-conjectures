@@ -25,3 +25,7 @@ The finite Hall condition alone gives no uniform fractional bound. Dvořák, Oss
 The source check used the original paper, the subsequent discussion, Lambie-Hanson's theorem and its cardinality qualification, and searches for uncountable chromatic number with weighted independence, Hall ratios, fractional coloring and order-type graphs. Lambie-Hanson's general ZFC theorem allows more than $\aleph_1$ vertices, while the strengthened cardinal conclusion in that work uses a set-theoretic hypothesis. [Lambie-Hanson](https://arxiv.org/abs/1902.08177).
 
 [All full finite order and equality patterns on the first uncountable ordinal](order-types.md) and [finite separation of vector chromatic number from Hall ratio](vector-hall.md) give two further restrictions on this approach.
+
+## Linear independence at the continuum
+
+A [tree construction](continuum-tree.md) has order the continuum, chromatic number $\aleph_1$ and finite Hall ratio at most three. It gives the requested order under the continuum hypothesis. The unconditional question at order $\aleph_1$ remains unresolved here. A separate [ordered-weight argument](ordered-weights.md) gives a necessary condition on an uncountably chromatic induced subgraph of any example.
