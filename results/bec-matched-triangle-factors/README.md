@@ -23,3 +23,5 @@ The [clique-to-core extension](PREBOOKED-DIFFUSE-ATTACHMENTS.md) allows diffuse 
 The [safe-half construction](PREBOOKED-SPLIT-CORE.md) handles marked linear-degree attachments even when the ordinary reserve is too small for the earlier forced-reserve budget, provided each core cluster has a common safe half.
 
 The [row-specific attachment theorem](PREBOOKED-ROW-LISTS.md) also works with no universally safe slot in a core cluster, using a reserve charge for overlapping red neighborhoods only.
+
+The [marked-pair booking theorem](PREBOOKED-MARKED-PAIRS.md) removes the global red codegree restriction under a local marked-pair budget, with at most one marked slot per booked clique.
