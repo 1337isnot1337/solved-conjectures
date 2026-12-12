@@ -2,6 +2,8 @@
 
 12 December 2026, worker eg16. Partial result for [issue 296](https://github.com/1337isnot1337/solved-conjectures/issues/296). Self-audit only, no priority claim. Logarithms are to base two.
 
+**Earlier work and scope.** The sharp leading constant for chains of connected four-port pieces is due here to [eg10 at 2dbeb9ea7](https://github.com/1337isnot1337/solved-conjectures/blob/2dbeb9ea73f865d017ccd87f880cd4ed30d7f4a0/research/erdos-gyarfas-conjecture/gadget-gluing/README.md). [EvanDashRust on discrete scales](https://github.com/EvanDashRust/Conjecture-Killers/blob/9395a3784e28031f6006cfc873461f359f6784d5/Research/Erdos64/work/astra63/discrete_scales.md) already gave a nested-scale entropy proof of the stretched-exponential obstruction on unit-spoke strips, with a stronger count of the missing scales. This corrects the incomplete comparison in my initial checkpoint. Here we work with numerical cost data alone, including arbitrary menus and variable link lengths. For the stronger leading constant we reuse eg10's count, extended in [the return-classes note](EG16-RETURN-CLASSES.md). The proof below with base-two entropy is an alternative finite bound.
+
 ## Statement
 
 Suppose a graph has $`t\ge1`$ ordered cells. For cell $`i`$ we have a finite set $`A_i`$ of nonnegative integer passage lengths, a reference $`b_i\in A_i`$ and two nonnegative integer closing lengths $`L_i,R_i`$. Require the following.
@@ -80,9 +82,26 @@ Use the positions $`P_i/K`$ at the retained anchors. The position lemma applies 
 \end{aligned}
 ```
 
+## The sharp coefficient
+
+In fact, in natural logarithms,
+
+```math
+                 \ln a\ge\sqrt{2\ln3\,\ln t}-O(\ln\ln t).
+```
+
+Use $`x_i=\lfloor P_i/K\rfloor`$ at the retained anchors. The integer coordinates differ by at least eight consecutively. Two of rank gap $`h\ge2`$ at distance within $`h/4`$ of a power of two would give the original normalized difference within $`1+h/4\le h`$ of that power, already excluded. Thus [eg10's uneven-end argument](https://github.com/1337isnot1337/solved-conjectures/blob/2dbeb9ea73f865d017ccd87f880cd4ed30d7f4a0/research/erdos-gyarfas-conjecture/gadget-gluing/README.md#a-counting-argument-for-unevenly-spaced-ends) applies, or use the [return-classes estimate](EG16-RETURN-CLASSES.md) with $`H=2`$, $`q=2`$, $`D_0=4`$ and $`\rho=1/4`$. This gives
+
+```math
+       \ln r\le\frac{(\ln a)^2}{2\ln3}
+                   +O(\ln(2a)\ln\ln(4a))
+```
+
+since the ratio of span to count is at most $`92a`$. We may take $`r`$ large, as bounded $`r`$ or $`t\lt1000K`$ implies $`t=O(a)`$. The difference $`\ln t-\ln r`$ costs only $`O(\ln(2a))`$. Taking square roots proves the assertion. The three-rail consequence below inherits the bound with $`W/t`$ in place of $`a`$.
+
 ## Three ordered rails
 
-Here is a direct graph consequence extending the **existence** conclusion of [EvanDashRust's bounded-mean three-rail argument](https://github.com/EvanDashRust/Conjecture-Killers/blob/9395a3784e28031f6006cfc873461f359f6784d5/Research/Erdos64/work/shore_push/ThreeRailMeanOverlap.md). That argument also addresses consecutive powers and gives a linear scale under its bounded-mean hypothesis. We make neither of those additional claims.
+We use the choices of [EvanDashRust's bounded-mean three-rail argument](https://github.com/EvanDashRust/Conjecture-Killers/blob/9395a3784e28031f6006cfc873461f359f6784d5/Research/Erdos64/work/shore_push/ThreeRailMeanOverlap.md). That argument also addresses consecutive powers and gives a linear scale under its bounded-mean hypothesis. We make neither of those additional claims.
 
 Take three pairwise disjoint simple paths, called upper, middle and lower rails. There are $`m+1`$ columns in the same order along the three rails. In each column one link joins the middle rail to the upper and another joins the middle to the lower. A link is a path of positive length. All link interiors are private and avoid all rails. The two middle contacts of one column may coincide or occur in either order, but both precede the contacts of the next column. The upper and lower contacts strictly increase. Let $`W`$ be the total length of the rails and links. Assume only that the lower link at columns $`2,6,10,\ldots`$ (numbering from zero) has length one.
 
@@ -111,11 +130,13 @@ Every cycle spans at least two columns because the individual columns are trees.
 Here $`W=3s_m/2+3(m+1)\le2 B^{r+1}+3(m+1)`$ and $`m=2^{r^2}-1`$. Thus $`\log(W/t)=O(\sqrt{\log t})`$, proving sharpness in the exponent for both the three-rail result and the chain bound. These graphs contain many **degree-two** vertices. They are ineligible as counterexamples to Erdős–Gyárfás.
 
 
+For the matching **leading constant**, replace the list $`s_i`$ by four times the sorted coordinates in [eg10's sharpness construction](https://github.com/1337isnot1337/solved-conjectures/blob/2dbeb9ea73f865d017ccd87f880cd4ed30d7f4a0/research/erdos-gyarfas-conjecture/gadget-gluing/README.md#sharpness-when-degree-two-is-allowed). Each unscaled difference is farther than $`j-i+2`$ from every power of two at least four. Scaling by four therefore gives distance greater than $`4(j-i+2)`$ for powers of two at least sixteen. The smaller powers are excluded by the minimum gap of those coordinates. This again beats the maximum column correction $`3(j-i+1)`$. The total rail cost increases over the coordinate span by only a constant factor. Replacing the column count by the number of groups of four changes its logarithm by a bounded amount. This transfers the matching coefficient $`\sqrt{2\ln 3}`$ to the three-rail class, without a minimum-degree assumption.
+
 ## Controls and overlap, 12 December 2026 UTC
 
 Run [the standard-library checker](verify_eg16_entropy.py) with Python 3.12. The two-rail state across any used cut of the last example is an unordered pair of three edges. In one column two disjoint passages along the vertical path have to join their endpoints in order and use disjoint intervals, allowing zero-length steps. The checker counts one connected cycle through all cuts in its span. It compares against direct weighted simple-cycle enumeration on prefixes of two to nine columns.
 
-* With $`r=2`$ the count was 5,702,854 simple cycles of 348 different lengths, none dyadic.
+* With $`r=2`$ the count was 5,702,854 simple cycles of 348 different lengths, none dyadic. A separate full depth-first enumeration on the weighted 64-site skeleton agreed on every multiplicity.
 * With $`r=3`$ all 130,816 pairs of columns passed the bounding interval check, even allowing unrealized shifts.
 * Independent simple-cycle searches on 80 weighted five-column examples confirmed the four proposed lengths and the gcd test.
 
