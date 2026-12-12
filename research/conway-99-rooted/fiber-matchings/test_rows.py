@@ -5,7 +5,7 @@ from itertools import product
 from math import comb
 from zipfile import ZipFile
 
-from rows import completions
+from rows import completions, forced_rows
 
 
 def check_bounds():
@@ -25,7 +25,19 @@ def check_bounds():
         assert value == -4*x**4 - 84*x**3 - 529*x*x - 66*x - 85
     assert 66**2 < 4*445*85
     assert [n*(n-1)//81 for n in (25, 26)] == [7, 8]
-    print("Local inequality, fourth moment polynomial and dimension bounds checked.")
+    # The outer pointwise estimates and the equality cases used in NEXT.md.
+    for r, z in product(range(3), range(2)):
+        for q in range(6-z):
+            lhs = 6*int(bool(z or r != q))
+            common = 4*q-q*(q-1)-z*q
+            first = -r+8*(r == 2)+common-3*q*r+z*(2*(r == 0)+7*(r == 1))
+            second = 6*r-6*(r == 2)+common-10*q*r+2*z*(r == 0)
+            assert lhs >= max(first, second)
+            if r == 1 and not z and q != 1:
+                assert lhs-first >= 7
+    for t in range(1, 26):
+        assert (30-2*t)*(99-t)+64*t == 2*(27-t)*(55-t) > 0
+    print("Local and fiber inequalities, fourth moment polynomial and degree bounds checked.")
 
 
 def graph_lines(neighbors):
@@ -35,6 +47,11 @@ def graph_lines(neighbors):
 
 def masked(lines, sites):
     return [None if i in sites else r for i, r in enumerate(lines)]
+
+
+def check_chain(lines, sites, k):
+    rows = [int(line[::-1], 2) for line in lines]
+    assert forced_rows(masked(rows, sites), k) == rows
 
 
 def test_transpositions(neighbors):
@@ -49,6 +66,8 @@ def test_transpositions(neighbors):
         found = list(completions(masked(lines, sites), k))
         assert lines in found and other in found
         assert len(found) == (4 if k == 4 else 2)
+        rows = [int(line[::-1], 2) for line in lines]
+        assert forced_rows(masked(rows, sites), k) is None
 
 
 def check_rook():
@@ -60,6 +79,7 @@ def check_rook():
         sites = {i for i in range(9) if mask >> i & 1}
         if len(sites) <= 5:
             assert list(completions(masked(lines, sites), 4)) == [lines]
+            check_chain(lines, sites, 4)
     # Two inconsistent known rows of the correct weight.
     assert not list(completions(["011110000", "001111000"] + [None]*7, 4))
     assert not list(completions(["0"*99]*73 + [None]*26))
@@ -79,7 +99,8 @@ def check_archive(path):
                 neighbors[i].add(j)
                 neighbors[j].add(i)
             test_transpositions(neighbors)
-    print("All eight 243-vertex controls gave exactly two completions in both tests.")
+            check_chain(graph_lines(neighbors), range(25), 22)
+    print("All eight 243-vertex controls passed both transpositions and forced recovery of 25 rows.")
 
 
 if __name__ == "__main__":

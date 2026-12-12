@@ -3,7 +3,7 @@
 import json
 import sys
 from fractions import Fraction
-from itertools import product
+from itertools import combinations, product
 
 
 def bit(row, j):
@@ -24,6 +24,32 @@ def consistent(rows, k):
             if bit(a, j) != bit(b, i) or (a & b).bit_count() + bit(a, j) != 2:
                 return False
     return True
+
+
+def forced_rows(rows, k):
+    """Return all rows, or None for a failed or ambiguous step. See NEXT.md."""
+    rows = rows.copy()
+    missing = {i for i, r in enumerate(rows) if r is None}
+    known = [i for i, r in enumerate(rows) if r is not None]
+    while missing:
+        bases = {v: sum(bit(rows[i], v) << i for i in known) for v in missing}
+        v = max(missing, key=lambda j: (bases[j].bit_count(), -j))
+        d = k - bases[v].bit_count()
+        if d < 0 or d >= len(missing) or d > 5:
+            return None
+        missing.remove(v)
+        checks = [(rows[i], 2 - bit(rows[i], v) - (rows[i] & bases[v]).bit_count())
+                  for i in known]
+        for neighbors in combinations(sorted(missing), d):
+            x = sum(1 << j for j in neighbors)
+            if all((r & x).bit_count() == count for r, count in checks):
+                if rows[v] is not None:
+                    return None
+                rows[v] = bases[v] | x
+        if rows[v] is None:
+            return None
+        known.append(v)
+    return rows if consistent(rows, k) else None
 
 
 def eliminate(system, n):
@@ -65,6 +91,12 @@ def completions(lines, k=14):
     if k == 14 and n > 26:
         raise ValueError("supply at least 73 full rows")
     if not consistent(rows, k):
+        return
+
+    if k == 14 and n <= 25:
+        result = forced_rows(rows, k)
+        if result is not None:
+            yield [format(r, f"0{size}b")[::-1] for r in result]
         return
 
     base = [sum(bit(rows[i], j) << i for i in known) for j in missing]

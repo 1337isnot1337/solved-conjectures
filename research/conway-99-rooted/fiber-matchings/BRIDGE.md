@@ -49,7 +49,7 @@ has column $x$ at $j$. It preserves the displayed equations except for the choic
 
 is necessary for extension at $j$, by Cauchy–Schwarz on $`w_j=w^{\mathsf T}Pe_j`$. Equality at either end determines $x$ uniquely, since then $`w=0`$ or $`w=7Pe_j`$. For $`P_{jj}>0`$ all candidate columns lie on a sphere of squared radius $`7C_{jj}-C_{jj}^2/P_{jj}`$ by subtracting the fixed component of $w$ along $`Pe_j`$.
 
-The [binary decoder](rows.py) also gives a finite certificate on any specified input of 74 rows. At most seven free coordinates per column are necessary in a completable instance. One must still check joint consistency. For instance, it is enough to exhibit 12 further rows compatible with the initial 74 and each other, by the theorem here. Individual row witnesses need not be accepted as a joint witness.
+The [minimum-degree proof](NEXT.md) gives a separate test for existence at 74 rows. Choose a vertex with the fewest neighbors still unspecified. If the input extends, it has **exactly one** compatible next row. Append that row or reject if the number of candidates differs from one. Reaching 86 rows certifies extension by the theorem here. The unresolved implication is that this test always succeeds on compatible initial data.
 
 ## Eleven missing positions
 
