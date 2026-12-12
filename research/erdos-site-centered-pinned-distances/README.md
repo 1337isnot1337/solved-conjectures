@@ -31,3 +31,7 @@ A sharper continuous construction samples its two chords independently given the
 ## Simultaneous reflection counts
 
 [The three bisectors of a full radius](THREE-AXES.md) bounds the product of their reflection counts and the number of triples exceeding three prescribed pin thresholds. With only the local cap, two of the three bisectors can each reflect a positive fraction of the set on quadratically many triangles. A [finite checker](check_three_axes.py) tests the radial multiplicities and the construction. The estimates leave slowly growing pin counts open.
+
+## Concentration at prescribed scales
+
+[The expansion argument](CONE-EXPANSION.md) forces large active bisector counts in a range of positive-density subsets specified in advance. It gives a mean gap with a slowly growing coefficient in the hereditary quadratic trapezoid bound, or with a weak three-halves tail in the residual-weight criterion. The [checker](check_cone_expansion.py) covers finite steps. An arbitrary fixed global quadratic bound alone, and the unrestricted question, remain open.
