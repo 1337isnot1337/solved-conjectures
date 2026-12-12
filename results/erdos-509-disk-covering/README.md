@@ -4,6 +4,16 @@
 
 **Lean status:** none. Written proofs with author checks. No independent review. The [rational tests](check_power_maps.py) check finite instances of the construction. [Sources and proof audit](POWER-AUDIT.md) · [Issue #839](https://github.com/1337isnot1337/solved-conjectures/issues/839)
 
+## Two connected components
+
+Suppose $E,F$ are nondegenerate plane continua, $a\in E$, $b\in F$, and $c$ denotes logarithmic capacity. The [two-interval comparison](TWO-CONTINUA.md) implies
+
+```math
+ c(E\cup F)\ge\min\{c(E)+c(F),|a-b|/4\}.
+```
+
+This proves the conjecture for two components whenever two opposite points determine the smallest enclosing disk. The proof transfers the equilibrium energy of two real intervals to the two continua. The remaining two-component geometry has three supporting points forming an acute triangle.
+
 ## A sharp bound for inverse images
 
 Let $H(E)$ be the infimum of the sums of radii of finite disk covers of a compact plane set $E$. For each integer $m\ge2$,
