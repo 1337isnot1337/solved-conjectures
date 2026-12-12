@@ -11,6 +11,7 @@ conditional construction obstruction as an answer.
 
 | Note | What it rules out |
 |---|---|
+| [Explicit upper bound](EXPLICIT-GAP.md), [finite three-row lemma](FINITE-ROWS.md) and [author checks](EXPLICIT-AUDIT.md) | Makes the strict improvement effective for all ranks. The upper bound is the ceiling of (r+2) divided by (5+10⁻²⁸). |
 | [Four subfamilies](FOUR-SUBFAMILIES.md) | Four subfamilies of large transversal number in which every choice of one edge from each has a common point. The bound also controls pair intersections after prescribed deletions. |
 | [Repeated traces](MULTIPLICITY.md) and [the asymptotic bound](COVER.md) | A sequence approaching the unrestricted upper coefficient 1/5. The written candidate proves a strict asymptotic gap, without an explicit constant. |
 | [Disjoint omissions](DISJOINT-OMISSIONS.md) | Any improvement on the classical threshold with a sufficiently dense core, even allowing arbitrary shared padding. [Sources and checks for the two bounds](GAP-AUDIT.md) |
@@ -39,7 +40,7 @@ conditional construction obstruction as an answer.
 | [Near-minimum dense-core barrier](NEAR-MINIMUM-DENSE-CORE.md) | For a wider fixed-core class, beating the classical construction near its start even with unrestricted shared padding and no core three-wise assumption. |
 | [Shared-padding dense-core barrier](../erdos-hajnal-tuza-local-transversal/DENSE-CORE-SHARED-PADDING-BARRIER.md) | Beating the classical threshold near its start by arbitrary shared padding around a fixed dense core. |
 
-The new candidate forces a common core in the hypothetical limit
+The earlier asymptotic proof forces a common core in the hypothetical limit
 at the old upper coefficient, where the local condition then fails.
 The precise asymptotic coefficient and the optimal finite function
 remain open. The argument has no independent review or Lean check.
