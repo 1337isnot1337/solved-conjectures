@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Ruzsa’s finite attainment problem
+
+The [general argument](results/ruzsa-periodic-attainment/criterion.md) computes the all-modulus supremum for one linear equation to any specified accuracy and characterizes its attainment by a finite right derivative. A [period bound](results/ruzsa-periodic-attainment/bounded-period.md) applies at fixed signed length. The [explicit answer](results/ruzsa-periodic-attainment/) for $`x+y=kz`$ gives a maximum and an attaining modulus for every positive integer $k$. [Sources](results/ruzsa-periodic-attainment/criterion-sources.md) · [Checks](results/ruzsa-periodic-attainment/criterion-checks.md)
+
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
