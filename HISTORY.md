@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Zhu’s vertex coloring game questions
+
+[Arbitrarily long losing intervals](results/zhu-coloring-game/) gives a connected graph for any integers L > k ≥ 6. Its game chromatic number is k, but Bob wins for every palette size from k + 1 through L. This disproves both palette guarantees in Zhu's 1999 paper. The [written proof](results/zhu-coloring-game/reversal.md) has [author checks](results/zhu-coloring-game/audit.md) and no independent review or Lean formalization.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
