@@ -8,9 +8,9 @@
 
 The [matrix construction](results/erdos-584-strong-c6/) separates strong and ordinary six-cycle connectivity by a power of the graph order for each fixed exponent between zero and one half. This answers the small-exponent question in §3 of [Duke, Erdős and Rödl (1984)](https://users.renyi.hu/~p_erdos/1984-09.pdf). The written proof has author checks only, with no independent review or Lean formalization. The optimal strong exponent remains open.
 
-## 11 December 2026 — Triangle Ramsey lower bound and the seven-cycle
+## 11–12 December 2026 — Triangle and odd-cycle Ramsey bounds
 
-The [adaptive palette proof](results/erdos-554-odd-cycle-ratios/) raises the lower exponent for multicolour triangles to one half up to a vanishing error. It gives the seven-cycle case of Erdős 554. The five-cycle remains open. The written proof has author checks only.
+The [adaptive palette proof](results/erdos-554-odd-cycle-ratios/) raises the lower exponent for multicolour triangles to one half up to a vanishing error. It gives the seven-cycle case of Erdős 554. A [weighted random ordering](results/erdos-554-odd-cycle-ratios/five.md) bounds the five-cycle Ramsey number by the square root of the factorial times a subexponential factor. The five-cycle comparison remains open. The written proofs have author checks only.
 
 ## 8 December 2026 — Window moments for Erdős’s minimum overlap problem
 

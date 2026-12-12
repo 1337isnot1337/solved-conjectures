@@ -89,7 +89,7 @@ Run `python3 results/shiu-harmonic-denominators/check_example.py` to reproduce S
 
 ## Erdős–Graham odd-cycle Ramsey ratios
 
-Run `python3 -I -O -B results/erdos-554-odd-cycle-ratios/verify.py` for 987 short lists and the 108-vertex test colouring. The [general argument](../results/erdos-554-odd-cycle-ratios/triangle.md) is a written proof. See the [scope and audit](../results/erdos-554-odd-cycle-ratios/audit.md).
+Run `python3 -I -O -B results/erdos-554-odd-cycle-ratios/verify.py` for 987 short lists and the 108-vertex test colouring. The same script checks the neighbourhood and witness properties for all 13,922 labelled six-vertex graphs without a five-cycle. Both the [triangle construction](../results/erdos-554-odd-cycle-ratios/triangle.md) and the [five-cycle upper bound](../results/erdos-554-odd-cycle-ratios/five.md) have analytic proofs. See the [scope and audit](../results/erdos-554-odd-cycle-ratios/audit.md).
 
 ## Erdős’s minimum overlap problem
 

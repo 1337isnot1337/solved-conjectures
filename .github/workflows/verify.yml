@@ -119,7 +119,7 @@ jobs:
       - name: Check the ordered matching rule for 2-bounded triple colourings
         run: python3 results/zhang-uncountable-triple-rainbow/check_ordered_matching.py
 
-      - name: Check adaptive guesses and the triangle-free palette example
+      - name: Check adaptive guesses, the triangle-free palette example and five-cycle neighbourhoods
         run: python3 -I -O -B results/erdos-554-odd-cycle-ratios/verify.py
       - name: Check half-overlap hypergraph rectangles and monochromatic witnesses
         run: python3 results/erdos-galvin-hajnal-half-overlap-hypergraphs/verify_rectangles.py
