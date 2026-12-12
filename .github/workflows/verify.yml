@@ -1,10 +1,32 @@
 name: verify conjecture results
 on:
+  # main is protected. Check proposed changes once, and direct research edits.
   push:
+    branches: [research]
+    paths: &computations
+      - 'results/**'
+      - 'docs/research-results/**'
+      - 'docs/nss/**'
+      - 'docs/rank-six-power-ranks/**'
+      - 'research/erdos-654-arbitrary-collinearities/**'
+      - '!**/*.md'
+      - '!**/*.mdx'
+      - '!**/*.markdown'
+      # The strategy checker reads the written proof.
+      - 'results/fiscus-grid-game/PROOF.md'
+      - 'lean/Conjectures/CutPeriodWeight*Tables.lean'
+      - 'scripts/check_rainbow_star.py'
+      - '.github/workflows/verify.yml'
   pull_request:
+    paths: *computations
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
 concurrency:
-  group: computational-results-${{ github.ref }}
-  cancel-in-progress: false
+  group: computational-results-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   verify:
