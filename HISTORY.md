@@ -2,7 +2,7 @@
 
 ## 12 December 2026 — Hankel minors of packing counts
 
-The [overlap-one partial results](results/blitvic-kammoun-steingrimsson-overlap-one/) establish quantitative log-convexity, positivity of increasing orders of Hankel minors for late shifts, and Stieltjes tails under an endpoint inequality. The question for the whole sequence remains open.
+The [overlap-one partial results](results/blitvic-kammoun-steingrimsson-overlap-one/) give Stieltjes moments from the first occurrence for all sufficiently long patterns with fixed endpoint gap. They also give quantitative log-convexity, positivity of increasing orders of Hankel minors for late shifts, and Stieltjes tails under an endpoint inequality. The unrestricted question remains open.
 
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 

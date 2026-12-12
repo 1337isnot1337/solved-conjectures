@@ -4,13 +4,14 @@
 
 Here are the conclusions for patterns whose two endpoints are internal in value and differ by $c\ge3$. These are the cases left by the primary paper.
 
+* [The range theorem](FROM-ZERO.md) proves the conjectured property **from the first occurrence** provided $`K-1-c\ge Cc^3\log^2(2c)`$ for an absolute constant $C$. This settles each fixed gap for all sufficiently long patterns. No numerical threshold is claimed. The proof uses a [determinant with nonnegative spectrum](KERNEL.md), a [uniform contour estimate](UNIFORM.md) and [coefficient bounds](COEFFICIENTS.md).
 * [A positive recurrence](ROWS.md) proves a quantitative ratio inequality from the start. In particular every two-by-two minor of the infinite Hankel matrix is strictly positive.
 * [The Hankel theorem](TAIL.md) gives a constant $\epsilon>0$ depending on the pattern such that **every** minor of $`(M_{n+i+j})_{i,j\ge0}`$ of order at most $\epsilon n$ is strictly positive for sufficiently large $n$.
-* For an explicit range including $K-1\ge3c$, a whole tail of the sequence has a positive representing measure. This uses [a contour argument](CONTOUR.md) and [Zixuan He's leading asymptotic](https://doi.org/10.5281/zenodo.24799315). The measure need only reproduce the tail after reindexing. **Whether it is possible to represent the original sequence starting with $M_0=1$ remains open.**
+* For an explicit range including $K-1\ge3c$, a whole tail of the sequence has a positive representing measure. This uses [a contour argument](CONTOUR.md) and [Zixuan He's leading asymptotic](https://doi.org/10.5281/zenodo.24799315). The measure need only reproduce the tail after reindexing. The full conjecture remains open outside the ranges proved here and in the primary paper.
 
 **Lean status:** none. Written proofs with finite author checks, without independent review.
 
-[Source audit](TAIL-AUDIT.md) · [Replay](check_tail.py) · [Earlier recurrence](diagnostics.py) · [Issue #161](https://github.com/1337isnot1337/solved-conjectures/issues/161)
+[Source audit](TAIL-AUDIT.md) · [Range checks](check_range.py) · [Recurrence and tail checks](check_tail.py) · [Earlier recurrence](diagnostics.py) · [Issue #161](https://github.com/1337isnot1337/solved-conjectures/issues/161)
 
 ## Ordered integral and earlier recurrence
 
