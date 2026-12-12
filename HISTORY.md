@@ -4,6 +4,10 @@
 
 [Quotient and stability estimates](results/plateaued-apn-exclude-multiplicities/QUOTIENT.md) give uniform multiplicity bounds under changes to output coordinates. Mihaila–Thornburgh 8.2 remains open.
 
+## 12 December 2026 — Small prime divisors in Erdős 312
+
+The [new bound](results/erdos-312-unit-fractions/cube-threshold.md) lowers the logarithm of the prime cutoff from $`\sqrt K`$ to $`K^{1/3}(\log K)^8`$ in a sufficient condition for the linear exponent. It extends the existing [partial result](results/erdos-312-unit-fractions/).
+
 ## 12 December 2026 — Proofs, counterexamples and partial results
 
 The [December 12 research record](docs/history-2026-12-12.md) links the written arguments and checks. It includes the [fast Johnson–Lindenstrauss embedding](results/fast-johnson-lindenstrauss/), the [triangle-free correspondence packing theorem](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/). The [partial results](CONTENTS.md#partial-results-on-open-problems) retain their open cases.
