@@ -435,6 +435,11 @@ jobs:
           python3 results/fox-sudakov-eight-cycles/polynomial.py
           python3 results/fox-sudakov-eight-cycles/center.py
           python3 results/fox-sudakov-eight-cycles/strong.py
+      - name: Check the Sidon sumset gap distribution and structural bounds
+        run: |
+          python3 -I -B results/erdos-153-sidon-gaps/check_tail.py
+          python3 -I -B results/erdos-153-sidon-gaps/check_transfer.py
+          python3 -I -B results/erdos-153-sidon-gaps/check_patterns.py
       - name: Check the field and quotient identities for Erdős 66
         run: python3 -I -O -B results/erdos-66-logarithmic-bases/check.py
       - name: Check the earlier row rotations and carries for Erdős 66

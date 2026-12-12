@@ -113,6 +113,7 @@ SCOPE_LABELS = {"partial": "Partial result on an open problem", "supplement": "U
 PARTIAL_CATEGORIES = {
     "erdos-1146-expansion": "Number theory, packing and partitions",
     "erdos-36-minimum-overlap": "Number theory, packing and partitions",
+    "erdos-153-sidon-gaps": "Number theory, packing and partitions",
     "circular-index-upper-half-remaining-deltas": "Graph theory and discrete geometry",
     "fishburn-polygon-rigidity": "Graph theory and discrete geometry",
     "hutchinson-richter-seymour": "Graph theory and discrete geometry",
@@ -139,6 +140,7 @@ STATUS_LABEL_SLUGS = {
     "Volkmann’s small Davenport conjecture": "extraspecial-davenport",
     "Kneser’s theorem for rectangular lower density": "rectangular-kneser",
     "Erdős essential-component conjecture": "erdos-1146-expansion",
+    "Erdős–Sárközy–Sós on gaps in Sidon sumsets": "erdos-153-sidon-gaps",
     "Erdős–Pomerance’s mean matching conjecture": "erdos-pomerance-mean-matching",
     "Fox–Sudakov’s eight-cycle exponent question": "fox-sudakov-eight-cycles",
     "Alon–Bucić–Sudakov’s fixed-power conjecture for locally Ramsey graphs": "erdos-805-local-ramsey",

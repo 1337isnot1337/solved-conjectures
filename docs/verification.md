@@ -384,6 +384,18 @@ Run `python3 results/erdos-361/check.py` from the repository root. It tests the 
 
 Run `python3 results/ackelsberg-richter-density-freiman/check.py` from the repository root. It tests dyadic widths with both endpoint conventions and the residue obstructions for a common radius. These finite checks are supplementary. The [proof](../results/ackelsberg-richter-density-freiman/PROOF.md) uses a lattice of characters and a limiting argument. See the [source and scope audit](../results/ackelsberg-richter-density-freiman/REVIEW.md).
 
+## Sidon sumset gaps
+
+Run the integer and rational checks for [Erdős 153](../results/erdos-153-sidon-gaps/) from the repository root with assertions enabled.
+
+```sh
+python3 -I -B results/erdos-153-sidon-gaps/check_tail.py
+python3 -I -B results/erdos-153-sidon-gaps/check_transfer.py
+python3 -I -B results/erdos-153-sidon-gaps/check_patterns.py
+```
+
+The [distribution audit](../results/erdos-153-sidon-gaps/tail-review.md) covers quadratic tags, progressions, triangular weights and window counts. The [transfer](../results/erdos-153-sidon-gaps/transfer-review.md) and [subset](../results/erdos-153-sidon-gaps/pattern-review.md) checks cover exceptional triples, integer differences, deletions and cyclic cuts. The asymptotic arguments are written proofs.
+
 ## Erdős–Pomerance’s mean matching conjecture
 
 Run from the repository root.

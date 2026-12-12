@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Integer Sidon sumset gaps
+
+One [family for Erdős 153](results/erdos-153-sidon-gaps/) controls all gap counts simultaneously and has logarithmic mean square. The transfer and subset theorems exclude structured counterexamples. The general question remains open. This entry is an unranked partial result with written proofs and finite cross-checks.
+
 ## 11–12 December 2026 — Catalogue additions
 
 The [publication record for 11–12 December](docs/history-2026-12-11-12.md) links the proofs, counterexamples, source records and verification details for the new catalogue entries.
