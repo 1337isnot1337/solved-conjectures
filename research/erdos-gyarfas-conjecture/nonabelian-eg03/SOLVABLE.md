@@ -6,6 +6,8 @@ Research for [Erdős 64](https://www.erdosproblems.com/64) and [issue 296](https
 
 This applies in particular to any regular cover of the three-edge dipole with solvable deck group and simple total graph. Extra opposite-orbit neighbors can be discarded. Neither vertex transitivity nor a bound on the number of generators of the ambient group is required. For a general cubic bipartite graph the three matchings give permutations of a sheet set, but they need not act regularly or generate a solvable group. The theorem does not settle the general graph problem.
 
+[The projection note](PROJECTION.md) checks when these cycles survive in a quotient or a bipartite double-cover projection. It also gives examples with arbitrarily large losses in the shortest dyadic length.
+
 ## Descent
 
 Normalize the three ports to $1,x,y$ by multiplying labels on the right part on the right. One component has group $`\langle x,y\rangle`$. We can pass to it and assume $`G=\langle x,y\rangle`$. We may always rebase at a different port and permute the other two. Right multiplication of all three marks by a common element preserves every ordered difference $ab^{-1}$.
