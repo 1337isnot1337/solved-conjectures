@@ -79,3 +79,21 @@ the path arithmetic. The proof uses no computational inference.
 
 Author checks only. No independent mathematical review, external
 refereeing or Lean verification is claimed.
+
+## The two-part conclusion
+
+[The asymptotic for two parts](two-parts.md) keeps each part's
+density separate. Only the union of their selected rays enters rational
+separation. Neither part is assumed to have density one. In particular
+it would be incorrect to apply the coprime density theorem to both
+parts. The proof takes the limit in the target integer first, which
+removes the error from truncating either convolution. The independent
+bases used in the logarithm bound can differ between the two parts.
+
+We checked the partition hypothesis against Section 7 of Fan's version
+7 and the [earlier three-part claim record](https://erdosproblems.ai/wiki/problems/diophantine_problems/E0124/claims/2026_09_09_fan).
+The latter refers to earlier theorem numbering. Searches for subsequent
+improvements, two syndetic subset-sum sets and two-part mixed powers
+found no general two-part count. A partition that already meets Fan's
+hypotheses has known cofiniteness. We make no separate claim of priority
+for the existence of representations in that case.
