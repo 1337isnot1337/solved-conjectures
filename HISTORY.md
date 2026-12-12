@@ -1,5 +1,9 @@
 # History
 
+## 11–12 December 2026 — Catalogue additions
+
+The [publication record for 11–12 December](docs/history-2026-12-11-12.md) links the proofs, counterexamples, source records and verification details for the new catalogue entries.
+
 ## 12 December 2026 — Face polynomials of simplicial complexes
 
 The [Bell–Skandera proof](results/bell-skandera/) gives the ordinary simplicial realization of every real-rooted integer polynomial with nonnegative coefficients and constant term one. A bound on the shadow of a partial simplex and two integer resultants complete the earlier partial estimates. The equivalent Mu–Welker coefficient inequalities are included in the same entry.
