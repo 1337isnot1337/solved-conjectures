@@ -1317,7 +1317,7 @@ Run `python3 results/circular-index-complete-minus-edges/verify.py` and `python3
 
 ## Wild number of complete graphs at orders 37 and 38
 
-Use Python 3.12+, Git, tar and a C++20 compiler with 128-bit integers and the undefined-behaviour sanitizer. The three wild-number checks below can use the same clone of the external counting dependency.
+Use Python 3.12+, Git, tar and a C++20 compiler with 128-bit integers and the undefined-behaviour sanitizer. The four wild-number checks below can use the same clone of the external counting dependency.
 
 ```sh
 git clone --no-checkout https://github.com/NOELOO6/wild-number.git wild-number
@@ -1335,6 +1335,16 @@ python3 results/wild-number-complete-graphs/order-43/verify_43.py wild-number
 ```
 
 The [checker](../results/wild-number-complete-graphs/order-43/verify_43.py) extracts the `cases` tree at commit `94729409d8ef452d4998e4e6e83ae3c95839bf37` and executes the pinned counting routines. It checks 144 inequalities, enumerates 627 alternating-cycle types and verifies the strict probability gap at all 603 counts. See the [proof](../results/wild-number-complete-graphs/order-43/) and [audit](../results/wild-number-complete-graphs/order-43/audit.md). No Lean run is involved.
+
+## Wild number of complete graphs at orders 45 and 46
+
+Use Python 3.12+, Git and tar. With the clone above, run
+
+```sh
+python3 results/wild-number-complete-graphs/order-45/verify_45.py wild-number
+```
+
+The [checker](../results/wild-number-complete-graphs/order-45/verify_45.py) rebuilds 51 identities, 1,632 inequalities and 135 Gram matrices from the [rational data](../results/wild-number-complete-graphs/order-45/prices24.json.gz). It checks all 792 cycle types and 661 counts, with a minimum gap of 9,282,160,380 units of 10^−12. See the [proof](../results/wild-number-complete-graphs/order-45/) and [audit](../results/wild-number-complete-graphs/order-45/audit.md) for the pinned revision, attribution and checks. No optimizer is needed.
 
 ## Wild number of complete graphs at orders 51 and 52
 

@@ -595,6 +595,8 @@ jobs:
           python3 results/wild-number-complete-graphs/order-43/verify_43.py "$RUNNER_TEMP/wild-number"
       - name: Check the seven-point block for wild numbers at orders 37 and 38
         run: python3 results/wild-number-complete-graphs/order-37/verify_37.py "$RUNNER_TEMP/wild-number"
+      - name: Check the subdivision bound for wild numbers at orders 45 and 46
+        run: python3 results/wild-number-complete-graphs/order-45/verify_45.py "$RUNNER_TEMP/wild-number"
       - name: Check wild numbers at orders 51 and 52
         run: python3 results/wild-number-complete-graphs/order-51/verify_51.py "$RUNNER_TEMP/wild-number"
       - name: Check Cardon cubic and Rowland rank-sequence certificates
