@@ -24,6 +24,8 @@ See the [working catalogue on `research`](https://github.com/1337isnot1337/solve
 
 ## Partial results on open problems
 
+- **Sudakov’s conjecture on degenerate Ramsey numbers (partial).** For every $`d`$-degenerate graph $`H`$ on $`n`$ vertices, $`r(H,H)\le n\,2^{O(d^{3/2}\log^2(2d))}`$. The conjectured linear exponent remains open. [Proof](results/sudakov-degenerate-ramsey/) · [Author audit and checks](results/sudakov-degenerate-ramsey/REVIEW.md).
+
 - **Erdős’s triangle-free bipartization conjecture (partial).** The sharp weighted bound holds for all four Vega families and all homomorphic preimages, allowing arbitrary missing template edges. The full conjecture remains open. [Written proof and independent review](results/erdos-23-vega/).
 
 The [26 November theorem collection](docs/research-results/README.md) gives the proofs for five open Erdős problems and four other open conjectures, the separately reviewed resolutions, and the review status of the graphical zero-density extension.

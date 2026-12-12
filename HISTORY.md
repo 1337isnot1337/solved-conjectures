@@ -1,5 +1,9 @@
 # History
 
+## 11 December 2026 — Sudakov’s conjecture on degenerate Ramsey numbers
+
+A [layered embedding](results/sudakov-degenerate-ramsey/) gives $`r(H,H)\le n\,2^{O(d^{3/2}\log^2(2d))}`$ for all $`d`$-degenerate graphs $`H`$ of order $`n`$. The linear exponent remains open. The written proof has an [author audit and finite checks](results/sudakov-degenerate-ramsey/REVIEW.md), with no independent review or Lean verification.
+
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
