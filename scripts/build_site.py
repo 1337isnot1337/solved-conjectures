@@ -111,6 +111,7 @@ UNRANKED_SUPPLEMENTS = {
 }
 SCOPE_LABELS = {"partial": "Partial result on an open problem", "supplement": "Unranked supplement"}
 PARTIAL_CATEGORIES = {
+    "strong-colorability": "Graph theory and discrete geometry",
     "erdos-1146-expansion": "Number theory, packing and partitions",
     "erdos-36-minimum-overlap": "Number theory, packing and partitions",
     "circular-index-upper-half-remaining-deltas": "Graph theory and discrete geometry",
@@ -187,6 +188,7 @@ STATUS_LABEL_SLUGS = {
     "Fractional general position conjecture for square grids": "fractional-general-position-square-grids",
     "Erdős’s one-third pinned-distance conjecture": "erdos-general-position-pinned-distances",
     "Cioba–Savvas shutout number conjecture": "cioba-savvas-shutout-number",
+    "Strong colorability at fixed partition width": "strong-colorability",
     "Alexandersson’s graphical dist conjecture": "alexandersson-graphical-dist",
     "The lower oriented general position NP-hardness conjecture": "lower-oriented-general-position-np-hardness",
     "Oriented general position spectrum nonconstancy conjecture": "oriented-general-position-spectrum-nonconstancy",
