@@ -21,7 +21,7 @@ We also require that for every red vertex $u$ there be at most $t_0=\lceil D s/(
 \Pr\bigl[\lvert X\cap N_R(u)\rvert\ge t_0\bigr]\le
 \left(\frac{e s^2}{t_0 M}\right)^{t_0}.
 ```
-It follows by a union bound over $t_0$-subsets of an at-most-$s$-element neighborhood. For $M=N\ge m-s$, choose $D$ so the base is at most $1/2$ for large $s$. The probability any red row fails is then $o(1)$ after union over at most $3s^2$ vertices. Failing samples account for $o(m)$ of the expected safe count, since the full donor has at most $2m$ vertices. Choose a satisfying sample with safe set size at least $\exp(-64)m/4$.
+It follows by a union bound over subsets of size $t_0$ of a neighborhood with at most $s$ elements. For $M=N\ge m-s$, choose $D$ so the base is at most $1/2$ for large $s$. The probability any red row fails is then $o(1)$ after union over at most $3s^2$ vertices. Failing samples account for $o(m)$ of the expected safe count, since the full donor has at most $2m$ vertices. Choose a satisfying sample with safe set size at least $\exp(-64)m/4$.
 
 Choose $Y$ of size $s-r$ from this safe set. The same tail bound, now with $M\ge\exp(-64)m/4$, and a possibly larger fixed $D$, guarantees a choice with at most $t_0$ neighbors of every red vertex. The group $X\cup Y$ is independent of size $s$. Remove $X$ and $Y$ from their respective original pools. The pool at $i$ has size divisible by $s$ and needs no further action. Thus the procedure does not depend on knowing future remainder sizes and no pool donates more than once.
 
