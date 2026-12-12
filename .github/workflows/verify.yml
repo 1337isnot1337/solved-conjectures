@@ -42,6 +42,7 @@ jobs:
         run: |
           python3 results/unavoidable-hypergraphs/check.py
           python3 results/unavoidable-hypergraphs/sparse_check.py
+          python3 results/unavoidable-hypergraphs/interval_check.py
       - name: Check the strong six-cycle construction
         run: python3 results/erdos-584-strong-c6/check.py
       - name: Check forbidden subset sum residues and small extremizers
