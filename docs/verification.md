@@ -127,6 +127,13 @@ curl -fsSL --retry 3 https://houseofgraphs.org/data/kchromatic/5chromatic/tf_gra
 python3 results/erdos-1011/seven.py "$corpus"
 ```
 
+The [seven-color lower bound](../results/erdos-1011/LIFT.md) uses the following standalone check. It verifies the graph and excludes extensions of all 5,515,140 projected colorings.
+
+```sh
+c++ -O3 -std=c++20 results/erdos-1011/lift.cpp -o /tmp/erdos1011-lift
+/tmp/erdos1011-lift
+```
+
 ## Heinig’s Andrásfai bipartification conjecture
 
 Read the [written proof](../results/heinig-andrasfai-bipartification/PROOF.md) for the three sector cuts and the six-mass bound. The proof imports the published dense-tail theorem. No finite search is used. The [source and review record](../results/heinig-andrasfai-bipartification/REVIEW.md) identifies the exact assertion and its checks.

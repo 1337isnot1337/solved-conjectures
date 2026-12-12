@@ -2,7 +2,7 @@
 
 ## 12 December 2026 — Erdős’s triangle threshold at six and seven colors
 
-The [six-color case of Erdős #1011](results/erdos-1011/) has threshold $`\lfloor n^2/4\rfloor-6n+1`$ for every $`n\ge372`$. A finite classification and search supply the upper bound. The [seven-color coefficient](results/erdos-1011/SEVEN.md) is $`g(7)=23`$. The additive constant there and the general chromatic problem remain open.
+The [six-color case of Erdős #1011](results/erdos-1011/) has threshold $`\lfloor n^2/4\rfloor-6n+1`$ for every $`n\ge372`$. A finite classification and search supply the upper bound. The [seven-color coefficient](results/erdos-1011/SEVEN.md) is $`g(7)=23`$. The [89-vertex construction](results/erdos-1011/LIFT.md) improves the seven-color lower bound by 17 edges. The additive constant there and the general chromatic problem remain open.
 
 ## 11 December 2026 — Exact forbidden subset sums
 

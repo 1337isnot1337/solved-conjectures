@@ -7,7 +7,7 @@ f_7(n)=\left\lfloor\frac{(n-23)^2}{4}\right\rfloor+C_7+1
 \qquad(n\ge 23+2^{24}).
 ```
 
-The [support bound](SUPPORT.md#5-seven-colors) below improves the upper bound to $385$ and the sufficient order to $197953$. The value of $C_7$ and the sharp cutoff remain undetermined.
+The [support bound](SUPPORT.md#5-seven-colors) improves the upper bound to $385$ and the sufficient order to $197919$. The [89-vertex construction](LIFT.md) improves the lower bound to $-259$. The value of $C_7$ and the sharp cutoff remain undetermined.
 
 ## Proof
 

@@ -20,9 +20,9 @@ Let $`g(r)`$ be the least number of vertices that must be deleted to obtain a bi
 
 ## Seven colors and general bounds
 
-The [seven-color census and rainbow criterion](SEVEN.md) give $`g(7)=23`$. The [support bound](SUPPORT.md) gives the maximum of two adjacent shifted quadratics for every chromatic parameter $`r`$ once $`n`$ reaches $`\exp(r\log r+O(r\log\log r))`$. At seven colors a single shifted quadratic applies for $`n\ge197953`$, with additive correction between $`-276`$ and $`385`$ for the edge maximum. The exact correction remains open.
+The [seven-color census and rainbow criterion](SEVEN.md) give $`g(7)=23`$. The [support bound](SUPPORT.md) gives the maximum of two adjacent shifted quadratics for every chromatic parameter $`r`$ once $`n`$ reaches $`\exp(r\log r+O(r\log\log r))`$. At seven colors a single shifted quadratic applies for $`n\ge197919`$, with additive correction between $`-259`$ and $`385`$ for the edge maximum. The [89-vertex construction](LIFT.md) gives the lower bound from order 107. The exact correction remains open.
 
-The [vertex-cover reduction](COVERS.md) computes that correction in time $`2^{O(h^3)}`$ whenever $`g(r)=h+1`$ and $`h=h(r-2)`$. At seven colors at most 685 labels per side need to be listed explicitly, with a rule for adding the rest. This is a bound on the search description.
+The [vertex-cover reduction](COVERS.md) computes that correction in time $`2^{O(h^3)}`$ whenever $`g(r)=h+1`$ and $`h=h(r-2)`$. At seven colors at most 668 labels per side need to be listed explicitly, with a rule for adding the rest. This is a bound on the search description.
 
 ## Verification
 
@@ -30,10 +30,10 @@ The [small checks](verify.py) test the deletion inequalities on all labeled tria
 
 **Lean status:** none. This written and computational result has no independent mathematical review. See [tracking issue #1344](https://github.com/1337isnot1337/solved-conjectures/issues/1344).
 
-The [seven-color verifier](seven.py) checks [80 certificates](seven-colors.txt) against the published order-22 census. See [reproduction](SEVEN.md#reproduction) for the pinned download and the scope of this dependency.
+The [seven-color verifier](seven.py) checks [80 certificates](seven-colors.txt) against the published order-22 census. See [reproduction](SEVEN.md#reproduction) for the pinned download and the scope of this dependency. The [separate construction check](LIFT.md#5-replay) requires only a C++20 compiler.
 
 ## Authors and sources
 
-Cinna Davis and the Astra research agents, including GPT-6.3 Astra for the [support](SUPPORT.md) and [vertex-cover](COVERS.md) results. The [source audit](PRIOR.md) credits the prior theorems, and [the census proof](SEVEN.md) identifies the contributions of Jensen, Royle and Goedgebeur.
+Cinna Davis and the Astra research agents, including GPT-6.3 Astra for the [support](SUPPORT.md) and [vertex-cover](COVERS.md) results and the [seven-color construction](LIFT.md). The [source audit](PRIOR.md) credits the prior theorems, and [the census proof](SEVEN.md) identifies the contributions of Jensen, Royle and Goedgebeur.
 
 If you use this work, please credit the authors and cite [Cinna Davis](https://itsdavis.com/), the [specific result](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/erdos-1011) or proof you used, and [Erdős's original question](https://www.renyi.hu/~p_erdos/1971-25.pdf#page=2). For a claim about the census, please cite [Goedgebeur's paper](https://doi.org/10.1002/jgt.22467) and [the data](https://houseofgraphs.org/TrianglefreeKChrom). Link to Cinna Davis's [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337) profiles if author context helps.
