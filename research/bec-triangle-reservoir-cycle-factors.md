@@ -140,7 +140,7 @@ Use the same three-class path units, rooted at their two leaves, as in the growi
 
 Suppose both final pure-side palettes would have linear order $`a,b`$ before using any of the two reserved cycles, and choose side $`A`$ to be the side from which the one-center routes are available. Send to $`A`$ the longest prefix of the **nonreserved, unbooked** lengths with sum at most $`a-2`$. The prefix cannot use all of them: their total is $`a+b-P-Q>a`$ for large $`s`$, since $`b`$ is linear and the two reserved lengths are tiny compared with its order. The first item that does not fit has length at most $`Q`$. The free space $`g`$ in $`A`$ therefore satisfies
 ```math
-2\le g<Q+2,
+2\le g\lt Q+2,
 ```
 in particular $`g\le P+1`$. Send the suffix to $`B`$; its unused space is $`P+Q-g\ge P-1`$. The two carriers fill precisely these spaces, with the following choices:
 
