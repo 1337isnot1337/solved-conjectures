@@ -72,6 +72,17 @@ python3 scripts/verify_lean_target.py \
 
 Run `python3 results/erdos-917-critical-graphs/verify.py` for the explicit coloring checks on four graphs. For an optional SAT cross-check with `python-sat` installed, run `python3 results/erdos-917-critical-graphs/check_sat.py`. Both scripts use the same graph generator. The [proof](../results/erdos-917-critical-graphs/PROOF.md) is independent of the calculations. See the [test cases and review limits](../results/erdos-917-critical-graphs/REVIEW.md).
 
+## Rohrbach’s two-stamp problem (Erdős 791)
+
+Run the two standard-library checks from the repository root.
+
+```sh
+python3 -I -B results/rohrbach-finite-bases/certificate.py
+python3 -I -B results/rohrbach-finite-bases/verify.py
+```
+
+The first recomputes the rational range bound from every one-sided density value in the [witness](../results/rohrbach-finite-bases/witness.md). The second exercises the integer covering lemma in both directions, multi-bucket linear systems and the exceptional-block repair. The [written proof](../results/rohrbach-finite-bases/README.md) supplies the limiting arguments. See the [audit](../results/rohrbach-finite-bases/REVIEW.md) for the exact scope.
+
 ## Erdős–Selfridge least-common-multiple exceptions
 
 Run both commands from the repository root with Python 3.12 or later.

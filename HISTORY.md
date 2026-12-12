@@ -8,6 +8,10 @@
 
 The [matrix construction](results/erdos-584-strong-c6/) separates strong and ordinary six-cycle connectivity by a power of the graph order for each fixed exponent between zero and one half. This answers the small-exponent question in §3 of [Duke, Erdős and Rödl (1984)](https://users.renyi.hu/~p_erdos/1984-09.pdf). The written proof has author checks only, with no independent review or Lean formalization. The optimal strong exponent remains open.
 
+## 12 December 2026 — The range of finite additive 2-bases
+
+[Rohrbach’s two-stamp problem](results/rohrbach-finite-bases/) has a variational asymptotic for the minimum basis size and the maximum range. The construction gives exact interval coverage and a [rational lower bound](results/rohrbach-finite-bases/witness.md) above 0.4025 for the range coefficient. The [restricted limit](results/rohrbach-finite-bases/restricted.md) and [finite brackets](results/rohrbach-finite-bases/brackets.md) use the same method. Mrose had already ruled out the proposed coefficient 2 for the minimum. The new work is a written proof with a [self-audit](results/rohrbach-finite-bases/REVIEW.md) and exact finite checks. Independent review and formal verification are outstanding.
+
 ## 8 December 2026 — Window moments for Erdős’s minimum overlap problem
 
 Records the reviewed reconstruction of a balanced profile from degree-two moment tables, with an explicit convergence rate, and the two-prefix exclusion for three published mixtures. The exact minimum-overlap constant remains open. [Proof and review](results/erdos-36-minimum-overlap/)
