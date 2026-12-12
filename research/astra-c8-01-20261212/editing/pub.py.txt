@@ -1,0 +1,40 @@
+from pathlib import Path
+import os,shutil
+source=Path(os.environ['dest'])
+root=Path(os.environ['d'])/'pub'
+pub=root/'results/erdos-644-two-point-transversals'
+pub.mkdir(exist_ok=True)
+shutil.copyfile(source/'LARGE-SAMPLE.md',pub/'PROOF.md')
+shutil.copyfile(source/'check_large_sample.py',pub/'check_large_sample.py')
+s=(source/'LARGE-SAMPLE-CHECKS.md').read_text().replace('LARGE-SAMPLE.md','PROOF.md').replace('[existing repository note](README.md)','[earlier repository note](../../docs/research-results/erdos-fon-der-flaass-kostochka-tuza/README.md)')
+(pub/'AUDIT.md').write_text(s)
+def before(filename,anchor,addition):
+    f=root/filename
+    s=f.read_text()
+    assert anchor in s and addition not in s,filename
+    f.write_text(s.replace(anchor,addition+anchor,1))
+before('README.md','- [Blitvić–Kammoun–Steingrímsson packing cutoff question]',r'''- [Erdős’s two-point transversal problem](results/erdos-644-two-point-transversals/). For families of $`k`$-sets in which any subfamily of at most $`p`$ members can be met by two points, the largest transversal number is asymptotic to $`k/\sqrt p`$ when both $`p`$ and $`k/\sqrt p`$ grow without bound. The fixed-sample questions remain open.
+''')
+before('CONTENTS.md','- **Blitvić–Kammoun–Steingrímsson packing cutoff question.',r'''- **Erdős’s two-point transversal problem (partial).** The maximum transversal number for $`k`$-uniform families with the local two-point property on up to $`p`$ members is $`(1+o(1))k/\sqrt p`$ throughout $`p\to\infty`$, $`p=o(k^2)`$. Complete families attain the leading constant. The proof gives a quantitative witness bound. Problem 644 at seven and convergence for each fixed sample size remain open. [Proof](results/erdos-644-two-point-transversals/PROOF.md) · [Comparison, scope and checks](results/erdos-644-two-point-transversals/AUDIT.md)
+''')
+before('HISTORY.md','## 11 December 2026 — Exact forbidden subset sums',r'''## 12 December 2026 — Two-point transversals for growing samples
+
+The [large-sample theorem](results/erdos-644-two-point-transversals/) proves the sharp leading constant one when both the sample size and the predicted transversal size grow. This extends the [earlier restricted-family results](docs/research-results/erdos-fon-der-flaass-kostochka-tuza/README.md) toward Erdős Problem 644. Both fixed-sample questions remain open. [Source comparison and author checks](results/erdos-644-two-point-transversals/AUDIT.md)
+
+''')
+before('docs/lean-status.md','| Erdős essential-component conjecture |', '''| Erdős’s two-point transversal problem | Not formalized | Written large-sample theorem with finite checks. The fixed-sample questions remain open. [Proof and scope](../results/erdos-644-two-point-transversals/) |
+''')
+before('docs/verification.md','## Erdős essential-component conjecture', '''## Erdős’s two-point transversal problem
+
+Read the [growing-sample proof](../results/erdos-644-two-point-transversals/PROOF.md) and [scope and source comparison](../results/erdos-644-two-point-transversals/AUDIT.md). Run `python3 -I -B results/erdos-644-two-point-transversals/check_large_sample.py` for finite tests of the array, incidence descent and sampling inequalities. The asymptotic argument is a written proof.
+
+''')
+before('scripts/build_site.py','    "erdos-1146-expansion": "Number theory', '''    "erdos-644-two-point-transversals": "Combinatorics",
+''')
+before('scripts/build_site.py','    "Erdős essential-component conjecture":', '''    "Erdős’s two-point transversal problem": "erdos-644-two-point-transversals",
+''')
+before('site/search-aliases.json','  "erdos-1146-expansion":', '''  "erdos-644-two-point-transversals": ["Erdős Problem 644", "Erdos 644", "Fon-Der-Flaass", "Kostochka", "Tuza", "two-point cover", "local transversal number", "property (p,2)"],
+''')
+before('.github/workflows/verify.yml','      - name: Check the digit-change and 3-smooth expansion calculations', '''      - name: Check the two-point transversal arrays and sampling estimates
+        run: python3 -I -B results/erdos-644-two-point-transversals/check_large_sample.py
+''')

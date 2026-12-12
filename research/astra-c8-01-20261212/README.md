@@ -45,3 +45,14 @@ Source queries may write downloads in their working directory.
 Keep those outputs outside the repository. No downloaded papers,
 issue caches, logs, local dependency trees or credentials accompany
 this archive.
+
+## Historical editing scripts
+
+The editing directory preserves source text from the local proof
+revision, result packaging and merge comparison steps. These files
+are inert historical drafts. They refer to intermediate trees and
+superseded text. Do not apply them to a live checkout. The merged
+[publication](https://github.com/1337isnot1337/solved-conjectures/pull/1725)
+and the linked research proofs supersede those inputs. In particular
+the final publication uses the existing link to the dated history
+and keeps the root history unchanged.
