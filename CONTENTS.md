@@ -342,6 +342,12 @@ Earlier sources established the exceptional orders. These companion theorems are
 | --- | --- | --- | --- |
 | [Bressoud–Goulden’s unimodality conjecture](results/bressoud-goulden-unimodality/) | Disproves the 1985 conjecture, posed again as Problem 9 in Bressoud's 1988 list: for a five-vertex tournament and $`a=(1,1,1,1,4)`$, the generating polynomial of the tournamented inversion number over the 1680 words has coefficients 234, 232, 234 in degrees 10, 11, 12. The same tournament with $`a=(1,1,1,1,m)`$ fails for every $`m\ge4`$. Contributed by [@Krabs-dev](https://github.com/Krabs-dev). | Complete: the conjecture, which asserts unimodality for both statistics; the part for the major index alone is not resolved | [Lean scope](results/bressoud-goulden-unimodality/README.md#lean-verification) · [Receipt](results/bressoud-goulden-unimodality/verification/receipt.json) · [Proof](results/bressoud-goulden-unimodality/PROOF.md) · [Paper](https://doi.org/10.5281/zenodo.24799614) · [Issue #350](https://github.com/1337isnot1337/solved-conjectures/issues/350) |
 
+## Quantum Schrijver and Bethe inequalities
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Eriksson’s quantum Schrijver and Bethe conjectures](results/quantum-schrijver/) | Both mixed-discriminant lower inequalities hold in all dimensions, with a [sharp factor of 7/4 in order three](results/quantum-schrijver/sharp-three.md) for the first. A [sparse cyclic construction](results/quantum-schrijver/principal-minors.md) shows asymptotic sharpness. A congruence identity gives a stronger variational lower bound. The proposed upper estimate fails by an unbounded factor even in dimension two. | ⬜ Not formalized | [Proof](results/quantum-schrijver/bounds.md) · [Sources and audit](results/quantum-schrijver/AUDIT.md) · [Exact checks](results/quantum-schrijver/check_bounds.py) |
+
 ## Pfaffian matching bounds
 
 | Problem | Result | Formalization | Evidence |
