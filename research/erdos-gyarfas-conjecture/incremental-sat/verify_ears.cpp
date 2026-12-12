@@ -68,37 +68,51 @@ bool path(const Graph& g, int start, int end, int first,
     return visit(visit,start,0);
 }
 
-// Once excluded at the appropriate roots below, two pentagons
-// cannot share an edge (level 1) or even a vertex (level 2).
+// Two auxiliary proofs precede the single cycle at girths 3 and 5.
+// For girth 3, mark triangle edges and test for a pentagon (level 1)
+// or a pentagon or hexagon (level 2) using a marked edge.
+// For girth 5, test for an edge (level 1) or vertex (level 2) appearing
+// in two distinct pentagons.
 int overlap;
 long long by_overlap;
 
-bool repeated_pentagon(const Graph& g) {
+bool forbidden_overlap(const Graph& g) {
     set<pair<int,int>> marks;
-    int c[5];
-    auto search = [&](auto& self, int i) -> bool {
-        if (i == 5) {
+    int c[6];
+    auto search = [&](auto& self, int i, int length) -> bool {
+        if (i == length) {
             // The first vertex is least. Of the two orientations use one.
-            if (c[1] >= c[4]) return false;
-            const auto& nbr = g[c[4]];
+            if (c[1] >= c[i-1]) return false;
+            const auto& nbr = g[c[i-1]];
             if (find(nbr.begin(),nbr.end(),c[0]) == nbr.end()) return false;
-            for (int j=0; j<5; ++j) {
-                int a = c[j], b = overlap == 1 ? c[(j+1)%5] : a;
-                if (!marks.emplace(min(a,b),max(a,b)).second) return true;
+            for (int j=0; j<i; ++j) {
+                int a = c[j], b = c[(j+1)%i];
+                if (girth == 5 && overlap == 2) b=a;
+                pair<int,int> key{min(a,b),max(a,b)};
+                if (girth == 3 && length > 3) {
+                    if (marks.count(key)) return true;
+                } else if (!marks.insert(key).second && girth == 5) {
+                    return true;
+                }
             }
         } else {
             for (int b : g[c[i-1]]) {
                 if (b > c[0] && find(c+1,c+i,b) == c+i) {
                     c[i]=b;
-                    if (self(self,i+1)) return true;
+                    if (self(self,i+1,length)) return true;
                 }
             }
         }
         return false;
     };
-    for (c[0]=0; c[0]<int(g.size()); ++c[0])
-        if (search(search,1)) return true;
-    return false;
+    auto scan = [&](int length) {
+        for (c[0]=0; c[0]<int(g.size()); ++c[0])
+            if (search(search,1,length)) return true;
+        return false;
+    };
+    if (girth == 5) return scan(5);
+    scan(3);
+    return !marks.empty() && (scan(5) || (overlap == 2 && scan(6)));
 }
 
 void prove(const Graph& g, vector<Exclusion>& excluded) {
@@ -142,7 +156,7 @@ void prove(const Graph& g, vector<Exclusion>& excluded) {
                 return true;
             }
         }
-        if (overlap && repeated_pentagon(augmented)) {
+        if (overlap && forbidden_overlap(augmented)) {
             ++by_overlap;
             return true;
         }
@@ -184,6 +198,13 @@ int main(int argc, char** argv) {
     Graph cycle(girth);
     for(int v=0; v<girth; ++v) cycle[v]={(v+girth-1)%girth,(v+1)%girth};
     vector<Exclusion> excluded;
+    if (girth == 3) {
+        // A triangle with a pentagon or hexagon attached along edge 01.
+        prove(extend(cycle,0,1,4),excluded);
+        overlap=1;
+        prove(extend(cycle,0,1,5),excluded);
+        overlap=2;
+    }
     if (girth == 5) {
         // Two pentagons sharing a two-edge path, then one vertex.
         prove(extend(cycle,0,2,3),excluded);
@@ -201,5 +222,5 @@ int main(int argc, char** argv) {
     require(cin.peek()==EOF && !cin.bad());
     cout << "D=" << D << " g=" << girth << " nodes=" << nodes << " leaves="
          << leaves << " max_order=" << largest << " sibling exclusions="
-         << by_sibling << " pentagon exclusions=" << by_overlap << '\n';
+         << by_sibling << " overlap exclusions=" << by_overlap << '\n';
 }

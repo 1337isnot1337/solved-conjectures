@@ -3,7 +3,7 @@
 This is a bounded screen for [#296](https://github.com/1337isnot1337/solved-conjectures/issues/296)
 and the [distance arguments](README.md). The search target is a **simple**
 cycle of length 4, 8, 16, 32, … in a nonempty finite simple graph of
-minimum degree at least three. Diameter four places no bound on the
+minimum degree at least three. Diameter five places no bound on the
 maximum degree. A solution of the general problem would also settle this
 case. A claim about walks, exact degree three or fixed order alone would
 not. I found no checked general resolution in this screen.
@@ -52,7 +52,7 @@ each pair at maximum distance.
   enumerating all ways that a short walk can revisit named vertices,
   the present proof needs just one segment violating a labeling. This
   permits unrestricted degree profiles in the diameter-four check and
-  carries over to diameter five with girth at least five. The larger
+  carries over to diameter five without a girth restriction. The larger
   proof uses information from previously excluded paths when exploring
   later children.
 - [Derek Blair's diameter-four work](https://github.com/derekblair/math-proofs/pull/140)
@@ -154,7 +154,7 @@ triangle-free hypothesis. The following are additional scope checks.
   and [8 September paper](https://doi.org/10.5281/zenodo.22666267),
   Theorem 1, for the cubic bipartite vertex-transitive case at girth six.
   That theorem has no diameter bound. It permits dyadic lengths above 16.
-- [InfinitySpeed, 12 December](https://doi.org/10.5281/zenodo.25130231),
+- [InfinitySpeed, v3.3, 12 December](https://doi.org/10.5281/zenodo.25130232),
   Theorem 1, gives a bound of 32 on metabelian Cayley graphs, improving
   to 16 at valence at least four. This is a different restriction.
   I checked all five preceding PDF downloads against the Zenodo MD5 values.
@@ -177,6 +177,47 @@ matched the archive MD5. Section 2, Lemma C.2 and Theorem C.2 require an
 overlap producing a prescribed length but do not prove its availability.
 Having 2-adic valuation k alone would also permit three times the desired
 length. A symmetric difference need not be a single simple cycle.
+
+## Diameter five without a girth restriction
+
+From 21:33 to 21:42 UTC I rechecked the unrestricted statement,
+the triangle and pentagon or hexagon overlaps, and alternatives with
+`minimum degree three`, `diameter at most`, `diameter five`, `diameter 5`,
+`power-of-two cycle`, `dyadic cycle`, `16-cycle`, `pentagon`, `C16`,
+`Gyárfás`, `Erdős 64`, `2609.28594` and the author names. The project
+comparison used main `4480a4d4a64d`, research `400e1e215bdf` and the
+[#296](https://github.com/1337isnot1337/solved-conjectures/issues/296)
+thread through its 232nd comment.
+
+- The 22 Hexagon text queries and 11 graph MSC queries returned 229
+  distinct work IDs. I screened titles and abstracts and inspected
+  selected PDFs. The [Fang record](https://hexagonmath.org/api/v1/works/2612.01080)
+  still returned v1 and the PDFs had the same hash as before. The v2
+  record and PDF URLs on Hexagon returned 404. I found no second matching
+  power-of-two graph result there. I also checked
+  [Wu and Peng on pentagonal truncations](https://hexagonmath.org/pdf/2612.00209v1),
+  [Pongrácz on odd girth](https://hexagonmath.org/pdf/2611.01315v1),
+  [Davies on odd-cycle homomorphisms](https://hexagonmath.org/pdf/2611.00633v1)
+  and [Graham on automorphism groups](https://hexagonmath.org/pdf/2612.01430v1).
+  None of these four treats arbitrary graphs of diameter five with the
+  present cycle conclusion.
+- The Zenodo and DataCite queries including diameter gave Uyar and
+  [the minimum-degree-four, diameter-three case](https://doi.org/10.5281/zenodo.24609658).
+  The Internet search and OpenAIRE and GitHub issue screens supplied
+  no closer resolution. In particular the
+  [12 December disjoint pentagon argument](https://github.com/lefttosolve2/open-math-agents/pull/270165)
+  uses linked pentagon ports. The proof here needs no edges between
+  disjoint pentagons. GitHub throttled five code queries. I paused
+  the affected search and stopped further code queries after retries.
+- During coordination eg01 also studied geodesics from triangle exits,
+  assuming all three triangle vertices cubic and the absence of those
+  overlaps. The two root exclusions here use the diameter bound and
+  hold without a degree upper bound. They are used even when only one
+  triangle is known to occur.
+
+I found no proof of the full conjecture or earlier checked diameter-five
+resolution among the materials inspected. This is a bounded negative
+search, with the coverage limits below.
 
 ## Search record and limits
 
