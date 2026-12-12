@@ -274,6 +274,10 @@ Since $`k/\log(2k)=O_C(d)`$, this proves the assertion.
 Part 3 then works with every $`b_s=0`$ as well, since the
 factor $`\log(2m)`$ can be dropped at its first step.
 
+## A stronger power assumption
+
+A [nested restriction argument](nested.md) now gives a linear bound for all target degree patterns if the clique bound has exponent five quarters, with a further factor allowed. The quadratic case below remains open.
+
 ## Remaining gap
 
 The displayed clique lower bound alone does not pay for all
