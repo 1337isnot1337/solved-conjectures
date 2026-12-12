@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — The number of vertices with twins near the Turán bound
+
+[Partial results on Tyomkyn and Uzzell’s Question 5.3](results/tyomkyn-uzzell-tradeoff/) determine the limiting proportion for every fixed rank, including two jumps in rank three. [Three formulas](results/tyomkyn-uzzell-tradeoff/LAST.md) together give the exact integer count for triangle-free graphs. [A further exact formula](results/tyomkyn-uzzell-tradeoff/CYCLE.md) applies on intervals of positive relative width at ranks four and higher. The general integer question remains open. [Review and scope](results/tyomkyn-uzzell-tradeoff/REVIEW.md)
+
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.

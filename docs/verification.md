@@ -95,6 +95,22 @@ Run `python3 results/shiu-harmonic-denominators/check_example.py` to reproduce S
 
 Run `python3 -I -O -B results/erdos-1146-expansion/check.py` to check the rational records, digit positions, cube sections, primitive vectors, products of absolute values and interval endpoints for bases with common prime factors. The [proofs](../results/erdos-1146-expansion/) are analytic. The tests cover finite examples and do not verify the ineffective uniform estimate.
 
+## Tyomkyn–Uzzell’s question on the number of vertices with twins
+
+The [written results](../results/tyomkyn-uzzell-tradeoff/) give the asymptotic proportion at each fixed rank and the exact count for triangle-free graphs. Use Python with assertions enabled for the following checks.
+
+```sh
+cd results/tyomkyn-uzzell-tradeoff
+python3 check_counts.py
+python3 check_examples.py
+python3 check_exact.py
+python3 check_middle.py
+python3 check_last.py
+python3 check_window.py
+```
+
+They cover the counting inequalities, clique search, integer evaluations, constructions, saturation and twin classes. See the [test scope and source review](../results/tyomkyn-uzzell-tradeoff/REVIEW.md). The general integer problem remains open.
+
 ## Erdős’s minimum overlap problem
 
 Run `python3 -I -O -B results/erdos-36-minimum-overlap/verify.py` for the pinned prefix certificate and step-profile checks. The convergence and error estimate follow from the [written proof](../results/erdos-36-minimum-overlap/PROOF.md). [Review and data attribution](../results/erdos-36-minimum-overlap/REVIEW.md)
