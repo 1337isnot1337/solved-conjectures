@@ -118,6 +118,7 @@ void process(U labels, int t) {
     }
 }
 int ub[65];
+int firstBranches;
 // Descend through candidate labels. At even L the unknown prefix
 // [1,L] contributes at most L/2 + ub[L/2] in a least counterexample.
 // For the window test, enforce positive surplus at each completed pair.
@@ -126,7 +127,10 @@ void grow(int n, int L, int count, U Y, bool test) {
         process(Y, count - 23);
         return;
     }
-    if (!test && L % 2 == 0 && count + L / 2 + ub[L / 2] <= n + ub[n])
+    if (!test && L == 2 * n - 1)
+        ++firstBranches;
+    // Only strictly smaller even prefixes have already been checked.
+    if (!test && L < 2 * n && L % 2 == 0 && count + L / 2 + ub[L / 2] <= n + ub[n])
         return;
     assert(L);
     if (!test || L % 2 == 0 || count >= (2 * n - L + 1) / 2 + 1)
@@ -163,8 +167,11 @@ int main() {
             for (int f : {1, 2, 3, 5, 8, 13, 21, 34, 55})
                 ub[n] += n >= f;
     }
-    for (int n = 13; n <= 64; n++)
+    for (int n = 13; n <= 64; n++) {
+        firstBranches = 0;
         grow(n, 2 * n, 0, 0, false);
+        assert(firstBranches == 2);
+    }
     puts("Positive graph proof of the base complete.");
     grow(46, 92, 0, 0, true);
     printf("window %lld %lld %lld late %lld\n", tab[1], tab[2], tab[3], cntlate);

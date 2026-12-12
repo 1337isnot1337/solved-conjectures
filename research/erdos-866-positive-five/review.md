@@ -1,6 +1,6 @@
 # Verification record for C3
 
-Checked 11 December 2026. The [proof](proof.md), both programs and this review are the work of the same Codex agent. No mathematical referee or other agent has independently reviewed this result. No Lean proof is claimed. The [temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) allows publication with that limitation disclosed.
+The original [proof](proof.md), programs and author audit date from 11 December 2026. A separate code review on 12 December caught a circular bound in the second program. No mathematical refereeing is claimed. No Lean proof is claimed. The [temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) allows publication with that limitation disclosed.
 
 ## Reproduction
 
@@ -31,8 +31,12 @@ SHA-256 of the checked sources
 
 ```text
 b8cff338fb89887040dd8eb6190c5360ce7215ffeaacb5cda38ea85bed4b4de5  verify.cpp
-5f117949b2e7996913860bdf06d75487bac20aa23f8ffb62dd996a5928c1b527  crosscheck.cpp
+754365ee1d2f9caa3761155eca564797fb426d326a264e5522a20b7176cb282c  crosscheck.cpp
 ```
+
+## Prefix bound in the second program
+
+The former search applied the proposed bound at the root and returned immediately for each $n$ from 13 to 64. The corrected search only uses the even-prefix bound for $`L\lt 2n`$. Then $L/2$ is a smaller index, covered by the trivial bound below 13 or by an earlier iteration. An assertion checks that both choices for the first label are explored at every $n$. Restoring the old pruning condition trips this assertion. The first program already used strictly smaller prefixes.
 
 ## Different checks of the finite assertions
 

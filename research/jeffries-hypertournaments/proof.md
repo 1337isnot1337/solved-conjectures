@@ -94,7 +94,7 @@ Take $F_0=MHCD$ layers. For each $l=1,\ldots,L$ designate the indices
 
 These sets are disjoint by their residues modulo $M$. In each, split $x$ into $C$ consecutive intervals of length $D$, indexed by the unordered pairs of positions in $1,\ldots,r$. Fill each interval using Section 2 with local index $x$ minus its left endpoint. The same pair indices and digit conventions are used for every $l$.
 
-The remaining indices can also be filled with balanced progressions. In residue $l$ write $h=l+My$ with $0\le y<HCD$. Partition $y$ by its residue modulo $l$. The zero class is the designated set. Each other class is a progression of length $(H/l)CD$ and splits into progressions of length $D$. Residue zero modulo $M$ itself has length $HCD$. Thus the entire baseline is balanced.
+The remaining indices can also be filled with balanced progressions. In residue $l$ write $h=l+My$ with $0\le y<HCD$. Partition $y$ by its residue modulo $l$. Each class is a progression of length $(H/l)CD$. In the zero class $y=lx$, only the first $CD$ indices are designated. Split the remaining $((H/l)-1)CD$ indices into $((H/l)-1)C$ progressions of length $D$. Split each other class into $(H/l)C$ progressions of length $D$ as well. Residue zero modulo $M$ itself has length $HCD$. Thus the entire baseline is balanced.
 
 ## 4. One exact transfer
 

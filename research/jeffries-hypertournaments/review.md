@@ -4,6 +4,10 @@
 
 Self-review on 11 December 2026. I have no independent mathematical review, Lean verification or referee report for this result. The [time-limited owner instruction](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) permits publication with that disclosure. The [proof](proof.md) is independent of the code.
 
+## Correction to the progression count, 12 December
+
+[Publication review in #1695](https://github.com/1337isnot1337/solved-conjectures/commit/d51ee295b22956b97577ed504698a04a243e261a) identified an omission in the original account of the zero residue class of $y$ modulo $l$. The designated portion has only $CD$ indices. Since $l$ divides $H$, the rest of this class splits into $((H/l)-1)C$ blocks of length $D$. The other classes contribute $(l-1)(H/l)C$ such blocks. Including the designated $C$ blocks gives $HC$ for the residue, as required. The [corrected proof](proof.md#3-progressions-and-signs) includes the missing tail. I checked this count for $r=2$ through $6$ and repeated the executable checks below on homelab. The full example already used the tail via the quotient and reduction modulo $3D$.
+
 ## Checks on the proof
 
 * **Quantifiers.** I checked the [source definitions and statement](prior-art.md). The dice are fixed before the game is chosen. Every group plays with just its own members. An ordered class of any size receives equal scores within the class. The proof also works with different class sizes in different groups.
