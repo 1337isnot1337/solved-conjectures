@@ -13,3 +13,5 @@
 - [Sources, priority, and verification scope](AUDIT.md)
 
 Direct written self-audit. No independent review or Lean formalization.
+
+The [mixed-interior buffer criterion](MIXED-BUFFER-INTERIORS.md) allows a smooth blue core and a buffer combining clique blocks with large sparse blocks. It is a structural partial, not unrestricted packing.
