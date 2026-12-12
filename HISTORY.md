@@ -8,6 +8,10 @@
 
 The [matrix construction](results/erdos-584-strong-c6/) separates strong and ordinary six-cycle connectivity by a power of the graph order for each fixed exponent between zero and one half. This answers the small-exponent question in §3 of [Duke, Erdős and Rödl (1984)](https://users.renyi.hu/~p_erdos/1984-09.pdf). The written proof has author checks only, with no independent review or Lean formalization. The optimal strong exponent remains open.
 
+## 12 December 2026 — The postage stamp problem at every fixed order
+
+[Faust–Tait’s convergence question](results/faust-tait-postage-limit/) has a positive answer for both integer and nonnegative denominations. The proof converts convolution bounds into exact integer covers, giving a factorial-scale estimate, an iterated size coefficient of $`1/e`$ and a [restricted version](results/faust-tait-postage-limit/restricted.md) from order three on. The argument is independent of the estimates in the withdrawn source. The [audit](results/faust-tait-postage-limit/REVIEW.md) records the finite checks and scope. Independent review and formal verification are outstanding.
+
 ## 8 December 2026 — Window moments for Erdős’s minimum overlap problem
 
 Records the reviewed reconstruction of a balanced profile from degree-two moment tables, with an explicit convergence rate, and the two-prefix exclusion for three published mixtures. The exact minimum-overlap constant remains open. [Proof and review](results/erdos-36-minimum-overlap/)

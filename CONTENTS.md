@@ -146,6 +146,7 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
 | [Erdős’s nine-color critical graph conjecture](results/erdos-917-critical-graphs/) | The maximum edge count in an n-vertex 9-critical graph has lower coefficient 2/5, exceeding the predicted 1/3. The construction works for every fixed k ≥ 7. The six-color problem remains separate. | ⬜ Not formalized | [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Sources and checks](results/erdos-917-critical-graphs/REVIEW.md) |
+| [Faust–Tait’s fixed-order postage stamp limit](results/faust-tait-postage-limit/) | Proves existence and gives variational formulas for the limit in Conjecture 1.5 for integer and nonnegative denominations. The iterated size coefficient is $`1/e`$. The restricted limit extends to orders three and above. | Not formalized | [Exact lift](results/faust-tait-postage-limit/lift.md) · [Limit argument](results/faust-tait-postage-limit/limit.md) · [Restricted version](results/faust-tait-postage-limit/restricted.md) · [Source and proof audit](results/faust-tait-postage-limit/REVIEW.md) |
 
 ## Erdős–Selfridge binomial coefficients
 
