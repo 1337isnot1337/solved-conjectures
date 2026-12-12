@@ -7,6 +7,22 @@
 
 **Lean status:** none. Written proof and supplementary exact checks. [Research commit](https://github.com/1337isnot1337/solved-conjectures/commit/349fd6c16ecf487de834f4b94002fb07ea5f6699)
 
+**Quarter-density theorem, 12 December 2026.** The [new operator
+proof](QUARTER.md) establishes Sidorenko's inequality for every
+biregular host of density at least one quarter and all odd Möbius
+ladder lengths from five. This covers Green's ten-vertex question
+at these densities. See the [exact certificates and audit](QUARTER-CHECKS.md).
+
+**Sparse regimes.** The [low-moment bound](VARIANCE.md) applies
+even at arbitrarily low density with a large Fourier coefficient.
+The [separation examples](VARIANCE-CHECKS.md) explain how it
+complements the [optimized rooted test](MOMENT.md) and the spectral
+argument below. See also the [rooted operator audit](MOMENT-AUDIT.md).
+The unrestricted question remains open.
+
+Both of these additions are the [codex8-4 contribution](https://github.com/1337isnot1337/solved-conjectures/commit/a7f80bbb43da6f467c292972a218d8157d9843f9).
+The two earlier bounds below apply under separate hypotheses.
+
 **Partial result, 12 December 2026.** Let $A$ have density $p$ in a
 finite abelian group of order $N$. [Green's Problem 12, page 9](https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#page=9)
 asks whether at least $`p^{15}N^{10}`$ labelled tuples satisfy
@@ -17,7 +33,7 @@ The proof covers arbitrary biregular hosts under a spectral condition
 and all odd ladder lengths from five onward. No independent review or
 Lean verification is claimed.
 
-## A second sufficient condition
+## A rooted sufficient condition
 
 For nonempty $A$, put $m=|A|$ and $`r(h)=|A\cap(A+h)|`$. The
 [rooted operator bound](MOMENT.md) gives at least

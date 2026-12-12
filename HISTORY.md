@@ -22,7 +22,7 @@ The [four-cycle replacement](results/erdos-544-ramsey-gaps/) gives $`R(3,k+1)-R(
 
 ## 12 December 2026 — Green’s Problem 12
 
-[Two partial bounds](results/green-12-abelian-mobius-ladder/) cover small Fourier coefficients and small difference sets.
+[Partial bounds](results/green-12-abelian-mobius-ladder/) cover density at least one quarter and several sparse regimes.
 
 ## 12 December 2026 — The exponent for dense iterated sumsets
 
