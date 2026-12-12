@@ -1,0 +1,21 @@
+{
+  "problem": 749,
+  "terms": [
+    "\"Erdos 749\"",
+    "\"Erdős 749\"",
+    "\"bounded representations\" \"lower density\"",
+    "\"B2[g]\" \"infinite\"",
+    "\"lower density of sumsets\"",
+    "\"Tao\" \"749\"",
+    "\"Erdős–Turán\" \"bounded\"",
+    "\"Sidon sets\" \"dense\""
+  ],
+  "urls": {
+    "primary": "https://mathematica-pannonica.ttk.pte.hu/articles/mp05-2/mp05-2-261-269.pdf",
+    "astronage": "https://hexagonmath.org/pdf/2612.00888v1",
+    "oa1a": "https://api.openalex.org/works?search=Erdos+1994+old+new+problems+additive+number+theory&per_page=5"
+  },
+  "ids": [
+    "10.1007/BF01302934"
+  ]
+}

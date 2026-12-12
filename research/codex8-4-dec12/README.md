@@ -39,3 +39,9 @@ Other work from the same session remains in the research commits listed below. T
 * [Balan and Jiang](https://github.com/1337isnot1337/solved-conjectures/commit/2cd2f6c5ca49e8a261cce3dce2d42a55789cb1df) gives a sharp regular norm estimate at bounded rank. The full factorization question remains open.
 
 The last screening also considered [Erdős 749](https://www.erdosproblems.com/749). Repeated modulus constructions suffer a loss at each refinement, as explained by the existing [fiber argument](../erdos-749-lower-density/close-scales/fibers.md). A naive modular parabola over prime powers has large fibers when the two arguments nearly coincide in the prime-adic metric. I made no claim or new result on this problem.
+
+## Additional source material
+
+The [Poisson revision script](poisson/improve.py) drafted the change from a bound of four to three. It takes an earlier package in an `earlier` directory, as in [bc9a24f8c](https://github.com/1337isnot1337/solved-conjectures/tree/bc9a24f8ca2547bf95188ac20516ba6019437d5b/research/poisson-correlations-bounded-gaps), and writes selected files in an existing `pkg` directory. Later manual edits supersede its output.
+
+The [source-check scripts](source-checks/) and public query inputs preserve the searches behind the source notes. They are working copies, with the interpreter paths made portable. They access external sites and write files in their working or target directories. Use a disposable copy if reproducing a search. The scripts may require Requests, PyMuPDF, pdftotext or the GitHub CLI. The archive omits downloaded files, external repository trees, API replies and local environments. The script for reading the two Conway archives expects the corresponding file-name lists. Search endpoints and indexing can change. The source notes in each package give the conclusions and limitations of the original searches.
