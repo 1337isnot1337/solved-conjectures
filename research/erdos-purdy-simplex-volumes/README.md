@@ -1,6 +1,6 @@
 # Erdős–Purdy equal-volume simplices
 
-**Partial result.** The density threshold holds in every simplex dimension. The sharp leading coefficient at the threshold is proved here through simplex dimension five. A restricted theorem at all orders covers patterns with ellipse centers in an affine four-flat.
+**Partial result.** The density threshold holds in every simplex dimension. The sharp leading coefficient at the threshold is proved here through simplex dimension seven, and through six with a prescribed vertex. A restricted theorem at all orders covers patterns with ellipse centers in an affine four-flat.
 
 **Lean status:** none. These are written proofs with [exact example checks](verify.py). There has been no independent review. See the [source and proof audit](REVIEW.md) and [tracking issue 1373](https://github.com/1337isnot1337/solved-conjectures/issues/1373).
 
@@ -23,15 +23,16 @@ g_d^{(k)}(n)&=O_{d,k}\left(n^{k+1-1/s^k}\right) &&(d\lt2k+2),
 
 At and above the thresholds the respective orders are $`n^{k+1}`$ and $`n^k`$. Split the points as evenly as possible among $r$ unit circles in mutually perpendicular two-planes through a common center, with $`r=k+1`$ or $`r=k`$, respectively. Taking one point per circle, and adding the center in the prescribed-vertex case, gives mutually congruent nondegenerate simplices. The order upper bounds follow by counting all choices.
 
-For $`2\le k\le5`$, the leading terms at the thresholds are
+The sharp leading terms at the thresholds are
 
 ```math
-g_{2k+2}^{(k)}(n)=(1+o(1))\left(\frac n{k+1}\right)^{k+1},
-\qquad
-G_{2k}^{(k)}(n)=(1+o(1))\left(\frac nk\right)^k.
+\begin{aligned}
+g_{2k+2}^{(k)}(n)&=(1+o(1))\left(\frac n{k+1}\right)^{k+1} &&(2\le k\le7),
+\\ G_{2k}^{(k)}(n)&=(1+o(1))\left(\frac nk\right)^k &&(2\le k\le6).
+\end{aligned}
 ```
 
-For $`k\ge6`$, the leading constants are unresolved here. The power savings give upper bounds. We do not establish a pure-power asymptotic equivalent below the threshold.
+The leading constants beyond those ranges remain unresolved here. The power savings give upper bounds. We do not establish a pure-power asymptotic equivalent below the threshold.
 
 ## Proof guide
 
@@ -41,5 +42,6 @@ For $`k\ge6`$, the leading constants are unresolved here. The power savings give
 4. The [link argument](links.md) removes a circle at which the velocity is normal to the simplex span. In a minimum maximizing support, any competing edge must either use this circle in the same role or have at least two factors blocking it. This proves both leading terms through $k=4$. A [direct argument for tetrahedra](tetrahedra.md) gives a different view of the low-dimensional geometry.
 5. [Counting the blockers on perpendicular planes](offsets.md) and using the second derivative test at the maximum yield $k=5$.
 6. The [center restriction](centers.md) proves the sharp weighted bound at every order if all centers lie in an affine subspace of dimension at most four, including the origin in lifted problems. For lifted products it also suffices that each edge separately has its centers in a linear subspace of dimension at most two. Neither hypothesis is known for arbitrary extremizers.
+7. A [second moment and deletion argument](deletion.md) gives the new unrestricted cases. Two different edges cannot share all but one vertex on a pair-covered lifted support. Counting what remains after deleting two vertices gives the positive-height result at order seven, which in turn gives the unpinned result at order eight.
 
 The [audit](REVIEW.md) details the inputs and limits of the argument. To reproduce the exact arithmetic checks, run `python3 -I -O -B results/erdos-purdy-simplex-volumes/verify.py` from the published repository root, or run `python3 -I -O -B verify.py` from this directory.
