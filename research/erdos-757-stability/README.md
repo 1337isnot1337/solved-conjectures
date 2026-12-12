@@ -2,11 +2,23 @@
 
 [Tracking issue 1345](https://github.com/1337isnot1337/solved-conjectures/issues/1345) · [Source and overlap audit](SOURCES.md) · [Proof](PACKING.md) · [Two-sided strengthening](TWO-SIDED.md)
 
-**Research draft, 11 December 2026.** The sharp constant in [Erdős #757](https://www.erdosproblems.com/757) remains open here. The [bounds ledger](https://teorth.github.io/optimizationproblems/constants/5b.html) records the interval from 8/15 to 5/9. No independent review or Lean verification of this draft.
+**Research draft, 12 December 2026.** The sharp constant in [Erdős #757](https://www.erdosproblems.com/757) remains open here. The [bounds ledger](https://teorth.github.io/optimizationproblems/constants/5b.html) records the interval from 8/15 to 5/9. No independent review or Lean verification of this draft.
 
 Suppose every four points of a finite set of reals determine at least five distances. Draw a triple for every three-term progression. Let $N$ count all points, $n$ the nonisolated points, $m$ the triples, and $c$ the nontrivial components. Let $h$ be the largest size of a subset with all positive distances distinct.
 
-## Uniform gain
+## Seven thirteenths
+
+The [12 December argument](THIRTEEN.md) proves the stronger candidate inequality
+
+```math
+13\tau\le3n+3m+c,\qquad h\ge(7N+5c)/13.
+```
+
+Here $\tau$ denotes the minimum number of points meeting all triples. The proof uses the structure of equality with a leaf, then shows a hypothetical smallest counterexample would have no two cubic points on a triple. This is a partial result. The [self-similar upper bound](https://erdosproblemaday.com/day/757-reader-five-ninths-refereed) is still 5/9.
+
+The [finite check](check_thirteen.py) tests deletion counts and enumerates completions with ten vertices and seven edges after fixing the leaf and its two outer edges. It finds 372 admissible labelings when those two edges are disjoint and 318 when they intersect. Exactly two types with the distinguished leaf are tight, with 32 and 33 minimum transversals, agreeing with [the earlier examples](ZERO.md). These checks do not prove the general inequality. The proof is written, with no independent review or Lean verification.
+
+## Earlier uniform gain
 
 The [hand proof](UNIFORM.md) gives the candidate bound
 
