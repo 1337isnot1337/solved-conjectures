@@ -72,6 +72,10 @@ python3 scripts/verify_lean_target.py \
 
 Run `python3 results/erdos-917-critical-graphs/verify.py` for the explicit coloring checks on four graphs. For an optional SAT cross-check with `python-sat` installed, run `python3 results/erdos-917-critical-graphs/check_sat.py`. Both scripts use the same graph generator. The [proof](../results/erdos-917-critical-graphs/PROOF.md) is independent of the calculations. See the [test cases and review limits](../results/erdos-917-critical-graphs/REVIEW.md).
 
+## Matijasevick’s odd-target conjecture
+
+Run `python3 results/erdos-361/check.py` from the repository root. It tests the residue classification for prime powers through eleven and enumerates five small subset-sum examples. The [written proof](../results/erdos-361/PROOF.md) establishes the eventual claim. [Source audit and limits](../results/erdos-361/REVIEW.md)
+
 ## Erdős–Freud sumsets and quasi-Sidon sets
 
 Run the standard-library tests with assertions enabled.
@@ -83,6 +87,31 @@ python3 results/erdos-819-quasi-sidon/sharp/verify.py
 ```
 
 These check the earlier reflection estimates, the private digit blocks, exact integer lifts with and without carries, the dilation count and finite convolution identities. The limiting arguments are in the [written proof](../results/erdos-819-quasi-sidon/sharp/README.md) and [whole sumset curve](../results/erdos-819-quasi-sidon/sharp/curve.md). See [sources and self-audit](../results/erdos-819-quasi-sidon/sharp/REVIEW.md) for scope.
+
+## Rohrbach’s two-stamp problem (Erdős 791)
+
+Run the two standard-library checks from the repository root.
+
+```sh
+python3 -I -B results/rohrbach-finite-bases/certificate.py
+python3 -I -B results/rohrbach-finite-bases/verify.py
+```
+
+The first recomputes the rational range bound from every one-sided density value in the [witness](../results/rohrbach-finite-bases/witness.md). The second exercises the integer covering lemma in both directions, multi-bucket linear systems and the exceptional-block repair. The [written proof](../results/rohrbach-finite-bases/README.md) supplies the limiting arguments. See the [audit](../results/rohrbach-finite-bases/REVIEW.md) for the exact scope.
+
+## Faust–Tait’s fixed-order postage stamp limit
+
+Run the standard-library [arithmetic check](../results/faust-tait-postage-limit/verify.py) from the repository root.
+
+```sh
+python3 -I -B results/faust-tait-postage-limit/verify.py
+```
+
+It tests decoding with carries, signed and simultaneous differences, all targets in a sample block, three coupled buckets, and exceptional-block repairs including clipping at the upper endpoint. See the [audit](../results/faust-tait-postage-limit/REVIEW.md) for the counts. The general existence arguments and limits are in the [written proof](../results/faust-tait-postage-limit/README.md).
+
+## Kohonen’s symmetry question for extremal two-stamp bases
+
+Run `python3 -I -B results/kohonen-extremal-symmetry/verify.py` from the repository root for the [finite estimates](../results/kohonen-extremal-symmetry/bounds.md). The [proof](../results/kohonen-extremal-symmetry/README.md) also uses the [ordinary lower construction](../results/rohrbach-finite-bases/README.md). See the [scope and audit](../results/kohonen-extremal-symmetry/REVIEW.md).
 
 ## Erdős–Selfridge least-common-multiple exceptions
 
@@ -561,6 +590,10 @@ Complete for both written conclusions. The literal count has exact degree `2r` i
 
 The pinned strict source build, all-owned transitive axiom audit (815 declarations, 719 theorems), and stock kernel replay passed for the exact six-module closure. The aggregate repository gate is separate. [Lean scope and receipt](../results/burstein-a218225-enumeration/FORMALIZATION.md).
 
+
+## Erdős–Graham’s integer cutoffs for forbidden subset sums
+
+Run `python3 results/erdos-361-critical/check.py` from the repository root to check the interval and progression arithmetic, check the range obstructions, test the distinct-sum lemma and enumerate small cases including finite exceptions. See the [written proof](../results/erdos-361-critical/PROOF.md) and [verification record](../results/erdos-361-critical/REVIEW.md) for the eventual statements and scope.
 
 ## Pomerance–Sárközy’s fluctuation conjecture
 

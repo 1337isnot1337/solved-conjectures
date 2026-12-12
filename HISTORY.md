@@ -1,5 +1,9 @@
 # History
 
+## 11 December 2026 — Exact forbidden subset sums
+
+[The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
+
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
@@ -8,9 +12,25 @@
 
 The [matrix construction](results/erdos-584-strong-c6/) separates strong and ordinary six-cycle connectivity by a power of the graph order for each fixed exponent between zero and one half. This answers the small-exponent question in §3 of [Duke, Erdős and Rödl (1984)](https://users.renyi.hu/~p_erdos/1984-09.pdf). The written proof has author checks only, with no independent review or Lean formalization. The optimal strong exponent remains open.
 
+## 11 December 2026 — Erdős–Graham’s integer cutoffs for forbidden subset sums
+
+[The proof](results/erdos-361-critical/PROOF.md) gives the eventual exact maximum for every fixed positive integer cutoff parameter. It separates two limiting densities at the same least nondivisor and [determines the optimal inverse range](results/erdos-361-critical/RANGE.md). See the [source and verification record](results/erdos-361-critical/REVIEW.md) for the limits of the real-cutoff results and finite tests. No independent review or Lean verification.
+
 ## 11 December 2026 — Erdős–Freud sumsets and quasi-Sidon sets
 
 [The construction](results/erdos-819-quasi-sidon/) gives leading coefficient 1/2 in Erdős 819, matches the autoconvolution upper bound in 840 and gives the limiting maximum sumset size at every fixed positive density parameter in Pikhurko's Problem 11. It uses the earlier example with sparse differences to separate representations of sums in short intervals. The [proof and self-audit](results/erdos-819-quasi-sidon/sharp/REVIEW.md) include exact finite checks. Independent review and Lean verification are outstanding. The second-order term in 819 and the numerical evaluation of the continuous constant remain open.
+
+## 12 December 2026 — The range of finite additive 2-bases
+
+[Rohrbach’s two-stamp problem](results/rohrbach-finite-bases/) has a variational asymptotic for the minimum basis size and the maximum range. The construction gives exact interval coverage and a [rational lower bound](results/rohrbach-finite-bases/witness.md) above 0.40316 for the range coefficient, refuting the value attributed to Kevin Ford by Alzahrani. The [finite brackets](results/rohrbach-finite-bases/brackets.md) converge from both sides. Mrose had already ruled out the proposed coefficient 2 for the minimum. The new work is a written proof with a [self-audit](results/rohrbach-finite-bases/REVIEW.md) and exact finite checks. Independent review and formal verification are outstanding.
+
+## 12 December 2026 — The postage stamp problem at every fixed order
+
+[Faust–Tait’s convergence question](results/faust-tait-postage-limit/) has a positive answer for both integer and nonnegative denominations. The proof converts convolution bounds into exact integer covers, giving a factorial-scale estimate, an iterated size coefficient of $`1/e`$ and a [restricted version](results/faust-tait-postage-limit/restricted.md) from order three on. The argument is independent of the estimates in the withdrawn source. The [audit](results/faust-tait-postage-limit/REVIEW.md) records the finite checks and scope. Independent review and formal verification are outstanding.
+
+## 12 December 2026 — Extremal two-stamp bases are eventually asymmetric
+
+The [negative answer to Kohonen’s Question 3](results/kohonen-extremal-symmetry/) follows from an upper bound on the range of nearly symmetric admissible bases and the [ordinary two-stamp construction](results/rohrbach-finite-bases/). A sign constraint on the Fourier transform gives a strict gap, with [rational trigonometric estimates](results/kohonen-extremal-symmetry/bounds.md). The [self-audit](results/kohonen-extremal-symmetry/REVIEW.md) records the large-size qualification. Independent review and formal verification are outstanding.
 
 ## 8 December 2026 — Window moments for Erdős’s minimum overlap problem
 
