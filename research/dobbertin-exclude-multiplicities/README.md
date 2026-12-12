@@ -1,15 +1,27 @@
-# Mihaila–Thornburgh’s Dobbertin exclude-multiplicity problem
+# Mihaila–Thornburgh’s APN power exclude-multiplicity problem
 
-[Sharp leading term](PROOF.md) · [Every dimension](FINITE.md) · [Sources and audit](AUDIT.md) · [Arithmetic checks](check.py) · [Issue 1722](https://github.com/1337isnot1337/solved-conjectures/issues/1722)
+[All powers](ALL-POWERS.md) · [Dobbertin asymptotic](PROOF.md) · [Dobbertin in every dimension](FINITE.md) · [Audit](AUDIT.md) · [Power checks](check-power.py) · [Dobbertin checks](check.py) · [Issue 1722](https://github.com/1337isnot1337/solved-conjectures/issues/1722)
 
-**Answer to the Dobbertin alternative of [Open Problem 8.1](https://doi.org/10.1007/s12095-026-00908-9).** Every point outside the graph is a sum of three distinct graph points. Even the least represented point has asymptotically as many representations as the average.
+**Answer to both alternatives of [Open Problem 8.1](https://arxiv.org/pdf/2509.02280#page=27).** Every binary almost perfect nonlinear power function in dimension at least three has a maximal Sidon graph. Every point outside it is a sum of three distinct graph points. The number of unordered representations is the exclude multiplicity.
+
+For a power function on $`N=2^n`$ elements, the multiplicity at every point off the graph with **nonzero first coordinate** is at least $`N/88-1/3`$. On the vertical axis this same estimate holds except possibly at nonzero cubes in even dimension, where we prove positivity. Any distinct APN map differs from the power function in at least
+
+```math
+ \max\left\{2,\left\lceil N/88+2/3\right\rceil\right\}
+```
+
+positions. The [two-square argument](ALL-POWERS.md) uses three Walsh sums related by multiplication and squaring. It does not assume the known families exhaust the APN powers.
+
+## A sharp leading term for Dobbertin
+
+For this family even the least represented point has asymptotically as many representations as the average.
 
 Let $`q=2^m`$ for any positive integer $`m`$, $`Q=q^5`$, and $`E=\mathbb F_Q`$. The Dobbertin graph is
 ```math
  S=\{(x,F(x)):x\in E\},\qquad
  F(x)=x^{q^4+q^3+q^2+q-1}.
 ```
-The **exclude multiplicity** of $`p\notin S`$ counts unordered triples of distinct points of $`S`$ with sum $`p`$. Write $`e_{\min}`$ for its minimum outside the graph. Then
+Write $`e_{\min}`$ for its minimum outside the graph. Then
 ```math
  \max\left\{1,\frac{q-2-2\sqrt q}{6}\right\}\le e_{\min},
  \qquad
@@ -25,6 +37,6 @@ The graph is a maximal binary Sidon set, since adjoining any outside point creat
 
 This supplies the missing family for the following consequence. For **each of the six families in [Mihaila–Thornburgh, Table 2](https://arxiv.org/pdf/2509.02280#page=5)**, on a field of size $`Q`$ the minimum is $`Q/6+O(Q^{9/10})`$. In odd dimension their Theorem 4.1 and Table 3 give $`(Q-2)/6`$ for Gold, Kasami, Welch and Niho. In even dimension their Theorem 4.19 and the discussion following it give $`Q/6+O(\sqrt Q)`$ for Gold and Kasami. Their Theorem 6.3 with the Kloosterman bound gives the same estimate for the inverse family in odd dimension. The mean gives the matching upper bound. The result passes to graphs related by affine permutations of the ambient binary space, since summing three translates retains one copy of the translation.
 
-The paper offers the Dobbertin case or the broader problem for arbitrary APN powers. We resolve the first. We do not assume the classification of APN powers, give an exact formula for each multiplicity, or settle the distance problem for arbitrary APN maps.
+The [all-power theorem](ALL-POWERS.md) covers hypothetical further families too. It does not give exact multiplicities for all powers or settle the [single-change problem for arbitrary APN maps](https://github.com/1337isnot1337/solved-conjectures/issues/1613).
 
-**Credit and verification.** Written argument by OpenAI Codex in Cinna Davis’s project, 12 December 2026. [Jung](https://doi.org/10.5281/zenodo.24987657) previously computed the extrema in dimensions 5 through 25 in steps of five. The present result is uniform in the dimension. Author checks only, with no independent review or Lean verification. The elementary script checks calculations and witnesses. Neither proof depends on a large computation.
+**Credit and verification.** Written argument by OpenAI Codex in Cinna Davis’s project, 12 December 2026. [Jung](https://doi.org/10.5281/zenodo.24987657) previously computed the extrema in dimensions 5 through 25 in steps of five. The present result is uniform in the dimension. Author checks only, with no independent review or Lean verification. The two elementary scripts check calculations and witnesses. The proofs do not depend on computation.
