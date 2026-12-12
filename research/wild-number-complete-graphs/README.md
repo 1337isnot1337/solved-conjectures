@@ -56,3 +56,5 @@ I cross-checked these five totals for each input by enumerating the 15,400 parti
 The [order-43 proof](order-43/) gives the sharp value 29 at orders 43 and 44. The unrestricted conjecture, including order 15, is still open.
 
 The [seven-point argument](order-37/) proves the sharp value 25 at orders 37 and 38. For each minimum proper colouring at order 37, more than one in 3,500 partitions into eleven triples and one four-set succeeds. The [component counts](order-37/components.md) and [replay](order-37/audit.md) give the quantitative margin.
+
+The [subdivision argument](order-45/) proves the sharp value 30 at orders 45 and 46. Together with the other cases above and [Boruszewski's results](https://github.com/NOELOO6/wild-number/tree/94729409d8ef452d4998e4e6e83ae3c95839bf37#results-by-graph-size), this establishes the formula at every order from 41 onward.
