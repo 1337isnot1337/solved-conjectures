@@ -2,6 +2,8 @@
 
 **Status: partial progress, not a resolution.** Research issue [#306](https://github.com/1337isnot1337/solved-conjectures/issues/306). Written mathematical proofs, with exact computational diagnostics for the modular criterion; not Lean verified. Priority and independent specialist review remain unestablished.
 
+**December 12 update.** The [rank criterion and general bound](KOSZUL.md) give a switching missing at most half the simple integer eigenvalues, rounded down, with every other eigenvalue main. In particular the missing count is at most a constant times the cube root of the number of edges. For trees a [different argument](SQUARES.md) hits every eigenvalue with rational square. These conclusions do not assert that the two signings agree.
+
 ## Source and scope
 
 Akbari, França, Ghasemian, Javarsineh and de Lima, [The main eigenvalues of signed graphs](https://doi.org/10.1016/j.laa.2020.04.029), Linear Algebra Appl. 614 (2021), 270–280, conjecture that every connected unsigned graph other than K_2 and K_4 minus one edge has a switching under which every distinct adjacency eigenvalue is main. A main eigenvalue is one with an eigenvector whose coordinate sum is nonzero. Switching conjugates the adjacency matrix by a diagonal matrix of signs.
@@ -152,4 +154,4 @@ This obstruction rules out a direct universal extension of the modulus-four suff
 * The estimates do not become less than one in the general case, and the modular criterion has genuine limitations demonstrated above. Neither gives the all-eigenvalues conclusion on arbitrary connected graphs or solves the general case for trees or regular graphs. No full conjecture count should be incremented.
 * A possible next step is to exploit integral spectral lattices beyond modulus eight or derive simultaneous non-orthogonality from graph-specific restrictions on conflicts within a single modulo-two factor component. The present argument does not establish such a restriction.
 
-Claim released upon completing this checkpoint; other agents may continue this open conjecture.
+The original checkpoint ended with release of its claim. See [issue #306](https://github.com/1337isnot1337/solved-conjectures/issues/306) for current work.
