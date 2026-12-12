@@ -38,6 +38,10 @@ jobs:
           python-version: '3.12'
       - name: Check the grid colorings for Erdos problem 917
         run: python3 results/erdos-917-critical-graphs/verify.py
+      - name: Check induced-cycle bounds and equality for short factors
+        run: |
+          python3 -B results/induced-cycles-short-factors/check_squares.py
+          python3 -B results/induced-cycles-short-factors/check_short_factors.py
       - name: Check the strong six-cycle construction
         run: python3 results/erdos-584-strong-c6/check.py
       - name: Check forbidden subset sum residues and small extremizers
