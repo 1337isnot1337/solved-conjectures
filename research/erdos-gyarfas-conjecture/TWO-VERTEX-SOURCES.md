@@ -282,3 +282,106 @@ ears, the metric correction was positive in 151,381 cases and the
 corrected bound was exact in 72,309 cases, including 10,352 at the
 basic gap. All assertions passed. The checks are independent of the
 minimum-obstruction hypotheses and do not certify the conjecture.
+
+## Balanced cuts and branches
+
+[Working argument](SEPARATOR-PASSAGES-EG07.md) and
+[finite checks](check_separator_passages_eg07.py). This 12 December
+2026 UTC extension reuses the screen above and focuses on combining
+separators, ordered disjoint paths and the cost of sibling subtrees.
+
+* [eg05, Theorem E](https://github.com/1337isnot1337/solved-conjectures/blob/752e579d5b3b8596d22ec48c1039d9f8285c4c50/research/erdos-gyarfas-conjecture/VARIABLE-EXPANSION-CUTS.md)
+  charges edge losses, defects and leaves. [eg17 on rooting on a
+  longest cycle](https://github.com/1337isnot1337/solved-conjectures/blob/96fc694bdbb93c5bdb7767a83d79ca1d08255c3c/research/erdos-gyarfas-conjecture/EG17-CYCLE-ROOTS.md)
+  controls paths to deep vertices in terms of degree and treewidth.
+  Neither bound chooses many cheap nested cuts.
+  [eg10](https://github.com/1337isnot1337/solved-conjectures/blob/2dbeb9ea73f865d017ccd87f880cd4ed30d7f4a0/research/erdos-gyarfas-conjecture/gadget-gluing/README.md)
+  gives the sharper count for connected four-port chains.
+  [eg16](https://github.com/1337isnot1337/solved-conjectures/blob/d72fba2a3687eac2480aabee94fadececed33c28/research/erdos-gyarfas-conjecture/EG16-DYADIC-ENTROPY.md)
+  states the numerical conditions used here. Compare also
+  [eg11](https://github.com/1337isnot1337/solved-conjectures/blob/3f12cbcbffbafcf009adab0e2199bb9d987f9591/research/erdos-gyarfas-conjecture/DFS-COMMON-CYCLE.md)
+  on simultaneous changes through specified rims. The nested cuts
+  here need no common rim structure. The branching proof places an
+  exact length by crossing it on one fixed cyclic order of blocks.
+* [Sandi Klavžar, Lemma 4.2 and Theorem 4.3](https://users.fmf.uni-lj.si/klavzar/preprints/ColorGasketFinal.pdf#page=10)
+  gives Hamiltonian paths between extreme vertices and a unique
+  Hamiltonian cycle of the three-peg Hanoi graph. For related metric
+  work see [Dan Romik](https://doi.org/10.1137/050628660). The recursive
+  graph, the corner distance and its Hamiltonian traversal are old.
+  [Chiba, Ota and Yamashita, 2008.09783v1, Theorem 3](https://arxiv.org/pdf/2008.09783v1#page=3)
+  supplies the path pair in each bottom piece, including when other
+  vertices have large degree.
+* EvanDashRust's [heterogeneous substitutions](https://github.com/EvanDashRust/Conjecture-Killers/blob/9395a3784e28031f6006cfc873461f359f6784d5/Research/Erdos64/work/shore_push/HeterogeneousThreePoleGrowth.md)
+  already settle full-depth substitutions by arbitrary bounded cubic
+  templates, including an avoided edge. Their [irregular-depth note](https://github.com/EvanDashRust/Conjecture-Killers/blob/9395a3784e28031f6006cfc873461f359f6784d5/Research/Erdos64/work/shore_push/IrregularThreePoleCost.md)
+  compares extreme costs under nonuniform branching. See also the
+  [two-passage switches](https://github.com/EvanDashRust/Conjecture-Killers/blob/9395a3784e28031f6006cfc873461f359f6784d5/Research/Erdos64/work/shore_push/StripDifferenceBound.md),
+  [arbitrary rails](https://github.com/EvanDashRust/Conjecture-Killers/blob/9395a3784e28031f6006cfc873461f359f6784d5/Research/Erdos64/work/shore_push/ArbitraryRailRungTheorem.md)
+  and [weighted turns](https://github.com/EvanDashRust/Conjecture-Killers/blob/e155a5d33448fb81bd477a235b8a9efe9bbf1197/Research/Erdos64/work/astra63/menu_switches.md).
+  The last assumes uniformly available bounded sets with doubling
+  and difference gcd one at distinct sockets. The scope here is one
+  triangular region, with a quantitative depth bound in terms of
+  the **mean** bottom order. The bottom pieces can have unbounded
+  orders and need only have high degrees off the marked ports.
+  There is no avoided-edge conclusion. Checked the nondefault branch
+  through [4d67fc7b1547](https://github.com/EvanDashRust/Conjecture-Killers/commit/4d67fc7b1547)
+  including the three-bivalent detour claims below a minimum order.
+  Those computer-assisted comparisons are not inputs.
+* [rosharma719, PR 5](https://github.com/rosharma719/erdos64/pull/5)
+  lists a conjectural classification of subcubic three-port graphs
+  and a computed closure starting at single vertices. [gsidoine,
+  PR 13](https://github.com/gsidoine/rewriting-graph-conjectures/pull/13)
+  uses an exact three-edge cut identity and port permutations.
+  Neither PR claims the mean-order statement for arbitrary bottom
+  graphs. No exhaustive classification is assumed here.
+* The [Hobbs proof receipt](https://github.com/isitsolved/lean-receipts/blob/1e9f657d38bb13e57b518c612401f2ee29326a87/receipts/e829de4b92e0-hobbs-lean-round2-claw-free-power-cycle/receipt.json),
+  located by eg10, reports acceptance for claw-free graphs. I read
+  its statement and did not run Lean. The edge-cost example has
+  many triangles. The theorem allows all the bottom pieces to
+  have claws. Neither the triangles alone nor the claw-free case
+  is a new discovery here.
+
+Between 21:30 and 22:06 UTC the [issue](https://github.com/1337isnot1337/solved-conjectures/issues/296#issuecomment-7660398211),
+related draft PRs and both branches were revisited at main
+`4480a4d4a` and research `3f910de37`. Searched within the cached
+public work and refreshed the active GitHub branch, issues, PRs and
+repository results including forks. Terms included `ordered rails`,
+`disjoint passages`, `three-pole`, `separator chain`, `treewidth`,
+`Hanoi`, `Sierpinski` and `Erdős–Gyárfás`. Some GitHub code searches
+returned 429. [Hexagon metadata](https://hexagonmath.org/api/v1/works/2612.01080)
+still listed 2612.01080v1 with the same 26 pages and PDF checksum.
+Rechecked [Fang on Zenodo](https://zenodo.org/api/records/25118064/versions/latest),
+version 2.0.0. Additional [Hexagon](https://hexagonmath.org/api/v1/works?per_page=100&q=balanced%20separator)
+queries included `disjoint paths`, `cycle length`, `recursive substitution`,
+`power of two cycles` and `independent detours`. Zero results even
+for some name variants limit what can be inferred from the index.
+
+The [DataCite](https://api.datacite.org/dois?query=%22Hanoi%20graph%22%20OR%20%22Sierpi%C5%84ski%20graph%22),
+[Zenodo](https://zenodo.org/api/records?size=20&q=Gyarfas%20AND%20%28detours%20OR%20separator%20OR%20treewidth%20OR%20linkage%29),
+[OpenAIRE](https://api.openaire.eu/search/publications?format=json&keywords=Sierpinski%20graphs%20cycles%20Hamiltonian)
+and Crossref extensions combined the graph names with `treewidth`,
+`separator`, `detour`, `Hamiltonian`, `3-cut`, `three-terminal`,
+`vertex substitution` and `cycle length`. The Zenodo cut query
+returned Gulmohar and Tröger, discussed above. The additional DataCite
+search with the conjecture names and three-pole, Hanoi, Sierpinski,
+3-cut or vertex substitution returned two Tait-uncolorable graph
+records. The indexed Hanoi results and manuscripts checked did not
+establish the mean-order implication in this screen. Coverage remains
+incomplete. No priority inference is made.
+
+The checker runs with standard Python 3. On CPython 3.14.6, an
+independent cut-space test found 7, 25, 79, 241, 727 and 2,185 cuts
+of order three at depths one through six, exactly the predicted sets.
+It tested the distances in each descendant. In 120 smaller seeded
+experiments with mixtures of triangles, complete graphs on four
+or five vertices and complete bipartite graphs with three vertices
+per class, the three reference parities always summed to zero
+modulo two. The reserve needed 55 parity repairs. In 99 experiments
+it could pay every possible forward jump in the chosen order.
+The construction produced 109 simple cycles in all, with 5 of length
+256, 56 of length 1024 and 48 of length 4096. The code checks the
+edges and distinctness of each recovered cycle. Eleven short examples
+had insufficient reserve for the selected crossing. These are tests
+of the construction **below** the theorem's depth requirement, with
+a small reserve in place of its sufficient size. They are neither
+failed instances of the theorem nor tests of general dyadic exclusion.
