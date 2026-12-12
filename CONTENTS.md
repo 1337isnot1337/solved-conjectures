@@ -147,7 +147,7 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Gyárfás–Sumner for set-defined classes and shift subgraphs](results/gyarfas-sumner-set-defined/) | For each forest and fixed tuple dimension, excluding that induced forest bounds chromatic number polynomially in clique number on every set-defined graph. A separate theorem permits arbitrary edge deletions in any fixed number of shift constituents, answering Adenwalla et al. Problems 1.13 and 1.14. General Gyárfás–Sumner remains open. | ⬜ Not formalized | [Proof](results/gyarfas-sumner-set-defined/PROOF.md) · [Source and checks](results/gyarfas-sumner-set-defined/AUDIT.md) · [Shift theorem](results/gyarfas-sumner-set-defined/shift/README.md) |
+| [Gyárfás–Sumner for edge-stable graphs and shift subgraphs](results/gyarfas-sumner-set-defined/) | For every fixed forest and bound on neighborhood Littlestone dimension, excluding that induced forest bounds chromatic number polynomially in clique number. An explicit exponent is available for all set-defined classes. A separate theorem permits arbitrary edge deletions in any fixed number of shift constituents, answering Adenwalla et al. Problems 1.13 and 1.14. General Gyárfás–Sumner remains open. | ⬜ Not formalized | [Rank proof](results/gyarfas-sumner-set-defined/edge-stable/PROOF.md) · [Audit](results/gyarfas-sumner-set-defined/edge-stable/AUDIT.md) · [Tuple proof](results/gyarfas-sumner-set-defined/PROOF.md) · [Shift theorem](results/gyarfas-sumner-set-defined/shift/README.md) |
 
 ## Dense color-critical graphs
 

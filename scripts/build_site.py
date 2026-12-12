@@ -145,7 +145,7 @@ STATUS_LABEL_SLUGS = {
     "Soukup’s complementary graph product problem": "soukup-complementary-graph-product",
     "Bourin’s crossed-Heinz common-shift theorem": "bourin-crossed-heinz",
     "Bourin’s crossed-Heinz partial theorems": "bourin-crossed-heinz",
-    "Gyárfás–Sumner for set-defined classes and shift subgraphs": "gyarfas-sumner-set-defined",
+    "Gyárfás–Sumner for edge-stable graphs and shift subgraphs": "gyarfas-sumner-set-defined",
     "Erdős’s arbitrary-cardinal bipartization conjecture": "erdos-arbitrary-cardinal-bipartization",
     "Steinerberger’s one-sided delay rigidity conjecture": "steinerberger-one-sided-delay-rigidity",
     "Buys–van den Heuvel–Kang’s average-degree occupancy conjecture": "buys-van-den-heuvel-kang-occupancy",

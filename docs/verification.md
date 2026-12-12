@@ -68,9 +68,11 @@ python3 scripts/verify_lean_target.py \
   --out /tmp/fu-tang-han-zeng-gamma-check
 ```
 
-## Gyárfás–Sumner for set-defined classes and shift subgraphs
+## Gyárfás–Sumner for edge-stable graphs and shift subgraphs
 
-Read the [proof for arbitrary set-defined classes](../results/gyarfas-sumner-set-defined/PROOF.md) and [audit](../results/gyarfas-sumner-set-defined/AUDIT.md). Run `python3 results/gyarfas-sumner-set-defined/check.py` to test 4,262 small placement histories and the two negative controls. For [Adenwalla et al. Problems 1.13 and 1.14](../results/gyarfas-sumner-set-defined/shift/README.md), run `python3 results/gyarfas-sumner-set-defined/shift/check.py` to check the tuple reduction on eight labels and enumerate paths in small depth graphs. Both scripts use the standard library with assertions enabled. The proofs for unrestricted sizes are written.
+For the [edge-stable theorem](../results/gyarfas-sumner-set-defined/edge-stable/PROOF.md), see the [source and audit](../results/gyarfas-sumner-set-defined/edge-stable/AUDIT.md). Run `python3 results/gyarfas-sumner-set-defined/edge-stable/check.py` for the incidence, interaction and clique-index tests on all 1,099 labeled simple graphs of orders one through five.
+
+Read the [proof for arbitrary set-defined classes](../results/gyarfas-sumner-set-defined/PROOF.md) and [audit](../results/gyarfas-sumner-set-defined/AUDIT.md). Run `python3 results/gyarfas-sumner-set-defined/check.py` to test 4,262 small placement histories and the two negative controls. For [Adenwalla et al. Problems 1.13 and 1.14](../results/gyarfas-sumner-set-defined/shift/README.md), run `python3 results/gyarfas-sumner-set-defined/shift/check.py` to check the tuple reduction on eight labels and enumerate paths in small depth graphs. All three scripts use the standard library with assertions enabled. The proofs for unrestricted sizes are written.
 
 ## Erdős’s nine-color critical graph conjecture
 

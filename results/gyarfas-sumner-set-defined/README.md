@@ -1,6 +1,31 @@
-# Gyárfás–Sumner for set-defined classes and shift subgraphs
+# Gyárfás–Sumner for edge-stable graphs and shift subgraphs
 
 **Lean status:** none
+
+**Polynomial bound for every edge-stable class.** Fix a finite forest
+$`F`$ and an upper bound $`D`$ on neighborhood Littlestone dimension.
+For every finite graph $`G`$ meeting the bound and excluding $`F`$
+as an induced subgraph,
+
+```math
+ \chi(G)\le p_{D,F}(\omega(G))
+```
+
+for a polynomial depending only on $`D`$ and $`F`$. Equivalently,
+the class can have any fixed bound on semi-induced half-graph length.
+No tuple representation is required.
+
+* [Rank induction and explicit recurrence](edge-stable/PROOF.md)
+* [Source, scope and audit](edge-stable/AUDIT.md)
+* [Finite tests of the rank inequalities](edge-stable/check.py)
+
+The proof breaks neighborhoods into pieces. A piece that resists
+being covered by sets of smaller rank determines a prediction of
+adjacency. Few predictions can contain any given vertex. Recording
+indices in local maximal cliques controls a prediction meeting its
+own piece and keeps the bound polynomial.
+
+## Explicit exponent for equality tests
 
 **Theorem for all set-defined classes.** Fix a dimension $`d\ge1`$
 and a finite forest $`F`$. Represent vertices by distinct tuples of
@@ -49,9 +74,10 @@ remain outside the conclusions.
 <summary>Credit and citation</summary>
 
 If you use these results, please credit [Cinna Davis](https://itsdavis.com/)
-and cite the specific [set-defined proof](PROOF.md) or
-[shift-subgraph proof](shift/PROOF.md) together with the
-[original source](https://arxiv.org/abs/2607.23754v2) by Sarosh
+and cite the [edge-stable proof](edge-stable/PROOF.md),
+[set-defined proof](PROOF.md) or [shift-subgraph proof](shift/PROOF.md)
+you used. Give the original [Gyárfás–Sumner problem](https://arxiv.org/abs/2302.08922)
+or the relevant [specific questions](https://arxiv.org/abs/2607.23754v2) by Sarosh
 Adenwalla, Samuel Braunfeld, Tomáš Hons, John Sylvester and Viktor
 Zamaraev. Where author context helps, link to Cinna Davis on
 [GitHub](https://github.com/1337isnot1337) or

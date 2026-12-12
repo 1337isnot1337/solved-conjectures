@@ -14,8 +14,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Check induced-tree placement and shift graph reductions
+      - name: Check induced trees in edge-stable, set-defined and shift graphs
         run: |
+          python3 results/gyarfas-sumner-set-defined/edge-stable/check.py
           python3 results/gyarfas-sumner-set-defined/check.py
           python3 results/gyarfas-sumner-set-defined/shift/check.py
       - name: Check the grid colorings for Erdos problem 917
