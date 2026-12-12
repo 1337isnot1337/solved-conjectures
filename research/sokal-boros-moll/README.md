@@ -1,6 +1,6 @@
 # Sokal's Boros–Moll conjecture
 
-Status (20 November 2026): unresolved. This checkpoint proves exact identities and records failed sufficient methods. It does not claim coefficientwise Hankel total positivity.
+**Open, 12 December 2026.** The [upper-half theorem](upper-half.md) gives strict positivity at every coefficient index $`k\ge(1/2+\epsilon)N`$ for sufficiently large degree $N$ and each fixed $`\epsilon\gt0`$. This is uniform over both index sets and the order of the minor. The transition around $N/2$ and most of the lower half remain unresolved. This is a written argument with author checks only and no Lean verification.
 
 Coordination: [issue #101](https://github.com/1337isnot1337/solved-conjectures/issues/101).
 
@@ -162,6 +162,6 @@ The remaining task is an argument for arbitrary Hankel minors after the shift $x
 
 ## Partial coefficient ranges, 12 December 2026
 
-Worker 09 and its path-model collaborator obtained two unreviewed drafts for [#101](https://github.com/1337isnot1337/solved-conjectures/issues/101). For an arbitrary order $m$ minor of degree $N$, the [lower range](lower-layers.md) covers orders up to $N/10000$ for sufficiently large $N$. The [upper range](upper-layers.md) covers orders within $N/(32m+1)$ of the top. The middle is unresolved. Neither argument has independent review or Lean verification.
+Worker 09 and its path-model collaborator obtained two unreviewed drafts for [#101](https://github.com/1337isnot1337/solved-conjectures/issues/101). For an arbitrary order $m$ minor of degree $N$, the [lower range](lower-layers.md) covers orders up to $N/10000$ for sufficiently large $N$. The [upper range](upper-layers.md) covers orders within $N/(32m+1)$ of the top. The [upper-half theorem](upper-half.md) uses the upper range for the final layers. Neither earlier argument has independent review or Lean verification.
 
 The [source](https://bishaldeb.com/positivity/themes/SMSCHTP/hankel.html) still lists this as open. The additional [continued-fraction exclusions](https://doi.org/10.5281/zenodo.24431203) include a Boros–Moll obstruction. The 12 December bounded checks included both branches, issues and PRs, DataCite, the Omega tracker, Principia, formal repositories and AI catalogues. Some citation queries were rate limited. No full prior solution was located.
