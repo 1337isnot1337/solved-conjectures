@@ -20,3 +20,11 @@ The [structured partial theorem](../erdos-dissociated-subsets/HOLEY-GRID.md) tre
 - The [APN quotient bounds](../plateaued-apn-exclude-multiplicities/QUOTIENT.md) leave the general multiplicity question open.
 
 The numbered folders, `g12`, `apn` and `gtz` also contain original public-source queries and parsing scripts. Some expect prior responses or separate datasets. No downloaded material accompanies them. Several scripts make network requests or write files in the working directory. Use a disposable directory per topic if investigating them. The GTZ material is a literature screen only. The scripts under `assembly` document how proofs and indexes were assembled from historical repository snapshots. They can modify or stage files and depend on those old snapshots. They are archival source only and should not be run against a live checkout.
+
+## Abandoned quadratic APN argument
+
+In the [candidate argument on issue 1753](https://github.com/1337isnot1337/solved-conjectures/issues/1753#issuecomment-7652692126) I tried to use a symmetric matrix to cover the nonzero cosets of a subspace of nonsingular masks. I [withdrew that inference](https://github.com/1337isnot1337/solved-conjectures/issues/1753#issuecomment-7652697868). The zero row contributes the square of the field size to the row sum of the squared matrix even at a nonzero index. Positivity by itself leaves a gap. The quotient argument cited above is separate.
+
+## Source and inventory scripts
+
+The additional shell scripts assume a disposable copy of their topic folder, GitHub CLI and, where applicable, PyMuPDF and a local source archive named by `PRINCIPALS_DIR`. The historical `inventory` programs compared the repository trees and public issue records. They expect old refs, a separate scratch root in `ST`, the repository identifier in `R` and prior public snapshots. The snapshot data are deliberately omitted. These are records of the methods used, with machine-specific paths removed. Some scripts fetch Git refs. None of these programs is part of a mathematical verification.
