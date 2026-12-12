@@ -19,6 +19,8 @@ The [three-input argument for four-sets](four.md) also gives
 ```
 Together with the two-input even case in [the original Theorem 3](https://fanchung.ucsd.edu/ron/papers/82_05_hypergraph_decomposition.pdf#page=10), this handles every fixed input count in uniformity four.
 
+The [asymmetric tree estimate](strip-cost.md) also gives the full deletion budget **below** the critical window for one fewer input than positions, in every uniformity at least five. It uses a [new ordering lemma](strip-order.md). The [exact checks](strip_check.py) test 6,480 small orderings. This estimate alone leaves the transition window unresolved.
+
 ## The critical edge count when k is at least r
 
 Throughout the upper bound for k at least r let
