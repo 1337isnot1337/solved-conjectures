@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Triangle-free packing at every order
+
+The [all-orders proof](results/abss-triangle-free-packing/ALL-ORDERS.md) extends the answer to Allen, Böttcher, Skokan and Sudakov to the range of comparable degrees up to a small constant times $`\sqrt{n\log n}`$. The [audit](results/abss-triangle-free-packing/ALL-ORDERS-AUDIT.md) explains the dependence on the smaller degree. This strengthens the same result and keeps its verification status.
+
 ## 11–12 December 2026 — Catalogue additions
 
 The [publication record for 11–12 December](docs/history-2026-12-11-12.md) links the proofs, counterexamples, source records and verification details for the new catalogue entries.

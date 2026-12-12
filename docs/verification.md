@@ -4,7 +4,9 @@ New to the repository? Complete the [setup and local smoke tests](setup.md) firs
 Run the result-specific commands below from the repository root; their additional
 dependencies and proof scope are separate from the site checks.
 
-## Allen–Böttcher–Skokan–Sudakov’s triangle-free packing question
+## Allen–Böttcher–Skokan–Sudakov’s triangle-free packing question (all orders)
+
+Run `python3 results/abss-triangle-free-packing/check_all_orders.py` to check 1,296 products across an edge, 1,458 in the same row, 21 return identities and six rotations. The [all-orders audit](../results/abss-triangle-free-packing/ALL-ORDERS-AUDIT.md) describes the examples and the scope of these checks.
 
 Run `python3 results/abss-triangle-free-packing/check.py` to verify the power margins and enumerate the proposal laws on two copies of a square and two copies of a triangle. The [self-audit](../results/abss-triangle-free-packing/AUDIT.md) gives the expected counts and limitations. The [written proof](../results/abss-triangle-free-packing/PROOF.md) is independent of these finite checks.
 

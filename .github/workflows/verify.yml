@@ -139,6 +139,8 @@ jobs:
         run: python3 results/jeffries-hypertournaments/verify.py
       - name: Check triangle-free packing estimates and proposal laws
         run: python3 results/abss-triangle-free-packing/check.py
+      - name: Check products and rotations for all-orders triangle-free packing
+        run: python3 results/abss-triangle-free-packing/check_all_orders.py
       - name: Check the finite cases of Cilleruelo's infinite sequence construction
         run: python3 results/cilleruelo-infinite-quasi-sidon/verify.py
       - name: Check the ten-cycle routing and sampled-line argument
