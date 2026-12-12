@@ -146,3 +146,44 @@ in [issue 1610](https://github.com/1337isnot1337/solved-conjectures/issues/1610)
 The [first bound](https://github.com/1337isnot1337/solved-conjectures/commit/c5c7ac111d4064e81687acc05584274e47589dca)
 and the [grouped argument](https://github.com/1337isnot1337/solved-conjectures/commit/62e04513d2275fc8ad1c7b564826d5d27afa4c4f)
 were first recorded on 11 December 2026.
+
+## The logarithmic question
+
+The [additional estimates](LAYERS.md) concern the upper bound in
+[Conlon, Fox and Sudakov, Conjecture 2.16](https://people.math.ethz.ch/~sudakovb/ramsey-survey.pdf#page=19).
+The [preprint, v3, p. 14](https://arxiv.org/pdf/1501.02474v3#page=14)
+and the [published chapter, p. 66](https://doi.org/10.1017/CBO9781316106853.003)
+agree. [Fox, He and Wigderson](https://arxiv.org/pdf/2105.02383#page=4)
+also discuss this question in their introduction. Their negative
+result is for directed graphs. [Fox and Sudakov, Theorems 2.1 and 3.1](https://people.math.ethz.ch/~sudakovb/2remarks-burr-erdos.pdf)
+give the earlier estimates compared in the proof.
+
+For the supplementary target the 12 December search included those
+identifiers and formulations, author sites, arXiv, the chapter's
+247 Semantic Scholar citations, the repository, proof registries
+and available local catalogues above. OpenAlex's forward queries
+were rate limited. I found neither a general resolution nor an
+earlier proof giving this range of growing degeneracy for general
+graphs. The search and initial scope are recorded in
+[the tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1610#issuecomment-7640066162).
+
+**Proof checks.** In (A) the chosen colour is determined *after*
+preparing all steps. Steps of the unused colour cost host vertices
+but preserve containment of every later working set in the earlier
+ones. In (B) the iteration uses the full graph even for vertices
+outside the current set. A bounded weighted sum prevents the
+simultaneous updates from propagating indefinitely. The term
+$`N_H(S_{j+K})`$ forbids neighbours in layers starting at
+$`j+K+1`$. Therefore every ratio of host sizes needed in the
+score argument spans at most $`2+K/g`$ groups, including at a
+family stop.
+
+**Further finite checks.** The same verifier compares the simultaneous
+set iteration with a local computation of ranks, where rank is layer
+index minus one. It uses smaller degree cutoffs to obtain nontrivial
+instances. There are 2,210 comparisons across all labelled graphs on
+one through five vertices with two span bounds each and three
+rooted trees with extra leaves and four span bounds each.
+There are also 210 tests of inequalities for (A) and (B) using dyadic
+upper approximations to square and cube roots. Both proofs are
+asymptotic and do not depend on these numerical tests.
