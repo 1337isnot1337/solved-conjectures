@@ -20,6 +20,22 @@ The [matrix construction](results/erdos-584-strong-c6/) separates strong and ord
 
 [The proof](results/erdos-361-critical/PROOF.md) gives the eventual exact maximum for every fixed positive integer cutoff parameter. It separates two limiting densities at the same least nondivisor and [determines the optimal inverse range](results/erdos-361-critical/RANGE.md). See the [source and verification record](results/erdos-361-critical/REVIEW.md) for the limits of the real-cutoff results and finite tests. No independent review or Lean verification.
 
+## 11 December 2026 — Erdős–Freud sumsets and quasi-Sidon sets
+
+[The construction](results/erdos-819-quasi-sidon/) gives leading coefficient 1/2 in Erdős 819, matches the autoconvolution upper bound in 840 and gives the limiting maximum sumset size at every fixed positive density parameter in Pikhurko's Problem 11. It uses the earlier example with sparse differences to separate representations of sums in short intervals. The [proof and self-audit](results/erdos-819-quasi-sidon/sharp/REVIEW.md) include exact finite checks. Independent review and Lean verification are outstanding. The second-order term in 819 and the numerical evaluation of the continuous constant remain open.
+
+## 12 December 2026 — The range of finite additive 2-bases
+
+[Rohrbach’s two-stamp problem](results/rohrbach-finite-bases/) has a variational asymptotic for the minimum basis size and the maximum range. The construction gives exact interval coverage and a [rational lower bound](results/rohrbach-finite-bases/witness.md) above 0.40316 for the range coefficient, refuting the value attributed to Kevin Ford by Alzahrani. The [finite brackets](results/rohrbach-finite-bases/brackets.md) converge from both sides. Mrose had already ruled out the proposed coefficient 2 for the minimum. The new work is a written proof with a [self-audit](results/rohrbach-finite-bases/REVIEW.md) and exact finite checks. Independent review and formal verification are outstanding.
+
+## 12 December 2026 — The postage stamp problem at every fixed order
+
+[Faust–Tait’s convergence question](results/faust-tait-postage-limit/) has a positive answer for both integer and nonnegative denominations. The proof converts convolution bounds into exact integer covers, giving a factorial-scale estimate, an iterated size coefficient of $`1/e`$ and a [restricted version](results/faust-tait-postage-limit/restricted.md) from order three on. The argument is independent of the estimates in the withdrawn source. The [audit](results/faust-tait-postage-limit/REVIEW.md) records the finite checks and scope. Independent review and formal verification are outstanding.
+
+## 12 December 2026 — Extremal two-stamp bases are eventually asymmetric
+
+The [negative answer to Kohonen’s Question 3](results/kohonen-extremal-symmetry/) follows from an upper bound on the range of nearly symmetric admissible bases and the [ordinary two-stamp construction](results/rohrbach-finite-bases/). Controlling the imaginary part of the Fourier transform extends the obstruction to [all restricted bases](results/kohonen-extremal-symmetry/restricted.md), with a strict gap between the limiting range coefficients. The [self-audit](results/kohonen-extremal-symmetry/REVIEW.md) records the large-size qualification. Independent review and formal verification are outstanding.
+
 ## 8 December 2026 — Window moments for Erdős’s minimum overlap problem
 
 Records the reviewed reconstruction of a balanced profile from degree-two moment tables, with an explicit convergence rate, and the two-prefix exclusion for three published mixtures. The exact minimum-overlap constant remains open. [Proof and review](results/erdos-36-minimum-overlap/)

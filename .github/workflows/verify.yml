@@ -24,6 +24,19 @@ jobs:
         run: |
           python3 results/erdos-1095-uniform-lcm/witnesses.py
           python3 results/erdos-1095-uniform-lcm/bridge.py
+      - name: Check the Erdős–Freud sumset constructions and integer lift
+        run: |
+          python3 results/erdos-819-quasi-sidon/check.py
+          python3 results/erdos-819-quasi-sidon/check_digits.py
+          python3 results/erdos-819-quasi-sidon/sharp/verify.py
+      - name: Check the finite two-stamp witness and covering construction
+        run: |
+          python3 -I -B results/rohrbach-finite-bases/certificate.py
+          python3 -I -B results/rohrbach-finite-bases/verify.py
+      - name: Check fixed-order postage stamp arithmetic
+        run: python3 -I -B results/faust-tait-postage-limit/verify.py
+      - name: Check the Fourier obstruction to symmetric and restricted two-stamp extremizers
+        run: python3 -I -B results/kohonen-extremal-symmetry/verify.py
       - name: Check Shiu's overlapping harmonic cancellation intervals
         run: python3 results/shiu-harmonic-denominators/check_example.py
       - name: Check Soukup equality relations on four-by-four shores
