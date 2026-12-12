@@ -1,6 +1,6 @@
 # Erdős 1045 and the odd regular polygon
 
-**Partial result, 11 December 2026.** [Issue 1363](https://github.com/1337isnot1337/solved-conjectures/issues/1363)
+**Partial result, 12 December 2026.** [Issue 1363](https://github.com/1337isnot1337/solved-conjectures/issues/1363)
 tracks [Cambie, Decadt, Dong, Hu and Tang, Conjecture 4(i)](https://arxiv.org/pdf/2603.07088).
 For every odd $`n\ge3`$, is the regular polygon the unique maximizer up to
 isometry and relabelling of the product of all ordered pair distances
@@ -36,18 +36,28 @@ in the vertex index, and their successive differences are at most 0.3
 times the corresponding angular gaps. The proof works for every order
 from four on and includes a sharp perimeter inequality.
 
+A [separation and covering estimate](separation.md) treats both
+parities. In every maximizing configuration, the $`k`$-th nearest
+neighbor of each point is at distance at least $`k/(8(n-1))`$. At
+order 17 the separate finite-order bound gives a minimum distance
+greater than $`0.0199`$. This supplies an explicit constraint of the kind
+asked for in [Eren, Problem 9.6](https://doi.org/10.5281/zenodo.23730135).
+Whether this simplifies the numerical verification of any further
+odd order is open.
+
 The two geometric criteria also apply below the effective cutoff.
 The even-order symmetry and classification
 questions have a [separate campaign](https://github.com/1337isnot1337/solved-conjectures/issues/1379).
 
 [Sources and scope](audit.md) record the prior-art check. The proof is written,
 without independent review or Lean verification. Run the [numerical
-cross-check](check.py) and rational margin checks for [the earlier estimate](check_constants.py)
-and [the current bound](check_thousand.py)
+cross-check](check.py) and rational margin checks for [the earlier estimate](check_constants.py),
+[the current cutoff](check_thousand.py) and [separation](check_separation.py)
 with Python 3 in this directory.
 
 ```sh
 python3 check.py
 python3 check_constants.py
 python3 check_thousand.py
+python3 check_separation.py
 ```

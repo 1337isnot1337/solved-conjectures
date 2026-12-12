@@ -112,3 +112,40 @@ a separate estimate from the almost opposite pairs. The [exact
 arithmetic script](check_thousand.py) checks scalar margins.
 It does not verify the analytic proof. This result has no independent
 review or formal verification.
+
+## Uniform separation and covering, 12 December 2026
+
+[Eren's paper, page 16, Problem 9.6](https://doi.org/10.5281/zenodo.23730135)
+asks for a lower bound on side lengths to help with short-side windows.
+The [order 17 preprint](https://doi.org/10.5281/zenodo.24664002)
+reports a window verification conditional on the earlier reduction.
+Its abstract describes a constraint involving a short side and its two
+corners. [Hu's eventual regularity argument](https://github.com/Rogerhu12/Erdos1045/blob/278303faeaad3d74b9e6eac8a82e2fe51e390a28/paper/Erdos1045.pdf)
+already supplies stronger spacing information for sufficiently large
+orders. In particular no new asymptotic regularity is claimed here.
+Our bounds have explicit constants for every order, including the
+orders where a maximizing shape is unknown.
+
+I repeated the problem-page, claim, repository, bibliographic and result
+index searches for the odd-order problem and searched for Eren's
+question, short sides, corner exponents and separation of Fekete points.
+The literature on [spacing of Fekete points](https://www.math.auckland.ac.nz/~waldron/Preprints/Spacing/INDAG161.pdf)
+includes bounds for fixed sets and other metrics. The use of Lagrange
+polynomials and exterior conformal maps for such bounds is classical.
+Here an inscribed lens and the shrinking slope bound control the changing
+set with explicit constants. I found no prior statement of the same
+finite-order bounds. This search gives no assurance of priority and some
+API requests were rate-limited.
+
+In the [spacing proof](separation.md) I checked the sign of the
+sector inequality, the inverse fractional linear map, the pole at one,
+the total angle factor in the circular mean and the direction of
+Jensen's bound when some zeros are outside the averaging circle.
+The improvement in the slope uses only the comparison with the roots
+of unity, so there is no dependence on an odd-order extremality
+conclusion. The [exact arithmetic check](check_separation.py)
+bounds the constants including the transition between the two choices
+of lens. It does not verify the analytic argument. I have not run a
+window certificate with these bounds. The general odd-order problem
+is still unsettled here. The argument has had no independent review
+or Lean verification.
