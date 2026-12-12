@@ -86,7 +86,7 @@ Run `python3 three.py` with assertions enabled in this directory. The [checker](
 
 ## The crossing at 79/280
 
-[The first middle crossing](MIDDLE.md) uses the earlier lower envelope, constructions, crossing reduction and upper-point intervals of [ChanTinPing, supplement S4](https://github.com/ChanTinPing/Erdos-361/blob/a38a1eef97dee85f04db2d99a90a4cf3857c71c7/paper/supplement.pdf#page=12). That proof gives the limit as the least nondivisor tends to infinity. The new conclusion holds on all multiples of 420. We also obtain the threefold residue reduction at the next two crossings from S5 and S6. The distribution of the elements at those cuts still needs analysis.
+[The first middle crossing](MIDDLE.md) uses the earlier lower envelope, constructions, crossing reduction and upper-point intervals of [ChanTinPing, supplement S4](https://github.com/ChanTinPing/Erdos-361/blob/a38a1eef97dee85f04db2d99a90a4cf3857c71c7/paper/supplement.pdf#page=12). That proof gives the limit as the least nondivisor tends to infinity. The new conclusion holds on all multiples of 420. We also obtain the threefold residue reduction at the next two crossings from S5 and S6. The next proof analyzes the distribution of the elements at those cuts.
 
 Run `python3 middle.py` and `python3 middle-windows.py` with assertions enabled in this directory. [The first](middle.py) uses [integer linear inequalities](linear.py). It checks 263 ordinary cases and 33 additional cases at the first crossing. At each later crossing it checks 192 ordinary cases and 23 additional ones including the reductions and exceptional supports in Sections 2–4. A separate C++ enumeration in the proof development gave the same 263 ordinary pairs up to unit scaling. [The second program](middle-windows.py) certified 53 intervals and 437 boxes. Neither published checker depends on a numerical optimization library.
 
@@ -94,6 +94,14 @@ Run `python3 middle.py` and `python3 middle-windows.py` with assertions enabled 
 
 I checked the sparse branch at equality of the half cutoff, the movement of zero in the support normalization, and the period when the fully occupied cosets omit zero at order eight. A separate argument in Section 2 rules out that last possibility. I also checked the comparison of deficits across the two cutoffs, the active indices in the interval check, and the assumptions needed for the last two layers of S4. This is a self-audit.
 
-The [continuing problem](https://github.com/1337isnot1337/solved-conjectures/issues/1512) still includes $q(t)\ge8$ in $2/7<c<19/60$ and the part between one third and one half, with reflection.
+## The crossings at 921/3080 and 67/220
+
+[The proof through one third](TRANSITIONS.md) uses the constructions, lower envelope, choice of crossings, adjustable modulus and final two- and three-layer arguments from [ChanTinPing, supplement S5 and S6](https://github.com/ChanTinPing/Erdos-361/blob/a38a1eef97dee85f04db2d99a90a4cf3857c71c7/paper/supplement.pdf#page=15). We give the extensions to arbitrary multiples of 420, including bounded orders. We use the exceptional supports from the preceding proof, control small members by interval enclosures and exclude obstructions to the gap and the earliest mass by using a fifth summand in dense windows. The limit in the case of a growing least nondivisor was already known.
+
+Run `python3 transitions.py` with assertions enabled and `c++ -O2 -std=c++17 transitions.cpp -o transitions` followed by `./transitions`. The [arithmetic checks](transitions.py) include 820 support and target pairs modulo eleven, endpoint inequalities and the four vertices in the last interval calculation. The [interval proof](transitions.cpp) covered 397 intervals, including 75 already covered by earlier gaps, and 91,012 boxes. The optimized run and a build with undefined-behavior checks and standard library assertions agreed.
+
+I checked the order of the threshold trims, the use of earlier gaps and their inverse dilates, the sizes of the two window deficits for even and odd orders, and the case where the full support reaches the target but a shorter support does not. The proof keeps the contribution of the third layer in (9) and uses a separate argument at the upper end of the range of (10). This is a self-audit.
+
+The [continuing problem](https://github.com/1337isnot1337/solved-conjectures/issues/1512) still includes the part strictly between one third and one half and its reflection.
 
 No effective threshold, independent review, external refereeing or Lean verification is claimed. The [temporary review waiver](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies.
