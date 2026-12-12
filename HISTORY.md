@@ -2,7 +2,7 @@
 
 ## 12 December 2026 — Quantum Schrijver and Bethe inequalities
 
-[The proof and counterexample](results/quantum-schrijver/bounds.md) answer Eriksson’s [Problems 8.1 and 8.3](https://airr.science/papers/ARR-2026-3CBHQHXKXX9VPRWM/versions/v1/ARR-2026-3CBHQHXKXX9VPRWM-v1.pdf#page=19). The two lower inequalities follow from a rank-one expansion and Anari and Oveis Gharan’s polynomial pairing theorem. Optimization over congruences gives a stronger variational lower bound. The proposed upper bound fails by an unbounded factor in each dimension from two on. [Source and proof audit](results/quantum-schrijver/AUDIT.md) · [Issue 1706](https://github.com/1337isnot1337/solved-conjectures/issues/1706). No independent review or Lean verification.
+[The proof and counterexample](results/quantum-schrijver/bounds.md) answer Eriksson’s [Problems 8.1 and 8.3](https://airr.science/papers/ARR-2026-3CBHQHXKXX9VPRWM/versions/v1/ARR-2026-3CBHQHXKXX9VPRWM-v1.pdf#page=19). The two lower inequalities follow from a rank-one expansion and Anari and Oveis Gharan’s polynomial pairing theorem. Optimization over congruences gives a stronger variational lower bound. The proposed upper bound fails by an unbounded factor in each dimension from two on. The [order-three supplement](results/quantum-schrijver/sharp-three.md) proves the sharp 7/4 lower factor in the first part of Problem 8.2. [Source and proof audit](results/quantum-schrijver/AUDIT.md) · [Issue 1706](https://github.com/1337isnot1337/solved-conjectures/issues/1706). No independent review or Lean verification.
 
 ## 11 December 2026 — Exact forbidden subset sums
 

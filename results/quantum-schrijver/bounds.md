@@ -186,4 +186,4 @@ Otherwise compactness gives a tuple with each $`Q_i`$ supported on the correspon
 ```
 The ratio diverges as $`\varepsilon\downarrow0`$. Dividing each matrix by its trace preserves the ratio because $`\mathrm{tr}(Q_i)=1`$.
 
-This refutes the quantifiers of Problem 8.3. The example does not test a restriction to tuples also summing to $`I`$. Neither the sharp constant nor the asymptotic infimum in Problem 8.2 is addressed here.
+This refutes the quantifiers of Problem 8.3. The example does not test a restriction to tuples also summing to $`I`$. The [order-three supplement](sharp-three.md) proves the first assertion in Problem 8.2. Its asymptotic question remains separate.

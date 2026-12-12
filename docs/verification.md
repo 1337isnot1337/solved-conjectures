@@ -768,7 +768,7 @@ The [complete closure receipt](verification/rowland-20261124/receipt.json), fini
 
 ## Eriksson’s quantum Schrijver and Bethe conjectures
 
-Run `python3 -I -B results/quantum-schrijver/check_bounds.py` from the repository root. The script uses the standard library. It computes the two-dimensional counterexample and checks spectra, Hermitian mixed discriminants, inequalities and congruence invariance with exact arithmetic on 16 tuples. The [proof](../results/quantum-schrijver/bounds.md) is independent of these examples. See the [source and proof audit](../results/quantum-schrijver/AUDIT.md).
+Run `python3 -I -B results/quantum-schrijver/check_bounds.py` from the repository root. The script uses the standard library. It computes the two-dimensional counterexample and checks spectra, Hermitian mixed discriminants, inequalities and congruence invariance with exact arithmetic on 16 tuples. For the [order-three supplement](../results/quantum-schrijver/sharp-three.md), run `python3 -I -B results/quantum-schrijver/check_sharp_three.py` to check the adjugate identity, trace inequalities and sharp family on 32 triples. The [proof](../results/quantum-schrijver/bounds.md) is independent of these examples. See the [source and proof audit](../results/quantum-schrijver/AUDIT.md).
 
 ## Johnson's conjecture
 
