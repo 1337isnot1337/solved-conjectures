@@ -40,6 +40,10 @@ The [November proof of Tengely–Ulas–Zygadło Conjecture 3.3](https://github.
 
 [When every point meets one of the two longest lengths](results/erdos-132-rare-distances/middle-separation.md), a counterexample must have minimum separation in an explicit interval controlled by their gap. A [second criterion](results/erdos-132-rare-distances/middle-distances.md) uses how many points have a single neighbor at the second-largest distance. The [shorter-pair argument](results/erdos-132-rare-distances/shorter-pair.md) extends the angular argument to the full interval $d(1-d)\ge D^2-1$ after scaling the second-largest length to one and writing $D$ for the diameter. These criteria apply at every order above four. [Scope and checks](results/erdos-132-rare-distances/middle-audit.md)
 
+## 12 December 2026 — Diameter graphs of distance-product maximizers
+
+For [Erdős problem 1045](results/erdos-1045-even/), two tree motions and a Fourier estimate rule out a tree or a zero diameter multiplier at every order from 1,600 onward. The proof uses Puniru’s chord-layer entropy theorem. The partial result leaves the exact even-order graph and symmetry questions open. The ranked results table is unchanged.
+
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
