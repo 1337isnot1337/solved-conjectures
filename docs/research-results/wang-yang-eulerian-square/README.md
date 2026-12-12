@@ -4,6 +4,14 @@ Wang and Yang’s Conjecture 4.3 asserts strict positivity of all minors of $[A(
 
 **Proposition.** Every principal minor of the symmetric matrix $E$ is strictly positive, for arbitrary finite index sets. Every two-by-two minor of $E$ with increasing row and column indices is strictly positive. The principal-minor assertion inside Wang and Yang’s indexing uses rows $S$ and columns $S+1$, for finite $`S\subseteq\{1,2,\ldots\}`$.
 
+## All third-order minors
+
+[The order-three proof](order-three.md) gives strict positivity for the original square at arbitrary indices. It first controls the change in adjacent two-by-two minors along each antidiagonal. This allows a factorial normalization to be reversed for the three-by-three test. Higher orders in the original square remain open in general.
+
+The [normalized determinant identity](normalized.md) works at every order for $E(a,b)/(a+b+2)!$. This factor depends on both indices. The note includes a three-by-three example showing why multiplying back by the factorial needs a separate argument.
+
+The [order-three check](check_order_three.py) reproduces the coefficient bounds with rational interpolation and tests 27,225 minors. The [normalization check](check_normalized.py) tests the cofactor formula and the example. The authoring session checked the proofs, without independent review or Lean verification.
+
 ## A Gram integral
 
 Let $p_j$ denote the density of the sum of $j$ independent uniform variables on $[0,1]$, with $p_1$ the indicator of $(0,1)$ up to endpoints. The cardinal-spline formula gives $p_{a+b+2}(b+1)=E(a,b)/(a+b+1)!$. It also follows by inclusion–exclusion for the volume of a cube slice and the explicit formula for Eulerian numbers. The symmetry $p_j(x)=p_j(j-x)$ and convolution therefore give

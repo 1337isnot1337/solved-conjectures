@@ -44,6 +44,10 @@ jobs:
           python3 results/bourin-crossed-heinz/verify_gap_grid.py
           python3 results/bourin-crossed-heinz/verify_fixed_input_rank.py
           python3 results/bourin-crossed-heinz/verify_input_rank_schur.py
+      - name: Check the Eulerian square determinant identities
+        run: |
+          python3 docs/research-results/wang-yang-eulerian-square/check_normalized.py
+          python3 docs/research-results/wang-yang-eulerian-square/check_order_three.py
       - name: Check Stanley subdivision and repeated-branch reconstruction
         run: |
           python3 docs/research-results/stanley-tree-subdivisions/verify_leaf_surplus.py
