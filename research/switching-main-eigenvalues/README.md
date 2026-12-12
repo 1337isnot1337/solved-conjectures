@@ -2,7 +2,7 @@
 
 **Status: partial progress, not a resolution.** Research issue [#306](https://github.com/1337isnot1337/solved-conjectures/issues/306). Written mathematical proofs, with exact computational diagnostics for the modular criterion; not Lean verified. Priority and independent specialist review remain unestablished.
 
-**December 12 update.** The [rank criterion and general bound](KOSZUL.md) give a switching missing at most half the simple integer eigenvalues, rounded down, with every other eigenvalue main. In particular the missing count is at most a constant times the cube root of the number of edges. For trees a [different argument](SQUARES.md) hits every eigenvalue with rational square. These conclusions do not assert that the two signings agree.
+**December 12 update.** The [rank criterion and general bound](KOSZUL.md) give a switching missing at most half the simple integer eigenvalues, rounded down, with every other eigenvalue main. In particular the missing count is at most a constant times the cube root of the number of edges. For trees a [different argument](SQUARES.md) hits every eigenvalue with rational square. The [finite reduction](FINITE.md) shows how to add further conditions of sufficiently large dimension. It also gives decision procedures for individual graphs and for all graphs or all trees within a given maximum degree bound. The sizes of the universal tests can be enormous.
 
 ## Source and scope
 
