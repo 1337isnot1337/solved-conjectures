@@ -13,3 +13,7 @@
 - [Sources, priority, and verification scope](AUDIT.md)
 
 Direct written self-audit. No independent review or Lean formalization.
+
+## Hard placement-list complexity
+
+[Complete reduction](CYCLE-LIST-COMPLEXITY.md). The constrained problem is NP-complete for singleton and alternating-cycle placement factors, even for matching inputs. This is a barrier for the list approach, not a counterexample to BEC.

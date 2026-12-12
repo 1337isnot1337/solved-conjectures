@@ -24,7 +24,7 @@ See the [working catalogue on `research`](https://github.com/1337isnot1337/solve
 
 ## Partial results on open problems
 
-- **Bollobás–Eldridge–Catlin conjecture (partial).** The exact threshold holds in the matched-cluster model against arbitrary red for all quotient cycle factors and all bounded-degree quotient forests, under the stated size and degree hypotheses. The unrestricted conjecture remains open. [Proofs and audit](results/bec-matched-triangle-factors/). No independent review or Lean formalization.
+- **Bollobás–Eldridge–Catlin conjecture (partial).** The exact threshold holds in the matched-cluster model against arbitrary red for all quotient cycle factors and all bounded-degree quotient forests, under the stated size and degree hypotheses. The unrestricted conjecture remains open. [Proofs and audit](results/bec-matched-triangle-factors/). No independent review or Lean formalization. The [placement-list complexity](results/bec-matched-triangle-factors/CYCLE-LIST-COMPLEXITY.md) supplement proves hardness only for hard row and column lists.
 
 - **Erdős’s triangle-free bipartization conjecture (partial).** The sharp weighted bound holds for all four Vega families and all homomorphic preimages, allowing arbitrary missing template edges. The full conjecture remains open. [Written proof and independent review](results/erdos-23-vega/).
 
