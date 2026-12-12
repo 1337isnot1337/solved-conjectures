@@ -29,6 +29,13 @@ but $`O_c(1)`$ of the other vertices have exactly two neighbours
 among them.
 These bounds leave the exact value open.
 
+The [five-hub routing theorem](exact-routing.md) gives a planar
+construction with $30r$ nonhubs and maximum degree $12r$ for positive
+even $r$. It routes every pairing of the nonhubs for which paired
+vertices have disjoint sets of hub neighbours, plus some pairs with
+a common neighbour. Arbitrary pairings and the hub terminals are
+outside its scope. [Finite checks](exact-routing.py).
+
 ## 1. The graph and its local routes
 
 Start with a plane $`K_4`$ and call its vertices hubs. Put $`m=(n-4)/2`$.
