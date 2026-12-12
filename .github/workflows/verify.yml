@@ -338,6 +338,10 @@ jobs:
           python3 results/soukup-complementary-graph-product/verify_ordinal_decoders.py
       - name: Check Property B codegrees and rank integrals
         run: python3 results/erdos-901-property-b/check_codegrees.py
+      - name: Check the diameter graph trace and Fourier constants for Erdős 1045
+        run: |
+          python3 -I -B results/erdos-1045-even/check_trace.py
+          python3 -I -B results/erdos-1045-even/check_fourier.py
       - name: Check the protected recoloring step in Komjáth’s problem
         run: python3 results/komjath-property-b/verify_core_repair.py
       - name: Check Bourin matrix identities and finite-witness bounds
@@ -491,6 +495,11 @@ jobs:
           "$RUNNER_TEMP/erdos1011-deletions" "$RUNNER_TEMP/erdos1011-23.g6" exceptions23.txt
       - name: Check tree chromatic Ramsey charge transfers and conditioning bounds
         run: python3 results/gyarfas-tree-ramsey/check_linear.py
+      - name: Check the local-transversal arrays and sampling estimates
+        run: |
+          python3 -I -B results/erdos-local-transversals/check_large_sample.py
+          python3 -I -B results/erdos-local-transversals/check_growing.py
+          python3 -I -B results/erdos-local-transversals/check_partitions.py
       - name: Check the triangle-free occupancy score and conditional star laws
         run: |
           python3 results/buys-van-den-heuvel-kang-occupancy/verify.py
@@ -781,6 +790,15 @@ jobs:
         run: |
           python3 -I -O -B results/green-12-abelian-mobius-ladder/check_quarter.py
           python3 -I -O -B results/green-12-abelian-mobius-ladder/check_variance.py
+      - name: Check primorial gap repairs, sample translations and sieve identities
+        run: |
+          python3 -I -B results/erdos-854-primorial-gaps/check.py
+          python3 -B results/erdos-854-primorial-gaps/check_spares.py
+          python3 -I -B results/erdos-854-primorial-gaps/check_sampling.py
+      - name: Check equal-volume simplex examples and link estimates
+        run: python3 -I -O -B results/erdos-purdy-simplex-volumes/verify.py
+      - name: Check the equal-volume exchange examples
+        run: python3 -I -B results/erdos-purdy-simplex-volumes/check_exchange.py
       - name: Check the minimum-overlap window and prefix estimates
         run: python3 -I -O -B results/erdos-36-minimum-overlap/verify.py
       - name: Verify the planar path-pairability bounds and half-integral routing
@@ -795,7 +813,9 @@ jobs:
       - name: Check the short-interval sieve and signed unit-fraction sums
         run: python3 results/erdos-295-unit-fraction-length/check_short_intervals.py
       - name: Check the local transversal estimates for Erdos problem 616
-        run: python3 -I -B results/erdos-616-local-transversals/check.py
+        run: |
+          python3 -I -B results/erdos-616-local-transversals/check.py
+          python3 -I -B results/erdos-616-local-transversals/check_linear_errors.py
       - name: Check geometric floor residues and upper gap examples
         run: |
           python3 -I -B results/erdos-349-geometric-completeness/check-single-ray.py
@@ -860,6 +880,9 @@ jobs:
           python3 results/erdos-hammer-838/check_binary.py
           python3 results/erdos-bounded-blocking-set/check_spread.py
           python3 results/multicolor-steiner-sail/check_mixed.py
+          python3 results/multicolor-steiner-sail/check_modulus.py
+          python3 results/multicolor-steiner-sail/check_common_labels.py
+          python3 results/multicolor-steiner-sail/check_products.py
       - name: Check Gyárfás's five-vertex bound and the earlier grid case
         run: |
           python3 results/gyarfas-nearly-bipartite/check_eleven.py

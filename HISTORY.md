@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — A smaller set meeting every sail in the chosen colors
+
+The [growing-modulus construction](results/multicolor-steiner-sail/large-modulus.md) reduces the fraction needed to $`\exp(-c\log N/\log\log N)`$ at 45 colors. The [matching criterion](results/multicolor-steiner-sail/matchings.md) and [labeling and induced matching bounds](results/multicolor-steiner-sail/MATCHING-AUDIT.md) restrict possible counterexamples to the one-sail question. The [corrected shattering argument](results/multicolor-steiner-sail/cells.md) treats bounded VC dimension. The general problem remains open. Author checks only, without independent review or Lean.
+
 ## 12 December 2026 — Power maps and Erdős 509
 
 Added the [sharp inverse-image inequality for disk covers](results/erdos-509-disk-covering/POWER-MAPS.md), its applications to rotation-invariant roots and quadratic compositions, and the earlier [collinear and strip estimates](results/erdos-509-disk-covering/COLLINEAR.md). These are partial results. [Source and review status](results/erdos-509-disk-covering/POWER-AUDIT.md) The [capacity comparison](results/erdos-509-disk-covering/TWO-CONTINUA.md) also gives the desired disk cover for two components with diametral support.
@@ -63,6 +67,18 @@ See the [daily history](docs/history-2026-12-12.md) for the Borel selection theo
 ## 12 December 2026 — Order-three symmetry in quadratic 3-to-1 functions
 
 Added [partial results on the two triplicate-function conjectures](results/quadratic-triplicate-functions/). In even dimension at least six the projection theorem lifts a symmetry after two output coordinates are discarded. Local criteria test the pairwise summation condition from one fibre or from quadratic forms on two copies of the inputs. The unrestricted questions remain open.
+
+## 12 December 2026 — [Distance products](results/erdos-1045-even/)
+
+Partial result for 1,600 or more points.
+
+## 12 December 2026 — [Primorial gaps](results/erdos-854-primorial-gaps/)
+
+Density-one theorem.
+
+## 12 December 2026 — [Simplex volumes](results/erdos-purdy-simplex-volumes/)
+
+Sharp through dimension seven.
 
 ## 11–12 December 2026 — Catalogue additions
 
