@@ -4,7 +4,7 @@ Research on [#1580](https://github.com/1337isnot1337/solved-conjectures/issues/1
 
 [A second theorem](other-coordinate.md) allows reversals in the other coordinate. Thus a single separating arc would have to reverse in both coordinates. Its proof follows a forced row back through successive turns.
 
-[The grid obstruction](grid.md) also permits reversals in both coordinates and arbitrary interface graphs. It shows that a tiling by the four types would require an interface vertex off the grid of the six-piece construction.
+[The grid obstruction](grid.md) also permits reversals in both coordinates and arbitrary interface graphs. It rules out the grid of the six-piece construction even after refining it by a factor of $`f`$ in the $`v`$ coordinate.
 
 ## The question
 
