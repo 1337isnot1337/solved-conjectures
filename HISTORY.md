@@ -2,35 +2,79 @@
 
 ## 12 December 2026 — A smaller set meeting every sail in the chosen colors
 
-The [growing-modulus construction](results/multicolor-steiner-sail/large-modulus.md) reduces the fraction needed to $`\exp(-c\log N/\log\log N)`$ at 45 colors. The [matching criterion](results/multicolor-steiner-sail/matchings.md) and [labeling and induced matching bounds](results/multicolor-steiner-sail/MATCHING-AUDIT.md) restrict possible counterexamples to the one-sail question. This extends the same partial result. Author checks only, without independent review or Lean.
+The [growing-modulus construction](results/multicolor-steiner-sail/large-modulus.md) reduces the fraction needed to $`\exp(-c\log N/\log\log N)`$ at 45 colors. The [matching criterion](results/multicolor-steiner-sail/matchings.md) and [labeling and induced matching bounds](results/multicolor-steiner-sail/MATCHING-AUDIT.md) restrict possible counterexamples to the one-sail question. The [corrected shattering argument](results/multicolor-steiner-sail/cells.md) treats bounded VC dimension. The general problem remains open. Author checks only, without independent review or Lean.
+
+## 12 December 2026 — Power maps and Erdős 509
+
+[Full entry](docs/history-2026-12-12.md#december-detail-8).
+
+## 12 December 2026 — Finite coverage in Sylver Coinage
+
+[Full entry](docs/history-2026-12-12.md#december-detail-9).
+
+## 12 December 2026 — A smaller cutoff for cube dissections
+
+[Full entry](docs/history-2026-12-12.md#december-detail-1).
+
+## 12 December 2026 — Third-order minors of the Eulerian square
+
+[Full entry](docs/history-2026-12-12.md#december-detail-2).
+
+## 12 December 2026 — Rigidity near the binary construction for Erdős 85
+
+[Full entry](docs/history-2026-12-12.md#december-detail-3).
+
+## 12 December 2026 — Quotient bounds for plateaued APN maps
+
+[Quotient and stability estimates](results/plateaued-apn-exclude-multiplicities/QUOTIENT.md) give uniform multiplicity bounds under changes to output coordinates. Mihaila–Thornburgh 8.2 remains open.
 
 ## 12 December 2026 — Proofs, counterexamples and partial results
 
-The [December 12 research record](docs/history-2026-12-12.md) links the written arguments and checks. It includes the [fast Johnson–Lindenstrauss embedding](results/fast-johnson-lindenstrauss/), the [triangle-free correspondence packing theorem](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/). The [partial results](CONTENTS.md#partial-results-on-open-problems) retain their open cases.
+The [record](docs/history-2026-12-12.md) covers both Yan–Peng conjectures, Chen’s supplement, [exponential functionals](docs/history-2026-12-12.md#exponential-functionals), [fast Johnson–Lindenstrauss](results/fast-johnson-lindenstrauss/), [hard-core occupancy](results/davies-kang-occupancy/), [triangle-free packing](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/), plus four Erdős partials and Fang’s theorem. See [partial results](CONTENTS.md#partial-results-on-open-problems), e.g. Erdős 312. See also the Sidon results for Erdős 153 and 357.
+
+## 12 December 2026 — Tree chromatic Ramsey numbers
+
+[Full entry](docs/history-2026-12-12.md#december-detail-4).
 
 ## 12 December 2026 — Hankel minors of packing counts
 
-The [overlap-one partial results](results/blitvic-kammoun-steingrimsson-overlap-one/) give Stieltjes moments from the first occurrence for all sufficiently long patterns with fixed endpoint gap. They also give quantitative log-convexity, positivity of increasing orders of Hankel minors for late shifts, and Stieltjes tails under an endpoint inequality. The unrestricted question remains open.
+[Full entry](docs/history-2026-12-12.md#december-detail-5).
 
 ## 12 December 2026 — A uniform gap of four between triangle Ramsey numbers
 
-The [four-cycle replacement](results/erdos-544-ramsey-gaps/) gives $`R(3,k+1)-R(3,k)\ge4`$ for all $`k\ge4`$, with equality at $`k=5`$. This partial result leaves the Erdős–Sós divergence problem open. The proof has author-side finite checks, no independent review and no Lean verification.
+[Full entry](docs/history-2026-12-12.md#december-detail-6).
 
 ## 12 December 2026 — The exponent for dense iterated sumsets
 
-[Chae and Lee’s limit prediction](results/chae-lee-large-order/) holds for every finite abelian group. The proof selects a small set of summands that still generates many sums, then chooses a single set of holes meeting every large output. This resolves the question preceding Conjecture 5.1. The [separate disproof of the fixed-order formula](https://github.com/1337isnot1337/solved-conjectures/issues/1471) has its own record. The limit proof has author checks only and no Lean verification.
+[Full entry](docs/history-2026-12-12.md#december-detail-7).
+
+## 12 December 2026 — Two partial results on Erdős 158
+
+The [infinite construction and rectangle bound](results/erdos-158-two-representations/README.md) give a uniform counting exponent of $`\sqrt6-2`$ and a necessary condition for a counterexample at the square-root scale. The original problem remains open.
 
 ## 12 December 2026 — Energy and size of sets with squarefree sums
 
 The [Erdős–Sárközy partial theorem](results/erdos-1109-squarefree-sumsets/) bounds the energy by recursion over residue classes. With Yi Yu's four-fraction estimate it saves a factor larger than every fixed power of a logarithm against $N^{11/15}$. The subpower conjecture remains open.
 
-## 12 December 2026 — Borel selection for agnostic VC learning
+## 12 December 2026 — Ruzsa’s proposed representation rate
 
-A [sharp incidence theorem for Borel VC families](results/steinke-zakynthinou-agnostic-vc/MINIMAX.md) yields [proper learning](results/steinke-zakynthinou-agnostic-vc/RECONSTRUCTION.md) with information independent of sample size for all jointly Borel classes on standard Borel spaces. A [trace-cell criterion](results/steinke-zakynthinou-agnostic-vc/CELLS.md) gives linear dependence on dimension in a subclass. This written supplement leaves the general linear-rate problem and the previous verification status unchanged.
+The [two-sided estimate](results/ruzsa-slow-bases/endpoint/solution.md) now includes $`\log n/\log\log n`$, the specific scale in Problem 2.8. A single set achieves both bounds at every sufficiently large integer. This strengthens the existing result. The [audit](results/ruzsa-slow-bases/endpoint/review.md) records the source, the author’s checks and the absence of independent review and Lean verification.
+
+## 12 December 2026 — VC learning, designs, equilateral sets and hypergraph coloring
+
+See the [daily history](docs/history-2026-12-12.md) for the Borel selection theorem and three partial results.
+
+## 12 December 2026 — Order-three symmetry in quadratic 3-to-1 functions
+
+Added [partial results on the two triplicate-function conjectures](results/quadratic-triplicate-functions/). In even dimension at least six the projection theorem lifts a symmetry after two output coordinates are discarded. Local criteria test the pairwise summation condition from one fibre or from quadratic forms on two copies of the inputs. The unrestricted questions remain open.
 
 ## 11–12 December 2026 — Catalogue additions
 
-The [publication record for 11–12 December](docs/history-2026-12-11-12.md) links the proofs, counterexamples, source records and verification details for the new catalogue entries.
+[11–12 December](docs/history-2026-12-11-12.md) · [Erdős 301 and 425, induced cycles](docs/history-2026-12-12.md)
+
+## 12 December 2026 — Schur positivity for border-strip tableaux
+
+The [all-degree argument](results/alexandersson-border-strip/) resolves [Alexandersson’s question](https://mathoverflow.net/questions/353150/schur-positive-expression-involving-border-strip-tableaux) and gives the optimal one-third lower bound for degrees at least three. The proof combines a singleton recurrence with signed generating functions and [four exact checks](results/alexandersson-border-strip/VERIFICATION.md). The [earlier asymptotic result](https://github.com/1337isnot1337/solved-conjectures/tree/60b371a4e1e9bff113cf0069a2afb682a510718f/research/alexandersson-border-strip) concerns this same question. There is no independent mathematical review or Lean verification.
 
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
@@ -43,6 +87,16 @@ The [November proof of Tengely–Ulas–Zygadło Conjecture 3.3](https://github.
 ## 12 December 2026 — Two long distances and the Erdős–Pach question
 
 [When every point meets one of the two longest lengths](results/erdos-132-rare-distances/middle-separation.md), a counterexample must have minimum separation in an explicit interval controlled by their gap. A [second criterion](results/erdos-132-rare-distances/middle-distances.md) uses how many points have a single neighbor at the second-largest distance. The [shorter-pair argument](results/erdos-132-rare-distances/shorter-pair.md) extends the angular argument to the full interval $d(1-d)\ge D^2-1$ after scaling the second-largest length to one and writing $D$ for the diameter. These criteria apply at every order above four. [Scope and checks](results/erdos-132-rare-distances/middle-audit.md)
+
+## 12 December 2026 — Erdős 624 priority correction
+
+We withdrew the unranked Erdős–Hajnal set-mapping entry and its verification request. [Conjectures.io](https://conjectures.io/results/6f349986-c876-4902-8b27-52f19652d5cb) certified the disproof submitted by JenW1N on 19 November, before our [26 November work](https://github.com/1337isnot1337/solved-conjectures/issues/796). The [team’s attribution](https://github.com/TheJustinSunPrize/awards/commit/5feb2b5ead7a54623294947a8b4c6508ed44ff85) credits Will Howe, Grant Huffman, Jensen Kohlmeyer and Liam Kruer equally. The [binary-matroid obstruction](https://github.com/1337isnot1337/solved-conjectures/blob/6503671fc4c996a716111c74eea82fbd9d4844c9/research/erdos-hajnal-set-mapping/binary-circuits.md) remains on `research` as a separate result.
+
+The [source comparison](docs/verification/prior-art-audit-20261129/README.md#erdős-624-correction) shows why the disproof also covers the original exterior-map formulation.
+
+## 12 December 2026 — Bounded gaps with Poissonian correlations
+
+The [explicit sequence](results/poisson-correlations-bounded-gaps/PROOF.md) answers the existence question of [Aistleitner, Blomer and Radziwiłł](https://doi.org/10.4171/JEMS/1356) with a limsup gap of three. The [finite-order theorem](results/poisson-correlations-bounded-gaps/FINITE-ORDER.md) determines the optimal leading asymptotic as the number of required correlations grows. The precise optimum for triples remains open here. [Written proofs and author checks](results/poisson-correlations-bounded-gaps/REVIEW.md) without independent review or Lean verification.
 
 ## 11 December 2026 — Exact forbidden subset sums
 
@@ -719,9 +773,9 @@ Both general-position assertions of Conjecture 9.3 are true. A matching that avo
 
 The monophonic product assertion of Conjecture 9.3 fails on a uniform family built from prisms, starting at 45 vertices with exact product 540 against 529. A subdivision lemma classifies all triples ruled out of induced paths. [Proof](results/monophonic-product-nordhaus-gaddum/PROOF.md) · [Scope and audit](results/monophonic-product-nordhaus-gaddum/AUDIT.md) · [Issue #847](https://github.com/1337isnot1337/solved-conjectures/issues/847). Lean verifies the 45-vertex counterexample, the exact color counts 20 and 27, and the complement count for every prism length. The original graph’s all-order color formula remains in the written proof. [Lean verification](results/monophonic-product-nordhaus-gaddum/FORMALIZATION.md).
 
-## 2026-11-26 — Partial results on eleven open problems
+## 2026-11-26 — Partial results on eleven problems
 
-Published the complete research records from eleven open problems in the [partial-results catalogue](CONTENTS.md#partial-results-on-open-problems). They include a linear block-size multiplicity bound under abelian symmetry, an improved set-mapping upper bound, a two-occurrence obstruction for Komjáth’s problem, and proofs for specific classes in the projective rigidity and norm-coloring conjectures. The [verification record](docs/verification.md#written-results-from-the-november-26-group) lists the exact finite checks. The Erdős–Hammer entry credits the earlier finite upper bound and identifies the new limiting-density calculations.
+The [original publication](https://github.com/1337isnot1337/solved-conjectures/pull/863) included the set-mapping bound we withdrew on 12 December. The [retained results](CONTENTS.md#partial-results-on-open-problems) include a linear block-size multiplicity bound under abelian symmetry, a two-occurrence obstruction for Komjáth’s problem, and proofs for specific classes in the projective rigidity and norm-coloring conjectures. The [verification record](docs/verification.md#written-results-from-the-november-26-group) lists the exact finite checks. The Erdős–Hammer entry credits the earlier finite upper bound and identifies the new limiting-density calculations.
 
 **12 December 2026 update.** The [Erdős–Hajnal–Szemerédi independence-ratio problem](results/erdos-hajnal-szemeredi-independence/) moves from the partial list to the ranked results. The [tree construction](results/erdos-hajnal-szemeredi-independence/continuum-tree.md) answers the original linear question affirmatively under CH. The [forcing argument](results/erdos-hajnal-szemeredi-independence/iteration.md) gives a model with no such graph, starting from GCH. This establishes independence relative to consistency of ZFC. The package includes the Baire-space strengthening, ordered repetitions, and the [source and proof audit](results/erdos-hajnal-szemeredi-independence/coloring-audit.md). No independent review or Lean verification.
 

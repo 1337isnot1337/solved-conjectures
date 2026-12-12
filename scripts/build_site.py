@@ -45,6 +45,11 @@ class ExternalCredit:
 
 
 EXTERNAL_CREDIT = {
+    "babson-steingrimsson-integrality": ExternalCredit(
+        "@NSXSHINOBI",
+        f"{REPOSITORY}/pull/1268",
+        "NSXSHINOBI developed the construction, proof and finite verifier with Codex.",
+    ),
     "bressoud-goulden-unimodality": ExternalCredit(
         "@Krabs-dev",
         "https://github.com/Krabs-dev",
@@ -88,6 +93,7 @@ EXTERNAL_CREDIT = {
 UNRANKED_SUPPLEMENTS = {
     "chow-conjecture",
     "quadratic-apn-mask-bound",
+    "chen-diameter-conjecture",
     # Kept as later derivations after a confirmed earlier public resolution.
     "alexandersson-fuss-catalan",
     "benfield-lippard-waring-gap-parity",
@@ -121,8 +127,12 @@ PARTIAL_CATEGORIES = {
     "erdos-124-powers": "Number theory, packing and partitions",
     "blitvic-kammoun-steingrimsson-overlap-one": "Combinatorics",
     "erdos-1109-squarefree-sumsets": "Number theory, packing and partitions",
+    "erdos-951-shapiro": "Number theory, packing and partitions",
     "erdos-312-unit-fractions": "Number theory, packing and partitions",
     "erdos-301-density": "Number theory, packing and partitions",
+    "erdos-153-sidon-gaps": "Number theory, packing and partitions",
+    "erdos-357-distinct-consecutive-sums": "Number theory, packing and partitions",
+    "erdos-425-even-products": "Number theory, packing and partitions",
     "erdos-1146-expansion": "Number theory, packing and partitions",
     "erdos-349-geometric-completeness": "Number theory, packing and partitions",
     "komornik-upper-gaps": "Number theory, packing and partitions",
@@ -134,7 +144,11 @@ PARTIAL_CATEGORIES = {
     "erdos-761-orientations": "Graph theory and discrete geometry",
     "audenaert-norm-compression": "Matrix norm inequalities",
     "erdos-544-ramsey-gaps": "Graph theory and discrete geometry",
+    "quadratic-triplicate-functions": "Combinatorics",
+    "sylver-coinage-grundy-four": "Solitaire and combinatorial games",
+    "erdos-509-disk-covering": "Analysis and geometry",
     "erdos-36-minimum-overlap": "Number theory, packing and partitions",
+    "erdos-158-two-representations": "Number theory, packing and partitions",
     "erdos-295-unit-fraction-length": "Number theory, packing and partitions",
     "circular-index-upper-half-remaining-deltas": "Graph theory and discrete geometry",
     "fishburn-polygon-rigidity": "Graph theory and discrete geometry",
@@ -149,6 +163,7 @@ PARTIAL_CATEGORIES = {
     "shallit-divisibility": "Number theory, packing and partitions",
     "wild-number-complete-graphs": "Graph theory and discrete geometry",
     "circular-index-upper-half-delta-2-mod-4": "Graph theory and discrete geometry",
+    "erdos-813-local-triangle": "Graph theory and discrete geometry",
     "circular-index-upper-half-delta-3-mod-4": "Graph theory and discrete geometry",
     "erdos-132-rare-distances": "Graph theory and discrete geometry",
     "shifted-lonely-runner-counterexamples": "Lonely runners",
@@ -160,6 +175,7 @@ PARTIAL_CATEGORIES = {
     "frankl-generator-families": "Combinatorics",
     "lonely-runner-two-insertions": "Lonely runners",
     "rainbow-seven-cycle": "Graph theory and discrete geometry",
+    "induced-cycles-short-factors": "Graph theory and discrete geometry",
     "erdos-gyarfas-abelian-covers": "Graph theory and discrete geometry",
     "gyires-rank-two": "Permanent minima",
     "balan-jiang-factorization": "Matrix analysis",
@@ -173,6 +189,10 @@ SOURCE_TITLES = {
     "docs/formalization.md": "Lean formalization guide",
 }
 STATUS_LABEL_SLUGS = {
+    "Yan–Peng disjoint-union conjecture": "yan-peng-disjoint-unions",
+    "Yan–Peng linear hypergraph conjecture": "yan-peng-linear-perfection",
+    "Babson–Steingrímsson’s higher-degree integrality question": "babson-steingrimsson-integrality",
+    "Davies–Kang occupancy conjecture": "davies-kang-occupancy",
     "Triangle-free correspondence packing conjecture": "triangle-free-correspondence-packing",
     "Clique-free correspondence packing conjecture": "clique-free-correspondence-packing",
     "Burr–Erdős–Graham–Li conjecture on powers": "erdos-124-powers",
@@ -183,7 +203,10 @@ STATUS_LABEL_SLUGS = {
     "Erdős–Hajnal–Tuza local transversal problem": "erdos-616-local-transversals",
     "Exclude multiplicities of plateaued APN maps": "plateaued-apn-exclude-multiplicities",
     "Four-valued binary Niho decimations": "niho-four-values",
+    "Shapiro’s separated generators": "erdos-951-shapiro",
     "Erdős–Graham on approximation by unit fractions": "erdos-312-unit-fractions",
+    "Erdős–Sárközy–Sós on gaps in Sidon sumsets": "erdos-153-sidon-gaps",
+    "Erdős–Harzheim distinct consecutive sums": "erdos-357-distinct-consecutive-sums",
     "Erdős essential-component conjecture": "erdos-1146-expansion",
     "Audenaert’s two-row norm-compression conjecture": "audenaert-norm-compression",
     "Erdős–Sós on gaps between triangle Ramsey numbers": "erdos-544-ramsey-gaps",
@@ -199,7 +222,11 @@ STATUS_LABEL_SLUGS = {
     "The real van der Waerden radius under an entry bound": "real-van-der-waerden-radius",
     "Orientations of high-chromatic graphs": "erdos-761-orientations",
     "Grinshpan’s coefficient conjecture": "goodman-multivalent",
+    "Order-three symmetry in quadratic 3-to-1 functions": "quadratic-triplicate-functions",
+    "Guy’s Sylver Coinage Question 11": "sylver-coinage-grundy-four",
+    "Erdős–Herzog–Piranian disk-covering conjecture": "erdos-509-disk-covering",
     "Erdős’s minimum overlap problem": "erdos-36-minimum-overlap",
+    "Erdős 158 on infinite sets with at most two representations": "erdos-158-two-representations",
     "Kurşungöz’s generalized q-Bessel unimodality conjecture": "kursungoz-generalized-q-bessel",
     "Dukes’s parity conjectures for signed involutions": "dukes-signed-involutions",
     "Erdős’s minimum-length unit-fraction conjecture": "erdos-295-unit-fraction-length",
@@ -234,6 +261,7 @@ STATUS_LABEL_SLUGS = {
     "Cames van Batenburg–Kang’s bounded-codegree graph packing problem": "packing-bounded-codegree",
     "Erdős–Tuza’s rainbow disjoint-triangles problem": "erdos-tuza-rainbow-triangles",
     "Proper h-conflict-free coloring conjectures": "proper-conflict-free-coloring",
+    "Aistleitner–Blomer–Radziwiłł on bounded gaps with Poissonian correlations": "poisson-correlations-bounded-gaps",
     "Erdős’s nine-color critical graph conjecture": "erdos-917-critical-graphs",
     "Faust–Tait’s fixed-order postage stamp limit": "faust-tait-postage-limit",
     "Rohrbach’s two-stamp problem (Erdős 791)": "rohrbach-finite-bases",
@@ -276,6 +304,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős’s edge-distance problem": "erdos-934-line-diameter",
     "Bourin’s crossed-Heinz partial theorems": "bourin-crossed-heinz",
     "Gyárfás–Sumner for edge-stable graphs and shift subgraphs": "gyarfas-sumner-set-defined",
+    "Erdős–Hajnal local triangles and global cliques": "erdos-813-local-triangle",
     "Erdős’s arbitrary-cardinal bipartization conjecture": "erdos-arbitrary-cardinal-bipartization",
     "Steinerberger’s one-sided delay rigidity conjecture": "steinerberger-one-sided-delay-rigidity",
     "Buys–van den Heuvel–Kang’s average-degree occupancy conjecture": "buys-van-den-heuvel-kang-occupancy",
@@ -353,6 +382,7 @@ STATUS_LABEL_SLUGS = {
     "Hartke–Stolee–West–Yancey matching-excess conjecture": "hartke-stolee-west-yancey-matching-excess",
     "Chappelon–Ramírez Alfonsín–Stamate’s leaf-type conjecture": "chappelon-ramirez-stamate-leaf-type",
     "Prescribed dice tournaments and recurring ties": "jeffries-dice-tournaments",
+    "Arista–Rivero's uniqueness conjecture": "arista-rivero-uniqueness",
     "Feldheim–Feldheim’s weighted tail conjecture": "feldheim-weighted-tail",
     "Alon–Pham’s all-density question for random sumsets": "random-sumset-progressions",
     "Johnson’s question on blocks in nearly Sidon sumsets": "johnson-nearly-sidon-blocks",
@@ -384,7 +414,7 @@ STATUS_LABEL_SLUGS = {
     "Hegyvári–Hennecart–Plagne’s restricted-gap conjecture": "hhp-gap-monotonicity",
     "Martins’s sharp counting question for minimal covering systems": "erdos-1188-covering-systems",
     "Minimal bases of orders four and five": "erdos-nathanson-simultaneous-orders",
-    "Ruzsa’s question on two-sided stability below the logarithm": "ruzsa-slow-bases",
+    "Ruzsa’s two-sided stability question at the proposed sublogarithmic rate": "ruzsa-slow-bases",
     "Ge–Lê’s polynomial essential-component problem": "ge-le-essential-components",
     "Grekos’s typical order problem": "grekos-typical-order",
     "Plagne’s asymptotic typical order problem": "grekos-order-growth",
@@ -394,6 +424,7 @@ STATUS_LABEL_SLUGS = {
     "Ma–Tang’s random subset-sum threshold conjecture": "ma-tang-random-subset-sums",
     "Johansen–Helleseth–Kholosha exponential-sum conjectures": "johansen-helleseth-kholosha",
     "Féray’s conjugate-power word-measure conjectures": "feray-conjugate-power-word",
+    "Chen’s diameter bound for neighbor counts": "chen-diameter-conjecture",
     "Xu–Zhou’s diameter–Laplacian conjecture": "xu-zhou-laplacian-diameter",
     "Han’s simultaneous spherical-harmonic saturation question": "han-spherical-harmonic-saturation",
     "Steinerberger’s small-average eigenfunction norm question": "steinerberger-small-average-eigenfunction-norms",
@@ -465,6 +496,7 @@ STATUS_LABEL_SLUGS = {
     "Cardon–Forgács–Piotrowski–Sorensen–White conjecture": "cardon-zero-sector",
     "Ferroni–Pagaria–Vecchi’s type B real-rootedness conjecture": "ferroni-pagaria-vecchi-type-b",
     "Bell–Skandera conjecture": "bell-skandera",
+    "Alexandersson’s border-strip conjecture": "alexandersson-border-strip",
     "Caiolo–Ferroni–Hoster conjecture": "caiolo-ferroni-hoster",
     "Higashitani–Kummer–Michałek conjecture": "hkm-ehrhart",
     "Steinke–Zakynthinou’s agnostic VC learning conjecture": "steinke-zakynthinou-agnostic-vc",
@@ -474,6 +506,7 @@ STATUS_LABEL_SLUGS = {
     "Ekhad–Zeilberger’s most unfair bet conjecture": "ekhad-zeilberger-unfair-bet",
     "Kauers–Koutschan recurrence conjecture": "kauers-koutschan-recurrence",
     "Kovalev's conjecture": "kovalev-hardy-duality",
+    "Rivero's tail-equivalence conjecture": "rivero-tail-equivalence",
     "Roos–Seiringer's conjecture": "roos-seiringer-kernel",
     "Pereira–Plosker's trumping conjecture at a boundary zero": "pereira-plosker-trumping",
     "Dospolova–Germanskov–Zaporozhets's conjecture": "dospolova-germanskov-zaporozhets",
@@ -533,6 +566,8 @@ STATUS_LABEL_SLUGS = {
     "Lonely-runner two insertions": "lonely-runner-two-insertions",
     "Zhang's Question 8.4: deletion values of the lonely runner": "zhang-deletion-values",
     "Zhang's Question 8.5 for 18 ≤ n ≤ 57: shifted lonely runner counterexamples": "shifted-lonely-runner-counterexamples",
+    "Distinct products at even orders": "erdos-425-even-products",
+    "Induced cycles with short factors": "induced-cycles-short-factors",
     "Erdős–Gyárfás abelian covers": "erdos-gyarfas-abelian-covers",
     "Erdős–Pach on rare distances": "erdos-132-rare-distances",
     "Erdős 607 line sizes": "erdos-607-line-sizes",
@@ -1164,7 +1199,14 @@ class Builder:
                 snippet = re.sub(r"\s*Credited to @JesterInABarrel\.?\s*$", "", snippet)
             description = excerpt(credit_prefix + scope_prefix + role_prefix + snippet)
             parent = f'<a href="{self.url()}">All results</a><span aria-hidden="true">/</span><a href="{self.url(f"results/{result.slug}/")}">{escape(result.title)}</a>'
-            status = f'<p class="article-meta"><span class="status" data-status="{result.status}">{STATUS_LABELS[result.status]}</span><a href="{self.url("docs/lean-status/")}">Exact checked scope</a></p>'
+            # The ranked entry verifies two global hypotheses. Its new site-centered notes use neither.
+            page_status = result.status
+            if document.source in {
+                "results/erdos-general-position-pinned-distances/CONE-EXPANSION.md",
+                "results/erdos-general-position-pinned-distances/CONE-EXPANSION-AUDIT.md",
+            }:
+                page_status = "none"
+            status = f'<p class="article-meta"><span class="status" data-status="{page_status}">{STATUS_LABELS[page_status]}</span><a href="{self.url("docs/lean-status/")}">Exact checked scope</a></p>'
             if result.checked_scope:
                 status += f'<details class="scope-details"><summary>What Lean checks</summary><p>{escape(result.checked_scope)}</p></details>'
             scope = '<p class="scope-note">This entry is a partial result on an open problem. It does not claim a solution of the general conjecture.</p>' if result.scope == "partial" else ""

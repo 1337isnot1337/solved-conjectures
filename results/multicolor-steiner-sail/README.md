@@ -12,6 +12,7 @@ An opposite conclusion holds for systems with a common group labeling in which t
 
 ## Proofs
 
+- [Two-color shattering, bounded VC dimension and a power bound for matching cost](cells.md) · [Recursion correction and author check](https://github.com/1337isnot1337/solved-conjectures/issues/852#issuecomment-7657506168)
 - [Uniformly random systems and positive sail density](random-systems.md)
 - [Independence bounds and deterministic packings](PROOF.md)
 - [Small sets meeting every monochromatic sail](mixed-fields.md) · [Author audit](MIXED-AUDIT.md) · [Finite checks](check_mixed.py)
