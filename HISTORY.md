@@ -16,6 +16,10 @@ The [matrix construction](results/erdos-584-strong-c6/) separates strong and ord
 
 [The proof](results/erdos-361-critical/PROOF.md) gives the eventual exact maximum for every fixed positive integer cutoff parameter. It separates two limiting densities at the same least nondivisor and [determines the optimal inverse range](results/erdos-361-critical/RANGE.md). See the [source and verification record](results/erdos-361-critical/REVIEW.md) for the limits of the real-cutoff results and finite tests. No independent review or Lean verification.
 
+## 11 December 2026 — Johnson’s question on blocks in nearly Sidon sumsets
+
+The [interval construction](results/johnson-nearly-sidon-blocks/) answers Johnson’s linear-bound question after Problem 5 of Erdős, Sárközy and Sós. The number of blocks can grow arbitrarily slowly at every fixed order of summation, even with mixed signs. The [source record](results/johnson-nearly-sidon-blocks/REVIEW.md) credits Johnson’s prior divergence theorem and earlier constructions. The proof has a self-audit and finite checks, with no independent review or Lean verification.
+
 ## 8 December 2026 — Window moments for Erdős’s minimum overlap problem
 
 Records the reviewed reconstruction of a balanced profile from degree-two moment tables, with an explicit convergence rate, and the two-prefix exclusion for three published mixtures. The exact minimum-overlap constant remains open. [Proof and review](results/erdos-36-minimum-overlap/)
