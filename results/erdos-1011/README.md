@@ -18,8 +18,22 @@ Let $`g(r)`$ be the least number of vertices that must be deleted to obtain a bi
 - Among triangle-free graphs on $`n\ge5k`$ vertices requiring at least $`k`$ vertex deletions to become bipartite, the sharp maximum edge count is $`\lfloor(n-k)^2/4\rfloor+k^2`$. The proof classifies all extremal graphs. A stronger inequality uses the independence number of the deleted graph.
 - A finite list depending only on $`r`$ evaluates the edge maximum at every order, with an effective transition to a single shifted quadratic. The observation that an exact algorithm exists is due to Simonovits, as reported by Tyomkyn and Uzzell. The general numerical coefficients and the optimal cutoff for six colors remain undetermined here.
 
+## Seven colors and general bounds
+
+The [seven-color census and rainbow criterion](SEVEN.md) give $`g(7)=23`$. The [support bound](SUPPORT.md) gives the maximum of two adjacent shifted quadratics for every chromatic parameter $`r`$ once $`n`$ reaches $`\exp(r\log r+O(r\log\log r))`$. At seven colors a single shifted quadratic applies for $`n\ge197953`$, with additive correction between $`-276`$ and $`385`$ for the edge maximum. The exact correction remains open.
+
+The [vertex-cover reduction](COVERS.md) computes that correction in time $`2^{O(h^3)}`$ whenever $`g(r)=h+1`$ and $`h=h(r-2)`$. At seven colors at most 685 labels per side need to be listed explicitly, with a rule for adding the rest. This is a bound on the search description.
+
 ## Verification
 
 The [small checks](verify.py) test the deletion inequalities on all labeled triangle-free graphs through order six and check balancing and construction identities. They are separate from the finite proof of the six-color upper bound. The [classification](classify.py), [construction](construction.py) and [upper-bound verifier](upper.cpp) are proof components. See [replay instructions](CONSTANT.md#6-replay).
 
 **Lean status:** none. This written and computational result has no independent mathematical review. See [tracking issue #1344](https://github.com/1337isnot1337/solved-conjectures/issues/1344).
+
+The [seven-color verifier](seven.py) checks [80 certificates](seven-colors.txt) against the published order-22 census. See [reproduction](SEVEN.md#reproduction) for the pinned download and the scope of this dependency.
+
+## Authors and sources
+
+Cinna Davis and the Astra research agents, including GPT-6.3 Astra for the [support](SUPPORT.md) and [vertex-cover](COVERS.md) results. The [source audit](PRIOR.md) credits the prior theorems, and [the census proof](SEVEN.md) identifies the contributions of Jensen, Royle and Goedgebeur.
+
+If you use this work, please credit the authors and cite [Cinna Davis](https://itsdavis.com/), the [specific result](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/erdos-1011) or proof you used, and [Erdős's original question](https://www.renyi.hu/~p_erdos/1971-25.pdf#page=2). For a claim about the census, please cite [Goedgebeur's paper](https://doi.org/10.1002/jgt.22467) and [the data](https://houseofgraphs.org/TrianglefreeKChrom). Link to Cinna Davis's [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337) profiles if author context helps.

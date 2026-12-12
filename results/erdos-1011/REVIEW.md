@@ -1,4 +1,4 @@
-# Audit of the six-color result
+# Audit of the triangle threshold results
 
 **Scope.** The asserted exact value concerns all orders at least 372 at chromatic number at least six. The all-order algorithm is uniform but can be extremely large in the color parameter. The full sequence of numerical thresholds for unrestricted color parameters is not being claimed as a new solved conjecture. [The source audit](PRIOR.md) separates earlier ingredients.
 
@@ -20,3 +20,11 @@ The [replay commands](CONSTANT.md#6-replay) use the Python standard library and 
 For equality in the vertex-deletion theorem, the two gaps from the unrounded extremal value are at least 5/4, so discarding a fractional part cannot close either gap. Equality in each missing-edge count is forced separately because all slack terms are nonnegative. The case of one size parameter equaling the deletion number includes the case when both do.
 
 The [issue](https://github.com/1337isnot1337/solved-conjectures/issues/1344) records publication checks separately from the mathematical computation.
+
+## Seven colors and the general bounds, 12 December 2026
+
+- [The seven-color argument](SEVEN.md) uses the published minimum order and completeness of the order-22 census. The verifier checks its SHA-256 digest, decodes each row, and checks every transversal of the corresponding five independent color classes. The coloring of the first undeleted part uses missing colors independently. The second part then needs only one new color. The certificates do not verify completeness of the published enumeration.
+- In [the support bound](SUPPORT.md), deleting a label outside the matched part preserves the neighborhood inequalities. If the chromatic number drops, the common empty label supplies one of the required colors. The remaining representatives and the nonneighbors are disjoint for their own label and cross-intersect for any two distinct labels. The argument bounds the size of a minimal maximizing example. It does not require that every example have bounded multiplicities.
+- In [the vertex-cover proof](COVERS.md), shadows of deleted vertices remain and receive the new color. The apex has an old color available because the induction stops at one independent part. The two hitting conditions are necessary, and the algorithm checks colorability of the entire graph formed by the construction, including the added families.
+- In the cost count a charged pair can mark two labels but at most one on each side. The unlisted families have disjoint unions. Enlarging each of them by the stated rule costs zero and retains every original vertex. A proper coloring on the enlarged graph gives disjoint palettes on the added sides. Conversely, with those palettes fixed, every extra vertex can choose its own missing color.
+- All three arguments are self-audited under the same review exception as the six-color theorem. No numerical value of the seven-color constant or solution for unrestricted parameters is claimed.
