@@ -1,16 +1,12 @@
 # History
 
-## 12 December 2026 — Integer Sidon sumset gaps
-
-One [family for Erdős 153](results/erdos-153-sidon-gaps/) controls all gap counts simultaneously and has logarithmic mean square. The transfer and subset theorems exclude structured counterexamples. The general question remains open. This entry is an unranked partial result with written proofs and finite cross-checks.
-
 ## 12 December 2026 — Quotient bounds for plateaued APN maps
 
 [Quotient and stability estimates](results/plateaued-apn-exclude-multiplicities/QUOTIENT.md) give uniform multiplicity bounds under changes to output coordinates. Mihaila–Thornburgh 8.2 remains open.
 
 ## 12 December 2026 — Proofs, counterexamples and partial results
 
-The [December 12 research record](docs/history-2026-12-12.md) links the written arguments and checks. It includes the [fast Johnson–Lindenstrauss embedding](results/fast-johnson-lindenstrauss/), the [triangle-free correspondence packing theorem](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/). The [partial results](CONTENTS.md#partial-results-on-open-problems) retain their open cases.
+The [December 12 research record](docs/history-2026-12-12.md) includes the Chen diameter supplement, [two results on exponential functionals](docs/history-2026-12-12.md#exponential-functionals), the [fast Johnson–Lindenstrauss embedding](results/fast-johnson-lindenstrauss/), [hard-core occupancy](results/davies-kang-occupancy/), [triangle-free packing](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/). See [partial results](CONTENTS.md#partial-results-on-open-problems), including Erdős 312. See also the Sidon results for Erdős 153 and 357.
 
 ## 12 December 2026 — Tree chromatic Ramsey numbers
 
@@ -69,10 +65,6 @@ The [source comparison](docs/verification/prior-art-audit-20261129/README.md#erd
 ## 12 December 2026 — Bounded gaps with Poissonian correlations
 
 The [explicit sequence](results/poisson-correlations-bounded-gaps/PROOF.md) answers the existence question of [Aistleitner, Blomer and Radziwiłł](https://doi.org/10.4171/JEMS/1356) with a limsup gap of three. The [finite-order theorem](results/poisson-correlations-bounded-gaps/FINITE-ORDER.md) determines the optimal leading asymptotic as the number of required correlations grows. The precise optimum for triples remains open here. [Written proofs and author checks](results/poisson-correlations-bounded-gaps/REVIEW.md) without independent review or Lean verification.
-
-## 11 December 2026 — Distinct consecutive sums beyond the square-root bound
-
-[The Erdős–Harzheim construction](results/erdos-357-distinct-consecutive-sums/) extends every fixed valid prefix by at least $`c\sqrt{N\log N}`$ new terms at most $`N`$ for sufficiently large $`N`$. Separate arguments give [an infinite sequence](results/erdos-357-distinct-consecutive-sums/all-scales.md) with $`a_n=O(n^2\log\log n/\log n)`$ at every sufficiently large index and a logarithmic average bound for the least-choice sequence. The [local analysis](results/erdos-357-distinct-consecutive-sums/local-review.md) adds an obstruction for polynomial profiles and a dense construction for short sums. These are partial results on Erdős 357.
 
 ## 11 December 2026 — Exact forbidden subset sums
 
