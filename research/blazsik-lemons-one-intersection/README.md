@@ -27,3 +27,7 @@ The [two-type extension](two-unrestricted.md) proves the conjecture when all but
 A [two-vertex color-class exclusion](two-vertices.md) raises the minimum order of a counterexample from $2k+1$ to $3k+1$ for even $k\ge 6$. The proof treats changes of triple type and then the case where a marked color moves only along pairs. [Local and small-graph checks](check_two.py).
 
 [The matroid case](balance.md) proves the conjecture whenever the minimal edges within each type constitute the circuits of a matroid. A minimum counterexample of order $km+1$ would have independence number exactly $m$, while the selection lemma in the proof gives a common independent set of size $m+1$. The proof also covers types that can be replaced by such circuit families, including matchings, if every old edge contains a new circuit. The general case remains open. [Small-state and selection checks](check_balance.py).
+
+## Reconfiguration with one type removed
+
+[The extension lemmas](reconfiguration.md) give a proper coloring if one type becomes pairwise intersecting after deleting at most $`\lfloor(k-2)/2\rfloor`$ of its edges. The other types can be arbitrary. More generally it suffices to give the other types a proper partial coloring with at most $k-2$ colors in which at least one edge of each disjoint pair in the first type sees two different colors. [Small-board checks](check_reconfiguration.py). This leaves the unrestricted even case open.
