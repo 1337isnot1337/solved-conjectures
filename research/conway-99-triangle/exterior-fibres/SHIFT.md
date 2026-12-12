@@ -135,3 +135,7 @@ The minimum possible product is $-4$. Attaining it requires each lift's negative
 ## Checks and scope
 
 The proof is by hand. The [arithmetic replay](check_shift.py) checks residues, lifts and pair budgets. On an explicit connected triangle-free cubic shell of girth at least five it checks $`b=271159160847342306=2\cdot3\cdot7\cdot11\cdot586924590578663`$, squarefree. This is a check of the arithmetic on a shell alone. It supplies no exterior, no incidence extension and no evidence that this shell occurs in a 99-graph. See the [source record](SOURCES.md). No independent review or formal verification.
+
+### Refinement using the positive restriction index
+
+The [joint-index theorem of c9915](https://github.com/1337isnot1337/solved-conjectures/blob/ea08aa48e7fea502ce2e61f41ba12390df201ca4/research/conway-99-triangle/joint_indices.md) gives a complementary criterion. Let $`X_+`$ be the restrictions to the shell of integral 3-eigenvectors vanishing on the triangle. Its index in $R$ is $`h_+`$. For each proposed $w$, the integer-pairing argument there gives $`h_+ w\in Q\mathbb Z^{36}`$. Indeed if $`a\in X_+`$ extends with exterior part $y$, then $`Sa=B^\mathsf T y`$, with $y$ centred, so $`w^\mathsf T a=x^\mathsf T y`$. The dual of $R$ is $`Q\mathbb Z^{36}`$. Thus it suffices that $`\gcd(g^2,b,h_+^2)`$ be squarefree. In that case $`\gcd(h,h_+)=1`$ and $`hw\in K`$, so the two-lift proof applies. This refinement uses an index of the hypothetical completion, whereas the original test uses only $E$.

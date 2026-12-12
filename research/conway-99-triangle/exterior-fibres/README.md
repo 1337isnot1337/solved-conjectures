@@ -8,6 +8,8 @@
 
 **[Reconstruction in the reverse direction](SHIFT.md).** For a supplied 60-point exterior with a connected shell, a determinant test recovers the shell and all contacts. It is independent of the requirement that the earlier lattice index be at most three.
 
+**[Reconstruction from two overlapping exterior row sets](FORTY.md).** With two triangles through a point, supply just adjacency on the common forty exterior points and their contacts to the two twenty-point differences. Rank at least 37 on the latter rectangle suffices for uniqueness.
+
 There is a substantive condition on the input. The proof does **not** supply the simultaneous incidence rows or the matchings. The unrestricted existence question remains open here.
 
 ## Input and algorithm
