@@ -21,7 +21,20 @@ def scalar_bounds():
     assert [a for a in range(9, 16) if 84 % a == 84 % (24-a) == 0] == [12]
     # Scale by two in the half-integer column test.
     assert -1 + 13 > 4
-    print("local inequalities and column bounds passed")
+    # Enlarged interval. Bound H, then rule out a defective diagonal.
+    assert 343*25+28 < 14*25**2
+    assert 343**2 < 4*28*1051
+    assert 343 + 94 + 14 < 28*24
+    residues = [min((7*a+14+28*i)**2 for i in range(-2, 2)) for a in range(-1, 3)]
+    assert residues == [49, 196, 49, 0]
+    for exception in (-1, 2):
+        ones = 22-exception
+        lower = residues[exception+1]+ones*49+(82-ones)*196-84*16
+        assert lower > 1051*14 - 4*(1051-14)
+    assert [m for m in range(23) if abs(325 - 28*m) <= 66] == list(range(10, 14))
+    assert [m for m in range(23) if abs(94 - 28*m) <= 66] == list(range(1, 6))
+    assert (720 + 3*14)//56 == 13 and 33-(13-3) > 22
+    print("local inequalities, gap and column bounds passed")
 
 
 def lines():
