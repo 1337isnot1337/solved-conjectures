@@ -107,9 +107,10 @@ From the repository root run the following checks with Python assertions enabled
 python3 -I -B results/erdos-810-typical-latin/check_random_latin.py
 python3 -I -B results/erdos-810-typical-latin/check_block_labels.py
 python3 -I -B results/erdos-810-typical-latin/check_latin_exponent.py
+python3 -I -O -B results/erdos-810-typical-latin/check_commutation.py
 ```
 
-The [checks](../results/erdos-810-typical-latin/RANDOM-LATIN-AUDIT.md) enumerate small selections, prescriptions, block labels and ordered patterns of triples. The [proofs](../results/erdos-810-typical-latin/) give the asymptotic statements. There is no Lean verification.
+The [checks](../results/erdos-810-typical-latin/RANDOM-LATIN-AUDIT.md) enumerate small selections, prescriptions, block labels and ordered patterns of triples. The [matrix check](../results/erdos-810-typical-latin/COMMUTATION.md#scope-and-checks) compares the trace and operator estimates on 4,096 templates and tests all identifications on one small cyclic example. The [proofs](../results/erdos-810-typical-latin/) give the asymptotic statements. There is no Lean verification.
 
 ## Erdős’s minimum overlap problem
 
