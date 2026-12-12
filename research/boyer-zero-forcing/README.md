@@ -4,6 +4,8 @@
 
 **12 December extension.** The [odd-cycle argument](odd-cycles.md) handles spanning cycle factors with up to thirteen odd cycles if the vertices on those odd cycles have degree at least three. It includes a counting lemma for any number of odd cycles and an [exact arithmetic check](check_odd_cycles.py). The original factor proof below needs no extra degree assumption.
 
+**Cubic graphs.** A [separate argument](cubic.md) covers all sizes up to a quarter of the order in connected cubic graphs and all sizes if there is a bridge or another cut satisfying the stated condition. It uses a bound on the number of dissociation sets, with [regression checks](check_cubic.py).
+
 ## Theorem
 
 The path-extremal conjecture holds for every graph admitting any one of these spanning subgraphs (extra edges of the graph are allowed):
