@@ -743,9 +743,10 @@ The [checks](../results/erdos-810-typical-latin/RANDOM-LATIN-AUDIT.md) enumerate
 ```sh
 python3 -I -B results/plateaued-apn-exclude-multiplicities/check.py
 python3 -I -B results/plateaued-apn-exclude-multiplicities/check_scalars.py
+python3 -I -O -B results/plateaued-apn-exclude-multiplicities/check_quotient.py
 ```
 
-The checker enumerates cosets of alternating matrices for the [six-variable obstruction](../results/plateaued-apn-exclude-multiplicities/extremes.md) and tests the identities for the cube maps on four and six variables. The [concentration theorem](../results/plateaued-apn-exclude-multiplicities/concentration.md) is asymptotic and has a written proof. The second checker enumerates small Boolean functions and tests the [scalar and field-line bounds](../results/plateaued-apn-exclude-multiplicities/scalars.md).
+The checker enumerates cosets of alternating matrices for the [six-variable obstruction](../results/plateaued-apn-exclude-multiplicities/extremes.md) and tests the identities for the cube maps on four and six variables. The [concentration theorem](../results/plateaued-apn-exclude-multiplicities/concentration.md) is asymptotic and has a written proof. The second checker enumerates small Boolean functions and tests the [scalar and field-line bounds](../results/plateaued-apn-exclude-multiplicities/scalars.md). The third compares the [quotient and stability bounds](../results/plateaued-apn-exclude-multiplicities/QUOTIENT.md) with direct triple counts in dimensions four through ten.
 
 ## The real van der Waerden radius under an entry bound
 
@@ -780,6 +781,15 @@ g++ -O3 -std=c++17 -Wall -Wextra results/niho-four-values/parity.cpp -o /tmp/nih
 ```
 
 The [parity test](../results/niho-four-values/SIEVE.md) rejects every remaining candidate through half-degree 24, using the [projective reduction](../results/niho-four-values/) and the [secant product theorem](../results/niho-four-values/PRODUCT.md). The two infinite cases have written proofs. The full conjecture remains open.
+
+## Order-three symmetry in quadratic 3-to-1 functions
+
+```sh
+python3 -I -B results/quadratic-triplicate-functions/check.py
+python3 -I -B results/quadratic-triplicate-functions/check_radicals.py
+```
+
+The first script checks the local factorizations in the [projection proof](../results/quadratic-triplicate-functions/PROOF.md) and enumerates all candidate actions on two cube examples. The second solves the dimension-five constraints in the [stability lemma](../results/quadratic-triplicate-functions/RADICALS.md) and compares radical counts with the pair test. Both are cross-checks of written partial results. The universal conjectures stay open.
 
 ## Erdős’s minimum overlap problem
 
