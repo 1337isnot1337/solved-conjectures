@@ -38,7 +38,7 @@ The [earlier determinant estimate](https://github.com/1337isnot1337/solved-conje
 Put $K=I-G$. The matrix $G$ is symmetric, stochastic and positive semidefinite, with trace at most $R$. Thus $`0\preceq K\preceq I`$. Its energy is
 
 ```math
- {\cal E}(x)=x^T K x=\tfrac12\sum_{ij}G_{ij}(x_i-x_j)^2 .
+ \mathcal{E}(x)=x^T K x=\tfrac12\sum_{ij}G_{ij}(x_i-x_j)^2 .
 ```
 
 We need a partition into $h$ nonempty classes, with $h$ bounded in terms of $R$, for which the orthogonal projection $E$ onto vectors constant in each class satisfies, with $F=I-E$,
@@ -47,13 +47,13 @@ We need a partition into $h$ nonempty classes, with $h$ bounded in terms of $R$,
  K\succeq \kappa F,\qquad 0\lt\kappa\le 1. \tag{3}
 ```
 
-We adapt the step approximation of [Kwok, Lau, Lee, Oveis Gharan and Trevisan, Lemma 3.1](https://arxiv.org/pdf/1301.5584#page=13). Take an integer $k\gt 2R$. A vector $x$ of positive energy can be approximated by a vector with at most $k+1$ values, with squared error at most $`2k{\cal E}(x)`$. Starting at the smallest coordinate, form consecutive intervals. From left endpoint $a$, increase the right endpoint $b$ up to the largest coordinate, stopping as soon as
+We adapt the step approximation of [Kwok, Lau, Lee, Oveis Gharan and Trevisan, Lemma 3.1](https://arxiv.org/pdf/1301.5584#page=13). Take an integer $k\gt 2R$. A vector $x$ of positive energy can be approximated by a vector with at most $k+1$ values, with squared error at most $`2k\mathcal{E}(x)`$. Starting at the smallest coordinate, form consecutive intervals. From left endpoint $a$, increase the right endpoint $b$ up to the largest coordinate, stopping as soon as
 
 ```math
- \sum_i \big(\max(0,\min(x_i-a,b-x_i))\big)^2=2{\cal E}(x).
+ \sum_i \big(\max(0,\min(x_i-a,b-x_i))\big)^2=2\mathcal{E}(x).
 ```
 
-Repeat from that endpoint if values remain. The sum varies continuously. Each completed interval gives a tent function on the coordinates with energy at most $`{\cal E}(x)`$, since the tent is 1-Lipschitz. These nonzero vectors have disjoint supports. After normalization each has quadratic form for $G$ at least $1/2$. There cannot be $k$ of them, by the trace bound. Rounding each coordinate to the nearer endpoint of its interval now gives the approximation, including any final short interval. For zero energy, $x$ is constant on the components of the positive-weight graph, of which there are at most $R$ since each contributes an eigenvalue one of $G$.
+Repeat from that endpoint if values remain. The sum varies continuously. Each completed interval gives a tent function on the coordinates with energy at most $`\mathcal{E}(x)`$, since the tent is 1-Lipschitz. These nonzero vectors have disjoint supports. After normalization each has quadratic form for $G$ at least $1/2$. There cannot be $k$ of them, by the trace bound. Rounding each coordinate to the nearer endpoint of its interval now gives the approximation, including any final short interval. For zero energy, $x$ is constant on the components of the positive-weight graph, of which there are at most $R$ since each contributes an eigenvalue one of $G$.
 
 Use this approximation on an orthonormal eigenbasis of $K$ for eigenvalues below $1/2$. There are fewer than $k$ vectors. Take the common refinement of their level partitions after rounding, so $`h\le(k+1)^k`$. For a linear combination of these eigenvectors the squared error after applying $F$ is at most $`2k^2`$ times its energy, by Cauchy–Schwarz and optimality of the orthogonal projection. For the orthogonal complement it is at most twice the energy. Splitting any vector into these two parts proves (3), for instance with $`\kappa=1/(4k^2+4)`$.
 
