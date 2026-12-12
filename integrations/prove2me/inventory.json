@@ -1337,19 +1337,6 @@
       ]
     },
     {
-      "id": "erdos-hajnal-set-mapping",
-      "title": "The logarithmic upper bound for the Erdős–Hajnal set-mapping threshold",
-      "status": "written_unformalized",
-      "source": "https://www.erdosproblems.com/624",
-      "scope": "There are absolute constants C and N such that for all n≥N an exterior-naming map makes all h-point sets see every name, for some h≤n at most log₂ n+log₂ log₂ n+C.",
-      "difficulty": "advanced",
-      "mission": "erdos-hajnal-set-mapping",
-      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-hajnal-set-mapping/PROOF.md",
-      "catalogue": [
-        "erdos-hajnal-set-mapping"
-      ]
-    },
-    {
       "id": "erdos-hajnal-szemeredi-independence",
       "title": "Countable coloring from bounded finite vector chromatic number",
       "status": "written_unformalized",

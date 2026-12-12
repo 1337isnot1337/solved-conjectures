@@ -4,6 +4,12 @@
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
 
+## 12 December 2026 — Erdős 624 priority correction
+
+We withdrew the unranked Erdős–Hajnal set-mapping entry and its verification request. [Conjectures.io](https://conjectures.io/results/6f349986-c876-4902-8b27-52f19652d5cb) certified the disproof submitted by JenW1N on 19 November, before our [26 November work](https://github.com/1337isnot1337/solved-conjectures/issues/796). The [team’s attribution](https://github.com/TheJustinSunPrize/awards/commit/5feb2b5ead7a54623294947a8b4c6508ed44ff85) credits Will Howe, Grant Huffman, Jensen Kohlmeyer and Liam Kruer equally. The [binary-matroid obstruction](https://github.com/1337isnot1337/solved-conjectures/blob/6503671fc4c996a716111c74eea82fbd9d4844c9/research/erdos-hajnal-set-mapping/binary-circuits.md) remains on `research` as a separate result.
+
+The [certified source](https://conjectures.io/results/6f349986-c876-4902-8b27-52f19652d5cb/solution/download) gives an unrestricted coloring on $`2^d`$ points for each multiple $`d\ge 200000`$ of 100. Every set of at least $`h=d+1217`$ points sees every color on its subsets. For any sufficiently large $`n`$, take the least such $`d\ge\log_2 n`$, restrict to $`n`$ points and map the palette onto them. To meet the [original exterior rule](https://www.renyi.hu/~p_erdos/1968-01.pdf), change the value of each proper subset naming one of its members to any point outside it. For each desired color $`c`$, any $`(h+1)`$-set contains an $`h`$-set avoiding $`c`$. A subset of that smaller set naming $`c`$ keeps its value. Thus $`H(n)\le d+1218\lt\log_2 n+1318`$, contradicting the conjectured divergence and superseding our upper bound.
+
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
@@ -675,9 +681,9 @@ Both general-position assertions of Conjecture 9.3 are true. A matching that avo
 
 The monophonic product assertion of Conjecture 9.3 fails on a uniform family built from prisms, starting at 45 vertices with exact product 540 against 529. A subdivision lemma classifies all triples ruled out of induced paths. [Proof](results/monophonic-product-nordhaus-gaddum/PROOF.md) · [Scope and audit](results/monophonic-product-nordhaus-gaddum/AUDIT.md) · [Issue #847](https://github.com/1337isnot1337/solved-conjectures/issues/847). Lean verifies the 45-vertex counterexample, the exact color counts 20 and 27, and the complement count for every prism length. The original graph’s all-order color formula remains in the written proof. [Lean verification](results/monophonic-product-nordhaus-gaddum/FORMALIZATION.md).
 
-## 2026-11-26 — Partial results on eleven open problems
+## 2026-11-26 — Partial results on eleven problems
 
-Published the complete research records from eleven open problems in the [partial-results catalogue](CONTENTS.md#partial-results-on-open-problems). They include a linear block-size multiplicity bound under abelian symmetry, an improved set-mapping upper bound, a two-occurrence obstruction for Komjáth’s problem, and proofs for specific classes in the projective rigidity and norm-coloring conjectures. The [verification record](docs/verification.md#written-results-on-eleven-open-problems) lists the exact finite checks. The Erdős–Hammer entry credits the earlier finite upper bound and identifies the new limiting-density calculations.
+The [original publication](https://github.com/1337isnot1337/solved-conjectures/pull/863) included the set-mapping bound we withdrew on 12 December. The [retained results](CONTENTS.md#partial-results-on-open-problems) include a linear block-size multiplicity bound under abelian symmetry, a two-occurrence obstruction for Komjáth’s problem, and proofs for specific classes in the projective rigidity and norm-coloring conjectures. The [verification record](docs/verification.md#checks-for-written-partial-results) lists the exact finite checks. The Erdős–Hammer entry credits the earlier finite upper bound and identifies the new limiting-density calculations.
 
 ## 2026-11-26 — Asgarli–Ghioca–Yip blocking-pencil problem
 

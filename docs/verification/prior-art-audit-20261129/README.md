@@ -54,6 +54,8 @@ The same venues were checked for the 32 entries in the README list of partial re
 
 **6 December follow-up.** The [source comparison](../../erdos-sauer-research.md#leading-asymptotic-from-earlier-work) confirms that Basit et al., Theorem 1.10, and Rödl, Schacht, Siggers and Tokushige, Theorem 1.1, already imply the leading Erdős–Sauer asymptotic. The page records the stronger large-uniformity overlap with Guruswami and Sandeep and retains its explicit packing savings and bounded-overlap result. The exact unrestricted question remains open.
 
+**12 December correction.** The screen missed [the disproof of Erdős 624](https://conjectures.io/results/6f349986-c876-4902-8b27-52f19652d5cb), certified on 19 November before the repository’s work. Its bounded gap transfers to the original exterior formulation. We removed the set-mapping entry and corrected the partial verdict.
+
 ## Limits
 
 - The journal version of the Babai-spectra source, Discrete Math. 349 (2026) 114721, could not be read. Its abstract and arXiv version leave Conjecture 2.1 open.
