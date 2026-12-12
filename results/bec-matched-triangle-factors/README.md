@@ -39,3 +39,5 @@ The [growing-degree variant](PREBOOKED-GROWING-UNMARKED-DEGREE.md) permits unbou
 The [dense-interface variant](PREBOOKED-QUADRATIC-INTERFACES.md) permits quadratically many unmarked edges in a booked-clique interface by pruning a small number of red candidate fillers.
 
 The [mixed-interface theorem](PREBOOKED-MIXED-INTERFACES.md) handles both growing sparse degree and quadratic dense interfaces in a single booking, charging only the dense interfaces for filler pruning.
+
+The [weighted dense-interface theorem](PREBOOKED-WEIGHTED-DENSE.md) removes the uniform dense quotient cap, replacing it with reciprocal, slotwise, and filler budgets.
