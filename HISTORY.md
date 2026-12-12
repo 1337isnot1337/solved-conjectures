@@ -4,6 +4,10 @@
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
 
+## 12 December 2026 — Gyárfás–Sumner for set-defined classes and shift subgraphs
+
+A [polynomial chromatic bound](results/gyarfas-sumner-set-defined/PROOF.md) proves Gyárfás–Sumner for arbitrary set-defined classes, as asked after Conjecture 1.12 of Adenwalla, Braunfeld, Hons, Sylvester and Zamaraev. Their Corollary 1.6 treats nearly full classes. The [24 November finite-union proof](results/gyarfas-sumner-set-defined/shift/PROOF.md) separately answers their shift-graph Problems 1.13 and 1.14 with arbitrary edge deletion. These results share [one entry](results/gyarfas-sumner-set-defined/) and leave unrestricted Gyárfás–Sumner open.
+
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
