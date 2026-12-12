@@ -1,8 +1,20 @@
 # History
 
+## 12 December 2026 — Uncommonness in every odd length
+
+Added [Dong–Mani–Pham–Tidor’s odd-length conjecture](results/odd-linear-equations/). The [proof](results/odd-linear-equations/PROOF.md) gives a fixed saving below the random monochromatic proportion on integer intervals. Any finite list of these equations admits a single balanced coloring with simultaneous savings. The [author audit](results/odd-linear-equations/AUDIT.md) distinguishes the known three-variable case and the separate even-length question. No independent review or Lean verification.
+
+## 12 December 2026 — Interval arithmetic Ramsey multiplicity
+
+[The interval limit theorem](results/costello-elvin-interval-limit/) answers the question of Costello and Elvin for all homogeneous linear equations. It gives simultaneous Hausdorff convergence of the attainable color distributions for any fixed finite list of homogeneous systems, including proportional coordinates. The [progression application](results/costello-elvin-interval-limit/PROGRESSIONS.md) is partial on Erdős 1186. [Written proof and author audit](results/costello-elvin-interval-limit/AUDIT.md) without independent review or Lean verification.
+
 ## 12 December 2026 — Fixed proportional discrepancy in arithmetic progressions
 
 [The paired-scale construction](results/erdos-176-proportional/) answers the interior exponential question in [Erdős 176](https://www.erdosproblems.com/176) negatively for every fixed positive proportion below one. It also gives a stronger lower bound at the previously resolved monochromatic endpoint. The [audit](results/erdos-176-proportional/AUDIT.md) records the sources, earlier constructions and finite checks. Written proof without independent review or Lean verification.
+
+## 11–12 December 2026 — Catalogue additions
+
+The [publication record for 11–12 December](docs/history-2026-12-11-12.md) links the proofs, counterexamples, source records and verification details for the new catalogue entries.
 
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
