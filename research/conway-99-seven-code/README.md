@@ -18,6 +18,8 @@ The proof includes a finite certificate in integers. It uses no rank exclusions,
 
 A [separate characterization](LIFT.md) uses just 89 signed words of length 99 with distinct single zero positions, mutually orthogonal modulo 49. These conditions suffice for completion after row and column sign changes. Finding or excluding the 89 words remains open.
 
+There is also a [recovery argument in the full kernel](SIGNED.md) which only uses a small arithmetic table. The [integral lattice of the code](FRAMES.md) has a norm-seven shell and a characteristic minimum of 21 described by two sets of labels. Every orthogonal frame of 99 norm-seven vectors gives a Conway graph with at most the original Seidel rank.
+
 ## Basic identities
 
 The parameter equation $`A^2+A=12I+2J`$ and the row sums 14 give, over the integers,
