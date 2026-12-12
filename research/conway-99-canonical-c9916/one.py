@@ -187,7 +187,7 @@ def expand(E, data, group, pi, signed):
                          (indicator * X[:, j, None] - U[:, j, None] * D).T])
     out = np.vstack(rows)
     rhs = np.r_[b, r, np.zeros(len(out)-len(b)-len(r), np.int64)]
-    return out, rhs, None, own
+    return out, rhs, None, own, np.array(origin, dtype=int), U, X
 
 
 def replay(E, data, chosen, node, counts):
@@ -195,7 +195,7 @@ def replay(E, data, chosen, node, counts):
     if method == 'split':
         a, kids = node[1:]
         group = groups(E, 0)[a]
-        assert 0 <= a < 7 and 4 <= len(group) <= 6 and all(group != g for g, _ in chosen)
+        assert 0 <= a < 7 and 3 <= len(group) <= 6 and all(group != g for g, _ in chosen)
         for pi in choices(len(group)):
             child = kids.pop(''.join(map(str, pi)))
             replay(E, pin(data, group, pi), chosen+[(group, pi)], child, counts)

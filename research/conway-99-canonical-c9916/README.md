@@ -1,10 +1,12 @@
-# Choosing an uncovered square in the presence of few grids
+# Four grids through every point if all squares are covered
 
 This is a partial, computer-assisted obstruction for [Conway's 99-graph problem](https://github.com/1337isnot1337/solved-conjectures/issues/1352). It does not decide existence. It uses no graph automorphism, lattice-minimum assumption or Lean verification. The derivation and the supplied certificates have not been independently reviewed.
 
+**Strongest conclusion.** [The two- and three-grid calculations](more-grids.md) together with the earlier cases below prove that full square coverage forces four or more grids through every point and at least 44 in total. A graph with at most 43 grids therefore admits the first five exterior degree distributions of the linked square selection, in the sense that one of those five occurs. The four-grid case at a root and the unrestricted graph remain open here.
+
 **Proposition.** Suppose a strongly regular graph with parameters $`(99,14,1,2)`$ has the property that every induced square lies in a triangular prism. Then each point belongs to an induced three-by-three rook graph. In particular there are at least 11 such grids. Equivalently, a point outside all grids forces an uncovered square somewhere in the graph.
 
-The relevance to canonical generation is that any instance with a point outside all grids can start with an uncovered square. By [Zhang's square selection](https://github.com/mxym/math/blob/08aa76b1bf8930a5745eb02af9cf49525ec1d5f9/research/conway-99/unpublished-neighbor-sieve/square-profiles.md), this permits the first five exterior degree distributions there. A graph whose grids cover the vertex set remains a separate possibility. See [source notes and scope](SOURCES.md).
+The relevance to canonical generation is that any instance with a point outside all grids can start with an uncovered square. By [Zhang's square selection](https://github.com/mxym/math/blob/08aa76b1bf8930a5745eb02af9cf49525ec1d5f9/research/conway-99/unpublished-neighbor-sieve/square-profiles.md), this permits the first five exterior degree distributions there. See [source notes and scope](SOURCES.md).
 
 **Extension.** [The one-grid calculation](one-grid.md) excludes a vertex on exactly one grid as well. Full coverage therefore forces at least two grids at every point and at least 22 grids overall.
 

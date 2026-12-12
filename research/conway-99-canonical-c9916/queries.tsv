@@ -113,3 +113,18 @@
 2026-12-12T20:29:28.375869+00:00	version4	200	11173	https://api.datacite.org/dois/10.5281/zenodo.24763240	6fe349a1f18623d8263c7b6a9175ae4f34a0e5fb668de78c2e9927b499e612ed
 2026-12-12T20:45:24.165090+00:00	add1	200	65700	https://api.github.com/search/code?q=%22covered-root%22+%22flow%22+%22prism%22&per_page=100&page=1	970c5fc7c96da1d8715b97856bd68c56a60b2f9c71e9174ed056c2cd9247f840
 2026-12-12T20:45:46.446396+00:00	add2	200	487531	https://api.github.com/search/code?q=%22Conway%22+%22signed%22+%22dirty%22+%22square%22&per_page=100&page=1	c8cae63fbfafde3b44f3f5c369372874ceb966f4b433f22cb0e4dd6b4a42647a
+2026-12-12T21:05:46.771327+00:00	add3	200	52094	https://api.github.com/search/code?q=%2299-graph%22+%22rook+grid%22&per_page=100&page=1	1c25b2a64f485493b1adb80a58196b2259df57a2a9294742e780de2e381212fc
+2026-12-12T21:06:06.051297+00:00	add4	200	96095	https://api.github.com/search/code?q=%2299-graph%22+%22exterior%22+%22axis%22&per_page=100&page=1	238dd5178c88604a0e9887c53f8d16d981f267b992460c7871c7d6429b09062a
+2026-12-12T21:06:24.481511+00:00	add5	200	144582	https://api.github.com/search/code?q=%2299-graph%22+%22SAT%22+%22solver%22+extension%3Amd&per_page=100&page=2	406c2462f6b0f3219be7f9f30a6689da25b8e4c403c7040c189fcb64dd5191ca
+2026-12-12T21:08:16.982249+00:00	scope0	200	22470	https://api.github.com/search/code?q=%22Conway%22+%22exactly+one+grid%22+%22square%22&per_page=75	83fedb150fdd55a4d232f11ff470a49d302d725ff739636ec87323f9595a96fe
+2026-12-12T21:08:44.115349+00:00	scope1	200	384937	https://api.github.com/search/code?q=%22Conway%22+%22two+grids%22+%22square%22+axes&per_page=75	5ec463fd2512f76e1aff00c9b1a1e1dba773ec93f7561fbee77d57c16088294b
+2026-12-12T21:08:50.668225+00:00	fresh2	0	15746	https://api.github.com/graphql
+2026-12-12T21:08:58.301810+00:00	owners1	0	58413	https://api.github.com/graphql
+2026-12-12T21:14:02.254553+00:00	scope2	200	371574	https://api.github.com/search/code?q=%2299-graph%22+%22grid%22+%22transfer%22+%22wing%22&per_page=75	65a83a7773dae64bb4c0c8a6148eca73ab7de2d9d3959cb1d1cc25a8b106f727
+2026-12-12T21:14:28.921235+00:00	scope3	200	8653	https://api.github.com/search/code?q=%2299%22+%22tournament%22+%22covered-root%22&per_page=75	ae3a6843a155612505f55477fd739867b99a852ecbade64502de1968116e3693
+2026-12-12T21:22:36.838460+00:00	prism0	200	4347	https://api.github.com/search/code?q=%22Conway%22+%22six+outgoing%22+%22grids%22&per_page=80	08ad557a7af6c944bb15204b52cff443f7dbf419f3c7d0c88d134d7926b0142a
+2026-12-12T21:22:59.874338+00:00	prism1	200	32572	https://api.github.com/search/code?q=%22covered-root%22+%22alternating%22+%22grid%22&per_page=80	67f2107b7f5e582914f03dec8342affdd017e20aa39c80c43ac931d0c7074705
+2026-12-12T21:23:23.771139+00:00	prism2	200	8685	https://api.github.com/search/code?q=%222931409920340%22&per_page=80	aa3f2b5a7074e72d8e3545890380c71e5750b2a42ab65a6a1123c75e88d6e98b
+2026-12-12T21:23:48.872583+00:00	prism3	200	10762	https://api.github.com/search/code?q=%22Conway%22+%22three+transpositions%22+%22grid%22&per_page=80	fc7922e3d9ae6071effcdec98b853a520d271eb943efef148524e19765fcb5fb
+2026-12-12T21:24:11.881464+00:00	prism4	gh: try again in 436.916368788s (HTTP 429)	133	https://api.github.com/search/code?q=%22uncovered+square%22+%2299%22+%22covered-root%22&per_page=80	a0d4935d6d24884276e5171b952afb43bebaabc9fb9b6538ac626371ce6829e6
+2026-12-12T21:24:35.025740+00:00	prism5	gh: try again in 565.939791007s (HTTP 429)	133	https://api.github.com/search/code?q=%22full+square+coverage%22+%22four+grids%22&per_page=80	6b657fa0f44347c0ce6d37134eaf80476d6dfecea7cd907187e7392c18d635dc

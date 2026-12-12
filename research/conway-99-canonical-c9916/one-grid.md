@@ -62,4 +62,4 @@ Run `python3 one.py` with NumPy and assertions enabled. The [verifier](one.py) u
 | Projected words with the signed equations | 141 |
 | Total | 4,315 |
 
-Every leaf has the same [integer verification rule](README.md#reading-a-certificate). The argument allows distinct grids to intersect. Graphs in which some square is uncovered, and fully covered graphs whose points are all on at least two grids, remain to be considered.
+Every leaf has the same [integer verification rule](README.md#reading-a-certificate). The argument allows distinct grids to intersect. The [next calculation](more-grids.md) treats two and three incident grids.
