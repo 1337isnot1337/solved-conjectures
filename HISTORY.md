@@ -4,6 +4,13 @@
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
 
+## 12 December 2026 — Conway–99 crossing lower bound, distance-graph multiple colourings, and agnostic VC Borel prefix
+
+- [Conway–99 crossing notes](docs/conway-99-crossings/README.md) raise the necessary lower bound on two-cross-edge triangle pairs in any $`\mathop{\mathrm{SRG}}(99,14,1,2)`$ to 1,224 (equality forcing 95 rook grids), yielding at least 210,510 induced hexagons and at most 978 triangular prisms, with exact Python and $`2^{21}`$-mask C++20 local checks.
+- [Distance-graph multiple colourings](results/oravcova-sotak/PACKING.md) give exact $b$-fold colouring excess, shortest non-$`kb`$-colourable interval lengths on the exceptional families, and an unconditional $`k\ge5`$ local independent-triple reduction (global $`5\le k\le8`$ application conditional on R5–R8), with [finite checks](results/oravcova-sotak/check_packing.py).
+- [Agnostic VC Borel prefix observation](results/steinke-zakynthinou-agnostic-vc/BOREL_PREFIX.md) establishes a sharp $`kt+1`$ prefix bound for a fixed Borel partial vote with VC dimension $t$ and common-Polish $`F_\sigma`$ disagreement sections.
+- [Six-speed field verifier hardening](results/six-speed-spectrum/test_fields.py) rejects empty, truncated, duplicate, or malformed field certificate streams and validates the 145-prime manifest counts.
+
 ## 12 December 2026 — Phase perturbations of shifted runners
 
 [Exact bounds](results/shifted-lonely-runner-counterexamples/MA_PROFILE.md) give the minimum over all shifts within each phase budget up to one thousandth of a turn around Zehao Ma’s configurations. The [scope note](results/shifted-lonely-runner-counterexamples/README.md#additional-certificates) records the nine additional sizes supplied by Callens, Ma and MV2.

@@ -529,7 +529,11 @@ jobs:
           /tmp/verify-distance-graphs
           python3 results/distance-graph-densities/counterexample.py
       - name: Verify the Oravcová–Soták distance-graph classification
-        run: python3 results/oravcova-sotak/verify.py
+        run: |
+          python3 results/oravcova-sotak/verify.py
+          python3 results/oravcova-sotak/check_packing.py
+      - name: Check Conway-99 crossing lower-bound finite inequalities and labeled graphs
+        run: python3 docs/conway-99-crossings/check_all.py
       - name: Check the Johnson–Kaya–Matzke path spectra
         run: python3 results/babai-spectrum-paths/verify.py
       - name: Check the two-difference Motzkin formula

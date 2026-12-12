@@ -1252,6 +1252,8 @@ c++ -std=c++20 -O3 results/distance-graph-densities/verify.cpp -o /tmp/verify-di
 /tmp/verify-distance-graphs
 python3 results/distance-graph-densities/counterexample.py
 python3 results/oravcova-sotak/verify.py
+python3 results/oravcova-sotak/check_packing.py
+python3 docs/conway-99-crossings/check_all.py
 python3 results/babai-spectrum-paths/verify.py
 python3 results/two-difference-motzkin/verify.py
 python3 results/symmetric-four-point-density/verify.py
@@ -1349,6 +1351,12 @@ The existing result package's standard-library diagnostic is `python3 results/ba
 ## Oravcová–Soták distance-graph classification
 
 Run `python3 results/oravcova-sotak/verify.py` with assertions enabled. The standard-library script checks the 65 spectrum-table sets and their exact `L(D)`, the 62 periodic colourings, the three exceptional sets, the 37 loop certificates for the four one-parameter families, the two-parameter family, and the small cases of the clique lemma. The classification is [proved relative to](../results/oravcova-sotak/PROOF.md) the repository's five- to eight-speed spectrum classifications. The optional SAT scan in `search/` is independent of those classifications and is not run by CI. The [Lean checkpoint](verification/lean-named-20261121/oravcova-receipt.json) verifies all explicit coloring certificates and the full relative deduction; `R5`–`R8` remain unproved inputs.
+
+Run `python3 results/oravcova-sotak/check_packing.py` for the [multiple-colouring and local-reduction supplement](../results/oravcova-sotak/PACKING.md). It exhaustively checks sum-free complements for $`5\le k\le 10`$, sharp shortest-interval obstructions for 25 exceptional sets, and 1,716 clique rotations.
+
+## Conway’s 99-graph two-cross-edge triangle-pair lower bound
+
+Run `python3 docs/conway-99-crossings/check_all.py` (requires Python 3.12+ and a C++20 compiler). It verifies the finite degree-profile, fiber-derangement, red-row, and endpoint checks across [verify_base.py](conway-99-crossings/verify_base.py), [refinement.py](conway-99-crossings/refinement.py), and [crossings.py](conway-99-crossings/crossings.py), and compiles and runs [check_labeled.cpp](conway-99-crossings/check_labeled.cpp) over all $`2^{21}=2{,}097{,}152`$ labeled seven-vertex graphs (`1,142,968` without degree five). [Research notes](conway-99-crossings/README.md) · [Stronger crossing bound](conway-99-crossings/CROSSINGS.md).
 
 ## Johnson–Kaya–Matzke path spectra
 
