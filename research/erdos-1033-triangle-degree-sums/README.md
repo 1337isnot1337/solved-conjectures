@@ -2,6 +2,8 @@
 
 **Partial theorem for [Erdős problem 1033](https://www.erdosproblems.com/1033) · [issue 1361](https://github.com/1337isnot1337/solved-conjectures/issues/1361).** The unrestricted sharp constant remains open in this work.
 
+**The exceptional vertex, 12 December 2026.** [Moving vertices before the signed count](exceptional-vertex.md) forces a vertex with many exceptional neighbors, on both sides when its degree is small enough. The common neighbors on one such edge consume a quantified part of the available degree sum. In a second range the exceptional neighbors enlarge an independent set.
+
 **Unequal endpoints, 12 December 2026.** [A size estimate for the witness classes](witnesses.md) removes the size hypothesis from the previous application of the two-sided count. It gives simultaneous bounds in three measures and a lower bound on the mass exposed by the minimum. The estimate distinguishes triangles seen in full by the smaller endpoint.
 
 **The maximum class is independent, 12 December 2026.** [A counting argument and finite certificate](equal.md) rule out equal endpoint degrees on a largest edge in the maximizing reduction. The [integer replay](check_equal.py) covers the full parameter box and uses no external flag-algebra bound. Every sampled triangle through the minimum now has three distinct degrees.
