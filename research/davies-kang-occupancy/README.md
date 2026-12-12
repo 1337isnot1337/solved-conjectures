@@ -1,6 +1,6 @@
 # Closed-neighborhood elimination and necessary conditions for the occupancy problem
 
-[Davies and Kang, Conjecture A, Section 8, page 31](https://arxiv.org/pdf/2501.03379v3#page=31) ask for a sharp lower bound on the mean size of a hard-core independent set at a common activity. This is a partial result for [issue 1873](https://github.com/1337isnot1337/solved-conjectures/issues/1873). It reduces the full problem to arbitrary activities on triangle-free supports, proves the conjecture for every chordal graph at every activity and gives simultaneous restrictions on a potential counterexample. The general case remains open here.
+[Davies and Kang, Conjecture A, Section 8, page 31](https://arxiv.org/pdf/2501.03379v3#page=31) ask for a sharp lower bound on the mean size of a hard-core independent set at a common activity. This is a partial result for [issue 1873](https://github.com/1337isnot1337/solved-conjectures/issues/1873). It reduces the full problem to arbitrary activities on bipartite graphs, proves the conjecture for every chordal graph at every activity and gives simultaneous restrictions on a potential counterexample. The general case remains open here.
 
 ## A weighted equivalent
 
@@ -126,6 +126,98 @@ b_i^2-D_i=(b_i-q_i)^2+\sum_{j\in N[i]}x_j(q_i-q_j)^2.
 If $b_i>0$, then $D_i>0$ and $a_i\le b_i^2/(b_i+u)\lt c b_i$ by $b_i\lt1$. For $r_i\ge1$, Cauchy–Schwarz gives $`D_i\le q_i-r_i^2/s_i\lt(1-r_i^2)/s_i`$. This forces $b_i+u+e_i\lt0$, and division gives the claimed strict lower bound on $a_i$.
 
 Finally $`\sum_i x_i b_i=B`$ by interchanging the order of summation. Hence at least one $b_i$ is positive. If all were positive, summing $a_i\lt c b_i$ with weights $x_i$ would contradict $M=cB$.
+
+## The reduction to bipartite graphs
+
+**Theorem.** The original common-activity conjecture on all graphs is equivalent to $M\ge B$ for every choice of nonnegative activities on every bipartite graph.
+
+In fact, a graph of minimum order supporting a violation must be bipartite. Use the constrained minimum above on this graph. We already know that there are no triangles, and that the vacancy probabilities $a_i$ are distinct along each edge.
+
+Consider a path with consecutive vertices $i,j,k$. The endpoints are nonadjacent. Set
+
+```math
+T=\Pr(A_i\cap A_k),\qquad
+H=G-(N[i]\cup N[k]),\qquad z=x_i x_k T.
+```
+
+Inserting both endpoints shows that $z$ is the probability of selecting both. Adding the edge $ik$ deletes exactly these configurations, which have conditional mean size $2+M(H)$. Write $G^+$ for the enlarged graph. It contains a triangle, so at this order the triangle elimination proves $`M(G^+)\ge B(G^+)`$. Thus
+
+```math
+\begin{aligned}
+\frac{z}{1-z}(2+M(H)-M)
+ &=M-M(G^+)\\ {}
+ &\le c\big(B-B(G^+)\big)\\ {}
+ &= c x_i x_k\left(
+ \frac{q_i^2}{1+x_kq_i}+\frac{q_k^2}{1+x_iq_k}\right).
+\end{aligned}
+```
+
+Only the two endpoint denominators have changed. Since $0\lt z\lt1$, this gives
+
+```math
+T(2+M(H)-M)\lt c(q_i^2+q_k^2).
+```
+
+Now suppose $a_j$ lies strictly between $a_i$ and $a_k$. Choose positive $h_i,h_k$ with $h_i+h_k=1$ and $h_i a_i+h_k a_k=a_j$. Set $h_j=-1$ and all other entries of $h$ to zero. Vary $x$ along this line. The total activity stays fixed, both signs are feasible locally and $Z'=0$ at our point. The only cross term of the partition function on these three coordinates comes from the pair $i,k$. Consequently
+
+```math
+\frac{M''}{2}=h_i h_k T(2+M(H)-M).
+```
+
+Indeed the second derivatives of $Z$ and $ZM$ are $2h_i h_k Z(H)$ and this quantity times $2+M(H)$ respectively. For $`d_w=\sum_{v\in N[w]}h_v`$ the other second derivative is
+
+```math
+\frac{B''}{2}
+=\sum_w x_w q_w^3 d_w^2-\sum_w h_w q_w^2 d_w
+=\sum_w x_w q_w^3 d_w^2+h_i h_k(q_i^2+q_k^2),
+```
+
+since $d_j=0$, $d_i=-h_k$ and $d_k=-h_i$. The strict inequality above gives $M''-cB''\lt0$, contrary to minimality.
+
+Every vertex is therefore a strict local maximum or a strict local minimum of $a$ on its incident edges. The two types give a bipartition, proving the theorem. This uses only a minimum on a bounded simplex and requires no compactness assertion at infinite activities.
+
+There is more information about the two parts. Write $U$ for the local maxima and $V$ for the local minima. On each edge from $i\in U$ to $j\in V$ one has $D_i\lt D_j$. Also **every vertex of $U$ has $a_i>q_i$**. Indeed the union bound gives
+
+```math
+1\le a_i+\sum_{j\in N[i]}x_j a_j\lt(1+s_i)a_i.
+```
+
+Thus the entire deficit, including the amount needed to outweigh the strict surpluses on $U$, must come from the other independent part.
+
+## Free variation of the activities
+
+For the second-derivative tests in this section one may minimize the same ratio on the entire positive orthant of a graph of minimum order supporting a violation. Here is why such a minimum is attained.
+
+Consider a sequence with unbounded maximum weight, passing to a subsequence on which that maximum tends to infinity and all weights and pairwise ratios have limits in the extended nonnegative reals. Let $D$ be the nonempty set of vertices with weights tending to infinity. Let $P$ consist of those vertices of $D$ having no neighbor whose weight divided by theirs tends to infinity. Among $D$ only members of $P$ can contribute a nonvanishing term to $B$. Moreover
+
+```math
+\sum_{i\in P}x_i q_i\le
+\sum_{i\in P}\frac{x_i}{\sum_{j\in N[i]\cap P}x_j}
+\le \alpha(G[P]).
+```
+
+For the last step take independent exponential clocks of rates $x_i$ on $P$ and count vertices arriving first in their closed neighborhoods in $P$. They form an independent set.
+
+Fix an independent subset $J$ of $P$ of maximum cardinality. The probability of selecting fewer than $|J|$ vertices of $D$ tends to zero. To prove this, consider any fixed independent set $I$ with too few. Match from $J$ into $I\cap D$ using membership in the closed neighborhood. Pick an inclusion-minimal nonempty $A\subseteq J$ with fewer than $|A|$ neighbors in $I\cap D$. Its neighbor set $F$ has size $|A|-1$ and can be matched into $A$. Indeed, after dropping any one element of $A$, Hall's condition holds for the remaining left vertices by minimality, and their matching saturates $F$.
+
+Replace every member of $I$ in the closed neighborhood of $A$ by the set $A$. The result is independent. The removed weights in $F$ are bounded by constant multiples of the corresponding matched weights of $A$, by definition of $P$. All other removed weights are bounded. One unmatched activity in $A$ tends to infinity, so the weight of $I$ divided by that of the replacement tends to zero. There are only finitely many possible sets $I$.
+
+Conditional on the choices in $D$, the finite-weight vertices have the hard-core law on the remaining induced graph. This smaller graph contains every vertex outside the closed neighborhood of $D$, and its denominators there can only decrease. The induction hypothesis therefore accounts for at least all the terms of $B$ outside the closed neighborhood of $D$. Terms on bounded vertices adjacent to $D$ vanish in the limit. The preceding count of selected vertices of $D$ now gives $M\ge B-o(1)$ along the sequence. As $B$ is bounded below by total activity divided by one plus total activity, this excludes escape to infinity at a ratio below one. At a finite boundary point minimality of the order or the limit at zero does the same.
+
+At such an unrestricted minimum, $\partial_i M=cD_i$ for every $i$. Varying $x_i$ alone gives
+
+```math
+q_i^2-\sum_{j\in N[i]}x_jq_j^3\ge a_iD_i ,
+```
+
+since the second derivative of $M$ is $-2a_i\partial_i M$. For $t\ge0$, $`2t^3-3t^2+1=(t-1)^2(2t+1)\ge0`$. Sum this identity at $t=q_j/q_i$ with weights $x_j$ on the closed neighborhood. The second-derivative inequality yields
+
+```math
+(3-2a_i/q_i)D_i
+\ge q_i^2\left(1+\sum_{j\in N[i]}x_j(q_j/q_i-1)^2(2q_j/q_i+1)\right).
+```
+
+In particular each vertex with positive $D_i$ has $a_i/q_i\lt3/2$, while the preceding first-derivative test forces $a_i/q_i>2$ whenever $D_i$ is negative.
 
 ## Two additional tests after triangle elimination
 
