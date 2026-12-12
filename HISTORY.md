@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Erdős’s square-mean basis problem
+
+The new [signed translates theorem](results/erdos-1192-quadratic-energy/SIGNED.md) determines the sharp order of the number of copies and the minimum energy among covering unions for Bose–Chowla, Singer and large-characteristic moment curves. It includes a joint density estimate for logarithmically many translated signed sumsets.
+
 ## 11 December 2026 — Erdős’s square-mean basis problem
 
 The [polynomial graph theorem](results/erdos-1192-quadratic-energy/) gives a sharp energy obstruction and matching constructions over prime fields. Coverage at linear energy in orders three and higher remains open.
