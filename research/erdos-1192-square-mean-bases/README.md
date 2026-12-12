@@ -6,6 +6,8 @@
 
 **Additional results.** The [graph theorem](ALGEBRAIC.md) determines the threshold number of nonquadratic coordinates needed for the energy bound. The [signed translates theorem](SIGNED.md) determines the number of translates and reflections needed for coverage in a family containing the Bose–Chowla, projective Singer and large-characteristic moment curves. For order $`r\ge3`$ this number has order $`(\log q)^{1/r}`$, giving minimum energy of order $`|G|(\log q)^2`$ among covering unions. See the [review and checks](SIGNED-REVIEW.md). Both results leave the unrestricted linear bound open.
 
+The [projection tests](ADAPTIVE.md) give a double logarithmic lower bound for line lifts even when different targets can use different coordinate orders. They also constrain an integer solution at all square moduli through the square root of the cutoff simultaneously.
+
 For fixed $`r\ge2`$, let $`R_A(n)`$ count ordered $`r`$-tuples (repetition allowed) from $`A`$ with sum $`n`$. The question is whether some asymptotic basis $`A\subset\mathbb N`$ of order $`r`$ has $`\sum_{n\le x}R_A(n)^2=O_r(x)`$, for every $`r\ge2`$. Ordered and unordered conventions differ by at most the fixed factor $`r!`$ in the representation function. For a finite set $`B`$ in the integers or in a finite cyclic group write $`E_r(B)`$ for the number of ordered $`2r`$-tuples with equal left and right sums.
 
 ## 1. A reduction that needs no mixed-energy estimates
