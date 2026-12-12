@@ -10,6 +10,8 @@ The earlier [entropy argument](ENTROPY.md) bounds this second moment by counting
 
 The [local restrictions](LOCAL.md) show that a sublinear defect would require a large second moment at **every** root. At almost all roots the graph joining repeated endpoints that share a neighbor would also need large spectral radius. This uses the commutation of adjacency and defect, together with an involution on ordered pairs of paths. The [local checks](check_local.py) include graphs with both five- and six-cycles.
 
+[Transfer between adjacent vertices](TRANSPORT.md) forces a set of mutually distance-three repeats of size at least $`(1/8-o(1))d/f`$ at almost every vertex if the defect $`f`$ is sublinear. This proves the linear bound under a bounded packing hypothesis and excludes the exact plane-block pattern in the local example. The unrestricted question remains open.
+
 ## Sources and priority
 
 The spectral part adapts Sections 3 and 4 of [Garbe, arXiv:2611.26037v1](https://arxiv.org/abs/2611.26037v1). In particular the integral determinant, the shift at the middle cluster and the comparison of outer and middle error energy come from that work. The new step here is to control arbitrary path multiplicities by the support entropy of a cyclically invariant family of six-cycles. The entropy facts used are the chain rule, monotonicity under conditioning and the support-size bound.
