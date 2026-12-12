@@ -1,10 +1,11 @@
-"""Finite checks for Sections 5–7 of ten.md. No external modules required.
+"""Finite checks for Sections 5–7 of ten.md and Sections 4–5 of fourteen.md. No external modules required.
 
 Graphs are generated with repetitions up to isomorphism. Case counts refer to
 this generator, not to isomorphism classes. They include all possible degrees
 of a distinguished vertex, in a fixed cyclic order of its neighbours.
 """
 from collections import Counter
+from fractions import Fraction as Q
 from itertools import combinations, combinations_with_replacement, product
 
 
@@ -76,13 +77,35 @@ def graphs(n):
                     yield adj, faces
 
 
+def check_geometry():
+    b = Q(1, 2)
+    rho2 = 1 - b * b
+    u_dot = 1 - 1 / (2 * rho2)
+    circle2 = rho2 * (1 - u_dot**2)
+    require((rho2, u_dot, circle2) == (Q(3, 4), Q(1, 3), Q(2, 3)), circle2)
+    require(1 - 1 / (2 * circle2) == Q(1, 4), "circle step")
+    require(1 - Q(6, 5)**2 / 2 - Q(1, 4) == Q(3, 100), "cap projection")
+    h2 = (1 + 2 * u_dot) / 3
+    require(h2 == Q(5, 9), "inradius")
+    sqrt3, sqrt5 = Q(26, 15), Q(9, 4)
+    require(sqrt3**2 > 3 and sqrt5**2 > 5, "root bounds")
+    bound = 3 * sqrt3 / 16 * (1 / h2 - 1) * (3 + h2 * sqrt5 / 3)
+    require(bound < Q(89, 100), bound)
+    # pi > 24 sin(pi/24), with cos(pi/12) = (sqrt(6) + sqrt(2))/4.
+    sqrt6, sqrt2 = Q(24495, 10000), Q(14143, 10000)
+    require(sqrt6**2 > 6 and sqrt2**2 > 2, "half angle")
+    lower2 = 288 * (1 - (sqrt6 + sqrt2) / 4)
+    require((14 * Q(89, 100))**2 < 16 * lower2, lower2)
+    print("Checked the curved-shell constants. Face area bound:", bound)
+
+
 def check_shell():
     stats = Counter()
     splits = 0
     for n in range(4, 10):
         for adj, faces in graphs(n):
             stats[n, len(faces)] += 1
-            require(n >= 6 and 2 * len(faces) // 3 <= 12, (n, faces))
+            require(n >= 6 and len(faces) <= 14 and 2 * len(faces) // 3 <= 9, (n, faces))
             if n == 6:
                 require(len(faces) == 8 and all(len(a) == 4 for a in adj), faces)
                 continue
@@ -109,4 +132,5 @@ def check_shell():
 
 if __name__ == "__main__":
     check_forgetting()
+    check_geometry()
     check_shell()

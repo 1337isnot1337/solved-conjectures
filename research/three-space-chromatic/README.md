@@ -1,6 +1,6 @@
 # Unit-distance colourings in three and four dimensions
 
-Every colouring of Euclidean three-space separating points at distance one uses at least **ten colours**. In four-space it uses at least **thirteen colours**. Both lower bounds apply to arbitrary colourings. Both are **partial results** on the respective Hadwiger–Nelson problems. The exact chromatic numbers remain open.
+Every colouring of Euclidean three-space separating points at distance one uses at least **ten colours**. In four-space it uses at least **fourteen colours**. Both lower bounds apply to arbitrary colourings. Both are **partial results** on the respective Hadwiger–Nelson problems. The exact chromatic numbers remain open.
 
 ## Three dimensions
 
@@ -16,8 +16,8 @@ The supporting arguments are arranged in the following order.
 
 ## Four dimensions
 
-[Proof of the lower bound of thirteen](four-space.md) · [Sources and author audit](four-sources.md) · [Finite checks](check_four_space.py) · [Issue 1701](https://github.com/1337isnot1337/solved-conjectures/issues/1701)
+[Proof of the lower bound of fourteen and author audit](fourteen.md) · [Small-sphere sources](four-sources.md) · [Reflection checks](check_four_space.py) · [Graph and area checks](check_ten.py) · [Issue 1701](https://github.com/1337isnot1337/solved-conjectures/issues/1701)
 
-The proof excludes five measurable colours on the two-sphere of radius $`\sqrt3/2`$. Two reflections put a forbidden chord between points of the same forced colour. The comparison inequalities of [Pokutta](https://lemmata.iol.berlin/three-space-color-bounds) then give a lower bound of nine measurable colours on the unit three-sphere and thirteen colours in four-space.
+The [first step](four-space.md) excludes five measurable colours on the two-sphere of radius $`\sqrt3/2`$. Two reflections put a forbidden chord between points of the same forced colour. The [next step](fourteen.md) uses this result to adapt the three-dimensional argument to the unit three-sphere. It gives ten measurable colours there, and the spatial inequality of [Pokutta](https://lemmata.iol.berlin/three-space-color-bounds) gives fourteen colours in four-space.
 
 **Verification.** The two-sphere results use measurability. No Lean formalization of the new arguments. The written proofs and finite checks have author review only, with no independent mathematical review or external refereeing.
