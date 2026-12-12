@@ -10,6 +10,8 @@
 
 **[Reconstruction from two overlapping exterior row sets](FORTY.md).** With two triangles through a point, supply just adjacency on the common forty exterior points and their contacts to the two twenty-point differences. Rank at least 37 on the latter rectangle suffices for uniqueness.
 
+**[Forty rows with fixed root labels](ISOLATED.md).** The rank assumption can be dropped if all outer labels are given and the four-point cell has an isolated vertex. The uncovered square result of c9916 and Zhang's corner selection ensure such a choice of cell.
+
 There is a substantive condition on the input. The proof does **not** supply the simultaneous incidence rows or the matchings. The unrestricted existence question remains open here.
 
 ## Input and algorithm
