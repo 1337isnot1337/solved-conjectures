@@ -4,6 +4,10 @@
 
 The [nonarithmetic example](results/rivero-tail-equivalence/proof.md) disproves the general limiting ratio even with Brownian noise and a smooth jump density. The [two-sided estimate](results/rivero-tail-equivalence/comparison.md) bounds the ratio for all processes in the stated class. The [audit](results/rivero-tail-equivalence/audit.md) distinguishes the earlier lattice observation from the new argument and records the regular-variation cases that remain valid. Written proofs without independent review of the new arguments or Lean verification.
 
+## 12 December 2026 — Proofs, counterexamples and partial results
+
+The [December 12 research record](docs/history-2026-12-12.md) links the written arguments and checks. It includes the [fast Johnson–Lindenstrauss embedding](results/fast-johnson-lindenstrauss/), the [triangle-free correspondence packing theorem](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/). The [partial results](CONTENTS.md#partial-results-on-open-problems) retain their open cases.
+
 ## 12 December 2026 — Hankel minors of packing counts
 
 The [overlap-one partial results](results/blitvic-kammoun-steingrimsson-overlap-one/) give Stieltjes moments from the first occurrence for all sufficiently long patterns with fixed endpoint gap. They also give quantitative log-convexity, positivity of increasing orders of Hankel minors for late shifts, and Stieltjes tails under an endpoint inequality. The unrestricted question remains open.

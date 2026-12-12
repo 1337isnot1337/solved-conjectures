@@ -1,12 +1,28 @@
-# Wild number of complete graphs for n ≥ 155
+# Wild number of complete graphs with seven orders remaining
 
-[Catalogue](../../CONTENTS.md) · [Theorem B](IMPROVEMENT.md) · [Setting and Theorem A](REPORT.md) · [Exact checks](verify.py) · [Continuation material](continuation/) · [Issue #155](https://github.com/1337isnot1337/solved-conjectures/issues/155)
+[Catalogue](../../CONTENTS.md) · [Orders 37 and 38](order-37/) · [Order-37 audit](order-37/audit.md) · [Orders 39 and 40](order-39/) · [Order-39 audit](order-39/audit.md) · [Orders 43 and 44](order-43/) · [Order-43 audit](order-43/audit.md) · [Eight subdivision cases](subdivision/) · [Certificate audit](subdivision/audit.md) · [Orders 51 and 52](order-51/) · [Order-51 audit](order-51/audit.md) · [Theorem B](IMPROVEMENT.md) · [Setting and Theorem A](REPORT.md) · [Exact checks](verify.py) · [Continuation material](continuation/) · [Issue #155](https://github.com/1337isnot1337/solved-conjectures/issues/155)
 
 **Related earlier work (note added 29 November 2026).** The AFTD platform's Lean proof of the case $`n=279`$ ([file](https://github.com/rainwangphy/aftd-platform/blob/86faa26c/lean/AFTD/Kb/Tcs/WildNumberCompleteGraph279MinProperColoringEq.lean), committed 25 October 2026) lies inside the range treated here and came first. So does its result for every $`n\ge30{,}000{,}001`$, already credited below. Cite them for those cases.
 
-**Status:** Partial result. Written proof of Conjecture 6.1 of Dawkins, Nappo, Tong and Zimbizi for every `n >= 155`. The paper proved the cases `3 <= n <= 12`. This written proof leaves `13 <= n <= 154` outside its scope. Each of the two theorems that make up the proof has been through one independent referee pass by a separate model instance; neither found an error affecting the theorems, and the minor errors they found are corrected in the notes. The notes are otherwise unrefereed.
+**Partial result.** The proofs here establish Conjecture 6.1 of Dawkins, Nappo, Tong and Zimbizi at orders 19, 20, 25, 26, 31, 32, 37, 38, 39, 40, 43, 44, 45, 46, 51 and 52. Together with [Theorem 3.23](https://arxiv.org/html/2610.22142v1#S3) of the original paper and [earlier results](https://github.com/NOELOO6/wild-number/tree/94729409d8ef452d4998e4e6e83ae3c95839bf37#results-by-graph-size), they cover every order from 35 on. The remaining orders are **15, 21, 22, 27, 28, 33 and 34**.
 
-**Contributor:** [@aadrianvv](https://github.com/aadrianvv). Proofs, verifier, referee passes and continuation material submitted by pull request.
+**Orders 19–20, 25–26, 31–32 and 45–46.** The sharp values are 13, 17, 21 and 30 respectively. The [proof](subdivision/) relates [successive subdivisions](subdivision/subdivision.md). It bounds the uniform success probabilities at the four odd orders below by 1/2,000, 1/400, 1/130 and 1/20,000 respectively. The [checker](subdivision/verify.py) uses exact rational arithmetic on 1,005 cycle types. This computer-assisted proof has no independent review. See the [audit](subdivision/audit.md).
+
+**Orders 37 and 38.** Every minimum proper colouring has wild number 25. For each colouring at order 37, more than one in 3,500 partitions into eleven triples and one four-set succeeds. The [proof](order-37/) uses a seven-point block and [joint component moments](order-37/components.md). The [checker](order-37/verify_37.py) covers 152,024 parameter boxes. This computer-assisted argument has no independent review.
+
+**Orders 39 and 40.** The [proof](order-39/) gives the sharp value 26. If no partition wins, the [frame inequalities](order-39/frames.md) force more variation between points than the [marked-triple estimate](order-39/marks.md) allows. The [checker](order-39/verify_39.py) covers all 385 rooted cycle types. This computer-assisted proof has no independent review. See the [audit](order-39/audit.md).
+
+**Orders 43 and 44.** Every minimum proper colouring has wild number 29. A random singleton and fourteen triples at order 43 admit a successful last edge with probability above 1/200. The [proof](order-43/) uses [matching counts](order-43/components.md) and a [bound on blocked endpoints](order-43/exclusions.md). The [checker](order-43/verify_43.py) tests all 603 rooted-triple counts. This new computer-assisted argument has no independent review. The [audit](order-43/audit.md) explains the prior work used and the checks performed.
+
+**Orders 51 and 52.** Every minimum proper colouring has wild number 34. The [proof](order-51/) covers the previously missing range for order 51 with a [certificate](order-51/boxes.txt) and [checker](order-51/verify_51.py). The [subdivision bound](surviving-subdivisions.md) also gives a positive density of solutions in the new range. This computer-assisted argument has no independent review. Its [audit](order-51/audit.md) records the sources and limits.
+
+**Combined range.** Krystian Boruszewski's [wild-number project](https://github.com/NOELOO6/wild-number/tree/94729409d8ef452d4998e4e6e83ae3c95839bf37#results-by-graph-size) gives 13 and 14, 16 through 18, 23 and 24, 29 and 30, 35 and 36, 41 and 42, 47 through 50 and every order from 53 on. In particular its [marked component argument](https://github.com/NOELOO6/wild-number/blob/94729409d8ef452d4998e4e6e83ae3c95839bf37/cases/absorption/marked-components.md) covers 41 and its theorem for multiples of six covers 42 and 48. The paper covers 3 through 12. The proofs here fill the eight pairs of consecutive orders listed above. They use that project’s frame and cycle estimates, including work credited there to `joint_wild`.
+
+## The earlier large-order result
+
+Each of Theorems A and B received one referee pass by a separate model instance. The notes incorporate the minor corrections those passes identified. Neither referee found an error affecting the statements.
+
+**Large-order contributor.** [@aadrianvv](https://github.com/aadrianvv). Proofs, verifier, referee passes and continuation material submitted by pull request.
 
 **Lean status:** none. No Lean formalization is included.
 
@@ -17,7 +33,7 @@ An [earlier AFTD report](https://rainwangphy.github.io/aftd-platform/blog/2026-1
 ## Scope and limitations
 
 - **Proved:** for every `n >= 155` and every minimum proper edge colouring `ρ` of `K_n`, the wild number equals the paper's lower bound. Odd `n >= 189` is Theorem A ([REPORT.md](REPORT.md)), odd `155 <= n <= 187` is Theorem B ([IMPROVEMENT.md](IMPROVEMENT.md)), and even `n >= 156` follows from odd `n-1` by a vertex-deletion lemma.
-- **External follow-up.** @NOELOO6 reports exact Lean proofs for all minimum colorings at every order at least 77 and at additional smaller orders. The submission is under review. [Pinned all-orders-from-77 theorem](https://github.com/NOELOO6/wild-number/blob/1e499a486d3f778e59600c0c92ec9f64357ec25b/cases/sieve/AllLarge.lean#L9) · [Submission](https://github.com/1337isnot1337/solved-conjectures/pull/1102).
+- **External follow-up.** @NOELOO6 reports exact Lean proofs for all minimum colorings at every order at least 77 and at additional smaller orders. [Pinned all-orders-from-77 theorem](https://github.com/NOELOO6/wild-number/blob/1e499a486d3f778e59600c0c92ec9f64357ec25b/cases/sieve/AllLarge.lean#L9) · [Merged submission](https://github.com/1337isnot1337/solved-conjectures/pull/1102).
 - **Limit of the tested local-lemma criteria.** Both theorems apply a local-lemma-type criterion to a uniformly random partition into triples. The second referee showed rigorously that the Theorem B criterion fails for every weight `a > 1` at every odd `n` from 141 to 153, even with tighter counts than the author's ([`review2/cond.out`](review2/cond.out)). The author's estimate (IMPROVEMENT.md, Section 7) is that any criterion of this form for uniform triple partitions stalls near 150. Closing the gap needs a different argument.
 - **Evidence is not proof.** For every odd `n` from 13 to 169 a random search found an optimal colour-connecting set for every factorization tried: cyclic, Steiner quasigroup, `F_2^k` minus a point, and several Kempe-switched ones (REPORT.md, Section 6). These factorizations are not a uniform or exhaustive sample, and the search proves nothing about other colourings.
 - **Tools for continuing** are in [`continuation/`](continuation/) and are partial work, not results:
