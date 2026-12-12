@@ -79,3 +79,26 @@ python3 six_order.py cvc5
 ```
 
 Both returned `180 unsat` on 12 December 2026. They share the constraints defining the weight function and the symmetry rule. The negated order tests are encoded separately. Each is over all real weights and all real s in the interval, with strict violations and no discretization. cvc5 runs with internal proof production and checking enabled. This is a computer-assisted step in the proof of the six-uniform lower bound. There is no independent mathematical review or Lean verification.
+
+## Adjacent interval in intermediate uniformities
+
+The [additional argument](middle.md) for the same Question 6.1 lowers the cutoff from sixteen to eleven, including the first phase in ten as well. No extra conjecture is counted. The [selection lemma](middle-tail.md) distinguishes one of five possible terminal positions. The remaining weight bound for four candidates is smaller, because a single large interaction could otherwise prevent the distinguished point from going first. The [four-set case](middle-heavy.md) reserves the points not already chosen before counting the remaining weight. The primary sources, branch and venue checks for this interval above apply.
+
+Run `python3 middle_check.py` for [exact arithmetic checks](middle_check.py). The counts of possible middle and terminal parameters tested are 26, 35, 36, 39 and 51 as N runs from nine to thirteen. The tests include the [eight-position bounds](eight.md), the exceptional four-set inequalities and every embedding inequality in 1,914 sample orders on sums of convex functions of intersection sizes. The latter search selects blocks directly from the sufficient conditions, separately from the existence proof. It includes the first transition in uniformity eight and both in uniformities nine through fifteen. The intermediate construction through uniformity eleven is analytic. There is no independent mathematical review or Lean verification.
+
+## Seven positions after the initial block
+
+The [shorter middle block](seven.md) extends the same interval theorem to uniformity ten and the first phase in nine. It requires two computer-assisted steps. I checked that the two arc configurations are exhaustive, that the excluded terminal points cannot be witnesses for the initial failure and that a trial leaving two offending points can be replaced by the complement of a five-set if needed. The two checks involve different partitions of seven points.
+
+Run the [seven-position checker](seven_order.py) with the same exact versions as the six-uniform supplement.
+
+```sh
+python3 seven_order.py z3
+python3 seven_order.py cvc5
+```
+
+Both solvers reported `210 unsat` in each of the two initial and two terminal cases. Both encode all real-valued supermodular profiles under the respective hypotheses. They use the same arc cases and different expressions for the two blocks and their prefixes. cvc5 additionally produces and checks its proofs internally. The new ranges are part of the same Question 6.1 with the same bounded source search. No independent review or Lean verification.
+
+## Six positions after the initial block
+
+The [next construction](six-after.md) is analytic. It completes the second phase and the rest in uniformity nine, and handles the first phase in eight. The first phase in nine still uses the preceding computer-assisted argument. This is distinct from the [six-uniform theorem](six.md). I checked the small intersection in the initial pair argument and the exchange in the four-candidate case. The latter needs the individual full increments of both moved points for the bound at p, but their joint increment only on sets avoiding p for the two final points. The tests above include those uniformities. The same source search, scope and review limitations apply.
