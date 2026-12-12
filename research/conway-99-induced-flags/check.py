@@ -89,7 +89,7 @@ def exterior(v, k, degrees):
     return v - (k + 1)*r + r*(r - 1) + sum(degrees)//2 - sum(comb(d, 2) for d in degrees)
 
 
-def controls():
+def controls(joint=False):
     rook = tuple(sum(1 << j for j in range(9) if i != j and (i//3 == j//3 or i%3 == j%3))
                  for i in range(9))
     # Davis's degree-five field construction. The coefficient vector gives
@@ -120,6 +120,9 @@ def controls():
             deg = [(r & mask).bit_count() for r in g]
             left = sum((d - 1)*(d - 2)//2 for i, d in enumerate(deg) if not (mask >> i & 1))
             check(left == exterior(v, k, [deg[i] for i in bits(mask)]))
+        if joint:
+            from joint import signed_control
+            signed_control(g, 2 if v == 9 else 5)
         print(v, "control passed, rooted switch counts", *expected)
 
 
@@ -185,7 +188,7 @@ def ordinary(data, counts):
     return out
 
 
-def archive(repo):
+def archive(repo, joint=False):
     revision = "8fe94fac5cd577f24ae9d8571b3fc7639e8113f4"
     log = "experiments/logs/moments-and-counts/prism-zero-order10-all-flags-x521-face-loop01"
 
@@ -239,32 +242,47 @@ def archive(repo):
         print(k, "equalities,", len(vals), "cuts, labelled counts", 2*x[i], x[j])
 
     cores = [i for i in levels[11] if all(s.bit_count() >= 3 for s in graphs[i])]
-    raw = Path(__file__).with_name("core11.txt").read_text(encoding="ascii")
-    values = [int(v) for v in raw.split()]
-    check(len(cores) == len(values) == 7660 and min(values) >= 0)
-    y = fixed + [None]*len(levels[11])
-    for i, v in zip(cores, values, strict=True):
-        y[i] = v
-    complete(data, y, 11)
-    check(min(y) == 0 and sum(y[first:]) == comb(99, 11))
+    def reconstruct(filename):
+        raw = Path(__file__).with_name(filename).read_text(encoding="ascii")
+        values = [int(v) for v in raw.split()]
+        check(len(cores) == len(values) == 7660 and min(values) >= 0)
+        y = fixed + [None]*len(levels[11])
+        for i, v in zip(cores, values, strict=True):
+            y[i] = v
+        complete(data, y, 11)
+        check(min(y) == 0 and sum(y[first:]) == comb(99, 11))
+        digest = sha256("".join(f"{v}\n" for v in y).encode("ascii")).hexdigest()
+        print(filename, len(y), "types, SHA-256", digest)
+        return y, digest
+
+    y, digest = reconstruct("core11.txt")
+    check(digest == "9866863f1be4fca741e946afe7580acaaa5748d6ad262c5e9a32667bb6f77774")
+    pair_test(graphs, aut, y)
+    arrays = [y]
+    if joint:
+        z, digest = reconstruct("joint11.txt")
+        check(digest == "0db95ca5c357887d44e597c971c983621caba5b5e2c1373eeae72698ba058db1")
+        arrays.append(z)
     # All extension equations, including those unused in reconstruction.
     k = 0
     for eq in namespace["identities"](data, 99, 14):
-        check(sum(a*(y[t-1] if t else 1) for t, a in eq.items()) == 0)
+        for array in arrays:
+            check(sum(a*(array[t-1] if t else 1) for t, a in eq.items()) == 0)
         k += 1
-    digest = sha256("".join(f"{v}\n" for v in y).encode("ascii")).hexdigest()
     check(k == 1859864)
-    pair_test(graphs, aut, y)
-    print(k, "equalities through order eleven,", len(y), "types, SHA-256", digest)
-    check(digest == "9866863f1be4fca741e946afe7580acaaa5748d6ad262c5e9a32667bb6f77774")
+    print(k, "equalities through order eleven on", len(arrays), "vector(s)")
+    if joint:
+        from joint import replay
+        replay(data, z, bits, append)
 
 
 if __name__ == "__main__":
     check(embeddings(H, H) == 2 and embeddings(F, F) == 1)
     check(exterior(99, 14, [4]*10) == -1)
-    controls()
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--archive", help="local clone of 1337isnot1337/conway-99 with the global branch")
+    parser.add_argument("--joint", action="store_true", help="also verify the second vector (requires NumPy)")
     args = parser.parse_args()
+    controls(args.joint)
     if args.archive:
-        archive(args.archive)
+        archive(args.archive, args.joint)

@@ -1,6 +1,6 @@
 # Exact induced counts through eleven vertices and a failed joint constraint
 
-[Issue #1352](https://github.com/1337isnot1337/solved-conjectures/issues/1352) · [Check](check.py) · [Source screen](SOURCES.md)
+[Second vector and signed eigenvector inequality](JOINT.md) · [Issue #1352](https://github.com/1337isnot1337/solved-conjectures/issues/1352) · [Check](check.py) · [Source screen](SOURCES.md)
 
 **Research checkpoint, 12 December 2026.** There is a prism-free assignment of nonnegative integral induced counts through eleven vertices satisfying all 1,859,864 extension equations in the Davis catalogue and the 48 selected inequalities from the earlier order-ten calculation. The [original 48-cut assignment](https://github.com/1337isnot1337/conway-99/blob/8fe94fac5cd577f24ae9d8571b3fc7639e8113f4/research/grids-and-triangles/binary_flag_triangle_48cut.md) cannot itself extend to eleven. The construction below changes three induced core counts at order ten and keeps all counts through nine.
 
