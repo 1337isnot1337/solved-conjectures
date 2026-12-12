@@ -4,6 +4,8 @@
 
 **[Stronger bound](MARKS.md).** Any one shell matching may be withheld if one additional test on pairs of retained neighbours is used. With the same contact sets, at least six marked edges must be lost in any change of completion.
 
+**[Opposite triangles](OPPOSITE.md).** Independently of any reconstruction input, the 18 points meeting two anticomplete triangles span at most fourteen edges. The independent case has nine possible neighbour-count distributions after the necessary tests.
+
 There is a substantive condition on the input. The proof does **not** supply the simultaneous incidence rows or the matchings. The unrestricted existence question remains open here.
 
 ## Input and algorithm
