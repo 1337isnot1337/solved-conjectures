@@ -1,104 +1,52 @@
-# Uniform growth for every translatable semigroup
+# From vector spaces and the nonnegative integers to translatable semigroups
 
-Let $`T`$ be an infinite cancellative abelian semigroup such that $`T\setminus(x+T)`$ is finite for every $`x\in T`$. Following [Bienvenu, Girard and Lê, Sections 1.3–1.4](https://ems.press/content/serial-article-files/37164?nt=1#page=9), let $`S_T(h)`$ be the least bound on the exact order after all but finitely many singleton deletions, valid for every basis of order at most $`h`$. All sums allow repetitions. Order means the least positive length at which the sumset is cofinite in $`T`$, and is infinite if no such length exists.
+Let $`T`$ be an infinite cancellative abelian semigroup such that $`T\setminus(x+T)`$ is finite for every $`x\in T`$. Following [Bienvenu, Girard and Lê, Sections 1.3–1.4](https://ems.press/content/serial-article-files/37164?nt=1#page=9), let $`S_T(h)`$ be the least bound on the order after all but finitely many singleton deletions, valid for every basis of order at most $`h`$. Order means the least positive length at which the sumset is cofinite in $`T`$, allowing repetitions, and is infinite if no such length exists.
 
-**Theorem.** For $`h\ge8`$ let $`k`$ be the least integer at least two with $`h-k\le (k+1)2^{k-1}`$. Then
-
-```math
-2h-3k\ \le\ S_T(h)\ \le\ 2h-1.
-```
-
-Taking $`\lceil\log_2 h\rceil`$ in the defining inequality shows $`k\le\lceil\log_2 h\rceil`$. In particular $`S_T(h)=2h+O(\log h)`$ uniformly in $`T`$. For this limit the published upper bound $`2h`$ of [Bienvenu, Girard and Lê, Theorem 9](https://arxiv.org/pdf/2002.03919v3#page=6) already suffices. The sharper upper bound is the [earlier project theorem on translatable semigroups](https://github.com/1337isnot1337/solved-conjectures/blob/b87b25bc55efbef72c2d3485f59e09266ef9b7e4/research/grekos-exact-order/extension.md) with its [array argument](https://github.com/1337isnot1337/solved-conjectures/blob/b87b25bc55efbef72c2d3485f59e09266ef9b7e4/research/grekos-exact-order/upper.md).
-
-## Reduction to a vector space
-
-First take an infinite abelian group $`G`$. If every positive integral dilate has the size of $`G`$, the [symmetric construction](proof.md) gives the stronger lower bound $`2h-1`$. Otherwise some dilate $`d\cdot G=\{dg:g\in G\}`$ has infinite index. There must be a prime $`p`$ with $`G/(p\cdot G)`$ infinite. Indeed, factor $`d`$ into primes with multiplicities and take the chain of dilates given by successive partial products. The factor at a step multiplying by $`p`$ is a quotient of $`G/(p\cdot G)`$, by multiplication by the preceding product.
-
-Thus $`G`$ maps onto the countably infinite vector space $`V=\bigoplus_{i\ge1}\mathbb F_p`$ with infinite kernel. Use a basis of the infinite vector space $`G/(p\cdot G)`$, send a countable sequence of its distinct members to the standard basis of $`V`$ and infinitely many other members to zero, sending all remaining members to zero as well. Write $`\pi`$ for the resulting map.
-
-We shall construct $`A\subset V`$ with infinitely many distinct **marks** $`b_i\in A`$ and associated **omissions** $`n_i\in V`$, one per mark. Put
+**Theorem.** For every $`h\ge2`$,
 
 ```math
-m=h-k,\qquad w=m-k-1,\qquad D=m+w.
+2h-2\ \le\ S_T(h)\ \le\ 2h-1.
 ```
 
-We need the following two assertions.
+For every infinite abelian group $`G`$ the upper value is attained, so $`S_G(h)=2h-1`$. For all $`T`$ one also has $`S_T(2)=3`$ and $`S_T(3)=5`$. In particular $`S_T(h)/h\to2`$ uniformly over all translatable semigroups.
 
-1. Every $`z\in V`$ is a sum of $`h`$ elements of $`A`$, at least one of them unmarked.
-2. For each $`i`$, $`n_i\notin D(A\setminus\{b_i\})`$.
+The upper bound is the [earlier project theorem on translatable semigroups](https://github.com/1337isnot1337/solved-conjectures/blob/b87b25bc55efbef72c2d3485f59e09266ef9b7e4/research/grekos-exact-order/extension.md) with its [array argument](https://github.com/1337isnot1337/solved-conjectures/blob/b87b25bc55efbef72c2d3485f59e09266ef9b7e4/research/grekos-exact-order/upper.md). Its hypothesis that $`hA`$ is cofinite holds for any basis of order at most $`h`$ by translation. The published upper bound $`2h`$ of [Bienvenu, Girard and Lê, Theorem 9](https://arxiv.org/pdf/2002.03919v3#page=6) already suffices for the limit. We prove the lower bounds.
 
-Lift each unmarked element to its entire fiber under $`\pi`$, and each mark to one representative. The unmarked summand allows arbitrary adjustment in the kernel, giving a basis of order at most $`h`$. Removing the representative at any mark loses the whole infinite fiber of $`n_i`$ at length $`D`$. Cofiniteness at a shorter length would persist by translation. Thus $`S_G(h)\ge D+1=2h-3k`$.
+## Groups
 
-## Finite-stage conditions
+Suppose first that every positive integral dilate $`d\cdot G=\{dg:g\in G\}`$ has the cardinality of $`G`$. The [symmetric construction](proof.md) gives a basis of order at most $`h`$ attaining $`2h-1`$ after every singleton deletion. This implies the lower bound.
 
-We have $`h\ge3k`$. This is immediate at $`k=2`$, and for $`k\ge3`$ minimality gives $`h\ge k+k2^{k-2}`$. Thus $`m\ge4`$, $`w\ge0`$ and $`w+k=m-1`$. Start with $`E=\{0\}`$. Zero remains unmarked and can be used as padding. Write $`B`$ for the current marks **together with zero**, $`N`$ for the distinct omissions, and $`0E=\{0\}`$. Maintain three conditions.
+Otherwise some dilate has infinite index since a finite-index subgroup of an infinite group has full cardinality. There must be a prime $`p`$ with $`G/(p\cdot G)`$ infinite. Indeed, factor $`d`$ into primes with multiplicities and take the chain of dilates given by successive partial products. The factor at a step multiplying by $`p`$ is a quotient of $`G/(p\cdot G)`$, by multiplication by the preceding product.
 
-* **Uniqueness.** Equal sums of at most $`m-1`$ terms each have the same multiplicity modulo $`p`$ at every nonzero element of $`E`$. The two lists need not have equal lengths.
-* **Omissions.** For each current index $`i`$, $`n_i\notin D(E\setminus\{b_i\})`$.
-* **Incidences.** The following bound holds for every $`z\in V`$ and $`0\le t\le w`$.
+Thus $`G`$ maps onto $`V=\bigoplus_{i\ge1}\mathbb F_p`$ with infinite kernel. In a basis of the infinite vector space $`G/(p\cdot G)`$ choose two disjoint countably infinite sequences. Send the first to the standard basis of $`V`$ and the second, along with every other basis element, to zero. Compose with the quotient map.
 
-```math
-\#\big(N\cap(z+tE-kB)\big)\le F(m-t),\qquad F(d)=1+\log_2\frac{m}{d}.
-```
-
-Here $`tE-kB`$ consists of a sum of $`t`$ terms of $`E`$ minus a sum of $`k`$ terms of $`B`$. Keeping the negative terms confined to the marks and zero will be important. At $`t=w`$ the bound is $`F(k+1)\le k`$ by the defining inequality.
-
-To add a mark take a vector outside the span of the current set and omissions. Uniqueness and the old omissions persist by independence, with zeros available for padding. In the incidence test choose an expression for each point counted. Subtract any two of the expressions. The new mark must have the same net coefficient modulo $`p`$ in all of them. Removing its occurrences and shifting $`z`$ by this common contribution reduces to the old test. Now take a new omission outside the enlarged span. It cannot occur with any old omission in the same test since the difference would be in that span. A singleton satisfies the bound. This also gives the required new omission property.
-
-## How to choose the compulsory marks
-
-Take a target $`z`$ without a representation by $`h`$ terms containing an unmarked term. In particular $`z\notin(h-1)E`$ by padding with zero. There are at most $`k`$ indices with
-
-```math
-n_i-z=P-Q,\qquad P\in wE,\quad Q\in kB.
-```
-
-For each such index, the net multiplicity of its own mark $`b_i`$ in $`P-Q`$ is well defined modulo $`p`$. Indeed two expressions give equal positive sums of length $`w+k\le m-1`$ after moving the negative lists across. Choose the set $`R`$ of exactly those marks for which this net multiplicity is zero. Each mark has just one index.
-
-Set $`L=h-|R|\ge m`$ and $`s=z-\sum_{b\in R} b`$. We have $`s\notin (L-1)E`$. Adjoin as unmarked elements $`x_1,\ldots,x_L`$ of sum $`s`$. Choose the first $`L-1`$ linearly independent modulo the span of $`E,N,z`$ and determine the last from the sum. In any relation on the new elements with value in that old span, all their coefficients are equal modulo $`p`$. This follows by substituting for $`x_L`$. In particular the new elements are distinct and outside the old span, since $`L\ge m\ge3`$. The chosen marks and this block now represent $`z`$ as required.
-
-## Preservation under a block
-
-**Uniqueness.** In a putative collision cancel common new elements and remove multiples of $`p`$ copies of any new element on either side. The new coefficient vector must be constant modulo $`p`$. A zero constant leaves only an old collision. A nonzero constant must be $`1`$ or $`-1`$ because the total number of positions is at most $`2m-2\lt2L`$. Interchange the two sides if needed. For common residue one, each new element now occurs once on the left or $`p-1`$ times on the right. Say $`v`$ are of the latter kind. Write $`P,Q`$ for the sums of the remaining old terms on the left and right. Then $`s=Q-P`$. Realizing each old negative term by $`p-1`$ copies shows that $`s`$ is an old sum of length at most
-
-```math
-m-1-(p-1)v+(p-1)\big(m-1-(L-v)\big)
-=m-1-(p-1)(L-m+1)\lt L.
-```
-
-This is impossible. The argument also works in characteristic two.
-
-**Omissions.** Suppose $`n_i`$ is now represented by $`D`$ terms avoiding $`b_i`$. Reduce new multiplicities modulo $`p`$. Since $`D=m+w\lt2L`$, either they all vanish, giving an old violation after padding, or they are all one. In the latter case the old terms sum to some $`P`$ of length at most $`D-L\le w`$. Hence
-
-```math
-n_i-z=P-\sum_{b\in R} b.
-```
-
-The net multiplicity of $`b_i`$ in this expression is zero if the mark was not chosen and minus one if it was. Both contradict the rule for $`R`$.
-
-**Incidences.** In one test at $`z'`$ and $`t`$, choose one expression for each point counted. Only the positive list can use new elements. Record their reduced multiplicities as a vector in $`\{0,\ldots,p-1\}^L`$. The difference of any two vectors is constant modulo $`p`$, since subtracting the expressions cancels $`z'`$ and leaves an old value. Thus two distinct vectors differ at every coordinate. There cannot be three distinct vectors. Their entries would sum to at least three in each coordinate, whereas each vector has sum at most $`t\lt L`$.
-
-All points with the same vector of entry sum $`u`$ lie in a single translate of $`(t-u)E-kB`$ using the old sets. This follows by absorbing the vector's contribution into the translate and padding with zeros. So their number is at most $`F(m-t+u)\le F(m-t)`$. If there are two vectors with sums $`u,v`$, then $`u+v\ge L\ge m`$ and each is at most $`t`$. Both are therefore at least $`d=m-t`$. We have
-
-```math
-(d+u)(d+v)=(u-d)(v-d)+2d(u+v)\ \ge\ 2dm.
-```
-
-It follows that
-
-```math
-F(d+u)+F(d+v)=2+\log_2\frac{m^2}{(d+u)(d+v)}
-\ \le\ 1+\log_2\frac{m}{d}=F(d).
-```
-
-This proves the incidence bound.
-
-Enumerate $`V`$. At each stage add one new mark and its omission, then supply the next target if needed. All sets at a finite stage are finite. Earlier unmarked elements stay unmarked. The union has both required properties since any violation at a particular mark would occur at a finite stage.
+Take the set in the [prime-field theorem](sharp.md). Lift every unmarked element to its entire fiber and every mark to a single representative. Each vector has a representation by $`h`$ terms with an unmarked term, which allows arbitrary adjustment in the kernel. Hence the lifted set $`A`$ satisfies $`hA=G`$. Removing the representative of any mark $`b_i`$ loses the whole infinite fiber above $`b_i+y`$ at length $`2h-2`$. Cofiniteness at a shorter length would persist by translation. There are infinitely many such deletions, proving the exact formula.
 
 ## Semigroups which are not groups
 
-By [Bienvenu, Girard and Lê, Proposition 32, Appendix A](https://arxiv.org/pdf/2002.03919v3#page=26), inside its group of differences such a $`T`$ differs by a finite set from $`C\oplus x\mathbb N_0`$ with $`C`$ a finite subgroup and $`x`$ of infinite order. We use the [one-sided result from issue 1597](https://github.com/1337isnot1337/solved-conjectures/tree/5ab5faeeb25c85b70f0e3bec98460e4b4659fbe9/research/grekos-order-growth). At order $`h-1`$ it supplies a basis in $`\mathbb N_0`$ with infinitely many singleton deletions of order $`2h-4`$. Leave at least one element $`a`$ unmarked by retaining just an infinite subfamily of these marks.
+By [Bienvenu, Girard and Lê, Propositions 32 and 33](https://arxiv.org/pdf/2002.03919v3#page=26), such a $`T`$ differs by a finite set in its group of differences from $`C\oplus x\mathbb N_0`$, with $`C`$ a finite subgroup and $`x`$ of infinite order. We use a one-sided basis with the following two properties for some $`k`$.
 
-Transfer the set to the progression, shifting every index by a common constant so large that all fibers used lie in $`T`$. Take full $`C`$-fibers except for one representative over each retained mark. The old $`h-1`$ summands and one extra copy at the index of $`a`$ cover a cofinite subset at length $`h`$, since this last fiber supplies any group coordinate. After deleting a mark representative, projection onto the progression index loses infinitely many indices at length $`2h-5`$, just as in the one-sided set after a fixed translation. Thus $`S_T(h)\ge2h-4`$, which suffices.
+1. Every sufficiently large integer is a sum of $`h`$ terms with at least one unmarked term.
+2. Deleting any one of infinitely many marks leaves infinitely many omissions at length $`k-1`$.
 
-This finishes the proof. In particular the leading constant follows without knowing the exact one-sided formula or the exact values for all bounded exponents.
+Choose an integer $`a`$ so large that every fiber $`C+(a+n)x`$, $`n\ge0`$, lies in $`T`$. For each unmarked index $`n`$ of the one-sided basis take this whole fiber, and for each mark take just one representative. The unmarked summand permits any $`C`$ coordinate, so the $`h`$-fold sumset contains $`C+(ha+n)x`$ for every sufficiently large $`n`$. After any marked deletion the projection onto the progression index loses infinitely many indices at length $`k-1`$, just as in the one-sided basis after a fixed translation. Thus $`S_T(h)\ge k`$.
+
+### A bound at every order from three onwards
+
+For $`h\ge3`$ use the [one-sided theorem from issue 1597](https://github.com/1337isnot1337/solved-conjectures/tree/5ab5faeeb25c85b70f0e3bec98460e4b4659fbe9/research/grekos-order-growth) with all prescribed orders equal to $`k=2h-2`$.
+
+We check the unmarked term in [that construction](https://github.com/1337isnot1337/solved-conjectures/blob/5ab5faeeb25c85b70f0e3bec98460e4b4659fbe9/research/grekos-order-growth/construction.md). Initially every term is unmarked. At a mark introduction the [transition argument](https://github.com/1337isnot1337/solved-conjectures/blob/5ab5faeeb25c85b70f0e3bec98460e4b4659fbe9/research/grekos-order-growth/blocks.md#coverage-across-the-change-of-period) uses ordinary terms above the transition and keeps the old choices below it. Each omission operation preserves the old representations below its threshold. For larger targets, with no deletions, its covering row uses $`h`$ ordinary terms or $`h-1`$ ordinary terms and the selected mark. These choices persist for a given target once the cutoff passes it, since all terms are nonnegative and later marks exceed the cutoff.
+
+### The two smallest nontrivial orders
+
+For $`h=2`$ take the union of the sets of nonnegative integers supported in even and in odd base-four digit positions, numbering from zero. Mark the even-position integers with units digit two. Splitting the digits gives coverage with an unmarked term. For each mark $`b`$ and each odd-position number $`u`$ with digit two at position one, the only unordered representation of $`b+u`$ is the indicated one. Two odd-position numbers have units digit zero, and two even-position numbers have digit at most one at position one. In a mixed representation the digit split is forced. This gives $`k=3`$.
+
+For $`h=3`$ take the [order-three construction in issue 1575](https://github.com/1337isnot1337/solved-conjectures/blob/d0dfefb7253aaadc83c12321c6e687b322dec1f2/research/grekos-typical-order/lower.md) giving $`k=5`$. We describe the small extra choice that ensures an unmarked term, using that proof's notation locally. With current marks $`C`$ and tail in class $`d`$ modulo $`m`$, keep
+
+```math
+2d\notin C+C\pmod m.
+```
+
+This holds initially. On adding a mark choose its class different from $`d`$ and from $`2d-x`$ for each old mark $`x`$. The odd modulus exceeds $`8(|C|+2)`$. The [change of modulus](https://github.com/1337isnot1337/solved-conjectures/blob/d0dfefb7253aaadc83c12321c6e687b322dec1f2/research/grekos-typical-order/pairs.md#changing-the-modulus) allows the auxiliary prime to be arbitrarily large. For the new tail class $`c`$ also exclude the finitely many midpoints of pairs of marks modulo that prime. This persists for any lift to the prime power. The numbers of residues discarded from the tails in the selection argument are unchanged.
+
+Initially all terms are unmarked. On adding a mark, new coverage uses a tail pair or a pair of sum in class $`2d`$, which cannot consist of two marks. The change of modulus retains earlier representations on its successive initial intervals and supplies pairs from unmarked tails beyond them. In [restoring coverage at a gap](https://github.com/1337isnot1337/solved-conjectures/blob/d0dfefb7253aaadc83c12321c6e687b322dec1f2/research/grekos-typical-order/gap.md#restoring-coverage), the same observation applies to every repair using a pair of sum in class $`2c`$, including the case of mates giving $`g=p+b+y`$ where $`b+y\equiv2c`$. The other repairs use new auxiliary labels, all unmarked. No later mark can affect the finalized initial segment. Thus the two properties hold with $`k=5`$, as required.
