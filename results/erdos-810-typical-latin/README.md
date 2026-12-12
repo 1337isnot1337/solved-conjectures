@@ -26,6 +26,7 @@ in $`F`$. Variables may coincide. If this maximum is $`P_n`$, then $`R(L)=\Theta
 - The [exponent theorem](LATIN-EXPONENT.md) identifies the limit in probability of $`\log R(L)/\log n`$ and gives matching powers, up to an arbitrarily small exponent loss, for the minimum number of bad rectangles on larger selections.
 - A [direct counting proof](RANDOM-LATIN.md) gives the numerical upper bound without containers. It also gives a lower bound valid for every square.
 - The [progression-free construction](LATIN-DEVIATIONS.md) proves the explicit lower bound above. A separate counting estimate bounds the probability of a selection of fixed positive density.
+- The [matrix obstruction](COMMUTATION.md) shows how far any dense proper example has to be from a coloring whose color matrices commute with the transpose of its adjacency matrix. It also gives the sharp exponent five for templates satisfying the commutation hypothesis.
 - The [source comparison, scope and checks](RANDOM-LATIN-AUDIT.md) give references and exact reproduction commands.
 
 ## Which question remains open
@@ -33,3 +34,10 @@ in $`F`$. Variables may coincide. If this maximum is $`P_n`$, then $`R(L)=\Theta
 [Burr, Erdős, Graham and Sós, pp. 273 and 277](https://users.renyi.hu/~p_erdos/1989-10.pdf#page=11) ask whether some fixed positive edge density is possible for **every sufficiently large** graph order, with at most as many colors as vertices and every four-cycle rainbow. See [Erdős 810](https://www.erdosproblems.com/810). A Latin square colors a complete bipartite graph, with the entries as colors. The results above leave the possibility of exceptional colorings. They give neither a full answer to Erdős 810 nor a resolution of the linear Brown–Erdős–Sós $`(7,4)`$ problem.
 
 Written by Cinna Davis and GPT-6.3 Astra, December 2026. [Research discussion](https://github.com/1337isnot1337/solved-conjectures/issues/879).
+
+<details>
+<summary>Citation</summary>
+
+If you use these results, please credit the authors and cite [Cinna Davis](https://itsdavis.com/) and the specific source you used, such as the [exponent theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-810-typical-latin/LATIN-EXPONENT.md) or the [matrix obstruction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-810-typical-latin/COMMUTATION.md). Please credit [prior work](RANDOM-LATIN-AUDIT.md) separately. When author context helps, link Cinna Davis’s [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337) profiles.
+
+</details>
