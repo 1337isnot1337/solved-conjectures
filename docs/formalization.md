@@ -388,6 +388,10 @@ $(0,1/(k-1)]$. The witnesses have strictly increasing interleaved digits.
 The development verifies both the convergence of the source's series and the half-open
 digit intervals. See `conjecture_2_12`, `interval_subset_sum` and `interleaved_decomposition`.
 
+## Ackelsberg–Richter’s density sumset stability problem
+
+The [written solution](../results/ackelsberg-richter-density-stability/PROOF.md) uses Griesmer’s Theorem 1.15 and Ackelsberg and Richter’s Theorems 8.7 and 9.1. The [finite comparison](../results/ackelsberg-richter-density-stability/COMPARISON.md) also derives the local input directly using Fourier estimates and arithmetic removal. No part is registered as Lean verified. The [finite checks](../results/ackelsberg-richter-density-stability/check.py) cover illustrations of the gap and deficit arguments.
+
 ## Hajdu–Sárközy’s shifted-power perturbation conjecture
 
 The [complete Lean formalization](../results/hajdu-sarkozy-shifted-power-perturbations/FORMALIZATION.md) proves the original conjecture for every exponent at least two and the stronger nonzero-shift symmetric-difference theorem. The actual real-threshold error is little-o of the root scale; arbitrary nontrivial positive-integer product decompositions are excluded after every finite modification. The original root-zero convention is included.
