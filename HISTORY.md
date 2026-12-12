@@ -4,6 +4,10 @@
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
 
+## 12 December 2026 — Colour classes and arbitrary cluster quotients
+
+The [colour-pool argument](results/bec-matched-triangle-factors/COLOUR-POOLS.md) allows a linear number of red colours for every fixed quotient degree and also permits nonmatching interfaces. The [sparse-cut ledger](results/bec-matched-triangle-factors/CUTS.md) now charges the residual degree of each exchanged column. The [cycle proof](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) reserves room on the smaller side for the last partly filled cycle.
+
 ## 12 December 2026 — Conway–99 crossing lower bound, distance-graph multiple colourings, and agnostic VC Borel prefix
 
 - [Conway–99 crossing notes](docs/conway-99-crossings/README.md) raise the necessary lower bound on two-cross-edge triangle pairs in any $`\mathop{\mathrm{SRG}}(99,14,1,2)`$ to 1,224 (equality forcing 95 rook grids), yielding at least 210,510 induced hexagons and at most 978 triangular prisms, with exact Python and $`2^{21}`$-mask C++20 local checks.

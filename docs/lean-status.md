@@ -1075,4 +1075,4 @@ The full verification receipts are collected in [Lean verification checkpoints, 
 
 ## Bollobás–Eldridge–Catlin matched clusters (partial results)
 
-Not formalized. [Cycle factors](../results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forests](../results/bec-matched-triangle-factors/FORESTS.md) are written structural results within the stated matched-cluster model. No independent review. Unrestricted BEC remains open.
+Not formalized. [Cycle factors](../results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forests](../results/bec-matched-triangle-factors/FORESTS.md) are written structural results within the stated matched-cluster model. Those proofs have author self-audits. The [colour-pool extension](../results/bec-matched-triangle-factors/COLOUR-POOLS.md) has a written proof and finite checks. None has Lean verification. Unrestricted BEC remains open.

@@ -99,6 +99,8 @@ Run `python3 -I -O -B results/erdos-1146-expansion/check.py` to check the ration
 
 ## Bollobás–Eldridge–Catlin matched clusters (partial results)
 
+For the [linear colour bound](../results/bec-matched-triangle-factors/COLOUR-POOLS.md), run `python3 results/bec-matched-triangle-factors/check_pools.py`. This checks finite boundary cases of the remainder transfer and the Hall step. The general proof is written.
+
 Read the [cycle-factor proof](../results/bec-matched-triangle-factors/CYCLE-FACTORS.md), [forest proof](../results/bec-matched-triangle-factors/FORESTS.md), and [scope and source audit](../results/bec-matched-triangle-factors/AUDIT.md). The mathematical arguments use equitable coloring, Hall's theorem, degree budgets, matching products for cycles, and pinned switching for forests. Direct written self-audit only. The repository’s format and site checks are not proof verification. There is no independent review or Lean formalization.
 
 ## Erdős’s minimum overlap problem

@@ -528,6 +528,8 @@ jobs:
           c++ -std=c++20 -O3 results/distance-graph-densities/verify.cpp -o /tmp/verify-distance-graphs
           /tmp/verify-distance-graphs
           python3 results/distance-graph-densities/counterexample.py
+      - name: Check colour-pool packing bounds and matching witnesses
+        run: python3 results/bec-matched-triangle-factors/check_pools.py
       - name: Verify the Oravcová–Soták distance-graph classification
         run: |
           python3 results/oravcova-sotak/verify.py
