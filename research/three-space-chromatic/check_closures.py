@@ -1,6 +1,6 @@
-"""Finite cross-checks for the six-closure argument. Uses only Python's library."""
+"""Finite cross-checks for the six- and seven-support arguments. Uses only Python's library."""
 
-from itertools import combinations
+from itertools import combinations, product
 
 
 def require(test, message):
@@ -70,5 +70,58 @@ def check():
           "and eight octahedral faces.")
 
 
+def shell_cases():
+    signs = (-1, 1)
+    vertices = list(product(range(3), signs))
+    faces = list(product(signs, repeat=3))
+
+    def incident(v, s):
+        return s[v[0]] == v[1]
+
+    for v in vertices:
+        selected = [s for s in faces if incident(v, s)]
+        require(len(selected) == 4, "star")
+        require(set(selected + [tuple(-e for e in s) for s in selected]) == set(faces),
+                "all orthants")
+    edges = 0
+    for v, w in combinations(vertices, 2):
+        if v[0] == w[0]:
+            continue
+        common = [s for s in faces if incident(v, s) and incident(w, s)]
+        require(len(common) == 2 and common[0] != tuple(-e for e in common[1]),
+                "two nonparallel witnesses")
+        edges += 1
+    require(edges == 12, "exception count")
+    choices = []
+    for pattern in product(signs, repeat=len(faces)):
+        sides = [[v for v in vertices if all(b == side for s, b in zip(faces, pattern)
+                                             if incident(v, s))] for side in signs]
+        if all(sides):
+            a, b = sides
+            require(len(a) == len(b) == 1 and a[0][0] == b[0][0], "opposite pair")
+            choices.append(tuple(b for s, b in zip(faces, pattern) if s[0] == 1))
+    require(len(choices) == 6 and all(sum(i != j for i, j in zip(x, y)) >= 2
+                                       for x, y in combinations(choices, 2)),
+            "transition cost")
+    # Even without a general position assumption, each vertex on a critical
+    # chain has at least four neighbours if the graph avoids four-cliques.
+    small = list(combinations(range(5), 3))
+    count = 0
+    for mask in range(1, 1 << len(small)):
+        chain = [f for j, f in enumerate(small) if mask & (1 << j)]
+        incidences = {e: sum(set(e) <= set(f) for f in chain)
+                      for e in combinations(range(5), 2)}
+        if 1 in incidences.values():
+            continue
+        require(any(all(incidences[e] for e in combinations(t, 2))
+                    for t in combinations(range(5), 4)), "critical patch")
+        count += 1
+    require(3 * 11**2 * 5**2 < 3**2 * 32**2 and (2 * edges - 4) * 3 == 12 * 5,
+            "area inequalities")
+    print(f"Checked {edges} edges, 256 sign strings, {len(choices)} ordered choices "
+          f"and {count} critical families on at most five labels.")
+
+
 if __name__ == "__main__":
     check()
+    shell_cases()
