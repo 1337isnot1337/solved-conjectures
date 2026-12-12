@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Green 27 and sets without unique sums
+
+[A three-list determinant estimate](results/green-27-no-unique-sums/) advances the Granville–Kopparty question for cyclic groups of prime order. It leaves a gap of at most the eighth power of the third iterated logarithm. The [proof](results/green-27-no-unique-sums/proof.md) uses different samples according to the positions of the alternative summands. The exact order remains open.
+
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
