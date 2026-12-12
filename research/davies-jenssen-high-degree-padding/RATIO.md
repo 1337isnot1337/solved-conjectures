@@ -3,7 +3,7 @@
 [Davies, Jenssen, Perkins and Roberts, Conjecture 1](https://arxiv.org/pdf/1606.01043v2#page=10) asks if $`a\ge4m/3`$, where $`a`$ is the independence number of a triangle-free graph and $`m`$ is the mean size of a uniformly random independent set, including the empty set. We give two partial results for finite simple graphs of order $`n\ge1`$.
 
 * We prove $`289m\lt n+208a`$. Thus $`a>4m/3`$ whenever $`a/n\ge4/35`$. In particular this covers all maximum degrees at most 21 and all orders at most 192.
-* At any positive vertex activities, we enlarge the sample so that each vertex has a guaranteed increase in inclusion probability. This gives an unconditional lower bound for $`a/m-1`$ of order at least $`\log\log(n/a)/\log(n/a)`$ as $`n/a`$ tends to infinity. The guarantee tends to zero. The conjectured uniform gap remains open.
+* At any positive vertex activities, we enlarge the sample so that each vertex has a guaranteed increase in inclusion probability. This gives an unconditional lower bound for $`a/m-1`$ of order at least $`\log\log(n/a)/\log(n/a)`$ as $`n/a`$ tends to infinity. The guarantee tends to zero. The conjectured uniform gap remains open. The [large-girth construction](RATIO-LIMIT.md) shows the order of this gain is optimal for procedures that retain the entire sample.
 
 These statements concern a different question from [minimum-degree padding](NOTE.md). The [source and scope notes](RATIO-AUDIT.md) record the research context and checks.
 

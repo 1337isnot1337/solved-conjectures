@@ -1,7 +1,8 @@
 """Exact small-graph checks for the residual identities and the linear bound."""
+from collections import Counter
 from fractions import Fraction
 from itertools import combinations
-from math import prod
+from math import comb, prod
 
 
 def graphs(n):
@@ -63,6 +64,35 @@ def check(adj):
             assert expanded[i] + occupied[i] == z
 
 
+def pair_counts(n, denominator):
+    """Compare graph-first enumeration with the planted law at p=1/denominator."""
+    edges = list(combinations(range(n), 2))
+    pairs, residual = Counter(), Counter()
+    for mask in range(1 << len(edges)):
+        adj = [0] * n
+        for i, (u, v) in enumerate(edges):
+            if mask >> i & 1:
+                adj[u] |= 1 << v
+                adj[v] |= 1 << u
+        weight = (denominator - 1) ** (len(edges) - mask.bit_count())
+        data = list(sets(adj))
+        for s, h in data:
+            k = s.bit_count()
+            residual[k, h.bit_count()] += weight
+            for j, _ in data:
+                pairs[k, (s & j).bit_count(), (j & ~s).bit_count()] += weight
+
+    q = Fraction(denominator - 1, denominator)
+    for k in range(n + 1):
+        mass = denominator ** len(edges) * comb(n, k) * q ** comb(k, 2)
+        for u in range(n - k + 1):
+            factor = mass * comb(n - k, u)
+            assert residual[k, u] == factor * q ** (k * u) * (1 - q ** k) ** (n - k - u)
+            for b in range(k + 1):
+                expected = factor * comb(k, b) * q ** (b * u + comb(u, 2))
+                assert pairs[k, b, u] == expected
+
+
 if __name__ == "__main__":
     bounds = [Fraction(1)]
     for k in range(1, 22):
@@ -77,4 +107,7 @@ if __name__ == "__main__":
             count += 1
         counts.append(count)
     assert counts == [1, 2, 7, 41, 388, 5789]
+    for denominator in (2, 3, 5):
+        pair_counts(5, denominator)
+    print("Joint law checked on all 1024 labeled graphs of order five at p=1/2,1/3,1/5")
     print(sum(counts), "labeled triangle-free graphs,", 2 * sum(counts), "activity cases")
