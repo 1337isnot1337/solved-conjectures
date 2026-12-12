@@ -37,6 +37,8 @@ when $`d\log^3(2d)=o(\log n)`$. This gives part of
 
 The [ordered partition theorem](BATCHES.md) replaces the chromatic factor by a multiple colouring parameter on just the edges between parts, provided each vertex has bounded degree into its own and earlier parts combined. In particular it proves the logarithmic order in Conlon–Fox–Sudakov Conjecture 2.16 for bounded fractional chromatic number. [Proof checks](BATCH-CHECKS.md).
 
+[Reusing the bound at clique separators](SEPARATORS.md) allows arbitrarily deep joins of pieces from the ordered partition theorem along old cliques. The exponent depends on the largest local position budget and separator size. This covers the nested cones obstructing the earlier argument. The extension admits some additional steps with arbitrary earlier neighbours but encounters a new obstruction with pairs of ancestors. [Checks and sources](SEPARATOR-CHECKS.md).
+
 ## Strategy
 
 Peel off vertices of degree at most $`2^T`$ one layer at a time, with
