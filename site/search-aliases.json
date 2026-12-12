@@ -51,6 +51,7 @@
   "erdos-153-sidon-gaps": ["Erdős problem 153", "Erdos 153", "Erdős #153", "Erdős Sárközy Sós", "Sidon sumset gaps", "On Sum Sets of Sidon Sets I", "mean square gap", "10.1006/jnth.1994.1040", "Welch Costas arrays", "Ruzsa cyclic Sidon sets"],
   "erdos-357-distinct-consecutive-sums": ["Erdős problem 357", "Erdos 357", "Erdős #357", "Harzheim", "distinct consecutive sums", "convex Sidon sets", "increasing Golomb rulers", "greedy consecutive sums"],
   "induced-cycles-short-factors": ["Henning Joos Löwenstein Sasse", "Henning Joos Lowenstein Sasse", "induced cycles vertex number", "1-limited domination", "perfect domination", "cubic graphs", "square factor", "arXiv:1406.0606"],
+  "erdos-purdy-simplex-volumes": ["Erdős Problem 1086", "Erdos 1086", "Erdos Purdy", "Oppenheim", "Lenz construction", "unit-volume simplices", "unit-area triangles", "pinned simplex"],
   "erdos-36-minimum-overlap": ["Erdős problem 36", "Erdos 36", "minimum overlap constant", "signed differences", "window moments", "Swinnerton-Dyer"],
   "erdos-295-unit-fraction-length": ["Erdős problem 295", "Erdos 295", "shortest Egyptian fractions", "first harmonic crossing", "Erdős–Straus E2232"],
   "erdos-1045-even": ["Erdős problem 1045", "Erdos 1045", "Erdos Herzog Piranian", "Cambie Decadt Dong Hu Tang", "Conjecture 4", "arXiv:2603.07088", "planar diameter graph", "product of distances", "Fekete points", "maximum discriminant"],
