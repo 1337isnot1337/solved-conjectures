@@ -1060,6 +1060,14 @@ python3 results/kovalev-hardy-duality/review_constants.py
 
 All three scripts use only the Python standard library and exact integer or rational arithmetic. The packages contain independent mathematical reviews, root reviews, exact source statements, and current prior-resolution audits. No Lean formalization is claimed for either package.
 
+## Pereira–Plosker and exact countable catalysts
+
+The [proof](../results/pereira-plosker-trumping/PROOF.md) and [boundary analysis](../results/pereira-plosker-trumping/) are analytic. The [exact check](../results/pereira-plosker-trumping/check.py) covers six signed blocks and 65 rounded catalyst coefficients. It uses the Python standard library. The [audit](../results/pereira-plosker-trumping/audit.md) explains what remains outside those computations.
+
+```bash
+python3 results/pereira-plosker-trumping/check.py
+```
+
 ## Computer-assisted proof of Roos–Seiringer's conjecture
 
 The [Roos–Seiringer package](../results/roos-seiringer-kernel/) proves positivity of the radial Dirichlet kernel on the whole positive real axis, together with its continuous value at zero. Analytic arguments cover arguments at most one and at least forty. On the intervening interval, an analytic derivative bound transfers each exact midpoint enclosure to a whole closed interval.

@@ -304,6 +304,7 @@ STATUS_LABEL_SLUGS = {
     "Kauers–Koutschan recurrence conjecture": "kauers-koutschan-recurrence",
     "Kovalev's conjecture": "kovalev-hardy-duality",
     "Roos–Seiringer's conjecture": "roos-seiringer-kernel",
+    "Pereira–Plosker's trumping conjecture at a boundary zero": "pereira-plosker-trumping",
     "Dospolova–Germanskov–Zaporozhets's conjecture": "dospolova-germanskov-zaporozhets",
     "Chen–Khare–Sahi's conjecture": "chen-khare-sahi-macdonald",
     "Chen–Khare–Sahi’s Jack semiring conjecture": "chen-khare-sahi-jack",
