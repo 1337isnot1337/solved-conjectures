@@ -6,6 +6,10 @@
 
 The main assertion is strict log-concavity after removing an **absolute** number of coefficients at both ends, for every shape with at least five cells off a longest row or column. It also implies that only polynomially many shapes of each size can fail log-concavity. The key combinatorial estimates are [subadditivity of hook counts and dispersion of their phases](HOOKS.md). Even a staircase, which skips every even hook length, is covered.
 
+## Effective bounds for rectangles
+
+A [separate calculation](RECTANGLES.md) now proves the rectangular clause up to area 1,023, and the first and central comparisons in larger rectangles. It uses its own exact recurrence and a validated interval calculation. The remaining tail range is still needed for the claimed cutoff in 8.3(1).
+
 ## Argument
 
 1. [The proof and consequences](PROOF.md) give the absolute bound by contradiction and reduce the conjectures to finitely many unknown sizes.
