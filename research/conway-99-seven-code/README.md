@@ -1,6 +1,6 @@
 # Recovering a Conway graph from its code over seven elements
 
-[Tracking issue 1352](https://github.com/1337isnot1337/solved-conjectures/issues/1352) · [Signed words](SIGNED.md) · [Exact profile bounds](PROFILES.md) · [Source comparison and scope](SOURCES.md) · [Verifier](check.py)
+[Tracking issue 1352](https://github.com/1337isnot1337/solved-conjectures/issues/1352) · [Completion modulo 49](LIFT.md) · [Signed words](SIGNED.md) · [Exact profile bounds](PROFILES.md) · [Source comparison and scope](SOURCES.md) · [Verifier](check.py)
 
 **Research result, 12 December 2026.** Let $A$ be the adjacency matrix of a hypothetical strongly regular graph with parameters $`(99,14,1,2)`$. Over $`\mathbb F_7`$ put
 
@@ -15,6 +15,8 @@ The code $C$ determines the graph, even up to monomial equivalence. More precise
 3. Every monomial equivalence between codes of two such graphs is a global scalar times a graph isomorphism.
 
 The proof includes a finite certificate in integers. It uses no rank exclusions, choices of a shortest translate or hypotheses on automorphisms. It does not decide whether a graph exists.
+
+A [separate characterization](LIFT.md) uses just 89 signed words of length 99 with distinct single zero positions, mutually orthogonal modulo 49. These conditions suffice for completion after row and column sign changes. Finding or excluding the 89 words remains open.
 
 ## Basic identities
 
