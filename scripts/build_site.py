@@ -236,6 +236,7 @@ STATUS_LABEL_SLUGS = {
     "Cames van Batenburg–Kang’s bounded-codegree graph packing problem": "packing-bounded-codegree",
     "Erdős–Tuza’s rainbow disjoint-triangles problem": "erdos-tuza-rainbow-triangles",
     "Proper h-conflict-free coloring conjectures": "proper-conflict-free-coloring",
+    "Aistleitner–Blomer–Radziwiłł on bounded gaps with Poissonian correlations": "poisson-correlations-bounded-gaps",
     "Erdős’s nine-color critical graph conjecture": "erdos-917-critical-graphs",
     "Faust–Tait’s fixed-order postage stamp limit": "faust-tait-postage-limit",
     "Rohrbach’s two-stamp problem (Erdős 791)": "rohrbach-finite-bases",
