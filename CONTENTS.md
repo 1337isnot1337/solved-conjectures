@@ -155,6 +155,12 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 | --- | --- | --- | --- |
 | [Matijasevick’s odd-target conjecture](results/erdos-361/) | For each fixed positive cutoff ratio below one and all sufficiently large odd targets, the evens form the unique largest avoiding set. The proof gives exact formulas and a structural theorem in a uniform range of least nondivisors. Other ranges of Erdős 361 are outside the claim. | ⬜ Not formalized | [Proof](results/erdos-361/PROOF.md) · [Source and verification record](results/erdos-361/REVIEW.md) · [Finite checks](results/erdos-361/check.py) |
 
+## Path-pairable graphs
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Asymptotic degree conjecture for path-pairable graphs](results/path-pairable-degree/) | The minimum possible maximum degree is $`(1+o(1))\log n/\log\log n`$ for all even orders tending to infinity. The same graph serves every pairing, including pairs of internal network vertices. | ⬜ Not formalized | [Proof](results/path-pairable-degree/PROOF.md) · [Sources and audit](results/path-pairable-degree/REVIEW.md) · [Finite checks](results/path-pairable-degree/verify.py) |
+
 ## Erdős–Selfridge binomial coefficients
 
 | Result | Scope | Lean status | Evidence |
