@@ -170,13 +170,20 @@ jobs:
           python3 results/unavoidable-hypergraphs/middle_check.py
           python3 results/unavoidable-hypergraphs/first_check.py
           python3 results/unavoidable-hypergraphs/entropy_check.py
-      - name: Check six- and seven-position lemmas in exact real arithmetic
+          python3 results/unavoidable-hypergraphs/branch_check.py
+      - name: Check unavoidable hypergraph lemmas in exact real arithmetic
         run: |
           python3 -m pip install z3-solver==5.5.0.0 cvc5==1.5.0
           python3 results/unavoidable-hypergraphs/six_order.py z3
           python3 results/unavoidable-hypergraphs/six_order.py cvc5
           python3 results/unavoidable-hypergraphs/seven_order.py z3
           python3 results/unavoidable-hypergraphs/seven_order.py cvc5
+          python3 results/unavoidable-hypergraphs/seven_start.py z3
+          python3 results/unavoidable-hypergraphs/seven_start.py cvc5
+          python3 results/unavoidable-hypergraphs/seven_finish.py z3
+          python3 results/unavoidable-hypergraphs/seven_finish.py cvc5
+          python3 results/unavoidable-hypergraphs/eight_pair.py z3
+          python3 results/unavoidable-hypergraphs/eight_pair.py cvc5
       - name: Check the cut bounds for Erdos problem 23
         run: |
           python3 results/erdos-23-vega/check_three_colours.py
@@ -776,6 +783,15 @@ jobs:
         run: python3 results/wang-yang-fuss-narayana/check.py
       - name: Check the Bell–Skandera shadow and resultant estimates
         run: python3 -I -O -B results/bell-skandera/check_constants.py
+      - name: Check Alexandersson’s Schur positivity proof and sharp lower bound
+        working-directory: results/alexandersson-border-strip
+        run: |
+          g++ -std=c++20 -O2 -Wall -Wextra -Werror pairs.cpp -o "$RUNNER_TEMP/border-pairs"
+          "$RUNNER_TEMP/border-pairs"
+          g++ -std=c++20 -O2 -Wall -Wextra -Werror derangements.cpp -o "$RUNNER_TEMP/border-derangements"
+          "$RUNNER_TEMP/border-derangements"
+          python3 -IB interior_bounds.py
+          python3 -IB edge_bounds.py
       - name: Check the permutation-pattern interval rank dip
         run: python3 results/mcnamara-steingrimsson-rank-unimodality/verify.py
       - name: Certify the two stable Waring-gap symmetry defects
