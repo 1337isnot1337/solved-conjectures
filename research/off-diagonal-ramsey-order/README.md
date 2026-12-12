@@ -1,8 +1,16 @@
 # How close can one get to the Ajtai–Komlós–Szemerédi bound?
 
-[Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1531) · [Proof](proof.md) · [Sparse-pair estimate](sparse-pairs.md) · [Source audit](sources.md) · [Checks and limitations](review.md)
+[Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1531) · [Current proof](all-cliques.md) · [Sparse-pair estimate](sparse-pairs.md) · [Source audit](sources.md) · [Checks and limitations](all-review.md)
 
-**Research candidate, 12 December 2026. Partial results.** The [latest four-clique estimate](sequential.md) is
+**Research candidate, 12 December 2026. Partial results.** For each fixed $s\ge4$ the [new bound](all-cliques.md) is
+
+```math
+ r(s,t)\ge c_s\frac{t^{s-1}}{(\log t)^{s-2}(\log\log t)^{s-1}}.
+```
+
+A [common projection](quotients.md) of many ordered pairs at once extends the four-clique argument to all fixed dimensions. Subspace lists and a two-row test handle the boundary sizes. See the [self-audit](all-review.md) and [finite geometry checks](check_projection.py). The constant-factor question remains open here.
+
+The [four-clique derivation](sequential.md) gives
 
 ```math
  r(4,t) \ge c\frac{t^3}{(\log t)^2(\log\log t)^3}.
