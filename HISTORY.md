@@ -1,5 +1,14 @@
 # History
 
+## 12 December 2026 — Dukes’s parity conjectures for signed involutions
+
+The [proposed solution](results/dukes-signed-involutions/) of Dukes 4.1(iv) and (v)
+proves unimodality on each parity in both sign sectors for the type D
+statistic. The same argument shows that the type B exception found by
+Hart and Rowley is unique. The [verification record](results/dukes-signed-involutions/VERIFICATION.md)
+documents the sign convention, exact checks through rank 511 and
+absence of independent review or Lean verification.
+
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
