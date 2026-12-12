@@ -1,0 +1,49 @@
+# Five-flows across a minimum cut with two bipartite shores
+
+Let a cyclic cut of minimum width $`p`$ in a connected bridgeless cubic graph separate two bipartite shores. **If each shore has equally many vertices in its two color classes, the original graph has circular flow number strictly below five.** This holds in the prescribed wiring, at every width. With arbitrary color-class sizes the original graph still has a five-flow if the endpoints of distinct cut edges are at distance at least nine. It suffices to measure these distances within each shore, since a route between different cut edges must traverse a shore between two distinct ports.
+
+At width six, an earlier reduction needed only one bipartite shore to rule out a smallest counterexample. The strict estimate here concerns the graph itself and yields a four-flow at that width for two balanced bipartite shores. [The one-shore six-cut reduction](BOTH-SHORES-OF-A-MINIMUM-CYCLIC-SIX-CUT-CONTAIN-ODD-CYCLES.md).
+
+## A circular bound for a prescribed 2-bisection
+
+A 2-bisection has the same number of vertices of each sign and induces a matching on the monochromatic edges. Degree counting gives the same number $`s`$ of positive and negative monochromatic edges. If $`p>s`$, then the circular flow number satisfies
+
+```math
+ F_c(G)\le\max\left\{\frac{3p}{p-s},\ 5-\frac{2}{s+1}\right\}.
+```
+
+Write $`\sigma(U)`$ for the sum of the vertex signs on a shore of width $`d`$. In the signed degree sum each internal monochromatic edge contributes twice its sign, each internal bichromatic edge contributes zero, and each cut edge contributes one sign. Consequently $`3|\sigma(U)|\le d+2s`$. On a cyclic cut this gives $`|\sigma(U)|/d\le (p+2s)/(3p)`$.
+
+If one shore is a forest, work on that side since total sign is zero. For a tree component with $`x`$ positive and $`y`$ negative sites, deleting the $`y`$ sites leaves at most $`1+2y`$ components. Each remaining component has at most two sites. Thus $`x\le4y+2`$, and the same bound holds with the colors exchanged. The component has physical width $`d=x+y+2`$, giving $`5|x-y|\le3d-2`$. For a forest one may sum this inequality, retaining at least the same two units of slack. Combining it with the signed degree sum gives
+
+```math
+ \frac{|\sigma(U)|}{d}\le
+ \min\left\{\frac{3d-2}{5d},\frac{d+2s}{3d}\right\}
+ \le \frac{3s+1}{5s+3}.
+```
+
+The first expression in the minimum increases with $`d`$ and the second decreases. Their crossing is at $`d=(5s+3)/2`$. For a cubic bisection, a bound $`|\sigma(U)|/d\le q<1`$ on all cuts gives a circular flow of value $`2/(1-q)`$ by the balanced-valuation theorem. Substitution gives the displayed estimate. [Balanced valuations and circular flows](https://www.combinatorics.org/ojs/index.php/eljc/article/view/v28i1p49).
+
+The edges of a minimum cyclic cut form a matching. A site with two or more cut edges has internal degree at most one, and moving it would preserve both cycles and reduce the width. Color the bipartite shores independently, reversing one if necessary so at most half the cut edges are monochromatic. If each shore is balanced, this gives a 2-bisection with $`s\le\lfloor p/4\rfloor`$. Its cyclic term is at most four. For $`s\ge1`$ the forest term is at least four, hence $`F_c(G)\le5-2/(s+1)`$. When $`s=0`$ the graph is bipartite and has a three-flow.
+
+The same bound permits a positive number of internal monochromatic edges. Suppose the shores of a cut of width $`w`$ each have a bisection. Let $`f`$ count their internal monochromatic edges in total, and suppose these edges together with all cut edges form a matching. Switching one shore gives a bisection of the original graph in which at most $`w/2`$ cut edges are monochromatic. Its monochromatic edges still form a matching, so $`s\le w/4+f/2`$. The displayed circular bound then gives a nowhere-zero five-flow whenever $`5w+10f\le8p`$, strictly below five if the inequality is strict. In particular, at a minimum cyclic cut the two interiors may contain up to $`3p/10`$ such internal edges while using either relative wiring of the signs.
+
+## Removing the balance condition at separated cut edges
+
+Use the same coloring and let $`a,b`$ be its counts of positive and negative monochromatic edges, with $`a\ge b`$ after a global reversal. Since $`3\sigma(V)=2(a-b)`$ and the graph has even order, $`t=(a-b)/3`$ is a nonnegative integer. Choose $`t`$ distinct positive monochromatic edges and flip one endpoint on each. Each selected edge becomes bichromatic and two negative monochromatic edges meet its flipped endpoint. The changes have disjoint neighborhoods by the separation hypothesis. The resulting signs balance, and each sign has $`s=a-t=(2a+b)/3\le p/3`$ monochromatic edges. A cyclic cut therefore satisfies $`5|\sigma(U)|\le3d`$ by the signed degree bound.
+
+Group each unchanged monochromatic edge on its own and the two new negative edges at each flipped site together. For a tree shore component let $`k`$ be the number of groups contributing an internal monochromatic edge. At most $`2k`$ such edges contribute a given sign. If $`k\ge2`$, choose a vertex in the tree from the original cut edge of each group: its flipped endpoint for a changed group, or an endpoint of the internal monochromatic edge otherwise. The radius-four balls about these vertices within the tree are disjoint and each has at least five sites along a route towards another chosen vertex. Hence $`d=|U|+2\ge5k`$. Combining this with $`3|\sigma(U)|\le d+4k`$ proves the valuation inequality. For one group the same calculation applies if $`d\ge5`$. A tree of smaller width has at most two vertices and satisfies the inequality directly. The case of no groups follows from the signed degree sum. Summing over tree components proves the five-flow.
+
+This last argument works for any cubic signing with monochromatic edges pairwise at distance at least nine, provided $`5(2a+b)\le6p`$. The edge count condition is used only on cyclic cuts. The two bipartite shores give it because $`a+b\le p/2`$.
+
+## What the support of one six-port bank can determine
+
+A connected bridgeless bipartite six-port bank with three ports in each part realizes every balanced word of units $`\pm1`$. Assume its sites have internal degree at least two. Denote the bipartition by $`A,B`$. Degree counting gives $`|A|=|B|`$. An internal perfect matching exists by Hall's theorem. A deficient subset $`X\subseteq A`$ would use all three ports of $`A`$ to make $`3|X|-3\le 3|N(X)|`$, with equality, and leave no ordinary edge from $`N(X)`$ to the rest. Connectivity and the equal class sizes exclude this.
+
+Orient all ordinary edges from $`A`$ to $`B`$. Give matching edges value $`-2`$ and all other incidences value one, taking outward port signs positive on $`A`$ and negative on $`B`$. Make every nonmatching ordinary edge traversable both ways and each matching edge traversable only from $`B`$ to $`A`$. Every vertex reaches every other in this digraph. Otherwise a proper nonempty reachable set $`U`$ has only matching edges crossing its boundary, all entering at $`A`$. Thus $`d=|A\cap U|-|B\cap U|`$ for its internal cut width. Each vertex has two nonmatching incidences including ports, and no nonmatching edge crosses. Consequently $`2d=p_A(U)-p_B(U)\le3`$, contrary to internal bridgelessness. Adding two along a directed path from a selected $`A`$ port to a selected $`B`$ port, and reversing the two boundary signs, preserves all conservation equations and leaves every edge nonzero modulo five. Up to global negation, any three-against-three signing differs from the initial one by at most one such swap. In particular, any opposite bank admitting one such boundary word is sufficient for restoration.
+
+For an arbitrary cyclic six-cut the two physical responses belong separately to the six-port partition span. Separate nonnegativity, positive closure counts and even a genuine product of two formal responses leave an obstruction. The [integer verifier](verify_direct_six_bank_obstruction.py) specifies two signed sums of the twelve dihedral orbits of the 41 partition columns. The resulting functions are nonnegative and have complementary supports of 99 and 106 projective words. Both meet all 175 cubic forest closures. The first misses all ten projective balanced unit words and hence cannot be the balanced bipartite bank just analyzed.
+
+Both laws also meet every viable disconnected physical cap, at any order (ignoring detached viable closed components). For a two-port component all opposite currents have the same positive count. After closing any such pair, the second table occupies all thirteen projective four-port words, and the first misses just one. The verifier checks that removing any single word leaves the four-port partition matrix of rank four, so a nonzero physical four-port law cannot be supported on the missing word alone. A split into two triples has constant positive component counts on conserving triples. It is therefore already tested by two three-port stars. Three wire components are covered by the matching test. These possibilities exhaust the port-bearing component sizes. For connected unicyclic six-port caps, contraction of any cycle of length at most four allows every conserving tree flow to lift, since at most four of five initial rim currents are excluded. Every trivalent refinement is then a valid positive test. The length-five and length-six cycles have respectively one extra branch site and none. The verifier checks every labelling.
+
+These two tables satisfy the signed partition identities of physical banks. Their realization by connected graphs of arbitrary structure remains unproved. For a general six-cut, distinguishing the example requires additional graph information or a connected cap with at least two independent cycles.

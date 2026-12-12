@@ -1,0 +1,55 @@
+# The terminal cut conditions for restoring the original cubic split
+
+Let $`uv`$ be an edge of a smallest cubic counterexample, let $`a,b`$ be the other neighbors of $`u`$, and let $`c,d`$ be the other neighbors of $`v`$. The [rigid four-port reduction](PLATEAU-COMPONENTS.md#alternative-cubic-splittings-give-exact-five-snarks) supplies every boundary word $`(x,-x,y,-y)`$ for nonzero $`x,y`$. Each gives a conserved row on the original graph with just $`uv`$ zero. Alternatively, $`H=G-\{u,v\}`$ itself has a nowhere-zero five-flow by [suppressing its four degree-two sites and applying minimality](TWO-CYCLIC-BONDS-THROUGH-EVERY-EDGE-WITH-A-SUBFIVE-DELETION.md#repairing-the-two-missing-vertices).
+
+The [cut compression](THE-CYCLE-OF-CAPACITY-ONE-CUTS-IN-FIVE-FLOW-REPAIR.md#a-polynomial-size-supply-for-every-cut-at-once) thus applies with a fixed number of marked ends. We determine the exact condition on this compressed supply for restoring the original wiring. Examples with arbitrarily large girth and cyclic edge connectivity exhibit both successful and unsuccessful supplies for the same physical problem.
+
+## Five cut values on the four-port exterior
+
+Take a nowhere-zero five-flow on $`H`$, a nonzero scalar $`t`$ and any [shared-circuit supply](ROUTING-MANY-FIVE-FLOW-CORRECTIONS-ON-THE-SAME-CIRCUITS.md#an-integral-cut-criterion). Write $`J`$ for its doubled Eulerian graph. An integer boundary divergence vector $`\ell`$ of sum zero is physically routable on this supply precisely when $`2|\ell(P)|\le\lambda(P)`$ for every terminal subset $`P`$, where $`\lambda`$ is its minimum separating cut value. This follows from integral transshipment in the original physical capacities. After routing, each selected circuit receives one common admissible shift; all four terminal values are therefore attained in the same row of the original graph. To extend the four spokes and $`uv`$ we need every $`\ell_i`$ nonzero modulo five and $`\ell_a+\ell_b`$ nonzero modulo five. Multiplication by $`t`$ preserves these requirements.
+
+Write $`\mu_i=\lambda(\{i\})`$ and $`p=\lambda(\{a,b\})`$. An integral boundary vector satisfying all of the above conditions exists **exactly when** all four $`\mu_i\ge2`$, and either
+
+- $`p\ge4`$, or
+- $`p=2`$ and at least one singleton minimum in each of $`\{a,b\}`$ and $`\{c,d\}`$ is at least four.
+
+For necessity all cut widths are even. A zero singleton minimum kills its leg, and $`p=0`$ kills the central edge. When $`p=2`$, the nonzero integer sum in each pair is $`1`$ or $`-1`$. Two nonzero integers each of magnitude one cannot have such a sum, so each pair needs a port with $`|\ell_i|\ge2`$.
+
+For sufficiency, $`p\ge4`$ allows $`(1,1,-1,-1)`$ in order $`a,b,c,d`$. When $`p=2`$ relabel within the pairs so $`\mu_b,\mu_d\ge4`$. Take $`(-1,2,1,-2)`$. Singletons have the required capacities. The $`ab`$ sum is one, the $`ac`$ sum zero, and the $`ad`$ sum has magnitude three. Put $`q=\lambda(\{a,c\})`$ and $`r=\lambda(\{a,d\})`$. The [four-terminal cut inequality](THE-CYCLE-OF-CAPACITY-ONE-CUTS-IN-FIVE-FLOW-REPAIR.md#an-exact-interchangeable-four-terminal-supply-network) and the union of optimal singleton shores give
+```math
+ p+q+r\ge\sum_i\mu_i,\qquad q\le\mu_a+\mu_c,
+ \qquad r\ge\mu_b+\mu_d-p\ge6 .
+```
+This verifies every split. No connectedness assumption on $`J`$ was used.
+
+With equal unit magnitudes the two possible cross wirings of the four ends both need the same signed load $`(1,1,-1,-1)`$, up to reversal. Opposite signs on the two cross wires give a zero middle in the original graph, even when they make a five-flow on a rigid cross smoothing. Using magnitudes one and two removes this sign ambiguity and yields the second alternative above. Consequently in an actual minimum failure, every choice of row, scalar and admissible circuits for which all four terminals lie in one supply component must have a width-two cut separating $`ab`$ from $`cd`$ **and** width-two singleton cuts at both terminals of one original pair.
+
+## What a single zero requires
+
+For a private row with only $`uv`$ zero, the symmetric supply restores $`uv`$ exactly when $`u,v`$ are in the same supply component, provided the zero lies outside the selected circuits. Any connected cut splitting them has even width at least two. In a simple cubic graph every two-valued circuit avoiding this proviso would use only $`0`$ and one nonzero signed value. Each site of such a circuit is incident to an old zero: two consecutive equal nonzero values force the third incidence to be zero by conservation. With $`m`$ old zero edges its length is at most $`2m`$. Thus at girth greater than $`2m`$ no two-valued circuit can absorb a zero directly.
+
+At any cubic site without zeros, the outward values have form $`(x,x,-2x)`$ up to ordering. Call the magnitude class $`\{\pm x\}`$ its repeated magnitude. Along a zero-free two-valued circuit, successive values differ at every site without an incident zero. A transition from $`\alpha`$ to $`\beta`$ gives the three outward currents $`(-\alpha,\beta,\alpha-\beta)`$; the reversed transition gives their negatives up to order. All ordinary sites of such a circuit therefore have the same repeated magnitude. Subdivision of a nonzero edge duplicates its signed current, so suppressing subdivision vertices preserves the set of signed values along a circuit.
+
+## Physical rows for which both scalar trials always fail
+
+Orient the edges of $`K_4`$ from the lower site to the higher, numbering from zero. Assign currents in the order $`01,02,03,12,13,23`$ by
+```math
+                       (2,1,2,1,1,2).
+```
+Their outward sums vanish modulo five. Sites $`0,3`$ have repeated magnitude two and $`1,2`$ have repeated magnitude one. The edges between sites of the same type form a matching, and the full subgraph of each edge magnitude is a three-edge path. Pull this flow back to any cover of $`K_4`$. Each same-type region is still a single edge, and each component of either magnitude is still a three-edge path. In particular there are **no** zero-free two-valued circuits there, since such a circuit would stay in a single type.
+
+Use a bipartite cubic cover $`B`$ of high girth and high cyclic edge connectivity as constructed below. The three perfect matchings of $`K_4`$ give three edge colors on $`B`$. On one red-blue circuit take two distant red edges that project to the two distinct red edges of $`K_4`$. Subdivide them at $`u,v`$ and add $`uv`$. The graphs here are simple. Lifting the displayed flow and assigning zero to the new wire gives a private row. A circuit admissible for that row would either use the zero, ruled out by girth, or suppress to a two-valued circuit in $`B`$, already excluded. For either scalar magnitude each safe component is a subdivided portion of a three-edge path. The far terminals are disconnected even when every safe edge is allowed.
+
+This produces an unsuccessful row for **each** of the sixteen prescribed pairs of nonzero values on the two red edges. The three pairs of opposite edges in the displayed $`K_4`$ flow include a pair of equal magnitudes and one of unequal magnitudes. Permuting its four sites moves either pair to the ordered disjoint edges specified in the base, with independent endpoint reversals. Scaling supplies any ordered pair of magnitudes, and the reversals fix their signs. The resulting private rows give all sixteen opposite-pair boundary words of the original split.
+
+Yet one of those same words has a successful private row. Direct all edges of the bipartite graph from one side to the other and put values $`1,1,-2`$ on red, blue, green, respectively. The red-blue circuit joining the two sites is safe for $`t=2`$. This gives a common physical lift even with no selected circuits. The graph also has a three-edge-coloring: alternate red and blue on that circuit after the two subdivisions and color the new edge green. These examples realize the sixteen opposite-pair words; the stronger pure support and exact circular-flow-number hypotheses in the minimum-counterexample reduction remain additional restrictions.
+
+There is a corresponding example for the four-port test. On a long lifted red-blue circuit choose **four** mutually distant edges, subdivide them at $`a,b,c,d`$, and attach the original two-vertex tree with all four spokes and central edge $`uv`$. For the pulled-back $`K_4`$ row on the four-port exterior, neither scalar has a supply component containing two terminals. All singleton separating values are zero. For the bipartite color row the red-blue circuit again consists entirely of safe edges. Its doubled circuit alone has every nontrivial terminal split of width at least four, so $`(1,1,-1,-1)`$ restores the original tree.
+
+## Arbitrarily large girth and cyclic connectivity
+
+Here is a choice of the covers and marked edges. The group generated freely by three involutions acts on its three-colored infinite cubic tree. On a ball of radius $`L`$, extend each partial color matching to an involution by fixing every vertex whose neighbor of that color lies outside. No nonempty reduced word of length at most $`L`$ fixes the center when the successive generators are applied. Take the finite group generated by the triples of these permutations, the corresponding three nonzero elements of the Klein four-group, and the common nonidentity element of a cyclic group of order two. Its three-generator Cayley graph $`B`$ is bipartite by the last projection, covers $`K_4`$ by the middle projection, and has girth greater than $`L`$ by the first projection. As a cubic vertex-transitive graph its cyclic edge connectivity equals its girth. [Nedela and Škoviera, Theorem 17](https://dml.cz/bitstream/handle/10338.dmlcz/132921/MathSlov_45-1995-5_3.pdf).
+
+The red-blue circuit has length greater than $`L`$. On a segment shorter than $`L/2`$ every subpath is a shortest path in $`B`$, since a shortcut would give a cycle shorter than $`L`$. For any desired separation $`h`$, take $`L`$ large enough to select two or four red edges on this segment at pairwise distance greater than $`h`$. The red edges on the segment alternate between the two opposite red edges of $`K_4`$, so the two-edge choice can prescribe distinct projections.
+
+The augmented graphs have girth greater than $`h`$: a cycle entering the added tree must use an old path between different marked sites. Their cyclic edge connectivity also grows without bound. A cut of width $`w`$ restricts to a cut of $`B`$ of width at most $`w`$ after suppressing the marked subdivisions. If $`w`$ is below the cyclic connectivity of $`B`$, one old bank is a forest or empty. A nonempty forest bank has at most $`w-2`$ old sites by the cubic degree count; at most six new sites occur in the construction. For $`w+6\le h`$ the augmented bank therefore cannot contain a cycle. Thus prescribed girth and prescribed cyclic connectivity both hold by taking $`h`$ sufficiently large. These constructions concern the symmetric shared-circuit supply. Its bounded interface leaves the choice of initial physical row unresolved.

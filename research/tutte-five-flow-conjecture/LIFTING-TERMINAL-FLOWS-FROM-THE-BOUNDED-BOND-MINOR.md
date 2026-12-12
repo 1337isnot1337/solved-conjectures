@@ -1,0 +1,42 @@
+# Lifting terminal five-flow assignments from a small-bond contraction minor
+
+Let $`H`$ be the connected ordinary graph of a fragment. Boundary half-edges are separately labelled, with their signs measured at their owners. Several labels may have the same owner. All graphs below may have parallel edges. A modular boundary assignment extends when every ordinary edge can receive a nonzero value in $`\mathbb F_5`$ giving the required divergences at its owners and zero elsewhere.
+
+## A bounded-width obstruction to an integer correction
+
+Fix directions on the ordinary edges and an integer current $`1\le f_e\le4`$. Write $`\partial f`$ for its vertex divergences, outgoing minus incoming. Suppose a real current $`g`$ has the **same divergence at every vertex, including the marked owners**, and
+```math
+                1+\eta\le g_e\le4-\eta\qquad(\eta>0).
+```
+This hypothesis is a linear feasibility test on ordinary edges. Boundary half-edges can have reference or target magnitude one or four. Keep their specified values outside the linear program.
+
+For a zero-sum integer change $`d`$ supported on the marked vertices $`T`$, put $`P=\sum_v\max(d_v,0)`$. Seek integer ordinary currents in $`[1,4]`$ with exact divergences $`\partial f+d`$. When comparing two port assignments, $`d`$ is minus the change of their outward boundary divergences, summed at each owner. This comparison fixes the integer multiple of five at each full vertex, so it gives a section of the modular problem. Changes with nonzero integer sum cannot occur in this section. If each of $`p`$ prescribed oriented boundary values changes by at most three and the change is balanced over the integers, then $`P\le3\lfloor p/2\rfloor`$. Cancellation at a common owner can reduce $`P`$ further.
+
+**Every impossible change has a terminal-separating bond of width at most $`\lfloor(P-1)/\eta\rfloor`$ witnessing its impossibility.** For $`P=0`$ the reference current works. Give each ordinary edge residual capacity $`4-f_e`$ forward and $`f_e-1`$ backward. If a shore $`X`$ has $`a`$ outgoing and $`b`$ incoming ordinary edges, its outward residual capacity is
+```math
+  C(X)=4a-b-(\partial f)(X)
+      =\sum_{e\ {\rm out\ of}\ X}(4-g_e)
+        +\sum_{e\ {\rm into}\ X}(g_e-1)
+      \ \ge\ \eta|\delta_H X|.
+```
+Integral maximum flow gives the desired correction exactly when $`d(X)\le C(X)`$ for every shore. In case of failure some connected component of a failing shore still fails by additivity. For this connected shore, the components of its complement have total inward residual capacity $`C(X)`$ and total opposite demand $`d(X)`$. Choose one component whose opposite demand exceeds its inward capacity. Its complement is connected because all the other components meet the chosen original connected shore. This gives a failing bond, with positive demand on one side and negative demand on the other. Its integer capacity is at most $`P-1`$, proving the bound.
+
+## One physical minor for many orientations
+
+For a family of such tests take any integer $`w`$ at least the largest witness bound among its nonzero changes. Retain all ordinary edges in terminal-separating bonds of width at most $`w`$, and contract each component after removing these edges. Transport individual port labels to the resulting vertices. A test on the quotient uses the reference directions of its retained edges and sums the exact vertex demands within each contracted bag.
+
+**For every test in the family, the contracted and original integer feasibility answers agree.** Projection takes any original solution to a quotient solution. Every low-width witnessing shore is a union of bags and retains its physical cut edges, with exactly the same signed residual capacity and demand. Consequently a failed original test fails on the quotient. The minor is independent of the number of orientations. For a successful boundary request an integral flow computation on the original graph constructs a realization. Equality here concerns the requested boundary values. To lift specified currents on *all* edges between bags, use those currents as boundary data at each bag and apply a local lifting certificate there.
+
+The [physical small-bond minor](CONTRACTION-MINORS-FOR-ALL-SMALL-TERMINAL-BONDS.md) bounds the order by one plus $`w(|T|-1)`$ times the two-terminal bond bound. For a connected induced shore in a smallest counterexample with $`p`$ exterior edges, every ordinary shore of width at most $`j`$ has width at most $`j+p`$ in the whole graph when all vertices outside the fragment are placed on its other side. Thus the original shore-size bound $`K_{j+p}`$ suffices at level $`j`$ of the terminal-bond construction. The resulting order depends only on $`p,w`$. Marked owners that merge still carry their separate port labels. With at most one marked owner every zero-sum change is zero. When a supplied family of sections realizes every unrestricted modular boundary row allowed by the quotient, the same minor preserves the unrestricted boundary support as well. Each such coverage test concerns at most $`4^p`$ labelled rows.
+
+## An unrestricted certificate and its sharp port count
+
+A connected Eulerian ordinary graph realizes **every** prescribed zero-sum modular divergence supported on at most four vertices. Direct an Euler tour and choose one visit at each vertex with nonzero demand. As the tour passes each chosen visit, increase the running edge current by that vertex's required divergence. Everywhere else leave the current unchanged. The changes sum to zero, so the tour closes. With $`k>0`$ chosen visits there are at most $`k`$ different partial sums, counting the initial and final sum once. When $`k\le4`$ some initial value avoids zero on every edge. For $`k=0`$ use a constant nonzero current. The construction also applies if a connected Eulerian subgraph contains all marked owners, there are at most four such owners, and the complementary edges admit one nowhere-zero assignment with divergence supported on them. Freeze the complementary assignment and route the remaining demands on the tour. These certificates give actual lifts with arbitrary magnitudes on the labelled ports.
+
+Four is sharp even for a simple cubic fragment. Attach one port to each vertex of a five-cycle and give all five ports incoming value one. The assignment is balanced modulo five. Its successive ordinary currents on the oriented cycle run through all five residues. One edge therefore receives zero. The fragment does have feasible rows, for example the inward values $`(1,-1,1,1,-2)`$ in cyclic order. When the ports are represented as separate terminal leaves, the only width-one bonds are the five leaf edges. The corresponding minor is a star and accepts the all-unit row. At width two each ring edge is retained by a terminal-separating bond. In particular preservation of every terminal disconnection caused by one failed edge can coexist with a strictly larger modular boundary support.
+
+## Why the interior condition matters
+
+The fixed integer section can lose a row across arbitrarily wide bonds even with two prescribed port values. Take $`N\equiv1\pmod5`$ vertices $`v_i`$, with two edges $`s\to v_i`$ and three edges $`t\to v_i`$ for each $`i`$. Give every ordinary edge value one. Attach a port of value two entering $`s`$ and a port of value two leaving $`t`$. The full divergences at the hubs are $`2N-2`$ and $`3N+2`$, both zero modulo five. The exact divergence at each $`v_i`$ is $`-5`$, forcing all five incoming currents to stay one. Increasing both port values to three is consequently impossible in this section. Every ordinary cut separating $`s,t`$ has at least $`2N`$ edges, and the cut isolating $`s`$ has exactly this width. For every smaller cutoff the two hubs coalesce in the small-bond minor, where the two opposite port changes cancel. The contracted test therefore accepts the request.
+
+In this family unrestricted modular flows do realize the changed row. On one channel give the two edges from $`s`$ a total of three and the three edges from $`t`$ a total of minus three. On each other channel give each bundle total zero. Every residue in $`\mathbb F_5`$ is a sum of two nonzero residues and also of three, so all individual edges can be kept nonzero. The five-cycle obstruction concerns unrestricted modular flows. The wide two-port obstruction identifies the need for a capacity hypothesis when seeking a uniform witness width for an integer divergence section.
