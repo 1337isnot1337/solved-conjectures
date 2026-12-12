@@ -6,7 +6,7 @@ Let $X$ be a real Lévy process starting at zero. Let $\zeta$ be an
 independent exponential lifetime of rate $q>0$, or infinity for $q=0$.
 Write
 ```math
- U(B)=\mathbb E\int_0^\zeta {\bf1}_{\{X_s\in B\}}\,ds,\qquad
+ U(B)=\mathbb E\int_0^\zeta \mathbf{1}_{\{X_s\in B\}}\,ds,\qquad
  I=\int_0^\zeta e^{X_s}\,ds .
 ```
 The question asks whether two probability densities on the positive
