@@ -1,7 +1,8 @@
-The extension tex_math_single_backslash is not supported for gfm
 # Erdős–Herzog–Piranian disk-covering conjecture
 
 [Erdős Problem #509](https://www.erdosproblems.com/509) asks whether the closed unit lemniscate of every monic polynomial has a finite disk cover whose radii sum to at most 2. For collinear zeros, the minimum sum is exactly **half the length of the real sublevel set**, after rotating the line to the real axis. The sharp worst-case sum in degree $n$ for this class is $2^{1-1/n}$. The result covers disconnected lemniscates in every degree. An explicit strip of nonzero width around this class also satisfies the original bound.
+
+The [sharp inverse power-map inequality](POWER-MAPS.md) gives the conjectured bound for arbitrary root multisets with rotational symmetry of order at least three. It also gives the exact degree-dependent worst case for compositions of monic quadratics. [Proof audit and sources](POWER-AUDIT.md) · [Finite checks](check_power_maps.py)
 
 ## Exact cover for collinear zeros
 
