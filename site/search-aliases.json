@@ -1,5 +1,5 @@
 {
-  "erdos-312-unit-fractions": ["Erdős problem 312", "Erdos 312", "Erdos Graham", "Egyptian fractions", "reciprocal subsums", "Samuel Korsky", "one-sided approximation"],
+  "erdos-312-unit-fractions": ["Erdős problem 312", "Erdos 312", "Erdos Graham", "Egyptian fractions", "reciprocal subsums", "Samuel Korsky", "one-sided approximation", "heavy primes", "cube-root threshold", "simultaneous residue estimate"],
   "davies-kang-occupancy": ["Ewan Davies", "Ross J. Kang", "arXiv:2501.03379", "Conjecture A", "Caro–Wei", "hard-core model", "occupancy fraction", "expected independent set size", "fugacity", "Sah Sawhney Stoner Zhao"],
   "triangle-free-correspondence-packing": ["Cambie Cames van Batenburg Davies Kang", "arXiv:2110.05230", "10.1002/rsa.21181", "Conjecture 12", "DP-coloring", "packing list-colourings", "independent transversal factor"],
   "clique-free-correspondence-packing": ["Cambie Cames van Batenburg Davies Kang", "arXiv:2110.05230", "10.1002/rsa.21181", "Conjecture 15", "forbidden clique", "DP-coloring", "packing list-colourings", "independent transversal factor"],
@@ -67,6 +67,7 @@
   "simon-tricomi-wronskian": ["Thomas Simon", "arXiv:1207.6464", "Produit Beta-Gamma et régularité du signe", "Tricomi U", "Tricomi-Wronskian conjecture", "Wronskien", "weighted Hankel determinant", "confluent hypergeometric function of the second kind", "sign regularity", "beta-gamma product"],
   "pereira-plosker-trumping": ["Rajesh Pereira", "Sarah Plosker", "arXiv:1405.2845", "Extending a characterization of majorization to infinite dimensions", "Conjecture 1", "catalytic majorization", "infinite-dimensional trumping", "Dirichlet series", "completely monotone", "Shannon entropy", "Dini condition", "MathDB 327870"],
   "hart-rowley-involution-lengths": ["Sarah B. Hart", "Peter J. Rowley", "Hart Rowley Conjecture 6.2(i)", "arXiv:1403.7506", "hyperoctahedral group", "Coxeter length", "length polynomials", "signed permutations", "involution length profiles", "type B unimodality", "Hart Rowley Conjecture 6.2(ii)", "odd involutions", "dihedral counterexample", "I2(6) x A1^3"],
+  "babson-steingrimsson-integrality": ["Eric Babson", "Einar Steingrimsson", "Question 7", "Remark 6", "arXiv:2612.05763", "open vincular patterns", "nonnegative integral representation", "Mahonian pattern functions", "NSXSHINOBI"],
   "fu-tang-han-zeng-gamma": ["Fu Tang Han Zeng", "Conjecture 5.11", "arXiv:1805.08945", "(-1)-phenomenon", "123-avoiding derangements", "excedance polynomial", "gamma-positivity", "gamma-nonnegativity", "Catalan numbers", "ballot numbers", "A318233", "A318232", "Vatter", "Qixuan Fu"],
   "audenaert-norm-compression": ["Koenraad M. R. Audenaert", "arXiv:math/0702186", "10.1016/j.laa.2007.08.007", "On a Norm Compression Inequality for 2XN Partitioned Block Matrices", "Conjecture 1", "Schatten norm", "two block rows", "penalized corner completion", "trace norm equality", "four thirds"],
   "erdos-1075-uniformity-four": ["Erdős Problem 1075", "Erdos 1075", "Erdős 837", "3/32", "1/256", "four-uniform hypergraphs", "jumping constant", "non-jump", "Lagrangian", "Turán density", "Qiyuan Gu"],
@@ -76,6 +77,7 @@
   "chromatic-turan-second-layer": ["Zhu Lin", "Yinfen Zhu", "Huiqiu Lin", "Tyomkyn Uzzell", "spectral Turan", "chromatic number r+2", "clique-free graph", "adjacency spectral radius", "exact edge maximum"],
   "turan-augmented-pentagon": ["Pikhurko Yang Zhu", "Open Problem 6.1", "2610.11757", "augmented five-cycle", "augmented C5", "Turán density", "Turan density", "three-chromatic graph", "graph augmentation", "bipartite links", "common stem"],
   "hall-tenenbaum-minimum": ["R. R. Hall", "Gérald Tenenbaum", "Erdős and Hall", "Hall Tenenbaum", "consecutive divisor counts", "minimum number of divisors", "shifted divisor functions", "short intervals", "Theorem 2", "10.4064/aa-43-4-375-390", "On the local behaviour of some arithmetical functions"],
+  "gyarfas-sumner-set-defined": ["Gyarfas Sumner", "edge-stable graphs", "Littlestone dimension", "shift subgraphs", "set-defined classes", "Davies Yuditsky", "Hasse diagrams", "cover graphs", "induced comb or ladder", "caterpillars", "Problem 4.3", "10.5802/igt.17"],
   "gyarfas-one-intersection": ["Gyarfas Riasanovsky Sherman-Bennett", "Blazsik Lemons", "1-intersection graph", "one-point intersection", "weak hypergraph coloring", "chromatic Ramsey number", "two-edge star", "t-good stars", "acyclic hypergraphs", "Question 9", "Question 12", "Problem 3.3", "arXiv:1509.00551", "arXiv:2406.12118"],
   "fast-johnson-lindenstrauss": ["fast JL", "FJLT", "Johnson Lindenstrauss", "random dimension reduction", "restricted isometry property", "RIP", "orthogonal circuits", "Walsh Hadamard", "Fandina Høgsgaard Larsen", "Kac walk", "arXiv:2204.01800", "arXiv:2003.10069"],
   "unavoidable-hypergraphs": ["Bucic Draganic Sudakov Tran", "Chung Erdos", "unavoidable r-graphs", "Conjecture 6.2", "Question 6.1", "five-uniform", "six-uniform", "seven-uniform", "eight-uniform", "first growing interval", "conditional entropy", "generalized stars", "minimum Turan number", "2011.12944", "10.1016/j.jctb.2021.06.010"],
@@ -548,6 +550,8 @@
     "Zhu triangle conjecture"
   ],
   "erdos-132-rare-distances": ["Erdős Problem 132", "Erdos 132", "Erdos Pach", "Erdős Fishburn", "rare distances", "distance multiplicities", "Dwij Mehta"],
+  "erdos-951-shapiro": ["Erdős problem 951", "Erdos 951", "Shapiro conjecture", "Beurling generalized primes", "Pisot generators", "golden ratio"],
+  "erdos-813-local-triangle": ["Erdős problem 813", "Erdos 813", "Erdos Hajnal local triangle", "Moser spindle", "K4 H7", "independent triples", "seven vertices", "Bucić Sudakov", "Demin", "8/19", "11/8"],
   "erdos-general-position-pinned-distances": [
     "Erdos problem 654 general position variant",
     "Erdos 654 one third Lean proof",
