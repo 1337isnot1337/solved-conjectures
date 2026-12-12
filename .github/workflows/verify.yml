@@ -607,4 +607,6 @@ jobs:
       - name: Check Djellout-Yang Hayashi-Yoshida LDP counterexample bounds
         run: python3 results/djellout-yang-hayashi-yoshida-ldp/verify.py
       - name: Check Filipin-Fujita-Jurasic triangular D(n)-quadruple proof bounds and cases
-        run: python3 results/filipin-fujita-jurasic-triangular-dn-quadruples/verify.py
+        run: |
+          python3 results/filipin-fujita-jurasic-triangular-dn-quadruples/verify.py
+          python3 results/filipin-fujita-jurasic-triangular-dn-quadruples/check_inert.py
