@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Sharp triangle degree sums above the Mantel threshold
+
+[The estimate in Erdős problem 1033](results/erdos-1033-triangle-degree-sums/) now has a computer-assisted proof of the matching lower bound, determining the largest guaranteed triangle degree sum up to an additive constant. The optimized construction is due to Wouter CvB after rickyc and ChatGPT. The earlier [cut](results/erdos-1033-triangle-degree-sums/cut.md) and [local](results/erdos-1033-triangle-degree-sums/local.md) results are included in the same entry. [Sources](results/erdos-1033-triangle-degree-sums/sources.md) · [Checks and self-audit](results/erdos-1033-triangle-degree-sums/REVIEW.md).
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
