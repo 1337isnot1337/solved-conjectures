@@ -7,10 +7,13 @@ from check_half import verify
 from check_tours import reaches, semi_transitive
 
 
-def test(m, matched, seed):
+def test(m, matched, seed, helpers=0):
     rng = Random(seed)
-    # There are m selected triangles and two extra triangles.
-    r = m + 2
+    # In the paired construction the first helpers triangles supply
+    # separators. The next m triangles carry marks.
+    assert 0 <= helpers <= m and (matched or not helpers)
+    selected = range(helpers, helpers + m)
+    r = helpers + m + 2
     s = set(range(m + 1))
     f = list(range(m + 1, 2*m + 2))
     p = list(range(2*m + 2, 2*m + 2 + r))
@@ -27,8 +30,8 @@ def test(m, matched, seed):
     edges = {(paid, z), (w, b), (0, z)}
     for i in range(m):
         edges.update({(f[i], t[i]), (i+1, t[i])})
-        if matched:
-            edges.add((f[i], y[i]))
+        if matched and i >= helpers:
+            edges.add((f[i], y[i + helpers]))
     edges.update((a, w) for a in f + p)
     for i in range(r):
         edges.update({(p[i], y[i]), (p[i], v[i]), (y[i], v[i]), (w, v[i])})
@@ -63,8 +66,11 @@ def test(m, matched, seed):
         for u in set(vs) - sources:
             if not any((a, j) in edges and c[u][j] == 0 for j in vs):
                 d[a][u], d[u][a] = 0, 2
-    marks = set(y[:m])
-    heads = set(v[:m])
+    deferred = set(f + p[:helpers])
+    marks = {y[i] for i in selected}
+    heads = {v[i] for i in selected}
+    if matched:
+        assert all(c[u][a] == 2 for u in heads for a in deferred)
     assert all(c[a][u] == 1 for a in x for u in marks)
     h = [int(i in sources) for i in vs]
     word = []
@@ -96,7 +102,7 @@ def test(m, matched, seed):
         go(d[u])
         before = {(i, j) for i in marks for j in x if (i, u) in edges and (j, u) in edges}
         if matched:
-            before.update((i, j) for i in f for j in heads if (i, u) in edges and (u, j) in edges)
+            before.update((i, j) for i in deferred for j in heads if (i, u) in edges and (u, j) in edges)
         go(second(u), before)
         level += 1
 
@@ -105,14 +111,14 @@ def test(m, matched, seed):
         go([1]*n)
         level += 1
 
-    for i in range(m):
+    for pos, i in enumerate(selected):
         if matched:
-            full(t[i])
+            full(y[pos] if pos < helpers else t[pos])
             go(d[p[i]])
         u, head = y[i], v[i]
         go(d[u])
         if matched:
-            early = [a for a in sources if d[head][a] == 2 and not (a in f and c[a][u] == 1)]
+            early = [a for a in sources if d[head][a] == 2 and not (a in deferred and c[a][u] == 1)]
             q = join(d[u], *(second(a) for a in early))
         else:
             go(d[head])
@@ -122,13 +128,13 @@ def test(m, matched, seed):
         go(join(q, second(head)))
         level += 1
         if not matched:
-            full(t[i])
+            full(t[pos])
     finish()
-    for i in range(m, r):
+    for i in range(helpers + m, r):
         go(d[p[i]])
         full(y[i])
     finish()
-    for u in [w, b] + v[m:] + [z]:
+    for u in t[:helpers] + [w, b] + v[:helpers] + v[helpers + m:] + [z]:
         full(u)
     finish()
     extra = [paid] if matched else [paid, f[-1]]
@@ -150,3 +156,7 @@ if __name__ == '__main__':
             for seed in range(10):
                 n, k = test(m, matched, seed)
             print(m, 'matched' if matched else 'unmatched', n, k, flush=True)
+        for helpers in range(1, m + 1):
+            for seed in range(10):
+                n, k = test(m, True, seed, helpers)
+            print(m, 'triangle separators', helpers, n, k, flush=True)
