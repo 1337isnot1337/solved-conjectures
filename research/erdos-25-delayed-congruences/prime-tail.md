@@ -12,7 +12,7 @@ with arbitrary real constants. For every fixed $`K`$ the set of $`n`$ first excl
 
 More generally, a positive upper logarithmic density of these first exclusions forces the small-prime residues of the excluded integer to carry unbounded information about the large prime factors of the modulus. This holds across every sufficiently large cut in the primes. We give the quantitative condition below, then prove a second consequence allowing the residues to be specified separately at different primes.
 
-**Limit.** The argument leaves first exclusions with $`n/q`$ unbounded. It gives no general limit for the survivor density.
+**Unbounded quotients.** For both families the logarithmic conclusion for excluded integers still holds if each modulus has an arbitrary moving range of quotients with bounded reciprocal sum. The uniform estimate (7) allows independent choices after observing every first exclusion. It leaves the unrestricted survivor density open.
 
 ## 1. Two probability spaces
 
@@ -157,7 +157,69 @@ On $`H_y`$, the witness from the proof of (3) for the actual cell $`(s,b)`$ has 
 
 Let $`y`$ tend to infinity, then $`\epsilon`$ decrease to zero. This contradicts (6). The same proof works for any increasing exhaustion by finite prime sets $`A`$ with a larger finite set $`F`$ for each $`A`$, provided the rules for primes in $`A`$ use only primes in $`F`$ and the products $`\prod_{p\in F\setminus A}(1-1/p)`$ stay bounded away from zero.
 
-## 5. Context and checks
+## 5. Arbitrarily moving ranges of quotients
+
+The bounded-quotient conclusion extends to an arbitrary set of quotients at each modulus, even a different set at each truncation, provided their reciprocal sum stays bounded. This is a statement about first exclusions with **unbounded** quotients.
+
+Let $`\mathcal T(q)`$ consist of the positive integers $`t`$ for which $`n=tq+a(q)`$ is first excluded by $`q`$. Define
+
+```math
+ W_Y(q)=\sum_{\substack{t\in\mathcal T(q)\\ tq+a(q)\le Y}}\frac{q}{tq+a(q)}.
+```
+
+**Theorem.** For either family of rules in Sections 3 and 4 and every fixed $`B>0`$,
+
+```math
+ \lim_{Y\to\infty}\frac1{\log Y}
+ \sum_{\substack{q\in D\\q\le Y}}\frac{\min(B,W_Y(q))}{q}=0. \tag{7}
+```
+
+For instance, even if an arbitrary positive $`T(q,Y)`$ is chosen *after* seeing all first exclusions, those with $`T(q,Y)\le t\le 2T(q,Y)`$ contribute $`o(\log Y)`$ in total to the harmonic sum over excluded integers. Indeed the reciprocal sum of the positive integers in any such interval is at most two. More generally (7) handles any choices with $`\sum 1/t\le B`$ at each modulus. The bound is uniform in all these choices.
+
+**Proof.** For $`\sigma>1`$ let
+
+```math
+ W_\sigma^{\circ}(q)=\sum_{t\in\mathcal T(q)}
+       \left(\frac q{tq+a(q)}\right)^{\sigma},\qquad
+ Z_\sigma=\frac1{\zeta(\sigma)}\sum_{q\in D}
+          q^{-\sigma}\min(B,W_\sigma^{\circ}(q)).
+```
+
+At $`\sigma=1+1/\log Y`$, each $`n\le Y`$ has $`n^{-\sigma}\ge e^{-1}/n`$ and $`q\le Y`$ has the same bound. Thus $`\zeta(\sigma) Z_\sigma`$ dominates $`e^{-1}`$ times the unnormalized sum in (7). It suffices to prove $`Z_\sigma\to0`$.
+
+Give the pair $`(n,q)`$ at each first exclusion mass
+
+```math
+ \frac{n^{-\sigma}}{\zeta(\sigma)}
+ \min\left(1,\frac{B}{W_\sigma^{\circ}(q)}\right).
+```
+
+There is no pair to assign when the denominator is zero. The total mass is $`Z_\sigma`$. The first marginal is bounded by the unconditioned power law of Section 2, since each integer occurs at most once. The second is bounded by $`B`$ times that law. If the mass fails to tend to zero, pass to a subsequence on which it tends to $`\delta>0`$ and normalize. We may restrict to one system from the finite list before taking the limit, since a positive fraction of the mass must use one of them. Retain all the original classes in the definition of first exclusion and use $`\delta`$ for the retained limiting mass.
+
+For a subsequential weak limit $`\nu`$ of the normalized pairs one has
+
+```math
+ \delta\nu_X\le\mu,\qquad
+ \delta\nu_Q\le B\mu,\qquad \nu(X\in S)=1.
+```
+
+The third assertion follows as before, since every fixed finite set of moduli has vanishing second-marginal mass. The witness on the actual cell $`(s,b)`$ survives by (4), with the bound multiplied by $`B/\delta`$. Consequently (3) still holds. This part works for arbitrary residues and gives the lower bound $`\log(\delta^2/(B\tau_A))`$ in place of (5).
+
+To finish, use $`A,F,H_y,h,g_A`$ as in Section 4. The inequality $`h(s,b)\le g_A(X_A)`$ gives
+
+```math
+ \delta\nu(h(s,b)>\epsilon)\le\tau_A/\epsilon.
+```
+
+For the local rules the same argument on $`H_y`$ gives $`\delta\nu(H_y)\le B\epsilon+\tau_A/\epsilon`$. This works also for any rational affine rule. Take $`F=A`$ containing the primes of the denominator $`l`$, since $`a(q)\bmod s`$ then depends only on $`q\bmod sl`$. In particular the term $`tq`$ disappears modulo $`s`$, regardless of the quotient.
+
+For an irrational affine rule take $`F=A`$. Although $`t`$ varies, the tag $`b=X\bmod s`$ still equals $`\lfloor\alpha Q+\beta\rfloor\bmod s`$ since $`s\mid Q`$. In the **unconditioned** power law the limit of this floor together with $`Q`$ is product Haar, as in Section 3. In particular, conditional on any fixed value of the full $`A`$-part $`s`$, the limiting tag is uniform modulo $`s`$ and independent of the outside valuations. The normalized limiting law of the triple $`(s,b,V_{A^c})`$ is dominated by $`B/\delta`$ times that unconditioned limit. To see this first test a fixed cell $`(s,b)`$ and finitely many valuation conditions, using the bound on the mass at each integer $`q`$ before taking limits. Then extend by the monotone class theorem. Therefore the probability of a witness with $`h(s,b)\le\epsilon`$ is at most $`B\epsilon/\delta`$ just as for the local rules. Here $`H_y`$ is certain.
+
+In each case (6) gives the required contradiction by taking $`y\to\infty`$ and then $`\epsilon\downarrow0`$. This proves (7).
+
+**Where a failure would have to occur.** For every fixed $`B>0`$ the moduli with $`W_Y(q)>B`$ have reciprocal sum $`o(\log Y)`$ by (7). At the same time they account for the entire harmonic sum of first exclusions up to $`Y`$, with an error of $`o(\log Y)`$. The estimate gives no upper bound on the excess over $`B`$ at those moduli. Even a single fixed class gives divergent $`W_Y(q)`$.
+
+## 6. Context and checks
 
 - [Chojecki, *Truncated Congruence Sieves and Erdős Problem 25*](https://www.ulam.ai/research/erdos25.pdf) uses first exclusions. The Euler-product domination in (4) is the multiples argument of Davenport and Erdős. The new step here retains both the full small-prime part of the modulus and the excluded integer on each residue cell when passing to a limit.
 - Plasma AI's [profinite endpoint analysis](https://erdosproblems.ai/wiki/research/erdos_25/profinite_residue_endpoints) gives diffuse limiting residues for an anomalous set, using relative compression. Its [irrational slope results](https://erdosproblems.ai/wiki/research/erdos_25/irrational_slope_endpoints) give the stronger conclusion of natural density zero for Brjuno slopes and exhibit a Liouville slope with positive upper natural density of private endpoints. The logarithmic conclusion in Section 3 includes that example. A natural-density proof by taking an arbitrary weak limit of interval samples in (3) would miss the domination in (4).
