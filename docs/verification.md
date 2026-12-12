@@ -158,6 +158,10 @@ Run `python3 results/packing-bounded-codegree/check.py` for the exact deletion p
 
 For [random quartic graphs](../results/proper-conflict-free-coloring/random/README.md) run `python3 -I -B results/proper-conflict-free-coloring/random/check.py` to check the rational Bernstein bounds, entropy constants, legal words and cycle traces. The [proof audit](../results/proper-conflict-free-coloring/random/AUDIT.md) distinguishes the finite checks from the limiting argument.
 
+## Aistleitner–Blomer–Radziwiłł on bounded gaps with Poissonian correlations
+
+Run `python3 results/poisson-correlations-bounded-gaps/check.py` to check ordered grid counts, moment determinants, interpolation weights and signed corrections on overlapping intervals. The [written proofs](../results/poisson-correlations-bounded-gaps/) establish the limits. The [audit](../results/poisson-correlations-bounded-gaps/REVIEW.md) gives the finite scope of each check.
+
 ## Duke–Erdős–Rödl’s strong six-cycle problem
 
 Run `python3 results/erdos-584-strong-c6/check.py` to verify the polynomial dimension inequalities and small examples for the row constraint, the signed-digit construction and character orthogonality. The [proof](../results/erdos-584-strong-c6/proof.md) is self-contained on the asymptotic estimates. See the [test scope and self-audit](../results/erdos-584-strong-c6/audit.md).
@@ -756,9 +760,10 @@ The [checks](../results/erdos-810-typical-latin/RANDOM-LATIN-AUDIT.md) enumerate
 ```sh
 python3 -I -B results/plateaued-apn-exclude-multiplicities/check.py
 python3 -I -B results/plateaued-apn-exclude-multiplicities/check_scalars.py
+python3 -I -O -B results/plateaued-apn-exclude-multiplicities/check_quotient.py
 ```
 
-The checker enumerates cosets of alternating matrices for the [six-variable obstruction](../results/plateaued-apn-exclude-multiplicities/extremes.md) and tests the identities for the cube maps on four and six variables. The [concentration theorem](../results/plateaued-apn-exclude-multiplicities/concentration.md) is asymptotic and has a written proof. The second checker enumerates small Boolean functions and tests the [scalar and field-line bounds](../results/plateaued-apn-exclude-multiplicities/scalars.md).
+The checker enumerates cosets of alternating matrices for the [six-variable obstruction](../results/plateaued-apn-exclude-multiplicities/extremes.md) and tests the identities for the cube maps on four and six variables. The [concentration theorem](../results/plateaued-apn-exclude-multiplicities/concentration.md) is asymptotic and has a written proof. The second checker enumerates small Boolean functions and tests the [scalar and field-line bounds](../results/plateaued-apn-exclude-multiplicities/scalars.md). The third compares the [quotient and stability bounds](../results/plateaued-apn-exclude-multiplicities/QUOTIENT.md) with direct triple counts in dimensions four through ten.
 
 ## The real van der Waerden radius under an entry bound
 
@@ -793,6 +798,15 @@ g++ -O3 -std=c++17 -Wall -Wextra results/niho-four-values/parity.cpp -o /tmp/nih
 ```
 
 The [parity test](../results/niho-four-values/SIEVE.md) rejects every remaining candidate through half-degree 24, using the [projective reduction](../results/niho-four-values/) and the [secant product theorem](../results/niho-four-values/PRODUCT.md). The two infinite cases have written proofs. The full conjecture remains open.
+
+## Order-three symmetry in quadratic 3-to-1 functions
+
+```sh
+python3 -I -B results/quadratic-triplicate-functions/check.py
+python3 -I -B results/quadratic-triplicate-functions/check_radicals.py
+```
+
+The first script checks the local factorizations in the [projection proof](../results/quadratic-triplicate-functions/PROOF.md) and enumerates all candidate actions on two cube examples. The second solves the dimension-five constraints in the [stability lemma](../results/quadratic-triplicate-functions/RADICALS.md) and compares radical counts with the pair test. Both are cross-checks of written partial results. The universal conjectures stay open.
 
 ## Erdős’s minimum overlap problem
 
@@ -915,6 +929,10 @@ printf '%s  %s\n' 478d4a2390b93abf7832a289d46f991c7cb1afb56c64139809a8734f33dc16
 c++ -O3 -std=c++20 results/erdos-1011/deletions.cpp -o "$tmp/check"
 "$tmp/check" "$tmp/graphs.g6" results/erdos-1011/exceptions23.txt
 ```
+
+## Tree chromatic Ramsey numbers
+
+Run `python3 results/gyarfas-tree-ramsey/check_linear.py` with assertions enabled. It checks schedules of directed pair requests on up to four vertices and the exact conditioning bounds through tree size 14. See the [audit](../results/gyarfas-tree-ramsey/AUDIT.md#reproduction) for the counts and the [proof](../results/gyarfas-tree-ramsey/PROOF.md) for the general argument.
 
 ## Heinig’s Andrásfai bipartification conjecture
 
@@ -1375,7 +1393,6 @@ The [partial-results catalogue](../CONTENTS.md#partial-results-on-open-problems)
 | Problem | Run from the repository root | Exact checks |
 | --- | --- | --- |
 | [Erdős–Purdy conjecture](../results/erdos-block-size-multiplicity/) | `python3 results/erdos-block-size-multiplicity/check_field.py` | All 65,536 subsets of the field of order 16, with four subplane calculations. |
-| [Erdős–Hajnal set-mapping conjecture](../results/erdos-hajnal-set-mapping/) | `python3 results/erdos-hajnal-set-mapping/check.py` | 5,484 matching requests across 1,272 eligible colorings and 3,690 circuits across 930 matrices. |
 | [Erdős–Hajnal–Szemerédi independence ratio](../results/erdos-hajnal-szemeredi-independence/) | `python3 results/erdos-hajnal-szemeredi-independence/check_trees.py` and `python3 results/erdos-hajnal-szemeredi-independence/check_repetitions.py` | All rooted forests on up to six labeled points, all 8,191 nonempty subsets of the two-step example, and directed patterns on up to three labels with weights up to two through six blocks. |
 | [Erdős–Hammer convex-subset problem](../results/erdos-hammer-838/) | `python3 results/erdos-hammer-838/check_binary.py` | 65,808 nonempty planar subsets and 43 exact probability coefficients. |
 | [Erdős’s bounded blocking-set problem](../results/erdos-bounded-blocking-set/) | `python3 results/erdos-bounded-blocking-set/check_spread.py` | All 4,161 lines of the example, plus a Pappus witness in the non-Desarguesian plane. |
@@ -1595,6 +1612,10 @@ Run `python3 results/mcnamara-steingrimsson-rank-unimodality/verify.py` from the
 
 The same command checks ranks 22–24 of the [length-372 witness](../results/mcnamara-steingrimsson-rank-unimodality/SMALLER_WITNESS.md), using the shared convolution and pointed-downset routines.
 
+## Chen’s diameter bound for neighbor counts
+
+Run `python3 results/chen-diameter-conjecture/check.py` from the repository root. It checks the ball comparison on every directed edge in 14 examples and the variance identities in the regular examples at scales at least three. The [proof](../results/chen-diameter-conjecture/PROOF.md) is analytic. See the [source and scope audit](../results/chen-diameter-conjecture/REVIEW.md) for the empty-layer convention and the limits of the tests.
+
 ## Xu–Zhou’s diameter–Laplacian conjecture
 
 The [original bound receipt](../results/xu-zhou-laplacian-diameter/verification/receipt.json) and [combined sharpness receipt](../results/xu-zhou-laplacian-diameter/verification/sharpness/receipt.json) record strict compilation, the all-owned axiom audit, and stock-kernel replay for the full literal Laplacian and diameter argument and the family attaining the bound for every `c ≥ 0`. [Statement scope](../results/xu-zhou-laplacian-diameter/FORMALIZATION.md).
@@ -1658,6 +1679,10 @@ The [local receipt](../results/gravgaard-lee-diameter-condition/verification/rec
 
 The [local receipt](../results/ulas-disjoint-square-blocks/verification/receipt.json) records the strict Lean build, transitive axiom audit, and stock-kernel replay for the nine-module closure of `Conjectures.UlasDisjointSquareBlocks`. The [Lean formalization](../results/ulas-disjoint-square-blocks/FORMALIZATION.md) gives the scoped command. The [aggregate workflow](../.github/workflows/lean.yml) uses the registered imports, audit endpoints, and replay list.
 
+
+## Arista–Rivero's uniqueness conjecture
+
+The [proof](../results/arista-rivero-uniqueness/proof.md) is analytic. To check the normalization, change variables in the renewal equation and integrate against an exponential density. The same factor from the Jacobian must occur in the conditional integral and the exponent of the survival weight. The [self-check](../results/arista-rivero-uniqueness/audit.md) covers infinite means and a deterministic process with a point-mass law.
 
 ## Feldheim–Feldheim’s weighted tail conjecture
 
@@ -2027,6 +2052,14 @@ The [proof](../results/pereira-plosker-trumping/PROOF.md) and [boundary analysis
 
 ```bash
 python3 results/pereira-plosker-trumping/check.py
+```
+
+## Rivero's tail-equivalence conjecture
+
+The [profile argument](../results/rivero-tail-equivalence/proof.md) and [occupation estimate](../results/rivero-tail-equivalence/comparison.md) are analytic. The [standard-library check](../results/rivero-tail-equivalence/check.py) uses rational bounds to check the constants in (2) and (7), including the separated limits at offsets −1 and 1. The [audit](../results/rivero-tail-equivalence/audit.md) records the source scope and verification limits.
+
+```bash
+python3 results/rivero-tail-equivalence/check.py
 ```
 
 ## Computer-assisted proof of Roos–Seiringer's conjecture

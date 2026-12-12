@@ -10,6 +10,7 @@
   "erdos-611-clique-transversals": ["Erdős problem 611", "Erdos 611", "Bollobas Erdos Tuza", "clique transversal", "maximal independent set", "c-hollow graphs", "21ybv Question 11.1", "Cooper Hollars", "iterated logarithm", "Ruzsa–Szemerédi induced matchings", "Erdős #611", "Erdős Gallai Tuza", "Tuza Problem 78", "clique transversal threshold", "linear hitting sets", "21ybv Question 11.3", "Cooper Hollars Conjecture 7.2"],
   "erdos-tuza-rainbow-triangles": ["Erdős 811", "Erdos 811", "Erdos Tuza", "2K3", "2K_3", "rainbow pair of disjoint triangles", "completely balanced six-coloring", "Class A palettes"],
   "proper-conflict-free-coloring": ["Chuet Dai Ouyang Pirot", "proper conflict-free colouring", "h-PCF", "arXiv:2505.04543", "10.1002/rsa.70054", "Conjectures 7 and 11", "Cranston Conjecture 47", "Cranston list extension", "proper conflict-free choosability", "singleton colors in neighborhoods", "odd coloring of random regular graphs", "random quartic graphs", "Caro Petruševski Škrekovski Conjecture 6.4"],
+  "quadratic-triplicate-functions": ["Budaghyan Ivkovic Kaleyski", "Triplicate functions", "10.1007/s12095-022-00587-2", "quadratic 3-to-1 APN", "zero-sum property", "triple summation", "order-three symmetry", "quadratic radicals"],
   "erdos-1146-expansion": ["Erdős problem 1146", "Erdos 1146", "essential component", "Schnirelmann density", "binary digit changes", "powers of three", "multiplicatively independent bases", "decimal powers of two", "3-smooth numbers", "Subspace Theorem", "reciprocal moment", "powers with few digit changes", "exceptional exponents", "nonzero digits", "digit sum"],
   "erdos-544-ramsey-gaps": ["Erdős problem 544", "Erdos 544", "Erdos Sos", "consecutive Ramsey numbers", "Ramsey gaps", "R(3,k)", "Wagner graph", "four-cycle replacement"],
   "fox-sudakov-eight-cycles": ["Erdős 584", "Erdos 584", "Duke Erdos Rodl", "Fox Sudakov", "ordinary cycle-connected subgraphs", "strong eight-cycle connectivity", "strongly C8-connected", "C8-connected", "eight-cycle threshold", "eight-cycle connectivity", "one-third threshold", "short common cycles"],
@@ -50,6 +51,7 @@
   "kusner-l1": ["Kusner conjecture", "Manhattan distance", "taxicab metric", "equilateral sets", "ℓ₁", "L1", "signed coordinate permutations", "cross-polytope", "arXiv:2606.03987"],
   "switching-main-eigenvalues": ["Akbari switching conjecture", "signed graphs", "main eigenvalues", "integral trees", "rational square", "arXiv:2609.27046"],
   "sokal-domb": ["little Domb polynomials", "Domb polynomials", "Alan Sokal", "Bishal Deb P1.4 P1.5", "Hankel total positivity", "A002893", "A002895"],
+  "chen-diameter-conjecture": ["Kaizhe Chen", "2610.36620", "Conjecture 3.4", "Terwilliger graphs", "local intersection numbers", "logarithmic diameter"],
   "shramov-kourovka-21-121b-p-jordan": ["Shramov", "Constantin Shramov", "Kourovka 21.121", "Kourovka 21.121(b)", "21.121(b)", "p-Jordan", "p-Jordan group", "p-Jordan exponent", "arXiv:1401.0300", "Chermak Delgado", "CFSG", "Jordan theorem"],
   "bogo-li-pi17-partial-hasse": ["Bogo Li", "arXiv:2601.16944", "Pi_17", "Teichmuller curve", "W_17", "partial Hasse polynomial", "self-reciprocity", "Atkin polynomial", "Cartier Manin", "Hilbert modular surface", "31327"],
   "djellout-yang-hayashi-yoshida-ldp": ["Djellout Yang", "Conjecture 5.4", "conj:speed", "arXiv:2612.07201", "Hayashi Yoshida", "large deviation principle", "LDP", "one-gap phenomenon", "two-gap", "Poisson sampling", "asynchronous covariation"],
@@ -154,6 +156,19 @@
     "Mersenne division"
   ],
   "random-sumset-progressions": ["Noga Alon", "Huy Tuan Pham", "arXiv:2509.02561", "longest arithmetic progression", "random sumset", "coverage threshold", "missing sums", "Miyazaki", "Talia", "Gumbel", "Gaussian", "Hecke"],
+  "rivero-tail-equivalence": [
+    "Víctor Rivero",
+    "Jonas Arista",
+    "Minchev Savov",
+    "arXiv:0905.2401",
+    "10.1214/12-AIHP477",
+    "arXiv:1510.01809",
+    "arXiv:2510.19114",
+    "exponential functional of a Lévy process",
+    "supremum tail",
+    "nonarithmetic counterexample",
+    "regular variation"
+  ],
   "feldheim-weighted-tail": [
     "mean and minimum of independent random variables",
     "Feldheim Feldheim",
@@ -167,6 +182,18 @@
     "Ferrers board",
     "231 and 312",
     "shape-Wilf equivalence"
+  ],
+  "arista-rivero-uniqueness": [
+    "Jonas Arista",
+    "Víctor Rivero",
+    "arXiv:1510.01809",
+    "10.1016/j.spa.2023.06.004",
+    "renewal measure",
+    "exponential functional of a Levy process",
+    "implicit renewal theory",
+    "Feynman Kac",
+    "density identification",
+    "Laplace transform"
   ],
   "steinerberger-feldheim-tail": [
     "Feldheim–Feldheim",
