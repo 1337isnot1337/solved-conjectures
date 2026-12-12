@@ -44,3 +44,23 @@ The question is [Sárközy, Problem 1.3](https://real.mtak.hu/162638/1/98.pdf#pa
 The matching formulation removes all compatibility conditions between the three pairs of each block. The completion step needs only a linear bound on the total number of matchings, even along a subsequence. The stronger condition of induced matchings would rule out all cross edges of that color and would allow a direct application of the Ruzsa–Szemerédi theorem. The distinction matters here.
 
 Written research reduction, 12 December 2026, [issue 852](https://github.com/1337isnot1337/solved-conjectures/issues/852). Cinna Davis and GPT-6.3 Astra. No Lean verification or independent review claimed.
+
+## A slowly growing palette
+
+There are arbitrarily large Steiner triple systems of order $N$ with a sail-free coloring using $O(\log\log N)$ colors. The matching construction is elementary. Put $P_0=1$, $a_1=64$, $P_1=64$, and for each $j\ge2$ take $a_j=P_{j-1}/2^j$ and $P_j=a_jP_{j-1}$. Indeed $\log_2 P_j=3\cdot 2^{j-1}+j+2$ by induction, so all the radices are integers.
+
+Take all $P_k$ words with coordinate sizes $a_1,\ldots,a_k$. Color a pair by its first differing coordinate $j$. For each fixed prefix of length $j-1$ and unordered pair of distinct symbols at position $j$, the corresponding edges form a complete bipartite graph with $P_k/P_j$ vertices per side. Partition these edges by cyclic offsets of the two suffix indices into $P_k/P_j$ perfect matchings. For fixed symbols and offset, combine the matchings over all prefixes. Different prefixes have no edge of color $j$ between them, and within one prefix the two symbol classes induce a bipartite graph in color $j$. Thus these combined matchings are admissible.
+
+For color $j$ the count is $\binom{a_j}{2} P_k/P_j$, at most $P_k a_j/(2P_{j-1})$. Summing gives fewer than $33P_k$ matchings. Delete one word for odd order and apply the construction above with $C=66$, so $b$ stays constant and the palette has size at most $bk+\binom b3$. The degree threshold for completion is independent of the number of colors. This proves the claim along the sequence $N=b(P_k-1)$.
+
+## A bounded palette leaving sparse pairs
+
+For any fixed positive integer $r$ there are arbitrarily large complete graphs of order $n$ in which $9r$ colors and at most $9rn$ admissible matchings cover all but at most $n^2/(2d^r)$ pairs, where $d$ is of order $\log n$. Here admissibility refers to the colored edges only.
+
+Take vertices $(i_1,\ldots,i_r,x)$ with each index in $\{1,\ldots,d\}$ and $x$ in the vector space of dimension $d$ over the field of four elements. Thus $n=d^r4^d$. Let $B$ be the alternating form whose matrix in the standard basis has zeros on the diagonal and ones elsewhere. For a pair of vertices with different index words, take the first differing position $j$ and write $i,h$ for their respective indices there. With vector parts $x,y$ the polynomial
+```math
+ B(x+\lambda e_i,y+\lambda e_h)
+```
+has quadratic coefficient one. Of three fixed distinct field elements, choose the first $\lambda$ making this expression nonzero, with value $s$. Color the pair by $(j,\lambda,s)$.
+
+For this color, put $f(v)=x+\lambda e_i$ for a vertex with vector part $x$ and index $i$ at $j$. Group edges by the coordinatewise sum modulo $d$ of their two index words and by $u=f(v)+f(w)$. Given one endpoint these data recover the other, so each group is a matching, and there are at most $n$ groups per color. Every endpoint $p$ in a group satisfies $B(f(p),u)=s$ by alternation and characteristic two. If it saw both ends of a matched edge in that color the same value would be $s+s=0$, a contradiction. The uncovered pairs lie inside the $d^r$ equal word classes, as claimed. The matching budget needed for those pairs is the unresolved step for this approach.
