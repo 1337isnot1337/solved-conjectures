@@ -38,3 +38,7 @@ The [chain inequality](chains.md) forces linear multiplicity for clipped integer
 The [transversal stability theorem](template-rigidity.md) shows that even a positive fraction of points with few blocks outside a prescribed line system can force all but a linear number of its lines to survive intact. It requires bounded intersections of outside blocks with the lines and a quadratic bound on the number of blocks in terms of the row length.
 
 For [a bounded number of polynomial layers](polynomial-layers.md) on a dense set of full rows, this gives a size of linear multiplicity in the number of points. The proof covers arbitrary fragments in sufficiently large characteristic, and vertically invariant quadratic constructions in every characteristic. These are partial results. [Proof audit and examples](polynomial-audit.md) · [Exact checks](check_polynomial_layers.py)
+
+## Quadratic graphs on incomplete rows
+
+The [dense-subset theorem](quadratic-subsets.md) allows arbitrary missing points at positive density. For a bounded number of quadratic layers in sufficiently large characteristic and a linear number of blocks, one layer recovers all but $`O(q)`$ of its curve intersections as whole blocks. Some size has multiplicity $`\Omega(v^{3/4})`$. The [joint projection estimate](quadratic-projections.md) uses the difference distribution of a parabola and the separation of quadratic phases from different layers. [Scope and audit](quadratic-audit.md) · [Finite checks](check_quadratic_subsets.py)
