@@ -1,9 +1,5 @@
 # History
 
-## 12 December 2026 — Permutation statistics
-
-[@NSXSHINOBI and Codex](results/babson-steingrimsson-integrality/) disprove the unrestricted extension of Babson and Steingrímsson’s fixed cutoff in every mean degree from four on.
-
 ## 12 December 2026 — Quotient bounds for plateaued APN maps
 
 [Quotient and stability estimates](results/plateaued-apn-exclude-multiplicities/QUOTIENT.md) give uniform multiplicity bounds under changes to output coordinates. Mihaila–Thornburgh 8.2 remains open.
