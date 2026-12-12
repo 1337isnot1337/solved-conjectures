@@ -284,6 +284,8 @@ jobs:
           python3 -I -B results/erdos-357-distinct-consecutive-sums/check_quadratic.py
           python3 -I -B results/erdos-357-distinct-consecutive-sums/check.py
           python3 -I -B results/erdos-357-distinct-consecutive-sums/check_greedy.py
+          python3 -I -B results/erdos-357-distinct-consecutive-sums/check_prime_windows.py
+          python3 -I -B results/erdos-357-distinct-consecutive-sums/check_short.py
       - name: Check the digit-change and 3-smooth expansion calculations
         run: python3 -I -O -B results/erdos-1146-expansion/check.py
       - name: Check the minimum-overlap window and prefix estimates

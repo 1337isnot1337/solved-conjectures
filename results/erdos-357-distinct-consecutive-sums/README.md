@@ -16,6 +16,14 @@ The construction can append this many new terms to any fixed valid prefix once $
 
 [Proof](lower.md) · [Prior work and proof audit](lower-review.md) · [Finite check](check_lower.py)
 
+## How local information can help
+
+The [prime-length argument](prime-windows.md) bounds the total length of disjoint runs on which the marks are within bounded error of quadratics with a common real second derivative. It also proves that a run of marks within bounded error of one polynomial of bounded degree has length $`o(N)`$, uniformly in the coefficients.
+
+There is a limit to what short sums alone can prove. [Rounded exponential marks](short-lengths.md) give a sequence of length at least $`(1/(8\sqrt e)-o(1))N`$ with all sums distinct through length $`c\sqrt{\log N/\log\log N}`$ for all sufficiently large $N$, and through length $`c\log N`$ for infinitely many $N$. This condition allows collisions between longer blocks.
+
+[Proof audit](local-review.md) · [Prime-length checks](check_prime_windows.py) · [Exact short-sum examples](check_short.py)
+
 ## Infinite lists and the greedy rule
 
 [Erdős, 1977, pp. 70–71](https://static.renyi.hu/~p_erdos/1977-27.pdf#page=28), also asks about infinite sequences. The choice rule has a material effect on what we prove.

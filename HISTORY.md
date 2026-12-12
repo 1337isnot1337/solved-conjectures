@@ -14,7 +14,7 @@ The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md
 
 ## 11 December 2026 — Distinct consecutive sums beyond the square-root bound
 
-[The Erdős–Harzheim construction](results/erdos-357-distinct-consecutive-sums/) extends every fixed valid prefix by at least $`c\sqrt{N\log N}`$ new terms at most $`N`$ for sufficiently large $`N`$. Separate arguments give [an infinite sequence](results/erdos-357-distinct-consecutive-sums/all-scales.md) with $`a_n=O(n^2\log\log n/\log n)`$ at every sufficiently large index and a logarithmic average bound for the least-choice sequence. These are partial results on Erdős 357.
+[The Erdős–Harzheim construction](results/erdos-357-distinct-consecutive-sums/) extends every fixed valid prefix by at least $`c\sqrt{N\log N}`$ new terms at most $`N`$ for sufficiently large $`N`$. Separate arguments give [an infinite sequence](results/erdos-357-distinct-consecutive-sums/all-scales.md) with $`a_n=O(n^2\log\log n/\log n)`$ at every sufficiently large index and a logarithmic average bound for the least-choice sequence. The [local analysis](results/erdos-357-distinct-consecutive-sums/local-review.md) adds an obstruction for polynomial profiles and a dense construction for short sums. These are partial results on Erdős 357.
 
 ## 11 December 2026 — Binary digit changes and expansion by 3-smooth numbers
 
