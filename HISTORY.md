@@ -1,12 +1,16 @@
 # History
 
-## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
-
-The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
-
 ## 12 December 2026 — Triangle-free correspondence packing
 
 The [proof](results/triangle-free-correspondence-packing/PROOF.md) gives full correspondence packings with $(1+o(1))d/\log d$ colors on triangle-free graphs of maximum degree at most $d$. It proves Conjecture 12 of Cambie, Cames van Batenburg, Davies and Kang and the $r=3$ case of Conjecture 15. [Author audit and finite checks](results/triangle-free-correspondence-packing/REVIEW.md). No independent review or Lean verification.
+
+## 11–12 December 2026 — Catalogue additions
+
+The [publication record for 11–12 December](docs/history-2026-12-11-12.md) links the proofs, counterexamples, source records and verification details for the new catalogue entries.
+
+## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
+
+The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
 
 ## 11 December 2026 — Exact forbidden subset sums
 
@@ -27,6 +31,10 @@ The [matrix construction](results/erdos-584-strong-c6/) separates strong and ord
 ## 11 December 2026 — Erdős–Graham’s integer cutoffs for forbidden subset sums
 
 [The proof](results/erdos-361-critical/PROOF.md) gives the eventual exact maximum for every fixed positive integer cutoff parameter. It separates two limiting densities at the same least nondivisor and [determines the optimal inverse range](results/erdos-361-critical/RANGE.md). See the [source and verification record](results/erdos-361-critical/REVIEW.md) for the limits of the real-cutoff results and finite tests. No independent review or Lean verification.
+
+## 11 December 2026 — Erdős–Gyárfás mixed-seam ring certificate
+
+Adds a [written partial theorem](results/erdos-gyarfas-abelian-covers/RING-WINDOW.md) with an exact mixed-seam interval test and sharp worst-case copy bound. [Attribution and finite check](results/erdos-gyarfas-abelian-covers/RING-WINDOW-AUDIT.md). It is unranked and does not resolve the conjecture.
 
 ## 8 December 2026 — Window moments for Erdős’s minimum overlap problem
 
