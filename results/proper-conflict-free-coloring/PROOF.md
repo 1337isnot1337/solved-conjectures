@@ -9,7 +9,7 @@ A **singleton** in a set is a color appearing there exactly once. An **equal pai
 There are absolute constants $`C,\gamma,\xi>0`$ with the following property for all sufficiently large integers $`Q`$. Let $`F`$ be a finite simple graph of maximum degree at most $`Q`$.
 
 * Each test $`T\in\mathcal T`$ has size between $`C\log Q`$ and $`Q`$. Each vertex occurs in at most $`Q`$ tests.
-* Each $`B\in\mathcal B`$ has size at most $`L\le Q`$. Each vertex occurs in at most $`M\le Q`$ of these sets. Assume $`ML^4\le \xi Q^2`$. The second family may be empty. Both families may be indexed with repetitions.
+* Each $`B\in\mathcal B`$ has size at most $`L\le Q`$. Each vertex occurs in at most $`M\le Q`$ of these sets. Assume $`ML^3\le \xi Q^2`$. The second family may be empty. Both families may be indexed with repetitions.
 
 There is a proper partial coloring from $`Q`$ colors such that every $`B`$ has at most one equal pair, and every test $`T`$ has at least
 
@@ -146,12 +146,12 @@ Fix
  \xi=\gamma/(2e b_0^4).
 ```
 
-A test of size $`s`$ meets the supports of at most $`sML^4`$ possible certificates. For $`r=\lceil\gamma s\rceil`$ the probability that it meets each of $`r`$ present certificates with mutually disjoint supports is at most
+A test of size $`s`$ meets the supports of at most $`sML^3`$ possible certificates. Choose a member of the test in the support, then an incident small set, the other endpoint of a pair containing the chosen vertex and the two endpoints of the other pair. This covers intersecting pairs too, and may overcount. For $`r=\lceil\gamma s\rceil`$ the probability that it meets each of $`r`$ present certificates with mutually disjoint supports is at most
 
 ```math
- \frac{(sML^4)^r}{r!}
+ \frac{(sML^3)^r}{r!}
  \left(\frac{b_0^4}{Q^2}\right)^r
- \le\left(\frac{eML^4b_0^4}{\gamma Q^2}\right)^r
+ \le\left(\frac{eML^3b_0^4}{\gamma Q^2}\right)^r
  \le 2^{-r}. \tag{3}
 ```
 

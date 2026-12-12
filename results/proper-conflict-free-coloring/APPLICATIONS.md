@@ -14,7 +14,7 @@ In particular if $`\delta\ge C\log\Delta`$ then for every integer $`1\le h\le\ga
 
 ## Theorem 2. Arbitrary degrees
 
-There are absolute $`b>0`$ and $`\Delta_0`$ such that, for $`\Delta\ge\Delta_0`$ and every integer $`1\le h\le b\sqrt{\Delta}`$, there is a proper $`h`$-conflict-free coloring with at most $`h\Delta+1`$ colors.
+There are absolute $`b>0`$ and $`\Delta_0`$ such that, for $`\Delta\ge\Delta_0`$ and every integer $`1\le h\le b\Delta`$, there is a proper $`h`$-conflict-free coloring with at most $`h\Delta+1`$ colors.
 
 In particular, the result holds for each fixed positive $`h`$ and all sufficiently large $`\Delta`$, as in Conjecture 7.
 
@@ -31,14 +31,14 @@ Choose $`b`$ sufficiently small and $`\Delta_0`$ sufficiently large that the lem
 
 ```math
  L\le\Delta/8,\qquad L+h\le\Delta/8,\qquad
- \Delta L^4\le\xi Q^2 .
+ \Delta L^3\le\xi Q^2 .
 ```
 
-This is possible uniformly in the stated range. Indeed take $`b\le1`$, so $`\log Q\le(3/2)\log\Delta`$. With constants depending only on $`C,\gamma`$,
+This is possible uniformly in the stated range. Both $`L/\Delta`$ and $`h/\Delta`$ can be made arbitrarily small by the choices of $`b`$ and $`\Delta_0`$. Indeed take $`b\le1`$, so $`\log Q\le2\log\Delta`$. With constants depending only on $`C,\gamma`$,
 
 ```math
- \frac{\Delta L^4}{Q^2}
- =O\left(\frac{(\log\Delta)^4}{\Delta}+\frac{h^2}{\Delta}\right).
+ \frac{\Delta L^3}{Q^2}
+ =O\left(\frac{(\log\Delta)^3}{\Delta}+\frac{h}{\Delta}\right).
 ```
 
 Let $`X`$ be the vertices of degree greater than $`\Delta/4`$, and $`Z=V(G)\setminus X`$. For each vertex $`v`$ write $`S_v=N_G(v)\cap X`$ and $`r_v=|S_v|`$.

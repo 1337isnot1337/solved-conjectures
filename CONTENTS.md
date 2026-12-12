@@ -147,7 +147,7 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Proper h-conflict-free coloring conjectures](results/proper-conflict-free-coloring/) | Proves Conjectures 7 and 11 of Chuet, Dai, Ouyang and Pirot. For sufficiently large $`\Delta`$, $`h\Delta+1`$ colors suffice when $`1\le h\le b\sqrt{\Delta}`$. With $`\Delta+1`$ colors one can give every neighborhood of size at least $`C\log\Delta`$ a positive fraction of singleton colors. | ⬜ Not formalized | [Partial coloring lemma](results/proper-conflict-free-coloring/PROOF.md) · [Both deductions](results/proper-conflict-free-coloring/APPLICATIONS.md) · [Sources and audit](results/proper-conflict-free-coloring/AUDIT.md) · [Checks](results/proper-conflict-free-coloring/check.py) |
+| [Proper h-conflict-free coloring conjectures](results/proper-conflict-free-coloring/) | Proves Conjectures 7 and 11 of Chuet, Dai, Ouyang and Pirot and [Cranston’s list extension](results/proper-conflict-free-coloring/LIST.md). Both bounds hold from arbitrary lists. For sufficiently large $`\Delta`$, $`h\Delta+1`$ colors suffice when $`1\le h\le b\Delta`$. With $`\Delta+1`$ colors one can give every neighborhood of size at least $`C\log\Delta`$ a positive fraction of singleton colors. | ⬜ Not formalized | [Partial coloring lemma](results/proper-conflict-free-coloring/PROOF.md) · [Both deductions](results/proper-conflict-free-coloring/APPLICATIONS.md) · [Sources and audit](results/proper-conflict-free-coloring/AUDIT.md) · [Checks](results/proper-conflict-free-coloring/check.py) · [List audit](results/proper-conflict-free-coloring/LIST-AUDIT.md) |
 
 ## Dense color-critical graphs
 
