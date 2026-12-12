@@ -17,7 +17,7 @@ For bipartite $`G`$ the graph $`H`$ is a single edge. Otherwise every two-edge p
 * If $`H`$ is regular, it is $`C_7`$ or the odd graph $`O_4`$.
 * If $`H`$ has minimum degree two, it is $`C_7`$ or the 12-cycle with three opposite chords joining the six vertices at even positions.
 
-The two classifications concern the quotient. They impose no regularity on $`G`$ itself. These reductions leave the irregular quotients of minimum degree at least three undetermined.
+The two classifications concern the quotient. They impose no regularity on $`G`$ itself. The [full classification](ODD-CORES.md) proves that there are no irregular quotients of minimum degree at least three.
 
 ## Proof of the quotient theorem
 
