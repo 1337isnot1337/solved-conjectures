@@ -1,6 +1,6 @@
 # The sharp quantum Schrijver constant in order three
 
-**Written proof for the first part of [Eriksson, Problem 8.2, page 19](https://airr.science/papers/ARR-2026-3CBHQHXKXX9VPRWM/versions/v1/ARR-2026-3CBHQHXKXX9VPRWM-v1.pdf#page=19).** The infimum is $`7/4`$. The second question there, about asymptotic sums of squared principal minors, is separate. [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1708)
+**Written proof for the first part of [Eriksson, Problem 8.2, page 19](https://airr.science/papers/ARR-2026-3CBHQHXKXX9VPRWM/versions/v1/ARR-2026-3CBHQHXKXX9VPRWM-v1.pdf#page=19).** The infimum is $`7/4`$. The [cyclic construction](principal-minors.md) answers the second question on asymptotic sums of squared principal minors. [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1708)
 
 Let $`A_1,A_2,A_3`$ be Hermitian positive semidefinite matrices of order three, each of trace one, summing to $`I`$. Use $`D(X_1,X_2,X_3)=[z_1z_2z_3]\det(\sum z_i X_i)`$. Then
 ```math

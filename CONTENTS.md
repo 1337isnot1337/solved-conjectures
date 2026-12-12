@@ -346,7 +346,7 @@ Earlier sources established the exceptional orders. These companion theorems are
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Eriksson’s quantum Schrijver and Bethe conjectures](results/quantum-schrijver/) | Both mixed-discriminant lower inequalities hold in all dimensions, with a [sharp factor of 7/4 in order three](results/quantum-schrijver/sharp-three.md) for the first. A congruence identity gives a stronger variational lower bound. The proposed upper estimate fails by an unbounded factor even in dimension two. | ⬜ Not formalized | [Proof](results/quantum-schrijver/bounds.md) · [Sources and audit](results/quantum-schrijver/AUDIT.md) · [Exact checks](results/quantum-schrijver/check_bounds.py) |
+| [Eriksson’s quantum Schrijver and Bethe conjectures](results/quantum-schrijver/) | Both mixed-discriminant lower inequalities hold in all dimensions, with a [sharp factor of 7/4 in order three](results/quantum-schrijver/sharp-three.md) for the first. A [sparse cyclic construction](results/quantum-schrijver/principal-minors.md) shows asymptotic sharpness. A congruence identity gives a stronger variational lower bound. The proposed upper estimate fails by an unbounded factor even in dimension two. | ⬜ Not formalized | [Proof](results/quantum-schrijver/bounds.md) · [Sources and audit](results/quantum-schrijver/AUDIT.md) · [Exact checks](results/quantum-schrijver/check_bounds.py) |
 
 ## Pfaffian matching bounds
 

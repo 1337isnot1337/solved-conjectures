@@ -361,6 +361,8 @@ jobs:
         run: python3 -I -B results/quantum-schrijver/check_bounds.py
       - name: Check the sharp quantum Schrijver constant in order three
         run: python3 -I -B results/quantum-schrijver/check_sharp_three.py
+      - name: Check the cyclic principal-minor construction
+        run: python3 -I -B results/quantum-schrijver/check_cycle.py
       - name: Check Johnson Pfaffian identities and indexing
         run: python results/johnson-pfaffian/verify.py
       - name: Check Brown-Mol analytic counterfamily identities and finite certificate

@@ -18,7 +18,9 @@ For every $`n\ge2`$ and $`A\in\mathcal Q_n`$,
 
 This proves [Eriksson's Quantum Schrijver and Quantum Bethe–Schrijver Conjectures, (7) and (8)](https://airr.science/papers/ARR-2026-3CBHQHXKXX9VPRWM/versions/v1/ARR-2026-3CBHQHXKXX9VPRWM-v1.pdf#page=3). The proof assigns a variable to each eigenvector and applies the [polynomial pairing theorem of Anari and Oveis Gharan](https://arxiv.org/pdf/1702.02937#page=3). The eigenbases may be different for every matrix.
 
-In order three the first bound improves by the sharp factor $`7/4`$. The [supplement](sharp-three.md) answers the first part of Problem 8.2 by controlling a cyclic trace of three scaled adjugates. [Exact checks](check_sharp_three.py) · [Issue 1708](https://github.com/1337isnot1337/solved-conjectures/issues/1708). The asymptotic principal-minor question remains open here.
+In order three the first bound improves by the sharp factor $`7/4`$. The [supplement](sharp-three.md) answers the first part of Problem 8.2 by controlling a cyclic trace of three scaled adjugates. [Exact checks](check_sharp_three.py) · [Issue 1708](https://github.com/1337isnot1337/solved-conjectures/issues/1708).
+
+In large orders the factor one is asymptotically sharp, even for positive definite real inputs. The [cyclic construction](principal-minors.md) answers the second part of Problem 8.2. For a zero-diagonal matrix $`V`$ with unit columns and strongly connected support, the sum of the squared absolute values of all principal minors, including the empty minor, can tend to one. Real matrices with at most three nonzero entries per column suffice. [Exact checks](check_cycle.py)
 
 ## What changes for the free energy
 
@@ -32,4 +34,4 @@ with the continuous convention at zero. The [questions on page 19](https://airr.
 * **Lower bound.** $`\exp M(A)\le D(A)`$. The proof shows more. Maximize $`M`$ after a common congruence of determinant one. The optimum is exactly the minimum over such congruences of the sum of the separate maxima obtained by dropping $`\sum_i Q_i=I`$. This value still lower bounds $`\log D`$, with a dimension-only bound on the gap.
 * **Upper bound.** Problem 8.3 asks whether $`D(A)\le2^{n/2}\exp M(A)`$. Take two matrices with eigenvalues $`1,1/256`$ and top eigenspaces at angle $`\pi/6`$. The proposed upper bound is $`1/8`$, yet $`D(A)=67073/262144`$. The ratio is unbounded in every fixed dimension at least two. The example addresses the positive definite inputs of the question. It does not settle a restriction to balanced tuples.
 
-This is a written proof with an author audit. There has been no independent review or Lean formalization. Run `python3 -I -B check_bounds.py` and `python3 -I -B check_sharp_three.py` in this directory to reproduce the finite checks. They are supplementary to the proof.
+This is a written proof with an author audit. There has been no independent review or Lean formalization. Run `python3 -I -B check_bounds.py`, `python3 -I -B check_sharp_three.py` and `python3 -I -B check_cycle.py` in this directory to reproduce the finite checks. They are supplementary to the proof.
