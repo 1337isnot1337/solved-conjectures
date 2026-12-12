@@ -136,6 +136,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős’s minimum overlap problem": "erdos-36-minimum-overlap",
     "Bressoud–Goulden’s unimodality conjecture": "bressoud-goulden-unimodality",
     "Fu–Tang–Han–Zeng’s gamma-positivity conjecture for 123-avoiding derangements": "fu-tang-han-zeng-gamma",
+    "Triangle-free correspondence packing conjecture": "triangle-free-correspondence-packing",
     "Erdős’s nine-color critical graph conjecture": "erdos-917-critical-graphs",
     "Duke–Erdős–Rödl’s strong six-cycle problem": "erdos-584-strong-c6",
     "Matijasevick’s odd-target conjecture": "erdos-361",
