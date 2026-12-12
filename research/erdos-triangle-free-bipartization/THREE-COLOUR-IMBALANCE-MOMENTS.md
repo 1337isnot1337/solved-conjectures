@@ -66,6 +66,6 @@ With $v=1$ and $H>0$, optimizing (2) gives $Q\ge V^3/(4H^2)$, also obtainable fr
  (3s^2-L^2)V \le 2s^3(1+\lambda)H+
  \frac{4s^3(1-\lambda)}{t^2}J.
 ```
-One can substitute $B=1/25$ in a search for a counterexample. The estimates restrict the distribution of the directional error. They leave open whether any properly three-coloured triangle-free graph violates the target, as well as the unrestricted question.
+One can substitute $B=1/25$ in a search for a counterexample. The estimates restrict the distribution of the directional error. Combined with [a six-draw certificate](THREE-COLOURS.md), they give the sharp cut bound for all three-colourable triangle-free graphs. The unrestricted question remains open.
 
 [Coordination and checks](https://github.com/1337isnot1337/solved-conjectures/issues/1097). Author argument only, no independent review or Lean verification.

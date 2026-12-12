@@ -1,6 +1,6 @@
 # Erdős's triangle-free bipartization conjecture
 
-This is the research index for [Erdős Problem 23](https://www.erdosproblems.com/23) and [coordination issue #1097](https://github.com/1337isnot1337/solved-conjectures/issues/1097). The task is the full all-order theorem: every triangle-free graph of order N admits a cut missing at most N²/25 edges. No full resolution is claimed. The [Vega partial theorem was independently reviewed and published on main](https://github.com/1337isnot1337/solved-conjectures/pull/1106). The remaining notes are research material, not an entry under solved conjectures.
+This is the research index for [Erdős Problem 23](https://www.erdosproblems.com/23) and [coordination issue #1097](https://github.com/1337isnot1337/solved-conjectures/issues/1097). The task is the full all-order theorem: every triangle-free graph of order N admits a cut missing at most N²/25 edges. No full resolution is claimed. The [Vega partial theorem was independently reviewed and published on main](https://github.com/1337isnot1337/solved-conjectures/pull/1106). The [three-colourable case](THREE-COLOURS.md) now has a proof with an exact six-draw certificate. Both results are partial for the unrestricted conjecture.
 
 ## Prior-resolution check
 
@@ -16,6 +16,7 @@ The product-weighted formulation is equivalent to the full finite statement by r
 
 | Scope | Proof | What to check |
 | --- | --- | --- |
+| Every three-colourable triangle-free graph with arbitrary product weights | [THREE-COLOURS.md](THREE-COLOURS.md), [moments](THREE-COLOUR-IMBALANCE-MOMENTS.md) | [Exact checker](check_three_colours.py) over all 307 six-draw orbits, [audit](THREE-COLOUR-AUDIT.md). This subsumes the three-colour hypotheses below. |
 | All circular chromatic number below three, including unbounded Andrásfai templates and preimages | [CIRCULAR-THREE.md](CIRCULAR-THREE.md) | Median split of an acyclic cyclic orientation, the sign rotation, and the density normalization. |
 | All four Vega families and their arbitrary edge-deleted preimages, even with an acyclic three-colour core more general than the classical templates | [VEGA-TEMPLATES.md](VEGA-TEMPLATES.md) | Edge-weight capacity bounds, the two mirrored crown cuts, and the strict .0399 middle-band margin. |
 | All triangle-free induced-six-path-free graphs and their homomorphic preimages | [INDUCED-PATH-FREE.md](INDUCED-PATH-FREE.md) | The published structural theorem, homogeneous-pair folding, and the weight-stationarity reduction uniform in the size of the climbable template. |
