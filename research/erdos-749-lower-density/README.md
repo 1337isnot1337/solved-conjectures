@@ -2,6 +2,8 @@
 
 **Open.** [Issue #1353](https://github.com/1337isnot1337/solved-conjectures/issues/1353) tracks this work. The [finite transition](transition.md) and its [iteration over a field tower](tower.md) are partial results with written proofs. Neither has had independent review. [Direct counts](check_transition.py) check examples. There is no Lean claim.
 
+**12 December 2026.** [Prescribed scales](scales.md) gives one uniform representation bound on the entire sumset and covers intervals at all products of up to a fixed number of scales from a sequence growing at least by squaring. At all $K$ equally spaced logarithmic indices in Tao's finite question it gives a bound linear in $K$ for the entire union. The lower-density question and the requested uniform bound at equal spacing remain open.
+
 ## Question
 
 For every $`\varepsilon\gt0`$, does there exist a single set $`A\subseteq\mathbb N`$ such that
@@ -32,4 +34,5 @@ From the repository root run
 
 ```sh
 python3 research/erdos-749-lower-density/check_transition.py
+python3 research/erdos-749-lower-density/check_scales.py
 ```
