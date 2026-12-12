@@ -45,6 +45,15 @@ asked for in [Eren, Problem 9.6](https://doi.org/10.5281/zenodo.23730135).
 Whether this simplifies the numerical verification of any further
 odd order is open.
 
+The [arclength and area estimates](localization.md) show that for
+every odd $`n\ge65`$ the area of every maximal diameter-two completion
+of a maximizing configuration is at least
+$`\pi(1-(44/15)(\pi/n)^2)`$. They also bound the angular loss of
+the arclength positions by $`0.4(\pi/n)^2`$. A
+[weighted comparison on the circle](weighted-circle.md) supplies
+the chord estimate. The resulting localization still allows nonregular
+polygons.
+
 The two geometric criteria also apply below the effective cutoff.
 The even-order symmetry and classification
 questions have a [separate campaign](https://github.com/1337isnot1337/solved-conjectures/issues/1379).
@@ -52,7 +61,8 @@ questions have a [separate campaign](https://github.com/1337isnot1337/solved-con
 [Sources and scope](audit.md) record the prior-art check. The proof is written,
 without independent review or Lean verification. Run the [numerical
 cross-check](check.py) and rational margin checks for [the earlier estimate](check_constants.py),
-[the current cutoff](check_thousand.py) and [separation](check_separation.py)
+[the current cutoff](check_thousand.py), [separation](check_separation.py)
+and [localization](check_localization.py)
 with Python 3 in this directory.
 
 ```sh
@@ -60,4 +70,5 @@ python3 check.py
 python3 check_constants.py
 python3 check_thousand.py
 python3 check_separation.py
+python3 check_localization.py
 ```

@@ -149,3 +149,42 @@ of lens. It does not verify the analytic argument. I have not run a
 window certificate with these bounds. The general odd-order problem
 is still unsettled here. The argument has had no independent review
 or Lean verification.
+
+## Arclength localization, 12 December 2026
+
+The [weighted chord estimate](weighted-circle.md) uses the Poisson
+extension of atomic data divided by the Poisson extension of the measure.
+The idea of relating a double integral of squared differences to a
+Dirichlet integral goes back to Douglas. For discussion of weighted
+variants see [A characterization of Douglas weights](https://borowiecki.dev/pdf/2611.34221).
+For related results on average chord lengths with uniform arclength
+measure see [Abrams, Cantarella, Fu, Ghomi and Howard](https://ralph-howard.com/Papers/Reprints/knotenergy.pdf).
+Here the sampling is a nonuniform finite set. The comparison uses
+the argument of a planar extension and a weight constant on each gap.
+We prove the requisite identities directly, including the force at
+each atom. The formula for the first angular moment also follows
+from the more general power-sum calculation using the derivative
+of the polynomial with the circular nodes as roots.
+
+I checked the problem under its numbered and polygon formulations
+and looked for inequalities using chord distortion, Dirichlet integrals,
+critical points of polynomials with unimodular roots and logarithmic
+energy. The prior eventual theorem of Hu and the earlier bounds
+in this project remain relevant. I found no corresponding set of
+explicit finite-order constants. This was a bounded search. No claim
+of first priority for the individual identities is intended.
+
+In the [application](localization.md) I checked the degree-one change
+from normal angle to arclength including its flat intervals, the sign
+and factor of two in the boundary term, the contribution of the
+diagonal in the Fourier comparison, and the factors $`1-1/n`$ from
+using the divisor $`n^2`$. The latter calculation only uses the
+odd-order comparison in passing from the product to the chord
+inequality. Both signs of frequency are included in the norm estimates.
+The [exact computation](check_localization.py) checks a degree-17
+polynomial on nine subintervals by its Bernstein coefficients, the
+numerical margins and the four final implications on 6,250 rational
+subintervals. This is a self-audited written argument with a finite
+arithmetic check, without independent review or Lean verification.
+It controls the area of any completion, which can exceed the area
+of the polygon itself.
