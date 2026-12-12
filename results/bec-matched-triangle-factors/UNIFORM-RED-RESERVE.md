@@ -10,7 +10,7 @@ Put $p=\lceil10000k\log s\rceil$, and suppose
 ```
 For all sufficiently large $s$, the graphs pack if
 ```math
-sa+T\bigl((D-a)_++b+D\bigr)<Lh,
+sa+T\bigl((D-a)_++b+D\bigr)\lt Lh,
 \qquad
 T=\min\{s,\lceil h+10\sqrt{h\log s}\rceil\}.
 ```
