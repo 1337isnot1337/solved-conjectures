@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Erdős–Sauer decomposition at bounded multiplicity
+
+The [new partial theorem](docs/research-results/erdos-sauer-multiplicity/MULTIPLICITY.md) gives the exact decomposition bound at multiplicity three for $`r\ge3`$ and up to $`c\,r\log r`$ for each fixed $`0<c\lt1/2`$ and sufficiently large uniformity. The [source audit](docs/research-results/erdos-sauer-multiplicity/MULTIPLICITY-AUDIT.md) tracks earlier results including Yu’s linear range. The unrestricted conjecture stays open.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
