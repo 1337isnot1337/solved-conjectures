@@ -285,15 +285,16 @@ Substitute the appropriate lower or upper bounds to minimize the left side. This
 | Any member | $[1,3/2]$ | 0 | 31 | 305 |
 | Least member | $[3/4,1]$ | $b_0$ | 15 | 119 |
 | Least member | $[3/2,23/14]$ | $b_0$ | 2 | 6 |
+| Least member | $[23/14,79/42]$ | $b_0$ | 5 | 7 |
 
-The first line forces $a>1/2$ by taking multiples, also when $a=0$ by taking the first multiple at least one. Doubling excludes $1/2<a\le3/4$. The three lines therefore give $a>23/14$.
+The first line forces $a>1/2$ by taking multiples, also when $a=0$ by taking the first multiple at least one. Doubling excludes $1/2<a\le3/4$. Thus the four lines give $a>C/3=79/42$.
 
 ## 6. Two longer prefixes
 
-For $23/14\le a\le18/7$, use the least member as modulus. Set $\rho'=f(C)>1$, $w=f(C-a)$, $v=f(C-2a)$, $R=\rho'-w$ and $T=w-v$. Three full copies and one copy through $C-a$ are admissible as $4C-a\le X+a$. By Lemma 2,
+For $C/3\le a\le18/7$, use the least member as modulus. Set $\rho'=f(C)>1$, $w=f(C-a)$, $v=f(C-2a)$, $R=\rho'-w$ and $T=w-v$. Here $v=0$ since $C-2a\le a$. Three full copies and one copy through $C-a$ are admissible as $4C-a\le X+a$. By Lemma 2,
 
 ```math
-3R+T\le a,\qquad 2w>3-a+v .
+3R+T\le a,\qquad 2w>3-a .
 \tag{15}
 ```
 
@@ -305,7 +306,7 @@ Throughout this range the mass of the shorter prefix divided by its available le
 
 Both supports in any bounded order $d\nmid t$ therefore have size minus one at least $\lfloor19d/66\rfloor$. Since $5\lfloor19d/66\rfloor+2>d$ for $d\ge8$, (12) gives the following rows without a loss. The weights are those of [supplement S4](https://github.com/ChanTinPing/Erdos-361/blob/a38a1eef97dee85f04db2d99a90a4cf3857c71c7/paper/supplement.pdf#page=13).
 
-- Through $a=115/56$ use $R+4T\le a$ since $5C-4a\le X+a$. Together with (15) this gives $\rho'\le5(a+v)/11$. For $a\ge C/3$ we have $v=0$. Below $C/3$, (10) at $C-2a\le33/14$ gives $v\le 13/50$. Either way $a+v\le11/5$, a contradiction.
+- Through $a=115/56$ use $R+4T\le a$ since $5C-4a\le X+a$. Twice this row plus three times the first row of (15) gives $11\rho'\le5a<11$, a contradiction.
 - For $115/56\le a\le7/3$ we have $v=0$. Use $2R+3T\le a$ since $5C-3a\le X+a$. Twice this row plus (15) gives $7\rho'\le3a$, impossible.
 
 For $a\ge18/7$ the four full copies themselves fit. Thus $4R\le a$ with $R=f(C)-f(C-a)$, again by Lemma 2. Through $C/2$ the seven-term endpoint estimate on $[a,C-a]$ gives $w\le20/7-a$ since $C<40/7$. Thus $\rho'\le20/7-3a/4<1$. From $C/2$ to four, $w=0$ suffices. For $a\ge4$ apply the four-term endpoint estimate at center five to the whole positive part, giving $\rho'\le\max(5-a,C-5)\le1$.
