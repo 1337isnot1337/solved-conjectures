@@ -158,8 +158,45 @@ def check_rows():
     print("central margins", len(rows))
 
 
+def check_left():
+    """Outward bounds for 1/20 <= w <= 40. All lower bounds are positive."""
+    n = 4096
+    count = 0
+    for m, first, last, keep in ((200, 10, 800, False), (20, 80, 800, True)):
+        for k in range(first, last):
+            lo, hi = Q(k, m), Q(k + 1, m)
+            dl = root_hi(1 + 4 * lo) - Q(1, UNIT)
+            du = root_hi(1 + 4 * hi)
+            c = (1 - 1 / dl) * 2 * lo**2 + (1 + 4 * lo**2) * lo / du**3
+            b = 4 * hi**2
+            a = root_hi(1 + b)
+            g = (42 * hi + 25) / n
+            v = (1 - g) * c
+            individual = max(b, (1 + 2 * b) * 4 * hi / (1 + 4 * hi))
+            if v * n <= 32 or individual > Q(3, 1000) * n * v:
+                raise ArithmeticError((k, "variance"))
+            if a**2 >= n * v:
+                raise ArithmeticError((k, "shift"))
+            if keep:
+                t = g / lo + Q(23, 10000)
+                f = (root_hi(g * t) + t) / 2
+                u = (a + 1) ** 2 * f / 2 + a**2 / n
+                ratio = 1 + (Q(5, n) + g * b / (2 * c)) / (1 - g)
+            else:
+                u = (1 + 2 * b) * g * min(hi, Q(1, 2)) + (b + a**2) / n
+                ratio = 1 + Q(5, n) / (1 - g)
+            delta = root_hi(u / v) + Q(1, 1000)
+            height = 6 * a * root_hi(1 / (n * v))
+            cost = 226 * delta**2 + 400 * delta * height + 230 * height**2
+            if ratio**3 * cost**2 >= 110**2:
+                raise ArithmeticError((k, "cost"))
+            count += 1
+    print("left intervals", count)
+
+
 if __name__ == "__main__":
     check_integrals()
     central_quadrature()
     parity()
     check_rows()
+    check_left()
