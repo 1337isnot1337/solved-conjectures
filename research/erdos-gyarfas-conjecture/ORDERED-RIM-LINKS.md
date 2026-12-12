@@ -495,7 +495,10 @@ permutations of sizes five through eight. It checks 147,000 separated
 five-link placements with gapped coordinates and 129,024 two-group
 placements on a mixed pair of rims. The latter test uses a particular
 interlacing rim of length 24 and all merges of two lists of five
-contacts with successive coordinate gaps one or two. These are finite
+contacts with successive coordinate gaps one or two. The spare-rim
+test below checks the half-mark guarantee on 333,060 words of
+length nine to twelve with three types each appearing at least
+three times. These are finite
 local tests by the author. The asymptotic estimate and the deduction
 from the window hypotheses are written arguments.
 
@@ -507,8 +510,9 @@ layer example. The unresolved implication is to obtain a chain with
 enough simultaneous consecutive links or an alternative return of
 comparable strength. A separate route for distributed contacts is
 [the variable-link argument](MIXED-CYCLE-LINKS.md). The two criteria
-leave, for example, branching quotients with both concentrated and
-distributed contacts, mixed scales, and links sharing interior vertices.
+leave, for example, quotients where few rims have enough usable
+neighbors outside a short cluster, unequal scales, and links sharing
+interior vertices. The final section treats a branching case.
 They give no unconditional solution for minimum degree three.
 
 ### Comparison on 12 December 2026 UTC
@@ -560,3 +564,236 @@ matchings, two disjoint paths, permutations and power-of-two cycles.
   and [Wu and Peng on circumference](https://doi.org/10.5281/zenodo.25121782).
   OpenAlex rate limited the refresh. This bounded screen does not
   exclude unindexed work or establish priority.
+
+## Removing the prescribed order at high multiplicity
+
+This application of the same estimate allows branching. Take disjoint
+rims of lengths in $`[L,CL]`$ and a matching of direct edges between
+different rims. Fix $`\eta,\varepsilon\gt0`$. On the rims define two
+simple graphs. In $`J`$ join rims sharing at least $`\eta L`$ matching
+edges, and in $`K`$ join rims sharing at least three. Take $`L`$ large
+enough that $`J\subseteq K`$. Assume that on each rim at least
+a fraction $`1/2+\varepsilon`$ of the sites have matching edges to
+neighbors in $`J`$. Extra edges in the host are immaterial.
+
+If the host avoids dyadics, then the following hold with constants
+depending only on $`C,\eta,\varepsilon`$.
+
+1. Every induced path in $`K`$ has $`O(\log\log L)`$ vertices.
+   Thus every component of $`K`$ has diameter $`O(\log\log L)`$.
+   Every component of $`J`$ has at most $`(\log L)^{O(1)}`$ vertices.
+2. Even an arbitrary simple path in $`J`$ has at most
+   $`\exp(O((\log\log\log L)^2))`$ vertices.
+
+In particular, the same conclusions for the entire support graph
+hold if each site is matched and each nonempty bundle has at least
+$`\eta L`$ links. This statement needs no assumption on the girth
+of the support graph. Its density assumption concerns **large**
+bundles. It does not follow from merely matching every site.
+
+### An unused neighboring rim
+
+Consider any path in $`K`$, an internal rim $`R`$ and a neighbor
+$`T`$ of $`R`$ in $`J`$ outside the path. Let $`X,Y`$ be all contacts
+on $`R`$ towards its path predecessor and successor, respectively.
+Each set has at least three members. Mark the $`b\ge\eta L`$ sites
+linked to $`T`$. We can choose two contacts of each type and two
+disjoint through arcs, one containing at least $`b/2`$ marks.
+
+Retain any three $`X`$ and any three $`Y`$ for this choice. In
+their cyclic order we can find opposite sites of different types
+with one of each type strictly between on **each** side. Indeed,
+up to rotation, reversal and exchange of the two letters the
+possibilities are $`XXXYYY,XXYXYY,XYXYXY`$. Use positions two
+and five in every case. Each of the two complementary arcs
+between these sites can serve as the first path, with another
+through arc strictly inside its complement. Take the one with
+more marks. This proves the claim even for $`b`$ as small as five,
+which suffices to capture a triple.
+
+Take the three consecutive path rims centered at $`R`$ together with
+$`T`$ as one connected piece. As always, any two fixed links on
+each exterior cut permit a through choice in the two flanking rims.
+Keep these choices and the chosen contact pairs at $`R`$. Inside the
+marked arc we can replace the segment between any two marks by two
+links and either intervening arc of $`T`$. This only changes one of
+the two paths. The resulting menu $`A`$ of total costs is in
+$`[0,B]`$ and has at least $`b/2-1`$ distinct differences. Indeed,
+fix the first mark and vary the other. The signed differences of
+the two arc options on $`T`$ are distinct.
+
+For three marks $`i,j,k`$ in path order choose an arc on $`T`$
+between the partners of $`i,k`$ through the partner of $`j`$. Use its
+two parts for the two shorter tests. Relative to the original path,
+the gains satisfy
+
+```math
+                         g_{ij}+g_{jk}-g_{ik}=2.
+```
+
+This is the [three-rail identity used in eg16](https://github.com/1337isnot1337/solved-conjectures/blob/f411632b58859b7c2aba3f929b75f249e1c90120/research/erdos-gyarfas-conjecture/EG16-DYADIC-ENTROPY.md#three-ordered-rails).
+It needs no order on the partner sites because the spare rail is a
+cycle. Only one such detour is used per piece. Thus $`\gcd(A-A)`$
+is one or two. These pieces meet precisely the two menu estimates
+used above, with a possibly smaller fixed $`\delta`$. The connector
+for an end cap can still be taken on a flanking rim. With disjoint
+three-rim windows and distinct unused rims we may apply the local
+ordered bound with $`m`$ equal to their number.
+
+### Induced paths and arbitrary paths
+
+First take an induced path in $`K`$ with $`n`$ interior rims.
+Put $`\alpha=\varepsilon/(4C)`$. If at least $`\alpha n`$ interior
+rims have a neighbor in $`J`$ outside the path, ignore the first
+and last interior positions and choose one unused neighbor per
+remaining such position. Take a largest index class modulo three.
+The three-rim windows are disjoint. A single unused neighbor in
+$`K`$ can serve several windows, but serves at most $`C/\eta`$
+of the chosen centers by its degree in $`J`$. Keep one window
+per unused rim. This leaves linearly many and gives
+$`n=O(\log\log L)`$.
+
+Otherwise the exceptional positions have at most $`\varepsilon/4`$
+of the total interior sites. At every other position all its
+$`J`$ neighbors are path neighbors by inducedness. Thus at least
+$`1/2+\varepsilon/2`$ of the sites combined are covered along the
+path. Apply the chain theorem. The same argument works unchanged
+for any path in $`K`$ **without a chord belonging to $`J`$**.
+Shortest paths in each of $`K,J`$ have this property. The degree
+bound in $`J`$ then gives its component order bound by breadth-first
+search.
+
+Finally take any simple path on $`N`$ vertices in $`J`$. Choose an
+integer $`t=O(\log\log L)`$ larger than the bound just proved for
+paths without a $`J`$ chord. Split the path into disjoint successive
+blocks of size $`t`$ with at most one shorter remainder. In every
+full block shortcut one chord, discarding the strict interior of
+the replaced subpath. The first endpoint of each shortcut now has
+a distinct unused $`J`$ neighbor, namely the first discarded vertex.
+Discard up to four centers near the ends and keep every third
+remaining center. Their three-rim windows are disjoint in the
+shortened path, even if the discarded portions had very different
+lengths. We have $`m=\Omega(N/t)`$ usable windows if $`N/t`$ is
+large. The new number of path rims is at most $`N`$. Applying the
+local bound gives
+
+```math
+        \log(m/\log\log L)\le O((1+\log t)^2)
+```
+
+whenever the ratio on the left tends to infinity. A bounded ratio
+already suffices. This proves the assertion.
+
+The transfer concerns the prescribed disjoint matching edges. In
+particular it does not treat general quotient graphs with many
+single or double contacts. Compare [EvanDashRust's bounded sites](https://github.com/EvanDashRust/Conjecture-Killers/blob/c9b85ce2d9d78f017f85e53903e155e201aa5384/Research/Erdos64/work/astra63/bounded_sites.md)
+with a single link per pair and large quotient girth, and its
+[extension allowing sites of degree two](https://github.com/EvanDashRust/Conjecture-Killers/blob/c9b85ce2d9d78f017f85e53903e155e201aa5384/Research/Erdos64/work/astra63/two_link_sites.md).
+The latter still takes at most one link between two sites.
+A 12 December refresh on DataCite, Zenodo and Hexagon Math
+for matched cycles, three rails and rim quotients also returned
+[Uyar's diameter results](https://doi.org/10.5281/zenodo.24765073)
+on the original graph. Here the diameter is measured after contracting
+the specified rims and retaining just the specified multiplicities.
+
+### Uniform bound down to five links
+
+We can let the cutoff vary all the way to a constant, at the expense
+of a larger diameter. With the same assumptions on $`C,\varepsilon`$
+and $`L`$ sufficiently large depending only on them, define $`J`$
+using a cutoff $`a`$ between five and $`L`$ in place of $`\eta L`$.
+Then
+
+```math
+       \max(\mathrm{diam}(W): W\text{ a component of }J
+           \text{ or }K)
+       =O_{C,\varepsilon}(\log\log L+L/a).
+```
+
+The same diameter conclusion holds without the coverage assumption
+if every rim has at least **three neighbors** in $`J`$. In particular,
+the scale $`a\asymp L/\log\log L`$ here costs no extra factor over
+the original bound. It is the scale at which the
+[variable-link criterion](MIXED-CYCLE-LINKS.md) begins to apply
+to the remaining low multiplicities with sufficient coverage.
+The two coverage requirements need not give a dichotomy.
+
+Take a shortest path in either graph. If an outside $`J`$ neighbor
+is shared at two positions, they are at distance at most two.
+Thus thinning the eligible centers modulo three by itself suffices.
+If there are fewer than $`\alpha n`$ centers, use the chain argument
+as before. This case is impossible under the three-neighbor alternative.
+Otherwise there are linearly many disjoint spare-rim windows with
+**distinct** spare rims, with a constant independent of $`a`$.
+Write $`\tau=a/L`$. We claim that the additive argument on these
+windows works with
+
+```math
+                k=O_C(\log\log B+1/\tau),
+                \qquad \rho=\rho(C)\gt0.
+```
+
+This suffices because after rescaling, the ratio $`U/r`$ is then
+bounded only in terms of $`C,\varepsilon`$. If there are too few
+anchors to use the count, $`n=O_{C,\varepsilon}(k)`$ already.
+
+To prove the claim use $`D=A-A`$ directly. The captured triple
+on $`T`$ includes two partners separated by an arc of length
+at most one third of that rim. Switching between its two arcs
+changes the total by at least $`L/3`$. Hence
+$`h_0=\max D\ge L/3`$ and $`|D|\ge a/2-1\gg_C\tau B`$.
+The sumset injection applied to $`D`$ gives
+$`|S+A|^2\ge |S||D|`$. After $`j=\lceil\log_2\log B\rceil`$
+windows we can start the boundary argument in $`I`$ with
+$`\gg_C\tau B/(j+1)`$ totals.
+
+Here is the needed quantitative boundary estimate. Let $`s=|S|`$
+and $`F`$ be the maximum boundary over shifts in $`D`$ on $`I`$.
+For $`s\le L/48`$ we have
+
+```math
+                     F\gg_C \min(s,\tau B).
+```
+
+Indeed, if at least half the points of $`S`$ lie outside
+$`[2B,14B)`$, one end strip contains at least a quarter of them.
+Translate that strip successively by $`h_0`$ toward the interior
+until it lies entirely in $`[2B,14B)`$. This costs $`O_C(1)`$
+shifts. Thus either $`F\gg_C s`$ already or there are $`\gg_C s`$
+points of $`S`$ in $`[2B,14B)`$.
+
+In the subgroup generated by $`D`$ modulo $`h_0`$, there are at
+least $`h_0/2\ge 4s`$ residues. A ball of radius
+$`O_C(1+s/(\tau B))`$ contains at least $`2s`$ residues. If it
+is not the whole subgroup, use disjoint closed neighborhoods at
+every third vertex of a shortest path from zero to its boundary
+excluding the last vertex. Each has $`\gg_C\tau B`$ elements,
+as $`D`$ loses at most a factor of three on reduction. Lift
+$`2s`$ such residues to distinct integers in $`[0,h_0)`$, paying
+at most the same order of additional shifts $`\pm h_0`$. Every
+point of $`S`$ in the middle strip leaves $`S`$ under at least
+half these translations. One translation therefore moves
+$`\gg_C s`$ such points out. Reorder its summands as in the
+boundary argument to keep intermediate points in $`I`$.
+Telescoping now gives
+$`s\ll_C(1+s/(\tau B))F`$, as asserted.
+
+By choosing a sign, in $`O_C(1+\log(j+1)+1/\tau)`$ windows
+we thus reach $`s\ge L/48`$. Growth is geometric up to a constant
+times $`\tau B`$ and then additive in increments of order
+$`\tau B`$. Above this threshold use the original telescoping
+argument. The Cayley diameter is $`O_C(1/\tau)`$ by the same
+neighborhood count. Correcting the lifts and moving the end strips
+costs at most that many shifts since $`h_0\ge L/3`$. Thus the
+sum of parity minority sizes is $`O_C(F/\tau)`$, also separately
+by parity for even shifts. The same sign choices reach a class
+with at most $`B/2`$ holes in another $`O_C(1/\tau)`$ windows,
+since all required ratios are now bounded in terms of $`C`$.
+
+As before take two disjoint groups to get the initial even-step
+progression. For extension take one pair of options at distance
+at least $`L/3`$ per further window. Use the even differences
+singly and the odd differences in pairs, discarding at most one.
+All these increments are at most $`2B`$, so leave no gap.
+Allowing at least half the windows for extension yields the
+claimed $`\rho`$ independent of $`a`$.

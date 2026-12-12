@@ -147,8 +147,33 @@ def mixed():
     return total, failed
 
 
+def spare_rim():
+    # Extra unmarked sites can be suppressed for the count. A through arc
+    # from X to Y is usable if one further X and Y remain outside it.
+    total = 0
+    for n in range(9, 13):
+        for left_size in range(3, n - 5):
+            for left in combinations(range(n), left_size):
+                rest = [i for i in range(n) if i not in left]
+                for right_size in range(3, n - left_size - 2):
+                    for right in combinations(rest, right_size):
+                        total += 1
+                        marked = set(rest) - set(right)
+
+                        def enough(a, b):
+                            inside = {i % n for i in range(a + 1, a + (b - a) % n)}
+                            outside = set(range(n)) - inside - {a, b}
+                            return (2 * len(inside & marked) >= len(marked)
+                                    and outside.intersection(left)
+                                    and outside.intersection(right))
+
+                        assert any(enough(a, b) or enough(b, a) for a in left for b in right)
+    return total
+
+
 if __name__ == "__main__":
     print("interlacing words and possible obstructions", interlacing())
     print("valid quartets and permutation counts", matchings())
     print("separated supports and obstructions", separated())
     print("mixed supports and obstructions", mixed())
+    print("spare rim words", spare_rim())
