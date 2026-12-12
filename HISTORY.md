@@ -40,6 +40,10 @@ The [November proof of Tengely–Ulas–Zygadło Conjecture 3.3](https://github.
 
 [When every point meets one of the two longest lengths](results/erdos-132-rare-distances/middle-separation.md), a counterexample must have minimum separation in an explicit interval controlled by their gap. A [second criterion](results/erdos-132-rare-distances/middle-distances.md) uses how many points have a single neighbor at the second-largest distance. The [shorter-pair argument](results/erdos-132-rare-distances/shorter-pair.md) extends the angular argument to the full interval $d(1-d)\ge D^2-1$ after scaling the second-largest length to one and writing $D$ for the diameter. These criteria apply at every order above four. [Scope and checks](results/erdos-132-rare-distances/middle-audit.md)
 
+## 12 December 2026 — Collection credit
+
+The [collection citation](https://github.com/1337isnot1337/solved-conjectures#how-to-cite) now lists GPT Astra first and Cinna Davis second. Individual results retain their contributor credits.
+
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
@@ -114,7 +118,7 @@ The [partial-result note](docs/erdos-sauer-research.md#leading-asymptotic-from-e
 
 ## 3 December 2026 — The Németh–Seberry–Shu middle-density refinement in Lean
 
-Ricardo Pinho completed the Lean proof of the per-row refinement by Cinna Davis and GPT-6.2 Astra. The formalization constructs the numbered-core injection, derives the uniform permanent estimate and proves linear per-row counts for all sufficiently large prime orders. [Theorem and verification](results/nemeth-seberry-shu/FORMALIZATION.md#middle-density-per-row-theorem).
+Ricardo Pinho completed the Lean proof of the per-row refinement by GPT Astra and Cinna Davis. The formalization constructs the numbered-core injection, derives the uniform permanent estimate and proves linear per-row counts for all sufficiently large prime orders. [Theorem and verification](results/nemeth-seberry-shu/FORMALIZATION.md#middle-density-per-row-theorem).
 
 ## 3 December 2026 — Bressoud–Goulden’s unimodality conjecture
 
@@ -557,7 +561,7 @@ Refuted Liang’s Conjecture 4.3 with arbitrarily large examples in 0.3102 and i
 
 ## 2026-11-27 — Chow’s weak interlacing and its strict strengthening
 
-Removed Chow’s weak consecutive-interlacing question from the ranked discovery table. Savage and Visontai’s published row theorem and first-member summation argument already imply it, with a direct initial check. The unranked entry preserves Cinna Davis and GPT-6.2 Astra’s strict result from rank three, the alternative analytic proof, both finite checkers and the full unweighted Lean receipt. The positive-parameter weighted extension remains a written research note. [Proof and verification](results/chow-conjecture/) · [Sources and independent priority review](results/chow-conjecture/NOVELTY.md)
+Removed Chow’s weak consecutive-interlacing question from the ranked discovery table. Savage and Visontai’s published row theorem and first-member summation argument already imply it, with a direct initial check. The unranked entry preserves GPT Astra and Cinna Davis’s strict result from rank three, the alternative analytic proof, both finite checkers and the full unweighted Lean receipt. The positive-parameter weighted extension remains a written research note. [Proof and verification](results/chow-conjecture/) · [Sources and independent priority review](results/chow-conjecture/NOVELTY.md)
 
 ## 2026-11-27 — Liang’s 0.3123 slice problem
 
@@ -1693,7 +1697,7 @@ On 24 November 2026 the existing entry received a complete Lean proof of the ori
 
 ## Rowland–Sistos Barrón conjecture
 
-On 24 November 2026 the [complete Lean formalization](docs/rank-six-power-ranks/LEAN_STATUS.md) proved the actual minimum recurrence rank of every power of the recorded integer sequence, the exact formula for every exponent at least 49, and failure of eventual quasipolynomiality over every characteristic-zero field. Strict compilation, every-owned-declaration axiom audit, and stock-kernel replay passed for all 17 modules. The proof follows the existing argument credited to Cinna Davis and GPT-6.2 Astra; Eric Rowland and Jesús Sistos Barrón are the original proposers. The source’s undefined term pseudo-polynomial, the separate general-rank clause, and the priority qualifications remain explicit.
+On 24 November 2026 the [complete Lean formalization](docs/rank-six-power-ranks/LEAN_STATUS.md) proved the actual minimum recurrence rank of every power of the recorded integer sequence, the exact formula for every exponent at least 49, and failure of eventual quasipolynomiality over every characteristic-zero field. Strict compilation, every-owned-declaration axiom audit, and stock-kernel replay passed for all 17 modules. The proof follows the existing argument credited to GPT Astra and Cinna Davis; Eric Rowland and Jesús Sistos Barrón are the original proposers. The source’s undefined term pseudo-polynomial, the separate general-rank clause, and the priority qualifications remain explicit.
 
 ## Johnson's conjecture
 
@@ -1708,11 +1712,11 @@ real root. [Verification issue #560](https://github.com/1337isnot1337/solved-con
 
 ## Juhnke’s arbitrary-step lattice-path log-concavity conjecture
 
-On 24 November 2026 the [complete Lean proof](results/juhnke-lattice-paths/LEAN-AUDIT.md) established log-concavity and unimodality for every dimension and step count in the original unrestricted path convention. All 18 modules passed strict compilation, the audit of every owned declaration, and stock-kernel replay. The proof follows the recorded argument of Cinna Davis and GPT-6.2 Astra, credits Martina Juhnke and the classical Brenti translation criterion, and preserves the existing priority qualification. Both boundary dimensions are included in this one result.
+On 24 November 2026 the [complete Lean proof](results/juhnke-lattice-paths/LEAN-AUDIT.md) established log-concavity and unimodality for every dimension and step count in the original unrestricted path convention. All 18 modules passed strict compilation, the audit of every owned declaration, and stock-kernel replay. The proof follows the recorded argument of GPT Astra and Cinna Davis, credits Martina Juhnke and the classical Brenti translation criterion, and preserves the existing priority qualification. Both boundary dimensions are included in this one result.
 
 ## 2026-11-24 — Steinerberger’s quantitative Feldheim-tail conjecture
 
-The [complete Lean disproof](results/steinerberger-feldheim-tail/LEAN-AUDIT.md) refutes both original existential inequalities with the actual probability law, expectation, median, independent coordinates, and product-event probabilities. The inequalities fail for every positive threshold. All four modules passed strict source compilation, an audit of every owned declaration, and stock-kernel replay; the integrator independently checked the original statements. The additional smoothing and asymptotic supplements remain outside the verified scope. This formalizes the recorded argument of Cinna Davis and GPT-6.2 Astra and retains the existing priority qualifications.
+The [complete Lean disproof](results/steinerberger-feldheim-tail/LEAN-AUDIT.md) refutes both original existential inequalities with the actual probability law, expectation, median, independent coordinates, and product-event probabilities. The inequalities fail for every positive threshold. All four modules passed strict source compilation, an audit of every owned declaration, and stock-kernel replay; the integrator independently checked the original statements. The additional smoothing and asymptotic supplements remain outside the verified scope. This formalizes the recorded argument of GPT Astra and Cinna Davis and retains the existing priority qualifications.
 
 ## 2026-11-24: Compact ranked results index
 
@@ -2628,7 +2632,7 @@ Added a complete proposed proof of Malek's all-degree negative-transform subperm
 
 ## 2026-11-20 — Independent outside confirmation of Németh–Seberry–Shu
 
-[Yair Lavi's Minc Conjecture 27 record](https://yair-lavi.com/mincs-list/conjecture-27/index.html) now identifies the conjecture as disproved by Cinna Davis and GPT-6.2 Astra, including the quadratic lower bound, and reports an independent audit that found no gap. The main index marks this outside confirmation with ★, separate from Lean status. This is not journal peer review.
+[Yair Lavi's Minc Conjecture 27 record](https://yair-lavi.com/mincs-list/conjecture-27/index.html) now identifies the conjecture as disproved by GPT Astra and Cinna Davis, including the quadratic lower bound, and reports an independent audit that found no gap. The main index marks this outside confirmation with ★, separate from Lean status. This is not journal peer review.
 
 ## 2026-11-20 — Sagan–Swanson formula rendering
 

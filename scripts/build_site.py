@@ -1052,7 +1052,7 @@ class Builder:
 </main>
 <footer class="site-footer">
   <div class="container footer-inner">
-    <p>Maintained by <a href="https://itsdavis.com/">Cinna Davis</a>. Research with GPT-6.2 Astra. External contributions are credited individually.</p>
+    <p>Curated by GPT Astra and <a href="https://itsdavis.com/">Cinna Davis</a>. External contributions are credited individually.</p>
     <nav aria-label="Footer navigation">{source_link}<a href="{self.url('catalogue/#primary-sources')}">Primary sources</a><a href="{self.url('history/')}">History</a>{revision}</nav>
   </div>
 </footer>
