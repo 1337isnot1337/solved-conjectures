@@ -341,6 +341,14 @@ jobs:
         run: python3 results/pantone-bona-second-smallest-terminal/verify.py
       - name: Check Pantone–Bóna rank-marker gap counts
         run: python3 results/pantone-bona-second-largest-terminal/verify.py
+      - name: Check Dukes’s step-two inversion determinants
+        working-directory: results/dukes-involution-inversions
+        run: |
+          out=$(mktemp -d)
+          g++ -std=c++20 -O3 -Wall -Wextra -Wpedantic check_determinants.cpp -o "$out/det"
+          "$out/det"
+          python3 check_inversion_bounds.py
+          python3 check_inversions.py
       - name: Check Pantone–Bóna canonical front and tail counts
         run: python3 results/pantone-bona-asymptotic/verify.py
       - name: Check FCC/BCC hole distances and finite Gaussian samples
