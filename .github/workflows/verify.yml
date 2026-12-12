@@ -255,10 +255,11 @@ jobs:
           python3 results/byrne-tait-odd-sidon/verify.py
           python3 results/blitvic-kammoun-steingrimsson-packing-cutoff/check.py
           python3 results/erdos-85-four-cycle-threshold/check_affine_paths.py
-      - name: Check unit-fraction maxima, prime decompositions and tree sums
+      - name: Check unit-fraction maxima, tree sums and three-summand estimates
         run: |
           python3 results/erdos-301-density/check_density.py
           python3 results/erdos-301-density/check_trees.py
+          python3 results/erdos-301-density/ordinary/check_marginals.py
       - name: Check the digit-change and 3-smooth expansion calculations
         run: python3 -I -O -B results/erdos-1146-expansion/check.py
       - name: Check the minimum-overlap window and prefix estimates

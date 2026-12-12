@@ -27,8 +27,16 @@ The proof arranges compatible splits on a tree. Each internal vertex carries a t
 
 [Tree argument and density theorem](tree-removal.md) · [Scope and verification](tree-audit.md) · [Exact finite checks](check_trees.py)
 
+## How large can the upper limit be?
+
+A [three-summand argument](ordinary/proof.md) gives $`C\le179/240`$, about $0.745833$. Forbidding only sums of three distinct reciprocals already gives an upper coefficient of $3/4$. The improvement uses just the dilates of $`1/6=1/10+1/15`$.
+
+The proof constructs distinct-denominator identities for which the individual denominators sample short intervals with controlled concentration. In particular, for every fixed prime cutoff there are linearly many disjoint identities with large primes marking all six possible pairs. This rules out uniform deletion for unrestricted crossings. It does not show that these identities occur in an optimal set for the restricted problem.
+
+[Second moment](ordinary/second-moment.md) · [Sources and checks](ordinary/README.md) · [Finite checks](ordinary/check_marginals.py)
+
 ## Scope
 
-This is a partial theorem on the estimate requested by [Erdős and Graham, p. 37](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf#page=33), listed as [Erdős problem 301](https://www.erdosproblems.com/301). The exact numerical value and convergence at every sufficiently large scale remain open here. Previous work includes a claim beating one half and several numerical upper bounds. This theorem is independent of those estimates.
+These are partial theorems on the estimate requested by [Erdős and Graham, p. 37](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf#page=33), listed as [Erdős problem 301](https://www.erdosproblems.com/301). The exact numerical value and convergence at every sufficiently large scale remain open here. Previous work includes a claim beating one half and several numerical upper bounds. The proofs here are independent of those estimates.
 
 **Lean status:** None. Written proof with self-checks. No independent review or external refereeing is claimed.
