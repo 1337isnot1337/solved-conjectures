@@ -113,7 +113,7 @@ python3 -I -O -B results/three-space-chromatic/verify.py
 python3 -I -O -B results/three-space-chromatic/check_closures.py
 ```
 
-The first checks both rational reflections and the transitions at the smaller radius, the second the slice profiles and sign counts at unit radius, and the third the finite cases for persistence in a unit cube. The analytic proofs do not depend on the programs. See the [four-space audit](../results/three-space-chromatic/four-sources.md), the [unit-sphere audit](../results/three-space-chromatic/sources.md) and the [six-closure argument](../results/three-space-chromatic/closures.md).
+The first checks both rational reflections and the transitions at the smaller radius, the second the slice profiles and sign counts at unit radius, and the third the finite cases for persistence in a unit cube and the sign changes on the shell. The analytic proofs do not depend on the programs. See the [four-space audit](../results/three-space-chromatic/four-sources.md), the [unit-sphere audit](../results/three-space-chromatic/sources.md) and the [seven-support argument](../results/three-space-chromatic/seven.md).
 
 ## Heinig’s Andrásfai bipartification conjecture
 

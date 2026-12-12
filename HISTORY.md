@@ -2,7 +2,7 @@
 
 ## 12 December 2026 — Unit-distance colourings in three and four dimensions
 
-The [lower bound of thirteen in four-space](results/three-space-chromatic/four-space.md) uses a reflection identity at radius √3/2. A [second proof at unit radius](results/three-space-chromatic/sphere.md) uses two poles and an angular count. Both two-spheres need six measurable colours. The [spatial application](results/three-space-chromatic/closures.md) forces six colour supports in every closed unit cube of a hypothetical measurable nine-colour partition in three-space. These are partial results with written proofs and finite checks, without independent review or Lean verification.
+The [lower bound of thirteen in four-space](results/three-space-chromatic/four-space.md) uses a reflection identity at radius √3/2. A [second proof at unit radius](results/three-space-chromatic/sphere.md) uses two poles and an angular count. Both two-spheres need six measurable colours. The [spatial application](results/three-space-chromatic/seven.md) forces seven colour supports in every closed unit cube of a hypothetical measurable nine-colour partition in three-space. These are partial results with written proofs and finite checks, without independent review or Lean verification.
 
 ## 11 December 2026 — Exact forbidden subset sums
 
