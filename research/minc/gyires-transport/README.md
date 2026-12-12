@@ -1,5 +1,7 @@
 # A determinant estimate for permanents at bounded Frobenius norm
 
+**Extension.** The [moment theorem](small-entries.md) removes the Frobenius bound from the small-entry consequence below and also permits isolated large entries. The determinant comparison (1) on this page still assumes bounded Frobenius norm.
+
 **12 December 2026. Partial result for [Gyires's conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/56).** All matrices $A$ below are real, nonnegative and doubly stochastic of order $n$. Fix $R\ge1$ and suppose $`\sum_{ij} A_{ij}^2\le R`$. Define
 
 ```math

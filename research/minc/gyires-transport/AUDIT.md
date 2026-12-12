@@ -41,3 +41,21 @@ python3 research/minc/real-radius/verify_dense_spectral.py
 ```
 
 The [first script](check.py) uses the [existing exact routines](../real-radius/verify_dense_spectral.py). It checks 32 rational partition examples, including ten with absent labels, and 432 factorial-normalized repeated-matrix moments. The second checks 40 weighted tree identities, 36 occupation identities, one full Gaussian contraction and 25 contingency counts. Both passed on the homelab. These checks illustrate finite identities used in the proof. They cannot verify the uniform constants or the limiting argument.
+
+## Extension to a uniform small-entry theorem
+
+The [second theorem](small-entries.md) removes the sum-of-squares restriction on the small-entry assertion and allows large entries with sufficiently small share of the sum of squares. In particular it handles a fixed degree beyond an unspecified absolute threshold in all orders. It assumes a small ratio of the sum of cubes to the sum of squares. This is a new partial result for the same question.
+
+The [earlier diffuse estimate](../real-radius/diffuse_log_upper.md) treats growing Frobenius norm for the Gram comparison under a spectral condition, for example second singular value at most 0.95. The [overlap argument](../gyires-operator/overlap/README.md) treats some regular graphs of unbounded degree, with an additional restriction on codegrees. Neither condition is needed here. The older proof of a multicolumn estimate in [the zero-diagonal notes](../nov20-independent/inequalities/explicit_eventual_zero_diagonal.md#3-a-multicolumn-permanent-bound) is used as a lemma. The zero-diagonal minimum itself was [resolved separately](https://doi.org/10.5281/zenodo.24656924) and is not a discovery target.
+
+We searched further for small-entry, spectral-gap and large-degree forms of Gyires, Gram permanents, covariance determinant bounds on counts, integer means of Poisson multinomial distributions and stable polynomial coefficient bounds. The additional searches included arXiv and indexed papers, DataCite, Hexagon and Palomar. We found no earlier result covering the new theorem. The [Lax representation](https://arxiv.org/abs/math/0304104) and the use of separate ternary representations in [the project stability proof](../finite-chord/stability.md) are inputs to the coefficient estimate. The scalar estimates are related to [Boistard, Lopuhaä and Ruiz-Gazen](https://arxiv.org/abs/1207.5654). The proof supplies the required uniform bounds directly, including small variances. The partition argument uses the elementary objective of squared-distance clustering with a cost per center. No algorithmic guarantee for finding an optimal partition is required.
+
+In addition to the two scripts above, run
+
+```sh
+python3 research/minc/gyires-transport/check_counts.py
+```
+
+[The script](check_counts.py) passed on homelab for 16 determinant pencils, including noncommuting matrices and repeated eigenvalues, and 15 tests of the compression and Gaussian identities, including singular Gram matrices. Checks include both finite-difference identities for the inclusion probabilities, the entire conditional polynomial, its first two count moments, the Schur determinant and regularized covariance formulas. The asymptotic estimates are proved analytically.
+
+Self-checks addressed compatibility of distinct ternary representations, the order of the entropy supremum and capacity infimum, the small-class removal argument, and summing over sets of revealed Gaussian coordinates without assuming independence after adaptive selection. The large covariance eigenvalue estimate separates the largest one before summing thresholds. There has been no independent mathematical review or Lean verification.
