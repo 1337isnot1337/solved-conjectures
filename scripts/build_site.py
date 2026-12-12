@@ -213,6 +213,7 @@ STATUS_LABEL_SLUGS = {
     "Hartke–Stolee–West–Yancey matching-excess conjecture": "hartke-stolee-west-yancey-matching-excess",
     "Chappelon–Ramírez Alfonsín–Stamate’s leaf-type conjecture": "chappelon-ramirez-stamate-leaf-type",
     "Feldheim–Feldheim’s weighted tail conjecture": "feldheim-weighted-tail",
+    "Hegarty’s conjecture on essential subsets in integer bases": "hegarty-essential-subsets",
     "Hajdu–Sárközy’s shifted-power perturbation conjecture": "hajdu-sarkozy-shifted-power-perturbations",
     "Hajdu–Sárközy’s shifted-product total primitivity conjecture": "hajdu-sarkozy-shifted-products",
     "Akbari–Ghandehari–Hadian–Mohammadian’s commuting-graph conjecture": "akbari-ghandehari-hadian-mohammadian-commuting-graphs",

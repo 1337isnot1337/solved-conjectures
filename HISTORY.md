@@ -4,6 +4,10 @@
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
 
+## 12 December 2026 — Hegarty's essential-subset asymptotic
+
+The [proof of Hegarty's Conjecture 1.3](results/hegarty-essential-subsets/) gives the sharp count of essential sets of any fixed size $`k\ge2`$ as the order of an integer basis grows. [Counting the terms in overlapping sets](results/hegarty-essential-subsets/proof.md) and [approximating the optimal simplex covering](results/hegarty-essential-subsets/diameter.md) give a power saving relative to the inverse prime sum. The [monoid extension](results/hegarty-essential-subsets/monoids.md) distinguishes free rank from the number of minimal infinite faces. The [uniform estimate](results/hegarty-essential-subsets/universal.md) removes a logarithmic factor at fixed order and shows sharp growth in binary groups in both regimes.
+
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
