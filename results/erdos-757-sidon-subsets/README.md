@@ -17,7 +17,7 @@ The [degree-three estimate](FORTY-TWO.md) yields $23N/42$ if no point is in more
 - [Verification record](REVIEW.md) and [finite checks](check_thirty_three.py)
 - [Research discussion and parallel approaches](https://github.com/1337isnot1337/solved-conjectures/issues/1345)
 
-The proofs use finite case checks. There has been author checking only, with no independent review or Lean verification.
+The proofs use finite case checks. They have had author checks only, with no independent review and no Lean formalization.
 
 <details>
 <summary>Citation</summary>
