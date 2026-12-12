@@ -8,13 +8,17 @@
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
 
-## 11 December 2026 — Bonfioli’s double-angle tiling conjecture
+## 11 December 2026 — Binary digit changes and expansion by 3-smooth numbers
 
-[The construction](results/erdos-634-double-angle/) disproves the proposed exclusion for isosceles targets in one family of Erdős 634. For instance, 5,577 congruent triangles of sides 16, 28 and 33 tile the target at scale 13, below the proposed cutoff of 14. No priority for numerical tile counts is claimed.
+Proves an elementary lower bound of order $`m^{\log_2 3}`$ and an ineffective bound of order $`m^{2-\epsilon}`$ for every fixed $\epsilon\gt0$ for the total number of binary digit changes among the first $m$ powers of three. Both bounds hold uniformly after multiplication by an odd positive integer. The density-one theorem also gives $`n^{1-o(1)}`$ changes in the digits of $c^n$ in base $b$ for multiplicatively independent $b,c\ge2$, outside a set of exponents of natural density zero. The resulting gain in prefix density still tends to zero. [Partial result on Erdős #1146](results/erdos-1146-expansion/) · [Sources and checks](results/erdos-1146-expansion/AUDIT.md)
 
 ## 11 December 2026 — Duke–Erdős–Rödl’s strong six-cycle problem
 
 The [matrix construction](results/erdos-584-strong-c6/) separates strong and ordinary six-cycle connectivity by a power of the graph order for each fixed exponent between zero and one half. This answers the small-exponent question in §3 of [Duke, Erdős and Rödl (1984)](https://users.renyi.hu/~p_erdos/1984-09.pdf). The written proof has author checks only, with no independent review or Lean formalization. The optimal strong exponent remains open.
+
+## 11 December 2026 — Bonfioli’s double-angle tiling conjecture
+
+[The construction](results/erdos-634-double-angle/) disproves the proposed exclusion for isosceles targets in one family of Erdős 634. For instance, 5,577 congruent triangles of sides 16, 28 and 33 tile the target at scale 13, below the proposed cutoff of 14. No priority for numerical tile counts is claimed.
 
 ## 11 December 2026 — Erdős–Graham’s integer cutoffs for forbidden subset sums
 
