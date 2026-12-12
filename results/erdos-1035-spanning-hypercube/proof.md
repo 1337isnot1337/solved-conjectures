@@ -185,7 +185,7 @@ For every $`a`$, $`\mathbb E T_u(a)\le1/N`$ by the posterior identity at the fix
 They are nonnegative and $`\sum_a\Delta_a\le2Nd^{-40}`$, by the probability bound for (5). For $`p_u`$ nonzero define $`\widehat p_u`$ by normalizing
 
 ```math
-p_u(a)+\frac{d^{0.0001}}{N}\Delta_a\,{\bf1}_{a\in S_{u,h(u)}}.
+p_u(a)+\frac{d^{0.0001}}{N}\Delta_a\,\mathbf{1}_{a\in S_{u,h(u)}}.
 \tag{8}
 ```
 
@@ -395,7 +395,7 @@ To choose $`\mu`$ we will need a much smaller average loss than the uniform one 
 First estimate the information entering a single odd row at a fixed level. For $`j=0,1`$,
 
 ```math
-\mathbb E\big[{\bf1}_{|\mathcal C_{uj}|\le Cq_j} D(p_{uj}\Vert U_A)\big]
+\mathbb E\big[\mathbf{1}_{|\mathcal C_{uj}|\le Cq_j} D(p_{uj}\Vert U_A)\big]
 \le C q_j\,10^{-180}.
 \tag{24}
 ```
@@ -405,7 +405,7 @@ Fix the activations passing the count test. Condition on the tuples other than t
 On $`E_0`$, each odd neighbor has height zero or one. On the height-$`j`$ event the law (8) is a mixture of $`p_{uj}`$ and another probability with mixing weight at most $`2d^{-39}`$ on the latter. The relative entropy of any probability against $`U_A`$ is at most $`\log N`$. By nonnegativity, convexity and (24),
 
 ```math
-\mathbb E\big[{\bf1}_{E_0}D(\widehat p_u\Vert U_A)\big]
+\mathbb E\big[\mathbf{1}_{E_0}D(\widehat p_u\Vert U_A)\big]
 \le 3Cq_0\,10^{-180}+2d^{-39}\log N.
 \tag{25}
 ```
@@ -423,7 +423,7 @@ q\log(1/\xi_{g(v)})+\sum_{u\sim v}\log(N\widehat p_u(y_u)).
 Upon integration the first term costs at most $`q\,10^{-180}`$, and the second is bounded by summing (25), since $`E_0`$ is determined before the observations. Take the marginal on $`\alpha,y,\mathbf Z`$ and split the relative entropy into that of $`\alpha,y`$ and the integrated conditional entropy cost for the list. The first part is at least $`-1`$, since a subprobability of mass $`s`$ against a probability has relative entropy at least $`s\log s`$. As in (18)–(20), average the coordinate marginals and use convexity. We get
 
 ```math
-\mathbb E_{\widehat p}[{\bf1}_{E_0}D(z_v\Vert\nu)]
+\mathbb E_{\widehat p}[\mathbf{1}_{E_0}D(z_v\Vert\nu)]
 \le \frac{1+q\,10^{-180}
   +d(3Cq\,10^{-180}+2d^{-39}\log N)}{q}.
 ```
