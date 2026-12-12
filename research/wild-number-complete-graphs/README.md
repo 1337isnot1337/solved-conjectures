@@ -48,3 +48,7 @@ Each partition into four triples occurs once per pairing of its four parts, givi
 I cross-checked these five totals for each input by enumerating the 15,400 partitions of the complement of each eligible anchor on homelab. These are tests on known examples. No independent review or formal verification is claimed.
 
 **Why an anchor-by-anchor proof cannot work as stated.** In the last input the anchor consisting of points 2, 6 and 12 has counts 3282, 2152, 490, 50 and 1. Its contribution is $-3422$ despite the positive global sum. One needs a joint inequality or further information about which graphs occur.
+
+## Further work
+
+[Counting surviving subdivisions of nine points](surviving-subdivisions.md) turns a positive margin in the two-frame test into an explicit fraction of winning partitions. The numerical sweep at order 51 is a separate calculation in progress.
