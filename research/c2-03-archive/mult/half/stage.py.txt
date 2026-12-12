@@ -1,0 +1,25 @@
+from pathlib import Path
+import os
+p=Path(os.environ["f"])
+b=Path(__file__).parent
+for n in b.glob("half*.md"):
+    (p/n.name).write_text(n.read_text())
+def edit(n,x,y):
+    f=p/n
+    s=f.read_text()
+    assert s.count(x)==1,(n,x)
+    f.write_text(s.replace(x,y))
+for n in ["README.md","sources.md"]:
+    edit(n,r"$`12k\ge11(r-2)`$",r"$`2k\ge r+9`$ or $`12k\ge11(r-2)`$")
+    edit(n,r"$`3\le k\lt11(r-2)/12`$",r"$`3\le k\lt\min\{(r+9)/2,11(r-2)/12\}`$")
+edit("README.md","## The critical edge count when k is at least r",r"""The [half-range proof](half.md) gives the same formula whenever $`2k\ge q+10`$ and $`k\le q`$. The new cases start at q equal to 16. Below 16 the inequality on k already implies $`12k\ge11(q-1)`$ by integrality. A [cost per position](half-small.md) permits avoiding every small obstruction simultaneously. With a suitable row, the [smallest remaining obstruction](half-large.md) excludes every larger one. The [case of equality at one column](half-links.md) uses the same idea in links.
+
+## The critical edge count when k is at least r""")
+with (p/"sources.md").open("a") as out:
+    out.write(r"""
+## From a growing gap to half the uniformity plus a constant
+
+The [half-range argument](half.md) uses the earlier source checks, including the primary statement in Theorem 5 and the [sunflower theorem](https://arxiv.org/pdf/2110.11319#page=2). In a projection on b positions the kernel is the integer part of $`(b-1)/2`$. Its size plus one is $`\lceil b/2\rceil`$, giving the denominator in (2). The [one-centre estimate](https://github.com/1337isnot1337/solved-conjectures/blob/bb4cecb301b4f2c2ea5a06fb36045612f568ad19/research/unavoidable-hypergraphs/sparse.md) suffices in this range of k even at uniformity 17.
+
+In the exceptional pair case it matters that a pair of columns avoiding the heaviest singleton in A still avoids it after adding the A row. If the two columns use that singleton, their pair in J must differ from its maximizing pair. For large marked sets the estimate compares the full maximum with the maximum after omitting the row. It applies to every larger column set, in every order. The last average distinguishes whether the first column is excluded from the choices, included in every choice or unrestricted. This is a written proof with author checks only. No independent mathematical review or Lean verification.
+""")

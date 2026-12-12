@@ -1,0 +1,29 @@
+from pathlib import Path
+import os,subprocess as sp,sys
+sys.path.insert(0,os.getcwd())
+from scripts.check_readme_verification import parse_results
+D=Path(os.environ['D'])/'mult/band'
+d='results/ulam-multiple-decompositions'
+p=Path(d)
+c=(D/'head').read_text().strip()+':research/ulam-triple-decompositions/multiple'
+def git(*args):
+ return sp.check_output(['git', *args]).decode()
+assert git("rev-parse",c).strip()==(D/'package.hash').read_text().strip()
+for n in git("ls-tree","--name-only",c).splitlines():
+ (p/n).write_text(git("show",c+'/'+n))
+def replace(file,b,a):
+ path=Path(file)
+ s=path.read_text()
+ assert s.count(b)==1, (file,b)
+ path.write_text(s.replace(b,a))
+replace(p/'README.md',"**Research manuscript, 12 December 2026.**","**Lean status:** none.\n\n**Partial result, 12 December 2026.**")
+replace(p/'README.md','[Issue 1721]', '[Proof audit and tests](sources.md) · [Issue 1721]')
+replace("README.md",r"whenever the input count is at least $`r-2`$ in uniformity r.",r"whenever the input count k and uniformity r satisfy $`12k\ge11(r-2)`$ with $`k\ge3`$ and $`r\ge4`$.")
+for file in ['CONTENTS.md','HISTORY.md']:
+    replace(file,r"all fixed $`k\ge r-2`$ with at least three inputs",r"all fixed $`12k\ge11(r-2)`$ with at least three inputs")
+replace("HISTORY.md","The [extension to two fewer inputs]",f"The [growing-gap theorem]({d}/band.md) uses a one-centre tree below the critical range. The [extension to two fewer inputs]")
+replace("docs/lean-status.md",f"The [two-fewer-input case](../{d}/two.md)",f"The [growing-gap theorem](../{d}/band.md) is analytic. The [two-fewer-input case](../{d}/two.md)")
+replace("docs/verification.md","The first five commands check the sparse orders",f"The [growing-gap proof](../{d}/band.md) gives its parameter comparisons explicitly. The first five commands check the sparse orders")
+orig=parse_results(git("show","origin/main:README.md"))
+assert parse_results(Path('README.md').read_text())==orig
+print(len(orig),"ranked entries and order unchanged")

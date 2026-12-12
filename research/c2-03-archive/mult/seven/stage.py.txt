@@ -1,0 +1,31 @@
+from pathlib import Path
+import os
+p=Path(os.environ['f'])
+d=Path(__file__).parent
+for name in ('seven.md','seven-tail.md','seven_order.py','middle_check.py'):
+    (p/name).write_text((d/name).read_text())
+for name in ('README.md','sparse.md','interval.md','entropy.md','sources.md'):
+    x=p/name
+    old=x.read_text()
+    s=old.replace(r'r\ge11',r'r\ge10').replace(r'q\ge10',r'q\ge9')
+    s=s.replace('The [intermediate construction](middle.md) covers uniformities eleven through fifteen and the first phase in ten.', 'The [intermediate construction](middle.md) and [shorter block](seven.md) cover uniformities ten through fifteen and the first phase in nine. The cases with seven positions left after the initial block use [exact real arithmetic](seven_order.py).')
+    s=s.replace('For $`q=9`$ the construction also proves','The [shorter block](seven.md) completes the case $`q=9`$ and gives a further estimate for $`q=8`$. In this last case it proves')
+    s=s.replace('1,443 sample orders','1,697 sample orders').replace('first transition in uniformity ten and both in uniformities eleven through fifteen','first transition in uniformity nine and both in uniformities ten through fifteen')
+    s=s.replace('The proof is analytic, without independent mathematical review or Lean verification.', 'The intermediate construction through uniformity eleven is analytic. There is no independent mathematical review or Lean verification.')
+    assert s!=old
+    x.write_text(s)
+with (p/'sources.md').open("a") as x:
+    x.write(r"""
+## Seven positions after the initial block
+
+The [shorter middle block](seven.md) extends the same interval theorem to uniformity ten and the first phase in nine. It requires two computer-assisted steps. I checked that the two arc configurations are exhaustive, that the excluded terminal points cannot be witnesses for the initial failure and that a trial leaving two offending points can be replaced by the complement of a five-set if needed. The two checks involve different partitions of seven points.
+
+Run the [seven-position checker](seven_order.py) with the same exact versions as the six-uniform supplement.
+
+```sh
+python3 seven_order.py z3
+python3 seven_order.py cvc5
+```
+
+Both solvers reported `210 unsat` in each of the two initial and two terminal cases. Both encode all real-valued supermodular profiles under the respective hypotheses. They use the same arc cases and different expressions for the two blocks and their prefixes. cvc5 additionally produces and checks its proofs internally. The new ranges are part of the same Question 6.1 with the same bounded source search. No independent review or Lean verification.
+""")

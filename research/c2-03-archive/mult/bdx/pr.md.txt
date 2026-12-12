@@ -1,0 +1,46 @@
+Closes #1731.
+
+## Exact scope
+
+Proves [Bucić, Draganić, Sudakov and Tran, Conjecture 6.2](https://people.math.ethz.ch/~sudakovb/unavoidable-hypergraphs.pdf#page=28) in every fixed uniformity. Throughout the conjectured dense range the largest size of an r-graph occurring in **every** host with n vertices and e edges has order
+```math
+ \min\left\{ e^{r/(r-1)}/n^{r-1+1/(r-1)},\ e^{1/r}\right\}.
+```
+The new cases extend beyond uniformity four. This proves the stated conjecture, one density range of the broader 1980s Chung–Erdős question. It leaves the other ranges and leading constants separate.
+
+The authors suggested the pattern and upper-bound examples. The [ordering lemma](https://github.com/1337isnot1337/solved-conjectures/blob/bb4cecb301b4f2c2ea5a06fb36045612f568ad19/research/unavoidable-hypergraphs/ordering.md) and [embedding](https://github.com/1337isnot1337/solved-conjectures/blob/bb4cecb301b4f2c2ea5a06fb36045612f568ad19/research/unavoidable-hypergraphs/embedding.md) give the general matching lower bound. See the [source and argument audit](https://github.com/1337isnot1337/solved-conjectures/blob/bb4cecb301b4f2c2ea5a06fb36045612f568ad19/research/unavoidable-hypergraphs/sources.md). This is an input for #1721, which asks about decompositions of a specified number of systems.
+
+## Further partial result
+
+Related to #1815, which remains open. A [one-centre tree](https://github.com/1337isnot1337/solved-conjectures/blob/bb4cecb301b4f2c2ea5a06fb36045612f568ad19/research/unavoidable-hypergraphs/sparse.md) gives the sharp order across a subrange of the next interval. For $`r=q+1,\ q\ge6`$ put $`\lambda_0=q/(\lceil q/2\rceil+2)`$. Then
+
+```math
+ \mathrm{un}_r(n,e)\asymp_r(e/n)^{1/q}
+ \qquad (n^{r-\lambda_0}\le e\le n^{r-1}).
+```
+
+The supplement uses the same entry. The remaining densities of Question 6.1 are separate.
+
+## Placement
+
+Rank 3 tie between Erdős’s one-third pinned-distance problem and Duke–Erdős–Rödl’s strong six-cycle problem on 8b9b4119d. The theorem gives the sharp order for all uniformities through an entire density range of a longstanding extremal problem. The 206 existing links, attribution, verification and relative order are unchanged. The four-column table is rebalanced.
+
+## Verification
+
+Written proof with author checks, marked ⬜. No independent mathematical review under the [temporary exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264), external refereeing or Lean verification. The supplemental tests check 33,676 dense and 3,578 sparse orders, separate from the analytic proof. The publication package and the [research version](https://github.com/1337isnot1337/solved-conjectures/tree/bb4cecb301b4f2c2ea5a06fb36045612f568ad19/research/unavoidable-hypergraphs) share Git tree 9608044dc9bf7f354976b95ef69533f7b3ba3a53.
+
+Homelab passed the following on f771bb886ad6bd85c4f4b960869cbea282d356f7, Python 3.14.6, markdown-it-py 4.2.0 and Pandoc 3.9.
+
+```sh
+git diff --check origin/main HEAD
+python3 results/unavoidable-hypergraphs/check.py
+python3 results/unavoidable-hypergraphs/sparse_check.py
+python3 scripts/check_readme_verification.py
+python3 scripts/check_lean_docs.py
+python3 scripts/check_github_math.py --changed-since origin/main
+python3 scripts/test_build_site.py
+python3 scripts/build_site.py --base-url https://itsdavis.com/solved-conjectures/
+python3 scripts/check_site.py _site
+```
+
+The GitHub rendering check covered 10 Markdown files. The site audit verified 1,388 HTML pages, 256 results and 74,436 formulas. Hosted checks and live deployment are separate. Hold overlapping merges for #1695 and revalidate the combined candidate if main changes.

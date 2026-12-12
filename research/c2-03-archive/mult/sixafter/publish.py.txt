@@ -1,0 +1,19 @@
+from pathlib import Path
+
+f='results/unavoidable-hypergraphs'
+def replace(file,a,b):
+    p=Path(file)
+    s=p.read_text()
+    assert s.count(a)==1,(file,a)
+    p.write_text(s.replace(a,b))
+
+for file in ('CONTENTS.md','HISTORY.md'):
+    replace(file,'for every fixed uniformity at least 16.', 'for every fixed uniformity at least nine, with the [first phase](results/unavoidable-hypergraphs/six-after.md) in uniformity eight.')
+replace('HISTORY.md','The six-uniform supplement uses exact real linear arithmetic for one lemma.', 'The [six-uniform lemma](results/unavoidable-hypergraphs/six.md) and [two seven-position lemmas](results/unavoidable-hypergraphs/seven.md) use exact real linear arithmetic.')
+replace('docs/lean-status.md','of Question 6.1 in sufficiently large fixed uniformity.', 'of Question 6.1 from uniformity nine, including [two computer-assisted steps](../results/unavoidable-hypergraphs/seven.md) in the smaller cases.')
+replace('docs/verification.md','over the whole interval in large uniformity.', 'over the whole interval in large uniformity. Use `python3 results/unavoidable-hypergraphs/middle_check.py` to test the [shorter blocks](../results/unavoidable-hypergraphs/middle.md). For the [seven-position lemmas](../results/unavoidable-hypergraphs/seven.md) in the cases of uniformities nine and ten, each solver must also return `210 unsat` for each of four cases.')
+replace('docs/verification.md',f'python3 {f}/six_order.py cvc5',f'python3 {f}/six_order.py cvc5\npython3 {f}/seven_order.py z3\npython3 {f}/seven_order.py cvc5')
+wf='.github/workflows/verify.yml'
+replace(wf,f'          python3 {f}/interval_check.py',f'          python3 {f}/interval_check.py\n          python3 {f}/middle_check.py')
+replace(wf,'Check the six-uniform lower bound with exact real arithmetic','Check six- and seven-position lemmas in exact real arithmetic')
+replace(wf,f'          python3 {f}/six_order.py cvc5',f'          python3 {f}/six_order.py cvc5\n          python3 {f}/seven_order.py z3\n          python3 {f}/seven_order.py cvc5')

@@ -1,0 +1,18 @@
+from pathlib import Path
+
+def amend(name, before, after):
+    p = Path(name)
+    s = p.read_text()
+    assert s.count(before)==1, name
+    p.write_text(s.replace(before, after))
+
+amend("CONTENTS.md","throughout the dense range in every fixed uniformity.",
+      "throughout the dense range in every fixed uniformity. A [supplement](results/unavoidable-hypergraphs/sparse.md) gives the sharp order over part of the adjacent interval for uniformities seven and higher.")
+amend("HISTORY.md","The other ranges of the Chung–Erdős question are separate.",
+      "A [supplement](results/unavoidable-hypergraphs/sparse.md) gives the sharp order over part of the adjacent interval for uniformities seven and higher. The full Chung–Erdős question stays open.")
+amend("docs/lean-status.md","of Conjecture 6.2 in all fixed uniformities.",
+      "of Conjecture 6.2 in all fixed uniformities and a [subrange of Question 6.1](../results/unavoidable-hypergraphs/sparse.md).")
+amend("docs/verification.md","and [source audit](../results/unavoidable-hypergraphs/sources.md) give the proof and its scope.",
+      "and [source audit](../results/unavoidable-hypergraphs/sources.md) give the proof and its scope. Run `python3 results/unavoidable-hypergraphs/sparse_check.py` to test the [one-centre ordering](../results/unavoidable-hypergraphs/sparse.md) in the adjacent interval.")
+amend(".github/workflows/verify.yml","run: python3 results/unavoidable-hypergraphs/check.py",
+      "run: |\n          python3 results/unavoidable-hypergraphs/check.py\n          python3 results/unavoidable-hypergraphs/sparse_check.py")

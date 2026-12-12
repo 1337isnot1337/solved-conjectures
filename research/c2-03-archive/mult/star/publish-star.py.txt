@@ -1,0 +1,49 @@
+from pathlib import Path
+import json, os, subprocess, sys
+sys.path.insert(0, os.getcwd())
+from scripts.check_readme_verification import parse_results
+
+d = Path(os.environ["D"])/"mult/star"
+slug = "generalized-stars"
+folder = "results/" + slug
+research = "research/" + slug
+def git(*args):
+    return subprocess.check_output(["git", *args], text=True).strip()
+head = (d/"adjsource").read_text().strip()
+assert git("rev-parse", head+":"+research) == (d/"package.hash").read_text().strip()
+assert not Path(folder).exists()
+Path(folder).mkdir()
+for file in git("ls-tree", "--name-only", head+":"+research).splitlines():
+    (Path(folder)/file).write_bytes(subprocess.check_output(["git","show",head+":"+research+"/"+file]))
+landing = Path(folder)/"README.md"
+landing.write_text(landing.read_text().replace("\n**Partial answer", "\n**Lean status:** none.\n\n**Partial answer"))
+def insert(name, marker, new, first=False):
+    p=Path(name)
+    lines=p.read_text().splitlines(keepends=True)
+    hits=[i for i,line in enumerate(lines) if line.startswith(marker)]
+    assert len(hits)==1,(name,marker,hits)
+    lines.insert(hits[0] + (0 if first else 1),new+"\n")
+    p.write_text("".join(lines))
+
+ranked = parse_results(Path("README.md").read_text())
+title = "Turán numbers of generalized stars"
+assert slug not in Path("CONTENTS.md").read_text()
+insert("README.md", "- [Simultaneous Ulam decompositions in higher uniformity]", f"- [{title}]({folder}/). The order is determined for all branching degrees in uniformities four and five, and for a range of large branching products in every uniformity. The general question remains open.")
+assert ranked==parse_results(Path("README.md").read_text())
+insert("CONTENTS.md", "- **Simultaneous Ulam decompositions in higher uniformity", f"\n- **{title} (partial).** Bucić, Draganić, Sudakov and Tran’s Question 6.4 asks for the order when all branching degrees may vary with the host size. The [four- and five-uniform formula]({folder}/small.md) uses computer-assisted ordering lemmas. The [large-product estimate]({folder}/large.md) and its [consecutive-level improvement]({folder}/adjacent.md) apply across uniformities. A general [entropy formula]({folder}/entropy.md) gives the exponent. [Proofs]({folder}/) · [Sources and checks]({folder}/sources.md). No independent review or Lean verification.")
+mark = "## Simultaneous Ulam decompositions in higher uniformity (partial result)"
+p = Path("docs/lean-status.md")
+txt=p.read_text()
+start=txt.index(mark)+len(mark)
+end=txt.index("\n## ",start)
+assert "ulam-multiple-decompositions/five.md" in txt[start:end]
+p.write_text(txt[:start]+"\n\nNot formalized. The [proofs and parameter ranges](../results/ulam-multiple-decompositions/) include analytic arguments and [computer-assisted ordering lemmas](../results/ulam-multiple-decompositions/sources.md) in uniformities five and six.\n\n## "+title+" (partial result)\n\nNot formalized. The [proofs](../results/generalized-stars/) include [ordering checks](../results/generalized-stars/sources.md) in four and five.\n"+txt[end:])
+assert p.stat().st_size < len(txt.encode()) and p.stat().st_size<204800
+commands = ["python3 results/generalized-stars/examples.py", "python3 results/generalized-stars/large_check.py", "python3 results/generalized-stars/order.py z3", "python3 results/generalized-stars/order.py cvc5"]
+insert("docs/verification.md",mark, f"## {title} (partial result)\n\nUse the [pinned solver versions](../{folder}/sources.md). Run both integer checks and both versions of the [ordering test](../{folder}/order.py). Each solver should report `unsat` for seven four-uniform and fifteen five-uniform cases. They share the enumeration. The [large-product estimate](../{folder}/large.md) has a written proof.\n\n```sh\n" + "\n".join(commands) + "\n```\n",True)
+insert("HISTORY.md","## 12 December 2026 — Proofs, counterexamples and partial results",f"## 12 December 2026 — {title}\n\nThe [partial answer]({folder}/) gives the order in four and five for arbitrary branching and a sharp large-product range in every uniformity. [Question 6.4](https://github.com/1337isnot1337/solved-conjectures/issues/1893) remains open in general.\n",True)
+insert(".github/workflows/verify.yml","      - name: Check the cut bounds for Erdos problem 23","      - name: Check generalized star bounds and ordering lemmas\n        run: |\n" + "\n".join("          "+cmd for cmd in commands),True)
+insert("scripts/build_site.py",'    "ulam-multiple-decompositions":','    "generalized-stars": "Graph theory and discrete geometry",')
+insert("site/search-aliases.json",'  "ulam-multiple-decompositions":','  "generalized-stars": ["generalised stars", "Bucic Draganic Sudakov Tran", "arXiv:2011.12944 Question 6.4", "branching degrees", "nested sunflowers", "10.1016/j.jctb.2021.06.010"],')
+assert slug in json.loads(Path("site/search-aliases.json").read_text())
+print("ranked rows preserved",len(ranked),"status bytes",len(txt.encode()),p.stat().st_size,flush=True)

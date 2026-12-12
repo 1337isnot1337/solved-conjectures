@@ -1,0 +1,34 @@
+from pathlib import Path
+import os
+p=Path(os.environ['f'])
+b=Path(__file__).parent
+for name in ('five.md','first.md','first_check.py'):
+    (p/name).write_text((b/name).read_text())
+x=p/'README.md'
+s=x.read_text()
+marker='## Results below the dense range'
+assert s.count(marker)==1
+x.write_text(s.replace(marker,r"""## The first growing interval and uniformity five
+
+For every fixed $`r\ge5`$ with $`k=\lfloor r/2\rfloor`$ the [first interval](first.md) satisfies
+```math
+ \mathrm{un}_r(n,e)\asymp_r\max\{1,(e/n^k)^{1/(r-k)}\}
+ \qquad (1\le e\le n^{k+1}).
+```
+The obstruction in even uniformities uses two independent polynomial systems. The known four-uniform answer has a different form. The lower bound uses Bradač, Bucić and Sudakov's sunflower theorem.
+
+The [five-uniform theorem](five.md) gives the order for **all edge counts** in uniformity five. In the interval from $`n^3`$ to $`n^4`$ the transitions occur at $`n^{7/2}`$ and $`n^{11/3}`$. Between them the order is $`e/n^3`$. See the [finite checks](first_check.py) of the two polynomial blocks and the five-position tree.
+
+"""+marker))
+with (p/'sources.md').open("a") as x:
+    x.write(r"""
+## First growing interval and the full five-uniform order
+
+I checked [Question 6.1](https://people.math.ethz.ch/~sudakovb/unavoidable-hypergraphs.pdf#page=27), the discussion of the first intervals, the [four-uniform argument in Section 4](https://arxiv.org/pdf/2011.12944v2#page=8) and [Theorem A.3](https://people.math.ethz.ch/~sudakovb/unavoidable-hypergraphs.pdf#page=30). The [sunflower bound](https://people.math.ethz.ch/~sudakovb/sunflowers-turan-number.pdf#page=3) directly supplies the first-interval lower bound. The upper bound there must control every pattern. The [even-uniform argument](first.md) uses a product host. It fails for four-sets exactly when reaching the first polynomial dimension leaves no further position in that half. The two embeddings used to bound the number of first k vertices and the number of extensions of each such tuple are allowed to differ.
+
+For [five-sets](five.md) both terms from the first interval and the middle order are forced at their common endpoint. At the upper endpoint of the middle order the two branching rates each equal one third. Above the dense power range the proof cites the earlier large-partite-system theorem and [Question 6.5 as answered here](https://github.com/1337isnot1337/solved-conjectures/blob/d6882b7c09c4ad837bcdcacd22d200387345ec0c/research/unavoidable-near-complete/README.md).
+
+In addition to the venue checks above I searched for the first nonconstant range, the even case, five-uniform and six-uniform unavoidable hypergraphs, minimum Turán numbers and generalized stars on 12 December 2026. I checked the two branch catalogues, issue and PR matches, and later work on sunflowers and universality. I found no prior answer to these new ranges. The published four-uniform result and the theorem on prescribed sunflowers are dependencies. The general Question 6.1 in every density and uniformity remains open here.
+
+Run `python3 first_check.py` for [finite checks](first_check.py). The program checks every allocation of the positions to two halves for k from two through nine, detecting the exception at two. It also tests every interval of 11,090 five-position orders on sums of two convex functions of intersection sizes, including all three first-position cases and both ways to choose the final pair. The tests are supplementary. No independent review or Lean verification.
+""")

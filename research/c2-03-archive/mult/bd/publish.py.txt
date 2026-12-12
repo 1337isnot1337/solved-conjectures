@@ -1,0 +1,51 @@
+from pathlib import Path
+import re, json, os, sys, shutil, subprocess
+sys.path.insert(0,os.getcwd())
+from scripts.check_readme_verification import cells, parse_results
+D=Path(os.environ['D'])
+s='unavoidable-hypergraphs'
+path='results/'+s
+title="Unavoidable hypergraphs in the dense range"
+assert 'unavoidable-hypergraphs' not in Path('CONTENTS.md').read_text()
+assert not Path(path).exists()
+shutil.copytree(D/'work/research/unavoidable-hypergraphs',path)
+p=Path('README.md')
+original=p.read_text()
+old=parse_results(original)
+start=original.index('| Problem | Lean verification status',original.index('\n## Results\n'))
+end=original.index('\n\n',start)
+rows=original[start:end].splitlines()
+entries=[cells(row)[offset:offset+2] for offset in (0,2) for row in rows[2:] if cells(row)[offset]]
+assert len(entries)==len(old)
+anchor='erdos-general-position-pinned-distances'
+i=next(j for j,v in enumerate(old) if v[1]==anchor)
+rank=old[i][0]
+entries.insert(i+1,[f"**{rank}.** [{title}]({path}/)","⬜"])
+for j in range(i+2,len(entries)):
+ r=old[j-1][0]
+ if r>rank:entries[j][0]=entries[j][0].replace(f"**{r}.**",f"**{r+1}.**",1)
+n=(len(entries)+1)//2
+table=rows[:2]+['| '+' | '.join(entries[j]+(entries[j+n] if j+n<len(entries) else ['','']))+' |' for j in range(n)]
+new=original[:start]+'\n'.join(table)+original[end:]
+result=parse_results(new)
+assert [(key,emoji) for _,key,emoji in old]==[(key,emoji)for _,key,emoji in result if key!=s]
+assert result[i+1]==(rank,s,'⬜')
+remove_rank=lambda x:re.sub(r'\*\*\d+\.\*\* ','',x)
+assert [remove_rank(cells(row)[k]) for k in [0,2] for row in rows[2:] if cells(row)[k]]==[remove_rank(a) for a,b in entries if path not in a]
+print('placement',result[i:i+3])
+p.write_text(new)
+def add(file,mark,row,before=True):
+ p=Path(file)
+ lines=p.read_text().splitlines(keepends=True)
+ hits=[k for k,v in enumerate(lines) if mark in v]
+ assert len(hits)==1,(file,mark,hits)
+ lines.insert(hits[0]+int(not before),row+'\n')
+ p.write_text(''.join(lines))
+add('CONTENTS.md','](results/erdos-584-strong-c6/)',f'| [{title}]({path}/) | Proves Conjecture 6.2 of Bucić, Draganić, Sudakov and Tran. One fixed pattern attains the conjectured order in every host throughout the dense range in every fixed uniformity. | ⬜ Not formalized | [Proof]({path}/README.md) · [Ordering]({path}/ordering.md) · [Embedding]({path}/embedding.md) · [Sources]({path}/sources.md) · [Checks]({path}/check.py) |')
+add('docs/lean-status.md','| Duke–Erdős–Rödl’s strong six-cycle problem |',f'| {title} | Not formalized | [Written proof](../{path}/) of Conjecture 6.2 in all fixed uniformities. [Author checks](../{path}/sources.md) without independent review. |')
+add('docs/verification.md','## Duke–Erdős–Rödl’s strong six-cycle problem',f'## {title}\n\nRun `python3 {path}/check.py` to test the [ordering inequality](../{path}/ordering.md) on small integer tables and mixtures in larger dimensions. The [embedding](../{path}/embedding.md) and [source audit](../{path}/sources.md) give the proof and its scope.\n')
+add('HISTORY.md','# History\n',f'\n## 12 December 2026 — {title}\n\nThe [proof]({path}/) establishes the dense-range estimate for unavoidable hypergraphs in every fixed uniformity. It embeds the unions of generalized stars suggested by Bucić, Draganić, Sudakov and Tran after their [Conjecture 6.2]({path}/sources.md). The other ranges of the Chung–Erdős question are separate.',False)
+add('.github/workflows/verify.yml','- name: Check the strong six-cycle construction',f'      - name: Check the unavoidable hypergraph ordering inequality\n        run: python3 {path}/check.py')
+add('scripts/build_site.py','"Duke–Erdős–Rödl’s strong six-cycle problem":',f'    "{title}": "{s}",')
+add('site/search-aliases.json','"erdos-584-strong-c6":',f'  "{s}": ["Bucic Draganic Sudakov Tran", "Chung Erdos", "unavoidable r-graphs", "Conjecture 6.2", "generalized stars", "minimum Turan number", "2011.12944", "10.1016/j.jctb.2021.06.010"],')
+print('aliases',json.loads(Path("site/search-aliases.json").read_text())[s])

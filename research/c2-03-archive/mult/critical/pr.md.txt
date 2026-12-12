@@ -1,0 +1,35 @@
+Related to #1721, which stays open for the other input counts.
+
+## Results
+
+In [Chung, Erdős and Graham, Theorem 5](https://fanchung.ucsd.edu/ron/papers/82_05_hypergraph_decomposition.pdf#page=11), partition each of k equal-size r-graphs into corresponding isomorphic pieces. The [research manuscript](https://github.com/1337isnot1337/solved-conjectures/tree/dd612a3ae8194a13e2faf44ce43943504b99dc9b/research/ulam-triple-decompositions/multiple) gives these sharp orders
+```math
+ U_k(n,r)\asymp\left(n^{r-1}/\log n\right)^{r(k-1)/(rk-1)}
+ \quad(k\ge r\ge4),\qquad
+ U_q(n,q+1)\asymp n^{q^2/(q+1)}/(\log n)^{q/(q+1)}\quad(q\ge3).
+```
+This reaches every input count at least one less than the uniformity. It covers every fixed input count in uniformity four together with the original paper's two-input theorem. The polynomial-block lower bound holds throughout the range, including the other cases with three or more inputs and larger uniformity. The matching upper bounds for at least three but at most r−2 inputs remain open here.
+
+The arguments build on the triple decomposition work in #1519, switching in #1723 and the unavoidable pattern bound in #1745. Those dependencies are linked at immutable research commits in the proof. See the [proof and source audit](https://github.com/1337isnot1337/solved-conjectures/blob/dd612a3ae8194a13e2faf44ce43943504b99dc9b/research/ulam-triple-decompositions/multiple/sources.md).
+
+## Placement and verification
+
+Inserted between the matched-cluster BEC result and the Vega-family bipartization result in the separate partial-results section because these are sharp asymptotics across unbounded parameter ranges. All 206 ranked entries and their order remain unchanged. No new full-resolution count.
+
+Written proof with author checks. No independent review under the [temporary exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264), no external refereeing and no Lean verification. The four supplemental programs check the sparse order, equality cases and switching arithmetic, including 31,881 ordinary three-input profiles and two exceptional ones in uniformity four. The extension checked 6,480 asymmetric orders, 1,383 ordinary row configurations including 84 with a full triple, and four exceptional link profiles. The proofs themselves are analytic.
+
+Homelab passed the following on candidate 11d189acde257e4d375819ea8ec40ff25d1c3ce6 based on 8b9b4119d, using Python 3.14.6, markdown-it-py 4.2.0 and Pandoc 3.9.
+```sh
+git diff --check origin/main HEAD
+python3 results/ulam-multiple-decompositions/check.py
+python3 results/ulam-multiple-decompositions/four_check.py
+python3 results/ulam-multiple-decompositions/strip_check.py
+python3 results/ulam-multiple-decompositions/one_less_check.py
+python3 scripts/check_readme_verification.py
+python3 scripts/check_lean_docs.py
+python3 scripts/check_github_math.py --changed-since origin/main
+python3 scripts/test_build_site.py
+python3 scripts/build_site.py --base-url https://itsdavis.com/solved-conjectures/
+python3 scripts/check_site.py _site
+```
+The GitHub preview check passed all 19 files. The site validator checked 1,397 HTML pages, 256 results and 75,016 formulas. Hosted CI and live deployment are separate gates. Hold overlapping merges for #1695 and revalidate the combined candidate if main moves.

@@ -1,0 +1,27 @@
+from pathlib import Path
+
+f='results/unavoidable-hypergraphs'
+def replace(file,a,b):
+    p=Path(file)
+    s=p.read_text()
+    assert s.count(a)==1,(file,a)
+    p.write_text(s.replace(a,b))
+
+for file in ('CONTENTS.md','HISTORY.md'):
+    replace(file, 'for every fixed uniformity at least nine, with the [first phase](results/unavoidable-hypergraphs/six-after.md) in uniformity eight. A [shorter range](results/unavoidable-hypergraphs/sparse.md) is covered from uniformity seven.', 'for every fixed uniformity at least [eight](results/unavoidable-hypergraphs/eight-finish.md). Uniformity seven has an [extra transition](results/unavoidable-hypergraphs/seven-first.md).')
+replace('CONTENTS.md', 'and [six](results/unavoidable-hypergraphs/six.md),', ', [six](results/unavoidable-hypergraphs/six.md) and [seven](results/unavoidable-hypergraphs/uniform-seven.md),')
+replace('CONTENTS.md','(results/unavoidable-hypergraphs/five.md) ,','(results/unavoidable-hypergraphs/five.md),')
+replace('HISTORY.md',' and [six-uniform](results/unavoidable-hypergraphs/six.md) estimates',', [six-uniform](results/unavoidable-hypergraphs/six.md) and [seven-uniform](results/unavoidable-hypergraphs/uniform-seven.md) estimates')
+replace('HISTORY.md', ' and [two seven-position lemmas](results/unavoidable-hypergraphs/seven.md) use', ', [two seven-position lemmas](results/unavoidable-hypergraphs/seven.md) and the [seven- and eight-uniform supplements](results/unavoidable-hypergraphs/sources.md) use')
+replace('docs/lean-status.md','of Question 6.1 from uniformity nine, including [two computer-assisted steps](../results/unavoidable-hypergraphs/seven.md) in the smaller cases. All densities in uniformities [five](../results/unavoidable-hypergraphs/five.md) and [six](../results/unavoidable-hypergraphs/six.md), the latter using a [computer-assisted lemma](../results/unavoidable-hypergraphs/six_order.py).', 'of Question 6.1 from uniformity [eight](../results/unavoidable-hypergraphs/eight-finish.md). All densities in uniformities [five](../results/unavoidable-hypergraphs/five.md), [six](../results/unavoidable-hypergraphs/six.md) and [seven](../results/unavoidable-hypergraphs/uniform-seven.md). Some supplements use computer-assisted proofs in exact real arithmetic.')
+replace('docs/verification.md','for each of four cases.',r'''for each of four cases.
+
+For the [seven-uniform estimate](../results/unavoidable-hypergraphs/uniform-seven.md) and the [remaining phases in eight](../results/unavoidable-hypergraphs/eight-finish.md), `branch_check.py` directly tests all interval inequalities on samples. Both solvers must report `unsat` in each of two [initial cases](../results/unavoidable-hypergraphs/seven-start.md) with 21 trial pairs each, four [terminal cases](../results/unavoidable-hypergraphs/seven-finish.md) with 198, 690, 60 and 180 orders, and the [pair case in eight](../results/unavoidable-hypergraphs/eight-pair.md) with 180 orders.''')
+wf='.github/workflows/verify.yml'
+replace(wf,'Check six- and seven-position lemmas in exact real arithmetic','Check unavoidable hypergraph lemmas in exact real arithmetic')
+for file,indent in (('docs/verification.md',''),(wf,'          ')):
+    last=f'{indent}python3 {f}/seven_order.py cvc5'
+    test=f'{indent}python3 {f}/entropy_check.py'
+    replace(file,test,test+f'\n{indent}python3 {f}/branch_check.py')
+    replace(file,last,last+''.join(f'\n{indent}python3 {f}/{script}.py {engine}' for script in ['seven_start','seven_finish','eight_pair'] for engine in ['z3','cvc5']))
+replace('site/search-aliases.json', '"five-uniform", "six-uniform", "first growing interval"', '"five-uniform", "six-uniform", "seven-uniform", "eight-uniform", "first growing interval"')

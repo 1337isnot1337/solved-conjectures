@@ -1,0 +1,7 @@
+z3 disjoint 21 unsat
+z3 path 21 unsat
+z3 four 198 unsat
+z3 five 690 unsat
+z3 pair 60 unsat
+z3 singleton 180 unsat
+z3 180 unsat

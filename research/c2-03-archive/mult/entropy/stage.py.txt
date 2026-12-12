@@ -1,0 +1,27 @@
+from pathlib import Path
+import os
+p=Path(os.environ['f'])
+b=Path(__file__).parent
+for name in ('entropy.md','entropy_check.py'):
+    (p/name).write_text((b/name).read_text())
+x=p/'README.md'
+s=x.read_text()
+marker='## The first growing interval and uniformity five'
+assert s.count(marker)==1
+x.write_text(s.replace(marker,r"""## Growth exponent for arbitrary uniformity and density
+
+The [entropy formula](entropy.md) determines $`\log_n\mathrm{un}_r(n,e)`$ up to $`o(1)`$ uniformly in the edge count, for every fixed $`r\ge3`$. For $`e\le\binom nr/2`$, one tree attains the lower bound $`c_r n^{B_r(\log_n e)}`$. The exponent is characterized by an optimization on entropy vectors of r variables. See the [exact type-class checks](entropy_check.py). An exponent formula alone leaves the order up to constants open in general.
+
+"""+marker))
+with (p/'sources.md').open("a") as x:
+    x.write(r"""
+## Entropy formula
+
+The [growth exponent](entropy.md) addresses the same Question 6.1 over all densities. I also checked the 12 December search for the broader problem using entropy, entropy cones, growth exponents, unavoidable hypergraphs and conditional degrees, with the source, publication lists, OpenCitations, arXiv, DataCite, GitHub, AI registries and venue checks discussed above. The same limitations on citation services apply.
+
+Entropy bounds on the size of a relation with degree constraints and sharpness by entropy constructions are established tools in database theory. See [Abo Khamis, Ngo and Suciu](https://arxiv.org/abs/1612.02503). The new application here requires a common pattern across hosts. The lower bound uses an edge subset witnessing failure for every possible permutation at once. In the opposite direction, simultaneous embeddings into any finite list of hosts constrain the same sequence of prefix counts on the same class of ordered pattern edges. Compactness is used only after passing to a limit for that fixed list.
+
+Every estimate for a rational type uses its distribution and alphabet fixed as n grows. The closed set of almost-entropic vectors enters through approximation with strict entropy margins. There is no claimed effective rate of convergence uniform over the alphabet sizes, or reduction of the optimization to a finite linear program.
+
+Run `python3 entropy_check.py` for [finite tests of the type construction](entropy_check.py). All binary joint types on three coordinates at length four and four coordinates at length three were tested. The 330 and 816 types give 30,072 coordinate and conditioning-set checks against exact ratios of integer products. No numerical evaluation of the entropy cone enters the analytic proof. No independent or Lean review.
+""")

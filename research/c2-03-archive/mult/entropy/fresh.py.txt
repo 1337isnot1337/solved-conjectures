@@ -1,0 +1,29 @@
+import pathlib as p, subprocess as sp, sys, urllib.parse as u, json, concurrent.futures as co, time
+b=p.Path('audit');b.mkdir(exist_ok=True)
+q=u.quote
+def get(it):
+ label,url=it; out=b/label
+ if out.exists() and out.stat().st_size>50:return
+ cmd=['gh','api',url[3:]] if url.startswith('gh ') else ['timeout','18','curl','-sSfL','--connect-timeout','8','--max-time','38',url]
+ r=sp.run(cmd,capture_output=True)
+ if not r.returncode:out.write_bytes(r.stdout)
+ else:(b/(label+'.err')).write_bytes(r.stderr[:400]+r.stdout[:100])
+ print(label,len(r.stdout),r.stderr[:92].decode(errors='replace'),flush=True)
+def run(z):
+ with co.ThreadPoolExecutor(3) as ex:list(ex.map(get,z.items()))
+def search(n,terms,arxiv):
+ z={'ep'+n:'https://www.erdosproblems.com/'+n,'ulam'+n:'https://www.ulam.ai/research/erdos'+n+'.pdf','epa'+n:'https://www.erdosproblemaday.com/report/'+n,'aix'+n:'https://aixiv.online/problems/erdos-'+n,'epai'+n:'https://erdosproblems.ai/problems/'+n,'wiki':'https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics','mathdis':'https://mathdiscoveries.org/','openai':'https://raw.githubusercontent.com/openai/math/main/CONTENTS.md','prp'+n:'https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/'+n+'.lean','ss'+n:'https://api.semanticscholar.org/graph/v1/paper/arXiv:'+arxiv+'/citations?fields=title,externalIds,publicationDate,abstract&limit=1000','oaid'+n:'https://api.openalex.org/works/https://doi.org/10.48550/arXiv.'+arxiv,'abs'+n:'https://arxiv.org/abs/'+arxiv,'lee':'gh repos/LeeMarshall1113/ai-math-results/releases?per_page=100'}
+ for i,t in enumerate(terms):
+  for lab,form in [('dc','https://api.datacite.org/dois?query={}&page%5Bsize%5D=50'),('hex','https://hexagonmath.org/api/v1/works?q={}&per_page=100'),('pal','https://data.palomar-registry.org/api/v1/results?q={}'),('oa','https://api.openalex.org/works?search={}&per_page=15&select=title,doi,id'),('cr','https://api.crossref.org/works?query.bibliographic={}&rows=12&select=title,DOI,created')]:
+   z[lab+n+'-'+str(i)]=form.format(q(t if lab!='dc' else ' AND '.join(t.split())))
+ z['dcval'+n]='https://api.datacite.org/dois?query='+q('prefix:10.83295 AND '+terms[1])
+ run(z)
+ if (b/('oaid'+n)).exists():
+  k=json.load(open(b/('oaid'+n)))['id'].split('/')[-1]
+  run({'cites'+n:'https://api.openalex.org/works?filter=cites:'+k+'&per_page=200&select=title,id,publication_date,doi,abstract_inverted_index'})
+def ghsearch(n,qs):
+ run({'gs'+n+'-'+str(i):'gh search/'+('repositories' if t.startswith('repo?') else 'issues')+'?q='+q(t.removeprefix('repo?'))+'&per_page=60' for i,t in enumerate(qs)})
+ghsearch('ent',['repo:1337isnot1337/solved-conjectures "unavoidable hypergraphs"','repo:1337isnot1337/solved-conjectures "2011.12944"','repo:1337isnot1337/solved-conjectures "Chung" "unavoidable"','repo:the-omega-institute/trureturing "unavoidable hypergraphs"','repo:google-deepmind/formal-conjectures "2011.12944"','repo:lefttosolve2/open-math-agents "unavoidable hypergraphs"','repo:TheJustinSunPrize/awards "unavoidable hypergraphs"','repo?unavoidable hypergraphs entropy','"unavoidable hypergraphs" "entropy"'])
+for i,t in enumerate(['"Unavoidable hypergraphs"','"unavoidable r-graphs"','"Bucic" AND "unavoidable"','"2011.12944"','"Chung" AND "minimum Turan number"','unavoidable AND hypergraphs AND entropy']):
+ run({'dc'+str(i):'https://api.datacite.org/dois?query='+q(t)+'&page%5Bsize%5D=50','hex'+str(i):'https://hexagonmath.org/api/v1/works?q='+q(t.strip('"'))+'&per_page=100','pal'+str(i):'https://data.palomar-registry.org/api/v1/results?q='+q(t.strip('"'))})
+run({'ss':'https://api.semanticscholar.org/graph/v1/paper/arXiv:2011.12944/citations?fields=title,externalIds,publicationDate,abstract&limit=1000','oa':'https://api.openalex.org/works?filter=cites:W4210255237&per_page=100','dcval':'https://api.datacite.org/dois?query=prefix:10.83295%20AND%20unavoidable','arxiv':'https://export.arxiv.org/api/query?search_query=all:%22unavoidable%20hypergraphs%22&start=0&max_results=50','opencit':'https://api.opencitations.net/index/v2/citations/doi:10.1016/j.jctb.2021.06.010','lee':'gh repos/LeeMarshall1113/ai-math-results/contents/results','leerelease':'gh repos/LeeMarshall1113/ai-math-results/releases?per_page=100'})

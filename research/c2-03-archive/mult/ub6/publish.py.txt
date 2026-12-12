@@ -1,0 +1,31 @@
+from pathlib import Path
+repl = {
+ "CONTENTS.md": ("A [shorter range](results/unavoidable-hypergraphs/sparse.md) is covered from uniformity seven.", "A [shorter range](results/unavoidable-hypergraphs/sparse.md) is covered from uniformity seven. Further results include the [first growing interval](results/unavoidable-hypergraphs/first.md) in every higher uniformity, every density in uniformities [five](results/unavoidable-hypergraphs/five.md) and [six](results/unavoidable-hypergraphs/six.md), and an [entropy formula](results/unavoidable-hypergraphs/entropy.md) for the growth exponent in general."),
+ "HISTORY.md": ("The full Chung–Erdős question stays open.", "The [first growing interval](results/unavoidable-hypergraphs/first.md) is determined from uniformity five onward. The [five-uniform](results/unavoidable-hypergraphs/five.md) and [six-uniform](results/unavoidable-hypergraphs/six.md) estimates cover every edge count. The six-uniform supplement uses exact real linear arithmetic for one lemma. The [entropy formula](results/unavoidable-hypergraphs/entropy.md) gives the growth exponent in general. The full order in the Chung–Erdős question stays open."),
+ "docs/lean-status.md": ("of Question 6.1 in sufficiently large fixed uniformity.", "of Question 6.1 in sufficiently large fixed uniformity. All densities in uniformities [five](../results/unavoidable-hypergraphs/five.md) and [six](../results/unavoidable-hypergraphs/six.md), the latter using a [computer-assisted lemma](../results/unavoidable-hypergraphs/six_order.py)."),
+ "docs/verification.md": ("over the whole interval in large uniformity.", """over the whole interval in large uniformity.
+
+For the [first interval](../results/unavoidable-hypergraphs/first.md), [uniformity five](../results/unavoidable-hypergraphs/five.md) and the [entropy formula](../results/unavoidable-hypergraphs/entropy.md), use the first two commands below as supplementary checks. The [six-uniform lower bound](../results/unavoidable-hypergraphs/six.md) relies on a linear real arithmetic lemma. Run both encodings of its negation. Each must report `180 unsat`. cvc5 also checks its proof internally.
+
+```sh
+python3 results/unavoidable-hypergraphs/first_check.py
+python3 results/unavoidable-hypergraphs/entropy_check.py
+python3 -m pip install z3-solver==5.5.0.0 cvc5==1.5.0
+python3 results/unavoidable-hypergraphs/six_order.py z3
+python3 results/unavoidable-hypergraphs/six_order.py cvc5
+```"""),
+ ".github/workflows/verify.yml": ("          python3 results/unavoidable-hypergraphs/interval_check.py","""          python3 results/unavoidable-hypergraphs/interval_check.py
+          python3 results/unavoidable-hypergraphs/first_check.py
+          python3 results/unavoidable-hypergraphs/entropy_check.py
+      - name: Check the six-uniform lower bound with exact real arithmetic
+        run: |
+          python3 -m pip install z3-solver==5.5.0.0 cvc5==1.5.0
+          python3 results/unavoidable-hypergraphs/six_order.py z3
+          python3 results/unavoidable-hypergraphs/six_order.py cvc5"""),
+ "site/search-aliases.json": ('"Conjecture 6.2", "generalized stars"','"Conjecture 6.2", "Question 6.1", "five-uniform", "six-uniform", "first growing interval", "conditional entropy", "generalized stars"'),
+}
+for n,(a,b) in repl.items():
+    p=Path(n)
+    text=p.read_text()
+    assert text.count(a)==1,n
+    p.write_text(text.replace(a,b))

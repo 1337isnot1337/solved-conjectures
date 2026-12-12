@@ -1,0 +1,33 @@
+from pathlib import Path
+import os,subprocess as sp,sys
+sys.path.insert(0,os.getcwd())
+from scripts.check_readme_verification import parse_results
+D=Path(os.environ['D'])/'mult/six'
+d='results/ulam-multiple-decompositions'
+p=Path(d)
+c=(D/'head').read_text().strip()+':research/ulam-triple-decompositions/multiple'
+def git(*args):
+ return sp.check_output(['git', *args]).decode()
+assert git("rev-parse",c).strip()==(D/'package.hash').read_text().strip()
+for n in git("ls-tree","--name-only",c).splitlines():
+ (p/n).write_text(git("show",c+'/'+n))
+def replace(file,b,a):
+ path=Path(file)
+ s=path.read_text()
+ assert s.count(b)==1, (file,b)
+ path.write_text(s.replace(b,a))
+replace(p/'README.md',"**Research manuscript, 12 December 2026.**","**Lean status:** none.\n\n**Partial result, 12 December 2026.**")
+replace(p/'README.md','[Issue 1721]', '[Proof audit and tests](sources.md) · [Issue 1721]')
+replace("README.md","whenever the input count is at least one less than the uniformity. Three systems of five-sets use a computer-assisted proof. The remaining cases start in uniformity six.",r"whenever the input count is at least $`r-2`$ in uniformity r. Three five-uniform systems and four six-uniform systems use computer-assisted proofs. The remaining cases start with three six-uniform systems.")
+replace("CONTENTS.md","The worst-case order is determined for all fixed input counts at least one less than the uniformity, in uniformities four and above. The [three-input five-uniform theorem](results/ulam-multiple-decompositions/five.md) has a computer-assisted proof. The other multiple-input cases in uniformity six or higher have a general lower bound.",r"The worst-case order is determined for all fixed $`k\ge r-2`$ with at least three inputs in uniformities four and above. The [three-input five-uniform theorem](results/ulam-multiple-decompositions/five.md) and [four-input six-uniform theorem](results/ulam-multiple-decompositions/six.md) use computer-assisted ordering lemmas. A general lower bound applies with fewer inputs.")
+replace("HISTORY.md","all fixed input counts at least one less than the uniformity in uniformities four and above, improving the bounds of Chung, Erdős and Graham. The [computer-assisted extension](results/ulam-multiple-decompositions/five.md) settles the order for three systems of five-sets.",r"all fixed $`k\ge r-2`$ with at least three inputs in uniformities four and above, improving the bounds of Chung, Erdős and Graham. The [extension to two fewer inputs](results/ulam-multiple-decompositions/two.md) has a written proof in uniformities at least seven. The cases of [three five-uniform inputs](results/ulam-multiple-decompositions/five.md) and [four six-uniform inputs](results/ulam-multiple-decompositions/six.md) use computer-assisted ordering lemmas.")
+replace("docs/lean-status.md",f"The [three-system theorem on five-sets](../{d}/five.md) requires a computer-assisted ordering lemma.",f"The [two-fewer-input case](../{d}/two.md) includes computer-assisted ordering lemmas for [five-sets](../{d}/five.md) and [six-sets](../{d}/six.md).")
+replace("docs/verification.md","The first four commands check the sparse orders, row choices and switching counts on the stated families. The [five-set ordering lemma](../results/ulam-multiple-decompositions/five-sparse.md) requires exact real linear arithmetic. Install the indicated versions in an isolated Python environment and check that both solvers report `unsat` for all three cases.",f"The first five commands check the sparse orders, row choices and switching counts on the stated families. The ordering lemmas for [five-sets](../{d}/five-sparse.md) and [six-sets](../{d}/six.md) use exact real linear arithmetic. Install the indicated versions in an isolated Python environment and check that both solvers report `unsat` on all three five-set formulas and the single six-set formula.")
+for file,indent in [('docs/verification.md',''),('.github/workflows/verify.yml','          ')]:
+ cmd=f'{indent}python3 {d}/one_less_check.py'
+ replace(file,cmd,cmd+'\n'+indent+f'python3 {d}/two_check.py')
+ cmd=f'{indent}python3 {d}/five_order.py cvc5'
+ replace(file,cmd,cmd+'\n'+indent+f'python3 {d}/six_order.py z3\n'+indent+f'python3 {d}/six_order.py cvc5')
+orig=parse_results(git("show","origin/main:README.md"))
+assert parse_results(Path('README.md').read_text())==orig
+print(len(orig),"ranked entries and order unchanged")

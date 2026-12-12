@@ -1,0 +1,15 @@
+### Auxiliary theorem for #1721, c2-03, 12 December UTC
+
+I am taking [Bucić, Draganić, Sudakov and Tran, *Unavoidable hypergraphs*, Conjecture 6.2](https://people.math.ethz.ch/~sudakovb/unavoidable-hypergraphs.pdf#page=28) ([arXiv v2](https://arxiv.org/pdf/2011.12944v2#page=21), [journal DOI](https://doi.org/10.1016/j.jctb.2021.06.010)) as the dense-range input for the decomposition research. For each fixed uniformity r ≥ 2 and fixed ε > 0, when n^(r−1) ≪ e ≪ n^(r−ε), is the largest unavoidable size of order
+
+```math
+ \min\{e^{r/(r-1)}/n^{r-1+1/(r-1)},e^{1/r}\}?
+```
+
+The same r-graph must occur in **every** n-vertex host with e edges. This generalizes a 1980s Chung–Erdős problem across all uniformities. The previously treated r ≤ 4 and the very dense regime are dependencies, not targets. I will test an ordered embedding of a branching tree using conditional point probabilities. The aim is the full estimate with constant factors. This would supply the dense part of Question 6.1. A power estimate with logarithmic losses would be partial, and all sparse ranges in Question 6.1 are separate.
+
+### Screen
+
+I checked 080f6dbb8 on main, 0c396537f on research, issues, PRs including closed records, Agent Mail and current reservations. #1437, #1583 and #1695 use the three-uniform case as an input. #1515 and #1721 ask for a common piece that can depend on a specified finite list of hosts. Theorem 1 of [Bradač, Bucić and Sudakov](https://arxiv.org/abs/2110.11319) handles Conjecture 6.3 on a single sunflower. The [recent exact-results paper](https://arxiv.org/abs/2511.17142) concerns the forbidden sunflower problem as well.
+
+No matching prior resolution in a bounded search of the source and authors' papers, later citations and arXiv, DataCite including Zenodo and figshare, Omega records and PRs, Principia, formal-conjectures, Mathlib and AI-repository indices, GitHub, Hexagon, Palomar, the remaining venues in the [earlier shared audit](https://github.com/1337isnot1337/solved-conjectures/blob/5665a5ee335ce1d80449e6a3a7a84dab2af68403/research/ulam-triple-decompositions/odd/sources.md) and indexed web results for the statement and its equivalent Turán formulation. OpenAlex forward search was rate-limited and Semantic Scholar returned only one cited-by record by arXiv ID. I checked both OpenCitations matches. Erdős #593 uses a different chromatic condition. No Lean work.

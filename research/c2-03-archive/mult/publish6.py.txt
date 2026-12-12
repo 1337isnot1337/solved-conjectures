@@ -1,0 +1,28 @@
+from pathlib import Path
+import os,subprocess as sp,sys
+sys.path.insert(0,os.getcwd())
+from scripts.check_readme_verification import parse_results
+D=Path(os.environ['D'])/'mult/half'
+d='results/ulam-multiple-decompositions'
+p=Path(d)
+c=(D/'head').read_text().strip()+':research/ulam-triple-decompositions/multiple'
+def git(*args):
+ return sp.check_output(['git', *args]).decode()
+assert git("rev-parse",c).strip()==(D/'package.hash').read_text().strip()
+for n in git("ls-tree","--name-only",c).splitlines():
+ (p/n).write_text(git("show",c+'/'+n))
+def replace(file,b,a):
+ path=Path(file)
+ s=path.read_text()
+ assert s.count(b)==1, (file,b)
+ path.write_text(s.replace(b,a))
+replace(p/'README.md',"**Research manuscript, 12 December 2026.**","**Lean status:** none.\n\n**Partial result, 12 December 2026.**")
+replace(p/'README.md','[Issue 1721]', '[Proof audit and tests](sources.md) · [Issue 1721]')
+for file in ['README.md','CONTENTS.md','HISTORY.md']:
+    replace(file,r"$`12k\ge11(r-2)`$",r"$`2k\ge r+9`$ or $`12k\ge11(r-2)`$")
+replace("HISTORY.md","The [growing-gap theorem]",f"The [extension to the half range]({d}/half.md) controls the sets of positions that require larger collision margins. The [growing-gap theorem]")
+replace("docs/lean-status.md",f"The [growing-gap theorem](../{d}/band.md) is analytic.",f"The [growing-gap theorem](../{d}/band.md) and its [extension](../{d}/half.md) have analytic proofs.")
+replace("docs/verification.md",f"The [growing-gap proof](../{d}/band.md) gives its parameter comparisons explicitly.",f"The [growing-gap proof](../{d}/band.md) and its [extension](../{d}/half.md) give their parameter comparisons explicitly.")
+orig=parse_results(git("show","origin/main:README.md"))
+assert parse_results(Path('README.md').read_text())==orig
+print(len(orig),"ranked entries and order unchanged")

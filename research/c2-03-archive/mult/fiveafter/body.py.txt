@@ -1,0 +1,32 @@
+from pathlib import Path
+d=Path(__file__).parent
+key=lambda file:(d/file).read_text().strip()
+s=key('original.md')
+s=s.replace((d.parent/'sixafter/head').read_text().strip(),key('head'))
+link='https://github.com/1337isnot1337/solved-conjectures/blob/'+key('head')+'/research/unavoidable-hypergraphs/'
+s=s.replace('at least nine. For','at least eight. For')
+s=s.replace(r'In uniformity eight this proves the first phase through $`(2-\lambda)/2=\lambda/30`$ where $`e=n^{8-\lambda}`$.',f'The [eight-position proof]({link}eight-finish.md) completes the last two phases there.')
+s=s.replace('* The [entropy formula]',r'''* [Uniformity seven](LINKuniform-seven.md) is now covered for every edge count. The term $`(e/n^4)^{5/9}`$ is needed between $`n^{53/11}`$ and $`n^{41/8}`$. Triple systems on a subset of the host vertices give the new upper bound. The lower bound uses a [starting pair](LINKseven-start.md) and a [terminal selection](LINKseven-finish.md) with computer-assisted steps.
+* The [entropy formula]'''.replace('LINK',link))
+s=s.replace('5b066ddf727ff121ea95fedd97a1ca907ba5e60e',key('package.hash'))
+s=s.replace('Homelab passed the following on eaf0990aef4cd9601b0350752f50a1183d11d4d1, Python 3.14.6, markdown-it-py 4.2.0 and Pandoc 3.9.',r'''### Reproduction
+
+The following includes the publication checks, with Python 3.14.6, markdown-it-py 4.2.0 and Pandoc 3.9 on homelab. See the receipt below for which have run on each tree.''')
+s=s.replace('python3 -m pip install', 'python3 results/unavoidable-hypergraphs/branch_check.py\npython3 -m pip install')
+s=s.replace('python3 scripts/check_readme_verification.py',''.join('python3 results/unavoidable-hypergraphs/'+script+'.py '+engine+'\n' for script in ('seven_start','seven_finish','eight_pair') for engine in ('z3','cvc5'))+'python3 scripts/check_readme_verification.py')
+s=s[:s.index('The GitHub rendering check covered 26')]+r'''### Validation receipt
+
+The preceding source head `eaf0990aef4cd9601b0350752f50a1183d11d4d1` passed all 16 of its local checks including a full build and site audit, 1,404 pages and 75,701 formulas. The new head `HEAD` adds the #1815 supplement above on the same base. The result package matches research exactly. On the new head, the README, all seven non-SMT arithmetic scripts, GitHub rendering for 32 changed Markdown files relative to the base `c568ea65d`, the documentation check on 2,240 files, 13 site-builder tests and a project-renderer preview of all 518 formulas in the 11 changed package pages passed. The new sampler tested 547 and 279 orders. All three new solver scripts are byte-identical to those tested on homelab.
+
+SOLVERS
+
+Per [the integration plan](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7654830451) keep the source lineage stable and use the combined tree for the full site checks, hosted validation and coordinated merge. This head has no standalone full-site receipt. The separate discovery #1731 concerns the analytic dense theorem. Keep #1815 open. Live deployment remains a separate check.'''.replace('HEAD',key('pub.head'))
+all_done='cvc5 singleton 180 unsat' in key('finish-cvc5.log')
+answer='The starting-pair, seven-uniform finish and eight-uniform pair checks cover 2, 4 and 1 configurations. '
+if all_done:
+    answer+='Z3 and cvc5 returned `unsat` for each of these seven configurations, including internal cvc5 proof checking.'
+else:
+    answer+='Z3 returned `unsat` for all seven. Six cvc5 cases returned `unsat` with internal proof checking. The singleton case in seven is still running. Please hold the merge for the complete checks.'
+s=s.replace('SOLVERS',answer)
+assert 'at least eight' in s and 'remaining phases' not in s and key('head') in s
+(d/'pr.md').write_text(s+'\n')

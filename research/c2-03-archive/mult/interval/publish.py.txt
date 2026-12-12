@@ -1,0 +1,16 @@
+from pathlib import Path
+
+def edit(name, old, new):
+    p=Path(name)
+    s=p.read_text()
+    assert s.count(old)==1,(name,old)
+    p.write_text(s.replace(old,new))
+
+for file in ('CONTENTS.md','HISTORY.md'):
+    edit(file, 'A [supplement](results/unavoidable-hypergraphs/sparse.md) gives the sharp order over part of the adjacent interval for uniformities seven and higher.',
+        'The [adjacent interval](results/unavoidable-hypergraphs/interval.md) has two transitions for every fixed uniformity at least 241. A [shorter range](results/unavoidable-hypergraphs/sparse.md) is covered from uniformity seven.')
+edit('docs/lean-status.md','and a [subrange of Question 6.1](../results/unavoidable-hypergraphs/sparse.md).',
+     'and [the full next interval](../results/unavoidable-hypergraphs/interval.md) of Question 6.1 in sufficiently large fixed uniformity.')
+edit('docs/verification.md','in the adjacent interval.', 'in part of the adjacent interval. Run `python3 results/unavoidable-hypergraphs/interval_check.py` for the [two transitions](../results/unavoidable-hypergraphs/interval.md) over the whole interval in large uniformity.')
+cmd='          python3 results/unavoidable-hypergraphs/sparse_check.py'
+edit('.github/workflows/verify.yml',cmd,cmd+'\n'+cmd.replace('sparse_','interval_'))

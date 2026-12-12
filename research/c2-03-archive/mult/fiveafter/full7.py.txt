@@ -1,0 +1,42 @@
+from pathlib import Path
+
+p=Path('seven-first.md')
+s=p.read_text()
+s=s.replace(r'n^5\le e\le n^{57/11}',r'n^4\le e\le n^{57/11}')
+s=s.replace(r'K_j=n^{1-\lambda/(7-j)},\quad X=K_5',r'K_j=\max\{1,n^{1-\lambda/(7-j)}\},\quad X=K_5')
+s=s.replace(r'0\le\delta\le1/20',r'-1/6\le\delta\le1/20').replace(r'X=n^{\lambda\delta}',r'X=n^{\lambda\max\{0,\delta\}}')
+s=s.replace(r'\min\{n^{5/3-5\lambda/9},K_2\}',r'\min\{\max\{K_3,n^{5/3-5\lambda/9}\},K_2\}')
+s=s.replace(r'\min\{(e/n^4)^{5/9},(e/n^2)^{1/5}\}',r'\min\{\max\{(e/n^3)^{1/4},(e/n^4)^{5/9}\},(e/n^2)^{1/5}\}')
+s=s.replace('The terms cross at',r'The first transition is at $`\delta=-1/24`$, or $`e=n^{53/11}`$. The second occurs at')
+s=s.replace('gives $`O(K_2)`$ throughout this range.',r'gives $`O(K_2)`$ from $`n^{41/8}`$ to $`n^{57/11}`$.')
+s=s.replace(r't=2/9-2\delta/3,\quad p=(1-t)/2,\quad',r't=\min\{1/4,2/9-2\delta/3\},\quad p=(1-t)/2,\quad')
+s=s.replace(r'B=n^{1-\lambda p}',r'B=\max\{1,n^{1-\lambda p}\}')
+s=s.replace(r'Here $`S=n^{5/3-5\lambda/9}`$.',r'Here $`S=\max\{K_3,n^{5/3-5\lambda/9}\}`$.')
+s=s.replace('in one edge', 'in one edge')
+s=s.replace(r'For six vertices the bound is constant by the [same polynomial argument](first.md), using a field size comparable to n.',r'For six vertices the bound is constant. For clarity, the [same polynomial argument](first.md) works whenever $`\lambda/(7-j)\ge1`$, including j equal to six. Round the field size down from $`\eta n`$ to a power of two. The $`\gg n^7(\eta n)^{j-7}`$ edges suffice with a sufficiently small fixed $`\eta`$, and a j-set determines a block of bounded size. The random graph argument for bounded backward degree applies unchanged below $`n^5`$ since its host has more than e edges.')
+s=s.replace('A star forces',r'In the inequalities below write $`\delta_+=\max\{0,\delta\}`$. A star forces')
+s=s.replace(r'2\delta+t\le1/3',r'2\delta_++t\le1/3').replace(r'$\delta+t\le1/4',r'$\delta_++t\le1/4').replace(r'`\delta+t\le1/4',r'`\delta_++t\le1/4')
+s=s.replace(r'$`2t+3\delta\le1/2`$',r'$`2t+3\delta_+\le1/2`$')
+s=s.replace(r'W(B\sqrt X)^2=n^{3-\lambda}',r'W(B\sqrt X)^2\ge n^{3-\lambda}')
+s=s.replace(r'O(B K_4)=O(S)`$ edges since $`p+1/3=H+t`$',r'O(B K_4)=O(S)`$ edges since $`p+1/3\ge H+t`$ and $`K_4\le S`$')
+s=s.replace(r'The inequality follows from $`2t+5\delta/2\le1/2`$.',r'For $`B>1`$ the inequality follows from $`2t+5\delta_+/2\le1/2`$. For $`B=1`$ we also have $`X=1`$.')
+s=s.replace(r'For $`\delta\le1/30`$ keep t and p as above.',r'Through $`e=n^{53/11}`$ the [sunflower lower bound](first.md) gives $`\gg K_3`$. It uses the balanced seven-uniform case of [Bradač, Bucić and Sudakov, Theorem 1](https://people.math.ethz.ch/~sudakovb/sunflowers-turan-number.pdf#page=3) with kernel size three. The extremal bound $`O(n^3 k^4)`$ for k petals continues throughout this range.'+'\n\n'+r'For $`-1/24\le\delta\le1/30`$ keep t and p as above.')
+s=s.replace('They sum to $`H-t`$.',r'They sum to $`H-t`$. The normalization in the [interval criterion](interval-order.md) also works here for $`2\lt\lambda\le24/11`$, since the modular increment $`\lambda/7`$ still stays bounded away from one and the rescaling changes weights by $`O(1/\log n)`$.')
+p.write_text(s)
+p=Path('seven-start.md')
+s=p.read_text().replace(r'1/5\le t\le2/9',r'1/5\le t\le1/4')
+s=s[:s.index('Scale the weights by')]+r'''Scale weights by 120. The total is at most 120, each point of C costs above 24 over the other two, C has weight below 40, and all outside increments over C are at most 30. The arc threshold is 40. We will find Z and Y with bounds 45, 24 and 40 respectively, since $`120p\ge45`$ and $`120t\ge24`$.
+
+There are two tests.
+
+* If there is a directed path on three distinct points, let d be the fourth outside point. Its full increment is below 16, since after C the two steps of the path cost above 80 in total. Condition on d and replace it by a zero-weight placeholder. In other words use $`w'(A)=w(A\cup\{d\})-w(d)`$. The path inequalities and lower bounds on increments inside C persist. In this new weight C still has weight below 40 by the path. The other outside increments over C are at most $`30+16=46`$. A solution lifts since the original increments away from d are at most those in the new weight and the full increment at d is smaller than all three bounds.
+* Otherwise the arcs form two disjoint two-cycles. Following any arc by another must return to its tail. Every outside increment over C is below 16, since we can begin with that point and then charge an arc in each cycle. Order each cycle by decreasing singleton weight and put the larger first singleton in the first cycle.
+
+In both tests relabel C by decreasing singleton weight in the function being tested.
+
+'''+s[s.index('Here is the counterexample'):]
+a,b=s.split('Here is the counterexample')
+for i,j in [('35','45'),('18','24'),('30','40')]:
+ b=b.replace(i,j)
+p.write_text(a+'Here is the counterexample'+b)
+Path('seven_start.py').write_text(Path('allstart.py').read_text())

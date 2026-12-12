@@ -1,0 +1,34 @@
+from pathlib import Path
+import os
+p=Path(os.environ['f'])
+b=Path(__file__).parent
+for name in ('six.md','six_order.py'):
+    (p/name).write_text((b/name).read_text())
+x=p/'README.md'
+s=x.read_text().replace("interval and uniformity five","interval and uniformities five and six")
+marker='## Results below the dense range'
+assert s.count(marker)==1
+x.write_text(s.replace(marker,r"""The [six-uniform theorem](six.md) gives the order for **all edge counts** in uniformity six. Throughout $`n^4\le e\le n^5`$ the order is $`\min\{e^{5/6}/n^3,(e/n)^{1/5}\}`$. This supplement uses a [computer-assisted six-position lemma](six_order.py). The proof of Conjecture 6.2 itself does not require that computation.
+
+"""+marker))
+x=p/'entropy.md'
+x.write_text(x.read_text().replace('The [five-uniform order](five.md) evaluates the remaining interval in that uniformity.', 'The [five-uniform](five.md) and [six-uniform](six.md) orders evaluate the remaining intervals in those uniformities.'))
+x=p/'interval.md'
+x.write_text(x.read_text().rstrip()+r""" For separate estimates in small uniformities see [five](five.md) and [six](six.md). In particular, in uniformity six the $`K_2`$ term drops out.
+""")
+with (p/'sources.md').open("a") as x:
+    x.write(r"""
+## Full six-uniform order
+
+The same source and venue checks as for the first growing interval include the six-uniform case. The new [intermediate range](six.md) goes beyond the earlier bounds from sunflower Turán numbers. I found no matching earlier formula. The endpoint $`n^4`$ gives order $`n^{1/3}`$, not the $`n^{1/2}`$ that the two-transition expression for large r would predict. The two new hosts in the common-pair case are a product of two dimension-two systems and a system of labelled triples with a common group and modular sum zero. Their embeddings can differ. The order on the pattern, including the two common vertices, is the same for both. The upper transition $`d=8/19`$ also gives $`6u=4/5`$ in the lower bound.
+
+For the six-position lemma run the [two encodings](six_order.py) from this directory in a Python environment with the packages below.
+
+```sh
+python3 -m pip install z3-solver==5.5.0.0 cvc5==1.5.0
+python3 six_order.py z3
+python3 six_order.py cvc5
+```
+
+Both returned `180 unsat` on 12 December 2026. They share the constraints defining the weight function and the symmetry rule. The negated order tests are encoded separately. Each is over all real weights and all real s in the interval, with strict violations and no discretization. cvc5 runs with internal proof production and checking enabled. This is a computer-assisted step in the proof of the six-uniform lower bound. There is no independent mathematical review or Lean verification.
+""")

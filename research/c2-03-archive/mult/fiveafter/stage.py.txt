@@ -1,0 +1,52 @@
+from pathlib import Path
+import os
+d = Path(__file__).parent
+p = Path(os.environ['f'])
+for name in ('seven-first.md','seven-start.md','seven-finish.md','uniform-seven.md','seven_start.py','seven_finish.py','branch_check.py','eight-finish.md','eight-pair.md','eight_pair.py'):
+    x = (d.parent/'eightafter' if name.startswith('eight') else d)/name
+    s = x.read_text().replace(r'\delta_+', r'\delta_{+}')
+    s = s.replace('In particular at', 'In particular at')
+    if name == 'seven-start.md':
+        s = s.replace('It has size three or four by closedness and the two-position fact.', 'It has size at least three since both closures have size at least five. If it had size at least five, the two-position fact inside I at p and closedness would give an admissible pair. Thus it has size three or four.')
+    if name == 'eight-finish.md':
+        s = s.replace('With a singleton closure use its point as z.', 'With a singleton closure use its point as z.')
+        s = s.replace('In this latter case', 'With two such neighbours')
+    (p/name).write_text(s)
+
+for name in ('README.md','sparse.md','interval.md','entropy.md'):
+    x = p/name
+    old = x.read_text()
+    s = old.replace(r'r\ge9',r'r\ge8').replace(r'For $`q\ge8`$ we prove',r'For $`q\ge7`$ we prove')
+    s = s.replace('and uniformities five and six', 'and uniformities five through seven')
+    s = s.replace('## Results below the dense range',r'''The [seven-uniform theorem](uniform-seven.md) gives the order for **all edge counts** in uniformity seven. An extra transition crosses the threshold at $`n^5`$. Between $`n^{53/11}`$ and $`n^{41/8}`$ the order is $`(e/n^4)^{5/9}`$. Three restrictions on triples and a [starting pair lemma](seven-start.md) account for this phase. The latter lemma also enters the eight-uniform argument.
+
+## Results below the dense range''')
+    s = s.replace('and the first phase in eight. The cases', 'and the first phase in eight. The [remaining phases in eight](eight-finish.md) use a two-point closure check. The cases')
+    s = s.replace('The [five-uniform](five.md) and [six-uniform](six.md) orders', 'The [five-uniform](five.md), [six-uniform](six.md) and [seven-uniform](uniform-seven.md) orders')
+    s = s.replace('See the [additional exact checks](middle_check.py).', 'The [eight-uniform argument](eight-finish.md) completes this case. See the [additional exact checks](middle_check.py) and [direct tests](branch_check.py).')
+    s = s.replace('see [five](five.md) and [six](six.md).', 'see [five](five.md), [six](six.md) and [seven](uniform-seven.md).')
+    assert old != s
+    x.write_text(s)
+
+with (p/'sources.md').open('a') as x:
+    x.write(r"""
+## Seven-uniform order and the full adjacent interval
+
+The [seven-uniform transition table](uniform-seven.md) and the [completion in uniformity eight](eight-finish.md) continue the same [Question 6.1](https://github.com/1337isnot1337/solved-conjectures/issues/1815#issuecomment-7654249527). The preceding primary and alternative-name checks apply. I repeated the bounded search for these uniformities, the intermediate edge counts, the sunflower centre of size three and possible consequences of the general extremal theorem. The published sunflower lower bound continues to the first new transition. The first phase of the higher-uniformity formula fails in uniformity seven, where the [restrictions on triples](seven-first.md) save a power. I found no earlier determination of these orders. The proof for the last two phases in eight also uses the [starting pair lemma](seven-start.md) with no assumption on the individual increment cap.
+
+For the seven-uniform upper bound I checked that each group of edges can be split by positions in all three embeddings at once. The earlier-neighbour order is fixed on the pattern. Once the first two positions are common, a vertex in position three or four determines the first four up to bounded choice in the sum-zero case with last special position four. For the lower bounds I checked the terminal placeholders in [the four-point reduction](seven-finish.md), the conditioning in the path case of the initial pair lemma and the small outside increments in the [six-point closure](eight-finish.md). The [arithmetic script](branch_check.py) checks 15 seven-uniform parameters, five eight-uniform parameters and all interval inequalities for 547 and 279 sample orders respectively.
+
+Run the following with the exact solver versions given above.
+
+```sh
+python3 branch_check.py
+python3 seven_start.py z3
+python3 seven_start.py cvc5
+python3 seven_finish.py z3
+python3 seven_finish.py cvc5
+python3 eight_pair.py z3
+python3 eight_pair.py cvc5
+```
+
+The counterexample searches are over **all real weights** subject to the stated hypotheses. The [starting pair checker](seven_start.py) tests 21 pairs in each of the disjoint-cycle and path cases. The [last phases in seven](seven_finish.py) test 198, 690, 60 and 180 orders in the four-point, five-point, pair and singleton cases respectively. The [pair in eight](eight_pair.py) tests 180 orders. Both solvers must report `unsat` in each case. The scripts share reductions and symmetry choices. cvc5 also checks proofs internally. These are computer-assisted supplements. No independent mathematical review or Lean verification is claimed.
+""")

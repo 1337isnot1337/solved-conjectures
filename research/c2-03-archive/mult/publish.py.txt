@@ -1,0 +1,42 @@
+import os, sys, re, json, shutil, subprocess as sp
+from pathlib import Path
+sys.path.insert(0,os.getcwd())
+from scripts.check_readme_verification import parse_results
+
+D=Path(os.environ['D'])
+s='ulam-multiple-decompositions'
+path='results/'+s
+f='research/ulam-triple-decompositions/multiple'
+commit='c41d1c6f05d1772a0f3b8825b938974168c05067'
+title="Simultaneous Ulam decompositions in higher uniformity"
+assert s not in Path('CONTENTS.md').read_text()
+assert not Path(path).exists()
+Path(path).mkdir()
+def git(*args):
+ return sp.check_output(['git',*args]).decode()
+for file in git('ls-tree','--name-only',commit+':'+f).splitlines():
+ p=Path(path)/file
+ p.write_text(git('show',commit+':'+f+'/'+file))
+p=Path(path)/'README.md'
+p.write_text(p.read_text().replace("**Research manuscript, 12 December 2026.**", "**Lean status:** none.\n\n**Partial result, 12 December 2026.**").replace('remains open here in uniformities at least five.','remains open here in uniformities at least five. [Proof audit and tests](sources.md) ·'))
+p=Path(path)/'sources.md'
+p.write_text(p.read_text().replace('*Decompositions of hypergraphs','*Minimal decompositions of hypergraphs'))
+def add(file,mark,row,before=True):
+ p=Path(file)
+ lines=p.read_text().splitlines(keepends=True)
+ hits=[k for k,v in enumerate(lines) if mark in v]
+ assert len(hits)==1,(file,mark,hits)
+ lines.insert(hits[0]+int(not before),row+'\n')
+ p.write_text(''.join(lines))
+old=parse_results(Path('README.md').read_text())
+add('README.md','- [Bollobás–Eldridge–Catlin conjecture](results/bec-matched-triangle-factors/)',f'- [{title}]({path}/). The sharp order, including logarithms, holds for every fixed number of four-uniform systems and whenever the input count is at least the uniformity. The remaining cases have at least three but fewer inputs than the uniformity, which is at least five.',False)
+assert parse_results(Path('README.md').read_text())==old
+add('CONTENTS.md','- **Bollobás–Eldridge–Catlin conjecture (partial).**',f'\n- **{title} (partial).** The worst-case order is determined for every fixed input count at least the uniformity and for three four-uniform systems. The other multiple-input cases in uniformity five or higher have a general lower bound. [Proof]({path}/) · [Source and argument audit]({path}/sources.md). No independent review or Lean verification.',False)
+label='## Bollobás–Eldridge–Catlin matched clusters (partial results)'
+add('docs/lean-status.md',label,f'## {title} (partial result)\n\nNot formalized. The [written proofs](../{path}/) use the [dense unavoidable hypergraph theorem](https://github.com/1337isnot1337/solved-conjectures/issues/1731) and include [supplemental finite checks](../{path}/sources.md).\n')
+add('docs/verification.md',label,f'## {title} (partial result)\n\nRun `python3 {path}/check.py` and `python3 {path}/four_check.py` to check the sparse orders, row choices and switching counts on the stated families. The [written proof](../{path}/) and [audit](../{path}/sources.md) give the general argument and its scope.\n')
+add('HISTORY.md','# History\n',f'\n## 12 December 2026 — {title}\n\nThe [partial theorem]({path}/) gives the sharp order for all fixed input counts at least the uniformity and for three four-uniform systems, improving the bounds of Chung, Erdős and Graham. The [examples]({path}/examples.md) also apply with fewer inputs in higher uniformity. [Issue 1721](https://github.com/1337isnot1337/solved-conjectures/issues/1721) tracks the remaining cases.',False)
+add('.github/workflows/verify.yml','- name: Check the strong six-cycle construction',f'      - name: Check simultaneous Ulam projections and switches\n        run: |\n          python3 {path}/check.py\n          python3 {path}/four_check.py')
+add('scripts/build_site.py','PARTIAL_CATEGORIES = {',f'    "{s}": "Graph theory and discrete geometry",',False)
+add('site/search-aliases.json','"erdos-36-minimum-overlap":',f'  "{s}": ["Chung Erdos Graham", "U-decompositions", "simultaneous Ulam", "isomorphic subhypergraphs", "common edge partitions", "10.1016/0097-3165(82)90023-1"],')
+print(len(old),json.loads(Path("site/search-aliases.json").read_text())[s])

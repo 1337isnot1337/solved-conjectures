@@ -1,0 +1,18 @@
+import ast,itertools as it
+from fractions import Fraction as F
+import sys
+w=[F(x)/6 for x in ast.literal_eval(open(sys.argv[1]).readlines()[1])]
+p=[1<<i for i in range(7)]
+c=lambda x,A:w[x+A]-w[A]
+for j in range(1,8):
+ a=sorted(((float(w[sum(Q)]),''.join(str(x.bit_length()) for x in Q)) for Q in it.combinations(p,j)),reverse=True)
+ print(j,[x[1]+':%.2f'%x[0] for x in a[:10]])
+V=sum(p)
+print('full: ',list(map(lambda x:float(c(x,V-x)),p)))
+for Z in it.combinations(p,2):
+ A=sum(Z)
+ P=max(c(x,A) for x in p if x not in Z)
+ E=[x for x in p if x not in Z and c(x,A)<=2]
+ if len(E)<3:continue
+ D,Y=min((max(c(x,V-sum(Y)) for x in Y),Y)for Y in it.combinations(E,3))
+ print(Z, round(float(P),3),round(float(D),3),Y, 'margin',round(float(7-P-D),3))

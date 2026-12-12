@@ -1,0 +1,16 @@
+from pathlib import Path
+exec(Path('../bd/search.py').read_text().split("run({'ss':")[0])
+terms=['"generalized stars" "hypergraphs"', '"generalised stars" "Turán"', 'hypergraphs AND Bucić AND Draganić AND stars', '"unavoidable hypergraphs"', 'creators.name:Bucić AND stars']
+for i,t in enumerate(terms):
+ run({'dc'+str(i):'https://api.datacite.org/dois?query='+q(t)+'&page%5Bsize%5D=50',
+      'hex'+str(i):'https://hexagonmath.org/api/v1/works?q='+q(t.replace('"','').split(" AND ")[0])+'&per_page=100',
+      'pal'+str(i):'https://data.palomar-registry.org/api/v1/results?q='+q(t.replace('"',''))})
+run({'val':'https://api.datacite.org/dois?query='+q('prefix:10.83295 AND ("generalized stars" OR "generalised stars")')+'&page%5Bsize%5D=50',
+     'arxiv':'https://export.arxiv.org/api/query?search_query='+q('all:"generalised stars" OR all:"generalized stars" OR all:"unavoidable hypergraphs"')+'&max_results=70&sortBy=submittedDate&sortOrder=descending',
+     'ss':'https://api.semanticscholar.org/graph/v1/paper/arXiv:2011.12944/citations?fields=title,abstract,year,externalIds&limit=1000',
+     'oc':'https://api.opencitations.net/index/v2/citations/doi:10.1016/j.jctb.2021.06.010',
+     'oa':'https://api.openalex.org/works?filter=cites:'+json.loads(Path('../bd/audit/oa').read_text())['id'].rsplit('/',1)[-1]+'&per_page=100&select=title,id,doi,abstract_inverted_index'})
+queries=['repo:1337isnot1337/solved-conjectures "generalized stars"','repo:1337isnot1337/solved-conjectures "generalised stars"','repo:1337isnot1337/solved-conjectures "unavoidable hypergraphs"','"generalised stars" hypergraphs Turan','"generalized stars" hypergraphs Turan','"Question 6.4" hypergraphs Bucić','repo:google-deepmind/formal-conjectures "generalized stars"','repo:lefttosolve2/open-math-agents "generalized stars"','repo:TheJustinSunPrize/awards "generalized stars"','repo?generalised stars hypergraphs','repo?generalized stars Turan']
+for i,t in enumerate(queries):
+ run({'gh'+str(i):'gh search/'+('repositories' if t.startswith('repo?') else 'issues')+'?q='+q(t.removeprefix('repo?'))+'&per_page=90'})
+ time.sleep(3)

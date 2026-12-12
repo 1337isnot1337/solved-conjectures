@@ -1,0 +1,15 @@
+from pathlib import Path
+import os
+p=Path(os.environ['f'])
+b=Path(__file__).parent
+for name in ('middle.md','middle-heavy.md','middle_check.py','eight.md'):
+    (p/name).write_text((b/name).read_text())
+for name in ('README.md','sparse.md','interval.md','entropy.md','sources.md'):
+    x=p/name
+    old=x.read_text()
+    s=old.replace(r'r\ge12',r'r\ge11').replace(r'q\ge11',r'q\ge10').replace(r'11\le q\le14',r'10\le q\le14')
+    s=s.replace('For $`q=10`$ the construction','For $`q=9`$ the construction').replace('twelve through fifteen','eleven through fifteen').replace('first phase in eleven','first phase in ten').replace('sixteen to twelve','sixteen to eleven')
+    s=s.replace('1,194 sample orders','1,443 sample orders').replace('first transition in uniformity eleven','first transition in uniformity ten')
+    s=s.replace('The tests include the exceptional four-set inequalities','The tests include the [eight-position bounds](eight.md), the exceptional four-set inequalities')
+    assert s!=old
+    x.write_text(s)

@@ -1,0 +1,37 @@
+from pathlib import Path
+import os,subprocess as sp,sys
+sys.path.insert(0,os.getcwd())
+from scripts.check_readme_verification import parse_results
+D=Path(os.environ['D'])/'mult/critical'
+d='results/ulam-multiple-decompositions'
+p=Path(d)
+c=(D/'head').read_text().strip()+':research/ulam-triple-decompositions/multiple'
+def git(*args):
+ return sp.check_output(['git', *args]).decode()
+assert git("rev-parse",c).strip()==(D/'package.hash').read_text().strip()
+for n in git("ls-tree","--name-only",c).splitlines():
+ (p/n).write_text(git("show",c+'/'+n))
+def replace(file,b,a):
+ path=Path(file)
+ s=path.read_text()
+ assert s.count(b)==1, (file,b)
+ path.write_text(s.replace(b,a))
+replace(p/'README.md',"**Research manuscript, 12 December 2026.**","**Lean status:** none.\n\n**Partial result, 12 December 2026.**")
+replace(p/'README.md','remains open here in uniformities at least five.', 'remains open here in uniformities at least five. [Proof audit and tests](sources.md) ·')
+replace("README.md","holds for every fixed number of four-uniform systems and whenever the input count is at least the uniformity. The remaining cases have at least three but fewer inputs than the uniformity, which is at least five.","holds in uniformity four and whenever the fixed input count is at least one less than the uniformity. The first remaining case is three systems of five-sets.")
+replace("CONTENTS.md","every fixed input count at least the uniformity and for three four-uniform systems.","all fixed input counts at least one less than the uniformity, in uniformities four and above.")
+replace("HISTORY.md","all fixed input counts at least the uniformity and for three four-uniform systems,","all fixed input counts at least one less than the uniformity in uniformities four and above,")
+replace("docs/lean-status.md","use the [dense unavoidable hypergraph theorem]",f"include the [one-fewer-input case](../{d}/one-less.md), use the [dense unavoidable hypergraph theorem]")
+replace("docs/verification.md",f"Run `python3 {d}/check.py` and `python3 {d}/four_check.py` to check the sparse orders, row choices and switching counts on the stated families.",f"Run the four commands below to check the sparse orders, row choices and switching counts on the stated families.")
+replace("docs/verification.md",f"## {chr(66)}ollobás–Eldridge–Catlin matched clusters (partial results)",f"""```sh
+python3 {d}/check.py
+python3 {d}/four_check.py
+python3 {d}/strip_check.py
+python3 {d}/one_less_check.py
+```
+
+## Bollobás–Eldridge–Catlin matched clusters (partial results)""")
+replace(".github/workflows/verify.yml",f"          python3 {d}/four_check.py",f"          python3 {d}/four_check.py\n          python3 {d}/strip_check.py\n          python3 {d}/one_less_check.py")
+orig=parse_results(git("show","origin/main:README.md"))
+assert parse_results(Path('README.md').read_text())==orig
+print(len(orig),"ranked entries and order unchanged")

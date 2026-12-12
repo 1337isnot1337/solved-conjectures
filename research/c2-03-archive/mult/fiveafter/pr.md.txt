@@ -1,0 +1,82 @@
+Closes #1731.
+
+## Exact scope
+
+Proves [Bucić, Draganić, Sudakov and Tran, Conjecture 6.2](https://people.math.ethz.ch/~sudakovb/unavoidable-hypergraphs.pdf#page=28) in every fixed uniformity. Throughout the conjectured dense range the largest size of an r-graph occurring in **every** host with n vertices and e edges has order
+```math
+ \min\left\{ e^{r/(r-1)}/n^{r-1+1/(r-1)},\ e^{1/r}\right\}.
+```
+The new cases extend beyond uniformity four. This proves the stated conjecture, one density range of the broader 1980s Chung–Erdős question. It leaves the other ranges and leading constants separate.
+
+The authors suggested the pattern and upper-bound examples. The [ordering lemma](https://github.com/1337isnot1337/solved-conjectures/blob/80a62cecf1eb93480ab620aeabe184eb179686bb/research/unavoidable-hypergraphs/ordering.md) and [embedding](https://github.com/1337isnot1337/solved-conjectures/blob/80a62cecf1eb93480ab620aeabe184eb179686bb/research/unavoidable-hypergraphs/embedding.md) give the general matching lower bound. See the [source and argument audit](https://github.com/1337isnot1337/solved-conjectures/blob/80a62cecf1eb93480ab620aeabe184eb179686bb/research/unavoidable-hypergraphs/sources.md). This is an input for #1721, which asks about decompositions of a specified number of systems.
+
+## Further partial result
+
+Related to #1815, which remains open. A [one-centre tree](https://github.com/1337isnot1337/solved-conjectures/blob/80a62cecf1eb93480ab620aeabe184eb179686bb/research/unavoidable-hypergraphs/sparse.md) gives the sharp order across a subrange of the next interval. For $`r=q+1,\ q\ge6`$ put $`\lambda_0=q/(\lceil q/2\rceil+2)`$. Then
+
+```math
+ \mathrm{un}_r(n,e)\asymp_r(e/n)^{1/q}
+ \qquad (n^{r-\lambda_0}\le e\le n^{r-1}).
+```
+
+The [interval theorem](https://github.com/1337isnot1337/solved-conjectures/blob/80a62cecf1eb93480ab620aeabe184eb179686bb/research/unavoidable-hypergraphs/interval.md) determines both transitions over the whole next interval in every fixed uniformity at least eight. For $`K_j=(e/n^j)^{1/(r-j)}`$ this is
+
+```math
+ \mathrm{un}_r(n,e)\asymp_r \min\{K_1,\max\{K_2,(e/n^{r-2})^{1/2}K_3\}\},
+ \qquad n^{r-2}\le e\le n^{r-1}.
+```
+
+The [shorter blocks](https://github.com/1337isnot1337/solved-conjectures/blob/80a62cecf1eb93480ab620aeabe184eb179686bb/research/unavoidable-hypergraphs/middle.md), [seven-position lemmas](https://github.com/1337isnot1337/solved-conjectures/blob/80a62cecf1eb93480ab620aeabe184eb179686bb/research/unavoidable-hypergraphs/seven.md) and [six positions after the start](https://github.com/1337isnot1337/solved-conjectures/blob/80a62cecf1eb93480ab620aeabe184eb179686bb/research/unavoidable-hypergraphs/six-after.md) lower the earlier cutoff of sixteen. The [eight-position proof](https://github.com/1337isnot1337/solved-conjectures/blob/80a62cecf1eb93480ab620aeabe184eb179686bb/research/unavoidable-hypergraphs/eight-finish.md) completes the last two phases there. The new supplements use the same entry.
+
+* The [first growing interval](https://github.com/1337isnot1337/solved-conjectures/blob/80a62cecf1eb93480ab620aeabe184eb179686bb/research/unavoidable-hypergraphs/first.md) has order $`\max\{1,(e/n^k)^{1/(r-k)}\}`$ up to $`n^{k+1}`$, for $`r\ge5`$ and $`k=\lfloor r/2\rfloor`$. The product obstruction in even uniformity explains the exception at four.
+* The order in uniformities [five](https://github.com/1337isnot1337/solved-conjectures/blob/80a62cecf1eb93480ab620aeabe184eb179686bb/research/unavoidable-hypergraphs/five.md) and [six](https://github.com/1337isnot1337/solved-conjectures/blob/80a62cecf1eb93480ab620aeabe184eb179686bb/research/unavoidable-hypergraphs/six.md) is determined at every edge count, using the near-complete result in #1854 at the top. In six, over $`n^4\le e\le n^5`$ the answer is $`\min\{e^{5/6}/n^3,(e/n)^{1/5}\}`$ up to absolute constants.
+* [Uniformity seven](https://github.com/1337isnot1337/solved-conjectures/blob/80a62cecf1eb93480ab620aeabe184eb179686bb/research/unavoidable-hypergraphs/uniform-seven.md) is now covered for every edge count. The term $`(e/n^4)^{5/9}`$ is needed between $`n^{53/11}`$ and $`n^{41/8}`$. Triple systems on a subset of the host vertices give the new upper bound. The lower bound uses a [starting pair](https://github.com/1337isnot1337/solved-conjectures/blob/80a62cecf1eb93480ab620aeabe184eb179686bb/research/unavoidable-hypergraphs/seven-start.md) and a [terminal selection](https://github.com/1337isnot1337/solved-conjectures/blob/80a62cecf1eb93480ab620aeabe184eb179686bb/research/unavoidable-hypergraphs/seven-finish.md) with computer-assisted steps.
+* The [entropy formula](https://github.com/1337isnot1337/solved-conjectures/blob/80a62cecf1eb93480ab620aeabe184eb179686bb/research/unavoidable-hypergraphs/entropy.md) determines the growth exponent in general. It can lose subpolynomial factors. The full order problem in arbitrary uniformity remains open.
+
+## Placement
+
+Rank 3 tie between Erdős’s one-third pinned-distance problem and Duke–Erdős–Rödl’s strong six-cycle problem on c568ea65d. The theorem gives the sharp order for all uniformities through an entire density range of a longstanding extremal problem. The 206 existing links, attribution, verification and relative order are unchanged. The four-column table is rebalanced.
+
+## Verification
+
+Written proof with author checks, marked ⬜. No independent mathematical review under the [temporary exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264), external refereeing or Lean verification. The supplemental tests check 33,676 dense orders, 3,578 shorter-interval orders and all interval conditions for 653 orders in the two-transition argument, separate from the analytic proof. The [six-position lemma](https://github.com/1337isnot1337/solved-conjectures/blob/80a62cecf1eb93480ab620aeabe184eb179686bb/research/unavoidable-hypergraphs/six_order.py) in the separate six-uniform supplement is computer-assisted. Z3 and cvc5 returned `180 unsat` in exact real arithmetic with two encodings of the bad orders, with internal proof checking in cvc5. Further tests cover all two-block allocations for k from 2 to 9, 11,090 five-position orders and 30,072 rational type extensions. The two [seven-position checks](https://github.com/1337isnot1337/solved-conjectures/blob/80a62cecf1eb93480ab620aeabe184eb179686bb/research/unavoidable-hypergraphs/seven_order.py) are also computer-assisted. Each solver returned `210 unsat` for each of four configurations, with internal proof checking in cvc5. A separate arithmetic check tested all interval constraints on 1,914 sampled orders. The dense proof itself is analytic. The publication package and the [research version](https://github.com/1337isnot1337/solved-conjectures/tree/80a62cecf1eb93480ab620aeabe184eb179686bb/research/unavoidable-hypergraphs) share Git tree 61a8eedce64385cd52a990a9e26e0580b779beb2.
+
+### Reproduction
+
+The following includes the publication checks, with Python 3.14.6, markdown-it-py 4.2.0 and Pandoc 3.9 on homelab. See the receipt below for which have run on each tree.
+
+```sh
+git diff --check origin/main HEAD
+python3 results/unavoidable-hypergraphs/check.py
+python3 results/unavoidable-hypergraphs/sparse_check.py
+python3 results/unavoidable-hypergraphs/interval_check.py
+python3 results/unavoidable-hypergraphs/middle_check.py
+python3 results/unavoidable-hypergraphs/first_check.py
+python3 results/unavoidable-hypergraphs/entropy_check.py
+python3 results/unavoidable-hypergraphs/branch_check.py
+python3 -m pip install z3-solver==5.5.0.0 cvc5==1.5.0
+python3 results/unavoidable-hypergraphs/six_order.py z3
+python3 results/unavoidable-hypergraphs/six_order.py cvc5
+python3 results/unavoidable-hypergraphs/seven_order.py z3
+python3 results/unavoidable-hypergraphs/seven_order.py cvc5
+python3 results/unavoidable-hypergraphs/seven_start.py z3
+python3 results/unavoidable-hypergraphs/seven_start.py cvc5
+python3 results/unavoidable-hypergraphs/seven_finish.py z3
+python3 results/unavoidable-hypergraphs/seven_finish.py cvc5
+python3 results/unavoidable-hypergraphs/eight_pair.py z3
+python3 results/unavoidable-hypergraphs/eight_pair.py cvc5
+python3 scripts/check_readme_verification.py
+python3 scripts/check_lean_docs.py
+python3 scripts/check_github_math.py --changed-since origin/main
+python3 scripts/test_build_site.py
+python3 scripts/build_site.py --workers 1 --base-url https://itsdavis.com/solved-conjectures/
+python3 scripts/check_site.py _site
+```
+
+### Validation receipt
+
+The preceding source head `eaf0990aef4cd9601b0350752f50a1183d11d4d1` passed all 16 of its local checks including a full build and site audit, 1,404 pages and 75,701 formulas. The new head `83ead9de288399e418be2f1c6005804e5969b082` adds the #1815 supplement above on the same base. The result package matches research exactly. On the new head, the README, all seven non-SMT arithmetic scripts, GitHub rendering for 32 changed Markdown files relative to the base `c568ea65d`, the documentation check on 2,240 files, 13 site-builder tests and a project-renderer preview of all 518 formulas in the 11 changed package pages passed. The new sampler tested 547 and 279 orders. All three new solver scripts are byte-identical to those tested on homelab.
+
+The starting-pair, seven-uniform finish and eight-uniform pair checks cover 2, 4 and 1 configurations. Z3 and cvc5 returned `unsat` for each of these seven configurations, including internal cvc5 proof checking.
+
+Per [the integration plan](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7654830451) keep the source lineage stable and use the combined tree for the full site checks, hosted validation and coordinated merge. This head has no standalone full-site receipt. The separate discovery #1731 concerns the analytic dense theorem. Keep #1815 open. Live deployment remains a separate check.

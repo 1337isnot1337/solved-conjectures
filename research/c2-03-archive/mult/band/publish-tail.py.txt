@@ -1,0 +1,9 @@
+replace("README.md",r"whenever the input count is at least $`r-2`$ in uniformity r.",r"whenever the input count k and uniformity r satisfy $`12k\ge11(r-2)`$ with $`k\ge3`$ and $`r\ge4`$.")
+for file in ['CONTENTS.md','HISTORY.md']:
+    replace(file,r"all fixed $`k\ge r-2`$ with at least three inputs",r"all fixed $`12k\ge11(r-2)`$ with at least three inputs")
+replace("HISTORY.md","The [extension to two fewer inputs]",f"The [growing-gap theorem]({d}/band.md) uses a one-centre tree below the critical range. The [extension to two fewer inputs]")
+replace("docs/lean-status.md",f"The [two-fewer-input case](../{d}/two.md)",f"The [growing-gap theorem](../{d}/band.md) is analytic. The [two-fewer-input case](../{d}/two.md)")
+replace("docs/verification.md","The first five commands check the sparse orders",f"The [growing-gap proof](../{d}/band.md) gives its parameter comparisons explicitly. The first five commands check the sparse orders")
+orig=parse_results(git("show","origin/main:README.md"))
+assert parse_results(Path('README.md').read_text())==orig
+print(len(orig),"ranked entries and order unchanged")

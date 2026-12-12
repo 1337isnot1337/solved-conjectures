@@ -1,0 +1,18 @@
+from pathlib import Path
+import os
+p=Path(os.environ['f'])
+b=Path(__file__).parent
+for name in ('interval-select.md','interval-order.md','interval_check.py'):
+    (p/name).write_text((b/name).read_text())
+for name in ('README.md','sparse.md','interval.md'):
+    x=p/name
+    s=x.read_text().replace(r'r\ge241',r'r\ge16').replace(r'q\ge240',r'q\ge15')
+    assert s!=x.read_text()
+    x.write_text(s.replace('For the case of small weights on small sets we give a separate [closure argument](interval-ends.md).','It uses a [closure argument](interval-ends.md) and [selection from five positions](interval-select.md) to control the two ends of the tree.'))
+x=p/'sources.md'
+s=x.read_text()
+i=s.index("Run `python3 interval_check.py`")
+x.write_text(s[:i]+r"""The [selection argument](interval-select.md) shortens the tree construction from [the first version](https://github.com/1337isnot1337/solved-conjectures/blob/12c90d8df4224dae215db85b4c4c53d958bbdf2d/research/unavoidable-hypergraphs/interval-order.md) and improves the cutoff to $`r\ge16`$. The delicate case is four low positions. If one is used in the middle block, the witness forcing that choice already accounts for more than two thirds of a unit outside the three terminal positions. The same weight cannot be spent again to violate a terminal bound.
+
+Run `python3 interval_check.py` for [exact calculations](interval_check.py) with both transitions, their midpoint and both density endpoints at q equal to 15, 16, 17, 20, 24 and 36. The program checks every interval of 653 orders. It finds starting positions by direct search and tests choices of the middle and final positions. Specific examples force the second trial block and the four-low-position witness. The examples are positive sums of convex functions of intersection sizes scaled to the required total, excluding profiles violating the increment cap. The analytic argument covers all admissible profiles. No independent review, refereeing or Lean verification.
+""")

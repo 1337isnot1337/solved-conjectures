@@ -1,0 +1,33 @@
+from pathlib import Path
+import os,subprocess as sp,sys
+sys.path.insert(0,os.getcwd())
+from scripts.check_readme_verification import parse_results
+D=Path(os.environ['D'])/'mult/five'
+d='results/ulam-multiple-decompositions'
+p=Path(d)
+c=(D/'head').read_text().strip()+':research/ulam-triple-decompositions/multiple'
+def git(*args):
+ return sp.check_output(['git', *args]).decode()
+assert git("rev-parse",c).strip()==(D/'package.hash').read_text().strip()
+for n in git("ls-tree","--name-only",c).splitlines():
+ (p/n).write_text(git("show",c+'/'+n))
+def replace(file,b,a):
+ path=Path(file)
+ s=path.read_text()
+ assert s.count(b)==1, (file,b)
+ path.write_text(s.replace(b,a))
+replace(p/'README.md',"**Research manuscript, 12 December 2026.**","**Lean status:** none.\n\n**Partial result, 12 December 2026.**")
+replace(p/'README.md','remains open here in uniformities at least six.', 'remains open here in uniformities at least six. [Proof audit and tests](sources.md) ·')
+replace("README.md","holds in uniformity four and whenever the fixed input count is at least one less than the uniformity. The first remaining case is three systems of five-sets.","holds for every fixed input count in uniformities four and five and whenever the input count is at least one less than the uniformity. Three systems of five-sets use a computer-assisted proof. The remaining cases start in uniformity six.")
+replace("CONTENTS.md","The other multiple-input cases in uniformity five or higher have a general lower bound.",f"The [three-input five-uniform theorem]({d}/five.md) has a computer-assisted proof. The other multiple-input cases in uniformity six or higher have a general lower bound.")
+replace("HISTORY.md","improving the bounds of Chung, Erdős and Graham.",f"improving the bounds of Chung, Erdős and Graham. The [computer-assisted extension]({d}/five.md) settles the order for three systems of five-sets.")
+replace("docs/lean-status.md",f"include the [one-fewer-input case](../{d}/one-less.md), use",f"include the [one-fewer-input case](../{d}/one-less.md) and use")
+replace("docs/lean-status.md",f"and include [supplemental finite checks](../{d}/sources.md).",f"with [supplemental finite checks](../{d}/sources.md). The [three-system theorem on five-sets](../{d}/five.md) requires a computer-assisted ordering lemma.")
+replace("docs/verification.md","Run the four commands below to check the sparse orders, row choices and switching counts on the stated families.",f"The first four commands check the sparse orders, row choices and switching counts on the stated families. The [five-set ordering lemma](../{d}/five-sparse.md) requires exact real linear arithmetic. Install the indicated versions in an isolated Python environment and check that both solvers report `unsat` for all three cases.")
+install='python3 -m pip install z3-solver==5.5.0.0 cvc5==1.5.0'
+for file,indent in [('docs/verification.md',''),('.github/workflows/verify.yml','          ')]:
+ cmd=f'{indent}python3 {d}/one_less_check.py'
+ replace(file,cmd,cmd+'\n'+indent+install+'\n'+indent+f'python3 {d}/five_order.py z3\n'+indent+f'python3 {d}/five_order.py cvc5')
+orig=parse_results(git("show","origin/main:README.md"))
+assert parse_results(Path('README.md').read_text())==orig
+print(len(orig),"ranked entries and order unchanged")

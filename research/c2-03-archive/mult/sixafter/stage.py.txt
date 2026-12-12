@@ -1,0 +1,22 @@
+from pathlib import Path
+import os
+d=Path(__file__).parent
+p=Path(os.environ['f'])
+exec(compile((d.parent/'seven'/'stage.py').read_bytes(),'stage.py','exec'),{'__file__':str(d.parent/'seven'/'stage.py')})
+for name in ('six-after.md','middle_check.py'):
+    (p/name).write_text((d/name).read_text())
+for name in ('README.md','sparse.md','interval.md','entropy.md','sources.md'):
+    x=p/name
+    old=x.read_text()
+    s=old.replace(r'r\ge10',r'r\ge9').replace(r'q\ge9',r'q\ge8')
+    s=s.replace('The [intermediate construction](middle.md) and [shorter block](seven.md) cover uniformities ten through fifteen and the first phase in nine.', 'The [intermediate construction](middle.md), [shorter block](seven.md) and [six-position continuation](six-after.md) cover uniformities nine through fifteen and the first phase in eight.')
+    s=s.replace('In this last case it proves',r'The [six-position continuation](six-after.md) completes $`q=8`$. For $`q=7`$ it proves')
+    s=s.replace('1,697 sample orders','1,914 sample orders').replace('first transition in uniformity nine and both in uniformities ten through fifteen','first transition in uniformity eight and both in uniformities nine through fifteen')
+    assert s!=old
+    x.write_text(s)
+with (p/'sources.md').open("a") as x:
+    x.write(r"""
+## Six positions after the initial block
+
+The [next construction](six-after.md) is analytic. It completes the second phase and the rest in uniformity nine, and handles the first phase in eight. The first phase in nine still uses the preceding computer-assisted argument. This is distinct from the [six-uniform theorem](six.md). I checked the small intersection in the initial pair argument and the exchange in the four-candidate case. The latter needs the individual full increments of both moved points for the bound at p, but their joint increment only on sets avoiding p for the two final points. The tests above include those uniformities. The same source search, scope and review limitations apply.
+""")
