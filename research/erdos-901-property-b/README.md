@@ -36,6 +36,30 @@ bound in this note.
 [Proof](PROOF.md) · [Finite checks](check_restrictions.py) ·
 [Issue and source search](https://github.com/1337isnot1337/solved-conjectures/issues/1607)
 
+## Where large intersections have to occur
+
+The [neighborhood theorem](CONTACTS.md) gives a second necessary
+condition under the same size bound $`|H|\le n^{1-\epsilon}2^n`$.
+For at least $`2^n/n`$ different choices of a central edge, one can
+select $`\Omega_\epsilon(n)`$ neighbors that meet the center in
+pairwise disjoint sets of size one or two. For $`\epsilon>1/3`$
+all those sets can have size one.
+
+Among those neighbors there are polynomially many with **all**
+pairwise intersections larger than $`c_\epsilon\log n`$ for some
+$`c_\epsilon>0`$. The proof first bounds the fraction of tuples
+with all intersections small, then passes to a smaller family and
+uses Ramsey's bound. It looks at the random choices outside a
+center before deciding which vertices to mark on that center.
+Conditioning on the marks lets a single marked vertex handle a
+contact even if another vertex in it is unmarked.
+
+Run `python3 check_contacts.py` for the exact checks of the
+expectations, the packing and the conditional probability bound.
+The [issue](https://github.com/1337isnot1337/solved-conjectures/issues/1607)
+records the distinction between the linear-sized family and the
+smaller pairwise guarantee. Both results here are partial.
+
 ## What the condition measures
 
 The factor $`2^{-|e\cup f|}`$ is the probability that both edges
