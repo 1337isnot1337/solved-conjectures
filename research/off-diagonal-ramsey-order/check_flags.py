@@ -50,6 +50,30 @@ def restriction(d, q, rng):
                     assert not edge(u, v, q) and not edge(v, u, q)
                 pairs += 1
     assert pairs
+    # Recompute the coordinates in each terminal hyperplane explicitly.
+    by_normal = {}
+    for basis in spaces(d, q, d):
+        normal = next(u for u in ambient if all(dot(row, u, q) == 0 for row in basis))
+        by_normal[normal] = basis
+    adjacencies = 0
+    for j, terminal in enumerate(sample):
+        basis = by_normal[terminal[1]]
+        pivot = [row.index(1) for row in basis]
+        projected = []
+        for a, b in sample[:j]:
+            if not edge((a, b), terminal, q):
+                continue
+            assert b != terminal[1]
+            u = tuple(a[i] for i in pivot)
+            y = tuple(dot(row, b, q) for row in basis)
+            assert any(y) and any(u) and dot(u, y, q) == 0
+            projected.append(((a, b), (u, y)))
+        for (f, u), (g, v) in combinations(projected, 2):
+            assert edge(f, g, q) == edge(u, v, q)
+            assert edge(g, f, q) == edge(v, u, q)
+            adjacencies += 1
+    assert adjacencies
+    print("in-neighborhood pairs", adjacencies)
     return pairs
 
 
@@ -68,6 +92,12 @@ def plane(q, rng):
         w = sum(weights)
         assert sum((n*t-(q+1)*w)**2 for t in hits) == q*n*(n*sum(
             z*z for z in weights)-w*w)
+        # Cauchy bound for incidences at every richness threshold.
+        family = lines[step % n::2]
+        degrees = [sum(i in h for h in family) for i in range(n)]
+        for cutoff in range(1, q+2):
+            rich = [k for k in degrees if k >= cutoff]
+            assert max(0, sum(rich)-len(family))**2 <= len(family)*len(rich)**2
         # The group matrix discards duplicates, unlike the variance test.
         b = [[len(set(groups[i]) & lines[j]) + len(set(groups[j]) & lines[i])
               for j in range(n)] for i in range(n)]
