@@ -1,0 +1,39 @@
+Closes #1848.
+
+## Result
+
+Answers [Bucić, Draganić, Sudakov and Tran, Question 6.5](https://people.math.ethz.ch/~sudakovb/unavoidable-hypergraphs.pdf#page=29) for every fixed $`r\ge3`$. Put $`N=\binom nr`$ and $`m=N-e`$. Uniformly for $`e\ge\delta N`$, with any fixed positive $`\delta`$, the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/d6882b7c09c4ad837bcdcacd22d200387345ec0c/research/unavoidable-near-complete/proof.md) gives
+
+```math
+ \mathrm{un}_r(n,e)\asymp_{r,\delta}
+ \min\left\{n^r,n^{r+1}\log(n)/m\right\}.
+```
+
+The value at m zero is N. For $`1\le m\le n\log n`$ the difference from N has order $`(m/\log(2m))^r`$. This also estimates the universal size for arbitrary m-edge r-graphs with exactly n host vertices.
+
+For few missing edges we transfer the graph theorem through the pairs in the missing family. For more than $`n^{5/4}`$ missing edges the common-link estimate retains relative density one at the complete host and permits repeated packing of the same complete r-partite graph. The [source and argument audit](https://github.com/1337isnot1337/solved-conjectures/blob/d6882b7c09c4ad837bcdcacd22d200387345ec0c/research/unavoidable-near-complete/sources.md) credits the prior graph theorem, the indication for four-graphs and the earlier partite method. No leading constants claimed.
+
+This deals with the near-complete regime. #1745 addresses a distinct conjecture in the same paper where the edge density vanishes polynomially. Question 6.1 over every density is broader.
+
+## Placement
+
+Rank 10 tie between the Buys–van den Heuvel–Kang average-degree occupancy conjecture and Shramov’s p-Jordan exponent conjecture on c568ea65d. The result determines the full order in one longstanding extremal regime for all uniformities, with a short transfer from the graph case at the sparse-complement end. It leaves other regimes of the general problem open. I checked that all 206 pre-existing links, attribution markers, verification symbols and relative order were preserved in the rebalanced table.
+
+## Validation
+
+Written proof marked ⬜ with author checks. No independent mathematical review under the [temporary exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264), refereeing or Lean verification. The result package shares tree `f040a5fc54ff3015871a8f094e4518ef3c859d37` with [research](https://github.com/1337isnot1337/solved-conjectures/tree/d6882b7c09c4ad837bcdcacd22d200387345ec0c/research/unavoidable-near-complete).
+
+Homelab passed the following on `1d22357fb7841b69e4a3c06b5e84654e26cbab96`, based on `c568ea65d55750500c3a29a1f12802b3fe9d41e6`. Python 3.14.6, markdown-it-py 4.2.0 and Pandoc 3.9.
+
+```sh
+git diff --check origin/main HEAD
+python3 results/unavoidable-near-complete/check.py
+python3 scripts/check_readme_verification.py
+python3 scripts/check_lean_docs.py
+python3 scripts/check_github_math.py --changed-since origin/main
+python3 scripts/test_build_site.py
+python3 scripts/build_site.py --workers 1 --base-url https://itsdavis.com/solved-conjectures/
+python3 scripts/check_site.py _site
+```
+
+The supplementary script checked 131,072 pair transfers and 96,917 common-link cases. All eight changed Markdown files passed GitHub math rendering. The local site audit verified 1,386 pages, 256 results and 74,294 MathML formulas. Hosted checks, coordinated merging after #1695, and live deployment remain separate gates. Revalidate if main moves.

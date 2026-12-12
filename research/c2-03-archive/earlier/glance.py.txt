@@ -1,0 +1,8 @@
+import sys,json,pathlib as p
+data={x["number"]:x for x in json.load(open('open.json'))}
+com=json.load(open('comments.json'))
+for n in map(int,sys.argv[1:]):
+ x=data[n]; last=com.get(str(n),{}).get('comments',[]) or [{'body':''}]
+ print(n,x['title'],x["updated_at"])
+ print((x['body'] or '')[:380].replace('\n',' '))
+ print(last[-1]['body'][:345].replace('\n',' '), '\n')

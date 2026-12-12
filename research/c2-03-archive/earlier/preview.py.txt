@@ -1,0 +1,19 @@
+import os,sys,json
+from pathlib import Path
+from bs4 import BeautifulSoup
+sys.path.insert(0,'scripts')
+import build_site as site
+from check_github_math import github_markdown
+D=Path(os.environ['D'])/'preview';D.mkdir(exist_ok=True)
+for p in sorted(Path(os.environ['f']).glob('*.md')):
+ s=p.read_text()
+ ast=site.read_markdown([],text=s)
+ for node in site.nodes(ast['blocks']):
+  if node.get('t')=='Math': node['c'][1]=site.portable_tags(node['c'][1])
+ v=site.pandoc(['--from','json','--to','html5','--mathml','--wrap=none'],text=json.dumps(ast))
+ (D/(p.stem+'.html')).write_text(v)
+ doc=BeautifulSoup(v,'html.parser')
+ print(p.name,len(doc.select('math')),len(doc.select('merror')),len(doc.select('a')),'links',doc.select_one('h1').text)
+ for x in doc.select('math[display=block]')[:2]:
+  for n in x.select('annotation'):n.extract()
+  print(' '.join(x.stripped_strings)[:130])

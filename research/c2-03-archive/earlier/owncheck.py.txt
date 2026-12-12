@@ -1,0 +1,9 @@
+from scripts.check_lean_docs import check_document
+from pathlib import Path
+import sys
+failures=0
+for p in sorted(Path(sys.argv[1]).glob('*.md')):
+ problems=list(check_document(Path.cwd(),p,p.read_text()))
+ failures+=len(problems)
+ print(p.name,problems[:10])
+raise SystemExit(bool(failures))

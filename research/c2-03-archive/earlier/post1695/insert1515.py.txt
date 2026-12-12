@@ -1,0 +1,51 @@
+from pathlib import Path
+import re, json, os, sys, shutil, subprocess
+sys.path.insert(0,os.getcwd())
+from scripts.check_readme_verification import cells, parse_results
+D=Path(os.environ['D'])
+s='ulam-odd-decompositions'
+path='results/'+s
+title="Ulam decompositions of two odd-uniform hypergraphs"
+assert 'ulam-odd-decompositions' not in Path('CONTENTS.md').read_text()
+assert Path(path).exists()
+
+p=Path('README.md')
+original=p.read_text()
+old=parse_results(original)
+start=original.index('| Problem | Lean verification status',original.index('\n## Results\n'))
+end=original.index('\n\n',start)
+rows=original[start:end].splitlines()
+entries=[cells(row)[offset:offset+2] for offset in (0,2) for row in rows[2:] if cells(row)[offset]]
+assert len(entries)==len(old)
+anchor='ulam-triple-decompositions' if any(v[1]=='ulam-triple-decompositions' for v in old) else 'erdos-584-strong-c6'
+i=next(j for j,v in enumerate(old) if v[1]==anchor)
+rank=old[i][0]
+entries.insert(i+1,[f"**{rank}.** [{title}]({path}/)","⬜"])
+for j in range(i+2,len(entries)):
+ r=old[j-1][0]
+ if r>rank:entries[j][0]=entries[j][0].replace(f"**{r}.**",f"**{r+1}.**",1)
+n=(len(entries)+1)//2
+table=rows[:2]+['| '+' | '.join(entries[j]+(entries[j+n] if j+n<len(entries) else ['','']))+' |' for j in range(n)]
+new=original[:start]+'\n'.join(table)+original[end:]
+result=parse_results(new)
+assert [(key,emoji) for _,key,emoji in old]==[(key,emoji)for _,key,emoji in result if key!=s]
+assert result[i+1]==(rank,s,'⬜')
+remove_rank=lambda x:re.sub(r'\*\*\d+\.\*\* ','',x)
+assert [remove_rank(cells(row)[k]) for k in [0,2] for row in rows[2:] if cells(row)[k]]==[remove_rank(a) for a,b in entries if path not in a]
+print('placement',result[i:i+3])
+p.write_text(new)
+def add(file,mark,row,before=True):
+ p=Path(file)
+ lines=p.read_text().splitlines(keepends=True)
+ hits=[k for k,v in enumerate(lines) if mark in v]
+ assert len(hits)==1,(file,mark,hits)
+ lines.insert(hits[0]+int(not before),row+'\n')
+ p.write_text(''.join(lines))
+add('CONTENTS.md','](results/ulam-triple-decompositions/)',f'| [{title}]({path}/) | Determines the worst-case order of the number of corresponding isomorphic pieces for two systems of every fixed odd uniformity at least five. Also determines the order of the largest guaranteed common piece for each edge count. | ⬜ Not formalized | [Proof]({path}/README.md) · [Alignment lemma]({path}/alignment.md) · [Source audit]({path}/sources.md) · [Checks]({path}/check.py) |',False)
+add('docs/lean-status.md','| Ulam decompositions of triple systems |',f'| {title} | Not formalized | [Written proof](../{path}/) for each fixed odd uniformity at least five and every edge count. [Self-audit and finite checks](../{path}/sources.md) without independent review. |',False)
+add('docs/verification.md','## Ulam decompositions of triple systems',f'## {title}\n\nRun `python3 {path}/check.py` to check the switching inequality and the mean over small maps with replacement, and to test polynomial blocks over two prime fields. The [alignment lemma](../{path}/alignment.md) and [reduction](../{path}/reduction.md) give the asymptotic argument. [Scope and checks](../{path}/sources.md)\n')
+add('HISTORY.md','# History\n',f'\n## 12 December 2026 — {title}\n\nThe [written proof]({path}/) determines the growth order in Chung, Erdős and Graham’s two-input problem for all fixed odd uniformities at least five. It also gives matching bounds for the largest common piece guaranteed at each edge count. The [source record]({path}/sources.md) credits the earlier polynomial-block construction and separates the result on triples.',False)
+add('.github/workflows/verify.yml','- name: Check the strong six-cycle construction',f'      - name: Check odd-uniform Ulam switches and polynomial blocks\n        run: python3 {path}/check.py')
+add('scripts/build_site.py','"Ulam decompositions of triple systems":',f'    "{title}": "{s}",',False)
+add('site/search-aliases.json','"ulam-triple-decompositions":',f'  "{s}": ["Chung Erdos Graham", "U-decompositions", "Ulam partition", "corresponding isomorphic subhypergraphs", "largest common piece", "10.1016/0097-3165(82)90023-1"],',False)
+print('aliases',json.loads(Path("site/search-aliases.json").read_text())[s])

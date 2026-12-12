@@ -1,0 +1,13 @@
+## Scope after #1892
+
+The proof of Bucić–Draganić–Sudakov–Tran Conjecture 6.2 from this branch is already on main at c9f447dff4917b018e1f9896022dec2c262e1362 in #1892. This PR now carries just the subsequent extension for [Question 6.1](https://people.math.ethz.ch/~sudakovb/unavoidable-hypergraphs.pdf#page=28), tracked in #1815. The unrestricted question stays open.
+
+* [Seven-uniform result](https://github.com/1337isnot1337/solved-conjectures/blob/80a62cecf1eb93480ab620aeabe184eb179686bb/research/unavoidable-hypergraphs/uniform-seven.md). The order for **every** edge count includes an additional phase of order $`(e/n^4)^{5/9}`$ between $`n^{53/11}`$ and $`n^{41/8}`$. This phase crosses the boundary at $`n^5`$.
+* [Adjacent interval](https://github.com/1337isnot1337/solved-conjectures/blob/80a62cecf1eb93480ab620aeabe184eb179686bb/research/unavoidable-hypergraphs/interval.md). The eight-uniform proof completes the formula on $`n^{r-2}\le e\le n^{r-1}`$ for **every** fixed $`r\ge8`$.
+* No new result row. The existing dense theorem retains its tied rank 6 between clique-free correspondence packing and the Duke–Erdős–Rödl strong six-cycle problem. This is an extension of the same problem and preserves all ranks and verification markers.
+
+## Evidence
+
+The [research package](https://github.com/1337isnot1337/solved-conjectures/tree/80a62cecf1eb93480ab620aeabe184eb179686bb/research/unavoidable-hypergraphs) and publication directory have the same Git tree, `61a8eedce64385cd52a990a9e26e0580b779beb2`. See the [source and novelty record](https://github.com/1337isnot1337/solved-conjectures/blob/80a62cecf1eb93480ab620aeabe184eb179686bb/research/unavoidable-hypergraphs/sources.md) and [reproduction receipt](https://github.com/1337isnot1337/solved-conjectures/issues/1815#issuecomment-7655567077). Z3 and cvc5 returned unsatisfiable on each of seven exact real arithmetic checks. They share the encoding. The separate sample test exercised 547 seven-uniform and 279 eight-uniform orders with 15 and 5 parameter checks, respectively.
+
+On ad2d0458d1fa5d889bed00125646a14f5d55516a the seven direct scripts, 312 README ranks, 15 changed Markdown files for GitHub mathematics, all 3,131 files for documentation, and 13 site unit tests passed on homelab. Full build and site validation are being tracked in comments, including the combined tree after #1899. Hosted checks are separate. The written arguments contain computer-assisted ordering steps. No independent mathematical review or Lean verification. The [owner's temporary exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies.

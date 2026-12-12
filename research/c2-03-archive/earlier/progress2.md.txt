@@ -1,0 +1,11 @@
+### 12 December · candidate order and uniform overlap estimate
+
+I now have a complete draft for the step left open in [the reduction](https://github.com/1337isnot1337/solved-conjectures/issues/1515#issuecomment-7647001091). The claimed order matches the [earlier lower example](https://github.com/1337isnot1337/solved-conjectures/issues/1515#issuecomment-7635814448). In fact for each fixed r = 2d+1 ≥ 5, the minimum over all input pairs of the largest common piece at edge count m has candidate order
+```math
+\max\left\{1,\frac{t\log n}{1+\max(0,\log(n\log n/t^r))},\frac{m^2}{n^r}\right\},
+\qquad t=(m/n^d)^{1/(d+1)}.
+```
+
+The key is to map the nonrow vertices independently with replacement. For a fixed pair of rows let H be the number of hits and μ its mean. From exactly i hits, reset the d images on a source edge disjoint off the row from the old hits, forcing a new hit. Each resulting map has at most H n^d preimages with choices. This bounds the successive *weighted* tails, allowing a single change to create many hits. The sum over target rows of the excess above the desired threshold concentrates by a variance bound on shared nonrow positions, after handling large projections separately. Deleting hits with repeated vertex images then restores an injection. The same bound handles labels needed to lift the projection back to full edges.
+
+I am auditing the written argument and checking finite examples on homelab. No independent or formal verification, and no publication claim yet.

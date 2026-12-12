@@ -1,0 +1,87 @@
+import collections, json, os, subprocess as sp, re, sys
+from pathlib import Path
+D=Path(os.environ['D'])
+d=D/sys.argv[1]
+os.chdir(D/'work')
+main,research=sys.argv[2:4]
+issues={int(f.stem):json.load(open(f))for f in (d/'issues').glob('*.json')}
+prs=json.load(open(d/'checks.json'))
+def tree(ref,root):
+ return {line[1]:line[0].split()[2]for line in (s.split('\t',1) for s in sp.check_output(['git','ls-tree','-r',ref,'--',root],text=True).splitlines()) if line[1].endswith(('.md','.markdown'))}
+def content(x):
+ global text
+ if x in text:return text[x]
+ p.stdin.write(x.encode()+b'\n');p.stdin.flush()
+ line=p.stdout.readline().split()
+ if line[1]==b'missing': text[x]='';return ''
+ n=int(line[2]);v=p.stdout.read(n+1)[:n].decode(errors='replace')
+ text[x]=v
+ return v
+def matches(q,v):
+ return re.search(q, v,re.I|re.M)
+def snippets(q,v):
+ return ' // '.join(l.strip()[:210] for l in v.splitlines() if matches(q,l))[:580].replace('\t',' ')
+def refs(s):
+ return set(int(x)for x in re.findall(r'(?:issues/|pull/|#)([1-9][0-9]+)\b',s))
+def summarized(art):
+ return (snippets(r'^\*\*(?:theorem|result|conclusion|verdict|status)|^#{1,3} .*(?:solution|proof|review|prior resolution|scope)|independent (?:mathematical |internal )?(?:review|audit)|already (?:proved|resolved|published)|withdraw',art) or ' '.join(art.split())[:140])
+m=tree(main,'results')
+w=tree(research,'research')
+p=sp.Popen(['git','cat-file','--batch'],stdin=sp.PIPE,stdout=sp.PIPE)
+text={}
+mkeys=set(m.values())
+main_dirs=set(f.split('/')[1]for f in m)
+md_docs=set()
+main_refs=collections.defaultdict(set)
+for fn,key in m.items():
+ v=content(key)
+ for n in refs(v):main_refs[n].add(fn.split('/')[1])
+for path in ['README.md','CONTENTS.md','HISTORY.md','docs/lean-status.md']:
+ content(main+':'+path)
+prs_for=collections.defaultdict(set)
+by_slug=collections.defaultdict(set)
+pv={}
+hits={}
+with open(d/'pr-evidence.tsv','w')as prfile:
+ for nstr,row in prs.items():
+  n=int(nstr);rec=issues[n];parts=[rec['body']or'']+[t.get('body')or''for t in rec['discussion']+rec['reviews']+rec.get('review_comments',[])]
+  paths=[f['filename']for f in rec['files'] if f['filename'].endswith(('.md','.markdown')) and (f['filename'].startswith(('research/','results/','docs/research-results/')))]
+  for fn in paths:
+   v=content(row['headRefOid']+':'+fn)
+   if v:md_docs.add((row['headRefOid'],fn))
+   if fn.startswith(('research/','results/')):by_slug[fn.split('/')[1]].add(n)
+   parts.append(v)
+  v='\n'.join(parts);pv[n]=v
+  for j in refs(v):
+   if j!=n:prs_for[j].add(n)
+  c=(row['commits']['nodes'][0]['commit']['statusCheckRollup'] or {}).get('contexts',{}).get('nodes',[])
+  checks=','.join(a.get('name','')+'='+str(a.get('conclusion')or a.get('status')) for a in c if a.get('name')in ['markdown','build','github-math','verification-emojis'])
+  print(n,row['headRefOid'][:10],row['mergeStateStatus'],checks,len(paths),rec['title'],summarized(v),sep='\t',file=prfile)
+print(len(prs),'open pull requests,',len(md_docs),'PR result/research docs',len(m),'main result docs',len(w),'research docs',flush=True)
+for n,rec in issues.items():
+ v='\n'.join([rec['body']or'']+[t.get('body')or''for t in rec['discussion']])
+ hits[n]=v
+ for j in refs(v):
+  if j!=n and j in pv:prs_for[n].add(j)
+reviews=re.compile(r'independent(?:ly)? (?:second |mathematical |internal )?(?:review|audit|check)|(?:review|audit).{0,20}(?:passed|accepted)|reviewed proof|separate (?:reviewer|model instance)',re.I)
+complete=re.compile(r'\b(?:resolv(?:es|ed)|settle[ds]|complet(?:e|ed) (?:written |mathematical )?(?:solution|proof|resolution)|disproves?|prove[sd] (?:the |this )(?:conjecture|original|full)|full resolution|counterexample to)\b',re.I)
+unf=re.compile(r'open|missing|partial|gap|conditional|candidate|not (?:yet |a )|unreviewed|incomplete|no (?:independent |separate )?review|provisional|hypothesis|pending',re.I)
+groups=collections.defaultdict(list)
+for fn,key in w.items():groups[fn.split('/')[1]].append((fn,content(key)))
+with open(d/'research-evidence.tsv','w') as f:
+ for name,files in sorted(groups.items()):
+  body='\n'.join(s for fn,s in files)
+  r=refs(body)&set(issues);g=set(by_slug[name])
+  for j in r:
+   if j in pv:g.add(j)
+   if j!=156 and j!=1138 and len(prs_for[j])<=6:g.update(prs_for[j])
+  fresh=[(fn,v)for fn,v in files if w[fn] not in mkeys]
+  sample=next((v for fn,v in fresh if 'readme' in fn.lower()),files[0][1])
+  print(name,len(files),len(fresh),int(name in main_dirs),int(bool(reviews.search(body))),int(bool(complete.search(body))),int(bool(unf.search(sample))),','.join(map(str,sorted(r)))or'-',','.join(map(str,sorted(g)))or'-',summarized(sample),sep='\t',file=f)
+with open(d/'issue-evidence.tsv','w')as f:
+ for n,x in sorted(issues.items()):
+  if n in pv:continue
+  v=hits[n];last=x['discussion'][-1]['body']if x['discussion']else x['body']or''
+  print(n,len(x['discussion']),x['updated_at'],int(bool(reviews.search(v))),int(bool(complete.search(v))),int(bool(unf.search(last))),','.join(sorted(main_refs[n]))or'-',','.join(map(str,sorted(prs_for[n])))or'-',x['title'], ' '.join(last.split())[:320],sep='\t',file=f)
+p.stdin.close();p.wait()
+print('scanned',len(groups),'research groups,',len(issues)-len(prs),'issues,',sum(len(x['discussion'])for x in issues.values()),'comments')

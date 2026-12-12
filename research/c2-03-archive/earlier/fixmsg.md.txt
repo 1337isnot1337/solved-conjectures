@@ -1,0 +1,7 @@
+### 12 December · rendering correction and publication gate
+
+[Corrected proof on research](https://github.com/1337isnot1337/solved-conjectures/tree/5665a5ee335ce1d80449e6a3a7a84dab2af68403/research/ulam-triple-decompositions/odd). I fixed doubled backslashes on the display applying (2) in the [alignment proof](https://github.com/1337isnot1337/solved-conjectures/blob/5665a5ee335ce1d80449e6a3a7a84dab2af68403/research/ulam-triple-decompositions/odd/alignment.md). GitHub's source-to-renderer comparison had accepted them, but the standalone Pandoc preview rejected them. The mathematical estimate is unchanged. The corrected preview converts all 332 formulas across the four documents to MathML. This supersedes bd140cd84 with package tree 44e24f4f6.
+
+On the focused main candidate based on 080f6dbb8 the finite program, ranked table (207 rows), documentation (2,203 files), GitHub math (nine changed documents) and 13 site tests passed. The full site build and check are still running on homelab. I retain ownership of the publication, protected checks and live deployment confirmation. The shared index also overlaps the still-queued #1695. I will keep the #1515 change isolated and revalidate after any base change. Pending work here is publication only.
+
+The separate case of three or more inputs in uniformities at least four, [Chung–Erdős–Graham, Theorem 5](https://fanchung.ucsd.edu/ron/papers/82_05_hypergraph_decomposition.pdf#page=11), is outside this claim.

@@ -1,0 +1,52 @@
+from pathlib import Path
+import os, subprocess as sp,sys, re
+sys.path.insert(0,os.getcwd())
+from scripts.check_readme_verification import cells,parse_results
+D=Path(os.environ['D'])
+slug=os.environ['f'].split('/')[-1]
+log=D/'post1695'/slug
+def git(*args):
+ return sp.check_output(['git',*args]).decode()
+head=(log/'old').read_text().strip()
+base=(log/'base').read_text().strip()
+ancestor=git('merge-base',head,base).strip()
+partial=slug=='ulam-multiple-decompositions'
+anchors={
+ '.github/workflows/verify.yml':'- name: Check the strong six-cycle construction',
+ 'CONTENTS.md':'- **Erdős’s triangle-free bipartization conjecture (partial).**' if partial else '](results/erdos-584-strong-c6/)',
+ 'HISTORY.md':'# History',
+ 'docs/lean-status.md':'## Bollobás–Eldridge–Catlin matched clusters (partial results)' if partial else '| Duke–Erdős–Rödl’s strong six-cycle problem |',
+ 'docs/verification.md':'## Bollobás–Eldridge–Catlin matched clusters (partial results)' if partial else '## Duke–Erdős–Rödl’s strong six-cycle problem',
+ 'scripts/build_site.py':'PARTIAL_CATEGORIES = {' if partial else '"Duke–Erdős–Rödl’s strong six-cycle problem":',
+ 'site/search-aliases.json':'"erdos-36-minimum-overlap":' if partial else '"erdos-584-strong-c6":',
+ 'README.md':'- [Erdős’s triangle-free bipartization conjecture](results/erdos-23-vega/)',
+}
+before=parse_results(Path('README.md').read_text())
+for file,anchor in anchors.items():
+ path=Path(file)
+ body=path.read_text()
+ assert body==git('show',base+':'+file)
+ if file=='README.md' and not partial:
+  insert=(D/'mult/bd/publish.py').read_text()
+  insert=insert[:insert.index('def add(')].replace('assert not Path(path).exists()','assert Path(path).exists()').replace("shutil.copytree(D/'work/research/unavoidable-hypergraphs',path)","")
+  exec(insert,{})
+  continue
+ lines=body.splitlines(keepends=True)
+ diff=git('diff','-U0',ancestor,head,'--',file)
+ assert len(re.findall(r'^@@ ',diff,re.M))==1 and not re.search('^-[^-]',diff,re.M),file
+ added=[x[1:] for x in diff.splitlines(keepends=True) if x.startswith('+') and not x.startswith('+++')]
+ assert added and any(slug in line or 'Ulam' in line or 'Unavoidable' in line for line in added),file
+ if file=='HISTORY.md':
+  while not added[0].strip():added=added[1:]+added[:1]
+  at=2
+  assert lines[:2]==['# History\n','\n']
+ else:
+  matches=[i for i,s in enumerate(lines) if anchor in s]
+  assert len(matches)==1,(file,anchor,matches)
+  at=matches[0]+int(file=='scripts/build_site.py' and partial)
+ lines[at:at]=added
+ path.write_text(''.join(lines))
+ print(file,at,len(added))
+after=parse_results(Path('README.md').read_text())
+if partial:assert before==after
+print(len(before),len(after))

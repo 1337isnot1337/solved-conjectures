@@ -1,0 +1,69 @@
+/* Local memoization of two pure Pandoc conversions. All other invocations pass through. */
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include <unistd.h>
+#include <sys/wait.h>
+#include <sys/stat.h>
+#include <openssl/evp.h>
+#include <assert.h>
+#include <limits.h>
+static void transfer(FILE *in, FILE *out, EVP_MD_CTX *ctx) {
+    unsigned char buf[65536];
+    size_t n;
+    while ((n=fread(buf,1,sizeof buf,in))) {
+        if (ctx) assert(EVP_DigestUpdate(ctx,buf,n));
+        if (out) assert(fwrite(buf,1,n,out)==n);
+    }
+    assert(feof(in));
+    if (out) assert(fflush(out)==0);
+}
+int main(int argc, char **v) {
+    char *exe=getenv("C203_PANDOC"), *dir=getenv("C203_CONTENT");
+    assert(exe && dir);
+    int file = argc==6 && !strcmp(v[1],"--from") &&
+       !strcmp(v[2],"markdown+gfm_auto_identifiers+autolink_bare_uris+tex_math_single_backslash+tex_math_dollars+task_lists-smart") &&
+       !strcmp(v[3],"--to") && !strcmp(v[4],"json") && v[5][0]=='/';
+    int pipein = argc==7 && !strcmp(v[1],"--from") && !strcmp(v[2],"json") &&
+       !strcmp(v[3],"--to") && !strcmp(v[4],"html5") && !strcmp(v[5],"--mathml") && !strcmp(v[6],"--wrap=none");
+    if (!file && !pipein) {execv(exe,v);return 127;}
+    EVP_MD_CTX *ctx=EVP_MD_CTX_new();
+    assert(ctx && EVP_DigestInit_ex(ctx,EVP_sha256(),NULL));
+    for (int i=0;i<argc;i++) assert(EVP_DigestUpdate(ctx,v[i],strlen(v[i])+1));
+    FILE *src=file ? fopen(v[5],"rb") : stdin;
+    if (!src) {execv(exe,v);return 127;}
+    FILE *copy=file?NULL:tmpfile();
+    assert(file || copy);
+    transfer(src,copy,ctx);
+    if(file) fclose(src);
+    unsigned char sum[32]; unsigned int n=0;
+    assert(EVP_DigestFinal_ex(ctx,sum,&n) && n==32);
+    EVP_MD_CTX_free(ctx);
+    char path[PATH_MAX], tmp[PATH_MAX];
+    int l=snprintf(path,sizeof path,"%s/",dir);
+    assert(l>0 && l+90<PATH_MAX);
+    for(int i=0;i<32;i++) sprintf(path+l+2*i,"%02x",sum[i]);
+    FILE *hit=fopen(path,"rb");
+    if(hit){transfer(hit,stdout,NULL); fclose(hit);return 0;}
+    strcpy(tmp,path); strcat(tmp,".XXXXXX");
+    int o=mkstemp(tmp);
+    assert(o>=0);
+    FILE *err=tmpfile(); assert(err);
+    if(copy) rewind(copy);
+    pid_t p=fork(); assert(p>=0);
+    if(p==0){
+        if(copy) assert(dup2(fileno(copy),0)==0);
+        assert(dup2(o,1)==1 && dup2(fileno(err),2)==2);
+        execv(exe,v); _exit(127);
+    }
+    int status; assert(waitpid(p,&status,0)==p);
+    struct stat st;assert(fstat(fileno(err),&st)==0);
+    rewind(err); transfer(err,stderr,NULL);
+    assert(lseek(o,0,SEEK_SET)==0);
+    FILE *out=fdopen(o,"rb");assert(out);
+    transfer(out,stdout,NULL); fclose(out);
+    if(WIFEXITED(status)&&!WEXITSTATUS(status)&&st.st_size==0) {
+        if(rename(tmp,path)!=0) unlink(tmp);
+    } else unlink(tmp);
+    return WIFEXITED(status)?WEXITSTATUS(status):128+WTERMSIG(status);
+}

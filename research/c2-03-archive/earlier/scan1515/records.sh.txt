@@ -1,0 +1,8 @@
+#!/bin/bash
+cd "$(dirname "$0")"
+pat='90023-1|Ulam.{0,10}decomposition|decompositions? of hypergraphs into mutually isomorphic|isomorphic subhypergraphs|common subhypergraph|U-decomposition|HypergraphDecomposition'
+for r in "$@"; do
+echo "$r"
+rg -L --files "$r" |wc -l
+rg -L -i -n -o "$pat" "$r" |head -20
+done

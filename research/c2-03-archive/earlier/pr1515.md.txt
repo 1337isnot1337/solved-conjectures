@@ -1,0 +1,32 @@
+Closes #1515.
+
+## Result
+
+This determines the asymptotic order in [Chung, Erdős and Graham, 1982, Theorem 4](https://fanchung.ucsd.edu/ron/papers/82_05_hypergraph_decomposition.pdf#page=10) for every fixed odd uniformity $`r=2d+1\ge5`$. Two simple n-vertex r-graphs with equal edge counts require in the worst case
+```math
+ \Theta_d\left(n^{d+d/(2d+1)} / (\log n)^{(d+1)/(2d+1)}\right)
+```
+corresponding isomorphic pieces. This also gives the sharp order of the common-piece guarantee at each edge count. The argument combines a sunflower and link reduction with a switching estimate for dependent hits. The examples extend the [earlier block construction](https://github.com/1337isnot1337/solved-conjectures/issues/1515#issuecomment-7635814448). The triples in #1519 and #1695 have different parameters. The multiple-input problem continues in #1721. Leading constants and exact finite values are outside this result.
+
+[Research proof and checks](https://github.com/1337isnot1337/solved-conjectures/tree/5665a5ee335ce1d80449e6a3a7a84dab2af68403/research/ulam-triple-decompositions/odd) · [Source, scope, novelty and argument audit](https://github.com/1337isnot1337/solved-conjectures/blob/5665a5ee335ce1d80449e6a3a7a84dab2af68403/research/ulam-triple-decompositions/odd/sources.md).
+
+## Placement and verification
+
+The rank 3 tie follows the Duke–Erdős–Rödl strong six-cycle entry and precedes the Erdős nine-colour critical entry on base 080f6dbb8. The result determines the order, including its logarithm, for an infinite group of uniformities in a 1982 question. The 206 previous entries retain their relative order, attribution and verification. Rebalancing both halves changes the visual diff.
+
+Written argument with author checks. No independent mathematical review under the [owner's temporary exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264), no external refereeing and no Lean verification. The ⬜ designation reflects that distinction. The supplemental script checks small weighted tails and examples. The proof is analytic.
+
+On homelab, d40bf0bbf417e0a0809ef8d76f607656c46524e2 passed the checks below using Python 3.14.6, markdown-it-py 4.2.0 and Pandoc 3.9. The proof package has the same Git tree as the research version.
+
+```sh
+git diff --check origin/main HEAD
+python3 results/ulam-odd-decompositions/check.py
+python3 scripts/check_readme_verification.py
+python3 scripts/check_lean_docs.py
+python3 scripts/check_github_math.py --changed-since origin/main
+python3 scripts/test_build_site.py
+python3 scripts/build_site.py --base-url https://itsdavis.com/solved-conjectures/
+python3 scripts/check_site.py _site
+```
+
+Hosted checks and live deployment are separate. Hold overlapping merges for #1695 and revalidate the combined candidate if main moves.
