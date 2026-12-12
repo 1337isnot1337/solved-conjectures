@@ -12,6 +12,6 @@ An integer score on six points then has expectation zero by balance. Exhaustion 
 
 ## Scope
 
-The result answers the $2K_3$ case of [Erdős and Tuza, Problem 1](https://doi.org/10.1016/S0167-5060(08)70377-7), singled out in the [Clemen–Wagner introduction](https://arxiv.org/pdf/2303.15476#page=1). It leaves the smaller orders and the other graphs in [Erdős 811](https://www.erdosproblems.com/811) separate. The threshold is sufficient, with no optimality claim. See also the [earlier constructions and restricted cases](../../docs/research-results/erdos-tuza-rainbow-triangles/README.md).
+The result answers the $2K_3$ case of [Erdős and Tuza, Problem 1](https://doi.org/10.1016/S0167-5060(08)70377-7), singled out in the [Clemen–Wagner introduction](https://arxiv.org/pdf/2303.15476#page=1). It leaves the smaller orders and the other graphs in [Erdős 811](https://www.erdosproblems.com/811) separate. The threshold is sufficient, with no optimality claim. For [Cayley colorings](../../docs/research-results/erdos-tuza-rainbow-triangles/all-cayley.md) there is an all-orders result and a uniform positive density. See also the [earlier constructions and restricted cases](../../docs/research-results/erdos-tuza-rainbow-triangles/README.md).
 
 This is a computer-assisted proof by Cinna Davis and GPT-6.3 Astra, 12 December 2026. The [reproduction instructions](../../docs/verification.md#verifying-rainbow-disjoint-triangles) cover the integer checks. No independent mathematical review or Lean verification is claimed.

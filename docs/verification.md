@@ -19,6 +19,8 @@ c++ -O2 -std=c++17 "$d/check_six.cpp" -o /tmp/check-erdos-tuza-six
 
 Expect four link-family orbits. The four-point minimum is 16. The five-point minimum is 72 for the original family and the penalty is 699,516 per triangle of one extra palette. The six-point checker covers 3,329,856 labeled roots and checks 3,901,025 extensions of their representatives. See the [verification receipt](../results/erdos-tuza-rainbow-triangles/audit.md#verification-receipt) for scope and counts.
 
+For the [Cayley supplement](research-results/erdos-tuza-rainbow-triangles/all-cayley.md), also run `python3 docs/research-results/erdos-tuza-rainbow-triangles/palettes.py`, `python3 docs/research-results/erdos-tuza-rainbow-triangles/four_vertex.py` and `python3 docs/research-results/erdos-tuza-rainbow-triangles/check_progression.py`. The five-point check above is shared by both arguments.
+
 ## Duke–Erdős–Rödl’s strong six-cycle problem
 
 Run `python3 results/erdos-584-strong-c6/check.py` to verify the polynomial dimension inequalities and small examples for the row constraint, the signed-digit construction and character orthogonality. The [proof](../results/erdos-584-strong-c6/proof.md) is self-contained on the asymptotic estimates. See the [test scope and self-audit](../results/erdos-584-strong-c6/audit.md).

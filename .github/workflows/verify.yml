@@ -22,6 +22,10 @@ jobs:
           python3 "$d/verify_five_palette_certificate.py"
           c++ -O2 -std=c++17 "$d/check_six.cpp" -o "$RUNNER_TEMP/check-six"
           "$RUNNER_TEMP/check-six" < "$d/six-weights.txt"
+          q=docs/research-results/erdos-tuza-rainbow-triangles
+          python3 "$q/palettes.py"
+          python3 "$q/four_vertex.py"
+          python3 "$q/check_progression.py"
       - name: Check the grid colorings for Erdos problem 917
         run: python3 results/erdos-917-critical-graphs/verify.py
       - name: Check the strong six-cycle construction

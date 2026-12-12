@@ -4,6 +4,12 @@ The [full large-order existence proof](../../../results/erdos-tuza-rainbow-trian
 
 Erdős and Tuza singled out the disjoint union of two triangles among the graphs for which the balanced rainbow question was open. The host is $K_{6d+1}$, with each of six colors occurring on exactly $d$ edges at each vertex. Necessarily $d$ is even. The question asks for two vertex-disjoint triangles whose six edges use all six colors. The all-cliques result claimed by Kitamura in September 2026 concerns a different family of target graphs. [Erdős–Tuza (1993), p. 81](https://doi.org/10.1016/S0167-5060(08)70377-7) · [Clemen–Wagner, introduction](https://arxiv.org/abs/2303.15476) · [Problem 811 discussion](https://www.erdosproblems.com/forum/thread/811) · [Issue 809](https://github.com/1337isnot1337/solved-conjectures/issues/809)
 
+## All Cayley colorings and solvable transitive actions
+
+Every balanced Cayley coloring has two disjoint triangles using all six colors. In fact there are $\Omega(n^6)$ such pairs as the order grows. The same conclusions hold for any transitive color-preserving action of a finite group of order coprime to six, and hence for solvable transitive actions. The proof uses a cut estimate for unions of colors and the colors seen from a sixth vertex along a five-point orbit segment.
+
+[Theorem and proof](all-cayley.md) · [Positive-density transversals](transitive-palettes.md) · [Integer checker](check_progression.py) · [Scope, sources and audit](audit-cayley.md)
+
 ## Every partition of the palette into three classes occurs on a triangle
 
 **Theorem.** Partition the six colors of any balanced coloring of $K_{6d+1}$, $d>0$, into three nonempty groups in any prescribed way. There is a triangle with one edge from each group. In particular, any two prescribed colors occur together on some rainbow triangle.
@@ -73,9 +79,11 @@ where $T_w$ is the triangle obtained by deleting $w$. Conditional on the strings
 
 An intersecting palette construction can therefore occur only inside the classes of degrees $(4,4,4,6,6,6)$ and $(5,5,5,5,5,5)$.
 
+The [five-vertex certificate](FIVE-VERTEX-PALETTE-CERTIFICATE.md) also excludes the second of these classes, by the same infinite product argument. The following classification records the earlier step before this exclusion.
+
 ## The palettes that must actually occur
 
-**Theorem.** A balanced coloring whose rainbow palettes are pairwise intersecting realizes either nine or ten distinct palettes. Up to relabeling, its palette family is the design
+**Theorem.** A balanced coloring whose rainbow palettes are pairwise intersecting realizes either nine or ten distinct palettes by the enumeration alone. With the five-vertex exclusion above, only the ten-palette one-flip case survives. Up to relabeling, its palette family is the design
 
 ```math
 \mathcal D=\{012,013,024,035,045,125,134,145,234,235\},
