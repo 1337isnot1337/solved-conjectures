@@ -1502,6 +1502,10 @@ Run `python3 results/fiscus-grid-game/verify_strategy.py` and `python3 results/f
 
 Lean proves that Player 1 wins on the 14-vertex ladder, verifies all 16,384 positions and identifies all four winning openings. [Theorems and receipt](../results/fiscus-grid-game/FORMALIZATION.md).
 
+## Erdős 158 on infinite sets with at most two representations
+
+Run `python3 -I -B results/erdos-158-two-representations/check_power.py` and `python3 -I -B results/erdos-158-two-representations/check_boxes.py`. The first tests the rounding rule, high-digit coincidences, forced deletion and prime inputs. The second verifies the finite entropy, partition, translate and rectangle inequalities on small instances. The [partial results](../results/erdos-158-two-representations/README.md) use written arguments for the infinite statements.
+
 ## Erdős–Pach on rare distances
 
 Run `python3 -I -O -B results/erdos-132-rare-distances/verify.py` to check the determinant and collinear reconstruction calculations in finite examples. The general power lower bound uses the [written proof](../results/erdos-132-rare-distances/rate.md).

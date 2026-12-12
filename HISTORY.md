@@ -36,6 +36,10 @@ The [four-cycle replacement](results/erdos-544-ramsey-gaps/) gives $`R(3,k+1)-R(
 
 [Chae and Lee’s limit prediction](results/chae-lee-large-order/) holds for every finite abelian group. The proof selects a small set of summands that still generates many sums, then chooses a single set of holes meeting every large output. This resolves the question preceding Conjecture 5.1. The [separate disproof of the fixed-order formula](https://github.com/1337isnot1337/solved-conjectures/issues/1471) has its own record. The limit proof has author checks only and no Lean verification.
 
+## 12 December 2026 — Two partial results on Erdős 158
+
+The [infinite construction and rectangle bound](results/erdos-158-two-representations/README.md) give a uniform counting exponent of $`\sqrt6-2`$ and a necessary condition for a counterexample at the square-root scale. The original problem remains open.
+
 ## 12 December 2026 — Energy and size of sets with squarefree sums
 
 The [Erdős–Sárközy partial theorem](results/erdos-1109-squarefree-sumsets/) bounds the energy by recursion over residue classes. With Yi Yu's four-fraction estimate it saves a factor larger than every fixed power of a logarithm against $N^{11/15}$. The subpower conjecture remains open.
