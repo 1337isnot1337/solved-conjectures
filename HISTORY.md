@@ -20,6 +20,10 @@ The [Erdős–Sárközy partial theorem](results/erdos-1109-squarefree-sumsets/)
 
 A [sharp incidence theorem for Borel VC families](results/steinke-zakynthinou-agnostic-vc/MINIMAX.md) yields [proper learning](results/steinke-zakynthinou-agnostic-vc/RECONSTRUCTION.md) with information independent of sample size for all jointly Borel classes on standard Borel spaces. A [trace-cell criterion](results/steinke-zakynthinou-agnostic-vc/CELLS.md) gives linear dependence on dimension in a subclass. This written supplement leaves the general linear-rate problem and the previous verification status unchanged.
 
+## 12 December 2026 — Chen’s diameter bound for neighbor counts
+
+[The positive diameter theorem](results/chen-diameter-conjecture/PROOF.md) gives the estimate of [Chen, Conjecture 3.4](https://arxiv.org/pdf/2610.36620v2#page=14) for $`2\le c\le k`$ and $`a\le c`$, with a logarithmic improvement if $`s,c\ge3`$. The [unranked supplement](results/chen-diameter-conjecture/REVIEW.md) credits [Armchair Mathematics, entry 213](https://github.com/incrediblecrab/armchair-mathematics/blob/b5804d120e6abf0aaed63abdfcc23c15189210b3/results/arxiv-sweeps/paper-check.md#L58) for the earlier counterexample to the empty-layer reading. Author checks only, without independent review or Lean verification.
+
 ## 11–12 December 2026 — Catalogue additions
 
 The [publication record for 11–12 December](docs/history-2026-12-11-12.md) links the proofs, counterexamples, source records and verification details for the new catalogue entries.

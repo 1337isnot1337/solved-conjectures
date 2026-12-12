@@ -87,6 +87,7 @@ EXTERNAL_CREDIT = {
 }
 UNRANKED_SUPPLEMENTS = {
     "chow-conjecture",
+    "chen-diameter-conjecture",
     # Kept as later derivations after a confirmed earlier public resolution.
     "alexandersson-fuss-catalan",
     "benfield-lippard-waring-gap-parity",
@@ -312,6 +313,7 @@ STATUS_LABEL_SLUGS = {
     "Cilleruelo’s infinite quasi-sum-Sidon question": "cilleruelo-infinite-quasi-sidon",
     "Ma–Tang’s random subset-sum threshold conjecture": "ma-tang-random-subset-sums",
     "Féray’s conjugate-power word-measure conjectures": "feray-conjugate-power-word",
+    "Chen’s diameter bound for neighbor counts": "chen-diameter-conjecture",
     "Xu–Zhou’s diameter–Laplacian conjecture": "xu-zhou-laplacian-diameter",
     "Han’s simultaneous spherical-harmonic saturation question": "han-spherical-harmonic-saturation",
     "Steinerberger’s small-average eigenfunction norm question": "steinerberger-small-average-eigenfunction-norms",
