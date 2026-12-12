@@ -1,6 +1,6 @@
 # Simultaneous Ulam decompositions in higher uniformity
 
-**Research manuscript, 12 December 2026.** This addresses [Chung, Erdős and Graham (1982), Theorem 5](https://fanchung.ucsd.edu/ron/papers/82_05_hypergraph_decomposition.pdf#page=11). The worst-case order is determined here when the number of inputs is at least the uniformity. The [general lower bound](examples.md) also applies with fewer inputs. The matching upper bound for $`3\le k\lt r`$ remains outside this manuscript. [Issue 1721](https://github.com/1337isnot1337/solved-conjectures/issues/1721)
+**Research manuscript, 12 December 2026.** This addresses [Chung, Erdős and Graham (1982), Theorem 5](https://fanchung.ucsd.edu/ron/papers/82_05_hypergraph_decomposition.pdf#page=11). The worst-case order is determined here when the number of inputs is at least the uniformity and for three inputs in uniformity four. The [general lower bound](examples.md) also applies with fewer inputs. The matching upper bound for $`3\le k\lt r`$ remains open here in uniformities at least five. [Issue 1721](https://github.com/1337isnot1337/solved-conjectures/issues/1721)
 
 ## Theorem
 
@@ -13,9 +13,15 @@ For all fixed $`k\ge r\ge4`$,
 ```
 For the [earlier three-uniform result](https://github.com/1337isnot1337/solved-conjectures/pull/1519), the analogous formula holds for $`k\ge4`$. The three-input case in triples behaves differently. We use the triple paper's idea of leaving one coordinate unaligned and the [switching argument for two odd-uniform systems](https://github.com/1337isnot1337/solved-conjectures/blob/5665a5ee335ce1d80449e6a3a7a84dab2af68403/research/ulam-triple-decompositions/odd/alignment.md).
 
-## The critical edge count
+The [three-input argument for four-sets](four.md) also gives
+```math
+ U_3(n,4)\asymp n^{9/4}/(\log n)^{3/4}.
+```
+Together with the two-input even case in [the original Theorem 3](https://fanchung.ucsd.edu/ron/papers/82_05_hypergraph_decomposition.pdf#page=10), this handles every fixed input count in uniformity four.
 
-Throughout the upper bound let
+## The critical edge count when k is at least r
+
+Throughout the upper bound for k at least r let
 ```math
  L=\log n,\quad K=k-1,\quad p=m/n^r,\quad t=m^{1/r},\qquad
  p_*=(L/n^{r-1})^{r/(rk-1)},\quad m_*=n^r p_*,\quad t_*=m_*^{1/r}.
