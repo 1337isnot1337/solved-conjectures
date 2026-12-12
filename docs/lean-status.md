@@ -82,6 +82,10 @@ The high-rank theorem, both dimension-independent endpoint intervals, the all-ra
 
 The mixed-hole stability criterion and the local $`A_{24}`$ expansion have written proofs and no Lean formalization. Rational enumeration verifies the two Leech coefficients. [Supplement and checks](research-results/leech-cold-spots-asymptotics/MIXED-HOLES-REVIEW.md)
 
+## Erdős’s edge-distance problem
+
+The [limit formula and general upper bounds](../results/erdos-934-line-diameter/) have written proofs with supplementary checks. The [diameter-three classification](../results/erdos-934-line-diameter/REGULAR-THREE.md) and [higher-diameter bound](../results/erdos-934-line-diameter/POWER.md) for distance-regular graphs use exact computations. These partial results have no Lean formalization.
+
 ## Pattern packing and four-cycle partial results
 
 The [packing cutoff construction](../results/blitvic-kammoun-steingrimsson-packing-cutoff/) and [four-cycle regularity obstructions](../results/erdos-85-four-cycle-threshold/) have written proofs and exact checks. No formalization is registered for either package.
@@ -323,6 +327,7 @@ proofs are documented separately in the catalogue and result package.
 | Note | Status | Checked scope and remaining gap |
 | --- | --- | --- |
 | Soukup’s complementary graph product problem | Not formalized | The [ZFC induced-matching obstruction](../results/soukup-complementary-graph-product/DIRECTED-OPEN.md), [ordinal thresholds](../results/soukup-complementary-graph-product/SHORT-ORDINALS.md), [higher-arity order patterns](../results/soukup-complementary-graph-product/ARONSZAJN-GRIDS.md), [Boolean order theorem](../results/soukup-complementary-graph-product/BOOLEAN-ORDERS.md), [finite-dimensional obstruction](../results/soukup-complementary-graph-product/ORDER-DIMENSION.md), [one-Cohen construction](../results/soukup-complementary-graph-product/ONE-COHEN.md) and [component description](../results/soukup-complementary-graph-product/COMPONENTS.md) have written proofs with internal review. The general ZFC existence question remains open. |
+| Erdős’s edge-distance problem | Not formalized | [Partial results](../results/erdos-934-line-diameter/) with computer-assisted proofs for distance-regular graphs. |
 | Bourin’s crossed-Heinz partial theorems | Not formalized | The [bounded-input-rank decision theorem](../results/bourin-crossed-heinz/FIXED-INPUT-RANK.md) is exact at fixed rational exponents. The [fixed-Ky-Fan-rank computation](../results/bourin-crossed-heinz/EFFECTIVE-GAP.md) gives certified additive accuracy across all finite dimensions and exponents. Local validity at every positive definite centre is independently reviewed in every dimension and for all exponents. [Theorem](../results/bourin-crossed-heinz/ARBITRARY-CENTRES.md). Reviewed written proofs cover a common spectral interval of endpoint ratio at most √2 and give the leading deficit along every common-shift ray. The general conjecture remains open. [Proof](../results/bourin-crossed-heinz/COMMON-SHIFT.md). |
 | Nuttall's conjecture | Complete | Literal cumulants are strictly sign-reverse regular on all ordered nonnegative grids through any prescribed finite order for all sufficiently large cumulant indices; the least index exists. |
 | Coffey–Smith conjecture | Not formalized | Complete proposed unconditional disproof of Smith’s named conjunction: if RH holds the dyadic coefficient square mass is O(N^(-1/2) log³ N), so both proposed positive-fraction sets have density zero for 0<ε<1/4; without RH the polynomial upper bound fails. The weaker Coffey upper-bound assertion alone is not refuted. Internally reviewed; no Lean verification. |

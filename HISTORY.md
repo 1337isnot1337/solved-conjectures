@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Restricted sharp bounds for Erdős’s edge-distance problem
+
+The [distance-regular theorems](results/erdos-934-line-diameter/) classify the graphs at or above the projective-plane bound for line diameter three and establish a strict upper bound below $`d^t`$ for every $`t\ge4`$ and degree $`d\ge3`$. Further results cover high girth, few repeated walks and graphs mapping locally surjectively to the truncated Witt graph. These partial results include exact computations and have no independent review or Lean verification.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
@@ -11,6 +15,10 @@ The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
+
+## 11 December 2026 — Upper bounds for Erdős’s edge-distance problem
+
+[The normalized maximum edge count](results/erdos-934-line-diameter/) converges to the supremum over finite graphs. A walk argument lowers the upper coefficient below 3/2 at each fixed diameter. A degree estimate extends the saving to cliques in powers of line graphs. The sharp constants remain open from diameter three onward.
 
 ## 11 December 2026 — Binary digit changes and expansion by 3-smooth numbers
 
