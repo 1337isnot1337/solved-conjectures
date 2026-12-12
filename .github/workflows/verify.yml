@@ -262,6 +262,7 @@ jobs:
           python3 -B results/erdos-934-line-diameter/check_marked.py
           python3 -B results/erdos-934-line-diameter/check_exact.py
           python3 -B results/erdos-934-line-diameter/check_power.py
+          python3 -B results/erdos-934-line-diameter/check_girth_six.py
           python3 -B results/erdos-934-line-diameter/check_projections.py
           python3 -B results/erdos-934-line-diameter/check_radial.py
           python3 -B results/erdos-934-line-diameter/check_regular_three.py

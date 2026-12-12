@@ -45,6 +45,7 @@ For fixed $`t\ge4`$ and girth at least $`2t`$, the [walk theorem](WALKS.md) give
 ## Line diameter three
 
 * The [distance-regular classification](REGULAR-THREE.md) leaves just the odd graph $`O_4`$ and the truncated Witt graph above the projective-plane edge count for degree at least three. The [finite calculation](check_regular_three.py) forms part of the proof. Among [connected regular graphs with at most four adjacency eigenvalues](FOUR-EIGENVALUES.md) and degree at least three, only the truncated Witt graph reaches $`(337/300)d^3`$.
+* For [regular graphs of girth at least six](GIRTH-SIX.md) and degree at least three, the only possibilities are projective-plane incidence graphs and the odd graph $`O_4`$. The proof uses the structure of the last distance layer. See the [example checks](check_girth_six.py).
 * Any graph mapping locally surjectively to the [truncated Witt graph](WITT.md) has at most $`(253/225)d^3`$ edges. This bound allows equality. Problem 1.12 would require eventual **strict** inequality with room for the extra unit in $`h_3`$. See the [fiber checks](check_witt.py).
 * [Exact lifts](EXACT.md) preserve the ratio at seed degree one more than a prime power. Degree 15 falls outside this construction. A [projection obstruction](PROJECTIONS.md) limits extensions using several affine directions. See the [lift](check_exact.py) and [projection](check_projections.py) checks.
 * With [few repeated two-step walks](STABILITY-THREE.md), the upper coefficient falls to one and graphs near this bound have a large nearly bipartite subgraph.
