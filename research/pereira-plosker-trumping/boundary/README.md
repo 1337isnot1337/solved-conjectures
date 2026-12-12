@@ -1,0 +1,65 @@
+# Pereira–Plosker's trumping conjecture at a boundary zero
+
+[Proof](PROOF.md) · [Counterexamples](counterexample.md) · [Dini estimate](dini.md) · [Catalyst entropy](catalysts.md) · [Sources and checks](audit.md) · [Issue 96](https://github.com/1337isnot1337/solved-conjectures/issues/96)
+
+[Pereira and Plosker, Conjecture 1](https://arxiv.org/pdf/1405.2845#page=7)
+ask about a generalized Dirichlet series $Z$ absolutely convergent
+on $`\Re s\ge1`$ with a simple zero at 1. Does positivity for real
+$`s>1`$ characterize the existence of a nonzero positive-coefficient
+series $B$ with the same convergence such that
+```math
+ \frac{Z(s)B(s)}{s(s-1)}
+```
+is completely monotone on $`(1,\infty)`$?
+
+**The answer depends on the meaning of a simple zero at the boundary.**
+The source leaves that convention unspecified.
+
+- **No** for a nonzero derivative from the closed half-plane. There are
+  [counterexamples](counterexample.md) even with uniform convergence
+  of the derivative series, built from two probability vectors.
+- **Yes** for a simple zero of a holomorphic extension through 1.
+  A [Dini bound](dini.md) on the boundary derivative already suffices.
+  This threshold is sharp among concave moduli of continuity.
+
+## The exact test
+
+For $`Z(s)=\sum a_j e^{-\lambda_js}`$ with $`Z(1)=0`$ and finite
+right derivative, a multiplier exists if and only if
+```math
+ Z(s)>0\ (s>1),\qquad Z'(1+)>0,\qquad
+ \int_0^\infty \left|\sum_{\lambda_j\le t}a_j e^{-\lambda_j}\right|dt
+ \lt\infty .
+```
+The [proof](PROOF.md) constructs $`B(s)=\sum_i c_i^s`$ with $c$
+a probability vector. The extra step is to make all multiplicities
+integers while preserving infinitely many inequalities.
+
+## Exact catalytic majorization
+
+Write $`x\prec y`$ when the sorted partial sums of $x$ are bounded
+above by those of $y$ and their totals agree. A catalyst is a
+probability vector $c$ for which $`x\otimes c\prec y\otimes c`$,
+where the tensor product lists all pairwise products.
+
+For finite or countably supported probability vectors $x,y$ of
+finite entropy with distinct multisets of positive entries, an
+exact finite or countable catalyst exists precisely when
+```math
+ H(x)>H(y),\qquad
+ \sum_i x_i^s\lt\sum_i y_i^s\quad\text{for all real }s>1 .
+```
+Here $`H(v)=\sum_{v_i>0}v_i\log(1/v_i)`$. The integral condition is
+automatic for these inputs. [Further criteria](catalysts.md) determine
+when $c$ can have finite entropy or a finite power sum at a prescribed
+order between zero and one. In particular, some finite-entropy input
+pairs admit catalysts but force every catalyst to have infinite entropy.
+
+**Scope and checks.** Complete proposed written proofs for both specified
+conventions. No assertion about the authors' intended convention, or a
+general characterization when the right derivative fails to exist
+finitely. The [source audit](audit.md) credits the prior repository
+argument and records a priority limit on the general positive
+convolution method. [Finite exact checks](check.py) supplement the
+proofs. No independent review of the new arguments, external
+refereeing or Lean verification.
