@@ -57,7 +57,7 @@ For color $j$ the count is $\binom{a_j}{2} P_k/P_j$, at most $P_k a_j/(2P_{j-1})
 
 For any fixed positive integer $r$ there are arbitrarily large complete graphs of order $n$ in which $9r$ colors and at most $9rn$ admissible matchings cover all but at most $n^2/(2d^r)$ pairs, where $d$ is of order $\log n$. Here admissibility refers to the colored edges only.
 
-Take vertices $(i_1,\ldots,i_r,x)$ with each index in $\{1,\ldots,d\}$ and $x$ in the vector space of dimension $d$ over the field of four elements. Thus $n=d^r4^d$. Let $B$ be the alternating form whose matrix in the standard basis has zeros on the diagonal and ones elsewhere. For a pair of vertices with different index words, take the first differing position $j$ and write $i,h$ for their respective indices there. With vector parts $x,y$ the polynomial
+Take vertices $(i_1,\ldots,i_r,x)$ with each index an integer from one through $d$ and $x$ in the vector space of dimension $d$ over the field of four elements. Thus $n=d^r4^d$. Let $B$ be the alternating form whose matrix in the standard basis has zeros on the diagonal and ones elsewhere. For a pair of vertices with different index words, take the first differing position $j$ and write $i,h$ for their respective indices there. With vector parts $x,y$ the polynomial
 ```math
  B(x+\lambda e_i,y+\lambda e_h)
 ```
