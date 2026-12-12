@@ -1,8 +1,16 @@
 # History
 
+
+## 12 December 2026 — Disjoint unions of Lagrangian-perfect hypergraphs
+
+The [weighted splitting theorem](results/yan-peng-disjoint-unions/PROOF.md) proves Yan and Peng’s Conjecture 1.5(2) for every fixed uniformity at least three. It permits one constituent to stay bounded and describes the maximizing weights at equality. A further corollary removes the perfection hypothesis for the smaller constituent under order and degree bounds. [Self-audit and rational checks](results/yan-peng-disjoint-unions/AUDIT.md) only. No independent review or Lean verification.
+
 ## 12 December 2026 — Exact density for large linear hypergraphs
 
 The [proof of Yan and Peng’s Conjecture 1.5(1)](results/yan-peng-linear-perfection/) establishes Lagrangian perfection for every sufficiently large linear hypergraph of each fixed uniformity $`r\ge3`$. It also determines the ordinary Turán density of each sufficiently large Steiner system $`S(2,r,t)`$. A [list selection theorem](results/yan-peng-linear-perfection/PAIR.md) and an [embedding with spare vertices](results/yan-peng-linear-perfection/SPARE.md) supply the input to the earlier exact threshold argument. [Author self-audit and finite checks](results/yan-peng-linear-perfection/GENERAL-AUDIT.md) only. No independent review or Lean verification.
+## 11–12 December 2026 — Catalogue additions
+
+The [publication record for 11–12 December](docs/history-2026-12-11-12.md) links the proofs, counterexamples, source records and verification details for the new catalogue entries.
 
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
