@@ -1,0 +1,3 @@
+# Minor arc working notes
+
+Draft. Use the full prefix stopping rule of [the orbit](orbit.md), fixing the smooth weight by separated variables. For dyadic $`Q,K`$ with $`R=QK\ll\sqrt X`$, aim for a supremum saving of $`R`$ and an aggregate over numerators and denominators at fixed shift of order $`Q^{1/2}`$ times the mass. Above $`X^{1/1000}`$ use balanced and three-quarter splits. Below this use two successive prefix stops at $`R^{100}`$ and the [matrix count](boxes.md). The common-shift determinant condition should force equality on parallel primitive vectors by Bézout and spacing. The needed saving after integration is $`R^{-3/10}`$.

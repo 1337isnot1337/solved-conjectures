@@ -1,0 +1,3 @@
+# Trimming working notes
+
+Draft. For $`X\le q<2X`$ and distance $`\|q\alpha\|_{\mathbb T}\le T/X`$, stop the prefix at a small constant times $`X/\sqrt T`$. The inverse image of the nearby numerator and denominator should be a nonnegative vector with second coordinate comparable to $`\sqrt T`$. Split by the gcd and dyadic primitive height. For $`T\le(\log X)^{1000}`$ apply [orbit estimate (3)](orbit.md) with a large log saving. For larger $`T\le X^{1/50}`$ apply (4). Removing cylinders at all excessive counts should cost $`O(T^{-1/25})`$ in the second range. Larger thresholds need only the interval mass bound. The surviving mass at each step should be at most $`O(T^{1.99}\log(2T)/X)`$, enough for the dyadic moment.

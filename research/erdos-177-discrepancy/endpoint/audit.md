@@ -1,0 +1,3 @@
+# Checks still needed
+
+This is work in progress on [issue 1346](https://github.com/1337isnot1337/solved-conjectures/issues/1346). Original problem, source record and initial screening are in the [claim](https://github.com/1337isnot1337/solved-conjectures/issues/1346#issuecomment-7657104541) and [vector update](https://github.com/1337isnot1337/solved-conjectures/issues/1346#issuecomment-7657474167). Check every analytic estimate before using the proposed theorem. No independent review, formal verification or sign construction. In particular the full semigroup with terminal vectors requires a fresh proof beyond the cited Zaremba results.
