@@ -50,6 +50,12 @@ of the gaps of a finite tail. A [product estimate](product.md) allows
 larger gaps. Under bounded overshoot the coefficient 3 in the square
 bound can increase by $`O(1/\log n)`$.
 
+A [finite obstruction](finite-obstruction.md) shows why a uniform passage
+from full-prefix to initial densities is difficult. On arbitrarily long
+ranges all full-prefix densities can remain close to one half while an
+initial interval deep inside the range is almost completely represented.
+This construction allows a large overshoot before the controlled range.
+
 ## The possible obstruction
 
 Assume $`a_{n+1}\le S_n+c`$ with $c$ a positive integer.
