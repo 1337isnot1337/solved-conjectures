@@ -12,6 +12,10 @@ The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
 
+## 11 December 2026 — Distinct consecutive sums beyond the square-root bound
+
+[The Erdős–Harzheim construction](results/erdos-357-distinct-consecutive-sums/) extends every fixed valid prefix by at least $`c\sqrt{N\log N}`$ new terms at most $`N`$ for sufficiently large $`N`$. Separate arguments give [an infinite sequence](results/erdos-357-distinct-consecutive-sums/all-scales.md) with $`a_n=O(n^2\log\log n/\log n)`$ at every sufficiently large index and a logarithmic average bound for the least-choice sequence. The [local analysis](results/erdos-357-distinct-consecutive-sums/local-review.md) adds an obstruction for polynomial profiles and a dense construction for short sums. These are partial results on Erdős 357.
+
 ## 11 December 2026 — Binary digit changes and expansion by 3-smooth numbers
 
 Proves an elementary lower bound of order $`m^{\log_2 3}`$ and an ineffective bound of order $`m^{2-\epsilon}`$ for every fixed $\epsilon\gt0$ for the total number of binary digit changes among the first $m$ powers of three. Both bounds hold uniformly after multiplication by an odd positive integer. The density-one theorem also gives $`n^{1-o(1)}`$ changes in the digits of $c^n$ in base $b$ for multiplicatively independent $b,c\ge2$, outside a set of exponents of natural density zero. The resulting gain in prefix density still tends to zero. [Partial result on Erdős #1146](results/erdos-1146-expansion/) · [Sources and checks](results/erdos-1146-expansion/AUDIT.md)
