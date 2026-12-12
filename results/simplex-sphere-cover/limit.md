@@ -168,4 +168,4 @@ Indeed $`v_i=\sigma`$ and every other coordinate has absolute value $`\tau`$. Bo
  B(x,y)\ge -(1-C)+\frac{2C(1-4\tau^2)}{1+3\tau^2}>0.
 ```
 
-This finishes all cases. By Section 2 we get $`L\ge 4a_4^2/2\ge67/130`$. This construction uses eight sets in dimension four. The five-set optimum in that dimension remains a separate question.
+This finishes all cases. By Section 2 we get $`L\ge 4a_4^2/2\ge67/130`$. This construction uses eight sets in dimension four. The [five-set optimum](global.md) in that dimension follows from a separate argument.

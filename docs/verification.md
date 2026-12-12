@@ -319,7 +319,7 @@ Run `python3 -I -B results/grekos-order-growth/check.py`. It checks the coeffici
 
 Run `python3 -B results/fourier-sparsity-dimension/check.py` with assertions enabled. The script checks the exponent comparisons, signed trace identities, all Boolean signs through dimension four up to global sign, finite quotient examples and conditional probability identities. The [general proof](../results/fourier-sparsity-dimension/PROOF.md) needs no computation. See [sources and scope](../results/fourier-sparsity-dimension/REVIEW.md).
 
-## Sharp Fourier rank and the dimension of bent families
+## Sharp Fourier rank for plateaued spectra and the dimension of bent families
 
 Run `python3 -B results/plateaued-fourier-rank/check.py` with assertions enabled. The script checks the sharp inequality on all Boolean signs through dimension four up to global sign, the period graph, recursive supports, signed convolution and all members of the constructed bent families through six variables. The [general proof](../results/plateaued-fourier-rank/PROOF.md) needs no computation. See [sources and scope](../results/plateaued-fourier-rank/REVIEW.md).
 

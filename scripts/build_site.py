@@ -163,7 +163,7 @@ STATUS_LABEL_SLUGS = {
     "Bollobás–Erdős–Tuza conjecture": "erdos-611-clique-transversals",
     "Kotrbčík et al.’s double-torus coloring question": "grunbaum-even-double-torus",
     "The logarithmic gap in Fourier dimension": "fourier-sparsity-dimension",
-    "Sharp Fourier rank and the dimension of bent families": "plateaued-fourier-rank",
+    "Sharp Fourier rank for plateaued spectra and the dimension of bent families": "plateaued-fourier-rank",
     "Eriksson’s high-dimensional sparse-ruler conjecture": "eriksson-high-dimensional-rulers",
     "Eze–Jajcay’s cage questions and the fixed-degree Moore bounds": "bermond-bollobas-cages",
     "Binary Sidon spaces and cyclic orbit codes at half dimension": "binary-sidon-spaces",
