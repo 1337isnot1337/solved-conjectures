@@ -18,6 +18,8 @@ jobs:
         run: python3 -B results/fourier-sparsity-dimension/check.py
       - name: Check sharp Fourier rank and affine families of bent functions
         run: python3 -B results/plateaued-fourier-rank/check.py
+      - name: Check sparse ruler constructions and contour estimates
+        run: python3 results/eriksson-high-dimensional-rulers/verify.py
       - name: Check the grid colorings for Erdos problem 917
         run: python3 results/erdos-917-critical-graphs/verify.py
       - name: Check the strong six-cycle construction

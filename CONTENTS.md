@@ -153,6 +153,12 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 | --- | --- | --- | --- |
 | [Sharp Fourier rank and the dimension of bent families](results/plateaued-fourier-rank/) | For plateaued spectra of size $`4^m`$ the maximum affine rank is $`2^{m+1}-2`$. On $`2m`$ bits the maximum dimension of an affine space of bent functions is $`2^{m+1}-1`$. | ⬜ Not formalized | [Proof](results/plateaued-fourier-rank/PROOF.md) · [Review](results/plateaued-fourier-rank/REVIEW.md) · [Checks](results/plateaued-fourier-rank/check.py) |
 
+## High-dimensional difference bases
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Eriksson’s high-dimensional sparse-ruler conjecture](results/eriksson-high-dimensional-rulers/) | The leading factor $`c_d/2^{d/2}`$ tends to $`\sqrt 2`$ with exponentially small error. The lower bound allows arbitrary real marks. For restricted rulers the first two normalized constants satisfy α₂² > 1.22 > α₁². | ⬜ Not formalized | [Proof](results/eriksson-high-dimensional-rulers/PROOF.md) · [Planar theorem](results/eriksson-high-dimensional-rulers/PLANAR.md) · [Gap](results/eriksson-high-dimensional-rulers/gap.md) · [Review](results/eriksson-high-dimensional-rulers/REVIEW.md) · [Checks](results/eriksson-high-dimensional-rulers/verify.py) |
+
 ## Dense color-critical graphs
 
 | Result | Scope | Lean status | Evidence |
