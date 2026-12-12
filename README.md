@@ -4,7 +4,7 @@ Mathematical proofs, counterexamples, and partial results in combinatorics, numb
 
 Curated by [Cinna Davis](https://itsdavis.com/) and GPT-6.2 Astra. External contributions have separate result-level credit.
 
-[Search the collection](https://itsdavis.com/solved-conjectures/) · [Full catalogue](CONTENTS.md) · [Verification](docs/verification.md) · [Lean status](docs/lean-status.md) · [History](HISTORY.md)
+[Search the collection](https://itsdavis.com/solved-conjectures/) · [Full catalogue](CONTENTS.md) · [Verification](docs/verification.md) · [Lean status](docs/lean-status.md) · [History](HISTORY.md) · [December 11 proof index](#proofs-and-counterexamples-from-december-11-2026)
 
 ## Results
 
@@ -189,6 +189,34 @@ These extend ranked results, give companion theorems to questions answered earli
 ## Current research
 
 Open campaigns, intermediate proofs, and experimental checks are on the [research branch](https://github.com/1337isnot1337/solved-conjectures/tree/research/research). Each result page states the scope of the claim and its verification. Several partial results are awaiting independent proof review.
+
+### Proofs and counterexamples from December 11, 2026
+
+These 19 manuscripts include two results already in the catalogue on December 11 and 17 proposed proofs. The statements summarize the authors’ claims. At the time of this snapshot, none had independent mathematical review or Lean verification. Follow each pull request for subsequent checks and revisions.
+
+For the two questions in Erdős #584, β specifies the edge count n^(2−β) on n vertices. The cycles must lie inside the retained subgraph.
+
+| Problem | Proposed answer | December 11 record |
+| :--- | :--- | :--- |
+| [Erdős #1075](https://www.erdosproblems.com/1075) · 4-uniform jump | False for four vertices per edge. The smallest non-jump is 3/32. The three-uniform case remains open. | [PR #1524](https://github.com/1337isnot1337/solved-conjectures/pull/1524) |
+| Biggs–Ito · Moore bounds | The minimum excess grows without bound for every fixed even girth outside 4, 6, 8 and 12 as the degree grows. | [PR #1497](https://github.com/1337isnot1337/solved-conjectures/pull/1497) |
+| [Erdős #917](https://www.erdosproblems.com/917) · nine colors | The predicted coefficient 1/3 is too small. A family of nine-critical graphs has edge count asymptotic to 2n²/5. The six-color question remains open. | [Merged #1386](https://github.com/1337isnot1337/solved-conjectures/pull/1386) |
+| Erdős · perturbed squares | The conjecture holds with sharp constant 1. Through X, every nontrivial sumset differs from the squares in at least (1 − o(1))√X places. | [PR #1425](https://github.com/1337isnot1337/solved-conjectures/pull/1425) |
+| Chung–Erdős–Graham · Ulam decompositions | The worst-case number of isomorphic pieces is determined up to constant factors for every fixed number of triple systems. | [PR #1519](https://github.com/1337isnot1337/solved-conjectures/pull/1519) |
+| [Erdős #584](https://www.erdosproblems.com/584) · strong six-cycles | The proposed bound fails for every fixed 0 < β < 1/2 when incident edges must share a four-cycle inside the subgraph. | [Merged #1389](https://github.com/1337isnot1337/solved-conjectures/pull/1389) |
+| Green–Ruzsa · sumsets modulo a prime | The number of distinct sumsets A + A exceeds the predicted upper bound by a polynomial factor. | [PR #1532](https://github.com/1337isnot1337/solved-conjectures/pull/1532) |
+| Erdős–Pomerance · mean matching | The mean interval length for assigning distinct multiples to 1 through n is at most n times a fixed power of log n. | [PR #1430](https://github.com/1337isnot1337/solved-conjectures/pull/1430) |
+| Erdős · square-modulus density | For any set of bases m ≥ 2, almost all positive integers have the form am² + b with a ≥ 1 and 0 ≤ b < m exactly when the sum of the reciprocals of the bases diverges. | [PR #1501](https://github.com/1337isnot1337/solved-conjectures/pull/1501) |
+| Chung–Erdős–Graham · covering products | Both extrema of the product of vertex and edge cover numbers are determined for uniform hypergraphs without isolated vertices, for every uniformity at least three. | [PR #1435](https://github.com/1337isnot1337/solved-conjectures/pull/1435) |
+| [Erdős #584](https://www.erdosproblems.com/584) · ordinary eight-cycles | The quadratic density guarantee holds exactly for 0 < β ≤ 1/3 among fixed exponents in (0, 1). The proof supplies the converse above 1/3. | [PR #1439](https://github.com/1337isnot1337/solved-conjectures/pull/1439) |
+| Plagne · Conjectures 2 and 28 | Both hold. Deleting one element from a basis of exact order h ≥ 2 leaves order at most h(h + 1)/2 + 1 if the remainder is still a basis. | [PR #1446](https://github.com/1337isnot1337/solved-conjectures/pull/1446) |
+| Mauldin · matrix rings | The possible Hausdorff dimensions of Borel subrings of real 2 × 2 matrices are exactly [0, 1] ∪ {2, 3, 4}. | [PR #1523](https://github.com/1337isnot1337/solved-conjectures/pull/1523) |
+| Alon–Friedgut–Kalai–Kindler · random sampling | Conjectures 2.8, 2.9 and 5.1 fail. Retaining each vertex independently with probability 1/2 can preserve the full independence number with probability tending to one, even when it is linear in the graph order. | [PR #1525](https://github.com/1337isnot1337/solved-conjectures/pull/1525) |
+| Hegyvári–Hennecart–Plagne · restricted sums | Monotonicity fails. Requiring one more distinct summand can destroy coverage of all sufficiently large integers. | [PR #1420](https://github.com/1337isnot1337/solved-conjectures/pull/1420) |
+| Jeffries · dice schedules | One set of fair dice can realize any prescribed finite sequence of pairwise tournaments as the number of rolls varies. | [PR #1473](https://github.com/1337isnot1337/solved-conjectures/pull/1473) |
+| Alon–Pham · random sumsets | The longest arithmetic progression in a random sumset has a limiting description at every density in prime cyclic groups, including thresholds where its length does not concentrate. | [PR #1511](https://github.com/1337isnot1337/solved-conjectures/pull/1511) |
+| Chae–Lee · dense sumsets | The predicted exponent 1/k fails for every fixed k ≥ 3, even in groups of prime order. | [PR #1538](https://github.com/1337isnot1337/solved-conjectures/pull/1538) |
+| Jeffries · hypertournaments | One set of fair dice can simultaneously realize any prescribed ranking by win probability for every subset of two or more players, including ties. | [PR #1504](https://github.com/1337isnot1337/solved-conjectures/pull/1504) |
 
 ## Layout
 
