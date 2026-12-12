@@ -12,6 +12,8 @@
 
 **[Extended middle interval](BAND.md).** The new proof increases the displacement factor from 0.83 to 60/17 under the same hypotheses. The [outer calculation](BAND-OUTER.md), [end ranges for the width](BAND-WIDTHS.md) and [interval checker](check_band.py) give strict increase through a scaled tilt of five. Larger tilts still require attention.
 
+**[All coefficients for a long row or column](LONG-LINE.md).** When at least 27 cells lie off a longest line and the line contains at least four fifths of the cells, the [integral estimate](LONG-LINE-ARCS.md) and a growth lemma for restricted partitions give the entire sequence. The number of cells off the line can grow without bound.
+
 [Additional hook estimates](COMPARISON.md) give a convex comparison with the filled rows of a square, an explicit bound for each harmonic and a gap bound for the modulus at every angle. The middle-interval proof uses these estimates.
 
 The uniform theorem asserts strict log-concavity after removing an **absolute** number of coefficients at both ends, for every shape with at least five cells off a longest row or column. It also implies that only polynomially many shapes of each size can fail log-concavity. The key combinatorial estimates are [subadditivity of hook counts and dispersion of their phases](HOOKS.md). Even a staircase, which skips every even hook length, is covered.
