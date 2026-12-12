@@ -84,7 +84,7 @@ The mixed-hole stability criterion and the local $`A_{24}`$ expansion have writt
 
 ## Erdős’s edge-distance problem
 
-The [limit formula and general upper bounds](../results/erdos-934-line-diameter/) have written proofs with supplementary checks. The [diameter-three classification](../results/erdos-934-line-diameter/REGULAR-THREE.md) and [higher-diameter bound](../results/erdos-934-line-diameter/POWER.md) for distance-regular graphs use exact computations. These partial results have no Lean formalization.
+The [limit formula and general upper bounds](../results/erdos-934-line-diameter/) have written proofs with supplementary checks. The [diameter-three classification](../results/erdos-934-line-diameter/REGULAR-THREE.md) and [higher-diameter bound](../results/erdos-934-line-diameter/POWER.md) for distance-regular graphs use exact computations. The [odd-girth theorem](../results/erdos-934-line-diameter/ODD-BOUND.md) and [split-plane characterization](../results/erdos-934-line-diameter/SPLIT-PLANES.md) have written proofs with example checks. These partial results have no Lean formalization.
 
 ## Pattern packing and four-cycle partial results
 

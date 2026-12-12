@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Sharp bounds at line diameter three
+
+For [Erdős’s edge-distance problem](results/erdos-934-line-diameter/), a classification by walks of length five gives the sharp coefficient 35/32 without triangles or 5-cycles. For girth at least six and all sufficiently large degree bounds, equality in the stronger bound characterizes incidence graphs of projective planes with one vertex split. The unrestricted question remains open. These are written partial results without independent review or Lean verification.
+
 ## 12 December 2026 — Restricted sharp bounds for Erdős’s edge-distance problem
 
 The [distance-regular theorems](results/erdos-934-line-diameter/) classify the graphs at or above the projective-plane bound for line diameter three and establish a strict upper bound below $`d^t`$ for every $`t\ge4`$ and degree $`d\ge3`$. Further results cover high girth, few repeated walks and graphs mapping locally surjectively to the truncated Witt graph. These partial results include exact computations and have no independent review or Lean verification.

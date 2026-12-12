@@ -44,6 +44,16 @@ For fixed $`t\ge4`$ and girth at least $`2t`$, the [walk theorem](WALKS.md) give
 
 ## Line diameter three
 
+Without triangles or 5-cycles we obtain the [sharp bound](ODD-BOUND.md)
+
+```math
+ |E(G)|\le \frac{35}{32}d^3 .
+```
+
+It is attained at every $`d=4\cdot3^k`$, $`k\ge0`$, and the optimal normalized edge count tends to $`35/32`$ over all degree bounds. The [quotient by walks of length five](ODD-QUOTIENT.md) reduces these graphs to [four possibilities](ODD-CORES.md). In particular each graph maps into the odd graph $`O_4`$. The truncated Witt graph has 5-cycles and lies outside this class. See the [quotient](check_odd_quotient.py), [classification](check_odd_cores.py) and [bound](check_odd_bound.py) checks.
+
+For [girth at least six](SPLIT-PLANES.md) and all sufficiently large $`d`$ the bound improves to $`d(d^2-d+1)+1`$. Equality holds precisely for a projective-plane incidence graph with one vertex split, up to isolated vertices. There is no regularity requirement or explicit starting degree. See the [split checks](check_split_planes.py).
+
 * The [distance-regular classification](REGULAR-THREE.md) leaves just the odd graph $`O_4`$ and the truncated Witt graph above the projective-plane edge count for degree at least three. The [finite calculation](check_regular_three.py) forms part of the proof. Among [connected regular graphs with at most four adjacency eigenvalues](FOUR-EIGENVALUES.md) and degree at least three, only the truncated Witt graph reaches $`(337/300)d^3`$.
 * For [regular graphs of girth at least six](GIRTH-SIX.md) and degree at least three, the only possibilities are projective-plane incidence graphs and the odd graph $`O_4`$. The proof uses the structure of the last distance layer. See the [example checks](check_girth_six.py).
 * Any graph mapping locally surjectively to the [truncated Witt graph](WITT.md) has at most $`(253/225)d^3`$ edges. This bound allows equality. Problem 1.12 would require eventual **strict** inequality with room for the extra unit in $`h_3`$. See the [fiber checks](check_witt.py).
