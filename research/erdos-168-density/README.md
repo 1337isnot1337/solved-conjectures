@@ -25,6 +25,8 @@ then $`\rho`$ is transcendental. The weaker requirement that $r-5p$ be unbounded
 
 4. **Bounded runs.** The [bounded-run criterion](bounded-runs.md) gives transcendence if there is one fixed bound on the partial quotients in arbitrarily long consecutive stretches. It applies in particular to every badly approximable ordering slope in the interval. The [arithmetic lemma](width.md) controls exact dependencies among the block sums. Run `python3 check_bounded_runs.py` for the separate finite checks. We do not know whether the actual logarithm ratio meets this hypothesis.
 
+5. **Unbounded digits after nonexceptional convergents.** The [three-crossing argument](large-digits.md) proves transcendence if $`r/p`$ is unbounded for $`3\nmid p+q`$, without the second congruence. Run `python3 check_large_digits.py`. The two new criteria still leave a case in which every sufficiently large digit follows an exceptional convergent and no fixed bound permits arbitrarily long runs.
+
 The key is to preserve the original weights even when changing the ordering. Rational ordering slopes have short periods unless the two coordinates of the slope sum to zero modulo three. Precisely that exceptional congruence allows an explicit calculation of the first change of value when moving away from the rational order.
 
 ## 1. Replace the boundary correction by fixed labels
