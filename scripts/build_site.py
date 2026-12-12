@@ -227,6 +227,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős–Graham’s integer cutoffs for forbidden subset sums": "erdos-361-critical",
     "Hegyvári’s conjecture": "hegyvari-floor-doubling",
     "Ma–Tang’s random subset-sum threshold conjecture": "ma-tang-random-subset-sums",
+    "Johansen–Helleseth–Kholosha exponential-sum conjectures": "johansen-helleseth-kholosha",
     "Féray’s conjugate-power word-measure conjectures": "feray-conjugate-power-word",
     "Xu–Zhou’s diameter–Laplacian conjecture": "xu-zhou-laplacian-diameter",
     "Han’s simultaneous spherical-harmonic saturation question": "han-spherical-harmonic-saturation",

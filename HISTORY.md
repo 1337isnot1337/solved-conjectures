@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — The Johansen–Helleseth–Kholosha exponential sums
+
+The [Gold sum](results/johansen-helleseth-kholosha/PROOF.md) depends only on the greatest common divisor. The [companion Kloosterman identity](results/johansen-helleseth-kholosha/COMPANION.md) holds in all degrees for coprime indices. Together these resolve Helleseth and Li’s Open Problem 6 and give the [cross-correlation frequencies](results/johansen-helleseth-kholosha/CORRELATION.md) in odd degree. The [factorization theorem](results/johansen-helleseth-kholosha/FACTORS.md) resolves Ahmadi, McGuire and Rojas-León’s Conjecture 12 by separating every divisor of the index. This is one catalogue entry with [sources and author checks](results/johansen-helleseth-kholosha/AUDIT.md). No independent review or Lean verification.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.

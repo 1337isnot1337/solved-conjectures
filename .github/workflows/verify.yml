@@ -298,6 +298,12 @@ jobs:
         run: python3 results/monophonic-product-nordhaus-gaddum/verify.py
       - name: Check the degree-count counterexamples for minimal extendability
         run: python3 results/mallik-diwan-kothari-degree-count/verify.py
+      - name: Check Gold sums and periodic recurrence distributions
+        run: python3 -B results/johansen-helleseth-kholosha/check.py
+      - name: Check companion Kloosterman sum and cross-correlation frequencies
+        run: python3 -B results/johansen-helleseth-kholosha/check_companion.py
+      - name: Check primitive L-polynomial factors and twisted traces
+        run: python3 -B results/johansen-helleseth-kholosha/check_factors.py
       - name: Check Nathanson's coefficient-adjusted Sidon systems
         run: python3 results/nathanson-sidon-systems/verify.py
       - name: Replay the even-grid domination-game counterexample
