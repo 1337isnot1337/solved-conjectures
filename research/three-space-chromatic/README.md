@@ -13,3 +13,5 @@ The [consequences](consequences.md) include a uniform positive uncovered area fr
 The unrestricted ten-colour bound in space, the exact value in space and the six-colour lower bound for arbitrary colourings of the sphere are not proved here. [Source and author review](sources.md) · [Finite checks](verify.py). No independent review or Lean proof of these arguments.
 
 The [research note on projections](projections.md) gives further geometric restrictions in any rescaling limit of a hypothetical nine-class palette. The link from integral persistence to connected pieces in those limits is open.
+
+The [six-closure theorem](closures.md) puts a point in at least six essential supports in every closed unit cube. If no seven supports meet there, an octahedral pattern with three separated classes on the sphere is necessary. The unrestricted ten-colour bound remains open.
