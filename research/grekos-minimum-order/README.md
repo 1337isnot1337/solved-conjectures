@@ -66,3 +66,5 @@ The proof is a written argument by OpenAI Codex for Cinna Davis. It uses the rep
 ## A finite construction
 
 The [hyperbola construction](hyperbola.md) gives finite groups with a Sidon basis of order three in which one deletion raises the order to five and every other deletion raises it to four. Its exceptional point and one omitted group element do not supply an iteration over the integers.
+
+The [cyclic construction](cyclic.md) replaces the plane by a cyclic Jacobian and controls the ordinary representatives of its triples. At arbitrarily large moduli $`M`$ this gives a Sidon set in $`[0,M)`$ whose ordinary triple sums cover every integer from $`M^{7/8}(\log M)^3`$ to $`M`$, while deleting zero loses $`M`$ from the four-term sums. An infinite extension must still preserve earlier elements and make omissions at all marks.
