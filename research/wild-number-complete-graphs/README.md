@@ -51,4 +51,6 @@ I cross-checked these five totals for each input by enumerating the 15,400 parti
 
 ## Further work
 
-[Counting surviving subdivisions of nine points](surviving-subdivisions.md) turns a positive margin in the two-frame test into an explicit fraction of winning partitions. The numerical sweep at order 51 is a separate calculation in progress.
+[Counting surviving subdivisions of nine points](surviving-subdivisions.md) turns a positive margin in the two-frame test into an explicit fraction of winning partitions. The [order-51 proof](order-51/) now covers all 225 counts above 1,050. Combined with the earlier cases, this proves the formula at orders 51 and 52 and completes the range from 47 onward.
+
+The [order-43 proof](order-43/) gives the sharp value 29 at orders 43 and 44. The unrestricted conjecture, including order 15, is still open.
