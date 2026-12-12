@@ -171,6 +171,12 @@ For an internal tree of any topology, separated sums of exterior arm orders iden
 | --- | --- | --- | --- |
 | [Binary Sidon spaces and cyclic orbit codes at half dimension](results/binary-sidon-spaces/) | No binary Sidon space of dimension $`k`$ in dimension $`2k`$ for $`k\ge4`$. At distance at least $`2k-2`$, the only cyclic code is the subfield spread. The maximum distance for a full-length orbit is $`2k-4`$. | ⬜ Not formalized | [Proof](results/binary-sidon-spaces/PROOF.md) · [Review](results/binary-sidon-spaces/REVIEW.md) · [Checks](results/binary-sidon-spaces/check.py) |
 
+## APN maps and binary Sidon sets
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Carlet’s linear structure question for APN maps](results/carlet-apn-linear-structures/) | In dimension $`n\ge3`$ every nonzero translation changes at least $`4\cdot2^n`$ entries of the differential support. In dimension $`2m\ge4`$ at most $`2^{2m}-2^m-m`$ components are bent. | ⬜ Not formalized | [Proof](results/carlet-apn-linear-structures/PROOF.md) · [Review](results/carlet-apn-linear-structures/REVIEW.md) · [Checks](results/carlet-apn-linear-structures/check.py) |
+
 ## Dense color-critical graphs
 
 | Result | Scope | Lean status | Evidence |
