@@ -52,7 +52,7 @@ Curated by [Cinna Davis](https://itsdavis.com/) and GPT-6.2 Astra. External cont
 | **6.** [Bukh’s algebraically independent distance conjecture](results/bukh-independent-distances/) | ⬜ | **193.** [Cameron–Clow’s 2K₂-free path-perfect conjecture](results/cameron-clow-twok2-free-path-perfect/) | ⬜ |
 | **6.** [Plasma AI’s rainbow seven-cycle questions and exact odd-cycle thresholds](results/rainbow-seven-cycle/) | ⬜ | **193.** [Coulangeon–Lazzarini’s two-shell conjecture](results/coulangeon-lazzarini-two-shells/) | ✅ |
 | **6.** [Liu–Mubayi’s conjecture on jumps below 4/9](results/liu-mubayi-nonjump/) | ⬜ | **193.** [Kovalev's conjecture](results/kovalev-hardy-duality/) | 🟡 |
-| **6.** [Ruzsa’s question on two-sided stability below the logarithm](results/ruzsa-slow-bases/) | ⬜ | **193.** [Coffey–Smith conjecture](results/coffey-smith/) | ⬜ |
+| **6.** [Ruzsa’s two-sided stability question at the proposed sublogarithmic rate](results/ruzsa-slow-bases/) | ⬜ | **193.** [Coffey–Smith conjecture](results/coffey-smith/) | ⬜ |
 | **6.** [Duke–Erdős–Rödl’s ten-cycle threshold](results/duke-erdos-rodl-ten-cycles/) | ⬜ | **193.** [Merlini–Sala–Sala conjecture](results/merlini-sala-sala/) | ⬜ |
 | **6.** [Hutchinson–Richter–Seymour’s uniform width question](results/hutchinson-richter-seymour/) | ⬜ | **193.** [Chaudhary–Khmiri–Mazhouda conjecture](results/chaudhary-khmiri-mazhouda/) | ⬜ |
 | **6.** [Bollobás–Erdős–Tuza conjecture (Erdős 611)](results/erdos-611-clique-transversals/) | ⬜ | **205.** [Fractional general position conjecture for square grids](results/fractional-general-position-square-grids/) | ⬜ |

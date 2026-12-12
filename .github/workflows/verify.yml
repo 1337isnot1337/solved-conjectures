@@ -70,7 +70,10 @@ jobs:
       - name: Check the sphere cover coefficients, Petersen subgraphs and cube inequalities
         run: python3 -I -O -B results/simplex-sphere-cover/verify.py
       - name: Check field counts and quotient transfers for Ruzsa stability
-        run: python3 -I -O -B results/ruzsa-slow-bases/check.py
+        run: |
+          python3 -I -O -B results/ruzsa-slow-bases/check.py
+          python3 -I -O -B results/ruzsa-slow-bases/endpoint/check_endpoint.py
+          python3 -I -B results/ruzsa-slow-bases/endpoint/check_solution.py
       - name: Check Fourier dimension and parity query identities
         run: python3 -B results/fourier-sparsity-dimension/check.py
       - name: Check sharp Fourier rank and affine families of bent functions
