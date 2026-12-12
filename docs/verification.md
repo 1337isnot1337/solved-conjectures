@@ -40,6 +40,33 @@ Run `python3 results/ferroni-higashitani-edge-polytope-ehrhart/verify.py` from t
 
 Run `python3 results/parashar-gln-regular-principal-series/verify.py` from the repository root (requires Python 3.12+ and NumPy). Using exact integer and exact cyclotomic-ring $`\mathbb{Z}[\zeta_N]`$ arithmetic directly from Definition 2.1 (zero floating point), it verifies all 19 group families across $`n\in\{2,3,4\}`$, $`\ell\in\{2,3,4,5\}`$, and $`q\in\{2,3,4\}`$, including equal characteristic, unramified mixed characteristic, and ramified mixed characteristic $`\mathbb{Z}_2[\sqrt{2}]/(\varpi^3)`$. [Proof](../results/parashar-gln-regular-principal-series/PROOF.md) · [Independent review](../results/parashar-gln-regular-principal-series/REVIEW.md)
 
+## Kurşungöz’s generalized q-Bessel unimodality conjecture
+
+The [computer-assisted proof](../results/kursungoz-generalized-q-bessel/PROOF.md)
+requires exact polynomial checks and a closed interval cover. The
+[verification guide](../results/kursungoz-generalized-q-bessel/VERIFICATION.md)
+explains the floating-point assumptions, coverage, author checks and
+expected counts. Use Python 3.12 with assertions enabled and a C++20
+compiler with strict binary64 operations.
+
+```bash
+python3 -m pip install python-flint==0.9.0
+(
+  cd results/kursungoz-generalized-q-bessel || exit 1
+  set -e
+  python3 check_algebra.py
+  python3 check_small.py
+  out=$(mktemp -d)
+  g++ -std=c++20 -O3 -ffp-contract=off -fno-fast-math -Wall -Wextra -pedantic fourier.cpp -o "$out/fourier"
+  "$out/fourier"
+  python3 check_moments.py
+)
+```
+
+The last command is a regression check on profiles through weight 18.
+The general moment bounds use the written derivation and the exact
+algebra verifier. There is no Lean formalization.
+
 ## Bressoud–Goulden’s unimodality conjecture
 
 The scoped Lean gate rebuilds the four modules under `Conjectures.BressoudGoulden` with warnings as errors, audits every owned declaration for the three standard axioms, and replays the closure in the stock kernel. It does not certify the repository-wide gate. [Written proof](../results/bressoud-goulden-unimodality/PROOF.md) · [Lean scope](../results/bressoud-goulden-unimodality/README.md#lean-verification) · [Receipt](../results/bressoud-goulden-unimodality/verification/receipt.json)

@@ -1,5 +1,15 @@
 # History
 
+## 12 December 2026 — Kurşungöz’s generalized q-Bessel unimodality conjecture
+
+The [proposed proof](results/kursungoz-generalized-q-bessel/) covers
+every cycle profile. It controls the slopes of all deletion branches
+and the curvature of their sum, with exact rational inequalities for
+small excess. The involution specialization gives the type A clause
+of Hart–Rowley 6.2(i). The [author audit](results/kursungoz-generalized-q-bessel/VERIFICATION.md)
+records the essential computations, earlier results and absence of
+independent review or Lean verification.
+
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
