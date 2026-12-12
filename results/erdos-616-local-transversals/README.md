@@ -23,7 +23,7 @@ The [first explicit bound](PROOF.md) used $`10^{-28}`$ and a
 [different finite lemma](FINITE-ROWS.md). Its [source audit](AUDIT.md)
 and [numerical checks](check.py) remain available.
 
-**Lean status** is none. The [author checks](LINEAR-AUDIT.md) include
+**Lean status:** none. The [author checks](LINEAR-AUDIT.md) include
 [finite diagnostics](check_linear_errors.py). Neither written proof
 has had independent mathematical review.
 [Research issue](https://github.com/1337isnot1337/solved-conjectures/issues/1019)
