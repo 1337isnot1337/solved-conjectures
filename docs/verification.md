@@ -304,6 +304,8 @@ The [path-distance verifier](research-results/stanley-tree-subdivisions/verify_p
 
 The [two-hub checker](research-results/stanley-tree-subdivisions/verify_two_hub_subdivisions.py) enumerates folded profiles, spanning forests and connected vertex sets. It verifies the short-arm detection, cap matching, grouping and transposition formulas. [Two-hub review](research-results/stanley-tree-subdivisions/TWO-HUB-SUBDIVISIONS-REVIEW.md)
 
+Run `python3 docs/research-results/stanley-tree-subdivisions/check_centroid_layers.py` and `python3 docs/research-results/stanley-tree-subdivisions/check_edge_rejoining.py` for the [centroid and common-deletion supplement](research-results/stanley-tree-subdivisions/CENTROID-AUDIT.md). The first compares forest derivatives and connected-set counts and checks the interpolation formula. The second tests the joining identity and equal quotients by integer polynomial arithmetic. Both are finite checks of written proofs.
+
 The standard-library [Stanley checkers](research-results/stanley-tree-subdivisions/README.md#reproduction) check independent hub subdivisions using complete small-tree forest polynomials, folded arm sizes and mixed-cap assignments. They also compare ordinary cut polynomials, balanced-edge reconstruction and fringe counts, pendant-leaf statistics, subdivision factors and competing branch configurations. [Balanced-edge review](research-results/stanley-tree-subdivisions/BALANCED-ARMS-REVIEW.md) · [Leaf-centroid review](research-results/stanley-tree-subdivisions/LEAF-HUB-REVIEW.md)
 
 ## Frankl–Gehér–Sagdeev–Tóth’s strictly convex coloring conjecture

@@ -32,6 +32,8 @@ No formalization is registered.
 
 ## Tree reconstruction after long subdivisions
 
+The [centroid and common-deletion results](research-results/stanley-tree-subdivisions/CENTROID-AUDIT.md) have written proofs, an author audit and finite Python checks. There is no independent review or Lean verification of these additions. The general question remains open.
+
 Arbitrary-core reconstruction has an independently reviewed written proof and a finite Python check of labeled splits and internal lengths. It has no Lean formalization. [Review and scope](research-results/stanley-tree-subdivisions/ARBITRARY-CORE-REVIEW.md)
 
 The generic leaf-distance classification and its rational obstruction for every positive leaf surplus have independently reviewed written proofs, exact finite checks and no Lean formalization. [Total length](research-results/stanley-tree-subdivisions/LEAF-DECK-LENGTH.md) · [Classification](research-results/stanley-tree-subdivisions/CHERRY-CLASSIFICATION.md) · [Application](research-results/stanley-tree-subdivisions/SCALAR-PENDANT-OBSTRUCTION.md) · [Sources and independent review](research-results/stanley-tree-subdivisions/LEAF-DECK-REVIEW.md)
