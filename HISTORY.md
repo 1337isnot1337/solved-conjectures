@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Binary bounds in Conway’s 99-graph problem
+
+The [binary incidence supplement](results/conway-99-transport/binary-incidence/README.md) gives ranks of at least 88 on all points and at least 80 outside a closed neighbourhood in any hypothetical graph. Written partial proof with arithmetic checks, without independent review or Lean.
+
 ## 12 December 2026 — Fixed transport in Conway’s 99-graph problem
 
 [Primitivity](results/conway-99-transport/holonomy/primitive.md) for a single rule on the fourteen directions leads to [solvability of the square fundamental group](results/conway-99-transport/holonomy/covers.md) and an abelian normal subgroup of index at most 22. The [cube bound](results/conway-99-transport/holonomy/fixed.md) assumes projective transport. Written partial results with author checks only. Existence remains open.
