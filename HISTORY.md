@@ -3376,7 +3376,6 @@ Added a [proof of both vertex-decomposability conjectures](results/hornak-woznia
 
 Added a [proof of connectivity for tournament domination hypergraphs](results/sonntag-teichert/) on their nonisolated vertices. The argument uses minimal closed in-neighbourhoods and also characterizes the disconnected cases for oriented graphs.
 
+## 12 December 2026 — Erdős–Gyárfás exterior matching criterion
 
-
-
-
+Adds an unranked [written partial theorem](results/erdos-gyarfas-abelian-covers/EXTERIOR-MATCHING.md) giving an exact universal replacement test and polynomial witness bound for bipartite exteriors without degree conditions. [Audit and reproduction](results/erdos-gyarfas-abelian-covers/EXTERIOR-MATCHING-AUDIT.md). Not a resolution.
