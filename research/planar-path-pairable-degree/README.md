@@ -1,8 +1,12 @@
-# Four hubs for path-pairable planar graphs
+# Maximum degree in path-pairable planar graphs
 
-**Research result for [Problem 16 of Girão, Mészáros, Popielarz and Snyder](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v26i2p18/pdf/#page=13).**
+**Partial result on [Problem 16 of Girão, Mészáros, Popielarz and Snyder](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v26i2p18/pdf/#page=13).**
 See also [Problem 4.2 of the preprint](https://arxiv.org/pdf/1705.06068v1#page=13)
 and [issue 1655](https://github.com/1337isnot1337/solved-conjectures/issues/1655).
+The written proofs have [finite checks and an author audit](REVIEW.md).
+There is no Lean formalization. The proofs have had no independent
+review.
+
 A simple undirected graph of even order is path-pairable if every partition
 of its vertices into pairs can be joined by pairwise edge-disjoint paths.
 The paths may share vertices. The question asks for the least possible
@@ -12,13 +16,17 @@ sufficiently large even $`n`$.
 **Theorem.** For every even $`n\ge4`$,
 
 ```math
-\Delta_{\min}^p(n)\le n/2+3.
+2n/5-O(1)\le\Delta_{\min}^p(n)\le n/2+3.
 ```
 
 For $`n\equiv4\pmod{12}`$ the construction has maximum degree $`n/2+1`$.
 This improves the leading constant in the $`2n/3`$ construction of
 [Theorem 3 of the paper](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v26i2p18/pdf/#page=4).
-The [lower bound](LOWER.md) is $`2n/5-O(1)`$.
+The [lower bound and structure theorem](LOWER.md) show that for
+any fixed $`c<1/2`$, if the maximum degree is at most $`cn`$
+and $`n`$ is large enough, there are five hubs such that all
+but $`O_c(1)`$ of the other vertices have exactly two neighbours
+among them.
 These bounds leave the exact value open.
 
 ## 1. The graph and its local routes
