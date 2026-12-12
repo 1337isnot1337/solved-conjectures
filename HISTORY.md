@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — The remaining Cameron–Clow exclusion
+
+[The cut criterion](results/cameron-clow-path-perfect-cut/TRACEABILITY-CUT.md) characterizes traceability of vertex-critical graphs excluding an induced three-vertex path plus three isolates. [The coloring argument](results/cameron-clow-path-perfect-cut/TEN-COLORS.md) proves path-perfectness through ten colors. The unrestricted classification in [#1794](https://github.com/1337isnot1337/solved-conjectures/issues/1794) is open. Written proof with [self-audit and finite checks](results/cameron-clow-path-perfect-cut/AUDIT.md), without independent review or Lean.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.

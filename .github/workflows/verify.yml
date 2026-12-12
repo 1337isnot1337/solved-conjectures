@@ -88,6 +88,9 @@ jobs:
       - name: Check normal-cover trees and small rectangle partitions
         run: python3 results/gajser-mohar-polynomial-normal-cover/verify.py
 
+      - name: Check path-perfect crossing detours and final color partitions
+        run: python3 -I -O -B results/cameron-clow-path-perfect-cut/verify.py
+
       - name: Check co-diamond path stitching and endpoint patterns
         run: python3 results/cameron-clow-co-diamond-path-perfect/verify.py
 
