@@ -9,6 +9,8 @@
 
 This removes low ranks in the [centered code formulation](https://github.com/YesterdaysLemon/conway-99-research/tree/85e705cc6c2a14d123120c93a847e30aaab1789e/attempts/wave171-pq-centered-code). It does not eliminate the high ranks. The constants alone would give $`\ell=1`$ and rank 43. No automorphism or absence of prisms is assumed.
 
+The [two-code test](MOD33.md) gives a separate equivalence using minimum vectors of a pair of lattices built from the full ternary and eleven-element projections. The existence of a passing pair is open.
+
 ## 1. Lift the point labels
 
 Each edge is in one triangle, so each vertex lies in seven and there are 231 triangles. Put $`G=BB^\mathsf{T}=A+7I`$. The integer identity $`A^2+A=12I+2J`$ gives
