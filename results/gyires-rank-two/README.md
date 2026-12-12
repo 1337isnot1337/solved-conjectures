@@ -107,3 +107,7 @@ The first inequality follows by squaring at the two rational endpoints and using
 ```
 
 The left side increases, as its square is $`(1+w)(1+w^2)/(4(1-w))`$. The check at $`15/16`$ suffices. Multiplying by $`2(1-w)\ge S/V`$ gives the required inequality again. In both cases (2) now exceeds the Gram bound. This proves strictness and completes the proof.
+
+## Citation
+
+If you use this argument, please credit Gyires for the problem and Goyal for the earlier cases. Cite [Cinna Davis’s site](https://itsdavis.com/) and the [rank-two proof](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/gyires-rank-two), with the [source record](audit.md) for the specific inputs you use. Where author context helps, link to Cinna Davis on [GitHub](https://github.com/1337isnot1337) or [X](https://x.com/1337isnot1337).
