@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
+
+The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
+
 ## 12 December 2026 — Ulam decompositions of two odd-uniform hypergraphs
 
 The [written proof](results/ulam-odd-decompositions/) determines the growth order in Chung, Erdős and Graham’s two-input problem for all fixed odd uniformities at least five. It also gives matching bounds for the largest common piece guaranteed at each edge count. The [source record](results/ulam-odd-decompositions/sources.md) credits the earlier polynomial-block construction and separates the result on triples.
