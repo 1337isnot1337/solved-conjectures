@@ -180,3 +180,50 @@ See [four-scale maps and matching contractions](FOUR-SCALE-MAPS.md).
   These returned broad, weakly related sets. A negative screen is
   especially weak for a short corollary such as contracting a closed
   neighborhood. No priority claim for this observation.
+
+## Three interacting odd witnesses, 12 December, 20:26–21:02 UTC
+
+See the [cover and turn obstructions](THREE-INTERSECTIONS.md).
+
+- [Potočnik and Vidali, 2019, Theorems 3.11 and 3.14](https://doi.org/10.26493/1855-3974.1684.b0d)
+  treat uniform signatures $(2,2,2)$ and $(1,1,2)$ for **girth** cycles,
+  respectively, including the matching and parity of the latter case.
+  The [PDF](https://amc-journal.eu/index.php/amc/article/download/1684/1392)
+  and [Brinkmann, Tucker and Van Cleemput, 2021](https://dmtcs.episciences.org/articles/8657/download)
+  were checked for the roles of maps and polyhedral embeddings. Our
+  edge-cover test allows the two signatures to occur together and
+  counts a chosen family of cycles longer than the girth. There is
+  no presumption that faces meet properly. MathLab §9, cited above,
+  gives the mixed pair at the actual girth. Here the second intersection
+  and the median of three remote paths are essential.
+- Parallel checks on the one-defect and single-cycle routes led to
+  [EvanDashRust's 12 December snapshot](https://github.com/EvanDashRust/Conjecture-Killers/tree/9395a3784e28031f6006cfc873461f359f6784d5/Research/Erdos64/work/astra63)
+  including [terminal comparison](https://github.com/EvanDashRust/Conjecture-Killers/blob/9395a3784e28031f6006cfc873461f359f6784d5/Research/Erdos64/work/astra63/terminal_comparison.md)
+  and [path saturation to interior sites](https://github.com/EvanDashRust/Conjecture-Killers/blob/9395a3784e28031f6006cfc873461f359f6784d5/Research/Erdos64/work/astra63/interior_saturation.md).
+  These already record the simultaneous power-minus-one terminal
+  requirements. The public text copies shared by eg07 were checked
+  against both raw files. [Jaan Allikvere, 28 July](https://doi.org/10.5281/zenodo.21650784)
+  (concept [21650783](https://doi.org/10.5281/zenodo.21650783)) corrects
+  the [2022 Pirzada–Shah–Baskoro construction](https://www.ejgta.org/index.php/ejgta/article/view/1312/0).
+  Its eight-vertex building block fails. See also
+  [Juan Diego Diaz Hidalgo, 28 November](https://doi.org/10.5281/zenodo.24627828)
+  (concept [24627827](https://doi.org/10.5281/zenodo.24627827)), the
+  related orders 24 through 28, and [OEIS A398417](https://oeis.org/A398417).
+  These authors count actual dyadic cycles in cubic graphs. An
+  arbitrary edge contraction can give a vertex of degree four.
+- Also read [Nostos, 29 November](https://doi.org/10.5281/zenodo.24635956),
+  checking the PDF checksum from eg02. The high-girth theorem there
+  uses an absolute girth threshold for existence at some scale.
+  The hypotheses and output here instead relate girth to a specified
+  length. [eg15](https://github.com/1337isnot1337/solved-conjectures/pull/1990)
+  counts missing turns for cycles **two** above a dyadic length.
+- Searched for one or two occurrences per edge, girth-regular, odd
+  cycle double cover, cycle intersection, face sharing, dyadic cycle,
+  mixed at both ends, contraction and 2-power unicyclic variants in
+  the earlier repositories and on [GitHub code search](https://github.com/search?q=%22mixed+at+both%22+%22girth%22+%22cycles%22&type=code)
+  (one hit, MathLab), [Hexagon](https://hexagonmath.org/api/v1/works?q=girth&per_page=100),
+  [DataCite](https://api.datacite.org/dois?query=%22girth-regular%22%20%22cubic%22),
+  [Zenodo](https://zenodo.org/api/records?q=%22cycle%20double%20cover%22&size=20)
+  and [OpenAIRE](https://api.openaire.eu/search/publications?keywords=cycle%20double%20cover%20cubic%20girth&format=json&size=40).
+  This screen includes many general cover results, not an exhaustive
+  classification of them. No priority claim.
