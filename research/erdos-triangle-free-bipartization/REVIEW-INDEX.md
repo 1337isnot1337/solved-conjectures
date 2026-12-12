@@ -2,6 +2,8 @@
 
 This is the research index for [Erdős Problem 23](https://www.erdosproblems.com/23) and [coordination issue #1097](https://github.com/1337isnot1337/solved-conjectures/issues/1097). The task is the full all-order theorem: every triangle-free graph of order N admits a cut missing at most N²/25 edges. No full resolution is claimed. The [Vega partial theorem was independently reviewed and published on main](https://github.com/1337isnot1337/solved-conjectures/pull/1106). The [three-colourable case](THREE-COLOURS.md) now has a proof with an exact six-draw certificate. Both results are partial for the unrestricted conjecture.
 
+The [diagonal multiplier tests](HYPERPLANE-MARK.md) couple scalar optimum cuts and the walk spectrum. The same note gives additional necessary conditions for abelian Cayley graphs. These reductions leave the general case open.
+
 ## Prior-resolution check
 
 - [Erdős–Faudree–Pach–Spencer](https://combinatorica.hu/~p_erdos/1988-12.pdf) explicitly set out the sharp open statement and the classical density cuts.
