@@ -1,5 +1,14 @@
 # History
 
+## 12 December 2026 — Hart–Rowley’s involution length profile conjectures
+
+The [class argument](results/hart-rowley-involution-lengths/PROOF.md) proposes a proof of
+Conjecture 6.2(i), with the [type A dependency and computational checks](results/hart-rowley-involution-lengths/VERIFICATION.md)
+recorded separately. A [counterexample of order 96](results/hart-rowley-involution-lengths/ODD.md)
+disproves 6.2(ii). The classification through rank five includes
+[direct orbit checks](results/hart-rowley-involution-lengths/ODD-AUDIT.md). Both arguments
+lack independent review and Lean verification.
+
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
