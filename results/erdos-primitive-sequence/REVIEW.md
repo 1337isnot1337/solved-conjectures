@@ -39,3 +39,15 @@ python3 check_divisors.py
 ```
 
 The first script compared exact maximum matchings with direct enumeration in 858 cases, checked the averaging inequality in 120 finite tests, and tested 271 marked products. The second script checked 2,376 paired choices of scales and multipliers in the exact second moment expansion, including noncoprime inputs, and 1,504 nested-cutoff instances. The scripts use integer and rational arithmetic. They do not prove the limiting estimates or the infinite characterization.
+
+## Unrestricted frequency
+
+The [interval theorem](intervals.md) takes a different quantifier from the counting test. It determines how many peaks are possible when the locations can be chosen. It also bounds the count uniformly over translations, without knowing the gaps. The construction attains the stated asymptotic for a designated set of peaks. There may be additional qualifying exponents.
+
+The same source and duplicate search was extended to the short-interval bound in Erdős–Sárközy–Szemerédi, the [survey on primitive and cross-primitive sequences](https://www.math.uni-bielefeld.de/ahlswede/homepage/public/116.pdf), [McNew's gap result](https://arxiv.org/abs/1809.08355) and [Ford's divisor interval theorem](https://arxiv.org/abs/math/0401223). Ford's estimate concerns the frequency of having at least one divisor in a given interval. It can be used for the cost of an earlier group. McNew treats gaps between integers in the primitive set itself. The harmonic-sum bound gives the weaker order recorded in the introduction of the new proof. The search found no prior matching estimate for counts of positive-density cutoffs. The same limits on priority checking apply.
+
+* In the upper bound the selected maximal density is over all translated windows. The endpoint of the maximizing interval can be arbitrarily large. Its position does not enter (3). Both the row and column bounds and near-full total mass are needed to compare the two marginals.
+* For each terminal prime the allowable difference has width less than one only because the multiplicative width was fixed with $`\xi<1/2`$. The prime number theorem is applied at that fixed width before passing to the limit. All small bands lie below all terminal bands. The diagonal and the first different band are bounded separately, with the mismatched gcd factor removed before relaxing its constraint.
+* In the lower bound the number of parts for the narrow strip remains fixed as the cutoff grows. The transfer counts the odd integers in an upper half interval and needs both Bonferroni bounds. The cost of deleting the multiples for a whole earlier group is charged only once. The large-prime count in (12) uses multiplicity. The prime-power expansion in (13) includes every repeated factor.
+
+Run `python3 check_intervals.py` with assertions enabled. The exact checks cover 3,550 sliding-window identities, 324 multiplier pairs covering every match pattern in three bands, and 36 weighted prime-power expansions. They do not certify the asymptotic assertions. This extension has the same self-review status as the other results.

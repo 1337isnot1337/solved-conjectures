@@ -6,7 +6,7 @@ The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md
 
 ## 12 December 2026 — Primitive sets at prescribed scales
 
-The [counting theorem](results/erdos-primitive-sequence/counting-test.md) gives a sharp threshold for positive density along prescribed powers of two under a spacing hypothesis. A [transport theorem](results/erdos-primitive-sequence/transport.md) covers arbitrary integer cutoffs by a uniform bound on finite linear programs. These extend the [November partial results](docs/research-results/erdos-primitive-sequence/) and are unranked in view of the [earlier prefix-counting test](results/erdos-primitive-sequence/REVIEW.md). No new solved-conjecture entry or Lean verification.
+The [counting theorem](results/erdos-primitive-sequence/counting-test.md) gives a sharp threshold for positive density along prescribed powers of two under a spacing hypothesis. The [interval estimate](results/erdos-primitive-sequence/intervals.md) and matching examples determine all possible lower bounds on the frequency of peaks. A [transport theorem](results/erdos-primitive-sequence/transport.md) covers arbitrary integer cutoffs by a uniform bound on finite linear programs. These extend the [November partial results](docs/research-results/erdos-primitive-sequence/) and are unranked in view of the [earlier prefix-counting test](results/erdos-primitive-sequence/REVIEW.md). No new solved-conjecture entry or Lean verification.
 
 ## 11 December 2026 — Exact forbidden subset sums
 

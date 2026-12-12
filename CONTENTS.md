@@ -22,7 +22,7 @@ Each entry links to the mathematical argument and its accompanying checks. The c
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Erdős’s primitive sets at prescribed scales](results/erdos-primitive-sequence/) | A convergent series characterizes the exponent sequences with gaps bounded below by a fixed fraction of their average gap. A finite transport criterion applies to arbitrary cutoffs. Unranked supplement to an earlier exact enumeration for the prescribed-density part of Erdős 892. | ⬜ Not formalized | [Threshold](results/erdos-primitive-sequence/counting-test.md) · [Transport](results/erdos-primitive-sequence/transport.md) · [Audit](results/erdos-primitive-sequence/REVIEW.md) |
+| [Erdős’s primitive sets at prescribed scales](results/erdos-primitive-sequence/) | A convergent series characterizes the exponent sequences with gaps bounded below by a fixed fraction of their average gap. A [sharp bound in translated intervals](results/erdos-primitive-sequence/intervals.md) determines the possible frequency without any gap restriction. A finite transport criterion applies to arbitrary cutoffs. Unranked supplement to an earlier exact enumeration for the prescribed-density part of Erdős 892. | ⬜ Not formalized | [Threshold](results/erdos-primitive-sequence/counting-test.md) · [Transport](results/erdos-primitive-sequence/transport.md) · [Audit](results/erdos-primitive-sequence/REVIEW.md) |
 
 ## Open complexity research
 

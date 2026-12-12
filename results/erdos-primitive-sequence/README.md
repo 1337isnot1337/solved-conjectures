@@ -17,6 +17,16 @@ More generally, suppose each successive gap is eventually at least a fixed posit
 * The [construction](counting-test.md#sufficiency) uses [simultaneous prime-factor bounds](prime-factors.md). It selects integers with a surplus of prime factors at their own cutoff, leaving few possible quotients between selected integers.
 * For the [converse](divisor-obstruction.md), we multiply members of the primitive set by primes in separated ranges. A weighted second moment bounds the probability of seeing these products under random prime valuations. Overlapping events at widely separated scales would force divisibility between two members.
 
+## Frequency without prescribed locations
+
+For arbitrary primitive $`A`$ and fixed $`\delta>0`$, the [interval theorem](intervals.md) bounds the number of exponents $`m`$ with $`A(2^m)\ge\delta 2^m`$ in **every** interval of $`H`$ consecutive exponents by
+
+```math
+ H\exp\big(-c_\delta\sqrt{\log H}\,\log\log H\big)
+```
+
+for all large $`H`$. A matching construction gives every positive leading coefficient in the logarithmic deficit for a selected set of peaks, even counting from the origin. This characterizes all eventual lower bounds on the number of peaks. No spacing condition is needed. The [finite checks](check_intervals.py) cover sliding intervals, multiplier collisions and the weighted divisor expansion.
+
 ## Arbitrary cutoffs
 
 The [transport theorem](transport.md) needs no spacing hypothesis. Take any finite mixture of the uniform laws on the prescribed initial intervals and any two random integers with that same law. The desired primitive set exists exactly when the probability that the second integer is a proper multiple of the first stays uniformly below one. For a largest cutoff $`N`$ this gives a linear program with $`O(N\log N)`$ variables. One needs a uniform bound over all finite prefixes.
