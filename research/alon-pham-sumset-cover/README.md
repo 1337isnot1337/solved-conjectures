@@ -4,6 +4,8 @@
 
 The [restricted covering theorem](LOCAL.md) gives the conjectured cost when many input pairs lie in a fixed relation of degree at most the input size times a polylogarithmic factor. It uses a direct matrix prediction bound.
 
+The [reduction to graphs of functions](TABLES.md) replaces many scales of representation counts by one scale in each table. It applies to elementary abelian groups and groups with boundedly many generators. The necessary table estimate for this approach remains open.
+
 ## Target
 
 Alon and Pham state the conjecture in [v1, Conjecture 15, p. 17](https://arxiv.org/pdf/2509.02561v1#page=17) and [the author copy, Conjecture 17, p. 19](https://web.math.princeton.edu/~nalon/PDFS/randomss6.pdf#page=19).
