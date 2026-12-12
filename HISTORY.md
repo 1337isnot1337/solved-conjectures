@@ -4,6 +4,10 @@
 
 The [six-color case of Erdős #1011](results/erdos-1011/) has threshold $`\lfloor n^2/4\rfloor-6n+1`$ for every $`n\ge372`$. A finite classification and search supply the upper bound. The [seven-color coefficient](results/erdos-1011/SEVEN.md) is $`g(7)=23`$. The [89-vertex construction](results/erdos-1011/LIFT.md) improves the seven-color lower bound by 17 edges. The additive constant there and the general chromatic problem remain open.
 
+## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
+
+The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
+
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.

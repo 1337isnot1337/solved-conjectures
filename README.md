@@ -142,6 +142,7 @@ This repository takes Anthropic's VP ≠ VNP theorem and its stated lower bounds
 
 This section is ordered by the significance of the partial contributions.
 
+- [Bollobás–Eldridge–Catlin conjecture](results/bec-matched-triangle-factors/). The exact threshold holds in the matched-cluster model against arbitrary red for all quotient cycle factors and all bounded-degree quotient forests, under the stated size and degree hypotheses. The unrestricted conjecture remains open. Written self-audit only.
 - [Erdős’s triangle-free bipartization conjecture](results/erdos-23-vega/). The sharp weighted bound holds for all four Vega families and all homomorphic preimages, allowing arbitrary missing template edges. The full conjecture remains open. [Independent review](results/erdos-23-vega/REVIEW.md)
 - [Erdős’s triangle threshold at six colors](results/erdos-1011/). For $`n\ge372`$ the exact threshold is $`\lfloor n^2/4\rfloor-6n+1`$. The proof also gives a sharp vertex-deletion bound and the seven-color linear coefficient $`g(7)=23`$. A construction improves the seven-color lower bound by 17 edges. The general numerical coefficients remain open.
 - [Blitvić–Kammoun–Steingrímsson packing cutoff question](results/blitvic-kammoun-steingrimsson-packing-cutoff/). No fixed number of occurrences determines all subsequent packing counts. Whether a small cutoff depending on pattern length suffices remains open.
