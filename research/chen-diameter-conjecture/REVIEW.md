@@ -1,5 +1,13 @@
 # Sources and checks for the diameter bound
 
+## Prior resolution and scope of the supplement
+
+The [original argument](https://github.com/1337isnot1337/solved-conjectures/tree/5e09f79dafc720261c331be3204941ea4029908b/research/chen-diameter-conjecture) treats two readings of the parameters. A publication check on 12 December 2026 located [Armchair Mathematics, entry 213](https://github.com/incrediblecrab/armchair-mathematics/blob/b5804d120e6abf0aaed63abdfcc23c15189210b3/results/arxiv-sweeps/paper-check.md#L58), already present in the 1 December commit. The accompanying [scope note](https://github.com/incrediblecrab/armchair-mathematics/blob/b5804d120e6abf0aaed63abdfcc23c15189210b3/results/arxiv-sweeps/triage.md#L57) explains why the unbounded label matters. In the five-cycle the diameter is two, the maximum degree is two, and each distance-two pair gives one neighbor at the same distance. The distance-three condition never applies. Under the literal formulation admitting arbitrary labels, letting $`c`$ grow disproves the proposed inequality. Credit for this earlier example belongs to incrediblecrab’s Armchair Mathematics project.
+
+That observation gives no upper bound when $`2\le c\le k`$. The present theorem establishes the positive estimate in that range and proves a logarithmic improvement at higher scales. It is an unranked supplement. The [publication handoff](https://github.com/1337isnot1337/solved-conjectures/issues/1775#issuecomment-7654029129) retains the proof and checks from the original research.
+
+A second bounded search on 12 December compared main 830dca49c with research 7bc42f77d, issue and PR history, the venue records below, the source PDF and its version history, DataCite and citation records. The separate [Terwilliger campaign](https://github.com/1337isnot1337/solved-conjectures/issues/1666) concerns finiteness without the same comparison between the two counts. The [Weetman question](https://github.com/1337isnot1337/solved-conjectures/issues/1636) imposes local strong regularity. I found no previous proof of this positive estimate in the records checked. OpenAlex and Semantic Scholar throttled some requests.
+
 ## Exact target and earlier results
 
 * [Kaizhe Chen, *Diameter Bounds and Finiteness of Graphs from Local Intersection Data*, v2, Conjecture 3.4](https://arxiv.org/pdf/2610.36620v2#page=14) asks for a bound $`C_s k/c`$ when $`c\gt1`$ and $`c\ge a`$. I checked the [definitions](https://arxiv.org/pdf/2610.36620v2#page=6) and the surrounding examples. The [proof](PROOF.md) treats every actual intersection number and addresses the quantifier on empty layers separately.
@@ -29,6 +37,6 @@ On 12 December 2026 I reviewed the searches for the same family at [#1666](https
 
 The venue checks included DataCite, the Omega tracker, records and research pages, Principia, personal proof repositories, formal-conjectures, Mathlib, open-math-agents, Lee Marshall’s collection, Justin Sun Prize submissions, Hexagon, Palomar, the OpenAI manuscript index, mathdiscoveries.org, the graph-theory-AI repositories, open problem and AI-result catalogues, aiXiv and indexed web and social results. I checked the changed Omega files against the prior search and found the same Principia head. The citation search included Semantic Scholar records for Terwilliger’s paper. OpenAlex throttled citation queries. Some sources yielded metadata, excerpts or titles only. A graph-theory-AI listing timed out on refresh and I used the previous check.
 
-I found no prior proof of this range in the material checked. This does not establish priority. These are author checks. There is no independent mathematical review, Lean verification or external refereeing.
+I found no prior proof of the positive bound in this range in the material checked. This does not establish priority. These are author checks. There is no independent mathematical review, Lean verification or external refereeing.
 
 [Proof](PROOF.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1775)
