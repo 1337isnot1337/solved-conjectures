@@ -106,7 +106,7 @@ Keep y fixed and denote these counts by $`H_w`$. Define
 ```
 By (2),
 ```math
- \\mathbb E Z\\ge M n^{-a/20},\\qquad M\\gg t^r/(Lz^2)\\ge n^{1-a/500}
+ \mathbb E Z\ge M n^{-a/20},\qquad M\gg t^r/(Lz^2)\ge n^{1-a/500}
 ```
 for sufficiently large n, absorbing constant factors.
 
