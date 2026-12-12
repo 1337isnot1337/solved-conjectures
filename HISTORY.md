@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
+
+The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
+
 ## 12 December 2026 — A spectral condition for Möbius ladders
 
 [The partial theorem](results/green-12-abelian-mobius-ladder/) gives Green’s lower bound for sets with small nonconstant Fourier coefficients and extends it to biregular hosts at every odd ladder length from five onward. [The proof](results/green-12-abelian-mobius-ladder/SPECTRAL.md) uses Peng and Wu’s rung representation. The unrestricted question remains open. The result has no independent review or Lean verification.
