@@ -13,7 +13,8 @@ This is also the ordinary type in [Hart and Rowley, Conjecture 6.1(a)](https://e
 
 - [Finite certificate](FINITE.md) proves the assertion for $`4\le n\le4095`$. Only four ties occur in this range. [The certifier](check_determinants.cpp) uses integer arithmetic with an explicit enclosure at every addition. [A Python cross-check](check_inversions.py) enumerates small involutions directly and uses exact sliding sums for small rows.
 - [Tilted matching model](PATH.md) gives an edge characteristic function bound, a fourth moment estimate, and a variance estimate for the random locations of the conditional means, valid for all positive tilts.
-- [Second differences](FOURIER.md) gives an explicit estimate for independent sums. [The middle range](MIDDLE.md) proves the strict comparison for every $`n\ge4096`$ and every index $`i`$ whose mean-matching tilt has $`-1/80\le s\le\log 2`$. The two remaining tails are open in this checkpoint. The constants are checked by [a Python script](check_inversion_bounds.py) using rational arithmetic.
+- [Second differences](FOURIER.md) gives an explicit estimate for independent sums. [The middle range](MIDDLE.md) proves the strict comparison for every $`n\ge4096`$ and every index $`i`$ whose mean-matching tilt has $`-1/80\le s\le\log 2`$. The constants are checked by [a Python script](check_inversion_bounds.py) using rational arithmetic.
+- [High inversion counts](RIGHT.md) covers the final 128 places and every mean-matching tilt with $`s\ge\log2`$. The low-inversion end with $`s\lt -1/80`$ remains to be handled.
 
 ## Verification and scope
 
