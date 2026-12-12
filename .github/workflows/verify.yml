@@ -387,6 +387,9 @@ jobs:
         run: python results/kvz-gamma-quotient/verify.py
       - name: Check Fuss–Catalan path conventions and exact formula
         run: python results/alexandersson-fuss-catalan/verify.py
+      - name: Check the skew-tableau mixture and content variance
+        run: python3 results/bks-skew-normality/check_skew.py
+
       - name: Check Sagan–Swanson exact conditional probability models
         run: python results/sagan-swanson-normality/verify_model.py
       - name: Check Bernardi–Morales determinant and tree identities

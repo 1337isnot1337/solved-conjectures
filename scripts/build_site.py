@@ -327,6 +327,7 @@ STATUS_LABEL_SLUGS = {
     "Ferreira–Simon's Wright log-concavity conjecture": "ferreira-simon-wright",
     "Karp–Vishnyakova–Zhang's gamma-quotient conjecture": "kvz-gamma-quotient",
     "Alexandersson's Fuss–Catalan conjecture": "alexandersson-fuss-catalan",
+    "Billey–Konvalinka–Swanson’s skew-tableau normality conjecture": "bks-skew-normality",
     "Sagan–Swanson conjecture": "sagan-swanson-normality",
     "Bernardi–Morales's delta-process conjecture": "bernardi-morales-delta",
     "Gilmore's crossing–nesting conjecture": "gilmore-crossing-nesting",
