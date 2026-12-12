@@ -1,120 +1,142 @@
-# Orthogonal products of depth proportional to the squared logarithm
+# Sparse orthogonal products in logarithmic depth
 
-Here is the mixing estimate used in the [path construction](paths.md). Each step only mixes pairs. A single product controls exponentially many prescribed pairs at once. The sets must be fixed independently of that product.
+A product that only mixes pairs can control exponentially many prescribed pairs of inputs and tests. The [path construction](paths.md) uses the uniformity of this estimate.
 
-**Lemma.** Let $`N=2^p`$ and fix $`0\lt\delta\lt1`$. There are positive constants $`C_1,c`$ depending only on $`\delta`$. Each step independently takes a uniform signed permutation, applies the orthogonal transformation
+**Theorem.** Let $`N=2^p`$ and fix $`0\lt\delta\lt1`$. Each step independently takes a uniform signed permutation, applies
 
 ```math
  (a,b)\longmapsto ((a+b)/\sqrt2,(a-b)/\sqrt2)
 ```
 
-on consecutive pairs, then takes another independent uniform signed permutation. Let $`U`$ be the product in time order of $`m=\lceil C_1p^2\rceil`$ steps. Given any two subsets of the real Euclidean unit ball with at most $`\exp(cN)`$ members each, with probability tending to one,
+on consecutive pairs, then takes another independent uniform signed permutation. Write $`U_t`$ for the product through step $`t`$, with $`U_0=I`$. There are constants $`C_1,c>0`$ depending only on $`\delta`$ such that, for $`m\ge C_1 p`$ with $`m=O(p)`$, there is an event $`\mathcal G`$ of probability tending to one on which the following tail bound holds in joint probability. For each **fixed** pair of real unit-ball vectors,
 
 ```math
- |\langle Ux,y\rangle|\le\delta
- \qquad\text{for every pair from the two sets}.
-```
-
-The failure probability bound is uniform in the sets. The proof first controls trajectories starting from flat vectors. A Gram matrix estimate then gives a conclusion for **all** inputs, including ones chosen after seeing the matrices.
-
-## Counting large coordinates along a trajectory
-
-Write $`U_t`$ for the product through step $`t`$, starting with $`U_0=I`$. A flat test of size $`s`$ has $`s`$ nonzero entries, each $`\pm1/\sqrt{s}`$. For any start time $`i\in\{0,\ldots,m-1\}`$ and flat test $`v`$ follow $`x_t=U_t U_i^T v`$ for $`0\le t\lt m`$. We go both forwards and backwards from $`i`$. The inverse steps have the same law, since the pair transformation is symmetric and the two signed permutations are independent.
-
-For any dyadic $`1\le r\le N/256`$ let $`M_r(x)`$ count entries of modulus at least $`1/\sqrt r`$. With probability tending to one, simultaneously for all those $`r`$, all dyadic $`1\le s\le N/256`$, start times and flat tests,
-
-```math
- \sum_{t=0}^{m-1} M_r(x_t)
- \le C\big(r+s+mr\sqrt{r/N}\big).
+ \Pr\big(\mathcal G\ \text{and}\ |\langle U_m x,y\rangle|>\delta\big)
+ \le \exp(-cN).
  \tag{1}
 ```
 
-Here and below $`C`$ denotes absolute constants.
+In particular, for two sets fixed independently of the product, each of size at most $`\exp(cN/3)`$, with probability tending to one every pair satisfies the inner product bound. The exceptional event outside $`\mathcal G`$ is counted only once. We do not claim an unconditional exponential tail.
 
-To prove this, consider one direction of time and one step starting from a unit vector $`x`$. The pairs of inputs form a uniform perfect matching. Call a pair a collision if both moduli exceed $`1/(8\sqrt r)`$, and let $`Z`$ count these collisions. Put
+The central point is to control how many coordinates can be large **over all times** for an input chosen after seeing the matrices. We first reduce any failure to inputs described by a small number of impulses, then estimate the latter by counting collisions in random matchings.
+
+## A deterministic reduction to impulses
+
+For the moment the matrices $`U_t`$ can be arbitrary orthogonal matrices. Form the $`mN`$ unit vectors $`v_{tj}=U_t^T e_j`$, $`0\le t\lt m`$, writing $`a=(t,j)`$ for their indices. For dyadic $`1\le r\le N`$ and unit $`x`$ let
 
 ```math
- \Phi_r(x)=\sum_j\min(4r x_j^2,1).
+ M_r(x)=\#\{a:|\langle v_a,x\rangle|\ge1/\sqrt r\},
+ \qquad w(r)=1+m\sqrt{r/N}.
 ```
 
-For the output $`x'`$ we have
+Choose $`r,x`$ maximizing $`M_r(x)/(r w(r))`$. Set $`S`$ equal to the counted indices, $`M=|S|`$ and $`W=M/r`$. We have $`M>0`$. For any unit vector $`u`$ and any set $`I`$ of at most $`M`$ indices,
 
 ```math
- \Phi_r(x')-\Phi_r(x)\ge \tfrac12 M_r(x)-3Z .
+ \sum_{a\in I}|\langle v_a,u\rangle|\le 3\sqrt{W|I|}.
  \tag{2}
 ```
 
-Indeed, scale both entries of a pair by $`2\sqrt r`$, and write their moduli as $`a\ge b`$. On a noncollision $`b\le1/4`$. If $`a\ge2`$, both outputs have modulus greater than one and the gain is at least $`15/16`$. Otherwise the gain is still nonnegative. This is immediate by conservation of squared norm if neither output exceeds the cap. If the larger output exceeds one then $`a+b>\sqrt2`$, so $`(a-b)/\sqrt2\ge b`$, and the two capped squares pay for the input. A collision can lose at most two and contributes at most two to $`M_r`$. This proves (2).
+Indeed, for $`1/\sqrt r\le t\le1`$, round $`t^{-2}`$ up to a dyadic $`r'\le r`$. By maximality and monotonicity of $`w`$, the count at threshold $`t`$ is at most $`Wr'\le2W/t^2`$. Hence at rank $`j\le M`$ the modulus is at most $`\sqrt{2W/j}`$, which also covers entries below the threshold $`1/\sqrt r`$. Sum over ranks.
 
-At most $`64r\le N/4`$ input positions are eligible for a collision. Conditionally on the trajectory so far,
+Choose signs $`\sigma_a`$ on $`S`$ making the inner products with $`x`$ positive. Put
 
 ```math
- \mathbb E\binom Zl \le \frac1{l!}\left(\frac{C r^2}{N}\right)^l .
+ z_I=\frac{\sqrt r}{M}\sum_{a\in I}\sigma_a v_a
+ \quad(I\subseteq S),\qquad z=z_S .
 ```
 
-In fact a fixed collection of $`l`$ disjoint pairs occurs with probability $`1/((N-1)(N-3)\cdots(N-2l+1))`$. Use $`2l\le64r`$ and at most $`(64r)^{2l}/l!`$ candidate collections. Larger $`l`$ give zero. Expanding $`(1+(e^\theta-1))^Z`$ therefore bounds the conditional exponential moment by $`\exp(C(e^\theta-1)r^2/N)`$. Multiply these bounds by successive conditioning over at most $`m`$ steps.
-
-With $`\theta=\tfrac12\log(N/r)`$, Markov's inequality gives, except with probability at most $`\exp(-10s\log(eN/s))`$,
+All these vectors have norm at most 3 by (2). Also $`\|z\|_2\ge\langle x,z\rangle\ge1`$. Thus
 
 ```math
- \sum Z\le C\left(mr\sqrt{r/N}+
- \frac{s\log(eN/s)}{\log(N/r)}\right).
+ \sum_{a\in S}\sigma_a\langle v_a,z\rangle
+ =\frac M{\sqrt r}\|z\|_2^2\ge\frac M{\sqrt r}.
 ```
 
-The quotient is $`O(r+s)`$. For $`r\le s`$ compare logarithms, and for $`r>s`$ use monotonicity of $`u\log(eN/u)`$ on $`(0,N]`$. There are $`2^s\binom Ns\le(2eN/s)^s`$ tests of size $`s`$. The union over both directions, all tests, times and scales has failure probability tending to zero. Finally $`0\le\Phi_r\le4r`$. Sum (2) separately in the two directions and allow up to $`r`$ large entries at each final time. This gives (1).
+The indices where $`|\langle v_a,z\rangle|\ge1/(2\sqrt r)`$ must contribute at least half this lower bound. By (2) with $`u=z/\|z\|_2`$, there are at least $`M/324`$ of them.
 
-## Flat tests and arbitrary inputs
-
-For a unit vector $`x`$ write $`|x|_{(j)}`$ for the decreasing list of moduli, $`h_s(x)`$ for the Euclidean norm on the first $`s`$ ranks, and
+Take $`r`$ independent uniform samples $`a_1,\ldots,a_r`$ from $`S`$, with replacement. Write
 
 ```math
- g_s(x)=\frac1{\sqrt s}\sum_{j=1}^s |x|_{(j)} .
+ Z=\frac1{\sqrt r}\sum_{\ell=1}^r \sigma_{a_\ell}v_{a_\ell}.
 ```
 
-This last quantity is the maximum inner product with a flat test of size $`s`$. For any trajectory starting at such a test, (1) gives
+We claim there is a realization with both of the following properties, for absolute constants $`c_2>0`$, $`C_2\lt\infty`$.
+
+1. At least $`c_2 M`$ indices have $`|\langle v_a,Z\rangle|\ge1/(4\sqrt r)`$.
+2. Every partial sum in the formula for $`Z`$ restricted to times up to a cutoff or from a cutoff onward has norm at most $`C_2`$.
+
+For the first assertion fix one of the $`M/324`$ or more indices above. Then $`X=\sqrt r\langle v_a,Z\rangle`$ is a sum of independent variables bounded by one in modulus. Its mean $`\mu`$ has modulus at least $`1/2`$, since $`\mathbb E Z=z`$. If the variance is $`V`$, expansion of the fourth centered moment gives at most $`4V+3V^2`$, since the centered summands have modulus at most two. Hence $`\mathbb E X^4\le C(\mathbb E X^2)^2`$ for an absolute $`C`$. Cauchy–Schwarz on $`|X|\ge1/4`$ gives probability bounded below by an absolute constant, using $`\mathbb E X^2\ge1/4`$. Thus the expected count among $`S`$ is at least $`c_3 M`$ for some absolute $`c_3>0`$.
+
+For the second assertion, the expected prefix at each cutoff is the corresponding $`z_I`$. The expected squared maximum deviation from these means is at most 16. To see this, replace the means by an independent copy of the sample sums, which can only increase the expectation by Jensen's inequality. Exchange each sample and its copy independently with probability one half. This multiplies each difference of contributions by an independent random sign. By the squared triangle inequality it suffices to bound the squared maximum for one signed sample by 4. Conditional on the samples, sort by time. The signed sums over the cutoffs are among the partial sums of independent centered vectors, with expected squared final norm one. The maximal bound follows by the elementary $`L^2`$ martingale inequality. Indeed for maximum norm $`D`$ and final vector $`Y`$, stopping at the first crossing of $`h`$ gives $`h\Pr(D\ge h)\le\mathbb E[\|Y\|_2\,1_{D\ge h}]`$. Integrating and applying Cauchy–Schwarz gives $`\mathbb E D^2\le4\mathbb E\|Y\|_2^2`$.
+
+The reverse ordering handles suffixes. Taking $`C_2`$ sufficiently large, the probability of any violation of the second assertion is less than $`c_3/2`$. Since the count among $`S`$ never exceeds $`M`$, both assertions hold together for some realization, with $`c_2=c_3/2`$.
+
+For such a realization let $`b_t`$ be the sum of the sampled signed standard basis vectors at time $`t`$, divided by $`\sqrt r`$, so $`Z=\sum_t U_t^T b_t`$. Define
 
 ```math
- \sum_{t=0}^{m-1} g_s(x_t)
- \le C\left(\sqrt m + m(s/N)^{1/6}\right).
+ F_t=U_t\sum_{h\le t} U_h^T b_h,\qquad
+ B_t=U_t\sum_{h\ge t} U_h^T b_h .
+```
+
+Both sequences have norms at most $`C_2`$. Their sum is $`U_t Z+b_t`$. Outside at most $`r`$ exceptional positions, any coordinate of $`U_t Z`$ of modulus at least $`1/(4\sqrt r)`$ thus gives a coordinate of $`F_t`$ or $`B_t`$ of modulus at least $`1/(8\sqrt r)`$.
+
+## Random matchings with fixed impulses
+
+Now fix **in advance** any multiset of $`r`$ signed index pairs, giving the $`b_t`$ above. The forward sequence starts at $`b_0`$ and satisfies
+
+```math
+ F_{t+1}=V_{t+1} F_t+b_{t+1},\qquad V_{t+1}=U_{t+1}U_t^T .
+```
+
+The backward sequence has the same description in reverse time, since the inverse steps are independent with the same law. In either direction we stop counting as soon as the norm exceeds $`C_2`$, so we will only need the estimate on paths that stay within this bound. We show that with probability tending to one, simultaneously for all multisets as above and both directions, the total number of coordinates of modulus at least $`1/(8\sqrt r)`$ on any such path is at most $`C r w(r)`$.
+
+Here is the one-step inequality. For $`q=64r`$, put $`\Phi_q(u)=\sum_j\min(4q u_j^2,1)`$ and let $`L_q(u)`$ count entries of modulus at least $`1/\sqrt q`$. In the perfect matching of a step on $`u`$, let $`Y`$ count pairs where both moduli exceed $`1/(8\sqrt q)`$. For the output $`u'`$ before adding an impulse,
+
+```math
+ \Phi_q(u')-\Phi_q(u)\ge\tfrac12 L_q(u)-3Y .
  \tag{3}
 ```
 
-To see this, coordinates smaller than $`16/\sqrt N`$ contribute at most $`16m\sqrt{s/N}`$. Group the others into dyadic ranges from $`1/\sqrt r`$ to $`\sqrt{2/r}`$ for $`r\le N/256`$. Their contribution is at most
+Scale both entries of a pair by $`2\sqrt q`$, and write their moduli as $`a\ge b`$. On a pair omitted from $`Y`$ we have $`b\le1/4`$. If $`a\ge2`$, both outputs have modulus greater than one and the gain is at least $`15/16`$. Otherwise the gain is still nonnegative. This follows by conservation of squared norm if neither output exceeds the cap. If the larger output exceeds one then $`a+b>\sqrt2`$, so $`(a-b)/\sqrt2\ge b`$. Each pair counted by $`Y`$ can lose at most two and contributes at most two to $`L_q`$. This proves (3).
+
+Adding the impulses can decrease the potential by at most $`r`$ in total, since they occupy at most $`r`$ positions. The potential and the final count are $`O(r)`$ on the bounded path. It remains to bound the sum of the collision counts.
+
+There are at most $`64q C_2^2=O(r)`$ eligible positions at each step. We may assume this is at most $`N/4`$, since for larger $`r`$ the trivial $`O(mr)`$ count suffices after enlarging the absolute constant. Conditionally on the path so far,
 
 ```math
- C\sum_r \frac{\min\{ms,mr,r+s+mr\sqrt{r/N}\}}{\sqrt{sr}} .
+ \mathbb E\binom Yl\le\frac1{l!}\left(\frac{C r^2}{N}\right)^l .
 ```
 
-For $`r\le s`$, the portion from $`r+s`$ is bounded by $`C\sum_{r\le s}\min(mr,s)/\sqrt{sr}=O(\sqrt m)`$ by splitting at $`s/m`$. The last term costs $`O(m\sqrt{s/N})`$ by a geometric sum. For $`r>s`$ the first portion uses $`\min(ms,r)`$ and splits at $`ms`$, again giving $`O(\sqrt m)`$. For the last term put $`a=s/N`$, $`u=r/N`$. It costs at most
+Indeed a fixed collection of $`l`$ disjoint pairs occurs with probability $`1/((N-1)(N-3)\cdots(N-2l+1))`$. Use $`2l\le N/4`$ and at most $`(C r^2)^l/l!`$ candidate collections. Larger $`l`$ give zero. After stopping take $`Y=0`$. Expanding $`(1+(e^\theta-1))^Y`$ bounds the conditional exponential moment by $`\exp(C(e^\theta-1)r^2/N)`$. Multiply these bounds by successive conditioning over at most $`m`$ steps.
+
+With $`\theta=\tfrac12\log(N/r)`$, Markov's inequality gives, except with probability at most $`\exp(-10r\log(3emN/r))`$,
 
 ```math
- Cm\sum_{u>a}\min\{\sqrt{a/u},u/\sqrt a\}
- =O(m a^{1/6})
+ \sum Y\le C\left(mr\sqrt{r/N}+
+ \frac{r\log(3emN/r)}{\log(N/r)}\right)\le C' r w(r).
 ```
 
-by splitting at $`u=a^{2/3}`$.
+For the last inequality split at $`N/r=m`$. If $`N/r\ge m`$ the log quotient is bounded. Otherwise $`m\sqrt{r/N}\ge\sqrt m`$ absorbs a constant times $`1+\log m`$. There are at most $`\binom{2mN+r-1}{r}\le(3emN/r)^r`$ multisets. The union bound over these, the dyadic scales and both directions proves the estimate by (3).
 
-Choose **any** flat tests $`v_t`$ of size $`s`$ at the different times and form the Gram matrix of $`U_t^T v_t`$. The absolute row sum in row $`i`$ is bounded by the left side of (3) for the trajectory starting at $`v_i`$. Hence the operator norm is bounded by the right side. This argument needs no union bound over the sequences of tests. For arbitrary unit $`x`$ take a maximizing test at each time. The squared operator norm of the matrix with rows $`v_t^T U_t`$ is the norm of that Gram matrix. Consequently
+## Uniform spreading and a cut with independent signs
 
-```math
- \frac1m\sum_{t=0}^{m-1} g_s(U_t x)^2
- \le C\left(m^{-1/2}+(s/N)^{1/6}\right).
-```
-
-For dyadic $`K`$ we have $`h_K(z)^2\le2\sum_{s\le K}g_s(z)^2`$ over dyadic scales, by bounding ranks $`s+1`$ through $`2s`$ by the mean of the first $`s`$ moduli and including the first rank separately. Thus simultaneously for all $`\|x\|_2\le1`$,
+Apply the deterministic reduction on this event. Its two bounded paths give $`c_2 M\le r+2Cr w(r)`$. By maximality we have proved simultaneously for all unit $`x`$ and dyadic $`1\le r\le N`$,
 
 ```math
- \frac1m\sum_{t=0}^{m-1} h_K(U_t x)^2
- \le C\left((p+1)/\sqrt m+(K/N)^{1/6}\right).
+ \#\{(t,j):0\le t\lt m,\ |(U_t x)_j|\ge1/\sqrt r\}
+ \le C r(1+m\sqrt{r/N}).
  \tag{4}
 ```
 
-Take $`K`$ the largest power of two at most $`c_0N`$. Choose $`c_0\le1/256`$ sufficiently small and $`C_1`$ sufficiently large that the right side is at most $`\delta^2/16`$.
+Write $`h_K`$ for the norm on the $`K`$ largest moduli. For any dyadic $`R\le N`$, grouping entries of size at least $`1/\sqrt R`$ into ranges from $`1/\sqrt r`$ to $`\sqrt{2/r}`$ gives
 
-## A cut with independent signs
+```math
+ \frac1m\sum_{t=0}^{m-1} h_K(U_t x)^2
+ \le C\left((p+1)/m+\sqrt{R/N}\right)+K/R .
+```
 
-Realize each step as an extra independent diagonal sign matrix followed by an independent step of the original law. This has the same distribution. For every input of norm at most one, (4) supplies a time before an extra diagonal at which the top $`K`$ norm is at most $`\delta/4`$.
+Indeed each range contributes at most $`2/r`$ times its count before dividing by $`m`$, and the smaller entries contribute at most $`K/R`$ per time. First take $`R`$ a sufficiently small fixed dyadic fraction of $`N`$, then $`K`$ a sufficiently small fixed fraction of $`R`$ rounded down, then $`C_1`$ sufficiently large. On the event $`\mathcal G`$ of (4), for every unit-ball input there is a time $`t\lt m`$ with $`h_K(U_t x)\le\delta/4`$.
 
-For a **fixed** time and pair $`x,y`$, condition on everything except the diagonal there. The input to that diagonal and the test transported back through the remaining steps are then fixed. If the top $`K`$ norm of the input is at most $`\delta/4`$, those coordinates contribute at most $`\delta/4`$ in absolute value. On the remaining coordinates the sum of squares of the sign coefficients is at most $`1/K`$. The probability of an absolute inner product above $`\delta`$ together with this top-norm condition is at most $`2\exp(-\delta^2 K/8)`$ by $`\cosh(t)\le e^{t^2/2}`$.
+Realize each step as an extra independent diagonal sign matrix followed by an independent step of the original law. This has the same distribution. For a **fixed** time and pair $`x,y`$, condition on everything except the diagonal there. The input to that diagonal and the test transported back through the remaining steps are then fixed. If the top $`K`$ norm of the input is at most $`\delta/4`$, those coordinates contribute at most $`\delta/4`$ in absolute value. On the remaining coordinates the sum of squares of the sign coefficients is at most $`1/K`$. The probability of an absolute inner product above $`\delta`$ together with this top-norm condition is at most $`2\exp(-\delta^2 K/8)`$ by $`\cosh(t)\le e^{t^2/2}`$.
 
-Sum this probability over the $`m`$ possible times and all pairs. The sum tends to zero for sufficiently small $`c`$. Add the failure probability of (4) only once. This proves the lemma.
+Sum over the $`m`$ possible times to get (1), with $`c>0`$ independent of the fixed multiple in $`m=O(p)`$. In particular we did not condition the sign estimate on the good event or on a time chosen after seeing the matrices.

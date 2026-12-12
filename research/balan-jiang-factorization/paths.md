@@ -3,7 +3,7 @@
 **Written partial result, 12 December 2026.** For the positive factorization constant in [Bandeira's Open Problem 11](https://ems.press/content/serial-article-files/49476#page=12), there is an absolute $`c>0`$ such that, for all sufficiently large $`n`$,
 
 ```math
- C_n\ge c\,\frac{n}{(\log n)^6\log\log n} .
+ C_n\ge c\,\frac{n}{(\log n)^3\log\log n} .
 ```
 
 The examples are real positive definite and the estimate holds for complex decompositions. This replaces the loss $`n^\varepsilon`$ for fixed $`\varepsilon>0`$ in the [earlier lower bound](lower.md) by a polylogarithmic loss. The [upper bound](README.md) has exponent 2 on the logarithm. The order up to constants is still open. [Issue #1513](https://github.com/1337isnot1337/solved-conjectures/issues/1513) · [Mixing lemma](mixing.md) · [Audit](paths-audit.md)
@@ -16,26 +16,22 @@ To test a factor, take a weighted sum from each side. The weights change gradual
 
 ## Parameters and changes of basis
 
-Write $`N=2^p`$ and use $`b=1024`$ parallel copies of $`\mathbb R^N`$ at each time. Fix a sufficiently small constant $`\eta>0`$, specified below, and use the depth $`m`$ from the [mixing lemma](mixing.md) at tolerance $`\eta/10`$. Set
+Write $`N=2^p`$. For the [mixing lemma](mixing.md) with tolerance $`1/4`$, let $`c_*`$ be the exponential rate in (1) of that lemma. Choose a fixed positive integer $`b`$ so large that $`b c_*/4>2\log 33+1`$. Use $`b`$ parallel copies of $`\mathbb R^N`$ at each time. Fix a sufficiently small constant $`\eta>0`$ depending on $`b`$, specified below. Take $`m=\lceil C_1p\rceil`$ with a fixed constant large enough for the lemma at both tolerances $`1/4`$ and $`\eta/10`$. Increasing the depth constant leaves the rate $`c_*`$ available. Set
 
 ```math
  T=3m+1,\quad n_p=(T+1)bN,\quad
  s=\lfloor\alpha N\rfloor,\quad k=\lfloor\beta N/\log p\rfloor .
 ```
 
-Here $`\alpha,\beta>0`$ are small constants chosen in that order after $`\eta`$ is fixed. Let $`B`$ be the smallest power of two at least $`p^4`$. For large $`p`$ it divides $`N`$. All random choices in the following list are independent, also across copies $`i=1,\ldots,b`$.
-
-- Take two independent products $`U_i,R_i`$ from the lemma, each with $`m`$ steps.
-- Let $`W_i`$ be block diagonal with independent Haar orthogonal blocks of order $`B`$. Put $`L_i=W_i U_i`$.
-- Let $`D_i`$ be diagonal with independent uniform signs.
+Here $`\alpha,\beta>0`$ are small constants chosen in that order after $`\eta`$ is fixed. For each copy $`i=1,\ldots,b`$ take independent products $`L_i,R_i`$ from the lemma, each with $`m`$ steps, and a diagonal $`D_i`$ with independent uniform signs. All choices are mutually independent, also across copies.
 
 For a vector $`x`$ write $`x_{it}\in\mathbb R^N`$ for its coordinates in copy $`i`$ at time $`0\le t\le T`$. Define transported vectors $`y_{it}=O_{it}x_{it}`$ as follows.
 
-1. At time zero $`O_{i0}=L_i`$. For each successive time through $`m`$ discard the rightmost remaining step of $`U_i`$, reaching $`W_i`$.
+1. At time zero $`O_{i0}=L_i`$. For each successive time through $`m`$ discard the rightmost remaining step of $`L_i`$, reaching the identity.
 2. At times $`m+1`$ through $`2m`$ the matrix is the identity.
 3. At time $`T`$ take $`O_{iT}=D_i R_i`$. For successive times running backwards to $`2m+1`$ discard the rightmost remaining step of $`R_i`$, reaching $`D_i`$.
 
-Thus $`O_{it}^T O_{i,t+1}`$ has at most two nonzeros per row except at the single transition involving $`W_i`$ alone, where it has at most $`B`$. Write $`y_t=(y_{it})_{i=1}^b`$. Define two isometries from $`\mathbb R^N`$ to $`\mathbb R^{bN}`$ by
+Thus $`O_{it}^T O_{i,t+1}`$ has at most two nonzeros per row. Write $`y_t=(y_{it})_{i=1}^b`$. Define two isometries from $`\mathbb R^N`$ to $`\mathbb R^{bN}`$ by
 
 ```math
  Ju=b^{-1/2}(L_i u)_i,\qquad Ku=b^{-1/2}(D_i R_i u)_i .
@@ -48,21 +44,13 @@ We first check that
  \tag{1}
 ```
 
-has probability bounded below. Norms without subscripts on matrices are Euclidean operator norms. Condition on everything except $`W_i`$. Replace those matrices temporarily by block diagonal $`G_i`$ with independent centered real Gaussian entries of variance $`1/B`$ in each block. For
+holds with probability tending to one. Norms without subscripts on matrices are Euclidean operator norms. Condition on all $`D_i,R_i`$. The good events of the mixing lemma for the $`L_i`$ at tolerance $`1/4`$ hold simultaneously with probability tending to one. For fixed unit $`u,v`$ the event that copy $`i`$ is good and $`|\langle L_i u,D_i R_i v\rangle|>1/4`$ has probability at most $`\exp(-c_*N)`$, independently across copies.
+
+Take a $`1/16`$-net of the unit sphere of cardinality at most $`33^N`$ by the volume bound. If (1) fails there is a net pair with absolute pairing greater than $`7/16`$, since approximating a maximizing pair loses at most $`2\|J^T K\|/16`$. The pairing is the average over the copies, with each term bounded by one in modulus. More than $`b/4`$ terms must exceed $`1/4`$ in modulus. Thus the probability that all copies are good but (1) fails is at most
 
 ```math
- X=\sum_i U_i^T G_i^T D_i R_i
+ 33^{2N}2^b\exp(-c_*Nb/4)=o(1).
 ```
-
-we have $`\mathbb E XX^T=\mathbb E X^TX=bI`$. The covariance operator of the entries on Frobenius space has norm at most $`b/B`$, since each summand has covariance an orthogonal projection divided by $`B`$. By [Bandeira, Boedihardjo and van Handel, Corollary 2.2](https://arxiv.org/pdf/2108.06312#page=10),
-
-```math
- \mathbb E\|X\|\le 2\sqrt b+C\sqrt b\, B^{-1/4}(\log N)^{3/4}.
-```
-
-Indeed their variance and covariance parameters are $`\sigma=\sqrt b`$ and $`v\le\sqrt{b/B}`$. The free norm is at most $`2\sqrt b`$ by their Lemma 2.4 on the self-adjoint dilation, taking the trial matrix $`b^{-1/2}I`$.
-
-In the polar decomposition of each square Gaussian block its orthogonal factor is Haar and independent of the positive factor, by left invariance and almost sure invertibility. By right invariance the mean positive factor is $`aI`$. For a singular value sampled uniformly from that block, $`a=\mathbb E S`$, $`\mathbb E S^2=1`$ and $`\mathbb E S^4=2+1/B`$. For the fourth moment expand the sum of squared inner products of columns, dividing by $`B`$. The diagonal terms have mean $`1+2/B`$ and the others $`1/B`$. Hölder gives $`a\ge1/\sqrt3`$. Conditioning on the orthogonal factors and using convexity now gives $`\mathbb E\|J^T K\|\le (2+o(1))\sqrt{3/b}`$. Markov's inequality proves the claim.
 
 ## A positive definite matrix of small entrywise norm
 
@@ -83,7 +71,7 @@ Assume (1). Then $`\|P+Q\|\le3/2`$ by taking the Gram matrix of the concatenatio
  \le d_0^2+2d_T^2+2TE .
 ```
 
-Now $`\|y_t\|_2^2\le 2\|y_0\|_2^2+2TE`$. Summation gives a bound of $`20T^2(E+(d_0^2+d_T^2)/T)`$ on the last sum of norms in (2), proving positive definiteness. In the original coordinates both endpoint projections simply average the $`b`$ copies. In each copy all transitions have row sum in absolute values at most $`\sqrt2`$ except one with bound $`\sqrt B=O(T)`$. Thus
+Now $`\|y_t\|_2^2\le 2\|y_0\|_2^2+2TE`$. Summation gives a bound of $`20T^2(E+(d_0^2+d_T^2)/T)`$ on the last sum of norms in (2), proving positive definiteness. In the original coordinates both endpoint projections simply average the $`b`$ copies. In each copy all transitions have row sum in absolute values at most $`\sqrt2`$. Thus
 
 ```math
  \sum_{j,l}|A_{jl}|=O(bNT).
@@ -119,7 +107,7 @@ Here are the details. The vectors $`a_i`$ are combinations, of total absolute co
 
 For either dictionary call the intersection of the Euclidean unit ball with $`\sqrt{k}`$ times the convex hull of the signed columns and zero its test set. Put $`r_i=\|a_i\|_2+q_i/\sqrt{k}`$, $`w_i=\|z_i\|_2+q_i/\sqrt{k}`$. Then $`a_i/r_i`$ and $`z_i/w_i`$ belong to their test sets, taking a zero quotient as zero.
 
-At any fixed positive accuracy $`\epsilon`$ these sets have internal Euclidean nets with logarithmic cardinality $`O_\epsilon(k\log p)=O_\epsilon(\beta N)`$. Indeed approximate a point by an average of $`l=\lceil4k/\epsilon^2\rceil`$ independent samples from the scaled signed dictionary and zero, with the prescribed mean. The expected squared error is at most $`k/l`$. There are at most $`\binom{2(T+1)N+l}{l}`$ possible multisets. For each ball of radius $`\epsilon/2`$ meeting the test set take one point in that intersection. The unit ball on at most $`s`$ coordinates has a net with logarithmic cardinality $`O_\epsilon(s\log(eN/s))`$ by the usual volume bound on each support. Choose $`\epsilon=\eta/20`$ and then $`\alpha`$ small enough that the sparse net has log size below $`cN/2`$ for the mixing lemma. For each fixed $`\beta>0`$, the multiset bound uses $`\log(e(2(T+1)N+l)/l)=O(\log p)`$ with an absolute implied constant for all sufficiently large $`p`$. Choose $`\beta`$ small enough that each dictionary net has log size below both $`cN/2`$ and $`s\eta^2/100`$.
+At any fixed positive accuracy $`\epsilon`$ these sets have internal Euclidean nets with logarithmic cardinality $`O_\epsilon(k\log p)=O_\epsilon(\beta N)`$. Indeed approximate a point by an average of $`l=\lceil4k/\epsilon^2\rceil`$ independent samples from the scaled signed dictionary and zero, with the prescribed mean. The expected squared error is at most $`k/l`$. There are at most $`\binom{2(T+1)N+l}{l}`$ possible multisets. For each ball of radius $`\epsilon/2`$ meeting the test set take one point in that intersection. The unit ball on at most $`s`$ coordinates has a net with logarithmic cardinality $`O_\epsilon(s\log(eN/s))`$ by the usual volume bound on each support. Choose $`\epsilon=\eta/20`$ and then $`\alpha`$ small enough that the sparse net has log size below $`cN/4`$ for the mixing lemma. For each fixed $`\beta>0`$, the multiset bound uses $`\log(e(2(T+1)N+l)/l)=O(\log p)`$ with an absolute implied constant for all sufficiently large $`p`$. Choose $`\beta`$ small enough that each dictionary net has log size below both $`cN/4`$ and $`s\eta^2/100`$.
 
 For $`i\ne j`$, with probability tending to one,
 
@@ -128,7 +116,7 @@ For $`i\ne j`$, with probability tending to one,
  \tag{6}
 ```
 
-for every $`s`$-sparse unit-ball vector $`u`$ and every $`v`$ either in the left test set of copy $`j`$ or in the $`s`$-sparse unit ball. Indeed condition on $`W_i`$ and all of copy $`j`$. Apply the mixing lemma to $`U_i`$ with inputs $`L_j^T v`$ and tests $`W_i^T u`$ on the nets, then use norm preservation and take $`\epsilon\le\eta/20`$. The same argument gives (6) with $`R`$ and the right test sets. There are only constantly many pairs. In particular there is no need to net the entire random dictionary of copy $`i`$ independently of its own product.
+for every $`s`$-sparse unit-ball vector $`u`$ and every $`v`$ either in the left test set of copy $`j`$ or in the $`s`$-sparse unit ball. Indeed condition on all of copy $`j`$. Apply the mixing lemma to $`L_i`$ with inputs $`L_j^T v`$ and tests $`u`$ on the nets, then use norm preservation and take $`\epsilon\le\eta/20`$. The same argument gives (6) with $`R`$ and the right test sets. There are only constantly many pairs. In particular there is no need to net the entire random dictionary of copy $`i`$ independently of its own product.
 
 For the central signs, with probability tending to one, simultaneously over the left and right test sets in each copy,
 
@@ -161,4 +149,4 @@ For $`H`$ the two spatial maps are orthogonal, so the boundary penalties contrib
 
 Choose $`\eta`$ so that $`20(3b+1)\eta\le1/200`$. Summing (5) proves $`\sum_x\|x\|_1^2\ge c'kbN/T`$ for an absolute $`c'>0`$. A complex decomposition of this real matrix gives a real one by splitting real and imaginary parts. The cost cannot increase, by the triangle inequality in two dimensions applied to the pairs of absolute values. The lower bound therefore holds also for complex factors.
 
-Dividing by (3) yields $`C_{n_p}\ge c''k/T^2`$. This is at least a constant times $`N/(p^4\log p)`$, and $`n_p`$ is of order $`Np^2`$. Finally $`n_{p+1}/n_p`$ stays bounded. Padding with zero rows and columns preserves both costs, since a zero diagonal forces every factor to vanish there. If positive definiteness is desired at intermediate orders, append a positive diagonal block of entrywise norm at most that of the example. Restricting factors back to the first block retains the lower bound up to a factor two. This proves the assertion.
+Dividing by (3) yields $`C_{n_p}\ge c''k/T^2`$. This is at least a constant times $`N/(p^2\log p)`$, and $`n_p`$ is of order $`Np`$. Finally $`n_{p+1}/n_p`$ stays bounded. Padding with zero rows and columns preserves both costs, since a zero diagonal forces every factor to vanish there. If positive definiteness is desired at intermediate orders, append a positive diagonal block of entrywise norm at most that of the example. Restricting factors back to the first block retains the lower bound up to a factor two. This proves the assertion.

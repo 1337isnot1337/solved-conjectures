@@ -5,10 +5,10 @@
 **12 December 2026, stronger written lower bound.** The [path construction](paths.md) and [sparse orthogonal products](mixing.md) give
 
 ```math
- C_n\ge c\,\frac{n}{(\log n)^6\log\log n}
+ C_n\ge c\,\frac{n}{(\log n)^3\log\log n}
 ```
 
-for all sufficiently large orders over both fields. This reduces the gap to the upper bound below to a power of the logarithm. [Scope, checks and limitations](paths-audit.md). The bounds still differ, and no full solution is claimed.
+for all sufficiently large orders over both fields. The upper and lower bounds are now within a factor of order $`\log n\log\log n`$. [Scope, checks and limitations](paths-audit.md). The bounds still differ, and no full solution is claimed.
 
 **Written argument, 11 December 2026.** The worst cost ratio has exponent one, yet it is sublinear. Over both the real and complex fields, for every $`\varepsilon>0`$ and all sufficiently large $n$,
 
