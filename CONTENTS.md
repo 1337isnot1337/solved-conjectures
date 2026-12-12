@@ -467,6 +467,7 @@ Both complete arguments passed independent internal mathematical review. They ar
 
 | Result | Finding | Lean | Evidence |
 | :--- | :--- | :---: | :--- |
+| [Expanding generators for arbitrary permutation groups](results/permutation-group-expanders/) | A deterministic algorithm constructs inverse-closed sets of optimal worst-case linear size in the degree of the action for every fixed bias. | Not formalized | [Proof](results/permutation-group-expanders/) · [Block reduction](results/permutation-group-expanders/primitive.md) · [Accuracy](results/permutation-group-expanders/accuracy.md) · [Sources](results/permutation-group-expanders/sources.md) · [Checks](results/permutation-group-expanders/REVIEW.md) |
 | [Perron root of permanental compounds](results/perron-root-permanental-compounds/) | A general FPRAS for every nonnegative rational input and every compound degree, with deterministic zero detection. This answers the randomized approximation formulation of Minc Problem 18; exact polynomial-time eigenvalue computation and the characteristic-polynomial problem are not claimed. The proof is unrefereed and priority remains provisional. | Not formalized | [Proof](results/perron-root-permanental-compounds/proof.md) · [Source audit](results/perron-root-permanental-compounds/source-audit.md) · [Exact checks](results/perron-root-permanental-compounds/verify.py) · [Review](https://github.com/1337isnot1337/solved-conjectures/issues/140) |
 
 ## Polynomial identities and positivity

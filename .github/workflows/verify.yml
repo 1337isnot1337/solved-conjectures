@@ -375,6 +375,10 @@ jobs:
         run: python results/baricz-pogany-coefficients/verify.py
       - name: Check Malek transform scalar identities
         run: python results/malek-subpermanent/verify.py
+      - name: Check expanding generators for permutation groups
+        run: |
+          python3 -I -O -B results/permutation-group-expanders/check.py
+          python3 -I -O -B results/permutation-group-expanders/check_accuracy.py
       - name: Check permanental-compound trace and support identities
         run: python results/perron-root-permanental-compounds/verify.py
       - name: Check Wright disproof curvature identities

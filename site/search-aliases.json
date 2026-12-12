@@ -573,6 +573,7 @@
     "Cantor gap",
     "modulo one"
   ],
+  "permutation-group-expanders": ["Arvind Mukhopadhyay Nimbhorkar Vasudev", "Alon Roichman", "permutation group expanders", "Cayley graph", "expanding generating sets", "solvable groups", "nonabelian small bias", "derandomization"],
   "haralambis-three-differences": [
     "Haralambis conjecture",
     "three forbidden differences",

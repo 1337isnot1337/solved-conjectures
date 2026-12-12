@@ -319,6 +319,7 @@ STATUS_LABEL_SLUGS = {
     "Baricz–Pogány's asymptotic-coefficient positivity conjecture": "baricz-pogany-coefficients",
     "Malek's conjecture": "malek-subpermanent",
     "Pula–Song–Wanless conjecture": "pula-song-wanless",
+    "Expanding generators for arbitrary permutation groups": "permutation-group-expanders",
     "Perron root of permanental compounds": "perron-root-permanental-compounds",
     "Ferreira–Simon's Wright log-concavity conjecture": "ferreira-simon-wright",
     "Karp–Vishnyakova–Zhang's gamma-quotient conjecture": "kvz-gamma-quotient",
