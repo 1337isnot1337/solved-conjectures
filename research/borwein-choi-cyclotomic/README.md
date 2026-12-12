@@ -2,6 +2,8 @@
 
 [Issue 58](https://github.com/1337isnot1337/solved-conjectures/issues/58) · 12 December 2026 · **Open, with partial progress**
 
+[Ratios of active indices](RATIOS.md) gives simultaneous necessary conditions on a graph for each eligible maximal ratio, with no bound on the number of prime factors. In particular each odd active index greater than one which is maximal by divisibility must meet every other active index greater than one in a common prime. The [checker](check_ratios.py) tests the projection identities, exceptions and small lengths.
+
 ## Question and scope
 
 [Peter Borwein and Kwok-Kwong Stephen Choi, *On Cyclotomic Polynomials with ±1 Coefficients*, Conjecture 4.1, page 13 of the authors' copy](https://www.sfu.ca/~schoia/paper/cyclo1.pdf) ([1999 publication](https://doi.org/10.1080/10586458.1999.10504628)) ask whether every Littlewood polynomial of length $`N`$ whose roots are roots of unity has the form
