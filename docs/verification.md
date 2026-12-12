@@ -91,6 +91,10 @@ The first checks the five small minima and 448 interval witnesses through 100,00
 
 Run `python3 results/shiu-harmonic-denominators/check_example.py` to reproduce Shiu’s cancellation interval from 54 through 87 by exact fraction arithmetic. The unbounded multiplicative gaps are proved using prime frequencies and simultaneous approximation. [Proof](../results/shiu-harmonic-denominators/PROOF.md) · [Independent review](../results/shiu-harmonic-denominators/REVIEW.md)
 
+## Erdős’s two-point transversal problem
+
+Read the [growing-sample proof](../results/erdos-644-two-point-transversals/PROOF.md) and [scope and source comparison](../results/erdos-644-two-point-transversals/AUDIT.md). Run `python3 -I -B results/erdos-644-two-point-transversals/check_large_sample.py` for finite tests of the array, incidence descent and sampling inequalities. The asymptotic argument is a written proof.
+
 ## Erdős essential-component conjecture
 
 Run `python3 -I -O -B results/erdos-1146-expansion/check.py` to check the rational records, digit positions, cube sections, primitive vectors, products of absolute values and interval endpoints for bases with common prime factors. The [proofs](../results/erdos-1146-expansion/) are analytic. The tests cover finite examples and do not verify the ineffective uniform estimate.
