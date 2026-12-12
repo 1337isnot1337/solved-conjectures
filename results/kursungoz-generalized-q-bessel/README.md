@@ -49,5 +49,5 @@ has been no independent mathematical review and no Lean formalization.
 
 Cinna Davis directed the project. OpenAI Codex developed the proof
 and checks, using the earlier repository reductions and the sources
-credited in the guide. See [the research version](https://github.com/1337isnot1337/solved-conjectures/tree/9d873373fd6dbbade6658ef8c34ee284d19ff3e6/research/kursungoz-generalized-q-bessel)
+credited in the guide. See [the research version](https://github.com/1337isnot1337/solved-conjectures/tree/cf249ff037cedc786a45d7a0e90f3eb0ade44dc9/research/kursungoz-generalized-q-bessel)
 and [issue #166](https://github.com/1337isnot1337/solved-conjectures/issues/166).
