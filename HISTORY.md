@@ -1,16 +1,24 @@
 # History
 
-## 11 December 2026 — Universal Gaussian minima on primal type A
+## 11 December 2026 — Exact forbidden subset sums
 
-A [positive contour](docs/research-results/root-a-high-rank-cold-spots/CONTOUR.md) and [an entropy comparison](docs/research-results/root-a-high-rank-cold-spots/UNIVERSAL.md) extend the earlier high-rank theorem to every rank and every positive parameter. This answers [#967](https://github.com/1337isnot1337/solved-conjectures/issues/967), the primal type-A family in the broader question of Bachoc, Moustrou, Vallentin and Zimmermann.
+[The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
 
 ## 11 December 2026 — Erdős’s nine-color critical graph conjecture
 
 [Two selected grids](results/erdos-917-critical-graphs/) give a lower coefficient of 2/5 at nine colors, disproving the 1/3 prediction in Erdős's 1969 chromatic graph survey. For every fixed k ≥ 7 the construction gives (k−5)/(2(k−4)). The claim concerns the nine-color instance. Toft and Gu had already disproved the general formula. [Proof](results/erdos-917-critical-graphs/PROOF.md) · [Checks and prior work](results/erdos-917-critical-graphs/REVIEW.md)
 
+## 11 December 2026 — Universal Gaussian minima on primal type A
+
+A [positive contour](docs/research-results/root-a-high-rank-cold-spots/CONTOUR.md) and [an entropy comparison](docs/research-results/root-a-high-rank-cold-spots/UNIVERSAL.md) extend the earlier high-rank theorem to every rank and every positive parameter. This answers [#967](https://github.com/1337isnot1337/solved-conjectures/issues/967), the primal type-A family in the broader question of Bachoc, Moustrou, Vallentin and Zimmermann.
+
 ## 11 December 2026 — Duke–Erdős–Rödl’s strong six-cycle problem
 
 The [matrix construction](results/erdos-584-strong-c6/) separates strong and ordinary six-cycle connectivity by a power of the graph order for each fixed exponent between zero and one half. This answers the small-exponent question in §3 of [Duke, Erdős and Rödl (1984)](https://users.renyi.hu/~p_erdos/1984-09.pdf). The written proof has author checks only, with no independent review or Lean formalization. The optimal strong exponent remains open.
+
+## 11 December 2026 — Erdős–Graham’s integer cutoffs for forbidden subset sums
+
+[The proof](results/erdos-361-critical/PROOF.md) gives the eventual exact maximum for every fixed positive integer cutoff parameter. It separates two limiting densities at the same least nondivisor and [determines the optimal inverse range](results/erdos-361-critical/RANGE.md). See the [source and verification record](results/erdos-361-critical/REVIEW.md) for the limits of the real-cutoff results and finite tests. No independent review or Lean verification.
 
 ## 8 December 2026 — Window moments for Erdős’s minimum overlap problem
 
