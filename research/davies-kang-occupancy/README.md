@@ -1,6 +1,6 @@
 # Closed-neighborhood elimination and necessary conditions for the occupancy problem
 
-[Davies and Kang, Conjecture A, Section 8, page 31](https://arxiv.org/pdf/2501.03379v3#page=31) ask for a sharp lower bound on the mean size of a hard-core independent set at a common activity. This is a partial result for [issue 1873](https://github.com/1337isnot1337/solved-conjectures/issues/1873). It proves the conjecture for every chordal graph at every activity and gives simultaneous restrictions on a potential counterexample. The general case remains open here.
+[Davies and Kang, Conjecture A, Section 8, page 31](https://arxiv.org/pdf/2501.03379v3#page=31) ask for a sharp lower bound on the mean size of a hard-core independent set at a common activity. This is a partial result for [issue 1873](https://github.com/1337isnot1337/solved-conjectures/issues/1873). It reduces the full problem to arbitrary activities on triangle-free supports, proves the conjecture for every chordal graph at every activity and gives simultaneous restrictions on a potential counterexample. The general case remains open here.
 
 ## A weighted equivalent
 
@@ -21,6 +21,16 @@ M=\mathbb E|I|=\sum_i x_i a_i,\qquad B=\sum_i x_i q_i.
 The common-activity conjecture for all graphs is equivalent to $M\ge B$ for all these weighted instances. One direction takes $x_i=\lambda$ for every $i$. Conversely, for integer $m_i\ge0$, replace $i$ by a clique of $m_i$ copies. Between cliques use all edges for adjacent original vertices and none otherwise. At common activity $\lambda$ this gives exactly the weighted law of the projected set for $x_i=m_i\lambda$, preserving size. Each copy at $i$ sees $`\sum_{j\in N[i]}m_j`$ copies including itself. Thus the right side is also preserved. Approximate nonnegative weights by common multiples of a positive mesh tending to zero. All denominators are strictly positive.
 
 This is different from using the individual denominator $1+(d_i+1)x_i$ on unequal activities.
+
+## Every triangle can be eliminated
+
+**Reduction.** If the weighted inequality fails, it fails on an induced triangle-free subgraph at possibly different activities. In particular, the original assertion on all graphs is equivalent to the weighted assertion on triangle-free graphs. The latter still allows arbitrary unequal vertex activities and the denominator still uses the sum over a closed neighborhood.
+
+Fix three vertices of a triangle with positive activities. With all other coordinates fixed, the partition function and the unnormalized first moment are affine in the three variables jointly, since an independent set uses at most one vertex of the triangle. There exists a nonzero direction along which the total activity of the three and the partition function both remain constant. Indeed these are at most two homogeneous linear constraints in three unknowns. This direction has both signs.
+
+The nonnegative part of the line is a compact segment with our point in the relative interior. On it the mean is affine. Each term of $B$ outside the triangle is convex, being a nonnegative constant divided by a positive affine function. Each term on the triangle is affine, as its denominator contains the entire fixed sum. Thus $M-cB$ is concave for any $c>0$. One endpoint has value no greater than the original value, and at least one of the three activities is zero there. Iterate with $c=1$.
+
+In particular the simplicial vertex argument below only needs the forest case once this reduction is available. The general weighted problem cannot be reduced further to common activities on a triangle-free graph by the clique replacement above, since that replacement can create triangles.
 
 ## A mass transfer
 
@@ -66,7 +76,7 @@ A sufficient further inequality would be $`\sum_i x_i a_i^2\ge\sum_i x_i q_i^2`$
 
 ## Simultaneous conditions at a hypothetical violation
 
-Suppose there is a violation. Choose a graph with as few vertices as possible supporting one. Fix a finite upper bound on total activity large enough to include that violation. Minimize $M/B$ under this constraint, including nonnegative coordinates. The ratio extends continuously by $1$ at the origin, since $M$ and $B$ are both asymptotic to total activity there. Write $c=M/B\lt1$ at the minimum. All weights are positive by minimality of the support. The graph is connected by additivity across components. There can be no edge with nested closed neighborhoods, by the transfer rule.
+Suppose there is a violation. Choose a graph with as few vertices as possible supporting one. Fix a finite upper bound on total activity large enough to include that violation. Minimize $M/B$ under this constraint, including nonnegative coordinates. The ratio extends continuously by $1$ at the origin, since $M$ and $B$ are both asymptotic to total activity there. Write $c=M/B\lt1$ at the minimum. All weights are positive by minimality of the support. The graph is connected by additivity across components. The triangle elimination and transfer rules exclude triangles and edges with nested closed neighborhoods. In particular the minimum degree is at least two.
 
 Write
 
@@ -116,3 +126,29 @@ b_i^2-D_i=(b_i-q_i)^2+\sum_{j\in N[i]}x_j(q_i-q_j)^2.
 If $b_i>0$, then $D_i>0$ and $a_i\le b_i^2/(b_i+u)\lt c b_i$ by $b_i\lt1$. For $r_i\ge1$, Cauchy–Schwarz gives $`D_i\le q_i-r_i^2/s_i\lt(1-r_i^2)/s_i`$. This forces $b_i+u+e_i\lt0$, and division gives the claimed strict lower bound on $a_i$.
 
 Finally $`\sum_i x_i b_i=B`$ by interchanging the order of summation. Hence at least one $b_i$ is positive. If all were positive, summing $a_i\lt c b_i$ with weights $x_i$ would contradict $M=cB$.
+
+## Two additional tests after triangle elimination
+
+The following tests apply simultaneously with the preceding necessary conditions. Write $N(i)$ for the open neighborhood in the triangle-free support graph and put $p_i=x_i a_i$.
+
+First, every $S\subseteq N(i)$ satisfies
+
+```math
+\prod_{j\in S}(1+x_j)
+\le (a_i^{-1}-x_i)
+\prod_{w\in N(S)\setminus\{i\}} (1+x_w),
+\qquad N(S)=\bigcup_{j\in S}N(j).
+```
+
+Indeed $S$ is independent, and all the indicated exterior neighbors belong to $H_i$. The partition function of $G-i$ is at least that of $H_i-N(S)$ times the product on the left, by allowing arbitrary subsets of $S$. The partition function of $H_i$ is at most that of $H_i-N(S)$ times the exterior product. Divide and use the deletion recurrence.
+
+Second,
+
+```math
+(1-p_i)\log\frac{1-p_i}{a_i}
+\le\sum_{j\in N(i)}(1+x_j)\log(1+x_j)a_j .
+```
+
+Condition on $i$ being absent and expose the choices on $H_i$. The unblocked neighbors form a set $U$ of mutually nonadjacent vertices, independently occupied at probabilities $x_j/(1+x_j)$. The conditional probability of choosing none is $`\prod_{j\in U}(1+x_j)^{-1}`$. Its expectation is $a_i/(1-p_i)$. Jensen's inequality for the negative logarithm and $`\Pr(j\in U\mid i\notin I)=(1+x_j)a_j/(1-p_i)`$ give the inequality.
+
+These tests concern the distribution itself. A pointwise sign test on individual independent sets would still fail for some complete bipartite examples.
