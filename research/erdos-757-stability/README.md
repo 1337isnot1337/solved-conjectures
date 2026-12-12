@@ -2,13 +2,23 @@
 
 [Tracking issue 1345](https://github.com/1337isnot1337/solved-conjectures/issues/1345) · [Source and overlap audit](SOURCES.md) · [Proof](PACKING.md) · [Two-sided strengthening](TWO-SIDED.md)
 
-**Research draft, 12 December 2026.** The sharp constant in [Erdős #757](https://www.erdosproblems.com/757) remains open here. The [bounds ledger](https://teorth.github.io/optimizationproblems/constants/5b.html) records the interval from 8/15 to 5/9. No independent review or Lean verification of this draft.
+**Research draft, 12 December 2026.** The sharp constant in [Erdős #757](https://www.erdosproblems.com/757) remains open here. The [bounds ledger](https://teorth.github.io/optimizationproblems/constants/5b.html) records the interval from 7/13 to 5/9. No independent review or Lean verification of this draft.
 
 Suppose every four points of a finite set of reals determine at least five distances. Draw a triple for every three-term progression. Let $N$ count all points, $n$ the nonisolated points, $m$ the triples, and $c$ the nontrivial components. Let $h$ be the largest size of a subset with all positive distances distinct.
 
-## Seven thirteenths
+## Thirteen twenty-fourths
 
-The [12 December argument](THIRTEEN.md) proves the stronger candidate inequality
+The [new proof](TWENTY-FOUR.md) gives a candidate lower bound of $13/24$ using
+
+```math
+24\tau\le6n+5m+c,\qquad h\ge(13N+9c)/24.
+```
+
+The gain is $1/312$ over [Rahim Iqbal’s reported 7/13](https://github.com/teorth/optimizationproblems/pull/706), missed in our initial screen. See the [priority correction](SOURCES.md). The proof uses the [ten-point cases](check_thirteen.py), [extension and four-color tests](check_leaf.py) and [final attachment checks](check_twenty_four.py). These finite checks form part of the argument.
+
+## Historical seven-thirteenths argument
+
+The [12 December argument](THIRTEEN.md) gave the earlier inequality
 
 ```math
 13\tau\le3n+3m+c,\qquad h\ge(7N+5c)/13.

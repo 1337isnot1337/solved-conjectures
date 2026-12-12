@@ -1,5 +1,7 @@
 # A seven-thirteenths Sidon subset
 
+**Priority correction, 12 December.** [Rahim Iqbal](https://github.com/teorth/optimizationproblems/pull/706) reported this bound on December 11 for a broader class. This note is historical. See [the source correction](SOURCES.md) and the [stronger 13/24 bound](TWENTY-FOUR.md).
+
 **Partial result for [Erdős 757](https://www.erdosproblems.com/757).** Suppose a finite set of $N$ real numbers determines at least five positive distances on every four points. It contains a Sidon subset of size at least $7N/13$. The best constant is at most $5/9$ by the [self-similar construction](https://erdosproblemaday.com/day/757-reader-five-ninths-refereed). Its exact value remains open here.
 
 ## A transversal theorem
