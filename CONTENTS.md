@@ -26,6 +26,8 @@ See the [working catalogue on `research`](https://github.com/1337isnot1337/solve
 
 - **Bollobás–Eldridge–Catlin conjecture (partial).** The exact threshold holds in the matched-cluster model against arbitrary red for all quotient cycle factors and all bounded-degree quotient forests, under the stated size and degree hypotheses. The unrestricted conjecture remains open. [Proofs and audit](results/bec-matched-triangle-factors/). No independent review or Lean formalization.
 
+- **Erdős–Hajnal local triangles and global cliques (partial).** A graph with independence number $`A`$ containing neither a four-clique nor a Moser spindle has average degree $`O(A^{11/8})`$. Consequently every $`n`$-vertex graph in which each seven vertices contain a triangle has a clique of order $`\gg n^{8/19}`$. The fixed-power upper bound in Erdős 813 remains open. [Statement](results/erdos-813-local-triangle/) · [Proof](results/erdos-813-local-triangle/WEIGHTED.md) · [Sources and author checks](results/erdos-813-local-triangle/TWO-THRESHOLDS-AUDIT.md) · [Finite checks](results/erdos-813-local-triangle/check_two_thresholds.py). No independent review or Lean formalization.
+
 - **Erdős’s triangle-free bipartization conjecture (partial).** The sharp weighted bound holds for all four Vega families and all homomorphic preimages, allowing arbitrary missing template edges. The full conjecture remains open. [Written proof and independent review](results/erdos-23-vega/).
 
 The [26 November theorem collection](docs/research-results/README.md) gives the proofs for five open Erdős problems and four other open conjectures, the separately reviewed resolutions, and the review status of the graphical zero-density extension.
