@@ -1023,7 +1023,7 @@ Run `python3 results/de-verclos-projective-rigidity/check_geometry.py` for exact
 
 ## Blázsik–Lemons one-intersection conjecture
 
-Use Python 3.12 with NetworkX 3.6.1 for the graph enumeration. The [proof audit](../results/blazsik-lemons-one-intersection/AUDIT.md) gives expected counts and the limits of each check. The [strong coloring argument](../results/blazsik-lemons-one-intersection/strong-blocks.md) is entirely deductive.
+Use Python 3.12 with NetworkX 3.6.1 for the graph enumeration. The [proof audit](../results/blazsik-lemons-one-intersection/AUDIT.md) gives expected counts and the limits of each check. The [strong coloring argument](../results/blazsik-lemons-one-intersection/strong-blocks.md) and [rank theorem](../results/blazsik-lemons-one-intersection/bounded-rank.md) use written proofs. The scripts below do not check the asymptotic estimates in the rank theorem.
 
 ```sh
 python3 results/blazsik-lemons-one-intersection/check_balance.py

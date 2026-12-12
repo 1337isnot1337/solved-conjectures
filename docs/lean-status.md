@@ -16,7 +16,7 @@ The exact exception list has an independently reviewed written proof and exact i
 
 ## Blázsik–Lemons one-intersection conjecture
 
-The [matroid case, strong coloring extension and minimum-order bound](../results/blazsik-lemons-one-intersection/) have written proofs with finite checks. Neither these partial results nor the earlier transversal theorem have Lean verification. [Scope and checks](../results/blazsik-lemons-one-intersection/AUDIT.md)
+The [rank theorem, matroid case, strong coloring extension and minimum-order bound](../results/blazsik-lemons-one-intersection/) have written proofs with finite checks. Neither these partial results nor the earlier transversal theorem have Lean verification. [Scope and checks](../results/blazsik-lemons-one-intersection/AUDIT.md)
 
 ## Kitaev’s half-order question
 
