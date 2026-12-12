@@ -1,0 +1,17 @@
+exec(open("prior1508.py").read().split("with F.ThreadPoolExecutor")[0].replace('screen1508','screen228'))
+url={k:url[k] for k in ['openai','wiki','discoveries','omega','day','aixiv','lee']}
+doi='10.1016/0012-365X(92)90681-5'
+for j,q in enumerate(['"Erdős Problem 151"','"Erdos 151"','"clique transversal" "Gallai"','"clique transversal number"','"Erdős" "maximal clique"','"Erdos problem 151"', 'creators.name:Tuza "cliques"','"Erdős 151"','"clique-avoiding"','prefix:10.83295 "clique transversal"']):
+ url['dc'+str(j)]='https://api.datacite.org/dois?page%5Bsize%5D=100&query='+u.quote(q)
+for j,q in enumerate(['"Erdős Problem 151" in:title,body', '"clique transversal" "Tuza" in:body', '"Erdos151" in:title,body','"clique transversal" repo:1337isnot1337/solved-conjectures', '"Erdős 151" repo:the-omega-institute/trureturing repo:google-deepmind/formal-conjectures repo:TheJustinSunPrize/awards repo:lefttosolve2/open-math-agents','"ErdosProblems/151" repo:google-deepmind/formal-conjectures repo:lefttosolve2/open-math-agents', '"maximal cliques" "triangle-free" "transversal" in:body','"clique transversal" repo:the-omega-institute/trureturing repo:google-deepmind/formal-conjectures repo:TheJustinSunPrize/awards repo:lefttosolve2/open-math-agents', '"Erdos #151" repo:1337isnot1337/solved-conjectures','"clique transversal" in:title,body repo:leanprover-community/mathlib4']):
+ url['ghq'+str(j)]='gh:search/issues?per_page=100&q='+u.quote(q)
+for j,q in enumerate(['"clique-transversal"','Erdos151','"erdos 151"','"maximal cliques" Ramsey']):
+ url['repos'+str(j)]='gh:search/repositories?per_page=100&q='+u.quote(q)
+for j,q in enumerate(['Erdős 151','clique transversal','Gallai Tuza','covering cliques']):
+ for a,b in [('hex','https://hexagonmath.org/api/v1/works?per_page=100&q='),('pal','https://data.palomar-registry.org/api/v1/results?q=')]:
+  url[a+str(j)]=b+u.quote(q)
+for j,s in enumerate(['https://www.erdosproblems.com/151','https://www.erdosproblems.com/forum/thread/151','https://www.ulam.ai/research/erdos151.pdf','https://erdosproblems.ai/wiki/problems/extremal_graph_theory/E0151','https://erdosproblems.ai/wiki/library/extremal_graph_theory/erdos_1992_covering_cliques_graph_vertices','https://api.crossref.org/works/'+doi,'https://api.openalex.org/works/https://doi.org/'+doi,'https://api.semanticscholar.org/graph/v1/paper/DOI:'+doi+'/citations?fields=title,externalIds,publicationDate,abstract&limit=1000','https://api.opencitations.net/index/v2/citations/doi:'+doi,'https://www.sciencedirect.com/science/article/pii/0012365X92906815','https://users.renyi.hu/~p_erdos/1992.html', 'https://www.maths.tcd.ie/EMIS/classics/Erdos/1992.htm','https://www.renyi.hu/~tuza/','https://erdosproblemaday.com/day/151-k10-the-core-is-locally-wagner','https://api.datacite.org/dois/10.5281/zenodo.24753679','https://grandchallenge.ai/MATH-PROGRAMME/erdos/problems/0151/','https://aixiv.online/search?q=clique+transversal','gh:repos/the-omega-institute/trureturing/issues/9934','gh:repos/lefttosolve2/open-math-agents/issues/190069','gh:repos/TheJustinSunPrize/awards/issues/977']):
+ url['p'+str(j)]=s
+url['arx']='https://export.arxiv.org/api/query?max_results=100&sortBy=submittedDate&search_query='+u.quote('all:"clique transversal" OR all:"Erdos problem 151" OR all:"Erdős problem 151"')
+url['cross']='https://api.crossref.org/works?rows=100&query.title='+u.quote('clique transversal maximal cliques erdos')
+with F.ThreadPoolExecutor(max_workers=3) as ex: list(ex.map(save,url))

@@ -1,0 +1,44 @@
+order 5
+>A ./usr/bin/nauty-geng -cd4D4 n=5 e=10
+>Z 1 graphs generated in 0.00 sec
+1 graphs, 0 missed by the criterion
+order 6
+>A ./usr/bin/nauty-geng -cd4D4 n=6 e=12
+>Z 1 graphs generated in 0.00 sec
+1 graphs, 0 missed by the criterion
+order 7
+>A ./usr/bin/nauty-geng -cd4D4 n=7 e=14
+>Z 2 graphs generated in 0.00 sec
+2 graphs, 0 missed by the criterion
+order 8
+>A ./usr/bin/nauty-geng -cd4D4 n=8 e=16
+>Z 6 graphs generated in 0.00 sec
+6 graphs, 0 missed by the criterion
+order 9
+>A ./usr/bin/nauty-geng -cd4D4 n=9 e=18
+>Z 16 graphs generated in 0.00 sec
+16 graphs, 0 missed by the criterion
+order 10
+>A ./usr/bin/nauty-geng -cd4D4 n=10 e=20
+>Z 59 graphs generated in 0.00 sec
+59 graphs, 0 missed by the criterion
+order 11
+>A ./usr/bin/nauty-geng -cd4D4 n=11 e=22
+>Z 265 graphs generated in 0.02 sec
+265 graphs, 0 missed by the criterion
+order 12
+>A ./usr/bin/nauty-geng -cd4D4 n=12 e=24
+>Z 1544 graphs generated in 0.12 sec
+1544 graphs, 0 missed by the criterion
+order 13
+>A ./usr/bin/nauty-geng -cd4D4 n=13 e=26
+>Z 10778 graphs generated in 1.08 sec
+10778 graphs, 0 missed by the criterion
+order 14
+>A ./usr/bin/nauty-geng -cd4D4 n=14 e=28
+>Z 88168 graphs generated in 11.17 sec
+88168 graphs, 0 missed by the criterion
+order 15
+>A ./usr/bin/nauty-geng -cd4D4 n=15 e=30
+>Z 805491 graphs generated in 126.66 sec
+805491 graphs, 0 missed by the criterion

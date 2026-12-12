@@ -1,0 +1,16 @@
+12-ex (3840, 64) (2048, 90) (2048, 90)
+octo None (32, 16) (32, 16)
+C7c (96, 12) (64, 8) (64, 8)
+K5 None (16, 8) (16, 8)
+K44 (224, 8) (128, 112) (128, 112)
+rook None (272, 160) (272, 160)
+Fano None (14336, 1312) (14336, 1312)
+8 Counter({'path': 25, 'all': 25, 'best': 25, 'total': 25}) {}
+9 Counter({'path': 23, 'all': 23, 'best': 23, 'total': 23}) {}
+10 Counter({'path': 21, 'all': 21, 'best': 21, 'total': 21}) {}
+11 Counter({'path': 24, 'all': 24, 'best': 24, 'total': 24}) {}
+12 Counter({'path': 23, 'all': 23, 'best': 23, 'total': 23}) {}
+13 Counter({'path': 25, 'all': 25, 'best': 25, 'total': 25}) {}
+14 Counter({'path': 24, 'all': 24, 'best': 24, 'total': 24}) {}
+15 Counter({'path': 24, 'all': 24, 'best': 24, 'total': 24}) {}
+16 Counter({'path': 25, 'all': 25, 'best': 25, 'total': 25}) {}

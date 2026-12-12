@@ -1,0 +1,24 @@
+12-ex [0, 3076]
+octo [0, 32]
+C7c [1, 1]
+K5 [0, 16]
+K44 [0, 128]
+rook [0, 272]
+Fano [0, 13313]
+7 Counter({1: 40, 0: 10}) {1: 'Fje~O'}
+8 Counter({0: 47}) {}
+9 Counter({0: 47}) {}
+10 Counter({0: 47}) {}
+11 Counter({0: 50}) {}
+12 Counter({0: 45}) {}
+13 Counter({0: 47}) {}
+14 Counter({0: 48}) {}
+15 Counter({0: 48}) {}
+16 Counter({0: 47}) {}
+17 Counter({0: 49}) {}
+18 Counter({0: 50}) {}
+19 Counter({0: 50}) {}
+20 Counter({0: 50}) {}
+21 Counter({0: 49}) {}
+22 Counter({0: 49}) {}
+23 Counter({0: 49}) {}

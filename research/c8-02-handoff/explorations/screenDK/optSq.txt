@@ -1,0 +1,3 @@
+no negative 2
+no negative 0
+no negative 5

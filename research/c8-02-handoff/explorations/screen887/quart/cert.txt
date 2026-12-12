@@ -1,0 +1,77 @@
+>A ./usr/bin/nauty-geng -cd4D4 n=5 e=10
+>Z 1 graphs generated in 0.00 sec
+5 n=1 bad5=0 bad6=0 nodes=2
+
+real	0m0.060s
+user	0m0.002s
+sys	0m0.003s
+>A ./usr/bin/nauty-geng -cd4D4 n=6 e=12
+>Z 1 graphs generated in 0.00 sec
+6 n=1 bad5=0 bad6=0 nodes=3
+
+real	0m0.014s
+user	0m0.000s
+sys	0m0.004s
+>A ./usr/bin/nauty-geng -cd4D4 n=7 e=14
+>Z 2 graphs generated in 0.00 sec
+7 n=2 bad5=0 bad6=0 nodes=7
+
+real	0m0.181s
+user	0m0.000s
+sys	0m0.005s
+>A ./usr/bin/nauty-geng -cd4D4 n=8 e=16
+>Z 6 graphs generated in 0.00 sec
+8 n=6 bad5=0 bad6=0 nodes=59
+
+real	0m0.131s
+user	0m0.001s
+sys	0m0.004s
+>A ./usr/bin/nauty-geng -cd4D4 n=9 e=18
+>Z 16 graphs generated in 0.00 sec
+9 n=16 bad5=0 bad6=0 nodes=154
+
+real	0m0.010s
+user	0m0.003s
+sys	0m0.003s
+>A ./usr/bin/nauty-geng -cd4D4 n=10 e=20
+>Z 59 graphs generated in 0.00 sec
+10 n=59 bad5=0 bad6=0 nodes=793
+
+real	0m0.272s
+user	0m0.007s
+sys	0m0.001s
+>A ./usr/bin/nauty-geng -cd4D4 n=11 e=22
+>Z 265 graphs generated in 0.02 sec
+11 n=265 bad5=0 bad6=0 nodes=5255
+
+real	0m0.149s
+user	0m0.020s
+sys	0m0.004s
+>A ./usr/bin/nauty-geng -cd4D4 n=12 e=24
+>Z 1544 graphs generated in 0.12 sec
+12 n=1544 bad5=0 bad6=0 nodes=51463
+
+real	0m0.661s
+user	0m0.132s
+sys	0m0.002s
+>A ./usr/bin/nauty-geng -cd4D4 n=13 e=26
+>Z 10778 graphs generated in 1.10 sec
+13 n=10778 bad5=0 bad6=0 nodes=541147
+
+real	0m1.885s
+user	0m1.158s
+sys	0m0.007s
+>A ./usr/bin/nauty-geng -cd4D4 n=14 e=28
+>Z 88168 graphs generated in 11.19 sec
+14 n=88168 bad5=0 bad6=0 nodes=5596564
+
+real	0m40.228s
+user	0m11.695s
+sys	0m0.083s
+>A ./usr/bin/nauty-geng -cd4D4 n=15 e=30
+>Z 805491 graphs generated in 127.30 sec
+15 n=805491 bad5=0 bad6=0 nodes=72274480
+
+real	6m20.312s
+user	2m12.740s
+sys	0m0.598s

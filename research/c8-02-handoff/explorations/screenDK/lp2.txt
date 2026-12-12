@@ -1,0 +1,2 @@
+random excludes 0
+random excludes 1

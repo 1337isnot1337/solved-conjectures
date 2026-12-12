@@ -1,0 +1,16 @@
+12-ex {'all': (3840, 64), 'max': (3840, 64), 'path': (3840, 64)}
+octo {'all': (32, 1)}
+C7c {'all': (96, 12), 'max': (96, 12), 'path': (96, 12)}
+K5 {'all': (16, 0), 'max': (16, 0), 'path': (16, 0)}
+K44 {'all': (224, 8), 'max': (224, 8), 'path': (224, 8)}
+rook {'all': (276, 192), 'max': (276, 192), 'path': (276, 192)}
+Fano {'all': (15360, 99), 'max': (15360, 99)}
+8 Counter({'all': 25, 'max': 25, 'path': 25, 'total': 25}) {}
+9 Counter({'all': 23, 'max': 23, 'path': 23, 'total': 23}) {}
+10 Counter({'all': 21, 'max': 21, 'path': 21, 'total': 21}) {}
+11 Counter({'all': 24, 'max': 24, 'path': 24, 'total': 24}) {}
+12 Counter({'all': 23, 'max': 23, 'path': 23, 'total': 23}) {}
+13 Counter({'all': 25, 'max': 25, 'path': 25, 'total': 25}) {}
+14 Counter({'all': 24, 'max': 24, 'path': 24, 'total': 24}) {}
+15 Counter({'all': 24, 'max': 24, 'path': 24, 'total': 24}) {}
+16 Counter({'all': 25, 'max': 25, 'path': 25, 'total': 25}) {}

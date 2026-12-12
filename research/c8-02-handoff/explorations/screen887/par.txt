@@ -1,0 +1,17 @@
+12-ex {'any0': 0, 'linear': 3072, 'any': (3840, 122), 'max0': 3840, 'linearmax': 3840, 'max': (3840, 122)}
+octo {'any0': 0, 'linear': 32, 'any': (32, 28), 'max0': 33}
+K5 {'any0': 0, 'max0': 16, 'linear': 16, 'linearmax': 16}
+K44 {'any0': 0, 'linear': 0, 'any': (0, 136)}
+rook {'any0': 0, 'max0': 276}
+Fano {'any0': 0, 'max0': 13313}
+6 Counter({'any0': 120, 'linear': 120, 'any': 120, 'max0': 120, 'total': 120}) None
+7 Counter({'any0': 120, 'linear': 120, 'max0': 120, 'total': 120, 'any': 31, 'linearmax': 31, 'max': 31}) [[1, 4, 2, 5], [0, 2, 5, 6], [1, 3, 0, 6], [4, 2, 6, 5], [0, 3, 6, 5], [1, 4, 0, 3], [4, 2, 3, 1]]
+8 Counter({'any0': 112, 'linear': 112, 'any': 112, 'max0': 112, 'linearmax': 112, 'max': 112, 'total': 112}) None
+9 Counter({'any0': 112, 'max0': 112, 'total': 112, 'linear': 111, 'any': 111, 'linearmax': 111, 'max': 107}) [[1, 4, 3, 5], [0, 5, 8, 6], [7, 3, 5, 8], [8, 4, 0, 2], [0, 3, 6, 7], [1, 7, 0, 2], [8, 4, 7, 1], [2, 5, 6, 4], [3, 6, 1, 2]]
+10 Counter({'any0': 114, 'linear': 114, 'any': 114, 'max0': 114, 'total': 114, 'linearmax': 113, 'max': 113}) None
+11 Counter({'any0': 112, 'linear': 112, 'any': 112, 'max0': 112, 'linearmax': 112, 'max': 112, 'total': 112}) None
+12 Counter({'any0': 114, 'linear': 114, 'any': 114, 'max0': 114, 'linearmax': 114, 'max': 114, 'total': 114}) None
+13 Counter({'any0': 112, 'linear': 112, 'any': 112, 'max0': 112, 'linearmax': 112, 'max': 112, 'total': 112}) None
+14 Counter({'any0': 116, 'linear': 116, 'any': 116, 'max0': 116, 'linearmax': 116, 'max': 116, 'total': 116}) None
+15 Counter({'any0': 116, 'linear': 116, 'any': 116, 'max0': 116, 'linearmax': 116, 'max': 116, 'total': 116}) None
+16 Counter({'any0': 119, 'linear': 119, 'any': 119, 'max0': 119, 'linearmax': 119, 'max': 119, 'total': 119}) None

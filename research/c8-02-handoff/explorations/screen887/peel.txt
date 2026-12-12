@@ -1,0 +1,19 @@
+12-ex (1, 3840)
+octo (1, 32)
+C7c (2, None)
+K5 (2, None)
+K44 (1, 128)
+rook (3, None)
+Fano (3, None)
+7 Counter({2: 26, 1: 4}) {2: 'F{T|o'}
+8 Counter({1: 25, 2: 3}) {2: 'GRqr]o'}
+9 Counter({1: 28}) {}
+10 Counter({1: 27}) {}
+11 Counter({1: 30}) {}
+12 Counter({1: 29}) {}
+13 Counter({1: 28}) {}
+14 Counter({1: 29, 0: 1}) {}
+15 Counter({1: 29}) {}
+16 Counter({1: 30}) {}
+17 Counter({1: 30}) {}
+18 Counter({1: 30}) {}
