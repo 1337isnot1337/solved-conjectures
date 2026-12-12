@@ -2,6 +2,8 @@
 
 **Status: partial theorem, not a full resolution.** The original conjecture (Question 2 of Boyer, Brimkov, English, Ferrero, Keller, Kirsch, Phillips and Reinhart, *The zero forcing polynomial of a graph*, Discrete Applied Mathematics 258 (2019), DOI [10.1016/j.dam.2018.11.033](https://doi.org/10.1016/j.dam.2018.11.033)) asserts that, for every finite simple graph G with n vertices and each k, z(G;k) ≤ z(P_n;k), where z counts zero forcing sets. Menon–Singh [DOI 10.1016/j.disc.2025.114516](https://doi.org/10.1016/j.disc.2025.114516) establish outerplanar and threshold cases. German [arXiv:2605.10836v2](https://arxiv.org/abs/2605.10836v2), revised November 12, 2026, establishes the distance-hereditary case and discusses the remaining conjecture. The path-extremal question differs from the recently refuted unimodality question. Searches on November 24 for path-extremality with spanning 2-factors, even cycle factors and bipartite regular graphs found no prior statement of the exact theorem below; priority is uncertain.
 
+**12 December extension.** The [odd-cycle argument](odd-cycles.md) handles spanning cycle factors with up to thirteen odd cycles if the vertices on those odd cycles have degree at least three. It includes a counting lemma for any number of odd cycles and an [exact arithmetic check](check_odd_cycles.py). The original factor proof below needs no extra degree assumption.
+
 ## Theorem
 
 The path-extremal conjecture holds for every graph admitting any one of these spanning subgraphs (extra edges of the graph are allowed):
