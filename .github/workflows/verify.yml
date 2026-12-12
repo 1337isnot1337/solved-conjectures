@@ -70,7 +70,10 @@ jobs:
       - name: Check the sphere cover coefficients, Petersen subgraphs and cube inequalities
         run: python3 -I -O -B results/simplex-sphere-cover/verify.py
       - name: Check field counts and quotient transfers for Ruzsa stability
-        run: python3 -I -O -B results/ruzsa-slow-bases/check.py
+        run: |
+          python3 -I -O -B results/ruzsa-slow-bases/check.py
+          python3 -I -O -B results/ruzsa-slow-bases/endpoint/check_endpoint.py
+          python3 -I -B results/ruzsa-slow-bases/endpoint/check_solution.py
       - name: Check Fourier dimension and parity query identities
         run: python3 -B results/fourier-sparsity-dimension/check.py
       - name: Check sharp Fourier rank and affine families of bent functions
@@ -631,6 +634,20 @@ jobs:
           python3 results/byrne-tait-odd-sidon/verify.py
           python3 results/blitvic-kammoun-steingrimsson-packing-cutoff/check.py
           python3 results/erdos-85-four-cycle-threshold/check_affine_paths.py
+      - name: Check the Sidon sumset gap distribution and structural bounds
+        run: |
+          python3 -I -B results/erdos-153-sidon-gaps/check_tail.py
+          python3 -I -B results/erdos-153-sidon-gaps/check_transfer.py
+          python3 -I -B results/erdos-153-sidon-gaps/check_patterns.py
+      - name: Check the Erdős–Harzheim constructions and greedy witnesses
+        run: |
+          python3 -I -B results/erdos-357-distinct-consecutive-sums/check_lower.py
+          python3 -I -B results/erdos-357-distinct-consecutive-sums/check_blocks.py
+          python3 -I -B results/erdos-357-distinct-consecutive-sums/check_quadratic.py
+          python3 -I -B results/erdos-357-distinct-consecutive-sums/check.py
+          python3 -I -B results/erdos-357-distinct-consecutive-sums/check_greedy.py
+          python3 -I -B results/erdos-357-distinct-consecutive-sums/check_prime_windows.py
+          python3 -I -B results/erdos-357-distinct-consecutive-sums/check_short.py
           python3 results/erdos-85-four-cycle-threshold/check_extensions.py
       - name: Check the Eulerian square determinant identities
         run: |
@@ -653,6 +670,8 @@ jobs:
           python3 -B results/erdos-934-line-diameter/check_regular_three.py
           python3 -B results/erdos-934-line-diameter/check_walks.py
           python3 -B results/erdos-934-line-diameter/check_witt.py
+      - name: Check the third-order transfer and the six-letter counts
+        run: python3 -I -O -B results/blitvic-kammoun-steingrimsson-overlap-one/check_six.py
       - name: Check the fixed-boundary kernel and overlap-one Hankel forms
         run: python3 -I -O -B results/blitvic-kammoun-steingrimsson-overlap-one/check_range.py
       - name: Check the overlap-one packing recurrences and contour calculations
@@ -809,6 +828,10 @@ jobs:
         run: python3 results/steiner-triple-system-sail/verify.py
       - name: Check finite-field blocking pencils
         run: python3 results/asgarli-ghioca-yip-blocking-pencil/verify.py
+      - name: Check two-representation sets and the rectangle inequalities
+        run: |
+          python3 -I -B results/erdos-158-two-representations/check_power.py
+          python3 -I -B results/erdos-158-two-representations/check_boxes.py
       - name: Check the rare-distance reconstruction calculations
         run: python3 -I -O -B results/erdos-132-rare-distances/verify.py
       - name: Check the angular and separation bounds for rare distances
