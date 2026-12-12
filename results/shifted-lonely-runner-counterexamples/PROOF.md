@@ -1,6 +1,6 @@
 # Shifted Lonely Runner: exact counterexample certificates for 18 <= n <= 57
 
-**Related earlier work (note added 29 November 2026).** Xavier Callens published exact counterexample certificates for every $`18\le n\le38`$ on Zenodo on 31 October 2026 ([doi:10.5281/zenodo.23842167](https://doi.org/10.5281/zenodo.23842167)) and for $`n=63`$ on 8 November 2026 ([doi:10.5281/zenodo.24051700](https://doi.org/10.5281/zenodo.24051700)). Both came before this result. Cite those notes for those sizes. The sizes $`39\le n\le57`$ were first settled here. MV2 settled $`n=79`$ later ([doi:10.5281/zenodo.24637916](https://doi.org/10.5281/zenodo.24637916)). Statements below that every size from 58 to 94 is open are superseded for 63 and 79.
+**Related earlier work (note added 29 November 2026).** Xavier Callens published exact counterexample certificates for every $`18\le n\le38`$ on Zenodo on 31 October 2026 ([doi:10.5281/zenodo.23842167](https://doi.org/10.5281/zenodo.23842167)) and for $`n=63`$ on 8 November 2026 ([doi:10.5281/zenodo.24051700](https://doi.org/10.5281/zenodo.24051700)). Both came before this result. Cite those notes for those sizes. The sizes $`39\le n\le57`$ were first settled here. MV2 settled $`n=79`$ later ([doi:10.5281/zenodo.24637916](https://doi.org/10.5281/zenodo.24637916)). See the [additional certificates and scope](README.md#additional-certificates) for subsequent sizes.
 
 **Status.** Lean verifies the forty stated counterexamples and their exact maxima. The mathematical result is unrefereed. [Formalization](FORMALIZATION.md) · [Landing page and scope](README.md) · [Certificates](certificates.json) · [Independent verifier](verify.py).
 
@@ -28,7 +28,7 @@ For every n in {18, 19, ..., 57} there are n distinct positive integer speeds v_
 
 so the shifted Lonely Runner Conjecture fails for n runners, and `Gamma(n) < 1/(n+1)` for these n. For 18 <= n <= 40 the speeds are 1, 2, ..., n. For 41 <= n <= 57 they are other sets of distinct speeds (largest speed 120 to 216), listed in the certificates. The certificates are in [`certificates.json`](certificates.json), with speeds, shifts s_i = shift_num[i]/shift_den and the exact value of gamma. Run `python3 verify.py` in this folder, or `python3 results/shifted-lonely-runner-counterexamples/verify.py` from the repository root (standard library only), to check them. The final run in the original working folder on 22 Nov 2026 printed `SUMMARY: 37 certificates, 37 passed, 0 failed; certified n = [18, ..., 54]` and took 238 s, mostly for the large-speed certificates n >= 41. `python3 verify.py --quick` runs check 2 below for every certificate and check 1 for n <= 24 and n = 41 only, in about 10 s.
 
-Each listed n has an exact counterexample. Nothing is claimed either way for 58 <= n <= 94: no counterexample is known here, and no proof that none exists. Poliakova's construction (arXiv:2609.23952) covers all n >= 95. The search methods below are heuristic (annealing with random restarts). Their failure so far at n = 58 says only that they did not reach it in the time spent; it is no evidence that the conjecture holds there.
+Each listed n has an exact counterexample. [Other authors](README.md#additional-certificates) give nine more sizes between 58 and 94. Poliakova's construction (arXiv:2609.23952) covers all n >= 95. The search methods below are heuristic (annealing with random restarts). Their failure so far at n = 58 says only that they did not reach it in the time spent; it is no evidence that the conjecture holds there.
 
 ## The two verification methods (verify.py runs both)
 
@@ -43,7 +43,7 @@ Adding runners can only decrease min_i ||s_i + v_i t|| at every t, so gamma(v �
 
 - Blanco, Criado, Santos (arXiv:2603.24784, Thm 1.8): counterexamples for 5 <= n <= 17. During the work our verifier reproduced their 1..5 example (gamma = 15/94) and their 6-runner examples (2/15 and 9/67); these examples are not stored in `certificates.json`.
 - Poliakova (arXiv:2609.23952): counterexamples for all n >= 95. We reproduced her rule exactly at N = 96 (base 2,4,...,192; remove {8,32,192}; {12,24,48,96} at (1+δ)/2, {16,64} at −δ, add {3,9} at 1/4; δ = 1/97). It is an exact cover, so it proves n = 95 with gamma <= 1/97. **The sign convention as stated is correct for ||s_i + v_i t||.** The mirrored choice ((1−δ)/2 with +δ) also works. Mixed signs fail.
-- Zhang (arXiv:2608.13599v3, Question 8.5, Appendix A): asks about 18 <= n <= 94. This note settles 18..57 only. 58..94 remain open here.
+- Zhang (arXiv:2608.13599v3, Question 8.5, Appendix A): asks about 18 <= n <= 94. This note settles 18..57 only.
 
 ## How the certificates were found (heuristic; irrelevant to correctness)
 

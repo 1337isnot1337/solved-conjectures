@@ -2,7 +2,7 @@
 
 The least possible covering radius is $`d_* = 1359451/79000000`$ when the 57 speed–phase pairs from [tomdif’s published certificate](https://github.com/1337isnot1337/solved-conjectures/pull/660) stay fixed and the new runner can have any unused positive integer speed and any real phase. The sole optimal speed is $`528344`$. Its optimal phases form the closed interval with start $`4737613/31600000`$ and width $`178783/158000000`$ modulo one. Every such phase attains $`d_*`$ at $`t_* = 38586773/79000000`$.
 
-This improves the fixed configuration’s radius by $`63/395000000`$. It also rules out strict escape at $`1/59`$ for one new runner if the old speeds stay fixed and each old phase moves by at most $`1207609/4661000000`$ turns. Zhang’s question for unrestricted configurations at sizes 58–94 remains open in [#110](https://github.com/1337isnot1337/solved-conjectures/issues/110).
+This improves the fixed configuration’s radius by $`63/395000000`$. It also rules out strict escape at $`1/59`$ for one new runner if the old speeds stay fixed and each old phase moves by at most $`1207609/4661000000`$ turns. Zhang’s question for unrestricted configurations at size 58 remains open in [#110](https://github.com/1337isnot1337/solved-conjectures/issues/110).
 
 ## Proof
 

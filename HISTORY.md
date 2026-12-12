@@ -4,6 +4,10 @@
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
 
+## 12 December 2026 — Phase perturbations of shifted runners
+
+[Exact bounds](results/shifted-lonely-runner-counterexamples/MA_PROFILE.md) give the minimum over all shifts within each phase budget up to one thousandth of a turn around Zehao Ma’s configurations. The [scope note](results/shifted-lonely-runner-counterexamples/README.md#additional-certificates) records the nine additional sizes supplied by Callens, Ma and MV2.
+
 ## 12 December 2026 — Composite parameters for the triangular pair
 
 The [supplement](results/filipin-fujita-jurasic-triangular-dn-quadruples/INERT.md) extends non-extendibility to products of inert primes, including even $n$. The [prime proof](results/filipin-fujita-jurasic-triangular-dn-quadruples/PROOF.md) now identifies the sole survivor of the coarse gcd inequalities and the two Taylor prefactors equal to two.
