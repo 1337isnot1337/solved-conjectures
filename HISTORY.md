@@ -4,9 +4,9 @@
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
 
-## 12 December 2026 — Erdős’s cut bound for three colours or three dominating vertices
+## 12 December 2026 — Erdős’s cut bound for three colours, three dominating vertices or a large independent set
 
-The [weighted three-colour theorem](results/erdos-23-vega/THREE-COLOURS.md) gives the sharp deletion bound without regularity or balance assumptions. Its [certificate and checks](results/erdos-23-vega/THREE-COLOUR-AUDIT.md) also support the [domination extension](results/erdos-23-vega/DOMINATION-THREE.md), which includes four-chromatic graphs. Both supplement the earlier Vega result. Author checks only, with no independent review or Lean verification. The unrestricted problem remains open.
+The [weighted three-colour theorem](results/erdos-23-vega/THREE-COLOURS.md) gives the sharp deletion bound without regularity or balance assumptions. Its [certificate and checks](results/erdos-23-vega/THREE-COLOUR-AUDIT.md) also support the [domination extension](results/erdos-23-vega/DOMINATION-THREE.md), which includes four-chromatic graphs. The [half-weight case](results/erdos-23-vega/LARGE-INDEPENDENT-SET.md) covers an independent set carrying at least half the mass. A separate [47 percent cap](results/erdos-23-vega/INDEPENDENCE.md) applies at unconstrained maximizing weights above the target. These results supplement the earlier Vega result. Author checks only, with no independent review or Lean verification. The unrestricted problem remains open.
 
 ## 11 December 2026 — Exact forbidden subset sums
 
