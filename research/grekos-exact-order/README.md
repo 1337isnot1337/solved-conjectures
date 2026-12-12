@@ -8,6 +8,8 @@
 
 The [new upper bound](upper.md) improves the general bound $`2h`$ of [Cassaigne and Plagne](https://doi.org/10.1090/S0002-9939-04-07344-7) by one. The lower bound is the [prescribed-orders construction](https://github.com/1337isnot1337/solved-conjectures/tree/5ab5faeeb25c85b70f0e3bec98460e4b4659fbe9/research/grekos-order-growth). At $`h=3`$ the [separate order-three construction](https://github.com/1337isnot1337/solved-conjectures/tree/d0dfefb7253aaadc83c12321c6e687b322dec1f2/research/grekos-typical-order) gives the upper endpoint. The choice of endpoint for general $`h\ge4`$ remains open here.
 
+The [uniform extension](extension.md) gives a finite bound depending only on the order for the number of exceptions. It applies also to translatable semigroups, including all infinite abelian groups.
+
 ## Target
 
 [Grekos, p. 92](https://dml.cz/bitstream/handle/10338.dmlcz/120520/ActaOstrav_06-1998-1_11.pdf#page=7) asks to evaluate $`S(h)`$. [Plagne, Problem 4 on p. 199](https://gaceta.rsme.es/abrir.php?id=549#page=9) asks for a simple formula, giving $`2h-1`$ as one possibility. For each basis of order at most $`h`$ take the limit superior of its exact orders after separate single deletions as the deleted element tends to infinity. Maximize over those bases. Sums allow repetitions. The leading constant in Plagne's Problem 6 is treated in [issue 1597](https://github.com/1337isnot1337/solved-conjectures/issues/1597). This exact question is [issue 1620](https://github.com/1337isnot1337/solved-conjectures/issues/1620), which records the prior-work screen.
