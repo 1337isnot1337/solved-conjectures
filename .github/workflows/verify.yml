@@ -132,6 +132,8 @@ jobs:
           python3 results/buys-van-den-heuvel-kang-occupancy/verify.py
           python3 results/buys-van-den-heuvel-kang-occupancy/verify_pointwise.py
 
+      - name: Check hypercube routing loads and compensation identities
+        run: python3 -I -B results/szymanski-almost-all/verify.py
       - name: Check Ajtai's planar packing and the higher-dimensional cube witnesses
         run: |
           python3 results/dallara-dumitrescu-cube-covering/verify-planar-gadget.py
