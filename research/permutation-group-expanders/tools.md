@@ -38,7 +38,7 @@ There is an absolute integer $C\ge2$ such that good lists for $N\triangleleft G$
 
 In an irreducible representation of $G$, the $N$-fixed space is $G$-invariant. If it is zero, restriction to $N$ has no trivial constituent and its half of the concatenation has norm at most $3/4$. If it is the whole space, a nontrivial representation factors through a nontrivial irreducible of the quotient and the other half gives that bound. The union has bias at most $7/8$. Amplify as above. This is the normal extension principle of [Arvind and coauthors, §2](https://arxiv.org/pdf/1201.3181#page=3) and [Chen–Moore–Russell, §5](https://arxiv.org/pdf/1304.5010).
 
-Consequently, given lists of lengths $m_i$ for the $l$ successive factors of a series in which **every term is normal in the top group**, we can build a good list of length at most
+Consequently, given good lists of lengths $m_i$ for the $l$ successive factors of a series in which **every term is normal in the top group**, we can build a good list of length at most
 ```math
  C^{\lceil\log l\rceil}\sum_{i=1}^l m_i
 ```

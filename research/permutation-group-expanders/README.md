@@ -1,10 +1,14 @@
 # Linear-size expanding generating sets for permutation groups
 
-**Theorem.** Given permutations generating any subgroup $G$ of $`\mathop{\mathrm{Sym}}(n)`$, $n\ge1$, there is a deterministic polynomial-time algorithm producing an inverse-closed **set** of $O(n)$ elements of $G$ whose normalized Cayley adjacency has absolute nonconstant eigenvalues bounded by an absolute constant below one. In the generating **multiset** model one can prescribe any bias $0<\epsilon<1$ with size $O(n\epsilon^{-2-o(1)})$ and polynomial time in the input size and $1/\epsilon$.
+**Theorem.** Given permutations generating any subgroup $G$ of $`\mathop{\mathrm{Sym}}(n)`$, $n\ge1$, there is a deterministic polynomial-time algorithm producing an inverse-closed **set** of $O(n)$ elements of $G$ whose normalized Cayley adjacency has all nonconstant eigenvalues of absolute value at most $1/4$. The same linear size holds for any prescribed fixed bound in $(0,1)$, with a constant depending on that bound. In the generating **multiset** model one can prescribe any bias $0<\epsilon<1$ with size $O(n\epsilon^{-2-o(1)})$ and polynomial time in the input size and $1/\epsilon$.
 
 This addresses the size problem of [Arvind, Mukhopadhyay, Nimbhorkar and Vasudev, §6](https://arxiv.org/pdf/1201.3181#page=11), including both solvable and general permutation groups. The order in the degree of the action is best possible. Independent swaps on $\lfloor n/2\rfloor$ disjoint pairs give an elementary abelian group requiring that many generators. The result makes no optimality claim for each individual group, for the dependence on $\log|G|$ alone or for the dependence on $\epsilon$.
 
 **Status.** Written argument under author review, with no independent review or Lean verification. [Research issue](https://github.com/1337isnot1337/solved-conjectures/issues/1639) · [Sources and scope](sources.md)
+
+## What changes with the error
+
+The elementary argument below gives a genuine symmetric set with an absolute gap. The [prescribed-bias argument](accuracy.md) and [matrix rounding](rounding.md) give the stated $1/4$ bound and any other fixed accuracy. For varying $\epsilon$ they give a genuine symmetric set of size $O(n\epsilon^{-4-o(1)})$. For groups of odd order or for directed sets measured by operator norm, they give $O(n\epsilon^{-2-o(1)})$ without repetitions. Here $o(1)$ tends to zero as $\epsilon$ tends to zero, uniformly in $n$.
 
 ## Why the bound is linear
 
