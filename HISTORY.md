@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Even sets in Conway’s 99-graph problem
+
+A vertex set meeting every triangle evenly has [at most 56 points](results/conway-99-transport/binary-incidence/WEIGHT-60.md). The [computer-assisted argument](results/conway-99-transport/binary-incidence/SCREEN-60.md) rules out weight 60 without any symmetry assumption. It leaves open the existence of the graph and of nonempty even sets. Author checks only, without independent review or Lean verification.
+
 ## 12 December 2026 — A smaller set meeting every sail in the chosen colors
 
 The [growing-modulus construction](results/multicolor-steiner-sail/large-modulus.md) reduces the fraction needed to $`\exp(-c\log N/\log\log N)`$ at 45 colors. The [matching criterion](results/multicolor-steiner-sail/matchings.md) and [labeling and induced matching bounds](results/multicolor-steiner-sail/MATCHING-AUDIT.md) restrict possible counterexamples to the one-sail question. The [corrected shattering argument](results/multicolor-steiner-sail/cells.md) treats bounded VC dimension. The general problem remains open. Author checks only, without independent review or Lean.
