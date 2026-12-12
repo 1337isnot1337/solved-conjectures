@@ -11,13 +11,20 @@ For an analytic function with valence at most $`p`$ in the disk, Goodman
 proposed sharp upper bounds for the modulus of each Taylor coefficient
 after the first $`p`$, in terms of the moduli of those first coefficients.
 
+The [quadratic theorem](quadratic.md) gives the sharp bound for
+every quadratic polynomial in a univalent function, at **all** indices
+above two. A third difference and a square integral in the Loewner
+parameter replace the earlier degree-two cutoff. Run
+`python3 research/goodman-multivalent/check_quadratic.py` from the
+repository root for the fifteen rational comparisons in the proof.
+
 The [large-index theorem](large-indices.md) gives the exact proposed
 bound for $`P\circ f`$, with $`f`$ normalized univalent and $`\deg P\le p`$,
 uniformly in $`P,f`$ for sufficiently large index $`n`$. In particular
-$`n\ge2000p^3`$ suffices for $`p\ge5`$. For $`p=2,3,4`$ the respective
-cutoffs here are $`10^{17}`$, $`10^{13}`$ and $`64\,000\,000`$. The
+$`n\ge2000p^3`$ suffices for $`p\ge5`$. For $`p=3,4`$ the respective
+cutoffs are $`10^{13}`$ and $`64\,000\,000`$. The
 coefficients of the bound are attained by polynomials in the Koebe
-function. The remaining low indices and more general analytic maps
+function. Low indices at higher degrees and more general analytic maps
 require further work.
 
 The proof needs cancellation. Bounding each summand of the

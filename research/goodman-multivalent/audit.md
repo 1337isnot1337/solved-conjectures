@@ -101,3 +101,40 @@ the multiplicity of the ordered splits, the shift by one in the
 reflection identity, and the separate two-part endpoint. The
 [rational script](check_bounds.py) tests arithmetic only. There has
 been no independent review and no formal verification of these notes.
+
+## Quadratic continuation, 12 December 2026
+
+The [quadratic theorem](quadratic.md) treats the sharp determinant
+at every index $`n\ge3`$ for $`p=2`$. I checked
+[the 1978 original](https://doi.org/10.1090/S0002-9939-1978-0460619-7)
+in an [accessible copy](https://scispace.com/pdf/goodman-s-conjecture-and-the-coefficients-of-univalent-2er3o2o2dh.pdf)
+and the [1997 formulation](https://www.mathnet.ru/eng/aa788).
+[Wikipedia, revision 1365934207](https://en.wikipedia.org/w/index.php?title=Goodman%27s_conjecture&oldid=1365934207)
+reports the polynomial cases at degrees two and three as known without
+an inline reference. [Leach (1978), Theorem 1](https://msp.org/pjm/1978/74-1/pjm-v74-n1-p13-s.pdf#page=4)
+uses real coefficients and a different class of functions. The introductory special cases in the 1978 paper
+have just one index each. I could not trace that broader report to a
+prior all-index proof. I make no claim of priority over an unidentified
+earlier result.
+
+I rechecked the earlier audit against the catalogues at
+[080f6dbb8](https://github.com/1337isnot1337/solved-conjectures/tree/080f6dbb8651f7b48dcdc600b2a7ac0d657a94d5)
+and [fcf408ba5](https://github.com/1337isnot1337/solved-conjectures/tree/fcf408ba53fdd1be01081eebbcd827d769728adc),
+the [issue and handoffs](https://github.com/1337isnot1337/solved-conjectures/issues/1516),
+the 1948 and 1978 citation records, DataCite, arXiv, public problem and
+formalization catalogues and web searches including quadratic
+polynomials, bivalent coefficients, the sharp weights and the
+determinant formulation. Some checks were limited to titles, abstracts
+or indexes. OpenAlex rate-limited the citation requests. The 2026
+[Zalcman manuscript](https://arxiv.org/abs/2612.08910) concerns a
+different coefficient polynomial. Its theorem is not used. The
+calculation uses the earlier radial convention, area and Robertson
+estimates in this project.
+
+The self-check covered the sign of the reciprocal variation, endpoint
+argument in the moving-pole integral, first Taylor coefficient in the
+circle integral for $`P_r`$, the ordered parameter triangle and the
+overlapping indices at $`n=5,6`$. The [finite check](check_quadratic.py)
+verifies the arithmetic of (10) from 5 through 19. It does not check
+the analytic argument or the prior-art question. No independent review
+or Lean verification was performed.
