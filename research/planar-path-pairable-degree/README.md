@@ -43,6 +43,21 @@ vertices have disjoint sets of hub neighbours, plus some pairs with
 a common neighbour. Arbitrary pairings and the hub terminals are
 outside its scope. [Finite checks](exact-routing.py).
 
+The [obstruction for separate cells](exact-cells.md) gives
+$4n/9-O(1)$ as a lower bound when only boundedly many vertices
+have degree above three. In fact, any sequence reaching the
+two-fifths threshold needs at least $(37/110-o(1))n$ vertices
+of degree at least four.
+
+For [half-integral routing](exact-half.md), every pair may use
+two paths of weight one half, with unit edge capacities.
+The sharp leading constant for this relaxation is $2/5$.
+For every even $n\ge400$ a simple planar graph of maximum degree
+$\lceil 2n/5\rceil-1$ supports **every** pairing this way,
+including pairs involving the hubs. The lower bound to within
+an additive constant holds even for arbitrary fractional flow.
+[Exact finite verifier](exact-half.py).
+
 ## 1. The graph and its local routes
 
 Start with a plane $`K_4`$ and call its vertices hubs. Put $`m=(n-4)/2`$.
