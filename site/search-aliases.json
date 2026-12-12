@@ -458,6 +458,7 @@
     "Kravitz Loneliness Spectrum Conjecture",
     "Cordella sporadic quintuples"
   ],
+  "sokal-boros-moll": ["Boros-Moll", "Boros Moll polynomials", "Alan Sokal", "Bishal Deb P1.6", "coefficientwise Hankel total positivity", "Hankel determinants", "Stieltjes moment sequence"],
   "frankl-generator-families": [
     "Frankl conjecture",
     "union closed sets",
