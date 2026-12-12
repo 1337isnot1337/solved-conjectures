@@ -1,6 +1,6 @@
 # Lehmer and Lehmer’s problem on consecutive power residues
 
-**Partial result on [Erdős #436](https://www.erdosproblems.com/436).** Written proofs by OpenAI Codex for Cinna Davis’s collection. No independent mathematical review or Lean verification. [Author's checks](dec-review.md) · [Sources and priority](dec-sources.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1144) · [Research package](https://github.com/1337isnot1337/solved-conjectures/tree/8cc27d68677f3d101dde3cf63bbcadfd67fccef2/research/erdos-436-power-residue-triples)
+**Partial result on [Erdős #436](https://www.erdosproblems.com/436).** Written proofs by OpenAI Codex for Cinna Davis’s collection. No Lean formalization. No independent mathematical review. [Author's checks](dec-review.md) · [Sources and priority](dec-sources.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1144) · [Research package](https://github.com/1337isnot1337/solved-conjectures/tree/8cc27d68677f3d101dde3cf63bbcadfd67fccef2/research/erdos-436-power-residue-triples)
 
 How far must one search modulo a large prime $`p`$ before finding three consecutive nonzero $`k`$th powers? Write $`r(k,3,p)`$ for the least starting integer, with value $`\infty`$ if there is no run. Lehmer and Lehmer asked about the largest possible delay as the prime grows. Whether $`\limsup_{p\to\infty} r(k,3,p)`$ is finite for every odd $`k`$ remains open, including at $`k=5`$.
 
