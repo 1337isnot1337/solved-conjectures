@@ -10,6 +10,10 @@ near one. There is no independent review, Lean verification, or
 priority claim.
 [Tracking issue #359](https://github.com/1337isnot1337/solved-conjectures/issues/359).
 
+## Prime strides in binary subset sums
+
+For a prime $`p`$ and width $`n=\lfloor\log_2 p\rfloor`$, the same binary word can be read at a multiplier $`x`$ and its prime power $`x^q`$. On a density-one set of primes, at most $`\sqrt p/(\sqrt{\ln p}\,\ln\ln p)`$ distinct sums at $`x^q`$ force $`p^{1-o(1)}`$ distinct original sums when $`n/3\le q\le n`$ and the order of $`x`$ exceeds $`n^2`$. The joint readings are within a polynomial factor of injectivity when $`q`$ reaches half the width. Plastic and golden-ratio reductions give the respective sharpness examples. [Proof and scope](the-half-width-threshold-for-two-readings-of-one-binary-word.md) · [Finite checks](verify_prime_stride_thresholds.py)
+
 ## The target and earlier work
 
 For a nonzero integer polynomial $`P=a\prod_j(z-\beta_j)`$,
