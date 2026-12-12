@@ -1,0 +1,36 @@
+# All failed path pentagons use the same ten sockets and pairing
+
+Let a quintic graph have minimum order among four-edge-connected graphs without a nowhere-zero three-flow. Delete an induced three-vertex path, retaining its eleven labeled sockets, and suppose its exterior $`H`$ is four-edge-connected. In the graph of failed path reconnections, **all cycles of length five belong to a single Petersen graph on the socket labels**. More precisely, any such cycle determines a singleton socket and a partition of the other ten sockets into five pairs. Any other such cycle gives the same singleton and the same five pairs. The cyclic order of the pairs can differ.
+
+A path reconnection specifies two disjoint four-socket sets for the ends of the path. The remaining three sockets go to the middle vertex. The graph of failures has four-socket sets as vertices and a pair of disjoint sets as an edge when its reconnection has no flow. For example, girth at least five and cyclic edge connectivity at least nine in the original graph ensure the required connectivity of $`H`$. [The path construction and the exterior connectivity bound](OVERLAPPING-QUINTIC-PATH-RECONNECTIONS-AND-THE-PETERSEN-GRAPH.md#the-common-eleven-socket-tensor).
+
+## Three wires in a smaller graph
+
+Choose any three disjoint socket pairs, wire the members of each pair together, and attach the other five sockets to one new vertex. This graph has two fewer vertices than the original. Each cut splitting the interior of $`H`$ already has at least four edges there. A cut separating the single new vertex has five edges. Loops made by wiring sockets at the same owner may be set aside and given any nonzero current afterward. Minimality gives a flow, so **every choice of three disjoint wires has a physical exterior trace with opposite signs on each wire**. In particular the same conclusion holds for one or two prescribed wires, by extending them to three.
+
+Consider a cycle of five failures. Its associated socket pairs $`P_i`$ have cyclic indices modulo five, and $`z`$ is the remaining socket. Normalize the sign at $`z`$ to be positive by global reversal. Write $`N`$ for the negative sockets in a physical trace. The five-cycle calculation gives the following two possibilities.
+
+- The set $`N`$ takes one socket from each of four different pairs.
+- The set $`N`$ consists of two full pairs $`P_i,P_j`$ with nonadjacent indices.
+
+In the second case three pairs have the majority sign and two the minority sign. Ternary balance makes the sign of $`z`$ equal to that majority sign. In both cases there are four negative and seven positive sockets. In particular the signed **integer** sum on all eleven sockets is three times the sign of $`z`$, before or after normalization. Two pentagons with different singleton sockets would force those sockets always to agree. Wiring them together contradicts the smaller-graph test. [The two possible trace forms](OVERLAPPING-QUINTIC-PATH-RECONNECTIONS-AND-THE-PETERSEN-GRAPH.md#a-five-cycle-determines-the-counts-on-its-inner-edges).
+
+## Distinguishing competing pairs
+
+Suppose two failure pentagons with common singleton $`z`$ give pairings $`P,Q`$ that disagree at some socket $`x`$. Write $`p,q`$ for its respective mates. Wire $`z`$ to $`x`$ and $`p`$ to $`q`$. Normalize $`z`$ positive. Now $`x`$ is negative and just one of $`p,q`$ is negative. If it is $`p`$, both members of the $`P`$-pair at $`x`$ are negative, so the second trace form applies for $`P`$. The two remaining negative sockets must form one of the two $`P`$-pairs nonadjacent to this pair. If $`q`$ is negative there are the two corresponding choices in $`Q`$. These are at most four candidate traces in total.
+
+**All four candidates must occur.** If at most three occurred, record their remaining negative pairs as edges on the seven still-unwired sockets. Two sockets must have identical edge incidences in this list. Indeed, two isolated sockets have that property. With at most one isolate, three edges must cover at least six vertices, so they are three disjoint edges and the endpoints of any edge have identical incidences. In either case those two sockets have the same sign in every surviving trace. Choosing them for the third wire contradicts the smaller-graph test.
+
+View each $`Q`$-pair as joining the two $`P`$-pairs containing its ends. A $`Q`$-pair joining different $`P`$-pairs can only join cyclic neighbors in $`P`$. To see this, use one endpoint for $`x`$. In both candidates with $`p`$ negative, $`q`$ must be positive. Each nonneighbor of the $`P`$-pair at $`x`$ is wholly negative in one of these two required traces, so it cannot contain $`q`$. The same conclusion holds on exchanging $`P,Q`$.
+
+Moreover, if a $`P`$-pair is absent from $`Q`$, both its cyclic nonneighbors in $`P`$ are absent from $`Q`$. Otherwise the candidate consisting of this pair and a shared nonneighbor has one full negative $`Q`$-pair and one negative socket in each of two others. Neither trace form for $`Q`$ allows this. Stepping by two visits all five indices, so there are no shared pairs.
+
+The resulting multigraph of $`Q`$-pairs on the five cyclic $`P`$-indices is loopless, two-regular, and uses only consecutive indices. It must be the full five-cycle. Otherwise each component is a doubled edge, since a proper subgraph of the simple five-cycle is a forest and a doubled edge already exhausts both endpoint degrees. Doubled edges cannot cover five vertices. Thus the alternating union of $`P`$ and $`Q`$ on the sockets is a ten-cycle.
+
+Now let $`t`$ be the $`Q`$-mate of $`p`$, and $`u`$ the $`P`$-mate of $`q`$. These are distinct free sockets two steps from $`x`$ on the ten-cycle. Both lie in $`P`$-pairs cyclically adjacent to the $`P`$-pair at $`x`$. Both also lie in $`Q`$-pairs cyclically adjacent to its $`Q`$-pair. In the two exceptional candidates for $`P`$ neither can be negative, and the same holds in the two candidates for $`Q`$. Wiring $`t`$ to $`u`$ contradicts the test. This proves uniqueness of the pairing.
+
+The ten unions of two pairs are the vertices of the corresponding Petersen graph, with disjoint unions adjacent. Thus every failure pentagon lies on these same ten vertices. The [three-wire cap certificates](SMALLER-CAP-CERTIFICATES-OUTSIDE-THE-FAILED-PETERSEN-GRAPH.md) strengthen this to every failed edge on this exterior once any pentagon is present. Forcing the original reconnection to carry a flow remains open.
+
+## A directed cut through the distinguished socket
+
+Cap the exterior in any graph that retains the distinguished socket as a boundary edge $`e_z`$ between the exterior and cap. In every modulo-three orientation of that graph, $`e_z`$ lies in a directed cut. A directed cycle through it could be reversed while preserving every integer outdegree. Summing the integer divergences of the exterior vertices shows that their total boundary sign sum stays fixed. Reversal would change the sign of $`z`$, contradicting the signed identity above. An arc on no directed cycle is in a directed cut, as seen by taking all vertices reachable from its head. This locates the same labeled edge for every pentagon and every such cap. The width of this cut and its vertex shore can depend on the cap and orientation.
