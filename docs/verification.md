@@ -651,6 +651,8 @@ For the [general density supplement](../results/erdos-124-powers/quadratic-growt
 
 ## Overlap-one permutation packings
 
+Run `python3 -I -O -B results/blitvic-kammoun-steingrimsson-overlap-one/check_six.py`. The [six-letter checks](../results/blitvic-kammoun-steingrimsson-overlap-one/SIX-AUDIT.md) test insertion identities, compare the constants in the first-zero argument, reproduce counts in two ways, restore factorials and check finite Hankel pivots. The [proof](../results/blitvic-kammoun-steingrimsson-overlap-one/SIX.md) gives all orders.
+
 Run `python3 -I -O -B results/blitvic-kammoun-steingrimsson-overlap-one/check_range.py`. The [uniform result](../results/blitvic-kammoun-steingrimsson-overlap-one/FROM-ZERO.md) holds from the first occurrence for sufficiently long patterns at a given gap. The standard-library checks include grid minors, principal minor formulas, exact normalizations, rational Hankel pivots and numerical contour comparisons.
 
 Run `python3 -I -O -B results/blitvic-kammoun-steingrimsson-overlap-one/check_tail.py`. The standard-library replay compares two integer recurrences, the ordering of the rows, their sums and the ratio inequality. Floating-point tests check parameters in the angular bounds and numerical derivatives for finite polynomials. The [proof](../results/blitvic-kammoun-steingrimsson-overlap-one/TAIL.md) gives the asymptotic positivity assertions.

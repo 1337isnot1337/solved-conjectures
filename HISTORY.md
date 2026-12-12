@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Overlap one through length six
+
+The [third-order transfer theorem](results/blitvic-kammoun-steingrimsson-overlap-one/TRANSFER.md) gives [Stieltjes moments](results/blitvic-kammoun-steingrimsson-overlap-one/SIX.md) for patterns of length six with end ranks 2 and 5, covering the first length left by known cases. This extends the existing overlap-one entry. The unrestricted problem remains open.
+
 ## 12 December 2026 — Proofs, counterexamples and partial results
 
 The [December 12 research record](docs/history-2026-12-12.md) links the written arguments and checks. It includes the [fast Johnson–Lindenstrauss embedding](results/fast-johnson-lindenstrauss/), the [triangle-free correspondence packing theorem](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/). The [partial results](CONTENTS.md#partial-results-on-open-problems) retain their open cases.

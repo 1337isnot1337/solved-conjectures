@@ -613,6 +613,8 @@ jobs:
           python3 -B results/erdos-934-line-diameter/check_regular_three.py
           python3 -B results/erdos-934-line-diameter/check_walks.py
           python3 -B results/erdos-934-line-diameter/check_witt.py
+      - name: Check the third-order transfer and the six-letter counts
+        run: python3 -I -O -B results/blitvic-kammoun-steingrimsson-overlap-one/check_six.py
       - name: Check the fixed-boundary kernel and overlap-one Hankel forms
         run: python3 -I -O -B results/blitvic-kammoun-steingrimsson-overlap-one/check_range.py
       - name: Check the overlap-one packing recurrences and contour calculations
