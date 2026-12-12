@@ -164,7 +164,11 @@ def first(A, B, split=False):
     n = max(degree(A)).bit_length()
     z = 1 << (n + max(degree(B)).bit_length())
     x = 2*z
-    for y, a, b in permutations(boundary(A), 3):
+    # When the centre is split, the two links can share a contact
+    # on the side of y. This contact must have been a leaf.
+    for y, a, b in product(boundary(A), repeat=3):
+        if y in (a, b) or (a == b and (not split or degree(A)[a] != 1)):
+            continue
         if a > b or not incompatible(A, y, a) or not incompatible(A, y, b):
             continue
         for c, d in permutations(boundary(B), 2):
@@ -284,6 +288,8 @@ if __name__ == "__main__":
         assert covers(H)[0] == (1 if family == 'S' else 9)
         if family in 'XY':
             assert sum(d == 1 for d in degree(H).values()) == 1
+        if family == "Z":
+            assert min(degree(H).values()) == 2
         if family != 'Z':
             two.update(two_spokes(H))
             fork.update(forks(H))
@@ -303,9 +309,10 @@ if __name__ == "__main__":
                         pairs_checked[n] += count
                         total[n, missed] += 1
         covers.cache_clear()
-    assert types == {'S': 1, 'X': 16, 'Y': 16, 'Z': 16}
+    assert types == {'S': 1, 'X': 16, 'Y': 16, 'Z': 48}
     assert two == {0: 68743, 1: 184} and fork == {1: 43, 2: 16}
-    assert total == {(22, 0): 32, (34, 0): 672, (15, 2): 44, (15, 0): 28}
+    assert total == {(22, 0): 32, (34, 0): 800, (15, 2): 44, (15, 0): 28}
+    assert pairs_checked == {15: 96428, 22: 386827, 34: 103397226}
     print("Parts", types, "Two spokes", two, "Forks", fork)
     print("Three-spoke tests by order", pairs_checked)
     print("Input order and triples missing a minimum transversal", total)

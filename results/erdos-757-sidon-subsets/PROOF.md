@@ -217,7 +217,7 @@ Here are the two constructions with ordered inputs $A,B$. Start with disjoint co
 
 **Second construction.** Identify a leaf of $A$ with a noncubic point of $B$ having some incompatible noncubic partner there. In the resulting system $L$, choose two different pairs of nonadjacent, unavailable points, with all points noncubic. Add $zuv$ on new points and one triple joining $u$ to the first pair and one joining $v$ to the second. Enforce the degree limit. To compute availability in $L$, a minimum transversal has to use the shared point and restrict to a minimum transversal in each input. Both inputs have this point available. This gives size $\tau(A)+\tau(B)-1$, the only way to attain it.
 
-For **list $Z$** take the first construction on two tens, using $z$ also in place of $x$ on the second triple only. Equivalently these three edges are $zxy,zac,xbd$. This list is needed to account for incompatible pairs in pieces with no leaf.
+For **list $Z$** take the first construction on two tens, using $z$ also in place of $x$ on the second triple only. The three edges are $zxy,zac,xbd$. **Allow $a=b$ in this variant.** In that case their common contact is a leaf of the first ten, distinct from $y$. The contacts $c,d$ remain distinct by incompatibility. This list is needed to account for incompatible pairs in pieces with no leaf.
 
 ### Why these lists suffice
 
@@ -227,7 +227,7 @@ We will use the conclusions for smaller positive slack only after completing all
 
 In the crossing case write $a,b$ for the two contacts on the side of $y$, and $c,d$ for those opposite. We must have $y$ incompatible with both $a,b$, and $c,d$ incompatible, or again the three links are covered at no cost. Thus the first construction applies. The side of $y$ has a leaf by the stronger contact tests. On the opposite side, slack one with an incompatible pair also requires a leaf. Both such leaf cases use smaller slack.
 
-In slack two the opposite piece might have two incompatible nonleaves. By (3) they are adjacent of degree two. Delete both. There are three links with exactly the same contact description as above, the single contact being the third point of their shared edge. There is no isolate, and the same weight sum of six forces two pieces of slack one. Hence both are tens. The crossing argument now gives list $Z$. We also use this observation below when a piece of slack two with an incompatible pair occurs in the second construction.
+In slack two the opposite piece might have two incompatible nonleaves. By (3) they are adjacent of degree two. Delete both. There are three links with exactly the same contact description as above, the single contact being the third point of their shared edge. There is no isolate, and the same weight sum of six forces two pieces of slack one. Hence both are tens. The crossing argument now gives list $Z$. Here the two crossing edges start at different deleted points, so linearity allows them to have a common contact on the first side. It can occur twice only if its old degree is one. In the ordinary first construction both crossing edges go through $x$, excluding this repetition. We also use this observation below when a piece of slack two with an incompatible pair occurs in the second construction.
 
 **Both neighbours of degree two.** Use the removal of $z,u,v$ and notation $U,L$ from (4). Each member of $U$ has degree at most two in $L$, and a repeated member has degree at most one. For a nonisolated $x\in U$ there are just three possibilities to consider.
 
@@ -336,13 +336,13 @@ Thirty patterns already have eight edges on ten points including all four member
 
 We return to $J=H-x$ for a cubic point $x$ of $H$, with $J$ connected and containing a leaf. Since $D(J)\ge4$, neither a ten nor a single triple can occur. The list now has only 22, 15 and 34 point cases. To restore $H$ the six contacts on the three edges through $x$ must be distinct noncubic points of $J$ in nonadjacent pairs, and include all its leaves. No minimum transversal of $J$ can meet the three pairs, since $\tau(H)=\tau(J)+1$.
 
-The [attachment verifier](check_thirty_three.py) generates both constructions as specified. It fixes the order of $a,b$ in the first by allowing both orders of $c,d$. In the second the leaf chosen is unique or lies in a single triple. It takes unordered pairs of candidate pairs since $u,v$ are interchangeable. It checks the degree limit, linearity and exclusion of $F$. No quotient by all isomorphisms or test of sparsity on the generated cases is needed.
+The [attachment verifier](check_thirty_three.py) generates both constructions as specified. It fixes the order of $a,b$ in the first by allowing both orders of $c,d$. For $Z$ the roles of $z,x$ can be exchanged. There are 16 generation records with distinct contacts and 32 with a repeated contact, all leafless. In the second the leaf chosen is unique or lies in a single triple. It takes unordered pairs of candidate pairs since $u,v$ are interchangeable. It checks the degree limit, linearity and exclusion of $F$. No quotient by all isomorphisms or test of sparsity on the generated cases is needed.
 
 | Points in $J$ | Generated cases | Choices of three pairs | Choices missed by all minimum transversals |
 | --- | --- | --- | --- |
 | 15 | 72 | 96,428 | 88 |
 | 22 | 32 | 386,827 | 0 |
-| 34 | 672 | 86,656,890 | 0 |
+| 34 | 800 | 103,397,226 | 0 |
 
 The choice count uses a distinguished leaf to specify the first pair. In each of the 88 missed cases the restored system fails the structural checks. For the minimum transversal calculation, branch on the point used on any one remaining triple, remove its incident edges and add one to the least remaining cost. The empty system has cost zero. A set of three specified contacts extends to a minimum transversal exactly when deleting those points lowers the cost by three. The program first checks a sample of actual minimum transversals for witnesses, then tests all eight ways of prescribing a point from each pair whenever this first step gives no witness. Thus success is independent of sampling. This exhausts the cases and proves (C), hence $11\tau\le3n+2m$.
 
