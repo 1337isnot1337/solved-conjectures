@@ -9,7 +9,7 @@
 
 Equality holds precisely for disjoint unions of complete graphs. This is [Davies and Kang, *The hard-core model in graph theory*, Section 8, Conjecture A](https://arxiv.org/pdf/2501.03379v3#page=31).
 
-[Proof](PROOF.md) · [Bipartite comparison](SQUARES.md) · [Scalar estimate](SCALAR.md) · [Research discussion](https://github.com/1337isnot1337/solved-conjectures/issues/1873)
+[Proof](PROOF.md) · [Bipartite comparison](SQUARES.md) · [Scalar estimate](SCALAR.md) · [Sources and audit](AUDIT.md) · [Exact checks](check.py) · [Research discussion](https://github.com/1337isnot1337/solved-conjectures/issues/1873)
 
 ## Why the bound matters
 
