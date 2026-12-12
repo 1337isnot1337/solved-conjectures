@@ -36,6 +36,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Check the density sumset gap and deficit examples
+        run: python3 results/ackelsberg-richter-density-stability/check.py
       - name: Check the grid colorings for Erdos problem 917
         run: python3 results/erdos-917-critical-graphs/verify.py
       - name: Check the strong six-cycle construction
@@ -272,6 +274,12 @@ jobs:
           python3 results/erdos-611-clique-transversals/check.py
           python3 results/erdos-611-clique-transversals/check_recursive.py
           python3 results/erdos-611-clique-transversals/check_structure.py
+      - name: Check rectangle thinning and forbidden-sum arithmetic
+        run: |
+          python3 -I -B results/random-cayley-independence/check_thinning.py
+          python3 -I -B results/random-cayley-independence/check_layers.py
+      - name: Check Fishburn interwoven polygons
+        run: python3 -I -O -B results/fishburn-polygon-rigidity/verify.py
       - name: Replay the Sidon, pattern-packing and affine four-cycle checks
         run: |
           python3 results/byrne-tait-odd-sidon/verify.py

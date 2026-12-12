@@ -12,6 +12,10 @@ Run `python3 results/erdos-584-strong-c6/check.py` to verify the polynomial dime
 
 Run `python3 results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/verify.py` from the repository root (requires Python 3.12+). It verifies the commutative–centralizer dimension bound $`\dim_F U + \dim_F C_{M_m(F)}(U) \le m^2`$ over finite fields including non-prime fields and $`p \mid m`$, checks bimodule and skew-local-ring centralizer indices, verifies the $`p`$-adic valuations and Diophantine branch obstructions, and checks the composite reduction identities. [Proof](../results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/PROOF.md) · [Independent review](../results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/REVIEW.md)
 
+## Ackelsberg–Richter’s density sumset stability problem
+
+Run `python3 results/ackelsberg-richter-density-stability/check.py` from the repository root. It enumerates two-fibre gap unions on cyclic grids of orders three through eight and truncated deficit vectors in two through five classes with denominators up to twelve. The [proof](../results/ackelsberg-richter-density-stability/PROOF.md) and [linear estimate](../results/ackelsberg-richter-density-stability/LINEAR.md) treat the limiting arguments, including the order of the extractions and the exclusion of rational frequencies. [Sources and self-check](../results/ackelsberg-richter-density-stability/REVIEW.md)
+
 ## Micheli–Papikian’s Drinfeld isogeny stabilization conjecture
 
 Run `python3 results/micheli-papikian-drinfeld-isogeny-stabilization/verify.py` from the repository root (requires Python 3.12+). It verifies the exact lattice-filtration stabilization bound $`N(\phi,\psi) \le r`$ across cyclic, split, and wild-$`p \mid r`$ maximal orders over $`\mathbb{F}_q[T]`$, verifies the explicit maximal-stabilization witnesses $`N = r`$ for $`r = 2, 3, 4, 5`$, and checks all explicit examples in Micheli–Papikian. [Proof](../results/micheli-papikian-drinfeld-isogeny-stabilization/PROOF.md) · [Independent review](../results/micheli-papikian-drinfeld-isogeny-stabilization/REVIEW.md)
@@ -102,6 +106,10 @@ Read the [cycle-factor proof](../results/bec-matched-triangle-factors/CYCLE-FACT
 ## Erdős’s minimum overlap problem
 
 Run `python3 -I -O -B results/erdos-36-minimum-overlap/verify.py` for the pinned prefix certificate and step-profile checks. The convergence and error estimate follow from the [written proof](../results/erdos-36-minimum-overlap/PROOF.md). [Review and data attribution](../results/erdos-36-minimum-overlap/REVIEW.md)
+
+## Sparse random Cayley graphs and forbidden sums
+
+Run `python3 -I -B results/random-cayley-independence/check_thinning.py` and `python3 -I -B results/random-cayley-independence/check_layers.py`. Keep assertions enabled. The scripts check finite identities and examples. The [two written proofs](../results/random-cayley-independence/) give the asymptotic bounds. See the [audit](../results/random-cayley-independence/AUDIT.md) for limitations.
 
 ## Erdős’s triangle-free bipartization conjecture (Vega partial theorem)
 
@@ -411,6 +419,10 @@ The pinned strict source build, all-owned transitive axiom audit (288 declaratio
 ## Elizalde–Rivera–Zhuang’s big-descent Schur-positivity conjecture
 
 Run `python3 results/erz-big-descent-schur/verify.py` for the direct permutation and Frobenius-coordinate checks. Run `python3 results/erz-big-descent-schur/check_review.py` for the two-variable RSK expansion through degree nine and the higher-Durfee transforms. The [review](../results/erz-big-descent-schur/AUDIT.md) explains how the proof covers every degree.
+
+## Fishburn’s regular-polygon threshold
+
+Run `python3 -I -O -B results/fishburn-polygon-rigidity/verify.py` to check the interwoven regular polygons and single deletions. The [eventual lower bound](../results/fishburn-polygon-rigidity/proof.md) is a written argument.
 
 ## Sidon products, pattern packings and the four-cycle threshold
 

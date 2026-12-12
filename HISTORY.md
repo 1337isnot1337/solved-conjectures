@@ -16,6 +16,18 @@ The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md
 
 Proves an elementary lower bound of order $`m^{\log_2 3}`$ and an ineffective bound of order $`m^{2-\epsilon}`$ for every fixed $\epsilon\gt0$ for the total number of binary digit changes among the first $m$ powers of three. Both bounds hold uniformly after multiplication by an odd positive integer. The density-one theorem also gives $`n^{1-o(1)}`$ changes in the digits of $c^n$ in base $b$ for multiplicatively independent $b,c\ge2$, outside a set of exponents of natural density zero. The resulting gain in prefix density still tends to zero. [Partial result on Erdős #1146](results/erdos-1146-expansion/) · [Sources and checks](results/erdos-1146-expansion/AUDIT.md)
 
+
+## 11 December 2026 — Two partial results on sparse Cayley graphs
+
+The [random-colour estimate](results/random-cayley-independence/PROOF.md) extends the exponent 3/2 from abelian groups to arbitrary groups. The [forbidden-sum construction](results/random-cayley-independence/FORBIDDEN-SUMS.md) extends the interval method of Shouqiao Wang to all finite abelian groups and generator counts. With Chae and Lee’s lower bound this determines the exponent for Green’s problem in odd order. [Checks and remaining gaps](results/random-cayley-independence/AUDIT.md)
+
+## 11 December 2026 — Stability for density sumsets
+
+The [answer to Ackelsberg and Richter’s Question 16.7](results/ackelsberg-richter-density-stability/) repairs near equality along a subsequence. It preserves both input densities and gives natural density equal to their sum for the repaired sumset. The written proof has an author self-check and finite illustrations. It has no independent review or Lean verification.
+
+## 11 December 2026 — Fishburn’s regular-polygon threshold
+
+[The proof](results/fishburn-polygon-rigidity/proof.md) gives the eventual exact value, growing as one quarter of the number of vertices up to a bounded error. The [source note](results/fishburn-polygon-rigidity/sources.md) records the limits on access to the original pages.
 ## 11 December 2026 — Duke–Erdős–Rödl’s strong six-cycle problem
 
 The [matrix construction](results/erdos-584-strong-c6/) separates strong and ordinary six-cycle connectivity by a power of the graph order for each fixed exponent between zero and one half. This answers the small-exponent question in §3 of [Duke, Erdős and Rödl (1984)](https://users.renyi.hu/~p_erdos/1984-09.pdf). The written proof has author checks only, with no independent review or Lean formalization. The optimal strong exponent remains open.

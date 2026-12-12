@@ -2,6 +2,7 @@
   "erdos-1146-expansion": ["Erdős problem 1146", "Erdos 1146", "essential component", "Schnirelmann density", "binary digit changes", "powers of three", "multiplicatively independent bases", "decimal powers of two", "3-smooth numbers", "Subspace Theorem"],
   "erdos-36-minimum-overlap": ["Erdős problem 36", "Erdos 36", "minimum overlap constant", "signed differences", "window moments", "Swinnerton-Dyer"],
   "akbari-ghandehari-hadian-mohammadian-commuting-graphs": ["Akbari Ghandehari Hadian Mohammadian", "AGHM conjecture", "commuting graph", "finite matrix rings", "M_m(F_q)", "arXiv:2610.37150", "Shahverdi Shahverdi", "Abdollahi", "Dorbidi", "Jacobson radical", "odd matrix rings"],
+  "ackelsberg-richter-density-stability": ["Ackelsberg", "Richter", "density sumset stability", "Kneser stability", "Question 16.7", "arXiv:2604.12864"],
   "micheli-papikian-drinfeld-isogeny-stabilization": ["Micheli Papikian", "Conjecture 3.10", "arXiv:2604.17080", "Drinfeld module", "supersingular Drinfeld module", "isogeny spaces", "stabilization index", "skew polynomial", "division algebra", "maximal order"],
   "shramov-kourovka-21-121b-p-jordan": ["Shramov", "Constantin Shramov", "Kourovka 21.121", "Kourovka 21.121(b)", "21.121(b)", "p-Jordan", "p-Jordan group", "p-Jordan exponent", "arXiv:1401.0300", "Chermak Delgado", "CFSG", "Jordan theorem"],
   "bogo-li-pi17-partial-hasse": ["Bogo Li", "arXiv:2601.16944", "Pi_17", "Teichmuller curve", "W_17", "partial Hasse polynomial", "self-reciprocity", "Atkin polynomial", "Cartier Manin", "Hilbert modular surface", "31327"],
@@ -14,6 +15,7 @@
   "erdos-584-strong-c6": ["Erdős Problem 584", "Erdos 584", "Duke Erdos Rodl", "strongly C6-connected", "cycle-connected subgraphs", "internal four-cycles", "matrix lifts", "short common cycles"],
   "erdos-361": ["Erdős Problem 361", "Erdos 361", "Matijasevick", "forbidden subset sums", "least nondivisor", "2611.17205"],
   "erdos-1095-uniform-lcm": ["Erdős Problem 1095", "Erdos 1095", "A003458", "Ecklund", "Erdős–Selfridge function", "binomial coefficients", "least common multiple"],
+  "fishburn-polygon-rigidity": ["Fishburn", "Convex polygons with few intervertex distances", "regular polygon containment", "concentric circles"],
   "erdos-23-vega": ["Erdős Problem 23", "Erdos 23", "Vega graphs", "triangle-free Max Cut", "bipartization", "LPR 2002.01498"],
   "soukup-complementary-graph-product": ["Lajos Soukup", "Daniel T. Soukup", "Hedetniemi", "arXiv:2610.08027", "Problem 1.4", "complementary graphs", "Countryman line", "finite order dimension", "Boolean combinations of permutation graphs", "Boolean order representations", "Galvin–Shelah four colors", "Aronszajn grid", "well-order threshold", "monochromatic induced matching", "chain graph cover", "semi-open coloring axiom", "SOCA", "bounded proper forcing axiom"],
   "bourin-crossed-heinz": ["Bourin Question 4", "arXiv:0805.1954", "crossed-Heinz inequality", "common scalar shifts", "Ky Fan deficits", "bounded input rank", "gap-independent finite witness"],
@@ -458,6 +460,7 @@
     "Kravitz Loneliness Spectrum Conjecture",
     "Cordella sporadic quintuples"
   ],
+  "random-cayley-independence": ["Noga Alon", "Huy Tuan Pham", "arXiv:2509.02561", "Alon Conjecture 4.4", "Green non-sumsets", "random entangled graphs", "Cayley sum graphs", "independence number"],
   "frankl-generator-families": [
     "Frankl conjecture",
     "union closed sets",
