@@ -26,6 +26,8 @@ See the [working catalogue on `research`](https://github.com/1337isnot1337/solve
 
 - **Bollobás–Eldridge–Catlin conjecture (partial).** The exact threshold holds in the matched-cluster model against arbitrary red for all quotient cycle factors and all bounded-degree quotient forests, under the stated size and degree hypotheses. The unrestricted conjecture remains open. [Proofs and audit](results/bec-matched-triangle-factors/). No independent review or Lean formalization.
 
+- **The growth of the Balan–Jiang factorization constant.** The ratio of minimum positive factorization cost to entrywise norm has a sublinear upper bound of order $`n/(\log n)^2`$ over both fields. The [random path construction](results/balan-jiang-factorization/paths.md) attains order $`n/((\log n)^3\log\log n)`$ with high probability. [A matching upper estimate on these examples](results/balan-jiang-factorization/path-order.md) leaves the [unrestricted order](results/balan-jiang-factorization/) open.
+
 - **Erdős’s triangle-free bipartization conjecture (partial).** The sharp weighted bound holds for all four Vega families and all homomorphic preimages, allowing arbitrary missing template edges. The full conjecture remains open. [Written proof and independent review](results/erdos-23-vega/).
 
 The [26 November theorem collection](docs/research-results/README.md) gives the proofs for five open Erdős problems and four other open conjectures, the separately reviewed resolutions, and the review status of the graphical zero-density extension.
