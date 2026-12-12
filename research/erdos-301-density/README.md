@@ -27,6 +27,10 @@ The proof arranges compatible splits on a tree. Each internal vertex carries a t
 
 [Tree argument and density theorem](tree-removal.md) · [Scope and verification](tree-audit.md) · [Exact finite checks](check_trees.py)
 
+## Requiring consistent choices in growing fibers
+
+The [ordinary-limit reduction](transfer/README.md) allows fibers with every prime up to a cutoff tending to infinity more slowly than every positive power of $N$. The optimum with genuine choices inside fibers and linear constraints for every relation between fibers has ordinary density $C$. Even whole-fiber couplings for each family of proportional reciprocal equations preserve this limit. The [rounding criterion](transfer/transfer.md#6-what-a-failure-of-integral-convergence-requires) explains what still separates these choices from one globally admissible set.
+
 ## Scope
 
 This is a partial theorem on the estimate requested by [Erdős and Graham, p. 37](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf#page=33), listed as [Erdős problem 301](https://www.erdosproblems.com/301). The exact numerical value and convergence at every sufficiently large scale remain open here. Previous work includes a claim beating one half and several numerical upper bounds. This theorem is independent of those estimates.
