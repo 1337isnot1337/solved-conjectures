@@ -7,6 +7,7 @@
 #include <iostream>
 #include <numeric>
 #include <vector>
+#include "contact_cover.hpp"
 
 using std::array;
 using std::vector;
@@ -74,18 +75,10 @@ static bool row_ok(const Graph& g, const Word& z, int t, int x) {
     return pairable(count, sums);
 }
 
-struct Option {
-    int size;
-    int rows[6];
-};
-
 // Quantities 0..70 and 71..141 use each label once. Quantities 142..285
 // count contacts of each cross pair. Selecting an option uses up both
 // its labels, so it cannot be used twice even in a quota-two row.
-struct Cover {
-    array<int, 286> need;
-    vector<Option> options;
-    vector<int> members[286];
+struct Cover : ContactCover<286, 6> {
     Cover(const Graph& g, const Word& z, int t, const EdgeList& X, const EdgeList& Y) {
         need.fill(1);
         auto idx = [](int x, int y) { return 142 + 12*x + y-12; };
@@ -102,86 +95,8 @@ struct Cover {
                 if (std::popcount(g[k]&mask) + int((mask>>k)&1) > 2) good = false;
             if (!good) continue;
             Option opt{b<24 ? 6 : 3, {i, 71+j, idx(a,c), idx(a,d), idx(b,c), idx(b,d)}};
-            for (int k = 0; k < opt.size; ++k)
-                members[opt.rows[k]].push_back(options.size());
-            options.push_back(opt);
+            add(opt);
         }
-    }
-    array<int, 286> left{};
-    vector<int> state, trail;
-    // A chosen option has sign +1, a rejected one -1. Equal remaining
-    // supply and demand force every remaining option, zero demand none.
-    bool set(int j, int sign) {
-        if (state[j]) return state[j] == sign;
-        state[j] = sign;
-        trail.push_back(j);
-        const Option& opt = options[j];
-        for (int k = 0; k < opt.size; ++k) {
-            int r = opt.rows[k];
-            --left[r];
-            if (sign == 1) --need[r];
-        }
-        for (int k = 0; k < opt.size; ++k) {
-            int r = opt.rows[k];
-            if (need[r] < 0 || left[r] < need[r]) return false;
-            if (left[r] && (need[r] == 0 || left[r] == need[r])) {
-                int force = need[r] ? 1 : -1;
-                for (int h : members[r])
-                    if (!state[h] && !set(h, force)) return false;
-            }
-        }
-        return true;
-    }
-    void undo(size_t n) {
-        while (trail.size() > n) {
-            int j = trail.back();
-            trail.pop_back();
-            const Option& opt = options[j];
-            for (int k = 0; k < opt.size; ++k) {
-                int r = opt.rows[k];
-                ++left[r];
-                if (state[j] == 1) ++need[r];
-            }
-            state[j] = 0;
-        }
-    }
-    bool search() {
-        int best = 100000, target = -1;
-        for (int i = 0; i < 286; ++i) if (need[i]) {
-            int n = left[i];
-            if (n < need[i]) return false;
-            int cost = need[i] == 1 ? n : n*(n-1)/2;
-            if (cost < best) { best = cost; target = i; }
-        }
-        if (target == -1) return true;
-        // Partition by the first chosen member. Forbidding one can
-        // force others, including the last member needed at target.
-        auto start = trail.size();
-        for (int j : members[target]) if (!state[j]) {
-            auto before = trail.size();
-            if (set(j, 1) && search()) return true;
-            undo(before);
-            if (!set(j, -1)) break;
-            if (!need[target]) {
-                if (search()) return true;
-                break;
-            }
-        }
-        undo(start);
-        return false;
-    }
-    bool run() {
-        state.resize(options.size());
-        for (int i = 0; i < 286; ++i) left[i] = members[i].size();
-        for (int i = 0; i < 286; ++i) {
-            if (left[i] < need[i]) return false;
-            if (left[i] && (need[i] == 0 || left[i] == need[i])) {
-                int force = need[i] ? 1 : -1;
-                for (int j : members[i])
-                    if (!state[j] && !set(j, force)) return false;
-            }
-        }
-        return search();
     }
 };
 
