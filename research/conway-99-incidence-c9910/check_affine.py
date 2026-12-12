@@ -51,7 +51,7 @@ def translation_basis(sign):
     return (coeff @ units.reshape(45, -1)).reshape(-1, 11, 11) % 3
 
 
-def translation_tables(basis):
+def translation_tables(basis, *, varying_grids=False):
     """Visit every coefficient vector in the ternary basis."""
     d = len(basis)
     if not d:
@@ -59,11 +59,15 @@ def translation_tables(basis):
         return
     # Contract each column pair, including the square of the entry itself.
     equations = []
-    for i, j in list(zip(range(11), range(11))) + EDGES:
+    pairs = VARIABLE if varying_grids else list(zip(range(11), range(11))) + EDGES
+    for i, j in pairs:
         a = basis[:, :, i] @ basis[:, :, j].T
         equations.append(a + np.outer(basis[:, i, j], basis[:, i, j]))
     i, j = np.triu_indices(d)
     a = np.array(equations)
+    if varying_grids:
+        # A common value of the off-diagonal forms on nonroot pairs.
+        a = a - a[0]
     quadratic = (a[:, i, j] + (i != j) * a[:, j, i]) % 3
     quadratic = quadratic[quadratic.any(axis=1)]
     limit = 3**d
@@ -78,7 +82,11 @@ def translation_tables(basis):
                 break
         for row in c:
             t = (row @ basis.reshape(d, -1)).reshape(11, 11) % 3
-            assert not np.any((t.T @ t + t * t) % 3)
+            residual = (t.T @ t + t * t) % 3
+            if varying_grids:
+                assert all(residual[i, j] == residual[0, 1] for i, j in VARIABLE)
+            else:
+                assert not np.any(residual)
             yield t
 
 
@@ -143,7 +151,7 @@ def check_lifts(perm):
     return before, after
 
 
-def run():
+def sign_classes():
     for blocks, complement in product(range(3), (False, True)):
         if blocks == 0 and complement:
             continue  # All negative triangles are handled in the proof.
@@ -155,6 +163,11 @@ def run():
             s[:10, :10] *= -1
         negative = sum(int(s[i, j] * s[j, k] * s[k, i] < 0)
                        for i, j, k in combinations(range(11), 3))
+        yield negative, s
+
+
+def run():
+    for negative, s in sign_classes():
         basis = translation_basis(s)
         stats = Counter()
         for t in translation_tables(basis):

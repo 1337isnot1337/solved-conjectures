@@ -14,7 +14,7 @@ Our objective is to construct it or rule it out without further hypotheses. The 
 * If a spread exists, **some** spread has at least 195 such pairs. This statement allows arbitrary matchings between grids. Every spread having $h=0$ has at least 198, even when individual triangles lie on grids.
 * With an additional rectangle hypothesis from Zhang, **every** spread has at least 117 such pairs. This last bound uses an external computational exclusion that I have not replayed.
 
-The separate [eleven-grid obstruction](affine.md) shows that in any partition into eleven rook grids some intergrid matching must be non-affine. It uses neither a condition on how many triangles meet three grids nor the rectangle hypothesis.
+In any partition into eleven rook grids the closed-walk group of the matchings must be $A_9$ or $S_9$. The [aligned affine obstruction](affine.md), [arbitrary matchings and alternate charts](arbitrary.md) and [projective exclusion](projective.md) give the argument. The external matchings determine the internal rook graphs uniquely if a completion exists. These claims require no restriction on how many triangles meet three grids and no rectangle hypothesis.
 
 ## Counting the unselected lines
 
