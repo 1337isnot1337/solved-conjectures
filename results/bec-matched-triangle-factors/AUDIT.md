@@ -54,3 +54,5 @@ The [growing-degree proof](PREBOOKED-GROWING-UNMARKED-DEGREE.md) was directly ch
 The [dense-interface proof](PREBOOKED-QUADRATIC-INTERFACES.md) was directly checked for the layout product, simultaneous pruning budget, both endpoint loads, and the exact-threshold complete bipartite example. No independent review.
 
 The [mixed-interface proof](PREBOOKED-MIXED-INTERFACES.md) was directly checked for simultaneous heavy-pair avoidance, distinct column and row load tests, and the equality example using both regimes. No independent review.
+
+The [weighted dense-interface proof](PREBOOKED-WEIGHTED-DENSE.md) was directly checked for nonuniform event counts, optimized local pruning budgets, and the growing dense-quotient equality example. No independent review.
