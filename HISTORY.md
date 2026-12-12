@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Coefficients of Boros–Moll Hankel minors
+
+The [uniform theorem](results/sokal-boros-moll/) proves strict positivity outside every fixed relative neighborhood of the midpoint for sufficiently large total degree. It applies to arbitrary index sets, including minors of growing order. The middle range and possible finite exceptions in Sokal’s P1.6 remain open. Written proof with author checks, without independent review or Lean verification.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.

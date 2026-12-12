@@ -119,6 +119,7 @@ PARTIAL_CATEGORIES = {
     "circular-index-upper-half-delta-3-mod-4": "Graph theory and discrete geometry",
     "shifted-lonely-runner-counterexamples": "Lonely runners",
     "steinke-zakynthinou-agnostic-vc": "Information complexity of learning",
+    "sokal-boros-moll": "Combinatorics",
     "frankl-generator-families": "Combinatorics",
     "lonely-runner-two-insertions": "Lonely runners",
     "erdos-gyarfas-abelian-covers": "Graph theory and discrete geometry",
@@ -134,6 +135,7 @@ SOURCE_TITLES = {
 STATUS_LABEL_SLUGS = {
     "Erdős essential-component conjecture": "erdos-1146-expansion",
     "Erdős’s minimum overlap problem": "erdos-36-minimum-overlap",
+    "Sokal’s Boros–Moll conjecture": "sokal-boros-moll",
     "Bressoud–Goulden’s unimodality conjecture": "bressoud-goulden-unimodality",
     "Fu–Tang–Han–Zeng’s gamma-positivity conjecture for 123-avoiding derangements": "fu-tang-han-zeng-gamma",
     "Erdős’s nine-color critical graph conjecture": "erdos-917-critical-graphs",
