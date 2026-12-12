@@ -2,7 +2,7 @@
 
 **Partial result for [Conway's Problem 2](https://oeis.org/A248380/a248380.pdf).** Fix a triangle $`L`$ in a labelled strongly regular graph with parameters $`(99,14,1,2)`$. The input consists of the neighbourhoods of the 39 points on or adjacent to $`L`$. No line pairings at these points are supplied.
 
-The projective transport cases give a short list of possible exterior graphs. The argument uses no graph automorphisms and no choice of lattice minimum. It requires the actual neighbourhood data and does not produce such data. The unrestricted existence question remains open here.
+The projective transport cases give a short list of candidate exterior graphs. [The frame comparison](frame-rigidity.md) shows there can be at most one projective completion on this list. The argument uses no graph automorphisms and no choice of lattice minimum. It requires the actual neighbourhood data and does not produce such data. The unrestricted existence question remains open here.
 
 ## Input
 
