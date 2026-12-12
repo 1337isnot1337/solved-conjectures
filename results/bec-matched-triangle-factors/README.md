@@ -13,3 +13,7 @@
 - [Sources, priority, and verification scope](AUDIT.md)
 
 Direct written self-audit. No independent review or Lean formalization.
+
+## Blue buffers
+
+[Separated and sparsely attached buffers](BLUE-BUFFER.md), [frugal leftovers with heavier attachments](FRUGAL-BUFFER.md), and [uniform reserves with linear buffer-internal and buffer-to-core degree](UNIFORM-RED-RESERVE.md). These give ordinary packing at the exact red cap under a smooth clustered blue core and the stated directional attachment conditions. Unrestricted BEC remains open.
