@@ -56,3 +56,7 @@ The [dense-interface proof](PREBOOKED-QUADRATIC-INTERFACES.md) was directly chec
 The [mixed-interface proof](PREBOOKED-MIXED-INTERFACES.md) was directly checked for simultaneous heavy-pair avoidance, distinct column and row load tests, and the equality example using both regimes. No independent review.
 
 The [weighted dense-interface proof](PREBOOKED-WEIGHTED-DENSE.md) was directly checked for nonuniform event counts, optimized local pruning budgets, and the growing dense-quotient equality example. No independent review.
+
+## Hard placement-list supplement
+
+[Reduction and exact boundary](CYCLE-LIST-COMPLEXITY.md). The written audit covers clause-specific endpoint identity, cycle-bit consistency, the fixed-star degree equality, and all three disjoint-transposition cases. No independent verification, formalization or novelty claim. Unrestricted BEC remains open.
