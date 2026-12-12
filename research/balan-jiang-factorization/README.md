@@ -18,6 +18,8 @@ c_\varepsilon n^{1-\varepsilon}\le C_n\le C\frac{n}{\log^2(2+n)} .
 
 The upper bound below uses the exact square root of a diagonally scaled matrix. The [lower bound](lower.md) uses [sparse Gaussian matrices](random.md) and a polynomial that evaluates at a point outside the spectrum. It improves on the [previous square-root lower bound](https://arxiv.org/abs/2405.06154) for the class of all positive semidefinite matrices. [Vaseghi's result](https://doi.org/10.5281/zenodo.25090762) for orthogonal projectors has different scope. The new examples are positive definite. A sharp estimate up to constant factors remains open in this argument.
 
+**Rank perturbations.** A [resolvent comparison](resolvent.md) bounds the cost ratio by $`O((s+r)/\log^2(2+s+r))`$ whenever the matrix differs by rank at most $r$ from a positive semidefinite block diagonal matrix with blocks of order at most $s$. It also covers paths with arbitrary scalar tridiagonal forms in changing bases. The [auxiliary rank estimate](rank-update.md) for differences of fractional powers in the regular norm has matching upper and lower bounds. The examples attaining that estimate admit inexpensive positive factorizations.
+
 **Lean status:** none. No independent review. The [source and proof audit](REVIEW.md) describes the scope of the [exact polynomial checks](verify.py).
 
 ## Normalization
