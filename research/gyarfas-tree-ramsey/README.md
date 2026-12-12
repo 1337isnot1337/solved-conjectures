@@ -2,6 +2,8 @@
 
 **Partial result for [Question 4](https://users.renyi.hu/~gyarfas/Cikkek/176_disc_10594.pdf#page=3) of Gyárfás, Riasanovsky and Sherman-Bennett.** For every fixed number of edges, we replace an exponential dependence on the number of edge colors by a quasipolynomial one, simultaneously in all uniformities. A large class of trees has a polynomial bound. A bound linear in both parameters with a constant independent of the uniformity remains open here.
 
+**Update.** A [polynomial bound](POLYNOMIAL.md) now holds for every fixed number of edges, with no branching restriction. The argument below gives the earlier bounds and motivates the refinement used there.
+
 ## Statement
 
 An $r$-uniform tree is a hypergraph whose incidence graph is a tree, with $r\ge2$. A proper vertex coloring, also called a weak coloring, makes no edge monochromatic. The chromatic Ramsey number $\chi(T,t)$ is defined using $t$ colors on the edges of the host and its weak vertex chromatic number. We prove the following stronger threshold statement in which a host of any larger chromatic number also works.
