@@ -14,7 +14,7 @@ See also the [reciprocal construction](TWIST.md). It recovers the 99 vertices fr
 
 The [positive root restriction](ROOTS.md) excludes an integral scaled copy of A₃. In particular each completion used below has at most 140 roots.
 
-The [binary image and the two projections](BINARY.md) give additional shell contributions and link the binary Arf sign to induced counts through order eleven.
+The [binary image and the two projections](BINARY.md) give additional shell contributions and link the binary Arf sign to induced counts through order eleven. The [weight-ten calculation](TEN.md) adds at least 25 negative norm-six vectors per image word of that weight.
 
 ## Completing the positive lattice at 7
 

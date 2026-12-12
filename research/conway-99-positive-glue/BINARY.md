@@ -66,7 +66,7 @@ The 73,920 consists of 8,316 nonedge differences, 16,632 signed paths, 41,580 si
 
 ## Signed counts from the positive determinant
 
-The Arf sign here was determined in [Djematene C1 note 110, Section 3.6](https://github.com/amazing-source/conway99-c1/blob/18d4c08187065dbde2c0707c5364734ee64c67de/notes/110_ROUTES_CLOSES_ET_CODES_DES_DROITES.md). We give the link to the positive lattice for clarity. Let $`L`$ be the integral $`+3`$ eigenspace lattice. By primitivity $`L^*=Q\mathbb Z^{99}`$, with $`Q`$ as in the [positive projection calculation](README.md). Hence $`\sqrt7 L^*=B+\mathbb Za_i`$ has determinant $`7^{54-r}/11`$ by the index eleven, giving $`\det L=11\cdot7^r\equiv3\bmod8`$. Its reduction is $`C`$ by inclusion and dimension. In particular $`q(x)=\mathrm{wt}(x)/2\bmod2`$ on $`C`$ has Gauss sum $`-2^{27}`$. To see the sign, split the even form over the 2-adics into 27 planes with Gram diagonals $`2a,2b`$ and odd off-diagonal. Each plane has determinant $`4ab-1\bmod8`$ and binary Gauss sum $`2(-1)^{ab}`$. Thus an odd number of the planes have negative sign.
+The Arf sign here is given in [Anton Kovaľ, Theorem 5.2](https://doi.org/10.5281/zenodo.23281436) and [Djematene C1 note 110, Section 3.6](https://github.com/amazing-source/conway99-c1/blob/18d4c08187065dbde2c0707c5364734ee64c67de/notes/110_ROUTES_CLOSES_ET_CODES_DES_DROITES.md). We give the link to the positive lattice for clarity. Let $`L`$ be the integral $`+3`$ eigenspace lattice. By primitivity $`L^*=Q\mathbb Z^{99}`$, with $`Q`$ as in the [positive projection calculation](README.md). Hence $`\sqrt7 L^*=B+\mathbb Za_i`$ has determinant $`7^{54-r}/11`$ by the index eleven, giving $`\det L=11\cdot7^r\equiv3\bmod8`$. Its reduction is $`C`$ by inclusion and dimension. In particular $`q(x)=\mathrm{wt}(x)/2\bmod2`$ on $`C`$ has Gauss sum $`-2^{27}`$. To see the sign, split the even form over the 2-adics into 27 planes with Gram diagonals $`2a,2b`$ and odd off-diagonal. Each plane has determinant $`4ab-1\bmod8`$ and binary Gauss sum $`2(-1)^{ab}`$. Thus an odd number of the planes have negative sign.
 
 For a vertex set $`T`$ let $`e(T)`$ count its induced edges. Set
 
@@ -143,7 +143,7 @@ W\ge\frac{1479759493/4484260+50757826h}{1-135828h}
 =\frac{116393852149}{347169570}>335.
 ```
 
-No assertion of existence or uniform short-word lower bound follows from this particular input.
+No assertion of existence or uniform short-word lower bound follows from this particular input. In particular, worker c9906 reports a separate twelve-term obstruction to the full gr0v vector. The [replay note](SOURCES.md#weight-ten-and-test-data) distinguishes that vector from the twelve signed moments used here.
 
 
 ## Where the six-vertex projection stops
