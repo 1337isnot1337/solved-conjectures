@@ -38,6 +38,18 @@ jobs:
           python-version: '3.12'
       - name: Check the grid colorings for Erdos problem 917
         run: python3 results/erdos-917-critical-graphs/verify.py
+      - name: Check the unavoidable hypergraph ordering inequality
+        run: |
+          python3 results/unavoidable-hypergraphs/check.py
+          python3 results/unavoidable-hypergraphs/sparse_check.py
+          python3 results/unavoidable-hypergraphs/interval_check.py
+          python3 results/unavoidable-hypergraphs/first_check.py
+          python3 results/unavoidable-hypergraphs/entropy_check.py
+      - name: Check the six-uniform lower bound with exact real arithmetic
+        run: |
+          python3 -m pip install z3-solver==5.5.0.0 cvc5==1.5.0
+          python3 results/unavoidable-hypergraphs/six_order.py z3
+          python3 results/unavoidable-hypergraphs/six_order.py cvc5
       - name: Check the strong six-cycle construction
         run: python3 results/erdos-584-strong-c6/check.py
       - name: Check forbidden subset sum residues and small extremizers

@@ -4,6 +4,10 @@
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
 
+## 12 December 2026 — Unavoidable hypergraphs in the dense range
+
+The [proof](results/unavoidable-hypergraphs/) establishes the dense-range estimate for unavoidable hypergraphs in every fixed uniformity. It embeds the unions of generalized stars suggested by Bucić, Draganić, Sudakov and Tran after their [Conjecture 6.2](results/unavoidable-hypergraphs/sources.md). The [adjacent interval](results/unavoidable-hypergraphs/interval.md) has two transitions for every fixed uniformity at least 16. A [shorter range](results/unavoidable-hypergraphs/sparse.md) is covered from uniformity seven. The [first growing interval](results/unavoidable-hypergraphs/first.md) is determined from uniformity five onward. The [five-uniform](results/unavoidable-hypergraphs/five.md) and [six-uniform](results/unavoidable-hypergraphs/six.md) estimates cover every edge count. The six-uniform supplement uses exact real linear arithmetic for one lemma. The [entropy formula](results/unavoidable-hypergraphs/entropy.md) gives the growth exponent in general. The full order in the Chung–Erdős question stays open.
+
 ## 11 December 2026 — Exact forbidden subset sums
 
 [The proof](results/erdos-361/PROOF.md) settles Matijasevick’s Conjecture 9.4 and gives uniform exact size and structure results in the least-nondivisor range. The [source record](results/erdos-361/REVIEW.md) distinguishes these results from earlier work on the irregularity and asymptotics of Erdős 361. Written proof with finite checks, without independent review or Lean verification.
