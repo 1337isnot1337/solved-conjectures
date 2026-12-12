@@ -2,15 +2,15 @@
 
 ## 12 December 2026 — A smaller cutoff for cube dissections
 
-A [pair of constructions](docs/research-results/erdos-769-cube-dissection/README.md) gives $c(d)\lt(39/40)d^{d+1}$ in every dimension with $d+1$ prime. A [planar section argument](docs/research-results/erdos-769-cube-dissection/nearest-integer.md) also bounds the number of tiles with opposite side residues. This partial result leaves Erdős’s lower bound open.
+[Full entry](docs/history-2026-12-12.md#december-detail-1).
 
 ## 12 December 2026 — Third-order minors of the Eulerian square
 
-[Wang and Yang’s partial entry](docs/research-results/wang-yang-eulerian-square/README.md) now covers all three-by-three minors of the original square, and every minor after a factorial normalization. The new proofs have author checks and exact arithmetic tests. The all-orders conjecture stays open.
+[Full entry](docs/history-2026-12-12.md#december-detail-2).
 
 ## 12 December 2026 — Rigidity near the binary construction for Erdős 85
 
-The [classification of small extensions](results/erdos-85-four-cycle-threshold/EXTENSIONS.md) forces an even number of added vertices under the stated order and loss bounds. The [incidence argument](results/erdos-85-four-cycle-threshold/RIGIDITY.md) gives quadratic deletion bounds in several models. The [author checks](results/erdos-85-four-cycle-threshold/RIGIDITY-AUDIT.md) cover this unranked partial result. Eventual monotonicity remains open.
+[Full entry](docs/history-2026-12-12.md#december-detail-3).
 
 ## 12 December 2026 — Quotient bounds for plateaued APN maps
 
@@ -18,15 +18,15 @@ The [classification of small extensions](results/erdos-85-four-cycle-threshold/E
 
 ## 12 December 2026 — Proofs, counterexamples and partial results
 
-The [record](docs/history-2026-12-12.md) covers Chen’s supplement, [exponential functionals](docs/history-2026-12-12.md#exponential-functionals), [fast Johnson–Lindenstrauss](results/fast-johnson-lindenstrauss/), [hard-core occupancy](results/davies-kang-occupancy/), [triangle-free packing](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/), plus four Erdős partials and Fang’s theorem. See [partial results](CONTENTS.md#partial-results-on-open-problems), including Erdős 312.
+The [record](docs/history-2026-12-12.md) covers Chen’s supplement, [exponential functionals](docs/history-2026-12-12.md#exponential-functionals), [fast Johnson–Lindenstrauss](results/fast-johnson-lindenstrauss/), [hard-core occupancy](results/davies-kang-occupancy/), [triangle-free packing](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/), plus four Erdős partials and Fang’s theorem. See [partial results](CONTENTS.md#partial-results-on-open-problems), including Erdős 312. See also the Sidon results for Erdős 153 and 357.
 
 ## 12 December 2026 — Tree chromatic Ramsey numbers
 
-The [uniform bound](results/gyarfas-tree-ramsey/) is linear in the number of edge colors and polynomial in the number of tree edges. The [question of Gyárfás, Riasanovsky and Sherman-Bennett](https://users.renyi.hu/~gyarfas/Cikkek/176_disc_10594.pdf#page=3) asks for linear dependence on both. This is an unranked partial result.
+[Full entry](docs/history-2026-12-12.md#december-detail-4).
 
 ## 12 December 2026 — Hankel minors of packing counts
 
-[Partial results](docs/history-2026-12-12.md#hankel-minors-of-packing-counts)
+[Full entry](docs/history-2026-12-12.md#december-detail-5).
 
 ## 12 December 2026 — Weighted matroid quotients
 
@@ -34,23 +34,31 @@ The [uniform bound](results/gyarfas-tree-ramsey/) is linear in the number of edg
 
 ## 12 December 2026 — A uniform gap of four between triangle Ramsey numbers
 
-[Lower bound and checks](docs/history-2026-12-12.md#a-uniform-gap-of-four-between-triangle-ramsey-numbers)
+[Full entry](docs/history-2026-12-12.md#december-detail-6).
 
 ## 12 December 2026 — The exponent for dense iterated sumsets
 
-[Limit theorem](docs/history-2026-12-12.md#the-exponent-for-dense-iterated-sumsets)
+[Full entry](docs/history-2026-12-12.md#december-detail-7).
+
+## 12 December 2026 — Two partial results on Erdős 158
+
+The [infinite construction and rectangle bound](results/erdos-158-two-representations/README.md) give a uniform counting exponent of $`\sqrt6-2`$ and a necessary condition for a counterexample at the square-root scale. The original problem remains open.
 
 ## 12 December 2026 — Energy and size of sets with squarefree sums
 
-[Partial theorem](docs/history-2026-12-12.md#energy-and-size-of-sets-with-squarefree-sums)
+The [Erdős–Sárközy partial theorem](results/erdos-1109-squarefree-sumsets/) bounds the energy by recursion over residue classes. With Yi Yu's four-fraction estimate it saves a factor larger than every fixed power of a logarithm against $N^{11/15}$. The subpower conjecture remains open.
 
-## 12 December 2026 — Borel selection for agnostic VC learning
+## 12 December 2026 — Ruzsa’s proposed representation rate
 
-[Learning bounds](docs/history-2026-12-12.md#borel-selection-for-agnostic-vc-learning)
+The [two-sided estimate](results/ruzsa-slow-bases/endpoint/solution.md) now includes $`\log n/\log\log n`$, the specific scale in Problem 2.8. A single set achieves both bounds at every sufficiently large integer. This strengthens the existing result. The [audit](results/ruzsa-slow-bases/endpoint/review.md) records the source, the author’s checks and the absence of independent review and Lean verification.
+
+## 12 December 2026 — VC learning, designs, equilateral sets and hypergraph coloring
+
+See the [daily history](docs/history-2026-12-12.md) for the Borel selection theorem and three partial results.
 
 ## 12 December 2026 — Order-three symmetry in quadratic 3-to-1 functions
 
-[Partial results](docs/history-2026-12-12.md#order-three-symmetry-in-quadratic-3-to-1-functions)
+Added [partial results on the two triplicate-function conjectures](results/quadratic-triplicate-functions/). In even dimension at least six the projection theorem lifts a symmetry after two output coordinates are discarded. Local criteria test the pairwise summation condition from one fibre or from quadratic forms on two copies of the inputs. The unrestricted questions remain open.
 
 ## 11–12 December 2026 — Catalogue additions
 
