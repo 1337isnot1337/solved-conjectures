@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Uncommonness in every odd length
+
+Added [Dong–Mani–Pham–Tidor’s odd-length conjecture](results/odd-linear-equations/). The [proof](results/odd-linear-equations/PROOF.md) gives a fixed saving below the random monochromatic proportion on integer intervals. Any finite list of these equations admits a single balanced coloring with simultaneous savings. The [author audit](results/odd-linear-equations/AUDIT.md) distinguishes the known three-variable case and the separate even-length question. No independent review or Lean verification.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
