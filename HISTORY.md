@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Arista–Rivero's uniqueness conjecture
+
+The [renewal equation proof](results/arista-rivero-uniqueness/proof.md) identifies the probability law of the exponential functional without assuming a finite positive moment. It gives a stability estimate for Laplace transforms. The [audit](results/arista-rivero-uniqueness/audit.md) distinguishes the authors' earlier conditional uniqueness result and credits the classical Feynman–Kac identity. Written argument without independent review or Lean verification.
+
 ## 12 December 2026 — Hankel minors of packing counts
 
 The [overlap-one partial results](results/blitvic-kammoun-steingrimsson-overlap-one/) give Stieltjes moments from the first occurrence for all sufficiently long patterns with fixed endpoint gap. They also give quantitative log-convexity, positivity of increasing orders of Hankel minors for late shifts, and Stieltjes tails under an endpoint inequality. The unrestricted question remains open.
