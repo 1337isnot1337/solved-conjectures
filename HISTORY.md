@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Pereira–Plosker and exact countable catalysts
+
+The [boundary examples](results/pereira-plosker-trumping/counterexample.md) disprove Conjecture 1 under the nonzero derivative convention. The [Dini estimate](results/pereira-plosker-trumping/dini.md) proves the holomorphic version. The [criterion](results/pereira-plosker-trumping/PROOF.md) gives exact catalysts, including a [finite-entropy test](results/pereira-plosker-trumping/catalysts.md). The [audit](results/pereira-plosker-trumping/audit.md) records the source ambiguity, earlier repository argument and priority limit for positive convolution methods. Written proofs without Lean or independent review of the new arguments.
+
 ## 12 December 2026 — Matched clusters at the Bollobás–Eldridge–Catlin threshold
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.

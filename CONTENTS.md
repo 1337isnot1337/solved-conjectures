@@ -368,6 +368,12 @@ Earlier sources established the exceptional orders. These companion theorems are
 | --- | --- | --- | --- |
 | [Bourin’s crossed-Heinz conjecture](results/bourin-crossed-heinz/) | Later partial results on a conjecture first proved in full by [Yulong Tian and Jinli Xu, arXiv:2611.35532, 26 November 2026](https://arxiv.org/abs/2611.35532). Unranked; not counted as a new result. The inequality holds in every dimension and every unitarily invariant norm for all exponents when the spectra of both inputs lie in one positive interval with endpoint ratio at most √2. It also holds uniformly near every positive definite matrix paired with itself, with an explicit radius depending only on the spectral bounds. At each fixed rational exponent, the inequality with one input of bounded rank is exactly decidable across every finite dimension and every unitarily invariant norm. Without the input-rank restriction, the worst normalized gap for each prescribed number of leading singular values is computable to any positive rational accuracy. | Not formalized | [Theorems and scope](results/bourin-crossed-heinz/) |
 
+## Exact catalytic majorization
+
+| Problem | Result | Formalization | Evidence |
+| --- | --- | --- | --- |
+| [Pereira–Plosker's trumping conjecture at a boundary zero](results/pereira-plosker-trumping/) | A continuous nonzero boundary derivative permits counterexamples. Dini control suffices, including a simple zero of a holomorphic extension. An exact criterion constructs countable catalysts and distinguishes those of finite entropy. | Not formalized | [Proof](results/pereira-plosker-trumping/PROOF.md) · [Counterexamples](results/pereira-plosker-trumping/counterexample.md) · [Dini estimate](results/pereira-plosker-trumping/dini.md) · [Catalyst entropy](results/pereira-plosker-trumping/catalysts.md) · [Sources and checks](results/pereira-plosker-trumping/audit.md) |
+
 ## Radial kernels in BCS theory
 
 | Problem | Result | Formalization | Evidence |
