@@ -1,4 +1,5 @@
 {
+  "clique-free-correspondence-packing": ["Cambie Cames van Batenburg Davies Kang", "arXiv:2110.05230", "10.1002/rsa.21181", "Conjecture 15", "forbidden clique", "DP-coloring", "packing list-colourings", "independent transversal factor"],
   "erdos-1146-expansion": ["Erdős problem 1146", "Erdos 1146", "essential component", "Schnirelmann density", "binary digit changes", "powers of three", "multiplicatively independent bases", "decimal powers of two", "3-smooth numbers", "Subspace Theorem"],
   "erdos-36-minimum-overlap": ["Erdős problem 36", "Erdos 36", "minimum overlap constant", "signed differences", "window moments", "Swinnerton-Dyer"],
   "akbari-ghandehari-hadian-mohammadian-commuting-graphs": ["Akbari Ghandehari Hadian Mohammadian", "AGHM conjecture", "commuting graph", "finite matrix rings", "M_m(F_q)", "arXiv:2610.37150", "Shahverdi Shahverdi", "Abdollahi", "Dorbidi", "Jacobson radical", "odd matrix rings"],
