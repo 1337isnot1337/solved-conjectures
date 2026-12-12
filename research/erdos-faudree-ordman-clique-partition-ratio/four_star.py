@@ -31,9 +31,7 @@ BOXES = [
     (1600, 10000, 2108, 4000, 23021242, 8852090, 786616495, 154953905),
 ]
 
-SINGLES = [1, 2, 4, 8]
 FULL = 15
-STAR = SINGLES + [FULL]
 PAIRS = [
     (1, 15, 50000), (1, 3, 51627), (1, 7, (51350, 53100)),
     (3, 5, 50000), (3, 13, (52014, 49317)), (3, 7, 64000),
@@ -121,8 +119,12 @@ def chords():
 
 
 class System:
-    def __init__(self, i, j, g, limited):
-        types = sorted(set(STAR + [i, j]) - {0})
+    def __init__(self, i, j, g, limited, *, full=FULL, floor=527, target=F(1, 7)):
+        self.full = full
+        self.q = full.bit_length()
+        self.star = [1 << k for k in range(self.q)] + [full]
+        self.target = target
+        types = sorted(set(self.star + [i, j]) - {0})
         self.edges = [(k, l) for k, l in combinations_with_replacement(types, 2)
                       if k & l]
         self.i, self.j, self.g = i, j, g
@@ -139,22 +141,22 @@ class System:
             self.add([(k, k)], 0)
         for m in range(2, 6):
             for occ in combinations_with_replacement(types, m):
-                if occ[0] == occ[-1] or (m == 5 and not set(occ) <= set(STAR)):
+                if occ[0] == occ[-1] or (m == 5 and not set(occ) <= set(self.star)):
                     continue
                 pairs = list(combinations(occ, 2))
                 if all(r & s for r, s in pairs):
                     self.add(pairs, UNIT)
-        arms = [(k, FULL) for k in SINGLES]
+        arms = [(k, full) for k in self.star[:-1]]
         for edge in arms:
-            self.add([edge], -527*(UNIT//1000), -UNIT)
+            self.add([edge], -floor*(UNIT//1000), -UNIT)
         if j:
             self.add([(i, j)], 0, -UNIT)
             self.add([(i, j)], 0, (g - GRAM)*10000, UNIT)
             self.add([(i, j)], g*5858, (2*g - GRAM)*10000, UNIT)
         if limited:
-            self.add(arms*2 + [(FULL, FULL)]*3, 9*UNIT//2)
-        self.add([(FULL, FULL)], 0)
-        self.add([(FULL, FULL)], 0, -UNIT)
+            self.add(arms*2 + [(full, full)]*3, 9*UNIT//2)
+        self.add([(full, full)], 0)
+        self.add([(full, full)], 0, -UNIT)
         self.add(arms, 0, -UNIT)
         self.add(arms, 0)
 
@@ -201,21 +203,22 @@ class System:
             self.solver.changeRowBounds(k, -highspy.kHighsInf, rhs/1000)
         if self.j and not theta:
             return 0
+        num, den = self.target.numerator, self.target.denominator
         count = 0
         for x, y, d in (chords() if self.j else [(1, 0, 1)]):
             obj = [0]*self.n
             for vertex, factor in [(self.i, x), (self.j, y)]:
-                for k in STAR:
+                for k in self.star:
                     if vertex & k:
                         pos = self.edges.index(tuple(sorted((vertex, k))))
-                        obj[pos] += 7*factor*(a if k == FULL else b)
-            bound = (x + y)*(a + 4*b + theta)
+                        obj[pos] += den*factor*(a if k == self.full else b)
+            bound = num*(x + y)*(a + self.q*b + theta)
             if self.j:
-                if (self.i, self.j) != (1, 15):
+                if (self.i, self.j) != (1, self.full):
                     self.prove([v*(2*GRAM) for v in obj],
-                               bound*(2*GRAM) - 7*d*theta*(GRAM - self.g))
+                               bound*(2*GRAM) - den*d*theta*(GRAM - self.g))
                     count += 1
-                obj[-1] = 7*d*theta
+                obj[-1] = den*d*theta
             self.prove(obj, bound)
             count += 1
         return count
