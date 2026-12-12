@@ -202,6 +202,7 @@ STATUS_LABEL_SLUGS = {
     "The Steiner triple system sail problem": "steiner-triple-system-sail",
     "Asgarli–Ghioca–Yip blocking-pencil problem": "asgarli-ghioca-yip-blocking-pencil",
     "Erdős–Gyárfás point-degree spectrum conjecture": "erdos-gyarfas-point-degree-spectrum",
+    "Gyárfás’s nearly bipartite graph conjecture": "gyarfas-nearly-bipartite",
     "Gyárfás’s planar degree-repetition problem": "gyarfas-planar-degree-repetition",
     "Shumyatsky’s conjugate prime-spectrum conjecture": "shumyatsky-conjugate-prime-spectrum",
     "McNamara–Steingrímsson’s interval rank-unimodality conjecture": "mcnamara-steingrimsson-rank-unimodality",
