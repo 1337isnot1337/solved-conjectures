@@ -1,5 +1,9 @@
 # History
 
+## 12 December 2026 — Quotient bounds for plateaued APN maps
+
+[Quotient and stability estimates](results/plateaued-apn-exclude-multiplicities/QUOTIENT.md) give uniform multiplicity bounds under changes to output coordinates. Mihaila–Thornburgh 8.2 remains open.
+
 ## 12 December 2026 — Proofs, counterexamples and partial results
 
 The [December 12 research record](docs/history-2026-12-12.md) links the written arguments and checks. It includes the [fast Johnson–Lindenstrauss embedding](results/fast-johnson-lindenstrauss/), the [triangle-free correspondence packing theorem](results/triangle-free-correspondence-packing/) and the [one-intersection counterexample](results/gyarfas-one-intersection/). The [partial results](CONTENTS.md#partial-results-on-open-problems) retain their open cases.
@@ -23,6 +27,10 @@ The [Erdős–Sárközy partial theorem](results/erdos-1109-squarefree-sumsets/)
 ## 12 December 2026 — Borel selection for agnostic VC learning
 
 A [sharp incidence theorem for Borel VC families](results/steinke-zakynthinou-agnostic-vc/MINIMAX.md) yields [proper learning](results/steinke-zakynthinou-agnostic-vc/RECONSTRUCTION.md) with information independent of sample size for all jointly Borel classes on standard Borel spaces. A [trace-cell criterion](results/steinke-zakynthinou-agnostic-vc/CELLS.md) gives linear dependence on dimension in a subclass. This written supplement leaves the general linear-rate problem and the previous verification status unchanged.
+
+## 12 December 2026 — Order-three symmetry in quadratic 3-to-1 functions
+
+Added [partial results on the two triplicate-function conjectures](results/quadratic-triplicate-functions/). In even dimension at least six the projection theorem lifts a symmetry after two output coordinates are discarded. Local criteria test the pairwise summation condition from one fibre or from quadratic forms on two copies of the inputs. The unrestricted questions remain open.
 
 ## 11–12 December 2026 — Catalogue additions
 
