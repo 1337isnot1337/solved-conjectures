@@ -593,6 +593,8 @@ jobs:
           git init -q "$RUNNER_TEMP/wild-number"
           git -C "$RUNNER_TEMP/wild-number" fetch --depth=1 --no-tags https://github.com/NOELOO6/wild-number.git 94729409d8ef452d4998e4e6e83ae3c95839bf37
           python3 results/wild-number-complete-graphs/order-43/verify_43.py "$RUNNER_TEMP/wild-number"
+      - name: Check wild numbers at orders 51 and 52
+        run: python3 results/wild-number-complete-graphs/order-51/verify_51.py "$RUNNER_TEMP/wild-number"
       - name: Check Cardon cubic and Rowland rank-sequence certificates
         run: |
           python3 results/cardon-zero-sector/verify.py

@@ -1,12 +1,16 @@
-# Wild number of complete graphs at orders 43, 44 and n ≥ 155
+# Wild number of complete graphs at orders 43, 44 and n ≥ 47
 
-[Catalogue](../../CONTENTS.md) · [Orders 43 and 44](order-43/) · [Order-43 audit](order-43/audit.md) · [Theorem B](IMPROVEMENT.md) · [Setting and Theorem A](REPORT.md) · [Exact checks](verify.py) · [Continuation material](continuation/) · [Issue #155](https://github.com/1337isnot1337/solved-conjectures/issues/155)
+[Catalogue](../../CONTENTS.md) · [Orders 43 and 44](order-43/) · [Order-43 audit](order-43/audit.md) · [Orders 51 and 52](order-51/) · [Order-51 audit](order-51/audit.md) · [Theorem B](IMPROVEMENT.md) · [Setting and Theorem A](REPORT.md) · [Exact checks](verify.py) · [Continuation material](continuation/) · [Issue #155](https://github.com/1337isnot1337/solved-conjectures/issues/155)
 
 **Related earlier work (note added 29 November 2026).** The AFTD platform's Lean proof of the case $`n=279`$ ([file](https://github.com/rainwangphy/aftd-platform/blob/86faa26c/lean/AFTD/Kb/Tcs/WildNumberCompleteGraph279MinProperColoringEq.lean), committed 25 October 2026) lies inside the range treated here and came first. So does its result for every $`n\ge30{,}000{,}001`$, already credited below. Cite them for those cases.
 
-**Partial result.** Conjecture 6.1 of Dawkins, Nappo, Tong and Zimbizi holds at orders 43 and 44 and for every `n >= 155`. The paper proves the cases `3 <= n <= 12`. The general conjecture remains open.
+**Partial result.** Conjecture 6.1 of Dawkins, Nappo, Tong and Zimbizi holds at orders 43 and 44 and, combining the results below with [earlier work](https://github.com/NOELOO6/wild-number/tree/94729409d8ef452d4998e4e6e83ae3c95839bf37#results-by-graph-size), for every `n >= 47`. The paper proves the cases `3 <= n <= 12`. The general conjecture remains open.
 
 **Orders 43 and 44.** Every minimum proper colouring has wild number 29. A random singleton and fourteen triples at order 43 admit a successful last edge with probability above 1/200. The [proof](order-43/) uses [matching counts](order-43/components.md) and a [bound on blocked endpoints](order-43/exclusions.md). The [checker](order-43/verify_43.py) tests all 603 rooted-triple counts. This new computer-assisted argument has no independent review. The [audit](order-43/audit.md) explains the prior work used and the checks performed.
+
+**Orders 51 and 52.** Every minimum proper colouring has wild number 34. The [proof](order-51/) covers the previously missing range for order 51 with a [certificate](order-51/boxes.txt) and [checker](order-51/verify_51.py). The [subdivision bound](surviving-subdivisions.md) also gives a positive density of solutions in the new range. This computer-assisted argument has no independent review. Its [audit](order-51/audit.md) records the sources and limits.
+
+**Combined range.** Krystian Boruszewski's [wild-number project](https://github.com/NOELOO6/wild-number/tree/94729409d8ef452d4998e4e6e83ae3c95839bf37#results-by-graph-size) gives orders 47 through 50 and every order from 53 on. The new argument fills the gap at 51 and 52. It uses the same project's frame and cycle estimates, including work credited there to `joint_wild`.
 
 ## The earlier large-order result
 

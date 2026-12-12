@@ -4,9 +4,9 @@
 
 The [cycle-factor theorem](results/bec-matched-triangle-factors/CYCLE-FACTORS.md) and [bounded-degree forest theorem](results/bec-matched-triangle-factors/FORESTS.md) extend the initial extremal matched-triangle proof to arbitrary red in the stated models. Direct written self-audit only, with no independent review or Lean. The unrestricted conjecture remains open.
 
-## 12 December 2026 — Wild numbers at orders 43 and 44
+## 12 December 2026 — Wild numbers at orders 43, 44, 51 and 52
 
-The [singleton repair theorem](results/wild-number-complete-graphs/order-43/) proves the sharp value 29 for every minimum proper colouring at both orders. The [exact count](results/wild-number-complete-graphs/order-43/verify_43.py) gives a uniform success probability above 1/200. The [source record](results/wild-number-complete-graphs/order-43/audit.md) credits Boruszewski's earlier methods. This extends the existing partial result. [Issue 155](https://github.com/1337isnot1337/solved-conjectures/issues/155) stays open.
+The [singleton repair theorem](results/wild-number-complete-graphs/order-43/) proves the sharp value 29 for every minimum proper colouring at orders 43 and 44. The [exact count](results/wild-number-complete-graphs/order-43/verify_43.py) gives a uniform success probability above 1/200. The [source record](results/wild-number-complete-graphs/order-43/audit.md) credits Boruszewski's earlier methods. The [order-51 certificate](results/wild-number-complete-graphs/order-51/) gives the sharp value 34 at orders 51 and 52. Together with [earlier results](https://github.com/NOELOO6/wild-number/tree/94729409d8ef452d4998e4e6e83ae3c95839bf37#results-by-graph-size), this gives the conjectured value for every order from 47. Both contributions extend the existing partial result. [Issue 155](https://github.com/1337isnot1337/solved-conjectures/issues/155) stays open.
 
 ## 11 December 2026 — Exact forbidden subset sums
 
