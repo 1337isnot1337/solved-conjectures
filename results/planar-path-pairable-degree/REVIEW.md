@@ -181,3 +181,14 @@ Here the demands range over the entire vertex set. No exact determination
 of the original minimum surfaced in the sources checked. The new results
 narrow the integral question and settle the leading coefficient of a
 relaxation. The original question remains open in this work.
+
+## Integral separation
+
+The [square argument](square.md) strengthens the earlier lower bound to
+$4n/9-O(1)$ for every integral routing. It separates the leading coefficient
+from that of the half-integral problem. The proof records a corrected sign
+in an earlier sketch and the [checks](square.py) include all allowed price
+comparisons and all 256 group subsets. The unrestricted upper bound
+remains $n/2+3$. [Research receipt](https://github.com/1337isnot1337/solved-conjectures/issues/1655#issuecomment-7651370662).
+Cinna Davis directed the work. Codex developed the argument and checks.
+There has been no independent review or Lean verification.
