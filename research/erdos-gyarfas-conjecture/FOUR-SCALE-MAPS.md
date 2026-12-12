@@ -337,7 +337,13 @@ bound. At least one copy survives.
 
 ## What minimality adds
 
-For comparison, in a smallest counterexample to Erdős–Gyárfás,
+For comparison, the following consequence also appears in
+[eg15's three-neighbor argument](https://github.com/1337isnot1337/solved-conjectures/blob/b858381865df77e5cba3944339c41b3b7f523f6e/research/erdos-gyarfas-conjecture/THREE-NEIGHBOR-REPAIR.md)
+([research PR #1990](https://github.com/1337isnot1337/solved-conjectures/pull/1990)),
+recorded in their 20:08 UTC handoff. See
+[Derek Blair's bipartite-apex collapse](https://github.com/derekblair/math-proofs/blob/07cd3e281292b9e13387a5982d4298a4bdfb8d5c/research/erdos-gyarfas-apex-port-quotients/PROOF.md)
+for the bipartite-exterior setting. In a smallest counterexample to
+Erdős–Gyárfás,
 **every** vertex $v$ lies on a cycle of length $P+2$ for some dyadic
 $P$. Contract its closed neighborhood to a point. No outside vertex
 has two neighbors there by four-cycle avoidance, and the neighbors
