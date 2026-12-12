@@ -28,3 +28,7 @@ Kim–Liu v1, introduction following Theorem 1.4, also credits Kun's announcemen
 ## Hard placement-list supplement
 
 [Reduction and exact boundary](CYCLE-LIST-COMPLEXITY.md). The written audit covers clause-specific endpoint identity, cycle-bit consistency, the fixed-star degree equality, and all three disjoint-transposition cases. No independent verification, formalization or novelty claim. Unrestricted BEC remains open.
+
+## Mixed list factors and sharp local repair
+
+The [mixed-factor proof](MIXED-LIST-REPAIR.md) and [sharp threshold](DENSE-FACTOR-SHARP-REPAIR.md) are pinned in the [research handoff](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7656167803). The direct audit checks that the external deletions form a matching, that the colliding rows and columns are untouched by them, and that the even case can avoid a new collision on each of the three moved sources. It also checks the realization of the Hall rectangle by disjoint external matching edges. The 756 size-four states are a supporting check, not a proof of the general theorem. The [one-bijection list-packing paper](https://arxiv.org/abs/1501.02488) supplies a scope comparison only. No independent review, Lean formalization, priority claim or resolution of unrestricted BEC.
